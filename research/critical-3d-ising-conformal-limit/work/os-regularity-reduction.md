@@ -174,7 +174,7 @@ The logical order may therefore be:
 
 The unproved rotational cancellation in [the lattice Ward route](lattice-ward-route.md) is not supplied by (9). Neither convergence of the full family, pure-power normalization, covariance normalization, special-conformal covariance, clustering, nor non-Gaussianity follows from (2). It also does not prove pointwise convergence of microscopic lattice correlations. It proves regularity of the already existing limiting distributions.
 
-With the later finite-mirror theorem, step 3 can precede step 2. The rotational and special-conformal cancellations remain independent obligations; separated analytic regularity alone does not remove the cubic angular harmonics.
+With the later finite-mirror theorem, step 3 can precede step 2. The separate [lattice hierarchy theorem](lattice-higher-point-convergence.md) now also proves locally uniform convergence of microscopic correlations on separated compact sets along every field-convergent sequence. The [quantitative analyticity theorem](quantitative-higher-analyticity.md) gives a complex radius proportional to minimum pair separation. The rotational and special-conformal cancellations remain independent obligations; these conclusions do not remove the cubic angular harmonics.
 
 ## Verification record
 

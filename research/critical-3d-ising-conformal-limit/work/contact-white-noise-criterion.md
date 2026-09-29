@@ -246,6 +246,8 @@ N_j^{4/3}=o(\chi_{N_j}),\qquad
 
 These restrictions do not contradict the present lattice estimates. The theorem isolates eventual uniform growth under doubling as an exact missing input for contact exclusion. It proves neither that input nor uniqueness, regular variation, non-Gaussianity of every tangent, or full-field rotational invariance.
 
+The later [annular refinement](annular-growth-refinement.md) proves the additional necessary white-noise budget \(\chi_{N_j}H_{N_j}/N_j^2\to\infty\), while the absolute annular mass divided by \(N_j\) diverges unconditionally. The [fixed lattice Gaussian benchmark](lattice-mixture-plateau.md) satisfies the retained reflection and covariance inequalities, including the original reflected lower sum, yet has pure-contact tangents. It does not decide the Ising criterion above.
+
 ## Review
 
 The contact-to-white reduction and the susceptibility criterion were independently checked at the derivation stage. A complete independent written review and the research lead passed the normalized flow and diagonal construction, block independence, the Gaussian characteristic-function argument, transfer between normalizations, the doubling equivalence, and both little-o plateau bounds.

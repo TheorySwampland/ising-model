@@ -343,6 +343,8 @@ Both components separated by this edge are infinite. The second current keeps \(
 
 The sign of (19) remains open in this derivation. The estimate (7), the mass bounds (9)–(10), the neighboring-root comparison (15), and quantitative local current mixing do not supply the missing original-current intersection or escaping-reconnection bound.
 
+The later [support mass-transport theorem](iic-mass-transport.md) combines two Palm moves with an exact conditional count calculation. Under the stated power hypothesis it yields a finite-block decomposition in the two-end case and a finite intersection moment after division by the root block volume. Its near-critical marked-current version identifies the susceptibility derivative as a bridge density and the spin bubble as a separate diagonal-partner sector. These identities do not determine the sign of (19).
+
 ## Verification
 
 The finite mixed-domain switching identity, separate localization of original connectivity, uniform convolution tail, mass lower bound, and square-summable comparison profiles were derived by the current-mixing helper and checked independently in full by the local-projection helper and Lacia. The latter helper derived the Palm balance; the current-mixing helper, Lacia, and the research lead independently checked it. Both active helpers also checked the neighboring-root count argument. The local-projection helper and the research lead then completed independent full written reviews of equations (1)–(19), including the final finite-box notation and the separate limits, and passed the proof without mathematical corrections. The proof above records every use of a sourceless current and does not reverse stochastic inclusion under augmentation.

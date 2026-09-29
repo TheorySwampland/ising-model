@@ -140,7 +140,7 @@ Thus the required non-Gaussian witness cannot hide entirely at coincident points
 
 This result removes higher-order contact terms as a separate possible ambiguity once the full covariance is identified. The outstanding questions remain the actual normalized law, its constant amplitude, its rotations and special conformal symmetry, and a non-Gaussian witness.
 
-If full rotations are additionally proved, the [OS regularity theorem](os-regularity-reduction.md) supplies analytic representatives on the distinct-point configuration space. Both sides of (2) are then continuous there, so their almost-everywhere inequality holds at every separated tuple. This statement still does not establish pointwise convergence of the underlying lattice correlation functions.
+The later [finite-mirror theorem](higher-point-analyticity.md) supplies analytic representatives on the distinct-point configuration space without first proving full rotations. Both sides of (2) are then continuous there, so their almost-everywhere inequality holds at every separated tuple. The distinct [lattice hierarchy theorem](lattice-higher-point-convergence.md) additionally proves locally uniform convergence of the underlying lattice correlations along every field-convergent sequence. That note extends the contact-free moment domination to a general locally integrable tangent covariance and identifies the analytic limiting connection probability; neither argument selects its Gaussian or non-Gaussian alternative.
 
 ## Review
 

@@ -172,6 +172,8 @@ Both alternatives have the same deterministic total end count for every root pai
 
 In the two-end alternative, the two original infinite root components have finite intersection almost surely. After deleting a finite separator of the union ends, each one-ended original component has only finitely many vertices outside its unique infinite remaining component. An infinite intersection would join their distinct tails outside that separator. Expected intersection size may nevertheless be infinite. Finite original intersection alone does not imply two ends, because connections through other finite current components can still join the tails.
 
+The subsequent [mass-transport argument](iic-mass-transport.md) strengthens the two-end structure: separating bridges form a doubly infinite chain of finite blocks, with finite mean volume under an endpoint-weighted law. It also proves \(\mathbb E[|C_n\cap C_m|/|S(0)|]\le2\cosh\beta_c-1\). The root-volume division is essential to the proved estimate; it supplies no unweighted expected intersection bound or choice of end alternative.
+
 The proof also works whenever the corresponding surface sum of \(G^2\) and backbone return bound vanish and Panis mixing holds. These inputs hold in \(d>4\), where Panis's positive avoidance theorem selects the two-end alternative for this common-root sourced IIC law. Thus the argument passes the high-dimensional countercheck.
 
 [Hansen–Klausen, arXiv:2607.07616v1, Theorem 1.1](https://arxiv.org/abs/2607.07616v1) concerns ordinary sourceless double currents. Its proof uses uniform even-subgraph flow parity; see Lemma 2.4 and the proof of the theorem in the [archived source](../input/arxiv/2607.07616v1/source/main3.tex). It does not establish one-endedness for the sourced IIC pair.
