@@ -1,6 +1,6 @@
 # Critical three-dimensional Ising limit: research status
 
-Updated 2026-09-29. The [full joint proposition](../input/problem.md) remains unresolved. No proof of its specified non-Gaussian conformal limit, and no strict negation for its exact model and existential quantifiers, has been established in this unit.
+Updated 2026-09-30. The [full joint proposition](../input/problem.md) remains unresolved. No proof of its specified non-Gaussian conformal limit, and no strict negation for its exact model and existential quantifiers, has been established in this unit.
 
 **Source correction and repair.** The [sixth-pass cumulant audit](../work/cumulant-monotonicity-audit.md) confirms a counterexample to an auxiliary lemma in the published CJN monotonicity proof. It does not disprove the monotonicity statement. An independently reviewed [current-component proof](../work/current-hessian-bound.md) restores the weighted thermal inequality with its original constants. Monotone domination of the fourth defect under weakened couplings and the auxiliary-coupling comparison remain conditional; the repaired Hessian bound does not prove those stronger assertions.
 
@@ -47,6 +47,18 @@ C(x)=\frac1{I_Q|x|},\qquad I_Q=\int_{[-1,1]^3}|u|^{-1}\,du.
 \]
 
 The latter covariance gives OS null vectors from \(\Phi(\Delta g)\). Reflection positivity and separated analyticity make \(U_4\) harmonic in each insertion; the minimum over the three Ising pairing bounds removes its apparent Coulomb singularities. Decay and Liouville give \(U_4=0\), and the higher Ising Wick-defect inequality identifies the law as the massless Gaussian field. The proof does not decide which branch occurs. It strengthens the earlier [radial tangent construction](../work/radial-tangent-field.md), while leaving uniqueness, a constant pure-power normalization, non-Gaussianity, and special conformal covariance unresolved.
+
+**Gaussian endpoints and scale dynamics.** The [endpoint theorem](../work/gaussian-endpoint-scale-flow.md) proves, for every fixed \(\lambda>1\) and any selected sequence \(N_j\), that
+
+\[
+\frac{\chi_{\lfloor\lambda N_j\rfloor}}{\chi_{N_j}}\longrightarrow\lambda^2
+\quad\Longleftrightarrow\quad
+Y_{N_j}\longrightarrow\mathsf G
+\]
+
+in law and every mixed Schwartz moment, where \(\mathsf G\) is the unit-cube Coulomb Gaussian field. The lower equality case, ratio tending to one, similarly identifies Gaussian white noise. Absence of a Coulomb tangent is equivalent to eventual \(\chi_{2N}\le(4-\varepsilon)\chi_N\), and to a uniform relative estimate \(\chi_M/\chi_N\le A(M/N)^{2-\epsilon}\) for \(M\ge N\) sufficiently large. A merely subquadratic absolute growth exponent is not asserted to suffice. For continuum tangents, the positive spectral deficit \(D_\lambda=1-M(\lambda)/\lambda^2\) controls a weighted total-variation covariance distance linearly and strict-cut tested higher-moment Laplacian defects at order \(\sqrt{D_\lambda}\); the lattice version is only a tested estimate.
+
+Together with the white-noise criterion, exclusion of both endpoints is exactly an eventual two-sided strict doubling bound. Every tangent is then Euclidean invariant, and every fixed-order rotational Ward defect vanishes along the full normalized family. The proof extends the summable-tail insertion lemma to ultraviolet exponents \(1<u<3\). More generally, every minimal compact normalized-dilation family consists of Euclidean laws, and every tangent's large-scale orbit closure contains a Euclidean law. These are symmetry and extremal-convergence results, not uniqueness or regular variation. Neither endpoint exclusion is established for the exact model.
 
 **General variance-normalized compactness.** Fix a nonnegative smooth compactly supported \(\psi\geq1\) on \([0,1]^3\), and set
 
@@ -109,7 +121,7 @@ The subsequent [endpoint-cluster induction](../work/higher-rotation-bootstrap.md
 
 Every hypothetical nonzero full pure-power field limit in the target interval therefore has full Euclidean invariance. Full nonzero pure-power covariance convergence alone already forces the full family's finite-rotation moment differences and rotational Ward defects to tend to zero at every fixed order: tightness gives field tangents with the same Riesz covariance, and all such tangents satisfy the theorem. This does not select a unique tangent law or moment limit. The exact [angular response decomposition](../work/rotation-response-route.md) still gives the fourth-order signed current cancellation, without a positive connection-probability lower bound.
 
-The [summable-tail extension](../work/euclidean-tangent-field.md#an-integrable-tail-point-insertion-lemma) replaces the global single power by a decreasing integrable radial tail and a short-distance bound \(Ar^{-u}\), \(1<u<2\). Its point operators still obey \(\|T_t\|\le Bt^{-u/2}\) for small \(t\), which suffices for the same all-order induction. A generic \(O(1/r)\) tail remains outside this argument; the unconditional selection theorem handles its exact Coulomb branch by the separate Gaussian proof above. These results do not construct the target full limit or a non-Gaussian witness. A separate [algebraic countermodel](../work/rotation-propagation-obstruction.md) shows why low-order rotations, pairing bounds, and angular growth alone would not have sufficed: it retains those properties but has higher anisotropy. It lacks stationarity and reflection positivity, precisely the spatial structure used by the endpoint argument.
+The [summable-tail extension](../work/euclidean-tangent-field.md#an-integrable-tail-point-insertion-lemma) replaces the global single power by a decreasing integrable radial tail and a short-distance bound \(Ar^{-u}\). Initially stated for \(1<u<2\), its proof now [extends to \(1<u<3\)](../work/gaussian-endpoint-scale-flow.md#the-point-insertion-lemma-permits-ultraviolet-exponents-below-three): endpoint integrations need only local integrability in dimension three, while angular growth stays below the first cubic Fourier mode. Its point operators obey \(\|T_t\|\le Bt^{-u/2}\) for small \(t\). A generic \(O(1/r)\) tail remains outside this argument; the unconditional selection theorem handles its exact Coulomb branch by the separate Gaussian proof above. These results do not construct the target full limit or a non-Gaussian witness. A separate [algebraic countermodel](../work/rotation-propagation-obstruction.md) shows why low-order rotations, pairing bounds, and angular growth alone would not have sufficed: it retains those properties but has higher anisotropy. It lacks stationarity and reflection positivity, precisely the spatial structure used by the endpoint argument.
 
 **Contact exclusion has an exact susceptibility criterion.** For the compact family of fixed-smear-normalized field limits, the [contact and white-noise theorem](../work/contact-white-noise-criterion.md) proves equivalence of: every covariance has no contact term; normalized Gaussian white noise is absent from the family; and there are \(\epsilon>0,N_0<\infty\) such that \(\chi_{2N}\ge(1+\epsilon)\chi_N\) for all \(N\ge N_0\). A tangent with a positive contact term produces a pure-contact tangent under further dilation; association and the Ising fourth-moment bound force every such tangent to be Gaussian white noise. None of the three equivalent conditions is established. A white-noise sequence would have \(N^{4/3}\ll\chi_N\ll N^2\) and increasingly long susceptibility plateaus, subject to the quantitative restriction proved in the note.
 
@@ -125,6 +137,26 @@ The [FK prediction bound](../work/fk-boundary-prediction.md) identifies another 
 \]
 
 Revealing FK edges together with boundary spins proves the bound directly; the general mechanism is recorded in the [archived Galicza–Pete source](../input/arxiv/2406.09232v2/metadata.json). Vanishing of the squared interior mass carried by clusters of macroscopic diameter would suffice. White covariance only controls products of mass in separated regions and does not yet supply this radius bound. Equality of free and full interior covariance does not control the predictor from above, as an exact one-edge example confirms.
+
+The [conditional-white theorem](../work/fk-conditional-white-noise.md) now removes the geometry contribution to nonlinear prediction under the white covariance hypothesis alone. Revealing the entire FK configuration still leaves the conditional law of every fixed finite bulk-probe vector converging in probability to the corresponding fixed Gaussian white-noise law. The proof shows that total fourth cluster mass tends to zero and conditional covariances concentrate in \(L^2\); it does not assume Gaussian field convergence first. This gives asymptotic independence from all uniformly bounded FK observables. For a bounded Lipschitz bulk function \(H\), the exact boundary inequality is
+
+\[
+\sqrt{\operatorname{Var}(\mathbb E[H(X)\mid\sigma_B])}
+\le \operatorname{Lip}(H)\sqrt{\sum_i A_i}
++\sqrt{\operatorname{Var}_\phi(\mathbb E[H(X)\mid\omega])},
+\]
+
+where \(A_i\) is the expected squared mass of probe \(i\) on boundary-touching clusters. The last term vanishes; \(\sum_iA_i\to0\) would give nonlinear conditional independence from the whole exterior. That marked-mass estimate remains unproved. Small individual cluster masses do not control their diameters or total boundary-attached squared mass.
+
+**Selected Coulomb stability and deletion transfer.** Under \(\limsup\log\chi_N/\log N=2\), the specific quadratic selector has sufficient ultraviolet control to make the local squared-covariance sum scale as \(\chi_N^2/N^3\). The [Coulomb constraint](../work/coulomb-thermal-constraint.md) therefore proves that an order-one variance loss under weakening in a fixed macroscopic box requires
+
+\[
+t_N\chi_N\ge c\sqrt{\log(2/u_N)}-C_\varepsilon\longrightarrow\infty,
+\]
+
+where \(u_N\) is the normalized critical fourth defect of a fixed positive probe. Every fixed \(T/\chi_N\) local weakening preserves the full Coulomb field law and all moments; a growing window is also available with stated probe quantifiers. Joint limits of centered directional energies normalized by \(\chi_N^{-1}\) are independent of the spin field. These claims use the selector's ultraviolet bound, not just Gaussian convergence on an arbitrary sequence, and do not allow the weakening box to grow after fixing its macroscopic size.
+
+An exact finite-current identity additionally makes deletion of a sourceless root component negligible under the probability law biased by its variance loss. A cross-probe bound and a monotone FK coupling transfer the Gaussian law and conditional moments to a fresh free field on the random complement, with deleted vertices contributing zero. Finite-box exhaustion or an adequate diagonal is explicit; no limiting law of a global current component is assumed. This remains compatible with the Coulomb alternative: the needed lower bound on that deletion's macroscopic effect is not established.
 
 **Fixed local odd observables have the same leading field.** For every fixed local spin-flip-odd observable \(O\), the [local odd projection theorem](../work/local-odd-projection.md) constructs a constant \(\lambda_O\) such that
 
@@ -274,9 +306,11 @@ The [local composite calculation](../work/composite-response.md) gives another e
 
 Published scale-to-conformal arguments require additional control of renormalized local composite operators. The [source audit](../work/conformal-bridge.md) identifies the explicit matching assumption; convergence of fixed smeared magnetization moments does not prove it. The [rigorous frontier](../work/rigorous-frontier.md) records applicable newer lattice results and distinguishes them from numerical, bootstrap, or different-model results.
 
+**Kelvin-law dichotomy and entropy criterion.** For an existing Euclidean-invariant Ising field whose full law is exactly scale covariant and whose covariance is the target Riesz kernel, the [Kelvin theorem](../work/kelvin-law-dichotomy.md) makes its punctured law and its Kelvin transform either equal or mutually singular. Association and decay of cross-scale covariances give dilation mixing. If the laws differ, one fixed real punctured test, with fixed positive Gaussian observation noise and \(n\) dyadic scales, has relative entropy in either direction at least \(c\sqrt n-C\). Spaced observations and bounded-product association give exponentially small testing errors in \(\sqrt n\). Hence an \(o(\sqrt n)\) entropy bound for every fixed test would prove inversion, and therefore the full finite Möbius statement. The automatic noise-based upper bound remains \(O(n)\). Full law scaling is essential; covariance scaling alone does not establish this hypothesis for a nonunique tangent. Linear spherical kernel positivity also does not supply polynomial spherical positivity, whose reality requirement already contains inversion moment identities.
+
 ## Next research target
 
-The most useful next construction step is control of normalization across scale ratios and convergence on two geometric mesh sequences. After identifying a normalized limiting shape, the logarithmic scale errors still need a convergent sum. A logarithmic exponent alone does not establish the requested constant times a pure power.
+The most useful next construction step is control of normalization across scale ratios and convergence on two geometric mesh sequences. The new single-ratio criterion settles extremal Gaussian convergence, while strict two-sided doubling would give symmetry of all tangents. Neither statement selects the required non-Gaussian profile. After identifying a normalized limiting shape, the logarithmic scale errors still need a convergent sum. A logarithmic exponent alone does not establish the requested constant times a pure power.
 
 In parallel, the non-Gaussian route should seek a lower bound on the exact sourced-current connection probability, with all four endpoints at macroscopic separations. Its locally uniform continuum limit is now identified on every nonzero contact-free tangent, but positivity remains unproved. The reviewed deletion identity isolates the required response of a free Ising correlation to removing a random current cluster. Its bulk mass and covariance capacity are already controlled under the candidate power law. The missing step is an Ising-specific lower response estimate, rather than another mass second-moment bound. An \(O(n)\)-site path kept a macroscopic distance from the probed endpoints has a vanishing deletion effect in this exponent range, and a Gaussian Schur-complement substitution fails even on a finite nearest-neighbor path. The IIC support identities locate a separate missing control of remote reconnection and ordinary root-volume bias.
 

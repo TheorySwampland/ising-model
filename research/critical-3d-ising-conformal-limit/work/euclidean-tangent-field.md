@@ -2,6 +2,8 @@
 
 Written 2026-09-29. The exact critical free nearest-neighbor Ising model has a nonzero susceptibility-normalized field subsequence whose full law is Euclidean invariant. The proof selects a summable covariance tail when the susceptibility has a strictly subquadratic upper growth rate. In the complementary case, a different selection forces an exact Coulomb covariance, and the Ising fourth-cumulant inequality makes that field Gaussian. Neither branch proves a unique scaling limit, a fixed pure-power normalization, non-Gaussianity, or special conformal covariance of the target field.
 
+The subsequent [endpoint and scale-flow theorem](gaussian-endpoint-scale-flow.md) extends the insertion lemma below to \(1<u<3\), identifies Coulomb convergence from one saturated susceptibility ratio, and proves Euclidean invariance for every minimal compact dilation family. The [thermal constraint](coulomb-thermal-constraint.md) uses this note's specific quadratic selector to derive stability and loss-biased deletion transfer. Neither extension selects the non-Gaussian branch.
+
 ## Statement
 
 Use the fixed model in [the problem](../input/problem.md), and write

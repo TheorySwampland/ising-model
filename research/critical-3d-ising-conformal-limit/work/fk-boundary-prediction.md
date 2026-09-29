@@ -2,6 +2,8 @@
 
 This note isolates an exact bound for prediction from the whole boundary of a cube. It gives a concrete sufficient input beyond the white-tangent domain-transfer theorem: the squared spin mass carried by FK clusters that reach the boundary must vanish. The existing free/full covariance comparison does not establish this input.
 
+The later [conditional-white theorem](fk-conditional-white-noise.md) proves Gaussian white noise conditional on the whole FK geometry from covariance collapse alone. It extends the criterion below to bounded Lipschitz bulk observables through an exact nonlinear boundary inequality. The boundary-attached squared-mass estimate itself remains additional.
+
 ## Finite-volume identity and bound
 
 Let a finite graph carry the zero-field ferromagnetic Ising measure with free boundary condition. In its Edwards–Sokal coupling, write \(\omega\) for the FK configuration and \(\mathcal C(\omega)\) for its open clusters. For disjoint vertex sets \(D,B\), real weights \(w_x\), and
