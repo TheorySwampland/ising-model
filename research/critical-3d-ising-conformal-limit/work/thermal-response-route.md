@@ -1,17 +1,19 @@
 # Thermal response route
 
-This note proves a weighted inequality directly in the critical nearest-neighbor Ising model. Under a two-point power law with \(1<p<3/2\), it bounds the response of a squared macroscopic spin average to a local energy perturbation by its fourth-cumulant defect. Consequently a hypothetical Gaussian bulk limit forces this normalized thermal response to vanish. This rules out identifying the local energy with a nonzero multiple of the Gaussian Wick square at this normalization; it does not prove that the thermal response is positive in the limit, exclude Gaussianity, or force \(p=1\). The exact target remains [the specified critical free state](../input/problem.md). Written 2026-09-29.
+**Source correction, 2026-09-29.** The [cumulant monotonicity audit](cumulant-monotonicity-audit.md) verifies a counterexample to an auxiliary lemma used in the cited CJN proof. It does not disprove their main monotonicity assertion. Until an independent replacement is established, the weighted inequality and the conclusions using it below are conditional on fourth-cumulant coupling monotonicity, denoted (CM4). The cluster identities, diagonal Hessian identity, energy variance bound, and one-edge response formulas remain independent of that assumption.
+
+Under (CM4) and a two-point power law with \(1<p<3/2\), this note bounds the response of a squared macroscopic spin average to a local energy perturbation by its fourth-cumulant defect. A hypothetical Gaussian bulk limit would then force this normalized thermal response to vanish, excluding a nonzero Gaussian Wick-square identification at this normalization. No positive response lower limit, non-Gaussianity, or canonical exponent is proved. The exact target remains [the specified critical free state](../input/problem.md). Written 2026-09-29; its fifth-pass source status is corrected here.
 
 ## Source and monotonicity
 
-[Camia–Jiang–Newman, arXiv:2207.12247v2, Theorem 1](https://arxiv.org/pdf/2207.12247v2), proves
+[Camia–Jiang–Newman, arXiv:2207.12247v2, Theorem 1](https://arxiv.org/pdf/2207.12247v2), asserts
 \[
 (-1)^{k-1}\frac{\partial u_{2k}(\sigma_{x_1},\ldots,\sigma_{x_{2k}})}{\partial K_e}\ge0
 \tag{1}
 \]
-for every finite zero-field ferromagnetic Ising graph, including repeated labels. Here \(K_e\) is the dimensionless coefficient of \(\sigma_u\sigma_v\) in the Gibbs exponent. The [archived PDF](../input/arxiv/2207.12247v2/paper.pdf), [original TeX](../input/arxiv/2207.12247v2/source/Manuscript.tex), and [provenance](../input/arxiv/2207.12247v2/metadata.json) make the statement locally auditable. In the TeX, Theorem 1 is at lines 87–92. In particular, \(-U_4\) is nondecreasing in every coupling.
+for every finite zero-field ferromagnetic Ising graph, including repeated labels. Here \(K_e\) is the dimensionless coefficient of \(\sigma_u\sigma_v\) in the Gibbs exponent. The [archived PDF](../input/arxiv/2207.12247v2/paper.pdf), [original TeX](../input/arxiv/2207.12247v2/source/Manuscript.tex), and [provenance](../input/arxiv/2207.12247v2/metadata.json) preserve the statement; Theorem 1 is at TeX lines 87–92. In this note, **(CM4)** means its \(k=2\) assertion throughout the relevant rectangles of nonnegative couplings, with repeated labels allowed. The newer [source audit](cumulant-monotonicity-audit.md) prevents importing it as an established theorem here.
 
-An immediate useful consequence corrects a possible transfer concern. If \(\widetilde K\le K_c\) edgewise, with zero couplings representing deleted edges, then for every nonnegative compact spin weight
+Conditionally on (CM4), if \(\widetilde K\le K_c\) edgewise, with zero couplings representing deleted edges, then for every nonnegative compact spin weight
 \[
 0\le-\kappa_{4,\widetilde K}(\Phi_a(f))
 \le-\kappa_{4,K_c}(\Phi_a(f)).
@@ -23,7 +25,7 @@ The geometric ingredient below is stated directly in [Aizenman–Duminil-Copin, 
 
 ## Finite-graph weighted inequality
 
-Consider a finite zero-field Ising graph with couplings \(K_e\ge0\). Let
+Consider a finite zero-field Ising graph with couplings \(K_e\ge0\), and assume (CM4) at every coupling configuration below \(K\). Let
 \[
 M=\sum_x f_x\sigma_x,\qquad f_x\ge0,\qquad
 \chi_f=\mathbb E[M^2],\qquad U=-\kappa_4(M),\qquad
@@ -277,10 +279,12 @@ The noise term in (19) diverges as \((L_e-K_e)^{-1}\). Thus this comparison requ
 
 ## Remaining implication
 
-For \(1<p<3/2\), (12) turns any positive normalized local-energy response into a strict fourth-cumulant lower bound. What has actually been proved in this pass is the converse conditional consequence: Gaussian spin convergence forces that response to vanish. Neither the sign of the response nor translation invariance upgrades it to a nonzero lower limit. Its vanishing is not intrinsically inconsistent with a critical Ising scaling limit; the leading thermal observable may require a different normalization. Establishing a positive response at the Wick-square normalization would be additional mathematical content, rather than a consequence of Gaussian bulk moments.
+Under (CM4), for \(1<p<3/2\), (12) turns any positive normalized local-energy response into a strict fourth-cumulant lower bound, and Gaussian spin convergence forces that response to vanish. Neither the sign of the response nor translation invariance upgrades it to a nonzero lower limit. Its vanishing is not intrinsically inconsistent with a critical Ising scaling limit; the leading thermal observable may require a different normalization. Establishing a positive response at the Wick-square normalization would be additional mathematical content, rather than a consequence of Gaussian bulk moments. The source-independent repair of the weighted bound is a separate outstanding task.
 
 No thermal identity obtained here forces the canonical exponent \(p=1\). Even the Gaussian operator resolvent identity \(-\partial_s C_s=C_s^2\) holds algebraically for every family \(\widehat C_s(k)=(A^{-1}|k|^{3-p}+s)^{-1}\), with \(A>0\). Identifying such a perturbation with the actual Ising thermal path, and transferring a uniform near-critical mass gap, would require further estimates; the fixed-critical target provides neither. The full non-Gaussian conformal-limit problem remains unresolved in this investigation.
 
 ## Review
 
 The weighted inequality and its proof were independently checked by the `critical_weighted_audit` reviewer, with a separate `interpolation_check` audit of the Hessian, diagonal sign, Bernoulli interpolation, and constants. The research lead independently reviewed the full written note, including repeated labels, the finite-free comparison, scaling normalization, uniform integrability, endpoint logarithm, and auxiliary-coupling formula. The lead also verified the locally archived CJN theorem and ADC double-visit bound against their source files, and checked the CJN archive metadata and extracted members against the original archive. These checks support the stated conditional thermal-response result; none supplies the missing positive limiting response or resolves non-Gaussianity.
+
+The sixth-pass audit changes the scope of that review record: checking the cited CJN statement and the deductions from it did not certify its combinatorial proof. The false auxiliary lemma is now independently verified, and every use of its unverified fourth-order monotonicity consequence is explicitly conditional on (CM4).

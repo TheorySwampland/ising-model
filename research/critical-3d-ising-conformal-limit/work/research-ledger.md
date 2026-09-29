@@ -2,6 +2,8 @@
 
 Last updated: 2026-09-29. The full joint proposition in [the problem](../input/problem.md) is the unchanged objective. No proof or exact-model counterexample has been established.
 
+The [sixth-pass source audit](cumulant-monotonicity-audit.md) qualifies the fifth-pass thermal conclusions: an auxiliary assertion in the cited CJN proof is false, although its main monotonicity statement is not disproved. The derivations using that input are presently conditional. Earlier review records below describe the evidence checked at the time and do not override this correction.
+
 ## Requirement audit
 
 | Requirement | Current evidence | Remaining obligation |
