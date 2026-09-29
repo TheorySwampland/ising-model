@@ -266,6 +266,59 @@ The infinitesimal version follows by the same argument. For example, put \(Bf(z)
 
 Both (21) and (22) also hold with the corresponding joint cumulants in place of joint moments, because each fixed cumulant is a finite polynomial in lower moments. The fourth-order signed current cancellation in the cited note remains a consequence, now within an all-order hierarchy of tested rotation identities.
 
+## Conformal-flow limitation
+
+The induction does not directly extend by replacing imaginary rotations with imaginary special conformal transformations. An individual positive-time point stays in the positive round tube under that flow, but any pair of distinct positive-time points reaches a parameter where its difference belongs to no strict ordered round tube for any real time axis.
+
+Fix a real unit normal \(\nu\), and write \(x^0=\nu\cdot x\). For real \(\tau>0\), define
+
+\[
+k_{i\tau\nu}(x)
+=\frac{x-i\tau\nu|x|^2}{D_x(\tau)},
+\qquad
+D_x(\tau)=1-\tau^2|x|^2-2i\tau x^0.
+\tag{23}
+\]
+
+If \(x^0>0\), its denominator never vanishes. Writing \(x=(x^0,x^\perp)\), direct calculation gives
+
+\[
+\mathfrak m(k_{i\tau\nu}(x))
+=\frac{x^0}{1+2\tau|x^\perp|+\tau^2|x|^2}>0.
+\tag{24}
+\]
+
+Nevertheless, let \(x\ne y\) with \(x^0,y^0>0\), and set
+
+\[
+\tau_*^2
+=\frac{x^0+y^0}{x^0|y|^2+y^0|x|^2}>0.
+\tag{25}
+\]
+
+At this parameter, \(\Im(D_xD_y)=0\). Both factors have strictly negative imaginary part. More explicitly, if \(D_x=a-ih\), \(D_y=b-ik\), with \(h,k>0\), vanishing of the product's imaginary part gives \(ak+bh=0\), and hence \(D_xD_y=-(k/h)(a^2+h^2)<0\).
+
+Using the complex bilinear square, the elementary Möbius distance identity gives
+
+\[
+\bigl(k_{i\tau_*\nu}(x)-k_{i\tau_*\nu}(y)\bigr)^2
+=\frac{|x-y|^2}{D_x(\tau_*)D_y(\tau_*)}<0.
+\tag{26}
+\]
+
+The identity follows by expanding the two rational expressions in (23); no covariance property of a field is involved. Write their difference as \(u+iv\), with real \(u,v\). Equation (26) says \(u\cdot v=0\) and \(|v|>|u|\). Therefore, for every real unit normal \(e\),
+
+\[
+(e\cdot u)^2+(e\cdot v)^2\le|v|^2.
+\tag{27}
+\]
+
+A strict round-tube gap for that normal would require \(e\cdot u>|v-e(e\cdot v)|\), contradicting (27) after squaring. Reversing the pair does not help. Thus neither a different ordering nor a different real OS time direction repairs this pair's gap at \(\tau_*\). Sums of strict round-tube gaps remain strict, so embedding this pair as nonadjacent points in a larger ordered tuple cannot avoid the obstruction.
+
+This is a precise obstruction to transporting the ordered cluster vectors globally along imaginary special conformal flow. It is not a counterexample to conformal covariance, and it does not rule out a larger analytic continuation or another argument using the now-established Euclidean symmetry. In particular, the rotational induction above has not proved inversion or special conformal invariance.
+
 ## Review
 
 Two independent collaborating reviewers, the compactness team, and the research lead read and passed the complete proof. Additional focused checks verified the four- and six-point product expansions. The review covered the polarized Gram identity, reflection-conjugation formula, general-angle left-vector convention, exact cut translations, heat-slack cancellation, uniform angular induction, and the moment-distribution and law conclusions. The covariance-only consequences through (22), including the affine-plane reflection positivity and the distinction from uniqueness of subsequential laws, received separate complete written reviews from the compactness review branch and the research lead. No existence, non-Gaussianity, or special conformal conclusion is asserted.
+
+The conformal-flow limitation (23)–(27) received complete written reviews from an independent collaborator, the compactness reviewer, and the research lead. These checked the individual-point margin, the universal pair parameter, the negative bilinear square, and the obstruction for every real time normal, retaining its restriction to the direct ordered-tube transport argument.
