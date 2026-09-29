@@ -97,7 +97,7 @@ No two-point power law is needed for this calculation. In the target exponent ra
 \sim c^2m_\eta a^{-1-p}\int f^2\longrightarrow\infty.
 \tag{7}
 \]
-Thus the actual DLR innovation cannot be discarded in an \(a^{-2}\)-amplified \(L^2\) passage. Divergence of this second moment alone is not asserted to disprove distributional tightness. No white-noise central limit theorem follows merely from (2).
+Thus the actual DLR innovation cannot be discarded in an \(a^{-2}\)-amplified \(L^2\) passage. Divergence of this second moment alone does not disprove distributional tightness. The subsequent [innovation white-noise theorem](innovation-white-noise.md) supplies the missing higher-moment argument: conditional centering and ergodicity give a nondegenerate Gaussian limit at scale \(N^{-3/2}\), independent of every normalized spin tangent. It follows that the amplification in (7) escapes in absolute value in probability. This stronger conclusion uses more than the finite-range covariance (2).
 
 There is an equivalent covariance-level diagnosis. With normalized Haar measure \(dk\) on the lattice Fourier torus, the innovation has spectral density
 \[
