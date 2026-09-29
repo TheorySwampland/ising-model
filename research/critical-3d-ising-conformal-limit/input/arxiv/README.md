@@ -1,9 +1,10 @@
 # arXiv source
 
-下载与版本核对日期：2026-09-29。表中日期为所保存版本的日期。各 `metadata.json` 记录精确 URL、下载时间、版本信息、原始包及展开文件的 SHA-256；`abs.html` 保存版本页面。作者源码和原始包保持原样。
+下载与版本核对日期：2026-09-29。表中日期为所保存版本的日期。各 `metadata.json` 记录精确 URL、下载时间、版本信息及已取得文件的 SHA-256；`abs.html` 保存版本页面。作者源码、原始包及 HTML 保持原样；未取得的格式会明确记录。
 
 | 版本 | 版本日期 | 文献 | 本地输入 |
 | --- | --- | --- | --- |
+| [1206.2039v2](https://arxiv.org/abs/1206.2039v2) | 2013-06-17 | Reflection Positivity and Conformal Symmetry | [HTML](1206.2039v2/paper.html) · [版本页](1206.2039v2/abs.html) · [元数据](1206.2039v2/metadata.json)；源码端点返回 HTTP 406，未记录为已下载 |
 | [1311.1937v1](https://arxiv.org/abs/1311.1937v1) | 2013-11-08 | Random Currents and Continuity of Ising Model's Spontaneous Magnetization | [TeX](1311.1937v1/source/Ising3d_nov4.tex) · [原始包](1311.1937v1/source.tar.gz) · [元数据](1311.1937v1/metadata.json) |
 | [1311.1937v3](https://arxiv.org/abs/1311.1937v3) | 2014-06-29 | Random Currents and Continuity of Ising Model's Spontaneous Magnetization | [TeX](1311.1937v3/source/main.tex) · [原始包](1311.1937v3/source.tex.gz) · [元数据](1311.1937v3/metadata.json) |
 | [1912.07973v4](https://arxiv.org/abs/1912.07973v4) | 2021-06-17 | Marginal triviality of the scaling limits of critical 4D Ising and φ⁴₄ models | [TeX](1912.07973v4/source/4D_triviality_June_2021_final.tex) · [原始包](1912.07973v4/source.tar.gz) · [元数据](1912.07973v4/metadata.json) |

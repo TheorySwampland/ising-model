@@ -2,6 +2,8 @@
 
 Written 2026-09-29. This note proves a planar rigidity theorem and radiality in two explicitly restricted classes of homogeneous spectral densities, using reflection positivity across the mirrors inherited from the nearest-neighbor cubic lattice. It does not prove radiality of an arbitrary three-dimensional scaling-limit covariance, and it constructs no nonradial comparison covariance in the target dimension range satisfying every inherited mirror condition.
 
+The subsequent [joint-continuation argument](mirror-radiality.md) proves the broader continuous-density theorem. Together with the [homogeneous Fourier calculation](homogeneous-spectral-density.md), it forces a Riesz covariance for any nonzero full pure-power Ising covariance limit. The more general [spectral regularity lemma](spectral-density-regularity.md) also removes the density assumption when the full covariance satisfies the stated spatial power bound. The restricted proofs below are retained as intermediate results.
+
 ## Question and mirror
 
 Let \(C\) be a translation-invariant real covariance on \(\mathbb R^3\), homogeneous of position degree \(-p\), where \(1<p<2\). Write
@@ -234,6 +236,6 @@ However, \(\Delta_\Psi=\Delta_0+4\), so its position homogeneity is between \(-1
 
 Neither polynomial form (6) nor finite angular form (10) follows from the Ising scaling hypotheses. Even the existence of a smooth angular Fourier density should not be silently substituted for the weaker statement that the Fourier transform is a positive homogeneous tempered measure. The arguments here rule out two broad families of trial counterexamples; they do not classify that general measure.
 
-The proved planar theorem does not yet remove this gap. In three dimensions a generic complex momentum has an additional transverse component. Complex homogeneity does not automatically move it between the real-transverse fibers on which the separate Stieltjes representations are known. No three-dimensional continuation or gluing theorem resolving this issue was proved here. Conversely, no low-dimension nonradial covariance satisfying every mirror in (2) was constructed.
+The planar theorem alone does not remove this gap: a generic complex momentum in three dimensions has an additional transverse component, and complex homogeneity does not automatically move it between the real-transverse fibers. The subsequent [mirror theorem](mirror-radiality.md) resolves that continuation step through a joint logarithmic strip bound, under the displayed spectral power bound. No low-dimension nonradial covariance satisfying its hypotheses was constructed. An arbitrary positive homogeneous tempered measure without the additional regularity or covariance bound remains outside the statements of this preliminary note.
 
 Independent review checked the planar chart gluing and its growth estimates, as well as the full polynomial-denominator argument, including continuity from almost every fiber to coordinate-plane fibers, the diagonal projective-root transformation, and the arithmetic–geometric mean equality. Full written review also checked the finite angular argument and differentiated-field scope. These statements are retained separately so that none is mistaken for the missing general classification. No continuum action, rotation covariance, or finite polynomial form is asserted for the Ising limit.
