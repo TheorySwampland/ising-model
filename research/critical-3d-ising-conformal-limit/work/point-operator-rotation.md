@@ -279,8 +279,45 @@ Suppose the exact nearest-neighbor model has the nonzero full pure-power field a
 
 For this hypothetical limit, the theorem proves rotations of \(S_n\) whenever \(n\Delta<4\). In particular \(S_4\), and hence its connected four-point function, is rotationally invariant throughout the candidate range. It also proves rotations of \(S_6\) if \(\Delta<2/3\). The strict inequality matters: at equality the angular estimate by itself permits a nonconstant fourth angular mode.
 
+There is a consequence assuming only full covariance convergence, without a full field-law limit. Suppose the fixed pure-power normalization in the problem has a nonzero full second-moment limit for every Schwartz pair, with \(\Delta\in(1/2,1)\). The homogeneous covariance bridge gives the same \(A|x|^{-2\Delta}\). The [compactness argument](compactness-route.md) makes this pure-power field family tight: one bounded positive bump variance controls all Schwartz variances, and the pairing bound gives uniform higher moments. Every sequence of meshes therefore has a law-convergent subsequence with convergence of all mixed moments. Every such tangent has this same Riesz covariance, so the theorem gives its fourth-moment rotation identities.
+
+Consequently, for every fixed rotation \(R\) and four Schwartz tests, the difference between the original fourth moment and the moment with all tests rotated by \(R\) tends to zero along the full mesh family. Indeed, any scalar difference staying away from zero would have a law-convergent subsubsequence on which both moments converge to the equal rotated tangent moments. This assertion gives neither a unique fourth-moment limit nor a unique field law.
+
+The infinitesimal version also holds. For a coordinate rotation write
+
+\[
+Bf(z)=z_1\partial_2f(z)-z_2\partial_1f(z),
+\qquad
+B_af(z)=z_1D_{2,a}f(z)-z_2D_{1,a}f(z).
+\tag{26}
+\]
+
+The centered difference is evaluated on the smooth test at real \(z\), before lattice restriction. Taylor's formula gives \(B_af-Bf=O(a^2)\) in every Schwartz seminorm. Uniform variance control and the pairing inequality make its contribution to each fourth moment and cumulant \(O(a^2)\). Differentiating each tangent's smeared rotation identity gives zero for the continuum Ward sum. The same subsequence argument therefore yields
+
+\[
+\mathcal D_{4,a}:=
+\sum_{i=1}^4\kappa_{4,a}
+(f_1,\ldots,-B_af_i,\ldots,f_4)
+\longrightarrow0.
+\tag{27}
+\]
+
+For compact tests with pairwise disjoint supports, the exact decomposition in the [rotation response note](rotation-response-route.md#exact-fourth-cumulant-response), equation (11), now proves
+
+\[
+a^{12}\sum_{z_1,\ldots,z_4}
+F(z_1,\ldots,z_4)H_a(z_1,\ldots,z_4)
+\mathscr B_a\Pi_a(z_1,\ldots,z_4)
+\longrightarrow0,
+\tag{28}
+\]
+
+with \(F,H_a,\mathscr B_a,\Pi_a\) as defined there. Its covariance error tends to zero under the present full Riesz covariance convergence, and its lattice remainder is \(O(a)\); the positive amplitude \(A\) only changes constants. Thus the formerly missing fourth-order signed angular current cancellation follows from full pure-power covariance convergence alone. This does not bound the connection probability away from zero or establish its unique limit.
+
 The existing selected contact-free tangents have a short-distance bound of this kind but only an \(O(|x|^{-1})\) far-field bound. That is insufficient for the uniform chain row sum (7), so this theorem does not automatically apply to them. Nor does it give all-order rotations for a pure-power limit: the threshold \(n\Delta<4\) is finite. Full-limit existence, non-Gaussianity, the remaining higher rotations, and special conformal covariance remain open.
 
 ## Review
 
 Two independent collaborating reviewers, the compactness team, and the research lead read and passed the complete mathematical proof. The collaborating reviewers and compactness team also reread the repaired final text. Checks covered null descent, the uniform endpoint pairing estimate, removal of the point mollifier, the real identity for the ordered bounded products, joint holomorphy and overlap uniqueness, the generic two-axis cover, the strict angular growth threshold, and passage from separated correlations to full moment distributions. The global covariance tail and the restriction to orders with \(np/2<4\) remain explicit hypotheses and limitations.
+
+A separate complete written review passed the covariance-only corollary (26)–(28) and its historical updates in the rotation response note, checking the full-family hypothesis, subsequential moment passage, generator approximation, and successive limits in the current cancellation without assuming uniqueness or non-Gaussianity.
