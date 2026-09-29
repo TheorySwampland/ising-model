@@ -4,6 +4,7 @@
 * [current-status.md](current-status.md)：文献结果及其适用范围。
 * [arXiv 索引](arxiv/README.md)：论文源码、版本和校验记录。
 * [OS II 解析性来源记录](source/os-ii-analytic-extract.md)：已核对的页码、索引文本片段及获取限制；不是 PDF 副本。
+* [双随机流 II 原文](source/double-random-current-ii/paper.pdf)及[元数据](source/double-random-current-ii/metadata.json)：作者网站上的 2021-11-23 文本；引理 3.3 的有限图源点比较适用，平面共形主定理不用于三维模型。
 
 Ising 连续性论文同时保留上游引用的 v1 和修订版 v3。
 
