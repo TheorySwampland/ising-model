@@ -2,6 +2,8 @@
 
 **Source correction and repair, 2026-09-29.** The [cumulant monotonicity audit](cumulant-monotonicity-audit.md) verifies a counterexample to an auxiliary lemma used in the cited CJN proof. It does not disprove their main monotonicity assertion. A separate [current Hessian proof](current-hessian-bound.md) now restores the weighted inequality and its energy consequences without that assertion. Only the weaker-coupling fourth-defect comparison (2), its Gaussian-transfer consequence, and the auxiliary comparison (19) remain conditional on fourth-cumulant coupling monotonicity, denoted (CM4).
 
+**Later transfer result.** The separate [current Hölder comparison](current-holder-transfer.md) proves Gaussian field law and moment transfer on bounded thermal windows without (CM4). It is a weaker quantitative comparison than (2), with a curvature cost, and does not validate the stronger conditional claims here.
+
 Under a two-point power law with \(1<p<3/2\), this note bounds the response of a squared macroscopic spin average to a local energy perturbation by its fourth-cumulant defect. A hypothetical Gaussian bulk limit would then force this normalized thermal response to vanish, excluding a nonzero Gaussian Wick-square identification at this normalization. No positive response lower limit, non-Gaussianity, or canonical exponent is proved. The exact target remains [the specified critical free state](../input/problem.md). Written 2026-09-29; its fifth-pass proof is corrected here.
 
 ## Source and monotonicity

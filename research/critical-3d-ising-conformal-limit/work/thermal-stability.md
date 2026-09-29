@@ -1,5 +1,7 @@
 # Thermal stability and a fourth-defect constraint
 
+**Later comparison, 2026-09-29.** The [current Hölder theorem](current-holder-transfer.md) now proves qualitative Gaussian law and moment transfer on bounded thermal windows without assuming the path comparison (P). It does not prove (P) or establish transfer at the larger variance-collapse schedule used for this note's conditional critical rates.
+
 Written 2026-09-29. Adaptive dilution of a current cluster gives a weighted thermal-response bound without requiring a lower bound on the spin potential. Its instantaneous form and the resulting integral bound along a weakened-coupling path do not require cumulant monotonicity. A comparison between the path's fourth defects and the critical fourth defect remains an explicit additional hypothesis. With that comparison, near-critical variance collapse gives sharper necessary rates for any hypothetical Gaussian limit, including an endpoint logarithmic improvement. None of the rates excludes a defect tending to zero or proves convergence of critical laws.
 
 The distinction matters because the [cumulant source audit](cumulant-monotonicity-audit.md) identifies a false auxiliary lemma in the cited CJN proof. No disputed monotonicity assertion is imported below. The finite-graph Hessian estimate instead has a [direct current proof](current-hessian-bound.md), with an independent Aizenman–Fernández source route at a larger constant.

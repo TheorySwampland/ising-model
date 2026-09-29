@@ -1,5 +1,7 @@
 # Compactness and moment route
 
+**Later strengthening, 2026-09-29.** The [arbitrary-tangent theorem](arbitrary-tangent-covariance.md) now supplies radial covariance and moment clustering for every fixed-smear-normalized subsequential field constructed here, with a possible covariance contact term. A [selected subsequence](radial-tangent-field.md) excludes that term and has explicit inner and outer covariance bounds. Neither result gives a unique law or pure-power normalization.
+
 This note studies the exact free, zero-field nearest-neighbor state in [the problem](../input/problem.md). It proves a nonzero subsequential limit with a variance-dependent normalization, and gives explicit sufficient conditions for the requested normalization, full convergence, moment convergence, and several Osterwalder–Schrader properties. It does **not** establish the requested pure power, uniqueness, rotation invariance, non-Gaussianity, or conformal covariance.
 
 The distinction matters: Gaussian domination makes each subsequential law moment determinate, but does not make different subsequences have the same moments.

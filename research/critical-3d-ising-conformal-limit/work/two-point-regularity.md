@@ -1,5 +1,7 @@
 # Two-point regularity and pointwise convergence
 
+**Later strengthening, 2026-09-29.** The [arbitrary-tangent argument](arbitrary-tangent-covariance.md) now proves radiality of every susceptibility-normalized covariance tangent, and an additive angular error tending to zero on every fixed annulus. A [selected-scale construction](radial-tangent-field.md) gives a nonzero off-origin profile with no contact term. Uniqueness, homogeneous scaling, and the target's full pure-power covariance convergence remain unproved.
+
 Written 2026-09-29. The model is the exact nearest-neighbor critical free state specified in the [problem](../input/problem.md). The main deductions below are an unconditional additive gradient estimate, compactness of susceptibility-normalized covariances away from the origin, and a conditional upgrade of the target's smeared covariance convergence to uniform pointwise asymptotics in every direction. They do not prove the target's covariance convergence.
 
 ## Source and scope
