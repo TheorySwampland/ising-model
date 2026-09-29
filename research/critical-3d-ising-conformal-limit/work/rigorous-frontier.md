@@ -58,11 +58,21 @@ The paper titled *Non-gaussianity of the critical 3d Ising model* computes a fou
 | [Panis, 2406.15243v2](https://arxiv.org/abs/2406.15243v2), revised 2025-11-27 | Constructs the FK-Ising incipient infinite-cluster measure in \(d\geq3\) as a limit conditioned on \(0\leftrightarrow x\), using random-current mixing. Its susceptibility asymptotic requires \(d>4\). | The cluster construction applies in three dimensions, but is a conditioned infinite-distance lattice limit, not the requested magnetization-field scaling limit. |
 | [Duminil-Copin–Markar–Panis–Slade, 2605.21438v2](https://arxiv.org/abs/2605.21438v2), 2026-05-21 | Random-walk approach to mean-field behavior under explicit assumptions; model applications are above their upper critical dimensions. | An abstract formulation on \(\mathbb Z^d\), \(d>2\), does not verify those assumptions for nearest-neighbor three-dimensional Ising. |
 | [Ghosh–Zheng, 2608.06497v1](https://arxiv.org/abs/2608.06497v1) | Bootstrap constraints on continuum CFT data. | No identified exact-model probability-law convergence theorem. See the [input status](../input/current-status.md). |
+| [Panis, 2608.24868v1](https://arxiv.org/abs/2608.24868v1), 2026-08-25 | Near-critical mass scaling: Theorem 1.1 requires \(d>4\); Theorem 1.2 treats \(d=4\). | Proposition 3.11 applies in \(d\ge2\), but does not itself extend the mass theorem to dimension three. |
 | [Ibañez–Tissier–De Polsi, 2608.25103v1](https://arxiv.org/abs/2608.25103v1) | Conformal Ward identity in a derivative-expansion approximation. | Approximation control of that identity does not establish the target's lattice limit. |
 
 A further result deserves an explicit assumption audit because its title claims certified three-dimensional exponents. Seer Kai's [2026 EPJB article](https://link.springer.com/article/10.1140/epjb/s10051-025-01109-8) exposes appendices despite the subscription restriction on its main text. Appendix A starts with CFT crossing/unitarity and truncation certificates. Appendix B postulates Gevrey bounds and Borel analyticity. Appendix C uses periodic finite lattices, assumed finite-size scaling forms, and concentration bounds with failure probability. These accessible arguments do not derive the exact nearest-neighbor critical free-state exponent or identify its continuum limit. The article's [linked author release](https://www.researchgate.net/publication/397730833_Certified_Three_Dimensional_Ising_Critical_Exponents?channel=doi&linkId=691ce7be1bb5f2388c21c365&showFulltext=true) reports `CB_DEMO=1`, `MC_MODE: surrogate`, and `ACCEPT_STRICT: 0` in its public release notes. The release was not executed. This evidence does not justify using the claimed intervals as proved premises for this unit.
 
 ## Mechanism worth pursuing
+
+The [archived mass-scaling source](../input/arxiv/2608.24868v1/source/HighdimIsingExtMagv3.tex), Proposition 3.11, bounds a backbone kernel's coupling derivative from above by backbone weight whose explored edge set contains that edge. This is a one-sided bound, not an absolute derivative estimate. Our direct substitution of \(G(x)\le C(1+|x|)^{-p}\), \(1<p<3/2\), into its folded-current proof gives bulk and boundary majorants of order \(n^{3-2p}\). The core majorant is
+
+\[
+n^{-p}\sum_{|x|\le\varepsilon n}G(x)
+\le C\varepsilon^{3-p}n^{3-2p}.
+\]
+
+A fixed \(\varepsilon\) therefore no longer makes that bound uniformly small. This diagnoses the unchanged proof's limitation, not divergence of the actual observable. The power loss disappears at \(p=3/2\), but the source still supplies no three-dimensional mass theorem. The research lead and an independent reviewer checked these scopes and substitutions against the complete source; its [archive metadata](../input/arxiv/2608.24868v1/metadata.json) records the verified version and checksums.
 
 The reflected-current inequality behind Theorem 1.3 improves the deterministic Simon–Lieb boundary test by applying it to a random set produced from a reflected current. This identifies a concrete source of added information: geometry-dependent sets can retain connectivity information that a box boundary discards. A useful next question is whether a related construction can lower-bound the normalized four-point connectivity event across a macroscopic annulus. The existing two-point inequality alone does not do so.
 
