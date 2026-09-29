@@ -1,6 +1,6 @@
 # 13. Non-Gaussian conformal scaling limit of critical 3D Ising
 
-[Main comparison table](../hep-th-open-problems-significance-2026-09-28.md#problem-13) · [Review record](../a-grade-review-2026-09-29.md)
+[Main comparison table](https://github.com/chimingchang/theoretical-physics-research-atlas/blob/d0c8131eb9f51453042d264498160cf9bb410486/research/hep-th-open-problems-significance-2026-09-28.md#problem-13) · [Review record](https://github.com/chimingchang/theoretical-physics-research-atlas/blob/d0c8131eb9f51453042d264498160cf9bb410486/research/a-grade-review-2026-09-29.md)
 
 Stable problem ID: 13. Reviewed 2026-09-29. **Well-posedness: Repaired. Precision: A. Open status: Supported open.**
 
