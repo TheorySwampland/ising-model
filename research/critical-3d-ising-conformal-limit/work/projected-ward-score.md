@@ -1,6 +1,8 @@
 # Projected Ward score
 
-Status: a proved ultraviolet bound and conditional convergence theorem, followed by an exact identification of the remaining Ward obstruction. No arbitrary rotation or special-conformal symmetry is proved. Derived 2026-09-29 for the spin score in [the lattice Ward note](lattice-ward-route.md).
+Status: a proved ultraviolet bound and conditional convergence theorem, followed by an exact identification of the Ward obstruction. These estimates alone establish neither arbitrary rotation nor special-conformal symmetry. Derived 2026-09-29 for the spin score in [the lattice Ward note](lattice-ward-route.md).
+
+Later update: the [all-order rotation theorem](higher-rotation-bootstrap.md) supplies projected rotational-score cancellation under full nonzero pure-power covariance convergence, without assuming a unique field-law limit. The corollary below uses that theorem and the original strong norm limit. Special-conformal score cancellation remains unproved.
 
 ## Result
 
@@ -319,7 +321,7 @@ q(z)=-\operatorname{div}(Jz\,p(z))
 \int |(Jz)\cdot\nabla\log p(z)|^2p(z)\,dz.
 \]
 
-Thus the limiting quantity is the squared angular derivative of the smoothed log density. This is an explicit statistic of a selected block-spin vector, but estimating it by zero still requires the missing continuous rotational response.
+Thus the limiting quantity is the squared angular derivative of the smoothed log density. This formula alone does not make that derivative vanish; the rotational corollary below supplies this conclusion under its additional covariance hypothesis.
 
 ## Scope of the bound
 
@@ -349,6 +351,66 @@ Increasing the noise gives a data-processing inequality:
 \(\mathcal I_{a,\eta_2}\le\mathcal I_{a,\eta_1}\) when \(\eta_2\ge\eta_1\).
 Indeed \(Z_{\eta_2}\) can be obtained by adding independent Gaussian noise to \(Z_{\eta_1}\), and conditional expectation contracts the \(L^2\) norm of the score. Large noise can therefore hide the response. In the limiting formula, \(\mathcal I_\eta\le\eta^{-2}\mathbb E|U|^2\) tends to zero as \(\eta\to\infty\) even without symmetry. A test with \(\eta=\eta(a)\to\infty\) would be insufficient.
 
+## Rotational corollary under covariance convergence
+
+Use the exact critical free state and fix \(c>0\), \(\Delta\in(1/2,1)\). Assume only that the pure-power fields \(\Phi_a(f)=c a^{3-\Delta}\sum_x\sigma_xf(ax)\) have a finite nonzero full covariance limit:
+
+\[
+\mathbb E[\Phi_a(f)\Phi_a(g)]\longrightarrow Q(f,g)
+\quad\text{for every real }f,g\in\mathcal S(\mathbb R^3),
+\qquad Q\ne0.
+\tag{17}
+\]
+
+Fix a finite list \(f_1,\ldots,f_m\in C_c^\infty\), a noise scale \(\eta>0\), and a genuine rotation vector field \(v_{\rm rot}(x)=\Omega(x-x_0)\), where \(\Omega\) is a fixed real skew matrix and \(x_0\) is fixed. Choose \(v\in C_c^\infty\) equal to \(v_{\rm rot}\) on an open neighborhood of the union of the probe supports. The probes may overlap or be linearly dependent. Define \(p_a,q_a,\mathcal I_{a,\eta}\) using this cutoff as in (2). Then
+
+\[
+\boxed{\qquad
+\frac{q_a}{\sqrt{p_a}}\longrightarrow0
+\quad\text{strongly in }L^2(\mathbb R^m),
+\qquad
+\mathcal I_{a,\eta}\longrightarrow0.
+\qquad}
+\tag{18}
+\]
+
+**Proof.** The [homogeneous covariance bridge](homogeneous-spectral-density.md) and [mirror radiality](mirror-radiality.md) identify \(Q\) with the global contact-free covariance \(A|x-y|^{-2\Delta}\), for some \(A>0\). The one-test bound in [the compactness theorem](compactness-route.md) gives tightness of the pure-power field family and uniform moments of every fixed Schwartz smear. Every sequence \(a_k\downarrow0\) therefore has a law-convergent subsequence with convergence of all mixed moments. Every such tangent \(\Phi\) has the same Riesz covariance and inherits the polynomial mirror positivity and pairing bound. The all-order rotation theorem makes its entire law rotationally invariant; inherited translations allow the center \(x_0\).
+
+The smooth extension of \(A_a^Tf_j\), formed using the central differences before lattice restriction, differs from \(T_vf_j\) by \(O(a^2)\) in every Schwartz seminorm, on a common compact support. The common variance bound and pairing inequality consequently give \(\|\Phi_a(A_a^Tf_j-T_vf_j)\|_{L^4}=O(a^2)\). Along the extracted subsequence,
+
+\[
+(X_a,U_a)\Rightarrow(X,U),\qquad
+X=(\Phi(f_j))_j,\quad U=(\Phi(T_vf_j))_j,
+\qquad
+\sup_{0<a<a_0}\mathbb E\bigl(|X_a|^4+|U_a|^4\bigr)<\infty
+\quad\text{for some }a_0>0.
+\]
+
+Because the cutoff equals the rotation near every probe support, \(T_vf_j=-v_{\rm rot}\cdot\nabla f_j\) everywhere. Let \(\rho_t(x)=x_0+e^{t\Omega}(x-x_0)\), and set \(X(t)=(\Phi(f_j\circ\rho_{-t}))_j\). Rotation invariance gives \(X(t)\stackrel{\rm law}=X\), while Schwartz differentiability and the covariance bound give \(X'(0)=U\) in \(L^2\). The bounded first and second derivatives of the Gaussian density justify differentiation under expectation. Thus the limiting numerator in (11) satisfies
+
+\[
+q(z)=\left.\frac{d}{dt}\mathbb E\varphi_\eta(z-X(t))\right|_{t=0}=0.
+\]
+
+The tail passage in the strong norm theorem is uniform even though different subsequences may have different limiting densities. Indeed, its estimate (10) and the displayed fourth-moment bound imply
+
+\[
+\begin{aligned}
+\int_{|z|>R}\frac{\bar q_a(z)^2}{p_a(z)}\,dz
+&\le\eta^{-2}\left(
+\mathbb E[|U_a|^2;\ |X_a|>R/2]
++\mathbb E|U_a|^2\,
+\mathbb E[|G|^2;\ |G|>R/(2\eta)]\right)\\
+&\le C_\eta\left(R^{-2}
++\mathbb E[|G|^2;\ |G|>R/(2\eta)]\right).
+\end{aligned}
+\tag{19}
+\]
+
+The first tail uses Cauchy–Schwarz and \(\mathbb P(|X_a|>R/2)\le16R^{-4}\mathbb E|X_a|^4\). The right side of (19) tends to zero uniformly over all sufficiently small meshes. The difference between the true weighted score and this main term has full \(L^2\) norm at most \(C_{\eta,f,v,c}a^{3-2\Delta}\), by (5), and also tends to zero. Hence (11) proves (18) along every extracted subsequence. If the full-family norm stayed bounded away from zero on some mesh sequence, extracting such a subsequence would contradict this conclusion. This proves (18) without uniqueness of the field law, its higher moments, or the observation density.
+
+Equation (15) now also gives every polynomial inserted rotational cancellation for the same fixed probe family. The cutoff may be chosen separately for each family; its exact irrelevance outside a neighborhood of these supports was proved after (2). This is no assertion of cancellation for probes outside that rotation patch. The noise level and number of probes stay fixed before \(a\downarrow0\); no bound uniform as \(\eta\downarrow0\) or as the probe dimension grows is claimed. Neither a global raw-score estimate nor a special-conformal Ward identity follows from this corollary.
+
 ## Cancellation available now
 
 There are restricted cancellations requiring no unknown continuous symmetry.
@@ -356,12 +418,14 @@ There are restricted cancellations requiring no unknown continuous symmetry.
 * If a lattice reflection leaves every probe \(f_j\) unchanged and sends \(A_a\) to \(-A_a\), the free state's reflection symmetry makes \(X_a\) even and \(W_a\) odd under that reflection. Then \(q_a(z)=0\) for every \(z\), exactly at each mesh. For example, use the \(1\)-\(2\) rotation generator with a radial compact cutoff, reflect the first coordinate, and take all probes even in that coordinate. Such probe families cannot test general rotational covariance.
 * Conditional on the proposed field limit, the already established translation invariance makes (13) hold for translation generators with arbitrary compact probes. Conditional on the full pure-power limit, the exact scaling identity likewise gives dilation Ward identities. Equation (11) then proves projected-score cancellation for those generators. These are consequences of the [previous symmetry reduction](symmetry-reduction.md), not evidence for the missing generators.
 
-No argument here proves (13) for arbitrary rotation or special-conformal probes. In particular, positivity, spin reversal, cubic symmetry, uniform moment bounds, and the finite bound (8) do not supply the needed divergence cancellation in \(j(z)=\mathbb E[U\varphi_\eta(z-X)]\).
+The original norm estimates did not prove (13) for arbitrary rotation or special-conformal probes. The corollary above now supplies its rotational divergence cancellation under (17), using the additional all-order rotation theorem. Positivity, spin reversal, cubic symmetry, uniform moment bounds, and the finite bound (8) alone still do not supply that cancellation. The special-conformal instance of (13) remains unproved.
 
 ## Remaining estimate and review
 
-The remaining quantitative target is \(\mathcal I_{a,\eta}\to0\) for one fixed \(\eta>0\), for every finite list of compactly supported smooth probes and each missing generator, with the cutoff chosen separately outside each list's support. A useful next argument must exploit a cancellation absent from the norm estimate (8). Proving only boundedness, or verifying a probe family whose projected score vanishes by a lattice reflection, is insufficient.
+Under the full covariance hypothesis (17), the rotational target is now settled by (18). The remaining special-conformal target is \(\mathcal I_{a,\eta}\to0\) for one fixed \(\eta>0\), for every finite list of compactly supported smooth probes, with the cutoff chosen separately outside each list's support. Without (17), the new rotational conclusion is not asserted for arbitrary existing tangents. Proving only boundedness, or verifying a probe family whose projected score vanishes by a lattice reflection, remains insufficient for the missing symmetry.
 
-The proved advance is the uniform ultraviolet control and the strong norm limit (11). They show that the projected quantity remains finite and detects precisely the unresolved Ward response. The equivalence (13)–(15) should not be counted as a proof of any part of that missing response.
+The original advance is the uniform ultraviolet control and the strong norm limit (11). They show that the projected quantity remains finite and detects the Ward response. The rotational corollary combines that theorem with a separately proved symmetry mechanism; the equivalence (13)–(15) alone does not prove the missing special-conformal response.
 
 Independent agents checked the exact Gaussian sign, the skew-symmetry improvement in (5), Gaussian orthogonality in (8), the tail argument in (9), and the Fourier/polynomial equivalence. All displayed calculations are analytic; no numerical tolerance is used as evidence.
+
+The later rotational corollary (17)–(19) passed complete written reviews by the research lead and compactness reviewer after certification of the all-order rotation theorem. Checks covered the covariance-only hypothesis, generator sign and approximation, the cutoff scope, uniform weighted tails, and full-family strong convergence without a unique limiting observation density. The fixed noise and probe dimensions, and the absence of any special-conformal conclusion, remain explicit.
