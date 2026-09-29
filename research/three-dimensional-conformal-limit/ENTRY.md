@@ -20,7 +20,7 @@
 
 * 资源：工作目录为 `research/three-dimensional-conformal-limit/`，初始材料位于 `input/`；系统临时目录可用于临时计算。
 * 权限：允许联网检索文献、获取原始来源、下载并使用研究需要的工具和依赖。允许在本单元及系统临时目录写入文件；Git 提交仅包含本单元改动，并兼顾并行任务。其他研究单元作为只读输入。
-* 工具：按问题需要选用符号、数值或其他研究工具；Python 依赖由 `uv` 管理，以 `uv run` 执行。
+* 工具：可选用 Wolfram Language 检查共形变换、微分恒等式和有限阶展开，SageMath 检查有限图上的精确关系；本机入口见 `$HOME/Project/math-tool.md`。工具按研究需要自主选择；Python 依赖由 `uv` 管理，以 `uv run` 执行。
 
 ## 问题界定
 
