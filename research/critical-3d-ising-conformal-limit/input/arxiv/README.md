@@ -4,6 +4,7 @@
 
 | 版本 | 版本日期 | 文献 | 本地输入 |
 | --- | --- | --- | --- |
+| [1112.0098v3](https://arxiv.org/abs/1112.0098v3) | 2013-02-03 | The fast track to Löwner’s theorem | [HTML](1112.0098v3/paper.html) · [版本页](1112.0098v3/abs.html) · [元数据](1112.0098v3/metadata.json)；仅保存 HTML 与版本页，未记录为已下载 PDF 或源码 |
 | [1206.2039v2](https://arxiv.org/abs/1206.2039v2) | 2013-06-17 | Reflection Positivity and Conformal Symmetry | [HTML](1206.2039v2/paper.html) · [版本页](1206.2039v2/abs.html) · [元数据](1206.2039v2/metadata.json)；源码端点返回 HTTP 406，未记录为已下载 |
 | [1311.1937v1](https://arxiv.org/abs/1311.1937v1) | 2013-11-08 | Random Currents and Continuity of Ising Model's Spontaneous Magnetization | [TeX](1311.1937v1/source/Ising3d_nov4.tex) · [原始包](1311.1937v1/source.tar.gz) · [元数据](1311.1937v1/metadata.json) |
 | [1311.1937v3](https://arxiv.org/abs/1311.1937v3) | 2014-06-29 | Random Currents and Continuity of Ising Model's Spontaneous Magnetization | [TeX](1311.1937v3/source/main.tex) · [原始包](1311.1937v3/source.tex.gz) · [元数据](1311.1937v3/metadata.json) |
