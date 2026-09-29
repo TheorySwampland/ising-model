@@ -1,8 +1,8 @@
 # Thermal response route
 
-**Source correction, 2026-09-29.** The [cumulant monotonicity audit](cumulant-monotonicity-audit.md) verifies a counterexample to an auxiliary lemma used in the cited CJN proof. It does not disprove their main monotonicity assertion. Until an independent replacement is established, the weighted inequality and the conclusions using it below are conditional on fourth-cumulant coupling monotonicity, denoted (CM4). The cluster identities, diagonal Hessian identity, energy variance bound, and one-edge response formulas remain independent of that assumption.
+**Source correction and repair, 2026-09-29.** The [cumulant monotonicity audit](cumulant-monotonicity-audit.md) verifies a counterexample to an auxiliary lemma used in the cited CJN proof. It does not disprove their main monotonicity assertion. A separate [current Hessian proof](current-hessian-bound.md) now restores the weighted inequality and its energy consequences without that assertion. Only the weaker-coupling fourth-defect comparison (2), its Gaussian-transfer consequence, and the auxiliary comparison (19) remain conditional on fourth-cumulant coupling monotonicity, denoted (CM4).
 
-Under (CM4) and a two-point power law with \(1<p<3/2\), this note bounds the response of a squared macroscopic spin average to a local energy perturbation by its fourth-cumulant defect. A hypothetical Gaussian bulk limit would then force this normalized thermal response to vanish, excluding a nonzero Gaussian Wick-square identification at this normalization. No positive response lower limit, non-Gaussianity, or canonical exponent is proved. The exact target remains [the specified critical free state](../input/problem.md). Written 2026-09-29; its fifth-pass source status is corrected here.
+Under a two-point power law with \(1<p<3/2\), this note bounds the response of a squared macroscopic spin average to a local energy perturbation by its fourth-cumulant defect. A hypothetical Gaussian bulk limit would then force this normalized thermal response to vanish, excluding a nonzero Gaussian Wick-square identification at this normalization. No positive response lower limit, non-Gaussianity, or canonical exponent is proved. The exact target remains [the specified critical free state](../input/problem.md). Written 2026-09-29; its fifth-pass proof is corrected here.
 
 ## Source and monotonicity
 
@@ -25,7 +25,7 @@ The geometric ingredient below is stated directly in [Aizenman–Duminil-Copin, 
 
 ## Finite-graph weighted inequality
 
-Consider a finite zero-field Ising graph with couplings \(K_e\ge0\), and assume (CM4) at every coupling configuration below \(K\). Let
+Consider a finite zero-field Ising graph with couplings \(K_e\ge0\). Let
 \[
 M=\sum_x f_x\sigma_x,\qquad f_x\ge0,\qquad
 \chi_f=\mathbb E[M^2],\qquad U=-\kappa_4(M),\qquad
@@ -101,19 +101,14 @@ Let \(R_e=\partial_{K_e}\chi_f\). For \(e=\{u,v\}\), differentiation and the def
 R_e=2F_uF_v-D_e,
 \qquad D_e=-\kappa_4(M,M,\sigma_u,\sigma_v)\ge0.
 \]
-Nonnegative \(f\) and (1) imply \(\partial_{K_d}D_e\ge0\). The ordinary four-point upper bound gives, for \(d=\{k,l\}\),
-\[
-0\le\partial_{K_d}F_u
-\le F_kG(u,l)+F_lG(u,k).
-\]
-Consequently, at every coupling configuration below the original one,
+The [direct current proof](current-hessian-bound.md#hessian-bound), equations (11)–(13), bounds the mixed derivative by eight positive chains of two-point functions. It first differentiates an exact current-component expansion, then bounds the surviving terms using switching and GKS. Summing its bound against \(f_xf_y\) and applying GKS at every coupling configuration below the original one gives
 \[
 \partial_{K_d}\partial_{K_e}\chi_f\le2M_0^2S_{ed},
 \qquad
 \partial_{K_e}^2\chi_f=-2G(u,v)R_e\le0.
 \tag{7}
 \]
-Here GKS bounds all intermediate profiles and correlations by their original values. The second identity follows directly by differentiating the covariance with the binary variable \(\sigma_u\sigma_v\). It is essential: the diagonal terms will not contribute a dilution error of order \(s\).
+Here GKS bounds all intermediate profiles and correlations by their original values. No sign for \(\partial_{K_d}D_e\) is used. The second identity follows directly by differentiating the covariance with the binary variable \(\sigma_u\sigma_v\). It is essential: the diagonal terms will not contribute a dilution error of order \(s\).
 
 For a fixed cluster \(C\), take independent Bernoulli variables \(\xi_e\) of parameter \(s\in[0,1]\), and reduce the couplings by
 \[
@@ -243,7 +238,7 @@ The response is nonnegative. Combining the first identity with the four-point up
 \]
 This is not a lower bound. Equivalently, switching expresses the response as the sum of the two crossed Wick products multiplied by the respective probabilities that their sourced-current clusters do not connect. Avoidance forces both currents to vanish on \(e\); its conditional probability is at most \(\operatorname{sech}^2K\).
 
-Finite energy cannot by itself give a positive fraction of the Wick products as a lower bound. On the induced nearest-neighbor star with center \(u=0\) and leaves \(x=e_1,y=-e_1,v=e_2\), all three couplings equal \(K\), the three bond variables are independent with mean \(t\). Consequently \(\operatorname{Cov}(\sigma_x\sigma_y,\sigma_u\sigma_v)=0\), whereas both crossed Wick products equal \(t^3>0\); the fourth cumulant cancels their sum exactly. This finite graph is not the full critical lattice. It isolates the invalid inference from local finite energy and positivity alone. The direct bound (12) uses additional cluster geometry and the cumulant monotonicity theorem, but still does not supply a limiting response lower bound.
+Finite energy cannot by itself give a positive fraction of the Wick products as a lower bound. On the induced nearest-neighbor star with center \(u=0\) and leaves \(x=e_1,y=-e_1,v=e_2\), all three couplings equal \(K\), the three bond variables are independent with mean \(t\). Consequently \(\operatorname{Cov}(\sigma_x\sigma_y,\sigma_u\sigma_v)=0\), whereas both crossed Wick products equal \(t^3>0\); the fourth cumulant cancels their sum exactly. This finite graph is not the full critical lattice. It isolates the invalid inference from local finite energy and positivity alone. The direct bound (12) uses additional cluster geometry and the current Hessian bound, but still does not supply a limiting response lower bound.
 
 ## Relation to the earlier thermal inequality
 
@@ -256,7 +251,7 @@ Finite energy cannot by itself give a positive fraction of the Wick products as 
 \]
 where \(|J|=\sum_xJ_{0x}\), \(B=\sum_xG_\beta(x)^2\), and \(\overline u_4=\sum_{x,y,z}U_{4,\beta}(0,x,y,z)\). The page was visually checked against the original PDF. The authors describe its proof as an adaptation of their earlier random-dilution argument. Equation (3) supplies a localized finite-free analogue with its own proof; no substitution of a finite cutoff into (18) is assumed.
 
-A different elementary auxiliary-coupling argument gives a useful comparison away from the critical boundary. On a chosen finite set of varied edges, let \(0<K_e<L_e\), with all other couplings unchanged between the base and comparison models. Mix an auxiliary coupling taking values \(0,L_e\) with weights \(\sinh(L_e-K_e),\sinh K_e\). The identity
+A different auxiliary-coupling argument, conditional on (CM4), gives a comparison away from the critical boundary. On a chosen finite set of varied edges, let \(0<K_e<L_e\), with all other couplings unchanged between the base and comparison models. Mix an auxiliary coupling taking values \(0,L_e\) with weights \(\sinh(L_e-K_e),\sinh K_e\). The identity
 \[
 \sinh(L_e-K_e)+\sinh K_e\,e^{L_es}
 =\sinh L_e\,e^{K_es},\qquad s=\pm1,
@@ -279,7 +274,7 @@ The noise term in (19) diverges as \((L_e-K_e)^{-1}\). Thus this comparison requ
 
 ## Remaining implication
 
-Under (CM4), for \(1<p<3/2\), (12) turns any positive normalized local-energy response into a strict fourth-cumulant lower bound, and Gaussian spin convergence forces that response to vanish. Neither the sign of the response nor translation invariance upgrades it to a nonzero lower limit. Its vanishing is not intrinsically inconsistent with a critical Ising scaling limit; the leading thermal observable may require a different normalization. Establishing a positive response at the Wick-square normalization would be additional mathematical content, rather than a consequence of Gaussian bulk moments. The source-independent repair of the weighted bound is a separate outstanding task.
+For \(1<p<3/2\), (12) turns any positive normalized local-energy response into a strict fourth-cumulant lower bound, and Gaussian spin convergence forces that response to vanish. Neither the sign of the response nor translation invariance upgrades it to a nonzero lower limit. Its vanishing is not intrinsically inconsistent with a critical Ising scaling limit; the leading thermal observable may require a different normalization. Establishing a positive response at the Wick-square normalization would be additional mathematical content, rather than a consequence of Gaussian bulk moments. The [adaptive dilution theorem](thermal-stability.md) further removes the profile-ratio requirement in (3), but transferring a near-critical defect back to criticality still needs an unproved comparison.
 
 No thermal identity obtained here forces the canonical exponent \(p=1\). Even the Gaussian operator resolvent identity \(-\partial_s C_s=C_s^2\) holds algebraically for every family \(\widehat C_s(k)=(A^{-1}|k|^{3-p}+s)^{-1}\), with \(A>0\). Identifying such a perturbation with the actual Ising thermal path, and transferring a uniform near-critical mass gap, would require further estimates; the fixed-critical target provides neither. The full non-Gaussian conformal-limit problem remains unresolved in this investigation.
 
@@ -287,4 +282,4 @@ No thermal identity obtained here forces the canonical exponent \(p=1\). Even th
 
 The weighted inequality and its proof were independently checked by the `critical_weighted_audit` reviewer, with a separate `interpolation_check` audit of the Hessian, diagonal sign, Bernoulli interpolation, and constants. The research lead independently reviewed the full written note, including repeated labels, the finite-free comparison, scaling normalization, uniform integrability, endpoint logarithm, and auxiliary-coupling formula. The lead also verified the locally archived CJN theorem and ADC double-visit bound against their source files, and checked the CJN archive metadata and extracted members against the original archive. These checks support the stated conditional thermal-response result; none supplies the missing positive limiting response or resolves non-Gaussianity.
 
-The sixth-pass audit changes the scope of that review record: checking the cited CJN statement and the deductions from it did not certify its combinatorial proof. The false auxiliary lemma is now independently verified, and every use of its unverified fourth-order monotonicity consequence is explicitly conditional on (CM4).
+The sixth-pass audit changes the scope of that review record: checking the cited CJN statement and the deductions from it did not certify its combinatorial proof. The false auxiliary lemma is now independently verified. Two independent reviewers and the research lead subsequently checked the replacement current Hessian proof, including component differentiation, overlapping labels, zero couplings, and the unchanged constant in (7). The weighted theorem and its energy consequences therefore have an independent proof. Every remaining use of fourth-order coupling monotonicity, in (2) and (19), is explicitly conditional on (CM4).

@@ -50,23 +50,23 @@ There is no partition overcount in this specialization. For \(n=1\), the two emp
 
 In the original induction, two incident edges in the same class can be suppressed to one edge. Here suppressing \(ua,av\) produces an edge \(uv\). The old restriction involving \(ua\) then involves this new distinguished edge, which is excluded by the induction hypothesis. Suppressing both two-edge paths recovers the excluded parallel-edge example already discussed in CJN's Remark 3. The degree-two subdivisions make the restrictions admissible in the original graph, so the exclusion does not repair the written assertion.
 
-The counterexample concerns \(k=2\), the order needed for the weighted thermal proof. It cannot be dismissed as a problem only at higher cumulant order. An independent fourth-order proof, or a weaker sufficient Hessian estimate, would still restore the relevant deductions.
+The counterexample concerns \(k=2\), the order originally used in the weighted thermal proof. It cannot be dismissed as a problem only at higher cumulant order. The separate [current Hessian proof](current-hessian-bound.md) supplies the weaker estimate needed for that argument, as recorded below.
 
 ## Dependency correction
 
-The following parts of [thermal-response-route.md](thermal-response-route.md) use the disputed monotonicity input and are now conditional:
+The following parts of [thermal-response-route.md](thermal-response-route.md) still use the disputed monotonicity input and remain conditional:
 
 * Fourth-defect domination under weaker deterministic couplings, equation (2), and the resulting Gaussian transfer.
-* The upper bound on the mixed coupling Hessian in equation (7), and hence the weighted inequalities (3), (8), and (9).
-* The normalized response estimate (12), the Gaussian response conclusion (13), and the second-chaos and Wick-square exclusions derived from it.
 * The auxiliary-coupling comparison (19), whose total-cumulance step requires domination of the fourth defect by that at the upper couplings.
 
-Their algebraic derivations remain useful as implications from the specified monotonicity or Hessian hypothesis. The previous reviews checked those derivations and the cited theorem statement; they did not certify the theorem's combinatorial proof. That difference is material.
+Their algebraic derivations remain useful as implications from the specified monotonicity hypothesis. The previous reviews checked those derivations and the cited theorem statement; they did not certify the theorem's combinatorial proof. That difference is material.
+
+The mixed Hessian bound in equation (7), weighted inequalities (3), (8), (9), normalized response estimate (12), Gaussian response conclusion (13), and its second-chaos and Wick-square consequences were initially qualified in commit 04fac79. The independently reviewed [current-component proof](current-hessian-bound.md) now restores them without cumulant monotonicity and with their original constants. It proves an upper Hessian bound, not the sign of a fourth-cumulant derivative. The [adaptive dilution theorem](thermal-stability.md) uses the same valid bound.
 
 The following inputs and deductions in that note survive independently: the current cluster-loss identity, one- and two-visit estimates, GKS and the ordinary fourth-point upper bound, the nonpositive diagonal coupling Hessian, energy second-moment bounds, exact one-edge tilt formulas, the local response upper bound, and the separately sourced Aizenman–Fernández thermal inequality. The last is retained only in its original stated scope, without an unproved weighted localization.
 
 The fixed local odd projection, FK covariance-deficit coupling, local deletion/star comparison, FK sprinkling bound, and covariance-gradient rotation reduction do not use CJN coupling monotonicity. The earlier Lee–Yang product and boundary-magnetization bounds also do not require this import. No unconditional result outside the dependency list is withdrawn by this audit.
 
-## Verification and next task
+## Verification and remaining task
 
-The research lead checked the original CJN partition definition and induction step, read the new primary appendix, and ran the exhaustive checker with `uv run`. An earlier independent source investigator had obtained the same enumeration; the primary appendix was also inspected independently in this pass. The actual monotonicity assertion remains unresolved here. The immediate repair target is a source-independent upper bound on the mixed coupling Hessian, with the spatial factors required by the weighted dilution proof, or an independent proof of the required fourth-order monotonicity.
+The research lead checked the original CJN partition definition and induction step, read the new primary appendix, and ran the exhaustive checker with `uv run`. An earlier independent source investigator had obtained the same enumeration; the primary appendix was also inspected independently in this pass. The replacement Hessian proof received two full independent reviews and a complete lead review. The actual monotonicity assertion remains unresolved here; neither the source correction nor the narrower repair settles it.
