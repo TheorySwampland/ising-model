@@ -46,6 +46,8 @@ G(x)\leq C(1+|x|_\infty)^{-2\Delta}.
 
 Only boundedness of this single smeared variance was needed, together with the lattice inequalities. In particular, (1) does not require pointwise convergence of rescaled lattice correlations.
 
+In fact law convergence alone is enough to supply this bounded variance for these Ising fields. The [compactness route](compactness-route.md#one-test-compactness-criterion) proves, by the pairing inequality and Paley–Zygmund, that scalar tightness of a nonnegative smeared field implies bounded second moments. Its block argument then controls every Schwartz test. Thus the obstruction below also rules out mere law convergence at a pure-power exponent greater than \(3/4\), even if moment convergence is not separately required. The exact axial-amplitude conclusion later still uses the target's specified separated covariance.
+
 ## Bubble obstruction
 
 If \(\Delta>3/4\), the upper bound (1) gives

@@ -219,6 +219,16 @@ For every integer \(n\ge0\),
 
 These are distinct probability laws with identical moments. Independently multiplying by a fair sign gives distinct symmetric laws with identical moments. Multiplying each scalar by the constant function \(1\) gives random tempered distributions with identical moment hierarchies. Alternating two such laws gives convergence of every moment but no convergence in law. This is not an Ising counterexample: additional uniform Gaussian-type bounds can restore determinacy.
 
+For the exact Ising family, [the compactness argument](compactness-route.md) supplies such bounds and proves a further useful implication in the opposite direction: convergence in law already forces convergence of all the requested moments. To see the key step, choose the nonnegative compact test \(\psi\) used there, and write \(v_a=\mathbb E X_a(\psi)^2\). Wick domination and Paley–Zygmund give
+
+\[
+ \mathbb E X_a(\psi)^4\le3v_a^2,
+ \qquad
+ \mathbb P\{|X_a(\psi)|\ge\sqrt{v_a/2}\}\ge\frac1{12}
+\]
+
+whenever \(v_a>0\). Scalar tightness therefore forbids unbounded \(v_a\) along meshes tending to zero. The lattice block comparison then bounds every Schwartz envelope variance, and the higher Wick bounds give uniform integrability of every mixed moment. This argument applies along any law-convergent subsequence, with the same subsequence for every finite Schwartz tuple. Thus the preceding moment-indeterminacy example diagnoses a general logical shortcut, while it is specifically ruled out by the verified Ising structure.
+
 ### Clustering is not closed under arbitrary limits
 
 Even a simple Ising example demonstrates the need for a uniform estimate. On the one-dimensional nearest-neighbor zero-field chain at finite \(\beta\), the stationary spin process has mean zero and
@@ -239,4 +249,4 @@ This establishes regularity separately at each order. It supplies no uniform con
 
 ## Remaining requirement
 
-This audit establishes no limiting Ising law and no contradiction for the exact lattice model. Its main positive results are the domain consistency calculation, the explicit generalized Gaussian comparison, and the separation of moment, non-Gaussianity, and clustering obligations. A resolution still needs model-specific evidence for the full normalized scaling limit, its rotations and special conformal transformations, non-Gaussianity that survives scaling, and every OS hypothesis for that same limit.
+This audit establishes no limiting Ising law with the requested normalization and no contradiction for the exact lattice model. Its main positive results are the domain consistency calculation, the explicit generalized Gaussian comparison, and the separation of non-Gaussianity and clustering from covariance data. Independent review of [the compactness argument](compactness-route.md) also verifies that, for this Ising family, law convergence implies the requested moment convergence. A resolution still needs model-specific evidence for the full normalized scaling limit, its rotations and special conformal transformations, non-Gaussianity that survives scaling, and every OS hypothesis for that same limit.
