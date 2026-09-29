@@ -1,0 +1,335 @@
+\section{The free Majorana OPE and local primary spectrum}
+\label{app:majorana-correlator}
+
+This appendix gives two complementary descriptions of the free Majorana
+$\epsilon\times\epsilon$ OPE.  In the first subsection we evaluate the exact
+%Wick 
+correlator using Wick contraction and extract the OPE data used in the comparison with the
+numerical extremal solution.  The conformal block normalization is stated
+separately in \smref{app:majorana-block-convention}. % When several primaries share the same $(\Delta,\ell)$, the correlator determines only the total weight
+When there is a degeneracy in the spectrum the correlator determines only the total OPE coefficient
+$\sum_i f_{\epsilon\epsilon\mathcal O_i}^{\,2}$, not the multiplicity or the
+basis-dependent individual coefficients.  In the second subsection we use
+an independent character computation to remove descendants and null states
+and to list the complete bosonic local primary spectrum through $\Delta=10$.
+Together, the two descriptions determine which local sectors occur in this
+OPE and make the degeneracy at $(\Delta,\ell)=(8,4)$ explicit.
+
+\subsection{Exact correlator and OPE data}
+
+Let $\psi_\alpha$ be a two component Majorana fermion in three dimensions,
+with
+\begin{equation}
+  \Delta_\psi=1,
+  \qquad
+  \gamma^\mu\partial_\mu\psi=0,
+  \qquad
+  \epsilon=\psi^\alpha\psi_\alpha,
+  \qquad
+  \Delta_\epsilon=2.
+\end{equation}
+We normalize $\epsilon$ by
+\begin{equation}
+  \langle\epsilon(x)\epsilon(0)\rangle=|x|^{-4}
+\end{equation}
+and define
+\begin{equation}
+  \langle
+    \epsilon(x_1)\epsilon(x_2)\epsilon(x_3)\epsilon(x_4)
+  \rangle
+  =\frac{\mathcal G(u,v)}{x_{12}^4x_{34}^4},
+  \qquad
+  u=z\bar z,
+  \qquad
+  v=(1-z)(1-\bar z).
+\end{equation}
+
+\paragraph{Exact sector decomposition}
+
+In the $\epsilon\times\epsilon$ OPE, the Wick contractions are naturally
+organized by the number of uncontracted fermion fields.  Contracting two,
+one, or no fermion pairs between the two external bilinears produces
+contributions with, respectively, zero, two, or four uncontracted fermion
+fields, corresponding to the identity, two-fermion, and four-fermion
+sectors.  Accordingly,
+\begin{equation}
+  \mathcal G=1+\mathcal G_{\psi^2}+\mathcal G_{\psi^4}.
+  \label{eq:majorana-exact-sector-sum}
+\end{equation}
+A direct Pfaffian evaluation of the Wick contractions gives
+\begin{align}
+  \mathcal G_{\psi^2}(z,\bar z)
+  &=\frac{\sqrt u}{v^{3/2}}
+    \left[z+\bar z-2u-v^{3/2}(z+\bar z)\right],
+  \label{eq:majorana-exact-bilinear}\\
+  \mathcal G_{\psi^4}(z,\bar z)
+  &=\frac{u^2}{v^3}
+    \left[v^{3/2}-(1-z)\right]
+    \left[v^{3/2}-(1-\bar z)\right].
+  \label{eq:majorana-exact-quartic}
+\end{align}
+The identity in Eq.~\eqref{eq:majorana-exact-sector-sum} has squared OPE
+coefficient one.
+
+The leading lightcone term of the two-fermion sector is
+\begin{equation}
+  \mathcal G_{\psi^2}
+  =z^{1/2}\bar z^{3/2}
+    \left[(1-\bar z)^{-3/2}-1\right]+O(z^{3/2}).
+  \label{eq:majorana-bilinear-lightcone}
+\end{equation}
+Since every conserved current has twist one, comparison with
+Eq.~\eqref{eq:majorana-unit-lightcone-block} gives
+\begin{equation}
+  \bar z^{3/2}\left[(1-\bar z)^{-3/2}-1\right]
+  =\sum_{\substack{\ell\geq2\\ \ell\ \mathrm{even}}}
+    a_\ell^{(2)}k_{2\ell+1}(\bar z).
+  \label{eq:majorana-current-generating-identity}
+\end{equation}
+Expanding both sides about $\bar z=0$ and subtracting the lower spin blocks
+successively yields
+\begin{equation}
+  a_2^{(2)}=\frac32,
+  \qquad
+  a_4^{(2)}=\frac{35}{128},
+  \qquad
+  a_6^{(2)}=\frac{2079}{65536},
+  \qquad
+  a_8^{(2)}=\frac{6435}{2097152}.
+  \label{eq:majorana-current-weights}
+\end{equation}
+These are the exact squared OPE coefficients of $T,J_4,J_6,J_8$.
+
+Matching the OPE expansion of Eq.~\eqref{eq:majorana-exact-quartic} directly
+in the convention of Eq.~\eqref{eq:majorana-unit-lightcone-block} gives
+\begin{align}
+  \mathcal G_{\psi^4}
+  ={}&2g_{6,0}+\frac34g_{6,2}
+  +\frac{9}{88}g_{8,0}
+  +\frac{81}{154}g_{8,2}
+  +\frac{35}{192}g_{8,4}
+  \nonumber\\
+  &+\text{contributions from primaries with $\Delta\geq10$}.
+  \label{eq:majorana-quartic-unit-blocks}
+\end{align}
+
+\paragraph{Complete OPE data below dimension ten}
+
+Combining the two-fermion and four-fermion contributions gives
+Table~\ref{tab:majorana-exact-ope}.
+Every displayed number is the exact coefficient multiplying the unit-lightcone block, and hence is directly comparable with the FunBoot output in
+the same convention.
+\begin{table}[H]
+  \centering
+  \begin{tabular}{l c c c}
+    \toprule
+    sector & representative & $(\Delta,\ell)$
+      & $\displaystyle\sum_i f_{\epsilon\epsilon\mathcal O_i}^{\,2}$ \\
+    \midrule
+    $\psi^2$ & $T=J_2$ & $(3,2)$ & $3/2$ \\
+    $\psi^2$ & $J_4$ & $(5,4)$ & $35/128$ \\
+    $\psi^4$ & $\epsilon\Box\epsilon$ & $(6,0)$ & $2$ \\
+    $\psi^4$ & $\epsilon\,\partial\partial\epsilon$ & $(6,2)$ & $3/4$ \\
+    $\psi^2$ & $J_6$ & $(7,6)$ & $2079/65536$ \\
+    $\psi^4$ & $\epsilon\Box^2\epsilon$ & $(8,0)$ & $9/88$ \\
+    $\psi^4$ & $\epsilon\,\partial^2\Box\epsilon$ & $(8,2)$ & $81/154$ \\
+    $\psi^4$ & $\epsilon\,\partial^4\epsilon$ & $(8,4)$ & $35/192$ \\
+    $\psi^2$ & $J_8$ & $(9,8)$ & $6435/2097152$ \\
+    \bottomrule
+  \end{tabular}
+  \caption{Exact nonidentity OPE data in the free Majorana
+  $\epsilon\times\epsilon$ correlator for $\Delta<10$.  The final column is
+  the sum over all primaries with the displayed dimension and spin.}
+  \label{tab:majorana-exact-ope}
+\end{table}
+
+In particular, the coefficient $35/192$ at $(\Delta,\ell)=(8,4)$ is the sum of OPE coefficients of all the degenrate operators.
+%weight.
+The correlator alone does not determine how many primaries share
+these quantum numbers or how the weight is distributed among them.  The
+independent count in the next subsection resolves this multiplicity.
+Equation~\eqref{eq:majorana-exact-sector-sum} also shows that operators
+containing six or more fermion fields cannot occur in this OPE.
+
+\subsection{Local primary spectrum through dimension ten}
+\label{app:majorana-primary-counting}
+
+We now count local primaries independently of the correlator.  Since
+$\epsilon\times\epsilon$ is even under fermion parity, only operators with an
+even number of fermion fields are relevant.  The result below is complete in
+this bosonic sector through $\Delta=10$.  It also includes operators whose OPE
+coefficient in the particular $\epsilon\times\epsilon$ correlator vanishes.
+
+\paragraph{One fermion states and the Pauli gap}
+
+By the state-operator correspondence \cite{Simmons-Duffin:2016gjk}, a field
+inserted at the origin creates a state in radial quantization.  Let
+$\psi_\alpha$ be a two component Majorana spinor with $\Delta_\psi=1$.  At
+derivative level $n$, the independent components of
+\begin{equation}
+  \partial_{(\mu_1}\cdots\partial_{\mu_n)}\psi_\alpha
+\end{equation}
+are symmetric and traceless in their vector indices and obey the gamma trace
+condition.  The ordinary trace vanishes by $\partial^2\psi=0$, while the gamma
+trace vanishes by the Dirac equation.  The surviving representation has
+\begin{equation}
+  j_n=n+\frac12,
+  \qquad
+  \Delta_n=n+1,
+  \qquad
+  \dim(j_n)=2n+2.
+  \label{eq:majorana-modes}
+\end{equation}
+Thus level zero contains two states of spin $1/2$, while level one contains
+four states of spin $3/2$.  Here a one fermion state is an independent
+derivative component in radial quantization, not a momentum mode.
+
+Local products form exterior products of these states.  Fermi statistics
+allows each state to occur only once.  A product of four fermions must use
+both level zero states and at least two level one states, so
+\begin{equation}
+  \Delta_{\psi^4}\geq1+1+2+2=6.
+  \label{eq:majorana-pauli-gap}
+\end{equation}
+This filling argument gives the Pauli gap $\Delta_{\epsilon'}=6$.  The two
+states at this dimension form a scalar and an operator of spin two.
+
+\paragraph{Character construction}
+
+Introduce fugacities $q$, $z$, and $a$ for scaling dimension, the Cartan
+generator $J_3$ of $\operatorname{Spin}(3)$, and fermion number.  We use
+\begin{equation}
+  \chi_j(z)
+  =\operatorname{Tr}_{j}z^{J_3}
+  =\sum_{m=-j}^{j}z^m
+  =\frac{z^{j+\frac12}-z^{-j-\frac12}}
+  {z^{\frac12}-z^{-\frac12}},
+  \qquad
+  \chi_j(1)=2j+1.
+\end{equation}
+Equation~\eqref{eq:majorana-modes} gives the one fermion character
+\begin{align}
+  f(q,z)
+  &=\sum_{n=0}^{\infty}q^{n+1}\chi_{n+\frac12}(z)
+  \notag\\
+  &=\frac{1}{z^{\frac12}-z^{-\frac12}}
+  \left(\frac{qz}{1-qz}-\frac{q/z}{1-q/z}\right).
+  \label{eq:majorana-single-character}
+\end{align}
+The fermionic Fock space character is the plethystic exponential
+\cite{Benvenuti:2006qr},
+\begin{align}
+  Z(a,q,z)
+  &=\prod_{n=0}^{\infty}
+    \prod_{m=-n-\frac12}^{n+\frac12}
+    \left(1+a q^{n+1}z^m\right)
+  \notag\\
+  &=\exp\left[
+    \sum_{r=1}^{\infty}\frac{(-1)^{r+1}}{r}
+    a^r f(q^r,z^r)\right].
+  \label{eq:majorana-plethystic}
+\end{align}
+The coefficient
+\begin{equation}
+  F_{2k}(q,z)=[a^{2k}]Z(a,q,z)
+\end{equation}
+counts operators containing $2k$ fermion fields, including conformal
+descendants.  A generic primary has descendant character
+\begin{equation}
+  \mathcal D(q,z)
+  =\frac{1}{(1-q)(1-qz)(1-q/z)}.
+  \label{eq:majorana-descendants}
+\end{equation}
+Consequently, the signed primary numerator is
+\begin{equation}
+  \mathcal N_{2k}(q,z)
+  =F_{2k}(q,z)(1-q)(1-qz)(1-q/z).
+  \label{eq:majorana-primaries}
+\end{equation}
+At each power of $q$, decomposition into $\operatorname{Spin}(3)$ characters
+gives the primary multiplicities.  Negative terms represent null descendants
+of short multiplets.  In particular, a conserved current of spin $\ell$ and
+dimension $\ell+1$ contributes a negative term of spin $\ell-1$ at dimension
+$\ell+2$ for its vanishing divergence
+\cite{Dolan:2005wy,Henning:2017fpj}.
+
+\paragraph{Bilinear and higher fermion sectors}
+
+The exterior square of the one fermion character is
+\begin{equation}
+  F_2(q,z)
+  =\frac12\left[f(q,z)^2-f(q^2,z^2)\right].
+  \label{eq:majorana-bilinear-closed}
+\end{equation}
+Substitution into Eq.~\eqref{eq:majorana-primaries} gives
+\begin{equation}
+  \mathcal N_2(q,z)
+  =q^2\chi_0(z)
+  +\sum_{\substack{\ell\geq2\\ \ell\ \mathrm{even}}}
+   \left[q^{\ell+1}\chi_\ell(z)
+   -q^{\ell+2}\chi_{\ell-1}(z)\right].
+  \label{eq:majorana-bilinears}
+\end{equation}
+The scalar at dimension two is $\epsilon$.  The remaining positive terms are
+the conserved currents $J_\ell$ of even spin, and the negative terms are their
+null divergences.  There are no other bilinear primaries.
+
+For four fermions, expansion of $F_4=[a^4]Z$ gives the primary multiplicities
+shown in Table~\ref{tab:majorana-local-primary-count}.  The first six fermion
+operator fills both level zero states and all four level one states.  It is a
+scalar of dimension $2\cdot1+4\cdot2=10$.  No sector with eight or more
+fermions occurs by dimension ten.
+
+\begin{table}[H]
+  \centering
+  \begin{tabular}{c c l}
+    \toprule
+    sector & $\Delta$ & spin $\ell$ (multiplicity) \\
+    \midrule
+    $\psi^0$ & 0  & $0$ (identity) \\
+    \addlinespace
+    $\psi^2$ & 2  & $0$ ($\epsilon$) \\
+    $\psi^2$ & 3  & $2$ ($T=J_2$) \\
+    $\psi^2$ & 5  & $4$ ($J_4$) \\
+    $\psi^2$ & 7  & $6$ ($J_6$) \\
+    $\psi^2$ & 9  & $8$ ($J_8$) \\
+    \addlinespace
+    $\psi^4$ & 6  & $0,\ 2$ \\
+    $\psi^4$ & 7  & $2,\ 4$ \\
+    $\psi^4$ & 8  & $0,\ 2,\ 3,\ 4\ (2),\ 5$ \\
+    $\psi^4$ & 9  & $2,\ 3,\ 4,\ 5,\ 6\ (2)$ \\
+    $\psi^4$ & 10 & $0,\ 2\ (2),\ 4\ (3),\ 5\ (2),\ 6\ (3),
+                         \ 7\ (2),\ 8$ \\
+    \addlinespace
+    $\psi^6$ & 10 & $0$ \\
+    \bottomrule
+  \end{tabular}
+  \caption{Bosonic local conformal primaries in the free Majorana theory
+  through $\Delta=10$, organized by fermion number.  Parentheses denote
+  multiplicity.}
+  \label{tab:majorana-local-primary-count}
+\end{table}
+
+The table counting local primaries and the OPE table answer different
+questions.  Bose symmetry
+removes odd spin from the OPE of identical scalars.  The bilinear scalar
+$\epsilon$ is absent because it is odd under time reversal, while the even
+spin currents are present.  In the four-fermion sector, the centered bilocal
+\begin{equation}
+  \mathcal B(x)=:\!\epsilon(x/2)\epsilon(-x/2)\!:
+  =\mathcal B(-x)
+  \label{eq:majorana-bilocal}
+\end{equation}
+contains only even powers of $x$, so only even dimensions occur.  Finally,
+the sector decomposition in Eq.~\eqref{eq:majorana-exact-sector-sum} excludes
+the six fermion scalar from this OPE.
+
+These restrictions reduce the local spectrum below dimension ten precisely
+to the sectors displayed in Table~\ref{tab:majorana-exact-ope}.  The only
+degeneracy among them is at $(\Delta,\ell)=(8,4)$, where the local primary
+space has dimension two.  The correlator fixes only the squared norm
+$35/192$ of the OPE vector in this space.  One may choose an orthonormal basis
+in which one primary carries this weight and the other has zero coefficient,
+but the correlator alone does not select a preferred operator basis.  Every
+other sector in Table~\ref{tab:majorana-exact-ope} contains a single local
+primary.

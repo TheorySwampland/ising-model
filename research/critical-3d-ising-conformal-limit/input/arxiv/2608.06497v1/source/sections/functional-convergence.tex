@@ -1,0 +1,232 @@
+\section{Numerical results and convergence diagnostics}
+\label{app:funconv}
+
+In this appendix, we collect the numerical output underlying the bounds and
+extremal spectra discussed in the main text.  The first two subsections present
+the complete scans in the external dimension.  The next two examine
+convergence at the Ising point and at $\Delta_\phi=2$.  The final subsection
+records the complete derivative basis data used in these comparisons.
+
+\subsection{Complete gap scans}
+\begin{figure}[tbp]
+  \centering
+  \includegraphics[width=0.84\linewidth]{images/benchmark_combined.pdf}
+  \caption{%
+    Complete cutoff comparison for the single-correlator gap maximization
+    problems in $d=3$.  The upper panel shows the scalar gap, and the lower
+    panel shows the gap for operators of spin two without an isolated stress
+    tensor.
+    Solid curves give the analytic functional results for $\lambda=1$ to
+    $12$.  Dashed green curves give the derivative basis results for
+    $\Lambda\in\{7,11,19,29,43,63\}$.  Darker curves correspond to larger
+    cutoffs.  The black dotted line is the leading GFF double-twist value.
+    The insets show the Ising region in the upper panel and the kink region
+    in the lower panel.%
+  }
+  \label{fig:gap-benchmark}
+\end{figure}
+Figure~\ref{fig:gap-benchmark} shows all available cutoffs for both functional bases and complements the more selective comparison in \mainref{fig:gap-bounds}. This makes the convergence pattern and the finite-cutoff artifacts visible across the full range of $\Delta_\phi$. At fixed $\Delta_\phi$, increasing the cutoff lowers the exclusion curve toward the limiting bound. The analytic-functional curves are already smooth at the largest cutoffs, while the low-order derivative curves become loose at large $\Delta_\phi$, producing steep segments that disappear as $\Lambda$ increases. The inset of the lower panel also shows the stabilization of the sharp feature near $\Delta_\phi\simeq4.16$. The upper and lower panels develop broad plateaus near $\Delta_\phi\simeq6.5$ and $\Delta_\phi\simeq8.5$, respectively, where successive cutoff curves approach one another more rapidly than in the surrounding regions. This increased stability suggests that these plateaus may be associated with distinguished crossing solutions, although convergence alone is not enough to establish a CFT interpretation. They therefore deserve a more detailed study of the corresponding extremal spectra.
+
+\subsection{Extremal spectra across the external dimension}
+
+%For each point on the analytic bound, 
+At each point on the bound obtained with the analytic-functional basis, we read off the extremal spectrum
+from the support of the optimal primal solution.  The result is shown in
+Fig.~\ref{fig:spectrum-dphi}. 
+\begin{figure}[tbp]
+  \centering
+  \includegraphics[width=0.84\linewidth]{images/spectrum_dphi_combined.pdf}
+  \caption{%
+    Extremal spectra along the full external dimension scan.  The spectra
+    use $\lambda=12$, except for $\Delta_\phi<2$, where they use
+    $\lambda=10$.  The points at $\Delta_\phi=1$ and $1.5$ are exceptions
+    and use $\lambda=12$.  The upper panel corresponds to scalar gap
+    maximization, and the lower panel corresponds to gap maximization for
+    operators of spin two.  Marker color denotes spin.  The dense column in
+    the lower panel is the fine scan around the spectral reorganization near
+    $\Delta_\phi\simeq4.16$.%
+  }
+  \label{fig:spectrum-dphi}
+\end{figure}
+In the lower panel, the spectrum begins to lose its GFF double-twist
+organization for $\Delta_\phi\gtrsim3$, even while the leading gap remains close to
+$2\Delta_\phi+2$.  The much sharper reorganization near
+$\Delta_\phi\simeq4.16$ is analyzed in \smsecref{sec:gff}.  A stress tensor
+at $(\Delta,\ell)=(3,2)$ is absent from the lower panel, since the assumed gap
+excludes it.
+
+\subsection{Convergence at the Ising point}
+
+Table~\ref{tab:ising_l0} gives convergence of the
+leading scalar dimension and OPE coefficient at the Ising point using the
+product analytic functional basis.
+Table~\ref{tab:ising-eps-bound} gives the corresponding derivative basis
+bound.  The first column is obtained directly from
+gap bisection.  The remaining columns are zeros of the optimal functional,
+extracted with the SDPB spectrum threshold $10^{-4}$.  A missing value means
+that no zero was resolved inside the tracking window at that cutoff.
+
+\begin{table}[tbp]
+  \centering
+  \begin{tabular}{r l l l}
+    \toprule
+    $\lambda$ & $\Delta_{\epsilon}(\lambda)$ & $\Delta_{\epsilon}-\Delta_{\epsilon}^{\mathrm{ref}}$ & $f_{\sigma\sigma\epsilon}^{2}$ \\
+    \midrule
+     1 & 1.4436410201 & $3.10\times10^{-2}$ & 1.0758441560 \\
+     2 & 1.4133371669 & $7.12\times10^{-4}$ & 1.1056881030 \\
+     3 & 1.4127680141 & $1.43\times10^{-4}$ & 1.1062579050 \\
+     4 & 1.4126700862 & $4.51\times10^{-5}$ & 1.1063516460 \\
+     5 & 1.4126389395 & $1.39\times10^{-5}$ & 1.1063826010 \\
+     6 & 1.4126349333 & $9.93\times10^{-6}$ & 1.1063865840 \\
+     7 & 1.4126329977 & $8.00\times10^{-6}$ & 1.1063885280 \\
+     8 & 1.4126321207 & $7.12\times10^{-6}$ & 1.1063894120 \\
+     9 & 1.4126315183 & $6.52\times10^{-6}$ & 1.1063900150 \\
+    10 & 1.4126312814 & $6.28\times10^{-6}$ & 1.1063902530 \\
+    \midrule
+    ref. & 1.412625 & --- & 1.106396 \\
+    \bottomrule
+  \end{tabular}
+  \caption{Leading $\ell=0$ scalar $\epsilon$ at the $3$d Ising point
+  $\Delta_\phi=0.5181488023$ from $\ell=0$ gap maximization at analytic cutoff
+  $\lambda$: dimension $\Delta_\epsilon(\lambda)$, its deviation from the reference,
+  and the extremal OPE coefficient $f^2_{\sigma\sigma\epsilon}$.  Reference values
+  $\Delta_\epsilon=1.412625$, $f^2_{\sigma\sigma\epsilon}\approx1.106396$
+  ($f_{\sigma\sigma\epsilon}=1.0518537$), Kos--Poland--Simmons-Duffin--Vichi
+  \cite{Kos:2016ysd}.}
+  \label{tab:ising_l0}
+\end{table}
+
+\begin{table}[b!]
+  \centering
+  \footnotesize
+  \renewcommand{\arraystretch}{1.05}
+  \setlength{\tabcolsep}{4pt}
+  \begin{tabular}{r|lll|l@{\hspace{2em}}r|lll|l}
+    \hline\hline
+     & \multicolumn{3}{c|}{spin $0$} & spin $2$ &
+     & \multicolumn{3}{c|}{spin $0$} & spin $2$ \\
+    $\Lambda$ & $\Delta_{\epsilon}^{\,\ast}$ & $\Delta_{\epsilon'}$ & $\Delta_{\epsilon''}$ & $\Delta_{T'}$ &
+    $\Lambda$ & $\Delta_{\epsilon}^{\,\ast}$ & $\Delta_{\epsilon'}$ & $\Delta_{\epsilon''}$ & $\Delta_{T'}$ \\
+    \hline
+    7  & $1.428825867410(7)$  & --        & --        & --        & 37 & $1.4126485938(4)$ & $3.83029$ & $7.01570$ & $5.51163$ \\
+    9  & $1.4205058965(3)$    & $4.11227$ & --        & $5.09414$ & 39 & $1.4126436887(4)$ & $3.83015$ & $6.99806$ & $5.51112$ \\
+    11 & $1.417843014811(8)$  & $4.02500$ & --        & $5.13736$ & 41 & $1.4126414478(4)$ & $3.83009$ & $6.98945$ & $5.51094$ \\
+    13 & $1.4138394376(3)$    & $3.86640$ & --        & $5.48105$ & 43 & $1.4126391440(5)$ & $3.83002$ & $6.98051$ & $5.51071$ \\
+    15 & $1.4134181951(3)$    & $3.85552$ & --        & $5.46714$ & 45 & $1.4126378494(4)$ & $3.82999$ & $6.97535$ & $5.51060$ \\
+    17 & $1.4128697715(3)$    & $3.83698$ & --        & $5.51470$ & 47 & $1.4126367581(4)$ & $3.82996$ & $6.97075$ & $5.51051$ \\
+    19 & $1.41280960314(1)$   & $3.83549$ & $7.64103$ & $5.51064$ & 49 & $1.4126358667(4)$ & $3.82993$ & $6.96721$ & $5.51040$ \\
+    21 & $1.4127201461(3)$    & $3.83237$ & $7.29802$ & $5.51563$ & 51 & $1.4126351841(4)$ & $3.82991$ & $6.96430$ & $5.51034$ \\
+    23 & $1.4127059238(3)$    & $3.83196$ & $7.23356$ & $5.51485$ & 53 & $1.4126346846(4)$ & $3.82990$ & $6.96230$ & $5.51028$ \\
+    25 & $1.4126855672(3)$    & $3.83132$ & $7.14497$ & $5.51445$ & 55 & $1.4126342656(4)$ & $3.82988$ & $6.96048$ & $5.51024$ \\
+    27 & $1.4126804805(3)$    & $3.83117$ & $7.12331$ & $5.51414$ & 57 & $1.4126338372(4)$ & $3.82987$ & $6.95860$ & $5.51021$ \\
+    29 & $1.41267217019(1)$   & $3.83093$ & $7.09188$ & $5.51366$ & 59 & $1.4126335772(4)$ & $3.82986$ & $6.95753$ & $5.51017$ \\
+    31 & $1.4126680925(4)$    & $3.83083$ & $7.08151$ & $5.51326$ & 61 & $1.4126332908(4)$ & $3.82986$ & $6.95608$ & $5.51018$ \\
+    33 & $1.4126610709(4)$    & $3.83063$ & $7.05748$ & $5.51275$ & 63 & $1.4126331071(1)$ & $3.82985$ & $6.95527$ & $5.51016$ \\
+    35 & $1.4126522443(4)$    & $3.83039$ & $7.02864$ & $5.51193$ &    &                   &           &           &           \\
+    \hline\hline
+  \end{tabular}
+  \caption{Leading scalar bound and subleading extremal functional zeros at
+    the Ising external dimension, as functions of
+    $\Lambda=2n_{\max}-1$.  The spin-$0$ columns contain the scalars even
+    under $\mathbb Z_2$.}
+  \label{tab:ising-eps-bound}
+\end{table}
+
+The leading scalar bracket has width below $10^{-9}$.  The subleading
+dimensions are quoted only to show their convergence and should be assigned
+an uncertainty of order $10^{-3}$.  For comparison, mixed-correlator studies
+give $\Delta_\epsilon\simeq1.412625$,
+$\Delta_{\epsilon'}\simeq3.82968$,
+$\Delta_{\epsilon''}\simeq6.8956$, and
+$\Delta_{T'}\simeq5.50915$~\cite{Simmons-Duffin:2016wlq}.  At the largest
+cutoff, the leading scalar, $\epsilon'$, and $T'$ are already close to
+these values, whereas $\epsilon''$ retains the displacement discussed in
+\smsecref{sec:ising-kink}.
+
+\subsection{Complete derivative basis data}
+
+Tables~\ref{tab:sdpb-scalar-dphi2} and \ref{tab:sdpb-bounds} record the
+complete derivative basis sequences used in the convergence comparisons.
+The first table contains the scalar gap at $\Delta_\phi=2$, while the second
+contains the gaps for operators of spin two at five external dimensions.
+Each entry is the midpoint of the final allowed and excluded bisection
+bracket, and the digit in parentheses is half the bracket width.  All final
+brackets have width below $10^{-6}$.  At $\Delta_\phi=3$ and $\Lambda=7$, no
+exclusion was found below the search ceiling $\Delta=60$.
+
+\begin{table}[tbp]
+  \centering
+  \small
+  \renewcommand{\arraystretch}{1.08}
+  \begin{tabular}{rc@{\qquad}rc@{\qquad}rc}
+    \toprule
+    $\Lambda$ & $\Delta_{\ell=0}^{*}$
+      & $\Lambda$ & $\Delta_{\ell=0}^{*}$
+      & $\Lambda$ & $\Delta_{\ell=0}^{*}$ \\
+    \midrule
+     7 & $9.8945334(5)$ & 27 & $6.4374011(3)$ & 47 & $6.1848225(3)$ \\
+     9 & $8.5915941(3)$ & 29 & $6.3652371(5)$ & 49 & $6.1777249(3)$ \\
+    11 & $7.5831819(5)$ & 31 & $6.3313579(4)$ & 51 & $6.1736876(3)$ \\
+    13 & $7.0701138(5)$ & 33 & $6.2877191(4)$ & 53 & $6.1686707(3)$ \\
+    15 & $6.8568835(5)$ & 35 & $6.2676539(4)$ & 55 & $6.1661129(3)$ \\
+    17 & $6.6888228(5)$ & 37 & $6.2404297(4)$ & 57 & $6.1617571(3)$ \\
+    19 & $6.6453935(5)$ & 39 & $6.2272752(4)$ & 59 & $6.1599767(3)$ \\
+    21 & $6.5565067(3)$ & 41 & $6.2107551(4)$ & 61 & $6.1568331(3)$ \\
+    23 & $6.5453020(3)$ & 43 & $6.2016353(5)$ & 63 & $6.1552796(5)$ \\
+    25 & $6.4679545(3)$ & 45 & $6.1903146(3)$ &    &                \\
+    \bottomrule
+  \end{tabular}
+  \caption{Complete derivative basis sequence for the scalar gap at
+    $\Delta_\phi=2$, as a function of $\Lambda=2n_{\max}-1$.}
+  \label{tab:sdpb-scalar-dphi2}
+\end{table}
+
+\begin{table}[tbp]
+  \centering
+  \scriptsize
+  \renewcommand{\arraystretch}{1.06}
+  \begin{tabular}{rccccc}
+    \toprule
+    & \multicolumn{5}{c}{Gap for operators of spin two,
+      $\Delta_{\ell=2}^{*}$} \\
+    \cmidrule(lr){2-6}
+    $\Lambda$ & $\Delta_\phi=1$ & $1.5$ & $2$ & $2.5$ & $3$ \\
+    \midrule
+     7 & $4.6696114(4)$ & $6.4612500(4)$ & $8.412399301(9)$ & $14.9948338(4)$ & $\cdots$ \\
+     9 & $4.3015854(4)$ & $5.7672372(4)$ & $7.2911216(3)$ & $8.9428288(4)$ & $11.2295566(3)$ \\
+    11 & $4.2517302(3)$ & $5.6418880(3)$ & $7.13725062(4)$ & $8.8013071(5)$ & $10.7130074(4)$ \\
+    13 & $4.1451881(3)$ & $5.4084554(4)$ & $6.7900442(3)$ & $8.3755122(4)$ & $10.0132264(3)$ \\
+    15 & $4.1350613(3)$ & $5.3802974(4)$ & $6.7355517(3)$ & $8.2025238(4)$ & $9.8107509(3)$ \\
+    17 & $4.0894393(3)$ & $5.2850587(4)$ & $6.5672183(3)$ & $7.9346016(4)$ & $9.5094366(3)$ \\
+    19 & $4.0860809(5)$ & $5.2627813(3)$ & $6.51527582(7)$ & $7.8766869(4)$ & $9.3787819(3)$ \\
+    21 & $4.0635920(4)$ & $5.2026599(3)$ & $6.4307585(4)$ & $7.7529914(3)$ & $9.1735770(3)$ \\
+    23 & $4.0574830(4)$ & $5.1907607(3)$ & $6.4035214(4)$ & $7.6977379(3)$ & $9.0949817(3)$ \\
+    25 & $4.0463853(4)$ & $5.1622679(3)$ & $6.3459820(4)$ & $7.6134932(3)$ & $8.9781537(3)$ \\
+    27 & $4.0434090(4)$ & $5.1522299(3)$ & $6.3240856(4)$ & $7.5744977(3)$ & $8.9197201(3)$ \\
+    29 & $4.0364115(3)$ & $5.1311073(3)$ & $6.28789775(6)$ & $7.5225080(4)$ & $8.8483363(3)$ \\
+    31 & $4.0339379(2)$ & $5.1233632(4)$ & $6.2722038(4)$ & $7.4957427(3)$ & $8.8109259(4)$ \\
+    33 & $4.0294058(2)$ & $5.1106695(4)$ & $6.2490174(4)$ & $7.4605784(3)$ & $8.7644277(4)$ \\
+    35 & $4.0277435(2)$ & $5.1045343(4)$ & $6.2375669(4)$ & $7.4411885(3)$ & $8.7364924(4)$ \\
+    37 & $4.0248481(2)$ & $5.0959243(4)$ & $6.2206395(4)$ & $7.4155701(3)$ & $8.6994924(4)$ \\
+    39 & $4.0236734(2)$ & $5.0917122(4)$ & $6.2119229(4)$ & $7.4002005(3)$ & $8.6762344(4)$ \\
+    41 & $4.0216847(2)$ & $5.0854486(4)$ & $6.1986237(4)$ & $7.3778288(3)$ & $8.6446389(4)$ \\
+    43 & $4.0208007(2)$ & $5.0823333(4)$ & $6.19148247(7)$ & $7.3638668(3)$ & $8.6271368(4)$ \\
+    45 & $4.0193810(4)$ & $5.0769895(3)$ & $6.1802236(5)$ & $7.3451110(3)$ & $8.6017236(3)$ \\
+    47 & $4.0186522(4)$ & $5.0742264(3)$ & $6.1742357(5)$ & $7.3347338(3)$ & $8.5858510(3)$ \\
+    49 & $4.0174792(4)$ & $5.0698902(3)$ & $6.1649442(5)$ & $7.3196068(3)$ & $8.5638194(3)$ \\
+    51 & $4.0168966(4)$ & $5.0677303(3)$ & $6.1604454(5)$ & $7.3106763(3)$ & $8.5497655(3)$ \\
+    53 & $4.0159105(4)$ & $5.0642809(3)$ & $6.1526200(5)$ & $7.2960885(3)$ & $8.5263362(3)$ \\
+    55 & $4.0154669(4)$ & $5.0625601(3)$ & $6.1487521(5)$ & $7.2884379(3)$ & $8.5150776(3)$ \\
+    57 & $4.0146787(4)$ & $5.0594784(3)$ & $6.1415043(5)$ & $7.2748946(3)$ & $8.4928667(3)$ \\
+    59 & $4.0143010(4)$ & $5.0579249(3)$ & $6.1381509(5)$ & $7.2690873(3)$ & $8.4822413(3)$ \\
+    61 & $4.0135830(4)$ & $5.0551001(3)$ & $6.1316457(5)$ & $7.2576763(3)$ & $8.4635491(3)$ \\
+    63 & $4.0132620(3)$ & $5.0539132(3)$ & $6.1289891(4)$ & $7.2521913(3)$ & $8.4546842(3)$ \\
+    \bottomrule
+  \end{tabular}
+  \caption{Complete derivative basis sequences for the gaps of operators of
+    spin two at the indicated external dimensions, as functions of
+    $\Lambda=2n_{\max}-1$.}
+  \label{tab:sdpb-bounds}
+\end{table}
+
+\FloatBarrier

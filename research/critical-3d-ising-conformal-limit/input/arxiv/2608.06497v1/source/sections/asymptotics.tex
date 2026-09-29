@@ -1,0 +1,236 @@
+\section{Improving the asymptotics}
+\label{app:asympt}
+As discussed in the main text, dimensional reduction of the $3d$ conformal
+block, combined with the factorization of the $2d$ crossing vector into $+$
+and $-$ type $1d$ crossing vectors, expresses the $3d$ functional action in
+\maineqref{eq:3d-product-action} as
+a %level 
+sum over the $2d$ multiplets, %tower,
+\begin{equation}
+(\omega^-_m\otimes\omega^+_n)
+\!\left[
+F^{d=3}_{\Delta,\ell}
+\right]
+=
+\sum_{q=0}^{\infty}
+\sum_{s=\ell,\ell-2,\ldots,\ell\,{\rm mod}\,2}
+A_{q,s}(\Delta,\ell)\,
+\frac{1}{2}
+\left(
+\omega_m^-(\delta^-_{q,s}\mid\delta_\phi)\,
+\omega_n^+(\delta^+_{q,s}\mid\delta_\phi)
++
+(s\to-s)
+\right),
+\label{eq:asympt-recap}
+\end{equation}
+where $\delta^\pm_{q,s}=(\Delta+2q\pm s)/2$ and $\delta_\phi=\Delta_\phi/2$
+are the one-dimensional arguments associated with the $2d$ crossing vector  $F^{d=2}_{\Delta+2q,s}$. Throughout this appendix we
+abbreviate the summand as
+$\omega^-_m\otimes\omega^+_n(\Delta+2q,s)\equiv
+(\omega^-_m\otimes\omega^+_n)\bigl[F^{d=2}_{\Delta+2q,s}\bigr]$.
+
+The direct evaluation of the infinite $q$-sum to desired precision can be slow at large $\Delta$, because the
+summand falls off only polynomially at large $q$ and the numerator also grows with $\Delta$. To accelerate the
+evaluation, we determine the large-$q$ expansion of the complete summand,
+evaluate the exact expression up to a moderate cutoff $q_{\max}$, and
+replace the remaining infinite tail by its asymptotic expansion. Since the
+terms in this expansion are inverse powers of $\Delta+2q$, the tail can be
+summed analytically in terms of the Hurwitz zeta function.
+
+For each fixed value of $s$, we therefore expand
+\begin{equation}
+A_{q,s}(\Delta,\ell)\,
+\omega^-_m\otimes \omega^+_n(\Delta+2q,s)
+\end{equation}
+at large $q$, keeping $\Delta,\ell,\Delta_\phi$ and the functional labels
+fixed. It is convenient to organize this expansion in powers of $\Delta+2q$ rather than directly in powers of $q$. The resulting asymptotic expansion
+takes the form
+\begin{equation}
+A_{q,s}(\Delta,\ell)\,
+\omega^-_m\otimes \omega^+_n(\Delta+2q,s)
+\sim
+\sum_{r=0}^{\infty}
+\frac{c_r}{(\Delta+2q)^{4\Delta_\phi+6+r}}.
+\label{eq:complete-asymptotic-expansion}
+\end{equation}
+The coefficients $c_r$ depend on $\Delta,\ell,\Delta_\phi$, on $s$, and on
+the chosen product functional, but are independent of $q$. To obtain these coefficients, we separately expand the dimensional-reduction
+coefficient $A_{q,s}(\Delta,\ell)$ and the two one-dimensional functional
+actions entering the product. The building blocks of the latter take the
+schematic form
+\begin{equation}
+\omega_m^{\pm}[F^{\pm}_{\Delta}(z)]
+\sim
+N_{\Delta}
+\left(
+R_{\Delta}
++
+\frac{\Gamma[\cdots]}{\Gamma[\cdots]}
+L(a,b,c,d;e;f,g)
+\right),
+\label{eq:functional-schematic}
+\end{equation}
+where $R_{\Delta}$ is a rational function of $\Delta$ and
+$\Gamma[\cdots]$ denotes a product of Gamma functions whose arguments
+depend on $\Delta$. The function $L(a,b,c,d;e;f,g)$ is defined on the Saalsch\"utzian
+hyperplane
+\begin{equation}
+e+f+g-a-b-c-d=1.
+\end{equation}
+It can be expressed in terms of a very-well-poised ${}_7F_6(1)$ function.
+For a ${}_7F_6$ with upper parameters $a_1,\ldots,a_7$ and lower parameters
+$b_1,\ldots,b_6$, very-well-poisedness means that
+\begin{equation}
+1+a_1
+=
+a_2+b_1
+=
+a_3+b_2
+=
+\cdots
+=
+a_7+b_6,
+\end{equation}
+together with
+\begin{equation}
+a_2=1+\frac{a_1}{2},
+\qquad
+b_1=\frac{a_1}{2}.
+\end{equation}
+In the present case,
+\begin{equation}
+\begin{split}
+L(a,b,c,d;e;f,g)
+={}&
+\frac{\Gamma(1+d+g-e)}
+{\pi\,
+\Gamma(g)\Gamma(1+g-e)\Gamma(f-d)
+\Gamma(1+a+d-e)\Gamma(1+b+d-e)\Gamma(1+c+d-e)}
+\\
+&\times
+{}_7F_6\left[
+\begin{matrix}
+d+g-e,\;
+1+\dfrac{d+g-e}{2},\;
+g-a,\;
+g-b,\;
+g-c,\;
+d,\;
+1+d-e
+\\[2mm]
+\dfrac{d+g-e}{2},\;
+1+a+d-e,\;
+1+b+d-e,\;
+1+c+d-e,\;
+1+g-e,\;
+g
+\end{matrix}
+;1
+\right].
+\end{split}
+\label{eq:L-7F6}
+\end{equation}
+The parameters appearing in our functional actions are
+\begin{equation}
+\begin{aligned}
+a&=\delta_\phi+\frac{\Delta+\ell}{2}-h,
+\quad
+b=c
+=\delta_\phi+\frac{\Delta+\ell}{2}-h-s+1,\quad
+d=1-\delta_\phi+\frac{\Delta-\ell}{2}+m,
+\\
+e&=\delta_\phi+\frac{\Delta+\ell}{2}-h-2s+2,\quad
+f=\delta_\phi+\frac{\Delta+\ell}{2}-h+1,\quad
+g=\Delta-h+m+1.
+\end{aligned}
+\label{eq:L-parameters}
+\end{equation}
+For example, for the $\beta_{B}^{-}$ functionals, these expressions are evaluated at
+\begin{equation}
+h=\frac{1}{2},
+\qquad
+\ell=0,
+\qquad
+s=\delta_\phi.
+\label{eq:betaB-parameters}
+\end{equation}
+
+ For general $\Delta_\phi$, the large-$\Delta$ expansion of
+Eq.~\eqref{eq:L-7F6} is not manifest in its original representation.
+However, the $L$-function is invariant under the action of the Coxeter group
+$W(D_5)$ \cite{mishev2012coxeter}. We use this invariance to choose an
+equivalent representation in which the hypergeometric function can be
+expanded directly in ratios of Pochhammer symbols. In this representation,
+successive terms in the hypergeometric series are suppressed by additional
+powers of $\Delta^{-2}$.
+
+We first expand the rational and Gamma function prefactors in
+Eq.~\eqref{eq:functional-schematic}. We then expand the transformed
+${}_7F_6(1)$ term by term and combine the resulting expressions to obtain
+the large-dimension expansion of each one-dimensional functional action.
+The corresponding arguments $\delta^\pm_{q,s}$ are then substituted and the
+result is re-expanded at large q. Finally, we multiply the two
+one-dimensional expansions, symmetrize under
+$s\to-s$, and combine the result with the large-$q$
+expansion of $A_{q,s}(\Delta,\ell)$. This determines the coefficients
+$c_r$ in Eq.~\eqref{eq:complete-asymptotic-expansion}. The numerical procedure is then straightforward. We evaluate the exact
+summand up to $q=q_{\max}$. For $q>q_{\max}$, we replace the exact summand
+by its asymptotic expansion truncated at order $r_{\max}$. Thus,
+\begin{equation}
+\begin{split}
+&
+\sum_{q=0}^{\infty}
+A_{q,s}(\Delta,\ell)\,
+\omega^-_m\otimes \omega^+_n(\Delta+2q,s)
+\\
+&\qquad\simeq
+\sum_{q=0}^{q_{\max}}
+A_{q,s}(\Delta,\ell)\,
+\omega^-_m\otimes \omega^+_n(\Delta+2q,s)
++
+\sum_{r=0}^{r_{\max}}
+\sum_{q=q_{\max}+1}^{\infty}
+\frac{c_r}{(\Delta+2q)^{4\Delta_\phi+6+r}}.
+\end{split}
+\label{eq:asymptotic-tail}
+\end{equation}
+The low-lying part of the dimensional-reduction sum is therefore evaluated
+using the exact functional actions, while only the large-$q$ tail is
+replaced by its asymptotic approximation.
+
+Each term in the tail can be summed analytically using
+\begin{equation}
+\sum_{q=q_{\max}+1}^{\infty}
+\frac{1}{(\Delta+2q)^p}
+=
+2^{-p}\,
+\zeta\left(
+p,\frac{\Delta}{2}+q_{\max}+1
+\right),
+\label{eq:hurwitz-tail}
+\end{equation}
+where $\zeta(x,y)$ is the Hurwitz zeta function. Therefore,
+\begin{equation}
+\begin{split}
+&
+\sum_{q=q_{\max}+1}^{\infty}
+\sum_{r=0}^{r_{\max}}
+\frac{c_r}{(\Delta+2q)^{4\Delta_\phi+6+r}}
+\\
+&\qquad=
+\sum_{r=0}^{r_{\max}}
+2^{-(4\Delta_\phi+6+r)}c_r\,
+\zeta\left(
+4\Delta_\phi+6+r,
+\frac{\Delta}{2}+q_{\max}+1
+\right).
+\end{split}
+\label{eq:hurwitz-asymptotic-tail}
+\end{equation}
+
+The two parameters controlling the approximation are $q_{\max}$, which
+determines how many terms are evaluated exactly, and $r_{\max}$, which
+determines the number of terms retained in the asymptotic expansion. We
+increase both until the resulting functional action is stable at the
+required numerical precision.This gives us a practical way to evaluate the three-dimensional functional action to the desired precision, which would otherwise be a very difficult numerical task.

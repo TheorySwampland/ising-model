@@ -1,0 +1,147 @@
+% ==================================================================
+% arXiv version: main text + ALL appendices in one document.
+% Template: 3Dfunctional.tex (article class).
+% Content lives in sections/*.tex — edit those, not this wrapper.
+% Build: latexmk -pdf Funboot_arxiv.tex
+% ==================================================================
+\documentclass[11pt]{article}
+%\usepackage{showlabels} % DELETE FOR ARXIV
+%\usepackage{showkeys}
+\usepackage[utf8]{inputenc}
+\usepackage{booktabs}
+\usepackage{amsmath}
+\usepackage{amssymb}
+\usepackage[numbers,sort&compress]{natbib}
+\usepackage{comment}
+\usepackage{float}
+\usepackage{placeins}
+\usepackage{soul}
+
+\usepackage{caption}
+    \captionsetup[figure]{name={{\bf Figure}}}
+    \captionsetup[table]{name={{\bf Table}}}
+    %\captionsetup{font={sf}}
+\usepackage{xcolor}
+\usepackage[margin = 2.5cm]{geometry}
+    \pagestyle{plain}
+\usepackage{graphicx}
+\usepackage[hyperfootnotes = false, colorlinks = true, linkcolor = blue, citecolor = purple]{hyperref}
+\interfootnotelinepenalty=10000 %This forces footnotes to be on the same page.
+\usepackage{subcaption}
+\usepackage{dsfont}
+\usepackage{tikz}
+
+\usepackage{fancyhdr}
+\parindent=0pt
+\parskip=\medskipamount
+\newgeometry{margin=2cm}
+
+\input{preamble_shared}
+
+% ---- Version-specific conventions (see README.md) ----------------
+% \smref{label}   : reference to material that is an appendix here but
+%                   lives in the Supplemental Material in the PRL version.
+% \mainref{label} : reference to a main-text figure from a section that
+%                   is in the supplement in the PRL version.
+% figurewide/tablewide : normal floats here; figure*/table* in the
+%                   two-column PRL letter.
+\newcommand{\smref}[1]{Appendix~\ref{#1}}
+\newcommand{\smrefs}[1]{Appendices~#1}
+\newcommand{\maineqref}[1]{Eq.~\eqref{#1}}
+\newcommand{\mainref}[1]{Fig.~\ref{#1}}
+\newcommand{\maintabref}[1]{Table~\ref{#1}}
+\newcommand{\smsecref}[1]{Sec.~\ref{#1}}
+\newcommand{\smfigref}[1]{Fig.~\ref{#1}}
+\newcommand{\suppmat}{the appendices}
+% Width of the spin-2 convergence figure: single-column layout here, so a
+% moderate width; the PRL letter uses nearly the full column instead.
+\newcommand{\convergencefigwidth}{0.72\linewidth}
+\newenvironment{figurewide}{\begin{figure}[tbp]}{\end{figure}}
+% Fig. 1 only: forced to the top of a page.
+\newenvironment{figurewidetop}{\begin{figure}[t!]}{\end{figure}}
+% Fig. 2: inline placement in the single-column layout.
+\newenvironment{figuremain}{\begin{figure}[h]}{\end{figure}}
+% Figures 1 and 2 enter the source stream at their home sections here; the
+% PRL letter inputs them earlier instead so they can reach pages 2 and 3.
+\newcommand{\placegapboundsfigure}{\input{sections/fig-gap-bounds}}
+\newcommand{\placespinconvergencefigure}{\input{sections/fig-spin2-convergence}}
+\newenvironment{tablewide}{\begin{table}[tbp]}{\end{table}}
+\newcommand{\functionalfigwidth}{0.60\linewidth}
+\newenvironment{functionalfigure}{\begin{figure}[t!]}{\end{figure}}
+\newcommand{\placefunctionalfigureearly}{}
+\newcommand{\placefunctionalfigurelate}{%
+  \input{sections/fig-functional-comparison}}
+% -------------------------------------------------------------------
+
+\begin{document}
+\renewcommand*{\thefootnote}{\fnsymbol{footnote}}
+
+\thispagestyle{empty}
+\begin{center}
+    ~\vspace{5mm}
+{\LARGE\bfseries
+Bootstrapping 3D Conformal Field Theories\\\vspace{0.1cm} with Product Analytic Functionals}
+%{\LARGE \bf %Carving Out the Space of 3D %Three-Dimensional 
+ % Bootstrapping 3D Conformal Field Theories\\ \vspace{0.25cm} with Analytic Functionals}
+ 
+   \vspace{0.5in}
+\begingroup\large
+   {\bf Kausik Ghosh\footnote{kau.rock91@gmail.com} $\,$ \it{and} $\,$ \bf Zechuan Zheng\footnote{zechuan.zheng.phy@gmail.com}}
+\par\endgroup
+    \vspace{0.5in}
+
+\begingroup\sffamily\footnotesize
+    \textsuperscript{$\star$}Department of Mathematics, King's College London, Strand, London WC2R 2LS, United Kingdom\\
+   \textsuperscript{$\dagger$}Perimeter Institute for Theoretical Physics, Waterloo, ON N2L 2Y5, Canada
+ \par\endgroup
+    \vspace{0.5in}
+
+\end{center}
+
+\vspace{0.3in}
+
+
+
+\vspace{0.3in}
+
+\begin{abstract}
+\input{sections/abstract}
+\end{abstract}
+
+\thispagestyle{empty}
+
+\clearpage
+
+\setcounter{tocdepth}{3}
+
+\tableofcontents
+\renewcommand*{\thefootnote}{\arabic{footnote}}
+\setcounter{footnote}{0}
+
+% ---------------- Main text ----------------
+\input{sections/introduction}
+\input{sections/prodfunc}
+\input{sections/landscape}
+\input{sections/convergence}
+\input{sections/extremal-solutions}
+\input{sections/ising-boundary-rewrite}
+\input{sections/majorana}
+\input{sections/gff-saturation-rewrite}
+\input{sections/discussion}
+\input{sections/acknowledgements}
+
+% ---------------- Appendices ----------------
+\appendix
+\input{sections/functional-1d}
+\input{sections/product-functionals}
+\input{sections/majorana-block-convention}
+\input{sections/asymptotics}
+\input{sections/majorana-correlator}
+\input{sections/sdpb-parameters}
+\input{sections/analytic-functional-implementation}
+\input{sections/functional-convergence}
+
+\bibliographystyle{jhep}
+\bibliography{ref}
+
+\end{document}

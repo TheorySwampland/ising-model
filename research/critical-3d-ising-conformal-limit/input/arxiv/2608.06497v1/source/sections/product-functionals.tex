@@ -1,0 +1,122 @@
+\section{Expansion of the full crossing vector in the product basis}
+\label{app:product}
+
+The one dimensional functional decompositions in
+\maineqref{eq:master} %induce 
+lead to an expansion of the full crossing vector in
+the product basis in any spacetime dimension \(d\geq2\):
+\begin{small}
+\begin{equation}
+\begin{split}
+  F^{d}_{\Delta,\ell}(z,\bar z\mid\Delta_\phi)
+  =
+  \sum_{m,n}\bigg\{
+  &\left(\alpha^-_m\otimes\alpha^+_n\right)
+  \left[F^d_{\Delta,\ell}(z,\bar z\mid\Delta_\phi)\right]
+  \frac12\left[
+    F^-_{\Delta_m}(z)F^+_{\Delta_n}(\bar z)
+    +
+    F^-_{\Delta_m}(\bar z)F^+_{\Delta_n}(z)
+  \right]
+  \\
+  &+
+  \left(\beta^-_m\otimes\alpha^+_n\right)
+  \left[F^d_{\Delta,\ell}(z,\bar z\mid\Delta_\phi)\right]
+  \frac12\left[
+    \partial F^-_{\Delta_m}(z)F^+_{\Delta_n}(\bar z)
+    +
+    \partial F^-_{\Delta_m}(\bar z)F^+_{\Delta_n}(z)
+  \right]
+  \\
+  &+
+  \left(\alpha^-_m\otimes\beta^+_n\right)
+  \left[F^d_{\Delta,\ell}(z,\bar z\mid\Delta_\phi)\right]
+  \frac12\left[
+    F^-_{\Delta_m}(z)\partial F^+_{\Delta_n}(\bar z)
+    +
+    F^-_{\Delta_m}(\bar z)\partial F^+_{\Delta_n}(z)
+  \right]
+  \\
+  &+
+  \left(\beta^-_m\otimes\beta^+_n\right)
+  \left[F^d_{\Delta,\ell}(z,\bar z\mid\Delta_\phi)\right]
+  \frac12\left[
+    \partial F^-_{\Delta_m}(z)\partial F^+_{\Delta_n}(\bar z)
+    +
+    \partial F^-_{\Delta_m}(\bar z)\partial F^+_{\Delta_n}(z)
+  \right]
+  \bigg\}.
+  \label{eq:full-crossing-reconstruction}
+\end{split}
+\end{equation}
+\end{small}
+All one dimensional vectors and functionals in this equation have external
+dimension \(\Delta_\phi/2\).  The derivatives act with respect to the exchanged
+dimension and are evaluated at \(\Delta_m\) or \(\Delta_n\).  The product functional
+actions are defined in \maineqref{eq:product-cut-definition}.
+
+As a sanity check, in two dimensions the crossing vector factorizes into product of
+one dimensional crossing symmetric and antisymmetric vectors,
+\begin{small}
+\begin{equation}
+  F^{d=2}_{\Delta,\ell}(z,\bar z\mid\Delta_\phi)
+  =
+  \frac14\bigl[
+  F^-_{\delta_-}(z)F^+_{\delta_+}(\bar z)
+  +
+  F^-_{\delta_+}(z)F^+_{\delta_-}(\bar z)
+  +
+  F^-_{\delta_-}(\bar z)F^+_{\delta_+}(z)
+  +
+  F^-_{\delta_+}(\bar z)F^+_{\delta_-}(z)
+  \bigr],
+  \label{eq:full-2d-crossing-factorization}
+\end{equation}
+\end{small}
+where \(\delta_\pm=(\Delta\pm\ell)/2\) and every one dimensional vector has
+external dimension \(\Delta_\phi/2\).  Inserting this factorized form into
+the product action in \maineqref{eq:product-cut-definition} and using the
+reflection properties of \(F^\mp\) under \(\bar z\mapsto1-\bar z\)
+immediately reproduces the factorized expression in
+\maineqref{eq:product-factorization}, and the expansion in
+Eq.~\eqref{eq:full-crossing-reconstruction} follows term by term from the
+one dimensional decompositions in \maineqref{eq:master}.
+
+For \(d=3\), the coefficients in
+Eq.~\eqref{eq:full-crossing-reconstruction} can be evaluated through
+dimensional reduction,
+\begin{equation}
+  F^{d=3}_{\Delta,\ell}(z,\bar z\mid\Delta_\phi)
+  =
+  \sum_{q,s}
+  A_{q,s}(\Delta,\ell)
+  F^{d=2}_{\Delta+2q,s}(z,\bar z\mid\Delta_\phi).
+  \label{eq:full-reconstruction-dimensional-reduction}
+\end{equation}
+Applying the product functionals to this relation reproduces
+\maineqref{eq:3d-product-action}.
+
+A different analytic functional basis was proposed in
+\cite{Mazac:2019shk}, dual to the double twist spectrum in general
+dimension:
+\begin{equation}
+  F^{d=3}_{\Delta,\ell}(z,\bar z\mid\Delta_\phi)
+  =
+  \sum_{n,J}
+  \alpha_{n,J}(\Delta,\ell)\,
+  F^{d=3}_{\Delta_{n,J},J}(z,\bar z\mid\Delta_\phi)
+  +
+  \sum_{n,J}
+  \beta_{n,J}(\Delta,\ell)\,
+  \partial F^{d=3}_{\Delta_{n,J},J}(z,\bar z\mid\Delta_\phi).
+  \label{eq:gff-dual-expansion}
+\end{equation}
+The corresponding functionals diagonalize the generalized-free-field
+spectrum.  However, they do not possess the positivity properties required
+for a direct numerical implementation.  Expanding each
+\(F^{d=3}_{\Delta_{n,J},J}\) and its derivative in the product basis of
+Eq.~\eqref{eq:full-crossing-reconstruction} relates the two functional
+constructions.  In particular, each product functional is represented as an
+infinite linear combination of the functionals constructed in \cite{Mazac:2019shk}.
+This infinite recombination allows the product-functional basis to exhibit
+substantially better asymptotic positivity properties.

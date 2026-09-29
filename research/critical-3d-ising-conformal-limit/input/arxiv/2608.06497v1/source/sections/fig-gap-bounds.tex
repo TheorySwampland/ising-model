@@ -1,0 +1,42 @@
+% Figure 1 (gap-bounds landscape).  Kept in its own file so each wrapper
+% can choose the input position: the PRL letter inputs it right after
+% \maketitle so the float can reach page 2, while the arXiv version inputs
+% it at the top of the Landscape section via \placegapboundsfigure.
+\begin{figurewidetop}
+  \centering
+  \begin{subfigure}[t]{0.49\linewidth}
+    \centering
+    \includegraphics[width=\linewidth]{images/spin0_convergence_sparse.pdf}
+    \caption{}
+    \label{fig:scalar-bound}
+  \end{subfigure}
+  \hfill
+  \begin{subfigure}[t]{0.49\linewidth}
+    \centering
+    \includegraphics[width=\linewidth]{images/spin2_convergence_sparse.pdf}
+    \caption{}
+    \label{fig:spin2-bound}
+  \end{subfigure}
+  \caption{%
+    Upper bounds on gaps in the $\phi\times\phi$ OPE in $d=3$ as
+    functions of the external dimension $\Delta_\phi$.  Panel (a) shows the
+    leading scalar gap, while panel (b) shows the gap for operators of spin
+    two without imposing an isolated stress tensor.  Solid curves show the
+    analytic functional results at $\lambda=5,10,12$, corresponding
+    respectively to basis sizes $N=72,242,338$, and are ordered from warm
+    orange to cool blue.
+    Dashed green curves show the derivative basis results at
+    $\Lambda\in\{7,11,19,29,43,63\}$, corresponding respectively to
+    $N\in\{10,21,55,120,253,528\}$, and are ordered from light to dark.
+    A complete comparison including every analytic functional cutoff from
+    $\lambda=1$ to $12$ is shown in \smfigref{fig:gap-benchmark}.
+    The black dotted line marks the leading generalized-free-field double-twist dimension, $2\Delta_\phi$ in panel (a) and $2\Delta_\phi+2$ in
+    panel (b).  The light blue region below the bound curves is allowed.
+    Panel (a) marks the three-dimensional Ising point.  Its inset resolves it
+    near
+    $(\Delta_\phi,\Delta_\epsilon)\approx(0.518149,1.412626)$.  The inset in
+    panel (b) resolves the kink region
+    $\Delta_\phi\in[3.82,4.32]$.%
+  }
+  \label{fig:gap-bounds}
+\end{figurewidetop}

@@ -1,0 +1,109 @@
+\subsection{Mean field theory and the spin-two gap}
+\label{sec:gff}
+
+We now reconsider the gap maximization problem in the spin-2 sector. %sector of spin two.
+ Since the spin is fixed, maximizing the operator dimension is equivalent to
+maximizing its twist, $\tau_{\mathrm{gap}}^{(2)}=
+  \Delta_{\mathrm{gap}}^{(2)}-2.$
+The generalized-free-field correlator, which we also refer to as the mean-field-theory solution, contains the leading double-twist operator
+$[\phi\phi]_{0,2}$ with
+\begin{equation}
+  \tau_{0,2}=2\Delta_\phi,
+  \qquad
+  \Delta_{0,2}=2\Delta_\phi+2.
+  \label{eq:gffspintwogap}
+\end{equation}
+Although this correlator does not in general describe a local CFT with a stress tensor, it is a unitary crossing-symmetric solution corresponding to the boundary correlator of a free scalar field in $AdS_4$.  It is therefore
+admissible in the present optimization, where neither an isolated stress
+tensor nor its Ward identity is imposed.
+
+Reference~\cite{Caron-Huot:2020adz} conjectured that the mean-field-theory
+value in Eq.~\eqref{eq:gffspintwogap} is the maximal twist gap at every fixed
+even spin $\ell\geq2$.  For spin two, the proposed extremal functional has
+the schematic form
+\begin{equation}
+  \Phi_2=\beta_{0,2}
+  +\bigl[\text{functionals supported at odd spin}\bigr].
+  \label{eq:phitwostructure}
+\end{equation}
+$\beta_{0,2}$ is the functional dual to GFF spin-2 leading double twist operator. $\Phi_2$ has a simple zero on $[\phi\phi]_{0,2}$ and double zeros on the remaining
+mean-field-theory double-twist spectrum.  If its action is nonnegative on
+every block allowed by unitarity, with the spin-two sector restricted to
+$\tau\geq2\Delta_\phi$, the associated sum rule certifies
+\begin{equation}
+  \tau_{\mathrm{gap}}^{(2)}\leq2\Delta_\phi.
+  \label{eq:spintwobound}
+\end{equation}
+%Reference~
+In \cite{Caron-Huot:2020adz} the authors tested the required positivity numerically
+and %found it throughout $d=3$ 
+found it to hold in $d=3$ for $\tfrac12\leq\Delta_\phi\leq1$.
+%$\tfrac12\leq\Delta_\phi\leq1$.  
+As $\Delta_\phi$ increases, the critical
+twist below which $\Phi_2$ can become negative rises and eventually crosses
+the unitarity bound. In $d=3$ %In $d=3$, Ref.~\cite{Caron-Huot:2020adz} 
+locates this crossing only within $1<\Delta_\phi<2$.  Beyond this value of $\Delta_{\phi}$, %crossing, %this particular representative
+$\Phi_2$ develops a negative region in a sector of even spin greater
+than two.  This does not disprove the bound.  The odd-spin term in
+Eq.~\eqref{eq:phitwostructure} is ambiguous, and another functional %representative 
+may in principle restore positivity.
+
+Our numerical results nevertheless give strong evidence for mean-field-theory saturation beyond the positivity range established by the explicit functional
+$\Phi_2$.  For
+$\Delta_\phi=1,\tfrac32,2,\tfrac52,3$, the residual, $|
+  \Delta_{\mathrm{gap}}^{(2)}
+  -(2\Delta_\phi+2)|$
+decreases as a power of the basis size in both numerical approaches, as
+shown in \mainref{fig:spin2-convergence}. At $\Delta_\phi=1$ this behavior is consistent with what is expected from $\Phi_2$. %the analytic candidate and its positivity tests. }  
+For $\Delta_\phi>1$ it should instead be regarded as numerical evidence for the
+conjectured bound, possibly realized by a different representative of the
+extremal functional.
+
+The subleading zeros of the numerical extremal functional provide further evidence that the bound is saturated by the GFF solution. % a complementary test.  
+Figure \ref{fig:twist-collapse} displays the extracted spectrum in terms of
+$\tau-2\Delta_\phi$.  The levels approach the integer bands $0$, $2$, and
+$4$, which are the locations of the mean-field-theory towers
+$[\phi\phi]_{n,\ell}$.  The analytic functional basis resolves this structure
+at substantially smaller basis size than the derivative basis.
+This agreement supports the identification of the extremal spectrum with the GFF spectrum. %In view of the ambiguity discussed above, the observed collapse is nontrivial evidence for a mean-field-theory primal solution, but it should not be interpreted as a general uniqueness theorem for the extremal functional.
+
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=0.84\linewidth]{images/spin2_twist_convergence_combined.pdf}
+  \caption{Shifted twists in the extremal solution for
+    $\Delta_\phi=1,\tfrac32,2,\tfrac52,3$.  The horizontal lines at
+    $\tau-2\Delta_\phi=0,2,4$ mark the first three mean-field-theory double-twist families.  The upper panel shows the analytic functional results as
+    hollow circles, with $\lambda$ on the upper axis.  The lower panel shows
+    the derivative basis results as crosses, with $\Lambda$ on the upper axis.
+    Colors distinguish the external dimensions.  Levels at the unitarity
+    boundary in ungapped sectors are numerical artifacts and do not represent
+    operators in the candidate mean-field-theory spectrum.}
+  \label{fig:twist-collapse}
+\end{figure}
+
+ At larger external dimension, a different pattern emerges. In the $\lambda=12$ spectrum shown in Fig.~\ref{fig:spectrum-dphi}, the mean-field-theory double-twist structure begins to break down around $\Delta_\phi\simeq3$. It seems to suggest the extrapolated bound may begin to move smoothly away from the mean-field-theory value for $\Delta_\phi\gtrsim3$.
+A sharp kink subsequently develops in \mainref{fig:spin2-bound}. Its location
+stabilizes near $\Delta_\phi\simeq4.16$ at the largest analytic cutoffs. To
+our knowledge, this is the first observation of this kink. The extremal
+spectrum changes sharply at the same location, as shown in
+Fig.~\ref{fig:kink-spectrum}. The lowest spin-two operator moves to higher
+dimension, several nearby levels come close before separating again, and a
+new low-lying scalar appears beyond the kink. This simultaneous change in
+several sectors suggests that the solutions on the two sides of the kink are
+distinct. We do not know a three-dimensional local CFT corresponding to the
+solution beyond the kink. Since we do not impose the existence of a conserved
+stress tensor, one possible interpretation is a three-dimensional defect CFT
+embedded in a higher-dimensional local CFT, whose defect OPE need not contain
+a conserved three-dimensional stress tensor. At present, this interpretation
+remains speculative.
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=0.7\linewidth]{images/spin2_spectrum_kink_clean.pdf}
+  \caption{Extremal spectrum across the kink region at $\lambda=12$.
+    The reorganization is centered near $\Delta_\phi\simeq4.16$.  Dashed
+    lines mark the unitarity bounds for the spinning sectors.  All displayed
+    operators have squared OPE coefficient at least $10^{-5}$ times the
+    corresponding mean-field-theory value.}
+  \label{fig:kink-spectrum}
+\end{figure}
+

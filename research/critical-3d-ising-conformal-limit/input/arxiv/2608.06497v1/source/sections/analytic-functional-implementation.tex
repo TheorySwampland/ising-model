@@ -1,0 +1,196 @@
+\section{Numerical implementation of analytic functionals}
+\label{app:analytic-numerics}
+
+%The numerical calculation separates the construction of the functional actions from the subsequent bootstrap optimization.  
+Our numerical implementation proceeds in two steps: we first generate the table of functional actions and then use it in the linear programming. The open source Wolfram
+Language package
+\href{https://github.com/Canonical111/FunTable}{\texttt{FunTable}} evaluates
+the actions at fixed external dimension and stores them as HDF5 tables.  The
+Julia package
+\href{https://github.com/Canonical111/FunBoot}{\texttt{FunBoot}} reads
+these tables, interpolates in the exchanged dimension, and solves the
+resulting linear program.  This organization allows the expensive arbitrary-precision evaluation of the functionals to be performed once and reused in
+different bootstrap problems.  The optimization framework builds on the
+solver used in \cite{Ghosh:2023onl}.
+
+\subsection{Generation of the functional tables}
+
+At functional order $\lambda$, the numerical basis contains
+\begin{equation}
+  \boxed{N_{\mathrm{fun}}=2(\lambda+1)^2}
+  \label{eq:analytic-basis-size}
+\end{equation}
+functional components.   In
+particular, $\lambda=12$ gives $N_{\mathrm{fun}}=338$.
+
+For a three-dimensional correlator with external dimension $\Delta_\phi$,
+\texttt{FunTable} first evaluates the one-dimensional bosonic and fermionic
+functionals at external dimension $\Delta_\phi/2$.  Their actions are
+generated on the grid
+\begin{equation}
+  \Delta^{1d}_k=\frac{k}{202}.
+\end{equation}
+A recursion in the functional index is initialized with regularized
+hypergeometric functions.  Direct arbitrary-precision evaluation is used at
+low dimension.  At large dimension it is matched smoothly to the asymptotic
+expansion described in \smref{app:asympt}.  The working precision is
+increased dynamically until a sample at the matching point retains at least
+$27$ significant decimal digits.
+
+The one-dimensional actions are combined into two-dimensional product
+functionals and uplifted to three dimensions through dimensional reduction.
+For an operator of even spin $\ell$, the action takes the form
+\begin{equation}
+(\omega^-_m\otimes\omega^+_n)
+\!\left[
+F^{d=3}_{\Delta,\ell}
+\right]
+=
+\sum_{q=0}^{\infty}
+\sum_{s=\ell,\ell-2,\ldots,\ell\,{\rm mod}\,2}
+A_{q,s}(\Delta,\ell)\,
+(\omega^-_m\otimes\omega^+_n)
+\bigl[F^{d=2}_{\Delta+2q,s}\bigr].
+\label{eq:3dfunc2}
+\end{equation}
+The sum over $q$ is evaluated directly through $N_{\mathrm{red}}$.  Its
+remaining tail is expressed in terms of Hurwitz zeta functions.  In the
+production tables, the estimated tail near the unitarity bound is of order
+$10^{-19}$.
+
+Before the numerical values are stored, the one-dimensional actions are
+rescaled by $2^{-2\Delta}$.  This removes their exponential growth and avoids
+overflow at large $\Delta$.  The final tables contain all even spins from
+$0$ to $100$ on the uniform three-dimensional grid
+\begin{equation}
+  \Delta_k=\frac{k}{101},
+  \qquad
+  0\leq k\leq15150.
+\end{equation}
+Thus every spin table extends to $\Delta=150$.  The HDF5 metadata record
+$\Delta_\phi$, $\lambda$, the basis size, the spin list, the grid,
+$N_{\mathrm{red}}$, and the generation precision.  At the highest functional
+order used in this work, the generation parameters are
+\begin{equation}
+  \lambda=12,
+  \qquad
+  N_{\mathrm{fun}}=338,
+  \qquad
+  \Delta_{\max}^{1d}=650,
+  \qquad
+  N_{\mathrm{red}}=500.
+  \label{eq:analytic-table-parameters}
+\end{equation}
+Here $\Delta_{\max}^{1d}$ is the endpoint of the one-dimensional generation
+grid.  The value of $N_{\mathrm{fun}}$ follows from
+Eq.~\eqref{eq:analytic-basis-size}.
+
+\subsection{Interpolation and optimization}
+
+The tabulated actions are interpolated in $\Delta$ with local barycentric
+Lagrange polynomials.  The degree is $12$ for $\lambda\leq5$ and $28$ for
+$\lambda>5$.
+  We implement these routines in
+\href{https://github.com/Canonical111/LocalBarycentric.jl}
+{\texttt{LocalBarycentric.jl}}, a registered Julia package developed by the
+authors.  The results were also checked against an independent Wolfram
+Language interpolation of the same tables.
+
+\texttt{FunBoot} formulates gap maximization as a linear program and solves
+it with the simplex method inside an outer approximation procedure
+\cite{Ghosh:2023onl}.  The initial candidate set samples the target spin at
+full grid density and every third grid point in the other spin sectors.
+Candidates within $10^{-10}$ of
+$\Delta-\ell=2\Delta_\phi+2n$ are omitted because the functional actions have
+asymptotic double zeros there.  Following Ref.~\cite{Paulos:2021jxx}, we
+assign an exponentially decaying cost to the target sector.  For a gap in the
+sector of spin
+$\ell_{\mathrm{gap}}$, the initial cost is
+\begin{equation}
+  \operatorname{cost}(\Delta,\ell)
+  =
+  \begin{cases}
+    10^{220-c(\Delta-\ell)}, & \ell=\ell_{\mathrm{gap}},\\
+    0, & \ell\neq\ell_{\mathrm{gap}},
+  \end{cases}
+  \qquad c=10.
+  \label{eq:analytic-cost}
+\end{equation}
+Minimizing this cost pushes the first operator in the target sector toward
+the largest dimension compatible with crossing and positivity.
+More broadly, using a continuous objective to guide a feasibility search is
+similar in spirit to the navigator function \cite{Reehorst:2021ykw}, although here the optimization proceeds through
+a sequence of linear programs within an outer approximation procedure.
+
+After the initial solve, new candidate operators are inserted near violations
+of positivity and near the active operators.  At refinement step $k$, the
+cost parameter is $c_k=10\,3^{k-1}$.  The production runs use twelve
+refinement steps within $\ell<60$ and $\Delta<100$.  Spins outside this region
+remain as asymptotic constraints.  The remaining settings are summarized in
+Table~\ref{tab:analytic-optimization-settings}.
+
+\begin{table}[H]
+  \centering
+  \begin{tabular}{p{0.46\linewidth}p{0.43\linewidth}}
+    \toprule
+    parameter & value \\
+    \midrule
+    standard spin set
+      & $\ell=0,2,\ldots,60$, together with $\ell=80$ \\
+    spin set at large $\lambda$
+      & $\ell=0,2,\ldots,80$, together with $\ell=100$ \\
+    simplex iteration limit
+      & $20000$ initially and $10000$ at each refinement step \\
+    duplicate candidate tolerance
+      & relative dimension difference $10^{-9}$ \\
+    iterative refinement
+      & one step at fixed precision and five steps at mixed precision \\
+    refinement domain
+      & $\ell<60$ and $\Delta<100$ \\
+    \bottomrule
+  \end{tabular}
+  \caption{Numerical parameters used in the analytic-functional optimization.
+  Parameters relevant only to diagnostics and output formatting are omitted.}
+  \label{tab:analytic-optimization-settings}
+\end{table}
+
+The simplex calculation begins in standard machine precision.  Its numerical
+stability is monitored through the basis indicator
+\begin{equation}
+  \iota=\left\|\mathbf{1}-\widehat{B^{-1}}B\right\|,
+  \label{eq:basis-indicator}
+\end{equation}
+where $\widehat{B^{-1}}$ is the computed inverse of the current simplex basis.
+When $\iota>10^{-2}$, the basis algebra is repeated with
+\texttt{Double64} arithmetic from \texttt{DoubleFloats.jl}.  Stable
+\texttt{Double64} runs typically give $\iota\sim10^{-18}$.  The final
+objective and residuals are checked independently with $256$ bit
+\texttt{BigFloat} arithmetic.
+
+\subsection{Normalization and spectrum extraction}
+
+The functional tables used in the numerical implementation are normalized by factoring out a suitable dimension- and spin-dependent prefactor, chosen to control the large-dimension behavior of the product functionals. So the squared OPE coefficients returned by the linear program are converted to the physical
+three dimensional normalization according to
+\begin{equation}
+  f^{2}_{\mathrm{phys}}
+  =
+  f^{2}_{\mathrm{LP}}\,4^{-\Delta}
+  \left(1+\frac{\Delta+\ell}{2}\right)^{2\Delta_\phi+\frac32}
+  \left(1+\frac{\Delta-\ell}{2}\right)^{2\Delta_\phi+\frac72}
+  \frac{(1/2)_\ell}{\ell!}\frac{1}{\sqrt{1+\Delta}}.
+  \label{eq:analytic-ope-normalization}
+\end{equation}
+The factor $(1/2)_\ell/\ell!$ implements the unit normalized conformal block
+convention used in this work.
+
+Their squared OPE coefficients are added, and the
+reported dimension is their OPE weighted mean.  Operators with $\ell\geq2$
+that lie within $10^{-4}$ of the conserved locus $\Delta=\ell+1$ are clustered
+only with other operators satisfying the same condition.  This prescription
+keeps conserved currents distinct from nearby unprotected operators.
+
+Both public repositories contain worked examples and documentation.  The
+\texttt{FunBoot} repository also pins the Julia environment, includes
+regression tests, and supports deterministic checkpointing of long runs.
+These features provide the complete numerical path from the analytic
+functional definitions to the bounds and extremal spectra reported here.
