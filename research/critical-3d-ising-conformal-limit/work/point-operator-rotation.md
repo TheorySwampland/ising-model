@@ -316,8 +316,42 @@ with \(F,H_a,\mathscr B_a,\Pi_a\) as defined there. Its covariance error tends t
 
 The existing selected contact-free tangents have a short-distance bound of this kind but only an \(O(|x|^{-1})\) far-field bound. That is insufficient for the uniform chain row sum (7), so this theorem does not automatically apply to them. Nor does it give all-order rotations for a pure-power limit: the threshold \(n\Delta<4\) is finite. Full-limit existence, non-Gaussianity, the remaining higher rotations, and special conformal covariance remain open.
 
+## Infrared extension limitation
+
+One possible replacement for the summable chain estimate would bound the point insertion only on the one-field OS subspace. Pointwise Lebowitz negativity does not supply the reflected quadratic-form Wick domination that this shortcut would require.
+
+Consider the free nearest-neighbor Ising model on the rectangle \(\{-1,0,1,2\}\times\{0,1,2\}\), at \(\tanh\beta=1/2\), with reflection \(\theta(x,y)=(1-x,y)\). Put \(z=(1,1)\), \(u_j=(2,j)\), \(j=0,1,2\), and
+
+\[
+K_{ij}=-U_4(\theta u_i,\theta z,z,u_j).
+\]
+
+Every four-point tuple here consists of distinct sites at coordinate times \(-1,0,1,2\); there are no coincident insertions or zero time gaps. Exact calculation gives
+
+\[
+K=\frac1{337272392}
+\begin{pmatrix}
+142314916&166025498&140433124\\
+166025498&194360449&166025498\\
+140433124&166025498&142314916
+\end{pmatrix}.
+\]
+
+Although every entry is positive, for \(v=(3,-5,3)\),
+
+\[
+v^{\mathsf T}Kv=-\frac{13053935}{337272392}<0.
+\tag{29}
+\]
+
+Thus the signed endpoint observable \(A=3\sigma_{(2,0)}-5\sigma_{(2,1)}+3\sigma_{(2,2)}\) violates positivity of the reflected \(-U_4\) quadratic form. The [exact checker](reflected-cumulant-check.py) verifies the matrix independently by enumerating all \(2^{12}\) spin configurations, with weights \(3^{\#\text{agreeing edges}}\), and all \(2^{17}\) edge subsets in the high-temperature expansion, with weights \(2^{-|\eta|}\). Both calculations use rational arithmetic.
+
+This rules out deriving that stronger quadratic-form inequality solely from nearest-neighbor ferromagnetism, reflection positivity, and pointwise Lebowitz negativity. It is not a counterexample to the critical three-dimensional scaling target, and it does not exclude other methods of extending the ordered tube to the tangents with an \(O(|x|^{-1})\) infrared tail.
+
 ## Review
 
 Two independent collaborating reviewers, the compactness team, and the research lead read and passed the complete mathematical proof. The collaborating reviewers and compactness team also reread the repaired final text. Checks covered null descent, the uniform endpoint pairing estimate, removal of the point mollifier, the real identity for the ordered bounded products, joint holomorphy and overlap uniqueness, the generic two-axis cover, the strict angular growth threshold, and passage from separated correlations to full moment distributions. The global covariance tail and the restriction to orders with \(np/2<4\) remain explicit hypotheses and limitations.
 
 A separate complete written review passed the covariance-only corollary (26)–(28) and its historical updates in the rotation response note, checking the full-family hypothesis, subsequential moment passage, generator approximation, and successive limits in the current cancellation without assuming uniqueness or non-Gaussianity.
+
+The infrared limitation was independently checked by the compactness reviewer and research lead. Spin and edge-subset enumeration agree exactly, and a separate direct calculation of the signed reflected observable confirms the negative quadratic form. The checker preserves both enumeration methods.
