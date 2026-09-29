@@ -1,6 +1,6 @@
 # A field subsequence with radial covariance
 
-Written 2026-09-29. For the exact critical free nearest-neighbor Ising state in [the problem](../input/problem.md), one can select susceptibility-normalized scales whose full covariance limit is nonzero, has no contact term, decays at infinity, and is rotationally invariant. The selection does not assume an exponent, regular variation, uniqueness, or a pure-power normalization. Radiality uses the independently proved [two-power mirror theorem](two-power-mirror.md). No rotational invariance of higher moments or non-Gaussianity follows.
+Written 2026-09-29. For the exact critical free nearest-neighbor Ising state in [the problem](../input/problem.md), one can select susceptibility-normalized scales whose full covariance limit is nonzero, has no contact term, decays at infinity, and is rotationally invariant. The selection does not assume an exponent, regular variation, uniqueness, or a pure-power normalization. Radiality uses the independently proved [two-power mirror theorem](two-power-mirror.md). This construction alone gives neither higher rotations nor non-Gaussianity. The later [Euclidean tangent theorem](euclidean-tangent-field.md) makes a new scale selection and proves that at least one such field law is Euclidean invariant.
 
 ## Statement
 
@@ -234,6 +234,6 @@ For comparison, [Aizenman–Duminil-Copin, Theorem 5.6](https://arxiv.org/html/1
 
 ## Scope and review
 
-The theorem constructs a selected nonzero field subsequence with a radial, decaying covariance. It does not make arbitrary susceptibility-normalized sequences radial, identify one tangent profile, prove homogeneity of the selected covariance, or establish a constant pure-power field normalization. In particular it supplies no contraction between adjacent scales and no non-Gaussian fourth-cumulant lower limit. Higher-point rotations and conformal covariance remain separate problems.
+The theorem constructs a selected nonzero field subsequence with a radial, decaying covariance. It does not itself make arbitrary susceptibility-normalized sequences radial, identify one tangent profile, prove homogeneity of the selected covariance, or establish a constant pure-power field normalization. In particular it supplies no contraction between adjacent scales and no non-Gaussian fourth-cumulant lower limit. Subsequent notes establish [radiality for every normalized covariance tangent](arbitrary-tangent-covariance.md) and [existence of a fully Euclidean-invariant field tangent](euclidean-tangent-field.md). Special conformal covariance remains open.
 
 The two-sided selector was independently derived by three investigators and the research lead. Two reviewers and the research lead then read and passed the complete written selection and field-extraction proof, including the variable-exponent choice, uniform small-scale domination, nonzero cube normalization, contact exclusion, Schwartz covariance identification, reflection positivity, clustering, and the selected-scale susceptibility improvement. The analytic extension is documented and reviewed separately in the linked two-power mirror note.

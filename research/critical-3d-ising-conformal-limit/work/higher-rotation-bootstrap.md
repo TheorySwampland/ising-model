@@ -233,7 +233,7 @@ Full Euclidean invariance also transports polynomial reflection positivity to ev
 
 For the fixed nearest-neighbor model, suppose a nonzero full pure-power limit with the moment convergence specified in the problem exists at \(\Delta\in(1/2,1)\). The covariance results already give a contact-free radial covariance \(C(x)=A|x|^{-2\Delta}\). Taking \(p=2\Delta\), this note proves rotational invariance of its entire moment hierarchy and law, without adding that symmetry as an assumption. In combination with the previously inherited properties, full Euclidean invariance is therefore automatic for such a hypothetical limit.
 
-The global bound \(1<p<2\) remains a hypothesis. The selected tangents with only an \(O(|x|^{-1})\) far-field bound are not automatically covered, because the summable-chain construction of \(T_t\) still needs the global tail. This bootstrap proves neither full-limit existence nor a non-Gaussian witness, and it gives no special conformal transformation law.
+The global bound \(1<p<2\) remains a hypothesis of this version. Tangents with only an \(O(|x|^{-1})\) far-field bound are not automatically covered, because the summable-chain construction of \(T_t\) still needs an integrable tail. The later [Euclidean tangent theorem](euclidean-tangent-field.md) extends this proof to a summable radial envelope and combines a new selector with an exact Coulomb Gaussian alternative. It thereby constructs one Euclidean-invariant field tangent unconditionally. Neither theorem proves full-limit existence, a non-Gaussian witness, or a special conformal transformation law.
 
 ## A covariance-only rotation defect
 
@@ -316,6 +316,8 @@ The identity follows by expanding the two rational expressions in (23); no covar
 A strict round-tube gap for that normal would require \(e\cdot u>|v-e(e\cdot v)|\), contradicting (27) after squaring. Reversing the pair does not help. Thus neither a different ordering nor a different real OS time direction repairs this pair's gap at \(\tau_*\). Sums of strict round-tube gaps remain strict, so embedding this pair as nonadjacent points in a larger ordered tuple cannot avoid the obstruction.
 
 This is a precise obstruction to transporting the ordered cluster vectors globally along imaginary special conformal flow. It is not a counterexample to conformal covariance, and it does not rule out a larger analytic continuation or another argument using the now-established Euclidean symmetry. In particular, the rotational induction above has not proved inversion or special conformal invariance.
+
+The later [shifted-cut calculation](conformal-cut-defect.md) gives a distinct obstruction inside the existing tube: the weighted one-endpoint norm is not preserved, and an explicit reflected four-point tuple has a conformal discriminant forbidden for every real Euclidean configuration. Thus a common complex Möbius map cannot in general identify the shifted endpoint norm with any real reflected norm, even before the domain boundary reached above.
 
 ## Review
 

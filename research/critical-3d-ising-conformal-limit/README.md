@@ -6,7 +6,9 @@
 * [work/research-ledger.md](work/research-ledger.md)：逐项要求、独立复核记录与后续方向。
 * `work/`：完整推导、路线审计与失败尝试。
 
-完整命题尚未证明或严格否定。已推导必要指数范围 \(1/2<\Delta_\sigma\leq3/4\)，并无条件构造出非零的归一化子序列场；题目要求的固定幂次归一化、完整极限、非高斯性与共形协变仍待证明。
+完整命题尚未证明或严格否定。已推导必要指数范围 \(1/2<\Delta_\sigma\leq3/4\)，并无条件构造出非零、欧氏不变的归一化子序列场；题目要求的固定幂次归一化、完整极限、非高斯性与共形协变仍待证明。
+
+新的[欧氏不变切线定理](work/euclidean-tangent-field.md)按 \(\rho=\limsup_N\log\chi_N/\log N\) 分成两种情形：若 \(\rho<2\)，选择协方差尾部沿径向一维可积的切线，再应用高阶旋转递推；若 \(\rho=2\)，选择得到精确的库仑协方差，反射正性的零向量与 Ising 四点不等式进一步迫使该切线为高斯自由场。两种情形都给出无接触项、全部混合 Schwartz 矩收敛、任意仿射平面反射正性和矩聚类。该二分尚未确定实际模型属于哪一支。
 
 [任意子序列协方差定理](work/arbitrary-tangent-covariance.md)证明了所有易感性或固定正测试函数方差归一化极限的两点各向同性和矩聚类。[格点高阶收敛定理](work/lattice-higher-point-convergence.md)进一步证明：沿任一场收敛子序列，每阶归一化格点相关函数在分离配置的紧集上一致收敛。极限函数由[有限镜面解析性](work/higher-point-analyticity.md)及其[定量版本](work/quantitative-higher-analyticity.md)控制，复解析邻域半径至少为最小点间距的固定倍数，无需先假定高阶旋转对称。[选定尺度的构造](work/radial-tangent-field.md)还保证一个没有协方差接触项的非零子序列场。以上结论均不确定极限唯一性。
 
@@ -20,8 +22,10 @@
 
 两项进一步推进已有完整复核：[一般图访问恒等式](work/current-visitation-identity.md)将树上的条件质量界推广到任意有限铁磁图，并提高连通事件概率的下界；[全多项式谱锥](work/polynomial-round-cone.md)证明整个坐标时间 OS 空间满足完整的正能量圆锥条件。前者尚缺条件指数矩控制，后者本身不蕴含完整旋转或共形协变。
 
-在无协方差接触项且全局满足 \(C(x)\le A|x|^{-p}\)、\(1<p<2\) 的条件下，[点插入定理](work/point-operator-rotation.md)构造有界的热半群夹心点插入和有序多点函数的共同复解析域。新的[高阶旋转递推](work/higher-rotation-bootstrap.md)用低阶反射相关函数控制两端点簇，将结论推广到全部矩及场分布的旋转不变性，并得到任意仿射平面的反射正性。因此，完整非零纯幂次场极限一旦存在，其欧氏不变性便自动成立。已构造子序列的远距离 \(O(|x|^{-1})\) 上界尚不足以应用此定理，特殊共形协变仍未证明。
+在无协方差接触项且全局满足 \(C(x)\le A|x|^{-p}\)、\(1<p<2\) 的条件下，[点插入定理](work/point-operator-rotation.md)构造有界的热半群夹心点插入和有序多点函数的共同复解析域。[高阶旋转递推](work/higher-rotation-bootstrap.md)用低阶反射相关函数控制两端点簇，将结论推广到全部矩及场分布的旋转不变性，并得到任意仿射平面的反射正性。因此，完整非零纯幂次场极限一旦存在，其欧氏不变性便自动成立。后续的径向一维可积尾部推广与库仑高斯分支给出了上面的无条件切线定理；一般 \(O(|x|^{-1})\) 尾部仍不足以保证有界点插入，特殊共形协变仍未证明。
 
 完整的非零纯幂次协方差收敛本身还足以使整个格点场族在每个固定阶数上的旋转 Ward 缺陷趋于零：紧性保证每个子序列均可提取一个欧氏不变的场极限。这包括[角向响应分解](work/rotation-response-route.md)中剩余的四阶带符号随机流消去，无需先证明场极限唯一；它不保证连通概率具有正的极限。
 
 同一协方差假设还使[投影旋转 Ward 范数](work/projected-ward-score.md#rotational-corollary-under-covariance-convergence)在固定正噪声与固定有限测试函数族下趋于零，特殊共形的对应范数仍未控制。两个具体反例分别排除了[仅凭矩与角向界进行递推](work/rotation-propagation-obstruction.md)以及[把逐点 Wick 界直接加强为反射二次型界](work/point-operator-rotation.md#infrared-extension-limitation)的捷径；它们均不是原研究命题的反例。
+
+另有三项经过复核的路线细化：[随机流访问与重启审计](work/current-occupation-restart.md)给出无源分支的一、二阶矩界，并证明测试函数支撑内的访问控制不足以估计整个正势能；[FK 边界预测准则](work/fk-boundary-prediction.md)将缺少的上界写成到达边界的簇所携带的平方质量；[共形切面缺陷](work/conformal-cut-defect.md)在现有解析域内部给出不能化为实欧氏四点配置的精确交比障碍。它们分别保留随机流消去、簇的质量与半径关系、以及特殊共形解析估计的缺口。

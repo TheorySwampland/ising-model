@@ -316,7 +316,7 @@ F(z_1,\ldots,z_4)H_a(z_1,\ldots,z_4)
 
 with \(F,H_a,\mathscr B_a,\Pi_a\) as defined there. Its covariance error tends to zero under the present full Riesz covariance convergence, and its lattice remainder is \(O(a)\); the positive amplitude \(A\) only changes constants. Thus the formerly missing fourth-order signed angular current cancellation follows from full pure-power covariance convergence alone. This does not bound the connection probability away from zero or establish its unique limit.
 
-The existing selected contact-free tangents have a short-distance bound of this kind but only an \(O(|x|^{-1})\) far-field bound. That is insufficient for the uniform chain row sum (7), so this theorem does not automatically apply to them. The direct angular estimate has the finite threshold \(n\Delta<4\); the subsequent endpoint-cluster bootstrap removes that threshold under the same global bound. Full-limit existence, non-Gaussianity, and special conformal covariance remain open.
+The earlier selected contact-free tangents have a short-distance bound of this kind but only an \(O(|x|^{-1})\) far-field bound. That is insufficient for the uniform chain row sum (7), so this theorem does not automatically apply to them. The direct angular estimate has the finite threshold \(n\Delta<4\); the subsequent endpoint-cluster bootstrap removes that threshold under the same global bound. A later [summable-tail extension and new scale selection](euclidean-tangent-field.md) construct a Euclidean-invariant tangent unconditionally; its nonsummable branch is identified as an exact Coulomb Gaussian field by a separate argument. Full-limit existence, non-Gaussianity, and special conformal covariance remain open.
 
 ## Infrared extension limitation
 
