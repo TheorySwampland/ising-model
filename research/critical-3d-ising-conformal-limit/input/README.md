@@ -3,6 +3,7 @@
 * [problem.md](problem.md)：完整数学题面。
 * [current-status.md](current-status.md)：文献结果及其适用范围。
 * [arXiv 索引](arxiv/README.md)：论文源码、版本和校验记录。
+* [OS II 解析性来源记录](source/os-ii-analytic-extract.md)：已核对的页码、索引文本片段及获取限制；不是 PDF 副本。
 
 Ising 连续性论文同时保留上游引用的 v1 和修订版 v3。
 
