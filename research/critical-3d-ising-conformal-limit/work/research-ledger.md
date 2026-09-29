@@ -8,9 +8,9 @@ Last updated: 2026-09-29. The full joint proposition in [the problem](../input/p
 | --- | --- | --- |
 | Specified critical free state | Critical spontaneous magnetization vanishes; the archived continuity theorem supplies the critical-state baseline. | No state-selection repair is needed. |
 | Existential exponent \(\Delta\in(1/2,1)\) and constant \(c>0\) | [Exponent obstruction](exponent-obstruction.md) proves any successful candidate has \(\Delta\leq3/4\). | Prove an exponent and a fixed amplitude exist in the remaining interval. |
-| Full law limit in \(\mathcal S'\) with pure-power normalization | A reviewed variance-normalized compactness theorem gives nonzero subsequential fields. | Identify the target normalization and rule out distinct subsequential laws. |
+| Full law limit in \(\mathcal S'\) with pure-power normalization | Reviewed variance-normalized compactness; convergence on both dyadic and triadic meshes suffices for the full law limit. | Prove those convergences and a positive constant amplitude, rather than only a slowly varying normalizer. |
 | Every mixed Schwartz moment | [Compactness route](compactness-route.md) proves this follows automatically from law convergence for this Ising family. | Construct the target law limit; there is no separate moment-convergence gap thereafter. |
-| Nonzero unit two-point function | Under the target, MMS transfers smeared covariance convergence to two-sided lattice power bounds. | Prove normalized covariance convergence for the actual model. |
+| Nonzero unit two-point function | Under the target, reviewed gradient control upgrades smeared convergence to uniform isotropic pointwise asymptotics. Unconditionally, nonzero off-origin tangent profiles exist along regular scales. | Prove uniqueness and identify the normalized covariance for the actual model. |
 | OS regularity and symmetry | Reviewed fixed-seminorm factorial moment bound verifies a stated OS0 convention; spin-flip and permutation symmetry pass to every limit. | Construct the target limit; complete its remaining OS symmetry requirements. |
 | Euclidean invariance | [Symmetry reduction](symmetry-reduction.md) proves continuous translation and cubic orthogonal symmetry of the proposed limit. | Prove restoration of all rotations. |
 | Reflection positivity | Reviewed conditional-independence argument passes coordinate reflection positivity through the moment limits and extends to the Schwinger test algebra. | Construct the target limit; rotations remain separate. |
@@ -23,6 +23,8 @@ Last updated: 2026-09-29. The full joint proposition in [the problem](../input/p
 
 The first research pass used independent agents for formulation audit, rigorous-source audit, compactness, random-current non-Gaussianity, and the conformal bridge. The coordinating agent derived automatic symmetry and the necessary exponent range. File ownership was separated, and only explicit paths are staged for commits.
 
+The second pass pursued normalization dynamics, covariance regularity, the current/FK lower-bound bridge, and exact lattice Ward identities. The coordinating agent derived the finite-scale susceptibility bound and helped identify a microscopic obstruction in the proposed Ward autocorrelation estimate. New files again had separate owners; all consequential deductions were sent for independent review.
+
 ## Review record
 
 * The rigorous-source agent independently checked the entire exponent-obstruction proof against Duminil-Copin–Panis, arXiv:2404.05700v2. It confirmed the MMS directions, pair count, free-state applicability, bubble theorem, separated-smearing lower bound, and exact axial amplitude squeeze.
@@ -33,15 +35,36 @@ The first research pass used independent agents for formulation audit, rigorous-
 * The coordinating agent read every route note in full. The new arXiv archive's hashes and extracted bytes were verified against its metadata and original tar members. Whitespace checks are applied to authored material; unchanged archived author source retains its original whitespace.
 * A one-off check of the 11 authored/index Markdown files verified all 54 local links and balanced inline/display math delimiters. These checks validate the record's integrity, not the truth of the research conjecture.
 
+## Second-pass review
+
+* The unconditional susceptibility proof received a complete independent check, including exact shell counts, the interpolation estimate, fixed-scale comparisons, smooth-test variance, and the limitation of the stronger proposed \(N^{3/2}\) inference.
+* The covariance regularity proof received an independent check and a coordinating-agent review. Both checked the positive spectral combination, diagonal-reflection bracket, interpolation away from zero, isotropic identification under the target, and the regular-scale nonzero result. No argument relies on the apparently reversed relative ratio in the source's Proposition 5.9.
+* Two independent reviews passed the normalization-flow argument, including ratio positivity, the two scalar variance criterion, regular variation, endpoint restrictions, covariance-to-exponent implication, amplitude condition, and the two-geometric-sequence law theorem. A minor action-domain clarification was incorporated.
+* Two independent reviews passed the logarithmic and periodic Gaussian countermodels. Their reflection-positivity claim was explicitly restricted to the open-half test algebra justified by the mollifier.
+* The current/FK audit received independent checks of both path counterexamples, the mandatory-separator comparison, fixed-root IIC limit quantifiers, cluster-mass cancellation, and the Gaussian reflected-inequality comparison. A direct Fourier argument supplies the needed uniformity in direction for the latter example.
+* The exact spin Ward and Gaussian-lift identities received independent algebraic review. Further review established that the proposed raw-score heat-bath criterion is impossible: its integrated autocorrelation is \(\Theta(a^{-5})\). The six-spin coefficient, separated-block variance, spectral lower bound, and variational upper bound were independently checked in the final written proof. The restricted inserted-cancellation criterion remains open.
+* The coordinating agent reran [ward-check.py](ward-check.py) with `uv run --no-project python work/ward-check.py`. Exact rational checks passed over all 256 configurations of the free eight-site box and all 128 states of a seven-site star. These verify finite algebraic signs and constants; the general arguments remain in the written proof.
+* The ADC archive's metadata, abstract and source-archive hashes, and all six extracted members were checked against the original tar bytes. The imported dimension-three lemmas were inspected in their stated scope; the four-dimensional main theorem was not imported into the target model.
+* A second one-off integrity check passed for all 17 authored/index Markdown files: 87 local links resolve, heading anchors exist, and inline/display math delimiter counts balance. Authored-file whitespace checks also passed.
+* An independent integration audit checked the status against the detailed proofs and verified the recorded commit IDs. Its two wording corrections were incorporated: the probability-weighted cumulant formula uses nonnegative tests, and the zero-correlation statement applies to each local Ward summand away from its central site, not to the global score against arbitrary separated insertions.
+
 ## Commit record
 
 * `06f52cd`: reviewed exponent and symmetry constraints, formulation and conformal audit, and the new primary-source archive.
-* The construction reduction, current criterion, frontier update, and integrated status form the scoped batch titled `Record compactness theorem and remaining Ising construction gaps`. No unrelated repository file is included.
+* `2bd92d7`: compactness reduction, current criterion, frontier update, and integrated first-pass status.
+* `3a8a736`: unconditional susceptibility and normalization bounds.
+* `d67befb`: all-direction covariance regularity, tangent profiles, and the underlying source archive.
+* `8bf55d3`: normalization flow, geometric-sequence reduction, and comparison fields.
+* The current/FK and lattice-Ward audit, together with the updated status, form a further scoped integration batch. No unrelated repository file is included.
 
 ## Next decisive question
 
-The central construction bottleneck is identifying a scale-independent normalization and one continuum law. A subsequential limit with its variance fixed is useful only if the relation to \(c a^{3-\Delta}\), uniqueness, and continuum symmetries can be proved. The geometric non-Gaussianity route and the local-operator conformal route require different additional estimates and should remain separate until an actual bridge is obtained.
+The central construction bottleneck is identifying a scale-independent normalization and one continuum law. The normalization-flow result reduces the law problem to convergence along two incommensurate geometric mesh sequences, while two scalar variance limits would already force regular variation. A convergent sum of logarithmic scale errors is still required for a positive constant amplitude. The Gaussian examples show that those remaining issues cannot be removed by the existing positivity and compactness bounds alone.
+
+For non-Gaussianity, ordinary FK cluster intersection and macroscopic cluster mass are insufficient; the separator intersection or a strict cluster-mass fluctuation deficit gives a valid remaining target. For symmetry, the exact local Ward score isolates contact contributions, which need an estimate that preserves their cancellations. Its global heat-bath norm is proved too large, so further work must restrict the probes or modify the score before using such a norm. These routes remain distinct from constructing the normalized law.
 
 ## Continuation classification
 
 The launch turn made progress: it read the entry in full, checked the exact input, located a newer applicable theorem, and established a reviewed conditional restriction on the target's exponent. This is not a verified completion of the research objective and is not an external-blocker event.
+
+The second turn also made progress: current-state inspection confirmed the previous clean committed work; the new susceptibility, gradient, normalization-flow, and transfer-obstruction results change the available next steps. The full original proposition is still unproved, and no exact-model negation was found. This is not an external-blocker event.
