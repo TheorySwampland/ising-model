@@ -178,7 +178,7 @@ For every pair of polynomial OS vectors, and in fact every \(A,B\in\mathcal H_n\
 
 The combined multiplier is defined by joint functional calculus. The round cone bounds its modulus by one, with an exponential margin on compact subsets of the tube. This controls the nonlinear sector as well as the linear one, including translations of fixed pair clusters.
 
-This is a spectral support theorem. It does not show that a simultaneous continuous rotation acts unitarily on the full hierarchy, or that the spectral matrix weights are invariant under such rotations. The analytic continuation around momentum circles used above was continuation of the same matrix function, not a covariance identity. The subsequent [point insertion theorem](point-operator-rotation.md) uses the additional global contact-free bound \(C(x)\le A|x|^{-p}\), \(1<p<2\), to construct ordered joint tubes and prove \(S_n\) rotations when \(np/2<4\). That conditional result includes four points for every target-range pure-power limit. All-order rotations and special conformal covariance remain unproved.
+This is a spectral support theorem. Its analytic continuation around momentum circles keeps the observable fixed and does not itself assert rotation covariance. The subsequent [point insertion theorem](point-operator-rotation.md) uses the additional global contact-free bound \(C(x)\le A|x|^{-p}\), \(1<p<2\), to construct ordered joint tubes and obtain initial low-order rotations. The [endpoint-cluster bootstrap](higher-rotation-bootstrap.md) then proves rotations of every moment and the field law under that same bound. The spectral theorem alone does not give this conclusion, and special conformal covariance remains unproved.
 
 ## Review
 

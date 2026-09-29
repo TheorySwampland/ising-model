@@ -18,8 +18,10 @@
 
 新增的[创新白噪声定理](work/innovation-white-noise.md)无条件识别单点 DLR 残差的极限，并证明其与任一归一化自旋极限独立。[有限域转移](work/white-tangent-domain-transfer.md)则表明，假设的白噪声自旋子序列在自由边界立方体内仍保持白噪声；它不排除接触项。[多项式镜面约束](work/polynomial-mirror-compatibility.md)给出单个场与多项式观测之间的共同解析域，以及条件性的缩小点对镜面差估计。另有[精确的停止探索似然](work/current-exploration-likelihood.md)、[IIC 桥边运动结论](work/iic-bridge-growth.md)和[条件性磁场质量界](work/magnetic-mass-bound.md)，分别推进连通事件比较、两端结构和磁场相关长度路线；这些结果仍未解决完整极限、非高斯性或高阶共形协变。
 
-两项进一步推进已有完整复核：[一般图访问恒等式](work/current-visitation-identity.md)将树上的条件质量界推广到任意有限铁磁图，并提高连通事件概率的下界；[全多项式谱锥](work/polynomial-round-cone.md)证明整个坐标时间 OS 空间满足完整的正能量圆锥条件。前者尚缺条件指数矩控制，后者尚未给出完整旋转或共形协变。
+两项进一步推进已有完整复核：[一般图访问恒等式](work/current-visitation-identity.md)将树上的条件质量界推广到任意有限铁磁图，并提高连通事件概率的下界；[全多项式谱锥](work/polynomial-round-cone.md)证明整个坐标时间 OS 空间满足完整的正能量圆锥条件。前者尚缺条件指数矩控制，后者本身不蕴含完整旋转或共形协变。
 
-在无协方差接触项且全局满足 \(C(x)\le A|x|^{-p}\)、\(1<p<2\) 的条件下，新的[点插入与旋转定理](work/point-operator-rotation.md)构造有界的热半群夹心点插入，证明有序多点函数的共同复解析域，并在 \(np/2<4\) 时推出 \(n\) 点旋转不变性。因此，若题目要求的纯幂次场极限存在，其四点函数必然旋转不变；当 \(\Delta<2/3\) 时，六点函数也成立。已构造子序列的远距离 \(O(|x|^{-1})\) 上界尚不足以应用此定理，全部阶数的旋转与特殊共形协变仍未证明。
+在无协方差接触项且全局满足 \(C(x)\le A|x|^{-p}\)、\(1<p<2\) 的条件下，[点插入定理](work/point-operator-rotation.md)构造有界的热半群夹心点插入和有序多点函数的共同复解析域。新的[高阶旋转递推](work/higher-rotation-bootstrap.md)用低阶反射相关函数控制两端点簇，将结论推广到全部矩及场分布的旋转不变性，并得到任意仿射平面的反射正性。因此，完整非零纯幂次场极限一旦存在，其欧氏不变性便自动成立。已构造子序列的远距离 \(O(|x|^{-1})\) 上界尚不足以应用此定理，特殊共形协变仍未证明。
 
-完整的非零纯幂次协方差收敛本身还足以使整个格点场族的四阶旋转 Ward 缺陷趋于零：紧性保证每个子序列均可提取一个具有上述四点旋转性质的场极限。这也证明了[角向响应分解](work/rotation-response-route.md)中剩余的四阶带符号随机流消去，无需先证明场极限唯一；它不保证连通概率具有正的极限。
+完整的非零纯幂次协方差收敛本身还足以使整个格点场族在每个固定阶数上的旋转 Ward 缺陷趋于零：紧性保证每个子序列均可提取一个欧氏不变的场极限。这包括[角向响应分解](work/rotation-response-route.md)中剩余的四阶带符号随机流消去，无需先证明场极限唯一；它不保证连通概率具有正的极限。
+
+同一协方差假设还使[投影旋转 Ward 范数](work/projected-ward-score.md#rotational-corollary-under-covariance-convergence)在固定正噪声与固定有限测试函数族下趋于零，特殊共形的对应范数仍未控制。两个具体反例分别排除了[仅凭矩与角向界进行递推](work/rotation-propagation-obstruction.md)以及[把逐点 Wick 界直接加强为反射二次型界](work/point-operator-rotation.md#infrared-extension-limitation)的捷径；它们均不是原研究命题的反例。

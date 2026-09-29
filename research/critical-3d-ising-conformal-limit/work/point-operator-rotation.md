@@ -2,6 +2,8 @@
 
 Written 2026-09-29. Complete independent written reviews passed. Under a global covariance power bound with exponent \(1<p<2\), the Ising pairing inequality constructs a bounded heat-sandwiched point insertion on each coordinate-time OS Hilbert space. The full round spectral cone then gives ordered point tubes with a sharp enough growth bound to prove rotational invariance of \(S_n\) whenever \(np/2<4\). In particular, this proves four-point rotations for every hypothetical full pure-power limit in the range posed by the problem. It does not prove existence of that limit, all-order rotational invariance, or special conformal covariance.
 
+The subsequent [endpoint-cluster bootstrap](higher-rotation-bootstrap.md) removes the order restriction under the same global covariance hypothesis and proves rotation invariance of the full hierarchy and law. The direct bound proved below remains the initial step; existence, non-Gaussianity, and special conformal covariance remain unresolved.
+
 ## Statement and retained input
 
 Let \(\Phi\) be a real stationary random tempered distribution with continuous tempered moment distributions of every order. Assume cubic invariance, spin-flip symmetry, full polynomial reflection positivity for the coordinate and diagonal mirrors, and the Ising pairing inequality. Suppose its covariance is contact-free and has a representative continuous away from zero and satisfying the global bound
@@ -314,7 +316,7 @@ F(z_1,\ldots,z_4)H_a(z_1,\ldots,z_4)
 
 with \(F,H_a,\mathscr B_a,\Pi_a\) as defined there. Its covariance error tends to zero under the present full Riesz covariance convergence, and its lattice remainder is \(O(a)\); the positive amplitude \(A\) only changes constants. Thus the formerly missing fourth-order signed angular current cancellation follows from full pure-power covariance convergence alone. This does not bound the connection probability away from zero or establish its unique limit.
 
-The existing selected contact-free tangents have a short-distance bound of this kind but only an \(O(|x|^{-1})\) far-field bound. That is insufficient for the uniform chain row sum (7), so this theorem does not automatically apply to them. Nor does it give all-order rotations for a pure-power limit: the threshold \(n\Delta<4\) is finite. Full-limit existence, non-Gaussianity, the remaining higher rotations, and special conformal covariance remain open.
+The existing selected contact-free tangents have a short-distance bound of this kind but only an \(O(|x|^{-1})\) far-field bound. That is insufficient for the uniform chain row sum (7), so this theorem does not automatically apply to them. The direct angular estimate has the finite threshold \(n\Delta<4\); the subsequent endpoint-cluster bootstrap removes that threshold under the same global bound. Full-limit existence, non-Gaussianity, and special conformal covariance remain open.
 
 ## Infrared extension limitation
 

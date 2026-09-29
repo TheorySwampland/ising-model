@@ -116,7 +116,7 @@ Its diagonal depends on \(|x|\), so the law is not stationary, and its covarianc
 \mathbb E[\Phi(\vartheta f)\Phi(f)]=-b^2\sigma^2a^2<0.
 \]
 
-There is no reflection-positive reconstruction, spectral cone, or claimed ordered-tube estimate here. The example rules out an implication using only ordinary scalar moment positivity, the displayed Ising pairing and defect inequalities, and the angular bounds. It leaves propagation under the full spatial and spectral hypotheses open.
+There is no reflection-positive reconstruction, spectral cone, or claimed ordered-tube estimate here. The example rules out an implication using only ordinary scalar moment positivity, the displayed Ising pairing and defect inequalities, and the angular bounds. The subsequent [endpoint-cluster bootstrap](higher-rotation-bootstrap.md) does prove propagation under the full stated spatial hypotheses and global covariance bound. Its exact OS cluster-norm identity uses the reflection-positive structure absent from this example.
 
 There is one stronger sufficient condition: if the fourth defect vanishes, (5), or the corresponding Ising defect inequality, forces every higher even moment to be its Wick sum. A rotational covariance then gives all-order rotations. Rotation invariance of a nonzero fourth defect is substantially weaker than that condition. Likewise, invariance through order four makes rotations isometric on the polynomial subspace of degree at most two; that subspace need not be dense, even for a Gaussian field.
 
