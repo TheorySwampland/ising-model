@@ -12,3 +12,8 @@
 * `Human alignment`: 人类审核或对齐状态。
 
 ## Research Unit
+
+### critical-3d-ising-conformal-limit
+
+* `Program`: Atlas Batch 3.1: Non-Gaussian Conformal Scaling Limit of Critical 3D Ising.
+* `Status`: 待启动；见[研究入口](research/critical-3d-ising-conformal-limit/ENTRY.md)。
