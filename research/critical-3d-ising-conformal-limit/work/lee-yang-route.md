@@ -279,6 +279,8 @@ GHS alone does not provide (19). The planar proof [Camia–Garban–Newman, Sect
 
 The covariance-to-boundary inequality available in general dimensions points the other way: \(G(2Re_1)\leq b(R)^2\), up to the harmless boundary convention. See [Tasaki, Appendix A](https://math.bme.hu/~balint/oktatas/perkolacio/percolation_papers/tasaki.pdf). Thus a covariance lower power bound gives \(b(R)\geq cR^{-\Delta}\), not (19).
 
+The later [conditional boundary bound](boundary-magnetization-bound.md) extracts weaker upper response and boundary estimates from the assumed critical power upper bound when \(\Delta>9/14\). It derives an off-critical bubble estimate and then applies the Aizenman–Fernández response inequality. These estimates improve the quantitative zero bound but still allow its variance-normalized distance to diverge, including logarithmically at \(\Delta=3/4\). They do not establish the matching input (19) or (20).
+
 ## Recent source boundary
 
 The source search was checked through 2026-09-29. The following results do not fill (19) or (12) for the prescribed model.

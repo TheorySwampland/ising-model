@@ -108,7 +108,7 @@ X^\pm=\lambda\sum_jY_j+Z+\epsilon^\pm.
 \]
 Conditioning on \((Y,Z)\) restores the independence. The additional variable \(Z\) is the scaling limit of a local cubic boundary observable. It is not a polynomial of the limiting linear boundary coordinates: it is independent of them and has positive variance.
 
-## All smooth linear boundary tests
+## Smooth linear boundary test
 
 The preceding phenomenon persists when the boundary is sampled by every fixed smooth spatial test, with no distinguished small region. Index cells by a square array of \(n^2=N\) sites \(u_i\) in \([0,1]^2\), with uniform mesh, and use
 \[
