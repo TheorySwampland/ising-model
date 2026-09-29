@@ -27,6 +27,8 @@ the three conclusions of Panis Theorem 2.5 hold at \(\beta_c\), with error
 
 The constant and exponent are deliberately nonoptimal. Here the law is a product of \(s\) independent currents, each with either one source pair \(x_i\in\Lambda_n,y_i\notin\Lambda_N\), or no sources. The events may depend jointly on all current counts. The three conclusions mean approximate independence of inner and outer events, approximate independence of the inner restriction from the outer source positions, and approximate independence of the outer restriction from the inner source positions. In particular, the single-current IIC convergence is uniform on the full sigma-field of edges inside \(\Lambda_n\), with the same bound. The rate is derived below; it is not the unconditional three-dimensional theorem quoted from the literature.
 
+The inner event uses edges with both endpoints in \(\Lambda_n\); the outer event uses edges with both endpoints outside \(\Lambda_N\). The bounds are uniform over these events and over replacement sources \(x_i'\in\Lambda_n\), \(y_i'\notin\Lambda_N\), with the stated factor \(s\) for the current count.
+
 ## Primary input
 
 [Panis, arXiv:2406.15243v2](https://arxiv.org/html/2406.15243v2#S5), [archived TeX](../input/arxiv/2406.15243v2/source/SusceptibilityV1.tex):
