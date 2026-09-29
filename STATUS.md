@@ -12,3 +12,8 @@
 * `Human alignment`: 人类审核或对齐状态。
 
 ## Research Unit
+
+### three-dimensional-conformal-limit
+
+* `Program`: Critical Ising scaling limits.
+* `Status`: 启动材料已准备，待启动；Atlas Batch 3.1。见[研究入口](research/three-dimensional-conformal-limit/ENTRY.md)。
