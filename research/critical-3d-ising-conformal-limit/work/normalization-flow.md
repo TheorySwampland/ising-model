@@ -4,6 +4,8 @@ Status: rigorous deductions and conditional reductions, not a proof of uniquenes
 
 The [compactness theorem](compactness-route.md) supplies nonzero subsequential limits after normalization by one smeared variance. This note sharpens the next step: uniqueness of that normalized limit forces a regularly varying normalization and a scaling exponent, but it does not force a constant amplitude. It also reduces full convergence to convergence on two incommensurate geometric mesh sequences.
 
+The later [strict susceptibility growth](susceptibility-growth-refinement.md) improves the preliminary upper bound on \(b(a)\) below to \(o(a^{13/6})\), without changing this note's regular-variation exponent interval. The compact dilation-invariant family used here also yields the [equivalence between contact exclusion, white-noise exclusion, and eventual strict susceptibility doubling](contact-white-noise-criterion.md); those equivalent conditions remain unproved.
+
 ## Setup
 
 Use the exact critical free state from [the problem](../input/problem.md). Fix a nonnegative smooth radial function \(\psi\) which is nonincreasing in radius, equals one on a ball containing \([0,1]^3\), and has compact support. Define

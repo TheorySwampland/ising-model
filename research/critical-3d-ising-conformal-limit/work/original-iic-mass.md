@@ -2,6 +2,8 @@
 
 For the exact critical nearest-neighbor free Ising model on \(\mathbb Z^3\), a two-sided two-point power law gives a lower bound on the expected mass of the **original** current IIC at arbitrarily large scales. The bound is \(cR^p\) for \(1<p<3/2\), and \(cR^{3/2}/\log R\) at \(p=3/2\). The proof uses a finite-graph comparison with sourceless augmentation, followed by a separate localization argument for original-current connectivity. It does not determine the sign of the two-IIC avoidance probability.
 
+The subsequent [end dichotomy](iic-end-dichotomy.md) makes adjacent-root positive avoidance equivalent to the two-end alternative for a common-root union, under the same hypothesis, but does not select the alternative. The [joint occupation countermodel](joint-occupation-countermodel.md) tests the full retained comparison below with an actual connected one-ended random set, showing that its joint correction alone still permits square-summable occupation. That comparison model lacks the current Palm and mixing structure.
+
 Throughout, let \(G(z)=\langle\sigma_0\sigma_z\rangle_{\beta_c}\), let \(\Lambda_R\) be the lattice box of radius \(R\), and assume
 
 \[

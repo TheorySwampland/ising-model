@@ -1,5 +1,7 @@
 # Separated analyticity from rotation and reflection positivity
 
+**Later strengthening:** the [finite-mirror theorem](higher-point-analyticity.md) now proves the same separated analyticity for every existing normalized Ising tangent without the rotation hypothesis. Its cut-matrix continuation and propagation through projection ties use the inherited coordinate and diagonal mirrors. The conditional OS argument below is retained as a separately checked source-based proof and for its reconstruction and Ward-identity discussion.
+
 **Status:** conditional obligation reduction. For every convergent subsequence of the Ising fields considered in [the compactness route](compactness-route.md), full \(SO(3)\) invariance of its moment hierarchy implies that every Schwinger distribution has a unique real-analytic representative away from all pairwise coincidences. Thus the problem's separated-point smoothness requirement is not an independent obligation once full rotation invariance has been proved. This result neither proves rotation invariance nor removes distributions supported on coincidence sets.
 
 ## Hypothesis
@@ -171,6 +173,8 @@ The logical order may therefore be:
 4. If the remaining distributional special-conformal Ward identities hold, restrict them to \(\mathcal C_n\); their smooth coefficients and (2) make them classical pointwise identities. When similarity covariance with the same specified exponent \(\Delta\) is also available, use [the finite conformal bridge](conformal-bridge.md), retaining its global-domain argument. Full pure-power convergence is one previously proved source of the required dilation covariance.
 
 The unproved rotational cancellation in [the lattice Ward route](lattice-ward-route.md) is not supplied by (9). Neither convergence of the full family, pure-power normalization, covariance normalization, special-conformal covariance, clustering, nor non-Gaussianity follows from (2). It also does not prove pointwise convergence of microscopic lattice correlations. It proves regularity of the already existing limiting distributions.
+
+With the later finite-mirror theorem, step 3 can precede step 2. The rotational and special-conformal cancellations remain independent obligations; separated analytic regularity alone does not remove the cubic angular harmonics.
 
 ## Verification record
 

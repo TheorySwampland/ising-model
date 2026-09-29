@@ -2,6 +2,8 @@
 
 Written 2026-09-29. This note derives a bound for the exact critical free state from the archived Duminil-Copin–Panis inequality. It makes no claim of novelty relative to the literature and does not assume a critical exponent or a scaling limit.
 
+The subsequent [growth refinement](susceptibility-growth-refinement.md) strengthens the critical lower bound below to \(\chi_N/N^{4/3}\to\infty\) and \(b_a=o(a^{13/6})\). Its strict divergence is not asserted uniformly for the near-critical extension in this note. The [mass representation](radial-mass-representation.md) also gives asymptotic scale-ratio bounds with constant one, while the [contact criterion](contact-white-noise-criterion.md) identifies the additional strict doubling estimate needed to exclude all white-noise tangents.
+
 ## Statement
 
 Let

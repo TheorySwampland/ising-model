@@ -2,6 +2,8 @@
 
 Written 2026-09-29. A positive random-current representation and Hölder's inequality transfer a small weighted fourth defect to weaker positive couplings when a partition-function curvature budget stays bounded. The source normalization factors cancel exactly. This proves qualitative Gaussian stability on bounded thermal scales without the unverified fourth-cumulant coupling monotonicity discussed in the [source audit](cumulant-monotonicity-audit.md). It does not prove that the fourth defect decreases under weakening.
 
+Two subsequent results sharpen its scope. The [energy independence theorem](energy-independence.md) uses this bounded-window transfer to prove independence of a hypothetical Gaussian spin field and every jointly limiting normalized bond-energy vector. The [tilt budget audit](current-tilt-budget.md) proves that optimizing and finitely composing the same-event source-mass Hölder bound cannot reach the available uniform variance-collapse schedule with a nontrivial event-probability bound. That method limitation does not negate the transfer theorem below or exclude comparisons using additional information.
+
 ## Finite comparison
 
 Let \(V\) be a finite graph with free boundary, zero field, and ferromagnetic couplings \(K_e\). Fix
