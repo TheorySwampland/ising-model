@@ -163,6 +163,8 @@ Expand the two cubics into their four odd monomials each. Every resulting spin p
 
 These conclusions remain consistent with a Gaussian bulk hypothesis. The subtraction in (9) uses Gaussian Wick coefficients at microscopic lattice separation. It does not make \(W_r\) orthogonal to the span of boundary spins; (10) shows precisely the failure of that hoped-for cancellation. Its visible contribution can be a renormalized linear-spin component. Therefore (12) gives no lower bound on the nonlinear regression error \(N\), and no contradiction to Gaussianity by itself. It does rigorously rule out discarding such boundary composites on the basis of smooth bulk Wick convergence.
 
+The subsequent [local odd projection theorem](local-odd-projection.md) identifies this component: with \(q=G(e_2-e_3)\) and \(t=\tanh\beta_c\), there is a fixed \(-2q\le\lambda_W\le-2t^2q<0\) such that the normalized plane sum of \(W-\lambda_W\sigma\) tends to zero in every finite \(L^r\), under the same covariance upper bound used for the plane field. The corresponding bulk assertion is unconditional under variance normalization. This handles each fixed local odd observable; it does not control observables whose support, degree, or coefficients grow with the boundary approximation scale.
+
 ## Why the bulk defect has the wrong normalization
 
 The difference in normalization can be written explicitly. Choose a nonnegative compact bulk envelope \(F\) large enough that, for all sufficiently small \(a\),
