@@ -115,4 +115,4 @@ For the other direction, fix \(t>1\), choose \(\epsilon<(t-1)/2\), and keep the 
 
 ## Limit of the conclusion
 
-The comparison (2) and axial amplitude (3) are conditional, not newly proved unconditional critical asymptotics. They do not establish a pointwise limiting amplitude in arbitrary directions, rotation invariance, convergence of higher correlations, or non-Gaussianity. They justify using a global two-point upper bound as a consequence when auditing the full proposed limit.
+The comparison (2) and axial amplitude (3) are conditional, not newly proved unconditional critical asymptotics. The standalone argument here identifies only the axial amplitude. The subsequent [two-point regularity argument](two-point-regularity.md#upgrade-from-smeared-covariance) uses reflection positivity to upgrade the same target hypothesis to uniform isotropic pointwise asymptotics in every direction. Neither argument proves the hypothesized scaling limit, convergence of higher correlations, or non-Gaussianity.
