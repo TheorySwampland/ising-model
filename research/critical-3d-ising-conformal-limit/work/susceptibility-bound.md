@@ -105,6 +105,26 @@ c n^3\leq X^2+nX^{3/2}.
 
 The infrared upper bound \(X\leq Cn^2\) implies \(X^2\leq C'nX^{3/2}\). Consequently \(X\geq cn^{4/3}\). Taking \(n=\lfloor N/4\rfloor\), using monotonicity of \(\chi_N\), and adjusting the positive constant for finitely many small \(N\) proves (1).
 
+## Near-critical extension
+
+The same lower bound holds uniformly below criticality up to the sharp length. Let \(\beta\in[\beta_c/2,\beta_c)\), write \(\chi_n(\beta)=\sum_{x\in\Lambda_n}G_\beta(x)\), and let \(L(\beta)\) have the threshold-\(1/2\) definition in [Duminil-Copin–Panis, Definition 1.1](https://arxiv.org/html/2404.05700v2). MMS and the infrared bound have uniform constants in this parameter interval. For all sufficiently large \(n\leq L(\beta)\), the proof's equation (1.19), before reindexing its axial argument, gives
+
+\[
+c\leq Cq_\beta(\lfloor n/4\rfloor)
+\left[\chi_n(\beta)+nH_n(\beta)\right].
+\]
+
+Put \(X=\chi_n(\beta)\). The same shell comparison gives \(q_\beta(\lfloor n/4\rfloor)\leq CX/n^3\), \(H_n(\beta)\leq C\sqrt X\), and \(X\leq Cn^2\). Thus \(n^3\leq C[X^2+nX^{3/2}]\leq C'nX^{3/2}\), proving
+
+\[
+cn^{4/3}\leq\chi_n(\beta)\leq Cn^2
+\quad(1\leq n\leq L(\beta)),
+\qquad
+L(\beta)\leq C\chi(\beta)^{3/4}.
+\]
+
+The small scales are absorbed using \(\chi_n\geq1\); for the last inequality take \(n\) comparable to \(L(\beta)\). This is unconditional for the specified nearest-neighbor model. The [conditional boundary proof](boundary-magnetization-bound.md#sharp-length-from-local-susceptibility) improves the interpolation and length exponent when a stronger critical covariance power upper bound is assumed. It keeps that additional hypothesis explicit.
+
 ## Normalization consequence
 
 For the spin sum over an integer cube of side \(N\), its variance is
