@@ -255,7 +255,7 @@ For every \(A,B\in\mathcal H_n\), the matrix element of the joint translation op
 
 The complex exponential product in (21) is defined by joint functional calculus; neither factor needs to be defined separately on \(B\). Indeed, (18) bounds the modulus of the combined spectral multiplier by one, with an exponential margin on compact subsets. This applies to the nonlinear sector, including pair-versus-pair channels, unlike projection onto the linear subspace.
 
-The cone in (18) is still larger than the round positive-energy cone: it allows \(\max(|p_1|,|p_2|)\le E<\sqrt{p_1^2+p_2^2}\). The proof does not identify coordinate and diagonal OS Hilbert spaces by a continuous rotation. Nor does (21), which translates whole fixed clusters, control arbitrary simultaneous complex rotations of their internal configurations. Those are substantive remaining symmetry questions.
+The cone in (18) is larger than the round positive-energy cone: it allows \(\max(|p_1|,|p_2|)\le E<\sqrt{p_1^2+p_2^2}\). The subsequent [round-cone theorem](polynomial-round-cone.md) excludes that remaining spectral region by propagating the two-sided disk around spatial momentum circles. Neither proof identifies coordinate and diagonal OS Hilbert spaces by a continuous rotation. Whole-cluster translation bounds still do not control arbitrary simultaneous complex rotations of internal configurations. Those are substantive remaining symmetry questions.
 
 ## Review
 

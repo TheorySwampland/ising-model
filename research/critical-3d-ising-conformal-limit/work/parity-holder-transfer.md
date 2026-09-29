@@ -254,7 +254,9 @@ U_K\geq2\sum_xf_x^4,\qquad
 \tag{16}
 \]
 
-Thus, once \(c_\beta N^3\lambda^2\geq3\log m\), every bound in (9) is at least one. Its optimized conclusion is only
+The later [visitation variance identity](current-visitation-identity.md#conditional-mass-and-event-rarity) gives the combined budget \(\ell\le\min\{3\log m,\log(4m/3)\}\), improving the earlier bound when \(m\ge2\). Thus the sufficient condition below can be weakened accordingly; the entropy obstruction is unchanged.
+
+In particular, once \(c_\beta N^3\lambda^2\geq3\log m\), every bound in (9) is at least one. Its optimized conclusion is only
 
 \[
 p_L\leq1,\qquad\text{equivalently }U_L\leq2\chi_L^2.

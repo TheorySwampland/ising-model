@@ -236,7 +236,7 @@ p_{\mathcal E}\ge
 \tag{15}
 \]
 
-This improves the elementary \(3\log m\) rarity bound used in the earlier full-current and parity budget arguments. Those obstruction conclusions remain valid with the stronger bound. For a broad positive smear satisfying \(\chi/(\sum f)^2\asymp N^{-p}\), as follows from a two-sided macroscopic power-law covariance, (15) gives \(p_{\mathcal E}\ge cN^{-p}\). It does not give a positive scale-independent lower bound.
+For \(m\ge2\), this improves the elementary \(3\log m\) rarity bound used in the earlier full-current and parity budget arguments; the two bounds can always be combined by taking their minimum. Those obstruction conclusions remain valid with the stronger bound. For a broad positive smear satisfying \(\chi/(\sum f)^2\asymp N^{-p}\), as follows from a two-sided macroscopic power-law covariance, (15) gives \(p_{\mathcal E}\ge cN^{-p}\). It does not give a positive scale-independent lower bound.
 
 The coefficient two in \(\mu_v\le2F_vD_v\) is sharp. The [one-edge calculation](current-exploration-likelihood.md#sharp-constant-and-unresolved-cyclic-extension) takes \(M=\tau^\gamma\sigma_1+\sigma_2\), \(v=1\), \(\tau=\tanh J\downarrow0\), and \(1/3<\gamma<1\). It has \(\mu_1\sim4\tau^{1+\gamma}\) and \(F_1D_1\sim2\tau^{1+\gamma}\).
 

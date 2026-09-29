@@ -279,7 +279,7 @@ Consequently the initial event probability in (6) obeys the universal support bo
 \tag{18}
 \]
 
-For a fixed nonzero compact smooth test at scale \(N\), the number of lattice sites with nonzero weight is \(O(N^3)\). The common normalization cancels from (18), so \(\ell\le9\log N+O(1)\).
+For a fixed nonzero compact smooth test at scale \(N\), the number of lattice sites with nonzero weight is \(O(N^3)\). The common normalization cancels from (18), so \(\ell\le9\log N+O(1)\). The later [all-graph visitation identity](current-visitation-identity.md#conditional-mass-and-event-rarity) strengthens this to \(\ell\le\log(4m/3)\le3\log N+O(1)\). The entropy obstruction below remains valid, with a smaller available rarity budget.
 
 Now weaken all nearest-neighbor edges inside \(\Lambda_{4N}\) from \(\beta_c\) to \(\beta_c-s\), with \(0<s\le\beta_c/2\). There are \(\asymp N^3\) changed edges, and
 

@@ -182,6 +182,8 @@ For the target Riesz covariance, \(d\mu(m)\) is a positive constant times \(m^{2
 
 The cone statement concerns the linear projection of \(A\). It does not put the spectrum of the entire polynomial OS space inside that cone. In particular, spin-flip symmetry makes every even polynomial state orthogonal to the linear subspace; its \(g_A\) is zero. The theorem therefore gives no pair-versus-pair spectral bound. Cubic symmetry identifies the full OS spaces within the coordinate-normal orbit, and separately within the diagonal-normal orbit, but it does not map a coordinate normal to a diagonal normal. Radial covariance identifies the corresponding linear spaces; an extension to their polynomial spaces has not been proved.
 
+A later [coordinate cone theorem](polynomial-coordinate-cone.md), followed by its [round-cone refinement](polynomial-round-cone.md), supplies the full nonlinear spectral bound \(H_i\ge\sqrt{P_j^2+P_k^2}\) and a joint round translation tube for coordinate time. Those proofs do not give rotations of the full hierarchy or arbitrary complex internal configurations.
+
 Pointwise Wick inequalities do not provide the missing Gaussian norm comparison for signed polynomial kernels. For example, two ferromagnetic spins with \(g=\mathbb E\sigma_1\sigma_2\in(0,1)\) have
 
 \[

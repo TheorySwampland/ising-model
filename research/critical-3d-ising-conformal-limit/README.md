@@ -15,3 +15,7 @@
 [随机流 Hölder 比较](work/current-holder-transfer.md)已在有界热尺度内转移假设的高斯场极限及其全部矩。在明确的两点幂次上界下，[能量独立性](work/energy-independence.md)还证明该高斯自旋场与每个共同子序列中的归一化方向键能量场独立。[奇偶比较](work/parity-holder-transfer.md)通过积分掉电流大小加强了比较，但进一步的熵成本审计仍使指定 Hölder 证书在现有方差消失尺度上退化为平凡界；连通事件本身的似然控制仍然缺失。所需加权热响应不等式已有[独立随机流修复证明](work/current-hessian-bound.md)，不依赖仍待确认的更强累积量单调性。
 
 在候选两点幂律假设下，[原始 IIC 端数二分](work/iic-end-dichotomy.md)把相邻根避让概率的正性等价为共同根并集具有唯一的两端无限分支，但尚未确定三维属于哪一端数情形。新的[质量传输恒等式](work/iic-mass-transport.md)给出两端情形的桥边块结构与加权交集矩，并把近临界易感率导数写成带标记桥边密度；从局部 IIC 收敛传递该密度仍缺少远处重连控制。删域响应、边界回归、归一化漂移与 Ward 消去的具体剩余估计及历史审计，见[当前结果](output/status.md)与[研究记录](work/research-ledger.md)。
+
+新增的[创新白噪声定理](work/innovation-white-noise.md)无条件识别单点 DLR 残差的极限，并证明其与任一归一化自旋极限独立。[有限域转移](work/white-tangent-domain-transfer.md)则表明，假设的白噪声自旋子序列在自由边界立方体内仍保持白噪声；它不排除接触项。[多项式镜面约束](work/polynomial-mirror-compatibility.md)给出单个场与多项式观测之间的共同解析域，以及条件性的缩小点对镜面差估计。另有[精确的停止探索似然](work/current-exploration-likelihood.md)、[IIC 桥边运动结论](work/iic-bridge-growth.md)和[条件性磁场质量界](work/magnetic-mass-bound.md)，分别推进连通事件比较、两端结构和磁场相关长度路线；这些结果仍未解决完整极限、非高斯性或高阶共形协变。
+
+两项进一步推进已有完整复核：[一般图访问恒等式](work/current-visitation-identity.md)将树上的条件质量界推广到任意有限铁磁图，并提高连通事件概率的下界；[全多项式谱锥](work/polynomial-round-cone.md)证明整个坐标时间 OS 空间满足完整的正能量圆锥条件。前者尚缺条件指数矩控制，后者尚未给出完整旋转或共形协变。
