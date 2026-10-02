@@ -1,6 +1,6 @@
 # Overlap pinning, source information, and current intersection
 
-Written 2026-10-02. Arbitrary overlap pins admit a positive current representation, including mixed pin signs. The squared rotated probes correspond to two experiments that force the marked source cluster to opposite colors. Their revealed covariance is exactly the difference between information about that source color and information about the changed current geometry. This identifies a cancellation that a pinning estimate must control. GHS also sharpens the one-pin response to a four-current intersection bound, with a temperature-independent initial decay constant. The corresponding comparison for several pins remains unproved.
+Written 2026-10-02. Arbitrary overlap pins admit a positive current representation, including mixed pin signs. The squared rotated probes correspond to two experiments that force the marked source cluster to opposite colors. Their revealed covariance is exactly the difference between information about that source color and information about the changed current geometry. This identifies a cancellation that a pinning estimate must control. GHS also sharpens the one-pin response to a four-current intersection bound, with a temperature-independent initial decay constant. The stronger several-pin comparison proposed below is now [refuted on a finite homogeneous nearest-neighbor graph](overlap-multipin-obstruction.md); the weaker averaged inverse-bubble estimate remains open.
 
 ## Positive current law with prescribed colors
 
@@ -290,7 +290,7 @@ Unlike the whole source cluster in (15), these pairwise intersections have the r
 \tag{25}
 \]
 
-## The missing comparison for several pins
+## The failed comparison for several pins
 
 The natural extension of the proved one-pin comparison would be
 
@@ -302,17 +302,19 @@ d_z(\varnothing)\,
 \tag{26}
 \]
 
-Equation (26) is **not proved here** for general \(S\). If it held, (25) would imply
+Equation (26) is **false in this general finite-graph scope**. The [exact counterexample](overlap-multipin-obstruction.md) uses two pins on an induced nearest-neighbor square with a pendant path and one common positive coupling. It compares the complete posterior response with the complete four-current probability, without truncating a source-weight expansion. The illustrative coupling is not identified with \(\beta_c\), and the finite domain is not a three-dimensional box. A version restricted to the prescribed critical model is therefore not refuted. If such a version held uniformly in the required free boxes, (25) would imply the weaker target
 
 \[
 R_D(s)\ge(1-6s\mathcal B_D)R_D(0),
 \tag{27}
 \]
 
-and hence a fixed positive response on \(0\le s\le1/(12\mathcal B_D)\). Along the quadratic selector this would contradict the established response collapse. The likelihood tilt (4) and the source-information cancellation (11) are precisely the terms that cannot be omitted when attempting that extension. Conditioning on several overlap colors does not preserve the independent-replica calculation used in (18).
+and hence a fixed positive response on \(0\le s\le1/(12\mathcal B_D)\). Equation (27) remains unproved and is not contradicted by that example. Along the quadratic selector it would contradict the established response collapse. The likelihood tilt (4) and the source-information cancellation (11) remain essential to any proof of this weaker persistence estimate. Conditioning on several overlap colors does not preserve the independent-replica calculation used in (18).
 
 The scalar pin-pattern identities (7)–(11), probe moments, and single-site visitation formulas pass to the prescribed infinite-volume critical state by free-box exhaustion at each fixed probe and pin set: they involve finite spin correlations and positive finite pin-pattern probabilities. This does not assert convergence of the geometric posterior in (4). The geometric estimate (25) is uniform in the outer free box. A proposed critical-model proof of (26) should likewise establish the comparison uniformly in sufficiently large free boxes before exhaustion; no convergence of the four-current geometry in (23) is assumed. Roots with \(F_z=0\) have zero initial response and can be omitted from these weighted statements. The quantitative result is the one-pin comparison and the exact intersection budget; a macroscopic fourth-defect lower bound remains open.
 
 ## Review
 
 Two independent complete written reviews passed all 27 equations. They checked the positive current and pin likelihood weights, source parity and repeated marked endpoints, the information-balance factor, the distinct pin budgets, GHS with a fixed plus spin, the improved derivative constant, and the four-current intersection estimate. The source identities were explicitly restricted to retained endpoint pairs with positive two-point correlation. Both reviews retained (26) as an unproved comparison and checked the distinction between scalar exhaustion and convergence of current geometry.
+
+The subsequent several-pin audit refutes the proposed general-graph inequality (26), which was never used as an established input. It leaves the identities, the one-pin theorem, and the intersection budget intact. The original review record above describes their status before that counterexample.
