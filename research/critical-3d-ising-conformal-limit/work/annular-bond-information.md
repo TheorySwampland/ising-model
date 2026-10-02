@@ -4,6 +4,8 @@ Written 2026-10-02. A perturbation of the critical Ising couplings with bounded 
 
 The comparison concerns the original model and its bounded bond perturbations. It does not compare the original and Kelvin-transformed models, nor allow a growing total coupling budget. In particular it does not establish the entropy upper bound required by [Kelvin entropy amplification](kelvin-entropy-amplification.md).
 
+The later [vector FK coupling refinement](annular-weakening-information.md) removes the fixed-budget restriction for bond weakening and for signed changes satisfying its positive-part covariance condition. It gives bounds linear in the weakening budget, allows a weighted countable angular family, and improves the unconditional baseline-normalized rate using strict susceptibility growth. Those conclusions use a different coupling argument; the arbitrary signed bounded-budget theorem below remains valid without the additional positive-part condition.
+
 ## Statement
 
 Let the baseline state be the critical zero-field free state on \(\mathbb Z^3\), with nearest-neighbor coupling \(\beta_c>0\). Assume, for some \(1/2<\Delta<1\),
