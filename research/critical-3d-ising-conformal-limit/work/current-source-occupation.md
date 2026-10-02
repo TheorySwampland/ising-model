@@ -382,6 +382,66 @@ R_{H,N}(C_N)
 
 The component \(C_N\) has strictly positive probability under both (23) and (24): take positive connected internal path currents and zero boundary counts, and use a root or source with positive weight in \(C_N\). Therefore, for every fixed \(L>0\), the likelihood \(\mathcal L_w(C)\) is unbounded on the actual event \(R_{H,N}(C)\le L\), uniformly over selected scales and these full boxes. This excludes a bounded-likelihood proof from the potential cutoff alone. It does not bound the probability of the displayed components from below or rule out an averaged estimate for the retained noisy mixture.
 
+## Retained geometry likelihood
+
+The same exact comparison also rules out a uniform \(L^p(\mathbb P)\) bound for the retained geometry likelihood, for every \(p>1\). Here assume \(\operatorname{supp}f\subset D\), keep the prescribed broad weights, and take free outer boxes sufficiently large at each selected \(N\) that \(v=v_{H,N}\ge v_0>0\), as in (20). Write \(\mu=M_{H,N}=|C\cap D_N|/\chi_N\) in this paragraph.
+
+The one-visit identity and Cauchy–Schwarz give
+
+\[
+\mathbb E_{\mathbb Q}\mu
+=\frac1{v\chi_N}\sum_{z\in D_N}F_z^2
+\ge\frac{v}{\chi_N\sum_{z\in D_N}w_z^2}
+\ge c>0,
+\qquad
+\chi_N\sum_{z\in D_N}w_z^2
+=N^{-3}\sum_z f(z/N)^2\le C_f.
+\tag{27d}
+\]
+
+Indeed, the source support assumption gives \(v=\sum_{z\in D_N}w_zF_z\). The second moment bound (18) and Paley–Zygmund yield fixed \(m_0,c_0>0\) with \(\mathbb Q(\mu\ge m_0)\ge2c_0\). The exponential tail (19) then permits a fixed \(L_0<\infty\) such that
+\(\mathbb Q(A_N)\ge c_0\), where \(A_N=\{\mu\ge m_0,\ R_{H,N}\le L_0\}\). All these constants are uniform in the stated scales and outer boxes.
+
+Under the marked-root baseline (24), switching gives sourceless double-current connectivity \(\mathbb P^{\varnothing,\varnothing}_H(x\leftrightarrow z)=G_H(x,z)^2\). The root distribution \(\alpha\) is supported in \(D_N\). The selected bubble estimate, including its diagonal, therefore implies
+
+\[
+\mathbb E_{\mathbb P}\mu
+=\frac1{\chi_N}\sum_x\alpha_x
+\sum_{z\in D_N}G_H(x,z)^2
+\le\frac1{\chi_N}\sup_{x\in D_N}
+\sum_{z\in D_N}G(x-z)^2
+\le C\frac{\chi_N}{N^3},
+\qquad
+\mathbb P(A_N)\le C\frac{\chi_N}{N^3}.
+\tag{27e}
+\]
+
+Use (25) and apply Hölder to \(\mathbb Q(A_N)=\mathbb E_{\mathbb P}[\mathcal L_w\mathbf1_{A_N}]\). For every real \(p>1\) and every \(L\ge L_0\),
+
+\[
+\boxed{\quad
+\mathbb E_{\mathbb P}
+\left[\mathcal L_w(C)^p\mathbf1_{\{R_{H,N}\le L\}}\right]
+\ge\frac{\mathbb Q(A_N)^p}{\mathbb P(A_N)^{p-1}}
+\ge c_p\left(\frac{N^3}{\chi_N}\right)^{p-1}
+\ge c'_pN^{p-1}.
+\quad}
+\tag{27f}
+\]
+
+The final step uses \(\chi_N\le CN^2\). For \(p=2\), centering the retained geometry density by its mass changes its second moment by at most one, so its squared centered norm still diverges. This time the lower bound uses a component event of uniformly positive source probability, rather than only positive probability.
+
+In contrast, the complete noisy output density in (27) always satisfies
+
+\[
+\mathbb E_{P_Y}r_E^2
+\le\mathbb E(E/v)^2
+=\frac{\mathbb EM^4+v^2}{2v^2}\le2.
+\tag{27g}
+\]
+
+Thus averaging through the conditional observation kernel is essential even after the potential cutoff. Equation (27f) is a statement about the latent component law; it gives no lower bound on the retained output information and does not contradict (27g).
+
 ## Actual source truncation
 
 The component estimate does control the discarded part of this exact mixture. Pairing gives \(\mathbb EM^4\le3v^2\) and \(\mathbb EM^6\le15v^3\). Independence of the two replicas then yields
@@ -448,4 +508,4 @@ The full-component theorem uses nonnegative source weights and nonnegative occup
 
 The connection-conditioned four-source ensemble \(Q^{\mathcal E}\) in the [earlier occupation and restart note](current-occupation-restart.md) lies outside the two-source mixture treated here. Its thermal exploration problem and the higher Green-tour inequality remain unresolved.
 
-The odd-moment identity, pairing constants, generating function, source-uniform reduction, selected-scale potential, exact component likelihood, and source truncation passed independent derivation checks. Independent complete written reviews then passed equations (1)–(31), including the rescaled-kernel notation, outer-volume quantifiers, and distinction from the connection-conditioned four-source problem. The later likelihood obstruction (27a)–(27c) passed a separate independent written review, including the broad-source and full-box quantifiers. The retained noisy geometry likelihood and microscopic information sufficiency remain unproved, so the selected Coulomb branch is not excluded.
+The odd-moment identity, pairing constants, generating function, source-uniform reduction, selected-scale potential, exact component likelihood, and source truncation passed independent derivation checks. Independent complete written reviews then passed equations (1)–(31), including the rescaled-kernel notation, outer-volume quantifiers, and distinction from the connection-conditioned four-source problem. The later likelihood obstruction (27a)–(27c) and retained geometry divergence (27d)–(27g) each passed a separate independent written review, including the broad-source and full-box quantifiers and the distinction from noisy output information. The retained noisy geometry likelihood and microscopic information sufficiency remain unproved, so the selected Coulomb branch is not excluded.
