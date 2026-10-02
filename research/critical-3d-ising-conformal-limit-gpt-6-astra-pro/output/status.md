@@ -1,49 +1,38 @@
 # Research status
 
-Updated 2026-10-03. The fixed critical-lattice proposition remains unresolved. This unit has not established the pure-power normalization, unique full law, non-Gaussianity, or special conformal covariance required by [the target](../input/problem.md).
+Updated 2026-10-03. The [fixed critical-lattice proposition](../input/problem.md) remains unresolved. This unit has not established its pure-power normalization, unique full law, non-Gaussianity, or special conformal covariance. Auxiliary comparisons and method obstructions are not a solution of that conjunction.
 
-## Completed finite-model results
+## Latest: an actual-graph observation theorem and its limitation
 
-The [original star theorem](../work/star-overlap-information.md) proves J_D(s) <= 32 s^2 B_D R_D(0) for arbitrary nonnegative sources and observations on a finite ferromagnetic star, including optional hub sampling, symmetric noise, and the stated attached-component cases.
-
-The [weighted refinement](../work/weighted-star-tree-attachments.md) proves J_D(q) <= 32 Lambda_D(q) R_D(q), where Lambda_D(q) is the operator norm of diag(sqrt(q)) (G(d,e)^2) diag(sqrt(q)) and R_D(q)=(1/4) sum_d q_d F_d^4. There is no smallness assumption. Its core-transfer theorem preserves the norm and profile factor under arbitrary source-free tree attachments, allowing observations throughout them. Source support spread over several junctions remains outside that weighted theorem.
-
-The [source-response recursion](../work/tree-source-message-recursion.md) gives exact closure of the likelihood and five conditional responses for arbitrary tree source support. Its positive, unnormalized sector update preserves a moment cone. This is an identity and positivity result, not the uniform information inequality.
-
-## New comparison for arbitrary sources and finite cycles
-
-The [cycle-syndrome theorem](../work/cycle-syndrome-information-comparison.md) gives, on every finite connected graph,
+The [Gaussian-readout note](../work/gaussian-readout-admissibility.md) proves, on every finite zero-field ferromagnetic graph with nonnegative source weights, that an observation `Y=L rho+Z`, `Z~N(0,Sigma)`, preserves
 
 \[
-J_G(H;S)\le\frac{2^r}{Z_{\rm HT}(t)}K_G(H;S),\qquad r=|E|-|V|+1.
+2\left[\operatorname{Var}\mathbb E(MM'\mid Y)-\operatorname{Var}\mathbb E(M^2\mid Y)\right]\le-\kappa_4(M)
 \]
 
-Here H may be any square-integrable target of a first-spin system independent of the zero-field Ising noise. K_G is the averaged explained variance from relative first-spin products among selected vertices in the same independent bond-percolation component, with edge opening t_e^2. On trees the coefficient is exactly one, for arbitrary source and observation support and arbitrary depth. On a unicyclic graph it is 2/(1+product_cycle t_e), unchanged by adding source-bearing tree branches. H=M^2 recovers the current research observable.
+whenever `Q_ij<=beta_ij` for distinct sites, where `Q=L^T Sigma^{-1}L` and `beta_ij=atanh(tanh(K_ij)^2)`, zero on nonedges. This includes correlated difference-type Gaussian readouts and has no volume factor. The proof derives the induced-color partition lattice condition and its explicit edge slack, then applies GKS and posterior FKG. It does not assert that the information difference is nonnegative for every correlated readout.
 
-The proof keeps all fundamental cycle syndromes as observed data, uses convexity of explained variance in each independent noise sign's squared mean, and identifies the erased endpoint experiment with component-relative products. Selecting the ferromagnetic syndrome costs its exact probability p_plus=2^(-r) Z_HT. It does not certify the desired K_G <= C Lambda_D(q) R_D(q) estimate.
+A PSD precision with nonpositive off-diagonal entries has at most twice its rank in active sites and is bounded in Loewner order by twice its diagonal. On a fixed finite nearest-neighbor cubic graph, the sharper condition `Q_ij<=beta_ij` is necessary and sufficient for posterior FKG: explicit color configurations attain the minimum lattice slack at every pair. Applying the rank lemma on the two parity classes proves the sharp bound `N_active<=4 rank(Q)<=4 dim(Y)`. A rank-one signed plaquette readout attains equality. This rules out fixed-rank dense Gaussian coarse-graining within this proof method even for the fixed interacting model; it does not rule out weaker covariance arguments or nonlinear readouts.
 
-## Sharpness and rigorously excluded shortcuts
+An explicit homogeneous square at `tanh K=1/3`, with the sum of its four spins as source, violates the fourth-defect bound after observing the sum of the four overlap colors. The violation is exactly `12288/18491`. The genuinely Gaussian readout `Y=5 sum rho+Z` also violates it, with a strictly positive rational lower bound certified by a Gaussian tail estimate. The example is a finite auxiliary observation counterexample, not a negation of the critical-lattice target.
 
-The [sharpness note](../work/noise-percolation-sharpness.md) proves that the opening t^2 cannot be uniformly lowered while retaining a depth-independent prefactor, even for a homogeneous path with a nonnegative two-endpoint source. On any two-pin tree experiment, K=(1+G(u,v)^2)J, so this comparison is within a factor two.
+The first-order Gaussian response is explicit for each finite graph: the odd response is `r^T Q r`, with `r_i=F_i^2`, and the even response vanishes. No graph-uniform second-order remainder is proved. Such control on the inverse-bubble scale remains the missing step.
 
-The coefficient-one cycle extension is false on a nearest-neighbor square. At t=1/3, an adjacent two-spin source gives J-K=208216736/10510676073>0; the failure persists for every 0<t<=1/3. This is a finite auxiliary comparison counterexample, not a counterexample to the infinite critical model. The corrected theorem remains valid.
+## Earlier finite-model results retained
 
-In a homogeneous L-by-L-by-L cubic box, edge-disjoint plaquettes give 2^r/Z_HT >= [2/(1+t^4)]^[L floor(L/2)^2]. The present worst-sector conditioning cost is therefore at least exponential in volume. A source-sensitive loop estimate is still needed.
-
-Nor can K be bounded by adding the exact information in its separate parity groups before averaging: a four-vertex path has joint-to-separate ratio (1+epsilon^2)/(2 epsilon^2), which diverges. The rare bond pattern responsible has probability epsilon^4(1-r^2); that probability must be retained. The averaged weighted inequality is not disproved.
+* [Star and weighted attachment bounds](../work/weighted-star-tree-attachments.md): `J_D(q)<=32 Lambda_D(q) R_D(q)`, with heterogeneous independent observations and no smallness assumption, for the stated star-source class and arbitrary source-free attached observation trees.
+* [Five-response recursion](../work/tree-source-message-recursion.md): exact source-bearing tree closure and a positive sector moment cone, not a depth-uniform information estimate.
+* [Squared-noise comparison](../work/cycle-syndrome-information-comparison.md): for arbitrary input priors and square-integrable targets, `J_G<=K_G` on every tree, and `J_G<=(2^r/Z_HT)K_G` on every finite connected graph. The right side is parity information in independent squared-bond components, not the final covariance/profile bound.
+* [Sharpness and obstructions](../work/noise-percolation-sharpness.md): squared opening is depth-uniformly optimal; coefficient one fails on a square; the present cycle cost is exponential in cubic-box volume; separate parity groups cannot be charged independently before their bond probabilities are averaged.
 
 ## Verification
 
-The earlier reports retain their stated checks: 99 hidden-sign cases, 1,290 star inequalities and 24 channel comparisons; 16 weighted-table identities, 160 weighted inequalities, 490 root-channel bounds and 16 PSD checks; and 5,952 normalized-response plus 5,952 sector comparisons, 64 root checks and 243 bridge-block checks. They were not rerun or retrospectively independently certified in this batch.
+The [new checker](../checks/check_gaussian_readout.py) was executed locally and rerun, with byte-identical reports. It passed 70 complete color probability-and-target identities on six graphs, 72 posterior covariance checks, 1,521 elementary log-supermodularity checks, 108 precision/rank/PSD checks, 12 cube-edge and 16 cube-nonedge minimum-slack checks, and a sharp rank-one/four-site readout check. The square and finite-Gaussian violations are exact, with no Gaussian quadrature or floating-point acceptance. See [the report](gaussian-readout-checks.json) and [self-review](../work/review-gaussian-readout.md).
 
-The new [comparison checker](../checks/check_cycle_syndrome_information.py) was executed locally with exact rational arithmetic. It passed 200 interpolation identity/chord checks; 126 fixed-mask comparisons on nine graphs and ten prior variants; 206 syndrome-probability atom checks; 190 erased-endpoint/parity identities; and ten heterogeneous-mask averages. See [its report](cycle-syndrome-information-checks.json).
+Earlier reports retain their stated evidence; they were not rerun in this batch. New proofs have self-review and separate computational implementations, not independent-agent or proof-assistant certification. No literature-wide novelty claim is made.
 
-The [obstruction checker](../checks/check_noise_percolation_obstructions.py) passed 22 two-pin tree identities, three exact cyclic counterexamples, 23 rational square identities, 36 path-threshold checks, a coarse-graining guard, the nonadditive parity-group guard, and nine plaquette geometry checks. See [its report](noise-percolation-obstruction-checks.json). Both reports record script hashes; the second also hashes its helper.
+## Continuation
 
-The universal statements rest on written proofs and labeled self-review. The tests are separate computational implementations, not independent-agent review or proof-assistant certification. Literature-wide novelty is not claimed.
+The latest [batch ledger](../work/batch-7-readout-audit.md) separates proved statements from exploratory candidates. The complete microscopic information experiment cannot be replaced by finitely many broad noisy probes merely because those probes converge in law. The next useful estimate must address that gap rather than treat another finite-tree identity as completion of the continuum target.
 
-## Remaining route
-
-The new all-tree comparison changes the representation of the general-source problem without solving its final weighted estimate. A useful next bound must control multi-component parity information with the original bond probabilities and covariance/source profiles. For cubic boxes, simply paying the probability of the positive cycle syndrome incurs exponential volume loss; dropping the cost is already false on a square. The original five-response route remains available alongside this comparison route.
-
-The predecessor is unchanged. All new work is confined to this unit; see the [ledger](../work/research-ledger.md) and [provenance](../input/provenance.json).
+The predecessor and all files outside this unit remain unchanged.
