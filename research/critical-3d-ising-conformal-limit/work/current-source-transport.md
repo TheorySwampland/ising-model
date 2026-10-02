@@ -6,6 +6,8 @@ Multiplication by the paired covariance removes the transport denominator before
 
 Under the retained full scaling-limit and Riesz-covariance hypotheses, the proved two-point derivative theorem removes the covariance contribution. Special-conformal invariance is then equivalent to an explicit weighted occupation balance in the original currents. The balance is not proved here. The finite identities and pivotal budget give a more local target for cancellation, not an entropy upper bound, a non-Gaussian lower bound, or construction of the limit.
 
+The later [bond-defect calculation](source-bond-defect.md) replaces the active-pair occupation balance by a dipole of genuine coupling derivatives of the moment-to-Wick ratio. Its spectator error after division by the mesh is \(O(a^{2\Delta-1})\), which vanishes under the retained \(\Delta>1/2\) hypothesis. It also proves a one-bond displacement law for that ratio and a bounded-budget remote perturbation estimate; the signed conformal cancellation remains open.
+
 ## Finite current identity
 
 Let a finite connected graph carry zero-field ferromagnetic Ising couplings \(J_e>0\). For an even vertex set \(A\), use

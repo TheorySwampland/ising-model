@@ -4,6 +4,8 @@ Written 2026-10-02. Along the selected Coulomb sequence, the normalized product 
 
 The conditional Ginibre inequality imposes an additional constraint: a hypothetical Coulomb selector must retain nonvanishing information about squared replica smears beyond a fixed, externally smoothed overlap observation. The result quantifies that residual information; it does not identify the full microscopic pin sigma-field with the limiting channel, establish positive-density reveal stability, or exclude the Coulomb branch.
 
+The later [continuum information theorem](continuum-overlap-information.md) computes even and odd prediction orders for the entire noisy product field on a bounded region. Combined with the separate [sitewise Gaussian channel](soft-overlap-response.md), it forces a positive gap between microscopic and continuum optimal even-target prediction variances on the hypothetical selector. That result uses Gaussian site observations; it does not assert sufficiency of the Bernoulli pin experiment studied here.
+
 ## Setting
 
 Use two independent copies \(\sigma,\sigma'\) of the prescribed critical free state. On the quadratic selector of [the Euclidean tangent theorem](euclidean-tangent-field.md#the-quadratic-upper-growth-branch), write

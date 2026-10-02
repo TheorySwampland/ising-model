@@ -4,6 +4,8 @@ Written 2026-10-02. Full sitewise Gaussian observations preserve the conditional
 
 This observation contains one noisy coordinate for every site in the observation set. It is different from the fixed scalar observation in the [replica-overlap channel](replica-overlap-channel.md). None of the conditional inequalities below is asserted after an arbitrary coarsening.
 
+The later [continuum information theorem](continuum-overlap-information.md) controls the entire noisy product observation for independent Coulomb Gaussian fields. Its even and odd prediction variances have orders \(\tau^2\) and \(\tau\). Combining that theorem with the microscopic identities below proves a necessary positive excess of microscopic even-target prediction variance on the hypothetical selector. It does not identify the full microscopic experiment with the continuum one or exclude the branch.
+
 ## Finite observation
 
 Take a finite free ferromagnetic Ising graph at zero field, independent replicas \(\sigma,\sigma'\), and nonnegative weights \(w_x\). Put

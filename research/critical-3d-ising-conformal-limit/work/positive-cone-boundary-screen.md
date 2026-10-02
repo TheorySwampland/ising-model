@@ -6,6 +6,8 @@ The finite-size criticality criterion gives lower bounds for the same prediction
 
 No white-endpoint exclusion or absolute sharpness-flux contraction is proved. The prescribed state and ultimate problem remain those of [the entry](../ENTRY.md) and [the complete problem](../input/problem.md).
 
+The later [actual-response theorem](actual-boundary-response.md) compares the averaged boundary slope with the true conditional covariance at the inward neighbor, optimizes all innovation coefficients using their entrywise nonnegative inverse covariance, and isolates the nonlinear regression residual. It also proves that no nonnegative bulk weight profile can make the existing six-reflection majorant certify the stated flux criterion. A sharper estimate of the actual predictor or response is still required.
+
 ## Uniform positive target
 
 Work in the prescribed critical free state \(\mu\), and write
