@@ -4,6 +4,7 @@
 * [input/](input/README.md)：题面、研究背景与输入来源。
 * [output/status.md](output/status.md)：当前结果、条件性推导与尚未解决的目标。
 * [work/research-ledger.md](work/research-ledger.md)：逐项要求、独立复核记录与后续方向。
+* [handoff/](handoff/README.md)：来自旧任务及其 subagent 的补充记录，仅供参考，包含未由本次整理重新认证的候选推导和失败审计。
 * `work/`：完整推导、路线审计与失败尝试。
 
 完整命题尚未证明或严格否定。已推导必要指数范围 \(1/2<\Delta_\sigma\leq3/4\)，并无条件构造出非零、欧氏不变的归一化子序列场；题目要求的固定幂次归一化、完整极限、非高斯性与共形协变仍待证明。
