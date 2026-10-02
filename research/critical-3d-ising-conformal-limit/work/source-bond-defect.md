@@ -6,6 +6,8 @@ These conclusions retain the scaling hypotheses of [current source transport](cu
 
 The distinction between a local response and a macroscopic sum remains essential. The absolute remote bound has a precise summability threshold; it does not control a sheet or volume of order-one coupling changes. No special-conformal cancellation, stress tensor, or entropy upper bound follows here.
 
+The subsequent [annular information theorem](annular-bond-information.md) proves that bounded total coupling perturbations become undetectable through countably many noisy outward scales of a fixed probe, with an unconditional rate for the actual variance normalization. It still keeps the coupling budget fixed and does not compare Kelvin-deformed graphs. The [raw local-vector dichotomy](local-vector-contact.md) also rules out a nonzero dimension-two field from a fixed local even observable under the stated power bound; it does not exclude renormalized or mesh-dependent virial insertions.
+
 ## Finite reweighting
 
 On a finite zero-field ferromagnetic graph, let

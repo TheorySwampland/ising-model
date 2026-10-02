@@ -1,6 +1,6 @@
 # Contact obstruction for a fixed local vector
 
-Written 2026-10-02. A fixed local even spin observable has a simple dichotomy at the dimension-two normalization in three dimensions. If any nonconstant translation orbit of its spin monomials has a nonzero total coefficient, every nonzero centered smooth smear has variance at least \(c/a\) and has no tight subsequence. If all those orbit coefficients vanish, the observable is a finite sum of local lattice differences; under the retained covariance power bound, its dimension-two smear tends to zero in \(L^2\).
+Written 2026-10-02. A fixed local even spin observable has a simple dichotomy at the dimension-two normalization in three dimensions. If any nonconstant translation orbit of its spin monomials has a nonzero total coefficient, every nonzero centered smooth smear has variance at least \(c/a\) and has no tight subsequence. If all those orbit coefficients vanish, the centered observable is a finite sum of local lattice differences; under the retained covariance power bound, its dimension-two smear tends to zero in \(L^2\).
 
 This statement applies componentwise to a fixed local even polar vector. It is a result about raw centered observables with fixed support and fixed coefficients. It does not exclude a renormalized or mesh-dependent virial field, identify a stress tensor, or prove special-conformal invariance. The failure of tightness is proved through characteristic functions, rather than inferred from divergent variance alone.
 

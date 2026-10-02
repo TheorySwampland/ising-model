@@ -4,6 +4,8 @@ Written 2026-10-02. For a finite ferromagnetic Ising model on a tree, the respon
 
 The subsequent [cactus theorem](cactus-zero-response.md) proves the same quantitative inequality for every finite graph whose blocks are edges or simple cycles. It includes arbitrary positive couplings and cycles of arbitrary length, using an endpoint path estimate and one-vertex gluing. Overlapping cycles in lattice boxes remain outside the proof.
 
+An [exact cube certificate](cube-zero-response.md) later establishes the quantitative inequality for sources supported on at most three vertices of the uniformly coupled free eight-site cube, for every positive coupling. Its general three-source identity gives an explicit defect proportional to the one-leg fourth-cumulant vector. This finite graph has overlapping cycles, but arbitrary cube sources, growing boxes, and macroscopic normalization remain outside that certificate.
+
 ## Finite-graph question
 
 Let \(\mathcal V\) be the vertex set of a finite connected graph, with finite positive edge couplings \(J_{xy}\), zero field, and free boundary. Write

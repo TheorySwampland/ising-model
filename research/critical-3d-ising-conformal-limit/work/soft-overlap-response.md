@@ -6,6 +6,8 @@ This observation contains one noisy coordinate for every site in the observation
 
 The later [continuum information theorem](continuum-overlap-information.md) controls the entire noisy product observation for independent Coulomb Gaussian fields. Its even and odd prediction variances have orders \(\tau^2\) and \(\tau\). Combining that theorem with the microscopic identities below proves a necessary positive excess of microscopic even-target prediction variance on the hypothetical selector. It does not identify the full microscopic experiment with the continuum one or exclude the branch.
 
+The [path information theorem](overlap-path-information.md) proves a universal inverse-bubble even-information upper bound for path observations, using an arbitrary-target comparison of binary symmetric channels with perfect random reveals. The [full source occupation theorem](current-source-occupation.md) separately controls source-component potential tails on the actual quadratic selector and identifies the exact retained deleted-background likelihood. Neither result supplies the required positive-time estimate for full cubic-lattice observation.
+
 ## Finite observation
 
 Take a finite free ferromagnetic Ising graph at zero field, independent replicas \(\sigma,\sigma'\), and nonnegative weights \(w_x\). Put

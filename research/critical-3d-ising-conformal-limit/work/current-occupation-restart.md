@@ -4,6 +4,8 @@ Written 2026-09-29. The normalization in the [all-graph visitation identity](cur
 
 These results do not disprove unconditional exponential integrability of normalized occupation under the weighted four-source law. They show why such integrability alone would not control the full exploration potential, and why a restart proof must retain the probability or source weight of its record.
 
+The later [full source-component estimate](current-source-occupation.md) proves all-order moments and exponential integrability for nonnegative occupation weights in a two-source weighted-smear mixture, with the scale determined by their covariance-square quadratic form. On the actual quadratic selector, it gives uniform exponential control of a spatial covariance potential. It neither gives a universal bound for the normalized occupation (1) on every graph nor covers the connection-conditioned four-source ensemble or arbitrary residual records below.
+
 ## Sourceless occupation bound
 
 Work first on any finite free zero-field ferromagnetic Ising graph. Write \(G(x,y)=\langle\sigma_x\sigma_y\rangle\), choose \(f\ge0\), \(f\not\equiv0\), and define

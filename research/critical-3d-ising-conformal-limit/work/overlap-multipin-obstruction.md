@@ -4,6 +4,8 @@ Written 2026-10-02. The several-pin four-current comparison proposed in [the pos
 
 A separate homogeneous-path calculation rules out bounding the even source information by a universal constant times the sum of its two-pin values. This failure persists after Bernoulli averaging at densities comparable to the inverse bubble sum. Neither result disproves the weaker additive response bound with coefficient six, a suitable absolute bound on the even information, or an estimate restricted to the actual critical free-box sequence. No Gaussian endpoint is excluded or established.
 
+The subsequent [path information theorem](overlap-path-information.md) proves the weaker absolute bound on every finite free path, with arbitrary nonnegative couplings and a universal constant on each fixed inverse-bubble window. It also covers single-vertex attachments and transfers to full sitewise Gaussian observation on that spine. Thus the path counterexample below separates exact-pair domination from an absolute diagram estimate; it is not an obstruction to the latter. The general lattice estimate remains open.
+
 ## The proposed comparison
 
 Use a finite zero-field free Ising graph with finite nonnegative couplings, independent replicas \(\sigma,\sigma'\), nonnegative weights \(w_x\), and

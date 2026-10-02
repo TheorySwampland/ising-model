@@ -2,6 +2,8 @@
 
 Written 2026-10-02. Arbitrary overlap pins admit a positive current representation, including mixed pin signs. The squared rotated probes correspond to two experiments that force the marked source cluster to opposite colors. Their revealed covariance is exactly the difference between information about that source color and information about the changed current geometry. This identifies a cancellation that a pinning estimate must control. GHS also sharpens the one-pin response to a four-current intersection bound, with a temperature-independent initial decay constant. The stronger several-pin comparison proposed below is now [refuted on a finite homogeneous nearest-neighbor graph](overlap-multipin-obstruction.md); the weaker averaged inverse-bubble estimate remains open.
 
+The subsequent [source occupation theorem](current-source-occupation.md) uses the same positive source-color identity to bound all occupation moments of the full marked component. It also gives an exact auxiliary-root likelihood and deleted-domain observation kernel for the source-geometry term. This controls rare large potentials on the selected quadratic branch, while leaving the retained even information uncontrolled at the required scale. The [path theorem](overlap-path-information.md) proves the weaker absolute even-information estimate for observed paths and single-vertex attachments, with no general-lattice conclusion.
+
 ## Positive current law with prescribed colors
 
 Work first in a finite free graph \(G=(V,E)\), with nonnegative finite couplings \(K_e\), no magnetic field, and independent spin replicas \(\sigma,\sigma'\). Write \(G(x,y)=\mathbb E[\sigma_x\sigma_y]\) and \(\rho_x=\sigma_x\sigma'_x\). For a current \(n\in\mathbb N^E\), set
