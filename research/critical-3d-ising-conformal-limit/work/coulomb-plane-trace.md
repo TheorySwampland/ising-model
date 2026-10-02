@@ -278,7 +278,7 @@ Put \(m_N^{\mathcal O}=\mathbb E[U_N\mid\mathcal O_N]\). Applying the tower prop
 \tag{21}
 \]
 
-and the corresponding conditional polynomial moments converge in \(L^2\). These are assertions on the joint spin-mask probability space. Since \(\chi_N/N\to\infty\), the sufficient density in (18) can tend to zero. Neither necessity of that density nor a statement for every deterministic sparse plane subset is proved. The complementary [reveal bound](boundary-reveal-bound.md#sparse-plane-patch) proves vanishing prediction from a fixed macroscopic plane patch when \(p_N\chi_N/N\to0\); its fixed-patch scope does not establish a necessary density for observing the entire infinite plane.
+and the corresponding conditional polynomial moments converge in \(L^2\). These are assertions on the joint spin-mask probability space. Since \(\chi_N/N\to\infty\), the sufficient density in (18) can tend to zero. Neither necessity of that density nor a statement for every deterministic sparse plane subset is proved. The complementary [reveal bound](boundary-reveal-bound.md#sparse-plane-patch) proves vanishing centered Lipschitz prediction from a fixed macroscopic plane patch when \(p_N\chi_N/N\to0\); its fixed-patch scope does not establish a necessary density for observing the entire infinite plane.
 
 The new plane conclusions are necessary behavior of the selected Coulomb branch. They neither identify the zero-field free-half-space limit nor prove a nonzero regression defect. The non-Gaussian conformal-limit objective remains unresolved.
 
