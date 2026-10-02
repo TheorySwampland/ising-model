@@ -1,13 +1,14 @@
 # Critical 3D Ising conformal limit — GPT-6 Astra Pro continuation
 
-This unit continues the same fixed-model problem as the read-only predecessor. It does not replace that unit or modify its status.
+This unit continues the fixed-model problem of the read-only predecessor. The full non-Gaussian conformal scaling-limit target remains unresolved.
 
 * [Research entry](ENTRY.md), [exact target](input/problem.md), and [source provenance](input/provenance.json).
 * [Current status](output/status.md) and [research ledger](work/research-ledger.md).
-* [Complete star-information theorem](work/star-overlap-information.md), [self-review](work/review-star-information.md), and [exact finite checks](checks/check_star_information.py).
+* [Original star-information theorem](work/star-overlap-information.md), [self-review](work/review-star-information.md), and [exact checks](checks/check_star_information.py).
+* [Weighted spectral theorem and tree-attachment transfer](work/weighted-star-tree-attachments.md), [self-review](work/review-weighted-tree-information.md), and [exact checks](checks/check_weighted_tree_information.py).
 
-The first completed result is a uniform second-order even-overlap information bound on finite ferromagnetic stars, including simultaneously branched probes and observations, arbitrary couplings, and optional sampling of the center. It also covers symmetric noisy observations and specified attached components. It does not require an inverse-bubble observation window.
+The homogeneous star bound now has a heterogeneous, covariance-operator formulation. It retains constant 32 and requires no inverse-bubble smallness condition. A core-transfer theorem covers sources on a star subgraph and observations throughout arbitrary source-free attached trees, with no dependence on their depth or number. Source-bearing branches cannot simply be projected away; an exact guard is recorded.
 
-This closes the single-junction case beyond the predecessor's geodesic-support results. General trees with multiple branching junctions and the critical cubic lattice remain untreated. The full non-Gaussian conformal scaling-limit target remains unresolved.
+General multi-junction source support and cubic-lattice cycles are not covered by that bound. No critical exponent, full-law uniqueness, non-Gaussianity, or special conformal covariance is established.
 
-Run the exact checks from this unit with `uv run --offline python checks/check_star_information.py`. Recreate the stored report by adding `--write-results output/star-information-checks.json`. The script uses only the Python standard library. It performs no network requests and does not write into the predecessor.
+Run each checker from this unit with `uv run --offline python checks/<script>.py`. Use its `--write-results output/<report>.json` option to recreate the corresponding stored report. The scripts use only the standard library, make no network requests, and do not write to the predecessor.

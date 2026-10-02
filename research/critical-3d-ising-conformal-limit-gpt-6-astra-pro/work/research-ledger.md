@@ -2,28 +2,30 @@
 
 ## Baseline and scope
 
-The unit starts from remote main at `5318328d10ccb2f469af4134f4d691abe71783bb`. The predecessor subtree is `bc5e56f23a2038a2aa6cc7f804ce2fb5a5c00b04`. Its contents and all files outside this new unit are read-only for this task. The exact critical-lattice target is unchanged.
+The unit starts from remote main at `5318328d10ccb2f469af4134f4d691abe71783bb`. The predecessor subtree is `bc5e56f23a2038a2aa6cc7f804ce2fb5a5c00b04`. Its contents and all files outside this new unit are read-only. The exact critical-lattice target is unchanged.
 
-The old unit's entry and target were read, with selective orientation through its long status and ledger. The full derivation relevant to this batch is its `work/overlap-path-information.md`, particularly the arbitrary-target channel comparison and geodesic-source extension. Earlier review labels were not treated as independent verification.
+The old entry and target were read, with selective orientation through its long status and ledger. The derivation relevant to the first result was `work/overlap-path-information.md`, particularly its arbitrary-target channel comparison and geodesic-source extension. Earlier review labels were not treated as independent verification.
 
 ## Batch 1 — isolated continuation
 
-Commit `553cc8ed05424b5db7b0a798f691e609e6d3139d` establishes the new entry, target, provenance, orientation, and initial status. The target remains the full conjunction, not just an information-theoretic subproblem. Local ordinary git transport failed to resolve github.com; authenticated GitHub Git-data calls were used to create a single-parent commit and fast-forward main. No temporary branch or Actions computation was used.
+Commit `553cc8ed05424b5db7b0a798f691e609e6d3139d` establishes the new entry, target, provenance, orientation, and initial status. Local ordinary git transport failed to resolve github.com; authenticated Git-data calls created a single-parent commit and fast-forward main. No temporary branch or Actions computation was used.
 
 ## Batch 2 — one-junction branching result
 
-The old path result does not address a star with three or more source and observation arms. The initial free-root shortcut was rejected: although the central overlap sign is independent of M^2, it can make a single leaf informative. The replacement is the hidden-sign lemma (5), proved by a weak-total-bias Walsh bound and a strong-bias dominant-coordinate decomposition.
+Commit `26c355912312cec7ac7eeb1a1e49ba7afab226e2` proves J_D(s) <= 32 s^2 B_D R_D(0) on every finite ferromagnetic star with nonnegative weights and an optionally sampled hub. The free-root shortcut was rejected because it can make one leaf informative. The replacement is the hidden-sign lemma, proved by a weak-total-bias Walsh bound and a strong-bias dominant-coordinate decomposition.
 
-This yields a complete proof of J_D(s) <= 32 s^2 B_D R_D(0) on every finite ferromagnetic star with nonnegative probe weights, including a genuinely sampled root. The proof has no inverse-bubble smallness condition. Symmetric observation channels, specified attached components, and source-free/observation-free edge subdivisions are included. The [theorem note](star-overlap-information.md) contains the full derivation and the [self-review](review-star-information.md) records its limits.
+The [theorem](star-overlap-information.md), [self-review](review-star-information.md), [checker](../checks/check_star_information.py), and [report](../output/star-information-checks.json) record the proof and exact tests. The statement includes symmetric channels and its specified attached-component and subdivision cases. It does not require inverse-bubble smallness.
 
-The [exact checker](../checks/check_star_information.py) and [stored report](../output/star-information-checks.json) provide rational two-replica checks independent of the formula's implementation. Computation was performed directly in the execution environment. It was not delegated to CI, an external service, or an independent agent.
+## Batch 3 — weighted norm and arbitrary observation branches
 
-## Not concluded
+The resumed baseline was remote main `26c355912312cec7ac7eeb1a1e49ba7afab226e2`. The complete star proof was reread, including its conditional-square formula and hidden-sign constants. Ordinary git transport again failed DNS resolution; the authenticated connector remained available.
 
-No result here establishes a scale exponent, fixed pure-power normalization, uniqueness of the full critical field, non-Gaussianity, or special conformal invariance for the cubic-lattice Ising model. No general-tree information theorem is claimed.
+The [weighted theorem](weighted-star-tree-attachments.md) retains constant 32 with heterogeneous probabilities and the weighted overlap covariance operator norm. The rank-one covariance decomposition controls all hub/leaf factors before a row-sum bound is taken. The general core-transfer principle uses scalar BMS root messages, total-covariance compression, and exact source-profile factorization to allow arbitrary source-free attached observation trees with no depth penalty.
 
-The new obstruction to automatic induction is explicit: a general tree's source-to-source paths create edge-overlap monomials of degree greater than two, and multiple junctions couple the source-response terms. A useful next lemma would combine path-gap orthogonality with the hidden-sign bound while preserving the *original* observation bubble and profile norm without depth-dependent losses. After that, cycles would remain a separate obstacle.
+The [exact checker](../checks/check_weighted_tree_information.py) passed 16 full table identities, 160 weighted information inequalities, 490 root-channel bounds, and 16 rational PSD compression checks. It also verifies a nonzero-information guard against projecting sources out of an observed branch. See the [report](../output/weighted-tree-information-checks.json) and [self-review](review-weighted-tree-information.md). Computation occurred in the execution environment, not CI.
 
-## Evidence available for handoff
+## Not concluded and handoff
 
-The proof and its finite checks are complete for the stated star class. The numerical constants are deliberately unoptimized. This batch has self-review and exact regression checks, not independent-agent review or proof-assistant certification. New work should begin by checking the proof directly and addressing the higher-degree/multiple-junction issue rather than declaring the continuum target solved.
+No result here establishes a scale exponent, constant pure-power normalization, unique full critical field, non-Gaussianity, or special conformal invariance. The weighted bound covers arbitrary observation branching when sources stay on a star core; it does not cover arbitrary source support on a tree or cubic-lattice cycles.
+
+For a source-bearing branch, its observations are not conditionally independent of the target given the attachment overlap. An induction must retain additional source responses rather than repeat scalar root-channel compression. The exact finite-model proofs have self-review and separate implementations, not independent-agent or proof-assistant certification. No literature-wide novelty claim is made.

@@ -1,30 +1,33 @@
 # Research status
 
-Updated 2026-10-02. The fixed critical-lattice proposition is still unresolved. This unit has not established the pure-power normalization, unique full law, non-Gaussianity, or special conformal covariance required by [the target](../input/problem.md).
+Updated 2026-10-02. The fixed critical-lattice proposition remains unresolved. This unit has not established the pure-power normalization, unique full law, non-Gaussianity, or special conformal covariance required by [the target](../input/problem.md).
 
-## Completed in this unit
+## Completed finite-model results
 
-[Absolute even-overlap information on a star](../work/star-overlap-information.md) gives a complete finite-model proof. For every finite zero-field ferromagnetic star, arbitrary nonnegative probe M, arbitrary observed vertex set D (possibly including the center), and every reveal probability 0 <= s <= 1,
+The [original star theorem](../work/star-overlap-information.md) proves J_D(s) <= 32 s^2 B_D R_D(0) for arbitrary nonnegative sources and observations on a finite ferromagnetic star. It includes optional hub sampling, symmetric noise, and its stated attached-component corollaries.
+
+The [weighted refinement](../work/weighted-star-tree-attachments.md) proves
 
 \[
-\mathcal J_D(s)=\mathbb E_{S_s}\operatorname{Var}(\mathbb E[M^2\mid\rho_{S_s}])
-\le32s^2\mathcal B_D R_D(0),
+\mathcal J_D(q)\le32\Lambda_D(q)\mathcal R_D(q),\qquad
+\Lambda_D(q)=\|\operatorname{diag}(\sqrt q)(G(d,e)^2)\operatorname{diag}(\sqrt q)\|,
+\qquad \mathcal R_D(q)=\tfrac14\sum_dq_dF_d^4.
 \]
 
-where B_D=max_{u in D}sum_{v in D}G(u,v)^2 and R_D(0)=(1/4)sum_{u in D}(E[M sigma_u])^4. No inverse-bubble smallness condition is needed. Both source and observation sets may occupy arbitrarily many arms, outside any one geodesic.
+This includes heterogeneous independent reveals and BMS channels bounded by the respective uniform-input fractions q_d. Homogeneous sampling replaces the earlier maximum row sum by the smaller overlap covariance operator norm. There is no smallness assumption.
 
-The proof introduces a uniform hidden-sign linear-prediction lemma, then reduces the star's conditional square exactly to independent-edge terms of degrees one and two. The theorem extends to independent binary memoryless symmetric observations, including Gaussian channels, and to components attached at single core vertices when observations remain on the core. Source-free and observation-free subdivisions of core edges are also allowed.
-
-The proof uses no claimed continuum theorem from the predecessor. The finite-star result is new to this continuation; literature-wide novelty has not been established.
+A general core-transfer theorem preserves both this norm and the source-profile factor when source-free trees are attached at individual core vertices. Applying it to a star gives the same constant 32 for sources supported on a star subgraph and observations anywhere in arbitrarily many, arbitrarily deep attached branching trees. The branches need not be unobserved. Source support spread over several junctions remains outside the theorem.
 
 ## Verification
 
-The [exact verifier](../checks/check_star_information.py) passed 99 hidden-sign lemma cases, 1,290 star inequalities across 16 star models and all their observed subsets at five sampling probabilities, and 24 arbitrary-prior BSC-to-erasure comparisons. Original two-replica enumeration and the degree-two reduction agree exactly as complete probability/target-mass tables. All calculations use rational arithmetic, not Monte Carlo. The [stored report](star-information-checks.json) includes the script hash.
+The first checker passed 99 hidden-sign cases, 1,290 star inequalities on 16 star models, and 24 arbitrary-prior BSC-to-erasure comparisons; see [its report](star-information-checks.json).
 
-A [self-review](../work/review-star-information.md) records the proof dependencies, edge cases, and evidence limits. No independent agent or proof-assistant certification is claimed.
+The new [weighted-tree checker](../checks/check_weighted_tree_information.py) passed 16 complete original-replica versus overlap-path table identities, 160 weighted information inequalities, 490 root-channel inequalities, and 16 exact PSD compression checks; see [its report](weighted-tree-information-checks.json). It uses an exact lower Rayleigh bound in the tested spectral RHS, so no rounded eigenvalue acceptance is involved. A three-vertex observed-source projection guard has actual information 3/5 versus the incorrectly projected zero.
+
+All computations were executed locally with rational arithmetic. The proofs have labeled self-reviews and separate implementations, not independent-agent or proof-assistant certification. Literature-wide novelty is not claimed.
 
 ## Remaining route
 
-The predecessor's gap is narrowed for a single branching junction. General trees with both sources and observations spread across multiple junctions are still not covered. The next missing estimate must control path-supported higher-degree source polynomials and preserve the original bubble/profile normalization without constants growing with depth. Cubic-lattice cycles need an additional argument even after a general-tree result.
+The attachment result removes observation-only branching and depth as separate sources of constants. It does not remove source-bearing junctions: conditional target responses there cannot be replaced by a single channel for the root overlap. A uniform estimate must retain those responses and preserve the original covariance/profile normalization. Cubic-lattice cycles require a further argument.
 
-The old unit remains read-only; this unit does not alter or certify its historical results. See the [ledger](../work/research-ledger.md) and [provenance](../input/provenance.json).
+The predecessor is unchanged and is not retrospectively certified by this unit. See the [ledger](../work/research-ledger.md) and [provenance](../input/provenance.json).

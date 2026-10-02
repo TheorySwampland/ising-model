@@ -1,0 +1,86 @@
+{
+  "arithmetic": "fractions.Fraction; exact enumeration and spectral certificates",
+  "seed": 20261003,
+  "models": 16,
+  "full_table_identities": 16,
+  "weighted_information_checks": 160,
+  "root_channel_checks": 490,
+  "exact_psd_compression_checks": 16,
+  "max_lhs_over_certified_lower_spectral_rhs": "6482432509212538557393085373661546111620853750000000000000000/1005504698353626654520813063220582773515641724096397158129093983",
+  "branched_attachment_sample": {
+    "vertices": 7,
+    "core": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "edges": [
+      [
+        0,
+        1,
+        "1/100"
+      ],
+      [
+        0,
+        2,
+        "3/4"
+      ],
+      [
+        0,
+        3,
+        "1/3"
+      ],
+      [
+        1,
+        4,
+        "1/2"
+      ],
+      [
+        1,
+        5,
+        "99/100"
+      ],
+      [
+        5,
+        6,
+        "1/100"
+      ]
+    ],
+    "weights": [
+      "1",
+      "2/3",
+      "1",
+      "2/3",
+      "0",
+      "0",
+      "0"
+    ],
+    "sampling": [
+      "1/10",
+      "1/10",
+      "1/10",
+      "1/10",
+      "1/10",
+      "1/10",
+      "1/10"
+    ],
+    "information_interval_1e12": [
+      "17793307689/1000000000000",
+      "1779330769/100000000000"
+    ],
+    "lambda_interval": [
+      "91389309952449/560000000000000",
+      "1003664417/4500000000"
+    ],
+    "weighted_response": "53545695521606974908369680264881/67184640000000000000000000000000",
+    "certified_rhs": "1631168054881200053438428346820068385278214523/391910400000000000000000000000000000000000000"
+  },
+  "invalid_source_projection_guard": {
+    "actual_information": "3/5",
+    "projected_information": "0"
+  },
+  "all_checks_passed": true,
+  "scope": "Weighted stars and source-free tree attachments; not arbitrary tree source support.",
+  "script_sha256": "82a67c8385a7bc24676cc5f06bfb4f38cf13ae1d1761c0d153ea5a8e40234608"
+}
