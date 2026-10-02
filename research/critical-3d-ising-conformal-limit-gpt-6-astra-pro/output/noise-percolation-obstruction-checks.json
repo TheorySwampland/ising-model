@@ -1,0 +1,52 @@
+{
+  "arithmetic": "fractions.Fraction; exact enumeration and rational identities",
+  "tree_two_pin_checks": 22,
+  "cycle_counterexamples": [
+    {
+      "vertices": 3,
+      "t": "1/2",
+      "G": "2/3",
+      "J": "80/117",
+      "K": "95/144",
+      "difference": "5/208",
+      "ratio": "256/247",
+      "corrected_upper": "95/81"
+    },
+    {
+      "vertices": 4,
+      "t": "1/3",
+      "G": "15/41",
+      "J": "655200/1601993",
+      "K": "4292288/11029041",
+      "difference": "208216736/10510676073",
+      "ratio": "1476225/1404722",
+      "corrected_upper": "4292288/5582601"
+    },
+    {
+      "vertices": 4,
+      "t": "1/5",
+      "G": "65/313",
+      "J": "792136800/5005921993",
+      "K": "5867999424/38269140625",
+      "difference": "9591270931872/1955438278515625",
+      "ratio": "1650390625/1599233906",
+      "corrected_upper": "5867999424/19165185625"
+    }
+  ],
+  "square_identity_checks": 23,
+  "path_threshold_checks": 36,
+  "coarse_graining_guard": {
+    "J": "15/68",
+    "invalid_upper": "3/20"
+  },
+  "parity_group_guard": {
+    "joint": "9999/10000",
+    "separate_sum": "99/5000",
+    "ratio": "101/2"
+  },
+  "disjoint_plaquette_geometry_checks": 9,
+  "all_checks_passed": true,
+  "script_sha256": "64db425fb1353d2786ea54071afc734c926cc5568754b67f2e3eeb6637474e2c",
+  "helper_sha256": "b3aa524ca6cd75d3462bee2ec789730053c283aeca7ed2a3a9f63516ac86d312",
+  "scope": "The all-length and cubic-volume conclusions use the written proofs, not finite tests."
+}
