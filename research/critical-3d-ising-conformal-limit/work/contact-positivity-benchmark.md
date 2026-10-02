@@ -2,6 +2,8 @@
 
 Written 2026-10-02. Gaussian contact contraction does not, by itself, identify an independent Gaussian component of a random field. This note constructs a stationary, reflection-positive random distribution on the line whose contact-subtracted moment functional has a negative polynomial square. Its regular moments are nonnegative, have exponential covariance decay, and satisfy the recursive upper pairing bound. **The basic example fails the lower Griffiths inequality.**
 
+The later [Gibbs cell theorem](gibbs-contact-splitting.md) proves ordinary positivity of the regular hierarchy for every tangent of the specified three-dimensional critical model. It uses the exact Gibbs cell structure and reflected-current screening, which these comparison fields do not supply. The counterexamples below retain their stated auxiliary scope.
+
 A separate constant-mixture extension restores every moment Griffiths lower bound and the numerical four-point current bound. That extension still has a negative regular polynomial square, but **its covariance does not decay and it fails polynomial clustering**. Neither construction is three-dimensional, an exact critical Ising tangent, or a counterexample to the research problem. Association for arbitrary increasing observables is not established for either construction.
 
 The distinction addressed here is the one retained in [the contact decomposition](contact-moment-decomposition.md#regular-hierarchy-and-reflection-positivity): positivity of the full field and reflection positivity of the regular hierarchy do not automatically give ordinary positivity of that hierarchy.

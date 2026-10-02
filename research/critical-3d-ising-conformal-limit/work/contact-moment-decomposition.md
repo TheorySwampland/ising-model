@@ -2,6 +2,8 @@
 
 Written 2026-10-02. Every normalized field tangent of the exact critical model has covariance \(C=c\delta_0+C_0(x)\,dx\). The covariance atom determines **all** collision terms in its higher moments: they are Gaussian pair contractions of strength \(c\). Every connected cumulant of order at least four is absolutely continuous, even when \(c>0\). This extends the separated-current non-Gaussianity criterion to tangents with mixed contact covariance. The result does not assert that an independent white-noise field can be subtracted from the law.
 
+The later [Gibbs cell theorem](gibbs-contact-splitting.md) now realizes this regular hierarchy by a genuine random tempered distribution and proves an independent white-noise decomposition for every tangent of the exact critical model. The normal-order proof below remains valid; its ordinary-positivity question is resolved there using additional Gibbs and reflection-screen information.
+
 ## Setting and statement
 
 Let \(X\) be any field tangent obtained by susceptibility normalization or normalization by a fixed positive test, as in [compactness](compactness-route.md) and [arbitrary covariance](arbitrary-tangent-covariance.md). Write its full two-point measure as

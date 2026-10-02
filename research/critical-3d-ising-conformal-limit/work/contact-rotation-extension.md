@@ -2,6 +2,8 @@
 
 Written 2026-10-02. The covariance contact-free hypothesis can be removed from the bounded-insertion rotation theorem. For an arbitrary Ising tangent with covariance \(c\delta_0+C_0\,dx\), it is enough that the radial noncontact part have an integrable one-dimensional tail. No ultraviolet power bound is needed. Consequently **absence of a Coulomb Gaussian tangent alone implies Euclidean invariance of every tangent**; exclusion of white noise and a strict lower doubling bound are unnecessary for this symmetry conclusion. Neither Coulomb exclusion nor the full target limit is proved here.
 
+The subsequent [Gibbs cell theorem](gibbs-contact-splitting.md) additionally realizes the regular hierarchy as a genuine field law and splits the contact as independent white noise. The rotation argument below only needs its stated OS normal-order construction and retains its integrable-tail premise.
+
 ## Statement
 
 Let \(\mu\) be any normalized field tangent of the exact critical model, and write its full covariance as

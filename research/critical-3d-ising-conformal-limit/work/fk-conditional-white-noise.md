@@ -2,6 +2,8 @@
 
 Written 2026-09-29. Under a hypothetical white covariance tangent, the spin field has a stronger conditional limit: after revealing the whole FK geometry, every fixed finite collection of bulk smears still converges to Gaussian white noise, in probability over that geometry. In particular, FK geometry itself asymptotically predicts no bounded continuous function of these smears. This upgrades the marked-cluster criterion in [the boundary-prediction note](fk-boundary-prediction.md) to bounded Lipschitz functions of the field. It does not prove that the marked-cluster criterion holds.
 
+The separate [reflected-current screen theorem](reflected-current-screen.md#white-sequence-consequence) now proves conditional white-law concentration along a hypothetical white tangent, given the entire cube exterior, for fixed compactly supported bulk probes a positive macroscopic distance inside the cube. Reflection and current screening supply this spin-conditioning result; the theorem below concerns conditioning on FK geometry. Neither result proves concentration under their joint conditioning or vanishing of the marked FK boundary mass. Absolute flux contraction and white-endpoint exclusion remain open.
+
 ## Setting and statement
 
 Use the exact critical free nearest-neighbor Ising state on \(\mathbb Z^3\), with its Edwards–Sokal coupling \((\omega,\sigma)\). Critical magnetization continuity implies that all FK clusters are finite almost surely; conditional on \(\omega\), their signs \(\varepsilon_C\) are independent and fair. Write

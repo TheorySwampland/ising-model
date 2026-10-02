@@ -2,6 +2,8 @@
 
 Written 2026-09-29. For the prescribed critical free nearest-neighbor Ising state, a hypothetical pure-contact covariance tangent survives restriction to a free finite cube of fixed macroscopic size, with the same normalization. The entire field in that cube converges to white noise restricted to the cube, including every mixed moment. This is a consequence of scalar locality and an arbitrary-field Ising covariance inequality; it does not follow from the covariance estimates alone. There is also conditional concentration given every spin in an opposite closed half-space. Neither conclusion supplies the absolute boundary-flux estimate needed for a finite-size contraction.
 
+The subsequent [reflected-current screen theorem](reflected-current-screen.md#white-sequence-consequence) proves conditional white-law concentration along a hypothetical white tangent for fixed bulk probes supported a positive macroscopic distance inside a cube, given every spin in its exterior. Reflection and current screening therefore close the joined-face prediction gap discussed below. Vanishing of the marked FK boundary mass or the accumulated reveal remainder, an absolute flux contraction, and exclusion of the white endpoint remain open.
+
 ## Statement
 
 Write

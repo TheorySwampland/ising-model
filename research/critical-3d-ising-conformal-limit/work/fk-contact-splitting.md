@@ -2,6 +2,8 @@
 
 Written 2026-10-02. The contact-moment identity alone does not prove that Gaussian white noise can be subtracted independently from an Ising tangent. This note gives a sufficient FK geometry estimate and proves the resulting decomposition. The estimate says that clusters whose physical diameter tends to zero carry the entire contact covariance. It is an additional input, not a consequence established here for the critical model. Unconditionally, every subsequential limit of the lattice FK conditional-covariance measures has deterministic diagonal part equal to the contact covariance; the final proof section establishes this weaker conclusion separately.
 
+The separate [Gibbs cell theorem](gibbs-contact-splitting.md) now proves the independent white-noise law decomposition for every actual critical-model tangent, without the geometric hypothesis below. It uses conditional cell fluctuations and does not establish diameter capture or whole-FK-cluster extraction.
+
 ## Setting and criterion
 
 Use the exact critical free nearest-neighbor Ising state on \(\mathbb Z^3\) and its free Edwards–Sokal coupling \((\omega,\sigma)\). Critical magnetization continuity excludes an infinite FK cluster, so conditional on \(\omega\), every cluster \(C\) has an independent fair sign \(\varepsilon_C\). The convention and its source are recorded in [FK boundary prediction](fk-boundary-prediction.md) and [conditional white noise](fk-conditional-white-noise.md).

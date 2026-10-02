@@ -4,6 +4,8 @@ This note isolates an exact bound for prediction from the whole boundary of a cu
 
 The later [conditional-white theorem](fk-conditional-white-noise.md) proves Gaussian white noise conditional on the whole FK geometry from covariance collapse alone. It extends the criterion below to bounded Lipschitz bulk observables through an exact nonlinear boundary inequality. The boundary-attached squared-mass estimate itself remains additional.
 
+The subsequent [reflected-current screen theorem](reflected-current-screen.md#white-sequence-consequence) proves conditional white-law concentration along a hypothetical white tangent, given every exterior spin of a cube, for fixed compactly supported bulk probes a positive macroscopic distance inside the cube. Its reflection/current argument does not establish the marked FK mass estimate below or concentration after jointly revealing FK geometry and exterior spins. The marked-mass criterion, absolute flux contraction, and white-endpoint exclusion remain open.
+
 ## Finite-volume identity and bound
 
 Let a finite graph carry the zero-field ferromagnetic Ising measure with free boundary condition. In its Edwards–Sokal coupling, write \(\omega\) for the FK configuration and \(\mathcal C(\omega)\) for its open clusters. For disjoint vertex sets \(D,B\), real weights \(w_x\), and

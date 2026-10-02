@@ -4,6 +4,8 @@ Written 2026-10-02. Sequential single-spin revelation gives an exact upper bound
 
 An exact three-spin example also shows that arbitrary external fields can increase the variance of prediction from a two-spin set. Thus the single-spin comparison used here cannot be replaced by an unproved comparison for a whole face. Neither result resolves the scaling-limit problem in [the entry](../ENTRY.md).
 
+The later [reflected-current screen theorem](reflected-current-screen.md#white-sequence-consequence) proves conditional white-law concentration along a hypothetical white tangent, given the entire cube exterior, for fixed compactly supported bulk probes a positive macroscopic distance inside the cube. It uses reflection and current screening. This does not prove vanishing of the accumulated remainder in the [ordered reveal decomposition](ordered-reveal-decomposition.md), or of the marked FK boundary mass. Absolute flux contraction and white-endpoint exclusion also remain open; the reveal bounds below retain their stated scope.
+
 ## Ordered reveal
 
 Let \(V\) be a finite graph with nonnegative finite Ising couplings. Allow arbitrary finite external fields \(h\), and write \(\mathbb E_h\) for its expectation. Let

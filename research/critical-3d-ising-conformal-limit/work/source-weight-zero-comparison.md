@@ -2,6 +2,8 @@
 
 Written 2026-10-02. Increasing nonnegative observation weights, while keeping the Ising measure fixed, moves every ordered positive unnormalized Lee–Yang zero toward the origin. This gives a quantitative comparison of normalized scalar laws that is linear in an ordered-source variance deficit. A positive decomposition of zero velocities identifies the cancellation still needed for geometric normalization. Neither regular variation nor convergence of the constant amplitude is proved. No novelty claim is made.
 
+The subsequent [local Lee–Yang response theorem](local-lee-yang-response.md) strengthens the infinite-state conclusion below: all finite-support real zeros are simple, nonzero nonnegative source increases give strict raw-zero ordering, and the zero-velocity formulas hold directly in the critical free state. Its constants depend on the support, so the scale-normalization gap remains.
+
 The infinite-volume state throughout is the critical free state specified in [the problem](../input/problem.md). The finite-graph argument uses connected nearest-neighbor graphs with a common positive coupling and zero field. It does not use coupling monotonicity of Ursell functions or of Lee–Yang zeros; the dependency issue in [the cumulant audit](cumulant-monotonicity-audit.md) is therefore immaterial to this proof.
 
 ## Ordered zero
