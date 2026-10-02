@@ -2,7 +2,7 @@
 
 Written 2026-10-02. The absolute even-information estimate left open in [the several-pin obstruction note](overlap-multipin-obstruction.md#what-remains-possible) holds on every finite free Ising path, uniformly over its size, finite nonnegative couplings, nonnegative probe weights, and observed vertex set. The constant is universal on each fixed inverse-bubble window. This is the same family on which domination by the sum of exact two-pin information fails.
 
-An elementary comparison, valid for every binary input law and square-integrable target, bounds prediction from independent binary symmetric channels by prediction from independent perfect reveals. It transfers the path estimate to Gaussian observations. The result also holds when arbitrary finite zero-field ferromagnetic components are attached at single vertices of the observed path. A general lattice estimate is not proved, and no Gaussian endpoint is excluded here.
+An elementary comparison, valid for every binary input law and square-integrable target, bounds prediction from independent binary symmetric channels by prediction from independent perfect reveals. It transfers the path estimate to Gaussian observations. Two extensions allow a larger graph: an arbitrary probe with observations on a path and components attached at its vertices, or a probe supported on one geodesic of a tree with observations anywhere in that tree. The second extension uses tree messages and a covariance compression to retain the bubble sum on the actual observation set. A general lattice estimate is not proved, and no Gaussian endpoint is excluded here.
 
 ## The absolute estimate
 
@@ -323,8 +323,130 @@ Each component partition function is independent of the sign fixed at its attach
 
 For the second identity, first condition on both replica spine configurations and then use the tower property. Consequently the unnormalized information \(\mathcal J_D(s)\) agrees exactly with that of the projected path probe. Also \(F_u=\mathbb E[\widetilde M\sigma_u]\) for \(u\in D\), and the correlations between observed sites are the spine correlations. Thus \(R_D(0)\) and \(\mathcal B_D\) also agree, and (4)–(5) and (25) hold unchanged. The normalized \(\chi^2\) quantities need not agree, because \(V_M\) changes by the constant \(C\).
 
-This includes every finite ferromagnetic tree when all observed sites lie on one geodesic, and arbitrary components with cycles attached at single spine vertices. It does not include a general branched observation set or a cycle that joins two different spine vertices. The proof uses independent gap coordinates and exact path multiplication in (18); no replacement for these steps on the cubic lattice is established here.
+This includes every finite ferromagnetic tree when all observed sites lie on one geodesic, and arbitrary components with cycles attached at single spine vertices. Here the probe may be supported anywhere, while the observations stay on the spine. The next extension allows observations throughout a tree when the probe is supported on one geodesic. Neither extension gives the estimate for a general branched probe and a general branched observation set, or for cycles joining different spine vertices.
+
+## Unequal observation probabilities on a path
+
+The path argument also permits independent pin probabilities \(q_v\in[0,1]\) varying with the vertex. Use the path profiles \(F_v\), and define
+
+\[
+T_{uv}=\mathbf1_{\{u<v\}}\sqrt{q_u}\,G(u,v)^2\sqrt{q_v},
+\qquad Q=T+T^{\mathsf T},
+\qquad h_v=\sqrt{q_v}F_v^2,
+\qquad \gamma=\lVert Q\rVert_{2\to2}.
+\tag{28}
+\]
+
+For retained endpoints \(u<v\), the expected number of gap subsets spanning them is now
+
+\[
+\frac12\left[
+\prod_{u<z<v}(1+q_z)+\prod_{u<z<v}(1-q_z)
+\right]
+=\sum_{\substack{I\subset(u,v)\\|I|\text{ even}}}\prod_{z\in I}q_z.
+\tag{29}
+\]
+
+As before, this follows by counting one subset when there is no interior pin and \(2^{m-1}\) when there are \(m\ge1\) interior pins. Products over the original path vertices can include vertices with pin probability zero. Path multiplication now gives
+
+\[
+(T^n)_{uv}
+=\mathbf1_{\{u<v\}}\sqrt{q_uq_v}\,G(u,v)^2
+\sum_{u<z_1<\cdots<z_{n-1}<v}\prod_{j=1}^{n-1}q_{z_j}.
+\tag{30}
+\]
+
+The endpoint probabilities in (29), together with the coefficient bound (12), therefore give exactly the same matrix estimate as (19). Using (20) with \(\gamma\) in place of \(b_D\) proves, when \(\gamma<1\),
+
+\[
+\boxed{
+\mathbb E_S\operatorname{Var}(\mathbb E[M^2\mid\rho_S])
+\le4h^{\mathsf T}\left(\sum_{j\ge0}T^{2j+1}\right)h
+\le\frac{2\gamma}{1-\gamma^2}\sum_vq_vF_v^4.
+}
+\tag{31}
+\]
+
+The first series is finite. The geometric series only bounds it and requires \(\gamma<1\). This statement also covers zero pin probabilities and a path consisting of one vertex.
+
+## A geodesic probe with observations throughout a tree
+
+Let the underlying finite free graph now be a tree, with finite nonnegative couplings and zero field. Suppose the nonnegative probe \(M\) is supported on one geodesic \(P\). The observation set \(D\) may lie anywhere in the tree. At each site of \(D\), observe \(\rho_d\) through an independent binary memoryless symmetric channel whose uniform-input explained fraction is at most \(p\). All channel noise is independent of the replicas. Denote the complete output by \(Y_D\); an erasure output includes its mask. Define \(F_d\), \(\mathcal B_D\), and \(R_D(0)\) on the whole tree by (2).
+
+**Proposition.** For \(p\mathcal B_D<1\),
+
+\[
+\boxed{
+\operatorname{Var}(\mathbb E[M^2\mid Y_D])
+\le\frac{8p^2\mathcal B_D}{1-p^2\mathcal B_D^2}\,R_D(0).
+}
+\tag{32}
+\]
+
+Thus Bernoulli-\(s\) overlap pins satisfy (32) with \(p=s\). Gaussian observations \(\sqrt\lambda\rho_d+Z_d\) satisfy it with \(p=r(\lambda)\), and hence with \(p=\lambda\) whenever \(\lambda\mathcal B_D<1\). The constant on \(p\mathcal B_D\le\alpha<1\) is \(8/(1-\alpha^2)\), with no dependence on the tree size, couplings, or source support along \(P\).
+
+To prove this, remove the edges of \(P\), and let \(T_v\) be the component attached at \(v\in P\). Set
+
+\[
+D_v=D\cap T_v,\qquad
+A_v=\sum_{d\in D_v}G(d,v)^4.
+\tag{33}
+\]
+
+The overlap field on a tree is itself a binary broadcast process: its edge products are independent, with means \(t_e^2\). Conditional on \(\rho_P\), the outputs from the different \(T_v\) are independent. The entire output from \(D_v\) is a binary symmetric channel for \(\rho_v\); write \(q_v\) for its uniform-input explained fraction.
+
+Two elementary rules control this channel. Passing a binary symmetric channel through a preceding binary symmetric edge of reliability \(\theta\) multiplies its explained fraction by \(\theta^2\): its uniform-input likelihood statistic changes from \(\delta\) to \(\theta\delta\). Combining conditionally independent channels for the same binary input gives an explained fraction at most the sum of their fractions. Indeed, (23) replaces them by independent erasures, whose combined reveal probability is \(1-\prod_j(1-r_j)\le\sum_jr_j\).
+
+Apply these rules recursively from the leaves of each attached tree. A directly observed vertex contributes at most \(p\), and every traversed overlap edge contributes \(t_e^4\). Consequently
+
+\[
+0\le q_v\le p\sum_{d\in D_v}G(d,v)^4=pA_v.
+\tag{34}
+\]
+
+This estimate permits the upper bound to exceed one; the actual \(q_v\) remains a channel fraction in \([0,1]\). An empty \(D_v\) gives \(q_v=0\).
+
+The channel replacement also applies to the target \(M^2\). Conditional on both replica spine configurations, the attached-tree output laws depend on those configurations only through \(\rho_P\). Since \(M\) is supported on \(P\), those outputs are therefore independent of the target given \(\rho_P\). Equation (23) replaces the attached-tree channels by independent spine erasures of probabilities \(q_v\), and (31) applies to the original free path marginal on \(P\).
+
+It remains to bound the matrix norm in (28) by the bubble sum on \(D\). Let \(C_P\) and \(C_D\) be the covariance matrices of the overlap field restricted to those sets. Their entries are \(G(u,v)^2\). Define a matrix with rows in \(D\) and columns in \(P\) by
+
+\[
+L_{dv}=\mathbf1_{\{d\in D_v\}}G(d,v)^2,
+\qquad
+K=\operatorname{Cov}(\mathbb E[\rho_D\mid\rho_P])
+=LC_PL^{\mathsf T}\preceq C_D.
+\tag{35}
+\]
+
+The conditional mean identity is \(\mathbb E[\rho_d\mid\rho_P]=G(d,v)^2\rho_v\) for \(d\in D_v\). The last inequality is the law of total covariance and is a positive-semidefinite matrix inequality.
+
+Omit columns with \(A_v=0\), and put \(U=L\operatorname{diag}(A)^{-1/2}\). Its columns have disjoint supports and norm one, so \(U^{\mathsf T}U=I\). Hence
+
+\[
+H=\operatorname{diag}(A)^{1/2}C_P\operatorname{diag}(A)^{1/2}
+=U^{\mathsf T}KU
+\preceq U^{\mathsf T}C_DU,
+\qquad
+\lVert H\rVert_{2\to2}\le\lVert C_D\rVert_{2\to2}\le\mathcal B_D.
+\tag{36}
+\]
+
+All entries of \(H\) are nonnegative. From (34), the symmetric nonnegative matrix \(Q\) in (28) satisfies \(0\le Q\le pH\) entrywise, including its zero diagonal. Monotonicity of the spectral radius for nonnegative matrices, and symmetry, therefore imply \(\gamma\le p\mathcal B_D\). This use of entrywise order does not assert a positive-semidefinite inequality between \(Q\) and \(pH\).
+
+Finally the geodesic source support gives the exact profile identity \(F_d=G(d,v)F_v\) for \(d\in D_v\). It follows that
+
+\[
+\sum_{v\in P}q_vF_v^4
+\le p\sum_{v\in P}A_vF_v^4
+=p\sum_{d\in D}F_d^4
+=4pR_D(0).
+\tag{37}
+\]
+
+Insert (36)–(37) into (31) to obtain (32). Zero couplings are allowed throughout the message and covariance argument, and the path coefficient estimate already covers them by continuity.
+
+The compression in (35)–(36) controls messages from all branches without counting the same observation through multiple attachment points. For a probe extending into those branches, its conditional square also contains branch-dependent terms; the present channel replacement does not control those terms. A theorem covering arbitrary source support and arbitrary observations on a tree, or an analogue on the cubic lattice, remains unproved here.
 
 ## Review
 
-Three independent complete written reviews passed all 27 equations and the full scope statement, after correcting one display delimiter and checking the Gaussian-response normalization against its current definition. The reviews checked every relative source and gap position in (13)–(14), zero couplings, the exact Bernoulli count, the matrix factor eight without a positivity assumption on its spectrum, the arbitrary-target channel replacement, and the component projection through both replicas. The result is derived here without an additional external source; the linked notes identify the existing normalizations and the prior obstruction.
+Three independent complete written reviews passed equations (1)–(27) and their scope statement, after correcting one display delimiter and checking the Gaussian-response normalization against its current definition. The reviews checked every relative source and gap position in (13)–(14), zero couplings, the exact Bernoulli count, the matrix factor eight without a positivity assumption on its spectrum, the arbitrary-target channel replacement, and the component projection through both replicas. The unequal-probability path estimate and geodesic-source tree extension (28)–(37) passed independent derivation reviews and a complete independent written review, including the revised scope statement. This review checked the two-replica target conditioning, the fourth power in the branch-message contraction, the covariance compression, and the distinction between positive-semidefinite order and entrywise spectral-radius comparison. The result is derived here without an additional external source; the linked notes identify the existing normalizations and the prior obstruction.
