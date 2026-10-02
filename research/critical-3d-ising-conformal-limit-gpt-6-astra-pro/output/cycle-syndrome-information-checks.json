@@ -1,0 +1,52 @@
+{
+  "arithmetic": "fractions.Fraction; exact enumeration",
+  "seed": 20261003,
+  "interpolation_identity_and_chord_checks": 200,
+  "graph_models": 9,
+  "prior_variants": 10,
+  "fixed_mask_inequality_checks": 126,
+  "annealed_checks": 126,
+  "syndrome_probability_atom_checks": 206,
+  "erased_endpoint_parity_identities": 190,
+  "heterogeneous_mask_checks": 10,
+  "cycle_samples": [
+    {
+      "vertices": 3,
+      "edges": 3,
+      "t": [
+        "1/2",
+        "1/2",
+        "1/2"
+      ],
+      "selected": [
+        0,
+        1
+      ],
+      "J": "80/117",
+      "K": "95/144",
+      "p_plus": "9/16",
+      "corrected_upper": "95/81"
+    },
+    {
+      "vertices": 4,
+      "edges": 4,
+      "t": [
+        "1/3",
+        "1/3",
+        "1/3",
+        "1/3"
+      ],
+      "selected": [
+        0,
+        1
+      ],
+      "J": "655200/1601993",
+      "K": "4292288/11029041",
+      "p_plus": "41/81",
+      "corrected_upper": "4292288/5582601"
+    }
+  ],
+  "all_checks_passed": true,
+  "scope": "Finite regression evidence; universal comparison is proved in the accompanying note.",
+  "script_sha256": "b3aa524ca6cd75d3462bee2ec789730053c283aeca7ed2a3a9f63516ac86d312"
+}
