@@ -18,6 +18,12 @@ An explicit homogeneous square at `tanh K=1/3`, with the sum of its four spins a
 
 The first-order Gaussian response is explicit for each finite graph: the odd response is `r^T Q r`, with `r_i=F_i^2`, and the even response vanishes. No graph-uniform second-order remainder is proved. Such control on the inverse-bubble scale remains the missing step.
 
+## Optimal information-preserving Gaussian completion
+
+The [completion theorem](../work/optimal-gaussian-completion.md) retains a prescribed positive output `Y_0=v^T rho+Z_0` and asks for additional Gaussian observations whose complete posterior satisfies FKG. Any such precision must dominate `vv^T`. A positive kernel argument then forces each parity-class principal matrix to have full rank, giving `rank Q>=max(n_0,n_1)` and `tr Q>=(sum_{V_0}v)^2+(sum_{V_1}v)^2`.
+
+For a balanced cubic graph with a perfect matching, the weak uniform channel `Y_0=sqrt(tau/N) sum rho+Z_0`, `0<tau<=2 min_matching beta_e`, has an exact optimal completion. Independent local pair-sum observations attain both `rank Q=N/2` and `tr Q=tau N/2`. The original output is one orthogonal combination of them; exactly `N/2-1` additional independent-noise outputs suffice. These minima apply within the Gaussian/posterior-FKG class. This gives a constructive admissible experiment, but it does not control the nonlinear information in its growing number of pair contrasts.
+
 ## Earlier finite-model results retained
 
 * [Star and weighted attachment bounds](../work/weighted-star-tree-attachments.md): `J_D(q)<=32 Lambda_D(q) R_D(q)`, with heterogeneous independent observations and no smallness assumption, for the stated star-source class and arbitrary source-free attached observation trees.
@@ -29,10 +35,12 @@ The first-order Gaussian response is explicit for each finite graph: the odd res
 
 The [new checker](../checks/check_gaussian_readout.py) was executed locally and rerun, with byte-identical reports. It passed 70 complete color probability-and-target identities on six graphs, 72 posterior covariance checks, 1,521 elementary log-supermodularity checks, 108 precision/rank/PSD checks, 12 cube-edge and 16 cube-nonedge minimum-slack checks, and a sharp rank-one/four-site readout check. The square and finite-Gaussian violations are exact, with no Gaussian quadrature or floating-point acceptance. See [the report](gaussian-readout-checks.json) and [self-review](../work/review-gaussian-readout.md).
 
+The [completion checker](../checks/check_gaussian_completion.py) passed 21 exact PSD/rank/trace certificates on seven cubic-box shapes, seven pair-contrast projection checks, five weighted/zero-support cases, and a guard showing that the signed rank-one readout cannot complete a positive average. Its [report](gaussian-completion-checks.json) was reproduced byte for byte and hashes both the checker and its exact linear-algebra helper.
+
 Earlier reports retain their stated evidence; they were not rerun in this batch. New proofs have self-review and separate computational implementations, not independent-agent or proof-assistant certification. No literature-wide novelty claim is made.
 
 ## Continuation
 
-The latest [batch ledger](../work/batch-7-readout-audit.md) separates proved statements from exploratory candidates. The complete microscopic information experiment cannot be replaced by finitely many broad noisy probes merely because those probes converge in law. The next useful estimate must address that gap rather than treat another finite-tree identity as completion of the continuum target.
+The [readout audit](../work/batch-7-readout-audit.md) and latest [completion ledger](../work/batch-8-gaussian-completion.md) separate proved statements from exploratory candidates. The complete microscopic information experiment cannot be replaced by finitely many broad noisy probes merely because those probes converge in law. The next useful estimate must address that gap rather than treat another finite-tree identity as completion of the continuum target.
 
 The predecessor and all files outside this unit remain unchanged.
