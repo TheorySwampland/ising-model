@@ -18,14 +18,24 @@ The [theorem](star-overlap-information.md), [self-review](review-star-informatio
 
 ## Batch 3 — weighted norm and arbitrary observation branches
 
+Committed as `6ff5372bb744c5a1bed99105834d23ac40ab6ae9`.
+
 The resumed baseline was remote main `26c355912312cec7ac7eeb1a1e49ba7afab226e2`. The complete star proof was reread, including its conditional-square formula and hidden-sign constants. Ordinary git transport again failed DNS resolution; the authenticated connector remained available.
 
 The [weighted theorem](weighted-star-tree-attachments.md) retains constant 32 with heterogeneous probabilities and the weighted overlap covariance operator norm. The rank-one covariance decomposition controls all hub/leaf factors before a row-sum bound is taken. The general core-transfer principle uses scalar BMS root messages, total-covariance compression, and exact source-profile factorization to allow arbitrary source-free attached observation trees with no depth penalty.
 
 The [exact checker](../checks/check_weighted_tree_information.py) passed 16 full table identities, 160 weighted information inequalities, 490 root-channel bounds, and 16 rational PSD compression checks. It also verifies a nonzero-information guard against projecting sources out of an observed branch. See the [report](../output/weighted-tree-information-checks.json) and [self-review](review-weighted-tree-information.md). Computation occurred in the execution environment, not CI.
 
+## Batch 4 — exact source-bearing branch closure
+
+The [source-message theorem](tree-source-message-recursion.md) keeps the likelihood and five responses rather than projecting away source-bearing branches. Expanding the exact two-replica bridge factor proves a closed gluing law. A separate overlap-sector formulation removes all intermediate denominators, has nonnegative polynomial coefficients, and preserves a second-moment cone. This makes the representation fixed-dimensional even for arbitrary tree source support.
+
+The [checker](../checks/check_tree_source_messages.py) passed 5,952 normalized-response and 5,952 positive-sector comparisons against original spin-pair target-mass tables, 64 root checks, and 243 checks for cyclic blocks connected by a bridge. It does not test or claim the unproved general-tree information inequality. See the [report](../output/tree-source-message-checks.json) and [self-review](review-tree-source-messages.md).
+
+The one-edge scalar-induction guard is exact: both component squares are constant, but the joined even information is 3/5 at tanh coupling 1/2 with both overlaps observed. Additional source/root responses cannot be omitted. The positive sector cone is retained as a possible ingredient for a uniform averaged estimate; its sufficiency has not been proved.
+
 ## Not concluded and handoff
 
 No result here establishes a scale exponent, constant pure-power normalization, unique full critical field, non-Gaussianity, or special conformal invariance. The weighted bound covers arbitrary observation branching when sources stay on a star core; it does not cover arbitrary source support on a tree or cubic-lattice cycles.
 
-For a source-bearing branch, its observations are not conditionally independent of the target given the attachment overlap. An induction must retain additional source responses rather than repeat scalar root-channel compression. The exact finite-model proofs have self-review and separate implementations, not independent-agent or proof-assistant certification. No literature-wide novelty claim is made.
+For a source-bearing branch, its observations are not conditionally independent of the target given the attachment overlap. The five-response and positive-sector recursions now retain these source responses exactly. A uniform observation-averaged estimate compatible with the recursion remains missing; the scalar root-channel transfer cannot simply be repeated. The exact finite-model proofs have self-review and separate implementations, not independent-agent or proof-assistant certification. No literature-wide novelty claim is made.
