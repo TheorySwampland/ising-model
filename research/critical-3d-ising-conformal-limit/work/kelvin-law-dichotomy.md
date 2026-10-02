@@ -1,5 +1,7 @@
 # A Kelvin-law dichotomy and annular entropy criterion
 
+**Later strengthening, 2026-10-02.** [Recursive annular selection](kelvin-entropy-amplification.md) improves the testing exponent and entropy lower bound below from \(\sqrt n\) to \(n/\log(n+1)\), under the same retained full-law scaling hypotheses. The sufficient entropy upper target is consequently \(o(n/\log n)\); the automatic upper bound is still \(O(n)\).
+
 Written 2026-09-29. This is a conditional reduction for an existing scale-covariant Ising field limit, not a proof of special conformal covariance. Its law and the law of its Kelvin transform are either equal or mutually singular. If they differ, some fixed annular probe, observed at \(n\) dyadic scales with any fixed positive Gaussian noise, distinguishes the two laws with error at most \(Ce^{-c\sqrt n}\). The relative entropy in either direction is then at least \(c\sqrt n-O(1)\). Consequently an \(o(\sqrt n)\) entropy bound for every such fixed probe would prove the required Möbius covariance. No such bound is established here. The elementary variance argument first proves a logarithmic threshold; the spaced-observation argument below strengthens it.
 
 The mechanism is association and exact scaling, rather than transport of complex special-conformal endpoint vectors. It therefore does not encounter the same norm-identification step as the [shifted-cut obstruction](conformal-cut-defect.md).

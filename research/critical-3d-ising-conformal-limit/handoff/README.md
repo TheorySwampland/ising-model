@@ -2,6 +2,8 @@
 
 本目录补录 Atlas Batch 3.1 旧 Ising 任务及其 subagent 的可读最终答复，仅供参考。本次整理没有重新证明或独立认证其中结论；原答复中的“rigorous”“verified”等措辞不代表本次验收。以下为去重整理，完整原文可由来源 JSONL 追溯。
 
+2026-10-02 的[后续构造复核](../work/handoff-construction-audit.md)已核查其中的有限混沌排除论证，补全独立乘法调节因子的障碍，并将一类齐次局部 Wick 构造的排除推广到可数级数。复核明确保留各项假设；它没有认证全部 modular 论证，也没有证明或否定原 Ising 极限命题。
+
 * Previous main session: `01a0ec5b-ff26-7cf0-9511-f724855ddf99`
 * Collected date: 2026-10-02
 

@@ -1,5 +1,7 @@
 # Correlation measure and collision control
 
+**Later extension, 2026-10-02.** For arbitrary normalized tangents with covariance \(c\delta_0+C_0\,dx\), [the full contact decomposition](contact-moment-decomposition.md) identifies every moment collision as a Gaussian pair contraction and proves absence of contacts in connected cumulants of order at least four. The Riesz-specific quantitative collision estimates below retain their original hypotheses.
+
 Written 2026-09-29. This is a conditional deduction for the exact lattice field in [the problem](../input/problem.md). It shows that an identified, locally integrable covariance controls the singularities of every limiting moment. It does not prove convergence, smoothness, or a symmetry that is absent from the hypotheses.
 
 ## Statement

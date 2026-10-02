@@ -1,5 +1,7 @@
 # Gaussian endpoints and normalized scale flow
 
+**Later strengthening, 2026-10-02.** The [contact-compatible rotation theorem](contact-rotation-extension.md) removes the lower strict-doubling premise from the all-tangent symmetry conclusion below. Absence of the Coulomb tangent alone suffices; mixed contacts and white noise are allowed. The endpoint equivalences and their unresolved exact-model status are unchanged.
+
 Written 2026-09-29. Saturation of the sharp susceptibility comparison at one fixed scale ratio forces convergence of the entire selected field sequence to the Coulomb Gaussian field. Its absence is equivalent to a strict upper bound on relative susceptibility growth, dual to the existing white-noise and lower-growth criterion. Together, the two endpoint exclusions make every normalized field tangent Euclidean invariant. More intrinsically, every minimal compact dilation-invariant tangent family consists of Euclidean-invariant laws. None of these statements proves uniqueness, regular variation, or a constant pure-power normalization for the exact model.
 
 ## Normalization and compact flow
