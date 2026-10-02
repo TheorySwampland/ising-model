@@ -1,5 +1,7 @@
 # Local Lee–Yang response
 
+The [first-zero covariance cone](first-zero-covariance-cone.md) proves a quantitative covariance-column representation on finite trees and identifies its three-source general-graph equivalent. The general lattice property remains unproved, and an exact later-zero tree example prevents applying the cone to every zero.
+
 Written 2026-10-02. A quantitative edge inequality gives a nonvanishing bound for a pinned characteristic function with finite field support, uniformly in the enclosing volume. Consequently every real zero has nonzero site derivatives of one common sign, including in the infinite-volume free state. Every positive-source radial zero is simple, the ordered-source comparison is strict, and the positive zero-velocity decomposition holds directly in the critical state. The explicit constants deteriorate with the size of the support and do not supply a summable normalization budget. No novelty claim is made.
 
 The state is the nearest-neighbor critical free state in [the problem](../input/problem.md). The proof also applies at any positive inverse temperature for which the free-box limit is used. Write \(J=\beta_c>0\) for the common edge coupling. All fields and sources below have finite support. This note strengthens the infinite-volume statements in [the source-weight comparison](source-weight-zero-comparison.md), whose weak comparison and variance-deficit estimates remain valid.

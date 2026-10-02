@@ -1,5 +1,7 @@
 # FK fourth defect and collision-free cluster mass
 
+The [Ginibre cluster-deletion calculation](ginibre-cluster-deletion.md) identifies the exterior tilt and nonnegative boundary compensation after a complete active cluster is revealed. The [positive overlap-pin law](overlap-pin-current.md) gives a second exact information formulation of the two-color defect. Neither supplies a strict macroscopic gap.
+
 Written 2026-10-02. The negative fourth Ising cumulant is the difference between twice the fourth FK cluster mass and three conditional-covariance fluctuations. For every susceptibility-normalized tangent, both contributions have ordinary densities: neither can carry a contact term. This gives bounds in terms of the regular covariance alone, even when the full covariance has a white-noise atom. A second exact representation expresses the fourth cumulant as eight times a nonpositive covariance between the two colors obtained by rotating independent spin replicas. Neither representation supplies the missing positive macroscopic fourth-defect lower bound.
 
 ## Setting and the exact fourth identity

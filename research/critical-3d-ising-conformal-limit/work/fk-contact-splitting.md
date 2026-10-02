@@ -1,5 +1,7 @@
 # FK criterion for an independent contact component
 
+The [Gibbs/FK allocation](gibbs-fk-allocation.md) now constructs a bounded random intensity \(A\le c\,dx\) removable from the joint FK covariance limit as a positive quadratic form. It leaves the possible remaining intensity \(c\,dx-A\), so the full-contact covariance and geometric questions below remain open.
+
 Written 2026-10-02. The contact-moment identity alone does not prove that Gaussian white noise can be subtracted independently from an Ising tangent. This note gives a sufficient FK geometry estimate and proves the resulting decomposition. The estimate says that clusters whose physical diameter tends to zero carry the entire contact covariance. It is an additional input, not a consequence established here for the critical model. Unconditionally, every subsequential limit of the lattice FK conditional-covariance measures has deterministic diagonal part equal to the contact covariance; the final proof section establishes this weaker conclusion separately.
 
 The separate [Gibbs cell theorem](gibbs-contact-splitting.md) now proves the independent white-noise law decomposition for every actual critical-model tangent, without the geometric hypothesis below. It uses conditional cell fluctuations and does not establish diameter capture or whole-FK-cluster extraction.

@@ -1,5 +1,7 @@
 # Overlap revelation and the fourth-defect response
 
+The [positive pin-current extension](overlap-pin-current.md) improves the initial derivative constant to 6, identifies the exact source-color/source-geometry information cancellation, and proves a one-pin four-cluster intersection comparison. Its several-pin extension remains open. The [replica-overlap channel](replica-overlap-channel.md) proves a positive hidden even-likelihood requirement on the selected Coulomb branch, without establishing a contradiction.
+
 Written 2026-10-02. Revealing replica-overlap colors gives an exact decomposition of the negative fourth cumulant into nonnegative conditional responses. At zero pin density, the response is an explicit fourth power of a two-point profile. Its first derivative is bounded below by the response times a local bubble sum. Thus the initial decay has the scale needed for a macroscopic fourth-defect estimate. Extending that derivative control through a fixed interval of rescaled pin densities remains unproved. Along the hypothetical quadratic susceptibility selector, the established Coulomb Gaussian limit instead forces the integrated response on every such interval to vanish.
 
 ## Finite-graph setting

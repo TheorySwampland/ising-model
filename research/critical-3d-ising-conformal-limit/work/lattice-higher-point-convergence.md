@@ -1,5 +1,7 @@
 # Pointwise higher correlations from field convergence
 
+The [generic derivative refinement](current-source-transport.md#generic-first-derivative) upgrades the value convergence here to uniform first lattice-difference convergence on separated compact sets without coordinate projection ties. It uses bounded analytic interpolation of the same matrix Hausdorff representation and assumes neither a power exponent nor a full-family limit.
+
 **Later strengthening, 2026-10-02.** The [contact contraction theorem](contact-moment-decomposition.md) removes the contact-free premise from the current dichotomy at the end of this note. Every connected fourth cumulant is an ordinary density even with covariance contact; every non-Gaussian tangent has a separated witness. The pointwise current ratio is defined whenever \(C_0\ne0\), while \(C_0=0\) forces Gaussian white noise.
 
 Written 2026-09-29. Independently reviewed derivation. For the exact critical nearest-neighbor free Ising state, convergence of the smeared field moments implies locally uniform convergence of the rescaled lattice correlations at pairwise distinct points. The proof uses both site and bond reflection positivity to control translations of separated clusters, then reaches a generic configuration through strict cuts. No exponent, full rotations, or higher-point lattice limit is assumed.

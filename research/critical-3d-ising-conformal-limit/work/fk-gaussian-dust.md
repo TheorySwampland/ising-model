@@ -1,5 +1,7 @@
 # FK contact from clusters of vanishing mass
 
+The [grid allocation theorem](gibbs-fk-allocation.md) identifies the variance missing from shrinking-cell FK extraction as the extra prediction supplied by bonds after grid spins are observed. Its vanishing, and the more general shape criterion here, remain unproved.
+
 Written 2026-10-02. A positive covariance contact can only come from FK clusters whose normalized mass tends to zero. This statement is unconditional and follows from the absence of a four-fold collision in the limiting fourth moment. It does not say that all such clusters give white noise: their mass can remain spread over separated regions. This note characterizes when a selection of whole FK clusters captures exactly the contact covariance, proves that such a selection automatically gives an independent white-noise component, and expresses the missing input through the mass distribution inside individual clusters. The resulting criterion is implied by the earlier diameter criterion but permits arbitrarily distant extensions carrying negligible mass.
 
 The later [Gibbs cell theorem](gibbs-contact-splitting.md) proves the law decomposition into independent white noise and a positive regular field without a cluster-shape hypothesis. The whole-cluster selection and equivalent shape criterion studied below remain distinct geometric statements; they are not established by the Gibbs construction.

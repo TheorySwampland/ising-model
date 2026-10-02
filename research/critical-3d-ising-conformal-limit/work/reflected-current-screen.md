@@ -1,5 +1,7 @@
 # Reflected current screen
 
+The [positive-cone refinement](positive-cone-boundary-screen.md) makes the relative prediction bound uniform over every nonnegative scale-dependent linear target in an inner cube. Its boundary innovation and current-interface identities retain a quantitative critical-flux gap; the signed and nonlinear maximal-correlation extensions are not established.
+
 Written 2026-10-02. In a finite ferromagnetic Ising graph separated into two reflected halves by a set of fixed vertices, the current hitting kernel is at most twice the reflected spin covariance, entry by entry. Combining this estimate with the [current prediction and union bound](current-hit-prediction.md) controls prediction of every nonnegative linear bulk spin sum from a closed cubical boundary. A monotone coupling and association extend the bound to Lipschitz functions of signed bulk smears. Along a hypothetical white covariance tangent, their conditional finite-dimensional laws given the entire cube exterior converge to deterministic white Gaussian laws in the prescribed critical state.
 
 This closes the finite-face joining step for bulk observables with support separated from the cube boundary. It does not prove an absolute sharpness-flux contraction, exclude the white endpoint, or establish the scaling limit required in [the problem](../input/problem.md).

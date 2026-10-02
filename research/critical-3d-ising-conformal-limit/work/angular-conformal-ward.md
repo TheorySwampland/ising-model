@@ -1,5 +1,7 @@
 # Angular conformal Ward identity and contact removal
 
+The [current source-transport theorem](current-source-transport.md) expresses the fourth-order equation as a centered directional occupation minus a pivotal loss, and gives a separate all-even-order pairing-mixture formula. These exact identities specify the remaining current cancellation; they do not prove it.
+
 Written 2026-10-02. For an existing Euclidean and scale-covariant Ising field with Riesz covariance, translation invariance gives an exact differential identity for the full angular correlation hierarchy on the logarithmic cylinder. Radial time reversal conjugates its translation operator to the negative of the special-conformal operator. The remaining Ward defect is translation invariant, vector covariant, and homogeneous of degree \(1-n\Delta\).
 
 The Ising pairing bound rules out a defect supported only on collision sets: every geometric first-order Ward identity valid at separated points extends to the whole moment distribution. This does not prove that the separated-point defect vanishes, or that its classical derivative is locally integrable. At four points, the missing identity becomes three independent shape equations for the limiting random-current connection probability. The real special-conformal orbit has a uniform Wick bound, but the available analyticity does not turn that bound into constancy.

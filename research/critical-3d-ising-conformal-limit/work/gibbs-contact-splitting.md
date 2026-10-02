@@ -1,5 +1,7 @@
 # Independent Gaussian contact from Gibbs cell fluctuation
 
+The [source-response extension](gibbs-residual-response.md) proves conditional prediction and entropy formulas, tilted residual association, and uniform local continuum response. The [FK allocation theorem](gibbs-fk-allocation.md) further separates the innovation into free-cluster signs and additional bond information; it does not prove full FK contact capture.
+
 Written 2026-10-02. Every field tangent of the prescribed critical nearest-neighbor Ising state with covariance \(c\delta_0+C_0(x)\,dx\) admits an independent white-noise summand of strength \(c\). The residual is a genuine random tempered distribution, and its moments are exactly the regular densities in the [contact decomposition](contact-moment-decomposition.md). In particular, the contact-removed moment hierarchy is ordinarily stochastically positive.
 
 The construction conditions on a fine lattice grid and sums the independent centered fluctuations inside its cells. The [reflected current screen](reflected-current-screen.md) makes the sum of the squared cell predictions negligible. The Ising four-point inequality makes their conditional quadratic variation deterministic. These are properties of the actual critical Gibbs state. No FK whole-cluster selection criterion, covariance positivity after subtraction, or positivity of a formal deconvolution is assumed.
