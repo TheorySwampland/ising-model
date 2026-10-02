@@ -338,6 +338,50 @@ r_E(Y)=\mathbb E[E/v\mid Y]
 
 This comparison preserves the full microscopic observation. It assumes no independent insertion, monotone component coupling, or limiting sufficiency assertion.
 
+## A small potential with a large likelihood
+
+The selected potential cutoff cannot give a uniform pointwise bound on \(\mathcal L_w\), even for the prescribed broad probe in full critical boxes. Fix \(a\in(3/2,2)\) as in (11), any bounded \(D\), and a nonzero nonnegative compact smooth \(f\). Choose a fixed cube on which \(f\ge c_0>0\), and an induced straight lattice segment \(C_N\) inside its dilation, with \(m_N\asymp N\) edges. Let \(H\) be any finite full free critical box containing the probe and \(D_N\), and put \(w_x=\gamma_N f(x/N)\), where \(\gamma_N=(N^3\chi_N)^{-1/2}\). The cube need not meet \(D\).
+
+Write \(\theta=\tanh\beta_c\in(0,1)\). On the tree \(H[C_N]\), a sourceless current is even on every edge. For the connected union of two sourceless currents, each edge therefore contributes \(\cosh^2\beta_c-1=\sinh^2\beta_c\). A source pair \(x,y\) changes the first current to odd along their unique path, whose edge contribution becomes \(\sinh\beta_c\cosh\beta_c\). Consequently, including \(x=y\),
+
+\[
+\mathcal K_{C_N}^{\varnothing}
+=(\sinh^2\beta_c)^{m_N},\qquad
+\frac{\mathcal K_{C_N}^{xy}}
+{\mathcal K_{C_N}^{\varnothing}}
+=\theta^{-\operatorname{dist}_{C_N}(x,y)}.
+\tag{27a}
+\]
+
+The fixed-radius susceptibility comparison and \(G_H\le G\) give \(\sup_{z\in C_N}F_z\le C\gamma_N\chi_N\), uniformly in the outer box. Keeping the source term joining the two endpoints in (25), and using the infrared bound \(\chi_N\le CN^2\), yields
+
+\[
+\mathcal L_w(C_N)
+\ge\frac{c\,\theta^{-m_N}}{(m_N+1)\chi_N}
+\longrightarrow\infty.
+\tag{27b}
+\]
+
+In contrast, (13) and \(a<2\) show, uniformly for \(x\in D_N\),
+
+\[
+\sum_{z\in C_N}G(x-z)
+\le C\chi_NN^{-a}
+\sum_{k\in\mathbb Z}(1+|k|)^{a-3}
+\le C\chi_NN^{-a}.
+\]
+
+Here the coordinate along the segment bounds the lattice distance from below. Restricting the sum to \(C_N\cap D_N\) can only decrease it. Thus (12) and \(\chi_N\ge cN^a\) give
+
+\[
+R_{H,N}(C_N)
+\le C\frac{N^{3-a}}{\chi_N}
+\le CN^{3-2a}\longrightarrow0.
+\tag{27c}
+\]
+
+The component \(C_N\) has strictly positive probability under both (23) and (24): take positive connected internal path currents and zero boundary counts, and use a root or source with positive weight in \(C_N\). Therefore, for every fixed \(L>0\), the likelihood \(\mathcal L_w(C)\) is unbounded on the actual event \(R_{H,N}(C)\le L\), uniformly over selected scales and these full boxes. This excludes a bounded-likelihood proof from the potential cutoff alone. It does not bound the probability of the displayed components from below or rule out an averaged estimate for the retained noisy mixture.
+
 ## Actual source truncation
 
 The component estimate does control the discarded part of this exact mixture. Pairing gives \(\mathbb EM^4\le3v^2\) and \(\mathbb EM^6\le15v^3\). Independence of the two replicas then yields
@@ -404,4 +448,4 @@ The full-component theorem uses nonnegative source weights and nonnegative occup
 
 The connection-conditioned four-source ensemble \(Q^{\mathcal E}\) in the [earlier occupation and restart note](current-occupation-restart.md) lies outside the two-source mixture treated here. Its thermal exploration problem and the higher Green-tour inequality remain unresolved.
 
-The odd-moment identity, pairing constants, generating function, source-uniform reduction, selected-scale potential, exact component likelihood, and source truncation passed independent derivation checks. Independent complete written reviews then passed all 31 equations, including the rescaled-kernel notation, outer-volume quantifiers, and distinction from the connection-conditioned four-source problem. The retained noisy geometry likelihood and microscopic information sufficiency remain unproved, so the selected Coulomb branch is not excluded.
+The odd-moment identity, pairing constants, generating function, source-uniform reduction, selected-scale potential, exact component likelihood, and source truncation passed independent derivation checks. Independent complete written reviews then passed equations (1)–(31), including the rescaled-kernel notation, outer-volume quantifiers, and distinction from the connection-conditioned four-source problem. The later likelihood obstruction (27a)–(27c) passed a separate independent written review, including the broad-source and full-box quantifiers. The retained noisy geometry likelihood and microscopic information sufficiency remain unproved, so the selected Coulomb branch is not excluded.
