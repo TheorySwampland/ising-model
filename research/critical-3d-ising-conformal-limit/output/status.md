@@ -2,6 +2,8 @@
 
 Updated 2026-10-02. The [full joint proposition](../input/problem.md) remains unresolved. No proof of its specified non-Gaussian conformal limit, and no strict negation for its exact model and existential quantifiers, has been established in this unit.
 
+The current batch is complete and reviewed. Research is paused at Owner's request; the [pause handoff](../work/research-ledger.md#pause-handoff) records the completed work and remaining obligations. The goal is not marked complete.
+
 **Source correction and repair.** The [sixth-pass cumulant audit](../work/cumulant-monotonicity-audit.md) confirms a counterexample to an auxiliary lemma in the published CJN monotonicity proof. It does not disprove the monotonicity statement. An independently reviewed [current-component proof](../work/current-hessian-bound.md) restores the weighted thermal inequality with its original constants. Monotone domination of the fourth defect under weakened couplings and the auxiliary-coupling comparison remain conditional; the repaired Hessian bound does not prove those stronger assertions.
 
 ## Established partial result
@@ -129,7 +131,17 @@ The exact cancellation compares source-color information with source-geometry in
 \quad(0\le s\sqrt{B_h}<1).
 \]
 
-Forced source coloring and the ordinary Ising pairing bound prove this without an all-order current tour inequality. On the selected quadratic branch, it gives a uniform small exponential moment for the supremum of the covariance potential of \(\chi_N^{-1}\mathbf1_C\), restricted to a fixed bounded observation region. The statement is uniform over finite outer free boxes and nonnegative weighted-smear source laws; it is not a source-uniform fixed-endpoint theorem or a bound under the connection-conditioned four-source law. An exact auxiliary-root construction represents the source and baseline observations through the same deleted-domain kernel with different component weights. The potential tail can be removed with arbitrarily small polynomial error in the observation strength, but the retained mixture's even information remains uncontrolled. Attached source-cluster occupation is therefore no longer the missing estimate in that truncation step; background comparison still is.
+Forced source coloring and the ordinary Ising pairing bound prove this without an all-order current tour inequality. On the selected quadratic branch, it gives a uniform small exponential moment for the supremum of the covariance potential of \(\chi_N^{-1}\mathbf1_C\), restricted to a fixed bounded observation region. The statement is uniform over finite outer free boxes and nonnegative weighted-smear source laws; it is not a source-uniform fixed-endpoint theorem or a bound under the connection-conditioned four-source law. An exact auxiliary-root construction represents the source and baseline observations through the same deleted-domain kernel with different component weights. The potential tail can be removed with arbitrarily small polynomial error in the observation strength, but the retained mixture's even information remains uncontrolled.
+
+The new likelihood obstruction shows why the observation kernel must remain in this comparison. For a fixed nonzero nonnegative smooth probe supported inside the observation region, use its prescribed broad weights and full outer free critical boxes sufficiently large at each selected scale that \(v\ge v_0>0\). There is a fixed \(L_0\) such that, for every real \(p>1\) and fixed \(L\ge L_0\), the latent source-component likelihood satisfies
+
+\[
+\mathbb E_{\mathbb P}\!\left[\mathcal L_w(C)^p\mathbf1_{\{R_{H,N}\le L\}}\right]
+\ge c_p\left(\frac{N^3}{\chi_N}\right)^{p-1}
+\ge c'_pN^{p-1}.
+\]
+
+Even fixed-potential retained geometry therefore has no uniform \(L^p\) likelihood bound. A separate straight-path component gives pointwise unboundedness already on arbitrarily small potential cutoffs, without a uniform probability lower bound for that component. In contrast, the full output likelihood \(r_E(Y)=\mathbb E[\mathcal L_w(C)\mid Y]=\mathbb E[E/v\mid Y]\), with \(E=(M^2+M'^2)/2\), always satisfies \(\mathbb E r_E^2\le2\). Latent divergence supplies no lower bound on retained noisy output information. The missing estimate concerns that projected likelihood after averaging the deleted-domain observation kernel.
 
 **Absolute path information.** On every finite free Ising path, the [path theorem](../work/overlap-path-information.md) proves, with \(b_D=\mathcal B_D-1\),
 
@@ -138,7 +150,34 @@ Forced source coloring and the ordinary Ising pairing bound prove this without a
 \le\frac{8s^2b_D}{1-s^2b_D^2}R_D(0),\qquad sb_D<1.
 \]
 
-The bound is uniform in all finite nonnegative couplings, nonnegative probes, and observed subsets. It extends to arbitrary finite ferromagnetic components attached at single vertices of the observed spine. An arbitrary-target binary symmetric channel is dominated, for prediction variance, by independent perfect reveals at each channel's uniform-input explained fraction; for a Gaussian channel of strength \(t\), that fraction is at most \(t\). Thus the same path bound holds with \(s\) replaced by \(t\). It supplies the weaker absolute inverse-bubble estimate on the family where exact-pair domination fails. General branched observation sets and the cubic lattice remain outside the proof.
+The bound is uniform in all finite nonnegative couplings, nonnegative probes, and observed subsets. It extends to arbitrary finite ferromagnetic components attached at single vertices of the observed spine. An arbitrary-target binary symmetric channel is dominated, for prediction variance, by independent perfect reveals at each channel's uniform-input explained fraction; for a Gaussian channel of strength \(t\), that fraction is at most \(t\). Thus the same path bound holds with \(s\) replaced by \(t\).
+
+The new tree extension permits arbitrary observed vertices \(D\) anywhere on a finite ferromagnetic tree, provided the nonnegative probe is supported on one geodesic. For independent binary memoryless symmetric channels with uniform-input explained fractions at most \(p\), it proves
+
+\[
+\operatorname{Var}(\mathbb E[M^2\mid Y_D])
+\le\frac{8p^2\mathcal B_D}{1-p^2\mathcal B_D^2}R_D(0),
+\qquad p\mathcal B_D<1,
+\quad \mathcal B_D=\max_{d\in D}\sum_{e\in D}G(d,e)^2.
+\]
+
+Bernoulli revelation uses \(p=s\); a Gaussian channel can use its exact explained fraction or the upper bound \(p=t\). The sharper spine-only constant \(b_D=\mathcal B_D-1\) is retained in the earlier path theorem. The general tree case with both probes and observations distributed over branches, cycles joining distinct spine vertices, and the cubic lattice remain outside the proof.
+
+**Source atomization on a white sequence.** The [white-source theorem](../work/white-source-occupation.md) assumes only the hypothetical covariance sequence \(\chi_N^{-1}\sum_zG(z)\delta_{z/N}\to\delta_0\). Fix open cubes \(\overline D\subset Q\), a nonzero nonnegative \(f\in C_c^\infty(D)\), and the broad weights \((N^3\chi_N)^{-1/2}f(x/N)\). The conclusions are uniform over all finite free critical subgraphs containing every vertex and bond of \(Q_N\). Under their source law \(\mathbb Q_{H,N}\), the entire marked component satisfies \(\operatorname{diam}_\infty C/N\to0\) in probability. Every joint subsequential limit of its root \(X_N\) and occupation measure \(\mu_N=\chi_N^{-1}\sum_{z\in C\cap D_N}\delta_{z/N}\) has the form
+
+\[
+(X,Z\delta_X),\qquad
+\mathbb P(X\in dx)=\frac{f(x)^2}{\int f^2}\,dx,
+\qquad Z\ge0,\quad \mathbb E[Z\mid X]=1,\quad \mathbb EZ^2\le2.
+\]
+
+No independence of \(X,Z\) or almost-sure positivity of \(Z\) is asserted. For the potential \(R_{H,N}=\sup_{u\in D_N}(N^3/\chi_N^2)\sum_{z\in C\cap D_N}G(u-z)\), every finite \(L>0\) satisfies
+
+\[
+\liminf_N\inf_H\mathbb Q_{H,N}(R_{H,N}>L)\ge\tfrac12.
+\]
+
+The same non-tightness holds with the diagonal removed, whereas a fixed positive macroscopic distance cutoff makes the potential vanish in \(L^2\). A smaller bubble-defined scale \(\ell_N\), with \(c\sqrt{\chi_N}\le\ell_N=o(N)\), still gives uniform exponential occupation bounds for arbitrary nonnegative source weights and all finite free subgraphs. These statements do not exclude the white endpoint or establish an absolute critical-flux contraction.
 
 **Full Gaussian overlap observation.** The [soft-channel theorem](../work/soft-overlap-response.md) observes every overlap spin in \(D\) through an independent Gaussian channel of strength \(t\). Its response satisfies
 
@@ -195,7 +234,25 @@ Under the retained full-scale Riesz limit hypotheses, every even-order special-c
 
 The [bond-defect theorem](../work/source-bond-defect.md) replaces the source-current occupation balance by a genuine coupling derivative of the moment-to-Wick ratio, with a spectator error \(O(a^{2\Delta-1})\) after division by the mesh. This replacement also holds in the weak Ward formula across projection ties. A finite change \(\delta\) in one incident bond displaces that ratio to first order with coefficient \((1-e^{-2\delta})/2\), on coordinate-generic compact sets. It is not a displacement law for the normalized moment itself, which also has a zeroth-order factor. Remote coupling perturbations with a bounded total absolute change affect normalized separated moments and their Wick ratios by \(O(a^{2\Delta})=o(a)\). The absolute linear response bound guarantees a negligible Ward-scaled sum if \(\sum_e|c_e|=o(a^{1-2\Delta})\); it does not control a sheet or volume of bounded coefficients. All these scaling conclusions retain the assumed full Riesz limit, and none cancels the special-conformal response.
 
-**Uniform noisy annular comparison.** The [annular bond theorem](../work/annular-bond-information.md) compares the actual model with any finite perturbation of existing nearest-neighbor bonds satisfying \(\sum_e|\delta_e|\le L\), with fixed \(L\) and all final couplings nonnegative. Observe the outward geometric dilates of one fixed smooth punctured probe, each with independent Gaussian noise of a fixed positive variance. Both observation relative entropies tend to zero uniformly in the number of scales and the defect locations. Under \(G(x)\le C(1+|x|)^{-2\Delta}\), \(1/2<\Delta<1\), the rates are \(a^{2\Delta}\), \(a^{3/2}\log(1/a)\), and \(a^{3-2\Delta}\), according as \(\Delta<3/4\), \(\Delta=3/4\), or \(\Delta>3/4\). More strongly, using the same actual baseline variance normalizer at each annular scale in both models gives the unconditional bound \(C_La^{1/3}\), including the complete countable outward sequence of that probe. The proof combines ordinary-spin Gaussian filtering, arbitrary-field covariance domination, and a site channel that dominates all those noisy probes. The fixed coupling budget cannot be accumulated into a dense graph deformation; no Kelvin comparison follows.
+**Uniform noisy annular comparison.** The [annular bond theorem](../work/annular-bond-information.md) controls arbitrary signed perturbations with a fixed total absolute coupling budget. The new [weakening theorem](../work/annular-weakening-information.md) gives a stronger finite-vector estimate. For \(J^-\le J^+\), signal \(X=\sum_xb_x\sigma_x\), independent Gaussian noise of covariance \(\Sigma>0\), and \(W_x=\|\Sigma^{-1/2}b_x\|_2\), both output relative entropies obey
+
+\[
+D(P_+\Vert P_-),\ D(P_-\Vert P_+)
+\le\tfrac12\left[\operatorname{Var}_+(M_W)-\operatorname{Var}_-(M_W)\right]
+\le\sum_{e=\{u,v\}}(J_e^+-J_e^-)F_{W,+}(u)F_{W,+}(v).
+\]
+
+The FK refinement couples all signed coordinates through one Euclidean coefficient envelope. For outward annular probes, a finite set of bond weakenings with total size \(L_a\) therefore has two-sided entropy at most \(CL_a a^{2\Delta}\) under \(G(x)\le C(1+|x|)^{-2\Delta}\), \(1/2<\Delta<1\), and the power normalizer. No full field-law convergence is needed for this conditional bound. With the same actual baseline variance normalization \(b(q)\) in both models, strict susceptibility growth gives
+
+\[
+\omega(a)=\sup_{0<q\le a}b(q)q^{-13/6}\longrightarrow0,
+\qquad D(P\Vert\widetilde P),\ D(\widetilde P\Vert P)
+\le CL_a\omega(a)^2a^{1/3}.
+\]
+
+Thus \(L_a=O(a^{-1/3})\) still gives vanishing entropy unconditionally; the conditional power bound permits \(O(a^{-1})\) complete deletions. Both estimates retain location-dependent covariance weights and are uniform over the full countable outward sequence. They also cover countably many angular probes in one fixed annulus when their coefficients satisfy \(\sum_kc_k^2\|f_k\|_\infty^2<\infty\). Noise is fixed and nondegenerate, with no large-noise condition.
+
+For signed changes \(\delta\), let \(L_\pm=\sum_e\delta_e^\pm\) and \(\eta=\sup_x\sum_{e=\{u,v\}}\delta_e^+[G_0(x,u)+G_0(x,v)]<1\). The supremum versions of the rates hold with \(L_a\) replaced by \((\sqrt{L_+}+\sqrt{L_-})^2/(1-\eta)^2\); a uniform asymptotic corollary needs the corresponding right side to vanish. The spatial weights are asserted directly for weakening. These estimates identify no perturbation equivalent to Kelvin inversion and prove neither normalization convergence nor conformal covariance.
 
 **A fixed raw local vector cannot supply a dimension-two field.** The [local contact theorem](../work/local-vector-contact.md) groups the multilinear monomials of any fixed local spin-flip-even observable by translation orbit. A nonzero nonconstant orbit sum gives \(\operatorname{Var}(a\sum_xf(ax)\overline V_x)\ge c_f/a\) for every nonzero compact smooth \(f\), and characteristic-function modulus at most \(e^{-c_ft^2/a}\) for each fixed \(t\ne0\), excluding every tight scalar subsequence. This alternative uses finite-energy block conditioning only. If every nonconstant orbit sum is zero, the centered observable is a finite sum of local differences. Under the explicit lattice bound \(G(x)\le C(1+|x|)^{-2\Delta}\), \(1/2<\Delta<1\), the current covariance bound for local even observables makes every centered dimension-two smear tend to zero in \(L^2\). Fixed support and coefficients are essential; renormalized, projected, or mesh-dependent virial insertions are not excluded.
 
@@ -523,7 +580,9 @@ Here \(G_n\) is the Wick upper bound; odd moments and their Ward defects vanish.
 
 Two further audited obstructions have precise auxiliary scope. The [joined-boundary example](../work/joined-boundary-obstruction.md) preserves association, spin-flip symmetry, and Gaussian convergence of every moment, yet separate conditional concentration fails after joining two observation groups. Its statistic is nonlinear and violates finite-scale Ising fourth-moment domination, so it does not refute an exact-model boundary theorem. The [construction handoff audit](../work/handoff-construction-audit.md) rules out homogeneous derivative-free local Wick series over countably many independent positive-dimension Gaussian sectors as non-Gaussian Ising candidates. It also proves quantitative fourth-moment Gaussian stability for the stated weighted-OU class and obstructions to independent multiplicative Yukawa regularization. These restrictions neither provide a representation of the Ising limit nor select its non-Gaussian alternative.
 
-## Next research target
+## Open question at pause
+
+The questions below record the unresolved work at Owner's requested pause. No further research is active.
 
 The most useful next construction step is control of normalization across scale ratios and convergence on two geometric mesh sequences. The single-ratio criterion settles extremal Gaussian convergence, while strict upper doubling alone now gives symmetry of all tangents. Neither statement selects the required non-Gaussian profile. The binary periodic example rules out a strict dilation Lyapunov argument based solely on its retained inequalities; a useful argument must use further exact-model information. Source-weight zero ordering now supplies such an Ising-specific comparison, but its normalized velocity still needs signed cancellation or an integrable estimate. After identifying a normalized limiting shape, the logarithmic scale errors still need a convergent sum. The binary logarithmic example keeps this amplitude obligation separate even under full normalized-law convergence.
 
@@ -535,7 +594,7 @@ For the Coulomb endpoint specifically, half-space prediction is saturated and th
 
 The newest response formulas narrow these targets. The graph-general several-pin comparison with four-current intersections is false; seek the weaker averaged inverse-bubble bound, control the full even source-geometry likelihood, or prevent the soft channel's required third-derivative collapse. The full continuum noisy-product information bound is now proved, but a hypothetical Coulomb sequence must retain additional microscopic even information; finite-probe convergence cannot supply the missing information-sufficiency estimate. The source-biased and ordinary-root budgets must stay distinct. For Ginibre deletion, control the boundary enhancement relative to ordinary deletion damage. For the white endpoint, retain the pivotal event in the exact current-interface flux or lower-bound the actual conditional-response quadratic form; positive weight optimization cannot repair the existing reflection majorant. For mixed contact, show that revealing FK bonds after grid spins contributes vanishing extra variance. The first-zero cone now covers cactus graphs, but overlapping cycles, macroscopic velocity, and later zeros remain to be controlled. For conformality, the source dipole is now a true coupling response with a vanishing spectator error; its signed cancellation is still the missing estimate.
 
-The subsequent occupation theorem permits uniform removal of large source-component potentials; the retained deleted-background likelihood is now the specific microscopic information target. The universal path information bound supplies an exact positive case, while branched observations and cycles joining distinct spine vertices still require new control. The cube certificate resolves only three-site sources on one finite cell. For the conformal route, bounded-budget perturbations are negligible even across countably many variance-normalized outward probes, but a dense geometric deformation has no such fixed budget. Fixed raw local vectors are also insufficient: the proved contact dichotomy leaves renormalized or mesh-dependent composite insertions as a separate unresolved problem.
+The completed twentieth pass sharpens these gaps. At every fixed sufficiently large potential cutoff, the retained latent geometry likelihood's \(L^p\) moment diverges for every \(p>1\); the needed estimate must average through the actual observation kernel. Geodesic probes on arbitrary trees now allow observations on every branch, while the general case with both probes and observations branched, and cycles joining distinct spine vertices, remain untreated. On a hypothetical white sequence, every subsequential source occupation limit is a random atom and the potential is non-tight, without a criticality contradiction. For the conformal route, growing bond weakenings and signed changes satisfying the positive-part condition are negligible across suitably weighted countable annular observations when their stated budgets vanish, but the required geometric comparison remains unidentified. The finite-cube certificate and fixed-local-vector dichotomy retain their limited scopes, and no new normalization contraction has been established.
 
 The repaired thermal inequality makes a positive limiting response of a squared spin smear to the specified local-energy perturbation below \(\Delta=3/4\) a sufficient non-Gaussianity criterion. A Wick-square identification cannot supply this lower bound without proving its normalization and overlap. The stronger independence theorem now separates every limiting energy observable from a hypothetical Gaussian spin field. At the endpoint, a logarithmic loss must also be addressed. A comparison reaching the known variance-collapse schedule needs information beyond the optimized same-event source-mass Hölder certificate; its finite compositions are now excluded as a way to improve that certificate.
 
