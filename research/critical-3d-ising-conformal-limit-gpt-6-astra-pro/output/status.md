@@ -1,64 +1,71 @@
 # Research status
 
-Updated 2026-10-03. The [fixed critical-lattice target](../input/problem.md) remains unresolved. This unit has not proved the pure-power normalization, unique full scaling limit, non-Gaussianity or special conformal covariance for the prescribed critical model.
+Updated 2026-10-03. The [fixed critical-lattice target](../input/problem.md) remains unresolved. Pure-power normalization, unique full field convergence, non-Gaussianity and special conformal covariance have not been proved for the specified model. Auxiliary theorems do not settle this conjunction.
 
-## Latest: complete binary even gaps on all forests
+## Latest: extensive overlapping cycles without an extensive loop cost
 
-The [two-fiber Bochner theorem](../work/discrete-bochner-even-gap.md) controls the actual arithmetic-conductance generator A of a positive binary output law. If K is a symmetric nonnegative envelope of the absolute two-coordinate conditional covariances, and the output bias/lower-probability budget is a<1, put epsilon=||K||/(1-a)^3. A direct conditional two-bit identity proves
-
-\[
- ||Af||_2^2\ge(1-\varepsilon)\mathcal E(f)
-       +\sum_{i\ne j}\mathbb E(\partial_i\partial_j f)^2.
-\]
-
-If epsilon<1 this gives full gap at least 1-epsilon. Under global inversion symmetry, signed derivatives of even functions are odd and mean zero under the SAME law. Applying the full gap to those derivatives proves the complete even gap at least 2(1-epsilon). There is no degree truncation. The norm is taken after the entrywise conditional envelope; a supremum of covariance operator norms is not interchangeable with it.
-
-For a noised pairwise ferromagnetic Ising input, Ding--Song--Sun Corollary 1.3 bounds every relevant punctured-field covariance by its zero-field two-point function. A forest's matched overlap field is exactly pairwise Ising with edge couplings atanh(tanh(K)^2). Hence the [forest theorem](../work/tree-binary-even-gap.md) gives
+The [replica-sign quotient theorem](../work/bag-tree-replica-quotient.md) applies when the original vertices are partitioned into disjoint bags whose interbag graph is a forest. Multiple microscopic edges may cross each interface; bags can contain arbitrary cycles. Summing one joint replica orientation per bag gives the exact finite-state law
 
 \[
- \lambda_{\rm ev}^{\rm bin}\ge2\left(1-\frac{\Lambda(q)}{(1-\sqrt{q_*})^3}\right),
- \qquad \Lambda(q)\le1/9\Longrightarrow\lambda_{\rm ev}^{\rm bin}\ge5/4.
+ \pi_h(y)\propto\prod_a A_a(y_a)\prod_{ab}\cosh J_{ab}(y_a,y_b),
+ \qquad |J_{ab}|\le2k_{ab},\quad k_{ab}=\sum_{e\text{ across }ab}K_e.
 \]
 
-Here Lambda uses the ORIGINAL overlap covariance on the observed marginal. It covers arbitrary numbers of dependent branching junctions, hidden vertices, heterogeneous finite couplings and strengths, and all source locations. The complete information corollary has B^2 Var(H) normalization; the sharper B sum F_i^4 source-profile inequality remains unproved in that generality. The older all-tilt Gaussian forest consequence is acknowledged; the new theorem directly controls the binary generator.
-
-## Loop correction: positive results beyond trees
-
-The [cyclic theorem](../work/loop-corrected-binary-gap.md) proves the exact overlap density relation mu=nu W/E_nu W. The reference nu is pairwise Ising at beta_e=atanh(tanh(K_e)^2), and
+It holds under arbitrary real overlap fields, including fields on hidden vertices. Positive-kernel contraction gives the entrywise covariance envelope
 
 \[
- W(x)=\sum_{F:\partial F=\varnothing}\prod_{e\in F}\tanh(2K_e)
-                  \prod_{ij\in F}{\bf1}_{x_i=x_j},
- \qquad1\le W\le\Xi:=\sum_{F:\partial F=\varnothing}\prod_{e\in F}\tanh(2K_e).
+ |\operatorname{Cov}_h(X_i,X_j)|\le L_{ij},\qquad
+ L_{ij}=\prod_{ab\in P(a(i),a(j))}\tanh^2 k_{ab},
 \]
 
-The positive Walsh coefficients and base GKS imply C_nu<=C_mu ENTRYWISE at zero field. After binary observation, density comparison bounds the actual complete even gap by
+with value one inside a bag and zero between components. This is an exact quotient plus a proved inequality, not a spanning-tree approximation or an observation of the hidden signs. Singleton bags recover the forest envelope G(i,j)^2 directly; wider bags can give a larger envelope.
+
+For independent binary observations with squared reliabilities q_i, the [gap application](../work/strip-binary-even-gap.md) combines this envelope with the complete two-fiber Bochner theorem. Writing
 
 \[
- \lambda_{\rm ev}^{\rm bin}\ge2(1-\varepsilon_q)/\Xi,
- \qquad\varepsilon_q=\Lambda(q)/(1-\sqrt{q_*})^3<1.
+ \mathfrak L_D(q)=\|\operatorname{diag}(\sqrt q)L_D\operatorname{diag}(\sqrt q)\|,
+ \quad\epsilon_q=\mathfrak L_D(q)/(1-\sqrt{q_*})^3,
 \]
 
-In particular Xi<2 and Lambda<=(2-Xi)/16 give a gap at least 1+(2-Xi)/(2Xi)>1. Bridges never enter an even edge subset, so arbitrary observed, source-bearing tree attachments do not change Xi. Their effect on the full covariance norm is retained.
+it gives full gap at least 1-epsilon_q and complete even gap at least 2(1-epsilon_q). In particular mathfrak L_D(q)<=1/9 gives even gap at least 5/4. The weighted envelope compresses exactly to the bag kernel with each bag weighted by the SUM of its observed q_i. Hidden bags still contribute their path factors.
 
-For two edge-sharing homogeneous squares at tanh K=1/3, Xi=1+2(3/5)^4+(3/5)^6=20404/15625. The complete even gap is at least 359375/275454>1 at Lambda<=1/16, independently of all attached trees. This is a small-noise spectral result, not the earlier disproved fully calibrated coefficient-one partition representation.
+For a path of bags with size at most w and total interface coupling at most k, the unweighted envelope norm is at most mathfrak B=w cosh(2k), independently of length or internal coupling strengths. On the homogeneous TWO-ROW LADDER at tanh K=1/3, mathfrak B=17/4 and q=1/64 gives
 
-The sharp forest covariance comparison cannot be used on general loops even at the punctured fields relevant here. A square at tanh K=1/4 has Cov_h(X_0,X_1)>Cov_0(X_0,X_1) when h_0=h_1=0 and h_2=h_3=atanh(sqrt(q)), for EVERY 0<q<1. The exact q=1/16 excess is 15021273236/72665957971489. Nevertheless the loop-corrected gap bound remains greater than one for that example.
+\[
+ \boxed{\lambda_{\rm ev}^{\rm bin}\ge618/343>1\quad\text{at every length}.}
+\]
 
-On a homogeneous N-cube, edge-disjoint plaquettes give Xi_N>=(1+tanh(2K)^4)^[N floor(N/2)^2]. Thus the global loop cost is exponentially large at the fixed positive critical coupling. The new comparison does not prove a critical-volume gap or solve the original problem.
+This graph contains successively edge-sharing squares in one growing biconnected component. Its previous global loop polynomial has an exponentially growing lower bound in length. The new estimate therefore removes a genuine extensive-loop penalty, rather than just treating a larger fixed core. Any square-integrable target with even conditional mean also obeys the complete-information bound I_H(q)<=81 exp(3/4)(q mathfrak B)^2 Var(H) for q mathfrak B<=1/9. This normalization is not the stronger source-profile factor B sum F_i^4.
 
-## Retained routes and outstanding obligations
+## Exact limitation: separator width and the critical bulk scale
 
-The [binary flow identity](../work/binary-spectral-flow.md), q I'(q)=E_q(f_q), and its even-gap non-Gaussianity criterion retain their exact scope. A uniform critical gap greater than one, plus a positive macroscopic source ratio, would give the required fourth-defect conclusion; neither premise is newly established here for critical cubic windows. Binary information order does not itself transfer spectral gaps to Gaussian output generators.
+The capacity w cosh(2wK) is optimal as a uniform covariance bound for longitudinal matching edges at K when internal bag couplings may become arbitrarily strong: their locking limit gives collective column spins at coupling wK. This is an inhomogeneous auxiliary sharpness statement, not a statement about homogeneous critical couplings.
 
-[Gaussian/binary bracketing](../work/binary-channel-bracketing.md) still compares complete measurable prediction with no dimension loss. The [source inverse form](../work/binary-ising-source-reduction.md) and the [square-free bound](../work/squarefree-source-bound.md) are exact, but their broad-graph norm/termwise shortcuts fail. The [critical bubble result](../work/critical-binary-channel-scales.md) gives B_N>=c sqrt(log N) for infinite-state cubic marginals, not B_N~N or the same lower bound for free measures on exactly those cubes.
+For coordinate-plane bags of an N x N x N free cube at fixed K>0, the actual constructed envelope satisfies
 
-The [polynomial](../work/polynomial-cumulant-hierarchy.md), [quadratic](../work/quadratic-overlap-information.md) and [pure fourth-tensor](../work/overlap-fourth-cycle-control.md) estimates do not substitute for complete source information. Their previous checks and caveats remain in the notes. The covariance domains and inflation examples, readout admissibility, optimal completion, graph transfer and partition obstructions remain retained; they are not retrospectively independently certified by this batch.
+\[
+ N^3\tanh^{2(N-1)}(N^2K)\le\|L_N\|\le N^3,
+ \qquad \|L_N\|/N^3\longrightarrow1.
+\]
+
+At K=beta_c, the separately checked infrared/MMS bound gives physical B_N<=CN. Thus q=alpha/B_N makes q||L_N|| grow at least as a constant times alpha N^2. The present slicing cannot certify the needed inverse-bubble window. This is not a lower bound over every possible tree partition. Finite free tubes or cubes are not identified with marginals of the infinite critical three-dimensional state.
+
+The next useful estimate must retain structure inside wide separators or control the actual averaged Bochner correction/source posterior. The number of longitudinal cycles is no longer the obstruction for fixed width; a bulk critical spectral gap remains unproved.
+
+## Earlier results retained with their original scopes
+
+The [Bochner identity](../work/discrete-bochner-even-gap.md) and [forest gap](../work/tree-binary-even-gap.md) remain valid with their existing proofs. The forest argument based on Ding--Song--Sun remains recorded; the new quotient gives a self-contained alternate covariance proof for the forest-overlap case. The [global loop correction](../work/loop-corrected-binary-gap.md) remains useful on small-loop cores and arbitrary attached trees, but its Xi factor is exponential on growing cubic boxes. The punctured square covariance counterexample still rules out naive sharp forest domination on all loops.
+
+The [binary flow](../work/binary-spectral-flow.md), q I'(q)=E_q(f_q), and its even-gap non-Gaussianity criterion retain their stated source-ratio hypothesis. [Gaussian/binary bracketing](../work/binary-channel-bracketing.md) compares complete information without a dimension factor; it does not transfer spectral gaps between different generators. The [source inverse](../work/binary-ising-source-reduction.md) and [square-free source theorem](../work/squarefree-source-bound.md) are exact reductions, but their global inverse-norm and termwise majorants have the documented spectator/collective obstructions.
+
+The [critical bubble corollary](../work/critical-binary-channel-scales.md) gives B_N>=c sqrt(log N) for growing marginals of the infinite critical free state, not B_N~N or the same lower bound for a finite free measure on exactly that cube. The source ratio and complete inverse-bubble source-information bound remain separate obligations.
+
+The [polynomial](../work/polynomial-cumulant-hierarchy.md), [quadratic](../work/quadratic-overlap-information.md), and [pure fourth-tensor](../work/overlap-fourth-cycle-control.md) bounds retain the distinction between polynomial prediction, pure overlap cumulants, and mixed source cumulants. Their [critical-scale application](../work/critical-fourth-cycle-scales.md) does not close the nonlinear source remainder. Earlier covariance-domain, inflation, readout, completion, partition and graph-transfer results retain their linked proofs and limitations; none is retrospectively independently certified by this batch.
 
 ## Verification and publication
 
-The new standalone Bochner checker passed 666 exact fiber identities, 30 summed Bochner checks, 10 general full-gap and 5 general even-gap PSD certificates, 6 original-replica forest identities, 114 conditional covariance bounds and 20 forest parity certificates. The loop checker passed 548 exact overlap density atoms on 11 models, 267 base-correlation comparisons, 408 output-density bounds and 66 complete parity-form certificates, plus the punctured square guard and bridge-invariance examples. See [Bochner report](discrete-bochner-checks.json), [loop report](loop-gap-checks.json), [self-review](../work/review-bochner-loop-gap.md) and [ledger](../work/bochner-loop-ledger.md).
+The standalone [checker](../checks/check_bag_tree_overlap.py) passed ten original-two-replica versus quotient-table comparisons covering 478 atoms; 892 individual covariance bounds over forty tilted fields; 16,788 transfer-range and 471 downstream-message TV tests; sixty weighted compression trace identities; and forty complete even/odd covariance-Dirichlet PSD certificates. It also checks exact all-length ladder constants, four finite locked-bag approximations, and rejection of a cyclic bag quotient. See [report](bag-tree-overlap-checks.json), [self-review](../work/review-bag-tree-overlap.md), and [ledger](../work/separator-gap-ledger.md).
 
-Both checkers were run and rerun locally with byte-identical reports. Arithmetic is rational; PSD tests use Schur elimination, not rounded eigenvalues. The DSS theorem is an explicitly checked primary-source input, not numerically certified by these finite tests. Older suites were not rerun here. There is no independent-agent, proof-assistant or literature-wide novelty claim.
+The checker was rerun locally with a byte-identical report. Computation uses integer spin weights and rational arithmetic; there is no Monte Carlo or rounded-eigenvalue acceptance. The all-size statements rest on the written proofs. The new covariance argument is self-contained; positive-kernel contraction has established literature and no novelty claim is made. The reused Bochner proof was read directly, while earlier executable suites were not rerun in this batch. No independent-agent or proof-assistant certification is claimed.
 
-All changes remain within this continuation unit. The predecessor and repository-level files are unchanged. Next work must control critical macrocycle effects without a global exponential loop factor, or bound the actual averaged Bochner correction/source information by a different argument. Pure-power normalization, full-limit uniqueness and special conformal covariance remain separate obligations.
+All changes are confined to this continuation unit. The predecessor and repository-level files remain unchanged. The original continuum construction and special-conformal obligations remain unresolved.

@@ -1,0 +1,221 @@
+{
+  "arithmetic": "Exact integer two-replica enumeration and Fraction matrices; no eigenvalue tolerance.",
+  "models": 10,
+  "complete_overlap_atom_identities": 478,
+  "tilted_fields": 40,
+  "individual_covariance_bounds": 892,
+  "transfer_kernel_range_checks": 16788,
+  "downstream_message_tv_checks": 471,
+  "full_even_and_odd_psd_certificates": 40,
+  "weighted_bag_compression_trace_checks": 60,
+  "locked_bag_limit_checks": [
+    {
+      "rung_tanh": "1/2",
+      "cross_bag_covariance": "225/1369",
+      "gap_to_envelope": "6696/34225"
+    },
+    {
+      "rung_tanh": "9/10",
+      "cross_bag_covariance": "32761/106929",
+      "gap_to_envelope": "143336/2673225"
+    },
+    {
+      "rung_tanh": "99/100",
+      "cross_bag_covariance": "392079601/1106693289",
+      "gap_to_envelope": "158249576/27667332225"
+    },
+    {
+      "rung_tanh": "999/1000",
+      "cross_bag_covariance": "3992007996001/11106669332889",
+      "gap_to_envelope": "159824095976/277666733322225"
+    }
+  ],
+  "invalid_cyclic_quotient_rejected": true,
+  "ladder": {
+    "tanh_K": "1/3",
+    "cut_tanh_sum_squared": "9/25",
+    "all_length_envelope_norm": "17/4",
+    "q": "1/64",
+    "even_gap_lower": "618/343",
+    "row_sum_lengths_checked": [
+      1,
+      2,
+      3,
+      8,
+      31,
+      100
+    ]
+  },
+  "examples": [
+    {
+      "model": 0,
+      "vertices": 1,
+      "bags": [
+        1
+      ],
+      "observed": [
+        0
+      ],
+      "q": "1/64",
+      "envelope_norm_upper": "1/64",
+      "even_gap_lower": "670/343"
+    },
+    {
+      "model": 1,
+      "vertices": 2,
+      "bags": [
+        1,
+        1
+      ],
+      "observed": [
+        0,
+        1
+      ],
+      "q": "1/64",
+      "envelope_norm_upper": "5/256",
+      "even_gap_lower": "666/343"
+    },
+    {
+      "model": 2,
+      "vertices": 4,
+      "bags": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "observed": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "q": "1/64",
+      "envelope_norm_upper": "241/9216",
+      "even_gap_lower": "5933/3087"
+    },
+    {
+      "model": 3,
+      "vertices": 3,
+      "bags": [
+        3
+      ],
+      "observed": [
+        0,
+        1,
+        2
+      ],
+      "q": "1/64",
+      "envelope_norm_upper": "3/64",
+      "even_gap_lower": "638/343"
+    },
+    {
+      "model": 4,
+      "vertices": 4,
+      "bags": [
+        2,
+        2
+      ],
+      "observed": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "q": "1/64",
+      "envelope_norm_upper": "17/400",
+      "even_gap_lower": "16062/8575"
+    },
+    {
+      "model": 5,
+      "vertices": 6,
+      "bags": [
+        2,
+        2,
+        2
+      ],
+      "observed": [
+        0,
+        1,
+        4,
+        5
+      ],
+      "q": "1/64",
+      "envelope_norm_upper": "353/10000",
+      "even_gap_lower": "406158/214375"
+    },
+    {
+      "model": 6,
+      "vertices": 6,
+      "bags": [
+        2,
+        2,
+        2
+      ],
+      "observed": [
+        0,
+        1,
+        4,
+        5
+      ],
+      "q": "1/64",
+      "envelope_norm_upper": "87617/2672672",
+      "even_gap_lower": "54491662/28647703"
+    },
+    {
+      "model": 7,
+      "vertices": 5,
+      "bags": [
+        3,
+        1,
+        1
+      ],
+      "observed": [
+        0,
+        1,
+        3,
+        4
+      ],
+      "q": "1/64",
+      "envelope_norm_upper": "173/4096",
+      "even_gap_lower": "2571/1372"
+    },
+    {
+      "model": 8,
+      "vertices": 8,
+      "bags": [
+        4,
+        4
+      ],
+      "observed": [
+        0,
+        1,
+        6,
+        7
+      ],
+      "q": "1/64",
+      "envelope_norm_upper": "198593/3987488",
+      "even_gap_lower": "79126798/42740887"
+    },
+    {
+      "model": 9,
+      "vertices": 4,
+      "bags": [
+        2,
+        2
+      ],
+      "observed": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "q": "1/64",
+      "envelope_norm_upper": "1/32",
+      "even_gap_lower": "654/343"
+    }
+  ],
+  "all_checks_passed": true,
+  "scope": "Finite regression tests supplement the bag-forest proof. No bulk critical-cube gap is certified.",
+  "script_sha256": "c679e43fe0014bb429a7a3ab26fcc40706b06923a2e623e5c732ecaec62150d6"
+}

@@ -1,0 +1,16 @@
+# Self-review: replica-sign quotient and cyclic-strip gaps
+
+Research date: 2026-10-03. This is a self-review with separate direct two-replica and quotient implementations. It is not an independent-agent or proof-assistant review.
+
+* The bags are disjoint, cover the original vertices exactly once, and form a forest after contraction. An ordinary tree decomposition with overlapping bags does not satisfy these hypotheses. The checker rejects a cyclic quotient rather than applying a false cosh-only factorization.
+* One joint replica orientation is summed per bag, not supplied as observed data. Overlap fields preserve this local orientation symmetry, while magnetic fields on individual replicas would generally break it. Original zero magnetic field and free boundary remain explicit.
+* Internal bag factors may be arbitrarily strong and are not approximated. Every original edge across an interface appears twice in J, once per replica. Thus |J|<=2k, the kernel range is [1,cosh(2k)], and the TV coefficient is tanh^2(k), not tanh(k) or tanh^2(2k).
+* The scalar likelihood-ratio TV bound uses normalized rows with arbitrary positive downstream weights. Path contraction remains valid after all side branches and fields are integrated; no independence of neighboring bags is assumed.
+* Covariance uses oscillations and conditional expectation, with the factor 1/4 retained. Within-bag pairs have envelope one. Across different bag-tree components the tilted law factorizes. All selected marginals retain the unobserved original vertices.
+* The binary gap reuses the entire two-fiber Bochner argument after an entrywise envelope is obtained. Removing the diagonal of the envelope is bounded by Perron monotonicity, not by an unsupported Loewner assertion. Global parity is needed for the factor two.
+* The weighted separator norm generally exceeds the physical overlap covariance norm. A condition on the former is not presented as the same condition on qB. Fixed width gives a uniform finite capacity; critical source-profile normalization is not obtained.
+* A long two-row ladder has successively edge-sharing squares and one growing biconnected block. Its q=1/64 bound 618/343 is independent of length. The old global loop factor has an exponentially growing lower bound on this same class.
+* Sharpness of the capacity allows large within-bag couplings and takes their limit at fixed length before taking length large. It does not claim optimality of the binary gap bound or sharpness for homogeneous critical couplings.
+* For coordinate-plane bags in an N-cube, the actual envelope norm is asymptotic to N^3, not the exponentially large length-uniform bound. This gives a concrete N^2 scale loss relative to the known critical upper bound B_N<=CN. It is not a lower bound over all possible bag partitions.
+
+The self-contained checker uses integer two-spin-configuration weights and independently summed quotient weights, then rational tilts and matrices. Exact PSD elimination includes zero pivots. The complete finite probability tables agree, arbitrary mixed fields obey the bound, and full parity forms pass. These tests do not certify the bulk critical conjecture. All modified paths stay in this continuation unit.
