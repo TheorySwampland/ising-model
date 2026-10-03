@@ -1,0 +1,49 @@
+{
+  "research_date": "2026-10-04",
+  "baseline": "8f945715910d29656dbd33a5b10218582fdba9b7",
+  "scope": "Finite zero-field ferromagnetic pair model and Bernoulli networks. No critical lower bound or literature-wide novelty certification.",
+  "primary_inputs": [
+    {
+      "authors": "Michael Aizenman; Hugo Duminil-Copin",
+      "title": "Marginal triviality of the scaling limits of critical 4D Ising and phi^4_4 models",
+      "url": "https://arxiv.org/html/1912.07973v4",
+      "pinpoint": "Section 3.1, Lemma 3.3 and equations (3.8)-(3.11)",
+      "used": "Finite random-current weights and raw four-Ursell connection normalization. Link-coloring fiber comparison is derived in the new note. The four-dimensional limit theorem is not used.",
+      "verification": "HTML statement and formulas read directly; no claim to independently reprove the complete switching theorem."
+    },
+    {
+      "authors": "J. van den Berg; H. Kesten",
+      "title": "Inequalities with applications to percolation and reliability",
+      "year": 1985,
+      "journal": "Journal of Applied Probability 22, 556-569",
+      "doi": "10.2307/3213860",
+      "used": "BK inequality for disjoint occurrence of increasing connection events in a finite Bernoulli PRODUCT measure, conditional on the frozen base.",
+      "verification": "Original publication attribution and metadata; the theorem statement is read in the author exposition listed next, not an assertion that the full 1985 proof was reread."
+    },
+    {
+      "authors": "J. van den Berg; A. Gandolfi",
+      "title": "BK-type inequalities and generalized random-cluster representations",
+      "url": "https://arxiv.org/html/1203.3665v1",
+      "pinpoint": "Definition of disjoint occurrence and Theorem 1.1 in the introduction",
+      "used": "Explicit product-measure BK statement for the tail estimate. No nonproduct or Ising BK conclusion is imported.",
+      "verification": "Primary author exposition read in HTML."
+    }
+  ],
+  "reused_repository_inputs": [
+    "work/harmonic-cut-expansion.md: complete finite insertion/deletion derivation reread; generalized to arbitrary cut policies",
+    "work/electrical-source-contact.md and work/frozen-parity-connection-flow.md: physical endpoint/parity normalization and optional opening probabilities rederived",
+    "ENTRY.md and AGENTS.md: workspace and local-computation rules read; predecessor left unchanged"
+  ],
+  "independently_derived_here": [
+    "Equal raw allocation fibers across three source pairings and the odd-core two-thirds comparison, including repeated formal marks",
+    "Normalized bond-policy identity, simultaneous minimum-cut optimality, bridge-tree first term, and bundle-chain asymptotic separation",
+    "Conditional BK tail conversion and counterexample to taking the global averaged power",
+    "Finite maxflow/mincut equivalence via integer augmentation; direct rational Dirichlet calculations used for harmonic comparisons"
+  ],
+  "no_claims": [
+    "No proof of a critical exponent or positive limiting defect",
+    "No path or parity-core convergence inferred from earlier occupation convergence",
+    "No independent-agent or formal proof certification",
+    "Historical suites not claimed rerun"
+  ]
+}

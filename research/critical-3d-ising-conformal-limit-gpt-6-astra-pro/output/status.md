@@ -1,70 +1,80 @@
 # Research status
 
-Updated 2026-10-04. The [fixed target](../input/problem.md) remains unresolved. Critical non-Gaussianity, pure-power normalization, a unique full spin-field limit and special conformal covariance have not been established. The latest work proves finite network/current identities and lower comparators, not a size-uniform critical estimate.
+Updated 2026-10-04. The [fixed target](../input/problem.md) remains unresolved. Critical non-Gaussianity, pure-power normalization, a unique full spin-field limit and special conformal covariance have not been established. This batch proves finite physical comparisons and network bounds, not a positive critical meeting estimate.
 
-## Latest: positive harmonic cuts replace raw bridge multiplicity
+## Latest: odd cores already carry a fixed fraction of the physical defect
 
-The [network theorem](../work/harmonic-cut-expansion.md) conditions on the complete forced-edge base and contracts every forced component. Optional edges are independent with probabilities p_e<1. Auxiliary positive resistances are fixed before their support is sampled. Each connected support with distinct terminal cores has a unique unit harmonic voltage; almost every voltage level cuts it into exactly two connected sides. The interval weights of all such cuts sum to one.
-
-For a disconnected support with marked components S,T, insert a nonempty subset F of their absent interface edges and calculate its harmonic voltage v^F. Set d_F=[min_T v^F-max_S v^F]_+. For any mixture of frozen bases,
+The [source-pairing theorem](../work/parity-core-source-comparison.md) uses the physical two-sourced-current law with the SAME nonnegative source in all four endpoint slots. With V=E M^2 and delta=(3V^2-E M^4)/(2V^2), let theta_odd be meeting in the UNION of the two odd-edge graphs. All odd loops and repeated endpoint marks are retained. Then
 
 \[
- \theta-\theta_0=E[1_{disconnected}\sum_{\varnothing\ne F\subset E(S,T)}
-                     d_F\prod_{e\in F}p_e/(1-p_e)].
+ \boxed{\tfrac23\delta\le\theta_{\rm odd}\le\delta.}
 \]
 
-Here theta_0 is connection already present in the forced base. The change of measure is a finite insertion/deletion bijection. Every cut order separately has a nonnegative contribution; this is not a Taylor expansion and makes no curvature assumption. The full expression is independent of the auxiliary metric, although its truncations may depend on it.
+The stronger raw four-label statement sums the three channels ab|cd, ac|bd, ad|bc and bounds that sum between -u_4 and -3u_4/2. Those channels carry their ORIGINAL pair partition factors, not equal normalized conditional probabilities. The proof fixes a total current and counts distinguishable red/blue link allocations. Each channel has the same fiber size. Total-odd components contain either all four formal marked occurrences or two each; in the latter case the two crossing pairings force odd-union meeting. Symmetric positive source summation yields the displayed comparison.
 
-## Physical source application and concrete lower criteria
+This is false for a single arbitrary fixed channel: repeated pairs at opposite ends of a path have empty odd graphs but positive full connection. Two-thirds is sharp for that total-current fiber after three-pairing symmetrization; no sharpness claim for every fully source-averaged model is made. Signed sources, unequal replica couplings and mixed boundary fields are not imported into the theorem.
 
-The [application](../work/electrical-source-contact.md) uses the PHYSICAL two-sourced-current law with both nonnegative-source-weighted endpoint pairs. Its frozen base consists of both complete parity subgraphs, with repeated endpoint marks retained. Optional union edges have p_e=tanh^2 K_e and odds sinh^2 K_e. At this physical endpoint theta=delta=D_4/(2V^2). The conditional disconnected law tilde-Pi retains endpoints, parities and internal supports; its coarse component-set marginal is the earlier accepted law Pi, not independent augmented sampling.
+The previous frozen-parity flow now lies between 2delta/3 and delta at EVERY interpolation value. Its integrated optional response is at most delta/3, not a pointwise derivative bound. Thus delta_N tends to zero if and only if theta_odd,N does. A positive critical odd-union meeting lower bound remains missing; the union event is not automatically the direct intersection of two individually marked odd components.
 
-Let W_k be the sum above restricted to |F|=k and c_m=E_tildePi sum_(k<=m) W_k. Then, for delta<1,
+For ANY valid positive optional-cut truncation with conditional disconnected mean c_m,
 
 \[
- \delta=\theta_0+(1-\delta)E_{\widetilde\Pi}\sum_{k\ge1}W_k,
- \qquad \delta\ge(\theta_0+c_m)/(1+c_m)\ge c_m/(1+c_m).
+ (1-\delta)c_m\le\delta-\theta_{\rm odd}\le\delta/3,
+ \qquad\boxed{\delta\ge3c_m/(1+3c_m).}
 \]
 
-The unnormalized formula is used when disconnection has zero probability. A positive lower bound on any finite c_m would give a positive physical defect without a separate conditional bridge-count bound. That critical lower bound is NOT proved.
+This improves the earlier comparator only after the complete physical nonnegative-source average. It must not be applied to an arbitrary frozen Bernoulli base by itself.
 
-The single-edge term has the explicit weight
+## Minimum cuts maximize the finite-order expansion
+
+The [cut-allocation theorem](../work/optimal-cut-allocation.md) permits any normalized probability kernel on terminal BONDS of each connected support after contracting every forced component. During insertion, evaluate the rule on the reconstructed connected support, with the same frozen marks. The exact weighted bijection is
 
 \[
- W_1=\sum_{e=ij\in E(S,T)}\sinh^2K_e\,
- {r_e\over R_S(A,i)+r_e+R_T(j,D)},
+ E[1_{dis} W_m^\kappa]
+ =E[1_{conn,\ A\ne D}\,\kappa_\Omega\{|F|\le m\}].
 \]
 
-where A,D are the terminal parity cores and the access resistances are measured inside the separate occupied components after all forced contractions. Its unnormalized expectation is the mean fraction of total effective resistance on pair-separating bridges. That fraction is at most one in every connected configuration. On forests the single-edge term is exact even if the raw number of separating bridges is arbitrarily large. A fixed repeated-endpoint path of length L gives the exact connection probability p^L, not L p^L. This removes that multiplicity loss, not the possibility of growing raw bridge count.
+Choose the rule supported on minimum-cardinality terminal cuts. These cuts have two connected sides. For every m its left side is exactly P(A!=D, 1<=lambda<=m), where lambda is the minimum number of optional edges separating the terminals. This simultaneously dominates every normalized bond-allocation truncation, including every harmonic metric. Optimality is confined to this defined class of allocations.
 
-At unit resistances, writing C_0 for accepted weighted adjacency and C_R for its contact-weighted sum of access resistances yields c_1>=C_0^2/(C_0+C_R) when C_0>0. Shortest optional-edge paths give another explicit criterion: if a_L is the accepted weighted adjacency restricted to contacts within combined optional distance L from the two cores, then
+The first term assigns bridge e weight a_e/[a_e+b_S(A,i)+b_T(j,D)], where b_S and b_T sum the weights of genuine access bridges in the separate occupied components. Multiplication by opening odds and summation over absent interface edges gives W_1. There is no access-resistance penalty from cyclic parts. Its mean mass is exactly the probability of connection with at least one terminal bridge. An arbitrary network followed by an indispensable tail therefore has an exact first-order expansion.
+
+A chain of L bundles of n optional parallel edges followed by a tail, all at probability p, has connection p[1-(1-p)^n]^L. For n of order log L with sufficient coefficient, optimized first order tends to p while harmonic first order tends to zero. The quotient has a bounded-degree planar forced-cycle lift. This is a valid conditional-base example, not a statement about the probability of that base in critical full boxes.
+
+On the cubic Bernoulli cell at p=1/9 and empty base, opposite-terminal minimum cuts have order at most three. All connection mass is therefore in the first three terms, with numerators 2309016960, 4731312, 1457 over denominator 282429536481. The old harmonic allocation had positive terms through order six. This fixture is not the full Ising parity/source average.
+
+## A correct conditional tail certificate
+
+The exact omitted mass is r_m=P(A!=D, lambda>=m+1). Conditional on a frozen base B, integer maxflow identifies this event with m+1 edge-disjoint optional paths. The attributed BK PRODUCT inequality gives
 
 \[
- \delta\ge[(1+L)\theta_0+a_L]/(1+L+a_L).
+ r_m\le\eta_m:=E[1_{A\ne D}\theta_B^{m+1}],
 \]
 
-On a vanishing-defect sequence every fixed-L a_L must tend to zero. Neither a critical lower bound on a_L nor a contact-weighted resistance estimate is known here. These marked parity-core quantities are not determined by weak augmented occupation limits or fixed macroscopic smoothed contact.
+where theta_B is connection probability in the conditional decoration experiment. Together with theta=theta_0+(1-theta)c_m^*+r_m this gives the finite interval
 
-## Positive cyclic corrections and scope guards
+\[
+ \frac{\theta_0+c_m^*}{1+c_m^*}\le\theta
+ \le\min\left(1,\frac{\theta_0+c_m^*+\eta_m}{1+c_m^*}\right).
+\]
 
-For an opposite-corner square with empty forced base and optional probability p, the exact connection mass is 2p^2-p^4. Single-edge cuts give 2p^2-2p^4; two-edge cuts contribute the missing positive p^4. The fully open square has no bridge, so omitting higher cuts would lose a real contribution. This conditioned Bernoulli example is distinct from a complete physical Ising source average; the checker also treats nine complete source mixtures, including cycles and shared squares.
+A further uniform conditional bound theta_B<=u<1 gives the sharper upper expression [c_m^*+(1-u^m)theta_0]/[1+c_m^*-u^m]. Such a critical uniform u is not supplied. Large forced cores may have many outgoing optional edges.
 
-All formulas extend to the earlier frozen-parity interpolation p_e=lambda tanh^2 K_e by using its current odds and actual disconnected law. This is not thermal differentiation. The maximum principle, independent product reweighting and finite current identity are the inputs. Electrical resistances are auxiliary, not a Gaussian Dirichlet law for Ising deletion. Choosing resistance from the full optional support would require another proof. Omitting nonterminal forced contractions would allow inadmissible parity-changing cuts.
+One MUST average the conditional powers. For 409 independent copies of a homogeneous square with tanh K=1/3 and equal positive sources, delta=503/327200 but r_1=99/41881600>delta^2. This is a full-source fixed-coupling bounded-degree counterexample to using a global power. It does not refute conditional BK or a special connected critical-model bound.
 
-## Earlier results and original obligations retained
+## Previous work and original obligations retained
 
-The [even-bridge theorem](../work/even-bridge-contact.md) and [positive connection flow](../work/frozen-parity-connection-flow.md) remain valid, including their exact boundary-potential expression and curvature guards. Their raw identity (1-delta)c_adj=delta b_sep is not declared to have a bounded b_sep. The new hierarchy is an alternative lower-bound route.
+The [harmonic expansion](../work/harmonic-cut-expansion.md), [electrical contact](../work/electrical-source-contact.md), [even-bridge identity](../work/even-bridge-contact.md) and [frozen flow](../work/frozen-parity-connection-flow.md) remain valid. The new cut policy improves their truncation allocation and the source-pairing comparison identifies the fraction outside the optional hierarchy; neither gives a positive critical contact expectation.
 
-The [published Ursell input](../work/ursell-monotonicity-domain-control.md) controls unnormalized fourth defects under genuine zero-field deletion, not normalized ratios or mixed boundary fields. [Many deletions](../work/many-source-deletions.md) retain their linear physical-loss budgets and conditional fixed-test empirical refresh. [Sequential occupation/contact](../work/sequential-occupation-and-contact.md) retains microscopic avoidance and total-variation obstructions despite weak independent occupation limits.
+The [published Ursell input](../work/ursell-monotonicity-domain-control.md) concerns unnormalized zero-field defects, not normalized ratios or mixed boundary fields. [Many deletions](../work/many-source-deletions.md) keep their linear loss budgets and conditional empirical refresh. [Sequential occupation/contact](../work/sequential-occupation-and-contact.md) keeps the microscopic avoidance and total-variation obstruction. A fixed-test Brownian occupation limit does not identify the present marked parity-core geometry.
 
-The [occupation resolvent](../work/source-occupation-resolvent.md), [product transport](../work/overlap-product-deletion-transport.md), [charge pairing](../work/annealed-current-charge-trace.md), [deleted boundary layer](../work/deleted-charge-trace-boundary-layer.md), [FK coupling](../work/source-martingale-deletion-coupling.md), and [boundary screening](../work/boundary-prediction-and-screening.md) keep their precise hypotheses. A Gaussian candidate remains a hypothesis. Brownian occupation convergence is not path, parity-core or absorbing-domain convergence. The averaged absorption gap and singular boundary regularity remain unresolved.
+The [occupation resolvent](../work/source-occupation-resolvent.md), [product transport](../work/overlap-product-deletion-transport.md), [charge pairing](../work/annealed-current-charge-trace.md), [deleted boundary layer](../work/deleted-charge-trace-boundary-layer.md), [FK coupling](../work/source-martingale-deletion-coupling.md) and [boundary screening](../work/boundary-prediction-and-screening.md) retain their hypotheses. Gaussian candidates are assumptions; source-induced complements are not masked fields or asserted Dirichlet limits. The averaged absorption and singular trace estimates remain unproved.
 
-[Selected scales](../work/selected-bubble-source-scales.md) retain their strict growth assumptions; [operator tangents](../work/overlap-operator-tangent.md) require separated covariance convergence. Infinite-state marginals are not replaced by same-size free boxes. The earlier channel and common-posterior approaches and restoration records remain accessible through [the research ledger](../work/research-ledger.md).
+[Selected scales](../work/selected-bubble-source-scales.md) require their strict inner-growth premise; [operator tangents](../work/overlap-operator-tangent.md) require separated covariance convergence. Infinite-state marginals are not same-size finite free boxes. The earlier channel, posterior and other approaches remain accessible through [the research ledger](../work/research-ledger.md). Historical restoration records remain authoritative.
 
-## Verification and next task
+## Verification and next mathematical estimate
 
-The standalone [checker](../checks/check_electrical_contact_expansion.py) verifies 174 full reliability identities order by order, 11,857 connected harmonic cuts, 16,610 disconnected insertions and 10,579 exact Dirichlet solves. Nine physical models supply 4,679 marked source-parity pairs and 210 coarse packing atoms, checked against direct spin moments and an independent induced-spin partition recursion. Separate Bernoulli checks include the cubic cell's complete 4,096 supports, forced contractions, unequal metrics and positive higher-cut terms. The cubic check is not an exhaustive all-parity Ising calculation on that cube.
+The [new checker](../checks/check_parity_core_and_min_cuts.py) verifies nine physical models by direct spin moments, independent source-parity sums and untruncated total-current classes. It checks 337 raw four-label inequalities, 9260 conditional pairing fibers, 40986 red-parity assertions, 235 distinguishable-copy fixtures and 2587 exact total-current classes. Separate minimum-cut vertex partitions and integer maxflow agree in 9873 cases; 26564 disconnected insertions match connected allocations, with 13506 bridge-tree checks and 2769 truncation/tail checks. There are 450 complete conditional reliability identities. Three independent binomial bundle calculations check the asymptotic example's finite formula.
 
-See [report](electrical-contact-expansion-checks.json), [sources](../input/sources/electrical-contact-expansion.json), [self-review](../work/review-electrical-cuts.md), and [ledger](../work/electrical-cut-ledger.md). All acceptance arithmetic is integer/Fraction, with no rounded eigenvalues or current cutoff. The final script is rerun and byte-compared. General statements rest on the written proofs, not finite extrapolation; other historical suites are not claimed rerun. No independent-agent, proof-assistant or literature-wide novelty certification is claimed. Only this continuation unit changes.
+See [report](parity-core-and-min-cuts-checks.json), [primary source record](../input/sources/parity-core-min-cuts.json), [self-review](../work/review-parity-core-min-cuts.md), and [ledger](../work/parity-core-cut-ledger.md). All acceptance arithmetic is integer/Fraction. Source currents are summed over all multiplicities; the small distinguishable-link enumeration is a separate algebraic fixture. BK and switching are attributed primary inputs, not certified as all-size theorems by regressions. The final script and report are locally rerun and clean-replayed; older suites are not claimed rerun. No independent-agent, proof-assistant or literature-wide novelty certification is claimed.
 
-The immediate new target is positive electrical contact at some controlled finite cut order, or contact in bounded decoration neighborhoods of the parity cores. The original four conformal-limit obligations remain unproved.
+The immediate critical task is a positive odd-union meeting estimate, or a nonvanishing controlled-order optimized contact expectation. Correct tail control is useful bookkeeping but not that lower estimate. The non-Gaussian, pure-power, unique conformal-limit conjunction remains unproved. All writes stay in this continuation unit.

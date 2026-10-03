@@ -1,0 +1,282 @@
+{
+  "all_checks_passed": true,
+  "arithmetic": "Integer/Fraction. Parity fibers are summed exactly; total-current positive even/odd classes aggregate all multiplicities.",
+  "baseline": "8f945715910d29656dbd33a5b10218582fdba9b7",
+  "bundle_chain_examples": [
+    {
+      "connection_lower": "65279/781250",
+      "harmonic_single_upper": "231/640",
+      "layers": 2,
+      "optimized_first_term_is_exact": true,
+      "parallel_width": 3
+    },
+    {
+      "connection_lower": "4831081/25000000",
+      "harmonic_single_upper": "20170541/50000000",
+      "layers": 8,
+      "optimized_first_term_is_exact": true,
+      "parallel_width": 12
+    },
+    {
+      "connection_lower": "12104823/50000000",
+      "harmonic_single_upper": "1713599/10000000",
+      "layers": 32,
+      "optimized_first_term_is_exact": true,
+      "parallel_width": 24
+    },
+    {
+      "connection_lower": "12498389/50000000",
+      "harmonic_single_upper": "686973/10000000",
+      "layers": 128,
+      "optimized_first_term_is_exact": true,
+      "parallel_width": 48
+    }
+  ],
+  "counts": {
+    "bridge_tree_formula_checks": 13506,
+    "bundle_chain_algebra_checks": 4,
+    "complete_cut_identities": 450,
+    "conditional_pairing_cells": 9260,
+    "conditional_red_parity_checks": 40986,
+    "disconnected_insertions": 26564,
+    "flow_min_cut_checks": 9873,
+    "four_label_inequalities": 337,
+    "independent_bundle_binomial_checks": 3,
+    "labeled_link_fiber_checks": 235,
+    "optional_supports": 17880,
+    "physical_frozen_bases": 374,
+    "physical_models": 9,
+    "source_cut_comparators": 28,
+    "truncation_and_tail_checks": 2769,
+    "untruncated_total_current_classes": 2587
+  },
+  "guards": {
+    "conditioned_even_path_pairing_average": "2/3",
+    "disjoint_square_copies": 409,
+    "fixed_aligned_repeated_pair_core_probability": "0",
+    "incorrect_global_square": "253009/107059840000",
+    "mixture_defect": "503/327200",
+    "mixture_two_path_mass": "99/41881600"
+  },
+  "network_examples": [
+    {
+      "connection": "1/256",
+      "harmonic_first_mass": "1/256",
+      "network": "path",
+      "optimal_order_masses": [
+        "1/256",
+        "0",
+        "0",
+        "0"
+      ]
+    },
+    {
+      "connection": "31/256",
+      "harmonic_first_mass": "15/128",
+      "network": "square",
+      "optimal_order_masses": [
+        "15/128",
+        "1/256",
+        "0",
+        "0"
+      ]
+    },
+    {
+      "connection": "31/1024",
+      "harmonic_first_mass": "61/2048",
+      "network": "square_tail",
+      "optimal_order_masses": [
+        "31/1024",
+        "0",
+        "0",
+        "0",
+        "0"
+      ]
+    },
+    {
+      "connection": "29/125",
+      "harmonic_first_mass": "28/125",
+      "network": "forced_cycle",
+      "optimal_order_masses": [
+        "28/125",
+        "1/125",
+        "0",
+        "0",
+        "0",
+        "0"
+      ]
+    },
+    {
+      "connection": "65/81",
+      "harmonic_first_mass": "32/81",
+      "network": "parallel",
+      "optimal_order_masses": [
+        "32/81",
+        "8/27",
+        "8/81",
+        "1/81"
+      ]
+    },
+    {
+      "connection": "31/1024",
+      "harmonic_first_mass": "545/18176",
+      "network": "unequal_metric",
+      "optimal_order_masses": [
+        "31/1024",
+        "0",
+        "0",
+        "0",
+        "0"
+      ]
+    },
+    {
+      "connection": "2313749729/282429536481",
+      "harmonic_first_mass": "866510139413917952/106718704935968251665",
+      "network": "cubic_Bernoulli_only",
+      "optimal_order_masses": [
+        "256557440/31381059609",
+        "1577104/94143178827",
+        "1457/282429536481",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ]
+    }
+  ],
+  "physical_examples": [
+    {
+      "bridge_tree_single_lower_bound": null,
+      "core_fraction": "1",
+      "delta": "1",
+      "harmonic_single_mass": "0",
+      "model": "isolated",
+      "odd_core_meeting": "1",
+      "optimal_cut_masses": [],
+      "variance": "1"
+    },
+    {
+      "bridge_tree_single_lower_bound": "1/2",
+      "core_fraction": "14/15",
+      "delta": "5/6",
+      "harmonic_single_mass": "1/18",
+      "model": "edge",
+      "odd_core_meeting": "7/9",
+      "optimal_cut_masses": [
+        "1/18"
+      ],
+      "variance": "3"
+    },
+    {
+      "bridge_tree_single_lower_bound": "3/38",
+      "core_fraction": "217/219",
+      "delta": "219/289",
+      "harmonic_single_mass": "2/289",
+      "model": "path_hidden",
+      "odd_core_meeting": "217/289",
+      "optimal_cut_masses": [
+        "2/289",
+        "0"
+      ],
+      "variance": "17/3"
+    },
+    {
+      "bridge_tree_single_lower_bound": "334/769",
+      "core_fraction": "9398/9975",
+      "delta": "133/162",
+      "harmonic_single_mass": "167/3645",
+      "model": "triangle",
+      "odd_core_meeting": "4699/6075",
+      "optimal_cut_masses": [
+        "167/3645",
+        "61/36450",
+        "0"
+      ],
+      "variance": "54/5"
+    },
+    {
+      "bridge_tree_single_lower_bound": "15/34",
+      "core_fraction": "362/407",
+      "delta": "407/578",
+      "harmonic_single_mass": "45/578",
+      "model": "star",
+      "odd_core_meeting": "181/289",
+      "optimal_cut_masses": [
+        "45/578",
+        "0",
+        "0"
+      ],
+      "variance": "17/2"
+    },
+    {
+      "bridge_tree_single_lower_bound": "17/61",
+      "core_fraction": "59389/64384",
+      "delta": "503/800",
+      "harmonic_single_mass": "153/3200",
+      "model": "square",
+      "odd_core_meeting": "59389/102400",
+      "optimal_cut_masses": [
+        "153/3200",
+        "99/102400",
+        "0",
+        "0"
+      ],
+      "variance": "320/41"
+    },
+    {
+      "bridge_tree_single_lower_bound": "4249/29122",
+      "core_fraction": "134968/139239",
+      "delta": "15471/23762",
+      "harmonic_single_mass": "118873/5988024",
+      "model": "square_leaf",
+      "odd_core_meeting": "67484/106929",
+      "optimal_cut_masses": [
+        "4249/213858",
+        "11/106929",
+        "0",
+        "0",
+        "0"
+      ],
+      "variance": "327/41"
+    },
+    {
+      "bridge_tree_single_lower_bound": "295365/1158179",
+      "core_fraction": "253053491/278905344",
+      "delta": "544737/976144",
+      "harmonic_single_mass": "95732491/1898856960",
+      "model": "shared_squares",
+      "odd_core_meeting": "253053491/499785728",
+      "optimal_cut_masses": [
+        "98455/1952288",
+        "20107/15618304",
+        "3949/499785728",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "variance": "7904/561"
+    },
+    {
+      "bridge_tree_single_lower_bound": "12/101",
+      "core_fraction": "149/153",
+      "delta": "153/242",
+      "harmonic_single_mass": "2/121",
+      "model": "zero_disconnected",
+      "odd_core_meeting": "149/242",
+      "optimal_cut_masses": [
+        "2/121",
+        "0",
+        "0"
+      ],
+      "variance": "22/3"
+    }
+  ],
+  "scope": "Finite regression of source-pairing comparison and minimum-cut allocation. BK is an identified primary input; no critical positive meeting estimate or conformal limit is certified.",
+  "script_sha256": "21c91127f3804fc8a76978f1229db6bbdaddb14e30037fa142cd90f862ceb16f"
+}
