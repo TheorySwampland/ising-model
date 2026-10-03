@@ -1,0 +1,171 @@
+{
+  "arithmetic": "exact Fraction and integer polynomial coefficients; no optimization solver needed",
+  "separating_functional_nonzero_coefficients": 84,
+  "all_partition_positivity_checks": 203,
+  "independent_direct_coloring_checks": 203,
+  "connected_partition_isolation_checks": 74,
+  "connected_edge_subsets": 23,
+  "connected_coefficient_numerator": {
+    "6": -2,
+    "8": 9,
+    "10": 45,
+    "12": 3,
+    "14": 9
+  },
+  "direct_three_replica_separator_checks": [
+    {
+      "t": "1/100",
+      "separator_value": "-1999099549996999100000000/1000000060003001200120011001200060001"
+    },
+    {
+      "t": "1/10",
+      "separator_value": "-1905496910000/1000603121211120601"
+    },
+    {
+      "t": "1/5",
+      "separator_value": "-5980625/60190200559"
+    },
+    {
+      "t": "1/4",
+      "separator_value": "-21153536/70393838689"
+    },
+    {
+      "t": "1/3",
+      "separator_value": "-3645/6539203"
+    },
+    {
+      "t": "1/2",
+      "separator_value": "12880/389017"
+    },
+    {
+      "t": "7/10",
+      "separator_value": "1657236648659410000/4079502518692551049"
+    },
+    {
+      "t": "9/10",
+      "separator_value": "21408052624889490000/22994517545694423721"
+    }
+  ],
+  "uniform_negative_interval": "0 < tanh(K) <= 1/3 on the six-vertex two-square ladder",
+  "nonnegative_probe_double_current_counterexample": {
+    "vertices": [
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0
+      ],
+      [
+        1,
+        1,
+        0
+      ],
+      [
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        2
+      ],
+      [
+        1,
+        0,
+        2
+      ],
+      [
+        1,
+        1,
+        2
+      ],
+      [
+        1,
+        1,
+        1
+      ]
+    ],
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        3
+      ],
+      [
+        0,
+        4
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        2,
+        8
+      ],
+      [
+        4,
+        5
+      ],
+      [
+        5,
+        6
+      ],
+      [
+        6,
+        7
+      ],
+      [
+        7,
+        8
+      ]
+    ],
+    "tanh_coupling": "1/5",
+    "probe_weights": [
+      "1",
+      "1",
+      "0",
+      "0",
+      "0",
+      "0",
+      "10",
+      "0",
+      "0"
+    ],
+    "selected_vertices": [
+      0,
+      2,
+      6
+    ],
+    "J": "6681149411829086012648738799744/138616609236527464712760976579525",
+    "K_double_current": "1220033294060929141811139327744/25341301635788315698692851021875",
+    "J_minus_K": "102819657680208470592179047793490466933058688/1879720154491335998686629092057278877118146471875",
+    "K_terminal_star": "597846399908747001410229484484595456/12393543684506812617181219185013296875",
+    "pair_connectivity_checks": 36,
+    "series_reduced_probability_and_target_mass_table_identity": true,
+    "series_reduced_full_selected_partition_law_identity": true,
+    "scope": "A coefficient-one double-current comparator fails for a nonnegative probe on this finite homogeneous induced graph; not a critical-lattice or prefactor comparison counterexample."
+  },
+  "all_checks_passed": true,
+  "scope": "Exact finite certificates plus the stated analytic interval; no CFT-limit negation and no claim against a comparison with a larger prefactor.",
+  "script_sha256": "09be527067e10bbb8609fd2b54819ac1946654f717b6fe629010c2735f3e8f7e",
+  "helper_sha256": "7046174058e3a9921d10408416706410d2eb49b5285bbbd862ddbe90c6ecd818",
+  "separator_sha256": "51a5ef4dc489bac342ed4ba8336eeb60f3de4c6eb4b706a3197042ccac4588c7"
+}
