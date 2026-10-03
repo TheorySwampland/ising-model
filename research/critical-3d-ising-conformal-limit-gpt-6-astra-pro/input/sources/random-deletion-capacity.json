@@ -1,0 +1,35 @@
+{
+  "research_date": "2026-10-03",
+  "read_baseline": "a13695f868601bf82583e154f82753e3525d7f54",
+  "primary_inputs": [
+    {
+      "title": "Marginal triviality of the scaling limits of critical 4D Ising and phi_4^4 models",
+      "authors": ["Michael Aizenman", "Hugo Duminil-Copin"],
+      "version": "arXiv:1912.07973v4",
+      "url": "https://arxiv.org/html/1912.07973v4",
+      "checked_passages": ["Lemma A.1", "first equality of (A.7)", "Proposition A.3, (A.10)-(A.12)", "finite-volume switching/GKS proof following Proposition A.3"],
+      "use": "Finite source-weighted deletion identity and first/second marked-component visitation. The four-dimensional limiting theorem is not used."
+    }
+  ],
+  "inherited_arguments_read": [
+    "work/source-cluster-collision.md",
+    "work/selected-bubble-source-scales.md",
+    "work/overlap-operator-tangent.md",
+    "predecessor/work/current-source-occupation.md (read-only; the existing potential result is acknowledged)"
+  ],
+  "analytic_tools_proved_in_notes": [
+    "near-diagonal Schur and far-diagonal Hilbert-Schmidt interpolation",
+    "Schatten-four cutoff by a nonnegative convolution bound",
+    "occupation energy estimate from the two-visit density bound",
+    "positive-capacity trial measure and moment/Markov probability bounds",
+    "thin-slab compression counterexample"
+  ],
+  "not_established": [
+    "the selected growth premise on every critical scale",
+    "positive critical fourth defect",
+    "capacity-to-physical-deletion lower comparison",
+    "random-deleted full field-law convergence or Gaussian Dirichlet identification",
+    "pure-power normalization, full scaling-law uniqueness, special conformal covariance"
+  ],
+  "evidence": "Written derivations, labeled self-review, exact finite regressions. No independent-agent, proof-assistant or literature-wide novelty claim."
+}

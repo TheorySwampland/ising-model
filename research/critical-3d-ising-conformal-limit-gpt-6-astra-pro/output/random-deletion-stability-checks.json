@@ -1,0 +1,92 @@
+{
+  "baseline": "a13695f868601bf82583e154f82753e3525d7f54",
+  "arithmetic": "Exact integer spin and current-support sums; Fraction PSD Schur certificates. No rounded spectral acceptance.",
+  "models": 8,
+  "full_operator_PSD_certificates": 4776,
+  "near_far_mass_checks": 2388,
+  "all_deleted_domains": 398,
+  "dominated_kernel_entries": 5898,
+  "parity_support_current_states": 2545,
+  "visitation_bounds": 64,
+  "positive_capacity_trial_checks": 77,
+  "joint_capacity_loss_checks": 21,
+  "current_deletion_identities": 7,
+  "singular_test_normalization_checks": 27,
+  "optimized_exponent_identities": 16,
+  "non_Loewner_guard_determinant": "-1/4",
+  "examples": [
+    {
+      "model": "one_vertex",
+      "source_mass_mean": "1",
+      "source_mass_second_moment": "1",
+      "regularized_energy_mean": "2",
+      "energy_two_visit_bound": "4",
+      "defect": "1",
+      "positive_trial_probability_lower": "1/8",
+      "capacity_trial_lower": "1/64"
+    },
+    {
+      "model": "edge",
+      "source_mass_mean": "41/42",
+      "source_mass_second_moment": "67/63",
+      "regularized_energy_mean": "12/7",
+      "energy_two_visit_bound": "68/21",
+      "defect": "43/49",
+      "positive_trial_probability_lower": "1681/15008",
+      "capacity_trial_lower": "2825761/181536768"
+    },
+    {
+      "model": "path_hidden",
+      "source_mass_mean": "2966/5397",
+      "source_mass_second_moment": "5490/12593",
+      "regularized_energy_mean": "49106/37779",
+      "energy_two_visit_bound": "40168/16191",
+      "defect": "50937/66049",
+      "positive_trial_probability_lower": "2199289/25396740",
+      "capacity_trial_lower": "4836872105521/961539014433240"
+    },
+    {
+      "model": "square",
+      "source_mass_mean": "1",
+      "source_mass_second_moment": "3977/3200",
+      "regularized_energy_mean": "5617/3200",
+      "energy_two_visit_bound": "121/40",
+      "defect": "503/800",
+      "positive_trial_probability_lower": "400/3977",
+      "capacity_trial_lower": "320000/22338809"
+    },
+    {
+      "model": "square_leaf",
+      "source_mass_mean": "3674646/6998803",
+      "source_mass_second_moment": "371950574/1168800101",
+      "regularized_energy_mean": "5285392454/8181600707",
+      "energy_two_visit_bound": "1421349444/1168800101",
+      "defect": "31939459/35844169",
+      "positive_trial_probability_lower": "3375755806329/31176153211532",
+      "capacity_trial_lower": "11395727263963956956456241/986527112909797863195634136"
+    },
+    {
+      "model": "shared_squares",
+      "source_mass_mean": "828073/1336972",
+      "source_mass_second_moment": "246406347/486657808",
+      "regularized_energy_mean": "20757/18928",
+      "energy_two_visit_bound": "144696681/74870432",
+      "defect": "7923285/13490929",
+      "positive_trial_probability_lower": "685704893329/7240404100248",
+      "capacity_trial_lower": "470191200735335268702241/56771096049764411789228832"
+    },
+    {
+      "model": "disconnected_zero",
+      "source_mass_mean": "15/17",
+      "source_mass_second_moment": "134/153",
+      "regularized_energy_mean": "112/51",
+      "energy_two_visit_bound": "215/51",
+      "defect": "343/578",
+      "positive_trial_probability_lower": "2025/18224",
+      "capacity_trial_lower": "1366875/138793984"
+    }
+  ],
+  "all_checks_passed": true,
+  "scope": "Finite checks verify deletion mass, full signed operator bounds and occupation-energy identities. Analytic rates, limiting random measures and capacity statements rely on the written proofs; no critical exponent or non-Gaussian limit is certified.",
+  "script_sha256": "8a3ad91e7edd213c78fb29ad0b7a15a9dc953746c3a1cdbb0a1b133b15ed1942"
+}
