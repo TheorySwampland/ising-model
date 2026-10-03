@@ -1,0 +1,53 @@
+{
+  "research_date": "2026-10-03",
+  "read_baseline": "8abc022c79eab4309fd08ca8fe20f97de3aa03cf",
+  "publication_parent": "1a618192923518b921378407a7dd3df02ab572df",
+  "primary_inputs": [
+    {
+      "authors": [
+        "Michael Aizenman",
+        "Hugo Duminil-Copin"
+      ],
+      "title": "Marginal triviality of the scaling limits of critical 4D Ising and phi_4^4 models",
+      "url": "https://arxiv.org/html/1912.07973v4",
+      "used": "Finite switching and component factorization: Lemma A.1 and (A.7); two visits: Proposition A.3 (A.10)-(A.13); finite Ising pairing bound (6.44).",
+      "scope": "Only finite identities and inequalities are used, not a four-dimensional limiting theorem or a general higher-visit path bound."
+    },
+    {
+      "author": "Alain-Sol Sznitman",
+      "title": "Topics in occupation times and Gaussian free fields",
+      "url": "https://ethz.ch/content/dam/ethz/special-interest/math/department/Research/Research_Groups/Sznitman/Publications/2011_special_topics.pdf",
+      "used": "Section 1.4, Theorem 1.13, and Section 2.2, (2.19)-(2.22), for standard finite-Markov Feynman--Kac and integrated-duration bridge conventions.",
+      "scope": "This reference is formulated for finite chains. The Brownian heat-kernel normalization and bounded-potential semigroup passage are separately derived in the note. Parsed theorem text was inspected; the bridge page (printed 31, PDF 34) was also successfully rendered. The first theorem-page screenshot failed."
+    }
+  ],
+  "reused_repository_inputs": [
+    {
+      "path": "research/critical-3d-ising-conformal-limit/work/current-source-occupation.md",
+      "used": "Odd occupation-moment bound and exact complement background (22)-(27); read-only, formulas checked directly."
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit/work/replica-overlap-channel.md",
+      "used": "The independent-product ultraviolet argument; essential L2 covariance and mollification proof is rederived."
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/source-martingale-deletion-coupling.md",
+      "used": "Exact source-mass-biased FK coupling and positive error covariance; fiber construction checked before taking two copies."
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/annealed-current-charge-trace.md",
+      "used": "Restored independent-charge L2 pairing and moment passage."
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/boundary-prediction-and-screening.md",
+      "used": "Concurrent boundary-response identity retained as a separate route; no screening estimate supplied by this batch."
+    }
+  ],
+  "conditional_hypotheses": [
+    "Selected short-distance envelope with a>3/2, including diagonal cells.",
+    "Separated two-point and source-potential convergence with positive source variance.",
+    "Gaussian undeleted field convergence with all mixed smooth moments.",
+    "No current-path or deleted-domain Dirichlet convergence is assumed."
+  ],
+  "evidence": "Full analytic proofs, self-review and reproducible local integer/Fraction checks; no independent-agent, proof-assistant or literature-wide novelty claim."
+}

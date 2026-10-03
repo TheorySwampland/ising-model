@@ -1,0 +1,61 @@
+{
+  "all_checks_passed": true,
+  "arithmetic": "Integer/Fraction current, FK, Wick and resolvent calculations; no numerical eigenvalues or stochastic simulation.",
+  "baseline": "8abc022c79eab4309fd08ca8fe20f97de3aa03cf",
+  "counts": {
+    "deletion_identities": 9,
+    "full_factorization_identities": 54,
+    "gaussian_resolvent_series_identities": 18,
+    "gaussian_wick_contractions": 1227,
+    "ising_models": 9,
+    "killed_chain_renewal_checks": 3,
+    "laplace_resolvent_checks": 3,
+    "nested_fk_coupling_atoms": 572,
+    "original_replica_transform_terms": 81608,
+    "parity_compressed_current_states": 2587,
+    "product_transport_deleted_domains": 70,
+    "signed_product_transport_checks": 916,
+    "source_normalizers": 132
+  },
+  "finite_guards": {
+    "finite_background_replacement_gap": "-139/1536"
+  },
+  "gaussian_examples": [
+    {
+      "dimension": 1,
+      "first_moment": "4/3",
+      "laplace": "3/7",
+      "second_moment": "32/9"
+    },
+    {
+      "dimension": 2,
+      "first_moment": "59/44",
+      "laplace": "307/638",
+      "second_moment": "53/11"
+    },
+    {
+      "dimension": 3,
+      "first_moment": "59/276",
+      "laplace": "7253/8073",
+      "second_moment": "149/276"
+    }
+  ],
+  "killed_chain_laplace": "1081/1309",
+  "product_transport_exponents": [
+    {
+      "a": "8/5",
+      "squared_error_exponent": "1/8"
+    },
+    {
+      "a": "7/4",
+      "squared_error_exponent": "2/7"
+    },
+    {
+      "a": "19/10",
+      "squared_error_exponent": "8/19"
+    }
+  ],
+  "scope": "Exact finite tests support the analytic conditional occupation-law theorem. No Gaussian critical branch, Brownian path convergence of currents, or non-Gaussian/conformal limit is certified.",
+  "script_sha256": "e20644073800602047a99402e0bcc1e72123f1275ad55c069c96e44099c4de2c",
+  "unit_ball_trace_variance_coefficient_of_pi_squared_c_cubed": "10"
+}
