@@ -2,6 +2,12 @@
 
 Updated 2026-10-03. The [fixed critical-lattice proposition](../input/problem.md) remains unresolved. Pure-power normalization, unique full field convergence, non-Gaussianity and special conformal covariance have not been established by this unit. Auxiliary comparisons and method obstructions do not settle that conjunction.
 
+## Critical-model specialization of the fourth-cycle bound
+
+The [critical-scale corollary](../work/critical-fourth-cycle-scales.md) now discharges the unnormalized pointwise hypothesis of the cycle estimate. The checked primary MMS and sliding-scale infrared inequalities apply in dimension three. Inner-cube averaging, GKS domain monotonicity and continuity at fixed finite volume give `G_c(x,y)<=K/(1+||x-y||_infty)` for every critical free subgraph and the specified infinite free state. Consequently `tr(C_N^4)<=C N^4`, and the complete output at s=alpha/N has fourth-tensor squared norm at most `36 C alpha^4`, uniformly in N. No exact critical exponent is assumed or obtained.
+
+The inverse-bubble normalization still requires care: B_N<=C N is available here, but B_N>=cN is not proved. A separate sufficient normalized envelope with power `3/2<p<9/4` gives `tr(C_N^4)<=C_p B_N^4` without requiring B_N comparable to N. That envelope remains an input. Conversely the exact diagonal cumulants give `||kappa_4(Y_(alpha/B_N))||_F^2>=4 alpha^4 |D_N|/B_N^4`; a uniform bound on this full tensor necessarily requires B_N of order at least |D_N|^(1/4). Neither result controls the mixed source tensor or the full posterior remainder. See [primary-source record](../input/sources/ising-infrared-bound.json).
+
 ## Latest: finite-degree prediction and its summation obstruction
 
 The [polynomial hierarchy](../work/polynomial-cumulant-hierarchy.md) proves, for every finite-support input X, square-integrable target H and independent Gaussian channel Y_s=sqrt(s)X+Z,
@@ -27,7 +33,7 @@ The [fourth-cycle theorem](../work/overlap-fourth-cycle-control.md) proves, on e
 
 The second norm is the ordered-pair matrix norm, without a PSD assumption. Both signs are controlled by GKS and the ordinary four-spin Wick bound. Independent Gaussian convolution multiplies this tensor by s^2, so the full-coordinate squared tensor norm is at most `36s^4 tr(C^4)`.
 
-Under the extra pointwise input `G(x,y)<=K/(1+||x-y||_infty)` on a cubic box of side L, a written discrete convolution proof gives `tr(C^4)<=24*1320^2*K^8*L^4`. Thus the entire noisy fourth tensor has a volume-independent O(alpha^4) squared norm at s=alpha/L. This conditional application does not establish its pointwise input or a critical exponent. The four-slot pure overlap cumulant must not be substituted for the five-slot mixed source tensor Gamma_4 above.
+Under the extra pointwise input `G(x,y)<=K/(1+||x-y||_infty)` on a cubic box of side L, a written discrete convolution proof gives `tr(C^4)<=24*1320^2*K^8*L^4`. Thus the entire noisy fourth tensor has a volume-independent O(alpha^4) squared norm at s=alpha/L. The generic convolution argument treats the pointwise input as a hypothesis; the critical-scale corollary above now supplies that input for the specified model. Neither argument establishes an exact critical exponent. The four-slot pure overlap cumulant must not be substituted for the five-slot mixed source tensor Gamma_4 above.
 
 The [latest ledger](../work/polynomial-cycle-ledger.md) records the rejected monotonicity dependency and the publication baseline. The two new exact checkers were run twice with identical reports. The polynomial suite passed 26 simultaneous regressions, 318 basis identities, 26 Gram PSD certificates, four leading-remainder identities, 14 repeated-index identities and 36 two-coordinate series/tail tests. The cycle suite passed 2,868 four-index inequalities, 18 signed operator PSD tests, 947 replica moments and 1,894 Gaussian-output cumulants, plus three lattice-kernel boxes. See [polynomial report](polynomial-cumulant-hierarchy-checks.json), [cycle report](overlap-fourth-cycle-checks.json) and their linked self-reviews. These are exact finite checks, not a critical-gap or all-order convergence certificate.
 

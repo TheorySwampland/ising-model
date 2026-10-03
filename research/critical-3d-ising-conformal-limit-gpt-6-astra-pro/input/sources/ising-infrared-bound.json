@@ -1,0 +1,14 @@
+{
+  "checked_date": "2026-10-03",
+  "source": "Aizenman and Duminil-Copin, arXiv:1912.07973v4",
+  "url": "https://arxiv.org/html/1912.07973v4#S5",
+  "primary_inputs": [
+    "Proposition 5.1 and equation (5.4): nearest-neighbor MMS monotonicity",
+    "Theorem 5.6 and equation (5.24): sliding-scale susceptibility bound, explicitly d>2 and beta<=beta_c"
+  ],
+  "specialization": "d=3, Ising spins, beta in [beta_c/2,beta_c), chi_1<=27",
+  "pointwise_derivation": "Average over the inner cube of radius floor(||x||_infty/3), using MMS in the correct direction; obtain G_beta(x)<=K/(1+||x||_infty).",
+  "critical_free_passage": "GKS compares every finite free subgraph to the subcritical infinite model. First use analyticity in beta at fixed finite graph to approach beta_c, then take the free-box exhaustion.",
+  "scope": "Only auxiliary reflection-positive inequalities are imported, not the source's four-dimensional Gaussian scaling-limit theorem. No exact exponent or B_N>=cN conclusion is inferred.",
+  "access": "Primary arXiv HTML inspected. No claim of archived PDF bytes or independent proof-assistant certification."
+}
