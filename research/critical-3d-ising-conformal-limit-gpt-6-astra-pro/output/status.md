@@ -1,65 +1,71 @@
 # Research status
 
-Updated 2026-10-04. The [fixed target](../input/problem.md) remains unresolved: critical non-Gaussianity, pure-power normalization, full spin-field limit uniqueness and special conformal covariance have not been established. The new conditional result strengthens energy/spin decoupling; it does not exclude or construct a critical Gaussian branch.
+Updated 2026-10-04. The [fixed target](../input/problem.md) remains unresolved: critical non-Gaussianity, pure-power normalization, full spin-field limit uniqueness and special conformal covariance have not been established. The latest work gives finite perturbation certificates and a conditional growing weakening window, not a positive critical response estimate.
 
-## Latest finite result: stability along actual thermal tilts
+## Latest: a weighted response norm removes the pointwise-potential premise
 
-The [new theorem](../work/weak-thermal-tilt-independence.md) fixes a nonnegative source M, its original variance V and raw fourth defect D4 on a finite zero-field free pair-ferromagnetic graph. Select edges with positive coupling lower bound k_-, selected degree d, endpoint potentials in [f_-,f_+] with f_->0, spin row sum R_G, squared-correlation norm B and A=sum F_i^4. For 0<=b_e<=b_* put E_b=chi^(-1)sum b_e(sigma_i sigma_j-G_ij) and K_e(t)=K_e-t b_e/chi. This is an exact Gibbs tilt by exp(-t E_b), not an observation channel.
+The [new theorem](../work/thermal-response-metric.md) uses a finite free zero-field pair-ferromagnetic graph, nonnegative source M, V=E M^2, D4=3V^2-E M^4, responses Q_e=Cov(M^2,sigma_i sigma_j), and B=||(G_ij^2)_D|| on all selected bond endpoints. The replica regression inequality gives A=sum_D(E M sigma_i)^4<=B V^2 with no inverse covariance or positive endpoint-potential requirement.
 
-An endpoint-safe consequence of the prior sparse-bond theorem is Acal<=D4+4k sqrt(B A D4). With a0=k_-/4, define
-
-\[
- t_* = \min\{\chi k_-/(2b_*),\ \chi f_-/(2d b_* R_G f_+)\},
- \qquad C_H={4b_*\over a_0\chi f_-^2}[D4+4a_0d\sqrt{BA D4}].
-\]
-
-Throughout 0<=t<=t_*, the potentials stay above f_-/2 and V(0)-V(t)<=t C_H. The proof uses the explicit derivative Cov(M sigma_i,sigma_j sigma_k)<=F_j G_ik+F_k G_ij to establish that floor, then applies raw CJN monotonicity and the sparse theorem at the deformed couplings. No finite-volume Taylor remainder or circular stability assumption is used.
-
-For positive scalar C2 observables the response is at most ||phi''|| t C_H/2 by the restored source-specific martingale. For signed probes |h|<=c w, the indexed finite Wick-deficit comparison with the TWO actual variances gives
+For arbitrary admissible reference amplitudes 0<=a_e<=K_e, k=max_i sum_(e incident i)a_e, the already proved sparse-bond theorem implies
 
 \[
- |E_t e^{iuM_h}-E_0e^{iuM_h}|
- \le c^2u^2t C_H/2+(c^4u^4 D4/8)e^{c^2Vu^2/2}.
+ \sum_e a_e Q_e^2\le 2D_4+8kBV\sqrt{D_4}.
 \]
 
-This is not a signed-source convex-order or microscopic total-variation statement.
+The proof uses Q_e^2<=2max(F_i^2,F_j^2)Q_e and an endpoint-safe inversion of the all-probability sparse certificate. CJN's published raw Ursell monotonicity remains an attributed input. A source outside the selected region, zero potentials, loops, nonuniform couplings and source exhaustion after deletion are permitted.
 
-## Uniform exponential energy moments
-
-Let Gamma=G_D and J_ij=b_ij/(2chi), with zero diagonal, T=Gamma^(1/2) J Gamma^(1/2), Lambda=||T|| and H2=tr(T^2). T can be indefinite. The finite bounds are
+For a deterministic full or partial weakening 0<=h_e<=K_e, choose a_e>0 on its support and put Hcal=sum h_e^2/a_e. Then, with the source and vertex set fixed,
 
 \[
- E e^{sE_b}\le e^{-s\operatorname{tr}T}\det(I-2sT)^{-1/2}
- \le e^{s^2H2/(1-2s\Lambda)}\quad(2s\Lambda<1),
- \qquad 1\le E e^{-tE_b}\le e^{t^2H2}\quad(K(t)\ge0).
+ 0\le L:=V(K)-V(K-h)
+ \le\sqrt{\mathcal H}\,[2\sqrt{2D_4}+\sqrt{8kBV}D_4^{1/4}].
 \]
 
-The positive bound sums raw nonnegative-coefficient Wick comparisons; the negative bound integrates the log-normalizer's variance along the actual weakening path. Bounds Lambda<=d b_* R_G/(2chi) and H2<=d^2 b_*^2 sum_D G_ij^2/(4chi^2) do not require commuting matrices. Signed profiles are split and Holder is used. A common ferromagnetic interval is required for the uniform two-sided neighborhood.
+Along K-theta h the amplitudes (1-theta)a remain admissible. The response bound produces an integrable endpoint singularity (1-theta)^(-1/2), so COMPLETE closing of selected edges is included. This is bond removal, not dropping the isolated spins. The same original-normalized bound controls any subsequent weakening inside any induced remainder, without a positive remaining variance floor.
 
-## Conditional independence and thermal stability
+Conversely an observed finite loss gives
 
-Assume the explicitly selected scale conditions: w_(N,i)=(N^3 chi_N)^(-1/2)f(i/N) with fixed nonnegative smooth f; bounded V_N; chi_N->infinity; m_N=chi_N^2/N^3 bounded below; O(N^3) selected endpoints; F_(N,i) between fixed positive multiples of sqrt(chi_N/N^3); R_(G,N)<=C chi_N; and B_N<=C m_N. Selected couplings and degrees have uniform bounds as in the finite theorem. These premises are not proved for every critical scale. The two-point ROW bound is explicit, not inferred just from a bubble norm.
+\[
+ D_4\ge\min\{L^2/(32\mathcal H),\ L^4/(1024\mathcal H^2 k^2B^2V^2)\}.
+\]
 
-Then t_* has a positive N-independent lower bound, C_H<=C sqrt(D4_N), and the energy exponential constants are uniform. If additionally D4_N->0, every joint subsequential limiting vector of bounded-profile bare energies is INDEPENDENT of the controlled local spin field. A separate Gaussian assumption is unnecessary for this deduction: indexed Wick-deficit estimates Gaussianize convergent dominated spin probe vectors. Existence, uniqueness and nondegeneracy of the full field limit remain distinct issues.
+This witness supplies no critical positive lower bound unless a nonvanishing actual response is independently established. Signed source variances can move in the opposite direction; their absolute changes are bounded by the positive-source loss. Finite dominated signed characteristic comparisons and one source-adapted FK coupling retain the full probe laws.
 
-The proof establishes mixed Laplace/Fourier factorization on an open cone of small positive energy parameters. Uniform exponential moments allow passage to the joint limit; analytic uniqueness of the Laplace transform gives independence. It does not infer independence from vanishing covariance or from the previous zero-conditional-mean theorem. Signed energy profiles follow by jointly treating positive and negative parts. With the separately stated energy-field tightness, countable tests give independence of the two local field sigma-fields. The energy can be zero or an unidentified independent field; no energy Gaussianity or positive energy variance is proved.
+## A growing weakening window under fewer scaling assumptions
 
-Consequently local perturbations K_N+s b_N/chi_N, for small fixed signed s and uniformly bounded signed b_N, have the same spin limit under these premises. For nonnegative b_N, every fixed weakening t>=0 also preserves the limit; the negative exponential bound at 2t supplies the required uniform integrability. There is no growing-t statement, no quantitative rate at all t, and no assertion about uniform-temperature changes of the whole infinite lattice. A nontrivial thermal-response lower bound at this scale would contradict the premises but has not been established.
+Select O(N^3) local bonds of uniformly bounded degree and positive original coupling. Keep chi_N fixed during changes, and suppose B_N<=C chi_N^2/N^3. Write epsilon_(4,N)=D4_N/V_N^2. The new relative loss bound is
 
-The restored [mesoscopic Wick-square theorem](../work/microscopic-energy-and-wick-square.md) remains a contrast: on its Gaussian tangent, D4_N epsilon_N^(-6)->0 produces the same-replica Wick square, a spin-measurable composite with nonzero source response. The independent bare energy cannot equal that composite at fixed normalization. Excluding a growing renormalization or identifying a nondegenerate microscopic energy/composite correspondence is still a substantive missing step.
+\[
+ [V_N-V_N(t_N)]/V_N\le C t_N\epsilon_{4,N}^{1/4},
+ \qquad K_{N,e}(t_N)=K_{N,e}-t_N b_{N,e}/\chi_N,
+\]
 
-## Restoration and concurrent results retained
+uniformly in deterministic nonnegative bounded profiles, as long as the final couplings remain ferromagnetic. This requires neither min_i F_i>0 nor a spin-covariance row-sum bound. The displayed bubble and local bond hypotheses are NOT established here on every critical scale.
 
-All nine original files from local `ced43862b580ea7bd6d8159b2da47806d4e0c225` are now published as `f04a86071daa41ea6300e8e66b72d6439d16d6f1`, above actual main `7dcbbf1f09d93149a63ffbd3be8290d8d58a7df4`. See [restoration mapping](../input/restored-thermal-energy-2026-10-04.json). Original blobs and the prior thermal report match exactly; this record supersedes historical unpushed wording. No explicit plugin-cache deletion is claimed.
+If epsilon_(4,N)->0, strengths t_N may tend to infinity subject to t_N epsilon_(4,N)^(1/4)->0. Dominated source laws and their fixed mixed moments are then unchanged along any original convergent sequence with bounded variance. A response threshold of fixed positive relative size, if it exists, must be at least order epsilon_4^(-1/4). This is a conditional necessary delay, not a critical exponent or a proof that the threshold exists. No sharpness of 1/4 is claimed.
 
-The concurrent [finite-bond theorem](../work/finite-bond-resummation.md) retains its exact loss tanh(a)Q_e/[1-tanh(a)G_e], raw-defect square budgets and improved dilution certificate. The [diffuse binary-tree guard](../work/branching-source-response-guard.md) has fixed degree and coupling, divergent bubble, nondegenerate source ratio and vanishing all-bond response efficiency, while its source limit is non-Gaussian. It excludes an overly general efficiency premise, not the cubic critical problem. The present row/potential scale assumptions remain explicit.
+Adding the earlier reference-source plateau, bounded nonzero source variance and selected envelope Ghat_N(x,y)<=K|x-y|^(a-3), 3/2<a<2, gives full cell-field transport in local H^(-s), (3-a)/2<s<3/2. For an external random deleted set S_N followed by weakening, the squared field error is at most a constant times
 
-The [parity-core comparison](../work/parity-core-source-comparison.md) and [optimal minimum-cut hierarchy](../work/optimal-cut-allocation.md) remain intact, including source averaging and conditional BK requirements. No critical odd-core meeting or finite-cut lower bound is supplied here. [Many deletions](../work/many-source-deletions.md), [occupation resolvents](../work/source-occupation-resolvent.md), [boundary screening](../work/boundary-prediction-and-screening.md), [selected scales](../work/selected-bubble-source-scales.md) and all preceding records retain their conditions. Infinite-state window marginals are not same-size free boxes; Brownian occupation limits are not absorbing-domain limits. Earlier routes remain linked through the [research ledger](../work/research-ledger.md).
+\[
+ [E\ell_N(S_N)+C t_N\epsilon_{4,N}^{1/4}]^{(a+2s-3)/a}.
+\]
 
-## Verification and remaining task
+For m_N unweighted successive source-current deletions, use E ell_N<=2m_N delta_N, delta_N=epsilon_(4,N)/2. One coupling to the final model gives a vanishing error when BOTH m_N delta_N and t_N delta_N^(1/4) vanish. Fresh final fields, external histories, and current-generating replicas remain different objects. Singular boundary traces or contact observables are not covered.
 
-The [new checker](../checks/check_weak_thermal_tilt.py) treats ten finite models and twenty profile cases. It independently reconstructs forty complete Gibbs-reweighted spin laws; checks 240 finite interval inequalities, 720 signed-probe variance comparisons and 692 deformed correlations; compares 180 raw energy moments with Gaussian bounds, including 54 moment identities obtained separately by Wick pairing; and certifies 200 exponential inequalities by exact rational interval arithmetic, plus forty mixed-transform bounds. Gaussian determinants use rational elimination, not rounded eigenvalues. Exponential enclosures use a proved remainder and positive interval squaring. Exact signed-coefficient and zero-conditional-mean counterexamples prevent invalid shortcuts.
+A guard uses n=m^8 independent dimers at tanh K=1/2 and source n^(-1/2)sum sigma. They have V=3, D4=15/n, B=5/4. Weakening each edge by atanh(m^(-3)) has t_m=chi h_m asymptotic to m for chi=sqrt(n), and obeys the new growing-window condition. Relative source loss tends to zero, but a midpoint test of the independent bond-product average gives microscopic TV at least 1-8/(n g_m^2), tending to one, with g_m=3m^(-3)/(4-2m^(-3)). This finite product family is not the critical cubic model and does not show exponent sharpness.
 
-See [report](weak-thermal-tilt-checks.json), [sources](../input/sources/weak-thermal-tilt.json), [self-review](../work/review-weak-thermal-tilt.md), and [ledger](../work/thermal-tilt-ledger.md). The new, restored thermal and original sparse reports are reproduced locally and byte-compared; other historical suites are not retrospectively certified. The infinite/conditional results rest on the written proof, not finite extrapolation. No independent-agent, proof-assistant or literature-wide novelty claim is made. All writes remain in the continuation unit.
+## Earlier results and original obligations retained
 
-The remaining energy task is a nonvanishing microscopic response or an operator correspondence ruling out this decoupling, under the actual critical cubic model. Native contact and boundary absorption remain parallel alternatives. None of the four original conformal-limit obligations is completed by this batch.
+The [previous thermal-tilt theorem](../work/weak-thermal-tilt-independence.md) maintains a source-potential floor using a spin row sum and gives the STRONGER fixed-window O(sqrt(D4)) rate under its additional hypotheses. Its two-sided energy exponential moments prove full limiting energy/spin independence and invariance under fixed weak tilts. The new growing window is obtained directly from response norms; it does not assert uniform exponential density integrability at growing strength, extend to strengthening, identify the energy law, or replace that independence theorem. The restored [thermal-curvature kernel](../work/thermal-curvature-kernel.md), [microscopic energy/Wick-square distinction](../work/microscopic-energy-and-wick-square.md), and [restoration record](../input/restored-thermal-energy-2026-10-04.json) retain their statements.
+
+[Finite bond resummation](../work/finite-bond-resummation.md), [diffuse tree guard](../work/branching-source-response-guard.md), [sparse dilution](../work/sparse-bond-response.md), [published Ursell control](../work/ursell-monotonicity-domain-control.md), and [many source deletions](../work/many-source-deletions.md) keep their precise scopes. Neither bounded degree nor nondegenerate source ratio alone proves an energy-response lower bound.
+
+[Parity-core comparison](../work/parity-core-source-comparison.md), [optimal cut allocation](../work/optimal-cut-allocation.md), [electrical contact](../work/electrical-source-contact.md), [sequential occupations](../work/sequential-occupation-and-contact.md) and [boundary screening](../work/boundary-prediction-and-screening.md) remain parallel routes. The conditional Brownian occupation law is not convergence of paths or absorbing domains. Positive native contact and averaged absorption estimates remain unproved. [Selected scales](../work/selected-bubble-source-scales.md) and [operator tangents](../work/overlap-operator-tangent.md) retain their strict growth and separated-convergence assumptions. Infinite-state marginals are not replaced by same-size finite free boxes. Earlier channel/posterior routes and restoration mappings remain accessible through the [research ledger](../work/research-ledger.md).
+
+## Verification
+
+The standalone [checker](../checks/check_thermal_response_metric.py) directly enumerates finite spin laws on ten models and their induced, weakened graphs. It checks the replica source envelope, weighted response norm, complete and heterogeneous weakening certificates, inverted response witnesses and signed-probe comparisons. The final report uses exact integer/Fraction arithmetic, with radical and transcendental inequalities accepted through proved rational enclosures. Actual atanh coupling distances are only upper-bounded in positive costs, not substituted into identities. Small direct dimer products and all-size algebra check the TV guard.
+
+See [report](thermal-response-metric-checks.json), [sources](../input/sources/thermal-response-metric.json), [self-review](../work/review-thermal-response-metric.md), and [ledger](../work/thermal-window-ledger.md). The original sparse-bond and scalar thermal-curvature checkers were rerun from unchanged bytes and reproduced their reports. The new checker is rerun and clean-replayed before publication. Other historical suites are not claimed rerun. General results rest on written proofs and explicit primary inputs; no independent-agent, proof-assistant or literature-wide novelty certification is claimed.
+
+The next substantive input is a finite thermal-response lower bound on the prescribed cubic critical sequence, or another positive-defect mechanism. The original four conformal-limit obligations remain unproved. All changes stay within this continuation unit.

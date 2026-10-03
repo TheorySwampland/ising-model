@@ -1,0 +1,140 @@
+{
+  "all_checks_passed": true,
+  "arithmetic": "Integer/Fraction spin enumeration; radical, cosine and exponential comparisons use proved rational enclosures.",
+  "baseline": "99478d5e0047ded4cc5e466462a51f6b02f2c480",
+  "counts": {
+    "deformed_domain_comparisons": 414,
+    "dimer_product_checks": 3,
+    "finite_loss_certificates": 380,
+    "finite_response_lower_certificates": 380,
+    "growing_window_algebra_checks": 5,
+    "microscopic_tv_guard_checks": 4,
+    "original_normalized_domain_certificates": 414,
+    "replica_envelope_checks": 1812,
+    "signed_characteristic_certificates": 240,
+    "signed_variance_checks": 1332,
+    "spin_configurations": 5844,
+    "weighted_gradient_checks": 1686
+  },
+  "examples": [
+    {
+      "B_row_upper": "5/4",
+      "D4": "15",
+      "V": "3",
+      "max_tested_variance_loss": "1",
+      "model": "edge",
+      "weighted_gradient_square": "9/16"
+    },
+    {
+      "B_row_upper": "31/18",
+      "D4": "1174/27",
+      "V": "49/9",
+      "max_tested_variance_loss": "4/9",
+      "model": "hidden_source_path",
+      "weighted_gradient_square": "95/243"
+    },
+    {
+      "B_row_upper": "309/196",
+      "D4": "48667/392",
+      "V": "241/28",
+      "max_tested_variance_loss": "47/14",
+      "model": "triangle",
+      "weighted_gradient_square": "1891863/384160"
+    },
+    {
+      "B_row_upper": "13/9",
+      "D4": "640/27",
+      "V": "16/3",
+      "max_tested_variance_loss": "4/3",
+      "model": "star",
+      "weighted_gradient_square": "512/243"
+    },
+    {
+      "B_row_upper": "2212/1681",
+      "D4": "128768/1681",
+      "V": "320/41",
+      "max_tested_variance_loss": "156/41",
+      "model": "square",
+      "weighted_gradient_square": "64888832/8477283"
+    },
+    {
+      "B_row_upper": "483430/314721",
+      "D4": "23242112/104907",
+      "V": "7904/561",
+      "max_tested_variance_loss": "4538/561",
+      "model": "shared_squares",
+      "weighted_gradient_square": "739232886784/27013447593"
+    },
+    {
+      "B_row_upper": "13/9",
+      "D4": "15",
+      "V": "3",
+      "max_tested_variance_loss": "1",
+      "model": "zero_potential_component",
+      "weighted_gradient_square": "9/16"
+    },
+    {
+      "B_row_upper": "25/16",
+      "D4": "2",
+      "V": "1",
+      "max_tested_variance_loss": "0",
+      "model": "single_site_source",
+      "weighted_gradient_square": "0"
+    },
+    {
+      "B_row_upper": "10/9",
+      "D4": "68",
+      "V": "22/3",
+      "max_tested_variance_loss": "4/3",
+      "model": "zero_coupling",
+      "weighted_gradient_square": "512/243"
+    },
+    {
+      "B_row_upper": "838024/455625",
+      "D4": "133849/607500",
+      "V": "284/675",
+      "max_tested_variance_loss": "1597/5400",
+      "model": "cube",
+      "weighted_gradient_square": "29093192/922640625"
+    }
+  ],
+  "guards": {
+    "complete_selected_bond_closure_included": true,
+    "signed_variance_order_reverses": true,
+    "source_exhaustion_included": true,
+    "zero_source_potential_allowed": true
+  },
+  "independent_dimer_guard": [
+    {
+      "delta": "5/1536",
+      "dimers": 256,
+      "m": 2,
+      "microscopic_tv_lower": "0",
+      "relative_source_loss": "1/15"
+    },
+    {
+      "delta": "5/393216",
+      "dimers": 65536,
+      "m": 4,
+      "microscopic_tv_lower": "2303/18432",
+      "relative_source_loss": "1/127"
+    },
+    {
+      "delta": "5/100663296",
+      "dimers": 16777216,
+      "m": 8,
+      "microscopic_tv_lower": "408007/524288",
+      "relative_source_loss": "1/1023"
+    },
+    {
+      "delta": "5/25769803776",
+      "dimers": 4294967296,
+      "m": 16,
+      "microscopic_tv_lower": "1140867071/1207959552",
+      "relative_source_loss": "1/8191"
+    }
+  ],
+  "models": 10,
+  "scope": "Finite weighted gradient, complete weakening, induced-domain and signed-probe checks. No critical response lower bound, optimal exponent or conformal limit is certified.",
+  "script_sha256": "fd1bdf67cd195cdc48d6e727b09167d4485f70edf2d74c119958d960bf352817"
+}
