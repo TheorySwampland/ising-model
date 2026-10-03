@@ -1,0 +1,61 @@
+{
+  "baseline": "7dd0e3f6b47707ce8861f58c1bccecd9240bf347",
+  "arithmetic": "Exact Fraction spin moments, Walsh quotients, independent Gaussian-Hermite polynomial division; no numerical eigenvalues.",
+  "models": 9,
+  "ordered_odd_source_tensor_checks": 444,
+  "binary_cubic_jet_identities": 9,
+  "gaussian_cubic_jet_identities": 8,
+  "source_pair_tensor_entries": 446,
+  "tensor_positivity_endpoint_bounds": 892,
+  "tensor_channel_monotonicity_checks": 446,
+  "tensor_contraction_identities": 14,
+  "perfect_observation_endpoint_identities": 346,
+  "independent_original_replica_pairs": 1108,
+  "direct_rotated_pair_kernel_checks": 100,
+  "representative_jets": [
+    {
+      "observed": 1,
+      "A": "16",
+      "B_row_upper": "1",
+      "S_binary": "0",
+      "T_binary": "0",
+      "T_gaussian": "80/3",
+      "odd_source_tensor_norm_squared": "64"
+    },
+    {
+      "observed": 2,
+      "A": "881/16",
+      "B_row_upper": "5/4",
+      "S_binary": "59/4",
+      "T_binary": "881/256",
+      "T_gaussian": "101065/768",
+      "odd_source_tensor_norm_squared": "16739/64"
+    }
+  ],
+  "guards": {
+    "entrywise_positive_kernel_not_PSD": "-3/2",
+    "diminishing_returns_guard": {
+      "graph": "square 0-1-2-3-0 with leaf 3-4",
+      "tanh_K": "2/3",
+      "source": "sigma_3",
+      "base_pins": [
+        0,
+        2
+      ],
+      "added_pins": [
+        1,
+        4
+      ],
+      "four_contrasts": [
+        "74030112/137305537",
+        "16801282907248/28002019490973",
+        "13182935328/24424042153",
+        "186540328471312/310488155944587"
+      ],
+      "positive_mixed_increment": "3286206113578937976217600000/16005188550336448541847871166757"
+    }
+  },
+  "all_checks_passed": true,
+  "scope": "Uniform tensor and coefficient bounds are analytic theorems. No uniform fourth-order remainder or positive critical contrast area is certified.",
+  "script_sha256": "4656ecbf23a66fe57ac0f355d85fcb7e4131c2b77dbe5480ae5c0d8a32f91a56"
+}

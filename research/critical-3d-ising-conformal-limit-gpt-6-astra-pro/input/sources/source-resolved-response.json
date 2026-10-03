@@ -1,0 +1,26 @@
+{
+  "checked_date": "2026-10-03",
+  "read_commit": "7dd0e3f6b47707ce8861f58c1bccecd9240bf347",
+  "external_input": {
+    "authors": [
+      "Michael Aizenman",
+      "Hugo Duminil-Copin"
+    ],
+    "title": "Marginal triviality of the scaling limits of critical 4D Ising and phi^4_4 models",
+    "version": "arXiv:1912.07973v4",
+    "url": "https://arxiv.org/html/1912.07973v4",
+    "checked_location": "Section 6.3, equation (6.44), and its finite switching-lemma attribution",
+    "used": "Finite zero-field ferromagnetic upper Wick inequality; source insertions are finite nonnegative weighted sums of its indexed four-spin case.",
+    "not_used": "The four-dimensional Gaussian scaling-limit theorem, or any cumulant coupling-monotonicity assertion."
+  },
+  "internal_dependencies": [
+    "work/defect-preserving-channel-order.md: full color decomposition, posterior FKG and scalar channel endpoints",
+    "work/polynomial-cumulant-hierarchy.md: finite polynomial source identity, also rederived for degree three",
+    "work/critical-binary-channel-scales.md: previously verified B_N divergence for infinite-critical-state window marginals"
+  ],
+  "inspected_but_not_imported": [
+    "predecessor work/overlap-pin-current.md",
+    "predecessor work/overlap-multipin-obstruction.md"
+  ],
+  "scope": "Source-resolved channel kernel, signed-smearing transfer and uniform cubic coefficient bounds. No uniform fourth-order remainder or critical positive-area bound."
+}
