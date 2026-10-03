@@ -1,0 +1,135 @@
+{
+  "arithmetic": "fractions.Fraction; original spin-pair tables and independent subset/noise calculations",
+  "ising_model_channel_cases": 16,
+  "non_Ising_cases": 4,
+  "partition_vs_triangular_cumulant_checks": 214,
+  "complete_Gram_PSD_and_inverse_checks": 20,
+  "spectator_components_checked": 3,
+  "spectator_information": "9/1295",
+  "spectator_majorant": "9/1024",
+  "small_star_replica_and_count_identities": 4,
+  "distinct_star_cumulant_checks": 56,
+  "large_star_certificates": [
+    {
+      "leaves": 49,
+      "q": "1/16",
+      "qB": "1/4",
+      "subset_size": 48,
+      "one_term_exceeds_10_pow_50": false,
+      "information_upper": "9/1360",
+      "information_between_millionths": [
+        5647,
+        5648
+      ]
+    },
+    {
+      "leaves": 129,
+      "q": "1/36",
+      "qB": "1/4",
+      "subset_size": 128,
+      "one_term_exceeds_10_pow_50": false,
+      "information_upper": "2/575",
+      "information_between_millionths": [
+        2894,
+        2895
+      ]
+    },
+    {
+      "leaves": 241,
+      "q": "1/64",
+      "qB": "1/4",
+      "subset_size": 240,
+      "one_term_exceeds_10_pow_50": true,
+      "information_upper": "45/21824",
+      "information_between_millionths": [
+        1701,
+        1702
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "n_observed": 1,
+      "information": "0",
+      "majorant": "0"
+    },
+    {
+      "n_observed": 1,
+      "information": "0",
+      "majorant": "0"
+    },
+    {
+      "n_observed": 2,
+      "information": "9/1295",
+      "majorant": "9/1024"
+    },
+    {
+      "n_observed": 2,
+      "information": "0",
+      "majorant": "0"
+    },
+    {
+      "n_observed": 3,
+      "information": "49534880/2469356829",
+      "majorant": "1552/59049"
+    },
+    {
+      "n_observed": 3,
+      "information": "0",
+      "majorant": "0"
+    },
+    {
+      "n_observed": 3,
+      "information": "145/168168",
+      "majorant": "9/8192"
+    },
+    {
+      "n_observed": 3,
+      "information": "0",
+      "majorant": "0"
+    },
+    {
+      "n_observed": 4,
+      "information": "1985024/20651085",
+      "majorant": "1704172084118928/13422659310152401"
+    },
+    {
+      "n_observed": 4,
+      "information": "101388800/592581077",
+      "majorant": "1946664960/4750104241"
+    },
+    {
+      "n_observed": 4,
+      "information": "33366255045250846497174248064/1275930392114365910392986442201",
+      "majorant": "144870795729750505053937/4235464872906718841213769"
+    },
+    {
+      "n_observed": 4,
+      "information": "184651310346752/3885802475596129",
+      "majorant": "5908841931096064/51954828688378935"
+    },
+    {
+      "n_observed": 4,
+      "information": "9/1295",
+      "majorant": "9/1024"
+    },
+    {
+      "n_observed": 4,
+      "information": "0",
+      "majorant": "0"
+    },
+    {
+      "n_observed": 5,
+      "information": "20376538391276771263/5960153552942310273585",
+      "majorant": "22455211/4897760256"
+    },
+    {
+      "n_observed": 5,
+      "information": "2443732735/247440509712",
+      "majorant": "250799/10628820"
+    }
+  ],
+  "all_checks_passed": true,
+  "scope": "Finite exact regression tests; all-size proofs and failure of uniform cumulant summation are in the note. No critical Ising limit or full information bound is certified.",
+  "script_sha256": "5c67f0c34f65f50f68de2f55d1df2db78d06e711eaf266139812de4c17161cf6"
+}
