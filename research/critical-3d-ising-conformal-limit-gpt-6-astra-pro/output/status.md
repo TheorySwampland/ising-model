@@ -1,46 +1,46 @@
 # Research status
 
-Updated 2026-10-03. The [fixed critical-lattice proposition](../input/problem.md) remains unresolved. This unit has not established its pure-power normalization, unique full law, non-Gaussianity, or special conformal covariance. Auxiliary comparisons and method obstructions are not a solution of that conjunction.
+Updated 2026-10-03. The [fixed critical-lattice proposition](../input/problem.md) remains unresolved. Pure-power normalization, unique full field convergence, non-Gaussianity, and special conformal covariance have not been established by this unit. Auxiliary comparisons and method obstructions do not settle that conjunction.
 
-## Latest: an actual-graph observation theorem and its limitation
+## Latest: actual covariance control on an explicit field domain
 
-The [Gaussian-readout note](../work/gaussian-readout-admissibility.md) proves, on every finite zero-field ferromagnetic graph with nonnegative source weights, that an observation `Y=L rho+Z`, `Z~N(0,Sigma)`, preserves
+For a finite zero-field ferromagnetic Ising model, independent matched replicas, and any selected vertex set, put `X_i=sigma_i sigma'_i`, `G_ij=E sigma_i sigma_j`, `C=G circ G`, `B=||C||`, and `T(h)=|h|^T C |h|`. The [determinant theorem](../work/overlap-determinant-stability.md) proves
 
 \[
-2\left[\operatorname{Var}\mathbb E(MM'\mid Y)-\operatorname{Var}\mathbb E(M^2\mid Y)\right]\le-\kappa_4(M)
+ T(h)<1\quad\Longrightarrow\quad
+ \operatorname{Cov}_h(X)\preceq B\frac{1+2T(h)}{(1-T(h))^{5/2}}I.
 \]
 
-whenever `Q_ij<=beta_ij` for distinct sites, where `Q=L^T Sigma^{-1}L` and `beta_ij=atanh(tanh(K_ij)^2)`, zero on nonedges. This includes correlated difference-type Gaussian readouts and has no volume factor. The proof derives the induced-color partition lattice condition and its explicit edge slack, then applies GKS and posterior FKG. It does not assert that the information difference is nonnegative for every correlated readout.
+In particular `T(h)<=1/4` gives `Cov_h(X)<=4B I`. The proof uses the finite Ising upper Wick bound, a product of two Gaussian vectors, and explicit control of its tilted raw second moment. It covers arbitrary loops and mixed-sign fields in this domain. It also proves `E exp(z dot X) != 0` for `|z|^T C |z|<3/4`.
 
-A PSD precision with nonpositive off-diagonal entries has at most twice its rank in active sites and is bounded in Loewner order by twice its diagonal. On a fixed finite nearest-neighbor cubic graph, the sharper condition `Q_ij<=beta_ij` is necessary and sufficient for posterior FKG: explicit color configurations attain the minimum lattice slack at every pair. Applying the rank lemma on the two parity classes proves the sharp bound `N_active<=4 rank(Q)<=4 dim(Y)`. A rank-one signed plaquette readout attains equality. This rules out fixed-rank dense Gaussian coarse-graining within this proof method even for the fixed interacting model; it does not rule out weaker covariance arguments or nonlinear readouts.
+The [microscopic criterion](../work/even-channel-curvature-criterion.md) remains conditional at the scale needed for non-Gaussianity. Under its stated Coulomb-scale hypotheses, the newly proven uniform cube has radius of order `N^(-2)`, whereas that criterion uses `(log N)N^(-1/2)`. The gap is a factor of order `N^(3/2) log N`. Substituting the new theorem into the old criterion does not exclude a Gaussian branch.
 
-An explicit homogeneous square at `tanh K=1/3`, with the sum of its four spins as source, violates the fourth-defect bound after observing the sum of the four overlap colors. The violation is exactly `12288/18491`. The genuinely Gaussian readout `Y=5 sum rho+Z` also violates it, with a strictly positive rational lower bound certified by a Gaussian tail estimate. The example is a finite auxiliary observation counterexample, not a negation of the critical-lattice target.
+## A genuine operator-norm obstruction, not merely an entrywise one
 
-The first-order Gaussian response is explicit for each finite graph: the odd response is `r^T Q r`, with `r_i=F_i^2`, and the even response vanishes. No graph-uniform second-order remainder is proved. Such control on the inverse-bubble scale remains the missing step.
+The [amplification certificate](../work/overlap-operator-amplification.md) proves `||C_h||-||C_0||>1/50` on the complete graph with 40 vertices, uniform `tanh J=9/400`, and uniform overlap field `tanh h=4/25`. The zero-field norm lies strictly between 1.420 and 1.422, while the tilted uniform Rayleigh quotient lies strictly between 1.442 and 1.444. These intervals are exact rational certificates from all 12341 occupancy states, not rounded numerical acceptance.
 
-## Optimal information-preserving Gaussian completion
+An explicit induced cubic-lattice graph with 129520 vertices and 40 observed terminals realizes the same failure using two finite positive coupling values. Its terminal covariance gap exceeds `11/1000`, by an analytic bad-event estimate and a complete neighbor/forest/contraction check. The construction is inhomogeneous and is not the target critical model. It disproves sharp constant-one domination on this wider class, not a larger-constant bound or a critical-model-specific shrinking-field estimate.
 
-The [completion theorem](../work/optimal-gaussian-completion.md) retains a prescribed positive output `Y_0=v^T rho+Z_0` and asks for additional Gaussian observations whose complete posterior satisfies FKG. Any such precision must dominate `vv^T`. A positive kernel argument then forces each parity-class principal matrix to have full rank, giving `rank Q>=max(n_0,n_1)` and `tr Q>=(sum_{V_0}v)^2+(sum_{V_1}v)^2`.
+## Restored analytical and partition results
 
-For a balanced cubic graph with a perfect matching, the weak uniform channel `Y_0=sqrt(tau/N) sum rho+Z_0`, `0<tau<=2 min_matching beta_e`, has an exact optimal completion. Independent local pair-sum observations attain both `rank Q=N/2` and `tr Q=tau N/2`. The original output is one orthogonal combination of them; exactly `N/2-1` additional independent-noise outputs suffice. These minima apply within the Gaussian/posterior-FKG class. This gives a constructive admissible experiment, but it does not control the nonlinear information in its growing number of pair contrasts.
+The four previously local-only batches are now published; their final restored root tree is exactly `2464c21c86e2d0c463e7b5b1411d0e4b472fbdef`, identical to the delivered proof package. The [publication mapping](../input/restored-batches-2026-10-03.json) records the new commit IDs and supersedes the historical unpushed wording in the earlier continuation record.
 
-## Earlier finite-model results retained
+The [even-channel theorem](../work/even-channel-curvature-criterion.md) proves that all linear overlap tilts bounded by `L I` imply `I_e(s)<=8s^2 L^2 Var(M^2)` for full coordinate Gaussian observations at `sL<=1`. For nonnegative sources this gives `D_4/V^2 >= [A/(L V^2)]^2/128`, with `V=E M^2` and `A=sum_i F_i^4`. Its localized version only needs a field cube, but the required critical covariance estimate is not proved.
 
-* [Star and weighted attachment bounds](../work/weighted-star-tree-attachments.md): `J_D(q)<=32 Lambda_D(q) R_D(q)`, with heterogeneous independent observations and no smallness assumption, for the stated star-source class and arbitrary source-free attached observation trees.
-* [Five-response recursion](../work/tree-source-message-recursion.md): exact source-bearing tree closure and a positive sector moment cone, not a depth-uniform information estimate.
-* [Squared-noise comparison](../work/cycle-syndrome-information-comparison.md): for arbitrary input priors and square-integrable targets, `J_G<=K_G` on every tree, and `J_G<=(2^r/Z_HT)K_G` on every finite connected graph. The right side is parity information in independent squared-bond components, not the final covariance/profile bound.
-* [Sharpness and obstructions](../work/noise-percolation-sharpness.md): squared opening is depth-uniformly optimal; coefficient one fails on a square; the present cycle cost is exponential in cubic-box volume; separate parity groups cannot be charged independently before their bond probabilities are averaged.
+[Terminal compression](../work/terminal-compression-comparison.md) handles at most three active terminals exactly and composes on suitable block trees. The [partition-dilation criterion](../work/partition-dilation-balanced-squares.md) gives arbitrary-prior domination from a joint three-replica partition identity, with explicit positive weights for balanced squares and single-articulation block closure. [Overlapping-cycle certificates](../work/overlapping-cycle-obstructions.md) rule out that fully calibrated all-prior representation on two edge-sharing homogeneous squares at `0<tanh K<=1/3`; a separate nine-vertex homogeneous induced graph refutes coefficient-one double-current domination for a nonnegative source. Neither certificate is a critical-limit counterexample.
 
-## Verification
+## Earlier results retained with their original scope
 
-The [new checker](../checks/check_gaussian_readout.py) was executed locally and rerun, with byte-identical reports. It passed 70 complete color probability-and-target identities on six graphs, 72 posterior covariance checks, 1,521 elementary log-supermodularity checks, 108 precision/rank/PSD checks, 12 cube-edge and 16 cube-nonedge minimum-slack checks, and a sharp rank-one/four-site readout check. The square and finite-Gaussian violations are exact, with no Gaussian quadrature or floating-point acceptance. See [the report](gaussian-readout-checks.json) and [self-review](../work/review-gaussian-readout.md).
+The [Gaussian-readout theorem](../work/gaussian-readout-admissibility.md) preserves the fourth-defect upper bound when the off-diagonal precision satisfies `Q_ij<=atanh(tanh(K_ij)^2)`. This criterion is exact on induced cubic graphs for posterior FKG and gives the sharp `N_active<=4 rank Q` obstruction. A noisy plaquette sum can violate the fourth-defect bound after inadmissible coarsening.
 
-The [completion checker](../checks/check_gaussian_completion.py) passed 21 exact PSD/rank/trace certificates on seven cubic-box shapes, seven pair-contrast projection checks, five weighted/zero-support cases, and a guard showing that the signed rank-one readout cannot complete a positive average. Its [report](gaussian-completion-checks.json) was reproduced byte for byte and hashes both the checker and its exact linear-algebra helper.
+The [optimal completion](../work/optimal-gaussian-completion.md) retains a weak positive block average with the minimum `N/2` nonredundant Gaussian outputs and total precision `tau N/2` on the stated matching class. The extra microscopic contrasts are not controlled by convergence of the single macroscopic output.
 
-Earlier reports retain their stated evidence; they were not rerun in this batch. New proofs have self-review and separate computational implementations, not independent-agent or proof-assistant certification. No literature-wide novelty claim is made.
+The [weighted star and attachment bound](../work/weighted-star-tree-attachments.md), [five-response recursion](../work/tree-source-message-recursion.md), [tree/cycle comparison](../work/cycle-syndrome-information-comparison.md), and [noise sharpness/obstructions](../work/noise-percolation-sharpness.md) retain their stated finite-model scope. No general-tree source-profile information inequality is added by the latest results.
 
-## Continuation
+## Verification and remaining gap
 
-The [readout audit](../work/batch-7-readout-audit.md) and latest [completion ledger](../work/batch-8-gaussian-completion.md) separate proved statements from exploratory candidates. The complete microscopic information experiment cannot be replaced by finitely many broad noisy probes merely because those probes converge in law. The next useful estimate must address that gap rather than treat another finite-tree identity as completion of the continuum target.
+The four restored checkers were rerun locally; every report matches the delivered report byte for byte. Both new standalone checkers were run and rerun with byte-identical reports. The determinant suite includes 224 repeated-label Wick checks, 42 rational covariance/Gaussian-block certificates, 168 raw-moment comparisons, and 14 complex-field checks. The amplification suite checks 16 direct-spin/occupancy identities, the full 12341-state certificate, and four induced cubic constructions, including the final 129520-vertex graph. See [determinant report](overlap-determinant-checks.json), [amplification report](overlap-operator-amplification-checks.json), and [self-review](../work/review-overlap-covariance.md).
 
-The predecessor and all files outside this unit remain unchanged.
+Older baseline suites were not rerun in this continuation. The new evidence is exact local computation plus written proofs and self-review; no independent-agent, proof-assistant, or literature-wide novelty claim is made.
+
+The remaining covariance route needs either control on the larger microscopic random-field scale, a less worst-case information estimate retaining field cancellations, or another route to non-Gaussianity. A coherent-field smallness bound cannot be relabeled as a volume-uniform full-observation theorem. The original continuum construction and special-conformal obligations remain separate. The predecessor and all repository paths outside this unit are unchanged.

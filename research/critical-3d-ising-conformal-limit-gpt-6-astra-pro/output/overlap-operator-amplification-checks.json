@@ -1,0 +1,60 @@
+{
+  "arithmetic": "Integers/Fraction throughout; occupancy aggregation is exact, not Monte Carlo.",
+  "direct_spin_pair_comparisons": 16,
+  "complete_graph_vertices": 40,
+  "tanh_coupling": "9/400",
+  "tanh_uniform_overlap_field": "4/25",
+  "occupancy_states": 12341,
+  "baseline_operator_norm_open_interval": [
+    "1420/1000",
+    "1422/1000"
+  ],
+  "tilted_uniform_rayleigh_open_interval": [
+    "1442/1000",
+    "1444/1000"
+  ],
+  "strict_rayleigh_minus_baseline_lower_bound": "1/50",
+  "exact_aggregate_sha256": "117931d5699548ef257ca5a983a40612a6d302a9c74f8afb214159fc05685664",
+  "induced_cubic_geometries": [
+    {
+      "n_terminals": 3,
+      "vertices": 57,
+      "edges": 57,
+      "strong_edges": 54,
+      "weak_edges": 3,
+      "strong_coupling": 86,
+      "bad_probability_exponent_upper": -46
+    },
+    {
+      "n_terminals": 4,
+      "vertices": 136,
+      "edges": 138,
+      "strong_edges": 132,
+      "weak_edges": 6,
+      "strong_coupling": 172,
+      "bad_probability_exponent_upper": -48
+    },
+    {
+      "n_terminals": 6,
+      "vertices": 456,
+      "edges": 465,
+      "strong_edges": 450,
+      "weak_edges": 15,
+      "strong_coupling": 512,
+      "bad_probability_exponent_upper": -52
+    },
+    {
+      "n_terminals": 40,
+      "vertices": 129520,
+      "edges": 130260,
+      "strong_edges": 129480,
+      "weak_edges": 780,
+      "strong_coupling": 131140,
+      "bad_probability_exponent_upper": -120
+    }
+  ],
+  "cubic_covariance_gap_strict_lower_bound": "11/1000",
+  "all_checks_passed": true,
+  "scope": "Sharp constant-one operator domination is false for these specified finite models. No refutation of a larger constant or the homogeneous critical cubic criterion.",
+  "script_sha256": "0738977b16bd9afe8b107a920ab22084c653026f8a50b3493e548a19164d04d2"
+}

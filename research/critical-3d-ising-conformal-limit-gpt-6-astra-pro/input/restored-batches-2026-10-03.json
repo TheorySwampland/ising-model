@@ -1,0 +1,37 @@
+{
+  "date": "2026-10-03",
+  "repository": "ACACIA0047/ising-model",
+  "branch": "main",
+  "integration_base": "cfbd0fe7bc5a65c684234fdcc33484374fa5e48e",
+  "restored": [
+    {
+      "original_local_commit": "0bea85d55ada5e36d8543b3ed936e80e4f4fa4dd",
+      "published_commit": "9586d2f8dc32c5e59e2ab91595cfc035fc464115",
+      "identical_root_tree": "c3e4dc35043664b06630993f78b2de5e3678384a",
+      "batch": "terminal compression"
+    },
+    {
+      "original_local_commit": "4bb297b0d60a97fc14b6e910214ff2de7ac31ad7",
+      "published_commit": "241ae36b9ab703af7d36160fd93b54b7842ac4cf",
+      "identical_root_tree": "5853592507c14c00817143d1fcb4ef71a5954b3a",
+      "batch": "partition dilation"
+    },
+    {
+      "original_local_commit": "1206707d372c3a57be85425c3f343ec04bf28db5",
+      "published_commit": "71c781ec019388d1b81ea07d81fda7042ecfd882",
+      "identical_root_tree": "b35fb86bcd21b21ebd2501da78ffff3c0b63ddd4",
+      "batch": "overlapping-cycle obstructions"
+    },
+    {
+      "original_local_commit": "f1cce90f74d0da0d2d9f688f89114df4a3793c13",
+      "published_commit": "47ee0a39ab4f3e92eaed159adf4fb02bc072cde3",
+      "identical_root_tree": "2464c21c86e2d0c463e7b5b1411d0e4b472fbdef",
+      "batch": "microscopic even-information criterion"
+    }
+  ],
+  "restoration": "Each resulting root tree exactly equals the corresponding delivered local-commit root tree. The four original batches are published with new commit metadata, without changing their file bytes. Their previous local-only statements are historical.",
+  "tests": "All four delivered checkers rerun locally with byte-identical reports.",
+  "transport": "Ordinary git was attempted and could not resolve github.com. Restored authenticated Git-data write actions created single-parent commits and fast-forwarded main; no force update, temporary branch, or Actions computation.",
+  "read_only_predecessor_tree": "bc5e56f23a2038a2aa6cc7f804ce2fb5a5c00b04",
+  "new_determinant_commit": "40de478225a7cc9b39e79db76e17040275319105"
+}
