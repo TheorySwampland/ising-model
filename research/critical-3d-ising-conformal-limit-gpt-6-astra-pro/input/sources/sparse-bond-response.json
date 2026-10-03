@@ -1,0 +1,47 @@
+{
+  "research_date": "2026-10-04",
+  "baseline": "8f945715910d29656dbd33a5b10218582fdba9b7",
+  "primary_inputs": [
+    {
+      "authors": "Yucheng Liu, Romain Panis, Gordon Slade",
+      "title": "The torus plateau for the high-dimensional Ising model",
+      "url": "https://arxiv.org/html/2405.17353v2",
+      "read_locations": [
+        "Proposition 1.11",
+        "Appendix B: especially (B.3), same-bond sign (B.32), and Hessian bound (B.34)"
+      ],
+      "used": "Sparse random weakening of bonds meeting a source-current component; linear response minus a probability-quadratic error. This batch explicitly derives a localized finite free-graph variant.",
+      "not_used": "The d>4 torus plateau and non-Gaussian torus limit are not applied to the prescribed three-dimensional free state."
+    },
+    {
+      "authors": "Federico Camia, Jianping Jiang, Charles M. Newman",
+      "title": "Monotonicity of Ursell functions in the Ising model",
+      "url": "https://arxiv.org/html/2207.12247v2",
+      "doi": "10.1007/s00220-023-04693-x",
+      "read_locations": [
+        "Theorem 1, equation (7)",
+        "Section 4 repeated-label extension"
+      ],
+      "used": "The derivative of a zero-field fourth Ursell function in any nonnegative pair coupling is nonpositive, including repeated arguments. Positive source contraction supplies the four-chain Hessian bound.",
+      "not_used": "No nonzero-field, overlap-law, normalized-defect or sourced-current stochastic monotonicity is inferred."
+    },
+    {
+      "authors": "Michael Aizenman, Hugo Duminil-Copin",
+      "title": "Marginal triviality of the scaling limits of critical 4D Ising and phi4 models",
+      "url": "https://arxiv.org/html/1912.07973v4",
+      "read_locations": [
+        "(3.11)",
+        "Appendix A, (A.7), (A.10), (A.11)"
+      ],
+      "used": "Finite sourced-plus-sourceless marked-component deletion identity and first/two-visit estimates.",
+      "not_used": "No four-dimensional scaling theorem is applied in three dimensions."
+    }
+  ],
+  "local_dependencies": [
+    "work/source-cluster-collision.md",
+    "work/ursell-monotonicity-domain-control.md",
+    "work/harmonic-cut-expansion.md"
+  ],
+  "new_proof_scope": "Every finite free zero-field ferromagnetic pair-interaction graph, nonnegative inhomogeneous source and selected weakening amplitudes bounded by the original couplings. Critical bond-response efficiency is a remaining hypothesis.",
+  "evidence": "Written derivation, labeled self-review and separate exact finite spin/current enumerations. No independent-agent, proof-assistant, or literature-wide novelty claim."
+}
