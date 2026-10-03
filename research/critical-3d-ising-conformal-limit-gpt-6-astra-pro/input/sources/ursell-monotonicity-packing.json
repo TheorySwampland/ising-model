@@ -1,0 +1,53 @@
+{
+  "baseline": "98ac873d746a4b9b18b0989b136fe457ee948daf",
+  "research_date": "2026-10-03",
+  "primary_inputs": [
+    {
+      "authors": [
+        "Federico Camia",
+        "Jianping Jiang",
+        "Charles M. Newman"
+      ],
+      "title": "Monotonicity of Ursell functions in the Ising model",
+      "arxiv": "2207.12247v2",
+      "url": "https://arxiv.org/html/2207.12247v2",
+      "doi": "10.1007/s00220-023-04693-x",
+      "version_date": "2023-03-07",
+      "locations": [
+        "Theorem 1, equation (7)",
+        "model (4)",
+        "Section 4, Lemma 9 and Claim 3 for repeated labels"
+      ],
+      "used_statement": "For finite zero-field pair-ferromagnets, (-1)^(k-1) u_(2k) increases with every coupling. Only k=2 is used.",
+      "audit": "Read primary theorem/model and repeated-label extension. The general combinatorial theorem is cited, not independently proved; exact finite tests are supplementary.",
+      "not_inferred": [
+        "monotonicity after variance normalization",
+        "monotonicity at mixed external fields",
+        "an overlap-law analogue",
+        "a critical exponent or critical non-Gaussian limit"
+      ]
+    },
+    {
+      "authors": [
+        "Michael Aizenman",
+        "Hugo Duminil-Copin"
+      ],
+      "title": "Marginal triviality of the scaling limits of critical 4D Ising and phi_4^4 models",
+      "arxiv": "1912.07973v4",
+      "url": "https://arxiv.org/html/1912.07973v4",
+      "locations": [
+        "finite Wick-deficit estimate (6.44)",
+        "current component factorization (A.7) and fourth-Ursell identity (3.11)"
+      ],
+      "used_statement": "Finite indexed Wick-deficit and source-weighted current deletion identities; no four-dimensional limiting result is applied in three dimensions."
+    }
+  ],
+  "reused_internal_inputs": [
+    "work/sequential-source-packing.md: component factorization and exact deletion identity",
+    "work/sequential-occupation-and-contact.md: fixed-test source-square/background identity",
+    "work/source-martingale-deletion-coupling.md: true induced-graph marginals and source cost",
+    "work/overlap-product-deletion-transport.md: deterministic product cutoff bound",
+    "work/source-occupation-resolvent.md: conditional single-occupation identification"
+  ],
+  "scope": "New finite recurrences and conditional long-time fixed-test consequences, not a proof of the original CFT conjunction."
+}
