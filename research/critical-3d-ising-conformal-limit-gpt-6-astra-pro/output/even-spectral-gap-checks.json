@@ -1,0 +1,47 @@
+{
+  "arithmetic": "Exact Fraction identities and integer-power inequalities; no numerical spectral-gap claim.",
+  "source_covariance_certificates": 12,
+  "posterior_parity_filtering_checks": 36,
+  "window_parameter_certificates": 48,
+  "explicit_defect_constant_checks": 24,
+  "gaussian_hermite_gap_identities": 27,
+  "gaussian_window_checks": 27,
+  "conditional_window_examples": [
+    {
+      "c": "1/2",
+      "tau": "1/2",
+      "gamma": "5/4",
+      "alpha": "1/2097152",
+      "conditional_defect_lower_bound": "1/8388608"
+    },
+    {
+      "c": "1/2",
+      "tau": "1/2",
+      "gamma": "3/2",
+      "alpha": "1/2048",
+      "conditional_defect_lower_bound": "1/8192"
+    },
+    {
+      "c": "1/2",
+      "tau": "1/2",
+      "gamma": "2",
+      "alpha": "1/64",
+      "conditional_defect_lower_bound": "1/256"
+    },
+    {
+      "c": "1/2",
+      "tau": "1/2",
+      "gamma": "3",
+      "alpha": "1/16",
+      "conditional_defect_lower_bound": "1/64"
+    }
+  ],
+  "all_checks_passed": true,
+  "scope": "The analytic window and Rayleigh-quotient implications rest on the written proof. The critical cubic-model gap lower bound is not established or tested here.",
+  "source_hashes": {
+    "check_even_spectral_gap.py": "06af161fba3375d68aa5a52db9bb1ce58982c09f04c2701cfa0ac0c7078b0d85",
+    "check_terminal_compression.py": "7046174058e3a9921d10408416706410d2eb49b5285bbbd862ddbe90c6ecd818",
+    "check_even_channel_curvature.py": "4d071f183d2d3be8371231399a2f06ef69f4df356dbe02d61b4620886574e8fc",
+    "check_covariance_inflation.py": "d85366fe5f98c99697d7b5e5d95bc4aae8747e4b54e0d938c0bbbe0119db3ec7"
+  }
+}
