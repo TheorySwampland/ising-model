@@ -1,0 +1,28 @@
+{
+  "research_date": "2026-10-03",
+  "baseline": "96b36c1e3e4794149fd4059c4cee060f1b97f700",
+  "primary_inputs": [
+    {
+      "authors": "Michael Aizenman and Hugo Duminil-Copin",
+      "title": "Marginal triviality of the scaling limits of critical 4D Ising and phi_4^4 models",
+      "version": "arXiv:1912.07973v4",
+      "url": "https://arxiv.org/html/1912.07973v4",
+      "locations": ["Section 3, (3.11)", "Lemma A.1 and (A.7)", "Proposition A.3, (A.10)-(A.13)", "(6.44)"],
+      "use": "Finite current component factorization and physical fourth-defect identity; first/two-visit estimates; finite pairing for sixth and higher moments. The paper's four-dimensional limit theorem is not used. HTML statements and proof neighborhoods were read."
+    }
+  ],
+  "unit_dependencies_reread_or_rederived": [
+    {"path": "work/source-martingale-deletion-coupling.md", "use": "Positive-source FK martingale cost; fiber color formula and exact source normalization rederived in the proof audit."},
+    {"path": "work/overlap-product-deletion-transport.md", "blob": "d1aed3717a11a33685d910ac247beddf2e667739", "use": "Full bounded-test replica-product error for arbitrary genuine deletion; proof reread."},
+    {"path": "work/source-occupation-resolvent.md", "use": "Conditional unique occupation law and exact second moment under explicit Gaussian-candidate hypotheses; determinant argument retained, not a new assertion of Gaussianity."},
+    {"path": "work/source-cluster-collision.md", "use": "Source-normalized independent collision bound from finite two-visit estimate; probability direction unchanged."},
+    {"path": "../critical-3d-ising-conformal-limit/work/current-source-occupation.md", "access": "read-only predecessor", "use": "Odd source-occupation argument already present; rederived here for arbitrary cell-weighted balls and the dyadic supremum. No first claim to that moment inequality."}
+  ],
+  "new_proof_inputs": [
+    "Domain partition supermodularity is derived from finite GKS on bond products; no FKG property of sourced current configurations is assumed.",
+    "Total-variation equality is finite density algebra. Entropy bounds use the log-sum inequality and Cauchy-Schwarz.",
+    "All-scale mass bound follows from the explicitly reproduced odd pairing estimate and a dyadic moment sum.",
+    "Independent mutual contact uses exact second-moment saturation and L2 translation continuity. No external Brownian path invariance principle is imported."
+  ],
+  "limitations": "All Gaussian and selected-scale premises are conditional. Only the continuation unit changes. No independent-agent, proof-assistant or literature-wide novelty certification is claimed."
+}

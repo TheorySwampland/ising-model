@@ -1,83 +1,79 @@
 # Research status
 
-Updated 2026-10-03. The [fixed mathematical target](../input/problem.md) is unresolved. Critical non-Gaussianity, pure-power normalization, a unique full field limit and special conformal covariance have not been established. The new occupation-law identification is CONDITIONAL on an assumed Gaussian spin tangent, not a proof or disproof of that tangent.
+Updated 2026-10-03. The [fixed mathematical target](../input/problem.md) remains unresolved. Critical non-Gaussianity, pure-power normalization, a unique full spin-field limit and special conformal covariance have not been established. The candidate Gaussian sequence used below is an explicit hypothesis, not a proved branch of the actual model.
 
-## Latest: conditional identification of the actual source occupation law
+## Latest finite result: a reversible component law with the physical meeting probability
 
-The [occupation-resolvent theorem](../work/source-occupation-resolvent.md) assumes a fixed nonnegative smooth source f with a positive plateau near the bounded Jordan observation region D; positive source-variance bounds; a normalized covariance envelope h_N<=K|x-y|^(a-3), 3/2<a<2, including diagonal cells; separated covariance/source-potential convergence; and Gaussian convergence of the undeleted spin fields with all mixed smooth moments. The last assumption implies the normalized fourth defect delta_N tends to zero. These premises have not been established for the full critical sequence.
-
-Let S_N be the actual sourced-plus-sourceless marked current component and let mu_N be its cell-spread occupation measure, mass 1/chi_N per occupied vertex. Its limiting law on D is uniquely specified by
+The [sequential packing theorem](../work/sequential-source-packing.md) takes q_H to be the actual nonnegative-source mixture of a sourced plus independent sourceless current component. For V=E M^2 and delta=(3V^2-E M^4)/(2V^2), write a(S)=V^S/V and ell(S)=1-a(S), where V^S is recomputed on the free induced complement. The joint subprobability
 
 \[
- E e^{-\mu_f(g)}={\langle f,C_g f\rangle\over\langle f,Cf\rangle},\qquad
- C_g=C-C\sqrt g(I+\sqrt g C\sqrt g)^{-1}\sqrt g C,
- \quad g\ge0.
+ \nu_H(S,T)=q_H(S)a(S)q_{H\setminus S}(T)
 \]
 
-The update is a well-defined compact-source resolvent expression; no whole-space inverse of C is assumed. All subsequences along the SPECIFIED Gaussian candidate sequence have the same restricted occupation law. This is not uniqueness of the spin-field limit. Uniform exponential occupation mass gives convergence of all fixed mixed occupation moments. In particular
+is symmetric, supported on disjoint nonempty sets, and has mass 1-delta. Zero remaining source variance contributes zero. Exact current component factorization gives this symmetry without assuming monotonicity of sourced currents.
+
+Adding q_H(S)ell(S) on T=S gives a REVERSIBLE Markov coupling mathfrak J_H with both marginals q_H. Its meeting probability is exactly delta. This is a specified dependent coupling, not an identification of delta with independent augmented-cluster intersection. No mixing-time or spectral-gap bound for this chain is asserted.
+
+For disjoint S,T, the density of nu relative to independent samples is
 
 \[
- E[\mu_f(dx)\mu_f(dy)]={2\over V}u_f(x)C(x-y)u_f(y)1_D(x)1_D(y)dxdy,
- \qquad u_f=C*f,\quad V=\langle f,Cf\rangle.
+ \mathcal R_H(S,T)=Z_H^2Z_{H\setminus(S\cup T)}^2/
+                         (Z_{H\setminus S}^2Z_{H\setminus T}^2)\ge1.
 \]
 
-The full k-point moment is the sum over all ordered path permutations of u_f at the endpoints and C along the path, divided by V. The old two-visit inequality is saturated only after the stated candidate limit; there is no finite-graph equality or general higher-visit bound being asserted.
+Z denotes the sourceless current partition sum. GKS gives the domain supermodularity needed for the inequality. If p_H is the independent intersection probability, then `E_ind[1_disjoint (R_H-1)]=p_H-delta`. For delta<1 the accepted probability Pi=nu/(1-delta) has EXACT total-variation distance p_H from q_H tensor q_H, although each marginal is within delta of q_H. Its relative entropy is at least -log(1-p_H), and chi-squared divergence at least p_H/(1-p_H). Restricted finite cell occupations retain a distance at least the visible intersection probability, bounded below by R_source/4 through the existing two-visit theorem. The stationary coupling is within delta of Pi.
 
-For C(x)=c/|x|, this is exactly the occupation law in D of Brownian bridges with generator `(4 pi c)^(-1) Delta`, mixed with probability density `f(x) f(y) p_t(x,y) dx dy dt/V`. Endpoints and lifetime are random. It is not a fixed-time bridge, an infinite Brownian path, or a pathwise invariance principle for the discrete cluster. Occupation convergence does not identify full cluster supports or absorbing deleted domains.
+A one-edge check at tanh K=1/2, w=(1,1), gives delta=5/6, p_H=7/8, R_H=4/3 on the two disjoint singleton pairs, accepted chi-squared divergence 7, and interaction excess 1/24. The zero-acceptance case is separately retained.
 
-## The new product-transport step and Gaussian transform
+## Two-deletion control and conditional macroscopic refresh
 
-The [product theorem](../work/overlap-product-deletion-transport.md) takes two conditionally independent copies of the existing positive-source FK coupling. For every deterministic deleted set S and bounded compact test g,
+The source martingale plus sixth-moment pairing gives `D_4^S <= D_4 +4 sqrt(15) V^2 sqrt(ell(S))`, without asserting defect monotonicity. It implies the original-normalized nested bound
 
 \[
- E|Z_N(g)-Z_N^S(g)|^2\le C_g\ell_N(S)^{(2a-3)/a}.
+ \int\nu_H(S,T)\ell_H(S\cup T)
+ \le2\delta+2\sqrt{15}\sqrt\delta.
 \]
 
-Z_N is the product of two independent original step fields; Z_N^S uses two fresh independent fields on the induced complement. The proof retains the positive coupling-error covariance d_S and estimates `4 integral |g(x)g(y)| d_S h_N`, with a near/far cutoff. It does not infer products from negative-Sobolev convergence. Source-current averaging uses E ell_N=delta_N.
+The [occupation/contact companion](../work/sequential-occupation-and-contact.md) combines this with genuine replica-product transport under the selected envelope h_N<=K|x-y|^(a-3), 3/2<a<2, and the exact colored-source identities. For beta=(2a-3)/a, fixed bounded occupation tests factorize with error O(delta_N^(beta/4)), divided by the original overlap characteristic function at the fixed test. The source-square insertion is controlled with the ORIGINAL V_N normalization; no uniform lower bound on every deleted V_N^S is assumed.
 
-For the forced-plus source transform the exact finite identity is
+Only after adding the existing Gaussian-tangent, separated-covariance and moment hypotheses is the characteristic denominator bounded away from zero and the single-occupation law identified. Under those assumptions, Pi_N, the stationary coupling, and the unweighted sequential experiment all have independent occupation-measure limits. Each marginal is the source-resolvent law, and is a source-weighted integrated-lifetime Brownian bridge occupation in the Coulomb case. This is weak convergence of occupations, not paths, supports, or absorbing domains.
+
+For the stated conditional smooth Coulomb ball source R_N->R_*>1/2, the accepted pair STILL has lower limiting total-variation distance at least R_*/4>1/8 from independent finite sampling, despite the same weak product limit. Its microscopic intersection event is discontinuous in that topology. No contradiction or positive critical delta follows from these facts.
+
+## Positive contact formula and improved spatial resolution
+
+Let rho_(N,S) be the cell occupation density and u_N^S the TRUE padded deleted source potential. The single-visit identity gives `a(S) E[rho_(N,T)(x)|S]=(u_N^S(x))^2/V_N`. Hence the independent-minus-unnormalized-packed mean smoothed contact is exactly
 
 \[
- {1\over2V_N}E[(M_N+M_N')^2e^{iZ_N(g)}]
- =E_{Q_N}[e^{i\mu_N(g)}z_N^{S_N}(g)].
+ {1\over V_N}E_{q_N}\iint\rho_{N,S}(y)\phi_\varepsilon(x-y)
+                    [u_N(x)^2-u_N^S(x)^2]dxdy\ge0.
 \]
 
-Product transport replaces the deleted-background characteristic function by the original one with mean error at most `C_g delta_N^((2a-3)/(2a))`. On the assumed Gaussian limit, with T_g=sqrt(g) C_D sqrt(g) and v_g=sqrt(g) u_f, the product determinant is `det(I+t^2 T_g^2)^(-1/2)>0`, and the forced-source ratio is `1+(it/V)<v_g,(I-itT_g)^(-1)v_g>`. T_g need only be Hilbert--Schmidt; Wick centering and regularized determinant cancellation are retained. A positive exponential-mixture representation proves the Laplace formula without uncontrolled analytic continuation.
+The nonnegative source plateau controls integral(u_N-u_N^S) by C ell(S). Reusing and rederiving the odd source-occupation pairing bound with cell-average weights gives, for every fixed d<a, a uniform exponential moment for a random A_(N,d) satisfying mu_N(B(x,r))<=A_(N,d) r^d at ALL r<=1, including submesh scales. Its proof sums sufficiently high odd moments over dyadic cubes; constants can deteriorate as d approaches a.
 
-The restored independent charge-pairing theorem now has the exact candidate variance
+Weighted exponential-moment control, without assuming independence of A and ell, therefore yields
 
 \[
- E|\Phi_0(\mu_f)|^2={2\over V}\iint_{D^2}u_f(x)C(x-y)^2u_f(y)dxdy.
+ 0\le E_{q_N\otimes q_N}J_{N,\varepsilon}-\int\nu_N J_{N,\varepsilon}
+ \le C_d\varepsilon^{-(3-d)}\delta_N\log(K_d/\delta_N).
 \]
 
-For the unit-ball REFERENCE source its value is `10 pi^2 c^3`. One fixed smooth approximation gives a value greater than `9 pi^2 c^3`. Phi_0 is separately independent of the charge; a resulting Gaussian variance mixture says nothing by itself about non-Gaussianity of the original spin field.
+Under the stated source-potential convergence, shrinking resolutions with this error tending to zero give positive accepted mean contact tending to V^(-2) integral_D u_f^4. The exact unsmoothed accepted contact is zero.
 
-## Charge-trace restoration and the boundary gap
+The same random mass bound sharpens the restored field/charge squared transport error from epsilon^(-6) delta log^2 to `C_d epsilon^(-2(3-d)) delta log^2(K_d/delta)`. On the conditional Coulomb selector this exponent can be any fixed value greater than two. The endpoint two and uniform microscopic deleted-boundary regularity are NOT established.
 
-The eight files of local commit `d1b045447abe87a48cc510f7ca99cb7fdfcfb473` were restored as `1a618192923518b921378407a7dd3df02ab572df`, on top of concurrent remote `8abc022c79eab4309fd08ca8fe20f97de3aa03cf`. Every file hash matches the original delivery. Its checker was rerun with a byte-identical report. The [restoration record](../input/restored-charge-trace-2026-10-03.json) supersedes historical unpushed wording; the earlier independent parallel boundary-screening work was not overwritten.
+For INDEPENDENT occupation pairs the exact limiting second density k(x,y)=2u_f(x)C(x-y)u_f(y)/V lies in L2. Moment saturation and the near-diagonal envelope prove L2 convergence of the finite second densities. This justifies mutual intersection local time J, including convergence of the unsmoothed independent lattice intersection `N^3 |S intersection T intersection D_N|/chi_N^2`. Its positive-probability lower bound is R_*/4. That proof uses finite independence and is not applicable to the avoiding sequential pair. Extending its uniform contact regularization to the actual sequential law is a remaining possible route to exclude the Gaussian candidate, not a completed step.
 
-[Independent charge pairing](../work/annealed-current-charge-trace.md) permits removal of smoothing under the stated selected envelope and tangent. [Deleted charge traces](../work/deleted-charge-trace-boundary-layer.md) have squared transport error at most `C epsilon^(-6) delta log^2(e/delta)`. At allowed shrinking spatial resolution they have a positive candidate limit, while their exact microscopic pairing is zero. The two iterated limits need not commute. The new occupation identification sharpens that limit; it does not prove the missing uniform actual-deleted boundary-regularization estimate.
+## Earlier results and obligations retained
 
-## Concurrent boundary-screening result retained
+The [occupation resolvent](../work/source-occupation-resolvent.md) identifies its single-measure Laplace functional only under the stated Gaussian sequence; [product transport](../work/overlap-product-deletion-transport.md) supplies the conditional background step. [Independent charge traces](../work/annealed-current-charge-trace.md) and the [deleted boundary layer](../work/deleted-charge-trace-boundary-layer.md) retain their original statements, with the stronger cutoff above as an additional corollary. Restoration records for prior local batches remain authoritative.
 
-The [boundary theorem](../work/boundary-prediction-and-screening.md) uses actual free deletion L(S)=V-V^S, full original-boundary prediction P(S)=Var E[M|sigma_S], linear prediction Q(S)=F_S^T G_SS^{-1}F_S, and mixed-field suppression T(S)=V^S-E Var(M|sigma_S). It proves
+The [boundary identity](../work/boundary-prediction-and-screening.md) is still L=P-T, with nonnegative screening T and order-one original-boundary prediction under a nondegenerate source ratio. A positive averaged absorption fraction remains unproved. [FK martingale](../work/source-martingale-deletion-coupling.md), [field transport](../work/random-deleted-field-transport.md), [operator stability](../work/random-deletion-operator-stability.md), [capacity](../work/source-cluster-capacity-and-deletion.md) and [collision bounds](../work/source-cluster-collision.md) keep their precise scopes. Fresh induced-graph fields are not masked fields or current-generating replicas.
 
-\[
- L=P-T=Q+(P-Q)-T,\qquad 0\le T\le P\le V,\quad0\le Q\le P.
-\]
-
-For source-current clusters, with B=||G_D circ G_D||, A=sum_D F_i^4 and R=A/(BV^2), it gives E_Qw Q(C intersection D)/V>=k_*>=A/[V^2(2B-1)]>=R/2. The sharper k_* retains the two-visit subtraction. Since E L=V delta, E T/V>=k_*-delta. The previous conditional Coulomb smooth source has R>1/2 and would force order-one screening on a vanishing-defect branch. A positive prediction-weighted absorption fraction is still unproved. Deterministic one-edge, nonlinear-star and non-Loewner guards keep their original scope. No new screening estimate follows just from the occupation resolvent.
-
-## Earlier results and unresolved obligations
-
-The [FK source martingale](../work/source-martingale-deletion-coupling.md), [full local field transport](../work/random-deleted-field-transport.md), [operator stability](../work/random-deletion-operator-stability.md) and [capacity note](../work/source-cluster-capacity-and-deletion.md) retain their explicit hypotheses. Fresh deleted fields, source-biased replicas, masked fields and Gaussian Dirichlet fields remain distinct. The old capacity and singular-charge limitations are not removed by identifying an occupation law.
-
-[Current collisions](../work/source-cluster-collision.md) use augmented currents, not the physical two-current defect event. [Selected scales](../work/selected-bubble-source-scales.md) require the stated strict inner-growth premise and outer comparisons; [operator tangents](../work/overlap-operator-tangent.md) additionally require separated covariance convergence. Infinite-state marginals are not replaced by free models on observation-sized boxes.
-
-[Source-resolved kernels](../work/source-resolved-contrast.md), [cubic response](../work/cubic-defect-response.md), [direct channel comparison](../work/defect-preserving-channel-order.md), and [common-posterior Bochner](../work/common-posterior-bochner.md) remain parallel routes. A volume-uniform finite-strength response, critical posterior-gradient estimate, boundary absorption fraction or singular trace estimate is still missing. Forest/strip gaps, source inverse reductions and obstructions remain linked through [the earlier ledger](../work/research-ledger.md). The full conformal-limit conjunction is not completed.
+[Selected scales](../work/selected-bubble-source-scales.md) require the strict inner-growth and outer comparisons; [operator tangents](../work/overlap-operator-tangent.md) require separated covariance convergence. Infinite-state marginals are not identified with observation-sized free boxes. [Source-resolved contrasts](../work/source-resolved-contrast.md), [cubic response](../work/cubic-defect-response.md), [channel order](../work/defect-preserving-channel-order.md) and [common-posterior Bochner](../work/common-posterior-bochner.md) remain parallel approaches; the critical finite-strength response and gradient estimates are missing. Forest/strip results and other history remain linked from the [research ledger](../work/research-ledger.md).
 
 ## Verification
 
-The new [checker](../checks/check_source_occupation_resolvent.py) uses nine Ising models, 2,587 untruncated parity-compressed current states, 81,608 original-replica transform summands and 54 forced-color factorization identities. Exact nested-FK covariance calculations cover 70 deleted domains, 572 coupling atoms and 916 signed product tests. An independently organized Gaussian Wick/series calculation checks 18 resolvent coefficients through degree six, with 1,227 Wick contractions, three Laplace identities and three killed-chain renewal checks. The fixed finite-background replacement guard has nonzero gap -139/1536. The Coulomb ball coefficient follows from the analytic angular integration and an exact rational reduction.
+The new standalone [checker](../checks/check_sequential_source_packing.py) uses ten models with separate exact spin and all-multiplicity current sums on each needed induced graph. It checks the symmetric densities, physical packing mass, reversible marginals, exact meeting event, total-variation/divergence formulas, nested-loss identity, complex-phase source/background factorization, positive contact identity, independent intersection algebra and weighted odd occupation moments. See the exact [report](sequential-source-packing-checks.json), [source record](../input/sources/sequential-source-packing.json), [self-review](../work/review-sequential-source-packing.md), and [ledger](../work/sequential-source-ledger.md).
 
-See [report](source-occupation-resolvent-checks.json), [source record](../input/sources/source-occupation-resolvent.json), [self-review](../work/review-source-occupation-resolvent.md), and [ledger](../work/occupation-resolvent-ledger.md). The restored trace checker and new checker were rerun locally with byte-identical reports and replayed in a clean directory. All acceptance calculations use integers/Fraction, no rounded eigenvalues, stochastic simulation or Gaussian quadrature. General claims rely on written analytic proofs and explicitly identified inputs. Other historical suites were not rerun. There is no independent-agent, proof-assistant or literature-wide novelty certification. All changes are confined to this unit.
+All acceptance arithmetic is integer/Fraction; complex phases are pairs of rational numbers. The final script is rerun locally and byte-compared, then replayed from its published bytes. Continuum, weak-limit and all-scale estimates rely on the written analytic proofs and explicit premises, not finite tests. Older executable suites were not rerun. No independent-agent, proof-assistant or literature-wide novelty certification is claimed. All writes are confined to this continuation unit. The original non-Gaussian conformal-limit conjunction remains unresolved.
