@@ -1,88 +1,64 @@
 # Research status
 
-Updated 2026-10-04. The [fixed target](../input/problem.md) remains unresolved: critical non-Gaussianity, pure-power normalization, full spin-field limit uniqueness and special conformal covariance have not been established. The latest result is a conditional logarithmically growing two-sided thermal window on vertex-transitive graphs. It is not a free-state critical lower bound.
+Updated 2026-10-04. The [fixed target](../input/problem.md) remains unresolved: critical non-Gaussianity, pure-power normalization, full spin-field limit uniqueness and special conformal covariance have not been established. The newest result is a conditional nontransitive, double-logarithmically growing local thermal window, with an application to the exact free state under explicit selected-scale and small-defect premises.
 
-## New finite theorem: symmetry closes the actual strengthening path
+## Latest: local covariance feedback replaces transitivity
 
-The [bootstrap note](../work/transitive-thermal-bootstrap.md) fixes a finite n-vertex graph and positive pair couplings invariant under a vertex-transitive group. Its degree is d, its initial susceptibility is chi0, and the source is M=(n chi0)^(-1/2)sum sigma, so v(0)=E M^2=1. Strengthen EVERY original edge by t/chi0, leaving the source and normalization fixed. Then
-
-\[
- v(t)=chi_t/chi0,\quad D(t)=3v(t)^2-E_tM^4,
- \quad B(t)=\|G_t\circ G_t\|=\operatorname{tr}(G_t^2)/n.
-\]
-
-The alternating sixth-Ursell sign and the covariance trace inequality give
+The [new finite theorem](../work/nonuniform-thermal-bootstrap.md) keeps a nonnegative source M normalized once by E_0 M^2=1, a fixed chi>0, and local strengthening K_e(t)=K_e+t b_e/chi. Let D contain the changed endpoints, n=|D|, d=max_i sum_(e incident i)b_e, K_e>=a b_e, and omega=min_D sqrt(n chi)w_i>0. Sources outside D remain in the model. Define Gamma_t=G_t restricted to D, r(t)=||Gamma_t||/chi, q_i(t)=n sum_j G_t(i,j)^2/chi^2, q=max_i q_i, u=max_i sqrt(n/chi)E_t M sigma_i, v=E_tM^2 and D4=3v^2-E_tM^4. The weighted response theorem and the fourth/sixth signs give
 
 \[
- D'\le4d vD,\qquad B'\le2d vB.
+ q_i'\le2d r q_i,\quad u_i'\le d\sqrt{q_i r v},\quad
+ D4'\le(4d/\omega)uD4,\quad
+ v'\le\sqrt{dD4/(a m)}+2d\sqrt{qv}D4^{1/4},\quad m=\chi^2/n.
 \]
 
-The first is the exact four-slot tensor derivative minus a nonnegative sixth-cumulant contraction. The second does not assume G and graph adjacency commute or that the covariance derivative satisfies a Loewner inequality. The sign theorem is attributed to Shlosman as recorded in CJN (6); CJN (7) supplies raw monotonicity elsewhere.
-
-At every strengthened model, the inherited sparse-bond theorem remains admissible with a constant reference amplitude a<=min K. Transitivity gives F_i^2=(chi0/n)v^2 and A=(chi0^2/n)v^4. With m0=chi0^2/n,
+The essential extra closure is, with z(t)=d int_0^t q,
 
 \[
- 0\le v'\le D/(a m0 v^2)+4d\sqrt{BD/m0}.
+ \| (\Gamma_t-\Gamma_0)/\chi\|_{op}
+ \le\| (\Gamma_t-\Gamma_0)/\chi\|_F
+ \le\sqrt{z(t)(v(t)-1)}/\omega.
 \]
 
-Write S(t)=int_0^t v, alpha=D0/(a m0), beta=4d sqrt(B0D0/m0). Then D<=D0 exp(4dS), B<=B0 exp(2dS) and v'<=alpha exp(4dS)+beta exp(3dS). For any r>1, define
+It combines a pointwise positive covariance-increment bound with the total positive increment measured by the source. The difference matrix is not assumed PSD. A simultaneous first-crossing argument for v<2 and r<rho0+1 yields an explicit finite certificate using only original Q>=q(0), rho0>=r(0), u0>=u(0), a, omega and d. No intermediate covariance bound is assumed beyond the barrier being proved. All repeated labels and hidden source sites are retained.
+
+Under uniform a>=a_*>0, omega>=omega_*>0, d<=d_*, q(0)<=Q_*, u(0)<=U_*, n->infinity and D0->0, put kappa_*=d_*(1+sqrt(Q_*)). For fixed 0<gamma<1,
 
 \[
- E_r(t)=\frac{\alpha}{4dr}(e^{4drt}-1)+\frac{\beta}{3dr}(e^{3drt}-1).
+ T_N={\gamma\over\kappa_*}\log\log(1/D_{0,N})\to\infty.
 \]
 
-If E_r(T)<r-1, then v(t)<=1+E_r(t)<r throughout [0,T], with D(t)<=D0 exp(4drt) and B(t)<=B0 exp(2drt). The entire finite certificate is computed from original data. The old one-shot resolvent has radius t<1/d here; the new first-crossing test can certify a larger interval. The resolvent pole is not identified with a physical transition.
-
-## Conditional logarithmic enhancement and arbitrary signed patterns
-
-For a sequence with n->infinity, degree d<=d_*, uniform a>0, assume EXPLICITLY
+For every fixed 0<eta<1/8, uniformly in strengthening times up to T_N,
 
 \[
- B0_N\le C_B\chi0_N^2/n_N,\qquad D0_N\to0.
+ v_N(t)-1\le C_\eta D_{0,N}^{1/4-\eta},\quad
+ D_N(t)\le C_\eta D_{0,N}^{1-\eta},\quad
+ \|(\Gamma_{N,t}-\Gamma_{N,0})/\chi_N\|_{op}
+ \le C_\eta D_{0,N}^{1/8-\eta}.
 \]
 
-For each fixed 0<gamma<1/(6d_*), T_N=gamma log(1/D0_N) obeys
+The row energy is bounded by Q_*[log(1/D0)]^(2gamma). The old complete-weakening bound and raw CJN monotonicity then sandwich every signed local pattern |h_e|<=T_N b_e/chi_N, giving the same vanishing source width and raw defect. Actual normalized defect needs its changed variance denominator. One FK gluing transports dominated probes and cell fields in local H^(-s), s>3/2. No microscopic total-variation or singular boundary-trace conclusion is asserted.
 
-\[
- \sup_{t\le T_N}(v_N(t)-1)\le C D0_N^{1/2-3d_*gamma},
- \quad\sup_{t\le T_N}D_N(t)\le C D0_N^{1-4d_*gamma},
- \quad\sup_{t\le T_N}B_N(t)\le C B0_N D0_N^{-2d_*gamma}.
-\]
+## Conditional application to the prescribed infinite free critical state
 
-A first pass with r>1 ensures S(t)-t=o(1); a second pass removes r from these final exponents. At gamma=1/(12d_*), the variance and defect powers are 1/4 and 2/3. No sequence meeting the assumptions at the actual 3D critical point is asserted.
+The [free-state companion](../work/free-state-local-thermal-window.md) takes G from the actual infinite critical free state, chi_N=sum_(|z|<=N)G(0,z), and one fixed smooth nonnegative source f with a platform covering D_N. Assume the PREVIOUSLY STATED selected-scale bounds chi_r<=C chi_N(r/N)^alpha, chi_(6N)<=C chi_N with 3/2<alpha<2. They imply the original square-row and potential upper bounds, including the lattice diagonal, and positive bounded source variance. Normalize that source once to variance one and additionally suppose its normalized fourth defect epsilon_N tends to zero. The preceding finite theorem then gives the local signed loglog(1/epsilon_N) window.
 
-Every deterministic profile |u_e|<=T_N/chi0_N is between uniform K-T_N/chi0_N and K+T_N/chi0_N. The previous complete-weakening estimate controls the lower endpoint and the new bootstrap controls the upper one. The intermediate graph need NOT remain transitive. Uniformly over all signs,
+For each fixed N the modified infinite law is EXACTLY a finite-support Gibbs tilt of the specified state. The corresponding identity passes through increasing outer FREE boxes because its density is a bounded finite-support function at that fixed scale. This is neither a periodic-to-free theorem nor a replacement of an infinite marginal by a window-sized free box. The new result removes the previous transitivity restriction for this conditional application. It does not prove the selected-scale or vanishing-defect premise, a nonzero physical response, any original critical exponent, or CFT existence.
 
-\[
- |V(K+u)-1|\le L_N=C[D0_N^{1/2-3d_*gamma}
-       +\log(1/D0_N)D0_N^{1/4}]\to0,
- \qquad D(K+u)\le C D0_N^{1-4d_*gamma}.
-\]
+The slower double-logarithmic window is not a numerical improvement of the logarithmic transitive window. Its original SQUARE-ROW bound is stronger than just a bound on ||G circ G||. A star family has ||G circ G||<=3 with an unbounded central row sum, ruling out that matrix implication. A source absent from the changed region cannot control its covariance either. Neither guard is a counterexample to the critical model. Positive source-coefficient platforms, rather than lower source potentials, remain required.
 
-The normalized defect uses its actual variance and is at most the latter bound divided by (1-L_N)^2. Lower-endpoint ferromagnetism follows eventually from D0>=2/(n chi0^2)>=2/n^3 and chi0>=sqrt(n/C_B), hence T_N/chi0_N->0. No critical exponent is presumed.
+## New verification and dependencies
 
-One source-adapted FK coupling for each profile gives squared error at most 4L_N sum_j c_j^2 for any fixed probes |z_i^j|<=c_j/(sqrt(n chi0)). It preserves both full spin marginals but is not a small total-variation assertion or a supremum over all profiles. Finite pairing bounds transfer fixed mixed moments.
+The [standalone checker](../checks/check_nonuniform_thermal_bootstrap.py) covers ten finite models, including nontransitive free paths/rectangles, heterogeneous stars, a punctured cube, local selected subgraphs and hidden source sites. Its report records 570 entrywise smoothing checks, 240 row/potential differential comparisons, 60 fourth-defect derivative comparisons, 140 finite bootstrap certificates, 120 signed-profile comparisons, 180 signed-probe widths and 219 independent even-partition cumulants. The source Schur bound and all acceptance calculations use exact integer/Fraction arithmetic. Nested exponentials, roots and coupling distances are enclosed rigorously; lower enclosures of the claimed upper bounds are used for acceptance. Abstract tiny-defect barrier tests are not presented as realized Ising models.
 
-For nearest-neighbor three-dimensional periodic boxes, d=6 and the explicit window is log(1/D0)/72. Summing the SAME coupling over Fourier tests transports the complete cell field in H^(-s)(T^3) for every s>3/2, with squared error bounded by 4L_N times the finite Fourier weight sum. Tightness follows in this coarse topology by a stronger Sobolev norm and compact embedding. The constant Fourier mode converges to N(0,1), by variance normalization and the finite Wick-deficit bound. The full spatial covariance, uniqueness and nonconstant spatial fluctuations are not identified; a constant Gaussian field is not excluded by this result alone.
+See [report](nonuniform-thermal-bootstrap-checks.json), [sources](../input/sources/nonuniform-thermal-bootstrap.json), [self-review](../work/review-nonuniform-thermal-bootstrap.md), and [ledger](../work/nonuniform-thermal-ledger.md). Original sparse-bond, complete-weakening and strengthening suites reproduce from unchanged bytes. The new report reproduces, followed by a clean patch replay. General results rest on written proofs and explicitly attributed CJN/Shlosman and finite sparse inputs, not finite extrapolation. No independent-agent, proof-assistant or literature-wide novelty certification is claimed.
 
-## Essential boundary and hypothesis restrictions
+The original positive critical-response/contact/absorption gap remains. The previous results below retain their exact scope; their claims of missing transitivity extension are historical and superseded ONLY by the new conditional theorem just stated, not by a boundary-condition equivalence.
 
-Vertex transitivity is used in exact equal-row identities; regularity alone is insufficient. Finite boxes with free boundary and the specified infinite-volume critical FREE state do not automatically share this closure. The three-vertex free path has row sums (1+t+t^2,1+2t,1+t+t^2), making that obstruction explicit. A bulk/boundary estimate that permits replacing symmetry is still missing. No free-to-periodic comparison is supplied.
+## Preserved routes and original obligations
 
-This theorem is geometrically more restrictive than the preceding general-graph fixed signed neighbourhood, although it allows a growing strengthening multiplier. It does not supersede the previously larger one-sided weakening window, prove an optimal logarithmic coefficient, guarantee microscopic Gibbs-density uniform integrability at growing strength, or produce a positive critical response.
+The [preceding transitive bootstrap](../work/transitive-thermal-bootstrap.md) still gives its faster logarithmic signed window only on symmetric graphs. The [fourth-tensor resolvent](../work/ursell-resolvent-strengthening.md), [fixed signed box](../work/signed-thermal-neighbourhood.md), [complete weakening](../work/thermal-response-metric.md), [fixed thermal tilts and energy independence](../work/weak-thermal-tilt-independence.md), [scalar response](../work/thermal-curvature-kernel.md) and [energy/Wick-square distinction](../work/microscopic-energy-and-wick-square.md) retain their scopes and rates. None is called an unconditional critical-response lower bound.
 
-## Earlier results retained
+[Finite bond resummation](../work/finite-bond-resummation.md), the [diffuse tree guard](../work/branching-source-response-guard.md), [sparse dilution](../work/sparse-bond-response.md) and [many source deletions](../work/many-source-deletions.md) remain in force. [Parity-core comparison](../work/parity-core-source-comparison.md), [optimal cut allocation](../work/optimal-cut-allocation.md), [electrical contact](../work/electrical-source-contact.md), [sequential occupations](../work/sequential-occupation-and-contact.md) and [boundary screening](../work/boundary-prediction-and-screening.md) remain parallel routes. Weak Brownian occupation convergence is not absorbing-domain or microscopic-contact convergence. [Selected scales](../work/selected-bubble-source-scales.md) and [operator tangents](../work/overlap-operator-tangent.md) keep their explicit assumptions. Historical restoration mappings remain authoritative.
 
-The [general Ursell resolvent](../work/ursell-resolvent-strengthening.md) and [fixed signed box](../work/signed-thermal-neighbourhood.md) retain their original source pullback, sixth-sign and comparison-radius hypotheses. The Curie--Weiss fourth-power sharpness and variance-change guards are unchanged. [Complete weakening](../work/thermal-response-metric.md), [weak thermal tilts and energy/spin independence](../work/weak-thermal-tilt-independence.md), [scalar curvature](../work/thermal-curvature-kernel.md) and [microscopic energy/Wick square](../work/microscopic-energy-and-wick-square.md) retain their distinct scopes. Strengthening-smallness propagation is not a positive original-defect lower bound.
-
-[Sparse response](../work/sparse-bond-response.md), [finite resummation](../work/finite-bond-resummation.md), [diffuse tree guard](../work/branching-source-response-guard.md), [many deletions](../work/many-source-deletions.md), [parity cores](../work/parity-core-source-comparison.md), [optimal cuts](../work/optimal-cut-allocation.md), [electrical contact](../work/electrical-source-contact.md) and [boundary screening](../work/boundary-prediction-and-screening.md) remain parallel routes. Conditional occupation laws do not identify absorbing domains. Selected-scale growth and separated covariance assumptions, free-state versus finite-box distinctions, and historical restorations remain accessible from the [research ledger](../work/research-ledger.md).
-
-## Verification and immediate obligation
-
-The [new checker](../checks/check_transitive_thermal_bootstrap.py) treats ten finite symmetric models, including cycles, an anisotropic cube and a disconnected transitive union. It directly differentiates spin moments, independently evaluates sixth cumulants by even partitions, checks trace/bubble and scalar-response inequalities, and certifies finite barrier and signed-profile bounds. A separate cycle formula checks susceptibility and bubble. Small-defect scalar parameter tests, including values past the old resolvent radius, are explicitly abstract and are not claimed to be realizable Ising data.
-
-The final report contains 10,276 spin configurations, 240 independent mixed-cumulant computations, 200 scalar differential checks, 90 finite barrier certificates, 60 signed-window certificates and 180 signed-probe comparisons. Exponentials, radicals and actual atanh increments are controlled by rational enclosures; no floating spectral acceptance is used. See the [report](transitive-thermal-bootstrap-checks.json), [source record](../input/sources/transitive-thermal-bootstrap.json), [self-review](../work/review-transitive-thermal-bootstrap.md), and [ledger](../work/transitive-thermal-ledger.md).
-
-The unchanged sparse-bond, complete-weakening and strengthening checkers reproduce their original reports. The new script is rerun, byte-compared and clean-replayed before publication. Other historical suites are not claimed rerun. All-size and limiting statements rest on written arguments and explicit inputs; no independent-agent, proof-assistant or literature-wide novelty certification is claimed. All writes stay within this unit.
-
-The remaining substantive task is a positive response/contact/absorption estimate for the actual cubic critical sequence, or a way to remove the symmetry/boundary restrictions of this bootstrap. Critical non-Gaussianity, pure-power normalization, full-limit uniqueness and special conformal covariance remain unproved.
+The next substantive input remains a positive response/contact/absorption estimate on the prescribed critical sequence, or another positive-defect mechanism. Neither the susceptibility-growth premises nor vanishing defect are proved to occur or excluded by this batch. Pure-power normalization, full-limit uniqueness and special conformal covariance are also unproved. Only this continuation unit is changed.

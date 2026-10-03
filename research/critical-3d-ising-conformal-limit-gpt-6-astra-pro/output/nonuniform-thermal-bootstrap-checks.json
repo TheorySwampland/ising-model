@@ -1,0 +1,137 @@
+{
+  "abstract_parameters": [
+    {
+      "beyond_source_resolvent_bound": false,
+      "defect_power_of_ten": -8,
+      "scope": "Abstract comparison parameters, not an Ising realization.",
+      "time": "1/8"
+    },
+    {
+      "beyond_source_resolvent_bound": true,
+      "defect_power_of_ten": -80,
+      "scope": "Abstract comparison parameters, not an Ising realization.",
+      "time": "1/2"
+    },
+    {
+      "beyond_source_resolvent_bound": true,
+      "defect_power_of_ten": -800,
+      "scope": "Abstract comparison parameters, not an Ising realization.",
+      "time": "1"
+    }
+  ],
+  "all_checks_passed": true,
+  "arithmetic": "Integer/Fraction full-spin laws; independent cumulant partitions; rigorous rational exponential and radical intervals.",
+  "baseline": "60c37f34e88084305073a13e4a24d2abe1ade78a",
+  "counts": {
+    "abstract_barrier_certificates": 3,
+    "asymptotic_exponent_checks": 6,
+    "defect_amplification_identities": 60,
+    "entrywise_smoothing_checks": 570,
+    "exact_psd_certificates": 34,
+    "finite_bootstrap_certificates": 140,
+    "independent_even_partition_cumulants": 219,
+    "lower_endpoint_certificates": 20,
+    "nontransitive_row_examples": 6,
+    "operator_vs_row_guards": 4,
+    "row_and_potential_differential_checks": 240,
+    "signed_probe_width_checks": 180,
+    "signed_profile_certificates": 120,
+    "source_platform_guard": 1,
+    "spin_configurations": 6660,
+    "weighted_response_closures": 60
+  },
+  "examples": [
+    {
+      "barriers_passed": 2,
+      "initial_defect": "86/49",
+      "initial_row_square_bound": "10/49",
+      "model": "weighted_edge",
+      "selected_vertices": 2,
+      "unequal_rows": false,
+      "vertices": 2
+    },
+    {
+      "barriers_passed": 2,
+      "initial_defect": "2082/1681",
+      "initial_row_square_bound": "2673/1681",
+      "model": "free_path",
+      "selected_vertices": 3,
+      "unequal_rows": true,
+      "vertices": 3
+    },
+    {
+      "barriers_passed": 2,
+      "initial_defect": "36066/34225",
+      "initial_row_square_bound": "144/6845",
+      "model": "hidden_source_path",
+      "selected_vertices": 2,
+      "unequal_rows": false,
+      "vertices": 4
+    },
+    {
+      "barriers_passed": 2,
+      "initial_defect": "382865/425104",
+      "initial_row_square_bound": "2850/26569",
+      "model": "heterogeneous_star",
+      "selected_vertices": 4,
+      "unequal_rows": true,
+      "vertices": 5
+    },
+    {
+      "barriers_passed": 2,
+      "initial_defect": "544737/488072",
+      "initial_row_square_bound": "6526305/3904576",
+      "model": "free_rectangle",
+      "selected_vertices": 6,
+      "unequal_rows": true,
+      "vertices": 6
+    },
+    {
+      "barriers_passed": 2,
+      "initial_defect": "4510033447/3281710614",
+      "initial_row_square_bound": "4289108903/53601273362",
+      "model": "local_rectangle",
+      "selected_vertices": 6,
+      "unequal_rows": true,
+      "vertices": 6
+    },
+    {
+      "barriers_passed": 2,
+      "initial_defect": "194288196587/226632171481",
+      "initial_row_square_bound": "486785528656/226632171481",
+      "model": "punctured_cube",
+      "selected_vertices": 7,
+      "unequal_rows": true,
+      "vertices": 7
+    },
+    {
+      "barriers_passed": 2,
+      "initial_defect": "2659068067/2754037500",
+      "initial_row_square_bound": "86002525666/2323719140625",
+      "model": "local_cube",
+      "selected_vertices": 4,
+      "unequal_rows": false,
+      "vertices": 8
+    },
+    {
+      "barriers_passed": 2,
+      "initial_defect": "231/289",
+      "initial_row_square_bound": "720/289",
+      "model": "zero_unselected_bond",
+      "selected_vertices": 4,
+      "unequal_rows": true,
+      "vertices": 4
+    },
+    {
+      "barriers_passed": 2,
+      "initial_defect": "3/2",
+      "initial_row_square_bound": "5/4",
+      "model": "zero_source_outside",
+      "selected_vertices": 2,
+      "unequal_rows": false,
+      "vertices": 4
+    }
+  ],
+  "scope": "Finite regression plus explicit analytic proof; no critical estimate, independent-agent or proof-assistant certification.",
+  "script_sha256": "ca8e8a899dba882c2882be7b2974174960dc8c18824541fcb454e315a21d8c58"
+}

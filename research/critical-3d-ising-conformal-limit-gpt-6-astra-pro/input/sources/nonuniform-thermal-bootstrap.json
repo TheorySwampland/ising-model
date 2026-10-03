@@ -1,0 +1,63 @@
+{
+  "baseline": "60c37f34e88084305073a13e4a24d2abe1ade78a",
+  "claim_scope": "Conditional local stability in the exact free state, not a positive critical defect or CFT construction.",
+  "internal_dependencies": [
+    {
+      "path": "work/sparse-bond-response.md",
+      "role": "Full-probability finite lower bound; proof reread and original checker/report reproduced."
+    },
+    {
+      "path": "work/thermal-response-metric.md",
+      "role": "Endpoint-safe weighted square-response bound and complete weakening; proof reread and original checker/report reproduced."
+    },
+    {
+      "path": "work/ursell-resolvent-strengthening.md",
+      "role": "Exact fourth derivative and sixth-sign contraction; independently recalc in new checker; original checker/report reproduced."
+    },
+    {
+      "path": "work/thermal-curvature-kernel.md",
+      "role": "Source-adapted FK coupling; the required cluster-color construction and covariance formula are restated. Its old full checker is not claimed rerun."
+    },
+    {
+      "path": "work/selected-bubble-source-scales.md",
+      "role": "Read at the actual baseline, equations (7)-(11) and original scale hypotheses; source outside D retained."
+    },
+    {
+      "path": "work/transitive-thermal-bootstrap.md",
+      "role": "Previous comparison and motivation; no equal-row assumption used in the new proof."
+    }
+  ],
+  "negative_results_scope": "Star example separates max row from operator norm only; zero-source changed block separates covariance from source loss without a platform. Neither is a critical counterexample.",
+  "primary_inputs": [
+    {
+      "authors": [
+        "Federico Camia",
+        "Jianping Jiang",
+        "Charles M. Newman"
+      ],
+      "title": "Monotonicity of Ursell functions in the Ising model",
+      "url": "https://arxiv.org/html/2207.12247v2",
+      "used": "Equation (6), Shlosman alternating fourth/sixth signs, and Theorem 1 (7), raw cumulant monotonicity with repeated labels. Read the displayed equations, not Remark 1 as a repeated-label zero-coupling assertion."
+    },
+    {
+      "authors": [
+        "Yucheng Liu",
+        "Christoforos Panis",
+        "Gordon Slade"
+      ],
+      "title": "The torus plateau for the high-dimensional Ising model",
+      "url": "https://arxiv.org/html/2405.17353v2",
+      "used": "Appendix B is the attributed dilution strategy underlying the prior sparse-bond proof. Its torus/high-dimensional conclusion is not applied to the 3D free state."
+    },
+    {
+      "authors": [
+        "Hugo Duminil-Copin",
+        "Christoforos Panis"
+      ],
+      "title": "New lower bounds for the (near) critical Ising and phi4 models two-point functions",
+      "url": "https://arxiv.org/html/2404.05700v2",
+      "used": "MMS consequences recorded in introduction footnote 1, as reused by the selected-scale note. No new critical exponent or susceptibility-growth premise inferred."
+    }
+  ],
+  "research_date": "2026-10-04"
+}
