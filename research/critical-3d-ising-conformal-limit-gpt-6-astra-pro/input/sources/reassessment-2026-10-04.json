@@ -1,0 +1,79 @@
+{
+  "review_date": "2026-10-04",
+  "baseline": "1840897ac3b1bbfa3254aeeddf0844a6f51a7b25",
+  "primary": [
+    {
+      "id": "CJN7_AND_43",
+      "url": "https://arxiv.org/html/2207.12247v2",
+      "version": "v2, 2023-03-07",
+      "locations": [
+        "Theorem 1 (7)",
+        "Proposition 2 (42)-(43)",
+        "induction (55)-(56)"
+      ],
+      "status": "The auxiliary proof assertion is refuted by the checked construction. Theorem 1 is not refuted; no independent repaired proof was verified."
+    },
+    {
+      "id": "BCS_APPENDIX_A",
+      "url": "https://arxiv.org/html/2609.25348v1#A1",
+      "version": "v1, submitted 2026-09-21",
+      "authors": [
+        "Noam Borgnia",
+        "Jui-Hui Chung",
+        "Jacob Shapiro"
+      ],
+      "locations": [
+        "Appendix A, (A.1)-(A.4)"
+      ],
+      "use": "Primary counterexample and the explicit distinction between a false auxiliary inequality and an unrefuted monotonicity theorem. Independent exhaustive local reconstruction reproduces its finite counts."
+    },
+    {
+      "id": "ALTERNATING_SIGNS",
+      "url": "https://arxiv.org/html/2207.12247v2",
+      "locations": [
+        "Introduction (6), citing Shlosman 1986"
+      ],
+      "cross_check": "https://arxiv.org/html/2609.25348v1#A1",
+      "use": "Ursell signs are a separate input, also retained explicitly in BCS Appendix A; they are not coupling derivative signs."
+    },
+    {
+      "id": "CURRENT_INPUT",
+      "url": "https://arxiv.org/html/1912.07973v4",
+      "locations": [
+        "finite switching identities; Appendix A visits"
+      ],
+      "use": "Finite current facts, not the four-dimensional limit theorem; old source records remain preserved."
+    },
+    {
+      "id": "BOOTSTRAP_CALIBRATION",
+      "url": "https://arxiv.org/abs/2411.15300v2",
+      "version": "v2, 2025-03-10",
+      "title": "Bootstrapping the 3d Ising Stress Tensor",
+      "reported_dimensions": {
+        "Delta_sigma": "0.518148806(24)",
+        "Delta_epsilon": "1.41262528(29)"
+      },
+      "use": "Numerical/CFT diagnostic ONLY. Neither lattice-to-CFT matching nor the desired lattice limit is assumed as a proved input."
+    }
+  ],
+  "inherited_warning": {
+    "path": "../critical-3d-ising-conformal-limit/work/cumulant-monotonicity-audit.md",
+    "blob": "91cb708419e5b4b7b8a2ce66a79022783cfa0ce6"
+  },
+  "inherited_repairs": [
+    {
+      "path": "../critical-3d-ising-conformal-limit/work/current-hessian-bound.md",
+      "role": "Proof independently reconstructed, not a new result discovered in this batch."
+    },
+    {
+      "path": "../critical-3d-ising-conformal-limit/work/thermal-stability.md",
+      "blob": "944c5e46ccada82046c12b6946e735bfaeef6cd9",
+      "role": "Adaptive dilution rechecked; path monotonicity expressly not imported."
+    },
+    {
+      "path": "../critical-3d-ising-conformal-limit/work/coulomb-thermal-constraint.md",
+      "role": "Already states a narrower conditional growing window and energy-field independence; corrects the impression that recent independence was wholly new to the project."
+    }
+  ],
+  "scope": "Source claims were inspected at the listed versions. Search did not establish an independent correction to CJN7; absence of a found repair is not a proof no repair exists. No original proof/source file is deleted or rewritten."
+}

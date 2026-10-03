@@ -16,6 +16,18 @@ Continue the fixed-model problem in [input/problem.md](input/problem.md): constr
 
 Read predecessor results as candidate inputs. Identify every reused hypothesis and independently check any lemma on which a new theorem depends. Do not treat earlier review counts as proofs. Distinguish exact algebra, finite tests, conditional deductions, and results for the actual critical lattice. Record failed routes with their scope. Do not claim independent-agent review unless an independent agent actually performed it.
 
-## Entry points
+## Mandatory reading order and current source alert
 
-[README.md](README.md) gives orientation; [output/status.md](output/status.md) records the current result and open obligations. `work/` contains full derivations, and `checks/` contains executable finite checks.
+Read this entry, [the generated current status](output/status.md), and the chosen route's proof/dependencies before continuing. Use [the complete catalogue](CATALOG.md) to locate preserved material; the most recent commit is not automatically the highest-priority route.
+
+The [2026-10-04 reassessment](work/reassessment-2026-10-04.md) found that a predecessor warning about CJN's coupling-monotonicity proof had been lost during continuation. Auxiliary inequality (43) has a checked counterexample; Theorem 1 (7) itself is not refuted. Treat imports of the latter as explicit hypotheses unless a separately checked proof repair is recorded. Alternating cumulant signs are a different input. The [current-Hessian repair](work/cjn-free-response-repair.md) recovers the finite sparse-response bound without the disputed monotonicity, but does not recover arbitrary original-to-weakened defect domination.
+
+## Continuing and maintaining the unit
+
+[research-plan.json](input/research-plan.json) holds the live obligation, route and declared-dependency decisions; the status page is generated from it. Every new claim must identify the original obligation it advances, its hypotheses and its exact proof/source dependencies. A conditional consequence of small fourth defect is not a positive critical defect. Inspect older source audits before reusing a theorem or claiming a result is new to this project.
+
+Preserve existing proof, source, checker and report paths and bytes unless a specifically justified correction is required; distinguish historical assertion text from current status through the overlay. Add a focused derivation with its limitations rather than automatically creating another ledger/review package. A catalogue entry is not a certification. The consistency checker validates declared metadata and links, not mathematical truth or undeclared dependencies.
+
+Run `uv run --offline python checks/check_research_consistency.py` in a full checkout. After changing the plan or adding material, use its `--write` option and review the generated status/catalogue diff. In a partial connector workspace only, use the explicit `--snapshot input/archive-inventory-2026-10-04.json` mode; that mode checks known paths and does not claim to have read unmaterialized historical files. Run the relevant mathematical checks separately.
+
+Keep at most one active route and one genuinely different challenger. After two auxiliary-only batches, reassess against the named original obstruction. Thermal-window refinements are currently parked pending a calibrated nonvanishing response mechanism. The next route is an audited, same-source native-current meeting lower-bound problem, as specified in the plan; no new positive critical estimate is asserted.

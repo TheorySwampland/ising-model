@@ -1,0 +1,360 @@
+{
+  "schema_version": 1,
+  "review_date": "2026-10-04",
+  "baseline": "1840897ac3b1bbfa3254aeeddf0844a6f51a7b25",
+  "purpose": "One live decision and dependency overlay. Historical proofs, source records and reports remain byte-preserved. A catalogue entry is not mathematical certification.",
+  "authoritative_problem": "input/problem.md",
+  "audit": "work/reassessment-2026-10-04.md",
+  "source_record": "input/sources/reassessment-2026-10-04.json",
+  "obligations": [
+    {
+      "id": "O1",
+      "goal": "A fixed pure power and one normalization constant, with 1/2 < Delta_sigma < 1",
+      "status": "open",
+      "gap": "Selected scales and chi_N normalization do not prove regular variation, remove slow factors, or establish the strict exponent."
+    },
+    {
+      "id": "O2",
+      "goal": "Full S′(R^3) convergence without subsequences and all Schwartz mixed moments",
+      "status": "open",
+      "gap": "Inherited nonzero subsequential constructions are candidate inputs; a unique full limit has not been established here."
+    },
+    {
+      "id": "O3",
+      "goal": "Non-Gaussianity of the specified limiting field",
+      "status": "open",
+      "gap": "No volume-uniform positive fourth defect or equivalent native meeting lower bound on the prescribed critical lattice has been proved."
+    },
+    {
+      "id": "O4",
+      "goal": "All required OS axioms, Euclidean invariance and clustering for the final field",
+      "status": "open",
+      "gap": "Finite reflection positivity and inherited conditional/tangent results do not discharge the full conjunction at the requested normalization."
+    },
+    {
+      "id": "O5",
+      "goal": "Smooth separated n-point functions, normalized S2 and covariance under every permitted Moebius map",
+      "status": "open",
+      "gap": "No special conformal covariance or full separated hierarchy for the final field has been established."
+    }
+  ],
+  "sources": [
+    {
+      "id": "CJN43",
+      "status": "refuted_auxiliary",
+      "statement": "CJN v2 Proposition 2, constrained partition inequality (43)",
+      "evidence": [
+        "work/reassessment-2026-10-04.md",
+        "output/cjn-free-repair-checks.json"
+      ],
+      "note": "The 2187-assignment witness violates this auxiliary assertion. This is NOT a counterexample to CJN Theorem 1."
+    },
+    {
+      "id": "CJN7",
+      "status": "proof_gap",
+      "statement": "Coupling monotonicity of signed even Ursell functions, CJN Theorem 1 (7)",
+      "evidence": [
+        "../critical-3d-ising-conformal-limit/work/cumulant-monotonicity-audit.md",
+        "input/sources/reassessment-2026-10-04.json"
+      ],
+      "note": "Primary Appendix A identifies a flaw in the cited proof. No independent repair was verified in this reassessment. Use only as an explicit hypothesis, not as a refuted theorem."
+    },
+    {
+      "id": "SIGNS",
+      "status": "established_input",
+      "statement": "Zero-field alternating Ursell SIGNS (Shlosman), including -kappa4>=0 and kappa6>=0",
+      "evidence": [
+        "input/sources/reassessment-2026-10-04.json"
+      ],
+      "note": "Separate from coupling monotonicity. The present objection does not invalidate this input; the all-order theorem is cited, not proved by finite tests."
+    },
+    {
+      "id": "CURRENT",
+      "status": "established_input",
+      "statement": "Finite GKS, Lebowitz and random-current switching/component identities",
+      "evidence": [
+        "work/source-cluster-collision.md",
+        "input/sources/source-cluster-collision.json"
+      ],
+      "note": "Only finite-graph identities are used in the repaired calculation, not a four-dimensional limiting theorem."
+    }
+  ],
+  "claims": [
+    {
+      "id": "CURRENT_HESSIAN",
+      "title": "Eight-chain mixed Hessian upper bound, with constant 2 after source contraction",
+      "status": "rechecked",
+      "requires": [
+        "CURRENT"
+      ],
+      "proofs": [
+        "work/cjn-free-response-repair.md",
+        "../critical-3d-ising-conformal-limit/work/current-hessian-bound.md"
+      ],
+      "note": "The predecessor already contained this repair. The new note reconstructs the component proof and checks the marked-edge occupation identity independently."
+    },
+    {
+      "id": "SPARSE_BOUND",
+      "title": "All-probability sparse-bond minorant, including constant 16",
+      "status": "repaired",
+      "requires": [
+        "CURRENT_HESSIAN"
+      ],
+      "proofs": [
+        "work/sparse-bond-response.md",
+        "work/cjn-free-response-repair.md"
+      ],
+      "note": "Replace only the CJN-based Hessian argument in the old proof. Its finite conclusion and constants survive without CJN7; the old source attribution is historical."
+    },
+    {
+      "id": "ADAPTIVE_RATE",
+      "title": "Clipped-selector adaptive thermal-rate square bound",
+      "status": "rechecked",
+      "requires": [
+        "CURRENT_HESSIAN"
+      ],
+      "proofs": [
+        "../critical-3d-ising-conformal-limit/work/thermal-stability.md",
+        "work/cjn-free-response-repair.md"
+      ],
+      "note": "Instantaneous rate bound only. Original-to-weakened defect domination is not supplied."
+    },
+    {
+      "id": "RAW_MONOTONICITY",
+      "title": "Raw D4 domination after weakening/deletion and the monotone square budget",
+      "status": "conditional",
+      "requires": [
+        "CJN7"
+      ],
+      "proofs": [
+        "work/ursell-monotonicity-domain-control.md",
+        "work/finite-bond-resummation.md"
+      ],
+      "note": "Exact one-edge Gibbs reweighting and the algebraic D4(V) parabola remain valid; their monotone lower/square-budget conclusion needs the disputed input."
+    },
+    {
+      "id": "DELETION_LINEAR",
+      "title": "Linear-in-number many-source deletion budgets",
+      "status": "conditional",
+      "requires": [
+        "RAW_MONOTONICITY"
+      ],
+      "proofs": [
+        "work/many-source-deletions.md"
+      ],
+      "note": "Single-cluster deletion identities and earlier nonmonotone continuity estimates are not refuted."
+    },
+    {
+      "id": "WEAKENING_WINDOW",
+      "title": "Original-D4-controlled complete weakening and its growing window",
+      "status": "conditional",
+      "requires": [
+        "SPARSE_BOUND",
+        "RAW_MONOTONICITY"
+      ],
+      "proofs": [
+        "work/thermal-response-metric.md"
+      ],
+      "note": "The instantaneous weighted response bound is repaired; integration using D4(K-theta h)<=D4(K) still needs CJN7."
+    },
+    {
+      "id": "ENERGY_INDEPENDENCE",
+      "title": "The recent finite-tilt route to full energy/spin independence",
+      "status": "conditional",
+      "requires": [
+        "RAW_MONOTONICITY",
+        "SPARSE_BOUND"
+      ],
+      "proofs": [
+        "work/weak-thermal-tilt-independence.md"
+      ],
+      "note": "Its energy exponential estimates and FK curvature facts have separate valid arguments. A narrower predecessor Coulomb/Holder route already proves an analogous conditional independence statement; it has not been fully re-audited here."
+    },
+    {
+      "id": "STRENGTHENING_UPPER",
+      "title": "Upper fourth-tensor resolvent transport under strengthening",
+      "status": "retained",
+      "requires": [
+        "SIGNS"
+      ],
+      "proofs": [
+        "work/ursell-resolvent-strengthening.md"
+      ],
+      "note": "Upper bounds in (6)-(7) use signs, not CJN7. The LOWER assertion D0<=Dt in (9) is excluded from this retained claim."
+    },
+    {
+      "id": "POSITIVE_BOOTSTRAPS",
+      "title": "Positive-strengthening parts of the transitive and nonuniform bootstraps",
+      "status": "dependency_repaired",
+      "requires": [
+        "SPARSE_BOUND",
+        "SIGNS"
+      ],
+      "proofs": [
+        "work/transitive-thermal-bootstrap.md",
+        "work/nonuniform-thermal-bootstrap.md",
+        "work/free-state-local-thermal-window.md"
+      ],
+      "note": "The positive differential/barrier argument is unaffected after the Hessian repair; use U>=0 and Uiiii=2 for the onsite bound. Model growth/platform/small-defect assumptions remain explicit. This does NOT retain their signed/weakening add-ons."
+    },
+    {
+      "id": "SIGNED_WINDOWS",
+      "title": "Signed sandwiches and free-state two-sided windows as written",
+      "status": "conditional",
+      "requires": [
+        "WEAKENING_WINDOW",
+        "RAW_MONOTONICITY",
+        "STRENGTHENING_UPPER"
+      ],
+      "proofs": [
+        "work/signed-thermal-neighbourhood.md",
+        "work/transitive-thermal-bootstrap.md",
+        "work/nonuniform-thermal-bootstrap.md",
+        "work/free-state-local-thermal-window.md"
+      ],
+      "note": "The strengthened upper model is controlled; disputed raw domination and the lower-model weakening proof cannot be smuggled back into the signed result."
+    },
+    {
+      "id": "ODD_CORES",
+      "title": "Same-source odd-core/physical-meeting comparison and positive cut allocation",
+      "status": "historical_not_reaudited",
+      "requires": [
+        "CURRENT"
+      ],
+      "proofs": [
+        "work/parity-core-source-comparison.md",
+        "work/optimal-cut-allocation.md"
+      ],
+      "note": "A direct candidate route to O3, with complete source averaging required. No new positive critical meeting estimate is claimed, and the complete proof is not re-certified by this audit."
+    },
+    {
+      "id": "SCALE_SELECTION",
+      "title": "Selected susceptibility scales and nondegenerate smooth source ratio",
+      "status": "historical_not_reaudited",
+      "requires": [
+        "CURRENT"
+      ],
+      "proofs": [
+        "work/selected-bubble-source-scales.md",
+        "work/overlap-operator-tangent.md"
+      ],
+      "note": "Retain strict inner-growth and separated-convergence assumptions; they are not consequences of a source-ratio computation."
+    },
+    {
+      "id": "CURVATURE",
+      "title": "Source-specific FK scalar convex-order/curvature kernel",
+      "status": "retained",
+      "requires": [
+        "CURRENT"
+      ],
+      "proofs": [
+        "work/thermal-curvature-kernel.md"
+      ],
+      "note": "No CJN7 input. Retained at dependency level; its entire historical suite was not rerun in this reassessment."
+    }
+  ],
+  "routes": [
+    {
+      "id": "R1",
+      "name": "Dependency repair and observable calibration",
+      "state": "completed_this_batch",
+      "targets": [
+        "O3"
+      ],
+      "entry": [
+        "work/reassessment-2026-10-04.md",
+        "work/cjn-free-response-repair.md"
+      ],
+      "next": "This batch closes the checked Hessian dependency and reproduces the auxiliary counterexample. Next imports must pass this source overlay; do not reconstruct another thermal window first.",
+      "exit": "A repaired proof must remove CJN7 rather than hide it in an intermediate raw-defect comparison. Calibration must state the physical normalization and non-Gaussian comparison case."
+    },
+    {
+      "id": "R2",
+      "name": "Native current geometry / positive fourth defect",
+      "state": "next",
+      "targets": [
+        "O3"
+      ],
+      "entry": [
+        "work/parity-core-source-comparison.md",
+        "work/optimal-cut-allocation.md",
+        "work/source-cluster-collision.md"
+      ],
+      "next": "Audit the full same-source odd-core comparison, then isolate ONE source-averaged Z^3 contact/meeting lower-bound lemma with all-scale or subsequence quantifiers stated. Finite identities alone are not a completion criterion.",
+      "exit": "Advance only by proving a lattice-specific lower estimate, falsifying a proposed sufficient premise, or showing a genuinely reduced obligation. Stop relabeling an equivalent meeting probability as progress."
+    },
+    {
+      "id": "R3",
+      "name": "Scale normalization, uniqueness and conformal covariance",
+      "state": "separate_open",
+      "targets": [
+        "O1",
+        "O2",
+        "O4",
+        "O5"
+      ],
+      "entry": [
+        "input/problem.md",
+        "../critical-3d-ising-conformal-limit/README.md",
+        "work/selected-bubble-source-scales.md"
+      ],
+      "next": "Before a new claim, reconstruct the inherited theorem dependency from its original proof and source warnings. Track pure-power normalization, full uniqueness and special conformal covariance separately from non-Gaussianity.",
+      "exit": "An implication or an inherited tangent theorem must not be relabeled as a fixed-power, full-sequence construction."
+    },
+    {
+      "id": "R4",
+      "name": "General thermal-window extensions",
+      "state": "parked",
+      "targets": [
+        "O3"
+      ],
+      "entry": [
+        "work/nonuniform-thermal-bootstrap.md",
+        "work/ursell-resolvent-strengthening.md",
+        "work/weak-thermal-tilt-independence.md"
+      ],
+      "next": "Retain the toolkit; do not prioritize further window enlargement or constant improvements without a nontrivial, correctly normalized physical response mechanism and an audited dependency chain.",
+      "exit": "Reopen when a critical response lower bound, justified lattice energy/operator matching, or a proof-independent replacement for a quarantined step materially changes the O3 bottleneck."
+    },
+    {
+      "id": "R5",
+      "name": "Full posterior information and random deleted boundary response",
+      "state": "parked",
+      "targets": [
+        "O3"
+      ],
+      "entry": [
+        "work/common-posterior-bochner.md",
+        "work/binary-channel-ledger.md",
+        "work/source-occupation-resolvent.md",
+        "work/boundary-prediction-and-screening.md"
+      ],
+      "next": "Retain exact identities and domain warnings. Reopen only for a new full microscopic information-transfer or boundary-absorption estimate on the actual lattice.",
+      "exit": "Low-degree tests, weak occupation convergence and a Gaussian auxiliary calculation do not imply microscopic information or absorbing-domain convergence."
+    }
+  ],
+  "operation": [
+    "Read ENTRY -> output/status -> the selected route proof and its primary inputs. Latest commit is not a research priority rule.",
+    "Record assumptions, proof dependencies, supported conclusion, and exact connection to an original obligation before accepting a result.",
+    "Preserve all historical proof, source, checker and report bytes. Correct status by this explicit overlay; a new replacement proof must point to the affected sections.",
+    "Keep one active route and at most one bounded challenger. Reassess after two batches that only extend auxiliary bounds without changing a decisive missing premise.",
+    "Update an existing route record for small steps. Do not add a separate continuation, review and ledger for every lemma by default.",
+    "A reproducible finite check validates that check, not a universal external theorem. Distinguish self-review, external source checking and an actually independent proof review."
+  ],
+  "coverage": "Selective audit of the affected recent dependency chains and next-route candidates. Items in the complete catalogue but absent here remain historical, not newly certified. Mathematical scaling premises remain in the linked proofs.",
+  "managed_files": [
+    "ENTRY.md",
+    "README.md",
+    "CATALOG.md",
+    "input/archive-inventory-2026-10-04.json",
+    "input/research-plan.json",
+    "input/sources/reassessment-2026-10-04.json",
+    "output/status.md",
+    "output/cjn-free-repair-checks.json",
+    "output/research-consistency-checks.json",
+    "checks/check_cjn_free_repair.py",
+    "checks/check_research_consistency.py",
+    "work/reassessment-2026-10-04.md",
+    "work/cjn-free-response-repair.md"
+  ]
+}

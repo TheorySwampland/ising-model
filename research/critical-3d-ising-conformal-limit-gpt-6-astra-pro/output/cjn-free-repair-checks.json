@@ -1,0 +1,106 @@
+{
+  "all_checks_passed": true,
+  "arithmetic": "Integer/Fraction only; no Ursell coupling-monotonicity premise in the repaired checks.",
+  "baseline": "1840897ac3b1bbfa3254aeeddf0844a6f51a7b25",
+  "counterexample": {
+    "claim_refuted": "CJN v2 Proposition 2 (43), NOT Theorem 1 (7)",
+    "constrained_R": 1,
+    "constrained_counts": [
+      1,
+      0
+    ],
+    "predicted_signed_quantity": -1,
+    "unconstrained_R": -2,
+    "unconstrained_counts": [
+      1,
+      3
+    ],
+    "unique_witness": {
+      "edge_colors": [
+        0,
+        0,
+        0,
+        2,
+        2,
+        2,
+        2
+      ],
+      "number_of_marked_blocks": 1
+    }
+  },
+  "counts": {
+    "adaptive_certificates": 13,
+    "auxiliary_assignments": 2187,
+    "indexed_hessian_checks": 1803,
+    "occupation_identities": 409,
+    "repaired_sparse_checks": 35,
+    "source_hessian_checks": 100,
+    "spin_configurations": 116,
+    "untruncated_current_states": 1119
+  },
+  "examples": [
+    {
+      "D4": "86",
+      "edges": 1,
+      "name": "edge",
+      "source_variance": "7",
+      "vertices": 2
+    },
+    {
+      "D4": "146/3",
+      "edges": 2,
+      "name": "path",
+      "source_variance": "17/3",
+      "vertices": 3
+    },
+    {
+      "D4": "2274/49",
+      "edges": 3,
+      "name": "triangle",
+      "source_variance": "39/7",
+      "vertices": 3
+    },
+    {
+      "D4": "62996/289",
+      "edges": 4,
+      "name": "square",
+      "source_variance": "194/17",
+      "vertices": 4
+    },
+    {
+      "D4": "108128/1681",
+      "edges": 5,
+      "name": "square_leaf",
+      "source_variance": "308/41",
+      "vertices": 5
+    },
+    {
+      "D4": "6112/27",
+      "edges": 6,
+      "name": "tetrahedron",
+      "source_variance": "104/9",
+      "vertices": 4
+    },
+    {
+      "D4": "35/4",
+      "edges": 3,
+      "name": "disconnected_hidden",
+      "source_variance": "5/2",
+      "vertices": 5
+    }
+  ],
+  "limitations": [
+    "The auxiliary counterexample does not refute CJN Theorem 1.",
+    "Finite Hessian checks supplement the component/switching proof, not replace it.",
+    "No critical non-Gaussianity, asymptotic response lower bound or CFT construction is certified."
+  ],
+  "script_sha256": "28d3a0431d9432a9171012ea908083599248fe8aa0a53dbdb7bf1ef1595dbb21",
+  "thermal_scale_diagnostic": {
+    "energy_dimension": "2207227/1562500",
+    "old_response_power": "-94081917/250000000",
+    "scope": "Algebra conditional on a lattice-to-CFT operator matching, not a lattice theorem; published bootstrap central values only.",
+    "spin_dimension": "259074403/500000000",
+    "susceptibility_power": "490925597/250000000",
+    "thermal_rg_power": "2480273/1562500"
+  }
+}
