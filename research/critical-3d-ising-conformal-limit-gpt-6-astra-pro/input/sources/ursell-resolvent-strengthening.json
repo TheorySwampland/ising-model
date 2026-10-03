@@ -1,0 +1,54 @@
+{
+  "research_date": "2026-10-04",
+  "baseline": "ce75b4a2e564ed3418db4fb697d3c01a65d4726d",
+  "primary_inputs": [
+    {
+      "authors": [
+        "Federico Camia",
+        "Jianping Jiang",
+        "Charles M. Newman"
+      ],
+      "title": "Monotonicity of Ursell functions in the Ising model",
+      "url": "https://arxiv.org/html/2207.12247v2",
+      "used": [
+        "Equation (6): alternating zero-field Ursell signs, attributed to Shlosman; k=2,3 used, all labels may repeat.",
+        "Theorem 1, equation (7): raw fourth-Ursell monotonicity; used for signed coupling sandwiches and induced deletion."
+      ],
+      "scope": "Finite zero-field ferromagnetic pair interactions; no mixed fields or non-pair overlap law. The general theorem is an attributed input."
+    },
+    {
+      "authors": [
+        "Yucheng Liu",
+        "Romain Panis",
+        "Gordon Slade"
+      ],
+      "title": "The torus plateau for the high-dimensional Ising model",
+      "url": "https://arxiv.org/html/2405.17353v2",
+      "used": [
+        "Appendix B: origin of the dilution strategy in the inherited sparse-bond theorem."
+      ],
+      "scope": "Only the finite dilution strategy is inherited. Its high-dimensional torus conclusions are not applied to dimension three."
+    }
+  ],
+  "rechecked_internal_inputs": [
+    {
+      "path": "work/sparse-bond-response.md",
+      "role": "All-probability sparse-response inequality; original checker rerun byte-identically."
+    },
+    {
+      "path": "work/thermal-response-metric.md",
+      "role": "Complete monotone-weakening bound; original checker rerun byte-identically."
+    },
+    {
+      "path": "work/thermal-curvature-kernel.md",
+      "role": "Source-specific FK coupling under monotone pair-coupling changes; construction retained for gluing. Its original suite is not rerun in this batch."
+    }
+  ],
+  "independently_derived_here": [
+    "Exact second/fourth coupling derivatives with their sixth-cumulant remainder.",
+    "Finite positive-cone Riccati and tensor comparisons, source pullback and Schur bubble bound.",
+    "Signed-box bounds and original-normalized induced-domain extension.",
+    "Elementary Gaussian-convolution first-order Curie-Weiss calculation and aligned-state large-strength guard."
+  ],
+  "evidence": "Written derivations, labeled self-review and exact finite regression; not proof-assistant or independent-agent certification."
+}

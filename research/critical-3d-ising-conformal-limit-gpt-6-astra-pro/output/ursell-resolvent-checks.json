@@ -1,0 +1,270 @@
+{
+  "all_checks_passed": true,
+  "arithmetic": "Integer/Fraction full-spin moments, sixth cumulants, rational resolvents and PSD certificates; actual coupling increments enclosed above by rational atanh bounds.",
+  "baseline": "ce75b4a2e564ed3418db4fb697d3c01a65d4726d",
+  "counts": {
+    "cw_finite_majorants": 15,
+    "cw_first_order_coefficients": 6,
+    "finite_entrywise_covariance_bounds": 136,
+    "finite_tensor_resolvent_bounds": 2884,
+    "induced_domain_amplification_bounds": 84,
+    "outside_radius_guards": 3,
+    "psd_resolvent_bubble_certificates": 30,
+    "riccati_identities": 574,
+    "signed_box_models": 108,
+    "signed_probe_bounds": 216,
+    "sixth_sign_and_derivative_identities": 1632,
+    "spin_configurations": 4854,
+    "transported_source_defect_bounds": 10
+  },
+  "examples": [
+    {
+      "lambda_source": "0",
+      "model": "isolated",
+      "original_D4": "2",
+      "original_V": "1",
+      "signed_cases": 1,
+      "tensor_pulled_D4": "2",
+      "upper_D4": "2"
+    },
+    {
+      "lambda_source": "100/1599",
+      "model": "edge",
+      "original_D4": "86",
+      "original_V": "7",
+      "signed_cases": 2,
+      "tensor_pulled_D4": "194039699434393792921682/1958170852880434725867",
+      "upper_D4": "21478/243"
+    },
+    {
+      "lambda_source": "100/3333",
+      "model": "new_edge",
+      "original_D4": "164/81",
+      "original_V": "10/9",
+      "signed_cases": 1,
+      "tensor_pulled_D4": "199840057988001519880005799840002/99880057985601949856005799880001",
+      "upper_D4": "416027/202500"
+    },
+    {
+      "lambda_source": "1360/4797",
+      "model": "path_hidden",
+      "original_D4": "1685/27",
+      "original_V": "59/9",
+      "signed_cases": 4,
+      "tensor_pulled_D4": "5480152769686828124376246822/98067384654417540901611361",
+      "upper_D4": "2092915804/32019867"
+    },
+    {
+      "lambda_source": "559256/4383925",
+      "model": "triangle",
+      "original_D4": "4788/25",
+      "original_V": "54/5",
+      "signed_cases": 8,
+      "tensor_pulled_D4": "15108239659994110815352921947185257957039869040913415844222908/54735738597931646563393253984228490024284754584938691576915",
+      "upper_D4": "3596187614804/17521022689"
+    },
+    {
+      "lambda_source": "1880/4797",
+      "model": "star",
+      "original_D4": "6178/81",
+      "original_V": "73/9",
+      "signed_cases": 8,
+      "tensor_pulled_D4": "5389460769527030299538910071360/75582187281849472311910820427",
+      "upper_D4": "1425349600610/17363069361"
+    },
+    {
+      "lambda_source": "11840/116727",
+      "model": "square",
+      "original_D4": "458048/5329",
+      "original_V": "592/73",
+      "signed_cases": 16,
+      "tensor_pulled_D4": "1036421390066390079832555785798126172612604090585746752/7987480919763069668057296075740138695598380401404241",
+      "upper_D4": "580352713831700288/6028019755544329"
+    },
+    {
+      "lambda_source": "20/533",
+      "model": "disconnected",
+      "original_D4": "3677/243",
+      "original_V": "89/27",
+      "signed_cases": 4,
+      "tensor_pulled_D4": "403532799605/23085974187",
+      "upper_D4": "55717852/3557763"
+    },
+    {
+      "lambda_source": "7900/21853",
+      "model": "square_leaf",
+      "original_D4": "98193251/544644",
+      "original_V": "8965/738",
+      "signed_cases": 32,
+      "tensor_pulled_D4": "199663633610847079997583186556376259643417083884571332751616001397483872675417/894731511116925566663655724932788009430361281878363989529602451950416387601",
+      "upper_D4": "7225763355941841675113156/35773908133541679411489"
+    },
+    {
+      "lambda_source": "9040/23001",
+      "model": "shared_squares",
+      "original_D4": "680843890/2832489",
+      "original_V": "23531/1683",
+      "signed_cases": 32,
+      "tensor_pulled_D4": "12620701540409450354792645046732561391830978118574136950807319001381505332918604360056110823866163220140948854947963207141826/41513332683793688164678470212092561780739796697247523441841213299775870829563612337932197329119594896763692000361177893841",
+      "upper_D4": "215823817692322455434736883032290/780418320057055905320572790049"
+    }
+  ],
+  "guards": {
+    "covariance_difference_negative_form": "-1/3",
+    "cw_large_strength": [
+      {
+        "D4_lower": "22426973801011873024/386045872677466875",
+        "D4_over_n2": [
+          "999999/500000",
+          "1999999/1000000"
+        ],
+        "n": 16
+      },
+      {
+        "D4_lower": "243263196526253513325449536/1846445441594271061651875",
+        "D4_over_n2": [
+          "999999/500000",
+          "1999999/1000000"
+        ],
+        "n": 24
+      },
+      {
+        "D4_lower": "167598310076975316081440577082233856/715350795894273434303718560266875",
+        "D4_over_n2": [
+          "1999997/1000000",
+          "999999/500000"
+        ],
+        "n": 32
+      }
+    ],
+    "cw_subcritical": [
+      {
+        "beta": "1/4",
+        "n": 2,
+        "n_D_times_gap_limit4": [
+          "978881/1000000",
+          "489441/500000"
+        ]
+      },
+      {
+        "beta": "1/4",
+        "n": 4,
+        "n_D_times_gap_limit4": [
+          "658583/500000",
+          "1317167/1000000"
+        ]
+      },
+      {
+        "beta": "1/4",
+        "n": 8,
+        "n_D_times_gap_limit4": [
+          "396771/250000",
+          "317417/200000"
+        ]
+      },
+      {
+        "beta": "1/4",
+        "n": 16,
+        "n_D_times_gap_limit4": [
+          "884359/500000",
+          "1768719/1000000"
+        ]
+      },
+      {
+        "beta": "1/4",
+        "n": 32,
+        "n_D_times_gap_limit4": [
+          "469203/250000",
+          "1876813/1000000"
+        ]
+      },
+      {
+        "beta": "1/2",
+        "n": 2,
+        "n_D_times_gap_limit4": [
+          "273437/1000000",
+          "136719/500000"
+        ]
+      },
+      {
+        "beta": "1/2",
+        "n": 4,
+        "n_D_times_gap_limit4": [
+          "102991/200000",
+          "128739/250000"
+        ]
+      },
+      {
+        "beta": "1/2",
+        "n": 8,
+        "n_D_times_gap_limit4": [
+          "105021/125000",
+          "840169/1000000"
+        ]
+      },
+      {
+        "beta": "1/2",
+        "n": 16,
+        "n_D_times_gap_limit4": [
+          "297609/250000",
+          "1190437/1000000"
+        ]
+      },
+      {
+        "beta": "1/2",
+        "n": 32,
+        "n_D_times_gap_limit4": [
+          "23326/15625",
+          "298573/200000"
+        ]
+      },
+      {
+        "beta": "3/4",
+        "n": 2,
+        "n_D_times_gap_limit4": [
+          "22827/1000000",
+          "5707/250000"
+        ]
+      },
+      {
+        "beta": "3/4",
+        "n": 4,
+        "n_D_times_gap_limit4": [
+          "29753/500000",
+          "59507/1000000"
+        ]
+      },
+      {
+        "beta": "3/4",
+        "n": 8,
+        "n_D_times_gap_limit4": [
+          "2227/15625",
+          "142529/1000000"
+        ]
+      },
+      {
+        "beta": "3/4",
+        "n": 16,
+        "n_D_times_gap_limit4": [
+          "305251/1000000",
+          "76313/250000"
+        ]
+      },
+      {
+        "beta": "3/4",
+        "n": 32,
+        "n_D_times_gap_limit4": [
+          "568951/1000000",
+          "71119/125000"
+        ]
+      }
+    ],
+    "edge_raw_D4": [
+      "15",
+      "20"
+    ]
+  },
+  "models": 10,
+  "scope": "Finite resolvent/tensor transport and signed-box regression. Published all-size Ursell signs are attributed; no critical lower bound or continuum identification is certified.",
+  "script_sha256": "b6ae87d566438f3c1cdc9eef3a0678a99f932fb1c9b1a90524da69db0d7b2a3b"
+}
