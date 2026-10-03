@@ -1,0 +1,197 @@
+{
+  "all_checks_passed": true,
+  "arithmetic": "Exact Fraction harmonic Dirichlet solves, Bernoulli change of measure, source-parity sums, and independent induced-spin partition recursion.",
+  "baseline": "2b2f569b13b0a804ce06b4d50893c8fb9e0fb477",
+  "counts": {
+    "bernoulli_support_states": 8108,
+    "complete_reliability_identities": 174,
+    "connected_harmonic_cuts": 11857,
+    "disconnected_cut_insertions": 16610,
+    "packing_atoms": 210,
+    "physical_models": 9,
+    "rational_voltage_solves": 10579,
+    "source_parity_pairs": 4679
+  },
+  "cubic_bernoulli_check": {
+    "connection": "2313749729/282429536481",
+    "contact_masses_by_order": [
+      "866510139413917952/106718704935968251665",
+      "880305657576453925456/12165612206585572785055005",
+      "2401768597028420948/6440618227015891474440885",
+      "9878546992/2839885192794214719",
+      "16/847288609443",
+      "1/1412147682405",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0"
+    ],
+    "p": "1/9"
+  },
+  "examples": [
+    {
+      "contact_masses_by_order": [],
+      "delta": "1",
+      "model": "isolated",
+      "parity_core_meeting": "1",
+      "raw_bridge_mean": "0",
+      "singleton_lower_bound": "1"
+    },
+    {
+      "contact_masses_by_order": [
+        "1/18"
+      ],
+      "delta": "5/6",
+      "model": "edge",
+      "parity_core_meeting": "7/9",
+      "raw_bridge_mean": "1/18",
+      "singleton_lower_bound": "5/6"
+    },
+    {
+      "contact_masses_by_order": [
+        "2/289",
+        "0"
+      ],
+      "delta": "219/289",
+      "model": "path_hidden",
+      "parity_core_meeting": "217/289",
+      "raw_bridge_mean": "4/289",
+      "singleton_lower_bound": "219/289"
+    },
+    {
+      "contact_masses_by_order": [
+        "35/486",
+        "0",
+        "0"
+      ],
+      "delta": "115/162",
+      "model": "star",
+      "parity_core_meeting": "155/243",
+      "raw_bridge_mean": "19/243",
+      "singleton_lower_bound": "115/162"
+    },
+    {
+      "contact_masses_by_order": [
+        "167/3645",
+        "61/36450",
+        "0"
+      ],
+      "delta": "133/162",
+      "model": "triangle",
+      "parity_core_meeting": "4699/6075",
+      "raw_bridge_mean": "1729/36450",
+      "singleton_lower_bound": "14932/18225"
+    },
+    {
+      "contact_masses_by_order": [
+        "153/3200",
+        "99/102400",
+        "0",
+        "0"
+      ],
+      "delta": "503/800",
+      "model": "square",
+      "parity_core_meeting": "59389/102400",
+      "raw_bridge_mean": "33/640",
+      "singleton_lower_bound": "12857/20480"
+    },
+    {
+      "contact_masses_by_order": [
+        "2423987/66407320",
+        "18173/66407320",
+        "0",
+        "0",
+        "0"
+      ],
+      "delta": "145403/237169",
+      "model": "square_leaf",
+      "parity_core_meeting": "136681/237169",
+      "raw_bridge_mean": "9984/237169",
+      "singleton_lower_bound": "40694667/66407320"
+    },
+    {
+      "contact_masses_by_order": [
+        "883611997/23019448320",
+        "449815747/598505656320",
+        "1156327/199501885440",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "delta": "23339/40368",
+      "model": "shared_squares",
+      "parity_core_meeting": "928379/1722368",
+      "raw_bridge_mean": "377291/8719488",
+      "singleton_lower_bound": "3322849333/5754862080"
+    },
+    {
+      "contact_masses_by_order": [
+        "1/32",
+        "0",
+        "0"
+      ],
+      "delta": "11/16",
+      "model": "disconnected_zero",
+      "parity_core_meeting": "21/32",
+      "raw_bridge_mean": "1/32",
+      "singleton_lower_bound": "11/16"
+    }
+  ],
+  "metric_comparisons": [
+    {
+      "connection": "19/256",
+      "higher_contacts": "1/448",
+      "single_contact": "129/1792",
+      "tail_resistance": "1/2"
+    },
+    {
+      "connection": "19/256",
+      "higher_contacts": "1/640",
+      "single_contact": "93/1280",
+      "tail_resistance": "1"
+    },
+    {
+      "connection": "19/256",
+      "higher_contacts": "1/1792",
+      "single_contact": "33/448",
+      "tail_resistance": "4"
+    }
+  ],
+  "path_guard": [
+    {
+      "electrically_normalized_connection_mass": "1/4",
+      "length": 1,
+      "raw_conditional_bridge_count": 1
+    },
+    {
+      "electrically_normalized_connection_mass": "1/16",
+      "length": 2,
+      "raw_conditional_bridge_count": 2
+    },
+    {
+      "electrically_normalized_connection_mass": "1/256",
+      "length": 4,
+      "raw_conditional_bridge_count": 4
+    },
+    {
+      "electrically_normalized_connection_mass": "1/65536",
+      "length": 8,
+      "raw_conditional_bridge_count": 8
+    },
+    {
+      "electrically_normalized_connection_mass": "1/4294967296",
+      "length": 16,
+      "raw_conditional_bridge_count": 16
+    },
+    {
+      "electrically_normalized_connection_mass": "1/18446744073709551616",
+      "length": 32,
+      "raw_conditional_bridge_count": 32
+    }
+  ],
+  "scope": "Finite positive cut expansion and lower bounds, not a critical lower bound or a conformal-limit proof.",
+  "script_sha256": "b5bc295ba593bb4afcddbd68b4cf15a9d35ddb68844432e6a83254ec81c93a3c"
+}

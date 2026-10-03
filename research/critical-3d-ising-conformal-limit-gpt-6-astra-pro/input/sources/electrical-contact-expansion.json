@@ -1,0 +1,31 @@
+{
+  "research_date": "2026-10-04",
+  "read_baseline": "2b2f569b13b0a804ce06b4d50893c8fb9e0fb477",
+  "primary_inputs": [
+    {
+      "authors": "Michael Aizenman and Hugo Duminil-Copin",
+      "url": "https://arxiv.org/html/1912.07973v4",
+      "location": "Section 3.1 and equation (3.11)",
+      "use": "Finite current conventions and physical four-Ursell meeting identity. Equation (3.11) read directly in this batch; the four-dimensional limit is not used."
+    },
+    {
+      "authors": "Peter G. Doyle and J. Laurie Snell",
+      "url": "https://arxiv.org/abs/math/0001057",
+      "use": "Attribution for classical finite harmonic-voltage/effective-resistance conventions. Abstract metadata checked; all network facts needed for the new proof are explicitly derived in the note, not claimed checked against a full book reading."
+    }
+  ],
+  "retained_local_inputs": [
+    "work/even-bridge-contact.md",
+    "work/frozen-parity-connection-flow.md",
+    "work/sequential-source-packing.md"
+  ],
+  "independently_rederived": [
+    "conditional union decoration probability tanh^2 K from even current edge sums",
+    "connectedness of harmonic sublevel and superlevel sets",
+    "positive cut insertion identity",
+    "single-edge series-resistance normalization",
+    "finite source/induced-spin partition normalization"
+  ],
+  "scope": "Finite network/current results. No critical electrical-contact estimate or conformal limit is proved.",
+  "novelty": "No literature-wide novelty claim."
+}

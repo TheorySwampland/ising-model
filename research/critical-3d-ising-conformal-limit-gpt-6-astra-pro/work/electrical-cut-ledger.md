@@ -1,0 +1,13 @@
+# Electrical contact and positive harmonic-cut batch
+
+Research date: 2026-10-04. Read remote main: `2b2f569b13b0a804ce06b4d50893c8fb9e0fb477`. The predecessor and every repository-level file remain read-only.
+
+The initial target was the source-averaged bridge multiplicity left by the even-bridge batch. No uniform critical bound for that count was obtained. Instead, a connected support is allocated one unit of mass across harmonic-voltage cuts. A single bridge gets its share of series resistance; this removes the long-path multiplicity loss without asserting a bound on the count. Allowing larger level cuts gives an exact positive expansion, including configurations connected through cycles and having no separating bridge.
+
+The general finite-network proof is self-contained in `harmonic-cut-expansion.md`. `electrical-source-contact.md` applies it to the complete physical endpoint/parity mixture, derives a lower bound from every finite cut order, and gives explicit access-resistance and finite-decoration-neighborhood criteria. The resulting critical task is a native marked-parity contact estimate. The existing weak occupation, Gaussian-candidate and microscopic boundary limitations are retained.
+
+The standalone checker uses exact rational Dirichlet solves, connected-side level cuts, disconnected-side subset insertions, direct spin moments and an independent induced-spin partition recursion. A square displays its positive two-edge correction; a cubic Bernoulli cell has positive cut orders through six; unequal metrics change only truncations. The physical source mixtures retain repeated marks, hidden sources and zero couplings. The final script is rerun and its report byte-compared, then the published bytes are to be replayed in a clean directory. No old suite is retrospectively certified.
+
+Ordinary git transport was attempted and failed DNS resolution. Authenticated Git-data writes are exposed, so publication uses one coherent main-branch batch with a non-force update, subject to a fresh head check. No temporary branch or Actions computation is used. A successful ref update, unchanged predecessor tree, authorized diff and published file hashes must be checked after publication. No explicit plugin-cache deletion is claimed.
+
+This batch supplies a new finite representation and useful lower comparators, not a positive critical fourth-defect theorem. Pure-power normalization, full spin-field uniqueness and special conformal covariance remain independent unfinished obligations. The general current identity and classical network conventions are attributed; no literature-wide novelty, independent-agent or proof-assistant claim is made.
