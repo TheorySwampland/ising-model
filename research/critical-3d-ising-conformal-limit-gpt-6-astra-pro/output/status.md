@@ -2,70 +2,58 @@
 
 Updated 2026-10-03. The [fixed critical-lattice target](../input/problem.md) remains unresolved. Pure-power normalization, unique full field convergence, non-Gaussianity and special conformal covariance have not been proved for the specified model. Auxiliary theorems do not settle this conjunction.
 
-## Latest: extensive overlapping cycles without an extensive loop cost
+## Latest: one common posterior replaces pairwise worst-field envelopes
 
-The [replica-sign quotient theorem](../work/bag-tree-replica-quotient.md) applies when the original vertices are partitioned into disjoint bags whose interbag graph is a forest. Multiple microscopic edges may cross each interface; bags can contain arbitrary cycles. Summing one joint replica orientation per bag gives the exact finite-state law
-
-\[
- \pi_h(y)\propto\prod_a A_a(y_a)\prod_{ab}\cosh J_{ab}(y_a,y_b),
- \qquad |J_{ab}|\le2k_{ab},\quad k_{ab}=\sum_{e\text{ across }ab}K_e.
-\]
-
-It holds under arbitrary real overlap fields, including fields on hidden vertices. Positive-kernel contraction gives the entrywise covariance envelope
+The [common-posterior theorem](../work/common-posterior-bochner.md) holds for ANY sign-vector input observed through independent binary channels of squared reliabilities q_i<1. Let p be the complete output law, Sigma(u)=Cov(X|U=u), g_i=partial_i f the signed bit derivative, D=diag(sqrt(q_i)/(1-q_i)), and R=diag(1/(1-q_i)). The exact identity is
 
 \[
- |\operatorname{Cov}_h(X_i,X_j)|\le L_{ij},\qquad
- L_{ij}=\prod_{ab\in P(a(i),a(j))}\tanh^2 k_{ab},
+ \|Af\|_{L^2(p)}^2
+ =\mathbb E_p[g^{\mathsf T}(R-D\Sigma(U)D)g]
+   +\sum_{i\ne j}\mathbb E_p(\partial_i\partial_j f)^2.
 \]
 
-with value one inside a bag and zero between components. This is an exact quotient plus a proved inequality, not a spanning-tree approximation or an observation of the hidden signs. Singleton bags recover the forest envelope G(i,j)^2 directly; wider bags can give a larger envelope.
+A is the nonnegative arithmetic-conductance operator from the binary information flow. The proof converts each punctured pair by a two-bit determinant identity, then combines its diagonal contribution exactly. All entries of Sigma come from the SAME full posterior at the SAME output. The identity does not require Ising, FKG, positive covariance entries, or inversion symmetry.
 
-For independent binary observations with squared reliabilities q_i, the [gap application](../work/strip-binary-even-gap.md) combines this envelope with the complete two-fiber Bochner theorem. Writing
+If the first term is at least rho E_p(f) for every function f, rho>0, the full gap is at least rho. If p is inversion-symmetric, the complete even gap is at least 2rho. A pointwise matrix bound is sufficient, but not necessary. In particular a bound
 
 \[
- \mathfrak L_D(q)=\|\operatorname{diag}(\sqrt q)L_D\operatorname{diag}(\sqrt q)\|,
- \quad\epsilon_q=\mathfrak L_D(q)/(1-\sqrt{q_*})^3,
+ \max_u\|\operatorname{diag}(\sqrt q)\Sigma(u)\operatorname{diag}(\sqrt q)\|\le\kappa
 \]
 
-it gives full gap at least 1-epsilon_q and complete even gap at least 2(1-epsilon_q). In particular mathfrak L_D(q)<=1/9 gives even gap at least 5/4. The weighted envelope compresses exactly to the bag kernel with each bag weighted by the SUM of its observed q_i. Hidden bags still contribute their path factors.
+gives rho=min_i (1-q_i-kappa)/(1-q_i)^2. This is a simultaneous OPERATOR covariance condition, not the norm of an entrywise field supremum. It is obtained by a new exact identity rather than an invalid interchange in the older Bochner estimate.
 
-For a path of bags with size at most w and total interface coupling at most k, the unweighted envelope norm is at most mathfrak B=w cosh(2k), independently of length or internal coupling strengths. On the homogeneous TWO-ROW LADDER at tanh K=1/3, mathfrak B=17/4 and q=1/64 gives
+For a homogeneous channel and ||Sigma(u)||<=L at every output, the even gap is at least 2[1/(1-q)-qL/(1-q)^2] when the bracket is positive. A direct averaged-gradient bound can be weaker still. The elementary law E Sigma<=Cov(X) does not suffice: the random gradient depends on U.
 
-\[
- \boxed{\lambda_{\rm ev}^{\rm bin}\ge618/343>1\quad\text{at every length}.}
-\]
+## Verified applications and a guard
 
-This graph contains successively edge-sharing squares in one growing biconnected component. Its previous global loop polynomial has an exponentially growing lower bound in length. The new estimate therefore removes a genuine extensive-loop penalty, rather than just treating a larger fixed core. Any square-integrable target with even conditional mean also obeys the complete-information bound I_H(q)<=81 exp(3/4)(q mathfrak B)^2 Var(H) for q mathfrak B<=1/9. This normalization is not the stronger source-profile factor B sum F_i^4.
+The previously proved forest envelope C=G circ G and tree-partition envelope L supply the new criterion. For their respective weighted envelope norm lambda<=1/4, the full gap is at least 3/4 and the COMPLETE even gap at least 3/2. This enlarges the older envelope-based window lambda<=1/9 with gap 5/4. For homogeneous strength, complete even-target information is now bounded by 16 exp(1/2)(q B_env)^2 Var(H) at q B_env<=1/4. Its normalization remains B_env^2 Var(H), not the stronger B sum F_i^4 source profile.
 
-## Exact limitation: separator width and the critical bulk scale
+The [all-length two-row ladder](../work/strip-binary-even-gap.md) at tanh K=1/3 has envelope capacity 17/4. The sharper identity improves its q=1/64 gap lower bound from 618/343 to 7520/3969, with no length or cycle-count loss. The old results remain true and their proofs are unchanged.
 
-The capacity w cosh(2wK) is optimal as a uniform covariance bound for longitudinal matching edges at K when internal bag couplings may become arbitrarily strong: their locking limit gives collective column spins at coupling wK. This is an inhomogeneous auxiliary sharpness statement, not a statement about homogeneous critical couplings.
+For the free cubic cell {0,1}^3, all twelve edges at tanh K=1/3 and all eight overlaps observed at q=1/16, exact evaluation of all 256 posterior matrices yields an even gap greater than 943/500. Its old global loop factor is 1045024/390625>2, making that earlier particular lower bound less than one even as q tends to zero. The new certificate is finite, not an extrapolation to critical volume or an estimate of beta_c.
 
-For coordinate-plane bags of an N x N x N free cube at fixed K>0, the actual constructed envelope satisfies
+A separate four-site complete-graph Ising example at tanh K=1/2 and q=81/100 shows that E[g^T Sigma g] can exceed ||E Sigma|| E|g|^2 for an explicit even quartic polynomial. Thus the unrestricted averaged-matrix substitution is false. This strong-channel non-cubic example does not disprove a small-strength or critical-model-specific averaged-gradient bound.
 
-\[
- N^3\tanh^{2(N-1)}(N^2K)\le\|L_N\|\le N^3,
- \qquad \|L_N\|/N^3\longrightarrow1.
-\]
+## Separator structure retained, and its unresolved width loss
 
-At K=beta_c, the separately checked infrared/MMS bound gives physical B_N<=CN. Thus q=alpha/B_N makes q||L_N|| grow at least as a constant times alpha N^2. The present slicing cannot certify the needed inverse-bubble window. This is not a lower bound over every possible tree partition. Finite free tubes or cubes are not identified with marginals of the infinite critical three-dimensional state.
+The [replica-sign quotient](../work/bag-tree-replica-quotient.md) is exact on a tree partition of disjoint vertex bags. Summing one joint replica sign per bag leaves positive interbag kernels cosh J_ab, with |J_ab|<=2 sum_interface K_e. It gives arbitrary-field covariance envelope L_ij=product_path tanh^2(sum_interface K_e), value one within a bag, zero between components. Hidden sites and multiple microscopic crossing edges are retained.
 
-The next useful estimate must retain structure inside wide separators or control the actual averaged Bochner correction/source posterior. The number of longitudinal cycles is no longer the obstruction for fixed width; a bulk critical spectral gap remains unproved.
+A path of bags of size w and interface mass at most k has ||L||<=w cosh(2k), independent of length, internal couplings and number of overlapping cycles. Its width dependence is sharp when internal couplings may become arbitrarily strong. This is a wider inhomogeneous class, not a sharpness theorem for homogeneous critical couplings.
 
-## Earlier results retained with their original scopes
+For coordinate-plane bags of an N-cube, the constructed envelope still has ||L_N||/N^3 tending to one, while the physical critical B_N is at most C N. At q=alpha/B_N this envelope is unusably large. The new Bochner constants do not close that N^2 scale mismatch. A finite free tube or cube is not identified with a marginal of the infinite critical state.
 
-The [Bochner identity](../work/discrete-bochner-even-gap.md) and [forest gap](../work/tree-binary-even-gap.md) remain valid with their existing proofs. The forest argument based on Ding--Song--Sun remains recorded; the new quotient gives a self-contained alternate covariance proof for the forest-overlap case. The [global loop correction](../work/loop-corrected-binary-gap.md) remains useful on small-loop cores and arbitrary attached trees, but its Xi factor is exponential on growing cubic boxes. The punctured square covariance counterexample still rules out naive sharp forest domination on all loops.
+## Earlier reductions retain their scopes
 
-The [binary flow](../work/binary-spectral-flow.md), q I'(q)=E_q(f_q), and its even-gap non-Gaussianity criterion retain their stated source-ratio hypothesis. [Gaussian/binary bracketing](../work/binary-channel-bracketing.md) compares complete information without a dimension factor; it does not transfer spectral gaps between different generators. The [source inverse](../work/binary-ising-source-reduction.md) and [square-free source theorem](../work/squarefree-source-bound.md) are exact reductions, but their global inverse-norm and termwise majorants have the documented spectator/collective obstructions.
+The [binary flow](../work/binary-spectral-flow.md), q I'(q)=E_q(f_q), supplies a non-Gaussianity criterion once a complete even gap greater than one and a positive macroscopic source ratio are established. Neither premise is newly proved for the critical bulk model. [Gaussian/binary bracketing](../work/binary-channel-bracketing.md) transfers complete information inequalities without a dimension loss; it does not itself transfer spectral-gap lower bounds.
 
-The [critical bubble corollary](../work/critical-binary-channel-scales.md) gives B_N>=c sqrt(log N) for growing marginals of the infinite critical free state, not B_N~N or the same lower bound for a finite free measure on exactly that cube. The source ratio and complete inverse-bubble source-information bound remain separate obligations.
+The [source inverse](../work/binary-ising-source-reduction.md) is an exact finite even-subset inverse form, and the [square-free theorem](../work/squarefree-source-bound.md) is a complete finite majorant. Their norm and termwise shortcuts have the recorded independent-spectator and collective-star obstructions. The [critical bubble corollary](../work/critical-binary-channel-scales.md) gives B_N>=c sqrt(log N) for growing windows of the infinite critical free state, not B_N comparable to N or a positive source ratio.
 
-The [polynomial](../work/polynomial-cumulant-hierarchy.md), [quadratic](../work/quadratic-overlap-information.md), and [pure fourth-tensor](../work/overlap-fourth-cycle-control.md) bounds retain the distinction between polynomial prediction, pure overlap cumulants, and mixed source cumulants. Their [critical-scale application](../work/critical-fourth-cycle-scales.md) does not close the nonlinear source remainder. Earlier covariance-domain, inflation, readout, completion, partition and graph-transfer results retain their linked proofs and limitations; none is retrospectively independently certified by this batch.
+The [polynomial](../work/polynomial-cumulant-hierarchy.md), [quadratic](../work/quadratic-overlap-information.md), and [pure fourth-tensor](../work/overlap-fourth-cycle-control.md) estimates keep polynomial prediction, pure overlap cumulants and mixed source cumulants distinct. The [critical fourth-cycle application](../work/critical-fourth-cycle-scales.md) does not bound the complete nonlinear source remainder. Earlier covariance-domain, amplification, readout, completion, partition and graph-transfer results remain in their linked notes. None is retrospectively independently certified here.
 
-## Verification and publication
+## Verification and immediate task
 
-The standalone [checker](../checks/check_bag_tree_overlap.py) passed ten original-two-replica versus quotient-table comparisons covering 478 atoms; 892 individual covariance bounds over forty tilted fields; 16,788 transfer-range and 471 downstream-message TV tests; sixty weighted compression trace identities; and forty complete even/odd covariance-Dirichlet PSD certificates. It also checks exact all-length ladder constants, four finite locked-bag approximations, and rejection of a cyclic bag quotient. See [report](bag-tree-overlap-checks.json), [self-review](../work/review-bag-tree-overlap.md), and [ledger](../work/separator-gap-ledger.md).
+The new standalone [checker](../checks/check_common_posterior_bochner.py) verifies 485 complete bilinear identity entries, 392 unpuncturing atoms, ten full-gap and six even-gap PSD certificates, including biased and non-FKG inputs, and 2,000 rational constant comparisons. On the cubic cell it checks all 256 posterior outputs and 2,048 covariance rows, with independent enumeration of 65,536 original replica pairs and 185 direct posterior moments. The averaged-matrix counterexample is exact. See [report](common-posterior-bochner-checks.json), [self-review](../work/review-common-posterior-bochner.md), and [ledger](../work/common-posterior-ledger.md).
 
-The checker was rerun locally with a byte-identical report. Computation uses integer spin weights and rational arithmetic; there is no Monte Carlo or rounded-eigenvalue acceptance. The all-size statements rest on the written proofs. The new covariance argument is self-contained; positive-kernel contraction has established literature and no novelty claim is made. The reused Bochner proof was read directly, while earlier executable suites were not rerun in this batch. No independent-agent or proof-assistant certification is claimed.
+The final checker was run twice with byte-identical reports. All checks use rational or integer arithmetic and no eigenvalue tolerance. The universal claims follow from the written identity and finite spectral argument; the cube bound combines those proofs with an exhaustive finite certificate. No independent-agent, proof-assistant or literature-wide novelty claim is made. Older suites were not rerun in this batch.
 
-All changes are confined to this continuation unit. The predecessor and repository-level files remain unchanged. The original continuum construction and special-conformal obligations remain unresolved.
+The next task is to control common-posterior matrix modes, or their gradient-weighted averaged form, on a critical inverse-bubble window. This is now an operator problem without a preliminary entrywise field supremum, but it is still open in this unit. All changes remain inside the continuation; the predecessor and repository-level files are unchanged.

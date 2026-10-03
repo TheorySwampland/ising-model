@@ -1,0 +1,145 @@
+{
+  "arithmetic": "Exact Fraction full bilinear identities and PSD checks; integer Walsh posterior cube certificate.",
+  "models": 10,
+  "bilinear_identity_entries": 485,
+  "unpuncturing_atoms": 392,
+  "full_gap_psd_certificates": 10,
+  "even_gap_psd_certificates": 6,
+  "posterior_average_psd_checks": 10,
+  "forest_constant_checks": 2000,
+  "examples": [
+    {
+      "name": "biased-independent-1",
+      "coordinates": 1,
+      "bilinear_identity_entries": 1,
+      "unpuncturing_atoms": 0,
+      "weighted_posterior_norm_upper": "1/25",
+      "full_gap_certificate": "575/576",
+      "even_gap_certificate": null,
+      "negative_posterior_entries": 0
+    },
+    {
+      "name": "biased-independent-2",
+      "coordinates": 2,
+      "bilinear_identity_entries": 6,
+      "unpuncturing_atoms": 4,
+      "weighted_posterior_norm_upper": "288/7225",
+      "full_gap_certificate": "6925/6936",
+      "even_gap_certificate": null,
+      "negative_posterior_entries": 0
+    },
+    {
+      "name": "biased-independent-3",
+      "coordinates": 3,
+      "bilinear_identity_entries": 28,
+      "unpuncturing_atoms": 24,
+      "weighted_posterior_norm_upper": "1848/46225",
+      "full_gap_certificate": "11075/11094",
+      "even_gap_certificate": null,
+      "negative_posterior_entries": 0
+    },
+    {
+      "name": "non-FKG-parity",
+      "coordinates": 4,
+      "bilinear_identity_entries": 120,
+      "unpuncturing_atoms": 96,
+      "weighted_posterior_norm_upper": "15/256",
+      "full_gap_certificate": "241/256",
+      "even_gap_certificate": "241/128",
+      "negative_posterior_entries": 24
+    },
+    {
+      "name": "signed-covariance-input",
+      "coordinates": 3,
+      "bilinear_identity_entries": 28,
+      "unpuncturing_atoms": 24,
+      "weighted_posterior_norm_upper": "552/9175",
+      "full_gap_certificate": "1075/1101",
+      "even_gap_certificate": "2150/1101",
+      "negative_posterior_entries": 8
+    },
+    {
+      "name": "deterministic-input",
+      "coordinates": 3,
+      "bilinear_identity_entries": 28,
+      "unpuncturing_atoms": 24,
+      "weighted_posterior_norm_upper": "0",
+      "full_gap_certificate": "16/15",
+      "even_gap_certificate": null,
+      "negative_posterior_entries": 0
+    },
+    {
+      "name": "Ising-edge",
+      "coordinates": 2,
+      "bilinear_identity_entries": 6,
+      "unpuncturing_atoms": 4,
+      "weighted_posterior_norm_upper": "800/6627",
+      "full_gap_certificate": "277136/298215",
+      "even_gap_certificate": "554272/298215",
+      "negative_posterior_entries": 0
+    },
+    {
+      "name": "hidden-star",
+      "coordinates": 3,
+      "bilinear_identity_entries": 28,
+      "unpuncturing_atoms": 24,
+      "weighted_posterior_norm_upper": "62072/552123",
+      "full_gap_certificate": "40191/40898",
+      "even_gap_certificate": "40191/20449",
+      "negative_posterior_entries": 0
+    },
+    {
+      "name": "Ising-square",
+      "coordinates": 4,
+      "bilinear_identity_entries": 120,
+      "unpuncturing_atoms": 96,
+      "weighted_posterior_norm_upper": "2313137553/29619098404",
+      "full_gap_certificate": "181011677872/185119365025",
+      "even_gap_certificate": "362023355744/185119365025",
+      "negative_posterior_entries": 0
+    },
+    {
+      "name": "shared-squares-marginal",
+      "coordinates": 4,
+      "bilinear_identity_entries": 120,
+      "unpuncturing_atoms": 96,
+      "weighted_posterior_norm_upper": "28316850608/568598943025",
+      "full_gap_certificate": "1617306670925/1637564955912",
+      "even_gap_certificate": "1617306670925/818782477956",
+      "negative_posterior_entries": 0
+    }
+  ],
+  "cube_certificate": {
+    "vertices": 8,
+    "edges": 12,
+    "tanh_K": "1/3",
+    "theta": "1/4",
+    "q": "1/16",
+    "posterior_outputs_checked": 256,
+    "posterior_covariance_rows": 2048,
+    "independent_replica_pairs": 65536,
+    "direct_posterior_moment_checks": 185,
+    "max_posterior_abs_row_sum": "30172381142851891868219400/17384077462555088054308009",
+    "maximizing_output_bitmask": 22,
+    "maximizing_site": 1,
+    "weighted_posterior_norm_upper": "3771547642856486483527425/34768154925110176108616018",
+    "exact_even_gap_lower": "491922732363678781752321568/260761161938326320814620135",
+    "simple_even_gap_lower": "943/500",
+    "global_loop_factor": "1045024/390625",
+    "global_loop_bound_cannot_exceed_one": true
+  },
+  "averaged_covariance_guard": {
+    "graph": "K4",
+    "tanh_K": "1/2",
+    "q": "81/100",
+    "even_test": "(1/3) sum_(i<j) u_i u_j - u_0 u_1 u_2 u_3",
+    "mean_posterior_covariance_norm": "42285992203/229880266797",
+    "gradient_energy": "7/3",
+    "gradient_weighted_posterior_form": "9792232406563/21286992234600",
+    "strict_excess": "497636235922461187/16157870168680895400",
+    "scope": "Rules out the unrestricted average-matrix substitution; not a small-noise or critical-cubic counterexample."
+  },
+  "all_checks_passed": true,
+  "scope": "The common-posterior identity and transfer are proved in the note. The cube check is finite and does not prove a critical-volume gap.",
+  "script_sha256": "7a4c225869d267cd00ad32ff2cd2adfe694f81fc7ebbfd4548884e8eb0b64eb1"
+}
