@@ -1,0 +1,24 @@
+{
+  "research_date": "2026-10-03",
+  "baseline": "1a30029050db5831c5200b34fb7ec8aedd4dd3f2",
+  "finite_inequalities": {
+    "GKS_FKG": "Explicit finite external correlation inequalities; the induced-overlap lattice and target-monotonicity arguments are rederived in the note.",
+    "four_point_reference": "https://arxiv.org/html/1912.07973v4",
+    "checked_passage": "Section 6.3, equation (6.44); only the finite Wick/correlation input, not its four-dimensional limiting theorem."
+  },
+  "critical_bubble": {
+    "url": "https://arxiv.org/html/2404.05700v2",
+    "checked_passages": [
+      "free-boundary definition (1.1) and infinite-volume paragraph after (1.2)",
+      "Theorem 1.8",
+      "Remark 1.9, equation (1.42)"
+    ],
+    "scope": "Truncated critical bubble sum has squared lower bound c log N in d=3. A separate finite-window Rayleigh count transfers this to the overlap covariance operator; finite-free-cube lower bounds are not inferred."
+  },
+  "internal_dependencies": [
+    "binary-channel-bracketing.md (scalar order rederived)",
+    "critical-binary-channel-scales.md (finite-window Rayleigh argument)",
+    "common-posterior-bochner.md (separate route and gap reviewed)"
+  ],
+  "novelty": "No literature-wide novelty claim."
+}

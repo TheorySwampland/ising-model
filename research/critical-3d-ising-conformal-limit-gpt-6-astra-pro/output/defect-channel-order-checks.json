@@ -1,0 +1,97 @@
+{
+  "arithmetic": "Exact integer spin enumeration and Fraction channel, jet and integral calculations.",
+  "baseline": "1a30029050db5831c5200b34fb7ec8aedd4dd3f2",
+  "graphs": 10,
+  "replica_pairs": 1684,
+  "complete_brackets": 9,
+  "fibers": 181,
+  "exact_gains": 56,
+  "coordinate_derivative_checks": 724,
+  "coordinate_convexity_checks": 181,
+  "origin_coefficient_checks": 20,
+  "source_pair_checks": 63,
+  "scale_endpoint_checks": 252,
+  "discontinuous_shift_integral_checks": 24,
+  "simultaneous_third_derivative_guard": {
+    "tanh_K": "4/5",
+    "q": "4/5",
+    "third_derivative": "-90003762560000/72704331095067"
+  },
+  "examples": [
+    {
+      "vertices": 1,
+      "observed": 1,
+      "lower": "16/9",
+      "mixture": "16/9",
+      "upper": "400/169",
+      "defect_cap": "16"
+    },
+    {
+      "vertices": 2,
+      "observed": 2,
+      "lower": "1099/185",
+      "mixture": "1365821/229554",
+      "upper": "170225/21731",
+      "defect_cap": "43"
+    },
+    {
+      "vertices": 3,
+      "observed": 3,
+      "lower": "28621680653/7408070487",
+      "mixture": "51876943374195620039/13368575220005536551",
+      "upper": "531096386560031726075/104800742823473792667",
+      "defect_cap": "731/27"
+    },
+    {
+      "vertices": 4,
+      "observed": 4,
+      "lower": "2860693717/44252325",
+      "mixture": "5407295135212913269460656673868265489/83566388441617324378094658088415937",
+      "upper": "62235141236301463731014475/733292963697036063513563",
+      "defect_cap": "726945/1681"
+    },
+    {
+      "vertices": 5,
+      "observed": 4,
+      "lower": "2076495466/447896735",
+      "mixture": "862815610063010443/186049896375814704",
+      "upper": "115793575614350/18808355363477",
+      "defect_cap": "43"
+    },
+    {
+      "vertices": 6,
+      "observed": 4,
+      "lower": "294537699835649620528757656998833553/5390805906683195971410367718299225",
+      "mixture": "1168590854050642972134619254919823921009313814068687688947559742163015093255008265319500439118190623220263803/21370983116975132955287288575070691691548903735563726791237983532081284635255902651741625665491629735115999",
+      "upper": "438637263969975155146113246415997425805858536021643925/6105627059779264964086273632532884978442854021390721",
+      "defect_cap": "13154697/34969"
+    },
+    {
+      "vertices": 4,
+      "observed": 4,
+      "lower": "6624092/594405",
+      "mixture": "378262192307/33717299616",
+      "upper": "16082236827100/1104520167947",
+      "defect_cap": "68"
+    },
+    {
+      "vertices": 3,
+      "observed": 2,
+      "lower": "257/9",
+      "mixture": "257/9",
+      "upper": "6425/169",
+      "defect_cap": "308"
+    },
+    {
+      "vertices": 8,
+      "observed": 4,
+      "lower": "2980475198981881860517196323213013783066624/54762490696738520738616149496560628515625",
+      "mixture": "50908187017467724404124840873682921044221310770789092195351707378681443328/934420387104213550482369601063928547483688649165274974609919217712109375",
+      "upper": "8504216069248953192874444994363950093449829376/119176348373212426319538299380058071933078125",
+      "defect_cap": "68530688/151875"
+    }
+  ],
+  "all_checks_passed": true,
+  "scope": "Finite checks supplement the signed-gain theorem and analytic L1 shift proof. No uniform critical response remainder or non-Gaussian limit is certified.",
+  "script_sha256": "ec6bc40f43e9b9fed0406982bcf8887f280472668d21ee71d3bfa36286736795"
+}
