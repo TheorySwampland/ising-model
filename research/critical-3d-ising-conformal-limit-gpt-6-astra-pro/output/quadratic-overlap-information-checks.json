@@ -1,0 +1,83 @@
+{
+  "arithmetic": "Exact Fraction enumeration, Schur elimination and regression; no numerical eigenvalue tolerance.",
+  "models": 8,
+  "all_index_pairing_checks": 2787,
+  "full_replica_covariance_tables": 6,
+  "covariance_operator_psd_checks": 8,
+  "signed_quadratic_forms": 64,
+  "quadratic_gap_psd_checks": 32,
+  "exact_quadratic_regressions": 32,
+  "heterogeneous_psd_checks": 8,
+  "gaussian_noise_moment_checks": 64,
+  "proper_marginal_regressions": 12,
+  "nonquadratic_taylor_certificates": 6,
+  "regression_examples": [
+    {
+      "vertices": 1,
+      "s": "1/4",
+      "B_lower": "1",
+      "B_upper": "1",
+      "quadratic_information": "0",
+      "certified_upper": "1/8"
+    },
+    {
+      "vertices": 2,
+      "s": "1/5",
+      "B_lower": "5/4",
+      "B_upper": "5/4",
+      "quadratic_information": "28/445",
+      "certified_upper": "881/160"
+    },
+    {
+      "vertices": 3,
+      "s": "4/25",
+      "B_lower": "2079244451/1346822576",
+      "B_upper": "25/16",
+      "quadratic_information": "0",
+      "certified_upper": "733973291203/420882055000"
+    },
+    {
+      "vertices": 4,
+      "s": "1681/8848",
+      "B_lower": "2212/1681",
+      "B_upper": "2212/1681",
+      "quadratic_information": "4816283274638491012891276393563264/29314316041768971138784940859799897",
+      "certified_upper": "7643136/929593"
+    },
+    {
+      "vertices": 5,
+      "s": "225/2137",
+      "B_lower": "50099009500499486249890456106911/24783102524637862767211129981875",
+      "B_upper": "2137/900",
+      "quadratic_information": "510019523322691124029856256722415074082335069064164878645439043833487582391926163911268403397312/427919586223131593068265372667729961993814060909619497244090496606611195700504266854906865929125",
+      "certified_upper": "2962990437537866244422476845194444174686047/31438528981482757753209445793388142187500"
+    },
+    {
+      "vertices": 6,
+      "s": "68194564/341414961",
+      "B_lower": "22476234035304892035746148050200678490397644375571/18744976491483592468848045426123955891992240122416",
+      "B_upper": "341414961/272778256",
+      "quadratic_information": "1548538368124874340500317490333936052831840997736610506215647605352331455471546418759087790120347877862441500488766353952587398295807200623277660151864405613841578196410241495711232327680476994541473566037247343208699859106533766325622659249964240557285638875259420756380442880000/3718648982939509365304943000236567143554106506865011566219556126094272362451875732843251181724417573893651520872648575173229746574615557752159586258314977013319779458805247892180304592482926627181283461384859177112457762472805175815084573459166604164056066850131489133466153117069",
+      "certified_upper": "23033490658011352553350628416677624669409610224046260546946723704/892562390224891080231869996631503568586456537117474473443403707"
+    },
+    {
+      "vertices": 4,
+      "s": "243/3676",
+      "B_lower": "919/243",
+      "B_upper": "919/243",
+      "quadratic_information": "34043495200/9152896143987",
+      "certified_upper": "1500625/49626"
+    },
+    {
+      "vertices": 4,
+      "s": "9/52",
+      "B_lower": "72748517/52441281",
+      "B_upper": "13/9",
+      "quadratic_information": "1311250640/9367716969",
+      "certified_upper": "48959751941/1969461442"
+    }
+  ],
+  "all_checks_passed": true,
+  "scope": "Universal conclusions rest on the written matrix proof. The full even spectral gap and the critical continuum target are not certified.",
+  "script_sha256": "d1a5d4e74ce363192f83388a05de948dcdd388db3529452bddc53aaafed87c2d"
+}

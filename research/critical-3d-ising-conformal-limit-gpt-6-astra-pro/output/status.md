@@ -2,7 +2,27 @@
 
 Updated 2026-10-03. The [fixed critical-lattice proposition](../input/problem.md) remains unresolved. Pure-power normalization, unique full field convergence, non-Gaussianity, and special conformal covariance have not been established by this unit. Auxiliary comparisons and method obstructions do not settle that conjunction.
 
-## Latest: actual covariance control on an explicit field domain
+## Latest: unconditional quadratic control of the complete observation
+
+The [quadratic-information theorem](../work/quadratic-overlap-information.md) proves, on every finite zero-field ferromagnetic graph and every observation marginal, `Var(X^T H X)<=8 B^2 ||H||_F^2` for every real symmetric H, where X is the replica overlap and B is the operator norm of its covariance C=G circ G. Five four-point diagrams are bounded by a weighted Schur argument. This includes signed coefficients, repeated labels, loops, zero couplings and disconnected graphs.
+
+For the full output Y_s=sqrt(s)X+Z, the restricted quadratic polynomial Rayleigh gap is at least `2(1+sB)/(1+2sB+4s^2B^2)` when sB<=1/2, and hence at least 10/7 when sB<=1/4. This is not a bound for all even Sobolev functions. The quadratic space need not be generator-invariant.
+
+For a nonnegative source M, put V=E M^2, D_4=3V^2-E M^4, F_i=E[M sigma_i], and A=sum_D F_i^4. The optimal projection of the source-square posterior onto all centered quadratic polynomials satisfies `I_e,2(s)<=2s^2BA`, without smallness of s. Its orthogonal nonlinear remainder satisfies
+
+\[
+ \frac{R_2(1/(4B))}{V^2}\ge\frac{3}{40}\frac{A}{BV^2}-\frac{D_4}{2V^2}.
+\]
+
+Thus a hypothetical Gaussian fourth-moment branch with A/(BV^2) bounded below must keep a nonzero nonquadratic posterior component. Arbitrary nonlinear functions of all products Y_iY_j are not covered by the quadratic projection bound: those products determine Y modulo global sign and can retain all even information.
+
+At each fixed finite graph, the remainder starts as `s^4 ||Gamma||_F^2/24+o(s^4)`, where Gamma is the joint cumulant of the centered source square and four overlap variables. The complete tensor and proof are in the note. This Taylor expansion has no proved volume-uniform remainder and cannot yet be substituted at s=alpha/B_N. A useful next estimate must control this genuinely higher-order information or the full even variational class.
+
+The new self-contained checker was executed twice with identical reports: 2787 indexed spin inequalities; six direct replica tables; eight covariance PSD tests; 64 signed quadratic tests; 32 quadratic-gap PSD tests; 32 full and 12 proper-marginal exact regressions; eight heterogeneous covariance tests; 64 Gaussian index/trace checks; and six fourth-Hermite remainder certificates. See [report](quadratic-overlap-information-checks.json) and [self-review](../work/review-quadratic-overlap-information.md). These are finite checks supplementing the proof, not a critical-gap certification.
+
+The two remaining local batches were also restored and their archived reports reproduced: [covariance inflation](../work/overlap-covariance-inflation.md) and [the even-gap window criterion](../work/even-spectral-gap-criterion.md). Their current publication mapping is [recorded here](../input/restored-continuation-B-2026-10-03.json). Earlier local-only statements in continuation B are historical. The concurrent determinant and amplification work below is preserved; its earlier verification counts describe that earlier batch and are not new reruns in this batch.
+
+## Actual covariance control on an explicit field domain
 
 For a finite zero-field ferromagnetic Ising model, independent matched replicas, and any selected vertex set, put `X_i=sigma_i sigma'_i`, `G_ij=E sigma_i sigma_j`, `C=G circ G`, `B=||C||`, and `T(h)=|h|^T C |h|`. The [determinant theorem](../work/overlap-determinant-stability.md) proves
 
@@ -37,7 +57,7 @@ The [optimal completion](../work/optimal-gaussian-completion.md) retains a weak 
 
 The [weighted star and attachment bound](../work/weighted-star-tree-attachments.md), [five-response recursion](../work/tree-source-message-recursion.md), [tree/cycle comparison](../work/cycle-syndrome-information-comparison.md), and [noise sharpness/obstructions](../work/noise-percolation-sharpness.md) retain their stated finite-model scope. No general-tree source-profile information inequality is added by the latest results.
 
-## Verification and remaining gap
+## Earlier covariance-batch verification and remaining gap
 
 The four restored checkers were rerun locally; every report matches the delivered report byte for byte. Both new standalone checkers were run and rerun with byte-identical reports. The determinant suite includes 224 repeated-label Wick checks, 42 rational covariance/Gaussian-block certificates, 168 raw-moment comparisons, and 14 complex-field checks. The amplification suite checks 16 direct-spin/occupancy identities, the full 12341-state certificate, and four induced cubic constructions, including the final 129520-vertex graph. See [determinant report](overlap-determinant-checks.json), [amplification report](overlap-operator-amplification-checks.json), and [self-review](../work/review-overlap-covariance.md).
 
