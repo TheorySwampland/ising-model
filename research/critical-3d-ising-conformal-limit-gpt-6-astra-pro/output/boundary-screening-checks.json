@@ -1,0 +1,156 @@
+{
+  "all_checks_passed": true,
+  "arithmetic": "Integer spin/current sums; exact Fraction projection, conditioning and Gibbs comparisons.",
+  "baseline": "e6f928606433b02049b3e206b21fd8870a512697",
+  "counts": {
+    "boundary_capacity_trials": 100,
+    "conditional_covariance_comparisons": 64081,
+    "current_support_parity_states": 2575,
+    "deleted_domains": 432,
+    "exact_decompositions": 432,
+    "independently_rebuilt_boundary_patterns": 7906,
+    "joint_probability_checks": 72,
+    "prediction_biased_identities": 8,
+    "source_current_deletion_identities": 9
+  },
+  "examples": [
+    {
+      "all_domains": 2,
+      "capacity_lower": "1",
+      "defect": "1",
+      "mean_full_information_over_V": "1",
+      "mean_linear_information_over_V": "1",
+      "mean_nonlinear_information_over_V": "0",
+      "mean_screening_over_V": "0",
+      "name": "one",
+      "source_ratio_row_lower": "1",
+      "variance": "4",
+      "vertices": 1
+    },
+    {
+      "all_domains": 4,
+      "capacity_lower": "2289169/2583841",
+      "defect": "311/338",
+      "mean_full_information_over_V": "1271/1352",
+      "mean_linear_information_over_V": "1271/1352",
+      "mean_nonlinear_information_over_V": "0",
+      "mean_screening_over_V": "27/1352",
+      "name": "edge",
+      "source_ratio_row_lower": "1513/1690",
+      "variance": "13",
+      "vertices": 2
+    },
+    {
+      "all_domains": 16,
+      "capacity_lower": "6867507/449078003",
+      "defect": "13497/19321",
+      "mean_full_information_over_V": "40555/57963",
+      "mean_linear_information_over_V": "2737/173889",
+      "mean_nonlinear_information_over_V": "0",
+      "mean_screening_over_V": "64/57963",
+      "name": "path_hidden",
+      "source_ratio_row_lower": "1513/96605",
+      "variance": "139/27",
+      "vertices": 4
+    },
+    {
+      "all_domains": 16,
+      "capacity_lower": "20425034498/30206747231",
+      "defect": "3923/5618",
+      "mean_full_information_over_V": "8473/11236",
+      "mean_linear_information_over_V": "8473/11236",
+      "mean_nonlinear_information_over_V": "0",
+      "mean_screening_over_V": "627/11236",
+      "name": "star",
+      "source_ratio_row_lower": "101057/157304",
+      "variance": "53/2",
+      "vertices": 4
+    },
+    {
+      "all_domains": 16,
+      "capacity_lower": "8200/13123",
+      "defect": "503/800",
+      "mean_full_information_over_V": "400769/588350",
+      "mean_linear_information_over_V": "400769/588350",
+      "mean_nonlinear_information_over_V": "0",
+      "mean_screening_over_V": "493503/9413600",
+      "name": "square",
+      "source_ratio_row_lower": "400/553",
+      "variance": "320/41",
+      "vertices": 4
+    },
+    {
+      "all_domains": 32,
+      "capacity_lower": "3191722919548259441077256/4165424431096686536399841",
+      "defect": "6103833/6749138",
+      "mean_full_information_over_V": "72406495764149/76012659412074",
+      "mean_linear_information_over_V": "33105575473192/38006329706037",
+      "mean_nonlinear_information_over_V": "0",
+      "mean_screening_over_V": "166437773720/3455120882367",
+      "name": "square_leaf",
+      "source_ratio_row_lower": "513064206472/655317677817",
+      "variance": "3674/291",
+      "vertices": 5
+    },
+    {
+      "all_domains": 64,
+      "capacity_lower": "75634976500512/135321180134861",
+      "defect": "544737/976144",
+      "mean_full_information_over_V": "269517176038691/436812859576665",
+      "mean_linear_information_over_V": "760610016112722959/1232743463350115145",
+      "mean_nonlinear_information_over_V": "443509115876/183586033297200105",
+      "mean_screening_over_V": "412061295872711/6989005753226640",
+      "name": "shared_squares",
+      "source_ratio_row_lower": "54004288/87259115",
+      "variance": "7904/561",
+      "vertices": 6
+    },
+    {
+      "all_domains": 16,
+      "capacity_lower": "16641/39488",
+      "defect": "125/289",
+      "mean_full_information_over_V": "253/578",
+      "mean_linear_information_over_V": "253/578",
+      "mean_nonlinear_information_over_V": "0",
+      "mean_screening_over_V": "3/578",
+      "name": "disconnected_zero",
+      "source_ratio_row_lower": "129/340",
+      "variance": "17",
+      "vertices": 4
+    },
+    {
+      "all_domains": 8,
+      "capacity_lower": "0",
+      "defect": "1",
+      "mean_full_information_over_V": "1",
+      "mean_linear_information_over_V": "0",
+      "mean_nonlinear_information_over_V": "0",
+      "mean_screening_over_V": "0",
+      "name": "unseen_source",
+      "source_ratio_row_lower": "0",
+      "variance": "1",
+      "vertices": 3
+    },
+    {
+      "all_domains": 256,
+      "name": "cubic_cell",
+      "variance": "18176/675",
+      "vertices": 8
+    }
+  ],
+  "guards": {
+    "mixed_boundary_signed_suppression": "-5/49",
+    "positive_source_one_edge": {
+      "conditional_variance": "3/4",
+      "linear": "2601/10000",
+      "loss": "101/10000",
+      "nonlinear": "0",
+      "prediction": "2601/10000",
+      "screening": "1/4"
+    },
+    "three_leaf_nonlinear_residual": "1/56"
+  },
+  "models": 10,
+  "scope": "All-size projection and screening statements use the written proofs and identified primary inputs. No critical screening gap or non-Gaussian limit is certified.",
+  "script_sha256": "95e8af02f57a8c50bf52dd350dfae62ab42bef5bb613f6e78b76aeb4e48236c6"
+}
