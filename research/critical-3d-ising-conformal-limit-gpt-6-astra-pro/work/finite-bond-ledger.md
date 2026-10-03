@@ -1,0 +1,15 @@
+# Finite-response resummation and branching-source batch
+
+Research date: 2026-10-04. Initial remote main was `13fb0448ffbdd40e7627c33f506bc4b407d79aae`, containing concurrent parity-core comparison and minimum-cut work after the preceding conversation baseline. That work remains intact. Only the Astra continuation unit is writable.
+
+Fresh capability discovery exposed working Git-data writes. Ordinary git transport was attempted and failed DNS resolution. No explicit plugin-cache deletion operation is available or claimed. The previous local sparse-bond commit `0ad6d0b140a112a181f9357a16dd43853c3fb47d` was restored as `6a3203a7afaa56fc3af632d420f1b4205f2f9fb8`, preserving all eight file blobs and the concurrent parent. Its exact report reproduced locally. The restoration mapping records this and supersedes historical unpushed wording.
+
+The new calculation sums a single bond's complete finite response before estimating interactions between different weakened edges. Exact two-value Gibbs reweighting gives L_e=tanh(a_e)Q_e/[1-tanh(a_e)G_e]. Rectangle integration preserves the old mixed-bond error, so the original-correlations sparse minorant improves at every selector profile, with no uncontrolled Taylor remainder. Its constant-factor comparability at bounded couplings also shows what the resummation cannot accomplish: it does not itself fix a vanishing critical response efficiency.
+
+A second consequence treats the raw fourth defect as a quadratic polynomial of the variance along one edge. CJN's attributed monotonicity supplies its nonnegative initial slope, giving D_hi-D_lo>=3(Delta V)^2 and a telescoped square budget for any finite sequence of edge weakenings. The source and vertices are held fixed; normalized defects and graph deletion are not confused.
+
+The missing efficiency premise was tested analytically rather than assumed from the source ratio. A full binary tree at t=9/10 with diffuse normalized leaf sources has B->infinity and nondegenerate Rsrc but gamma->0, even with all original edges selected uniformly. Its normalized fourth defect instead tends to 112437/148708>3/4. A bottom-level profile also has the exact ratio limit 1561/1922. These are noncritical non-cubic guards, not counterexamples to the fixed problem. They locate the need for actual lattice/source geometry in a positive energy-response theorem.
+
+New and restored checkers run locally through uv, using integer/Fraction arithmetic. The new report is rerun and clean-replayed before publication. The publication consists of a second coherent main-branch batch, with fast-forward-only updates and readback of the final ref, authorized diff and unchanged predecessor hash. No computation is delegated to Actions. Evidence is written derivation, identified primary inputs, labeled self-review and exact regression; no independent-agent or proof-assistant certification is claimed.
+
+The next substantive estimates remain positive critical energy efficiency, odd-union meeting or optimized native contact, or a genuine boundary absorption estimate. The full non-Gaussian pure-power conformal limit and its uniqueness are not established by these finite results.

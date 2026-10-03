@@ -1,0 +1,233 @@
+{
+  "all_checks_passed": true,
+  "arithmetic": "Integer/Fraction; exact tanh reweighting, no quadrature or rounded eigenvalues.",
+  "baseline": "13fb0448ffbdd40e7627c33f506bc4b407d79aae",
+  "branching_guard": {
+    "all_bond_source_ratio_liminf_lower": "4489/192200",
+    "finite_depths": [
+      {
+        "depth": 1,
+        "gamma": "56021310/1598163121",
+        "source_ratio_lower": "1598163121/1740329842",
+        "source_ratio_upper": "1598163121/1514999684",
+        "vertices": 3
+      },
+      {
+        "all_bond_gamma": "3206659784400000/111819049850834041",
+        "all_bond_source_ratio_lower": "111819049850834041/3066563421203401800",
+        "depth": 2,
+        "gamma": "2972210602050000/94600361450834041",
+        "source_ratio_lower": "94600361450834041/101700671713340882",
+        "source_ratio_upper": "8600032859166731/8483610409468262",
+        "vertices": 7
+      },
+      {
+        "all_bond_gamma": "178955533295293635000000/6631167795009372073219561",
+        "all_bond_source_ratio_lower": "29767312231797071236682609329/637928284636859620904788624200",
+        "depth": 3,
+        "gamma": "110641588602077452500000/4911275745454966048219561",
+        "source_ratio_lower": "4911275745454966048219561/5304926091002084510337922",
+        "source_ratio_upper": "4911275745454966048219561/5008945050959356560337922",
+        "vertices": 15
+      },
+      {
+        "all_bond_gamma": "8228990409542989441476750000000/356870163585097395807592068609481",
+        "all_bond_source_ratio_lower": "1601990164333502209780280795987960209/28701846285807920385844668862361248200",
+        "depth": 4,
+        "gamma": "3537531209686322617952625000000/236534077549748781301853043609481",
+        "source_ratio_lower": "236534077549748781301853043609481/258977704773234813202283548553762",
+        "source_ratio_upper": "236534077549748781301853043609481/248829205282388685302533548553762",
+        "vertices": 31
+      },
+      {
+        "all_bond_gamma": "339708369196730210066540149837500000000/18035377260595748594381638646509411561801",
+        "all_bond_source_ratio_lower": "80960808522814315440179175884180748500924689/1269089027106330424004193992826121824977152200",
+        "depth": 5,
+        "gamma": "104634508217508662158343049131250000000/10899126511196907793854788293772386561801",
+        "source_ratio_lower": "10899126511196907793854788293772386561801/12134965883791887748735139975315471314402",
+        "source_ratio_upper": "10899126511196907793854788293772386561801/11792998996161222851108841225315471314402",
+        "vertices": 63
+      },
+      {
+        "all_bond_gamma": "13119797907844697093444962884114541875000000000/873127363606344513989031470303529957036271904521",
+        "all_bond_source_ratio_lower": "3919468735228880523296762270192545977135824579394769/55531777154354193435593079979478638987035927127936200",
+        "depth": 6,
+        "gamma": "2963497284518943828318169903043031562500000000/489075104479543330110131833822400292991246904521",
+        "source_ratio_lower": "489075104479543330110131833822400292991246904521/553798834434779442071738388619704437690816175842",
+        "source_ratio_upper": "489075104479543330110131833822400292991246904521/542395456833671614593388908125954437690816175842",
+        "vertices": 127
+      }
+    ],
+    "limit_delta": "112437/148708",
+    "limit_source_ratio": "1561/1922",
+    "limit_variance": "81/62",
+    "tanh_K": "9/10"
+  },
+  "counts": {
+    "all_bond_tree_bounds": 20,
+    "all_level_direct_derivatives": 8,
+    "direct_tree_response_checks": 6,
+    "full_probability_minorants": 100,
+    "independent_tree_histogram_moments": 24,
+    "multi_bond_subsets": 418,
+    "response_parabola_equalities": 58,
+    "sequential_budget_steps": 116,
+    "single_bond_identities": 58,
+    "untruncated_current_states": 2590
+  },
+  "examples": [
+    {
+      "name": "isolated",
+      "profiles": [
+        {
+          "sum_single_bond_losses": "0",
+          "tanh_amplitude_divisor": 1
+        },
+        {
+          "sum_single_bond_losses": "0",
+          "tanh_amplitude_divisor": 2
+        }
+      ],
+      "raw_defect": "32",
+      "variance": "4"
+    },
+    {
+      "name": "edge",
+      "profiles": [
+        {
+          "sum_single_bond_losses": "1",
+          "tanh_amplitude_divisor": 1
+        },
+        {
+          "sum_single_bond_losses": "3/7",
+          "tanh_amplitude_divisor": 2
+        }
+      ],
+      "raw_defect": "15",
+      "variance": "3"
+    },
+    {
+      "name": "one_source",
+      "profiles": [
+        {
+          "sum_single_bond_losses": "0",
+          "tanh_amplitude_divisor": 1
+        },
+        {
+          "sum_single_bond_losses": "0",
+          "tanh_amplitude_divisor": 2
+        }
+      ],
+      "raw_defect": "2",
+      "variance": "1"
+    },
+    {
+      "name": "path",
+      "profiles": [
+        {
+          "sum_single_bond_losses": "4/3",
+          "tanh_amplitude_divisor": 1
+        },
+        {
+          "sum_single_bond_losses": "214/357",
+          "tanh_amplitude_divisor": 2
+        }
+      ],
+      "raw_defect": "146/3",
+      "variance": "17/3"
+    },
+    {
+      "name": "triangle",
+      "profiles": [
+        {
+          "sum_single_bond_losses": "167/30",
+          "tanh_amplitude_divisor": 1
+        },
+        {
+          "sum_single_bond_losses": "1401336/567815",
+          "tanh_amplitude_divisor": 2
+        }
+      ],
+      "raw_defect": "4788/25",
+      "variance": "54/5"
+    },
+    {
+      "name": "star",
+      "profiles": [
+        {
+          "sum_single_bond_losses": "9",
+          "tanh_amplitude_divisor": 1
+        },
+        {
+          "sum_single_bond_losses": "27/7",
+          "tanh_amplitude_divisor": 2
+        }
+      ],
+      "raw_defect": "1035/4",
+      "variance": "27/2"
+    },
+    {
+      "name": "square",
+      "profiles": [
+        {
+          "sum_single_bond_losses": "5696/1107",
+          "tanh_amplitude_divisor": 1
+        },
+        {
+          "sum_single_bond_losses": "22784/9471",
+          "tanh_amplitude_divisor": 2
+        }
+      ],
+      "raw_defect": "128768/1681",
+      "variance": "320/41"
+    },
+    {
+      "name": "square_leaf",
+      "profiles": [
+        {
+          "sum_single_bond_losses": "22144/3321",
+          "tanh_amplitude_divisor": 1
+        },
+        {
+          "sum_single_bond_losses": "1508480/483021",
+          "tanh_amplitude_divisor": 2
+        }
+      ],
+      "raw_defect": "349346/1681",
+      "variance": "1499/123"
+    },
+    {
+      "name": "shared_squares",
+      "profiles": [
+        {
+          "sum_single_bond_losses": "95545408/8395365",
+          "tanh_amplitude_divisor": 1
+        },
+        {
+          "sum_single_bond_losses": "3288740608/618891273",
+          "tanh_amplitude_divisor": 2
+        }
+      ],
+      "raw_defect": "8284192/34969",
+      "variance": "2732/187"
+    },
+    {
+      "name": "zero_bridge",
+      "profiles": [
+        {
+          "sum_single_bond_losses": "1",
+          "tanh_amplitude_divisor": 1
+        },
+        {
+          "sum_single_bond_losses": "3/7",
+          "tanh_amplitude_divisor": 2
+        }
+      ],
+      "raw_defect": "47",
+      "variance": "7"
+    }
+  ],
+  "models": 10,
+  "scope": "Finite identities and conditional bounds; no positive critical response estimate. The branching tree is not the prescribed cubic lattice.",
+  "script_sha256": "0b6594de053f9c0bc459430eae78986237fd5a29ca89c02b3ee11f24fa54b230"
+}
