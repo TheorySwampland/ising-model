@@ -1,0 +1,467 @@
+{
+  "baseline": "a384d2f26238e8cf571703f1fa3c60c52cf9ec44",
+  "arithmetic": "Integer parity-compressed total currents; independent exact spin sums; Fraction acceptance.",
+  "models": 9,
+  "current_states": 3067,
+  "fixed_endpoint_path_checks": 1541,
+  "source_occupation_checks": 162,
+  "deletion_identity_checks": 9,
+  "direct_interlacement_checks": 9,
+  "thinning_bounds": 36,
+  "transparent_event_checks": 27,
+  "weighted_collision_checks": 27,
+  "records": [
+    {
+      "name": "single",
+      "vertices": 1,
+      "edges": 0,
+      "observation_sites": [
+        0
+      ],
+      "current_states": 1,
+      "source_component_atoms": 1,
+      "fixed_endpoint_path_checks": 1,
+      "source_occupation_checks": 2,
+      "variance": "1",
+      "normalized_fourth_defect_half": "1",
+      "collision_probability": "1",
+      "intersection_mean": "1",
+      "intersection_second_moment": "1",
+      "second_moment_diagram": "4",
+      "full_collision_probability": "1",
+      "thinning": [
+        {
+          "probability": "1/100",
+          "hit_probability": "1/100",
+          "lower": "1/103"
+        },
+        {
+          "probability": "1/8",
+          "hit_probability": "1/8",
+          "lower": "1/11"
+        },
+        {
+          "probability": "1/2",
+          "hit_probability": "1/2",
+          "lower": "1/5"
+        },
+        {
+          "probability": "1",
+          "hit_probability": "1",
+          "lower": "1/4"
+        }
+      ],
+      "deletion_masks_checked": 1,
+      "transparent_event_checks": 3,
+      "weighted_collision_checks": 3
+    },
+    {
+      "name": "edge",
+      "vertices": 2,
+      "edges": 1,
+      "observation_sites": [
+        0,
+        1
+      ],
+      "current_states": 3,
+      "source_component_atoms": 3,
+      "fixed_endpoint_path_checks": 12,
+      "source_occupation_checks": 6,
+      "variance": "3",
+      "normalized_fourth_defect_half": "5/6",
+      "collision_probability": "7/8",
+      "intersection_mean": "9/8",
+      "intersection_second_moment": "13/8",
+      "second_moment_diagram": "45/8",
+      "full_collision_probability": "7/8",
+      "thinning": [
+        {
+          "probability": "1/100",
+          "hit_probability": "449/40000",
+          "lower": "9/832"
+        },
+        {
+          "probability": "1/8",
+          "hit_probability": "35/256",
+          "lower": "3/32"
+        },
+        {
+          "probability": "1/2",
+          "hit_probability": "1/2",
+          "lower": "3/16"
+        },
+        {
+          "probability": "1",
+          "hit_probability": "7/8",
+          "lower": "9/40"
+        }
+      ],
+      "deletion_masks_checked": 3,
+      "transparent_event_checks": 3,
+      "weighted_collision_checks": 3
+    },
+    {
+      "name": "path-hidden-source",
+      "vertices": 4,
+      "edges": 3,
+      "observation_sites": [
+        1,
+        2
+      ],
+      "current_states": 27,
+      "source_component_atoms": 9,
+      "fixed_endpoint_path_checks": 160,
+      "source_occupation_checks": 20,
+      "variance": "173/9",
+      "normalized_fourth_defect_half": "39279/59858",
+      "collision_probability": "907369/4309776",
+      "intersection_mean": "11002177/38787984",
+      "intersection_second_moment": "5557963/12929328",
+      "second_moment_diagram": "5135563/3232332",
+      "full_collision_probability": "1475911/2154888",
+      "thinning": [
+        {
+          "probability": "1/100",
+          "hit_probability": "3386981/1197160000",
+          "lower": "121047898739329/44638851904375536"
+        },
+        {
+          "probability": "1/8",
+          "hit_probability": "10647695/310303872",
+          "lower": "121047898739329/5377643483788080"
+        },
+        {
+          "probability": "1/2",
+          "hit_probability": "9584249/77575968",
+          "lower": "121047898739329/2817129891141072"
+        },
+        {
+          "probability": "1",
+          "hit_probability": "907369/4309776",
+          "lower": "121047898739329/2390377625699904"
+        }
+      ],
+      "deletion_masks_checked": 9,
+      "transparent_event_checks": 3,
+      "weighted_collision_checks": 3
+    },
+    {
+      "name": "star",
+      "vertices": 4,
+      "edges": 3,
+      "observation_sites": [
+        1,
+        2,
+        3
+      ],
+      "current_states": 27,
+      "source_component_atoms": 10,
+      "fixed_endpoint_path_checks": 160,
+      "source_occupation_checks": 20,
+      "variance": "10",
+      "normalized_fourth_defect_half": "19/25",
+      "collision_probability": "284419/409600",
+      "intersection_mean": "9681/12800",
+      "intersection_second_moment": "7257/8192",
+      "second_moment_diagram": "33453/10240",
+      "full_collision_probability": "647/800",
+      "thinning": [
+        {
+          "probability": "1/100",
+          "hit_probability": "96727133/12800000000",
+          "lower": "1487647/203222400"
+        },
+        {
+          "probability": "1/8",
+          "hit_probability": "4903903/52428800",
+          "lower": "4462941/66793600"
+        },
+        {
+          "probability": "1/2",
+          "hit_probability": "593633/1638400",
+          "lower": "4462941/31388800"
+        },
+        {
+          "probability": "1",
+          "hit_probability": "284419/409600",
+          "lower": "1487647/8496000"
+        }
+      ],
+      "deletion_masks_checked": 10,
+      "transparent_event_checks": 3,
+      "weighted_collision_checks": 3
+    },
+    {
+      "name": "square",
+      "vertices": 4,
+      "edges": 4,
+      "observation_sites": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "current_states": 81,
+      "source_component_atoms": 13,
+      "fixed_endpoint_path_checks": 160,
+      "source_occupation_checks": 20,
+      "variance": "320/41",
+      "normalized_fourth_defect_half": "503/800",
+      "collision_probability": "114559/168100",
+      "intersection_mean": "1600/1681",
+      "intersection_second_moment": "67939/42025",
+      "second_moment_diagram": "14156800/2825761",
+      "full_collision_probability": "114559/168100",
+      "thinning": [
+        {
+          "probability": "1/100",
+          "hit_probability": "622821901/65664062500",
+          "lower": "1600/175267"
+        },
+        {
+          "probability": "1/8",
+          "hit_probability": "19609353/172134400",
+          "lower": "320/4123"
+        },
+        {
+          "probability": "1/2",
+          "hit_probability": "539403/1344800",
+          "lower": "1600/10529"
+        },
+        {
+          "probability": "1",
+          "hit_probability": "114559/168100",
+          "lower": "100/553"
+        }
+      ],
+      "deletion_masks_checked": 13,
+      "transparent_event_checks": 3,
+      "weighted_collision_checks": 3
+    },
+    {
+      "name": "shared-squares",
+      "vertices": 6,
+      "edges": 7,
+      "observation_sites": [
+        0,
+        2,
+        4,
+        5
+      ],
+      "current_states": 2187,
+      "source_component_atoms": 36,
+      "fixed_endpoint_path_checks": 756,
+      "source_occupation_checks": 42,
+      "variance": "1612/187",
+      "normalized_fourth_defect_half": "116173/162409",
+      "collision_probability": "37829751337/51113522889",
+      "intersection_mean": "289297252/334075313",
+      "intersection_second_moment": "174920353280/153340568667",
+      "second_moment_diagram": "794102285691200/198598753545049",
+      "full_collision_probability": "342229867729/460021706001",
+      "thinning": [
+        {
+          "probability": "1/100",
+          "hit_probability": "2599548279640727/300667781700000000",
+          "lower": "6046812026065796164/723534669557108473259"
+        },
+        {
+          "probability": "1/8",
+          "hit_probability": "66653863292485/628082969260032",
+          "lower": "6046812026065796164/81121595187744117487"
+        },
+        {
+          "probability": "1/2",
+          "hit_probability": "981684765541/2453449098672",
+          "lower": "6046812026065796164/39225090337568181241"
+        },
+        {
+          "probability": "1",
+          "hit_probability": "37829751337/51113522889",
+          "lower": "1511703006516449041/8060584882301381300"
+        }
+      ],
+      "deletion_masks_checked": 36,
+      "transparent_event_checks": 3,
+      "weighted_collision_checks": 3
+    },
+    {
+      "name": "complete-four",
+      "vertices": 4,
+      "edges": 6,
+      "observation_sites": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "current_states": 729,
+      "source_component_atoms": 15,
+      "fixed_endpoint_path_checks": 160,
+      "source_occupation_checks": 20,
+      "variance": "1289/27",
+      "normalized_fourth_defect_half": "1644387/1661521",
+      "collision_probability": "3632073929/3633746427",
+      "intersection_mean": "4560605603/1211248809",
+      "intersection_second_moment": "17624952419/1211248809",
+      "second_moment_diagram": "50290332520460/883000381761",
+      "full_collision_probability": "3632073929/3633746427",
+      "thinning": [
+        {
+          "probability": "1/100",
+          "hit_probability": "210736055946713/5677728792187500",
+          "lower": "20799123466114993609/630437225970022425533"
+        },
+        {
+          "probability": "1/8",
+          "hit_probability": "34269087275/87209914248",
+          "lower": "20799123466114993609/122226640314394557449"
+        },
+        {
+          "probability": "1/2",
+          "hit_probability": "19952026187/21802478562",
+          "lower": "20799123466114993609/89082471684679696487"
+        },
+        {
+          "probability": "1",
+          "hit_probability": "3632073929/3633746427",
+          "lower": "20799123466114993609/83558443579727219660"
+        }
+      ],
+      "deletion_masks_checked": 15,
+      "transparent_event_checks": 3,
+      "weighted_collision_checks": 3
+    },
+    {
+      "name": "disconnected",
+      "vertices": 4,
+      "edges": 2,
+      "observation_sites": [
+        1,
+        2,
+        3
+      ],
+      "current_states": 9,
+      "source_component_atoms": 3,
+      "fixed_endpoint_path_checks": 96,
+      "source_occupation_checks": 20,
+      "variance": "7",
+      "normalized_fourth_defect_half": "43/49",
+      "collision_probability": "625/784",
+      "intersection_mean": "625/784",
+      "intersection_second_moment": "625/784",
+      "second_moment_diagram": "625/196",
+      "full_collision_probability": "89/98",
+      "thinning": [
+        {
+          "probability": "1/100",
+          "hit_probability": "25/3136",
+          "lower": "625/80752"
+        },
+        {
+          "probability": "1/8",
+          "hit_probability": "625/6272",
+          "lower": "625/8624"
+        },
+        {
+          "probability": "1/2",
+          "hit_probability": "625/1568",
+          "lower": "125/784"
+        },
+        {
+          "probability": "1",
+          "hit_probability": "625/784",
+          "lower": "625/3136"
+        }
+      ],
+      "deletion_masks_checked": 3,
+      "transparent_event_checks": 3,
+      "weighted_collision_checks": 3
+    },
+    {
+      "name": "zero-coupling",
+      "vertices": 3,
+      "edges": 2,
+      "observation_sites": [
+        1,
+        2
+      ],
+      "current_states": 3,
+      "source_component_atoms": 1,
+      "fixed_endpoint_path_checks": 36,
+      "source_occupation_checks": 12,
+      "variance": "1",
+      "normalized_fourth_defect_half": "1",
+      "collision_probability": "0",
+      "intersection_mean": "0",
+      "intersection_second_moment": "0",
+      "second_moment_diagram": "0",
+      "full_collision_probability": "1",
+      "thinning": [
+        {
+          "probability": "1/100",
+          "hit_probability": "0",
+          "lower": "0"
+        },
+        {
+          "probability": "1/8",
+          "hit_probability": "0",
+          "lower": "0"
+        },
+        {
+          "probability": "1/2",
+          "hit_probability": "0",
+          "lower": "0"
+        },
+        {
+          "probability": "1",
+          "hit_probability": "0",
+          "lower": "0"
+        }
+      ],
+      "deletion_masks_checked": 1,
+      "transparent_event_checks": 3,
+      "weighted_collision_checks": 3
+    }
+  ],
+  "guard": {
+    "tanh_K": "1/2",
+    "source": "sigma_0+sigma_1",
+    "weak_pin_guard": [
+      {
+        "p": "1/1000",
+        "collision_hit": "4499/4000000",
+        "pin_contrast_over_V_squared": "26993/24000000",
+        "excess": "1/24000000"
+      },
+      {
+        "p": "1/100",
+        "collision_hit": "449/40000",
+        "pin_contrast_over_V_squared": "2693/240000",
+        "excess": "1/240000"
+      },
+      {
+        "p": "1/8",
+        "collision_hit": "35/256",
+        "pin_contrast_over_V_squared": "209/1536",
+        "excess": "1/1536"
+      },
+      {
+        "p": "1/2",
+        "collision_hit": "1/2",
+        "pin_contrast_over_V_squared": "47/96",
+        "excess": "1/96"
+      },
+      {
+        "p": "1",
+        "collision_hit": "7/8",
+        "pin_contrast_over_V_squared": "5/6",
+        "excess": "1/24"
+      }
+    ],
+    "scope": "Refutes coefficient-one transfer from independent augmented-cluster hits to physical contrast, at every positive pin density. Does not refute a smaller constant."
+  },
+  "all_checks_passed": true,
+  "scope": "The two-visit inequality is an identified primary theorem. The consequences and exact finite checks do not give a reverse interlacement comparison or a critical non-Gaussian limit.",
+  "script_sha256": "adaf008ac510513c8aaeb474dcb1c350c002bd3221821b66547a4c180f2cda47"
+}

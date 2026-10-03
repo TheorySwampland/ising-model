@@ -1,0 +1,46 @@
+{
+  "research_date": "2026-10-03",
+  "baseline": "a384d2f26238e8cf571703f1fa3c60c52cf9ec44",
+  "primary": {
+    "authors": [
+      "Michael Aizenman",
+      "Hugo Duminil-Copin"
+    ],
+    "title": "Marginal triviality of the scaling limits of critical 4D Ising and phi_4^4 models",
+    "arxiv": "1912.07973v4",
+    "url": "https://arxiv.org/html/1912.07973v4",
+    "checked_passages": [
+      "Section 3.2, (3.11): exact two-sourced-current representation of the fourth cumulant",
+      "(3.13)-(3.14): addition of two independent sourceless currents gives an UPPER comparator",
+      "Lemma A.1 and first equality of (A.7): source-cluster deletion factorization",
+      "Proposition A.3, (A.10)-(A.13): one/two visits and the retained negative subtraction"
+    ],
+    "scope": "Only finite switching/GKS statements and their finite proofs are used; no four-dimensional limiting theorem, mixing result or random-walk invariance principle is used."
+  },
+  "internal_dependencies": [
+    {
+      "path": "work/selected-bubble-source-scales.md",
+      "claim": "Selected inner exponent a>3/2 gives B comparable to chi_N^2/N^3 and positive macroscopic source ratio. The strict growth hypothesis is not proved for all critical scales."
+    },
+    {
+      "path": "work/overlap-operator-tangent.md",
+      "claim": "Under explicit conditional Coulomb covariance-tangent input, a fixed smooth ball source has limiting ratio greater than 1/2."
+    }
+  ],
+  "predecessor_read_only": [
+    {
+      "path": "research/critical-3d-ising-conformal-limit/work/current-source-occupation.md",
+      "use": "Checked the definition of the positive source mixture and distinguished earlier whole-cluster occupation moments."
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit/work/current-visitation-identity.md",
+      "use": "Distinguished the older physical four-source event and sourceless-root deletion identity from the present independent augmented collisions."
+    }
+  ],
+  "unproved": [
+    "A reverse comparison from independent augmented collisions to physical fourth-defect interlacement",
+    "A volume-uniform lower bound for deletion loss on typical intersecting source clusters",
+    "The binary finite-strength quadratic minorant",
+    "Critical non-Gaussianity or any complete conformal scaling limit"
+  ]
+}
