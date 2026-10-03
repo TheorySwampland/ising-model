@@ -1,0 +1,45 @@
+{
+  "research_date": "2026-10-04",
+  "baseline": "4762072426dc8b56d4044a2166da812ff9f02d77",
+  "primary_inputs": [
+    {
+      "authors": "Michael Aizenman and Hugo Duminil-Copin",
+      "title": "Marginal triviality of the scaling limits of critical 4D Ising and phi_4^4 models",
+      "url": "https://arxiv.org/html/1912.07973v4",
+      "locations": [
+        "(3.8)-(3.11)",
+        "Appendix A, component factorization"
+      ],
+      "use": "Finite current normalizers, source-weighted physical fourth-defect connection, component factorization. No four-dimensional limiting theorem is applied."
+    },
+    {
+      "author": "Marcin Lis",
+      "title": "The Planar Ising Model and Total Positivity",
+      "journal": "Journal of Statistical Physics 166 (2017), 72-89",
+      "doi": "10.1007/s10955-016-1690-x",
+      "url": "https://link.springer.com/article/10.1007/s10955-016-1690-x",
+      "locations": [
+        "Section 3 explicitly permits arbitrary finite graphs",
+        "Lemma 3.1 and its sinh/cosh proof"
+      ],
+      "use": "Standard single-current parity/support law; rederived to identify double-current even-decoration probability tanh^2 K. Planar total positivity is not used."
+    }
+  ],
+  "directly_derived": [
+    "Even insertion coefficient sinh^2 K and qualifying cut parity",
+    "Identity between separated physical component law and sequential subprobability",
+    "Native boundary-energy and contact/pivotal ratio",
+    "Finite conditional Bernoulli differentiation and positive response integral"
+  ],
+  "internal_inputs": [
+    "work/sequential-source-packing.md",
+    "work/many-source-deletions.md",
+    "work/source-cluster-collision.md"
+  ],
+  "not_claimed": [
+    "New general random-current representation",
+    "Critical pivotal or native-contact bound",
+    "Physical thermal interpretation of frozen-parity flow",
+    "Independent review or formal verification"
+  ]
+}

@@ -1,0 +1,182 @@
+{
+  "all_checks_passed": true,
+  "arithmetic": "Integer/Fraction; no cutoff in current multiplicities.",
+  "baseline": "4762072426dc8b56d4044a2166da812ff9f02d77",
+  "counts": {
+    "boundary_energy_identities": 28,
+    "contact_pivotal_ratio_identities": 8,
+    "edge_bridge_contact_identities": 28,
+    "independent_current_reconstructions": 9,
+    "induced_spin_domains": 166,
+    "packing_atoms": 418,
+    "parity_decoration_marked_atoms": 48492,
+    "response_flow_identities": 27,
+    "spin_configurations": 1281,
+    "total_current_source_allocations": 85596,
+    "total_current_support_parity_states": 2587
+  },
+  "curvature_guards": {
+    "path_at_one": "4/289",
+    "triangle_at_one": "-11/18225"
+  },
+  "examples": [
+    {
+      "accepted_weighted_contact": null,
+      "defect": "1",
+      "mean_bridges_given_physical_meeting": null,
+      "model": "isolated",
+      "native_bridge_mean": "0",
+      "response_coefficients": [
+        "1"
+      ],
+      "sequential_edge_contact_mass": "0"
+    },
+    {
+      "accepted_weighted_contact": "1/3",
+      "defect": "5/6",
+      "mean_bridges_given_physical_meeting": "1/15",
+      "model": "edge",
+      "native_bridge_mean": "1/18",
+      "response_coefficients": [
+        "7/9",
+        "1/18"
+      ],
+      "sequential_edge_contact_mass": "1/6"
+    },
+    {
+      "accepted_weighted_contact": "2/35",
+      "defect": "219/289",
+      "mean_bridges_given_physical_meeting": "4/219",
+      "model": "path_hidden",
+      "native_bridge_mean": "4/289",
+      "response_coefficients": [
+        "217/289",
+        "0",
+        "2/289"
+      ],
+      "sequential_edge_contact_mass": "22/289"
+    },
+    {
+      "accepted_weighted_contact": "1729/6525",
+      "defect": "133/162",
+      "mean_bridges_given_physical_meeting": "13/225",
+      "model": "triangle",
+      "native_bridge_mean": "1729/36450",
+      "response_coefficients": [
+        "4699/6075",
+        "862/18225",
+        "8/18225",
+        "-1/4050"
+      ],
+      "sequential_edge_contact_mass": "109/405"
+    },
+    {
+      "accepted_weighted_contact": "38/141",
+      "defect": "115/162",
+      "mean_bridges_given_physical_meeting": "38/345",
+      "model": "star",
+      "native_bridge_mean": "19/243",
+      "response_coefficients": [
+        "155/243",
+        "16/243",
+        "1/162",
+        "0"
+      ],
+      "sequential_edge_contact_mass": "19/81"
+    },
+    {
+      "accepted_weighted_contact": "5/36",
+      "defect": "503/800",
+      "mean_bridges_given_physical_meeting": "165/2012",
+      "model": "square",
+      "native_bridge_mean": "33/640",
+      "response_coefficients": [
+        "59389/102400",
+        "2349/51200",
+        "153/51200",
+        "-3/51200",
+        "-3/102400"
+      ],
+      "sequential_edge_contact_mass": "33/80"
+    },
+    {
+      "accepted_weighted_contact": "11809/85011",
+      "defect": "199247/284258",
+      "mean_bridges_given_physical_meeting": "11809/199247",
+      "model": "square_leaf",
+      "native_bridge_mean": "11809/284258",
+      "response_coefficients": [
+        "94155/142129",
+        "5068/142129",
+        "729/284258",
+        "36/142129",
+        "1/284258",
+        "-1/284258"
+      ],
+      "sequential_edge_contact_mass": "69267/284258"
+    },
+    {
+      "accepted_weighted_contact": "438523/3451256",
+      "defect": "544737/976144",
+      "mean_bridges_given_physical_meeting": "438523/4357896",
+      "model": "shared_squares",
+      "native_bridge_mean": "438523/7809152",
+      "response_coefficients": [
+        "253053491/499785728",
+        "23660505/499785728",
+        "268803/62473216",
+        "447/3904576",
+        "-6993/249892864",
+        "-279/62473216",
+        "-93/499785728",
+        "1/26304512"
+      ],
+      "sequential_edge_contact_mass": "438523/976144"
+    },
+    {
+      "accepted_weighted_contact": "1/10",
+      "defect": "11/16",
+      "mean_bridges_given_physical_meeting": "1/22",
+      "model": "disconnected_zero",
+      "native_bridge_mean": "1/32",
+      "response_coefficients": [
+        "21/32",
+        "1/32",
+        "0",
+        "0"
+      ],
+      "sequential_edge_contact_mass": "133/1152"
+    }
+  ],
+  "fixed_endpoint_path_guard": [
+    {
+      "conditional_bridge_count": 1,
+      "connection": "1/4",
+      "length": 1
+    },
+    {
+      "conditional_bridge_count": 2,
+      "connection": "1/16",
+      "length": 2
+    },
+    {
+      "conditional_bridge_count": 4,
+      "connection": "1/256",
+      "length": 4
+    },
+    {
+      "conditional_bridge_count": 8,
+      "connection": "1/65536",
+      "length": 8
+    },
+    {
+      "conditional_bridge_count": 16,
+      "connection": "1/4294967296",
+      "length": 16
+    }
+  ],
+  "models": 9,
+  "scope": "Finite source-averaged local identities and frozen-parity connection flow. No uniform pivotal multiplicity, critical contact lower bound, or conformal limit is certified.",
+  "script_sha256": "a5bbfb8deb65a3050cb9c3aa7df9dc25e7e299eb58f0dfdd8c5689b35cf91dba",
+  "single_edge_thermal_K_derivative": "1/3"
+}

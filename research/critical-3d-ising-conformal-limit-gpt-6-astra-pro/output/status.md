@@ -1,100 +1,65 @@
 # Research status
 
-Updated 2026-10-03. The [fixed mathematical target](../input/problem.md) remains unresolved. Critical non-Gaussianity, pure-power normalization, a unique full spin-field limit and special conformal covariance have not been established. A vanishing-defect Gaussian candidate is an explicit hypothesis in the applications below, not an established branch of the actual model.
+Updated 2026-10-04. The [fixed target](../input/problem.md) remains unresolved. Critical non-Gaussianity, pure-power normalization, a unique full spin-field limit and special conformal covariance have not been established. The latest results are finite current identities, not new critical estimates.
 
-## Latest: a published raw-cumulant input replaces square-root loss propagation
+## Latest: native contact is an exact physical even-bridge observable
 
-The [domain-control note](../work/ursell-monotonicity-domain-control.md) explicitly adds Camia--Jiang--Newman, arXiv:2207.12247v2, Theorem 1 (7): correctly signed zero-field ferromagnetic Ursell functions are increasing in every coupling, including repeated source labels. This is an external theorem, not claimed as new or independently certified by finite tests. Its pair-interaction, zero-field and nonnegative-source scope is retained.
+The [bridge/contact theorem](../work/even-bridge-contact.md) uses a finite free zero-field ferromagnetic graph and one nonnegative source M, with V=E M^2 and delta=(3V^2-E M^4)/(2V^2). P_w is the PHYSICAL two-sourced-current law with two independently drawn source-weighted endpoint pairs, retaining all four labels. It has meeting probability delta. On its nonmeeting sector the two source components have exactly the previously defined sequential SUBPROBABILITY nu_H, of mass 1-delta. It is not the artificial diagonal-holding completion or independent augmented sampling.
 
-For original positive-source variance V and raw fourth defect D_4, genuine free deletion of any S satisfies
-
-\[
- 0\le D_4^S\le D_4-2\sum_{i\in S}w_i^4\le D_4,
- \qquad 0\le m_4-m_4^S\le3[V^2-(V^S)^2].
-\]
-
-Turning off incident edges first leaves independent source spins at removed vertices; their fourth cumulants are not discarded. The NORMALIZED defect can increase, as two independent spins with delta=1/2 and one remaining spin with delta^S=1 demonstrate. No mixed-field, signed-source, overlap-law or sourced-current monotonicity is inferred.
-
-For real |h_i|<=c w_i, the finite Wick-deficit inequality and this input also give a bound uniform over every induced deleted graph:
+For edge e={i,j}, A_e(S,T)=1_(i in S,j in T)+1_(j in S,i in T). A qualifying bridge B_e disconnects the common physical component into two parts which retain both labels of each original source pair. Cut parity forces its counts to be even in EACH current. Summing all positive even insertions gives
 
 \[
- |E_{H\setminus S}e^{itM_h}-e^{-t^2 V_h^S/2}|
- \le(c^4t^4D_4/16)e^{c^2Vt^2/2}.
+ P_w(B_e)=\sinh^2K_e\int A_e\,d\nu_H.
 \]
 
-The comparison Gaussian has the actual deleted variance. This is uniform finite-probe characteristic control, not an identification of deleted covariances or a statement about the entire microscopic law. Singular charges with growing envelope constants are outside this uniformity.
-
-## Arbitrary accepted packings and a longer unweighted process
-
-The [many-deletion theorem](../work/many-source-deletions.md) keeps the original V normalization in the k-step subprobability
+The coefficient is an open/closed odds ratio, not the opening probability tanh^2 K_e. Repeated labels, zero couplings, hidden source sites and loops are included. For the normalized accepted law Pi_H=nu_H/(1-delta), write c_adj=E_Pi sum_e sinh^2K_e A_e and b_sep=E_Pw[B_sep|meeting]. Then
 
 \[
- \nu_k=\prod_{j=0}^{k-1}(V_{A_j}/V)q_{A_j}(dS_{j+1}),
- \qquad A_j=H\setminus\bigcup_{i\le j}S_i.
+ (1-\delta)c_{adj}=\delta b_{sep},\qquad
+ \delta=c_{adj}/(c_{adj}+b_{sep})
 \]
 
-Current factorization makes it exchangeable. Write p_k=int nu_k and L_k=int nu_k[1-V_(A_k)/V]. The exact recurrences imply
+when 0<delta<1 and the denominator is nonzero. Pure parity-core connection need not have any qualifying bridge, so the degenerate ratio is not used. Uniform c_adj>=c_0>0 and b_sep<=b_0 would give delta>=c_0/(c_0+b_0). Neither is proved on the critical sequence. Fixed-scale smoothed contact does not supply native adjacency.
+
+There is an exact true-boundary-energy form. With F_j^S=E_(H minus S)[M_remaining sigma_j], padded by zero on S, the one-visit identity cancels the remaining-variance normalization and gives
 
 \[
- \boxed{L_k\le k\delta,\qquad p_k\ge\max(0,1-\tbinom{k}{2}\delta),
- \quad\delta=D_4/(2V^2).}
+ E_{P_w}B_{sep}={1\over V}E_{q_H}\sum_{\{i,j\}\in E}\sinh^2K_{ij}
+ [1_{i\in S}(F_j^S)^2+1_{j\in S}(F_i^S)^2].
 \]
 
-The coefficients are first-order sharp on independent equal-weight spins. At k=2 this improves the previous bound 2delta+2sqrt(15)sqrt(delta) to 2delta. Each accepted one-coordinate marginal is within 1-p_k in total variation of q_H; the joint law is not thereby independent. Zero-variance remainders have zero continuation mass.
+The potential is recomputed in the genuine free induced graph. This identity does not equate its boundary energy with source loss or capacity.
 
-For the DIFFERENT unweighted procedure which always samples q_(A_j) in the current remainder, let V_j be its remaining source variance and absorb the process when V_j=0. Its exact drift is
+## Positive frozen-parity response, with the deformation fixed precisely
+
+The [connection-flow note](../work/frozen-parity-connection-flow.md) uses the standard single-current parity/support decomposition (Lis, Lemma 3.1), rederived from the edge sums. After drawing the ORIGINAL endpoint pairs and both full parity subgraphs, all unforced union edges are conditionally independent with opening probabilities tanh^2 K_e. Multiply only these probabilities by lambda in [0,1] and let Theta(lambda) be the source-pair connection probability. Then
 
 \[
- E[V_j^2-V_{j+1}^2\mid\mathcal F_j]
- =D_4(A_j)-E[(V_j-V_{j+1})^2\mid\mathcal F_j].
+ \Theta(1)=\delta,\quad \Theta'\ge0,\quad
+ \lambda\Theta'(\lambda)=E B_{sep}(\lambda),\quad
+ \delta=\Theta(0)+\int_0^1 E B_{sep}(\lambda)\,d\lambda/\lambda.
 \]
 
-Consequently
+Everything is a finite polynomial calculation, so no infinite-volume differentiation interchange is used. The initial value is connection in the union of parity cores. The endpoint derivative equals the boundary-energy expression above. A positive response integral or parity-core meeting lower bound would be useful, but neither is established.
 
-\[
- \boxed{E[1-V_m/V]\le\min(1,2m\delta),\qquad
- P\{\max_{j\le m}(1-V_j/V)\ge\varepsilon\}
- \le\min(1,2m\delta/(2\varepsilon-\varepsilon^2)).}
-\]
+The interpolation is NOT a thermal change: on one edge at tanh K=1/2, source (1,1), Theta(lambda)=7/9+lambda/18, whereas partial_K delta=1/3. A full-source path example has Theta''(1)=4/289>0 and a full-source triangle has Theta''(1)=-11/18225<0, excluding both universal curvature signs. A degree-two path with fixed repeated source pairs at opposite ends has conditional bridge count equal to its length at one fixed finite coupling. That guard excludes endpoint-uniform multiplicity bounds, not bounds after the required nonnegative-source averaging.
 
-These finite results need no Gaussian tangent, exponent or field-law assumption. They permit m_N=o(delta_N^(-1)) actual deletions with vanishing mean loss if delta_N tends to zero. The accepted packing's near-unit acceptance instead needs k_N^2 delta_N->0. These two laws and two step-count regimes are not conflated.
+## Many-deletion and conditional-limit results retained
 
-Under the earlier plateau and covariance envelope, one application of the FK coupling to the FULL deleted union gives squared local H^(-s) field error at most C(2m delta_N)^eta, eta=(a+2s-3)/a. Tested replica-product error is at most C_g(2m delta_N)^beta, beta=(2a-3)/a. The fresh remaining field is coupled to an original field independent of the entire history. This is not a statement about the replicas that generated a current.
+The preceding [domain-control theorem](../work/ursell-monotonicity-domain-control.md) explicitly uses the published Camia--Jiang--Newman zero-field Ursell monotonicity theorem. Genuine deletion has raw D_4^S<=D_4-2 sum_(i in S) w_i^4; the normalized ratio need not decrease. Its uniform finite-probe Gaussian approximation uses each deleted model's OWN covariance and is not a mixed-field or singular-test theorem.
 
-## Fixed-test refresh for a growing population: conditional application
+[Many sequential deletions](../work/many-source-deletions.md) retain the exact accepted-packing bounds L_k<=k delta and p_k>=1-binom(k,2)delta, and the unweighted bound E[1-V_m/V]<=2m delta. Thus m_N delta_N->0 permits negligible total loss if delta_N->0. The fixed-test refresh and empirical characteristic bound m^(-1/2)+C_g(m delta)^((2a-3)/(2a)) require the stated spatial assumptions and, for the limiting law, the Gaussian candidate. Neither growing-dimensional total-variation independence nor microscopic contact continuity follows.
 
-Retain the selected envelope with a>3/2 and a fixed bounded occupation test g. The original-normalized colored-source identity, raw defect monotonicity and product transport give, for ANY induced remainder with loss l,
+The [sequential pair](../work/sequential-source-packing.md) retains its exact holding-chain meeting probability and TV separation from independent sampling. [Smoothed contact and intersection local time](../work/sequential-occupation-and-contact.md) distinguish independent and sequential pairs. The native bridge identity does not remove that distinction.
 
-\[
- |\phi_{H\setminus U}(g)-\phi_H(g)|\le C_g(l^r+\delta^r),
- \qquad r=(2a-3)/(2a),
-\]
+The [occupation resolvent](../work/source-occupation-resolvent.md) identifies a source-weighted integrated-lifetime Brownian occupation law only under its explicit Gaussian-tangent and covariance hypotheses. [Product transport](../work/overlap-product-deletion-transport.md), [charge pairing](../work/annealed-current-charge-trace.md) and [deleted boundary layers](../work/deleted-charge-trace-boundary-layer.md) do not identify absorbing random domains. [Boundary screening](../work/boundary-prediction-and-screening.md) remains L=P-T, with the positive averaged absorption fraction unproved.
 
-provided the ORIGINAL overlap characteristic function at that fixed g is bounded away from zero. No division by the remainder's source variance is used. Under the specified Gaussian candidate assumptions the characteristic denominator has the strictly positive determinant limit, so this fixed-test condition holds.
+[FK source martingale](../work/source-martingale-deletion-coupling.md), [field transport](../work/random-deleted-field-transport.md), [operator stability](../work/random-deletion-operator-stability.md), [capacity](../work/source-cluster-capacity-and-deletion.md), [collisions](../work/source-cluster-collision.md), [selected scales](../work/selected-bubble-source-scales.md) and [operator tangent](../work/overlap-operator-tangent.md) retain their scopes. Infinite-state marginals are not substituted for same-size free boxes. Channel, cubic-response and common-posterior routes remain accessible through the [research ledger](../work/research-ledger.md). Historical restoration records remain authoritative.
 
-For m successive unweighted components, bounded complex martingale differences then prove
+## Verification and immediate obligation
 
-\[
- E\left|m^{-1}\sum_{j=1}^m e^{i\mu_{S_j}(g)}-\phi_H(g)\right|
- \le m^{-1/2}+C_g(m\delta)^r.
-\]
+The [new checker](../checks/check_even_bridge_response.py) runs nine models and 166 induced spin domains. It compares the entire disjoint pair law constructed from spins/connected-weight recursion with two separate current constructions: individual parity subgraphs plus decorations, and total-2K-current allocation. The final suite contains 48,492 marked parity/decoration atoms, 2,587 total-current states, 85,596 source allocations, 28 bridge/contact identities, 28 deleted-potential identities, eight exact contact/pivotal ratios and 27 response-flow checks. All current multiplicities are summed without truncation. Curvature, fixed-endpoint and thermal-derivative guards are exact.
 
-Thus when m_N->infinity and m_N delta_N->0, empirical characteristic averages converge to those of the identified single-occupation law. Any FIXED number of deterministic stages up to m_N has the independent limiting occupation laws. In the Coulomb candidate they are the previously identified source-weighted integrated-lifetime Brownian-bridge occupations. No growing-dimensional total-variation independence, path convergence, support convergence or contact continuity is claimed. The existing two-component microscopic TV obstruction remains valid.
+See [report](even-bridge-response-checks.json), [sources](../input/sources/even-bridge-response.json), [self-review](../work/review-even-bridge-response.md), and [ledger](../work/even-bridge-ledger.md). Acceptance uses integers/Fraction only. The final script is rerun and the reports are byte-compared. General results rely on the full derivations and attributed primary identities; finite tests do not certify a critical limit. Other historical suites were not rerun. No independent-agent, proof-assistant or literature-wide novelty claim is made.
 
-The exact two-component fixed-test factorization also improves from O(delta^(beta/4)) to O(delta^(beta/2)). These constants still depend on the fixed test; a singular contact mollifier cannot be substituted with an unstated uniform bound. The elementary source-size inequality delta>=V/(sum w)^2 gives delta_N>=c chi_N/N^3 for the normalized smooth source, so m_N delta_N->0 already stays below the naive volume-filling scale. It is not a positive continuum-defect lower bound.
-
-## Earlier results and unresolved directions retained
-
-The [sequential pair](../work/sequential-source-packing.md) still has the exact physical meeting probability delta under its reversible, dependent coupling. Its accepted law has TV distance equal to the independent collision probability from the product law. [Smoothed contact](../work/sequential-occupation-and-contact.md) and independent intersection local time keep their explicit limits and the failure of automatic microscopic transfer. The all-scale occupation-mass coefficients and improved charge-trace spatial exponents are unchanged.
-
-The [occupation resolvent](../work/source-occupation-resolvent.md) identifies a unique restricted law ONLY under the stated Gaussian-tangent, separated-covariance and moment hypotheses. [Product transport](../work/overlap-product-deletion-transport.md), [independent charge pairing](../work/annealed-current-charge-trace.md) and [deleted boundary layers](../work/deleted-charge-trace-boundary-layer.md) do not identify an absorbing random-domain limit.
-
-The [boundary identity](../work/boundary-prediction-and-screening.md) remains L=P-T: original-boundary prediction can be canceled by mixed-field screening. CJN's zero-field theorem does not give a screening bound at those mixed fields. [FK martingale](../work/source-martingale-deletion-coupling.md), [local field transport](../work/random-deleted-field-transport.md), [operator stability](../work/random-deletion-operator-stability.md), [capacity](../work/source-cluster-capacity-and-deletion.md), [collisions](../work/source-cluster-collision.md), [selected scales](../work/selected-bubble-source-scales.md) and [operator tangent](../work/overlap-operator-tangent.md) retain their scopes. In particular the strict inner-growth condition is not proved on every critical scale, and infinite-state marginals are not same-size free boxes.
-
-[Source-resolved contrast](../work/source-resolved-contrast.md), [cubic response](../work/cubic-defect-response.md), [channel order](../work/defect-preserving-channel-order.md) and [common-posterior Bochner](../work/common-posterior-bochner.md) remain parallel routes. A physical positive-defect/contrast lower bound, singular boundary/contact estimate or averaged absorption gap is still missing. Pure-power normalization, full-limit uniqueness and special conformal covariance are independent obligations. Historical restoration mappings remain authoritative; other history is linked through [the research ledger](../work/research-ledger.md).
-
-## Verification
-
-The new [checker](../checks/check_monotone_source_packing.py) treats ten finite models and 230 induced domains, with 3,815 repeated-label Ursell comparisons, 28 exact coupling derivatives, 5,628 signed Wick-coefficient checks and twelve characteristic-series coefficient identities. It independently sums 4,776 current support/parity states, checks 856 connected-weight factorizations, enumerates 3,115 ordered packing atoms and 9,832 exchangeability equalities, and separately checks 249 squared-variance drifts and 174 stopping bounds for the unweighted remainder chain. Current multiplicities are summed without cutoff. Independent-site examples check sharp coefficients and the normalized-monotonicity guard.
-
-See [report](monotone-source-packing-checks.json), [primary input record](../input/sources/ursell-monotonicity-packing.json), [self-review](../work/review-monotone-source-packing.md), and [ledger](../work/monotone-packing-ledger.md). All acceptance arithmetic is integer/Fraction. Final reports are rerun locally and byte-compared. The new limit and empirical statements rely on their written proofs and explicit assumptions; finite tests do not certify the CJN theorem or a critical scaling limit. Older suites were not rerun. No independent-agent, proof-assistant or literature-wide novelty certification is claimed. All changes stay inside this continuation unit.
+The next substantive task is a source-current-specific estimate on native adjacency and conditional bridge multiplicity, or a positive integral of the frozen-parity response. These are not implied by the existing weak Brownian occupation statements. The original four conformal-limit obligations remain unproved. All writes stay inside this continuation unit.
