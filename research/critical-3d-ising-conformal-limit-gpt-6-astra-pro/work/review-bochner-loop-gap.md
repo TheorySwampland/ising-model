@@ -1,0 +1,16 @@
+# Self-review of the Bochner and loop-corrected gap batch
+
+Date: 2026-10-03. This is a self-review with separate exact computational formulations, not an independent-agent review or formal proof certificate.
+
+* The signed derivative is independent of its differentiated bit and changes global parity. Its adjoint is measure dependent. Every factor of 1/4 and the ordered off-diagonal sum was checked through direct operator multiplication; the two-fiber correction has coefficient 1/16 when expressed using conditional probabilities.
+* The general full gap is proved first by the finite self-adjoint spectrum. It is then applied to the odd, mean-zero signed derivatives of an even function. This supplies the extra factor two without an unjustified low-degree restriction or a claim that the first biased-product chaos vanishes.
+* The covariance envelope norm is taken AFTER the entrywise supremum. A supremum of operator norms does not supply this envelope. Noise amplitudes theta are square roots of q; the denominator is (1-sqrt(q_*))^3, not (1-q_*)^3.
+* Ding--Song--Sun is an explicitly checked external pairwise-Ising input. Its arbitrary mixed-sign fields cover the actual punctured posterior fields. The forest overlap is exactly pairwise Ising at atanh(tanh(K)^2), including hidden vertices. Cyclic overlaps are not treated as the same model.
+* The global cyclic correction W follows from the full finite high-temperature expansion at doubled couplings. W has a nonnegative Walsh expansion, which is sufficient for the ZERO-field base-correlation comparison by GKS. No such tilted covariance comparison is asserted. A punctured square supplies an exact failure even for arbitrarily small positive q.
+* The source is absent from the gap theorem and therefore need not lie on observed vertices. The complete information corollary has B^2 Var(H) normalization. It does not settle the sharper B sum F_i^4 source-profile conjecture on all trees.
+* In the loop spectral comparison the normalizer E_nu W cancels between variance and the arithmetic form. The loop cost is Xi, not Xi squared. Changing the probability law also changes the generator; forms, not individual rates, are compared.
+* Tree attachments can be arbitrarily large and observed, because even edge subsets contain no bridges. Their effect on the ACTUAL covariance norm is still retained. No core covariance is substituted for it.
+* Edge-sharing squares have the extra six-cycle term in Xi. Counting only the two four-cycles would miss it. The exact number is 20404/15625 at tanh K=1/3, and the displayed complete even-gap lower bound is 359375/275454 at Lambda<=1/16.
+* On critical cubic boxes Xi has an exponential lower bound. Thus this global reweighting does not complete the original target or prove a volume-uniform critical gap. The all-tilt Gaussian forest implication already present in earlier work is acknowledged; the new discrete theorem is not presented as the first forest consequence of the earlier criterion.
+
+Both scripts were run and rerun with byte-identical reports. PSD checks use exact rational Schur elimination, including zero-pivot guards; no rounded eigenspectrum is used. The critical CFT target, source-normalized full information bound, and macrocycle control are not certified by these checks.
