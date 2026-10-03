@@ -1,56 +1,64 @@
 # Research status
 
-Updated 2026-10-03. The [fixed critical-lattice proposition](../input/problem.md) remains unresolved. Pure-power normalization, unique full field convergence, non-Gaussianity and special conformal covariance have not been established by this unit. Auxiliary comparisons and method obstructions do not settle that conjunction.
+Updated 2026-10-03. The [fixed critical-lattice proposition](../input/problem.md) remains unresolved. This unit has not established pure-power normalization, unique full field convergence, non-Gaussianity or special conformal covariance for the specified critical model. Auxiliary theorems and obstructions are not completion of that conjunction.
 
-## Latest: the complete microscopic Gaussian experiment has an exact binary bracket
+## Latest positive result: full binary posterior dissipation and an even-gap class
 
-[Full channel bracketing](../work/binary-channel-bracketing.md) proves, for any dependent sign-vector input and any square-integrable target,
-
-\[
- I_H(B_{q_-(s)}^{\otimes D})\le I_H(\sqrt{s}X+Z)
- \le I_H(B_{q_+(s)}^{\otimes D}),
-\]
-
-where B_q has squared reliability q, `q_-(s)=E tanh^2(s+sqrt(s)Z)` and `q_+(s)=(exp(4s)-1)/(exp(4s)+3)`. Coordinate-dependent strengths are allowed. The comparison controls all measurable prediction and has no dimension factor or discarded-tail error. It follows from the exact arbitrary-prior gain `c^2 E[A/(1-m^2 A)]`; its optimal binary endpoints are `E A` and `J/(1+J)`, `J=E[A/(1-A)]`, for the local likelihood statistic squared A. This is explained-variance/less-noisy order, not a Blackwell degradation claim.
-
-The square-free products of all bounded local likelihood statistics have exactly the same full Gram matrix and source covariances as the lower binary experiment. Their linear projection therefore equals that binary information. Amplitude flags can strictly increase the complete continuous-output information; an exact two-site guard prevents mistaking this projection for full conditioning. The upper comparator handles this additional information without tail truncation. Both Gaussian coefficients are s+O(s^2), and the exact product comparison precedes any scale limit.
-
-## Binary source reduction and the remaining inverse estimate
-
-For the Ising source H=M^2-V, with V=E M^2 and nonnegative weights, [the source-reduction note](../work/binary-ising-source-reduction.md) expresses the COMPLETE binary even information as `b^T Mcal^{-1} b`. Here Mcal is the raw Gram matrix on all even subsets, including the empty set, with entries `theta_(S triangle T) (E sigma_(S triangle T))^2`. The source vector contains the corresponding mixed spin moments. The representation is finite and has no repeated local indices, but its size is exponential in the number of observations. No efficient large-volume inversion is claimed.
-
-Let C=G circ G, `Lambda(q)=||diag(sqrt(q)) C diag(sqrt(q))||` and `Acal(q)=sum_i q_i F_i^4`, where F_i=E[M sigma_i]. On every finite ferromagnetic graph and every independent symmetric-output channel family with q_*=max q_i<1, the optimal LINEAR prediction using all locally resummed pair features obeys
+The [binary spectral-flow theorem](../work/binary-spectral-flow.md) proves, for an arbitrary sign-vector input, centered square-integrable target H and independent binary noise of mean sqrt(q),
 
 \[
- I_{\rm pair}\le
- \sum_{i<j}\frac{q_iq_j\operatorname{Cov}(M^2,X_iX_j)^2}{(1-q_i)(1-q_j)}
- \le\frac{2\Lambda(q)\mathcal A(q)}{(1-q_*)^2}.
+ q I_H'(q)=\mathcal E_q(f_q),\qquad
+ f_q=\mathbb E[H\mid U_q],\qquad
+ \mathcal E_q(f)=\frac14\sum_i\mathbb E_{p_q}[f(U_q^i)-f(U_q)]^2.
 \]
 
-The proof conditions on the complete input and retains independent centered channel-noise products; it controls the full signed pair Gram matrix. It is not a sum of separately fitted feature information. FKG for coordinate likelihoods and odd linear regression give a necessary remainder beyond these pairs. At binary q=1/(8B), that remainder divided by V^2 is at least `31r/441-D_4/(2V^2)`, where `r=sum F_i^4/(BV^2)` and `D_4=3V^2-E M^4`. In the Gaussian experiment at s=1/(8B), it is at least `r/18-D_4/(2V^2)`. No upper bound on the remainder is asserted.
+Here p_q is the COMPLETE output law. The reversible flip rate is `(p_q(u)+p_q(u^i))/(4p_q(u))`. It is not the latent Ising generator or exactly the heat-bath generator. The latter's form satisfies `E_HB<=E_q<=(1-q)^(-1) E_HB`. Exact covariance/Dirichlet matrices on all Walsh features are also given, with no global inverse-norm estimate.
 
-The proposed source-sensitive bound `b^T Mcal^{-1}b <= K Lambda(q) Acal(q)` on a fixed small-Lambda interval remains UNPROVED for the relevant critical sequence. If obtained, exact channel bracketing transfers it to the full Gaussian experiment; together with a positive source ratio it would imply a nonzero normalized fourth defect. A uniform norm bound on Mcal^{-1} cannot replace this source-dependent problem: m independent Ising spectator edges already give norm `(1-cq)^(-m)`, while information about a source on one edge remains exactly constant. Weak source-free leaves realize the binary experiment exactly, including its even and odd target laws, but do not solve the inverse bound.
+For a latent-sign mixture `U_i=R Z_i`, where R is fair and Z_i are independent signs of means a_i, put A_0=sum a_i^2. If A_0<=1/4, EVERY even output function satisfies `E_p(f)>=(2-3A_0) Var_p(f)`, so the full even gap is at least 5/4. Arbitrary functions have gap at least 1-A_0. The proof keeps the hidden sign, transfers even functions to a biased product measure, and bounds the first product-chaos component rather than assuming it vanishes.
 
-## Actual critical-state channel scales
+For noised overlaps on a finite star, A_0 is at most the weighted overlap covariance norm Lambda(q). Thus Lambda(q)<=1/4 gives the same full even gap, with heterogeneous couplings, strengths and optional noisy hub observation. Product spectral decomposition also covers arbitrarily many independent such blocks. The full even sector includes products of TWO odd block functions; omitting them would give an incorrect tensorization. For m>=2 independent edge blocks with output pair correlation r, the exact full even gap is 2/(1+r), although their uncentered inverse-Gram norm grows as (1-r)^(-m).
 
-[The new critical-scale corollary](../work/critical-binary-channel-scales.md) checks Duminil-Copin--Panis Theorem 1.8 and Remark 1.9 in their free-state convention. For growing full cubic observation windows in the infinite critical state, a finite-window Rayleigh count gives `B_N >= (1/8) sum_(||z||<=floor(N/2)) G_c(z)^2 >= c sqrt(log N)`. Hence B_N tends to infinity without assuming an exponent or B_N~N.
+For the nonnegative Ising source M, retain V=E M^2, D_4=3V^2-E M^4, A=sum_D(E[M sigma_i])^4, B=||G circ G||, and r=A/(BV^2). A binary even gap gamma>1 on [alpha/B,tau/B] implies
 
-For fixed alpha and all sufficiently large N, the complete Gaussian information at alpha/B_N is bracketed by binary squared reliabilities `alpha/(B_N+alpha)` and `alpha/(B_N-3alpha)`. Their normalized strengths tend to alpha. This has no premise involving log|D_N|/B_N. It is not a rate for the information difference, nor a claim that a limiting information curve exists. The lower covariance bound is for infinite-state marginals, not a free measure on exactly the same finite cube. The required source ratio and full binary inverse estimate are still open.
+\[
+ \frac{D_4}{V^2}\ge \frac{2\alpha r}{1+\alpha}-4(\alpha/\tau)^\gamma.
+\]
 
-## Earlier results retained with their exact scope
+A suitable positive source ratio and sufficiently small fixed alpha would give non-Gaussianity. Conversely a vanishing-defect sequence with positive source ratio forces its actual source posterior to have Rayleigh quotient at most 1+delta somewhere on a fixed inverse-bubble window. The needed gap is NOT proved for the critical cubic model. A binary information comparison does not transfer a binary spectral gap to a Gaussian spectral gap.
 
-The [polynomial hierarchy](../work/polynomial-cumulant-hierarchy.md) controls every finite polynomial degree through mixed source cumulants. Its unmodified infinite positive sum diverges on one interacting edge; the new bounded-local-statistic approach avoids that particular representation, not all multi-site difficulty. The [quadratic theorem](../work/quadratic-overlap-information.md) controls signed quadratic overlap observables and gives a restricted quadratic gap of at least 10/7 at sB<=1/4. Neither result is a full even spectral-gap theorem.
+## A complete square-free source inequality, and why its sum is still insufficient
 
-The [pure fourth-cycle bound](../work/overlap-fourth-cycle-control.md) gives `||kappa_4(X)||_F^2<=36 tr(C^4)` and ordered-pair norm at most `6B^2`. The [critical specialization](../work/critical-fourth-cycle-scales.md) supplies `G_c(x,y)<=K/(1+||x-y||_infty)`, `tr(C_N^4)<=C N^4` and complete fourth-tensor control at strength alpha/N. B_N<=CN is known there, but the new logarithmic lower bound is not B_N>=cN. The conditional normalized envelope for inverse-bubble fourth-tensor control remains an input. Diagonal cumulants require B_N at least of order |D_N|^(1/4) for that particular uniform full-tensor norm; the logarithmic lower bound does not discharge this. Pure overlap and mixed source tensors remain distinct.
+The [square-free theorem](../work/squarefree-source-bound.md) proves for arbitrary sign inputs and centered targets
 
-The [even-gap window](../work/even-spectral-gap-criterion.md), [microscopic covariance criterion](../work/even-channel-curvature-criterion.md), [determinant field domain](../work/overlap-determinant-stability.md) and [covariance-inflation obstruction](../work/overlap-covariance-inflation.md) retain their stated hypotheses. The deterministic covariance domain is still too small for the old worst-field criterion. [Operator amplification](../work/overlap-operator-amplification.md) refutes sharp constant-one domination in a broader graph class, not the critical target.
+\[
+ I_H(U)\le\sum_{\varnothing\ne S\subseteq D}
+ \kappa(H,(X_i)_{i\in S})^2\prod_{i\in S}\frac{q_i}{1-q_i},\qquad q_i<1.
+\]
 
-[Readout admissibility](../work/gaussian-readout-admissibility.md), [optimal Gaussian completion](../work/optimal-gaussian-completion.md), [terminal compression](../work/terminal-compression-comparison.md), [partition dilation](../work/partition-dilation-balanced-squares.md), [overlapping-cycle obstructions](../work/overlapping-cycle-obstructions.md), [star/attachment bounds](../work/weighted-star-tree-attachments.md), [source recursion](../work/tree-source-message-recursion.md) and [tree/cycle comparison](../work/cycle-syndrome-information-comparison.md) retain their respective finite-model scope. None implies the missing general critical source-information bound automatically.
+Every S has distinct indices. The finite sum controls all measurable binary prediction, and independent spectators cancel exactly in its mixed generating ratio. A complete conditional-noise Gram inequality justifies the bound for signed multilinear functions. It is not an unproved infinite cumulant expansion.
 
-## Verification and next obligation
+Nevertheless a star with m leaves, fixed edge tanh coupling t, leaf observations, and source M=sigma_0+sigma_1 has distinct-site mixed cumulants `gamma_S=d b^(|S|-1) kappa_|S|(R)` for sets containing leaf 1, with b=t^2 and d=2t(1-t^2). At fixed qB=alpha>0 its finite majorant diverges as m grows, even though q^2 B A stays constant and actual source information is O(1/m). The explicit 241-leaf certificate has t=1/2 and q=1/64: one size-240 term exceeds 10^50 while actual information is below 45/21824<1/400. This is a failure of the majorant, not of the desired information inequality. The star has growing degree and is not the critical model.
 
-All three new checkers were run and rerun locally with byte-identical reports. The [channel report](binary-channel-bracketing-checks.json) includes 36 biased-prior bounds, 36 gain checks, four sharp-upper failure witnesses, 23 full dependent-vector comparisons and square-free projection identities, and 992 Gram entries. The [source report](binary-ising-information-checks.json) includes sixteen full inverse identities, 562 Gram entries, 58 source-pair identities, fourteen PSD pair checks, 32 complete fourth-defect comparisons, three spectator cases and two separately enumerated weak-leaf graphs. The [scale report](critical-binary-scale-checks.json) includes eighteen windows, 2,878 displacement counts, 36 kernel checks and 299 rational endpoint identities. The bubble theorem is a checked external input, not numerically certified by these tests. Earlier suites were not rerun in this binary-channel batch.
+The same star DOES satisfy the new full even-gap bound. This exhibits a successful retention of collective normalization where independent coefficient bounds fail. The two results do not conflict.
 
-See the [latest ledger](../work/binary-channel-ledger.md) and linked self-reviews. Evidence is full written derivation plus exact local checks, not independent-agent or proof-assistant certification. The lower binary-channel extremum has established literature and no literature-wide novelty claim is made. Previously restored publication mappings remain in [the first](../input/restored-batches-2026-10-03.json) and [second](../input/restored-continuation-B-2026-10-03.json) records.
+## Earlier exact reductions retained
 
-The next mathematical estimate must control the complete source-sensitive binary inverse form, retaining cancellation of irrelevant observation components, or prove a full even-gap bound by another route. Local repetition, polynomial truncation and channel tails can no longer be used interchangeably with that unresolved multi-site task. All original continuum construction and special-conformal obligations remain separate. The predecessor and all repository paths outside this unit are unchanged.
+[Gaussian/binary bracketing](../work/binary-channel-bracketing.md) bounds all measurable Gaussian prediction by binary experiments with q_-(s)=E tanh^2(s+sqrt(s)Z) and q_+(s)=(exp(4s)-1)/(exp(4s)+3), with no dimension factor or discarded output tail. Both are s+O(s^2), but parameter proximity alone is not an information-error estimate. The lower bracket equals square-free local-feature projection; continuous amplitude flags can retain more information.
+
+The [binary source inverse](../work/binary-ising-source-reduction.md) is exactly b^T Mcal^(-1)b over all even subsets including the empty set. Resummed pair prediction has the all-graph bound `I_pair<=2 Lambda(q) Acal(q)/(1-q_*)^2`. The complete small-Lambda bound `b^T Mcal^(-1)b<=K Lambda(q) Acal(q)` remains unproved on the relevant critical sequence. Spectator inverse norms can grow exponentially while actual information is constant, and weak leaves give an exact graphical realization without solving this bound.
+
+The [critical channel-scale result](../work/critical-binary-channel-scales.md), using the checked Duminil-Copin--Panis bubble theorem and a finite-window Rayleigh count, proves B_N>=c sqrt(log N) for growing cubic marginals of the INFINITE critical free state. This does not prove B_N comparable to N or the same lower bound for a finite free measure bounded by exactly that cube. The critical source ratio and full information estimate remain separate.
+
+The [polynomial hierarchy](../work/polynomial-cumulant-hierarchy.md) controls each finite degree, but its repeated-index infinite majorant diverges even at fixed positive strength on one edge. The [quadratic bound](../work/quadratic-overlap-information.md) gives a restricted Gaussian quadratic gap of at least 10/7, not a full even gap. The [pure fourth-cycle theorem](../work/overlap-fourth-cycle-control.md) controls the complete pure overlap fourth tensor by 36 tr(C^4). Its [critical application](../work/critical-fourth-cycle-scales.md) yields uniform control at alpha/N; an inverse-bubble application still needs its stated extra input. Pure overlap and mixed source tensors are distinct.
+
+The [Gaussian gap criterion](../work/even-spectral-gap-criterion.md), [microscopic covariance criterion](../work/even-channel-curvature-criterion.md), [determinant field domain](../work/overlap-determinant-stability.md), [covariance inflation](../work/overlap-covariance-inflation.md) and [operator amplification](../work/overlap-operator-amplification.md) retain their exact hypotheses. The deterministic field domain remains too small for the old worst-field criterion; the broader-graph obstructions do not negate the homogeneous critical target.
+
+[Readout admissibility](../work/gaussian-readout-admissibility.md), [optimal completion](../work/optimal-gaussian-completion.md), [terminal compression](../work/terminal-compression-comparison.md), [partition dilation](../work/partition-dilation-balanced-squares.md), [overlapping-cycle certificates](../work/overlapping-cycle-obstructions.md), [star/attachment bounds](../work/weighted-star-tree-attachments.md), [source recursion](../work/tree-source-message-recursion.md), and [tree/cycle comparison](../work/cycle-syndrome-information-comparison.md) retain their stated finite-model scope.
+
+## Verification and immediate gap
+
+Both new scripts were run and rerun locally, with byte-identical reports. The [square-free report](squarefree-source-bound-checks.json) contains 214 partition/triangular cumulant checks, 20 complete Gram/inverse checks, three spectator comparisons, four original-replica star comparisons, 56 distinct-site star cumulant checks and three large-star certificates. The [spectral-flow report](binary-spectral-flow-checks.json) contains 33 exact flow identities, 7,025 Gram/Dirichlet entries, 33 heat-bath checks, 16 fourth-defect checks, nine full latent-sign parity certificates, three product-block checks, 12 exact edge-block spectra and 18 rational criterion checks. These tests are exact rational regressions, not critical-gap certifications. Earlier suites were not rerun in this batch.
+
+See the [latest ledger](../work/squarefree-binary-ledger.md) and the linked [square-free](../work/review-squarefree-source-bound.md) and [spectral](../work/review-binary-spectral-flow.md) self-reviews. No independent-agent, proof-assistant or literature-wide novelty claim is made. Historical local-only publication statements remain superseded by the [first](../input/restored-batches-2026-10-03.json) and [second](../input/restored-continuation-B-2026-10-03.json) mappings.
+
+The next estimate must retain collective posterior normalization while handling DEPENDENT hidden modes and varying geometry in the critical cubic model. Conditioning on geometry adds variance that the one-sign proof does not control. A critical even-gap window, a source-specific posterior Rayleigh bound, or a direct complete source-information bound is still needed. The full continuum construction and special-conformal obligations remain separate. The predecessor and every path outside this unit are unchanged.
