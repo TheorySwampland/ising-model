@@ -1,0 +1,43 @@
+{
+  "research_date": "2026-10-04",
+  "remote_baseline": "13fb0448ffbdd40e7627c33f506bc4b407d79aae",
+  "primary_inputs": [
+    {
+      "title": "Generalization of the Fortuin-Kasteleyn-Swendsen-Wang representation and Monte Carlo algorithm",
+      "authors": "Robert G. Edwards and Alan D. Sokal",
+      "year": 1988,
+      "doi": "10.1103/PhysRevD.38.2009",
+      "url": "https://journals.aps.org/prd/abstract/10.1103/PhysRevD.38.2009",
+      "used_for": "Attribution of the joint spin/bond representation. Finite q=2 conditional probabilities and the source-specific coupling are derived in the note."
+    },
+    {
+      "title": "Monotonicity of Ursell functions in the Ising model",
+      "authors": "Federico Camia, Jianping Jiang, Charles M. Newman",
+      "url": "https://arxiv.org/html/2207.12247v2",
+      "locator": "Theorem 1, equation (7); finite zero-field pair interactions and repeated arguments",
+      "used_for": "Input already used in the restored sparse-bond Hessian bound. The general theorem is not independently re-proved or certified by finite checks."
+    },
+    {
+      "title": "The torus plateau for the high-dimensional Ising model",
+      "authors": "Yucheng Liu, Romain Panis, Gordon Slade",
+      "url": "https://arxiv.org/html/2405.17353v2",
+      "locator": "Appendix B, Proposition B.1 and its dilution proof",
+      "used_for": "Attribution of the dilution strategy. The previous local batch derived the finite free-graph positive-source variant used here; no high-dimensional limit is applied in three dimensions."
+    },
+    {
+      "title": "Marginal triviality of the scaling limits of critical 4D Ising and phi_4^4 models",
+      "authors": "Michael Aizenman and Hugo Duminil-Copin",
+      "url": "https://arxiv.org/html/1912.07973v4",
+      "locator": "Finite fourth-Ursell sign, pairing/current identities; the archived sparse-bond source record identifies the needed Appendix A inputs",
+      "used_for": "Finite correlation/current dependencies, not the four-dimensional limiting conclusion."
+    }
+  ],
+  "internal_proofs": [
+    "sparse-bond-response.md: reread complete delivered proof and reran its exact checker in report-file mode",
+    "source-martingale-deletion-coupling.md: mechanism extended and rederived explicitly for bond weakening, with no reliance on historical check counts",
+    "selected-bubble-source-scales.md and source-potential tangent: not newly established; their needed bounds are stated directly as hypotheses",
+    "continuum Wick-square covariance and moving-cutoff proof: derived in the new note, not assumed as a microscopic operator identification"
+  ],
+  "scope": "No critical Gaussian branch, non-Gaussianity theorem, pure-power normalization, uniqueness, or conformal covariance is proved.",
+  "final_publication_parent": "6a3203a7afaa56fc3af632d420f1b4205f2f9fb8"
+}
