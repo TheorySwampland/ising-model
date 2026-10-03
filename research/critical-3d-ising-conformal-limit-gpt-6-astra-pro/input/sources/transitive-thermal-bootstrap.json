@@ -1,0 +1,52 @@
+{
+  "baseline": "f57a58ac24f670a63f996590aa20a54253c26e5e",
+  "evidence": "Written finite proof, conditional deductions, labeled self-review and exact rational regression; no independent-agent, proof-assistant or literature-wide novelty certification.",
+  "internal_inputs": [
+    {
+      "path": "work/sparse-bond-response.md",
+      "use": "Full-selector lower bound and endpoint-safe inversion at each strengthened model; underlying current/dilution proof reread. Its LPS Appendix B provenance is retained; no high-dimensional torus limit used."
+    },
+    {
+      "path": "work/ursell-resolvent-strengthening.md",
+      "use": "Exact fourth/sixth tensor derivative and covariance Riccati inequality; here contracted using an exact all-time symmetry eigenvector."
+    },
+    {
+      "path": "work/thermal-response-metric.md",
+      "use": "Complete weakening bound for the lower symmetric endpoint."
+    },
+    {
+      "path": "work/thermal-curvature-kernel.md",
+      "use": "Source-adapted FK law coupling; nonnegative error covariance, not Loewner order for the covariance difference."
+    },
+    {
+      "path": "work/signed-thermal-neighbourhood.md",
+      "use": "Explicit gluing of two such couplings through a common upper marginal."
+    }
+  ],
+  "limits": "New logarithmic window requires vertex transitivity and B0<=C chi0^2/n as well as D0->0. These are not proved on the actual critical periodic model and are not transferred to the target infinite-volume free state.",
+  "primary_inputs": [
+    {
+      "arxiv": "2207.12247v2",
+      "authors": [
+        "Federico Camia",
+        "Jianping Jiang",
+        "Charles M. Newman"
+      ],
+      "locations": [
+        "Equation (6), alternating Ursell signs, attributed there to Shlosman",
+        "Theorem 1, equation (7), coupling monotonicity; explicitly repeated labels"
+      ],
+      "scope": "Finite zero-field Ising laws with pair-ferromagnetic interactions. No external-field, boundary-condition equivalence, or critical scaling theorem is imported.",
+      "title": "Monotonicity of Ursell functions in the Ising model",
+      "url": "https://arxiv.org/html/2207.12247v2",
+      "use": "Fourth/sixth signs for positive-source derivative comparison; raw fourth-defect monotonicity for signed sandwiches and the independent-site lower bound.",
+      "verification": "Reread the primary HTML at the displayed equations. These sign theorems are attributed external inputs, not certified by the finite regression."
+    }
+  ],
+  "reference_checks_rerun": [
+    "checks/check_sparse_bond_response.py",
+    "checks/check_thermal_response_metric.py",
+    "checks/check_ursell_resolvent.py"
+  ],
+  "research_date": "2026-10-04"
+}

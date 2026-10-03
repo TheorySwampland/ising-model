@@ -1,0 +1,154 @@
+{
+  "abstract_parameter_checks": [
+    {
+      "D0": "1/100000000",
+      "T": "2/25",
+      "past_old_pole": false,
+      "scope": "Scalar comparison parameters only; no Ising realization asserted."
+    },
+    {
+      "D0": "1/10000000000000000",
+      "T": "4/25",
+      "past_old_pole": false,
+      "scope": "Scalar comparison parameters only; no Ising realization asserted."
+    },
+    {
+      "D0": "1/100000000000000000000000000000000",
+      "T": "8/25",
+      "past_old_pole": true,
+      "scope": "Scalar comparison parameters only; no Ising realization asserted."
+    },
+    {
+      "D0": "1/10000000000000000000000000000000000000000000000000000000000000000",
+      "T": "16/25",
+      "past_old_pole": true,
+      "scope": "Scalar comparison parameters only; no Ising realization asserted."
+    }
+  ],
+  "all_checks_passed": true,
+  "arithmetic": "Integer/Fraction spin laws, independent even partitions, rational exponential and radical enclosures.",
+  "baseline": "f57a58ac24f670a63f996590aa20a54253c26e5e",
+  "counts": {
+    "abstract_logarithmic_barrier_checks": 4,
+    "entrywise_covariance_derivative_checks": 1144,
+    "finite_barrier_certificates": 90,
+    "finite_signed_window_certificates": 60,
+    "free_boundary_scope_guards": 1,
+    "independent_cycle_formulas": 20,
+    "independent_even_partition_cumulants": 240,
+    "logarithmic_exponent_identities": 4,
+    "lower_endpoint_certificates": 30,
+    "mixed_pattern_covariance_checks": 1716,
+    "normalization_and_pole_checks": 30,
+    "scalar_differential_checks": 200,
+    "signed_probe_width_checks": 180,
+    "spin_configurations": 10276,
+    "symmetry_closures": 360
+  },
+  "exact_endpoint_results_sha256": "612e405f5aa530a6567d05c22f81ad5dfb60bed40bb15ce32522d158438794b7",
+  "examples": [
+    {
+      "B0": "5/4",
+      "D0": "5/3",
+      "certified_increments": 3,
+      "chi0": "3/2",
+      "degree": 1,
+      "m0": "9/8",
+      "model": "edge",
+      "n": 2
+    },
+    {
+      "B0": "67/49",
+      "D0": "758/507",
+      "certified_increments": 3,
+      "chi0": "13/7",
+      "degree": 2,
+      "m0": "169/147",
+      "model": "triangle",
+      "n": 3
+    },
+    {
+      "B0": "2212/1681",
+      "D0": "503/400",
+      "certified_increments": 3,
+      "chi0": "80/41",
+      "degree": 2,
+      "m0": "1600/1681",
+      "model": "square",
+      "n": 4
+    },
+    {
+      "B0": "295601/203401",
+      "D0": "6463042/5314805",
+      "certified_increments": 3,
+      "chi0": "1031/451",
+      "degree": 2,
+      "m0": "1062961/1017005",
+      "model": "cycle5",
+      "n": 5
+    },
+    {
+      "B0": "19063329/16785409",
+      "D0": "453857/621075",
+      "certified_increments": 3,
+      "chi0": "6825/4097",
+      "degree": 2,
+      "m0": "15526875/33570818",
+      "model": "cycle6",
+      "n": 6
+    },
+    {
+      "B0": "844/675",
+      "D0": "60/49",
+      "certified_increments": 3,
+      "chi0": "28/15",
+      "degree": 3,
+      "m0": "196/225",
+      "model": "complete4",
+      "n": 4
+    },
+    {
+      "B0": "29305302/24552025",
+      "D0": "2403842/2595321",
+      "certified_increments": 3,
+      "chi0": "9666/4955",
+      "degree": 3,
+      "m0": "15571926/24552025",
+      "model": "bipartite33",
+      "n": 6
+    },
+    {
+      "B0": "95808476207/72548345104",
+      "D0": "12147643609/13369620500",
+      "certified_increments": 3,
+      "chi0": "646375/269348",
+      "degree": 3,
+      "m0": "417800640625/580386760832",
+      "model": "cube",
+      "n": 8
+    },
+    {
+      "B0": "52129727162313514/44021884802417041",
+      "D0": "7099725869/9618605451",
+      "certified_increments": 3,
+      "chi0": "32385150/16139533",
+      "degree": 3,
+      "m0": "262199485130625/520969050916178",
+      "model": "anisotropic_cube",
+      "n": 8
+    },
+    {
+      "B0": "5/4",
+      "D0": "5/6",
+      "certified_increments": 3,
+      "chi0": "3/2",
+      "degree": 1,
+      "m0": "9/16",
+      "model": "identical_disconnected_edges",
+      "n": 4
+    }
+  ],
+  "models": 10,
+  "scope": "Finite symmetry-closed identities and bootstrap certificates. No realizable small-defect critical torus sequence, free-box extension, or conformal limit is certified.",
+  "script_sha256": "68f6f06dcc1ba645be965c4945fe4a56d6e824341a587314a64dfc7de79ea467"
+}
