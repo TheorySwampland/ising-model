@@ -1,0 +1,55 @@
+{
+  "arithmetic": "fractions.Fraction; exact finite enumeration",
+  "single_block_graphs": 7,
+  "terminal_sets": 141,
+  "arbitrary_prior_target_comparisons": 846,
+  "two_square_block_full_law_identities": 1,
+  "two_square_block_comparisons": 6,
+  "four_terminal_square_guards": 6,
+  "matched_current_counterexample": {
+    "edges": [
+      [
+        1,
+        0
+      ],
+      [
+        2,
+        0
+      ],
+      [
+        3,
+        2
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        1,
+        3
+      ]
+    ],
+    "t": [
+      "1/10",
+      "4/5",
+      "3/100",
+      "3/100",
+      "1/5"
+    ],
+    "observed": [
+      0,
+      2,
+      3
+    ],
+    "probe": "sigma_0+sigma_2-20 sigma_3 (SIGNED weights)",
+    "J": "764549047366330101509590516535667471787832496/47797014362239237771504935585427349022145225",
+    "K_double_current": "1843121524769642059966948428540674597218014/115393401200146309268168485357134038515625",
+    "J_minus_K": "494745613700967322185485304838612874465549387603744315926633527357666/21283609775889639360283498783706302265198384123913352804678848791640625",
+    "gap_exceeds": "1/50",
+    "K_terminal_compression": "3916092600043527973660312949439175140135663096/231493010015637513949058161844653737346965625",
+    "scope": "Disproves arbitrary-target replacement only; nonnegative-probe conjecture not refuted."
+  },
+  "all_checks_passed": true,
+  "scope": "Finite regression checks; universal results rest on the written proofs.",
+  "script_sha256": "7046174058e3a9921d10408416706410d2eb49b5285bbbd862ddbe90c6ecd818"
+}
