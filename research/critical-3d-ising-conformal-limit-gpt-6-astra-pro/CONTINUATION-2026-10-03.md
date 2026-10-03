@@ -2,7 +2,7 @@
 
 Research date: 2026-10-03. Remote starting commit: `1f3623bf2f4f1a35261f6f425238d31994354384`. The exact target in [input/problem.md](input/problem.md) is unchanged. This continuation does not prove or negate the specified critical three-dimensional non-Gaussian conformal limit.
 
-The work was organized into three coherent local batches. At creation, GitHub reads were available but no write action was exposed, and ordinary Git transport failed DNS resolution. The delivery includes ordinary Git patch files; no remote application is asserted by this document. See [provenance](input/continuation-provenance-2026-10-03.json).
+The work was organized into four coherent local batches. At creation, GitHub reads were available but no write action was exposed, and ordinary Git transport failed DNS resolution. The delivery includes ordinary Git patch files; no remote application is asserted by this document. See [provenance](input/continuation-provenance-2026-10-03.json).
 
 ## Results
 
@@ -11,6 +11,8 @@ The work was organized into three coherent local batches. At creation, GitHub re
 **Partition dilation.** A positive random partition satisfying `E[k_A k_B]=tau_A tau_B tau_(A triangle B)` yields the same coefficient-one information comparison for every prior and target, by an explicit isometric-dilation argument. Under full squared-moment calibration this third-moment identity is also necessary. It is equivalent to a positive common-partition coloring representation of three noise replicas. Balanced four-cycle blocks satisfy the identity with explicit nonnegative weights, and the construction composes over single-articulation block trees. Thus arbitrarily many homogeneous square-cactus loops can be handled without a cycle-sector prefactor. See [proof](work/partition-dilation-balanced-squares.md), [review](work/review-partition-dilation.md), [checker](checks/check_partition_dilation.py), and [report](output/partition-dilation-checks.json).
 
 **Overlapping-cycle obstructions.** Two homogeneous squares sharing an edge do not admit that positive three-replica representation for `0<tanh K<=1/3`. An integer separating certificate is checked against every partition of their six vertices; it rules out all positive representations, not just a particular signed expansion. Separately, the coefficient-one double-current comparator fails for a nonnegative probe on a homogeneous nine-vertex induced cubic-lattice subgraph. The exact latent-star comparator still passes that example. See [proof](work/overlapping-cycle-obstructions.md), [review](work/review-overlapping-cycle-obstructions.md), [certificate](input/certificates/overlapping-square-separator.json), [checker](checks/check_overlapping_cycle_obstructions.py), and [report](output/overlapping-cycle-obstruction-checks.json).
+
+**Microscopic even-information criterion.** A new analytic route bounds the full vector Gaussian observation without a partition reduction. Uniform tilted-overlap covariance `C_h <= L I` implies `I_e(s) <= 8 s^2 L^2 Var(M^2)` at `sL<=1`. Combined with the finite fourth-defect identity, it gives `-kappa_4(M)/(E M^2)^2 >= (1/128)[sum_i F_i^4/(L (E M^2)^2)]^2`. A localized version only needs covariance control in a small field cube and includes an explicit Gaussian-tail error. Under stated Coulomb-scale moment hypotheses, a Gaussian branch therefore forces unbounded covariance amplification even within vanishing local overlap fields. The needed critical-cubic covariance bound remains unproved. See [proof](work/even-channel-curvature-criterion.md), [review](work/review-even-channel-curvature.md), [checker](checks/check_even_channel_curvature.py), and [report](output/even-channel-curvature-checks.json).
 
 ## Where this leaves the main question
 
@@ -32,8 +34,9 @@ From this unit, run each of the following without Python's optimization flags:
 uv run --offline python checks/check_terminal_compression.py
 uv run --offline python checks/check_partition_dilation.py
 uv run --offline python checks/check_overlapping_cycle_obstructions.py
+uv run --offline python checks/check_even_channel_curvature.py
 ```
 
-Each script accepts `--write-results output/<report>.json`. The scripts use the standard library, have no network calls, and do not write to the predecessor. The second and third import the first as their direct finite-enumeration helper. The third also reads the supplied integer certificate. Its final validation requires no linear-programming solver. The displayed integer and rational certificates, rather than the exploratory optimizer, are the evidence for the obstruction.
+Each script accepts `--write-results output/<report>.json`. The scripts use the standard library, have no network calls, and do not write to the predecessor. The other scripts import the first as their direct finite-enumeration helper. The third also reads the supplied integer certificate. Its final validation requires no linear-programming solver. The displayed integer and rational certificates, rather than the exploratory optimizer, are the evidence for the obstruction.
 
-The three proofs have labeled self-reviews. No independent-agent review, proof-assistant verification, or literature-wide novelty is claimed. All changes are confined to this continuation unit; the predecessor and repository-level files remain unchanged.
+The four proofs have labeled self-reviews. No independent-agent review, proof-assistant verification, or literature-wide novelty is claimed. All changes are confined to this continuation unit; the predecessor and repository-level files remain unchanged.

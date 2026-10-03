@@ -1,0 +1,86 @@
+{
+  "arithmetic": "Exact Fraction enumeration; no Gaussian quadrature, Monte Carlo, or numerical eigenvalue acceptance.",
+  "original_replica_table_models": 8,
+  "selected_source_and_hermite_checks": 21,
+  "posterior_filtering_and_parity_checks": 252,
+  "tree_marginal_identities": 5,
+  "tree_field_entrywise_comparisons": 144,
+  "finite_defect_bounds": 21,
+  "generic_symmetric_prior_checks": 15,
+  "gaussian_even_benchmarks": 5,
+  "finite_defect_samples": [
+    {
+      "n": 1,
+      "tree": true,
+      "L": "1",
+      "defect": "32",
+      "lower_bound": "1/8"
+    },
+    {
+      "n": 2,
+      "tree": true,
+      "L": "5/4",
+      "defect": "86",
+      "lower_bound": "776161/2508800"
+    },
+    {
+      "n": 4,
+      "tree": true,
+      "L": "29/16",
+      "defect": "123",
+      "lower_bound": "170563218049/571440365568"
+    },
+    {
+      "n": 5,
+      "tree": true,
+      "L": "13/9",
+      "defect": "14422/27",
+      "lower_bound": "4831507328761/5286659384448"
+    },
+    {
+      "n": 6,
+      "tree": true,
+      "L": "30841/14400",
+      "defect": "1287089/1200",
+      "lower_bound": "2146188946112204002801/798324600335977709568"
+    },
+    {
+      "n": 3,
+      "tree": false,
+      "L": "3",
+      "defect": "20036/169",
+      "lower_bound": "124560290761/2150671632512"
+    },
+    {
+      "n": 4,
+      "tree": false,
+      "L": "4",
+      "defect": "3301632/97969",
+      "lower_bound": "5130328403538/940299110504209"
+    },
+    {
+      "n": 6,
+      "tree": false,
+      "L": "6",
+      "defect": "47517952/34969",
+      "lower_bound": "4858778241605948622848/20909563707507445691721"
+    }
+  ],
+  "cyclic_overlap_DSS_guard": {
+    "t": "1/5",
+    "tanh_fields": [
+      "0",
+      "0",
+      "1/2",
+      "1/2"
+    ],
+    "zero_field_covariance_01": "4225/97969",
+    "tilted_covariance_01": "6847580025/156896002201",
+    "increase": "7964958170000/15370944439629769",
+    "scope": "Entrywise domination fails. This does not refute an operator-norm bound."
+  },
+  "all_checks_passed": true,
+  "scope": "Exact checks of finite identities and guards. The global/local analytic theorems rely on their written Poincare and filtering proofs; no critical-cubic curvature bound is certified.",
+  "script_sha256": "4d071f183d2d3be8371231399a2f06ef69f4df356dbe02d61b4620886574e8fc",
+  "helper_sha256": "7046174058e3a9921d10408416706410d2eb49b5285bbbd862ddbe90c6ecd818"
+}
