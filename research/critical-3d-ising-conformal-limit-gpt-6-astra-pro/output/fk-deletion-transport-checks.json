@@ -1,0 +1,135 @@
+{
+  "baseline": "aa6de53198603e75c4e556fab0224e9d1cd417b4",
+  "arithmetic": "Exact integer monotone max-flow, Fraction spin/FK coloring and untruncated parity-current sums.",
+  "models": 9,
+  "deleted_domains": 166,
+  "nested_fk_atoms": 10133,
+  "spin_marginal_atoms": 1281,
+  "direct_color_bilinear_entries": 916,
+  "signed_probe_checks": 6036,
+  "transport_cost_identities": 166,
+  "source_current_states": 2587,
+  "source_deletion_transport_identities": 9,
+  "changed_source_measure_bounds": 166,
+  "separator_bounds": 166,
+  "examples": [
+    {
+      "model": "isolated",
+      "variance": "4",
+      "fourth_defect": "32",
+      "mean_transport_cost": "4",
+      "deleted_domains": 2
+    },
+    {
+      "model": "edge",
+      "variance": "13",
+      "fourth_defect": "311",
+      "mean_transport_cost": "311/26",
+      "deleted_domains": 4
+    },
+    {
+      "model": "path",
+      "variance": "16",
+      "fourth_defect": "377",
+      "mean_transport_cost": "377/32",
+      "deleted_domains": 8
+    },
+    {
+      "model": "triangle",
+      "variance": "505/13",
+      "fourth_defect": "461330/169",
+      "mean_transport_cost": "46133/1313",
+      "deleted_domains": 8
+    },
+    {
+      "model": "star",
+      "variance": "82",
+      "fourth_defect": "11969",
+      "mean_transport_cost": "11969/164",
+      "deleted_domains": 16
+    },
+    {
+      "model": "square",
+      "variance": "832/41",
+      "fourth_defect": "956224/1681",
+      "mean_transport_cost": "14941/1066",
+      "deleted_domains": 16
+    },
+    {
+      "model": "square_leaf",
+      "variance": "17909/291",
+      "fourth_defect": "186213554/28227",
+      "mean_transport_cost": "93106777/1737173",
+      "deleted_domains": 32
+    },
+    {
+      "model": "shared_squares",
+      "variance": "6883/187",
+      "fourth_defect": "61281170/34969",
+      "mean_transport_cost": "30640585/1287121",
+      "deleted_domains": 64
+    },
+    {
+      "model": "disconnected_zero",
+      "variance": "32",
+      "fourth_defect": "1336",
+      "mean_transport_cost": "167/8",
+      "deleted_domains": 16
+    }
+  ],
+  "guards": {
+    "wrong_unweighted_representative_cost": 200,
+    "same_fiber_variance_loss": 40,
+    "one_edge_non_Loewner_determinant": "-1/4"
+  },
+  "sobolev_rate_checks": [
+    {
+      "a": "8/5",
+      "s": "3/4",
+      "eta": "1/16"
+    },
+    {
+      "a": "8/5",
+      "s": "1",
+      "eta": "3/8"
+    },
+    {
+      "a": "8/5",
+      "s": "5/4",
+      "eta": "11/16"
+    },
+    {
+      "a": "7/4",
+      "s": "3/4",
+      "eta": "1/7"
+    },
+    {
+      "a": "7/4",
+      "s": "1",
+      "eta": "3/7"
+    },
+    {
+      "a": "7/4",
+      "s": "5/4",
+      "eta": "5/7"
+    },
+    {
+      "a": "19/10",
+      "s": "3/4",
+      "eta": "4/19"
+    },
+    {
+      "a": "19/10",
+      "s": "1",
+      "eta": "9/19"
+    },
+    {
+      "a": "19/10",
+      "s": "5/4",
+      "eta": "14/19"
+    }
+  ],
+  "all_checks_passed": true,
+  "scope": "Finite checks certify actual FK transport, full spin marginals and source-current averaging. Sobolev and conditional limiting-law results use the written analytic proof; no critical non-Gaussian limit is certified.",
+  "script_sha256": "ac9140f9bbbe68adabedf8eb60fdd023dadfed0ff67bc3f82e23c2ad01697ad5"
+}

@@ -1,0 +1,33 @@
+{
+  "checked_date": "2026-10-03",
+  "baseline": "aa6de53198603e75c4e556fab0224e9d1cd417b4",
+  "primary_sources": [
+    {
+      "title": "Generalization of the Fortuin-Kasteleyn-Swendsen-Wang representation and Monte Carlo algorithm",
+      "authors": [
+        "Robert G. Edwards",
+        "Alan D. Sokal"
+      ],
+      "url": "https://doi.org/10.1103/PhysRevD.38.2009",
+      "checked_page": "https://journals.aps.org/prd/abstract/10.1103/PhysRevD.38.2009",
+      "use": "Attribution for the standard joint spin/bond representation. The relevant q=2 finite marginal, heat-bath probabilities and monotone-coupling proof are reproduced in full; no external mixing estimate is imported."
+    },
+    {
+      "title": "Marginal triviality of the scaling limits of critical 4D Ising and phi_4^4 models",
+      "authors": [
+        "Michael Aizenman",
+        "Hugo Duminil-Copin"
+      ],
+      "url": "https://arxiv.org/html/1912.07973v4",
+      "use": "Finite graph cluster factorization, first equality of (A.7), for the previously retained source-current deletion identity. The finite all-order Wick upper bound in (6.44) supplies uniform moments for dominated smooth probes. Neither the four-dimensional limit nor a domain-Markov Gaussian limit is used."
+    }
+  ],
+  "internal_inputs": [
+    "work/source-cluster-collision.md: exact E_Q ell=D_4/(2V^2), source mixture and source/collision distinction",
+    "work/random-deletion-operator-stability.md: selected-scale cell covariance envelope and its diagonal convention",
+    "work/source-cluster-capacity-and-deletion.md: candidate occupation measures and the singular trace obstruction",
+    "work/selected-bubble-source-scales.md and work/overlap-operator-tangent.md: conditional smooth positive sources and Coulomb branch only"
+  ],
+  "new_arguments": "Source-biased nested-FK color inheritance, exact scalar martingale and nonnegative error covariance; negative Sobolev transport by Bessel-kernel near/far bounds; geometry-independence and source-change consequences.",
+  "scope": "No literature-wide novelty claim. All critical scaling, vanishing defect and geometry-limit assumptions remain explicit."
+}

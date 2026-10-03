@@ -1,0 +1,17 @@
+# Source-martingale and random-deleted field transport batch
+
+Research date: 2026-10-03. Read baseline: `aa6de53198603e75c4e556fab0224e9d1cd417b4`. The predecessor and every repository-level file remain read-only.
+
+The starting question was whether actual deletion supplies a boundary effect beyond the previous operator convergence. A generic capacity reversal was not assumed. Instead, actual FK nesting gives an exact positive-source martingale: sample the two ordered bond configurations, color lower clusters independently, and let each upper cluster inherit a child color with probability equal to its fraction of positive source mass, with deleted mass represented by a fresh color. This retains both full spin marginals. Its mean-square source difference is EXACTLY the source variance loss, and its nonnegative error covariance controls every dominated signed probe under one coupling.
+
+The field consequence is stronger than the preceding random-deleted covariance-operator theorem: in the selected short-distance regime it gives mean-square transport in local H^(-s), with s>(3-a)/2, and asymptotic independence between the freshly resampled deleted field and the full deletion geometry on a vanishing-loss branch. A Coulomb candidate can use every s>1/2 after selecting a fixed a<2 sufficiently close to two. At s>3/2 the coarse transport bound needs no spatial envelope. Actual source-current averaging and changing a reference envelope are both quantified.
+
+A genuine graph cut gives a separate elementary lower bound by the lost cross covariance of two fixed probes. This rules out fixed macroscopic separation with positive probability on a vanishing-defect branch. It does not turn positive capacity into a cut. The remaining singular trace/boundary issue is recorded explicitly; stronger joint field convergence and independence do not resolve it by themselves.
+
+The finite derivations are self-contained apart from the explicitly rechecked standard finite correlation/current inputs for higher moments and source-current averaging. The Edwards--Sokal representation is attributed and its finite normalization is derived. The previous source-loss operator and capacity results retain their original hypotheses; their executable suites are not retrospectively claimed rerun.
+
+The new standalone checker uses exact integer max-flow to construct monotone FK couplings, independent direct spin/color enumerations, and a separate parity-compressed source-current calculation. All new checks run locally with `uv run --offline python`; no GitHub Actions computation or external optimizer is used. The final report is reproduced byte for byte. Self-review is labeled as such; no independent-agent, proof-assistant or novelty certification is claimed.
+
+Ordinary git transport was attempted and could not resolve github.com. Authenticated Git-data writes are available, so the planned publication is one coherent commit based on the current remote tree followed by a non-force main update. No temporary branch is needed. Final remote ref, changed-path scope, predecessor subtree and published blob hashes must be verified after publication, not inferred from commit-object creation.
+
+The fixed pure-power, unique, non-Gaussian conformal limit is still the objective. This batch proves a conditional field transfer, not a positive defect lower bound or any of the remaining conformal obligations.
