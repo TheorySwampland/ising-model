@@ -48,7 +48,7 @@ with
 
 Both S values are between zero and 3BA; both T values are between zero and 11B^2A. The binary trace uses entrywise positivity, not a false PSD assertion about C_0. The Gaussian formula retains repeated-index Hermite responses: a single observed sign gives T_b=0 but T_g=5A/3.
 
-For normalized inverse-bubble curves F_N and R_N=A_N/(B_N V_N^2), this gives `F_N'(0)=R_N`, `-6R_N<=F_N''(0)<=0` and `0<=F_N'''(0)<=66R_N`. These derivatives are bounded uniformly at their stated scale. The FOURTH-ORDER REMAINDERS ARE NOT UNIFORM, so these initial derivatives do not prove positive area on a fixed strength interval. The notes give an explicit analytic monotone family with these first three derivatives but vanishing area to guard this gap. The possible finite-strength lower bound Delta(q)>=qA-q^2S_b remains unproved.
+For normalized inverse-bubble curves F_N and R_N=A_N/(B_N V_N^2), this gives `F_N'(0)=R_N`, `-6R_N<=F_N''(0)<=0` and `0<=F_N'''(0)<=66R_N`. These derivatives are bounded uniformly at their stated scale. No VOLUME-UNIFORM BOUND ON THE FOURTH-ORDER REMAINDERS has been proved, so these initial derivatives do not prove positive area on a fixed strength interval. The notes give an explicit analytic monotone family with these first three derivatives but vanishing area to guard this gap. The possible finite-strength lower bound Delta(q)>=qA-q^2S_b remains unproved.
 
 ## Direct channel order and common-posterior routes retained
 
