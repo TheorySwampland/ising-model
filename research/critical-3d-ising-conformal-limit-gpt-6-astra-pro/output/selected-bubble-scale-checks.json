@@ -1,0 +1,63 @@
+{
+  "baseline": "a14d131f7cc5692bd24357bd6f047c1e80862481",
+  "arithmetic": "Integers and Fraction; no approximate eigenvalue acceptance.",
+  "geometry": {
+    "windows": 3,
+    "displacement_checks": 1701,
+    "cutoff_cell_identities": 9
+  },
+  "reference_operator_source_cases": [
+    {
+      "N": 1,
+      "observed_sites": 8,
+      "source_sites": 64,
+      "reference_kernel": "1/(1+ell1_distance); not the critical Ising kernel",
+      "chi_N": "10",
+      "m_N": "100",
+      "B_over_m_lower": "103/4800",
+      "B_over_m_upper": "103/4800",
+      "V": "107171/1050",
+      "A_over_m": "260144641/3001250",
+      "source_ratio_lower": "22476496982400/57967940497327",
+      "source_ratio_upper": "22476496982400/57967940497327",
+      "normalized_fourth_trace": "466335211/1791590400000000"
+    },
+    {
+      "N": 2,
+      "observed_sites": 64,
+      "source_sites": 512,
+      "reference_kernel": "1/(1+ell1_distance); not the critical Ising kernel",
+      "chi_N": "1062/35",
+      "m_N": "281961/2450",
+      "B_over_m_lower": "86817251/1948914432",
+      "B_over_m_upper": "91195/1691766",
+      "V": "19111576637/130807248",
+      "A_over_m": "365853879380107482264281435771/941208653903481406768545792",
+      "source_ratio_lower": "38169169381847233517150217912552659/112992887316077258002361540115240960",
+      "source_ratio_upper": "13964338691065229441521071576293725651502722147109577244163765089/34422489718834236442255660848617303618207829687164238384104492544",
+      "normalized_fourth_trace": "20724708388609939891100458709/3962448776305884904840675764338688"
+    }
+  ],
+  "selector": {
+    "finite_maximizer_comparisons": 320,
+    "exact_exponent_checks": 12
+  },
+  "original_ising": {
+    "vertices": 8,
+    "edges": 12,
+    "tanh_K": "1/3",
+    "original_replica_pairs": 65536,
+    "replica_covariance_checks": 64,
+    "source_covariance_checks": 8,
+    "source_ratio_cauchy_checks": 1
+  },
+  "coulomb_ball": {
+    "polynomial_integral": "13712/93555",
+    "ratio_lower_bound": "4285/8316",
+    "margin_above_one_half": "127/8316",
+    "scope": "Exact continuum reference integral; critical Coulomb tangent is an explicit hypothesis."
+  },
+  "all_checks_passed": true,
+  "scope": "Analytic proofs establish the all-size implications. Finite checks do not establish rho>3/2, the critical covariance-tangent hypothesis, a positive contrast area, or any conformal scaling limit.",
+  "script_sha256": "dd4b8564ca8527ffadef90f4b6811e51137a2731863e11567a851541e2930608"
+}

@@ -1,0 +1,49 @@
+{
+  "research_date": "2026-10-03",
+  "baseline": "a14d131f7cc5692bd24357bd6f047c1e80862481",
+  "external_primary_input": {
+    "authors": [
+      "Hugo Duminil-Copin",
+      "Romain Panis"
+    ],
+    "title": "New lower bounds for the (near) critical Ising and phi^4 models' two-point functions",
+    "arxiv": "2404.05700v2",
+    "url": "https://arxiv.org/html/2404.05700v2",
+    "checked_passages": [
+      "Infinite free-state convention after (1.2)",
+      "Introduction footnote 1: MMS axis monotonicity and l1/linfinity sandwich",
+      "Equation (1.6): infrared pointwise upper bound for beta<=beta_c",
+      "Theorem 1.8: critical bubble divergence in dimensions three and four"
+    ],
+    "uses": [
+      "MMS inner-cube averaging",
+      "chi_N<=C N^2",
+      "The explanation that only rho>=3/2, not a strict bound, follows from these inputs"
+    ],
+    "not_imported": [
+      "No exact anomalous exponent",
+      "No Gaussian or conformal 3D scaling-limit claim"
+    ]
+  },
+  "predecessor_input": {
+    "path": "research/critical-3d-ising-conformal-limit/work/euclidean-tangent-field.md",
+    "read_at": "a14d131f7cc5692bd24357bd6f047c1e80862481",
+    "used_directly": "The maximizer algebra is re-proved; no unverified high-point conclusion is needed for the source-ratio estimate.",
+    "conditional_application": "Coulomb covariance local uniform convergence and eventually retained inner a<2 are explicit inherited inputs, not independently certified conclusions here."
+  },
+  "mathematical_dependencies": [
+    "Schur test (argument given)",
+    "Positive finite covariance and Schur products",
+    "Compact self-adjoint min-max",
+    "Elementary convolution and Schatten-4 cutoff",
+    "Elementary Coulomb shell and layer-cake integrals"
+  ],
+  "not_proved": [
+    "rho>3/2",
+    "positive finite-strength contrast",
+    "uniform high-order response remainder",
+    "full-law scaling uniqueness",
+    "pure-power normalization",
+    "special conformal covariance"
+  ]
+}

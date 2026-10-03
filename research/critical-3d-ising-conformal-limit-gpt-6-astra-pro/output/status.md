@@ -2,7 +2,39 @@
 
 Updated 2026-10-03. The [fixed critical-lattice target](../input/problem.md) remains unresolved. This unit has not established pure-power normalization, unique full field convergence, non-Gaussianity or special conformal covariance for the specified model. Finite-model auxiliary theorems do not settle that conjunction.
 
-## Latest: source-resolved positivity and signed mixed smearing
+## Latest: selected bubble scales and a nondegenerate smooth macroscopic source
+
+The [selected-scale theorem](../work/selected-bubble-source-scales.md) works with the INFINITE critical free state and the exact cube D_N={-N,...,N-1}^3. Put m_N=chi_N^2/N^3. If selected scales have chi_r<=K_0 chi_N(r/N)^a for 1<=r<=N, some fixed 3/2<a<2, and chi_(6N)<=K_1 chi_N, then
+
+\[
+ m_N/216\le B_N\le C_Bm_N,\qquad
+ 0<c_*\le A_N/(B_N V_N^2)\le1.
+\]
+
+The source is ONE fixed nonnegative smooth plateau, normalized by (N^3 chi_N)^(-1/2); it is not fitted to a varying eigenvector. An explicit maximizer construction supplies these scales IF rho=limsup log chi_N/log N is strictly greater than 3/2. This strict inequality has NOT been proved here. The endpoint rho=3/2 is not silently included: a broader Gaussian covariance kernel shows the logarithmic square-summation loss and degeneration of this ratio at that endpoint. No source lower bound is transferred to a finite Ising measure whose boundary equals the observation window.
+
+## Complete overlap operator limit under explicit covariance-tangent input
+
+The [operator theorem](../work/overlap-operator-tangent.md) additionally assumes local uniform convergence, away from zero, of N^3 G(floor Nx)/chi_N to a continuous C(x). The actual normalized matrices C_N/m_N, embedded isometrically as cell operators, converge in OPERATOR NORM to T with kernel C(x-y)^2 on D. Thus B_N/m_N tends to b_D=||T||>0 and every fixed eigenvalue converges. The smooth source ratio tends to
+
+\[
+ \frac{\int_D(\int C(x-y)f(y)dy)^4dx}
+ {\|T\|\,[\int f(x)C(x-y)f(y)dxdy]^2}>0.
+\]
+
+The proof explicitly keeps diagonal cells. A near-diagonal Schur estimate has exponent 2a-3>0; a full Hilbert--Schmidt argument would be false at the Coulomb kernel. If a>15/8, a separate four-cycle cutoff gives Schatten-4 convergence and tr(C_N^4)/B_N^4 -> tr(T^4)/||T||^4. This resolves the normalized pure-fourth-cycle scale premise on such a tangent sequence, not the mixed source-information estimate.
+
+On the predecessor's CONDITIONAL Coulomb branch C(x)=c/|x|, the required exponents can be retained below two. The conclusions remain conditional on that explicitly identified covariance input; the predecessor's full field-construction dependencies were not independently re-certified. The actual scale is B_N~b_D chi_N^2/N^3, not automatically B_N~N. For unit-ball observations, elementary Coulomb integrals give source-ratio lower bound 4285/8316 for the ball-indicator reference source. Continuity under mollification yields a FIXED smooth compactly supported nonnegative source with limiting ratio greater than 1/2. This is not a claim of non-Gaussianity.
+
+The new proofs close a normalization/source premise on these selected branches. The finite-strength quadratic minorant, uniform positive contrast area, critical posterior covariance/gradient bound, and full even gap remain unproved. Pure-power field normalization, full-law uniqueness and special conformal covariance remain independent obligations.
+
+## Selected-scale verification and publication
+
+The new standalone [checker](../checks/check_selected_bubble_scales.py) verifies 1,701 finite displacement counts, nine diagonal/cutoff cell identities, two rational reference-kernel operator/source examples, 320 selector comparisons and twelve threshold identities. A separate finite cubic Ising calculation enumerates 65,536 original replica pairs and checks 64 covariance and eight source-covariance identities. The exact ball integral and its margin 127/8316 above one half are also checked. The rational reference kernel is NOT represented as the critical Ising kernel; no numerical critical exponent or continuum spectrum is certified.
+
+See [report](selected-bubble-scale-checks.json), [self-review](../work/review-selected-bubble-scales.md), [source record](../input/sources/selected-bubble-scales.json), and [ledger](../work/selected-bubble-ledger.md). Final reruns reproduce the report byte for byte. The full claims follow from the displayed analytic arguments, not finite-size extrapolation. No independent-agent, proof-assistant or literature-wide novelty claim is made. This batch is prepared as a LOCAL UNPUSHED commit on the checked baseline; its external package publication record governs whether it has subsequently reached remote main. The current session has not updated the remote ref.
+
+## Retained: source-resolved positivity and signed mixed smearing
 
 The [four-source kernel](../work/source-resolved-contrast.md) uses A_ab=(sigma_a+tau_a)(sigma_b+tau_b)/4 and B_cd=(sigma_c-tau_c)(sigma_d-tau_d)/4. Their conditional overlap means are respectively increasing and decreasing restricted-color two-point functions, even though the unconditioned pair targets need not be nonnegative. For complete independent coordinate observations define
 
@@ -16,7 +48,7 @@ Symmetrization in the three pairings produces a symmetric four-linear form whose
 
 Entrywise positivity is NOT PSD on pair labels: perfect observation on one edge at tanh K=1/2 gives quadratic form -3/2 for pair coefficients (1,-4,1). A separate homogeneous induced square with a leaf, all tanh K=2/3, source M=sigma_3 and perfect pins, has a strictly positive mixed reveal increment. Thus general diminishing returns is false even for a source supported at one site. Neither guard disproves the critical or weak-channel target.
 
-## Latest: positive cubic response at the bubble/source scale
+## Retained: positive cubic response at the bubble/source scale
 
 The [cubic theorem](../work/cubic-defect-response.md) retains C_ij=G_ij^2, B=||C||, F_i=E[M sigma_i], r_i=F_i^2, A=sum r_i^2, d_ij=Cov(M^2,X_iX_j) and C_0=C-I. For nonnegative source weights the odd source-inserted tensor
 
@@ -67,11 +99,11 @@ The [forest](../work/tree-binary-even-gap.md) and [tree-partition](../work/bag-t
 
 ## Other retained results and exact scopes
 
-The [critical bubble corollary](../work/critical-binary-channel-scales.md) gives B_N>=c sqrt(log N) for FULL observation cubes in the INFINITE critical free state. It does not identify those marginals with finite-free-cube laws or supply B_N comparable to N. The macroscopic source ratio remains a separate obligation.
+The [critical bubble corollary](../work/critical-binary-channel-scales.md) gives B_N>=c sqrt(log N) for FULL observation cubes in the INFINITE critical free state. It does not identify those marginals with finite-free-cube laws or supply B_N comparable to N. The macroscopic source ratio is now controlled on the selected branches described above; its strict growth/tangent hypotheses are not asserted on every critical scale.
 
 The [binary information flow](../work/binary-spectral-flow.md), [complete information bracket](../work/binary-channel-bracketing.md), [source inverse form](../work/binary-ising-source-reduction.md), and [square-free theorem](../work/squarefree-source-bound.md) retain their established scope. The global inverse-norm and termwise-majorant shortcuts fail on the documented spectator and collective examples. The [polynomial hierarchy](../work/polynomial-cumulant-hierarchy.md), [quadratic theorem](../work/quadratic-overlap-information.md) and [pure fourth-cycle theorem](../work/overlap-fourth-cycle-control.md) do not bound the full nonlinear posterior. Their [critical tensor application](../work/critical-fourth-cycle-scales.md) has the documented strength-scale restriction. Earlier covariance-domain, amplification, readout, completion and graph-transfer results remain in the linked notes and [research ledger](../work/research-ledger.md).
 
-## Verification and immediate task
+## Earlier response-batch verification and remaining task
 
 The standalone [checker](../checks/check_source_resolved_response.py) was run and rerun locally, with byte-identical reports. Nine models give 444 ordered mixed-source tensor checks, nine binary and eight independently expanded Gaussian cubic jets, 446 paired tensor entries with 892 positivity/endpoint bounds, 446 channel-monotonicity checks, fourteen source contractions and 346 full endpoint identities. A separate organization uses 1,108 original replica pairs and directly checks 100 rotated-pair kernel entries. Both small counterexamples are exact. See [report](source-resolved-response-checks.json), [self-review](../work/review-source-resolved-response.md), [source record](../input/sources/source-resolved-response.json) and [ledger](../work/source-response-ledger.md).
 
