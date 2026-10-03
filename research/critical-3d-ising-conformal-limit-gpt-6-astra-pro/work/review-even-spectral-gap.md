@@ -8,7 +8,7 @@ The Gaussian output variable is Y_s=sqrt(s)X+Z, with the Euclidean gradient in Y
 
 The even Poincare inequality gives a lower bound on the logarithmic derivative of I_H. Integration is backwards from the upper endpoint, so it provides an *upper* bound on the information at the smaller signal. The gap hypothesis is needed only on the stated window. The integrating-factor version handles a zero information value; no division by zero is used in the window theorem.
 
-The finite-Ising application retains nonnegative source weights, matched independent replicas, zero magnetic field, and independent coordinate Gaussian observations. It uses the previously written finite posterior-FKG proof, not a covariance sign assertion for an arbitrary coarsening. The odd linear-projection estimate uses the full covariance I+sC. The source ratio r<=1 follows from the joint covariance matrix, and the variance of M^2 is 2V^2-D_4.
+The finite-Ising application retains nonnegative source weights, matched independent replicas, zero magnetic field, and independent coordinate Gaussian observations. It uses the previously written finite posterior-FKG proof, not a covariance sign assertion for an arbitrary coarsening. The odd linear-projection estimate uses the full covariance I+sC. The source ratio r<=1 follows from the joint covariance matrix, and the variance of M^2 is 2V^2-D_4<=2V^2.
 
 For gamma>1, alpha in equation (11) makes the negative term at most c alpha/2 while the positive term is at least c alpha. The restriction gamma>1 is essential to this choice. No hypothesis on the gap below alpha/B is needed.
 
