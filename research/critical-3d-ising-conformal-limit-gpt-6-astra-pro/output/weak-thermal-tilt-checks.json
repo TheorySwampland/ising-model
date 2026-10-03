@@ -1,0 +1,291 @@
+{
+  "all_checks_passed": true,
+  "arithmetic": "Integer/Fraction, exact Gaussian trace recursion and Wick contractions, rigorous rational exponential intervals; no floating spectral acceptance.",
+  "baseline": "7dcbbf1f09d93149a63ffbd3be8290d8d58a7df4",
+  "counts": {
+    "deformed_correlation_checks": 692,
+    "endpoint_inversion_algebra_checks": 31,
+    "exponential_interval_consistency_checks": 5,
+    "finite_mixed_transform_checks": 40,
+    "finite_thermal_interval_checks": 240,
+    "full_gibbs_reweighting_checks": 40,
+    "independent_gaussian_moment_checks": 54,
+    "independent_wick_terms": 603,
+    "profiles": 20,
+    "raw_energy_moment_comparisons": 180,
+    "rigorous_exponential_inequalities": 200,
+    "signed_probe_variance_checks": 720,
+    "spin_configurations": 2020,
+    "trace_and_variance_bounds": 40,
+    "wick_deficit_coefficient_checks": 11
+  },
+  "examples": [
+    {
+      "D4": "15",
+      "H2": "5/72",
+      "model": "edge",
+      "profile": [
+        "1"
+      ],
+      "t_star": "3/4",
+      "variance": "1/12"
+    },
+    {
+      "D4": "15",
+      "H2": "5/72",
+      "model": "edge",
+      "profile": [
+        "1"
+      ],
+      "t_star": "3/4",
+      "variance": "1/12"
+    },
+    {
+      "D4": "2",
+      "H2": "145/648",
+      "model": "single_source",
+      "profile": [
+        "1",
+        "1"
+      ],
+      "t_star": "3/26",
+      "variance": "47/324"
+    },
+    {
+      "D4": "2",
+      "H2": "5/72",
+      "model": "single_source",
+      "profile": [
+        "1",
+        "0"
+      ],
+      "t_star": "1/2",
+      "variance": "1/12"
+    },
+    {
+      "D4": "18155/216",
+      "H2": "595/1944",
+      "model": "path_hidden",
+      "profile": [
+        "1",
+        "1",
+        "1"
+      ],
+      "t_star": "23/130",
+      "variance": "79/324"
+    },
+    {
+      "D4": "18155/216",
+      "H2": "307/1944",
+      "model": "path_hidden",
+      "profile": [
+        "1",
+        "0",
+        "1"
+      ],
+      "t_star": "23/65",
+      "variance": "47/324"
+    },
+    {
+      "D4": "4788/25",
+      "H2": "97/225",
+      "model": "triangle",
+      "profile": [
+        "1",
+        "1",
+        "1"
+      ],
+      "t_star": "57/200",
+      "variance": "32/75"
+    },
+    {
+      "D4": "4788/25",
+      "H2": "797/3750",
+      "model": "triangle",
+      "profile": [
+        "1",
+        "0",
+        "1"
+      ],
+      "t_star": "57/200",
+      "variance": "503/1875"
+    },
+    {
+      "D4": "24011/216",
+      "H2": "32/81",
+      "model": "star",
+      "profile": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ],
+      "t_star": "13/280",
+      "variance": "32/81"
+    },
+    {
+      "D4": "24011/216",
+      "H2": "40/81",
+      "model": "star",
+      "profile": [
+        "1",
+        "0",
+        "1",
+        "2"
+      ],
+      "t_star": "7/120",
+      "variance": "16/27"
+    },
+    {
+      "D4": "128768/1681",
+      "H2": "6800/15129",
+      "model": "square",
+      "profile": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ],
+      "t_star": "123/320",
+      "variance": "7552/15129"
+    },
+    {
+      "D4": "128768/1681",
+      "H2": "2800/5043",
+      "model": "square",
+      "profile": [
+        "1",
+        "0",
+        "1",
+        "2"
+      ],
+      "t_star": "123/640",
+      "variance": "3392/5043"
+    },
+    {
+      "D4": "97889/289",
+      "H2": "1285/1224",
+      "model": "square_leaf",
+      "profile": [
+        "1",
+        "1",
+        "1",
+        "1",
+        "1"
+      ],
+      "t_star": "187/1712",
+      "variance": "1873/3468"
+    },
+    {
+      "D4": "97889/289",
+      "H2": "2275/2601",
+      "model": "square_leaf",
+      "profile": [
+        "1",
+        "0",
+        "1",
+        "2",
+        "0"
+      ],
+      "t_star": "731/6720",
+      "variance": "166/289"
+    },
+    {
+      "D4": "152/3",
+      "H2": "109/648",
+      "model": "zero_edge",
+      "profile": [
+        "0",
+        "1",
+        "1"
+      ],
+      "t_star": "63/286",
+      "variance": "59/324"
+    },
+    {
+      "D4": "152/3",
+      "H2": "5/72",
+      "model": "zero_edge",
+      "profile": [
+        "0",
+        "0",
+        "1"
+      ],
+      "t_star": "3/4",
+      "variance": "1/12"
+    },
+    {
+      "D4": "81",
+      "H2": "85/648",
+      "model": "independent_edges",
+      "profile": [
+        "1",
+        "1"
+      ],
+      "t_star": "1/2",
+      "variance": "59/324"
+    },
+    {
+      "D4": "81",
+      "H2": "5/72",
+      "model": "independent_edges",
+      "profile": [
+        "1",
+        "0"
+      ],
+      "t_star": "3/4",
+      "variance": "1/12"
+    },
+    {
+      "D4": "137061376/151875",
+      "H2": "4041008/1366875",
+      "model": "cube",
+      "profile": [
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1"
+      ],
+      "t_star": "675/4544",
+      "variance": "4352/2025"
+    },
+    {
+      "D4": "137061376/151875",
+      "H2": "13566032/4100625",
+      "model": "cube",
+      "profile": [
+        "1",
+        "0",
+        "1",
+        "2",
+        "0",
+        "2",
+        "1",
+        "0",
+        "1",
+        "2",
+        "0",
+        "2"
+      ],
+      "t_star": "675/9088",
+      "variance": "50816/18225"
+    }
+  ],
+  "guards": {
+    "signed_Gaussian_third_moment": "-21/4",
+    "signed_Ising_third_moment": "-1/2",
+    "zero_conditional_mean_nonindependence_covariance": "9/4"
+  },
+  "models": 10,
+  "restored_commit": "f04a86071daa41ea6300e8e66b72d6439d16d6f1",
+  "scope": "Finite regression of the interval, Gibbs-tilt and energy bounds. Limit independence uses the written proof and explicit scaling premises; no critical limit is certified.",
+  "script_sha256": "8d24e661e073bc8e841c896d1a568f497233e90a7fcab9da5fcc37ea4cc18f48"
+}
