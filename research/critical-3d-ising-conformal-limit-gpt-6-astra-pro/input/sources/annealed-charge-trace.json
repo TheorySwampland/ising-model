@@ -1,0 +1,38 @@
+{
+  "research_date": "2026-10-03",
+  "baseline": "e6f928606433b02049b3e206b21fd8870a512697",
+  "primary_inputs": [
+    {
+      "title": "Marginal triviality of the scaling limits of critical 4D Ising and phi_4^4 models",
+      "authors": ["Michael Aizenman", "Hugo Duminil-Copin"],
+      "url": "https://arxiv.org/html/1912.07973v4",
+      "used": "Finite switching identities; Proposition A.3 (A.10)-(A.11); cluster factorization (A.7); finite Ising pairing inequality in (6.44).",
+      "scope": "The proof of the two-visit result explicitly starts on a finite graph. No four-dimensional scaling-limit conclusion is used. These exact inputs were rechecked in the primary text."
+    }
+  ],
+  "reused_repository_inputs": [
+    {
+      "path": "research/critical-3d-ising-conformal-limit/work/current-source-occupation.md",
+      "used": "Positive source-color mixture and odd occupation-moment bound; its short proof is repeated with the current normalization.",
+      "scope": "Read-only predecessor. This batch does not claim that occupation exponential moments were first established here."
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/source-martingale-deletion-coupling.md",
+      "used": "Exact-marginal positive-source FK coupling with squared cost equal to source variance loss, and its dominated signed-test inequality.",
+      "scope": "Full derivation was audited in context: nested FK bonds, source-mass color inheritance, and positive error covariance. No old test report is treated as a proof."
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/random-deleted-field-transport.md",
+      "used": "Joint local field/geometry transfer on the same coupling when the normalized defect tends to zero.",
+      "scope": "Conditional result. The original field tangent and the selected-scale covariance envelope remain inputs."
+    }
+  ],
+  "self_contained_analytic_steps": [
+    "Shifted near-diagonal trace cutoff at exponent 2a-3.",
+    "Uniformly integrable weak charge limits and independent annealed L2 pairing.",
+    "Coulomb shell-formula smoothing localization and exact radial mean-charge energy.",
+    "Loss-weighted exponential-tail split and moving-resolution trace coupling.",
+    "Noncommuting deleted microscopic and continuum pairing limits and a sufficient missing boundary criterion."
+  ],
+  "evidence": "Written proofs, labeled self-review and repeated exact finite computation; no independent-agent, proof-assistant or literature-wide novelty claim."
+}
