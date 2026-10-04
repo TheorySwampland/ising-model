@@ -74,9 +74,10 @@
       "statement": "Finite GKS, Lebowitz and random-current switching/component identities",
       "evidence": [
         "work/source-cluster-collision.md",
-        "input/sources/source-cluster-collision.json"
+        "input/sources/source-cluster-collision.json",
+        "input/sources/rooted-parity-corridors.json"
       ],
-      "note": "Only finite-graph identities are used in the repaired calculation, not a four-dimensional limiting theorem."
+      "note": "Finite switching, tree-diagram upper bounds and source identities only; no dimension-four limit or disputed coupling monotonicity. The parity/corridor note rechecks the relevant finite statements."
     }
   ],
   "claims": [
@@ -216,16 +217,53 @@
     },
     {
       "id": "ODD_CORES",
-      "title": "Same-source odd-core/physical-meeting comparison and positive cut allocation",
-      "status": "historical_not_reaudited",
+      "title": "Same-source odd-union / physical-meeting comparison",
+      "status": "rechecked",
       "requires": [
         "CURRENT"
       ],
       "proofs": [
         "work/parity-core-source-comparison.md",
+        "work/rooted-parity-corridors.md"
+      ],
+      "note": "The raw three-pairing equal-fiber proof is rechecked, including repeated marks, yielding 2delta/3<=theta<=delta only with the complete same-source average. This does not certify optimal cut allocation or a positive critical meeting bound."
+    },
+    {
+      "id": "CUT_ALLOCATION",
+      "title": "Preserved optimal positive cut allocation",
+      "status": "historical_not_reaudited",
+      "requires": [
+        "CURRENT"
+      ],
+      "proofs": [
         "work/optimal-cut-allocation.md"
       ],
-      "note": "A direct candidate route to O3, with complete source averaging required. No new positive critical meeting estimate is claimed, and the complete proof is not re-certified by this audit."
+      "note": "Separated from the formerly bundled ODD_CORES record. This continuation audits the odd-union comparison, not the full optimal-cut proof or its critical utility."
+    },
+    {
+      "id": "CUBIC_LOOP_BACKGROUND",
+      "title": "Extensive unrooted odd-overlap background on the same cubic lattice",
+      "status": "rechecked",
+      "requires": [
+        "CURRENT"
+      ],
+      "proofs": [
+        "work/rooted-parity-corridors.md"
+      ],
+      "note": "Cycle-orbit factorization gives binomial domination for common distinguished plaquette edges at every fixed positive coupling. At tanh K=1/8 in free cubic boxes, marked meeting is O(L^-3) even for fixed smooth sources. This rejects an unrooted-overlap premise, not the critical conjecture."
+    },
+    {
+      "id": "ROOTED_CORRIDORS",
+      "title": "Rooted edge-disjoint optional-corridor lower certificate",
+      "status": "rechecked",
+      "requires": [
+        "ODD_CORES",
+        "CURRENT"
+      ],
+      "proofs": [
+        "work/rooted-parity-corridors.md"
+      ],
+      "note": "The original source average of 1-prod_P(1-prod_e tanh^2 K_e), with distinct marked cores and disjoint optional edges, is at most delta/3. The finite certificate and two-step packing are proved; critical abundance and the stated outer-volume liminf lower bound are NOT proved."
     },
     {
       "id": "SCALE_SELECTION",
@@ -257,7 +295,7 @@
     {
       "id": "R1",
       "name": "Dependency repair and observable calibration",
-      "state": "completed_this_batch",
+      "state": "parked",
       "targets": [
         "O3"
       ],
@@ -265,22 +303,22 @@
         "work/reassessment-2026-10-04.md",
         "work/cjn-free-response-repair.md"
       ],
-      "next": "This batch closes the checked Hessian dependency and reproduces the auxiliary counterexample. Next imports must pass this source overlay; do not reconstruct another thermal window first.",
+      "next": "The reassessment repair is complete and preserved. Maintain its source quarantine; reopen only for a checked proof repair or a newly needed calibrated observable, not as an automatic auxiliary extension.",
       "exit": "A repaired proof must remove CJN7 rather than hide it in an intermediate raw-defect comparison. Calibration must state the physical normalization and non-Gaussian comparison case."
     },
     {
       "id": "R2",
       "name": "Native current geometry / positive fourth defect",
-      "state": "next",
+      "state": "active",
       "targets": [
         "O3"
       ],
       "entry": [
+        "work/rooted-parity-corridors.md",
         "work/parity-core-source-comparison.md",
-        "work/optimal-cut-allocation.md",
-        "work/source-cluster-collision.md"
+        "work/optimal-cut-allocation.md"
       ],
-      "next": "Audit the full same-source odd-core comparison, then isolate ONE source-averaged Z^3 contact/meeting lower-bound lemma with all-scale or subsequence quantifiers stated. Finite identities alone are not a completion criterion.",
+      "next": "The same-source comparison is now rechecked. An actual cubic high-temperature family rules out raw common-edge counts as a sufficient meeting premise. Seek a positive source-rooted optional-corridor mass at criticality: fixed smooth source, finite outer free boxes first, and liminf_N limsup_R E Psi_(N,R)>0 as in the integrated note. No such critical abundance bound is yet proved; do not count the finite connector identity as completing it.",
       "exit": "Advance only by proving a lattice-specific lower estimate, falsifying a proposed sufficient premise, or showing a genuinely reduced obligation. Stop relabeling an equivalent meeting probability as progress."
     },
     {
@@ -341,7 +379,7 @@
     "Update an existing route record for small steps. Do not add a separate continuation, review and ledger for every lemma by default.",
     "A reproducible finite check validates that check, not a universal external theorem. Distinguish self-review, external source checking and an actually independent proof review."
   ],
-  "coverage": "Selective audit of the affected recent dependency chains and next-route candidates. Items in the complete catalogue but absent here remain historical, not newly certified. Mathematical scaling premises remain in the linked proofs.",
+  "coverage": "Selective source/dependency overlay plus an audited same-source current comparison, a cubic high-temperature obstruction to unrooted contact, and a finite rooted-connector certificate. The critical abundance problem remains open. Optimal cut allocation and unlisted historical proofs are not newly certified; all previous CJN-dependent qualifications remain unchanged.",
   "managed_files": [
     "ENTRY.md",
     "README.md",
@@ -355,6 +393,10 @@
     "checks/check_cjn_free_repair.py",
     "checks/check_research_consistency.py",
     "work/reassessment-2026-10-04.md",
-    "work/cjn-free-response-repair.md"
+    "work/cjn-free-response-repair.md",
+    "work/rooted-parity-corridors.md",
+    "checks/check_rooted_parity_corridors.py",
+    "input/sources/rooted-parity-corridors.json",
+    "output/rooted-parity-corridor-checks.json"
   ]
 }

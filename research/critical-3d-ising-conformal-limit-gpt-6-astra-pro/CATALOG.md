@@ -1,6 +1,6 @@
 # Complete artifact catalogue
 
-Generated from the pinned 1840897ac3b1 inventory plus current registered/local files. Baseline: 293 files; indexed now: 303.
+Generated from the pinned 1840897ac3b1 inventory plus current registered/local files. Baseline: 293 files; indexed now: 307.
 
 This is a navigation index, not a list of established theorems. Read [current status](output/status.md) and its source alerts before using a historical claim. Old paths are preserved; later papers and inherited audits can qualify an earlier proof without erasing its record.
 
@@ -87,7 +87,7 @@ This is a navigation index, not a list of established theorems. Read [current st
 * [work/review-weak-thermal-tilt.md](work/review-weak-thermal-tilt.md)
 * [work/review-weighted-tree-information.md](work/review-weighted-tree-information.md)
 
-## Derivations, repairs and working notes (72)
+## Derivations, repairs and working notes (73)
 
 * [work/annealed-current-charge-trace.md](work/annealed-current-charge-trace.md)
 * [work/bag-tree-replica-quotient.md](work/bag-tree-replica-quotient.md)
@@ -138,6 +138,7 @@ This is a navigation index, not a list of established theorems. Read [current st
 * [work/random-deleted-field-transport.md](work/random-deleted-field-transport.md)
 * [work/random-deletion-operator-stability.md](work/random-deletion-operator-stability.md)
 * [work/reassessment-2026-10-04.md](work/reassessment-2026-10-04.md)
+* [work/rooted-parity-corridors.md](work/rooted-parity-corridors.md)
 * [work/selected-bubble-source-scales.md](work/selected-bubble-source-scales.md)
 * [work/sequential-occupation-and-contact.md](work/sequential-occupation-and-contact.md)
 * [work/sequential-source-packing.md](work/sequential-source-packing.md)
@@ -173,7 +174,7 @@ This is a navigation index, not a list of established theorems. Read [current st
 * [ENTRY.md](ENTRY.md)
 * [README.md](README.md)
 
-## Executable checks (not proof certification) (51)
+## Executable checks (not proof certification) (52)
 
 * [checks/check_annealed_charge_trace.py](checks/check_annealed_charge_trace.py)
 * [checks/check_bag_tree_overlap.py](checks/check_bag_tree_overlap.py)
@@ -210,6 +211,7 @@ This is a navigation index, not a list of established theorems. Read [current st
 * [checks/check_quadratic_overlap_information.py](checks/check_quadratic_overlap_information.py)
 * [checks/check_random_deletion_stability.py](checks/check_random_deletion_stability.py)
 * [checks/check_research_consistency.py](checks/check_research_consistency.py)
+* [checks/check_rooted_parity_corridors.py](checks/check_rooted_parity_corridors.py)
 * [checks/check_selected_bubble_scales.py](checks/check_selected_bubble_scales.py)
 * [checks/check_sequential_source_packing.py](checks/check_sequential_source_packing.py)
 * [checks/check_source_cluster_collision.py](checks/check_source_cluster_collision.py)
@@ -245,7 +247,7 @@ This is a navigation index, not a list of established theorems. Read [current st
 * [input/restored-sparse-bonds-2026-10-04.json](input/restored-sparse-bonds-2026-10-04.json)
 * [input/restored-thermal-energy-2026-10-04.json](input/restored-thermal-energy-2026-10-04.json)
 
-## Outputs and recorded checks (52)
+## Outputs and recorded checks (53)
 
 * [output/annealed-charge-trace-checks.json](output/annealed-charge-trace-checks.json)
 * [output/bag-tree-overlap-checks.json](output/bag-tree-overlap-checks.json)
@@ -282,6 +284,7 @@ This is a navigation index, not a list of established theorems. Read [current st
 * [output/quadratic-overlap-information-checks.json](output/quadratic-overlap-information-checks.json)
 * [output/random-deletion-stability-checks.json](output/random-deletion-stability-checks.json)
 * [output/research-consistency-checks.json](output/research-consistency-checks.json)
+* [output/rooted-parity-corridor-checks.json](output/rooted-parity-corridor-checks.json)
 * [output/selected-bubble-scale-checks.json](output/selected-bubble-scale-checks.json)
 * [output/sequential-source-packing-checks.json](output/sequential-source-packing-checks.json)
 * [output/source-cluster-collision-checks.json](output/source-cluster-collision-checks.json)
@@ -300,7 +303,7 @@ This is a navigation index, not a list of established theorems. Read [current st
 * [output/weak-thermal-tilt-checks.json](output/weak-thermal-tilt-checks.json)
 * [output/weighted-tree-information-checks.json](output/weighted-tree-information-checks.json)
 
-## Source records (30)
+## Source records (31)
 
 * [input/sources/annealed-charge-trace.json](input/sources/annealed-charge-trace.json)
 * [input/sources/binary-channel-order.json](input/sources/binary-channel-order.json)
@@ -319,6 +322,7 @@ This is a navigation index, not a list of established theorems. Read [current st
 * [input/sources/positive-kernel-contraction.json](input/sources/positive-kernel-contraction.json)
 * [input/sources/random-deletion-capacity.json](input/sources/random-deletion-capacity.json)
 * [input/sources/reassessment-2026-10-04.json](input/sources/reassessment-2026-10-04.json)
+* [input/sources/rooted-parity-corridors.json](input/sources/rooted-parity-corridors.json)
 * [input/sources/selected-bubble-scales.json](input/sources/selected-bubble-scales.json)
 * [input/sources/sequential-source-packing.json](input/sources/sequential-source-packing.json)
 * [input/sources/source-cluster-collision.json](input/sources/source-cluster-collision.json)

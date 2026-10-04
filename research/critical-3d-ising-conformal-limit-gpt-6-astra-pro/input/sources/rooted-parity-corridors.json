@@ -1,0 +1,51 @@
+{
+  "research_date": "2026-10-04",
+  "read_remote_commit": "c5f5a1bbdbbd72bb07e620e0f8ff601186905777",
+  "original_obligation": "O3",
+  "scope": "Finite current geometry and a high-temperature cubic guard; no critical lower bound.",
+  "primary_sources": [
+    {
+      "id": "ADC1912v4",
+      "authors": [
+        "Michael Aizenman",
+        "Hugo Duminil-Copin"
+      ],
+      "title": "Marginal triviality of the scaling limits of critical 4D Ising and phi_4^4 models",
+      "url": "https://arxiv.org/html/1912.07973v4",
+      "locators": [
+        "Section 3.1, current expansion and switching",
+        "(3.11), physical four-point meeting identity",
+        "(3.13)-(3.14), upper comparison with independent augmented clusters",
+        "(1.22), tree-diagram upper bound"
+      ],
+      "used_scope": "Finite zero-field Ising statements and repeated-mark conventions, not the dimension-four scaling theorem.",
+      "checked_in_this_batch": true
+    }
+  ],
+  "internal_dependencies": [
+    {
+      "path": "work/parity-core-source-comparison.md",
+      "blob": "05a1ea9a04321a7c25abdbf3c920ce502b15679a",
+      "rechecked": "Equal distinguishable-link allocation fibers; two crossing pairings; complete same-source contraction.",
+      "not_rechecked": "The separate optimal-cut allocation and earlier full limiting occupation constructions."
+    }
+  ],
+  "derived_here": [
+    "Cycle-orbit factorization with source-uniform marginal lower bound",
+    "Binomial common-edge background on edge-disjoint cubic plaquettes",
+    "Fixed high-temperature cubic family with extensive unrooted overlap and vanishing physical meeting",
+    "Rooted edge-disjoint connector minorant, with same-source factor three",
+    "Exact two-optional-edge path-count construction and explicit finite-outer critical target"
+  ],
+  "not_used": [
+    "CJN Ursell coupling monotonicity",
+    "Gaussian or Brownian scaling-limit hypotheses",
+    "numerical critical exponents",
+    "equating an observation-sized free box with the infinite-state marginal"
+  ],
+  "limitations": [
+    "The tree bound is an upper bound; it cannot be reversed.",
+    "The critical marked-core abundance estimate remains open here.",
+    "Conditional independence is only for disjoint optional edge sets after the full parity data are fixed."
+  ]
+}

@@ -22,7 +22,7 @@ Read the [reassessment](../work/reassessment-2026-10-04.md) and [CJN-free curren
 
 ## Affected and reusable claims
 
-Selective audit of the affected recent dependency chains and next-route candidates. Items in the complete catalogue but absent here remain historical, not newly certified. Mathematical scaling premises remain in the linked proofs.
+Selective source/dependency overlay plus an audited same-source current comparison, a cubic high-temperature obstruction to unrooted contact, and a finite rooted-connector certificate. The critical abundance problem remains open. Optimal cut allocation and unlisted historical proofs are not newly certified; all previous CJN-dependent qualifications remain unchanged.
 
 | Claim | Current scope | Dependencies | Proof locators |
 |---|---|---|---|
@@ -46,8 +46,14 @@ Selective audit of the affected recent dependency chains and next-route candidat
 | | The positive differential/barrier argument is unaffected after the Hessian repair; use U>=0 and Uiiii=2 for the onsite bound. Model growth/platform/small-defect assumptions remain explicit. This does NOT retain their signed/weakening add-ons. | | |
 | SIGNED_WINDOWS: Signed sandwiches and free-state two-sided windows as written | Conditional: unresolved input | WEAKENING_WINDOW, RAW_MONOTONICITY, STRENGTHENING_UPPER | [signed-thermal-neighbourhood.md](../work/signed-thermal-neighbourhood.md), [transitive-thermal-bootstrap.md](../work/transitive-thermal-bootstrap.md), [nonuniform-thermal-bootstrap.md](../work/nonuniform-thermal-bootstrap.md), [free-state-local-thermal-window.md](../work/free-state-local-thermal-window.md) |
 | | The strengthened upper model is controlled; disputed raw domination and the lower-model weakening proof cannot be smuggled back into the signed result. | | |
-| ODD_CORES: Same-source odd-core/physical-meeting comparison and positive cut allocation | Historical; not reaudited | CURRENT | [parity-core-source-comparison.md](../work/parity-core-source-comparison.md), [optimal-cut-allocation.md](../work/optimal-cut-allocation.md) |
-| | A direct candidate route to O3, with complete source averaging required. No new positive critical meeting estimate is claimed, and the complete proof is not re-certified by this audit. | | |
+| ODD_CORES: Same-source odd-union / physical-meeting comparison | Rechecked proof | CURRENT | [parity-core-source-comparison.md](../work/parity-core-source-comparison.md), [rooted-parity-corridors.md](../work/rooted-parity-corridors.md) |
+| | The raw three-pairing equal-fiber proof is rechecked, including repeated marks, yielding 2delta/3<=theta<=delta only with the complete same-source average. This does not certify optimal cut allocation or a positive critical meeting bound. | | |
+| CUT_ALLOCATION: Preserved optimal positive cut allocation | Historical; not reaudited | CURRENT | [optimal-cut-allocation.md](../work/optimal-cut-allocation.md) |
+| | Separated from the formerly bundled ODD_CORES record. This continuation audits the odd-union comparison, not the full optimal-cut proof or its critical utility. | | |
+| CUBIC_LOOP_BACKGROUND: Extensive unrooted odd-overlap background on the same cubic lattice | Rechecked proof | CURRENT | [rooted-parity-corridors.md](../work/rooted-parity-corridors.md) |
+| | Cycle-orbit factorization gives binomial domination for common distinguished plaquette edges at every fixed positive coupling. At tanh K=1/8 in free cubic boxes, marked meeting is O(L^-3) even for fixed smooth sources. This rejects an unrooted-overlap premise, not the critical conjecture. | | |
+| ROOTED_CORRIDORS: Rooted edge-disjoint optional-corridor lower certificate | Rechecked proof | ODD_CORES, CURRENT | [rooted-parity-corridors.md](../work/rooted-parity-corridors.md) |
+| | The original source average of 1-prod_P(1-prod_e tanh^2 K_e), with distinct marked cores and disjoint optional edges, is at most delta/3. The finite certificate and two-step packing are proved; critical abundance and the stated outer-volume liminf lower bound are NOT proved. | | |
 | SCALE_SELECTION: Selected susceptibility scales and nondegenerate smooth source ratio | Historical; not reaudited | CURRENT | [selected-bubble-source-scales.md](../work/selected-bubble-source-scales.md), [overlap-operator-tangent.md](../work/overlap-operator-tangent.md) |
 | | Retain strict inner-growth and separated-convergence assumptions; they are not consequences of a source-ratio computation. | | |
 | CURVATURE: Source-specific FK scalar convex-order/curvature kernel | Retained portion | CURRENT | [thermal-curvature-kernel.md](../work/thermal-curvature-kernel.md) |
@@ -55,19 +61,19 @@ Selective audit of the affected recent dependency chains and next-route candidat
 
 ## Route decisions
 
-### R1 — Dependency repair and observable calibration (completed_this_batch)
+### R1 — Dependency repair and observable calibration (parked)
 
 Targets: O3. Entry: [reassessment-2026-10-04.md](../work/reassessment-2026-10-04.md), [cjn-free-response-repair.md](../work/cjn-free-response-repair.md).
 
-This batch closes the checked Hessian dependency and reproduces the auxiliary counterexample. Next imports must pass this source overlay; do not reconstruct another thermal window first.
+The reassessment repair is complete and preserved. Maintain its source quarantine; reopen only for a checked proof repair or a newly needed calibrated observable, not as an automatic auxiliary extension.
 
 Exit/reopen rule: A repaired proof must remove CJN7 rather than hide it in an intermediate raw-defect comparison. Calibration must state the physical normalization and non-Gaussian comparison case.
 
-### R2 — Native current geometry / positive fourth defect (next)
+### R2 — Native current geometry / positive fourth defect (active)
 
-Targets: O3. Entry: [parity-core-source-comparison.md](../work/parity-core-source-comparison.md), [optimal-cut-allocation.md](../work/optimal-cut-allocation.md), [source-cluster-collision.md](../work/source-cluster-collision.md).
+Targets: O3. Entry: [rooted-parity-corridors.md](../work/rooted-parity-corridors.md), [parity-core-source-comparison.md](../work/parity-core-source-comparison.md), [optimal-cut-allocation.md](../work/optimal-cut-allocation.md).
 
-Audit the full same-source odd-core comparison, then isolate ONE source-averaged Z^3 contact/meeting lower-bound lemma with all-scale or subsequence quantifiers stated. Finite identities alone are not a completion criterion.
+The same-source comparison is now rechecked. An actual cubic high-temperature family rules out raw common-edge counts as a sufficient meeting premise. Seek a positive source-rooted optional-corridor mass at criticality: fixed smooth source, finite outer free boxes first, and liminf_N limsup_R E Psi_(N,R)>0 as in the integrated note. No such critical abundance bound is yet proved; do not count the finite connector identity as completing it.
 
 Exit/reopen rule: Advance only by proving a lattice-specific lower estimate, falsifying a proposed sufficient premise, or showing a genuinely reduced obligation. Stop relabeling an equivalent meeting probability as progress.
 
@@ -97,7 +103,7 @@ Exit/reopen rule: Low-degree tests, weak occupation convergence and a Gaussian a
 
 ## Preservation and verification
 
-The [catalogue](../CATALOG.md) indexes the full preserved archive; listing a file does not certify its claims. The [mathematical check report](cjn-free-repair-checks.json) covers only the newly reconstructed auxiliary witness and current-Hessian/response repair, not all historical suites.
+The [catalogue](../CATALOG.md) indexes the full preserved archive; listing a file does not certify its claims. Mathematical check reports accompany the linked route proofs. Each report covers only its stated finite or algebraic tests, not every historical suite or a critical-limit theorem.
 
 Run `uv run --offline python checks/check_research_consistency.py` from the unit. Change the plan, then use `--write` and review the generated diff. Partial connector workspaces must explicitly use `--snapshot input/archive-inventory-2026-10-04.json`; unmaterialized history is checked only against pinned path metadata.
 

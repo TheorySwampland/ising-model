@@ -164,7 +164,7 @@ def status_text(plan: dict) -> str:
                 f"Targets: {', '.join(row['targets'])}. Entry: {links}.", '', row['next'], '',
                 f"Exit/reopen rule: {row['exit']}", '']
     out += ['## Preservation and verification', '',
-            'The [catalogue](../CATALOG.md) indexes the full preserved archive; listing a file does not certify its claims. The [mathematical check report](cjn-free-repair-checks.json) covers only the newly reconstructed auxiliary witness and current-Hessian/response repair, not all historical suites.', '',
+            'The [catalogue](../CATALOG.md) indexes the full preserved archive; listing a file does not certify its claims. Mathematical check reports accompany the linked route proofs. Each report covers only its stated finite or algebraic tests, not every historical suite or a critical-limit theorem.', '',
             'Run `uv run --offline python checks/check_research_consistency.py` from the unit. Change the plan, then use `--write` and review the generated diff. Partial connector workspaces must explicitly use `--snapshot input/archive-inventory-2026-10-04.json`; unmaterialized history is checked only against pinned path metadata.', '',
             'The metadata checker catches declared dependency cycles, missing locators and unsafe promotion through flagged sources, and is tested on corrupted registries. It neither proves mathematics nor detects every undeclared premise. Evidence remains written derivations, explicit primary inputs, self-review and exact finite regression; no independent-agent or proof-assistant certification is asserted.', '']
     return '\n'.join(out)

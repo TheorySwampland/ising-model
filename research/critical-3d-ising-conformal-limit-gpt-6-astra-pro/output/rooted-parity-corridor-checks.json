@@ -1,0 +1,224 @@
+{
+  "all_checks_passed": true,
+  "arithmetic": "Integer/Fraction; full spin/parity sums and Bernoulli reliability; no multiplicity cutoff.",
+  "baseline": "c5f5a1bbdbbd72bb07e620e0f8ff601186905777",
+  "counts": {
+    "all_size_algebra_guards": 3,
+    "background_binomial_checks": 13,
+    "conditional_reliability_certificates": 6157,
+    "cubic_count_checks": 8,
+    "cycle_orbit_factorizations": 8496,
+    "cycle_orbits": 2136,
+    "pair_normalizers": 289,
+    "physical_current_identities": 8,
+    "raw_fiber_channels": 12,
+    "rooted_source_bounds": 8,
+    "same_source_comparisons": 8,
+    "source_parity_pair_states": 1983725,
+    "spin_configurations": 900,
+    "tree_bound_regressions": 8
+  },
+  "examples": [
+    {
+      "corridor_C": "1/18",
+      "delta": "5/6",
+      "edges": 1,
+      "lower_3C": "1/6",
+      "mean_direct_edges": "2/9",
+      "mean_two_step_paths": "0",
+      "model": "edge",
+      "tanhK": "1/2",
+      "theta_odd": "7/9",
+      "vertices": 2
+    },
+    {
+      "corridor_C": "0",
+      "delta": "13497/19321",
+      "edges": 3,
+      "lower_3C": "0",
+      "mean_direct_edges": "0",
+      "mean_two_step_paths": "0",
+      "model": "hidden_path",
+      "tanhK": "1/3",
+      "theta_odd": "13489/19321",
+      "vertices": 4
+    },
+    {
+      "corridor_C": "4979/102400",
+      "delta": "503/800",
+      "edges": 4,
+      "lower_3C": "14937/102400",
+      "mean_direct_edges": "21141/51200",
+      "mean_two_step_paths": "15309/51200",
+      "model": "square",
+      "tanhK": "1/3",
+      "theta_odd": "59389/102400",
+      "vertices": 4
+    },
+    {
+      "corridor_C": "322773/28819232",
+      "delta": "1134617/1801202",
+      "edges": 5,
+      "lower_3C": "968319/28819232",
+      "mean_direct_edges": "301845/1801202",
+      "mean_two_step_paths": "172032/900601",
+      "model": "square_leaf",
+      "tanhK": "1/4",
+      "theta_odd": "1114333/1801202",
+      "vertices": 5
+    },
+    {
+      "corridor_C": "100170161/3935447883",
+      "delta": "1365624347/2623631922",
+      "edges": 7,
+      "lower_3C": "100170161/1311815961",
+      "mean_direct_edges": "1517621248/3935447883",
+      "mean_two_step_paths": "4654944256/11806343649",
+      "model": "shared_squares",
+      "tanhK": "1/4",
+      "theta_odd": "5843485153/11806343649",
+      "vertices": 6
+    },
+    {
+      "corridor_C": "4979/204800",
+      "delta": "503/1600",
+      "edges": 8,
+      "lower_3C": "14937/204800",
+      "mean_direct_edges": "21141/102400",
+      "mean_two_step_paths": "15309/102400",
+      "model": "independent_squares",
+      "tanhK": "1/3",
+      "theta_odd": "59389/204800",
+      "vertices": 8
+    },
+    {
+      "corridor_C": "493415302523877/13690491392000000",
+      "delta": "12147643609/26739241000",
+      "edges": 12,
+      "lower_3C": "1480245907571631/13690491392000000",
+      "mean_direct_edges": "225451845216/417800640625",
+      "mean_two_step_paths": "324246257664/417800640625",
+      "model": "cube",
+      "tanhK": "1/4",
+      "theta_odd": "174538563929/417800640625",
+      "vertices": 8
+    },
+    {
+      "corridor_C": "72025031386181543629/9439455765809634213888",
+      "delta": "110874784458013/444551433318792",
+      "edges": 12,
+      "lower_3C": "72025031386181543629/3146485255269878071296",
+      "mean_direct_edges": "6422988680253568/13503249787058307",
+      "mean_two_step_paths": "11576184258150400/13503249787058307",
+      "model": "cube_high_temperature",
+      "tanhK": "1/8",
+      "theta_odd": "9793930820543785/40509749361174921",
+      "vertices": 8
+    }
+  ],
+  "guards": {
+    "common_edge_lower": "1/16785409",
+    "cubic_cycle_counts": [
+      [
+        2,
+        2
+      ],
+      [
+        3,
+        3
+      ],
+      [
+        4,
+        16
+      ],
+      [
+        5,
+        20
+      ],
+      [
+        6,
+        54
+      ],
+      [
+        7,
+        63
+      ],
+      [
+        8,
+        128
+      ],
+      [
+        9,
+        144
+      ]
+    ],
+    "cycle_bit_lower": "1/4097",
+    "fixed_channel_physical": "1/4",
+    "high_temperature_tanhK": "1/8",
+    "invalid_fixed_channel_bound": "3/4",
+    "shared_corridor_overstatement": "3/4096",
+    "susceptibility_bound": "3",
+    "uniform_source_delta_bound": "81/n"
+  },
+  "raw_fiber_checks": [
+    {
+      "case": "even_path",
+      "fiber_sizes": [
+        8,
+        8,
+        8
+      ],
+      "odd_counts": [
+        0,
+        8,
+        8
+      ]
+    },
+    {
+      "case": "odd_star",
+      "fiber_sizes": [
+        1,
+        1,
+        1
+      ],
+      "odd_counts": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "case": "cycle_repeated",
+      "fiber_sizes": [
+        2,
+        2,
+        2
+      ],
+      "odd_counts": [
+        2,
+        2,
+        2
+      ]
+    },
+    {
+      "case": "mixed_cycle",
+      "fiber_sizes": [
+        8,
+        8,
+        8
+      ],
+      "odd_counts": [
+        8,
+        8,
+        4
+      ]
+    }
+  ],
+  "scope": [
+    "Finite tests supplement the written proofs.",
+    "The high-temperature cubic family is not the critical state.",
+    "No critical rooted corridor abundance is proved.",
+    "The old optimal-cut theorem is not re-certified here."
+  ],
+  "script_sha256": "cdead99b88865145210ae8092d559ac3a3f89700f270aff767c6c43ff18c0f1f"
+}
