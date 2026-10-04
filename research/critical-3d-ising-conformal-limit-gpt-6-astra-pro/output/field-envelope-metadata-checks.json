@@ -1,0 +1,51 @@
+{
+  "research_date": "2026-10-05",
+  "starting_remote_main": "b92730d18d55ffd4b03a183ccee25a901d0653c6",
+  "pending_predecessor_patch": "series-parallel-phase.patch",
+  "all_incremental_metadata_checks_passed": true,
+  "mode": "pinned_paths_and_hash_verified_overlay_with_materialized_changed_bodies",
+  "base_indexed_paths": 376,
+  "indexed_paths": 381,
+  "registry": {
+    "obligations": 5,
+    "sources": 17,
+    "claims": 59,
+    "routes": 5,
+    "declared_path_references": 207,
+    "declared_dependency_edges": 85,
+    "claims_requiring_flagged_source": [
+      "DELETION_LINEAR",
+      "ENERGY_INDEPENDENCE",
+      "RAW_MONOTONICITY",
+      "SIGNED_WINDOWS",
+      "WEAKENING_WINDOW"
+    ]
+  },
+  "preserved_prior_claim_records": 56,
+  "preserved_original_obligations": 5,
+  "negative_controls_rejected": [
+    "direct promotion through CJN7",
+    "transitive promotion through raw monotonicity",
+    "dependency cycle",
+    "unknown dependency",
+    "missing proof path",
+    "duplicate identifier",
+    "multiple active routes",
+    "unsafe dependency through CJN7: FIELD_ENVELOPE_COVARIANCE",
+    "unsafe dependency through CJN7: FULL_POSTERIOR_SCHUR_SLACK",
+    "unsafe dependency through CJN7: SIGN_AVERAGED_PHASE_ENVELOPE"
+  ],
+  "checked_markdown_link_counts": {
+    "work/field-envelope-posterior-slack.md": 3,
+    "output/status.md": 90,
+    "CATALOG.md": 392
+  },
+  "full_cli_passed": false,
+  "full_cli_return_code": 1,
+  "full_cli_guard": "CONSISTENCY FAILURE: missing current material: ['ENTRY.md', 'README.md', 'checks/check_axial_cone_rotation.py', 'checks/check_boundary_local_witness.py', 'checks/check_bulk_pin_posterior.py', 'checks/check_cjn_free_repair.py', 'checks/check_field_curvature_pinning.py', 'checks/check_fk_parity_cut_transfer.py', 'checks/check_logarithmic_chain_insertions.py', 'checks/check_magnetic_saturation.py', 'checks/check_pinned_ghs_defect.py', 'checks/check_rooted_exhaustion.py', 'checks/check_rooted_parity_corridors.py', 'checks/check_schur_pinning.py', 'checks/check_spectral_cutoff_rotation.py', 'checks/check_wired_source_brackets.py', 'input/pending-pinned-ghs-overlay.json', 'input/pending-rooted-contact-package.json', 'input/pending-rooted-exhaustion-package.json', 'input/restored-analytic-boundary-packages-2026-10-04.json', 'input/restored-bulk-posterior-2026-10-05.json', 'input/restored-magnetic-saturation-2026-10-04.json', 'input/restored-spectral-cutoff-2026-10-04.json', 'input/sources/axial-cone-tangent-rotation.json', 'input/sources/boundary-local-witness.json', 'input/sources/bulk-pin-posterior-chaos.json', 'input/sources/critical-rooted-exhaustion.json', 'input/sources/field-curvature-pinning.json', 'input/sources/fk-parity-cut-transfer.json', 'input/sources/magnetic-saturation-mesoscopic-defect.json', 'input/sources/pinned-ghs-macroscopic-defect.json', 'input/sources/reassessment-2026-10-04.json', 'input/sources/rooted-parity-corridors.json', 'input/sources/schur-pinning-capacity.json', 'input/sources/two-terminal-four-phase-response.json', 'input/sources/wired-source-brackets.json', 'output/axial-cone-metadata-checks.json', 'output/axial-cone-rotation-checks.json', 'output/boundary-local-witness-checks.json', 'output/bulk-pin-posterior-checks.json', 'output/bulk-pin-posterior-metadata-checks.json', 'output/cjn-free-repair-checks.json', 'output/field-curvature-metadata-checks.json', 'output/field-curvature-pinning-checks.json', 'output/fk-parity-cut-transfer-checks.json', 'output/logarithmic-chain-insertion-checks.json', 'output/magnetic-saturation-checks.json', 'output/magnetic-saturation-metadata-checks.json', 'output/pinned-ghs-defect-checks.json', 'output/pinned-ghs-metadata-checks.json', 'output/rooted-exhaustion-checks.json', 'output/rooted-parity-corridor-checks.json', 'output/schur-pinning-checks.json', 'output/schur-pinning-metadata-checks.json', 'output/spectral-cutoff-rotation-checks.json', 'output/two-terminal-metadata-checks.json', 'output/wired-source-bracket-checks.json', 'work/axial-cone-tangent-rotation.md', 'work/boundary-local-witness.md', 'work/bulk-pin-posterior-chaos.md', 'work/cjn-free-response-repair.md', 'work/critical-rooted-exhaustion.md', 'work/field-curvature-and-pinning-budget.md', 'work/fk-parity-cut-transfer.md', 'work/logarithmic-chain-insertions.md', 'work/magnetic-saturation-mesoscopic-defect.md', 'work/pinned-ghs-macroscopic-defect.md', 'work/reassessment-2026-10-04.md', 'work/rooted-parity-corridors.md', 'work/schur-pinning-capacity.md', 'work/spectral-cutoff-rotation.md', 'work/wired-source-brackets.md']",
+  "generated_sha256": {
+    "CATALOG.md": "19bd7949454f955c290d49dab6a2780afaa8ce180da10eb5c3021ebfacd1c831",
+    "output/status.md": "2eea92849feccbf6ead55089f782bb66cd478de9de0256bfc5806329e675b6c0"
+  },
+  "scope": "The unchanged checker validates declared dependencies, known paths, generated fronts and listed local Markdown. Full snapshot CLI actually fails on missing historical managed bodies. No full checkout, universal mathematical, independent-agent or formal certification."
+}

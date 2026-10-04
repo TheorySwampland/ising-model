@@ -1,0 +1,59 @@
+{
+  "all_exact_checks_passed": true,
+  "arithmetic": "Integer spin sums and Walsh transforms, exact rational conditional laws, Schur elimination and complex phase sums. No spectral tolerance or fitted critical parameter.",
+  "counts": {
+    "all_pattern_minimum_covariances": 500,
+    "all_plus_schur_slack_psd": 80,
+    "all_subset_product_gaps": 2712,
+    "averaged_phase_orders": 44,
+    "collision_parseval_identities": 88,
+    "complete_posterior_sandwiches": 80,
+    "direct_signed_characteristic_sums": 1072,
+    "exact_marginal_inverses": 80,
+    "field_envelope_covariance_orders": 44,
+    "ghost_schur_remainders": 44,
+    "models": 11,
+    "nonlinear_advantage_psd": 80,
+    "positive_schur_pivots": 1579,
+    "slack_upper_gap_psd": 80,
+    "true_posterior_patterns": 500,
+    "two_ghost_sector_laws": 88,
+    "walsh_phase_identities": 88,
+    "zero_schur_rows": 911
+  },
+  "negative_controls_rejected": [
+    "positive all-plus Schur slack used as a lower bound on nonlinear information",
+    "Gaussian Schur upper bound asserted for each arbitrary pin pattern",
+    "field-envelope matrix order extended to arbitrary nonlinear probes",
+    "signed-field entrywise DSS promoted directly to C_h <= C_0 in Loewner order"
+  ],
+  "no_reverse_slack_example": {
+    "L": "2/5",
+    "P": "2/5",
+    "R": "0",
+    "plus_covariance": "9/25",
+    "schur_residual": "3/5",
+    "slack": "6/25"
+  },
+  "nonlinear_variance_guard": {
+    "base_probability": "1/3",
+    "base_variance": "2/9",
+    "envelope_probability": "4/7",
+    "envelope_variance": "12/49"
+  },
+  "proof_sha256": "40ad9e6fcf1a3dab5302b78e473a92c455e73e978172424810ea05bf34d3f7c7",
+  "scope": "The listed finite identities and guards only. The universal theorem rests on the written proof and primary DSS/GKS inputs. No critical slack rate, deterministic all-phase theorem, CFT completion, independent-agent or formal certification.",
+  "script_sha256": "b2d23088711c714c59b34caa4fc065736a5bb0e2f4b5ddefef7e413847b69512",
+  "signed_field_contrast_guard": {
+    "variance_tilted": "54/49",
+    "variance_zero": "1"
+  },
+  "strict_nonlinear_star_example": {
+    "L": "1/2",
+    "P": "29/56",
+    "R": "1/56",
+    "plus_covariance": "27/196",
+    "schur_residual": "1/2",
+    "slack": "71/196"
+  }
+}
