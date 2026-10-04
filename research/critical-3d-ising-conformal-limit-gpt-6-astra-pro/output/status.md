@@ -58,6 +58,10 @@ Selective source/dependency overlay plus an audited same-source current comparis
 | | Retain strict inner-growth and separated-convergence assumptions; they are not consequences of a source-ratio computation. | | |
 | CURVATURE: Source-specific FK scalar convex-order/curvature kernel | Retained portion | CURRENT | [thermal-curvature-kernel.md](../work/thermal-curvature-kernel.md) |
 | | No CJN7 input. Retained at dependency level; its entire historical suite was not rerun in this reassessment. | | |
+| FK_CUT_KERNEL: Source-weighted affine cut-rank lower certificate | Rechecked proof | CURRENT, FK_AFFINE | [fk-parity-cut-transfer.md](../work/fk-parity-cut-transfer.md) |
+| | Exact erasure probability is a source-feasibility indicator times 2^(-restriction rank). Summing ALL minimal root-separating cuts gives a valid conditional connection minorant and correctly normalized FK source average. Typical critical cut control is NOT proved. | | |
+| FK_OVERLAP_OBSTRUCTION: Conditional FK overlap does not uniformly retain marked odd contact | Rechecked proof | FK_AFFINE | [fk-parity-cut-transfer.md](../work/fk-parity-cut-transfer.md) |
+| | Opposite cubic spanning combs have identical full marked FK vertex sets but same-source-averaged odd meeting and direct adjacency O_f(N^-2), including a fixed smooth interior source and a macroscopic separation mask. These conditioned supports may be rare; this does NOT refute an averaged critical estimate. A separate ladder checks the fixed-endpoint case. | | |
 
 ## Route decisions
 
@@ -71,11 +75,11 @@ Exit/reopen rule: A repaired proof must remove CJN7 rather than hide it in an in
 
 ### R2 — Native current geometry / positive fourth defect (active)
 
-Targets: O3. Entry: [rooted-parity-corridors.md](../work/rooted-parity-corridors.md), [parity-core-source-comparison.md](../work/parity-core-source-comparison.md), [optimal-cut-allocation.md](../work/optimal-cut-allocation.md).
+Targets: O3. Entry: [fk-parity-cut-transfer.md](../work/fk-parity-cut-transfer.md), [rooted-parity-corridors.md](../work/rooted-parity-corridors.md), [parity-core-source-comparison.md](../work/parity-core-source-comparison.md).
 
-The same-source comparison is now rechecked. An actual cubic high-temperature family rules out raw common-edge counts as a sufficient meeting premise. Seek a positive source-rooted optional-corridor mass at criticality: fixed smooth source, finite outer free boxes first, and liminf_N limsup_R E Psi_(N,R)>0 as in the integrated note. No such critical abundance bound is yet proved; do not count the finite connector identity as completing it.
+The attempted SUPPORT-UNIFORM transfer from overlapping macroscopic FK marked clusters is refuted by source-averaged opposite cubic comb supports, even with a fixed smooth source and separated marks. The exact cut-rank formula identifies the missing parity-feasibility and separator structure. No critical meeting bound is obtained. Continue only toward a scale-specific estimate under the actual source-biased critical law (native marked contact or compatible-cut geometry), not another generic cut formula or automatic sampler expansion. The earlier numerical package remains preserved but unpublished; see its explicit record.
 
-Exit/reopen rule: Advance only by proving a lattice-specific lower estimate, falsifying a proposed sufficient premise, or showing a genuinely reduced obligation. Stop relabeling an equivalent meeting probability as progress.
+Exit/reopen rule: A positive bound must retain the original source bias and outer-free-volume order. Rare conditioned supports disprove a uniform lemma, not an averaged critical theorem. After this targeted rejection, another auxiliary-only batch triggers comparison with the distinct O1/O2/O5 route; no original obligation is marked complete.
 
 ### R3 — Scale normalization, uniqueness and conformal covariance (separate_open)
 

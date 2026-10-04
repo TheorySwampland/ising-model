@@ -1,6 +1,6 @@
 # Complete artifact catalogue
 
-Generated from the pinned 1840897ac3b1 inventory plus current registered/local files. Baseline: 293 files; indexed now: 307.
+Generated from the pinned 1840897ac3b1 inventory plus current registered/local files. Baseline: 293 files; indexed now: 312.
 
 This is a navigation index, not a list of established theorems. Read [current status](output/status.md) and its source alerts before using a historical claim. Old paths are preserved; later papers and inherited audits can qualify an earlier proof without erasing its record.
 
@@ -87,7 +87,7 @@ This is a navigation index, not a list of established theorems. Read [current st
 * [work/review-weak-thermal-tilt.md](work/review-weak-thermal-tilt.md)
 * [work/review-weighted-tree-information.md](work/review-weighted-tree-information.md)
 
-## Derivations, repairs and working notes (73)
+## Derivations, repairs and working notes (74)
 
 * [work/annealed-current-charge-trace.md](work/annealed-current-charge-trace.md)
 * [work/bag-tree-replica-quotient.md](work/bag-tree-replica-quotient.md)
@@ -112,6 +112,7 @@ This is a navigation index, not a list of established theorems. Read [current st
 * [work/even-channel-curvature-criterion.md](work/even-channel-curvature-criterion.md)
 * [work/even-spectral-gap-criterion.md](work/even-spectral-gap-criterion.md)
 * [work/finite-bond-resummation.md](work/finite-bond-resummation.md)
+* [work/fk-parity-cut-transfer.md](work/fk-parity-cut-transfer.md)
 * [work/free-state-local-thermal-window.md](work/free-state-local-thermal-window.md)
 * [work/frozen-parity-connection-flow.md](work/frozen-parity-connection-flow.md)
 * [work/gaussian-readout-admissibility.md](work/gaussian-readout-admissibility.md)
@@ -174,7 +175,7 @@ This is a navigation index, not a list of established theorems. Read [current st
 * [ENTRY.md](ENTRY.md)
 * [README.md](README.md)
 
-## Executable checks (not proof certification) (52)
+## Executable checks (not proof certification) (53)
 
 * [checks/check_annealed_charge_trace.py](checks/check_annealed_charge_trace.py)
 * [checks/check_bag_tree_overlap.py](checks/check_bag_tree_overlap.py)
@@ -195,6 +196,7 @@ This is a navigation index, not a list of established theorems. Read [current st
 * [checks/check_even_spectral_gap.py](checks/check_even_spectral_gap.py)
 * [checks/check_finite_bond_resummation.py](checks/check_finite_bond_resummation.py)
 * [checks/check_fk_deletion_transport.py](checks/check_fk_deletion_transport.py)
+* [checks/check_fk_parity_cut_transfer.py](checks/check_fk_parity_cut_transfer.py)
 * [checks/check_gaussian_completion.py](checks/check_gaussian_completion.py)
 * [checks/check_gaussian_readout.py](checks/check_gaussian_readout.py)
 * [checks/check_loop_gap_comparison.py](checks/check_loop_gap_comparison.py)
@@ -229,13 +231,14 @@ This is a navigation index, not a list of established theorems. Read [current st
 * [checks/check_weak_thermal_tilt.py](checks/check_weak_thermal_tilt.py)
 * [checks/check_weighted_tree_information.py](checks/check_weighted_tree_information.py)
 
-## Inputs, provenance and decision registry (15)
+## Inputs, provenance and decision registry (16)
 
 * [input/archive-inventory-2026-10-04.json](input/archive-inventory-2026-10-04.json)
 * [input/certificates/overlapping-square-separator.json](input/certificates/overlapping-square-separator.json)
 * [input/continuation-provenance-2026-10-03-B.json](input/continuation-provenance-2026-10-03-B.json)
 * [input/continuation-provenance-2026-10-03.json](input/continuation-provenance-2026-10-03.json)
 * [input/dss-binary-bochner-source.json](input/dss-binary-bochner-source.json)
+* [input/pending-rooted-contact-package.json](input/pending-rooted-contact-package.json)
 * [input/problem.md](input/problem.md)
 * [input/provenance.json](input/provenance.json)
 * [input/rebased-sparse-bonds-2026-10-04.json](input/rebased-sparse-bonds-2026-10-04.json)
@@ -247,7 +250,7 @@ This is a navigation index, not a list of established theorems. Read [current st
 * [input/restored-sparse-bonds-2026-10-04.json](input/restored-sparse-bonds-2026-10-04.json)
 * [input/restored-thermal-energy-2026-10-04.json](input/restored-thermal-energy-2026-10-04.json)
 
-## Outputs and recorded checks (53)
+## Outputs and recorded checks (54)
 
 * [output/annealed-charge-trace-checks.json](output/annealed-charge-trace-checks.json)
 * [output/bag-tree-overlap-checks.json](output/bag-tree-overlap-checks.json)
@@ -268,6 +271,7 @@ This is a navigation index, not a list of established theorems. Read [current st
 * [output/even-spectral-gap-checks.json](output/even-spectral-gap-checks.json)
 * [output/finite-bond-resummation-checks.json](output/finite-bond-resummation-checks.json)
 * [output/fk-deletion-transport-checks.json](output/fk-deletion-transport-checks.json)
+* [output/fk-parity-cut-transfer-checks.json](output/fk-parity-cut-transfer-checks.json)
 * [output/gaussian-completion-checks.json](output/gaussian-completion-checks.json)
 * [output/gaussian-readout-checks.json](output/gaussian-readout-checks.json)
 * [output/loop-gap-checks.json](output/loop-gap-checks.json)
@@ -303,7 +307,7 @@ This is a navigation index, not a list of established theorems. Read [current st
 * [output/weak-thermal-tilt-checks.json](output/weak-thermal-tilt-checks.json)
 * [output/weighted-tree-information-checks.json](output/weighted-tree-information-checks.json)
 
-## Source records (31)
+## Source records (32)
 
 * [input/sources/annealed-charge-trace.json](input/sources/annealed-charge-trace.json)
 * [input/sources/binary-channel-order.json](input/sources/binary-channel-order.json)
@@ -316,6 +320,7 @@ This is a navigation index, not a list of established theorems. Read [current st
 * [input/sources/even-bridge-response.json](input/sources/even-bridge-response.json)
 * [input/sources/finite-bond-resummation.json](input/sources/finite-bond-resummation.json)
 * [input/sources/fk-deletion-transport.json](input/sources/fk-deletion-transport.json)
+* [input/sources/fk-parity-cut-transfer.json](input/sources/fk-parity-cut-transfer.json)
 * [input/sources/ising-infrared-bound.json](input/sources/ising-infrared-bound.json)
 * [input/sources/nonuniform-thermal-bootstrap.json](input/sources/nonuniform-thermal-bootstrap.json)
 * [input/sources/parity-core-min-cuts.json](input/sources/parity-core-min-cuts.json)

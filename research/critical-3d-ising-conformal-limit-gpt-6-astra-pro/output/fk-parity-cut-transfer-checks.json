@@ -1,0 +1,122 @@
+{
+  "all_checks_passed": true,
+  "all_size_formula_examples": [
+    {
+      "N": 1,
+      "conditional_adjacency": "3/8",
+      "conditional_meeting": "9/16"
+    },
+    {
+      "N": 2,
+      "conditional_adjacency": "27/64",
+      "conditional_meeting": "81/256"
+    },
+    {
+      "N": 4,
+      "conditional_adjacency": "2187/8192",
+      "conditional_meeting": "6561/65536"
+    },
+    {
+      "N": 8,
+      "conditional_adjacency": "14348907/268435456",
+      "conditional_meeting": "43046721/4294967296"
+    },
+    {
+      "N": 16,
+      "conditional_adjacency": "617673396283947/576460752303423488",
+      "conditional_meeting": "1853020188851841/18446744073709551616"
+    },
+    {
+      "N": 32,
+      "conditional_adjacency": "1144561273430837494885949696427/5316911983139663491615228241121378304",
+      "conditional_meeting": "3433683820292512484657849089281/340282366920938463463374607431768211456"
+    }
+  ],
+  "arithmetic": "Integer/Fraction; complete finite affine enumeration and independent binary rank.",
+  "baseline": "e6a6260ae7d473cecceb669884e48fe74e1c8c78",
+  "counts": {
+    "affine_classes": 280,
+    "binary_rank_identities": 2300,
+    "conditional_connection_certificates": 2849,
+    "ladder_affine_pairs": 65792,
+    "negative_controls": 2,
+    "opposite_comb_mark_quadruples": 535537,
+    "source_weighted_kernel_terms": 26896,
+    "zero_restriction_identities": 2300
+  },
+  "enumerated_ladders": [
+    {
+      "N": 1,
+      "conditional_adjacency": "3/8",
+      "conditional_meeting": "9/16"
+    },
+    {
+      "N": 2,
+      "conditional_adjacency": "27/64",
+      "conditional_meeting": "81/256"
+    }
+  ],
+  "graphs": [
+    {
+      "graph": "path",
+      "positive_conditional_certificates": 8
+    },
+    {
+      "graph": "square",
+      "positive_conditional_certificates": 163
+    },
+    {
+      "graph": "diamond",
+      "positive_conditional_certificates": 1181
+    },
+    {
+      "graph": "disconnected",
+      "positive_conditional_certificates": 0
+    }
+  ],
+  "limits": [
+    "The combs and ladder are possible conditioned FK supports inside cubic graphs, not typical critical configurations.",
+    "No critical probability estimate for the favorable cut-rank event is supplied.",
+    "No convergence, non-Gaussianity, pure-power or conformal obligation is completed."
+  ],
+  "negative_controls": {
+    "incorrect_independent_product": "1/16",
+    "incorrect_rank_only_value": "1",
+    "source_cut_actual": "0",
+    "two_cut_joint_probability_two_replicas": "1/4"
+  },
+  "opposite_combs": [
+    {
+      "adjacency_upper": "20/m^2",
+      "conditional_on_two_FK_trees_adjacency": "209/512",
+      "conditional_on_two_FK_trees_meeting": "35/64",
+      "meeting_upper": "4/m^2",
+      "outer_side": 8,
+      "separated_source_mass": "105/256",
+      "source_side": 2,
+      "source_sites": 8,
+      "unnormalized_separated_adjacency": "37/128",
+      "unnormalized_separated_meeting": "57/512"
+    },
+    {
+      "adjacency_upper": "20/m^2",
+      "conditional_on_two_FK_trees_adjacency": "245908/531441",
+      "conditional_on_two_FK_trees_meeting": "15427/59049",
+      "meeting_upper": "4/m^2",
+      "outer_side": 12,
+      "separated_source_mass": "8168/177147",
+      "source_side": 3,
+      "source_sites": 27,
+      "unnormalized_separated_adjacency": "1408/177147",
+      "unnormalized_separated_meeting": "3088/531441"
+    }
+  ],
+  "script_sha256": "2d09bd685b46147edc9e43d055a982262741443bb711ad852779b5d35d087fa1",
+  "source_weighted_square": {
+    "V": "521/41",
+    "all_distinct_cut_lower": "2664/271441",
+    "cut_lower": "167331/271441",
+    "delta": "181969/271441",
+    "theta": "340949/542882"
+  }
+}

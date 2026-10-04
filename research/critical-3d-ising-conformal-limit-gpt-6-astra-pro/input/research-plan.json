@@ -78,6 +78,15 @@
         "input/sources/rooted-parity-corridors.json"
       ],
       "note": "Finite switching, tree-diagram upper bounds and source identities only; no dimension-four limit or disputed coupling monotonicity. The parity/corridor note rechecks the relevant finite statements."
+    },
+    {
+      "id": "FK_AFFINE",
+      "status": "established_input",
+      "statement": "Finite FK-Ising / uniform sourced affine-parity coupling (HJK Proposition B.2)",
+      "evidence": [
+        "input/sources/fk-parity-cut-transfer.json"
+      ],
+      "note": "Only the fixed-source coupling and finite affine counting; no support-uniform or critical FK-to-parity lower estimate is an external input."
     }
   ],
   "claims": [
@@ -289,6 +298,31 @@
         "work/thermal-curvature-kernel.md"
       ],
       "note": "No CJN7 input. Retained at dependency level; its entire historical suite was not rerun in this reassessment."
+    },
+    {
+      "id": "FK_CUT_KERNEL",
+      "title": "Source-weighted affine cut-rank lower certificate",
+      "status": "rechecked",
+      "requires": [
+        "CURRENT",
+        "FK_AFFINE"
+      ],
+      "proofs": [
+        "work/fk-parity-cut-transfer.md"
+      ],
+      "note": "Exact erasure probability is a source-feasibility indicator times 2^(-restriction rank). Summing ALL minimal root-separating cuts gives a valid conditional connection minorant and correctly normalized FK source average. Typical critical cut control is NOT proved."
+    },
+    {
+      "id": "FK_OVERLAP_OBSTRUCTION",
+      "title": "Conditional FK overlap does not uniformly retain marked odd contact",
+      "status": "rechecked",
+      "requires": [
+        "FK_AFFINE"
+      ],
+      "proofs": [
+        "work/fk-parity-cut-transfer.md"
+      ],
+      "note": "Opposite cubic spanning combs have identical full marked FK vertex sets but same-source-averaged odd meeting and direct adjacency O_f(N^-2), including a fixed smooth interior source and a macroscopic separation mask. These conditioned supports may be rare; this does NOT refute an averaged critical estimate. A separate ladder checks the fixed-endpoint case."
     }
   ],
   "routes": [
@@ -314,12 +348,12 @@
         "O3"
       ],
       "entry": [
+        "work/fk-parity-cut-transfer.md",
         "work/rooted-parity-corridors.md",
-        "work/parity-core-source-comparison.md",
-        "work/optimal-cut-allocation.md"
+        "work/parity-core-source-comparison.md"
       ],
-      "next": "The same-source comparison is now rechecked. An actual cubic high-temperature family rules out raw common-edge counts as a sufficient meeting premise. Seek a positive source-rooted optional-corridor mass at criticality: fixed smooth source, finite outer free boxes first, and liminf_N limsup_R E Psi_(N,R)>0 as in the integrated note. No such critical abundance bound is yet proved; do not count the finite connector identity as completing it.",
-      "exit": "Advance only by proving a lattice-specific lower estimate, falsifying a proposed sufficient premise, or showing a genuinely reduced obligation. Stop relabeling an equivalent meeting probability as progress."
+      "next": "The attempted SUPPORT-UNIFORM transfer from overlapping macroscopic FK marked clusters is refuted by source-averaged opposite cubic comb supports, even with a fixed smooth source and separated marks. The exact cut-rank formula identifies the missing parity-feasibility and separator structure. No critical meeting bound is obtained. Continue only toward a scale-specific estimate under the actual source-biased critical law (native marked contact or compatible-cut geometry), not another generic cut formula or automatic sampler expansion. The earlier numerical package remains preserved but unpublished; see its explicit record.",
+      "exit": "A positive bound must retain the original source bias and outer-free-volume order. Rare conditioned supports disprove a uniform lemma, not an averaged critical theorem. After this targeted rejection, another auxiliary-only batch triggers comparison with the distinct O1/O2/O5 route; no original obligation is marked complete."
     },
     {
       "id": "R3",
@@ -397,6 +431,11 @@
     "work/rooted-parity-corridors.md",
     "checks/check_rooted_parity_corridors.py",
     "input/sources/rooted-parity-corridors.json",
-    "output/rooted-parity-corridor-checks.json"
+    "output/rooted-parity-corridor-checks.json",
+    "work/fk-parity-cut-transfer.md",
+    "checks/check_fk_parity_cut_transfer.py",
+    "input/sources/fk-parity-cut-transfer.json",
+    "output/fk-parity-cut-transfer-checks.json",
+    "input/pending-rooted-contact-package.json"
   ]
 }
