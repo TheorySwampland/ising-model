@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "review_date": "2026-10-04",
+  "review_date": "2026-10-05",
   "baseline": "1840897ac3b1bbfa3254aeeddf0844a6f51a7b25",
   "purpose": "One live decision and dependency overlay. Historical proofs, source records and reports remain byte-preserved. A catalogue entry is not mathematical certification.",
   "authoritative_problem": "input/problem.md",
@@ -75,7 +75,8 @@
       "evidence": [
         "work/source-cluster-collision.md",
         "input/sources/source-cluster-collision.json",
-        "input/sources/rooted-parity-corridors.json"
+        "input/sources/rooted-parity-corridors.json",
+        "input/sources/two-terminal-four-phase-response.json"
       ],
       "note": "Finite switching, tree-diagram upper bounds and source identities only; no dimension-four limit or disputed coupling monotonicity. The parity/corridor note rechecks the relevant finite statements."
     },
@@ -178,9 +179,28 @@
       "evidence": [
         "input/sources/field-curvature-pinning.json",
         "input/dss-binary-bochner-source.json",
-        "input/sources/schur-pinning-capacity.json"
+        "input/sources/schur-pinning-capacity.json",
+        "input/sources/two-terminal-four-phase-response.json"
       ],
       "note": "Primary finite-graph theorem checked at arXiv:2107.09243v3, including Section 3. Already used elsewhere in this project. Fixed-pair PSD and matrix GHS are separately proved deductions, not a claim that entrywise domination is itself Loewner domination."
+    },
+    {
+      "id": "ISING_WICK_HIERARCHY",
+      "status": "established_input",
+      "statement": "Finite ferromagnetic Ising Wick domination and fourth-defect control of higher moments (Aizenman Proposition 7.2).",
+      "evidence": [
+        "input/sources/bulk-pin-posterior-chaos.json"
+      ],
+      "note": "Only finite zero-field inequalities with repeated labels and positive-source contraction. No assertion of an actual Gaussian critical branch, a dimension-four theorem, or CJN coupling monotonicity."
+    },
+    {
+      "id": "ORDINARY_MULTIVARIATE_LY",
+      "status": "established_input",
+      "statement": "Ordinary multivariate Lee--Yang for finite pair ferromagnets; the unequal-coupling reduction and required strict local consequence are reconstructed.",
+      "evidence": [
+        "input/sources/two-terminal-four-phase-response.json"
+      ],
+      "note": "Only nonvanishing is imported. A uniform two-edge-path approximation handles the primary paper common-coupling convention. The all-phase full-covariance ratio is not an external input, and a Lee--Yang-only countercheck prohibits dropping ferromagnetism."
     }
   ],
   "claims": [
@@ -788,6 +808,66 @@
         "work/schur-pinning-capacity.md"
       ],
       "note": "Disjoint finite stars with a fixed positive coupling, growing leaf count and growing number of blocks give a direct uniformly bounded-block CLT; pinning their centers makes the variance ratio tend to zero and exactly saturates the Gaussian Schur loss. The graph has unbounded degree and is not the target cubic lattice. It rejects the inference from covariance suppression alone to non-Gaussianity."
+    },
+    {
+      "id": "BULK_PIN_ALL_DEGREES",
+      "title": "Full independent-spin transcript likelihoods have a marked Gaussian determinant majorant",
+      "status": "rechecked",
+      "requires": [
+        "ISING_WICK_HIERARCHY"
+      ],
+      "proofs": [
+        "work/bulk-pin-posterior-chaos.md"
+      ],
+      "note": "Exact native mask/sign likelihood, all-degree orthogonality, source-marked determinant bound for t||G_D||<1, and A1^2/L<=A2. Under the displayed Hilbert-Schmidt scaling premise the entire degree tail is uniformly geometric. Not a fixed-mode estimate or an assertion for plane/overlap kernels."
+    },
+    {
+      "id": "BULK_PIN_POSTERIOR",
+      "title": "Conditional Gaussian-branch full bulk-spin posterior transfer and asymptotic linear sufficiency",
+      "status": "rechecked",
+      "requires": [
+        "BULK_PIN_ALL_DEGREES"
+      ],
+      "proofs": [
+        "work/bulk-pin-posterior-chaos.md"
+      ],
+      "note": "An implication under explicit strong L2 covariance convergence, vanishing envelope fourth defect, and alpha||K_D||<1. The complete independent Bernoulli-p transcript with p chi->alpha has posterior mean asymptotic to its finite optimal linear estimator, constant limiting conditional variance, and a Gaussian centered posterior in expected bounded-Lipschitz distance; typical-mask consequences follow. These hypotheses are NOT proved on a new critical sequence. Positive reconstruction is compatible with Gaussianity; no O3 lower defect or general adaptive/ultraviolet transfer is inferred."
+    },
+    {
+      "id": "TWO_TERMINAL_PIN_ORDER",
+      "title": "Opposite versus aligned two-terminal pins have an exact positive covariance difference",
+      "status": "rechecked",
+      "requires": [
+        "DSS_FOURTH_SLICE"
+      ],
+      "proofs": [
+        "work/two-terminal-four-phase-response.md"
+      ],
+      "note": "The Schur complement of the x,y terminal block in -U4(x,y,.,.) is PSD and equals (1-g^2)/2 times C_(+-)-C_(++). Valid for every signed remaining linear probe in the same zero-field model. Not arbitrary many-pin pattern order, a free-deletion comparison, or a full covariance-inverse cone."
+    },
+    {
+      "id": "FOUR_PHASE_RESPONSE",
+      "title": "Full-covariance control of four-phase Lee--Yang zero response with arbitrary hidden spins",
+      "status": "rechecked",
+      "requires": [
+        "TWO_TERMINAL_PIN_ORDER",
+        "CURRENT",
+        "ORDINARY_MULTIVARIATE_LY"
+      ],
+      "proofs": [
+        "work/two-terminal-four-phase-response.md"
+      ],
+      "note": "An exact positive decomposition gives J_xy>=0 whenever at most two phase sites lie outside x,y. At every real zero, G_xy<=F_x/F_y<=G_xy^(-1); all ordered zeros and all terminal pairs within a source of at most four sites are included. Fixed-support free-box passage gives the same result in the actual infinite critical free state. The growing normalization source is not covered."
+    },
+    {
+      "id": "PINNED_MODULUS_REDUCTION",
+      "title": "Unrestricted phase response reduces exactly to a normalized pinned-characteristic modulus question",
+      "status": "rechecked",
+      "requires": [],
+      "proofs": [
+        "work/two-terminal-four-phase-response.md"
+      ],
+      "note": "J_xy=(1-g^2)^2/4*(abs(phi_++)^2-abs(phi_+-)^2) for arbitrary remaining phases. This is a proved identity, not a proof of its nonnegative sign for arbitrary support. A positive three-spin multivariate Lee--Yang law with nonnegative correlations violates the desired order and GKS; it is not a pair-ferromagnetic or critical-Ising counterexample."
     }
   ],
   "routes": [
@@ -832,11 +912,11 @@
       ],
       "entry": [
         "input/problem.md",
-        "work/axial-cone-tangent-rotation.md",
+        "work/two-terminal-four-phase-response.md",
         "../critical-3d-ising-conformal-limit/README.md"
       ],
-      "next": "After the bounded pinning investigation, return to the independent native scale-normalization/uniqueness route. Inspect an actual lattice covariance/shape contraction or a summable normalization error, with audited sources. The new high-budget covariance response does not select an exponent, amplitude, or unique tangent; do not reopen point-insertion or pinning refinements by default.",
-      "exit": "Any next result must change the O1/O2 model-specific convergence or pure-power obstruction, or directly address special conformal covariance. All-tangent symmetry and full-sequence vanishing rotation defects must not be relabeled as a unique full field limit."
+      "next": "The bounded normalization investigation proves a full-covariance zero-response comparison with at most two phases outside a terminal pair, and an exact arbitrary-support reduction to opposite-versus-aligned pinned characteristic moduli. The unrestricted sign and the centered geometric zero flux remain unproved. Continue only toward the growing-source comparison or a direct native scale/shape contraction; a finite-support theorem does not meet the original normalization success criterion.",
+      "exit": "Require new control on the unbounded geometric source, a summable normalization error, or an actual covariance/shape contraction. More finite matrix tests, the four-phase inequality alone, and all-tangent rotations do not prove O1/O2. The unrestricted modulus identity must not be relabeled as a proved inequality."
     },
     {
       "id": "R4",
@@ -861,13 +941,14 @@
         "O3"
       ],
       "entry": [
+        "work/bulk-pin-posterior-chaos.md",
         "work/common-posterior-bochner.md",
         "work/binary-channel-ledger.md",
         "work/source-occupation-resolvent.md",
         "work/boundary-prediction-and-screening.md"
       ],
-      "next": "Retain exact identities and domain warnings. Reopen only for a new full microscopic information-transfer or boundary-absorption estimate on the actual lattice.",
-      "exit": "Low-degree tests, weak occupation convergence and a Gaussian auxiliary calculation do not imply microscopic information or absorbing-domain convergence."
+      "next": "The pending bulk-spin posterior proof is now restored and registered under explicit strong L2 covariance, small envelope defect, and alpha norm(K)<1 hypotheses. It controls the full independent-mask transcript, not plane/overlap ultraviolet sectors or rare all-plus records. Preserve the concurrent Schur-pinning response without applying this typical-transcript theorem to its conditioning event.",
+      "exit": "Reopen only for a calibrated native response incompatible with the proved Gaussian posterior, or a new ultraviolet/likelihood estimate. No new critical Gaussian branch or fourth-defect lower bound follows from the conditional transfer theorem."
     }
   ],
   "operation": [
@@ -878,13 +959,14 @@
     "Update an existing route record for small steps. Do not add a separate continuation, review and ledger for every lemma by default.",
     "A reproducible finite check validates that check, not a universal external theorem. Distinguish self-review, external source checking and an actually independent proof review."
   ],
-  "coverage": "The preceding magnetic and pinning evidence remains preserved. A second Schur pivot now gives a finite-field precision bound and all-plus conditional covariance domination by a Gaussian Schur complement. Sparse-grid packing yields an actual all-scale critical variance response at order N^3/chi_N positive field sites. A pair-Ising star calibration shows that this response alone is compatible with a Gaussian unperturbed normalized source. No original obligation is completed, and no deleted-domain or mixed-sign pin extension is made. After these pinning batches, the next bounded investigation returns to native scale normalization and uniqueness.",
+  "coverage": "The pending bulk-spin posterior evidence is restored byte-for-byte and reconciled with the concurrent Schur-pinning results, without overwriting their proof or route boundaries. A bounded normalization investigation now proves opposite-versus-aligned two-pin covariance order and a four-phase full-covariance Lee--Yang response bound, including the fixed-support actual critical-state passage. An unrestricted normalized characteristic-modulus identity identifies the next open step; its sign and growing-source centered flux are not proved. The original O1/O2 success criterion is still unmet. All five complete obligations and the CJN quarantine remain unchanged.",
   "managed_files": [
     "CATALOG.md",
     "ENTRY.md",
     "README.md",
     "checks/check_axial_cone_rotation.py",
     "checks/check_boundary_local_witness.py",
+    "checks/check_bulk_pin_posterior.py",
     "checks/check_cjn_free_repair.py",
     "checks/check_field_curvature_pinning.py",
     "checks/check_fk_parity_cut_transfer.py",
@@ -896,6 +978,7 @@
     "checks/check_rooted_parity_corridors.py",
     "checks/check_schur_pinning.py",
     "checks/check_spectral_cutoff_rotation.py",
+    "checks/check_two_terminal_four_phase.py",
     "checks/check_wired_source_brackets.py",
     "input/archive-inventory-2026-10-04.json",
     "input/pending-pinned-ghs-overlay.json",
@@ -903,10 +986,12 @@
     "input/pending-rooted-exhaustion-package.json",
     "input/research-plan.json",
     "input/restored-analytic-boundary-packages-2026-10-04.json",
+    "input/restored-bulk-posterior-2026-10-05.json",
     "input/restored-magnetic-saturation-2026-10-04.json",
     "input/restored-spectral-cutoff-2026-10-04.json",
     "input/sources/axial-cone-tangent-rotation.json",
     "input/sources/boundary-local-witness.json",
+    "input/sources/bulk-pin-posterior-chaos.json",
     "input/sources/critical-rooted-exhaustion.json",
     "input/sources/field-curvature-pinning.json",
     "input/sources/fk-parity-cut-transfer.json",
@@ -915,10 +1000,13 @@
     "input/sources/reassessment-2026-10-04.json",
     "input/sources/rooted-parity-corridors.json",
     "input/sources/schur-pinning-capacity.json",
+    "input/sources/two-terminal-four-phase-response.json",
     "input/sources/wired-source-brackets.json",
     "output/axial-cone-metadata-checks.json",
     "output/axial-cone-rotation-checks.json",
     "output/boundary-local-witness-checks.json",
+    "output/bulk-pin-posterior-checks.json",
+    "output/bulk-pin-posterior-metadata-checks.json",
     "output/cjn-free-repair-checks.json",
     "output/field-curvature-metadata-checks.json",
     "output/field-curvature-pinning-checks.json",
@@ -935,9 +1023,12 @@
     "output/schur-pinning-metadata-checks.json",
     "output/spectral-cutoff-rotation-checks.json",
     "output/status.md",
+    "output/two-terminal-four-phase-checks.json",
+    "output/two-terminal-metadata-checks.json",
     "output/wired-source-bracket-checks.json",
     "work/axial-cone-tangent-rotation.md",
     "work/boundary-local-witness.md",
+    "work/bulk-pin-posterior-chaos.md",
     "work/cjn-free-response-repair.md",
     "work/critical-rooted-exhaustion.md",
     "work/field-curvature-and-pinning-budget.md",
@@ -949,6 +1040,7 @@
     "work/rooted-parity-corridors.md",
     "work/schur-pinning-capacity.md",
     "work/spectral-cutoff-rotation.md",
+    "work/two-terminal-four-phase-response.md",
     "work/wired-source-brackets.md"
   ]
 }

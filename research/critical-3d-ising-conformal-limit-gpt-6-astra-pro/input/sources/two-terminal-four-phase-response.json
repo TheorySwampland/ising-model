@@ -1,0 +1,71 @@
+{
+  "checked_on": "2026-10-05",
+  "starting_main": "4e9fbd51d73bb7cb7abcf54c21f84221c5ef0dac",
+  "original_obligations": [
+    "O1",
+    "O2"
+  ],
+  "purpose": "A bounded check of the full-covariance Lee--Yang zero-response comparison; unrestricted source growth remains unproved.",
+  "primary_inputs": [
+    {
+      "id": "DSS_ARBITRARY_FIELDS",
+      "title": "A New Correlation Inequality for Ising models with external fields",
+      "authors": [
+        "Jian Ding",
+        "Jian Song",
+        "Rongfeng Sun"
+      ],
+      "version": "arXiv:2107.09243v3",
+      "url": "https://arxiv.org/html/2107.09243v3",
+      "locator": "Corollary 1.3 (1.4), finite-graph setup (1.1); GKS references in the introduction",
+      "scope": "Each connected spin covariance is maximized at zero field over all real signed fields. Its negative Hessian gives the fixed-pair positive fourth-cumulant slice. Neither characteristic-modulus order nor the new two-terminal conclusion is quoted as an external theorem."
+    },
+    {
+      "id": "ORDINARY_MULTIVARIATE_LY",
+      "title": "A simplified proof of a Lee-Yang type theorem",
+      "authors": [
+        "Piyush Srivastava",
+        "Mario Szegedy"
+      ],
+      "version": "arXiv:1407.5991v1",
+      "url": "https://arxiv.org/html/1407.5991v1",
+      "locator": "Theorem 2, ordinary multivariate nonvanishing; Lemma 3 as method provenance",
+      "scope": "The displayed setup uses a common edge activity. Section 4 gives an explicit uniform two-edge-path approximation for arbitrary nonnegative couplings, and derives strict site-gradient nonvanishing by a separate finite walk. No all-phase covariance-ratio theorem is attributed to this paper."
+    }
+  ],
+  "retained_finite_inputs": [
+    "GKS product inequalities d>=g*r and r>=g*d for four distinct marked spins; repeated factors are simplified before applying GKS.",
+    "Local spin-flip pin identities, positive finite marginal probabilities, finite-dimensional Schur complements and Hurwitz convergence."
+  ],
+  "read_only_method_provenance": [
+    {
+      "path": "../critical-3d-ising-conformal-limit/work/first-zero-covariance-cone.md",
+      "git_blob": "f81af58d24963696f402537663cabd1626bf222e",
+      "scope": "Named covariance-response target, inverse-cone distinction, later-zero warning, and unresolved geometric normalization."
+    },
+    {
+      "path": "../critical-3d-ising-conformal-limit/work/local-lee-yang-response.md",
+      "git_blob": "bc0b49c9bae37464bab9ce40a2b45bfe0979f885",
+      "scope": "Edge Rayleigh and walk-erasure nondegeneracy reconstructed for the finite-support infinite-state passage."
+    },
+    {
+      "path": "work/field-curvature-and-pinning-budget.md",
+      "git_blob": "1c06cf5a322504c112bee72d8ba7b49f111b95ee",
+      "scope": "Earlier DSS fourth-slice deduction; current two-terminal Schur complement is separately derived."
+    },
+    {
+      "path": "work/schur-pinning-capacity.md",
+      "git_blob": "5561757878928a94f64c54b3fb26a4e1d4f3e612",
+      "scope": "Concurrent result preserved; it supplies no fourth-defect contradiction or input to the four-phase identity."
+    }
+  ],
+  "established_here": [
+    "Two specified opposite pins dominate aligned pins in central covariance Loewner order.",
+    "Full-covariance response ratio at any real zero with at most two phases outside the terminal pair, in finite graphs and the fixed critical infinite free state.",
+    "Exact arbitrary-phase reduction to normalized pinned-characteristic moduli; sign proved only under the stated support restriction."
+  ],
+  "not_established": [
+    "Unrestricted phase-support modulus ordering, covariance-inverse cone, growing-source zero-flux control, scale regular variation or a pure-power amplitude.",
+    "A new Gaussian critical sequence, non-Gaussian limiting fourth defect, conformal covariance, independent-agent review, or proof-assistant certification."
+  ]
+}

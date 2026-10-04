@@ -1,0 +1,136 @@
+{
+  "all_exact_checks_passed": true,
+  "arithmetic": "Integer Walsh spin enumeration, exact rational pin laws and Schur elimination; two formal SymPy rational identities. No floating phases or root solver.",
+  "counts": {
+    "direct_pin_covariance_identities": 200,
+    "exact_four_phase_decompositions": 19815,
+    "exact_zero_response_ratios": 4656,
+    "formal_rational_identities": 2,
+    "models": 20,
+    "modulus_identities": 19815,
+    "positive_schur_pivots": 1128,
+    "terminal_rotation_identities": 19815,
+    "two_terminal_schur_psd": 200,
+    "zero_schur_rows": 30
+  },
+  "lee_yang_only_countercheck": {
+    "J": "-297/5000",
+    "a": "2/5",
+    "b": "1/100",
+    "c": "2/5",
+    "minimum_atom": "21/800",
+    "scope": "Positive spin-flip Lee--Yang law, not a pair ferromagnet: GKS fails.",
+    "terminal_correlation": "2/5",
+    "zero_gradient_ratio": "1/40"
+  },
+  "models": [
+    {
+      "configurations": 4,
+      "model": "edge-1/8",
+      "vertices": 2
+    },
+    {
+      "configurations": 4,
+      "model": "edge-1/2",
+      "vertices": 2
+    },
+    {
+      "configurations": 4,
+      "model": "edge-3/4",
+      "vertices": 2
+    },
+    {
+      "configurations": 8,
+      "model": "path3-1/8",
+      "vertices": 3
+    },
+    {
+      "configurations": 8,
+      "model": "path3-1/2",
+      "vertices": 3
+    },
+    {
+      "configurations": 8,
+      "model": "path3-3/4",
+      "vertices": 3
+    },
+    {
+      "configurations": 8,
+      "model": "triangle-1/8",
+      "vertices": 3
+    },
+    {
+      "configurations": 8,
+      "model": "triangle-1/2",
+      "vertices": 3
+    },
+    {
+      "configurations": 8,
+      "model": "triangle-3/4",
+      "vertices": 3
+    },
+    {
+      "configurations": 16,
+      "model": "path4-1/8",
+      "vertices": 4
+    },
+    {
+      "configurations": 16,
+      "model": "path4-1/2",
+      "vertices": 4
+    },
+    {
+      "configurations": 16,
+      "model": "path4-3/4",
+      "vertices": 4
+    },
+    {
+      "configurations": 16,
+      "model": "complete4-1/8",
+      "vertices": 4
+    },
+    {
+      "configurations": 16,
+      "model": "complete4-1/2",
+      "vertices": 4
+    },
+    {
+      "configurations": 16,
+      "model": "complete4-3/4",
+      "vertices": 4
+    },
+    {
+      "configurations": 16,
+      "model": "grid-(2, 2, 1)",
+      "vertices": 4
+    },
+    {
+      "configurations": 64,
+      "model": "grid-(3, 2, 1)",
+      "vertices": 6
+    },
+    {
+      "configurations": 256,
+      "model": "grid-(2, 2, 2)",
+      "vertices": 8
+    },
+    {
+      "configurations": 4096,
+      "model": "grid-(3, 2, 2)",
+      "vertices": 12
+    },
+    {
+      "configurations": 256,
+      "model": "inhomogeneous-cube",
+      "vertices": 8
+    }
+  ],
+  "negative_controls_rejected": [
+    "Lee--Yang plus nonnegative correlations substituted for pair ferromagnetism",
+    "unnormalized pin characteristic sums compared without their different probabilities"
+  ],
+  "proof_sha256": "f651ec990b2235186d42493d0ab3d8624677db8782d2c4e954515785d2907e59",
+  "scope": "The listed finite and algebraic checks only. The general finite-support theorem rests on the written derivation and DSS/GKS/Lee--Yang inputs. No unrestricted phase-support theorem, native scale contraction, independent-agent or formal certification.",
+  "script_sha256": "68fbd7ea9d9d8ac3ff6cc6943d964b2722230e39089650486ca47200915c0c10",
+  "sympy_version": "1.14.0"
+}

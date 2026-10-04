@@ -1,6 +1,6 @@
 # Complete artifact catalogue
 
-Generated from the pinned 1840897ac3b1 inventory plus current registered/local files. Baseline: 293 files; indexed now: 360.
+Generated from the pinned 1840897ac3b1 inventory plus current registered/local files. Baseline: 293 files; indexed now: 371.
 
 This is a navigation index, not a list of established theorems. Read [current status](output/status.md) and its source alerts before using a historical claim. Old paths are preserved; later papers and inherited audits can qualify an earlier proof without erasing its record.
 
@@ -87,7 +87,7 @@ This is a navigation index, not a list of established theorems. Read [current st
 * [work/review-weak-thermal-tilt.md](work/review-weak-thermal-tilt.md)
 * [work/review-weighted-tree-information.md](work/review-weighted-tree-information.md)
 
-## Derivations, repairs and working notes (84)
+## Derivations, repairs and working notes (86)
 
 * [work/annealed-current-charge-trace.md](work/annealed-current-charge-trace.md)
 * [work/axial-cone-tangent-rotation.md](work/axial-cone-tangent-rotation.md)
@@ -100,6 +100,7 @@ This is a navigation index, not a list of established theorems. Read [current st
 * [work/boundary-local-witness.md](work/boundary-local-witness.md)
 * [work/boundary-prediction-and-screening.md](work/boundary-prediction-and-screening.md)
 * [work/branching-source-response-guard.md](work/branching-source-response-guard.md)
+* [work/bulk-pin-posterior-chaos.md](work/bulk-pin-posterior-chaos.md)
 * [work/cjn-free-response-repair.md](work/cjn-free-response-repair.md)
 * [work/common-posterior-bochner.md](work/common-posterior-bochner.md)
 * [work/critical-binary-channel-scales.md](work/critical-binary-channel-scales.md)
@@ -168,6 +169,7 @@ This is a navigation index, not a list of established theorems. Read [current st
 * [work/transitive-thermal-bootstrap.md](work/transitive-thermal-bootstrap.md)
 * [work/tree-binary-even-gap.md](work/tree-binary-even-gap.md)
 * [work/tree-source-message-recursion.md](work/tree-source-message-recursion.md)
+* [work/two-terminal-four-phase-response.md](work/two-terminal-four-phase-response.md)
 * [work/ursell-monotonicity-domain-control.md](work/ursell-monotonicity-domain-control.md)
 * [work/ursell-resolvent-strengthening.md](work/ursell-resolvent-strengthening.md)
 * [work/weak-thermal-tilt-independence.md](work/weak-thermal-tilt-independence.md)
@@ -185,7 +187,7 @@ This is a navigation index, not a list of established theorems. Read [current st
 * [ENTRY.md](ENTRY.md)
 * [README.md](README.md)
 
-## Executable checks (not proof certification) (63)
+## Executable checks (not proof certification) (65)
 
 * [checks/check_annealed_charge_trace.py](checks/check_annealed_charge_trace.py)
 * [checks/check_axial_cone_rotation.py](checks/check_axial_cone_rotation.py)
@@ -195,6 +197,7 @@ This is a navigation index, not a list of established theorems. Read [current st
 * [checks/check_binary_spectral_flow.py](checks/check_binary_spectral_flow.py)
 * [checks/check_boundary_local_witness.py](checks/check_boundary_local_witness.py)
 * [checks/check_boundary_screening.py](checks/check_boundary_screening.py)
+* [checks/check_bulk_pin_posterior.py](checks/check_bulk_pin_posterior.py)
 * [checks/check_cjn_free_repair.py](checks/check_cjn_free_repair.py)
 * [checks/check_common_posterior_bochner.py](checks/check_common_posterior_bochner.py)
 * [checks/check_covariance_inflation.py](checks/check_covariance_inflation.py)
@@ -246,12 +249,13 @@ This is a navigation index, not a list of established theorems. Read [current st
 * [checks/check_thermal_response_metric.py](checks/check_thermal_response_metric.py)
 * [checks/check_transitive_thermal_bootstrap.py](checks/check_transitive_thermal_bootstrap.py)
 * [checks/check_tree_source_messages.py](checks/check_tree_source_messages.py)
+* [checks/check_two_terminal_four_phase.py](checks/check_two_terminal_four_phase.py)
 * [checks/check_ursell_resolvent.py](checks/check_ursell_resolvent.py)
 * [checks/check_weak_thermal_tilt.py](checks/check_weak_thermal_tilt.py)
 * [checks/check_weighted_tree_information.py](checks/check_weighted_tree_information.py)
 * [checks/check_wired_source_brackets.py](checks/check_wired_source_brackets.py)
 
-## Inputs, provenance and decision registry (21)
+## Inputs, provenance and decision registry (22)
 
 * [input/archive-inventory-2026-10-04.json](input/archive-inventory-2026-10-04.json)
 * [input/certificates/overlapping-square-separator.json](input/certificates/overlapping-square-separator.json)
@@ -267,6 +271,7 @@ This is a navigation index, not a list of established theorems. Read [current st
 * [input/research-plan.json](input/research-plan.json)
 * [input/restored-analytic-boundary-packages-2026-10-04.json](input/restored-analytic-boundary-packages-2026-10-04.json)
 * [input/restored-batches-2026-10-03.json](input/restored-batches-2026-10-03.json)
+* [input/restored-bulk-posterior-2026-10-05.json](input/restored-bulk-posterior-2026-10-05.json)
 * [input/restored-charge-trace-2026-10-03.json](input/restored-charge-trace-2026-10-03.json)
 * [input/restored-continuation-B-2026-10-03.json](input/restored-continuation-B-2026-10-03.json)
 * [input/restored-magnetic-saturation-2026-10-04.json](input/restored-magnetic-saturation-2026-10-04.json)
@@ -275,7 +280,7 @@ This is a navigation index, not a list of established theorems. Read [current st
 * [input/restored-spectral-cutoff-2026-10-04.json](input/restored-spectral-cutoff-2026-10-04.json)
 * [input/restored-thermal-energy-2026-10-04.json](input/restored-thermal-energy-2026-10-04.json)
 
-## Outputs and recorded checks (69)
+## Outputs and recorded checks (73)
 
 * [output/annealed-charge-trace-checks.json](output/annealed-charge-trace-checks.json)
 * [output/axial-cone-metadata-checks.json](output/axial-cone-metadata-checks.json)
@@ -286,6 +291,8 @@ This is a navigation index, not a list of established theorems. Read [current st
 * [output/binary-spectral-flow-checks.json](output/binary-spectral-flow-checks.json)
 * [output/boundary-local-witness-checks.json](output/boundary-local-witness-checks.json)
 * [output/boundary-screening-checks.json](output/boundary-screening-checks.json)
+* [output/bulk-pin-posterior-checks.json](output/bulk-pin-posterior-checks.json)
+* [output/bulk-pin-posterior-metadata-checks.json](output/bulk-pin-posterior-metadata-checks.json)
 * [output/cjn-free-repair-checks.json](output/cjn-free-repair-checks.json)
 * [output/common-posterior-bochner-checks.json](output/common-posterior-bochner-checks.json)
 * [output/covariance-inflation-checks.json](output/covariance-inflation-checks.json)
@@ -342,18 +349,21 @@ This is a navigation index, not a list of established theorems. Read [current st
 * [output/thermal-response-metric-checks.json](output/thermal-response-metric-checks.json)
 * [output/transitive-thermal-bootstrap-checks.json](output/transitive-thermal-bootstrap-checks.json)
 * [output/tree-source-message-checks.json](output/tree-source-message-checks.json)
+* [output/two-terminal-four-phase-checks.json](output/two-terminal-four-phase-checks.json)
+* [output/two-terminal-metadata-checks.json](output/two-terminal-metadata-checks.json)
 * [output/ursell-resolvent-checks.json](output/ursell-resolvent-checks.json)
 * [output/weak-thermal-tilt-checks.json](output/weak-thermal-tilt-checks.json)
 * [output/weighted-tree-information-checks.json](output/weighted-tree-information-checks.json)
 * [output/wired-source-bracket-checks.json](output/wired-source-bracket-checks.json)
 
-## Source records (40)
+## Source records (42)
 
 * [input/sources/annealed-charge-trace.json](input/sources/annealed-charge-trace.json)
 * [input/sources/axial-cone-tangent-rotation.json](input/sources/axial-cone-tangent-rotation.json)
 * [input/sources/binary-channel-order.json](input/sources/binary-channel-order.json)
 * [input/sources/boundary-local-witness.json](input/sources/boundary-local-witness.json)
 * [input/sources/boundary-screening.json](input/sources/boundary-screening.json)
+* [input/sources/bulk-pin-posterior-chaos.json](input/sources/bulk-pin-posterior-chaos.json)
 * [input/sources/common-posterior-bochner.json](input/sources/common-posterior-bochner.json)
 * [input/sources/critical-bubble-channel-scale.json](input/sources/critical-bubble-channel-scale.json)
 * [input/sources/critical-energy-variance.json](input/sources/critical-energy-variance.json)
@@ -385,6 +395,7 @@ This is a navigation index, not a list of established theorems. Read [current st
 * [input/sources/thermal-curvature-energy.json](input/sources/thermal-curvature-energy.json)
 * [input/sources/thermal-response-metric.json](input/sources/thermal-response-metric.json)
 * [input/sources/transitive-thermal-bootstrap.json](input/sources/transitive-thermal-bootstrap.json)
+* [input/sources/two-terminal-four-phase-response.json](input/sources/two-terminal-four-phase-response.json)
 * [input/sources/ursell-monotonicity-packing.json](input/sources/ursell-monotonicity-packing.json)
 * [input/sources/ursell-resolvent-strengthening.json](input/sources/ursell-resolvent-strengthening.json)
 * [input/sources/weak-thermal-tilt.json](input/sources/weak-thermal-tilt.json)

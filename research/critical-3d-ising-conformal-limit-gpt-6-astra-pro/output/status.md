@@ -1,6 +1,6 @@
 # Current research status
 
-Generated from [research-plan.json](../input/research-plan.json); reviewed 2026-10-04, baseline `1840897ac3b1bbfa3254aeeddf0844a6f51a7b25`.
+Generated from [research-plan.json](../input/research-plan.json); reviewed 2026-10-05, baseline `1840897ac3b1bbfa3254aeeddf0844a6f51a7b25`.
 
 **Original target: unresolved.** This status is an evidence/decision overlay, not a new proof. Historical proof bodies and source records remain preserved. Old declarations importing a disputed input are superseded by the qualifications below.
 
@@ -22,7 +22,7 @@ Read the [reassessment](../work/reassessment-2026-10-04.md) and [CJN-free curren
 
 ## Affected and reusable claims
 
-The preceding magnetic and pinning evidence remains preserved. A second Schur pivot now gives a finite-field precision bound and all-plus conditional covariance domination by a Gaussian Schur complement. Sparse-grid packing yields an actual all-scale critical variance response at order N^3/chi_N positive field sites. A pair-Ising star calibration shows that this response alone is compatible with a Gaussian unperturbed normalized source. No original obligation is completed, and no deleted-domain or mixed-sign pin extension is made. After these pinning batches, the next bounded investigation returns to native scale normalization and uniqueness.
+The pending bulk-spin posterior evidence is restored byte-for-byte and reconciled with the concurrent Schur-pinning results, without overwriting their proof or route boundaries. A bounded normalization investigation now proves opposite-versus-aligned two-pin covariance order and a four-phase full-covariance Lee--Yang response bound, including the fixed-support actual critical-state passage. An unrestricted normalized characteristic-modulus identity identifies the next open step; its sign and growing-source centered flux are not proved. The original O1/O2 success criterion is still unmet. All five complete obligations and the CJN quarantine remain unchanged.
 
 | Claim | Current scope | Dependencies | Proof locators |
 |---|---|---|---|
@@ -122,6 +122,16 @@ The preceding magnetic and pinning evidence remains preserved. A second Schur pi
 | | For each fixed positive smooth source, a deterministic grid of spacing ceil(chi_N^(1/3)) and order N^3/chi_N sites in a plateau cube has uniformly bounded covariance row sums. A fixed h>0 at these sites gives Var_h(M_N)<=(1-eta_(f,h))V_N for all large N; hard plus pins also work. The source uses the original infinite critical free-state normalizer. This is a perturbed covariance response, not a lower bound on the original fourth defect. | | |
 | GAUSSIAN_PIN_CALIBRATION: Sparse all-plus pins can destroy variance while the original pair-Ising source tends to Gaussian | Rechecked proof | none | [schur-pinning-capacity.md](../work/schur-pinning-capacity.md) |
 | | Disjoint finite stars with a fixed positive coupling, growing leaf count and growing number of blocks give a direct uniformly bounded-block CLT; pinning their centers makes the variance ratio tend to zero and exactly saturates the Gaussian Schur loss. The graph has unbounded degree and is not the target cubic lattice. It rejects the inference from covariance suppression alone to non-Gaussianity. | | |
+| BULK_PIN_ALL_DEGREES: Full independent-spin transcript likelihoods have a marked Gaussian determinant majorant | Rechecked proof | ISING_WICK_HIERARCHY | [bulk-pin-posterior-chaos.md](../work/bulk-pin-posterior-chaos.md) |
+| | Exact native mask/sign likelihood, all-degree orthogonality, source-marked determinant bound for t||G_D||<1, and A1^2/L<=A2. Under the displayed Hilbert-Schmidt scaling premise the entire degree tail is uniformly geometric. Not a fixed-mode estimate or an assertion for plane/overlap kernels. | | |
+| BULK_PIN_POSTERIOR: Conditional Gaussian-branch full bulk-spin posterior transfer and asymptotic linear sufficiency | Rechecked proof | BULK_PIN_ALL_DEGREES | [bulk-pin-posterior-chaos.md](../work/bulk-pin-posterior-chaos.md) |
+| | An implication under explicit strong L2 covariance convergence, vanishing envelope fourth defect, and alpha||K_D||<1. The complete independent Bernoulli-p transcript with p chi->alpha has posterior mean asymptotic to its finite optimal linear estimator, constant limiting conditional variance, and a Gaussian centered posterior in expected bounded-Lipschitz distance; typical-mask consequences follow. These hypotheses are NOT proved on a new critical sequence. Positive reconstruction is compatible with Gaussianity; no O3 lower defect or general adaptive/ultraviolet transfer is inferred. | | |
+| TWO_TERMINAL_PIN_ORDER: Opposite versus aligned two-terminal pins have an exact positive covariance difference | Rechecked proof | DSS_FOURTH_SLICE | [two-terminal-four-phase-response.md](../work/two-terminal-four-phase-response.md) |
+| | The Schur complement of the x,y terminal block in -U4(x,y,.,.) is PSD and equals (1-g^2)/2 times C_(+-)-C_(++). Valid for every signed remaining linear probe in the same zero-field model. Not arbitrary many-pin pattern order, a free-deletion comparison, or a full covariance-inverse cone. | | |
+| FOUR_PHASE_RESPONSE: Full-covariance control of four-phase Lee--Yang zero response with arbitrary hidden spins | Rechecked proof | TWO_TERMINAL_PIN_ORDER, CURRENT, ORDINARY_MULTIVARIATE_LY | [two-terminal-four-phase-response.md](../work/two-terminal-four-phase-response.md) |
+| | An exact positive decomposition gives J_xy>=0 whenever at most two phase sites lie outside x,y. At every real zero, G_xy<=F_x/F_y<=G_xy^(-1); all ordered zeros and all terminal pairs within a source of at most four sites are included. Fixed-support free-box passage gives the same result in the actual infinite critical free state. The growing normalization source is not covered. | | |
+| PINNED_MODULUS_REDUCTION: Unrestricted phase response reduces exactly to a normalized pinned-characteristic modulus question | Rechecked proof | none | [two-terminal-four-phase-response.md](../work/two-terminal-four-phase-response.md) |
+| | J_xy=(1-g^2)^2/4*(abs(phi_++)^2-abs(phi_+-)^2) for arbitrary remaining phases. This is a proved identity, not a proof of its nonnegative sign for arbitrary support. A positive three-spin multivariate Lee--Yang law with nonnegative correlations violates the desired order and GKS; it is not a pair-ferromagnetic or critical-Ising counterexample. | | |
 
 ## Route decisions
 
@@ -143,11 +153,11 @@ Exit/reopen rule: Reopen for a source-normalized non-Gaussian excess mechanism w
 
 ### R3 — Scale normalization, uniqueness and conformal covariance (next)
 
-Targets: O1, O2, O4, O5. Entry: [problem.md](../input/problem.md), [axial-cone-tangent-rotation.md](../work/axial-cone-tangent-rotation.md), [README.md](../../critical-3d-ising-conformal-limit/README.md).
+Targets: O1, O2, O4, O5. Entry: [problem.md](../input/problem.md), [two-terminal-four-phase-response.md](../work/two-terminal-four-phase-response.md), [README.md](../../critical-3d-ising-conformal-limit/README.md).
 
-After the bounded pinning investigation, return to the independent native scale-normalization/uniqueness route. Inspect an actual lattice covariance/shape contraction or a summable normalization error, with audited sources. The new high-budget covariance response does not select an exponent, amplitude, or unique tangent; do not reopen point-insertion or pinning refinements by default.
+The bounded normalization investigation proves a full-covariance zero-response comparison with at most two phases outside a terminal pair, and an exact arbitrary-support reduction to opposite-versus-aligned pinned characteristic moduli. The unrestricted sign and the centered geometric zero flux remain unproved. Continue only toward the growing-source comparison or a direct native scale/shape contraction; a finite-support theorem does not meet the original normalization success criterion.
 
-Exit/reopen rule: Any next result must change the O1/O2 model-specific convergence or pure-power obstruction, or directly address special conformal covariance. All-tangent symmetry and full-sequence vanishing rotation defects must not be relabeled as a unique full field limit.
+Exit/reopen rule: Require new control on the unbounded geometric source, a summable normalization error, or an actual covariance/shape contraction. More finite matrix tests, the four-phase inequality alone, and all-tangent rotations do not prove O1/O2. The unrestricted modulus identity must not be relabeled as a proved inequality.
 
 ### R4 — General thermal-window extensions (parked)
 
@@ -159,11 +169,11 @@ Exit/reopen rule: Reopen when a critical response lower bound, justified lattice
 
 ### R5 — Full posterior information and random deleted boundary response (parked)
 
-Targets: O3. Entry: [common-posterior-bochner.md](../work/common-posterior-bochner.md), [binary-channel-ledger.md](../work/binary-channel-ledger.md), [source-occupation-resolvent.md](../work/source-occupation-resolvent.md), [boundary-prediction-and-screening.md](../work/boundary-prediction-and-screening.md).
+Targets: O3. Entry: [bulk-pin-posterior-chaos.md](../work/bulk-pin-posterior-chaos.md), [common-posterior-bochner.md](../work/common-posterior-bochner.md), [binary-channel-ledger.md](../work/binary-channel-ledger.md), [source-occupation-resolvent.md](../work/source-occupation-resolvent.md), [boundary-prediction-and-screening.md](../work/boundary-prediction-and-screening.md).
 
-Retain exact identities and domain warnings. Reopen only for a new full microscopic information-transfer or boundary-absorption estimate on the actual lattice.
+The pending bulk-spin posterior proof is now restored and registered under explicit strong L2 covariance, small envelope defect, and alpha norm(K)<1 hypotheses. It controls the full independent-mask transcript, not plane/overlap ultraviolet sectors or rare all-plus records. Preserve the concurrent Schur-pinning response without applying this typical-transcript theorem to its conditioning event.
 
-Exit/reopen rule: Low-degree tests, weak occupation convergence and a Gaussian auxiliary calculation do not imply microscopic information or absorbing-domain convergence.
+Exit/reopen rule: Reopen only for a calibrated native response incompatible with the proved Gaussian posterior, or a new ultraviolet/likelihood estimate. No new critical Gaussian branch or fourth-defect lower bound follows from the conditional transfer theorem.
 
 ## Preservation and verification
 
