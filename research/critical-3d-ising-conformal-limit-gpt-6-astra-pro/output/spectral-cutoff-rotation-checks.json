@@ -1,0 +1,37 @@
+{
+  "all_listed_checks_passed": true,
+  "exact_complex_rotation_cases": 36,
+  "exact_rational_chain_checks": {
+    "endpoint_chain_hafnians": 120,
+    "independent_matching_sums": 18,
+    "largest_exact_ratio": "8/49",
+    "row_majorants": 40
+  },
+  "exact_rational_cutoff_checks": {
+    "noncommuting_A_Q": true,
+    "rational_products": 25
+  },
+  "labelled_high_precision_diagnostics": {
+    "dyadic_cases": 9,
+    "harmonic_cases": 15,
+    "harmonic_relative_tolerance": "1.0e-70",
+    "maximum_dyadic_to_bound_ratio": "0.21319760716906250741535959138945325010918627303569408285779972119054798108044099",
+    "maximum_harmonic_relative_residual": "8.6024335216761069510684364258363355102913284880127021608634546284882457414313238e-79",
+    "minimum_theta_to_lower_ratio": "0.99999999999999999999999999999999999999999999999999999999999999999999999999999957",
+    "precision_decimal_digits": 80,
+    "tail_handling": "Remaining dyadic terms upper-bounded by the integer exponential tail, not dropped.",
+    "weighted_markov_optimizer_cases": 24
+  },
+  "negative_controls_rejected": [
+    "finite cutoff falsely commuted with a heat sandwich",
+    "wrong plus-conjugated left endpoint (checked symbolically)",
+    "nonconstant exp(4 i z) survives at the excluded exponent-four threshold"
+  ],
+  "proof_sha256": "6ca0e49352e2c692f17148a552b57c82fa33546811c3f8a9976332276c241b49",
+  "scope": "Finite algebra and labelled numerical estimates only. No infinite-dimensional, lattice-limit, independent-agent or proof-assistant certification.",
+  "script_sha256": "791cb11cd208f2d8a8f5c78eac76d80a6fb308b8e0b9c103ab4ffb542dbe303a",
+  "symbolic_checks": {
+    "symbolic_identities": 8,
+    "sympy_version": "1.14.0"
+  }
+}
