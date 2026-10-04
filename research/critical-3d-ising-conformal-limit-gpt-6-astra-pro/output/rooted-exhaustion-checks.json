@@ -1,0 +1,381 @@
+{
+  "all_checks_passed": true,
+  "arithmetic": "Integer/Fraction full spin and parity sums; no numerical critical beta or mixing-time claim.",
+  "counts": {
+    "cross_pair_fourth_bounds": 13782,
+    "defect_contractions": 27,
+    "direct_spin_configurations": 3076,
+    "disconnected_source_guard": 56,
+    "domain_nonmonotonicity_guard": 2,
+    "endpoint_marginal_normalizers": 9,
+    "finite_reference_contact_brackets": 4,
+    "full_marked_fourier_inversions": 692,
+    "full_sourced_path_toggle_laws": 17660,
+    "leakage_not_discarded_probability_guard": 1,
+    "marked_cylinder_tv_bounds": 10,
+    "marked_normalization": 29,
+    "nested_trapping_envelopes": 35188,
+    "nonzero_boundary_effect_examples": 4,
+    "old_endpoint_probability_bound": 27,
+    "path_density_normalizers": 62,
+    "plus_boundary_spin_tv_bounds": 10,
+    "six_pair_defect_leakage": 27,
+    "spin_parity_fourier_identities": 692,
+    "terminal_trapping_equalities": 17652,
+    "twin_cylinder_tv_bounds": 10,
+    "unweighted_path_toggle_guard": 1
+  },
+  "examples": [
+    {
+      "V": "7",
+      "delta": "43/49",
+      "model": "edge",
+      "separation": [
+        {
+          "B": "29/49",
+          "defect": "43/49",
+          "excluded_probability": "1",
+          "kept": "0",
+          "radius": "1/2"
+        },
+        {
+          "B": "1",
+          "defect": "43/49",
+          "excluded_probability": "1",
+          "kept": "0",
+          "radius": "3/2"
+        },
+        {
+          "B": "1",
+          "defect": "43/49",
+          "excluded_probability": "1",
+          "kept": "0",
+          "radius": "5/2"
+        }
+      ]
+    },
+    {
+      "V": "28/3",
+      "delta": "36/49",
+      "model": "path",
+      "separation": [
+        {
+          "B": "165/392",
+          "defect": "36/49",
+          "excluded_probability": "1",
+          "kept": "0",
+          "radius": "1/2"
+        },
+        {
+          "B": "39/49",
+          "defect": "36/49",
+          "excluded_probability": "1",
+          "kept": "0",
+          "radius": "3/2"
+        },
+        {
+          "B": "1",
+          "defect": "36/49",
+          "excluded_probability": "1",
+          "kept": "0",
+          "radius": "5/2"
+        }
+      ]
+    },
+    {
+      "V": "38/3",
+      "delta": "645/722",
+      "model": "triangle",
+      "separation": [
+        {
+          "B": "281/722",
+          "defect": "645/722",
+          "excluded_probability": "1",
+          "kept": "0",
+          "radius": "1/2"
+        },
+        {
+          "B": "641/722",
+          "defect": "645/722",
+          "excluded_probability": "1",
+          "kept": "0",
+          "radius": "3/2"
+        },
+        {
+          "B": "1",
+          "defect": "645/722",
+          "excluded_probability": "1",
+          "kept": "0",
+          "radius": "5/2"
+        }
+      ]
+    },
+    {
+      "V": "180/17",
+      "delta": "721/900",
+      "model": "square",
+      "separation": [
+        {
+          "B": "1/4",
+          "defect": "721/900",
+          "excluded_probability": "631/675",
+          "kept": "32/675",
+          "radius": "1/2"
+        },
+        {
+          "B": "5/8",
+          "defect": "721/900",
+          "excluded_probability": "1",
+          "kept": "0",
+          "radius": "3/2"
+        },
+        {
+          "B": "7/8",
+          "defect": "721/900",
+          "excluded_probability": "1",
+          "kept": "0",
+          "radius": "5/2"
+        }
+      ]
+    },
+    {
+      "V": "839/147",
+      "delta": "536457/703921",
+      "model": "square_tail",
+      "separation": [
+        {
+          "B": "449201/703921",
+          "defect": "536457/703921",
+          "excluded_probability": "1",
+          "kept": "0",
+          "radius": "1/2"
+        },
+        {
+          "B": "449201/703921",
+          "defect": "536457/703921",
+          "excluded_probability": "1",
+          "kept": "0",
+          "radius": "3/2"
+        },
+        {
+          "B": "449201/703921",
+          "defect": "536457/703921",
+          "excluded_probability": "1",
+          "kept": "0",
+          "radius": "5/2"
+        }
+      ]
+    },
+    {
+      "V": "1568/561",
+      "delta": "615/784",
+      "model": "ladder",
+      "separation": [
+        {
+          "B": "1/2",
+          "defect": "615/784",
+          "excluded_probability": "1",
+          "kept": "0",
+          "radius": "1/2"
+        },
+        {
+          "B": "1/2",
+          "defect": "615/784",
+          "excluded_probability": "1",
+          "kept": "0",
+          "radius": "3/2"
+        },
+        {
+          "B": "1/2",
+          "defect": "615/784",
+          "excluded_probability": "1",
+          "kept": "0",
+          "radius": "5/2"
+        }
+      ]
+    },
+    {
+      "V": "1664/675",
+      "delta": "573/832",
+      "model": "cube",
+      "separation": [
+        {
+          "B": "1/2",
+          "defect": "573/832",
+          "excluded_probability": "1",
+          "kept": "0",
+          "radius": "1/2"
+        },
+        {
+          "B": "1/2",
+          "defect": "573/832",
+          "excluded_probability": "1",
+          "kept": "0",
+          "radius": "3/2"
+        },
+        {
+          "B": "1/2",
+          "defect": "573/832",
+          "excluded_probability": "1",
+          "kept": "0",
+          "radius": "5/2"
+        }
+      ]
+    },
+    {
+      "V": "21/4",
+      "delta": "209/294",
+      "model": "path7",
+      "separation": [
+        {
+          "B": "65/98",
+          "defect": "209/294",
+          "excluded_probability": "1",
+          "kept": "0",
+          "radius": "1/2"
+        },
+        {
+          "B": "65/98",
+          "defect": "209/294",
+          "excluded_probability": "1",
+          "kept": "0",
+          "radius": "3/2"
+        },
+        {
+          "B": "1",
+          "defect": "209/294",
+          "excluded_probability": "1",
+          "kept": "0",
+          "radius": "5/2"
+        }
+      ]
+    },
+    {
+      "V": "8",
+      "delta": "1/8",
+      "model": "independent8",
+      "separation": [
+        {
+          "B": "1/8",
+          "defect": "1/8",
+          "excluded_probability": "1",
+          "kept": "0",
+          "radius": "1/2"
+        },
+        {
+          "B": "11/32",
+          "defect": "1/8",
+          "excluded_probability": "1",
+          "kept": "0",
+          "radius": "3/2"
+        },
+        {
+          "B": "17/32",
+          "defect": "1/8",
+          "excluded_probability": "1",
+          "kept": "0",
+          "radius": "5/2"
+        }
+      ]
+    }
+  ],
+  "finite_boundary_comparisons": [
+    {
+      "comparison_cost": "0",
+      "inner_size": 3,
+      "model": "boundary_path_7",
+      "single_marked_tv": "0",
+      "spin_tv": "0",
+      "sum_plus_magnetizations": "168/257"
+    },
+    {
+      "comparison_cost": "0",
+      "inner_size": 5,
+      "model": "boundary_path_7",
+      "single_marked_tv": "0",
+      "spin_tv": "0",
+      "sum_plus_magnetizations": "672/4097"
+    },
+    {
+      "comparison_cost": "0",
+      "inner_size": 3,
+      "model": "boundary_path_9",
+      "single_marked_tv": "0",
+      "spin_tv": "0",
+      "sum_plus_magnetizations": "39/41"
+    },
+    {
+      "comparison_cost": "0",
+      "inner_size": 5,
+      "model": "boundary_path_9",
+      "single_marked_tv": "0",
+      "spin_tv": "0",
+      "sum_plus_magnetizations": "117/365"
+    },
+    {
+      "comparison_cost": "0",
+      "inner_size": 3,
+      "model": "boundary_path_10",
+      "single_marked_tv": "0",
+      "spin_tv": "0",
+      "sum_plus_magnetizations": "155/313"
+    },
+    {
+      "comparison_cost": "0",
+      "inner_size": 5,
+      "model": "boundary_path_10",
+      "single_marked_tv": "0",
+      "spin_tv": "0",
+      "sum_plus_magnetizations": "775/7813"
+    },
+    {
+      "comparison_cost": "45/16",
+      "inner_size": 3,
+      "model": "boundary_cycle_4",
+      "single_marked_tv": "7/39",
+      "spin_tv": "15/136",
+      "sum_plus_magnetizations": "28/17"
+    },
+    {
+      "comparison_cost": "900/2989",
+      "inner_size": 4,
+      "model": "boundary_cycle_5",
+      "single_marked_tv": "41/1364",
+      "spin_tv": "10/549",
+      "sum_plus_magnetizations": "39/61"
+    },
+    {
+      "comparison_cost": "153/208",
+      "inner_size": 5,
+      "model": "boundary_cycle_6",
+      "single_marked_tv": "7/135",
+      "spin_tv": "3/104",
+      "sum_plus_magnetizations": "14/13"
+    },
+    {
+      "comparison_cost": "900/26803",
+      "inner_size": 6,
+      "model": "boundary_cycle_7",
+      "single_marked_tv": "41/11948",
+      "spin_tv": "10/4923",
+      "sum_plus_magnetizations": "273/547"
+    }
+  ],
+  "guards": {
+    "correct_triangle_source": "2/3",
+    "independent8_defect": "1/8",
+    "independent8_discarded_probability": "1",
+    "independent8_six_B": "3/4",
+    "sourced_edge_single_edge": "1",
+    "sourced_edge_square": "4/5",
+    "wrong_unweighted_triangle_toggle": "8/9"
+  },
+  "limitations": [
+    "ADS critical continuity and no-infinite-double-current-cluster are external inputs, not certified by this program.",
+    "Finite boundary comparisons use a larger finite graph as the reference, not an infinite-lattice simulation.",
+    "No uniform-in-source radius tail, positive critical contact lower bound, or CFT scaling limit is proved by finite regression."
+  ],
+  "pending_predecessor": "rooted-contact diagnostic preserved; not published at run time",
+  "remote_baseline": "e6a6260ae7d473cecceb669884e48fe74e1c8c78",
+  "script_sha256": "9480f263ab00e97444731ce66f2e77ed4efc81681740eca6a43c8ac0ecd9bd3c"
+}

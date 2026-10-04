@@ -1,0 +1,327 @@
+{
+  "all_checks_passed": true,
+  "arithmetic": "Integer/Fraction only; direct spin, exact FK boundary exploration, affine parity and complete Bernoulli reliability.",
+  "baseline": "1aac338635cddcd576b1459ffa459639dc9f71ad",
+  "counts": {
+    "affine_common_component_projections": 126,
+    "affine_component_classes": 377,
+    "common_complement_identities": 232,
+    "conditional_reliability_values": 6672,
+    "direct_spin_configurations": 792,
+    "empty_boundary_exact_identities": 2,
+    "exploration_steps": 132,
+    "exterior_defect_brackets": 42,
+    "exterior_normalization_checks": 14,
+    "full_fk_marginal_identities": 6,
+    "interior_marked_atoms_before_aggregation": 629,
+    "joint_fk_atoms": 245,
+    "normalization_guards": 2,
+    "paired_source_sandwich_atoms": 21101,
+    "retention_without_meeting_guards": 5,
+    "source_normalization_identities": 27
+  },
+  "examples": [
+    {
+      "V_interior": "19/3",
+      "V_wired": "19/3",
+      "aggregated_interior_source_atoms": 4,
+      "all_distinct_lower": "0",
+      "boundary": [],
+      "boundary_source_square": "0",
+      "edges": 1,
+      "lower": "297/361",
+      "name": "single_edge_no_boundary",
+      "normalizer_omission_value": "297/361",
+      "one_step_minorant": "297/361",
+      "outer_comparisons": [
+        {
+          "V": "19/3",
+          "delta": "297/361",
+          "outer_vertices": 2
+        }
+      ],
+      "retained_fraction": "1",
+      "safe_odd_lower": "289/361",
+      "upper": "297/361",
+      "vertices": 2
+    },
+    {
+      "V_interior": "521/41",
+      "V_wired": "521/41",
+      "aggregated_interior_source_atoms": 32,
+      "all_distinct_lower": "3888/271441",
+      "boundary": [],
+      "boundary_source_square": "0",
+      "edges": 4,
+      "lower": "181969/271441",
+      "name": "square_no_boundary",
+      "normalizer_omission_value": "181969/271441",
+      "one_step_minorant": "362189/542882",
+      "outer_comparisons": [
+        {
+          "V": "521/41",
+          "delta": "181969/271441",
+          "outer_vertices": 4
+        }
+      ],
+      "retained_fraction": "1",
+      "safe_odd_lower": "340949/542882",
+      "upper": "181969/271441",
+      "vertices": 4
+    },
+    {
+      "V_interior": "24/7",
+      "V_wired": "47/7",
+      "aggregated_interior_source_atoms": 6,
+      "all_distinct_lower": "0",
+      "boundary": [
+        0,
+        3
+      ],
+      "boundary_source_square": "23/7",
+      "edges": 3,
+      "lower": "4160/19881",
+      "name": "path_two_boundary",
+      "normalizer_omission_value": "65/81",
+      "one_step_minorant": "4160/19881",
+      "outer_comparisons": [
+        {
+          "V": "19/3",
+          "delta": "297/361",
+          "outer_vertices": 4
+        },
+        {
+          "V": "389/61",
+          "delta": "125081/151321",
+          "outer_vertices": 5
+        },
+        {
+          "V": "321/49",
+          "delta": "28907/34347",
+          "outer_vertices": 5
+        }
+      ],
+      "retained_fraction": "24/47",
+      "safe_odd_lower": "448/2209",
+      "upper": "170737/178929",
+      "vertices": 4
+    },
+    {
+      "V_interior": "508/61",
+      "V_wired": "709/61",
+      "aggregated_interior_source_atoms": 50,
+      "all_distinct_lower": "7312/4524129",
+      "boundary": [
+        0,
+        5
+      ],
+      "boundary_source_square": "201/61",
+      "edges": 5,
+      "lower": "118689296/366454449",
+      "name": "separated_path",
+      "normalizer_omission_value": "7418081/11758041",
+      "one_step_minorant": "1462256/4524129",
+      "outer_comparisons": [
+        {
+          "V": "299/27",
+          "delta": "105/169",
+          "outer_vertices": 6
+        },
+        {
+          "V": "6091/547",
+          "delta": "23114041/37100281",
+          "outer_vertices": 7
+        }
+      ],
+      "retained_fraction": "508/709",
+      "safe_odd_lower": "154304/502681",
+      "upper": "3713761/4524129",
+      "vertices": 6
+    },
+    {
+      "V_interior": "936/1009",
+      "V_wired": "2398/1009",
+      "aggregated_interior_source_atoms": 6,
+      "all_distinct_lower": "0",
+      "boundary": [
+        0,
+        3
+      ],
+      "boundary_source_square": "1462/1009",
+      "edges": 3,
+      "lower": "35777781/287520200",
+      "name": "nonuniform_normalizer_guard",
+      "normalizer_omission_value": "33977/41600",
+      "one_step_minorant": "35777781/287520200",
+      "outer_comparisons": [
+        {
+          "V": "11/5",
+          "delta": "13/22",
+          "outer_vertices": 4
+        }
+      ],
+      "retained_fraction": "468/1199",
+      "safe_odd_lower": "356967/2875202",
+      "upper": "231635639/237620000",
+      "vertices": 4
+    },
+    {
+      "V_interior": "61/13",
+      "V_wired": "527/39",
+      "aggregated_interior_source_atoms": 128,
+      "all_distinct_lower": "54724/202464441",
+      "boundary": [
+        0,
+        5
+      ],
+      "boundary_source_square": "344/39",
+      "edges": 7,
+      "lower": "293130271/4761179919",
+      "name": "ladder_loops",
+      "normalizer_omission_value": "9087038401/17797427649",
+      "one_step_minorant": "50651/833187",
+      "outer_comparisons": [
+        {
+          "V": "6641/561",
+          "delta": "27400161/44102881",
+          "outer_vertices": 6
+        },
+        {
+          "V": "855/71",
+          "delta": "30751/48735",
+          "outer_vertices": 7
+        }
+      ],
+      "retained_fraction": "183/527",
+      "safe_odd_lower": "16005/277729",
+      "upper": "5225874499/5466539907",
+      "vertices": 6
+    },
+    {
+      "V_interior": "274/49",
+      "V_wired": "502/49",
+      "aggregated_interior_source_atoms": 32,
+      "all_distinct_lower": "0",
+      "boundary": [
+        0,
+        4
+      ],
+      "boundary_source_square": "228/49",
+      "edges": 5,
+      "lower": "49708159/217731456",
+      "name": "weighted_square_tail",
+      "normalizer_omission_value": "49708159/64865664",
+      "one_step_minorant": "86155/378006",
+      "outer_comparisons": [
+        {
+          "V": "734/73",
+          "delta": "213829/269378",
+          "outer_vertices": 5
+        },
+        {
+          "V": "34414/3393",
+          "delta": "471968949/592161698",
+          "outer_vertices": 6
+        }
+      ],
+      "retained_fraction": "137/251",
+      "safe_odd_lower": "27107/126002",
+      "upper": "169793837/181442880",
+      "vertices": 5
+    },
+    {
+      "V_interior": "0",
+      "V_wired": "4",
+      "aggregated_interior_source_atoms": 0,
+      "all_distinct_lower": "0",
+      "boundary": [
+        0,
+        2
+      ],
+      "boundary_source_square": "4",
+      "edges": 2,
+      "lower": "0",
+      "name": "exhausted_source",
+      "normalizer_omission_value": null,
+      "one_step_minorant": "0",
+      "outer_comparisons": [
+        {
+          "V": "20/9",
+          "delta": "3/5",
+          "outer_vertices": 3
+        }
+      ],
+      "retained_fraction": "0",
+      "safe_odd_lower": "0",
+      "upper": "1",
+      "vertices": 3
+    },
+    {
+      "V_interior": "15/4",
+      "V_wired": "4",
+      "aggregated_interior_source_atoms": 9,
+      "all_distinct_lower": "0",
+      "boundary": [
+        0,
+        4
+      ],
+      "boundary_source_square": "1/4",
+      "edges": 4,
+      "lower": "129/256",
+      "name": "zero_edges_interior",
+      "normalizer_omission_value": "43/75",
+      "one_step_minorant": "129/256",
+      "outer_comparisons": [
+        {
+          "V": "4",
+          "delta": "17/32",
+          "outer_vertices": 5
+        }
+      ],
+      "retained_fraction": "15/16",
+      "safe_odd_lower": "121/256",
+      "upper": "5/8",
+      "vertices": 5
+    }
+  ],
+  "independent_source_guard": [
+    {
+      "all_distinct_meeting": "0",
+      "delta": "1/2",
+      "interior_sites": 2,
+      "retained_fraction": "1"
+    },
+    {
+      "all_distinct_meeting": "0",
+      "delta": "1/4",
+      "interior_sites": 4,
+      "retained_fraction": "1"
+    },
+    {
+      "all_distinct_meeting": "0",
+      "delta": "1/8",
+      "interior_sites": 8,
+      "retained_fraction": "1"
+    },
+    {
+      "all_distinct_meeting": "0",
+      "delta": "1/16",
+      "interior_sites": 16,
+      "retained_fraction": "1"
+    },
+    {
+      "all_distinct_meeting": "0",
+      "delta": "1/64",
+      "interior_sites": 64,
+      "retained_fraction": "1"
+    }
+  ],
+  "limitations": [
+    "No critical source-scale lower bound or Monte Carlo confidence statement is certified.",
+    "Boundary-exploration checks are finite regressions; the general coupling is proved in the note.",
+    "Wired V means EVEN second moment, not plus-state centered variance.",
+    "Dropping the retained-source mass factor is disproved by the nonuniform path guard.",
+    "CJN coupling monotonicity is not an input."
+  ],
+  "script_sha256": "4b6d570e3036e3c056f32e10c569999b4d91473dac40ec67640e3d9fa6cda501"
+}

@@ -1,0 +1,47 @@
+{
+  "research_date": "2026-10-04",
+  "remote_baseline": "e6a6260ae7d473cecceb669884e48fe74e1c8c78",
+  "pending_predecessor": "rooted-contact diagnostic; original patch and proof/data bytes preserved; not published at time of this record",
+  "original_obligation": "O3",
+  "sources": [
+    {
+      "id": "ADS2014",
+      "authors": "Michael Aizenman, Hugo Duminil-Copin, Vladas Sidoravicius",
+      "title": "Random Currents and Continuity of Ising Model's Spontaneous Magnetization",
+      "version": "arXiv:1311.1937v3, 29 June 2014",
+      "url": "https://arxiv.org/html/1311.1937v3",
+      "locators": [
+        "Proposition 1.1: the free long-range-order parameter is at most the plus magnetization",
+        "Theorem 1.2 and Corollaries 1.4--1.5: continuity/uniqueness at the critical point, including nearest-neighbour Z^3",
+        "Theorem 2.3 and its R1 proof, (2.7)--(2.11): infinite-volume free/plus current laws and parity-conditioned Poisson multiplicities",
+        "Theorem 3.1, (3.1)--(3.6): no infinite component in the FREE plus PLUS current sum when the long-range-order parameter vanishes"
+      ],
+      "used_scope": "Exact nearest-neighbour critical Ising in dimension three. Equality of critical spin states identifies free and plus internal parity laws; bounded finite path tilts then extend no-percolation to fixed sourced currents. These additional steps are explicitly derived in the new note.",
+      "not_claimed": "A uniform cluster-radius tail at growing source scale, a numerical beta_c certificate, non-Gaussianity, or a CFT scaling limit. The external theorem is cited and inspected, not proved by finite regression."
+    },
+    {
+      "id": "ADC2019",
+      "authors": "Michael Aizenman, Hugo Duminil-Copin",
+      "title": "Marginal triviality of the scaling limits of critical 4D Ising and phi_4^4 models",
+      "version": "arXiv:1912.07973v4",
+      "url": "https://arxiv.org/html/1912.07973v4",
+      "locators": ["Section 3.1, finite random-current switching and four-Ursell identity (3.11)"],
+      "used_scope": "Finite identity -kappa4/2 <= each pairing product, with repeated labels, and the already audited same-source physical law.",
+      "not_claimed": "No four-dimensional scaling-limit conclusion is applied to dimension three."
+    }
+  ],
+  "internal_dependencies": [
+    {"path": "work/parity-core-source-comparison.md", "scope": "Same-source comparison only, already rechecked; no certification of the separate optimal-cut allocation."},
+    {"path": "work/rooted-parity-corridors.md", "scope": "Finite one-/two-optional-edge corridor functional and factor-three source certificate."},
+    {"path": "work/rooted-contact-diagnostic.md", "scope": "Pending predecessor symmetric endpoint mask, original normalization, and the existing 2A+4B excluded-probability bound. Its Monte Carlo estimates remain exploratory."}
+  ],
+  "new_derivations": [
+    "Local marked parity Fourier identity, explicit source-normalized TV comparison and plus-boundary spin upper bound.",
+    "Bounded finite-path likelihood; all rooted source components finite at exact criticality.",
+    "Countable-atom argument for TV convergence of complete fixed-source rooted geometry; actual thermodynamic limits of contact observables.",
+    "Increasing/decreasing trapping envelopes and finite outer-volume contact brackets.",
+    "Defect-specific endpoint separation loss at most 6B, distinct from the probability discarded by the mask."
+  ],
+  "source_quarantine": "No CJN7 coupling-monotonicity assumption is imported, restored, or implicitly used. Existing conditional statuses remain unchanged.",
+  "verification_boundary": "Exact finite spin/parity/path/cylinder/boundary calculations supplement the written proof. No independent-agent, proof-assistant, full-history audit, or literature-wide novelty claim."
+}
