@@ -1,0 +1,46 @@
+{
+  "all_exact_checks_passed": true,
+  "arithmetic": "Integer and rational arithmetic only; no fitted exponent, critical simulation or floating sign test.",
+  "counts": {
+    "constant_pin_checks": 6048,
+    "direct_pin_product_identities": 208960,
+    "finite_exterior_certificate_checks": 6,
+    "mixed_and_masked_source_checks": 22,
+    "models": 22,
+    "physical_ratio_checks": 428,
+    "pinned_triple_and_star_checks": 24336,
+    "regular_annulus_rounding_checks": 55,
+    "source_decompositions_and_sharp_bounds": 66,
+    "weighted_pinned_cumulants": 444
+  },
+  "examples": [
+    {
+      "mixed_defect": "148068/10625",
+      "mixed_star_lower": "33480783/3070625",
+      "model": "box-(2, 2, 2)-t-1/2"
+    }
+  ],
+  "mask_normalization_guard": {
+    "joint_separated_meeting": "8/363",
+    "meeting_conditioned_on_separation": "1/2",
+    "source_separation_probability": "16/363"
+  },
+  "negative_controls_rejected": [
+    "sum of all four anchored stars without allocation",
+    "conditional-on-separation probability substituted for the unchanged-denominator defect"
+  ],
+  "proof_sha256": "612a6a40e80336ca9dd01ee5bb0cae8762f48a7da587b66e87faa0224cc1b149",
+  "scope": "Finite pin identities, GHS/star and source inequalities, free/wired exterior bounds, placement and normalization guards. General GHS is an attributed input; infinite-state and source-scale conclusions rest on the written proof. No all-history, independent-agent or proof-assistant certification.",
+  "script_sha256": "5048d84524b621053212be6333a0df043b78f817451cf7bf41edf44a66b4b7c7",
+  "unallocated_star_sum_counterexample": {
+    "marks": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "model": "box-(4, 1, 1)-t-1/8",
+    "negative_U4": "1/2048",
+    "twice_sum_of_four_stars": "65/65536"
+  }
+}

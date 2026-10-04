@@ -1,0 +1,70 @@
+{
+  "research_date": "2026-10-04",
+  "starting_main": "d5b6dd624e1318a198d956be065c033e3c2d8382",
+  "preceding_restoration_commit": "f82fd4d8cc4ee1bcf2a89e6e6d6727a51fce1110",
+  "scope": "Classical one-spin GHS lower stars and their explicit fixed-continuum-separation critical source estimates. Neither a scale-uniform non-Gaussian defect nor literature novelty is claimed.",
+  "primary_sources_checked": [
+    {
+      "authors": "Joel L. Lebowitz",
+      "title": "GHS and other Inequalities",
+      "publication": "Communications in Mathematical Physics 35, 87--92 (1974)",
+      "url": "https://sites.math.rutgers.edu/~lebowitz/PUBLIST/jll.pub_101.pdf",
+      "locator": "Equation (1.1), printed page 87; equations (1.4), (1.5), (1.8), printed pages 87--88.",
+      "checked": "Parsed text and screenshots of PDF pages 0 and 1. Equation (1.8) is u3(i,j,k)<=0 for nonnegative site fields and nonnegative pair interactions.",
+      "used": "The pinned remaining graph has fields h_y=K_xy>=0. Repeated indices are handled directly; no coupling-monotonicity theorem is invoked.",
+      "not_claimed": "A new GHS theorem, a new classical pinning inequality, a Gaussian property of the pinned model, or a proof for signed source coefficients."
+    },
+    {
+      "authors": "Michael Aizenman",
+      "title": "A geometric perspective on the scaling limits of critical Ising and phi^4_d models",
+      "url": "https://arxiv.org/html/2112.04248",
+      "locator": "Theorem 5.4, equation (5.13)",
+      "used": "Two SOURCED currents and their physical union connection give -U4/(2G12G34). Source denominator and repeated mark convention retained.",
+      "not_used": "No reverse comparison from an augmented sourced-plus-sourceless cluster intersection."
+    },
+    {
+      "authors": "Hugo Duminil-Copin and Romain Panis",
+      "title": "New lower bounds for the (near) critical Ising and phi^4 models two-point functions",
+      "arxiv_version": "2404.05700v2",
+      "url": "https://arxiv.org/html/2404.05700v2",
+      "locator": "Definition 1.1, explicit L(beta_c)=infinity; Theorem 1.3, equation (1.13); MMS footnote 1 and infrared equation (1.6).",
+      "used": "At d=3, beta=beta_c, q(n)>=c/[chi_(4n)+n sum_(k<=4n)(k+2)q(k)]. Combine the existing interpolation with fixed-factor comparisons to get q(n)>=c/[n sqrt(chi_n)].",
+      "not_used": "No d>=4 pointwise lower bound, critical exponent existence, or non-Gaussianity inference from bubble divergence."
+    },
+    {
+      "authors": "Michael Aizenman and Hugo Duminil-Copin",
+      "title": "Marginal triviality of the scaling limits of critical 4D Ising and phi^4_4 models",
+      "arxiv_version": "1912.07973v4",
+      "url": "https://arxiv.org/html/1912.07973v4",
+      "locator": "Theorem 5.6, (5.24); Definition 5.11 P1/P4 and Theorem 5.12.",
+      "used": "Sliding-scale susceptibility comparison and unbounded regular annuli in their d>2 range. The critical exponential correlation length is infinite also by the polynomial q lower bound obtained in the note.",
+      "not_used": "No four-dimensional triviality result, gradient-ratio formula, assumption that all scales are regular, or selected limiting covariance."
+    }
+  ],
+  "read_only_predecessor_provenance": [
+    {
+      "path": "../critical-3d-ising-conformal-limit/work/susceptibility-bound.md",
+      "git_blob": "4e52753101323f8d104c95965d2e9829aebdff97",
+      "use": "The H_N<=C sqrt(chi_N) interpolation, shell comparison and chi_N>=cN^(4/3) deduction predate this batch. Their short proofs are reconstructed, not claimed as new."
+    },
+    {
+      "path": "../critical-3d-ising-conformal-limit/work/cube-zero-response.md",
+      "git_blob": "a88bdb12face4af6e8d6cde75995acddcca2ca8e",
+      "use": "Read as finite covariance-inverse cone evidence. No general inverse-cone theorem or counterexample is accepted."
+    },
+    {
+      "path": "../critical-3d-ising-conformal-limit/work/current-lower-bound.md",
+      "git_blob": "31a3893fe41546254525d92a31cd34b10b0fef3c",
+      "use": "Read for existing native-current lower bounds and wrong-direction FK transfer warnings. The new pin bound keeps the original physical event."
+    }
+  ],
+  "proved_deductions": [
+    "Exact pinned identity kappa3_x^+=U4+2Gxa Gxb Gxc and a nonnegative pinned source remainder; delta>=V/W^2 with sharp universal Ising coefficient one.",
+    "Four fixed disjoint source bumps give the original-denominator masked lower bound 24 sum w1 F2 F3 F4 / V^2.",
+    "A finite inner-free / inner-wired second-moment certificate is valid for every outer free graph, without fourth-cumulant monotonicity or current sampling.",
+    "At every large critical scale, delta_sep(floor(epsilon_f N))>=c_f N^3/chi_N^(7/2)>=c_f prime N^(-4).",
+    "At infinitely many source scales obtained from regular annuli, the same fixed f and separation obey delta_sep>=c_f chi_N/N^3."
+  ],
+  "remaining_gap": "Every displayed lower certificate decays. No source-normalized pin remainder, geometric amplification, limiting non-Gaussianity, full power normalization, uniqueness or special conformal covariance has been established.",
+  "verification": "Finite integer/rational tests, written proof and primary input checks. No independent-agent review or proof assistant. Historical proof/check/report bytes and source quarantine are retained."
+}

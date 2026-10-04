@@ -1,0 +1,60 @@
+{
+  "all_incremental_metadata_checks_passed": true,
+  "research_date": "2026-10-04",
+  "starting_main": "d5b6dd624e1318a198d956be065c033e3c2d8382",
+  "restoration_commit": "f82fd4d8cc4ee1bcf2a89e6e6d6727a51fce1110",
+  "mode": "prepared_overlay_pinned_paths_plus_new_and_changed_bodies",
+  "front_overlay_installed_on_remote": false,
+  "baseline_archive_files": 293,
+  "base_paths": 338,
+  "indexed_paths": 350,
+  "base_generated_texts_reproduced": true,
+  "registry": {
+    "obligations": 5,
+    "sources": 14,
+    "claims": 40,
+    "routes": 5,
+    "declared_path_references": 149,
+    "declared_dependency_edges": 61,
+    "claims_requiring_flagged_source": [
+      "DELETION_LINEAR",
+      "ENERGY_INDEPENDENCE",
+      "RAW_MONOTONICITY",
+      "SIGNED_WINDOWS",
+      "WEAKENING_WINDOW"
+    ]
+  },
+  "negative_controls_rejected": [
+    "direct promotion through CJN7",
+    "transitive promotion through raw monotonicity",
+    "dependency cycle",
+    "unknown dependency",
+    "missing proof path",
+    "duplicate identifier",
+    "multiple active routes",
+    "unsafe NATIVE_MACRO_DEFECT dependency on CJN7",
+    "unsafe REGULAR_MACRO_DEFECT dependency on TANGENT_ROUND_CONE_INPUT"
+  ],
+  "checked_markdown_links": {
+    "output/status.md": 72,
+    "CATALOG.md": 361,
+    "work/pinned-ghs-macroscopic-defect.md": 4,
+    "work/magnetic-saturation-mesoscopic-defect.md": 3
+  },
+  "restored_immutable_blobs_verified": {
+    "work/magnetic-saturation-mesoscopic-defect.md": "804022cdf35400be11894b7f527feaabaaffa134",
+    "checks/check_magnetic_saturation.py": "3d5ad5d7010e31222fc7cfbdbfbcce8484888e0d",
+    "input/sources/magnetic-saturation-mesoscopic-defect.json": "82feb8c35ae06055e939cac298668308bbfa5e1d",
+    "output/magnetic-saturation-checks.json": "707a292cb5a6d2d343d2c5831a9c3f49e12f8c33",
+    "output/magnetic-saturation-metadata-checks.json": "064b9a5066edc2d414c498135da00a1ad9654520"
+  },
+  "restored_arithmetic_report_reproduced_byte_for_byte": true,
+  "full_cli_passed": false,
+  "full_cli_failure": "CONSISTENCY FAILURE: missing current material: ['ENTRY.md', 'README.md', 'checks/check_axial_cone_rotation.py', 'checks/check_boundary_local_witness.py', 'checks/check_cjn_free_repair.py', 'checks/check_fk_parity_cut_transfer.py', 'checks/check_logarithmic_chain_insertions.py', 'checks/check_rooted_exhaustion.py', 'checks/check_rooted_parity_corridors.py', 'checks/check_spectral_cutoff_rotation.py', 'checks/check_wired_source_brackets.py', 'input/pending-rooted-contact-package.json', 'input/pending-rooted-exhaustion-package.json', 'input/restored-analytic-boundary-packages-2026-10-04.json', 'input/restored-spectral-cutoff-2026-10-04.json', 'input/sources/axial-cone-tangent-rotation.json', 'input/sources/boundary-local-witness.json', 'input/sources/critical-rooted-exhaustion.json', 'input/sources/fk-parity-cut-transfer.json', 'input/sources/reassessment-2026-10-04.json', 'input/sources/rooted-parity-corridors.json', 'input/sources/wired-source-brackets.json', 'output/axial-cone-metadata-checks.json', 'output/axial-cone-rotation-checks.json', 'output/boundary-local-witness-checks.json', 'output/cjn-free-repair-checks.json', 'output/fk-parity-cut-transfer-checks.json', 'output/logarithmic-chain-insertion-checks.json', 'output/rooted-exhaustion-checks.json', 'output/rooted-parity-corridor-checks.json', 'output/spectral-cutoff-rotation-checks.json', 'output/wired-source-bracket-checks.json', 'work/axial-cone-tangent-rotation.md', 'work/boundary-local-witness.md', 'work/cjn-free-response-repair.md', 'work/critical-rooted-exhaustion.md', 'work/fk-parity-cut-transfer.md', 'work/logarithmic-chain-insertions.md', 'work/reassessment-2026-10-04.md', 'work/rooted-parity-corridors.md', 'work/spectral-cutoff-rotation.md', 'work/wired-source-brackets.md']",
+  "generated_sha256": {
+    "output/status.md": "55b8a76b48cfdd34976f9e1d6d98543527324a4d0d5c4760c21a2a78974178a0",
+    "CATALOG.md": "cdf05c884a82491d7f33e0cf49066eba3dc2126b0482ce3e40dbfa402fadfcb4"
+  },
+  "unchanged_checker_git_blob": "870f0b6a514289e7387e01b6419b55caea3495b5",
+  "scope": "Prepared-overlay metadata and listed materialized bodies only; not a check of the installed remote front files. Full snapshot CLI stopped at missing unchanged file bodies; no placeholders, all-history, independent-agent or mathematical certification."
+}
