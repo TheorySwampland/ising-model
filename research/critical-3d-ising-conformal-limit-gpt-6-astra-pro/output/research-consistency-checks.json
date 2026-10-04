@@ -1,16 +1,24 @@
 {
-  "all_metadata_checks_passed": true,
+  "all_declared_metadata_checks_passed": true,
   "baseline": "1840897ac3b1bbfa3254aeeddf0844a6f51a7b25",
   "baseline_archive_files": 293,
   "generated_hashes": {
-    "CATALOG.md": "1a97f42d31c3c4cc6bfa1427e64f74977b28bf59e34e224359fe4b2befa006d6",
-    "output/status.md": "3ceaa3043988e0cf790e1e52c7186b5c5ac8888e5409e101b1f6ca9ffa7deffa"
+    "CATALOG.md": "b5e66e67abe049674084d9e3f68c20e9d0129198edcb4488df42ad981d4805a1",
+    "output/status.md": "a099e719b07358d2131804c3938a3ab10fecab95fea05eebf518c2068369ca96"
   },
-  "indexed_files": 312,
-  "local_links_checked": 412,
-  "managed_markdown_bodies_checked": 8,
-  "materialized_baseline_files": 3,
-  "mode": "explicit_snapshot",
+  "indexed_files": 317,
+  "local_links_checked": 416,
+  "managed_markdown_bodies_checked": [
+    "ENTRY.md",
+    "README.md",
+    "CATALOG.md",
+    "output/status.md",
+    "work/reassessment-2026-10-04.md",
+    "work/cjn-free-response-repair.md",
+    "work/rooted-parity-corridors.md",
+    "work/boundary-local-witness.md"
+  ],
+  "mode": "pinned_remote_paths_with_partial_managed_bodies",
   "negative_controls_rejected": [
     "direct promotion through CJN7",
     "transitive promotion through raw monotonicity",
@@ -21,7 +29,7 @@
     "multiple active routes"
   ],
   "registry": {
-    "claims": 18,
+    "claims": 21,
     "claims_requiring_flagged_source": [
       "DELETION_LINEAR",
       "ENERGY_INDEPENDENCE",
@@ -29,13 +37,20 @@
       "SIGNED_WINDOWS",
       "WEAKENING_WINDOW"
     ],
-    "declared_dependency_edges": 25,
-    "declared_path_references": 78,
+    "declared_dependency_edges": 31,
+    "declared_path_references": 87,
     "obligations": 5,
     "routes": 5,
-    "sources": 5
+    "sources": 6
   },
-  "scope": "Declared metadata, current managed links and generated-file consistency only. No proof verification, all-history byte audit or completeness of declared dependencies is claimed.",
+  "remote_read_commit": "1aac338635cddcd576b1459ffa459639dc9f71ad",
+  "scope": "The unchanged checker functions validate declared dependencies and generate status/catalogue. All concurrent paths come from the exact reconstructed-and-blob-verified remote registry. Five concurrent managed file bodies are NOT locally materialized, so the strict full CLI replay is NOT claimed. No placeholder files, mathematical certification, or all-history byte audit.",
   "script_sha256": "7727718a7c043e3930c13bc63d4534914cdf7bd7b61ea7f0c4946221e07cbd44",
-  "unmaterialized_baseline_files_checked_by_path_only": 290
+  "unmaterialized_managed_files": [
+    "work/fk-parity-cut-transfer.md",
+    "checks/check_fk_parity_cut_transfer.py",
+    "input/sources/fk-parity-cut-transfer.json",
+    "output/fk-parity-cut-transfer-checks.json",
+    "input/pending-rooted-contact-package.json"
+  ]
 }

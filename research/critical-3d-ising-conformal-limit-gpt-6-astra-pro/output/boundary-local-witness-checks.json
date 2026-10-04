@@ -1,0 +1,362 @@
+{
+  "all_checks_passed": true,
+  "arithmetic": "Exact integer/Fraction FK, affine-parity and independent spin enumeration.",
+  "baseline": "1aac338635cddcd576b1459ffa459639dc9f71ad",
+  "counts": {
+    "amplification_guards": 5,
+    "boundary_budget_checks": 40,
+    "boundary_condition_comparisons": 14,
+    "direct_spin_configurations": 14040,
+    "fk_configurations": 4728,
+    "independent_source_normalizations": 24,
+    "marked_bias_guard": 1,
+    "nonvacuous_local_certificates": 7,
+    "optional_supports": 5032,
+    "parity_configurations": 9712,
+    "separated_nonvacuity_guard": 1,
+    "two_replica_tv_checks": 14
+  },
+  "examples": [
+    {
+      "V_wired": "265/41",
+      "all_distinct_certified_lower": "0",
+      "all_distinct_witness": "0",
+      "beta": "47121/70225",
+      "certified_lower": "3846144/25351225",
+      "comparisons": [
+        {
+          "blocks": [
+            [
+              0,
+              4
+            ]
+          ],
+          "defect": "58577/70225",
+          "tv": "17/530"
+        }
+      ],
+      "free_defect": "297/361",
+      "local_edges": 1,
+      "local_witness": "297/361",
+      "model": "path_4",
+      "observation_boundary_hit": "17/41",
+      "ordinary_boundary_hit": "17/41",
+      "source_boundary_fraction": "79/265",
+      "tau": "113/265",
+      "vertices": 5
+    },
+    {
+      "V_wired": "2317/365",
+      "all_distinct_certified_lower": "0",
+      "all_distinct_witness": "0",
+      "beta": "1463913/5368489",
+      "certified_lower": "1065968640/1938024529",
+      "comparisons": [
+        {
+          "blocks": [
+            [
+              0,
+              6
+            ]
+          ],
+          "defect": "4423721/5368489",
+          "tv": "17/4634"
+        }
+      ],
+      "free_defect": "297/361",
+      "local_edges": 1,
+      "local_witness": "297/361",
+      "model": "path_6",
+      "observation_boundary_hit": "53/365",
+      "ordinary_boundary_hit": "53/365",
+      "source_boundary_fraction": "229/2317",
+      "tau": "341/2317",
+      "vertices": 7
+    },
+    {
+      "V_wired": "20785/3281",
+      "all_distinct_certified_lower": "0",
+      "all_distinct_witness": "0",
+      "beta": "1662345/17280649",
+      "certified_lower": "4532246208/6238314289",
+      "comparisons": [
+        {
+          "blocks": [
+            [
+              0,
+              8
+            ]
+          ],
+          "defect": "355488737/432016225",
+          "tv": "17/41570"
+        }
+      ],
+      "free_defect": "297/361",
+      "local_edges": 1,
+      "local_witness": "297/361",
+      "model": "path_8",
+      "observation_boundary_hit": "161/3281",
+      "ordinary_boundary_hit": "161/3281",
+      "source_boundary_fraction": "679/20785",
+      "tau": "205/4157",
+      "vertices": 9
+    },
+    {
+      "V_wired": "6207570225/679477256",
+      "all_distinct_certified_lower": "632212191977326739/26050838304484774225",
+      "all_distinct_witness": "864/34225",
+      "beta": "743126785501/761164011818401",
+      "certified_lower": "14655656500483572301/20840670643587819380",
+      "comparisons": [
+        {
+          "blocks": [
+            [
+              0,
+              12
+            ]
+          ],
+          "defect": "723615965578931849/1027571415954841350",
+          "tv": "61/1241514045"
+        }
+      ],
+      "free_defect": "19281/27380",
+      "local_edges": 4,
+      "local_witness": "19281/27380",
+      "model": "four_separated_sources",
+      "observation_boundary_hit": "663487/1358954512",
+      "ordinary_boundary_hit": "663487/1358954512",
+      "source_boundary_fraction": "1945777/6207570225",
+      "tau": "13471/27589201",
+      "vertices": 13
+    },
+    {
+      "V_wired": "2150/257",
+      "all_distinct_certified_lower": "0",
+      "all_distinct_witness": "0",
+      "beta": "32536/46225",
+      "certified_lower": "0",
+      "comparisons": [
+        {
+          "blocks": [
+            [
+              0,
+              4
+            ]
+          ],
+          "defect": "12829/18490",
+          "tv": "4368/143405"
+        },
+        {
+          "blocks": [
+            [
+              4,
+              5
+            ]
+          ],
+          "defect": "968273/1407842",
+          "tv": "17472/2798065"
+        },
+        {
+          "blocks": [
+            [
+              0,
+              4,
+              5
+            ]
+          ],
+          "defect": "12829/18490",
+          "tv": "4368/143405"
+        }
+      ],
+      "free_defect": "15266129/22244450",
+      "local_edges": 2,
+      "local_witness": "15237491/22244450",
+      "model": "cycle",
+      "observation_boundary_hit": "113/257",
+      "ordinary_boundary_hit": "113/257",
+      "source_boundary_fraction": "247/1075",
+      "tau": "98/215",
+      "vertices": 6
+    },
+    {
+      "V_wired": "30017/2217",
+      "all_distinct_certified_lower": "0",
+      "all_distinct_witness": "15552/954529",
+      "beta": "519208689/901020289",
+      "certified_lower": "115912808218640/860049995438881",
+      "comparisons": [
+        {
+          "blocks": [
+            [
+              0,
+              5
+            ]
+          ],
+          "defect": "645042369/901020289",
+          "tv": "707/30017"
+        }
+      ],
+      "free_defect": "678689/954529",
+      "local_edges": 4,
+      "local_witness": "678689/954529",
+      "model": "square_tails",
+      "observation_boundary_hit": "757/2217",
+      "ordinary_boundary_hit": "757/2217",
+      "source_boundary_fraction": "6720/30017",
+      "tau": "10477/30017",
+      "vertices": 6
+    },
+    {
+      "V_wired": "2125/229",
+      "all_distinct_certified_lower": "0",
+      "all_distinct_witness": "0",
+      "beta": "16953691/18062500",
+      "certified_lower": "0",
+      "comparisons": [
+        {
+          "blocks": [
+            [
+              0,
+              3
+            ]
+          ],
+          "defect": "16715/23762",
+          "tv": "5/109"
+        },
+        {
+          "blocks": [
+            [
+              0,
+              5
+            ],
+            [
+              3,
+              6
+            ]
+          ],
+          "defect": "48853/68590",
+          "tv": "141/1805"
+        },
+        {
+          "blocks": [
+            [
+              0,
+              3,
+              5,
+              6
+            ]
+          ],
+          "defect": "1350031/1806250",
+          "tv": "21/125"
+        }
+      ],
+      "free_defect": "1159/1690",
+      "local_edges": 2,
+      "local_witness": "1159/1690",
+      "model": "branch",
+      "observation_boundary_hit": "821/1145",
+      "ordinary_boundary_hit": "821/1145",
+      "source_boundary_fraction": "11269/21250",
+      "tau": "3197/4250",
+      "vertices": 7
+    },
+    {
+      "V_wired": "468/49",
+      "all_distinct_certified_lower": "0",
+      "all_distinct_witness": "0",
+      "beta": "120/169",
+      "certified_lower": "204/8281",
+      "comparisons": [
+        {
+          "blocks": [
+            [
+              0,
+              4
+            ]
+          ],
+          "defect": "1130/1521",
+          "tv": "5/117"
+        }
+      ],
+      "free_defect": "36/49",
+      "local_edges": 3,
+      "local_witness": "36/49",
+      "model": "zero_bond",
+      "observation_boundary_hit": "22/49",
+      "ordinary_boundary_hit": "22/49",
+      "source_boundary_fraction": "34/117",
+      "tau": "6/13",
+      "vertices": 5
+    },
+    {
+      "V_wired": "10/3",
+      "all_distinct_certified_lower": "0",
+      "all_distinct_witness": "0",
+      "beta": "209/225",
+      "certified_lower": "0",
+      "comparisons": [
+        {
+          "blocks": [
+            [
+              0,
+              3
+            ]
+          ],
+          "defect": "9/10",
+          "tv": "1/15"
+        }
+      ],
+      "free_defect": "5/6",
+      "local_edges": 0,
+      "local_witness": "1/2",
+      "model": "marks_only",
+      "observation_boundary_hit": "0",
+      "ordinary_boundary_hit": "7/9",
+      "source_boundary_fraction": "11/15",
+      "tau": "11/15",
+      "vertices": 4
+    },
+    {
+      "V_wired": "28238/4097",
+      "all_distinct_certified_lower": "0",
+      "all_distinct_witness": "0",
+      "beta": "79771936/199346161",
+      "certified_lower": "372420530465/4736863477682",
+      "comparisons": [
+        {
+          "blocks": [
+            [
+              0,
+              6
+            ]
+          ],
+          "defect": "210716297/398692322",
+          "tv": "167/14119"
+        }
+      ],
+      "free_defect": "12347/23762",
+      "local_edges": 1,
+      "local_witness": "11377/23762",
+      "model": "source_outside_observation",
+      "observation_boundary_hit": "317/4097",
+      "ordinary_boundary_hit": "1217/4097",
+      "source_boundary_fraction": "2671/14119",
+      "tau": "3184/14119",
+      "vertices": 7
+    }
+  ],
+  "limitations": [
+    "No Monte Carlo or boundary mixing rate is used.",
+    "Finite checks do not prove a uniform critical positive margin.",
+    "The common-submeasure coupling is justified by the written boundary exploration proof."
+  ],
+  "local_factor_three_guard": {
+    "length": 8,
+    "local_decoration": "7131586265173351891784462068290812266415652463024861778625515051034222144649562475813121/19750194241159034269196129684834404954956718826216630905778332794569239142405216983626242",
+    "physical_defect": "197181893556678821523935838144488854099397761/198747046474452214784835985072786117798795522",
+    "scope": "Uniform finite induced cubic square-chain, endpoint source; not critical cubic boxes.",
+    "tanh_K": "19/20",
+    "three_times_decoration_minus_defect": "900049657102593972157314814494524878282965410063357682200778670041641793175765867813121/9875097120579517134598064842417202477478359413108315452889166397284619571202608491813121"
+  },
+  "script_sha256": "62294e57bf0063fcc4db1b0587eb4a23308fa0b2b3fcc3c0b18bbf83f8bc55f8"
+}

@@ -1,0 +1,52 @@
+{
+  "review_date": "2026-10-04",
+  "baseline": "1aac338635cddcd576b1459ffa459639dc9f71ad",
+  "scope": "Finite marked-boundary coupling and physical local lower witness; only fixed-source critical boundary convergence uses ADS. No high-dimensional rate or CJN coupling monotonicity is imported.",
+  "sources": [
+    {
+      "id": "HJK",
+      "arxiv": "2506.10765v1",
+      "title": "A General Coupling for Ising Models and Beyond",
+      "authors": [
+        "Ulrik Thinggaard Hansen",
+        "Jianping Jiang",
+        "Frederik Ravn Klausen"
+      ],
+      "url": "https://arxiv.org/html/2506.10765v1",
+      "locator": "Proposition B.2 and Appendix B.3; high-temperature and FK definitions in Section 2",
+      "used": "Uniform feasible affine graph conditional on FK, plus source-normalizer cancellation. The w_a w_b mixture is derived explicitly in the note."
+    },
+    {
+      "id": "ADC",
+      "arxiv": "1912.07973v4",
+      "title": "Marginal triviality of the scaling limits of critical 4D Ising and phi_4^4 models",
+      "authors": [
+        "Michael Aizenman",
+        "Hugo Duminil-Copin"
+      ],
+      "url": "https://arxiv.org/html/1912.07973v4",
+      "locator": "Section 3.1, finite switching identity (3.11); finite fourth-point Wick sign",
+      "used": "Physical two-sourced-current meeting equals the normalized fourth defect. No dimension-four limit result is used."
+    },
+    {
+      "id": "ADS",
+      "arxiv": "1311.1937v3",
+      "title": "Random Currents and Continuity of Ising Model’s Spontaneous Magnetization",
+      "authors": [
+        "Michael Aizenman",
+        "Hugo Duminil-Copin",
+        "Vladas Sidoravicius"
+      ],
+      "url": "https://arxiv.org/html/1311.1937v3",
+      "locator": "Theorem 1.2, Corollary 1.4, Appendix B",
+      "used": "Critical plus magnetization vanishes and the Gibbs state is unique for nearest-neighbour Z^3. Applies only to fixed sites when showing a boundary budget vanishes. No quantitative one-arm bound is claimed."
+    }
+  ],
+  "derived_in_note": [
+    "Monotone wired-cluster exploration from finite FK one-edge conditional odds and the domain Markov law.",
+    "Common unnormalized marked-source submeasure and normalization by the largest V.",
+    "Two-copy TV error and nonnegative local physical connection witness.",
+    "Induced cubic square-chain counterexample to carrying factor three to local components."
+  ],
+  "retained_alert": "CJN Theorem 1 coupling monotonicity remains conditional in the research registry. The above proofs do not depend on it."
+}

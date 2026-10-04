@@ -22,7 +22,7 @@ Read the [reassessment](../work/reassessment-2026-10-04.md) and [CJN-free curren
 
 ## Affected and reusable claims
 
-Selective source/dependency overlay plus an audited same-source current comparison, a cubic high-temperature obstruction to unrooted contact, and a finite rooted-connector certificate. The critical abundance problem remains open. Optimal cut allocation and unlisted historical proofs are not newly certified; all previous CJN-dependent qualifications remain unchanged.
+The existing source quarantine and concurrent FK cut-transfer claims are preserved. New finite marked-boundary coupling and local physical-witness bounds remove complete-cluster enclosure from a sufficient lower certificate. Only fixed-source boundary convergence is proved at exact criticality; no scale-uniform positive defect is established. The two prior numerical/exhaustion bundles remain explicit pending records, not implicit published inputs.
 
 | Claim | Current scope | Dependencies | Proof locators |
 |---|---|---|---|
@@ -62,6 +62,12 @@ Selective source/dependency overlay plus an audited same-source current comparis
 | | Exact erasure probability is a source-feasibility indicator times 2^(-restriction rank). Summing ALL minimal root-separating cuts gives a valid conditional connection minorant and correctly normalized FK source average. Typical critical cut control is NOT proved. | | |
 | FK_OVERLAP_OBSTRUCTION: Conditional FK overlap does not uniformly retain marked odd contact | Rechecked proof | FK_AFFINE | [fk-parity-cut-transfer.md](../work/fk-parity-cut-transfer.md) |
 | | Opposite cubic spanning combs have identical full marked FK vertex sets but same-source-averaged odd meeting and direct adjacency O_f(N^-2), including a fixed smooth interior source and a macroscopic separation mask. These conditioned supports may be rare; this does NOT refute an averaged critical estimate. A separate ladder checks the fixed-endpoint case. | | |
+| MARKED_BOUNDARY_COUPLING: Source-weighted FK common-part bound for marked local parity laws | Rechecked proof | CURRENT, FK_AFFINE | [boundary-local-witness.md](../work/boundary-local-witness.md) |
+| | The wired boundary source budget tau yields local marked TV at most tau and two-copy error 2tau-tau^2 for every boundary wiring or finite outer free extension. Source normalization and the wired boundary source mass are retained; no exponential edge-count factor or CJN7 input. | | |
+| LOCAL_PHYSICAL_WITNESS: Finite local physical meeting minus a certified boundary budget lower-bounds the infinite-state fourth defect | Rechecked proof | MARKED_BOUNDARY_COUPLING, CURRENT | [boundary-local-witness.md](../work/boundary-local-witness.md) |
+| | A nonnegative local reliability witness needs no complete rooted-cluster enclosure. The coefficient is ONE: a uniform induced cubic square-chain refutes carrying the old factor three to locally distinct cores. A separated-mark finite path certificate is positive; no positive margin uniform in critical source scale is proved. | | |
+| FIXED_SOURCE_BOUNDARY_CONTROL: The marked boundary error vanishes at exact criticality for fixed source and observed edges | Rechecked proof | MARKED_BOUNDARY_COUPLING, ADS_CONTINUITY | [boundary-local-witness.md](../work/boundary-local-witness.md) |
+| | A finite union of fixed wired one-arm events tends to zero. The source or observed set cannot grow inside this argument without a new quantitative estimate. It does not replace the missing critical lower witness. | | |
 
 ## Route decisions
 
@@ -75,17 +81,17 @@ Exit/reopen rule: A repaired proof must remove CJN7 rather than hide it in an in
 
 ### R2 — Native current geometry / positive fourth defect (active)
 
-Targets: O3. Entry: [fk-parity-cut-transfer.md](../work/fk-parity-cut-transfer.md), [rooted-parity-corridors.md](../work/rooted-parity-corridors.md), [parity-core-source-comparison.md](../work/parity-core-source-comparison.md).
+Targets: O3. Entry: [boundary-local-witness.md](../work/boundary-local-witness.md), [fk-parity-cut-transfer.md](../work/fk-parity-cut-transfer.md), [rooted-parity-corridors.md](../work/rooted-parity-corridors.md).
 
-The attempted SUPPORT-UNIFORM transfer from overlapping macroscopic FK marked clusters is refuted by source-averaged opposite cubic comb supports, even with a fixed smooth source and separated marks. The exact cut-rank formula identifies the missing parity-feasibility and separator structure. No critical meeting bound is obtained. Continue only toward a scale-specific estimate under the actual source-biased critical law (native marked contact or compatible-cut geometry), not another generic cut formula or automatic sampler expansion. The earlier numerical package remains preserved but unpublished; see its explicit record.
+A local physical connection witness now bypasses complete odd-cluster enclosure; an explicit source-weighted wired-FK budget replaces exponential Fourier amplification. Seek an ACTUAL compatible-scale positive margin A_(Lambda,F)-[2tau-tau^2] for a fixed dilated smooth source at exact beta_c, or reject a specific quantitative proposal. No such critical margin is proved. The old factor three cannot be attached to merely local disconnection. Preserve the parallel FK-overlap obstruction and the still-pending numerical/exhaustion archives.
 
-Exit/reopen rule: A positive bound must retain the original source bias and outer-free-volume order. Rare conditioned supports disprove a uniform lemma, not an averaged critical theorem. After this targeted rejection, another auxiliary-only batch triggers comparison with the distinct O1/O2/O5 route; no original obligation is marked complete.
+Exit/reopen rule: The current batch removes an over-demand but remains auxiliary to O3. Do not continue with another generic boundary constant or qualitative fixed-source limit. A next successful R2 step must control a source-scale witness or its boundary error on the prescribed lattice. The two-auxiliary review trigger has activated the distinct bounded R3 challenger.
 
-### R3 — Scale normalization, uniqueness and conformal covariance (separate_open)
+### R3 — Scale normalization, uniqueness and conformal covariance (challenger)
 
 Targets: O1, O2, O4, O5. Entry: [problem.md](../input/problem.md), [README.md](../../critical-3d-ising-conformal-limit/README.md), [selected-bubble-source-scales.md](../work/selected-bubble-source-scales.md).
 
-Before a new claim, reconstruct the inherited theorem dependency from its original proof and source warnings. Track pure-power normalization, full uniqueness and special conformal covariance separately from non-Gaussianity.
+Bounded challenger activated after the auxiliary-only route review: inspect the inherited scale-flow normalization and cocycle obstruction before any further generic contact/coupling extension. Identify one precise route to O1 or O2 and verify its actual source dependencies; no inherited theorem is promoted by this scheduling decision.
 
 Exit/reopen rule: An implication or an inherited tangent theorem must not be relabeled as a fixed-power, full-sequence construction.
 

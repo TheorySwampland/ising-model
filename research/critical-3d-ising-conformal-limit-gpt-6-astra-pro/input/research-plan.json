@@ -87,6 +87,15 @@
         "input/sources/fk-parity-cut-transfer.json"
       ],
       "note": "Only the fixed-source coupling and finite affine counting; no support-uniform or critical FK-to-parity lower estimate is an external input."
+    },
+    {
+      "id": "ADS_CONTINUITY",
+      "status": "established_input",
+      "statement": "Critical plus magnetization vanishes for nearest-neighbour Z^3 (ADS)",
+      "evidence": [
+        "input/sources/boundary-local-witness.json"
+      ],
+      "note": "Only fixed-site convergence of plus-boundary magnetization as the boundary recedes. No uniform one-arm rate, no non-Gaussianity, and no scale-uniform geometry are inferred."
     }
   ],
   "claims": [
@@ -323,6 +332,45 @@
         "work/fk-parity-cut-transfer.md"
       ],
       "note": "Opposite cubic spanning combs have identical full marked FK vertex sets but same-source-averaged odd meeting and direct adjacency O_f(N^-2), including a fixed smooth interior source and a macroscopic separation mask. These conditioned supports may be rare; this does NOT refute an averaged critical estimate. A separate ladder checks the fixed-endpoint case."
+    },
+    {
+      "id": "MARKED_BOUNDARY_COUPLING",
+      "title": "Source-weighted FK common-part bound for marked local parity laws",
+      "status": "rechecked",
+      "requires": [
+        "CURRENT",
+        "FK_AFFINE"
+      ],
+      "proofs": [
+        "work/boundary-local-witness.md"
+      ],
+      "note": "The wired boundary source budget tau yields local marked TV at most tau and two-copy error 2tau-tau^2 for every boundary wiring or finite outer free extension. Source normalization and the wired boundary source mass are retained; no exponential edge-count factor or CJN7 input."
+    },
+    {
+      "id": "LOCAL_PHYSICAL_WITNESS",
+      "title": "Finite local physical meeting minus a certified boundary budget lower-bounds the infinite-state fourth defect",
+      "status": "rechecked",
+      "requires": [
+        "MARKED_BOUNDARY_COUPLING",
+        "CURRENT"
+      ],
+      "proofs": [
+        "work/boundary-local-witness.md"
+      ],
+      "note": "A nonnegative local reliability witness needs no complete rooted-cluster enclosure. The coefficient is ONE: a uniform induced cubic square-chain refutes carrying the old factor three to locally distinct cores. A separated-mark finite path certificate is positive; no positive margin uniform in critical source scale is proved."
+    },
+    {
+      "id": "FIXED_SOURCE_BOUNDARY_CONTROL",
+      "title": "The marked boundary error vanishes at exact criticality for fixed source and observed edges",
+      "status": "rechecked",
+      "requires": [
+        "MARKED_BOUNDARY_COUPLING",
+        "ADS_CONTINUITY"
+      ],
+      "proofs": [
+        "work/boundary-local-witness.md"
+      ],
+      "note": "A finite union of fixed wired one-arm events tends to zero. The source or observed set cannot grow inside this argument without a new quantitative estimate. It does not replace the missing critical lower witness."
     }
   ],
   "routes": [
@@ -348,17 +396,17 @@
         "O3"
       ],
       "entry": [
+        "work/boundary-local-witness.md",
         "work/fk-parity-cut-transfer.md",
-        "work/rooted-parity-corridors.md",
-        "work/parity-core-source-comparison.md"
+        "work/rooted-parity-corridors.md"
       ],
-      "next": "The attempted SUPPORT-UNIFORM transfer from overlapping macroscopic FK marked clusters is refuted by source-averaged opposite cubic comb supports, even with a fixed smooth source and separated marks. The exact cut-rank formula identifies the missing parity-feasibility and separator structure. No critical meeting bound is obtained. Continue only toward a scale-specific estimate under the actual source-biased critical law (native marked contact or compatible-cut geometry), not another generic cut formula or automatic sampler expansion. The earlier numerical package remains preserved but unpublished; see its explicit record.",
-      "exit": "A positive bound must retain the original source bias and outer-free-volume order. Rare conditioned supports disprove a uniform lemma, not an averaged critical theorem. After this targeted rejection, another auxiliary-only batch triggers comparison with the distinct O1/O2/O5 route; no original obligation is marked complete."
+      "next": "A local physical connection witness now bypasses complete odd-cluster enclosure; an explicit source-weighted wired-FK budget replaces exponential Fourier amplification. Seek an ACTUAL compatible-scale positive margin A_(Lambda,F)-[2tau-tau^2] for a fixed dilated smooth source at exact beta_c, or reject a specific quantitative proposal. No such critical margin is proved. The old factor three cannot be attached to merely local disconnection. Preserve the parallel FK-overlap obstruction and the still-pending numerical/exhaustion archives.",
+      "exit": "The current batch removes an over-demand but remains auxiliary to O3. Do not continue with another generic boundary constant or qualitative fixed-source limit. A next successful R2 step must control a source-scale witness or its boundary error on the prescribed lattice. The two-auxiliary review trigger has activated the distinct bounded R3 challenger."
     },
     {
       "id": "R3",
       "name": "Scale normalization, uniqueness and conformal covariance",
-      "state": "separate_open",
+      "state": "challenger",
       "targets": [
         "O1",
         "O2",
@@ -370,7 +418,7 @@
         "../critical-3d-ising-conformal-limit/README.md",
         "work/selected-bubble-source-scales.md"
       ],
-      "next": "Before a new claim, reconstruct the inherited theorem dependency from its original proof and source warnings. Track pure-power normalization, full uniqueness and special conformal covariance separately from non-Gaussianity.",
+      "next": "Bounded challenger activated after the auxiliary-only route review: inspect the inherited scale-flow normalization and cocycle obstruction before any further generic contact/coupling extension. Identify one precise route to O1 or O2 and verify its actual source dependencies; no inherited theorem is promoted by this scheduling decision.",
       "exit": "An implication or an inherited tangent theorem must not be relabeled as a fixed-power, full-sequence construction."
     },
     {
@@ -413,7 +461,7 @@
     "Update an existing route record for small steps. Do not add a separate continuation, review and ledger for every lemma by default.",
     "A reproducible finite check validates that check, not a universal external theorem. Distinguish self-review, external source checking and an actually independent proof review."
   ],
-  "coverage": "Selective source/dependency overlay plus an audited same-source current comparison, a cubic high-temperature obstruction to unrooted contact, and a finite rooted-connector certificate. The critical abundance problem remains open. Optimal cut allocation and unlisted historical proofs are not newly certified; all previous CJN-dependent qualifications remain unchanged.",
+  "coverage": "The existing source quarantine and concurrent FK cut-transfer claims are preserved. New finite marked-boundary coupling and local physical-witness bounds remove complete-cluster enclosure from a sufficient lower certificate. Only fixed-source boundary convergence is proved at exact criticality; no scale-uniform positive defect is established. The two prior numerical/exhaustion bundles remain explicit pending records, not implicit published inputs.",
   "managed_files": [
     "ENTRY.md",
     "README.md",
@@ -436,6 +484,11 @@
     "checks/check_fk_parity_cut_transfer.py",
     "input/sources/fk-parity-cut-transfer.json",
     "output/fk-parity-cut-transfer-checks.json",
-    "input/pending-rooted-contact-package.json"
+    "input/pending-rooted-contact-package.json",
+    "work/boundary-local-witness.md",
+    "checks/check_boundary_local_witness.py",
+    "input/sources/boundary-local-witness.json",
+    "output/boundary-local-witness-checks.json",
+    "input/pending-rooted-exhaustion-package.json"
   ]
 }
