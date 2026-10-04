@@ -1,0 +1,92 @@
+{
+  "research_date": "2026-10-04",
+  "starting_main": "d5b6dd624e1318a198d956be065c033e3c2d8382",
+  "scope": "Inputs for the all-zero magnetic-saturation inequality and a mesoscopically separated, scale-dependent physical meeting lower bound in the specified critical infinite-volume free state. No critical non-Gaussian scaling limit or literature-priority claim.",
+  "primary_sources_checked": [
+    {
+      "authors": "Charles M. Newman and Wei Wu",
+      "title": "Lee-Yang Property and Gaussian Multiplicative chaos",
+      "arxiv_version": "1708.08820v3",
+      "url": "https://arxiv.org/html/1708.08820v3",
+      "locator": "Section 1 opening paragraph; Section 3, Definition 6, Theorem 7 and Proposition 13",
+      "used": "Nonnegative weighted zero-field ferromagnetic Ising spin sums have only imaginary mgf zeros; the Lee--Yang product has summable inverse-square zeros and a possible nonnegative Gaussian factor.",
+      "local_proof": "Fixed-support free-box convergence and Hurwitz are proved directly; boundedness excludes the Gaussian factor. Paired exponential-type Hadamard factorization is also reconstructed.",
+      "not_used": "No Gaussian multiplicative-chaos conclusion or scale-uniform Ising defect theorem is imported."
+    },
+    {
+      "authors": "Noam Borgnia, Jui-Hui Chung and Jacob Shapiro",
+      "title": "Comparing the Lee--Yang gap with the mass gap in the sub-critical planar Ising model",
+      "arxiv_version": "2609.25348v1",
+      "url": "https://arxiv.org/html/2609.25348v1",
+      "locator": "Section 2, equation (2.1) and its following logarithmic derivative",
+      "used": "Independent check of paired order-one Hadamard factorization and the real response as a positive sum over all zero pairs.",
+      "convention": "The source uses exp(beta h M); this batch uses exp(h M), so beta is not retained inside the dimensionless source parameter.",
+      "not_used": "No planar magnetic exponent, critical three-dimensional bound, or disputed coupling-monotonicity result. Appendix A source quarantine is not changed."
+    },
+    {
+      "authors": "Michael Aizenman",
+      "title": "A geometric perspective on the scaling limits of critical Ising and phi^4_d models",
+      "arxiv": "2112.04248",
+      "url": "https://arxiv.org/html/2112.04248",
+      "locator": "Theorem 5.4, equation (5.13)",
+      "used": "The exact two-sourced-current physical union connection formula for the fourth cumulant. Permuting the three pairings yields the minimum-pairing upper bound.",
+      "local_proof": "Repeated labels, zero denominators in disconnected finite graphs, the unchanged source denominator, and the six-pair collision budget are specified in the note.",
+      "not_used": "No reverse bound from intersections of sourced-plus-sourceless augmented clusters; no critical scale-uniform lower meeting theorem."
+    },
+    {
+      "authors": "Michael Aizenman and Hugo Duminil-Copin",
+      "title": "Marginal triviality of the scaling limits of critical 4D Ising and phi^4_4 models",
+      "arxiv_version": "1912.07973v4",
+      "url": "https://arxiv.org/html/1912.07973v4",
+      "locator": "Theorem 5.6, equation (5.24), and its explicit beta <= beta_c, d > 2 scope",
+      "used": "Sliding-scale susceptibility bound chi_L/L^2 <= (C/beta) chi_l/l^2. Fixed-ratio comparison, smooth-source variance comparability, a source-marginal bound and chi_N <= C N^2 follow as written.",
+      "not_used": "No four-dimensional triviality theorem, assumed eta, selected-scale hypothesis, or pointwise lower power law."
+    },
+    {
+      "authors": "Hugo Duminil-Copin and Romain Panis",
+      "title": "New lower bounds for the (near) critical Ising and phi^4 models two-point functions",
+      "arxiv_version": "2404.05700v2",
+      "url": "https://arxiv.org/html/2404.05700v2",
+      "locator": "Theorem 1.8, divergence of the critical bubble for d=3,4",
+      "used": "Only chi_N -> infinity in dimension three, since 0 <= G^2 <= G.",
+      "not_used": "No existence of eta, no matched magnetic exponent, and no non-Gaussianity inference from bubble divergence."
+    }
+  ],
+  "read_only_predecessor_inputs": [
+    {
+      "path": "../critical-3d-ising-conformal-limit/work/lee-yang-route.md",
+      "git_blob": "a0bc902f8d873a57e828254676ca3b4edf3f3c60",
+      "use": "Inherited response/first-zero/fourth-defect equivalences and the earlier R <= 2 W/sqrt(V), K >= 12/R^4 bounds. The new comparison is only against the combination of these two bounds."
+    },
+    {
+      "path": "../critical-3d-ising-conformal-limit/work/local-lee-yang-response.md",
+      "git_blob": "bc0b49c9bae37464bab9ce40a2b45bfe0979f885",
+      "use": "Read for existing spatial zero-response results and their support-dependent constants. The open full covariance comparison is not used."
+    },
+    {
+      "path": "../critical-3d-ising-conformal-limit/work/source-weight-zero-comparison.md",
+      "git_blob": "9d3c73581f8353047f93e81fc516665cca420c7c",
+      "use": "Read for source ordering and centered normalization budgets; no new proof of a summable geometric drift is claimed."
+    },
+    {
+      "path": "../critical-3d-ising-conformal-limit/work/first-zero-covariance-cone.md",
+      "use": "Its general-graph covariance-cone question remains unproved. Exploratory finite tests are not an accepted dependency."
+    },
+    {
+      "path": "../critical-3d-ising-conformal-limit/work/non-gaussian-route.md",
+      "use": "Read for the correct same-source physical meeting and wrong-direction augmented-current comparison; the finite identity is independently sourced above."
+    }
+  ],
+  "new_deductions": [
+    "All-zero Cauchy--Schwarz gives m(h) >= h V/(1 + D h^2/(6 V)); bounded saturation gives delta >= 3 V/(4 W^2).",
+    "The original source marginal p_x=w_x(Gw)_x/V and the crossed pairing give delta - delta_sep(r) <= 6 sum_(|x-y|<=r) p_x p_y.",
+    "At exact criticality, fixed smooth source shapes obey delta_sep(floor(alpha_f chi_N^(1/3))) >= c_f chi_N/N^3 for all sufficiently large N in the infinite free state."
+  ],
+  "limits": [
+    "The lower certificate decays, so it does not prove a positive limiting fourth cumulant.",
+    "Source marks are separated at a diverging lattice distance but not a fixed continuum distance.",
+    "Outer free-box exhaustion is taken at fixed source; no fixed aspect-ratio box or geometric meeting-location bound is supplied.",
+    "Existing CJN source quarantine, old unit files, proof/check/report bytes, and all complete original open obligations are preserved.",
+    "Sources were checked through their HTML text, not by claiming a successful reread of the timed-out Newman 1975 PDF. No independent-agent or proof-assistant review is claimed."
+  ]
+}

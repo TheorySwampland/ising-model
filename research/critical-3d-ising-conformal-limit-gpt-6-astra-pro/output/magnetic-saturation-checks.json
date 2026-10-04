@@ -1,0 +1,62 @@
+{
+  "all_exact_checks_passed": true,
+  "arithmetic": "Integer and rational arithmetic only. Logarithms occur only through rigorous positive-series rational enclosures.",
+  "counts": {
+    "direct_moment_contractions": 90,
+    "exact_four_point_pairing_checks": 9929,
+    "finite_graph_models": 30,
+    "independent_path_transfer_checks": 1,
+    "rational_zero_list_response_checks": 360,
+    "real_tilt_checks_with_rational_log_enclosures": 180,
+    "separation_budget_checks": 270,
+    "source_saturation_bounds": 90
+  },
+  "examples": [
+    {
+      "V": "27425594/435625",
+      "delta": "4364373259531/4385791290104",
+      "model": "box-(2, 2, 2)-t-3/4",
+      "saturation_lower": "41138391/55760000"
+    },
+    {
+      "V": "4",
+      "delta": "1/4",
+      "model": "independent-four-sites",
+      "saturation_lower": "3/16"
+    }
+  ],
+  "negative_controls_rejected": [
+    "bounded symmetric zero-defect variable without Lee--Yang",
+    "factor 12 substituted for factor 6 in the response denominator",
+    "decaying independent-spin lower bound promoted to scale-uniform positivity"
+  ],
+  "nonvacuous_path": {
+    "V_enclosure": {
+      "lower": "18872320987233/5000000000",
+      "upper": "37744641974467/10000000000"
+    },
+    "collision_budget_B_enclosure": {
+      "lower": "767910913/10000000000",
+      "upper": "383955457/5000000000"
+    },
+    "delta_enclosure": {
+      "lower": "9666337993/10000000000",
+      "upper": "4833168997/5000000000"
+    },
+    "excluded_lattice_distance": 2,
+    "positive_lower_certificate_enclosure": {
+      "lower": "2303784877/10000000000",
+      "upper": "1151892439/5000000000"
+    },
+    "scope": "Finite induced one-dimensional path at the stated noncritical coupling; not critical cubic-box data.",
+    "separated_defect_enclosure": {
+      "lower": "5771630547/10000000000",
+      "upper": "1442907637/2500000000"
+    },
+    "tanh_J": "255/256",
+    "vertices": 64
+  },
+  "proof_sha256": "972feecdfa611ae9a0730aa8084a66c954e9703e8d5a4d536157ee6b3db89fb2",
+  "scope": "Listed finite arithmetic and source-normalization checks only. General Lee--Yang, current, and critical infinite-state conclusions rest on the written proof and cited primary inputs. No critical-temperature simulation, all-history audit, independent-agent or proof-assistant certification.",
+  "script_sha256": "bed26579a25c21b5f46da47f4f1d8fbfe9750e78250d632cf7ca73b0d29baaa4"
+}
