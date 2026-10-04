@@ -1,0 +1,160 @@
+{
+  "all_exact_checks_passed": true,
+  "arithmetic": "Integer spin weights, rational posterior tables, exact rational matrix inverses/determinants, and symbolic Gaussian identity; no numerical critical simulation.",
+  "counts": {
+    "all_transcript_tables": 1023,
+    "direct_marked_likelihood_equalities": 4092,
+    "exact_marked_determinant_bounds": 72,
+    "full_degree_isometries": 36,
+    "gaussian_likelihood_threshold_identity": 1,
+    "geometric_tail_bounds": 144,
+    "independent_gaussian_pairing_comparisons": 72,
+    "invalid_gaussian_thresholds_rejected": 3,
+    "inverse_likelihood_guards": 1023,
+    "marked_gaussian_variance_bounds": 18,
+    "models": 9,
+    "projection_and_tower_identities": 36,
+    "uv_and_renormalization_guards": 24
+  },
+  "examples": [
+    {
+      "full_explained_variance": "1/3",
+      "linear_explained_variance": "1/3",
+      "name": "one-spin",
+      "nonlinear_excess": "0",
+      "observed_sites": 1,
+      "p": "1/3",
+      "source_variance": "1",
+      "wrong_fair_sign_average": "1/3"
+    },
+    {
+      "full_explained_variance": "4/3",
+      "linear_explained_variance": "9/7",
+      "name": "edge-half",
+      "nonlinear_excess": "1/21",
+      "observed_sites": 2,
+      "p": "1/3",
+      "source_variance": "3",
+      "wrong_fair_sign_average": "11/9"
+    },
+    {
+      "full_explained_variance": "1/3",
+      "linear_explained_variance": "1/3",
+      "name": "edge-hidden-source",
+      "nonlinear_excess": "0",
+      "observed_sites": 1,
+      "p": "1/3",
+      "source_variance": "4",
+      "wrong_fair_sign_average": "1/3"
+    },
+    {
+      "full_explained_variance": "7635/4096",
+      "linear_explained_variance": "14437/8094",
+      "name": "edge-strong",
+      "nonlinear_excess": "1331869/16576512",
+      "observed_sites": 2,
+      "p": "1/8",
+      "source_variance": "17/2",
+      "wrong_fair_sign_average": "7411/4096"
+    },
+    {
+      "full_explained_variance": "82188755/38817792",
+      "linear_explained_variance": "687436/329949",
+      "name": "four-chain",
+      "nonlinear_excess": "48149984687/1423099072512",
+      "observed_sites": 4,
+      "p": "1/8",
+      "source_variance": "299/27",
+      "wrong_fair_sign_average": "127462729/63078912"
+    },
+    {
+      "full_explained_variance": "66733/31212",
+      "linear_explained_variance": "2025/986",
+      "name": "square",
+      "nonlinear_excess": "76307/905148",
+      "observed_sites": 4,
+      "p": "1/12",
+      "source_variance": "180/17",
+      "wrong_fair_sign_average": "10612886/5267025"
+    },
+    {
+      "full_explained_variance": "77/72",
+      "linear_explained_variance": "77/72",
+      "name": "zero-and-disconnected",
+      "nonlinear_excess": "0",
+      "observed_sites": 3,
+      "p": "1/8",
+      "source_variance": "10",
+      "wrong_fair_sign_average": "77/72"
+    },
+    {
+      "full_explained_variance": "351506579202842854339391/152632463072671006064640",
+      "linear_explained_variance": "257555235328/113183166239",
+      "name": "six-grid",
+      "nonlinear_excess": "3310053445059663997116669226703/120807170919036022497688995102720",
+      "observed_sites": 6,
+      "p": "1/24",
+      "source_variance": "832/33",
+      "wrong_fair_sign_average": "24106331036598432274517823016350181/10817556660530800696223411491307520"
+    },
+    {
+      "full_explained_variance": "60063579901/26940211200",
+      "linear_explained_variance": "266228636/120737925",
+      "name": "cube-hidden-source",
+      "nonlinear_excess": "16866946876301/688403216793600",
+      "observed_sites": 4,
+      "p": "1/16",
+      "source_variance": "15523/675",
+      "wrong_fair_sign_average": "789173703121/364590858240"
+    }
+  ],
+  "negative_controls_rejected": [
+    "fair-sign reference average substituted for the physical likelihood-weighted prediction",
+    "finite linear predictor asserted equal to the full posterior at finite graph size",
+    "plane Coulomb restriction assumed square integrable",
+    "trace-class determinant used without quadratic renormalization",
+    "non-strict or absent Gaussian likelihood L2 threshold"
+  ],
+  "proof_sha256": "4a899559d299794fa780f767fafa0e8fe6056b39a3681208611078294c932e04",
+  "scope": "Finite likelihood, all-degree, denominator, determinant, source, and scaling guards only. The asymptotic theorem rests on the written proof and its explicit Hilbert-Schmidt/small-defect hypotheses. No Gaussian critical branch, positive critical fourth defect, full-history audit, independent-agent or formal certification.",
+  "script_sha256": "0a0328f4ea04abf0d80996a6be1f77baebf99dc824b43f09852887a702361644",
+  "sympy_version": "1.14.0",
+  "ultraviolet_examples": [
+    {
+      "harmonic_trace": "3/2",
+      "n": 2,
+      "plane_shell_sum": "12",
+      "square_sum": "5/4"
+    },
+    {
+      "harmonic_trace": "25/12",
+      "n": 4,
+      "plane_shell_sum": "50/3",
+      "square_sum": "205/144"
+    },
+    {
+      "harmonic_trace": "761/280",
+      "n": 8,
+      "plane_shell_sum": "761/35",
+      "square_sum": "1077749/705600"
+    },
+    {
+      "harmonic_trace": "2436559/720720",
+      "n": 16,
+      "plane_shell_sum": "2436559/90090",
+      "square_sum": "822968714749/519437318400"
+    },
+    {
+      "harmonic_trace": "586061125622639/144403552893600",
+      "n": 32,
+      "plane_shell_sum": "586061125622639/18050444111700",
+      "square_sum": "33659238975573797429256624061/20852386088294732932920960000"
+    },
+    {
+      "harmonic_trace": "623171679694215690971693339/131362987122535807501262400",
+      "n": 64,
+      "plane_shell_sum": "623171679694215690971693339/16420373390316975937657800",
+      "square_sum": "41409901935572392721815151397221689468404267553321859/25413727004476294175336659010085214676345183380992000"
+    }
+  ]
+}

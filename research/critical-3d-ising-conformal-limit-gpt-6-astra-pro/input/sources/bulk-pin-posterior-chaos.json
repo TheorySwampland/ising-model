@@ -1,0 +1,70 @@
+{
+  "checked_on": "2026-10-04",
+  "starting_main": "b215e1914a2d429739dac8ee213d97b37c4ce7b1",
+  "purpose": "Native independent bulk spin transcripts, all-degree likelihood control, and conditional Gaussian-branch posterior transfer.",
+  "primary_inputs": [
+    {
+      "id": "ISING_WICK_HIERARCHY",
+      "title": "A geometric perspective on the scaling limits of critical Ising and phi^4_d models",
+      "author": "Michael Aizenman",
+      "version": "arXiv:2112.04248v3",
+      "url": "https://arxiv.org/html/2112.04248v3",
+      "locator": "Proposition 7.2, equation (7.1); Wick functional (2.9)",
+      "used": "Finite zero-field ferromagnetic Wick domination and the fourth-defect control of fixed higher moments. Source contractions and free-box limits are written in Section 3. No dimension-four limiting theorem or cumulant coupling monotonicity."
+    }
+  ],
+  "method_provenance_not_black_box_inputs": [
+    {
+      "title": "Polynomial chaos and scaling limits of disordered systems",
+      "authors": [
+        "Francesco Caravenna",
+        "Rongfeng Sun",
+        "Nikos Zygouras"
+      ],
+      "version": "arXiv:1312.3357v3",
+      "url": "https://arxiv.org/html/1312.3357v3",
+      "locator": "Theorem 2.3 and Section 5",
+      "boundary": "General polynomial-chaos/Wiener-chaos methodology. Its uniformly integrable squared-noise premise is not asserted for rare pins; the present proof separately uses disjoint-cell CLTs and exact L2 isometry."
+    },
+    {
+      "title": "Sparse reconstruction in spin systems II: Ising and other factor of IID measures",
+      "authors": [
+        "Pal Galicza",
+        "Gabor Pete"
+      ],
+      "version": "arXiv:2406.09232v2",
+      "url": "https://arxiv.org/abs/2406.09232v2",
+      "published_url": "https://link.springer.com/article/10.1007/s00440-025-01395-4",
+      "boundary": "Sparse reconstruction is established prior work. No claim to first prove sparse reconstruction; the present target is full-transcript posterior transfer under the stated Gaussian-branch hypotheses."
+    }
+  ],
+  "read_only_predecessor_locators": [
+    {
+      "path": "../critical-3d-ising-conformal-limit/work/coulomb-sampling-channel.md",
+      "git_blob": "5f7dc5a7cf5f0fa34186f5be059b8e2b651f770f",
+      "role": "Prior actual-spin plane sampling limit and explicit unproved full-microscopic sufficiency; not a proof input here."
+    },
+    {
+      "path": "work/overlap-operator-tangent.md",
+      "git_blob": "829cbf7f8539a065f8c51f605977fbe8770daaba",
+      "role": "Existing selected envelope and ultraviolet distinction. Only envelope-implies-Hilbert-Schmidt statement is reconstructed; existence of a Gaussian selected branch is not proved."
+    },
+    {
+      "path": "work/field-curvature-and-pinning-budget.md",
+      "git_blob": "1c06cf5a322504c112bee72d8ba7b49f111b95ee",
+      "role": "Motivation and regime separation from deterministic magnetic fields, not a proof dependency."
+    }
+  ],
+  "explicit_unproved_critical_premises": [
+    "Strong L2 local convergence of the normalized two-point kernels including diagonal cells.",
+    "Vanishing fourth defect for a positive envelope covering observation region and source."
+  ],
+  "strength_restriction": "p_N chi_N -> alpha>0 with alpha ||K_D||<1.",
+  "not_claimed": [
+    "Non-Gaussianity or Gaussianity of the actual full critical scaling limit.",
+    "Any new proof that all critical scales satisfy the selected-envelope input.",
+    "Plane or replica-overlap full-information transfer.",
+    "Adaptive-mask equivalence, total-variation equivalence of experiments, or arbitrary-strength alpha.",
+    "Independent-agent, formal, or literature-priority certification."
+  ]
+}
