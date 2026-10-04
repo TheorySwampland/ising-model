@@ -16,13 +16,13 @@ Read the [reassessment](../work/reassessment-2026-10-04.md) and [CJN-free curren
 |---|---|---|---|
 | O1 | A fixed pure power and one normalization constant, with 1/2 < Delta_sigma < 1 | open | Selected scales and chi_N normalization do not prove regular variation, remove slow factors, or establish the strict exponent. |
 | O2 | Full S′(R^3) convergence without subsequences and all Schwartz mixed moments | open | Tightness, nonzero normalized tangents and along-subsequence Schwartz moment convergence are rechecked; a unique full limit at the prescribed normalization remains unproved. |
-| O3 | Non-Gaussianity of the specified limiting field | open | Fixed-continuum-separated lower certificates are quantitative but decay. Field-curvature and deterministic pin-budget theorems constrain amplification; no scale-uniform positive fourth defect on the prescribed critical lattice is proved. |
+| O3 | Non-Gaussianity of the specified limiting field | open | Fixed-continuum-separated lower certificates still decay. A dilute high-budget positive-field covariance response is now proved at all scales, but it is Gaussian-compatible and has no transfer to a scale-uniform original fourth defect. |
 | O4 | All required OS axioms, Euclidean invariance and clustering for the final field | open | Every susceptibility/fixed-smear normalized tangent now has a separate direct Euclidean-symmetry and all-plane reflection-positivity proof. The specified fixed-power full limiting field and the full target conjunction are still missing. |
 | O5 | Smooth separated n-point functions, normalized S2 and covariance under every permitted Moebius map | open | Separated analytic moment representatives are rechecked for normalized tangents. No special conformal covariance or full hierarchy for the prescribed fixed-power final field has been established. |
 
 ## Affected and reusable claims
 
-The two already published magnetic-saturation and pinned-GHS evidence batches are now incorporated in the live registry and catalogue; input/pending-pinned-ghs-overlay.json is retained as a historical publication record, not the current synchronization state. Their all-scale/selected-scale separated lower certificates still decay. The present DSS Hessian and ghost-spin deductions prove fixed-pair fourth-slice positivity, matrix GHS, one-site central-cumulant transport, and a deterministic magnetic pinning budget; an exact two-site example rules out naive iteration. These results constrain one amplification proposal but do not complete O3 or any other original obligation. The earlier tangent-symmetry result, native-current evidence and CJN quarantine remain preserved.
+The preceding magnetic and pinning evidence remains preserved. A second Schur pivot now gives a finite-field precision bound and all-plus conditional covariance domination by a Gaussian Schur complement. Sparse-grid packing yields an actual all-scale critical variance response at order N^3/chi_N positive field sites. A pair-Ising star calibration shows that this response alone is compatible with a Gaussian unperturbed normalized source. No original obligation is completed, and no deleted-domain or mixed-sign pin extension is made. After these pinning batches, the next bounded investigation returns to native scale normalization and uniqueness.
 
 | Claim | Current scope | Dependencies | Proof locators |
 |---|---|---|---|
@@ -114,6 +114,14 @@ The two already published magnetic-saturation and pinned-GHS evidence batches ar
 | | For positive w, 2F_x^3<=D_x<=F_x sqrt(2D), F_x^4<=D/2, and F_x D_x<=D. The exact one-site field polynomial yields L(tanh^2 h)D<=D_h<=D and abs(D_h)<=D, with the small-field lower factor sharp. A two-spin, two-distinct-field example refutes multiplying these factors after zero-field symmetry is lost. | | |
 | MAGNETIC_PINNING_BUDGET: A defect-controlled deterministic pin budget cannot create a new limiting marginal | Rechecked proof | SINGLE_SITE_DEFECT_TRANSPORT, DSS_ARBITRARY_FIELDS | [field-curvature-and-pinning-budget.md](../work/field-curvature-and-pinning-budget.md) |
 | | For finite-support signed fields, W1(law_g(M/sqrt(V)),law_0(M/sqrt(V)))<=2 sum tanh(abs(g_i))F_i/sqrt(V)<=2 A(g) delta^(1/4). A uniform centered sub-Gaussian bound gives all-moment and entire-mgf stability when the sharper sum tends to zero. The bounds pass to local tilts of the specified infinite critical free state. No adaptive/current-dependent pinning or order-one response at larger budgets is inferred. | | |
+| SCHUR_FIELD_CURVATURE: Second matrix-GHS Schur pivot gives a rank-one curvature remainder | Rechecked proof | MATRIX_GHS | [schur-pinning-capacity.md](../work/schur-pinning-capacity.md) |
+| | For g>=0, -partial_b C_g - 2m_b/(1-m_b^2) C_g(.,b)C_g(b,.) is PSD, including the zero-magnetization limit and finite marginal restrictions. The DSS Hessian and ghost derivation are reconstructed; signed field increments are not covered. | | |
+| MAGNETIC_SCHUR_COMPARISON: Finite-field precision bound and Gaussian-Schur upper covariance under all-plus pins | Rechecked proof | SCHUR_FIELD_CURVATURE | [schur-pinning-capacity.md](../work/schur-pinning-capacity.md) |
+| | C_I(g)^(-1)>=G_I^(-1)+diag(sinh^2 g) for nonnegative fields supported in I. Complete all-plus pins give C_(I|S+)<=G_I-G_IS G_SS^(-1)G_SI, also from a nonnegative background via legitimate Schur iteration. These are finite marginal inverses, not an infinite covariance inverse or a free-deletion rule. Exact mixed-sign pin/field and deletion guards fix the domain. | | |
+| NATIVE_DILUTE_PIN_RESPONSE: Dilute positive fields remove an order-one variance fraction at every critical source scale | Rechecked proof | MAGNETIC_SCHUR_COMPARISON, ADC_BASIC_LATTICE, DCP_BUBBLE_DIVERGENCE | [schur-pinning-capacity.md](../work/schur-pinning-capacity.md) |
+| | For each fixed positive smooth source, a deterministic grid of spacing ceil(chi_N^(1/3)) and order N^3/chi_N sites in a plateau cube has uniformly bounded covariance row sums. A fixed h>0 at these sites gives Var_h(M_N)<=(1-eta_(f,h))V_N for all large N; hard plus pins also work. The source uses the original infinite critical free-state normalizer. This is a perturbed covariance response, not a lower bound on the original fourth defect. | | |
+| GAUSSIAN_PIN_CALIBRATION: Sparse all-plus pins can destroy variance while the original pair-Ising source tends to Gaussian | Rechecked proof | none | [schur-pinning-capacity.md](../work/schur-pinning-capacity.md) |
+| | Disjoint finite stars with a fixed positive coupling, growing leaf count and growing number of blocks give a direct uniformly bounded-block CLT; pinning their centers makes the variance ratio tend to zero and exactly saturates the Gaussian Schur loss. The graph has unbounded degree and is not the target cubic lattice. It rejects the inference from covariance suppression alone to non-Gaussianity. | | |
 
 ## Route decisions
 
@@ -125,19 +133,19 @@ The reassessment repair is complete and preserved. Maintain its source quarantin
 
 Exit/reopen rule: A repaired proof must remove CJN7 rather than hide it in an intermediate raw-defect comparison. Calibration must state the physical normalization and non-Gaussian comparison case.
 
-### R2 — Native current geometry / positive fourth defect (active)
+### R2 — Native current geometry / positive fourth defect (parked)
 
-Targets: O3. Entry: [field-curvature-and-pinning-budget.md](../work/field-curvature-and-pinning-budget.md), [pinned-ghs-macroscopic-defect.md](../work/pinned-ghs-macroscopic-defect.md), [boundary-local-witness.md](../work/boundary-local-witness.md).
+Targets: O3. Entry: [schur-pinning-capacity.md](../work/schur-pinning-capacity.md), [field-curvature-and-pinning-budget.md](../work/field-curvature-and-pinning-budget.md), [pinned-ghs-macroscopic-defect.md](../work/pinned-ghs-macroscopic-defect.md).
 
-The low-budget deterministic magnetic-pinning proposal is now controlled: A(g_N) delta_N^(1/4)->0 preserves the normalized marginal and all its fixed moments, and a two-site exact counterexample forbids multiplying zero-field one-site retention factors. The prior magnetic and macroscopically separated defect evidence is now reconciled in this registry. Seek ACTUAL critical scale information for a high-budget/distributed or current-dependent mechanism that makes the pinned remainder or physical meeting order one; do not ignore its source normalization or adaptive likelihood.
+A dilute deterministic grid with order N^3/chi_N sites and fixed positive fields now gives order-one connected-variance suppression on the actual critical lattice. Its Gaussian Schur contribution is exactly saturated by a Gaussian-limit pair-Ising calibration family. Preserve the native-current and boundary certificates; do not infer a fourth-defect lower bound from this high-budget response or from a rare all-plus conditional law.
 
-Exit/reopen rule: No constant critical lower defect has been obtained. Do not use another pinning constant, a larger finite matrix test, or a lower certificate substituted into an upper error bound as amplification. The independent bounded normalization/uniqueness challenger remains available after these auxiliary-route constraints.
+Exit/reopen rule: Reopen for a source-normalized non-Gaussian excess mechanism with a controlled likelihood or a direct native-current meeting lower estimate. Another pin constant, Gaussian conditioning comparison, or free-deletion substitution does not change O3.
 
-### R3 — Scale normalization, uniqueness and conformal covariance (challenger)
+### R3 — Scale normalization, uniqueness and conformal covariance (next)
 
 Targets: O1, O2, O4, O5. Entry: [problem.md](../input/problem.md), [axial-cone-tangent-rotation.md](../work/axial-cone-tangent-rotation.md), [README.md](../../critical-3d-ising-conformal-limit/README.md).
 
-Maintain the genuinely different bounded scale-normalization/uniqueness challenger: inspect a native covariance/shape contraction or a summable normalization error with audited sources. The current magnetic-budget result does not select a scaling exponent, a limiting amplitude, or a unique tangent. Do not reopen point-insertion refinements by default.
+After the bounded pinning investigation, return to the independent native scale-normalization/uniqueness route. Inspect an actual lattice covariance/shape contraction or a summable normalization error, with audited sources. The new high-budget covariance response does not select an exponent, amplitude, or unique tangent; do not reopen point-insertion or pinning refinements by default.
 
 Exit/reopen rule: Any next result must change the O1/O2 model-specific convergence or pure-power obstruction, or directly address special conformal covariance. All-tangent symmetry and full-sequence vanishing rotation defects must not be relabeled as a unique full field limit.
 

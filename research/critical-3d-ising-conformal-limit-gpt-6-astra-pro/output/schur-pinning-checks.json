@@ -1,0 +1,70 @@
+{
+  "all_exact_checks_passed": true,
+  "arithmetic": "Exact integer spin weights, rational covariances/inverses, and fraction-free Schur sign tests.",
+  "counts": {
+    "direct_ghost_second_schur": 26,
+    "finite_field_resolvent": 84,
+    "finite_models": 14,
+    "hard_plus_schur": 170,
+    "integer_shell_coefficients": 405,
+    "monotone_step_packing": 2106,
+    "pin_probability_and_sequential_checks": 170,
+    "positive_schur_pivots": 2243,
+    "precision_derivative": 186,
+    "repeated_label_pivot_rows": 186,
+    "source_energy_checks": 126,
+    "star_block_gaussian_guards": 20,
+    "strengthened_matrix_ghs": 186,
+    "uniform_block_bounds": 255,
+    "verified_rational_inverses": 582,
+    "woodbury_covariance": 42,
+    "zero_schur_rows": 1053
+  },
+  "mixed_sign_guards": {
+    "mixed_soft_false_upper": "15/17",
+    "mixed_soft_middle_variance": "1",
+    "path_gaussian_conditional_variance": "3/5",
+    "path_middle_opposite_pin_variance": "1",
+    "path_middle_plus_variance": "9/25"
+  },
+  "negative_controls_rejected": [
+    "all-plus conditioning comparison extended to mixed-sign pins",
+    "finite-field resolvent extended to mixed-sign fields",
+    "free vertex deletion identified with Gaussian conditioning"
+  ],
+  "proof_sha256": "3f48f1405e9450fa9230e698f97a18796828e4d1e1dfa616c8fd8e7c7ae1b84f",
+  "scope": "Listed finite algebra, pin/noise comparisons, and monotone shell packing only. The critical all-scale response is the written theorem using DSS, MMS and sliding-scale susceptibility; no critical simulation, original fourth-defect lower bound, all-history audit or independent/formal certification.",
+  "script_sha256": "bb541ffbaa47ee65c2a168a420be280ec361fd497de9519c55c50f28d2262873",
+  "star_calibration": [
+    {
+      "leaves_per_star": 1,
+      "pinned_variance_fraction": "1/4",
+      "schur_surplus": "0",
+      "single_star_variance": "3"
+    },
+    {
+      "leaves_per_star": 2,
+      "pinned_variance_fraction": "3/11",
+      "schur_surplus": "0",
+      "single_star_variance": "11/2"
+    },
+    {
+      "leaves_per_star": 3,
+      "pinned_variance_fraction": "9/34",
+      "schur_surplus": "0",
+      "single_star_variance": "17/2"
+    },
+    {
+      "leaves_per_star": 5,
+      "pinned_variance_fraction": "15/64",
+      "schur_surplus": "0",
+      "single_star_variance": "16"
+    },
+    {
+      "leaves_per_star": 7,
+      "pinned_variance_fraction": "7/34",
+      "schur_surplus": "0",
+      "single_star_variance": "51/2"
+    }
+  ]
+}

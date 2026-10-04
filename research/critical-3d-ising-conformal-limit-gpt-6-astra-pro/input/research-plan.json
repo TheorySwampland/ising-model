@@ -15,7 +15,7 @@
     },
     {
       "id": "O2",
-      "goal": "Full S′(R^3) convergence without subsequences and all Schwartz mixed moments",
+      "goal": "Full S\u2032(R^3) convergence without subsequences and all Schwartz mixed moments",
       "status": "open",
       "gap": "Tightness, nonzero normalized tangents and along-subsequence Schwartz moment convergence are rechecked; a unique full limit at the prescribed normalization remains unproved."
     },
@@ -23,7 +23,7 @@
       "id": "O3",
       "goal": "Non-Gaussianity of the specified limiting field",
       "status": "open",
-      "gap": "Fixed-continuum-separated lower certificates are quantitative but decay. Field-curvature and deterministic pin-budget theorems constrain amplification; no scale-uniform positive fourth defect on the prescribed critical lattice is proved."
+      "gap": "Fixed-continuum-separated lower certificates still decay. A dilute high-budget positive-field covariance response is now proved at all scales, but it is Gaussian-compatible and has no transfer to a scale-uniform original fourth defect."
     },
     {
       "id": "O4",
@@ -102,7 +102,8 @@
       "status": "established_input",
       "statement": "MMS, positive transverse lattice spectrum and the d>2 sliding-scale susceptibility bound",
       "evidence": [
-        "input/sources/axial-cone-tangent-rotation.json"
+        "input/sources/axial-cone-tangent-rotation.json",
+        "input/sources/schur-pinning-capacity.json"
       ],
       "note": "Primary Section 5 is checked in its stated dimension and beta ranges. The additive gradient bound is reconstructed; no 4D Gaussian theorem or disputed relative-gradient formula is imported."
     },
@@ -138,7 +139,8 @@
       "status": "established_input",
       "statement": "Critical bubble divergence in d=3, implying susceptibility divergence",
       "evidence": [
-        "input/sources/magnetic-saturation-mesoscopic-defect.json"
+        "input/sources/magnetic-saturation-mesoscopic-defect.json",
+        "input/sources/schur-pinning-capacity.json"
       ],
       "note": "Duminil-Copin--Panis Theorem 1.8 is used only to make chi_N and the mesoscopic separation tend to infinity; it does not establish a positive limiting fourth defect."
     },
@@ -175,7 +177,8 @@
       "statement": "Ding--Song--Sun Corollary 1.3 (1.4): arbitrary signed-field connected spin covariance is bounded by the same zero-field two-point function.",
       "evidence": [
         "input/sources/field-curvature-pinning.json",
-        "input/dss-binary-bochner-source.json"
+        "input/dss-binary-bochner-source.json",
+        "input/sources/schur-pinning-capacity.json"
       ],
       "note": "Primary finite-graph theorem checked at arXiv:2107.09243v3, including Section 3. Already used elsewhere in this project. Fixed-pair PSD and matrix GHS are separately proved deductions, not a claim that entrywise domination is itself Loewner domination."
     }
@@ -737,6 +740,54 @@
         "work/field-curvature-and-pinning-budget.md"
       ],
       "note": "For finite-support signed fields, W1(law_g(M/sqrt(V)),law_0(M/sqrt(V)))<=2 sum tanh(abs(g_i))F_i/sqrt(V)<=2 A(g) delta^(1/4). A uniform centered sub-Gaussian bound gives all-moment and entire-mgf stability when the sharper sum tends to zero. The bounds pass to local tilts of the specified infinite critical free state. No adaptive/current-dependent pinning or order-one response at larger budgets is inferred."
+    },
+    {
+      "id": "SCHUR_FIELD_CURVATURE",
+      "title": "Second matrix-GHS Schur pivot gives a rank-one curvature remainder",
+      "status": "rechecked",
+      "requires": [
+        "MATRIX_GHS"
+      ],
+      "proofs": [
+        "work/schur-pinning-capacity.md"
+      ],
+      "note": "For g>=0, -partial_b C_g - 2m_b/(1-m_b^2) C_g(.,b)C_g(b,.) is PSD, including the zero-magnetization limit and finite marginal restrictions. The DSS Hessian and ghost derivation are reconstructed; signed field increments are not covered."
+    },
+    {
+      "id": "MAGNETIC_SCHUR_COMPARISON",
+      "title": "Finite-field precision bound and Gaussian-Schur upper covariance under all-plus pins",
+      "status": "rechecked",
+      "requires": [
+        "SCHUR_FIELD_CURVATURE"
+      ],
+      "proofs": [
+        "work/schur-pinning-capacity.md"
+      ],
+      "note": "C_I(g)^(-1)>=G_I^(-1)+diag(sinh^2 g) for nonnegative fields supported in I. Complete all-plus pins give C_(I|S+)<=G_I-G_IS G_SS^(-1)G_SI, also from a nonnegative background via legitimate Schur iteration. These are finite marginal inverses, not an infinite covariance inverse or a free-deletion rule. Exact mixed-sign pin/field and deletion guards fix the domain."
+    },
+    {
+      "id": "NATIVE_DILUTE_PIN_RESPONSE",
+      "title": "Dilute positive fields remove an order-one variance fraction at every critical source scale",
+      "status": "rechecked",
+      "requires": [
+        "MAGNETIC_SCHUR_COMPARISON",
+        "ADC_BASIC_LATTICE",
+        "DCP_BUBBLE_DIVERGENCE"
+      ],
+      "proofs": [
+        "work/schur-pinning-capacity.md"
+      ],
+      "note": "For each fixed positive smooth source, a deterministic grid of spacing ceil(chi_N^(1/3)) and order N^3/chi_N sites in a plateau cube has uniformly bounded covariance row sums. A fixed h>0 at these sites gives Var_h(M_N)<=(1-eta_(f,h))V_N for all large N; hard plus pins also work. The source uses the original infinite critical free-state normalizer. This is a perturbed covariance response, not a lower bound on the original fourth defect."
+    },
+    {
+      "id": "GAUSSIAN_PIN_CALIBRATION",
+      "title": "Sparse all-plus pins can destroy variance while the original pair-Ising source tends to Gaussian",
+      "status": "rechecked",
+      "requires": [],
+      "proofs": [
+        "work/schur-pinning-capacity.md"
+      ],
+      "note": "Disjoint finite stars with a fixed positive coupling, growing leaf count and growing number of blocks give a direct uniformly bounded-block CLT; pinning their centers makes the variance ratio tend to zero and exactly saturates the Gaussian Schur loss. The graph has unbounded degree and is not the target cubic lattice. It rejects the inference from covariance suppression alone to non-Gaussianity."
     }
   ],
   "routes": [
@@ -757,22 +808,22 @@
     {
       "id": "R2",
       "name": "Native current geometry / positive fourth defect",
-      "state": "active",
+      "state": "parked",
       "targets": [
         "O3"
       ],
       "entry": [
+        "work/schur-pinning-capacity.md",
         "work/field-curvature-and-pinning-budget.md",
-        "work/pinned-ghs-macroscopic-defect.md",
-        "work/boundary-local-witness.md"
+        "work/pinned-ghs-macroscopic-defect.md"
       ],
-      "next": "The low-budget deterministic magnetic-pinning proposal is now controlled: A(g_N) delta_N^(1/4)->0 preserves the normalized marginal and all its fixed moments, and a two-site exact counterexample forbids multiplying zero-field one-site retention factors. The prior magnetic and macroscopically separated defect evidence is now reconciled in this registry. Seek ACTUAL critical scale information for a high-budget/distributed or current-dependent mechanism that makes the pinned remainder or physical meeting order one; do not ignore its source normalization or adaptive likelihood.",
-      "exit": "No constant critical lower defect has been obtained. Do not use another pinning constant, a larger finite matrix test, or a lower certificate substituted into an upper error bound as amplification. The independent bounded normalization/uniqueness challenger remains available after these auxiliary-route constraints."
+      "next": "A dilute deterministic grid with order N^3/chi_N sites and fixed positive fields now gives order-one connected-variance suppression on the actual critical lattice. Its Gaussian Schur contribution is exactly saturated by a Gaussian-limit pair-Ising calibration family. Preserve the native-current and boundary certificates; do not infer a fourth-defect lower bound from this high-budget response or from a rare all-plus conditional law.",
+      "exit": "Reopen for a source-normalized non-Gaussian excess mechanism with a controlled likelihood or a direct native-current meeting lower estimate. Another pin constant, Gaussian conditioning comparison, or free-deletion substitution does not change O3."
     },
     {
       "id": "R3",
       "name": "Scale normalization, uniqueness and conformal covariance",
-      "state": "challenger",
+      "state": "next",
       "targets": [
         "O1",
         "O2",
@@ -784,7 +835,7 @@
         "work/axial-cone-tangent-rotation.md",
         "../critical-3d-ising-conformal-limit/README.md"
       ],
-      "next": "Maintain the genuinely different bounded scale-normalization/uniqueness challenger: inspect a native covariance/shape contraction or a summable normalization error with audited sources. The current magnetic-budget result does not select a scaling exponent, a limiting amplitude, or a unique tangent. Do not reopen point-insertion refinements by default.",
+      "next": "After the bounded pinning investigation, return to the independent native scale-normalization/uniqueness route. Inspect an actual lattice covariance/shape contraction or a summable normalization error, with audited sources. The new high-budget covariance response does not select an exponent, amplitude, or unique tangent; do not reopen point-insertion or pinning refinements by default.",
       "exit": "Any next result must change the O1/O2 model-specific convergence or pure-power obstruction, or directly address special conformal covariance. All-tangent symmetry and full-sequence vanishing rotation defects must not be relabeled as a unique full field limit."
     },
     {
@@ -827,72 +878,77 @@
     "Update an existing route record for small steps. Do not add a separate continuation, review and ledger for every lemma by default.",
     "A reproducible finite check validates that check, not a universal external theorem. Distinguish self-review, external source checking and an actually independent proof review."
   ],
-  "coverage": "The two already published magnetic-saturation and pinned-GHS evidence batches are now incorporated in the live registry and catalogue; input/pending-pinned-ghs-overlay.json is retained as a historical publication record, not the current synchronization state. Their all-scale/selected-scale separated lower certificates still decay. The present DSS Hessian and ghost-spin deductions prove fixed-pair fourth-slice positivity, matrix GHS, one-site central-cumulant transport, and a deterministic magnetic pinning budget; an exact two-site example rules out naive iteration. These results constrain one amplification proposal but do not complete O3 or any other original obligation. The earlier tangent-symmetry result, native-current evidence and CJN quarantine remain preserved.",
+  "coverage": "The preceding magnetic and pinning evidence remains preserved. A second Schur pivot now gives a finite-field precision bound and all-plus conditional covariance domination by a Gaussian Schur complement. Sparse-grid packing yields an actual all-scale critical variance response at order N^3/chi_N positive field sites. A pair-Ising star calibration shows that this response alone is compatible with a Gaussian unperturbed normalized source. No original obligation is completed, and no deleted-domain or mixed-sign pin extension is made. After these pinning batches, the next bounded investigation returns to native scale normalization and uniqueness.",
   "managed_files": [
+    "CATALOG.md",
     "ENTRY.md",
     "README.md",
-    "CATALOG.md",
-    "input/archive-inventory-2026-10-04.json",
-    "input/research-plan.json",
-    "input/sources/reassessment-2026-10-04.json",
-    "output/status.md",
-    "output/cjn-free-repair-checks.json",
-    "output/research-consistency-checks.json",
-    "checks/check_cjn_free_repair.py",
-    "checks/check_research_consistency.py",
-    "work/reassessment-2026-10-04.md",
-    "work/cjn-free-response-repair.md",
-    "work/rooted-parity-corridors.md",
-    "checks/check_rooted_parity_corridors.py",
-    "input/sources/rooted-parity-corridors.json",
-    "output/rooted-parity-corridor-checks.json",
-    "work/fk-parity-cut-transfer.md",
-    "checks/check_fk_parity_cut_transfer.py",
-    "input/sources/fk-parity-cut-transfer.json",
-    "output/fk-parity-cut-transfer-checks.json",
-    "input/pending-rooted-contact-package.json",
-    "work/boundary-local-witness.md",
-    "checks/check_boundary_local_witness.py",
-    "input/sources/boundary-local-witness.json",
-    "output/boundary-local-witness-checks.json",
-    "input/pending-rooted-exhaustion-package.json",
-    "checks/check_rooted_exhaustion.py",
-    "checks/check_wired_source_brackets.py",
-    "input/restored-analytic-boundary-packages-2026-10-04.json",
-    "input/sources/critical-rooted-exhaustion.json",
-    "input/sources/wired-source-brackets.json",
-    "output/rooted-exhaustion-checks.json",
-    "output/wired-source-bracket-checks.json",
-    "work/critical-rooted-exhaustion.md",
-    "work/wired-source-brackets.md",
-    "work/logarithmic-chain-insertions.md",
-    "checks/check_logarithmic_chain_insertions.py",
-    "output/logarithmic-chain-insertion-checks.json",
-    "work/spectral-cutoff-rotation.md",
-    "checks/check_spectral_cutoff_rotation.py",
-    "output/spectral-cutoff-rotation-checks.json",
-    "work/axial-cone-tangent-rotation.md",
     "checks/check_axial_cone_rotation.py",
-    "input/sources/axial-cone-tangent-rotation.json",
-    "output/axial-cone-rotation-checks.json",
-    "input/restored-spectral-cutoff-2026-10-04.json",
-    "output/axial-cone-metadata-checks.json",
-    "work/magnetic-saturation-mesoscopic-defect.md",
+    "checks/check_boundary_local_witness.py",
+    "checks/check_cjn_free_repair.py",
+    "checks/check_field_curvature_pinning.py",
+    "checks/check_fk_parity_cut_transfer.py",
+    "checks/check_logarithmic_chain_insertions.py",
     "checks/check_magnetic_saturation.py",
+    "checks/check_pinned_ghs_defect.py",
+    "checks/check_research_consistency.py",
+    "checks/check_rooted_exhaustion.py",
+    "checks/check_rooted_parity_corridors.py",
+    "checks/check_schur_pinning.py",
+    "checks/check_spectral_cutoff_rotation.py",
+    "checks/check_wired_source_brackets.py",
+    "input/archive-inventory-2026-10-04.json",
+    "input/pending-pinned-ghs-overlay.json",
+    "input/pending-rooted-contact-package.json",
+    "input/pending-rooted-exhaustion-package.json",
+    "input/research-plan.json",
+    "input/restored-analytic-boundary-packages-2026-10-04.json",
+    "input/restored-magnetic-saturation-2026-10-04.json",
+    "input/restored-spectral-cutoff-2026-10-04.json",
+    "input/sources/axial-cone-tangent-rotation.json",
+    "input/sources/boundary-local-witness.json",
+    "input/sources/critical-rooted-exhaustion.json",
+    "input/sources/field-curvature-pinning.json",
+    "input/sources/fk-parity-cut-transfer.json",
     "input/sources/magnetic-saturation-mesoscopic-defect.json",
+    "input/sources/pinned-ghs-macroscopic-defect.json",
+    "input/sources/reassessment-2026-10-04.json",
+    "input/sources/rooted-parity-corridors.json",
+    "input/sources/schur-pinning-capacity.json",
+    "input/sources/wired-source-brackets.json",
+    "output/axial-cone-metadata-checks.json",
+    "output/axial-cone-rotation-checks.json",
+    "output/boundary-local-witness-checks.json",
+    "output/cjn-free-repair-checks.json",
+    "output/field-curvature-metadata-checks.json",
+    "output/field-curvature-pinning-checks.json",
+    "output/fk-parity-cut-transfer-checks.json",
+    "output/logarithmic-chain-insertion-checks.json",
     "output/magnetic-saturation-checks.json",
     "output/magnetic-saturation-metadata-checks.json",
-    "input/restored-magnetic-saturation-2026-10-04.json",
-    "work/pinned-ghs-macroscopic-defect.md",
-    "checks/check_pinned_ghs_defect.py",
-    "input/sources/pinned-ghs-macroscopic-defect.json",
     "output/pinned-ghs-defect-checks.json",
     "output/pinned-ghs-metadata-checks.json",
-    "input/pending-pinned-ghs-overlay.json",
+    "output/research-consistency-checks.json",
+    "output/rooted-exhaustion-checks.json",
+    "output/rooted-parity-corridor-checks.json",
+    "output/schur-pinning-checks.json",
+    "output/schur-pinning-metadata-checks.json",
+    "output/spectral-cutoff-rotation-checks.json",
+    "output/status.md",
+    "output/wired-source-bracket-checks.json",
+    "work/axial-cone-tangent-rotation.md",
+    "work/boundary-local-witness.md",
+    "work/cjn-free-response-repair.md",
+    "work/critical-rooted-exhaustion.md",
     "work/field-curvature-and-pinning-budget.md",
-    "checks/check_field_curvature_pinning.py",
-    "input/sources/field-curvature-pinning.json",
-    "output/field-curvature-pinning-checks.json",
-    "output/field-curvature-metadata-checks.json"
+    "work/fk-parity-cut-transfer.md",
+    "work/logarithmic-chain-insertions.md",
+    "work/magnetic-saturation-mesoscopic-defect.md",
+    "work/pinned-ghs-macroscopic-defect.md",
+    "work/reassessment-2026-10-04.md",
+    "work/rooted-parity-corridors.md",
+    "work/schur-pinning-capacity.md",
+    "work/spectral-cutoff-rotation.md",
+    "work/wired-source-brackets.md"
   ]
 }

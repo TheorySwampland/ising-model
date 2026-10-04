@@ -1,0 +1,60 @@
+{
+  "research_date": "2026-10-04",
+  "starting_main": "b215e1914a2d429739dac8ee213d97b37c4ce7b1",
+  "original_obligation": "O3",
+  "primary_inputs": [
+    {
+      "id": "DSS",
+      "title": "A New Correlation Inequality for Ising models with external fields",
+      "authors": [
+        "Jian Ding",
+        "Jian Song",
+        "Rongfeng Sun"
+      ],
+      "version": "2107.09243v3",
+      "url": "https://arxiv.org/html/2107.09243v3",
+      "used": "Corollary 1.3, (1.4), with arbitrary signed fields on finite pair-ferromagnetic graphs. Hessian slice positivity and the two ghost/coordinate Schur pivots are deductions in the written note.",
+      "not_used": "No mixed-sign-field Loewner domination, bond monotonicity of fourth cumulants, or nonnegative-field reference after a minus pin is inferred."
+    },
+    {
+      "id": "ADC",
+      "title": "Marginal triviality of the scaling limits of critical 4D Ising and phi_4^4 models",
+      "authors": [
+        "Michael Aizenman",
+        "Hugo Duminil-Copin"
+      ],
+      "version": "1912.07973v4",
+      "url": "https://arxiv.org/html/1912.07973v4",
+      "used": "Proposition 5.1 (5.3), MMS axial monotonicity and two-sided axial comparison; Theorem 5.6 (5.24), sliding-scale susceptibility for d>2 and beta<=beta_c. Source counting and sparse-grid row bounds are proved in the new note.",
+      "not_used": "No four-dimensional Gaussian limiting theorem, pointwise limiting exponent, regular-scale selection or tangent rotational invariance."
+    },
+    {
+      "id": "DCP",
+      "title": "New lower bounds for the (near) critical Ising and phi^4 models two-point functions",
+      "authors": [
+        "Hugo Duminil-Copin",
+        "Christoforos Panis"
+      ],
+      "version": "2404.05700v2",
+      "url": "https://arxiv.org/html/2404.05700v2",
+      "used": "Theorem 1.8: critical bubble divergence in d=3,4. With Ising 0<=G<=1 this supplies chi_N->infinity, used for diverging spacing and vanishing pin density.",
+      "not_used": "No numerical exponent, all-scale regularity, or positive critical fourth defect."
+    }
+  ],
+  "read_only_predecessor": [
+    {
+      "path": "work/boundary-regression-bound.md",
+      "git_blob": "8869d7cf49d1b57d023c80f8ea7dc925467c58b4",
+      "scope": "Read to distinguish ordinary regression and microscopic boundary conditions from the new all-plus Schur bound. Not a theorem input."
+    },
+    {
+      "path": "work/positive-cone-boundary-screen.md",
+      "git_blob": "8368657ec6b44c2f4af9065c110f73eef08f7dbe",
+      "scope": "Read to avoid relabeling existing predictor/positive-cone bounds. Not a theorem input."
+    }
+  ],
+  "predecessor_tree": "bc5e56f23a2038a2aa6cc7f804ce2fb5a5c00b04",
+  "reused_proof": "work/field-curvature-and-pinning-budget.md, whose DSS Hessian and ghost identity are reconstructed in Section 1 of the new note.",
+  "source_verification": "The primary HTML statements above were read online in this turn. External theorems are attributed inputs, not results proved by the finite checker. No PDF needed for these inputs.",
+  "claim_boundary": "An order-one covariance response is proved for a dilute deterministic positive-field perturbation of the specified critical state. The Gaussian-compatible star family prevents inferring non-Gaussianity of the unperturbed state. No literature-wide novelty, original CFT solution, independent-agent or formal certification is claimed."
+}

@@ -1,6 +1,6 @@
 # Complete artifact catalogue
 
-Generated from the pinned 1840897ac3b1 inventory plus current registered/local files. Baseline: 293 files; indexed now: 355.
+Generated from the pinned 1840897ac3b1 inventory plus current registered/local files. Baseline: 293 files; indexed now: 360.
 
 This is a navigation index, not a list of established theorems. Read [current status](output/status.md) and its source alerts before using a historical claim. Old paths are preserved; later papers and inherited audits can qualify an earlier proof without erasing its record.
 
@@ -87,7 +87,7 @@ This is a navigation index, not a list of established theorems. Read [current st
 * [work/review-weak-thermal-tilt.md](work/review-weak-thermal-tilt.md)
 * [work/review-weighted-tree-information.md](work/review-weighted-tree-information.md)
 
-## Derivations, repairs and working notes (83)
+## Derivations, repairs and working notes (84)
 
 * [work/annealed-current-charge-trace.md](work/annealed-current-charge-trace.md)
 * [work/axial-cone-tangent-rotation.md](work/axial-cone-tangent-rotation.md)
@@ -147,6 +147,7 @@ This is a navigation index, not a list of established theorems. Read [current st
 * [work/random-deletion-operator-stability.md](work/random-deletion-operator-stability.md)
 * [work/reassessment-2026-10-04.md](work/reassessment-2026-10-04.md)
 * [work/rooted-parity-corridors.md](work/rooted-parity-corridors.md)
+* [work/schur-pinning-capacity.md](work/schur-pinning-capacity.md)
 * [work/selected-bubble-source-scales.md](work/selected-bubble-source-scales.md)
 * [work/sequential-occupation-and-contact.md](work/sequential-occupation-and-contact.md)
 * [work/sequential-source-packing.md](work/sequential-source-packing.md)
@@ -184,7 +185,7 @@ This is a navigation index, not a list of established theorems. Read [current st
 * [ENTRY.md](ENTRY.md)
 * [README.md](README.md)
 
-## Executable checks (not proof certification) (62)
+## Executable checks (not proof certification) (63)
 
 * [checks/check_annealed_charge_trace.py](checks/check_annealed_charge_trace.py)
 * [checks/check_axial_cone_rotation.py](checks/check_axial_cone_rotation.py)
@@ -230,6 +231,7 @@ This is a navigation index, not a list of established theorems. Read [current st
 * [checks/check_research_consistency.py](checks/check_research_consistency.py)
 * [checks/check_rooted_exhaustion.py](checks/check_rooted_exhaustion.py)
 * [checks/check_rooted_parity_corridors.py](checks/check_rooted_parity_corridors.py)
+* [checks/check_schur_pinning.py](checks/check_schur_pinning.py)
 * [checks/check_selected_bubble_scales.py](checks/check_selected_bubble_scales.py)
 * [checks/check_sequential_source_packing.py](checks/check_sequential_source_packing.py)
 * [checks/check_source_cluster_collision.py](checks/check_source_cluster_collision.py)
@@ -273,7 +275,7 @@ This is a navigation index, not a list of established theorems. Read [current st
 * [input/restored-spectral-cutoff-2026-10-04.json](input/restored-spectral-cutoff-2026-10-04.json)
 * [input/restored-thermal-energy-2026-10-04.json](input/restored-thermal-energy-2026-10-04.json)
 
-## Outputs and recorded checks (67)
+## Outputs and recorded checks (69)
 
 * [output/annealed-charge-trace-checks.json](output/annealed-charge-trace-checks.json)
 * [output/axial-cone-metadata-checks.json](output/axial-cone-metadata-checks.json)
@@ -323,6 +325,8 @@ This is a navigation index, not a list of established theorems. Read [current st
 * [output/research-consistency-checks.json](output/research-consistency-checks.json)
 * [output/rooted-exhaustion-checks.json](output/rooted-exhaustion-checks.json)
 * [output/rooted-parity-corridor-checks.json](output/rooted-parity-corridor-checks.json)
+* [output/schur-pinning-checks.json](output/schur-pinning-checks.json)
+* [output/schur-pinning-metadata-checks.json](output/schur-pinning-metadata-checks.json)
 * [output/selected-bubble-scale-checks.json](output/selected-bubble-scale-checks.json)
 * [output/sequential-source-packing-checks.json](output/sequential-source-packing-checks.json)
 * [output/source-cluster-collision-checks.json](output/source-cluster-collision-checks.json)
@@ -343,7 +347,7 @@ This is a navigation index, not a list of established theorems. Read [current st
 * [output/weighted-tree-information-checks.json](output/weighted-tree-information-checks.json)
 * [output/wired-source-bracket-checks.json](output/wired-source-bracket-checks.json)
 
-## Source records (39)
+## Source records (40)
 
 * [input/sources/annealed-charge-trace.json](input/sources/annealed-charge-trace.json)
 * [input/sources/axial-cone-tangent-rotation.json](input/sources/axial-cone-tangent-rotation.json)
@@ -370,6 +374,7 @@ This is a navigation index, not a list of established theorems. Read [current st
 * [input/sources/random-deletion-capacity.json](input/sources/random-deletion-capacity.json)
 * [input/sources/reassessment-2026-10-04.json](input/sources/reassessment-2026-10-04.json)
 * [input/sources/rooted-parity-corridors.json](input/sources/rooted-parity-corridors.json)
+* [input/sources/schur-pinning-capacity.json](input/sources/schur-pinning-capacity.json)
 * [input/sources/selected-bubble-scales.json](input/sources/selected-bubble-scales.json)
 * [input/sources/sequential-source-packing.json](input/sources/sequential-source-packing.json)
 * [input/sources/source-cluster-collision.json](input/sources/source-cluster-collision.json)
