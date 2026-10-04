@@ -1,0 +1,38 @@
+{
+  "all_listed_checks_passed": true,
+  "arithmetic": "Integer, rational and exact symbolic identities; no floating-point checks in this new suite.",
+  "contact_and_vacuum": {
+    "exact_contact_intertwinings": 36,
+    "noncommuting_vacuum_identity": true
+  },
+  "coordinate_cone_and_complex_rotation": {
+    "cone_counterexamples": 1,
+    "diagonal_disk_cases": 1300,
+    "planar_margin_cases": 540
+  },
+  "delayed_cauchy_matrix": {
+    "exact_matrix_identities": 4,
+    "matrix_dimension": 2,
+    "noncommuting_reflection_atom": true,
+    "one_sided_branch_jump": "2*I*pi"
+  },
+  "lattice_geometry_and_laplace": {
+    "edge_reflection_and_separation": 3375,
+    "gradient_bracket_reflections": 3836,
+    "laplace_difference_inequalities": 2112,
+    "mirrors": 9,
+    "zero_offset_brackets": 308
+  },
+  "negative_controls_rejected": [
+    "omitted noncommuting reflection-label involution in the Cauchy residue",
+    "one-sided continuation incorrectly equated with zero spectral jump",
+    "coordinate cone incorrectly enlarged to the round translation tube",
+    "cross-contact incorrectly commuted through a new insertion"
+  ],
+  "pending_report_reproduced_byte_for_byte": true,
+  "pending_report_sha256": "f7e35b883bb141ab6e9a737c625243c93be9fb2f5679f60bff575628f2132263",
+  "proof_sha256": "94ae4e4f2071bf43c73d69cadcc54d0eeda9474f1b914f402a83c9ef5ce07ead",
+  "scope": "Finite identities and boundary guards only. The general spectral, analytic, and lattice-tangent conclusions rest on the written proof and declared primary inputs. No full-history audit, independent-agent or proof-assistant certification.",
+  "script_sha256": "40e3e26c90a29c70ea3d06aaf2397f0edcdd5a417a4e1eaaa560f4573039f02c",
+  "sympy_version": "1.14.0"
+}

@@ -17,7 +17,7 @@
       "id": "O2",
       "goal": "Full S′(R^3) convergence without subsequences and all Schwartz mixed moments",
       "status": "open",
-      "gap": "Inherited nonzero subsequential constructions are candidate inputs; a unique full limit has not been established here."
+      "gap": "Tightness, nonzero normalized tangents and along-subsequence Schwartz moment convergence are rechecked; a unique full limit at the prescribed normalization remains unproved."
     },
     {
       "id": "O3",
@@ -29,13 +29,13 @@
       "id": "O4",
       "goal": "All required OS axioms, Euclidean invariance and clustering for the final field",
       "status": "open",
-      "gap": "Finite reflection positivity and inherited conditional/tangent results do not discharge the full conjunction at the requested normalization."
+      "gap": "Every susceptibility/fixed-smear normalized tangent now has a separate direct Euclidean-symmetry and all-plane reflection-positivity proof. The specified fixed-power full limiting field and the full target conjunction are still missing."
     },
     {
       "id": "O5",
       "goal": "Smooth separated n-point functions, normalized S2 and covariance under every permitted Moebius map",
       "status": "open",
-      "gap": "No special conformal covariance or full separated hierarchy for the final field has been established."
+      "gap": "Separated analytic moment representatives are rechecked for normalized tangents. No special conformal covariance or full hierarchy for the prescribed fixed-power final field has been established."
     }
   ],
   "sources": [
@@ -96,6 +96,33 @@
         "input/sources/boundary-local-witness.json"
       ],
       "note": "Only fixed-site convergence of plus-boundary magnetization as the boundary recedes. No uniform one-arm rate, no non-Gaussianity, and no scale-uniform geometry are inferred."
+    },
+    {
+      "id": "ADC_BASIC_LATTICE",
+      "status": "established_input",
+      "statement": "MMS, positive transverse lattice spectrum and the d>2 sliding-scale susceptibility bound",
+      "evidence": [
+        "input/sources/axial-cone-tangent-rotation.json"
+      ],
+      "note": "Primary Section 5 is checked in its stated dimension and beta ranges. The additive gradient bound is reconstructed; no 4D Gaussian theorem or disputed relative-gradient formula is imported."
+    },
+    {
+      "id": "BOUNDED_HANKEL",
+      "status": "established_input",
+      "statement": "Bounded positive matrix Hankel representation on nonnegative energies",
+      "evidence": [
+        "input/sources/axial-cone-tangent-rotation.json"
+      ],
+      "note": "Neeb--Olafsson Proposition 3.1 with Remark 3.2(b), including the extension from a bounded semigroup-positive kernel. This is not an Ising conformal theorem."
+    },
+    {
+      "id": "SCHWARTZ_TIGHTNESS",
+      "status": "established_input",
+      "statement": "Equicontinuity tightness and Levy convergence on the strong Schwartz dual",
+      "evidence": [
+        "input/sources/axial-cone-tangent-rotation.json"
+      ],
+      "note": "Bierme--Durieu--Wang Lemma 5.2 and Theorem 5.1. The Ising Wick envelope supplies equicontinuity and uniform integrability, not uniqueness."
     }
   ],
   "claims": [
@@ -403,7 +430,7 @@
       "proofs": [
         "work/logarithmic-chain-insertions.md"
       ],
-      "note": "The inherited tangent hypotheses would give the point closures without one-dimensional tail integrability or Coulomb exclusion. This is kept separate from the proved abstract theorem because the entire predecessor analytic chain was not re-audited. No full limit or all-tangent Euclidean symmetry is inferred."
+      "note": "The inherited tangent hypotheses would give the point closures without one-dimensional tail integrability or Coulomb exclusion. This is kept separate from the proved abstract theorem because the entire predecessor analytic chain was not re-audited. No full limit or all-tangent Euclidean symmetry is inferred. The separate NATIVE_TANGENT_EUCLIDEAN route now bypasses these inherited inputs; this historical dependency chain is not thereby re-certified."
     },
     {
       "id": "GAUSSIAN_INSERTION_OBSTRUCTION",
@@ -414,6 +441,105 @@
         "work/logarithmic-chain-insertions.md"
       ],
       "note": "Direct coherent lower and Fock upper estimates give boundedness iff sum_k C(kt) is finite. For C(t)=a/t the point insertion is genuinely unbounded. This refutes removing the summable-tail premise from the old bounded-insertion lemma, not rotations or the original CFT target."
+    },
+    {
+      "id": "SPECTRAL_CUTOFF_TUBES",
+      "title": "Ordered scalar and Hilbert-vector tubes from real point tails and bounded spectral cutoffs",
+      "status": "rechecked",
+      "requires": [
+        "LOG_CHAIN_INSERTIONS"
+      ],
+      "proofs": [
+        "work/spectral-cutoff-rotation.md"
+      ],
+      "note": "Proved under the explicit regular-hierarchy and FULL polynomial round-cone hypotheses in Sections 1--5. Uniform real point-vector weighted tails, a maximum-principle propagation lemma, right-to-left telescoping, and locally normal spectral-cutoff limits give the complete ordered tubes and Gram identity. No complex unbounded-domain invariance or finite-cutoff heat-sandwich identity is assumed."
+    },
+    {
+      "id": "COULOMB_TAIL_ROTATIONS",
+      "title": "All-order rotations under displayed hierarchy and round-cone hypotheses, without Coulomb exclusion",
+      "status": "rechecked",
+      "requires": [
+        "SPECTRAL_CUTOFF_TUBES"
+      ],
+      "proofs": [
+        "work/spectral-cutoff-rotation.md"
+      ],
+      "note": "The two-middle-cutoff argument retains a double-exponential real error after harmonic-measure propagation, giving C_x(1+abs(b))exp(3abs(b)). The strict gap 3<4 closes the cubic angular induction. This is a proved analytic implication for an already supplied hierarchy, not a full Ising scaling-limit construction."
+    },
+    {
+      "id": "TANGENT_ROUND_CONE_INPUT",
+      "title": "Inherited full polynomial round-spectrum construction for the lattice tangent class",
+      "status": "historical_not_reaudited",
+      "requires": [],
+      "proofs": [
+        "work/spectral-cutoff-rotation.md"
+      ],
+      "note": "Section 8 pins polynomial-round-cone.md and its polynomial-coordinate-cone.md dependency in the read-only predecessor. The round-cone argument was read; its complete delayed-Cauchy and regularization chain has not been independently re-audited in this batch. Radial two-point covariance alone does not supply this input."
+    },
+    {
+      "id": "TANGENT_EUCLIDEAN_EXTENSION",
+      "title": "Coulomb-exclusion-free Euclidean symmetry of all tangents, conditional on inherited analytic inputs",
+      "status": "conditional",
+      "requires": [
+        "COULOMB_TAIL_ROTATIONS",
+        "TANGENT_INSERTION_INPUTS",
+        "TANGENT_ROUND_CONE_INPUT"
+      ],
+      "proofs": [
+        "work/spectral-cutoff-rotation.md"
+      ],
+      "note": "The new analytic theorem would remove the former endpoint-exclusion premise once the inherited tangent hypotheses are accepted. This application stays separate and conditional until the full inherited inputs are re-audited. Pure-power normalization, full-sequence convergence, critical non-Gaussianity and special conformal covariance remain open. The separate NATIVE_TANGENT_EUCLIDEAN route now bypasses these inherited inputs; this historical dependency chain is not thereby re-certified."
+    },
+    {
+      "id": "COORDINATE_CONE_AUDIT",
+      "title": "Full polynomial coordinate spectral cone from finite coordinate/diagonal mirrors",
+      "status": "rechecked",
+      "requires": [
+        "BOUNDED_HANKEL"
+      ],
+      "proofs": [
+        "work/axial-cone-tangent-rotation.md"
+      ],
+      "note": "Section 2 reconstructs H>=abs(P_1),abs(P_2), retaining the noncommuting reflection-label involutions, both Cauchy branches, the diagonal disk and positive Yukawa convolution. Only the polyhedral contraction tube Re z0>abs(Im z1)+abs(Im z2) is inferred; the full round cone is bypassed, not re-certified."
+    },
+    {
+      "id": "BASIC_TANGENT_INPUTS",
+      "title": "Nonradial critical tangent envelope, separated moments and contact OS reduction",
+      "status": "rechecked",
+      "requires": [
+        "CURRENT",
+        "ADC_BASIC_LATTICE",
+        "BOUNDED_HANKEL",
+        "SCHWARTZ_TIGHTNESS"
+      ],
+      "proofs": [
+        "work/axial-cone-tangent-rotation.md"
+      ],
+      "note": "Sections 3--4 reconstruct strong-S-prime tightness and moments, the nonradial locally integrable covariance c delta+C0 with r^-3/r^-1 envelope, strict-cut/tie analytic representatives, and Gaussian pair-contact normal ordering. No selected scale, exponent, inherited covariance radiality or ordinary deconvolution is assumed."
+    },
+    {
+      "id": "AXIAL_CUTOFF_ROTATIONS",
+      "title": "Vacuum-started all-order rotations with a nonradial envelope and coordinate cone",
+      "status": "rechecked",
+      "requires": [],
+      "proofs": [
+        "work/axial-cone-tangent-rotation.md"
+      ],
+      "note": "Section 5 proves the analytic implication under its displayed envelope, regular-hierarchy and coordinate-cone hypotheses. Real point tails, bounded spectral cutoffs and the maximum principle yield C_x(1+abs(b))exp(3abs(b)). The induction starts at k=0 with empty endpoint clusters, proving two-point radiality rather than assuming it."
+    },
+    {
+      "id": "NATIVE_TANGENT_EUCLIDEAN",
+      "title": "Every normalized critical Ising field-law tangent is Euclidean invariant",
+      "status": "rechecked",
+      "requires": [
+        "COORDINATE_CONE_AUDIT",
+        "BASIC_TANGENT_INPUTS",
+        "AXIAL_CUTOFF_ROTATIONS"
+      ],
+      "proofs": [
+        "work/axial-cone-tangent-rotation.md"
+      ],
+      "note": "Section 6 combines the rechecked direct inputs to give all-tangent law/moment rotations and all-plane polynomial reflection positivity, including Coulomb and mixed-contact possibilities. Each fixed smeared rotation defect and its tested infinitesimal Ward sum vanish along the full normalized lattice sequence, without a rate. This does not give the target pure-power full field, uniqueness, non-Gaussianity or special conformal covariance."
     }
   ],
   "routes": [
@@ -457,13 +583,12 @@
         "O5"
       ],
       "entry": [
-        "work/logarithmic-chain-insertions.md",
         "input/problem.md",
-        "../critical-3d-ising-conformal-limit/README.md",
-        "work/selected-bubble-source-scales.md"
+        "work/axial-cone-tangent-rotation.md",
+        "../critical-3d-ising-conformal-limit/README.md"
       ],
-      "next": "The scale-flow audit finds no new native covariance contraction or summable normalization error. The bounded O4 challenger now constructs canonical unbounded insertions under explicit inherited tangent hypotheses and proves that Coulomb Gaussian insertions really are unbounded. Test domain-stable ordered tube products and uniform spectral-tail estimates for the complexly translated endpoint-vector families in the two-middle-insertion rotation induction. Fixed-real-vector estimates and strong-resolvent convergence do not supply those uniform bounds.",
-      "exit": "Do not retry a universal bounded-insertion extension at the Coulomb endpoint: the Gaussian counterexample rules it out. Another general self-adjointness lemma or logarithmic constant is not a successful next batch. Require a verified tube/domain estimate or return to native source-scale meeting or normalization. No conditional tangent theorem is a fixed-power, full-sequence CFT construction."
+      "next": "The all-tangent Euclidean-symmetry gap has a separate direct coordinate-cone proof, without the old radiality/round-cone inputs. Stop further insertion or cutoff extensions. Return the bounded challenger to a native covariance/shape contraction or a summable scale-normalization error; the inherited normalization-flow criterion is a reduction, not such an estimate.",
+      "exit": "Any next result must change the O1/O2 model-specific convergence or pure-power obstruction, or directly address special conformal covariance. All-tangent symmetry and full-sequence vanishing rotation defects must not be relabeled as a unique full field limit."
     },
     {
       "id": "R4",
@@ -505,7 +630,7 @@
     "Update an existing route record for small steps. Do not add a separate continuation, review and ledger for every lemma by default.",
     "A reproducible finite check validates that check, not a universal external theorem. Distinguish self-review, external source checking and an actually independent proof review."
   ],
-  "coverage": "The existing source quarantine and concurrent FK cut-transfer claims are preserved. New finite marked-boundary coupling and local physical-witness bounds remove complete-cluster enclosure from a sufficient lower certificate. Only fixed-source boundary convergence is proved at exact criticality; no scale-uniform positive defect is established. The two prior numerical/exhaustion bundles remain explicit pending records, not implicit published inputs. The R3 insertion batch separates a proved general analytic theorem from its inherited all-tangent application, and supplies a sharp Gaussian obstruction to the bounded-operator extension. No original obligation is discharged. The nine paths restored in starting commit 20caae817532 are now indexed without re-certifying their proofs or replaying their checks. This batch ran the new mathematical suite and incremental registry/generated-link checks; the full metadata CLI could not finish because the connector workspace lacks unchanged managed file bodies.",
+  "coverage": "The pending spectral-cutoff proof/check/report are restored byte-for-byte, with their original explicit hypotheses. A separate direct audit now proves Euclidean symmetry of every normalized critical field-law tangent using only a coordinate spectral cone and a nonradial envelope; the angular induction starts at the vacuum. The earlier radial/round-cone proof chains retain their historical conditional status. This advances the symmetry component of O4, not its full target conjunction. The native-current O3 work, source normalization, existing boundary/FK obstructions and CJN quarantine are preserved.",
   "managed_files": [
     "ENTRY.md",
     "README.md",
@@ -545,6 +670,15 @@
     "work/wired-source-brackets.md",
     "work/logarithmic-chain-insertions.md",
     "checks/check_logarithmic_chain_insertions.py",
-    "output/logarithmic-chain-insertion-checks.json"
+    "output/logarithmic-chain-insertion-checks.json",
+    "work/spectral-cutoff-rotation.md",
+    "checks/check_spectral_cutoff_rotation.py",
+    "output/spectral-cutoff-rotation-checks.json",
+    "work/axial-cone-tangent-rotation.md",
+    "checks/check_axial_cone_rotation.py",
+    "input/sources/axial-cone-tangent-rotation.json",
+    "output/axial-cone-rotation-checks.json",
+    "input/restored-spectral-cutoff-2026-10-04.json",
+    "output/axial-cone-metadata-checks.json"
   ]
 }

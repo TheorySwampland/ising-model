@@ -1,0 +1,73 @@
+{
+  "research_date": "2026-10-04",
+  "starting_main": "0b4ca85cd156096becf814529095c4fbba936979",
+  "restoration_commit": "5253b695e4f060ca0b42ddbe1c9cdf1e1eab77ed",
+  "primary_inputs": [
+    {
+      "id": "ADC_BASIC_LATTICE",
+      "authors": "Michael Aizenman; Hugo Duminil-Copin",
+      "version": "arXiv:1912.07973v4",
+      "url": "https://arxiv.org/html/1912.07973v4",
+      "locators": [
+        "Section 5.1, Proposition 5.1",
+        "Section 5.3, Proposition 5.3 and Theorem 5.6 (5.24)",
+        "Section 5.5, positive spectral calculation (5.47)"
+      ],
+      "used": "MMS comparison and monotonicity; positive transverse spectral representation for finitely supported tests; chi_M/M^2 <= (C/beta) chi_N/N^2 at d>2 and beta<=beta_c. Fixed beta_c absorbed in constants. The additive gradient estimate is rederived from the positive spectral calculation and diagonal MMS reflections.",
+      "excluded": "No four-dimensional triviality theorem. No regular-scale selection, critical exponent, covariance uniqueness, raw Ursell coupling monotonicity, or questionable displayed relative ratio (5.45) is used."
+    },
+    {
+      "id": "BOUNDED_HANKEL",
+      "authors": "Karl-Hermann Neeb; Gestur Olafsson",
+      "version": "arXiv:1206.2039v2",
+      "url": "https://arxiv.org/html/1206.2039v2",
+      "locators": [
+        "Section 3.1, Proposition 3.1",
+        "Remark 3.2(b)"
+      ],
+      "used": "A bounded strongly continuous operator-valued Hankel-positive function has a finite positive Laplace representation on nonnegative energies. Remark 3.2(b) supplies the full-line positive-definite extension needed to apply Proposition 3.1. Finite matrices suffice for the cutoff and delayed-polynomial arguments.",
+      "excluded": "No conclusion about conformal invariance of the Ising model or identification of different OS spaces is imported."
+    },
+    {
+      "id": "SCHWARTZ_TIGHTNESS",
+      "authors": "Hermine Bierme; Olivier Durieu; Yizao Wang",
+      "version": "arXiv:1706.09326v1",
+      "url": "https://arxiv.org/html/1706.09326v1",
+      "locators": [
+        "Lemma 5.2",
+        "Theorem 5.1"
+      ],
+      "used": "Equicontinuity of the characteristic functionals gives tightness in the strong dual of Schwartz space; the continuity theorem gives subsequential distribution convergence. Uniform Ising moment bounds supply the separate moment-convergence argument.",
+      "excluded": "Tightness is not uniqueness and does not determine the pure-power normalization."
+    }
+  ],
+  "read_only_predecessor_records": [
+    {
+      "path": "work/polynomial-coordinate-cone.md",
+      "git_blob": "f6011f694908f27768dec0e1d775301053f8810c",
+      "scope": "Complete coordinate-cone proof read and reconstructed: orbit involutions, delayed Cauchy branches, diagonal disk, two-sided jump and positive Yukawa convolution."
+    },
+    {
+      "path": "work/two-point-regularity.md",
+      "git_blob": "feeed3f71dea7f89689c7b3020a0ed07681ef4dd",
+      "scope": "Additive gradient, all-direction diagonal reflections, susceptibility-normalized compactness. No selected-scale or pure-power conclusion used."
+    },
+    {
+      "path": "work/higher-point-analyticity.md",
+      "git_blob": "528321041f80b3ab2fe64bf72491d3dfe90d561c",
+      "scope": "Strict-cut Hankel germs, Chebyshev reconstruction, diagonal-cut reachability and explicit three-circle propagation across projection ties."
+    },
+    {
+      "path": "work/contact-moment-decomposition.md",
+      "git_blob": "49198f0f19f7f816396fc09fb8e06788d9562165",
+      "scope": "Limiting measure sandwich and Gaussian contact normal ordering reconstructed; no stochastic deconvolution used."
+    }
+  ],
+  "bypassed_not_certified": [
+    "work/arbitrary-tangent-covariance.md",
+    "work/radial-mass-representation.md",
+    "work/polynomial-round-cone.md",
+    "work/lattice-higher-point-convergence.md"
+  ],
+  "verification_scope": "Primary HTML versions and the listed arguments were read. The general proof is self-reviewed and accompanied by exact finite checks, not an independent-agent or proof-assistant certification. The whole predecessor archive is not re-certified. All predecessor paths above are relative to its read-only unit."
+}

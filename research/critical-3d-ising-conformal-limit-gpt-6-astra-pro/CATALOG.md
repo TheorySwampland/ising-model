@@ -1,6 +1,6 @@
 # Complete artifact catalogue
 
-Generated from the pinned 1840897ac3b1 inventory plus current registered/local files. Baseline: 293 files; indexed now: 329.
+Generated from the pinned 1840897ac3b1 inventory plus current registered/local files. Baseline: 293 files; indexed now: 338.
 
 This is a navigation index, not a list of established theorems. Read [current status](output/status.md) and its source alerts before using a historical claim. Old paths are preserved; later papers and inherited audits can qualify an earlier proof without erasing its record.
 
@@ -87,9 +87,10 @@ This is a navigation index, not a list of established theorems. Read [current st
 * [work/review-weak-thermal-tilt.md](work/review-weak-thermal-tilt.md)
 * [work/review-weighted-tree-information.md](work/review-weighted-tree-information.md)
 
-## Derivations, repairs and working notes (78)
+## Derivations, repairs and working notes (80)
 
 * [work/annealed-current-charge-trace.md](work/annealed-current-charge-trace.md)
+* [work/axial-cone-tangent-rotation.md](work/axial-cone-tangent-rotation.md)
 * [work/bag-tree-replica-quotient.md](work/bag-tree-replica-quotient.md)
 * [work/batch-7-readout-audit.md](work/batch-7-readout-audit.md)
 * [work/batch-8-gaussian-completion.md](work/batch-8-gaussian-completion.md)
@@ -153,6 +154,7 @@ This is a navigation index, not a list of established theorems. Read [current st
 * [work/source-occupation-resolvent.md](work/source-occupation-resolvent.md)
 * [work/source-resolved-contrast.md](work/source-resolved-contrast.md)
 * [work/sparse-bond-response.md](work/sparse-bond-response.md)
+* [work/spectral-cutoff-rotation.md](work/spectral-cutoff-rotation.md)
 * [work/squarefree-source-bound.md](work/squarefree-source-bound.md)
 * [work/star-overlap-information.md](work/star-overlap-information.md)
 * [work/strip-binary-even-gap.md](work/strip-binary-even-gap.md)
@@ -179,9 +181,10 @@ This is a navigation index, not a list of established theorems. Read [current st
 * [ENTRY.md](ENTRY.md)
 * [README.md](README.md)
 
-## Executable checks (not proof certification) (57)
+## Executable checks (not proof certification) (59)
 
 * [checks/check_annealed_charge_trace.py](checks/check_annealed_charge_trace.py)
+* [checks/check_axial_cone_rotation.py](checks/check_axial_cone_rotation.py)
 * [checks/check_bag_tree_overlap.py](checks/check_bag_tree_overlap.py)
 * [checks/check_binary_channel_bracketing.py](checks/check_binary_channel_bracketing.py)
 * [checks/check_binary_ising_information.py](checks/check_binary_ising_information.py)
@@ -227,6 +230,7 @@ This is a navigation index, not a list of established theorems. Read [current st
 * [checks/check_source_occupation_resolvent.py](checks/check_source_occupation_resolvent.py)
 * [checks/check_source_resolved_response.py](checks/check_source_resolved_response.py)
 * [checks/check_sparse_bond_response.py](checks/check_sparse_bond_response.py)
+* [checks/check_spectral_cutoff_rotation.py](checks/check_spectral_cutoff_rotation.py)
 * [checks/check_squarefree_source_bound.py](checks/check_squarefree_source_bound.py)
 * [checks/check_star_information.py](checks/check_star_information.py)
 * [checks/check_terminal_compression.py](checks/check_terminal_compression.py)
@@ -239,7 +243,7 @@ This is a navigation index, not a list of established theorems. Read [current st
 * [checks/check_weighted_tree_information.py](checks/check_weighted_tree_information.py)
 * [checks/check_wired_source_brackets.py](checks/check_wired_source_brackets.py)
 
-## Inputs, provenance and decision registry (18)
+## Inputs, provenance and decision registry (19)
 
 * [input/archive-inventory-2026-10-04.json](input/archive-inventory-2026-10-04.json)
 * [input/certificates/overlapping-square-separator.json](input/certificates/overlapping-square-separator.json)
@@ -258,11 +262,14 @@ This is a navigation index, not a list of established theorems. Read [current st
 * [input/restored-continuation-B-2026-10-03.json](input/restored-continuation-B-2026-10-03.json)
 * [input/restored-selected-scales-2026-10-03.json](input/restored-selected-scales-2026-10-03.json)
 * [input/restored-sparse-bonds-2026-10-04.json](input/restored-sparse-bonds-2026-10-04.json)
+* [input/restored-spectral-cutoff-2026-10-04.json](input/restored-spectral-cutoff-2026-10-04.json)
 * [input/restored-thermal-energy-2026-10-04.json](input/restored-thermal-energy-2026-10-04.json)
 
-## Outputs and recorded checks (58)
+## Outputs and recorded checks (61)
 
 * [output/annealed-charge-trace-checks.json](output/annealed-charge-trace-checks.json)
+* [output/axial-cone-metadata-checks.json](output/axial-cone-metadata-checks.json)
+* [output/axial-cone-rotation-checks.json](output/axial-cone-rotation-checks.json)
 * [output/bag-tree-overlap-checks.json](output/bag-tree-overlap-checks.json)
 * [output/binary-channel-bracketing-checks.json](output/binary-channel-bracketing-checks.json)
 * [output/binary-ising-information-checks.json](output/binary-ising-information-checks.json)
@@ -308,6 +315,7 @@ This is a navigation index, not a list of established theorems. Read [current st
 * [output/source-occupation-resolvent-checks.json](output/source-occupation-resolvent-checks.json)
 * [output/source-resolved-response-checks.json](output/source-resolved-response-checks.json)
 * [output/sparse-bond-response-checks.json](output/sparse-bond-response-checks.json)
+* [output/spectral-cutoff-rotation-checks.json](output/spectral-cutoff-rotation-checks.json)
 * [output/squarefree-source-bound-checks.json](output/squarefree-source-bound-checks.json)
 * [output/star-information-checks.json](output/star-information-checks.json)
 * [output/status.md](output/status.md)
@@ -321,9 +329,10 @@ This is a navigation index, not a list of established theorems. Read [current st
 * [output/weighted-tree-information-checks.json](output/weighted-tree-information-checks.json)
 * [output/wired-source-bracket-checks.json](output/wired-source-bracket-checks.json)
 
-## Source records (35)
+## Source records (36)
 
 * [input/sources/annealed-charge-trace.json](input/sources/annealed-charge-trace.json)
+* [input/sources/axial-cone-tangent-rotation.json](input/sources/axial-cone-tangent-rotation.json)
 * [input/sources/binary-channel-order.json](input/sources/binary-channel-order.json)
 * [input/sources/boundary-local-witness.json](input/sources/boundary-local-witness.json)
 * [input/sources/boundary-screening.json](input/sources/boundary-screening.json)
