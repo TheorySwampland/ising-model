@@ -22,7 +22,7 @@ Read the [reassessment](../work/reassessment-2026-10-04.md) and [CJN-free curren
 
 ## Affected and reusable claims
 
-The existing source quarantine and concurrent FK cut-transfer claims are preserved. New finite marked-boundary coupling and local physical-witness bounds remove complete-cluster enclosure from a sufficient lower certificate. Only fixed-source boundary convergence is proved at exact criticality; no scale-uniform positive defect is established. The two prior numerical/exhaustion bundles remain explicit pending records, not implicit published inputs.
+The existing source quarantine and concurrent FK cut-transfer claims are preserved. New finite marked-boundary coupling and local physical-witness bounds remove complete-cluster enclosure from a sufficient lower certificate. Only fixed-source boundary convergence is proved at exact criticality; no scale-uniform positive defect is established. The two prior numerical/exhaustion bundles remain explicit pending records, not implicit published inputs. The R3 insertion batch separates a proved general analytic theorem from its inherited all-tangent application, and supplies a sharp Gaussian obstruction to the bounded-operator extension. No original obligation is discharged. The nine paths restored in starting commit 20caae817532 are now indexed without re-certifying their proofs or replaying their checks. This batch ran the new mathematical suite and incremental registry/generated-link checks; the full metadata CLI could not finish because the connector workspace lacks unchanged managed file bodies.
 
 | Claim | Current scope | Dependencies | Proof locators |
 |---|---|---|---|
@@ -68,6 +68,14 @@ The existing source quarantine and concurrent FK cut-transfer claims are preserv
 | | A nonnegative local reliability witness needs no complete rooted-cluster enclosure. The coefficient is ONE: a uniform induced cubic square-chain refutes carrying the old factor three to locally distinct cores. A separated-mark finite path certificate is positive; no positive margin uniform in critical source scale is proved. | | |
 | FIXED_SOURCE_BOUNDARY_CONTROL: The marked boundary error vanishes at exact criticality for fixed source and observed edges | Rechecked proof | MARKED_BOUNDARY_COUPLING, ADS_CONTINUITY | [boundary-local-witness.md](../work/boundary-local-witness.md) |
 | | A finite union of fixed wired one-arm events tends to zero. The source or observed set cannot grow inside this argument without a new quantitative estimate. It does not replace the missing critical lower witness. | | |
+| LOG_CHAIN_INSERTIONS: Canonical self-adjoint point insertions under explicit regular-hierarchy hypotheses | Rechecked proof | none | [logarithmic-chain-insertions.md](../work/logarithmic-chain-insertions.md) |
+| | From OS positivity, Wick domination, separated continuity and a radial locally integrable covariance with Coulomb tail: logarithmic chain moments, entire analytic vectors, an invariant point domain, unique self-adjoint closure, strong-resolvent convergence, and fixed-vector double-exponential spectral tails. A proved implication under displayed hypotheses, not a construction of the target field; no operator-norm or ordered-tube claim. | | |
+| TANGENT_INSERTION_INPUTS: Inherited all-tangent radial covariance and separated-hierarchy inputs | Historical; not reaudited | none | [logarithmic-chain-insertions.md](../work/logarithmic-chain-insertions.md) |
+| | Section 7 names the pinned predecessor covariance, mass-representation and higher-point locators. The full analytic chains are not newly re-certified. Contact-normal-order OS intertwining is reconstructed; no ordinary Gaussian deconvolution is used. | | |
+| TANGENT_POINT_CLOSURE: Application of the canonical insertion construction to the inherited Ising tangent class | Conditional: unresolved input | LOG_CHAIN_INSERTIONS, TANGENT_INSERTION_INPUTS | [logarithmic-chain-insertions.md](../work/logarithmic-chain-insertions.md) |
+| | The inherited tangent hypotheses would give the point closures without one-dimensional tail integrability or Coulomb exclusion. This is kept separate from the proved abstract theorem because the entire predecessor analytic chain was not re-audited. No full limit or all-tangent Euclidean symmetry is inferred. | | |
+| GAUSSIAN_INSERTION_OBSTRUCTION: Gaussian bounded-insertion criterion and a genuine Coulomb obstruction | Rechecked proof | none | [logarithmic-chain-insertions.md](../work/logarithmic-chain-insertions.md) |
+| | Direct coherent lower and Fock upper estimates give boundedness iff sum_k C(kt) is finite. For C(t)=a/t the point insertion is genuinely unbounded. This refutes removing the summable-tail premise from the old bounded-insertion lemma, not rotations or the original CFT target. | | |
 
 ## Route decisions
 
@@ -89,11 +97,11 @@ Exit/reopen rule: The current batch removes an over-demand but remains auxiliary
 
 ### R3 — Scale normalization, uniqueness and conformal covariance (challenger)
 
-Targets: O1, O2, O4, O5. Entry: [problem.md](../input/problem.md), [README.md](../../critical-3d-ising-conformal-limit/README.md), [selected-bubble-source-scales.md](../work/selected-bubble-source-scales.md).
+Targets: O1, O2, O4, O5. Entry: [logarithmic-chain-insertions.md](../work/logarithmic-chain-insertions.md), [problem.md](../input/problem.md), [README.md](../../critical-3d-ising-conformal-limit/README.md), [selected-bubble-source-scales.md](../work/selected-bubble-source-scales.md).
 
-Bounded challenger activated after the auxiliary-only route review: inspect the inherited scale-flow normalization and cocycle obstruction before any further generic contact/coupling extension. Identify one precise route to O1 or O2 and verify its actual source dependencies; no inherited theorem is promoted by this scheduling decision.
+The scale-flow audit finds no new native covariance contraction or summable normalization error. The bounded O4 challenger now constructs canonical unbounded insertions under explicit inherited tangent hypotheses and proves that Coulomb Gaussian insertions really are unbounded. Test domain-stable ordered tube products and uniform spectral-tail estimates for the complexly translated endpoint-vector families in the two-middle-insertion rotation induction. Fixed-real-vector estimates and strong-resolvent convergence do not supply those uniform bounds.
 
-Exit/reopen rule: An implication or an inherited tangent theorem must not be relabeled as a fixed-power, full-sequence construction.
+Exit/reopen rule: Do not retry a universal bounded-insertion extension at the Coulomb endpoint: the Gaussian counterexample rules it out. Another general self-adjointness lemma or logarithmic constant is not a successful next batch. Require a verified tube/domain estimate or return to native source-scale meeting or normalization. No conditional tangent theorem is a fixed-power, full-sequence CFT construction.
 
 ### R4 — General thermal-window extensions (parked)
 

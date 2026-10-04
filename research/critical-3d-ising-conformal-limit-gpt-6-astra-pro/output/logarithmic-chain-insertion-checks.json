@@ -1,0 +1,165 @@
+{
+  "all_checks_passed": true,
+  "checker_sha256": "2a4aa572f44002b7a6b76a40902e399b4f8b87aa2ef48aef5569d6e26804498e",
+  "coulomb_chain_examples": [
+    {
+      "chain_vertices": 2,
+      "edge_harmonic_row": "1",
+      "hafnian": "1",
+      "maximum_row": "1"
+    },
+    {
+      "chain_vertices": 4,
+      "edge_harmonic_row": "11/6",
+      "hafnian": "19/12",
+      "maximum_row": "5/2"
+    },
+    {
+      "chain_vertices": 6,
+      "edge_harmonic_row": "137/60",
+      "hafnian": "6479/2160",
+      "maximum_row": "10/3"
+    },
+    {
+      "chain_vertices": 8,
+      "edge_harmonic_row": "363/140",
+      "hafnian": "12751843/2016000",
+      "maximum_row": "47/12"
+    },
+    {
+      "chain_vertices": 10,
+      "edge_harmonic_row": "7129/2520",
+      "hafnian": "1278053391667/88905600000",
+      "maximum_row": "131/30"
+    },
+    {
+      "chain_vertices": 12,
+      "edge_harmonic_row": "83711/27720",
+      "hafnian": "6442808749412991859/186313420339200000",
+      "maximum_row": "71/15"
+    },
+    {
+      "chain_vertices": 14,
+      "edge_harmonic_row": "1145993/360360",
+      "hafnian": "180010414203111127058729599/2067909047925770649600000",
+      "maximum_row": "353/70"
+    }
+  ],
+  "exact_rational_checks": {
+    "endpoint_bounds": 12,
+    "even_subsets": 2034,
+    "fock_sector_bounds": 5460,
+    "full_chain_hafnians": 21,
+    "heat_matrix_entries": 256,
+    "independent_matching_comparisons": 15,
+    "soft_band_identities": 7
+  },
+  "floating_diagnostics": {
+    "absolute_tolerance": 5e-12,
+    "coherent_cases": 16,
+    "maximum_absolute_error": 8.881784197001252e-16,
+    "truncation_dimension": 100
+  },
+  "incremental_metadata": {
+    "changed_markdown_link_counts": {
+      "CATALOG.md": 340,
+      "output/status.md": 56,
+      "work/logarithmic-chain-insertions.md": 0
+    },
+    "full_cli_failure": "Missing unchanged managed file bodies in the partial connector workspace; no placeholder bodies were fabricated. The standard CLI was run with its explicit --snapshot option and stopped at its materialization guard.",
+    "full_cli_passed": false,
+    "generated_sha256": {
+      "CATALOG.md": "37cf51c6fe053f2aabbe4d4b0794ce3441549065269aa7c0a5ecc822b4adfcb5",
+      "output/status.md": "9061f68fe28f0b60347c8d98459d20beeea6e71c379ea46a0b0ea71fbbf28004"
+    },
+    "indexed_paths": 329,
+    "mode": "pinned_path_registry_and_changed_markdown_only",
+    "negative_controls_rejected": [
+      "direct promotion through CJN7",
+      "transitive promotion through raw monotonicity",
+      "dependency cycle",
+      "unknown dependency",
+      "missing proof path",
+      "duplicate identifier",
+      "multiple active routes",
+      "promotion through unreaudited tangent analytic inputs"
+    ],
+    "registry": {
+      "claims": 25,
+      "claims_requiring_flagged_source": [
+        "DELETION_LINEAR",
+        "ENERGY_INDEPENDENCE",
+        "RAW_MONOTONICITY",
+        "SIGNED_WINDOWS",
+        "WEAKENING_WINDOW"
+      ],
+      "declared_dependency_edges": 33,
+      "declared_path_references": 104,
+      "obligations": 5,
+      "routes": 5,
+      "sources": 6
+    },
+    "scope": "Pure validate/rejection/status/catalogue/link functions from the hash-verified unchanged checker were executed. These results do not claim a full CLI pass, rereading all managed Markdown, or historical mathematical verification.",
+    "starting_commit": "20caae81753241a53313d372760d599ee0392680",
+    "unchanged_checker_git_blob": "870f0b6a514289e7387e01b6419b55caea3495b5",
+    "verified_base_catalogue_git_blob": "3869fcfb754c299001402aeedaf4e59955344716",
+    "verified_base_inventory_git_blob": "b51195935f687b21314caa6cb43ba63dfacfbeb5",
+    "verified_base_plan_git_blob": "ab713d31565ab02c72154da0a577f7eee250cee4"
+  },
+  "negative_controls_rejected": [
+    "frozen short-chain row used for longer Coulomb chain",
+    "wrong coherent normalization exponent"
+  ],
+  "scope": "Finite rational pairing/heat identities and labelled floating diagnostics only. The general analytic theorem rests on the written proof; no original Ising obligation, all-history audit, independent-agent review or formal certification is claimed.",
+  "soft_mode_witnesses": [
+    {
+      "L": "1",
+      "bands": 1,
+      "coherent_displacement_norm_squared": "1",
+      "coherent_exponent": "1/2",
+      "squared_expectation_times_e": "2"
+    },
+    {
+      "L": "2",
+      "bands": 2,
+      "coherent_displacement_norm_squared": "3/2",
+      "coherent_exponent": "1/2",
+      "squared_expectation_times_e": "4"
+    },
+    {
+      "L": "4",
+      "bands": 4,
+      "coherent_displacement_norm_squared": "15/4",
+      "coherent_exponent": "1/2",
+      "squared_expectation_times_e": "8"
+    },
+    {
+      "L": "8",
+      "bands": 8,
+      "coherent_displacement_norm_squared": "255/8",
+      "coherent_exponent": "1/2",
+      "squared_expectation_times_e": "16"
+    },
+    {
+      "L": "16",
+      "bands": 16,
+      "coherent_displacement_norm_squared": "65535/16",
+      "coherent_exponent": "1/2",
+      "squared_expectation_times_e": "32"
+    },
+    {
+      "L": "32",
+      "bands": 32,
+      "coherent_displacement_norm_squared": "4294967295/32",
+      "coherent_exponent": "1/2",
+      "squared_expectation_times_e": "64"
+    },
+    {
+      "L": "64",
+      "bands": 64,
+      "coherent_displacement_norm_squared": "18446744073709551615/64",
+      "coherent_exponent": "1/2",
+      "squared_expectation_times_e": "128"
+    }
+  ]
+}

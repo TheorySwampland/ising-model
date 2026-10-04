@@ -1,6 +1,6 @@
 # Complete artifact catalogue
 
-Generated from the pinned 1840897ac3b1 inventory plus current registered/local files. Baseline: 293 files; indexed now: 317.
+Generated from the pinned 1840897ac3b1 inventory plus current registered/local files. Baseline: 293 files; indexed now: 329.
 
 This is a navigation index, not a list of established theorems. Read [current status](output/status.md) and its source alerts before using a historical claim. Old paths are preserved; later papers and inherited audits can qualify an earlier proof without erasing its record.
 
@@ -87,7 +87,7 @@ This is a navigation index, not a list of established theorems. Read [current st
 * [work/review-weak-thermal-tilt.md](work/review-weak-thermal-tilt.md)
 * [work/review-weighted-tree-information.md](work/review-weighted-tree-information.md)
 
-## Derivations, repairs and working notes (75)
+## Derivations, repairs and working notes (78)
 
 * [work/annealed-current-charge-trace.md](work/annealed-current-charge-trace.md)
 * [work/bag-tree-replica-quotient.md](work/bag-tree-replica-quotient.md)
@@ -103,6 +103,7 @@ This is a navigation index, not a list of established theorems. Read [current st
 * [work/common-posterior-bochner.md](work/common-posterior-bochner.md)
 * [work/critical-binary-channel-scales.md](work/critical-binary-channel-scales.md)
 * [work/critical-fourth-cycle-scales.md](work/critical-fourth-cycle-scales.md)
+* [work/critical-rooted-exhaustion.md](work/critical-rooted-exhaustion.md)
 * [work/cubic-defect-response.md](work/cubic-defect-response.md)
 * [work/cycle-syndrome-information-comparison.md](work/cycle-syndrome-information-comparison.md)
 * [work/defect-preserving-channel-order.md](work/defect-preserving-channel-order.md)
@@ -119,6 +120,7 @@ This is a navigation index, not a list of established theorems. Read [current st
 * [work/gaussian-readout-admissibility.md](work/gaussian-readout-admissibility.md)
 * [work/harmonic-cut-expansion.md](work/harmonic-cut-expansion.md)
 * [work/harmonic-cut-finite-order-audit.md](work/harmonic-cut-finite-order-audit.md)
+* [work/logarithmic-chain-insertions.md](work/logarithmic-chain-insertions.md)
 * [work/loop-corrected-binary-gap.md](work/loop-corrected-binary-gap.md)
 * [work/many-source-deletions.md](work/many-source-deletions.md)
 * [work/microscopic-energy-and-wick-square.md](work/microscopic-energy-and-wick-square.md)
@@ -164,6 +166,7 @@ This is a navigation index, not a list of established theorems. Read [current st
 * [work/ursell-resolvent-strengthening.md](work/ursell-resolvent-strengthening.md)
 * [work/weak-thermal-tilt-independence.md](work/weak-thermal-tilt-independence.md)
 * [work/weighted-star-tree-attachments.md](work/weighted-star-tree-attachments.md)
+* [work/wired-source-brackets.md](work/wired-source-brackets.md)
 
 ## Entry documents and historical continuation records (8)
 
@@ -176,7 +179,7 @@ This is a navigation index, not a list of established theorems. Read [current st
 * [ENTRY.md](ENTRY.md)
 * [README.md](README.md)
 
-## Executable checks (not proof certification) (54)
+## Executable checks (not proof certification) (57)
 
 * [checks/check_annealed_charge_trace.py](checks/check_annealed_charge_trace.py)
 * [checks/check_bag_tree_overlap.py](checks/check_bag_tree_overlap.py)
@@ -201,6 +204,7 @@ This is a navigation index, not a list of established theorems. Read [current st
 * [checks/check_fk_parity_cut_transfer.py](checks/check_fk_parity_cut_transfer.py)
 * [checks/check_gaussian_completion.py](checks/check_gaussian_completion.py)
 * [checks/check_gaussian_readout.py](checks/check_gaussian_readout.py)
+* [checks/check_logarithmic_chain_insertions.py](checks/check_logarithmic_chain_insertions.py)
 * [checks/check_loop_gap_comparison.py](checks/check_loop_gap_comparison.py)
 * [checks/check_monotone_source_packing.py](checks/check_monotone_source_packing.py)
 * [checks/check_noise_percolation_obstructions.py](checks/check_noise_percolation_obstructions.py)
@@ -215,6 +219,7 @@ This is a navigation index, not a list of established theorems. Read [current st
 * [checks/check_quadratic_overlap_information.py](checks/check_quadratic_overlap_information.py)
 * [checks/check_random_deletion_stability.py](checks/check_random_deletion_stability.py)
 * [checks/check_research_consistency.py](checks/check_research_consistency.py)
+* [checks/check_rooted_exhaustion.py](checks/check_rooted_exhaustion.py)
 * [checks/check_rooted_parity_corridors.py](checks/check_rooted_parity_corridors.py)
 * [checks/check_selected_bubble_scales.py](checks/check_selected_bubble_scales.py)
 * [checks/check_sequential_source_packing.py](checks/check_sequential_source_packing.py)
@@ -232,8 +237,9 @@ This is a navigation index, not a list of established theorems. Read [current st
 * [checks/check_ursell_resolvent.py](checks/check_ursell_resolvent.py)
 * [checks/check_weak_thermal_tilt.py](checks/check_weak_thermal_tilt.py)
 * [checks/check_weighted_tree_information.py](checks/check_weighted_tree_information.py)
+* [checks/check_wired_source_brackets.py](checks/check_wired_source_brackets.py)
 
-## Inputs, provenance and decision registry (17)
+## Inputs, provenance and decision registry (18)
 
 * [input/archive-inventory-2026-10-04.json](input/archive-inventory-2026-10-04.json)
 * [input/certificates/overlapping-square-separator.json](input/certificates/overlapping-square-separator.json)
@@ -246,6 +252,7 @@ This is a navigation index, not a list of established theorems. Read [current st
 * [input/provenance.json](input/provenance.json)
 * [input/rebased-sparse-bonds-2026-10-04.json](input/rebased-sparse-bonds-2026-10-04.json)
 * [input/research-plan.json](input/research-plan.json)
+* [input/restored-analytic-boundary-packages-2026-10-04.json](input/restored-analytic-boundary-packages-2026-10-04.json)
 * [input/restored-batches-2026-10-03.json](input/restored-batches-2026-10-03.json)
 * [input/restored-charge-trace-2026-10-03.json](input/restored-charge-trace-2026-10-03.json)
 * [input/restored-continuation-B-2026-10-03.json](input/restored-continuation-B-2026-10-03.json)
@@ -253,7 +260,7 @@ This is a navigation index, not a list of established theorems. Read [current st
 * [input/restored-sparse-bonds-2026-10-04.json](input/restored-sparse-bonds-2026-10-04.json)
 * [input/restored-thermal-energy-2026-10-04.json](input/restored-thermal-energy-2026-10-04.json)
 
-## Outputs and recorded checks (55)
+## Outputs and recorded checks (58)
 
 * [output/annealed-charge-trace-checks.json](output/annealed-charge-trace-checks.json)
 * [output/bag-tree-overlap-checks.json](output/bag-tree-overlap-checks.json)
@@ -278,6 +285,7 @@ This is a navigation index, not a list of established theorems. Read [current st
 * [output/fk-parity-cut-transfer-checks.json](output/fk-parity-cut-transfer-checks.json)
 * [output/gaussian-completion-checks.json](output/gaussian-completion-checks.json)
 * [output/gaussian-readout-checks.json](output/gaussian-readout-checks.json)
+* [output/logarithmic-chain-insertion-checks.json](output/logarithmic-chain-insertion-checks.json)
 * [output/loop-gap-checks.json](output/loop-gap-checks.json)
 * [output/monotone-source-packing-checks.json](output/monotone-source-packing-checks.json)
 * [output/noise-percolation-obstruction-checks.json](output/noise-percolation-obstruction-checks.json)
@@ -292,6 +300,7 @@ This is a navigation index, not a list of established theorems. Read [current st
 * [output/quadratic-overlap-information-checks.json](output/quadratic-overlap-information-checks.json)
 * [output/random-deletion-stability-checks.json](output/random-deletion-stability-checks.json)
 * [output/research-consistency-checks.json](output/research-consistency-checks.json)
+* [output/rooted-exhaustion-checks.json](output/rooted-exhaustion-checks.json)
 * [output/rooted-parity-corridor-checks.json](output/rooted-parity-corridor-checks.json)
 * [output/selected-bubble-scale-checks.json](output/selected-bubble-scale-checks.json)
 * [output/sequential-source-packing-checks.json](output/sequential-source-packing-checks.json)
@@ -310,8 +319,9 @@ This is a navigation index, not a list of established theorems. Read [current st
 * [output/ursell-resolvent-checks.json](output/ursell-resolvent-checks.json)
 * [output/weak-thermal-tilt-checks.json](output/weak-thermal-tilt-checks.json)
 * [output/weighted-tree-information-checks.json](output/weighted-tree-information-checks.json)
+* [output/wired-source-bracket-checks.json](output/wired-source-bracket-checks.json)
 
-## Source records (33)
+## Source records (35)
 
 * [input/sources/annealed-charge-trace.json](input/sources/annealed-charge-trace.json)
 * [input/sources/binary-channel-order.json](input/sources/binary-channel-order.json)
@@ -320,6 +330,7 @@ This is a navigation index, not a list of established theorems. Read [current st
 * [input/sources/common-posterior-bochner.json](input/sources/common-posterior-bochner.json)
 * [input/sources/critical-bubble-channel-scale.json](input/sources/critical-bubble-channel-scale.json)
 * [input/sources/critical-energy-variance.json](input/sources/critical-energy-variance.json)
+* [input/sources/critical-rooted-exhaustion.json](input/sources/critical-rooted-exhaustion.json)
 * [input/sources/defect-channel-order.json](input/sources/defect-channel-order.json)
 * [input/sources/electrical-contact-expansion.json](input/sources/electrical-contact-expansion.json)
 * [input/sources/even-bridge-response.json](input/sources/even-bridge-response.json)
@@ -346,6 +357,7 @@ This is a navigation index, not a list of established theorems. Read [current st
 * [input/sources/ursell-monotonicity-packing.json](input/sources/ursell-monotonicity-packing.json)
 * [input/sources/ursell-resolvent-strengthening.json](input/sources/ursell-resolvent-strengthening.json)
 * [input/sources/weak-thermal-tilt.json](input/sources/weak-thermal-tilt.json)
+* [input/sources/wired-source-brackets.json](input/sources/wired-source-brackets.json)
 
 ## Referenced predecessor records (read-only)
 

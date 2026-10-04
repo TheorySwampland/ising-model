@@ -371,6 +371,49 @@
         "work/boundary-local-witness.md"
       ],
       "note": "A finite union of fixed wired one-arm events tends to zero. The source or observed set cannot grow inside this argument without a new quantitative estimate. It does not replace the missing critical lower witness."
+    },
+    {
+      "id": "LOG_CHAIN_INSERTIONS",
+      "title": "Canonical self-adjoint point insertions under explicit regular-hierarchy hypotheses",
+      "status": "rechecked",
+      "requires": [],
+      "proofs": [
+        "work/logarithmic-chain-insertions.md"
+      ],
+      "note": "From OS positivity, Wick domination, separated continuity and a radial locally integrable covariance with Coulomb tail: logarithmic chain moments, entire analytic vectors, an invariant point domain, unique self-adjoint closure, strong-resolvent convergence, and fixed-vector double-exponential spectral tails. A proved implication under displayed hypotheses, not a construction of the target field; no operator-norm or ordered-tube claim."
+    },
+    {
+      "id": "TANGENT_INSERTION_INPUTS",
+      "title": "Inherited all-tangent radial covariance and separated-hierarchy inputs",
+      "status": "historical_not_reaudited",
+      "requires": [],
+      "proofs": [
+        "work/logarithmic-chain-insertions.md"
+      ],
+      "note": "Section 7 names the pinned predecessor covariance, mass-representation and higher-point locators. The full analytic chains are not newly re-certified. Contact-normal-order OS intertwining is reconstructed; no ordinary Gaussian deconvolution is used."
+    },
+    {
+      "id": "TANGENT_POINT_CLOSURE",
+      "title": "Application of the canonical insertion construction to the inherited Ising tangent class",
+      "status": "conditional",
+      "requires": [
+        "LOG_CHAIN_INSERTIONS",
+        "TANGENT_INSERTION_INPUTS"
+      ],
+      "proofs": [
+        "work/logarithmic-chain-insertions.md"
+      ],
+      "note": "The inherited tangent hypotheses would give the point closures without one-dimensional tail integrability or Coulomb exclusion. This is kept separate from the proved abstract theorem because the entire predecessor analytic chain was not re-audited. No full limit or all-tangent Euclidean symmetry is inferred."
+    },
+    {
+      "id": "GAUSSIAN_INSERTION_OBSTRUCTION",
+      "title": "Gaussian bounded-insertion criterion and a genuine Coulomb obstruction",
+      "status": "rechecked",
+      "requires": [],
+      "proofs": [
+        "work/logarithmic-chain-insertions.md"
+      ],
+      "note": "Direct coherent lower and Fock upper estimates give boundedness iff sum_k C(kt) is finite. For C(t)=a/t the point insertion is genuinely unbounded. This refutes removing the summable-tail premise from the old bounded-insertion lemma, not rotations or the original CFT target."
     }
   ],
   "routes": [
@@ -414,12 +457,13 @@
         "O5"
       ],
       "entry": [
+        "work/logarithmic-chain-insertions.md",
         "input/problem.md",
         "../critical-3d-ising-conformal-limit/README.md",
         "work/selected-bubble-source-scales.md"
       ],
-      "next": "Bounded challenger activated after the auxiliary-only route review: inspect the inherited scale-flow normalization and cocycle obstruction before any further generic contact/coupling extension. Identify one precise route to O1 or O2 and verify its actual source dependencies; no inherited theorem is promoted by this scheduling decision.",
-      "exit": "An implication or an inherited tangent theorem must not be relabeled as a fixed-power, full-sequence construction."
+      "next": "The scale-flow audit finds no new native covariance contraction or summable normalization error. The bounded O4 challenger now constructs canonical unbounded insertions under explicit inherited tangent hypotheses and proves that Coulomb Gaussian insertions really are unbounded. Test domain-stable ordered tube products and uniform spectral-tail estimates for the complexly translated endpoint-vector families in the two-middle-insertion rotation induction. Fixed-real-vector estimates and strong-resolvent convergence do not supply those uniform bounds.",
+      "exit": "Do not retry a universal bounded-insertion extension at the Coulomb endpoint: the Gaussian counterexample rules it out. Another general self-adjointness lemma or logarithmic constant is not a successful next batch. Require a verified tube/domain estimate or return to native source-scale meeting or normalization. No conditional tangent theorem is a fixed-power, full-sequence CFT construction."
     },
     {
       "id": "R4",
@@ -461,7 +505,7 @@
     "Update an existing route record for small steps. Do not add a separate continuation, review and ledger for every lemma by default.",
     "A reproducible finite check validates that check, not a universal external theorem. Distinguish self-review, external source checking and an actually independent proof review."
   ],
-  "coverage": "The existing source quarantine and concurrent FK cut-transfer claims are preserved. New finite marked-boundary coupling and local physical-witness bounds remove complete-cluster enclosure from a sufficient lower certificate. Only fixed-source boundary convergence is proved at exact criticality; no scale-uniform positive defect is established. The two prior numerical/exhaustion bundles remain explicit pending records, not implicit published inputs.",
+  "coverage": "The existing source quarantine and concurrent FK cut-transfer claims are preserved. New finite marked-boundary coupling and local physical-witness bounds remove complete-cluster enclosure from a sufficient lower certificate. Only fixed-source boundary convergence is proved at exact criticality; no scale-uniform positive defect is established. The two prior numerical/exhaustion bundles remain explicit pending records, not implicit published inputs. The R3 insertion batch separates a proved general analytic theorem from its inherited all-tangent application, and supplies a sharp Gaussian obstruction to the bounded-operator extension. No original obligation is discharged. The nine paths restored in starting commit 20caae817532 are now indexed without re-certifying their proofs or replaying their checks. This batch ran the new mathematical suite and incremental registry/generated-link checks; the full metadata CLI could not finish because the connector workspace lacks unchanged managed file bodies.",
   "managed_files": [
     "ENTRY.md",
     "README.md",
@@ -489,6 +533,18 @@
     "checks/check_boundary_local_witness.py",
     "input/sources/boundary-local-witness.json",
     "output/boundary-local-witness-checks.json",
-    "input/pending-rooted-exhaustion-package.json"
+    "input/pending-rooted-exhaustion-package.json",
+    "checks/check_rooted_exhaustion.py",
+    "checks/check_wired_source_brackets.py",
+    "input/restored-analytic-boundary-packages-2026-10-04.json",
+    "input/sources/critical-rooted-exhaustion.json",
+    "input/sources/wired-source-brackets.json",
+    "output/rooted-exhaustion-checks.json",
+    "output/wired-source-bracket-checks.json",
+    "work/critical-rooted-exhaustion.md",
+    "work/wired-source-brackets.md",
+    "work/logarithmic-chain-insertions.md",
+    "checks/check_logarithmic_chain_insertions.py",
+    "output/logarithmic-chain-insertion-checks.json"
   ]
 }
