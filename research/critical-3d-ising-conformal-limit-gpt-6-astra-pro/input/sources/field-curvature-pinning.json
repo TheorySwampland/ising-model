@@ -1,0 +1,54 @@
+{
+  "research_date": "2026-10-04",
+  "starting_main": "ed1abd7d30fbaea51de92e8444493e873ccae8d7",
+  "read_only_predecessor_tree": "bc5e56f23a2038a2aa6cc7f804ce2fb5a5c00b04",
+  "primary_inputs": [
+    {
+      "id": "DSS_ARBITRARY_FIELDS",
+      "title": "A New Correlation Inequality for Ising models with external fields",
+      "authors": [
+        "Jian Ding",
+        "Jian Song",
+        "Rongfeng Sun"
+      ],
+      "version": "arXiv:2107.09243v3",
+      "url": "https://arxiv.org/html/2107.09243v3",
+      "locator": "Corollary 1.3, equation (1.4); its two proofs in Section 3",
+      "statement": "On any finite pair-ferromagnetic Ising graph, Cov_g(sigma_a,sigma_b) <= E_0 sigma_a sigma_b for every real external-field vector g, including mixed signs.",
+      "checked_scope": "Finite nonnegative pair couplings; g is arbitrary and the comparison state is zero field on the same graph. The primary theorem is attributed, not replaced by finite regression.",
+      "prior_project_locator": "input/dss-binary-bochner-source.json",
+      "prior_project_git_blob": "c549373521ebe6407402ba91fc2fb5082c15b138"
+    }
+  ],
+  "derived_not_imported": [
+    "The negative Hessian at the zero-field maximum is a positive-semidefinite fixed-pair fourth-cumulant slice.",
+    "A positive-field ghost spin and a one-row Schur complement yield a matrix GHS inequality and Loewner covariance decrease on the nonnegative field orthant.",
+    "Source-matrix Cauchy--Schwarz controls every hidden-site source third leg by the original fourth defect.",
+    "Binary one-site reweighting gives sharp small-field central-cumulant transport and the global -D/3 <= D_h <= D bound.",
+    "Monotone field coupling and the original zero-field covariance give an effective magnetic pinning budget, including qualitative all-moment stability."
+  ],
+  "finite_structural_inputs": "Spin flip, sigma_i^2=1, analytic differentiation of finite partition sums, positive-semidefinite Schur complements, and a common-uniform attractive heat-bath coupling are reconstructed in the proof.",
+  "not_inferred": [
+    "No positivity of the full pair-index flattened cumulant tensor.",
+    "No Loewner covariance domination at arbitrary mixed-sign fields.",
+    "No coupling/bond monotonicity of the fourth defect, CJN repair, or iteration of the one-site comparison after its zero-field premise is lost.",
+    "No bound for a current-dependent/adaptive choice of pins without its likelihood.",
+    "No scale-uniform positive critical fourth defect, unique continuum limit, fixed exponent or conformal covariance."
+  ],
+  "continuation_provenance": {
+    "read_only_prior_notes": [
+      "work/pinned-ghs-macroscopic-defect.md",
+      "work/magnetic-saturation-mesoscopic-defect.md",
+      "work/source-resolved-contrast.md",
+      "../critical-3d-ising-conformal-limit/work/ginibre-cluster-deletion.md"
+    ],
+    "pending_overlay_record": "input/pending-pinned-ghs-overlay.json",
+    "reconciliation": "The new live registry incorporates the two already published magnetic/pinned-GHS evidence batches, then records the current field-curvature deductions. Historical proof, report, source, pending-record and checker bytes are preserved.",
+    "remote_base_front_blobs": {
+      "input/research-plan.json": "557f32445c10263f01d19c5d08a69243e549e430",
+      "output/status.md": "4f2f298e329f35179d2f453b75f8c212defd2060",
+      "CATALOG.md": "2c361ae70c720adf80fceb35eaf72496930556d1"
+    }
+  },
+  "verification": "Exploratory floating enumeration suggested the conjecture but is not proof evidence. The committed suite uses exact integer/rational arithmetic and explicit false-extension controls. The universal deduction rests on the written proof plus DSS. Self-review only; no independent-agent or formal certification."
+}

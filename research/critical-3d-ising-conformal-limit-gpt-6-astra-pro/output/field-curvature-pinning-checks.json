@@ -1,0 +1,58 @@
+{
+  "all_exact_checks_passed": true,
+  "arithmetic": "Integer spin enumeration, exact rational covariance/cumulants, and Schur elimination without eigenvalue tolerances.",
+  "counts": {
+    "centered_log_mgf_curvature_checks": 1500,
+    "direct_field_line_hessians": 455,
+    "fourth_slice_psd": 455,
+    "ghost_schur_identities": 12291,
+    "hidden_pin_cauchy_and_remainder_bounds": 500,
+    "matrix_ghs_psd": 500,
+    "models": 25,
+    "multi_site_magnetic_budgets": 300,
+    "one_sign_wasserstein_identities": 108,
+    "one_site_central_transport_cases": 3500,
+    "ordered_field_covariance_psd": 100,
+    "positive_schur_pivots": 5401,
+    "rational_minimization_identities": 2501,
+    "sharp_single_spin_equalities": 168,
+    "slice_anchor_diagonal_identities": 3305,
+    "source_matrix_psd": 100,
+    "zero_schur_rows": 2044
+  },
+  "distinct_site_iteration_counterexample": {
+    "edge_tanh": "1/2",
+    "false_product_lower": "135/256",
+    "field_tanh": [
+      "1/2",
+      "1/2"
+    ],
+    "one_site_D": "723/128",
+    "source": [
+      1,
+      1
+    ],
+    "two_site_D": "-100/27",
+    "zero_field_D": "15"
+  },
+  "examples": [
+    {
+      "fourth_slices": 78,
+      "model": "twelve-site-grid",
+      "spins_enumerated": 4096
+    }
+  ],
+  "mixed_sign_field_counterexample": {
+    "contrast_variance_tilted": "54/49",
+    "contrast_variance_zero": "1"
+  },
+  "negative_controls_rejected": [
+    "PSD of arbitrary pair-index flattening",
+    "nonnegative-source hypothesis dropped from fourth-source matrix",
+    "Loewner covariance domination extended to mixed-sign fields",
+    "zero-field one-site retention multiplied at two different field sites"
+  ],
+  "proof_sha256": "9aba2e221de5cd35d5f32aa649616b34139effa28409ead35cceeef195d3d2ed",
+  "scope": "Only the listed finite identities, positive matrices and negative controls. The universal result uses the written proof and DSS Corollary 1.3; no critical amplitude, full-history audit, independent-agent or formal certification.",
+  "script_sha256": "63887a4881cb2b42e98457e67e5aa4b37854521ef399b19c63f4c8b0a93ab077"
+}

@@ -1,6 +1,6 @@
 # Complete artifact catalogue
 
-Generated from the pinned 1840897ac3b1 inventory plus current registered/local files. Baseline: 293 files; indexed now: 338.
+Generated from the pinned 1840897ac3b1 inventory plus current registered/local files. Baseline: 293 files; indexed now: 355.
 
 This is a navigation index, not a list of established theorems. Read [current status](output/status.md) and its source alerts before using a historical claim. Old paths are preserved; later papers and inherited audits can qualify an earlier proof without erasing its record.
 
@@ -87,7 +87,7 @@ This is a navigation index, not a list of established theorems. Read [current st
 * [work/review-weak-thermal-tilt.md](work/review-weak-thermal-tilt.md)
 * [work/review-weighted-tree-information.md](work/review-weighted-tree-information.md)
 
-## Derivations, repairs and working notes (80)
+## Derivations, repairs and working notes (83)
 
 * [work/annealed-current-charge-trace.md](work/annealed-current-charge-trace.md)
 * [work/axial-cone-tangent-rotation.md](work/axial-cone-tangent-rotation.md)
@@ -114,6 +114,7 @@ This is a navigation index, not a list of established theorems. Read [current st
 * [work/even-bridge-contact.md](work/even-bridge-contact.md)
 * [work/even-channel-curvature-criterion.md](work/even-channel-curvature-criterion.md)
 * [work/even-spectral-gap-criterion.md](work/even-spectral-gap-criterion.md)
+* [work/field-curvature-and-pinning-budget.md](work/field-curvature-and-pinning-budget.md)
 * [work/finite-bond-resummation.md](work/finite-bond-resummation.md)
 * [work/fk-parity-cut-transfer.md](work/fk-parity-cut-transfer.md)
 * [work/free-state-local-thermal-window.md](work/free-state-local-thermal-window.md)
@@ -123,6 +124,7 @@ This is a navigation index, not a list of established theorems. Read [current st
 * [work/harmonic-cut-finite-order-audit.md](work/harmonic-cut-finite-order-audit.md)
 * [work/logarithmic-chain-insertions.md](work/logarithmic-chain-insertions.md)
 * [work/loop-corrected-binary-gap.md](work/loop-corrected-binary-gap.md)
+* [work/magnetic-saturation-mesoscopic-defect.md](work/magnetic-saturation-mesoscopic-defect.md)
 * [work/many-source-deletions.md](work/many-source-deletions.md)
 * [work/microscopic-energy-and-wick-square.md](work/microscopic-energy-and-wick-square.md)
 * [work/noise-percolation-sharpness.md](work/noise-percolation-sharpness.md)
@@ -138,6 +140,7 @@ This is a navigation index, not a list of established theorems. Read [current st
 * [work/overlapping-cycle-obstructions.md](work/overlapping-cycle-obstructions.md)
 * [work/parity-core-source-comparison.md](work/parity-core-source-comparison.md)
 * [work/partition-dilation-balanced-squares.md](work/partition-dilation-balanced-squares.md)
+* [work/pinned-ghs-macroscopic-defect.md](work/pinned-ghs-macroscopic-defect.md)
 * [work/polynomial-cumulant-hierarchy.md](work/polynomial-cumulant-hierarchy.md)
 * [work/quadratic-overlap-information.md](work/quadratic-overlap-information.md)
 * [work/random-deleted-field-transport.md](work/random-deleted-field-transport.md)
@@ -181,7 +184,7 @@ This is a navigation index, not a list of established theorems. Read [current st
 * [ENTRY.md](ENTRY.md)
 * [README.md](README.md)
 
-## Executable checks (not proof certification) (59)
+## Executable checks (not proof certification) (62)
 
 * [checks/check_annealed_charge_trace.py](checks/check_annealed_charge_trace.py)
 * [checks/check_axial_cone_rotation.py](checks/check_axial_cone_rotation.py)
@@ -202,6 +205,7 @@ This is a navigation index, not a list of established theorems. Read [current st
 * [checks/check_even_bridge_response.py](checks/check_even_bridge_response.py)
 * [checks/check_even_channel_curvature.py](checks/check_even_channel_curvature.py)
 * [checks/check_even_spectral_gap.py](checks/check_even_spectral_gap.py)
+* [checks/check_field_curvature_pinning.py](checks/check_field_curvature_pinning.py)
 * [checks/check_finite_bond_resummation.py](checks/check_finite_bond_resummation.py)
 * [checks/check_fk_deletion_transport.py](checks/check_fk_deletion_transport.py)
 * [checks/check_fk_parity_cut_transfer.py](checks/check_fk_parity_cut_transfer.py)
@@ -209,6 +213,7 @@ This is a navigation index, not a list of established theorems. Read [current st
 * [checks/check_gaussian_readout.py](checks/check_gaussian_readout.py)
 * [checks/check_logarithmic_chain_insertions.py](checks/check_logarithmic_chain_insertions.py)
 * [checks/check_loop_gap_comparison.py](checks/check_loop_gap_comparison.py)
+* [checks/check_magnetic_saturation.py](checks/check_magnetic_saturation.py)
 * [checks/check_monotone_source_packing.py](checks/check_monotone_source_packing.py)
 * [checks/check_noise_percolation_obstructions.py](checks/check_noise_percolation_obstructions.py)
 * [checks/check_nonuniform_thermal_bootstrap.py](checks/check_nonuniform_thermal_bootstrap.py)
@@ -218,6 +223,7 @@ This is a navigation index, not a list of established theorems. Read [current st
 * [checks/check_overlapping_cycle_obstructions.py](checks/check_overlapping_cycle_obstructions.py)
 * [checks/check_parity_core_and_min_cuts.py](checks/check_parity_core_and_min_cuts.py)
 * [checks/check_partition_dilation.py](checks/check_partition_dilation.py)
+* [checks/check_pinned_ghs_defect.py](checks/check_pinned_ghs_defect.py)
 * [checks/check_polynomial_cumulant_hierarchy.py](checks/check_polynomial_cumulant_hierarchy.py)
 * [checks/check_quadratic_overlap_information.py](checks/check_quadratic_overlap_information.py)
 * [checks/check_random_deletion_stability.py](checks/check_random_deletion_stability.py)
@@ -243,13 +249,14 @@ This is a navigation index, not a list of established theorems. Read [current st
 * [checks/check_weighted_tree_information.py](checks/check_weighted_tree_information.py)
 * [checks/check_wired_source_brackets.py](checks/check_wired_source_brackets.py)
 
-## Inputs, provenance and decision registry (19)
+## Inputs, provenance and decision registry (21)
 
 * [input/archive-inventory-2026-10-04.json](input/archive-inventory-2026-10-04.json)
 * [input/certificates/overlapping-square-separator.json](input/certificates/overlapping-square-separator.json)
 * [input/continuation-provenance-2026-10-03-B.json](input/continuation-provenance-2026-10-03-B.json)
 * [input/continuation-provenance-2026-10-03.json](input/continuation-provenance-2026-10-03.json)
 * [input/dss-binary-bochner-source.json](input/dss-binary-bochner-source.json)
+* [input/pending-pinned-ghs-overlay.json](input/pending-pinned-ghs-overlay.json)
 * [input/pending-rooted-contact-package.json](input/pending-rooted-contact-package.json)
 * [input/pending-rooted-exhaustion-package.json](input/pending-rooted-exhaustion-package.json)
 * [input/problem.md](input/problem.md)
@@ -260,12 +267,13 @@ This is a navigation index, not a list of established theorems. Read [current st
 * [input/restored-batches-2026-10-03.json](input/restored-batches-2026-10-03.json)
 * [input/restored-charge-trace-2026-10-03.json](input/restored-charge-trace-2026-10-03.json)
 * [input/restored-continuation-B-2026-10-03.json](input/restored-continuation-B-2026-10-03.json)
+* [input/restored-magnetic-saturation-2026-10-04.json](input/restored-magnetic-saturation-2026-10-04.json)
 * [input/restored-selected-scales-2026-10-03.json](input/restored-selected-scales-2026-10-03.json)
 * [input/restored-sparse-bonds-2026-10-04.json](input/restored-sparse-bonds-2026-10-04.json)
 * [input/restored-spectral-cutoff-2026-10-04.json](input/restored-spectral-cutoff-2026-10-04.json)
 * [input/restored-thermal-energy-2026-10-04.json](input/restored-thermal-energy-2026-10-04.json)
 
-## Outputs and recorded checks (61)
+## Outputs and recorded checks (67)
 
 * [output/annealed-charge-trace-checks.json](output/annealed-charge-trace-checks.json)
 * [output/axial-cone-metadata-checks.json](output/axial-cone-metadata-checks.json)
@@ -287,6 +295,8 @@ This is a navigation index, not a list of established theorems. Read [current st
 * [output/even-bridge-response-checks.json](output/even-bridge-response-checks.json)
 * [output/even-channel-curvature-checks.json](output/even-channel-curvature-checks.json)
 * [output/even-spectral-gap-checks.json](output/even-spectral-gap-checks.json)
+* [output/field-curvature-metadata-checks.json](output/field-curvature-metadata-checks.json)
+* [output/field-curvature-pinning-checks.json](output/field-curvature-pinning-checks.json)
 * [output/finite-bond-resummation-checks.json](output/finite-bond-resummation-checks.json)
 * [output/fk-deletion-transport-checks.json](output/fk-deletion-transport-checks.json)
 * [output/fk-parity-cut-transfer-checks.json](output/fk-parity-cut-transfer-checks.json)
@@ -294,6 +304,8 @@ This is a navigation index, not a list of established theorems. Read [current st
 * [output/gaussian-readout-checks.json](output/gaussian-readout-checks.json)
 * [output/logarithmic-chain-insertion-checks.json](output/logarithmic-chain-insertion-checks.json)
 * [output/loop-gap-checks.json](output/loop-gap-checks.json)
+* [output/magnetic-saturation-checks.json](output/magnetic-saturation-checks.json)
+* [output/magnetic-saturation-metadata-checks.json](output/magnetic-saturation-metadata-checks.json)
 * [output/monotone-source-packing-checks.json](output/monotone-source-packing-checks.json)
 * [output/noise-percolation-obstruction-checks.json](output/noise-percolation-obstruction-checks.json)
 * [output/nonuniform-thermal-bootstrap-checks.json](output/nonuniform-thermal-bootstrap-checks.json)
@@ -303,6 +315,8 @@ This is a navigation index, not a list of established theorems. Read [current st
 * [output/overlapping-cycle-obstruction-checks.json](output/overlapping-cycle-obstruction-checks.json)
 * [output/parity-core-and-min-cuts-checks.json](output/parity-core-and-min-cuts-checks.json)
 * [output/partition-dilation-checks.json](output/partition-dilation-checks.json)
+* [output/pinned-ghs-defect-checks.json](output/pinned-ghs-defect-checks.json)
+* [output/pinned-ghs-metadata-checks.json](output/pinned-ghs-metadata-checks.json)
 * [output/polynomial-cumulant-hierarchy-checks.json](output/polynomial-cumulant-hierarchy-checks.json)
 * [output/quadratic-overlap-information-checks.json](output/quadratic-overlap-information-checks.json)
 * [output/random-deletion-stability-checks.json](output/random-deletion-stability-checks.json)
@@ -329,7 +343,7 @@ This is a navigation index, not a list of established theorems. Read [current st
 * [output/weighted-tree-information-checks.json](output/weighted-tree-information-checks.json)
 * [output/wired-source-bracket-checks.json](output/wired-source-bracket-checks.json)
 
-## Source records (36)
+## Source records (39)
 
 * [input/sources/annealed-charge-trace.json](input/sources/annealed-charge-trace.json)
 * [input/sources/axial-cone-tangent-rotation.json](input/sources/axial-cone-tangent-rotation.json)
@@ -343,12 +357,15 @@ This is a navigation index, not a list of established theorems. Read [current st
 * [input/sources/defect-channel-order.json](input/sources/defect-channel-order.json)
 * [input/sources/electrical-contact-expansion.json](input/sources/electrical-contact-expansion.json)
 * [input/sources/even-bridge-response.json](input/sources/even-bridge-response.json)
+* [input/sources/field-curvature-pinning.json](input/sources/field-curvature-pinning.json)
 * [input/sources/finite-bond-resummation.json](input/sources/finite-bond-resummation.json)
 * [input/sources/fk-deletion-transport.json](input/sources/fk-deletion-transport.json)
 * [input/sources/fk-parity-cut-transfer.json](input/sources/fk-parity-cut-transfer.json)
 * [input/sources/ising-infrared-bound.json](input/sources/ising-infrared-bound.json)
+* [input/sources/magnetic-saturation-mesoscopic-defect.json](input/sources/magnetic-saturation-mesoscopic-defect.json)
 * [input/sources/nonuniform-thermal-bootstrap.json](input/sources/nonuniform-thermal-bootstrap.json)
 * [input/sources/parity-core-min-cuts.json](input/sources/parity-core-min-cuts.json)
+* [input/sources/pinned-ghs-macroscopic-defect.json](input/sources/pinned-ghs-macroscopic-defect.json)
 * [input/sources/positive-kernel-contraction.json](input/sources/positive-kernel-contraction.json)
 * [input/sources/random-deletion-capacity.json](input/sources/random-deletion-capacity.json)
 * [input/sources/reassessment-2026-10-04.json](input/sources/reassessment-2026-10-04.json)
