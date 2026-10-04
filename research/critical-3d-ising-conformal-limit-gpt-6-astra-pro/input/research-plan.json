@@ -201,6 +201,24 @@
         "input/sources/two-terminal-four-phase-response.json"
       ],
       "note": "Only nonvanishing is imported. A uniform two-edge-path approximation handles the primary paper common-coupling convention. The all-phase full-covariance ratio is not an external input, and a Lee--Yang-only countercheck prohibits dropping ferromagnetism."
+    },
+    {
+      "id": "DSS_BOUNDARY_INFLUENCE",
+      "status": "established_input",
+      "statement": "DSS Theorem 1.1 (1.3): one-site boundary influence at arbitrary mixed-sign background is bounded by the zero-background influence.",
+      "evidence": [
+        "input/sources/sparse-transcript-entropy.json"
+      ],
+      "note": "Includes infinite fields at the revealed site. The predecessor sequential-reveal proof is reconstructed; the covariance corollary alone is not used as a replacement."
+    },
+    {
+      "id": "CRITICAL_IR_ENVELOPE",
+      "status": "established_input",
+      "statement": "Three-dimensional critical nearest-neighbour infrared bounds G(x)<=C/(1+|x|) and chi_N<=C N^2.",
+      "evidence": [
+        "input/sources/sparse-transcript-entropy.json"
+      ],
+      "note": "ADC Theorem 5.6 and (5.37), checked in d>2 and beta<=beta_c. No four-dimensional limit or critical exponent is imported."
     }
   ],
   "claims": [
@@ -868,6 +886,117 @@
         "work/two-terminal-four-phase-response.md"
       ],
       "note": "J_xy=(1-g^2)^2/4*(abs(phi_++)^2-abs(phi_+-)^2) for arbitrary remaining phases. This is a proved identity, not a proof of its nonnegative sign for arbitrary support. A positive three-spin multivariate Lee--Yang law with nonnegative correlations violates the desired order and GKS; it is not a pair-ferromagnetic or critical-Ising counterexample."
+    },
+    {
+      "id": "SERIES_PARALLEL_PHASE_TRANSFER",
+      "title": "All-phase full-covariance transfer bound on arbitrary-size two-terminal series-parallel networks",
+      "status": "rechecked",
+      "requires": [],
+      "proofs": [
+        "work/series-parallel-phase-transfer.md"
+      ],
+      "note": "Exact spin-flip transfer matrices have singular values abs(a)+abs(b) and abs(a)-abs(b). Series uses condition-number submultiplicativity; parallel uses entrywise multiplication with disjoint interiors. This proves normalized pinned modulus order and terminal zero-response ratios with no phase-count restriction, on the explicit topology class only. The cubic K4-minor guard prohibits applying the theorem to full boxes."
+    },
+    {
+      "id": "CACTUS_ALL_ZERO_RESPONSE",
+      "title": "Arbitrary-source cactus response ratios at every real zero, including later zeros",
+      "status": "rechecked",
+      "requires": [
+        "SERIES_PARALLEL_PHASE_TRANSFER",
+        "ORDINARY_MULTIVARIATE_LY"
+      ],
+      "proofs": [
+        "work/series-parallel-phase-transfer.md"
+      ],
+      "note": "Pruning one-terminal blocks gives nonzero scalar-phase attachments, so every pair on a cactus is covered. All nonnegative-source radial zeros are simple and their response ratios lie between Gxy and its reciprocal. This extends the first-zero pairwise consequence, not the inverse-covariance cone to later zeros. It gives no growing-source estimate on the actual critical lattice."
+    },
+    {
+      "id": "PHASE_MODULE_COMPOSITION",
+      "title": "Disjoint series/parallel composition of independently certified phase modules",
+      "status": "rechecked",
+      "requires": [
+        "SERIES_PARALLEL_PHASE_TRANSFER",
+        "FOUR_PHASE_RESPONSE"
+      ],
+      "proofs": [
+        "work/series-parallel-phase-transfer.md"
+      ],
+      "note": "The matrix proof allows arbitrary connected module interiors once their own transfer bounds and nonvanishing are supplied. The old four-phase theorem provides modules with at most two phased interior sites. Shared interiors or an uncertified many-terminal lattice block are not included."
+    },
+    {
+      "id": "FIELD_ENVELOPE_COVARIANCE",
+      "title": "Arbitrary magnetic envelopes and arbitrary many all-plus pin patterns minimize covariance",
+      "status": "rechecked",
+      "requires": [
+        "TWO_TERMINAL_PIN_ORDER"
+      ],
+      "proofs": [
+        "work/field-envelope-posterior-slack.md"
+      ],
+      "note": "Two positive ghost-spin coupling vectors (H+h)/2 and (H-h)/2, with a harmless positive ghost edge, reduce C_H<=C_h for H>=abs(h) to the reconstructed two-terminal Schur identity. For any nonnegative background, all-plus conditional covariance is below every prescribed many-site pattern. Arbitrary graph and support size; signed linear probes; no signed-field upper bound by C_0 or free-deletion order."
+    },
+    {
+      "id": "FULL_POSTERIOR_SCHUR_SLACK",
+      "title": "Complete nonlinear posterior-mean advantage is bounded above by the all-plus Schur slack",
+      "status": "rechecked",
+      "requires": [
+        "FIELD_ENVELOPE_COVARIANCE"
+      ],
+      "proofs": [
+        "work/field-envelope-posterior-slack.md"
+      ],
+      "note": "For a complete prescribed spin record, 0<=Cov(E[sigma_I|sigma_S])-Gamma_IS Gamma_SS^(-1)Gamma_SI<=Gamma_II-Gamma_IS Gamma_SS^(-1)Gamma_SI-C_(I|S+). The difference on the left is exactly the covariance of posterior minus affine means. A path has strictly positive slack but zero nonlinear advantage, so there is no reverse lower certificate. Normalized slack tending to zero is a sufficient criterion only; no such critical estimate is proved. Independent masks can be averaged; adaptive selection is not covered."
+    },
+    {
+      "id": "SIGN_AVERAGED_PHASE_ENVELOPE",
+      "title": "All-support independent-sign phase modulus comparison from spin-product envelopes",
+      "status": "rechecked",
+      "requires": [
+        "CURRENT"
+      ],
+      "proofs": [
+        "work/field-envelope-posterior-slack.md"
+      ],
+      "note": "Two-ghost GKS gives abs(E_h sigma_A)<=E_H sigma_A for H>=abs(h), with explicit nonnegative squared gaps for even/odd A. Walsh sign averaging therefore orders expected squared characteristic moduli for arbitrary real phases and support sizes, including cosine-zero values; pi/4 gives a marginal collision-probability order. This is not deterministic phase order or a statement at the growing-source Lee--Yang zeros."
+    },
+    {
+      "id": "TRANSCRIPT_ENTROPY_BUDGET",
+      "title": "Complete sparse-spin transcript entropy has an off-diagonal correlation-square budget",
+      "status": "rechecked",
+      "requires": [
+        "DSS_BOUNDARY_INFLUENCE",
+        "CURRENT"
+      ],
+      "proofs": [
+        "work/sparse-transcript-entropy.md"
+      ],
+      "note": "For any independent-of-spins mask, H(P|Q)<=log(2) sum_(i<j) P(B_i=B_j=1)G_ij^2. Independent Bernoulli masks satisfy H<=E2/2+16(log(2)-1/2)R4. The exact entropy chain, sequential influence bound and fourth martingale moment are proved; internally dependent masks cannot replace pair inclusion by p_i p_j."
+    },
+    {
+      "id": "NATIVE_SPARSE_ENTROPY",
+      "title": "All-scale critical dilute transcripts have bounded entropy and uniformly integrable likelihoods",
+      "status": "rechecked",
+      "requires": [
+        "TRANSCRIPT_ENTROPY_BUDGET",
+        "CRITICAL_IR_ENVELOPE"
+      ],
+      "proofs": [
+        "work/sparse-transcript-entropy.md"
+      ],
+      "note": "For D_N=[-N,N]^3, bubble_N=sum_(|z|<=2N)G(z)^2 and p=min(1,alpha/sqrt(|D_N| bubble_N)), H(P_N|Q_N)<=log(2)alpha^2/2 at every scale. This yields one-way contiguity and, for alpha_N->0, TV convergence. No tangent or Gaussian premise enters; entropy need not vanish at fixed alpha."
+    },
+    {
+      "id": "HS_TRANSCRIPT_ENTROPY",
+      "title": "Conditional all-strength Hilbert-Schmidt entropy bound and Gaussian determinant bracket",
+      "status": "rechecked",
+      "requires": [
+        "TRANSCRIPT_ENTROPY_BUDGET",
+        "CRITICAL_IR_ENVELOPE"
+      ],
+      "proofs": [
+        "work/sparse-transcript-entropy.md"
+      ],
+      "note": "Under explicit strong L2 covariance convergence on an enclosing cube, p_N chi_N->alpha gives limsup H<=alpha^2||K_D||_HS^2/4 for every finite alpha. Gaussian probe convergence additionally gives the lower endpoint sum_j(alpha lambda_j-log(1+alpha lambda_j))/2. These are implications, not new critical branch constructions. Uniform likelihood integrability does not extend the earlier full posterior theorem or deterministic phase comparison."
     }
   ],
   "routes": [
@@ -888,7 +1017,7 @@
     {
       "id": "R2",
       "name": "Native current geometry / positive fourth defect",
-      "state": "parked",
+      "state": "next",
       "targets": [
         "O3"
       ],
@@ -897,13 +1026,13 @@
         "work/field-curvature-and-pinning-budget.md",
         "work/pinned-ghs-macroscopic-defect.md"
       ],
-      "next": "A dilute deterministic grid with order N^3/chi_N sites and fixed positive fields now gives order-one connected-variance suppression on the actual critical lattice. Its Gaussian Schur contribution is exactly saturated by a Gaussian-limit pair-Ising calibration family. Preserve the native-current and boundary certificates; do not infer a fourth-defect lower bound from this high-budget response or from a rare all-plus conditional law.",
+      "next": "Return to a source-normalized native-current meeting or non-Gaussian excess mechanism. The all-scale sparse observation entropy budget and dilute pinned covariance suppression are Gaussian-compatible; neither is a positive original fourth defect. Preserve their exact masks, likelihoods and boundary conventions when comparing them.",
       "exit": "Reopen for a source-normalized non-Gaussian excess mechanism with a controlled likelihood or a direct native-current meeting lower estimate. Another pin constant, Gaussian conditioning comparison, or free-deletion substitution does not change O3."
     },
     {
       "id": "R3",
       "name": "Scale normalization, uniqueness and conformal covariance",
-      "state": "next",
+      "state": "challenger",
       "targets": [
         "O1",
         "O2",
@@ -912,11 +1041,12 @@
       ],
       "entry": [
         "input/problem.md",
-        "work/two-terminal-four-phase-response.md",
-        "../critical-3d-ising-conformal-limit/README.md"
+        "work/field-envelope-posterior-slack.md",
+        "work/series-parallel-phase-transfer.md",
+        "work/two-terminal-four-phase-response.md"
       ],
-      "next": "The bounded normalization investigation proves a full-covariance zero-response comparison with at most two phases outside a terminal pair, and an exact arbitrary-support reduction to opposite-versus-aligned pinned characteristic moduli. The unrestricted sign and the centered geometric zero flux remain unproved. Continue only toward the growing-source comparison or a direct native scale/shape contraction; a finite-support theorem does not meet the original normalization success criterion.",
-      "exit": "Require new control on the unbounded geometric source, a summable normalization error, or an actual covariance/shape contraction. More finite matrix tests, the four-phase inequality alone, and all-tangent rotations do not prove O1/O2. The unrestricted modulus identity must not be relabeled as a proved inequality."
+      "next": "Retain the unrestricted deterministic-phase or direct centered scale-flux question as a bounded challenger. Series-parallel all-phase comparison and the general-graph independently sign-averaged inequality are preserved. This batch obtained no general deterministic-phase inequality; unsuccessful numerical searches are not proof.",
+      "exit": "Require actual growing-source control, a summable normalization error or native covariance/shape contraction. Independent phase-sign averaging, a finite module extension or entropy integrability does not establish pure-power amplitude or full uniqueness."
     },
     {
       "id": "R4",
@@ -936,19 +1066,17 @@
     {
       "id": "R5",
       "name": "Full posterior information and random deleted boundary response",
-      "state": "parked",
+      "state": "completed_this_batch",
       "targets": [
         "O3"
       ],
       "entry": [
+        "work/sparse-transcript-entropy.md",
         "work/bulk-pin-posterior-chaos.md",
-        "work/common-posterior-bochner.md",
-        "work/binary-channel-ledger.md",
-        "work/source-occupation-resolvent.md",
-        "work/boundary-prediction-and-screening.md"
+        "work/field-envelope-posterior-slack.md"
       ],
-      "next": "The pending bulk-spin posterior proof is now restored and registered under explicit strong L2 covariance, small envelope defect, and alpha norm(K)<1 hypotheses. It controls the full independent-mask transcript, not plane/overlap ultraviolet sectors or rare all-plus records. Preserve the concurrent Schur-pinning response without applying this typical-transcript theorem to its conditioning event.",
-      "exit": "Reopen only for a calibrated native response incompatible with the proved Gaussian posterior, or a new ultraviolet/likelihood estimate. No new critical Gaussian branch or fourth-defect lower bound follows from the conditional transfer theorem."
+      "next": "The entropy budget removes a full-transcript likelihood uniform-integrability obstruction at every finite observation strength. It does not show that coarse Gaussian statistics exhaust the microscopic record. Preserve the exact entropy bracket and prior full-posterior theorem with its original strength restriction; do not identify rare all-plus records with typical observations.",
+      "exit": "Reopen for a vanishing conditional entropy remainder after coarse statistics, or a calibrated native response incompatible with the Gaussian bracket. More entropy constants or finite record tests do not prove O3."
     }
   ],
   "operation": [
@@ -959,7 +1087,7 @@
     "Update an existing route record for small steps. Do not add a separate continuation, review and ledger for every lemma by default.",
     "A reproducible finite check validates that check, not a universal external theorem. Distinguish self-review, external source checking and an actually independent proof review."
   ],
-  "coverage": "The pending bulk-spin posterior evidence is restored byte-for-byte and reconciled with the concurrent Schur-pinning results, without overwriting their proof or route boundaries. A bounded normalization investigation now proves opposite-versus-aligned two-pin covariance order and a four-phase full-covariance Lee--Yang response bound, including the fixed-support actual critical-state passage. An unrestricted normalized characteristic-modulus identity identifies the next open step; its sign and growing-source centered flux are not proved. The original O1/O2 success criterion is still unmet. All five complete obligations and the CJN quarantine remain unchanged.",
+  "coverage": "The already published series-parallel and field-envelope evidence is now reconciled in the live registry and catalogue, with all restored bytes preserved. The deterministic unrestricted phase comparison remains unproved. A separate finite entropy-chain deduction from the audited DSS boundary-influence theorem controls complete native sparse-spin transcript laws. It gives an unconditional all-scale critical bubble-based entropy budget, and, under explicit strong L2 covariance convergence, a p chi-scale entropy bound at every finite strength. A Gaussian-branch determinant bracket identifies the small-strength leading coefficient. Uniform likelihood integrability is proved, but fixed-strength entropy equality, complete posterior sufficiency beyond the earlier L2 domain and any positive limiting fourth defect remain unproved. All original obligations and source quarantines are retained.",
   "managed_files": [
     "CATALOG.md",
     "ENTRY.md",
@@ -969,6 +1097,7 @@
     "checks/check_bulk_pin_posterior.py",
     "checks/check_cjn_free_repair.py",
     "checks/check_field_curvature_pinning.py",
+    "checks/check_field_envelope.py",
     "checks/check_fk_parity_cut_transfer.py",
     "checks/check_logarithmic_chain_insertions.py",
     "checks/check_magnetic_saturation.py",
@@ -977,6 +1106,8 @@
     "checks/check_rooted_exhaustion.py",
     "checks/check_rooted_parity_corridors.py",
     "checks/check_schur_pinning.py",
+    "checks/check_series_parallel_phase.py",
+    "checks/check_sparse_transcript_entropy.py",
     "checks/check_spectral_cutoff_rotation.py",
     "checks/check_two_terminal_four_phase.py",
     "checks/check_wired_source_brackets.py",
@@ -987,19 +1118,24 @@
     "input/research-plan.json",
     "input/restored-analytic-boundary-packages-2026-10-04.json",
     "input/restored-bulk-posterior-2026-10-05.json",
+    "input/restored-field-envelope-2026-10-05.json",
     "input/restored-magnetic-saturation-2026-10-04.json",
+    "input/restored-series-parallel-2026-10-05.json",
     "input/restored-spectral-cutoff-2026-10-04.json",
     "input/sources/axial-cone-tangent-rotation.json",
     "input/sources/boundary-local-witness.json",
     "input/sources/bulk-pin-posterior-chaos.json",
     "input/sources/critical-rooted-exhaustion.json",
     "input/sources/field-curvature-pinning.json",
+    "input/sources/field-envelope-posterior-slack.json",
     "input/sources/fk-parity-cut-transfer.json",
     "input/sources/magnetic-saturation-mesoscopic-defect.json",
     "input/sources/pinned-ghs-macroscopic-defect.json",
     "input/sources/reassessment-2026-10-04.json",
     "input/sources/rooted-parity-corridors.json",
     "input/sources/schur-pinning-capacity.json",
+    "input/sources/series-parallel-phase-transfer.json",
+    "input/sources/sparse-transcript-entropy.json",
     "input/sources/two-terminal-four-phase-response.json",
     "input/sources/wired-source-brackets.json",
     "output/axial-cone-metadata-checks.json",
@@ -1010,6 +1146,8 @@
     "output/cjn-free-repair-checks.json",
     "output/field-curvature-metadata-checks.json",
     "output/field-curvature-pinning-checks.json",
+    "output/field-envelope-checks.json",
+    "output/field-envelope-metadata-checks.json",
     "output/fk-parity-cut-transfer-checks.json",
     "output/logarithmic-chain-insertion-checks.json",
     "output/magnetic-saturation-checks.json",
@@ -1021,6 +1159,10 @@
     "output/rooted-parity-corridor-checks.json",
     "output/schur-pinning-checks.json",
     "output/schur-pinning-metadata-checks.json",
+    "output/series-parallel-metadata-checks.json",
+    "output/series-parallel-phase-checks.json",
+    "output/sparse-transcript-entropy-checks.json",
+    "output/sparse-transcript-metadata-checks.json",
     "output/spectral-cutoff-rotation-checks.json",
     "output/status.md",
     "output/two-terminal-four-phase-checks.json",
@@ -1032,6 +1174,7 @@
     "work/cjn-free-response-repair.md",
     "work/critical-rooted-exhaustion.md",
     "work/field-curvature-and-pinning-budget.md",
+    "work/field-envelope-posterior-slack.md",
     "work/fk-parity-cut-transfer.md",
     "work/logarithmic-chain-insertions.md",
     "work/magnetic-saturation-mesoscopic-defect.md",
@@ -1039,6 +1182,8 @@
     "work/reassessment-2026-10-04.md",
     "work/rooted-parity-corridors.md",
     "work/schur-pinning-capacity.md",
+    "work/series-parallel-phase-transfer.md",
+    "work/sparse-transcript-entropy.md",
     "work/spectral-cutoff-rotation.md",
     "work/two-terminal-four-phase-response.md",
     "work/wired-source-brackets.md"

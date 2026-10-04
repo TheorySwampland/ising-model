@@ -22,7 +22,7 @@ Read the [reassessment](../work/reassessment-2026-10-04.md) and [CJN-free curren
 
 ## Affected and reusable claims
 
-The pending bulk-spin posterior evidence is restored byte-for-byte and reconciled with the concurrent Schur-pinning results, without overwriting their proof or route boundaries. A bounded normalization investigation now proves opposite-versus-aligned two-pin covariance order and a four-phase full-covariance Lee--Yang response bound, including the fixed-support actual critical-state passage. An unrestricted normalized characteristic-modulus identity identifies the next open step; its sign and growing-source centered flux are not proved. The original O1/O2 success criterion is still unmet. All five complete obligations and the CJN quarantine remain unchanged.
+The already published series-parallel and field-envelope evidence is now reconciled in the live registry and catalogue, with all restored bytes preserved. The deterministic unrestricted phase comparison remains unproved. A separate finite entropy-chain deduction from the audited DSS boundary-influence theorem controls complete native sparse-spin transcript laws. It gives an unconditional all-scale critical bubble-based entropy budget, and, under explicit strong L2 covariance convergence, a p chi-scale entropy bound at every finite strength. A Gaussian-branch determinant bracket identifies the small-strength leading coefficient. Uniform likelihood integrability is proved, but fixed-strength entropy equality, complete posterior sufficiency beyond the earlier L2 domain and any positive limiting fourth defect remain unproved. All original obligations and source quarantines are retained.
 
 | Claim | Current scope | Dependencies | Proof locators |
 |---|---|---|---|
@@ -132,6 +132,24 @@ The pending bulk-spin posterior evidence is restored byte-for-byte and reconcile
 | | An exact positive decomposition gives J_xy>=0 whenever at most two phase sites lie outside x,y. At every real zero, G_xy<=F_x/F_y<=G_xy^(-1); all ordered zeros and all terminal pairs within a source of at most four sites are included. Fixed-support free-box passage gives the same result in the actual infinite critical free state. The growing normalization source is not covered. | | |
 | PINNED_MODULUS_REDUCTION: Unrestricted phase response reduces exactly to a normalized pinned-characteristic modulus question | Rechecked proof | none | [two-terminal-four-phase-response.md](../work/two-terminal-four-phase-response.md) |
 | | J_xy=(1-g^2)^2/4*(abs(phi_++)^2-abs(phi_+-)^2) for arbitrary remaining phases. This is a proved identity, not a proof of its nonnegative sign for arbitrary support. A positive three-spin multivariate Lee--Yang law with nonnegative correlations violates the desired order and GKS; it is not a pair-ferromagnetic or critical-Ising counterexample. | | |
+| SERIES_PARALLEL_PHASE_TRANSFER: All-phase full-covariance transfer bound on arbitrary-size two-terminal series-parallel networks | Rechecked proof | none | [series-parallel-phase-transfer.md](../work/series-parallel-phase-transfer.md) |
+| | Exact spin-flip transfer matrices have singular values abs(a)+abs(b) and abs(a)-abs(b). Series uses condition-number submultiplicativity; parallel uses entrywise multiplication with disjoint interiors. This proves normalized pinned modulus order and terminal zero-response ratios with no phase-count restriction, on the explicit topology class only. The cubic K4-minor guard prohibits applying the theorem to full boxes. | | |
+| CACTUS_ALL_ZERO_RESPONSE: Arbitrary-source cactus response ratios at every real zero, including later zeros | Rechecked proof | SERIES_PARALLEL_PHASE_TRANSFER, ORDINARY_MULTIVARIATE_LY | [series-parallel-phase-transfer.md](../work/series-parallel-phase-transfer.md) |
+| | Pruning one-terminal blocks gives nonzero scalar-phase attachments, so every pair on a cactus is covered. All nonnegative-source radial zeros are simple and their response ratios lie between Gxy and its reciprocal. This extends the first-zero pairwise consequence, not the inverse-covariance cone to later zeros. It gives no growing-source estimate on the actual critical lattice. | | |
+| PHASE_MODULE_COMPOSITION: Disjoint series/parallel composition of independently certified phase modules | Rechecked proof | SERIES_PARALLEL_PHASE_TRANSFER, FOUR_PHASE_RESPONSE | [series-parallel-phase-transfer.md](../work/series-parallel-phase-transfer.md) |
+| | The matrix proof allows arbitrary connected module interiors once their own transfer bounds and nonvanishing are supplied. The old four-phase theorem provides modules with at most two phased interior sites. Shared interiors or an uncertified many-terminal lattice block are not included. | | |
+| FIELD_ENVELOPE_COVARIANCE: Arbitrary magnetic envelopes and arbitrary many all-plus pin patterns minimize covariance | Rechecked proof | TWO_TERMINAL_PIN_ORDER | [field-envelope-posterior-slack.md](../work/field-envelope-posterior-slack.md) |
+| | Two positive ghost-spin coupling vectors (H+h)/2 and (H-h)/2, with a harmless positive ghost edge, reduce C_H<=C_h for H>=abs(h) to the reconstructed two-terminal Schur identity. For any nonnegative background, all-plus conditional covariance is below every prescribed many-site pattern. Arbitrary graph and support size; signed linear probes; no signed-field upper bound by C_0 or free-deletion order. | | |
+| FULL_POSTERIOR_SCHUR_SLACK: Complete nonlinear posterior-mean advantage is bounded above by the all-plus Schur slack | Rechecked proof | FIELD_ENVELOPE_COVARIANCE | [field-envelope-posterior-slack.md](../work/field-envelope-posterior-slack.md) |
+| | For a complete prescribed spin record, 0<=Cov(E[sigma_I|sigma_S])-Gamma_IS Gamma_SS^(-1)Gamma_SI<=Gamma_II-Gamma_IS Gamma_SS^(-1)Gamma_SI-C_(I|S+). The difference on the left is exactly the covariance of posterior minus affine means. A path has strictly positive slack but zero nonlinear advantage, so there is no reverse lower certificate. Normalized slack tending to zero is a sufficient criterion only; no such critical estimate is proved. Independent masks can be averaged; adaptive selection is not covered. | | |
+| SIGN_AVERAGED_PHASE_ENVELOPE: All-support independent-sign phase modulus comparison from spin-product envelopes | Rechecked proof | CURRENT | [field-envelope-posterior-slack.md](../work/field-envelope-posterior-slack.md) |
+| | Two-ghost GKS gives abs(E_h sigma_A)<=E_H sigma_A for H>=abs(h), with explicit nonnegative squared gaps for even/odd A. Walsh sign averaging therefore orders expected squared characteristic moduli for arbitrary real phases and support sizes, including cosine-zero values; pi/4 gives a marginal collision-probability order. This is not deterministic phase order or a statement at the growing-source Lee--Yang zeros. | | |
+| TRANSCRIPT_ENTROPY_BUDGET: Complete sparse-spin transcript entropy has an off-diagonal correlation-square budget | Rechecked proof | DSS_BOUNDARY_INFLUENCE, CURRENT | [sparse-transcript-entropy.md](../work/sparse-transcript-entropy.md) |
+| | For any independent-of-spins mask, H(P|Q)<=log(2) sum_(i<j) P(B_i=B_j=1)G_ij^2. Independent Bernoulli masks satisfy H<=E2/2+16(log(2)-1/2)R4. The exact entropy chain, sequential influence bound and fourth martingale moment are proved; internally dependent masks cannot replace pair inclusion by p_i p_j. | | |
+| NATIVE_SPARSE_ENTROPY: All-scale critical dilute transcripts have bounded entropy and uniformly integrable likelihoods | Rechecked proof | TRANSCRIPT_ENTROPY_BUDGET, CRITICAL_IR_ENVELOPE | [sparse-transcript-entropy.md](../work/sparse-transcript-entropy.md) |
+| | For D_N=[-N,N]^3, bubble_N=sum_(|z|<=2N)G(z)^2 and p=min(1,alpha/sqrt(|D_N| bubble_N)), H(P_N|Q_N)<=log(2)alpha^2/2 at every scale. This yields one-way contiguity and, for alpha_N->0, TV convergence. No tangent or Gaussian premise enters; entropy need not vanish at fixed alpha. | | |
+| HS_TRANSCRIPT_ENTROPY: Conditional all-strength Hilbert-Schmidt entropy bound and Gaussian determinant bracket | Rechecked proof | TRANSCRIPT_ENTROPY_BUDGET, CRITICAL_IR_ENVELOPE | [sparse-transcript-entropy.md](../work/sparse-transcript-entropy.md) |
+| | Under explicit strong L2 covariance convergence on an enclosing cube, p_N chi_N->alpha gives limsup H<=alpha^2||K_D||_HS^2/4 for every finite alpha. Gaussian probe convergence additionally gives the lower endpoint sum_j(alpha lambda_j-log(1+alpha lambda_j))/2. These are implications, not new critical branch constructions. Uniform likelihood integrability does not extend the earlier full posterior theorem or deterministic phase comparison. | | |
 
 ## Route decisions
 
@@ -143,21 +161,21 @@ The reassessment repair is complete and preserved. Maintain its source quarantin
 
 Exit/reopen rule: A repaired proof must remove CJN7 rather than hide it in an intermediate raw-defect comparison. Calibration must state the physical normalization and non-Gaussian comparison case.
 
-### R2 — Native current geometry / positive fourth defect (parked)
+### R2 — Native current geometry / positive fourth defect (next)
 
 Targets: O3. Entry: [schur-pinning-capacity.md](../work/schur-pinning-capacity.md), [field-curvature-and-pinning-budget.md](../work/field-curvature-and-pinning-budget.md), [pinned-ghs-macroscopic-defect.md](../work/pinned-ghs-macroscopic-defect.md).
 
-A dilute deterministic grid with order N^3/chi_N sites and fixed positive fields now gives order-one connected-variance suppression on the actual critical lattice. Its Gaussian Schur contribution is exactly saturated by a Gaussian-limit pair-Ising calibration family. Preserve the native-current and boundary certificates; do not infer a fourth-defect lower bound from this high-budget response or from a rare all-plus conditional law.
+Return to a source-normalized native-current meeting or non-Gaussian excess mechanism. The all-scale sparse observation entropy budget and dilute pinned covariance suppression are Gaussian-compatible; neither is a positive original fourth defect. Preserve their exact masks, likelihoods and boundary conventions when comparing them.
 
 Exit/reopen rule: Reopen for a source-normalized non-Gaussian excess mechanism with a controlled likelihood or a direct native-current meeting lower estimate. Another pin constant, Gaussian conditioning comparison, or free-deletion substitution does not change O3.
 
-### R3 — Scale normalization, uniqueness and conformal covariance (next)
+### R3 — Scale normalization, uniqueness and conformal covariance (challenger)
 
-Targets: O1, O2, O4, O5. Entry: [problem.md](../input/problem.md), [two-terminal-four-phase-response.md](../work/two-terminal-four-phase-response.md), [README.md](../../critical-3d-ising-conformal-limit/README.md).
+Targets: O1, O2, O4, O5. Entry: [problem.md](../input/problem.md), [field-envelope-posterior-slack.md](../work/field-envelope-posterior-slack.md), [series-parallel-phase-transfer.md](../work/series-parallel-phase-transfer.md), [two-terminal-four-phase-response.md](../work/two-terminal-four-phase-response.md).
 
-The bounded normalization investigation proves a full-covariance zero-response comparison with at most two phases outside a terminal pair, and an exact arbitrary-support reduction to opposite-versus-aligned pinned characteristic moduli. The unrestricted sign and the centered geometric zero flux remain unproved. Continue only toward the growing-source comparison or a direct native scale/shape contraction; a finite-support theorem does not meet the original normalization success criterion.
+Retain the unrestricted deterministic-phase or direct centered scale-flux question as a bounded challenger. Series-parallel all-phase comparison and the general-graph independently sign-averaged inequality are preserved. This batch obtained no general deterministic-phase inequality; unsuccessful numerical searches are not proof.
 
-Exit/reopen rule: Require new control on the unbounded geometric source, a summable normalization error, or an actual covariance/shape contraction. More finite matrix tests, the four-phase inequality alone, and all-tangent rotations do not prove O1/O2. The unrestricted modulus identity must not be relabeled as a proved inequality.
+Exit/reopen rule: Require actual growing-source control, a summable normalization error or native covariance/shape contraction. Independent phase-sign averaging, a finite module extension or entropy integrability does not establish pure-power amplitude or full uniqueness.
 
 ### R4 — General thermal-window extensions (parked)
 
@@ -167,13 +185,13 @@ Retain the toolkit; do not prioritize further window enlargement or constant imp
 
 Exit/reopen rule: Reopen when a critical response lower bound, justified lattice energy/operator matching, or a proof-independent replacement for a quarantined step materially changes the O3 bottleneck.
 
-### R5 — Full posterior information and random deleted boundary response (parked)
+### R5 — Full posterior information and random deleted boundary response (completed_this_batch)
 
-Targets: O3. Entry: [bulk-pin-posterior-chaos.md](../work/bulk-pin-posterior-chaos.md), [common-posterior-bochner.md](../work/common-posterior-bochner.md), [binary-channel-ledger.md](../work/binary-channel-ledger.md), [source-occupation-resolvent.md](../work/source-occupation-resolvent.md), [boundary-prediction-and-screening.md](../work/boundary-prediction-and-screening.md).
+Targets: O3. Entry: [sparse-transcript-entropy.md](../work/sparse-transcript-entropy.md), [bulk-pin-posterior-chaos.md](../work/bulk-pin-posterior-chaos.md), [field-envelope-posterior-slack.md](../work/field-envelope-posterior-slack.md).
 
-The pending bulk-spin posterior proof is now restored and registered under explicit strong L2 covariance, small envelope defect, and alpha norm(K)<1 hypotheses. It controls the full independent-mask transcript, not plane/overlap ultraviolet sectors or rare all-plus records. Preserve the concurrent Schur-pinning response without applying this typical-transcript theorem to its conditioning event.
+The entropy budget removes a full-transcript likelihood uniform-integrability obstruction at every finite observation strength. It does not show that coarse Gaussian statistics exhaust the microscopic record. Preserve the exact entropy bracket and prior full-posterior theorem with its original strength restriction; do not identify rare all-plus records with typical observations.
 
-Exit/reopen rule: Reopen only for a calibrated native response incompatible with the proved Gaussian posterior, or a new ultraviolet/likelihood estimate. No new critical Gaussian branch or fourth-defect lower bound follows from the conditional transfer theorem.
+Exit/reopen rule: Reopen for a vanishing conditional entropy remainder after coarse statistics, or a calibrated native response incompatible with the Gaussian bracket. More entropy constants or finite record tests do not prove O3.
 
 ## Preservation and verification
 

@@ -1,0 +1,53 @@
+{
+  "checked_on": "2026-10-05",
+  "starting_main": "f8fa935a6020d731028fbc52f68a5f2f5d40e48d",
+  "original_obligation": "O3",
+  "primary_inputs": [
+    {
+      "title": "A New Correlation Inequality for Ising models with external fields",
+      "authors": [
+        "Jian Ding",
+        "Jian Song",
+        "Rongfeng Sun"
+      ],
+      "version": "arXiv:2107.09243v3",
+      "url": "https://arxiv.org/html/2107.09243v3",
+      "locator": "Theorem 1.1, equation (1.3), including infinite varying fields at a single revealed site; Section 1 model convention",
+      "used": "The conditional half-difference at one revealed spin, in an arbitrary induced mixed-sign background, is bounded by the zero-field correlation on the unrevealed graph. Corollary 1.3 alone is not substituted for this boundary-influence statement.",
+      "verification": "Primary HTML theorem, hypotheses and infinite-field convention read. The universal external proof is an attributed input, not certified by the new finite tests."
+    },
+    {
+      "title": "Marginal triviality of the scaling limits of critical 4D Ising and phi4 models",
+      "authors": [
+        "Michael Aizenman",
+        "Hugo Duminil-Copin"
+      ],
+      "version": "arXiv:1912.07973v4",
+      "url": "https://arxiv.org/html/1912.07973v4",
+      "locator": "Theorem 5.6 (5.24) and pointwise infrared bound (5.37), both in d>2 at beta<=beta_c",
+      "used": "Only chi_N<=C N^2 and G(0,x)<=C/(1+|x|) for the critical d=3 nearest-neighbour model. No four-dimensional Gaussian limiting theorem is imported.",
+      "verification": "Primary HTML dimension, critical cutoff and displayed formulas checked."
+    }
+  ],
+  "predecessor": {
+    "commit": "f8fa935a6020d731028fbc52f68a5f2f5d40e48d",
+    "path": "research/critical-3d-ising-conformal-limit/work/boundary-reveal-bound.md",
+    "blob": "0233d3561fb783329dc87d481ef853de9f62511f",
+    "locator": "Ordered reveal equations (3)--(6) and random-observation equation (9a)",
+    "scope": "The sequential prediction bound is already present. It is reconstructed in the new proof and is not claimed new."
+  },
+  "new_deductions": [
+    "Complete transcript relative entropy bounded by log(2) times off-diagonal squared correlations weighted by pair inclusion. Independent masks admit the explicit quadratic-coefficient refinement.",
+    "Native all-scale critical density alpha/sqrt(n_N times bubble_N) has uniformly bounded record entropy and uniformly integrable likelihoods.",
+    "Under an explicit strong L2 covariance premise, the p_N chi_N -> alpha scale has entropy limsup at most alpha^2 ||K_D||_HS^2/4 for every finite alpha.",
+    "Under an additional Gaussian probe-limit premise, data processing gives a regularized Gaussian determinant lower endpoint. No fixed-strength equality or posterior sufficiency is inferred."
+  ],
+  "elementary_inputs": "Entropy chain and variational formulas, binary logarithm series, bounded-increment exponential estimate, Pinsker, Gaussian density integration, and conditional triangular-array CLT. Their uses and relevant calculations are explicit in the proof.",
+  "limits": "Finite candidate sets and masks first pass through the original infinite critical free-state exhaustion. Growing masks follow afterward. Strong L2 covariance and Gaussian branches are hypotheses, not conclusions for a newly constructed sequence.",
+  "not_claimed": [
+    "No deterministic all-phase modulus order from numerical searches or independent phase-sign averaging.",
+    "No extension of the full posterior theorem beyond its earlier L2 strength domain.",
+    "No scale-uniform positive original fourth defect, pure-power amplitude, full-limit uniqueness or conformal covariance.",
+    "No independent-agent, proof-assistant, full-history or literature-priority certification."
+  ]
+}

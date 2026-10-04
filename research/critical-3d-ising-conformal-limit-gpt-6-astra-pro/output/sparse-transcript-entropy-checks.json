@@ -1,0 +1,125 @@
+{
+  "all_listed_checks_passed": true,
+  "arithmetic": "Integer Gibbs weights and exact rationals; every logarithm enclosed by a positive atanh series with a rigorous rational tail.",
+  "counts": {
+    "binary_cost_bounds": 41,
+    "complete_transcripts": 1692,
+    "conditional_influence_checks": 4078,
+    "deterministic_masks": 236,
+    "gaussian_spectral_checks": 7,
+    "independent_mask_budgets": 42,
+    "martingale_moment_bounds": 544,
+    "models": 14
+  },
+  "dependent_mask_counterexample": {
+    "actual_entropy_interval": [
+      "11559209267833362329508848061967444616405159684013574680630542437338668087879240199193/441825141878947461927057961454545671714593777168467170213261852040886878967285156250000",
+      "3853069755944454109836282687507619432560419184616966807401596954777542865062348397291/147275047292982487309019320484848557238197925722822390071087284013628959655761718750000"
+    ],
+    "edge_tanh": "1/2",
+    "false_bound_interval": [
+      "5746777985915807944312981199834484428363295424/829084810137060131855365606361749804614738474375",
+      "275845343323958781327023097602060695953557930927/39796070886578886329057549105363990621507446770000"
+    ],
+    "incorrect_product_inclusion": "1/25",
+    "mask_pair_inclusion": "1/5"
+  },
+  "log2_interval": [
+    "22987111943663231777251924799337937713453181696/33163392405482405274214624254469992184589538975",
+    "275845343323958781327023097602060695953557930927/397960708865788863290575491053639906215074467700"
+  ],
+  "log_series_terms": 28,
+  "models": [
+    {
+      "candidate_sites": 2,
+      "name": "edge-1/10",
+      "spin_configurations": 4,
+      "vertices": 2
+    },
+    {
+      "candidate_sites": 2,
+      "name": "edge-1/3",
+      "spin_configurations": 4,
+      "vertices": 2
+    },
+    {
+      "candidate_sites": 2,
+      "name": "edge-1/2",
+      "spin_configurations": 4,
+      "vertices": 2
+    },
+    {
+      "candidate_sites": 2,
+      "name": "edge-9/10",
+      "spin_configurations": 4,
+      "vertices": 2
+    },
+    {
+      "candidate_sites": 2,
+      "name": "edge-99/100",
+      "spin_configurations": 4,
+      "vertices": 2
+    },
+    {
+      "candidate_sites": 4,
+      "name": "independent-four",
+      "spin_configurations": 16,
+      "vertices": 4
+    },
+    {
+      "candidate_sites": 4,
+      "name": "disconnected-pairs",
+      "spin_configurations": 16,
+      "vertices": 4
+    },
+    {
+      "candidate_sites": 3,
+      "name": "path-three",
+      "spin_configurations": 8,
+      "vertices": 3
+    },
+    {
+      "candidate_sites": 4,
+      "name": "star-four",
+      "spin_configurations": 16,
+      "vertices": 4
+    },
+    {
+      "candidate_sites": 4,
+      "name": "square",
+      "spin_configurations": 16,
+      "vertices": 4
+    },
+    {
+      "candidate_sites": 4,
+      "name": "complete-four",
+      "spin_configurations": 16,
+      "vertices": 4
+    },
+    {
+      "candidate_sites": 5,
+      "name": "cycle-five-inhomogeneous",
+      "spin_configurations": 32,
+      "vertices": 5
+    },
+    {
+      "candidate_sites": 6,
+      "name": "grid-six",
+      "spin_configurations": 64,
+      "vertices": 6
+    },
+    {
+      "candidate_sites": 5,
+      "name": "cube-hidden-vertices",
+      "spin_configurations": 256,
+      "vertices": 8
+    }
+  ],
+  "negative_controls_rejected": [
+    "internally dependent mask pair probability replaced by p_i p_j",
+    "Gaussian likelihood L2 asserted finite at strength at least one"
+  ],
+  "proof_sha256": "a0920758aea46ecb7d25929063f56df9baca94264cc25ef83d6eca71ceaf7712",
+  "scope": "Finite full-record entropy, chain, influence and moment inequalities plus scalar Gaussian formulas only. General DSS, native critical bounds and conditional continuum entropy bracket rely on the written proof and explicit sources. No independent-agent, formal or full-history certification.",
+  "script_sha256": "9241dec91dc65951509fcd4f8ad17c15ca68dc5fe4178c825469b2bfe915a69d"
+}

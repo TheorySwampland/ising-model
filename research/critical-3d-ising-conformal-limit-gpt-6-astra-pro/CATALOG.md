@@ -1,6 +1,6 @@
 # Complete artifact catalogue
 
-Generated from the pinned 1840897ac3b1 inventory plus current registered/local files. Baseline: 293 files; indexed now: 371.
+Generated from the pinned 1840897ac3b1 inventory plus current registered/local files. Baseline: 293 files; indexed now: 388.
 
 This is a navigation index, not a list of established theorems. Read [current status](output/status.md) and its source alerts before using a historical claim. Old paths are preserved; later papers and inherited audits can qualify an earlier proof without erasing its record.
 
@@ -87,7 +87,7 @@ This is a navigation index, not a list of established theorems. Read [current st
 * [work/review-weak-thermal-tilt.md](work/review-weak-thermal-tilt.md)
 * [work/review-weighted-tree-information.md](work/review-weighted-tree-information.md)
 
-## Derivations, repairs and working notes (86)
+## Derivations, repairs and working notes (89)
 
 * [work/annealed-current-charge-trace.md](work/annealed-current-charge-trace.md)
 * [work/axial-cone-tangent-rotation.md](work/axial-cone-tangent-rotation.md)
@@ -116,6 +116,7 @@ This is a navigation index, not a list of established theorems. Read [current st
 * [work/even-channel-curvature-criterion.md](work/even-channel-curvature-criterion.md)
 * [work/even-spectral-gap-criterion.md](work/even-spectral-gap-criterion.md)
 * [work/field-curvature-and-pinning-budget.md](work/field-curvature-and-pinning-budget.md)
+* [work/field-envelope-posterior-slack.md](work/field-envelope-posterior-slack.md)
 * [work/finite-bond-resummation.md](work/finite-bond-resummation.md)
 * [work/fk-parity-cut-transfer.md](work/fk-parity-cut-transfer.md)
 * [work/free-state-local-thermal-window.md](work/free-state-local-thermal-window.md)
@@ -152,6 +153,7 @@ This is a navigation index, not a list of established theorems. Read [current st
 * [work/selected-bubble-source-scales.md](work/selected-bubble-source-scales.md)
 * [work/sequential-occupation-and-contact.md](work/sequential-occupation-and-contact.md)
 * [work/sequential-source-packing.md](work/sequential-source-packing.md)
+* [work/series-parallel-phase-transfer.md](work/series-parallel-phase-transfer.md)
 * [work/signed-thermal-neighbourhood.md](work/signed-thermal-neighbourhood.md)
 * [work/source-cluster-capacity-and-deletion.md](work/source-cluster-capacity-and-deletion.md)
 * [work/source-cluster-collision.md](work/source-cluster-collision.md)
@@ -159,6 +161,7 @@ This is a navigation index, not a list of established theorems. Read [current st
 * [work/source-occupation-resolvent.md](work/source-occupation-resolvent.md)
 * [work/source-resolved-contrast.md](work/source-resolved-contrast.md)
 * [work/sparse-bond-response.md](work/sparse-bond-response.md)
+* [work/sparse-transcript-entropy.md](work/sparse-transcript-entropy.md)
 * [work/spectral-cutoff-rotation.md](work/spectral-cutoff-rotation.md)
 * [work/squarefree-source-bound.md](work/squarefree-source-bound.md)
 * [work/star-overlap-information.md](work/star-overlap-information.md)
@@ -187,7 +190,7 @@ This is a navigation index, not a list of established theorems. Read [current st
 * [ENTRY.md](ENTRY.md)
 * [README.md](README.md)
 
-## Executable checks (not proof certification) (65)
+## Executable checks (not proof certification) (68)
 
 * [checks/check_annealed_charge_trace.py](checks/check_annealed_charge_trace.py)
 * [checks/check_axial_cone_rotation.py](checks/check_axial_cone_rotation.py)
@@ -210,6 +213,7 @@ This is a navigation index, not a list of established theorems. Read [current st
 * [checks/check_even_channel_curvature.py](checks/check_even_channel_curvature.py)
 * [checks/check_even_spectral_gap.py](checks/check_even_spectral_gap.py)
 * [checks/check_field_curvature_pinning.py](checks/check_field_curvature_pinning.py)
+* [checks/check_field_envelope.py](checks/check_field_envelope.py)
 * [checks/check_finite_bond_resummation.py](checks/check_finite_bond_resummation.py)
 * [checks/check_fk_deletion_transport.py](checks/check_fk_deletion_transport.py)
 * [checks/check_fk_parity_cut_transfer.py](checks/check_fk_parity_cut_transfer.py)
@@ -237,10 +241,12 @@ This is a navigation index, not a list of established theorems. Read [current st
 * [checks/check_schur_pinning.py](checks/check_schur_pinning.py)
 * [checks/check_selected_bubble_scales.py](checks/check_selected_bubble_scales.py)
 * [checks/check_sequential_source_packing.py](checks/check_sequential_source_packing.py)
+* [checks/check_series_parallel_phase.py](checks/check_series_parallel_phase.py)
 * [checks/check_source_cluster_collision.py](checks/check_source_cluster_collision.py)
 * [checks/check_source_occupation_resolvent.py](checks/check_source_occupation_resolvent.py)
 * [checks/check_source_resolved_response.py](checks/check_source_resolved_response.py)
 * [checks/check_sparse_bond_response.py](checks/check_sparse_bond_response.py)
+* [checks/check_sparse_transcript_entropy.py](checks/check_sparse_transcript_entropy.py)
 * [checks/check_spectral_cutoff_rotation.py](checks/check_spectral_cutoff_rotation.py)
 * [checks/check_squarefree_source_bound.py](checks/check_squarefree_source_bound.py)
 * [checks/check_star_information.py](checks/check_star_information.py)
@@ -255,7 +261,7 @@ This is a navigation index, not a list of established theorems. Read [current st
 * [checks/check_weighted_tree_information.py](checks/check_weighted_tree_information.py)
 * [checks/check_wired_source_brackets.py](checks/check_wired_source_brackets.py)
 
-## Inputs, provenance and decision registry (22)
+## Inputs, provenance and decision registry (24)
 
 * [input/archive-inventory-2026-10-04.json](input/archive-inventory-2026-10-04.json)
 * [input/certificates/overlapping-square-separator.json](input/certificates/overlapping-square-separator.json)
@@ -274,13 +280,15 @@ This is a navigation index, not a list of established theorems. Read [current st
 * [input/restored-bulk-posterior-2026-10-05.json](input/restored-bulk-posterior-2026-10-05.json)
 * [input/restored-charge-trace-2026-10-03.json](input/restored-charge-trace-2026-10-03.json)
 * [input/restored-continuation-B-2026-10-03.json](input/restored-continuation-B-2026-10-03.json)
+* [input/restored-field-envelope-2026-10-05.json](input/restored-field-envelope-2026-10-05.json)
 * [input/restored-magnetic-saturation-2026-10-04.json](input/restored-magnetic-saturation-2026-10-04.json)
 * [input/restored-selected-scales-2026-10-03.json](input/restored-selected-scales-2026-10-03.json)
+* [input/restored-series-parallel-2026-10-05.json](input/restored-series-parallel-2026-10-05.json)
 * [input/restored-sparse-bonds-2026-10-04.json](input/restored-sparse-bonds-2026-10-04.json)
 * [input/restored-spectral-cutoff-2026-10-04.json](input/restored-spectral-cutoff-2026-10-04.json)
 * [input/restored-thermal-energy-2026-10-04.json](input/restored-thermal-energy-2026-10-04.json)
 
-## Outputs and recorded checks (73)
+## Outputs and recorded checks (79)
 
 * [output/annealed-charge-trace-checks.json](output/annealed-charge-trace-checks.json)
 * [output/axial-cone-metadata-checks.json](output/axial-cone-metadata-checks.json)
@@ -306,6 +314,8 @@ This is a navigation index, not a list of established theorems. Read [current st
 * [output/even-spectral-gap-checks.json](output/even-spectral-gap-checks.json)
 * [output/field-curvature-metadata-checks.json](output/field-curvature-metadata-checks.json)
 * [output/field-curvature-pinning-checks.json](output/field-curvature-pinning-checks.json)
+* [output/field-envelope-checks.json](output/field-envelope-checks.json)
+* [output/field-envelope-metadata-checks.json](output/field-envelope-metadata-checks.json)
 * [output/finite-bond-resummation-checks.json](output/finite-bond-resummation-checks.json)
 * [output/fk-deletion-transport-checks.json](output/fk-deletion-transport-checks.json)
 * [output/fk-parity-cut-transfer-checks.json](output/fk-parity-cut-transfer-checks.json)
@@ -336,10 +346,14 @@ This is a navigation index, not a list of established theorems. Read [current st
 * [output/schur-pinning-metadata-checks.json](output/schur-pinning-metadata-checks.json)
 * [output/selected-bubble-scale-checks.json](output/selected-bubble-scale-checks.json)
 * [output/sequential-source-packing-checks.json](output/sequential-source-packing-checks.json)
+* [output/series-parallel-metadata-checks.json](output/series-parallel-metadata-checks.json)
+* [output/series-parallel-phase-checks.json](output/series-parallel-phase-checks.json)
 * [output/source-cluster-collision-checks.json](output/source-cluster-collision-checks.json)
 * [output/source-occupation-resolvent-checks.json](output/source-occupation-resolvent-checks.json)
 * [output/source-resolved-response-checks.json](output/source-resolved-response-checks.json)
 * [output/sparse-bond-response-checks.json](output/sparse-bond-response-checks.json)
+* [output/sparse-transcript-entropy-checks.json](output/sparse-transcript-entropy-checks.json)
+* [output/sparse-transcript-metadata-checks.json](output/sparse-transcript-metadata-checks.json)
 * [output/spectral-cutoff-rotation-checks.json](output/spectral-cutoff-rotation-checks.json)
 * [output/squarefree-source-bound-checks.json](output/squarefree-source-bound-checks.json)
 * [output/star-information-checks.json](output/star-information-checks.json)
@@ -356,7 +370,7 @@ This is a navigation index, not a list of established theorems. Read [current st
 * [output/weighted-tree-information-checks.json](output/weighted-tree-information-checks.json)
 * [output/wired-source-bracket-checks.json](output/wired-source-bracket-checks.json)
 
-## Source records (42)
+## Source records (45)
 
 * [input/sources/annealed-charge-trace.json](input/sources/annealed-charge-trace.json)
 * [input/sources/axial-cone-tangent-rotation.json](input/sources/axial-cone-tangent-rotation.json)
@@ -372,6 +386,7 @@ This is a navigation index, not a list of established theorems. Read [current st
 * [input/sources/electrical-contact-expansion.json](input/sources/electrical-contact-expansion.json)
 * [input/sources/even-bridge-response.json](input/sources/even-bridge-response.json)
 * [input/sources/field-curvature-pinning.json](input/sources/field-curvature-pinning.json)
+* [input/sources/field-envelope-posterior-slack.json](input/sources/field-envelope-posterior-slack.json)
 * [input/sources/finite-bond-resummation.json](input/sources/finite-bond-resummation.json)
 * [input/sources/fk-deletion-transport.json](input/sources/fk-deletion-transport.json)
 * [input/sources/fk-parity-cut-transfer.json](input/sources/fk-parity-cut-transfer.json)
@@ -387,10 +402,12 @@ This is a navigation index, not a list of established theorems. Read [current st
 * [input/sources/schur-pinning-capacity.json](input/sources/schur-pinning-capacity.json)
 * [input/sources/selected-bubble-scales.json](input/sources/selected-bubble-scales.json)
 * [input/sources/sequential-source-packing.json](input/sources/sequential-source-packing.json)
+* [input/sources/series-parallel-phase-transfer.json](input/sources/series-parallel-phase-transfer.json)
 * [input/sources/source-cluster-collision.json](input/sources/source-cluster-collision.json)
 * [input/sources/source-occupation-resolvent.json](input/sources/source-occupation-resolvent.json)
 * [input/sources/source-resolved-response.json](input/sources/source-resolved-response.json)
 * [input/sources/sparse-bond-response.json](input/sources/sparse-bond-response.json)
+* [input/sources/sparse-transcript-entropy.json](input/sources/sparse-transcript-entropy.json)
 * [input/sources/squarefree-cosh-product.json](input/sources/squarefree-cosh-product.json)
 * [input/sources/thermal-curvature-energy.json](input/sources/thermal-curvature-energy.json)
 * [input/sources/thermal-response-metric.json](input/sources/thermal-response-metric.json)
