@@ -1,0 +1,50 @@
+{
+  "checked_on": "2026-10-05",
+  "starting_main": "b92730d18d55ffd4b03a183ccee25a901d0653c6",
+  "original_targets": [
+    "O1",
+    "O2"
+  ],
+  "result_scope": "Unrestricted phase count on two-terminal series-parallel networks; all-pair all-zero response on cactus graphs. Not the actual full critical cubic lattice.",
+  "core_inputs": "Direct finite spin sums and elementary two-by-two singular-value bounds, proved in the note. No external analytic theorem is required for the edge-built transfer inequality.",
+  "inherited_inputs": [
+    {
+      "path": "work/two-terminal-four-phase-response.md",
+      "git_blob": "13e2c79fbeb8d9f9ffb1aa9182e9792f4d9fe7e4",
+      "scope": "Optional arbitrary-graph modules with at most two phased interiors, and phase-response notation. The note rederives the transfer-to-response algebra."
+    },
+    {
+      "path": "../critical-3d-ising-conformal-limit/work/cactus-zero-response.md",
+      "git_blob": "5a281c84a2c07358a1143ad453c22246661dc464",
+      "scope": "Read-only provenance: first-zero inverse-covariance cone on cactus graphs. Not used as an input for the new all-phase transfer proof."
+    }
+  ],
+  "external_inputs": [
+    {
+      "result": "Ordinary weighted Lee--Yang theorem for finite pair ferromagnets",
+      "locator": "input/sources/two-terminal-four-phase-response.json",
+      "scope": "Used only to name/enumerate the existing positive radial zeros in the cactus corollary; nondegeneracy and response ratio are proved algebraically here."
+    }
+  ],
+  "source_recheck": {
+    "url": "https://arxiv.org/html/2107.09243v3",
+    "result": "DSS Corollary 1.3 (1.4)",
+    "scope": "Its real-field domain was checked. It does not supply an arbitrary-imaginary-field modulus comparison. Only the optional inherited four-phase module uses the prior DSS consequence."
+  },
+  "negative_controls": [
+    "Calibrated transfer bounds are not closed under positive matrix sums; the displayed algebraic counterexample is not a physical Ising counterexample.",
+    "A new phase can decrease the nonnegative J remainder, already on a four-site path.",
+    "Shared-interior subnetworks cannot be multiplied as independent parallel components.",
+    "The cube contains the displayed K4 minor; the edge-built series/parallel hypothesis does not cover full cubic boxes."
+  ],
+  "exploration": {
+    "used_as_proof": false,
+    "description": "Seeded floating searches for unrestricted modulus violations did not yield a robust negative example. A proposed homogeneous quartic PSD decomposition failed numerically and is not retained. Exploratory scripts are preserved in the conversation package, separately from exact verification."
+  },
+  "not_claimed": [
+    "Unrestricted graph theorem",
+    "Counterexample to the unrestricted ferromagnetic comparison",
+    "Three-dimensional scale normalization or unique pure-power field limit",
+    "Independent-agent, formal, or literature-priority certification"
+  ]
+}
