@@ -1,0 +1,45 @@
+{
+  "research_date": "2026-10-05",
+  "baseline": "4d2fa58b608b6e7172f8bcff68783c5971e24c5b",
+  "publication_scope": "New mathematical proof, self-contained checker, source and exact report; front reconciliation is a separate prepared patch. Earlier pending cube/fixed-probe files are not reported restored.",
+  "claims": [
+    {
+      "id": "ROOTED_ARTICULATION_COMPOSITION",
+      "title": "Exact additive centered root-response coefficients for source-averaged current gluing",
+      "status": "rechecked",
+      "requires": [
+        "CURRENT"
+      ],
+      "proofs": [
+        "work/articulation-current-transfer.md"
+      ],
+      "note": "For arbitrary finite zero-field blocks sharing exactly one vertex, F_H(w)=F_1(w1+m2 e_r)+F_2(w2+m1 e_r)-(m1+m2)^4. Keeps source-bearing exteriors, all four-source allocations, mixed root attachments and original normalization."
+    },
+    {
+      "id": "ROOTED_CUBE_SOURCE_MARGIN",
+      "title": "Computer-assisted all-source rooted cube margin at all finite homogeneous couplings",
+      "status": "rechecked",
+      "requires": [
+        "ROOTED_ARTICULATION_COMPOSITION"
+      ],
+      "proofs": [
+        "work/articulation-current-transfer.md"
+      ],
+      "note": "At each root r of the free homogeneous cube and w_r=0, F(w+z e_r)>=F(w)+z(z+(Gw)_r)^3 for every w,z>=0. New root Gram criteria are certified by 6074 nonnegative integers, with 931 reconstructed isolated-cube integers. Not coefficient positivity of the middle root-load term."
+    },
+    {
+      "id": "ONE_ROOT_CUBE_BOUQUET_TRANSFER",
+      "title": "Factor-two current transfer for arbitrary source-bearing one-root cube bouquets",
+      "status": "rechecked",
+      "requires": [
+        "ROOTED_CUBE_SOURCE_MARGIN"
+      ],
+      "proofs": [
+        "work/articulation-current-transfer.md"
+      ],
+      "note": "An arbitrary finite number of homogeneous cubes with independently chosen couplings, meeting only at the SAME vertex, has F>=sum w_i^4. All source weights in all blocks are retained. Does not prove general tree-of-block closure, multiple-terminal gluing or a positive critical defect."
+    }
+  ],
+  "preservation": "Every original obligation, earlier proof body and CJN qualification unchanged. Only the pro unit is writable.",
+  "next": "Seek multi-terminal boundary/current control; no more one-root decorative enlargements without a new original-target input."
+}

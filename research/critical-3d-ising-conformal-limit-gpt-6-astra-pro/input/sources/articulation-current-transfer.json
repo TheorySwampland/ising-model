@@ -1,0 +1,37 @@
+{
+  "date": "2026-10-05",
+  "baseline": "4d2fa58b608b6e7172f8bcff68783c5971e24c5b",
+  "obligation": "O3",
+  "primary_inputs": [
+    {
+      "title": "Marginal triviality of the scaling limits of critical 4D Ising and phi4 models",
+      "authors": "Aizenman, Duminil-Copin",
+      "url": "https://arxiv.org/html/1912.07973v4",
+      "locators": "Section 3.2; Appendix A.1, Lemma A.1; Appendix A.2",
+      "used": "Finite switching, source-averaged one-visit and current component factorization only. The articulation decomposition is derived explicitly.",
+      "not_used": "No four-dimensional limit, coupling monotonicity, boundary mixing rate or critical exponent."
+    }
+  ],
+  "internal_inputs": [
+    {
+      "path": "work/source-averaged-current-transfer.md",
+      "used": "Correct marked source law, polynomial component recursion and distinction between augmented and physical connection."
+    },
+    {
+      "path": "checks/check_source_averaged_current_transfer.py",
+      "used": "Two independent all-multiplicity finite oracles: spin-induced subset recurrence and five parity/support states per edge."
+    }
+  ],
+  "prior_pending_material": {
+    "package": "ising-all-source-cube-transfer-batch.zip",
+    "used": "Its isolated-cube polynomial builder is reconstructed in the new self-contained checker and its 931-integer certificate regenerated. The new root inequalities use 6074 additional integers.",
+    "publication": "No claim that the old pending cube or fixed-probe front updates are already on main."
+  },
+  "claims": [
+    "ROOTED_ARTICULATION_COMPOSITION",
+    "ROOTED_CUBE_SOURCE_MARGIN",
+    "ONE_ROOT_CUBE_BOUQUET_TRANSFER"
+  ],
+  "scope": "Arbitrary internal loops but a ONE-vertex separator; bouquets attach all certified cubes to the SAME root. Not a general tree of cubes or a critical Z3 lower bound.",
+  "verification": "Written finite identities and reproducible integer certificate with rational finite oracle checks. No independent-agent or proof-assistant certification. CJN quarantine unchanged."
+}
