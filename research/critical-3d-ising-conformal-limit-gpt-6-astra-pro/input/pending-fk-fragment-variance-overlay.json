@@ -1,0 +1,65 @@
+{
+  "research_date": "2026-10-06",
+  "baseline": "b63e3a31cc52e36d64d7b1928420a68bc476f9ab",
+  "publication_scope": "Five new pro-unit files; previous pending endpoint-first evidence and canonical fronts remain untouched. This batch is standalone relative to its published finite oracle and pinned critical inputs.",
+  "sources": [
+    {
+      "id": "FRAGMENT_COLORING_INPUT",
+      "status": "established_input",
+      "evidence": [
+        "input/sources/fk-fragment-variance-brackets.json"
+      ]
+    },
+    {
+      "id": "FRAGMENT_WICK_INPUT",
+      "status": "established_input",
+      "evidence": [
+        "input/sources/fk-fragment-variance-brackets.json"
+      ]
+    }
+  ],
+  "claims": [
+    {
+      "id": "FK_FRAGMENT_VARIANCE_BRACKETS",
+      "title": "Volume-independent geometric defect interval controlled by missing quadratic source mass",
+      "status": "rechecked",
+      "targets": [
+        "O3"
+      ],
+      "requires": [
+        "FRAGMENT_COLORING_INPUT",
+        "FRAGMENT_WICK_INPUT"
+      ],
+      "proofs": [
+        "work/fk-fragment-variance-brackets.md"
+      ],
+      "note": "For any certified disjoint connected fragments, max(0,U-4 Psi(epsilon))<=delta<=U, where epsilon=1-E Q/v and Psi=O(epsilon log(1/epsilon)). All fragment weights and original v retained; no full-cluster completion or source-scale assumption. The separate conditional-moment gap does not assert arbitrary-filtration positivity."
+    },
+    {
+      "id": "CRITICAL_FINITE_FRAGMENT_BRACKETS",
+      "title": "Deterministic finite-window brackets exhaust each fixed-source critical defect",
+      "status": "rechecked",
+      "targets": [
+        "O3"
+      ],
+      "requires": [
+        "FK_FRAGMENT_VARIANCE_BRACKETS",
+        "CRITICAL_FULL_OVERLAP_DISINTEGRATION",
+        "COLORED_FK_ORIGINAL_BOUNDARY_CONTROL"
+      ],
+      "proofs": [
+        "work/fk-fragment-variance-brackets.md"
+      ],
+      "note": "Use only sites and bonds inside a deterministic finite box, at most 4|B| readouts on Z3, without tracing complete clusters. U_B decreases to delta for fixed finite source and the best geometric lower bracket increases to delta. Missing variance is bounded by original-temperature plus magnetization with source prefactor 2||w||_1/v. No fixed-dilation rate, finite-mean exact exploration or independent positive critical defect follows."
+    }
+  ],
+  "source": "input/sources/fk-fragment-variance-brackets.json",
+  "checks": "output/fk-fragment-variance-checks.json",
+  "decision": {
+    "active": "Seek, for growing critical sources, both a small uncaptured variance fraction and a strictly subunit normalized opposite-color fragment product.",
+    "challenger": "The qualified native two-sourced-current meeting route remains separate.",
+    "stop_rule": "Do not substitute fragment-count capture, deterministic finite cost, or more finite examples for the two scale estimates."
+  },
+  "verification_scope": "Exact integer colored-FK and independent replica constructions; rational-power moment and interval checks. General bounds use the written proof; critical fixed-source limits use pinned representation. No whole-history or independent/formal certification.",
+  "preservation": "Read-only predecessor and every O1--O5 state remain unchanged; no earlier proof body or disputed-source qualification is altered."
+}

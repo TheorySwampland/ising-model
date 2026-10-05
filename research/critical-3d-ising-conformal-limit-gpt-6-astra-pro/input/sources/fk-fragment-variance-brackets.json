@@ -1,0 +1,38 @@
+{
+  "research_date": "2026-10-06",
+  "baseline": "b63e3a31cc52e36d64d7b1928420a68bc476f9ab",
+  "obligation": "O3",
+  "primary_inputs": [
+    {
+      "id": "FRAGMENT_COLORING_INPUT",
+      "reference": "Edwards--Sokal, Phys. Rev. D 38 (1988), 2009--2012, DOI 10.1103/PhysRevD.38.2009",
+      "scope": "Conditional independent fair spin colors on free FK components. The two-color finite Ising specialization and all normalization identities are reconstructed."
+    },
+    {
+      "id": "FRAGMENT_WICK_INPUT",
+      "url": "https://arxiv.org/html/1912.07973v4",
+      "locator": "Section 6.3, equation (6.44), upper-Wick side; finite switching origin",
+      "scope": "For a nonnegative source, E M^(2k) <= (2k-1)!! (E M^2)^k, with repeated indices retained. No four-dimensional scaling theorem or rate."
+    },
+    {
+      "id": "EHL26_CONTEXT",
+      "url": "https://arxiv.org/html/2609.01362v1",
+      "locator": "Sections 3.2--3.4",
+      "scope": "Context and attribution of the two-color FK/Ginibre representation. No theorem of arbitrary-history positivity is inferred."
+    }
+  ],
+  "internal_inputs": [
+    {
+      "path": "work/overlap-buffer-saturation.md",
+      "git_blob": "2ffd752284f83e417fb64fdc101f35aa7ab4e7f4",
+      "scope": "Sections 2,5: critical selected-free overlap disintegration and original-temperature colored escape bound. Does not assume uniqueness of all random-domain Gibbs states."
+    },
+    {
+      "path": "checks/check_adaptive_overlap_defect.py",
+      "git_blob": "8177701c8b1b524591fd6222b032d4f25ed9869d",
+      "scope": "Published exact original-spin and Walsh finite oracle, live blob rechecked. New fragment code reconstructs its own colored geometry."
+    }
+  ],
+  "proof_boundary": "Finite-geometry intervals need certified connected fragments, not completed clusters. Error depends on missing expected quadratic source mass normalized by original variance. Critical convergence is fixed-source; fixed-dilation variance capture and positive opposite-color deficit remain unproved.",
+  "preservation": "No CJN coupling monotonicity, random-domain uniqueness, independent-agent review or proof-assistant certification. Other pending packages and canonical fronts are unchanged."
+}

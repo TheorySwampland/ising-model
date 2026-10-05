@@ -1,0 +1,259 @@
+{
+  "all_exact_checks_passed": true,
+  "arithmetic": "Integer colored-FK states, independent replica/Bernoulli sums, rational moments and cleared rational-power inequalities.",
+  "counts": {
+    "colored_states": 1902,
+    "exact_saturations": 16,
+    "finite_boundary_budgets": 22,
+    "finite_models": 9,
+    "fragment_selections": 247,
+    "independent_family_identities": 180,
+    "independent_replica_equalities": 1608,
+    "large_family_exact_algebra": 10,
+    "nested_refinements": 38,
+    "rational_power_brackets": 1729,
+    "safe_transcript_leaves": 5611,
+    "whole_geometry_moment_budgets": 72
+  },
+  "independent_size_family": [
+    {
+      "epsilon": "1/2",
+      "geometric_upper_error": "23/32",
+      "m": 2,
+      "n": 16,
+      "old_l1_fourth_error": "16",
+      "posterior_gap": "3/4"
+    },
+    {
+      "epsilon": "1/4",
+      "geometric_upper_error": "447/1024",
+      "m": 4,
+      "n": 256,
+      "old_l1_fourth_error": "256",
+      "posterior_gap": "7/16"
+    },
+    {
+      "epsilon": "1/8",
+      "geometric_upper_error": "7679/32768",
+      "m": 8,
+      "n": 4096,
+      "old_l1_fourth_error": "4096",
+      "posterior_gap": "15/64"
+    },
+    {
+      "epsilon": "1/16",
+      "geometric_upper_error": "126975/1048576",
+      "m": 16,
+      "n": 65536,
+      "old_l1_fourth_error": "65536",
+      "posterior_gap": "31/256"
+    },
+    {
+      "epsilon": "1/32",
+      "geometric_upper_error": "2064383/33554432",
+      "m": 32,
+      "n": 1048576,
+      "old_l1_fourth_error": "1048576",
+      "posterior_gap": "63/1024"
+    }
+  ],
+  "not_proved": [
+    "fixed-dilation variance capture at criticality",
+    "positive critical geometric deficit",
+    "any original CFT obligation"
+  ],
+  "proof_sha256": "d8bb64586c0a95e0b374acde50e19dadc88be54f14efe01abf0bf4f64e80e164",
+  "scope": "Finite variance/moment budgets, geometric intervals, conditional-moment gaps and boundary controls. Positive c is additionally checked for the specified safe finite histories, not asserted for arbitrary filtrations. Infinite claims use the written proof and pinned inputs.",
+  "script_sha256": "54f33fe7341bad135030dba256612efd2c23449372f87eeb35b8a7e8e7728fe6",
+  "selected_profiles": [
+    {
+      "model": "independent3",
+      "profiles": [
+        {
+          "delta": "1/2",
+          "edge_mask": 0,
+          "epsilon": "1/6",
+          "posterior_value": "17/36",
+          "upper": "7/9",
+          "vertex_mask": 3
+        },
+        {
+          "delta": "1/2",
+          "edge_mask": 0,
+          "epsilon": "0",
+          "posterior_value": "1/2",
+          "upper": "1/2",
+          "vertex_mask": 7
+        }
+      ]
+    },
+    {
+      "model": "edge",
+      "profiles": [
+        {
+          "delta": "5/6",
+          "edge_mask": 0,
+          "epsilon": "2/3",
+          "posterior_value": "9/16",
+          "upper": "1",
+          "vertex_mask": 1
+        },
+        {
+          "delta": "5/6",
+          "edge_mask": 1,
+          "epsilon": "0",
+          "posterior_value": "5/6",
+          "upper": "5/6",
+          "vertex_mask": 3
+        }
+      ]
+    },
+    {
+      "model": "path4",
+      "profiles": [
+        {
+          "delta": "13497/19321",
+          "edge_mask": 0,
+          "epsilon": "112/139",
+          "posterior_value": "1209/19321",
+          "upper": "1",
+          "vertex_mask": 7
+        },
+        {
+          "delta": "13497/19321",
+          "edge_mask": 7,
+          "epsilon": "0",
+          "posterior_value": "13497/19321",
+          "upper": "13497/19321",
+          "vertex_mask": 15
+        }
+      ]
+    },
+    {
+      "model": "cycle4",
+      "profiles": [
+        {
+          "delta": "21425/32258",
+          "edge_mask": 0,
+          "epsilon": "325/508",
+          "posterior_value": "211227069985/362400307456",
+          "upper": "59839/64516",
+          "vertex_mask": 7
+        },
+        {
+          "delta": "21425/32258",
+          "edge_mask": 15,
+          "epsilon": "0",
+          "posterior_value": "21425/32258",
+          "upper": "21425/32258",
+          "vertex_mask": 15
+        }
+      ]
+    },
+    {
+      "model": "star5",
+      "profiles": [
+        {
+          "delta": "115/196",
+          "edge_mask": 0,
+          "epsilon": "3/7",
+          "posterior_value": "403/700",
+          "upper": "151/196",
+          "vertex_mask": 15
+        },
+        {
+          "delta": "115/196",
+          "edge_mask": 15,
+          "epsilon": "0",
+          "posterior_value": "115/196",
+          "upper": "115/196",
+          "vertex_mask": 31
+        }
+      ]
+    },
+    {
+      "model": "starloop5",
+      "profiles": [
+        {
+          "delta": "403/578",
+          "edge_mask": 16,
+          "epsilon": "529/1377",
+          "posterior_value": "90227/130050",
+          "upper": "737/918",
+          "vertex_mask": 15
+        },
+        {
+          "delta": "403/578",
+          "edge_mask": 31,
+          "epsilon": "0",
+          "posterior_value": "403/578",
+          "upper": "403/578",
+          "vertex_mask": 31
+        }
+      ]
+    },
+    {
+      "model": "parallel4",
+      "profiles": [
+        {
+          "delta": "586/841",
+          "edge_mask": 0,
+          "epsilon": "23/58",
+          "posterior_value": "560689/861184",
+          "upper": "751/841",
+          "vertex_mask": 7
+        },
+        {
+          "delta": "586/841",
+          "edge_mask": 15,
+          "epsilon": "0",
+          "posterior_value": "586/841",
+          "upper": "586/841",
+          "vertex_mask": 15
+        }
+      ]
+    },
+    {
+      "model": "disconnected5",
+      "profiles": [
+        {
+          "delta": "17/25",
+          "edge_mask": 3,
+          "epsilon": "0",
+          "posterior_value": "17/25",
+          "upper": "17/25",
+          "vertex_mask": 15
+        },
+        {
+          "delta": "17/25",
+          "edge_mask": 3,
+          "epsilon": "0",
+          "posterior_value": "17/25",
+          "upper": "17/25",
+          "vertex_mask": 31
+        }
+      ]
+    },
+    {
+      "model": "two_loops6",
+      "profiles": [
+        {
+          "delta": "10609761/18003049",
+          "edge_mask": 31,
+          "epsilon": "2468/4243",
+          "posterior_value": "334583745591/970562374639",
+          "upper": "16883049/18003049",
+          "vertex_mask": 31
+        },
+        {
+          "delta": "10609761/18003049",
+          "edge_mask": 127,
+          "epsilon": "0",
+          "posterior_value": "10609761/18003049",
+          "upper": "10609761/18003049",
+          "vertex_mask": 63
+        }
+      ]
+    }
+  ]
+}
