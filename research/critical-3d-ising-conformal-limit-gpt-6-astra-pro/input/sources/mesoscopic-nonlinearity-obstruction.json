@@ -1,0 +1,39 @@
+{
+  "research_date": "2026-10-05",
+  "starting_main": "a4c37a67507c47c07168f750051d51ad120e9670",
+  "target_obligation": "O3",
+  "primary_inputs": [
+    {
+      "id": "FINITE_ISING_WICK_LEBOWITZ",
+      "url": "https://arxiv.org/html/2112.04248v3",
+      "locators": [
+        "Theorem 5.4, equation (5.13): finite current formula and nonpositivity of U4",
+        "Proposition 7.2 and finite Wick hierarchy"
+      ],
+      "used": "Entrywise -U4>=0 and even-moment Wick domination for positive finite sources, including marginals and observation leaves. The same finite ingredients were checked for the preceding cubic proof.",
+      "not_used": "No four-dimensional limiting theorem, no CJN coupling monotonicity, no assertion that the critical three-dimensional field is Gaussian."
+    }
+  ],
+  "project_dependencies": [
+    {
+      "path": "work/cubic-nonlinear-excess.md",
+      "used": "The finite covariance-corrected cubic identity and exact BSC-to-Gaussian/erasure excess transfer are reconstructed in the new proof. The older theorem remains one-way."
+    },
+    {
+      "path": "work/native-channel-universality.md",
+      "used": "The finite Ising channel-gap criterion is used only to verify that vanishing channel disagreement is compatible with the example; the primary counterexample does not require its critical N-rate."
+    },
+    {
+      "path": "work/bulk-pin-posterior-chaos.md",
+      "used": "Scope comparison only: its strong Hilbert-Schmidt premise fails explicitly in this example."
+    }
+  ],
+  "new_deductions": [
+    "Connected homogeneous maximum-degree-four tree-chain family with Gaussian branch-averaged source limits and delta=O(1/k).",
+    "An order-one nonlinear prediction excess for the unchanged source under inverse-mean-leaf-susceptibility weak Gaussian observations, via a spatially concentrating cubic score.",
+    "The same family has vanishing single-site influence and bubble/susceptibility ratio, while its normalized covariance squared Hilbert-Schmidt norm grows as k."
+  ],
+  "model_boundary": "tanh(J)=7/8 on a chain of binary trees; this is not the fixed nearest-neighbour Z^3 critical model, and mean leaf susceptibility is not its chi_N. No original obligation is negated or proved.",
+  "verification": "Independent exact finite Gibbs enumeration, full BSC posterior risks, parity formulas and moment recurrences; the CLT and limiting lower bound are written proofs, not simulation. No independent-agent or proof-assistant certification.",
+  "priority": "No literature-wide novelty claim for tree broadcasting, martingale CLTs, nonlinear regression or Wick inequalities. This is a calibrated project counterexample to the proposed generic reverse inference."
+}

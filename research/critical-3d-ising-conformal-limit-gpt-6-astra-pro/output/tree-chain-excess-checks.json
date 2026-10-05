@@ -1,0 +1,51 @@
+{
+  "all_listed_checks_passed": true,
+  "arithmetic": "Exact integers and rational probabilities; no floating root, eigenvalue, or Gaussian integration.",
+  "counts": {
+    "complete_binary_records": 732,
+    "exact_chain_length_checks": 30,
+    "exact_depth_recursions": 36,
+    "finite_channel_witnesses": 14,
+    "finite_models": 7,
+    "independent_gibbs_leaf_moments": 366,
+    "marked_chain_moments": 35
+  },
+  "examples": [
+    {
+      "depth": 2,
+      "blocks": 2,
+      "vertices": 14,
+      "leaves": 8,
+      "q": "1/9",
+      "normalized_nonlinear_excess": "1928203268967034955121159041177732512244813609009007/202213011936177103989142261290585195575103047321600000",
+      "cubic_covariance": "-31176985/3538944"
+    },
+    {
+      "depth": 2,
+      "blocks": 2,
+      "vertices": 14,
+      "leaves": 8,
+      "q": "1/4",
+      "normalized_nonlinear_excess": "2681435019992564176595562111589697548447815362197/93235247706649766382391959665944273494129986764800",
+      "cubic_covariance": "-841778595/33554432"
+    }
+  ],
+  "squared_correlation_row_upper_coefficient": "115793/10590",
+  "parameters": {
+    "edge_tanh": "7/8",
+    "v_star": "49/34",
+    "b_star": "525/34",
+    "rho": "15",
+    "spectral_floor": "17/1715"
+  },
+  "asymptotic_lower_formula": "alpha^3 / (270*(525/34)^4*(1+alpha)^5)",
+  "guards": [
+    "The graph is a connected homogeneous tree of maximum degree four, NOT the cubic critical lattice.",
+    "The susceptibility is V divided by the number of observed leaves, NOT chi_N of Z^3.",
+    "Bounded-degree/weak-channel Gaussian aggregation does not imply vanishing complete nonlinear prediction.",
+    "Squared Hilbert-Schmidt norm of G/chi is comparable to k, while the bubble/chi ratio vanishes; no contradiction to the prior HS theorem."
+  ],
+  "proof_sha256": "a9e8fa69d24108f40f36d3cd4ed048f5a4046550730d2ff34570325c1581806d",
+  "script_sha256": "04ee1ea39de829c51e6eb531cf29b783478bd7eb27805571496a7925233475b5",
+  "scope": "Finite identities and recurrences only. Uniform CLT and all-size lower bounds use the written proof; no critical theorem, independent-agent or formal certification."
+}

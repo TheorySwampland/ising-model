@@ -22,7 +22,7 @@ Read the [reassessment](../work/reassessment-2026-10-04.md) and [CJN-free curren
 
 ## Affected and reusable claims
 
-All earlier proof bodies, source qualifications and 62 claim records remain preserved. A newly derived source-envelope erasure/binary gap bounds complete microscopic channel-amplitude information, with exact finite negative controls. Applied to the actual critical single-spin field, it yields O_T(N^(-1/3)) prediction-risk agreement between sparse exact reveals and weak Gaussian observations, uniformly over bounded inverse-susceptibility intensities; fixed quadratic targets allow a logarithmic factor. No Gaussian branch or covariance tangent is assumed for this comparison. The common estimator still has unbounded microscopic degree, so finite-statistic sufficiency, fixed-strength entropy equality, a positive critical fourth defect and all five original obligations remain open.
+The prior cubic-excess evidence is restored byte-for-byte and its three one-way claims are incorporated without changing earlier claims or source qualifications. The new connected, homogeneous, maximum-degree-four Ising calibration has Gaussian macroscopic leaf-sum limits with vanishing fourth defect, but order-one complete weak-Gaussian nonlinear prediction for the unchanged source. A degree-three witness localizes in shrinking branch intervals; k surviving covariance modes violate the older strong-Hilbert-Schmidt hypothesis. Thus generic microscopic excess cannot be reversed into macroscopic non-Gaussianity without an additional spatial information bound. This graph is not the specified critical Z^3 lattice. All five original obligations and the CJN quarantine remain unchanged.
 
 | Claim | Current scope | Dependencies | Proof locators |
 |---|---|---|---|
@@ -156,6 +156,14 @@ All earlier proof bodies, source qualifications and 62 claim records remain pres
 | | The actual output posterior mean minus its projection on all products of distinct local likelihood statistics has squared L2 norm exactly I_C-I_BSC, bounded by the erasure/binary gap. All degrees up to the growing observation count remain; this is not a fixed-degree or finite-continuum-statistic sufficiency theorem. A two-spin erasure example has an exact positive residual 1/32. | | |
 | NATIVE_CHANNEL_UNIVERSALITY: Unconditional all-scale inverse-susceptibility prediction agreement of rare pins and weak Gaussian readouts | Rechecked proof | NATIVE_ERASURE_BINARY_GAP, ADC_BASIC_LATTICE, DCP_TWOPT_LOWER, CRITICAL_IR_ENVELOPE, ISING_WICK_HIERARCHY | [native-channel-universality.md](../work/native-channel-universality.md) |
 | | For fixed Lipschitz functions of compact susceptibility-normalized probes and observed sites in a fixed dilated region, the complete explained-variance gap is O_T(N^(-1/3)) uniformly over 0<=alpha<=T at p=s=alpha/chi_N. The squared projection error has the same bound; fixed quadratic source targets allow O_T(log(N) N^(-1/3)). No Gaussian branch, covariance tangent or vanishing fourth defect is assumed. Erasure/binary curves are equi-Lipschitz; no unique curve or positive critical non-Gaussian excess is proved. | | |
+| CUBIC_CONTACT_EXCESS: Exact distinct-label cubic witness lower-bounds complete binary nonlinear prediction | Rechecked proof | CURRENT, ISING_WICK_HIERARCHY | [cubic-nonlinear-excess.md](../work/cubic-nonlinear-excess.md) |
+| | For R=(1-q)I+qG and target (Rw)^T sigma, the residual against T^3-3 Var(T) T equals -q^(3/2)(1-q)D^[3], where D^[3]=D-6 sum w_i^2(Gw)_i^2+4 sum w_i^3(Gw)_i. The complete nonlinear excess is at least q^3(1-q)^2(D^[3])^2/(18(w^TRw)^3). Independent spins refute substitution of raw D. The target correction, all hidden spins, original normalization and fixed-coefficient linear baseline are explicit. | | |
+| CUBIC_NATIVE_CHANNEL_TRANSFER: Cubic nonlinear excess transfers exactly to rare reveals and weak Gaussian readouts | Rechecked proof | CUBIC_CONTACT_EXCESS | [cubic-nonlinear-excess.md](../work/cubic-nonlinear-excess.md) |
+| | Qualitative symmetric-channel ordering is rederived. Erasure and binary observations at matched q have identical best fixed-coefficient linear risk; Gaussian mean squared reliability q_*(s)>=s/(1+s) makes its raw-linear explained variance no larger than the matched binary value. Thus both complete nonlinear excesses inherit the cubic lower bound without a channel approximation error. No mask-dependent benchmark or posterior-law equivalence is asserted. | | |
+| NATIVE_CUBIC_EXCESS: All-scale critical contact removal retains the fourth defect in a nonlinear observation witness | Rechecked proof | CUBIC_NATIVE_CHANNEL_TRANSFER, GHS_NONNEGATIVE_FIELDS, ADC_BASIC_LATTICE, DCP_BUBBLE_DIVERGENCE, DCP_TWOPT_LOWER, CRITICAL_IR_ENVELOPE | [cubic-nonlinear-excess.md](../work/cubic-nonlinear-excess.md) |
+| | For w_x=f(x/N)>=0 on the actual infinite critical free state, D^[3]>=(1-C_f/chi_N)D. At q=alpha/chi_N, uniformly on compact positive intensity intervals, the covariance-corrected target has complete binary/erasure nonlinear excess divided by ORIGINAL V_N at least c delta_N^2>=c chi_N^2/N^6. The matched Gaussian theorem uses q_*(alpha/chi_N) in the target correction. This is a genuine but DECAYING excess certificate; it proves no constant critical defect or unchanged-test limiting theorem. | | |
+| CONNECTED_GAUSSIAN_EXCESS_COUNTEREXAMPLE: A connected fixed-coupling bounded-degree Ising family has Gaussian macroscopic limits and positive microscopic nonlinear prediction | Rechecked proof | CUBIC_CONTACT_EXCESS, CUBIC_NATIVE_CHANNEL_TRANSFER, CURRENT, ISING_WICK_HIERARCHY | [mesoscopic-nonlinearity-obstruction.md](../work/mesoscopic-nonlinearity-obstruction.md) |
+| | For t=7/8, a chain of k depth-h binary trees (maximum degree four) has Gaussian normalized leaf sums, all smooth branch-probe joint moments, and fourth defect O(1/k), yet inverse-mean-leaf-susceptibility weak Gaussian/BSC observations give a positive full nonlinear prediction advantage for the unchanged source. A cubic witness concentrates on k mesoscopic branches; normalized covariance HS squared norm is Theta(k). This is not the critical Z^3 model or a refutation of the earlier HS posterior theorem. It rules out reversing the preceding cubic implication without spatial information control. | | |
 
 ## Route decisions
 
@@ -169,11 +177,11 @@ Exit/reopen rule: A repaired proof must remove CJN7 rather than hide it in an in
 
 ### R2 — Native current geometry / positive fourth defect (next)
 
-Targets: O3. Entry: [native-channel-universality.md](../work/native-channel-universality.md), [schur-pinning-capacity.md](../work/schur-pinning-capacity.md), [pinned-ghs-macroscopic-defect.md](../work/pinned-ghs-macroscopic-defect.md).
+Targets: O3. Entry: [mesoscopic-nonlinearity-obstruction.md](../work/mesoscopic-nonlinearity-obstruction.md), [cubic-nonlinear-excess.md](../work/cubic-nonlinear-excess.md), [pinned-ghs-macroscopic-defect.md](../work/pinned-ghs-macroscopic-defect.md).
 
-The actual critical single-spin observation experiments now have a uniform inverse-susceptibility risk comparison: rare exact reveals and weak Gaussian readouts differ by O_T(N^(-1/3)) on compact normalized Lipschitz probes. Use this only with a source-normalized non-Gaussian excess or native-current mechanism; none has been supplied. Do not import DSS to a replica-overlap posterior or adaptive mask.
+The cubic lower bound remains a one-way transfer from a fourth defect to nonlinear prediction. A connected homogeneous bounded-degree Ising counterexample now has Gaussian macroscopic sources and order-one complete microscopic nonlinear advantage even at weak inverse-susceptibility observations; its degree-three witness concentrates on shrinking branch intervals. Seek an actual critical-lattice spatial localization/tightness estimate, a nonlinear witness at fixed separated continuum locations, or a direct native-current lower bound, rather than treating generic full-record excess as a converse criterion.
 
-Exit/reopen rule: A next O3 result must show a positive physical fourth defect or a genuinely non-Gaussian excess, or quantitatively exclude all remaining microscopic degrees. Channel-risk agreement, entropy bounds and rare all-plus variance suppression remain Gaussian-compatible.
+Exit/reopen rule: An O3 success needs a calibrated macroscopic response or physical fourth defect. Positive microscopic prediction alone, bounded polynomial degree without spatial tightness, vanishing channel disagreement and rare all-plus variance suppression can all coexist with Gaussian macroscopic limits. The example is not a counterexample to the specified cubic lattice.
 
 ### R3 — Scale normalization, uniqueness and conformal covariance (challenger)
 
@@ -191,13 +199,13 @@ Retain the toolkit; do not prioritize further window enlargement or constant imp
 
 Exit/reopen rule: Reopen when a critical response lower bound, justified lattice energy/operator matching, or a proof-independent replacement for a quarantined step materially changes the O3 bottleneck.
 
-### R5 — Full posterior information and random deleted boundary response (completed_this_batch)
+### R5 — Full posterior information and random deleted boundary response (parked)
 
 Targets: O3. Entry: [native-channel-universality.md](../work/native-channel-universality.md), [sparse-transcript-entropy.md](../work/sparse-transcript-entropy.md), [bulk-pin-posterior-chaos.md](../work/bulk-pin-posterior-chaos.md).
 
-The extra reliability-amplitude information outside the complete square-free local-response span is now quantitatively negligible at every critical inverse-susceptibility scale. That span still uses every observation coordinate and unbounded degree. The attempt to deduce coarse-statistic sufficiency from bounded entropy is not accepted; the previous full Gaussian-branch posterior theorem keeps its original strength/HS hypotheses.
+Preserve the all-scale native-channel comparison and the earlier conditional HS posterior theorem. The new tree-chain example satisfies the finite small-bias channel criterion but has k surviving observation covariance modes and HS squared norm of order k. This demonstrates that a bounded-degree posterior witness may still retain mesoscopic information lost by every fixed smooth probe. No critical-model HS or spatial compactness premise is refuted.
 
-Exit/reopen rule: Reopen for a source-calibrated bound on information remaining beyond finitely many continuum statistics or a native excess incompatible with the candidate Gaussian posterior. Do not equate risk agreement across channels with posterior-law equality or a nonzero fourth defect.
+Exit/reopen rule: Reopen for actual lattice control of information outside a tight family of macroscopic spatial kernels, or an independently verified microscopic-to-macroscopic implication. Do not substitute degree truncation, entropy boundedness, or Gaussian source convergence for this missing spatial condition.
 
 ## Preservation and verification
 
