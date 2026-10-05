@@ -1,0 +1,252 @@
+{
+  "all_exact_checks_passed": true,
+  "arithmetic": "Exact rational partitions, five-state current sums and polynomial identities. No Monte Carlo or floating sign decisions.",
+  "blocks": [
+    {
+      "block": 0,
+      "eta": "0",
+      "g": "1/3"
+    },
+    {
+      "block": 1,
+      "eta": "15/256",
+      "g": "1/3"
+    },
+    {
+      "block": 2,
+      "eta": "24/1225",
+      "g": "2/5"
+    },
+    {
+      "block": 3,
+      "eta": "113702704/2249130625",
+      "g": "127/398"
+    },
+    {
+      "block": 4,
+      "eta": "311/7938",
+      "g": "5/9"
+    },
+    {
+      "block": 5,
+      "eta": "0",
+      "g": "0"
+    }
+  ],
+  "compositions": [
+    {
+      "blocks": [
+        0,
+        1
+      ],
+      "eta": "391/25600",
+      "g": "1/9",
+      "mode": "series"
+    },
+    {
+      "blocks": [
+        0,
+        1
+      ],
+      "eta": "15/256",
+      "g": "3/5",
+      "mode": "parallel"
+    },
+    {
+      "blocks": [
+        1,
+        2
+      ],
+      "eta": "2163/93925",
+      "g": "2/15",
+      "mode": "series"
+    },
+    {
+      "blocks": [
+        1,
+        2
+      ],
+      "eta": "24159/313600",
+      "g": "11/17",
+      "mode": "parallel"
+    },
+    {
+      "blocks": [
+        2,
+        3
+      ],
+      "eta": "220254198071/10538593542400",
+      "g": "127/995",
+      "mode": "series"
+    },
+    {
+      "blocks": [
+        2,
+        3
+      ],
+      "eta": "190536082504/2755185015625",
+      "g": "477/748",
+      "mode": "parallel"
+    },
+    {
+      "blocks": [
+        1,
+        4
+      ],
+      "eta": "716383/17842176",
+      "g": "5/27",
+      "mode": "series"
+    },
+    {
+      "blocks": [
+        1,
+        4
+      ],
+      "eta": "194021/2032128",
+      "g": "3/4",
+      "mode": "parallel"
+    },
+    {
+      "blocks": [
+        2,
+        2
+      ],
+      "eta": "976/41209",
+      "g": "4/25",
+      "mode": "series"
+    },
+    {
+      "blocks": [
+        2,
+        2
+      ],
+      "eta": "58224/1500625",
+      "g": "20/29",
+      "mode": "parallel"
+    }
+  ],
+  "counts": {
+    "SP_contact_bound_certificates": 40,
+    "additive_contact_coordinate": 5,
+    "chain_limit_algebra": 20,
+    "disjoint_contact_products": 60,
+    "independent_empty_current_oracles": 12,
+    "measured_blocks": 40,
+    "projected_probability_equalities": 48,
+    "series_parallel_composition_equalities": 10,
+    "source_bearing_substitutions": 4
+  },
+  "parallel_sharpness_family": [
+    {
+      "branches": 1,
+      "eta": "1/25",
+      "g": "1/4"
+    },
+    {
+      "branches": 2,
+      "eta": "49/625",
+      "g": "8/17"
+    },
+    {
+      "branches": 4,
+      "eta": "58849/390625",
+      "g": "272/353"
+    },
+    {
+      "branches": 16,
+      "eta": "11166489574441856331649/23283064365386962890625",
+      "g": "76272421952/76315468673"
+    },
+    {
+      "branches": 64,
+      "eta": "272320005038444579184827888675473186058588086575968483271454067520035758792550207163022849/293873587705571876992184134305561419454666389193021880377187926569604314863681793212890625",
+      "g": "271050543121374391659953053961243098931900672/271050543121377825343773346473727756780989953"
+    }
+  ],
+  "proof_sha256": "4b232de2aec2322ab866986507acbad89b2640cd010318a32216564d31b37976",
+  "scope": "Full exterior collision closure for arbitrary two-terminal source-free blocks; all-graph series/parallel rules; eta<=g only for edge-built series-parallel blocks. The chain failure criterion is conditional, not a realized counterexample. No original critical CFT obligation is completed.",
+  "script_sha256": "a8894001dc2dc3707ac755cfe98394fcd75c5a7a4f78717c514702f5b6f49786",
+  "substitutions": [
+    {
+      "coarse_collision": "5509907933729/7478259888978",
+      "coarse_vertices": 3,
+      "delta": "7672107/10491121",
+      "eta": [
+        "113702704/2249130625",
+        "0"
+      ],
+      "fine_vertices": 5,
+      "full_collision": "5519117852753/7478259888978",
+      "g": [
+        "127/398",
+        "1/3"
+      ],
+      "gain": "511662168/415458882721",
+      "name": "looped-block-with-exterior-source"
+    },
+    {
+      "coarse_collision": "4135927/4879681",
+      "coarse_vertices": 3,
+      "delta": "451/564",
+      "eta": [
+        "24/1225",
+        "15/256",
+        "0"
+      ],
+      "fine_vertices": 5,
+      "full_collision": "834794927/975936200",
+      "g": [
+        "2/5",
+        "1/3",
+        "1/3"
+      ],
+      "gain": "7609527/975936200",
+      "name": "multiple-blocks-on-looped-core"
+    },
+    {
+      "coarse_collision": "34292137/39601849",
+      "coarse_vertices": 4,
+      "delta": "34673/41209",
+      "eta": [
+        "311/7938",
+        "0",
+        "0",
+        "0"
+      ],
+      "fine_vertices": 6,
+      "full_collision": "34293381/39601849",
+      "g": [
+        "5/9",
+        "1/3",
+        "1/3",
+        "1/3"
+      ],
+      "gain": "1244/39601849",
+      "name": "all-sources-outside-replaced-block"
+    },
+    {
+      "coarse_collision": "135/242",
+      "coarse_vertices": 4,
+      "delta": "507/968",
+      "eta": [
+        "15/256",
+        "15/256",
+        "15/256"
+      ],
+      "fine_vertices": 7,
+      "full_collision": "17775/30976",
+      "g": [
+        "1/3",
+        "1/3",
+        "1/3"
+      ],
+      "gain": "45/2816",
+      "name": "homogeneous-chain-calibration"
+    }
+  ],
+  "theta_half_cap_counterexample": {
+    "eta": "128343486204590379347801961/224938657684977379347801961",
+    "eta_minus_half": "31748314724203379347801961/449877315369954758695603922",
+    "g": "2574420489/2594323000"
+  }
+}

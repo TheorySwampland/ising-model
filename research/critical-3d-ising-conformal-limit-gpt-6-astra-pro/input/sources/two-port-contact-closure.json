@@ -1,0 +1,45 @@
+{
+  "research_date": "2026-10-05",
+  "baseline": "4bbe4df308113dada1aa81118e86877cae5a9390",
+  "obligation": "O3",
+  "primary_inputs": [
+    {
+      "title": "Marginal triviality of the scaling limits of critical 4D Ising and phi4 models",
+      "authors": "Michael Aizenman and Hugo Duminil-Copin",
+      "url": "https://arxiv.org/html/1912.07973v4",
+      "locator": "Section 3.1 switching; Appendix A.1 component factorization",
+      "used": "Only finite current parity, pair connectivity G_uv^2, and component factorization. The new contact algebra is proved directly.",
+      "not_used": "No dimension-four scaling result, critical exponent, or disputed CJN coupling monotonicity."
+    }
+  ],
+  "internal_inputs": [
+    {
+      "path": "work/three-terminal-current-signature.md",
+      "locator": "Section 2 and the positive contraction in Section 4",
+      "scope": "The two-terminal five-entry signature is reconstructed in the new proof. The old three-terminal table alone does not determine the new two-sample interior contact."
+    },
+    {
+      "path": "work/source-averaged-current-transfer.md",
+      "locator": "Sections 1,2,4",
+      "scope": "Original source mixture, induced-component oracle and forest cumulant/collision identities. The chain limit is separately calculated."
+    },
+    {
+      "path": "work/serial-refinement-current-contact.md",
+      "locator": "Sections 2--4",
+      "scope": "Earlier path-only contact is a retained calibration, not a new claim. Its half cap is not imported into general parallel blocks."
+    }
+  ],
+  "computational_dependencies": {
+    "checks/check_source_averaged_current_transfer.py": "6d877752ca03dfa8ca0bf69f68541e96d67a4b2c",
+    "checks/check_three_terminal_current.py": "11565f43c35bb05728498394f10a417047ebf24b"
+  },
+  "limits": [
+    "Interior sources must be zero, and replacement interiors disjoint.",
+    "The complete Boolean collision is represented; its location/multiplicity and all other four-current observables need not be.",
+    "The bound h<=g is proved only for edge-built series-parallel blocks.",
+    "The chain threshold is a conditional search criterion, not a realized counterexample.",
+    "No original critical-lattice obligation is discharged."
+  ],
+  "verification": "Exact spin and current sums, independent conditional root-law oracles, full exterior substitutions, positive rational composition identities and a theta-graph countercontrol. No independent-agent or formal certification.",
+  "novelty_scope": "No literature-wide priority claim. Finite source/current inputs and the serial specialization are credited separately."
+}

@@ -1,0 +1,60 @@
+{
+  "research_date": "2026-10-05",
+  "baseline": "4bbe4df308113dada1aa81118e86877cae5a9390",
+  "publication_scope": "Five-file focused evidence batch. Existing pending restoration packages and canonical front pages are preserved, not claimed synchronized.",
+  "claims": [
+    {
+      "id": "TWO_PORT_FULL_COLLISION_CLOSURE",
+      "title": "One additional conditional contact parameter closes full augmented collision through arbitrary two-terminal blocks",
+      "status": "rechecked",
+      "requires": [
+        "CURRENT"
+      ],
+      "proofs": [
+        "work/two-port-contact-closure.md"
+      ],
+      "note": "At matched terminal correlation g, the exact full same-source collision gain is the coarse disjoint-cluster contact product with edge probabilities h. Applies to arbitrary looped source-free interiors and arbitrary source-bearing exteriors, including all endpoint weights. Does not identify every four-current observable."
+    },
+    {
+      "id": "TWO_PORT_CONTACT_COMPOSITION",
+      "title": "Exact series/parallel contact rules for arbitrary two-terminal constituents",
+      "status": "rechecked",
+      "requires": [
+        "TWO_PORT_FULL_COLLISION_CLOSURE"
+      ],
+      "proofs": [
+        "work/two-port-contact-closure.md"
+      ],
+      "note": "Parallel h=1-(1-h1)(1-h2); series has the explicit conditional three-event formula and additive coordinate L. All constituent sectors are conditioned correctly. Shared interior vertices are excluded."
+    },
+    {
+      "id": "SERIES_PARALLEL_CONTACT_ENVELOPE",
+      "title": "Sharp h<=g envelope for edge-built two-terminal series-parallel blocks",
+      "status": "rechecked",
+      "requires": [
+        "TWO_PORT_CONTACT_COMPOSITION"
+      ],
+      "proofs": [
+        "work/two-port-contact-closure.md"
+      ],
+      "note": "Two explicit nonnegative polynomial identities prove closure. Coefficient one is sharp across the class. An exact eight-vertex theta graph violates the serial-only half cap, not factor-two source transfer. No h<=g theorem for all blocks is asserted."
+    },
+    {
+      "id": "FIXED_BLOCK_CHAIN_TRANSFER_DIAGNOSTIC",
+      "title": "Exact source-averaged collision ratio and conditional factor-two failure criterion on a fixed-block chain",
+      "status": "rechecked",
+      "requires": [
+        "TWO_PORT_FULL_COLLISION_CLOSURE",
+        "CURRENT"
+      ],
+      "proofs": [
+        "work/two-port-contact-closure.md"
+      ],
+      "note": "Uniform source on retained chain vertices, zero hidden weights: A_n/delta_n tends to 1+2[t^2+h(1-t^2)]/(1+4t+t^2), with delta_n~(1+4t+t^2)/[(1-t^2)n]. A block above the displayed hcrit would refute the auxiliary all-graph bound; none is constructed. Edge-built series-parallel blocks cannot pass this particular criterion."
+    }
+  ],
+  "source": "input/sources/two-port-contact-closure.json",
+  "checks": "output/two-port-contact-closure-checks.json",
+  "preservation": "Old unit, preceding mathematical bodies, original obligations and CJN warning unchanged.",
+  "next": "Control genuinely multi-terminal interior contacts or prove an independent native two-current meeting estimate. Do not treat further decorative examples as a critical lower bound."
+}
