@@ -1,0 +1,46 @@
+{
+  "checked_on": "2026-10-05",
+  "read_remote_main": "13dd076454dc9e519a0391ea51cf6e96500388d8",
+  "original_obligation": "O3",
+  "primary_inputs": [
+    {
+      "title": "Marginal triviality of the scaling limits of critical 4D Ising and phi_4^4 models",
+      "authors": [
+        "Michael Aizenman",
+        "Hugo Duminil-Copin"
+      ],
+      "arxiv_version": "1912.07973v4",
+      "url": "https://arxiv.org/html/1912.07973v4",
+      "locators": [
+        "(3.11)",
+        "Lemma A.1, (A.1)-(A.3)",
+        "Corollary A.2, (A.4), (A.7)",
+        "Proposition A.3, (A.10)-(A.13)"
+      ],
+      "scope": "Only finite switching, component factorization, GKS domain comparison and one/two-visit estimates. No four-dimensional limit, whole-current infinite-volume convergence, or coupling monotonicity of Ursell functions."
+    }
+  ],
+  "prior_project_inputs": [
+    {
+      "path": "work/source-cluster-collision.md",
+      "scope": "Read sections 1-4. Same-source endpoint mixture, physical deletion identity, augmented second-moment lower bound, and coefficient-one edge guard are credited, not newly claimed."
+    },
+    {
+      "path": "work/source-cluster-capacity-and-deletion.md",
+      "scope": "Read capacity/loss and compression guard. Positive augmented capacity or intersection is not a physical lower defect."
+    }
+  ],
+  "new_deductions": [
+    "An exact induced-partition recursion for the entire marked source-plus-sourceless union component on every finite graph, with a disjoint-set partition-ratio expression for augmentation compensation.",
+    "Prescribed pairs on a tree satisfy p_aug=p_native[1+sum_connector(1-t_e^2)]. Homogeneous paths disprove any uniform fixed-four-source linear reverse.",
+    "For the same nonnegative source averaged over both endpoint pairs on a forest, an exact positive cavity formula gives delta<=A_aug<2delta, more precisely A_aug<=(1+t_max)delta.",
+    "The existing source-collision lower estimate consequently transfers to a physical defect lower certificate on forests only."
+  ],
+  "verification": "Exact rational induced spin partitions, an independent five-state joint current parity/support oracle summing every multiplicity, direct connector percolation, and a cavity derivative calculation.",
+  "not_claimed": [
+    "The source-averaged forest bound on cyclic graphs or full critical Z^3.",
+    "A contradiction from a prescribed-endpoint path counterexample to the same-source averaged assertion.",
+    "An all-size current computation in polynomial time or an infinite subset-sum identity.",
+    "An independent positive critical amplitude, CFT completion, independent-agent review, formal proof, or literature-wide novelty."
+  ]
+}

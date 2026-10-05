@@ -1,0 +1,277 @@
+{
+  "all_exact_checks_passed": true,
+  "arithmetic": "Exact rational spin partitions and finite parity/support sums, with no current multiplicity cutoff or floating sign test.",
+  "counts": {
+    "connected_component_coefficients": 998,
+    "disjoint_partition_ratios": 16852,
+    "five_state_current_assignments": 9264,
+    "fixed_pair_path_formulas": 18,
+    "independent_current_oracles": 16,
+    "independent_gap_percolation_assignments": 16380,
+    "induced_spin_configurations": 18848,
+    "models": 22,
+    "one_visit_identities": 92,
+    "tree_edge_potential_terms": 28,
+    "tree_transfer_models": 12
+  },
+  "fixed_pair_unbounded_ratio_family": [
+    {
+      "bare_probability": "1/4",
+      "gap_edges": 1,
+      "ratio_augmented_to_bare": "7/4",
+      "tanh_coupling": "1/2"
+    },
+    {
+      "bare_probability": "1/16",
+      "gap_edges": 2,
+      "ratio_augmented_to_bare": "5/2",
+      "tanh_coupling": "1/2"
+    },
+    {
+      "bare_probability": "1/256",
+      "gap_edges": 4,
+      "ratio_augmented_to_bare": "4",
+      "tanh_coupling": "1/2"
+    },
+    {
+      "bare_probability": "1/4294967296",
+      "gap_edges": 16,
+      "ratio_augmented_to_bare": "13",
+      "tanh_coupling": "1/2"
+    },
+    {
+      "bare_probability": "1/340282366920938463463374607431768211456",
+      "gap_edges": 64,
+      "ratio_augmented_to_bare": "49",
+      "tanh_coupling": "1/2"
+    },
+    {
+      "bare_probability": "1/13407807929942597099574024998205846127479365820592393377723561443721764030073546976801874298166903427690031858186486050853753882811946569946433649006084096",
+      "gap_edges": 256,
+      "ratio_augmented_to_bare": "193",
+      "tanh_coupling": "1/2"
+    }
+  ],
+  "models": [
+    {
+      "augmented_collision": "1",
+      "compensation": "0",
+      "delta": "1",
+      "edges": 0,
+      "name": "single-uniform",
+      "proved_transfer_factor": "1",
+      "tree_edge_D": "0",
+      "tree_local_D": "2",
+      "vertices": 1
+    },
+    {
+      "augmented_collision": "1",
+      "compensation": "0",
+      "delta": "1",
+      "edges": 0,
+      "name": "single-inhomogeneous",
+      "proved_transfer_factor": "1",
+      "tree_edge_D": "0",
+      "tree_local_D": "1/8",
+      "vertices": 1
+    },
+    {
+      "augmented_collision": "1/4",
+      "compensation": "0",
+      "delta": "1/4",
+      "edges": 0,
+      "name": "independent-four-uniform",
+      "proved_transfer_factor": "1",
+      "tree_edge_D": "0",
+      "tree_local_D": "8",
+      "vertices": 4
+    },
+    {
+      "augmented_collision": "1/2",
+      "compensation": "0",
+      "delta": "1/2",
+      "edges": 0,
+      "name": "independent-four-inhomogeneous",
+      "proved_transfer_factor": "1",
+      "tree_edge_D": "0",
+      "tree_local_D": "169/4",
+      "vertices": 4
+    },
+    {
+      "augmented_collision": "7/8",
+      "compensation": "1/24",
+      "delta": "5/6",
+      "edges": 1,
+      "name": "edge-uniform",
+      "proved_transfer_factor": "3/2",
+      "tree_edge_D": "3/2",
+      "tree_local_D": "27/2",
+      "vertices": 2
+    },
+    {
+      "augmented_collision": "1",
+      "compensation": "0",
+      "delta": "1",
+      "edges": 1,
+      "name": "edge-inhomogeneous",
+      "proved_transfer_factor": "6/5",
+      "tree_edge_D": "0",
+      "tree_local_D": "1/8",
+      "vertices": 2
+    },
+    {
+      "augmented_collision": "701/968",
+      "compensation": "179/2904",
+      "delta": "481/726",
+      "edges": 3,
+      "name": "path-four-uniform",
+      "proved_transfer_factor": "3/2",
+      "tree_edge_D": "2337/128",
+      "tree_local_D": "9207/128",
+      "vertices": 4
+    },
+    {
+      "augmented_collision": "293115961/332562050",
+      "compensation": "6895818/166281025",
+      "delta": "11172973/13302482",
+      "edges": 3,
+      "name": "path-four-inhomogeneous",
+      "proved_transfer_factor": "8/5",
+      "tree_edge_D": "65194743/3906250",
+      "tree_local_D": "1266232139/7812500",
+      "vertices": 4
+    },
+    {
+      "augmented_collision": "97/128",
+      "compensation": "25/384",
+      "delta": "133/192",
+      "edges": 4,
+      "name": "star-five-uniform",
+      "proved_transfer_factor": "3/2",
+      "tree_edge_D": "435/8",
+      "tree_local_D": "1161/8",
+      "vertices": 5
+    },
+    {
+      "augmented_collision": "9006193/11858450",
+      "compensation": "248634/5929225",
+      "delta": "340357/474338",
+      "edges": 4,
+      "name": "star-five-inhomogeneous",
+      "proved_transfer_factor": "8/5",
+      "tree_edge_D": "110067/6250",
+      "tree_local_D": "1481651/12500",
+      "vertices": 5
+    },
+    {
+      "augmented_collision": "59/96",
+      "compensation": "19/288",
+      "delta": "79/144",
+      "edges": 6,
+      "name": "binary-tree-seven-uniform",
+      "proved_transfer_factor": "3/2",
+      "tree_edge_D": "819/8",
+      "tree_local_D": "2025/8",
+      "vertices": 7
+    },
+    {
+      "augmented_collision": "69924211891/109116633675",
+      "compensation": "1594778272/36372211225",
+      "delta": "372227869/623523621",
+      "edges": 6,
+      "name": "binary-tree-seven-inhomogeneous",
+      "proved_transfer_factor": "8/5",
+      "tree_edge_D": "104598027828/244140625",
+      "tree_local_D": "4048706558001/1953125000",
+      "vertices": 7
+    },
+    {
+      "augmented_collision": "1243/1323",
+      "compensation": "82/1323",
+      "delta": "43/49",
+      "edges": 3,
+      "name": "triangle-uniform",
+      "vertices": 3
+    },
+    {
+      "augmented_collision": "137690881/142110241",
+      "compensation": "81341658/3552756025",
+      "delta": "195847/207025",
+      "edges": 3,
+      "name": "triangle-inhomogeneous",
+      "vertices": 3
+    },
+    {
+      "augmented_collision": "6353/7225",
+      "compensation": "20339/260100",
+      "delta": "721/900",
+      "edges": 4,
+      "name": "square-uniform",
+      "vertices": 4
+    },
+    {
+      "augmented_collision": "1891816520249/2111769895249",
+      "compensation": "38941362493/905044240821",
+      "delta": "13569536/15911427",
+      "edges": 4,
+      "name": "square-inhomogeneous",
+      "vertices": 4
+    },
+    {
+      "augmented_collision": "314753/329672",
+      "compensation": "64415/989016",
+      "delta": "4489/5046",
+      "edges": 5,
+      "name": "diamond-uniform",
+      "vertices": 4
+    },
+    {
+      "augmented_collision": "5084876925301/5468373162605",
+      "compensation": "809231041043/16405119487815",
+      "delta": "56067068/63673347",
+      "edges": 5,
+      "name": "diamond-inhomogeneous",
+      "vertices": 4
+    },
+    {
+      "augmented_collision": "5311/5376",
+      "compensation": "1657/37632",
+      "delta": "185/196",
+      "edges": 6,
+      "name": "complete-four-uniform",
+      "vertices": 4
+    },
+    {
+      "augmented_collision": "1779359955990559/1819703628125000",
+      "compensation": "1799037017757791/43672887075000000",
+      "delta": "3130013/3341760",
+      "edges": 6,
+      "name": "complete-four-inhomogeneous",
+      "vertices": 4
+    },
+    {
+      "augmented_collision": "10004033251909/10348585984000",
+      "compensation": "1993829295413/25401074688000",
+      "delta": "394643/444312",
+      "edges": 12,
+      "name": "cubic-cell-uniform",
+      "vertices": 8
+    },
+    {
+      "augmented_collision": "286553422916855253082187203169632417/347642827249654800952512457275390625",
+      "compensation": "28491698510056977695306777144241792/347642827249654800952512457275390625",
+      "delta": "7200034018572649/9699385634440681",
+      "edges": 12,
+      "name": "cubic-cell-inhomogeneous",
+      "vertices": 8
+    }
+  ],
+  "negative_controls": [
+    "coefficient-one same-source transfer rejected by one edge",
+    "any uniform fixed-four-source linear reverse rejected by homogeneous paths",
+    "empty source parity is not an absent marked vertex"
+  ],
+  "proof_sha256": "9df47732b5a1287dcdc703db1628b86f8871cf2857766e44bf1969e7f8c4b04e",
+  "scope": "General finite recurrence and listed algebra checks; the written forest proof supplies an all-size source-averaged factor below two. No general-loop reverse inequality, infinite-volume current tightness, original critical defect lower bound, or independent/formal certification.",
+  "script_sha256": "6e5075f09c9794a43c471c2c11f6b9f97652cb6847208ee59e6d88d5c5ac1819"
+}
