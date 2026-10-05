@@ -1,0 +1,59 @@
+{
+  "checked_on": "2026-10-05",
+  "starting_main": "99f1af9d199676235019c07b37dfe2d013545fe9",
+  "original_obligation": "O3",
+  "title": "All-cubic spatial control below the covariance Hilbert--Schmidt threshold",
+  "primary_inputs": [
+    {
+      "title": "A geometric perspective on the scaling limits of critical Ising and phi^4_d models",
+      "author": "Michael Aizenman",
+      "version": "2112.04248v3",
+      "url": "https://arxiv.org/html/2112.04248v3",
+      "locator": "Theorem 5.4, equation (5.13)",
+      "used": "Finite four-point random-current identity in each of the three pairings, giving the minimum of three nonnegative pair products. Repeated labels are retained and can be checked directly.",
+      "not_used": "No d>=4 Gaussian limit, higher-order pairing minimum, or CJN coupling monotonicity."
+    },
+    {
+      "title": "Marginal triviality of the scaling limits of critical 4D Ising and phi^4_4 models",
+      "authors": [
+        "Michael Aizenman",
+        "Hugo Duminil-Copin"
+      ],
+      "version": "1912.07973v4",
+      "url": "https://arxiv.org/html/1912.07973v4",
+      "locator": "Proposition 5.1 (5.3); Theorem 5.6 (5.24)",
+      "used": "MMS axial monotonicity and comparisons; d>2 sliding-scale susceptibility inequality including beta_c. This supplies fixed-factor outer comparison and chi_N<=C N^2.",
+      "not_used": "The paper main d=4 triviality theorem is not imported into d=3."
+    },
+    {
+      "title": "New lower bounds for the (near) critical Ising and phi^4 models two-point functions",
+      "authors": [
+        "Hugo Duminil-Copin",
+        "Christos Panis"
+      ],
+      "version": "2404.05700v2",
+      "url": "https://arxiv.org/html/2404.05700v2",
+      "locator": "Theorem 1.8",
+      "used": "Critical bubble divergence in d=3, combined in the note with MMS to rederive rho>=3/2.",
+      "not_used": "No strict rho>3/2, exponent existence, or all-scale power asymptotic."
+    }
+  ],
+  "inherited_project_dependencies": [
+    {
+      "path": "work/defect-norm-spatial-converse.md",
+      "scope": "Sections 1--2: fixed-pair DSS Hessian, source Holder/Minkowski norm, and translation covers compare fourth defects of fixed positive compact shapes. These derivations were reread; prior review labels are not independent verification."
+    },
+    {
+      "path": "work/selected-bubble-source-scales.md",
+      "scope": "Section 4 two-power selector and the inherited nonstrict rho>=3/2 consequence. The selector proof is reconstructed at a<3/2, where its unboundedness premise follows without a strict exponent hypothesis."
+    }
+  ],
+  "new_deductions": [
+    "Unchanged-source cubic residual equals s^(3/2) times the fourth cumulant with the finite resolvent source; independent Gaussian third chaos coercively bounds the whole cubic Gram matrix.",
+    "The three-pair minimum converts a source-smoothed four-point kernel singularity to the diameter of three observation points; near/far interpolation gives the exponent 2a/(a+3) for every a>0.",
+    "Finite resolvent expansion and iterated Young convolution give a uniform infinity bound on the effective signed source for bounded intensity, without inverse positivity or a small-strength condition.",
+    "The entire cubic sector has a quantitative fourth-defect converse on an unconditionally selectable critical sequence for every a<3/2, while arbitrary higher posterior degrees remain uncontrolled."
+  ],
+  "verification": "Exact local standard-library spin sums, independent Gaussian moment expansion, rational Schur complements, tensor factorials, selector and integrability exponents. General theorems rely on the written proof and named inputs; no independent-agent, formal, full-history or literature-priority certification.",
+  "preserved_limits": "No positive critical cubic response, no full-posterior upper bound below a=3/2, no original CFT obligation completed. The two-spin sixth cumulant guards against a false higher-order pairing-minimum extrapolation."
+}

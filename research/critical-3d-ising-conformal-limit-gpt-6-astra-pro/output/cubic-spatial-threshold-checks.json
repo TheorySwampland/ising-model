@@ -1,0 +1,169 @@
+{
+  "all_exact_checks_passed": true,
+  "arithmetic": "Integer spin weights, exact Gaussian moments, rational resolvents and Schur complements. No fitted critical exponent or floating sign test.",
+  "counts": {
+    "all_pair_cumulant_bounds": 486,
+    "complete_cubic_gram_bounds": 32,
+    "models": 9,
+    "ordered_tensor_normalizations": 36,
+    "positive_pivots": 380,
+    "selector_checks": 36,
+    "signed_marked_minimum_bounds": 860,
+    "six_dimensional_shell_counts": 40,
+    "spatial_exponent_identities": 7,
+    "unchanged_source_cubic_identities": 860
+  },
+  "models": [
+    {
+      "name": "single",
+      "vertices": 1,
+      "examples": [
+        {
+          "signal_amplitude": "1/2",
+          "source": [
+            "1"
+          ],
+          "original_variance": "1",
+          "cubic_gain": "4/1055",
+          "tensor_upper": "1/150"
+        }
+      ]
+    },
+    {
+      "name": "independent-three",
+      "vertices": 3,
+      "examples": [
+        {
+          "signal_amplitude": "1/2",
+          "source": [
+            "1",
+            "1",
+            "1"
+          ],
+          "original_variance": "3",
+          "cubic_gain": "12/1055",
+          "tensor_upper": "1/50"
+        }
+      ]
+    },
+    {
+      "name": "edge",
+      "vertices": 2,
+      "examples": [
+        {
+          "signal_amplitude": "1/2",
+          "source": [
+            "1",
+            "1"
+          ],
+          "original_variance": "3",
+          "cubic_gain": "2328/113113",
+          "tensor_upper": "21/484"
+        }
+      ]
+    },
+    {
+      "name": "path-three",
+      "vertices": 3,
+      "examples": [
+        {
+          "signal_amplitude": "1/2",
+          "source": [
+            "1",
+            "1",
+            "1"
+          ],
+          "original_variance": "5",
+          "cubic_gain": "8689208627652984652/233149782288319238665",
+          "tensor_upper": "450167/5524488"
+        }
+      ]
+    },
+    {
+      "name": "triangle",
+      "vertices": 3,
+      "examples": [
+        {
+          "signal_amplitude": "1/2",
+          "source": [
+            "1",
+            "1",
+            "1"
+          ],
+          "original_variance": "119/19",
+          "cubic_gain": "151292443979832311277165051739/2073357536659853651478657422883",
+          "tensor_upper": "70691938970003/370856452288896"
+        }
+      ]
+    },
+    {
+      "name": "square",
+      "vertices": 4,
+      "examples": [
+        {
+          "signal_amplitude": "1/2",
+          "source": [
+            "1",
+            "1",
+            "1",
+            "1"
+          ],
+          "original_variance": "320/41",
+          "cubic_gain": "2400623552/36768649079",
+          "tensor_upper": "69952/457683"
+        }
+      ]
+    },
+    {
+      "name": "four-star",
+      "vertices": 4,
+      "examples": [
+        {
+          "signal_amplitude": "1/2",
+          "source": [
+            "1",
+            "1",
+            "1",
+            "1"
+          ],
+          "original_variance": "17/2",
+          "cubic_gain": "234260189981909072/2585936861304327685",
+          "tensor_upper": "514307/2198208"
+        }
+      ]
+    },
+    {
+      "name": "K4",
+      "vertices": 4,
+      "examples": [
+        {
+          "signal_amplitude": "1/2",
+          "source": [
+            "1",
+            "1",
+            "1",
+            "1"
+          ],
+          "original_variance": "32/3",
+          "cubic_gain": "860512/5122855",
+          "tensor_upper": "1072/2025"
+        }
+      ]
+    },
+    {
+      "name": "cube",
+      "vertices": 8,
+      "examples": []
+    }
+  ],
+  "negative_controls": {
+    "noiseless_single_spin_cubic_equals_linear": true,
+    "single_spin_full_posterior_is_not_cubic": "tanh(a y) has nonzero fifth Taylor coefficient 2*a^5/15 for a>0",
+    "sixth_cumulant": "19/16",
+    "invalid_sixth_pairing_bound": "1/4",
+    "marginal_covariance_vs_three_leg_kernel": "a=3/2: pair squared integral has log divergence; triple-diameter squared integral has exponent 2a=3>0"
+  },
+  "scope": "Finite polynomial projection and cumulant identities, tensor multiplicities, spatial power algebra and selector algebra. Critical-scale existence uses the cited bubble divergence and the written selection proof. No positive critical response, full-posterior upper bound, independent-agent or formal certification.",
+  "proof_sha256": "97fdd8ca0eb87dbf1c4981cc5b1c920bdd33d2db3e5019b443c22506a28cdb5f",
+  "script_sha256": "29064053b4c630c1310eb5d5646a3d1e19e72a82661050c507e469477c283e90"
+}
