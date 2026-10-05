@@ -1,0 +1,256 @@
+{
+  "all_exact_checks_passed": true,
+  "arithmetic": "Integers, rational spin/current sums, and exact leading polynomial terms; no floating sign tests.",
+  "counts": {
+    "cut_inclusion_pairs": 228,
+    "embedding_edges": 6,
+    "finite_temperature_profiles": 9,
+    "five_state_leading_assignments": 54130,
+    "independent_current_laws": 9,
+    "minimum_cut_shores": 40,
+    "parallel_path_order_formulas": 5,
+    "submask_regressions": 63,
+    "weighted_graphs": 10
+  },
+  "finite_profiles": [
+    {
+      "A": "31/32",
+      "D": "91/4",
+      "F": "1393/128",
+      "F_minus_L": "21/128",
+      "L": "343/32",
+      "g": "3/4",
+      "graph": "edge",
+      "h": "0",
+      "v": "7/2"
+    },
+    {
+      "A": "4621/5408",
+      "D": "13195/1024",
+      "F": "195811/32768",
+      "F_minus_L": "29673/131072",
+      "L": "753571/131072",
+      "g": "27/64",
+      "graph": "path",
+      "h": "29889/231361",
+      "v": "91/32"
+    },
+    {
+      "A": "1100207/1210000",
+      "D": "10087/625",
+      "F": "46959857/6250000",
+      "F_minus_L": "1306557/6250000",
+      "L": "456533/62500",
+      "g": "27/50",
+      "graph": "weighted-path",
+      "h": "18225/128018",
+      "v": "77/25"
+    },
+    {
+      "A": "105353/105625",
+      "D": "4900/169",
+      "F": "406688/28561",
+      "F_minus_L": "438/28561",
+      "L": "31250/2197",
+      "g": "12/13",
+      "graph": "triangle",
+      "h": "81/625",
+      "v": "50/13"
+    },
+    {
+      "A": "44007619457/44362890625",
+      "D": "3002500/113569",
+      "F": "164960444672/12897917761",
+      "F_minus_L": "409663422/12897917761",
+      "L": "488281250/38272753",
+      "g": "288/337",
+      "graph": "square",
+      "h": "94689/390625",
+      "v": "1250/337"
+    },
+    {
+      "A": "644622447233/664917930625",
+      "D": "503252932/23280625",
+      "F": "5525088806816768/541987500390625",
+      "F_minus_L": "45150524621118/541987500390625",
+      "L": "1135738504082/112329015625",
+      "g": "3456/4825",
+      "graph": "six-cycle",
+      "h": "12936945537/53527912321",
+      "v": "16562/4825"
+    }
+  ],
+  "minimum_cut_limits": [
+    {
+      "graph": "edge",
+      "h_limit": "0",
+      "lambda": 1,
+      "leading_separation_coefficient": 4,
+      "shore_masks": [
+        1
+      ]
+    },
+    {
+      "graph": "path",
+      "h_limit": "1/3",
+      "lambda": 1,
+      "leading_separation_coefficient": 12,
+      "shore_masks": [
+        1,
+        3,
+        7
+      ]
+    },
+    {
+      "graph": "weighted-path",
+      "h_limit": "1/4",
+      "lambda": 1,
+      "leading_separation_coefficient": 8,
+      "shore_masks": [
+        1,
+        7
+      ]
+    },
+    {
+      "graph": "triangle",
+      "h_limit": "1/4",
+      "lambda": 2,
+      "leading_separation_coefficient": 8,
+      "shore_masks": [
+        1,
+        5
+      ]
+    },
+    {
+      "graph": "square",
+      "h_limit": "7/16",
+      "lambda": 2,
+      "leading_separation_coefficient": 16,
+      "shore_masks": [
+        1,
+        3,
+        9,
+        11
+      ]
+    },
+    {
+      "graph": "six-cycle",
+      "h_limit": "5/9",
+      "lambda": 2,
+      "leading_separation_coefficient": 36,
+      "shore_masks": [
+        1,
+        3,
+        7,
+        33,
+        35,
+        39,
+        49,
+        51,
+        55
+      ]
+    },
+    {
+      "graph": "complete-four",
+      "h_limit": "1/4",
+      "lambda": 3,
+      "leading_separation_coefficient": 8,
+      "shore_masks": [
+        1,
+        13
+      ]
+    },
+    {
+      "graph": "unequal-path-cycle",
+      "h_limit": "1/2",
+      "lambda": 2,
+      "leading_separation_coefficient": 24,
+      "shore_masks": [
+        1,
+        3,
+        17,
+        19,
+        25,
+        27
+      ]
+    },
+    {
+      "graph": "three-two-edge-paths",
+      "h_limit": "37/64",
+      "lambda": 3,
+      "leading_separation_coefficient": 32,
+      "shore_masks": [
+        1,
+        5,
+        9,
+        13,
+        17,
+        21,
+        25,
+        29
+      ]
+    },
+    {
+      "graph": "weighted-diamond",
+      "h_limit": "1/3",
+      "lambda": 3,
+      "leading_separation_coefficient": 12,
+      "shore_masks": [
+        1,
+        5,
+        7
+      ]
+    }
+  ],
+  "physical_counterexample": {
+    "A": "49429558048132193364342888577/49430234781231285313805779202",
+    "D": "6005639738957788804/189436992211447201",
+    "F": "567787197122843406140118170931781250/35886374018119907493228702810734401",
+    "F_minus_L": "-140057232131897394430881687552/35886374018119907493228702810734401",
+    "L": "1304527707875653611361221602/82451238652719233184610801",
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        4,
+        5
+      ],
+      [
+        5,
+        0
+      ]
+    ],
+    "factor_two_margin_positive": true,
+    "g": "432000000/435243601",
+    "h": "695894539166962575998976/1372627638258912038889601",
+    "source": [
+      1,
+      0,
+      0,
+      1,
+      0,
+      0
+    ],
+    "t": "24/25",
+    "threshold_gap": "29166437345251435741541376/3295678959459647805373932001",
+    "v": "1734487202/435243601",
+    "vertices": 6
+  },
+  "proof_sha256": "81eec581b7f8373ed549a83b60367ec7b737bda91cedb82da1e090595370c606",
+  "scope": "Fixed finite graph beta->infinity and exact stronger-benchmark counterexample. No critical scaling claim, no refutation of F>=0 or edge monotonicity.",
+  "script_sha256": "eaca4c37c441128a97711844e17347ba63a733bdf22eb1804e01c3c32143153c"
+}

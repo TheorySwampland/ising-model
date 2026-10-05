@@ -1,0 +1,38 @@
+{
+  "research_date": "2026-10-06",
+  "baseline": "fa162440a5adfce78f26609ab32077e455b594c7",
+  "obligation": "O3",
+  "primary_inputs": [
+    {
+      "id": "CURRENT",
+      "source": "Aizenman--Duminil-Copin, arXiv:1912.07973v4",
+      "url": "https://arxiv.org/html/1912.07973v4",
+      "locators": [
+        "Section 3.1: finite switching",
+        "Appendix A.1: component factorization"
+      ],
+      "used": "Only the finite sourceless pair identity P(u connected v)=G_uv^2 and complete-component weight factorization. Low-temperature ground-state expansions and the cut-inclusion limit are derived in this note.",
+      "not_used": "No four-dimensional scaling theorem, critical exponent, or CJN cumulant coupling monotonicity."
+    }
+  ],
+  "internal_inputs": [
+    {
+      "path": "work/source-averaged-current-transfer.md",
+      "used": "Same-source normalization, repeated marks, and the exact induced-component oracle."
+    },
+    {
+      "path": "work/two-port-contact-closure.md",
+      "used": "Definition of physical separated contact h. Needed finite two-site formulas and path/parallel computations are reconstructed."
+    }
+  ],
+  "verification_dependency": {
+    "path": "checks/check_source_averaged_current_transfer.py",
+    "git_blob": "6d877752ca03dfa8ca0bf69f68541e96d67a4b2c"
+  },
+  "boundaries": [
+    "Fixed finite connected graph with K_e=beta J_e and beta tending to infinity; no uniformity in growing volume.",
+    "Six-cycle at tanh K=24/25 is a physical ferromagnet and a cubic-lattice subgraph, not the critical infinite lattice marginal.",
+    "Refutes only the stronger global F>=sum w_i(Gw)_i^3 and h<=g/(1+g) claims. Does not refute A<=2delta, h<=g or edge monotonicity.",
+    "No literature-priority, independent-agent or proof-assistant certification is asserted."
+  ]
+}

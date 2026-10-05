@@ -1,0 +1,48 @@
+{
+  "research_date": "2026-10-06",
+  "baseline": "fa162440a5adfce78f26609ab32077e455b594c7",
+  "publication_scope": "Five-file focused evidence batch. Previous pending packages and the three canonical front pages are not changed or claimed synchronized.",
+  "claims": [
+    {
+      "id": "MINCUT_DOUBLE_CURRENT_LOW_T",
+      "title": "Uniform minimum-cut limit of separation-conditioned sourceless double-current partitions",
+      "status": "rechecked",
+      "requires": [
+        "CURRENT"
+      ],
+      "proofs": [
+        "work/mincut-contact-and-source-benchmark.md"
+      ],
+      "note": "For each fixed finite connected graph with strictly positive scaled couplings, the separated u-shore converges to the uniform minimum terminal-cut law. The exact asymptotic separation coefficient is 4 times the number of u-oriented minimum cuts. No critical-scale uniformity."
+    },
+    {
+      "id": "MINCUT_CONTACT_ORDER_LIMIT",
+      "title": "Low-temperature hidden contact is an inclusion statistic of minimum cuts",
+      "status": "rechecked",
+      "requires": [
+        "MINCUT_DOUBLE_CURRENT_LOW_T"
+      ],
+      "proofs": [
+        "work/mincut-contact-and-source-benchmark.md"
+      ],
+      "note": "h tends to P(S not subset T) for independent uniform minimum shores. The complete two-block partition limit, not just one component marginal, justifies the event. Even cycles of length 2m have limit 1-((m+1)/(2m))^2."
+    },
+    {
+      "id": "PHYSICAL_INTEGRATED_SOURCE_BENCHMARK_FAILURE",
+      "title": "A six-cycle refutes the stronger integrated source-response margin",
+      "status": "rechecked",
+      "requires": [
+        "MINCUT_CONTACT_ORDER_LIMIT",
+        "CURRENT"
+      ],
+      "proofs": [
+        "work/mincut-contact-and-source-benchmark.md"
+      ],
+      "note": "The actual uniform six-cycle at tanh K=24/25 and equal opposite-terminal source has F<sum_i w_i(Gw)_i^3. Exact rational spin/current calculations certify the negative difference. F remains positive; general factor-two and edge-monotonicity conjectures are not refuted."
+    }
+  ],
+  "source": "input/sources/mincut-contact-and-source-benchmark.json",
+  "checks": "output/mincut-contact-checks.json",
+  "preservation": "Old unit, concurrent two-parameter cube certificate, preceding proof bodies, CJN warning and all five original obligations are unchanged.",
+  "reassessment": "The stronger integrated source benchmark is false for arbitrary ferromagnets, even a simple uniform six-cycle. Do not use it as a universal positive invariant for loop-closing or parallel composition. Retain the weaker F>=0 target; this batch supplies no positive critical meeting estimate. Additional low-temperature examples are not the next O3 objective."
+}
