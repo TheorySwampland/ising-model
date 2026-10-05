@@ -22,7 +22,7 @@ Read the [reassessment](../work/reassessment-2026-10-04.md) and [CJN-free curren
 
 ## Affected and reusable claims
 
-The already published series-parallel and field-envelope evidence is now reconciled in the live registry and catalogue, with all restored bytes preserved. The deterministic unrestricted phase comparison remains unproved. A separate finite entropy-chain deduction from the audited DSS boundary-influence theorem controls complete native sparse-spin transcript laws. It gives an unconditional all-scale critical bubble-based entropy budget, and, under explicit strong L2 covariance convergence, a p chi-scale entropy bound at every finite strength. A Gaussian-branch determinant bracket identifies the small-strength leading coefficient. Uniform likelihood integrability is proved, but fixed-strength entropy equality, complete posterior sufficiency beyond the earlier L2 domain and any positive limiting fourth defect remain unproved. All original obligations and source quarantines are retained.
+All earlier proof bodies, source qualifications and 62 claim records remain preserved. A newly derived source-envelope erasure/binary gap bounds complete microscopic channel-amplitude information, with exact finite negative controls. Applied to the actual critical single-spin field, it yields O_T(N^(-1/3)) prediction-risk agreement between sparse exact reveals and weak Gaussian observations, uniformly over bounded inverse-susceptibility intensities; fixed quadratic targets allow a logarithmic factor. No Gaussian branch or covariance tangent is assumed for this comparison. The common estimator still has unbounded microscopic degree, so finite-statistic sufficiency, fixed-strength entropy equality, a positive critical fourth defect and all five original obligations remain open.
 
 | Claim | Current scope | Dependencies | Proof locators |
 |---|---|---|---|
@@ -150,6 +150,12 @@ The already published series-parallel and field-envelope evidence is now reconci
 | | For D_N=[-N,N]^3, bubble_N=sum_(|z|<=2N)G(z)^2 and p=min(1,alpha/sqrt(|D_N| bubble_N)), H(P_N|Q_N)<=log(2)alpha^2/2 at every scale. This yields one-way contiguity and, for alpha_N->0, TV convergence. No tangent or Gaussian premise enters; entropy need not vanish at fixed alpha. | | |
 | HS_TRANSCRIPT_ENTROPY: Conditional all-strength Hilbert-Schmidt entropy bound and Gaussian determinant bracket | Rechecked proof | TRANSCRIPT_ENTROPY_BUDGET, CRITICAL_IR_ENVELOPE | [sparse-transcript-entropy.md](../work/sparse-transcript-entropy.md) |
 | | Under explicit strong L2 covariance convergence on an enclosing cube, p_N chi_N->alpha gives limsup H<=alpha^2||K_D||_HS^2/4 for every finite alpha. Gaussian probe convergence additionally gives the lower endpoint sum_j(alpha lambda_j-log(1+alpha lambda_j))/2. These are implications, not new critical branch constructions. Uniform likelihood integrability does not extend the earlier full posterior theorem or deterministic phase comparison. | | |
+| NATIVE_ERASURE_BINARY_GAP: Full single-spin erasure/binary information gap controlled by posterior-bias influence | Rechecked proof | DSS_BOUNDARY_INFLUENCE, CURRENT | [native-channel-universality.md](../work/native-channel-universality.md) |
+| | For a zero-field pair-ferromagnet and target envelope a, define F_i=sum a_x G_xi and eta_i=sum_(j!=i)q_j G_ij^2. Every independent symmetric coordinate experiment with mean squared reliabilities q lies between BSC_q and erasure_q in explained variance, with endpoint gap at most sum_i q_i F_i^2 eta_i. Generic scalar ordering and feature Gram identities were already in the earlier bracketing note; the quantitative Ising gap is newly derived. Dependent masks and non-pairwise priors are excluded by exact countercontrols. | | |
+| NATIVE_AMPLITUDE_REMAINDER: Complete output posterior has a controlled all-square-free projection remainder | Rechecked proof | NATIVE_ERASURE_BINARY_GAP | [native-channel-universality.md](../work/native-channel-universality.md) |
+| | The actual output posterior mean minus its projection on all products of distinct local likelihood statistics has squared L2 norm exactly I_C-I_BSC, bounded by the erasure/binary gap. All degrees up to the growing observation count remain; this is not a fixed-degree or finite-continuum-statistic sufficiency theorem. A two-spin erasure example has an exact positive residual 1/32. | | |
+| NATIVE_CHANNEL_UNIVERSALITY: Unconditional all-scale inverse-susceptibility prediction agreement of rare pins and weak Gaussian readouts | Rechecked proof | NATIVE_ERASURE_BINARY_GAP, ADC_BASIC_LATTICE, DCP_TWOPT_LOWER, CRITICAL_IR_ENVELOPE, ISING_WICK_HIERARCHY | [native-channel-universality.md](../work/native-channel-universality.md) |
+| | For fixed Lipschitz functions of compact susceptibility-normalized probes and observed sites in a fixed dilated region, the complete explained-variance gap is O_T(N^(-1/3)) uniformly over 0<=alpha<=T at p=s=alpha/chi_N. The squared projection error has the same bound; fixed quadratic source targets allow O_T(log(N) N^(-1/3)). No Gaussian branch, covariance tangent or vanishing fourth defect is assumed. Erasure/binary curves are equi-Lipschitz; no unique curve or positive critical non-Gaussian excess is proved. | | |
 
 ## Route decisions
 
@@ -163,11 +169,11 @@ Exit/reopen rule: A repaired proof must remove CJN7 rather than hide it in an in
 
 ### R2 — Native current geometry / positive fourth defect (next)
 
-Targets: O3. Entry: [schur-pinning-capacity.md](../work/schur-pinning-capacity.md), [field-curvature-and-pinning-budget.md](../work/field-curvature-and-pinning-budget.md), [pinned-ghs-macroscopic-defect.md](../work/pinned-ghs-macroscopic-defect.md).
+Targets: O3. Entry: [native-channel-universality.md](../work/native-channel-universality.md), [schur-pinning-capacity.md](../work/schur-pinning-capacity.md), [pinned-ghs-macroscopic-defect.md](../work/pinned-ghs-macroscopic-defect.md).
 
-Return to a source-normalized native-current meeting or non-Gaussian excess mechanism. The all-scale sparse observation entropy budget and dilute pinned covariance suppression are Gaussian-compatible; neither is a positive original fourth defect. Preserve their exact masks, likelihoods and boundary conventions when comparing them.
+The actual critical single-spin observation experiments now have a uniform inverse-susceptibility risk comparison: rare exact reveals and weak Gaussian readouts differ by O_T(N^(-1/3)) on compact normalized Lipschitz probes. Use this only with a source-normalized non-Gaussian excess or native-current mechanism; none has been supplied. Do not import DSS to a replica-overlap posterior or adaptive mask.
 
-Exit/reopen rule: Reopen for a source-normalized non-Gaussian excess mechanism with a controlled likelihood or a direct native-current meeting lower estimate. Another pin constant, Gaussian conditioning comparison, or free-deletion substitution does not change O3.
+Exit/reopen rule: A next O3 result must show a positive physical fourth defect or a genuinely non-Gaussian excess, or quantitatively exclude all remaining microscopic degrees. Channel-risk agreement, entropy bounds and rare all-plus variance suppression remain Gaussian-compatible.
 
 ### R3 — Scale normalization, uniqueness and conformal covariance (challenger)
 
@@ -187,11 +193,11 @@ Exit/reopen rule: Reopen when a critical response lower bound, justified lattice
 
 ### R5 — Full posterior information and random deleted boundary response (completed_this_batch)
 
-Targets: O3. Entry: [sparse-transcript-entropy.md](../work/sparse-transcript-entropy.md), [bulk-pin-posterior-chaos.md](../work/bulk-pin-posterior-chaos.md), [field-envelope-posterior-slack.md](../work/field-envelope-posterior-slack.md).
+Targets: O3. Entry: [native-channel-universality.md](../work/native-channel-universality.md), [sparse-transcript-entropy.md](../work/sparse-transcript-entropy.md), [bulk-pin-posterior-chaos.md](../work/bulk-pin-posterior-chaos.md).
 
-The entropy budget removes a full-transcript likelihood uniform-integrability obstruction at every finite observation strength. It does not show that coarse Gaussian statistics exhaust the microscopic record. Preserve the exact entropy bracket and prior full-posterior theorem with its original strength restriction; do not identify rare all-plus records with typical observations.
+The extra reliability-amplitude information outside the complete square-free local-response span is now quantitatively negligible at every critical inverse-susceptibility scale. That span still uses every observation coordinate and unbounded degree. The attempt to deduce coarse-statistic sufficiency from bounded entropy is not accepted; the previous full Gaussian-branch posterior theorem keeps its original strength/HS hypotheses.
 
-Exit/reopen rule: Reopen for a vanishing conditional entropy remainder after coarse statistics, or a calibrated native response incompatible with the Gaussian bracket. More entropy constants or finite record tests do not prove O3.
+Exit/reopen rule: Reopen for a source-calibrated bound on information remaining beyond finitely many continuum statistics or a native excess incompatible with the candidate Gaussian posterior. Do not equate risk agreement across channels with posterior-law equality or a nonzero fourth defect.
 
 ## Preservation and verification
 

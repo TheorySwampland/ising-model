@@ -1,6 +1,6 @@
 # Complete artifact catalogue
 
-Generated from the pinned 1840897ac3b1 inventory plus current registered/local files. Baseline: 293 files; indexed now: 388.
+Generated from the pinned 1840897ac3b1 inventory plus current registered/local files. Baseline: 293 files; indexed now: 393.
 
 This is a navigation index, not a list of established theorems. Read [current status](output/status.md) and its source alerts before using a historical claim. Old paths are preserved; later papers and inherited audits can qualify an earlier proof without erasing its record.
 
@@ -87,7 +87,7 @@ This is a navigation index, not a list of established theorems. Read [current st
 * [work/review-weak-thermal-tilt.md](work/review-weak-thermal-tilt.md)
 * [work/review-weighted-tree-information.md](work/review-weighted-tree-information.md)
 
-## Derivations, repairs and working notes (89)
+## Derivations, repairs and working notes (90)
 
 * [work/annealed-current-charge-trace.md](work/annealed-current-charge-trace.md)
 * [work/axial-cone-tangent-rotation.md](work/axial-cone-tangent-rotation.md)
@@ -129,6 +129,7 @@ This is a navigation index, not a list of established theorems. Read [current st
 * [work/magnetic-saturation-mesoscopic-defect.md](work/magnetic-saturation-mesoscopic-defect.md)
 * [work/many-source-deletions.md](work/many-source-deletions.md)
 * [work/microscopic-energy-and-wick-square.md](work/microscopic-energy-and-wick-square.md)
+* [work/native-channel-universality.md](work/native-channel-universality.md)
 * [work/noise-percolation-sharpness.md](work/noise-percolation-sharpness.md)
 * [work/nonuniform-thermal-bootstrap.md](work/nonuniform-thermal-bootstrap.md)
 * [work/optimal-cut-allocation.md](work/optimal-cut-allocation.md)
@@ -190,7 +191,7 @@ This is a navigation index, not a list of established theorems. Read [current st
 * [ENTRY.md](ENTRY.md)
 * [README.md](README.md)
 
-## Executable checks (not proof certification) (68)
+## Executable checks (not proof certification) (69)
 
 * [checks/check_annealed_charge_trace.py](checks/check_annealed_charge_trace.py)
 * [checks/check_axial_cone_rotation.py](checks/check_axial_cone_rotation.py)
@@ -223,6 +224,7 @@ This is a navigation index, not a list of established theorems. Read [current st
 * [checks/check_loop_gap_comparison.py](checks/check_loop_gap_comparison.py)
 * [checks/check_magnetic_saturation.py](checks/check_magnetic_saturation.py)
 * [checks/check_monotone_source_packing.py](checks/check_monotone_source_packing.py)
+* [checks/check_native_channel_universality.py](checks/check_native_channel_universality.py)
 * [checks/check_noise_percolation_obstructions.py](checks/check_noise_percolation_obstructions.py)
 * [checks/check_nonuniform_thermal_bootstrap.py](checks/check_nonuniform_thermal_bootstrap.py)
 * [checks/check_overlap_determinant.py](checks/check_overlap_determinant.py)
@@ -288,7 +290,7 @@ This is a navigation index, not a list of established theorems. Read [current st
 * [input/restored-spectral-cutoff-2026-10-04.json](input/restored-spectral-cutoff-2026-10-04.json)
 * [input/restored-thermal-energy-2026-10-04.json](input/restored-thermal-energy-2026-10-04.json)
 
-## Outputs and recorded checks (79)
+## Outputs and recorded checks (81)
 
 * [output/annealed-charge-trace-checks.json](output/annealed-charge-trace-checks.json)
 * [output/axial-cone-metadata-checks.json](output/axial-cone-metadata-checks.json)
@@ -326,6 +328,8 @@ This is a navigation index, not a list of established theorems. Read [current st
 * [output/magnetic-saturation-checks.json](output/magnetic-saturation-checks.json)
 * [output/magnetic-saturation-metadata-checks.json](output/magnetic-saturation-metadata-checks.json)
 * [output/monotone-source-packing-checks.json](output/monotone-source-packing-checks.json)
+* [output/native-channel-metadata-checks.json](output/native-channel-metadata-checks.json)
+* [output/native-channel-universality-checks.json](output/native-channel-universality-checks.json)
 * [output/noise-percolation-obstruction-checks.json](output/noise-percolation-obstruction-checks.json)
 * [output/nonuniform-thermal-bootstrap-checks.json](output/nonuniform-thermal-bootstrap-checks.json)
 * [output/overlap-determinant-checks.json](output/overlap-determinant-checks.json)
@@ -370,7 +374,7 @@ This is a navigation index, not a list of established theorems. Read [current st
 * [output/weighted-tree-information-checks.json](output/weighted-tree-information-checks.json)
 * [output/wired-source-bracket-checks.json](output/wired-source-bracket-checks.json)
 
-## Source records (45)
+## Source records (46)
 
 * [input/sources/annealed-charge-trace.json](input/sources/annealed-charge-trace.json)
 * [input/sources/axial-cone-tangent-rotation.json](input/sources/axial-cone-tangent-rotation.json)
@@ -392,6 +396,7 @@ This is a navigation index, not a list of established theorems. Read [current st
 * [input/sources/fk-parity-cut-transfer.json](input/sources/fk-parity-cut-transfer.json)
 * [input/sources/ising-infrared-bound.json](input/sources/ising-infrared-bound.json)
 * [input/sources/magnetic-saturation-mesoscopic-defect.json](input/sources/magnetic-saturation-mesoscopic-defect.json)
+* [input/sources/native-channel-universality.json](input/sources/native-channel-universality.json)
 * [input/sources/nonuniform-thermal-bootstrap.json](input/sources/nonuniform-thermal-bootstrap.json)
 * [input/sources/parity-core-min-cuts.json](input/sources/parity-core-min-cuts.json)
 * [input/sources/pinned-ghs-macroscopic-defect.json](input/sources/pinned-ghs-macroscopic-defect.json)

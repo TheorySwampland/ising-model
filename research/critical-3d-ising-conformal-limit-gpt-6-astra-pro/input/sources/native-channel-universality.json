@@ -1,0 +1,65 @@
+{
+  "checked_on": "2026-10-05",
+  "starting_main": "b358a532d9fbf7287fe2bcebcbf81c2f0fe0dbc1",
+  "claim_scope": "Complete independent SINGLE-spin symmetric observations: finite source-envelope erasure/binary gap, square-free posterior remainder, and unconditional inverse-susceptibility critical-scale comparison with Gaussian observations.",
+  "primary_inputs": [
+    {
+      "id": "DSS_BOUNDARY_INFLUENCE",
+      "url": "https://arxiv.org/html/2107.09243v3",
+      "title": "A New Correlation Inequality for Ising models with external fields",
+      "authors": [
+        "Jian Ding",
+        "Jian Song",
+        "Rongfeng Sun"
+      ],
+      "locator": "Theorem 1.1, equation (1.3), with signed background and an infinite varying one-site field",
+      "used": "Uniform conditional binary slope under coordinate-output likelihoods. This is the boundary-influence theorem, not only Corollary 1.3.",
+      "scope": "Finite pair-ferromagnetic graphs, arbitrary signed site fields and prescribed spins; finite-source free exhaustion is performed explicitly."
+    },
+    {
+      "id": "ADC_BASIC_LATTICE",
+      "url": "https://arxiv.org/html/1912.07973v4",
+      "title": "Marginal triviality of the scaling limits of critical 4D Ising and phi_4^4 models",
+      "locator": "Section 5, MMS and Theorem 5.6 (5.24)",
+      "used": "Fixed-factor susceptibility comparison and the source normalization bound. The theorem explicitly applies in d>2 and beta<=beta_c.",
+      "not_used": "No four-dimensional triviality or Gaussian scaling theorem."
+    },
+    {
+      "id": "DCP_TWOPT_LOWER",
+      "url": "https://arxiv.org/html/2404.05700v2",
+      "title": "New lower bounds for the (near) critical Ising and phi^4 models two-point functions",
+      "locator": "Theorem 1.3 (1.13), equation (1.6), and L(beta_c)=infinity after Definition 1.1",
+      "used": "Reconstruct the existing chi_N>=c N^(4/3) interpolation and bubble upper bound B_RN<=C_R N; these are inequalities on the specified three-dimensional model.",
+      "not_used": "Existence or value of a critical exponent."
+    }
+  ],
+  "reused_project_arguments": [
+    {
+      "path": "work/binary-channel-bracketing.md",
+      "git_blob": "71fe6e391f77508a514901d32aa1d7cad792c315",
+      "parts": "Sections 2--4: exact scalar channel gain, tensorization, Gaussian q(s) bounds, and complete square-free Gram identity. Reconstructed and credited, not treated as newly discovered."
+    },
+    {
+      "path": "work/sparse-transcript-entropy.md",
+      "git_blob": "bc9a317a1c20a0def569b1e742c69af40c400f93",
+      "parts": "DSS sequential predictor bound. The new theorem does not follow merely from the entropy upper bound."
+    },
+    {
+      "path": "../critical-3d-ising-conformal-limit/work/boundary-reveal-bound.md",
+      "git_blob": "0233d3561fb783329dc87d481ef853de9f62511f",
+      "parts": "One-spin revelation and Lipschitz target envelope; required steps reconstructed with the current source convention."
+    },
+    {
+      "path": "../critical-3d-ising-conformal-limit/work/susceptibility-bound.md",
+      "git_blob": "4e52753101323f8d104c95965d2e9829aebdff97",
+      "parts": "The 4/3 all-scale interpolation, reproduced rather than asserted new."
+    }
+  ],
+  "new_deductions": "The same-mean-reliability erasure/binary gap is at most sum_i q_i F_i^2 sum_(j!=i) q_j G_ij^2. It bounds within-experiment square-free projection error and gives Gaussian/erasure risk agreement at all critical scales, uniformly for bounded nominal intensities, without a Gaussian branch.",
+  "not_claimed": [
+    "Full posterior-law equivalence or Blackwell degradation",
+    "Finite-mode sufficient statistics or uniqueness of an information curve",
+    "Extension to adaptive/dependent masks or replica overlaps",
+    "Scale-uniform positive fourth defect, original CFT completion, independent review, formal proof or literature-wide novelty"
+  ]
+}
