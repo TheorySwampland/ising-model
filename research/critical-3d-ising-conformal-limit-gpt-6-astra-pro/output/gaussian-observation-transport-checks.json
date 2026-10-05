@@ -1,0 +1,139 @@
+{
+  "all_listed_checks_passed": true,
+  "arithmetic": "Integer Gibbs weights, exact rational matrices, fraction-free Schur pivots, and symbolic Gaussian calibration identities; no eigenvalue tolerances or numerical ODE proof.",
+  "counts": {
+    "exact_single_spin_gaussian_guards": 4,
+    "finite_field_models": 48,
+    "formal_mehler_and_flow_identities": 5,
+    "hermite_degree_tail_constants": 300,
+    "likelihood_hessian_and_predictor_checks": 176,
+    "mehler_time_hessian_envelope": 528,
+    "models": 12,
+    "noncommuting_covariance_cases": 141,
+    "positive_integral_integrand": 264,
+    "positive_schur_pivots": 4063,
+    "posterior_covariance_drift_entries": 1416,
+    "posterior_covariance_psd": 88,
+    "posterior_log_hessian_psd": 176,
+    "quotient_second_derivatives": 9288,
+    "riccati_derivative_identities": 264,
+    "row_bound_hessian_majorant": 176,
+    "schur_comparator_psd": 176,
+    "signed_field_envelopes": 48,
+    "verified_rational_inverses": 440,
+    "zero_schur_rows": 929
+  },
+  "models": [
+    {
+      "model": "singleton",
+      "vertices": 1,
+      "enumerated_atoms_per_field": 2,
+      "observed_subsets": 1,
+      "noncommuting_cases": 0
+    },
+    {
+      "model": "independent-three",
+      "vertices": 3,
+      "enumerated_atoms_per_field": 8,
+      "observed_subsets": 2,
+      "noncommuting_cases": 0
+    },
+    {
+      "model": "edge",
+      "vertices": 2,
+      "enumerated_atoms_per_field": 4,
+      "observed_subsets": 1,
+      "noncommuting_cases": 6
+    },
+    {
+      "model": "path-three",
+      "vertices": 3,
+      "enumerated_atoms_per_field": 8,
+      "observed_subsets": 2,
+      "noncommuting_cases": 18
+    },
+    {
+      "model": "triangle",
+      "vertices": 3,
+      "enumerated_atoms_per_field": 8,
+      "observed_subsets": 2,
+      "noncommuting_cases": 18
+    },
+    {
+      "model": "star-four",
+      "vertices": 4,
+      "enumerated_atoms_per_field": 16,
+      "observed_subsets": 2,
+      "noncommuting_cases": 18
+    },
+    {
+      "model": "square",
+      "vertices": 4,
+      "enumerated_atoms_per_field": 16,
+      "observed_subsets": 2,
+      "noncommuting_cases": 9
+    },
+    {
+      "model": "complete-four",
+      "vertices": 4,
+      "enumerated_atoms_per_field": 16,
+      "observed_subsets": 2,
+      "noncommuting_cases": 18
+    },
+    {
+      "model": "grid-(3, 2)-t-1/4",
+      "vertices": 6,
+      "enumerated_atoms_per_field": 64,
+      "observed_subsets": 2,
+      "noncommuting_cases": 18
+    },
+    {
+      "model": "grid-(3, 2)-t-1/2",
+      "vertices": 6,
+      "enumerated_atoms_per_field": 64,
+      "observed_subsets": 2,
+      "noncommuting_cases": 18
+    },
+    {
+      "model": "grid-(2, 2, 2)-t-1/4",
+      "vertices": 8,
+      "enumerated_atoms_per_field": 256,
+      "observed_subsets": 2,
+      "noncommuting_cases": 9
+    },
+    {
+      "model": "grid-(2, 2, 2)-t-1/2",
+      "vertices": 8,
+      "enumerated_atoms_per_field": 256,
+      "observed_subsets": 2,
+      "noncommuting_cases": 9
+    }
+  ],
+  "negative_controls": {
+    "mixed_sign_covariance": [
+      [
+        "45/49",
+        "18/49"
+      ],
+      [
+        "18/49",
+        "45/49"
+      ]
+    ],
+    "signed_contrast_variance": "54/49",
+    "zero_field_contrast_variance": "1",
+    "dense_readout_zero_output_correlation": "-1/2",
+    "single_spin_output_fourth_cumulant": "-2*s^2",
+    "gaussian_inverse_flow_factor": "sqrt(1+s*v)"
+  },
+  "rejected_inferences": [
+    "Entrywise DSS replaced by C_h <= G in Loewner order at mixed-sign fields.",
+    "The Gaussian-readout likelihood for a dense matrix treated as only an external field.",
+    "Posterior covariance everywhere below its Gaussian Schur comparator.",
+    "All-strength functional inequalities implying a Gaussian output law.",
+    "The heat-flow map used in the opposite direction or without the factor one-half."
+  ],
+  "proof_sha256": "026b11d33c36735a088c6fdde075a1ef64a6fb2950cc0b98e0a459a0ddb2e423",
+  "script_sha256": "df179ac883af7417445edda878048c657d693cdc891c3aee5d52ce0cfdd7aaab",
+  "scope": "Finite Gibbs and Gaussian-channel algebra, Hessian norm majorants, innovation covariance drift, and the noncommutative Riccati identity. Global flow, functional inequalities and critical-scale consequences rely on the written proof and declared primary inputs. No critical simulation, independent-agent review, full-history or formal certification."
+}

@@ -1,0 +1,80 @@
+{
+  "checked_on": "2026-10-05",
+  "starting_main": "a4c37a67507c47c07168f750051d51ad120e9670",
+  "original_obligation": "O3",
+  "primary_inputs": [
+    {
+      "id": "DSS_ARBITRARY_FIELDS",
+      "title": "A New Correlation Inequality for Ising models with external fields",
+      "authors": [
+        "Jian Ding",
+        "Jian Song",
+        "Rongfeng Sun"
+      ],
+      "url": "https://arxiv.org/html/2107.09243v3",
+      "used": "Corollary 1.3, (1.4): every signed-field connected spin covariance is bounded ENTRYWISE by its zero-field value. FKG supplies nonnegative entries.",
+      "scope": "Finite pair-ferromagnets including hidden vertices and finite marginal restrictions. The scalar norm estimate is derived with absolute vectors; no false Loewner comparison C_h<=G."
+    },
+    {
+      "id": "GAUSSIAN_HEAT_TRANSPORT",
+      "title": "On the Lipschitz properties of transportation along heat flows",
+      "authors": [
+        "Dan Mikulincer",
+        "Yair Shenfeld"
+      ],
+      "url": "https://arxiv.org/html/2201.01382v3",
+      "used": "Section 2.1, flow (3), Lemma 2, and symmetry Remark 8; transfer of Gaussian functional inequalities in Section 1.1.",
+      "scope": "Established transport framework. The present finite-mixture proof reconstructs existence, forward/inverse orientation, uniform convergence and the exp(kappa/2) constant. No claim to introduce heat-flow transport, Gaussian LSI or the Hermite spectral gap."
+    },
+    {
+      "id": "DSS_LSI_ANTECEDENT",
+      "title": "Log-Sobolev inequality for near critical Ising models",
+      "authors": [
+        "Roland Bauerschmidt",
+        "Benoit Dagallier"
+      ],
+      "url": "https://arxiv.org/html/2202.02301",
+      "used": "Literature comparison only: Theorem 1.1 and Remark 1.3 already combine DSS with susceptibility/spectral-radius control of log-Sobolev constants.",
+      "scope": "Not imported as a theorem about the current Gaussian observation output. Its original-spin Glauber dynamics must not be conflated with the observation-law diffusion."
+    },
+    {
+      "id": "ADC_BASIC_LATTICE",
+      "title": "Marginal triviality of the scaling limits of critical 4D Ising and phi4 models",
+      "authors": [
+        "Michael Aizenman",
+        "Hugo Duminil-Copin"
+      ],
+      "url": "https://arxiv.org/html/1912.07973v4",
+      "used": "Theorem 5.6, (5.24), only the fixed-factor susceptibility comparison, in d>2 and beta<=beta_c.",
+      "scope": "Permits ||G_I_N||<=C_I chi_N on actual infinite-state marginals in a fixed dilated region. No four-dimensional Gaussian limit, continuum covariance or critical exponent is used."
+    }
+  ],
+  "context_only": [
+    {
+      "title": "Estimation in Gaussian Noise: Properties of the Minimum Mean-Square Error",
+      "authors": [
+        "Dongning Guo",
+        "Yihong Wu",
+        "Shlomo Shamai",
+        "Sergio Verdu"
+      ],
+      "url": "https://arxiv.org/abs/1004.3332",
+      "scope": "Abstract inspected for attribution to existing MMSE derivative theory only. The matrix posterior covariance drift and positive integral are derived in full in this note; no unseen equation is imported."
+    }
+  ],
+  "inherited_material": [
+    {
+      "path": "work/common-posterior-bochner.md",
+      "git_blob": "7555732fc46257d3ab10e6ce588ed88f71164549",
+      "read": "Sections 1--4 through line 210",
+      "scope": "Prior exact binary-output Bochner identity and restricted positive-gap windows. This note is not a relabeling of its generator."
+    },
+    {
+      "path": "work/cubic-nonlinear-excess.md",
+      "read": "Entire attached pending proof; eight-file patch replay and two arithmetic runs reproduced",
+      "scope": "Its lower witness retains a covariance-corrected target and decaying amplitude. The new Gaussian criterion uses the unchanged source and does not silently identify these targets."
+    }
+  ],
+  "new_deductions": "DSS controls the entire OU log-Hessian by kappa exp(-2t); integrating the finite-mixture flow gives a bi-Lipschitz map and complete-output Poincare/even/LSI estimates without a signal threshold. Bayes covariance identities give a full nonlinear-risk upper criterion and a positive noncommutative integral. Inverse-susceptibility output bounds hold at all scales of the prescribed critical state.",
+  "not_proved": "No scale-uniform original fourth defect; no finite-continuum-statistic sufficiency; no high-degree truncation in the native readout coordinates; no unrestricted phase comparison; no pure power, uniqueness or special conformal covariance. No independent-agent, proof-assistant or literature-priority certification."
+}
