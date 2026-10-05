@@ -1,0 +1,46 @@
+{
+  "research_date": "2026-10-06",
+  "baseline": "4719eb8ed87f5b659ff64879ea0dd9954db40641",
+  "obligation": "O3",
+  "primary_inputs": [
+    {
+      "id": "ES_FINITE",
+      "name": "Edwards--Sokal finite FK coloring and spatial Markov property",
+      "doi": "10.1103/PhysRevD.38.2009",
+      "scope": "Finite q=2 coloring, free induced-domain comparison, and elementary monotone finite-spin boundary coupling. All needed normalizations and couplings are reconstructed in Sections 1--3."
+    },
+    {
+      "id": "GKS_FKG_FINITE",
+      "name": "Finite GKS/FKG",
+      "scope": "Log-supermodularity of induced zero-field spin partitions, color-selective increasing reweights and nonnegative-source moment monotonicity. Not monotonicity of a fourth cumulant in its couplings."
+    },
+    {
+      "id": "ADS_CONTINUITY",
+      "name": "Aizenman--Duminil-Copin--Sidoravicius, Random Currents and Continuity of Ising Model’s Spontaneous Magnetization",
+      "url": "https://arxiv.org/html/1311.1937v3",
+      "locator": "Corollary 1.5 and Appendix B",
+      "scope": "Critical plus magnetization vanishes for the nearest-neighbor model on Z^3; plus-boundary finite boxes decrease to it. No decay rate, exponent, random-domain uniqueness or conditional disintegration is imported."
+    },
+    {
+      "id": "EHL26_CONTEXT",
+      "name": "van Engelenburg--Heeney--Lis, Double cluster swapping for spin models: Pfaffian relations and sharpness",
+      "url": "https://arxiv.org/html/2609.01362v1",
+      "locator": "Sections 3.2--3.5",
+      "scope": "Context and attribution for two-color Ginibre/FK and its established Ising FKG property. The infinite-volume discussion there is not used as a theorem asserting the full-overlap disintegration or certificate saturation proved here."
+    }
+  ],
+  "project_inputs": [
+    {
+      "path": "work/adaptive-overlap-defect-certificates.md",
+      "scope": "Restored without editing. Finite nonnegative monotone certificates and exact adaptive increments, including the preserved warning that infinite saturation was not proved in that batch."
+    }
+  ],
+  "new_deductions": "Color-selective plus-boundary domination; averaged full local posterior approximation and weighted source error; critical full-overlap disintegration into selected FREE induced-domain states; exact fixed-source saturation and exhaustive positive revelation series.",
+  "exclusions": [
+    "No identification of colored FK with random currents.",
+    "No uniqueness of all Gibbs states on the doubled-coupling random domains.",
+    "No assertion that overlap site domains are finite.",
+    "No scale-uniform positive fourth-defect estimate or fixed-multiple buffer bound.",
+    "No completed original obligation or literature-priority claim."
+  ]
+}

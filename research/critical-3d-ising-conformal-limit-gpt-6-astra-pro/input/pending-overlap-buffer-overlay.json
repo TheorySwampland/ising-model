@@ -1,0 +1,64 @@
+{
+  "research_date": "2026-10-06",
+  "baseline": "4719eb8ed87f5b659ff64879ea0dd9954db40641",
+  "publication_scope": "Restore the preceding five adaptive-overlap evidence files unchanged, then add this five-file boundary/saturation batch. All historical fronts and other pending packages remain unchanged.",
+  "claims": [
+    {
+      "id": "COLORED_FK_ORIGINAL_BOUNDARY_CONTROL",
+      "title": "Original-temperature boundary control of the colored-FK overlap decomposition",
+      "status": "rechecked",
+      "targets": [
+        "O3"
+      ],
+      "requires": [
+        "OVERLAP_GKS_FKG"
+      ],
+      "proofs": [
+        "work/overlap-buffer-saturation.md"
+      ],
+      "note": "For every finite free zero-field ferromagnet, each colored-cluster escape probability and the averaged corresponding doubled-domain wired magnetization are at most the ORIGINAL-temperature plus-boundary magnetization. Exact averaged local posterior TV and source second-moment bounds follow. Color-selective exterior tilts are proved, not simultaneous overlap-temperature monotonicity."
+    },
+    {
+      "id": "CRITICAL_FULL_OVERLAP_DISINTEGRATION",
+      "title": "Full-overlap conditioning selects the product of free doubled-domain states at criticality",
+      "status": "rechecked",
+      "targets": [
+        "O3"
+      ],
+      "requires": [
+        "COLORED_FK_ORIGINAL_BOUNDARY_CONTROL",
+        "ADS_CONTINUITY"
+      ],
+      "proofs": [
+        "work/overlap-buffer-saturation.md"
+      ],
+      "note": "For the specified critical free-state replica pair, conditioning on every overlap gives independent sigma restrictions on agreement and disagreement domains, each in its selected free 2 beta_c state, and tau=eta sigma. Averaged boundary error plus martingale convergence supplies the limiting step. No random-domain Gibbs uniqueness, finite site-domain or source-scale rate assertion."
+    },
+    {
+      "id": "CRITICAL_OVERLAP_CERTIFICATE_SATURATION",
+      "title": "Exact infinite overlap revelation series and explicit finite-buffer remainder",
+      "status": "rechecked",
+      "targets": [
+        "O3"
+      ],
+      "requires": [
+        "CRITICAL_FULL_OVERLAP_DISINTEGRATION",
+        "ADAPTIVE_OVERLAP_REVEAL_BUDGET"
+      ],
+      "proofs": [
+        "work/overlap-buffer-saturation.md"
+      ],
+      "note": "For each fixed finite positive source, c_U increases to delta and delta-c_U <=8||w||_1^3/v^2 sum_x w_x m_U^+(x), clipped at one. Every exhaustive adaptive coordinate-revelation order sums to delta. The existential choice of growing buffers has no uniform radius bound and gives no independent positive critical response."
+    }
+  ],
+  "source": "input/sources/overlap-buffer-saturation.json",
+  "checks": "output/overlap-buffer-saturation-checks.json",
+  "supersession_scope": "The preceding finite-history theorem remains valid byte-for-byte. Its explicitly unproved infinite full-overlap saturation step is supplied here using original-temperature boundary control and ADS, not retroactively asserted to have been proved there.",
+  "preservation": "Read-only predecessor, prior source alerts including CJN, all historical proof bytes and all O1--O5 states are preserved.",
+  "decision": {
+    "active": "Seek an independent scale-normalized lower bound for the positive overlap reveal products; fixed-source completeness alone is insufficient.",
+    "challenger": "Native two-sourced-current meeting and the qualified source-average factor-two comparison.",
+    "stop_rule": "Do not substitute more finite adaptive strategies or larger existence-only buffers for a scale-uniform positive lower estimate."
+  },
+  "verification_scope": "Independent integer replica and colored-FK enumerations plus exact finite boundary/posterior checks; infinite claims use the written proof and ADS. Partial-fixture replay only, no whole-history or independent-agent/formal certification."
+}
