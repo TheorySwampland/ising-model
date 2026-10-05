@@ -1,0 +1,65 @@
+{
+  "checked_on": "2026-10-05",
+  "starting_remote_main": "13dd076454dc9e519a0391ea51cf6e96500388d8",
+  "original_obligation": "O3",
+  "claim_type": "Uniform one-smear response calibration; no positive critical lower bound.",
+  "external_inputs": [
+    {
+      "id": "SCALAR_LY_PRODUCT",
+      "title": "Lee-Yang Property and Gaussian Multiplicative chaos",
+      "authors": [
+        "Charles M. Newman",
+        "Wei Wu"
+      ],
+      "arxiv": "1708.08820v3",
+      "url": "https://arxiv.org/html/1708.08820v3",
+      "locator": "Overview paragraph 1 (nonnegative weighted Ising sources); Proposition 13 (paired product, nonnegative Gaussian factor and variance identity).",
+      "use": "For symmetric variance-one Lee-Yang laws, M(z)=exp(b z^2) product(1+a_j z^2), b>=0, a_j>0, b+sum a_j=1/2. The cumulant, local expansion and posterior calculations are proved in the new note.",
+      "scope": "Finite sources; bounded local infinite-free-state sources pass by Hurwitz. No critical exponent or non-Gaussian limit is imported."
+    }
+  ],
+  "background_not_used_as_unproved_lemma": [
+    {
+      "title": "Fisher information and the central limit theorem",
+      "authors": [
+        "S. G. Bobkov",
+        "G. P. Chistyakov",
+        "F. Goetze"
+      ],
+      "arxiv": "1204.6650",
+      "url": "https://arxiv.org/abs/1204.6650",
+      "scope": "The primary abstract states Fisher-information Edgeworth expansions for i.i.d. sums. This is background, not a theorem imported for dependent Ising sources; the contour/score proof here is explicit."
+    },
+    {
+      "title": "Mutual Information and Minimum Mean-square Error in Gaussian Channels",
+      "authors": [
+        "Dongning Guo",
+        "Shlomo Shamai",
+        "Sergio Verdu"
+      ],
+      "arxiv": "cs/0412108",
+      "url": "https://arxiv.org/abs/cs/0412108",
+      "scope": "Gaussian-channel estimation background. The scalar score identity is rederived directly; the I-MMSE differentiation theorem is not needed."
+    }
+  ],
+  "inherited_project_scope": [
+    {
+      "path": "work/polynomial-cumulant-hierarchy.md",
+      "role": "Read the already established finite-degree bound before choosing the new all-measurable SCALAR target; no claim to rediscover that hierarchy."
+    },
+    {
+      "path": "work/cubic-spatial-threshold.md",
+      "role": "Entire cubic sector with many spatial coordinates under all-inner-scale exponent a>0; preserved. A one-coordinate all-degree theorem does not extend that spatial theorem."
+    },
+    {
+      "path": "input/pending-cubic-spatial-overlay.json",
+      "role": "The previously published evidence is reconciled in a separate front-only patch."
+    }
+  ],
+  "quarantined_route_check": {
+    "url": "https://arxiv.org/html/2609.25348v1",
+    "locator": "Appendix A, equations (A.4)--(A.7)",
+    "scope": "The higher-order recursive tree bound explicitly assumes the disputed Ursell coupling monotonicity. It is not a proof input here; the new result depends on the one-source zero product instead."
+  },
+  "novelty_and_verification": "No literature-priority, independent-agent or proof-assistant certification. Exact finite checks and optional uncommitted floating diagnostics are distinguished from the analytic proof."
+}
