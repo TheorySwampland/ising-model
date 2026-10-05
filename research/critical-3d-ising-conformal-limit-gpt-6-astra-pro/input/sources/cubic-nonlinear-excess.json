@@ -1,0 +1,50 @@
+{
+  "research_date": "2026-10-05",
+  "starting_main": "a4c37a67507c47c07168f750051d51ad120e9670",
+  "target_obligation": "O3",
+  "primary_inputs": [
+    {
+      "id": "WICK_LEBOWITZ",
+      "url": "https://arxiv.org/html/2112.04248v3",
+      "locator": "Finite zero-field Ising inequalities: random-current four-point sign and Proposition 7.2 / Wick hierarchy",
+      "used": "-U4>=0 with repeated labels; E M^6<=15(E M^2)^3 for a nonnegative source, also in the attached-leaf model.",
+      "not_used": "No dimension-four Gaussian limit and no coupling-monotonicity theorem."
+    },
+    {
+      "id": "GHS",
+      "inherited_source_record": "input/sources/pinned-ghs-macroscopic-defect.json",
+      "current_html_scope_check": "https://arxiv.org/html/2107.09243v3",
+      "locator": "DSS Remark 1.4 invokes GHS for nonnegative fields; the predecessor source record supplies the classical primary locator.",
+      "used": "Nonpositive third spin cumulants in a nonnegative-field Ising model. The one-spin pin identity and its Jensen contraction are explicitly reconstructed.",
+      "boundary": "Classical GHS is an external theorem, not independently proved by these finite checks; the DSS Hessian/channel rates are not necessary for the new cubic algebra."
+    },
+    {
+      "id": "ADC_LATTICE",
+      "url": "https://arxiv.org/html/1912.07973v4",
+      "locator": "Proposition 5.1 and Theorem 5.6 (5.24), dimension d>2 and beta<=beta_c",
+      "used": "MMS and fixed-factor susceptibility comparison in the infinite critical state; row-sum and source-variance bounds are rederived.",
+      "not_used": "No 4D limiting theorem or imposed finite-box normalization."
+    },
+    {
+      "id": "DCP_LOWER",
+      "url": "https://arxiv.org/html/2404.05700v2",
+      "locator": "Theorem 1.3 (1.13), L(beta_c)=infinity; Theorem 1.8",
+      "used": "Critical susceptibility divergence, and optional N^(4/3) susceptibility lower bound via the rederived interpolation.",
+      "not_used": "No assumed critical exponent or scale-uniform positive fourth cumulant."
+    }
+  ],
+  "inherited_project_proofs": [
+    "work/native-channel-universality.md",
+    "work/pinned-ghs-macroscopic-defect.md"
+  ],
+  "new_deductions": [
+    "D^[3] repeated-observation-label identity",
+    "Covariance-corrected target cancels all Wick linear contributions in a distinct cubic channel score",
+    "Full-posterior excess bound and an explicit orthogonal cubic estimator",
+    "Exact nonlinear-excess transfer to erasure and Gaussian observations, without the native channel approximation error",
+    "All-scale O(1/chi_N) relative loss on removing observation contacts and a decaying native excess certificate"
+  ],
+  "no_novelty_claim": "No priority claim for cubic regression, Wick/Hermite tests or the classical inequalities. The project contribution is the precise finite identity, corrected source and actual-state scale calibration.",
+  "verification": "Exact enumeration checks the finite algebra and conditional risks. General inequalities remain explicit primary inputs. No independent-agent or proof-assistant certification.",
+  "remaining_gap": "The lower bound is c delta_N^2, whose available unconditional bound decays. No independent order-one response, original CFT completion or unchanged-test limiting statement."
+}

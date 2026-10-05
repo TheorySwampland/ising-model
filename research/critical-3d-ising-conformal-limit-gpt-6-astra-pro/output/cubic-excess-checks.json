@@ -1,0 +1,110 @@
+{
+  "all_exact_checks_passed": true,
+  "arithmetic": "integer Walsh transforms and rational moments, complete conditional probabilities and exact covariance inversion",
+  "counts": {
+    "complete_binary_outputs": 2700,
+    "complete_erasure_outputs": 2076,
+    "explicit_cubic_estimator_checks": 72,
+    "four_label_contractions": 23040,
+    "models": 17,
+    "moment_and_projection_identities": 1122,
+    "source_channel_cases": 102
+  },
+  "examples": [
+    {
+      "A": "3",
+      "D": "6",
+      "D3": "0",
+      "V": "3",
+      "certificate": "0",
+      "erasure_risk": "0",
+      "model": "independent-3",
+      "orthogonal_score_variance": "36",
+      "r": "1/2",
+      "risk": "0",
+      "score_covariance": "0",
+      "score_variance": "48",
+      "target_variance": "3",
+      "w": [
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "A": "29/8",
+      "D": "179/4",
+      "D3": "6",
+      "V": "11/2",
+      "certificate": "9/24389",
+      "erasure_risk": "18117/131072",
+      "model": "path3-1/2",
+      "orthogonal_score_variance": "12285/352",
+      "r": "1/2",
+      "risk": "33/3640",
+      "score_covariance": "-9/16",
+      "score_variance": "38861/512",
+      "target_variance": "4125/512",
+      "w": [
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "A": "8594/675",
+      "D": "137061376/151875",
+      "D3": "23609344/50625",
+      "V": "18176/675",
+      "certificate": "102063194112/1983517651825",
+      "model": "cube8",
+      "orthogonal_score_variance": "1737025927/386730",
+      "r": "1/2",
+      "risk": "483613353915160521675921644617277280199425353678937653248/1019379308277016356859592285552128367800728086903027878125",
+      "score_covariance": "-737792/16875",
+      "score_variance": "180215189909/34171875",
+      "target_variance": "20975341424/307546875",
+      "w": [
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "A": "2689/576",
+      "D": "587507/5400",
+      "D3": "9196493/202500",
+      "V": "82/9",
+      "certificate": "676603867992392/68355733953515625",
+      "model": "cube8",
+      "orthogonal_score_variance": "813529650036189725393471/4807352930553377587200",
+      "r": "1/2",
+      "risk": "1790692623210080107697520715720835772192293985960390203106227901633112963681648768/11804921269661785927118026240005888203930518973973530407123502313022389272758584375",
+      "score_covariance": "-9196493/2160000",
+      "score_variance": "23847512627/106168320",
+      "target_variance": "3631793629/164025000",
+      "w": [
+        "1/8",
+        "1/4",
+        "3/8",
+        "1/2",
+        "5/8",
+        "3/4",
+        "7/8",
+        "1"
+      ]
+    }
+  ],
+  "negative_controls": [
+    "raw D substituted for D3: independent spins have D>0 but exactly zero binary nonlinear excess",
+    "one/two observed spin blocks have D3=0; no cubic signal is invented"
+  ],
+  "proof_sha256": "06b434992b6313e5785f09a4e2e67fa8cf7c3f6b91f6c077c93efd707d69e866",
+  "scope": "Finite algebra and exact full-record risks only. The universal inequalities and actual critical-scale passage use the written proof; no simulation of beta_c, all-history, independent-agent or formal certification.",
+  "script_sha256": "33ef30bbacb6af09fcda030512d74b655f7f0da057fbab489ac2b683fc3ca27c"
+}
