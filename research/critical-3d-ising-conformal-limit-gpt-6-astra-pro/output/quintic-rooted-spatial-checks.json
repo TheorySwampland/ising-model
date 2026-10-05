@@ -1,0 +1,129 @@
+{
+  "all_exact_checks_passed": true,
+  "arithmetic": "Integer Gibbs sums, exact partitions, rational Gaussian moments/Gram elimination and rational MST geometry; no floating signs or critical simulation.",
+  "counts": {
+    "finite_models": 9,
+    "five_point_geometries": 1536,
+    "full_quintic_gram_bounds": 21,
+    "lee_yang_sixth_power_bounds": 18,
+    "mst_four_point_matchings": 7680,
+    "mst_pair_triple_bounds": 9216,
+    "positive_gram_pivots": 502,
+    "quintic_residual_identities": 451,
+    "root_excluded_sixth_bounds": 2232,
+    "sixth_partition_identities": 372,
+    "spatial_exponent_checks": 6,
+    "tensor_factorial_normalizations": 42
+  },
+  "examples": [
+    {
+      "model": "single",
+      "amplitude": "1/2",
+      "source": [
+        "1"
+      ],
+      "cubic_gain": "4/1055",
+      "quintic_gain": "2356/584945",
+      "tensor_upper": "1/125"
+    },
+    {
+      "model": "independent-three",
+      "amplitude": "1/2",
+      "source": [
+        "1",
+        "1",
+        "1"
+      ],
+      "cubic_gain": "12/1055",
+      "quintic_gain": "7068/584945",
+      "tensor_upper": "3/125"
+    },
+    {
+      "model": "edge",
+      "amplitude": "1/2",
+      "source": [
+        "1",
+        "1"
+      ],
+      "cubic_gain": "2328/113113",
+      "quintic_gain": "761950488/34126725787",
+      "tensor_upper": "4599/77440"
+    },
+    {
+      "model": "path-three",
+      "amplitude": "1/2",
+      "source": [
+        "1",
+        "1",
+        "1"
+      ],
+      "cubic_gain": "8689208627652984652/233149782288319238665",
+      "quintic_gain": "11620755378082894925986843443064159296427860861770615102676031595176/286592747008542401947666262916313803443151017105799989486618846906137",
+      "tensor_upper": "75985853/662938560"
+    },
+    {
+      "model": "triangle",
+      "amplitude": "1/2",
+      "source": [
+        "1",
+        "1",
+        "1"
+      ],
+      "cubic_gain": "151292443979832311277165051739/2073357536659853651478657422883",
+      "quintic_gain": "9794682241509273832365575520845275811055633169210079255521632045503297192064126484382295563/120561009668163741489216055988161518115845844395686301819226475912908132519034257868763198639",
+      "tensor_upper": "193758427720680689/595018574561295360"
+    },
+    {
+      "model": "hidden-five",
+      "amplitude": "1/2",
+      "source": [
+        "1",
+        "-1",
+        "2"
+      ],
+      "cubic_gain": "171530096625011345708530/6957196154145826606777123",
+      "quintic_gain": "1021182514492413903400728557744605604973874375918308635667239429370828696482652722/38897503976424891029944276889650507192311461267662252155424851931771938285165211847",
+      "tensor_upper": "6764066699651/125257384455840"
+    }
+  ],
+  "spatial_powers": [
+    {
+      "a": "4/5",
+      "theta3": "8/19",
+      "theta5": "3/46"
+    },
+    {
+      "a": "1",
+      "theta3": "1/2",
+      "theta5": "3/10"
+    },
+    {
+      "a": "6/5",
+      "theta3": "4/7",
+      "theta5": "1/2"
+    },
+    {
+      "a": "7/5",
+      "theta3": "7/11",
+      "theta5": "39/58"
+    },
+    {
+      "a": "10/7",
+      "theta3": "20/31",
+      "theta5": "57/82"
+    },
+    {
+      "a": "149/100",
+      "theta3": "298/449",
+      "theta5": "222/299"
+    }
+  ],
+  "negative_controls": {
+    "six_point_min_pairing": "19/16",
+    "endpoint_a": "3/4: the stated MST majorant is marginal, not a proved Ising necessity",
+    "full_posterior": "Only the polynomial linear span of degree <=5 is controlled, not all measurable predictors."
+  },
+  "scope": "Finite tests only. General spatial and critical results depend on the written proof and primary inputs; no independent-agent or formal certification.",
+  "proof_sha256": "3083e886d2bd0d44a303b63d12f438cbedb25268672f87e2b58ab54663720bb6",
+  "script_sha256": "be92b7f76af22b037ed26d11ff17236ba26f2ded40886d56a99a332ae8681eca"
+}

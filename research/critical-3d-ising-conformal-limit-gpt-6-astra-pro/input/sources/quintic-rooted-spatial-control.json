@@ -1,0 +1,76 @@
+{
+  "research_date": "2026-10-05",
+  "starting_main": "38140f7c55e7307d5425a585b1486151257ec463",
+  "obligation": "O3",
+  "primary_inputs": [
+    {
+      "title": "Signs of the Ising model Ursell functions",
+      "author": "S. B. Shlosman",
+      "url": "https://doi.org/10.1007/BF01221652",
+      "locator": "Communications in Mathematical Physics 102 (1986), 679-686; alternating sign theorem",
+      "used": "Only nonnegativity of U6 and nonpositivity of U4 at zero field. Repeated occurrences can be obtained by finite positive locking and continuity.",
+      "verification": "Publisher primary abstract checked. Project Euclid iframe did not yield readable full text in this run. This is the separately established SIGNS input already in the registry, not a new independent proof of Shlosman.",
+      "not_used": "No CJN coupling monotonicity or its constrained auxiliary assertion."
+    },
+    {
+      "title": "A geometric perspective on the scaling limits of critical Ising and phi4 models",
+      "author": "M. Aizenman",
+      "url": "https://arxiv.org/html/2112.04248v3",
+      "locator": "Theorems 5.3-5.4 (finite switching and four-point formula); Proposition 7.2 (finite Wick comparison)",
+      "used": "Finite source switching to prove rooted recursive Wick, three pairwise bounds on -U4, ordinary moment conventions.",
+      "not_used": "No dimension-four Gaussian limit or false six-point minimum-pairing inequality."
+    },
+    {
+      "title": "Lee-Yang Property and Gaussian Multiplicative chaos",
+      "authors": "Newman, Wu",
+      "url": "https://arxiv.org/html/1708.08820v3",
+      "locator": "Overview positive weighted Ising source; Proposition 13",
+      "used": "Paired entire product. Coefficient calculation gives kappa6 <= (10/sqrt(3))(-kappa4)^(3/2) for a nonnegative source.",
+      "not_used": "No scalar-posterior asymptotic, no coefficient sign for mixed sources derived from the scalar product alone."
+    },
+    {
+      "title": "Marginal triviality of the scaling limits of critical 4D Ising and phi4 models",
+      "authors": "Aizenman, Duminil-Copin",
+      "url": "https://arxiv.org/html/1912.07973v4",
+      "locator": "Theorem 5.6 (5.24), MMS consequences and infrared bounds in dimension d>2",
+      "used": "Fixed-factor susceptibility comparison and normalized kernel row estimates at beta_c, with the finite free-state endpoint convention.",
+      "not_used": "No four-dimensional scaling-limit conclusion."
+    },
+    {
+      "title": "New lower bounds for the (near) critical Ising and phi4 models two-point functions",
+      "authors": "Duminil-Copin, Panis",
+      "url": "https://arxiv.org/html/2404.05700v2",
+      "locator": "Theorem 1.8 and introduction MMS comparison",
+      "used": "Critical d=3 bubble divergence. Together with MMS implies only limsup log chi/log N >=3/2; the inherited two-power selector uses a<3/2.",
+      "not_used": "No assumed existence or strict value of a critical exponent."
+    }
+  ],
+  "project_inputs": [
+    {
+      "path": "work/polynomial-cumulant-hierarchy.md",
+      "scope": "Inherited finite simultaneous polynomial Gram and cumulant convolution lemma. The noise-dependent residual identity is independently derived, not applied outside its original hypotheses."
+    },
+    {
+      "path": "work/defect-norm-spatial-converse.md",
+      "scope": "Four-source Holder/absolute defect norm and fixed-shape translate covers only; no full-posterior or HS premise used."
+    },
+    {
+      "path": "work/cubic-spatial-threshold.md",
+      "scope": "Three-pair minimum and L1/L2 cubic tensor estimate; resolvent bootstrap specialized to two powers; source/channel normalization and selected scales."
+    },
+    {
+      "path": "work/scalar-lee-yang-posterior-calibration.md",
+      "scope": "Elementary sixth cumulant zero-power calculation, not its all-measurable posterior theorem."
+    },
+    {
+      "path": "work/serial-refinement-current-contact.md",
+      "scope": "Concurrent result read and preserved, not a mathematical dependency of the quintic theorem."
+    }
+  ],
+  "new_deductions": [
+    "Root-excluded U6 bound from recursive Wick.",
+    "Five-point MST envelope with powers from second and third merge lengths.",
+    "Entire quintic polynomial prediction upper bound on unconditionally selectable critical scales."
+  ],
+  "limitations": "No independent positive response, all-scale assertion, entire-posterior bound, degree-seven extension, fixed-factor current reverse comparison or CFT completion. Exact checks do not independently certify an external sign theorem."
+}
