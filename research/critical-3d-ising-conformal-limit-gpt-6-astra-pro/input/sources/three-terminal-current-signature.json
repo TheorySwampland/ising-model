@@ -1,0 +1,43 @@
+{
+  "research_date": "2026-10-05",
+  "baseline": "10df197ed559d2a7c23c64a5cc2e402040092e0e",
+  "obligation": "O3",
+  "primary_inputs": [
+    {
+      "title": "Marginal triviality of the scaling limits of critical 4D Ising and phi4 models",
+      "authors": [
+        "Michael Aizenman",
+        "Hugo Duminil-Copin"
+      ],
+      "url": "https://arxiv.org/html/1912.07973v4",
+      "locators": [
+        "Section 3.1 finite switching",
+        "Lemma A.1, equation (A.1)",
+        "Proposition A.3, equation (A.10)"
+      ],
+      "used": "Only finite switching, the one-visit identity and the displayed free induced-complement factorization. GKS supplies the explicit correlation/deletion comparisons. The 80-entry signature and boundary stability calculation are derived in the note.",
+      "not_used": "No four-dimensional scaling theorem, full FKG property of currents, or CJN cumulant coupling monotonicity."
+    }
+  ],
+  "internal_inputs": [
+    {
+      "path": "work/source-averaged-current-transfer.md",
+      "used": "Definitions of the same-source mixture and induced-component numerical oracle; the new signature proof does not assume an all-graph reverse comparison."
+    },
+    {
+      "path": "work/serial-refinement-current-contact.md",
+      "used": "Scope comparison: two-sample intersection inside an eliminated block is not determined by projected connectivity."
+    },
+    {
+      "path": "work/articulation-current-transfer.md",
+      "used": "Research motivation only: move beyond the prior one-vertex separator; no cube certificate is imported."
+    }
+  ],
+  "novelty_scope": "No literature priority claim for switching, star-triangle spin identities, or boundary state contraction. The project deduction is the complete normalized three-port table, its sharp extra-parameter necessity, and its uniform exterior TV control.",
+  "limitations": [
+    "Block interiors are source-free; exterior sources and loops are arbitrary.",
+    "The stability theorem controls projected connectivity, not hidden cross-sample intersections.",
+    "The projected three-source inequality is not a bound on full augmented collision.",
+    "No critical-scale positive defect, pure power, full unique limit, or conformal covariance is asserted."
+  ]
+}

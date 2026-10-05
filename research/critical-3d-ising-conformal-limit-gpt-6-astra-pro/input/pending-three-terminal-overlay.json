@@ -1,0 +1,59 @@
+{
+  "research_date": "2026-10-05",
+  "baseline": "10df197ed559d2a7c23c64a5cc2e402040092e0e",
+  "publication_scope": "Five-file focused evidence batch. Earlier pending fixed-probe/cube evidence and the three canonical front pages are not changed or claimed synchronized.",
+  "claims": [
+    {
+      "id": "THREE_TERMINAL_CURRENT_SIGNATURE",
+      "title": "Complete normalized three-terminal double-current signature with one extra connectivity scalar",
+      "status": "rechecked",
+      "requires": [
+        "CURRENT"
+      ],
+      "proofs": [
+        "work/three-terminal-current-signature.md"
+      ],
+      "note": "On arbitrary finite zero-field blocks with source-free interiors, the 16 parity sectors and five terminal partitions are determined by g12,g13,g23 and tau. Two-port data close using g alone. The sharp lower bound tau>=g12*g13*g23 follows from the explicitly checked partial-source deletion identity."
+    },
+    {
+      "id": "THREE_TERMINAL_EXTERIOR_STABILITY",
+      "title": "Uniform projected-current stability under spin-equivalent three-port replacements",
+      "status": "rechecked",
+      "requires": [
+        "THREE_TERMINAL_CURRENT_SIGNATURE"
+      ],
+      "proofs": [
+        "work/three-terminal-current-signature.md"
+      ],
+      "note": "For arbitrary source-bearing exterior graphs and fixed positive g, projected marked-current TV is at most max(3,g12^-2,g13^-2,g23^-2)*abs(delta_tau), clipped at one. Full outside spin laws are identical. Hidden intersections of two independent samples are outside this signature."
+    },
+    {
+      "id": "STAR_TRIANGLE_CURRENT_OBSTRUCTION",
+      "title": "Exact star-triangle spin equivalence does not preserve projected double-current connectivity",
+      "status": "rechecked",
+      "requires": [
+        "THREE_TERMINAL_CURRENT_SIGNATURE"
+      ],
+      "proofs": [
+        "work/three-terminal-current-signature.md"
+      ],
+      "note": "A triangle with tanh K=1/3 and a source-free-center star with squared spoke tangent 3/7 have identical three-spin marginals, but tau=5/49 and 27/343. The projected same-source collision also differs. This refutes spin-only current closure at three terminals, not the original Ising CFT target."
+    },
+    {
+      "id": "THREE_SOURCE_PROJECTED_TRANSFER",
+      "title": "All-graph factor-two bound for collision projected onto three source sites",
+      "status": "rechecked",
+      "requires": [
+        "THREE_TERMINAL_CURRENT_SIGNATURE"
+      ],
+      "proofs": [
+        "work/three-terminal-current-signature.md"
+      ],
+      "note": "For nonnegative sources on three actual spin sites, A_B<=2*delta-sum(w_i^4)/v^2. Only the projected collision is bounded. Its exact law is affine in tau and projected collision decreases with tau at fixed spin correlations. No full hidden-vertex collision bound or block-spin substitution follows."
+    }
+  ],
+  "source": "input/sources/three-terminal-current-signature.json",
+  "checks": "output/three-terminal-current-checks.json",
+  "preservation": "Old unit, previous proof bytes, original obligations and CJN warning are unchanged.",
+  "next": "Control extra multi-terminal parameters and hidden cross-sample overlap in the original source normalization; this signature alone does not prove A<=2delta or a critical-scale meeting lower bound."
+}
