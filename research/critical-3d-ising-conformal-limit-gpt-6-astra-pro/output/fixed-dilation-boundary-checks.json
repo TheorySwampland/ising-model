@@ -1,0 +1,95 @@
+{
+  "all_exact_checks_passed": true,
+  "arithmetic": "Integer Gibbs weights, exact rational conditioning and integer power comparisons.",
+  "controls": {
+    "adjacent_correlation": "1/2",
+    "critical_claim_scope": "No finite test proves the infinite limsup. See analytic proof.",
+    "invalid_product": "1/4",
+    "not_claimed": [
+      "all-scale liminf bound",
+      "positive critical defect",
+      "failure of actual variance capture",
+      "proved iterated-limit upper estimate",
+      "fixed pure power or conformal covariance"
+    ],
+    "signed_source_free_variance": "1",
+    "signed_source_plus_mean": "0"
+  },
+  "counts": {
+    "box_containment_checks": 228,
+    "conditional_factorizations": 3844,
+    "exact_exponent_checks": 9,
+    "finite_models": 9,
+    "floor_scale_checks": 7290,
+    "limit_order_guards": 3,
+    "nested_boundary_comparisons": 20520,
+    "region_pairs": 436,
+    "separated_product_bounds": 920,
+    "shell_cardinality_checks": 1600,
+    "source_variance_bounds": 36,
+    "synthetic_record_checks": 3358
+  },
+  "models": [
+    {
+      "edges": 0,
+      "name": "independent4",
+      "vertices": 4
+    },
+    {
+      "edges": 2,
+      "name": "path3",
+      "vertices": 3
+    },
+    {
+      "edges": 4,
+      "name": "path5",
+      "vertices": 5
+    },
+    {
+      "edges": 4,
+      "name": "cycle4",
+      "vertices": 4
+    },
+    {
+      "edges": 4,
+      "name": "hidden_star5",
+      "vertices": 5
+    },
+    {
+      "edges": 2,
+      "name": "disconnected5",
+      "vertices": 5
+    },
+    {
+      "edges": 4,
+      "name": "parallel4",
+      "vertices": 4
+    },
+    {
+      "edges": 7,
+      "name": "hidden_loop6",
+      "vertices": 6
+    },
+    {
+      "edges": 12,
+      "name": "cube8",
+      "vertices": 8
+    }
+  ],
+  "proof_sha256": "7852674fbae24d00ebd185aa83d30dffb7467dda77b1d0f9f110e5fbcc3517e6",
+  "script_sha256": "3bd2fde9e1e8a81239a046e37d60e69ff158ef019ff6bb79d41f9824b863e756",
+  "synthetic_selector": {
+    "label": "Synthetic radial kernel 1/(1+r) on maximum-norm shells; not an Ising law.",
+    "max_radius": 420,
+    "records": {
+      "1": {
+        "last_record": 420,
+        "record_count": 420
+      },
+      "7/5": {
+        "last_record": 420,
+        "record_count": 420
+      }
+    }
+  }
+}

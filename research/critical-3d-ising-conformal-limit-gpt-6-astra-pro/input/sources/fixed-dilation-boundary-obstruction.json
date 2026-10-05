@@ -1,0 +1,42 @@
+{
+  "research_date": "2026-10-06",
+  "baseline": "3590abccbb2d56257a9107d7e3798f7faed37f21",
+  "primary_inputs": [
+    {
+      "id": "MMS",
+      "source": "Aizenman--Duminil-Copin, arXiv:1912.07973v4, Proposition 5.1",
+      "url": "https://arxiv.org/html/1912.07973v4",
+      "used": "Critical nearest-neighbor axial monotonicity and g(|x|_1)<=G(x)<=g(|x|_infinity), valid in d=3.",
+      "excluded": "Four-dimensional scaling-limit and marginal-triviality theorems."
+    },
+    {
+      "id": "CRITICAL_BUBBLE",
+      "source": "Duminil-Copin--Panis, arXiv:2404.05700v2, Theorem 1.8; footnote 1",
+      "url": "https://arxiv.org/html/2404.05700v2",
+      "used": "Divergence of sum_x G_beta_c(x)^2 in the actual three-dimensional nearest-neighbor free state.",
+      "excluded": "Assuming existence of eta, replacing eta<=1/2 by a pointwise asymptotic, or using d>=4 one-arm bounds."
+    },
+    {
+      "id": "ADS_CONTEXT",
+      "source": "Aizenman--Duminil-Copin--Sidoravicius, arXiv:1311.1937v3",
+      "url": "https://arxiv.org/html/1311.1937v3",
+      "used": "Only the fixed-source plus-boundary decay recalled for contrast. Not required for the new limsup lower bound."
+    }
+  ],
+  "reconstructed_finite_inputs": "Conditional independence across domains with no interaction edge; absolute boundary-mean comparison; nested plus-domain order; positive-source row-sum variance bound.",
+  "inherited_project_input": {
+    "path": "work/cubic-spatial-threshold.md",
+    "section": "5",
+    "scope": "Unbounded chi_r/r^a for every 0<a<3/2 and record-scale selection are inherited consequences, rederived here without a novelty claim."
+  },
+  "exact_new_scope": "An explicit strictly positive limsup lower bound for the original-temperature plus-mean/original-free-standard-deviation ratio of diffuse nonnegative sources in every bounded-dilation buffer class.",
+  "scope_exclusions": [
+    "No all-scale liminf",
+    "No located/numerically certified actual critical record scales",
+    "No failure of colored variance capture",
+    "No positive critical fourth defect",
+    "No proved ordered-limit upper bound",
+    "No change to any prior proof body or O1--O5 status"
+  ],
+  "source_alert": "CJN coupling monotonicity is not used. No random-domain uniqueness or high-dimensional one-arm import."
+}
