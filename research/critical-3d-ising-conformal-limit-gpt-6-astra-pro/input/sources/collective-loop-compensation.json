@@ -1,0 +1,52 @@
+{
+  "checked_on": "2026-10-05",
+  "read_remote_main": "319286872059f471fe97a12c9c0845bc2f5ad6b1",
+  "original_obligation": "O3",
+  "primary_inputs": [
+    {
+      "title": "Marginal triviality of the scaling limits of critical 4D Ising and phi_4^4 models",
+      "authors": [
+        "Michael Aizenman",
+        "Hugo Duminil-Copin"
+      ],
+      "arxiv_version": "1912.07973v4",
+      "url": "https://arxiv.org/html/1912.07973v4",
+      "locators": [
+        "(3.11)",
+        "Lemma A.1 and (A.7)",
+        "Proposition A.3 (A.10)-(A.13)"
+      ],
+      "scope": "Only finite switching/component factorization and first/two-visit upper bounds, with repeated labels. Their finite graph proofs, not the four-dimensional scaling theorem, are used."
+    },
+    {
+      "title": "The Curie-Weiss model - an approach using moments",
+      "authors": [
+        "Werner Kirsch"
+      ],
+      "arxiv_version": "1909.05612v1",
+      "url": "https://arxiv.org/html/1909.05612",
+      "locators": [
+        "Theorem 5, critical inverse temperature one"
+      ],
+      "scope": "Classical M_n/n^(3/4) quartic fluctuation law. The exact Hubbard integral and weighted dominated-convergence proof reconstruct its moment consequence here. The new uniform induced-subgraph ratio at FIXED coupling 1/n and the current compensation argument are given in the note."
+    }
+  ],
+  "prior_project_inputs": [
+    {
+      "path": "work/source-averaged-current-transfer.md",
+      "scope": "General finite component recursion and disjoint-set compensation identity; forest bound remains restricted to forests."
+    }
+  ],
+  "new_deductions": [
+    "An exact ten-vertex homogeneous complete-graph counterexample to the forest factor 1+t_max, with the SAME uniform nonnegative source and repeated source endpoints retained.",
+    "At K_n=1/n, the induced partition ratio for deletion sizes of order sqrt(n) has a uniformly strictly positive interaction, governed by the critical quartic integral. Couplings are not retuned after deletion.",
+    "The actual source-current cluster size has a uniformly positive probability of order sqrt(n); exchangeability leaves a positive disjointness probability. This yields liminf(A_n-delta_n)>0 despite t_max,n->0."
+  ],
+  "verification": "Exact integer binomial spin sums, rational connected-size recursion, independent full-subset and five-state current oracles, disjoint-set counts and strict rational margins. The asymptotic theorem uses a written dominated-convergence and probability-window proof, not finite extrapolation.",
+  "not_claimed": [
+    "A counterexample to A<=2 delta or to every fixed transfer constant.",
+    "A vanishing fourth defect for the mean-field source; its limit is the non-Gaussian quartic law.",
+    "A result for fixed-degree nearest-neighbor critical Z3, a positive native critical defect, or any completed CFT obligation.",
+    "Independent-agent review, proof-assistant verification, full-checkout certification, or literature priority."
+  ]
+}
