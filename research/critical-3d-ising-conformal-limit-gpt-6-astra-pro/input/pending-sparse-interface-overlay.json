@@ -1,0 +1,60 @@
+{
+  "research_date": "2026-10-05",
+  "baseline": "d53062e4dbc409726d931ec18d2cc0e9d6697402",
+  "publication_scope": "Five-file focused mathematical evidence batch. Prior pending evidence and the three canonical front pages remain unchanged; this record is a dependency overlay, not a statement that those pages were synchronized.",
+  "claims": [
+    {
+      "id": "SOURCE_AVERAGED_BOUNDARY_SECTOR_BUDGET",
+      "title": "Exact boundary-sector domination for both physical and augmented source-current experiments",
+      "status": "rechecked",
+      "requires": [
+        "CURRENT"
+      ],
+      "proofs": [
+        "work/sparse-interface-current-decoupling.md"
+      ],
+      "note": "p_aug(A,D)=g_A*g_D*V_A*k_D/(mathcal V*mathcal Z), p_phys(A,D)=g_A*g_D*V_A*V_D/mathcal V^2, both <=g_A*g_D. Empty/empty mass >=(1+b)^-2. Requires the genuine nonnegative-source mixture including repeated marks, not a fixed-endpoint law."
+    },
+    {
+      "id": "UNNORMALIZED_CURRENT_SIGNATURE_STABILITY",
+      "title": "Exterior-uniform normalized-signature stability without rare-sector denominators",
+      "status": "rechecked",
+      "requires": [
+        "SOURCE_AVERAGED_BOUNDARY_SECTOR_BUDGET"
+      ],
+      "proofs": [
+        "work/sparse-interface-current-decoupling.md"
+      ],
+      "note": "At matched all-even boundary moments, projected marked-current TV is bounded by one-half the unnormalized signature l1 difference. Three-terminal TV<=6*abs(delta_tau), hence a matched-star error <=6*g12*g13*g23; no correlation lower bound is needed."
+    },
+    {
+      "id": "SPARSE_INTERFACE_PHYSICAL_DECOUPLING",
+      "title": "Finite full-collision and original-normalization physical-defect decoupling",
+      "status": "rechecked",
+      "requires": [
+        "UNNORMALIZED_CURRENT_SIGNATURE_STABILITY"
+      ],
+      "proofs": [
+        "work/sparse-interface-current-decoupling.md"
+      ],
+      "note": "With source-free interior and arbitrary source-bearing exterior, |delta_H-delta_K|<=1-(1-q)_+/(1+b)^2 and |A_H-A_K|<=1-(1-2q-I)_+/(1+b)^4. Includes hidden cross-sample contacts, exact outside law on the empty-sector event, and a separate original-H-denominator D4 estimate."
+    },
+    {
+      "id": "NATIVE_SEPARATED_PORT_DECAY",
+      "title": "Critical cubic-lattice sparse-interface bound uniform over exterior size and source",
+      "status": "rechecked",
+      "requires": [
+        "SPARSE_INTERFACE_PHYSICAL_DECOUPLING"
+      ],
+      "proofs": [
+        "work/sparse-interface-current-decoupling.md"
+      ],
+      "note": "For any finite free beta_c-or-weaker lattice block with m ports pairwise at distance >=R, total physical/full collision decoupling is <=min(2,C*m*(m-1)/(1+R)). Gives h<=C/R for distant two ports and projected three-port matched-star error O(R^-3). Does not apply with a small error to a dense growing lattice boundary; no positive critical defect or general h<=g or A<=2delta."
+    }
+  ],
+  "source": "input/sources/sparse-interface-current-decoupling.json",
+  "checks": "output/sparse-interface-current-checks.json",
+  "preservation": "Old unit, existing proof bodies, prior qualified imports and all five original obligations unchanged.",
+  "reassessment": "Recent interface-only batches have not supplied positive critical meeting. Return to dense-interface parity/contact or direct two-sourced-current geometry. More sparse decorations are not an O3 completion.",
+  "verification_scope": "Exact finite spin and independent all-multiplicity sector sums; source-normalized global defects/full collisions and signature contractions. General estimates use the written proof and declared infrared input. No independent-agent or formal certification."
+}

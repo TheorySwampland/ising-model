@@ -1,0 +1,41 @@
+{
+  "research_date": "2026-10-05",
+  "baseline": "d53062e4dbc409726d931ec18d2cc0e9d6697402",
+  "obligation": "O3",
+  "primary_inputs": [
+    {
+      "authors": "Michael Aizenman, Hugo Duminil-Copin",
+      "title": "Marginal triviality of the scaling limits of critical 4D Ising and phi4 models",
+      "url": "https://arxiv.org/html/1912.07973v4",
+      "locators": [
+        "Section 3.1 and (3.11): finite switching and physical fourth-defect meeting",
+        "Appendix A.1: finite component factorization",
+        "Proposition A.3, (A.10)-(A.11): squared two-point connectivity and two visits",
+        "(5.36) and Theorem 5.6, critical extension: pointwise infrared bound in d=3"
+      ],
+      "used": "Only the stated finite ferromagnetic identities, GKS/Wick comparisons and the dimension-three critical two-point upper bound. Sources were reread; native convolution and sector budgets are proved explicitly.",
+      "not_used": "No dimension-four triviality, strict critical exponent, random-current monotonicity in bonds, or boundary mixing rate."
+    }
+  ],
+  "internal_dependencies": [
+    {
+      "path": "work/three-terminal-current-signature.md",
+      "scope": "Exact normalized table and lower bound tau>=g12*g13*g23, rechecked algebraically. The preceding inverse-square conditional-sector bound is sharpened only after correct source averaging."
+    },
+    {
+      "path": "work/two-port-contact-closure.md",
+      "scope": "Definition of conditional contact h and its conditional chain diagnostic, not an all-graph h<=g input."
+    },
+    {
+      "path": "checks/check_source_averaged_current_transfer.py",
+      "scope": "Independent exact induced spin/cluster recurrence, fetched hash 6d877752ca03dfa8ca0bf69f68541e96d67a4b2c."
+    },
+    {
+      "path": "checks/check_three_terminal_current.py",
+      "scope": "Independent finite edge-state signature and positive exterior contraction."
+    }
+  ],
+  "proof_boundary": "Physical defect bounds use their actual source variances and include a separate estimate at the original H variance. Blocks have source-free interiors. Sparse separated ports are not a dense lattice boundary.",
+  "novelty_boundary": "No literature-priority claim. New project deductions are source-averaged sector domination, cancellation of rare-sector denominators, complete contact decoupling and a native C m(m-1)/(1+R) estimate.",
+  "source_alert": "CJN coupling monotonicity is not used; all existing qualifications and original obligations remain unchanged."
+}
