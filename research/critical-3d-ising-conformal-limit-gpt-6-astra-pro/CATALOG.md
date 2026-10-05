@@ -1,6 +1,6 @@
 # Complete artifact catalogue
 
-Generated from the pinned 1840897ac3b1 inventory plus current registered/local files. Baseline: 293 files; indexed now: 404.
+Generated from the pinned 1840897ac3b1 inventory plus current registered/local files. Baseline: 293 files; indexed now: 421.
 
 This is a navigation index, not a list of established theorems. Read [current status](output/status.md) and its source alerts before using a historical claim. Old paths are preserved; later papers and inherited audits can qualify an earlier proof without erasing its record.
 
@@ -87,8 +87,9 @@ This is a navigation index, not a list of established theorems. Read [current st
 * [work/review-weak-thermal-tilt.md](work/review-weak-thermal-tilt.md)
 * [work/review-weighted-tree-information.md](work/review-weighted-tree-information.md)
 
-## Derivations, repairs and working notes (92)
+## Derivations, repairs and working notes (95)
 
+* [work/all-strength-gaussian-posterior.md](work/all-strength-gaussian-posterior.md)
 * [work/annealed-current-charge-trace.md](work/annealed-current-charge-trace.md)
 * [work/axial-cone-tangent-rotation.md](work/axial-cone-tangent-rotation.md)
 * [work/bag-tree-replica-quotient.md](work/bag-tree-replica-quotient.md)
@@ -109,6 +110,7 @@ This is a navigation index, not a list of established theorems. Read [current st
 * [work/cubic-defect-response.md](work/cubic-defect-response.md)
 * [work/cubic-nonlinear-excess.md](work/cubic-nonlinear-excess.md)
 * [work/cycle-syndrome-information-comparison.md](work/cycle-syndrome-information-comparison.md)
+* [work/defect-norm-spatial-converse.md](work/defect-norm-spatial-converse.md)
 * [work/defect-preserving-channel-order.md](work/defect-preserving-channel-order.md)
 * [work/deleted-charge-trace-boundary-layer.md](work/deleted-charge-trace-boundary-layer.md)
 * [work/discrete-bochner-even-gap.md](work/discrete-bochner-even-gap.md)
@@ -122,6 +124,7 @@ This is a navigation index, not a list of established theorems. Read [current st
 * [work/fk-parity-cut-transfer.md](work/fk-parity-cut-transfer.md)
 * [work/free-state-local-thermal-window.md](work/free-state-local-thermal-window.md)
 * [work/frozen-parity-connection-flow.md](work/frozen-parity-connection-flow.md)
+* [work/gaussian-observation-transport.md](work/gaussian-observation-transport.md)
 * [work/gaussian-readout-admissibility.md](work/gaussian-readout-admissibility.md)
 * [work/harmonic-cut-expansion.md](work/harmonic-cut-expansion.md)
 * [work/harmonic-cut-finite-order-audit.md](work/harmonic-cut-finite-order-audit.md)
@@ -193,8 +196,9 @@ This is a navigation index, not a list of established theorems. Read [current st
 * [ENTRY.md](ENTRY.md)
 * [README.md](README.md)
 
-## Executable checks (not proof certification) (71)
+## Executable checks (not proof certification) (74)
 
+* [checks/check_all_strength_gaussian.py](checks/check_all_strength_gaussian.py)
 * [checks/check_annealed_charge_trace.py](checks/check_annealed_charge_trace.py)
 * [checks/check_axial_cone_rotation.py](checks/check_axial_cone_rotation.py)
 * [checks/check_bag_tree_overlap.py](checks/check_bag_tree_overlap.py)
@@ -211,6 +215,7 @@ This is a navigation index, not a list of established theorems. Read [current st
 * [checks/check_cubic_excess.py](checks/check_cubic_excess.py)
 * [checks/check_cycle_syndrome_information.py](checks/check_cycle_syndrome_information.py)
 * [checks/check_defect_channel_order.py](checks/check_defect_channel_order.py)
+* [checks/check_defect_norm_spatial.py](checks/check_defect_norm_spatial.py)
 * [checks/check_discrete_bochner.py](checks/check_discrete_bochner.py)
 * [checks/check_electrical_contact_expansion.py](checks/check_electrical_contact_expansion.py)
 * [checks/check_even_bridge_response.py](checks/check_even_bridge_response.py)
@@ -222,6 +227,7 @@ This is a navigation index, not a list of established theorems. Read [current st
 * [checks/check_fk_deletion_transport.py](checks/check_fk_deletion_transport.py)
 * [checks/check_fk_parity_cut_transfer.py](checks/check_fk_parity_cut_transfer.py)
 * [checks/check_gaussian_completion.py](checks/check_gaussian_completion.py)
+* [checks/check_gaussian_observation_transport.py](checks/check_gaussian_observation_transport.py)
 * [checks/check_gaussian_readout.py](checks/check_gaussian_readout.py)
 * [checks/check_logarithmic_chain_insertions.py](checks/check_logarithmic_chain_insertions.py)
 * [checks/check_loop_gap_comparison.py](checks/check_loop_gap_comparison.py)
@@ -267,7 +273,7 @@ This is a navigation index, not a list of established theorems. Read [current st
 * [checks/check_weighted_tree_information.py](checks/check_weighted_tree_information.py)
 * [checks/check_wired_source_brackets.py](checks/check_wired_source_brackets.py)
 
-## Inputs, provenance and decision registry (25)
+## Inputs, provenance and decision registry (27)
 
 * [input/archive-inventory-2026-10-04.json](input/archive-inventory-2026-10-04.json)
 * [input/certificates/overlapping-square-separator.json](input/certificates/overlapping-square-separator.json)
@@ -281,6 +287,7 @@ This is a navigation index, not a list of established theorems. Read [current st
 * [input/provenance.json](input/provenance.json)
 * [input/rebased-sparse-bonds-2026-10-04.json](input/rebased-sparse-bonds-2026-10-04.json)
 * [input/research-plan.json](input/research-plan.json)
+* [input/restored-all-strength-posterior-2026-10-05.json](input/restored-all-strength-posterior-2026-10-05.json)
 * [input/restored-analytic-boundary-packages-2026-10-04.json](input/restored-analytic-boundary-packages-2026-10-04.json)
 * [input/restored-batches-2026-10-03.json](input/restored-batches-2026-10-03.json)
 * [input/restored-bulk-posterior-2026-10-05.json](input/restored-bulk-posterior-2026-10-05.json)
@@ -288,6 +295,7 @@ This is a navigation index, not a list of established theorems. Read [current st
 * [input/restored-continuation-B-2026-10-03.json](input/restored-continuation-B-2026-10-03.json)
 * [input/restored-cubic-excess-2026-10-05.json](input/restored-cubic-excess-2026-10-05.json)
 * [input/restored-field-envelope-2026-10-05.json](input/restored-field-envelope-2026-10-05.json)
+* [input/restored-gaussian-transport-2026-10-05.json](input/restored-gaussian-transport-2026-10-05.json)
 * [input/restored-magnetic-saturation-2026-10-04.json](input/restored-magnetic-saturation-2026-10-04.json)
 * [input/restored-selected-scales-2026-10-03.json](input/restored-selected-scales-2026-10-03.json)
 * [input/restored-series-parallel-2026-10-05.json](input/restored-series-parallel-2026-10-05.json)
@@ -295,8 +303,10 @@ This is a navigation index, not a list of established theorems. Read [current st
 * [input/restored-spectral-cutoff-2026-10-04.json](input/restored-spectral-cutoff-2026-10-04.json)
 * [input/restored-thermal-energy-2026-10-04.json](input/restored-thermal-energy-2026-10-04.json)
 
-## Outputs and recorded checks (85)
+## Outputs and recorded checks (91)
 
+* [output/all-strength-gaussian-checks.json](output/all-strength-gaussian-checks.json)
+* [output/all-strength-metadata-checks.json](output/all-strength-metadata-checks.json)
 * [output/annealed-charge-trace-checks.json](output/annealed-charge-trace-checks.json)
 * [output/axial-cone-metadata-checks.json](output/axial-cone-metadata-checks.json)
 * [output/axial-cone-rotation-checks.json](output/axial-cone-rotation-checks.json)
@@ -316,6 +326,8 @@ This is a navigation index, not a list of established theorems. Read [current st
 * [output/cubic-excess-metadata-checks.json](output/cubic-excess-metadata-checks.json)
 * [output/cycle-syndrome-information-checks.json](output/cycle-syndrome-information-checks.json)
 * [output/defect-channel-order-checks.json](output/defect-channel-order-checks.json)
+* [output/defect-norm-spatial-checks.json](output/defect-norm-spatial-checks.json)
+* [output/defect-norm-spatial-metadata-checks.json](output/defect-norm-spatial-metadata-checks.json)
 * [output/discrete-bochner-checks.json](output/discrete-bochner-checks.json)
 * [output/electrical-contact-expansion-checks.json](output/electrical-contact-expansion-checks.json)
 * [output/even-bridge-response-checks.json](output/even-bridge-response-checks.json)
@@ -329,6 +341,8 @@ This is a navigation index, not a list of established theorems. Read [current st
 * [output/fk-deletion-transport-checks.json](output/fk-deletion-transport-checks.json)
 * [output/fk-parity-cut-transfer-checks.json](output/fk-parity-cut-transfer-checks.json)
 * [output/gaussian-completion-checks.json](output/gaussian-completion-checks.json)
+* [output/gaussian-observation-transport-checks.json](output/gaussian-observation-transport-checks.json)
+* [output/gaussian-observation-transport-metadata-checks.json](output/gaussian-observation-transport-metadata-checks.json)
 * [output/gaussian-readout-checks.json](output/gaussian-readout-checks.json)
 * [output/logarithmic-chain-insertion-checks.json](output/logarithmic-chain-insertion-checks.json)
 * [output/loop-gap-checks.json](output/loop-gap-checks.json)
@@ -383,8 +397,9 @@ This is a navigation index, not a list of established theorems. Read [current st
 * [output/weighted-tree-information-checks.json](output/weighted-tree-information-checks.json)
 * [output/wired-source-bracket-checks.json](output/wired-source-bracket-checks.json)
 
-## Source records (48)
+## Source records (51)
 
+* [input/sources/all-strength-gaussian-posterior.json](input/sources/all-strength-gaussian-posterior.json)
 * [input/sources/annealed-charge-trace.json](input/sources/annealed-charge-trace.json)
 * [input/sources/axial-cone-tangent-rotation.json](input/sources/axial-cone-tangent-rotation.json)
 * [input/sources/binary-channel-order.json](input/sources/binary-channel-order.json)
@@ -397,6 +412,7 @@ This is a navigation index, not a list of established theorems. Read [current st
 * [input/sources/critical-rooted-exhaustion.json](input/sources/critical-rooted-exhaustion.json)
 * [input/sources/cubic-nonlinear-excess.json](input/sources/cubic-nonlinear-excess.json)
 * [input/sources/defect-channel-order.json](input/sources/defect-channel-order.json)
+* [input/sources/defect-norm-spatial-converse.json](input/sources/defect-norm-spatial-converse.json)
 * [input/sources/electrical-contact-expansion.json](input/sources/electrical-contact-expansion.json)
 * [input/sources/even-bridge-response.json](input/sources/even-bridge-response.json)
 * [input/sources/field-curvature-pinning.json](input/sources/field-curvature-pinning.json)
@@ -404,6 +420,7 @@ This is a navigation index, not a list of established theorems. Read [current st
 * [input/sources/finite-bond-resummation.json](input/sources/finite-bond-resummation.json)
 * [input/sources/fk-deletion-transport.json](input/sources/fk-deletion-transport.json)
 * [input/sources/fk-parity-cut-transfer.json](input/sources/fk-parity-cut-transfer.json)
+* [input/sources/gaussian-observation-transport.json](input/sources/gaussian-observation-transport.json)
 * [input/sources/ising-infrared-bound.json](input/sources/ising-infrared-bound.json)
 * [input/sources/magnetic-saturation-mesoscopic-defect.json](input/sources/magnetic-saturation-mesoscopic-defect.json)
 * [input/sources/mesoscopic-nonlinearity-obstruction.json](input/sources/mesoscopic-nonlinearity-obstruction.json)

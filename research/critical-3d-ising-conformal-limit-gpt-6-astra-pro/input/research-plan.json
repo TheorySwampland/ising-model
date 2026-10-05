@@ -219,6 +219,24 @@
         "input/sources/sparse-transcript-entropy.json"
       ],
       "note": "ADC Theorem 5.6 and (5.37), checked in d>2 and beta<=beta_c. No four-dimensional limit or critical exponent is imported."
+    },
+    {
+      "id": "GAUSSIAN_HEAT_TRANSPORT",
+      "status": "established_input",
+      "statement": "Gaussian Poincare/log-Sobolev and Hermite spectral identities; the established heat-flow transport framework with inverse maps.",
+      "evidence": [
+        "input/sources/gaussian-observation-transport.json"
+      ],
+      "note": "Mikulincer--Shenfeld Section 2.1/Lemma 2 and symmetry Remark 8. The finite-mixture ODE and exp(kappa/2) constant are reconstructed. Bauerschmidt--Dagallier already use DSS and susceptibility for Ising LSI; no method-priority or original-Glauber-gap claim is made."
+    },
+    {
+      "id": "OU_HOLOMORPHIC_LP",
+      "status": "established_input",
+      "statement": "Symmetric Ornstein--Uhlenbeck semigroups have a bounded holomorphic extension on Lp, 1<p<infinity, with a dimension-free positive sector.",
+      "evidence": [
+        "input/sources/all-strength-gaussian-posterior.json"
+      ],
+      "note": "Carbonaro--Dragicevic arXiv:1609.03226v1 Propositions 5 and 41; the symmetric angle is arccos(abs(1-2/p)). Only bounded analyticity is imported. The anchored Sobolev continuation argument is separately proved, not an assertion that backward heat flow is bounded on all Lp."
     }
   ],
   "claims": [
@@ -1095,6 +1113,168 @@
         "work/mesoscopic-nonlinearity-obstruction.md"
       ],
       "note": "For t=7/8, a chain of k depth-h binary trees (maximum degree four) has Gaussian normalized leaf sums, all smooth branch-probe joint moments, and fourth defect O(1/k), yet inverse-mean-leaf-susceptibility weak Gaussian/BSC observations give a positive full nonlinear prediction advantage for the unchanged source. A cubic witness concentrates on k mesoscopic branches; normalized covariance HS squared norm is Theta(k). This is not the critical Z^3 model or a refutation of the earlier HS posterior theorem. It rules out reversing the preceding cubic implication without spatial information control."
+    },
+    {
+      "id": "GAUSSIAN_RECORD_TRANSPORT",
+      "title": "Complete coordinatewise Gaussian Ising observations have susceptibility-controlled heat-flow transport",
+      "status": "rechecked",
+      "requires": [
+        "DSS_ARBITRARY_FIELDS",
+        "CURRENT",
+        "GAUSSIAN_HEAT_TRANSPORT"
+      ],
+      "proofs": [
+        "work/gaussian-observation-transport.md"
+      ],
+      "note": "For Y=A sigma+Z with diagonal nonnegative A and actual finite marginal G, kappa=||AGA|| controls the OU relative-log-Hessian by kappa exp(-2t). A full inverse flow from standard Gaussian measure is odd and exp(kappa/2)-Lipschitz, with contracting inverse. Hence the complete output has Poincare constant exp(kappa), even constant exp(kappa)/2 and log-Sobolev coefficient 2exp(kappa), at every strength. This is not a dense readout or a theorem for the original Ising Glauber generator."
+    },
+    {
+      "id": "GAUSSIAN_POSTERIOR_COVARIANCE_CRITERION",
+      "title": "Original-source nonlinear prediction is controlled by the common posterior covariance error",
+      "status": "rechecked",
+      "requires": [
+        "GAUSSIAN_RECORD_TRANSPORT"
+      ],
+      "proofs": [
+        "work/gaussian-observation-transport.md"
+      ],
+      "note": "With B=G-GA(I+AGA)^(-1)AG, the complete nonlinear risk is u^T(B-E C)u and is at most exp(kappa) E||A(C-B)u||^2. For scalar strength the exact identity R_s N_s R_s=int_0^s R_t E[(C_t-B_t)^2]R_t dt follows by a reconstructed finite Bayes innovation calculation; no commutation of C_t and G is assumed. No deterministic-mean replacement, covariance-error bound or positive critical excess is supplied."
+    },
+    {
+      "id": "NATIVE_GAUSSIAN_OUTPUT_REGULARITY",
+      "title": "All-scale critical inverse-susceptibility Gaussian records have all-strength functional inequalities",
+      "status": "rechecked",
+      "requires": [
+        "GAUSSIAN_RECORD_TRANSPORT",
+        "GAUSSIAN_POSTERIOR_COVARIANCE_CRITERION",
+        "ADC_BASIC_LATTICE"
+      ],
+      "proofs": [
+        "work/gaussian-observation-transport.md"
+      ],
+      "note": "For actual infinite critical free-state marginals in a fixed dilated cube and s_i<=T/chi_N, ||AGA||<=C_I T. Complete output LSI/Poincare constants are uniform in N without HS covariance convergence or small fourth defect. A fixed signed normalized source also has an O(1/(m+1)) Hermite degree tail in NONLINEAR law-dependent transport coordinates. No finite native spatial-mode sufficiency, Gaussian branch, original critical Glauber gap, or full CFT obligation follows."
+    },
+    {
+      "id": "GAUSSIAN_RENYI_SOBOLEV",
+      "title": "Dimension-free Renyi and marked Sobolev control of the complete native Gaussian-record likelihood",
+      "status": "rechecked",
+      "requires": [
+        "GAUSSIAN_RECORD_TRANSPORT",
+        "DSS_ARBITRARY_FIELDS"
+      ],
+      "proofs": [
+        "work/all-strength-gaussian-posterior.md"
+      ],
+      "note": "For K=AGA, kappa=opnorm(K), B=HSnorm(K)^2, posterior innovation gives Fisher<=B and Gaussian-record entropy<=B/4. Output LSI and score concentration give a positive Renyi interval and uniform W^(1,p)(gamma) bounds, including marks with bounded fourth moments. Diagonal precision, zero-field reference, actual finite marginals and both covariance budgets remain explicit."
+    },
+    {
+      "id": "OU_SOBOLEV_CONTINUATION",
+      "title": "One strong smoothed anchor and a uniform Gaussian Sobolev bound determine the unsmoothed limit",
+      "status": "rechecked",
+      "requires": [
+        "OU_HOLOMORPHIC_LP"
+      ],
+      "proofs": [
+        "work/all-strength-gaussian-posterior.md"
+      ],
+      "note": "On one isonormal reference space, uniform W^(1,p) plus Lp convergence after one positive OU time implies original strong Lp convergence. A scalarized Montel argument first continues the Cauchy property; the Gaussian rotation estimate then removes smoothing uniformly. Positive oscillatory densities refute replacing W^(1,p) by Renyi or entropy boundedness alone."
+    },
+    {
+      "id": "ALL_STRENGTH_GAUSSIAN_POSTERIOR",
+      "title": "Conditional all-finite-intensity full Gaussian-record posterior convergence and exact regularized entropy",
+      "status": "rechecked",
+      "requires": [
+        "GAUSSIAN_RENYI_SOBOLEV",
+        "OU_SOBOLEV_CONTINUATION",
+        "ISING_WICK_HIERARCHY"
+      ],
+      "proofs": [
+        "work/all-strength-gaussian-posterior.md"
+      ],
+      "note": "Under strong L2 spatial covariance convergence including diagonal cells and vanishing positive-envelope fourth defect, all likelihoods and polynomial marks converge strongly in some Lp>1 at every fixed alpha. Complete unchanged-source posterior means are asymptotically linear, conditional variance is constant, and centered posteriors converge in expected bounded-Lipschitz distance. Gaussian-record entropy converges to -(1/2)log det_2(I+alpha K). The Gaussian branch/HS assumptions are not established on a new critical sequence; no original CFT obligation is completed."
+    },
+    {
+      "id": "ALL_STRENGTH_ERASURE_POSTERIOR",
+      "title": "Conditional all-finite-intensity rare-spin posterior follows from native risk comparison and spatial statistics",
+      "status": "rechecked",
+      "requires": [
+        "ALL_STRENGTH_GAUSSIAN_POSTERIOR",
+        "NATIVE_CHANNEL_UNIVERSALITY"
+      ],
+      "proofs": [
+        "work/all-strength-gaussian-posterior.md"
+      ],
+      "note": "With the same explicit branch hypotheses, complete independent Bernoulli(alpha/chi_N) records have asymptotically linear unchanged-source means, deterministic conditional variance, and centered Gaussian posterior in expected BL distance. The proof compares risks for bounded Lipschitz functions and proves joint convergence of source and spatial linear readouts. It does not infer erasure entropy equality, typicality of rare all-plus records, adaptive-mask validity or uniform high moments of spiky erased-record linear predictors."
+    },
+    {
+      "id": "NATIVE_GAUSSIAN_SOBOLEV_BUDGET",
+      "title": "Actual critical Gaussian records have an all-scale positive Renyi and gradient budget at bubble-normalized strength",
+      "status": "rechecked",
+      "requires": [
+        "GAUSSIAN_RENYI_SOBOLEV",
+        "ISING_WICK_HIERARCHY",
+        "ADC_BASIC_LATTICE"
+      ],
+      "proofs": [
+        "work/all-strength-gaussian-posterior.md"
+      ],
+      "note": "For n_N observed sites in a fixed cube and bubble_N covering all their displacements, strength alpha/sqrt(n_N bubble_N) makes HS squared budget<=alpha^2 and opnorm<=alpha. Uniform W^(1,p_T) likelihood bounds follow at all scales and fixed finite T, with marked bounds for normalized compact probes. No covariance tangent or small fourth defect is needed for this separate density-scale statement; it does not select a field limit."
+    },
+    {
+      "id": "FOURTH_DEFECT_SOURCE_NORM",
+      "title": "Four-source Holder inequality and an absolute fourth-defect norm",
+      "status": "rechecked",
+      "requires": [
+        "DSS_FOURTH_SLICE",
+        "CURRENT"
+      ],
+      "proofs": [
+        "work/defect-norm-spatial-converse.md"
+      ],
+      "note": "Positive fixed-pair fourth-cumulant slices imply Q(u1,u2,u3,u4)<=product D(ui)^(1/4) for nonnegative sources, including zero endpoints. D(abs(v))^(1/4) is a genuine monotone absolute norm with lower bound (2 sum abs(v_i)^4)^(1/4). The signed raw D need not be nonnegative; arbitrary pair-index PSD is not asserted."
+    },
+    {
+      "id": "FIXED_SHAPE_DEFECT_COMPARISON",
+      "title": "Any one positive compact shape detects Gaussianity of a stationary Ising tangent",
+      "status": "rechecked",
+      "requires": [
+        "FOURTH_DEFECT_SOURCE_NORM",
+        "ISING_WICK_HIERARCHY"
+      ],
+      "proofs": [
+        "work/defect-norm-spatial-converse.md"
+      ],
+      "note": "Bounded integer translates of a fixed plateau, the source norm, and translation invariance give c_fg delta_N(f)<=delta_N(g)<=C_fg delta_N(f) at all sufficiently large scales in the same stationary free state. Variances are compared separately. One vanishing positive compact fourth defect supplies any fixed envelope; a non-Gaussian moment tangent has strictly negative fourth cumulants on every nonzero nonnegative compact test. Constants are shape-dependent, not uniform over growing continuum regions."
+    },
+    {
+      "id": "INNER_SCALE_HS_COMPACTNESS",
+      "title": "Native all-inner susceptibility growth gives strong spatial covariance compactness",
+      "status": "rechecked",
+      "requires": [
+        "ADC_BASIC_LATTICE"
+      ],
+      "proofs": [
+        "work/defect-norm-spatial-converse.md",
+        "work/selected-bubble-source-scales.md"
+      ],
+      "note": "Under chi_r/chi_N<=K0(r/N)^a for all integer r<=N with fixed a>3/2, MMS and a reconstructed additive gradient give strong L2 covariance compactness on every fixed cube, including diagonal cells, with short-distance squared mass O(epsilon^(2a-3)). The axial gradient follows below criticality then passes by free-state GKS continuity; no rotation theorem is needed. The inherited selector produces these scales if the upper susceptibility exponent rho>3/2, not from the known nonstrict lower bound. Unique covariance convergence and the strict hypothesis are not proved."
+    },
+    {
+      "id": "SPATIALLY_CALIBRATED_POSTERIOR_CONVERSE",
+      "title": "Full-record nonlinear prediction is a converse criterion on the spatially controlled critical class",
+      "status": "rechecked",
+      "requires": [
+        "FIXED_SHAPE_DEFECT_COMPARISON",
+        "INNER_SCALE_HS_COMPACTNESS",
+        "ALL_STRENGTH_GAUSSIAN_POSTERIOR",
+        "NATIVE_CHANNEL_UNIVERSALITY",
+        "DSS_ARBITRARY_FIELDS"
+      ],
+      "proofs": [
+        "work/defect-norm-spatial-converse.md",
+        "work/all-strength-gaussian-posterior.md"
+      ],
+      "note": "On sequences satisfying the all-inner-scale growth condition, delta_N(f0)->0 for one fixed positive compact test forces the complete Gaussian/BSC/erasure nonlinear prediction excess of every unchanged smooth compact source to vanish uniformly over bounded inverse-susceptibility strengths. Erasure uses its best fixed-coefficient linear baseline. Thus a positive liminf macroscopic excess forces a positive liminf original fourth defect on that class. The proof uses subsequence HS extraction and the full all-strength theorem, not degree truncation or covariance weak convergence. No independent positive excess or quantitative modulus is supplied."
     }
   ],
   "routes": [
@@ -1120,12 +1300,12 @@
         "O3"
       ],
       "entry": [
+        "work/defect-norm-spatial-converse.md",
         "work/mesoscopic-nonlinearity-obstruction.md",
-        "work/cubic-nonlinear-excess.md",
         "work/pinned-ghs-macroscopic-defect.md"
       ],
-      "next": "The cubic lower bound remains a one-way transfer from a fourth defect to nonlinear prediction. A connected homogeneous bounded-degree Ising counterexample now has Gaussian macroscopic sources and order-one complete microscopic nonlinear advantage even at weak inverse-susceptibility observations; its degree-three witness concentrates on shrinking branch intervals. Seek an actual critical-lattice spatial localization/tightness estimate, a nonlinear witness at fixed separated continuum locations, or a direct native-current lower bound, rather than treating generic full-record excess as a converse criterion.",
-      "exit": "An O3 success needs a calibrated macroscopic response or physical fourth defect. Positive microscopic prediction alone, bounded polynomial degree without spatial tightness, vanishing channel disagreement and rare all-plus variance suppression can all coexist with Gaussian macroscopic limits. The example is not a counterexample to the specified cubic lattice."
+      "next": "A spatially calibrated converse is now available: on the explicit all-inner-scale class a>3/2, a positive complete nonlinear excess for an unchanged fixed compact source implies a positive original fourth defect. The fourth-defect source norm removes dependence on a specially chosen positive envelope. Seek an INDEPENDENT native critical response on this class, establish the missing spatial regime where needed, or directly bound current meeting. No positive limiting excess has been obtained.",
+      "exit": "Require a scale-uniform physical fourth defect or a fixed-macroscopic excess with verified spatial control. The strict growth condition is not unconditional; the endpoint a=3/2 and generic microscopic witnesses remain outside the converse. More norm constants, larger finite graph tests or another conditional Gaussianity implication are not completion."
     },
     {
       "id": "R3",
@@ -1143,7 +1323,7 @@
         "work/series-parallel-phase-transfer.md",
         "work/two-terminal-four-phase-response.md"
       ],
-      "next": "Retain the unrestricted deterministic-phase or direct centered scale-flux question as a bounded challenger. Series-parallel all-phase comparison and the general-graph independently sign-averaged inequality are preserved. This batch obtained no general deterministic-phase inequality; unsuccessful numerical searches are not proof.",
+      "next": "Retain direct native scale/shape contraction, summable normalization drift or special conformal covariance as a bounded independent challenger. The new fixed-shape defect comparison does not prove regular variation of chi_N, a fixed pure-power amplitude, or uniqueness. Keep deterministic phase order distinct from independent sign averaging.",
       "exit": "Require actual growing-source control, a summable normalization error or native covariance/shape contraction. Independent phase-sign averaging, a finite module extension or entropy integrability does not establish pure-power amplitude or full uniqueness."
     },
     {
@@ -1169,12 +1349,13 @@
         "O3"
       ],
       "entry": [
-        "work/native-channel-universality.md",
-        "work/sparse-transcript-entropy.md",
-        "work/bulk-pin-posterior-chaos.md"
+        "work/defect-norm-spatial-converse.md",
+        "work/all-strength-gaussian-posterior.md",
+        "work/gaussian-observation-transport.md",
+        "work/native-channel-universality.md"
       ],
-      "next": "Preserve the all-scale native-channel comparison and the earlier conditional HS posterior theorem. The new tree-chain example satisfies the finite small-bias channel criterion but has k surviving observation covariance modes and HS squared norm of order k. This demonstrates that a bounded-degree posterior witness may still retain mesoscopic information lost by every fixed smooth probe. No critical-model HS or spatial compactness premise is refuted.",
-      "exit": "Reopen for actual lattice control of information outside a tight family of macroscopic spatial kernels, or an independently verified microscopic-to-macroscopic implication. Do not substitute degree truncation, entropy boundedness, or Gaussian source convergence for this missing spatial condition."
+      "next": "The restored all-strength theorem controls complete Gaussian and erasure posteriors under spatial HS and small-envelope-defect hypotheses. The new inner-scale compactness and fixed-shape norm identify concrete sufficient lattice inputs and a single positive test, without assuming a unique covariance limit. This does not prove the strict spatial condition at all critical scales or a positive physical response.",
+      "exit": "Reopen only for actual critical spatial control beyond the present strict selected class, a non-Gaussian macroscopic response, or an independent current estimate. Do not drop the HS condition, infer erasure entropy equality, or reverse generic microscopic prediction outside the calibrated class."
     }
   ],
   "operation": [
@@ -1185,19 +1366,22 @@
     "Update an existing route record for small steps. Do not add a separate continuation, review and ledger for every lemma by default.",
     "A reproducible finite check validates that check, not a universal external theorem. Distinguish self-review, external source checking and an actually independent proof review."
   ],
-  "coverage": "The prior cubic-excess evidence is restored byte-for-byte and its three one-way claims are incorporated without changing earlier claims or source qualifications. The new connected, homogeneous, maximum-degree-four Ising calibration has Gaussian macroscopic leaf-sum limits with vanishing fourth defect, but order-one complete weak-Gaussian nonlinear prediction for the unchanged source. A degree-three witness localizes in shrinking branch intervals; k surviving covariance modes violate the older strong-Hilbert-Schmidt hypothesis. Thus generic microscopic excess cannot be reversed into macroscopic non-Gaussianity without an additional spatial information bound. This graph is not the specified critical Z^3 lattice. All five original obligations and the CJN quarantine remain unchanged.",
+  "coverage": "The pending all-strength posterior evidence is restored byte-for-byte, and its eight transport/posterior claims are reconciled without changing the 69 pre-existing claims or source alerts. A new four-source Holder inequality gives an absolute fourth-defect norm and all-scale comparability of fixed positive source shapes. One positive compact test now supplies any fixed low-defect envelope. Under an explicit all-inner-scale susceptibility bound with a>3/2, native lattice gradients and short-distance estimates give strong spatial L2 covariance compactness, including diagonal cells. Combining this with the full posterior theorem produces a calibrated converse from fixed macroscopic nonlinear prediction to a positive fourth defect on this spatial class. The inherited strict-growth selector is credited; rho>3/2 and an independent positive response remain unproved. Every original obligation stays open, and the connected tree-chain and CJN qualifications remain intact.",
   "managed_files": [
     "CATALOG.md",
     "ENTRY.md",
     "README.md",
+    "checks/check_all_strength_gaussian.py",
     "checks/check_axial_cone_rotation.py",
     "checks/check_boundary_local_witness.py",
     "checks/check_bulk_pin_posterior.py",
     "checks/check_cjn_free_repair.py",
     "checks/check_cubic_excess.py",
+    "checks/check_defect_norm_spatial.py",
     "checks/check_field_curvature_pinning.py",
     "checks/check_field_envelope.py",
     "checks/check_fk_parity_cut_transfer.py",
+    "checks/check_gaussian_observation_transport.py",
     "checks/check_logarithmic_chain_insertions.py",
     "checks/check_magnetic_saturation.py",
     "checks/check_native_channel_universality.py",
@@ -1217,21 +1401,26 @@
     "input/pending-rooted-contact-package.json",
     "input/pending-rooted-exhaustion-package.json",
     "input/research-plan.json",
+    "input/restored-all-strength-posterior-2026-10-05.json",
     "input/restored-analytic-boundary-packages-2026-10-04.json",
     "input/restored-bulk-posterior-2026-10-05.json",
     "input/restored-cubic-excess-2026-10-05.json",
     "input/restored-field-envelope-2026-10-05.json",
+    "input/restored-gaussian-transport-2026-10-05.json",
     "input/restored-magnetic-saturation-2026-10-04.json",
     "input/restored-series-parallel-2026-10-05.json",
     "input/restored-spectral-cutoff-2026-10-04.json",
+    "input/sources/all-strength-gaussian-posterior.json",
     "input/sources/axial-cone-tangent-rotation.json",
     "input/sources/boundary-local-witness.json",
     "input/sources/bulk-pin-posterior-chaos.json",
     "input/sources/critical-rooted-exhaustion.json",
     "input/sources/cubic-nonlinear-excess.json",
+    "input/sources/defect-norm-spatial-converse.json",
     "input/sources/field-curvature-pinning.json",
     "input/sources/field-envelope-posterior-slack.json",
     "input/sources/fk-parity-cut-transfer.json",
+    "input/sources/gaussian-observation-transport.json",
     "input/sources/magnetic-saturation-mesoscopic-defect.json",
     "input/sources/mesoscopic-nonlinearity-obstruction.json",
     "input/sources/native-channel-universality.json",
@@ -1243,6 +1432,8 @@
     "input/sources/sparse-transcript-entropy.json",
     "input/sources/two-terminal-four-phase-response.json",
     "input/sources/wired-source-brackets.json",
+    "output/all-strength-gaussian-checks.json",
+    "output/all-strength-metadata-checks.json",
     "output/axial-cone-metadata-checks.json",
     "output/axial-cone-rotation-checks.json",
     "output/boundary-local-witness-checks.json",
@@ -1251,11 +1442,15 @@
     "output/cjn-free-repair-checks.json",
     "output/cubic-excess-checks.json",
     "output/cubic-excess-metadata-checks.json",
+    "output/defect-norm-spatial-checks.json",
+    "output/defect-norm-spatial-metadata-checks.json",
     "output/field-curvature-metadata-checks.json",
     "output/field-curvature-pinning-checks.json",
     "output/field-envelope-checks.json",
     "output/field-envelope-metadata-checks.json",
     "output/fk-parity-cut-transfer-checks.json",
+    "output/gaussian-observation-transport-checks.json",
+    "output/gaussian-observation-transport-metadata-checks.json",
     "output/logarithmic-chain-insertion-checks.json",
     "output/magnetic-saturation-checks.json",
     "output/magnetic-saturation-metadata-checks.json",
@@ -1279,15 +1474,18 @@
     "output/two-terminal-four-phase-checks.json",
     "output/two-terminal-metadata-checks.json",
     "output/wired-source-bracket-checks.json",
+    "work/all-strength-gaussian-posterior.md",
     "work/axial-cone-tangent-rotation.md",
     "work/boundary-local-witness.md",
     "work/bulk-pin-posterior-chaos.md",
     "work/cjn-free-response-repair.md",
     "work/critical-rooted-exhaustion.md",
     "work/cubic-nonlinear-excess.md",
+    "work/defect-norm-spatial-converse.md",
     "work/field-curvature-and-pinning-budget.md",
     "work/field-envelope-posterior-slack.md",
     "work/fk-parity-cut-transfer.md",
+    "work/gaussian-observation-transport.md",
     "work/logarithmic-chain-insertions.md",
     "work/magnetic-saturation-mesoscopic-defect.md",
     "work/mesoscopic-nonlinearity-obstruction.md",

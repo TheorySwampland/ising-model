@@ -1,0 +1,119 @@
+{
+  "all_exact_checks_passed": true,
+  "arithmetic": "Integer spin enumeration and exact rational source cumulants and Schur pivots; no floating sign tests.",
+  "counts": {
+    "bounded_three_dimensional_cover_counts": 10,
+    "cube_shell_counts": 79,
+    "four_source_holder": 1764,
+    "homogeneity": 70,
+    "minkowski_expansion_checks": 294,
+    "models": 14,
+    "norm_bounds": 84,
+    "plateau_cover_coordinates": 350,
+    "positive_schur_pivots": 728,
+    "selector_ratio_algebra": 54,
+    "slice_cauchy": 3584,
+    "source_slice_psd": 294,
+    "strict_and_marginal_dyadic_tails": 221,
+    "two_source_logconvex_and_holder": 882,
+    "zero_schur_rows": 1036
+  },
+  "models": [
+    {
+      "model": "independent-t-1/4",
+      "vertices": 4,
+      "configurations": 16,
+      "all_one_defect": "8"
+    },
+    {
+      "model": "independent-t-1/2",
+      "vertices": 4,
+      "configurations": 16,
+      "all_one_defect": "8"
+    },
+    {
+      "model": "edge-t-1/4",
+      "vertices": 2,
+      "configurations": 4,
+      "all_one_defect": "35/4"
+    },
+    {
+      "model": "edge-t-1/2",
+      "vertices": 2,
+      "configurations": 4,
+      "all_one_defect": "15"
+    },
+    {
+      "model": "path5-t-1/4",
+      "vertices": 5,
+      "configurations": 32,
+      "all_one_defect": "692243/16384"
+    },
+    {
+      "model": "path5-t-1/2",
+      "vertices": 5,
+      "configurations": 32,
+      "all_one_defect": "9443/64"
+    },
+    {
+      "model": "star5-t-1/4",
+      "vertices": 5,
+      "configurations": 32,
+      "all_one_defect": "1699/32"
+    },
+    {
+      "model": "star5-t-1/2",
+      "vertices": 5,
+      "configurations": 32,
+      "all_one_defect": "399/2"
+    },
+    {
+      "model": "grid-(2, 2)-t-1/4",
+      "vertices": 4,
+      "configurations": 16,
+      "all_one_defect": "3067400/66049"
+    },
+    {
+      "model": "grid-(2, 2)-t-1/2",
+      "vertices": 4,
+      "configurations": 16,
+      "all_one_defect": "51912/289"
+    },
+    {
+      "model": "grid-(2, 3)-t-1/4",
+      "vertices": 6,
+      "configurations": 64,
+      "all_one_defect": "7599658275/68194564"
+    },
+    {
+      "model": "grid-(2, 3)-t-1/2",
+      "vertices": 6,
+      "configurations": 64,
+      "all_one_defect": "3859911/5329"
+    },
+    {
+      "model": "grid-(2, 2, 2)-t-1/4",
+      "vertices": 8,
+      "configurations": 256,
+      "all_one_defect": "1518455451125/4534271569"
+    },
+    {
+      "model": "grid-(2, 2, 2)-t-1/2",
+      "vertices": 8,
+      "configurations": 256,
+      "all_one_defect": "42621444/10625"
+    }
+  ],
+  "signed_source_guard": {
+    "minus_fourth_cumulant": "-1",
+    "absolute_source_defect": "15",
+    "warning": "The norm uses D(abs(w)); raw D(w) need not be nonnegative for signed w."
+  },
+  "negative_controls_rejected": [
+    "raw signed fourth defect treated as a norm",
+    "strict dyadic HS exponent replaced by its marginal zero exponent"
+  ],
+  "scope": "Finite source-slice, Holder, norm and covering algebra; scalar shell and selector identities. The all-size DSS input, spatial compactness, posterior transfer, and critical converse are written arguments, not established by finite enumeration. No independent-agent or formal certification.",
+  "proof_sha256": "a849cf9cbbc9af800a107dcbf1f10dfea8be48bb6de2bac1863efc0e85fdf49b",
+  "script_sha256": "7f75affcc1c3b6df900c11eaf2edcf2ed1bf4b1523bb014b27cc69e4f50093c9"
+}

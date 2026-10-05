@@ -1,0 +1,71 @@
+{
+  "checked_on": "2026-10-05",
+  "starting_main": "b9a75365ae77287a53977d72a1fbeafa332e4fd5",
+  "restoration_commit": "d63bd4e99e6f36650facdd428caf6c122c3f667b",
+  "original_obligation": "O3",
+  "primary_inputs": [
+    {
+      "title": "A New Correlation Inequality for Ising models with external fields",
+      "authors": [
+        "Jian Ding",
+        "Jian Song",
+        "Rongfeng Sun"
+      ],
+      "url": "https://arxiv.org/html/2107.09243v3",
+      "used": "Corollary 1.3 (1.4), maximum of each connected covariance at zero over arbitrary signed fields. Its Hessian gives the fixed-pair PSD slice; the source Holder and absolute norm are deductions. Nonnegative-field GHS alone would not justify signed Hessian directions."
+    },
+    {
+      "title": "Marginal triviality of the scaling limits of critical 4D Ising and phi4 models",
+      "authors": [
+        "Michael Aizenman",
+        "Hugo Duminil-Copin"
+      ],
+      "url": "https://arxiv.org/html/1912.07973v4",
+      "used": "Proposition 5.1 MMS; Proposition 5.3 positive transverse transfer representation at beta<beta_c; Theorem 5.6 (5.24) sliding-scale susceptibility for d>2 and beta<=beta_c. Derive the additive gradient below criticality and pass to the critical FREE state by commuting increasing suprema over beta and finite boxes. No uniform pointwise Fourier-density mass bound, suspect endpoint appendix estimate or 4D limit is imported."
+    },
+    {
+      "title": "A geometric perspective on the scaling limits of critical Ising and phi4 models",
+      "author": "Michael Aizenman",
+      "url": "https://arxiv.org/html/2112.04248v3",
+      "used": "Finite negative four-point sign and Proposition 7.2 higher Wick-defect bound. Positive-envelope contraction and moment determinacy supply the single-test Gaussianity consequence. No critical exponent or Gaussian critical branch is imported."
+    },
+    {
+      "title": "New lower bounds for the (near) critical Ising and phi4 models two-point functions",
+      "authors": [
+        "Hugo Duminil-Copin",
+        "Christoforos Panis"
+      ],
+      "url": "https://arxiv.org/html/2404.05700v2",
+      "used": "Theorem 1.8 critical bubble divergence is part of the existing nonstrict upper-growth restriction rho>=3/2. It does not prove the strict hypothesis rho>3/2 required by the inherited selector. No new use promoting nonstrict to strict growth."
+    }
+  ],
+  "reused_project_inputs": [
+    {
+      "path": "work/field-curvature-and-pinning-budget.md",
+      "role": "Required fixed-pair Hessian argument independently reconstructed from DSS. Finite source slices are independently enumerated in the new checker."
+    },
+    {
+      "path": "work/selected-bubble-source-scales.md",
+      "git_blob": "718880b8990da5bb57e4789b01b41391a81d0a18",
+      "role": "Entire live proof read. The all-inner bound and two-power selector are existing results; selector algebra rechecked, not newly claimed."
+    },
+    {
+      "path": "work/axial-cone-tangent-rotation.md",
+      "role": "Only the additive gradient proof and its MMS geometry are reused and reconstructed. The complete rotation/OS theorem is not a dependency."
+    },
+    {
+      "path": "work/all-strength-gaussian-posterior.md",
+      "git_blob": "3e8b87651ed12dec6d0be94b3d06615a2582ca9e",
+      "role": "The full attached proof was read and byte-restored. Spatial HS plus low envelope fourth defect implies complete all-finite-strength posterior linearity; the new theorem supplies these premises along extracted admissible scales. Its finite checker and the preceding transport checker were rerun; no independent review certification."
+    },
+    {
+      "path": "work/native-channel-universality.md",
+      "role": "Actual critical single-spin Gaussian/BSC/erasure complete-risk comparison, with unchanged compact Lipschitz source and independent channel coordinates. Used only after comparison of the exact linear baselines. Not imported to overlaps or adaptive masks."
+    },
+    {
+      "path": "work/mesoscopic-nonlinearity-obstruction.md",
+      "role": "Scope/calibration warning only. Generic microscopic nonlinear excess can survive Gaussian macroscopic limits without spatial compactness; the new converse does not withdraw that result."
+    }
+  ],
+  "not_proved": "No independent positive critical response, no strict upper susceptibility exponent, no all-scale inner-growth theorem, no unique covariance limit, pure-power amplitude, full field uniqueness or conformal covariance. No independent-agent, formal or literature-priority certification."
+}
