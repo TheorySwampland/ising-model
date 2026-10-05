@@ -1,0 +1,64 @@
+{
+  "checked_on": "2026-10-05",
+  "starting_main": "b9a75365ae77287a53977d72a1fbeafa332e4fd5",
+  "original_obligation": "O3",
+  "primary_inputs": [
+    {
+      "id": "DSS_ARBITRARY_FIELDS",
+      "title": "A New Correlation Inequality for Ising models with external fields",
+      "authors": ["Jian Ding", "Jian Song", "Rongfeng Sun"],
+      "url": "https://arxiv.org/html/2107.09243v3",
+      "used": "Corollary 1.3, (1.4), and nonnegative finite pair interactions: every signed-field spin covariance is bounded entrywise by its zero-field value. Read the theorem and limitations in Remarks 1.4--1.5.",
+      "scope": "Association supplies nonnegative posterior entries. Operator and HS bounds are derived separately; a false mixed-field covariance Loewner comparison is not used. Hidden vertices remain in the finite marginal."
+    },
+    {
+      "id": "GAUSSIAN_HEAT_TRANSPORT",
+      "title": "On the Lipschitz properties of transportation along heat flows",
+      "authors": ["Dan Mikulincer", "Yair Shenfeld"],
+      "url": "https://arxiv.org/html/2201.01382v3",
+      "used": "Section 2.1 and Lemma 2: finite smooth heat-flow transports; Gaussian functional inequalities under Lipschitz pullback. The source's transport framework is established, not introduced here.",
+      "scope": "The already restored Ising likelihood proof is read and reconstructed for exp(kappa/2) transport and exp(kappa) output LSI. This is not a log-Sobolev theorem for critical Glauber dynamics."
+    },
+    {
+      "id": "OU_HOLOMORPHIC_LP",
+      "title": "Bounded holomorphic functional calculus for nonsymmetric Ornstein-Uhlenbeck operators",
+      "authors": ["Andrea Carbonaro", "Oliver Dragicevic"],
+      "url": "https://arxiv.org/html/1609.03226v1",
+      "used": "Proposition 5 with Notation 4 and the symmetric specialization; infinite-dimensional Proposition 41. Symmetric OU extends contractively and holomorphically on Lp to the positive sector arccos(abs(1-2/p)), 1<p<infinity.",
+      "scope": "Only bounded positive-sector analyticity is imported. The scalarized Montel and Gaussian-rotation proof of anchored Sobolev continuation is written out. No bounded inverse OU operator is asserted."
+    },
+    {
+      "id": "ISING_WICK_HIERARCHY",
+      "title": "A geometric perspective on the scaling limits of critical Ising and phi4 models",
+      "author": "Michael Aizenman",
+      "url": "https://arxiv.org/html/2112.04248v3",
+      "used": "Proposition 7.2, (7.1): finite Ising higher Wick defects are bounded by fourth defects times the remaining Wick products; repeated labels and positive-envelope contraction are retained.",
+      "scope": "This supplies the small-strength all-degree Gaussian-reference anchor under an explicitly vanishing envelope defect. No dimension-four limit theorem or actual Gaussian critical branch is imported."
+    }
+  ],
+  "reused_project_inputs": [
+    {
+      "path": "work/gaussian-observation-transport.md",
+      "verified_git_blob": "8fc57fa94b306a1f65389e2217fc700278719c68",
+      "read": "Complete attached bytes, hash-matched to fresh remote baseline; finite likelihood, transport, and Bayesian covariance evolution rechecked in the new derivation.",
+      "scope": "Its restoration is reconciled in the front overlay. No modification of this proof, checker, or historical metadata report."
+    },
+    {
+      "path": "work/native-channel-universality.md",
+      "read": "Finite binary regression, posterior-bias gap, inverse-susceptibility all-scale bounds and the fixed-Lipschitz target scope from the live repository content.",
+      "scope": "Used only in the separate complete-erasure posterior corollary. Its finite source envelope and DSS argument are reconstructed in the new proof; no entropy equality follows from this risk bound. Its mathematical checker was not rerun in this local batch."
+    },
+    {
+      "path": "work/bulk-pin-posterior-chaos.md",
+      "read": "The earlier all-degree and inverse-likelihood proof supplied in the conversation and its source-moment assumptions.",
+      "scope": "Earlier small-strength theorem for Bernoulli records remains byte-preserved. The Gaussian-reference anchor used here is rederived, not obtained by silently replacing the observed channel."
+    },
+    {
+      "path": "work/mesoscopic-nonlinearity-obstruction.md",
+      "read": "Live proof of the connected tree-chain example, its degree-three witness and divergent HS covariance budget.",
+      "scope": "Calibration and hypothesis warning only, not an input proving or refuting the critical-lattice spatial HS assumption. No new independent verification of its whole proof is claimed."
+    }
+  ],
+  "new_deductions": "Finite Fisher/entropy bounds controlled by covariance HS square; positive Renyi and marked W^(1,p) bounds at every finite operator/HS budget; anchored analytic OU continuation; conditional all-strength Gaussian likelihood/posterior and determinant entropy; a separate native-risk-based erasure posterior corollary; and an unconditional all-scale Gaussian Sobolev budget at bubble-normalized strength.",
+  "not_proved": "No new critical sequence satisfies the Gaussian-branch/spatial-HS premises; no positive limiting fourth defect; no pure-power normalization, unconditioned limit uniqueness or special conformal covariance; no exact erasure entropy or adaptive-record theorem. No independent-agent, proof-assistant or literature-priority certification."
+}

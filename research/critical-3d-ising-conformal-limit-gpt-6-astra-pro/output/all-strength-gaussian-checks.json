@@ -1,0 +1,80 @@
+{
+  "all_listed_checks_passed": true,
+  "arithmetic": "Exact integer/rational finite Gibbs sums, Schur elimination, and symbolic Gaussian identities. No floating signs, Monte Carlo, or critical-temperature fit.",
+  "counts": {
+    "covariance_innovation_drift": 412,
+    "determinant_chaos_identities": 7,
+    "erasure_complete_records": 270,
+    "erasure_covariance_entries": 102,
+    "erasure_linear_risk_identities": 54,
+    "field_backgrounds": 36,
+    "finite_chaos_norms_degrees_0_through_6": 84,
+    "marked_gradient_bound": 108,
+    "marked_likelihood_gradient": 348,
+    "mean_innovation_drift": 116,
+    "models": 9,
+    "positive_pivots": 231,
+    "posterior_covariance_psd": 36,
+    "posterior_operator_majorant": 36,
+    "rational_exponent_margin_checks": 80,
+    "repeated_label_marked_wick_coefficients": 987,
+    "symbolic_normalization_and_guard_identities": 10,
+    "zero_pivots": 1
+  },
+  "finite_models": [
+    {
+      "name": "single",
+      "vertices": 1,
+      "observed_vertices": 1
+    },
+    {
+      "name": "edge",
+      "vertices": 2,
+      "observed_vertices": 2
+    },
+    {
+      "name": "path3",
+      "vertices": 3,
+      "observed_vertices": 3
+    },
+    {
+      "name": "triangle",
+      "vertices": 3,
+      "observed_vertices": 3
+    },
+    {
+      "name": "square",
+      "vertices": 4,
+      "observed_vertices": 4
+    },
+    {
+      "name": "star",
+      "vertices": 4,
+      "observed_vertices": 4
+    },
+    {
+      "name": "hidden-path",
+      "vertices": 6,
+      "observed_vertices": 4
+    },
+    {
+      "name": "disconnected",
+      "vertices": 4,
+      "observed_vertices": 4
+    },
+    {
+      "name": "cube-hidden-sites",
+      "vertices": 8,
+      "observed_vertices": 4
+    }
+  ],
+  "negative_controls": {
+    "uniform_Renyi_without_gradient": "1+epsilon sin(n x) smooths to 1 at every positive OU time but retains nonzero L1 distance; gradient L2 norm squared is epsilon^2 n^2(1+exp(-2n^2))/2.",
+    "operator_without_HS": "K=I_k has operator norm 1 and HS square k; Gaussian observation entropy equals k(1-log(2))/2 at unit intensity.",
+    "large_strength_L2": "For P=N(0,4), Q=N(0,1), the likelihood has no second moment but has a finite 5/4 moment.",
+    "record_scope": "No erasure entropy equality, total-variation convergence of the discrete source, or microscopic sufficiency without the spatial hypotheses is inferred."
+  },
+  "proof_sha256": "6063b619ec408310fb869b8c9e2ab0429a9cc405180a334560995d6ea6cb1126",
+  "script_sha256": "84ac5c4eaff3e774538de0d9d1edea1b81c2e5f94df21093633f4890014ea371",
+  "scope": "Finite posterior and marked-gradient algebra, repeated-label chaos norms and Gaussian normalization guards only. Universal bounds, OU analyticity and conditional full-record limits rely on the written proof and cited inputs. No independent-agent, full-history or formal certification."
+}
