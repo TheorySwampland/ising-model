@@ -1,0 +1,122 @@
+{
+  "all_exact_checks_passed": true,
+  "all_profile_sha256": "4784842ab3c3d233c0e7c567ac72837bd128ad0c4dfa07327b2457310ad8c4cc",
+  "arithmetic": "Exact rational finite spin and colored-FK calculations; no fitted critical parameter or floating sign decisions.",
+  "counts": {
+    "active_domain_monotonicity": 11172,
+    "boundary_moment_comparisons": 252,
+    "buffers": 42,
+    "cleared_tail_bounds": 168,
+    "family_identities": 12,
+    "independent_replica_models": 5,
+    "models": 10,
+    "ordinary_spin_boundary_bounds": 42,
+    "pointwise_capture_comparisons": 5280
+  },
+  "large_family": [
+    {
+      "b_squared": "32/65",
+      "epsilon": "1/65",
+      "m": 2,
+      "old_budget": "512/65",
+      "paths": 16
+    },
+    {
+      "b_squared": "81/365",
+      "epsilon": "1/730",
+      "m": 3,
+      "old_budget": "4374/365",
+      "paths": 81
+    },
+    {
+      "b_squared": "512/4097",
+      "epsilon": "1/4097",
+      "m": 4,
+      "old_budget": "65536/4097",
+      "paths": 256
+    },
+    {
+      "b_squared": "8192/262145",
+      "epsilon": "1/262145",
+      "m": 8,
+      "old_budget": "8388608/262145",
+      "paths": 4096
+    },
+    {
+      "b_squared": "131072/16777217",
+      "epsilon": "1/16777217",
+      "m": 16,
+      "old_budget": "1073741824/16777217",
+      "paths": 65536
+    },
+    {
+      "b_squared": "2097152/1073741825",
+      "epsilon": "1/1073741825",
+      "m": 32,
+      "old_budget": "137438953472/1073741825",
+      "paths": 1048576
+    }
+  ],
+  "not_proved": [
+    "fixed-dilation b_N tends to zero",
+    "positive critical fourth defect",
+    "general colored-to-free capture comparison",
+    "any completed original CFT obligation"
+  ],
+  "proof_sha256": "93855f9eb1fd174a164c6634b50e6fe1e523d8a0eae9d93b6b1903a8a3314b26",
+  "script_sha256": "d2eeb9b74c44fa52de380b38e647675c5696d89de507a5b132d62208cf56f681",
+  "selected_profiles": [
+    {
+      "b_squared": "1/4",
+      "boundary_fourth_budget": "128/125",
+      "boundary_second_budget": "4/5",
+      "buffer": 1,
+      "free_buffer_v": "1",
+      "missing_variance": "0",
+      "model": "one_source_edge",
+      "ordinary_variance_loss": "0",
+      "plus_mean": "1/2",
+      "posterior_gap": "0",
+      "v": "1"
+    },
+    {
+      "b_squared": "25/84",
+      "boundary_fourth_budget": "948/875",
+      "boundary_second_budget": "4/5",
+      "buffer": 5,
+      "free_buffer_v": "2",
+      "missing_variance": "1/7",
+      "model": "hidden_middle",
+      "ordinary_variance_loss": "1/7",
+      "plus_mean": "5/6",
+      "posterior_gap": "0",
+      "v": "7/3"
+    },
+    {
+      "b_squared": "4/7",
+      "boundary_fourth_budget": "15182/6125",
+      "boundary_second_budget": "46/35",
+      "buffer": 30,
+      "free_buffer_v": "4",
+      "missing_variance": "3/7",
+      "model": "hidden_star5",
+      "ordinary_variance_loss": "3/7",
+      "plus_mean": "2",
+      "posterior_gap": "27/2450",
+      "v": "7"
+    },
+    {
+      "b_squared": "1225/1248",
+      "boundary_fourth_budget": "586360215/95051008",
+      "boundary_second_budget": "17885/8112",
+      "buffer": 129,
+      "free_buffer_v": "2",
+      "missing_variance": "157/832",
+      "model": "cube8",
+      "ordinary_variance_loss": "157/832",
+      "plus_mean": "14/9",
+      "posterior_gap": "0",
+      "v": "1664/675"
+    }
+  ]
+}

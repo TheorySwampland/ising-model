@@ -1,0 +1,68 @@
+{
+  "research_date": "2026-10-06",
+  "baseline": "3ff012341dcc16345825235b4449ae0ccec8cc69",
+  "publication_scope": "Five new pro-unit evidence files. Earlier pending packages and the three canonical front pages remain unchanged.",
+  "claims": [
+    {
+      "id": "BOUNDARY_NORMALIZED_VARIANCE_CAPTURE",
+      "title": "Colored fragment variance capture from a normalized original-temperature boundary mean",
+      "status": "rechecked",
+      "targets": [
+        "O2",
+        "O3"
+      ],
+      "requires": [
+        "COLORED_FK_ORIGINAL_BOUNDARY_CONTROL",
+        "GHS_POSITIVE_FIELD",
+        "FK_FRAGMENT_VARIANCE_BRACKETS"
+      ],
+      "proofs": [
+        "work/boundary-normalized-variance-capture.md"
+      ],
+      "note": "For arbitrary finite deterministic buffers containing a positive source, epsilon <= 2 E_{++}R_B^2/v <= Phi(m_B/sqrt(v))=O(b sqrt(log(1/b))). Correct doubled active domains and original-temperature plus boundary are kept. A finite free-buffer variance gives a conservative computable b upper bound; it does not assert colored covariance domination."
+    },
+    {
+      "id": "BOUNDARY_NORMALIZED_DEFECT_REMAINDER",
+      "title": "Mean-sensitive boundary tail bound for the coordinate-overlap certificate",
+      "status": "rechecked",
+      "targets": [
+        "O3"
+      ],
+      "requires": [
+        "BOUNDARY_NORMALIZED_VARIANCE_CAPTURE",
+        "ADAPTIVE_OVERLAP_REVEAL_BUDGET"
+      ],
+      "proofs": [
+        "work/boundary-normalized-variance-capture.md"
+      ],
+      "note": "The inherited boundary fourth-moment argument and a new direct Gaussian-tail estimate give delta-c_B=O(b(1+log(1/b))^(3/2)), uniformly in volume and source size. This is a remainder upper bound, not a positive defect."
+    },
+    {
+      "id": "BOUNDARY_NORMALIZED_FIELD_APPROXIMATION",
+      "title": "Boundary-ratio criterion for colored-fragment reconstruction, with the free-spin benchmark distinguished",
+      "status": "rechecked",
+      "targets": [
+        "O2",
+        "O3"
+      ],
+      "requires": [
+        "BOUNDARY_NORMALIZED_VARIANCE_CAPTURE",
+        "FRAGMENT_RECOLORED_FIELD_TRANSPORT",
+        "FRAGMENT_ALL_MIXED_MOMENT_TRANSFER"
+      ],
+      "proofs": [
+        "work/boundary-normalized-variance-capture.md"
+      ],
+      "note": "At every finite experiment in the specified critical free state, b_N ->0 suffices for the preceding field/moment reconstruction at original normalization. Fixed-source decay follows from ADS. Fixed-dilation growing-source decay remains unproved. The simpler free-buffer spin-law comparison already has error b^2 through standard GKS/GHS and the inherited deletion coupling; no novelty priority or improvement over that different law is claimed."
+    }
+  ],
+  "source": "input/sources/boundary-normalized-variance-capture.json",
+  "checks": "output/boundary-variance-capture-checks.json",
+  "decision": {
+    "active": "Estimate the actual growing-source normalized boundary response b_N and independently find a positive physical defect mechanism.",
+    "challenger": "Direct native two-sourced-current meeting.",
+    "stop_rule": "No inference of a fixed-dilation decay rate or positive defect from this new sufficient criterion alone."
+  },
+  "verification_scope": "Exact finite original/plus spin sums, independent replica and colored-FK constructions, moment and buffer checks. General tail and critical passage use the written proof; no full-checkout or independent-agent/formal certification.",
+  "preservation": "Old unit, O1-O5 states, historical mathematical bodies and CJN warning unchanged."
+}
