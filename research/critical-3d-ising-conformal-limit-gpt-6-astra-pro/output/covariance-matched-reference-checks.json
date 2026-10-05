@@ -1,0 +1,208 @@
+{
+  "all_exact_checks_passed": true,
+  "arithmetic": "Integer Gibbs sums, exact rational replica-series coefficients, Hermite moments, matrices and MST geometry. No floating sign or quadrature.",
+  "counts": {
+    "exact_four_point_geometries": 126,
+    "full_spin_configurations": 390,
+    "hermite_coefficient_norms": 9,
+    "hermite_covariance_orthogonalities": 89,
+    "independent_replica_series_pairs": 1044,
+    "models": 10,
+    "ordered_four_point_bounds": 5205,
+    "rational_completion_checks": 81,
+    "repeated_label_contractions": 153,
+    "replica_fourth_coefficient_checks": 9,
+    "scalar_gaussian_integral_coefficients": 10,
+    "schatten_four_bounds": 10,
+    "spatial_exponent_checks": 5,
+    "white_noise_test_moment_checks": 6
+  },
+  "examples": [
+    {
+      "model": "single",
+      "full_vertices": 1,
+      "observed_vertices": 1,
+      "fourth_tensor_norm_squared": "4",
+      "trace_G_fourth": "1",
+      "matched_entropy_fourth_coefficient": "1/12",
+      "replica_series_through_fifth": [
+        "1",
+        "0",
+        "0",
+        "0",
+        "1/6",
+        "-2/3"
+      ]
+    },
+    {
+      "model": "independent-four",
+      "full_vertices": 4,
+      "observed_vertices": 4,
+      "fourth_tensor_norm_squared": "16",
+      "trace_G_fourth": "4",
+      "matched_entropy_fourth_coefficient": "1/3",
+      "replica_series_through_fifth": [
+        "1",
+        "0",
+        "0",
+        "0",
+        "2/3",
+        "-8/3"
+      ]
+    },
+    {
+      "model": "edge",
+      "full_vertices": 2,
+      "observed_vertices": 2,
+      "fourth_tensor_norm_squared": "35/2",
+      "trace_G_fourth": "41/8",
+      "matched_entropy_fourth_coefficient": "35/96",
+      "replica_series_through_fifth": [
+        "1",
+        "0",
+        "0",
+        "0",
+        "35/48",
+        "-49/12"
+      ]
+    },
+    {
+      "model": "path-three",
+      "full_vertices": 3,
+      "observed_vertices": 3,
+      "fourth_tensor_norm_squared": "7666884/390625",
+      "trace_G_fourth": "2232657/390625",
+      "matched_entropy_fourth_coefficient": "638907/1562500",
+      "replica_series_through_fifth": [
+        "1",
+        "0",
+        "0",
+        "0",
+        "638907/781250",
+        "-1620198/390625"
+      ]
+    },
+    {
+      "model": "triangle",
+      "full_vertices": 3,
+      "observed_vertices": 3,
+      "fourth_tensor_norm_squared": "292/3",
+      "trace_G_fourth": "89/3",
+      "matched_entropy_fourth_coefficient": "73/36",
+      "replica_series_through_fifth": [
+        "1",
+        "0",
+        "0",
+        "0",
+        "73/18",
+        "-2978/81"
+      ]
+    },
+    {
+      "model": "square",
+      "full_vertices": 4,
+      "observed_vertices": 4,
+      "fourth_tensor_norm_squared": "8639863908736/158532181921",
+      "trace_G_fourth": "2863162893184/158532181921",
+      "matched_entropy_fourth_coefficient": "539991494296/475596545763",
+      "replica_series_through_fifth": [
+        "1",
+        "0",
+        "0",
+        "0",
+        "1079982988592/475596545763",
+        "-4820750681278208/300101420376453"
+      ]
+    },
+    {
+      "model": "diamond",
+      "full_vertices": 4,
+      "observed_vertices": 4,
+      "fourth_tensor_norm_squared": "1488611/4802",
+      "trace_G_fourth": "1800329/19208",
+      "matched_entropy_fourth_coefficient": "1488611/230496",
+      "replica_series_through_fifth": [
+        "1",
+        "0",
+        "0",
+        "0",
+        "1488611/115248",
+        "-31820471/201684"
+      ]
+    },
+    {
+      "model": "hidden-star",
+      "full_vertices": 5,
+      "observed_vertices": 3,
+      "fourth_tensor_norm_squared": "5725124/390625",
+      "trace_G_fourth": "1565777/390625",
+      "matched_entropy_fourth_coefficient": "1431281/4687500",
+      "replica_series_through_fifth": [
+        "1",
+        "0",
+        "0",
+        "0",
+        "1431281/2343750",
+        "-26393974/9765625"
+      ]
+    },
+    {
+      "model": "hidden-path",
+      "full_vertices": 5,
+      "observed_vertices": 3,
+      "fourth_tensor_norm_squared": "135363/8192",
+      "trace_G_fourth": "153153/32768",
+      "matched_entropy_fourth_coefficient": "45121/131072",
+      "replica_series_through_fifth": [
+        "1",
+        "0",
+        "0",
+        "0",
+        "45121/65536",
+        "-52743/16384"
+      ]
+    },
+    {
+      "model": "cube-full-fourth-tensor-only",
+      "full_vertices": 8,
+      "observed_vertices": 8,
+      "fourth_tensor_norm_squared": "15261099421261963803917/164476949291533774088",
+      "trace_G_fourth": "24549935432883840807917/657907797166135096352",
+      "matched_entropy_fourth_coefficient": "15261099421261963803917/7894893565993621156224"
+    }
+  ],
+  "scalar_product_calibration": {
+    "log_second_moment_jet": "91*s**6/45 - 2*s**5/3 + s**4/6",
+    "affinity_fourth_coefficient": "-1/48",
+    "entropy_fourth_coefficient": "1/12",
+    "sharp_full_record_scale": "m*s_m^4",
+    "separation_example": "s_m=m^(-1/3): TV to matched Gaussian -> 0, TV to white noise -> 1"
+  },
+  "signed_replica_guard": {
+    "base_graph": "three-spin path, tanh K=1/2",
+    "s": "1/4",
+    "H": [
+      [
+        "254/407",
+        "8/37",
+        "32/407"
+      ],
+      [
+        "8/37",
+        "22/37",
+        "8/37"
+      ],
+      [
+        "32/407",
+        "8/37",
+        "254/407"
+      ]
+    ],
+    "new_endpoint_bond": "-2/407",
+    "positive_path_bond_shift": "-1/74",
+    "consequence": "The auxiliary replica weight is frustrated. DSS signed-field theorems do not apply to its signed bonds."
+  },
+  "scope": "Finite coefficient and algebra checks. Fixed-volume Taylor expansion is not a uniform critical remainder. Product-family total-variation thresholds and selected-lattice estimates rest on the written proofs. No positive critical defect, full posterior theorem, independent-agent or formal certification.",
+  "proof_sha256": "1763750a81e340bdc159bdfa925ea712ffacad4cb9f5e857ca26eaac7599fec8",
+  "script_sha256": "943b4b5dfa3c05bba93e8996ee999ebb6664b513a5f52ed6bf9b10ce2d179f27"
+}

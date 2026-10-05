@@ -1,0 +1,64 @@
+{
+  "research_date": "2026-10-05",
+  "starting_main": "4cffd84ce257e7b52c2e602d66e2faf26842be87",
+  "obligation": "O3",
+  "primary_inputs": [
+    {
+      "title": "Mutual Information and Minimum Mean-square Error in Gaussian Channels",
+      "authors": "Guo, Shamai, Verdu",
+      "url": "https://arxiv.org/html/cs/0412108v1",
+      "locator": "Section II-B, Theorem 2, equation (22); Section II-C incremental proof",
+      "used": "Established vector I-MMSE for finite-power input. Covariance matching and orthogonal-projection algebra give the trace nonlinear-excess interpretation.",
+      "not_used": "No claim of a new I-MMSE principle, critical-model response or source posterior sufficiency."
+    },
+    {
+      "title": "Marginal triviality of the scaling limits of critical 4D Ising and phi4 models",
+      "authors": "Aizenman, Duminil-Copin",
+      "url": "https://arxiv.org/html/1912.07973v4",
+      "locator": "Section 3.2 equation (3.11); Section 5.1 MMS; Theorem 5.6 equation (5.24)",
+      "used": "Finite four-Ursell/current identity in each pairing, and the d>2 sliding-scale susceptibility estimate at beta<=beta_c. Repeated spin labels also follow directly from sigma_i^2=1 and GKS.",
+      "not_used": "The dimension-four Gaussian limiting theorem, disputed cumulant coupling monotonicity or a three-dimensional critical exponent."
+    },
+    {
+      "title": "New lower bounds for the (near) critical Ising and phi4 models two-point functions",
+      "authors": "Duminil-Copin, Panis",
+      "url": "https://arxiv.org/html/2404.05700v2",
+      "locator": "Theorem 1.8 and the MMS consequences in introduction footnote 1",
+      "used": "Critical bubble divergence combined with the already checked selector yields unbounded all-inner-scale sequences for fixed a<3/2.",
+      "not_used": "A strict rho>3/2 statement or regular variation of the actual susceptibility."
+    },
+    {
+      "title": "A New Correlation Inequality for Ising models with external fields",
+      "authors": "Ding, Song, Sun",
+      "url": "https://arxiv.org/html/2107.09243v3",
+      "locator": "Section 1 model definition, Theorem 1.1 and Corollary 1.3 (1.4)",
+      "used": "Hypothesis audit only in Section 6: arbitrary signed fields do not permit negative pair couplings. The source-norm dependency retains its previously checked legitimate use.",
+      "not_used": "No application to the frustrated covariance-matched replica weight."
+    }
+  ],
+  "internal_dependencies": [
+    {
+      "path": "work/defect-norm-spatial-converse.md",
+      "sections": "1--2",
+      "used": "Absolute four-defect norm and translation-cover comparison of any two fixed positive source shapes. The full posterior and HS theorem in that note is not needed."
+    },
+    {
+      "path": "work/cubic-spatial-threshold.md",
+      "sections": "2 and 5",
+      "used": "MMS covariance envelope with actual diagonal cells and the two-power selected-scale construction."
+    },
+    {
+      "path": "work/quintic-rooted-spatial-control.md",
+      "sections": "3--4",
+      "used": "The four-position MST matching argument is reconstructed for the unsmeared four-cumulant kernel. No six-cumulant or quintic posterior theorem is imported."
+    },
+    {
+      "path": "work/source-averaged-current-transfer.md",
+      "sections": "1--4",
+      "used": "Definition of the still-unresolved A<=2 delta target and the finite exploratory current oracle only. Not a proof dependency of the matched-reference formulas."
+    }
+  ],
+  "new_deductions": "Exact finite covariance-matched replica integral; fixed-law fourth entropy/chi-square coefficients; finite Schatten-four tensor bound and selected critical coefficient budget; product-family full-record TV threshold and signed-replica guard.",
+  "exclusions": "The fixed-law Taylor remainder is not uniform in volume. No fixed-strength critical Gaussian approximation, marked posterior theorem, factor-two current comparison, nonzero critical fourth defect or completed CFT obligation is asserted. Existing mathematical files and the old unit remain unchanged.",
+  "verification": "Exact independent replica coefficients through degree five, Gaussian Hermite integrals, repeated labels and source marginals, MST matching, closed product integral and frustrated coupling. Exploratory floating searches are separated from certificates. No independent-agent, formal or literature-priority certification."
+}
