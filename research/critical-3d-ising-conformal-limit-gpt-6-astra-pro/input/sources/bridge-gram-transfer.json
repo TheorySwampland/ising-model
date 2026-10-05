@@ -1,0 +1,48 @@
+{
+  "research_date": "2026-10-06",
+  "baseline": "74ee3df7713d74b12f6b8818363c2d2f4a9cf247",
+  "obligation": "O3",
+  "primary_inputs": [
+    {
+      "title": "Marginal triviality of the scaling limits of critical 4D Ising and phi4 models",
+      "authors": [
+        "Michael Aizenman",
+        "Hugo Duminil-Copin"
+      ],
+      "url": "https://arxiv.org/html/1912.07973v4",
+      "locator": "Sections 3.1-3.2 and Appendix A.1",
+      "used": "Finite current weights, switching, source-average normalization and component factorization only.",
+      "not_used": "No 4D triviality, critical exponent, continuum limit, or disputed CJN coupling monotonicity."
+    }
+  ],
+  "internal_inputs": [
+    {
+      "proof": "work/source-averaged-current-transfer.md",
+      "checker": "checks/check_source_averaged_current_transfer.py",
+      "checker_git_blob": "6d877752ca03dfa8ca0bf69f68541e96d67a4b2c",
+      "scope": "Full marked component measure from exact induced partitions; independent all-multiplicity current oracle."
+    },
+    {
+      "proof": "work/articulation-current-transfer.md",
+      "proof_git_blob": "87d60fff72153a4f705e6e2f2ad7798448585379",
+      "checker": "checks/check_articulation_current_transfer.py",
+      "checker_git_blob": "5aee1a0e77472a7241a285a6eb3fde622d5d24bd",
+      "certificate_sha256": "1af29a97160bca2ea94383b89f72b7cc23e625f7f3681d14f9b69b5dc2c4e1c6",
+      "scope": "Root polynomial reconstructed in the new proof; cube Gram and diagonal margins inherited from the 7005-integer certificate, rerun here."
+    },
+    {
+      "proof": "work/two-port-contact-closure.md",
+      "scope": "The path contact formula is independently reconstructed; no all-graph h<=g input."
+    }
+  ],
+  "hypothesis_boundary": "The rooted Gram condition is not proved for arbitrary ferromagnets. Arbitrary looped components may be joined only after their actual specified root/source profiles satisfy it. The cubic derivative conjecture is not imported.",
+  "novelty_boundary": "New project deductions are the bridge square completion and its root-load/root-transport closure. The cube certificate, finite switching and path first-failure argument are inherited and not credited anew.",
+  "not_claimed": [
+    "all-graph edge monotonicity",
+    "all-graph A<=2delta",
+    "closure under re-rooted arbitrary block trees",
+    "positive critical fourth defect",
+    "any original CFT completion",
+    "independent-agent or formal verification"
+  ]
+}
