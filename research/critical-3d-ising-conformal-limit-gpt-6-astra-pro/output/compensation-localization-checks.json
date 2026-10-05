@@ -1,0 +1,905 @@
+{
+  "all_exact_checks_passed": true,
+  "arithmetic": "Exact rational induced partitions, pinned spin sums, positive insertion polynomials and untruncated five-state current oracle.",
+  "counts": {
+    "buffer_boundary_certificates": 43,
+    "exterior_partition_ratio_bounds": 861,
+    "exterior_uniform_interval_checks": 129,
+    "independent_current_oracles": 7,
+    "insertion_polynomial_evaluations": 525,
+    "insertion_polynomials": 24,
+    "ladder_unbounded_ratio_checks": 8,
+    "local_deletion_observable_checks": 48,
+    "models": 12,
+    "pinned_spin_configurations": 18278,
+    "positive_weighted_pair_checks": 9600,
+    "row_marginal_identities": 715,
+    "sequential_positive_weight_checks": 8603,
+    "weighted_tail_certificates": 720
+  },
+  "models": [
+    {
+      "name": "path5-1/4",
+      "vertices": 5,
+      "delta": "1159/1690",
+      "compensation": "243/13520",
+      "examples": [
+        {
+          "inner_domain_mask": 31,
+          "buffer_mask": 14,
+          "bounds": {
+            "augmented": [
+              "1855695825/2835349504",
+              "503899/692224"
+            ],
+            "physical": [
+              "220303/346112",
+              "61553/86528"
+            ],
+            "compensation": [
+              "11475/692224",
+              "63293/692224"
+            ]
+          },
+          "values": {
+            "augmented": "1903/2704",
+            "physical": "1159/1690",
+            "compensation": "243/13520"
+          },
+          "escape_upper": "1993/53248"
+        },
+        {
+          "inner_domain_mask": 31,
+          "buffer_mask": 31,
+          "bounds": {
+            "augmented": [
+              "1903/2704",
+              "1903/2704"
+            ],
+            "physical": [
+              "1159/1690",
+              "1159/1690"
+            ],
+            "compensation": [
+              "243/13520",
+              "243/13520"
+            ]
+          },
+          "values": {
+            "augmented": "1903/2704",
+            "physical": "1159/1690",
+            "compensation": "243/13520"
+          },
+          "escape_upper": "0"
+        }
+      ]
+    },
+    {
+      "name": "cycle6-1/4",
+      "vertices": 6,
+      "delta": "53242601/67223601",
+      "compensation": "14775670429000/1128375637237809",
+      "examples": [
+        {
+          "inner_domain_mask": 31,
+          "buffer_mask": 12,
+          "bounds": {
+            "augmented": [
+              "1304480000/1976780521",
+              "113783481856283769/132659495141638144"
+            ],
+            "physical": [
+              "57749397/91056128",
+              "73787/89787"
+            ],
+            "compensation": [
+              "19236125/2942140416",
+              "809761926991/4048446507008"
+            ]
+          },
+          "values": {
+            "augmented": "11215734622689/13930563422689",
+            "physical": "53242601/67223601",
+            "compensation": "14775670429000/1128375637237809"
+          },
+          "escape_upper": "4061/44461"
+        },
+        {
+          "inner_domain_mask": 31,
+          "buffer_mask": 14,
+          "bounds": {
+            "augmented": [
+              "1359595625/1976780521",
+              "28810411851950590489/33960830756259364864"
+            ],
+            "physical": [
+              "967938277/1456898048",
+              "72787/89787"
+            ],
+            "compensation": [
+              "327014125/47074246656",
+              "10331133498431/64775144112128"
+            ]
+          },
+          "values": {
+            "augmented": "11215734622689/13930563422689",
+            "physical": "53242601/67223601",
+            "compensation": "14775670429000/1128375637237809"
+          },
+          "escape_upper": "3136/44461"
+        },
+        {
+          "inner_domain_mask": 62,
+          "buffer_mask": 12,
+          "bounds": {
+            "augmented": [
+              "1304480000/1976780521",
+              "113783481856283769/132659495141638144"
+            ],
+            "physical": [
+              "57749397/91056128",
+              "73787/89787"
+            ],
+            "compensation": [
+              "19236125/2942140416",
+              "809761926991/4048446507008"
+            ]
+          },
+          "values": {
+            "augmented": "11215734622689/13930563422689",
+            "physical": "53242601/67223601",
+            "compensation": "14775670429000/1128375637237809"
+          },
+          "escape_upper": "4061/44461"
+        }
+      ]
+    },
+    {
+      "name": "star5-1/4",
+      "vertices": 5,
+      "delta": "209/294",
+      "compensation": "5/2352",
+      "examples": [
+        {
+          "inner_domain_mask": 15,
+          "buffer_mask": 6,
+          "bounds": {
+            "augmented": [
+              "425/784",
+              "73/98"
+            ],
+            "physical": [
+              "26/49",
+              "73/98"
+            ],
+            "compensation": [
+              "0",
+              "3/14"
+            ]
+          },
+          "values": {
+            "augmented": "559/784",
+            "physical": "209/294",
+            "compensation": "5/2352"
+          },
+          "escape_upper": "3/28"
+        },
+        {
+          "inner_domain_mask": 15,
+          "buffer_mask": 14,
+          "bounds": {
+            "augmented": [
+              "425/784",
+              "73/98"
+            ],
+            "physical": [
+              "26/49",
+              "73/98"
+            ],
+            "compensation": [
+              "0",
+              "3/14"
+            ]
+          },
+          "values": {
+            "augmented": "559/784",
+            "physical": "209/294",
+            "compensation": "5/2352"
+          },
+          "escape_upper": "3/28"
+        },
+        {
+          "inner_domain_mask": 31,
+          "buffer_mask": 6,
+          "bounds": {
+            "augmented": [
+              "425/784",
+              "73/98"
+            ],
+            "physical": [
+              "26/49",
+              "73/98"
+            ],
+            "compensation": [
+              "0",
+              "3/14"
+            ]
+          },
+          "values": {
+            "augmented": "559/784",
+            "physical": "209/294",
+            "compensation": "5/2352"
+          },
+          "escape_upper": "3/28"
+        }
+      ]
+    },
+    {
+      "name": "path5-1/2",
+      "vertices": 5,
+      "delta": "241/294",
+      "compensation": "25/588",
+      "examples": [
+        {
+          "inner_domain_mask": 31,
+          "buffer_mask": 14,
+          "bounds": {
+            "augmented": [
+              "101169/200704",
+              "2857/3136"
+            ],
+            "physical": [
+              "83/196",
+              "1385/1568"
+            ],
+            "compensation": [
+              "87/3136",
+              "1529/3136"
+            ]
+          },
+          "values": {
+            "augmented": "169/196",
+            "physical": "241/294",
+            "compensation": "25/588"
+          },
+          "escape_upper": "103/448"
+        },
+        {
+          "inner_domain_mask": 31,
+          "buffer_mask": 31,
+          "bounds": {
+            "augmented": [
+              "169/196",
+              "169/196"
+            ],
+            "physical": [
+              "241/294",
+              "241/294"
+            ],
+            "compensation": [
+              "25/588",
+              "25/588"
+            ]
+          },
+          "values": {
+            "augmented": "169/196",
+            "physical": "241/294",
+            "compensation": "25/588"
+          },
+          "escape_upper": "0"
+        }
+      ]
+    },
+    {
+      "name": "cycle6-1/2",
+      "vertices": 6,
+      "delta": "187969/212521",
+      "compensation": "28584936/897901225",
+      "examples": [
+        {
+          "inner_domain_mask": 31,
+          "buffer_mask": 12,
+          "bounds": {
+            "augmented": [
+              "1245456/4515625",
+              "1"
+            ],
+            "physical": [
+              "41017/833000",
+              "14761/15625"
+            ],
+            "compensation": [
+              "89127/24500000",
+              "1617935779/1770125000"
+            ]
+          },
+          "values": {
+            "augmented": "822753961/897901225",
+            "physical": "187969/212521",
+            "compensation": "28584936/897901225"
+          },
+          "escape_upper": "937/2125"
+        },
+        {
+          "inner_domain_mask": 31,
+          "buffer_mask": 14,
+          "bounds": {
+            "augmented": [
+              "1590921/4515625",
+              "1"
+            ],
+            "physical": [
+              "586501/3332000",
+              "2909/3125"
+            ],
+            "compensation": [
+              "89127/19600000",
+              "1101808979/1416100000"
+            ]
+          },
+          "values": {
+            "augmented": "822753961/897901225",
+            "physical": "187969/212521",
+            "compensation": "28584936/897901225"
+          },
+          "escape_upper": "784/2125"
+        },
+        {
+          "inner_domain_mask": 62,
+          "buffer_mask": 12,
+          "bounds": {
+            "augmented": [
+              "1245456/4515625",
+              "1"
+            ],
+            "physical": [
+              "41017/833000",
+              "14761/15625"
+            ],
+            "compensation": [
+              "89127/24500000",
+              "1617935779/1770125000"
+            ]
+          },
+          "values": {
+            "augmented": "822753961/897901225",
+            "physical": "187969/212521",
+            "compensation": "28584936/897901225"
+          },
+          "escape_upper": "937/2125"
+        }
+      ]
+    },
+    {
+      "name": "star5-1/2",
+      "vertices": 5,
+      "delta": "19/24",
+      "compensation": "1/48",
+      "examples": [
+        {
+          "inner_domain_mask": 15,
+          "buffer_mask": 6,
+          "bounds": {
+            "augmented": [
+              "17/64",
+              "7/8"
+            ],
+            "physical": [
+              "1/8",
+              "7/8"
+            ],
+            "compensation": [
+              "0",
+              "3/4"
+            ]
+          },
+          "values": {
+            "augmented": "13/16",
+            "physical": "19/24",
+            "compensation": "1/48"
+          },
+          "escape_upper": "3/8"
+        },
+        {
+          "inner_domain_mask": 15,
+          "buffer_mask": 14,
+          "bounds": {
+            "augmented": [
+              "17/64",
+              "7/8"
+            ],
+            "physical": [
+              "1/8",
+              "7/8"
+            ],
+            "compensation": [
+              "0",
+              "3/4"
+            ]
+          },
+          "values": {
+            "augmented": "13/16",
+            "physical": "19/24",
+            "compensation": "1/48"
+          },
+          "escape_upper": "3/8"
+        },
+        {
+          "inner_domain_mask": 31,
+          "buffer_mask": 6,
+          "bounds": {
+            "augmented": [
+              "17/64",
+              "7/8"
+            ],
+            "physical": [
+              "1/8",
+              "7/8"
+            ],
+            "compensation": [
+              "0",
+              "3/4"
+            ]
+          },
+          "values": {
+            "augmented": "13/16",
+            "physical": "19/24",
+            "compensation": "1/48"
+          },
+          "escape_upper": "3/8"
+        }
+      ]
+    },
+    {
+      "name": "path5-3/4",
+      "vertices": 5,
+      "delta": "967/1050",
+      "compensation": "121/2800",
+      "examples": [
+        {
+          "inner_domain_mask": 31,
+          "buffer_mask": 14,
+          "bounds": {
+            "augmented": [
+              "28680631/251658240",
+              "60901/61440"
+            ],
+            "physical": [
+              "0",
+              "37651/38400"
+            ],
+            "compensation": [
+              "1099/102400",
+              "1"
+            ]
+          },
+          "values": {
+            "augmented": "1157/1200",
+            "physical": "967/1050",
+            "compensation": "121/2800"
+          },
+          "escape_upper": "2661/4096"
+        },
+        {
+          "inner_domain_mask": 31,
+          "buffer_mask": 31,
+          "bounds": {
+            "augmented": [
+              "1157/1200",
+              "1157/1200"
+            ],
+            "physical": [
+              "967/1050",
+              "967/1050"
+            ],
+            "compensation": [
+              "121/2800",
+              "121/2800"
+            ]
+          },
+          "values": {
+            "augmented": "1157/1200",
+            "physical": "967/1050",
+            "compensation": "121/2800"
+          },
+          "escape_upper": "0"
+        }
+      ]
+    },
+    {
+      "name": "cycle6-3/4",
+      "vertices": 6,
+      "delta": "1568757089/1624170601",
+      "compensation": "936418381314696/37811706697905625",
+      "examples": [
+        {
+          "inner_domain_mask": 31,
+          "buffer_mask": 12,
+          "bounds": {
+            "augmented": [
+              "17137223936/945260340025",
+              "1"
+            ],
+            "physical": [
+              "0",
+              "8279321/8323225"
+            ],
+            "compensation": [
+              "3034277127/4363766988800",
+              "1"
+            ]
+          },
+          "values": {
+            "augmented": "37458063886415321/37811706697905625",
+            "physical": "1568757089/1624170601",
+            "compensation": "936418381314696/37811706697905625"
+          },
+          "escape_upper": "836613/972245"
+        },
+        {
+          "inner_domain_mask": 31,
+          "buffer_mask": 14,
+          "bounds": {
+            "augmented": [
+              "31779158201/945260340025",
+              "1"
+            ],
+            "physical": [
+              "0",
+              "330185/332929"
+            ],
+            "compensation": [
+              "3034277127/2792810872832",
+              "1"
+            ]
+          },
+          "values": {
+            "augmented": "37458063886415321/37811706697905625",
+            "physical": "1568757089/1624170601",
+            "compensation": "936418381314696/37811706697905625"
+          },
+          "escape_upper": "788544/972245"
+        },
+        {
+          "inner_domain_mask": 62,
+          "buffer_mask": 12,
+          "bounds": {
+            "augmented": [
+              "17137223936/945260340025",
+              "1"
+            ],
+            "physical": [
+              "0",
+              "8279321/8323225"
+            ],
+            "compensation": [
+              "3034277127/4363766988800",
+              "1"
+            ]
+          },
+          "values": {
+            "augmented": "37458063886415321/37811706697905625",
+            "physical": "1568757089/1624170601",
+            "compensation": "936418381314696/37811706697905625"
+          },
+          "escape_upper": "836613/972245"
+        }
+      ]
+    },
+    {
+      "name": "star5-3/4",
+      "vertices": 5,
+      "delta": "1507/1682",
+      "compensation": "567/13456",
+      "examples": [
+        {
+          "inner_domain_mask": 15,
+          "buffer_mask": 6,
+          "bounds": {
+            "augmented": [
+              "833/13456",
+              "1633/1682"
+            ],
+            "physical": [
+              "0",
+              "1633/1682"
+            ],
+            "compensation": [
+              "0",
+              "1"
+            ]
+          },
+          "values": {
+            "augmented": "12623/13456",
+            "physical": "1507/1682",
+            "compensation": "567/13456"
+          },
+          "escape_upper": "81/116"
+        },
+        {
+          "inner_domain_mask": 15,
+          "buffer_mask": 14,
+          "bounds": {
+            "augmented": [
+              "833/13456",
+              "1633/1682"
+            ],
+            "physical": [
+              "0",
+              "1633/1682"
+            ],
+            "compensation": [
+              "0",
+              "1"
+            ]
+          },
+          "values": {
+            "augmented": "12623/13456",
+            "physical": "1507/1682",
+            "compensation": "567/13456"
+          },
+          "escape_upper": "81/116"
+        },
+        {
+          "inner_domain_mask": 31,
+          "buffer_mask": 6,
+          "bounds": {
+            "augmented": [
+              "833/13456",
+              "1633/1682"
+            ],
+            "physical": [
+              "0",
+              "1633/1682"
+            ],
+            "compensation": [
+              "0",
+              "1"
+            ]
+          },
+          "values": {
+            "augmented": "12623/13456",
+            "physical": "1507/1682",
+            "compensation": "567/13456"
+          },
+          "escape_upper": "81/116"
+        }
+      ]
+    },
+    {
+      "name": "overlapping-loops",
+      "vertices": 6,
+      "delta": "671911769/769452121",
+      "compensation": "237379630316622592/7675296929664390625",
+      "examples": [
+        {
+          "inner_domain_mask": 63,
+          "buffer_mask": 6,
+          "bounds": {
+            "augmented": [
+              "6482733332209664/35396663487393425",
+              "11713256124531313/12280475087463025"
+            ],
+            "physical": [
+              "0",
+              "723372121/769452121"
+            ],
+            "compensation": [
+              "168218989068288/12280475087463025",
+              "1"
+            ]
+          },
+          "values": {
+            "augmented": "6939710024713013217/7675296929664390625",
+            "physical": "671911769/769452121",
+            "compensation": "237379630316622592/7675296929664390625"
+          },
+          "escape_upper": "404237359/775721135"
+        },
+        {
+          "inner_domain_mask": 63,
+          "buffer_mask": 63,
+          "bounds": {
+            "augmented": [
+              "6939710024713013217/7675296929664390625",
+              "6939710024713013217/7675296929664390625"
+            ],
+            "physical": [
+              "671911769/769452121",
+              "671911769/769452121"
+            ],
+            "compensation": [
+              "237379630316622592/7675296929664390625",
+              "237379630316622592/7675296929664390625"
+            ]
+          },
+          "values": {
+            "augmented": "6939710024713013217/7675296929664390625",
+            "physical": "671911769/769452121",
+            "compensation": "237379630316622592/7675296929664390625"
+          },
+          "escape_upper": "0"
+        }
+      ]
+    },
+    {
+      "name": "cube-eight",
+      "vertices": 8,
+      "delta": "51/64",
+      "compensation": "132414152064493/3486784401000000",
+      "examples": [
+        {
+          "inner_domain_mask": 254,
+          "buffer_mask": 136,
+          "bounds": {
+            "augmented": [
+              "558904673/3616751250",
+              "1"
+            ],
+            "physical": [
+              "0",
+              "299/324"
+            ],
+            "compensation": [
+              "0",
+              "1"
+            ]
+          },
+          "values": {
+            "augmented": "363868183951421/435848050125000",
+            "physical": "51/64",
+            "compensation": "132414152064493/3486784401000000"
+          },
+          "escape_upper": "22868/42525"
+        },
+        {
+          "inner_domain_mask": 254,
+          "buffer_mask": 232,
+          "bounds": {
+            "augmented": [
+              "106697/551250",
+              "1"
+            ],
+            "physical": [
+              "0",
+              "91/100"
+            ],
+            "compensation": [
+              "0",
+              "1"
+            ]
+          },
+          "values": {
+            "augmented": "363868183951421/435848050125000",
+            "physical": "51/64",
+            "compensation": "132414152064493/3486784401000000"
+          },
+          "escape_upper": "256/525"
+        },
+        {
+          "inner_domain_mask": 255,
+          "buffer_mask": 136,
+          "bounds": {
+            "augmented": [
+              "1508942736833/5380840125000",
+              "1181879/1312200"
+            ],
+            "physical": [
+              "1476827/13122000",
+              "256631/291600"
+            ],
+            "compensation": [
+              "54079/2624400",
+              "1149107/1458000"
+            ]
+          },
+          "values": {
+            "augmented": "363868183951421/435848050125000",
+            "physical": "51/64",
+            "compensation": "132414152064493/3486784401000000"
+          },
+          "escape_upper": "629473/1640250"
+        }
+      ]
+    },
+    {
+      "name": "independent4",
+      "vertices": 4,
+      "delta": "1/4",
+      "compensation": "0",
+      "examples": [
+        {
+          "inner_domain_mask": 15,
+          "buffer_mask": 15,
+          "bounds": {
+            "augmented": [
+              "1/4",
+              "1/4"
+            ],
+            "physical": [
+              "1/4",
+              "1/4"
+            ],
+            "compensation": [
+              "0",
+              "0"
+            ]
+          },
+          "values": {
+            "augmented": "1/4",
+            "physical": "1/4",
+            "compensation": "0"
+          },
+          "escape_upper": "0"
+        }
+      ]
+    }
+  ],
+  "negative_controls": {
+    "tail_omission": {
+      "true_delta": "179/242",
+      "augmented": "35/44",
+      "retained_compensation": "9/968",
+      "false_delta_after_tail_omission": "761/968"
+    },
+    "centered_plus_denominator": {
+      "raw_second": "1",
+      "central_variance": "9/25",
+      "false_single_cluster_lower_mass": "1",
+      "actual_single_cluster_mass": "9/16"
+    }
+  },
+  "ladder_pointwise_ratio_checks": [
+    {
+      "rungs": 2,
+      "edge_tanh": "1/4",
+      "ratio": "66049/57600",
+      "lower": "256/225"
+    },
+    {
+      "rungs": 2,
+      "edge_tanh": "1/2",
+      "ratio": "289/144",
+      "lower": "16/9"
+    },
+    {
+      "rungs": 3,
+      "edge_tanh": "1/4",
+      "ratio": "17048641/13824000",
+      "lower": "4096/3375"
+    },
+    {
+      "rungs": 3,
+      "edge_tanh": "1/2",
+      "ratio": "5329/1728",
+      "lower": "64/27"
+    },
+    {
+      "rungs": 4,
+      "edge_tanh": "1/4",
+      "ratio": "1100182561/829440000",
+      "lower": "65536/50625"
+    },
+    {
+      "rungs": 4,
+      "edge_tanh": "1/2",
+      "ratio": "24649/5184",
+      "lower": "256/81"
+    },
+    {
+      "rungs": 5,
+      "edge_tanh": "1/4",
+      "ratio": "1135953087721/796262400000",
+      "lower": "1048576/759375"
+    },
+    {
+      "rungs": 5,
+      "edge_tanh": "1/2",
+      "ratio": "1825201/248832",
+      "lower": "1024/243"
+    }
+  ],
+  "scope": "Finite identities, interval containment, tail inequalities and regression guards. No critical radius rate, general fixed-factor comparison, independent-agent or formal certification.",
+  "proof_sha256": "5ce34d857413555b8c48400ff7bccca25c1d92239fc8576963108127ccaf39ff",
+  "script_sha256": "26a561d16878b84fb80398e08032bea6b65a72265d59247bbe047f13b97319b7"
+}

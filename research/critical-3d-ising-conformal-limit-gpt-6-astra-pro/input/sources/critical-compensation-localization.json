@@ -1,0 +1,80 @@
+{
+  "research_date": "2026-10-05",
+  "starting_main": "b1dc007ec7b05d9265eae84f8639e8364dd5ec91",
+  "obligation": "O3",
+  "source_scope": "Finite induced-partition identities, weighted localization and exact fixed-source critical passage; no scale-uniform positive fourth defect.",
+  "primary_inputs": [
+    {
+      "title": "Marginal triviality of the scaling limits of critical 4D Ising and phi4 models",
+      "authors": "Aizenman, Duminil-Copin",
+      "url": "https://arxiv.org/html/1912.07973v4",
+      "locators": [
+        "Section 3.1 (3.11)",
+        "Appendix A.1 Lemma A.1 (A.1), first equality of (A.7)"
+      ],
+      "used": "Only finite source-meeting/current-switching and deleted-cluster factorization, followed by same-positive-source averaging. All repeated endpoints retained.",
+      "not_used": "No four-dimensional limit, higher visitation lemma, current FKG or CJN cumulant monotonicity."
+    },
+    {
+      "title": "Random Currents and Continuity of Ising Model's Spontaneous Magnetization",
+      "authors": "Aizenman, Duminil-Copin, Sidoravicius",
+      "url": "https://arxiv.org/html/1311.1937v3",
+      "locators": [
+        "Proposition 1.1: free long-range order is bounded by spontaneous magnetization",
+        "Corollaries 1.4 and 1.5",
+        "Theorem 2.3",
+        "Theorem 3.1 and (3.1)-(3.3)"
+      ],
+      "used": "Critical spin uniqueness and nonpercolation of FREE times PLUS sourceless double current at zero long-range order. Equality of local free/plus laws and bounded finite-path tilts reconstruct the fixed sourced-current statement.",
+      "not_used": "No uniform escape probability at growing source separation, no moment of cluster radius, no implicit replacement of free-plus by arbitrary sourced laws."
+    },
+    {
+      "title": "Spatial mixing and the random-cluster dynamics on lattices",
+      "authors": "Gheissari, Sinclair",
+      "url": "https://arxiv.org/html/2207.11195v2",
+      "locators": [
+        "Section 2.1.1: boundary partitions, free/wired extrema and stochastic order",
+        "Section 2.4.2: monotone coupling"
+      ],
+      "used": "Finite FK boundary/domain comparison only. Its extension to nonuniform edge probabilities is the same coordinatewise monotone conditional-kernel argument.",
+      "not_used": "No weak/strong spatial mixing, off-critical decay or dynamics estimate at beta_c."
+    },
+    {
+      "title": "A General Coupling for Ising Models and Beyond",
+      "authors": "Hansen, Jiang, Klausen",
+      "url": "https://arxiv.org/html/2506.10765v1",
+      "locators": [
+        "Appendix B, Proposition B.1 with A empty"
+      ],
+      "used": "Ordinary Edwards-Sokal coloring at q=2, used to compare even products under coarsening of boundary partitions. The parity-even event is derived in the proof.",
+      "not_used": "No parity-contact lower bound or new general coupling conjecture."
+    }
+  ],
+  "project_inputs": [
+    {
+      "path": "work/source-averaged-current-transfer.md",
+      "sections": "1-2",
+      "scope": "The exact component recursion and finite compensation are inherited, not renamed as new."
+    },
+    {
+      "path": "work/critical-rooted-exhaustion.md",
+      "sections": "1-4",
+      "scope": "Fixed-source local parity passage and finite rooted total-variation limit were read and reconstructed; no independent review of the whole archive."
+    },
+    {
+      "path": "work/wired-source-brackets.md",
+      "sections": "1-5",
+      "scope": "An earlier finite FK/parity fourth-defect certificate already exists. The new partitions-only intervals additionally bound A and its positive correction."
+    },
+    {
+      "path": "work/collective-loop-compensation.md",
+      "scope": "Preserve the failure of a factor approaching one with t_max; no disproof of factor two is inferred."
+    }
+  ],
+  "new_deductions": [
+    "Weighted disjoint-pair marginal domination and escape-tail localization.",
+    "Local deletion insertion polynomial and free/wired partition ratio bounds.",
+    "Three finite exterior-uniform intervals and total-variation convergence of the unbounded critical compensation."
+  ],
+  "verification_boundary": "General results use the written derivation and cited inputs; rational finite checks are not a critical theorem or independent/formal certification."
+}
