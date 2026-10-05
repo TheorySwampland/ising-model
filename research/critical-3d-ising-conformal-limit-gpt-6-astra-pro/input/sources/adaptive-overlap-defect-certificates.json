@@ -1,0 +1,42 @@
+{
+  "research_date": "2026-10-06",
+  "baseline": "4719eb8ed87f5b659ff64879ea0dd9954db40641",
+  "obligation": "O3",
+  "primary_inputs": [
+    {
+      "name": "Finite zero-field GKS inequalities and finite FKG lattice theorem",
+      "scope": "Even spin correlations and nonnegative-source induced-domain variances increase under ferromagnetic graph inclusion. Positive log-supermodular laws are associated and remain so under coordinate conditioning.",
+      "application_reconstructed_in": "work/adaptive-overlap-defect-certificates.md, Section 1",
+      "excluded": "No fourth-cumulant coupling monotonicity, mixed-field Loewner order or critical exponent is used."
+    },
+    {
+      "name": "Diederik van Engelenburg, Lorca Heeney, Marcin Lis, Double cluster swapping for spin models: Pfaffian relations and sharpness",
+      "arxiv": "2609.01362v1",
+      "version_date": "2026-09-01",
+      "url": "https://arxiv.org/html/2609.01362v1",
+      "locator": "Sections 3.2--3.4; Ising specialization (18)--(20), Proposition 6 and Corollary 7",
+      "use": "Primary-source context for Ginibre rotation and overlap FKG. The finite Ising specialization is proved directly in the new note. This paper credits the Ising FKG input to its reference [8], Proposition 3.1.",
+      "not_imported": "No infinite-volume conditional-domain factorization, finite-size non-Gaussianity rate, phase-transition sharpness theorem or Pfaffian consequence."
+    }
+  ],
+  "project_prior_read": [
+    {
+      "path": "work/quadratic-overlap-information.md",
+      "sha": "c871c5ce2c1fad35594da3a183845e7dc99a850b",
+      "distinction": "Previous overlap information and fourth-defect comparisons, not an input here. Basic replica information identities are not claimed new."
+    },
+    {
+      "path": "work/source-martingale-deletion-coupling.md",
+      "sha": "377d35521ea3b7f9668b34fc659a8288b13ae605",
+      "distinction": "Previous positive-source martingale couples original and vertex-deleted FK models; this batch instead reveals coordinates of two original replicas."
+    },
+    {
+      "path": "work/star-overlap-information.md",
+      "sha": "0ba792d444ec22afdca15da82a79b35009ab9435",
+      "distinction": "Earlier even-overlap information estimates on stars and attached blocks. New exact star is only a calibration of the adaptive lower certificate."
+    }
+  ],
+  "new_deductions": "Coordinate-revelation conditional covariance gives an increasing lower-certificate hierarchy for the original fourth defect. Bounded adaptive reveal trees have positive exact increments and uniform critical finite-energy factors. Walsh expressions use finitely many original spin moments; fixed finite certificates pass through free-box exhaustion.",
+  "proof_boundary": "Nonnegative sources, zero field, actual two independent original Ising replicas. Finite-graph all-vertex saturation is NOT exchanged with infinite-volume conditioning. General coarse overlap statistics and arbitrary source-sign choices are excluded. No independent scale-uniform positive response is obtained.",
+  "novelty_boundary": "Project-level deductions with no literature-priority, independent-agent, formal or full-history certification."
+}

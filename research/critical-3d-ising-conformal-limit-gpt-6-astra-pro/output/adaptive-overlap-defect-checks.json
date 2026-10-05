@@ -1,0 +1,138 @@
+{
+  "adaptive_star": {
+    "best_fixed_three": "4497187/9533440",
+    "delta": "115/196",
+    "explicit_adaptive_three": "18059371/38133760",
+    "gain": "531/286720",
+    "global_optimality_not_claimed": true,
+    "source_only": "403/700",
+    "unseen_center_gap": "27/2450",
+    "variance": "7"
+  },
+  "all_exact_checks_passed": true,
+  "arithmetic": "Integer Gibbs sums, Walsh convolution, independent replica pairs, rational doubled-domain sums and conditional probabilities. No floating signs.",
+  "counts": {
+    "adaptive_leaf_records": 471,
+    "adaptive_trees": 37,
+    "coarsened_observation_guards": 1,
+    "conditional_response_signs": 18745,
+    "finite_energy_intervals": 18745,
+    "finite_models": 12,
+    "fixed_subset_certificates": 406,
+    "fixed_three_site_competitors": 10,
+    "full_overlap_domain_patterns": 406,
+    "history_moment_formulas": 7410,
+    "independent_replica_models": 11,
+    "independent_replica_pairs": 3092,
+    "independent_subset_calibrations": 8,
+    "nested_increment_identities": 1333,
+    "overlap_lattice_squares": 2049,
+    "signed_source_guards": 1,
+    "single_site_guards": 45
+  },
+  "guards": {
+    "parity_only_certificate": "-1/15",
+    "signed_source_delta": "-1/2"
+  },
+  "models": [
+    {
+      "best_single_site": "1",
+      "delta": "1",
+      "name": "single",
+      "source_support_certificate": "1",
+      "variance": "1",
+      "vertices": 1
+    },
+    {
+      "best_single_site": "81/196",
+      "delta": "1/2",
+      "name": "independent",
+      "source_support_certificate": "1/2",
+      "variance": "14",
+      "vertices": 3
+    },
+    {
+      "best_single_site": "9/16",
+      "delta": "5/6",
+      "name": "edge",
+      "source_support_certificate": "5/6",
+      "variance": "3",
+      "vertices": 2
+    },
+    {
+      "best_single_site": "160000/227529",
+      "delta": "2193/2809",
+      "name": "chain-hidden",
+      "source_support_certificate": "2193/2809",
+      "variance": "53/9",
+      "vertices": 3
+    },
+    {
+      "best_single_site": "112550881/137358400",
+      "delta": "157027/171698",
+      "name": "triangle",
+      "source_support_certificate": "157027/171698",
+      "variance": "293/10",
+      "vertices": 3
+    },
+    {
+      "best_single_site": "729/1156",
+      "delta": "1433/1734",
+      "name": "three-leaf-star",
+      "source_support_certificate": "1433/1734",
+      "variance": "51/8",
+      "vertices": 4
+    },
+    {
+      "best_single_site": "16/49",
+      "delta": "115/196",
+      "name": "four-leaf-star",
+      "source_support_certificate": "403/700",
+      "variance": "7",
+      "vertices": 5
+    },
+    {
+      "best_single_site": "52200625/82482724",
+      "delta": "93311/114242",
+      "name": "square",
+      "source_support_certificate": "93311/114242",
+      "variance": "478/19",
+      "vertices": 4
+    },
+    {
+      "best_single_site": "39923636481/48392080324",
+      "delta": "1225325/1367858",
+      "name": "wheatstone",
+      "source_support_certificate": "1225325/1367858",
+      "variance": "1654/133",
+      "vertices": 4
+    },
+    {
+      "best_single_site": "144/529",
+      "delta": "201/529",
+      "name": "disconnected",
+      "source_support_certificate": "201/529",
+      "variance": "23/3",
+      "vertices": 5
+    },
+    {
+      "best_single_site": "25411681/30272004",
+      "delta": "30861/34322",
+      "name": "parallel-edges",
+      "source_support_certificate": "30861/34322",
+      "variance": "262/21",
+      "vertices": 3
+    },
+    {
+      "best_single_site": "137929263660241/314552394140625",
+      "delta": "3734589/5523005",
+      "name": "cube",
+      "source_support_certificate": "3734589/5523005",
+      "variance": "1051/27",
+      "vertices": 8
+    }
+  ],
+  "proof_sha256": "3719e6ed8330687e8ed5ec6801531e15d3c35a24d1d51f8a88fc3b3f66f3c660",
+  "scope": "Finite nonnegative-source monotone/adaptive overlap certificates; fixed finite-history transfer to critical free state. No scale-uniform positive lower bound, infinite full-overlap saturation or independent/formal certification.",
+  "script_sha256": "b3731dae55ec4c56ff4b75e85fc2060c22904a15f4f3eafe3de89c526e51cf6a"
+}
