@@ -1,0 +1,55 @@
+{
+  "research_date": "2026-10-05",
+  "starting_main": "b1dc007ec7b05d9265eae84f8639e8364dd5ec91",
+  "original_obligation": "O3: physical fourth-defect/current-connection comparison",
+  "primary_sources": [
+    {
+      "id": "ADC_FINITE_CURRENT",
+      "url": "https://arxiv.org/html/1912.07973v4",
+      "checked_version": "v4",
+      "locators": [
+        "Section 3.1: current weights and switching",
+        "Section 3.2, equation (3.11): four-point connection",
+        "Appendix A, Lemma A.1: component factorization"
+      ],
+      "used": "Finite current convention and identification of the source-averaged physical fourth defect. The refinement proof sums all edge weights explicitly; no dimension-four limiting theorem is used."
+    }
+  ],
+  "project_inputs": [
+    {
+      "path": "work/source-averaged-current-transfer.md",
+      "scope": "Same positive source, endpoint mixture including repetitions, complete marked component and distinction between A and delta."
+    },
+    {
+      "path": "checks/check_source_averaged_current_transfer.py",
+      "scope": "Two unchanged computational oracles: induced-subset recurrence and independent five-state edge-current enumeration."
+    },
+    {
+      "path": "work/collective-loop-compensation.md",
+      "scope": "Preserved calibration warning only. The new proof does not import a universal reverse factor from its finite tests."
+    }
+  ],
+  "new_deductions": [
+    "All-original-spin marginal and full marked-cluster projection are exactly invariant under independently subdivided paths with fixed effective couplings.",
+    "The increase of augmented collision is an exact weighted inter-cluster edge-contact product; all base loops and source weights remain.",
+    "Fixed-length and all-refinement sharp contact bounds, with a universal strict half bound per original edge.",
+    "Source-free one-terminal attached graphs preserve both physical defect and augmented collision."
+  ],
+  "excluded": [
+    "CJN cumulant coupling monotonicity",
+    "A<=2delta on general graphs",
+    "independence of different vertices in a current cluster",
+    "infinite-current cluster convergence",
+    "positive critical Z3 defect",
+    "fixed-power or unique field limit"
+  ],
+  "verification": "Exact integer/rational finite spin marginals, full subset cluster laws, independent five-state current and Bernoulli-prefix enumerations; logarithms are enclosed with rational positive-series tails. All-size assertions rest on the written derivation. No independent-agent, formal or priority certification.",
+  "screened_not_adopted": {
+    "url": "https://link.springer.com/article/10.1140/epjb/s10051-025-01109-8",
+    "title": "Certified three-dimensional Ising critical exponents from harmonized bootstrap series and interval Monte Carlo",
+    "published": "2026-01-20",
+    "read_scope": "Public abstract and Appendix A; subscription main text and certificate artifacts not independently verified.",
+    "reason": "The displayed exclusion test uses alpha(V_Id)<0 and alpha(V_O)>=0 with V_Id+sum(lambda_O^2 V_O)=0. It is insufficient as written: V_Id=-1, V_O=1, lambda_O^2=1, alpha the identity satisfy both signs and the sum rule exactly. No exponent or lattice-to-CFT conclusion is imported from this record.",
+    "qualification": "This countercheck concerns the displayed criterion, not a disproof of the reported exponent values or a complete audit of the paper."
+  }
+}

@@ -1,0 +1,251 @@
+{
+  "all_exact_checks_passed": true,
+  "arithmetic": "Integer spin enumeration, exact rational induced-subgraph recurrences and independent five-state current/ Bernoulli oracles. All current multiplicities are summed.",
+  "bridge_examples": [
+    {
+      "gamma": "0",
+      "q": "1/4",
+      "subedge_probabilities": [
+        "1/4"
+      ]
+    },
+    {
+      "gamma": "1/25",
+      "q": "1/16",
+      "subedge_probabilities": [
+        "1/4",
+        "1/4"
+      ]
+    },
+    {
+      "gamma": "160/5929",
+      "q": "4/81",
+      "subedge_probabilities": [
+        "1/9",
+        "4/9"
+      ]
+    },
+    {
+      "gamma": "1/49",
+      "q": "1/64",
+      "subedge_probabilities": [
+        "1/4",
+        "1/4",
+        "1/4"
+      ]
+    },
+    {
+      "gamma": "116/2025",
+      "q": "1/16",
+      "subedge_probabilities": [
+        "1/4",
+        "4/9",
+        "9/16"
+      ]
+    },
+    {
+      "gamma": "84736/1590121",
+      "q": "256/6561",
+      "subedge_probabilities": [
+        "4/9",
+        "4/9",
+        "4/9",
+        "4/9"
+      ]
+    },
+    {
+      "gamma": "1571707233/19982932321",
+      "q": "59049/1048576",
+      "subedge_probabilities": [
+        "9/16",
+        "9/16",
+        "9/16",
+        "9/16",
+        "9/16"
+      ]
+    },
+    {
+      "gamma": "177/207025",
+      "q": "1/4096",
+      "subedge_probabilities": [
+        "1/4",
+        "1/4",
+        "1/4",
+        "1/4",
+        "1/4",
+        "1/4"
+      ]
+    }
+  ],
+  "counts": {
+    "certified_logarithmic_bounds": 8,
+    "coarse_edge_state_normalizations": 15,
+    "disjoint_cluster_contact_products": 2452,
+    "exact_bridge_laws": 8,
+    "independent_bernoulli_path_pairs": 5540,
+    "independent_current_oracles": 6,
+    "one_terminal_pruning_checks": 2,
+    "original_spin_probability_equalities": 344,
+    "projected_cluster_probability_equalities": 344,
+    "refined_graphs": 9,
+    "strict_refinement_identities": 9
+  },
+  "models": [
+    {
+      "base_edges": 1,
+      "base_vertices": 2,
+      "collision_base": "23/32",
+      "collision_refined": "73/100",
+      "conditional_edge_contacts": [
+        "1/25"
+      ],
+      "delta_unchanged": "7/10",
+      "increase": "9/800",
+      "model": "edge-split",
+      "refined_edges": 2,
+      "refined_vertices": 3
+    },
+    {
+      "base_edges": 1,
+      "base_vertices": 2,
+      "collision_base": "103/128",
+      "collision_refined": "8459/10368",
+      "conditional_edge_contacts": [
+        "116/2025"
+      ],
+      "delta_unchanged": "19/24",
+      "increase": "29/2592",
+      "model": "edge-three-inhomogeneous",
+      "refined_edges": 3,
+      "refined_vertices": 4
+    },
+    {
+      "base_edges": 2,
+      "base_vertices": 3,
+      "collision_base": "50339/59168",
+      "collision_refined": "50455/59168",
+      "conditional_edge_contacts": [
+        "1/25",
+        "35/324"
+      ],
+      "delta_unchanged": "3131/3698",
+      "increase": "29/14792",
+      "model": "path-hidden-source",
+      "refined_edges": 4,
+      "refined_vertices": 5
+    },
+    {
+      "base_edges": 3,
+      "base_vertices": 3,
+      "collision_base": "1265/1521",
+      "collision_refined": "2393123/2851875",
+      "conditional_edge_contacts": [
+        "1/25",
+        "1/25",
+        "1/25"
+      ],
+      "delta_unchanged": "593/729",
+      "increase": "21248/2851875",
+      "model": "triangle-all-split",
+      "refined_edges": 6,
+      "refined_vertices": 6
+    },
+    {
+      "base_edges": 4,
+      "base_vertices": 4,
+      "collision_base": "10741921/19088161",
+      "collision_refined": "6914311057/11930100625",
+      "conditional_edge_contacts": [
+        "1/25",
+        "1/25",
+        "1/25",
+        "1/25"
+      ],
+      "delta_unchanged": "15337/28900",
+      "increase": "200610432/11930100625",
+      "model": "square-all-split",
+      "refined_edges": 8,
+      "refined_vertices": 8
+    },
+    {
+      "base_edges": 5,
+      "base_vertices": 4,
+      "collision_base": "5063311/6181350",
+      "collision_refined": "124137182/151443075",
+      "conditional_edge_contacts": [
+        "1/25",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "delta_unchanged": "185889/240100",
+      "increase": "2295/4038482",
+      "model": "overlapping-loops",
+      "refined_edges": 6,
+      "refined_vertices": 5
+    },
+    {
+      "base_edges": 6,
+      "base_vertices": 4,
+      "collision_base": "29122562213/32915621888",
+      "collision_refined": "1054529328793/1184962387968",
+      "conditional_edge_contacts": [
+        "35/324",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "delta_unchanged": "74207/89042",
+      "increase": "6117089125/1184962387968",
+      "model": "complete-four",
+      "refined_edges": 7,
+      "refined_vertices": 5
+    },
+    {
+      "base_edges": 12,
+      "base_vertices": 8,
+      "collision_base": "8161356771845814773480861/16272957344156177936678912",
+      "collision_refined": "102366642065727260605937299/203411966801952224208486400",
+      "conditional_edge_contacts": [
+        "1/25",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "delta_unchanged": "12147643609/26739241000",
+      "increase": "699364835309151874853073/406823933603904448416972800",
+      "model": "cube-one-edge-split",
+      "refined_edges": 13,
+      "refined_vertices": 9
+    },
+    {
+      "base_edges": 2,
+      "base_vertices": 4,
+      "collision_base": "19583/28350",
+      "collision_refined": "15409/22050",
+      "conditional_edge_contacts": [
+        "1/25",
+        "16/169"
+      ],
+      "delta_unchanged": "1641/2450",
+      "increase": "32/3969",
+      "model": "disconnected-source-components",
+      "refined_edges": 4,
+      "refined_vertices": 6
+    }
+  ],
+  "proof_sha256": "8a63c338210651e7eedae39528ba849d90a4a5e19e90903824e4a8b2a94cd263",
+  "scope": "Finite identities and normalized laws only. All-size contraction, sharp refinement supremum and infinite-spin marginal passage rely on the written proof. No uniform loop transfer factor, critical lower defect, independent-agent or formal certification.",
+  "script_sha256": "3434b36a028dad9f0b77e5a01e78a4bf75ca6f3dc47fa4b2a6f566d524e468de"
+}
