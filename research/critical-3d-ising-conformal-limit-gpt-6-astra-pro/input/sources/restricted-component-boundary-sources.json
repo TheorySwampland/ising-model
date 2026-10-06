@@ -1,0 +1,44 @@
+{
+  "research_date": "2026-10-06",
+  "baseline": "4f7591a97d75f42cfaecf7561740dfea227d8fd7",
+  "original_obligations": ["O3"],
+  "scope": "Finite exact source-mixture disintegration after exposing a component restricted to D in a sourceless D/H current pair, exact total-variation error of a free-exterior replacement, a four-cycle counterexample, and a contact certificate. No critical-scale lower estimate.",
+  "primary_input": {
+    "authors": "Michael Aizenman and Hugo Duminil-Copin",
+    "arxiv": "1912.07973v4",
+    "url": "https://arxiv.org/html/1912.07973v4",
+    "location": "Section 3.1 and Appendix A",
+    "used": "Finite current weight/source convention. The new conditional formula is derived directly by splitting edge weights, not by importing a same-domain subadditivity theorem.",
+    "excluded": "No four-dimensional limit theorem and no claim of mixed restricted-component stochastic monotonicity."
+  },
+  "read_only_project_context": [
+    {
+      "path": "research/critical-3d-ising-conformal-limit-2/msg/mixed-current-contact.md",
+      "ref": "c49792e7b88da03600c55297ee88d638ac999c5f",
+      "blob_sha": "3d3d78e0292c020fef2e77a063e6c2e2f2015a7e",
+      "scope": "Already identifies the restricted mixed-current triangle gap. No claim that the warning is newly discovered."
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/mixed-rooted-contact-resolvent.md",
+      "ref": "c49792e7b88da03600c55297ee88d638ac999c5f",
+      "blob_sha": "874e771ff5d2b3140481e9b069a42b9ad7c5a93b",
+      "scope": "Mixed-domain experiment and existing rooted majorant; not a premise that its unresolved triangle inequality holds."
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-2/msg/native-domain-potential.md",
+      "ref": "c49792e7b88da03600c55297ee88d638ac999c5f",
+      "blob_sha": "7f2e1c5acfd8f72a35837d15228f6a62fd76f471",
+      "scope": "Actual native-conditioned exterior pair. Only the conditional-law setting is used for the interpretation of the contact certificate."
+    }
+  ],
+  "proof": "work/restricted-component-boundary-sources.md",
+  "checker": "checks/check_restricted_boundary_sources.py",
+  "report": "output/restricted-boundary-source-checks.json",
+  "verification": "Written proof, self-review, exact untruncated current enumeration and independent spin partition sums. No independent-agent or formal certification.",
+  "scope_exclusions": [
+    "The square is a finite free graph, not a full critical-lattice marginal",
+    "The mixed-current triangle bound is neither proved nor refuted",
+    "A nonempty source sector certifies contact but no lower bound on its critical probability is supplied",
+    "No original CFT obligation is completed"
+  ]
+}
