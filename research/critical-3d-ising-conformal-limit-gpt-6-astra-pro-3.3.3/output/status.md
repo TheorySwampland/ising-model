@@ -1,10 +1,129 @@
 # 当前状态
 
-更新：2026-10-06，续批。**原始联合问题尚未解决。** 完整题面见 [input/problem.md](../input/problem.md)。最新两项进展均来自指定实际临界体态：任意固定奇数远源的局部源色法则收敛到同一两源电流 IIC，固定局部奇观测量因而共享已有的一远源响应系数；二次环带修正把选定尺度数带来的误差从平方根倒数改为倒数，完整外部逃逸前因子仍保留。它们尚未给出网格尺度的一阶响应或共形抵消。
+更新：2026-10-06，续批。**原始联合问题尚未解决。** 完整题面见 [input/problem.md](../input/problem.md)。最新续批把电流逃逸定位到保留全部源分母的截域返回通量，并核清实际 current IIC 的单边 Poisson 边际、删去根邻边后的非零法则距离，以及有限标记根过程的逐边平衡恒等式。任意固定奇数远源的局部源色极限、统一局部奇响应与二次环带的 \(1/L\) 改进均保留。外部逃逸的显式速率及网格尺度的一阶有符号响应尚未闭合。
 
 此前的任意固定奇数远源外部总电流混合、相对多点根平移、完整标记划分稳定和逐方向归一化根协方差趋零均保留。相关有限图反例表明增广误差与精确两点匹配仍不足以代替实际空间混合；原生折叠权重在完整均匀立方盒上可按面积指数增长。完整多桥反射补偿、固定纯幂全标度极限和原题其余联合要求继续未解。既有统一桥界、向量接触白噪声、Boolean Ward 交换、切线矩预算、精确源运输和正场乘积响应均保留。
 
-## 最新实际定理：局部源色 IIC 与统一奇响应
+## 最新源通量：有限偶源集与实际近源逃逸
+
+[带源返回通量证明](../work/source-normalized-return-flux.md)沿用完整整数电流权重。有限图上取偶数源集 \(A\)、\(g_A>0\)、\(a\in S\subset V\)，令 \(P=A\triangle\{a\}\)，并取 \(B\subset V\setminus S\)。则
+
+\[
+\boxed{
+Q^{A,\varnothing}(a\leftrightarrow B)
+\le\frac1{g_A}
+\sum_{\substack{u\in S,\ v\notin S\\uv\in E}}
+\tanh J_{uv}\,G_{au}^{S}\,g_{P\triangle\{v\}}.
+}
+\tag{RF1}
+\]
+
+\(a\notin A\)、\(B\cap A\ne\varnothing\)、\(v\in P\) 均允许；源碰撞始终按对称差处理。源分区为零的中间项保留未归一化求和，避免定义不存在的源法则。
+
+先对 \(B=\{z_1,\ldots,z_m\}\) 的最后连接标签分解。把真空作为第一色后，切换 \(az_\ell\) 的完整系数为
+\(G_{az_\ell}g_{P\triangle\{z_\ell\}}/g_A\)，两色分别具有源 \(az_\ell\) 和 \(P\triangle\{z_\ell\}\)。第一色在首次离开 \(S\) 时停止，整段前缀为 \(\delta:a\to v\)，删除已探索边后记域为 \(H\)。剩余第一色为 \(vz_\ell\)，第二色继续保留在全图上。混合域 switching 给出
+
+\[
+\begin{aligned}
+&G_{vz_\ell}^{H}g_{P\triangle\{z_\ell\}}
+Q_{H,G}^{vz_\ell,P\triangle\{z_\ell\}}(E_{\ell,H}(v))\\
+&\quad=g_{P\triangle\{v\}}
+Q_{H,G}^{\varnothing,P\triangle\{v\}}
+\bigl(v\leftrightarrow z_\ell\text{ within }H,
+E_{\ell,H}(v)\bigr).
+\end{aligned}
+\tag{RF2}
+\]
+
+右侧 law 已与 \(\ell\) 无关。最后命中事件相加是一个至多为一的概率，连接必须限制在 \(H\) 的总电流中。对固定退出边 \(uv\)，将域删到 \(G[S]\cup\{uv\}\)，未使用边的 backbone 单调性与外部叶子求和给出
+
+\[
+\sum_{\delta:\,\mathrm{first\ exit}\ uv}\rho_G(\delta)
+\le G_{av}^{G[S]\cup\{uv\}}
+=\tanh J_{uv}\,G_{au}^{S}.
+\tag{RF3}
+\]
+
+整段前缀首次到达外部目标 \(v\)，所以这一步不要求在可能已回访的 \(u\) 处切割，也不要求特别调整边顺序。旧真空稿的 crossing-first 修复仍保留且有效；真空返回通量的原始归属保持为 van Engelenburg–Garban–Panis–Severo Lemma 6.1，本稿增加源归一化和叶子域短证。
+
+在实际临界自由态中，取 \(A=\{a,b\}\)、\(a,b\in\Lambda_M\)，对 \(S\subset\Lambda_N\) 且 \(a\in S\)，(RF1) 控制
+
+\[
+\mu_{ab}(C_a\not\subset\Lambda_N)
+\le Q^{ab,\varnothing}(a\leftrightarrow\partial\Lambda_{N+1})
+\le\frac1{G_{ab}}
+\sum_{\substack{u\in S,\ v\notin S\\u\sim v}}
+\tanh\beta_c\,G_{au}^{S}G_{vb}.
+\tag{RF4}
+\]
+
+第一步只添加一个独立真空。最后一步在固定 \(S\) 后通过自由盒穷尽；球面命中是有限坐标事件，右侧只含有限多个相关系数。再接二次环带比较时，其原有的 \(g_*(M)^{-1}\) 仍必须保留。
+
+另一条直接的同源双流切换给出
+
+\[
+\mu_{ab}(C_a\not\subset\Lambda_N)
+\le\frac{Q^{\varnothing,\varnothing}
+(a\leftrightarrow\partial\Lambda_{N+1})}{G_{ab}^{2}}.
+\tag{RF5}
+\]
+
+因此可把近源尾转为原生真空双流一臂概率，但不能省去平方源分母。对相应 \(\rho_M(N)/g_*(M)\)，这种换法合计产生三次 \(g_*(M)^{-1}\)。普通立方截域与三维红外界在 (RF4) 里仍只给常数量级；已有逐点桥界也没有提供所需的有限域通量衰减。原论文 v2 的好截域定理仍只覆盖 \(d\ge4\)。[完整独立审读](../work/review-source-normalized-return-flux.md)核对这些假设、所有颜色和源碰撞，以及无限体积顺序。
+
+## 最新局部核查：Poisson 边际、删边 RN 与标记根平衡
+
+[根源 Palm 与空间障碍](../work/root-source-palm-and-spatial-obstruction.md)从完整奇偶分区推导精确局部公式。对 \(e=uw\)、\(A'=A\triangle\{u,w\}\)，记 \(r=Z_{A'}/Z_A\)、\(t=\tanh J_e\)、\(p_{J_e}(j)=e^{-J_e}J_e^j/j!\)。则
+
+\[
+\mu_A(n_e=j)=p_{J_e}(j)
+\left[1+(r-1)
+\begin{cases}
+-t/(1-t),&j\text{ even},\\
+1/(1-t),&j\text{ odd}.
+\end{cases}\right].
+\tag{RP1}
+\]
+
+其边际距 Poisson 的 TV 恰为 \(t|r-1|/(1-t^2)\)。令远奇源逃逸后 \(r\to1\)，实际 IIC 在每条根邻边上分别为 \(\operatorname{Pois}(\beta_c)\)；不同边的独立性未被断言。
+
+忘掉 \(e\) 后，保留的其余电流决定该边在原源集下的奇偶 \(\eta\)。两个剩余法则的 RN 导数为 \(\Psi_e/r\)，其中 \(\Psi_e=t^{1-2\eta}\)。恢复完整改变后的源色还须重新抽取该边相反奇偶的完整计数。特别地，IIC 下
+
+\[
+E\Psi_e=1,\qquad
+\operatorname{Var}(\Psi_e)=\frac{(1-t)^2}{t},\qquad
+\operatorname{TV}(\bar\mu_{u\infty},\bar\mu_{w\infty})
+=\frac{1-t}{1+t}=e^{-2\beta_c}>0.
+\tag{RP2}
+\]
+
+平均比值趋一与完整剩余法则接近不能互换。
+
+固定多边 factorial 恒等式仍归于已有[路径运输稿](../work/current-endpoint-response.md)。本稿补出每条边只经过一次的路径 \(\gamma\) 的精确公式
+
+\[
+E_{\mu_A}W_\gamma^2
+=\sum_{D\subseteq\gamma}
+\left(\prod_{e\in D}J_e^{-1}\right)
+\frac{g_{A\triangle\partial D}}{g_A}
+\ge\prod_{e=uv\in\gamma}\left(1+\frac{G_{uv}}{J_e}\right),
+\quad W_\gamma=\prod_{e\in\gamma}\frac{n_e}{J_e}.
+\tag{RP3}
+\]
+
+固定局部条件 Poisson 指数矩使其严格通过 IIC 极限，相关比值换为已有 \(\ell(\{x\}\triangle\partial D)\)。在根为 \(x\) 的 IIC 上，固定 \(x\)-到-\(y\) 路径的 \(EW_\gamma=1\)，但二阶矩下界随长度指数增长。长路径障碍已有旧证；(RP3) 新增完整子集公式与任意正耦合的版本，不声称数值上强于指定临界参数下已有的 \(J^{-L}\) 下界。
+
+最后，有限奇集 \(P\) 对应的标记根状态满足 \(\partial n=P\triangle\{x\}\)，权重为 \(w(n)/\sum_z Z_{P\triangle\{z\}}\)。跨边 \(xy\) 以速率 \(c_{xy}=\Psi_{xy}/(1+\Psi_{xy})\) 翻转该边奇偶并按对应完整条件 Poisson 法则重新取数，得到严格可逆的有限过程。然而积分后的每条边流已恒等于
+
+\[
+Z_{P\triangle\{x\}}E c_{xy}
+=\frac{t}{(1+t)^2}
+\left(Z_{P\triangle\{x\}}+Z_{P\triangle\{y\}}\right).
+\tag{RP4}
+\]
+
+反向给出完全相同的式子，平衡本身没有增加空间方程。完整有限远源律与 IIC 又由远端源奇偶事件区分，不能直接假设全局 RN 密度或 \(L^2\) 扰动。[完整根审读](../work/review-root-source-palm-and-spatial-obstruction.md)逐项核验这些观察空间、计数归一化及已有结果归属。有符号局部均值除以网格后的极限、受控的空间边界密度和共形 Ward 抵消继续未解。
+
+## 已证实际定理：局部源色 IIC 与统一奇响应
 
 [完整证明](../work/local-odd-cluster-source-channel.md)固定源色在第一色，记 \(Q_x=\mu_{\{x\}\cup P}\otimes\mu_0\)。沿用 \(K_x,\Omega_x,a_p\) 的定义，每个混合分支为 \(\gamma_p=\mu_{xp}\otimes\mu_{B_p}\)、\(B_p=P\setminus\{p\}\)。若 \(S\) 是近根观察窗，令 \(\mathcal E_p^S\) 表示总流能在 \(E\setminus E(S)\) 上支持边界为 \(B_p\) 的有限子流，\(L_S=\sum_p\mathbf1_{\mathcal E_p^S}\)。只翻转该窗外子流上的带标签颜色，得到对
 \(Y_S=(n_1|_{E(S)},n_2|_{E(S)},N)\) 的精确恒等式
@@ -102,7 +221,7 @@ G_{xp}g_{B_p}E_{\gamma_p}[U(Y_S)\mathbf1_{\mathcal E_p^S}]
 故它不能延伸成有限有符号自旋测度或概率态。稿中另保留六邻居的已知条件自旋展开及 \(8+12+6\) 个立方对称轨道对 \(\ell\) 的精确约束；接触残项与重叠自旋的乘积仍有严格正期望。完整[独立审读](../work/review-local-odd-cluster-source-channel.md)核对所有子测度、系数和 DLR 推论。局部源色趋于 IIC 的零阶结论并不控制
 \(a^{-1}(E_{\mu_{\{x\}\cup P_a}}\Psi_e-1)\)，也没有构造共形主算符。
 
-## 最新实际定理：二次环带源比较
+## 已证实际定理：二次环带源比较
 
 [二次修正证明](../work/quadratic-annular-source-comparison.md)直接改进实际两源电流的外部比较。在 \(m\ge6n\)、\(M\ge2m\)、\(N\ge6M\) 下，从 \(m\) 到 \(M/2\) 选 \(L\) 个充分分离的正则尺度，并对近根 \(x,x'\in\Lambda_n\) 使用相同远源 \(p\notin\Lambda_N\) 及相同许可端点集合。记
 

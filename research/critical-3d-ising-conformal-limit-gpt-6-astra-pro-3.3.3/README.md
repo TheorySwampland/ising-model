@@ -2,7 +2,33 @@
 
 从 [ENTRY.md](ENTRY.md) 开始；确切联合命题见 [input/problem.md](input/problem.md)，已证结果与原题缺口见 [output/status.md](output/status.md)。本 unit 独立研究实际临界最近邻模型，其他 unit 地位平等、只读。原始问题尚未解决。
 
-## 本续批：任意固定奇数远源的局部源色 IIC
+## 本续批：完整源分母下的返回通量与根源切换
+
+[带源归一化的返回通量](work/source-normalized-return-flux.md)把已有真空探索式推广到任意有限偶源集。令 \(A\) 为满足 \(g_A>0\) 的偶数源集、\(a\in S\)、\(B\subset V\setminus S\)、\(P=A\triangle\{a\}\)，完整有限图不等式为
+
+\[
+\boxed{
+Q^{A,\varnothing}(a\leftrightarrow B)
+\le\frac1{g_A}
+\sum_{\substack{u\in S,\ v\notin S\\uv\in E}}
+\tanh J_{uv}\,G_{au}^{S}\,g_{P\triangle\{v\}}.
+}
+\]
+
+目标点可以与源集相交，\(a\) 也不必属于 \(A\)。证明先按最后命中的目标分解，再作一次有源路径探索和混合域 switching，始终保留第二色的完整源集。首次出域的整段前缀可与只接一枚外部叶子的域比较，因此无需在可能回访的出发顶点处切开路径。对 \(A=\{a,b\}\)，它直接控制二次环带定理中的近源电流逃逸，并保留 \(G_{ab}^{-1}\) 与后续 \(g_*(M)^{-1}\)。三维所缺的输入进一步明确为适当截域中的有限域相关通量衰减；普通立方盒配合红外界仍只给常数量级。[完整独立审读](work/review-source-normalized-return-flux.md)记录所有归一化、重复源及自由盒极限条件。
+
+[根源 Palm 与空间障碍](work/root-source-palm-and-spatial-obstruction.md)另核清已有源运输的局部代价。记 \(e=uw\)、\(J=\beta_c\)、\(t=\tanh J\)。实际 current IIC 在每条根邻边上分别具有完整的 \(\operatorname{Pois}(J)\) 边际；这不表示不同边独立。即使相邻根的源比值趋于一，忘掉 \(e\) 后的完整剩余电流法则仍满足
+
+\[
+\boxed{
+\operatorname{TV}(\bar\mu_{u\infty},\bar\mu_{w\infty})
+=\frac{1-t}{1+t}=e^{-2J}>0.
+}
+\]
+
+固定路径的 factorial 恒等式和此前长路径障碍保持原归属。本稿补出精确子集二阶矩公式及任意正耦合下的下界；有限标记根过程的边流又逐边化成 \(\frac{t}{(1+t)^2}(Z_{P\triangle\{u\}}+Z_{P\triangle\{w\}})\)，其平衡没有提供额外的空间椭圆方程。[完整根审读](work/review-root-source-palm-and-spatial-obstruction.md)区分单边边际、删边后的法则及互相奇异的完整源扇区。一阶有符号响应和共形抵消继续未解。
+
+## 已证实际结果：任意固定奇数远源的局部源色 IIC
 
 [局部奇源通道](work/local-odd-cluster-source-channel.md)把运输机制推进到实际源色。固定 \(x\in\Lambda_n\) 和奇数 \(k\)，对所有位于 \(\Lambda_m\) 外、彼此无需额外分离的 \(k\) 枚端点 \(P\)，证明
 
@@ -30,7 +56,7 @@
 
 这仍是固定局部窗口中的零阶响应。稿内还证明，\(\ell\) 在越来越大的局部自旋空间上没有统一的上确界范数界，因此不能解释成概率态或有限有符号自旋测度。局部源色收敛没有给出除以网格后的源导数，也未构造连续共形主算符。
 
-## 本续批：二次环带比较与保留的外部尾
+## 已证实际结果：二次环带比较与保留的外部尾
 
 [二次环带源比较](work/quadratic-annular-source-comparison.md)把原环平均步骤的 \(C/\sqrt L\) 误差改善为 \(C/L\)。对 \(x,x'\in\Lambda_n\)、\(m\ge6n\)、\(M\ge2m\)、\(N\ge6M\)、\(p\notin\Lambda_N\)，选取 \(m\) 到 \(M/2\) 之间 \(L\) 个充分分离的正则尺度，证明
 
