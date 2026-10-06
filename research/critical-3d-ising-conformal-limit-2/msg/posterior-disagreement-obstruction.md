@@ -1,10 +1,10 @@
 # Bayesian pinning and disagreement geometry
 
-Date: 2026-10-06. This note retains the actual posterior law in the native slab-screening problem. It gives an exact finite disagreement representation and two concrete obstructions to replacing that law by a simpler ferromagnetic replica or overlap law. It does not prove a screening estimate.
+Date: 2026-10-06. This note retains the actual posterior law in the native slab-screening problem. It gives an exact disagreement representation, two obstructions to simpler replica or overlap replacement laws, and a separate failure of the actual shape law's FKG lattice condition in the native infinite critical state. The latter uses a finite coordinate-conditioning event. It does not prove or disprove a macroscopic screening estimate.
 
 The finite identities and the native strictness argument passed an [independent mathematical review](posterior-disagreement-review.md).
 
-The agreement/disagreement rotation and the free Ising/FK law at doubled couplings are inherited from [the adaptive overlap calculation](../../critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/adaptive-overlap-defect-certificates.md) and [its critical-state buffer argument](../../critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/overlap-buffer-saturation.md). The additional content here is the posterior normalization, its preservation under actual Bayesian averaging, and the native two-pin obstruction below. The channel reduction itself is already in [the slab channel comparison](slab-channel-comparison.md).
+The agreement/disagreement rotation and the free Ising/FK law at doubled couplings are inherited from [the adaptive overlap calculation](../../critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/adaptive-overlap-defect-certificates.md) and [its critical-state buffer argument](../../critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/overlap-buffer-saturation.md). The additional content here is the posterior normalization, its preservation under actual Bayesian averaging, and the native two-pin and shape obstructions below. The channel reduction itself is already in [the slab channel comparison](slab-channel-comparison.md).
 
 ## Exact posterior geometry
 
@@ -162,9 +162,113 @@ Here \(h\ge\tanh\beta_c>0\), \(g\ge h^2\), and finite energy gives \(g\le\tanh(6
 
 Thus the Bayesian disagreement subset is not stochastically dominated by the original overlap subset conditioned to avoid the pins. A one-site increasing event already violates that proposed comparison. This does not rule out every possible comparison for macroscopic cross sources; it rules out this particular replacement of the shape law.
 
+## Failure of the shape lattice condition
+
+The joint-spin failure in (9) does not itself imply failure of FKG for the shape marginal. That separate question also has a negative answer, including in the native critical cubic state after conditioning finitely many shape coordinates.
+
+Write \(S=D^c\) for the agreement set and let \(\rho_0(S)\) be its law under two independent original replicas. For the two pins \(A=\{i,j\}\), define \(c_S\) below when \(A\subset S\), and set it to zero otherwise. Then
+
+\[
+c_S=G^f_{S,2J}(i,j),\qquad
+\overline\rho_A(S)
+=\frac{4}{1-g^2}\,\rho_0(S)
+\mathbf 1_{\{A\subset S\}}(1-gc_S).
+\tag{15}
+\]
+
+To derive this exact normalization, condition the independent replicas on their shape. Their common pin values then have the two-spin law \((1+c_Sb_ib_j)/4\) in the free agreement-spin system. Averaging the inverse marginal \(\mu_A(b)^{-1}=4/(1+gb_ib_j)\) from (5) gives \(4(1-gc_S)/(1-g^2)\). In particular, the factor is an actual consequence of Bayesian averaging, not a freely chosen interaction.
+
+### Finite witness
+
+On a five-vertex path \(0-1-2-3-4\) with strictly positive finite edge couplings, reveal the endpoints and put
+
+\[
+R=\{0,2,4\},\quad R_1=R\cup\{1\},\quad
+R_3=R\cup\{3\},\quad R_{13}=\{0,1,2,3,4\}.
+\]
+
+Every induced subgraph is a forest. Its free zero-field partition function is the product of one factor \(2\) per vertex and \(\cosh(2J_e)\) per retained edge. It follows directly that
+
+\[
+\rho_0(R)\rho_0(R_{13})
+=\rho_0(R_1)\rho_0(R_3).
+\tag{16}
+\]
+
+The pin correlation vanishes in the first three agreement graphs. In the fourth it is \(c_* =\prod_{e=1}^4\tanh(2J_e)>0\), while \(g=\prod_{e=1}^4\tanh J_e>0\). Hence
+
+\[
+\frac{\overline\rho_A(R)\overline\rho_A(R_{13})}
+{\overline\rho_A(R_1)\overline\rho_A(R_3)}
+=1-gc_*<1.
+\tag{17}
+\]
+
+This violates log-supermodularity of the actual averaged shape law. It also gives strictly negative covariance between the two remaining agreement indicators after the middle vertex is conditioned to be in agreement. It does not by itself disprove positive association without that conditioning.
+
+### Native cubic witness
+
+There is an exact cubic-lattice construction that preserves the equality in (16); merely embedding the path and ignoring the surrounding graph would not suffice. In a finite free cubic box containing the following sites, take
+
+\[
+i=-2e_1,\quad j=2e_1,\quad x=-e_1,\quad y=e_1.
+\tag{18}
+\]
+
+Let the base agreement set be the full plane section \(\{z:z_1=0\}\) together with the two pins. Toggle only \(x,y\). In the disagreement graph these vertices belong to opposite half-boxes, so their partition-function changes factor. In the agreement graph, inserting either toggle attaches its isolated pin to the plane vertex \(0\) by a pendant two-edge chain. Its partition-function multiplier is \(2\cosh^2(2\beta_c)\), independent of the other attachment and the plane spins. Thus the prior shape minor is exactly one. The induced pin correlation is zero unless both toggles are in agreement, when it equals
+
+\[
+c_*=\tanh^4(2\beta_c).
+\tag{19}
+\]
+
+Equation (17), with the native \(g=G_\Lambda(i,j)\), now holds exactly in every sufficiently large such free box. In particular, the obstruction is not confined to tree graphs.
+
+To obtain a finite conditioning event that survives the infinite-volume limit, replace the plane by a closed shell. All coordinates below are lattice coordinates. Set
+
+\[
+W=\bigl([-4,0]\times[-2,2]\times[-2,2]\bigr)\cap\mathbb Z^3,
+\qquad B=\partial_{\mathrm v}W,
+\tag{20}
+\]
+
+where \(B\) consists of vertices in \(W\) having a nearest neighbor outside \(W\). Keep (18). Condition the shape as follows: every vertex of \(B\) is in agreement; every vertex of \(W^\circ\setminus\{i,x\}\) is in disagreement; the pin \(i\) is in agreement. Outside \(W\), the pin \(j\) is in agreement, every vertex of \(N(j)\setminus\{y\}\) is in disagreement, and every vertex of \(N(y)\setminus\{0,j\}\) is in disagreement. Here \(N(z)\) is the nearest-neighbor set. Leave \(x,y\) and every other exterior shape coordinate unspecified. Call this finite cylinder event \(C\).
+
+The restrictions are consistent and give the needed exact separation. The shell disconnects the disagreement graph inside \(W\) from its exterior. All interior shape coordinates other than \(x\) are fixed, so the disagreement partition-function factor changed by \(x\) is independent of the entire exterior shape. The all-neighbor restrictions ensure that each pin is isolated in the agreement graph until its toggle is inserted, and that each toggle then has exactly its pin and \(0\) as agreement neighbors. Thus the two pendant-chain factors above remain exact, regardless of all unspecified exterior coordinates.
+
+Write \(u=\mathbf 1_{\{x\in S\}}\), \(v=\mathbf 1_{\{y\in S\}}\). After summing the unspecified exterior shape, the independent-replica conditional table factors as \(a_u b_v\), with all four factors positive. The pin correlation is exactly \(c_*uv\), independent of that exterior. Equation (15) therefore gives the actual Bayesian conditional table
+
+\[
+\mathsf B_A(u,v\mid C)
+=\frac{a_u b_v(1-gc_*uv)}
+{\sum_{r,t\in\{0,1\}}a_r b_t(1-gc_*rt)}.
+\tag{21}
+\]
+
+Consequently its odds ratio is exactly \(1-gc_*<1\), and
+
+\[
+\operatorname{Cov}_{\mathsf B_A}(u,v\mid C)
+=-\frac{g c_* a_0a_1b_0b_1}
+{\left[\sum_{r,t}a_r b_t(1-gc_*rt)\right]^2}<0.
+\tag{22}
+\]
+
+This event fixes only finitely many overlap coordinates. Each of its four toggle extensions has probability bounded below independently of the outer free box: choose one compatible assignment of the finitely many original spins in both replicas, apply the original finite-energy lower bound, and use (5). The two pin values agree in these assignments. Finite-spin marginal convergence therefore passes the four positive probabilities and their odds ratio to the specified infinite critical free state. Moreover \(g\ge\tanh^4\beta_c>0\), so the limiting odds ratio is still strictly below one. This proves a native failure of shape log-supermodularity, and of positive association after coordinate conditioning.
+
+The same covariance sign holds for the two disagreement indicators, since both indicators are complemented. There is also a direct failure of a local monotonicity step: tilt the conditional law in (21) by \(e^{tu}\). Then
+
+\[
+\left.\frac{d}{dt}\mathbb E_t[v\mid C]\right|_{t=0}
+=\operatorname{Cov}_{\mathsf B_A}(u,v\mid C)<0.
+\tag{23}
+\]
+
+Thus a positive local overlap-field tilt can decrease another agreement probability under coordinate conditioning. Unconditional positive association of the complete averaged shape law is not settled here. The result does not establish or refute macroscopic slab screening, and does not exclude every separately proved boundary comparison.
+
 ## Consequence for the screening attempt
 
-Formula (4) gives an exact posterior FK exploration with the actual source weights, but its shape distribution remains (6), or the average of (2) under (7). The inherited unobserved-overlap FKG and color-selective boundary tilts do not by themselves control this posterior shape law. Equations (9) and (13) identify two invalid shortcuts concretely.
+Formula (4) gives an exact posterior FK exploration with the actual source weights, but its shape distribution remains (6), or the average of (2) under (7). The inherited unobserved-overlap FKG and color-selective boundary tilts do not by themselves control this posterior shape law. Equations (9) and (13) identify two invalid replacement laws. Equations (17) and (22) additionally rule out importing the FKG lattice condition for the actual posterior shape itself, including its coordinate-conditioned native law.
 
 Nor does the elementary statement that a crossing path traverses at least order \(\varepsilon/a\) sites supply the required slab estimate at reveal density \(p_a\asymp\alpha a^{3-p}\), \(1<p\le3/2\). Even for an independently sampled prescribed path, using only that length lower bound yields a hit exponent of order \(\alpha\varepsilon a^{2-p}\), which vanishes at fixed \(\alpha\). In the actual posterior exploration the shape also depends on the record, so an independence assertion would require its own proof.
 
