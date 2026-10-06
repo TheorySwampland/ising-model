@@ -1,0 +1,28 @@
+{
+  "result": "PASS",
+  "arithmetic": "integer Gibbs weights and fractions.Fraction; no floating tolerances",
+  "graphs": [
+    "isolated",
+    "path",
+    "square",
+    "star",
+    "two_cycles",
+    "disconnected_zero_edge"
+  ],
+  "checks": {
+    "all_radius_floor_checks": 36223,
+    "cube_sandwich_checks": 3720,
+    "cube_volume_checks": 120,
+    "finite_covariance_lower_checks": 144,
+    "finite_plus_domain_checks": 2808,
+    "finite_plus_variance_checks": 144,
+    "finite_source_upper_checks": 24,
+    "rate_constant_checks": 11160,
+    "synthetic_quantifier_guards": 200
+  },
+  "critical_model_estimate_computed": false,
+  "independent_agent_review": false,
+  "proof_assistant_certification": false,
+  "repository_consistency_check": "not performed; requires a full checkout",
+  "scope": "Finite identities/domain order and scale algebra only. The new theorem's all-scale input is ADC Theorem 5.6; H_* boundedness remains unproved."
+}

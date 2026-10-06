@@ -1,12 +1,12 @@
 # Artifact catalogue
 
-Generated from the actual unit tree: 487 files. Inclusion indicates availability, not proof certification.
+Generated from the actual unit tree: 492 files. Inclusion indicates availability, not proof certification.
 
 [Research entry](ENTRY.md) | [Current status](output/status.md) | [Research registry](input/research-plan.json)
 
 Pending bundle members are described in the [recovery guide](input/recovery/README.md); they are not installed proof bodies.
 
-## Derivation and working note (117)
+## Derivation and working note (118)
 
 * [work/adaptive-overlap-defect-certificates.md](work/adaptive-overlap-defect-certificates.md)
 * [work/all-strength-gaussian-posterior.md](work/all-strength-gaussian-posterior.md)
@@ -68,6 +68,7 @@ Pending bundle members are described in the [recovery guide](input/recovery/READ
 * [work/microscopic-energy-and-wick-square.md](work/microscopic-energy-and-wick-square.md)
 * [work/mincut-contact-and-source-benchmark.md](work/mincut-contact-and-source-benchmark.md)
 * [work/native-channel-universality.md](work/native-channel-universality.md)
+* [work/native-parity-saturation.md](work/native-parity-saturation.md)
 * [work/noise-percolation-sharpness.md](work/noise-percolation-sharpness.md)
 * [work/nonuniform-thermal-bootstrap.md](work/nonuniform-thermal-bootstrap.md)
 * [work/optimal-cut-allocation.md](work/optimal-cut-allocation.md)
@@ -126,7 +127,7 @@ Pending bundle members are described in the [recovery guide](input/recovery/READ
 * [work/weighted-star-tree-attachments.md](work/weighted-star-tree-attachments.md)
 * [work/wired-source-brackets.md](work/wired-source-brackets.md)
 
-## Executable check (97)
+## Executable check (98)
 
 * [checks/check_adaptive_overlap_defect.py](checks/check_adaptive_overlap_defect.py)
 * [checks/check_all_strength_gaussian.py](checks/check_all_strength_gaussian.py)
@@ -178,6 +179,7 @@ Pending bundle members are described in the [recovery guide](input/recovery/READ
 * [checks/check_mincut_contact.py](checks/check_mincut_contact.py)
 * [checks/check_monotone_source_packing.py](checks/check_monotone_source_packing.py)
 * [checks/check_native_channel_universality.py](checks/check_native_channel_universality.py)
+* [checks/check_native_parity_saturation.py](checks/check_native_parity_saturation.py)
 * [checks/check_noise_percolation_obstructions.py](checks/check_noise_percolation_obstructions.py)
 * [checks/check_nonuniform_thermal_bootstrap.py](checks/check_nonuniform_thermal_bootstrap.py)
 * [checks/check_overlap_buffer_saturation.py](checks/check_overlap_buffer_saturation.py)
@@ -257,7 +259,7 @@ Pending bundle members are described in the [recovery guide](input/recovery/READ
 * [input/recovery/payload-17.b64](input/recovery/payload-17.b64)
 * [input/recovery/unavailable-rooted-contact.json](input/recovery/unavailable-rooted-contact.json)
 
-## Proof review (44)
+## Proof review (45)
 
 * [work/review-annealed-charge-trace.md](work/review-annealed-charge-trace.md)
 * [work/review-bag-tree-overlap.md](work/review-bag-tree-overlap.md)
@@ -278,6 +280,7 @@ Pending bundle members are described in the [recovery guide](input/recovery/READ
 * [work/review-fk-deletion-transport.md](work/review-fk-deletion-transport.md)
 * [work/review-gaussian-readout.md](work/review-gaussian-readout.md)
 * [work/review-monotone-source-packing.md](work/review-monotone-source-packing.md)
+* [work/review-native-parity-saturation.md](work/review-native-parity-saturation.md)
 * [work/review-nonuniform-thermal-bootstrap.md](work/review-nonuniform-thermal-bootstrap.md)
 * [work/review-overlap-covariance.md](work/review-overlap-covariance.md)
 * [work/review-overlap-fourth-cycle.md](work/review-overlap-fourth-cycle.md)
@@ -344,7 +347,7 @@ Pending bundle members are described in the [recovery guide](input/recovery/READ
 * [work/thermal-window-ledger.md](work/thermal-window-ledger.md)
 * [work/transitive-thermal-ledger.md](work/transitive-thermal-ledger.md)
 
-## Result and check report (97)
+## Result and check report (98)
 
 * [output/adaptive-overlap-defect-checks.json](output/adaptive-overlap-defect-checks.json)
 * [output/all-strength-gaussian-checks.json](output/all-strength-gaussian-checks.json)
@@ -360,6 +363,7 @@ Pending bundle members are described in the [recovery guide](input/recovery/READ
 * [output/boundary-variance-capture-checks.json](output/boundary-variance-capture-checks.json)
 * [output/bridge-gram-transfer-checks.json](output/bridge-gram-transfer-checks.json)
 * [output/bulk-pin-posterior-checks.json](output/bulk-pin-posterior-checks.json)
+* [output/checks/native-parity-saturation.json](output/checks/native-parity-saturation.json)
 * [output/cjn-free-repair-checks.json](output/cjn-free-repair-checks.json)
 * [output/collective-loop-compensation-checks.json](output/collective-loop-compensation-checks.json)
 * [output/common-posterior-bochner-checks.json](output/common-posterior-bochner-checks.json)
@@ -444,7 +448,7 @@ Pending bundle members are described in the [recovery guide](input/recovery/READ
 * [output/weighted-tree-information-checks.json](output/weighted-tree-information-checks.json)
 * [output/wired-source-bracket-checks.json](output/wired-source-bracket-checks.json)
 
-## Source record (73)
+## Source record (74)
 
 * [input/sources/adaptive-overlap-defect-certificates.json](input/sources/adaptive-overlap-defect-certificates.json)
 * [input/sources/all-strength-gaussian-posterior.json](input/sources/all-strength-gaussian-posterior.json)
@@ -486,6 +490,7 @@ Pending bundle members are described in the [recovery guide](input/recovery/READ
 * [input/sources/mesoscopic-nonlinearity-obstruction.json](input/sources/mesoscopic-nonlinearity-obstruction.json)
 * [input/sources/mincut-contact-and-source-benchmark.json](input/sources/mincut-contact-and-source-benchmark.json)
 * [input/sources/native-channel-universality.json](input/sources/native-channel-universality.json)
+* [input/sources/native-parity-saturation.json](input/sources/native-parity-saturation.json)
 * [input/sources/nonuniform-thermal-bootstrap.json](input/sources/nonuniform-thermal-bootstrap.json)
 * [input/sources/overlap-buffer-saturation.json](input/sources/overlap-buffer-saturation.json)
 * [input/sources/parity-core-min-cuts.json](input/sources/parity-core-min-cuts.json)
