@@ -4,6 +4,71 @@ This is an independent research unit for the [complete fixed-lattice target](inp
 
 ## Latest research batch
 
+The sixteenth batch proves full local/exterior integer-current mixing at criticality, quantifies the previously qualitative pair exterior response, and controls a local vacuum replacement under the actual complete surplus-selected law. It also improves native history averaging, proves a real-model obstruction to source-uniform normalized Gaussian convolution monotonicity, and independently reconstructs the finite reflected and contact-transport inputs. The fixed pure-power, full-sequence non-Gaussian conformal-field problem remains open.
+
+### Full current records and the old annular input
+
+For a fixed number \(s\) of original independent current colors, with at most one separated source pair per sourced color, let \(L_n\) be the complete local count record and \(O_N\) the complete exterior count record. In the prescribed critical free nearest-neighbor state, for sufficiently large \(N\),
+
+\[
+\operatorname{TV}\big(\mathcal L(L_n,O_N),
+\mathcal L(L_n)\otimes\mathcal L(O_N)\big)
+\le C_s/\sqrt{\log N},
+\qquad 1\le n\le N^{1/600}.
+\]
+
+The [proof](work/quantitative-current-mixing.md), [independent interaction review](work/review-quantitative-current-mixing.md) and [root reconstruction](work/review-quantitative-current-mixing-root.md) retain every integer count and all original source normalizers. They also give far-endpoint local stability and the corresponding current-IIC statements. The new ingredients are the correctly sourced annular cuts and a common positive submeasure giving full joint TV. Earlier [complete odd-source local limits](work/full-taylor-ghost-annulus.md) already cover larger local windows; this theorem adds a different joint-record statement.
+
+The [annular supplement](work/quantitative-annular-deficit.md), with [independent review](work/review-quantitative-annular-deficit.md), also closes a specific input left open in batch fifteen. The complete single-current exterior modulus satisfies
+
+\[
+\mathfrak m_{\lfloor N^\nu\rfloor}(N)
+\le C_\nu/\log N,\qquad 0<\nu<1/10.
+\]
+
+It follows by inserting the new actual single-current escape bound into the retained quadratic exterior comparison, including its source denominator. This supplies a quantitative vanishing bound for the actual all-order odd annular positive deficit with sufficiently separated growing buffers. Its \(H_{N,u}(z)\) denominator and far-event subprobability remain unchanged. The bound is not integrable in \(dN/N\) and does not estimate the signed source-position primitive.
+
+### Actual conditioning and selected local replacement
+
+The [normalization interface](work/mixing-normalization-interface.md) gives, for a finite deterministic deletion \(B\),
+
+\[
+\left|\frac{G^B(x,y)}{G(x,y)}-a_B(x)\right|
+\le\min\{1,C/[d_B\sqrt{\log N}]\},
+\qquad
+d_B=\mu^0(D_B)\ge e^{-\beta_c|B|},
+\]
+
+when its support and \(x\) lie in the allowed local window and \(y\notin\Lambda_N\). Here \(D_B\) is the event of zero counts on all edges of \(B\). Disintegration also gives an average conditional-TV bound for an actual sampled local history and the distant full count record. A single rare history retains its actual probability denominator. The [relative-deletion](work/relative-deletion-potential.md), [native-history](work/native-history-forgetting.md) and [finite-source reflection](work/finite-source-reflection.md) proofs separately compare the complete revealed backbone future, retaining the near history and the old-core size cost.
+
+The [selected vacuum swap](work/selected-vacuum-swap.md), with [radial](work/review-selected-vacuum-swap.md) and [root](work/review-selected-vacuum-swap-root.md) reviews, compares the original local vacuum template with a fresh vacuum marginal while preserving the actual selected source list, selected occurrence, entire sourced current and vacuum exterior. For a fixed template and \(0<z\le Z\),
+
+\[
+D_N(z)\operatorname{TV}(Q_{N,z},Q^{\rm ind}_{N,z})
+\le C_Zz^4N^{-1/3},
+\qquad D_N=z^2-zM_N'/M_N.
+\]
+
+The complete selected density change and every Taylor occurrence are retained. The error is logarithmically integrable after multiplication by \(D_N\). Ordinary unweighted selected-TV convergence and the macroscopic source-position covariance do not follow. The separate [cycle localization](work/vacuum-cycle-localization.md) concerns the conditional coloring kernel with the entire original total fixed, and keeps that distinction explicit.
+
+### Remaining normalization problem
+
+For one fixed Gaussian probe, the original fixed-power target requires
+
+\[
+\log V_f(e^\tau)-(6-2\Delta)\tau
+\]
+
+to have a finite real limit. The [exact interface](work/mixing-normalization-interface.md) derives this necessity, including the absence of additional homogeneous contact terms. The remaining signed MGF flow is the actual source-position/sourced-exterior covariance in [pair-palm-signed-flow.md](work/pair-palm-signed-flow.md). The new local comparisons do not yet give a Cauchy estimate for either primitive.
+
+The [Gaussian convolution obstruction](work/native-gaussian-convolution-obstruction.md) rules out a source-uniform normalized monotonicity route inside the actual homogeneous critical model. Its source shape varies; it does not refute a special single-Gaussian flow or the original conjecture. The [reflected two-current reconstruction](work/reflected-two-current-locality.md) supplies double-vacuum locality, with its stronger four-dimensional consequence explicitly attributed to the finite peer proof. The [contact](work/review-contact-transport.md) and [source-resolved](work/review-source-resolved-transport.md) transport audits retain valid finite certificates but no positive critical geometric lower limit.
+
+The [batch scope](work/review-sixteenth-batch-scope.md), [independent report review](work/review-sixteenth-batch-report.md) and [source record](input/sixteenth-batch-sources.json) preserve the complete proofs, exact source copies and actual reading scopes. Every other unit remains read-only. No mathematical executable or critical simulation was run; file checks certify artifact identity only.
+
+The fifteenth batch and earlier results follow as retained history.
+
+## Fifteenth batch (retained)
+
 The fifteenth batch proves a quantitative comparison of complete first-exit records after a remote finite deletion, and an exact bounded exterior pair-current covariance for the complete selected scale flow. It also gives a strict native finite-set flux bound, a finite-deletion potential inequality, an all-order odd annular deficit estimate, and an exact conditional coloring kernel with a capped component-interaction criterion. The fixed pure-power, full-sequence non-Gaussian conformal-limit problem remains open.
 
 ### Remote deletion and the actual path record

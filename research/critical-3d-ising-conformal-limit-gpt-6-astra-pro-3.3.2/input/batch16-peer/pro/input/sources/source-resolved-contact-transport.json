@@ -1,0 +1,128 @@
+{
+  "unit": "Ising 3.3.1",
+  "research_date": "2026-10-07",
+  "baseline": "ddff5bbf64b1068af6b1abfe727342a64bf02927",
+  "original_obligation": [
+    "O3"
+  ],
+  "scope": "Source-resolved finite transport lower certificate and uniform true-free-buffer transfer; no positive limiting critical certificate or completed CFT obligation.",
+  "result": [
+    "Fixing both source-pair labels before transport yields a physical lower certificate dominating both the unlabelled optimum and the all-graph source-star functional.",
+    "A maximum over the three correlation-weighted source pairings gives a symmetric pointwise D4 minorant, with the original fourth-source weights and denominator.",
+    "Every fixed-source channel on a forest and every repeated-label channel on any graph is exact. Planar disk-boundary sources are exact after pairing optimization.",
+    "Homogeneous K4 has a strict all-positive-coupling gap, including after pairing optimization; its complete explicit rational formula is retained.",
+    "Joint marked-law TV stability costs 4 for the resolved functional and 12 for its pairing-optimized version, including changing or disappearing label probabilities.",
+    "Combined with the pinned existing full-component localization, true critical free-buffer certificate errors are O(1/L), uniformly over source scale, nonnegative source and finite outer volume. Positive source-scale signal remains unproved."
+  ],
+  "primary_input": [
+    {
+      "authors": [
+        "Michael Aizenman",
+        "Hugo Duminil-Copin"
+      ],
+      "identifier": "arXiv:1912.07973v4",
+      "url": "https://arxiv.org/html/1912.07973v4",
+      "location": [
+        "(3.11) finite physical fourth-defect identity",
+        "First equality of (A.7): source-conditioned deletion",
+        "(A.10): one-point visit",
+        "Proposition 5.1 and Theorem 5.6: inherited critical localization only"
+      ],
+      "used": "Finite current factorization and switching, GKS; lattice inputs only for the imported buffer estimate. No 4D Gaussian theorem, CJN bond monotonicity or independently assumed critical exponent."
+    },
+    {
+      "authors": [
+        "Michael Aizenman",
+        "Hugo Duminil-Copin",
+        "Vladas Sidoravicius"
+      ],
+      "identifier": "arXiv:1311.1937v3",
+      "url": "https://arxiv.org/html/1311.1937v3",
+      "location": [
+        "Corollaries 1.4/1.5 and Proposition B.1"
+      ],
+      "used": "Critical uniqueness in the inherited torus-to-free local passage; not a quantitative arm or mixing estimate."
+    },
+    {
+      "authors": [
+        "L. R. Ford Jr.",
+        "D. R. Fulkerson"
+      ],
+      "title": "Maximal Flow Through a Network",
+      "year": 1956,
+      "doi": "10.4153/CJM-1956-045-5",
+      "used": "Classical max-flow/min-cut attribution; the rectangular finite real-capacity proof is reproduced, not claimed novel."
+    }
+  ],
+  "prior_input": [
+    {
+      "path": "work/contact-transport-certificate.md",
+      "blob": "bfe5613b2dc818fcaaf2b84bb9a2b4dcacec10a8",
+      "used": "Unlabelled lower certificate and source mixing limitation. Full manuscript read from the published attached batch."
+    },
+    {
+      "path": "work/mixed-buffer-exterior-neutrality.md",
+      "blob": "25ce4b0216899dcaabdc3d807202f68ac3aff20c",
+      "used": "Sections 2 and 5.1--5.2, full marked sourced-plus-vacuum component TV and actual critical exit bound; proof reread, not new discovery."
+    },
+    {
+      "path": "work/native-component-finite-volume-localization.md",
+      "blob": "7884d5518d30a644b4882b25fff05251cf61dc5a",
+      "used": "Section 2 complete reflected screen, including squared boundary partition weighting and averaged comparison; full-screen content rather than odd-component subset inequality."
+    }
+  ],
+  "finite_assumption": [
+    "Finite free zero-field pair ferromagnet with finite nonnegative couplings",
+    "Original nonnegative common source and ordered G-weighted source pairs",
+    "Both fixed-pair marginals retained conditional on BOTH pair labels",
+    "Repeated marks retained even when parity cancels",
+    "Certified observed contact implies true underlying contact"
+  ],
+  "verification": {
+    "kind": "Complete finite analytic proof, inherited critical localization application, self-review, exact rational spin/current/flow tests; no independent-agent, referee or formal certification.",
+    "file": {
+      "work/source-resolved-contact-transport.md": {
+        "sha256": "c7aaf0e352b41cd5e1a5f385d60a1dea2338d92eda897a25b672c9f5eafb9c43",
+        "git_blob": "ac0804da424816db22c3ac549c8279f7d3c612ee",
+        "bytes": 25961
+      },
+      "work/review-source-resolved-contact-transport.md": {
+        "sha256": "96bbd211595e80e679bd37065d8d7881788d43220192f6991a37229e3475d176",
+        "git_blob": "5ec420b1975427de59fd5c88354804463ced1cda",
+        "bytes": 8397
+      },
+      "checks/check_source_resolved_transport.py": {
+        "sha256": "84d95e70b58aa94c241238f4c5f7f0f8c22e296c1c88b9d970881c0540281702",
+        "git_blob": "9771cc8e869751c8507a02f79daf7ad1fe6b34f2",
+        "bytes": 20217
+      },
+      "output/source-resolved-transport-checks.json": {
+        "sha256": "4a2ce1f89e2583d0c74f29cb208ceb4f63c1bca2f61ca82aaca48314e7728875",
+        "git_blob": "66a9daeebae80af4cc3107fc72433d764297527a",
+        "bytes": 10332
+      }
+    },
+    "oracle": {
+      "path": "checks/check_separator_contact_signature.py",
+      "sha256": "b5a6410041d5229b25a50eff1a87e9673f855a732871e58c455963b5e0362bcc",
+      "git_blob": "9ab3874619ff610ade05e265ad67327175dabafe",
+      "bytes": 19125
+    },
+    "coverage": {
+      "disjoint_subcoupling_entries": 817,
+      "fixed_channels": 426,
+      "graphs": 7,
+      "repeated_channels": 387
+    },
+    "abstract": {
+      "Hall_subsets": 256,
+      "empty_observation_included": true,
+      "rectangular_laws": 32,
+      "sharp_one_marginal_TV": "1/10"
+    },
+    "marked_deletions": 3,
+    "K4_all_couplings": "Exact integer polynomial identity and high-temperature subset enumeration; numerical coupling checks are regressions only."
+  },
+  "remaining_gap": "No positive expectation of a source-resolved geometric dual uniformly on the actual critical source sequence, no scale-independent reverse contact theorem, and no O1--O5 completion.",
+  "maintenance": "Five new own-unit files only. Ordinary Git transport failed DNS. Full-checkout consistency and central generated views unrun. Peer units and inherited oracle unchanged. Separate previously blocked publication not retried."
+}

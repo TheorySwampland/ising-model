@@ -12,6 +12,99 @@ Updated: 2026-10-06. Initial source snapshot: `f0b3f4bdf6165b10c6b543626709258e0
 | Required OS properties of the final field | Open as a conjunction | The fixed-power final field is not constructed. Several inherited tangent-field packages retain their own hypotheses and review status. |
 | Smooth separated correlations and all allowed Möbius maps | Open | Covariance identification or scale invariance alone does not establish the higher conformal hierarchy. |
 
+## Sixteenth batch: full current mixing and a quantitative annular response
+
+The [scope report](../work/review-sixteenth-batch-scope.md), [independent report review](../work/review-sixteenth-batch-report.md) and [source manifest](../input/sixteenth-batch-sources.json) record the nine principal proofs, the quantitative annular supplement, complete reviews and exact source archives. The initial checkpoint is \(\texttt{ddff5bbf64b1068af6b1abfe727342a64bf02927}\); a bounded source-resolved transport check uses \(\texttt{03a9bfc31af54729b01497f79235d6822eb4cde6}\). All 317 baseline own-unit files match the preceding publication before integration. Every original obligation above remains open.
+
+### 1. Full joint integer-current mixing
+
+For a fixed number \(s\) of independent original colors, each sourced color has one source in \(\Lambda_n\) and one outside \(\Lambda_N\). For sufficiently large \(N\) in the prescribed critical free state,
+
+\[
+\operatorname{TV}\big(\mathcal L(L_n,O_N),
+\mathcal L(L_n)\otimes\mathcal L(O_N)\big)
+\le C_s/\sqrt{\log N},
+\qquad n\le N^{1/600}.
+\tag{B16.1}
+\]
+
+Here the records contain every integer count, and \(O_N\) includes the entire exterior sigma-algebra. The [proof](../work/quantitative-current-mixing.md), [interaction review](../work/review-quantitative-current-mixing.md) and [root review](../work/review-quantitative-current-mixing-root.md) also give arbitrary far-endpoint local stability and the corresponding current-IIC limits. Arbitrary even sources are allowed in the finite folding lemma; the final mixing theorem still has at most one separated pair per sourced color and fixed \(s\).
+
+The actual sourced annular costs are \(C(1+n)^2/m\) and \(CM^3/N\), in their separately stated source geometries. The outer estimate retains \(G(x,u)\), includes coincident boundary vertices and sums a two-dimensional surface convolution before using the lower bound \(G(x,u)\ge cM^{-2}\). Regular-scale concentration and an exact common good submeasure yield full TV. All finite-volume normalizers are retained. No alpha-mixing-to-TV inference or weak convergence of an infinite connectivity event is used.
+
+The \(1/600\) window is a sufficient range for this joint argument. Earlier batch-fourteen full odd-source local limits already have larger windows; B16.1 is not presented as the first or largest local current-IIC window.
+
+### 2. The old pair exterior modulus now has a rate
+
+The [annular supplement](../work/quantitative-annular-deficit.md), independently [reviewed](../work/review-quantitative-annular-deficit.md), compares exactly the crossing-edge exterior in OA17 of [complete-odd-annular-bound.md](../work/complete-odd-annular-bound.md). A one-layer adjustment matches the new theorem's exterior convention.
+
+The direct mixture gives a \(1/\sqrt{\log N}\) near-root response. The retained quadratic source comparison improves it: the exact source-component tail satisfies \(\rho_H(N)\le CH^3/N\), while \(g_*(H)\ge cH^{-2}\), hence
+
+\[
+\mathfrak m_n(N)
+\le C\left[n/m+1/L+H^5/N\right]
+\tag{B16.2}
+\]
+
+under the full regular-annulus and buffer hierarchy. For a fixed \(0<\nu<1/10\), take \(m=N^b\), \(H=N^a\), \(\nu<b<a/2\), \(a<1/5\), and \(L\asymp\log N\). This proves
+
+\[
+\mathfrak m_{\lfloor N^\nu\rfloor}(N)
+\le C_\nu/\log N,\qquad 0<\nu<1/10.
+\tag{B16.3}
+\]
+
+The source-tail denominator is not canceled or dropped. It accounts for two of the five powers of \(H\).
+
+Substitution into OA24 gives a vanishing bound for the actual complete odd Taylor positive deficit with a sufficiently separated growing common buffer. The original \(H_{N,u}(z)\) denominator, far-event subprobability and complete source-order moment remain. The common buffer pays its full area; it does not retain the different proportional-buffer \(L^{-2}\) gain. This supersedes the previous batch's “no growing-window rate for this exterior modulus” status within the stated scale regime. B16.3 is not logarithmically integrable and does not estimate the signed Gaussian radial covariance.
+
+### 3. Deletion and actual histories
+
+The [relative-deletion potential](../work/relative-deletion-potential.md) retains deleted correlations and removes a spurious free-cut factor by exact exit summation. The [native-history proof](../work/native-history-forgetting.md), with [interaction](../work/review-native-history-forgetting.md) and [root](../work/review-native-history-root.md) reviews, averages with the original first-exit probability before expanding restored edges. The retained arbitrary near history does not acquire a discarded inverse amplitude.
+
+The [finite-source reflection supplement](../work/finite-source-reflection.md), with [review](../work/review-finite-source-reflection.md), replaces a parity-chain diameter cost by an explicit \((1+\tanh\beta_c)^m\) old-core cost. Fixed old cores have logarithmically integrable forgetting; appropriately bounded logarithmic edge counts are also allowed. The sampled past remains the original past, and the comparison is only of its revealed continuation, not of all untested current counts.
+
+The [mixing-normalization interface](../work/mixing-normalization-interface.md), fully audited in section 11 of the interaction mixing review, gives the actual finite-deletion ratio rate \(C/[d_B\sqrt{\log N}]\), with \(d_B\ge e^{-\beta_c|B|}\), under its source and support geometry. It also gives average conditional TV for an actual local history against the full remote counts. Under the original IIC, an individual zero-count event of probability \(p=d_Ba_B(x)>0\) retains \(1/(2p)\). A bounded edge-parity insertion gives the adjacent-source ratio and its limit one; summing microscopic ratios across the source cloud is still uncontrolled.
+
+### 4. Selected vacuum replacement keeps its density and base
+
+The [cycle proof](../work/vacuum-cycle-localization.md) and [review](../work/review-vacuum-cycle-localization.md) identify an exact conditional coloring kernel with ordered sources, selected index and original total fixed. The missing local cycle-image fraction has a \(D_N\)-weighted summable estimate. Its ordinary conditional consequence is an average of the conditional-kernel TV under the actual selected law; it uses the separately retained Binder bound and its stated template/radius restrictions, not a pointwise uniform estimate over all bases.
+
+The [selected swap proof](../work/selected-vacuum-swap.md), independently reconstructed by [radial](../work/review-selected-vacuum-swap.md) and [root](../work/review-selected-vacuum-swap-root.md), instead compares a local vacuum template with a fresh original vacuum marginal while preserving the actual source list, selected index, entire sourced current and original vacuum exterior. Its density change is exactly \(\Delta\rho_I=-\Delta M_B\) on the far event. Complete two-switch and Taylor sums give
+
+\[
+D_N(z)\operatorname{TV}(Q_{N,z},Q^{\rm ind}_{N,z})
+\le C_Zz^4N^{2\gamma-1/3},
+\qquad 0\le\gamma<1/6
+\tag{B16.4}
+\]
+
+for the stated \(N^\gamma\) template and buffer choice, \(0<z\le Z\). The fixed-template rate is \(N^{-1/3}\). Source-order and radial weights remain in the complete source law; only numerator majorants are broadened.
+
+The factor \(D_N=z^2-zM_N'/M_N\) is essential. Existing lower bounds for it do not make the resulting upper-bound majorants summable after division. That failure of the bound does not prove failure of ordinary selected-TV convergence. The selected base marginal is exactly unchanged, so this result does not shrink its source-position covariance. The pair-Palm flow also has a different color-source allocation, which cannot be changed for a color-specific test by a total-only switching identity.
+
+### 5. Reflected locality, convolution obstruction and finite certificates
+
+The [reflected two-current proof](../work/reflected-two-current-locality.md), with [independent review](../work/review-reflected-two-current-locality.md), reconstructs the finite peer screen and derives double-vacuum arm \( \mathbf P^{0,0}(0\leftrightarrow\partial\Lambda_r)\le4dG(2re_1)\). It yields \(C/r\) in three dimensions and a full-count local/exterior vacuum coupling. Its four-dimensional \(C/r^2\) implication is a new consequence of that peer proof, stronger than the inspected primary's stated logarithmic upper bound; it is not attributed to the single-current primary theorem.
+
+The [Gaussian convolution obstruction](../work/native-gaussian-convolution-obstruction.md), with [amplitude](../work/review-native-gaussian-convolution.md) and [root](../work/review-gaussian-convolution-root.md) reviews, proves \(B(g_D)/B(P_{2D}*g_D)\to0\) for constructed nonnegative sources in the original homogeneous model. The exact collision expansion and Lee–Yang estimates also give the stated normalized MGF order. Source profiles vary with \(D\); the result rules out a source-uniform monotonicity shortcut, not the original fixed Gaussian-flow or field-limit conjecture.
+
+The [contact](../work/review-contact-transport.md) and [source-resolved](../work/review-source-resolved-transport.md) transport audits, checked in a [separate review](../work/review-transport-adoption.md), preserve finite Hall/intersecting-family certificates, exact source-resolved domination, the finite \(K_4\) strict gap and marked-law stability/localization. A positive critical geometric certificate is not supplied.
+
+### 6. Precise remaining boundary
+
+For every candidate \(\Delta\), the original fixed-power variance limit requires
+
+\[
+\log V_f(e^\tau)-(6-2\Delta)\tau
+\]
+
+to converge to a finite real number. The interface proves this necessity from full-sequence dilation and the required two-point covariance, including exclusion of homogeneous contact terms. No bound on its actual signed derivative or a cancellation giving its Cauchy property has been obtained.
+
+The exact MGF radial equation still contains the source-position/sourced-exterior covariance under \(\Pi_{N,z}\), plus the already summable near/nonroot error, for example with \(s=d=\lfloor N^{1/3}\rfloor\). New local vacuum comparison preserves that base, and widely separated fixed-pair mixing has no proved density transfer to it. A comparable-scale estimate for this actual base and a convergent signed primitive remain the central normalization task. Full mixed-probe uniqueness, persistent non-Gaussianity, the OS conjunction and Möbius covariance remain separate obligations.
+
+All work is analytical. The artifact report verifies exact file identities, preserved baseline, JSON and local links. No new or old mathematical checker, finite-current enumeration, peer fixture program or critical simulation was run.
+
 ## Fifteenth batch: remote deletion and the bounded exterior flow
 
 The mathematical source checkpoint is `6a427f00b537682e2eef2cadf3c0a1dd7f38467f`, where all 265 own-unit files match the published fourteenth batch `b4652859f56093cb4059b90b97d005c819f54763`. The new proofs and their complete reviews are mapped in [fifteenth-batch-sources.json](../input/fifteenth-batch-sources.json). The [root scope report](../work/review-fifteenth-batch-scope.md), with [independent reporting review](../work/review-fifteenth-batch-report.md), preserves the original target and its remaining estimates. Every original obligation in the table above remains open.

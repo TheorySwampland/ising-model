@@ -1,0 +1,258 @@
+{
+  "schema": "ising-research-independent-proof-review-v1",
+  "research_date_utc": "2026-10-06",
+  "reviewer": "interaction_batch16",
+  "unit": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2",
+  "source_checkpoint": "ddff5bbf64b1068af6b1abfe727342a64bf02927",
+  "review": {
+    "scratch_path": "/workspace/scratch/721cd34a7607/batch16-interaction-review-quantitative-current-mixing.md",
+    "bytes": 32406,
+    "lines": 262,
+    "sha256": "308b8f61144880261a9c47bd7d98925979400aa2b54e44cbde70a1ee4f02ab8b",
+    "git_blob": "c186142464c1f3a9e036b8e13f1cf3bda2141501",
+    "suggested_unit_path": "work/review-quantitative-current-mixing.md",
+    "status": "frozen",
+    "decision": "PASS on both PM and NI"
+  },
+  "reviewed_artifacts": [
+    {
+      "scratch_path": "/workspace/scratch/721cd34a7607/batch16-amplitude-quantitative-current-mixing.md",
+      "bytes": 30797,
+      "lines": 413,
+      "sha256": "16f5264942b8601483867e43b642baf0a625faf605345ffb7b29898eda179c6b",
+      "git_blob": "8d0be7f535acafa29eb83295af7add58c5e5c9f1",
+      "short_id": "PM",
+      "read_scope": "All 413 lines read and independently reconstructed; final labeled-allocation sentence read directly after correction.",
+      "initial_full_read": {
+        "sha256": "a8453968d0796684be94d1fdd4e6e25d18c70a5eb155514f98dce96aa90bc92a",
+        "bytes": 30713,
+        "lines": 413,
+        "git_blob": "8d3b1d246d1676221d75b2a1625c5242eaac3205"
+      },
+      "only_author_change_after_first_read": "Partial-strand switching preserves each labeled allocation common weight; summing allocations recovers exact factorial coefficients, rather than numerical current-pair weights being pointwise fixed."
+    },
+    {
+      "scratch_path": "/workspace/scratch/721cd34a7607/batch16-amplitude-mixing-normalization-interface.md",
+      "bytes": 10856,
+      "lines": 171,
+      "sha256": "b3979bcdae51781b08c96b466cf247b400ceff0b794302a495c93ee61ad40d78",
+      "git_blob": "3e9b71f5c6c75e0b6823219a5e987f4b24328a5b",
+      "short_id": "NI",
+      "read_scope": "All 171 lines and NI1-NI16 read and independently reconstructed; no author modification requested."
+    }
+  ],
+  "review_history": [
+    {
+      "scratch_path": "/workspace/scratch/721cd34a7607/batch16-interaction-review-quantitative-current-mixing-pm-only.md",
+      "bytes": 24294,
+      "lines": 191,
+      "sha256": "1694e7988faae38744151055c5689077a6a701b5455a4585c4f8f46ba7595213",
+      "git_blob": "a3022214f59d04c576fc706f43255f4638193d49",
+      "scope": "Initial PM-only complete review, including the new exterior near-root response IP8. The final review has these exact bytes as its prefix and appends the complete NI audit."
+    }
+  ],
+  "primary_sources": [
+    {
+      "id": "ADC",
+      "url": "https://arxiv.org/html/1912.07973v4",
+      "fresh_complete_read_scopes": [
+        "Corollary 5.8 full proof and its Simon-Lieb setup: HTML 880-914.",
+        "Proposition 5.9 full proof and regular-gradient consequence: HTML 915-944.",
+        "Definition 5.11 and Theorem 5.12 full proof: HTML 951-994.",
+        "Regular-set and weighted occupation setup, full Proposition 6.6 proof including both scale cases: HTML 1083-1159.",
+        "Lemma A.1 full finite component-deletion proof: HTML 1404-1425.",
+        "Proposition A.3 complete same-domain two-mark proof: HTML 1451-1477."
+      ],
+      "observed_refs": [
+        "turn519view0",
+        "turn524view0",
+        "turn524view1",
+        "turn524view2",
+        "turn524view3",
+        "turn524view4",
+        "turn526view0",
+        "turn522view5"
+      ],
+      "scope_findings": [
+        "Regular-scale abundance requires d>2 and therefore covers d=3.",
+        "The concentration proof uses regular-scale estimates and finite same-domain two-mark switching; the d>=4 annular geometric lemma is a separate input not imported into PM.",
+        "Sparse dyadic labels must be distinguished from selected-scale rank in the decay summation.",
+        "The same-scale visit sum is safely bounded by chi_(4p); PM does not reuse the too-small printed chi_(2p) radius.",
+        "Only the reconstructed regular-annulus gradient consequence is used; the printed general prefactor has a reversed correlation ratio.",
+        "Review IP4-IP6 reconstruct A.3 by exact double component-deletion factors and avoid the mixed printed source labels."
+      ],
+      "not_freshly_read_as_part_of_this_review": "The full spectral and sliding susceptibility construction remains a retained previously audited foundational input; this review does not claim a new full audit of all transfer-matrix machinery."
+    },
+    {
+      "id": "Panis",
+      "url": "https://arxiv.org/html/2406.15243v1",
+      "fresh_complete_read_scopes": [
+        "Entire section 5, HTML 612-802: regular scales, normalized occupation U, good event, both annular crossing estimates, common switching weights, and two endpoint regularization steps."
+      ],
+      "earlier_complete_reads_in_this_branch": [
+        "Section 2.1 random currents and switching.",
+        "Theorem 2.4 complete stated scope.",
+        "Theorem 3.1 complete local current-IIC proof, section 3.1 through equation 3.9."
+      ],
+      "observed_refs": [
+        "turn519view1",
+        "turn521view2",
+        "turn521view3",
+        "turn522view4",
+        "turn525view0",
+        "turn525view1",
+        "turn525view2",
+        "turn525view3"
+      ],
+      "scope_findings": [
+        "The existing d=3 annular proof was qualitative and used backbone-deleted currents and FK domination; no rate is inferred from that qualitative result.",
+        "PM supplies new original-current annular bounds and a full joint-count switching comparison.",
+        "The original local IIC limit is used at fixed radii before varying the uniform theorem parameters.",
+        "Printed good/complement and H/F inconsistencies are not premises of the new proof."
+      ]
+    },
+    {
+      "id": "DCP",
+      "url": "https://arxiv.org/html/2404.05700v2",
+      "earlier_complete_reads_in_this_branch": [
+        "Section 2.1, full folded definitions and Lemma 2.2 involution.",
+        "Full Lemma 2.3 proof and Lemma 2.4 proof including equations 2.12-2.14."
+      ],
+      "adopted_scope": "Finite labeled single-current folded-path algebra. The arbitrary even-source extension including plane sources is proved and audited directly in PM and this review.",
+      "explicit_exclusion": "The peer double-vacuum screen and its four-dimensional strength are not premises of PM3."
+    }
+  ],
+  "retained_own_source_interface": [
+    {
+      "path": "work/finite-deletion-potential.md",
+      "sha256": "8d3489fab7bfffcc6313d95dc3fb762f7979541d9ecc43f947b6d2aa01166ded",
+      "git_blob": "b1637ba8ca7d3910f3b9879e1c89f98625366a9e",
+      "read_scope": "Previously complete 196-line proof read and reconstructed in this branch; retained finite partition ratio and positive-probability conditioned IIC construction."
+    },
+    {
+      "review_path": "/workspace/scratch/721cd34a7607/batch16-interaction-review-native-history-forgetting.md",
+      "sha256": "2c89ad5088e98a45e386920e727e34298fdfba1949204303a97105fd1ee67e60",
+      "git_blob": "250d0f956bc49aa279a6d298bdb13c336d30ae7d",
+      "scope": "Earlier full RD/NH audit retains native deletion/history probabilities and distinguishes distant exterior from complete future continuation."
+    }
+  ],
+  "verified_claims": [
+    {
+      "labels": [
+        "PM7",
+        "PM8",
+        "PM9"
+      ],
+      "result": "Arbitrary finite even-source folding with the right event retained; exact source normalizer and repeated-occurrence Wick domination."
+    },
+    {
+      "labels": [
+        "PM11",
+        "PM13",
+        "PM14"
+      ],
+      "result": "Actual original current annular cut bounds C(1+n)^2/m and CM^3/N, including surface-source coincidences."
+    },
+    {
+      "labels": [
+        "PM15",
+        "PM16",
+        "PM17"
+      ],
+      "result": "Dimension-three second moment C_s/K from a fixed separated regular list; no bubble or four-dimensional intersection input."
+    },
+    {
+      "labels": [
+        "PM19",
+        "PM20"
+      ],
+      "result": "Shared good subprobability measure with the original U-weighted law, giving full integer-count joint TV after finite-projection passage."
+    },
+    {
+      "labels": [
+        "PM24",
+        "PM27",
+        "PM28",
+        "PM29",
+        "PM30"
+      ],
+      "result": "For fixed s and 1<=n<=N^(1/600), full original and IIC local/exterior mixing and all-far-endpoint local response bounded by C_s/sqrt(log N)."
+    },
+    {
+      "labels": [
+        "IP4",
+        "IP5",
+        "IP6"
+      ],
+      "result": "Independent finite same-domain derivation of the two-mark visit inequality via exact double-vacuum component-deletion factors."
+    },
+    {
+      "labels": [
+        "IP8"
+      ],
+      "result": "Additional review corollary: with far y fixed and x,x_prime inside the small window, complete exterior TV <=2e+C_s n/m, hence C_s/sqrt(log N) at the displayed powers.",
+      "status": "Derived in this review; independently checked by root and amplitude; frozen author manuscript unchanged."
+    },
+    {
+      "labels": [
+        "NI3",
+        "NI5"
+      ],
+      "result": "Uniform finite-deletion amplitude error with actual d_B retained, including explicitly bounded growing edge sets."
+    },
+    {
+      "labels": [
+        "NI6",
+        "NI7",
+        "NI8",
+        "NI9"
+      ],
+      "result": "Exact conditional-TV disintegration, native history average, and factor 2p_B for one conditioned deletion; positive conditioning probability remains required."
+    },
+    {
+      "labels": [
+        "NI10",
+        "NI11",
+        "NI12"
+      ],
+      "result": "Finite count insertion converted to bounded local parity observable; reciprocal IIC limits force the local ratio limit to one, with the PM logarithmic modulus and linear path accumulation cost."
+    },
+    {
+      "labels": [
+        "NI13",
+        "NI14",
+        "NI15",
+        "NI16"
+      ],
+      "result": "Correct necessary fixed-power Gaussian-variance limit and signed primitive. Full-sequence dilation homogeneity and 2Delta<3 exclude contact covariance terms."
+    }
+  ],
+  "limitations": [
+    "Exactly beta_c, prescribed free nearest-neighbor critical law on Z3; no quantitative near-critical uniformity.",
+    "Fixed number of independent colors; one pair per sourced color. No growing-cardinality or arbitrary multi-pair single-color claim.",
+    "The stated mixing rate is not integrable in dN/N and is not summable on dyadic scales.",
+    "No transfer through an uncontrolled surplus density or a chosen rare-history denominator.",
+    "The exterior near-root response only permits roots in the common small window; it does not control accumulated macroscopic source translation.",
+    "The actual comparable-scale amplitude derivative and RP20 source-position covariance remain unbounded by these results.",
+    "Original fixed pure power, full field-law sequence, persistent non-Gaussianity, OS completion, and Mobius covariance remain OPEN."
+  ],
+  "limit_order": [
+    "Fix all source positions and window radii; choose a finite regular radius list and its finite intermediate vertex sets from the infinite critical correlation.",
+    "Prove labeled switching and reweighting on arbitrary finite free graphs, with each graph own correlation normalizers and every count retained.",
+    "Bound limsup occupation second moments using finite same-domain diagrams; pass fixed support crossing cylinders before applying reflected full-lattice bounds.",
+    "Pass finite local/exterior count projections, then use increasing finite sigma-algebras for full exterior TV.",
+    "Send far endpoints to infinity at fixed count projections for IIC, then exhaust exterior counts.",
+    "Only afterwards vary n and N in the uniform growing-window range."
+  ],
+  "verification": {
+    "mathematical_programs": [],
+    "metadata_checks": [
+      "source and draft byte counts",
+      "SHA256",
+      "Git blob identities",
+      "final PM+NI review contains the exact PM-only review bytes as a prefix"
+    ],
+    "peer_and_repository_mutations": "none",
+    "original_target_status": "OPEN"
+  }
+}

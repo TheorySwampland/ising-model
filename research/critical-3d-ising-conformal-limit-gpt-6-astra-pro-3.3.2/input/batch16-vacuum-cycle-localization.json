@@ -1,0 +1,191 @@
+{
+  "artifact_type": "analytical proof and source ledger",
+  "research_date_utc": "2026-10-06",
+  "batch": 16,
+  "branch": "interaction_batch16",
+  "unit": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2",
+  "repository_source_checkpoint": "ddff5bbf64b1068af6b1abfe727342a64bf02927",
+  "own_preceding_publication": "bfe620bfd789c0d0b9aac7b5f316db4e8df96658",
+  "original_problem_status": "OPEN",
+  "original_problem": "Critical nearest-neighbor 3D Ising: fixed c*a^(3-Delta), Delta in (1/2,1), full a down to zero S-prime limit and all mixed Schwartz moments, non-Gaussian law, OS axioms, smooth separated-point full Mobius covariance with normalized two-point function.",
+  "scope": {
+    "writes": "Only batch16-interaction-* scratch Markdown/JSON artifacts; no repository or peer file edits.",
+    "other_units": "Read-only and equal status. A review label is not a proof premise.",
+    "AGENTS2_read": false,
+    "mathematical_execution": "None. No enumeration, simulation, current-count cutoff, scaling fit, or numerical theorem test.",
+    "metadata_execution": "uv run python used only for byte, line, SHA256 and Git-blob metadata."
+  },
+  "proof": {
+    "path": "/workspace/scratch/721cd34a7607/batch16-interaction-vacuum-cycle-localization.md",
+    "bytes": 35645,
+    "lines": 456,
+    "sha256": "8f0cf5bdc82ba15d27097616687cead724edc842003abceab3cac92446c851e6",
+    "git_blob": "db30373b1107928d624d7b70b5629c9b4543fd92",
+    "status": "Frozen for independent root and radial audits; no review verdict presumed."
+  },
+  "revision_history": [
+    {
+      "stage": "Initial no-rate draft",
+      "bytes": 26188,
+      "lines": 376,
+      "sha256": "9047bc79a9f639a320b5a9dd7da8e7d6e58631f3bb7eabe6ff2a0bf4bedc02b3",
+      "git_blob": "c12ee80e629cba0504be8c9589b2eafa86431eb2",
+      "proved": "Exact finite cycle-space deficit and actual selected-law averaging bounded by a fixed sourceless odd-component tail.",
+      "limitation_at_that_stage": "Only qualitative nonpercolation was used; a logarithmic radius moment was explicitly left unproved."
+    },
+    {
+      "stage": "Quantitative primary-source revision",
+      "sha256": "8f0cf5bdc82ba15d27097616687cead724edc842003abceab3cac92446c851e6",
+      "change": "A finite reflected SINGLE-current strand involution plus the d=3 infrared bound proves the positive-support radius tail at most 6*q(2r) at most C/r; the odd-component modulus and native localization error inherit this rate.",
+      "previous_gap_status": "The logarithmic radius moment identified in the initial draft is now proved finite. No inference from almost-sure finiteness to integrability is used."
+    }
+  ],
+  "claims": [
+    {
+      "id": "VC3-VC5",
+      "claim": "Complete surplus-selected law retains ordered source occurrences and collisions, the original vacuum/sourced pair, c_I-2 bias, exact W=M*D normalizer, and D/W=1/M."
+    },
+    {
+      "id": "VC6-VC12",
+      "claim": "Given the actual integer total, physical parity is uniform on the simple positive-support cycle space. All-count local kernels use the same independent parity-conditioned binomial count kernels. Exact TV=1-2^(-d_R), directed KL=d_R log 2."
+    },
+    {
+      "id": "VC13-VC18",
+      "claim": "Failure of local projected-cycle admissibility is witnessed by an escaping original vacuum odd component. Complete actual-law averaging gives D*E(delta_R) <= eta_E(R)*z^4*v_f^2*exp(z^2*v_f/2)/M_f. Gaussian normalization has v_f=1."
+    },
+    {
+      "id": "VC19-VC24",
+      "claim": "The complete source/selected-index/integer-total base marginal, including the entire exterior, is exactly unchanged. Every bounded original-total test J remains in the D-weighted L1 comparison. Complete source-order and radial weights satisfy the same modulus."
+    },
+    {
+      "id": "VC25-VC27",
+      "claim": "Single-edge deficit is exactly half the full-nonbridge/local-bridge detour event. Its source-weighted native expectation and parity-score localization error inherit the vacuum-tail bound."
+    },
+    {
+      "id": "VC33-VC35",
+      "claim": "Finite coordinate-plane reflection, equal mirrored couplings, all plane counts retained separately: a labeled folded-strand involution toggles exactly x and its reflection, proving vacuum folded-hit partition mass equals the two-source partition function."
+    },
+    {
+      "id": "VC36-VC37",
+      "claim": "For each fixed face use its own symmetric finite exhaustion and only a finite cube-first-exit cylinder. After its free-current local limit, sum the six faces: single-vacuum positive arm <= 6*q(2r) <= C/r. Consequently eta_E(R) <= min(1,6*|E|*q(2*floor(R-r_star)+2)) <= min(1,C*|E|/(1+R-r_star))."
+    },
+    {
+      "id": "VC28-VC32",
+      "claim": "Fixed-template power windows R=N^alpha give native errors O(z^4*N^(-alpha)), integrable in dN/N. Template edge cost is explicit; s<=C*N^gamma, R=N^alpha and 3*gamma<alpha suffice for polynomially growing nearest-neighbor templates with bounded test norms."
+    }
+  ],
+  "nonclaims_and_retained_obstacles": [
+    "No arm estimate for a union of two sourceless currents.",
+    "No infinite folded-plane-event continuity or infinite folded-hit equality.",
+    "No infinite product formula for conditional current colors; fixed finite-source component localization precedes the complete Taylor sum.",
+    "No independent replacement of an actual exterior or local total.",
+    "No uniform bound on inverse D_N.",
+    "No source/total-only covariance estimate: replacing the color kernel keeps these observables' joint law and covariance exactly unchanged.",
+    "The actual local-total/exterior dependence and native macroscopic source-position covariance still need a new estimate.",
+    "No fixed-power amplitude integral, full-sequence uniqueness, non-Gaussianity, OS reconstruction, or conformal covariance theorem is established."
+  ],
+  "local_reading_ledger": [
+    {
+      "path": "AGENTS.md",
+      "read_scope": "Full 30 lines",
+      "bytes": 997,
+      "sha256": "afe333ebbc3f829b825e8687cf14fe4281a03f577c9cb0444e46990ce3ec6a92",
+      "git_blob": "a25aef365903faa0f4faed1f8b6255385620b25d"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/ENTRY.md",
+      "read_scope": "Full 27 lines",
+      "bytes": 3159,
+      "sha256": "550fd7836f969dcda7af929c93cf24976bdbddffe59b5c11d0db093e9dfcbd5b",
+      "git_blob": "b84b6a5f8034785c81ecb7ef58c9bcf93d27511a"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/input/problem.md",
+      "read_scope": "Full 18 lines",
+      "bytes": 2616,
+      "sha256": "21316aa9a66bea60c1372a682ac81416f84fa385c304cf0f89fe33d8a00ca816",
+      "git_blob": "f6353098d2c237c8bab5945f08eb0496ab962083"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/total-fiber-capped-interaction.md",
+      "read_scope": "Full 643 lines",
+      "bytes": 37571,
+      "sha256": "220ded8d52081e4d38c8bee2602762a2d81c20f52d84e2a1836454e6d38b2b3b",
+      "git_blob": "7110980745bd65e1ec35e45b35b5dc6b9dcdc9c7",
+      "use": "Actual selected law, physical cycle kernels, complete Gaussian source weights, and fixed-source passage, reconstructed in this proof."
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-total-fiber-capped-interaction.md",
+      "read_scope": "Full 187 lines",
+      "bytes": 22826,
+      "sha256": "662b680b9bee705644d613c700a2b8bada0eed2e3c7d22bbf8339bef3c98f2db",
+      "git_blob": "898628480c5b86823f402f26ebbdaa785e1d0cac",
+      "use": "Independent audit checked; verdict not a proof premise."
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-interaction-source.md",
+      "read_scope": "Full 175 lines",
+      "bytes": 15218,
+      "sha256": "5bfe8ce5e96166e9fd8388d6f3bdc025c4eb8a08f5175ab66c8804cb08e494f7",
+      "git_blob": "fc512b7c2473814388e935b124e23403764d5c8a",
+      "use": "Source and colored-separator limitation audit; no peer theorem adopted through a review label."
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/pair-palm-signed-flow.md",
+      "read_scope": "Full 466 lines",
+      "bytes": 28218,
+      "sha256": "a07afb6222807a51e336c6f5faf2f1fb11c0cf9e13878f827fc48acde720c2f3",
+      "git_blob": "201495cc415022cb4c2ef8d9d768270151648749",
+      "use": "Check that the native radial source-position/total covariance survives color replacement exactly."
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/output/status.md",
+      "read_scope": "Only lines 1-170 of 1574. Hash covers full bytes as metadata, not a full-reading claim.",
+      "bytes": 121757,
+      "sha256": "e1c5a76af27556ad9590a2030c39477f1d7273d02ae2b78112baeb52c7982c55",
+      "git_blob": "e20c5837cc6f54c301222467dd8b8d1551f0e47c"
+    }
+  ],
+  "primary_source_ledger": [
+    {
+      "url": "https://arxiv.org/html/1912.07973v4",
+      "title": "Marginal triviality of the scaling limits of critical 4D Ising and phi4 models",
+      "authors": "Aizenman and Duminil-Copin",
+      "read_scope": "Current definitions and switching discussion in section 3.1, equations (3.1)-(3.9), and section 3.2 through (3.14), including footnote 3 and the passage around (3.10).",
+      "adopted": "Critical free-current local passage and absence of infinite positive components in a union with fixed finite source sets; classical switching definitions.",
+      "retained_deep_input": "Underlying critical-continuity theorem is not reproved.",
+      "excluded": "No 4D mixing rate, bubble exponent, or limiting theorem transferred to 3D."
+    },
+    {
+      "url": "https://arxiv.org/html/2404.05700v2",
+      "title": "New lower bounds for the (near) critical Ising and phi4 models' two-point functions",
+      "authors": "Duminil-Copin and Panis",
+      "read_scope": "Section 2.1 current definitions, complete Lemma 2.2 involution, section 2.2 folded-edge definitions, full Lemma 2.3 and proof (2.6)-(2.7) to its end, and full Lemma 2.4 and proof (2.12)-(2.14); infrared statement (1.6) also read.",
+      "adopted": "Finite reflected-current identity in the vacuum specialization and the d>=3, beta<=beta_c infrared upper bound recalled there.",
+      "reconstructed": "Complete finite strand-color involution with plane counts retained, source parity verified, symmetric domain and matching couplings explicit; own finite first-exit cylinder passage avoids infinite folded-event continuity.",
+      "retained_deep_input": "The underlying infrared theorem is retained as a published input; its full reflection-positivity proof is not reproduced.",
+      "scope_check": "Lemma 2.4 explicitly includes d=3. The finite reflection involution has no dimension restriction. No unrelated higher-dimensional theorem needed."
+    },
+    {
+      "url": "https://arxiv.org/html/2510.23423v2",
+      "read_scope": "Discovery use: abstract, relevant one-arm discussion, folded-current definitions in section 5.5, and Lemma 5.16 relation, with stated high-dimensional scope inspected.",
+      "adopted": "No theorem adopted. Led to the original d>=3 Duminil-Copin-Panis proof.",
+      "scope_check": "No high-dimensional double-current one-arm estimate transported to 3D."
+    },
+    {
+      "url": "https://arxiv.org/abs/2506.10765",
+      "read_scope": "Abstract/discovery only; requested HTML did not yield usable proof.",
+      "adopted": "None"
+    },
+    {
+      "url": "https://arxiv.org/abs/2603.28520",
+      "read_scope": "Abstract/discovery only, supercritical loop/current mixing context.",
+      "adopted": "None"
+    }
+  ],
+  "peer_transport_checkpoint": {
+    "source_checkpoint": "ddff5bbf64b1068af6b1abfe727342a64bf02927",
+    "status_for_this_branch": "Root fetched peer contact-transport source and reviews. This branch did not read or adopt those new peer files; root is auditing them separately.",
+    "reason": "The native single-vacuum reflection rate became the stronger immediate quantitative route."
+  }
+}

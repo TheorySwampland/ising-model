@@ -1,0 +1,5341 @@
+{
+  "schema": "ising-3.3.2-batch16-artifact-identity-v1",
+  "research_date": "2026-10-06",
+  "verification_kind": "file identity and declared local write scope only",
+  "mathematical_checker": false,
+  "mathematical_truth_certified": false,
+  "original_problem_status": "OPEN: fixed pure power, full real-mesh field and mixed moments, persistent non-Gaussianity, full OS and Mobius covariance are not proved.",
+  "manifest": {
+    "path": "input/sixteenth-batch-sources.json",
+    "bytes": 71100,
+    "sha256": "9aa3fa44aad5bf0dd81a4cb9095eb3b1a60221c2fdfa3c46d7b76aa7dee0b3ce",
+    "git_blob": "c231d0dc199635c9b58a975475704c5c076e71e2"
+  },
+  "script": {
+    "path": "checks/check_sixteenth_batch_artifact.py",
+    "bytes": 8016,
+    "sha256": "948a13bf96dba9ef19227927d82037b301d6bb063f3978771f22f65234bdfc22",
+    "git_blob": "c3aafab6751a4181ea47089755bea2b2705a1eb5"
+  },
+  "peer_source_checks": [
+    {
+      "source_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/checks/check_contact_transport_certificate.py",
+      "archive_path": "input/batch16-peer/pro/checks/check_contact_transport_certificate.py",
+      "match": true
+    },
+    {
+      "source_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/input/sources/contact-transport-certificate.json",
+      "archive_path": "input/batch16-peer/pro/input/sources/contact-transport-certificate.json",
+      "match": true
+    },
+    {
+      "source_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/output/contact-transport-checks.json",
+      "archive_path": "input/batch16-peer/pro/output/contact-transport-checks.json",
+      "match": true
+    },
+    {
+      "source_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/contact-transport-certificate.md",
+      "archive_path": "input/batch16-peer/pro/work/contact-transport-certificate.md",
+      "match": true
+    },
+    {
+      "source_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/review-contact-transport-certificate.md",
+      "archive_path": "input/batch16-peer/pro/work/review-contact-transport-certificate.md",
+      "match": true
+    },
+    {
+      "source_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/checks/check_source_resolved_transport.py",
+      "archive_path": "input/batch16-peer/pro/checks/check_source_resolved_transport.py",
+      "match": true
+    },
+    {
+      "source_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/input/sources/source-resolved-contact-transport.json",
+      "archive_path": "input/batch16-peer/pro/input/sources/source-resolved-contact-transport.json",
+      "match": true
+    },
+    {
+      "source_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/output/source-resolved-transport-checks.json",
+      "archive_path": "input/batch16-peer/pro/output/source-resolved-transport-checks.json",
+      "match": true
+    },
+    {
+      "source_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/review-source-resolved-contact-transport.md",
+      "archive_path": "input/batch16-peer/pro/work/review-source-resolved-contact-transport.md",
+      "match": true
+    },
+    {
+      "source_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/source-resolved-contact-transport.md",
+      "archive_path": "input/batch16-peer/pro/work/source-resolved-contact-transport.md",
+      "match": true
+    },
+    {
+      "source_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/native-component-finite-volume-localization.md",
+      "archive_path": "input/batch16-peer/pro/work/native-component-finite-volume-localization.md",
+      "match": true
+    },
+    {
+      "source_path": "research/critical-3d-ising-conformal-limit/work/reflected-current-screen.md",
+      "archive_path": "input/batch16-peer/predecessor/work/reflected-current-screen.md",
+      "match": true
+    },
+    {
+      "source_path": "research/critical-3d-ising-conformal-limit/work/current-hit-prediction.md",
+      "archive_path": "input/batch16-peer/predecessor/work/current-hit-prediction.md",
+      "match": true
+    },
+    {
+      "source_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/input/sources/native-component-localization.json",
+      "archive_path": "input/batch16-peer/pro/input/sources/native-component-localization.json",
+      "match": true
+    }
+  ],
+  "local_link_checks": [
+    {
+      "path": "README.md",
+      "target": "input/problem.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "README.md",
+      "target": "work/quantitative-current-mixing.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "README.md",
+      "target": "work/review-quantitative-current-mixing.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "README.md",
+      "target": "work/review-quantitative-current-mixing-root.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "README.md",
+      "target": "work/full-taylor-ghost-annulus.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "README.md",
+      "target": "work/quantitative-annular-deficit.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "README.md",
+      "target": "work/review-quantitative-annular-deficit.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "README.md",
+      "target": "work/mixing-normalization-interface.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "README.md",
+      "target": "work/relative-deletion-potential.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "README.md",
+      "target": "work/native-history-forgetting.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "README.md",
+      "target": "work/finite-source-reflection.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "README.md",
+      "target": "work/selected-vacuum-swap.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "README.md",
+      "target": "work/review-selected-vacuum-swap.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "README.md",
+      "target": "work/review-selected-vacuum-swap-root.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "README.md",
+      "target": "work/vacuum-cycle-localization.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "README.md",
+      "target": "work/mixing-normalization-interface.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "README.md",
+      "target": "work/pair-palm-signed-flow.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "README.md",
+      "target": "work/native-gaussian-convolution-obstruction.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "README.md",
+      "target": "work/reflected-two-current-locality.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "README.md",
+      "target": "work/review-contact-transport.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "README.md",
+      "target": "work/review-source-resolved-transport.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "README.md",
+      "target": "work/review-sixteenth-batch-scope.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "README.md",
+      "target": "work/review-sixteenth-batch-report.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "README.md",
+      "target": "input/sixteenth-batch-sources.json",
+      "exists_within_unit": true
+    },
+    {
+      "path": "README.md",
+      "target": "work/remote-deletion-prefix-variation.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "README.md",
+      "target": "work/review-remote-deletion-prefix-variation.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "README.md",
+      "target": "work/first-exit-flux-history.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "README.md",
+      "target": "work/finite-deletion-potential.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "README.md",
+      "target": "work/review-first-exit-hardy-potential.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "README.md",
+      "target": "work/pair-palm-signed-flow.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "README.md",
+      "target": "work/review-pair-palm-signed-flow.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "README.md",
+      "target": "work/complete-odd-annular-bound.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "README.md",
+      "target": "work/review-complete-odd-annular-bound.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "README.md",
+      "target": "work/total-fiber-capped-interaction.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "README.md",
+      "target": "work/review-total-fiber-capped-interaction.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "README.md",
+      "target": "work/review-fifteenth-batch-scope.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "README.md",
+      "target": "work/review-fifteenth-batch-report.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "README.md",
+      "target": "input/fifteenth-batch-sources.json",
+      "exists_within_unit": true
+    },
+    {
+      "path": "README.md",
+      "target": "work/full-taylor-ghost-annulus.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "README.md",
+      "target": "work/review-full-taylor-ghost-annulus.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "README.md",
+      "target": "work/critical-regular-annulus.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "README.md",
+      "target": "work/review-critical-regular-annulus.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "README.md",
+      "target": "work/review-ghost-field-removal.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "README.md",
+      "target": "work/full-taylor-polynomial-density.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "README.md",
+      "target": "work/review-full-taylor-polynomial-density.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "README.md",
+      "target": "work/review-finite-cube-source-adoption.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "README.md",
+      "target": "work/complete-source-separation.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "README.md",
+      "target": "work/review-complete-source-separation.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "README.md",
+      "target": "work/marked-source-local-comparison.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "README.md",
+      "target": "work/review-marked-source-local-comparison.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "README.md",
+      "target": "work/gaussian-amplitude-record.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "README.md",
+      "target": "work/review-gaussian-amplitude-record.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "README.md",
+      "target": "work/green-localization-critical-flux.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "README.md",
+      "target": "work/review-green-localization-critical-flux.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "README.md",
+      "target": "work/review-growing-window-pair-iic-adoption.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "README.md",
+      "target": "work/review-local-pin-flux-adoption.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "README.md",
+      "target": "work/review-concurrent-critical-annulus.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "README.md",
+      "target": "work/review-concurrent-odd-source-deficit.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "README.md",
+      "target": "work/review-concurrent-odd-source-consequence.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "README.md",
+      "target": "output/status.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "README.md",
+      "target": "work/review-fourteenth-batch-scope.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "README.md",
+      "target": "input/fourteenth-batch-sources.json",
+      "exists_within_unit": true
+    },
+    {
+      "path": "README.md",
+      "target": "work/variance-density-envelope.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "README.md",
+      "target": "work/review-variance-density-envelope.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "README.md",
+      "target": "work/envelope-information-boundary.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "README.md",
+      "target": "work/review-envelope-information-boundary.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "README.md",
+      "target": "work/positive-lattice-covariance-boundary.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "README.md",
+      "target": "work/review-positive-lattice-covariance-boundary.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "README.md",
+      "target": "work/massive-green-covariance-boundary.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "README.md",
+      "target": "work/review-massive-green-covariance-boundary.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "README.md",
+      "target": "work/full-source-gaussian-center.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "README.md",
+      "target": "work/full-list-gaussian-tail.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "README.md",
+      "target": "work/uniform-four-label-endpoint.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "README.md",
+      "target": "work/review-full-source-gaussian-center.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "README.md",
+      "target": "work/review-complete-source-center-and-tail.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "README.md",
+      "target": "work/review-uniform-four-label-endpoint.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "README.md",
+      "target": "work/full-taylor-local-current-limit.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "README.md",
+      "target": "work/review-complete-taylor-local-limit.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "README.md",
+      "target": "work/review-even-taylor-current-record.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "README.md",
+      "target": "work/review-local-source-and-annular-comparison.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "README.md",
+      "target": "work/annular-current-tail.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "README.md",
+      "target": "work/review-cycle-cut-contact.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "README.md",
+      "target": "work/review-source-normalized-return-flux.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "README.md",
+      "target": "work/review-root-source-palm.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "README.md",
+      "target": "output/status.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "README.md",
+      "target": "work/review-thirteenth-batch-scope.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "README.md",
+      "target": "input/thirteenth-batch-sources.json",
+      "exists_within_unit": true
+    },
+    {
+      "path": "README.md",
+      "target": "work/gaussian-radius-memory.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "README.md",
+      "target": "work/gaussian-radius-positive-moments.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "README.md",
+      "target": "work/review-gaussian-radius-memory.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "README.md",
+      "target": "work/review-gaussian-radius-positive-moments.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "README.md",
+      "target": "work/full-taylor-vacuum-response.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "README.md",
+      "target": "work/review-full-taylor-vacuum-response.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "README.md",
+      "target": "work/free-boundary-source-response.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "README.md",
+      "target": "work/review-free-boundary-deficit.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "README.md",
+      "target": "work/vacuum-count-response.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "README.md",
+      "target": "work/review-vacuum-count-response.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "README.md",
+      "target": "work/direct-component-vacuum-response.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "README.md",
+      "target": "work/gaussian-radial-square-convolution.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "README.md",
+      "target": "work/gaussian-rv-native-path-lower-bound.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "README.md",
+      "target": "work/review-deletion-kernel-response.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "README.md",
+      "target": "work/review-direct-component-response.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "README.md",
+      "target": "work/review-square-convolution-native-path.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "README.md",
+      "target": "work/review-fan-folded-cjn-batch12.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "README.md",
+      "target": "work/cjn-restricted-colouring-counterexample.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "README.md",
+      "target": "work/review-source-window-and-covariance-batch12.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "README.md",
+      "target": "work/review-concurrent-common-source-forest-batch12.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "README.md",
+      "target": "work/review-late-odd-source-mixing.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "README.md",
+      "target": "work/review-late-augmentation-obstructions.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "README.md",
+      "target": "work/review-late-folded-current-measures.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "README.md",
+      "target": "work/review-exact-checkers-batch12.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "README.md",
+      "target": "output/status.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "README.md",
+      "target": "work/review-radius-vacuum-boundary-root.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "README.md",
+      "target": "input/radius-vacuum-sources.json",
+      "exists_within_unit": true
+    },
+    {
+      "path": "README.md",
+      "target": "work/uniform-real-tilt-cumulant-control.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "README.md",
+      "target": "work/review-uniform-real-tilt-control.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "README.md",
+      "target": "work/gaussian-pinning-residual.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "README.md",
+      "target": "work/inverse-covariance-real-tilt.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "README.md",
+      "target": "work/review-pinning-and-inverse-covariance.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "README.md",
+      "target": "work/positive-tilt-source-multiplicity.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "README.md",
+      "target": "work/positive-tilt-radial-response.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "README.md",
+      "target": "work/even-taylor-surplus-radial-flow.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "README.md",
+      "target": "work/surplus-four-point-weighted-comparison.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "README.md",
+      "target": "work/review-even-taylor-surplus.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "README.md",
+      "target": "work/review-surplus-weighted-comparison.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "README.md",
+      "target": "work/real-tilt-energy-balance.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "README.md",
+      "target": "work/review-real-tilt-balance.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "README.md",
+      "target": "work/review-positive-tilt-profile-batch11.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "README.md",
+      "target": "work/review-positive-tilt-and-pinning-root.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "README.md",
+      "target": "work/review-source-multiplicity-and-relay-batch11.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "README.md",
+      "target": "checks/batch11-source-relay-algebra.py",
+      "exists_within_unit": true
+    },
+    {
+      "path": "README.md",
+      "target": "work/reciprocal-transform-obstruction.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "README.md",
+      "target": "work/spatial-polchinski-source-checkpoint.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "README.md",
+      "target": "work/review-spatial-polchinski-checkpoint.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "README.md",
+      "target": "work/review-concurrent-singleton-transport-batch11.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "README.md",
+      "target": "work/review-concurrent-parallel-modulus-batch11.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "README.md",
+      "target": "input/positive-tilt-pinning-sources.json",
+      "exists_within_unit": true
+    },
+    {
+      "path": "README.md",
+      "target": "work/fourth-cumulant-matrix-and-field-comparison.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "README.md",
+      "target": "work/gaussian-law-flow-signed-energy.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "README.md",
+      "target": "work/fourth-cumulant-matrix-and-field-comparison.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "README.md",
+      "target": "work/review-dss-hessian-and-loewner.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "README.md",
+      "target": "work/review-fourth-cumulant-and-signed-energy.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "README.md",
+      "target": "work/review-dss-signed-energy-root.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "README.md",
+      "target": "work/gaussian-law-flow-signed-energy.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "README.md",
+      "target": "work/gaussian-law-flow-entropy-and-score.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "README.md",
+      "target": "work/gaussian-law-flow-gradient-energy.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "README.md",
+      "target": "work/review-gaussian-law-flow-independent.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "README.md",
+      "target": "work/review-gaussian-law-flow-root.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "README.md",
+      "target": "work/review-source-couplings-and-return-flux-batch10.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "README.md",
+      "target": "work/review-fixed-endpoint-and-vector-contact-batch10.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "README.md",
+      "target": "work/newman-entropy-source-checkpoint-batch10.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "README.md",
+      "target": "input/gaussian-law-flow-sources.json",
+      "exists_within_unit": true
+    },
+    {
+      "path": "README.md",
+      "target": "work/local-dlr-four-point-amputation.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "README.md",
+      "target": "work/degree-four-walsh-sign-obstruction.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "README.md",
+      "target": "work/review-local-amputation-and-degree-four.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "README.md",
+      "target": "work/review-local-amputation-root.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "README.md",
+      "target": "work/gaussian-variance-spectral-coercivity.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "README.md",
+      "target": "work/review-gaussian-variance-coercivity-full-sequence.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "README.md",
+      "target": "work/review-gaussian-variance-coercivity-root.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "README.md",
+      "target": "work/gaussian-contact-quantitative-lower-bound.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "README.md",
+      "target": "work/review-gaussian-contact-quantitative-lower-bound.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "README.md",
+      "target": "work/native-path-capacity-anchor.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "README.md",
+      "target": "work/review-native-path-capacity.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "README.md",
+      "target": "work/review-native-path-capacity-root.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "README.md",
+      "target": "work/weighted-radial-moment-growth.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "README.md",
+      "target": "work/review-weighted-radial-moment-growth.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "README.md",
+      "target": "work/review-weighted-radial-moment-full-sequence.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "README.md",
+      "target": "work/review-weighted-radial-moment-pure-power.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "README.md",
+      "target": "input/weighted-capacity-sources.json",
+      "exists_within_unit": true
+    },
+    {
+      "path": "README.md",
+      "target": "work/review-annealed-local-current-refresh.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "README.md",
+      "target": "work/review-susceptibility-growth-adoption.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "README.md",
+      "target": "ENTRY.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "README.md",
+      "target": "output/status.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "README.md",
+      "target": "work/source-audit.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "README.md",
+      "target": "work/local-odd-field-projection.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "README.md",
+      "target": "work/review-local-odd-field-projection.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "README.md",
+      "target": "work/even-and-all-local-projection.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "README.md",
+      "target": "work/dlr-score-structure.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "README.md",
+      "target": "work/dlr-score-white-noise.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "README.md",
+      "target": "work/dlr-score-smoothed-projection.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "README.md",
+      "target": "work/lee-yang-coordinates.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "README.md",
+      "target": "work/signed-cumulant-current-response.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "README.md",
+      "target": "work/gaussian-dilation-sign-diagnostics.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "README.md",
+      "target": "work/positive-tail-lee-yang-mass-bound.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "README.md",
+      "target": "work/fourth-moment-variance-reconstruction.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "README.md",
+      "target": "work/growing-block-normalization.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "README.md",
+      "target": "work/iic-lee-yang-response-bridge.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "README.md",
+      "target": "work/lipschitz-local-odd-moment-comparison.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "README.md",
+      "target": "checks/README.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "README.md",
+      "target": "input/provenance.json",
+      "exists_within_unit": true
+    },
+    {
+      "path": "README.md",
+      "target": "work/review-lee-yang-coordinates.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "README.md",
+      "target": "work/review-lee-yang-addenda.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "README.md",
+      "target": "work/review-fourth-moment-variance.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "README.md",
+      "target": "work/review-fourth-moment-variance-independent.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "README.md",
+      "target": "work/review-growing-block-full-sequence.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "README.md",
+      "target": "work/review-growing-block-source-audit.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "README.md",
+      "target": "work/review-iic-lee-yang-response.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "README.md",
+      "target": "work/review-lipschitz-moments-full-sequence.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "README.md",
+      "target": "work/review-lipschitz-moments-source-audit.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "README.md",
+      "target": "work/review-even-local-fields-full-sequence.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "README.md",
+      "target": "work/review-even-local-fields-source-audit.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "README.md",
+      "target": "work/review-dlr-score-white-noise.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "README.md",
+      "target": "work/review-dlr-score-stein-and-sources.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "README.md",
+      "target": "work/review-thermal-and-domain-sources.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "README.md",
+      "target": "work/review-dlr-gaussian-smoothing.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "README.md",
+      "target": "work/review-signed-cumulant-current-response.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "README.md",
+      "target": "work/review-gaussian-dilation-and-tails.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "README.md",
+      "target": "work/review-positive-probe-packing.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "README.md",
+      "target": "work/review-positive-tail-lee-yang.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "README.md",
+      "target": "work/review-native-collision-and-occupation.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "checks/README.md",
+      "target": "../input/sixteenth-batch-sources.json",
+      "exists_within_unit": true
+    },
+    {
+      "path": "checks/README.md",
+      "target": "../work/review-sixteenth-batch-scope.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "checks/README.md",
+      "target": "../work/review-sixteenth-batch-report.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "checks/README.md",
+      "target": "check_sixteenth_batch_artifact.py",
+      "exists_within_unit": true
+    },
+    {
+      "path": "checks/README.md",
+      "target": "batch16-artifact-report.json",
+      "exists_within_unit": true
+    },
+    {
+      "path": "checks/README.md",
+      "target": "../work/review-fifteenth-batch-scope.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "checks/README.md",
+      "target": "../work/review-fifteenth-batch-report.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "checks/README.md",
+      "target": "../input/fifteenth-batch-sources.json",
+      "exists_within_unit": true
+    },
+    {
+      "path": "checks/README.md",
+      "target": "batch15-artifact-report.json",
+      "exists_within_unit": true
+    },
+    {
+      "path": "checks/README.md",
+      "target": "../work/review-fourteenth-batch-scope.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "checks/README.md",
+      "target": "../input/fourteenth-batch-sources.json",
+      "exists_within_unit": true
+    },
+    {
+      "path": "checks/README.md",
+      "target": "batch14-artifact-report.json",
+      "exists_within_unit": true
+    },
+    {
+      "path": "checks/README.md",
+      "target": "../output/research-identities.json",
+      "exists_within_unit": true
+    },
+    {
+      "path": "checks/README.md",
+      "target": "../work/local-odd-field-projection.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "checks/README.md",
+      "target": "../work/lee-yang-coordinates.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "checks/README.md",
+      "target": "../work/fourth-moment-variance-reconstruction.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "checks/README.md",
+      "target": "../work/review-lee-yang-addenda.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "checks/README.md",
+      "target": "../output/dlr-score-identities.json",
+      "exists_within_unit": true
+    },
+    {
+      "path": "checks/README.md",
+      "target": "../output/native-capacity-identities.json",
+      "exists_within_unit": true
+    },
+    {
+      "path": "checks/README.md",
+      "target": "../work/native-path-capacity-anchor.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "checks/README.md",
+      "target": "../work/review-native-path-capacity-root.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "checks/README.md",
+      "target": "../work/review-native-capacity-oracle.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "checks/README.md",
+      "target": "../work/local-dlr-four-point-amputation.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "checks/README.md",
+      "target": "../work/degree-four-walsh-sign-obstruction.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "checks/README.md",
+      "target": "batch10-source-amputation-check-report.json",
+      "exists_within_unit": true
+    },
+    {
+      "path": "checks/README.md",
+      "target": "../work/review-local-amputation-and-degree-four.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "checks/README.md",
+      "target": "../work/review-local-amputation-root.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "checks/README.md",
+      "target": "batch11-source-relay-algebra-report.json",
+      "exists_within_unit": true
+    },
+    {
+      "path": "checks/README.md",
+      "target": "../input/positive-tilt-pinning-sources.json",
+      "exists_within_unit": true
+    },
+    {
+      "path": "checks/README.md",
+      "target": "../work/review-source-multiplicity-and-relay-batch11.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "checks/README.md",
+      "target": "batch12-source-vacuum-parity-check-report.json",
+      "exists_within_unit": true
+    },
+    {
+      "path": "checks/README.md",
+      "target": "batch12-law-cjn-partition-explore-report.jsonl",
+      "exists_within_unit": true
+    },
+    {
+      "path": "checks/README.md",
+      "target": "../work/review-exact-checkers-batch12.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "checks/README.md",
+      "target": "batch12-exact-replay-comparison-report.json",
+      "exists_within_unit": true
+    },
+    {
+      "path": "checks/README.md",
+      "target": "../work/full-taylor-vacuum-response.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "checks/README.md",
+      "target": "../work/cjn-restricted-colouring-counterexample.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "checks/README.md",
+      "target": "../work/direct-component-vacuum-response.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "checks/README.md",
+      "target": "../work/gaussian-radial-square-convolution.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "checks/README.md",
+      "target": "../work/gaussian-rv-native-path-lower-bound.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "checks/README.md",
+      "target": "../work/review-cycle-cut-contact.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "checks/README.md",
+      "target": "../input/thirteenth-batch-sources.json",
+      "exists_within_unit": true
+    },
+    {
+      "path": "output/status.md",
+      "target": "../work/review-sixteenth-batch-scope.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "output/status.md",
+      "target": "../work/review-sixteenth-batch-report.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "output/status.md",
+      "target": "../input/sixteenth-batch-sources.json",
+      "exists_within_unit": true
+    },
+    {
+      "path": "output/status.md",
+      "target": "../work/quantitative-current-mixing.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "output/status.md",
+      "target": "../work/review-quantitative-current-mixing.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "output/status.md",
+      "target": "../work/review-quantitative-current-mixing-root.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "output/status.md",
+      "target": "../work/quantitative-annular-deficit.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "output/status.md",
+      "target": "../work/review-quantitative-annular-deficit.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "output/status.md",
+      "target": "../work/complete-odd-annular-bound.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "output/status.md",
+      "target": "../work/relative-deletion-potential.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "output/status.md",
+      "target": "../work/native-history-forgetting.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "output/status.md",
+      "target": "../work/review-native-history-forgetting.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "output/status.md",
+      "target": "../work/review-native-history-root.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "output/status.md",
+      "target": "../work/finite-source-reflection.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "output/status.md",
+      "target": "../work/review-finite-source-reflection.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "output/status.md",
+      "target": "../work/mixing-normalization-interface.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "output/status.md",
+      "target": "../work/vacuum-cycle-localization.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "output/status.md",
+      "target": "../work/review-vacuum-cycle-localization.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "output/status.md",
+      "target": "../work/selected-vacuum-swap.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "output/status.md",
+      "target": "../work/review-selected-vacuum-swap.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "output/status.md",
+      "target": "../work/review-selected-vacuum-swap-root.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "output/status.md",
+      "target": "../work/reflected-two-current-locality.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "output/status.md",
+      "target": "../work/review-reflected-two-current-locality.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "output/status.md",
+      "target": "../work/native-gaussian-convolution-obstruction.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "output/status.md",
+      "target": "../work/review-native-gaussian-convolution.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "output/status.md",
+      "target": "../work/review-gaussian-convolution-root.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "output/status.md",
+      "target": "../work/review-contact-transport.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "output/status.md",
+      "target": "../work/review-source-resolved-transport.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "output/status.md",
+      "target": "../work/review-transport-adoption.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "output/status.md",
+      "target": "../input/fifteenth-batch-sources.json",
+      "exists_within_unit": true
+    },
+    {
+      "path": "output/status.md",
+      "target": "../work/review-fifteenth-batch-scope.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "output/status.md",
+      "target": "../work/review-fifteenth-batch-report.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "output/status.md",
+      "target": "../work/first-exit-flux-history.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "output/status.md",
+      "target": "../work/review-first-exit-hardy-potential.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "output/status.md",
+      "target": "../work/finite-deletion-potential.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "output/status.md",
+      "target": "../work/remote-deletion-prefix-variation.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "output/status.md",
+      "target": "../work/review-remote-deletion-prefix-variation.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "output/status.md",
+      "target": "../work/pair-palm-signed-flow.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "output/status.md",
+      "target": "../work/review-pair-palm-signed-flow.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "output/status.md",
+      "target": "../work/complete-odd-annular-bound.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "output/status.md",
+      "target": "../work/review-complete-odd-annular-bound.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "output/status.md",
+      "target": "../work/total-fiber-capped-interaction.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "output/status.md",
+      "target": "../work/review-total-fiber-capped-interaction.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "output/status.md",
+      "target": "../work/review-critical-bubble-hardy-input.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "output/status.md",
+      "target": "../work/review-annular-annealed-input.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "output/status.md",
+      "target": "../work/review-interaction-source.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "output/status.md",
+      "target": "../input/fourteenth-batch-sources.json",
+      "exists_within_unit": true
+    },
+    {
+      "path": "output/status.md",
+      "target": "../work/gaussian-amplitude-record.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "output/status.md",
+      "target": "../work/review-gaussian-amplitude-record.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "output/status.md",
+      "target": "../work/green-localization-critical-flux.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "output/status.md",
+      "target": "../work/review-green-localization-critical-flux.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "output/status.md",
+      "target": "../work/critical-regular-annulus.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "output/status.md",
+      "target": "../work/review-critical-regular-annulus.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "output/status.md",
+      "target": "../work/review-concurrent-critical-annulus.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "output/status.md",
+      "target": "../work/full-taylor-ghost-annulus.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "output/status.md",
+      "target": "../work/review-full-taylor-ghost-annulus.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "output/status.md",
+      "target": "../work/review-ghost-field-removal.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "output/status.md",
+      "target": "../work/full-taylor-polynomial-density.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "output/status.md",
+      "target": "../work/review-full-taylor-polynomial-density.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "output/status.md",
+      "target": "../work/review-finite-cube-source-adoption.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "output/status.md",
+      "target": "../work/complete-source-separation.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "output/status.md",
+      "target": "../work/review-complete-source-separation.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "output/status.md",
+      "target": "../work/marked-source-local-comparison.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "output/status.md",
+      "target": "../work/review-marked-source-local-comparison.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "output/status.md",
+      "target": "../work/review-growing-window-pair-iic-adoption.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "output/status.md",
+      "target": "../work/review-concurrent-critical-annulus.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "output/status.md",
+      "target": "../work/review-local-pin-flux-adoption.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "output/status.md",
+      "target": "../work/review-concurrent-odd-source-deficit.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "output/status.md",
+      "target": "../work/review-concurrent-odd-source-consequence.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "output/status.md",
+      "target": "../work/review-fourteenth-batch-scope.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "output/status.md",
+      "target": "../input/thirteenth-batch-sources.json",
+      "exists_within_unit": true
+    },
+    {
+      "path": "output/status.md",
+      "target": "../work/variance-density-envelope.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "output/status.md",
+      "target": "../work/review-variance-density-envelope.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "output/status.md",
+      "target": "../work/envelope-information-boundary.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "output/status.md",
+      "target": "../work/positive-lattice-covariance-boundary.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "output/status.md",
+      "target": "../work/massive-green-covariance-boundary.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "output/status.md",
+      "target": "../work/review-massive-green-covariance-boundary.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "output/status.md",
+      "target": "../work/review-massive-green-geometry.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "output/status.md",
+      "target": "../work/full-source-gaussian-center.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "output/status.md",
+      "target": "../work/full-list-gaussian-tail.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "output/status.md",
+      "target": "../work/uniform-four-label-endpoint.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "output/status.md",
+      "target": "../work/review-complete-source-center-and-tail.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "output/status.md",
+      "target": "../work/review-uniform-four-label-endpoint.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "output/status.md",
+      "target": "../work/full-taylor-local-current-limit.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "output/status.md",
+      "target": "../work/review-complete-taylor-local-limit.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "output/status.md",
+      "target": "../work/review-even-taylor-current-record.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "output/status.md",
+      "target": "../work/review-local-source-and-annular-comparison.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "output/status.md",
+      "target": "../work/annular-current-tail.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "output/status.md",
+      "target": "../work/review-cycle-cut-contact.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "output/status.md",
+      "target": "../work/review-source-normalized-return-flux.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "output/status.md",
+      "target": "../work/review-root-source-palm.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "output/status.md",
+      "target": "../input/radius-vacuum-sources.json",
+      "exists_within_unit": true
+    },
+    {
+      "path": "output/status.md",
+      "target": "../work/gaussian-radius-memory.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "output/status.md",
+      "target": "../work/gaussian-radius-positive-moments.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "output/status.md",
+      "target": "../work/review-gaussian-radius-positive-moments.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "output/status.md",
+      "target": "../work/full-taylor-vacuum-response.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "output/status.md",
+      "target": "../work/free-boundary-source-response.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "output/status.md",
+      "target": "../work/vacuum-count-response.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "output/status.md",
+      "target": "../work/direct-component-vacuum-response.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "output/status.md",
+      "target": "../work/review-deletion-kernel-response.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "output/status.md",
+      "target": "../work/review-direct-component-response.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "output/status.md",
+      "target": "../work/gaussian-radial-square-convolution.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "output/status.md",
+      "target": "../work/gaussian-rv-native-path-lower-bound.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "output/status.md",
+      "target": "../work/review-square-convolution-native-path.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "output/status.md",
+      "target": "../work/review-gaussian-radius-memory.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "output/status.md",
+      "target": "../work/cjn-restricted-colouring-counterexample.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "output/status.md",
+      "target": "../work/review-fan-folded-cjn-batch12.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "output/status.md",
+      "target": "../work/review-source-window-and-covariance-batch12.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "output/status.md",
+      "target": "../work/review-concurrent-common-source-forest-batch12.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "output/status.md",
+      "target": "../work/review-late-odd-source-mixing.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "output/status.md",
+      "target": "../work/review-late-augmentation-obstructions.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "output/status.md",
+      "target": "../work/review-late-folded-current-measures.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "output/status.md",
+      "target": "../input/positive-tilt-pinning-sources.json",
+      "exists_within_unit": true
+    },
+    {
+      "path": "output/status.md",
+      "target": "../work/gaussian-pinning-residual.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "output/status.md",
+      "target": "../work/review-pinning-and-inverse-covariance.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "output/status.md",
+      "target": "../work/review-positive-tilt-and-pinning-root.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "output/status.md",
+      "target": "../work/uniform-real-tilt-cumulant-control.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "output/status.md",
+      "target": "../work/review-uniform-real-tilt-control.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "output/status.md",
+      "target": "../work/inverse-covariance-real-tilt.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "output/status.md",
+      "target": "../work/real-tilt-energy-balance.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "output/status.md",
+      "target": "../work/review-real-tilt-balance.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "output/status.md",
+      "target": "../work/positive-tilt-source-multiplicity.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "output/status.md",
+      "target": "../work/positive-tilt-radial-response.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "output/status.md",
+      "target": "../work/review-positive-tilt-profile-batch11.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "output/status.md",
+      "target": "../work/even-taylor-surplus-radial-flow.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "output/status.md",
+      "target": "../work/review-even-taylor-surplus.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "output/status.md",
+      "target": "../work/surplus-four-point-weighted-comparison.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "output/status.md",
+      "target": "../work/review-surplus-weighted-comparison.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "output/status.md",
+      "target": "../work/review-source-multiplicity-and-relay-batch11.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "output/status.md",
+      "target": "../checks/batch11-source-relay-algebra.py",
+      "exists_within_unit": true
+    },
+    {
+      "path": "output/status.md",
+      "target": "../checks/batch11-source-relay-algebra-report.json",
+      "exists_within_unit": true
+    },
+    {
+      "path": "output/status.md",
+      "target": "../work/reciprocal-transform-obstruction.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "output/status.md",
+      "target": "../work/spatial-polchinski-source-checkpoint.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "output/status.md",
+      "target": "../work/review-concurrent-singleton-transport-batch11.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "output/status.md",
+      "target": "../work/review-concurrent-parallel-modulus-batch11.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "output/status.md",
+      "target": "../work/gaussian-law-flow-entropy-and-score.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "output/status.md",
+      "target": "../work/gaussian-law-flow-gradient-energy.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "output/status.md",
+      "target": "../work/review-gaussian-law-flow-independent.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "output/status.md",
+      "target": "../work/review-gaussian-law-flow-root.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "output/status.md",
+      "target": "../input/gaussian-law-flow-sources.json",
+      "exists_within_unit": true
+    },
+    {
+      "path": "output/status.md",
+      "target": "../work/fourth-cumulant-matrix-and-field-comparison.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "output/status.md",
+      "target": "../work/review-dss-hessian-and-loewner.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "output/status.md",
+      "target": "../work/review-fourth-cumulant-and-signed-energy.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "output/status.md",
+      "target": "../work/review-dss-signed-energy-root.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "output/status.md",
+      "target": "../work/gaussian-law-flow-signed-energy.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "output/status.md",
+      "target": "../work/local-dlr-four-point-amputation.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "output/status.md",
+      "target": "../work/degree-four-walsh-sign-obstruction.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "output/status.md",
+      "target": "../work/review-local-amputation-and-degree-four.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "output/status.md",
+      "target": "../work/review-local-amputation-root.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "output/status.md",
+      "target": "../input/weighted-capacity-sources.json",
+      "exists_within_unit": true
+    },
+    {
+      "path": "output/status.md",
+      "target": "../work/gaussian-variance-spectral-coercivity.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "output/status.md",
+      "target": "../work/gaussian-contact-quantitative-lower-bound.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "output/status.md",
+      "target": "../work/review-gaussian-variance-coercivity-full-sequence.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "output/status.md",
+      "target": "../work/review-gaussian-variance-coercivity-root.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "output/status.md",
+      "target": "../work/review-gaussian-contact-quantitative-lower-bound.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "output/status.md",
+      "target": "../work/native-path-capacity-anchor.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "output/status.md",
+      "target": "../work/weighted-radial-moment-growth.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "output/status.md",
+      "target": "../work/review-susceptibility-growth-adoption.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "output/status.md",
+      "target": "../work/review-annealed-local-current-refresh.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "output/status.md",
+      "target": "../work/review-concurrent-path-and-spectral-batch9.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "output/status.md",
+      "target": "../work/local-odd-field-projection.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "output/status.md",
+      "target": "../work/review-local-odd-field-projection.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "output/status.md",
+      "target": "../work/even-and-all-local-projection.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "output/status.md",
+      "target": "../work/review-even-local-fields-full-sequence.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "output/status.md",
+      "target": "../work/review-even-local-fields-source-audit.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "output/status.md",
+      "target": "../work/dlr-score-structure.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "output/status.md",
+      "target": "../work/dlr-score-white-noise.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "output/status.md",
+      "target": "../work/review-dlr-score-white-noise.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "output/status.md",
+      "target": "../work/review-dlr-score-stein-and-sources.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "output/status.md",
+      "target": "../work/dlr-score-smoothed-projection.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "output/status.md",
+      "target": "../work/gaussian-dilation-sign-diagnostics.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "output/status.md",
+      "target": "../work/review-gaussian-dilation-and-tails.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "output/status.md",
+      "target": "../work/review-positive-probe-packing.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "output/status.md",
+      "target": "../work/positive-tail-lee-yang-mass-bound.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "output/status.md",
+      "target": "../work/review-positive-tail-lee-yang.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "output/status.md",
+      "target": "../work/signed-cumulant-current-response.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "output/status.md",
+      "target": "../work/review-signed-cumulant-current-response.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "output/status.md",
+      "target": "../work/review-native-collision-and-occupation.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "output/status.md",
+      "target": "../work/lee-yang-coordinates.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "output/status.md",
+      "target": "../work/fourth-moment-variance-reconstruction.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "output/status.md",
+      "target": "../work/growing-block-normalization.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "output/status.md",
+      "target": "../work/review-growing-block-full-sequence.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "output/status.md",
+      "target": "../work/review-growing-block-source-audit.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "output/status.md",
+      "target": "../work/iic-lee-yang-response-bridge.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "output/status.md",
+      "target": "../work/review-iic-lee-yang-response.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "output/status.md",
+      "target": "../work/lipschitz-local-odd-moment-comparison.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "output/status.md",
+      "target": "../work/review-lipschitz-moments-full-sequence.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "output/status.md",
+      "target": "../work/review-lipschitz-moments-source-audit.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "output/status.md",
+      "target": "../work/source-audit.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "output/status.md",
+      "target": "research-identities.json",
+      "exists_within_unit": true
+    },
+    {
+      "path": "output/status.md",
+      "target": "dlr-score-identities.json",
+      "exists_within_unit": true
+    },
+    {
+      "path": "output/status.md",
+      "target": "../work/review-dlr-gaussian-smoothing.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "output/status.md",
+      "target": "../work/review-thermal-and-domain-sources.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "output/status.md",
+      "target": "native-capacity-identities.json",
+      "exists_within_unit": true
+    },
+    {
+      "path": "output/status.md",
+      "target": "../work/review-native-capacity-oracle.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "work/review-quantitative-annular-deficit.md",
+      "target": "complete-odd-annular-bound.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "work/review-quantitative-annular-deficit.md",
+      "target": "../input/batch15-peer-3.3.3-quadratic-annular-source-comparison.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "work/review-quantitative-annular-deficit.md",
+      "target": "review-quantitative-current-mixing-root.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "work/review-sixteenth-batch-scope.md",
+      "target": "../input/problem.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "work/review-sixteenth-batch-scope.md",
+      "target": "../ENTRY.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "work/review-sixteenth-batch-scope.md",
+      "target": "quantitative-current-mixing.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "work/review-sixteenth-batch-scope.md",
+      "target": "review-quantitative-current-mixing.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "work/review-sixteenth-batch-scope.md",
+      "target": "review-quantitative-current-mixing-root.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "work/review-sixteenth-batch-scope.md",
+      "target": "full-taylor-ghost-annulus.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "work/review-sixteenth-batch-scope.md",
+      "target": "mixing-normalization-interface.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "work/review-sixteenth-batch-scope.md",
+      "target": "review-quantitative-current-mixing.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "work/review-sixteenth-batch-scope.md",
+      "target": "relative-deletion-potential.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "work/review-sixteenth-batch-scope.md",
+      "target": "native-history-forgetting.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "work/review-sixteenth-batch-scope.md",
+      "target": "review-native-history-forgetting.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "work/review-sixteenth-batch-scope.md",
+      "target": "review-native-history-root.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "work/review-sixteenth-batch-scope.md",
+      "target": "finite-source-reflection.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "work/review-sixteenth-batch-scope.md",
+      "target": "review-finite-source-reflection.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "work/review-sixteenth-batch-scope.md",
+      "target": "complete-odd-annular-bound.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "work/review-sixteenth-batch-scope.md",
+      "target": "quantitative-annular-deficit.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "work/review-sixteenth-batch-scope.md",
+      "target": "review-quantitative-annular-deficit.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "work/review-sixteenth-batch-scope.md",
+      "target": "vacuum-cycle-localization.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "work/review-sixteenth-batch-scope.md",
+      "target": "review-vacuum-cycle-localization.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "work/review-sixteenth-batch-scope.md",
+      "target": "selected-vacuum-swap.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "work/review-sixteenth-batch-scope.md",
+      "target": "review-selected-vacuum-swap.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "work/review-sixteenth-batch-scope.md",
+      "target": "review-selected-vacuum-swap-root.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "work/review-sixteenth-batch-scope.md",
+      "target": "reflected-two-current-locality.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "work/review-sixteenth-batch-scope.md",
+      "target": "review-reflected-two-current-locality.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "work/review-sixteenth-batch-scope.md",
+      "target": "native-gaussian-convolution-obstruction.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "work/review-sixteenth-batch-scope.md",
+      "target": "review-native-gaussian-convolution.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "work/review-sixteenth-batch-scope.md",
+      "target": "review-gaussian-convolution-root.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "work/review-sixteenth-batch-scope.md",
+      "target": "review-contact-transport.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "work/review-sixteenth-batch-scope.md",
+      "target": "review-source-resolved-transport.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "work/review-sixteenth-batch-scope.md",
+      "target": "review-transport-adoption.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "work/review-sixteenth-batch-scope.md",
+      "target": "pair-palm-signed-flow.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "work/review-sixteenth-batch-scope.md",
+      "target": "../input/sixteenth-batch-sources.json",
+      "exists_within_unit": true
+    },
+    {
+      "path": "work/source-audit.md",
+      "target": "../input/sixteenth-batch-sources.json",
+      "exists_within_unit": true
+    },
+    {
+      "path": "work/source-audit.md",
+      "target": "review-sixteenth-batch-scope.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "work/source-audit.md",
+      "target": "review-sixteenth-batch-report.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "work/source-audit.md",
+      "target": "quantitative-current-mixing.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "work/source-audit.md",
+      "target": "review-quantitative-current-mixing.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "work/source-audit.md",
+      "target": "review-quantitative-current-mixing-root.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "work/source-audit.md",
+      "target": "quantitative-annular-deficit.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "work/source-audit.md",
+      "target": "review-quantitative-annular-deficit.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "work/source-audit.md",
+      "target": "relative-deletion-potential.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "work/source-audit.md",
+      "target": "native-history-forgetting.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "work/source-audit.md",
+      "target": "finite-source-reflection.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "work/source-audit.md",
+      "target": "mixing-normalization-interface.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "work/source-audit.md",
+      "target": "vacuum-cycle-localization.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "work/source-audit.md",
+      "target": "selected-vacuum-swap.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "work/source-audit.md",
+      "target": "reflected-two-current-locality.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "work/source-audit.md",
+      "target": "review-reflected-two-current-locality.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "work/source-audit.md",
+      "target": "native-gaussian-convolution-obstruction.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "work/source-audit.md",
+      "target": "review-contact-transport.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "work/source-audit.md",
+      "target": "review-source-resolved-transport.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "work/source-audit.md",
+      "target": "review-transport-adoption.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "work/source-audit.md",
+      "target": "../input/fifteenth-batch-sources.json",
+      "exists_within_unit": true
+    },
+    {
+      "path": "work/source-audit.md",
+      "target": "review-fifteenth-batch-scope.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "work/source-audit.md",
+      "target": "review-fifteenth-batch-report.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "work/source-audit.md",
+      "target": "review-critical-bubble-hardy-input.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "work/source-audit.md",
+      "target": "review-first-exit-hardy-potential.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "work/source-audit.md",
+      "target": "review-annular-annealed-input.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "work/source-audit.md",
+      "target": "complete-odd-annular-bound.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "work/source-audit.md",
+      "target": "pair-palm-signed-flow.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "work/source-audit.md",
+      "target": "review-interaction-source.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "work/source-audit.md",
+      "target": "total-fiber-capped-interaction.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "work/source-audit.md",
+      "target": "first-exit-flux-history.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "work/source-audit.md",
+      "target": "finite-deletion-potential.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "work/source-audit.md",
+      "target": "remote-deletion-prefix-variation.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "work/source-audit.md",
+      "target": "review-remote-deletion-prefix-variation.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "work/source-audit.md",
+      "target": "../input/fourteenth-batch-sources.json",
+      "exists_within_unit": true
+    },
+    {
+      "path": "work/source-audit.md",
+      "target": "review-fourteenth-batch-scope.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "work/source-audit.md",
+      "target": "review-finite-cube-source-adoption.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "work/source-audit.md",
+      "target": "full-taylor-polynomial-density.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "work/source-audit.md",
+      "target": "review-full-taylor-polynomial-density.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "work/source-audit.md",
+      "target": "review-growing-window-pair-iic-adoption.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "work/source-audit.md",
+      "target": "review-local-pin-flux-adoption.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "work/source-audit.md",
+      "target": "critical-regular-annulus.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "work/source-audit.md",
+      "target": "review-critical-regular-annulus.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "work/source-audit.md",
+      "target": "full-taylor-ghost-annulus.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "work/source-audit.md",
+      "target": "review-full-taylor-ghost-annulus.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "work/source-audit.md",
+      "target": "review-ghost-field-removal.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "work/source-audit.md",
+      "target": "review-concurrent-critical-annulus.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "work/source-audit.md",
+      "target": "review-concurrent-odd-source-deficit.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "work/source-audit.md",
+      "target": "review-concurrent-odd-source-consequence.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "work/source-audit.md",
+      "target": "review-full-taylor-ghost-annulus-supplement.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "work/source-audit.md",
+      "target": "review-fourteenth-batch-scope.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "work/source-audit.md",
+      "target": "review-fourteenth-batch-report.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "work/source-audit.md",
+      "target": "lipschitz-local-odd-moment-comparison.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "work/source-audit.md",
+      "target": "review-lipschitz-moments-full-sequence.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "work/source-audit.md",
+      "target": "even-and-all-local-projection.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "work/source-audit.md",
+      "target": "review-even-local-fields-source-audit.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "work/source-audit.md",
+      "target": "review-thermal-and-domain-sources.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "work/source-audit.md",
+      "target": "signed-cumulant-current-response.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "work/source-audit.md",
+      "target": "review-signed-cumulant-current-response.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "work/source-audit.md",
+      "target": "gaussian-dilation-sign-diagnostics.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "work/source-audit.md",
+      "target": "positive-tail-lee-yang-mass-bound.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "work/source-audit.md",
+      "target": "review-native-collision-and-occupation.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "work/source-audit.md",
+      "target": "../input/cumulant-tail-sources.json",
+      "exists_within_unit": true
+    },
+    {
+      "path": "work/source-audit.md",
+      "target": "../input/weighted-capacity-sources.json",
+      "exists_within_unit": true
+    },
+    {
+      "path": "work/source-audit.md",
+      "target": "native-path-capacity-anchor.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "work/source-audit.md",
+      "target": "review-native-path-capacity.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "work/source-audit.md",
+      "target": "review-native-path-capacity-root.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "work/source-audit.md",
+      "target": "review-native-capacity-oracle.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "work/source-audit.md",
+      "target": "review-susceptibility-growth-adoption.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "work/source-audit.md",
+      "target": "weighted-radial-moment-growth.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "work/source-audit.md",
+      "target": "review-weighted-radial-moment-growth.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "work/source-audit.md",
+      "target": "review-weighted-radial-moment-full-sequence.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "work/source-audit.md",
+      "target": "review-weighted-radial-moment-pure-power.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "work/source-audit.md",
+      "target": "gaussian-variance-spectral-coercivity.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "work/source-audit.md",
+      "target": "review-gaussian-variance-coercivity-full-sequence.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "work/source-audit.md",
+      "target": "review-gaussian-variance-coercivity-root.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "work/source-audit.md",
+      "target": "gaussian-contact-quantitative-lower-bound.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "work/source-audit.md",
+      "target": "review-gaussian-contact-quantitative-lower-bound.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "work/source-audit.md",
+      "target": "review-annealed-local-current-refresh.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "work/source-audit.md",
+      "target": "review-concurrent-path-and-spectral-batch9.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "work/source-audit.md",
+      "target": "lee-yang-ghs-literature-checkpoint-batch9.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "work/source-audit.md",
+      "target": "../input/gaussian-law-flow-sources.json",
+      "exists_within_unit": true
+    },
+    {
+      "path": "work/source-audit.md",
+      "target": "gaussian-law-flow-entropy-and-score.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "work/source-audit.md",
+      "target": "gaussian-law-flow-gradient-energy.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "work/source-audit.md",
+      "target": "review-gaussian-law-flow-root.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "work/source-audit.md",
+      "target": "review-gaussian-law-flow-independent.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "work/source-audit.md",
+      "target": "review-source-couplings-and-return-flux-batch10.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "work/source-audit.md",
+      "target": "review-fixed-endpoint-and-vector-contact-batch10.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "work/source-audit.md",
+      "target": "newman-entropy-source-checkpoint-batch10.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "work/source-audit.md",
+      "target": "review-dss-hessian-and-loewner.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "work/source-audit.md",
+      "target": "fourth-cumulant-matrix-and-field-comparison.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "work/source-audit.md",
+      "target": "gaussian-law-flow-signed-energy.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "work/source-audit.md",
+      "target": "archive/fourth-cumulant-matrix-before-dss.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "work/source-audit.md",
+      "target": "archive/review-fourth-cumulant-matrix-before-dss.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "work/source-audit.md",
+      "target": "review-fourth-cumulant-and-signed-energy.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "work/source-audit.md",
+      "target": "review-dss-signed-energy-root.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "work/source-audit.md",
+      "target": "local-dlr-four-point-amputation.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "work/source-audit.md",
+      "target": "degree-four-walsh-sign-obstruction.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "work/source-audit.md",
+      "target": "review-local-amputation-and-degree-four.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "work/source-audit.md",
+      "target": "review-local-amputation-root.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "work/source-audit.md",
+      "target": "../checks/README.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "work/source-audit.md",
+      "target": "../input/positive-tilt-pinning-sources.json",
+      "exists_within_unit": true
+    },
+    {
+      "path": "work/source-audit.md",
+      "target": "gaussian-pinning-residual.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "work/source-audit.md",
+      "target": "inverse-covariance-real-tilt.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "work/source-audit.md",
+      "target": "review-pinning-and-inverse-covariance.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "work/source-audit.md",
+      "target": "review-positive-tilt-and-pinning-root.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "work/source-audit.md",
+      "target": "uniform-real-tilt-cumulant-control.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "work/source-audit.md",
+      "target": "signed-cumulant-current-response.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "work/source-audit.md",
+      "target": "review-uniform-real-tilt-control.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "work/source-audit.md",
+      "target": "review-source-multiplicity-and-relay-batch11.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "work/source-audit.md",
+      "target": "positive-tilt-source-multiplicity.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "work/source-audit.md",
+      "target": "positive-tilt-radial-response.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "work/source-audit.md",
+      "target": "review-positive-tilt-profile-batch11.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "work/source-audit.md",
+      "target": "../checks/batch11-source-relay-algebra-report.json",
+      "exists_within_unit": true
+    },
+    {
+      "path": "work/source-audit.md",
+      "target": "even-taylor-surplus-radial-flow.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "work/source-audit.md",
+      "target": "review-even-taylor-surplus.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "work/source-audit.md",
+      "target": "surplus-four-point-weighted-comparison.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "work/source-audit.md",
+      "target": "review-surplus-weighted-comparison.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "work/source-audit.md",
+      "target": "reciprocal-transform-obstruction.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "work/source-audit.md",
+      "target": "spatial-polchinski-source-checkpoint.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "work/source-audit.md",
+      "target": "review-spatial-polchinski-checkpoint.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "work/source-audit.md",
+      "target": "review-concurrent-singleton-transport-batch11.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "work/source-audit.md",
+      "target": "review-concurrent-parallel-modulus-batch11.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "work/source-audit.md",
+      "target": "../input/radius-vacuum-sources.json",
+      "exists_within_unit": true
+    },
+    {
+      "path": "work/source-audit.md",
+      "target": "review-gaussian-radius-memory.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "work/source-audit.md",
+      "target": "gaussian-radius-memory.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "work/source-audit.md",
+      "target": "gaussian-radius-positive-moments.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "work/source-audit.md",
+      "target": "review-gaussian-radius-positive-moments.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "work/source-audit.md",
+      "target": "full-taylor-vacuum-response.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "work/source-audit.md",
+      "target": "review-full-taylor-vacuum-response.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "work/source-audit.md",
+      "target": "review-source-window-and-covariance-batch12.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "work/source-audit.md",
+      "target": "free-boundary-source-response.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "work/source-audit.md",
+      "target": "vacuum-count-response.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "work/source-audit.md",
+      "target": "direct-component-vacuum-response.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "work/source-audit.md",
+      "target": "review-deletion-kernel-response.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "work/source-audit.md",
+      "target": "review-direct-component-response.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "work/source-audit.md",
+      "target": "gaussian-radial-square-convolution.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "work/source-audit.md",
+      "target": "gaussian-rv-native-path-lower-bound.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "work/source-audit.md",
+      "target": "review-square-convolution-native-path.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "work/source-audit.md",
+      "target": "review-fan-folded-cjn-batch12.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "work/source-audit.md",
+      "target": "cjn-restricted-colouring-counterexample.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "work/source-audit.md",
+      "target": "review-concurrent-common-source-forest-batch12.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "work/source-audit.md",
+      "target": "review-late-odd-source-mixing.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "work/source-audit.md",
+      "target": "review-late-augmentation-obstructions.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "work/source-audit.md",
+      "target": "review-late-folded-current-measures.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "work/source-audit.md",
+      "target": "review-exact-checkers-batch12.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "work/source-audit.md",
+      "target": "../checks/batch12-exact-replay-comparison-report.json",
+      "exists_within_unit": true
+    },
+    {
+      "path": "work/source-audit.md",
+      "target": "review-radius-vacuum-boundary-root.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "work/source-audit.md",
+      "target": "../input/thirteenth-batch-sources.json",
+      "exists_within_unit": true
+    },
+    {
+      "path": "work/source-audit.md",
+      "target": "review-variance-density-envelope.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "work/source-audit.md",
+      "target": "envelope-information-boundary.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "work/source-audit.md",
+      "target": "positive-lattice-covariance-boundary.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "work/source-audit.md",
+      "target": "massive-green-covariance-boundary.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "work/source-audit.md",
+      "target": "review-massive-green-covariance-boundary.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "work/source-audit.md",
+      "target": "review-complete-source-center-and-tail.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "work/source-audit.md",
+      "target": "review-uniform-four-label-endpoint.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "work/source-audit.md",
+      "target": "full-taylor-local-current-limit.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "work/source-audit.md",
+      "target": "review-complete-taylor-local-limit.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "work/source-audit.md",
+      "target": "review-even-taylor-current-record.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "work/source-audit.md",
+      "target": "review-local-source-and-annular-comparison.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "work/source-audit.md",
+      "target": "annular-current-tail.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "work/source-audit.md",
+      "target": "review-cycle-cut-contact.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "work/source-audit.md",
+      "target": "review-source-normalized-return-flux.md",
+      "exists_within_unit": true
+    },
+    {
+      "path": "work/source-audit.md",
+      "target": "review-root-source-palm.md",
+      "exists_within_unit": true
+    }
+  ],
+  "artifact_count": 63,
+  "baseline_count": 317,
+  "unchanged_baseline_count": 313,
+  "modified_baseline_count": 4,
+  "self_hash_exclusions": [
+    "checks/batch16-artifact-report.json",
+    "input/sixteenth-batch-sources.json"
+  ],
+  "exclusion_reason": "The manifest and generated report have no recursive artifact hashes.",
+  "artifacts": [
+    {
+      "path": "README.md",
+      "bytes": 64260,
+      "sha256": "8270b006a80c9151e203fa1136ee0abc06f35ec5adcc3aa1a1418e441bbd3dfb",
+      "git_blob": "c127b50bf01135bc0e3b14ae8d2e31f1bb558b92",
+      "match": true
+    },
+    {
+      "path": "checks/README.md",
+      "bytes": 19944,
+      "sha256": "ecd2d7022530f5d5aa389d69ca7bd0108bd3a6e155b21a76d4673ea690fe555a",
+      "git_blob": "d348325e3eec7e58af681df38fb0678d155c4cb2",
+      "match": true
+    },
+    {
+      "path": "checks/check_sixteenth_batch_artifact.py",
+      "bytes": 8016,
+      "sha256": "948a13bf96dba9ef19227927d82037b301d6bb063f3978771f22f65234bdfc22",
+      "git_blob": "c3aafab6751a4181ea47089755bea2b2705a1eb5",
+      "match": true
+    },
+    {
+      "path": "input/batch16-amplitude-source-ledger.json",
+      "bytes": 33020,
+      "sha256": "95f5a7e359f2d2593919e664214668ed4715e1890ea56171cf61df106b93903d",
+      "git_blob": "d0913f179a14ecaac9231cf21255b516fa7a0b64",
+      "match": true
+    },
+    {
+      "path": "input/batch16-checkpoint.json",
+      "bytes": 815,
+      "sha256": "fe46a541ab848aad321aec492825026f3789333eaea8c604c6297b573957675f",
+      "git_blob": "6e31943be03260702dc800f8c839d3072e8f0919",
+      "match": true
+    },
+    {
+      "path": "input/batch16-current-mixing-review.json",
+      "bytes": 12274,
+      "sha256": "82f9e17ef35005c0c763b77a9a24f62d51ef3b6532946d0c5d8f81a7a320a15a",
+      "git_blob": "79795b9b928f4b36becb0801ea183c23edf4cac4",
+      "match": true
+    },
+    {
+      "path": "input/batch16-finite-source-reflection.json",
+      "bytes": 7520,
+      "sha256": "f46045c83e6c870212d92abfb2d4d4ea11aba53d6bd452ae513333c8350422c6",
+      "git_blob": "90e0db5541124d7f22de4bd90b58fccbb1f191c3",
+      "match": true
+    },
+    {
+      "path": "input/batch16-history/current-mixing-review-pm-only.md",
+      "bytes": 24294,
+      "sha256": "1694e7988faae38744151055c5689077a6a701b5455a4585c4f8f46ba7595213",
+      "git_blob": "a3022214f59d04c576fc706f43255f4638193d49",
+      "match": true
+    },
+    {
+      "path": "input/batch16-history/selected-vacuum-swap-initial.md",
+      "bytes": 32541,
+      "sha256": "e126932ca1df4e5c3e6cbf50eadca7d1ccd8633809ffdd370335ecbfe648d3bd",
+      "git_blob": "c4b413ac6643054e6c5dade6bb8b7f2cc0074cae",
+      "match": true
+    },
+    {
+      "path": "input/batch16-history/selected-vacuum-swap-wording.md",
+      "bytes": 32539,
+      "sha256": "0690238ad38fe35f8448cc4b90e736c600aa815aaceb77462f584a73bdd25d03",
+      "git_blob": "b6ef756e05fe6754f0df98fdaae3f52e4595c51a",
+      "match": true
+    },
+    {
+      "path": "input/batch16-own-baseline.json",
+      "bytes": 150321,
+      "sha256": "1a7cbf463b2caae3194f5c701f8070b55d327d465b0b68089174ee683a066ade",
+      "git_blob": "8656efb8380c545ebaa895d32342dc4ec8fe9f5d",
+      "match": true
+    },
+    {
+      "path": "input/batch16-peer/predecessor/work/current-hit-prediction.md",
+      "bytes": 23256,
+      "sha256": "d75ee9d401c23bdbf7189a3642e9bbc9fa2bf7f4db8860dbfbf0a10be8ab94cc",
+      "git_blob": "3c3876178ed92e47961d7ee0aaa6c2ab057ca9da",
+      "match": true
+    },
+    {
+      "path": "input/batch16-peer/predecessor/work/reflected-current-screen.md",
+      "bytes": 17037,
+      "sha256": "89dcf6283611897d9788d750b5710130e7e4091899977825312f60a5c4e7bd34",
+      "git_blob": "0ec822d8f03d4e0daa243ae7cb2a19d7eabbf706",
+      "match": true
+    },
+    {
+      "path": "input/batch16-peer/pro/checks/check_contact_transport_certificate.py",
+      "bytes": 14366,
+      "sha256": "9b55e802864602e2a621b1b69916ca338e1934d98a01ec5ea6b856bdf8141f73",
+      "git_blob": "bf6b82418eb85b87e80085bc6ca852a397d357b0",
+      "match": true
+    },
+    {
+      "path": "input/batch16-peer/pro/checks/check_source_resolved_transport.py",
+      "bytes": 20217,
+      "sha256": "84d95e70b58aa94c241238f4c5f7f0f8c22e296c1c88b9d970881c0540281702",
+      "git_blob": "9771cc8e869751c8507a02f79daf7ad1fe6b34f2",
+      "match": true
+    },
+    {
+      "path": "input/batch16-peer/pro/input/sources/contact-transport-certificate.json",
+      "bytes": 6214,
+      "sha256": "5d016ae2b153c8eba4e6da4c171a4a9e9c691c77c609d6e3ce81cbacf4b46179",
+      "git_blob": "69b7fcdbe107c9c8f588330beed494b04360692e",
+      "match": true
+    },
+    {
+      "path": "input/batch16-peer/pro/input/sources/native-component-localization.json",
+      "bytes": 5696,
+      "sha256": "b7d81f77788e33b59eba330a0234f2d48f0900cbeaa317b67d3171e3f428639c",
+      "git_blob": "bc60fdba0939ff01838ab29786897266de304f39",
+      "match": true
+    },
+    {
+      "path": "input/batch16-peer/pro/input/sources/source-resolved-contact-transport.json",
+      "bytes": 6531,
+      "sha256": "06d07007cf8252233cfadc0140a368653ab997ec7a692eb335ca7ac56aa89c60",
+      "git_blob": "35a0eb5076338e2b8fdeae9924fc6aa2ae90c4b9",
+      "match": true
+    },
+    {
+      "path": "input/batch16-peer/pro/output/contact-transport-checks.json",
+      "bytes": 7001,
+      "sha256": "4f5cdaaa6330cf93057d974e9d382ef2f9e40d98f617621850a42f2949aa8050",
+      "git_blob": "7f032841f1cb19320bcaaf637eccb84e9c45f694",
+      "match": true
+    },
+    {
+      "path": "input/batch16-peer/pro/output/source-resolved-transport-checks.json",
+      "bytes": 10332,
+      "sha256": "4a2ce1f89e2583d0c74f29cb208ceb4f63c1bca2f61ca82aaca48314e7728875",
+      "git_blob": "66a9daeebae80af4cc3107fc72433d764297527a",
+      "match": true
+    },
+    {
+      "path": "input/batch16-peer/pro/work/contact-transport-certificate.md",
+      "bytes": 21039,
+      "sha256": "76350f1d9025f8775b777892bf6ad5d2baad27e5c87d73fb0b23e5df556633b7",
+      "git_blob": "bfe5613b2dc818fcaaf2b84bb9a2b4dcacec10a8",
+      "match": true
+    },
+    {
+      "path": "input/batch16-peer/pro/work/native-component-finite-volume-localization.md",
+      "bytes": 23349,
+      "sha256": "7c7287313f3e55d7b9c9f798fc497649ef5ad79adc2224081c73461566d9aff0",
+      "git_blob": "7884d5518d30a644b4882b25fff05251cf61dc5a",
+      "match": true
+    },
+    {
+      "path": "input/batch16-peer/pro/work/review-contact-transport-certificate.md",
+      "bytes": 5887,
+      "sha256": "ef2af8a196607d2352dc5c2a89a8f4ee9a695d10eda15dc49a0e53825c09986a",
+      "git_blob": "11d8bead5d852c8813e18cd4a4cd4a97d0a51260",
+      "match": true
+    },
+    {
+      "path": "input/batch16-peer/pro/work/review-source-resolved-contact-transport.md",
+      "bytes": 8397,
+      "sha256": "96bbd211595e80e679bd37065d8d7881788d43220192f6991a37229e3475d176",
+      "git_blob": "5ec420b1975427de59fd5c88354804463ced1cda",
+      "match": true
+    },
+    {
+      "path": "input/batch16-peer/pro/work/source-resolved-contact-transport.md",
+      "bytes": 25961,
+      "sha256": "c7aaf0e352b41cd5e1a5f385d60a1dea2338d92eda897a25b672c9f5eafb9c43",
+      "git_blob": "ac0804da424816db22c3ac549c8279f7d3c612ee",
+      "match": true
+    },
+    {
+      "path": "input/batch16-quantitative-annular-deficit.json",
+      "bytes": 10994,
+      "sha256": "63ca61674057187dbde195ad1de8ab6c4741d06899b80276cc094d120002b571",
+      "git_blob": "12f9ea8ae3f91cba46a37d0ddd27046fa9077994",
+      "match": true
+    },
+    {
+      "path": "input/batch16-radial-source-ledger.json",
+      "bytes": 12812,
+      "sha256": "f2cde5c934eaac864f7df30ae1363340ff8fdb7ca6a43b3c38af56f4158ecfc8",
+      "git_blob": "843e6479853f83e13b9714bdad4f437ef1b7d841",
+      "match": true
+    },
+    {
+      "path": "input/batch16-reflected-screen-audit.json",
+      "bytes": 10066,
+      "sha256": "6ec853141f3b6dc64f6fb4559978764fc6c82ecc1700c1b909171d6ec4f0fad7",
+      "git_blob": "a27fec0aef048b2c4c4e1c35711dab224a346b60",
+      "match": true
+    },
+    {
+      "path": "input/batch16-report-review.json",
+      "bytes": 15852,
+      "sha256": "163bb80ad3644d21dab478c8540cbcfed213c28215998d80fff99217d19310c3",
+      "git_blob": "6e934c07de7804336e9f82fb365dfa451f1b1557",
+      "match": true
+    },
+    {
+      "path": "input/batch16-root-read-record.json",
+      "bytes": 20089,
+      "sha256": "7a9c7c9934c99e5c23747ad37bca5534501ae0353f111326fa978a588d2cd938",
+      "git_blob": "acb147e91a964b18facbf484e9b0182395ba9eb1",
+      "match": true
+    },
+    {
+      "path": "input/batch16-selected-vacuum-review.json",
+      "bytes": 8545,
+      "sha256": "eff7ee193b6190ff43809c015f2ae617ac1ecc3973910a38b04c76029dcb2572",
+      "git_blob": "fd4f7aeaa1a299e7f4348285bf58358a26407ac5",
+      "match": true
+    },
+    {
+      "path": "input/batch16-selected-vacuum-swap.json",
+      "bytes": 13793,
+      "sha256": "01b951418527d4015dbaecbc4ae445f9dcabd75375d81d0dc697faad209760e6",
+      "git_blob": "63dc47a004a5aa434c9fcd6bb65293b32952dde9",
+      "match": true
+    },
+    {
+      "path": "input/batch16-transport-review.json",
+      "bytes": 7927,
+      "sha256": "f90f6783564b19ce57022dfeb0b0bcb09760f54d76ad6c61bd5e2703eb0d0b1c",
+      "git_blob": "c86912b7b5bbcedc55544698cd6763e3802d6721",
+      "match": true
+    },
+    {
+      "path": "input/batch16-vacuum-cycle-localization.json",
+      "bytes": 12127,
+      "sha256": "cb166eb8d4a36ea953f187d1635d701700d2c9ed90bfa647337090ffc25d8ecd",
+      "git_blob": "6245928f7b3e91cf1b8185c6e85a0ce23ed0a56a",
+      "match": true
+    },
+    {
+      "path": "output/status.md",
+      "bytes": 132402,
+      "sha256": "8aefc6018a09b70f2f9b0338f19cba1bcb1ddd2420105819aac361dce64b6da9",
+      "git_blob": "007970d1b8b9f5c9f3256d2406c4b12fc7623236",
+      "match": true
+    },
+    {
+      "path": "work/finite-source-reflection.md",
+      "bytes": 14914,
+      "sha256": "8422b3cfbf5c4cfa8509d2b07df42532cd70b2ac908ea45993c898855bf2d9f6",
+      "git_blob": "207a91319558ecd1649a76ff00b66a2aed282528",
+      "match": true
+    },
+    {
+      "path": "work/mixing-normalization-interface.md",
+      "bytes": 10856,
+      "sha256": "b3979bcdae51781b08c96b466cf247b400ceff0b794302a495c93ee61ad40d78",
+      "git_blob": "3e9b71f5c6c75e0b6823219a5e987f4b24328a5b",
+      "match": true
+    },
+    {
+      "path": "work/native-gaussian-convolution-obstruction.md",
+      "bytes": 16577,
+      "sha256": "18070d4d6c0290b6a2ef1be00881f7d7a00f98022212af9278437bf97fd523a6",
+      "git_blob": "4eae57179211bd18988db6198775a22d4c5444af",
+      "match": true
+    },
+    {
+      "path": "work/native-history-forgetting.md",
+      "bytes": 23020,
+      "sha256": "0869b7876ddd42be48a3d9e7dffd61e5a7a96c208d320550d01c653baae0178c",
+      "git_blob": "14c8c1de19be2fc99ac6df42020191bc570aaf17",
+      "match": true
+    },
+    {
+      "path": "work/quantitative-annular-deficit.md",
+      "bytes": 18913,
+      "sha256": "264650f6065f3417fa5b00653e251bb9a58deb08ebfb410f5bb8bb3bcf92ac8b",
+      "git_blob": "9617e59493a831b6400763a2f31d5b8df6100582",
+      "match": true
+    },
+    {
+      "path": "work/quantitative-current-mixing.md",
+      "bytes": 30797,
+      "sha256": "16f5264942b8601483867e43b642baf0a625faf605345ffb7b29898eda179c6b",
+      "git_blob": "8d0be7f535acafa29eb83295af7add58c5e5c9f1",
+      "match": true
+    },
+    {
+      "path": "work/reflected-two-current-locality.md",
+      "bytes": 21467,
+      "sha256": "34c4e1a1350773ec2a16696bdc07e2848ebdb2a9c3a186287882869670bcfcb8",
+      "git_blob": "005a3442b6238373e374bbc8f9914d07a91bd2b3",
+      "match": true
+    },
+    {
+      "path": "work/relative-deletion-potential.md",
+      "bytes": 16763,
+      "sha256": "1930996e76665ca5108f12bfebf2c05fdaa8dc32041071f1f5a070218c1e0568",
+      "git_blob": "e7202d8400e42ac24fae13920def1d36b3906a41",
+      "match": true
+    },
+    {
+      "path": "work/review-contact-transport.md",
+      "bytes": 8307,
+      "sha256": "9b4b3126ef67a6fb8ad50721e48f0082bc0f90a3de06c6ee70e3e6a1f1e3e52a",
+      "git_blob": "3e2836b2c3449a7556646d843dd0ff624340df9c",
+      "match": true
+    },
+    {
+      "path": "work/review-finite-source-reflection.md",
+      "bytes": 9450,
+      "sha256": "e791e528e809d5315b1591c2a35a0c2a6a55792882eaa93ed6c922816e7960dc",
+      "git_blob": "fdb30bcba50b801699e267ecb844ef4b02001306",
+      "match": true
+    },
+    {
+      "path": "work/review-gaussian-convolution-root.md",
+      "bytes": 10626,
+      "sha256": "5db4ac2b1b774cda37a959e4338ea513d5152d1226b17362f8aa002e6cb95e34",
+      "git_blob": "f3d7a7eb23c0295b6b49aad3a6eb497fbdb2d9c0",
+      "match": true
+    },
+    {
+      "path": "work/review-native-gaussian-convolution.md",
+      "bytes": 14822,
+      "sha256": "3b56c22d8848a128cb8b5834841137b2f3614110c736f1179689feda31ab0d67",
+      "git_blob": "22b77057fc8688646de522e8d23a78df980a0a5e",
+      "match": true
+    },
+    {
+      "path": "work/review-native-history-forgetting.md",
+      "bytes": 18465,
+      "sha256": "2c89ad5088e98a45e386920e727e34298fdfba1949204303a97105fd1ee67e60",
+      "git_blob": "250d0f956bc49aa279a6d298bdb13c336d30ae7d",
+      "match": true
+    },
+    {
+      "path": "work/review-native-history-root.md",
+      "bytes": 13770,
+      "sha256": "73fa20452e0aac602c79278e1917f1e090e195173d9f757b911a0f0ad874267c",
+      "git_blob": "3e367f59ddfb286aeb32eb833f5be3a4c534cef6",
+      "match": true
+    },
+    {
+      "path": "work/review-quantitative-annular-deficit.md",
+      "bytes": 10303,
+      "sha256": "acd62d0f658168c3621b7b328dcca1f6f65b9ea6c02f38902e912d28a8988ef2",
+      "git_blob": "37311433443fd5388fffaf882c5399f810b9b7f0",
+      "match": true
+    },
+    {
+      "path": "work/review-quantitative-current-mixing-root.md",
+      "bytes": 18194,
+      "sha256": "6e1b664a70565f1718510e8169af8dfce1aeccf584794545083d73c5f7c8c510",
+      "git_blob": "90a7cbadce4d5ef4276196f3dacdea5a3b314c7e",
+      "match": true
+    },
+    {
+      "path": "work/review-quantitative-current-mixing.md",
+      "bytes": 32406,
+      "sha256": "308b8f61144880261a9c47bd7d98925979400aa2b54e44cbde70a1ee4f02ab8b",
+      "git_blob": "c186142464c1f3a9e036b8e13f1cf3bda2141501",
+      "match": true
+    },
+    {
+      "path": "work/review-reflected-two-current-locality.md",
+      "bytes": 19442,
+      "sha256": "d35fb329cf1d4089d93dc4c6abb8036094db8fb76e80284b4e7580465d51c99f",
+      "git_blob": "31ceda07310f1e695f5e79ca7d24e4f08f1204d1",
+      "match": true
+    },
+    {
+      "path": "work/review-selected-vacuum-swap-root.md",
+      "bytes": 13885,
+      "sha256": "2d5c2faea72eb9dc8308eb69802c582434f2c217c42cb34ca7bcf78405eb74d7",
+      "git_blob": "98e0a75a0d8c165d186d41617cdff6333b681f16",
+      "match": true
+    },
+    {
+      "path": "work/review-selected-vacuum-swap.md",
+      "bytes": 17201,
+      "sha256": "01a0b21760c9b7ad3bd1d5a24cbf87ac248d45f4ca23127e99822d87679573d6",
+      "git_blob": "d880413e19ce43069ca34c3fcf77a245949fb2ff",
+      "match": true
+    },
+    {
+      "path": "work/review-sixteenth-batch-report.md",
+      "bytes": 28820,
+      "sha256": "710402f28a52e84dd1a30e20ee5a898c07438cd5bcff30a67e2c8aeab3c1f035",
+      "git_blob": "610896daa682d65bfa4ab87c62740b3095113cec",
+      "match": true
+    },
+    {
+      "path": "work/review-sixteenth-batch-scope.md",
+      "bytes": 24061,
+      "sha256": "1cbddb7f1dbbe587c84ab40727cdbcf44737ce84042c4c8dc160540c1ba492ae",
+      "git_blob": "235996e9590351644ab449b2f8b8338dcee45184",
+      "match": true
+    },
+    {
+      "path": "work/review-source-resolved-transport.md",
+      "bytes": 10651,
+      "sha256": "2ea6b8dc915fa4c643db5939080d89a35e4e92858bd6dabd65e9ada14f63eaa4",
+      "git_blob": "2b89bc76b9e663f9b9ec02dfd3db4fd352177489",
+      "match": true
+    },
+    {
+      "path": "work/review-transport-adoption.md",
+      "bytes": 9755,
+      "sha256": "9c99dd21730634eacf9ee47df38a072413ebf93d21348bf7fa6a5e9d7438cae0",
+      "git_blob": "2520643e11c99561fe9888236909f599561607eb",
+      "match": true
+    },
+    {
+      "path": "work/review-vacuum-cycle-localization.md",
+      "bytes": 16754,
+      "sha256": "352d22538836f0966fe54cb8d19464ca863381c9a967723bacfb8a9e855e3d80",
+      "git_blob": "c3d700731a0e5340570f2b9909c6d17a94cec885",
+      "match": true
+    },
+    {
+      "path": "work/selected-vacuum-swap.md",
+      "bytes": 32563,
+      "sha256": "32b88d1278491b3bca71e5caa3dabf37a60319b0994402c2217bad69cafda83f",
+      "git_blob": "a7b873611d51d627c1dc21c48bd053c1ac6be80e",
+      "match": true
+    },
+    {
+      "path": "work/source-audit.md",
+      "bytes": 91363,
+      "sha256": "7f83cfb58571019c96ff35020415fde4ada877036cbfb9d0be0959e6889cf314",
+      "git_blob": "1c4350455042940ae1c8596d92daf80fb6869697",
+      "match": true
+    },
+    {
+      "path": "work/vacuum-cycle-localization.md",
+      "bytes": 35645,
+      "sha256": "8f0cf5bdc82ba15d27097616687cead724edc842003abceab3cac92446c851e6",
+      "git_blob": "db30373b1107928d624d7b70b5629c9b4543fd92",
+      "match": true
+    }
+  ],
+  "preserved_baseline": [
+    {
+      "path": "ENTRY.md",
+      "git_blob": "b84b6a5f8034785c81ecb7ef58c9bcf93d27511a",
+      "match": true
+    },
+    {
+      "path": "checks/batch10-source-amputation-certificate.py",
+      "git_blob": "0caa8eff2392ffa83ac1e8c198f4de683e81763b",
+      "match": true
+    },
+    {
+      "path": "checks/batch10-source-amputation-check-report.json",
+      "git_blob": "a39771449e650e433fb782a071160c795202af07",
+      "match": true
+    },
+    {
+      "path": "checks/batch10-source-amputation-extra-checks.py",
+      "git_blob": "786ce1d41c88b20cb30563cedb2514b3e9d6e5f8",
+      "match": true
+    },
+    {
+      "path": "checks/batch10-source-degree4-certificate.py",
+      "git_blob": "a5805198ce1fdae4eeae1fb17b55e4ca12803bb5",
+      "match": true
+    },
+    {
+      "path": "checks/batch11-source-relay-algebra-report.json",
+      "git_blob": "f35c77aad36c947eaad7c5a65508791090e0a89b",
+      "match": true
+    },
+    {
+      "path": "checks/batch11-source-relay-algebra.py",
+      "git_blob": "19a5cfa0c5186ebec8ca6c3dfbba1c3b31d66a2f",
+      "match": true
+    },
+    {
+      "path": "checks/batch12-exact-replay-compare.py",
+      "git_blob": "7fb315131d925dd04b11c7cdc04afb7301457684",
+      "match": true
+    },
+    {
+      "path": "checks/batch12-exact-replay-comparison-report.json",
+      "git_blob": "13cf979c3fc94c64a244113fdc097f88585118c4",
+      "match": true
+    },
+    {
+      "path": "checks/batch12-exact-replay-input-hashes-before.json",
+      "git_blob": "081504084ebc5e5aa0a2cd4b7de25548a3f3efce",
+      "match": true
+    },
+    {
+      "path": "checks/batch12-law-cjn-partition-explore-report.jsonl",
+      "git_blob": "17ae5af7c310ae094eb1701195bc9c96f1b187f8",
+      "match": true
+    },
+    {
+      "path": "checks/batch12-law-cjn-partition-explore.py",
+      "git_blob": "c8f8feff74b8390d98a0dd2f5b2e0b3c48ab1ac4",
+      "match": true
+    },
+    {
+      "path": "checks/batch12-source-vacuum-parity-check-report.json",
+      "git_blob": "891faa77d40c8f1306bc1f94dedaf69101c52c66",
+      "match": true
+    },
+    {
+      "path": "checks/batch12-source-vacuum-parity-check.py",
+      "git_blob": "47b359c12663f172ffb3f2e6423b497181db6760",
+      "match": true
+    },
+    {
+      "path": "checks/batch13-input-byte-report.json",
+      "git_blob": "aac3347dad34afea495ec19f92784fcd05fb4ab2",
+      "match": true
+    },
+    {
+      "path": "checks/batch14-artifact-report.json",
+      "git_blob": "08288810eefd738fcb24c65a69bb8a7684c03538",
+      "match": true
+    },
+    {
+      "path": "checks/batch15-artifact-report.json",
+      "git_blob": "8ced932f801b341c40d9e996c47f6bc88b0163e0",
+      "match": true
+    },
+    {
+      "path": "checks/check_dlr_score_identities.py",
+      "git_blob": "6a193c3e0e7bfad9e19f94d6f00f1c7d6e496ef4",
+      "match": true
+    },
+    {
+      "path": "checks/check_fifteenth_batch_artifact.py",
+      "git_blob": "875536f3452fc57f178b9a1fadf0993aef3752d2",
+      "match": true
+    },
+    {
+      "path": "checks/check_fourteenth_batch_artifact.py",
+      "git_blob": "143bc34f0319b0476219dd978b90a44f2dcfabc3",
+      "match": true
+    },
+    {
+      "path": "checks/check_native_capacity.py",
+      "git_blob": "6401de84d30e9126d050faf119c494ad38500d17",
+      "match": true
+    },
+    {
+      "path": "checks/check_research_identities.py",
+      "git_blob": "c7fdda69e82df033ccc6a6fffe5b2ddfcdac839c",
+      "match": true
+    },
+    {
+      "path": "input/archive/batch14-final-acceptance-before-final-screen.json",
+      "git_blob": "0305ed30269aa6754a35df439105c2deb2adff03",
+      "match": true
+    },
+    {
+      "path": "input/archive/batch14-integration-map-before-audit.json",
+      "git_blob": "accc2544a771dd3aeb02ec73d3dfc265b2cbe408",
+      "match": true
+    },
+    {
+      "path": "input/batch12-amplitude-inputs.json",
+      "git_blob": "f324e08bcee697d98f55dbb01db803108ae43f4a",
+      "match": true
+    },
+    {
+      "path": "input/batch12-concurrent-forest-inputs.json",
+      "git_blob": "c2684a14f9914518bc56f677e9ffccf77b80dee4",
+      "match": true
+    },
+    {
+      "path": "input/batch12-deletion-kernel-inputs.json",
+      "git_blob": "01ebb0f068c132aa21262b52ce478a23ef20ba31",
+      "match": true
+    },
+    {
+      "path": "input/batch12-late-folded-inputs.json",
+      "git_blob": "3e91a362a3749966ac1f870bd4c14cd50e090450",
+      "match": true
+    },
+    {
+      "path": "input/batch12-late-obstruction-inputs.json",
+      "git_blob": "a38374ce3c2c8a276c80a6050c910de12516fd93",
+      "match": true
+    },
+    {
+      "path": "input/batch12-late-odd-source-inputs.json",
+      "git_blob": "0f4cb9cd722f80a788be157e6daf6a4a4792b151",
+      "match": true
+    },
+    {
+      "path": "input/batch12-root-peer-inputs.json",
+      "git_blob": "ad8c4dcc5197ebd9dd29d333720c1b76af94ef6b",
+      "match": true
+    },
+    {
+      "path": "input/batch12-source-peer-inputs.json",
+      "git_blob": "de1520bd86cc487ec767c86afa1760fd1e5da6f2",
+      "match": true
+    },
+    {
+      "path": "input/batch13-center-tail-review-source.json",
+      "git_blob": "193fd69f73fa0815c7411022409ff676d9b700c1",
+      "match": true
+    },
+    {
+      "path": "input/batch13-cycle-cut-review-source.json",
+      "git_blob": "f05d964376062504e46b5f095f2906281acb6978",
+      "match": true
+    },
+    {
+      "path": "input/batch13-even-current-review-source.json",
+      "git_blob": "dd58c291c75029a92592f1e5fcf6e8bc8e941d00",
+      "match": true
+    },
+    {
+      "path": "input/batch13-final-screen-input.json",
+      "git_blob": "3aae887b03931c8a635fe5c7151c2eb1fa2ac77b",
+      "match": true
+    },
+    {
+      "path": "input/batch13-four-label-review-source.json",
+      "git_blob": "edb387c217eb77f0e6524c959bddddd05025fd23",
+      "match": true
+    },
+    {
+      "path": "input/batch13-late-peer-input.json",
+      "git_blob": "6bc8883f0887225a8def6909acc1626563b83e08",
+      "match": true
+    },
+    {
+      "path": "input/batch13-local-current-peer-source.json",
+      "git_blob": "b2064c07d2e4e777d709b7a386b1e797596770ab",
+      "match": true
+    },
+    {
+      "path": "input/batch13-massive-green-geometry-source.json",
+      "git_blob": "868cf2a726b5c8506e37a0e5c702953094e30e96",
+      "match": true
+    },
+    {
+      "path": "input/batch13-massive-green-review-source.json",
+      "git_blob": "f11eed4256ab8dea04744dfb64913d650b5b481e",
+      "match": true
+    },
+    {
+      "path": "input/batch13-overview-review-source.json",
+      "git_blob": "c547b884bbaaff98d7354846c1cde3a1fd05b248",
+      "match": true
+    },
+    {
+      "path": "input/batch13-product-kernel-review-source.json",
+      "git_blob": "547c65ba9a09e224df769d701d5d5a260cbcf674",
+      "match": true
+    },
+    {
+      "path": "input/batch13-product-kernel-source.json",
+      "git_blob": "61e40ab5af1479ee570f37cc8c2596936df6249a",
+      "match": true
+    },
+    {
+      "path": "input/batch13-return-flux-review-source.json",
+      "git_blob": "c0bc1cad59c52b3c8db3b103a187a55e73d87c63",
+      "match": true
+    },
+    {
+      "path": "input/batch13-root-palm-review-source.json",
+      "git_blob": "ec7d80dfcb30f57adefb50e387f6b1d72036d116",
+      "match": true
+    },
+    {
+      "path": "input/batch13-root-peer-input.json",
+      "git_blob": "905b312c6f29b877030f0c402530f72232d65e01",
+      "match": true
+    },
+    {
+      "path": "input/batch13-scalar-boundary-review-source.json",
+      "git_blob": "9080dffbd82394a89585b27c9d0b69294646fc8f",
+      "match": true
+    },
+    {
+      "path": "input/batch13-source-center-source.json",
+      "git_blob": "893b1640b09119fd0e3d5f0cdae33d8ef51a6cec",
+      "match": true
+    },
+    {
+      "path": "input/batch13-source-cloud-source.json",
+      "git_blob": "231c6711d14dcd4ce58aecdc909815a514de5296",
+      "match": true
+    },
+    {
+      "path": "input/batch13-variance-envelope-source.json",
+      "git_blob": "62679329ade5c0fe830ecafcd558671acfbf50fe",
+      "match": true
+    },
+    {
+      "path": "input/batch13-variance-review-source.json",
+      "git_blob": "e68c0c5953e300da587102ed2742b79549598387",
+      "match": true
+    },
+    {
+      "path": "input/batch14-amplitude-review-source.json",
+      "git_blob": "57bc3f72f0b7746f51392259b9c926989eb94b46",
+      "match": true
+    },
+    {
+      "path": "input/batch14-amplitude-source.json",
+      "git_blob": "a7b8fef54fd396b5f5c6de925fd24e2a574f9451",
+      "match": true
+    },
+    {
+      "path": "input/batch14-concurrent-annulus-source.json",
+      "git_blob": "ba177ac377350b163f1768d0d57e1361ca0aee23",
+      "match": true
+    },
+    {
+      "path": "input/batch14-critical-annulus-review-source.json",
+      "git_blob": "0260feff5778e0c25f72fc4f111c7b5b4ace520e",
+      "match": true
+    },
+    {
+      "path": "input/batch14-density-review-source.json",
+      "git_blob": "5227dbc119558adacd3e9900bfb47a39a5540c0f",
+      "match": true
+    },
+    {
+      "path": "input/batch14-field-removal-source.json",
+      "git_blob": "586d818e05724052d57bf4d172f3d92d27e1e387",
+      "match": true
+    },
+    {
+      "path": "input/batch14-final-acceptance-source.json",
+      "git_blob": "17ad9a8bb8142d74829bc32e2e2177760eb3fb59",
+      "match": true
+    },
+    {
+      "path": "input/batch14-ghost-annulus-source.json",
+      "git_blob": "79157b24b60f6cf3653aee1bb2dd5cd539116780",
+      "match": true
+    },
+    {
+      "path": "input/batch14-ghost-final-review-delta.json",
+      "git_blob": "5094df2876f46fc911905ae731a2bead15cdc7ed",
+      "match": true
+    },
+    {
+      "path": "input/batch14-ghost-review-delta.json",
+      "git_blob": "ff3f32c5bdf80af82f12400fa6d8e19d05d83f87",
+      "match": true
+    },
+    {
+      "path": "input/batch14-ghost-review-source.json",
+      "git_blob": "6826dfc71454d93d73f1d5c8eb9d6a1595316901",
+      "match": true
+    },
+    {
+      "path": "input/batch14-ghost-supplement-source.json",
+      "git_blob": "b59c1c05f6dc2574720b0805b76e93dd8f580f48",
+      "match": true
+    },
+    {
+      "path": "input/batch14-integration-audit.json",
+      "git_blob": "df0e317af9cc963a975a0a2666fa54b71689935b",
+      "match": true
+    },
+    {
+      "path": "input/batch14-marked-review-source.json",
+      "git_blob": "743ebe58af8ac43ceceff04e4797559a19da4a37",
+      "match": true
+    },
+    {
+      "path": "input/batch14-odd-deficit-review-source.json",
+      "git_blob": "e7923e5d8e6f69a4a067a18789f12e444acc6528",
+      "match": true
+    },
+    {
+      "path": "input/batch14-odd-deficit-source.json",
+      "git_blob": "910bd9ceb346837a62a407838f1a8f157aa24444",
+      "match": true
+    },
+    {
+      "path": "input/batch14-own-baseline.json",
+      "git_blob": "3a469df8b675845ac65d7fd768c5671ff628291a",
+      "match": true
+    },
+    {
+      "path": "input/batch14-pair-iic-adoption-source.json",
+      "git_blob": "afa5b6fb06d1ac7aff2a91bbcbb2aa75a235ea44",
+      "match": true
+    },
+    {
+      "path": "input/batch14-pin-flux-review-source.json",
+      "git_blob": "cd9a5df6b41e194862a846ddb14286fc7acf6fed",
+      "match": true
+    },
+    {
+      "path": "input/batch14-polynomial-density-source.json",
+      "git_blob": "eac34ce22616cc93ed92ff0c103e13f3bdac2359",
+      "match": true
+    },
+    {
+      "path": "input/batch14-scope-final-review-delta.json",
+      "git_blob": "03637a5e66abd4357876659e2a1930b98e06eb9c",
+      "match": true
+    },
+    {
+      "path": "input/batch14-separation-review-source.json",
+      "git_blob": "627706cf0409f798b312f0862149b61b2676e3fc",
+      "match": true
+    },
+    {
+      "path": "input/batch14-separation-source.json",
+      "git_blob": "884d50f2425e67d0f96d1db8f360f7f1e0de658a",
+      "match": true
+    },
+    {
+      "path": "input/batch14-source-final-review-delta.json",
+      "git_blob": "0e1bf03221f78334ebdc2ff884cd182b8282fc0f",
+      "match": true
+    },
+    {
+      "path": "input/batch15-amplitude-deletion-potential-sources.json",
+      "git_blob": "ddb8bb58b7d5db2ab1da204c24336aa5cdc7e909",
+      "match": true
+    },
+    {
+      "path": "input/batch15-amplitude-final-ledger.json",
+      "git_blob": "9983a0a8458a5c5a5f500b9e4f617180f55a9ad5",
+      "match": true
+    },
+    {
+      "path": "input/batch15-amplitude-own-source-meta.json",
+      "git_blob": "0cd3bd32268e9201826025e51101a62fa8a28aa9",
+      "match": true
+    },
+    {
+      "path": "input/batch15-amplitude-review-interaction-sources.json",
+      "git_blob": "22b6a732f717336d8676bbd716bf928aeaa1a722",
+      "match": true
+    },
+    {
+      "path": "input/batch15-amplitude-sources.json",
+      "git_blob": "13e173789aeee256b55c74ddb4a031fa714cc181",
+      "match": true
+    },
+    {
+      "path": "input/batch15-interaction-ledger.json",
+      "git_blob": "5f6aaed3233a6f6fc812790260ca728d05f79214",
+      "match": true
+    },
+    {
+      "path": "input/batch15-own-baseline.json",
+      "git_blob": "bbb1b14bfe7e37aecb40928772d6544a1f9940c1",
+      "match": true
+    },
+    {
+      "path": "input/batch15-peer-3.3.3-adaptive-spectral-regularity.md",
+      "git_blob": "7680484a096691cdb42b0691ca1bca5cd16af385",
+      "match": true
+    },
+    {
+      "path": "input/batch15-peer-3.3.3-annealed-domain-mixing.md",
+      "git_blob": "4cefe26a41baa4b5a3ba434c6cd6aa2c6892b7f8",
+      "match": true
+    },
+    {
+      "path": "input/batch15-peer-3.3.3-annular-deficit-deleted-domain-recursion.md",
+      "git_blob": "e8350191c91225589b4b6cc5fc0ec433eafed158",
+      "match": true
+    },
+    {
+      "path": "input/batch15-peer-3.3.3-critical-bubble-hardy-growth.md",
+      "git_blob": "fc7b6a9e885b49b49d32bb7dbfece789aa22b1da",
+      "match": true
+    },
+    {
+      "path": "input/batch15-peer-3.3.3-odd-source-total-current-mixing.md",
+      "git_blob": "d70cd8ba867c3f3d3dfe48806d13d7bb811eb8d4",
+      "match": true
+    },
+    {
+      "path": "input/batch15-peer-3.3.3-quadratic-annular-source-comparison.md",
+      "git_blob": "69250e88477e475c0659aa22615b92fb5910a8e0",
+      "match": true
+    },
+    {
+      "path": "input/batch15-peer-3.3.3-review-annular-deficit-deleted-domain-recursion.md",
+      "git_blob": "3b12bbc7ad1db0ace03f917350849be60531acbf",
+      "match": true
+    },
+    {
+      "path": "input/batch15-peer-3.3.3-review-critical-bubble-hardy-growth.md",
+      "git_blob": "1ac8e108bdd66cf4eb26aabae48a1ec70af15276",
+      "match": true
+    },
+    {
+      "path": "input/batch15-peer-3.3.3-review-three-port-annealed-annular-response.md",
+      "git_blob": "a590361266394ae21394dc9b943e3a621001f951",
+      "match": true
+    },
+    {
+      "path": "input/batch15-peer-3.3.3-source-multiplicity-response.md",
+      "git_blob": "ed714c80d02efcaac1d3136261465a64e5869dd6",
+      "match": true
+    },
+    {
+      "path": "input/batch15-peer-3.3.3-source-normalized-return-flux.md",
+      "git_blob": "9b34dd1fa00137e1210e3dd0ef1dc438a76767c7",
+      "match": true
+    },
+    {
+      "path": "input/batch15-peer-3.3.3-three-dimensional-flux-input-budget.md",
+      "git_blob": "08d00f899783503b3b47649dd83276124418fe71",
+      "match": true
+    },
+    {
+      "path": "input/batch15-peer-3.3.3-three-port-annealed-annular-response.md",
+      "git_blob": "fc59796fe4e631397afe94d9ba9c8b37b8a4a2ea",
+      "match": true
+    },
+    {
+      "path": "input/batch15-peer-pro-partition-ratio-second-moment.json",
+      "git_blob": "b0c725ac14fc7b33aa549e50b6d38300294cdd36",
+      "match": true
+    },
+    {
+      "path": "input/batch15-peer-pro-partition-ratio-second-moment.md",
+      "git_blob": "93a1a215c56a39cb3b3ad189341e85f56cd30c97",
+      "match": true
+    },
+    {
+      "path": "input/batch15-peer-pro-review-partition-ratio-second-moment.md",
+      "git_blob": "46be9a588b658f4244ba81d35291e94003f3510b",
+      "match": true
+    },
+    {
+      "path": "input/batch15-peer-pro-review-separator-contact-signature.md",
+      "git_blob": "21568c937feb96674f0c472f774e9b98629244d1",
+      "match": true
+    },
+    {
+      "path": "input/batch15-peer-pro-separator-contact-signature.json",
+      "git_blob": "370fcd89067504f38795f745203866a72bd05f6d",
+      "match": true
+    },
+    {
+      "path": "input/batch15-peer-pro-separator-contact-signature.md",
+      "git_blob": "25b5677d963723aff06e4861f7a4785f4a2ab92a",
+      "match": true
+    },
+    {
+      "path": "input/batch15-peer-pro-source-averaged-current-transfer.md",
+      "git_blob": "edbc0fe9b40466c788cbda2c66021c358ae8aa7a",
+      "match": true
+    },
+    {
+      "path": "input/batch15-peer-source-inventory.json",
+      "git_blob": "84fad191d7e7576d6955fc8d336a2a79c1215543",
+      "match": true
+    },
+    {
+      "path": "input/batch15-radial-final-review-supplement.json",
+      "git_blob": "f8a30b07bb86021d7e3b3ae18809681a483d01bd",
+      "match": true
+    },
+    {
+      "path": "input/batch15-radial-review-extra-source-records.json",
+      "git_blob": "c3d5ec9b0dc05e0720959847cb2614c5cd7204b1",
+      "match": true
+    },
+    {
+      "path": "input/batch15-radial-sources.json",
+      "git_blob": "4d9289a221a2bf66ae4283162c707ea4ff246938",
+      "match": true
+    },
+    {
+      "path": "input/batch15-root-read-record.json",
+      "git_blob": "2bd8dc8b5b8c1f99aef63968be262e38b47ca4b1",
+      "match": true
+    },
+    {
+      "path": "input/batch15-source-checkpoint.json",
+      "git_blob": "ea4994098782e249d13c2284104b1cfd0939beff",
+      "match": true
+    },
+    {
+      "path": "input/cumulant-tail-sources.json",
+      "git_blob": "d6d676db8344649d4f3358eb5748cf98b5a21df4",
+      "match": true
+    },
+    {
+      "path": "input/dlr-continuation-sources.json",
+      "git_blob": "3463389847d3e3858ae2247937315fc657f55612",
+      "match": true
+    },
+    {
+      "path": "input/fifteenth-batch-sources.json",
+      "git_blob": "f7862d04f2133bb074e3249bf2a7557888a986ed",
+      "match": true
+    },
+    {
+      "path": "input/fourteenth-batch-sources.json",
+      "git_blob": "018d216f664af76dfa16a31058f49347d40016f4",
+      "match": true
+    },
+    {
+      "path": "input/gaussian-law-flow-sources.json",
+      "git_blob": "4163ee5e64db0878aa87f30008c5acdedcc0b1e0",
+      "match": true
+    },
+    {
+      "path": "input/positive-tilt-pinning-sources.json",
+      "git_blob": "dfbaf0cd569e63e4cf19877fe0ccadb4459f4bcd",
+      "match": true
+    },
+    {
+      "path": "input/problem.md",
+      "git_blob": "f6353098d2c237c8bab5945f08eb0496ab962083",
+      "match": true
+    },
+    {
+      "path": "input/provenance.json",
+      "git_blob": "07e88dd72c4fc324c546e8fb65a889a0c6cad55b",
+      "match": true
+    },
+    {
+      "path": "input/radius-vacuum-sources.json",
+      "git_blob": "54ed9a58eb8ff331b459bead2d7c2d39d9bfd313",
+      "match": true
+    },
+    {
+      "path": "input/thirteenth-batch-sources.json",
+      "git_blob": "f2479d4520c73a590791c4e6137885b9c3d8c3e7",
+      "match": true
+    },
+    {
+      "path": "input/weighted-capacity-sources.json",
+      "git_blob": "e5fd220451d0891f86eeff50bb55a30acfa128ce",
+      "match": true
+    },
+    {
+      "path": "output/dlr-score-identities.json",
+      "git_blob": "2eebb9a439701e0b34b93386416e029835181cd0",
+      "match": true
+    },
+    {
+      "path": "output/native-capacity-identities.json",
+      "git_blob": "3afceed7182cf388abcbf28447442ec5891c94b0",
+      "match": true
+    },
+    {
+      "path": "output/research-identities.json",
+      "git_blob": "1c16e9c0541a4deb61a0d77b236363a07e6840f5",
+      "match": true
+    },
+    {
+      "path": "work/annular-current-tail.md",
+      "git_blob": "b1426b15779375565a2e5804070251ec6bef5ad9",
+      "match": true
+    },
+    {
+      "path": "work/archive/batch14-field-removal-before-review.md",
+      "git_blob": "d40083883cd0e41ed577e8314e164ac1eb603b7d",
+      "match": true
+    },
+    {
+      "path": "work/archive/batch14-ghost-annulus-before-review.md",
+      "git_blob": "6877456b29471d386cc937f2432370b9105ca1b6",
+      "match": true
+    },
+    {
+      "path": "work/archive/batch14-ghost-annulus-before-wording.md",
+      "git_blob": "a9ccacd5494fa6261e56e6fcdf6552ba367db6b2",
+      "match": true
+    },
+    {
+      "path": "work/archive/batch14-polynomial-density-interface.md",
+      "git_blob": "1428b4cd12bebc399d1af8522bd7682a4deb6ba0",
+      "match": true
+    },
+    {
+      "path": "work/archive/batch14-polynomial-density-lower.md",
+      "git_blob": "51caa3aee0bc7f96a13e1bc79b0b55e505eb12b3",
+      "match": true
+    },
+    {
+      "path": "work/archive/batch14-polynomial-density-upper.md",
+      "git_blob": "2b101c194e803d7f2dae12b49ad3552f288641bd",
+      "match": true
+    },
+    {
+      "path": "work/archive/batch14-scope-before-final-screen.md",
+      "git_blob": "4b6064b08bc13f626f17a5a993843c8d32471e84",
+      "match": true
+    },
+    {
+      "path": "work/archive/batch14-scope-review-before-final-screen.md",
+      "git_blob": "034227f08da3ab0d4f667905bdd1c32fdb6e6edc",
+      "match": true
+    },
+    {
+      "path": "work/archive/fourth-cumulant-matrix-before-dss.md",
+      "git_blob": "6c833472d392bac72ee91d2f1ee983f2f67e039b",
+      "match": true
+    },
+    {
+      "path": "work/archive/review-fourth-cumulant-matrix-before-dss.md",
+      "git_blob": "adf5a48b0e443d2d13cf7a81002bc2f89a0fe156",
+      "match": true
+    },
+    {
+      "path": "work/cjn-restricted-colouring-counterexample.md",
+      "git_blob": "d2d48281009f49db152db4d89ff21fce03c4e5f4",
+      "match": true
+    },
+    {
+      "path": "work/complete-odd-annular-bound.md",
+      "git_blob": "e914ebde3788557dea94110e54ba1e09b63390a3",
+      "match": true
+    },
+    {
+      "path": "work/complete-source-separation.md",
+      "git_blob": "88943b1c8af6720db554adff6dc7441f037b48b7",
+      "match": true
+    },
+    {
+      "path": "work/critical-regular-annulus.md",
+      "git_blob": "7ee6c186ec468ffb1c251e761e7fa7c2b0374eba",
+      "match": true
+    },
+    {
+      "path": "work/degree-four-walsh-sign-obstruction.md",
+      "git_blob": "2061ddb968e2f60e6a41750813d2aacb58a83f8a",
+      "match": true
+    },
+    {
+      "path": "work/direct-component-vacuum-response.md",
+      "git_blob": "fd88ee5b36123c4db5365dfc678358af4d87024f",
+      "match": true
+    },
+    {
+      "path": "work/dlr-score-smoothed-projection.md",
+      "git_blob": "6b1f10341aab768dc1a23f2adf4c945b11691f6e",
+      "match": true
+    },
+    {
+      "path": "work/dlr-score-structure.md",
+      "git_blob": "a9fee930b54c4e04a7f174619f420dda6561327b",
+      "match": true
+    },
+    {
+      "path": "work/dlr-score-white-noise.md",
+      "git_blob": "3e7e16f890a3baf396425cba0a9539c63efc4f1d",
+      "match": true
+    },
+    {
+      "path": "work/envelope-information-boundary.md",
+      "git_blob": "32dc7012433ea6627e4672c5ecc4de3a6cad6f78",
+      "match": true
+    },
+    {
+      "path": "work/even-and-all-local-projection.md",
+      "git_blob": "c75e6e92f3826d1e13ede0f3a37d6c011518d5c1",
+      "match": true
+    },
+    {
+      "path": "work/even-taylor-surplus-radial-flow.md",
+      "git_blob": "28b161dd43477f536cfc5578db0b4604735b5a46",
+      "match": true
+    },
+    {
+      "path": "work/finite-deletion-potential.md",
+      "git_blob": "b1637ba8ca7d3910f3b9879e1c89f98625366a9e",
+      "match": true
+    },
+    {
+      "path": "work/first-exit-flux-history.md",
+      "git_blob": "a357ff0c805537def97466337fc055883bb03897",
+      "match": true
+    },
+    {
+      "path": "work/fourth-cumulant-matrix-and-field-comparison.md",
+      "git_blob": "0737ca3d32e3fbb2078b86e61830b2560bdb92c7",
+      "match": true
+    },
+    {
+      "path": "work/fourth-moment-variance-reconstruction.md",
+      "git_blob": "f3d4960550d39e14c59c6864d57cd9a33fd62dad",
+      "match": true
+    },
+    {
+      "path": "work/free-boundary-source-response.md",
+      "git_blob": "c9e79b565c0bc820eb61b4c89e5240e51e3c2160",
+      "match": true
+    },
+    {
+      "path": "work/full-list-gaussian-tail.md",
+      "git_blob": "ccb703e10d97abc514ee7b14e985f2efc411deb7",
+      "match": true
+    },
+    {
+      "path": "work/full-source-gaussian-center.md",
+      "git_blob": "12088cb89a2363f00e652cfcf1fc79fa93515f90",
+      "match": true
+    },
+    {
+      "path": "work/full-taylor-ghost-annulus.md",
+      "git_blob": "d02d5b5abec6b9375b5cccd32f6aedd81e8acf3b",
+      "match": true
+    },
+    {
+      "path": "work/full-taylor-local-current-limit.md",
+      "git_blob": "4df75189d3c1f3ebea6ffb2520d8ae84b747236a",
+      "match": true
+    },
+    {
+      "path": "work/full-taylor-polynomial-density.md",
+      "git_blob": "b628692f78ca15aa7b67753495a3cf01c1c6665f",
+      "match": true
+    },
+    {
+      "path": "work/full-taylor-vacuum-response.md",
+      "git_blob": "ba9510a4bd1ff214cd475bb20fd025887d126365",
+      "match": true
+    },
+    {
+      "path": "work/gaussian-amplitude-record.md",
+      "git_blob": "6985510056dc938846b1802e681ea8cc960c22ad",
+      "match": true
+    },
+    {
+      "path": "work/gaussian-contact-quantitative-lower-bound.md",
+      "git_blob": "a93bbafffbda2a45ba906b0027a70df1b13f0aba",
+      "match": true
+    },
+    {
+      "path": "work/gaussian-dilation-sign-diagnostics.md",
+      "git_blob": "4fbdf685aa09133b016ecd604ac0d1786efdd493",
+      "match": true
+    },
+    {
+      "path": "work/gaussian-law-flow-entropy-and-score.md",
+      "git_blob": "543f20d59f014c964fbc96ef9c2c4fbc8fdf90af",
+      "match": true
+    },
+    {
+      "path": "work/gaussian-law-flow-gradient-energy.md",
+      "git_blob": "40df2e0064ab7415e42bf4893a81209dc0cc439c",
+      "match": true
+    },
+    {
+      "path": "work/gaussian-law-flow-signed-energy.md",
+      "git_blob": "166a24202325d6580486eb31d829461282b40e5d",
+      "match": true
+    },
+    {
+      "path": "work/gaussian-pinning-residual.md",
+      "git_blob": "0c6f58edae860f97418ff68417417b3cfd7210f9",
+      "match": true
+    },
+    {
+      "path": "work/gaussian-radial-square-convolution.md",
+      "git_blob": "c75b73b26b0b7cff314a85c0a882d67a5007b47a",
+      "match": true
+    },
+    {
+      "path": "work/gaussian-radius-memory.md",
+      "git_blob": "b034e6e2ba12e38c51fe0d0c667c3969223c1f80",
+      "match": true
+    },
+    {
+      "path": "work/gaussian-radius-positive-moments.md",
+      "git_blob": "38b0680eaa4bd13abf2d3279b794062ff580620c",
+      "match": true
+    },
+    {
+      "path": "work/gaussian-rv-native-path-lower-bound.md",
+      "git_blob": "cd01758e1dd36d06ce2cb3ec02dcad1da93c2942",
+      "match": true
+    },
+    {
+      "path": "work/gaussian-variance-spectral-coercivity.md",
+      "git_blob": "ce6428a42e71719f82be04bd3fba0740b01685df",
+      "match": true
+    },
+    {
+      "path": "work/green-localization-critical-flux.md",
+      "git_blob": "0ee68f1b3872c0d65120749bebb7ef6cfe340a3a",
+      "match": true
+    },
+    {
+      "path": "work/growing-block-normalization.md",
+      "git_blob": "183bdf1457220ba010b96c8c6a9ed6a31886f5a1",
+      "match": true
+    },
+    {
+      "path": "work/iic-lee-yang-response-bridge.md",
+      "git_blob": "bf4ec058b4987debd377401c779b8b10ca52753f",
+      "match": true
+    },
+    {
+      "path": "work/inverse-covariance-real-tilt.md",
+      "git_blob": "c034295725c5a2381643c20234fb10a2d1d572bd",
+      "match": true
+    },
+    {
+      "path": "work/lee-yang-coordinates.md",
+      "git_blob": "e64f4b3b11d5f903731956b11d696d02ab1435d2",
+      "match": true
+    },
+    {
+      "path": "work/lee-yang-ghs-literature-checkpoint-batch9.md",
+      "git_blob": "574b7eca3c8a1b67343ae1bea65796568c745d30",
+      "match": true
+    },
+    {
+      "path": "work/lipschitz-local-odd-moment-comparison.md",
+      "git_blob": "d999758305c991134e61de2d961b6fe6983e88da",
+      "match": true
+    },
+    {
+      "path": "work/local-dlr-four-point-amputation.md",
+      "git_blob": "69034419f613295feec409c327e92a0ac134262d",
+      "match": true
+    },
+    {
+      "path": "work/local-odd-field-projection.md",
+      "git_blob": "c5d0f8687bf57752aaaa1f0708692681b2b59573",
+      "match": true
+    },
+    {
+      "path": "work/marked-source-local-comparison.md",
+      "git_blob": "ebc87fe90cb5138ab45c9da8ae18ecc71472cfb9",
+      "match": true
+    },
+    {
+      "path": "work/massive-green-covariance-boundary.md",
+      "git_blob": "a3dc81b713e50e8b0baf19b5d947350a71fa4d20",
+      "match": true
+    },
+    {
+      "path": "work/native-path-capacity-anchor.md",
+      "git_blob": "8dc8f628fd6fa2c43707e0d29645d638d53ac6fd",
+      "match": true
+    },
+    {
+      "path": "work/newman-entropy-source-checkpoint-batch10.md",
+      "git_blob": "dadc67e6a3941d267df081809acd08a8571e8c63",
+      "match": true
+    },
+    {
+      "path": "work/pair-palm-signed-flow.md",
+      "git_blob": "201495cc415022cb4c2ef8d9d768270151648749",
+      "match": true
+    },
+    {
+      "path": "work/positive-lattice-covariance-boundary.md",
+      "git_blob": "3c0a511b86882311dc97944bd3ad5ec564a66bc3",
+      "match": true
+    },
+    {
+      "path": "work/positive-tail-lee-yang-mass-bound.md",
+      "git_blob": "d15a97e1db3fc7c88af75ad2371131a5307d958e",
+      "match": true
+    },
+    {
+      "path": "work/positive-tilt-radial-response.md",
+      "git_blob": "b86671f0a7d0681870606e3a19af40c890f6781e",
+      "match": true
+    },
+    {
+      "path": "work/positive-tilt-source-multiplicity.md",
+      "git_blob": "61db9d730820f9b51ea61623ea0a2c796170acb7",
+      "match": true
+    },
+    {
+      "path": "work/real-tilt-energy-balance.md",
+      "git_blob": "7670b042559ec3d78fb5a5405e5d73622ce9ebd8",
+      "match": true
+    },
+    {
+      "path": "work/reciprocal-transform-obstruction.md",
+      "git_blob": "c5678a0ccd9c0ac3a89ccfe53af4e629419509c7",
+      "match": true
+    },
+    {
+      "path": "work/remote-deletion-prefix-variation.md",
+      "git_blob": "7f1639bf6042ef778dae2f49feba84d2c0587901",
+      "match": true
+    },
+    {
+      "path": "work/review-annealed-local-current-refresh.md",
+      "git_blob": "c17d348f98c15b4cef9d6864c2a51245343c14dd",
+      "match": true
+    },
+    {
+      "path": "work/review-annular-annealed-input.md",
+      "git_blob": "9c59abb8ec3e68cfa0098f80598d5d707f5918b3",
+      "match": true
+    },
+    {
+      "path": "work/review-complete-odd-annular-bound.md",
+      "git_blob": "1ef0e30ec89ea1d9d7d868a0caf68819f5c235fc",
+      "match": true
+    },
+    {
+      "path": "work/review-complete-source-center-and-tail.md",
+      "git_blob": "fcb45c7892deb944638b9db6772790d2183e0606",
+      "match": true
+    },
+    {
+      "path": "work/review-complete-source-separation.md",
+      "git_blob": "a2a75f2933546583f0045892a843254a6459109f",
+      "match": true
+    },
+    {
+      "path": "work/review-complete-taylor-local-limit.md",
+      "git_blob": "db1082855ee2d18c485a61a3675d2c1d90604e4f",
+      "match": true
+    },
+    {
+      "path": "work/review-concurrent-common-source-forest-batch12.md",
+      "git_blob": "ae96c0b6252eb3a718f40729f16421c24d49bedf",
+      "match": true
+    },
+    {
+      "path": "work/review-concurrent-critical-annulus.md",
+      "git_blob": "1588ad5c4fb9627000bf41daba54616c8c425a64",
+      "match": true
+    },
+    {
+      "path": "work/review-concurrent-odd-source-consequence.md",
+      "git_blob": "c2ee9d668f7baf4753649a3e3be411f09c42fa99",
+      "match": true
+    },
+    {
+      "path": "work/review-concurrent-odd-source-deficit.md",
+      "git_blob": "20260d5334b83c438235f3477fc87ceefb206cfc",
+      "match": true
+    },
+    {
+      "path": "work/review-concurrent-parallel-modulus-batch11.md",
+      "git_blob": "386858ae04c1ebb28b28947e4509263e15426cfe",
+      "match": true
+    },
+    {
+      "path": "work/review-concurrent-path-and-spectral-batch9.md",
+      "git_blob": "f97f51c510711ecccbcdc7812e92676be9b5108d",
+      "match": true
+    },
+    {
+      "path": "work/review-concurrent-singleton-transport-batch11.md",
+      "git_blob": "c78984d15aad77222dc534a3a1dcf01c0392b732",
+      "match": true
+    },
+    {
+      "path": "work/review-critical-bubble-hardy-input.md",
+      "git_blob": "a70be4037516c65b9fbe33014f6f826e7b38e5bf",
+      "match": true
+    },
+    {
+      "path": "work/review-critical-regular-annulus.md",
+      "git_blob": "1ed302d269cda665207b79037b6d3f034a669633",
+      "match": true
+    },
+    {
+      "path": "work/review-cycle-cut-contact.md",
+      "git_blob": "0e1a050fbcf54be918ea6be46fe1c72330b4240f",
+      "match": true
+    },
+    {
+      "path": "work/review-deletion-kernel-response.md",
+      "git_blob": "db04d081c145cff49f9fac39fa12b54d28247b5c",
+      "match": true
+    },
+    {
+      "path": "work/review-direct-component-response.md",
+      "git_blob": "1711052338462035e97e5e9c4d4fe28e63015831",
+      "match": true
+    },
+    {
+      "path": "work/review-dlr-gaussian-smoothing.md",
+      "git_blob": "c5e4c85ad915a45965d9a2540f18271837e93977",
+      "match": true
+    },
+    {
+      "path": "work/review-dlr-score-stein-and-sources.md",
+      "git_blob": "aea473f82de42b786d591a38a7e6b836438e0960",
+      "match": true
+    },
+    {
+      "path": "work/review-dlr-score-white-noise.md",
+      "git_blob": "ccce48c3fb6078a64e8a94415b1344282461ae9a",
+      "match": true
+    },
+    {
+      "path": "work/review-dss-hessian-and-loewner.md",
+      "git_blob": "e4347d547e57c0f841b66add764f598f306f675b",
+      "match": true
+    },
+    {
+      "path": "work/review-dss-signed-energy-root.md",
+      "git_blob": "48dce8fd3846b8f18afabdda27a8919c13b9d469",
+      "match": true
+    },
+    {
+      "path": "work/review-envelope-information-boundary.md",
+      "git_blob": "49eee090ea00540a3202ee56b8934b59e341e319",
+      "match": true
+    },
+    {
+      "path": "work/review-even-local-fields-full-sequence.md",
+      "git_blob": "74f8dcf790d099c1891df55f51a27257f570c5f2",
+      "match": true
+    },
+    {
+      "path": "work/review-even-local-fields-source-audit.md",
+      "git_blob": "9318fa5141372440f5fac280ee30e16eced3fe2e",
+      "match": true
+    },
+    {
+      "path": "work/review-even-taylor-current-record.md",
+      "git_blob": "e633a2b3ab3a32515f85904b8fba12ef48c77f1c",
+      "match": true
+    },
+    {
+      "path": "work/review-even-taylor-surplus.md",
+      "git_blob": "a47c5f112f371a6dd52c73e07b86e9748e52b0c4",
+      "match": true
+    },
+    {
+      "path": "work/review-exact-checkers-batch12.md",
+      "git_blob": "18a6e9087abe8c83aa9a5b2108df34e831906458",
+      "match": true
+    },
+    {
+      "path": "work/review-fan-folded-cjn-batch12.md",
+      "git_blob": "5e44c94758f12e9704c21a9bd0291a22501a65f6",
+      "match": true
+    },
+    {
+      "path": "work/review-fifteenth-batch-report.md",
+      "git_blob": "11da9429304451902ad0deaf4fbf252eee342d53",
+      "match": true
+    },
+    {
+      "path": "work/review-fifteenth-batch-scope.md",
+      "git_blob": "4031a6b3d9d3231b6a71b4ac23acf0b8f5d5cc25",
+      "match": true
+    },
+    {
+      "path": "work/review-final-batch12-scope.md",
+      "git_blob": "ad2128bbac5a7243b6338bfaa51cfe12068dd9e1",
+      "match": true
+    },
+    {
+      "path": "work/review-finite-cube-source-adoption.md",
+      "git_blob": "c58aed64b60e181415203e3bdbb882ce582e4ffd",
+      "match": true
+    },
+    {
+      "path": "work/review-first-exit-hardy-potential.md",
+      "git_blob": "a9524f1810c0980ef9ba7b4d9cf376cc03e4daf9",
+      "match": true
+    },
+    {
+      "path": "work/review-fixed-endpoint-and-vector-contact-batch10.md",
+      "git_blob": "789b6e5eda09d723872d2459857fa51a33fa37fa",
+      "match": true
+    },
+    {
+      "path": "work/review-fourteenth-batch-report.md",
+      "git_blob": "c787ce05fcb71b9ebb387c7e9fc9d4eadd1e1334",
+      "match": true
+    },
+    {
+      "path": "work/review-fourteenth-batch-scope.md",
+      "git_blob": "49c516fbedcdc3b450cb6df4c8bd22c5dba7a793",
+      "match": true
+    },
+    {
+      "path": "work/review-fourth-cumulant-and-signed-energy.md",
+      "git_blob": "3fa3c004019c7f50e84860d23e0ead848cc9e1fa",
+      "match": true
+    },
+    {
+      "path": "work/review-fourth-moment-variance-independent.md",
+      "git_blob": "775b7bf7b2b5d184791615e21a7f5a59f988a506",
+      "match": true
+    },
+    {
+      "path": "work/review-fourth-moment-variance.md",
+      "git_blob": "4c3090e3b482f1642047e3bf7716dfb3e2de1cac",
+      "match": true
+    },
+    {
+      "path": "work/review-free-boundary-deficit.md",
+      "git_blob": "fa6a477f279d615b924ca3aec0cfca8698c8c302",
+      "match": true
+    },
+    {
+      "path": "work/review-full-source-gaussian-center.md",
+      "git_blob": "2a6930f86d9566a493cb8724441dfe66e0e17309",
+      "match": true
+    },
+    {
+      "path": "work/review-full-taylor-ghost-annulus-supplement.md",
+      "git_blob": "2817a6bd84572c6ba3978bb00c7a8f5f2f27e09a",
+      "match": true
+    },
+    {
+      "path": "work/review-full-taylor-ghost-annulus.md",
+      "git_blob": "77d63c0d0eaa1a32406e2bea3c354552e4be6cc9",
+      "match": true
+    },
+    {
+      "path": "work/review-full-taylor-polynomial-density.md",
+      "git_blob": "3dd5f803ee4da2ed963a33de639ed4d4b12258bf",
+      "match": true
+    },
+    {
+      "path": "work/review-full-taylor-vacuum-response.md",
+      "git_blob": "cc0375d2cc8d7d25bb980f2c548986a64bc226c3",
+      "match": true
+    },
+    {
+      "path": "work/review-gaussian-amplitude-record.md",
+      "git_blob": "018c0ca50818d252ddf02309ed95c3c738ba9027",
+      "match": true
+    },
+    {
+      "path": "work/review-gaussian-contact-quantitative-lower-bound.md",
+      "git_blob": "bd652db9d256a64470b290e98692a488887986f0",
+      "match": true
+    },
+    {
+      "path": "work/review-gaussian-dilation-and-tails.md",
+      "git_blob": "8ab65f88d83dcafa83b31b29997fd5f6a5eff667",
+      "match": true
+    },
+    {
+      "path": "work/review-gaussian-law-flow-independent.md",
+      "git_blob": "2737ed01f34bd3db59c783afe091b0fb4498bcd0",
+      "match": true
+    },
+    {
+      "path": "work/review-gaussian-law-flow-root.md",
+      "git_blob": "1f70ecc07d9a4695bcfcdb76b276e999f14f5451",
+      "match": true
+    },
+    {
+      "path": "work/review-gaussian-radius-memory.md",
+      "git_blob": "308e6f30e3721ef63d237bfa3fd3dba14705f4c9",
+      "match": true
+    },
+    {
+      "path": "work/review-gaussian-radius-positive-moments.md",
+      "git_blob": "f4a0f5c478952b982c17e80adc70d60654621fb5",
+      "match": true
+    },
+    {
+      "path": "work/review-gaussian-variance-coercivity-full-sequence.md",
+      "git_blob": "885250148a12cb67698b93e62f16c6b8a4448a8b",
+      "match": true
+    },
+    {
+      "path": "work/review-gaussian-variance-coercivity-root.md",
+      "git_blob": "03a30dceaf628430576f8d1a5f2f5c7967a63868",
+      "match": true
+    },
+    {
+      "path": "work/review-ghost-field-removal-independent.md",
+      "git_blob": "8cd7facf19238149f388f8dcfe31cdeb4c6c4c53",
+      "match": true
+    },
+    {
+      "path": "work/review-ghost-field-removal.md",
+      "git_blob": "6bfce97d4d257e23b9b96f55e5ef5f0c5b0c43aa",
+      "match": true
+    },
+    {
+      "path": "work/review-green-localization-critical-flux.md",
+      "git_blob": "aa305c2f10d2aba092a7f09596f10060bf00e586",
+      "match": true
+    },
+    {
+      "path": "work/review-growing-block-full-sequence.md",
+      "git_blob": "00390d5e22274d899ad006a2741282e0569bd508",
+      "match": true
+    },
+    {
+      "path": "work/review-growing-block-source-audit.md",
+      "git_blob": "f61492aeaac617734cd2dea4ccb36689a629f2c2",
+      "match": true
+    },
+    {
+      "path": "work/review-growing-window-pair-iic-adoption.md",
+      "git_blob": "f8559ad78aab5bd5d3ba9d4ea1d91292219dd825",
+      "match": true
+    },
+    {
+      "path": "work/review-iic-lee-yang-response.md",
+      "git_blob": "52011e434448b6a3336767c560ff52accc963f08",
+      "match": true
+    },
+    {
+      "path": "work/review-interaction-source.md",
+      "git_blob": "fc512b7c2473814388e935b124e23403764d5c8a",
+      "match": true
+    },
+    {
+      "path": "work/review-late-augmentation-obstructions.md",
+      "git_blob": "dcca8353fc51aaabfb5c3f5083cc76b6c72b9f17",
+      "match": true
+    },
+    {
+      "path": "work/review-late-folded-current-measures.md",
+      "git_blob": "f64c0b87bbb15d64b027fc1e16d2fff374bb5743",
+      "match": true
+    },
+    {
+      "path": "work/review-late-odd-source-mixing.md",
+      "git_blob": "d04f3c898bf132231b006fff5dd37b5fdb0ff39e",
+      "match": true
+    },
+    {
+      "path": "work/review-lee-yang-addenda.md",
+      "git_blob": "0c363e5e1973a05af5bb193d67671479b4ddbe89",
+      "match": true
+    },
+    {
+      "path": "work/review-lee-yang-coordinates.md",
+      "git_blob": "5eee36328664632df425bc04ab68a025c38bfa5e",
+      "match": true
+    },
+    {
+      "path": "work/review-lipschitz-moments-full-sequence.md",
+      "git_blob": "75e7aae592c5c36edc1e525e43f2bd40123b79f1",
+      "match": true
+    },
+    {
+      "path": "work/review-lipschitz-moments-source-audit.md",
+      "git_blob": "fc4d6a6da8258be917487460e5b6691da8d58798",
+      "match": true
+    },
+    {
+      "path": "work/review-local-amputation-and-degree-four.md",
+      "git_blob": "0e5b06d842856a2e452b37f187c77e6bd1fac53d",
+      "match": true
+    },
+    {
+      "path": "work/review-local-amputation-root.md",
+      "git_blob": "6f3012ecb21ec92ff86a07722db8eff0678ab30a",
+      "match": true
+    },
+    {
+      "path": "work/review-local-odd-field-projection.md",
+      "git_blob": "f8232acadd99049a61f2992dd63fe67509b766ba",
+      "match": true
+    },
+    {
+      "path": "work/review-local-pin-flux-adoption.md",
+      "git_blob": "85122bd6ec2e3f621f501de8a1384062d22ac9e2",
+      "match": true
+    },
+    {
+      "path": "work/review-local-source-and-annular-comparison.md",
+      "git_blob": "966607a5aade847f043869e745d401ed9b8700fe",
+      "match": true
+    },
+    {
+      "path": "work/review-marked-source-local-comparison.md",
+      "git_blob": "ffb86788b0174261c440b5b972f2681f30fbbdc8",
+      "match": true
+    },
+    {
+      "path": "work/review-massive-green-covariance-boundary.md",
+      "git_blob": "5071de888c3237a23222d8a19c1be29d079bb2e5",
+      "match": true
+    },
+    {
+      "path": "work/review-massive-green-geometry.md",
+      "git_blob": "ce5aefaff0d036b368d8a009d15b7eb2cdb08c05",
+      "match": true
+    },
+    {
+      "path": "work/review-native-capacity-oracle.md",
+      "git_blob": "3cead48fd1d0fa2bed91802cc68bfa44b89d9a5e",
+      "match": true
+    },
+    {
+      "path": "work/review-native-collision-and-occupation.md",
+      "git_blob": "5ce8d04f93f848a47d4d16d6fbbcab871b5ae357",
+      "match": true
+    },
+    {
+      "path": "work/review-native-path-capacity-root.md",
+      "git_blob": "ea79b58abed9c26605c670271b0cca2ae01196f3",
+      "match": true
+    },
+    {
+      "path": "work/review-native-path-capacity.md",
+      "git_blob": "ee19883b4bcf95ac623a0651b2147f578c5a5061",
+      "match": true
+    },
+    {
+      "path": "work/review-pair-palm-signed-flow.md",
+      "git_blob": "09318cbcc9f42ed93f78c0410aeb3bd8d8601cec",
+      "match": true
+    },
+    {
+      "path": "work/review-pinning-and-inverse-covariance.md",
+      "git_blob": "2bc89f0bad87a97b5d2d6909b7bd789ace4935ca",
+      "match": true
+    },
+    {
+      "path": "work/review-positive-lattice-covariance-boundary.md",
+      "git_blob": "0327cfbd315eb2ce5d37428b15a9536cece8699d",
+      "match": true
+    },
+    {
+      "path": "work/review-positive-probe-packing.md",
+      "git_blob": "d3b514cb200547aa712bff03e6184dbc5c702806",
+      "match": true
+    },
+    {
+      "path": "work/review-positive-tail-lee-yang.md",
+      "git_blob": "d757bb8c18a63d2772ad5e7cb5b9d689ad6f3b59",
+      "match": true
+    },
+    {
+      "path": "work/review-positive-tilt-and-pinning-root.md",
+      "git_blob": "3bc06970b7f75c80754b5a9ca8b47619e5def80f",
+      "match": true
+    },
+    {
+      "path": "work/review-positive-tilt-profile-batch11.md",
+      "git_blob": "a18353fdf5bd126815f084e5972ee3d855b21034",
+      "match": true
+    },
+    {
+      "path": "work/review-radius-vacuum-boundary-root.md",
+      "git_blob": "ebae5d4bf975cfde87aa217080de4884ec89ae5b",
+      "match": true
+    },
+    {
+      "path": "work/review-real-tilt-balance.md",
+      "git_blob": "1620168c0271f9db127cfa61e033535d26f7082b",
+      "match": true
+    },
+    {
+      "path": "work/review-remote-deletion-prefix-variation.md",
+      "git_blob": "d7a0bacc176c028086d89a0d794a4aec61ae268a",
+      "match": true
+    },
+    {
+      "path": "work/review-root-source-palm.md",
+      "git_blob": "b08e72118b73d627b3e013a62426ad04891300c4",
+      "match": true
+    },
+    {
+      "path": "work/review-signed-cumulant-current-response.md",
+      "git_blob": "c4e9e1258f1ed64609c8d93af79e2cac39a5a0d1",
+      "match": true
+    },
+    {
+      "path": "work/review-source-couplings-and-return-flux-batch10.md",
+      "git_blob": "45e5f3b7e6deebda3bddc6d4be341053c0a4b194",
+      "match": true
+    },
+    {
+      "path": "work/review-source-multiplicity-and-relay-batch11.md",
+      "git_blob": "51d638235c80d1219fdc29bb34f491784b2561b9",
+      "match": true
+    },
+    {
+      "path": "work/review-source-normalized-return-flux.md",
+      "git_blob": "90ddf7623b9ddcbbd7ab8c863dbcb7eefab7971a",
+      "match": true
+    },
+    {
+      "path": "work/review-source-window-and-covariance-batch12.md",
+      "git_blob": "18e8231f3cae8958e46a005d7f633d8537d05e3b",
+      "match": true
+    },
+    {
+      "path": "work/review-spatial-polchinski-checkpoint.md",
+      "git_blob": "62dc721f87b2239847cd26863c326f9a5312810a",
+      "match": true
+    },
+    {
+      "path": "work/review-square-convolution-native-path.md",
+      "git_blob": "fcc676520faf4d360a835cf7226863af6eeeaee9",
+      "match": true
+    },
+    {
+      "path": "work/review-surplus-weighted-comparison.md",
+      "git_blob": "e62955358e24c2fa5aba967a790e57b1cd77b298",
+      "match": true
+    },
+    {
+      "path": "work/review-susceptibility-growth-adoption.md",
+      "git_blob": "22771a99697143861cf82558d14db4f56ecc305f",
+      "match": true
+    },
+    {
+      "path": "work/review-thermal-and-domain-sources.md",
+      "git_blob": "42edd6aae5ec6e9e0a85aec77660d64f3964dfd7",
+      "match": true
+    },
+    {
+      "path": "work/review-thirteenth-batch-overview.md",
+      "git_blob": "142b2a3472eb89e4e5a3310e15b0c729da9f8951",
+      "match": true
+    },
+    {
+      "path": "work/review-thirteenth-batch-scope.md",
+      "git_blob": "2e96853231c7b954f6288a927bbab0b2f8a6952a",
+      "match": true
+    },
+    {
+      "path": "work/review-total-fiber-capped-interaction.md",
+      "git_blob": "898628480c5b86823f402f26ebbdaa785e1d0cac",
+      "match": true
+    },
+    {
+      "path": "work/review-uniform-four-label-endpoint.md",
+      "git_blob": "0a7e94a688a213834333cf5d4a8eb83ed3858e84",
+      "match": true
+    },
+    {
+      "path": "work/review-uniform-real-tilt-control.md",
+      "git_blob": "93a56db1d7181e44ff3977f1edf03f6e3dabb2fa",
+      "match": true
+    },
+    {
+      "path": "work/review-vacuum-count-response.md",
+      "git_blob": "ee37ea3e4b641309df5c9cd8d055fc9c9e99c905",
+      "match": true
+    },
+    {
+      "path": "work/review-variance-density-envelope.md",
+      "git_blob": "6b4be6a806115ad2a5baec4053527144ee73ea52",
+      "match": true
+    },
+    {
+      "path": "work/review-weighted-radial-moment-full-sequence.md",
+      "git_blob": "078b625c3d14def3c4b46f5e1504f397522f7414",
+      "match": true
+    },
+    {
+      "path": "work/review-weighted-radial-moment-growth.md",
+      "git_blob": "6fb412a9d2ceaa262b60fae159a245ed6000c56d",
+      "match": true
+    },
+    {
+      "path": "work/review-weighted-radial-moment-pure-power.md",
+      "git_blob": "e534138cb1d1cc021c0458143ee26a5208ce06eb",
+      "match": true
+    },
+    {
+      "path": "work/signed-cumulant-current-response.md",
+      "git_blob": "fafd932a14bc0fdf3802e24edbad2d1cff3b8357",
+      "match": true
+    },
+    {
+      "path": "work/spatial-polchinski-source-checkpoint.md",
+      "git_blob": "97f3a3af0e35ec4059fc7089fd037b4150da55e1",
+      "match": true
+    },
+    {
+      "path": "work/surplus-four-point-weighted-comparison.md",
+      "git_blob": "6d0bc223a33f97a38bfc7a103e36bebfcf7e7e46",
+      "match": true
+    },
+    {
+      "path": "work/total-fiber-capped-interaction.md",
+      "git_blob": "7110980745bd65e1ec35e45b35b5dc6b9dcdc9c7",
+      "match": true
+    },
+    {
+      "path": "work/uniform-four-label-endpoint.md",
+      "git_blob": "b80bab44f75a16c9e71dfe9337cfb396933243c7",
+      "match": true
+    },
+    {
+      "path": "work/uniform-real-tilt-cumulant-control.md",
+      "git_blob": "270f374874618814535de6ba772aaec37ca1dda6",
+      "match": true
+    },
+    {
+      "path": "work/vacuum-count-response.md",
+      "git_blob": "531610e8cc4445968dca887233f556ce0d2afb54",
+      "match": true
+    },
+    {
+      "path": "work/variance-density-envelope.md",
+      "git_blob": "e4d63ad019252def59647351b0bc8caa105bda5d",
+      "match": true
+    },
+    {
+      "path": "work/weighted-radial-moment-growth.md",
+      "git_blob": "f34ecf77115343006fe9d0a84569de8c71fc78d3",
+      "match": true
+    }
+  ],
+  "undeclared_files": [],
+  "failures": [],
+  "all_matched": true
+}

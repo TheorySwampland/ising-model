@@ -1,0 +1,284 @@
+{
+  "abstract": {
+    "TV_certificate_change": "1/5",
+    "TV_epsilon": "1/10",
+    "exhaustive_Hall_subsets": 1812,
+    "pairwise_intersecting_abstract_deficiency": "1",
+    "probability_laws": 58,
+    "row_column_deficiency": "0",
+    "row_column_independent_contact": "5/8",
+    "scope": "Abstract examples are not asserted to be Ising component laws.",
+    "sparse_intersecting_connected_law": [
+      {
+        "count_deficiency": "0",
+        "families": 5,
+        "geometric_deficiency": "1",
+        "individual_visit": "2/5",
+        "maximum_degree": 4,
+        "vertices": 10
+      },
+      {
+        "count_deficiency": "0",
+        "families": 9,
+        "geometric_deficiency": "1",
+        "individual_visit": "2/9",
+        "maximum_degree": 4,
+        "vertices": 36
+      },
+      {
+        "count_deficiency": "0",
+        "families": 16,
+        "geometric_deficiency": "1",
+        "individual_visit": "1/8",
+        "maximum_degree": 4,
+        "vertices": 120
+      }
+    ]
+  },
+  "baseline": "49de38a5dab790eb44688f978bf5aa303f2bb6f2",
+  "checker_sha256": "9b55e802864602e2a621b1b69916ca338e1934d98a01ec5ea6b856bdf8141f73",
+  "dependency_sha256": {
+    "check_partition_ratio_second_moment.py": "2d0b3f6733d196918a926bd094652228bedd6c334ece5141dd582c653b930560",
+    "check_separator_contact_signature.py": "b5a6410041d5229b25a50eff1a87e9673f855a732871e58c455963b5e0362bcc"
+  },
+  "finite_model": [
+    {
+      "component_states": 3,
+      "delta": "1/3",
+      "edges": 0,
+      "largest_hidden_site_bound": "1/9",
+      "name": "independent",
+      "primal_dual": {
+        "augmentations": 3,
+        "family": [],
+        "negative_family": [],
+        "positive_flow_entries": 3,
+        "states": 3
+      },
+      "raw_current_class_states": 1,
+      "source_star_bound": "1/3",
+      "theta": "1/3",
+      "transport_deficiency": "0",
+      "variance": "3",
+      "vertices": 3
+    },
+    {
+      "component_states": 2,
+      "delta": "1",
+      "edges": 1,
+      "largest_hidden_site_bound": "1",
+      "name": "single-source",
+      "primal_dual": {
+        "augmentations": 0,
+        "family": [
+          1,
+          3
+        ],
+        "negative_family": [],
+        "positive_flow_entries": 0,
+        "states": 2
+      },
+      "raw_current_class_states": 3,
+      "source_star_bound": "1",
+      "theta": "1",
+      "transport_deficiency": "1",
+      "variance": "1",
+      "vertices": 2
+    },
+    {
+      "component_states": 3,
+      "delta": "7/8",
+      "edges": 1,
+      "largest_hidden_site_bound": "16/25",
+      "name": "edge",
+      "primal_dual": {
+        "augmentations": 2,
+        "family": [
+          3
+        ],
+        "negative_family": [],
+        "positive_flow_entries": 2,
+        "states": 3
+      },
+      "raw_current_class_states": 3,
+      "source_star_bound": "4/5",
+      "theta": "23/25",
+      "transport_deficiency": "3/5",
+      "variance": "16/5",
+      "vertices": 2
+    },
+    {
+      "component_states": 12,
+      "delta": "318413/376996",
+      "edges": 4,
+      "largest_hidden_site_bound": "2823647044/4196059729",
+      "name": "unequal-square",
+      "primal_dual": {
+        "augmentations": 12,
+        "family": [
+          2,
+          3,
+          6,
+          7,
+          11,
+          14,
+          15
+        ],
+        "negative_family": [
+          1,
+          8,
+          9,
+          12,
+          13
+        ],
+        "positive_flow_entries": 12,
+        "states": 12
+      },
+      "raw_current_class_states": 81,
+      "source_star_bound": "14719862/19886539",
+      "theta": "7575756055/8392119458",
+      "transport_deficiency": "41499/64777",
+      "variance": "2456/211",
+      "vertices": 4
+    },
+    {
+      "component_states": 13,
+      "delta": "91876919/104060401",
+      "edges": 5,
+      "largest_hidden_site_bound": "31681194246025/43830344961601",
+      "name": "shared-edge-triangles",
+      "primal_dual": {
+        "augmentations": 17,
+        "family": [
+          8,
+          9,
+          10,
+          11,
+          13,
+          14,
+          15
+        ],
+        "negative_family": [
+          1,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "positive_flow_entries": 14,
+        "states": 13
+      },
+      "raw_current_class_states": 243,
+      "source_star_bound": "267691327561/337676001245",
+      "theta": "1031305719595193/1095758624040025",
+      "transport_deficiency": "4636761/6620449",
+      "variance": "40804/3245",
+      "vertices": 4
+    },
+    {
+      "component_states": 6,
+      "delta": "97/225",
+      "edges": 3,
+      "largest_hidden_site_bound": "65536/342225",
+      "name": "zero-edge",
+      "primal_dual": {
+        "augmentations": 11,
+        "family": [],
+        "negative_family": [],
+        "positive_flow_entries": 11,
+        "states": 6
+      },
+      "raw_current_class_states": 27,
+      "source_star_bound": "3463/8775",
+      "theta": "46937/105625",
+      "transport_deficiency": "0",
+      "variance": "45/13",
+      "vertices": 4
+    },
+    {
+      "component_states": 63,
+      "core_count_law": {
+        "0": "67073/992273",
+        "1": "17686800/3914983937",
+        "2": "58752000/3914983937",
+        "3": "1841130000/66554726929",
+        "4": "58915350000/66554726929"
+      },
+      "delta": "400479528527/436088340608",
+      "edges": 8,
+      "improvement_over_hidden_site": "18954762730625844959/4429531676593757771041",
+      "improvement_over_source_star": "1445974495/66554726929",
+      "largest_hidden_site_bound": "3705249228191170560000/4429531676593757771041",
+      "name": "hidden-square-crown",
+      "primal_dual": {
+        "augmentations": 128,
+        "family": [
+          23,
+          27,
+          29,
+          31,
+          39,
+          43,
+          46,
+          47,
+          55,
+          59,
+          63,
+          71,
+          77,
+          78,
+          79,
+          87,
+          93,
+          95,
+          103,
+          110,
+          111,
+          119,
+          127,
+          139,
+          141,
+          142,
+          143,
+          155,
+          157,
+          159,
+          171,
+          174,
+          175,
+          187,
+          191,
+          205,
+          206,
+          207,
+          221,
+          223,
+          238,
+          239,
+          255
+        ],
+        "negative_family": [
+          16,
+          17,
+          32,
+          34,
+          64,
+          68,
+          128,
+          136
+        ],
+        "positive_flow_entries": 102,
+        "states": 63
+      },
+      "raw_current_class_states": 6561,
+      "source_star_bound": "933904/1140241",
+      "theta": "17341810979599028561791/17718126706375031084164",
+      "transport_deficiency": "55957017071/66554726929",
+      "variance": "14942464/1140241",
+      "vertices": 8
+    }
+  ],
+  "scope": "Exact finite source/current laws and primal-dual certificates. No critical positive deficit or continuum limit certified.",
+  "unit": "Ising 3.3.1"
+}

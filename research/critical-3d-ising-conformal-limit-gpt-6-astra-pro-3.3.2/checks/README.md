@@ -1,5 +1,17 @@
 # Reproducible finite mathematical checks
 
+## Sixteenth batch: analytical proofs and artifact identity
+
+The [source manifest](../input/sixteenth-batch-sources.json), [root scope](../work/review-sixteenth-batch-scope.md) and [independent report review](../work/review-sixteenth-batch-report.md) record the exact principal proofs, quantitative annular supplement, independent reviews and fourteen peer source archives. The mathematical evidence is the written proof and its explicitly scoped independent reconstruction. No mathematical executable, graph/current enumeration, source sample, critical simulation or numerical extrapolation was run in this batch. Archived peer programs and reported checker JSON are source evidence and were not executed or certified.
+
+Run the new identity check from this unit:
+
+    uv run python checks/check_sixteenth_batch_artifact.py
+
+The [checker](check_sixteenth_batch_artifact.py) verifies SHA256, Git blob hashes, byte counts, JSON syntax, declared local links, exact peer copies and the permitted local write scope. It checks that all 313 unmodified baseline files remain identical; the only four modified baseline files are README, status, source audit and this checks index. It writes [batch16-artifact-report.json](batch16-artifact-report.json).
+
+The manifest and generated report are excluded from recursive self-hashing and are included in final Git-object/readback verification. Earlier mathematical checkers are unchanged and were not rerun. A successful identity report certifies the files, not the Ising statements. The original fixed-power, full-sequence non-Gaussian conformal-limit problem remains open.
+
 ## Fifteenth batch: written proof and exact artifact record
 
 This batch uses complete analytical proofs and independently attributed reconstructions. It runs no mathematical executable, critical simulation, finite-current enumeration, source-order experiment or numerical fit. Earlier mathematical programs are retained and were not rerun. The [batch scope report](../work/review-fifteenth-batch-scope.md) and [its independent review](../work/review-fifteenth-batch-report.md) describe the unresolved original problem.

@@ -1,0 +1,110 @@
+{
+  "artifact_type": "analytical supplement and exact source ledger",
+  "research_date_utc": "2026-10-06",
+  "batch": 16,
+  "author": "interaction_batch16",
+  "unit": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2",
+  "repository_source_checkpoint": "ddff5bbf64b1068af6b1abfe727342a64bf02927",
+  "own_preceding_publication": "bfe620bfd789c0d0b9aac7b5f316db4e8df96658",
+  "original_problem_status": "OPEN",
+  "proof": {
+    "path": "/workspace/scratch/721cd34a7607/batch16-interaction-finite-source-reflection.md",
+    "bytes": 14914,
+    "lines": 203,
+    "sha256": "8422b3cfbf5c4cfa8509d2b07df42532cd70b2ac908ea45993c898855bf2d9f6",
+    "git_blob": "207a91319558ecd1649a76ff00b66a2aed282528",
+    "review_status_at_freeze": "Sent to root and amplitude for independent full review. No completed review verdict presumed."
+  },
+  "principal_bound": {
+    "formula": "E(R;K0,K_rule) <= min(1,12*m*(J+2)*C_IR*((1+t)^m+2*m*t*(1+t)^(m-1))/(1+2*R-n))",
+    "parameters": "Original critical coupling J; t=tanh(J); deterministic K0 subset E(Lambda_n); m=|K0|>=1; integers R>n>=1; actual original IIC first-exit history from Lambda_R; erased subset may depend on exact tested counts; retained history arbitrary.",
+    "record": "Entire future revealed backbone and its tested integer counts; same actual sampled-past marginal.",
+    "stronger_joint_form": "Because the sampled-past marginal is identical, the integral of conditional TV equals the TV of the joint sampled-past/future-record laws.",
+    "excluded_record": "Unrevealed current exterior and a replacement history process are not appended."
+  },
+  "proof_chain": [
+    {
+      "id": "FS2",
+      "claim": "Finite reflected identity Z_A[folded x hits plane]=Z_(A triangle {x,theta x}) for A even and strictly on x's side of a vertex coordinate plane.",
+      "proof": "All plane counts retained separately; fixed labeled folded strands have common factorial weight; toggling colors on a deterministic folded path flips exactly x and theta x. The switched sector has a unique source on the opposite side, so finite component parity forces a plane hit.",
+      "scope": "Finite reflection-symmetric nearest-neighbor graph and matching mirrored couplings. A need not contain x."
+    },
+    {
+      "id": "FS3-FS6",
+      "claim": "g_A times the single-current original positive-support arm is at most the sum of six reflected-source correlations and at most 6*C_IR*|A triangle {0}|/(1+2*R-n).",
+      "proof": "For each face separately, pass only its original finite cube-first-exit cylinder through a symmetric exhaustion; then sum. Pair the one remote reflected source with one local source by the finite switching union bound; local even correlations are bounded by one.",
+      "scope": "Fixed finite A subset Lambda_n, R>n during the volume limit; explicit final inequality then uniform over changing parameters."
+    },
+    {
+      "id": "FS7-FS8",
+      "claim": "Use NH's exact original-history source set A={0} triangle {u} triangle partial F and retain t^|F|. The local odd source set has size at most 1+2|F|, whose subset sum equals (1+t)^m+2*m*t*(1+t)^(m-1).",
+      "proof": "Direct insertion after NH12-NH18 has already cancelled the actual growing-history amplitude and concatenated each fixed source sector. Exact past-count refinements remain disjoint."
+    },
+    {
+      "id": "FS1-FS9",
+      "claim": "Native full-future TV has no path-length factor in n. Sparse deterministic m<=c*log R cores are controlled for c*log(1+t)<1; full cubes permit 24*log(1+t)*c^3<1 at n<=c*(log R)^(1/3).",
+      "scope": "The residual exponential in core cardinality remains; no positive-power cardinality result or amplitude primitive follows."
+    }
+  ],
+  "comparison_to_original_NH": {
+    "old_factor": "2^m*t^(-3*n)*(3*n+2*m+1)",
+    "new_factor": "(1+t)^m+2*m*t*(1+t)^(m-1)",
+    "reason": "General finite-source reflection is applied directly, avoiding a deterministic parity-transport path.",
+    "previous_manuscripts": "Remain unchanged and retain their complete valid proofs."
+  },
+  "retained_gap": {
+    "restored_denominator": "sum_(F subset K_delta) t^|F| * g_(partial F)^(H_delta)",
+    "status": "It depends on the complete actual deletion history and the erased subset. No common normalization cancellation in the history sum has been proved.",
+    "source_sensitive_refinement": "FS5 retains local even correlations before bounding them by one. No further quantitative bound using them is established.",
+    "nonclaim": "The exponential cardinality cost is a limitation of this estimate, not a lower bound or an optimality assertion for the actual error."
+  },
+  "fully_read_frozen_prerequisites": [
+    {
+      "path": "/workspace/scratch/721cd34a7607/batch16-amplitude-relative-deletion-potential.md",
+      "bytes": 16763,
+      "lines": 275,
+      "sha256": "1930996e76665ca5108f12bfebf2c05fdaa8dc32041071f1f5a070218c1e0568",
+      "git_blob": "e7202d8400e42ac24fae13920def1d36b3906a41",
+      "scope": "All RD identities and prose; independent reconstruction recorded in review."
+    },
+    {
+      "path": "/workspace/scratch/721cd34a7607/batch16-amplitude-native-history-forgetting.md",
+      "bytes": 23020,
+      "lines": 368,
+      "sha256": "0869b7876ddd42be48a3d9e7dffd61e5a7a96c208d320550d01c653baae0178c",
+      "git_blob": "14c8c1de19be2fc99ac6df42020191bc570aaf17",
+      "scope": "All NH identities and prose; in particular original-history cancellation, fixed-source concatenation, exact-count-dependent rules."
+    },
+    {
+      "path": "/workspace/scratch/721cd34a7607/batch16-interaction-review-native-history-forgetting.md",
+      "bytes": 18465,
+      "lines": 196,
+      "sha256": "2c89ad5088e98a45e386920e727e34298fdfba1949204303a97105fd1ee67e60",
+      "git_blob": "250d0f956bc49aa279a6d298bdb13c336d30ae7d",
+      "scope": "Detailed independent review of both corrected frozen RD/NH manuscripts. Includes full PF/DP/RV prerequisite reads and primary-source boundary."
+    }
+  ],
+  "primary_sources": [
+    {
+      "url": "https://arxiv.org/html/2404.05700v2",
+      "authors": "Duminil-Copin and Panis",
+      "scope_read": "Full folded-edge definitions, complete Lemma 2.3 and proof, complete Lemma 2.4 and proof, and infrared statement (1.6).",
+      "adopted": "General strictly-left source reflected switching, reconstructed completely as FS2; published native infrared bound.",
+      "not_adopted": "No infinite folded-event continuity, no high-dimensional limiting theorem and no double-current arm bound."
+    },
+    {
+      "url": "https://arxiv.org/html/1912.07973v4",
+      "authors": "Aizenman and Duminil-Copin",
+      "scope_read": "Full section 3.1 definitions/switching and section 3.2 through (3.14).",
+      "adopted": "Finite switching and fixed finite-source free-current passage. One-distant-source pairing upper bound reconstructed in FS4.",
+      "not_adopted": "No quantitative two-current arm or mixing estimate."
+    }
+  ],
+  "collaboration_history": "After completing the RD/NH review, interaction proposed applying the general-A folded identity directly. Root and amplitude independently noted that the switched sector's unique right source makes the transformed folded hit automatic. The finite proof and exact coefficient are retained in this supplement.",
+  "execution": {
+    "mathematical_programs": "None",
+    "metadata": "Only uv run python for byte/hash metadata and JSON consistency.",
+    "repository_edits": "None by this branch",
+    "AGENTS2_read": false
+  }
+}
