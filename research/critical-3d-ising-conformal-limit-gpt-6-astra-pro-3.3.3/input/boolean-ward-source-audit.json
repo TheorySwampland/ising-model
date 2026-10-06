@@ -1,0 +1,132 @@
+{
+  "research_date": "2026-10-06",
+  "read_only_remote_baseline": "21bffd256553e5c1d07b0ba5a71c80418b238a84",
+  "scope": "Normalized DLR translation score, minimum quartic orbit projection, exact Boolean Ward commutators, auxiliary vector white noise, automatic tangent moment bounds, and bounded characteristic Ward traces.",
+  "peer_sources": [
+    {
+      "path": "research/critical-3d-ising-conformal-limit/work/lattice-ward-route.md",
+      "commit": "21bffd256553e5c1d07b0ba5a71c80418b238a84",
+      "git_blob": "96fb62f0b6cb06fd58c4a5f8d17dd5f6f8111fe8",
+      "read": "Full note, including UV proof and Gaussian lift.",
+      "used": [
+        "Signed finite spin-flip Ward generator and its adjoint score.",
+        "Conditional centering and contact representation.",
+        "Antisymmetric smooth-coefficient gain for the one-generator product remainder.",
+        "Protected degree-six coefficient UV1 and finite-energy block comparison."
+      ],
+      "priority_boundary": "Raw microscopic fluctuations and a degree-six coefficient already existed. The new contact calculation identifies the precise minimum-degree quartic projection; it is not a first discovery of the raw UV obstruction."
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/dlr-score-white-noise.md",
+      "commit": "21bffd256553e5c1d07b0ba5a71c80418b238a84",
+      "git_blob": "3e7e16f890a3baf396425cba0a9539c63efc4f1d",
+      "read": "Full proof.",
+      "used": [
+        "Conditional sublattice exponential bounds.",
+        "Labeled-component expansion and pair contraction argument.",
+        "Mixed characteristic-function factorization while retaining amplified contacts."
+      ],
+      "changed": "The vector normalized score uses its own protected-coefficient covariance lower bound. Pair self-averaging is proved here from ergodicity without importing the peer quantitative even-local bound. Strong distribution tightness is proved explicitly through negative Hermite Hilbert spaces."
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/dlr-score-structure.md",
+      "commit": "21bffd256553e5c1d07b0ba5a71c80418b238a84",
+      "git_blob": "a9fee930b54c4e04a7f174619f420dda6561327b",
+      "read": "Proof-specific audit supplied by the independent existing_audit agent, with provenance in concurrent-refresh-21bffd256553.md.",
+      "used": "Historical distinction between a normalized DLR contact insertion, leading local projection, and an amplified score. Its scalar drift estimate is not used as a vanishing conformal response."
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/axial-cone-tangent-rotation.md",
+      "commit": "21bffd256553e5c1d07b0ba5a71c80418b238a84",
+      "git_blob": "b370be55b0198bf6c3e97caa23de5a71c0ee1732",
+      "read": "Section 3 moment argument read locally and independently fetched and blob-verified by existing_audit.",
+      "used": [
+        "Labelled switching recursion with repeated sites.",
+        "Positive Schwartz envelopes and moment uniform integrability for law-converging tangents.",
+        "Explicit recognition that exponential and mixed moment control need not be imposed independently at its susceptibility normalization."
+      ],
+      "priority_boundary": "Pairing and law-to-moment upgrading are inherited mechanisms. The current supplement applies them to arbitrary scalar normalizers along an already existing tangent; it does not claim a new Ising inequality or import a normalization-specific existence theorem."
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/endpoint-tightness-gaussian-alternative.md",
+      "commit": "21bffd256553e5c1d07b0ba5a71c80418b238a84",
+      "git_blob": "22bb380e2a8fdfb0ec1fcd5533ce9530972b5555",
+      "read": "Section 1 Paley argument and arbitrary-normalizer passage located locally; exact blob and applicable proof independently checked by existing_audit.",
+      "used": "Tightness plus the Ising fourth-moment bound forces bounded variance; later higher moment bounds provide uniform integrability.",
+      "excluded": "The peer all-scale endpoint envelope and resulting Gaussian alternative are not assumed or concluded."
+    }
+  ],
+  "primary_sources": [
+    {
+      "authors": "Michael Aizenman, Hugo Duminil-Copin, Vladas Sidoravicius",
+      "title": "Random Currents and Continuity of Ising Model's Spontaneous Magnetization",
+      "url": "https://arxiv.org/html/1311.1937v3",
+      "locations": ["Corollaries 1.4 and 1.5", "Appendix B"],
+      "used": "Critical continuity and uniqueness of the actual nearest-neighbor cubic state. Translation ergodicity follows; no quantitative mixing rate is imported."
+    },
+    {
+      "authors": "Hermine Bierme, Olivier Durieu, Yizao Wang",
+      "title": "Generalized random fields and Levy's continuity theorem on the space of tempered distributions",
+      "url": "https://arxiv.org/pdf/1706.09326",
+      "locations": ["Theorem 2.3", "Corollary 2.4", "Section 5"],
+      "used": "Pointwise convergence of characteristic functionals to a zero-continuous limit implies law convergence for the strong distribution topology. The finite-component extension uses the same Hermite-sequence proof. This closes the joint convergence statement for arbitrary admissible spin normalizers without importing a separate tightness bound for a different normalization."
+    },
+    {
+      "authors": "Michael Aizenman, Hugo Duminil-Copin",
+      "title": "Marginal triviality of the scaling limits of critical 4D Ising and phi_4^4 models",
+      "url": "https://arxiv.org/html/1912.07973v4",
+      "locations": ["Lemma 3.3, equation (3.6)", "Equation (5.37)", "Corollary 5.8, equations (5.38)-(5.43)"],
+      "read": "Switching statement and source specialization, critical pointwise bound, and the Simon/MMS proof of the lower bound reread directly in the primary source.",
+      "used": "Dimension-independent switching proves ordinary labelled pairing bounds; in the actual three-dimensional nearest-neighbor critical model, G(x) >= c/(1+|x|)^2 turns scalar tightness into d_a = O(a^2). The infrared upper bound supplies only the optional converse coarse budget for a nonzero tangent.",
+      "excluded": "No four-dimensional Gaussian scaling conclusion, all-order truncated bound, or conjectured three-dimensional exponent is imported."
+    }
+  ],
+  "own_prior_inputs": [
+    {
+      "path": "work/virial-source-audit.md",
+      "locations": ["Propositions 1-3"],
+      "used": "Exact translation-orbit quotient, minimal degree-four polar sector, and the tetrahedral-star V_i."
+    },
+    {
+      "path": "work/first-order-conformal-gap.md",
+      "used": "Weak summation by parts identifies derivatives without proving their conformal cancellation. The smooth shape countercheck prevents reading Lie consistency as vanishing."
+    }
+  ],
+  "new_proofs": [
+    "work/contact-ward-stress-obstruction.md",
+    "work/boolean-ward-consistency.md",
+    "work/vector-contact-white-noise.md",
+    "work/automatic-spin-tangent-moments.md",
+    "work/characteristic-ward-tangents.md"
+  ],
+  "exact_check": {
+    "script": "code/check_boolean_ward_structure.py",
+    "report": "output/boolean-ward-structure-checks.json",
+    "arithmetic": "fractions.Fraction",
+    "star": "All 128 configurations, 64 conditional center identities, and 144 polar component transformations.",
+    "commutator": "All 16 configurations and all 16 Walsh basis functions on a four-cycle, including exact adjoint consistency.",
+    "excluded": "Finite algebra checks do not verify the critical white-noise theorem, spin scaling assumptions, or conformal covariance."
+  },
+  "assumption_boundary": {
+    "actual_model": [
+      "Exact local contact score and quartic orbit projection.",
+      "Finite Boolean commutator identity.",
+      "Full-sequence auxiliary vector white noise with positive covariance.",
+      "Non-tightness of the raw contact normalization."
+    ],
+    "conditional": [
+      "Vanishing smeared commutator errors use explicitly stated spin-smear moment bounds at the proposed normalization.",
+      "Continuum bracket identification additionally requires convergence of the spin moments.",
+      "The characteristic supplement proves that every existing arbitrary-scalar spin tangent has all Schwartz moments and d_a = O(a^2). Hence the small-singleton hypothesis and moment premises for auxiliary independence are automatic on that tangent sequence.",
+      "Bounded exponential Ward and Boolean commutator traces have deterministic O(a) errors along such a tangent. The limiting trace is a characteristic-functional derivative, not an established symmetry cancellation.",
+      "The amplified smooth Ward limit still contains the unproved signed symmetry response."
+    ],
+    "not_proved": [
+      "Target exponent or fixed pure-power spin normalization.",
+      "Unique full-mesh spin scaling limit.",
+      "Non-Gaussianity of that spin limit.",
+      "Existence of a local continuum stress tensor.",
+      "Special-conformal Ward cancellation."
+    ]
+  }
+}

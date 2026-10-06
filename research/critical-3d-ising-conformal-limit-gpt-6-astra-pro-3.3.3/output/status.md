@@ -1,6 +1,6 @@
 # 当前状态
 
-更新：2026-10-06，续批。**原始联合问题尚未解决。** 完整题面见 [input/problem.md](../input/problem.md)。本次把实际三维临界最近邻模型中的统一桥概率界和相对一步界都提高到任意固定指数 \(0<\kappa<1/3\)，由此扩展严格可用的观察窗口。此前完整局部电流分布比较、固定窗口源响应、四阶缺陷正压缩和固定奇场导数分类继续保留。下文注明各项假设和未解关口。
+更新：2026-10-06，续批。**原始联合问题尚未解决。** 完整题面见 [input/problem.md](../input/problem.md)。本轮已经把统一桥概率界和相对一步界提高到任意固定 \(0<\kappa<1/3\)，并加入实际向量接触白噪声、精确 Boolean Ward 交换、任意已有自旋切线的自动矩界及有界特征函数响应。所有新证明均有独立复核。下文区分实际格点定理、已有切线上的推论及仍缺失的共形抵消。
 
 ## 1. 实际临界模型中的统一远源估计
 
@@ -227,7 +227,77 @@ b_i=\sigma_0(\sigma_{e_i}-\sigma_{-e_i}),\qquad
 \]
 后一式在导数归一化下给出 \(2\partial_i\Phi\)，而非零。平移散度子空间不是局域乘法理想，积分向量消失不能替代接触匹配。参见 [contact-product-check.md](../work/contact-product-check.md)。
 
-## 6. 已明确的失败边界
+## 6. 实际向量白噪声与任意自旋切线上的 Ward 公式
+
+### 原始平移接触密度及其严格白噪声极限
+
+令 \(m_x=\tanh(\beta_c\sum_{y\sim x}\sigma_y)\)，并定义
+\[
+J_i(x)=\frac{\sigma_x-m_x}{1-m_x^2}
+(\sigma_{x+e_i}-\sigma_{x-e_i}),\qquad
+Z_{a,i}(f)=a^{3/2}\sum_x f(ax)J_i(x).
+\]
+单点 DLR 恒等式给出 \(\mathbb E[J_i(x)F]=\mathbb E[(\sigma_{x+e_i}-\sigma_{x-e_i})\partial_xF]\)。在实际临界自由态，已经证明 \(Z_a\) 沿所有实数网格在强 \((\mathcal S')^3\) 中收敛为向量白噪声，全部固定 Schwartz 混合矩也收敛，且
+\[
+\mathbb E[Z_i(f)Z_j(h)]=\gamma\delta_{ij}\int fh,
+\qquad
+\gamma\ge\frac{e^{-72\beta_c}\sinh(2\beta_c)^8}{4\cdot7^3}>0.
+\]
+证明使用条件中心化、保留标号的近邻连通分量展开、遍历性下的局部配对自平均，以及显式负 Hermite 空间紧性。有限协方差范围没有被当作独立性；没有预设自旋指数或自旋场极限。
+
+相应的物理平移接触归一化为
+\[
+\mathscr S_{a,i}(f)=\frac{Z_{a,i}(f)}{2a^{5/2}}.
+\]
+对非零 \(f\) 和任意有限 \(M\)，\(\mathbb P(|\mathscr S_{a,i}(f)|\le M)\to0\)，所以该原始场不紧。这是由非退化高斯极限的小球概率推出的分布结论。原始密度的最低四阶极向量部分也已经精确定位为 \(\tfrac12\cosh^2(2\beta_c)\sinh^2(2\beta_c)V_i\)；其平移轨道系数阻止固定局域精确散度表示。旧 Ward 证明的六阶受保护项早已给出原始紫外障碍，本 unit 保留该来源；此有限局域结论不排除经重整化的连续应力张量。
+
+见[白噪声证明](../work/vector-contact-white-noise.md)、[接触代数](../work/contact-ward-stress-obstruction.md)及[共同独立复核](../work/review-vector-contact-white-noise.md)。
+
+### 任意已有切线自动满足本批所需矩界
+
+考虑任意正确定性归一化 \(X_a(g)=d_a\sum_xg(ax)\sigma_x\)。**如果**它沿某个实数网格子列已经在强 \(\mathcal S'\) 中收敛到 \(U\)，则该子列自动满足
+\[
+\sup_a\mathbb E|X_a(g)|^p<\infty\quad(0<p<\infty),
+\qquad d_a=O(a^2),
+\]
+且所有固定 Schwartz 混合矩与有限源整函数变换收敛。正测试的四阶配对界和 Paley–Zygmund 将紧性变为方差界；固定正 Schwartz 包络控制有符号测试的展开偶矩；实际两点下界在一枚物理球内给出 \(\operatorname{Var}X_a(H)\ge c_Hd_a^2a^{-4}\)。这些标准机制明确复用既有 unit，完整任意归一化论证与[独立复核](../work/review-automatic-spin-tangent-moments.md)保存在 [automatic-spin-tangent-moments.md](../work/automatic-spin-tangent-moments.md)。
+
+因此 \(d_a a^{-3/2}\to0\) 自动成立，\((Z_a,X_a)\) 在同一子列上联合趋于独立的 \((Z,U)\)，包括强分布拓扑和全部固定混合矩。该结论仍未提供 \(U\) 的存在、非零性或唯一性。
+
+### 有界探针保留放大后的接触响应
+
+对所定义的光滑格点生成元 \(A_a(v)\)、精确伴随 score \(W_A=L_A^*1\)，以及
+\[
+T_vg=-v\cdot\nabla g+(\Delta/3-1)(\operatorname{div}v)g,
+\]
+有配置逐点的误差界
+\[
+\big|L_{A_a(v)}e^{iX_a(g)}
+-iX_a(T_vg)e^{iX_a(g)}\big|
+\le C(d_a/a+d_a^2a^{-3}+d_a^3a^{-3}).
+\]
+这直接来自精确的 \(\partial_xe^{iX}=e^{iX}(i\sin t_x\cos t_x+\sigma_x\sin^2t_x)\) 及反对称键配对。沿上述任意切线，误差为 \(O(a)\)，于是
+\[
+\lim_a\mathbb E[W_{A_a(v)}e^{iX_a(g)}]
+=i\mathbb E[U(T_vg)e^{iU(g)}].
+\]
+同样得到
+\[
+\lim_a\frac{\mathbb E[Z_{a,i}(f)e^{iX_a(g)}]}{2a^{5/2}}
+=-i\mathbb E[U(\partial_i(fg))e^{iU(g)}].
+\]
+领先阶的独立白噪声结论没有保留此处被放大的接触阶，因而不能用来删掉该响应。这里 \(\Delta\) 仍只是生成元中的选定参数；没有由任意归一化切线识别临界维数。
+
+精确 Boolean 交换式还包含非导子余项 \(\mathcal E_{A,B}\)。在同一有界探针上，已经证明
+\[
+|\mathcal E_{A,B}e^{iX_a(g)}|
+\le C(d_a^2a^{-3}+d_a^3a^{-5})=O(a).
+\]
+故插入响应满足正确的 \([w,v]\) 交换关系。伴随的组合 score 恒等式始终保留内层精确生成元，没有先把小误差乘上发散的原始 score。完整[特征函数证明](../work/characteristic-ward-tangents.md)、[独立复核](../work/review-characteristic-ward-tangents.md)、此前[多项式交换证明](../work/boolean-ward-consistency.md)及其[复核](../work/review-boolean-ward-consistency.md)均已保存。
+
+这些公式把任意候选自旋极限的无穷小响应识别为一个确定的特征泛函导数。特殊共形方向的该导数尚未证明为零，Ward 交换一致性本身不提供这个零值。
+
+## 7. 已明确的失败边界
 
 - **非负路径平均的共同支撑限制。** 宏观源运输的密度要求原第一电流已经命中共同终点；在所列两点标度假设下，其总变差距离下界趋于一。此结论不排除特定连接观测量的带符号抵消。
 - **确定性曲线避开源簇不消除四点缺陷。** 在所列两点假设下，单路径和同时路径的几何增益确实消失；同时路径还必须保留无源簇桥接项 \(\sum_{\Gamma_1,\Gamma_2}G_{uv}^2\)。这不说明归一化删域两点亏损消失。
@@ -242,7 +312,7 @@ b_i=\sigma_0(\sigma_{e_i}-\sigma_{-e_i}),\qquad
 
 这些边界以及 (1)–(8) 没有互相矛盾：本次移除了固定窗口平均比较中的一个障碍，保留宏观共形带符号响应的实际证明任务。
 
-## 7. 来源、复核与可重跑检查
+## 8. 来源、复核与可重跑检查
 
 固定奇场的核心自旋投影明确归于 plain unit 已存在的有界奇偶插入证明；3.3.2 提供阶乘插入的另一份证明及额外结果。本次新增导数分类、统一桥界和删域比较均说明其直接依赖。DSS 四阶正切片同样保留既有来源，没有作为本 unit 的原创结果。
 
@@ -255,7 +325,9 @@ ADC 的 switching、MMS、正谱与临界上下界逐项按版本核对；Panis 
 
 此前[四面体代数](../checks/virial-tetrahedra.json)、[单路径](current-path-checks.json)和[同时路径](simultaneous-current-path-checks.json)三组精确结果保留。电流计数按零／正偶／奇类别解析求和，不作 Poisson 截断。有限检查验证相应恒等式，临界和共形结论由证明及明确假设决定。
 
-## 8. 原题义务
+本轮另完整重跑了 [Boolean Ward 与接触代数检查](boolean-ward-structure-checks.json)：七点星的全部 128 个自旋配置、64 个条件中心身份、144 个极向量变换，以及四点环的全部 16 个 Walsh 基底与精确伴随交换式。去掉 Boolean 余项的负例确实失败。对应[来源记录](../input/boolean-ward-source-audit.json)固定旧证明的 blob，区别原始场白噪声、已有自旋切线上的推论和仍未证的共形响应。
+
+## 9. 原题义务
 
 | 义务 | 当前状态 |
 |---|---|
@@ -265,4 +337,4 @@ ADC 的 switching、MMS、正谱与临界上下界逐项按版本核对；Panis 
 | O4：最终场的全部 OS 公理 | 未解决 |
 | O5：全部阶数、全部许可 Möbius 变换的完整协变 | 未解决 |
 
-本批得到的统一临界估计、局部源响应和结构定理均是可继续使用的严格进展。现有输入尚未证明 (C) 或 (8) 的共形专属抵消，也未建立目标纯幂全极限和非高斯下界，因而不记作原题完成。
+本批得到的统一临界估计、局部源响应、实际接触白噪声和条件性的有界 Ward 公式均可继续使用。现有输入尚未证明 (C)、(8) 或第 6 节特征泛函的共形专属抵消，也未建立目标纯幂全极限和非高斯下界，因而不记作原题完成。
