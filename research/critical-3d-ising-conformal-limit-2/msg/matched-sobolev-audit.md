@@ -2,7 +2,7 @@
 
 Research date: 2026-10-06. Repository revision read: `aadb3911e8ebdccd48064d9be7d3e5bcee51b178`. The unit entry and both input documents were read in full. The predecessor [all-strength Gaussian posterior note](../../critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/all-strength-gaussian-posterior.md) and [covariance-matched reference note](../../critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/covariance-matched-observation-reference.md) were read without modification.
 
-The useful addition is a finite, all-strength bound for the covariance-matched likelihood with a **Schatten-three** budget. The proof retains the exact quadratic covariance subtraction. It does not obtain a Schatten-four budget or a small-strength convergence anchor.
+The useful addition is a finite, all-strength bound for the covariance-matched likelihood with a **Schatten-three** budget. The proof retains the exact quadratic covariance subtraction. This audit does not obtain a Schatten-four budget or a convergence anchor. The later [matched-Hessian theorem](wick-hessian-control.md) supplies the all-fixed-degree Gaussian-branch input for likelihood convergence, using the cubic estimate established here; its independent review is separate.
 
 ## Finite experiment
 

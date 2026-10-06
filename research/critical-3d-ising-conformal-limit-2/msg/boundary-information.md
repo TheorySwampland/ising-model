@@ -264,7 +264,7 @@ C_a-\mathcal I(U_a;Y_{a,\alpha})
 
 If every boundary spin is observed at a positive precision, then at fixed finite \(a\) this gap tends to zero when all precisions are multiplied by \(\alpha\to\infty\). For example, sign thresholding recovers each of finitely many boundary spins with error tending to zero; every bounded function of that finite spin vector can consequently be recovered in \(L^2\). This fixed-cutoff fact contains no uniformity as \(a\downarrow0\). For a record only on a patch, one must additionally enlarge the patch; infinite-plane information must not be inferred from a fixed patch alone.
 
-Suppose a future source-specific theorem succeeds in proving at each fixed patch \(D_R\) and finite \(\alpha\) that the *full nonlinear* explained variance tends to the Gaussian value \(q_{R,\alpha}\) in (20). Let \(R\uparrow\infty\) and then \(\alpha\uparrow\infty\), or take these two monotone limits in the reverse order. Gaussian projection gives
+The subsequent [auxiliary bulk-record theorem](source-filtering-anchor.md) proves, under the Gaussian branch and \(1/2<\Delta<2/3\), that at each fixed patch \(D_R\) and finite \(\alpha\) the *full nonlinear* explained variance tends to the Gaussian value \(q_{R,\alpha}\) in (20). Outside that range this remains a separate premise of the following calculation. Let \(R\uparrow\infty\) and then \(\alpha\uparrow\infty\), or take these two monotone limits in the reverse order. Gaussian projection gives
 
 \[
 \sup_{R,\alpha}q_{R,\alpha}
@@ -282,7 +282,7 @@ r:=\mathbb E[UU^-]-\|\mathbb E[U\mid\mathcal T]\|_2^2>0.
 
 One can check strictness without a Markov classification theorem: writing \(\rho=3/2-\Delta\in(1/2,1)\), the tangential Fourier covariance at frequency \(q>0\) is a positive nondegenerate mixture \(Q_q(t)=b_\Delta\int_q^\infty e^{-r|t|}(r^2-q^2)^{-\rho}dr\). Hence \(Q_q(t+u)-Q_q(t)Q_q(u)/Q_q(0)>0\) for \(t,u>0\), as the covariance of two strictly decreasing functions of the same nondegenerate random variable. Smearing with a nonnegative normal test and a nonzero tangential test preserves strict positivity. This concerns the trace sigma-field, not an unproved identification with a larger boundary germ.
 
-Consequently even that future fixed-strength posterior theorem would yield
+Consequently the fixed-strength posterior theorem yields
 
 \[
 \inf_{R,\alpha}\lim_{a\downarrow0}
@@ -362,7 +362,7 @@ The inherited [Gaussian observation transport argument](../../critical-3d-ising-
 
 For the surface natural scale, \(\kappa\) is bounded on each fixed patch, and (8) makes the right-hand source gradient budget bounded. The missing step is *vanishing* of this posterior covariance error. Zero-field Gaussian moments of fixed bulk/trace smears do not currently control its random-sign-field average. The inherited [boundary regression calculation](../../critical-3d-ising-conformal-limit/work/boundary-regression-bound.md) explains why microscopic collapsed cumulants cannot simply be discarded, and [the finite-cell obstruction](../../critical-3d-ising-conformal-limit/work/boundary-regression-obstruction.md) rules out an argument using only generic Gaussian moment convergence and Gibbs locality. Neither example negates an estimate using the full homogeneous critical lattice geometry.
 
-The present quantitative conclusion is therefore a design restriction and a source-status clarification, not a completed non-Gaussianity theorem. A useful next advance must either establish (29)'s vanishing together with a separate mechanism for (28), or directly control boundary information in the inherited Markov criterion. Replacing the missing proof by another coordinatewise plane observation scheme with bounded global covariance Hilbert–Schmidt budget is ruled out by (10). Dense readouts, covariance-matched references, and volume slab observations remain different questions. No requirement concerning pure-power full convergence, non-Gaussianity, or conformal covariance is discharged by this note.
+The later [matched-Hessian theorem](wick-hessian-control.md) and [auxiliary bulk-record theorem](source-filtering-anchor.md) now supply the fixed-strength posterior conclusion in the cubic-budget range \(1/2<\Delta<2/3\), without proving the gradient criterion (29). In that range the remaining locality step is the uniform saturation estimate (28), or a different actual-model control of boundary information in the inherited Markov criterion. Replacing that step by another coordinatewise plane scheme with bounded global covariance Hilbert–Schmidt budget is ruled out by (10). The fixed-cutoff recovery argument does not supply its order of limits. No requirement concerning pure-power full convergence, non-Gaussianity, or conformal covariance is discharged by these conditional results.
 
 ## Verification
 

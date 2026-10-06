@@ -12,6 +12,8 @@ This is a general sufficient mechanism and a precisely identified missing estima
 
 The subsequent [covariance-kernel example](posterior-kernel-compactness.md) strengthens the warning about operator shortcuts: compact covariance, the available positivity/MMSE bounds, and Gaussian finite-field moments still admit a noncompact source-covariance profile in a different observation experiment. The actual independent-Gaussian-channel structure is therefore essential to any proof along those lines. This example does not refute the criterion or its Ising hypothesis.
 
+The newer [matched-Hessian theorem](wick-hessian-control.md) and [auxiliary bulk-record theorem](source-filtering-anchor.md) now prove the original-source prediction conclusion under the Gaussian branch for \(1/2<\Delta<2/3\), at every fixed strength, without assuming (SC). The modulus in this note is still unproved. Its sufficient small-strength criterion remains available in the wider range \(\Delta<1\), while uniform microscopic boundary saturation remains separate in every range.
+
 ## Finite conditional Poincaré estimate
 
 Use the actual finite marginal of the infinite critical free state, with any hidden spins retained. Let

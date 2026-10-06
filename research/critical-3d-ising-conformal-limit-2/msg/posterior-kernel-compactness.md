@@ -26,6 +26,8 @@ Here \(\succeq\) denotes Loewner order; inequalities between kernel values are p
 
 Its high spatial Hilbert–Schmidt tail nevertheless stays strictly positive. The posterior covariance profile of a fixed, exactly Gaussian source also has a nonvanishing spatial tail. The kernels admit a genuine conditional-covariance realization with Gaussian limits for every fixed finite family of smooth fields; the observation in that realization is not an additive independent Gaussian channel. Thus uniform integrability of this envelope cannot replace a spatial modulus, even with these additional positivity and mean constraints.
 
+The later [matched-Hessian theorem](wick-hessian-control.md) uses the actual channel's score identities and output log-Sobolev inequality to prove all fixed unmarked tensor bounds under a Riesz envelope. The [auxiliary bulk-record argument](source-filtering-anchor.md) then proves the original-source prediction theorem under the stated Gaussian branch. These results do not follow from the snapshot assumptions tested here and do not assert compactness of the example's source profile.
+
 ## Exact construction
 
 Work on \(\mathcal D=[0,1]^2\) with Lebesgue measure. Let \(P_0=\mathbf1\otimes\mathbf1\), and use the mean-zero orthonormal Rademacher functions

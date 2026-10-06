@@ -10,6 +10,8 @@ The proof retains the complete source residual when changing strength. An extra 
 
 For the natural plane readout, the existing Schatten-three estimate supplies the required marked bounds when \(1/2<\Delta<2/3\). Thus the spatial criterion, if proved for every strength in a small open interval, would yield the original-source posterior theorem at every fixed finite strength in that range. The spatial modulus itself and the separate uniform microscopic boundary-saturation estimate remain unproved. No exchange of the limits in lattice mesh and observation strength is asserted.
 
+The subsequent [auxiliary bulk-record theorem](source-filtering-anchor.md), using [matched-Hessian control](wick-hessian-control.md), establishes the original-source conclusion directly at every fixed strength under the Gaussian branch in that same range. It does not require the spatial modulus or this continuation theorem. The continuation implication proved here remains valid with its more general source-anchor hypotheses; neither route supplies uniform microscopic saturation.
+
 ## Finite setup and assumption
 
 For each \(N\), let \(X_N\in\mathbb R^{n_N}\) be centered and let \(U_N\) be the unchanged centered source, with \(\sup_N\mathbb E U_N^4<\infty\). Write
