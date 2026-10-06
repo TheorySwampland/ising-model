@@ -4,6 +4,83 @@ This is an independent research unit for the [complete fixed-lattice target](inp
 
 ## Latest research batch
 
+The fourteenth batch proves a quantitative local current limit for the complete odd Gaussian Taylor source at fixed bounded positive tilt, including windows of radius \(N^\delta\) for every \(\delta<1/3\). It also proves a nonlinear constraint on the actual variance's past record and removes the near-selected part of the original radial source flow with an absolutely summable error. Complete proofs, independent reviews and exact source records are retained. The original fixed-power, full-sequence non-Gaussian conformal-limit problem remains open.
+
+### The complete Taylor source on growing windows
+
+Let \(w_N(x)=e^{-|x|^2/(2N^2)}\), \(V_N=\langle(w_N\cdot\sigma)^2\rangle\), \(f_N=w_N/\sqrt{V_N}\), and \(Y_N=f_N\cdot\sigma\). The odd source law keeps the entire ordered occurrence list with its actual root normalizer \(H_{N,x}(z)=\langle\sigma_x\sinh(zY_N)\rangle\), then samples its parity-source current. Denote that first-current marginal by \(\mathsf Q_{N,x}^z\).
+
+The [full-source annular proof](work/full-taylor-ghost-annulus.md) and [complete independent review](work/review-full-taylor-ghost-annulus.md) establish, for every fixed finite \(A,Z>0\) and \(0<\delta<1/3\),
+\[
+\sup_{\substack{\|x\|_\infty\le AN,\ 0<z\le Z\\1\le n\le N^\delta}}
+\operatorname{TV}\!\left(
+\mathsf Q_{N,x}^z|_{E(x+\Lambda_n)},
+\mu_{x\infty}|_{E(x+\Lambda_n)}
+\right)
+\le C_{A,Z,\delta}(\log N)^{-1/2}.
+\]
+All observed integer counts are retained. The tilt may remain fixed. An independent ordinary vacuum current can be included on both sides.
+
+The [critical annulus theorem](work/critical-regular-annulus.md), with [independent review](work/review-critical-regular-annulus.md), supplies a logarithmic number of regular radii when \(r^\gamma\le M\), for every fixed \(\gamma>3/2\). At each selected radius \(R\), the ordinary susceptibility denominator gives
+\[
+\frac{\chi_N/N^3}{G(Re_1)}\le C_\gamma R/N.
+\]
+This is used only on the unchanged ordinary critical covariance.
+
+A ghost vertex encodes every Taylor order and repeated occurrence exactly. Two finite strand exchanges compare the rooted source to an ordinary annular mixture while keeping their raw partition ratios and both observed inner colors. The separate [field-removal reconstruction](work/review-ghost-field-removal.md) retains every ghost strand and both ordinary-boundary and direct-ghost entry possibilities. Finite volume, source-support exhaustion and the large-width limit occur in the stated order.
+
+### Two-sided local likelihood control
+
+The [full Taylor polynomial-density proof](work/full-taylor-polynomial-density.md), its [independent review](work/review-full-taylor-polynomial-density.md), and the [finite-cube adoption audit](work/review-finite-cube-source-adoption.md) prove matching polynomial likelihood bounds \(cR^{-35}\) and \(CR^{35}\) for the far source with exclusion radius \(d=R\le bN^{1/36}\), after its explicit normalization or probability repair, for sufficiently large \(N\).
+
+Combining those bounds with the new local TV rate gives, for \(R=\lfloor(\log N)^\zeta\rfloor\), \(0<\zeta<1/70\), convergence in both directions of \(\chi^2\) and relative entropy for the far-conditioned law and the law repaired by the IIC. Their leading chi-square bound is \(C(\log N)^{35\zeta-1/2}\). The actual unconditioned law has a positive parity-singular component at every finite \(N\), so its asserted comparison is TV convergence. The old joint inner/exterior modulus itself remains unquantified.
+
+### The actual selected-surplus flow retains its mass
+
+The [complete source-separation proof](work/complete-source-separation.md) distinguishes an arbitrary close pair from a pair containing the actual selected surplus occurrence. Its [independent review](work/review-complete-source-separation.md) checks the full even Taylor series, both currents and all repeated labels. Normalized bad-event bounds are logarithmically integrable for all-pair radii \(N^\alpha\), \(\alpha<2/3\), and selected-occurrence radii \(N^\alpha\), \(\alpha<3/4\).
+
+The [marked local comparison](work/marked-source-local-comparison.md), with [complete review](work/review-marked-source-local-comparison.md), retains the nonlocal surplus bias before using an unweighted source kernel. Its normalized local density costs \(CR^{35}/B_N\), where \(B_N=3-\langle Y_N^4\rangle\). This chosen Gaussian-root/vacuum/IIC reference is not the actual selected-root marginal.
+
+For the original radial equation, however, the exact raw mass \(W_N=M_ND_N\) cancels:
+\[
+\begin{aligned}
+\partial_{\log N}\log M_N(z)
+&=-D_N(z)E_{\mathcal R_{N,z}}\!\left[
+\left(\frac{|p_I|^2}{N^2}-k_N\right)
+\mathbf1_{\{L_d^I=0\}}\right]+e_{N,z},\\
+|e_{N,z}|&\le C_Zz^4(1+d)^3/N^3,
+\end{aligned}
+\]
+where \(M_N(z)=\langle e^{zY_N}\rangle\), \(D_N=z^2-zM_N'/M_N\), \(k_N=\tfrac12\partial_{\log N}\log V_N\), and \(L_d^I\) counts other occurrences within distance \(d\) of the actual selected occurrence. The error is absolutely integrable in \(dN/N\) for every \(d=N^\alpha\), \(\alpha<1\), or \(d=N/\log(2+N)^\gamma\), \(\gamma>1/3\). No Binder estimate is used in this cancellation. The far expectation keeps its original subprobability mass and is not divided by its far-event probability.
+
+### A stronger actual variance constraint and a finite-volume boundary
+
+For \(H_N=\sum_xG(x)e^{-|x|^2/(4N^2)}\) and \(\mathcal M_a(N)=\max_{1\le R\le N}H_R/R^a\), the [past-record theorem](work/gaussian-amplitude-record.md) and [independent review](work/review-gaussian-amplitude-record.md) give
+\[
+H_N^{2a-1}\mathcal M_a(N)\ge c_aN^{2a}\qquad(a>1).
+\]
+In particular, \(y_N=H_N/N^{3/2}\) obeys \(y_N^2\max_{R\le N}y_R\ge c\). The coupled lower/upper logarithmic-exponent constraint and fixed-head refinement are proved in the same manuscript. Exponent existence and a finite nonzero amplitude remain open.
+
+The [Green localization analysis](work/green-localization-critical-flux.md), with [complete review](work/review-green-localization-critical-flux.md), shows that the natural killed-resolvent finite-volume family cannot obey the actual native critical boundary flux with a uniform comparison constant when its Gaussian susceptibility is \(o(N^2)\). This identifies an additional finite-volume Gibbs constraint absent from the previous bulk comparison covariance. It does not rule out other native two-point methods.
+
+### Source boundary and the next estimate
+
+The [pair-source audit](work/review-growing-window-pair-iic-adoption.md), [pin-flux audit](work/review-local-pin-flux-adoption.md), and the final concurrent [regular-annulus overlap audit](work/review-concurrent-critical-annulus.md) and [odd-source deficit audit](work/review-concurrent-odd-source-deficit.md) preserve the precise peer versions, complete proof checks and remaining hypotheses. A peer independently obtained the same critical \(\gamma>3/2\) abundance, with its pair-current window range \(\delta<1/9\); the complete Gaussian Taylor statement above has a different source law. No priority claim is made.
+
+The odd-source audit additionally retains the actual \(\chi_M\) in its annular variance correction and exposes a degree-three source-count cost. Its [independent reconstruction](work/review-concurrent-odd-source-consequence.md) verifies that all Taylor orders can then be averaged with the original root denominator. The averaged positive deficit and the branch covariance for original-total observables remain explicit. Neither is identified with a vanishing term of the selected-surplus flow.
+
+The unresolved scalar quantities remain the centered variance primitive \(\int(k_N-\kappa)\,dN/N\) and the complete surplus primitive
+\[
+\int D_N(z)\,[3\mathfrak a_N(z)+\mathfrak j_N(z)-k_N]\,\frac{dN}{N},
+\qquad
+\mathfrak a_N=E_{\mathcal R_{N,z}}(1/m),\quad
+\mathfrak j_N\ge0.
+\]
+No Cauchy estimate is proved for either. The local logarithmic rate is not an integrable majorant for this flow. Full joint-field uniqueness, a persistent non-Gaussian witness, and the final OS/Möbius conjunction remain separate obligations.
+
+The [current status](output/status.md), [complete batch scope review](work/review-fourteenth-batch-scope.md), and [source/artifact manifest](input/fourteenth-batch-sources.json) distinguish new native results, conditional statements, comparison models and retained history. This batch used written analytical proofs and independent reconstructions; metadata checks record identities only. All other units remain read-only.
+## Thirteenth batch (retained)
+
 The thirteenth batch improves the actual Gaussian-variance recurrence density from every \(\rho<1/4\) to every \(\rho<2/3\), proves uniform exponential control of the complete surplus source cloud, and separates its common Gaussian center from its internal radius. As \(z\downarrow0\), the full marked law approaches its four-label endpoint at a weighted \(O(z^2)\) rate, uniformly in \(N\). A separate massive lattice Green comparison shows why the specified two-point information, even with coordinate and diagonal covariance reflection positivity, still does not select a pure-power amplitude. The original problem remains open.
 
 Put \(w_N(x)=e^{-|x|^2/(2N^2)}\), \(V_N=E(w_N\cdot\sigma)^2\), \(f_N=w_N/\sqrt{V_N}\), \(Y_N=f_N\cdot\sigma\), \(B_N=3-EY_N^4>0\), and \(k_N=\tfrac12\partial_{\log N}\log V_N\). All observation widths are real.

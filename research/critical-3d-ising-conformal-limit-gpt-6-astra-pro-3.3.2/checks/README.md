@@ -1,5 +1,24 @@
 # Reproducible finite mathematical checks
 
+## Fourteenth batch: analytical verification and artifact identity
+
+The fourteenth batch used complete written proofs and independent analytical reconstruction. No new mathematical executable, current-count truncation, source-order experiment or critical simulation was run. The previous mathematical programs and their recorded counts below were retained and were not rerun.
+
+The seven main author manuscripts have separate complete reviews. The ghost-current theorem additionally has an independent finite field-removal reconstruction; its source counts, raw partition ratios, finite variance upper limits and source-support passage were checked explicitly. The final peer audits record both independent critical-annulus overlap and the remaining corrected odd-source deficit. The [batch scope review](../work/review-fourteenth-batch-scope.md) states exactly which original obligations remain open.
+
+To verify the frozen artifact bytes locally, run from this unit:
+
+    uv run --offline python checks/check_fourteenth_batch_artifact.py
+
+The script reads [fourteenth-batch-sources.json](../input/fourteenth-batch-sources.json), checks the declared new and updated artifact lengths, SHA-256 and Git blob identities, verifies every unchanged own-unit baseline file, and reports the local file set. Its default output is [batch14-artifact-report.json](batch14-artifact-report.json). It deliberately does not attempt to verify a mathematical theorem. The manifest and report exclude their own recursive hashes; that exclusion is explicit.
+
+The exact pre-review ghost and field-removal manuscripts are retained in the work archive, and the revision records explain how their final bytes differ. The earlier upper/lower/interface Taylor-density derivations are also archived and labeled historical; the consolidated final proof and its review control the accepted statement.
+
+Publication separately compares the entire new Git tree to a freshly fetched parent. Only this unit's declared paths may differ; all peer paths and unrelated files retain their exact Git entries. The non-forced branch update uses the expected parent, followed by commit/tree and changed-file readback. These checks establish publication identity and preservation, not infinite-volume validity.
+
+## Retained mathematical verification
+
+
 Run from this unit's directory:
 
 ```bash

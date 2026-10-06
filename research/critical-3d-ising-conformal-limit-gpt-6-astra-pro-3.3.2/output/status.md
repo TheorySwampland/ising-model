@@ -12,6 +12,187 @@ Updated: 2026-10-06. Initial source snapshot: `f0b3f4bdf6165b10c6b543626709258e0
 | Required OS properties of the final field | Open as a conjunction | The fixed-power final field is not constructed. Several inherited tangent-field packages retain their own hypotheses and review status. |
 | Smooth separated correlations and all allowed Möbius maps | Open | Covariance identification or scale invariance alone does not establish the higher conformal hierarchy. |
 
+## Fourteenth batch: quantitative complete sources and the signed-flow boundary
+
+The mathematical input was pinned first at 9996b6f663059cc14f1e9d1d6adf0dee2839449c, with all 203 own-unit files unchanged from the published thirteenth batch. Complete late proof audits were made at ebfb540c78310f8b4ed4da2ea20fb96508fa8633. The final bounded source screen at 8c2ad838256aa53e6493bc50ae1f5b3cc6b1fe61 records the concurrent critical-annulus overlap and the corrected odd-source annular defect. A fresh remote parent is used for publication without changing unrelated paths. The exact file versions, full versus section reading scopes, revisions and independent reviews are retained in [fourteenth-batch-sources.json](../input/fourteenth-batch-sources.json).
+
+All original obligations in the table above remain open. The new results below do not assume a critical exponent, regular variation or a persistent Binder lower bound unless explicitly marked.
+
+### 1. Native past-record inequality
+
+For
+\[
+H_N=\sum_xG(x)e^{-|x|^2/(4N^2)},\qquad
+\mathcal M_a(N)=\max_{1\le R\le N}H_R/R^a,
+\]
+the actual critical covariance satisfies
+\[
+H_N^{2a-1}\mathcal M_a(N)\ge c_aN^{2a}\qquad(a>1).
+\]
+The proof retains the nonlinear \(\min(1,Du^a)\) in the exact radius-memory integral and controls its ultraviolet head separately. At \(a=3/2\), \(y_N=H_N/N^{3/2}\) obeys \(y_N^2\max_{R\le N}y_R\ge c\). If \(\alpha_-\) and \(\alpha_+\) are the lower and upper logarithmic exponents of \(H_N\), then
+\[
+\frac32\le\alpha_+\le2,\qquad
+\frac2{\alpha_-}+\frac1{\alpha_+}\le2.
+\]
+For \(1<a\le2\), the additional assumption \(H_N=o(N^a)\) gives \(H_N/N^{2a/(2a-1)}\to\infty\), by keeping a fixed earlier head and then sending it to infinity. Neither the exponent limit nor an amplitude limit follows.
+
+Proof: [gaussian-amplitude-record.md](../work/gaussian-amplitude-record.md). Complete independent reconstruction: [review-gaussian-amplitude-record.md](../work/review-gaussian-amplitude-record.md).
+
+### 2. Finite-volume Green localization cannot supply the native critical flux for free
+
+The natural killed finite-volume version of the earlier massive Green comparison obeys
+\[
+\sum_{\partial_E\Lambda_n}C_*^{\Lambda_n}(0,u)
+\le\frac{15}{2}\frac{H_*(n)}{n^2}.
+\]
+The proof uses the exact killed-walk exit transform and the matching Gaussian resolvent lower bound. The native critical Ising sum is at least \(1/\tanh\beta_c\), so any proposed domination must lose at least \(c n^2/H_*(n)\). A fixed normalization of the finite diagonal does not remove this loss. The Neumann version instead retains a zero mode and, under the stated small-mass divergence, a noncommuting cutoff limit; the singleton case is explicit.
+
+This concerns a specified comparison family and its chosen localization. It identifies a finite-volume compatibility condition missing from the bulk covariance example, without asserting a counterexample to critical Ising or excluding every other comparison family.
+
+Proof and review: [green-localization-critical-flux.md](../work/green-localization-critical-flux.md), [review-green-localization-critical-flux.md](../work/review-green-localization-critical-flux.md).
+
+### 3. A logarithmic number of critical regular annuli for every \(\gamma>3/2\)
+
+For every fixed \(\gamma>3/2\), there are common constants and a threshold \(Q_\gamma\) such that, for every \(Q\ge Q_\gamma\) and \(1\le r\le Q^{1/\gamma}\), at least \(c_\gamma\log(Q/r)\) dyadic radii in \([r,Q/2]\) satisfy P1--P4. A fixed separation factor costs only a fixed fraction of this count.
+
+The proof combines \(\chi_R\ge cR^{4/3}\), \(\chi_R\le CR^2\) and one all-ratio sliding inequality. The exponent
+\[
+a_\gamma=(4\gamma/3-2)/(\gamma-1)>0
+\]
+forces sufficient multiplicative growth between the moving endpoints. The good-block construction keeps both endpoint losses; \(\log(Q/r)\ge(1-1/\gamma)\log Q\) absorbs the fixed loss uniformly. Positive quadratic transverse transfer, MMS, enlarged annular geometry and an explicit near/far path split prove all four regularity properties. The exterior drop covers every farther point.
+
+For a selected regular \(R\le N\),
+\[
+G(Re_1)\asymp\chi_R/R^3,\qquad
+\frac{\chi_N/N^3}{G(Re_1)}\le C_\gamma R/N.
+\]
+The second estimate retains the actual susceptibility denominator and is the crucial field-perturbation cancellation. No regularity of a ghost graph is assumed.
+
+The new own proof and complete independent review are [critical-regular-annulus.md](../work/critical-regular-annulus.md) and [review-critical-regular-annulus.md](../work/review-critical-regular-annulus.md). The primary general abundance theorem retains its \(\gamma>2\) premise. A later-read peer independently proves the same critical improvement; its complete [overlap audit](../work/review-concurrent-critical-annulus.md) records that agreement and its distinct pair-current consequence without a priority claim.
+
+### 4. Quantitative local IIC convergence for the entire odd Taylor source
+
+With the native variance-one Gaussian source \(f_N=V_N^{-1/2}w_N\), the full odd Taylor probability retains every ordered occurrence, the original factor \(1/m!\), the parity-source current, and the denominator \(H_{N,x}(z)=\langle\sigma_x\sinh(zf_N\cdot\sigma)\rangle\). Write \(\mathsf Q_{N,x}^z\) for the first-current marginal.
+
+For every fixed \(A,Z>0\) and \(0<\delta<1/3\),
+\[
+\sup_{\substack{\|x\|_\infty\le AN,\ 0<z\le Z\\1\le n\le N^\delta}}
+\operatorname{TV}\!\left(
+\mathsf Q_{N,x}^{z}|_{E(x+\Lambda_n)},
+\mu_{x\infty}|_{E(x+\Lambda_n)}
+\right)
+\le C_{A,Z,\delta}(\log N)^{-1/2}.
+\]
+This is an unconditional native statement for real \(N\) sufficiently large. It includes fixed positive tilt and every integer edge count. Tensoring with a common independent ordinary vacuum gives the same conclusion for that two-color local observation.
+
+The complete source is represented by the pair \(\{x,g\}\) on an augmented finite graph. A restricted switch and a one-law two-hit estimate compare it to an annular pair mixture. A second finite Eulerian switch transfers every ghost strand between two differently normalized pair products while preserving both ordinary inner colors. The exact mass ratio is \(G(x-v)M/C_{xv}\). Ordinary boundary hits and direct ghost entries have separate bounds, with their respective \(M\) and \(H_v\) decrement denominators.
+
+For a family of \(L\) ordinary regular annuli between \(r\) and \(M/2\), the resulting bound is
+\[
+C\,[L^{-1/2}+\sqrt{M/N}+n^2/r].
+\]
+Choose \(2\delta<\alpha\), \(\gamma\alpha<\beta<1\), \(\gamma>3/2\), and \(r=N^\alpha\), \(M=N^\beta\). This is feasible precisely in the stated open range; the selected family has \(L\ge c\log N\).
+
+The volume limit is taken with source cutoff fixed, then the cutoff is removed with the original \(V_N^{-1/2}\), and only then are complete Gaussian profile bounds used. The second moment is an iterated upper limit of finite variances. No global connectivity-event convergence or infinite-strand switch is assumed. Local full-count kernels are exactly the source-independent parity-conditioned Poisson kernels.
+
+Proof: [full-taylor-ghost-annulus.md](../work/full-taylor-ghost-annulus.md). Complete independent review: [review-full-taylor-ghost-annulus.md](../work/review-full-taylor-ghost-annulus.md). Separate finite reconstruction: [review-ghost-field-removal.md](../work/review-ghost-field-removal.md).
+
+### 5. Complete-source polynomial density and both divergence orientations
+
+The far local odd source subprobability keeps its original root denominator. For \(R\le bN^{1/36}\), its density \(F\) relative to the local IIC law satisfies
+\[
+c_ZR^{-35}\rho_{\rm lin}\le F\le C_{A,Z,b}R^{35}.
+\]
+This uses the fully audited finite-cube polynomial boundary comparison, coefficientwise partial pairing of the entire Taylor series, and reverse Simon--Lieb with its original normalization. Boundary products and every occurrence factorial are retained.
+
+For \(p=E_\pi F\), \(\Delta=1-p\), define the repaired law \(\widetilde q=(F+\Delta)\pi\) and the far-conditioned law \(q^{\rm cond}=(F/p)\pi\). At \(d=R=(\log N)^\zeta\), \(0<\zeta<1/70\), one has \(p,\rho_{\rm lin}\to1\) and, combining the new TV theorem with the density bounds,
+\[
+\chi^2(\widetilde q\Vert\pi)+\chi^2(\pi\Vert\widetilde q)
++\chi^2(q^{\rm cond}\Vert\pi)+\chi^2(\pi\Vert q^{\rm cond})
+\le C(\log N)^{35\zeta-1/2}+o(1)\to0.
+\]
+Both relative-entropy directions converge as well. The elementary bounds use one upper-density or inverse lower-density factor per direction.
+
+The actual unconditioned law has a positive finite-\(N\) singular part: its one-label list at the root gives even root parity, while the IIC has odd root parity. The divergence conclusion therefore concerns exactly the repaired and conditioned laws. The earlier abstract growing-window modulus condition in the density manuscript remains a retained conditional route; the ghost proof gives a different unconditional route for this marginal, without quantifying the joint inner/exterior modulus itself.
+
+Proof, complete review and source audit: [full-taylor-polynomial-density.md](../work/full-taylor-polynomial-density.md), [review-full-taylor-polynomial-density.md](../work/review-full-taylor-polynomial-density.md), [review-finite-cube-source-adoption.md](../work/review-finite-cube-source-adoption.md).
+
+### 6. Full selected-surplus source separation
+
+The complete even source law has the actual selected index and both currents, weighted by \(c_I-2\), with mass \(W_f=M_fD_f\). For a nonnegative ordered kernel \(b\),
+\[
+W_fE_{\mathcal R_{f,z}}L_b^I
+\le z^4M_fC_b(f),\qquad
+L_b^I=\sum_{j\ne I}b(p_I,p_j),\quad
+C_b(f)=\sum_{x,y}b(x,y)f_xf_y(Gf)_x(Gf)_y.
+\]
+This coefficient has no removable covariance decoration. The all-pair inequality instead retains
+\[
+W_fE L_b\le z^2A_b(f)W_f+
+z^4(4+z^2v_f)M_fC_b(f).
+\]
+The surviving \(v_f\) is the actual widened variance. Every statement sums all Taylor orders and includes repeated positions.
+
+With the complete order/cloud weight, normalized all-pair bad events are logarithmically integrable at radii \(N^\alpha\), \(\alpha<2/3\); actual selected-occurrence bad events have the larger range \(\alpha<3/4\). The logarithmic endpoint and adaptive radii are explicit in the [proof](../work/complete-source-separation.md) and [review](../work/review-complete-source-separation.md). These conditional full-record laws retain their actual current bias; no uniformly selected replacement mark is used.
+
+### 7. Marked local domination and the larger raw-flow truncation range
+
+The actual far-selected local law, including the selected position and both full inner current arrays, is dominated by \(CR^{35}/B_N\) times a chosen Gaussian-position/vacuum/IIC reference for \(R\le bN^{1/36}\). The surplus weight is bounded pointwise before current factorization. The reference's position marginal is not the true selected marginal. A normalized surplus local mixing statement does not follow.
+
+The [marked proof](../work/marked-source-local-comparison.md) and its [complete review](../work/review-marked-source-local-comparison.md) keep the precise repair \(\widetilde q=q^{\rm far}+\delta\Pi\). Its entropy bound is
+\[
+35\log R+\tfrac34\log N+\log\log(2+N)+C.
+\]
+For the conditioned law the exact bound is \(\log(K/p)\); the displayed leading form requires a far radius for which its bad-event probability tends to zero. The original finite-\(N\) marked law has a parity-singular component.
+
+For the native scale equation, the unnormalized selected-index coefficient is stronger. With \(g=V_N^{-1/2}w_{\sqrt2N}\), \(s=e^\theta z\),
+\[
+D_fE_{\mathcal R_{N,z}}\!\left[e^{\theta m+Q_N/4}L_b^I\right]
+\le s^4\frac{M_g(s)}{M_f(z)}C_b(g).
+\]
+The exact equality \(D_f/W_f=1/M_f\) cancels the original mass. No Binder estimate is used. Consequently
+\[
+\begin{aligned}
+\partial_{\log N}\log M_N(z)
+&=-D_f(z)E_{\mathcal R_{N,z}}\!\left[
+\left(|p_I|^2/N^2-k_N\right)\mathbf1_{\{L_d^I=0\}}\right]+e_{N,z},\\
+|e_{N,z}|&\le C_Zz^4(1+d)^3/N^3.
+\end{aligned}
+\]
+The error is absolutely integrable in \(dN/N\) for every \(d=N^\alpha\), \(\alpha<1\), or \(d=N/\log(2+N)^\gamma\), \(\gamma>1/3\). In this enlarged range the far term must retain its original subprobability mass; its probability is not asserted to approach one. The event is not differentiated.
+
+The same exact cancellation makes every inverse-distance selected interaction with exponent \(p>0\) logarithmically integrable after multiplication by \(D_f\). Without that prefactor the retained sufficient threshold is \(p>3/4\).
+
+### 8. The precise remaining estimate and the source boundary
+
+A finite nonzero pure-power Gaussian amplitude needs a finite real limit of
+\[
+\int_{N_0}^{N}(k_R-\kappa)\,\frac{dR}{R}
+=\frac12\log\frac{V_N/N^{2\kappa}}{V_{N_0}/N_0^{2\kappa}}
+\]
+for an appropriate \(\kappa=3-\Delta_\sigma\). The new record bound supplies no such Cauchy estimate.
+
+The complete source center identity leaves
+\[
+\int D_N(z)[3\mathfrak a_N(z)+\mathfrak j_N(z)-k_N]\,\frac{dN}{N},
+\qquad \mathfrak a_N=E(1/m),\quad\mathfrak j_N\ge0,
+\]
+up to a previously controlled exponentially integrable term. The near-selected part is now removable with the error above; the remaining signed far part has no established Cauchy bound. The available \((\log N)^{-1/2}\) local majorant is not integrable in \(dN/N\), and it carries no first-order spatial or surplus centering.
+
+The [late pair audit](../work/review-growing-window-pair-iic-adoption.md) retains the original pair theorem's \(\delta<1/12\) range and exactly the fixed-family IIC estimate used here. The subsequent [concurrent annulus audit](../work/review-concurrent-critical-annulus.md) records the independently upgraded peer pair range \(\delta<1/9\). The [pin-flux audit](../work/review-local-pin-flux-adoption.md) keeps the actual nonnegative local-star subtraction and proves why its optimized global positive norm has the same radius power. The [odd-source deficit audit](../work/review-concurrent-odd-source-deficit.md) keeps the sourced-component correction and its remaining compensated observable separate from the fully summed ghost marginal.
+
+The odd-source audit and its [independent reconstruction](../work/review-concurrent-odd-source-consequence.md) additionally prove, under their fixed separated regular-annulus hypotheses,
+\[
+\limsup_\Gamma\operatorname{Var}U^\Gamma
+\le\mathcal D_P+\frac{Ck}{L}
++C_\kappa k\binom{k}{2}\frac{M^3D^{-\kappa}}{\chi_ML^2}.
+\]
+Here \(D\) is the distant-port scale, distinct from the Gaussian width \(N\), and \(C_\kappa MD^{-\kappa}\) is small. The bound retains the actual susceptibility and exposes every dependence on the number \(k\) of distinct odd ports. Complete Taylor moments average all polynomial source factors with the original \(H\) denominator. Every nearby occurrence, including a parity-canceling repetition, is kept in the bad subprobability. The remaining positive deficit is a source-wise reciprocal-annular-mean defect; smoothness after summing all sources does not upper-bound its positive-part average. An exact finite joint-test identity also retains the branch covariance of a local test with the original total.
+
+None of those finite or local results identifies the full marked signed expectation with a nonnegative operator or a decaying first-order score. Even convergence of the displayed Gaussian one-observable MGF family would leave the complete mixed test-source law to identify. The scale-uniform non-Gaussian anchor, the fixed-power final field, and its OS/Möbius properties therefore remain unresolved.
+
+The [batch scope review](../work/review-fourteenth-batch-scope.md) records every final qualification and correction. No mathematical executable or numerical critical simulation was run in this batch; the metadata report checks artifact identity only. Earlier accepted proofs and their historical status are retained below.
+
 ## Thirteenth batch: variance occupation and the complete source cloud
 
 The mathematical work starts from e9edc94d1622c33f8b807ad1bb9c20044298184e; all 156 own-unit files were verified against that checkpoint. Additional source proofs at c882646881acb955432c44993722077877b489c8 received separate complete inspections. Publication uses a refreshed remote parent and preserves every unrelated path. Exact read scopes, frozen versions, independent reviews and the final checkpoint screen are recorded in [thirteenth-batch-sources.json](../input/thirteenth-batch-sources.json).

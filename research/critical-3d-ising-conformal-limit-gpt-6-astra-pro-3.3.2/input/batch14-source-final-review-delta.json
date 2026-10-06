@@ -1,0 +1,84 @@
+{
+  "research_date": "2026-10-06",
+  "unit": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2",
+  "purpose": "Exact independently reversible final review deltas. Author mathematical estimates and constants were not changed.",
+  "field_removal": {
+    "before_complete_read": {
+      "local_path": "/workspace/scratch/721cd34a7607/batch14-source-field-removal-pre-review.md",
+      "bytes": 29137,
+      "sha256": "6870b3cd3935af53dc77b40e3c2f630dd099421a35b3aebeb91d67480b2847a9",
+      "git_blob_sha1": "d40083883cd0e41ed577e8314e164ac1eb603b7d",
+      "lines": 471
+    },
+    "after_accepted": {
+      "local_path": "/workspace/scratch/721cd34a7607/batch14-source-field-removal-lemma.md",
+      "bytes": 30505,
+      "sha256": "bee16280f089ad2395d06518d77b7119842e04771d1dddc04116b15e8acf1b48",
+      "git_blob_sha1": "6bfce97d4d257e23b9b96f55e5ef5f0c5b0c43aa",
+      "lines": 475
+    },
+    "changes": [
+      {
+        "operation": "insert",
+        "before_start_line_zero_based": 362,
+        "before_end_line_zero_based_exclusive": 362,
+        "after_start_line_zero_based": 362,
+        "after_end_line_zero_based_exclusive": 364,
+        "before_text": "",
+        "after_text": "For the actual infinite-law hitting probability in (FR37)--(FR38), one further passage is required. The ordered-list construction also retains each ghost count as the number of occurrences at its endpoint. Thus every event specifying a finite ordinary/ghost path is a finite-edge cylinder and passes through the same successive volume and source limits. The event that \\(C_v\\) meets the finite set \\(S\\) is the increasing union of finite collections of such path cylinders: the augmented graph is countable and every connection is witnessed by a finite path. For each fixed finite collection, its limiting probability is bounded by the iterated lower limit of the corresponding finite-graph upper bounds from (FR27). Their spin coefficients have the limits just described. Taking the increasing union afterwards proves the upper bound for the infinite hitting event. This argument asserts no convergence of the unrestricted global connectivity-event probabilities and requires no finiteness of the ghost component.\n\n"
+      },
+      {
+        "operation": "insert",
+        "before_start_line_zero_based": 471,
+        "before_end_line_zero_based_exclusive": 471,
+        "after_start_line_zero_based": 473,
+        "after_end_line_zero_based_exclusive": 475,
+        "before_text": "",
+        "after_text": "\nFinal limit clarification after the root's complete independent read: Section 7 now gives the finite-path-cylinder exhaustion needed for the infinite-law hitting bound in (FR37)--(FR38), in addition to the ordinary local TV passage. It does not assume convergence of global connectivity events; the finite estimates and their constants are unchanged.\n"
+      }
+    ],
+    "inverse_reconstructs_original_bytes": true,
+    "reason": "Root requested an explicit finite-path-cylinder passage for the actual infinite augmented hitting event in FR37--FR38; the initial proof already established the finite bound and local TV limits.",
+    "limit_content": "Fix a finite collection of finite path cylinders, take volume then source-cutoff limits, retain the iterated lower limit of the finite upper bounds, then take the increasing path union. No global connectivity-event convergence or finite ghost component is assumed.",
+    "review_status": "Root read and reconstructed initial FR1--FR38. Amplitude read all initial proof plus both exact additions and confirmed final PASS; separate acceptance review records its scopes."
+  },
+  "ghost_author": {
+    "before_complete_read": {
+      "local_path": "/workspace/scratch/721cd34a7607/batch14-source-ghost-author-before-wording.md",
+      "bytes": 31618,
+      "sha256": "5cc268df661ad4830ef91057eb97933f8fc4ec5981f676c4f82928e98690656d",
+      "git_blob_sha1": "a9ccacd5494fa6261e56e6fcdf6552ba367db6b2",
+      "lines": 513
+    },
+    "after_accepted": {
+      "local_path": "/workspace/scratch/721cd34a7607/batch14-radial-full-taylor-ghost-annulus.md",
+      "bytes": 31643,
+      "sha256": "7b0e40ce9561df4168075d549b761946c7ead4f3262156ac1582c37eadf72217",
+      "git_blob_sha1": "d02d5b5abec6b9375b5cccd32f6aedd81e8acf3b",
+      "lines": 513
+    },
+    "changes": [
+      {
+        "operation": "replace",
+        "before_start_line_zero_based": 440,
+        "before_end_line_zero_based_exclusive": 441,
+        "after_start_line_zero_based": 440,
+        "after_end_line_zero_based_exclusive": 441,
+        "before_text": "The true widened-source numerator and its variance remain part of that theorem.\n",
+        "after_text": "The exact exterior-source numerator and the original full-source normalizer remain part of that theorem.\n"
+      }
+    ],
+    "old_sentence": "The true widened-source numerator and its variance remain part of that theorem.",
+    "new_sentence": "The exact exterior-source numerator and the original full-source normalizer remain part of that theorem.",
+    "inverse_reconstructs_original_bytes": true,
+    "reason": "Source-description correction after GA35: the density theorem retains the exact exterior-source numerator and original full-source H normalizer.",
+    "scope": "One sentence only, no mathematical inequality or application range changed. Both versions have 513 lines.",
+    "author_file_modified_by_reviewer": false
+  },
+  "verification": {
+    "method": "uv run Python exact byte comparisons, SHA-256, Git blob SHA-1 and line-diff reversal.",
+    "mathematical_executable": false,
+    "other_units_read_only": true,
+    "AGENTS2_md_read": false
+  }
+}

@@ -1,0 +1,260 @@
+{
+  "research_date": "2026-10-06",
+  "unit": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2",
+  "reviewer": "source_batch14",
+  "author": "radial_batch14",
+  "review_artifact": {
+    "local_path": "/workspace/scratch/721cd34a7607/batch14-source-review-full-taylor-ghost-annulus.md",
+    "bytes": 13037,
+    "sha256": "51b75ecc421ffcfe73c2d47ca59de4fab96f06cb46dd405e2f533a5cfcd39ceb",
+    "git_blob_sha1": "2817a6bd84572c6ba3978bb00c7a8f5f2f27e09a",
+    "lines": 101
+  },
+  "accepted_author": {
+    "local_path": "/workspace/scratch/721cd34a7607/batch14-radial-full-taylor-ghost-annulus.md",
+    "bytes": 31643,
+    "sha256": "7b0e40ce9561df4168075d549b761946c7ead4f3262156ac1582c37eadf72217",
+    "git_blob_sha1": "d02d5b5abec6b9375b5cccd32f6aedd81e8acf3b",
+    "lines": 513
+  },
+  "complete_read_author_version": {
+    "local_path": "/workspace/scratch/721cd34a7607/batch14-source-ghost-author-before-wording.md",
+    "bytes": 31618,
+    "sha256": "5cc268df661ad4830ef91057eb97933f8fc4ec5981f676c4f82928e98690656d",
+    "git_blob_sha1": "a9ccacd5494fa6261e56e6fcdf6552ba367db6b2",
+    "lines": 513
+  },
+  "read_scope": "Complete 513 lines GA1--GA41 and all proofs read at the 5cc268df... version. One later wording replacement read and independently reversed to exactly those bytes. Final 7b0e40ce... accepted; no claim that the whole final file was separately read a second time.",
+  "verdict": "PASS; full current-local TV theorem for delta < 1/3, fixed positive tilts and complete counts, plus the stated repaired/conditioned divergence consequences.",
+  "final_delta_record": {
+    "local_path": "/workspace/scratch/721cd34a7607/batch14-source-final-review-deltas.json",
+    "bytes": 5674,
+    "sha256": "f5e59477363dd5287f8d2adc2d73532ca60fb3b9f1a274c36e1577e06c8d0ce9",
+    "git_blob_sha1": "0e1bf03221f78334ebdc2ff884cd182b8282fc0f",
+    "lines": 84
+  },
+  "peer_pair_input": {
+    "local_path": "/workspace/scratch/721cd34a7607/batch14-source-growing-window-pair-source-iic.md",
+    "bytes": 28986,
+    "sha256": "ff8fcd45dc523acdc4581e2adb498ae5eb9e6d551aece1de61c13374e69c0a3c",
+    "git_blob_sha1": "506c1e26fec2d199b99808cc499b86ac24cca65e",
+    "lines": 646,
+    "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/growing-window-pair-source-iic.md",
+    "pinned_commit": "8c2ad838256aa53e6493bc50ae1f5b3cc6b1fe61",
+    "source_url": "https://github.com/ACACIA0047/ising-model/blob/8c2ad838256aa53e6493bc50ae1f5b3cc6b1fe61/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/growing-window-pair-source-iic.md",
+    "identity_check": "Existing complete local bytes have same Git blob as fresh pinned GitHub identity query; that query itself fetched only line 1.",
+    "complete_read": true,
+    "read_scope": "All 646 lines, equations (1)--(51), all finite proof, regularity and exhaustion sections. Entire note independently reconstructed in this branch.",
+    "adopted_use": "Complete fixed-family mixture estimate (40), all finite annular proof and full-count local passage. The final peer exponent and joint exterior modulus are not needed by GA30.",
+    "modified_by_reviewer": false
+  },
+  "related_frozen_inputs": [
+    {
+      "local_path": "/workspace/scratch/721cd34a7607/batch14-root-critical-regular-annulus.md",
+      "bytes": 15002,
+      "sha256": "cfc149dbf679fddb4beddd288ccff9b5037184247a516ae1b5d0abaf12aa2fcd",
+      "git_blob_sha1": "7ee6c186ec468ffb1c251e761e7fa7c2b0374eba",
+      "lines": 259,
+      "role": "Complete RA1--RA16 author proof read and independently reviewed; exact actual-critical gamma > 3/2 count with uniform moving-start quantifiers."
+    },
+    {
+      "local_path": "/workspace/scratch/721cd34a7607/batch14-source-review-critical-regular-annulus.md",
+      "bytes": 15540,
+      "sha256": "a3804c398941646f01b258233f5e3c9536101936ce8fd8a8defe5c870e7312ab",
+      "git_blob_sha1": "1ed302d269cda665207b79037b6d3f034a669633",
+      "lines": 249,
+      "role": "Own complete independent review, final display-only qquad correction included."
+    },
+    {
+      "local_path": "/workspace/scratch/721cd34a7607/batch14-source-field-removal-lemma.md",
+      "bytes": 30505,
+      "sha256": "bee16280f089ad2395d06518d77b7119842e04771d1dddc04116b15e8acf1b48",
+      "git_blob_sha1": "6bfce97d4d257e23b9b96f55e5ef5f0c5b0c43aa",
+      "lines": 475,
+      "role": "Own complete finite FR1--FR38 reconstruction with all ghost strands, exact partitions, both observed count arrays and the final finite-path passage."
+    },
+    {
+      "local_path": "/workspace/scratch/721cd34a7607/batch14-source-full-taylor-polynomial-density.md",
+      "bytes": 29769,
+      "sha256": "c6f15e69ce5b1f6c8fc27b29f92fce7526007f81877889f415c3a912cbb8aa00",
+      "git_blob_sha1": "b628692f78ca15aa7b67753495a3cf01c1c6665f",
+      "lines": 659,
+      "role": "Own complete density proof D/L/B, including true far-subprobability denominator, both polynomial density directions and singularity of the unconditioned law."
+    },
+    {
+      "local_path": "/workspace/scratch/721cd34a7607/batch14-source-review-finite-cube-adoption.md",
+      "bytes": 25307,
+      "sha256": "c3328a9f696e59c4e00d07e48b01831902d9a857ecadb3d0db721b0684ef9136",
+      "git_blob_sha1": "c58aed64b60e181415203e3bdbb882ce582e4ffd",
+      "lines": 287,
+      "role": "Complete peer finite-cap/Simon-Lieb adoption and old source-cardinality dependence; final two display additions corrected."
+    },
+    {
+      "local_path": "/workspace/scratch/721cd34a7607/batch14-amplitude-review-field-removal.md",
+      "bytes": 8438,
+      "sha256": "727091d2e78a0de2ccbccb3f84d53bb2e4aec920cf31f6bd69e72ac01c374869",
+      "git_blob_sha1": "8cd7facf19238149f388f8dcfe31cdeb4c6c4c53",
+      "lines": 113,
+      "role": "Independent review of own finite field-removal proof, amplitude verdict PASS; authorship and review roles remain distinct."
+    }
+  ],
+  "native_sources": [
+    {
+      "local_path": "/workspace/scratch/721cd34a7607/ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/full-taylor-local-current-limit.md",
+      "bytes": 23470,
+      "sha256": "22a0bf5372e1d7fbfb4003f0c7d75ceb2a1554f02bdbc61434291fc6373a349a",
+      "git_blob_sha1": "4df75189d3c1f3ebea6ffb2520d8ae84b747236a",
+      "lines": 405,
+      "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/full-taylor-local-current-limit.md",
+      "pinned_commit": "9996b6f663059cc14f1e9d1d6adf0dee2839449c",
+      "matches_pinned_baseline": true,
+      "complete_read": true,
+      "read_scope": "All sections and TC1--TC27 previously read completely; TC1--TC14 freshly reread during the new proposition, including every count, factorial, positive normalizer and near-label estimate.",
+      "adopted_use": "Exact complete ordered odd source law with denominator H, full occurrence moments TC8--TC10, all-label near event TC11--TC14 and finite-volume/source-cutoff construction.",
+      "modified_by_reviewer": false
+    },
+    {
+      "local_path": "/workspace/scratch/721cd34a7607/ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-susceptibility-growth-adoption.md",
+      "bytes": 8468,
+      "sha256": "1bbadb9814e272441096295fc158815b0e71328d513f84c28a67d9243356c67a",
+      "git_blob_sha1": "22771a99697143861cf82558d14db4f56ecc305f",
+      "lines": 164,
+      "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-susceptibility-growth-adoption.md",
+      "pinned_commit": "9996b6f663059cc14f1e9d1d6adf0dee2839449c",
+      "matches_pinned_baseline": true,
+      "complete_read": true,
+      "read_scope": "Complete 164-line own independent proof, reread in this batch, including the single all-ratio sliding inequality and strict growth proof.",
+      "adopted_use": "Actual critical all-ratio sliding direction and scalar chi bounds; gamma > 3/2 abundance is separately proved in the fully reviewed RA author note.",
+      "modified_by_reviewer": false
+    },
+    {
+      "local_path": "/workspace/scratch/721cd34a7607/ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/positive-tilt-source-multiplicity.md",
+      "bytes": 27373,
+      "sha256": "a3cca94383093eebf8fc0308091cedce42eeac18183f5f65251fa8bc97e9c6e9",
+      "git_blob_sha1": "61db9d730820f9b51ea61623ea0a2c796170acb7",
+      "lines": 485,
+      "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/positive-tilt-source-multiplicity.md",
+      "pinned_commit": "9996b6f663059cc14f1e9d1d6adf0dee2839449c",
+      "matches_pinned_baseline": true,
+      "complete_read": false,
+      "read_scope": "Lines 350--475 in this branch, including complete Gaussian PT26--PT29a shell, plateau, square-completion, supremum and variance arguments and its source-summability passage.",
+      "adopted_use": "Native V_N comparison, all-site convolution and macro-root lower profile used through TC5--TC6. No complete new read of the remaining manuscript is claimed.",
+      "modified_by_reviewer": false
+    },
+    {
+      "local_path": "/workspace/scratch/721cd34a7607/ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/positive-tilt-radial-response.md",
+      "bytes": 17777,
+      "sha256": "7f5a2ce0adb48f494f54029041d953a6543ada18e83450c858d74adcce36832c",
+      "git_blob_sha1": "b86671f0a7d0681870606e3a19af40c890f6781e",
+      "lines": 318,
+      "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/positive-tilt-radial-response.md",
+      "pinned_commit": "9996b6f663059cc14f1e9d1d6adf0dee2839449c",
+      "matches_pinned_baseline": true,
+      "complete_read": false,
+      "read_scope": "Lines 1--180 and full profile proof through PR14 read in this branch; lines 158--275 additionally read for the signed-response boundary and source distinction.",
+      "adopted_use": "Only PR9--PR13 Gaussian source translation estimates are needed by the review direct pairing proof of GA5. That proof reconstructs H profile without importing the stronger PR14 normalized response or an extra positive-field covariance theorem.",
+      "modified_by_reviewer": false
+    }
+  ],
+  "direct_H_profile_check": "The review includes a short independent interpolation proof: bound d_s H_s by the same marked pairing C_uy <= M_s[G_uy+z^2 ell_s(u)ell_s(y)], divide by H_s >= z ell_s(u), and apply complete PR11--PR13. This avoids an additional unreviewed positive-field covariance premise.",
+  "primary_scopes": [
+    {
+      "url": "https://arxiv.org/html/1912.07973v4",
+      "read_scope": "Freshly reopened Proposition 5.3 (5.16)--(5.17); Theorem 5.6 statement and all displayed proof (5.24)--(5.35); complete gradient proof (5.47)--(5.50) and regular-scale Definition 5.11/Theorem 5.12 with full proof (5.52)--(5.55). Off-axis positivity and known printed ratio/normalization issues are resolved by the retained own native proofs, not silently adopted.",
+      "web_refs": [
+        "turn385view0",
+        "turn386view0",
+        "turn386view1",
+        "turn386view2",
+        "turn386view3",
+        "turn387view0",
+        "turn388view0"
+      ],
+      "complete_paper_read_claimed": false
+    },
+    {
+      "url": "https://arxiv.org/html/2406.15243v1",
+      "read_scope": "Definition 5.2 and Theorem 5.3: exact outer annular factor eight, Panis P1--P4 ordering, general theorem gamma > 2 and temperature/scale hypotheses. Adjacent displayed concentration setup was visible but is not an adopted proof in this review.",
+      "web_refs": [
+        "turn381view0",
+        "turn388view1"
+      ],
+      "complete_paper_read_claimed": false
+    },
+    {
+      "url": "https://arxiv.org/html/2404.05700v2",
+      "read_scope": "Introduction prescribed model/free state, equations (1.6)–(1.7), sharp-length Definition 1.1 with beta prefactor, nearby proof footnote and Theorem 1.3 discussion shown through (1.19). Only stated full-space lower/upper bounds are adopted.",
+      "web_refs": [
+        "turn360view0"
+      ]
+    },
+    {
+      "url": "https://www.unige.ch/~duminil/publi/2018universality_pfaffian.pdf",
+      "read_scope": "Appendix A, PDF page indices 47–49, complete proof (A.4)–(A.6) and its domain assumptions. Not a complete read of all 59 PDF pages.",
+      "web_refs": [
+        "turn360view1",
+        "turn361view1"
+      ]
+    },
+    {
+      "url": "https://arxiv.org/html/2406.15243v1",
+      "read_scope": "Theorem 2.4 (2.8–2.10), Theorem 3.1 and full construction proof (3.4–3.9), whole Section 5. Section 6 hypothesis d>=4 read only to exclude it from adoption.",
+      "web_refs": [
+        "turn362view0",
+        "turn363view0",
+        "turn363view1",
+        "turn364view0",
+        "turn365view0",
+        "turn365view1",
+        "turn366view0"
+      ],
+      "prior_version_corrections_retained": [
+        "5.10 good-event complement",
+        "5.25 current-to-FK domination inequality",
+        "5.25 denominator over endpoint box Lambda_M",
+        "5.23/5.26 inner and outer annulus labels",
+        "noncircular sufficiently many regular scales followed by larger outer cutoff",
+        "concentration L>=4C^2/epsilon^2"
+      ]
+    }
+  ],
+  "prior_complete_source_ledger": {
+    "local_path": "/workspace/scratch/721cd34a7607/batch14-source-input.json",
+    "bytes": 21322,
+    "sha256": "104125a1eed5ee9eb71730b78d64e484187db5709a12499b5bb25d1c75237705",
+    "git_blob_sha1": "eac34ce22616cc93ed92ff0c103e13f3bdac2359",
+    "lines": 336
+  },
+  "finite_lemma_source_ledger": {
+    "local_path": "/workspace/scratch/721cd34a7607/batch14-source-field-removal-input.json",
+    "bytes": 10647,
+    "sha256": "78deb11116d345084e665e0be38d93de2e6d0c0900c2fe6dcf4a59639afd8122",
+    "git_blob_sha1": "586d818e05724052d57bf4d172f3d92d27e1e387",
+    "lines": 155
+  },
+  "normalization_checks": [
+    "Ordinary projection of augmented xg law is the exact full odd list current marginal with original H_x.",
+    "Every ghost occurrence and repeated integer count is retained in its factorial.",
+    "Field removal uses alpha=G(x,v)M/C_xv and preserves both temporary inner count arrays before projection.",
+    "Vacuum and vg ghost decrements use M and H_v in their correct distinct denominators.",
+    "All annular moments belong to one finite law with its own normalizers, followed by pure-spin limits.",
+    "rho_N/g_R <= C R/N uses ordinary regular radii and native sliding in the correct direction.",
+    "Local law projection is distinct from original selected surplus-record transport.",
+    "Each chi-square orientation costs one density factor R^35; near repair/conditioning retains original H before normalization."
+  ],
+  "collaboration": {
+    "source": "Independently reconstructed the full radial author proof, authored the separate finite field-removal lemma and density theorem, and reviewed the separate regular-annulus proof.",
+    "root": "Proposed developmental field-removal fiber map and sharper boundary/direct-ghost count, and proved the new actual-critical abundance theorem.",
+    "radial": "Authored and froze the complete ghost-annulus proof, after disclosed development and independent checks.",
+    "amplitude": "Separate full author review and acceptance files exist; this is not a claim of independent discovery or an external certification."
+  },
+  "verification": {
+    "mathematical_executable": false,
+    "simulation": false,
+    "current_truncation": false,
+    "canonical_or_remote_mutation": false,
+    "other_units_read_only": true,
+    "AGENTS2_md_read": false
+  },
+  "unresolved_scope": "No full-sequence spin-field law, pure-power amplitude, persistent non-Gaussian witness, conformal covariance, or logarithmically integrable surviving far signed surplus primitive is inferred from local count TV."
+}

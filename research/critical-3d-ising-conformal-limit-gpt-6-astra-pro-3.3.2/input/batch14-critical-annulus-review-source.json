@@ -1,0 +1,96 @@
+{
+  "research_date": "2026-10-06",
+  "unit": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2",
+  "reviewer": "source_batch14",
+  "author": {
+    "local_path": "/workspace/scratch/721cd34a7607/batch14-root-critical-regular-annulus.md",
+    "bytes": 15002,
+    "sha256": "cfc149dbf679fddb4beddd288ccff9b5037184247a516ae1b5d0abaf12aa2fcd",
+    "git_blob_sha1": "7ee6c186ec468ffb1c251e761e7fa7c2b0374eba",
+    "lines": 259,
+    "read_scope": "Complete file, all 259 lines, RA1--RA16; independent reconstruction of each proof.",
+    "modified_by_reviewer": false,
+    "freeze_notice": "Root author communicated the exact bytes and hashes; no further changes planned."
+  },
+  "verdict": "Pass; no correction requested for the frozen author file.",
+  "own_sources": [
+    {
+      "local_path": "/workspace/scratch/721cd34a7607/ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-susceptibility-growth-adoption.md",
+      "bytes": 8468,
+      "sha256": "1bbadb9814e272441096295fc158815b0e71328d513f84c28a67d9243356c67a",
+      "git_blob_sha1": "22771a99697143861cf82558d14db4f56ecc305f",
+      "lines": 164,
+      "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-susceptibility-growth-adoption.md",
+      "pinned_commit": "9996b6f663059cc14f1e9d1d6adf0dee2839449c",
+      "matches_pinned_baseline": true,
+      "read_scope": "Complete reread. Actual-state susceptibility lower bound c R^(4/3), upper bound C R^2, all-ratio sliding inequality, critical and initial-scale quantifiers.",
+      "complete_read": true
+    },
+    {
+      "local_path": "/workspace/scratch/721cd34a7607/ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-gaussian-radius-memory.md",
+      "bytes": 15845,
+      "sha256": "5a566e48ef8fd42125888d1c0f37138bc8cbeacd87560dfef64cea8131591b6a",
+      "git_blob_sha1": "308e6f30e3721ef63d237bfa3fd3dba14705f4c9",
+      "lines": 298,
+      "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-gaussian-radius-memory.md",
+      "pinned_commit": "9996b6f663059cc14f1e9d1d6adf0dee2839449c",
+      "matches_pinned_baseline": true,
+      "read_scope": "Complete reread. Adopt only Section 3.1, the finite free positive quadratic-transverse transfer construction and the additive gradient; other reviewed radius-memory conclusions are not new inputs here.",
+      "complete_read": true
+    }
+  ],
+  "peer_crosscheck": {
+    "local_path": "/workspace/scratch/721cd34a7607/source-audit-batch9-concurrent/adaptive-spectral-regularity.md",
+    "bytes": 13741,
+    "sha256": "3c101f452617fae515af5e563d0fab9644ecd86e3ce06bf9c389274329fee60d",
+    "git_blob_sha1": "7680484a096691cdb42b0691ca1bca5cd16af385",
+    "lines": 313,
+    "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/adaptive-spectral-regularity.md",
+    "pinned_commit": "e31752d27c01e6aeeb1c8fe7573df25caf94681d",
+    "source_url": "https://github.com/ACACIA0047/ising-model/blob/e31752d27c01e6aeeb1c8fe7573df25caf94681d/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/adaptive-spectral-regularity.md",
+    "copy_provenance": "Existing exact read-only peer copy and manifest; hash independently checked. Same blob is listed in the later ebfb540 pair-local author note.",
+    "read_scope": "Lines 1--205 reread; complete adjustable additive-gradient Lemma 1, its MMS reflection and floor-buffer proof, integer interpolation, and beginning of bridge calculation. Only Lemma 1 is a cross-check here.",
+    "complete_read": false,
+    "modified_by_reviewer": false
+  },
+  "primary_sources": [
+    {
+      "url": "https://arxiv.org/html/1912.07973v4",
+      "read_scope": "Freshly reopened Proposition 5.3 (5.16)--(5.17); Theorem 5.6 statement and all displayed proof (5.24)--(5.35); complete gradient proof (5.47)--(5.50) and regular-scale Definition 5.11/Theorem 5.12 with full proof (5.52)--(5.55). Off-axis positivity and known printed ratio/normalization issues are resolved by the retained own native proofs, not silently adopted.",
+      "web_refs": [
+        "turn385view0",
+        "turn386view0",
+        "turn386view1",
+        "turn386view2",
+        "turn386view3",
+        "turn387view0",
+        "turn388view0"
+      ],
+      "complete_paper_read_claimed": false
+    },
+    {
+      "url": "https://arxiv.org/html/2406.15243v1",
+      "read_scope": "Definition 5.2 and Theorem 5.3: exact outer annular factor eight, Panis P1--P4 ordering, general theorem gamma > 2 and temperature/scale hypotheses. Adjacent displayed concentration setup was visible but is not an adopted proof in this review.",
+      "web_refs": [
+        "turn381view0",
+        "turn388view1"
+      ],
+      "complete_paper_read_claimed": false
+    }
+  ],
+  "review_artifact": {
+    "local_path": "/workspace/scratch/721cd34a7607/batch14-source-review-critical-regular-annulus.md",
+    "bytes": 15540,
+    "sha256": "a3804c398941646f01b258233f5e3c9536101936ce8fd8a8defe5c870e7312ab",
+    "git_blob_sha1": "1ed302d269cda665207b79037b6d3f034a669633",
+    "lines": 249
+  },
+  "collaboration": "Reviewer communicated developmental independent checks of the block count, endpoint loss, two-case P2 path, all-exterior P4, and annular denominator. Root wrote and froze the complete author manuscript; this review was then written against the exact frozen bytes.",
+  "verification": {
+    "mathematical_method": "Author-level reconstruction of all proof steps; no simulation, finite-current truncation, numerical beta_c, or executable mathematical test.",
+    "file_verification_only": "uv run Python computes byte counts, SHA-256 and Git-blob SHA-1 and checks available pinned baseline fingerprints.",
+    "canonical_or_remote_mutation": false,
+    "other_units_read_only": true,
+    "AGENTS2_md_read": false
+  }
+}

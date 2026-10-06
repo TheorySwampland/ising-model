@@ -1,0 +1,100 @@
+{
+  "research_date": "2026-10-06",
+  "batch": 14,
+  "reviewer": "amplitude_batch14",
+  "repository": "ACACIA0047/ising-model",
+  "field_removal": {
+    "initial_complete_read": {
+      "local_path": "/workspace/scratch/721cd34a7607/batch14-source-field-removal-pre-review.md",
+      "bytes": 29137,
+      "sha256": "6870b3cd3935af53dc77b40e3c2f630dd099421a35b3aebeb91d67480b2847a9",
+      "git_blob": "d40083883cd0e41ed577e8314e164ac1eb603b7d"
+    },
+    "final_accepted": {
+      "local_path": "/workspace/scratch/721cd34a7607/batch14-source-field-removal-lemma.md",
+      "bytes": 30505,
+      "sha256": "bee16280f089ad2395d06518d77b7119842e04771d1dddc04116b15e8acf1b48",
+      "git_blob": "6bfce97d4d257e23b9b96f55e5ef5f0c5b0c43aa"
+    },
+    "review": {
+      "local_path": "/workspace/scratch/721cd34a7607/batch14-amplitude-review-field-removal.md",
+      "bytes": 8438,
+      "sha256": "727091d2e78a0de2ccbccb3f84d53bb2e4aec920cf31f6bd69e72ac01c374869",
+      "git_blob": "8cd7facf19238149f388f8dcfe31cdeb4c6c4c53"
+    },
+    "read_scope": "Entire initial manuscript FR1-FR38 and all sections read and independently reconstructed; entire two-insertion final diff and both added paragraphs read; native application reread. No separate full final reread is claimed.",
+    "final_insertions": [
+      {
+        "old_line_position_zero_based": 362,
+        "new_line_start_zero_based": 362,
+        "inserted_text": "For the actual infinite-law hitting probability in (FR37)--(FR38), one further passage is required. The ordered-list construction also retains each ghost count as the number of occurrences at its endpoint. Thus every event specifying a finite ordinary/ghost path is a finite-edge cylinder and passes through the same successive volume and source limits. The event that \\(C_v\\) meets the finite set \\(S\\) is the increasing union of finite collections of such path cylinders: the augmented graph is countable and every connection is witnessed by a finite path. For each fixed finite collection, its limiting probability is bounded by the iterated lower limit of the corresponding finite-graph upper bounds from (FR27). Their spin coefficients have the limits just described. Taking the increasing union afterwards proves the upper bound for the infinite hitting event. This argument asserts no convergence of the unrestricted global connectivity-event probabilities and requires no finiteness of the ghost component.\n\n",
+        "read_scope": "Complete inserted text and surrounding section read."
+      },
+      {
+        "old_line_position_zero_based": 471,
+        "new_line_start_zero_based": 473,
+        "inserted_text": "\nFinal limit clarification after the root's complete independent read: Section 7 now gives the finite-path-cylinder exhaustion needed for the infinite-law hitting bound in (FR37)--(FR38), in addition to the ordinary local TV passage. It does not assume convergence of global connectivity events; the finite estimates and their constants are unchanged.\n",
+        "read_scope": "Complete inserted text and surrounding section read."
+      }
+    ],
+    "exact_reversal_verified": true,
+    "author_source_ledger": {
+      "local_path": "/workspace/scratch/721cd34a7607/batch14-source-field-removal-input.json",
+      "bytes": 10647,
+      "sha256": "78deb11116d345084e665e0be38d93de2e6d0c0900c2fe6dcf4a59639afd8122",
+      "git_blob": "586d818e05724052d57bf4d172f3d92d27e1e387"
+    },
+    "author_ledger_read_scope": "Identity and relevant source-scope entries inspected; not treated as a substitute for reading proofs.",
+    "verdict": "PASS"
+  },
+  "batch_scope": {
+    "accepted": {
+      "local_path": "/workspace/scratch/721cd34a7607/batch14-root-fourteenth-batch-scope.md",
+      "bytes": 22818,
+      "sha256": "964486d35035d6b3a5ef6a4f23ac73af9edac4ff869934bc548f127eddfb49ea",
+      "git_blob": "4b6064b08bc13f626f17a5a993843c8d32471e84"
+    },
+    "preserved_accepted_snapshot": {
+      "local_path": "/workspace/scratch/721cd34a7607/batch14-amplitude-scope-reviewed-snapshot.md",
+      "bytes": 22818,
+      "sha256": "964486d35035d6b3a5ef6a4f23ac73af9edac4ff869934bc548f127eddfb49ea",
+      "git_blob": "4b6064b08bc13f626f17a5a993843c8d32471e84"
+    },
+    "review": {
+      "local_path": "/workspace/scratch/721cd34a7607/batch14-amplitude-review-batch-scope.md",
+      "bytes": 7766,
+      "sha256": "53492d74a478d60efd4bebb26ee8829a2867b8a695fe4df5eaefacd063890f40",
+      "git_blob": "034227f08da3ab0d4f667905bdd1c32fdb6e6edc"
+    },
+    "read_scope": "Entire report Sections 1-9 and BS1-BS12 read; two wording corrections then read back; the displayed theorem ranges, normalizers and primitives reread. Bounded report audit, not another complete proof review.",
+    "corrections": [
+      "Section 5: exact exterior-source numerator and original full-source normalizer, not source-widening variance.",
+      "Section 9: coefficient two belongs to reciprocal-exponent RE26 and RE27; addition sign belongs before the fixed-head term in tail-envelope RE29."
+    ],
+    "pin_flux_scope": "No new independent full reconstruction of the late pin-flux proof. Its dedicated source adoption audit is the mathematical review; this report keeps its scope separate from the actual source-width radial derivative.",
+    "later_provenance_scope": "Newer checkpoint and overlap/deficit review additions are not included in this accepted snapshot.",
+    "verdict": "PASS within the stated reporting scope"
+  },
+  "ghost_final_review": {
+    "author": {
+      "local_path": "/workspace/scratch/721cd34a7607/batch14-radial-full-taylor-ghost-annulus.md",
+      "bytes": 31643,
+      "sha256": "7b0e40ce9561df4168075d549b761946c7ead4f3262156ac1582c37eadf72217",
+      "git_blob": "d02d5b5abec6b9375b5cccd32f6aedd81e8acf3b"
+    },
+    "review": {
+      "local_path": "/workspace/scratch/721cd34a7607/batch14-amplitude-review-ghost-annulus.md",
+      "bytes": 34140,
+      "sha256": "7a0dcd1a081c9b2bf5276b99c52604e49c737097ddd60adfcf4bd87f496f9526",
+      "git_blob": "77d63c0d0eaa1a32406e2bea3c354552e4be6cc9"
+    },
+    "review_source_ledger": {
+      "local_path": "/workspace/scratch/721cd34a7607/batch14-amplitude-ghost-review-sources.json",
+      "bytes": 23365,
+      "sha256": "7486c268be1c2d7589bf9697ca0df1bb1aff388d22fdd930a9b5e64249d0566f",
+      "git_blob": "6826dfc71454d93d73f1d5c8eb9d6a1595316901"
+    },
+    "verdict": "PASS"
+  },
+  "execution_scope": "Source bytes, SHA-256, Git object hashes and exact text-reversal metadata only. No mathematical executable, simulation or current truncation. All other units remained read only."
+}

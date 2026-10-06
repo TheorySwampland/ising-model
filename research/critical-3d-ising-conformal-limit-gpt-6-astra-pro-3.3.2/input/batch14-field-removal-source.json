@@ -1,0 +1,155 @@
+{
+  "research_date": "2026-10-06",
+  "unit": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2",
+  "author_and_independent_auditor": "source_batch14",
+  "main": {
+    "local_path": "/workspace/scratch/721cd34a7607/batch14-source-field-removal-lemma.md",
+    "bytes": 30505,
+    "sha256": "bee16280f089ad2395d06518d77b7119842e04771d1dddc04116b15e8acf1b48",
+    "git_blob_sha1": "6bfce97d4d257e23b9b96f55e5ef5f0c5b0c43aa",
+    "lines": 475
+  },
+  "initial_complete_proof": {
+    "local_path": "/workspace/scratch/721cd34a7607/batch14-source-field-removal-pre-review.md",
+    "bytes": 29137,
+    "sha256": "6870b3cd3935af53dc77b40e3c2f630dd099421a35b3aebeb91d67480b2847a9",
+    "git_blob_sha1": "d40083883cd0e41ed577e8314e164ac1eb603b7d",
+    "lines": 471
+  },
+  "final_revision": "After root read FR1--FR38 completely, Section 7 was supplemented with the finite-path-cylinder passage for the actual infinite-law hitting probabilities in FR37--FR38. All finite estimates and constants are unchanged. The initial frozen bytes are retained exactly as a separate file.",
+  "source_scope": "A full self-contained finite strand proof of local field removal, plus exact even-Taylor occupation and exterior ghost-source decrement. Native limiting estimates adopted only with the recorded fixed normalization and proof scopes.",
+  "own_sources": [
+    {
+      "local_path": "/workspace/scratch/721cd34a7607/ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/full-taylor-local-current-limit.md",
+      "bytes": 23470,
+      "sha256": "22a0bf5372e1d7fbfb4003f0c7d75ceb2a1554f02bdbc61434291fc6373a349a",
+      "git_blob_sha1": "4df75189d3c1f3ebea6ffb2520d8ae84b747236a",
+      "lines": 405,
+      "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/full-taylor-local-current-limit.md",
+      "pinned_commit": "9996b6f663059cc14f1e9d1d6adf0dee2839449c",
+      "matches_pinned_baseline": true,
+      "complete_read": true,
+      "read_scope": "Complete TC1--TC27 and every section; reread in this field-removal derivation.",
+      "adopted_use": "Exact even/odd complete ordered Taylor laws, all occurrence parity, native Gaussian estimates, TC18--TC20 switching and occupation, TC22 boundary accounting, TC27 full count passage."
+    },
+    {
+      "local_path": "/workspace/scratch/721cd34a7607/ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/positive-tilt-source-multiplicity.md",
+      "bytes": 27373,
+      "sha256": "a3cca94383093eebf8fc0308091cedce42eeac18183f5f65251fa8bc97e9c6e9",
+      "git_blob_sha1": "61db9d730820f9b51ea61623ea0a2c796170acb7",
+      "lines": 485,
+      "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/positive-tilt-source-multiplicity.md",
+      "pinned_commit": "9996b6f663059cc14f1e9d1d6adf0dee2839449c",
+      "matches_pinned_baseline": true,
+      "complete_read": false,
+      "read_scope": "Lines 350--475, including fixed-scale summable-source passage and complete PT26--PT29a Gaussian shell, plateau, square-completion and all-site Fourier proof; adjacent section start read only.",
+      "adopted_use": "Proof of Gaussian V_N comparison and uniform all-lattice convolution. No adoption of an unread global radial cancellation."
+    },
+    {
+      "local_path": "/workspace/scratch/721cd34a7607/ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/positive-tilt-radial-response.md",
+      "bytes": 17777,
+      "sha256": "7f5a2ce0adb48f494f54029041d953a6543ada18e83450c858d74adcce36832c",
+      "git_blob_sha1": "b86671f0a7d0681870606e3a19af40c890f6781e",
+      "lines": 318,
+      "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/positive-tilt-radial-response.md",
+      "pinned_commit": "9996b6f663059cc14f1e9d1d6adf0dee2839449c",
+      "matches_pinned_baseline": true,
+      "complete_read": false,
+      "read_scope": "Lines 1--175 freshly reread; definitions, exact positive-field discussion, Gaussian profile construction PR9--PR13 and Theorem 1.",
+      "adopted_use": "Only the elementary macro-root lower bound PR10 and prescribed summable-field convention are inputs here. FR12 is proved independently by pairing and does not import DSS covariance domination."
+    },
+    {
+      "local_path": "/workspace/scratch/721cd34a7607/ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-susceptibility-growth-adoption.md",
+      "bytes": 8468,
+      "sha256": "1bbadb9814e272441096295fc158815b0e71328d513f84c28a67d9243356c67a",
+      "git_blob_sha1": "22771a99697143861cf82558d14db4f56ecc305f",
+      "lines": 164,
+      "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-susceptibility-growth-adoption.md",
+      "pinned_commit": "9996b6f663059cc14f1e9d1d6adf0dee2839449c",
+      "matches_pinned_baseline": true,
+      "complete_read": true,
+      "read_scope": "Complete reread in this batch, including critical state and all-ratio scalar normalization.",
+      "adopted_use": "Native chi_N >= c N^(4/3), hence chi_N >= cN, chi_N <= C N^2 and uniform sliding input; no assumed regular variation."
+    }
+  ],
+  "ordinary_regular_annulus_input": {
+    "local_path": "/workspace/scratch/721cd34a7607/batch14-root-critical-regular-annulus.md",
+    "bytes": 15002,
+    "sha256": "cfc149dbf679fddb4beddd288ccff9b5037184247a516ae1b5d0abaf12aa2fcd",
+    "git_blob_sha1": "7ee6c186ec468ffb1c251e761e7fa7c2b0374eba",
+    "lines": 259,
+    "read_scope": "Complete RA1--RA16, all 259 lines; independently reviewed in a separate frozen audit.",
+    "use": "Only ordinary regular-radius P1 and annular cancellation rho_N/g_R <= C_gamma R/N in FR34--FR35. Finite FR4 does not depend on this input.",
+    "modified_by_reviewer": false
+  },
+  "ordinary_regular_annulus_review": {
+    "local_path": "/workspace/scratch/721cd34a7607/batch14-source-review-critical-regular-annulus.md",
+    "bytes": 15540,
+    "sha256": "a3804c398941646f01b258233f5e3c9536101936ce8fd8a8defe5c870e7312ab",
+    "git_blob_sha1": "1ed302d269cda665207b79037b6d3f034a669633",
+    "lines": 249,
+    "role": "Separate complete independent review, display-only correction included; author bytes unchanged."
+  },
+  "primary_background": [
+    {
+      "url": "https://arxiv.org/html/1912.07973v4",
+      "read_scope": "Finite current and prescribed critical-source passage retained from the complete source audit earlier in this branch; Sections 5 spectral/sliding details were freshly reread for the separate regular-annulus audit. The field-removal proof itself reconstructs its finite pair flip and does not assert a new infinite ghost switching theorem.",
+      "complete_paper_read_claimed": false
+    },
+    {
+      "url": "https://www.unige.ch/~duminil/publi/2018universality_pfaffian.pdf",
+      "web_refs": [
+        "turn360view1",
+        "turn361view1"
+      ],
+      "read_scope": "Earlier in the same branch: full Appendix A proof (A.4)--(A.6), PDF page indices 47--49, with graph-domain assumptions. Mentioned as finite-current background only; FR6 and FR15--FR17 include their own full weighted bijections.",
+      "complete_paper_read_claimed": false
+    },
+    {
+      "url": "https://arxiv.org/html/2406.15243v1",
+      "web_refs": [
+        "turn362view0",
+        "turn363view0",
+        "turn363view1",
+        "turn364view0",
+        "turn365view0",
+        "turn365view1",
+        "turn366view0"
+      ],
+      "read_scope": "Earlier full source audit: Theorem 2.4, Theorem 3.1 and construction, complete Section 5 with retained version repairs. The finite field-removal lemma does not use a quantitative or qualitative joint-mixing modulus. This background supplies the already prescribed finite-source critical current setting through the own TC proof.",
+      "complete_paper_read_claimed": false
+    }
+  ],
+  "normalization_checks": [
+    "Z0^h=M Z0, Z_xv^h=C_xv Z0, Z_yg^h=H_y Z0; no extra spin-cardinality factor.",
+    "Temporary product raw ratio alpha=G(x,v) M/C_xv <= 1, with original pair normalizer retained.",
+    "Ordered two-index pairing m(m-1)/m! leaves (m-2)! and yields z^2 ell_x ell_v M.",
+    "Complete even ghost list retains all integer counts, repeated positions and m=0; one-index identity leaves exact H_y/M.",
+    "Vacuum decrement E n_gy=z f_y H_y/M; exterior pair decrement E n_gy=z f_y M G_h(v,y)/H_v.",
+    "Common submeasure preserves both temporary local count arrays; discard changed auxiliary, then tensor common observed ordinary vacuum."
+  ],
+  "limit_order": [
+    "Prove finite graph identities for a finite nonnegative source.",
+    "Fix N, z, marks, observation window and full critical coefficient b_N; choose source cutoff f_N 1_Lambda_D.",
+    "Exhaust ordinary free volume holding that finite source cutoff fixed.",
+    "Remove the source cutoff in ell^1 with the same b_N; normalized list masses converge with exact positive denominators.",
+    "For an infinite hitting event, first pass each finite collection of ordinary/ghost path cylinders through both limits, retain the iterated lower limit of the finite upper bounds, and then take the increasing path union.",
+    "Only then vary N, marks and window sizes in complete critical-source inequalities."
+  ],
+  "collaboration": {
+    "root": "Proposed the all-ghost-strand Eulerian fiber map and raw alpha; checked normalizer and annular denominator; requested independent complete proof.",
+    "radial_batch14": "Independently reconstructed ghost-annulus application and boundary/direct-entry improvement, with both decrement identities; developing separate full Taylor local-law theorem.",
+    "source_batch14": "Independently reconstructed and wrote every finite identity and strand switch here; sharpened dependency boundary and declared source/volume limit order; reviewed ordinary regular annulus input completely.",
+    "amplitude_batch14": "Independent final-file review requested after this freeze; verdict will be recorded separately."
+  },
+  "verification": {
+    "mathematical_executable": false,
+    "finite_current_truncation": false,
+    "simulation": false,
+    "file_verification_only": "uv run Python hashes, line and byte counts, and exact baseline comparisons.",
+    "canonical_or_remote_mutation": false,
+    "other_units_read_only": true,
+    "AGENTS2_md_read": false
+  },
+  "research_boundary": "Local complete integer count comparison, not source-record convergence, signed radial logarithmic integrability, pure-power amplitude convergence, a full-sequence field law or a persistent non-Gaussian anchor."
+}
