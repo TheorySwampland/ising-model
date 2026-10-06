@@ -1,6 +1,6 @@
 # One macroscopic readout: unrestricted Lee--Yang prediction is cubic to leading order
 
-Research date: 2026-10-05. Read starting remote main: `13dd076454dc9e519a0391ea51cf6e96500388d8`. Original obligation investigated: O3. This is a bounded calibration of a proposed response mechanism, not a positive critical fourth-defect theorem. Only the pro unit is writable; the predecessor is read-only. The preceding cubic spatial evidence is retained and its pending front overlay is reconciled separately.
+Research date: 2026-10-05. Original obligation investigated: O3. This is a bounded calibration of a proposed response mechanism, not a positive critical fourth-defect theorem.
 
 Unrestricted prediction of ONE variance-normalized positive Ising smear from a Gaussian-noise readout has a universal small-fourth-defect asymptotic. At any fixed compact interval of positive finite signal-to-noise ratios, its advantage over the best linear estimator is `(2/3) s^3/(1+s)^5 delta^2 + O(delta^3)`. Its best cubic estimator captures this to an absolute error `O(delta^3)`, even though the posterior ranges over all measurable functions. The constants are uniform over source supports, coupling graphs and Lee--Yang laws. No i.i.d. decomposition of the Ising source is assumed.
 

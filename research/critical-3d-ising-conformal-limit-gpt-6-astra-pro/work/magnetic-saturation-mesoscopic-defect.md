@@ -1,6 +1,6 @@
 # Magnetic saturation forces a mesoscopically separated fourth defect
 
-Research date: 2026-10-04. Starting main: `d5b6dd624e1318a198d956be065c033e3c2d8382`. Original obligation: O3, non-Gaussianity of the specified critical scaling limit. Only the continuation unit is writable. This note proves a scale-dependent lower bound in the ACTUAL critical infinite-volume free state, not a positive lower bound uniform in source scale. It does not close O3 or any other complete original obligation.
+Research date: 2026-10-04. Original obligation: O3, non-Gaussianity of the specified critical scaling limit. This note proves a scale-dependent lower bound in the ACTUAL critical infinite-volume free state, not a positive lower bound uniform in source scale. It does not close O3 or any other complete original obligation.
 
 For any fixed nonzero nonnegative smooth compact source f, the main conclusion is
 

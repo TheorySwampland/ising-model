@@ -1,6 +1,6 @@
 # A diffuse fixed-coupling tree source with vanishing all-bond efficiency
 
-Research date: 2026-10-04. Initial remote baseline: `13fb0448ffbdd40e7627c33f506bc4b407d79aae`. This tests the missing local-energy premise in the sparse-bond criterion, not the critical cubic Ising conjecture. The example uses connected finite free trees, maximum degree THREE, one fixed finite coupling, and increasingly diffuse sources. It has a divergent overlap norm and a nondegenerate source/bubble ratio, yet its efficiency tends to zero even when EVERY original bond is selected with the same amplitude. Its source limit is explicitly non-Gaussian, so small bond efficiency is not itself a Gaussianity criterion.
+Research date: 2026-10-04. This tests the missing local-energy premise in the sparse-bond criterion, not the critical cubic Ising conjecture. The example uses connected finite free trees, maximum degree THREE, one fixed finite coupling, and increasingly diffuse sources. It has a divergent overlap norm and a nondegenerate source/bubble ratio, yet its efficiency tends to zero even when EVERY original bond is selected with the same amplitude. Its source limit is explicitly non-Gaussian, so small bond efficiency is not itself a Gaussianity criterion.
 
 ## 1. Exact tree and source
 

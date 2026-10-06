@@ -1,6 +1,6 @@
 # A partition-dilation criterion and a coefficient-one comparison on balanced squares
 
-Written 2026-10-03, continuing the remote baseline `1f3623bf2f4f1a35261f6f425238d31994354384`. This note proves an arbitrary-prior information comparison without a cycle-conditioning penalty for a specified cyclic family. It does not prove the remaining weighted information estimate or any of the critical three-dimensional continuum-limit clauses.
+Written 2026-10-03. This note proves an arbitrary-prior information comparison without a cycle-conditioning penalty for a specified cyclic family. It does not prove the remaining weighted information estimate or any of the critical three-dimensional continuum-limit clauses.
 
 ## 1. Experiments and the distinction between two and three moments
 

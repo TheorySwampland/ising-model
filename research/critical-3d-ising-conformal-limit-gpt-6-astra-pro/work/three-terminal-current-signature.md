@@ -1,6 +1,6 @@
 # Three-terminal current data: exact exterior gluing and the missing connectivity parameter
 
-Research date: 2026-10-05. Read remote baseline: `10df197ed559d2a7c23c64a5cc2e402040092e0e`. Original obligation investigated: O3, through the multiple-terminal boundary problem left by the articulation calculation. Only the existing pro unit is writable. No original CFT obligation is discharged.
+Research date: 2026-10-05. Original obligation investigated: O3, through the multiple-terminal boundary problem left by the articulation calculation. No original CFT obligation is discharged.
 
 This note identifies the first boundary information missing from an exact spin-marginal reduction. For a source-free block with two terminals, its normalized two-current parity/connectivity signature is completely determined by one spin correlation, on an arbitrary graph with loops. For three terminals the complete signature is determined by the three spin correlations and ONE additional parameter: the probability that three terminals belong to a single component of two sourceless currents. The additional parameter is necessary, not just a choice of parametrization. A star and a triangle can have exactly the same boundary spin law and different values of that parameter, hence different projected marked-current laws.
 

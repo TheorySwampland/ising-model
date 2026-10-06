@@ -1,6 +1,8 @@
 # Raw fourth-defect monotonicity and uniform control over deleted domains
 
-Research date: 2026-10-03. Baseline: `98ac873d746a4b9b18b0989b136fe457ee948daf`. This batch adds an identified, published input that previous continuation arguments deliberately did not invoke: Camia--Jiang--Newman's monotonicity theorem for zero-field ferromagnetic Ursell functions. The theorem is attributed, not presented as a new discovery. It makes the previous square-root fourth-defect propagation unnecessary for genuine zero-field induced-graph deletion. The resulting many-deletion estimates are developed in `many-source-deletions.md`.
+**Source qualification.** The conclusions here that import CJN coupling monotonicity (7) are conditional on an unresolved proof input; (7) itself is not refuted. Exact one-edge Gibbs reweighting and the algebraic D4(V) parabola remain valid; their monotone lower/square-budget conclusion needs the disputed input. See the [source reassessment](reassessment-2026-10-04.md) and [current registry](../input/research-plan.json) (`RAW_MONOTONICITY`).
+
+Research date: 2026-10-03. This batch adds an identified, published input that previous continuation arguments deliberately did not invoke: Camia--Jiang--Newman's monotonicity theorem for zero-field ferromagnetic Ursell functions. The theorem is attributed, not presented as a new discovery. It makes the previous square-root fourth-defect propagation unnecessary for genuine zero-field induced-graph deletion. The resulting many-deletion estimates are developed in `many-source-deletions.md`.
 
 ## 1. Precisely the external theorem being used
 

@@ -1,6 +1,6 @@
 # Dilute bulk spin observations: full posterior transfer on a Gaussian branch
 
-Research date: 2026-10-04. Starting remote main: `b215e1914a2d429739dac8ee213d97b37c4ce7b1`. Original obligation: O3. The predecessor remains read-only. This batch changes from deterministic magnetic perturbations to the complete record of independently sampled, actually observed spins. It proves an information-transfer implication under explicit covariance and small-defect hypotheses; it does not prove those hypotheses on a new critical sequence or a positive limiting fourth defect.
+Research date: 2026-10-04. Original obligation: O3. This batch changes from deterministic magnetic perturbations to the complete record of independently sampled, actually observed spins. It proves an information-transfer implication under explicit covariance and small-defect hypotheses; it does not prove those hypotheses on a new critical sequence or a positive limiting fourth defect.
 
 The distinction from a fixed list of noisy averages is essential. The conditional expectation below uses the entire random mask and every spin observed in that mask. An all-degree likelihood estimate, followed by control of its denominator, is what permits the information limit. No fixed-degree approximation is asserted to be sufficient without that estimate.
 

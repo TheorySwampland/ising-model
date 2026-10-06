@@ -1,6 +1,6 @@
 # Overlap conditioning at criticality: a finite boundary estimate and exact saturation
 
-Research date: 2026-10-06. Starting live main: `4719eb8ed87f5b659ff64879ea0dd9954db40641`. Original obligation investigated: O3. Only the existing pro unit is writable; the predecessor and historical mathematical bodies are preserved. The preceding adaptive-overlap batch is restored separately. No original CFT obligation is completed.
+Research date: 2026-10-06. Original obligation investigated: O3. The preceding adaptive-overlap batch is restored separately. No original CFT obligation is completed.
 
 The preceding [adaptive certificate](adaptive-overlap-defect-certificates.md) transfers every FINITE observation tree to the critical free state but deliberately leaves infinite-volume saturation unproved. This note closes that specific gap. A finite comparison bounds the escape of the two colored FK clusters by the ORIGINAL-temperature plus-boundary magnetization. It yields averaged local conditional-law control, identifies the full-overlap disintegration as the product of the two free induced-domain states, and makes the positive revelation series exactly equal to the original fourth defect. The error estimate keeps the original source variance. It supplies neither a critical response lower bound nor a quantitative decay rate uniform in growing source scale.
 
@@ -235,4 +235,4 @@ Primary sources:
 * M. Aizenman, H. Duminil-Copin and V. Sidoravicius, *Random Currents and Continuity of Ising Model's Spontaneous Magnetization*, arXiv:1311.1937v3, Corollary 1.5 and Appendix B, https://arxiv.org/html/1311.1937v3. Only critical zero plus magnetization and its finite-boundary limit are imported.
 * D. van Engelenburg, L. Heeney and M. Lis, *Double cluster swapping for spin models: Pfaffian relations and sharpness*, arXiv:2609.01362v1, Sections 3.2--3.5, https://arxiv.org/html/2609.01362v1. Context for the two-color Ginibre/FK representation and attribution of its existing Ising FKG input. That paper's Section 3.5 alone is NOT used as a theorem asserting (14) or (15).
 
-Original O1--O5 remain open. The specific critical full-overlap disintegration and fixed-source saturation gap is closed, without proving a non-Gaussian scaling limit, a pure-power amplitude, full-limit uniqueness or special conformal covariance. Other pending research packages and canonical-front reconciliation remain separate.
+Original O1--O5 remain open. The specific critical full-overlap disintegration and fixed-source saturation gap is closed, without proving a non-Gaussian scaling limit, a pure-power amplitude, full-limit uniqueness or special conformal covariance.

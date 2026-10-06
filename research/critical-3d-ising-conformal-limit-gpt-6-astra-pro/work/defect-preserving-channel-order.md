@@ -1,6 +1,6 @@
 # Direct channel order for the fourth-defect information contrast
 
-Research date: 2026-10-03. Read baseline: `1a30029050db5831c5200b34fb7ec8aedd4dd3f2`. The common-posterior Bochner identity leaves an unresolved covariance/gradient form. This note takes a complementary route: retain the difference of odd and even source information instead of bounding the two separately. Conditional FKG gives a sign for its local gain, so scalar channel comparisons can be applied to the DIFFERENCE itself. An integrated-in-strength comparison then avoids an assumed continuity modulus for growing-volume information curves. No critical non-Gaussian limit is proved here.
+Research date: 2026-10-03. The common-posterior Bochner identity leaves an unresolved covariance/gradient form. This note takes a complementary route: retain the difference of odd and even source information instead of bounding the two separately. Conditional FKG gives a sign for its local gain, so scalar channel comparisons can be applied to the DIFFERENCE itself. An integrated-in-strength comparison then avoids an assumed continuity modulus for growing-volume information curves. No critical non-Gaussian limit is proved here.
 
 ## 1. The source contrast and its exact range
 
@@ -282,4 +282,4 @@ The standalone checker separately computes original spin/replica moments, comple
 
 The common-posterior operator problem remains available. This note does not bound its critical gradient-weighted covariance term. It instead proves that a direct positive contrast or area estimate can be transferred between complete Gaussian and binary experiments without first bounding even source information or postulating continuity of an information curve. The relevant positive-area bound, full field existence/uniqueness, pure-power normalization and special conformal covariance all remain unresolved in this unit.
 
-Evidence is a written proof, self-review and reproducible exact local checks; no independent-agent, proof-assistant or literature-wide novelty claim is made. Only the continuation unit is modified.
+Evidence is a written proof, self-review and reproducible exact local checks; no independent-agent, proof-assistant or literature-wide novelty claim is made.

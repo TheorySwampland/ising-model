@@ -1,6 +1,6 @@
 # Optimal positive cut allocation, exact first order, and conditional tail control
 
-Research date: 2026-10-04. Read baseline: `8f945715910d29656dbd33a5b10218582fdba9b7`. The harmonic-cut expansion is one instance of a more general cut-allocation identity. The new version permits a rule based on the reconstructed CONNECTED support. Choosing only minimum cuts maximizes every finite-order truncation simultaneously. Its first term has an explicit bridge-tree formula without voltage or access-resistance loss. It remains a finite comparator; a critical positive lower expectation is not established.
+Research date: 2026-10-04. The harmonic-cut expansion is one instance of a more general cut-allocation identity. The new version permits a rule based on the reconstructed CONNECTED support. Choosing only minimum cuts maximizes every finite-order truncation simultaneously. Its first term has an explicit bridge-tree formula without voltage or access-resistance loss. It remains a finite comparator; a critical positive lower expectation is not established.
 
 ## 1. A general cut rule and its surgery convention
 

@@ -1,6 +1,6 @@
 # Minimum-cut contact limits and a physical obstruction to a stronger source benchmark
 
-Research date: 2026-10-06. Starting live main: `fa162440a5adfce78f26609ab32077e455b594c7`. Original obligation investigated: O3. Only the existing pro unit is writable. All five original CFT obligations remain open.
+Research date: 2026-10-06. Original obligation investigated: O3. All five original CFT obligations remain open.
 
 This note derives the low-temperature limit of the separation-conditioned two-port contact parameter on any fixed finite connected ferromagnetic graph. The answer is an inclusion statistic of the graph's minimum terminal cuts. It then disproves the stronger candidate `F(w) >= sum_i w_i (Gw)_i^3` using a uniform six-cycle, a nearest-neighbor cubic-lattice subgraph of maximum degree two. The ordinary factor-two comparison remains valid on the example. No counterexample to physical edge monotonicity or to the prescribed critical Ising CFT statement is obtained.
 

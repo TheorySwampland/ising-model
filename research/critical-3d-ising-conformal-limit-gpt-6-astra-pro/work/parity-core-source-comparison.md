@@ -1,6 +1,6 @@
 # Source-pairing symmetry: odd cores already carry at least two thirds of the physical defect
 
-Research date: 2026-10-04. Read baseline: `8f945715910d29656dbd33a5b10218582fdba9b7`. This returns to the four source labels before optimizing the previous optional-edge contact expansion. It proves a finite-graph comparison between physical meeting and meeting in the UNION of the two odd-edge subgraphs. It does not give a positive critical meeting estimate. The estimate concerns a single nonnegative source, or the explicitly symmetrized three fixed-label channels; it is false for an arbitrary one of those channels by itself.
+Research date: 2026-10-04. This returns to the four source labels before optimizing the previous optional-edge contact expansion. It proves a finite-graph comparison between physical meeting and meeting in the UNION of the two odd-edge subgraphs. It does not give a positive critical meeting estimate. The estimate concerns a single nonnegative source, or the explicitly symmetrized three fixed-label channels; it is false for an arbitrary one of those channels by itself.
 
 ## 1. Measures and the theorem
 

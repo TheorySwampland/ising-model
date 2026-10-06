@@ -19,4 +19,4 @@ The checker reconstructs the signed thermal score from direct spins, integrates 
 
 The new final report is rerun and byte-compared. The previous sparse-bond checker is also reproduced from its delivered files. Its stdout has one extra final newline; its report-file output is exactly the saved report. No theorem or test tolerance was weakened to obtain a match. Other historic suites and the concurrent parity-core proof are not claimed independently reverified.
 
-GitHub capabilities were rediscovered and fresh main was read. The active tools did not expose cache deletion or write actions, and git transport failed DNS resolution. Exact local commits preserve current remote trees and add only continuation-unit files. They are not reported as pushed. The original non-Gaussian, pure-power, unique conformal-limit target remains unresolved.
+The original non-Gaussian, pure-power, unique conformal-limit target remains unresolved.

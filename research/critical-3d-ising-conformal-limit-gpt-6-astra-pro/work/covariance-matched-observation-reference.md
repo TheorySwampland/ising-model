@@ -1,6 +1,6 @@
 # Covariance-matched observation reference: a quartic budget and a sharp ultraviolet calibration
 
-Research date: 2026-10-05. Read remote main: `4cffd84ce257e7b52c2e602d66e2faf26842be87`. Original obligation investigated: O3. The predecessor is read-only. No original obligation is completed.
+Research date: 2026-10-05. Original obligation investigated: O3. No original obligation is completed.
 
 The direct same-source current comparison A <= 2 delta was attempted again, without a proof or a certified counterexample. Source optimization on 256 small graph instances, and separate one-edge interpolation experiments, were exploratory floating computations only. Their failure to find a counterexample is not registered as a mathematical result. In particular no positive critical response is extracted from them.
 

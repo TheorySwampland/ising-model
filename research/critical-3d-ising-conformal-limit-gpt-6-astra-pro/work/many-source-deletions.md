@@ -1,6 +1,8 @@
 # Many sequential source deletions with a linear physical loss budget
 
-Research date: 2026-10-03. Baseline: `98ac873d746a4b9b18b0989b136fe457ee948daf`. The companion `ursell-monotonicity-domain-control.md` identifies and applies Camia--Jiang--Newman's published Ursell monotonicity theorem. Its essential consequence here is D_4(A)<=D_4(H) for every zero-field induced remainder, with the same surviving nonnegative source weights. That allows an arbitrary number of deletions, instead of compounding square-root continuity estimates.
+**Source qualification.** The conclusions here that import CJN coupling monotonicity (7) are conditional on an unresolved proof input; (7) itself is not refuted. Single-cluster deletion identities and earlier nonmonotone continuity estimates are not refuted. See the [source reassessment](reassessment-2026-10-04.md) and [current registry](../input/research-plan.json) (`DELETION_LINEAR`).
+
+Research date: 2026-10-03. The companion `ursell-monotonicity-domain-control.md` identifies and applies Camia--Jiang--Newman's published Ursell monotonicity theorem. Its essential consequence here is D_4(A)<=D_4(H) for every zero-field induced remainder, with the same surviving nonnegative source weights. That allows an arbitrary number of deletions, instead of compounding square-root continuity estimates.
 
 ## 1. Fixed normalization and the source law
 

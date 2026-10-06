@@ -1,6 +1,6 @@
 # Susceptibility-controlled transport of the complete Gaussian observation law
 
-Research date: 2026-10-05. Remote baseline: `a4c37a67507c47c07168f750051d51ad120e9670`. This batch follows the locally prepared [cubic-excess proof](cubic-nonlinear-excess.md); publication status is recorded in the conversation package, not inferred from a local commit. Original obligation investigated: O3. The predecessor is read-only and all original obligations remain open.
+Research date: 2026-10-05. Original obligation investigated: O3. All original obligations remain open.
 
 A finite, coordinatewise Gaussian observation of a pair-ferromagnetic Ising law admits a heat-flow transport from standard Gaussian measure whose Lipschitz constant is controlled by the observed covariance operator, rather than the number of observed spins. Consequently the *complete continuous output law* has a log-Sobolev inequality at every finite signal strength. At inverse-susceptibility strength this is uniform at all critical lattice scales, without a Gaussian-branch or Hilbert--Schmidt premise. It supplies a whole-output upper criterion for nonlinear prediction in terms of a posterior covariance error. It does not provide the independent positive critical response needed to close O3.
 

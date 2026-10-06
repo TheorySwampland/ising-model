@@ -1,6 +1,8 @@
 # Weighted thermal gradients, complete bond weakening, and a growing response window
 
-Research date: 2026-10-04. Read remote baseline: `99478d5e0047ded4cc5e466462a51f6b02f2c480`. The previous finite-tilt theorem maintained a positive source-potential floor on a fixed interval and used exponential integrability for limiting energy/spin independence. The estimate here takes a different route: first control the weighted square sum of ALL bond responses, then integrate in coupling space. It removes the pointwise-potential and spin-row-sum premises for the resulting weakening stability, includes complete closure of selected bonds, and permits strengths growing at a specified rate. It neither proves a positive critical response nor improves the previous fixed-interval square-root rate under its stronger premises.
+**Source qualification.** The conclusions here that import CJN coupling monotonicity (7) are conditional on an unresolved proof input; (7) itself is not refuted. The instantaneous weighted response bound is repaired; integration using D4(K-theta h)<=D4(K) still needs CJN7. See the [source reassessment](reassessment-2026-10-04.md) and [current registry](../input/research-plan.json) (`WEAKENING_WINDOW`).
+
+Research date: 2026-10-04. The previous finite-tilt theorem maintained a positive source-potential floor on a fixed interval and used exponential integrability for limiting energy/spin independence. The estimate here takes a different route: first control the weighted square sum of ALL bond responses, then integrate in coupling space. It removes the pointwise-potential and spin-row-sum premises for the resulting weakening stability, includes complete closure of selected bonds, and permits strengths growing at a specified rate. It neither proves a positive critical response nor improves the previous fixed-interval square-root rate under its stronger premises.
 
 ## 1. Finite model and dependencies
 

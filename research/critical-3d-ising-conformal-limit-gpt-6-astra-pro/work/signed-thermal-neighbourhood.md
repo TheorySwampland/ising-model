@@ -1,6 +1,8 @@
 # A signed thermal neighbourhood controlled by the original fourth defect
 
-Research date: 2026-10-04. Baseline: `ce75b4a2e564ed3418db4fb697d3c01a65d4726d`. This combines the NEW positive resolvent transport in `ursell-resolvent-strengthening.md` with the PREVIOUS complete-weakening metric in `thermal-response-metric.md`. The latter is rechecked and reused, not claimed proved anew. The result controls enhanced and reduced local couplings in the SAME finite box without assuming the enhanced model already has a small defect. It does not enlarge the earlier growing WEAKENING window to arbitrary growing strengthening.
+**Source qualification.** The conclusions here that import CJN coupling monotonicity (7) are conditional on an unresolved proof input; (7) itself is not refuted. The strengthened upper model is controlled; disputed raw domination and the lower-model weakening proof cannot be smuggled back into the signed result. See the [source reassessment](reassessment-2026-10-04.md) and [current registry](../input/research-plan.json) (`SIGNED_WINDOWS`).
+
+Research date: 2026-10-04. This combines the NEW positive resolvent transport in `ursell-resolvent-strengthening.md` with the PREVIOUS complete-weakening metric in `thermal-response-metric.md`. The latter is rechecked and reused, not claimed proved anew. The result controls enhanced and reduced local couplings in the SAME finite box without assuming the enhanced model already has a small defect. It does not enlarge the earlier growing WEAKENING window to arbitrary growing strengthening.
 
 ## 1. An original-model criterion for every sign pattern
 

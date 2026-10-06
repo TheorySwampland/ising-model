@@ -1,6 +1,8 @@
 # Finite thermal-tilt stability and independence of bare energy in a vanishing-defect limit
 
-Research date: 2026-10-04. Initial remote baseline: `7dcbbf1f09d93149a63ffbd3be8290d8d58a7df4`. The preceding thermal-curvature batch is restored, with all nine original blobs unchanged, as `f04a86071daa41ea6300e8e66b72d6439d16d6f1`. Its zero-conditional-mean conclusion did not imply independence. Here a finite interval of genuine thermal perturbations and uniform exponential integrability supply that missing implication. Every scaling premise is explicit. No positive critical fourth defect, energy scaling dimension, or conformal limit is proved.
+**Source qualification.** The conclusions here that import CJN coupling monotonicity (7) are conditional on an unresolved proof input; (7) itself is not refuted. Its energy exponential estimates and FK curvature facts have separate valid arguments. A narrower predecessor Coulomb/Holder route already proves an analogous conditional independence statement; it has not been fully re-audited here. See the [source reassessment](reassessment-2026-10-04.md) and [current registry](../input/research-plan.json) (`ENERGY_INDEPENDENCE`).
+
+Research date: 2026-10-04. The preceding thermal-curvature result gives a zero-conditional-mean conclusion, which does not imply independence. Here a finite interval of genuine thermal perturbations and uniform exponential integrability supply that missing implication. Every scaling premise is explicit. No positive critical fourth defect, energy scaling dimension, or conformal limit is proved.
 
 ## 1. Finite notation and inputs
 

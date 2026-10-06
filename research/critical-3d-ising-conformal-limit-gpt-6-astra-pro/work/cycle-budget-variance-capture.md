@@ -1,6 +1,6 @@
 # A cycle-rank obstruction to preselected geometric variance capture
 
-Research date: 2026-10-06. Live baseline: `34d4972b4ff2be4c520c9ff4edd6a974fef087ee`. Original obligations investigated: O2 and O3. Only the existing pro unit is writable. All original CFT obligations remain open.
+Research date: 2026-10-06. Original obligations investigated: O2 and O3. All original CFT obligations remain open.
 
 The preceding work reduces local-field reconstruction to capturing the original positive-source variance in genuine colored-FK fragments. Here we test whether a low-cycle geometric query network can do that. It cannot: on the actual critical lattice, every independently preselected forest captures a vanishing fraction, even if it has arbitrarily many edges and reaches arbitrarily far. More generally the source-weighted cycle rank must be comparable to the source's effective susceptibility. This is a necessary complexity estimate for THIS geometric approximation, not a lower bound on every possible posterior algorithm and not a positive fourth defect.
 

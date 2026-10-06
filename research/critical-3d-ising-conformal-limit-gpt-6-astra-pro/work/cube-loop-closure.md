@@ -1,6 +1,6 @@
 # A nonbridge cube-edge response: an all-source, two-parameter certificate
 
-Research date: 2026-10-06. Starting live main: `2de083ee70f96fe7f17f6098b0f7fa7ea0c3b5e2`. Original obligation investigated: O3. Only the existing pro unit is writable; the predecessor and previous mathematical bodies are unchanged. No original CFT obligation is completed.
+Research date: 2026-10-06. Original obligation investigated: O3. No original CFT obligation is completed.
 
 The preceding bridge argument cannot close a cycle between vertices already connected in the background. This note certifies such a cycle-closing move on an eight-vertex cube, uniformly over every nonnegative source and TWO independent coupling parameters. Eleven edges have a common tangent t; the distinguished twelfth edge has tangent x. Both vary over the entire physical square. This is not a theorem for twelve independently varying couplings, an arbitrary external environment, or an increasing critical lattice box. The original scale-uniform positive fourth defect is still missing.
 

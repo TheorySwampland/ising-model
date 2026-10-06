@@ -1,6 +1,6 @@
 # Current augmentation: a fixed-source obstruction and a source-averaged forest theorem
 
-Research date: 2026-10-05. Read remote main: `13dd076454dc9e519a0391ea51cf6e96500388d8`. Original obligation investigated: O3, by returning to the native two-current meeting problem. This batch follows the locally prepared scalar-posterior batch; neither its local commit nor the local synthetic base is a remote parent. Only the existing pro unit is writable. The predecessor is read-only and all five original obligations remain open.
+Research date: 2026-10-05. Original obligation investigated: O3, by returning to the native two-current meeting problem. All five original obligations remain open.
 
 The question is whether the intersection of two independently augmented source clusters can lower-bound the physical fourth defect. The distinction in [source-cluster-collision.md](source-cluster-collision.md) is essential. This note proves two different conclusions. With four prescribed endpoints, no size-independent linear reverse comparison exists, even on homogeneous paths. After averaging BOTH source pairs with the SAME nonnegative source, however, a uniform reverse comparison does hold on every finite ferromagnetic forest: the augmented intersection probability is between delta and (1+t_max)delta, hence below 2delta. The endpoint counterexample does not refute the source-averaged theorem.
 

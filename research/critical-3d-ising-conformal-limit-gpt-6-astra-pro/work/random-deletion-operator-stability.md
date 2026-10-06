@@ -1,6 +1,6 @@
 # From one positive-source deletion loss to complete operator stability
 
-Research date: 2026-10-03. Read baseline: `a13695f868601bf82583e154f82753e3525d7f54`. The preceding current-collision note correctly does not infer random-deleted-domain convergence from the undeleted covariance tangent alone. This note supplies a conditional transfer: a small deletion loss for one fixed positive source, together with the already stated short-distance envelope, controls the ENTIRE spin and overlap operators on a bounded observation region. The transfer is deterministic and uniform over the deleted set. For the actual source-current law its expectation is controlled by the physical fourth defect. This is not a lower bound on that defect.
+Research date: 2026-10-03. The preceding current-collision note correctly does not infer random-deleted-domain convergence from the undeleted covariance tangent alone. This note supplies a conditional transfer: a small deletion loss for one fixed positive source, together with the already stated short-distance envelope, controls the ENTIRE spin and overlap operators on a bounded observation region. The transfer is deterministic and uniform over the deleted set. For the actual source-current law its expectation is controlled by the physical fourth defect. This is not a lower bound on that defect.
 
 ## 1. Finite model, scale, and the extra information being used
 

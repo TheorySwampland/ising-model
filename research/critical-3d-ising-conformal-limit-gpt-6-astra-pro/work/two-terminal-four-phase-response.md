@@ -1,6 +1,6 @@
 # Two-terminal covariance control of four-phase Lee--Yang response
 
-Research date: 2026-10-05. Read-only starting main: `4e9fbd51d73bb7cb7abcf54c21f84221c5ef0dac`. Original obligations investigated: O1/O2, through the predecessor's finite-source Lee--Yang normalization route. The concurrent Schur-pinning batch and the predecessor are unchanged. No original obligation is completed.
+Research date: 2026-10-05. Original obligations investigated: O1/O2, through the predecessor's finite-source Lee--Yang normalization route. No original obligation is completed.
 
 This bounded investigation obtains a universal finite-support comparison, valid also in the specified infinite critical free state: if at most two nonzero phases occur outside a tested terminal pair x,y, the response ratio at every real characteristic-function zero lies between G_xy and its reciprocal. In particular it covers all response ratios within any four-site nonnegative source, at every ordered zero, on arbitrary ferromagnetic graphs with arbitrary hidden vertices. It does not prove the inverse-covariance cone or the comparison for an arbitrarily large source.
 

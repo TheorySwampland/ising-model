@@ -1,6 +1,6 @@
 # Source-weighted boundary coupling and a genuinely local meeting witness
 
-Research date: 2026-10-04. Pinned remote: `1aac338635cddcd576b1459ffa459639dc9f71ad`. Original obligation: O3, a positive normalized fourth defect for the prescribed critical lattice and a fixed dilated smooth source. This note removes complete marked-cluster enclosure from a sufficient LOWER certificate. It also replaces the exponential Fourier-inversion boundary cost in the still-preserved exhaustion archive by a source-weighted FK boundary budget. Neither the required scale-uniform positive margin nor a critical one-arm rate is proved. The concurrent [FK cut-transfer obstruction](fk-parity-cut-transfer.md), source bias and CJN quarantine are retained.
+Research date: 2026-10-04. Original obligation: O3, a positive normalized fourth defect for the prescribed critical lattice and a fixed dilated smooth source. This note removes complete marked-cluster enclosure from a sufficient LOWER certificate. It also replaces the exponential Fourier-inversion boundary cost in the still-preserved exhaustion archive by a source-weighted FK boundary budget. Neither the required scale-uniform positive margin nor a critical one-arm rate is proved. The concurrent [FK cut-transfer obstruction](fk-parity-cut-transfer.md), source bias and CJN quarantine are retained.
 
 ## 1. Finite boundary experiment and its source normalization
 
@@ -134,7 +134,7 @@ At fixed finitely supported w, spin-moment convergence through genuine outer FRE
 
 No CFT, small-defect premise, current-cluster radius estimate, or no-infinite-double-cluster theorem is needed for this finite lower certificate. Critical continuity is needed only when asserting that the boundary error tends to zero at fixed w,F. In particular (10) does not replace the infinite-state marginal by the free law on Lambda: it explicitly pays beta for that replacement.
 
-The preceding pending exhaustion note obtained a bracket by sealing all relevant odd components and Fourier-inverting a marked local distribution. That remains useful for FULL geometry or upper bounds. For the lower-bound task (10), sealing every component is unnecessary, and Theorem 1 avoids the Fourier exponential. The pending proof and numerical records are preserved, not silently reclassified as published or as assumptions of this proof.
+The fixed-source exhaustion note obtained a bracket by sealing all relevant odd components and Fourier-inverting a marked local distribution. That remains useful for FULL geometry or upper bounds. For the lower-bound task (10), sealing every component is unnecessary, and Theorem 1 avoids the Fourier exponential. The exhaustion proof is available in [critical-rooted-exhaustion.md](critical-rooted-exhaustion.md); the numerical diagnostic is not a premise of this proof.
 
 ## 5. Why the old factor three is not available after localization
 
@@ -191,6 +191,6 @@ This reduces a previous over-demand: a lower-bound route need not first prove sc
 
 The standalone checker uses integer/Fraction arithmetic throughout. It independently enumerates spins on boundary quotients, FK supports with source mass S2, and affine high-temperature graphs with marked endpoint normalization. It tests free/wired/partially wired boundary laws and their TWO-copy total variation, local optional reliability, and (9) on ten models including zero couplings and source sites outside the observed edge set. A block enumeration checks (11), and an exact coordinate graph check verifies the induced cubic embedding. No Monte Carlo or guessed mixing rate enters any acceptance test.
 
-This proof is self-reviewed with exact regressions, not independently certified by an agent or a proof assistant; no literature-wide novelty claim is made. The statistical diagnostic and prior exhaustion archives are hash-preserved separately. Their earlier unpushed wording must not be silently converted into a publication claim. No historical proof, source, checker or raw sample is overwritten by this note.
+This proof is self-reviewed with exact regressions, not independently certified by an agent or a proof assistant; no literature-wide novelty claim is made. The statistical diagnostic has [unavailable source/data bytes](../input/recovery/unavailable-rooted-contact.json); no successful recovery or numerical certification is asserted here.
 
 The two-auxiliary-batch review trigger is now active. The boundary/law distinction removed here is genuinely relevant to (13), but no original obligation is completed. Another cycle of generic boundary constants or fixed-source convergence alone is not the next success criterion. The active R2 task is an actual compatible-scale positive margin or an obstruction to a specific such margin. The distinct R3 scale-flow route is retained as a bounded challenger: first audit its exact normalization/cocycle assumptions before accepting a new claim. CJN-dependent thermal extensions remain parked.

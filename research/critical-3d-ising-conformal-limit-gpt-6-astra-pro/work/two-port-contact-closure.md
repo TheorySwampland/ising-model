@@ -1,6 +1,6 @@
 # Two-port contact closure for full source-current collision
 
-Research date: 2026-10-05. Read baseline: `4bbe4df308113dada1aa81118e86877cae5a9390`. Original obligation investigated: O3. Only the existing pro unit is writable; the predecessor is read-only. No original CFT obligation is completed.
+Research date: 2026-10-05. Original obligation investigated: O3. No original CFT obligation is completed.
 
 The preceding three-terminal note distinguishes projected double-current connectivity from the intersection of two independently sampled clusters inside a removed block. This note closes that missing Boolean collision observable for arbitrary source-free TWO-terminal blocks. Besides the effective spin correlation, one extra scalar suffices for a replacement formula valid with every finite source-bearing exterior. Exact series and parallel rules include looped constituents. They imply a sharp bound for edge-built series-parallel blocks, not for arbitrary blocks. A decorated-chain calculation gives a conditional counterexample criterion for the unresolved graph-uniform factor-two comparison; no block satisfying that criterion is constructed.
 

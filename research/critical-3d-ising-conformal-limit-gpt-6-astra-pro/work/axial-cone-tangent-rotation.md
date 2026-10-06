@@ -1,6 +1,6 @@
 # Coordinate cones suffice: a direct symmetry route for every Ising tangent
 
-Research date: 2026-10-04. Pinned remote before publication: `0b4ca85cd156096becf814529095c4fbba936979`. Original obligation: the Euclidean-symmetry component of O4. This note reconstructs the coordinate-cone and basic tangent inputs needed below, then removes two unnecessary hypotheses from the spectral-cutoff route: a full round spectral cone and an already radial covariance. The predecessor is read-only. The earlier cutoff proof, checker and report are restored byte-for-byte from the pending conversation package; their historical hypothesis statements are not rewritten.
+Research date: 2026-10-04. Original obligation: the Euclidean-symmetry component of O4. This note reconstructs the coordinate-cone and basic tangent inputs needed below, then removes two unnecessary hypotheses from the spectral-cutoff route: a full round spectral cone and an already radial covariance. The earlier cutoff proof retains its stated hypotheses.
 
 **Result proved by the argument below.** Every subsequential law of the critical free nearest-neighbour Ising field on Z^3 normalized by susceptibility, or by one fixed positive smooth smear, is Euclidean invariant. Its polynomial reflection positivity consequently holds for every affine plane. No Coulomb-tangent exclusion, covariance uniqueness, scaling exponent, or one-dimensional tail integrability is assumed. There is also a full-sequence vanishing of each fixed smeared rotation defect in the normalized lattice family, without a convergence rate.
 
@@ -8,7 +8,7 @@ This is a theorem about the already normalized tangent class, not the target pur
 
 ## 1. Proof map and exact dependency change
 
-The [pending spectral-cutoff proof](spectral-cutoff-rotation.md) obtains scalar and Hilbert-valued ordered tubes and an angular bound from double-exponential real point-vector tails. It assumes a radial covariance and the full polynomial round cone. The present proof makes three changes.
+The [spectral-cutoff proof](spectral-cutoff-rotation.md) obtains scalar and Hilbert-valued ordered tubes and an angular bound from double-exponential real point-vector tails. It assumes a radial covariance and the full polynomial round cone. The present proof makes three changes.
 
 * Replace the round margin by the smaller, polyhedral margin `m_1(z)=Re z^0-|Im z^1|-|Im z^2|`. The coordinate spectral bounds `H>=|P_1|,|P_2|` make its translation multiplier contractive. A rotation in the time/first-space plane has zero imaginary second-space coordinate, so its margin is still exactly `d^0 exp(-|b|)`.
 * Replace radial monotonicity by the nonradial bound `0<=C_0(x)<=A E(|x|)`, where `E(r)=r^(-3)` for `0<r<=1` and `E(r)=r^(-1)` for `r>=1`. Local integrability of the ACTUAL C_0 is separate; the majorant E is not locally integrable. This bound is enough for every chain and endpoint estimate.
@@ -330,7 +330,7 @@ No O4 completion for the requested final field is claimed: that field is still m
 
 ## 7. Verification and route decision
 
-The [checker](../checks/check_axial_cone_rotation.py) tests lattice mirror separation, the additive-gradient reflection geometry, exact coordinate/round-cone distinctions and planar complex margins, delayed matrix-Cauchy residues with noncommuting label involutions, contact normal ordering, and the vacuum base-case algebra. It records exact symbolic/rational checks separately from any numerical diagnostics. The [report](../output/axial-cone-rotation-checks.json) also records the reproduced pending spectral-cutoff report. Finite tests support the indicated identities; the spectral measure, holomorphic continuation and infinite-dimensional conclusions rest on the written proof.
+The [checker](../checks/check_axial_cone_rotation.py) tests lattice mirror separation, the additive-gradient reflection geometry, exact coordinate/round-cone distinctions and planar complex margins, delayed matrix-Cauchy residues with noncommuting label involutions, contact normal ordering, and the vacuum base-case algebra. It records exact symbolic/rational checks separately from any numerical diagnostics. The [report](../output/axial-cone-rotation-checks.json) also records the reproduced spectral-cutoff report. Finite tests support the indicated identities; the spectral measure, holomorphic continuation and infinite-dimensional conclusions rest on the written proof.
 
 Self-review specifically searched for a lost orbit involution, one-sided rather than two-sided Cauchy continuation, an invalid positivity claim for the regular hierarchy, a substituted round tube, use of radiality before proving it, a nonuniform t-threshold, a missing vacuum base case, and differentiating unquantified convergence. These are addressed in the respective sections. The primary representation and lattice bound scopes were checked online; the larger predecessor archive was not declared audited by those checks.
 

@@ -1,6 +1,6 @@
 # Serial refinement of source-current clusters: an exact contact formula
 
-Research date: 2026-10-05. Read starting main: `b1dc007ec7b05d9265eae84f8639e8364dd5ec91`. Original obligation investigated: O3. Only the existing pro unit is writable; the predecessor remains read-only. No original CFT obligation is completed.
+Research date: 2026-10-05. Original obligation investigated: O3. No original CFT obligation is completed.
 
 This note proves an exact all-graph relation under a transformation that preserves every spin observable on the original vertices. Replace an edge by a path, choosing its couplings so that the product of their hyperbolic tangents equals the original hyperbolic tangent. Source weights on new vertices are zero. The original spin marginal and physical fourth defect are unchanged. The augmented source-current collision probability is generally NOT unchanged: its increase is an explicit, independently activated contact between two disjoint projected clusters. The complete projected cluster law is also preserved, including repeated source endpoints.
 

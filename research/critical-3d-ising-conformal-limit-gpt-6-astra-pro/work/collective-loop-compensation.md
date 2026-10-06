@@ -1,6 +1,6 @@
 # Collective loop compensation survives vanishing individual bonds
 
-Research date: 2026-10-05. Starting remote main: `319286872059f471fe97a12c9c0845bc2f5ad6b1`. Original obligation investigated: O3, through the same-positive-source comparison between augmented current clusters and the physical fourth defect. The predecessor is read-only. No original CFT obligation is completed.
+Research date: 2026-10-05. Original obligation investigated: O3, through the same-positive-source comparison between augmented current clusters and the physical fourth defect. No original CFT obligation is completed.
 
 This is a loop-sensitive obstruction, not a new critical-Z3 lower bound. The preceding [source-averaged current note](source-averaged-current-transfer.md) proves `delta <= A <= (1+t_max) delta` on forests and keeps the general-graph correction explicit. The forest coefficient is false on general graphs. More strongly, a homogeneous complete-graph Ising family has `t_max -> 0` while `liminf(A-delta)>0`. Thus no all-graph bound `A <= [1+epsilon(t_max)] delta`, with epsilon(t)->0, is valid. This does NOT disprove an all-graph bound with a fixed larger constant, such as two.
 

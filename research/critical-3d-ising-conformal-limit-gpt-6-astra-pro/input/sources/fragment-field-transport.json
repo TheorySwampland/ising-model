@@ -1,7 +1,10 @@
 {
   "research_date": "2026-10-06",
   "baseline": "9d916cffadb75cded6729d98f71c064f3c6ef470",
-  "targets": ["O2", "O3"],
+  "targets": [
+    "O2",
+    "O3"
+  ],
   "primary_inputs": [
     {
       "reference": "D. van Engelenburg, L. Heeney and M. Lis, arXiv:2609.01362v1",
@@ -19,17 +22,17 @@
   "internal_inputs": [
     {
       "path": "work/source-martingale-deletion-coupling.md",
-      "git_blob": "377d35521ea3b7f9668b34fc659a8288b13ae605",
+      "git_blob": "b42f0c22c4b6c89911e4382364681171455fc7df",
       "scope": "Sections 2--3: inherited source-biased fair-sign inheritance, explicitly reconstructed for arbitrary certified fragments. Not credited as a newly discovered coupling method."
     },
     {
       "path": "work/fk-fragment-variance-brackets.md",
-      "git_blob": "5a722d3da93aaf9f87807b3837c9868772cc57c8",
+      "git_blob": "ce8f8125bc9b156bf410331f5f154f44a25c61f4",
       "scope": "Actual colored geometry, missing variance epsilon, all-even source moment budget and fixed-source fragment exhaustions."
     },
     {
       "path": "work/overlap-buffer-saturation.md",
-      "git_blob": "2ffd752284f83e417fb64fdc101f35aa7ab4e7f4",
+      "git_blob": "e850b877f88eff930e22bac6da3f2643a4237d74",
       "scope": "Section 5: selected-free critical pair disintegration, not uniqueness of every induced-domain Gibbs state."
     },
     {
@@ -44,5 +47,6 @@
     }
   ],
   "proof_boundary": "Fragments must depend only on overlap/bond geometry and independent algorithmic randomness, not unrevealed fair sigma colors. Sources are dominated by one nonnegative envelope. No uniform radius, runtime, or epsilon_N estimate at growing critical source scale.",
-  "novelty_boundary": "New project use and all-order error estimate; the inheritance mechanism, conditional fair coloring and Gaussian/Wick moment comparison are explicitly inherited. No literature-priority claim or CJN coupling-monotonicity input."
+  "novelty_boundary": "New project use and all-order error estimate; the inheritance mechanism, conditional fair coloring and Gaussian/Wick moment comparison are explicitly inherited. No literature-priority claim or CJN coupling-monotonicity input.",
+  "pin_scope": "Local proof pins were refreshed after editorial cleanup of operational prose and source qualifications; derivation formulas are unchanged. This is not a new proof audit."
 }

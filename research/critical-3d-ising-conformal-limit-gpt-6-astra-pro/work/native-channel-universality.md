@@ -1,6 +1,6 @@
 # Native spin-channel comparison at every critical source scale
 
-Research date: 2026-10-05. Starting main: `b358a532d9fbf7287fe2bcebcbf81c2f0fe0dbc1`. Original obligation investigated: O3. All five complete original obligations remain open. The predecessor is read-only.
+Research date: 2026-10-05. Original obligation investigated: O3. All five complete original obligations remain open.
 
 This note compares complete microscopic observations of the SINGLE Ising spin field: rare exact reveals, weak binary observations, and independent Gaussian observations. At inverse-susceptibility strength their optimal mean-square prediction of any fixed Lipschitz function of continuum-normalized compact probes differs by at most O(N^(-1/3)), uniformly on bounded strength intervals, on the actual critical three-dimensional free state. No Gaussian branch, covariance tangent, pure-power normalization, or vanishing fourth defect is assumed.
 

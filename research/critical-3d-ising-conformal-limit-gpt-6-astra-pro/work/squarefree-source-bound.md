@@ -1,6 +1,6 @@
 # Complete binary information: a square-free source bound and its collective obstruction
 
-Research date: 2026-10-03. Read baseline: `a857fadd7da2842f2d19d68fb885481ae9a92f68`. The [binary inverse form](binary-ising-source-reduction.md) controls the complete posterior rather than a fixed-degree projection. This note gives a finite, source-connected upper bound on that form. Independent spectator components cancel exactly. Nevertheless, an explicit star family proves that summing this upper bound cannot supply the desired volume-uniform estimate, even after every repeated local index has been removed. The original critical-lattice target is unchanged.
+Research date: 2026-10-03. The [binary inverse form](binary-ising-source-reduction.md) controls the complete posterior rather than a fixed-degree projection. This note gives a finite, source-connected upper bound on that form. Independent spectator components cancel exactly. Nevertheless, an explicit star family proves that summing this upper bound cannot supply the desired volume-uniform estimate, even after every repeated local index has been removed. The original critical-lattice target is unchanged.
 
 ## 1. A complete finite inequality, with no repeated coordinates
 

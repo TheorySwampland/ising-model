@@ -1,6 +1,6 @@
 # Positive cubic contrast response and a source-inserted tensor bound
 
-Research date: 2026-10-03. Read baseline: `7dd0e3f6b47707ce8861f58c1bccecd9240bf347`. The preceding contrast theorem controls its first two origin coefficients, but not a volume-uniform remainder. This note proves that the third coefficient is nonnegative and bounded at the original bubble/source scale, for both binary and Gaussian observations. It also bounds the odd source-inserted third tensor at every finite graph. These are finite-order results; they do not justify summing the divergent all-order cumulant majorant or substituting a fixed-volume remainder into a growing-volume limit.
+Research date: 2026-10-03. The preceding contrast theorem controls its first two origin coefficients, but not a volume-uniform remainder. This note proves that the third coefficient is nonnegative and bounded at the original bubble/source scale, for both binary and Gaussian observations. It also bounds the odd source-inserted third tensor at every finite graph. These are finite-order results; they do not justify summing the divergent all-order cumulant majorant or substituting a fixed-volume remainder into a growing-volume limit.
 
 ## 1. Notation and finite-spin input
 

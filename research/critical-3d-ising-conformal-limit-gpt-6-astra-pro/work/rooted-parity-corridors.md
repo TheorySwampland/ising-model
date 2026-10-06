@@ -1,6 +1,6 @@
 # Rooted parity corridors and the local-cycle background
 
-Research date: 2026-10-04. Pinned main: `c5f5a1bbdbbd72bb07e620e0f8ff601186905777`. Original obligation: O3, a nonzero fourth defect for the specified critical nearest-neighbour lattice and fixed smooth source, not merely another conditional thermal-stability theorem. This batch rechecks the same-source odd-union comparison, rules out an unrooted contact statistic on actual cubic graphs, and gives a source-rooted finite-energy certificate. The required critical abundance of those rooted connectors is NOT proved. No CJN coupling-monotonicity assumption is used or restored.
+Research date: 2026-10-04. Original obligation: O3, a nonzero fourth defect for the specified critical nearest-neighbour lattice and fixed smooth source, not merely another conditional thermal-stability theorem. This batch rechecks the same-source odd-union comparison, rules out an unrooted contact statistic on actual cubic graphs, and gives a source-rooted finite-energy certificate. The required critical abundance of those rooted connectors is NOT proved. No CJN coupling-monotonicity assumption is used or restored.
 
 ## 1. Model and the comparison that survives the source audit
 

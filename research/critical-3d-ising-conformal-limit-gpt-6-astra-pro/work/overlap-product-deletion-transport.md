@@ -1,6 +1,6 @@
 # Transport of the complete replica product under source-current deletion
 
-Research date: 2026-10-03. Read remote baseline: `8abc022c79eab4309fd08ca8fe20f97de3aa03cf`. The concurrently published boundary-screening result is retained. This note supplies the product-field step needed in `source-occupation-resolvent.md`. Convergence of two rough fields by itself does not imply convergence of their product. The estimate below uses two conditionally independent copies of the existing source-adapted FK coupling and its positive error covariance.
+Research date: 2026-10-03. The concurrently published boundary-screening result is retained. This note supplies the product-field step needed in `source-occupation-resolvent.md`. Convergence of two rough fields by itself does not imply convergence of their product. The estimate below uses two conditionally independent copies of the existing source-adapted FK coupling and its positive error covariance.
 
 ## 1. Assumptions and the finite coupling used
 

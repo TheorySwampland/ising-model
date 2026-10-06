@@ -1,6 +1,6 @@
 # An overlap covariance operator tangent and a positive limiting source ratio
 
-Research date: 2026-10-03. Read baseline: `a14d131f7cc5692bd24357bd6f047c1e80862481`. This note identifies the ACTUAL overlap operator and its source profiles along a covariance-tangent sequence with a summable squared ultraviolet envelope. It does not assume a pure-power normalization, and it does not identify a finite free box with an infinite-state marginal. The preceding `selected-bubble-source-scales.md` proves the needed scale comparability and source nondegeneracy directly on selected super-marginal scales, without using this tangent input.
+Research date: 2026-10-03. This note identifies the ACTUAL overlap operator and its source profiles along a covariance-tangent sequence with a summable squared ultraviolet envelope. It does not assume a pure-power normalization, and it does not identify a finite free box with an infinite-state marginal. The preceding `selected-bubble-source-scales.md` proves the needed scale comparability and source nondegeneracy directly on selected super-marginal scales, without using this tangent input.
 
 ## 1. Precisely stated tangent input
 

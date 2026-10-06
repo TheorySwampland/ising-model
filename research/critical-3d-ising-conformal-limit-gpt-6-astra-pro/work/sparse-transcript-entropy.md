@@ -1,6 +1,6 @@
 # Sparse spin transcripts: entropy control without a second-moment threshold
 
-Research date: 2026-10-05. Read starting main: `f8fa935a6020d731028fbc52f68a5f2f5d40e48d`. Original obligation investigated: O3, by distinguishing a native observation-law bound from a Gaussian-branch posterior theorem. The two already restored series-parallel and field-envelope batches are preserved and registered separately. The predecessor is read-only. None of O1--O5 is completed.
+Research date: 2026-10-05. Original obligation investigated: O3, by distinguishing a native observation-law bound from a Gaussian-branch posterior theorem. The two already restored series-parallel and field-envelope batches are preserved and registered separately. None of O1--O5 is completed.
 
 The deterministic all-phase modulus comparison was tested again but not proved or refuted. The finite numerical searches are exploratory, not evidence for an unrestricted inequality. Rather than promote their absence of counterexamples, this note returns to the full-transcript likelihood in [bulk-pin-posterior-chaos.md](bulk-pin-posterior-chaos.md). It removes the *entropy/uniform-integrability* obstruction at large finite observation strength. It does not remove the strength restriction from that paper's full posterior theorem.
 

@@ -1,6 +1,6 @@
 # Arbitrarily many phases on two-terminal series-parallel Ising networks
 
-Research date: 2026-10-05. Starting remote main: `b92730d18d55ffd4b03a183ccee25a901d0653c6`. This is a bounded continuation of the O1/O2 Lee--Yang-response investigation. The old unit is read-only. All five complete original obligations remain open.
+Research date: 2026-10-05. This is a bounded continuation of the O1/O2 Lee--Yang-response investigation. All five complete original obligations remain open.
 
 The [preceding four-phase proof](two-terminal-four-phase-response.md) proves the full-covariance response inequality on an arbitrary ferromagnetic graph when at most two phased sites are outside the tested terminals. This note exchanges that cardinality restriction for an explicit graph-decomposition restriction. On a two-terminal series-parallel network, every internal vertex may carry an arbitrary real phase. All terminal response ratios at real characteristic-function zeros are then controlled by the actual zero-field terminal correlation. A cactus corollary covers every terminal pair and every nonnegative source, of arbitrarily large finite support, at every ordered zero.
 

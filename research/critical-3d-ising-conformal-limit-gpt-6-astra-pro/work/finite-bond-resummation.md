@@ -1,6 +1,8 @@
 # Exact finite bond response and a raw-defect square budget
 
-Research date: 2026-10-04. Initial remote main: `13fb0448ffbdd40e7627c33f506bc4b407d79aae`. The previously local sparse-bond batch is restored as `6a3203a7afaa56fc3af632d420f1b4205f2f9fb8`, preserving the concurrent parity-core/minimum-cut work. This note strengthens the restored finite dilution certificate by summing a single bond exactly and proves a separate square budget for successive bond changes. All conclusions here concern finite, free, zero-field ferromagnetic pair-interaction models with a fixed nonnegative source. No positive critical energy-response bound is established.
+**Source qualification.** The conclusions here that import CJN coupling monotonicity (7) are conditional on an unresolved proof input; (7) itself is not refuted. Exact one-edge Gibbs reweighting and the algebraic D4(V) parabola remain valid; their monotone lower/square-budget conclusion needs the disputed input. See the [source reassessment](reassessment-2026-10-04.md) and [current registry](../input/research-plan.json) (`RAW_MONOTONICITY`).
+
+Research date: 2026-10-04. This note strengthens the finite dilution certificate by summing a single bond exactly and proves a separate square budget for successive bond changes. All conclusions here concern finite, free, zero-field ferromagnetic pair-interaction models with a fixed nonnegative source. No positive critical energy-response bound is established.
 
 ## 1. Finite conventions and attributed dependencies
 

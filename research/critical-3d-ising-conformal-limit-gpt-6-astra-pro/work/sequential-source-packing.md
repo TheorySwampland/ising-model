@@ -1,6 +1,6 @@
 # A reversible source-cluster resampling law and its exact physical meeting probability
 
-Research date: 2026-10-03. Read baseline: `96b36c1e3e4794149fd4059c4cee060f1b97f700`. This continues the occupation-resolvent and genuine-deletion work. It places the physical fourth defect and two marked components in ONE explicit coupling, instead of reversing the independent augmented-cluster comparison. Everything through Section 5 is finite-volume and unconditional. It does not give a positive lower bound on the critical defect.
+Research date: 2026-10-03. This continues the occupation-resolvent and genuine-deletion work. It places the physical fourth defect and two marked components in ONE explicit coupling, instead of reversing the independent augmented-cluster comparison. Everything through Section 5 is finite-volume and unconditional. It does not give a positive lower bound on the critical defect.
 
 ## 1. Model and retained current input
 

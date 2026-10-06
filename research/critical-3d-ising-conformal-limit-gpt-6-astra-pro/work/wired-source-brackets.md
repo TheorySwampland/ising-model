@@ -1,6 +1,6 @@
 # Finite wired-source brackets for the physical fourth defect
 
-Research date: 2026-10-04. Live baseline: `1aac338635cddcd576b1459ffa459639dc9f71ad`. Original obligation: O3. The two earlier unpushed packages contain a marked-contact diagnostic and a fixed-source critical exhaustion proof. The latter certifies finite odd-graph observations through Fourier inversion with a potentially exponential edge-set cost. This note replaces that particular certification step by a positive FK submeasure. It gives lower and upper bounds computed in ONE finite wired box, valid for every larger free exterior, without a Fourier error or an unknown infinite-volume normalizer. It does not prove a source-scale-uniform positive lower bound. The parallel FK-overlap/cut-rank obstruction is retained: no support-uniform overlap-to-parity assumption is used.
+Research date: 2026-10-04. Original obligation: O3. The [fixed-source critical exhaustion proof](critical-rooted-exhaustion.md) certifies finite odd-graph observations through Fourier inversion with a potentially exponential edge-set cost. This note replaces that particular certification step by a positive FK submeasure. It gives lower and upper bounds computed in ONE finite wired box, valid for every larger free exterior, without a Fourier error or an unknown infinite-volume normalizer. It does not prove a source-scale-uniform positive lower bound. The parallel FK-overlap/cut-rank obstruction is retained: no support-uniform overlap-to-parity assumption is used.
 
 ## 1. Models and the quantity being bounded
 

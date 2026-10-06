@@ -1,6 +1,6 @@
 # A Gaussian candidate forces a unique source-occupation resolvent law
 
-Research date: 2026-10-03. Read remote baseline: `8abc022c79eab4309fd08ca8fe20f97de3aa03cf`. This combines exact colored-current factorization with the companion product-transport theorem. Under the explicit Gaussian candidate assumptions, the restricted source-current occupation law is identified, not merely shown tight. For a Coulomb covariance it is the occupation law of a source-weighted Brownian bridge with integrated lifetime. This is a CONDITIONAL consequence of a Gaussian spin tangent; it neither proves that such a tangent occurs nor excludes it. It is not a pathwise invariance principle for the discrete current cluster.
+Research date: 2026-10-03. This combines exact colored-current factorization with the companion product-transport theorem. Under the explicit Gaussian candidate assumptions, the restricted source-current occupation law is identified, not merely shown tight. For a Coulomb covariance it is the occupation law of a source-weighted Brownian bridge with integrated lifetime. This is a CONDITIONAL consequence of a Gaussian spin tangent; it neither proves that such a tangent occurs nor excludes it. It is not a pathwise invariance principle for the discrete current cluster.
 
 ## 1. Precise hypotheses and objects
 

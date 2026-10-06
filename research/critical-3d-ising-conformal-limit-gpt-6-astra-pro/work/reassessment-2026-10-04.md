@@ -1,6 +1,6 @@
 # Route and architecture reassessment
 
-Review date: 2026-10-04. Pinned main: `1840897ac3b1bbfa3254aeeddf0844a6f51a7b25`; unit tree: `856c50331b7ed3c7830dde9f17750d98cd73aa25`. The predecessor remains read-only. This review preserves all existing derivations, source records, executable checks and their reports. It changes the current decision layer and adds a narrow, independently reconstructed dependency repair.
+Review date: 2026-10-04. Pinned main: `1840897ac3b1bbfa3254aeeddf0844a6f51a7b25`; unit tree: `856c50331b7ed3c7830dde9f17750d98cd73aa25`. This review preserves all existing derivations, source records, executable checks and their reports. It changes the current decision layer and adds a narrow, independently reconstructed dependency repair.
 
 ## 1. Verdict against the original target
 
@@ -107,33 +107,14 @@ These are numerical conformal-bootstrap data, not a rigorous construction of the
 
 The matched thermal perturbation would scale as N^{-(3-Delta_epsilon)}, while the old fixed multiplier uses N^{-(3-2Delta_sigma)}. A logarithmic or double-logarithmic multiplier does not bridge their predicted positive power difference. None of this invalidates the finite inequalities or proves that every alternative thermal strategy fails. It changes priority: reopening this route requires an independently justified response scale or operator correspondence. The original spin-field target itself does not require proving all energy-sector identifications.
 
-## 5. Architecture: an intact evidence archive but a weak decision layer
+## 5. Current use
 
-The pinned tree contains **293 files**: 145 in work, 49 executable checks, 50 output files, 42 input files and seven at the unit root. The 145 work files comprise 70 other derivation/working notes, 44 self-reviews and 31 ledgers; these are file categories, not counts of distinct theorems or independent reviews. The recent comparison from `8f945715910d` to the baseline adds 65 files and modifies the two front summaries over nine commits.
+The source qualifications and mathematical repairs above govern reuse of the affected historical proofs. [The live registry](../input/research-plan.json) records their claim status and declared dependencies. [Current status](../output/status.md) owns the active route and challenger; [ENTRY](../ENTRY.md) owns the session and maintenance procedure.
 
-Positive features remain: full proofs, raw source provenance, archived exact reports, scoped writes and many executable checks. Keeping those records is essential. The weakness is that the entry and status primarily privilege the latest batch, each new batch adds another ledger/review/source package, and hypotheses/source warnings have no single current dependency index. A new researcher can follow every local link and still miss an older disqualifying source note. This happened here, so the maintainability concern is demonstrated rather than speculative.
+A conditional thermal or posterior theorem does not provide a positive response for the prescribed critical lattice. Normalization, full-limit uniqueness and conformal covariance remain separate obligations. The reconstructed current Hessian and sparse bound repair a dependency without solving those original problems.
 
-The adjustment is deliberately small and non-destructive:
-
-* ENTRY fixes the reading order and evidence rules. README stays a short stable orientation rather than a latest-result essay.
-* `input/research-plan.json` is the one live decision and declared-dependency registry. `output/status.md` is generated from it, with original obligations, source alerts, affected claim states and route decisions.
-* `CATALOG.md` is a complete generated index of the preserved archive and current additions. Historical proofs, tests, reports, ledgers and source records are not moved, renamed or overwritten. The immutable baseline inventory records paths and provenance, not a false claim that all files were downloaded or all proofs rechecked.
-* `checks/check_research_consistency.py` checks missing referenced paths, duplicate identifiers, dependency cycles, unsafe status promotion, generated-file drift and archive coverage. Its snapshot mode explicitly distinguishes indexed-but-unmaterialized history from a full checkout. It cannot validate a proof or discover an undeclared premise.
-
-Only the three front documents are replaced. Old assertion text remains readable for provenance, but the generated status and source overlay explicitly supersede its source-status labels. No new automatic batch-specific review/ledger is required for each lemma. A single integrated note can hold a calculation, proof, limitations and review; split only when it materially helps reuse or verification.
-
-## 6. Next route and stopping rules
-
-The next research unit of work is the actual-lattice non-Gaussianity route through sourced current meeting. First reread and audit the complete same-source averaging proof in `parity-core-source-comparison.md`; retain its comparison only within its proved quantifiers. Then select one native-lattice positive meeting/contact estimate with fixed smooth-source and scale assumptions. A reformulation, another arbitrary-graph counterexample or a better cutoff constant alone is not its success criterion.
-
-Normalization, full-limit uniqueness, and conformal covariance stay visible as separate open obligations, not hidden behind O3. The inherited scale-flow and tangent arguments must be dependency-audited before they are used as established inputs. Do not infer that excluding a single Coulomb branch proves every required scaling property.
-
-Thermal-window refinements are parked unless a calibrated nonvanishing response or a previously indispensable missing input is identified. Posterior/deleted-domain routes reopen only with a concrete microscopic transfer or absorption mechanism on the prescribed lattice. Keep at most one active route and one materially different challenger. After two consecutive auxiliary-only batches, compare the information gained with the named original obligation before doing a third. This is a review trigger, not a declaration that difficult research must produce immediate solutions.
-
-The present batch has already continued mathematical work: it independently re-enumerated the source counterexample, reconstructed the nonmonotone Hessian proof, repaired the sparse bound without a constant loss, and recovered the existing adaptive rate as a usable input. It did not solve a critical positive-response, meeting, normalization or conformal problem. Correcting that distinction is part of the research result.
-
-## 7. Verification boundary
+## 6. Verification boundary
 
 The new arithmetic checker uses integers and rational numbers. It reports the 2,187 auxiliary assignments, 409 marked-edge occupation identities from a separate untruncated current computation, 1,803 indexed Hessian checks with repetitions, 100 source Hessians, 35 sparse certificates and 13 adaptive certificates on seven finite models. It never uses the disputed coupling-monotonicity statement to accept a repaired inequality. General claims rest on the written switching/component proof and attributed finite inequalities.
 
-The architecture checker is exercised with deliberately corrupted registries, not only the valid one. Publication is accepted only after a scoped remote diff, all new/changed blob hashes, the final main ref and the unchanged predecessor tree are checked. No computation uses GitHub Actions. No claim is made to full independent audit of 293 files, rerunning all 49 historical checkers, independent-agent review or proof-assistant certification.
+The consistency checker rejects deliberately corrupted dependency registries. It does not validate analytic proofs or discover undeclared premises. The arithmetic replay above does not constitute an independent audit of every historical proof or checker, an independent-agent review or proof-assistant certification.

@@ -1,6 +1,6 @@
 # Source-averaged sector budgets and sparse-interface current decoupling
 
-Research date: 2026-10-05. Read baseline: `d53062e4dbc409726d931ec18d2cc0e9d6697402`. Original obligation: O3. Only the existing pro unit is writable. No original CFT obligation is completed.
+Research date: 2026-10-05. Original obligation: O3. No original CFT obligation is completed.
 
 The central new observation is a bound on the probability of a block's boundary source sectors in the ACTUAL nonnegative-source average. It cancels small-sector denominators in the preceding three-terminal stability estimate. It also controls the full hidden intersection, rather than only projected connectivity, when a block has a sparse interface. For free subgraphs of the critical cubic lattice with m terminals separated by distance R, both the physical normalized fourth defect and augmented collision change by at most C m(m-1)/(1+R) on removing the block, uniformly over every finite source-bearing exterior. This is not a bound for the dense boundary of an ordinary growing cubic box. No general h<=g, A<=2delta, or positive critical defect is proved.
 

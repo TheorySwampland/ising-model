@@ -1,6 +1,6 @@
 # A contact-corrected cubic witness for native nonlinear prediction
 
-Research date: 2026-10-05. Read starting main: `a4c37a67507c47c07168f750051d51ad120e9670`. Original obligation: O3. The predecessor is read-only. No original obligation is completed.
+Research date: 2026-10-05. Original obligation: O3. No original obligation is completed.
 
 The recent [native channel comparison](native-channel-universality.md) compares complete observation experiments but does not supply a nonlinear excess over their covariance-based predictors. This note supplies an exact cubic witness and a lower bound in terms of the original fourth defect, after removing repeated observation labels. On the actual critical lattice this removal loses only O(1/chi_N) of the defect, uniformly over all large scales. Thus a nonvanishing fourth defect would force nonvanishing nonlinear prediction at any fixed positive inverse-susceptibility intensity. The unconditional lower certificate obtained here still vanishes. This is a calibrated implication and a native decaying lower bound, not an independently proved order-one critical excess.
 

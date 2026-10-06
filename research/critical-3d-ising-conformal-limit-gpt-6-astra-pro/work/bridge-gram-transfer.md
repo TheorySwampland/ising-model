@@ -1,6 +1,6 @@
 # Bridge response: positivity transport without an edge-monotonicity premise
 
-Research date: 2026-10-06. Starting live main: `74ee3df7713d74b12f6b8818363c2d2f4a9cf247`. Original obligation investigated: O3. Only the existing pro unit is writable. The predecessor and all historical mathematical files are unchanged. No original CFT obligation is completed.
+Research date: 2026-10-06. Original obligation investigated: O3. No original CFT obligation is completed.
 
 The preceding, still separately pending edge-response note proposes a general edge-monotonicity route. This note does NOT prove that route. It proves an exact response formula for a bridge between arbitrary looped components, a sum-of-squares comparison under an explicit rooted Gram condition, and preservation of that condition under root loading and source-free root extension. These give an all-source comparison for two previously certified cubes linked by an arbitrary source-bearing path. A separate all-size path calculation proves monotonicity for two endpoint sources, despite a negative ordinary derivative coefficient. Neither result covers closing a loop between two vertices already connected in the background.
 

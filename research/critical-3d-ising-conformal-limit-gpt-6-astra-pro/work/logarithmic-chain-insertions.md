@@ -1,6 +1,6 @@
 # Logarithmic chains, self-adjoint insertions, and the Coulomb obstruction
 
-Research date: 2026-10-04. Read-only starting main: `20caae81753241a53313d372760d599ee0392680`. This is a bounded R3 challenger investigation of original obligation O4. No O1--O5 obligation is completed. The predecessor, its proof bodies, and the concurrent O3 work are unchanged.
+Research date: 2026-10-04. This investigates original obligation O4. No O1--O5 obligation is completed.
 
 ## 1. What the takeover established and what this note changes
 
@@ -273,7 +273,7 @@ Reflected and unreflected strict-half-space tests have no cross contacts, so
 
 The map is invertible on polynomials and preserves the OS norm, hence induces a unitary between regular and full OS completions. It intertwines the insertion (3): its special mollifier is disjoint from all the tests in tau_t P, so no contact is contracted between the new factor and the old polynomial. It also intertwines translations. Sections 3--5 therefore transfer through this unitary. No Gibbs deconvolution or positivity of an ordinary residual probability law is required.
 
-Read-only dependency locators at the pinned commit:
+Predecessor dependency locators at commit `20caae81753241a53313d372760d599ee0392680`:
 
 * `work/compactness-route.md`: Wick bounds, polynomial OS space, moment convergence. The finite recursion and compact-smear estimates used here are reconstructed above.
 * `work/contact-moment-decomposition.md`: limiting contact expansion and normal ordering. The specific reduction used here is reconstructed in (20)--(22); higher cumulant and FK consequences are not used.

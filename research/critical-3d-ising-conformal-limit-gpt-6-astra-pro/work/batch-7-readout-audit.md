@@ -1,6 +1,6 @@
 # Batch 7 — observation admissibility and direct-target audit
 
-Date: 2026-10-03. Resumed remote main: `1f3623bf2f4f1a35261f6f425238d31994354384`; base tree: `2d1b41c8ada187c075f26baad866fba26fe557ef`. The predecessor subtree remains pinned to `bc5e56f23a2038a2aa6cc7f804ce2fb5a5c00b04`. The unchanged target is in [input/problem.md](../input/problem.md). Earlier batches are recorded in [the prior ledger](research-ledger.md).
+Date: 2026-10-03. The unchanged target is in [input/problem.md](../input/problem.md). Earlier finite comparison results are recorded in [the research ledger](research-ledger.md).
 
 ## Reassessment
 
@@ -20,8 +20,8 @@ A four-site plaquette supplies a strict violation under a color-sum readout. An 
 
 The [checker](../checks/check_gaussian_readout.py) and [report](../output/gaussian-readout-checks.json) were executed twice locally using `uv run --offline`; their two JSON outputs match byte for byte. All acceptance checks use exact rational arithmetic. The Gaussian statement uses an analytic tail bound rather than quadrature. The [self-review](review-gaussian-readout.md) lists the main sign, rank, and scope checks.
 
-## Evidence boundary and next step
+## Evidence boundary
 
-The positive theorem applies directly to finite cubic boxes; it does not establish a uniform small-signal remainder, a non-Gaussian critical tangent, or special conformal invariance. The rank obstruction concerns posterior-FKG Gaussian methods, not every conceivable covariance estimate or nonlinear observation. A plausible next target is a quantitative bound on the posterior covariance error for a deliberately non-FKG coarse readout, or a uniform even-information estimate for a growing-rank admissible experiment. The unresolved tree and source-sensitive loop estimates remain alternative routes.
+The positive theorem applies directly to finite cubic boxes; it does not establish a uniform small-signal remainder, a non-Gaussian critical tangent, or special conformal invariance. The rank obstruction concerns posterior-FKG Gaussian methods, not every conceivable covariance estimate or nonlinear observation. A quantitative bound on the posterior covariance error for a deliberately non-FKG coarse readout and a uniform even-information estimate for a growing-rank admissible experiment remain missing. The unresolved tree and source-sensitive loop estimates remain alternative routes.
 
-Ordinary git transport was attempted and failed DNS resolution in the execution environment. Authenticated Git-data writes are used only for a single-parent commit and fast-forward main. No temporary branch, Actions computation, or write to the predecessor is used. The external primary-source checks were methodological, not evidence that a current literature search had settled the full target.
+The external primary-source checks were methodological, not evidence that a current literature search had settled the full target.

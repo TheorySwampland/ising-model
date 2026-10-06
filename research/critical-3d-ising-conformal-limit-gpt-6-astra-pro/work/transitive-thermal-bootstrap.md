@@ -1,6 +1,8 @@
 # A restart-free thermal bootstrap on vertex-transitive finite graphs
 
-Research date: 2026-10-04. Read remote baseline: `f57a58ac24f670a63f996590aa20a54253c26e5e`. This is a conditional extension beyond the previous one-shot strengthening resolvent. An exact symmetry closure supplies an intrinsic susceptibility clock. The finite theorem below is valid on the stated symmetric graphs; its logarithmic-window corollary assumes a small original defect and a bubble/susceptibility comparison. Neither premise is proved for critical three-dimensional periodic boxes, and the theorem is not transferred to the specified infinite-volume free state.
+**Source qualification.** The conclusions here that import CJN coupling monotonicity (7) are conditional on an unresolved proof input; (7) itself is not refuted. The strengthened upper model is controlled; disputed raw domination and the lower-model weakening proof cannot be smuggled back into the signed result. See the [source reassessment](reassessment-2026-10-04.md) and [current registry](../input/research-plan.json) (`SIGNED_WINDOWS`).
+
+Research date: 2026-10-04. This is a conditional extension beyond the previous one-shot strengthening resolvent. An exact symmetry closure supplies an intrinsic susceptibility clock. The finite theorem below is valid on the stated symmetric graphs; its logarithmic-window corollary assumes a small original defect and a bubble/susceptibility comparison. Neither premise is proved for critical three-dimensional periodic boxes, and the theorem is not transferred to the specified infinite-volume free state.
 
 ## 1. Finite model, symmetry, and fixed normalization
 

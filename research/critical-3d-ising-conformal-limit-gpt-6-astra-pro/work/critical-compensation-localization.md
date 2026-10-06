@@ -1,6 +1,6 @@
 # Localizing the unbounded current compensation by finite spin partitions
 
-Research date: 2026-10-05. Read-only live baseline: `b1dc007ec7b05d9265eae84f8639e8364dd5ec91`. Original obligation investigated: O3. The predecessor remains read-only. All five complete CFT obligations remain open. The pending front-page synchronization is a separate batch; historical proof and evidence files are not rewritten.
+Research date: 2026-10-05. Original obligation investigated: O3. All five complete CFT obligations remain open.
 
 The target of a size-independent reverse comparison A<=2 delta was examined, but this investigation supplies neither a proof nor a counterexample. The new result is a localization of its exact positive correction. A weighted two-cluster measure has both marginals dominated by the original one-cluster law. Consequently even an unbounded induced-partition ratio has a tail bounded by a rooted-cluster escape probability. At the exact three-dimensional critical free state this proves total-variation convergence of the weighted correction, not only of bounded current events. A second deduction brackets A, delta and the correction using only finite free/wired spin partition functions and second moments. The brackets are exterior-uniform and become sharp for each FIXED source. No radius bound uniform in growing source scale, fixed transfer factor, or nonvanishing critical fourth defect is obtained.
 

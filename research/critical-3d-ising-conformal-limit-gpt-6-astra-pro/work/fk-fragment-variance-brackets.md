@@ -1,6 +1,6 @@
 # Variance-normalized finite-geometry brackets for the original fourth defect
 
-Research date: 2026-10-06. Read live main: `b63e3a31cc52e36d64d7b1928420a68bc476f9ab`. Original obligation investigated: O3. Only the pro unit is writable; the predecessor and all earlier mathematical bodies are unchanged. No original CFT obligation is completed.
+Research date: 2026-10-06. Original obligation investigated: O3. No original CFT obligation is completed.
 
 The previous endpoint-first protocol saturates a fixed-source defect after exploring complete source clusters, but its expected query count is infinite in the critical state. The present estimate does not require completing any cluster or locating its outer boundary. Certified connected FRAGMENTS already give an upper defect certificate. Their expected captured quadratic source mass determines a volume-independent lower error bar. A separate conditional-moment identity explains the relation to posterior certificates without claiming that arbitrary observations are positivity preserving. The new budget is a fraction of the ORIGINAL source variance, not a fourth power of unresolved l1 mass or an assumption of a finite mean exploration time.
 

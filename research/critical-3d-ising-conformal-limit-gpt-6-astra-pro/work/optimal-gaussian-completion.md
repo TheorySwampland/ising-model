@@ -1,6 +1,6 @@
 # Optimal posterior-FKG completion of a Gaussian block average
 
-Written 2026-10-03, continuing commit `94810a435298de71ed4c71f293f21c185743a644`. This note uses the exact cubic admissibility criterion proved in [the readout note](gaussian-readout-admissibility.md), after checking its forest-saturation argument directly. The unchanged continuum target remains unresolved.
+Written 2026-10-03. This note uses the exact cubic admissibility criterion proved in [the readout note](gaussian-readout-admissibility.md), after checking its forest-saturation argument directly. The unchanged continuum target remains unresolved.
 
 The previous rank bound concerns arbitrary admissible Gaussian observations. A stronger question is relevant to the research route: how many microscopic observations are required to augment a prescribed macroscopic observation without discarding its information? For a weak positive block average, both the minimum number of output coordinates and minimum total precision can be determined exactly.
 

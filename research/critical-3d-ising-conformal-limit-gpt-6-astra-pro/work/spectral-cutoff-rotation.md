@@ -1,6 +1,6 @@
 # Spectral-cutoff tubes and rotation with a Coulomb tail
 
-Research date: 2026-10-04. Starting remote main: `0b4ca85cd156096becf814529095c4fbba936979`. Original obligation addressed: the Euclidean-symmetry component of O4. The fixed-power full limit, non-Gaussianity and special conformal covariance are not proved. Only the continuation unit is writable.
+Research date: 2026-10-04. Original obligation addressed: the Euclidean-symmetry component of O4. The fixed-power full limit, non-Gaussianity and special conformal covariance are not proved. Only the continuation unit is writable.
 
 This note resolves the analytic obstruction left in [logarithmic-chain-insertions.md](logarithmic-chain-insertions.md) under the explicit hypotheses below. Spectral cutoffs have bounded products. Their errors on real point vectors are doubly exponentially small; the maximum principle propagates those errors to complex domains. The resulting scalar and vector limits, rather than unjustified products of unbounded operators, supply ordered tubes. A quantitative two-middle-insertion argument then gives angular growth `O((1+|b|) exp(3|b|))` and kills every nonconstant cubic angular mode.
 
@@ -321,7 +321,7 @@ The regular densities carry no diagonal measure and their Wick majorants are loc
 
 The self-adjoint insertion construction and its raw point-chain action come from [the preceding proof](logarithmic-chain-insertions.md), Sections 2--5. This note supplies the additional point-vector domain limit, the uniform real-family estimate (5), the weighted spectral tail (6), propagation lemma, cutoff tube construction, and full quantitative angular removal. The older bounded-insertion theorem is not used as an input for these steps.
 
-Read-only predecessor locators at the starting commit, all under `research/critical-3d-ising-conformal-limit/`, are:
+Predecessor dependency locators at commit `0b4ca85cd156096becf814529095c4fbba936979`, all under `research/critical-3d-ising-conformal-limit/`, are:
 
 * `work/arbitrary-tangent-covariance.md` and `work/radial-mass-representation.md`, for the proposed tangent covariance hypotheses.
 * `work/lattice-higher-point-convergence.md` and `work/higher-point-analyticity.md`, for the proposed separated representatives. Only separated continuity is assumed in the theorem here.

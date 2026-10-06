@@ -1,6 +1,6 @@
 # From captured FK variance to a reconstructed field law
 
-Research date: 2026-10-06. Read live main: `9d916cffadb75cded6729d98f71c064f3c6ef470`. Original obligations investigated: O2 and O3. Only the existing pro unit is writable. This is a finite transport and approximation theorem, not a construction of the critical CFT or a new positive critical defect.
+Research date: 2026-10-06. Original obligations investigated: O2 and O3. This is a finite transport and approximation theorem, not a construction of the critical CFT or a new positive critical defect.
 
 The preceding fragment bracket controls one fourth-moment functional. Here the same missing-variance budget controls the WHOLE reconstructed source field, all fixed mixed moments, and a local negative-Sobolev distance. Independent recoloring of certified fragments is sufficient; no complete cluster boundary has to be found. The source-biased inheritance construction is inherited from `source-martingale-deletion-coupling.md`, Sections 2--3, and is reconstructed rather than credited as new. The new application concerns fragments of the actual two-replica geometry, not a free deleted Ising model. Coefficientwise coloring comparisons provide stronger all-order moment errors than a bare Wasserstein estimate. An independent fourth-moment bracket needs no overlap colors once the fragment connectivity has been observed.
 

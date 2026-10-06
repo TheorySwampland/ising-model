@@ -1,5 +1,7 @@
 # Self-review: sparse bond response and harmonic truncation
 
+**Source qualification.** The original CJN-based Hessian argument below has an unresolved source-proof gap. The [CJN-free current repair](cjn-free-response-repair.md) establishes the finite sparse-response bound with the same constant 16 without that input; it does not establish arbitrary defect domination along weakening paths. See the [source reassessment](reassessment-2026-10-04.md).
+
 Research date: 2026-10-04. This is self-review plus separately organized exact computations, not independent-agent or proof-assistant certification.
 
 * The dilution strategy is attributed to Liu--Panis--Slade Appendix B. Its published translation-invariant torus specialization is not silently used on a local source or in a free box. The current note supplies every localization step. The smaller Hessian constant uses an additional, explicitly identified CJN theorem. No first claim to sparse dilution or Ursell monotonicity is made.

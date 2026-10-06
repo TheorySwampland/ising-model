@@ -1,6 +1,6 @@
 # A fixed-dilation obstruction for the proposed boundary-ratio criterion
 
-Research date: 2026-10-06. Read live main: `3590abccbb2d56257a9107d7e3798f7faed37f21`. Original obligations investigated: O2 and O3. Only the existing pro unit is writable. All earlier proof bodies, the predecessor and the original target are preserved.
+Research date: 2026-10-06. Original obligations investigated: O2 and O3.
 
 The preceding [boundary-normalized capture theorem](boundary-normalized-variance-capture.md) proves a useful SUFFICIENT approximation criterion, but leaves its fixed-dilation application open. This note shows that the proposed full-sequence fixed-dilation smallness of that criterion is FALSE in the specified critical three-dimensional model. This does not refute the capture theorem, colored variance capture itself, or the CFT conjecture. It rules out one overstrong intermediate target, using only ordinary boundary comparison, MMS, and critical bubble divergence. No anomalous exponent, regular variation, scaling-limit hypothesis, or disputed cumulant monotonicity is assumed.
 

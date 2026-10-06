@@ -1,6 +1,6 @@
 # Source-cluster collisions, the bubble scale, and the deletion-loss distinction
 
-Research date: 2026-10-03. Read baseline: `a384d2f26238e8cf571703f1fa3c60c52cf9ec44`, restoring the exact selected-scale tree of local commit `15c95b1022605e80243816475fdcc384b38c7b5d`. This note changes from a finite-order channel expansion to a geometric question. A known two-visit current inequality gives a source-sensitive second moment and a positive collision probability at the actual bubble scale. An exact deletion identity and a one-edge guard explain why that collision estimate is not already a fourth-defect lower bound.
+Research date: 2026-10-03. This note changes from a finite-order channel expansion to a geometric question. A known two-visit current inequality gives a source-sensitive second moment and a positive collision probability at the actual bubble scale. An exact deletion identity and a one-edge guard explain why that collision estimate is not already a fourth-defect lower bound.
 
 ## 1. Model, marked mixture, and the checked two-visit input
 

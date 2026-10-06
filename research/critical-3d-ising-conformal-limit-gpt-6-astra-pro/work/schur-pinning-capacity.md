@@ -1,6 +1,6 @@
 # Schur pinning and a dilute critical covariance response
 
-Research date: 2026-10-04. Starting main: `b215e1914a2d429739dac8ee213d97b37c4ce7b1`. Original obligation: O3. The preceding magnetic budget controls small deterministic perturbations. This note constructs an order-one covariance response at a larger, spatially distributed budget on the actual critical lattice. A Gaussian-compatible calibration then identifies why that response is not an original fourth-defect lower bound. The predecessor is read-only. No complete O1--O5 obligation is discharged.
+Research date: 2026-10-04. Original obligation: O3. The preceding magnetic budget controls small deterministic perturbations. This note constructs an order-one covariance response at a larger, spatially distributed budget on the actual critical lattice. A Gaussian-compatible calibration then identifies why that response is not an original fourth-defect lower bound. No complete O1--O5 obligation is discharged.
 
 The main finite statement is that conditioning any prescribed set of spins to plus, from a nonnegative-field reference, leaves a connected covariance no larger in Loewner order than the corresponding Gaussian Schur complement. A finite-field version is an inverse-covariance bound. These are deductions from the DSS theorem, not claims that Ising conditional laws are Gaussian or that free vertex deletion is Gaussian conditioning.
 

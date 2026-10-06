@@ -2,7 +2,7 @@
 
 Written 2026-10-03 after the partition obstruction batches. This note returns to the microscopic information estimate used for the critical-lattice target. It proves a quantitative analytic reduction, including a version that only needs covariance control in a shrinking field cube. The required uniform covariance bound for the actual critical cubic-lattice overlap law is **not** proved here. Neither the preceding finite partition results nor the concurrently added Gaussian-completion theorem supplies it.
 
-The concurrent remote integration base is `cfbd0fe7bc5a65c684234fdcc33484374fa5e48e`. The finite fourth-defect identity in [the Gaussian-readout note](gaussian-readout-admissibility.md) was read directly; its coordinate-channel case is rederived below. The predecessor remains read-only.
+The concurrent remote integration base is `cfbd0fe7bc5a65c684234fdcc33484374fa5e48e`. The finite fourth-defect identity in [the Gaussian-readout note](gaussian-readout-admissibility.md) was read directly; its coordinate-channel case is rederived below.
 
 ## 1. A finite symmetric input and the precise covariance hypothesis
 

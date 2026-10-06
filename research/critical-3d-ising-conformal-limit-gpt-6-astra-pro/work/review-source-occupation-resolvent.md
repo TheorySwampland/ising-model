@@ -1,6 +1,6 @@
 # Self-review: conditional source occupation and deleted replica-product transport
 
-Research date: 2026-10-03. Read baseline: `8abc022c79eab4309fd08ca8fe20f97de3aa03cf`; the separate charge-trace batch is restored as `1a618192923518b921378407a7dd3df02ab572df`. This is a self-review with exact finite checks, not independent-agent or proof-assistant certification.
+Research date: 2026-10-03. This is a self-review with exact finite checks, not independent-agent or proof-assistant certification.
 
 * Gaussian spin-field convergence with all mixed smooth moments is an explicit hypothesis. It supplies delta_N tending to zero. The selected a>3/2 envelope and separated covariance convergence are additional stated assumptions; none is established on the full critical sequence by this batch.
 * Two independent copies of the source-specific FK coupling give the product estimate. Products of rough fields are not obtained by a continuous-mapping assertion in negative Sobolev spaces. Their ultraviolet error is checked from the squared covariance and the exact independent-replica covariance formula.

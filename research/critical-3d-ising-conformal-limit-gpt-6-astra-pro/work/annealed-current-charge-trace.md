@@ -1,6 +1,6 @@
 # An annealed pairing of the independent field with its source-current charge
 
-Research date: 2026-10-03. Read baseline: `e6f928606433b02049b3e206b21fd8870a512697`. The preceding field-transport theorem rightly leaves a singular pairing problem. This note resolves the INDEPENDENT, undeleted side of that problem: a freshly sampled original field can be integrated against the independently sampled current occupation charge, with uniformly removable microscopic smoothing. On a Gaussian Coulomb candidate its limit is an explicitly nondegenerate conditional Gaussian variable. This is an integrated charge pairing, not a construction of all point values or of the full restriction of the field to a fractal set.
+Research date: 2026-10-03. The preceding field-transport theorem rightly leaves a singular pairing problem. This note resolves the INDEPENDENT, undeleted side of that problem: a freshly sampled original field can be integrated against the independently sampled current occupation charge, with uniformly removable microscopic smoothing. On a Gaussian Coulomb candidate its limit is an explicitly nondegenerate conditional Gaussian variable. This is an integrated charge pairing, not a construction of all point values or of the full restriction of the field to a fractal set.
 
 The companion `deleted-charge-trace-boundary-layer.md` treats the genuine deleted field. Independence is essential below and is never assigned to a source-biased original replica.
 

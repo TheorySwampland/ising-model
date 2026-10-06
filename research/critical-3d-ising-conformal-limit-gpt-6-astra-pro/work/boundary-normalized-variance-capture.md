@@ -1,6 +1,6 @@
 # Boundary-normalized capture of the original source variance
 
-Research date: 2026-10-06. Read live main: `3ff012341dcc16345825235b4449ae0ccec8cc69`. Original obligations investigated: O2 and O3. Only the existing pro unit is writable. The predecessor and all earlier mathematical bodies remain unchanged. No original CFT obligation is completed.
+Research date: 2026-10-06. Original obligations investigated: O2 and O3. No original CFT obligation is completed.
 
 The preceding fragment transport theorem assumes that the observed colored-FK fragments capture almost all of the original source variance. Its available boundary estimate carries an l1-source/standard-deviation factor which can grow. This note removes that factor: a small ORIGINAL-temperature plus-boundary source mean, divided by the original free standard deviation, suffices with an explicit modulus of order b sqrt(log(1/b)). It does not prove that this boundary ratio is small on fixed-dilation critical buffers. The color-selective comparison and positive-source GHS mechanism are inherited finite inputs, reconstructed below; no literature-priority claim is made.
 

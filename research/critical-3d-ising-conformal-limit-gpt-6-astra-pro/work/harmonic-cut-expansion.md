@@ -1,6 +1,6 @@
 # A positive harmonic-cut expansion for connection probability
 
-Research date: 2026-10-04. Read baseline: `2b2f569b13b0a804ce06b4d50893c8fb9e0fb477`. The preceding even-bridge formula counts a connected configuration once for every pair-separating bridge. Here harmonic voltage allocates a total mass of one across its separating cuts. Single-edge cuts give resistance-normalized bridges; larger cuts account positively for cycles. The resulting finite identity is exact, not a Taylor expansion or a critical estimate. Its Ising application is in `electrical-source-contact.md`.
+Research date: 2026-10-04. The preceding even-bridge formula counts a connected configuration once for every pair-separating bridge. Here harmonic voltage allocates a total mass of one across its separating cuts. Single-edge cuts give resistance-normalized bridges; larger cuts account positively for cycles. The resulting finite identity is exact, not a Taylor expansion or a critical estimate. Its Ising application is in `electrical-source-contact.md`.
 
 ## 1. Finite network and the information retained
 

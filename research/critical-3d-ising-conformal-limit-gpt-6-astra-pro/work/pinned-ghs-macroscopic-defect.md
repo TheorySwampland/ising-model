@@ -1,6 +1,6 @@
 # One-spin GHS and a macroscopically separated fourth-defect certificate
 
-Research date: 2026-10-04. Read starting main: `d5b6dd624e1318a198d956be065c033e3c2d8382`; preceding evidence restoration: `f82fd4d8cc4ee1bcf2a89e6e6d6727a51fce1110`. The original obligation is O3. The predecessor remains read-only. No original complete obligation is solved.
+Research date: 2026-10-04. The original obligation is O3. No original complete obligation is solved.
 
 For each fixed nonzero nonnegative f in C_c^infty(R^3), this note obtains constants epsilon_f,c_f>0 such that the specified critical infinite free state satisfies, at every sufficiently large N,
 

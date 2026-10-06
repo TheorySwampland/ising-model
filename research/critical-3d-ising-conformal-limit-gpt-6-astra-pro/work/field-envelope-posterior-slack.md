@@ -1,6 +1,6 @@
 # Field envelopes, arbitrary pin patterns, and nonlinear posterior slack
 
-Research date: 2026-10-05. Read starting remote main: `b92730d18d55ffd4b03a183ccee25a901d0653c6`. Original obligations investigated: O1/O2 through the arbitrary-support phase comparison, and O3 through the full microscopic posterior. The preceding series-parallel batch is pending publication and is kept as a separate, byte-preserved patch. The predecessor remains read-only. No original obligation is discharged.
+Research date: 2026-10-05. Original obligations investigated: O1/O2 through the arbitrary-support phase comparison, and O3 through the full microscopic posterior. The preceding series-parallel batch is pending publication and is kept as a separate, byte-preserved patch. No original obligation is discharged.
 
 This note removes graph and support-size restrictions for a REAL-field covariance comparison and an independently SIGN-AVERAGED phase comparison. It does not prove the deterministic characteristic-modulus order needed by the growing-source Lee--Yang route. A consequence for arbitrary many prescribed spin observations bounds the entire nonlinear posterior-mean advantage by an all-plus Schur slack; an exact path example shows that this slack supplies no reverse lower bound. These are finite-model deductions and their fixed-support critical-state consequences, not a new scaling limit or a positive limiting fourth defect.
 

@@ -1,6 +1,6 @@
 # A positive scalar thermal-curvature kernel
 
-Research date: 2026-10-04. Read remote baseline: `13fb0448ffbdd40e7627c33f506bc4b407d79aae`. The concurrent parity-core/minimum-cut work is preserved. This note extends the positive-source FK color construction from genuine deletion to arbitrary componentwise weakening of pair couplings. It then differentiates the scalar convex-order comparison. The result controls the bond response of every twice differentiable scalar observable, not only its quadratic term. No critical limit is assumed in this note.
+Research date: 2026-10-04. The concurrent parity-core/minimum-cut work is preserved. This note extends the positive-source FK color construction from genuine deletion to arbitrary componentwise weakening of pair couplings. It then differentiates the scalar convex-order comparison. The result controls the bond response of every twice differentiable scalar observable, not only its quadratic term. No critical limit is assumed in this note.
 
 ## 1. Model and the source-specific martingale
 

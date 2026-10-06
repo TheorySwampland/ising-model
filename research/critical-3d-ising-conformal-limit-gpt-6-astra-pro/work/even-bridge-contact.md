@@ -1,6 +1,6 @@
 # Exact even-bridge insertion and the source-packing boundary energy
 
-Research date: 2026-10-04. Read baseline: `4762072426dc8b56d4044a2166da812ff9f02d77`. This returns from growing populations and weak limits to a local finite-energy operation. It identifies the adjacency of the ACTUAL accepted source-packing pair with pair-separating bridges of the physical TWO-sourced-current experiment. The coefficients, endpoint marks and normalization are exact. A positive critical defect bound is not obtained: native adjacency and conditional pivotal multiplicity still need estimates.
+Research date: 2026-10-04. This returns from growing populations and weak limits to a local finite-energy operation. It identifies the adjacency of the ACTUAL accepted source-packing pair with pair-separating bridges of the physical TWO-sourced-current experiment. The coefficients, endpoint marks and normalization are exact. A positive critical defect bound is not obtained: native adjacency and conditional pivotal multiplicity still need estimates.
 
 ## 1. Three probability objects, kept distinct
 

@@ -1,6 +1,8 @@
 # Local growing thermal windows in the specified infinite free state
 
-Research date: 2026-10-04. Baseline: `60c37f34e88084305073a13e4a24d2abe1ade78a`. This note explains exactly how the nontransitive bootstrap applies to local modifications of the original infinite-volume free critical state. It does not replace that state by a periodic model or by a free box the size of its observation window. The selected-scale and small-defect conditions below remain hypotheses. The new conclusion is conditional thermal stability, not an independently nonzero response.
+**Source qualification.** The conclusions here that import CJN coupling monotonicity (7) are conditional on an unresolved proof input; (7) itself is not refuted. The strengthened upper model is controlled; disputed raw domination and the lower-model weakening proof cannot be smuggled back into the signed result. See the [source reassessment](reassessment-2026-10-04.md) and [current registry](../input/research-plan.json) (`SIGNED_WINDOWS`).
+
+Research date: 2026-10-04. This note explains exactly how the nontransitive bootstrap applies to local modifications of the original infinite-volume free critical state. It does not replace that state by a periodic model or by a free box the size of its observation window. The selected-scale and small-defect conditions below remain hypotheses. The new conclusion is conditional thermal stability, not an independently nonzero response.
 
 ## 1. The actual state and normalization
 

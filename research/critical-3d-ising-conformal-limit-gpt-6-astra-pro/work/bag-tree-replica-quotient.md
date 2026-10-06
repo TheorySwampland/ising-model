@@ -1,6 +1,6 @@
 # Replica-sign quotient on tree partitions: covariance without a global loop cost
 
-Research date: 2026-10-03. Read baseline: `f4cfe3f1bb0eba7b2e4f88bf2d1d3aa6ba43a8a8`. This note replaces the previous product of all loop costs by an exact finite-state representation across separators. It covers arbitrarily many overlapping microscopic cycles in a fixed-width strip. It does not prove a critical bulk-cube covariance or spectral-gap estimate.
+Research date: 2026-10-03. This note replaces the previous product of all loop costs by an exact finite-state representation across separators. It covers arbitrarily many overlapping microscopic cycles in a fixed-width strip. It does not prove a critical bulk-cube covariance or spectral-gap estimate.
 
 ## 1. Tree partitions and the covariance envelope
 

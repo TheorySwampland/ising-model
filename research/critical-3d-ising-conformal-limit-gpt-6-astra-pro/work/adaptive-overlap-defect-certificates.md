@@ -1,6 +1,6 @@
 # Adaptive replica-overlap certificates for the physical fourth defect
 
-Research date: 2026-10-06. Read remote main: `4719eb8ed87f5b659ff64879ea0dd9954db40641`. Original obligation: O3. Only the existing pro unit is writable; the predecessor and existing mathematical bodies are unchanged. No original CFT obligation is completed.
+Research date: 2026-10-06. Original obligation: O3. No original CFT obligation is completed.
 
 This note returns from the augmented-current comparator to the original fourth defect. Coordinate-by-coordinate observation of the overlap of TWO independent Ising replicas produces increasing, nonnegative lower certificates for the original defect. Adaptive choices and bounded stopping are allowed, with their actual history probabilities. The finite certificate is computable from ordinary spin moments and is exact when all vertices of a finite graph are observed. Every fixed finite certificate transfers to the specified critical infinite-volume free state. Neither exact saturation after observing all overlaps in that infinite state nor a scale-uniform positive certificate is asserted.
 

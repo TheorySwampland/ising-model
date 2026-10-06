@@ -1,6 +1,8 @@
 # A local thermal bootstrap without transitivity
 
-Research date: 2026-10-04. Read baseline: `60c37f34e88084305073a13e4a24d2abe1ade78a`. The preceding logarithmic strengthening window uses exact equal-row identities on transitive graphs. The argument here replaces them by a first-crossing estimate on the actual local covariance operator. It works on arbitrary finite free graphs, with a positive source on the changed endpoints and an original square-row bound. Its asymptotic window grows like log log(1/D4), rather than the earlier log(1/D4). The square-row hypothesis is stronger than a bubble operator bound alone. No positive critical defect or thermal-response lower bound is proved.
+**Source qualification.** The conclusions here that import CJN coupling monotonicity (7) are conditional on an unresolved proof input; (7) itself is not refuted. The strengthened upper model is controlled; disputed raw domination and the lower-model weakening proof cannot be smuggled back into the signed result. See the [source reassessment](reassessment-2026-10-04.md) and [current registry](../input/research-plan.json) (`SIGNED_WINDOWS`).
+
+Research date: 2026-10-04. The preceding logarithmic strengthening window uses exact equal-row identities on transitive graphs. The argument here replaces them by a first-crossing estimate on the actual local covariance operator. It works on arbitrary finite free graphs, with a positive source on the changed endpoints and an original square-row bound. Its asymptotic window grows like log log(1/D4), rather than the earlier log(1/D4). The square-row hypothesis is stronger than a bubble operator bound alone. No positive critical defect or thermal-response lower bound is proved.
 
 ## 1. Finite data and attributed inputs
 

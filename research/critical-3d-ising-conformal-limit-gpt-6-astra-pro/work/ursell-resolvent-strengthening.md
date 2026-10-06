@@ -1,6 +1,6 @@
 # Resolvent transport of the fourth Ursell tensor under strengthening
 
-Research date: 2026-10-04. Read remote baseline: `ce75b4a2e564ed3418db4fb697d3c01a65d4726d`. The previous response metric controls weakening because the original raw defect dominates every weakened model's defect. It explicitly did not supply that domination after strengthening. This note bounds the strengthened defect by a positive, computable transport of the ORIGINAL fourth Ursell tensor. The sixth-Ursell sign is the essential additional input. The companion applies the result to a signed box of local thermal perturbations. No critical lower bound or conformal scaling limit is proved.
+Research date: 2026-10-04. The previous response metric controls weakening because the original raw defect dominates every weakened model's defect. It explicitly did not supply that domination after strengthening. This note bounds the strengthened defect by a positive, computable transport of the ORIGINAL fourth Ursell tensor. The sixth-Ursell sign is the essential additional input. The companion applies the result to a signed box of local thermal perturbations. No critical lower bound or conformal scaling limit is proved.
 
 ## 1. Conventions and the external sign theorem
 

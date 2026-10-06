@@ -1,6 +1,6 @@
 # Gaussian macroscopic sources with persistent microscopic nonlinear prediction
 
-Research date: 2026-10-05. Starting remote main: `a4c37a67507c47c07168f750051d51ad120e9670`. Original obligation investigated: O3. The preceding cubic-excess batch is restored separately, with its one-way implication unchanged. The predecessor is read-only. No original obligation is completed.
+Research date: 2026-10-05. Original obligation investigated: O3. The preceding cubic-excess batch is restored separately, with its one-way implication unchanged. No original obligation is completed.
 
 This note closes a calibration question rather than proving a critical-lattice lower bound. It constructs connected, homogeneous, zero-field, free-boundary pair-Ising graphs of maximum degree four for which the variance-normalized source converges to a standard Gaussian, with every moment, while full weak Gaussian observations at inverse source-susceptibility strength retain an order-one advantage over optimal linear prediction. The same conclusion holds for binary observations and for erasures with the fixed-coefficient linear benchmark. A spatially concentrating witness of degree three already detects the advantage.
 

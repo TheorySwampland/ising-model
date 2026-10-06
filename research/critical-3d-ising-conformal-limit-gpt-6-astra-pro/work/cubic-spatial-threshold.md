@@ -1,6 +1,6 @@
 # Cubic prediction needs integrable spatial control, not a Hilbert--Schmidt covariance
 
-Research date: 2026-10-05. Starting remote main: `99f1af9d199676235019c07b37dfe2d013545fe9`. Original obligation investigated: O3. Only the existing pro unit is writable; the predecessor remains read-only. No complete original obligation is discharged.
+Research date: 2026-10-05. Original obligation investigated: O3. No complete original obligation is discharged.
 
 This note changes the spatial threshold for the **entire degree-at-most-three prediction sector**, not for the complete posterior. Under the native all-inner-scale condition with any exponent a>0, a small fourth defect for one fixed positive test quantitatively forces every cubic Gaussian-observation predictor of every unchanged fixed smooth source to have small advantage over the best linear predictor. All spatial coefficient tensors, including scale-dependent and concentrating tensors, are included. The bound is uniform on bounded observation-strength intervals. Such scales exist unconditionally in the critical model for every fixed a<3/2; the earlier full-posterior theorem needed the unproved strict upper-growth condition rho>3/2.
 

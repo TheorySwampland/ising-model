@@ -1,6 +1,6 @@
 # A positive-source martingale coupling for actual Ising deletion
 
-Research date: 2026-10-03. Read baseline: `aa6de53198603e75c4e556fab0224e9d1cd417b4`. The preceding batch proved covariance-operator stability but explicitly did not prove a deleted field-law limit. The present finite coupling supplies that missing transfer. It does not prove a reverse capacity-to-deletion-loss estimate or exclude a Gaussian critical branch.
+Research date: 2026-10-03. The preceding batch proved covariance-operator stability but explicitly did not prove a deleted field-law limit. The present finite coupling supplies that missing transfer. It does not prove a reverse capacity-to-deletion-loss estimate or exclude a Gaussian critical branch.
 
 The construction uses the standard Edwards--Sokal random-cluster representation, whose relevant finite identities and monotone coupling are derived below. No first claim to that representation, general coupling theory, or literature-wide novelty is made. The useful result here is a source-specific martingale with a single coupling controlling every dominated signed probe and a nonnegative error covariance suitable for distribution-space estimates.
 

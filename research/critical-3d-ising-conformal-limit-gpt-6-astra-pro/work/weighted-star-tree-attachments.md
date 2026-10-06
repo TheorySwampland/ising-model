@@ -1,6 +1,6 @@
 # Weighted star information and source-free tree attachments
 
-Written 2026-10-02, continuing commit `26c355912312cec7ac7eeb1a1e49ba7afab226e2`. This is an auxiliary finite-model result, not a construction of the critical three-dimensional field. The [original star proof](star-overlap-information.md) was reread directly, including the hidden-sign lemma and the arbitrary-prior channel comparison.
+Written 2026-10-02. This is an auxiliary finite-model result, not a construction of the critical three-dimensional field. The [original star proof](star-overlap-information.md) was reread directly, including the hidden-sign lemma and the arbitrary-prior channel comparison.
 
 ## 1. Weighted statement
 

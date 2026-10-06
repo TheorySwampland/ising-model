@@ -1,6 +1,6 @@
 # A source-resolved positive four-point channel kernel
 
-Research date: 2026-10-03. Read baseline: `7dd0e3f6b47707ce8861f58c1bccecd9240bf347`. This strengthens the preceding scalar [contrast order](defect-preserving-channel-order.md): positivity, endpoint domination and channel order hold separately at every four source labels. Polarization then covers different, possibly signed, source functions. Positivity is entrywise, not positive semidefiniteness after grouping labels into pairs. The original critical-lattice target remains unresolved.
+Research date: 2026-10-03. This strengthens the preceding scalar [contrast order](defect-preserving-channel-order.md): positivity, endpoint domination and channel order hold separately at every four source labels. Polarization then covers different, possibly signed, source functions. Positivity is entrywise, not positive semidefiniteness after grouping labels into pairs. The original critical-lattice target remains unresolved.
 
 ## 1. Rotated pair targets
 

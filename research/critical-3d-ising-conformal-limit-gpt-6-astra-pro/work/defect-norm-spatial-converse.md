@@ -1,6 +1,6 @@
 # A fourth-defect source norm and a spatially calibrated posterior converse
 
-Research date: 2026-10-05. Starting main: `b9a75365ae77287a53977d72a1fbeafa332e4fd5`. Original obligation investigated: O3, with a subsidiary clarification of the normalization premise. The predecessor remains read-only. All five complete original obligations remain open.
+Research date: 2026-10-05. Original obligation investigated: O3, with a subsidiary clarification of the normalization premise. All five complete original obligations remain open.
 
 The new finite deduction is a Holder inequality for the four-linear negative fourth cumulant on nonnegative sources. Its diagonal fourth root, evaluated at the absolute value of a signed source, is a genuine norm. Translation and finite covers then compare the normalized fourth defects of ANY two fixed nonzero nonnegative compact source shapes, uniformly in lattice scale. A single positive test detects Gaussianity of a stationary Ising field tangent; no independent choice of a larger low-defect envelope is necessary.
 
