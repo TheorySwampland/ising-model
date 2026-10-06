@@ -1,6 +1,6 @@
 # 当前状态
 
-更新：2026-10-06，续批。**原始联合问题尚未解决。** 完整题面见 [input/problem.md](../input/problem.md)。本轮已经把统一桥概率界和相对一步界提高到任意固定 \(0<\kappa<1/3\)，并加入实际向量接触白噪声、精确 Boolean Ward 交换、任意已有自旋切线的自动矩界及有界特征函数响应。所有新证明均有独立复核。下文区分实际格点定理、已有切线上的推论及仍缺失的共形抵消。
+更新：2026-10-06，续批。**原始联合问题尚未解决。** 完整题面见 [input/problem.md](../input/problem.md)。本轮已经把统一桥概率界和相对一步界提高到任意固定 \(0<\kappa<1/3\)，并加入实际向量接触白噪声、精确 Boolean Ward 交换、任意已有自旋切线的自动矩界及有界特征函数响应。随后完成正支撑源移动耦合、任意有限偶数枚远源的根簇比较，以及真空返回通量的原文重建。所有新主证明均有独立复核。下文区分实际格点定理、已有切线上的推论及仍缺失的共形抵消。
 
 ## 1. 实际临界模型中的统一远源估计
 
@@ -297,7 +297,116 @@ T_vg=-v\cdot\nabla g+(\Delta/3-1)(\operatorname{div}v)g,
 
 这些公式把任意候选自旋极限的无穷小响应识别为一个确定的特征泛函导数。特殊共形方向的该导数尚未证明为零，Ward 交换一致性本身不提供这个零值。
 
-## 7. 已明确的失败边界
+## 7. 源差异耦合与尚缺的返回控制
+
+### 沿总电流路径移动源，保留正确边缘分布
+
+令两份独立电流的源为 \(ur,vr\)，总电流 \(N=n_1+n_2\)。选取仅依赖 \(N\) 的简单正支撑路径 \(\gamma:u\to v\)，有窗口内路径时优先选它。每条路径边按 \(n_1(e)/N_e\) 或 \(n_2(e)/N_e\) 的概率，从相应颜色向另一颜色转移一单位。精确阶乘平衡
+\[
+\frac{J^{a+b}}{a!b!}\frac a{a+b}
+=\frac{J^{a+b}}{(a-1)!(b+1)!}\frac{b+1}{a+b}
+\]
+证明新电流对的分布恰为原两个源部门的交换。完整配置只在所选路径上改变，故
+\[
+\|\mu_{ur}|_{E\setminus E(W)}
+-\mu_{vr}|_{E\setminus E(W)}\|_{\rm TV}
+\le Q_{ur,vr}(u\not\leftrightarrow v\text{ within }W).
+\tag{10}
+\]
+这包括跨越窗口边界的边。奇偶差异图上交换整条边的计数也给出有效耦合，但正支撑版本允许正偶计数捷径，因而有更强的成功事件。
+
+此处复用的是标准带标签 switching 机制。新增的具体比较没有要求无关真空闭路不跨环；它也没有消去共同远源的条件化。精确总电流法则为
+\[
+\mathcal L_{ur,vr}(N)
+=\mathcal L_{\varnothing,uv}
+(N\mid r\in C_u),\qquad
+Q_{\varnothing,uv}(r\in C_u)
+=\frac{G(r-u)G(r-v)}{G(u-v)}.
+\tag{11}
+\]
+条件概率可以很小，不能以无条件的两点桥上界直接控制条件后的窗口失败。
+
+对固定近源 \(u,v\)，Panis 的原生乘积 IIC 局部极限还给出
+\[
+\lim_{R\to\infty}\sup_{r\notin\Lambda_R}
+Q_{ur,vr}(u\not\leftrightarrow v\text{ within }\Lambda_R)
+=Q_{u\infty,v\infty}(u\not\leftrightarrow v).
+\tag{12}
+\]
+右端仅含两份原生电流。其为零足以使这个独立电流耦合成功，不是外部边缘混合的必要条件：高维文献中边缘混合成立时，右端仍可为正。三维右端及其定量窗口控制尚未解决。
+
+### 四源通道的有界带符号运输
+
+再独立加入 \(n_3\sim\mu_{st}\)，以不移动的 \(r\) 为连接标记。路径转移前后的连接指示函数之差，精确平均为 \(p_{vr;st}-p_{ur;st}\)。逐步展开可写为
+\[
+p_{vr;st}-p_{ur;st}
+=\mathbb E^{ur,vr,st}
+\left[\sum_{e\in\gamma(N)}
+\mathbf1_{\{n_3(e)=0\}}
+\left(\mathbf1_{\{n_1(e)=0\}}
+-\frac{\mathbf1_{\{n_1(e)=1\}}}{N_e}\right)
+\mathcal P_e\right],
+\tag{13}
+\]
+其中 \(\mathcal P_e\) 是已执行较早转移、暂移去边 \(e\) 后的条件枢轴概率。括号内的**整个带符号有限和**属于 \([-1,1]\)，因为它是一个指示函数差的条件期望。没有由此主张逐边绝对可积、有限期望路径长或特殊共形抵消。有限颜色纤维上确有非零响应，排除了只靠该条件颜色平均自动得零的想法。
+
+完整证明、有限簇先取极限、条件总电流与奇偶边缘的精确法则、IIC 源假设均见 [parity-discrepancy-source-coupling.md](../work/parity-discrepancy-source-coupling.md)及[独立复核](../work/review-source-switching-couplings.md)。
+
+### 任意有限偶数枚远源
+
+对任意有限偶源集 \(B\)，记 \(C_B\) 为 \(Q_B=\mu_\varnothing\otimes\mu_B\) 中所有含源分量的并，且
+\[
+\omega_{st}(B)
+=\frac{G(s-t)g_{B\setminus\{s,t\}}}{g_B}
+=Q_B(s\leftrightarrow t)\in[0,1].
+\]
+精确 switching 与递归配对界给出
+\[
+Q_B(z\in C_B)
+\le\sum_{\{s,t\}\subset B}
+\omega_{st}(B)\frac{G(z-s)G(z-t)}{G(s-t)}.
+\tag{14}
+\]
+交换 \(C_B\) 外的两份电流，再结合第 1 节的统一桥界，对完整单电流根簇记录有
+\[
+\|\mathcal L_{\mu_B}(\mathcal R_S)
+-\mathcal L_{\mu_\varnothing}(\mathcal R_S)\|_{\rm TV}
+\le C_\kappa |S|\binom{|B|}{2}m^{-\kappa},
+\quad \operatorname{dist}_\infty(S,B)\ge m.
+\tag{15}
+\]
+观察整个半径 \(r<m\) 的球时，首入边界将预算改为
+\(C_\kappa r^2\binom{|B|}{2}(m-r)^{-\kappa}\)。
+因此 \(r=m^\alpha,\ |B|=O(m^\gamma)\) 且任意固定
+\(\alpha+\gamma<1/6\) 时可选 \(\kappa<1/3\) 使误差趋零。
+远源可以彼此靠近；常数和源数代价均已保留。结论仍不包括另外加入独立电流后的完整并集事件。
+见[多源证明](../work/multiple-remote-source-records.md)和[共同复核](../work/review-source-switching-couplings.md)。
+
+### 真空跨环项的确定出界通量
+
+对 EGPS [arXiv:2510.23423v1](https://arxiv.org/html/2510.23423v1) Lemma 6.1 及其 backbone 依赖重新逐式核对，得到
+\[
+\mathcal J_*(L)
+=\inf_{0\in S\subset\Lambda_{L-1}}
+\sum_{\substack{u\in S,\ v\notin S\\u\sim v}}
+\beta_c G_{S,\beta_c}(0,u)G_{\beta_c}(v,0),
+\qquad
+v_0(n,R)\le|\partial\Lambda_n|\mathcal J_*(R-n).
+\tag{16}
+\]
+证明在有限图上用最后命中分解、较小删边图上的 switching、及合法的首次到达 backbone 切分。选定跨 \(S\) 边优先的固定探索顺序，可以避免将回访终点的任意 trail 前缀误当作 first-target backbone。原文最后命中概率和只需要不超过一；相关等号、区域与源标签已在本 unit 的审查中逐项更正，没有修改外部文献或其他 unit。
+
+该 bound 通过局部事件收敛进入实际三维自由临界态，再与根簇记录比较结合：
+\[
+\mu_{uy}(\mathcal A(n,m))
+\le Cn^2\mathcal J_*(m-n)
++C_\kappa n^2(m-n)^{-\kappa},
+\qquad u,y\notin\Lambda_m.
+\tag{17}
+\]
+文献的好区域 Lemma 2.17 只在 \(d>4\) 陈述，\(d=4\) 有单独修改；没有得到 \(\mathcal J_*(L)\) 的三维衰减。把有限域相关函数直接替换成全空间红外上界，只产生三维中的常数量级界。此处给出的是具体待估量，而非已经完成的定量外部混合。见[完整重建](../work/review-vacuum-return-flux.md)及[独立复核](../work/review-vacuum-return-flux-independent.md)。
+
+## 8. 已明确的失败边界
 
 - **非负路径平均的共同支撑限制。** 宏观源运输的密度要求原第一电流已经命中共同终点；在所列两点标度假设下，其总变差距离下界趋于一。此结论不排除特定连接观测量的带符号抵消。
 - **确定性曲线避开源簇不消除四点缺陷。** 在所列两点假设下，单路径和同时路径的几何增益确实消失；同时路径还必须保留无源簇桥接项 \(\sum_{\Gamma_1,\Gamma_2}G_{uv}^2\)。这不说明归一化删域两点亏损消失。
@@ -312,7 +421,7 @@ T_vg=-v\cdot\nabla g+(\Delta/3-1)(\operatorname{div}v)g,
 
 这些边界以及 (1)–(8) 没有互相矛盾：本次移除了固定窗口平均比较中的一个障碍，保留宏观共形带符号响应的实际证明任务。
 
-## 8. 来源、复核与可重跑检查
+## 9. 来源、复核与可重跑检查
 
 固定奇场的核心自旋投影明确归于 plain unit 已存在的有界奇偶插入证明；3.3.2 提供阶乘插入的另一份证明及额外结果。本次新增导数分类、统一桥界和删域比较均说明其直接依赖。DSS 四阶正切片同样保留既有来源，没有作为本 unit 的原创结果。
 
@@ -327,7 +436,16 @@ ADC 的 switching、MMS、正谱与临界上下界逐项按版本核对；Panis 
 
 本轮另完整重跑了 [Boolean Ward 与接触代数检查](boolean-ward-structure-checks.json)：七点星的全部 128 个自旋配置、64 个条件中心身份、144 个极向量变换，以及四点环的全部 16 个 Walsh 基底与精确伴随交换式。去掉 Boolean 余项的负例确实失败。对应[来源记录](../input/boolean-ward-source-audit.json)固定旧证明的 blob，区别原始场白噪声、已有自旋切线上的推论和仍未证的共形响应。
 
-## 9. 原题义务
+另有[完整源 switching 精确检查](source-switching-checks.json)：解析求和全部整数计数后的 102 个总支撑／奇偶状态、三组完整外部计数比较、三组带标签纤维、96 个递归配对身份，以及两组四源加权命中界。正偶计数捷径与附着真空圈分别验证两种耦合的成功事件及其局限；非零枢轴见证固定总电流和第三电流，未冒充完整 Gibbs 平均。
+
+[并行原生路径容量审查](../input/concurrent-refresh-e31752d27c01.md)保留另一 unit 正确的
+\[
+\delta_N\ge c_f\,
+\frac{N G(Ne_1)}{1+2\sum_{j=1}^NG(je_1)}.
+\]
+该全尺度下界在允许的幂形状下仍可趋零。审查重建原始源平均与独立增广的正确比较，并证明路径顶点数无法替代容量：若集合在长 \(N\)、宽 \(r\) 的管内，则在所列下界核 \(G(x,y)\gtrsim(1+|x-y|)^{-p}\) 下容量至多 \(CNr^{p-1}\)。这只是确定性几何判别，不把这种形状当作实际原生簇的典型行为。要获得非消失缺陷，仍需原始原生法则下的空间分散或能量控制。
+
+## 10. 原题义务
 
 | 义务 | 当前状态 |
 |---|---|
@@ -337,4 +455,4 @@ ADC 的 switching、MMS、正谱与临界上下界逐项按版本核对；Panis 
 | O4：最终场的全部 OS 公理 | 未解决 |
 | O5：全部阶数、全部许可 Möbius 变换的完整协变 | 未解决 |
 
-本批得到的统一临界估计、局部源响应、实际接触白噪声和条件性的有界 Ward 公式均可继续使用。现有输入尚未证明 (C)、(8) 或第 6 节特征泛函的共形专属抵消，也未建立目标纯幂全极限和非高斯下界，因而不记作原题完成。
+本批得到的统一临界估计、局部源响应、实际接触白噪声、有界 Ward 公式、正支撑源耦合与多源记录界均可继续使用。现有输入尚未证明 (C)、(8) 或第 6 节特征泛函的共形专属抵消，也未建立第 7 节所需的三维定量返回控制、目标纯幂全极限和非高斯下界，因而不记作原题完成。

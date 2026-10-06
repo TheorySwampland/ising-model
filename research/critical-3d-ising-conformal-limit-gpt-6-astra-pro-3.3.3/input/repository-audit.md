@@ -72,3 +72,11 @@ Owner 继续研究的指示后，读取并固定远端 `21bffd256553e5c1d07b0ba5
 接触与 Ward 批的[固定来源记录](boolean-ward-source-audit.json)明确复用了 plain unit 的格点 Ward／六阶紫外系数、3.3.2 的条件中心化及标量辅助白噪声方法、pro unit 的配对／紧性／矩升级机制。新的向量场协方差严格正性、最低四阶投影、Boolean 交换余项和任意已有切线上的有界特征函数公式均另存完整推导。根研究者与独立复核者分别核查了实际临界遍历性所需的 ADCS 证明，以及 BDW 强分布拓扑连续性定理的条件和 Hermite 紧性步骤。
 
 在此批准备写入时，main 前进到 `e31752d27c01e6aeeb1c8fe7573df25caf94681d`，完整树为 `00fcb5252fe69b2fda51e1f325bb1bdea50ea1b4`。相对 `c8ac106...` 恰有一个并行提交、五份 pro unit 原生路径容量文件，本 unit 没有外来改动。该快照仅作为保留并行内容的写入基底；新并行数学结论是否采用，另按实际阅读及证明审查记录，不由提交信息直接认证。
+
+Ward 批最终以并发推进后的 `6a32221c206051b56da3ad854809823ecfca0572` 为父提交，无强制更新为 `215bb0d9d98aed5a85b46f4085b5b245bc087f9d`，树为 `743f68a7c91b06cd2a5f7b74cc42167e3a6b9fc9`。相对 e31752d 的新并发提交恰有二十四份 3.3.2 文件变化，本 unit 未变，因此在完整新树上重建本批。发布后逐一核对本批十五份文件的 Git blob 与模式，并保留其余 1134 个 blob 及模式，其中其他 unit 路径共 1086 个 blob。原始目标 O1–O5 未标作完成。
+
+对 e31752d 的[完整容量增量审查](concurrent-refresh-e31752d27c01.md)另外保存主证明、复核、source JSON 和其有限比较依赖的确切 blob；根研究者与独立研究者检查原生／独立增广的区别、源归一化和几何选点。其全尺度下界可采用但仍允许趋零。附加的细长管容量估计只诊断路径长度替代空间分散的局限。
+
+随后完成的[正支撑源移动耦合](../work/parity-discrepancy-source-coupling.md)与[多远源根簇界](../work/multiple-remote-source-records.md)均在本 unit 新建。标准 labelled switching 机制保留 Panis 和 ADC 的原始出处，有限阶乘平衡、条件化法则与临界 passage 另有完整证明。根研究者逐式复核，并用有理数检查器重跑全整数计数类别与固定总电流颜色纤维；具体 hash 与覆盖范围保存在[独立复核](../work/review-source-switching-couplings.md)。
+
+对 EGPS `arXiv:2510.23423v1` 的[真空返回通量审查](../work/review-vacuum-return-flux.md)只采用已完整重建的 Lemma 6.1 及其有限图依赖。根研究者、作者和另一独立研究者分别核对源部门、删除图、首次到达探索及无限体积量词。高维好区域 Lemma 2.17 没有作为三维输入；全文其他未审结论不因这次定向审查获得认证。

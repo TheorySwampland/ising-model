@@ -1,0 +1,179 @@
+{
+  "all_checks_exact": true,
+  "integer_current_law_truncated": false,
+  "graph_vertices": 6,
+  "graph_edges": 7,
+  "conditional_source_densities": {
+    "total_support_parity_states": 102,
+    "parity_states": 4,
+    "conditioning_probability": "6233863915833954829/185483363116001014429",
+    "conditional_density_nonconstant": true,
+    "hard_spin_ratio_range": [
+      "63108071597168009/3855678235069259609",
+      "1"
+    ],
+    "total_law_and_parity_projection_exact": true
+  },
+  "exterior_criteria": [
+    {
+      "window": [
+        0,
+        5
+      ],
+      "exterior_tv": "16752007184337280000/43637047410837683803",
+      "positive_support_failure": "16752007184337280000/43637047410837683803",
+      "parity_failure": "24714445599142593400/43637047410837683803"
+    },
+    {
+      "window": [
+        0,
+        1,
+        5
+      ],
+      "exterior_tv": "31732936099200000/566714901439450439",
+      "positive_support_failure": "31732936099200000/566714901439450439",
+      "parity_failure": "52855249143699000/566714901439450439"
+    },
+    {
+      "window": [
+        0,
+        1,
+        4,
+        5
+      ],
+      "exterior_tv": "31732936099200000/566714901439450439",
+      "positive_support_failure": "31732936099200000/566714901439450439",
+      "parity_failure": "52855249143699000/566714901439450439"
+    }
+  ],
+  "labelled_conditional_fibers": [
+    {
+      "total_counts": [
+        1,
+        2,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      "labelled_fiber_size": 2,
+      "path_edges": [
+        0,
+        6
+      ],
+      "positive_internal_connection": false,
+      "parity_internal_connection": false
+    },
+    {
+      "total_counts": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        2,
+        0
+      ],
+      "labelled_fiber_size": 4,
+      "path_edges": [
+        5
+      ],
+      "positive_internal_connection": true,
+      "parity_internal_connection": false
+    },
+    {
+      "total_counts": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        2,
+        2
+      ],
+      "labelled_fiber_size": 16,
+      "path_edges": [
+        5
+      ],
+      "positive_internal_connection": true,
+      "parity_internal_connection": false
+    }
+  ],
+  "signed_pivotal_witness": {
+    "third_current_counts": [
+      0,
+      0,
+      0,
+      1,
+      2,
+      0,
+      0
+    ],
+    "signed_response": "1/4",
+    "signed_pivotal_average": "1/4",
+    "nonzero_witness": true
+  },
+  "vacuum_cycle_cancellation": {
+    "vertices": 7,
+    "exact_exterior_tv": "0",
+    "independent_parity_cycle_disagreement": "81/3362"
+  },
+  "multiple_source_bounds": {
+    "recursive_pairing_checks": 96,
+    "weighted_bounds": [
+      {
+        "sources": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "root": 0,
+        "actual_hit": "38535094896359191361/103689401744081986001",
+        "half_source_sum": "42643910558930464322/103689401744081986001",
+        "weighted_pair_bound": "713052550657484949623282483374/1447331479009266464621396409709",
+        "unweighted_pair_bound": "1362828218982120895393055897931544012500463169427947279636606/883194305304059695725243200539412215357313801920365027211621"
+      },
+      {
+        "sources": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "root": 5,
+        "actual_hit": "318105922123271129/613546755882141929",
+        "half_source_sum": "353754709841164658/613546755882141929",
+        "weighted_pair_bound": "5899768243811330177365767166/8564091591770807482966842661",
+        "unweighted_pair_bound": "899382614863291690116519290289857287744871998145361988358/402000138964069046757051980218212205442564315849050990993"
+      },
+      {
+        "sources": [
+          2,
+          3,
+          4,
+          5
+        ],
+        "root": 0,
+        "actual_hit": "6122661461493239719/17762572501677969319",
+        "half_source_sum": "1138767758662306002622/3001874752783576814911",
+        "weighted_pair_bound": "18997132575399181167107207126594/41901175555724547404316694956899",
+        "unweighted_pair_bound": "22203216532611237724243512504964139806148445704278556375253193906/13809471911526184081736545531244018968128853871732262870891354251"
+      },
+      {
+        "sources": [
+          2,
+          3,
+          4,
+          5
+        ],
+        "root": 1,
+        "actual_hit": "7036576082120023975/17762572501677969319",
+        "half_source_sum": "7908526892168548750/17762572501677969319",
+        "weighted_pair_bound": "134356552054430803133657941250/247935950033873061564004112171",
+        "unweighted_pair_bound": "13814995662179338971467516304130677691553158247999651781336250/6285603965191708730876898284589903945438713642117552512922783"
+      }
+    ]
+  }
+}

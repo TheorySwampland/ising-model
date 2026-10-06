@@ -19,6 +19,23 @@
 
 这些结论尚未消除宏观特殊共形响应。[有界删域表达式](work/bounded-domain-conformal-response.md)仍给出明确的带符号目标；[一阶关口审查](work/first-order-conformal-gap.md)区分逐点速率与弱 Ward 恒等式所需的额外抵消。另一份[配对缺陷证明](work/paired-defect-contraction.md)把四阶累积量写成正压缩算子，并在明确极限假设下将分离四点协变写成有限 Möbius 变换的算子交织关系。该交织关系仍未证明。
 
+## 源移动、完整根簇与尚缺的返回通量
+
+[源差异路径耦合](work/parity-discrepancy-source-coupling.md)直接在两份独立有源电流的总支撑上选路，按每条边的精确计数比例转移一单位电流。标准 switching 机制给出正确的整个电流边缘分布，且只有所选路径上的计数改变。因此外部总变差由两枚近源能否在窗口内连通控制，不再要求无关的真空闭路避开环带。其代价也已精确保留：辅助总电流等于无源／近双源实验在远端伙伴被命中的事件下的条件分布；不能删掉这个稀有条件化。
+
+同一耦合把四源通道的移动差写成取值于 \([-1,1]\) 的带符号枢轴运输量。整体有界性不提供特殊共形方向的零值，也不允许把随机路径逐边取绝对值后无限求和。原生双 IIC 的窗口连通给出这条独立电流耦合的明确充分条件；它比外部边缘混合本身更强，三维中的所需估计仍未建立。
+
+[任意有限偶数枚远源](work/multiple-remote-source-records.md)则已有定量进展：完整单电流根簇记录的总变差由带实际源连接权重的两点桥和控制。若观察球半径为 \(r=m^\alpha\)、源数为 \(O(m^\gamma)\)，则任意固定 \(\alpha+\gamma<1/6\) 给出收敛，无需远源彼此按同一尺度分离。
+
+对尚缺的真空项，[原始文献通量审查](work/review-vacuum-return-flux.md)重建了 EGPS Lemma 6.1，明确 backbone 的首次到达切分及 mixed-domain switching，并得到三维跨环上界
+\[
+v_0(n,R)\le |\partial\Lambda_n|
+\inf_{0\in S\subset\Lambda_{R-n-1}}
+\sum_{\substack{u\in S,\ v\notin S\\u\sim v}}
+\beta_cG_S(0,u)G(v,0).
+\]
+这里 \(G_S\) 是所选有限自由域中的相关函数。该确定通量的三维衰减仍待证明；文献中的高维好区域结论不能直接移植。完整独立复核与源假设随推导保存。
+
 ## 实际接触场与 Ward 响应的新进展
 
 [向量接触白噪声](work/vector-contact-white-noise.md)证明：实际临界模型的归一化 DLR 平移接触密度 \(J_i\)，在 \(a^{3/2}\sum_x f(ax)J_i(x)\) 下沿全部实数网格收敛为协方差严格正的三分量白噪声。恢复平移接触所需的 \((2a)^{-1}\sum_x f(ax)J_i(x)\) 则不紧。白噪声的领先独立性仍留下 \(a^{5/2}\) 阶的自旋接触响应。[局域代数推导](work/contact-ward-stress-obstruction.md)还精确定位了该原始密度的最低四自旋极向量部分；旧 unit 已有的六阶紫外阻碍保持明确归属。
@@ -36,6 +53,9 @@
 
 | 主题 | 完整推导 | 独立复核 |
 |---|---|---|
+| 正支撑源移动耦合、精确条件化与有界枢轴响应 | [parity-discrepancy-source-coupling.md](work/parity-discrepancy-source-coupling.md) | [review-source-switching-couplings.md](work/review-source-switching-couplings.md) |
+| 任意有限偶数枚远源的完整根簇记录比较 | [multiple-remote-source-records.md](work/multiple-remote-source-records.md) | [review-source-switching-couplings.md](work/review-source-switching-couplings.md) |
+| 真空 one-arm 出界通量的原文重建与三维变分界 | [review-vacuum-return-flux.md](work/review-vacuum-return-flux.md) | [review-vacuum-return-flux-independent.md](work/review-vacuum-return-flux-independent.md) |
 | 任意已有自旋切线的有界特征函数 Ward 响应与交换式 | [characteristic-ward-tangents.md](work/characteristic-ward-tangents.md) | [review-characteristic-ward-tangents.md](work/review-characteristic-ward-tangents.md) |
 | 切线上的自动 Schwartz 矩界、整函数源变换与归一化预算 | [automatic-spin-tangent-moments.md](work/automatic-spin-tangent-moments.md) | [review-automatic-spin-tangent-moments.md](work/review-automatic-spin-tangent-moments.md) |
 | 实际向量接触白噪声、非紧接触归一化及最低四阶部分 | [vector-contact-white-noise.md](work/vector-contact-white-noise.md)、[contact-ward-stress-obstruction.md](work/contact-ward-stress-obstruction.md) | [review-vector-contact-white-noise.md](work/review-vector-contact-white-noise.md) |
@@ -64,4 +84,6 @@
 
 接触和 Ward 批的[来源清单](input/boolean-ward-source-audit.json)另固定了 plain unit 的既有 Ward 证明、3.3.2 的标量白噪声和 pro unit 的配对／矩升级机制，并列出实际临界遍历性与强分布空间连续性定理的使用范围。
 
-六份可重跑的整数／有理数检查位于 `code/`。新加入的 [Boolean Ward 与接触代数](output/boolean-ward-structure-checks.json)检查全部四点环 Walsh 基底、七点星配置及极向量变换。既有 [退火删域与电流耦合](output/annealed-domain-checks.json)、[配对缺陷与矩阵序](output/paired-defect-contraction-checks.json)、[四面体代数](checks/virial-tetrahedra.json)、[单路径与删域比值](output/current-path-checks.json)及[同时路径与无源桥接](output/simultaneous-current-path-checks.json)保留。它们验证有限公式；临界无限体积估计另有证明，没有由有限枚举推断临界指数、非高斯性或共形极限。
+对 e31752d27c01 的[原生路径容量审查](input/concurrent-refresh-e31752d27c01.md)保留另一 unit 的正确全尺度缺陷下界、原始源权重和独立增广实验。该下界仍可衰减；审查另外证明仅有很多路径顶点不足以提供不消失缺陷，所需的是原生法则下的空间分散或相关能量控制。
+
+七份可重跑的整数／有理数检查保存在本 unit。新加入的 [源 switching 检查](output/source-switching-checks.json)验证完整计数类别、带标签颜色纤维、精确条件化、远源权重及正偶计数捷径。[Boolean Ward 与接触代数](output/boolean-ward-structure-checks.json)检查全部四点环 Walsh 基底、七点星配置及极向量变换。既有 [退火删域与电流耦合](output/annealed-domain-checks.json)、[配对缺陷与矩阵序](output/paired-defect-contraction-checks.json)、[四面体代数](checks/virial-tetrahedra.json)、[单路径与删域比值](output/current-path-checks.json)及[同时路径与无源桥接](output/simultaneous-current-path-checks.json)保留。它们验证有限公式；临界无限体积估计另有证明，没有由有限枚举推断临界指数、非高斯性或共形极限。
