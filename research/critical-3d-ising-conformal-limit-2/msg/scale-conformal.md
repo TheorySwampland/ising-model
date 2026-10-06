@@ -266,6 +266,8 @@ The exact-model next step in this route would be a spectral threshold asymptotic
 
 The subsequent [logarithmic growth theorem](axial-logarithmic-growth.md), with [independent review](axial-logarithmic-review.md), combines the same transfer representation with the native sliding infrared comparison to strengthen the recorded lower envelope: \(n^2q(n)/\log n\to\infty\) and \(M(s)\log(1/s)/s^2\to\infty\). This improves the lower side of (5), without changing the threshold-asymptotic or full-limit requirements.
 
+The later [endpoint adoption review](endpoint-gaussianity-review.md) verifies the predecessor's conditional Gaussianity theorem at \(G(x)\asymp(1+|x|)^{-3/2}\). The complete non-Gaussian target therefore requires the strict interval \(1<p<3/2\), improving the inherited non-strict bound in the provenance above. The second-moment equivalence proved here retains its stated wider conditional scope; the new exclusion uses higher moments and supplies no missing spectral asymptotic within the strict interval.
+
 ## Review
 
 An independent reviewer read the complete proof and passed the regular-variation compactness implication, contact estimate, Schwartz extension, threshold equivalence, native spectral envelope, exact bubble-integral conversion, and DCP asymptotic constant. A separate spectral reviewer also checked the spectral formula and the critical specialization of DCP Theorem 1.3 against its primary source. Wording about the spectral kernel's boundedness, the discrete Schwartz convolution, and the real-scale susceptibility notation was clarified during review. The [review record](conformal-audit.md) states the precise scope. The inherited radiality theorem retains its original review scope and is not silently recertified here.
