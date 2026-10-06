@@ -1,0 +1,102 @@
+{
+  "unit": "Ising 3.3.1",
+  "research_date": "2026-10-07",
+  "baseline": "5d18557b32d0670bddf6dac2cd4627ec33c070d1",
+  "original_obligation": [
+    "O3"
+  ],
+  "scope": "Exact common-source interaction-ratio criterion and unbounded untruncated second moments on connected homogeneous finite ferromagnets. No critical-lattice counterexample or reverse contact theorem.",
+  "result": [
+    "The switched disjoint-component submeasure has mass 1-delta, marginal Q(S)V_(H minus S)/V, and density R relative to the independent original component pair.",
+    "(1-delta)^2 <= (1-Theta) H2. The truncated tail u and truncated second moment v<=1+epsilon imply Theta<=min(1,2delta+2u+epsilon).",
+    "Connected chains of n-cliques, every edge at K=log2 and every source coefficient one, have delta<=6250/(3m), Theta<=1600/m, and H2>=9 binomial(n,n/2)/(62500m) for even n>=64.",
+    "Choosing m=2^(n/2) makes both contacts tend to zero while H2 tends to infinity. A graph/source-uniform untruncated L2 bound is therefore unavailable.",
+    "Exact K6 at the same coupling has H2>6/5; all ordered source labels and induced partitions are retained."
+  ],
+  "primary_input": {
+    "authors": [
+      "Michael Aizenman",
+      "Hugo Duminil-Copin"
+    ],
+    "title": "Marginal triviality of the scaling limits of critical 4D Ising and phi4 models",
+    "identifier": "arXiv:1912.07973v4",
+    "url": "https://arxiv.org/html/1912.07973v4",
+    "location": [
+      "Section 3.1: integer current weights and switching",
+      "Section 3.2: physical fourth-defect and independent-augmentation probabilities",
+      "Appendix A.1: complete-component factorization",
+      "Appendix A.2, (A.10): one-visit identity"
+    ],
+    "used": "Finite weights, GKS, switched component deletion, and the one-visit identity only. All new bounds are proved in the manuscript.",
+    "excluded": "No four-dimensional limit, critical exponent, DSS field inequality, universal reverse comparison, or samplewise inclusion under naive colour regrouping."
+  },
+  "prior_input": {
+    "repository": "ACACIA0047/ising-model",
+    "commit": "5d18557b32d0670bddf6dac2cd4627ec33c070d1",
+    "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/source-averaged-current-transfer.md",
+    "blob": "edbc0fe9b40466c788cbda2c66021c358ae8aa7a",
+    "used": "Sections 1--2, exact induced component recurrence, interaction ratio, and switched first moment. Read and reconstructed, not newly certified by historical review labels."
+  },
+  "assumption": [
+    "Finite free zero-field pair ferromagnet with finite nonnegative couplings",
+    "Same nonzero nonnegative source for both ordered G-weighted endpoint pairs",
+    "The counterexample is a connected clique chain, not a bounded-degree or critical cubic model",
+    "All couplings in the counterexample are the same fixed K=log2; all vertex source weights equal one"
+  ],
+  "verification": {
+    "kind": "Full written proof, mathematical self-review and separately implemented exact finite checks; no independent-agent or formal certification.",
+    "file": {
+      "work/partition-ratio-second-moment.md": {
+        "sha256": "58470ec1acd4cb2a9beba51dfd8207b3df6ad6400405c46e0749be303f373c55",
+        "git_blob": "93a1a215c56a39cb3b3ad189341e85f56cd30c97",
+        "bytes": 19113
+      },
+      "work/review-partition-ratio-second-moment.md": {
+        "sha256": "a3f21dd4c0ff47a132d30b4533b97eb057be984093609a75797f8e1bfcaa6f06",
+        "git_blob": "46be9a588b658f4244ba81d35291e94003f3510b",
+        "bytes": 6209
+      },
+      "checks/check_partition_ratio_second_moment.py": {
+        "sha256": "2d0b3f6733d196918a926bd094652228bedd6c334ece5141dd582c653b930560",
+        "git_blob": "9aebe7445ca9a6e3a29cd25e8963aceed9cfa9d4",
+        "bytes": 12268
+      },
+      "output/partition-ratio-second-moment-checks.json": {
+        "sha256": "d15caf323c9a494333adc75ea186722ad324d5468b319e000d3fd9710ceb9883",
+        "git_blob": "b0ae4204d4ebed678a36b4f32212c99f4ec2171c",
+        "bytes": 4426
+      }
+    },
+    "immutable_oracle": {
+      "path": "checks/check_separator_contact_signature.py",
+      "git_blob": "9ab3874619ff610ade05e265ad67327175dabafe",
+      "sha256": "b5a6410041d5229b25a50eff1a87e9673f855a732871e58c455963b5e0362bcc"
+    },
+    "coverage": {
+      "raw_spin_current_models": 6,
+      "source_channels": 3091,
+      "bridge_cancellations": 12,
+      "block_spin_fixtures": [
+        {
+          "blocks": 2,
+          "clique_size": 3,
+          "mixed_moments": 15,
+          "ordered_cumulants": 16,
+          "spin_configurations": 64
+        },
+        {
+          "blocks": 3,
+          "clique_size": 3,
+          "mixed_moments": 35,
+          "ordered_cumulants": 81,
+          "spin_configurations": 512
+        }
+      ],
+      "K6": "Exact induced-spin/component recurrence and independent size recurrence; not 3^15 raw current enumeration."
+    },
+    "large_family": "Analytic inequalities valid for every finite n,m. JSON entries evaluate bounds only; no giant graph is materialized or enumerated.",
+    "exploration_note": "A floating diagnostic with a flawed subset loop was discarded. Exact independent reconstruction sets the final values; no expected equality or tolerance was adjusted."
+  },
+  "remaining_gap": "No bound on the critical-lattice tail u_L or truncated v_L, no scale-uniform original contact modulus, positive fourth defect, native capacity spread, or O1--O5 completion.",
+  "maintenance": "Five new Ising 3.3.1 files only. Prior oracle and all peer units unchanged. Ordinary Git DNS failure; full-checkout consistency and generated views unrun. No retry of the separate blocked publication."
+}

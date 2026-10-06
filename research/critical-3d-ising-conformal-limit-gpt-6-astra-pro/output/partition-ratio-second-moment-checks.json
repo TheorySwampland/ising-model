@@ -1,0 +1,148 @@
+{
+  "K6_exact_counterexample": {
+    "component_sets": 63,
+    "delta": "29813051/29843148",
+    "disjoint_records": 602,
+    "edges": 15,
+    "n": 6,
+    "ratio_second_moment": "1372909930220770360639804573219099/1092714460823440064550273561228000",
+    "raw_current_checked": false,
+    "source_channels": 0,
+    "theta": "81093814225879003172/81094164557373046875",
+    "variance": "37848/1055"
+  },
+  "analytic_family_bounds": [
+    {
+      "H2_lower": "8246808634241657403/134217728000000",
+      "block_count": "4294967296",
+      "clique_size": 64,
+      "delta_upper": "3125/6442450944",
+      "scope": "evaluation of proved bounds, not graph or current enumeration",
+      "theta_upper": "25/67108864"
+    },
+    {
+      "H2_lower": "48378243930001279407729/3435973836800000",
+      "block_count": "1099511627776",
+      "clique_size": 80,
+      "delta_upper": "3125/1649267441664",
+      "scope": "evaluation of proved bounds, not graph or current enumeration",
+      "theta_upper": "25/17179869184"
+    },
+    {
+      "H2_lower": "862241257509410983180881159949699863/4611686018427387904000",
+      "block_count": "18446744073709551616",
+      "clique_size": 128,
+      "delta_upper": "3125/27670116110564327424",
+      "scope": "evaluation of proved bounds, not graph or current enumeration",
+      "theta_upper": "25/288230376151711744"
+    }
+  ],
+  "baseline": "5d18557b32d0670bddf6dac2cd4627ec33c070d1",
+  "block_spin_check": [
+    {
+      "blocks": 2,
+      "clique_size": 3,
+      "mixed_moments": 15,
+      "ordered_cumulants": 16,
+      "spin_configurations": 64
+    },
+    {
+      "blocks": 3,
+      "clique_size": 3,
+      "mixed_moments": 35,
+      "ordered_cumulants": 81,
+      "spin_configurations": 512
+    }
+  ],
+  "bridge_cancellations": 12,
+  "checker_sha256": "2d0b3f6733d196918a926bd094652228bedd6c334ece5141dd582c653b930560",
+  "finite_fixture": [
+    {
+      "component_sets": 3,
+      "delta": "1/2",
+      "disjoint_records": 6,
+      "edges": 0,
+      "n": 3,
+      "name": "isolated",
+      "ratio_second_moment": "1/2",
+      "raw_current_checked": true,
+      "source_channels": 81,
+      "theta": "1/2",
+      "variance": "6"
+    },
+    {
+      "component_sets": 9,
+      "delta": "81/104",
+      "disjoint_records": 22,
+      "edges": 3,
+      "n": 4,
+      "name": "path",
+      "ratio_second_moment": "5963/21632",
+      "raw_current_checked": true,
+      "source_channels": 81,
+      "theta": "53/65",
+      "variance": "48/5"
+    },
+    {
+      "component_sets": 12,
+      "delta": "709567/837218",
+      "disjoint_records": 28,
+      "edges": 4,
+      "n": 4,
+      "name": "square",
+      "ratio_second_moment": "11994963046/44215575625",
+      "raw_current_checked": true,
+      "source_channels": 81,
+      "theta": "184168271/202606756",
+      "variance": "647/55"
+    },
+    {
+      "component_sets": 15,
+      "delta": "5285/5408",
+      "disjoint_records": 50,
+      "edges": 6,
+      "n": 4,
+      "name": "K4",
+      "ratio_second_moment": "90782332773/281910387200",
+      "raw_current_checked": true,
+      "source_channels": 256,
+      "theta": "1275502663/1278062500",
+      "variance": "832/55"
+    },
+    {
+      "component_sets": 30,
+      "delta": "2467249/3111696",
+      "disjoint_records": 202,
+      "edges": 7,
+      "n": 6,
+      "name": "two_triangles",
+      "ratio_second_moment": "3685946867/8890560000",
+      "raw_current_checked": true,
+      "source_channels": 1296,
+      "theta": "8191499681/9361018800",
+      "variance": "42336/1805"
+    },
+    {
+      "component_sets": 14,
+      "delta": "6691/14406",
+      "disjoint_records": 122,
+      "edges": 6,
+      "n": 6,
+      "name": "disconnected_triangles",
+      "ratio_second_moment": "793301/1286250",
+      "raw_current_checked": true,
+      "source_channels": 1296,
+      "theta": "2541883/5200566",
+      "variance": "294/19"
+    }
+  ],
+  "negative_control": [
+    "K6 rejects H2<=1, independently of any conjectured contact bound.",
+    "Dropping the incident-bridge cosh factors changes the exact term.",
+    "Large graph bounds are not reported as finite enumerations."
+  ],
+  "oracle_sha256": "b5a6410041d5229b25a50eff1a87e9673f855a732871e58c455963b5e0362bcc",
+  "percolation_u32": "590295810358705651712/23283064365386962890625",
+  "scope": "Written general proof plus exact finite regression; no critical-lattice counterexample or general contact modulus.",
+  "unit": "Ising 3.3.1"
+}
