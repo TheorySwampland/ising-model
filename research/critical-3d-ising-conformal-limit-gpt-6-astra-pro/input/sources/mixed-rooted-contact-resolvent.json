@@ -1,0 +1,51 @@
+{
+  "research_date": "2026-10-06",
+  "baseline": "4917f1ac9dfad68cad8026fd87d8695ad9f17660",
+  "original_obligations": [
+    "O3"
+  ],
+  "exact_scope": "Finite all-order rooted Gaussian determinant-resolvent majorant for a restricted mixed-domain sourceless double current; contact bounds retaining the mixed bubble and root factors; exact nested-domain Ising counterexample to C<=AB.",
+  "read_only_inputs": [
+    {
+      "path": "../critical-3d-ising-conformal-limit-2/msg/mixed-current-contact.md",
+      "commit": "4917f1ac9dfad68cad8026fd87d8695ad9f17660",
+      "blob": "0c7b61a5acb5b98899d580ffb2106871c96e1f10",
+      "used": "Component-sign Fourier law, mixed-domain conventions, existing cubic and full-H contact bounds. The sign-law proof is reconstructed; the existing cubic expression is recovered, not claimed new.",
+      "not_imported": "The unproved restricted mixed-domain pointwise triangle bound."
+    },
+    {
+      "path": "../critical-3d-ising-conformal-limit-2/msg/native-decoration-capacity.md",
+      "commit": "4917f1ac9dfad68cad8026fd87d8695ad9f17660",
+      "blob": "e712f3a299eaaccb7eb2a88e606e8edc644f2a30",
+      "used": "Conditional exterior consists of independent empty currents on D and H; independent even crossing counts have positive-support probability 1-sech(beta).",
+      "not_imported": "A critical-scale lower comparison of deleted and undeleted spin kernels."
+    }
+  ],
+  "primary_input": {
+    "authors": "Michael Aizenman and Hugo Duminil-Copin",
+    "title": "Marginal triviality of the scaling limits of critical 4D Ising and phi4 models",
+    "arxiv": "1912.07973v4",
+    "url": "https://arxiv.org/html/1912.07973v4",
+    "scope": "Finite zero-field ferromagnetic Wick domination and switching only; the Gaussian matrix evaluation is derived in the new proof.",
+    "excluded": "The four-dimensional limiting theorem and all disputed coupling monotonicity of cumulants."
+  },
+  "new_derivations": [
+    "Root insertion evaluated as t a^T(I-t^2 QP)^(-1)b times determinant(I-t^2 PQ)^(-1/2)",
+    "Coefficientwise differentiated bound and contact tail estimate",
+    "Rooted matrix-power bound giving mixed-B contact with explicit imbalance",
+    "Exact six-vertex Ising counterexample to C<=AB; does not refute a bound for the actual cubic moment or the desired full-H triangle estimate"
+  ],
+  "verification": {
+    "script": "checks/check_mixed_rooted_resolvent.py",
+    "report": "output/mixed-rooted-resolvent-checks.json",
+    "proof_review": "work/review-mixed-rooted-contact-resolvent.md",
+    "scope": "Proof self-review and exact finite regression; not independent-agent review or formal certification."
+  },
+  "remaining_gap": "No positive original critical fourth defect. The parallel averaged deleted-domain potential estimate is available with its hypotheses; its conversion to interaction of two original native components remains missing. The pointwise full-H restricted mixed-current triangle comparison is also not proved here.",
+  "concurrent_context_not_a_dependency": {
+    "commit": "f07f62a288540b765f99ea7da088bd83cee9e577",
+    "path": "../critical-3d-ising-conformal-limit-2/msg/native-domain-potential.md",
+    "blob": "7f2e1c5acfd8f72a35837d15228f6a62fd76f471",
+    "scope": "Read complete edge identity, averaged potential and localized quantile statement. Under critical two-sided powers with 1<p<3/2 and delta_N->0 this provides averaged potential lower information; it does not yield native meeting or a pointwise deleted-kernel comparison. Not used to prove this finite resolvent theorem."
+  }
+}

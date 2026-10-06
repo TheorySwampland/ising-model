@@ -1,0 +1,268 @@
+{
+  "scope": "Exact finite rational regression, not a critical-scale theorem or independent review.",
+  "models": [
+    {
+      "name": "singleton",
+      "vertices": 1,
+      "domain": [
+        0
+      ],
+      "root": 0,
+      "accepted_current_states": 1,
+      "component_sign_checks": 2,
+      "independent_wick_checks": 3,
+      "A": "1",
+      "B": "1",
+      "C": "1",
+      "E0": "1",
+      "hit_probability": "1",
+      "odd_mass_moments": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ],
+      "gaussian_majorants": [
+        "1",
+        "9",
+        "225",
+        "11025"
+      ]
+    },
+    {
+      "name": "same_domain_edge",
+      "vertices": 2,
+      "domain": [
+        0,
+        1
+      ],
+      "root": 0,
+      "accepted_current_states": 2,
+      "component_sign_checks": 4,
+      "independent_wick_checks": 3,
+      "A": "3/2",
+      "B": "6",
+      "C": "27/4",
+      "E0": "9",
+      "hit_probability": "1",
+      "odd_mass_moments": [
+        "3/2",
+        "15/2",
+        "123/2",
+        "1095/2"
+      ],
+      "gaussian_majorants": [
+        "3/2",
+        "135/2",
+        "18225/2",
+        "4924395/2"
+      ]
+    },
+    {
+      "name": "square_three_vertex_domain",
+      "vertices": 4,
+      "domain": [
+        0,
+        1,
+        2
+      ],
+      "root": 0,
+      "accepted_current_states": 5,
+      "component_sign_checks": 8,
+      "independent_wick_checks": 3,
+      "A": "9/17",
+      "B": "105/17",
+      "C": "810/289",
+      "E0": "6966/4913",
+      "hit_probability": "5/17",
+      "odd_mass_moments": [
+        "9/17",
+        "57/17",
+        "489/17",
+        "4377/17"
+      ],
+      "gaussian_majorants": [
+        "9/17",
+        "7695/289",
+        "18855585/4913",
+        "91251973575/83521"
+      ]
+    },
+    {
+      "name": "outside_path_not_allowed",
+      "vertices": 3,
+      "domain": [
+        0,
+        2
+      ],
+      "root": 0,
+      "accepted_current_states": 1,
+      "component_sign_checks": 4,
+      "independent_wick_checks": 3,
+      "A": "0",
+      "B": "1",
+      "C": "0",
+      "E0": "0",
+      "hit_probability": "0",
+      "odd_mass_moments": [
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "gaussian_majorants": [
+        "0",
+        "0",
+        "0",
+        "0"
+      ]
+    },
+    {
+      "name": "k4_triangle_domain",
+      "vertices": 4,
+      "domain": [
+        0,
+        1,
+        2
+      ],
+      "root": 0,
+      "accepted_current_states": 35,
+      "component_sign_checks": 8,
+      "independent_wick_checks": 3,
+      "A": "23/21",
+      "B": "101/21",
+      "C": "16007/3969",
+      "E0": "327161/83349",
+      "hit_probability": "1",
+      "odd_mass_moments": [
+        "23/21",
+        "211/42",
+        "6469/168",
+        "219241/672"
+      ],
+      "gaussian_majorants": [
+        "23/21",
+        "52921/1323",
+        "39555935/9261",
+        "75391174175/83349"
+      ]
+    },
+    {
+      "name": "rooted_cross_term_guard",
+      "vertices": 6,
+      "domain": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "root": 0,
+      "accepted_current_states": 15,
+      "component_sign_checks": 16,
+      "independent_wick_checks": 3,
+      "A": "287793/5589275",
+      "B": "21063936/5589275",
+      "C": "52976337021117/249919960205000",
+      "E0": "8570848513750967601/446998843383936440000",
+      "hit_probability": "9533/223571",
+      "odd_mass_moments": [
+        "287793/5589275",
+        "860934/5589275",
+        "5916828/5589275",
+        "51010374/5589275"
+      ],
+      "gaussian_majorants": [
+        "287793/5589275",
+        "231673651062327/124959980102500",
+        "44780031028007556908157/279374277114960275000",
+        "81510314293560860073272763473337/3122999325443439182101250000"
+      ]
+    },
+    {
+      "name": "same_domain_square",
+      "vertices": 4,
+      "domain": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "root": 0,
+      "accepted_current_states": 19,
+      "component_sign_checks": 16,
+      "independent_wick_checks": 3,
+      "A": "164/289",
+      "B": "778/289",
+      "C": "118196/83521",
+      "E0": "19254544/24137569",
+      "hit_probability": "109/289",
+      "odd_mass_moments": [
+        "164/289",
+        "494/289",
+        "1814/289",
+        "7094/289"
+      ],
+      "gaussian_majorants": [
+        "164/289",
+        "1091952/83521",
+        "19964679840/24137569",
+        "714106199842560/6975757441"
+      ]
+    },
+    {
+      "name": "zero_coupling_and_query",
+      "vertices": 3,
+      "domain": [
+        0,
+        1
+      ],
+      "root": 0,
+      "accepted_current_states": 1,
+      "component_sign_checks": 4,
+      "independent_wick_checks": 3,
+      "A": "0",
+      "B": "0",
+      "C": "0",
+      "E0": "0",
+      "hit_probability": "0",
+      "odd_mass_moments": [
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "gaussian_majorants": [
+        "0",
+        "0",
+        "0",
+        "0"
+      ]
+    }
+  ],
+  "totals": {
+    "accepted_current_states": 79,
+    "component_sign_checks": 62,
+    "independent_wick_checks": 24
+  },
+  "cross_term_counterexample": {
+    "C_minus_AB": "4479910355133/249919960205000",
+    "C_over_AB": "5886259669013/5388491851776",
+    "rational_bracket": [
+      "109/100",
+      "11/10"
+    ]
+  },
+  "negative_controls": [
+    "C<=AB on nested domains is false",
+    "outside paths cannot replace paths restricted to D"
+  ],
+  "guards": [
+    "zero source weights",
+    "zero couplings",
+    "retained isolated roots",
+    "same-domain comparison",
+    "untruncated current multiplicities",
+    "repeated labels in Gaussian Wick expansion"
+  ],
+  "checker_sha256": "d87a3367a507695dab272bc74f773e3e73e9a25871aa6b7129d444e63a9e0dd6"
+}
