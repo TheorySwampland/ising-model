@@ -139,7 +139,7 @@ Equation (2) makes the difference between the left side of (6) and full explaine
 \tag{8}
 \]
 
-This theorem needs no matched likelihood convergence and no individual Hermite-tensor estimate. It is proved here only at the small fixed strength chosen above. A larger-strength conditional Poincaré bound or another continuation argument would need its own proof; source posterior convergence by itself is not the matched-likelihood anchor required by the previous all-strength theorem.
+This theorem needs no matched likelihood convergence and no individual Hermite-tensor estimate. The conditional Poincaré argument itself is restricted to the small fixed strength chosen above. The subsequent [source-strength continuation theorem](source-strength-continuation.md) now supplies a different continuation: under the matched Sobolev budgets, source convergence on an open small-strength interval propagates to every fixed finite strength without a likelihood anchor. Its present plane application requires \(\Delta<2/3\), whereas the small-strength result here covers \(\Delta<1\). It still requires the spatial modulus on an interval and supplies no uniform microscopic saturation.
 
 ## Why small microscopic fields do not prove the hypothesis
 
