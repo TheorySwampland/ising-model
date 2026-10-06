@@ -2,7 +2,34 @@
 
 从 [ENTRY.md](ENTRY.md) 开始；确切联合命题见 [input/problem.md](input/problem.md)，已证结果与原题缺口见 [output/status.md](output/status.md)。本 unit 独立研究实际临界最近邻模型，其他 unit 地位平等、只读。原始问题尚未解决。
 
-## 本批新增：远端源重数的外部表示
+## 本批新增：反射响应与尚缺的配对补偿
+
+[反射多点响应](work/reflected-multipoint-response.md)保留了实际反射几何中的精确正性。令 \(u\) 与奇数源集 \(P\) 位于镜面同侧、\(\theta u\) 为反射点，则
+\[
+0\le g_{uP}-g_{\theta uP}
+\le\sum_{p\in P}(G_{up}-G_{\theta u,p}).
+\]
+通过自由盒穷尽，这给出实际临界模型在所述同侧几何下的带符号比较；相邻反射点、远源距离至少 \(m\) 时，右端至多为 \(C_\kappa |P|m^{-1-\kappa}\)。对于穿过格点的镜面，已核对的原始反射 switching 还把相关函数之比精确写成一份有源电流折叠后命中镜面的概率。普通电流组件的有限性足以识别其无限体积极限，未假设折叠组件有限。
+
+较强的配对加权上界
+\[
+g_{uP}-g_{\theta uP}
+\stackrel{?}{\le}
+\sum_{p\in P}(G_{up}-G_{\theta u,p})\,g_{P\setminus\{p\}}
+\]
+仍未证明。两个均匀最近邻有限图已经排除了源重数的固定单调方向：双星图与单位立方体给出相反的 \(\Omega_u-\Omega_{\theta u}\) 符号，且相关函数比值都离开对应两点比值的凸包。高温多项式因式分解使这两项结论对每个 \(J>0\) 成立；这些有限自由图没有被当作全格临界态的反例。
+
+对三个远源 \(P=\{a,b,c\}\)，记 \(\{q,r\}=P\setminus\{p\}\)。精确折叠 \(\eta=(\sigma-\theta\sigma)/2\)、\(\tau=(\sigma+\theta\sigma)/2\) 将缺口写成
+\[
+\kappa_4(\eta_u,\eta_a,\eta_b,\eta_c)
+\stackrel{?}{\le}
+-\sum_{p\in P}\operatorname{Cov}(\eta_u\eta_p,\tau_q\tau_r).
+\]
+Lebowitz 的支持集 FKG 机制经真实 matching 耦合核查后，确实证明每个混合协方差非正；纯 \(\eta\) 四阶累积量却可以为正，尚缺上述定量补偿。[原始文献审读](work/reflected-ursell-literature-audit.md)另证明根跨面边的精确消去，以及仅一条跨面桥位于标记点时的四点上界。桥位于未标记点时，问题精确化为任意有限非负场 Ising 的中心化 singleton–odd-product 不等式。已核查的复制变量恒等式只给出补偿系数 \(4/3\)，所需系数为 \(1\)。
+
+反射正性的法向谱估计保留了完整尺度分母；更一般的切线多点正则性明确归于 plain unit 的已有证明。本批没有由导数界推出特殊共形响应为零。完整证明、[交叉复核](work/review-reflected-multipoint-response.md)及[精确检查](output/reflected-multipoint-response-checks.json)一并保存。
+
+## 远端源重数的外部表示
 
 [源重数响应](work/source-multiplicity-response.md)从实际电流法则中控制了一个新的部分。令 \(P\) 为 \(k\) 枚奇数远源，\(K_x\) 为 \(n_0+n_{xP}\) 中与近根 \(x\) 连通的远源数。对窗口 \(W\)，令 \(M_W^{x,P}\) 统计所有接触窗口、却不含近根的组件所含远源数。新的排根 switching 证明给出
 \[
@@ -85,6 +112,7 @@ d_a=o(a^{13/6}),\qquad d_aa^{-3/2}=o(a^{2/3}).
 
 | 主题 | 完整推导 | 独立复核 |
 |---|---|---|
+| 反射单流、带符号多点界、均匀有限反例与配对补偿缺口 | [reflected-multipoint-response.md](work/reflected-multipoint-response.md)、[reflected-ursell-literature-audit.md](work/reflected-ursell-literature-audit.md) | [review-reflected-multipoint-response.md](work/review-reflected-multipoint-response.md) |
 | 非根远源组件、明确外部划分及有界局部响应 | [source-multiplicity-response.md](work/source-multiplicity-response.md) | [review-source-multiplicity-response.md](work/review-source-multiplicity-response.md) |
 | 旧严格磁化率增长在任意切线上的归一化与 Ward 预算 | [susceptibility-tangent-budget.md](work/susceptibility-tangent-budget.md) | [review-susceptibility-tangent-budget.md](work/review-susceptibility-tangent-budget.md) |
 | 奇数边界源两种失效捷径、带权替代及剩余簇乘数 | [odd-port-ratio-obstruction.md](work/odd-port-ratio-obstruction.md) | [review-odd-port-ratio-obstruction.md](work/review-odd-port-ratio-obstruction.md) |
@@ -125,4 +153,6 @@ d_a=o(a^{13/6}),\qquad d_aa^{-3/2}=o(a^{2/3}).
 
 本次对 [80c8e183d047 的固定端点容量审查](input/concurrent-refresh-80c8e183d047.md)进一步核对完整源归一化、两个定向访问项、自由盒穷尽及固定宏观分离 mask。另一 unit 的主结论通过核查；在明确两侧幂包络下，分离缺陷下界仍为 \(N^{1-p}\)，尚不足以保证非高斯极限。审查保留原始 native 法则下达到容量 \(N^p\) 的具体空间质量分布充分条件，没有把该条件当作已证的路径性质。
 
-九份可重跑的整数／有理数检查保存在本 unit。[新源重数检查](output/source-multiplicity-response-checks.json)完整核对非根界、明确外部划分及 29,952 个局部核转移；复核重放输出逐字节一致。[奇数边界源反例](output/odd-port-ratio-counterexamples.json)枚举全部 32／64 个自旋配置，并独立核对五点图的高温展开。[源 switching 检查](output/source-switching-checks.json)验证完整计数类别、带标签颜色纤维、精确条件化、远源权重及正偶计数捷径。[Boolean Ward 与接触代数](output/boolean-ward-structure-checks.json)检查全部四点环 Walsh 基底、七点星配置及极向量变换。既有 [退火删域与电流耦合](output/annealed-domain-checks.json)、[配对缺陷与矩阵序](output/paired-defect-contraction-checks.json)、[四面体代数](checks/virial-tetrahedra.json)、[单路径与删域比值](output/current-path-checks.json)及[同时路径与无源桥接](output/simultaneous-current-path-checks.json)保留。它们验证有限公式；临界无限体积估计另有证明，没有由有限枚举推断临界指数、非高斯性或共形极限。
+对 [eb6beb3e95d5 的增广接触审查](input/concurrent-refresh-eb6beb3e95d5.md)核对了全部五份新增材料，并独立重建森林的首失败边分解、原始源权重及方块接触多项式。森林与指定串联块上的对数模成立；固定耦合、四个不同端点的路径族排除一般有限图上的固定通道常数比较。实际临界源平均中的四流接触能否以趋零模控制两流物理缺陷，仍待证明。这项审查没有重跑 peer 已保留的 1,066 个通道检查，也没有把两电流外部读数替换成四电流实验。
+
+十份可重跑的整数／有理数检查保存在本 unit。[反射检查](output/reflected-multipoint-response-checks.json)核对两个八点图、所有正耦合的高温多项式，以及九点镜面图全部 \(3^{10}=59{,}049\) 个完整计数类别；32 个反射源身份与 32 个带折叠不变量的身份均通过，单次复核重放逐字节一致。[新源重数检查](output/source-multiplicity-response-checks.json)完整核对非根界、明确外部划分及 29,952 个局部核转移；复核重放输出逐字节一致。[奇数边界源反例](output/odd-port-ratio-counterexamples.json)枚举全部 32／64 个自旋配置，并独立核对五点图的高温展开。[源 switching 检查](output/source-switching-checks.json)验证完整计数类别、带标签颜色纤维、精确条件化、远源权重及正偶计数捷径。[Boolean Ward 与接触代数](output/boolean-ward-structure-checks.json)检查全部四点环 Walsh 基底、七点星配置及极向量变换。既有 [退火删域与电流耦合](output/annealed-domain-checks.json)、[配对缺陷与矩阵序](output/paired-defect-contraction-checks.json)、[四面体代数](checks/virial-tetrahedra.json)、[单路径与删域比值](output/current-path-checks.json)及[同时路径与无源桥接](output/simultaneous-current-path-checks.json)保留。它们验证有限公式；临界无限体积估计另有证明，没有由有限枚举推断临界指数、非高斯性或共形极限。
