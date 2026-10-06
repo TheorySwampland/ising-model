@@ -1,0 +1,101 @@
+{
+  "unit": "Ising 3.3.1",
+  "research_date": "2026-10-07",
+  "baseline": "a2348651e1403e2863734533c96b49d9e2af8236",
+  "original_obligations": [
+    "O3"
+  ],
+  "scope": "Finite common-source contact comparison by deterministic feedback-vertex source cost; uniform vanishing modulus at bounded feedback count; actual critical dense-set hitting rules out low-error deterministic forest deletion.",
+  "new_result": [
+    "For arbitrary induced deletion, Theta_H <= 2h-h^2+(V_D/V)^2 Theta_D, retaining the exact surviving-variance factor.",
+    "The genuine free-deletion fourth-moment loss is at most 24 V^2 ell log(3/ell), via nested FK partitions and entropy-weighted quadratic mass.",
+    "If H minus S is a forest, Theta_H <= min(1,2delta_H+2b-b^2+24b log(3/b)), b=min(1,sum_{z in S}F_z^2/V).",
+    "A feedback vertex set of size k allows b <= min(1,k sqrt(delta_H)); fixed k gives equivalence of vanishing physical and augmented common-source contacts.",
+    "For the prescribed critical cubic lattice and any fixed positive compact smooth source, every deterministic cycle-intercepting deletion in a source-scale positive plateau is hit with probability bounded below, uniformly at all large scales; no power assumption."
+  ],
+  "primary_source": [
+    {
+      "authors": [
+        "Michael Aizenman",
+        "Hugo Duminil-Copin"
+      ],
+      "arxiv": "1912.07973v4",
+      "url": "https://arxiv.org/html/1912.07973v4",
+      "locations": [
+        "Section 3 finite current switching and disentangling",
+        "Proposition A.3, equations (A.10)-(A.11)",
+        "Theorem 5.6, equation (5.24)"
+      ],
+      "used": "Finite common-source physical identity, one-/two-visit bounds and the fixed-ratio susceptibility estimate at beta_c in d>2.",
+      "excluded": "No four-dimensional Gaussian limit, k>2 visiting chain, quantitative all-order moment-deficit formula or current-support FKG assumption."
+    },
+    {
+      "authors": [
+        "Jian Ding",
+        "Jian Song",
+        "Rongfeng Sun"
+      ],
+      "arxiv": "2107.09243v3",
+      "url": "https://arxiv.org/html/2107.09243v3",
+      "locations": [
+        "Corollary 1.3, equation (1.4)",
+        "Remark 1.4 on nonnegative-field GHS"
+      ],
+      "used": "Arbitrary-signed-field covariance maximum; its zero-field Hessian and pinned GHS consequence are rederived for the feedback-count corollary only.",
+      "excluded": "No covariance bond/deletion Loewner order."
+    },
+    {
+      "authors": [
+        "Robert G. Edwards",
+        "Alan D. Sokal"
+      ],
+      "doi": "10.1103/PhysRevD.38.2009",
+      "url": "https://journals.aps.org/prd/abstract/10.1103/PhysRevD.38.2009",
+      "used": "Attribution of finite joint spin/FK representation. The needed finite expansion and monotone heat-bath coupling are reconstructed in Section 3.",
+      "access": "Bibliography and abstract read; subscription full text was not accessed."
+    }
+  ],
+  "pinned_own_input": [
+    {
+      "path": "work/common-source-forest-comparison.md",
+      "commit": "a2348651e1403e2863734533c96b49d9e2af8236",
+      "blob_sha": "7f1034b2afd02738a1ad17dc2dfb6188e376d987",
+      "used": "Complete finite common-source forest proof, especially its positive remainder and Theta <= 2delta. Read from the saved byte-verified publication and replayed its exact checker."
+    },
+    {
+      "path": "work/field-curvature-and-pinning-budget.md",
+      "commit": "a2348651e1403e2863734533c96b49d9e2af8236",
+      "blob_sha": "1a6895ed4bce411138b7625a74f3c589c77fe08c",
+      "used": "Sections 1-4 Hessian slice, ghost/GHS and hidden-site F_z^4 <= delta V^2. Relevant proof fetched in full and rederived; historical review labels are not independent certification."
+    }
+  ],
+  "finite_assumptions": [
+    "Finite free zero-field pair ferromagnet, finite nonnegative couplings",
+    "One nonzero nonnegative source, repeated marks retained",
+    "Deterministic vertex deletion, actual free induced model",
+    "Forest comparison used only when the surviving positive graph is a forest"
+  ],
+  "critical_passage": "Fix source scale N and finite plateau first. Pass finite spin entries and extrema through true outer free boxes. Bound all subsets uniformly before the volume liminf. No infinite-current law convergence needed.",
+  "verification": {
+    "kind": "Written proof and self-review with independent finite spin/current/FK calculations; not independent-agent or formal certification.",
+    "checker": "checks/check_cycle_cut_contact.py",
+    "checker_sha256": "8f00c12ac8218bbf07711f7b4e7a1c85f12f04a284f831720a7560bd7e778e81",
+    "report": "output/cycle-cut-contact-checks.json",
+    "report_sha256": "c38138f2ec000bfa3db27dcced9bbb0b258a4f5f0b14f4fd52b0157b92e3c2b3",
+    "proof_blob": "5ba1f810e458f993db2adbcf5912632229d13fc5",
+    "immutable_oracle": "checks/check_source_fan_lifting.py",
+    "immutable_oracle_sha256": "e7fa77a12fdc325e2965eb54a20fea9c97ef31f737eea0c69755e2e254d3855c",
+    "coverage": {
+      "graphs": 7,
+      "vertex_deletions": 188,
+      "inside_component_comparisons": 818,
+      "forest_complements": 168,
+      "FK_masks": 330,
+      "partition_refinements": 1790,
+      "small_star_checks": 2,
+      "cubic_packing_sizes": 15
+    }
+  },
+  "remaining_gap": "No direct full-critical-cubic common-source upper comparison, positive limiting fourth defect, native capacity-spread lower bound or original CFT completion. Dense critical cutsets cannot be discarded with a vanishing hit-probability error.",
+  "maintenance": "Only five new Ising 3.3.1 files. Ordinary Git DNS failure; full-checkout consistency and central generated views remain unrun. No verification requirement relaxed."
+}

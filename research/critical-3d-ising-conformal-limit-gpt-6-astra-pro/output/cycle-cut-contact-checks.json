@@ -1,0 +1,371 @@
+{
+  "unit": "Ising 3.3.1",
+  "models": [
+    {
+      "name": "edge",
+      "vertices": 2,
+      "edges": 1,
+      "V": "16/5",
+      "delta": "7/8",
+      "Theta": "23/25",
+      "cuts": 4,
+      "inside_records": 5,
+      "forest_cuts": 4,
+      "FK_states": 2,
+      "sample": [
+        {
+          "cut": 0,
+          "survival": "1",
+          "escape": "0",
+          "source_cost": "0",
+          "remaining_forest": true
+        },
+        {
+          "cut": 1,
+          "survival": "5/16",
+          "escape": "4/5",
+          "source_cost": "4/5",
+          "remaining_forest": true
+        },
+        {
+          "cut": 3,
+          "survival": "0",
+          "escape": "1",
+          "source_cost": "8/5",
+          "remaining_forest": true
+        }
+      ]
+    },
+    {
+      "name": "triangle",
+      "vertices": 3,
+      "edges": 3,
+      "V": "10116/865",
+      "delta": "612281/710649",
+      "Theta": "10780707389/11816118845",
+      "cuts": 8,
+      "inside_records": 19,
+      "forest_cuts": 7,
+      "FK_states": 8,
+      "sample": [
+        {
+          "cut": 0,
+          "survival": "1",
+          "escape": "0",
+          "source_cost": "0",
+          "remaining_forest": false
+        },
+        {
+          "cut": 1,
+          "survival": "73525/131508",
+          "escape": "32805/48613",
+          "source_cost": "32805/48613",
+          "remaining_forest": true
+        },
+        {
+          "cut": 7,
+          "survival": "0",
+          "escape": "1",
+          "source_cost": "101295/48613",
+          "remaining_forest": true
+        }
+      ]
+    },
+    {
+      "name": "square-tail",
+      "vertices": 5,
+      "edges": 5,
+      "V": "5761/353",
+      "delta": "356375693/431458573",
+      "Theta": "619849696537193/698927077198441",
+      "cuts": 32,
+      "inside_records": 137,
+      "forest_cuts": 30,
+      "FK_states": 32,
+      "sample": [
+        {
+          "cut": 0,
+          "survival": "1",
+          "escape": "0",
+          "source_cost": "0",
+          "remaining_forest": false
+        },
+        {
+          "cut": 1,
+          "survival": "231568/374465",
+          "escape": "32267263/49097711",
+          "source_cost": "32267263/49097711",
+          "remaining_forest": true
+        },
+        {
+          "cut": 31,
+          "survival": "0",
+          "escape": "1",
+          "source_cost": "1069656557/343683977",
+          "remaining_forest": true
+        }
+      ]
+    },
+    {
+      "name": "K4",
+      "vertices": 4,
+      "edges": 6,
+      "V": "4639/247",
+      "delta": "18847681/21520321",
+      "Theta": "105930930280155107/112496060849801187",
+      "cuts": 16,
+      "inside_records": 65,
+      "forest_cuts": 11,
+      "FK_states": 64,
+      "sample": [
+        {
+          "cut": 0,
+          "survival": "1",
+          "escape": "0",
+          "source_cost": "0",
+          "remaining_forest": false
+        },
+        {
+          "cut": 1,
+          "survival": "351728/598431",
+          "escape": "7187761/10312497",
+          "source_cost": "7187761/10312497",
+          "remaining_forest": false
+        },
+        {
+          "cut": 15,
+          "survival": "0",
+          "escape": "1",
+          "source_cost": "529636/180921",
+          "remaining_forest": true
+        }
+      ]
+    },
+    {
+      "name": "three-pages",
+      "vertices": 5,
+      "edges": 7,
+      "V": "3206565/201197",
+      "delta": "101030657929/126939001225",
+      "Theta": "111753260563858614125257/128463008053248404775625",
+      "cuts": 32,
+      "inside_records": 167,
+      "forest_cuts": 25,
+      "FK_states": 128,
+      "sample": [
+        {
+          "cut": 0,
+          "survival": "1",
+          "escape": "0",
+          "source_cost": "0",
+          "remaining_forest": false
+        },
+        {
+          "cut": 1,
+          "survival": "43659749/60212165",
+          "escape": "1184978113489/1792086828625",
+          "source_cost": "1184978113489/1792086828625",
+          "remaining_forest": true
+        },
+        {
+          "cut": 31,
+          "survival": "0",
+          "escape": "1",
+          "source_cost": "5627815784789/1792086828625",
+          "remaining_forest": true
+        }
+      ]
+    },
+    {
+      "name": "nonuniform-cycle",
+      "vertices": 6,
+      "edges": 6,
+      "V": "3387/139",
+      "delta": "62495707/95598075",
+      "Theta": "166095728143421/230881300884375",
+      "cuts": 64,
+      "inside_records": 341,
+      "forest_cuts": 63,
+      "FK_states": 64,
+      "sample": [
+        {
+          "cut": 0,
+          "survival": "1",
+          "escape": "0",
+          "source_cost": "0",
+          "remaining_forest": false
+        },
+        {
+          "cut": 1,
+          "survival": "609376/954005",
+          "escape": "244036/470793",
+          "source_cost": "244036/470793",
+          "remaining_forest": true
+        },
+        {
+          "cut": 63,
+          "survival": "0",
+          "escape": "1",
+          "source_cost": "10539869/3923275",
+          "remaining_forest": true
+        }
+      ]
+    },
+    {
+      "name": "disconnected-zero",
+      "vertices": 5,
+      "edges": 5,
+      "V": "1594/185",
+      "delta": "931417/1270418",
+      "Theta": "1325286385/1739202242",
+      "cuts": 32,
+      "inside_records": 84,
+      "forest_cuts": 28,
+      "FK_states": 32,
+      "sample": [
+        {
+          "cut": 0,
+          "survival": "1",
+          "escape": "0",
+          "source_cost": "0",
+          "remaining_forest": false
+        },
+        {
+          "cut": 1,
+          "survival": "1409/1594",
+          "escape": "185/1594",
+          "source_cost": "185/1594",
+          "remaining_forest": false
+        },
+        {
+          "cut": 31,
+          "survival": "0",
+          "escape": "1",
+          "source_cost": "633981/294890",
+          "remaining_forest": true
+        }
+      ]
+    }
+  ],
+  "partition_refinements": 1790,
+  "star_guard": [
+    {
+      "m": 2,
+      "leaf_count": 64,
+      "delta_formula": "391939/6512704",
+      "hub_visit_formula": "64/319",
+      "visit_squared_over_delta": "262144/391939",
+      "scope": "Closed formulas, not large-graph enumeration"
+    },
+    {
+      "m": 3,
+      "leaf_count": 729,
+      "delta_formula": "149856643/12910473603",
+      "hub_visit_formula": "729/7289",
+      "visit_squared_over_delta": "129140163/149856643",
+      "scope": "Closed formulas, not large-graph enumeration"
+    },
+    {
+      "m": 5,
+      "leaf_count": 15625,
+      "delta_formula": "234805740809/151689568015625",
+      "hub_visit_formula": "15625/406249",
+      "visit_squared_over_delta": "3814697265625/3991697593753",
+      "scope": "Closed formulas, not large-graph enumeration"
+    },
+    {
+      "m": 10,
+      "leaf_count": 1000000,
+      "delta_formula": "1010399999596000003/10200999798000001000000",
+      "hub_visit_formula": "1000000/100999999",
+      "visit_squared_over_delta": "1000000000000000000/1010399999596000003",
+      "scope": "Closed formulas, not large-graph enumeration"
+    }
+  ],
+  "negative_control": {
+    "wrong_single_record_survival": "1/5 > 25/256",
+    "free_deleted_variance": "1",
+    "spin_conditioned_variance": "16/25"
+  },
+  "cubic_plaquette_packing": [
+    {
+      "side": 2,
+      "plaquettes": 2,
+      "used_vertices": 8
+    },
+    {
+      "side": 3,
+      "plaquettes": 3,
+      "used_vertices": 12
+    },
+    {
+      "side": 4,
+      "plaquettes": 16,
+      "used_vertices": 64
+    },
+    {
+      "side": 5,
+      "plaquettes": 20,
+      "used_vertices": 80
+    },
+    {
+      "side": 6,
+      "plaquettes": 54,
+      "used_vertices": 216
+    },
+    {
+      "side": 7,
+      "plaquettes": 63,
+      "used_vertices": 252
+    },
+    {
+      "side": 8,
+      "plaquettes": 128,
+      "used_vertices": 512
+    },
+    {
+      "side": 9,
+      "plaquettes": 144,
+      "used_vertices": 576
+    },
+    {
+      "side": 10,
+      "plaquettes": 250,
+      "used_vertices": 1000
+    },
+    {
+      "side": 11,
+      "plaquettes": 275,
+      "used_vertices": 1100
+    },
+    {
+      "side": 12,
+      "plaquettes": 432,
+      "used_vertices": 1728
+    },
+    {
+      "side": 13,
+      "plaquettes": 468,
+      "used_vertices": 1872
+    },
+    {
+      "side": 14,
+      "plaquettes": 686,
+      "used_vertices": 2744
+    },
+    {
+      "side": 15,
+      "plaquettes": 735,
+      "used_vertices": 2940
+    },
+    {
+      "side": 16,
+      "plaquettes": 1024,
+      "used_vertices": 4096
+    }
+  ],
+  "independent_small_star_checks": 2,
+  "scope": "Finite source/FK/current checks. Written proof, not enumeration, establishes general and critical assertions.",
+  "immutable_oracle_sha256": "e7fa77a12fdc325e2965eb54a20fea9c97ef31f737eea0c69755e2e254d3855c",
+  "checker_sha256": "8f00c12ac8218bbf07711f7b4e7a1c85f12f04a284f831720a7560bd7e778e81"
+}
