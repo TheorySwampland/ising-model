@@ -18,7 +18,7 @@ The principal proof is pinned at [local-odd-field-projection.md](https://github.
 
 ## What can be adopted, and why
 
-The useful new input concerns **fixed microscopic odd spin observables** in the exact critical free nearest-neighbor state. There is a linear functional \(L\) such that
+The useful input concerns **fixed microscopic odd spin observables** in the exact critical free nearest-neighbor state. A later bounded refresh identified the older [local-odd-projection.md](https://github.com/ACACIA0047/ising-model/blob/f0b3f4bdf6165b10c6b543626709258e0f2dc13d/research/critical-3d-ising-conformal-limit/work/local-odd-projection.md), blob 40cf3fb0a2a7ea00f7eb6ac4f6a7415c2bc98bdd, as already proving the core amplitude and bulk-projection theorem. That complete proof has now been read: it uses bounded parity insertions and predates the concurrent factorial derivation. The 3.3.2 theorem is an independently checked alternative proof, not a new repository result. There is a linear functional \(L\) such that
 
 \[
 \frac{\langle F\,\tau_x H\rangle}{G(x)}
