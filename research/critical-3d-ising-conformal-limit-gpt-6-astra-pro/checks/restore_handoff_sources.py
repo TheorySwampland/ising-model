@@ -69,7 +69,7 @@ def main() -> None:
         if args.apply not in verified:
             raise ValueError('unknown recovery group')
         if args.apply=='overlap-boundary-historical' and not args.include_quarantined:
-            raise ValueError('historical uniqueness draft is quarantined; read HANDOFF.md')
+            raise ValueError('historical uniqueness draft is quarantined; read input/recovery/README.md')
         for p,data in verified[args.apply]:
             if p.exists() and p.read_bytes()!=data:
                 raise ValueError('refusing to overwrite '+str(p.relative_to(UNIT)))

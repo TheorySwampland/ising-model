@@ -1,25 +1,30 @@
-# Research entry — start here
+# Research entry
 
-Read [HANDOFF.md](HANDOFF.md) before choosing the next task. This is the 2026-10-06 handoff of the existing pro unit, reconciled against live `main` at `af2cfee5ba27e5cc4e9b71d02ba26905b43466f0`. A later Git head takes precedence; inspect it before writing.
+## Start
 
-## Fixed objective and scope
+1. Inspect the current local and remote branch state; integrate compatible changes before writing. Keep concurrent work intact.
+2. Read [current status](output/status.md) for the active question, challenger and source qualifications, then the [fixed problem](input/problem.md) for its exact quantifiers.
+3. Read the selected route's proof and primary-source records. Use [CATALOG](CATALOG.md) for targeted lookup, not as a mandatory reading list.
 
-The authoritative [problem](input/problem.md) is unchanged: the full pure-power, non-Gaussian conformal scaling limit of the specified critical nearest-neighbor Ising model on Z^3, with all stated moment, OS and Moebius quantifiers. O1--O5 remain open. Auxiliary theorems and counterexamples in different models are not completion.
+Only this pro unit is writable. The predecessor, the separate second research unit and repository instructions are read-only. Follow the repository's `AGENTS.md`; run Python with `uv run` and compute locally, not with Actions. Commit coherent batches and use non-forced branch updates after checking concurrent changes.
 
-Only `research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/` is writable. The predecessor, the separate `critical-3d-ising-conformal-limit-2` unit and repository instructions are read-only for this task. Follow the repository's `AGENTS.md`; compute locally with `uv run`, never with Actions. Commit coherent batches to `main`, reread its head and use non-forced fast-forward updates.
+## Evidence standard
 
-## Reading order
+The [plan](input/research-plan.json) is the current decision source. O1–O5 remain separate obligations. State which obligation a result advances, every reused hypothesis and the exact proof/source dependencies. Distinguish finite regression, conditional deduction and results for the prescribed critical lattice. A successful checker or a historical “rechecked” label does not replace proof inspection.
 
-1. [Handoff and publication state](HANDOFF.md), then [current status](output/status.md).
-2. [Fixed problem](input/problem.md), [live decision registry](input/research-plan.json), and [catalogue](CATALOG.md).
-3. The chosen route's proof and primary-source records. Read the [CJN reassessment](work/reassessment-2026-10-04.md) before importing thermal/cumulant monotonicity.
+Read the [CJN reassessment](work/reassessment-2026-10-04.md) before importing thermal or cumulant monotonicity. Inequality (43) is refuted; assertion (7) is not refuted but its proof gap is unresolved. The [CJN-free repair](work/cjn-free-response-repair.md) restores the finite sparse-response bound, not arbitrary original-to-weakened defect domination. Historical assertions remain subject to these qualifications even when opened directly.
 
-The current sufficient capture target uses an ordered large-window limit or actual capture, not vanishing boundary ratio along the full source sequence at fixed dilation. Keep at most one active route and one genuinely different challenger; after two auxiliary-only batches reassess the original obstruction.
+Preserve useful mathematical evidence and correct errors explicitly. Remove obsolete operational state and redundant summaries once their substantive content has a proper home. Unreviewed [recovery material](input/recovery/README.md) is optional evidence to inspect when a route needs it, not a startup restoration task.
 
-## Recovery and validation
+Keep at most one active route and one genuinely different challenger. After two auxiliary-only batches, reassess the named original obstruction. The plan, rather than the latest commit or an old ledger's next-step paragraph, chooses the current route.
 
-[The recovery manifest](input/recovery/manifest.json) records 46 exact local-only source files, now preserved in ten verified recovery groups. They are recovered archives, not silently installed work files or certified claims. Verify with `uv run --offline python checks/restore_handoff_sources.py`; explicit per-capsule expansion refuses conflicting live bytes. The historical uniqueness draft requires an additional quarantine override. Do not apply stale front-page patches.
+## Maintain
 
-Run `uv run --offline python checks/check_research_consistency.py` in a full checkout. In a genuinely partial connector workspace use `--snapshot input/handoff-inventory-2026-10-06.json`; this mode reports unread bodies rather than pretending to verify them. Use `--write` only to regenerate current status/catalogue. The old registry, fronts and checker remain verbatim at `*.pre-handoff-2026-10-06.*` / `checks/check_research_consistency_pre_handoff.py`. The old checker is archival, not the current CLI.
+From this unit:
 
-Metadata checks do not certify mathematics or undeclared premises. Preserve historical evidence; record source corrections explicitly. Never infer random-domain uniqueness, a scale-uniform positive defect or any CFT obligation from successful finite regressions.
+```sh
+uv run --offline python checks/check_research_consistency.py
+uv run --offline python checks/check_research_consistency.py --write
+```
+
+Use the second command after changing the plan or file set, then review the generated diff and rerun the first. The checker requires a full checkout and indexes actual files; there is no pinned-inventory fallback. Run the relevant mathematical checker separately. A validation report can be written outside the unit with `--write-results /tmp/ising-pro-consistency.json`.

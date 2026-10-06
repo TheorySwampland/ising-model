@@ -1,9 +1,21 @@
 # Critical 3D Ising conformal limit — pro unit
 
-Start at [ENTRY.md](ENTRY.md) and [HANDOFF.md](HANDOFF.md). The fixed original problem is **unresolved**; this is an evidence archive with an explicit continuation map.
+The [fixed problem](input/problem.md) remains unresolved. This unit studies the full, pure-power, non-Gaussian conformal scaling limit of critical nearest-neighbor Ising on Z^3.
 
-[Current status](output/status.md) and [catalogue](CATALOG.md) are generated from the [live plan](input/research-plan.json), the preserved pre-handoff registry and the pinned handoff inventory. Historical source qualifications remain in force.
+Start with [ENTRY](ENTRY.md), then [current status](output/status.md). Open the [catalogue](CATALOG.md) when a proof or source is needed.
 
-The 2026-10-06 reconciliation distinguishes published files, exact recovered-but-unmerged source bundle, superseded front patches and unavailable full-checkout verification. [Recovery inventory](input/recovery/manifest.json) and [targeted replay results](output/handoff-math-replay-2026-10-06.json) record those boundaries. Recovery is not mathematical certification.
+## Document responsibility
 
-Only this pro unit is writable. The original unit and the separate second research unit are read-only here. Computation is local; ordinary commit/push on main is preferred, with a reread and non-forced fast-forward connector fallback when ordinary transport fails.
+| Location | Responsibility |
+|---|---|
+| `ENTRY.md` | Session startup, evidence standard and maintenance procedure. |
+| `input/problem.md` | Authoritative model, target and quantifiers. |
+| `input/research-plan.json` | Current obligations, claim/source qualifications and route decisions. |
+| `output/status.md` | Generated concise view of the current plan. |
+| `CATALOG.md` | Generated index of files actually present. |
+| `input/sources/` | Primary-source statements, versions, scope and dependencies. |
+| `work/` | Derivation, counterexample and substantive review; a dated note does not set the current route. |
+| `checks/`, `output/` | Executable checks and their mathematical evidence. Metadata validation does not certify a proof. |
+| `input/recovery/` | Unique pending source bytes and their review boundary; see its [guide](input/recovery/README.md). |
+
+Edit the plan to change research decisions, then regenerate status and catalogue. Superseded session instructions, publication patches and generated snapshots belong in Git history rather than parallel entry documents.

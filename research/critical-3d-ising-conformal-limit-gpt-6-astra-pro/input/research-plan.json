@@ -1,82 +1,1350 @@
 {
-  "schema_version": 2,
+  "authoritative_problem": "input/problem.md",
+  "audit": "work/reassessment-2026-10-04.md",
+  "source_record": "input/sources/reassessment-2026-10-04.json",
+  "obligations": [
+    {
+      "id": "O1",
+      "goal": "A fixed pure power and one normalization constant, with 1/2 < Delta_sigma < 1",
+      "status": "open",
+      "gap": "Selected scales and chi_N normalization do not prove regular variation, remove slow factors, or establish the strict exponent."
+    },
+    {
+      "id": "O2",
+      "goal": "Full S′(R^3) convergence without subsequences and all Schwartz mixed moments",
+      "status": "open",
+      "gap": "Tightness, nonzero normalized tangents and along-subsequence Schwartz moment convergence are rechecked; a unique full limit at the prescribed normalization remains unproved."
+    },
+    {
+      "id": "O3",
+      "goal": "Non-Gaussianity of the specified limiting field",
+      "status": "open",
+      "gap": "Fixed-continuum-separated lower certificates still decay. A dilute high-budget positive-field covariance response is now proved at all scales, but it is Gaussian-compatible and has no transfer to a scale-uniform original fourth defect."
+    },
+    {
+      "id": "O4",
+      "goal": "All required OS axioms, Euclidean invariance and clustering for the final field",
+      "status": "open",
+      "gap": "Every susceptibility/fixed-smear normalized tangent now has a separate direct Euclidean-symmetry and all-plane reflection-positivity proof. The specified fixed-power full limiting field and the full target conjunction are still missing."
+    },
+    {
+      "id": "O5",
+      "goal": "Smooth separated n-point functions, normalized S2 and covariance under every permitted Moebius map",
+      "status": "open",
+      "gap": "Separated analytic moment representatives are rechecked for normalized tangents. No special conformal covariance or full hierarchy for the prescribed fixed-power final field has been established."
+    }
+  ],
+  "sources": [
+    {
+      "id": "CJN43",
+      "status": "refuted_auxiliary",
+      "statement": "CJN v2 Proposition 2, constrained partition inequality (43)",
+      "evidence": [
+        "work/reassessment-2026-10-04.md",
+        "output/cjn-free-repair-checks.json"
+      ],
+      "note": "The 2187-assignment witness violates this auxiliary assertion. This is NOT a counterexample to CJN Theorem 1."
+    },
+    {
+      "id": "CJN7",
+      "status": "proof_gap",
+      "statement": "Coupling monotonicity of signed even Ursell functions, CJN Theorem 1 (7)",
+      "evidence": [
+        "../critical-3d-ising-conformal-limit/work/cumulant-monotonicity-audit.md",
+        "input/sources/reassessment-2026-10-04.json"
+      ],
+      "note": "Primary Appendix A identifies a flaw in the cited proof. No independent repair was verified in this reassessment. Use only as an explicit hypothesis, not as a refuted theorem."
+    },
+    {
+      "id": "SIGNS",
+      "status": "established_input",
+      "statement": "Zero-field alternating Ursell SIGNS (Shlosman), including -kappa4>=0 and kappa6>=0",
+      "evidence": [
+        "input/sources/reassessment-2026-10-04.json"
+      ],
+      "note": "Separate from coupling monotonicity. The present objection does not invalidate this input; the all-order theorem is cited, not proved by finite tests."
+    },
+    {
+      "id": "CURRENT",
+      "status": "established_input",
+      "statement": "Finite GKS, Lebowitz and random-current switching/component identities",
+      "evidence": [
+        "work/source-cluster-collision.md",
+        "input/sources/source-cluster-collision.json",
+        "input/sources/rooted-parity-corridors.json",
+        "input/sources/two-terminal-four-phase-response.json"
+      ],
+      "note": "Finite switching, tree-diagram upper bounds and source identities only; no dimension-four limit or disputed coupling monotonicity. The parity/corridor note rechecks the relevant finite statements."
+    },
+    {
+      "id": "FK_AFFINE",
+      "status": "established_input",
+      "statement": "Finite FK-Ising / uniform sourced affine-parity coupling (HJK Proposition B.2)",
+      "evidence": [
+        "input/sources/fk-parity-cut-transfer.json"
+      ],
+      "note": "Only the fixed-source coupling and finite affine counting; no support-uniform or critical FK-to-parity lower estimate is an external input."
+    },
+    {
+      "id": "ADS_CONTINUITY",
+      "status": "established_input",
+      "statement": "Critical plus magnetization vanishes for nearest-neighbour Z^3 (ADS)",
+      "evidence": [
+        "input/sources/boundary-local-witness.json"
+      ],
+      "note": "Only fixed-site convergence of plus-boundary magnetization as the boundary recedes. No uniform one-arm rate, no non-Gaussianity, and no scale-uniform geometry are inferred."
+    },
+    {
+      "id": "ADC_BASIC_LATTICE",
+      "status": "established_input",
+      "statement": "MMS, positive transverse lattice spectrum and the d>2 sliding-scale susceptibility bound",
+      "evidence": [
+        "input/sources/axial-cone-tangent-rotation.json",
+        "input/sources/schur-pinning-capacity.json"
+      ],
+      "note": "Primary Section 5 is checked in its stated dimension and beta ranges. The additive gradient bound is reconstructed; no 4D Gaussian theorem or disputed relative-gradient formula is imported."
+    },
+    {
+      "id": "BOUNDED_HANKEL",
+      "status": "established_input",
+      "statement": "Bounded positive matrix Hankel representation on nonnegative energies",
+      "evidence": [
+        "input/sources/axial-cone-tangent-rotation.json"
+      ],
+      "note": "Neeb--Olafsson Proposition 3.1 with Remark 3.2(b), including the extension from a bounded semigroup-positive kernel. This is not an Ising conformal theorem."
+    },
+    {
+      "id": "SCHWARTZ_TIGHTNESS",
+      "status": "established_input",
+      "statement": "Equicontinuity tightness and Levy convergence on the strong Schwartz dual",
+      "evidence": [
+        "input/sources/axial-cone-tangent-rotation.json"
+      ],
+      "note": "Bierme--Durieu--Wang Lemma 5.2 and Theorem 5.1. The Ising Wick envelope supplies equicontinuity and uniform integrability, not uniqueness."
+    },
+    {
+      "id": "LY_BOUNDED_SOURCE",
+      "status": "established_input",
+      "statement": "Ordinary weighted Lee--Yang theorem and the paired product for bounded symmetric source sums",
+      "evidence": [
+        "input/sources/magnetic-saturation-mesoscopic-defect.json"
+      ],
+      "note": "The infinite free-state passage is local, at fixed finite source support. The note rederives Gaussian-factor exclusion and the all-zero algebra; no coupling monotonicity is imported."
+    },
+    {
+      "id": "DCP_BUBBLE_DIVERGENCE",
+      "status": "established_input",
+      "statement": "Critical bubble divergence in d=3, implying susceptibility divergence",
+      "evidence": [
+        "input/sources/magnetic-saturation-mesoscopic-defect.json",
+        "input/sources/schur-pinning-capacity.json"
+      ],
+      "note": "Duminil-Copin--Panis Theorem 1.8 is used only to make chi_N and the mesoscopic separation tend to infinity; it does not establish a positive limiting fourth defect."
+    },
+    {
+      "id": "GHS_NONNEGATIVE_FIELDS",
+      "status": "established_input",
+      "statement": "Classical nonpositivity of third spin cumulants for Ising pair ferromagnets in nonnegative fields",
+      "evidence": [
+        "input/sources/pinned-ghs-macroscopic-defect.json"
+      ],
+      "note": "Lebowitz (1.8) checked in the original PDF. One-spin pinning creates nonnegative neighbour fields; repetitions/constant pins are treated directly. This is independent of CJN7."
+    },
+    {
+      "id": "DCP_TWOPT_LOWER",
+      "status": "established_input",
+      "statement": "Near-critical two-point lower bound (1.13), with L(beta_c)=infinity in dimension three",
+      "evidence": [
+        "input/sources/pinned-ghs-macroscopic-defect.json"
+      ],
+      "note": "Theorem 1.3 and MMS/infrared inputs only. The H_N interpolation is reconstructed and attributed to the predecessor; no critical exponent is assumed."
+    },
+    {
+      "id": "ADC_REGULAR_SCALES",
+      "status": "established_input",
+      "statement": "Abundance of regular dyadic annuli in d>2, with P1 and P4",
+      "evidence": [
+        "input/sources/pinned-ghs-macroscopic-defect.json"
+      ],
+      "note": "Definition 5.11 and Theorem 5.12. Used for an unbounded selected sequence, not for all-scale regularity or a unique covariance profile."
+    },
+    {
+      "id": "DSS_ARBITRARY_FIELDS",
+      "status": "established_input",
+      "statement": "Ding--Song--Sun Corollary 1.3 (1.4): arbitrary signed-field connected spin covariance is bounded by the same zero-field two-point function.",
+      "evidence": [
+        "input/sources/field-curvature-pinning.json",
+        "input/dss-binary-bochner-source.json",
+        "input/sources/schur-pinning-capacity.json",
+        "input/sources/two-terminal-four-phase-response.json"
+      ],
+      "note": "Primary finite-graph theorem checked at arXiv:2107.09243v3, including Section 3. Already used elsewhere in this project. Fixed-pair PSD and matrix GHS are separately proved deductions, not a claim that entrywise domination is itself Loewner domination."
+    },
+    {
+      "id": "ISING_WICK_HIERARCHY",
+      "status": "established_input",
+      "statement": "Finite ferromagnetic Ising Wick domination and fourth-defect control of higher moments (Aizenman Proposition 7.2).",
+      "evidence": [
+        "input/sources/bulk-pin-posterior-chaos.json"
+      ],
+      "note": "Only finite zero-field inequalities with repeated labels and positive-source contraction. No assertion of an actual Gaussian critical branch, a dimension-four theorem, or CJN coupling monotonicity."
+    },
+    {
+      "id": "ORDINARY_MULTIVARIATE_LY",
+      "status": "established_input",
+      "statement": "Ordinary multivariate Lee--Yang for finite pair ferromagnets; the unequal-coupling reduction and required strict local consequence are reconstructed.",
+      "evidence": [
+        "input/sources/two-terminal-four-phase-response.json"
+      ],
+      "note": "Only nonvanishing is imported. A uniform two-edge-path approximation handles the primary paper common-coupling convention. The all-phase full-covariance ratio is not an external input, and a Lee--Yang-only countercheck prohibits dropping ferromagnetism."
+    },
+    {
+      "id": "DSS_BOUNDARY_INFLUENCE",
+      "status": "established_input",
+      "statement": "DSS Theorem 1.1 (1.3): one-site boundary influence at arbitrary mixed-sign background is bounded by the zero-background influence.",
+      "evidence": [
+        "input/sources/sparse-transcript-entropy.json"
+      ],
+      "note": "Includes infinite fields at the revealed site. The predecessor sequential-reveal proof is reconstructed; the covariance corollary alone is not used as a replacement."
+    },
+    {
+      "id": "CRITICAL_IR_ENVELOPE",
+      "status": "established_input",
+      "statement": "Three-dimensional critical nearest-neighbour infrared bounds G(x)<=C/(1+|x|) and chi_N<=C N^2.",
+      "evidence": [
+        "input/sources/sparse-transcript-entropy.json"
+      ],
+      "note": "ADC Theorem 5.6 and (5.37), checked in d>2 and beta<=beta_c. No four-dimensional limit or critical exponent is imported."
+    },
+    {
+      "id": "GAUSSIAN_HEAT_TRANSPORT",
+      "status": "established_input",
+      "statement": "Gaussian Poincare/log-Sobolev and Hermite spectral identities; the established heat-flow transport framework with inverse maps.",
+      "evidence": [
+        "input/sources/gaussian-observation-transport.json"
+      ],
+      "note": "Mikulincer--Shenfeld Section 2.1/Lemma 2 and symmetry Remark 8. The finite-mixture ODE and exp(kappa/2) constant are reconstructed. Bauerschmidt--Dagallier already use DSS and susceptibility for Ising LSI; no method-priority or original-Glauber-gap claim is made."
+    },
+    {
+      "id": "OU_HOLOMORPHIC_LP",
+      "status": "established_input",
+      "statement": "Symmetric Ornstein--Uhlenbeck semigroups have a bounded holomorphic extension on Lp, 1<p<infinity, with a dimension-free positive sector.",
+      "evidence": [
+        "input/sources/all-strength-gaussian-posterior.json"
+      ],
+      "note": "Carbonaro--Dragicevic arXiv:1609.03226v1 Propositions 5 and 41; the symmetric angle is arccos(abs(1-2/p)). Only bounded analyticity is imported. The anchored Sobolev continuation argument is separately proved, not an assertion that backward heat flow is bounded on all Lp."
+    }
+  ],
+  "claims": [
+    {
+      "id": "CURRENT_HESSIAN",
+      "title": "Eight-chain mixed Hessian upper bound, with constant 2 after source contraction",
+      "status": "rechecked",
+      "requires": [
+        "CURRENT"
+      ],
+      "proofs": [
+        "work/cjn-free-response-repair.md",
+        "../critical-3d-ising-conformal-limit/work/current-hessian-bound.md"
+      ],
+      "note": "The predecessor already contained this repair. The new note reconstructs the component proof and checks the marked-edge occupation identity independently."
+    },
+    {
+      "id": "SPARSE_BOUND",
+      "title": "All-probability sparse-bond minorant, including constant 16",
+      "status": "repaired",
+      "requires": [
+        "CURRENT_HESSIAN"
+      ],
+      "proofs": [
+        "work/sparse-bond-response.md",
+        "work/cjn-free-response-repair.md"
+      ],
+      "note": "Replace only the CJN-based Hessian argument in the old proof. Its finite conclusion and constants survive without CJN7; the old source attribution is historical."
+    },
+    {
+      "id": "ADAPTIVE_RATE",
+      "title": "Clipped-selector adaptive thermal-rate square bound",
+      "status": "rechecked",
+      "requires": [
+        "CURRENT_HESSIAN"
+      ],
+      "proofs": [
+        "../critical-3d-ising-conformal-limit/work/thermal-stability.md",
+        "work/cjn-free-response-repair.md"
+      ],
+      "note": "Instantaneous rate bound only. Original-to-weakened defect domination is not supplied."
+    },
+    {
+      "id": "RAW_MONOTONICITY",
+      "title": "Raw D4 domination after weakening/deletion and the monotone square budget",
+      "status": "conditional",
+      "requires": [
+        "CJN7"
+      ],
+      "proofs": [
+        "work/ursell-monotonicity-domain-control.md",
+        "work/finite-bond-resummation.md"
+      ],
+      "note": "Exact one-edge Gibbs reweighting and the algebraic D4(V) parabola remain valid; their monotone lower/square-budget conclusion needs the disputed input."
+    },
+    {
+      "id": "DELETION_LINEAR",
+      "title": "Linear-in-number many-source deletion budgets",
+      "status": "conditional",
+      "requires": [
+        "RAW_MONOTONICITY"
+      ],
+      "proofs": [
+        "work/many-source-deletions.md"
+      ],
+      "note": "Single-cluster deletion identities and earlier nonmonotone continuity estimates are not refuted."
+    },
+    {
+      "id": "WEAKENING_WINDOW",
+      "title": "Original-D4-controlled complete weakening and its growing window",
+      "status": "conditional",
+      "requires": [
+        "SPARSE_BOUND",
+        "RAW_MONOTONICITY"
+      ],
+      "proofs": [
+        "work/thermal-response-metric.md"
+      ],
+      "note": "The instantaneous weighted response bound is repaired; integration using D4(K-theta h)<=D4(K) still needs CJN7."
+    },
+    {
+      "id": "ENERGY_INDEPENDENCE",
+      "title": "The recent finite-tilt route to full energy/spin independence",
+      "status": "conditional",
+      "requires": [
+        "RAW_MONOTONICITY",
+        "SPARSE_BOUND"
+      ],
+      "proofs": [
+        "work/weak-thermal-tilt-independence.md"
+      ],
+      "note": "Its energy exponential estimates and FK curvature facts have separate valid arguments. A narrower predecessor Coulomb/Holder route already proves an analogous conditional independence statement; it has not been fully re-audited here."
+    },
+    {
+      "id": "STRENGTHENING_UPPER",
+      "title": "Upper fourth-tensor resolvent transport under strengthening",
+      "status": "retained",
+      "requires": [
+        "SIGNS"
+      ],
+      "proofs": [
+        "work/ursell-resolvent-strengthening.md"
+      ],
+      "note": "Upper bounds in (6)-(7) use signs, not CJN7. The LOWER assertion D0<=Dt in (9) is excluded from this retained claim."
+    },
+    {
+      "id": "POSITIVE_BOOTSTRAPS",
+      "title": "Positive-strengthening parts of the transitive and nonuniform bootstraps",
+      "status": "dependency_repaired",
+      "requires": [
+        "SPARSE_BOUND",
+        "SIGNS"
+      ],
+      "proofs": [
+        "work/transitive-thermal-bootstrap.md",
+        "work/nonuniform-thermal-bootstrap.md",
+        "work/free-state-local-thermal-window.md"
+      ],
+      "note": "The positive differential/barrier argument is unaffected after the Hessian repair; use U>=0 and Uiiii=2 for the onsite bound. Model growth/platform/small-defect assumptions remain explicit. This does NOT retain their signed/weakening add-ons."
+    },
+    {
+      "id": "SIGNED_WINDOWS",
+      "title": "Signed sandwiches and free-state two-sided windows as written",
+      "status": "conditional",
+      "requires": [
+        "WEAKENING_WINDOW",
+        "RAW_MONOTONICITY",
+        "STRENGTHENING_UPPER"
+      ],
+      "proofs": [
+        "work/signed-thermal-neighbourhood.md",
+        "work/transitive-thermal-bootstrap.md",
+        "work/nonuniform-thermal-bootstrap.md",
+        "work/free-state-local-thermal-window.md"
+      ],
+      "note": "The strengthened upper model is controlled; disputed raw domination and the lower-model weakening proof cannot be smuggled back into the signed result."
+    },
+    {
+      "id": "ODD_CORES",
+      "title": "Same-source odd-union / physical-meeting comparison",
+      "status": "rechecked",
+      "requires": [
+        "CURRENT"
+      ],
+      "proofs": [
+        "work/parity-core-source-comparison.md",
+        "work/rooted-parity-corridors.md"
+      ],
+      "note": "The raw three-pairing equal-fiber proof is rechecked, including repeated marks, yielding 2delta/3<=theta<=delta only with the complete same-source average. This does not certify optimal cut allocation or a positive critical meeting bound."
+    },
+    {
+      "id": "CUT_ALLOCATION",
+      "title": "Preserved optimal positive cut allocation",
+      "status": "historical_not_reaudited",
+      "requires": [
+        "CURRENT"
+      ],
+      "proofs": [
+        "work/optimal-cut-allocation.md"
+      ],
+      "note": "Separated from the formerly bundled ODD_CORES record. This continuation audits the odd-union comparison, not the full optimal-cut proof or its critical utility."
+    },
+    {
+      "id": "CUBIC_LOOP_BACKGROUND",
+      "title": "Extensive unrooted odd-overlap background on the same cubic lattice",
+      "status": "rechecked",
+      "requires": [
+        "CURRENT"
+      ],
+      "proofs": [
+        "work/rooted-parity-corridors.md"
+      ],
+      "note": "Cycle-orbit factorization gives binomial domination for common distinguished plaquette edges at every fixed positive coupling. At tanh K=1/8 in free cubic boxes, marked meeting is O(L^-3) even for fixed smooth sources. This rejects an unrooted-overlap premise, not the critical conjecture."
+    },
+    {
+      "id": "ROOTED_CORRIDORS",
+      "title": "Rooted edge-disjoint optional-corridor lower certificate",
+      "status": "rechecked",
+      "requires": [
+        "ODD_CORES",
+        "CURRENT"
+      ],
+      "proofs": [
+        "work/rooted-parity-corridors.md"
+      ],
+      "note": "The original source average of 1-prod_P(1-prod_e tanh^2 K_e), with distinct marked cores and disjoint optional edges, is at most delta/3. The finite certificate and two-step packing are proved; critical abundance and the stated outer-volume liminf lower bound are NOT proved."
+    },
+    {
+      "id": "SCALE_SELECTION",
+      "title": "Selected susceptibility scales and nondegenerate smooth source ratio",
+      "status": "historical_not_reaudited",
+      "requires": [
+        "CURRENT"
+      ],
+      "proofs": [
+        "work/selected-bubble-source-scales.md",
+        "work/overlap-operator-tangent.md"
+      ],
+      "note": "Retain strict inner-growth and separated-convergence assumptions; they are not consequences of a source-ratio computation."
+    },
+    {
+      "id": "CURVATURE",
+      "title": "Source-specific FK scalar convex-order/curvature kernel",
+      "status": "retained",
+      "requires": [
+        "CURRENT"
+      ],
+      "proofs": [
+        "work/thermal-curvature-kernel.md"
+      ],
+      "note": "No CJN7 input. Retained at dependency level; its entire historical suite was not rerun in this reassessment."
+    },
+    {
+      "id": "FK_CUT_KERNEL",
+      "title": "Source-weighted affine cut-rank lower certificate",
+      "status": "rechecked",
+      "requires": [
+        "CURRENT",
+        "FK_AFFINE"
+      ],
+      "proofs": [
+        "work/fk-parity-cut-transfer.md"
+      ],
+      "note": "Exact erasure probability is a source-feasibility indicator times 2^(-restriction rank). Summing ALL minimal root-separating cuts gives a valid conditional connection minorant and correctly normalized FK source average. Typical critical cut control is NOT proved."
+    },
+    {
+      "id": "FK_OVERLAP_OBSTRUCTION",
+      "title": "Conditional FK overlap does not uniformly retain marked odd contact",
+      "status": "rechecked",
+      "requires": [
+        "FK_AFFINE"
+      ],
+      "proofs": [
+        "work/fk-parity-cut-transfer.md"
+      ],
+      "note": "Opposite cubic spanning combs have identical full marked FK vertex sets but same-source-averaged odd meeting and direct adjacency O_f(N^-2), including a fixed smooth interior source and a macroscopic separation mask. These conditioned supports may be rare; this does NOT refute an averaged critical estimate. A separate ladder checks the fixed-endpoint case."
+    },
+    {
+      "id": "MARKED_BOUNDARY_COUPLING",
+      "title": "Source-weighted FK common-part bound for marked local parity laws",
+      "status": "rechecked",
+      "requires": [
+        "CURRENT",
+        "FK_AFFINE"
+      ],
+      "proofs": [
+        "work/boundary-local-witness.md"
+      ],
+      "note": "The wired boundary source budget tau yields local marked TV at most tau and two-copy error 2tau-tau^2 for every boundary wiring or finite outer free extension. Source normalization and the wired boundary source mass are retained; no exponential edge-count factor or CJN7 input."
+    },
+    {
+      "id": "LOCAL_PHYSICAL_WITNESS",
+      "title": "Finite local physical meeting minus a certified boundary budget lower-bounds the infinite-state fourth defect",
+      "status": "rechecked",
+      "requires": [
+        "MARKED_BOUNDARY_COUPLING",
+        "CURRENT"
+      ],
+      "proofs": [
+        "work/boundary-local-witness.md"
+      ],
+      "note": "A nonnegative local reliability witness needs no complete rooted-cluster enclosure. The coefficient is ONE: a uniform induced cubic square-chain refutes carrying the old factor three to locally distinct cores. A separated-mark finite path certificate is positive; no positive margin uniform in critical source scale is proved."
+    },
+    {
+      "id": "FIXED_SOURCE_BOUNDARY_CONTROL",
+      "title": "The marked boundary error vanishes at exact criticality for fixed source and observed edges",
+      "status": "rechecked",
+      "requires": [
+        "MARKED_BOUNDARY_COUPLING",
+        "ADS_CONTINUITY"
+      ],
+      "proofs": [
+        "work/boundary-local-witness.md"
+      ],
+      "note": "A finite union of fixed wired one-arm events tends to zero. The source or observed set cannot grow inside this argument without a new quantitative estimate. It does not replace the missing critical lower witness."
+    },
+    {
+      "id": "LOG_CHAIN_INSERTIONS",
+      "title": "Canonical self-adjoint point insertions under explicit regular-hierarchy hypotheses",
+      "status": "rechecked",
+      "requires": [],
+      "proofs": [
+        "work/logarithmic-chain-insertions.md"
+      ],
+      "note": "From OS positivity, Wick domination, separated continuity and a radial locally integrable covariance with Coulomb tail: logarithmic chain moments, entire analytic vectors, an invariant point domain, unique self-adjoint closure, strong-resolvent convergence, and fixed-vector double-exponential spectral tails. A proved implication under displayed hypotheses, not a construction of the target field; no operator-norm or ordered-tube claim."
+    },
+    {
+      "id": "TANGENT_INSERTION_INPUTS",
+      "title": "Inherited all-tangent radial covariance and separated-hierarchy inputs",
+      "status": "historical_not_reaudited",
+      "requires": [],
+      "proofs": [
+        "work/logarithmic-chain-insertions.md"
+      ],
+      "note": "Section 7 names the pinned predecessor covariance, mass-representation and higher-point locators. The full analytic chains are not newly re-certified. Contact-normal-order OS intertwining is reconstructed; no ordinary Gaussian deconvolution is used."
+    },
+    {
+      "id": "TANGENT_POINT_CLOSURE",
+      "title": "Application of the canonical insertion construction to the inherited Ising tangent class",
+      "status": "conditional",
+      "requires": [
+        "LOG_CHAIN_INSERTIONS",
+        "TANGENT_INSERTION_INPUTS"
+      ],
+      "proofs": [
+        "work/logarithmic-chain-insertions.md"
+      ],
+      "note": "The inherited tangent hypotheses would give the point closures without one-dimensional tail integrability or Coulomb exclusion. This is kept separate from the proved abstract theorem because the entire predecessor analytic chain was not re-audited. No full limit or all-tangent Euclidean symmetry is inferred. The separate NATIVE_TANGENT_EUCLIDEAN route now bypasses these inherited inputs; this historical dependency chain is not thereby re-certified."
+    },
+    {
+      "id": "GAUSSIAN_INSERTION_OBSTRUCTION",
+      "title": "Gaussian bounded-insertion criterion and a genuine Coulomb obstruction",
+      "status": "rechecked",
+      "requires": [],
+      "proofs": [
+        "work/logarithmic-chain-insertions.md"
+      ],
+      "note": "Direct coherent lower and Fock upper estimates give boundedness iff sum_k C(kt) is finite. For C(t)=a/t the point insertion is genuinely unbounded. This refutes removing the summable-tail premise from the old bounded-insertion lemma, not rotations or the original CFT target."
+    },
+    {
+      "id": "SPECTRAL_CUTOFF_TUBES",
+      "title": "Ordered scalar and Hilbert-vector tubes from real point tails and bounded spectral cutoffs",
+      "status": "rechecked",
+      "requires": [
+        "LOG_CHAIN_INSERTIONS"
+      ],
+      "proofs": [
+        "work/spectral-cutoff-rotation.md"
+      ],
+      "note": "Proved under the explicit regular-hierarchy and FULL polynomial round-cone hypotheses in Sections 1--5. Uniform real point-vector weighted tails, a maximum-principle propagation lemma, right-to-left telescoping, and locally normal spectral-cutoff limits give the complete ordered tubes and Gram identity. No complex unbounded-domain invariance or finite-cutoff heat-sandwich identity is assumed."
+    },
+    {
+      "id": "COULOMB_TAIL_ROTATIONS",
+      "title": "All-order rotations under displayed hierarchy and round-cone hypotheses, without Coulomb exclusion",
+      "status": "rechecked",
+      "requires": [
+        "SPECTRAL_CUTOFF_TUBES"
+      ],
+      "proofs": [
+        "work/spectral-cutoff-rotation.md"
+      ],
+      "note": "The two-middle-cutoff argument retains a double-exponential real error after harmonic-measure propagation, giving C_x(1+abs(b))exp(3abs(b)). The strict gap 3<4 closes the cubic angular induction. This is a proved analytic implication for an already supplied hierarchy, not a full Ising scaling-limit construction."
+    },
+    {
+      "id": "TANGENT_ROUND_CONE_INPUT",
+      "title": "Inherited full polynomial round-spectrum construction for the lattice tangent class",
+      "status": "historical_not_reaudited",
+      "requires": [],
+      "proofs": [
+        "work/spectral-cutoff-rotation.md"
+      ],
+      "note": "Section 8 pins polynomial-round-cone.md and its polynomial-coordinate-cone.md dependency in the read-only predecessor. The round-cone argument was read; its complete delayed-Cauchy and regularization chain has not been independently re-audited in this batch. Radial two-point covariance alone does not supply this input."
+    },
+    {
+      "id": "TANGENT_EUCLIDEAN_EXTENSION",
+      "title": "Coulomb-exclusion-free Euclidean symmetry of all tangents, conditional on inherited analytic inputs",
+      "status": "conditional",
+      "requires": [
+        "COULOMB_TAIL_ROTATIONS",
+        "TANGENT_INSERTION_INPUTS",
+        "TANGENT_ROUND_CONE_INPUT"
+      ],
+      "proofs": [
+        "work/spectral-cutoff-rotation.md"
+      ],
+      "note": "The new analytic theorem would remove the former endpoint-exclusion premise once the inherited tangent hypotheses are accepted. This application stays separate and conditional until the full inherited inputs are re-audited. Pure-power normalization, full-sequence convergence, critical non-Gaussianity and special conformal covariance remain open. The separate NATIVE_TANGENT_EUCLIDEAN route now bypasses these inherited inputs; this historical dependency chain is not thereby re-certified."
+    },
+    {
+      "id": "COORDINATE_CONE_AUDIT",
+      "title": "Full polynomial coordinate spectral cone from finite coordinate/diagonal mirrors",
+      "status": "rechecked",
+      "requires": [
+        "BOUNDED_HANKEL"
+      ],
+      "proofs": [
+        "work/axial-cone-tangent-rotation.md"
+      ],
+      "note": "Section 2 reconstructs H>=abs(P_1),abs(P_2), retaining the noncommuting reflection-label involutions, both Cauchy branches, the diagonal disk and positive Yukawa convolution. Only the polyhedral contraction tube Re z0>abs(Im z1)+abs(Im z2) is inferred; the full round cone is bypassed, not re-certified."
+    },
+    {
+      "id": "BASIC_TANGENT_INPUTS",
+      "title": "Nonradial critical tangent envelope, separated moments and contact OS reduction",
+      "status": "rechecked",
+      "requires": [
+        "CURRENT",
+        "ADC_BASIC_LATTICE",
+        "BOUNDED_HANKEL",
+        "SCHWARTZ_TIGHTNESS"
+      ],
+      "proofs": [
+        "work/axial-cone-tangent-rotation.md"
+      ],
+      "note": "Sections 3--4 reconstruct strong-S-prime tightness and moments, the nonradial locally integrable covariance c delta+C0 with r^-3/r^-1 envelope, strict-cut/tie analytic representatives, and Gaussian pair-contact normal ordering. No selected scale, exponent, inherited covariance radiality or ordinary deconvolution is assumed."
+    },
+    {
+      "id": "AXIAL_CUTOFF_ROTATIONS",
+      "title": "Vacuum-started all-order rotations with a nonradial envelope and coordinate cone",
+      "status": "rechecked",
+      "requires": [],
+      "proofs": [
+        "work/axial-cone-tangent-rotation.md"
+      ],
+      "note": "Section 5 proves the analytic implication under its displayed envelope, regular-hierarchy and coordinate-cone hypotheses. Real point tails, bounded spectral cutoffs and the maximum principle yield C_x(1+abs(b))exp(3abs(b)). The induction starts at k=0 with empty endpoint clusters, proving two-point radiality rather than assuming it."
+    },
+    {
+      "id": "NATIVE_TANGENT_EUCLIDEAN",
+      "title": "Every normalized critical Ising field-law tangent is Euclidean invariant",
+      "status": "rechecked",
+      "requires": [
+        "COORDINATE_CONE_AUDIT",
+        "BASIC_TANGENT_INPUTS",
+        "AXIAL_CUTOFF_ROTATIONS"
+      ],
+      "proofs": [
+        "work/axial-cone-tangent-rotation.md"
+      ],
+      "note": "Section 6 combines the rechecked direct inputs to give all-tangent law/moment rotations and all-plane polynomial reflection positivity, including Coulomb and mixed-contact possibilities. Each fixed smeared rotation defect and its tested infinitesimal Ward sum vanish along the full normalized lattice sequence, without a rate. This does not give the target pure-power full field, uniqueness, non-Gaussianity or special conformal covariance."
+    },
+    {
+      "id": "SATURATION_DEFECT",
+      "title": "All-zero magnetic response minorant and bounded-source fourth-defect lower bound",
+      "status": "rechecked",
+      "requires": [
+        "LY_BOUNDED_SOURCE"
+      ],
+      "proofs": [
+        "work/magnetic-saturation-mesoscopic-defect.md"
+      ],
+      "note": "For bounded symmetric Lee--Yang X, V=E X^2 and abs(X)<=W, m(h)>=hV/(1+D h^2/(6V)) and delta=D/(2V^2)>=3V/(4W^2). The order is optimal among the general hypotheses, not the prefactor. Saturation occurs at a source-dependent tilt, not a uniformly fixed normalized tilt. The separate pinned-GHS Ising result improves the prefactor to one using additional field-sign structure; this general Lee--Yang proof remains unchanged."
+    },
+    {
+      "id": "SEPARATED_DEFECT_BUDGET",
+      "title": "Cross-pairing removal of all six near-collision events with the original source normalization",
+      "status": "rechecked",
+      "requires": [
+        "CURRENT"
+      ],
+      "proofs": [
+        "work/magnetic-saturation-mesoscopic-defect.md"
+      ],
+      "note": "With p_x=w_x(Gw)_x/V, delta-delta_sep(r)<=6 sum_(dist_infty(x,y)<=r)p_x p_y. The separation mask is not renormalized. A nonvacuous 64-site path calibration is finite and noncritical, not critical-box data."
+    },
+    {
+      "id": "NATIVE_MESOSCOPIC_DEFECT",
+      "title": "Actual critical infinite-state physical meeting lower bound with diverging mutual source separation",
+      "status": "rechecked",
+      "requires": [
+        "SATURATION_DEFECT",
+        "SEPARATED_DEFECT_BUDGET",
+        "ADC_BASIC_LATTICE",
+        "DCP_BUBBLE_DIVERGENCE"
+      ],
+      "proofs": [
+        "work/magnetic-saturation-mesoscopic-defect.md"
+      ],
+      "note": "Every fixed nonzero smooth compact nonnegative source shape has delta_N^sep(floor(alpha_f chi_N^(1/3)))>=c_f chi_N/N^3 at every sufficiently large N in the prescribed critical free state. The right-hand side decays and the separation is o(N). No constant positive limiting defect, fixed continuum separation, inner meeting box or fixed outer aspect ratio is obtained."
+    },
+    {
+      "id": "PINNED_GHS_STAR",
+      "title": "One-spin pinned GHS lower star and sharp Ising source-defect inequality",
+      "status": "rechecked",
+      "requires": [
+        "GHS_NONNEGATIVE_FIELDS",
+        "CURRENT"
+      ],
+      "proofs": [
+        "work/pinned-ghs-macroscopic-defect.md"
+      ],
+      "note": "The exact identity kappa3_x^+=U4+2Gxa Gxb Gxc gives each anchored star separately and D=2 sum wF^3 minus a nonpositive pinned cumulant. Thus delta>=V/W^2. A classical GHS consequence, not a general inverse-covariance cone or uniform critical defect."
+    },
+    {
+      "id": "TWOPOINT_EXTERIOR_CERTIFICATE",
+      "title": "Finite free/wired two-point lower certificate for separated physical meeting",
+      "status": "rechecked",
+      "requires": [
+        "PINNED_GHS_STAR",
+        "CURRENT"
+      ],
+      "proofs": [
+        "work/pinned-ghs-macroscopic-defect.md"
+      ],
+      "note": "Equation (11a) uses inner-free source potentials and an even wired second moment to bound every outer-free defect with the original source denominator. No parity sampling, boundary subtraction or fourth-cumulant monotonicity is needed; no constant critical margin is proved."
+    },
+    {
+      "id": "NATIVE_MACRO_DEFECT",
+      "title": "All-scale critical fourth-defect lower bound at fixed continuum source separation",
+      "status": "rechecked",
+      "requires": [
+        "PINNED_GHS_STAR",
+        "ADC_BASIC_LATTICE",
+        "DCP_TWOPT_LOWER"
+      ],
+      "proofs": [
+        "work/pinned-ghs-macroscopic-defect.md"
+      ],
+      "note": "For every fixed nonzero smooth compact nonnegative f, choose four fixed interior bumps. The original masked defect obeys delta_N^sep(floor(epsilon_f N))>=c_f N^3/chi_N^(7/2)>=c_f prime N^-4 for all large N in the specified infinite free state. The certificate decays; separation is macroscopic but meeting location and outer aspect ratio are unrestricted."
+    },
+    {
+      "id": "REGULAR_MACRO_DEFECT",
+      "title": "Susceptibility-sized separated defect at unbounded regular source scales",
+      "status": "rechecked",
+      "requires": [
+        "NATIVE_MACRO_DEFECT",
+        "ADC_REGULAR_SCALES"
+      ],
+      "proofs": [
+        "work/pinned-ghs-macroscopic-defect.md"
+      ],
+      "note": "On an unbounded sequence N_j obtained by rounding regular m_j divided by a fixed bump spacing, delta_Nj^sep(floor(epsilon_f N_j))>=c_f chi_Nj/N_j^3. The same f and continuum separation persist. No all-scale regularity or scale-uniform positive defect is asserted."
+    },
+    {
+      "id": "DSS_FOURTH_SLICE",
+      "title": "Positive-semidefinite fourth-cumulant slices and positive-source curvature",
+      "status": "rechecked",
+      "requires": [
+        "DSS_ARBITRARY_FIELDS"
+      ],
+      "proofs": [
+        "work/field-curvature-and-pinning-budget.md"
+      ],
+      "note": "The arbitrary-signed-field covariance maximum has a negative-semidefinite Hessian at zero. Thus -U4(a,b,.,.) is PSD for each fixed spin pair, and its nonnegative two-source contractions are PSD. Pair-index flattening and arbitrary signed frozen sources are explicitly excluded."
+    },
+    {
+      "id": "MATRIX_GHS",
+      "title": "Matrix GHS and covariance Loewner order for nonnegative magnetic fields",
+      "status": "rechecked",
+      "requires": [
+        "DSS_FOURTH_SLICE"
+      ],
+      "proofs": [
+        "work/field-curvature-and-pinning-budget.md"
+      ],
+      "note": "A ferromagnetic ghost spin and its exact repeated-label Schur complement give -kappa3_g(sigma_b,.,.) PSD for g>=0. Hence magnetizations are jointly concave and C_h<=C_g in Loewner order for 0<=g<=h. This is not a bond/deletion order; an exact mixed-sign field guard prevents extending the domain."
+    },
+    {
+      "id": "SINGLE_SITE_DEFECT_TRANSPORT",
+      "title": "Hidden-pin Cauchy bound and sharp one-site central-cumulant transport",
+      "status": "rechecked",
+      "requires": [
+        "DSS_FOURTH_SLICE",
+        "MATRIX_GHS"
+      ],
+      "proofs": [
+        "work/field-curvature-and-pinning-budget.md"
+      ],
+      "note": "For positive w, 2F_x^3<=D_x<=F_x sqrt(2D), F_x^4<=D/2, and F_x D_x<=D. The exact one-site field polynomial yields L(tanh^2 h)D<=D_h<=D and abs(D_h)<=D, with the small-field lower factor sharp. A two-spin, two-distinct-field example refutes multiplying these factors after zero-field symmetry is lost."
+    },
+    {
+      "id": "MAGNETIC_PINNING_BUDGET",
+      "title": "A defect-controlled deterministic pin budget cannot create a new limiting marginal",
+      "status": "rechecked",
+      "requires": [
+        "SINGLE_SITE_DEFECT_TRANSPORT",
+        "DSS_ARBITRARY_FIELDS"
+      ],
+      "proofs": [
+        "work/field-curvature-and-pinning-budget.md"
+      ],
+      "note": "For finite-support signed fields, W1(law_g(M/sqrt(V)),law_0(M/sqrt(V)))<=2 sum tanh(abs(g_i))F_i/sqrt(V)<=2 A(g) delta^(1/4). A uniform centered sub-Gaussian bound gives all-moment and entire-mgf stability when the sharper sum tends to zero. The bounds pass to local tilts of the specified infinite critical free state. No adaptive/current-dependent pinning or order-one response at larger budgets is inferred."
+    },
+    {
+      "id": "SCHUR_FIELD_CURVATURE",
+      "title": "Second matrix-GHS Schur pivot gives a rank-one curvature remainder",
+      "status": "rechecked",
+      "requires": [
+        "MATRIX_GHS"
+      ],
+      "proofs": [
+        "work/schur-pinning-capacity.md"
+      ],
+      "note": "For g>=0, -partial_b C_g - 2m_b/(1-m_b^2) C_g(.,b)C_g(b,.) is PSD, including the zero-magnetization limit and finite marginal restrictions. The DSS Hessian and ghost derivation are reconstructed; signed field increments are not covered."
+    },
+    {
+      "id": "MAGNETIC_SCHUR_COMPARISON",
+      "title": "Finite-field precision bound and Gaussian-Schur upper covariance under all-plus pins",
+      "status": "rechecked",
+      "requires": [
+        "SCHUR_FIELD_CURVATURE"
+      ],
+      "proofs": [
+        "work/schur-pinning-capacity.md"
+      ],
+      "note": "C_I(g)^(-1)>=G_I^(-1)+diag(sinh^2 g) for nonnegative fields supported in I. Complete all-plus pins give C_(I|S+)<=G_I-G_IS G_SS^(-1)G_SI, also from a nonnegative background via legitimate Schur iteration. These are finite marginal inverses, not an infinite covariance inverse or a free-deletion rule. Exact mixed-sign pin/field and deletion guards fix the domain."
+    },
+    {
+      "id": "NATIVE_DILUTE_PIN_RESPONSE",
+      "title": "Dilute positive fields remove an order-one variance fraction at every critical source scale",
+      "status": "rechecked",
+      "requires": [
+        "MAGNETIC_SCHUR_COMPARISON",
+        "ADC_BASIC_LATTICE",
+        "DCP_BUBBLE_DIVERGENCE"
+      ],
+      "proofs": [
+        "work/schur-pinning-capacity.md"
+      ],
+      "note": "For each fixed positive smooth source, a deterministic grid of spacing ceil(chi_N^(1/3)) and order N^3/chi_N sites in a plateau cube has uniformly bounded covariance row sums. A fixed h>0 at these sites gives Var_h(M_N)<=(1-eta_(f,h))V_N for all large N; hard plus pins also work. The source uses the original infinite critical free-state normalizer. This is a perturbed covariance response, not a lower bound on the original fourth defect."
+    },
+    {
+      "id": "GAUSSIAN_PIN_CALIBRATION",
+      "title": "Sparse all-plus pins can destroy variance while the original pair-Ising source tends to Gaussian",
+      "status": "rechecked",
+      "requires": [],
+      "proofs": [
+        "work/schur-pinning-capacity.md"
+      ],
+      "note": "Disjoint finite stars with a fixed positive coupling, growing leaf count and growing number of blocks give a direct uniformly bounded-block CLT; pinning their centers makes the variance ratio tend to zero and exactly saturates the Gaussian Schur loss. The graph has unbounded degree and is not the target cubic lattice. It rejects the inference from covariance suppression alone to non-Gaussianity."
+    },
+    {
+      "id": "BULK_PIN_ALL_DEGREES",
+      "title": "Full independent-spin transcript likelihoods have a marked Gaussian determinant majorant",
+      "status": "rechecked",
+      "requires": [
+        "ISING_WICK_HIERARCHY"
+      ],
+      "proofs": [
+        "work/bulk-pin-posterior-chaos.md"
+      ],
+      "note": "Exact native mask/sign likelihood, all-degree orthogonality, source-marked determinant bound for t||G_D||<1, and A1^2/L<=A2. Under the displayed Hilbert-Schmidt scaling premise the entire degree tail is uniformly geometric. Not a fixed-mode estimate or an assertion for plane/overlap kernels."
+    },
+    {
+      "id": "BULK_PIN_POSTERIOR",
+      "title": "Conditional Gaussian-branch full bulk-spin posterior transfer and asymptotic linear sufficiency",
+      "status": "rechecked",
+      "requires": [
+        "BULK_PIN_ALL_DEGREES"
+      ],
+      "proofs": [
+        "work/bulk-pin-posterior-chaos.md"
+      ],
+      "note": "An implication under explicit strong L2 covariance convergence, vanishing envelope fourth defect, and alpha||K_D||<1. The complete independent Bernoulli-p transcript with p chi->alpha has posterior mean asymptotic to its finite optimal linear estimator, constant limiting conditional variance, and a Gaussian centered posterior in expected bounded-Lipschitz distance; typical-mask consequences follow. These hypotheses are NOT proved on a new critical sequence. Positive reconstruction is compatible with Gaussianity; no O3 lower defect or general adaptive/ultraviolet transfer is inferred."
+    },
+    {
+      "id": "TWO_TERMINAL_PIN_ORDER",
+      "title": "Opposite versus aligned two-terminal pins have an exact positive covariance difference",
+      "status": "rechecked",
+      "requires": [
+        "DSS_FOURTH_SLICE"
+      ],
+      "proofs": [
+        "work/two-terminal-four-phase-response.md"
+      ],
+      "note": "The Schur complement of the x,y terminal block in -U4(x,y,.,.) is PSD and equals (1-g^2)/2 times C_(+-)-C_(++). Valid for every signed remaining linear probe in the same zero-field model. Not arbitrary many-pin pattern order, a free-deletion comparison, or a full covariance-inverse cone."
+    },
+    {
+      "id": "FOUR_PHASE_RESPONSE",
+      "title": "Full-covariance control of four-phase Lee--Yang zero response with arbitrary hidden spins",
+      "status": "rechecked",
+      "requires": [
+        "TWO_TERMINAL_PIN_ORDER",
+        "CURRENT",
+        "ORDINARY_MULTIVARIATE_LY"
+      ],
+      "proofs": [
+        "work/two-terminal-four-phase-response.md"
+      ],
+      "note": "An exact positive decomposition gives J_xy>=0 whenever at most two phase sites lie outside x,y. At every real zero, G_xy<=F_x/F_y<=G_xy^(-1); all ordered zeros and all terminal pairs within a source of at most four sites are included. Fixed-support free-box passage gives the same result in the actual infinite critical free state. The growing normalization source is not covered."
+    },
+    {
+      "id": "PINNED_MODULUS_REDUCTION",
+      "title": "Unrestricted phase response reduces exactly to a normalized pinned-characteristic modulus question",
+      "status": "rechecked",
+      "requires": [],
+      "proofs": [
+        "work/two-terminal-four-phase-response.md"
+      ],
+      "note": "J_xy=(1-g^2)^2/4*(abs(phi_++)^2-abs(phi_+-)^2) for arbitrary remaining phases. This is a proved identity, not a proof of its nonnegative sign for arbitrary support. A positive three-spin multivariate Lee--Yang law with nonnegative correlations violates the desired order and GKS; it is not a pair-ferromagnetic or critical-Ising counterexample."
+    },
+    {
+      "id": "SERIES_PARALLEL_PHASE_TRANSFER",
+      "title": "All-phase full-covariance transfer bound on arbitrary-size two-terminal series-parallel networks",
+      "status": "rechecked",
+      "requires": [],
+      "proofs": [
+        "work/series-parallel-phase-transfer.md"
+      ],
+      "note": "Exact spin-flip transfer matrices have singular values abs(a)+abs(b) and abs(a)-abs(b). Series uses condition-number submultiplicativity; parallel uses entrywise multiplication with disjoint interiors. This proves normalized pinned modulus order and terminal zero-response ratios with no phase-count restriction, on the explicit topology class only. The cubic K4-minor guard prohibits applying the theorem to full boxes."
+    },
+    {
+      "id": "CACTUS_ALL_ZERO_RESPONSE",
+      "title": "Arbitrary-source cactus response ratios at every real zero, including later zeros",
+      "status": "rechecked",
+      "requires": [
+        "SERIES_PARALLEL_PHASE_TRANSFER",
+        "ORDINARY_MULTIVARIATE_LY"
+      ],
+      "proofs": [
+        "work/series-parallel-phase-transfer.md"
+      ],
+      "note": "Pruning one-terminal blocks gives nonzero scalar-phase attachments, so every pair on a cactus is covered. All nonnegative-source radial zeros are simple and their response ratios lie between Gxy and its reciprocal. This extends the first-zero pairwise consequence, not the inverse-covariance cone to later zeros. It gives no growing-source estimate on the actual critical lattice."
+    },
+    {
+      "id": "PHASE_MODULE_COMPOSITION",
+      "title": "Disjoint series/parallel composition of independently certified phase modules",
+      "status": "rechecked",
+      "requires": [
+        "SERIES_PARALLEL_PHASE_TRANSFER",
+        "FOUR_PHASE_RESPONSE"
+      ],
+      "proofs": [
+        "work/series-parallel-phase-transfer.md"
+      ],
+      "note": "The matrix proof allows arbitrary connected module interiors once their own transfer bounds and nonvanishing are supplied. The old four-phase theorem provides modules with at most two phased interior sites. Shared interiors or an uncertified many-terminal lattice block are not included."
+    },
+    {
+      "id": "FIELD_ENVELOPE_COVARIANCE",
+      "title": "Arbitrary magnetic envelopes and arbitrary many all-plus pin patterns minimize covariance",
+      "status": "rechecked",
+      "requires": [
+        "TWO_TERMINAL_PIN_ORDER"
+      ],
+      "proofs": [
+        "work/field-envelope-posterior-slack.md"
+      ],
+      "note": "Two positive ghost-spin coupling vectors (H+h)/2 and (H-h)/2, with a harmless positive ghost edge, reduce C_H<=C_h for H>=abs(h) to the reconstructed two-terminal Schur identity. For any nonnegative background, all-plus conditional covariance is below every prescribed many-site pattern. Arbitrary graph and support size; signed linear probes; no signed-field upper bound by C_0 or free-deletion order."
+    },
+    {
+      "id": "FULL_POSTERIOR_SCHUR_SLACK",
+      "title": "Complete nonlinear posterior-mean advantage is bounded above by the all-plus Schur slack",
+      "status": "rechecked",
+      "requires": [
+        "FIELD_ENVELOPE_COVARIANCE"
+      ],
+      "proofs": [
+        "work/field-envelope-posterior-slack.md"
+      ],
+      "note": "For a complete prescribed spin record, 0<=Cov(E[sigma_I|sigma_S])-Gamma_IS Gamma_SS^(-1)Gamma_SI<=Gamma_II-Gamma_IS Gamma_SS^(-1)Gamma_SI-C_(I|S+). The difference on the left is exactly the covariance of posterior minus affine means. A path has strictly positive slack but zero nonlinear advantage, so there is no reverse lower certificate. Normalized slack tending to zero is a sufficient criterion only; no such critical estimate is proved. Independent masks can be averaged; adaptive selection is not covered."
+    },
+    {
+      "id": "SIGN_AVERAGED_PHASE_ENVELOPE",
+      "title": "All-support independent-sign phase modulus comparison from spin-product envelopes",
+      "status": "rechecked",
+      "requires": [
+        "CURRENT"
+      ],
+      "proofs": [
+        "work/field-envelope-posterior-slack.md"
+      ],
+      "note": "Two-ghost GKS gives abs(E_h sigma_A)<=E_H sigma_A for H>=abs(h), with explicit nonnegative squared gaps for even/odd A. Walsh sign averaging therefore orders expected squared characteristic moduli for arbitrary real phases and support sizes, including cosine-zero values; pi/4 gives a marginal collision-probability order. This is not deterministic phase order or a statement at the growing-source Lee--Yang zeros."
+    },
+    {
+      "id": "TRANSCRIPT_ENTROPY_BUDGET",
+      "title": "Complete sparse-spin transcript entropy has an off-diagonal correlation-square budget",
+      "status": "rechecked",
+      "requires": [
+        "DSS_BOUNDARY_INFLUENCE",
+        "CURRENT"
+      ],
+      "proofs": [
+        "work/sparse-transcript-entropy.md"
+      ],
+      "note": "For any independent-of-spins mask, H(P|Q)<=log(2) sum_(i<j) P(B_i=B_j=1)G_ij^2. Independent Bernoulli masks satisfy H<=E2/2+16(log(2)-1/2)R4. The exact entropy chain, sequential influence bound and fourth martingale moment are proved; internally dependent masks cannot replace pair inclusion by p_i p_j."
+    },
+    {
+      "id": "NATIVE_SPARSE_ENTROPY",
+      "title": "All-scale critical dilute transcripts have bounded entropy and uniformly integrable likelihoods",
+      "status": "rechecked",
+      "requires": [
+        "TRANSCRIPT_ENTROPY_BUDGET",
+        "CRITICAL_IR_ENVELOPE"
+      ],
+      "proofs": [
+        "work/sparse-transcript-entropy.md"
+      ],
+      "note": "For D_N=[-N,N]^3, bubble_N=sum_(|z|<=2N)G(z)^2 and p=min(1,alpha/sqrt(|D_N| bubble_N)), H(P_N|Q_N)<=log(2)alpha^2/2 at every scale. This yields one-way contiguity and, for alpha_N->0, TV convergence. No tangent or Gaussian premise enters; entropy need not vanish at fixed alpha."
+    },
+    {
+      "id": "HS_TRANSCRIPT_ENTROPY",
+      "title": "Conditional all-strength Hilbert-Schmidt entropy bound and Gaussian determinant bracket",
+      "status": "rechecked",
+      "requires": [
+        "TRANSCRIPT_ENTROPY_BUDGET",
+        "CRITICAL_IR_ENVELOPE"
+      ],
+      "proofs": [
+        "work/sparse-transcript-entropy.md"
+      ],
+      "note": "Under explicit strong L2 covariance convergence on an enclosing cube, p_N chi_N->alpha gives limsup H<=alpha^2||K_D||_HS^2/4 for every finite alpha. Gaussian probe convergence additionally gives the lower endpoint sum_j(alpha lambda_j-log(1+alpha lambda_j))/2. These are implications, not new critical branch constructions. Uniform likelihood integrability does not extend the earlier full posterior theorem or deterministic phase comparison."
+    },
+    {
+      "id": "NATIVE_ERASURE_BINARY_GAP",
+      "title": "Full single-spin erasure/binary information gap controlled by posterior-bias influence",
+      "status": "rechecked",
+      "requires": [
+        "DSS_BOUNDARY_INFLUENCE",
+        "CURRENT"
+      ],
+      "proofs": [
+        "work/native-channel-universality.md"
+      ],
+      "note": "For a zero-field pair-ferromagnet and target envelope a, define F_i=sum a_x G_xi and eta_i=sum_(j!=i)q_j G_ij^2. Every independent symmetric coordinate experiment with mean squared reliabilities q lies between BSC_q and erasure_q in explained variance, with endpoint gap at most sum_i q_i F_i^2 eta_i. Generic scalar ordering and feature Gram identities were already in the earlier bracketing note; the quantitative Ising gap is newly derived. Dependent masks and non-pairwise priors are excluded by exact countercontrols."
+    },
+    {
+      "id": "NATIVE_AMPLITUDE_REMAINDER",
+      "title": "Complete output posterior has a controlled all-square-free projection remainder",
+      "status": "rechecked",
+      "requires": [
+        "NATIVE_ERASURE_BINARY_GAP"
+      ],
+      "proofs": [
+        "work/native-channel-universality.md"
+      ],
+      "note": "The actual output posterior mean minus its projection on all products of distinct local likelihood statistics has squared L2 norm exactly I_C-I_BSC, bounded by the erasure/binary gap. All degrees up to the growing observation count remain; this is not a fixed-degree or finite-continuum-statistic sufficiency theorem. A two-spin erasure example has an exact positive residual 1/32."
+    },
+    {
+      "id": "NATIVE_CHANNEL_UNIVERSALITY",
+      "title": "Unconditional all-scale inverse-susceptibility prediction agreement of rare pins and weak Gaussian readouts",
+      "status": "rechecked",
+      "requires": [
+        "NATIVE_ERASURE_BINARY_GAP",
+        "ADC_BASIC_LATTICE",
+        "DCP_TWOPT_LOWER",
+        "CRITICAL_IR_ENVELOPE",
+        "ISING_WICK_HIERARCHY"
+      ],
+      "proofs": [
+        "work/native-channel-universality.md"
+      ],
+      "note": "For fixed Lipschitz functions of compact susceptibility-normalized probes and observed sites in a fixed dilated region, the complete explained-variance gap is O_T(N^(-1/3)) uniformly over 0<=alpha<=T at p=s=alpha/chi_N. The squared projection error has the same bound; fixed quadratic source targets allow O_T(log(N) N^(-1/3)). No Gaussian branch, covariance tangent or vanishing fourth defect is assumed. Erasure/binary curves are equi-Lipschitz; no unique curve or positive critical non-Gaussian excess is proved."
+    },
+    {
+      "id": "CUBIC_CONTACT_EXCESS",
+      "title": "Exact distinct-label cubic witness lower-bounds complete binary nonlinear prediction",
+      "status": "rechecked",
+      "requires": [
+        "CURRENT",
+        "ISING_WICK_HIERARCHY"
+      ],
+      "proofs": [
+        "work/cubic-nonlinear-excess.md"
+      ],
+      "note": "For R=(1-q)I+qG and target (Rw)^T sigma, the residual against T^3-3 Var(T) T equals -q^(3/2)(1-q)D^[3], where D^[3]=D-6 sum w_i^2(Gw)_i^2+4 sum w_i^3(Gw)_i. The complete nonlinear excess is at least q^3(1-q)^2(D^[3])^2/(18(w^TRw)^3). Independent spins refute substitution of raw D. The target correction, all hidden spins, original normalization and fixed-coefficient linear baseline are explicit."
+    },
+    {
+      "id": "CUBIC_NATIVE_CHANNEL_TRANSFER",
+      "title": "Cubic nonlinear excess transfers exactly to rare reveals and weak Gaussian readouts",
+      "status": "rechecked",
+      "requires": [
+        "CUBIC_CONTACT_EXCESS"
+      ],
+      "proofs": [
+        "work/cubic-nonlinear-excess.md"
+      ],
+      "note": "Qualitative symmetric-channel ordering is rederived. Erasure and binary observations at matched q have identical best fixed-coefficient linear risk; Gaussian mean squared reliability q_*(s)>=s/(1+s) makes its raw-linear explained variance no larger than the matched binary value. Thus both complete nonlinear excesses inherit the cubic lower bound without a channel approximation error. No mask-dependent benchmark or posterior-law equivalence is asserted."
+    },
+    {
+      "id": "NATIVE_CUBIC_EXCESS",
+      "title": "All-scale critical contact removal retains the fourth defect in a nonlinear observation witness",
+      "status": "rechecked",
+      "requires": [
+        "CUBIC_NATIVE_CHANNEL_TRANSFER",
+        "GHS_NONNEGATIVE_FIELDS",
+        "ADC_BASIC_LATTICE",
+        "DCP_BUBBLE_DIVERGENCE",
+        "DCP_TWOPT_LOWER",
+        "CRITICAL_IR_ENVELOPE"
+      ],
+      "proofs": [
+        "work/cubic-nonlinear-excess.md"
+      ],
+      "note": "For w_x=f(x/N)>=0 on the actual infinite critical free state, D^[3]>=(1-C_f/chi_N)D. At q=alpha/chi_N, uniformly on compact positive intensity intervals, the covariance-corrected target has complete binary/erasure nonlinear excess divided by ORIGINAL V_N at least c delta_N^2>=c chi_N^2/N^6. The matched Gaussian theorem uses q_*(alpha/chi_N) in the target correction. This is a genuine but DECAYING excess certificate; it proves no constant critical defect or unchanged-test limiting theorem."
+    },
+    {
+      "id": "CONNECTED_GAUSSIAN_EXCESS_COUNTEREXAMPLE",
+      "title": "A connected fixed-coupling bounded-degree Ising family has Gaussian macroscopic limits and positive microscopic nonlinear prediction",
+      "status": "rechecked",
+      "requires": [
+        "CUBIC_CONTACT_EXCESS",
+        "CUBIC_NATIVE_CHANNEL_TRANSFER",
+        "CURRENT",
+        "ISING_WICK_HIERARCHY"
+      ],
+      "proofs": [
+        "work/mesoscopic-nonlinearity-obstruction.md"
+      ],
+      "note": "For t=7/8, a chain of k depth-h binary trees (maximum degree four) has Gaussian normalized leaf sums, all smooth branch-probe joint moments, and fourth defect O(1/k), yet inverse-mean-leaf-susceptibility weak Gaussian/BSC observations give a positive full nonlinear prediction advantage for the unchanged source. A cubic witness concentrates on k mesoscopic branches; normalized covariance HS squared norm is Theta(k). This is not the critical Z^3 model or a refutation of the earlier HS posterior theorem. It rules out reversing the preceding cubic implication without spatial information control."
+    },
+    {
+      "id": "GAUSSIAN_RECORD_TRANSPORT",
+      "title": "Complete coordinatewise Gaussian Ising observations have susceptibility-controlled heat-flow transport",
+      "status": "rechecked",
+      "requires": [
+        "DSS_ARBITRARY_FIELDS",
+        "CURRENT",
+        "GAUSSIAN_HEAT_TRANSPORT"
+      ],
+      "proofs": [
+        "work/gaussian-observation-transport.md"
+      ],
+      "note": "For Y=A sigma+Z with diagonal nonnegative A and actual finite marginal G, kappa=||AGA|| controls the OU relative-log-Hessian by kappa exp(-2t). A full inverse flow from standard Gaussian measure is odd and exp(kappa/2)-Lipschitz, with contracting inverse. Hence the complete output has Poincare constant exp(kappa), even constant exp(kappa)/2 and log-Sobolev coefficient 2exp(kappa), at every strength. This is not a dense readout or a theorem for the original Ising Glauber generator."
+    },
+    {
+      "id": "GAUSSIAN_POSTERIOR_COVARIANCE_CRITERION",
+      "title": "Original-source nonlinear prediction is controlled by the common posterior covariance error",
+      "status": "rechecked",
+      "requires": [
+        "GAUSSIAN_RECORD_TRANSPORT"
+      ],
+      "proofs": [
+        "work/gaussian-observation-transport.md"
+      ],
+      "note": "With B=G-GA(I+AGA)^(-1)AG, the complete nonlinear risk is u^T(B-E C)u and is at most exp(kappa) E||A(C-B)u||^2. For scalar strength the exact identity R_s N_s R_s=int_0^s R_t E[(C_t-B_t)^2]R_t dt follows by a reconstructed finite Bayes innovation calculation; no commutation of C_t and G is assumed. No deterministic-mean replacement, covariance-error bound or positive critical excess is supplied."
+    },
+    {
+      "id": "NATIVE_GAUSSIAN_OUTPUT_REGULARITY",
+      "title": "All-scale critical inverse-susceptibility Gaussian records have all-strength functional inequalities",
+      "status": "rechecked",
+      "requires": [
+        "GAUSSIAN_RECORD_TRANSPORT",
+        "GAUSSIAN_POSTERIOR_COVARIANCE_CRITERION",
+        "ADC_BASIC_LATTICE"
+      ],
+      "proofs": [
+        "work/gaussian-observation-transport.md"
+      ],
+      "note": "For actual infinite critical free-state marginals in a fixed dilated cube and s_i<=T/chi_N, ||AGA||<=C_I T. Complete output LSI/Poincare constants are uniform in N without HS covariance convergence or small fourth defect. A fixed signed normalized source also has an O(1/(m+1)) Hermite degree tail in NONLINEAR law-dependent transport coordinates. No finite native spatial-mode sufficiency, Gaussian branch, original critical Glauber gap, or full CFT obligation follows."
+    },
+    {
+      "id": "GAUSSIAN_RENYI_SOBOLEV",
+      "title": "Dimension-free Renyi and marked Sobolev control of the complete native Gaussian-record likelihood",
+      "status": "rechecked",
+      "requires": [
+        "GAUSSIAN_RECORD_TRANSPORT",
+        "DSS_ARBITRARY_FIELDS"
+      ],
+      "proofs": [
+        "work/all-strength-gaussian-posterior.md"
+      ],
+      "note": "For K=AGA, kappa=opnorm(K), B=HSnorm(K)^2, posterior innovation gives Fisher<=B and Gaussian-record entropy<=B/4. Output LSI and score concentration give a positive Renyi interval and uniform W^(1,p)(gamma) bounds, including marks with bounded fourth moments. Diagonal precision, zero-field reference, actual finite marginals and both covariance budgets remain explicit."
+    },
+    {
+      "id": "OU_SOBOLEV_CONTINUATION",
+      "title": "One strong smoothed anchor and a uniform Gaussian Sobolev bound determine the unsmoothed limit",
+      "status": "rechecked",
+      "requires": [
+        "OU_HOLOMORPHIC_LP"
+      ],
+      "proofs": [
+        "work/all-strength-gaussian-posterior.md"
+      ],
+      "note": "On one isonormal reference space, uniform W^(1,p) plus Lp convergence after one positive OU time implies original strong Lp convergence. A scalarized Montel argument first continues the Cauchy property; the Gaussian rotation estimate then removes smoothing uniformly. Positive oscillatory densities refute replacing W^(1,p) by Renyi or entropy boundedness alone."
+    },
+    {
+      "id": "ALL_STRENGTH_GAUSSIAN_POSTERIOR",
+      "title": "Conditional all-finite-intensity full Gaussian-record posterior convergence and exact regularized entropy",
+      "status": "rechecked",
+      "requires": [
+        "GAUSSIAN_RENYI_SOBOLEV",
+        "OU_SOBOLEV_CONTINUATION",
+        "ISING_WICK_HIERARCHY"
+      ],
+      "proofs": [
+        "work/all-strength-gaussian-posterior.md"
+      ],
+      "note": "Under strong L2 spatial covariance convergence including diagonal cells and vanishing positive-envelope fourth defect, all likelihoods and polynomial marks converge strongly in some Lp>1 at every fixed alpha. Complete unchanged-source posterior means are asymptotically linear, conditional variance is constant, and centered posteriors converge in expected bounded-Lipschitz distance. Gaussian-record entropy converges to -(1/2)log det_2(I+alpha K). The Gaussian branch/HS assumptions are not established on a new critical sequence; no original CFT obligation is completed."
+    },
+    {
+      "id": "ALL_STRENGTH_ERASURE_POSTERIOR",
+      "title": "Conditional all-finite-intensity rare-spin posterior follows from native risk comparison and spatial statistics",
+      "status": "rechecked",
+      "requires": [
+        "ALL_STRENGTH_GAUSSIAN_POSTERIOR",
+        "NATIVE_CHANNEL_UNIVERSALITY"
+      ],
+      "proofs": [
+        "work/all-strength-gaussian-posterior.md"
+      ],
+      "note": "With the same explicit branch hypotheses, complete independent Bernoulli(alpha/chi_N) records have asymptotically linear unchanged-source means, deterministic conditional variance, and centered Gaussian posterior in expected BL distance. The proof compares risks for bounded Lipschitz functions and proves joint convergence of source and spatial linear readouts. It does not infer erasure entropy equality, typicality of rare all-plus records, adaptive-mask validity or uniform high moments of spiky erased-record linear predictors."
+    },
+    {
+      "id": "NATIVE_GAUSSIAN_SOBOLEV_BUDGET",
+      "title": "Actual critical Gaussian records have an all-scale positive Renyi and gradient budget at bubble-normalized strength",
+      "status": "rechecked",
+      "requires": [
+        "GAUSSIAN_RENYI_SOBOLEV",
+        "ISING_WICK_HIERARCHY",
+        "ADC_BASIC_LATTICE"
+      ],
+      "proofs": [
+        "work/all-strength-gaussian-posterior.md"
+      ],
+      "note": "For n_N observed sites in a fixed cube and bubble_N covering all their displacements, strength alpha/sqrt(n_N bubble_N) makes HS squared budget<=alpha^2 and opnorm<=alpha. Uniform W^(1,p_T) likelihood bounds follow at all scales and fixed finite T, with marked bounds for normalized compact probes. No covariance tangent or small fourth defect is needed for this separate density-scale statement; it does not select a field limit."
+    },
+    {
+      "id": "FOURTH_DEFECT_SOURCE_NORM",
+      "title": "Four-source Holder inequality and an absolute fourth-defect norm",
+      "status": "rechecked",
+      "requires": [
+        "DSS_FOURTH_SLICE",
+        "CURRENT"
+      ],
+      "proofs": [
+        "work/defect-norm-spatial-converse.md"
+      ],
+      "note": "Positive fixed-pair fourth-cumulant slices imply Q(u1,u2,u3,u4)<=product D(ui)^(1/4) for nonnegative sources, including zero endpoints. D(abs(v))^(1/4) is a genuine monotone absolute norm with lower bound (2 sum abs(v_i)^4)^(1/4). The signed raw D need not be nonnegative; arbitrary pair-index PSD is not asserted."
+    },
+    {
+      "id": "FIXED_SHAPE_DEFECT_COMPARISON",
+      "title": "Any one positive compact shape detects Gaussianity of a stationary Ising tangent",
+      "status": "rechecked",
+      "requires": [
+        "FOURTH_DEFECT_SOURCE_NORM",
+        "ISING_WICK_HIERARCHY"
+      ],
+      "proofs": [
+        "work/defect-norm-spatial-converse.md"
+      ],
+      "note": "Bounded integer translates of a fixed plateau, the source norm, and translation invariance give c_fg delta_N(f)<=delta_N(g)<=C_fg delta_N(f) at all sufficiently large scales in the same stationary free state. Variances are compared separately. One vanishing positive compact fourth defect supplies any fixed envelope; a non-Gaussian moment tangent has strictly negative fourth cumulants on every nonzero nonnegative compact test. Constants are shape-dependent, not uniform over growing continuum regions."
+    },
+    {
+      "id": "INNER_SCALE_HS_COMPACTNESS",
+      "title": "Native all-inner susceptibility growth gives strong spatial covariance compactness",
+      "status": "rechecked",
+      "requires": [
+        "ADC_BASIC_LATTICE"
+      ],
+      "proofs": [
+        "work/defect-norm-spatial-converse.md",
+        "work/selected-bubble-source-scales.md"
+      ],
+      "note": "Under chi_r/chi_N<=K0(r/N)^a for all integer r<=N with fixed a>3/2, MMS and a reconstructed additive gradient give strong L2 covariance compactness on every fixed cube, including diagonal cells, with short-distance squared mass O(epsilon^(2a-3)). The axial gradient follows below criticality then passes by free-state GKS continuity; no rotation theorem is needed. The inherited selector produces these scales if the upper susceptibility exponent rho>3/2, not from the known nonstrict lower bound. Unique covariance convergence and the strict hypothesis are not proved."
+    },
+    {
+      "id": "SPATIALLY_CALIBRATED_POSTERIOR_CONVERSE",
+      "title": "Full-record nonlinear prediction is a converse criterion on the spatially controlled critical class",
+      "status": "rechecked",
+      "requires": [
+        "FIXED_SHAPE_DEFECT_COMPARISON",
+        "INNER_SCALE_HS_COMPACTNESS",
+        "ALL_STRENGTH_GAUSSIAN_POSTERIOR",
+        "NATIVE_CHANNEL_UNIVERSALITY",
+        "DSS_ARBITRARY_FIELDS"
+      ],
+      "proofs": [
+        "work/defect-norm-spatial-converse.md",
+        "work/all-strength-gaussian-posterior.md"
+      ],
+      "note": "On sequences satisfying the all-inner-scale growth condition, delta_N(f0)->0 for one fixed positive compact test forces the complete Gaussian/BSC/erasure nonlinear prediction excess of every unchanged smooth compact source to vanish uniformly over bounded inverse-susceptibility strengths. Erasure uses its best fixed-coefficient linear baseline. Thus a positive liminf macroscopic excess forces a positive liminf original fourth defect on that class. The proof uses subsequence HS extraction and the full all-strength theorem, not degree truncation or covariance weak convergence. No independent positive excess or quantitative modulus is supplied."
+    }
+  ],
+  "coverage": "The pending all-strength posterior evidence is restored byte-for-byte, and its eight transport/posterior claims are reconciled without changing the 69 pre-existing claims or source alerts. A new four-source Holder inequality gives an absolute fourth-defect norm and all-scale comparability of fixed positive source shapes. One positive compact test now supplies any fixed low-defect envelope. Under an explicit all-inner-scale susceptibility bound with a>3/2, native lattice gradients and short-distance estimates give strong spatial L2 covariance compactness, including diagonal cells. Combining this with the full posterior theorem produces a calibrated converse from fixed macroscopic nonlinear prediction to a positive fourth defect on this spatial class. The inherited strict-growth selector is credited; rho>3/2 and an independent positive response remain unproved. Every original obligation stays open, and the connected tree-chain and CJN qualifications remain intact.",
   "review_date": "2026-10-06",
-  "baseline": "af2cfee5ba27e5cc4e9b71d02ba26905b43466f0",
-  "archive_plan": "input/research-plan.pre-handoff-2026-10-06.json",
-  "inventory": "input/handoff-inventory-2026-10-06.json",
-  "handoff": "HANDOFF.md",
-  "recovery_manifest": "input/recovery/manifest.json",
-  "purpose": "Handoff-only reconciliation. The original 81 claims and 21 source statuses are inherited verbatim; this layer changes navigation, publication state and route decisions, not mathematical certification.",
   "records": [
     {
       "title": "Boundary and fragment capture",
       "proof": "work/boundary-normalized-variance-capture.md",
       "source": "input/sources/boundary-normalized-variance-capture.json",
       "scope": "A small original-temperature plus-boundary source mean divided by the original free standard deviation is a sufficient capture criterion. It is not necessary and supplies no positive fourth defect.",
-      "evidence_status": "published written derivation; not freshly proof-audited in this handoff"
+      "evidence_status": "published written derivation; inspect the proof and stated hypotheses before reuse"
     },
     {
       "title": "Fixed-dilation obstruction",
       "proof": "work/fixed-dilation-boundary-obstruction.md",
       "source": "input/sources/fixed-dilation-boundary-obstruction.json",
       "scope": "For each fixed finite dilation, a positive limsup boundary-ratio lower bound rules out full-sequence smallness. It is not a liminf statement, a failure of actual variance capture, or a CFT counterexample.",
-      "evidence_status": "published written derivation; not freshly proof-audited in this handoff"
+      "evidence_status": "published written derivation; inspect the proof and stated hypotheses before reuse"
     },
     {
       "title": "Preselected cycle budget",
       "proof": "work/cycle-budget-variance-capture.md",
       "source": "input/sources/cycle-budget-variance-capture.json",
       "scope": "Published version: a preselected nearest-neighbor query graph requires cycle rank on the susceptibility scale. Open-bond-adaptive spanning-tree compression is not excluded. The separately recovered preset-cycle extension is not silently substituted.",
-      "evidence_status": "published written derivation; not freshly proof-audited in this handoff"
+      "evidence_status": "published written derivation; inspect the proof and stated hypotheses before reuse"
     },
     {
       "title": "Fragment field transport",
       "proof": "work/fragment-field-transport.md",
       "source": "input/sources/fragment-field-transport.json",
       "scope": "Under vanishing omitted variance, recolored fragments approximate dominated probes, compact negative-Sobolev fields and fixed mixed moments. This does not prove capture or construct a limiting field.",
-      "evidence_status": "published written derivation; not freshly proof-audited in this handoff"
+      "evidence_status": "published written derivation; inspect the proof and stated hypotheses before reuse"
     },
     {
       "title": "Finite-geometry defect brackets",
       "proof": "work/fk-fragment-variance-brackets.md",
       "source": "input/sources/fk-fragment-variance-brackets.json",
       "scope": "Certified open fragments give upper and lower bounds at the original variance; arbitrary auxiliary observations are not asserted to be positive lower certificates.",
-      "evidence_status": "published written derivation; not freshly proof-audited in this handoff"
+      "evidence_status": "published written derivation; inspect the proof and stated hypotheses before reuse"
     },
     {
       "title": "Overlap certificates and selected-free saturation",
       "proof": "work/overlap-buffer-saturation.md",
       "source": "input/sources/overlap-buffer-saturation.json",
       "scope": "The actual conditional law uses selected free doubled-domain states; random-domain Gibbs uniqueness is neither assumed nor certified. Fixed-source exhaustion is not uniform in growing source size.",
-      "evidence_status": "published written derivation; not freshly proof-audited in this handoff"
+      "evidence_status": "published written derivation; inspect the proof and stated hypotheses before reuse"
     },
     {
       "title": "Adaptive overlap revelation",
       "proof": "work/adaptive-overlap-defect-certificates.md",
       "source": "input/sources/adaptive-overlap-defect-certificates.json",
       "scope": "Coordinate/adaptive finite histories give nonnegative increments for the original fourth defect. An independent macroscopic positive response remains missing.",
-      "evidence_status": "published written derivation; not freshly proof-audited in this handoff"
+      "evidence_status": "published written derivation; inspect the proof and stated hypotheses before reuse"
     },
     {
       "title": "Native current comparison",
       "proof": "work/source-averaged-current-transfer.md",
       "source": "input/sources/source-averaged-current-transfer.json",
       "scope": "Keep the same nonnegative source average and repeated marks. Tree comparison does not establish the complete three-dimensional lattice comparison.",
-      "evidence_status": "published written derivation; not freshly proof-audited in this handoff"
+      "evidence_status": "published written derivation; inspect the proof and stated hypotheses before reuse"
     },
     {
       "title": "Small-interface contact data",
       "proof": "work/two-port-contact-closure.md",
       "source": "input/sources/two-port-contact-closure.json",
       "scope": "Two-port internal-contact data and series/parallel rules are finite tools. No general h<=g, A<=2delta, or critical positive lower bound is established.",
-      "evidence_status": "published written derivation; not freshly proof-audited in this handoff"
+      "evidence_status": "published written derivation; inspect the proof and stated hypotheses before reuse"
     },
     {
       "title": "Rejected stronger source benchmark",
       "proof": "work/mincut-contact-and-source-benchmark.md",
       "source": "input/sources/mincut-contact-and-source-benchmark.json",
       "scope": "A genuine finite six-cycle refutes the stronger source benchmark, not the weaker factor-two comparison or the original CFT target.",
-      "evidence_status": "published written derivation; not freshly proof-audited in this handoff"
+      "evidence_status": "published written derivation; inspect the proof and stated hypotheses before reuse"
     }
   ],
   "current_route": {
@@ -91,5 +1359,653 @@
     "The local preset-cycle capsule and the published cycle-budget note are distinct versions. Preserve both; do not infer that the overlap-dependent extension was already included on main.",
     "A positive response for a modified model or a local auxiliary graph does not complete the fixed-lattice CFT proposition."
   ],
-  "verification_scope": "Declared dependency graph and artifact availability are checked against a pinned live-main inventory. Materialized Markdown links, source-bundle hashes, generated-file consistency and targeted finite check replays are checked separately. Full historical body or proof validation is not claimed in snapshot mode."
+  "recovery_manifest": "input/recovery/manifest.json",
+  "schema_version": 3,
+  "purpose": "Current obligations, source qualifications, claim dependencies and route decisions. Historical research evidence remains in its proof, source and check files; Git records superseded administrative state.",
+  "verification_scope": "The checker validates actual local paths, declared dependencies, source pins, generated documents and exact recovery bytes. Mathematical proofs and undeclared premises require separate review; finite checks do not establish critical-limit claims.",
+  "claim_supplement": {
+    "scope": "Declarations from published proof packages, preserved without changing their reported status. Their dependency graph has not been integrated with the reviewed claim graph above. The listed unresolved identifiers require mapping to primary-source statements before these declarations can be used as audited graph nodes. This maintenance does not re-certify any proof.",
+    "claims": [
+      {
+        "id": "REPLICA_OVERLAP_MONOTONE_CERTIFICATE",
+        "title": "Monotone exact-coordinate lower certificates for the physical fourth defect",
+        "status": "rechecked",
+        "targets": [
+          "O3"
+        ],
+        "requires": [
+          "OVERLAP_GKS_FKG"
+        ],
+        "proofs": [
+          "work/adaptive-overlap-defect-certificates.md"
+        ],
+        "note": "For every finite zero-field ferromagnet and w>=0, c_B=1-4 E[E(X+^2|eta_B) E(X-^2|eta_B)]/v^2 lies between zero and delta, increases with B, and equals delta when ALL vertices are exposed. The lower direction uses conditional association, not augmented-current transfer. Source-only and arbitrary-statistic saturation are excluded."
+      },
+      {
+        "id": "ADAPTIVE_OVERLAP_REVEAL_BUDGET",
+        "title": "Positive reveal increments, bounded adaptive stopping and exact spin-moment computation",
+        "status": "rechecked",
+        "targets": [
+          "O3"
+        ],
+        "requires": [
+          "REPLICA_OVERLAP_MONOTONE_CERTIFICATE"
+        ],
+        "proofs": [
+          "work/adaptive-overlap-defect-certificates.md"
+        ],
+        "note": "A coordinate decision tree retaining identities and values has c_T=4 v^-2 E sum p(1-p)ab. Finite energy bounds p uniformly; exact Walsh formulas use original spin moments. An explicit depth-three tree beats every fixed three-site set on a finite star. No greedy or global optimality claim."
+      },
+      {
+        "id": "NATIVE_FINITE_OVERLAP_CERTIFICATE_TRANSFER",
+        "title": "All-scale finite-history lower certificates in the specified critical free state",
+        "status": "rechecked",
+        "targets": [
+          "O3"
+        ],
+        "requires": [
+          "ADAPTIVE_OVERLAP_REVEAL_BUDGET"
+        ],
+        "proofs": [
+          "work/adaptive-overlap-defect-certificates.md"
+        ],
+        "note": "Each fixed finite source/query tree passes by free-box moment convergence; then each scale may use its own finite tree. Epsilon_c=1/[2cosh^2(6 beta_c)] is uniform. No infinite full-overlap saturation, scale-normalized positive response, exponent or original CFT completion is asserted."
+      },
+      {
+        "id": "ROOTED_ARTICULATION_COMPOSITION",
+        "title": "Exact additive centered root-response coefficients for source-averaged current gluing",
+        "status": "rechecked",
+        "requires": [
+          "CURRENT"
+        ],
+        "proofs": [
+          "work/articulation-current-transfer.md"
+        ],
+        "note": "For arbitrary finite zero-field blocks sharing exactly one vertex, F_H(w)=F_1(w1+m2 e_r)+F_2(w2+m1 e_r)-(m1+m2)^4. Keeps source-bearing exteriors, all four-source allocations, mixed root attachments and original normalization."
+      },
+      {
+        "id": "ROOTED_CUBE_SOURCE_MARGIN",
+        "title": "Computer-assisted all-source rooted cube margin at all finite homogeneous couplings",
+        "status": "rechecked",
+        "requires": [
+          "ROOTED_ARTICULATION_COMPOSITION"
+        ],
+        "proofs": [
+          "work/articulation-current-transfer.md"
+        ],
+        "note": "At each root r of the free homogeneous cube and w_r=0, F(w+z e_r)>=F(w)+z(z+(Gw)_r)^3 for every w,z>=0. New root Gram criteria are certified by 6074 nonnegative integers, with 931 reconstructed isolated-cube integers. Not coefficient positivity of the middle root-load term."
+      },
+      {
+        "id": "ONE_ROOT_CUBE_BOUQUET_TRANSFER",
+        "title": "Factor-two current transfer for arbitrary source-bearing one-root cube bouquets",
+        "status": "rechecked",
+        "requires": [
+          "ROOTED_CUBE_SOURCE_MARGIN"
+        ],
+        "proofs": [
+          "work/articulation-current-transfer.md"
+        ],
+        "note": "An arbitrary finite number of homogeneous cubes with independently chosen couplings, meeting only at the SAME vertex, has F>=sum w_i^4. All source weights in all blocks are retained. Does not prove general tree-of-block closure, multiple-terminal gluing or a positive critical defect."
+      },
+      {
+        "id": "BOUNDARY_NORMALIZED_VARIANCE_CAPTURE",
+        "title": "Colored fragment variance capture from a normalized original-temperature boundary mean",
+        "status": "rechecked",
+        "targets": [
+          "O2",
+          "O3"
+        ],
+        "requires": [
+          "COLORED_FK_ORIGINAL_BOUNDARY_CONTROL",
+          "GHS_POSITIVE_FIELD",
+          "FK_FRAGMENT_VARIANCE_BRACKETS"
+        ],
+        "proofs": [
+          "work/boundary-normalized-variance-capture.md"
+        ],
+        "note": "For arbitrary finite deterministic buffers containing a positive source, epsilon <= 2 E_{++}R_B^2/v <= Phi(m_B/sqrt(v))=O(b sqrt(log(1/b))). Correct doubled active domains and original-temperature plus boundary are kept. A finite free-buffer variance gives a conservative computable b upper bound; it does not assert colored covariance domination."
+      },
+      {
+        "id": "BOUNDARY_NORMALIZED_DEFECT_REMAINDER",
+        "title": "Mean-sensitive boundary tail bound for the coordinate-overlap certificate",
+        "status": "rechecked",
+        "targets": [
+          "O3"
+        ],
+        "requires": [
+          "BOUNDARY_NORMALIZED_VARIANCE_CAPTURE",
+          "ADAPTIVE_OVERLAP_REVEAL_BUDGET"
+        ],
+        "proofs": [
+          "work/boundary-normalized-variance-capture.md"
+        ],
+        "note": "The inherited boundary fourth-moment argument and a new direct Gaussian-tail estimate give delta-c_B=O(b(1+log(1/b))^(3/2)), uniformly in volume and source size. This is a remainder upper bound, not a positive defect."
+      },
+      {
+        "id": "BOUNDARY_NORMALIZED_FIELD_APPROXIMATION",
+        "title": "Boundary-ratio criterion for colored-fragment reconstruction, with the free-spin benchmark distinguished",
+        "status": "rechecked",
+        "targets": [
+          "O2",
+          "O3"
+        ],
+        "requires": [
+          "BOUNDARY_NORMALIZED_VARIANCE_CAPTURE",
+          "FRAGMENT_RECOLORED_FIELD_TRANSPORT",
+          "FRAGMENT_ALL_MIXED_MOMENT_TRANSFER"
+        ],
+        "proofs": [
+          "work/boundary-normalized-variance-capture.md"
+        ],
+        "note": "At every finite experiment in the specified critical free state, b_N ->0 suffices for the preceding field/moment reconstruction at original normalization. Fixed-source decay follows from ADS. Fixed-dilation growing-source decay remains unproved. The simpler free-buffer spin-law comparison already has error b^2 through standard GKS/GHS and the inherited deletion coupling; no novelty priority or improvement over that different law is claimed."
+      },
+      {
+        "id": "BRIDGE_CURRENT_RESPONSE",
+        "title": "Exact bridge response between arbitrary looped source-bearing components",
+        "status": "rechecked",
+        "requires": [
+          "CURRENT"
+        ],
+        "proofs": [
+          "work/bridge-gram-transfer.md"
+        ],
+        "note": "Equation (6) retains the changing variance, all endpoint allocations, repeated marks and full hidden cluster attachments. The bridge is the only intercomponent edge."
+      },
+      {
+        "id": "ROOT_GRAM_POSITIVE_BRIDGE",
+        "title": "Sum-of-squares bridge comparison conditional on actual rooted Gram profiles",
+        "status": "rechecked",
+        "requires": [
+          "BRIDGE_CURRENT_RESPONSE"
+        ],
+        "proofs": [
+          "work/bridge-gram-transfer.md"
+        ],
+        "note": "Equation (9) proves F_join>=F_left+F_right for every finite bridge strength. It does not assert increasing-edge monotonicity along the entire curve or automatic admissibility of every graph."
+      },
+      {
+        "id": "ROOT_GRAM_TRANSPORT",
+        "title": "Root-source addition and source-bearing path transport preserve the Gram certificate",
+        "status": "rechecked",
+        "requires": [
+          "BRIDGE_CURRENT_RESPONSE"
+        ],
+        "proofs": [
+          "work/bridge-gram-transfer.md"
+        ],
+        "note": "Equations (12),(14) include zero-root cases and preserve the specified-profile certificate. No generic re-rooting after two-block gluing is asserted."
+      },
+      {
+        "id": "BRIDGED_CUBE_PATH_TRANSFER",
+        "title": "All-source factor-two comparison for two homogeneous cubes linked by an arbitrary source-bearing path",
+        "status": "rechecked",
+        "requires": [
+          "ROOT_GRAM_POSITIVE_BRIDGE",
+          "ROOT_GRAM_TRANSPORT",
+          "ROOTED_CUBE_SOURCE_MARGIN"
+        ],
+        "proofs": [
+          "work/bridge-gram-transfer.md"
+        ],
+        "note": "Imports the separately regenerated published cube integer certificate. Both cube couplings, all path couplings and all nonnegative source weights are allowed. Not shared-face cubes, dense lattice exteriors or a general block tree."
+      },
+      {
+        "id": "TWO_SOURCE_TREE_EDGE_MONOTONICITY",
+        "title": "All-size coupling monotonicity for two-source trees with a physical negative ordinary coefficient",
+        "status": "rechecked",
+        "requires": [
+          "CURRENT"
+        ],
+        "proofs": [
+          "work/bridge-gram-transfer.md"
+        ],
+        "note": "Equation (18) is an analytic path proof. Negative monomial coefficient -1/64 in one derivative does not contradict interval positivity or the prior Bernstein sufficient test."
+      },
+      {
+        "id": "CUBE_NONBRIDGE_TWO_PARAMETER_MONOTONICITY",
+        "title": "Computer-assisted all-source monotonicity for closing one edge of an otherwise homogeneous cube",
+        "status": "rechecked",
+        "requires": [
+          "CURRENT"
+        ],
+        "proofs": [
+          "work/cube-loop-closure.md"
+        ],
+        "note": "With eleven common tangents t and distinguished tangent x, F=D-v^2 A=P/(a+bx)^4 has nonnegative x derivative for every w>=0 and 0<=t,x<1. The 330 source monomials reduce to 102 checked symmetry orbits; 19176 integer coefficients certify the derivative. For t>0 the added edge is not a bridge. This does not prove all-graph edge monotonicity."
+      },
+      {
+        "id": "ONE_EDGE_INHOMOGENEOUS_CUBE_MARGIN",
+        "title": "All-source factor-two comparison and diagonal margin on the two-parameter cube",
+        "status": "rechecked",
+        "requires": [
+          "CUBE_NONBRIDGE_TWO_PARAMETER_MONOTONICITY"
+        ],
+        "proofs": [
+          "work/cube-loop-closure.md"
+        ],
+        "note": "4590 additional nonnegative integers prove the deleted-edge baseline F(t,0;w)>=sum_i w_i^4. Thus F(t,x;w)>=sum_i w_i^4, with a quantitative endpoint-source derivative term. No fixed-scale positive critical defect or exterior-stable gluing follows."
+      },
+      {
+        "id": "PHYSICAL_PATH_NEGATIVE_MIXED_EDGE_COEFFICIENT",
+        "title": "A real path has a negative mixed-source coefficient in its edge derivative",
+        "status": "rechecked",
+        "requires": [
+          "CURRENT"
+        ],
+        "proofs": [
+          "work/cube-loop-closure.md"
+        ],
+        "note": "On a seven-vertex path with all other tangents 1/2, the w0*w1*w5*w6 coefficient in dF/dx at x=1/4 is exactly -1/512. This limits source-coefficient positivity as an all-graph proof method, not positivity of the full derivative at nonnegative source values or the factor-two conjecture."
+      },
+      {
+        "id": "PRESELECTED_CYCLE_CAPTURE_BUDGET",
+        "title": "Independent preselected query networks obey a source-weighted cycle-rank capture bound",
+        "status": "rechecked",
+        "targets": [
+          "O2",
+          "O3"
+        ],
+        "requires": [
+          "COLORED_REPRESENTATION"
+        ],
+        "proofs": [
+          "work/cycle-budget-variance-capture.md"
+        ],
+        "note": "For a nearest-neighbor embedded query graph with uniformly bounded finite queried couplings, EQ<=((1+p)/(1-p))^d sum_x w_x^2(1+2r_x). Graph selection must be independent of spins, overlaps and edge uniforms. No annealed FKG or degree-only assumption."
+      },
+      {
+        "id": "FOREST_CAPTURE_GKS_COMPARISON",
+        "title": "Colored variance captured on a forest dominates its free original-coupling variance",
+        "status": "rechecked",
+        "targets": [
+          "O2",
+          "O3"
+        ],
+        "requires": [
+          "COLORED_REPRESENTATION",
+          "GKS_FINITE"
+        ],
+        "proofs": [
+          "work/cycle-budget-variance-capture.md"
+        ],
+        "note": "Unique-path alignment has a positive even-spin expansion. The finite lower comparison allows arbitrary external ferromagnetic interactions; its lattice upper companion is a separate assertion. No cyclic-buffer comparison follows."
+      },
+      {
+        "id": "CRITICAL_LOW_CYCLE_CAPTURE_OBSTRUCTION",
+        "title": "Low-cycle preselected fragment reconstruction loses the entire diffuse critical source variance",
+        "status": "rechecked",
+        "targets": [
+          "O2",
+          "O3"
+        ],
+        "requires": [
+          "PRESELECTED_CYCLE_CAPTURE_BUDGET",
+          "MMS",
+          "CRITICAL_BUBBLE"
+        ],
+        "proofs": [
+          "work/cycle-budget-variance-capture.md"
+        ],
+        "note": "For fixed nonzero positive smooth f, v_N/a2_N>=c_f chi_N. Expected weighted rank o(chi_N) forces EQ/v_N->0 along all scales. Rank O(N^alpha), alpha<3/2, forces limsup epsilon=1 only. Original normalization retained; this is not a nonGaussianity proof or a lower bound for every adaptive statistic."
+      },
+      {
+        "id": "CRITICAL_FIXED_DILATION_BOUNDARY_OBSTRUCTION",
+        "title": "The full-sequence fixed-dilation small-boundary-ratio objective is false at criticality",
+        "status": "rechecked",
+        "targets": [
+          "O2",
+          "O3"
+        ],
+        "requires": [
+          "MMS",
+          "CRITICAL_BUBBLE"
+        ],
+        "proofs": [
+          "work/fixed-dilation-boundary-obstruction.md"
+        ],
+        "note": "For w_N supported on Lambda_N, 0<=w<=A and sum w>=kappa N^3, every fixed integer L>=2 and 0<a<3/2 have limsup_N b_(N,L)^2 >= kappa(1-2^-a)/(27 A 2^a [16(L+1)]^(3-a))>0. Original infinite-free variance and original-temperature plus boundary are retained. This is a subsequential lower bound for an approximation criterion, not nonGaussianity or a lower bound on missing captured variance."
+      },
+      {
+        "id": "FK_FRAGMENT_VARIANCE_BRACKETS",
+        "title": "Volume-independent geometric defect interval controlled by missing quadratic source mass",
+        "status": "rechecked",
+        "targets": [
+          "O3"
+        ],
+        "requires": [
+          "FRAGMENT_COLORING_INPUT",
+          "FRAGMENT_WICK_INPUT"
+        ],
+        "proofs": [
+          "work/fk-fragment-variance-brackets.md"
+        ],
+        "note": "For any certified disjoint connected fragments, max(0,U-4 Psi(epsilon))<=delta<=U, where epsilon=1-E Q/v and Psi=O(epsilon log(1/epsilon)). All fragment weights and original v retained; no full-cluster completion or source-scale assumption. The separate conditional-moment gap does not assert arbitrary-filtration positivity."
+      },
+      {
+        "id": "CRITICAL_FINITE_FRAGMENT_BRACKETS",
+        "title": "Deterministic finite-window brackets exhaust each fixed-source critical defect",
+        "status": "rechecked",
+        "targets": [
+          "O3"
+        ],
+        "requires": [
+          "FK_FRAGMENT_VARIANCE_BRACKETS",
+          "CRITICAL_FULL_OVERLAP_DISINTEGRATION",
+          "COLORED_FK_ORIGINAL_BOUNDARY_CONTROL"
+        ],
+        "proofs": [
+          "work/fk-fragment-variance-brackets.md"
+        ],
+        "note": "Use only sites and bonds inside a deterministic finite box, at most 4|B| readouts on Z3, without tracing complete clusters. U_B decreases to delta for fixed finite source and the best geometric lower bracket increases to delta. Missing variance is bounded by original-temperature plus magnetization with source prefactor 2||w||_1/v. No fixed-dilation rate, finite-mean exact exploration or independent positive critical defect follows."
+      },
+      {
+        "id": "FRAGMENT_RECOLORED_FIELD_TRANSPORT",
+        "title": "Captured quadratic source mass controls a reconstructed pair field and local Sobolev distance",
+        "status": "rechecked",
+        "targets": [
+          "O2",
+          "O3"
+        ],
+        "requires": [
+          "FK_FRAGMENT_VARIANCE_BRACKETS"
+        ],
+        "proofs": [
+          "work/fragment-field-transport.md"
+        ],
+        "note": "Independent fair fragment recoloring is coupled to the original pair using the explicitly credited source-biased inheritance mechanism. One coupling gives mean-square error <= epsilon v for every dominated signed/complex probe and an H^-s bound for s>d/2. Positive-source scalar W2 tends to zero iff epsilon does. The output need not be an Ising measure."
+      },
+      {
+        "id": "FRAGMENT_ALL_MIXED_MOMENT_TRANSFER",
+        "title": "All fixed mixed moments have a volume-independent near-linear capture-error modulus",
+        "status": "rechecked",
+        "targets": [
+          "O2",
+          "O3"
+        ],
+        "requires": [
+          "FRAGMENT_RECOLORED_FIELD_TRANSPORT",
+          "FRAGMENT_WICK_INPUT"
+        ],
+        "proofs": [
+          "work/fragment-field-transport.md"
+        ],
+        "note": "Conditional parity domination and coefficientwise cosh merge/add estimates control degree 2k error by k(2k-1)!! Theta_k(epsilon)=O_k(epsilon(1+log(1/epsilon))^(k-1)). Includes repeated sites, signed probes and mixed original-replica factors. No growing-order bound or critical capture rate is inferred."
+      },
+      {
+        "id": "UNCOLORED_FRAGMENT_DEFECT_BRACKET",
+        "title": "An original-normalization defect bracket from uncolored fragment masses",
+        "status": "rechecked",
+        "targets": [
+          "O3"
+        ],
+        "requires": [
+          "FRAGMENT_ALL_MIXED_MOMENT_TRANSFER"
+        ],
+        "proofs": [
+          "work/fragment-field-transport.md"
+        ],
+        "note": "With Q=sum b_D^2 and T=sum b_D^4, U_rec=(3v^2-E(3Q^2-2T))/(2v^2) obeys max(0,U_rec-3Psi(epsilon))<=delta<=min(1,U_rec). The recolored law's self-normalized defect can be negative. Its conditional geometry is the actual original marginal, not a substituted free box."
+      },
+      {
+        "id": "MINCUT_DOUBLE_CURRENT_LOW_T",
+        "title": "Uniform minimum-cut limit of separation-conditioned sourceless double-current partitions",
+        "status": "rechecked",
+        "requires": [
+          "CURRENT"
+        ],
+        "proofs": [
+          "work/mincut-contact-and-source-benchmark.md"
+        ],
+        "note": "For each fixed finite connected graph with strictly positive scaled couplings, the separated u-shore converges to the uniform minimum terminal-cut law. The exact asymptotic separation coefficient is 4 times the number of u-oriented minimum cuts. No critical-scale uniformity."
+      },
+      {
+        "id": "MINCUT_CONTACT_ORDER_LIMIT",
+        "title": "Low-temperature hidden contact is an inclusion statistic of minimum cuts",
+        "status": "rechecked",
+        "requires": [
+          "MINCUT_DOUBLE_CURRENT_LOW_T"
+        ],
+        "proofs": [
+          "work/mincut-contact-and-source-benchmark.md"
+        ],
+        "note": "h tends to P(S not subset T) for independent uniform minimum shores. The complete two-block partition limit, not just one component marginal, justifies the event. Even cycles of length 2m have limit 1-((m+1)/(2m))^2."
+      },
+      {
+        "id": "PHYSICAL_INTEGRATED_SOURCE_BENCHMARK_FAILURE",
+        "title": "A six-cycle refutes the stronger integrated source-response margin",
+        "status": "rechecked",
+        "requires": [
+          "MINCUT_CONTACT_ORDER_LIMIT",
+          "CURRENT"
+        ],
+        "proofs": [
+          "work/mincut-contact-and-source-benchmark.md"
+        ],
+        "note": "The actual uniform six-cycle at tanh K=24/25 and equal opposite-terminal source has F<sum_i w_i(Gw)_i^3. Exact rational spin/current calculations certify the negative difference. F remains positive; general factor-two and edge-monotonicity conjectures are not refuted."
+      },
+      {
+        "id": "COLORED_FK_ORIGINAL_BOUNDARY_CONTROL",
+        "title": "Original-temperature boundary control of the colored-FK overlap decomposition",
+        "status": "rechecked",
+        "targets": [
+          "O3"
+        ],
+        "requires": [
+          "OVERLAP_GKS_FKG"
+        ],
+        "proofs": [
+          "work/overlap-buffer-saturation.md"
+        ],
+        "note": "For every finite free zero-field ferromagnet, each colored-cluster escape probability and the averaged corresponding doubled-domain wired magnetization are at most the ORIGINAL-temperature plus-boundary magnetization. Exact averaged local posterior TV and source second-moment bounds follow. Color-selective exterior tilts are proved, not simultaneous overlap-temperature monotonicity."
+      },
+      {
+        "id": "CRITICAL_FULL_OVERLAP_DISINTEGRATION",
+        "title": "Full-overlap conditioning selects the product of free doubled-domain states at criticality",
+        "status": "rechecked",
+        "targets": [
+          "O3"
+        ],
+        "requires": [
+          "COLORED_FK_ORIGINAL_BOUNDARY_CONTROL",
+          "ADS_CONTINUITY"
+        ],
+        "proofs": [
+          "work/overlap-buffer-saturation.md"
+        ],
+        "note": "For the specified critical free-state replica pair, conditioning on every overlap gives independent sigma restrictions on agreement and disagreement domains, each in its selected free 2 beta_c state, and tau=eta sigma. Averaged boundary error plus martingale convergence supplies the limiting step. No random-domain Gibbs uniqueness, finite site-domain or source-scale rate assertion."
+      },
+      {
+        "id": "CRITICAL_OVERLAP_CERTIFICATE_SATURATION",
+        "title": "Exact infinite overlap revelation series and explicit finite-buffer remainder",
+        "status": "rechecked",
+        "targets": [
+          "O3"
+        ],
+        "requires": [
+          "CRITICAL_FULL_OVERLAP_DISINTEGRATION",
+          "ADAPTIVE_OVERLAP_REVEAL_BUDGET"
+        ],
+        "proofs": [
+          "work/overlap-buffer-saturation.md"
+        ],
+        "note": "For each fixed finite positive source, c_U increases to delta and delta-c_U <=8||w||_1^3/v^2 sum_x w_x m_U^+(x), clipped at one. Every exhaustive adaptive coordinate-revelation order sums to delta. The existential choice of growing buffers has no uniform radius bound and gives no independent positive critical response."
+      },
+      {
+        "id": "SOURCE_AVERAGED_BOUNDARY_SECTOR_BUDGET",
+        "title": "Exact boundary-sector domination for both physical and augmented source-current experiments",
+        "status": "rechecked",
+        "requires": [
+          "CURRENT"
+        ],
+        "proofs": [
+          "work/sparse-interface-current-decoupling.md"
+        ],
+        "note": "p_aug(A,D)=g_A*g_D*V_A*k_D/(mathcal V*mathcal Z), p_phys(A,D)=g_A*g_D*V_A*V_D/mathcal V^2, both <=g_A*g_D. Empty/empty mass >=(1+b)^-2. Requires the genuine nonnegative-source mixture including repeated marks, not a fixed-endpoint law."
+      },
+      {
+        "id": "UNNORMALIZED_CURRENT_SIGNATURE_STABILITY",
+        "title": "Exterior-uniform normalized-signature stability without rare-sector denominators",
+        "status": "rechecked",
+        "requires": [
+          "SOURCE_AVERAGED_BOUNDARY_SECTOR_BUDGET"
+        ],
+        "proofs": [
+          "work/sparse-interface-current-decoupling.md"
+        ],
+        "note": "At matched all-even boundary moments, projected marked-current TV is bounded by one-half the unnormalized signature l1 difference. Three-terminal TV<=6*abs(delta_tau), hence a matched-star error <=6*g12*g13*g23; no correlation lower bound is needed."
+      },
+      {
+        "id": "SPARSE_INTERFACE_PHYSICAL_DECOUPLING",
+        "title": "Finite full-collision and original-normalization physical-defect decoupling",
+        "status": "rechecked",
+        "requires": [
+          "UNNORMALIZED_CURRENT_SIGNATURE_STABILITY"
+        ],
+        "proofs": [
+          "work/sparse-interface-current-decoupling.md"
+        ],
+        "note": "With source-free interior and arbitrary source-bearing exterior, |delta_H-delta_K|<=1-(1-q)_+/(1+b)^2 and |A_H-A_K|<=1-(1-2q-I)_+/(1+b)^4. Includes hidden cross-sample contacts, exact outside law on the empty-sector event, and a separate original-H-denominator D4 estimate."
+      },
+      {
+        "id": "NATIVE_SEPARATED_PORT_DECAY",
+        "title": "Critical cubic-lattice sparse-interface bound uniform over exterior size and source",
+        "status": "rechecked",
+        "requires": [
+          "SPARSE_INTERFACE_PHYSICAL_DECOUPLING"
+        ],
+        "proofs": [
+          "work/sparse-interface-current-decoupling.md"
+        ],
+        "note": "For any finite free beta_c-or-weaker lattice block with m ports pairwise at distance >=R, total physical/full collision decoupling is <=min(2,C*m*(m-1)/(1+R)). Gives h<=C/R for distant two ports and projected three-port matched-star error O(R^-3). Does not apply with a small error to a dense growing lattice boundary; no positive critical defect or general h<=g or A<=2delta."
+      },
+      {
+        "id": "THREE_TERMINAL_CURRENT_SIGNATURE",
+        "title": "Complete normalized three-terminal double-current signature with one extra connectivity scalar",
+        "status": "rechecked",
+        "requires": [
+          "CURRENT"
+        ],
+        "proofs": [
+          "work/three-terminal-current-signature.md"
+        ],
+        "note": "On arbitrary finite zero-field blocks with source-free interiors, the 16 parity sectors and five terminal partitions are determined by g12,g13,g23 and tau. Two-port data close using g alone. The sharp lower bound tau>=g12*g13*g23 follows from the explicitly checked partial-source deletion identity."
+      },
+      {
+        "id": "THREE_TERMINAL_EXTERIOR_STABILITY",
+        "title": "Uniform projected-current stability under spin-equivalent three-port replacements",
+        "status": "rechecked",
+        "requires": [
+          "THREE_TERMINAL_CURRENT_SIGNATURE"
+        ],
+        "proofs": [
+          "work/three-terminal-current-signature.md"
+        ],
+        "note": "For arbitrary source-bearing exterior graphs and fixed positive g, projected marked-current TV is at most max(3,g12^-2,g13^-2,g23^-2)*abs(delta_tau), clipped at one. Full outside spin laws are identical. Hidden intersections of two independent samples are outside this signature."
+      },
+      {
+        "id": "STAR_TRIANGLE_CURRENT_OBSTRUCTION",
+        "title": "Exact star-triangle spin equivalence does not preserve projected double-current connectivity",
+        "status": "rechecked",
+        "requires": [
+          "THREE_TERMINAL_CURRENT_SIGNATURE"
+        ],
+        "proofs": [
+          "work/three-terminal-current-signature.md"
+        ],
+        "note": "A triangle with tanh K=1/3 and a source-free-center star with squared spoke tangent 3/7 have identical three-spin marginals, but tau=5/49 and 27/343. The projected same-source collision also differs. This refutes spin-only current closure at three terminals, not the original Ising CFT target."
+      },
+      {
+        "id": "THREE_SOURCE_PROJECTED_TRANSFER",
+        "title": "All-graph factor-two bound for collision projected onto three source sites",
+        "status": "rechecked",
+        "requires": [
+          "THREE_TERMINAL_CURRENT_SIGNATURE"
+        ],
+        "proofs": [
+          "work/three-terminal-current-signature.md"
+        ],
+        "note": "For nonnegative sources on three actual spin sites, A_B<=2*delta-sum(w_i^4)/v^2. Only the projected collision is bounded. Its exact law is affine in tau and projected collision decreases with tau at fixed spin correlations. No full hidden-vertex collision bound or block-spin substitution follows."
+      },
+      {
+        "id": "TWO_PORT_FULL_COLLISION_CLOSURE",
+        "title": "One additional conditional contact parameter closes full augmented collision through arbitrary two-terminal blocks",
+        "status": "rechecked",
+        "requires": [
+          "CURRENT"
+        ],
+        "proofs": [
+          "work/two-port-contact-closure.md"
+        ],
+        "note": "At matched terminal correlation g, the exact full same-source collision gain is the coarse disjoint-cluster contact product with edge probabilities h. Applies to arbitrary looped source-free interiors and arbitrary source-bearing exteriors, including all endpoint weights. Does not identify every four-current observable."
+      },
+      {
+        "id": "TWO_PORT_CONTACT_COMPOSITION",
+        "title": "Exact series/parallel contact rules for arbitrary two-terminal constituents",
+        "status": "rechecked",
+        "requires": [
+          "TWO_PORT_FULL_COLLISION_CLOSURE"
+        ],
+        "proofs": [
+          "work/two-port-contact-closure.md"
+        ],
+        "note": "Parallel h=1-(1-h1)(1-h2); series has the explicit conditional three-event formula and additive coordinate L. All constituent sectors are conditioned correctly. Shared interior vertices are excluded."
+      },
+      {
+        "id": "SERIES_PARALLEL_CONTACT_ENVELOPE",
+        "title": "Sharp h<=g envelope for edge-built two-terminal series-parallel blocks",
+        "status": "rechecked",
+        "requires": [
+          "TWO_PORT_CONTACT_COMPOSITION"
+        ],
+        "proofs": [
+          "work/two-port-contact-closure.md"
+        ],
+        "note": "Two explicit nonnegative polynomial identities prove closure. Coefficient one is sharp across the class. An exact eight-vertex theta graph violates the serial-only half cap, not factor-two source transfer. No h<=g theorem for all blocks is asserted."
+      },
+      {
+        "id": "FIXED_BLOCK_CHAIN_TRANSFER_DIAGNOSTIC",
+        "title": "Exact source-averaged collision ratio and conditional factor-two failure criterion on a fixed-block chain",
+        "status": "rechecked",
+        "requires": [
+          "TWO_PORT_FULL_COLLISION_CLOSURE",
+          "CURRENT"
+        ],
+        "proofs": [
+          "work/two-port-contact-closure.md"
+        ],
+        "note": "Uniform source on retained chain vertices, zero hidden weights: A_n/delta_n tends to 1+2[t^2+h(1-t^2)]/(1+4t+t^2), with delta_n~(1+4t+t^2)/[(1-t^2)n]. A block above the displayed hcrit would refute the auxiliary all-graph bound; none is constructed. Edge-built series-parallel blocks cannot pass this particular criterion."
+      }
+    ],
+    "sources": [
+      {
+        "id": "OVERLAP_GKS_FKG",
+        "status": "established_input",
+        "evidence": [
+          "input/sources/adaptive-overlap-defect-certificates.json"
+        ],
+        "note": "Finite GKS/FKG with a direct proof of the induced-domain lattice condition; classical Ginibre/replica algebra. No CJN monotonicity."
+      },
+      {
+        "id": "FRAGMENT_COLORING_INPUT",
+        "status": "established_input",
+        "evidence": [
+          "input/sources/fk-fragment-variance-brackets.json"
+        ]
+      },
+      {
+        "id": "FRAGMENT_WICK_INPUT",
+        "status": "established_input",
+        "evidence": [
+          "input/sources/fk-fragment-variance-brackets.json"
+        ]
+      }
+    ],
+    "unresolved_dependencies": [
+      "COLORED_REPRESENTATION",
+      "CRITICAL_BUBBLE",
+      "GHS_POSITIVE_FIELD",
+      "GKS_FINITE",
+      "MMS"
+    ]
+  }
 }
