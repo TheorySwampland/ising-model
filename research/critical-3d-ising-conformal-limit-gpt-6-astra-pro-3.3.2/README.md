@@ -9,6 +9,8 @@ This is an independent research unit for the [complete fixed-lattice target](inp
 * [work/review-local-odd-field-projection.md](work/review-local-odd-field-projection.md): independent proof and primary-source review, including the finite-volume uniform-integrability correction.
 * [work/lee-yang-coordinates.md](work/lee-yang-coordinates.md): compact scalar-law coordinates, exact centered responses, a sharp finite-root error, and the remaining low-root estimate.
 * [work/fourth-moment-variance-reconstruction.md](work/fourth-moment-variance-reconstruction.md): quantitative recovery of variance ratios from a non-Gaussian anchor, and the resulting conditional full-field theorem.
+* [work/growing-block-normalization.md](work/growing-block-normalization.md): matching block-projection bounds at every radius, a valid all-Schwartz diagonal construction, and the coefficient cost for majority.
+* [work/iic-lee-yang-response-bridge.md](work/iic-lee-yang-response-bridge.md): all fixed geometric source jets, an exact native merging-root obstruction, and stable signed cluster responses.
 * [checks/README.md](checks/README.md): reproducible finite rational and numerical checks with their precise limits.
 * [input/provenance.json](input/provenance.json): fixed repository snapshot and input blob identities.
 
@@ -19,3 +21,7 @@ The strongest new unconditional result is that every fixed local odd observable 
 The strongest new conditional result is that convergence of all separately standardized positive-source shapes, together with one non-Gaussian limiting anchor, forces convergence of the whole variance-normalized field, all mixed Schwartz moments, and regular variation. Relative variance convergence need not be supplied separately: the fourth-moment theorem reconstructs it with an O(m⁻²+a) finite-mesh error. The actual shape convergence, persistent anchor, and fixed pure-power amplitude remain unproved.
 
 Proof audits: [Lee–Yang review](work/review-lee-yang-coordinates.md), [sharp-bound addenda](work/review-lee-yang-addenda.md), [fourth-moment review](work/review-fourth-moment-variance.md), and [independent fourth-moment review](work/review-fourth-moment-variance-independent.md).
+
+The growing-block analysis gives a finite-scale distinction: the reference-probe projection residual is comparable to min{1,(R/N)²} in every finite L^p, for every integer radius and all sufficiently large real N. At macroscopic radius, the convolution remains visible. The response bridge transfers every fixed geometric source jet between local odd representatives, but an exact two-endpoint example shows why this does not transfer individual root velocities near a merger. Signed separated-cluster responses have a stable contour formula. Neither result controls the unknown response of the spin field itself.
+
+Additional proof audits: [block analysis](work/review-growing-block-full-sequence.md), [independent block source audit](work/review-growing-block-source-audit.md), and [entire response and merging zeros](work/review-iic-lee-yang-response.md).

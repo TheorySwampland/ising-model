@@ -33,6 +33,31 @@ The [fourth-moment theorem](../work/fourth-moment-variance-reconstruction.md) re
 
 Consequently, full standardized positive-source shape convergence plus one non-Gaussian source implies the full variance-normalized non-Gaussian field limit, all mixed Schwartz moments, covariance uniqueness, and regular variation. These are conditional implications. Neither premise has been established for the prescribed model.
 
+## Block scales and source responses
+
+The [growing-block theorem](../work/growing-block-normalization.md), independently checked in [two](../work/review-growing-block-full-sequence.md) [reviews](../work/review-growing-block-source-audit.md), gives for symmetric cube averaging \(T_{R,N}\) and the normalized reference probe
+
+\[
+\|X_N(T_{R,N}\psi-\psi)\|_{L^p}
+\asymp_{p,\psi}\min\{1,(R/N)^2\},
+\quad R\in\mathbb N,\quad N\ge N_0,
+\]
+
+for every fixed finite \(p\ge1\). For \(R\le N\), the corresponding upper estimate holds for every Schwartz test. For \(R/N\to\infty\), the reference residual variance is \(1+O(N/R)\). These actual-model bounds compare smoothing at one observation scale; they give no ratio between the normalizers at two observation scales. They rule out replacing macroscopic blocking by fixed-local projection.
+
+A repaired diagonal construction gives some slowly growing local supports with residual convergence on every Schwartz test and in strong S′. Its thresholds use a test-uniform covariance seminorm and compensate for the varying moment constants. It gives no prescribed polynomial support scale. For majority, the existing absolute Walsh-coefficient constant grows exponentially with the block volume even after projection normalization; this is a limitation of that estimate, not a claim about the best possible moment constant.
+
+The [source-response bridge](../work/iic-lee-yang-response-bridge.md) and its [review](../work/review-iic-lee-yang-response.md) prove that fixed local odd projection survives all fixed-order geometric derivatives and all compact entire source jets. Separate variance normalization preserves this equivalence when the projection amplitude is nonzero.
+
+The same note gives an exact two-endpoint positive-source example in the prescribed critical state. When the two lowest normalized zeros merge, every fixed entire source derivative of two source paths can agree asymptotically while their individual centered root velocities have different limits. Both root coordinates still converge, and this is not a counterexample to the fixed smooth-probe scale-limit target. The stable transferred object is the signed response of a separated zero cluster:
+
+\[
+\partial_t\sum_{\lambda_j\in\Gamma}h(\lambda_j)
+=-\frac1{2\pi i}\oint_\Gamma h'(z)\frac{\partial_t\varphi_t(z)}{\varphi_t(z)}\,dz.
+\]
+
+The formula remains valid through internal mergers when the contour stays uniformly zero free. Local replacement transfers this response; its convergence, vanishing, or integrability for the spin family is still unproved.
+
 ## Evidence and next estimates
 
 The [source audit](../work/source-audit.md) checks the original quantifiers, critical Gibbs-state uniqueness, the published two-point lower inequality, normalized compactness, and the distinctions between regular variation, amplitude, and law shape. The available nonlinear lower inequality has growing slack throughout the candidate interior exponent range; it cannot be treated as an asymptotically saturated equation.
@@ -41,7 +66,7 @@ The current route has reached an explicit obstruction: its available decoupling 
 
 The remaining estimates on the present route are concrete and independent:
 
-1. Establish full-scale convergence of the low normalized root coordinates for a countable determining positive cone, or an adequate centered response bound. The omitted high roots already have a uniform summable budget at the displayed cutoff.
+1. Establish full-scale convergence of the low normalized root coordinates for a countable determining positive cone, or an adequate macroscopic signed cluster-response bound. Individual-root estimates must account for the proved merger instability. The omitted high roots already have a uniform summable budget at the displayed cutoff.
 2. Establish one persistent non-Gaussian anchor, for example a positive limiting fourth deficit. A finite-scale non-Gaussian variable does not supply this uniform conclusion.
 3. After regular variation identifies κ, establish a finite signed integral of k_ψ(t)−κ, where k_ψ=½∂_t log V_ψ. This is equivalent to a positive finite limit of e^(−2κt)V_ψ(t), and remains separate from regular variation.
 
@@ -49,7 +74,7 @@ The strict target exponent range and the full OS/Möbius assertions also retain 
 
 ## Verification and retained scope
 
-Complete independent reviews accompany the local-odd, Lee–Yang, and fourth-moment proofs. The [finite-check report](research-identities.json) records 52,269 passing comparisons, including 19,078 exact rational comparisons. These validate finite identities and implementations, with explicit binary64 and truncation limits. They do not establish the open asymptotic inputs.
+Complete independent reviews accompany the local-odd, Lee–Yang, fourth-moment, block-scale, and source-response proofs. The [finite-check report](research-identities.json) records 52,269 passing comparisons, including 19,078 exact rational comparisons. These validate finite identities and implementations, with explicit binary64 and truncation limits. They do not establish the open asymptotic inputs.
 
 The source audit records the accepted IIC version's unchanged needed quantifiers and its theorem renumbering. All source theorem applications remain tied to their actual state, dimension, and order of limits.
 
