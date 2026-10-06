@@ -1,0 +1,58 @@
+{
+  "unit": "Ising 3.3.1",
+  "research_date": "2026-10-07",
+  "baseline": "963ae7ef54f2d3bf9b47753747e2bd0b19d5be41",
+  "original_obligations": [
+    "O3"
+  ],
+  "scope": "A common nonnegative source has delta <= Theta_aa <= (1+max tanh K_e) delta <= 2 delta on every finite free forest. No cyclic or critical-cubic comparison.",
+  "new_result": [
+    "Exact positive fourth-cumulant decomposition into source vertex terms and cut-edge response terms.",
+    "Exact common-source relay excess 2 sum_e t_e^2(1-t_e^2)a_e^2b_e^2/V^2.",
+    "Nonnegative remainder proving a size-independent linear bound, unlike the sharp fixed-channel logarithmic bound.",
+    "Comparable positive profiles have coefficient (1+tau)(R+1/R)/2 with all source variances retained.",
+    "Fixed-coupling long paths show a strictly nontrivial linear amplification at delta tending to zero."
+  ],
+  "primary_input": {
+    "authors": [
+      "Michael Aizenman",
+      "Hugo Duminil-Copin"
+    ],
+    "arxiv": "1912.07973v4",
+    "url": "https://arxiv.org/html/1912.07973v4",
+    "locations": [
+      "Section 3.1 finite weights and switching (3.6)-(3.9)",
+      "Section 3.2 physical fourth-defect identity (3.11) and the distinct independent-augmentation comparator (3.13)"
+    ],
+    "used": "Finite current definitions and physical contact normalization only. The tree covariance and relay contractions are rederived.",
+    "excluded": "No four-dimensional scaling theorem, all-graph reverse comparison, or cumulant coupling monotonicity."
+  },
+  "prior_own_input": {
+    "repository": "ACACIA0047/ising-model",
+    "commit": "963ae7ef54f2d3bf9b47753747e2bd0b19d5be41",
+    "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/augmentation-relay-log-modulus.md",
+    "blob_sha": "5b88ec597e766a8a577b264360c313a4e50d9f37",
+    "used": "Sections 1-2 forest first-failed-edge formula, read and rederived in Section 4. Its fixed/two-source sharpness does not imply common-source sharpness."
+  },
+  "verification": {
+    "kind": "Written derivation and mathematical self-review with independent finite spin/current calculations; not independent-agent or formal certification.",
+    "checker": "checks/check_common_source_forest.py",
+    "checker_sha256": "0a02eb616a7e56b74324024bf13ac1af6d0707dccb22e396f67ee9f95470ad1f",
+    "report": "output/common-source-forest-checks.json",
+    "report_sha256": "a91dc1ce32f39c7ec672d6e9d1fd0452793099032a72f5e83049b54537ecca0a",
+    "proof_blob": "7f1034b2afd02738a1ad17dc2dfb6188e376d987",
+    "immutable_oracle": "checks/check_source_fan_lifting.py",
+    "immutable_oracle_blob": "4015fc967ab1422d6b0a7cb3fc8c5eb3428cb01c",
+    "immutable_oracle_sha256": "e7fa77a12fdc325e2965eb54a20fea9c97ef31f737eea0c69755e2e254d3855c",
+    "finite_coverage": {
+      "models": 7,
+      "fixed_physical_channels": 508,
+      "pair_curvature": 153,
+      "finite_field_pair_product": 153,
+      "cut_sides": 21,
+      "current_classes": 949
+    }
+  },
+  "remaining_gap": "The same-source cyclic contact comparison and a positive original critical defect remain unproved. Deleting to a spanning forest changes the law. All original O1-O5 remain open.",
+  "maintenance": "Only five new Ising 3.3.1 files. Full-checkout consistency and central generated views unrun; no verification rule changed."
+}
