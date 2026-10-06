@@ -2,6 +2,30 @@
 
 This is an independent research unit for the [complete fixed-lattice target](input/problem.md), initialized on 2026-10-06. The original problem remains unresolved.
 
+## Latest research batch
+
+The ninth batch proves new actual-model restrictions on both the Gaussian variance and the fourth defect. For a Gaussian lattice source, the variance has an exact positive Laplace representation with uniform strict logarithmic curvature; its three-scale inequality loses no multiplicative constant. The contact-normalized DLR response has a strictly negative sign at every positive real scale. A radial mass argument strengthens this to \(k_N-j_N\ge c\chi_{\lfloor N\rfloor}/N^2\) and \(N^{2/3}(k_N-j_N)\to\infty\). This concerns the volume center \(j_N\to3/2\), while the unknown critical exponent and its centered amplitude integral remain open.
+
+For every fixed nonzero nonnegative Schwartz probe, an adaptive finite-current capacity bound and a new strict weighted radial-moment theorem yield
+
+\[
+N^{3/4}\log(2+N)\,\mathcal B_{f,N}\longrightarrow\infty,
+\qquad
+r_{1,f,N}=o\!\left(N^{3/8}\sqrt{\log(2+N)}\right),
+\]
+
+where \(\mathcal B_{f,N}=3-\mathbb E Y_{f,N}^4\) and \(r_{1,f,N}\) is the first positive imaginary MGF zero distance of the variance-one source. These statements hold along all real scales of the specified critical free lattice. They still allow a vanishing fourth defect and escaping first zeros. The remaining capacity estimate must control the actual native component beyond the capacity of one connecting path.
+
+* [Exact Gaussian variance and contact sign](work/gaussian-variance-spectral-coercivity.md), with [independent review](work/review-gaussian-variance-coercivity-full-sequence.md) and [root review](work/review-gaussian-variance-coercivity-root.md).
+* [Quantitative contact lower bound](work/gaussian-contact-quantitative-lower-bound.md), with [independent review](work/review-gaussian-contact-quantitative-lower-bound.md).
+* [Native path capacity theorem](work/native-path-capacity-anchor.md), with [source review](work/review-native-path-capacity.md) and [root review](work/review-native-path-capacity-root.md).
+* [Strict weighted radial growth](work/weighted-radial-moment-growth.md), with [source review](work/review-weighted-radial-moment-growth.md), [full-sequence review](work/review-weighted-radial-moment-full-sequence.md), and [independent normalization-branch review](work/review-weighted-radial-moment-pure-power.md).
+* [Pinned sources and proof identities](input/weighted-capacity-sources.json), [read-only peer refresh](work/review-annealed-local-current-refresh.md), and [prior susceptibility theorem adoption](work/review-susceptibility-growth-adoption.md).
+
+The susceptibility estimate \(\chi_N/N^{4/3}\to\infty\) is existing work of the original equal-status unit and is explicitly credited after a complete proof audit. A concurrent pro-unit path-capacity theorem was also found during publication preparation; the overlap is recorded without a priority claim. The present integrated radial bound and Gaussian response proofs retain their own complete arguments. All other units remain read-only.
+
+## Research map and retained results
+
 * [ENTRY.md](ENTRY.md): research scope and continuation instructions.
 * [output/status.md](output/status.md): current claims and the actual remaining estimates.
 * [work/source-audit.md](work/source-audit.md): original target, primary-source checks, and the adoption boundary for prior results.
@@ -22,9 +46,9 @@ This is an independent research unit for the [complete fixed-lattice target](inp
 * [checks/README.md](checks/README.md): reproducible finite rational and numerical checks with their precise limits.
 * [input/provenance.json](input/provenance.json): fixed repository snapshot and input blob identities.
 
-The first priority is a fixed exponent and amplitude together with convergence of the complete field law along all meshes. Compactness after a variance-dependent normalization is already available; it does not settle either priority. The three earlier units are read-only research sources with equal standing.
+The first priority is a fixed exponent and amplitude together with convergence of the complete field law along all meshes. Compactness after a variance-dependent normalization is already available; it does not settle either priority. The other units are read-only research sources with equal standing.
 
-The fixed-local theorem now covers every real local observable O: subtract its expectation and its odd spin amplitude L(O_odd), and the resulting smeared residual vanishes along all real meshes, in every finite L^p on Schwartz tests and in law in strong S′. For fixed centered even observables, its variance is bounded by C N/χ_floor(N/4)=o(1/log N). The even estimate uses switching, pairing, GKS and native two-point bounds; current IIC enters only the odd channel. The local support remains fixed, and the spin field’s own limit and fixed-power normalizer remain unproved.
+The fixed-local theorem now covers every real local observable O: subtract its expectation and its odd spin amplitude L(O_odd), and the resulting smeared residual vanishes along all real meshes, in every finite L^p on Schwartz tests and in law in strong S′. For fixed centered even observables, its variance is bounded by C N/χ_floor(N/4)=o(N^(-1/3)), using the newly audited existing susceptibility refinement. The even estimate uses switching, pairing, GKS and native two-point bounds; current IIC enters only the odd channel. The local support remains fixed, and the spin field’s own limit and fixed-power normalizer remain unproved.
 
 The strongest new conditional result is that convergence of all separately standardized positive-source shapes, together with one non-Gaussian limiting anchor, forces convergence of the whole variance-normalized field, all mixed Schwartz moments, and regular variation. Relative variance convergence need not be supplied separately: the fourth-moment theorem reconstructs it with an O(m⁻²+a) finite-mesh error. The actual shape convergence, persistent anchor, and fixed pure-power amplitude remain unproved.
 

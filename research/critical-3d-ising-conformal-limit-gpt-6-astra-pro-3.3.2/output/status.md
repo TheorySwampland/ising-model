@@ -12,6 +12,102 @@ Updated: 2026-10-06. Initial source snapshot: `f0b3f4bdf6165b10c6b543626709258e0
 | Required OS properties of the final field | Open as a conjunction | The fixed-power final field is not constructed. Several inherited tangent-field packages retain their own hypotheses and review status. |
 | Smooth separated correlations and all allowed Möbius maps | Open | Covariance identification or scale invariance alone does not establish the higher conformal hierarchy. |
 
+## Ninth batch: native variance curvature and quantitative fourth defect
+
+All new scale limits below run through every sufficiently large real \(N=a^{-1}\). They use the exact prescribed free critical state. The complete proofs, their independent reviews, and the pinned source identities are indexed in [the batch source record](../input/weighted-capacity-sources.json).
+
+### Gaussian variance and the pure-power priority
+
+For \(w_N(x)=e^{-|x|^2/(2N^2)}\), let \(V_N=\mathbb E(\sum_xw_N(x)\sigma_x)^2\), \(\mathcal A_N=\sum_xw_N(x)^2\), \(k_N=\frac12\partial_{\log N}\log V_N\), and \(j_N=\frac12\partial_{\log N}\log\mathcal A_N\). The [exact Gaussian proof](../work/gaussian-variance-spectral-coercivity.md) retains every Poisson index and gives a positive Laplace representation for \(F(s)=V_{\sqrt s}/[(2\pi)^3s^3]\). There is a fixed \(d_0>0\) such that
+
+\[
+(\log F)''(s)\ge d_0/s^2,
+\qquad
+V_L\le\sqrt{V_NV_M}\left(\frac{L^2}{NM}\right)^{3-d_0},
+\quad L^2=(N^2+M^2)/2.
+\]
+
+The three-scale inequality has no unspecified multiplicative prefactor. If \(u_N,v_N\) are the mean and variance of the dimensionless energy in that exact tilted Laplace representation, then
+
+\[
+k_N=3-u_N,\qquad \dot k_N=2(v_N-u_N),\qquad v_N\ge d_0.
+\]
+
+The auxiliary Laplace overlap and the actual same-configuration spin overlap are different quantities. Their difference is nonnegative and at most \(Ce^{-cN^2}\), uniformly for every \(M\ge N\). In particular the actual overlap is at most \(\operatorname{sech}(\log(M/N))^{d_0}+Ce^{-cN^2}\). The actual coupled variables also satisfy \(\|\dot Y_N\|_2^2\asymp1\). A nonzero derivative in this coupling does not preclude convergence in law.
+
+A separate exact theta-product argument proves \(\partial_{\log N}\log(V_N/\mathcal A_N)>0\) for every real \(N>0\). With the already defined contact-normalized DLR score, the [quantitative continuation](../work/gaussian-contact-quantitative-lower-bound.md) proves
+
+\[
+-\mathbb E[T_N\dot Y_N]=k_N-j_N
+\ge c\frac{\chi_{\lfloor N\rfloor}}{N^2},
+\qquad
+N^{2/3}(k_N-j_N)\longrightarrow\infty.
+\]
+
+Its proof keeps the exact lattice parity factor and uses the infrared upper bound to force half the weighted radial mass outside a ball of radius proportional to \(\sqrt{V_N/\mathcal A_N}\). The exponent \(j_N=3/2+O(e^{-cN^2})\) is the volume center. The critical exponent \(\kappa\), convergence of \(k_N\) to it, and a finite signed integral of \(k_N-\kappa\) remain unproved. Positive Laplace curvature does not decide the sign or integrability of \(v_N-u_N\); a homogeneous power has \(u_N=v_N\) despite positive curvature. The complete [independent](../work/review-gaussian-variance-coercivity-full-sequence.md) and [root](../work/review-gaussian-variance-coercivity-root.md) reviews retain this distinction, and the quantitative continuation has its own [review](../work/review-gaussian-contact-quantitative-lower-bound.md).
+
+### Native capacity and the first normalized zero
+
+For a finite free graph, write \(F=Gw\), \(V=w^{\mathsf T}Gw\), and let \(S\) have the original marked native odd-component law. Let \(K\) be one fresh independent sourced-plus-vacuum component on the full same graph. The [native capacity proof](../work/native-path-capacity-anchor.md) obtains
+
+\[
+\operatorname{Cap}_G(F;S)
+=\sup_{\substack{v\ge0,\ v\ne0\\\operatorname{supp}v\subset S}}
+\frac{(F\cdot v)^2}{v^{\mathsf T}Gv},
+\qquad
+\mathbb P(K\cap S\ne\varnothing\mid S)
+\ge\frac{\operatorname{Cap}_G(F;S)}{2V},
+\qquad
+\delta\ge\frac{\mathbb E\operatorname{Cap}_G(F;S)}{4V}.
+\]
+
+Here \(\delta=(3-\mathbb EY^4)/2\), and the last step uses the previously audited finite native/augmented comparison. The query can depend on the entire observed native record because \(K\) remains independent. The proof also retains the negative term in the two-visit comparison and a sharpened nonnegative-vector capacity with kernel \(2G-G\circ G\); positive semidefiniteness of that kernel is not assumed.
+
+Selecting first visits to successive maximum-norm shells on a native connecting path and averaging with the original ordered source-pair weights gives, for each fixed nonzero nonnegative Schwartz probe,
+
+\[
+\delta_{f,N}\ge\frac{c_f}{N^3}
+\sum_{|z|_\infty\le\rho_fN}G(z)
+\frac{1+|z|_\infty}{1+2\sum_{j=1}^{|z|_\infty}\Gamma(j)},
+\qquad
+\Gamma(j)=\sup_{|z|_\infty\ge j}G(z).
+\]
+
+The finite outer box tends to infinity at each fixed source scale. Only spin moments and finite deterministic correlation sums are passed to that limit; no nonlocal current-event limit or growing-window IIC theorem is presumed. No macroscopic source-separation probability is assumed.
+
+The [strict weighted radial theorem](../work/weighted-radial-moment-growth.md) proves, for each fixed real \(r\ge2\),
+
+\[
+A_r(N):=\sum_{k=0}^{\lfloor N\rfloor}(k+1)^rG(ke_1),
+\qquad
+\frac{A_r(N)}{N^{r^2/(r+1)}}\longrightarrow\infty.
+\]
+
+It retains both terms of the critical Duminil-Copin--Panis denominator. Its strictness argument uses the all-ratio infrared comparison at one fixed earlier scale, followed by the correct order of limits. Applying \(r=3\), the native capacity bound, and the infrared path-energy bound gives
+
+\[
+\boxed{N^{3/4}\log(2+N)\,\mathcal B_{f,N}\longrightarrow\infty},
+\qquad \mathcal B_{f,N}=3-\mathbb EY_{f,N}^4=2\delta_{f,N}.
+\]
+
+For the canonical Lee--Yang coordinates, \(\mathcal B=3\sum_jp_j^2\le3p_1\). Hence the first positive imaginary MGF zero distance obeys
+
+\[
+\boxed{r_{1,f,N}=o\!\left(N^{3/8}\sqrt{\log(2+N)}\right)}.
+\]
+
+This limits the rate at which the actual fourth defect can vanish and the first zero can escape. It still permits \(\mathcal B_{f,N}\to0\) and \(r_{1,f,N}\to\infty\). Under the separate hypothesis \(G(z)\asymp(1+|z|)^{-p}\), \(1<p\le3/2\), summable path energy yields \(\delta_{f,N}\ge c_fN^{1-p}\). That power-envelope statement remains conditional and is not uniformly stronger than every older bound near an endpoint.
+
+The exact geometric obstruction is now explicit. Under that power envelope, a positive probability of native capacity of order \(N^p\) in a region where \(F\asymp N^{3-p}\) would provide a nonvanishing defect. A path guarantees only capacity of order \(N\). A legal odd-component record consisting of a small cube cycle joined to a long path can have mass of order \(N^p\) and diameter of order \(N\) while its capacity stays of order \(N\). This defeats a deterministic mass-plus-diameter inference; it makes no claim about the probability of those records under the actual critical native law.
+
+### Audited existing inputs and concurrent work
+
+The original unit already proved \(\chi_N/N^{4/3}\to\infty\). Its two complete proofs were read at commit `21bffd256553e5c1d07b0ba5a71c80418b238a84`, with the adoption recorded [separately](../work/review-susceptibility-growth-adoption.md). That existing result is credited rather than counted again. It also strengthens the previously proved even-field variance bound to \(o(N^{-1/3})\) and the DLR joint-source parameter to \(b_NN^{3/2}=o(N^{-2/3})\).
+
+The [peer refresh](../work/review-annealed-local-current-refresh.md) checks the 3.3.3 unit's actual distant-source bridge, local integer-current coupling, fixed-hole ratio and microscopic translation estimates, keeping fixed windows and fixed defects distinct from growing ones. Those results are not prerequisites of the new capacity or Gaussian proofs. During publication preparation, a further concurrent pro-unit path-capacity theorem and 3.3.3 spectral theorem were found at `e31752d27c01e6aeeb1c8fe7573df25caf94681d`; the [additional read-only review](../work/review-concurrent-path-and-spectral-batch9.md) records their overlap and scope. No priority claim is made for the common path mechanism.
+
+The concurrent spectral improvement is substantive: for every fixed \(0<\theta<1/3\), both the relative one-step covariance error and the distant-source bridge have a uniform bound with exponent \(\theta\). Through the already audited source-to-vacuum coupling, it permits growing inner windows \(r=\lfloor m^\alpha\rfloor\) for every fixed \(0<\alpha<1/6\). These are credited peer results, available for later research. They do not quantify the separate exterior source-change modulus, give the endpoint exponent, or supply the macroscopic signed response required by the original problem.
+
 ## Retained actual-model results
 
 The [local odd-field proof](../work/local-odd-field-projection.md) and its [independent review](../work/review-local-odd-field-projection.md) establish the following for the exact prescribed critical free nearest-neighbor state.
@@ -38,10 +134,10 @@ Writing \(\mathcal E_N(f)=b_N\sum_x(\tau_xE-\mathbb EE)f(x/N)\), the native infr
 \[
 \operatorname{Var}\mathcal E_N(f)
 \le C_{E,s,\psi}\frac{N}{\chi_{\lfloor N/4\rfloor}}p_s(f)^2
-=o(1/\log N)\,p_s(f)^2.
+=o(N^{-1/3})\,p_s(f)^2.
 \]
 
-The logarithmic conclusion uses the independently rechecked strict axial growth and MMS. It is uniform over a bounded test-seminorm ball, for every sufficiently large real N. Its constant and onset may depend on the fixed observable. The centered moment theorem upgrades this to all finite Lp norms, all mixed residual moments, and strong S′ law convergence to zero.
+The displayed improvement uses the original unit's strict susceptibility refinement, completely rechecked in this batch; the earlier logarithmic conclusion remains valid. It is uniform over a bounded test-seminorm ball, for every sufficiently large real N. Its constant and onset may depend on the fixed observable. The centered moment theorem upgrades this to all finite Lp norms, all mixed residual moments, and strong S′ law convergence to zero.
 
 For any fixed real local O, define \(\ell(O)=L(O_{\rm odd})\). Combining the centered even result with odd projection proves
 
@@ -318,8 +414,8 @@ The current route has reached an explicit obstruction: its available decoupling 
 The remaining estimates on the present route are concrete and independent:
 
 1. Establish full-scale convergence of the low normalized root coordinates for a countable determining positive cone, or an adequate macroscopic signed cluster-response bound. Individual-root estimates must account for the proved merger instability. The omitted high roots already have a uniform summable budget at the displayed cutoff.
-2. Establish one persistent non-Gaussian anchor, for example a positive limiting fourth deficit. The newly checked finite native/augmented comparison reduces one concrete route to a uniform positive lower bound on the fixed-source/free-exhaustion quantity \(\Theta_N\) above. The proved positive-probe lower tails and high-zero mass remainder still allow Gaussian limits, as the explicit comparison family demonstrates.
-3. After regular variation identifies κ, establish a finite signed integral of k_ψ(t)−κ, where k_ψ=½∂_t log V_ψ. This is equivalent to a positive finite limit of e^(−2κt)V_ψ(t), and remains separate from regular variation.
+2. Establish one persistent non-Gaussian anchor, for example a positive limiting fourth deficit. The finite native/augmented comparison and new adaptive capacity theorem give a concrete sufficient condition: the original native expectation of \(\operatorname{Cap}_{G_L}(G_Lw_N;S)/V_{N,L}\) must have a positive lower bound after fixed-source free exhaustion, uniformly as \(N\to\infty\). The proven path bound and strict radial moment growth give a quantitative decaying lower bound, but do not establish this condition. Neither a mass estimate alone nor mass together with a macroscopic diameter supplies the needed capacity.
+3. After regular variation identifies κ, establish a finite signed integral of k_ψ(t)−κ, where k_ψ=½∂_t log V_ψ. This is equivalent to a positive finite limit of e^(−2κt)V_ψ(t), and remains separate from regular variation. For the Gaussian probe, the exact new identity is \(\dot k=2(v-u)\). Uniform positive curvature and the signed contact relative to the volume center do not yet control this centered drift.
 
 The strict target exponent range and the full OS/Möbius assertions also retain their own obligations. No unreviewed endpoint or arbitrary-tangent package is imported to discharge them.
 
@@ -330,5 +426,7 @@ Complete independent reviews accompany the local-odd, Lee–Yang, fourth-moment,
 The new [DLR report](dlr-score-identities.json) separately records **371 exact rational checks**: all six degree-five coefficients at three couplings, biased-product coefficients, the missing degree-six term, every possible overlapping cubic-star displacement, and finite Boltzmann contact/covariance/nonlinear integration-by-parts identities. It uses no numerical value of \(\beta_c\) and performs no numerical scaling-limit test. Complete proofs and independent graph/Stein/smoothing reviews establish the infinite-volume statements; the finite checker supplements their algebra. An [additional independent smoothing audit](../work/review-dlr-gaussian-smoothing.md) verifies the global estimate with shrinking noise.
 
 The source audit records the accepted IIC version's unchanged needed quantifiers and its theorem renumbering. The continuation also preserves a [pinned thermal and random-domain audit](../work/review-thermal-and-domain-sources.md): the proposed Gaussian quadratic-energy and complete cooling comparisons were already proved in another unit, and are not counted again as new results. Their independent finite arguments are separated from qualified CJN-dependent implications. Prior conditional-centering CLTs are recorded as literature context; the present weighted score and joint-spin statements retain their own complete proofs. All source theorem applications remain tied to their actual state, dimension, and order of limits.
+
+The ninth-batch [capacity report](native-capacity-identities.json) adds 1,115 exact rational comparisons on five finite graphs. Every integer current is summed through exact zero/positive-even/odd edge classes, with independent spin enumeration as a check. It covers repeated marks, one- and two-visit formulas, the retained two-visit subtraction, both capacity quotients, and the adaptive native average. Three explicit test vectors per set are checked; the variational optimization itself is proved analytically. The [independent implementation review](../work/review-native-capacity-oracle.md) records these limits. No critical coupling approximation or scaling experiment is used.
 
 No claim is made that the original problem, either initial priority, or a non-Gaussian subsequence has been established. No proof in another unit is modified by this work.
