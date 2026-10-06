@@ -1,0 +1,95 @@
+{
+  "unit": "Ising 3.3.1",
+  "research_date": "2026-10-06",
+  "baseline": "143eb421521e94074d391d5740e44a76c1fd6e3c",
+  "original_obligations": [
+    "O3"
+  ],
+  "scope": "Uniform four-distinct-terminal lifting of the original nonnegative source-averaged physical and augmented current experiments, with exact minimal-degree reconstruction and O(lambda^2) errors. No general augmented-contact upper modulus or original CFT completion.",
+  "new_results": [
+    "Four auxiliary terminals, coupled to w/sqrt(V_w) and v/sqrt(V_v), recover the exact original tagged two-current law on an explicit minimum-degree event, and the four-current law when both vacuum currents have no fan edges.",
+    "The source-independent good probabilities have lower bounds s_lambda^2 and s_lambda^2*z_lambda^2; physical and augmented contact errors are at most 16lambda^2 and 32lambda^2.",
+    "A one-spin four-leaf star separates the distinct-pair channel, of probability one, from opposite repeated roots with probabilities vanishing with lambda.",
+    "For n independent spins and a common source, the original defect is 1/n but fixed fan strength gives limiting terminal defect 1-4/(1+exp(4lambda^2))^2. Thus the uniform quadratic error order cannot be improved to little-o(lambda^2).",
+    "The exact original-source contact question reduces to a missing uniform four-distinct-terminal modulus on source-fan graphs; no repeated-root or cubic-geometry theorem is silently substituted."
+  ],
+  "primary_inputs": [
+    {
+      "authors": [
+        "Michael Aizenman",
+        "Hugo Duminil-Copin"
+      ],
+      "title": "Marginal triviality of the scaling limits of critical 4D Ising and phi4 models",
+      "arxiv": "1912.07973v4",
+      "url": "https://arxiv.org/html/1912.07973v4",
+      "locations": [
+        "Section 3.1, current weights and switching",
+        "Section 3.2, equation (3.11)",
+        "Appendix A.2, Proposition A.3, equations (A.10)-(A.16)"
+      ],
+      "used": "Finite current representation and physical fourth-Ursell identity. Ordinary Wick upper domination is independently reconstructed from switching in equation (13). Only the classical one-/two-visit bounds enter the contextual augmented collision certificate.",
+      "excluded": "No four-dimensional scaling theorem, no quantitative all-order deficit formula (6.44), no k>2 visit-chain bound, and no current-support FKG assertion."
+    }
+  ],
+  "pinned_repository_inputs": [
+    {
+      "repository": "ACACIA0047/ising-model",
+      "commit": "143eb421521e94074d391d5740e44a76c1fd6e3c",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/parallel-augmentation-modulus.md",
+      "blob_sha": "fc0d065ef38c84e302d996a60b56d4e7bffa23d8",
+      "used": "Scope of the prior two-terminal repeated-root comparator, inspected as a limitation rather than a four-terminal theorem. Its algebra is not a premise of the lifting theorem."
+    },
+    {
+      "repository": "ACACIA0047/ising-model",
+      "commit": "143eb421521e94074d391d5740e44a76c1fd6e3c",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/augmentation-relay-log-modulus.md",
+      "blob_sha": "5b88ec597e766a8a577b264360c313a4e50d9f37",
+      "used": "Forest root-collision formula for the explicit one-spin/four-leaf guard; reconstructed directly through its two-edge corridor."
+    },
+    {
+      "repository": "ACACIA0047/ising-model",
+      "commit": "143eb421521e94074d391d5740e44a76c1fd6e3c",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/source-cluster-collision.md",
+      "blob_sha": "c7a751dc3f1f1d6d0ebea038ee4ec78cb8d7648a",
+      "location": "Sections 1-2, equations (2),(4)-(7)",
+      "used": "Conditional positive independent-augmentation collision certificate. Relevant source probabilities, complete second-moment proof and extra power hypothesis are checked and rederived in Section 7; no physical-defect lower bound is imported."
+    }
+  ],
+  "exploratory_not_adopted": [
+    {
+      "url": "https://arxiv.org/html/1511.05524v1",
+      "item": "Lupu--Werner current/Bernoulli/FK coupling",
+      "status": "Inspected as a possible comparison route; no missing four-terminal modulus follows here and it is not a proof premise."
+    },
+    {
+      "url": "https://arxiv.org/html/2510.23423v2",
+      "item": "Finite stopping-bound route, Lemma 6.1",
+      "status": "Inspected for a direct contact comparison, not used in the proved lifting theorem. No high-dimensional one-arm theorem is transplanted."
+    }
+  ],
+  "finite_assumptions": [
+    "Finite free zero-field pair ferromagnet with arbitrary finite nonnegative couplings",
+    "Two nonzero nonnegative source vectors with their own positive variances",
+    "Four new distinct terminals; all core couplings unchanged",
+    "Both fan strengths positive and their maximum used in the error; no fixed positive strength taken to represent the limiting original law"
+  ],
+  "critical_passage": "Fixed-source finite-spin free exhaustion only; retain limsup of augmented contact in outer volume. Fan couplings use actual finite-box source variances. No infinite fan-current convergence or arbitrary-domain Gibbs uniqueness is required.",
+  "verification": {
+    "kind": "Written derivation and mathematical self-review with a separately implemented finite spin/current oracle. Not independent-agent or formal certification.",
+    "checker": "checks/check_source_fan_lifting.py",
+    "checker_sha256": "e7fa77a12fdc325e2965eb54a20fea9c97ef31f737eea0c69755e2e254d3855c",
+    "checker_blob": "4015fc967ab1422d6b0a7cb3fc8c5eb3428cb01c",
+    "proof_blob": "b601da88a8945535bd38320c20566ccfb6c295ce",
+    "report": "output/source-fan-lifting-checks.json",
+    "coverage": {
+      "finite_models": 6,
+      "tagged_minimal_core_records": 72,
+      "fan_current_class_states": 157626,
+      "gaussian_formula_rational_substitutions": 4
+    },
+    "large_independent_spin_family": "Exact transform and analytic limit, not raw enumeration of a large graph.",
+    "report_sha256": "fb95cc794cf0f4ac76a5a2d662dd7da6987e2aa124c22b78a7c6400c8140db1d"
+  },
+  "remaining_gap": "A graph/source-uniform vanishing modulus for four distinct source-fan terminals remains unproved, as does a direct original native-capacity-spread bound. The extra two-sided critical power hypothesis used for the positive augmented collision is not established here. No O1-O5 obligation is completed.",
+  "maintenance": "Only five new Ising 3.3.1 files. Ordinary Git DNS failure; full checkout consistency validation and central generated-view regeneration remain unrun. Actual publication is recorded in a separate manifest after read-back."
+}
