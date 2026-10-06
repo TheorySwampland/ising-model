@@ -1,0 +1,65 @@
+{
+  "research_date": "2026-10-06",
+  "baseline": "f5b22bdba1d5a2ce91498bf57f5db5750379d160",
+  "primary_inputs": [
+    {
+      "id": "ADC_SLIDING_SCALE",
+      "source": "Aizenman--Duminil-Copin, arXiv:1912.07973v4, Theorem 5.6, (5.23)--(5.24)",
+      "url": "https://arxiv.org/html/1912.07973v4",
+      "used": "chi_R <= K (R/r)^2 chi_r for the prescribed critical nearest-neighbor Z^3 model, for every integer R >= r >= 1. The theorem states d > 2 and beta <= beta_c; K absorbs C(3)/beta_c.",
+      "excluded": "Four-dimensional Gaussianity, a pure-power susceptibility law, an effective numerical K, and a lower scaling bound."
+    },
+    {
+      "id": "ONE_ARM_SCOPE",
+      "source": "van Engelenburg--Garban--Panis--Severo, arXiv:2510.23423v1, discussion after Theorem 1.12, (1.7), Remark 2.1",
+      "url": "https://arxiv.org/html/2510.23423v1",
+      "used": "Boundary magnetization/one-arm interpretation, and the explicit limitation concerning a polynomial d=3 upper bound in this inspected version. This is context, not an input to the equivalence proof.",
+      "excluded": "Applying d>=4 upper bounds in d=3, importing cumulant coupling monotonicity, or claiming exhaustive literature coverage."
+    }
+  ],
+  "reconstructed_inputs": [
+    "Covariance Cauchy--Schwarz in the original infinite free state",
+    "Nonnegative two-point functions and source-weighted row sums",
+    "Monotonicity of plus-boundary means under domain enlargement",
+    "Integer cube inclusions and monotone interpolation between multiples of a fixed integer"
+  ],
+  "project_dependencies": [
+    {
+      "path": "work/fixed-dilation-boundary-obstruction.md",
+      "baseline": "f5b22bdba1d5a2ce91498bf57f5db5750379d160",
+      "used": "Native source and boundary-ratio conventions and the ordered-limit question; its fixed-dilation lower obstruction is retained, not needed in the new proof."
+    },
+    {
+      "path": "work/boundary-normalized-variance-capture.md",
+      "baseline": "f5b22bdba1d5a2ce91498bf57f5db5750379d160",
+      "used": "Only for conditional transport corollaries: epsilon <= Phi(b), the coordinate remainder, and 0 <= v-v_free_buffer <= m_plus^2. The equivalence itself does not depend on colored-FK disintegration. Positive-field GHS covariance decrease is also used solely to equate bounded means with one-window plus-law tightness."
+    },
+    {
+      "path": "../critical-3d-ising-conformal-limit/output/status.md",
+      "baseline": "f5b22bdba1d5a2ce91498bf57f5db5750379d160",
+      "used": "Read-only orientation concerning normalized tangents versus the pure-power full target; not an analytic input to the new theorem."
+    },
+    {
+      "path": "../critical-3d-ising-conformal-limit-2/output/status.md",
+      "baseline": "f5b22bdba1d5a2ce91498bf57f5db5750379d160",
+      "used": "Read-only comparison of native-current and observation alternatives; no newly independent certification of its entire proof collection."
+    }
+  ],
+  "exact_new_scope": "For each diffuse source family, bounded limsup of b_N,L at one fixed L is equivalent to bounded limsup of r^3 m_r^2/chi_r and to ordered large-window b-smallness. Conditional decay is O(L^-1/2), uniformly over all nonnegative sources supported in Lambda_N. Equivalent also to tightness of the uncentered normalized plus source law at one fixed dilation, by its variance bound.",
+  "scope_exclusions": [
+    "No proof of boundedness of the boundary-to-bulk ratio in the actual critical model",
+    "No fixed-dilation full-sequence convergence of b to zero",
+    "No necessity of the plus criterion for actual colored capture or for the CFT target",
+    "No positive limiting fourth defect",
+    "No completion of O1, O2, O3, O4 or O5",
+    "No independent-agent or proof-assistant certification",
+    "No claim that a partial checkout passes the repository consistency checker"
+  ],
+  "verification": {
+    "proof": "work/boundary-window-boundedness-equivalence.md",
+    "checker": "checks/check_boundary_window_boundedness.py",
+    "report": "output/boundary-window-boundedness-checks.json",
+    "scope": "Exact finite Gibbs checks and rational scale algebra only. Infinite-volume and all-scale claims depend on the written proof and the cited primary theorem."
+  },
+  "source_alert": "CJN coupling monotonicity is not used. No new assertion concerning uniqueness on random doubled domains is made."
+}
