@@ -1,8 +1,181 @@
 # 当前状态
 
-更新：2026-10-06，续批。**原始联合问题尚未解决。** 完整题面见 [input/problem.md](../input/problem.md)。已完成的主线包括任意固定 \(0<\kappa<1/3\) 的统一桥界与相对一步界、实际向量接触白噪声、Boolean Ward 交换、任意已有切线的矩与归一化预算，以及正支撑源移动和完整根簇比较。本次进一步证明排根远源组件幂界及外部读数表示，并核清反射路线的精确正性、均匀有限反例和配对补偿缺口。完整推导、原始文献阅读范围和交叉复核均已保存。相邻源的局部／外部协方差以及特殊共形方向的抵消仍未得到所需控制。
+更新：2026-10-06，续批。**原始联合问题尚未解决。** 完整题面见 [input/problem.md](../input/problem.md)。已完成的主线包括任意固定 \(0<\kappa<1/3\) 的统一桥界与相对一步界、实际向量接触白噪声、Boolean Ward 交换、任意已有切线的矩与归一化预算，以及正支撑源移动和完整根簇比较。本次从合法的目标内增源比较证明精确运输符号，关闭此前单桥问题，并通过 ghost 与有限重复标记处理得到任意非负场、所有端点奇偶的 singleton–product 协方差界。同批保留此前根连接补偿和六阶副本分离证书；它们的有限适用边界与新证明相容。完整多桥反射、相邻源的局部／外部协方差以及特殊共形方向的抵消仍未得到所需控制。
 
-## 本次续批：反射正性成立，配对权重仍需补偿
+## 本次主结论：精确运输、三项非负余项与非负场推广
+
+对任意有限零场铁磁图、奇数长度端点列表 \(P=(p_1,\ldots,p_k)\)，定义
+
+\[
+f_x=\langle\sigma_x\sigma_P\rangle,\qquad
+S_x=\sum_iG_{xp_i}\langle\sigma_{P\setminus i}\rangle,\qquad
+D(x;P)=S_x-f_x.
+\]
+
+[完整证明](../work/exact-singleton-product-transport.md)给出
+
+\[
+\boxed{D(u;P)\ge G_{uw}D(w;P).}
+\tag{ET1}
+\]
+
+允许所有有限非负耦合、重复端点和根端点重合。不同端点的正耦合情形先用原生随机流证明，退化图由纯自旋连续性处理；每枚重复端点接一枚独立有限 pendant 自旋，相关函数和全部配对项恰同乘 \(\tanh(L)^k\)，因此无须无限耦合识别即可推广。固定标记后作自由盒穷尽，使 (ET1) 成为指定实际三维临界自由态中的不等式。
+
+令 \(Q_x=\mu_0\otimes\mu_{xP}\)、\(K_x=|P\cap C_x|\)、\(\Omega_x=E_{Q_x}K_x\)。不同端点几何中 \(D(x;P)=f_x(\Omega_x-1)\)。取
+
+\[
+\widetilde Q_w=\mu_{wP}\otimes\mu_{uw},\qquad
+M_u^{w,P}=|P\cap C_u|\mathbf1_{\{w\notin C_u\}}.
+\]
+
+增入的源对 \(\{u,w\}\) 包含于连接目标。对避开目标的端点组件 \(C_p=S\)，另一份电流的内部源可非空；完整内外分区因子恰好抵消，两个记录概率之比为 \(G_{uw}(G\setminus S)/G_{uw}(G)\le1\)。这个比较覆盖共享源 \(w\)，并与直接核查的 DLQ §3.2 Lemma 3.3 的假设一致。于是
+
+\[
+\Gamma_p=
+\sum_{\substack{S\ni p\\S\cap\{u,w\}=\varnothing}}
+Q_w(C_p=S)\left[1-\frac{G_{uw}(G\setminus S)}{G_{uw}(G)}\right]\ge0,
+\qquad
+\widetilde\Omega_w-\Omega_w=E_{Q_w}M_u^{w,P}+\sum_p\Gamma_p.
+\]
+
+在保留总电流函数的 switching 中，\((0,uP)\) 变为 \((uw,wP)\)，再交换两色；完整归一化给出 \(f_uE_{Q_u}[F\mathbf1_{\{u\leftrightarrow w\}}]=G_{uw}f_wE_{\widetilde Q_w}F\)。由此得到三项均非负的精确恒等式
+
+\[
+\boxed{
+\begin{aligned}
+D(u;P)-G_{uw}D(w;P)
+={}&f_uE_{Q_u}[(K_u-1)\mathbf1_{\{u\not\leftrightarrow w\}}]\\
+&+G_{uw}f_wE_{Q_w}M_u^{w,P}
++G_{uw}f_w\sum_p\Gamma_p.
+\end{aligned}
+}
+\tag{ET2}
+\]
+
+这里没有使用尚未解决的一般远源根连接源序。增广总电流法则也恰是 \(Q_u\) 在 \(u\leftrightarrow w\) 下的条件总法则；临界原生余项的解释可经已审固定源组件极限处理，纯自旋结论本身不依赖额外增广组件有限性。
+
+### 任意非负场与所有端点奇偶
+
+引入 ghost \(w\)、令 \(J_{wx}=h_x\ge0\) 后，固定 \(\sigma_w=+1\) 恰产生原场模型。奇数列表的上界余量正是 (ET1)；偶数列表增加一枚 ghost 端点，其新增项因 \(G_{uw}-G_{uw}G_{ww}=0\) 消失。因此对任意有限列表（含空列表、重复与根重合）均证明
+
+\[
+\boxed{
+0\le\operatorname{Cov}_h(\sigma_u,\sigma_P)
+\le\sum_i C_h(u,p_i)\langle\sigma_{P\setminus i}\rangle_h.
+}
+\tag{ET3}
+\]
+
+两端点时即 GHS；三端点时得到 \(\kappa_{4,h}(u,a,b,c)\le-\sum_pm_p\kappa_{3,h}(u,P\setminus p)\)。所需系数一现已成立。对于任意单条 matching 桥，额外因子 \(t\in[0,1]\) 可由 \(D_u-tG_{uw}D_w=(1-t)D_u+t(D_u-G_{uw}D_w)\ge0\) 处理。
+
+### 已保留的剩余条件
+
+完整 matching 镜面的加权配对差 \(\mathcal W=D(u;P)-D(\theta u;P)\) 尚未证明非负。[精确镜面残差](../work/matching-reflection-induction-residual.md)逐项给出新增桥后 \((1+t g_b)^2\mathcal W(t)=A+tB+t^2C\) 的系数，以及非负区间所需的端点／内部极小值条件。已有归纳只给 \(A\ge0\)。等价两针公式为
+
+\[
+\langle\sigma_P\rangle_{+u,-\theta u}
+\stackrel{?}{\le}
+\sum_p\langle\sigma_p\rangle_{+u,-\theta u}
+\langle\sigma_{P\setminus p}\rangle.
+\tag{ET4?}
+\]
+
+条件场含有正负符号，末项仍是未条件化偶矩；(ET3) 没有直接覆盖这两点。root 已独立逐式核对该残差稿。
+
+同样，令 \(a_x=D_x/S_x\)、\(\lambda=S_w/S_u=1+O(m^{-\kappa})\)、\(g=G_{uw}\)，双向 (ET1) 只给 \(g a_u\le\lambda a_w\le g^{-1}a_u\)。固定近邻的 \(g<1\) 留下固定宽度，尚不产生所需空间模。精确余项另给
+
+\[
+\Omega_w-\Omega_u=\frac{\operatorname{Cov}_{Q_u}(K_u-1,\mathbf1_{\{u\leftrightarrow w\}})}{G_{uw}f_w/f_u}
+-(\widetilde\Omega_w-\Omega_w).
+\tag{ET5}
+\]
+
+连接事件即便端点相邻也不是单边 cylinder。外部重数替代的误差已有幂界；剩余协方差仍需额外控制。原始 O1–O5 均保持未解。
+
+新[单图有理数检查](exact-singleton-product-transport-checks.json)完整求和 243 个单流和 3,125 个双流压缩状态，核对 1,024 个源分区乘积、四个非空内源组件记录与 (ET2) 全部三项。直接自旋／ghost 核查共 350 项，包括 170 个偶数和 180 个奇数列表实例。单次独立重放成功、报告逐字节一致；[独立审读](../work/review-exact-singleton-product-transport.md)完整核查正文、代码与结果。一般定理依赖上述有限证明，不由枚举外推。不主张文献优先权。
+
+## 同批中间结果：根连接误差与正场副本证书
+
+以下冻结稿保留精确运输证明之前的研究阶段。其单桥未解状态由 (ET1)–(ET3) 更新；有效误差界、条件源序反例和有限副本锥分离证书仍原样保留。
+
+### 全奇数端点的系数一补偿
+
+令 \(P\) 为奇数端点集、\(|P|=k\)，\(u,w\notin P\) 且互异，\(A=\{u\}\cup P\)、\(f_x=g_{\{x\}\cup P}\)、\(h_p=g_{P\setminus p}\)，并定义
+
+\[
+D(x;P)=\sum_{p\in P}G_{xp}h_p-f_x\ge0.
+\]
+
+在 \(Q_A=\mu_\varnothing\otimes\mu_A\) 的总电流中，记 \(K_u=|P\cap C_u|\)，\(M_w=|P\cap C_w|\mathbf1_{\{u\notin C_w\}}\)。\(K_u\) 为至少一的奇数，\(M_w\) 为零或至少二的偶数。[新根连接证明](../work/rooted-connection-source-order.md)给出
+
+\[
+\boxed{
+D(u;P)-G_{uw}D(w;P)
+\ge f_u E_{Q_A}[(K_u-1)\mathbf1_{\{u\not\leftrightarrow w,\ M_w=0\}}]
+-f_uQ_A(M_w>0).
+}
+\tag{RC1}
+\]
+
+关键步骤是先保留根组件求和的正余项，再在同一个全源电流法则下合并误差。在 \(M_w>0\) 上，两个重数恰好相减为 \((K_u-1)-K_u=-1\)。因此负误差的系数对全部奇数 \(k\) 都是一。三端点时 \(D=-U_4\)，这正是上一批单桥符号问题的可控误差版本。
+
+这里使用的源比较本身也有完整证明。对 \(B=P\setminus p\)，加入源 \(B\) 可提高 \(w\) 命中扩大目标 \(\{u,p\}\cup B\) 的概率。删去一个避开所有源的 \(w\)-组件 \(S\)，两种记录权重之比精确为 \(g_B(G\setminus S)/g_B(G)\le1\)。因此
+
+\[
+Q^{up,B}(u\leftrightarrow w)
+\ge Q^{up,\varnothing}(u\leftrightarrow w)
+-Q^{up,B}(w\leftrightarrow B,\ u\not\leftrightarrow w).
+\tag{RC2}
+\]
+
+乘上 \(G_{up}h_p\) 后应用 switching，再对 \(p\) 求和，最后一项恰为 \(f_uE[K_u\mathbf1_{\{M_w>0\}}]\)。原始 DLQ Lemma 3.3 的加入源位置条件已按原文核对；本推导通过扩大目标保留了实际额外事件。
+
+将 (RC1) 与已证排根命中界合并，所有分母消去，得到有限图上的
+
+\[
+D(u;P)-G_{uw}D(w;P)
+\ge-\sum_{\{s,t\}\subset P}G_{ws}G_{wt}g_{A\setminus\{s,t\}}.
+\tag{RC3}
+\]
+
+先固定端点，再作自由盒穷尽，即得到指定实际临界自由态中的同一不等式。若每个 \(p\in P\) 都距 \(w\) 至少 \(m\)，已有统一桥界进一步给出
+
+\[
+D(u;P)-G_{uw}D(w;P)
+\ge-C_\kappa\binom{k}{2}f_um^{-\kappa},
+\qquad 0<\kappa<1/3.
+\]
+
+这一过程不需要任意三电流并集的组件有限性。保留原生误差事件的解释时，只使用已审的固定源双电流组件有限性。这里的临界速率属于体态；没有无证明地转移到自由半空间或全部镜面配对边。
+
+同一批还证明树图上的完整源支撑耦合，并排除一个具体条件化捷径：在带一条根边的 \(K_{2,3}\) 例子中，冻结第一份电流后的两种命中概率为 \(1/4\) 与 \(1/2\)；只固定三色总电流时，十三个合法着色分别给出十次与六次命中。一般未条件化源序和完整三色总电流比较仍未解决。五个五点图的精确检查核对了 150 个源比较、归一化身份和三端点的补偿余项；单次独立重放逐字节一致，全奇数 \(k\) 的结论来自点态证明。见[结果](rooted-connection-source-order-checks.json)与[独立复核](../work/review-rooted-connection-source-order.md)。
+
+### 六阶副本身份与有限锥分离
+
+[新正场札记](../work/positive-field-singleton-response.md)保留所需正场不等式与零场辅助点图的精确等价：
+
+\[
+\sum_{p\in\{a,b,c\}}C_h(u,p)\langle\sigma_{\{a,b,c\}\setminus p}\rangle_h
+-\operatorname{Cov}_h(\sigma_u,\sigma_a\sigma_b\sigma_c)
+=D_4(u,a,b,c)-G_{uv}D_4(v,a,b,c).
+\]
+
+任意有限非负场都可通过辅助点 \(v\) 的非负耦合实现。四份原始自旋作 Hadamard 变换后的十六种单点取值，给出完整、可自行核验的 Ellis–Monroe 符号证明；非均匀非负场及重复标记均显式处理。原始论文的出版信息、全文转录和显示式位置已记录，本轮未取得原版 PDF；采用的精确符号结论由札记内独立证明支撑。
+
+设 \(A=(u,a,b,c)\) 是四个标记槽，\(D=D_4(u,a,b,c)\)、\(d_i=G_{iv}D_4(v,A\setminus i)\)、\(S=\sum_i d_i\)。单点场倾斜给出 \(\kappa_{6,0}(u,a,b,c,v,v)=2S\)，继而严格推得
+
+\[
+\left\langle X_u^0X_a^1X_b^2X_c^3(X_v^{r(i)})^2\right\rangle
+=-\frac D4+\frac{S-4d_i}{8}\le0.
+\]
+
+这给出 \(2D\ge S-4d_i\)，尚不能推出 \(D\ge d_u\)。对六个固定槽的全部 1,024 个许可副本指派，正文进一步列出十四个形式矩单项式上的 25 个不同符号多项式。六项支撑的整数线性泛函在每个生成元上非负，对目标 \(D-d_u\) 却取值 \(-4\)。正文内嵌代码与全部表项经单次独立有理数重放吻合；[交叉复核](../work/review-positive-field-singleton-response.md)另有无需运行代码的完整解析计数证明。该证书精确排除所列生成元的非负线性组合，不排除更大的副本族、额外几何信息或实际矩约束的非线性证明，也没有给出实际 Ising 反例。
+
+札记还定向核对 peer 提交 \(7bbe933f4e1fa24d2923d70c6992c4f2c60e5644\) 的两份 DSS／Loewner 材料，重建两辅助点 Schur 补证明 \(H\ge|h|\Rightarrow C_h\succeq C_H\)。已更早采用的 signed-Hessian 半正定性保持原 pro unit 归属。矩阵序本身仍未给出所需的指定非对角运输符号。
+
+上述中间结果有实际临界误差控制，也给出一条有限证明路线的精确边界。本批后续 (ET1) 已关闭精确单桥符号；完整反射配对补偿、共形生成元方向的消失，以及原题 O1–O5 继续保持未解。
+
+## 反射正性成立，配对权重仍需补偿
 
 令 \(u\) 与奇数远源集 \(P\) 位于镜面同侧，\(\theta u\) 为反射点。精确折叠并在条件 Ising 模型中应用配对界，证明
 \[
@@ -30,12 +203,12 @@ g_{uP}-g_{\theta uP}
 \]
 Lebowitz 的支持集 FKG 证明在保留 matching 耦合的 modular tilt 后仍成立，因此每项混合协方差非正；纯 \(\eta\) 累积量可能为正。现有符号不足以证明 (R3?) 的定量补偿。
 
-若只改变根跨面边，所有反射差恰乘以 \((1-t)/(1+tG^0_{u,\theta u})\)，其余偶矩随耦合增加。这证明可先消去根跨面边。若图仅有一条跨面桥，则三远源的候选精确化为 \(D_4(u,P)\ge tG_{uw}D_4(w,P)\)。桥位于四个标记点中任一点的特例已证明；未标记桥点仍待处理。令 \(t\uparrow1\) 后，所需正场条件式为
+若只改变根跨面边，所有反射差恰乘以 \((1-t)/(1+tG^0_{u,\theta u})\)，其余偶矩随耦合增加。这证明可先消去根跨面边。若图仅有一条跨面桥，则三远源的候选精确化为 \(D_4(u,P)\ge tG_{uw}D_4(w,P)\)。旧批先证明桥位于标记点的特例；本批 (ET1) 与 \(D\ge0\) 已覆盖任意桥点。令 \(t\uparrow1\) 后，原先所需、现已由 (ET3) 证明的正场条件式为
 \[
 U_{4,+}(u,a,b,c)\le-\sum_{p\in P}m_pU_{3,+}(u,q,r).
-\tag{R4?}
+\tag{R4}
 \]
-其中 \(m_p=\langle\sigma_p\rangle_+\)，加号表示在桥点固定为正自旋所得的有限非负场模型。已核查的复制变量混合协方差恒等式只给出右端补偿的 \(4/3\) 倍，尚未达到所需的 \(1\) 倍。Newman 的已读正场乘积协方差上界使用未中心化两点矩，也没有直接补足 (R4?)。
+其中 \(m_p=\langle\sigma_p\rangle_+\)，加号表示在桥点固定为正自旋所得的有限非负场模型。此前复制变量恒等式给出的 \(4/3\) 系数，以及 Newman 未中心化两点上界的适用范围，保留在旧文献审读中；本次随机流机制独立取得了 (R4) 的系数 \(1\)。这一步没有将完整多桥的 (R3?) 关闭。
 
 反射正性另给出完整分母预算下的法向高阶差分估计；额外两侧幂律／有界轴向尺度比才使其相对界成为 \(O(m^{-r})\)。plain unit 已有的更一般矩阵谱与切线正则性保持原归属。本批不据此宣称特殊共形响应为零。见[完整证明](../work/reflected-multipoint-response.md)、[文献与单桥审读](../work/reflected-ursell-literature-audit.md)及[交叉复核](../work/review-reflected-multipoint-response.md)；精确检查包含 \(59{,}049\) 个完整计数类别，单次重放输出逐字节一致。
 

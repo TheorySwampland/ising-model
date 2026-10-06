@@ -1,0 +1,537 @@
+{
+  "date": "2026-10-06",
+  "status": "unconditioned ordering unresolved; exact conditional counterweight",
+  "double_current_fixtures": [
+    {
+      "vertices": 5,
+      "edges": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          4,
+          0
+        ]
+      ],
+      "exp_j": [
+        "2",
+        "2",
+        "2",
+        "2",
+        "2"
+      ],
+      "compressed_double_configurations": 3125,
+      "comparisons": 30,
+      "failures": [],
+      "minimum_difference": "648/39995",
+      "minimum_witness": {
+        "pair": [
+          0,
+          2
+        ],
+        "even_sources": [
+          3,
+          4
+        ],
+        "target": 1,
+        "source_probability": "83/95",
+        "vacuum_probability": "361/421",
+        "difference": "648/39995"
+      },
+      "B_hit_switching": {
+        "root": 0,
+        "ports": [
+          1,
+          2,
+          3
+        ],
+        "observation": 4,
+        "paired_error_masses": {
+          "3": 518400,
+          "5": 0,
+          "9": 0
+        },
+        "all_source_K_times_nonroot_hit_mass": 518400,
+        "all_source_nonroot_hit_mass": 518400,
+        "all_source_K_minus_1_times_root_avoids_mass": 1036800,
+        "normalizer_Z0_squared": 11343424,
+        "exact_mass_identity": true,
+        "pinned_covariance_left": "30600/177241",
+        "pinned_pair_sum_right": "26652600/74618461",
+        "K_weighted_error": "8100/177241",
+        "nonroot_hit_error": "8100/177241",
+        "retained_positive_residual": "16200/177241",
+        "compensated_transport_lower_bound": "8100/177241",
+        "compensated_transport_check": true
+      },
+      "name": "cycle5"
+    },
+    {
+      "vertices": 5,
+      "edges": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          4,
+          0
+        ],
+        [
+          0,
+          2
+        ]
+      ],
+      "exp_j": [
+        "2",
+        "2",
+        "2",
+        "2",
+        "2",
+        "2"
+      ],
+      "compressed_double_configurations": 15625,
+      "comparisons": 30,
+      "failures": [],
+      "minimum_difference": "216/29051",
+      "minimum_witness": {
+        "pair": [
+          0,
+          3
+        ],
+        "even_sources": [
+          1,
+          2
+        ],
+        "target": 4,
+        "source_probability": "169/209",
+        "vacuum_probability": "1225/1529",
+        "difference": "216/29051"
+      },
+      "B_hit_switching": {
+        "root": 0,
+        "ports": [
+          1,
+          2,
+          3
+        ],
+        "observation": 4,
+        "paired_error_masses": {
+          "3": 8294400,
+          "5": 0,
+          "9": 0
+        },
+        "all_source_K_times_nonroot_hit_mass": 8294400,
+        "all_source_nonroot_hit_mass": 8294400,
+        "all_source_K_minus_1_times_root_avoids_mass": 110592000,
+        "normalizer_Z0_squared": 494617600,
+        "exact_mass_identity": true,
+        "pinned_covariance_left": "3060/19321",
+        "pinned_pair_sum_right": "1541628/2685619",
+        "K_weighted_error": "324/19321",
+        "nonroot_hit_error": "324/19321",
+        "retained_positive_residual": "4320/19321",
+        "compensated_transport_lower_bound": "3996/19321",
+        "compensated_transport_check": true
+      },
+      "name": "cycle5_chord"
+    },
+    {
+      "vertices": 5,
+      "edges": [
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          0,
+          4
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          4
+        ]
+      ],
+      "exp_j": [
+        "2",
+        "2",
+        "2",
+        "2",
+        "2",
+        "2"
+      ],
+      "compressed_double_configurations": 15625,
+      "comparisons": 30,
+      "failures": [],
+      "minimum_difference": "12288/601307",
+      "minimum_witness": {
+        "pair": [
+          0,
+          1
+        ],
+        "even_sources": [
+          2,
+          3
+        ],
+        "target": 4,
+        "source_probability": "6713/8313",
+        "vacuum_probability": "83521/106113",
+        "difference": "12288/601307"
+      },
+      "B_hit_switching": {
+        "root": 0,
+        "ports": [
+          1,
+          2,
+          3
+        ],
+        "observation": 4,
+        "paired_error_masses": {
+          "3": 0,
+          "5": 8294400,
+          "9": 8294400
+        },
+        "all_source_K_times_nonroot_hit_mass": 16588800,
+        "all_source_nonroot_hit_mass": 16588800,
+        "all_source_K_minus_1_times_root_avoids_mass": 103680000,
+        "normalizer_Z0_squared": 470890000,
+        "exact_mass_identity": true,
+        "pinned_covariance_left": "9792/47089",
+        "pinned_pair_sum_right": "127325376/255457825",
+        "K_weighted_error": "41472/1177225",
+        "nonroot_hit_error": "41472/1177225",
+        "retained_positive_residual": "10368/47089",
+        "compensated_transport_lower_bound": "31104/168175",
+        "compensated_transport_check": true
+      },
+      "name": "bipartite_2_3"
+    },
+    {
+      "vertices": 5,
+      "edges": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          0
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          3,
+          4
+        ]
+      ],
+      "exp_j": [
+        "2",
+        "2",
+        "2",
+        "2",
+        "2",
+        "2"
+      ],
+      "compressed_double_configurations": 15625,
+      "comparisons": 30,
+      "failures": [],
+      "minimum_difference": "216/29051",
+      "minimum_witness": {
+        "pair": [
+          0,
+          2
+        ],
+        "even_sources": [
+          3,
+          4
+        ],
+        "target": 1,
+        "source_probability": "169/209",
+        "vacuum_probability": "1225/1529",
+        "difference": "216/29051"
+      },
+      "B_hit_switching": {
+        "root": 0,
+        "ports": [
+          1,
+          2,
+          3
+        ],
+        "observation": 4,
+        "paired_error_masses": {
+          "3": 55296000,
+          "5": 0,
+          "9": 8294400
+        },
+        "all_source_K_times_nonroot_hit_mass": 63590400,
+        "all_source_nonroot_hit_mass": 63590400,
+        "all_source_K_minus_1_times_root_avoids_mass": 103680000,
+        "normalizer_Z0_squared": 494617600,
+        "exact_mass_identity": true,
+        "pinned_covariance_left": "5661/19321",
+        "pinned_pair_sum_right": "1577277/2685619",
+        "K_weighted_error": "2484/19321",
+        "nonroot_hit_error": "2484/19321",
+        "retained_positive_residual": "4050/19321",
+        "compensated_transport_lower_bound": "1566/19321",
+        "compensated_transport_check": true
+      },
+      "name": "house"
+    },
+    {
+      "vertices": 5,
+      "edges": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          0
+        ],
+        [
+          4,
+          0
+        ],
+        [
+          4,
+          1
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          4,
+          3
+        ]
+      ],
+      "exp_j": [
+        "2",
+        "2",
+        "2",
+        "2",
+        "2",
+        "2",
+        "2",
+        "2"
+      ],
+      "compressed_double_configurations": 390625,
+      "comparisons": 30,
+      "failures": [],
+      "minimum_difference": "11/2225",
+      "minimum_witness": {
+        "pair": [
+          0,
+          2
+        ],
+        "even_sources": [
+          1,
+          4
+        ],
+        "target": 3,
+        "source_probability": "212/225",
+        "vacuum_probability": "18769/20025",
+        "difference": "11/2225"
+      },
+      "B_hit_switching": {
+        "root": 0,
+        "ports": [
+          1,
+          2,
+          3
+        ],
+        "observation": 4,
+        "paired_error_masses": {
+          "3": 14155776000,
+          "5": 0,
+          "9": 14155776000
+        },
+        "all_source_K_times_nonroot_hit_mass": 28311552000,
+        "all_source_nonroot_hit_mass": 28311552000,
+        "all_source_K_minus_1_times_root_avoids_mass": 26542080000,
+        "normalizer_Z0_squared": 1297776640000,
+        "exact_mass_identity": true,
+        "pinned_covariance_left": "7497/198025",
+        "pinned_pair_sum_right": "1377603/17624225",
+        "K_weighted_error": "864/39605",
+        "nonroot_hit_error": "864/39605",
+        "retained_positive_residual": "162/7921",
+        "compensated_transport_lower_bound": "-54/39605",
+        "compensated_transport_check": true
+      },
+      "name": "wheel"
+    }
+  ],
+  "conditional_counterweight": {
+    "edges": [
+      [
+        2,
+        3
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        0,
+        3
+      ],
+      [
+        0,
+        4
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        1,
+        3
+      ],
+      [
+        1,
+        4
+      ]
+    ],
+    "sources": [
+      [
+        2,
+        3
+      ],
+      [
+        0,
+        1
+      ],
+      []
+    ],
+    "target": 4,
+    "all_total_occupations": 1,
+    "frozen_first_current_edges": [
+      0
+    ],
+    "restricted_counts_total_source_vacuum": [
+      4,
+      1,
+      2
+    ],
+    "restricted_probability_difference": "-1/4",
+    "unrestricted_counts_total_source_vacuum": [
+      13,
+      10,
+      6
+    ],
+    "unrestricted_probability_difference": "4/13",
+    "scope": "the conditional ordering fails; this is not a counterexample to the unconditioned source ordering"
+  },
+  "simple_total_fibers": {
+    "total_simple_graphs": 64,
+    "admissible_graphs": 58,
+    "admissible_colorings": 352,
+    "negative_fibers": [],
+    "scope": "all five-vertex simple total graphs, no parallel copies or higher source sets"
+  },
+  "record_checks": {
+    "cycle5": {
+      "edges": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          4,
+          0
+        ]
+      ],
+      "all_exp_j": 2,
+      "pair": [
+        0,
+        1
+      ],
+      "added_sources": [
+        3,
+        4
+      ],
+      "root_cluster": [
+        0,
+        1,
+        2
+      ],
+      "vacuum_probability": "900/7999",
+      "source_probability": "36/361",
+      "ratio": "421/475"
+    },
+    "cycle4_full_support": {
+      "all_exp_j": 2,
+      "vacuum_probability": "41/353",
+      "opposite_pair_source_probability": "1/25"
+    }
+  }
+}
