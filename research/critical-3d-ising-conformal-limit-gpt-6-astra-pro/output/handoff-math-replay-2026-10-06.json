@@ -1,0 +1,176 @@
+{
+  "scope": "Nine recoverable local suites only; not a fresh audit of all published research.",
+  "runs": [
+    {
+      "script": "checks/check_all_source_cube_transfer.py",
+      "results": [
+        {
+          "run": 1,
+          "returncode": 0,
+          "seconds": 4.725,
+          "report_json_equal": true,
+          "stdout_sha256": "10446293882cded941f311d2755756abe69a6aaf7e9b93a3752b9c0c4896b112"
+        },
+        {
+          "run": 2,
+          "returncode": 0,
+          "seconds": 4.62,
+          "report_json_equal": true,
+          "stdout_sha256": "10446293882cded941f311d2755756abe69a6aaf7e9b93a3752b9c0c4896b112"
+        }
+      ]
+    },
+    {
+      "script": "checks/check_edge_response_reduction.py",
+      "results": [
+        {
+          "run": 1,
+          "returncode": 0,
+          "seconds": 4.911,
+          "report_json_equal": true,
+          "stdout_sha256": "7bc0073cef876eaba2bebf284fb93a0e543a1770456d30301f8c7a9eaefec1d5"
+        },
+        {
+          "run": 2,
+          "returncode": 0,
+          "seconds": 4.506,
+          "report_json_equal": true,
+          "stdout_sha256": "7bc0073cef876eaba2bebf284fb93a0e543a1770456d30301f8c7a9eaefec1d5"
+        }
+      ]
+    },
+    {
+      "script": "checks/check_endpoint_first_fk.py",
+      "results": [
+        {
+          "run": 1,
+          "returncode": 0,
+          "seconds": 2.115,
+          "report_json_equal": true,
+          "stdout_sha256": "af7df41bfccb52e8a58eba188bf0930b3066864c34ad89672a3f5c4cbbeb412d"
+        },
+        {
+          "run": 2,
+          "returncode": 0,
+          "seconds": 1.27,
+          "report_json_equal": true,
+          "stdout_sha256": "af7df41bfccb52e8a58eba188bf0930b3066864c34ad89672a3f5c4cbbeb412d"
+        }
+      ]
+    },
+    {
+      "script": "checks/check_fixed_probe_normal_form.py",
+      "results": [
+        {
+          "run": 1,
+          "returncode": 0,
+          "seconds": 1.505,
+          "report_json_equal": true,
+          "stdout_sha256": "c1ae24cad49e2e687ecda7bf30007717b56e975732de1027278cbf63eb8c0c14"
+        },
+        {
+          "run": 2,
+          "returncode": 0,
+          "seconds": 1.38,
+          "report_json_equal": true,
+          "stdout_sha256": "c1ae24cad49e2e687ecda7bf30007717b56e975732de1027278cbf63eb8c0c14"
+        }
+      ]
+    },
+    {
+      "script": "checks/check_kernel_spin_realizability.py",
+      "results": [
+        {
+          "run": 1,
+          "returncode": 0,
+          "seconds": 0.791,
+          "report_json_equal": true,
+          "stdout_sha256": "15ff3fd0672a38db59b3577a9b37603d8b9daba5bd9e71912f7aa8408ee9e908"
+        },
+        {
+          "run": 2,
+          "returncode": 0,
+          "seconds": 0.848,
+          "report_json_equal": true,
+          "stdout_sha256": "15ff3fd0672a38db59b3577a9b37603d8b9daba5bd9e71912f7aa8408ee9e908"
+        }
+      ]
+    },
+    {
+      "script": "checks/check_multiterminal_contact_kernel.py",
+      "results": [
+        {
+          "run": 1,
+          "returncode": 0,
+          "seconds": 6.001,
+          "report_json_equal": true,
+          "stdout_sha256": "0ca9dd7a2274ecdebec80386e1117347a66881b56a855f83ea6c14bdcdda186d"
+        },
+        {
+          "run": 2,
+          "returncode": 0,
+          "seconds": 5.965,
+          "report_json_equal": true,
+          "stdout_sha256": "0ca9dd7a2274ecdebec80386e1117347a66881b56a855f83ea6c14bdcdda186d"
+        }
+      ]
+    },
+    {
+      "script": "checks/check_overlap_boundary_localization.py",
+      "results": [
+        {
+          "run": 1,
+          "returncode": 0,
+          "seconds": 1.812,
+          "report_json_equal": true,
+          "stdout_sha256": "78fdebe782c3e397ccabf9ebaebe49b8318772a221e7b2d26aa782852cdee972"
+        },
+        {
+          "run": 2,
+          "returncode": 0,
+          "seconds": 1.733,
+          "report_json_equal": true,
+          "stdout_sha256": "78fdebe782c3e397ccabf9ebaebe49b8318772a221e7b2d26aa782852cdee972"
+        }
+      ]
+    },
+    {
+      "script": "checks/check_preset_cycle_capture.py",
+      "results": [
+        {
+          "run": 1,
+          "returncode": 0,
+          "seconds": 2.734,
+          "report_json_equal": true,
+          "stdout_sha256": "0c00f9b3d5f80f7b899b260744edf3405c1e28cb4a1f55f05857db0ba105b014"
+        },
+        {
+          "run": 2,
+          "returncode": 0,
+          "seconds": 3.09,
+          "report_json_equal": true,
+          "stdout_sha256": "0c00f9b3d5f80f7b899b260744edf3405c1e28cb4a1f55f05857db0ba105b014"
+        }
+      ]
+    },
+    {
+      "script": "checks/check_terminal_edge_response.py",
+      "results": [
+        {
+          "run": 1,
+          "returncode": 0,
+          "seconds": 2.558,
+          "report_json_equal": true,
+          "stdout_sha256": "d5d2cdfff7f5a1e2d53d59b04b4bc3d9ca531f0e65c349963907227d43f52622"
+        },
+        {
+          "run": 2,
+          "returncode": 0,
+          "seconds": 1.802,
+          "report_json_equal": true,
+          "stdout_sha256": "d5d2cdfff7f5a1e2d53d59b04b4bc3d9ca531f0e65c349963907227d43f52622"
+        }
+      ]
+    }
+  ]
+}
