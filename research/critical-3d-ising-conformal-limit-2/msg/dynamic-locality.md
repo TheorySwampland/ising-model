@@ -352,4 +352,6 @@ Accordingly, its leading equal-time divergence in (13) is an explicitly identifi
 
 ## Review scope
 
+The subsequent [local block-correction theorem](dynamic-block-corrector.md), with [independent review](dynamic-block-review.md), resolves a further part of the integration question under the same upper power envelope with \(p>1\). Growing local corrections make the natural rescaled energy vanish. At that acceleration, every fixed finite vector of smooth spin smears is frozen uniformly in time, while its update martingale and negative integrated drift converge jointly to the same Brownian motion. This is a dynamical cancellation result; it supplies no static Gaussian exclusion.
+
 The positive covariance-sum argument was derived independently by a subagent, including the density-seven selection, all eighteen finite-energy sites, the factor \(112\), and the weighted covariance identity. A separate review of the complete note is recorded in [the audit](dynamic-locality-review.md). The proof uses finite Gibbs conditioning and elementary inequalities; no numerical simulation is evidence for the infinite-volume or scaling statements. The target's full static convergence, non-Gaussianity, and Möbius covariance remain unresolved.

@@ -374,4 +374,6 @@ For \(1<p<3/2\), the inherited occupation theorem and the same positive-source e
 
 ## Review
 
+The subsequent [native slab-growth theorem](current-local-growth.md), checked in [its independent review](current-local-growth-review.md), rules out only linear occupied mass in a prescribed separating slab under the original cross-source law for \(5/4<p\le3/2\). Its superlinear lower scale holds with probability tending to one but remains \(o(N^{3-p})\), including a logarithmic loss at the endpoint. It therefore does not contradict the zero limiting normalized mass in (27).
+
 The deterministic logarithmic estimate and weighted second moment received independent audits, including diagonal terms and arbitrarily large outer boxes. The negative likelihood tilt and the random-deletion Hölder exponent received a separate independent audit. The [fresh complete review](current-observation-review.md) passed equations (1)--(27), including how the estimates compose, the actual likelihood denominator, source domination, and the full-slab limit. The research lead also completed an independent full read. Unweighted chi-square convergence is proved at sufficiently small strength; the occupation-weighted correction vanishes at every fixed strength. These audits retain the Gaussian branch as a hypothesis and do not supply the missing microscopic screening estimate.
