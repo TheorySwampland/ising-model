@@ -224,6 +224,8 @@ Consequently any established fixed-strength Gaussian-branch limit for these expl
 
 The channel comparison removes the need to extend an erasure Gaussian-limit theorem before using a pinning comparator for the slab route. It does not establish (14). Removing the actual signed pinning fields in (9) can discard the screening mechanism; the free deleted graph is only an upper comparator and may be too crude at this dilute density. No equivalence with uniform microscopic saturation, no fixed-density deletion assertion, and no moment bound under an amplified defect-plane coupling is claimed.
 
+The later [posterior disagreement analysis](posterior-disagreement-obstruction.md), with [independent review](posterior-disagreement-review.md), retains the Bayesian normalization in a two-replica FK representation. Its native two-pin example excludes replacing the posterior shape by the original overlap law conditioned to avoid pins, or by a simply ferromagnetically locked doubled-spin model. Those failures do not affect the coordinate comparison proved here and do not establish (14).
+
 The analytic estimates in (16) are stated for \(1<p<2\). For the specified nearest-neighbor model, the separate inherited pure-power obstruction recorded in [scale-conformal.md](scale-conformal.md) already requires \(p\le3/2\). Thus the surviving endpoint \(p=3/2\), rather than admission of larger pure-power exponents for this model, is the relevant extension beyond the older strict bulk Hilbert–Schmidt range.
 
 The exact coordinate comparison, deleted-domain consequence, and inherited same-strength error application passed [independent review](slab-channel-review.md). That review separately checked the reused finite channel proof and all three slab power-counting rates.
