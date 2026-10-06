@@ -212,7 +212,7 @@ Here `G_H^2|_D` denotes the entrywise square matrix, which is positive semidefin
 \tag{10}
 \]
 
-The last step is Cauchy–Schwarz, `A_D^odd>=L_D^2/|D|`. If the numerator vanishes the lower bound is read as zero. Every native intersection supplies physical union meeting, so (10) is also a lower bound for the original normalized fourth defect
+The last step is Cauchy–Schwarz, `A_D^odd>=L_D^2/|D|`. If D is empty or the numerator vanishes, the lower bound is read as zero. Every native intersection supplies physical union meeting, so (10) is also a lower bound for the original normalized fourth defect
 
 \[
 \delta_w=\frac{3V_H^2-\mathbb E_HM_w^4}{2V_H^2}.
@@ -245,7 +245,7 @@ The total-mass condition obtained from (10) is sufficient but is not intrinsic t
  \frac{(\sum_u h_u)^2}{\sum_{u,v}h_uG_H(u,v)^2h_v}.
 \]
 
-Suppose on S that `q_u>=kappa a` and `F_u^2/V_H<=A a`, for some positive a, kappa and A. Nonnegative matrix entries and (11) give
+Set `Cap_{G^2}(empty)=0`. Suppose on S that `q_u>=kappa a` and `F_u^2/V_H<=A a`, for some positive a, kappa and A. Nonnegative matrix entries and (11) give
 
 \[
 \boxed{

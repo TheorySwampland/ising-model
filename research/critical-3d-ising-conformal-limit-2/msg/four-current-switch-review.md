@@ -21,6 +21,8 @@ The cut parity constraints determine the possibilities independently on every ba
 
 In particular, the three total fiber cardinalities are unequal. No two-color equal-fiber assertion is used or available here. Summing the event counts gives exactly the ratio claimed in equations (7) and (9) of the reviewed note.
 
+The subsequently added cyclic-support remark also checks: the two new degree-two vertices force all three unit triangle links to share one color, giving a factor four, and attachment at a single articulation vertex cannot change either meeting event.
+
 For a split into four currents, the number of link colorings is \(\prod_e m_e!/\prod_jn_j(e)!\). Multiplication by \(\mathsf w(m)\) therefore recovers \(\prod_j\mathsf w(n_j)\) exactly. With uniform coupling, the four single leaf edges and the \(L\) doubled backbone edges give \(\mathsf w(m)=2^{-L}K^{2L+4}\), so the unnormalized three-channel masses stated after equation (8) are correct. Positive nonuniform couplings change only this common factor.
 
 ## Source and quantifier check
