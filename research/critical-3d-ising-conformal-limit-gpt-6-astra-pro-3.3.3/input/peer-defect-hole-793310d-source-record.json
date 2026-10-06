@@ -1,0 +1,119 @@
+{
+  "commit": "793310d7556692020d73b4e213248670c40b4a03",
+  "unit": "critical-3d-ising-conformal-limit-gpt-6-astra-pro",
+  "read_only": true,
+  "files": [
+    {
+      "path": "work/defect-controlled-native-hole-neutrality.md",
+      "claimed_sha256": "c29c3ae453a3835b79ffa05534990d4e06a3c53859332406ceb3b1c22fe69b7a"
+    },
+    {
+      "path": "work/review-defect-controlled-hole-neutrality.md",
+      "claimed_sha256": "390b3e775f2ab23251d7f79754b1b185d486494b49117264f1b11be0410e4499"
+    },
+    {
+      "path": "input/sources/defect-controlled-native-hole-neutrality.json"
+    },
+    {
+      "path": "work/native-component-finite-volume-localization.md"
+    }
+  ],
+  "peer_source_record": {
+    "unit": "Ising 3.3.1",
+    "research_date": "2026-10-06",
+    "baseline": "b6d21a724f0bf2c9db25dc9572aa3fd277228979",
+    "original_obligations": [
+      "O3"
+    ],
+    "scope": "Original physical mixed fourth defect bounds the full-record mixed/free TV and joint record/exterior source-neutrality error on the actual native random perforated domain, after correct source averaging. No positive critical fourth-defect bound.",
+    "read_only_inputs": [
+      {
+        "path": "../critical-3d-ising-conformal-limit-2/msg/native-boundary-interaction.md",
+        "commit": "b6d21a724f0bf2c9db25dc9572aa3fd277228979",
+        "blob_sha": "abb2b65b76609acd100e414979d61a598b31ae87",
+        "location": "Finite physical experiment; Source transfer on nonmeeting, equations (3),(6)-(12)",
+        "used": "Complete proof of the finite nonmeeting source transfer, including V_D/V and independent even crossing counts; same-domain augmented visit bounds. The new proof extends raw source weights to w and v and allows unequal couplings.",
+        "not_used": "Conditional two-sided-power estimates, the exponent r(p), or any independent review label as certification."
+      },
+      {
+        "path": "work/mixed-buffer-exterior-neutrality.md",
+        "commit": "b6d21a724f0bf2c9db25dc9572aa3fd277228979",
+        "blob_sha": "25ce4b0216899dcaabdc3d807202f68ac3aff20c",
+        "location": "Finite full-component sandwich and TV; source disintegration; full marked-current critical passage",
+        "used": "Finite inside-record domination and exact mixed/DD TV, plus count-resolved selected critical current construction. The finite formulas are rederived.",
+        "not_used": "The deterministic-buffer O(1/L) inequality is not inserted into the adjacent-hole geometry."
+      },
+      {
+        "path": "work/restricted-component-boundary-sources.md",
+        "commit": "44ede652ad0b77ad47d76d41ecaf456f6768f88a",
+        "blob_sha": "dee52a26d628db9ff8588be1e3a83752014780c8",
+        "location": "Sections 1-5",
+        "used": "Induced exterior-source mixture, disjoint-sector TV and contact inclusion. Reconstructed for a sourced first mixed current.",
+        "not_used": "No sourceless free-exterior replacement is assumed."
+      },
+      {
+        "path": "work/native-component-finite-volume-localization.md",
+        "commit": "b9f89a746ec93a45897366370e86a1d2cbf63a2c",
+        "blob_sha": "7884d5518d30a644b4882b25fff05251cf61dc5a",
+        "location": "Sections 2-4, especially the unnormalized full-current reflected screen and original-source variance lower bound",
+        "used": "Finiteness and full-record limits of fixed-source critical marked components; source variance comparison for fixed smooth shapes.",
+        "not_used": "No source exponent, plus one-arm bound, or non-Gaussianity conclusion."
+      }
+    ],
+    "primary_inputs": [
+      {
+        "authors": "Michael Aizenman and Hugo Duminil-Copin",
+        "title": "Marginal triviality of the scaling limits of critical 4D Ising and phi4 models",
+        "arxiv": "1912.07973v4",
+        "url": "https://arxiv.org/html/1912.07973v4",
+        "locations": [
+          "Section 3.1-3.2: finite switching and fixed-source free-current conventions",
+          "Proposition A.3, (A.10)-(A.11): same-domain one-/two-visit bounds",
+          "Theorem 5.6, (5.24): sliding infrared comparison for d>2 and beta<=beta_c"
+        ],
+        "used": "Finite dimension-independent switching and same-domain visit statements; the d>2 lattice input behind the retained full-component screen and the fixed-shape source variance ratio.",
+        "excluded": [
+          "No d=4 Gaussian limit theorem",
+          "No d=4 mixing theorem",
+          "No literal quantitative upper-moment import (6.44)",
+          "No source-subadditivity on an arbitrary restricted mixed component"
+        ]
+      },
+      {
+        "authors": "Michael Aizenman, Hugo Duminil-Copin and Vladas Sidoravicius",
+        "title": "Random Currents and Continuity of Ising Model’s Spontaneous Magnetization",
+        "arxiv": "1311.1937v3",
+        "url": "https://arxiv.org/html/1311.1937v3",
+        "locations": [
+          "Theorem 1.2",
+          "Corollaries 1.4-1.5",
+          "Appendix B"
+        ],
+        "used": "Critical continuity and uniqueness for the actual nearest-neighbor cubic model in the retained local spin/current passage.",
+        "excluded": "No uniqueness of all Gibbs states on a random perforated domain and no one-arm rate."
+      }
+    ],
+    "proof": "work/defect-controlled-native-hole-neutrality.md",
+    "review": "work/review-defect-controlled-hole-neutrality.md",
+    "checker": "checks/check_defect_controlled_hole_neutrality.py",
+    "report": "output/defect-controlled-hole-neutrality-checks.json",
+    "verification": "Written derivation, self-review and independent exact finite oracles; no independent-agent or formal certification.",
+    "maintenance": "Full checkout unavailable; no full repository consistency run or central generated-view regeneration.",
+    "excluded_conclusions": [
+      "No positive actual critical fourth defect",
+      "No arbitrary-root sourceless mixed triangle",
+      "No general H/H augmented-to-native collision modulus",
+      "No unbounded-observable estimate from TV alone",
+      "No successive random deletions without a new budget",
+      "No pure-power normalization, unique full field limit or conformal covariance"
+    ],
+    "local_sha256": {
+      "work/defect-controlled-native-hole-neutrality.md": "c29c3ae453a3835b79ffa05534990d4e06a3c53859332406ceb3b1c22fe69b7a",
+      "work/review-defect-controlled-hole-neutrality.md": "390b3e775f2ab23251d7f79754b1b185d486494b49117264f1b11be0410e4499",
+      "checks/check_defect_controlled_hole_neutrality.py": "44a765d846599cca5ad663df4f6f37945be4004c7eb6a2b0f4c494638cd32dc6",
+      "output/defect-controlled-hole-neutrality-checks.json": "908731831015b6784688d745903ff33c09fe6f78d28b118833c0f5398dbabfbd"
+    }
+  },
+  "audit": "peer-defect-hole-793310d-review.md",
+  "scope": "Read-only proof audit. No peer file copied over its original location; no remote mutation."
+}

@@ -1,131 +1,267 @@
 # 当前状态
 
-更新：2026-10-06。**原始联合问题尚未解决。** 完整题面见 [input/problem.md](../input/problem.md)。本 unit 已形成两组可检查的进展：实际格点中的源路径/删域响应，以及局域极向量和接触项的控制范围。有限恒等式、条件极限和未证的共形抵消在下文分开列出。
+更新：2026-10-06。**原始联合问题尚未解决。** 完整题面见 [input/problem.md](../input/problem.md)。本次从实际三维临界最近邻模型得到统一远源桥概率界、完整局部电流分布比较，以及固定窗口源响应的零阶消失；同时完成四阶缺陷的正压缩结构和固定奇场的导数归一化分类。下文保留各项假设和未解关口。
 
-## 1. 当前最具体的共形关口
+## 1. 实际临界模型中的统一远源估计
 
-固定另一对源 \(B=\{s,t\}\)，在同一个参考双电流分布 \(\mathbb P^{\varnothing,B}\) 下令 \(C_s\) 为源簇。对第一对源 \(A\) 定义
-
+以下均为零场、单位最近邻耦合、临界逆温、自由盒穷尽所得的三维状态。记
 \[
-h_A(C)=\mathbf1_{\{C\cap A=\varnothing\}}\frac{g_A(G\setminus C)}{g_A(G)}\in[0,1].
+G(x-y)=\langle\sigma_x\sigma_y\rangle,\qquad
+Q_B=\mathbb P^{\varnothing,B},\quad B=\{s,t\},
 \]
-
-这里 \(g_A\) 是有限铁磁图上的自旋两点函数，\(p_A\) 是 \((A,B)\) 双电流中的跨源对连接概率。已证明精确身份
-
+并令 \(C_s\) 为两份电流并集中的源簇。已证明
 \[
-1-p_A=\mathbb E^{\varnothing,B}h_A(C_s),\qquad
-p_{A'}-p_A=\mathbb E^{\varnothing,B}[h_A(C_s)-h_{A'}(C_s)].
+\boxed{
+Q_B(z\in C_s)
+=\frac{G(z-s)G(z-t)}{G(s-t)}
+\le C\min\{\|z-s\|_\infty,\|z-t\|_\infty\}^{-1/191}.
+}
+\tag{1}
 \]
+所有点互异；常数只依赖固定模型。两枚远源的距离可以任意不相称，也不要求它们彼此分离到同一尺度。指数 \(1/191\) 是证明给出的保守正值，不是临界指数的预测。
 
-在明确的分离两点/四点极限、Riesz 两点函数和相似协变假设下，分离四点共形协变等价于：对每个固定 \(s,t\) 的许可 Möbius 变换 \(M\)，
+证明先用轴向正谱产生的对数凸性，结合
+\[
+c k^{-2}\le f(k):=G(ke_1)\le C k^{-1}
+\]
+和 MMS 比较，处理距离可比的三点。距离相差很大时，重建已存在的加性梯度界
+\[
+|G(x\pm e_i)-G(x)|
+\le\frac{16}{\|x\|_\infty}f(\lfloor\|x\|_\infty/4\rfloor).
+\]
+沿远端坐标路径求和后，乘上较近源的 \(G(s)\le C/\|s\|_\infty\)，恰好消除路径长度，再做一次谱插值得到 (1)。没有使用目标纯幂渐近、连续转动不变性或未经证明的相对梯度公式。
 
+### 完整局部电流分布，而不只是一个观测量
+
+对固定有限边集 \(D\)，有
+\[
+\boxed{
+\|\mathbb P^{st}|_D-\mathbb P^\varnothing|_D\|_{\rm TV}
+\le Q_B(C_s\cap V(D)\ne\varnothing)
+\le\sum_{z\in V(D)}\frac{G(z-s)G(z-t)}{G(s-t)}.
+}
+\tag{2}
+\]
+这里总变差采用事件差的上确界。证明在 \(Q_B\) 下只交换 \(C_s\) 之外的两份电流：该交换保留联合分布；交换后的第二电流与原第一电流在簇外逐边相同。因此两枚源远离固定 \(D\) 时，完整局部有源电流分布以 (1) 给出的界趋近无源分布。这一步不使用 Panis 的定性混合定理。
+
+同一交换还能比较完整的单电流根簇记录。若 \(\mathcal R_S\) 保留所有与有限根集 \(S\) 相交的连通簇及其整数电流，则
+\[
+\|\mathcal L_{\mathbb P^{st}}(\mathcal R_S)
+-\mathcal L_{\mathbb P^\varnothing}(\mathcal R_S)\|_{\rm TV}
+\le Q_B(C_s\cap S\ne\varnothing)
+\le\sum_{z\in S}\frac{G(z-s)G(z-t)}{G(s-t)}.
+\]
+在源簇避开根集的事件上，根簇无法跨过两份参考电流都为零的边界，故整个记录一致，误差与记录延伸到多远无关。对于半径 \(r\) 的整个观察球，首入边界还给出 \(Cr^2(m-r)^{-1/191}\) 的局部总变差界；例如 \(r=o(m^{1/382})\) 时趋零。完整配置仍因源奇偶性不同而互相奇异；另加一份独立电流也可能穿过该边界，所以根簇结论不直接耦合原题的四源并集事件。见[证明及跨环应用](../work/panis-annulus-rate-audit.md)与[独立复核](../work/review-panis-annulus-rate-audit.md)。
+
+利用已存在的有界奇偶插入，还得到固定局域偶自旋观测量 \(F\) 的
+\[
+\frac{\langle F\sigma_s\sigma_t\rangle}{G(s-t)}
+-\langle F\rangle\longrightarrow0,
+\]
+带依赖 \(F\) 的同类幂界。固定有限局域键扰动对远端两点函数的相对影响也趋零。这里的支撑和扰动强度必须固定；没有给出增长区域或宏观度量扰动的统一预算。
+
+完整证明、原始文献位置和固定簇先取极限的步骤见 [annealed-domain-mixing.md](../work/annealed-domain-mixing.md)。两份独立核查为 [局部响应复核](../work/review-annealed-local-response.md)和[统一桥界复核](../work/review-uniform-bridge-escape.md)。
+
+### 相对一步正则性与有界取整
+
+同一组正谱、上下界和加性梯度输入进一步给出
+\[
+\left|\frac{G(x\pm e_i)}{G(x)}-1\right|
+\le C\|x\|_\infty^{-1/47}.
+\]
+在 \(\|h\|_1\le\|x\|_\infty/2\) 时沿路径求和，得到对数比不超过 \(C\|h\|_1\|x\|_\infty^{-1/47}\)。因此有明确预算的微观平移保持两点函数比值。上述四源定理也证明：四个相互远离的端点分别作有界格点取整时，归一化连接通道的差一致趋零。它不构造通道极限、不保证任意次线性取整，也不提供尺度加倍界。完整证明与复核见 [microscopic-rounding-stability.md](../work/microscopic-rounding-stability.md)和[独立审查](../work/review-microscopic-rounding-stability.md)。
+
+## 2. 先平均删域，再应用混合：局部四源响应已经趋零
+
+在同一参考分布 \(Q_B\) 下，对第一对源 \(A=\{u,r\}\) 定义
+\[
+h_A(C)=\mathbf1_{\{C\cap A=\varnothing\}}
+\frac{g_A(G\setminus C)}{g_A(G)}\in[0,1],
+\qquad
+p_{ur;st}=-\frac{U_4(u,r,s,t)}{2G(u-r)G(s-t)}.
+\]
+此前的精确身份为 \(1-p_A=\mathbb E_{Q_B}h_A(C_s)\)。本次证明：若 \(u,v\in W\)、\(s,t\notin W\)，则
+\[
+\boxed{
+|p_{ur;st}-p_{vr;st}|
+\le\varepsilon_W(ur,vr)
++Q_B(C_s\cap W\ne\varnothing),
+}
+\tag{3}
+\]
+其中 \(\varepsilon_W\) 只比较第一电流在非完全位于 \(W\) 内的边上的分布。远处伙伴 \(r\) 不必属于 \(W\)。在 \(ur\) 源电流中 \(u,r\) 已连通，所以参考源簇避开含 \(u\) 的窗口时自动排除 \(r\)。这一点使源配置与真正可用的混合定理吻合。
+
+先固定内窗及 \(\epsilon>0\)，再取 Panis 定理提供的外尺度 \(N\)，令 \(W=\Lambda_{N+1}\)。当 \(r,s,t\notin\Lambda_L\) 时，(1) 与第一入界给出
+\[
+|p_{ur;st}-p_{vr;st}|
+\le\epsilon+C|\partial_{\rm in}W|(L-N-1)^{-1/191}.
+\tag{4}
+\]
+先令 \(L\to\infty\)，再令 \(\epsilon\downarrow0\)，得到对固定内窗所有源移动的一致零阶连续性。此处没有分母 \(\mathbb P^\varnothing(F_C)^{-1}\)，也没有把第二份双远源电流强行纳入 Panis 的一近一远源假设。
+
+对于固定最近邻边 \(e=\{u,v\}\)，令
+\[
+L_e=\frac{n_{1,e}}{\beta_c G(v-r)/G(u-r)},\qquad
+E=\{r\leftrightarrow s\}.
+\]
+精确阶乘运输式为
+\[
+\operatorname{Cov}^{ur,st}(L_e,\mathbf1_E)
+=p_{vr;st}-p_{ur;st}+R_e,\qquad
+0\le R_e\le\frac{G(u-s)G(u-t)}{G(s-t)}.
+\tag{5}
+\]
+因此这个特定全局连接事件的 occupation 协方差也趋零。无限体积应用经过条件奇偶 Poisson 指数矩、相邻源比的 GKS 界、柱函数身份及测度延拓核对。
+
+这些结论允许某个未指定、足够慢的增长内窗。对角尺度必须在实际远源逃逸速率和混合尺度选定后安排；它不是任意指定幂尺度上的统一结论。
+
+## 3. 真正未解的是特殊共形方向的带符号响应
+
+在明确的分离两点／四点全极限、单位 Riesz 两点核、连续性及相似协变假设下，分离四点共形协变可约化为：对每个固定 \(s,t\) 的许可 Möbius 变换 \(M\)，
 \[
 \lim_{a\downarrow0}\lim_{\Lambda\uparrow\mathbb Z^3}
-\mathbb E_{\Lambda}^{\varnothing,B_a}[h_{A_a}(C_s)-h_{(MA)_a}(C_s)]=0.
+\mathbb E_\Lambda^{\varnothing,B_a}
+[h_{A_a}(C_s)-h_{(MA)_a}(C_s)]=0.
 \tag{C}
 \]
+先在任意许可变换后复合相似变换，便可使另一对源回到原位。这一有限变换约化仍完整有效；**(C) 尚未证明**。全四点分布的对角延拓和更高阶协变仍有额外义务。
 
-任意许可变换可在后面复合一个相似变换，使另一对源回到原位，故这一固定源对约化完整覆盖分离四点问题。**(C) 仍未证明。** 它是有界、具体的等价目标，不是独立衰减结论；全四点分布的对角延拓与更高阶协变另有义务。完整推导与两份复核见 [bounded-domain-conformal-response.md](../work/bounded-domain-conformal-response.md)。
-
-## 2. 源路径中已可去除的项
-
-### 有限图的精确比较
-
-若第一电流源由 \(A\) 通过确定性路径移到 \(A'\)，用重复边数 \(k_e\) 定义下降阶乘倾斜
-
+新结果不能通过累加 \(O(a^{-1})\) 次微小移动直接推出 (C)。同样，逐步差为 \(o(1)\) 不控制除以 \(a\) 后的带符号表达式。对无量纲四点通道，所需无穷小抵消是
 \[
-L=\frac{Z_A}{Z_{A'}}\prod_e\frac{(n_e)_{k_e}}{J_e^{k_e}},\qquad\mathbb EL=1.
+\sum_{j=1}^4
+\bigl[2(b\cdot x_j)x_j-|x_j|^2b\bigr]\cdot\nabla_{x_j}p=0.
+\tag{6}
 \]
+一般的坐标方向可以有非零导数；把所有单步响应分别要求为 \(o(a)\) 会消除允许保留的形状依赖。
 
-已证明
+这里还需避免反向过度要求：**逐点 \(o(a)\) 并非弱 Ward 恒等式的逻辑必要条件。** 可以先做精确离散分部求和，将差分移到光滑测试函数上，并在没有逐点导数速率时取得分布导数极限。但这一步只识别响应，不能证明它为零；还需实际模型中的守恒或有符号抵消身份。
 
+[一阶关口审查](../work/first-order-conformal-gap.md)完整核对既有补偿偶极和源运输恒等式，并给出有界、光滑、置换／欧氏／相似不变的形状函数：其固定步长差都趋零，特殊共形导数却非零。它只排除从这些前提自动推出抵消的推理，不是 Ising 反例。[缓冲边界记录](../work/port-buffer-occupation-response.md)及[独立复核](../work/review-port-buffer-response.md)则把一般连接解码器的剩余项写成明确条件 occupation 响应；(5) 的特定零阶结论绕过了该一般模量，却未证明任意解码器的模量小。
+
+最后针对 Panis 混合证明的[跨环步骤核查](../work/panis-annulus-rate-audit.md)给出更具体的剩余输入。若 \(v_0(n,m)\) 是无源单电流从内边界到外边界的连接概率，且两源均在尺度 \(m\) 之外，则有源跨环概率与它的差不超过 \(Cn^2(m-n)^{-1/191}\)。这一比较控制任意跨环连通簇，直接绕过随机主干删域；但 \(v_0(n,m)\) 的所需定量衰减尚未得到。固定环上的实际模型反例说明，无源簇贡献不能用远源命中误差替代。源变更的整个外部区域还包含共同远源的奇偶记录，不能将两种外部分布分别与无源分布比较后直接相减。
+
+## 4. 四阶缺陷具有正压缩结构，但交织关系仍待证明
+
+固定 \(B=\{s,t\}\)，定义矩阵
 \[
-p_{A'}-p_A=\operatorname{Cov}(L,\mathbf1_E)-R_\Gamma,
+D_B(u,v)=-\frac{U_4(u,v,s,t)}{2G(s-t)},\qquad
+K_B(u,v)=\mathbb E^{\varnothing,B}G_{G\setminus C_s}(u,v),
+\]
+删去端点时把协方差核延拓为零。包括所有重合指标在内，已证明
+\[
+K_B=G-D_B,\qquad
+0\preceq D_B\preceq G,\qquad 0\preceq K_B\preceq G.
+\tag{7}
+\]
+下界 \(D_B\succeq0\) 来自此前已有的 DSS 有符号外场 Hessian 论证；新增上界来自精确删域平均。它是平均后的矩阵序，不是每个确定性删域的矩阵序。
+
+有限图上
+\[
+T_B=G^{-1/2}D_BG^{-1/2}
+\]
+为正压缩，且固定两个源向量。因此
+\[
+G_{\cdot B}G_{BB}^{-1}G_{B\cdot}\preceq D_B\preceq G.
+\]
+所强制的有限维源投影在明确宏观两点假设下趋零，不能证明非高斯下界。
+
+在额外列明的 Riesz 两点、分离点全极限、连续性及统一源剖面界下，(7) 产生 Riesz 协方差 Hilbert 空间上的正压缩 \(\mathsf T_B\)。分离四点的有限共形协变等价于
+\[
+\mathsf T_{MB}=U_M\mathsf T_BU_M^{-1},
 \qquad
-0\le R_\Gamma\le\sum_{z\in\Gamma\setminus A'}\frac{G_{zs}G_{zt}}{G_{st}}.
+(U_Mf)(Mx)=\Omega_M(x)^{\Delta-3}f(x).
+\tag{8}
 \]
+这不是 OS Hilbert 空间构造。正性与范数界本身不推出 (8)，而且既有抽象四阶张量反例仍满足新增上界，不能据此恢复其缺失的非高斯强制下界。详见[完整证明](../work/paired-defect-contraction.md)与[复核](../work/review-paired-defect-contraction.md)。
 
-依据是删除连通分量的精确配分函数因子与 GKS，而非源条件电流的随机单调性。单边删除枢轴概率因此有更强的 \(J_e\coth J_e\,G_{us}G_{ut}/G_{st}\) 上界。
+## 5. 局域向量与导数接触：已证范围
 
-两组源路径同时移动时，新增连接还可经由无源簇桥接。完整上界除了各路径命中对方源簇的两项，还必须包含
+### 固定奇场的导数归一化分类
 
+对固定有限局域奇自旋多项式 \(V\)，按平移轨道写系数 \(c_{\mathcal O}(z)\)，并令
 \[
-\sum_{u\in\Gamma_1,v\in\Gamma_2}G_{uv}^2.
+d_{\mathcal O}=\sum_zc_{\mathcal O}(z),\qquad
+V_a(f)=c a^{2-\Delta}\sum_xf(ax)\tau_xV,\quad \tfrac12<\Delta<1.
 \]
-
-### 条件临界结论
-
-若宏观分离的两点函数满足所列上、下界 \(G\asymp a^{2\Delta}\)，且路径顶点数为 \(O(a^{-1})\)，则单路径几何增益为 \(O(a^{2\Delta-1})\)，两组分离路径总增益为 \(O(a^{2\Delta-1}+a^{4\Delta-2})\)。在 \(\Delta>1/2\) 时均消失。该两点输入尚未由本 unit 在实际模型中证明。所有全局事件的结论都采用先自由盒穷尽、再网格极限的有序 limsup，没有预设无限体积枢轴事件的独立收敛。
-
-详见 [current-endpoint-response.md](../work/current-endpoint-response.md)、[simultaneous-current-paths.md](../work/simultaneous-current-paths.md)和[复核](../work/review-current-paths.md)。旧 unit 的一边倾斜身份不作为新结果；新内容是误差界、整条路径、同时桥接和下述失败机制。
-
-## 3. 哪些抵消路线已被排除或收紧
-
-* **整体似然接近性不可用。** 对宏观移动 \(u\to v\) 的任何非负路径平均，倾斜密度均支撑在第一电流已命中 \(v\) 的事件上。其原概率不超过 \(q=G_{uv}G_{vr}/G_{ur}\)。故总变差至少 \(1-q\)，二阶矩至少 \(q^{-1}\)，相对熵至少 \(-\log q\)。在所列宏观两点界下 \(q=O(a^{2\Delta})\)。平均可以改变单条路径的指数代价，却不能消除这个共同终点限制。此结论不排除特定连接观测量的协方差消失，也不把宏观界误用于一步微小位移。
-* **曲线不相交不意味着删域响应小。** 对包含 \(A\) 的确定性曲线，随机参考簇命中概率可以趋零；若四点连接缺陷趋于 \(p_*>0\)，删域两点亏损在避开整条曲线的事件上仍保留 \(p_*\)。这是精确夹逼的条件推论，不是实际非高斯性的证明。
-* **现有绝对混合界缺少相对分母。** 对确定性删域 \(C\)，\(h_A(C)=\mathbb P^A(F_C)/\mathbb P^{\varnothing}(F_C)\)，其中 \(F_C\) 要求所有接触 \(C\) 的电流边为零。已证明分母不超过 \(\prod_{e\sim C}\operatorname{sech}J_e\)。参考簇连接宏观两源时，该上界为 \(e^{-c/a}\)。Panis 固定窗口定理给出绝对误差；直接相除不会得到所需相对控制。这不证明真实响应大，只说明该套用尚不成立。
-* **任意源运动的统一去相关过强。** 若对所有分离端点运动都要求倾斜与连接事件去相关，则 \(p\) 在配置空间恒定；结合其他配对的连接上界与远离的两源对极限，这个常数只能为零。所需估计必须保留一般形状/交比依赖，只消除共形方向的响应。
-
-因此当前最值得推进的是 (C) 的带符号平均，或足以推出它的相对删域响应估计。新的对称性、随机删域比较或可控的局域 Ward 融合仍需真正的临界模型输入。
-
-## 4. 局域向量路线的已证范围
-
-对随网格改变的任意有限双线性差分表示
-
+如果某个 \(d_{\mathcal O}\ne0\)，有限能与分离小块给出特征函数界
 \[
-V_a=\sum_j\gamma_{a,j}(I-\tau_{-t_{a,j}})(\sigma_{r_{a,j}}\sigma_{s_{a,j}}),\qquad L_a=\sum_j|\gamma_{a,j}|\,|t_{a,j}|_1,
+|\mathbb Ee^{itV_a(f)}|
+\le\exp[-c_f t^2a^{1-2\Delta}]\longrightarrow0
+\quad(t\ne0,\ f\ne0),
 \]
+故连标量子序列都不紧。这一分支不使用目标标度存在性。
 
-直接证明实际临界模型中的无条件不等式
-
+如果所有 \(d_{\mathcal O}=0\)，则 \(V\) 恰为固定局域平移散度。在额外假设 (B)——目标纯幂归一化的自旋场对一份固定正参考探针具有统一二阶矩界——下，精确分部求和先吸收逆网格，再使用已存在的固定奇场投影，得到
 \[
-\operatorname{Var}\!\left(a\sum_x f(ax)\tau_xV_a\right)\le C_f aL_a^2B_{\lceil R/a\rceil},\qquad B_N=\sum_{|x|_\infty\le N}G(x)^2.
+V_a(f)+\sum_jM_j\Phi_a(\partial_jf)\longrightarrow0
 \]
+于所有有限 \(L^p\)，并有强 \(\mathcal S'\) 误差控制。系数 \(M_j\) 是轨道一阶矩与旧自旋投影幅度的内在组合；立方极向量情形为 \(M_{ij}=\kappa\delta_{ij}\)。结论只分类固定原始局域观测量，不包括随网格变化或另作接触减除的所有 OS 算符。参见[证明](../work/fixed-odd-derivative-matching.md)和[复核](../work/review-fixed-odd-derivative-matching.md)。
 
-支撑的位置、直径与项数均可增长；预算通过 \(L_a\) 进入，Schwartz 版本也已证明。MMS 还给出
+### 此前双线性与四自旋结果仍然保留
 
+对系数和支撑均可随网格改变的有限双线性差分
 \[
-B_N=o(N)\iff\chi_N=o(N^2)\iff NG(Ne_1)\to0.
+V_a=\sum_j\gamma_{a,j}(I-\tau_{-t_{a,j}})
+(\sigma_{r_{a,j}}\sigma_{s_{a,j}}),\qquad
+L_a=\sum_j|\gamma_{a,j}|\,|t_{a,j}|_1,
 \]
-
-这些小量输入尚未建立。在假定严格幂上界且 \(1/2<\Delta<3/4\) 时，方差不超过 \(C_fL_a^2a^{4\Delta-2}\)；临界端点 \(\Delta=3/4\) 有 \(a\log(e/a)\) 界。\(\Delta>3/4\) 的上界会与实际临界泡图发散矛盾，不能作为实际模型可实现的分支。参见[证明](../work/running-bilinear-vector-bound.md)及[独立复核](../work/review-running-bilinear.md)。
-
-有限自旋多项式模平移散度的商中，偶自旋极向量的首个非零扇区含四个不同自旋。明确见证为
-
+已证明实际模型中
 \[
-V_i=\sigma_0(\sigma_{e_i}-\sigma_{-e_i})\prod_{j\ne i}(\sigma_{e_j}+\sigma_{-e_j}).
+\operatorname{Var}\!\left(a\sum_xf(ax)\tau_xV_a\right)
+\le C_faL_a^2B_{\lceil R/a\rceil},\qquad
+B_N=\sum_{\|x\|_\infty\le N}G(x)^2,
 \]
-
-其三个分量独立且不为散度。对应的带符号八自旋相关与假想维数二匹配系数说明，朴素光滑 Taylor 计数和普通分离点解析性不足以排除四次扇区。这不是实际维数二算符的构造，也不排除它可能是连续改进导数。参见 [virial-source-audit.md](../work/virial-source-audit.md)与[复核](../work/review-virial-sector.md)。
-
-## 5. 局域接触不能由积分消失替代
-
-令 \(b_i(x)=\sigma_x(\sigma_{x+e_i}-\sigma_{x-e_i})\)。即使其维数二积分在所列泡图条件下趋零，仍有样本逐点身份
-
+不需支撑直径预算。MMS 给出的
 \[
-c a^{2-\Delta}\sum_x f(ax)\sigma_xb_i(x)=2\Phi_a(D^-_{a,i}f).
+B_N=o(N)\iff\chi_N=o(N^2)\iff NG(Ne_1)\to0
 \]
+仍未建立。严格幂上界的 \(\Delta>3/4\) 分支与实际临界泡图发散冲突。完整条件速率和 Schwartz 版本见 [running-bilinear-vector-bound.md](../work/running-bilinear-vector-bound.md)。
 
-在明确的统一 Schwartz 二阶矩控制与场收敛假设下，它趋于 \(-2\Phi(\partial_i f)\)。同网格误差为 \(O(a^2)\) 的 \(L^2\) 估计；对未耦合极限只主张分布收敛。这个额外归一化的共位乘积可以保留导数接触。
+偶自旋极向量模平移散度的首个非零原始扇区含四个不同自旋。明确的四面体见证及其局限见 [virial-source-audit.md](../work/virial-source-audit.md)。它既没有构造实际维数二算符，也不能由光滑 Taylor 计数或普通分离点解析性排除。
 
-更直接地，\(E_i=\sigma_0\sigma_{e_i}\) 满足 \(E_i b_i=1-\sigma_{e_i}\sigma_{-e_i}\)，其平移商非零且均值严格正；平移散度子空间不是局域乘法下的理想。因此不能把积分向量的商当作共位算符乘积的代数。参见[完整计算](../work/contact-product-check.md)和[复核](../work/review-contact-product.md)。
+局域乘积仍必须单独处理：
+\[
+b_i=\sigma_0(\sigma_{e_i}-\sigma_{-e_i}),\qquad
+\sigma_0b_i=\sigma_{e_i}-\sigma_{-e_i}.
+\]
+后一式在导数归一化下给出 \(2\partial_i\Phi\)，而非零。平移散度子空间不是局域乘法理想，积分向量消失不能替代接触匹配。参见 [contact-product-check.md](../work/contact-product-check.md)。
 
-并行 3.3.2 的固定局域奇场投影经过固定提交、原文量词及证明核查后，补充了实际模型中的结论：对固定偶自旋、反演奇的 \(V_i\)，\(\sigma_0V_i\) 的领先标量自旋幅度为零。这是普通自旋方差归一化下的定性消失，仍不提供 \(a^{-1}\) 增强接触需要的速率。完整来源与适用范围见 [concurrent-unit-audit.md](../input/concurrent-unit-audit.md)。
+## 6. 已明确的失败边界
 
-## 6. 引用与验证
+- **非负路径平均的共同支撑限制。** 宏观源运输的密度要求原第一电流已经命中共同终点；在所列两点标度假设下，其总变差距离下界趋于一。此结论不排除特定连接观测量的带符号抵消。
+- **确定性曲线避开源簇不消除四点缺陷。** 在所列两点假设下，单路径和同时路径的几何增益确实消失；同时路径还必须保留无源簇桥接项 \(\sum_{\Gamma_1,\Gamma_2}G_{uv}^2\)。这不说明归一化删域两点亏损消失。
+- **直接相除的稀有删域分母仍有问题，但局部平均路线已绕开它。** 对固定洞 \(C\)，真空概率不超过 \(\prod_{e\sim C}\operatorname{sech}J_e\)。直接将绝对混合误差除以它依然无效；本次 (3) 在除法之前完成平均，给出不同且有效的局部比较。
+- **平均后的完整密度仍不全局一致有界。** 若 \(\mathcal K_B(n)=\sum_CQ_B(C_s=C)\mathbf1_{F_C}(n)/\delta_C\)，则 \(\mathbb E^\varnothing\mathcal K_B=1\)，且局部擦除耦合成立。然而在实际临界无限模型，
+  \[
+  \|\mathcal K_B\|_{L^\infty(\mathbb P^\varnothing)}
+  \ge\tfrac12\exp[(\log\cosh\beta_c)\|s-t\|_1].
+  \]
+  这里只主张本质上确界增长，没有由此推断有限 \(L^p\) 范数或全局总变差随距离增长。
+- **外部混合与源奇偶中和不控制所有边界连接记录。** 五顶点路径上的精确 occupation 反例仍成立。提取正源平均中的固定远端源对还可能损失其小概率；有符号平均或未标记边缘比较甚至不能直接条件化成该误差界。
 
-DTW 的非微扰离散化匹配、后续论文保留的假设，以及局域应力张量的构造义务均已分开核查。有限 switching/GKS/MMS 输入只在其正确模型与维数范围内使用，没有借用四维高斯平凡性来证明三维结论。源文献版本、公式和旧 unit blob 保存在各证明及[阅读记录](../input/repository-audit.md)中。
+这些边界以及 (1)–(8) 没有互相矛盾：本次移除了固定窗口平均比较中的一个障碍，保留宏观共形带符号响应的实际证明任务。
 
-三组精确检查通过：四面体的八个轨道和 48 个对称操作；单路径、重复边、闭路、路径平均与删域比值；最近邻八边形上的同时路径和严格正的纯无源桥接见证。电流计数按零/正偶/奇类别解析求和，不作 Poisson 截断；等式比较使用整数或有理数。结果见 [四面体](../checks/virial-tetrahedra.json)、[单路径](current-path-checks.json)、[同时路径](simultaneous-current-path-checks.json)。这些检查不证明任何未给出的临界尺度估计。
+## 7. 来源、复核与可重跑检查
 
-## 7. 原题义务与当前限制
+固定奇场的核心自旋投影明确归于 plain unit 已存在的有界奇偶插入证明；3.3.2 提供阶乘插入的另一份证明及额外结果。本次新增导数分类、统一桥界和删域比较均说明其直接依赖。DSS 四阶正切片同样保留既有来源，没有作为本 unit 的原创结果。
 
-| 义务 | 本 unit 状态 |
+ADC 的 switching、MMS、正谱与临界上下界逐项按版本核对；Panis 只按实际无限体积、固定内窗及指定源配置使用。没有引入有限体积统一混合、任意边界源混合或四维高斯结论。各证明及[仓库读取记录](../input/repository-audit.md)保存具体提交、blob、文献公式和未重建的依赖。
+
+两份新增精确检查已通过：
+
+- [配对缺陷](paired-defect-contraction-checks.json)：15 对源、360 个重合指标和 180 个分离指标；独立自旋枚举与电流枚举比对；缺陷、补核和源投影余项的有理数矩阵序；既有形式反例参数 \(2\le m\le50\)。
+- [退火删域](annealed-domain-checks.json)：远端伙伴在窗口之外的情况、完整删域比较、擦除与簇外交换耦合、局部总变差。明确反例显示仅用外部总变差会失败：\(|p-p'|\approx0.0976810>0.0559945\)，加上参考命中项后正确。
+
+此前[四面体代数](../checks/virial-tetrahedra.json)、[单路径](current-path-checks.json)和[同时路径](simultaneous-current-path-checks.json)三组精确结果保留。电流计数按零／正偶／奇类别解析求和，不作 Poisson 截断。有限检查验证相应恒等式，临界和共形结论由证明及明确假设决定。
+
+## 8. 原题义务
+
+| 义务 | 当前状态 |
 |---|---|
-| O1：固定常数、固定纯幂归一化与严格指数区间 | 未解决 |
-| O2：全序列随机分布极限及全部 Schwartz 混合矩 | 未解决 |
-| O3：同一指定极限的非高斯性 | 未解决 |
-| O4：指定最终场的全部 OS 公理 | 未解决 |
-| O5：全部阶数、全部许可 Möbius 变换的完整协变性 | 未解决 |
+| O1：固定常数、固定纯幂归一化及严格指数区间 | 未解决 |
+| O2：全序列随机分布极限与全部 Schwartz 混合矩 | 未解决 |
+| O3：同一个指定极限的非高斯性 | 未解决 |
+| O4：最终场的全部 OS 公理 | 未解决 |
+| O5：全部阶数、全部许可 Möbius 变换的完整协变 | 未解决 |
 
-当前限制是证明层面的：现有已核对输入不能给出 (C) 的共形专属带符号抵消，也没有给出所需纯幂全极限及非高斯下界。本批保留了可复用的不等式、精确接触项和失败边界；没有把条件机制记作原题已解。
+本批得到的统一临界估计、局部源响应和结构定理均是可继续使用的严格进展。现有输入尚未证明 (C) 或 (8) 的共形专属抵消，也未建立目标纯幂全极限和非高斯下界，因而不记作原题完成。

@@ -4,12 +4,29 @@
 
 ## 当前核心
 
-[有界删域共形响应](work/bounded-domain-conformal-response.md)把分离四点问题写成同一随机删域中两个归一化两点函数的带符号平均，并约化到固定另一对源的共形运动。该表达式有界，但其消失仍未证明。确定性路径的几何增益可以在所列两点假设下压低；路径重加权的整体接近性和现有绝对混合界不能补齐剩余抵消。
+[退火删域与源响应](work/annealed-domain-mixing.md)已从实际三维临界最近邻模型证明统一桥概率界
+
+\[
+\frac{G(z-s)G(z-t)}{G(s-t)}
+\le C\min\{\|z-s\|_\infty,\|z-t\|_\infty\}^{-1/191}.
+\]
+
+它不要求两枚远源的距离可比，也不预设目标临界指数。结合源簇外的电流交换，固定窗口内的远端双源电流分布在总变差中趋近无源分布；结合先平均、后混合的删域恒等式，固定窗口内移动一枚源对归一化四点连接通道的影响趋零，相应的单边 occupation 全局协方差也趋零。
+
+[完整根簇记录的加强](work/panis-annulus-rate-audit.md)把同一耦合扩展到固定根集所见的整个单电流连通簇，误差不依赖所观察簇的空间延伸。它直接改写了混合证明中的跨环比较，同时明确留下无源跨环概率的未定量衰减。
+
+这些结论尚未消除宏观特殊共形响应。[有界删域表达式](work/bounded-domain-conformal-response.md)仍给出明确的带符号目标；[一阶关口审查](work/first-order-conformal-gap.md)区分逐点速率与弱 Ward 恒等式所需的额外抵消。另一份[配对缺陷证明](work/paired-defect-contraction.md)把四阶累积量写成正压缩算子，并在明确极限假设下将分离四点协变写成有限 Möbius 变换的算子交织关系。该交织关系仍未证明。
 
 ## 证明与复核
 
 | 主题 | 完整推导 | 独立复核 |
 |---|---|---|
+| 退火删域、统一桥逃逸、远源局部分布与单边零阶响应 | [annealed-domain-mixing.md](work/annealed-domain-mixing.md) | [review-annealed-local-response.md](work/review-annealed-local-response.md)、[review-uniform-bridge-escape.md](work/review-uniform-bridge-escape.md) |
+| 完整根簇记录的总变差比较及剩余跨环概率 | [panis-annulus-rate-audit.md](work/panis-annulus-rate-audit.md) | [review-panis-annulus-rate-audit.md](work/review-panis-annulus-rate-audit.md) |
+| 无条件相对一步界与有界取整稳定性 | [microscopic-rounding-stability.md](work/microscopic-rounding-stability.md) | [review-microscopic-rounding-stability.md](work/review-microscopic-rounding-stability.md) |
+| 缓冲边界连接记录、无界 occupation 截断及一阶缺口 | [port-buffer-occupation-response.md](work/port-buffer-occupation-response.md)、[first-order-conformal-gap.md](work/first-order-conformal-gap.md) | [review-port-buffer-response.md](work/review-port-buffer-response.md)、[review-first-order-conformal-gap.md](work/review-first-order-conformal-gap.md) |
+| 配对四阶缺陷的正压缩与条件共形算子表达 | [paired-defect-contraction.md](work/paired-defect-contraction.md) | [review-paired-defect-contraction.md](work/review-paired-defect-contraction.md) |
+| 固定奇场在导数归一化下的非紧性／匹配分类 | [fixed-odd-derivative-matching.md](work/fixed-odd-derivative-matching.md) | [review-fixed-odd-derivative-matching.md](work/review-fixed-odd-derivative-matching.md) |
 | 单条源路径、枢轴改进、路径平均的支撑障碍 | [current-endpoint-response.md](work/current-endpoint-response.md) | [review-current-paths.md](work/review-current-paths.md)、[review-bounded-domain-response.md](work/review-bounded-domain-response.md) |
 | 两组路径及无源簇桥接 | [simultaneous-current-paths.md](work/simultaneous-current-paths.md) | [review-current-paths.md](work/review-current-paths.md) |
 | 有界删域响应、有限共形约化及混合分母 | [bounded-domain-conformal-response.md](work/bounded-domain-conformal-response.md) | [review-bounded-domain-response.md](work/review-bounded-domain-response.md)、[review-bounded-domain-mixing.md](work/review-bounded-domain-mixing.md) |
@@ -19,6 +36,8 @@
 
 ## 来源与计算
 
-[仓库读取记录](input/repository-audit.md)、[旧路线逐项审查](input/prior-route-audit.md)和[并行局域奇场审查](input/concurrent-unit-audit.md)保留了确切提交、Git blob、假设和实际阅读范围。原始文献的版本与公式位置保存在各推导中。
+[仓库读取记录](input/repository-audit.md)、[旧路线逐项审查](input/prior-route-audit.md)、[并行局域奇场审查](input/concurrent-unit-audit.md)及[本次增量读取](input/concurrent-refresh-34b8d279.md)保留了确切提交、Git blob、假设和实际阅读范围。固定局域奇场的核心投影明确归于 plain unit 的旧证明；本 unit 不将复用结果重复记为新增。原始文献的版本与公式位置保存在各推导中。
 
-三份可重跑的整数/有理数检查位于 `code/`。结果为 [四面体代数](checks/virial-tetrahedra.json)、[单路径与删域比值](output/current-path-checks.json)及[同时路径与无源桥接](output/simultaneous-current-path-checks.json)。它们验证有限公式；没有把有限枚举解释为临界指数、非高斯性或共形极限的证明。
+随后对新并行提交的[源路径与局域投影](input/concurrent-refresh-793310d.md)、[原始缺陷控制随机孔洞](input/peer-defect-hole-793310d-review.md)也作了固定快照核查；各实验的源权重、条件化代价和继承假设保持明确。
+
+五份可重跑的整数／有理数检查位于 `code/`。本次新增 [退火删域与电流耦合](output/annealed-domain-checks.json)、[配对缺陷与矩阵序](output/paired-defect-contraction-checks.json)；此前结果为 [四面体代数](checks/virial-tetrahedra.json)、[单路径与删域比值](output/current-path-checks.json)及[同时路径与无源桥接](output/simultaneous-current-path-checks.json)。它们验证有限公式；临界无限体积估计另有证明，没有由有限枚举推断临界指数、非高斯性或共形极限。

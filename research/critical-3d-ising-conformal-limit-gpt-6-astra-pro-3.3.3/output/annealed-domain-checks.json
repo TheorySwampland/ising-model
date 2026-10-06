@@ -1,0 +1,490 @@
+{
+  "all_checks_exact": true,
+  "integer_current_counts_truncated": false,
+  "graph_vertices": 6,
+  "graph_edges": 7,
+  "window_checks": [
+    {
+      "window": [
+        0,
+        5
+      ],
+      "partner_outside_window": true,
+      "exact_truncated_identities": [
+        {
+          "exact": "51306857525000000/66012471622443197",
+          "decimal": 0.7772297607404913
+        },
+        {
+          "exact": "3326625708175000000/4547365974489719719",
+          "decimal": 0.7315500284861711
+        }
+      ],
+      "source_response": {
+        "exact": "145263700388312110080000000/1487123180196297779532568301",
+        "decimal": 0.09768101413706533
+      },
+      "exterior_total_variation": {
+        "exact": "16752007184337280000/43637047410837683803",
+        "decimal": 0.3838941490843571
+      },
+      "exterior_tv_alone_fails": false,
+      "reference_hit_probability": {
+        "exact": "897474651748776261639/6190171119143675378039",
+        "decimal": 0.14498381942516145
+      },
+      "boundary_union_bound": {
+        "exact": "1226937360101020305678/6190171119143675378039",
+        "decimal": 0.19820734136195417
+      }
+    },
+    {
+      "window": [
+        0,
+        1,
+        5
+      ],
+      "partner_outside_window": true,
+      "exact_truncated_identities": [
+        {
+          "exact": "51306857525000000/66012471622443197",
+          "decimal": 0.7772297607404913
+        },
+        {
+          "exact": "3326625708175000000/4547365974489719719",
+          "decimal": 0.7315500284861711
+        }
+      ],
+      "source_response": {
+        "exact": "145263700388312110080000000/1487123180196297779532568301",
+        "decimal": 0.09768101413706533
+      },
+      "exterior_total_variation": {
+        "exact": "31732936099200000/566714901439450439",
+        "decimal": 0.05599453273347612
+      },
+      "exterior_tv_alone_fails": true,
+      "reference_hit_probability": {
+        "exact": "415222606905917787/2817556267247917787",
+        "decimal": 0.14736976568403778
+      },
+      "boundary_union_bound": {
+        "exact": "585154866599043462/2817556267247917787",
+        "decimal": 0.20768169686655472
+      }
+    },
+    {
+      "window": [
+        0,
+        1,
+        2,
+        5
+      ],
+      "partner_outside_window": false,
+      "exact_truncated_identities": [
+        {
+          "exact": "51306857525000000/66012471622443197",
+          "decimal": 0.7772297607404913
+        },
+        {
+          "exact": "3326625708175000000/4547365974489719719",
+          "decimal": 0.7315500284861711
+        }
+      ],
+      "source_response": {
+        "exact": "145263700388312110080000000/1487123180196297779532568301",
+        "decimal": 0.09768101413706533
+      },
+      "exterior_total_variation": {
+        "exact": "31732936099200000/566714901439450439",
+        "decimal": 0.05599453273347612
+      },
+      "exterior_tv_alone_fails": true,
+      "reference_hit_probability": {
+        "exact": "6790025239847931231/36628231474222931231",
+        "decimal": 0.18537682455748383
+      },
+      "boundary_union_bound": {
+        "exact": "8624353073324568462/36628231474222931231",
+        "decimal": 0.23545644237270766
+      }
+    }
+  ],
+  "one_edge_factorial_response": {
+    "path": [
+      0,
+      5
+    ],
+    "exact_identity": true,
+    "gain": "0",
+    "gain_decimal": 0.0
+  },
+  "erasure_kernel": {
+    "exact_erasure_density_checked": true,
+    "source_kernel_expectations_checked": true,
+    "reference_cluster_sets": 12,
+    "maximum_density": {
+      "exact": "530930082552930928271/462152667372963840000",
+      "decimal": 1.1488196867301919
+    },
+    "global_total_variation": {
+      "exact": "632261864544129189639/6190171119143675378039",
+      "decimal": 0.10213964240645966
+    },
+    "local_projections": [
+      {
+        "selected_edges": [
+          [
+            0,
+            1
+          ]
+        ],
+        "projected_total_variation": {
+          "exact": "433808420777908587/36628231474222931231",
+          "decimal": 0.011843553546482326
+        },
+        "reference_hit_probability": {
+          "exact": "217613616084336987/2817556267247917787",
+          "decimal": 0.07723487854135873
+        }
+      },
+      {
+        "selected_edges": [
+          [
+            1,
+            2
+          ]
+        ],
+        "projected_total_variation": {
+          "exact": "203801365752409431/36628231474222931231",
+          "decimal": 0.005564051485691696
+        },
+        "reference_hit_probability": {
+          "exact": "3838604191271931231/36628231474222931231",
+          "decimal": 0.10479905899833968
+        }
+      },
+      {
+        "selected_edges": [
+          [
+            5,
+            0
+          ],
+          [
+            5,
+            1
+          ]
+        ],
+        "projected_total_variation": {
+          "exact": "155046066140881467639/6190171119143675378039",
+          "decimal": 0.025047137333794732
+        },
+        "reference_hit_probability": {
+          "exact": "415222606905917787/2817556267247917787",
+          "decimal": 0.14736976568403778
+        }
+      },
+      {
+        "selected_edges": [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            5,
+            0
+          ],
+          [
+            5,
+            1
+          ]
+        ],
+        "projected_total_variation": {
+          "exact": "6768123967072326771/213454176522195702691",
+          "decimal": 0.031707620236554865
+        },
+        "reference_hit_probability": {
+          "exact": "6790025239847931231/36628231474222931231",
+          "decimal": 0.18537682455748383
+        }
+      }
+    ]
+  },
+  "source_current_coupling": {
+    "joint_support_parity_pairs_checked": 12600,
+    "exchange_is_source_preserving_weight_preserving_involution": true,
+    "exact_marginals_checked": true,
+    "local_projections": [
+      {
+        "selected_edges": [
+          [
+            0,
+            1
+          ]
+        ],
+        "source_vacuum_total_variation": {
+          "exact": "546905448898200000/36628231474222931231",
+          "decimal": 0.01493125457840038
+        },
+        "coupling_status_disagreement": {
+          "exact": "205014650294316250944/6190171119143675378039",
+          "decimal": 0.033119383349563554
+        },
+        "reference_hit_probability": {
+          "exact": "217613616084336987/2817556267247917787",
+          "decimal": 0.07723487854135873
+        }
+      },
+      {
+        "selected_edges": [
+          [
+            1,
+            2
+          ]
+        ],
+        "source_vacuum_total_variation": {
+          "exact": "1491891312303000000/36628231474222931231",
+          "decimal": 0.04073064006251343
+        },
+        "coupling_status_disagreement": {
+          "exact": "60846050555605800/1263042464628376939",
+          "decimal": 0.048174192285378496
+        },
+        "reference_hit_probability": {
+          "exact": "3838604191271931231/36628231474222931231",
+          "decimal": 0.10479905899833968
+        }
+      },
+      {
+        "selected_edges": [
+          [
+            5,
+            0
+          ],
+          [
+            5,
+            1
+          ]
+        ],
+        "source_vacuum_total_variation": {
+          "exact": "1491891312303000000/36628231474222931231",
+          "decimal": 0.04073064006251343
+        },
+        "coupling_status_disagreement": {
+          "exact": "452423416648366113660/6190171119143675378039",
+          "decimal": 0.07308738449074613
+        },
+        "reference_hit_probability": {
+          "exact": "415222606905917787/2817556267247917787",
+          "decimal": 0.14736976568403778
+        }
+      },
+      {
+        "selected_edges": [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            5,
+            0
+          ],
+          [
+            5,
+            1
+          ]
+        ],
+        "source_vacuum_total_variation": {
+          "exact": "1491891312303000000/36628231474222931231",
+          "decimal": 0.04073064006251343
+        },
+        "coupling_status_disagreement": {
+          "exact": "471637130890801303764/6190171119143675378039",
+          "decimal": 0.07619129129277541
+        },
+        "reference_hit_probability": {
+          "exact": "6790025239847931231/36628231474222931231",
+          "decimal": 0.18537682455748383
+        }
+      }
+    ]
+  },
+  "even_parity_insertions": {
+    "exact_parity_toggle_and_spin_identity_checked": true,
+    "insertions": [
+      {
+        "selected_edges": [
+          [
+            0,
+            1
+          ]
+        ],
+        "inserted_even_source_set": [
+          0,
+          1
+        ],
+        "vacuum_expectation": {
+          "exact": "86015585425/181458364217",
+          "decimal": 0.4740238114465577
+        },
+        "remote_source_expectation": {
+          "exact": "17299009175/34113451567",
+          "decimal": 0.507102283127937
+        },
+        "absolute_normalized_spin_response": {
+          "exact": "15750876928268160000/476167009164898106003",
+          "decimal": 0.0330784716813793
+        },
+        "oscillation_times_local_tv": {
+          "exact": "15750876928268160000/476167009164898106003",
+          "decimal": 0.0330784716813793
+        },
+        "oscillation_times_reference_hit": {
+          "exact": "31336360716144526128/183141157371114656155",
+          "decimal": 0.17110496169162548
+        }
+      },
+      {
+        "selected_edges": [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            2
+          ]
+        ],
+        "inserted_even_source_set": [
+          0,
+          2
+        ],
+        "vacuum_expectation": {
+          "exact": "25181277583/181458364217",
+          "decimal": 0.13877165536930858
+        },
+        "remote_source_expectation": {
+          "exact": "10926607433/34113451567",
+          "decimal": 0.3203020196165071
+        },
+        "absolute_normalized_spin_response": {
+          "exact": "86438770616203084800/476167009164898106003",
+          "decimal": 0.18153036424719854
+        },
+        "oscillation_times_local_tv": {
+          "exact": "6138067113475200000/16419552040168900207",
+          "decimal": 0.37382670967265075
+        },
+        "oscillation_times_reference_hit": {
+          "exact": "624329429968502097264/574684321405911507245",
+          "decimal": 1.0863867461028665
+        }
+      },
+      {
+        "selected_edges": [
+          [
+            5,
+            0
+          ],
+          [
+            5,
+            1
+          ]
+        ],
+        "inserted_even_source_set": [
+          0,
+          1
+        ],
+        "vacuum_expectation": {
+          "exact": "86015585425/181458364217",
+          "decimal": 0.4740238114465577
+        },
+        "remote_source_expectation": {
+          "exact": "17299009175/34113451567",
+          "decimal": 0.507102283127937
+        },
+        "absolute_normalized_spin_response": {
+          "exact": "15750876928268160000/476167009164898106003",
+          "decimal": 0.0330784716813793
+        },
+        "oscillation_times_local_tv": {
+          "exact": "41953226944720612500/112410779351925547571",
+          "decimal": 0.373213558224494
+        },
+        "oscillation_times_reference_hit": {
+          "exact": "934112458002679714821/691758642165695677360",
+          "decimal": 1.3503444714159907
+        }
+      },
+      {
+        "selected_edges": [
+          [
+            0,
+            1
+          ],
+          [
+            5,
+            0
+          ],
+          [
+            5,
+            1
+          ]
+        ],
+        "inserted_even_source_set": [],
+        "vacuum_expectation": {
+          "exact": "1",
+          "decimal": 1.0
+        },
+        "remote_source_expectation": {
+          "exact": "1",
+          "decimal": 1.0
+        },
+        "absolute_normalized_spin_response": {
+          "exact": "0",
+          "decimal": 0.0
+        },
+        "oscillation_times_local_tv": {
+          "exact": "41535031161240677812500/42378863815675931434267",
+          "decimal": 0.9800883606010429
+        },
+        "oscillation_times_reference_hit": {
+          "exact": "184960218208562901689505/52158601619293454072944",
+          "decimal": 3.5461115226706186
+        }
+      }
+    ]
+  },
+  "finite_path_counterchecks": {
+    "path_length": 8,
+    "zero_current_probability": {
+      "exact": "6561/390625",
+      "decimal": 0.01679616
+    },
+    "maximum_and_second_moment_density": {
+      "exact": "390625/6561",
+      "decimal": 59.53741807651273
+    },
+    "global_total_variation": {
+      "exact": "384064/390625",
+      "decimal": 0.98320384
+    },
+    "magnetization_counterexample_radius": 4,
+    "rooted_ratio": {
+      "exact": "1",
+      "decimal": 1.0
+    },
+    "plus_boundary_magnetization": {
+      "exact": "17850625/408060673",
+      "decimal": 0.043745026612745895
+    }
+  }
+}
