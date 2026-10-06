@@ -1,10 +1,140 @@
 # 当前状态
 
-更新：2026-10-06，续批。**原始联合问题尚未解决。** 完整题面见 [input/problem.md](../input/problem.md)。最新续批把相邻根的外部源响应精确压缩为有限边界奇偶函数，得到实际 current IIC 的反向鞅与精确平方预算；同时证明近源组件尾的平方磁化率界，并保留自由域温度比较中的原生泡图大小。有限边界的绝对连续性已建立，增长窗口的一阶有符号配对仍缺定量控制。此前完整源分母的返回通量、局部源色 IIC、统一奇响应、单边 Poisson 法则与二次环带的 \(1/L\) 改进均保留。
+更新：2026-10-06，续批。**原始联合问题尚未解决。** 完整题面见 [input/problem.md](../input/problem.md)。最新续批将实际临界模型的完整内部源密度成本从面积指数改善到半径指数，并给出适用于任意外侧端口几何的显式上界；同时保留自由边界通量的精确微分算子、四点负余项和实际自由盒的谱区间。增长窗口的一阶有符号配对仍缺定量控制。此前边界反向鞅及平方预算、近源组件尾的平方磁化率界、完整源分母的返回通量、局部源色 IIC、统一奇响应、单边 Poisson 法则与二次环带的 \(1/L\) 改进均保留。
 
 此前的任意固定奇数远源外部总电流混合、相对多点根平移、完整标记划分稳定和逐方向归一化根协方差趋零均保留。相关有限图反例表明增广误差与精确两点匹配仍不足以代替实际空间混合；原生折叠权重在完整均匀立方盒上可按面积指数增长。完整多桥反射补偿、固定纯幂全标度极限和原题其余联合要求继续未解。既有统一桥界、向量接触白噪声、Boolean Ward 交换、切线矩预算、精确源运输和正场乘积响应均保留。
 
-## 最新边界机制：有限奇偶割集上的源密度
+## 最新局部密度：半径指数成本与完整内部法则
+
+[半径密度界](../work/radius-cost-local-source-density.md)取 \(u=0\)、\(W=\Lambda_R\)、\(R\ge1\)、\(t=\tanh\beta_c\)，并让 \(P\subset W^c\) 为任意固定奇数大小 \(k\) 的互异端口集。没有端口彼此分离、远离割集或直径有界的附加条件。删去且仅删去窗口内部边，记
+
+\[
+H=(\mathbb Z^3,\mathbb E\setminus E(W)),\qquad
+F_W=\exp\!\left(-\beta_c\sum_{f\in E(W)}\sigma_{f^-}\sigma_{f^+}\right),
+\qquad a_W=\langle F_W\rangle>0.
+\tag{RD1}
+\]
+
+全部穿界边留在 \(H\)。固定局部缺陷给 \(g_A^H=\langle F_W\sigma_A\rangle/a_W\)。用已有全格点奇响应泛函定义
+
+\[
+\lambda_H(U)=\frac{\ell(F_W\sigma_U)}{a_W}
+=\lim_{p\to\infty}\frac{g^H_{U\cup\{p\}}}{G(u,p)},
+\qquad c_H(v)=\lambda_H(\{v\}),
+\tag{RD2}
+\]
+
+此极限仅展开固定局部函数后使用全格点结论，没有在缺陷图上假定平移不变性或一个新 IIC 定理。对于奇数边界记录 \(T\)，两种律恰为
+
+\[
+q_W^P(T)=Z^W_{\{u\}\triangle T}a_W\frac{g_{P\cup T}^H}{g_{\{u\}\cup P}},
+\qquad
+\pi_W(T)=Z^W_{\{u\}\triangle T}a_W\lambda_H(T).
+\tag{RD3}
+\]
+
+归一化 \(a_W\) 分别保留，只在密度比中消去。
+
+### 一个有效边界源、外层路径与固定端口配对
+
+反向有源通量与单叶比较给
+
+\[
+1\le\sum_{\substack{v\in W,z\notin W\\v\sim z}}G(u,v)c_H(v).
+\tag{RD4}
+\]
+
+三维红外界及 \(O(R^2)\) 条割边推出 \(\max_v c_H(v)\ge c/R\)。任意两个边界顶点可由 \(H\) 中至多 \(26R\) 条边的路径相连，因此 GKS 给出
+
+\[
+\min_v c_H(v)\ge cR^{-1}t^{26R},\qquad
+\lambda_H(U)\ge cR^{-1}t^{13(|U|+1)R}>0
+\tag{RD5}
+\]
+
+对每个奇数边界子集 \(U\) 成立。若 \(U\subset T\)，还保留
+\(\lambda_H(T)\ge g^H_{T\setminus U}\lambda_H(U)\)。这使完整正质量和旁观源因子的抵消同时可见。
+
+根式 Gaussian 上界仅递归配掉 \(P\) 中的端口。每项有奇数 \(j\le k\) 条远近配对、\((k-j)/2\) 条远远配对和完整旁观因子 \(g^H_{T\setminus U}\)。全格点两点下界控制每条远近腿的根转移，GKS 的共享根奇偶则把全部远端权重吸收到同一 \(g_{\{u\}\cup P}\) 中。边界端点组合数至多 \(C_kR^{2j}\)，从而
+
+\[
+\boxed{
+L_P^W(T)=\frac{g_{P\cup T}^H}{g_{\{u\}\cup P}\lambda_H(T)}
+\le K_k(R):=C_kR^{4k+1}t^{-13(k+1)R}.
+}
+\tag{RD6}
+\]
+
+给定 \(T\)，内部完整 counts 在两种律下的条件核同为 \(\mu^W_{\{u\}\triangle T}\)。反过来，\(T=\{u\}\triangle\partial n_{\rm in}\) 可由内部 counts 恢复。因此 (RD6) 也是全部内部法则的精确 Radon–Nikodym 密度，且两种观察空间上的 TV 与 \(\chi^2\) 分别相等。
+
+令 \(\eta_k(R,m)\) 为所有 \(P\subset\Lambda_m^c\)、\(|P|=k\) 的局部 TV 上确界。已有局部源色 IIC 定理只给固定 \(R\) 时 \(\eta_k(R,m)\to0\)。现在有
+
+\[
+\boxed{\chi^2(q_W^P\Vert\pi_W)
+\le\min\{K_k(R)-1,\ K_k(R)\eta_k(R,m)\}.}
+\tag{RD7}
+\]
+
+结合边界鞅的精确配对，有限源根比值满足
+
+\[
+|r_P-1|^2\le(t^{-1}-t)d(W)
+\min\{K_k(R)-1,\ K_k(R)\eta_k(R,m)\}.
+\tag{RD8}
+\]
+
+没有得到 \(d(W)\) 或 \(\eta_k(R,m)\) 在增长窗口上的所需速率，除以网格 \(a^2\) 后的预算继续未闭合。
+
+### 近割集端口给出的限制
+
+取 \(v=(R,0,0)\)、\(p=(R+1,0,0)\)。顶点 \(v\) 在 \(H\) 中是单叶，所以 \(G^H(v,p)=t\)。同时 \(c_H(v)\le1\)、\(G(u,p)\le C/R\)，于是
+
+\[
+L_{\{p\}}^W(\{v\})=\frac{t}{G(u,p)c_H(v)}\ge cR.
+\tag{RD9}
+\]
+
+该记录有严格正质量，故它确为本质上确界下界。它排除对所有外侧端口都有效的半径无关密度上界；该记录仍可能稀有，单凭此式没有随 \(R\) 不消失的 TV 或 \(\chi^2\) 下界，也未排除多项式密度上界。[完整独立审读](../work/review-radius-cost-local-source-density.md)核对全部中间归一化、固定源极限、完整 counts 和这项限制的准确范围。
+
+## 最新通量算子：实际边界轮廓与四点负余项
+
+[自由边界通量微分算子](../work/free-boundary-flux-differential-operator.md)在有限诱导自由域 \(S\) 中记相关矩阵为 \(C_\beta\)、邻接矩阵为 \(A\)、外邻边数向量为 \(d\)，并令 \(\psi_\beta=C_\beta d\)、\(\varphi_\beta=t_\beta\psi_\beta\)。保留四个标记出现次数的四阶累积量给
+
+\[
+\mathcal R_{ab}=-\sum_{\{x,y\}\in E(S)}U_4(a,b,x,y)\ge0,
+\qquad
+\boxed{C_\beta'=C_\beta A C_\beta-\mathcal R_\beta.}
+\tag{FO1}
+\]
+
+这里的非负是逐项性质。重复标记不能略去，例如 \(U_4(a,a,x,y)=-2C_{ax}C_{ay}\)，恰好保证 \(C'_{aa}=0\)。边的两个方向与两个乘积项一一对应，不再额外乘二。
+
+\[
+\varphi_\beta'=\frac{t_\beta'}{t_\beta}\varphi_\beta
++C_\beta A\varphi_\beta-t_\beta\mathcal R_\beta d.
+\tag{FO2}
+\]
+
+若 \(\mathcal U(\beta,s)\) 为 \(C_\beta A\) 的有限维时序传播算子，其各项非负，精确变化常数公式为
+
+\[
+\psi_\beta=\mathcal U(\beta,\beta_0)\psi_{\beta_0}
+-\int_{\beta_0}^{\beta}\mathcal U(\beta,s)\mathcal R_s d\,ds.
+\tag{FO3}
+\]
+
+负余项需要定量估计；只用其符号仍不能推出通量增益。固定正权重 \(w\) 的范数系数为 \(\Lambda_\beta(w)=\max_a(C_\beta Aw)_a/w_a\)，最优值等于 \(\rho(C_\beta A)\)。比较界保留初始加权范数及终点权重；权重随温度变化时，还须保留 \(-\partial_\beta\log w_\beta(a)\)。选择待求轮廓本身作为权重不提供新估计。
+
+在自由立方盒 \(\Lambda_R\) 上，\(K_{ax}=(1+|a-x|_\infty)^{-1}\) 满足 \(\rho(KA)\asymp R^2\)，所以普通红外主控矩阵的正权重优化仍有二次成本。实际临界模型则只证明
+
+\[
+\boxed{cR\le\rho(C_{\beta_c}^{\Lambda_R}A)\le CR^2.}
+\tag{FO4}
+\]
+
+下界使用每个内根周围互不重叠的有限临界割集，先得到有限盒平均磁化率 \(\ge cR\)，再用 Rayleigh 商和 \(CA\ge3t_cC\)。它没有使用自由盒中的点态幂律假设。另一个保留初始轮廓的诊断表明，若次临界初始长度 \(L(\beta_0)\) 满足 \(s_0=R/L(\beta_0)\gg\log R\)，则相应固定权重的积分系数至少为 \(cs_0-\log(CRs_0)\)。这是对该正比较方法的限制，不能读作实际温度误差下界。[完整根审读](../work/review-free-boundary-flux-differential-operator.md)记录全部系数、权重和谱范围。原始联合问题仍未解决。
+
+## 此前边界机制：有限奇偶割集上的源密度
 
 [边界奇偶与源鞅](../work/boundary-parity-source-martingale.md)首先在有限连通正耦合图上证明精确条件律。连通诱导窗口 \(W\) 含相邻根 \(u,w\) 及边 \(e=uw\)，奇数远源集 \(P\) 避开 \(W\)。外部边集是 \(E\setminus E(W)\)，包含全部穿界边。固定外部完整计数 \(m\)，令 \(T_W=\partial m\cap W\)，则 \(T_W\) 为奇数集，内部条件源集为 \(\{u\}\triangle T_W\)。定义
 
@@ -82,7 +212,7 @@ r_P-1=\langle H_W,L_W^P-1\rangle_{L^2(\pi_W)},
 \tag{BP7}
 \]
 
-固定 \(R\)、固定奇数源个数时，已有局部源色极限给出 \(\chi^2(q_W^P\Vert\pi_W)\to0\)，对远源几何一致。增长窗上当前普遍预算只有 \(\chi^2\le e^{C_tR^2}-1\)。完整外部法则还保留远源顶点的奇偶，因此有限远源与 IIC 在该更大观察空间上互相奇异；(BP7) 的密度只在明确的有限割集上使用。
+固定 \(R\)、固定奇数源个数时，已有局部源色极限给出 \(\chi^2(q_W^P\Vert\pi_W)\to0\)，对远源几何一致。这份证明先给 \(\chi^2\le e^{C_tR^2}-1\)，本续批的 (RD6)–(RD7) 进一步改善其密度成本。完整外部法则还保留远源顶点的奇偶，因此有限远源与 IIC 在该更大观察空间上互相奇异；(BP7) 的密度只在明确的有限割集上使用，(RD6) 另将其识别为完整内部法则的密度。
 
 在网格 \(a\) 上，真正需要进一步分析的是
 
@@ -97,7 +227,7 @@ r_P-1=\langle H_W,L_W^P-1\rangle_{L^2(\pi_W)},
 
 没有得到右侧随网格的一致界或消失率，也没有识别可能非零的一阶有符号极限。完整[独立审读](../work/review-boundary-parity-source-martingale.md)核对全部条件、常数与极限；一般 occupation 条件投影、原始 factorial 身份及局部奇场系数继续保留已有归属。
 
-## 最新通量预算：两条相关腿给出平方磁化率
+## 此前通量预算：两条相关腿给出平方磁化率
 
 [三维通量输入预算](../work/three-dimensional-flux-input-budget.md)使用实际临界自由态的
 

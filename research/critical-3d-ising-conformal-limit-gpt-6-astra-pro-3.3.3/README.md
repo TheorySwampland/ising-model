@@ -2,7 +2,51 @@
 
 从 [ENTRY.md](ENTRY.md) 开始；确切联合命题见 [input/problem.md](input/problem.md)，已证结果与原题缺口见 [output/status.md](output/status.md)。本 unit 独立研究实际临界最近邻模型，其他 unit 地位平等、只读。原始问题尚未解决。
 
-## 本续批：有限边界上的根源响应与反向鞅
+## 本续批：完整局部源密度的半径成本
+
+[局部源密度的半径界](work/radius-cost-local-source-density.md)在实际三维临界自由态中，把此前的面积指数密度预算改善为半径指数预算。令 \(u=0\)、\(W=\Lambda_R\)、\(t=\tanh\beta_c\)，奇数源集 \(P\subset W^c\) 的大小固定为 \(k\)。在全部内部整数电流 counts 上，有限源法则相对于根电流 IIC 的密度满足
+
+\[
+\boxed{
+\frac{d(\mu_{\{u\}\cup P}|_{E(W)})}
+     {d(\mu_{u\infty}|_{E(W)})}
+=L_P^W(T_W)\le K_k(R):=C_kR^{4k+1}t^{-13(k+1)R}.
+}
+\]
+
+端口可以紧贴窗口外侧，彼此无需分离。证明在删去内部边的辅助图 \(H\) 中保留共同局部缺陷归一化，用反向通量先找到一个有效边界源，再沿窗口外层的表面路径转移。只递归配掉 \(P\) 的端口，使未使用的边界源因子与分母中的同一因子消去；指数成本因此只随固定 \(k\) 和半径增长。没有把全格点 IIC 定理假设到缺陷图上。
+
+给定边界奇偶的内部条件核完全相同，且该奇偶可由内部 counts 恢复，所以整个内部法则与有限奇偶律的 TV、\(\chi^2\) 分别相等。特别有
+
+\[
+\boxed{\chi^2(q_W^P\Vert\pi_W)
+\le\min\{K_k(R)-1,\ K_k(R)\operatorname{TV}(q_W^P,\pi_W)\}.}
+\]
+
+面中心外侧的单端口还给出某个正质量记录上的 \(L\ge cR\)，排除对所有外侧端口都成立的半径无关密度界。该记录可能稀有，未由此得到随 \(R\) 不消失的 TV 或 \(\chi^2\) 下界。多项式上界及增长窗口的一阶响应仍待研究。[完整独立审读](work/review-radius-cost-local-source-density.md)逐项核对分区函数、外层路径、端口配对和完整内部观察空间。
+
+## 本续批：保留边界轮廓的温度微分算子
+
+[自由边界通量算子](work/free-boundary-flux-differential-operator.md)保留有限域的相关矩阵 \(C_\beta\)、邻接矩阵 \(A\) 和外邻边数向量 \(d\)。令 \(\varphi_\beta=t_\beta C_\beta d\)，并按全部四个标记出现次数定义 \(\mathcal R_{ab}=-\sum_{\{x,y\}}U_4(a,b,x,y)\)。则
+
+\[
+\boxed{
+C_\beta'=C_\beta A C_\beta-\mathcal R_\beta,
+\qquad
+\varphi_\beta'=\frac{t_\beta'}{t_\beta}\varphi_\beta
++C_\beta A\varphi_\beta-t_\beta\mathcal R_\beta d.
+}
+\]
+
+\(\mathcal R\) 逐项非负；精确传播式保留其负号。固定正权重优化可化成 Perron 特征值，随温度变化的权重还须保留自身导数。普通 Coulomb 上界矩阵的最优正权重仍有 \(R^2\) 成本；实际自由临界立方盒只证明
+
+\[
+cR\le\rho(C_{\beta_c}^{\Lambda_R}A_{\Lambda_R})\le CR^2.
+\]
+
+左侧来自有限域临界割集和互不重叠的内壳求和；没有把全空间两点下界直接搬进自由盒。[完整根审读](work/review-free-boundary-flux-differential-operator.md)保留重复标记的对角抵消、非交换传播、权重导数及两个谱估计的不同范围。实际四点负余项的定量作用仍未控制；原题 O1–O5 继续未解。
+
+## 此前续批：有限边界上的根源响应与反向鞅
 
 [边界奇偶与源鞅](work/boundary-parity-source-martingale.md)把相邻根移动的外部响应写成有限割集上的显式函数。窗口 \(W\) 连通且包含边 \(e=uw\)，全部穿界边归入外部。令 \(T_W\) 为外部电流在 \(W\) 内留下的奇数边界集，\(P\subset W^c\) 为奇数远源集，并记
 
@@ -40,9 +84,9 @@ r_P-1=\langle H_W,L_W^P-1\rangle_{L^2(\pi_W)},\qquad
 }
 \]
 
-固定窗的 \(\chi^2\) 收敛已经成立；增长窗上当前只有面积指数预算。共形方向所需的网格一阶响应仍要求进一步控制这个有符号配对。[完整独立审读](work/review-boundary-parity-source-martingale.md)记录源分母、条件极限、精确常数、面积构造及与已有投影工作的归属关系。
+固定窗的 \(\chi^2\) 收敛已经成立；这份证明先给面积指数预算，本续批的[半径密度界](work/radius-cost-local-source-density.md)进一步改善了密度成本。共形方向所需的网格一阶响应仍要求控制这个有符号配对。[完整独立审读](work/review-boundary-parity-source-martingale.md)记录源分母、条件极限、精确常数、面积构造及与已有投影工作的归属关系。
 
-## 本续批：源尾的平方磁化率预算
+## 此前续批：源尾的平方磁化率预算
 
 [三维通量输入预算](work/three-dimensional-flux-input-budget.md)在实际自由临界态中证明，令 \(h_N=\chi_N/N^2\)、\(B_N=\sum_{x\in\Lambda_N}G(x)^2\)，对 \(N\ge8M+16\)，
 
