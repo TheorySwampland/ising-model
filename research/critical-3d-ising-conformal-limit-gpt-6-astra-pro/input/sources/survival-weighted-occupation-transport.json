@@ -1,0 +1,101 @@
+{
+  "unit": "Ising 3.3.1",
+  "research_date": "2026-10-06",
+  "baseline": "b0c16379e27c23b0c4860848a411c60edbe00f27",
+  "original_obligations": [
+    "O3"
+  ],
+  "scope": "Survival-variance-weighted mixed/deleted current occupation transport with a bubble-scale exponential bound, and a conditional physical nonmeeting mass quantile. No positive critical meeting theorem.",
+  "finite_assumptions": [
+    "Finite free zero-field pair ferromagnet",
+    "Arbitrary finite nonnegative couplings",
+    "Same nonzero nonnegative source w for both physical pairs",
+    "Observation h>=0; hole-dependent queries dominated by a deterministic h",
+    "Survival probability V_(H minus S)/V_H retained; zero surviving sources sent to cemetery"
+  ],
+  "critical_assumptions": {
+    "finite_source_passage": "Prescribed nearest-neighbor critical infinite-volume free state; selected free states on finite-hole complements.",
+    "natural_scale_corollary": "Additional fixed two-sided G(x) comparable to (1+|x|)^(-p), 1<p<3/2; w_N=f(x/N), fixed nonzero nonnegative smooth compact f.",
+    "not_established": "Neither actual pure-power asymptotics nor vanishing/nonvanishing delta_N is inferred."
+  },
+  "primary_inputs": [
+    {
+      "authors": "Michael Aizenman and Hugo Duminil-Copin",
+      "title": "Marginal triviality of the scaling limits of critical 4D Ising and phi4 models",
+      "arxiv": "1912.07973v4",
+      "url": "https://arxiv.org/html/1912.07973v4",
+      "used": "Finite switching in Section 3.1 and ordinary Gaussian/Wick upper moment domination; the latter is reconstructed by partner counting in Section 4 of this proof. Same-domain one-visit formula used for the source potential.",
+      "not_used": "No four-dimensional scaling theorem, no literal quantitative all-order deficit upper bound (6.44), no mixed-domain support stochastic monotonicity."
+    },
+    {
+      "authors": "Michael Aizenman, Hugo Duminil-Copin and Vladas Sidoravicius",
+      "arxiv": "1311.1937v3",
+      "url": "https://arxiv.org/html/1311.1937v3",
+      "used": "Critical uniqueness only via the pinned predecessor critical-current passage; no new one-arm rate or random-domain uniqueness."
+    }
+  ],
+  "project_dependencies": [
+    {
+      "path": "work/defect-controlled-native-hole-neutrality.md",
+      "commit": "b0c16379e27c23b0c4860848a411c60edbe00f27",
+      "blob_sha": "5809ae79c8cdb3db7433c1b7402a8c7864c3ba5a",
+      "used": "Equations (5)-(10), (17) and fixed-source critical passage. The exact nonmeeting source budget and full-record comparison are recalled. It explicitly excluded unbounded-observable transfer."
+    },
+    {
+      "path": "checks/check_defect_controlled_hole_neutrality.py",
+      "commit": "b0c16379e27c23b0c4860848a411c60edbe00f27",
+      "blob_sha": "3eea394a3bfd180b15b378042a25e55e97f763c1",
+      "sha256": "44a765d846599cca5ad663df4f6f37945be4004c7eb6a2b0f4c494638cd32dc6",
+      "used": "Imported exact finite spin/current class enumeration oracle, not an infinite-volume theorem."
+    }
+  ],
+  "credited_not_additional_hypotheses": [
+    {
+      "path": "work/source-occupation-resolvent.md",
+      "commit": "b0c16379e27c23b0c4860848a411c60edbe00f27",
+      "blob_sha": "79563a40dd2a9254b457d831afe2876be95129a6",
+      "location": "Section 1, equation (2)",
+      "role": "Prior two-source component-color exponential occupation method; present source-color estimates are rederived."
+    },
+    {
+      "path": "work/mixed-rooted-contact-resolvent.md",
+      "commit": "c49792e7b88da03600c55297ee88d638ac999c5f",
+      "blob_sha": "874e771ff5d2b3140481e9b069a42b9ad7c5a93b",
+      "location": "Section 2",
+      "role": "Prior Gaussian rooted determinant/resolvent technique. New four-source insertion evaluated explicitly and independently checked."
+    },
+    {
+      "path": "../critical-3d-ising-conformal-limit-2/msg/native-boundary-interaction.md",
+      "commit": "b6d21a724f0bf2c9db25dc9572aa3fd277228979",
+      "blob_sha": "abb2b65b76609acd100e414979d61a598b31ae87",
+      "location": "Equations (6)-(9)",
+      "role": "Origin of the nonmeeting source-transfer/acceptance identity, imported through the pinned prior Ising 3.3.1 proof and rederived for this use. Equal-status source; no review label treated as independent certification."
+    }
+  ],
+  "new_steps": [
+    "Exact positive four-source submeasure reconstruction with survival weighting",
+    "Rooted three-plus-one Gaussian insertion and scalar exponent 5/2",
+    "Uniform exponential occupation tails for the weighted mixed query",
+    "Natural-scale fixed-moment and variation-metric transport with delta log^q(1/delta) error",
+    "Physical nonmeeting source-mass quantile under explicit two-sided powers and sufficiently small defect"
+  ],
+  "excluded_claims": [
+    "No unweighted occupation moment assertion",
+    "No arbitrary-root mixed triangle",
+    "No independent augmented/native collision comparison",
+    "No native odd-component mass substitution for the physical union component",
+    "No scale-uniform positive fourth defect",
+    "No pure-power normalization, full-sequence field limit, or conformal covariance",
+    "No independent-agent or formal certification",
+    "No full-checkout consistency run"
+  ],
+  "checker": "checks/check_survival_weighted_occupation_transport.py",
+  "check_report": "output/survival-weighted-occupation-transport-checks.json",
+  "proof": "work/survival-weighted-occupation-transport.md",
+  "review": "work/review-survival-weighted-occupation-transport.md",
+  "sha256": {
+    "work/survival-weighted-occupation-transport.md": "07d6e885ca269de4e639c9bcf9eb9a6851d31dcc22bd2150e7b67e80c5003d9e",
+    "checks/check_survival_weighted_occupation_transport.py": "5073a62049681dc511a51abc0b27766dfa85083b89279735f537f74b3a49619f",
+    "output/survival-weighted-occupation-transport-checks.json": "3b706c2417c80049e18232a6488c95f5600c8dcf65802cc4f7c1661f29817707"
+  }
+}

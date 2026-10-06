@@ -1,0 +1,349 @@
+{
+  "scope": "finite exact source reconstruction and all-order-majorant low-degree regressions; no critical extrapolation",
+  "models": [
+    {
+      "name": "single_cemetery",
+      "variance": "1",
+      "bubble": "4",
+      "source_potential": "2",
+      "delta": "1",
+      "loss": "1",
+      "weighted_record_tv": "0",
+      "four_source_states": 1,
+      "raw_reconstruction_records": 0,
+      "physical_pair_states": 1,
+      "nonmeeting_density_records": 0,
+      "omit_even_crossing_mass_error": "0",
+      "omit_survival_mass_error": "0",
+      "moments": [
+        {
+          "degree": 1,
+          "mixed": "0",
+          "fresh": "0",
+          "four_source": "2",
+          "component_sign": "2",
+          "gaussian": "6"
+        },
+        {
+          "degree": 3,
+          "mixed": "0",
+          "fresh": "0",
+          "four_source": "8",
+          "component_sign": "8",
+          "gaussian": "360"
+        },
+        {
+          "degree": 5,
+          "mixed": "0",
+          "fresh": "0",
+          "four_source": "32",
+          "component_sign": "32",
+          "gaussian": "50400"
+        }
+      ]
+    },
+    {
+      "name": "zero_observation",
+      "variance": "16/5",
+      "bubble": "0",
+      "source_potential": "0",
+      "delta": "7/8",
+      "loss": "103/128",
+      "weighted_record_tv": "5/128",
+      "four_source_states": 12,
+      "raw_reconstruction_records": 4,
+      "physical_pair_states": 36,
+      "nonmeeting_density_records": 2,
+      "omit_even_crossing_mass_error": "1/32",
+      "omit_survival_mass_error": "55/128",
+      "moments": [
+        {
+          "degree": 1,
+          "mixed": "0",
+          "fresh": "0",
+          "four_source": "0",
+          "component_sign": "0",
+          "gaussian": "0"
+        },
+        {
+          "degree": 3,
+          "mixed": "0",
+          "fresh": "0",
+          "four_source": "0",
+          "component_sign": "0",
+          "gaussian": "0"
+        },
+        {
+          "degree": 5,
+          "mixed": "0",
+          "fresh": "0",
+          "four_source": "0",
+          "component_sign": "0",
+          "gaussian": "0"
+        }
+      ]
+    },
+    {
+      "name": "edge",
+      "variance": "16/5",
+      "bubble": "161/25",
+      "source_potential": "12/5",
+      "delta": "7/8",
+      "loss": "103/128",
+      "weighted_record_tv": "5/128",
+      "four_source_states": 12,
+      "raw_reconstruction_records": 4,
+      "physical_pair_states": 36,
+      "nonmeeting_density_records": 2,
+      "omit_even_crossing_mass_error": "1/32",
+      "omit_survival_mass_error": "55/128",
+      "moments": [
+        {
+          "degree": 1,
+          "mixed": "45/128",
+          "fresh": "75/256",
+          "four_source": "3",
+          "component_sign": "3",
+          "gaussian": "36/5"
+        },
+        {
+          "degree": 3,
+          "mixed": "225/128",
+          "fresh": "225/256",
+          "four_source": "45/2",
+          "component_sign": "27",
+          "gaussian": "82404/125"
+        },
+        {
+          "degree": 5,
+          "mixed": "1545/128",
+          "fresh": "825/256",
+          "four_source": "381/2",
+          "component_sign": "243",
+          "gaussian": "88556436/625"
+        }
+      ]
+    },
+    {
+      "name": "nonuniform_path",
+      "variance": "52/5",
+      "bubble": "881/169",
+      "source_potential": "16707/10985",
+      "delta": "1793/2197",
+      "loss": "13371/17576",
+      "weighted_record_tv": "6881/228488",
+      "four_source_states": 108,
+      "raw_reconstruction_records": 58,
+      "physical_pair_states": 484,
+      "nonmeeting_density_records": 28,
+      "omit_even_crossing_mass_error": "721/28561",
+      "omit_survival_mass_error": "12591/17576",
+      "moments": [
+        {
+          "degree": 1,
+          "mixed": "70481/228488",
+          "fresh": "127963/456976",
+          "four_source": "64875/28561",
+          "component_sign": "64875/28561",
+          "gaussian": "50121/10985"
+        },
+        {
+          "degree": 3,
+          "mixed": "254285/228488",
+          "fresh": "391057/456976",
+          "four_source": "353475/28561",
+          "component_sign": "563715/28561",
+          "gaussian": "32685112359/120670225"
+        },
+        {
+          "degree": 5,
+          "mixed": "1233461/228488",
+          "fresh": "1443433/456976",
+          "four_source": "2499675/28561",
+          "component_sign": "5053275/28561",
+          "gaussian": "160735586849073/4078653605"
+        }
+      ]
+    },
+    {
+      "name": "square_hidden",
+      "variance": "1156/353",
+      "bubble": "1340304/124609",
+      "source_potential": "964/353",
+      "delta": "257/289",
+      "loss": "1115711/1336336",
+      "weighted_record_tv": "52425/1336336",
+      "four_source_states": 850,
+      "raw_reconstruction_records": 118,
+      "physical_pair_states": 2500,
+      "nonmeeting_density_records": 32,
+      "omit_even_crossing_mass_error": "2529/167042",
+      "omit_survival_mass_error": "501875/1336336",
+      "moments": [
+        {
+          "degree": 1,
+          "mixed": "26800/83521",
+          "fresh": "697175/2672672",
+          "four_source": "964/289",
+          "component_sign": "964/289",
+          "gaussian": "2892/353"
+        },
+        {
+          "degree": 3,
+          "mixed": "1063675/334084",
+          "fresh": "4928939/2672672",
+          "four_source": "3537280/83521",
+          "component_sign": "4284736/83521",
+          "gaussian": "52956161856/43986977"
+        },
+        {
+          "degree": 5,
+          "mixed": "14191075/334084",
+          "fresh": "51973955/2672672",
+          "four_source": "51985216/83521",
+          "component_sign": "67864576/83521",
+          "gaussian": "2340750748587678720/5481173216993"
+        }
+      ]
+    },
+    {
+      "name": "square_full",
+      "variance": "4352/353",
+      "bubble": "1221136/124609",
+      "source_potential": "1088/353",
+      "delta": "32543/36992",
+      "loss": "7113677/9469952",
+      "weighted_record_tv": "827675/9469952",
+      "four_source_states": 5508,
+      "raw_reconstruction_records": 1708,
+      "physical_pair_states": 32400,
+      "nonmeeting_density_records": 380,
+      "omit_even_crossing_mass_error": "48707/1183744",
+      "omit_survival_mass_error": "5586125/9469952",
+      "moments": [
+        {
+          "degree": 1,
+          "mixed": "1384425/2367488",
+          "fresh": "4277301/9469952",
+          "four_source": "65/17",
+          "component_sign": "65/17",
+          "gaussian": "3264/353"
+        },
+        {
+          "degree": 3,
+          "mixed": "6321975/1183744",
+          "fresh": "21026445/9469952",
+          "four_source": "226975/4624",
+          "component_sign": "16720/289",
+          "gaussian": "58322248704/43986977"
+        },
+        {
+          "degree": 5,
+          "mixed": "79460775/1183744",
+          "fresh": "140252901/9469952",
+          "four_source": "196565/272",
+          "component_sign": "263680/289",
+          "gaussian": "2422975821178060800/5481173216993"
+        }
+      ]
+    },
+    {
+      "name": "observation_disjoint_from_source",
+      "variance": "16/5",
+      "bubble": "433/25",
+      "source_potential": "0",
+      "delta": "7/8",
+      "loss": "103/128",
+      "weighted_record_tv": "5/128",
+      "four_source_states": 48,
+      "raw_reconstruction_records": 4,
+      "physical_pair_states": 144,
+      "nonmeeting_density_records": 2,
+      "omit_even_crossing_mass_error": "1/32",
+      "omit_survival_mass_error": "55/128",
+      "moments": [
+        {
+          "degree": 1,
+          "mixed": "0",
+          "fresh": "0",
+          "four_source": "0",
+          "component_sign": "0",
+          "gaussian": "0"
+        },
+        {
+          "degree": 3,
+          "mixed": "0",
+          "fresh": "0",
+          "four_source": "0",
+          "component_sign": "0",
+          "gaussian": "0"
+        },
+        {
+          "degree": 5,
+          "mixed": "0",
+          "fresh": "0",
+          "four_source": "0",
+          "component_sign": "0",
+          "gaussian": "0"
+        }
+      ]
+    },
+    {
+      "name": "zero_and_disconnected",
+      "variance": "36/5",
+      "bubble": "36909/4225",
+      "source_potential": "12962/7605",
+      "delta": "13/27",
+      "loss": "101/216",
+      "weighted_record_tv": "5/648",
+      "four_source_states": 72,
+      "raw_reconstruction_records": 28,
+      "physical_pair_states": 256,
+      "nonmeeting_density_records": 26,
+      "omit_even_crossing_mass_error": "1/162",
+      "omit_survival_mass_error": "101/216",
+      "moments": [
+        {
+          "degree": 1,
+          "mixed": "103541/109512",
+          "fresh": "204547/219024",
+          "four_source": "48938/13689",
+          "component_sign": "48938/13689",
+          "gaussian": "12962/2535"
+        },
+        {
+          "degree": 3,
+          "mixed": "579785/109512",
+          "fresh": "1121545/219024",
+          "four_source": "272600/13689",
+          "component_sign": "933590/13689",
+          "gaussian": "4026374062/10710375"
+        },
+        {
+          "degree": 5,
+          "mixed": "4533041/109512",
+          "fresh": "8683297/219024",
+          "four_source": "2140688/13689",
+          "component_sign": "20907938/13689",
+          "gaussian": "207734007878454/3016755625"
+        }
+      ]
+    }
+  ],
+  "totals": {
+    "four_source_states": 6611,
+    "raw_reconstruction_records": 1924,
+    "physical_pair_states": 35857,
+    "nonmeeting_density_records": 472
+  },
+  "guards": [
+    "repeated marks",
+    "native odd rather than full hole",
+    "surviving source variance retained",
+    "three exact current classes",
+    "no arbitrary-root moment claim",
+    "no Gaussian spin assumption"
+  ],
+  "base_checker_sha256": "44a765d846599cca5ad663df4f6f37945be4004c7eb6a2b0f4c494638cd32dc6",
+  "checker_sha256": "5073a62049681dc511a51abc0b27766dfa85083b89279735f537f74b3a49619f"
+}
