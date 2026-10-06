@@ -1,0 +1,101 @@
+{
+  "all_checks_exact": true,
+  "graph": "nearest-neighbor eight-cycle (3x1 rectangle perimeter)",
+  "vertices": 8,
+  "edges": 8,
+  "support_categories_per_edge": 3,
+  "integer_current_truncation": false,
+  "independent_spin_partition_checks": true,
+  "cases": [
+    {
+      "paths1": [
+        [
+          1,
+          0
+        ],
+        [
+          7
+        ]
+      ],
+      "paths2": [
+        [
+          2,
+          3
+        ],
+        [
+          4
+        ]
+      ],
+      "transport_identity": true,
+      "three_term_bound": true,
+      "gain": "6360526873908235719152/81975860704767467726675",
+      "gain_decimal": 0.07759024204473314,
+      "pure_sourceless_gain": "207820266570488613888/3279034428190698709067",
+      "pure_sourceless_gain_decimal": 0.06337849483488327,
+      "covariance": "-388514888701894964501601133611647604031488/13030887168276335487400183690024062277921925"
+    },
+    {
+      "paths1": [
+        [
+          1,
+          0,
+          1,
+          0
+        ],
+        [
+          7
+        ]
+      ],
+      "paths2": [
+        [
+          2,
+          3
+        ],
+        [
+          4
+        ]
+      ],
+      "transport_identity": true,
+      "three_term_bound": true,
+      "gain": "6360526873908235719152/81975860704767467726675",
+      "gain_decimal": 0.07759024204473314,
+      "pure_sourceless_gain": "207820266570488613888/3279034428190698709067",
+      "pure_sourceless_gain_decimal": 0.06337849483488327,
+      "covariance": "-388514888701894964501601133611647604031488/13030887168276335487400183690024062277921925"
+    },
+    {
+      "paths1": [
+        [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          0
+        ],
+        [
+          7
+        ]
+      ],
+      "paths2": [
+        [
+          2,
+          3
+        ],
+        [
+          4
+        ]
+      ],
+      "transport_identity": true,
+      "three_term_bound": true,
+      "gain": "3266637998922836562992/3279034428190698709067",
+      "gain_decimal": 0.9962194879195879,
+      "pure_sourceless_gain": "0",
+      "pure_sourceless_gain_decimal": 0.0,
+      "covariance": "141285972043457182656/158960053072288127431"
+    }
+  ],
+  "scope": "Finite identities and comparison only; no critical scaling estimate is numerically certified."
+}
