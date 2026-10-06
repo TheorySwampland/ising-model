@@ -1,0 +1,63 @@
+{
+  "research_date": "2026-10-06",
+  "baseline": "34d4972b4ff2be4c520c9ff4edd6a974fef087ee",
+  "primary_inputs": [
+    {
+      "id": "COLORED_REPRESENTATION",
+      "source": "van Engelenburg--Heeney--Lis, arXiv:2609.01362v1, Sections 3.2--3.4",
+      "url": "https://arxiv.org/html/2609.01362v1",
+      "used": "Conditional independent eligible-edge uniforms with probability 1-exp(-4K); original spin marginal and full G connectivity.",
+      "excluded": "FKG lattice condition for the annealed uncolored union; no claim of a new representation."
+    },
+    {
+      "id": "GKS_FINITE",
+      "source": "Classical finite Griffiths--Kelly--Sherman inequality; finite current switching formulation in Aizenman--Duminil-Copin, arXiv:1912.07973v4, Section 3.1",
+      "url": "https://arxiv.org/html/1912.07973v4",
+      "used": "Nonnegative even spin correlations increase when nonnegative pair couplings are added. Applied only to the positive even-spin expansion of the constant-alignment indicator.",
+      "excluded": "Monotonicity of fourth cumulants or of the annealed uncolored bond law."
+    },
+    {
+      "id": "MMS",
+      "source": "Aizenman--Duminil-Copin, arXiv:1912.07973v4, Proposition 5.1",
+      "url": "https://arxiv.org/html/1912.07973v4",
+      "used": "Axial monotonicity and g(|x|_1)<=G(x)<=g(|x|_infinity), valid for the critical three-dimensional nearest-neighbor model.",
+      "excluded": "Four-dimensional marginal triviality or continuum results."
+    },
+    {
+      "id": "CRITICAL_BUBBLE",
+      "source": "Duminil-Copin--Panis, arXiv:2404.05700v2, Theorem 1.8 and footnote 1",
+      "url": "https://arxiv.org/html/2404.05700v2",
+      "used": "Divergent three-dimensional critical bubble, hence chi_N->infinity and the inherited unbounded chi_N/N^alpha consequence for alpha<3/2.",
+      "excluded": "Existence of a critical exponent; endpoint alpha=3/2 or all-scale growth faster than N^alpha."
+    },
+    {
+      "id": "ONE_ARM_SCOPE_AUDIT",
+      "source": "van Engelenburg--Garban--Panis--Severo, arXiv:2510.23423",
+      "url": "https://arxiv.org/html/2510.23423",
+      "used": "Scope audit only: high-dimensional one-arm upper theorems are not imported in dimension three. Not a premise of the capture inequalities."
+    }
+  ],
+  "reconstructed_inputs": "Finite GKS, independent bond domination, unique tree paths, spanning-forest covering and symmetric source contraction.",
+  "inherited_project_inputs": [
+    {
+      "path": "work/fk-fragment-variance-brackets.md",
+      "used": "Original positive-source variance and captured-fragment normalization."
+    },
+    {
+      "path": "work/fragment-field-transport.md",
+      "used": "Recolored source variance and scalar W2 lower bound."
+    },
+    {
+      "path": "work/fixed-dilation-boundary-obstruction.md",
+      "used": "Inherited MMS/bubble growth consequence and source-scale normalization; rederived where used."
+    }
+  ],
+  "scope_exclusions": [
+    "No dependent/adaptive query-set lower bound.",
+    "No sufficient cycle-rank criterion.",
+    "No general cyclic colored/free comparison.",
+    "No ordered boundary upper estimate or positive critical defect.",
+    "No changed historical proof or original CFT status."
+  ],
+  "source_alert": "No disputed CJN coupling monotonicity; no random doubled-domain Gibbs uniqueness assertion."
+}
