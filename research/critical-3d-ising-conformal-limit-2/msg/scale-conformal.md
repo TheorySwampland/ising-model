@@ -264,6 +264,8 @@ The inherited angular Ward analysis already identifies the missing fourth-order 
 
 The exact-model next step in this route would be a spectral threshold asymptotic or a summable deviation from it. The known lower inequality (21) and bounds (5) are too slack to produce one by direct substitution. Even a proof of (4) would still leave full-law uniqueness, non-Gaussianity, and higher conformal covariance to be proved.
 
+The subsequent [logarithmic growth theorem](axial-logarithmic-growth.md), with [independent review](axial-logarithmic-review.md), combines the same transfer representation with the native sliding infrared comparison to strengthen the recorded lower envelope: \(n^2q(n)/\log n\to\infty\) and \(M(s)\log(1/s)/s^2\to\infty\). This improves the lower side of (5), without changing the threshold-asymptotic or full-limit requirements.
+
 ## Review
 
 An independent reviewer read the complete proof and passed the regular-variation compactness implication, contact estimate, Schwartz extension, threshold equivalence, native spectral envelope, exact bubble-integral conversion, and DCP asymptotic constant. A separate spectral reviewer also checked the spectral formula and the critical specialization of DCP Theorem 1.3 against its primary source. Wording about the spectral kernel's boundedness, the discrete Schwartz convolution, and the real-scale susceptibility notation was clarified during review. The [review record](conformal-audit.md) states the precise scope. The inherited radiality theorem retains its original review scope and is not silently recertified here.
