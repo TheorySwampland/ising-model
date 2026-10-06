@@ -2,7 +2,19 @@
 
 从 [ENTRY.md](ENTRY.md) 开始；确切联合命题见 [input/problem.md](input/problem.md)，已证结果与原题缺口见 [output/status.md](output/status.md)。本 unit 独立研究实际临界最近邻模型，其他 unit 地位平等、只读。原始问题尚未解决。
 
-## 本批新增：实际临界增广误差的一致消失
+## 本批新增：根协方差的一般非负性被精确排除
+
+[根重数协方差符号](work/rooted-multiplicity-covariance-sign.md)回答了上一批提出的一个具体问题。令 \(Q_u=\mu_0\otimes\mu_{\{u,a,b,c\}}\)、\(K_u\) 为根组件所含三枚端点的数量、\(I_u=\mathbf1_{\{u\leftrightarrow w\}}\)。即使两个连通事件都随支撑增大，\(\delta_u=\operatorname{Cov}_{Q_u}(K_u-1,I_u)\) 仍可以严格为负。五环的四个完整奇偶扇区给出精确值
+
+\[
+\delta_u=-\frac{95150}{5774409}<0.
+\]
+
+证明另外精确保留串联路径两色的奇偶法则与连通核，将反例转移到共同耦合 \(J>0\) 的诱导立方格矩形周界。再接上长度 \(m,2m,3m\) 的三条悬挂路径，端点到根及端点彼此的距离均至少为 \(m\)，负协方差却保持不变。每个有限正 \(J\) 都有这样的构造，允许取 \(J=\beta_c(\mathbb Z^3)\)。树图上则有独立乘积支撑证明的相反符号，路径例严格为正。
+
+这些细长有限自由区域没有通过立方盒穷尽实际无限临界态。它们排除一般有限图、以及均匀有限诱导区域上的非负协方差引理；完整临界体态中的单项控制仍待建立。特别地，窗口定理的 \(\alpha_u+\alpha_w=o(1)\) 与双向协方差之和的消去保持有效，尚需研究负部分的控制或适用的非线性估计。[完整独立审读](work/review-rooted-multiplicity-covariance-sign.md)核对了全部归一化、全计数概率、串联和远端点几何；未以数值搜索替代证明。
+
+## 已证进展：实际临界增广误差的一致消失
 
 [确定窗口与增广模](work/deterministic-window-augmentation-modulus.md)进一步控制了精确运输中的增广项。固定互异近根 \(u,w\)，令 \(P\) 为 \(k\) 枚不同的奇数远端点，\(Q_w=\mu_0\otimes\mu_{wP}\)，\(\widetilde Q_w=\mu_{wP}\otimes\mu_{uw}\)，\(K_x=|P\cap C_x|\) 为根组件内的端点数，并记 \(\alpha_u=E_{\widetilde Q_w}K_w-E_{Q_w}K_w\ge0\)。窗口 \(W\supset\{u,w\}\) 避开 \(P\) 时，\(M_W\) 统计碰到窗口、却不含根 \(w\) 的组件内端点数。逐记录补偿证明
 
@@ -35,7 +47,7 @@ b_W=1-\frac{G_{uw}(W,\mathrm{free})}{G_{uw}(\mathbb Z^3,\beta_c)}.
 
 有源颜色的根平移仍需单独处理。已证的双向恒等式为 \(\delta_u/q_u+\delta_w/q_w=\alpha_u+\alpha_w=o(1)\)，其中 \(f_x=g_{xP}\)、\(\delta_u=\operatorname{Cov}_{Q_u}(K_u-1,\mathbf1_{\{u\leftrightarrow w\}})\)、\(q_u=G_{uw}f_w/f_u\ge G_{uw}^2\)。它控制两个指定源法则下的和；单个协方差的符号和一般奇数源平移的所需模尚未由此得到。
 
-## 同批新增：折叠随机域的完整源权重
+## 已证进展：折叠随机域的完整源权重
 
 [折叠域源权重](work/dobrushin-folded-domain-source-weights.md)重新核对 Aizenman Part III 的 Appendix D–F，保留 F.2 对镜面插入点的限制，并为离面奇数端点建立独立的有限图正表示。两针条件态可在同一个无源折叠根组件记录律 \(\rho_u(C)\) 下写成
 
@@ -225,6 +237,7 @@ d_a=o(a^{13/6}),\qquad d_aa^{-3/2}=o(a^{2/3}).
 
 | 主题 | 完整推导 | 独立复核 |
 |---|---|---|
+| 根重数协方差的双符号、均匀诱导立方域与远端点反例 | [rooted-multiplicity-covariance-sign.md](work/rooted-multiplicity-covariance-sign.md) | [review-rooted-multiplicity-covariance-sign.md](work/review-rooted-multiplicity-covariance-sign.md) |
 | 实际临界增广模、偶源外部测度比较与真空颜色响应 | [deterministic-window-augmentation-modulus.md](work/deterministic-window-augmentation-modulus.md) | [review-deterministic-window-augmentation-modulus.md](work/review-deterministic-window-augmentation-modulus.md) |
 | 折叠随机域的完整源权重与逐记录镜面补偿障碍 | [dobrushin-folded-domain-source-weights.md](work/dobrushin-folded-domain-source-weights.md) | [review-dobrushin-folded-domain-source-weights.md](work/review-dobrushin-folded-domain-source-weights.md) |
 | 精确源运输、三项非负余项、全奇偶非负场乘积响应 | [exact-singleton-product-transport.md](work/exact-singleton-product-transport.md) | [review-exact-singleton-product-transport.md](work/review-exact-singleton-product-transport.md) |
