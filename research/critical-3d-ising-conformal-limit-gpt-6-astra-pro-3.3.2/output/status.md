@@ -114,6 +114,142 @@ The [strengthened Gaussian-smoothing proof](../work/dlr-score-smoothed-projectio
 
 Since \(b_NN^2\to0\), this is a vanishing **global** error for every shrinking radius with \(N\varepsilon_N\to\infty\). Weighted Cauchy--Schwarz and an exact shifted Gaussian kernel integral account for the small-density region without assuming independence of the error coefficient and the spin smear. An explicit Chebyshev lower bound separately gives compact-uniform comparison when \(\varepsilon_N\sqrt{\log N}\to\infty\). The updated independent review verifies both rates. These results do not establish convergence of the same-scale density score itself, an unsmoothed density or Fisher-information limit, or a unique spin tangent. The remaining obstacle is the cross-scale response, not an unaccounted denominator in these proved smoothed estimates.
 
+## Positive-probe tail bounds without a power-law assumption
+
+The [positive-probe and Gaussian-dilation proof](../work/gaussian-dilation-sign-diagnostics.md), checked in the [source/probability audit](../work/review-gaussian-dilation-and-tails.md) and an [independent packing review](../work/review-positive-probe-packing.md), gives actual all-scale estimates for every fixed real nonzero \(f\in\mathcal S\) with \(f\ge0\). Put
+
+\[
+S_{f,N}=\sum_x f(x/N)\sigma_x,\qquad
+Y_{f,N}=S_{f,N}/\sqrt{\mathbb E S_{f,N}^2},\qquad
+\mathcal B_{f,N}=3-\mathbb E Y_{f,N}^4.
+\]
+
+First, for all sufficiently large real \(N\),
+
+\[
+2-\mathcal B_{f,N}
+=\mathbb E[(Y_{f,N}^2-1)^2]\ge\delta_f>0.
+\]
+
+The finite algebra behind this bound is
+\(\operatorname{Var}(S^2)\ge4(\operatorname{Var}A\operatorname{Var}B-\operatorname{Cov}(A,B)^2)\)
+whenever \(S=A+B+C\) is a decomposition into positive-coefficient spin sums. Two small identical bumps inside a positive ball of \(f\), with separation large relative to their size, have normalized cross covariance at most \(1/2\), and each has a fixed positive fraction of the total variance. The proof uses exact lattice translations and the native \(C/R\) comparison, with no asymptotic power law.
+
+More generally, one can fit \(m\) disjoint identical bumps of physical radius comparable to \(m^{-1/3}\). The sliding infrared inequality gives each block the variance fraction \(c_f m^{-5/3}\). The four-point pairing bound and Paley–Zygmund give probability at least \(1/24\) that each block exceeds the square root of half its variance. FKG applies to those \(m\) increasing events **and** the event that the exact positive-coefficient remainder is nonnegative. Thus
+
+\[
+\mathbb P(\pm Y_{f,N}\ge c_fm^{1/6})
+\ge\tfrac12\,24^{-m},
+\qquad m\ge1,\quad N\ge C_fm^{1/3}.
+\]
+
+All constants and the real-scale threshold are uniform in the integer block count. Fixing \(m\) before a subsequence limit, closed-set Portmanteau gives for every own-variance-normalized scalar tangent
+
+\[
+\mathbb P(\pm Y_f\ge x)\ge e^{-C_f(1+x^6)}
+\quad(x\ge0),
+\qquad
+c'_f|t|^{6/5}-C''_f
+\le\log\mathbb E e^{tY_f}\le t^2/2.
+\]
+
+The constants are independent of the selected tangent. The independent multinomial/GKS calculation also gives
+\(\|Y_{f,N}\|_{2m}\ge c_f m^{1/6}\)
+on the same range. These are stronger distributional restrictions than nonzero variance: every positive-probe tangent has unbounded support in both directions. They supply no lower bound on \(\mathcal B_{f,N}\) away from zero and therefore do not supply the required non-Gaussian anchor.
+
+### Quantitative Lee–Yang remainder and its exact limitation
+
+The [tail-to-zero-mass theorem](../work/positive-tail-lee-yang-mass-bound.md), with its [independent review](../work/review-positive-tail-lee-yang.md), uses the actual scalar law's canonical representation
+
+\[
+M(z)=e^{gz^2/2}\prod_{j\ge1}(1+p_jz^2/2),\qquad
+g+\sum_jp_j=1,\quad p_1\ge p_2\ge\cdots\ge0.
+\]
+
+Convexity of \(\Lambda=\log M\), applied to the complete MGF, gives
+\(\Lambda'(t)/t\ge c_ft^{-4/5}\) for all sufficiently large real \(t\).
+The locally uniformly convergent product derivative is
+\[
+\Lambda'(t)/t=g+\sum_j\frac{p_j}{1+p_jt^2/2}.
+\]
+Bounding the first \(J\) summands by \(2/t^2\) each and choosing \(t=A_fJ^{5/6}\) proves the actual-tangent estimate
+
+\[
+\boxed{g+\sum_{j>J}p_j\ge c_fJ^{-2/3}\quad(J\ge1).}
+\]
+
+The constant is uniform over all scalar tangents of the fixed positive probe. If \(g=0\), then \(\sum_jp_j^{3/5}=\infty\), equivalently \(\sum_jr_j^{-6/5}=\infty\) for its positive zero distances. These are restrictions on the high-index variance mass of a single limiting law. The Gaussian entire factor is not asserted to be an independent Gaussian component.
+
+The proof includes an explicit sharp comparison: a variance-one independent-sign series with coefficients proportional to \(j^{-5/6}\) has zero masses with ordered tail comparable to \(J^{-2/3}\). Standardized sums of independent copies retain the same lower-tail constants uniformly and have \(g=0\) in every member, yet their largest zero mass tends to zero and their laws converge to a Gaussian. Alternating with the original series gives two distinct subsequential laws under the same abstract constraints. These are comparison probability laws, not constructions in the prescribed lattice state. They show precisely that the new tail theorem, even with a vanishing prelimit Gaussian coefficient, does not imply a persistent non-Gaussian anchor or full-sequence law convergence.
+
+## Signed Binder response and the unresolved Gaussian average
+
+The [current-response proof](../work/signed-cumulant-current-response.md) and [independent audit](../work/review-signed-cumulant-current-response.md) retain a direct finite colored-edge count, including all endpoint coincidences:
+
+\[
+K_4(a,b,c,d):=-U_4(a,b,c,d)
+=2G(a-b)G(c-d)\,r(a,b;c,d),\qquad0\le r\le1.
+\]
+
+In infinite volume the endpoint kernel \(r\) is defined by this spin-correlation ratio, or equivalently by the corresponding finite-box probability limits. Local current convergence is not used to assert convergence of a nonlocal event. Sample two endpoint pairs independently with weights \(w_xw_yG(x-y)/V_w\), and then sample an indicator \(I\) with this kernel. With \(h=\dot w/w\) and \(H_4=\sum_{i=1}^4h(X_i)\),
+
+\[
+\mathcal B(w)=2\mathsf Q_w(I),\qquad
+\dot{\mathcal B}
+=2\operatorname{Cov}_{\mathsf Q_w}(\mathbf1_I,H_4).
+\]
+
+This is the signed response of the normalized cumulant, with the variance derivative included. A uniform sign for arbitrary increasing positive source weights is false in the prescribed model: the exact two-spin formula has both signs. An additional three-spin example retains a positive derivative while the growing remote source weights remain smaller than the anchor weight. Those finite-source examples do not address dilation of one fixed smooth profile.
+
+For the fixed Gaussian \(w_N(x)=e^{-|x|^2/(2N^2)}\), define
+\(R_2(d)=|d|^2/2\), \(d_1=0\), and
+\(R_4(d_2,d_3,d_4)=\sum_{i=1}^4|d_i-\bar d|^2\).
+Let \(\mathbb E_{2,N}\) denote the relative-displacement law with weights
+\(G(d)e^{-R_2/(2N^2)}\), and \(\mathbb E_{4,N}\) the law with weights
+\(K_4(0,d_2,d_3,d_4)e^{-R_4/(2N^2)}\). Summing the common translation exactly gives
+
+\[
+\partial_{\log N}\log\mathcal B_{f,N}
+=-3+\mathbb E_{4,N}(R_4/N^2)
+    -2\mathbb E_{2,N}(R_2/N^2)+O(e^{-cN^2}).
+\]
+
+The error and its derivative are both proved from the Gaussian Fourier sum. Strictly positive diagonal terms suffice for the normalization of the relative laws; no scale-uniform positive Binder bound is hidden here.
+
+The subsequent native diagnostics establish three precise facts. The actual Gaussian Binder deficit decreases for every sufficiently small positive width. Repeated-label current meeting likelihoods, and even the raw connected four-point kernel, need not decrease with total relative spread. On a two-site source, meeting conditioning increases both extreme endpoint-radius probabilities, so no stochastic order can hold uniformly after all endpoint restrictions. The repeated-label configurations and the extra endpoint conditioning matter: none of these counterexamples decides the **unconditioned Gaussian average** at large \(N\), or a comparison confined to separated macroscopic endpoints.
+
+An estimate such as
+\(\mathbb E_{4,N}R_4\le2\mathbb E_{2,N}R_2+3N^2\)
+would give an eventually nonpositive logarithmic response up to an integrable lattice error. That estimate has not been established. Even convergence of this one Binder coordinate could give limit zero and would leave the other normalized source-law coordinates uncontrolled.
+
+### Updated collision route from the parallel units
+
+The [pre-publication peer audit](../work/review-native-collision-and-occupation.md) checks the new finite theorem in the second unit at its pinned source commit. For the original physical defect \(\delta\) and one **native odd component** sampled under its original law, let \(\theta^{\rm na}\) be its collision probability with an independent full-domain component of a sourced plus a sourceless current, sampled with the original source variance. Then
+
+\[
+\delta\le\theta^{\rm na}\le2\delta-\delta^2
+\]
+
+on every finite free ferromagnetic graph. Complete inside-record factors and the surviving source variance were checked; no power law or small-defect hypothesis enters this finite comparison.
+
+For a fixed nonzero nonnegative compact smooth probe and each sufficiently large real \(N\), hold its lattice source fixed while the free outer-box radius \(L\to\infty\). Finite spin moments give \(\delta_{N,L}\to\delta_N=\mathcal B_N/2\). Consequently
+
+\[
+\Theta_N:=\limsup_{L\to\infty}\theta^{\rm na}_{N,L},
+\qquad
+\delta_N\le\Theta_N\le2\delta_N-\delta_N^2.
+\]
+
+In particular, a bound \(\Theta_N\ge\varepsilon>0\) for all sufficiently large real \(N\) would prove
+
+\[
+\mathcal B_N\ge2(1-\sqrt{1-\varepsilon})>0.
+\]
+
+This retained implication uses no infinite-current component law and makes no interchange of source scale with outer volume. It updates the obstacle accurately: the one-native/independent-full-augmented **comparison** is now available, but its uniform positive collision lower bound remains unproved. A statement about two augmented components is a different premise.
+
+The parallel survival-weighted occupation theorem controls its stated moment-transport error at the squared-covariance budget. Removing its factor \(V_D/V\) would change the experiment. Its natural growing mass scale and physical nonmeeting mass quantile add a two-sided power assumption; the latter also assumes a sufficiently small defect. Its occupied union component contains unmarked pieces of the first current and is not an independently sampled native component. The new polynomial and logarithmic defect lower bounds in those conditional routes still tend to zero. They are not used here as the positive anchor.
+
 ## Conditional full-sequence improvement
 
 The [Lee–Yang coordinate theorem](../work/lee-yang-coordinates.md) identifies scalar standardized law convergence with convergence of every ordered normalized inverse-square zero mass p_j, equivalently ℓ¹ convergence of the squared masses. It retains escaping variance as the Gaussian exponential in the canonical entire function; it does not assume that every abstract parameter sequence defines a probability law.
@@ -182,7 +318,7 @@ The current route has reached an explicit obstruction: its available decoupling 
 The remaining estimates on the present route are concrete and independent:
 
 1. Establish full-scale convergence of the low normalized root coordinates for a countable determining positive cone, or an adequate macroscopic signed cluster-response bound. Individual-root estimates must account for the proved merger instability. The omitted high roots already have a uniform summable budget at the displayed cutoff.
-2. Establish one persistent non-Gaussian anchor, for example a positive limiting fourth deficit. A finite-scale non-Gaussian variable does not supply this uniform conclusion.
+2. Establish one persistent non-Gaussian anchor, for example a positive limiting fourth deficit. The newly checked finite native/augmented comparison reduces one concrete route to a uniform positive lower bound on the fixed-source/free-exhaustion quantity \(\Theta_N\) above. The proved positive-probe lower tails and high-zero mass remainder still allow Gaussian limits, as the explicit comparison family demonstrates.
 3. After regular variation identifies κ, establish a finite signed integral of k_ψ(t)−κ, where k_ψ=½∂_t log V_ψ. This is equivalent to a positive finite limit of e^(−2κt)V_ψ(t), and remains separate from regular variation.
 
 The strict target exponent range and the full OS/Möbius assertions also retain their own obligations. No unreviewed endpoint or arbitrary-tangent package is imported to discharge them.
@@ -191,7 +327,7 @@ The strict target exponent range and the full OS/Möbius assertions also retain 
 
 Complete independent reviews accompany the local-odd, Lee–Yang, fourth-moment, block-scale, source-response, convex-moment, and even/all-local proofs. The [finite-check report](research-identities.json) records 52,269 passing comparisons, including 19,078 exact rational comparisons. These validate finite identities and implementations, with explicit binary64 and truncation limits. They do not establish the open asymptotic inputs.
 
-The new [DLR report](dlr-score-identities.json) separately records **371 exact rational checks**: all six degree-five coefficients at three couplings, biased-product coefficients, the missing degree-six term, every possible overlapping cubic-star displacement, and finite Boltzmann contact/covariance/nonlinear integration-by-parts identities. It uses no numerical value of \(\beta_c\) and performs no numerical scaling-limit test. Complete proofs and independent graph/Stein/smoothing reviews establish the infinite-volume statements; the finite checker supplements their algebra.
+The new [DLR report](dlr-score-identities.json) separately records **371 exact rational checks**: all six degree-five coefficients at three couplings, biased-product coefficients, the missing degree-six term, every possible overlapping cubic-star displacement, and finite Boltzmann contact/covariance/nonlinear integration-by-parts identities. It uses no numerical value of \(\beta_c\) and performs no numerical scaling-limit test. Complete proofs and independent graph/Stein/smoothing reviews establish the infinite-volume statements; the finite checker supplements their algebra. An [additional independent smoothing audit](../work/review-dlr-gaussian-smoothing.md) verifies the global estimate with shrinking noise.
 
 The source audit records the accepted IIC version's unchanged needed quantifiers and its theorem renumbering. The continuation also preserves a [pinned thermal and random-domain audit](../work/review-thermal-and-domain-sources.md): the proposed Gaussian quadratic-energy and complete cooling comparisons were already proved in another unit, and are not counted again as new results. Their independent finite arguments are separated from qualified CJN-dependent implications. Prior conditional-centering CLTs are recorded as literature context; the present weighted score and joint-spin statements retain their own complete proofs. All source theorem applications remain tied to their actual state, dimension, and order of limits.
 

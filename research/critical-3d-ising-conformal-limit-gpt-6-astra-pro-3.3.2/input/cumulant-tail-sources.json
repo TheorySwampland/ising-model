@@ -1,0 +1,147 @@
+{
+  "research_date": "2026-10-06",
+  "batch": 8,
+  "previous_unit_commit": "81fc36c4eec8dfb6d7eaaedee695a647ebce5868",
+  "scope": "Actual critical free nearest-neighbor Ising positive-probe bounds and signed source response; no pure power, spin full sequence, or non-Gaussian witness is claimed.",
+  "proof_and_review_files": [
+    {
+      "path": "work/signed-cumulant-current-response.md",
+      "bytes": 17387,
+      "sha256": "99ce2cb9099ee8fe268dc1be0546dee66923d66eccb088787558facd9cfc4742"
+    },
+    {
+      "path": "work/review-signed-cumulant-current-response.md",
+      "bytes": 12611,
+      "sha256": "242613a0761e51afda717e0cf9676172a2a14673d1a67558fdb068926433875b"
+    },
+    {
+      "path": "work/gaussian-dilation-sign-diagnostics.md",
+      "bytes": 22539,
+      "sha256": "cb76c968ab15eeeb0a479a067dce1f1c94256cd1168baf3206050f6e3e4906b7"
+    },
+    {
+      "path": "work/review-gaussian-dilation-and-tails.md",
+      "bytes": 14527,
+      "sha256": "2b308e2c8d4a419c794498d29ce23238d19acda46845cbdb106bc911380c0d2f"
+    },
+    {
+      "path": "work/review-positive-probe-packing.md",
+      "bytes": 10406,
+      "sha256": "060ae85bb9dd990c0abe5e723ff1fc4cea10cb67aa689d530942ce0b7de05c9b"
+    },
+    {
+      "path": "work/positive-tail-lee-yang-mass-bound.md",
+      "bytes": 11763,
+      "sha256": "aa86bd1094cd4d7aa385ec24fb84052e1b9eb7ea95bd167cbba7ee3bc04f6fa5"
+    },
+    {
+      "path": "work/review-positive-tail-lee-yang.md",
+      "bytes": 7276,
+      "sha256": "acfd1ade38b4646af803bcbd8da68dfb580886f8a1ac62762c9d2a4773e86950"
+    },
+    {
+      "path": "work/review-dlr-gaussian-smoothing.md",
+      "bytes": 6013,
+      "sha256": "de4ba9ee49f5131577709f6b08db4efc3bbbf37a340343c0ea97b58421d748b7"
+    },
+    {
+      "path": "work/review-native-collision-and-occupation.md",
+      "bytes": 14944,
+      "sha256": "6f01d63d1b291d19724aacd7e1a9724666dd604dc045e5c97e2ca0f172ff81bf"
+    }
+  ],
+  "primary_sources": [
+    {
+      "authors": "Michael Aizenman and Hugo Duminil-Copin",
+      "arxiv": "1912.07973v4",
+      "url": "https://arxiv.org/html/1912.07973v4",
+      "archived_tex_sha256": "0c232e43c16f80cd41f210b2f31fa64d479c225fc0df12a00cde037bca5082d6",
+      "inspected": "Sections 3.1–3.2, Lemma 3.3, equations (3.6), (3.7), (3.11); Theorem 5.6 and its proof, with the previously recorded Fourier prefactor correction",
+      "adoption": "Dimension-independent finite switching and four-point identities, plus the all-ratio sliding infrared inequality at beta_c in dimension three. Four-dimensional triviality is not imported."
+    },
+    {
+      "author": "Charles M. Newman",
+      "title": "Inequalities for Ising Models and Field Theories which Obey the Lee-Yang Theorem",
+      "journal": "Communications in Mathematical Physics 41 (1975), 1–9",
+      "url": "https://fig.if.usp.br/~marchett/rg/inequalities-ising-models-field-theories-which-obey-lee-yang-theorem_newman.pdf",
+      "inspected": "Theorem 1; Proposition 2, including its proof and sign of the quadratic entire coefficient; prior coordinate audit retained",
+      "adoption": "Positive-source Lee–Yang property and canonical even entire representation; actual-law hypotheses checked through free exhaustion, Schwartz truncation, and scalar tangent limits."
+    },
+    {
+      "authors": "Federico Camia, Christophe Garban and Charles M. Newman",
+      "arxiv": "1307.3926v1",
+      "url": "https://arxiv.org/html/1307.3926v1",
+      "inspected": "Theorem 1.2 and proof outline in Section 1.3",
+      "adoption": "Literature context only. The planar field, exact normalization, RSW, sharp tail and Fourier statements are not imported into dimension three."
+    }
+  ],
+  "previously_audited_native_inputs": [
+    "GKS for positive-coefficient spin polynomials, FKG for increasing events, zero-field spin-flip symmetry, and ordinary four-point pairing",
+    "Fixed positive plateau variance lower bound and Schwartz convolution upper bound, with direct proofs retained in the positive-probe note",
+    "MMS and the all-ratio susceptibility comparison, with no regular-scale or correlation-exponent hypothesis",
+    "Strict axial logarithmic growth is used only in the repeated-endpoint raw-kernel diagnostic, not the packing theorem"
+  ],
+  "prior_unit_source": {
+    "commit": "f0b3f4bdf6165b10c6b543626709258e0f2dc13d",
+    "path": "research/critical-3d-ising-conformal-limit-2/msg/axial-logarithmic-growth.md",
+    "own_audit": "work/review-even-local-fields-source-audit.md"
+  },
+  "comparison_scope": "The Rademacher-series sharpness example and its Gaussian-limit family are independently constructed scalar probability laws. They are not asserted to occur along native Ising lattice scales.",
+  "original_target_status": "Open. Both initial priorities and the non-Gaussian conformal limit retain their unproved estimates.",
+  "concurrent_source_checkpoint": {
+    "commit": "f5ca57e40fb8ed7e8ebd6bdffea1b5a4cb0bacd0",
+    "files": [
+      {
+        "path": "research/critical-3d-ising-conformal-limit-2/msg/native-augmented-collision.md",
+        "blob_sha": "2054dd3117b45bc616415c53e01df5fb7f92c416",
+        "url": "https://github.com/ACACIA0047/ising-model/blob/f5ca57e40fb8ed7e8ebd6bdffea1b5a4cb0bacd0/research/critical-3d-ising-conformal-limit-2/msg/native-augmented-collision.md",
+        "verified_blob_sha": "2054dd3117b45bc616415c53e01df5fb7f92c416",
+        "sha256": "f85d153fc9622c73d73d17e35b404aa174f3ecf817cd85b04b685847df0818f6",
+        "bytes": 17077
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-2/msg/native-augmented-collision-review.md",
+        "blob_sha": "a9eca392f58a6ee406c7b53e5e84b0dc76cb2ebf",
+        "url": "https://github.com/ACACIA0047/ising-model/blob/f5ca57e40fb8ed7e8ebd6bdffea1b5a4cb0bacd0/research/critical-3d-ising-conformal-limit-2/msg/native-augmented-collision-review.md",
+        "verified_blob_sha": "a9eca392f58a6ee406c7b53e5e84b0dc76cb2ebf",
+        "sha256": "c255098f09939ef2947306eb502b5e6a8f359b9f3d05deb7ef3cd38314358764",
+        "bytes": 9648
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/survival-weighted-occupation-transport.md",
+        "blob_sha": "cfb14dd558325f09907670d5dd13cc4e92413cae",
+        "url": "https://github.com/ACACIA0047/ising-model/blob/f5ca57e40fb8ed7e8ebd6bdffea1b5a4cb0bacd0/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/survival-weighted-occupation-transport.md",
+        "verified_blob_sha": "cfb14dd558325f09907670d5dd13cc4e92413cae",
+        "sha256": "07d6e885ca269de4e639c9bcf9eb9a6851d31dcc22bd2150e7b67e80c5003d9e",
+        "bytes": 22376
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/review-survival-weighted-occupation-transport.md",
+        "blob_sha": "c2c55452fdf14dd351f68f4502abd68a9a016b35",
+        "url": "https://github.com/ACACIA0047/ising-model/blob/f5ca57e40fb8ed7e8ebd6bdffea1b5a4cb0bacd0/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/review-survival-weighted-occupation-transport.md",
+        "verified_blob_sha": "c2c55452fdf14dd351f68f4502abd68a9a016b35",
+        "sha256": "f2cc0982ae6ee496d5b64bc4a9551fe55d203899a8a99c13e4f207577d6e9ded",
+        "bytes": 7172
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/defect-controlled-native-hole-neutrality.md",
+        "blob_sha": "5809ae79c8cdb3db7433c1b7402a8c7864c3ba5a",
+        "url": "https://github.com/ACACIA0047/ising-model/blob/f5ca57e40fb8ed7e8ebd6bdffea1b5a4cb0bacd0/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/defect-controlled-native-hole-neutrality.md",
+        "verified_blob_sha": "5809ae79c8cdb3db7433c1b7402a8c7864c3ba5a",
+        "sha256": "c29c3ae453a3835b79ffa05534990d4e06a3c53859332406ceb3b1c22fe69b7a",
+        "bytes": 21046
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-2/msg/native-boundary-interaction.md",
+        "blob_sha": "ab4210d3928a979c96f6174f0ededa88b94774b9",
+        "url": "https://github.com/ACACIA0047/ising-model/blob/f5ca57e40fb8ed7e8ebd6bdffea1b5a4cb0bacd0/research/critical-3d-ising-conformal-limit-2/msg/native-boundary-interaction.md",
+        "verified_blob_sha": "ab4210d3928a979c96f6174f0ededa88b94774b9",
+        "sha256": "34c37aae2d253c5a1a7801610833fb25257740e3da87508a2339e141e41c5d61",
+        "bytes": 19247
+      }
+    ],
+    "audit": "work/review-native-collision-and-occupation.md",
+    "adoption": "Only the fully checked finite native/independent-full-augmented collision comparison and its scalar fixed-source free-exhaustion consequence are newly adopted. The limsup collision criterion does not require infinite full-record convergence. Survival-weighted moment transport and power-dependent mass corollaries retain their exact assumptions and are not used to claim a non-Gaussian witness.",
+    "inherited_review_boundary": "The audit records but does not newly certify the entire predecessor screen/prediction and integer-current localization packages."
+  }
+}
