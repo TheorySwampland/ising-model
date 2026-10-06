@@ -9,6 +9,8 @@ The [manifest](manifest.json) and payload preserve 46 exact source files in ten 
 * `overlap-boundary-historical` is quarantined: its stronger random-induced-domain Gibbs-uniqueness assertion is unverified. The published [selected-free result](../../work/overlap-buffer-saturation.md) does not require it.
 * `superseded-metadata` and the packages' front overlays describe obsolete preparation state. Do not apply their front-page patches or treat their reports as current validation.
 
+The separate [unavailable rooted-contact diagnostic](unavailable-rooted-contact.json) records nine missing source/data files and the original archive hash. Its bodies are not in this checkout or the bundle; the analytic FK-parity obstruction does not use those simulations as premises. No recovery success is claimed for that diagnostic.
+
 ## Inspect
 
 From the unit root, verify all stored bytes without writing:

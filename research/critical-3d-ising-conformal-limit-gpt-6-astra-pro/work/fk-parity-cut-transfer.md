@@ -2,7 +2,7 @@
 
 Research date: 2026-10-04. Pinned remote main: `e6a6260ae7d473cecceb669884e48fe74e1c8c78`. Original obligation: O3, non-Gaussianity of the prescribed critical lattice limit. The attempted route was to turn the preceding numerical marked-contact signal into a lower bound by first controlling ordinary FK clusters and then resampling their affine parity subgraphs. This note disproves a natural UNIFORM conditional transfer premise, even with the correct same-source average, a fixed smooth source, cubic nearest-neighbour geometry, and volume-order overlap of the marked FK clusters. It also identifies the exact cut-rank data needed for a valid conditional lower certificate. No positive critical lower bound is proved.
 
-The previous diagnostic archive is preserved separately; its 13 prepared file hashes were checked against its manifest. It remains an unpublished package, not a silently imported remote batch. Its simulations motivate the attempt but are not premises of any theorem below. See [pending-package record](../input/pending-rooted-contact-package.json). Historical proof/source/checker bytes and the CJN source warning remain unchanged. In particular no coupling monotonicity of Ursell functions is used.
+The previous numerical diagnostic motivated the attempt but is not a premise of any theorem below. Its source/data bytes are unavailable here; the [recovery record](../input/recovery/unavailable-rooted-contact.json) retains the archive identifier and hashes. No coupling monotonicity of Ursell functions is used.
 
 ## 1. Probability spaces and the source weight
 
