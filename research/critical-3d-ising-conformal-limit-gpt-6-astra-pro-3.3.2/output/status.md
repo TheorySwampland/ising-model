@@ -45,7 +45,7 @@ The [growing-block theorem](../work/growing-block-normalization.md), independent
 
 for every fixed finite \(p\ge1\). For \(R\le N\), the corresponding upper estimate holds for every Schwartz test. For \(R/N\to\infty\), the reference residual variance is \(1+O(N/R)\). These actual-model bounds compare smoothing at one observation scale; they give no ratio between the normalizers at two observation scales. They rule out replacing macroscopic blocking by fixed-local projection.
 
-A repaired diagonal construction gives some slowly growing local supports with residual convergence on every Schwartz test and in strong S′. Its thresholds use a test-uniform covariance seminorm and compensate for the varying moment constants. It gives no prescribed polynomial support scale. For majority, the existing absolute Walsh-coefficient constant grows exponentially with the block volume even after projection normalization; this is a limitation of that estimate, not a claim about the best possible moment constant.
+A repaired diagonal construction gives some slowly growing local supports with residual convergence on every Schwartz test and in strong S′. Its thresholds use a test-uniform covariance seminorm and compensate for the varying moment constants. It gives no prescribed polynomial support scale. For majority, the earlier absolute Walsh-coefficient constant grows exponentially with block volume even after projection normalization. The subsequent convex-order theorem below replaces that moment bound by polynomial constants; the earlier exponential calculation remains valid for its specified coefficient constant.
 
 The [source-response bridge](../work/iic-lee-yang-response-bridge.md) and its [review](../work/review-iic-lee-yang-response.md) prove that fixed local odd projection survives all fixed-order geometric derivatives and all compact entire source jets. Separate variance normalization preserves this equivalence when the projection amplitude is nonzero.
 
@@ -57,6 +57,30 @@ The same note gives an exact two-endpoint positive-source example in the prescri
 \]
 
 The formula remains valid through internal mergers when the contour stays uniformly zero free. Local replacement transfers this response; its convergence, vanishing, or integrability for the spin family is still unproved.
+
+## Convex order removes the exponential moment loss
+
+The [coordinate-oscillation theorem](../work/lipschitz-local-odd-moment-comparison.md) and its [two](../work/review-lipschitz-moments-full-sequence.md) [reviews](../work/review-lipschitz-moments-source-audit.md) prove the following. For any real odd spin function F, let \(a_i\) be one-half of its coordinate oscillation and \(H_F=\sum_i a_i\sigma_i\). Then
+
+\[
+\mathbb E\Phi(F)\le\mathbb E\Phi(H_F)
+\quad\text{for every finite convex }\Phi,
+\qquad
+\mathbb E F^{2m}\le(2m-1)!![\operatorname{Var}H_F]^m.
+\]
+
+The convex comparison uses FKG and spin-flip symmetry; the final moment estimate also uses the ordinary linear-spin pairing theorem. No monotonicity of F is required. The direct odd-power expansion supplies an independent proof of the even-moment comparison. This is convex domination by an Ising linear source; it is not full convex domination by a Gaussian variable.
+
+For a local odd O, set \(A_O=\sum_i a_i(O)\). The signed smeared-field bound becomes
+
+\[
+\mathbb E\left|b_N\sum_x\tau_xO f(x/N)\right|^{2m}
+\le(2m-1)!!A_O^{2m}[Q_N^+(f)]^m.
+\]
+
+This replaces the inverse-correlation Walsh constant and gives \(|L(O)|\le A_O\). Majority on m spins has \(A=m\), and its spin-projection-normalized field has moment constant at most \(m^2\). Its residual constant is at most \(m^2+1\). The independent supplement also proves a replica convex-order bound for arbitrary centered functions, with Gaussian even-moment proxy \(2\operatorname{Var}H_F\).
+
+The moment cost has therefore improved from exponential to polynomial for majority. The rate of covariance cancellation for a growing support is still unproved. Linear averages already have \(A=L=1\) at every radius while retaining the macroscopic convolution residual, so uniform moment bounds cannot by themselves close that gap.
 
 ## Evidence and next estimates
 
@@ -74,7 +98,7 @@ The strict target exponent range and the full OS/Möbius assertions also retain 
 
 ## Verification and retained scope
 
-Complete independent reviews accompany the local-odd, Lee–Yang, fourth-moment, block-scale, and source-response proofs. The [finite-check report](research-identities.json) records 52,269 passing comparisons, including 19,078 exact rational comparisons. These validate finite identities and implementations, with explicit binary64 and truncation limits. They do not establish the open asymptotic inputs.
+Complete independent reviews accompany the local-odd, Lee–Yang, fourth-moment, block-scale, source-response, and convex-moment proofs. The [finite-check report](research-identities.json) records 52,269 passing comparisons, including 19,078 exact rational comparisons. These validate finite identities and implementations, with explicit binary64 and truncation limits. They do not establish the open asymptotic inputs.
 
 The source audit records the accepted IIC version's unchanged needed quantifiers and its theorem renumbering. All source theorem applications remain tied to their actual state, dimension, and order of limits.
 

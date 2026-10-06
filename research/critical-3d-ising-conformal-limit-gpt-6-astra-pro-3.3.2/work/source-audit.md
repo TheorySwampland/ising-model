@@ -250,3 +250,8 @@ The independent unit's local-odd amplitude and two-window arguments therefore ke
 
 [Duminil-Copin–Panis 2404.05700](https://arxiv.org/abs/2404.05700) still lists the inspected v2 as its latest version. [Panis 2608.24868v1](https://arxiv.org/html/2608.24868v1), Theorems 1.1–1.2 and Corollary 1.4, gives near-critical mass bounds in d≥4. Those conclusions do not supply a three-dimensional normalization or law limit and are not used as such.
 
+## FKG source check and convex-moment application, 2026-10-06
+
+Fortuin–Kasteleyn–Ginibre, [*Correlation Inequalities on Some Partially Ordered Sets*](https://math.bme.hu/~balint/oktatas/perkolacio/percolation_papers/fortuin_kasteleyn_ginibre.pdf), Commun. Math. Phys. 22 (1971), 89–103, DOI [10.1007/BF01651330](https://doi.org/10.1007/BF01651330), was checked at Proposition 1 and its induction proof, pp. 91–93, and the two-body Ising specialization, pp. 98–99. The theorem’s lattice condition holds for nonnegative pair couplings. FKG itself permits external fields; this unit additionally uses zero field for spin-flip symmetry.
+
+The [new convex-moment argument](lipschitz-local-odd-moment-comparison.md) applies association only to increasing combinations of an observable with its coordinate-oscillation linear majorant. It never assumes association of a nonlinear tilted measure. Its convex-order and odd-power proofs, signed spatial summation, and free-state passages are preserved with two independent reviews. The generalized centered replica argument is in the [proof supplement](review-lipschitz-moments-full-sequence.md), Section 7, with a separate audit. These are deductions proved in this unit; no claim is made that the source paper states those deductions.

@@ -8,7 +8,7 @@ For symmetric linear block averages, the local projection error vanishes with an
 
 Thus a diagonal argument cannot turn the fixed-local projection theorem into an identity for a macroscopic block. At a macroscopic radius a block is a continuum convolution of the field. That convolution remains visible in every normalized covariance tangent.
 
-For block majority, the coefficient constant used in the proved GKS moment comparison is exponentially large in the block volume, even after division by the local spin-projection coefficient. This is a proved limitation of that particular absolute-coefficient estimate, not a lower bound on the optimal moment comparison constant.
+For block majority, the coefficient constant used in the proved GKS moment comparison is exponentially large in the block volume, even after division by the local spin-projection coefficient. This is a proved limitation of that particular absolute-coefficient estimate. The subsequent [convex-moment comparison](lipschitz-local-odd-moment-comparison.md) supplies polynomial constants, so exponential loss is no longer needed for the majority moment bound.
 
 ## 2. Notation and the native covariance bounds used here
 
@@ -439,12 +439,12 @@ Combining (6.3), (6.6), and (6.7),
 \tag{6.9}
 \]
 
-In particular, the coefficient-based normalized moment constant cannot stay bounded as the block grows. This conclusion concerns the constant in the proved parity-toggle estimate. Majority itself is bounded by one, and its Fourier expansion has substantial signed cancellations. A better argument retaining those cancellations could give much smaller constants. Equations (6.6)–(6.9) do not rule that out.
+In particular, the coefficient-based normalized moment constant cannot stay bounded as the block grows. This conclusion concerns the constant in the proved parity-toggle estimate. Majority itself is bounded by one, and its Fourier expansion has substantial signed cancellations. The subsequent [FKG convex-order proof](lipschitz-local-odd-moment-comparison.md) gives such a smaller bound: the coordinate-oscillation sum is m, and after projection normalization it is at most m². Equations (6.6)–(6.9) remain correct for their specified coefficient constant; they are superseded for moment control by that polynomial estimate.
 
 ## 7. Consequence for the scalar normalization route
 
 The fixed-local projection theorem supplies robust microscopic amplitude matching. A diagonal choice extends it to some arbitrarily slowly growing supports. For linear symmetric blocks, the valid relative-support range is quantitatively explicit: radius \(o(N)\), with an \(O((R/N)^2)\) error. On the normalized reference probe this order is sharp: the error has two-sided size \(\min\{1,(R/N)^2\}\). At radius \(\theta N\), the field retains an unavoidable convolution error, and Section 4 proves that error is nonzero for the prescribed lattice.
 
-A renormalization argument must therefore keep the macroscopic convolution or blocking transformation as part of the state map. It cannot replace that transformation by the fixed-local spin projection. For nonlinear block majority, the currently proved moment estimate additionally loses an exponential factor in block volume. The local IIC convergence theorem supplies no uniform growing-support rate that compensates for this loss.
+A renormalization argument must therefore keep the macroscopic convolution or blocking transformation as part of the state map. It cannot replace that transformation by the fixed-local spin projection. For nonlinear block majority, the absolute-coefficient method above loses an exponential factor in block volume, but the companion FKG argument removes this loss and gives polynomial constants. The local IIC convergence theorem still supplies no quantitative growing-support covariance-cancellation rate.
 
-No regular-variation theorem or pure-power amplitude is obtained in this pass. The gained information is a precise valid diagonal regime, a rigorous actual-model obstruction outside that regime, and an explicit quantitative cost for the majority route's existing bound. These determine what a further block estimate would have to change.
+No regular-variation theorem or pure-power amplitude is obtained in this pass. The gained information is a precise valid diagonal regime, a rigorous actual-model obstruction outside that regime, and an explicit diagnosis of the majority route’s earlier coefficient bound. These determine what a further block estimate would have to change.
