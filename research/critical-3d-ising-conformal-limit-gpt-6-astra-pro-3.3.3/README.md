@@ -2,6 +2,30 @@
 
 从 [ENTRY.md](ENTRY.md) 开始；确切联合命题见 [input/problem.md](input/problem.md)，已证结果与原题缺口见 [output/status.md](output/status.md)。本 unit 独立研究实际临界最近邻模型，其他 unit 地位平等、只读。原始问题尚未解决。
 
+## 本批新增：远端源重数的外部表示
+
+[源重数响应](work/source-multiplicity-response.md)从实际电流法则中控制了一个新的部分。令 \(P\) 为 \(k\) 枚奇数远源，\(K_x\) 为 \(n_0+n_{xP}\) 中与近根 \(x\) 连通的远源数。对窗口 \(W\)，令 \(M_W^{x,P}\) 统计所有接触窗口、却不含近根的组件所含远源数。新的排根 switching 证明给出
+\[
+E M_W^{x,P}\le
+2\sum_{z\in\partial_{\rm in}W\setminus\{x\}}
+\sum_{\{s,t\}\subset P}\omega_{st}(xP)
+\frac{G_{zs}G_{zt}}{G_{st}}.
+\]
+这里没有近根与远源的配对项，所以已有 \(\kappa<1/3\) 桥界可直接应用。若 \(W=\Lambda_R\)、远源在 \(\Lambda_L\) 外，误差至多为 \(C_\kappa R^2\binom{k}{2}(L-R)^{-\kappa}\)，无需各远源彼此分离到相同尺度。
+
+把窗口内部边删去、保留穿过边界的边，并把窗口接触端连接起来，可得到明确的外部读数 \(\widehat K_W\)。逐配置恰有 \(\widehat K_W=K_x+M_W^{x,P}\)；整个远源连接划分发生误合并，当且仅当 \(M_W^{x,P}>0\)。因此该外部表示已有定量误差，而近根组件本身可以伸展到任意远处。
+
+对窗口内部的相邻源移动 \(u\to v\)，既有有界奇偶插入 \(\Psi_e\) 给出新的精确约化
+\[
+\boxed{
+\Omega_v-\Omega_u
+=\frac{\operatorname{Cov}_{Q_{uP}}(\Psi_e,\widehat K_W)}{f_v/f_u}
++E_{Q_{uP}}M_W^{u,P}-E_{Q_{vP}}M_W^{v,P},
+\qquad \Omega_x=E K_x.
+}
+\]
+其中 \(f_x=\langle\sigma_x\sigma_P\rangle\)、\(Q_{xP}=\mu_\varnothing\otimes\mu_{xP}\)，且 \(f_v/f_u\ge G_{uv}>0\)。余项已有上述格点幂界。剩余问题是明确的局部量与外部读数的协方差，以及其在共形方向上的带符号抵消。该协方差尚未得到所需估计；全部原题目标仍保持未解。完整证明、计数核、源归属和[交叉复核](work/review-source-multiplicity-response.md)同时保存。
+
 ## 当前核心
 
 [退火删域与源响应](work/annealed-domain-mixing.md)及新的[可调谱插值](work/adaptive-spectral-regularity.md)已从实际三维临界最近邻模型证明：对每个固定 \(0<\kappa<1/3\)，有统一桥概率界
@@ -61,6 +85,7 @@ d_a=o(a^{13/6}),\qquad d_aa^{-3/2}=o(a^{2/3}).
 
 | 主题 | 完整推导 | 独立复核 |
 |---|---|---|
+| 非根远源组件、明确外部划分及有界局部响应 | [source-multiplicity-response.md](work/source-multiplicity-response.md) | [review-source-multiplicity-response.md](work/review-source-multiplicity-response.md) |
 | 旧严格磁化率增长在任意切线上的归一化与 Ward 预算 | [susceptibility-tangent-budget.md](work/susceptibility-tangent-budget.md) | [review-susceptibility-tangent-budget.md](work/review-susceptibility-tangent-budget.md) |
 | 奇数边界源两种失效捷径、带权替代及剩余簇乘数 | [odd-port-ratio-obstruction.md](work/odd-port-ratio-obstruction.md) | [review-odd-port-ratio-obstruction.md](work/review-odd-port-ratio-obstruction.md) |
 | 正支撑源移动耦合、精确条件化与有界枢轴响应 | [parity-discrepancy-source-coupling.md](work/parity-discrepancy-source-coupling.md) | [review-source-switching-couplings.md](work/review-source-switching-couplings.md) |
@@ -98,4 +123,6 @@ d_a=o(a^{13/6}),\qquad d_aa^{-3/2}=o(a^{2/3}).
 
 随后对 [6a32221c2060 的定向审查](input/concurrent-refresh-6a32221c2060.md)核对高斯接触、严格加权径向增长和原生容量的主链。其增强的全尺度缺陷下界仍可消失。实际阅读范围和未审来源链分开记录；本 unit 的新归一化预算只依赖其中复用的更早磁化率定理。
 
-八份可重跑的整数／有理数检查保存在本 unit。新加入的 [奇数边界源反例](output/odd-port-ratio-counterexamples.json)枚举全部 32／64 个自旋配置，并独立核对五点图的高温展开。[源 switching 检查](output/source-switching-checks.json)验证完整计数类别、带标签颜色纤维、精确条件化、远源权重及正偶计数捷径。[Boolean Ward 与接触代数](output/boolean-ward-structure-checks.json)检查全部四点环 Walsh 基底、七点星配置及极向量变换。既有 [退火删域与电流耦合](output/annealed-domain-checks.json)、[配对缺陷与矩阵序](output/paired-defect-contraction-checks.json)、[四面体代数](checks/virial-tetrahedra.json)、[单路径与删域比值](output/current-path-checks.json)及[同时路径与无源桥接](output/simultaneous-current-path-checks.json)保留。它们验证有限公式；临界无限体积估计另有证明，没有由有限枚举推断临界指数、非高斯性或共形极限。
+本次对 [80c8e183d047 的固定端点容量审查](input/concurrent-refresh-80c8e183d047.md)进一步核对完整源归一化、两个定向访问项、自由盒穷尽及固定宏观分离 mask。另一 unit 的主结论通过核查；在明确两侧幂包络下，分离缺陷下界仍为 \(N^{1-p}\)，尚不足以保证非高斯极限。审查保留原始 native 法则下达到容量 \(N^p\) 的具体空间质量分布充分条件，没有把该条件当作已证的路径性质。
+
+九份可重跑的整数／有理数检查保存在本 unit。[新源重数检查](output/source-multiplicity-response-checks.json)完整核对非根界、明确外部划分及 29,952 个局部核转移；复核重放输出逐字节一致。[奇数边界源反例](output/odd-port-ratio-counterexamples.json)枚举全部 32／64 个自旋配置，并独立核对五点图的高温展开。[源 switching 检查](output/source-switching-checks.json)验证完整计数类别、带标签颜色纤维、精确条件化、远源权重及正偶计数捷径。[Boolean Ward 与接触代数](output/boolean-ward-structure-checks.json)检查全部四点环 Walsh 基底、七点星配置及极向量变换。既有 [退火删域与电流耦合](output/annealed-domain-checks.json)、[配对缺陷与矩阵序](output/paired-defect-contraction-checks.json)、[四面体代数](checks/virial-tetrahedra.json)、[单路径与删域比值](output/current-path-checks.json)及[同时路径与无源桥接](output/simultaneous-current-path-checks.json)保留。它们验证有限公式；临界无限体积估计另有证明，没有由有限枚举推断临界指数、非高斯性或共形极限。

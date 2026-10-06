@@ -1,0 +1,295 @@
+{
+  "all_checks_exact": true,
+  "integer_counts_summed_without_truncation": true,
+  "scope": "finite ferromagnets; identities and bounds, no critical rate experiment",
+  "three_port_fixture": {
+    "vertices": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        4,
+        0
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        1,
+        3
+      ]
+    ],
+    "exp_couplings": [
+      "3",
+      "3/2",
+      "2",
+      "2",
+      "3",
+      "3/2",
+      "3/2"
+    ],
+    "moved_sources": [
+      1,
+      3
+    ],
+    "ports": [
+      0,
+      2,
+      4
+    ],
+    "current_states_all_sources": 2187,
+    "total_law_state_counts": [
+      114,
+      120
+    ],
+    "all_two_color_states_summed": true,
+    "multiplicities": {
+      "1": "85321543/30323733",
+      "3": "16704217/6233667"
+    },
+    "nonroot_checks": [
+      {
+        "root": 1,
+        "observation": 3,
+        "nonroot_port_expectation": "801792/10107911",
+        "nonroot_hit_probability": "400896/10107911",
+        "weighted_pair_sum": "151332834635/63710163033"
+      },
+      {
+        "root": 3,
+        "observation": 1,
+        "nonroot_port_expectation": "1929384/10389445",
+        "nonroot_hit_probability": "964692/10389445",
+        "weighted_pair_sum": "29745883/12585945"
+      }
+    ],
+    "common_ensemble_checks": [
+      {
+        "anchor": 0,
+        "signed_product_difference": "-330780/4414201",
+        "v_ownership": "119808/9923023",
+        "u_ownership": "1112148/9923023"
+      },
+      {
+        "anchor": 2,
+        "signed_product_difference": "-29052/4414201",
+        "v_ownership": "62208/3582205",
+        "u_ownership": "18252/716441"
+      },
+      {
+        "anchor": 4,
+        "signed_product_difference": "-7680/401291",
+        "v_ownership": "336384/10347425",
+        "u_ownership": "589824/10347425"
+      }
+    ],
+    "window_checks": [
+      {
+        "window": [
+          1,
+          3
+        ],
+        "boundary": [
+          1,
+          3
+        ],
+        "all_compatible_state_pairs_checked": 156,
+        "total_current_exterior_tv": "20110977/76129264",
+        "multiplicity_difference": "1339672680/9996723979",
+        "coupling_bound": "25218470722357879/2520374049585480",
+        "wired_exterior_identity_exact": true,
+        "wired_port_partition_discrepancy_exact": true,
+        "wired_localization_errors": {
+          "1": "801792/10107911",
+          "3": "1929384/10389445"
+        },
+        "sum_conditional_localization_error": "132471278640/1689446352451"
+      }
+    ]
+  },
+  "five_port_fixture": {
+    "vertices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        4,
+        5
+      ],
+      [
+        5,
+        6
+      ],
+      [
+        6,
+        0
+      ],
+      [
+        1,
+        5
+      ]
+    ],
+    "exp_couplings": [
+      "3/2",
+      "2",
+      "5/4",
+      "3",
+      "4/3",
+      "2",
+      "7/5",
+      "3/2"
+    ],
+    "moved_sources": [
+      0,
+      1
+    ],
+    "ports": [
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "current_states_all_sources": 6561,
+    "total_law_state_counts": [
+      72,
+      72
+    ],
+    "all_two_color_states_summed": false,
+    "multiplicities": {
+      "0": "76424826055747/38860823104775",
+      "1": "120936301532603/65988491878687"
+    },
+    "nonroot_checks": [
+      {
+        "root": 0,
+        "observation": 1,
+        "nonroot_port_expectation": "88698349602816/194304115523875",
+        "nonroot_hit_probability": "36860392495104/194304115523875",
+        "weighted_pair_sum": "51105396721007827001702/32452209570873847010375"
+      },
+      {
+        "root": 1,
+        "observation": 0,
+        "nonroot_port_expectation": "8958397906944/65988491878687",
+        "nonroot_hit_probability": "4167064092672/65988491878687",
+        "weighted_pair_sum": "34900454457628113433846/55106201995240941570655"
+      }
+    ],
+    "common_ensemble_checks": [
+      {
+        "anchor": 2,
+        "signed_product_difference": "720474764359680/27894883052217769",
+        "v_ownership": "16010550319104/178198273067059",
+        "u_ownership": "0"
+      },
+      {
+        "anchor": 3,
+        "signed_product_difference": "458528532480/472794628003691",
+        "v_ownership": "1850249644032/26133078888497",
+        "u_ownership": "235693670400/3733296984071"
+      },
+      {
+        "anchor": 4,
+        "signed_product_difference": "-40338987033600/27894883052217769",
+        "v_ownership": "8817561523200/132378327081413",
+        "u_ownership": "1473085440000/18911189583059"
+      },
+      {
+        "anchor": 5,
+        "signed_product_difference": "-82569032156160/3984983293173967",
+        "v_ownership": "17138556742656/218187634182875",
+        "u_ownership": "38545342857216/218187634182875"
+      },
+      {
+        "anchor": 6,
+        "signed_product_difference": "-1734540428574720/27894883052217769",
+        "v_ownership": "0",
+        "u_ownership": "115636028571648/343712393514833"
+      }
+    ],
+    "window_checks": [
+      {
+        "window": [
+          0,
+          1
+        ],
+        "boundary": [
+          0,
+          1
+        ],
+        "all_compatible_state_pairs_checked": 96,
+        "total_current_exterior_tv": "918508889893651264/3070774469574699545",
+        "multiplicity_difference": "2056518390701180928/15353872347873497725",
+        "coupling_bound": "71965024990935931264302436296/12821835549242686079952152125",
+        "wired_exterior_identity_exact": true,
+        "wired_port_partition_discrepancy_exact": true,
+        "wired_localization_errors": {
+          "0": "88698349602816/194304115523875",
+          "1": "8958397906944/65988491878687"
+        },
+        "sum_conditional_localization_error": "90933210789427949568/518960885358124223105"
+      }
+    ]
+  },
+  "local_bounded_score": {
+    "all_joint_state_transitions": 29952,
+    "source_ratio": "4945/4811",
+    "bounded_score_range": [
+      "5/13",
+      "13/5"
+    ],
+    "score_multiplicity_covariance": "14303632752/632179077673",
+    "score_wired_exterior_covariance": "-81232848/2860538813",
+    "wired_remainder_before": "801792/10107911",
+    "wired_remainder_after": "1929384/10389445",
+    "addition_remainder": "801792/27012557",
+    "deletion_remainder": "1929384/10389445",
+    "nonroot_remainder_bound": "13247127864/49983619895",
+    "multiplicity_change": "-1339672680/9996723979",
+    "normalized_transformed_total_law_exact": true
+  }
+}
