@@ -21,6 +21,12 @@ The CJN auxiliary constrained-sign assertion has a recorded counterexample. The 
 
 Two inherited route restrictions matter immediately: the [fixed-dilation boundary obstruction](../../critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/fixed-dilation-boundary-obstruction.md) rules out full-sequence smallness of its sufficient boundary criterion at fixed dilation; the [cycle budget](../../critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/cycle-budget-variance-capture.md) rules out variance capture by independent preselected networks with the stated low cycle rank. Their existing self-review and finite-check scope is retained; neither is newly independently certified by this initialization.
 
+## Completed investigation
+
+The [axial spectral reduction](../msg/scale-conformal.md), with [independent review](../msg/conformal-audit.md), reduces the complete pure-power covariance requirement to one native asymptotic: `G(n e_1) ~ A n^(-p)`, where `p = 2 Delta_sigma` and `c = A^(-1/2)`. Its converse imports the pinned inherited radiality theorem; the new review does not recertify that theorem. Equivalently, the axial transfer spectral mass must satisfy `M(s) ~ A s^p / Gamma(p+1)`. The actual spectral bounds and bubble divergence remain much weaker. The Duminil-Copin–Panis lower inequality has growing slack for `1 < p < 3/2`, so it cannot be treated as an equation fixing the exponent. No required asymptotic or full-law uniqueness has been proved.
+
+The [primary-source update](../msg/source-frontier.md) found no route-changing theorem among the inspected papers. Its useful scope checks include the still-open polynomial three-dimensional one-arm upper bound and the strict supercritical hypothesis of a recent macroscopic-cluster theorem. Search coverage is explicitly bounded and is not evidence that no proof exists elsewhere. Imported bibliographic records should use the correct name Romain Panis.
+
 ## Current investigation
 
-Independent work addresses native current/FK geometry, normalization and special conformal covariance, current primary literature, and the transfer of microscopic boundary information through a hypothetical Gaussian limit. [Coordination](../msg/research-direction.md) records the concrete questions. No newly proposed claim is promoted before its proof and applicable review are available.
+The plane-information estimate has completed independent review and is being integrated. Native current allocation and covariance-matched observation methods are receiving focused follow-up. [Coordination](../msg/research-direction.md) records the concrete questions. The original obligations above remain open.
