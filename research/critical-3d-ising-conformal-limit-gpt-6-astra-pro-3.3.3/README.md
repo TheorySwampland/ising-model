@@ -2,7 +2,61 @@
 
 从 [ENTRY.md](ENTRY.md) 开始；确切联合命题见 [input/problem.md](input/problem.md)，已证结果与原题缺口见 [output/status.md](output/status.md)。本 unit 独立研究实际临界最近邻模型，其他 unit 地位平等、只读。原始问题尚未解决。
 
-## 本续批：有限盒反射与多项式局部源密度
+## 本续批：单个远源在增长窗口内的定量 IIC 极限
+
+[增长窗内的两源 IIC 比较](work/growing-window-pair-source-iic.md)在实际三维临界最近邻自由态中证明：对每个固定 \(0<\delta<1/12\)，
+
+\[
+\boxed{
+\sup_{\substack{1\le n\le\lfloor N^\delta\rfloor\\x\in\Lambda_n,\ p\notin\Lambda_N}}
+\operatorname{TV}\!\left(
+\mu_{xp}|_{E(\Lambda_n)},\mu_{x\infty}|_{E(\Lambda_n)}
+\right)
+\le C_\delta(\log N)^{-1/2}.}
+\]
+
+观察空间保留第一色的全部内部整数计数。有限图上的受限交换同时保持两色内部计数和全图总计数；原法则的环带加权版本与插入源混合具有一个明确的共同子测度。只要求远端源簇避开内窗，失败项即可由 \(Cn^2/r\) 控制。完整正则环带上的两击不等式给出方差 \(C/L+CMN^{-\kappa}\)，其中 \(\kappa<1/3\)、\(L\ge c\log(M/r)\)。每个有限盒使用自身的完整源分母，先以纯自旋系数控制误差，再取自由极限；没有假设全局连通事件随局部弱收敛而收敛。
+
+结合此前单端口密度 \(L\le Cn^{37}\)，还得到根 \(0\)、\(n=\lfloor(\log N)^\zeta\rfloor\)、任意固定 \(0<\zeta<1/74\) 时
+
+\[
+\boxed{
+\sup_{p\notin\Lambda_N}
+\chi^2\!\left(
+\mu_{0p}|_{E(\Lambda_n)}\ \Vert\ \mu_{0\infty}|_{E(\Lambda_n)}
+\right)
+\le C_\zeta(\log N)^{37\zeta-1/2}\longrightarrow0.}
+\]
+
+[完整独立审读](work/review-growing-window-pair-source-iic.md)核对交换、共同子测度、单一基准法则上的二阶矩、极限次序和参数范围。此处只处理一个远源。一般固定奇数源的证明仍含联合内部／外部混合模 \(\mathfrak c_n(R)\)；上述局部结论不替代该模，也未给出除以网格后的共形一阶抵消。
+
+## 同批：局部固定自旋后的通量余项与谱比较
+
+[局部固定自旋余项](work/local-pin-flux-remainder.md)从有限自由立方体的精确四点余项中提取一项确定的抵消。令 \(C\) 为相关矩阵、\(A\) 为邻接矩阵、\(d\) 为外邻边数，\(s_y=\sum_{x\sim y}C_{xy}\)、\(D_s=\operatorname{diag}(s_y)\)，并记 \(t=\tanh\beta\)、\(\varphi=tCd\)，则
+
+\[
+\widetilde T=C(A-D_s)\ge0,\qquad
+\mathcal R^{\rm rem}=\mathcal R-CD_sC\ge0
+\quad\text{逐项成立},
+\]
+
+\[
+C'=\widetilde TC-\mathcal R^{\rm rem},\qquad
+\varphi'=\frac{t'}t\varphi+\widetilde T\varphi-t\mathcal R^{\rm rem}d.
+\]
+
+每个非对角列项是固定 \(\sigma_y=+\) 后的条件协方差之和。保留双真空分区的 ghost 公式和删去单顶点后的长度至多四绕路给出半径一致的下界。对每个固定 \(\beta>0\)、\(R\ge1\)，
+
+\[
+\boxed{
+\frac{\gamma_\beta}{3}\rho(CA)
+\le\rho(\widetilde T)\le\rho(CA),\qquad
+\gamma_\beta=e^{-12\beta-72\beta(\tanh\beta)^{-4}}>0.}
+\]
+
+所以只做这项局部抵消、再优化全局正权重范数，不能改变原算子的半径幂次。实际临界谱值仍只定位于 \([cR,CR^2]\)，未断言它是 \(\Theta(R^2)\)。完整 \(\mathcal R^{\rm rem}\)、指定根和边界轮廓可能提供的进一步抵消继续待研究。[完整根审读](work/review-local-pin-flux-remainder.md)核对重复端点、每列条件态、两个分区因子、删点插值和 Perron 比较。原题 O1–O5 继续未解。
+
+## 此前续批：有限盒反射与多项式局部源密度
 
 [有限盒反射与多项式密度](work/finite-cube-reflection-polynomial-density.md)补出了同一自由立方体内部的合法源反射。把镜面右侧的边与其左侧镜像配对，固定其余左侧电流；对配对总流中由总计数决定的路径换色，源分区满足精确受限恒等式。此构造只要求右侧的反射像包含在图内，保留完整计数、源碰撞及镜面顶点的奇偶。
 
@@ -32,7 +86,7 @@ G^H(v,v')\ge\kappa_R
 
 端口仍可紧贴窗口外侧，彼此无需分离。幂次来自明确的有限盒连接，尚未优化。完整内部 TV 与边界奇偶 TV 相等，且 \(\chi^2\le C_kR^{20k+17}\operatorname{TV}\)。[完整独立审读](work/review-finite-cube-reflection-polynomial-density.md)核对每个分色的权重、临界判据的方向、全部盒子的外部包含和分母。ADTW 的原始反射证明与本稿的有限域推广分别保留其假设。
 
-增长窗的密度成本现在已有多项式预算。边界响应 \(d(R)\) 与局部混合 \(\eta_k(R,m)\) 的所需速率、以及除以网格后的有符号配对，继续未解；这份下界也没有证明临界通量为 \(o(R)\)。原始联合问题尚未解决。
+这份证明给出增长窗的多项式密度成本；本续批进一步取得上述单远源的增长窗 TV 及对数窗 \(\chi^2\) 速率。边界响应 \(d(R)\)、一般奇数源的联合混合及除以网格后的有符号配对继续未解；这份下界也没有证明临界通量为 \(o(R)\)。原始联合问题尚未解决。
 
 ## 此前续批：完整局部源密度的半径成本
 
@@ -76,7 +130,7 @@ C_\beta'=C_\beta A C_\beta-\mathcal R_\beta,
 cR\le\rho(C_{\beta_c}^{\Lambda_R}A_{\Lambda_R})\le CR^2.
 \]
 
-左侧来自有限域临界割集和互不重叠的内壳求和；没有把全空间两点下界直接搬进自由盒。[完整根审读](work/review-free-boundary-flux-differential-operator.md)保留重复标记的对角抵消、非交换传播、权重导数及两个谱估计的不同范围。实际四点负余项的定量作用仍未控制；原题 O1–O5 继续未解。
+左侧来自有限域临界割集和互不重叠的内壳求和；没有把全空间两点下界直接搬进自由盒。[完整根审读](work/review-free-boundary-flux-differential-operator.md)保留重复标记的对角抵消、非交换传播、权重导数及两个谱估计的不同范围。本续批已提取上面的局部固定自旋抵消，并证明其全局谱值与原算子同阶；完整剩余四点负项的定量作用仍未控制。原题 O1–O5 继续未解。
 
 ## 此前续批：有限边界上的根源响应与反向鞅
 
@@ -511,6 +565,8 @@ d_a=o(a^{13/6}),\qquad d_aa^{-3/2}=o(a^{2/3}).
 
 | 主题 | 完整推导 | 独立复核 |
 |---|---|---|
+| 单远源的幂次增长窗 TV 速率与对数窗完整计数 \(\chi^2\) 极限 | [growing-window-pair-source-iic.md](work/growing-window-pair-source-iic.md) | [review-growing-window-pair-source-iic.md](work/review-growing-window-pair-source-iic.md) |
+| 局部星形抵消、条件协方差及半径一致的 Perron 比较 | [local-pin-flux-remainder.md](work/local-pin-flux-remainder.md) | [review-local-pin-flux-remainder.md](work/review-local-pin-flux-remainder.md) |
 | 根重数协方差的双符号、均匀诱导立方域与远端点反例 | [rooted-multiplicity-covariance-sign.md](work/rooted-multiplicity-covariance-sign.md) | [review-rooted-multiplicity-covariance-sign.md](work/review-rooted-multiplicity-covariance-sign.md) |
 | 实际临界增广模、偶源外部测度比较与真空颜色响应 | [deterministic-window-augmentation-modulus.md](work/deterministic-window-augmentation-modulus.md) | [review-deterministic-window-augmentation-modulus.md](work/review-deterministic-window-augmentation-modulus.md) |
 | 折叠随机域的完整源权重与逐记录镜面补偿障碍 | [dobrushin-folded-domain-source-weights.md](work/dobrushin-folded-domain-source-weights.md) | [review-dobrushin-folded-domain-source-weights.md](work/review-dobrushin-folded-domain-source-weights.md) |

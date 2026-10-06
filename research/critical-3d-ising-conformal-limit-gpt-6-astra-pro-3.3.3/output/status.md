@@ -1,10 +1,149 @@
 # 当前状态
 
-更新：2026-10-06，续批。**原始联合问题尚未解决。** 完整题面见 [input/problem.md](../input/problem.md)。最新续批用有限自由盒中的反射恒等式证明盒心到指定面中心的 \(cR^{-2}\) 下界，再由完全位于洞外的有限盒连接，将实际临界模型的完整内部源密度成本改善为 \(C_kR^{20k+17}\)。该界适用于任意固定奇数个外侧端口，包括紧贴割集的情形。增长窗口的一阶有符号配对仍缺定量控制。此前的半径指数证明、自由边界微分算子、边界反向鞅及平方预算、平方磁化率界、完整源返回通量、局部源色 IIC、统一奇响应和二次环带改进均保留。
+更新：2026-10-06，续批。**原始联合问题尚未解决。** 完整题面见 [input/problem.md](../input/problem.md)。最新续批从有限图受限切换出发，在实际三维临界模型中证明单个远源的完整内部电流法则以 \(C_\delta(\log N)^{-1/2}\) 趋近 IIC，观察窗可增长到 \(N^\delta\)、任意固定 \(\delta<1/12\)。结合已证的 \(C_kR^{20k+17}\) 源密度，单端口还得到半径 \((\log N)^\zeta\)、\(\zeta<1/74\) 的完整计数 \(\chi^2\) 收敛。另一条推导从四点余项中提取局部固定自旋抵消，并证明修正正算子的 Perron 值与原算子相差至多半径无关常数。一般奇数源的联合混合、完整四点余项和增长窗口的一阶有符号配对继续未解。此前全部证明与来源保留。
 
 此前的任意固定奇数远源外部总电流混合、相对多点根平移、完整标记划分稳定和逐方向归一化根协方差趋零均保留。相关有限图反例表明增广误差与精确两点匹配仍不足以代替实际空间混合；原生折叠权重在完整均匀立方盒上可按面积指数增长。完整多桥反射补偿、固定纯幂全标度极限和原题其余联合要求继续未解。既有统一桥界、向量接触白噪声、Boolean Ward 交换、切线矩预算、精确源运输和正场乘积响应均保留。
 
-## 最新局部密度：有限盒反射给出多项式预算
+## 最新实际定理：单远源的增长窗 IIC 速率
+
+[增长窗两源 IIC 比较](../work/growing-window-pair-source-iic.md)固定实际临界最近邻自由态，记 \(\mu_{xp}\) 为源 \(\{x,p\}\) 的单电流法则、\(\mu_{x\infty}\) 为既有根电流 IIC。定义
+
+\[
+\eta_1(n,N)=\sup_{\substack{x\in\Lambda_n\\p\notin\Lambda_N}}
+\operatorname{TV}\!\left(
+\mu_{xp}|_{E(\Lambda_n)},\mu_{x\infty}|_{E(\Lambda_n)}
+\right).
+\tag{GI1}
+\]
+
+这里保留全部非负整数 counts。对每个固定 \(0<\delta<1/12\)，新结论是
+
+\[
+\boxed{\sup_{1\le n\le\lfloor N^\delta\rfloor}\eta_1(n,N)
+\le C_\delta(\log N)^{-1/2}.}
+\tag{GI2}
+\]
+
+### 保留内部两色的有限受限交换
+
+在每个有限自由图中，令 \(Q=\mu_{xp}\otimes\mu_0\)、\(\gamma_z=\mu_{xz}\otimes\mu_{zp}\)、\(a_z=G_{xz}G_{zp}/G_{xp}\)。事件 \(\mathcal E_z\) 要求总电流中存在一个源为 \(\{z,p\}\)、支撑避开内部边 \(E(\Lambda_n)\) 的子电流。交换这部分的颜色，恰好保持两色的全部内部计数和全图总计数 \(Y\)，并给出
+
+\[
+Q(\mathbf1_{\mathcal E_z}\,dY)
+=a_z\gamma_z(\mathbf1_{\mathcal E_z}\,dY),
+\qquad
+\mathcal E_z\subset I_z=\{x\leftrightarrow z\},\quad Q(I_z)=a_z.
+\tag{GI3}
+\]
+
+在同一 \(Q\) 下对 \(L\) 个完整正则环带加权求和，取 \(U=L^{-1}\sum_k A_k^{-1}\sum_{z\in\mathcal A_k}\mathbf1_{I_z}\)、\(A_k=\sum_{z\in\mathcal A_k}a_z\)。\(UQ\) 与 \(\sum_{k,z}a_z(LA_k)^{-1}\gamma_z\) 有由 (GI3) 给出的共同子测度。因此完整内部第一色的 TV 至多 \(\tfrac12\sqrt{\operatorname{Var}_Q U}+\rho\)，其中 \(\rho\) 是该共同子测度缺失的质量。
+
+第二色 \(zp\) 的源簇若避开内窗，就提供所需子电流。经首次内边界命中及普通 switching，\(\rho\) 的有限图上界是边界两点桥和。已有相对梯度界使远腿比值一致有界，得到 \(\limsup_\Gamma\rho^\Gamma\le Cn^2/r\)。无关真空分量可以接触窗口，这里没有引入整个真空跨环事件。
+
+### 二阶矩、自由极限与参数
+
+完整正则环带选在 \(r\le R_k\le M/2\)，彼此具有固定乘法间距。有限两击界保留分母 \(G_{xp}\)，逐项以有限自旋系数作上界。外层正则性控制 \(R_k/R_l\)，按选出尺度的顺序使用 P4 控制 \(g_l/g_k\)，同尺度项由 P1 和 P3 控制。结合既有实际相对梯度 \(C_\kappa |p|^{-\kappa}\)、\(\kappa<1/3\)，得到
+
+\[
+\limsup_{\Gamma\uparrow\mathbb Z^3}\operatorname{Var}_{Q^\Gamma}U^\Gamma
+\le C\left(L^{-1}+MN^{-\kappa}\right).
+\tag{GI4}
+\]
+
+每个有限盒的 \(a_z,A_k,U\) 都使用该盒自身的分区函数，因而均值始终恰为一。自由极限仅通过有限组纯自旋上界和内部局部法则进行，没有使用全局连通事件的弱连续性。给定边奇偶后，内部整数 counts 的条件核是按偶数／奇数条件化的独立 Poisson 核，计数仍无上限；核与源和环境无关，奇偶支撑互不相交，所以完整计数 TV 与有限奇偶向量 TV 相等。
+
+远端相关腿从环带混合的权重中移除时保留 \(CMN^{-\kappa}\) 误差，得到与远端点无关的共同内部混合。固定内窗和环带，再令另一个远端点趋于无穷，使用既有 IIC 极限及三角不等式，得
+
+\[
+\boxed{\eta_1(n,N)
+\le C_{\kappa,\gamma}
+\left[L^{-1/2}+(MN^{-\kappa})^{1/2}+\frac{n^2}{r}\right].}
+\tag{GI5}
+\]
+
+Panis 的正则尺度定理允许任意固定 \(\gamma>2\)、\(r^\gamma\le M/2\)，并给 \(L\ge c_\gamma\log(M/r)\)。选 \(r\asymp N^\alpha\)、\(M\asymp N^b\)，满足 \(2\delta<\alpha\)、\(\gamma\alpha<b<\kappa<1/3\)，就得到 (GI2)。这组参数对每个 \(\delta<1/12\) 可选；没有包含端点。
+
+### 单端口的完整计数 \(\chi^2\) 推论
+
+只在本段固定根 \(0\)。此前多项式密度给 \(L\le Cn^{37}\)，而 \(\chi^2\le\|L\|_\infty\operatorname{TV}\)。于是 \(n=\max\{1,\lfloor(\log N)^\zeta\rfloor\}\)、\(0<\zeta<1/74\) 时
+
+\[
+\boxed{
+\sup_{p\notin\Lambda_N}
+\chi^2\!\left(
+\mu_{0p}|_{E(\Lambda_n)}\ \Vert\ \mu_{0\infty}|_{E(\Lambda_n)}
+\right)
+\le C_\zeta(\log N)^{37\zeta-1/2}\longrightarrow0.}
+\tag{GI6}
+\]
+
+这里的密度方向明确为有限源相对于 IIC，观察空间明确为全部内部计数。[完整独立审读](../work/review-growing-window-pair-source-iic.md)逐项重建有限交换、共同子测度、两击 records、正则尺度求和、极限次序及参数。一般奇数端口的局部源色证明仍含联合内部／外部模 \(\mathfrak c_n(R)\)；(GI2) 不控制该模。对数速率也未闭合边界响应配对除以网格平方的预算，未据此宣称共形导数或 O1–O5。
+
+### 核对与共形一阶关口的接口
+
+本续批另对[边界反向鞅](../work/boundary-parity-source-martingale.md) (29)–(33) 作了定向核查。固定邻接根 \(u,w\) 与奇数远源 \(P\)，令 \(W_j\) 为避开 \(P\) 的递增窗口、\(D_j=H_j-H_{j+1}\)。取更大内窗 \(V=\Lambda_s(u)\) 包含 \(W_J\) 的全部穿界边且仍避开 \(P\)，并记 \(L_V^P=d(\mu_{uP}|_{E(V)})/d(\mu_{u\infty}|_{E(V)})\)。\(D_j\) 在这个共同观察空间可测；有限源和 IIC 下的均值都为零，所以逐项精确有
+
+\[
+\langle D_j,L_V^P-1\rangle_{\mu_{u\infty}}
+=E_{\mu_{uP}}D_j-E_{\mu_{u\infty}}D_j=0
+\quad(j<J),
+\qquad
+r_P-1=\langle H_J,L_V^P-1\rangle_{\mu_{u\infty}}.
+\tag{GI7}
+\]
+
+这里第二式直接来自两种法则下 \(H_J\) 的均值。因而平方函数中的已分解尺度并不为这个配对额外提供 \(J^{-1/2}\)；所有均值响应保留在末层。对单远源，(GI6) 与已有 \(E H_J^2\le(t^{-1}-t)d(W_J)\) 给出的仍只是 \(\sqrt{d(W_J)}(\log N)^{37\zeta/2-1/4}\) 级预算。没有由此产生网格 \(a\) 的因子。此处使用的密度始终在有限内窗上，不是有限源相对于 IIC 的完整外部密度。
+
+[弱分部积分](../work/first-order-conformal-gap.md) (7)–(10) 允许将网格差分移到光滑测试函数上，仍留下指定特殊共形向量场下的有符号极限响应。尺度条件期望差 \(D_j\) 本身没有给出空间通量表示；不同根的 IIC 也不能视作同一法则下的正交族。这项接口核查由 reflected investigator 提出，root 重新核对已发表鞅恒等式、窗口包含及弱差分公式；没有将既有恒等式记为新的鞅定理。
+
+## 同批实际比较：局部固定自旋抵消后的正算子
+
+[局部固定自旋余项](../work/local-pin-flux-remainder.md)在任意固定 \(\beta>0\) 的自由立方体 \(S=\Lambda_R\)、\(R\ge1\) 中，令 \(C\) 为相关矩阵，\(A\) 为无向邻接矩阵，\(s_y=\sum_{x\sim y}C_{xy}\)、\(D_s=\operatorname{diag}(s_y)\)，且 \(\mathcal R_{au}=-\sum_{\{x,y\}}U_4(a,u,x,y)\)。含重复端点的精确 singleton transport 分别在 \(x,y\) 上给出下界，取平均后逐无向边求和，恰好得到
+
+\[
+\mathcal R^{\rm rem}:=\mathcal R-CD_sC\ge0
+\quad\text{逐项},\qquad
+C'=C(A-D_s)C-\mathcal R^{\rm rem}.
+\tag{LP1}
+\]
+
+没有额外二倍因子，也未宣称 \(\mathcal R^{\rm rem}\) 半正定。令 \(\widetilde T=C(A-D_s)\)，则对 \(a\ne y\)
+
+\[
+\widetilde T_{ay}
+=\sum_{x\sim y}\operatorname{Cov}_{\sigma_y=+}(\sigma_a,\sigma_x)\ge0,
+\qquad\widetilde T_{yy}=0.
+\tag{LP2}
+\]
+
+每一列对应各自的条件态。删去 \(y\) 后，剩余模型只在其至多六个邻居上带总强度至多 \(6\beta\) 的非负外场。精确双流 ghost 协方差公式中限制两色全部 ghost 计数为零，保留两个归一化分区，给 \(\operatorname{Cov}_h(a,b)\ge e^{-2\sum h_z}G^{S\setminus\{y\}}_{ab}\)，包含 \(a=b\) 的方差情形。立方体中任意两个被删顶点的邻居有长度至多四的删点绕路；恢复至多六条边并积分 \(\partial_{K_z}\log C^K_{ab}\le12t^{-4}\)，给出半径一致的删点比较。于是
+
+\[
+\gamma_\beta\bigl(CA-\operatorname{diag}(CA)\bigr)
+\le\widetilde T\le CA,
+\qquad\gamma_\beta=e^{-12\beta-72\beta t^{-4}},\quad t=\tanh\beta.
+\tag{LP3}
+\]
+
+记 \(B=CA-\operatorname{diag}(CA)\)。\(\operatorname{diag}(CA)\le6I\)、\(B\ge A\)、\(\rho(B)\ge3\)，所以加性常数可吸收，得到
+
+\[
+\boxed{\frac{\gamma_\beta}{3}\rho(CA)
+\le\rho(\widetilde T)\le\rho(CA).}
+\tag{LP4}
+\]
+
+对通量向量 \(\varphi=tCd\) 仍保留精确方程
+
+\[
+\varphi'=\frac{t'}t\varphi+\widetilde T\varphi
+-t\mathcal R^{\rm rem}d.
+\tag{LP5}
+\]
+
+因此这项局部抵消与随后全局正权重优化不能改变原正算子的半径幂次。实际临界 \(\rho(CA)\) 和 \(\rho(\widetilde T)\) 均只有 \([cR,CR^2]\) 范围，未证明实际 \(R^2\) 阶。完整余项、指定根和边界轮廓上的更强抵消未被排除；随温度移动的权重还须保留其自身导数。[完整根审读](../work/review-local-pin-flux-remainder.md)重建全链，保留原提案协作和输入对象 pins。原始问题仍未解决。
+
+## 此前局部密度：有限盒反射给出多项式预算
 
 [有限盒反射与多项式密度](../work/finite-cube-reflection-polynomial-density.md)先在有限零场图中证明一个允许额外左侧边的反射恒等式。镜面 \(P_0\) 固定，右侧 \(V_+\) 的镜像包含在左侧，右侧各边的镜像具有相同耦合，且没有直接跨越镜面的左右边。对于唯一严格右侧源 \(x\) 及左侧或镜面上的根 \(a\)，令 \(\mathcal D_x\) 为配对总流中的 \(\theta x\) 到镜面连通事件。则
 
@@ -78,7 +217,7 @@ w_\Gamma(n)\mathbf1_{\mathcal D_x}.}
 \tag{PM7}
 \]
 
-幂次仅记录这条明确厚盒链的成本，未作最优性主张。近割集端口给出的 \(L\ge cR\) 仍成立，与该上界相容。\(d(R)\) 和 \(\eta_k(R,m)\) 的增长窗速率没有随本证明获得；(PM7) 除以网格平方后的预算继续未闭合。下界 (PM3) 也不能给出 \(\varphi_0(\Lambda_R)=o(R)\)。[完整独立审读](../work/review-finite-cube-reflection-polynomial-density.md)核对全部分色、域包含、源分母、来源假设与这些限制。原题 O1–O5 仍未解决。
+幂次仅记录这条明确厚盒链的成本，未作最优性主张。近割集端口给出的 \(L\ge cR\) 仍成立，与该上界相容。这份密度证明自身没有给出增长窗混合率；本续批另证明 (GI2) 的单远源 TV 与 (GI6) 的对数窗 \(\chi^2\) 率。\(d(R)\) 和一般奇数源的联合模继续未定量，(PM7) 除以网格平方后的预算继续未闭合。下界 (PM3) 也不能给出 \(\varphi_0(\Lambda_R)=o(R)\)。[完整独立审读](../work/review-finite-cube-reflection-polynomial-density.md)核对全部分色、域包含、源分母、来源假设与这些限制。原题 O1–O5 仍未解决。
 
 ## 此前局部密度：半径指数成本与完整内部法则
 
@@ -143,7 +282,7 @@ L_P^W(T)=\frac{g_{P\cup T}^H}{g_{\{u\}\cup P}\lambda_H(T)}
 
 给定 \(T\)，内部完整 counts 在两种律下的条件核同为 \(\mu^W_{\{u\}\triangle T}\)。反过来，\(T=\{u\}\triangle\partial n_{\rm in}\) 可由内部 counts 恢复。因此 (RD6) 也是全部内部法则的精确 Radon–Nikodym 密度，且两种观察空间上的 TV 与 \(\chi^2\) 分别相等。
 
-令 \(\eta_k(R,m)\) 为所有 \(P\subset\Lambda_m^c\)、\(|P|=k\) 的局部 TV 上确界。已有局部源色 IIC 定理只给固定 \(R\) 时 \(\eta_k(R,m)\to0\)。现在有
+令 \(\eta_k(R,m)\) 为所有 \(P\subset\Lambda_m^c\)、\(|P|=k\) 的局部 TV 上确界。此前局部源色 IIC 定理给固定 \(R\) 时 \(\eta_k(R,m)\to0\)；单远源的增长窗定量增强见本续批 (GI2)。这份半径指数证明给
 
 \[
 \boxed{\chi^2(q_W^P\Vert\pi_W)
@@ -159,7 +298,7 @@ L_P^W(T)=\frac{g_{P\cup T}^H}{g_{\{u\}\cup P}\lambda_H(T)}
 \tag{RD8}
 \]
 
-没有得到 \(d(W)\) 或 \(\eta_k(R,m)\) 在增长窗口上的所需速率，除以网格 \(a^2\) 后的预算继续未闭合。
+这份半径指数证明自身没有得到增长窗速率。最新单远源增强为 (GI2)–(GI6)，但 \(d(W)\)、一般奇数源的联合模和除以网格 \(a^2\) 后的预算继续未闭合。
 
 ### 近割集端口给出的限制
 
@@ -1832,7 +1971,7 @@ v_0(n,R)\le|\partial\Lambda_n|\mathcal J_*(R-n).
 
 固定奇场的核心自旋投影明确归于 plain unit 已存在的有界奇偶插入证明；3.3.2 提供阶乘插入的另一份证明及额外结果。本次新增导数分类、统一桥界和删域比较均说明其直接依赖。DSS 四阶正切片同样保留既有来源，没有作为本 unit 的原创结果。
 
-ADC 的 switching、MMS、正谱与临界上下界逐项按版本核对；Panis 只按实际无限体积、固定内窗及指定源配置使用。没有引入有限体积统一混合、任意边界源混合或四维高斯结论。各证明及[仓库读取记录](../input/repository-audit.md)保存具体提交、blob、文献公式和未重建的依赖。
+ADC 的 switching、MMS、正谱与临界上下界逐项按版本核对；Panis 的 IIC 极限按实际无限体积、固定内窗及指定源配置使用，正则尺度定理另按其 \(r^\gamma\le M/2\)、\(\gamma>2\) 的一致量词使用。最新增长窗率来自这里保留的有限交换和二阶矩推导。没有引入有限体积统一混合、任意边界源混合或四维高斯结论。各证明及[仓库读取记录](../input/repository-audit.md)保存具体提交、blob、文献公式和未重建的依赖。
 
 两份新增精确检查已通过：
 
