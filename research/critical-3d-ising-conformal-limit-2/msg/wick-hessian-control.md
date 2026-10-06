@@ -494,6 +494,8 @@ A bounded patch has a cover by \(O(\varepsilon^{-2})\) enlarged squares of side 
 
 ## Scope
 
+The later [bulk extension](bulk-hessian-control.md), with [independent review](bulk-hessian-review.md), checks this proof's geometric inputs for three-dimensional records throughout \(1/2<\Delta<1\). Its cubic-diagonal threshold is \(p<2\), and it includes the logarithmic second convolution at \(p=3/2\). This changes the observation geometry; the plane range proved here remains \(p<4/3\).
+
 The auxiliary rescaling proof alone controls triple collisions and leaves separated close pairs. The matched-Hessian argument (P1) closes that pair issue for unmarked tensors without a simultaneous centered-energy inequality. Neither argument proves the proposed pointwise cycle-cover bound.
 
 The marked statement accompanying (4) remains a triple-collision assertion. A source posterior conclusion requires a separate marked argument or a native enlarged experiment; it is not inferred from that marked triple estimate. The Gaussian moment consequence is conditional on the stated Gaussian branch. No Gaussianity, non-Gaussianity, microscopic boundary saturation, or original critical-limit theorem is established merely by the covariance envelope.

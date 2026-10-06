@@ -254,6 +254,8 @@ This is not a contradiction by itself. A separately proved uniform microscopic s
 
 ## Scope and review
 
+The dimension-independent auxiliary-source argument here also applies to the [later bulk-Hessian theorem](bulk-hessian-control.md). Its separately reviewed geometric estimates yield unchanged-source prediction for fixed volume slab records throughout \(1/2<\Delta<1\). The [Gaussian slab calculation](gaussian-locality-transfer.md) identifies a positive limiting averaged cross covariance in that full interval. Neither extension enlarges the plane exponent range of the theorem above.
+
 The Gaussian branch remains hypothetical. Neither the target critical limit nor its Gaussianity is being established here. The separate uniform microscopic boundary-saturation estimate, including the large-strength and growing-patch limits needed by that route, remains unresolved. This result supplies no same-realization source profile modulus SC; it avoids that sufficient criterion by using the complete unmarked joint experiment.
 
 The companion likelihood theorem has passed its separate full proof reviews. This mixed-record/source transfer and the conditional trace residual passed [fresh independent review](source-filtering-review.md), including the common finite-box sequence, every cell normalization, and the unchanged source. No commit is made.
