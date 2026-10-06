@@ -1,0 +1,80 @@
+{
+  "unit": "Ising 3.3.1",
+  "certificate": {
+    "source_monomials": 330,
+    "source_orbits": 19,
+    "symmetries": 48,
+    "coupling_degree": 48,
+    "intervals": 4,
+    "coefficient_polynomials": 196,
+    "full_source_coefficient_identities": 64680,
+    "recipe_count": 16,
+    "square_multipliers": 911,
+    "positive_monomial_multipliers": 2487,
+    "negative_plain_transform_example": {
+      "source": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "power": 2,
+      "value": "-2"
+    }
+  },
+  "finite_regression": {
+    "cube": [
+      {
+        "t": "3/5",
+        "current_class_states": 531441,
+        "quadratic_component_equalities": 9180,
+        "source_profiles": 3,
+        "margin": [
+          "33984829473766449975654655107072/173550238301263916168212890625",
+          "0",
+          "39922660054361399138582472740352/173550238301263916168212890625"
+        ]
+      },
+      {
+        "t": "24/25",
+        "current_class_states": 531441,
+        "quadratic_component_equalities": 9180,
+        "source_profiles": 3,
+        "margin": [
+          "564757186034370953841350067901057389367952672370330159074512613064155472/5019896423965616911990896673236520630775499834626936353743076324462890625",
+          "0",
+          "643291179572598256873169624165244210320676417227681952975083754567695217/5019896423965616911990896673236520630775499834626936353743076324462890625"
+        ]
+      }
+    ],
+    "gluing": [
+      {
+        "vertices": 6,
+        "edges": 7,
+        "margin": "373462786608880432896/3637606613857230125",
+        "effective_root_potentials": [
+          "1316/555",
+          "3676/1059"
+        ]
+      },
+      {
+        "vertices": 7,
+        "edges": 9,
+        "margin": "2133392080217728/25395869211897",
+        "effective_root_potentials": [
+          "4160/2451",
+          "60/19"
+        ]
+      }
+    ],
+    "negative_control": {
+      "six_cycle_margin": "-140057232131897394430881687552/35886374018119907493228702810734401",
+      "six_cycle_factor_two_margin": "567787197122843406140118170931781250/35886374018119907493228702810734401",
+      "false_single_root_margin": "-1166/390625"
+    }
+  },
+  "scope": "All-source/all-coupling isolated cube certificate, analytic articulation-tree closure; no full cubic-lattice theorem.",
+  "oracle_sha256": "e7fa77a12fdc325e2965eb54a20fea9c97ef31f737eea0c69755e2e254d3855c",
+  "recipe_sha256": "18fe898b4819311584a8683812131c33dded5402f0f0b8d0af9cfff2c11fee83",
+  "checker_sha256": "9c981661f8f9c2b489ac8f371ee3641e584dbe5a00e5b11f08ce897e00c65081"
+}

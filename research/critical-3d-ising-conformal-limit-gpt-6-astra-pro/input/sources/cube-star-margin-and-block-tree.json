@@ -1,0 +1,96 @@
+{
+  "unit": "Ising 3.3.1",
+  "research_date": "2026-10-07",
+  "baseline": "e9edc94d1622c33f8b807ad1bb9c20044298184e",
+  "original_obligations": [
+    "O3"
+  ],
+  "new_result": [
+    "Exact weighted-square certificate for the stronger common-source star margin on the homogeneous isolated cube at all nonnegative sources and all finite nonnegative common couplings.",
+    "The certified invariant propagates through arbitrary articulation trees of such cubes and arbitrary single-edge blocks, at different attachment vertices and without depth-dependent constants."
+  ],
+  "finite_hypotheses": [
+    "Free zero-field pair ferromagnet.",
+    "One common nonnegative source in both original G-weighted ordered endpoint laws.",
+    "Homogeneous coupling within each cube; different cubes and bridges may have independent finite nonnegative couplings.",
+    "Gluing only through exactly one vertex at each construction step; no other interblock edges or identifications."
+  ],
+  "primary_source": {
+    "authors": [
+      "Michael Aizenman",
+      "Hugo Duminil-Copin"
+    ],
+    "arxiv": "1912.07973v4",
+    "url": "https://arxiv.org/html/1912.07973v4",
+    "locations": [
+      "Section 3.1 current weights and switching",
+      "Section 3.2 equations (3.11),(3.13)",
+      "Appendix A.1 complete-component factorization"
+    ],
+    "used": "Finite definitions, physical fourth-defect identity and the usual lower physical-to-augmentation comparison only.",
+    "excluded": "No four-dimensional scaling theorem, critical exponent, arbitrary current FKG order, thermal cumulant monotonicity, or random-domain limit."
+  },
+  "own_proof_inputs": [
+    {
+      "path": "work/articulation-current-transfer.md",
+      "commit": "e9edc94d1622c33f8b807ad1bb9c20044298184e",
+      "blob": "a1a5112a86ae191eb2acc1f7625fe2cac9ca5015",
+      "used": "Sections 1-2 exact source-shift gluing and Section 4 high-temperature polynomial construction. Section 5 explicitly leaves the stronger source-star cube margin/general block-tree case open. Full relevant proof reconstructed."
+    },
+    {
+      "path": "checks/check_articulation_current_transfer.py",
+      "commit": "e9edc94d1622c33f8b807ad1bb9c20044298184e",
+      "blob": "5aee1a0e77472a7241a285a6eb3fde622d5d24bd",
+      "used": "Inherited mathematical polynomial-builder algorithm, inspected through build(). New checker constructs and subtracts the complete star polynomial. Not claimed an independent recurrence."
+    },
+    {
+      "path": "work/source-averaged-current-transfer.md",
+      "commit": "e9edc94d1622c33f8b807ad1bb9c20044298184e",
+      "blob": "edbc0fe9b40466c788cbda2c66021c358ae8aa7a",
+      "used": "Section 2 complete-component recurrence and source normalization. Earlier common-source forest theorem credited, not rediscovered."
+    },
+    {
+      "path": "work/mincut-contact-and-source-benchmark.md",
+      "commit": "e9edc94d1622c33f8b807ad1bb9c20044298184e",
+      "blob": "2e4b2aef2c6faeca809e351ff3999a3914f6909b",
+      "used": "Sections 3-4 explicit six-cycle refutation of the stronger all-graph invariant; retained negative control."
+    },
+    {
+      "path": "work/bridge-gram-transfer.md",
+      "commit": "e9edc94d1622c33f8b807ad1bb9c20044298184e",
+      "blob": "206c86725a89c188427bebceece36a9bf5ffdf62",
+      "used": "Scope check only: its rooted bridge/path extension is not an arbitrary block-tree theorem."
+    },
+    {
+      "path": "work/cube-loop-closure.md",
+      "commit": "e9edc94d1622c33f8b807ad1bb9c20044298184e",
+      "blob": "d0d293adfffc6c4897d683511ca132fd7f208b03",
+      "used": "Scope check only: its two-parameter weaker cube margin is not the stronger source-star theorem."
+    }
+  ],
+  "verification": {
+    "kind": "Computer-assisted finite polynomial proof plus analytic gluing induction, self-review and independent finite spin/current computations; not independent-agent or formal certification.",
+    "checker": "checks/check_cube_star_margin.py",
+    "checker_sha256": "9c981661f8f9c2b489ac8f371ee3641e584dbe5a00e5b11f08ce897e00c65081",
+    "recipe": "input/certificate/cube-star-margin-recipe.json",
+    "recipe_sha256": "18fe898b4819311584a8683812131c33dded5402f0f0b8d0af9cfff2c11fee83",
+    "report": "output/cube-star-margin-checks.json",
+    "report_sha256": "84fc0a6c0ebfa1632ca136aac6a143e21932ae84effb0b3c657f41829482224a",
+    "proof_blob": "8b061b590165fa737f4921106b734bb2ad2bfb52",
+    "immutable_oracle": "checks/check_source_fan_lifting.py",
+    "immutable_oracle_blob": "4015fc967ab1422d6b0a7cb3fc8c5eb3428cb01c",
+    "immutable_oracle_sha256": "e7fa77a12fdc325e2965eb54a20fea9c97ef31f737eea0c69755e2e254d3855c",
+    "certificate_counts": {
+      "source_monomials": 330,
+      "source_orbits": 19,
+      "coupling_intervals": 4,
+      "coefficient_polynomials": 196,
+      "recipes": 16,
+      "nonnegative_square_multipliers": 911,
+      "full_coefficient_equalities": 64680
+    },
+    "discovery_vs_proof": "Numerical LP only selected generator recipes. The published replay recomputes exact polynomials and solves exact rational systems; no approximate coefficient or tolerance is trusted."
+  },
+  "remaining_gap": "No comparison across shared edges/faces or a general critical cubic environment, no positive original critical defect, and no O1/O2/O4/O5 completion.",
+  "maintenance": "Only six new Ising 3.3.1 files. Full-checkout consistency and central generated views unrun. Original checker and all peer units unchanged."
+}
