@@ -531,3 +531,7 @@ b_N^2\operatorname{Var}\Big(\sum_x\tau_xF\,\psi(x/N)\Big)
 Its positive normalizer is consequently \(b_N/|L(F)|\,(1+o(1))\). Its variance-normalized field has the same asymptotic family as \(\operatorname{sgn}(L(F))X_N\), both in the coupled \(L^p\) sense on each test and in its subsequential distribution laws. For a single odd monomial \(L_A>0\). If \(L(F)=0\), (10.3) says only that the observable disappears at the spin normalization; another normalization may expose a subleading field.
 
 The local support of \(F\) remains fixed in this theorem. Allowing block observables \(F_N\) with support of order \(N\) is precisely the missing uniformity needed to use this result as a dilation argument. None of (10.3)–(10.11) establishes a pure-power normalizer or convergence of the spin field itself.
+
+## Subsequent improvement of the local-spin moment constant
+
+The [convex-moment theorem](lipschitz-local-odd-moment-comparison.md) replaces the inverse-correlation Walsh constant in (10.10) by the sum of half coordinate oscillations A_H, preserving the exact factor (2m−1)!!. It also proves |L(H)|≤A_H. For block majority this yields polynomial constants. The original bound and proof remain valid, while the newer estimate is sharper for growing observables. This improvement concerns smeared local spin functions; the factorial-current exponential bounds in Section 3 remain necessary for the IIC insertion argument.

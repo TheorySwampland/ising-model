@@ -21,7 +21,43 @@ The [local odd-field proof](../work/local-odd-field-projection.md) and its [inde
 * A fixed finite strictly positive bond perturbation has a finite positive far-field amplitude ratio. The source-incident single-edge current tends to Poisson(β_c), with an exact total variation error in terms of G(x−v)/G(x)−1. Joint edge independence is not asserted.
 * The inspected additive gradient and strict logarithmic lower-growth bound give uniform relative translation stability for displacements of size O(log |x|). They do not control displacements proportional to |x|.
 
-These use Panis v1's qualitative current IIC and fixed-window mixing in d≥3. Uniform exponential current bounds justify all unbounded local insertions. The proof's constants and limit order have been checked; no growing-support version of the IIC theorem is presumed.
+The odd-projection results use Panis v1’s qualitative current IIC and fixed-window mixing in d≥3. Uniform exponential current bounds justify all unbounded local insertions. The proof's constants and limit order have been checked; no growing-support version of the IIC theorem is presumed.
+
+## Quantitative even fields and projection of every fixed local observable
+
+The [even/all-local theorem](../work/even-and-all-local-projection.md), with [two](../work/review-even-local-fields-full-sequence.md) [independent reviews](../work/review-even-local-fields-source-audit.md), extends the fixed-local result beyond odd observables. For two fixed even local functions E,H,
+
+\[
+|\operatorname{Cov}(E,\tau_xH)|\le C_{E,H}G(x)^2.
+\]
+
+The proof first establishes a finite-current switching inequality by exact edge-color counting, then applies ordinary pairing and a fixed-shift GKS bound. The spin-correlation inequality is passed to infinite volume before any asymptotic estimate. This even-sector result needs no current-IIC convergence.
+
+Writing \(\mathcal E_N(f)=b_N\sum_x(\tau_xE-\mathbb EE)f(x/N)\), the native infrared bound and an explicit weighted lattice sum give
+
+\[
+\operatorname{Var}\mathcal E_N(f)
+\le C_{E,s,\psi}\frac{N}{\chi_{\lfloor N/4\rfloor}}p_s(f)^2
+=o(1/\log N)\,p_s(f)^2.
+\]
+
+The logarithmic conclusion uses the independently rechecked strict axial growth and MMS. It is uniform over a bounded test-seminorm ball, for every sufficiently large real N. Its constant and onset may depend on the fixed observable. The centered moment theorem upgrades this to all finite Lp norms, all mixed residual moments, and strong S′ law convergence to zero.
+
+For any fixed real local O, define \(\ell(O)=L(O_{\rm odd})\). Combining the centered even result with odd projection proves
+
+\[
+b_N\sum_x[\tau_xO-\mathbb EO-\ell(O)\sigma_x]f(x/N)
+\longrightarrow0
+\]
+
+with the same full real-scale, moment, and topology conclusions, and
+
+\[
+\frac{\operatorname{Cov}(O,\tau_xP)}{G(x)}
+\longrightarrow\ell(O)\ell(P).
+\]
+
+For \(\ell(O)\ne0\), the centered raw reference variance satisfies \(V_O/V_\psi\to\ell(O)^2\), identifying its own positive normalizer asymptotically. These are microscopic amplitude and field-comparison results at the still-unknown spin normalization. They do not determine that normalization or assert vanishing of the energy field under its own normalization.
 
 ## Conditional full-sequence improvement
 
@@ -45,7 +81,7 @@ The [growing-block theorem](../work/growing-block-normalization.md), independent
 
 for every fixed finite \(p\ge1\). For \(R\le N\), the corresponding upper estimate holds for every Schwartz test. For \(R/N\to\infty\), the reference residual variance is \(1+O(N/R)\). These actual-model bounds compare smoothing at one observation scale; they give no ratio between the normalizers at two observation scales. They rule out replacing macroscopic blocking by fixed-local projection.
 
-A repaired diagonal construction gives some slowly growing local supports with residual convergence on every Schwartz test and in strong S′. Its thresholds use a test-uniform covariance seminorm and compensate for the varying moment constants. It gives no prescribed polynomial support scale. For majority, the existing absolute Walsh-coefficient constant grows exponentially with the block volume even after projection normalization; this is a limitation of that estimate, not a claim about the best possible moment constant.
+A repaired diagonal construction gives some slowly growing local supports with residual convergence on every Schwartz test and in strong S′. Its thresholds use a test-uniform covariance seminorm and compensate for the varying moment constants. It gives no prescribed polynomial support scale. For majority, the earlier absolute Walsh-coefficient constant grows exponentially with block volume even after projection normalization. The subsequent convex-order theorem below replaces that moment bound by polynomial constants; the earlier exponential calculation remains valid for its specified coefficient constant.
 
 The [source-response bridge](../work/iic-lee-yang-response-bridge.md) and its [review](../work/review-iic-lee-yang-response.md) prove that fixed local odd projection survives all fixed-order geometric derivatives and all compact entire source jets. Separate variance normalization preserves this equivalence when the projection amplitude is nonzero.
 
@@ -57,6 +93,30 @@ The same note gives an exact two-endpoint positive-source example in the prescri
 \]
 
 The formula remains valid through internal mergers when the contour stays uniformly zero free. Local replacement transfers this response; its convergence, vanishing, or integrability for the spin family is still unproved.
+
+## Convex order removes the exponential moment loss
+
+The [coordinate-oscillation theorem](../work/lipschitz-local-odd-moment-comparison.md) and its [two](../work/review-lipschitz-moments-full-sequence.md) [reviews](../work/review-lipschitz-moments-source-audit.md) prove the following. For any real odd spin function F, let \(a_i\) be one-half of its coordinate oscillation and \(H_F=\sum_i a_i\sigma_i\). Then
+
+\[
+\mathbb E\Phi(F)\le\mathbb E\Phi(H_F)
+\quad\text{for every finite convex }\Phi,
+\qquad
+\mathbb E F^{2m}\le(2m-1)!![\operatorname{Var}H_F]^m.
+\]
+
+The convex comparison uses FKG and spin-flip symmetry; the final moment estimate also uses the ordinary linear-spin pairing theorem. No monotonicity of F is required. The direct odd-power expansion supplies an independent proof of the even-moment comparison. This is convex domination by an Ising linear source; it is not full convex domination by a Gaussian variable.
+
+For a local odd O, set \(A_O=\sum_i a_i(O)\). The signed smeared-field bound becomes
+
+\[
+\mathbb E\left|b_N\sum_x\tau_xO f(x/N)\right|^{2m}
+\le(2m-1)!!A_O^{2m}[Q_N^+(f)]^m.
+\]
+
+This replaces the inverse-correlation Walsh constant and gives \(|L(O)|\le A_O\). Majority on m spins has \(A=m\), and its spin-projection-normalized field has moment constant at most \(m^2\). Its residual constant is at most \(m^2+1\). The independent supplement also proves a replica convex-order bound for arbitrary centered functions, with Gaussian even-moment proxy \(2\operatorname{Var}H_F\).
+
+The moment cost has therefore improved from exponential to polynomial for majority. The rate of covariance cancellation for a growing support is still unproved. Linear averages already have \(A=L=1\) at every radius while retaining the macroscopic convolution residual, so uniform moment bounds cannot by themselves close that gap.
 
 ## Evidence and next estimates
 
@@ -74,7 +134,7 @@ The strict target exponent range and the full OS/Möbius assertions also retain 
 
 ## Verification and retained scope
 
-Complete independent reviews accompany the local-odd, Lee–Yang, fourth-moment, block-scale, and source-response proofs. The [finite-check report](research-identities.json) records 52,269 passing comparisons, including 19,078 exact rational comparisons. These validate finite identities and implementations, with explicit binary64 and truncation limits. They do not establish the open asymptotic inputs.
+Complete independent reviews accompany the local-odd, Lee–Yang, fourth-moment, block-scale, source-response, convex-moment, and even/all-local proofs. The [finite-check report](research-identities.json) records 52,269 passing comparisons, including 19,078 exact rational comparisons. These validate finite identities and implementations, with explicit binary64 and truncation limits. They do not establish the open asymptotic inputs.
 
 The source audit records the accepted IIC version's unchanged needed quantifiers and its theorem renumbering. All source theorem applications remain tied to their actual state, dimension, and order of limits.
 

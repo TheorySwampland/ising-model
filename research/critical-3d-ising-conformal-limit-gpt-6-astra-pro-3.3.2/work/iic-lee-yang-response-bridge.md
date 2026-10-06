@@ -71,7 +71,7 @@ The spin version has \(D_{\sigma_0}=1\). These bounds hold also for each \(A^j g
 \tag{1.6}
 \]
 
-by spin-flip symmetry and the even moment expansion. None of the constants is asserted uniform over a varying \(H\).
+by spin-flip symmetry and the even moment expansion. None of the constants in this original coefficient formulation is asserted uniform over a varying \(H\). The subsequent [convex-moment theorem](lipschitz-local-odd-moment-comparison.md) permits replacing \(D_H\) by the sum of coordinate oscillations \(A_H\); this supplies uniform moment constants whenever those sums remain bounded. It gives no additional projection-error rate.
 
 ## 2. Projection survives every fixed geometric derivative
 
@@ -498,7 +498,7 @@ R_t^{F_v}(g)
 
 for every finite \(p\), by Taylor's formula and the common moment envelope. The unamplified field vanishes. After multiplication by \(a^{-1}\), the leading term is the still unknown spin field evaluated on a derivative test. The fixed-local theorem alone cannot declare that term zero.
 
-For growing supports, the separate [growing-block analysis](growing-block-normalization.md) gives a stronger native distinction. For its fixed positive reference probe \(\psi\), symmetric linear blocks have projection-error norm comparable to \(\min\{1,(R/N)^2\}\) in every fixed finite \(L^p\), uniformly in integer \(R\ge1\) and large real \(N\). The microscopic upper bound applies to every Schwartz test. At \(R/N\to\infty\), the reference-probe residual variance tends to one. Thus a macroscopic blocking operation cannot be replaced by fixed-local spin projection. Nonlinear majority additionally incurs exponentially growing constants in the existing absolute-coefficient moment estimate; that is a limitation of that estimate, not of every possible majority argument.
+For growing supports, the separate [growing-block analysis](growing-block-normalization.md) gives a stronger native distinction. For its fixed positive reference probe \(\psi\), symmetric linear blocks have projection-error norm comparable to \(\min\{1,(R/N)^2\}\) in every fixed finite \(L^p\), uniformly in integer \(R\ge1\) and large real \(N\). The microscopic upper bound applies to every Schwartz test. At \(R/N\to\infty\), the reference-probe residual variance tends to one. Thus a macroscopic blocking operation cannot be replaced by fixed-local spin projection. The absolute-coefficient estimate for nonlinear majority has exponential constants, but the subsequent [convex-moment theorem](lipschitz-local-odd-moment-comparison.md) replaces them by polynomial constants. This improves moment control without supplying the growing-support covariance-cancellation rate.
 
 The current IIC theorem supplies no rate turning (2.1) or (3.1) into an integrable geometric-scale error. A qualitative \(o(1)\) statement would not supply such a rate even with a uniformly simple low root. When zeros may merge, Section 5 shows that individual velocity transfer can fail before integrability is considered.
 
