@@ -2,6 +2,8 @@
 
 Written 2026-10-06. This note continues [the bounded domain response](bounded-domain-conformal-response.md). It obtains a genuine estimate after averaging over the reference cluster, without division by its small vacuum probability. Established critical three-dimensional two-point bounds, axial spectral positivity, and an additive gradient estimate then give uniform escape of the cluster from fixed observation windows when both reference sources recede. The resulting local source continuity and zeroth-order global one-edge occupation covariance limit are unconditional for the actual critical lattice model. They have no first-order rate and do not prove conformal covariance.
 
+**Subsequent sharpening, 2026-10-06.** [Adaptive spectral regularity](adaptive-spectral-regularity.md), independently [reviewed](review-adaptive-spectral-regularity.md), replaces the convenient bridge exponent \(1/191\) below by any fixed \(0<\kappa<1/3\), with a constant depending on \(\kappa\). The exact annealed, erasure, outside-cluster exchange and occupation identities below are unchanged. Their deterministic hit-probability errors can use the sharper power; the separate Panis exterior mixing tolerance remains qualitative.
+
 ## 1. Finite notation and the useful annealed estimate
 
 Let \(G=(V,E)\) be a finite connected zero-field ferromagnetic graph with positive couplings \(J_e\). Write

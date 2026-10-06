@@ -2,6 +2,8 @@
 
 Written 2026-10-06. This is a further consequence of the actual critical three-dimensional inputs already checked in [annealed-domain-mixing.md](annealed-domain-mixing.md). It converts the inherited additive two-point gradient estimate into a uniform, but weak, relative estimate. Combined with the new annealed theorem, it removes dependence on bounded choices of lattice rounding for any subsequently obtained separated four-point channel limit. It does not construct that limit, prove a scale ratio, or supply a special-conformal derivative identity.
 
+**Subsequent sharpening, 2026-10-06.** [Adaptive spectral regularity](adaptive-spectral-regularity.md), with [independent review](review-adaptive-spectral-regularity.md), strengthens the relative exponent \(1/47\) in §§1–2 to every fixed \(0<\kappa<1/3\). The resulting transport budget is \(\|h\|_1=o(\|x\|_\infty^\kappa)\). Section 3's normalized four-point conclusion still concerns bounded rounding: the separate exterior source-change input has not acquired a polynomial rate.
+
 ## 1. Uniform relative one-step bound
 
 Use the specified homogeneous critical nearest-neighbor free state, and put

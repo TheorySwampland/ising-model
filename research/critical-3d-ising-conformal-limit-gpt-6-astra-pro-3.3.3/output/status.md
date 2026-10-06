@@ -1,6 +1,6 @@
 # 当前状态
 
-更新：2026-10-06。**原始联合问题尚未解决。** 完整题面见 [input/problem.md](../input/problem.md)。本次从实际三维临界最近邻模型得到统一远源桥概率界、完整局部电流分布比较，以及固定窗口源响应的零阶消失；同时完成四阶缺陷的正压缩结构和固定奇场的导数归一化分类。下文保留各项假设和未解关口。
+更新：2026-10-06，续批。**原始联合问题尚未解决。** 完整题面见 [input/problem.md](../input/problem.md)。本次把实际三维临界最近邻模型中的统一桥概率界和相对一步界都提高到任意固定指数 \(0<\kappa<1/3\)，由此扩展严格可用的观察窗口。此前完整局部电流分布比较、固定窗口源响应、四阶缺陷正压缩和固定奇场导数分类继续保留。下文注明各项假设和未解关口。
 
 ## 1. 实际临界模型中的统一远源估计
 
@@ -9,16 +9,16 @@
 G(x-y)=\langle\sigma_x\sigma_y\rangle,\qquad
 Q_B=\mathbb P^{\varnothing,B},\quad B=\{s,t\},
 \]
-并令 \(C_s\) 为两份电流并集中的源簇。已证明
+并令 \(C_s\) 为两份电流并集中的源簇。对每个固定 \(0<\kappa<1/3\)，已证明
 \[
 \boxed{
 Q_B(z\in C_s)
 =\frac{G(z-s)G(z-t)}{G(s-t)}
-\le C\min\{\|z-s\|_\infty,\|z-t\|_\infty\}^{-1/191}.
+\le C_\kappa\min\{\|z-s\|_\infty,\|z-t\|_\infty\}^{-\kappa}.
 }
 \tag{1}
 \]
-所有点互异；常数只依赖固定模型。两枚远源的距离可以任意不相称，也不要求它们彼此分离到同一尺度。指数 \(1/191\) 是证明给出的保守正值，不是临界指数的预测。
+所有点互异；常数只依赖固定模型与所选 \(\kappa\)。两枚远源的距离可以任意不相称，也不要求它们彼此分离到同一尺度。早一批证明的 \(1/191\) 仍是有效保守值；新的整个指数区间来自可调谱插值，不是临界指数的预测，也没有主张端点 \(\kappa=1/3\)。
 
 证明先用轴向正谱产生的对数凸性，结合
 \[
@@ -27,9 +27,10 @@ c k^{-2}\le f(k):=G(ke_1)\le C k^{-1}
 和 MMS 比较，处理距离可比的三点。距离相差很大时，重建已存在的加性梯度界
 \[
 |G(x\pm e_i)-G(x)|
-\le\frac{16}{\|x\|_\infty}f(\lfloor\|x\|_\infty/4\rfloor).
+\le\frac{C_\eta}{\|x\|_\infty}f(\lfloor\eta\|x\|_\infty\rfloor),
+\qquad 0<\eta<1.
 \]
-沿远端坐标路径求和后，乘上较近源的 \(G(s)\le C/\|s\|_\infty\)，恰好消除路径长度，再做一次谱插值得到 (1)。没有使用目标纯幂渐近、连续转动不变性或未经证明的相对梯度公式。
+这里将既有加性梯度机制的截断参数保留为任意固定 \(\eta<1\)。距离可比时分别插值两项 \(f(m),f(M)\)，保留二者到 \(f(3(m+M))\) 的共同权重；相距较大时沿远端坐标路径求和，再乘较近源的 \(G(s)\le C/\|s\|_\infty\) 消除路径长度。两个分支的插值权重都可逼近 \(1/3\)。没有使用目标纯幂渐近、连续转动不变性或未经证明的相对梯度公式。完整证明与独立复核见 [adaptive-spectral-regularity.md](../work/adaptive-spectral-regularity.md)和[复核记录](../work/review-adaptive-spectral-regularity.md)。
 
 ### 完整局部电流分布，而不只是一个观测量
 
@@ -51,7 +52,7 @@ c k^{-2}\le f(k):=G(ke_1)\le C k^{-1}
 \le Q_B(C_s\cap S\ne\varnothing)
 \le\sum_{z\in S}\frac{G(z-s)G(z-t)}{G(s-t)}.
 \]
-在源簇避开根集的事件上，根簇无法跨过两份参考电流都为零的边界，故整个记录一致，误差与记录延伸到多远无关。对于半径 \(r\) 的整个观察球，首入边界还给出 \(Cr^2(m-r)^{-1/191}\) 的局部总变差界；例如 \(r=o(m^{1/382})\) 时趋零。完整配置仍因源奇偶性不同而互相奇异；另加一份独立电流也可能穿过该边界，所以根簇结论不直接耦合原题的四源并集事件。见[证明及跨环应用](../work/panis-annulus-rate-audit.md)与[独立复核](../work/review-panis-annulus-rate-audit.md)。
+在源簇避开根集的事件上，根簇无法跨过两份参考电流都为零的边界，故整个记录一致，误差与记录延伸到多远无关。对于半径 \(r\) 的整个观察球，首入边界还给出 \(C_\kappa r^2(m-r)^{-\kappa}\) 的局部总变差界；例如任意固定 \(0<\alpha<1/6\) 的 \(r=\lfloor m^\alpha\rfloor\) 都趋零。完整配置仍因源奇偶性不同而互相奇异；另加一份独立电流也可能穿过该边界，所以根簇结论不直接耦合原题的四源并集事件。见[证明及跨环应用](../work/panis-annulus-rate-audit.md)、[独立复核](../work/review-panis-annulus-rate-audit.md)和[加强后的指数预算](../work/adaptive-spectral-regularity.md)。
 
 利用已存在的有界奇偶插入，还得到固定局域偶自旋观测量 \(F\) 的
 \[
@@ -67,9 +68,9 @@ c k^{-2}\le f(k):=G(ke_1)\le C k^{-1}
 同一组正谱、上下界和加性梯度输入进一步给出
 \[
 \left|\frac{G(x\pm e_i)}{G(x)}-1\right|
-\le C\|x\|_\infty^{-1/47}.
+\le C_\kappa\|x\|_\infty^{-\kappa},\qquad0<\kappa<1/3.
 \]
-在 \(\|h\|_1\le\|x\|_\infty/2\) 时沿路径求和，得到对数比不超过 \(C\|h\|_1\|x\|_\infty^{-1/47}\)。因此有明确预算的微观平移保持两点函数比值。上述四源定理也证明：四个相互远离的端点分别作有界格点取整时，归一化连接通道的差一致趋零。它不构造通道极限、不保证任意次线性取整，也不提供尺度加倍界。完整证明与复核见 [microscopic-rounding-stability.md](../work/microscopic-rounding-stability.md)和[独立审查](../work/review-microscopic-rounding-stability.md)。
+在 \(\|h\|_1\le\|x\|_\infty/2\) 时沿路径求和，得到对数比不超过 \(C_\kappa\|h\|_1\|x\|_\infty^{-\kappa}\)。因此 \(\|h\|_1=o(\|x\|_\infty^\kappa)\) 的微观平移保持两点函数比值。上述四源定理也证明：四个相互远离的端点分别作有界格点取整时，归一化连接通道的差一致趋零。它不构造通道极限、不保证任意次线性取整，也不提供尺度加倍界。早一批证明与复核见 [microscopic-rounding-stability.md](../work/microscopic-rounding-stability.md)和[独立审查](../work/review-microscopic-rounding-stability.md)，本轮指数加强见[可调谱插值](../work/adaptive-spectral-regularity.md)。
 
 ## 2. 先平均删域，再应用混合：局部四源响应已经趋零
 
@@ -94,7 +95,7 @@ p_{ur;st}=-\frac{U_4(u,r,s,t)}{2G(u-r)G(s-t)}.
 先固定内窗及 \(\epsilon>0\)，再取 Panis 定理提供的外尺度 \(N\)，令 \(W=\Lambda_{N+1}\)。当 \(r,s,t\notin\Lambda_L\) 时，(1) 与第一入界给出
 \[
 |p_{ur;st}-p_{vr;st}|
-\le\epsilon+C|\partial_{\rm in}W|(L-N-1)^{-1/191}.
+\le\epsilon+C_\kappa|\partial_{\rm in}W|(L-N-1)^{-\kappa},\qquad0<\kappa<1/3.
 \tag{4}
 \]
 先令 \(L\to\infty\)，再令 \(\epsilon\downarrow0\)，得到对固定内窗所有源移动的一致零阶连续性。此处没有分母 \(\mathbb P^\varnothing(F_C)^{-1}\)，也没有把第二份双远源电流强行纳入 Panis 的一近一远源假设。
@@ -138,7 +139,7 @@ E=\{r\leftrightarrow s\}.
 
 [一阶关口审查](../work/first-order-conformal-gap.md)完整核对既有补偿偶极和源运输恒等式，并给出有界、光滑、置换／欧氏／相似不变的形状函数：其固定步长差都趋零，特殊共形导数却非零。它只排除从这些前提自动推出抵消的推理，不是 Ising 反例。[缓冲边界记录](../work/port-buffer-occupation-response.md)及[独立复核](../work/review-port-buffer-response.md)则把一般连接解码器的剩余项写成明确条件 occupation 响应；(5) 的特定零阶结论绕过了该一般模量，却未证明任意解码器的模量小。
 
-最后针对 Panis 混合证明的[跨环步骤核查](../work/panis-annulus-rate-audit.md)给出更具体的剩余输入。若 \(v_0(n,m)\) 是无源单电流从内边界到外边界的连接概率，且两源均在尺度 \(m\) 之外，则有源跨环概率与它的差不超过 \(Cn^2(m-n)^{-1/191}\)。这一比较控制任意跨环连通簇，直接绕过随机主干删域；但 \(v_0(n,m)\) 的所需定量衰减尚未得到。固定环上的实际模型反例说明，无源簇贡献不能用远源命中误差替代。源变更的整个外部区域还包含共同远源的奇偶记录，不能将两种外部分布分别与无源分布比较后直接相减。
+最后针对 Panis 混合证明的[跨环步骤核查](../work/panis-annulus-rate-audit.md)给出更具体的剩余输入。若 \(v_0(n,m)\) 是无源单电流从内边界到外边界的连接概率，且两源均在尺度 \(m\) 之外，则有源跨环概率与它的差不超过 \(C_\kappa n^2(m-n)^{-\kappa}\)，其中任意固定 \(0<\kappa<1/3\) 均可。这一比较控制任意跨环连通簇，直接绕过随机主干删域；但 \(v_0(n,m)\) 的所需定量衰减尚未得到。固定环上的实际模型反例说明，无源簇贡献不能用远源命中误差替代。源变更的整个外部区域还包含共同远源的奇偶记录，不能将两种外部分布分别与无源分布比较后直接相减。
 
 ## 4. 四阶缺陷具有正压缩结构，但交织关系仍待证明
 

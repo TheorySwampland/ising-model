@@ -2,6 +2,8 @@
 
 Written 2026-10-06. This is a targeted check of whether the uniform bridge estimate and the exterior-cluster exchange in [the annealed note](annealed-domain-mixing.md) make Panis's first-current source-change mixing quantitative. The exchange controls complete rooted single-current records, including nonlocal events, and gives a direct annulus comparison that avoids the random deleted-backbone graph. It does not, through this comparison, remove the qualitative vacuum annulus input. The completed annealed proof, checker, and output are unchanged.
 
+**Subsequent sharpening, 2026-10-06.** [Adaptive spectral regularity](adaptive-spectral-regularity.md), with [independent review](review-adaptive-spectral-regularity.md), allows every fixed \(0<\kappa<1/3\) in place of the convenient exponent used below. In particular the inner-ball comparison holds for \(r=\lfloor m^\alpha\rfloor\) with any fixed \(0<\alpha<1/6\). The root-record coupling and the separate vacuum crossing term keep exactly the scope established here; no quantitative exterior odd-source mixing is inferred.
+
 ## 1. The actual event and probability law
 
 The primary source is [Panis, arXiv:2406.15243v1, §5](https://arxiv.org/html/2406.15243v1#S5), especially Definition 5.5 and equations (5.11)–(5.27). With \(n\le m\le M\le N\), the switched currents have laws \(\mu^{x_i u_i}\) and \(\mu^{u_i y_i}\), where \(x_i\) is near the origin, \(u_i\) lies in an intermediate annulus, and \(y_i\) is far away.

@@ -4,14 +4,16 @@
 
 ## 当前核心
 
-[退火删域与源响应](work/annealed-domain-mixing.md)已从实际三维临界最近邻模型证明统一桥概率界
+[退火删域与源响应](work/annealed-domain-mixing.md)及新的[可调谱插值](work/adaptive-spectral-regularity.md)已从实际三维临界最近邻模型证明：对每个固定 \(0<\kappa<1/3\)，有统一桥概率界
 
 \[
 \frac{G(z-s)G(z-t)}{G(s-t)}
-\le C\min\{\|z-s\|_\infty,\|z-t\|_\infty\}^{-1/191}.
+\le C_\kappa\min\{\|z-s\|_\infty,\|z-t\|_\infty\}^{-\kappa}.
 \]
 
 它不要求两枚远源的距离可比，也不预设目标临界指数。结合源簇外的电流交换，固定窗口内的远端双源电流分布在总变差中趋近无源分布；结合先平均、后混合的删域恒等式，固定窗口内移动一枚源对归一化四点连接通道的影响趋零，相应的单边 occupation 全局协方差也趋零。
+
+同一谱插值也将两点函数的相对一步界提高到 \(C_\kappa\|x\|_\infty^{-\kappa}\)。源电流与无源电流的观察窗口因而可以增长为 \(r=\lfloor m^\alpha\rfloor\)，其中任意固定 \(0<\alpha<1/6\) 均有总变差收敛。这仍未给出共同远源的外部源变更混合速率，或共形方向的一阶抵消。
 
 [完整根簇记录的加强](work/panis-annulus-rate-audit.md)把同一耦合扩展到固定根集所见的整个单电流连通簇，误差不依赖所观察簇的空间延伸。它直接改写了混合证明中的跨环比较，同时明确留下无源跨环概率的未定量衰减。
 
@@ -21,6 +23,7 @@
 
 | 主题 | 完整推导 | 独立复核 |
 |---|---|---|
+| 任意小于三分之一的统一桥界、相对正则性与增长观察窗 | [adaptive-spectral-regularity.md](work/adaptive-spectral-regularity.md) | [review-adaptive-spectral-regularity.md](work/review-adaptive-spectral-regularity.md) |
 | 退火删域、统一桥逃逸、远源局部分布与单边零阶响应 | [annealed-domain-mixing.md](work/annealed-domain-mixing.md) | [review-annealed-local-response.md](work/review-annealed-local-response.md)、[review-uniform-bridge-escape.md](work/review-uniform-bridge-escape.md) |
 | 完整根簇记录的总变差比较及剩余跨环概率 | [panis-annulus-rate-audit.md](work/panis-annulus-rate-audit.md) | [review-panis-annulus-rate-audit.md](work/review-panis-annulus-rate-audit.md) |
 | 无条件相对一步界与有界取整稳定性 | [microscopic-rounding-stability.md](work/microscopic-rounding-stability.md) | [review-microscopic-rounding-stability.md](work/review-microscopic-rounding-stability.md) |
@@ -39,5 +42,7 @@
 [仓库读取记录](input/repository-audit.md)、[旧路线逐项审查](input/prior-route-audit.md)、[并行局域奇场审查](input/concurrent-unit-audit.md)及[本次增量读取](input/concurrent-refresh-34b8d279.md)保留了确切提交、Git blob、假设和实际阅读范围。固定局域奇场的核心投影明确归于 plain unit 的旧证明；本 unit 不将复用结果重复记为新增。原始文献的版本与公式位置保存在各推导中。
 
 随后对新并行提交的[源路径与局域投影](input/concurrent-refresh-793310d.md)、[原始缺陷控制随机孔洞](input/peer-defect-hole-793310d-review.md)也作了固定快照核查；各实验的源权重、条件化代价和继承假设保持明确。
+
+本轮在 [21bffd256553 固定快照](input/concurrent-refresh-21bffd256553.md)继续核对 DLR 白噪声、接触插入、高斯平滑、带符号尺度响应及热扰动材料。已有的辅助白噪声与正探针尾界不选择原题自旋极限；新的谱界保留其实际临界输入，不把这些独立路线的条件结论并入无条件证明。
 
 五份可重跑的整数／有理数检查位于 `code/`。本次新增 [退火删域与电流耦合](output/annealed-domain-checks.json)、[配对缺陷与矩阵序](output/paired-defect-contraction-checks.json)；此前结果为 [四面体代数](checks/virial-tetrahedra.json)、[单路径与删域比值](output/current-path-checks.json)及[同时路径与无源桥接](output/simultaneous-current-path-checks.json)。它们验证有限公式；临界无限体积估计另有证明，没有由有限枚举推断临界指数、非高斯性或共形极限。
