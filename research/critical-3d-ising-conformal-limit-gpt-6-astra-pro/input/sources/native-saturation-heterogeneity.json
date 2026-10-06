@@ -1,0 +1,52 @@
+{
+  "research_date": "2026-10-06",
+  "baseline": "47de2859e1ed346810938bc983b4fdd9d62414cd",
+  "project_dependencies": [
+    {
+      "path": "work/native-parity-saturation.md",
+      "commit": "47de2859e1ed346810938bc983b4fdd9d62414cd",
+      "blob": "d11068bf10bdc84cd36ed00598d0e2853daa3841",
+      "used": "The independent-background vacancy/coverage identity and exact transform b_k=E[1-(1-r)^k], with original source normalization. The finite factorization is reconstructed in the new note."
+    },
+    {
+      "path": "../critical-3d-ising-conformal-limit-2/msg/native-pairing.md",
+      "commit": "47de2859e1ed346810938bc983b4fdd9d62414cd",
+      "blob": "884e7922336e1ac9b77d9a7d536aac3e4e631f86",
+      "used": "The finite same-source bracket (2/3)delta<=theta<=delta, including repeated marks. Only this theorem is reused; the complete unit is not newly certified."
+    }
+  ],
+  "new_claims": [
+    "Uniform exponential approximation at k=ceil(s/delta), and the equivalent query-quantile condition for macroscopic inverse-defect coverage.",
+    "Sharpness of 2/3 for marked odd-component intersection after full original source and current averaging, by finite-coupling paths with K_m varying.",
+    "A genuine finite Ising path-plus-dust family with uniform unit source weights, delta_m~m^-2 and m b_ceil(s/delta_m)->1+s.",
+    "Exact query-moment asymptotics m^2 theta_m->2/3 and m^3 E r_m^2->22/45.",
+    "For each fixed inverse power alpha, a corresponding finite Ising family whose delta^-alpha seed loss still vanishes."
+  ],
+  "reconstructed_inputs": [
+    "Independent bond-spin variables on a finite free Ising path",
+    "Unique sourced parity path and empty sourceless parity graph on a forest",
+    "Additivity of second and fourth cumulants across independent components",
+    "Elementary exponential estimates, bounded convergence, Riemann sums and polynomial integration"
+  ],
+  "primary_context": {
+    "source": "Aizenman--Duminil-Copin, arXiv:1912.07973v4, Section 3.1, (3.11)",
+    "url": "https://arxiv.org/html/1912.07973v4",
+    "used": "Physical fourth-defect/current convention already underlying the pinned pairing theorem; no additional external theorem is needed for the path examples.",
+    "excluded": "The paper's four-dimensional Gaussian limit."
+  },
+  "verification": {
+    "proof": "work/native-saturation-heterogeneity.md",
+    "checker": "checks/check_native_saturation_heterogeneity.py",
+    "report": "output/native-saturation-heterogeneity-checks.json",
+    "self_review": "Checked original endpoint weights, repeated marks, empty even background, sector probabilities, floor/ceiling quantifiers, and finite versus critical scope. The report is exact arithmetic, not independent-agent or formal proof certification."
+  },
+  "scope_exclusions": [
+    "No positive fourth defect for the critical full cubic model",
+    "No general sixth-cumulant domination of query-profile moments",
+    "No extrapolation of a finite nonviolation search",
+    "No critical fixed-coupling sharpness assertion",
+    "No adaptive seeds or successively resampled source law",
+    "No completion of O1-O5 or restoration of disputed CJN coupling monotonicity",
+    "No full-checkout consistency certification"
+  ]
+}
