@@ -1,10 +1,10 @@
 # 当前状态
 
-更新：2026-10-06，续批。**原始联合问题尚未解决。** 完整题面见 [input/problem.md](../input/problem.md)。本批从已审的 Duminil-Copin–Panis 下界推出实际临界泡图 \(\mathcal B_R\ge c\log(2+R)\)，并保留其内尺度历史代价，给出 \(M\ge r^\gamma\)、固定 \(\gamma>2\) 时的环带泡图下界。一般奇数源的环带亏损 \(\mathcal D_P\) 则被精确递归到随机删域中的较少奇源响应，保留其未控平均量 \(\mathcal T_{P,\mathbf B}\) 与真实边界成本。前批完整正则环带的 \(\gamma>3/2\) 及两源内部完整计数的 \(\delta<1/9\) IIC 窗口保持不变。定量一般奇源增长窗与联合混合、完整四点余项及共形一阶有符号配对继续未解。此前单端口对数窗 \(\chi^2\)、局部固定自旋谱比较、完整证明与来源均保留。
+更新：2026-10-06，续批。**原始联合问题尚未解决。** 完整题面见 [input/problem.md](../input/problem.md)。本批把三远端口的删域平均响应 \(\tau_j\) 精确改写为原图两源外部事件的比较，消去逐组件的稀有分母，并核对它的普通临界极限和放大缓冲区的真实面积成本。所需增长尺度外部混合仍未证明。实际有界四点比值另给任意网格序列上的共同弱星子序列及 Ward 响应的分布识别，响应为零仍待证明。前批实际临界泡图 \(\mathcal B_R\ge c\log(2+R)\)、整数半径 \(M\ge r^\gamma\)、固定 \(\gamma>2\) 的环带泡图下界、正则环带的 \(\gamma>3/2\) 和两源 \(\delta<1/9\) 内部 IIC 窗口均保留。一般奇源的定量增长窗与联合混合、完整四点余项、固定纯幂全标度场和共形一阶有符号抵消继续未解。
 
 此前的任意固定奇数远源外部总电流混合、相对多点根平移、完整标记划分稳定和逐方向归一化根协方差趋零均保留。相关有限图反例表明增广误差与精确两点匹配仍不足以代替实际空间混合；原生折叠权重在完整均匀立方盒上可按面积指数增长。完整多桥反射补偿、固定纯幂全标度极限和原题其余联合要求继续未解。既有统一桥界、向量接触白噪声、Boolean Ward 交换、切线矩预算、精确源运输和正场乘积响应均保留。
 
-## 最新实际下界：泡图的 Hardy 求和与环带历史代价
+## 前批实际下界：泡图的 Hardy 求和与环带历史代价
 
 [临界泡图稿](../work/critical-bubble-hardy-growth.md)和[独立审读](../work/review-critical-bubble-hardy-growth.md)固定实际临界无限自由态，记 \(q(k)=G(ke_1)\)、\(a_k=(k+1)q(k)\)。已审 DCP 原始不等式与立方壳 MMS 上界给
 
@@ -312,7 +312,7 @@ E_{\gamma_z^\Gamma}M_W.
 
 推导使用[源重数](../work/source-multiplicity-response.md)、[奇数源外部运输](../work/odd-source-total-current-mixing.md)及本批完整组件公式 (16)–(21)。Reflected investigator 提出并逐有限图核算，root 独立重算源归一化、组件概率比、协方差符号、正部和极限次序后保留在此。Source reviewer 随后完整复核 (OD7)–(OD12)，独立保留内部非空偶数源的组件记录、上面的显式端口计数界以及有限图 limsup，结论通过。它是既有恒等式的定向接口核查，未将重写记为 \(\mathcal D_P\) 的收敛证明，也未建立新的无限体积全局连通极限。
 
-## 本批删域递归：补偿恰好消去两点域损失
+## 前批删域递归：补偿恰好消去两点域损失
 
 [删域递归作者稿](../work/annular-deficit-deleted-domain-recursion.md)与[完整独立审读](../work/review-annular-deficit-deleted-domain-recursion.md)从 (OD7)–(OD12) 继续。以下非局部记录仍全部先定义在一张有限图 \(\Gamma\) 上。对 \(Q_u=\mu_{uP}\otimes\mu_0\) 下避开根 \(u\) 的端口组件 \(D=C_p\)，令 \(P_D=P\cap D\)、\(P'=P\setminus D\)、\(O=\Gamma\setminus D\)。内部完整权重 \(\mathcal I_D\) 求和两色源 \((P_D,0)\)、并要求总流连通整个 \(D\)。组件的每个端口各计一次。其精确概率为
 
@@ -439,7 +439,109 @@ E_{Q_z}M_B^{z,P}.
 
 但 \(\Delta_j=M_{W_j}-M_{W_{j-1}}\)，每层共有的随机 \(K\) 在作差时消去；因此 (DR8) 没有控制 (OD8) 的 \(K\) 协方差。一条始终位于缓冲区外的端口组件可以不引起任何新合并，却通过删域响应出现在多个 \(\tau_j\) 中。完整作者稿、独立审稿及根复核均保留了这个区别。尚缺的是对 (DR3) 随机域、实际权重下的较少奇源比率进行一致或平均控制。
 
-## 同批共形接口：两点几何响应之外的有符号异常
+## 本批三远端口：先退火再比较外部电流
+
+[三端口退火稿](../work/three-port-annealed-annular-response.md)与[完整独立审读](../work/review-three-port-annealed-annular-response.md)把 (DR3) 接到此前[退火删域机制](../work/annealed-domain-mixing.md) §§1–3。该机制及其外部事件论证保留原归属；此处新核对的是 \(\tau_j\) 的两个端口计数、完整权重和临界通过。先取有限连通图，固定 \(P=\{p,a,b\}\)。对每个选择的剩余端口 \(p\)，令
+
+\[
+\begin{aligned}
+H_{x;p}(B)&=Q^{xp,ab}(C_a\cap B=\varnothing),\\
+\omega_p&=\frac{G_{up}G_{ab}}{f_u},
+&0\le\omega_p\le1,\qquad
+\sum_{p\in P}\omega_p=\Omega_u\le3,\\
+\lambda_{j,z}&=\frac{G_{uz}}{V_j},
+&r_{z,p}=\frac{G_{zp}}{G_{up}}.
+\end{aligned}
+\tag{AE1}
+\]
+
+这里每次随 \(p\) 取 \(\{a,b\}=P\setminus\{p\}\)。\(B\) 连通、包含根和整个第 \(j\) 环带，并避开 \(P\)。在参考法则 \(Q^{0,ab}\) 下，\(D=C_a\) 必含 \(b\)。完整组件记录给
+\[
+q_u(D)=\frac{G_{ab}}{f_u}\,
+G_{up}^{\Gamma\setminus D}\,
+Q^{0,ab}(C_a=D).
+\tag{AE2}
+\]
+等式用于 \(D\cap B=\varnothing\)、\(p\notin D\) 的对应非根记录；若 \(D\) 含 \(p\)，两点函数按零延拓，在接下来的扩展求和中贡献零。若剩余域不连通而不支持 \(up\)，仍保留零分区，不取零分母。
+
+再用同一完整记录作源重加权，
+\[
+E_{Q^{0,ab}}\!\left[
+\mathbf1_{\{C_a\cap B=\varnothing\}}
+G_{xp}^{\Gamma\setminus C_a}\right]
+=G_{xp}H_{x;p}(B).
+\tag{AE3}
+\]
+若组件含远端点 \(p\)，\(xp\) 源色已把 \(p\) 连接到 \(x\in B\)，故它在右侧的避窗事件中也不可能。用 (AE2)–(AE3) 对组件求和，得到
+\[
+\boxed{
+\tau_j(B)=2\sum_{p\in P}\omega_p
+\left[H_{u;p}(B)
+-\sum_{z\in\mathcal A_j}\lambda_{j,z}
+r_{z,p}H_{z;p}(B)\right].}
+\tag{AE4}
+\]
+因子 \(2\) 来自每个非根带源组件恰含两个端口、在原记录和中被计数两次。式中没有逐组件的相对分母。
+
+固定独立旁观电流 \(\mu_{ab}\) 后，组件避开 \(B\) 的事件只读取第一色在 \(E\setminus E(B)\) 上的计数，包括所有穿界边：到达 \(B\) 的路径在首次进入处即可停止。于是
+\[
+|H_{u;p}(B)-H_{z;p}(B)|
+\le\operatorname{TV}
+\left(\mu_{up}|_{E\setminus E(B)},
+\mu_{zp}|_{E\setminus E(B)}\right).
+\tag{AE5}
+\]
+这只是对同一个独立旁观流积分的 Markov 核，没有加入第三色。记右侧在第 \(j\) 环带及 \(p\in P\) 上的最大值为 \(\varepsilon_j\)，记
+\(\delta_j=\max_{p,z}|r_{z,p}-1|\)。因 \(0\le H\le1\)，精确分解
+\(H_u-rH_z=(H_u-H_z)+(1-r)H_z\) 给
+\[
+\boxed{|\tau_j(B)|\le2\Omega_u(\varepsilon_j+\delta_j)
+\le6(\varepsilon_j+\delta_j).}
+\tag{AE6}
+\]
+
+### 普通临界通过与增长缓冲区的代价
+
+固定源、标记与 \(B\) 后，有限源两电流在指定临界自由态中没有无限连通组件。每个固定有限组件记录是柱事件，其有限盒概率收敛；极限有限组件的总质量为一，便可先保留有限个记录、再让遗漏质量趋零。因此 (AE3) 的避窗概率具有普通临界极限，(AE4) 也使每个三端口 \(\tau_j^\Gamma\) 收敛。若直接处理左侧删域相关，固定删域的键权重重加权同样只涉及有限个自旋。完整证明保留这一步的原始连续性和 switching 来源。
+
+随后才在实际无限法则上使用 (AE5)。没有使用
+\(\limsup_\Gamma\operatorname{TV}(\mu^\Gamma|_{\rm ext},\nu^\Gamma|_{\rm ext})
+\le\operatorname{TV}(\mu|_{\rm ext},\nu|_{\rm ext})\)
+这条一般不成立的推断。
+
+对每个环带取 \(B_j=\Lambda_{s_j}\) 含其标记与根，且 \(s_j\le N/2\)，记
+\(w_j^{\rm sc}=2(L-j)/L^2\)。将 (AE6) 代入 (DR5)，用
+\(\Omega_u+\beta_j\ge\Omega_u\)、\(d_j\le C\) 和
+\(|t_j-1|\le\delta_j\)，再保留坏记录的有限纯自旋上界，得到
+\[
+\boxed{
+\mathcal D_P
+\le C_\kappa\sum_{j<L}w_j^{\rm sc}\varepsilon_j
++C_\kappa MN^{-\kappa}
++C_\kappa\sum_{j<L}w_j^{\rm sc}
+s_j^2(N-s_j)^{-\kappa}.}
+\tag{AE7}
+\]
+固定 \(|P|=3\)、\(0<\kappa<1/3\)，其余主环带条件仍为 (OD6)。这里只处理恰有三个远端口的情形，没有把 (AE4) 扩展到任意 \(k\)。
+
+当 \(s_j\asymp R_j\) 时，最后一项恢复 \(CM^2N^{-\kappa}/L^2\)。统一使用大缓冲半径 \(s\) 时，它是 \(Cs^2(N-s)^{-\kappa}\)，不再保留那项几何 \(L^{-2}\) 收益。已有 Panis 外部混合仅给固定近端窗口的 \(\mathfrak m_n(s)\to0\)；此处 \(\varepsilon_j\le\mathfrak m_{2R_j}(s_j)\)，两个尺度同时增长的模仍须实际控制。
+
+更细的已证[二次环带外部比较](../work/quadratic-annular-source-comparison.md)可保留在这里。给第 \(j\) 主环带另选 \(m_j\ge12R_j\)、\(H_j\ge2m_j\)、\(s_j\ge6H_j\)，并在 \([m_j,H_j/2]\) 放置 \(\ell_j\) 个适用的正则环带，则
+\[
+\varepsilon_j
+\le C\left[
+\frac{R_j}{m_j}+\frac1{\ell_j}
++\frac{\rho_{H_j}(s_j)}{g_*(H_j)}\right].
+\tag{AE8}
+\]
+这里 \(\rho_H(s)\) 是端点位于 \(\Lambda_H\) 的单源对电流离开 \(\Lambda_s\) 的最大概率，\(g_*(H)\) 是这些不同端点间的最小实际两点函数。它们来自原定理的完整分母；(AE8) 不能直接用于 \(s_j=3R_j\)。若用 FK 上界代替 \(\rho\)，相应成本为 \(\pi_{\rm FK}(H_j,s_j)/g_*(H_j)^2\)。
+
+已有纯自旋通量预算在 \(s\ge8H+16\) 下给 \(\rho_H(s)/g_*(H)\) 的上界涉及
+\((1+H)^4(\chi_s/s^2)^2\) 或 \((1+H)^4\mathcal B_s/s\)。新的 \(\mathcal B_s\ge c\log s\) 没有使这些上界趋零。完整内盒的边界奇偶分解与合法的“自由立方盒加细走廊”测试另保留在作者稿中：它们说明绝对边界影响不能未经共同归一化就除以任意小的删域相关，并未给出目标比率的反例。当前确切待证的是 (AE7) 中外部模的增长尺度控制，或直接控制同一个有符号响应。
+
+Root 已全文核对冻结作者稿及完整独审，特别重算组件记录、两个端口的因子、普通临界极限和 (AE7) 的尺度预算。Reflected investigator 随后又完整只读核对本段 (AE1)–(AE8) 与 README 三端口概述，结论通过；关于“恰有三个远端口”和误差最大值的文字建议已采用。此次没有运行数学程序，来源及审读范围见完整作者稿与独审。
+
+## 前批共形接口：两点几何响应之外的有符号异常
 
 此次继续核对了增长窗结果与原始共形目标的实际尺度关系。固定相邻根 \(u,w\)、\(e=\{u,w\}\)、\(t=\tanh\beta_c\)，以及固定奇数远源集 \(P\)。保留全部源分母，令
 
@@ -543,6 +645,70 @@ C^\theta_{i\mu,a}(\boldsymbol x)\longrightarrow0.
 \(N^2d_{u,w}(W)(\log N)^{(20k+17)\zeta-1/2}\)。现有 \(d_{u,w}(W)\to0\) 没有给这个量的所需速率。再额外加入关于 \(s\) 的固定幂次上界，也只会改善对数幂，无法让这项上界趋零。反向鞅已分解层与每个有限源终端密度的配对均为零，差密度亦然；源响应仍留在终端配对，增加层数没有自动给出平方函数增益。
 
 以上有限归一化及参数预算由 capacity investigator 推导，root 独立重算 (SV1)–(SV9)、中央差分的两个分母、四点计数和条件量词后记录。Capacity investigator 随后完整只读复核本段，另核同一根的公共参考态、(SV5) 的系数 \(2\)、固定 \(P\) 与上确界的区别、全部严格参数及 pre-source 鞅配对的共同观察窗范围，结论通过。它们保留了一条具体的有符号目标，并未证明所有 Ward 路线无效；泡图下界也没有代替这里仍缺的上界或抵消机制。
+
+## 本批弱共形接口：有界比值自动提取共同弱星子列
+
+这一补充使用 (SV6) 的实际四点比值以及此前[一阶共形缺口](../work/first-order-conformal-gap.md) §3 的精确求和分部。所作加强是把其中的强通道收敛假设换成由实际有界性直接得到的弱星子序列；原来的求和分部恒等式保留原归属。
+
+令 \(\mathcal O=\operatorname{Conf}_4(\mathbb R^3)\)。在每个半开网格胞元
+\(a\boldsymbol n+[0,a)^{12}\) 上，把格点四点/Wick 比值 \(\theta_a(a\boldsymbol n)\) 常数延拓为 \(\bar\theta_a\)。若胞元的格点角有重复源，可任意约定该胞元取值 \(1\)。Lebowitz 上界及三个 GKS 下界给
+\[
+\frac13\le\bar\theta_a\le1
+\qquad\text{几乎处处于 }\mathcal O.
+\tag{WG1}
+\]
+因 \(L^1(\mathcal O)\) 可分，对任意实网格序列 \(a_\ell\downarrow0\)，Banach–Alaoglu 的有界球弱星紧性及其可度量性给出同一个子序列，使
+\[
+\bar\theta_{a_{\ell_m}}
+\overset{*}{\rightharpoonup}\Theta
+\quad\text{于 }L^\infty(\mathcal O),
+\qquad \frac13\le\Theta\le1.
+\tag{WG2}
+\]
+等价地，可在 \(L^1\) 的可数稠密子集上对有界配对作对角提取，再由统一 \(L^\infty\) 界延拓到全部 \(L^1\) 测试。正锥的弱星闭性保留上下界。子序列不随随后选取的光滑测试函数改变。
+
+对任意 \(F\in C_c^\infty(\mathcal O)\) 和光滑向量场 \(v\in C^\infty(\mathbb R^3;\mathbb R^3)\)，令
+\(f_{i\mu}(\boldsymbol x)=F(\boldsymbol x)v_\mu(x_i)\)。
+测试的紧支撑距碰撞对角有正距离，故充分小的 \(a\) 上，所有涉及的胞元、格点角和单步正负位移仍分离。重复源胞元的约定不影响这些测试。有限重编号给
+\[
+\begin{aligned}
+\mathscr W_a(F,v)
+&:=a^{11}\sum_{\boldsymbol x\in(a\mathbb Z^3)^4}
+F(\boldsymbol x)\sum_{i,\mu}v_\mu(x_i)
+C^\theta_{i\mu,a}(\boldsymbol x)\\
+&=-a^{12}\sum_{\boldsymbol x}
+\theta_a(\boldsymbol x)
+\sum_{i,\mu}D_{i\mu,a}f_{i\mu}(\boldsymbol x).
+\end{aligned}
+\tag{WG3}
+\]
+所有测试因子可在共同紧集外延拓为零，所以没有边界项。右侧恰是 \(-\int\bar\theta_a\Phi_a\)，其中 \(\Phi_a\) 在胞元上取其格点角处的中央差分和。中央差分的 Taylor 误差为 \(O(a^2)\)，对光滑测试作胞元采样另付 \(O(a)\)；共同紧支撑于是给
+\(\Phi_a\to\sum_i\operatorname{div}_{x_i}(Fv(x_i))\) 于 \(L^1\)。
+统一有界性控制移动测试的误差，再用 (WG2) 处理固定测试，得到
+\[
+\boxed{
+\lim_{m\to\infty}\mathscr W_{a_{\ell_m}}(F,v)
+=-\int_{\mathcal O}\Theta
+\sum_i\operatorname{div}_{x_i}(Fv(x_i))
+=\left\langle\sum_i v(x_i)\cdot\nabla_i\Theta,F\right\rangle.}
+\tag{WG4}
+\]
+这一识别不要求 \(\theta_a\) 在 \(L^1\) 收敛、差分逐点有界或逐点 \(o(a)\)；对每个固定 \(F,v\)，还直接给统一的有符号分布预算。它没有给 (WG4) 右侧为零。
+
+### 实际保留的对称性与尚未得到的场
+
+共同连续平移保留在 \(\Theta\) 中。对固定 \(h\in\mathbb R^3\)，取最近的共同格点平移 \(h_a\in a\mathbb Z^3\)，使 \(|h_a-h|=O(a)\)。\(\bar\theta_a\) 对 \(h_a\) 恰不变；余差只移动光滑对偶测试，\(L^1\) 误差为 \(O_F(a)\)。用同一个 (WG2) 的子列即得任意共同平移的不变性。
+
+对立方正交群的任意符号置换矩阵 \(R\)，几乎处处
+\[
+\lfloor Rx_i/a\rfloor
+=R\lfloor x_i/a\rfloor-d_R,
+\]
+其中 \(d_R\) 的第 \(\mu\) 个分量在该行符号为负时取 \(1\)，且对四个点相同。共同整数平移消去 \(d_R\)，实际立方对称遂使 \(\bar\theta_a(Rx_1,\ldots,Rx_4)=\bar\theta_a(\boldsymbol x)\) 几乎处处。点标签置换也直接保留。取弱星极限后，这些都是 \(\Theta\) 的实际对称性，未扩大为全部连续旋转或膨胀。
+
+这里的 \(\Theta\) 是有界标量比值的弱子列。没有固定纯幂自旋场的构造、矩收敛、Riesz 两点函数、分离通道光滑性或非高斯性；\(\Theta\equiv1\) 仍未被排除，也未将 \(\Theta\) 识别为某个随机场的四点比值。若要满足原题，共形方向仍需证明对特殊共形 \(v\) 的 (WG4) 消失，并与同一个原题场的全部要求相容。
+
+该弱星提取和移动测试的简证由 root 提出，source investigator 独立核算紧集避碰撞、共同子序列、两种离散误差和立方胞元偏移；root 随后将完整论证记录在此。Source investigator 又完整只读复核本段和 README 概述，结论通过，并建议把共同平移明确选为距离 \(O(a)\) 的最近格点；该措辞已采用。没有运行数学程序或用有限样本替代该论证。
 
 ## 前批来源更新：3.3.2 的原生方差密度
 
