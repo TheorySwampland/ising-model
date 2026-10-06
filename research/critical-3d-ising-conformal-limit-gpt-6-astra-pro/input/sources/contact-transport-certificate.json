@@ -1,0 +1,119 @@
+{
+  "assumption": [
+    "Finite free zero-field pair ferromagnet with finite nonnegative couplings",
+    "One original common nonzero nonnegative source, G-weighted ordered pairs and repeated marks retained",
+    "A chosen witness must be admissible on the full possible state/observation alphabet before sampling",
+    "Every certified observed contact implies actual underlying intersection"
+  ],
+  "baseline": "49de38a5dab790eb44688f978bf5aa303f2bb6f2",
+  "inherited_input": [
+    {
+      "blob": "edbc0fe9b40466c788cbda2c66021c358ae8aa7a",
+      "path": "work/source-averaged-current-transfer.md",
+      "scope": "Complete component recurrence and switched disjoint-pair mass."
+    },
+    {
+      "blob": "93a1a215c56a39cb3b3ad189341e85f56cd30c97",
+      "path": "work/partition-ratio-second-moment.md",
+      "scope": "Exact dominated marginals, not the rejected untruncated moment premise."
+    },
+    {
+      "blob": "a1c552c7f098ade4e4c5a774a7b7d4431112d277",
+      "path": "work/likelihood-strip-obstruction.md",
+      "scope": "Read to distinguish the normalized switched TV, equal marginals and independent contacts."
+    }
+  ],
+  "maintenance": "Five new Ising 3.3.1 files only. Ordinary Git failed local DNS. Full-checkout consistency and central generated views remain unrun; no partial-inventory substitute. The separately blocked older publication is not retried.",
+  "original_obligation": [
+    "O3"
+  ],
+  "primary_input": [
+    {
+      "authors": [
+        "Michael Aizenman",
+        "Hugo Duminil-Copin"
+      ],
+      "identifier": "arXiv:1912.07973v4",
+      "location": [
+        "Section 3 finite current/source switching",
+        "Appendix A.1 component deletion",
+        "Appendix A.2 one-visit identity",
+        "Proposition 5.1 and Theorem 5.6"
+      ],
+      "url": "https://arxiv.org/html/1912.07973v4",
+      "used": "Finite switched mass/marginals and the final count-only critical limitation; no dimension-four limit, CJN monotonicity or R-moment bound."
+    },
+    {
+      "authors": [
+        "L. R. Ford Jr.",
+        "D. R. Fulkerson"
+      ],
+      "doi": "10.4153/CJM-1956-045-5",
+      "role": "Classical max-flow/min-cut attribution. Bibliographic record checked; the required finite real-capacity proof is provided completely in the new manuscript. No priority claim.",
+      "title": "Maximal Flow Through a Network",
+      "url": "https://www.cambridge.org/core/journals/canadian-journal-of-mathematics/article/maximal-flow-through-a-network/5D6E55D3B06C4F7B1043BC1D82D40764",
+      "year": 1956
+    }
+  ],
+  "remaining_gap": "No admissible geometric witness with uniformly positive expectation in the prescribed critical source law, no positive limiting defect, no fixed-power full limit or conformal covariance.",
+  "research_date": "2026-10-07",
+  "result": [
+    "The switched disjoint pair can be completed to a coupling with the exact original Q marginals and meeting probability at most delta.",
+    "The minimum possible meeting over all Q,Q couplings equals the maximum Hall deficiency and has a {-1,0,1} intersecting-family witness; it is a lower bound on the physical delta, not equal to independent Theta.",
+    "The bounded certificate is 2-Lipschitz in probability total variation and weakens under certified geometric coarsening.",
+    "A four-cycle with four source leaves, all edges at K=log4, has exact optimal certificate 55957017071/66554726929, strictly above the two listed simple source/hidden-site functionals.",
+    "For the actual critical positive smooth source, a relaxation recording only normalized occupied mass has certificate O(1/N), with fixed-source free-volume order. This restriction does not bound the topology-sensitive dual."
+  ],
+  "scope": "An original-source finite fourth-defect lower certificate from a bounded marginal-transport dual; no positive critical limit or all-graph reverse contact modulus.",
+  "unit": "Ising 3.3.1",
+  "verification": {
+    "coverage": {
+      "abstract_laws": 58,
+      "crown_flow_augmentations": 128,
+      "crown_nonzero_components": 63,
+      "crown_single_current_count_classes": 6561,
+      "exhaustive_Hall_subsets": 1812,
+      "nonzero_component_states": 102,
+      "physical_models": 7,
+      "sparse_abstract_intersecting_families": [
+        5,
+        9,
+        16
+      ]
+    },
+    "dependency_sha256": {
+      "checks/check_partition_ratio_second_moment.py": "2d0b3f6733d196918a926bd094652228bedd6c334ece5141dd582c653b930560",
+      "checks/check_separator_contact_signature.py": "b5a6410041d5229b25a50eff1a87e9673f855a732871e58c455963b5e0362bcc"
+    },
+    "exploration": "An unrelated floating spectrum diagnostic is not used as evidence or promoted to a theorem; the retained results use rational arithmetic and complete proofs.",
+    "file": {
+      "checks/check_contact_transport_certificate.py": {
+        "bytes": 14366,
+        "git_blob": "bf6b82418eb85b87e80085bc6ca852a397d357b0",
+        "sha256": "9b55e802864602e2a621b1b69916ca338e1934d98a01ec5ea6b856bdf8141f73"
+      },
+      "output/contact-transport-checks.json": {
+        "bytes": 7001,
+        "git_blob": "7f032841f1cb19320bcaaf637eccb84e9c45f694",
+        "sha256": "4f5cdaaa6330cf93057d974e9d382ef2f9e40d98f617621850a42f2949aa8050"
+      },
+      "work/contact-transport-certificate.md": {
+        "bytes": 21039,
+        "git_blob": "bfe5613b2dc818fcaaf2b84bb9a2b4dcacec10a8",
+        "sha256": "76350f1d9025f8775b777892bf6ad5d2baad27e5c87d73fb0b23e5df556633b7"
+      },
+      "work/review-contact-transport-certificate.md": {
+        "bytes": 5887,
+        "git_blob": "11d8bead5d852c8813e18cd4a4cd4a97d0a51260",
+        "sha256": "ef2af8a196607d2352dc5c2a89a8f4ee9a695d10eda15dc49a0e53825c09986a"
+      }
+    },
+    "kind": "Complete derivation and self-review with exact primal/dual flow, independent spin/current calculations and finite abstract checks. Not independent-agent or formal certification.",
+    "negative_control": [
+      "Minimum-coupling contact is not independent contact",
+      "Empty recorded subsets do not certify self-intersection",
+      "Total-variation stability requires factor two",
+      "A count-only finite witness is not a critical geometric witness"
+    ]
+  }
+}
