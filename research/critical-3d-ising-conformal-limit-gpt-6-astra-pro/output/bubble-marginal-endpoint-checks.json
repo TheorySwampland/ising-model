@@ -1,0 +1,124 @@
+{
+  "research_date": "2026-10-06",
+  "scope": "finite exact and algebraic regressions, not proof of the critical endpoint theorem",
+  "constrained_switch": {
+    "total_multigraphs": 108,
+    "ordinary_insertion_fibers": 108,
+    "constrained_fibers": 104,
+    "switched_allocations": 2150,
+    "component_constructions": 64,
+    "rejected_unrestricted_toggle": {
+      "multiplicities": [
+        0,
+        0,
+        0,
+        2,
+        0,
+        1,
+        1
+      ],
+      "old_red": 12,
+      "wrong_toggle": 8,
+      "outer": 3
+    }
+  },
+  "untruncated_current_models": [
+    {
+      "name": "edge",
+      "vertices": 2,
+      "edges": 1,
+      "nonzero_support_states": 3,
+      "ordered_source_pairs": 4,
+      "component_factorizations": 6,
+      "marked_visit_bounds": 8,
+      "unmarked_connection_bounds": 16
+    },
+    {
+      "name": "path",
+      "vertices": 5,
+      "edges": 4,
+      "nonzero_support_states": 81,
+      "ordered_source_pairs": 25,
+      "component_factorizations": 105,
+      "marked_visit_bounds": 125,
+      "unmarked_connection_bounds": 625
+    },
+    {
+      "name": "square",
+      "vertices": 4,
+      "edges": 4,
+      "nonzero_support_states": 81,
+      "ordered_source_pairs": 16,
+      "component_factorizations": 152,
+      "marked_visit_bounds": 64,
+      "unmarked_connection_bounds": 256
+    },
+    {
+      "name": "complete_four",
+      "vertices": 4,
+      "edges": 6,
+      "nonzero_support_states": 729,
+      "ordered_source_pairs": 16,
+      "component_factorizations": 1456,
+      "marked_visit_bounds": 64,
+      "unmarked_connection_bounds": 256
+    },
+    {
+      "name": "ladder",
+      "vertices": 6,
+      "edges": 7,
+      "nonzero_support_states": 2187,
+      "ordered_source_pairs": 36,
+      "component_factorizations": 2282,
+      "marked_visit_bounds": 216,
+      "unmarked_connection_bounds": 1296
+    },
+    {
+      "name": "zero_edge_disconnected",
+      "vertices": 4,
+      "edges": 3,
+      "nonzero_support_states": 9,
+      "ordered_source_pairs": 8,
+      "component_factorizations": 12,
+      "marked_visit_bounds": 32,
+      "unmarked_connection_bounds": 128
+    }
+  ],
+  "spectral": {
+    "rational_spectral_checks": 7434,
+    "scope": "finite positive measures only, not critical covariance data"
+  },
+  "tensorization": {
+    "all_event_tensorization_checks": 4096
+  },
+  "geometry_and_powers": {
+    "finite_covering_checks": 511,
+    "annular_error_exponents": [
+      -2,
+      -8,
+      -64,
+      -3840
+    ],
+    "basic_mixing_error_exponents": [
+      -64,
+      -14,
+      -96
+    ],
+    "final_mixing_error_exponents": [
+      -3072,
+      -254,
+      -3584
+    ],
+    "bubble_power": "0",
+    "tree_over_variance_squared_power": "0",
+    "scope": "exact exponent bookkeeping; not an assumed lattice estimate"
+  },
+  "guards": [
+    "No sampled critical correlations",
+    "No integer-current probability cutoff",
+    "Selected allocation fibers are not claimed to exhaust a current law",
+    "No arbitrary source/coupling monotonicity",
+    "Repeated marked vertices retained"
+  ],
+  "checker_sha256": "4bcd2219d29675fd7d87045a583e2eaaef652d74f15ed02b4678a70ed837cbec"
+}

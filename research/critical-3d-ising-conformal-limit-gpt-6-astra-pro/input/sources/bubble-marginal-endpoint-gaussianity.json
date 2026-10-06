@@ -1,0 +1,94 @@
+{
+  "research_date": "2026-10-06",
+  "baseline": "d3292f8e5292bf2bfe9588d6b737ab631dd12ea4",
+  "latest_read_only_comparison": "2adfbb9e3cd896cfa0c790180171e471ab2e9813",
+  "original_obligations": [
+    "O1",
+    "O3"
+  ],
+  "hypothesis": "At the specified critical nearest-neighbor free Ising state on Z^3, c_-(1+|x|)^(-3/2) <= G(x) <= c_+(1+|x|)^(-3/2) with fixed positive finite constants.",
+  "exact_scope": "Conditional improved tree bound with a logarithmic gain, Gaussian normalized compact-source moments, and exclusion of Delta_sigma=3/4 for the exact non-Gaussian pure-power target. No existence of the lattice exponent or target limit is established.",
+  "primary_inputs": [
+    {
+      "id": "ADC_FINITE_CURRENT",
+      "authors": "Michael Aizenman and Hugo Duminil-Copin",
+      "title": "Marginal triviality of the scaling limits of critical 4D Ising and phi4 models",
+      "arxiv": "1912.07973v4",
+      "url": "https://arxiv.org/html/1912.07973v4",
+      "locations": [
+        "Section 3.1: finite switching",
+        "Section 3.2: finite-source free-current limits; (3.13)-(3.14) disentangling",
+        "Appendix A.2, Proposition A.3, (A.10)-(A.13): one-/two-visit bounds",
+        "Corollary A.2, (A.5): only intersection with a fixed deterministic set",
+        "Section 4.2, text before (4.21)-(4.22): backbone chain and conditional backbone-avoiding depleted-current bound",
+        "Lemma 4.2: geometric annular covering",
+        "(6.44): finite higher-moment Wick-defect inequality"
+      ],
+      "used": "Finite, dimension-independent current inequalities with their explicit event scope. Only deterministic missed-set monotonicity is used, not stochastic domination of intersection size. Standard free-current limits are used at fixed finite sources.",
+      "excluded": "The main d=4 scaling-limit theorem, the d=4 mixing theorem as an imported theorem about d=3, arbitrary source/interaction stochastic monotonicity, and general defect monotonicity under deletion.",
+      "role_in_new_proof": "The 3D shell exponents, concentrated insertion, constrained switching construction, mixing, multi-annulus accumulation and smearing are derived separately in work/bubble-marginal-endpoint-gaussianity.md."
+    },
+    {
+      "id": "ADC_LATTICE_SPECTRUM_MMS",
+      "arxiv": "1912.07973v4",
+      "url": "https://arxiv.org/html/1912.07973v4",
+      "locations": [
+        "Proposition 5.1: MMS",
+        "Proposition 5.3, (5.16)-(5.17): positive spectral measures for finite transverse vectors at beta<beta_c",
+        "(5.50): the two-reflection coordinate comparison"
+      ],
+      "used": "Use transverse delta_0+delta_z and delta_0-delta_z measures and extend to beta_c by compactness on [0,1] and critical continuity. Reconstruct the additive gradient bound; (H) then gives a relative bound.",
+      "excluded": "No unexamined printed relative-gradient estimate, and no assumption that a single off-axis kernel is itself a positive moment sequence."
+    },
+    {
+      "id": "ADS_CRITICAL_CONTINUITY",
+      "authors": "Michael Aizenman, Hugo Duminil-Copin and Vladas Sidoravicius",
+      "title": "Random Currents and Continuity of Ising Model’s Spontaneous Magnetization",
+      "arxiv": "1311.1937v3",
+      "url": "https://arxiv.org/html/1311.1937v3",
+      "locations": [
+        "Section 1.4: critical nearest-neighbor application",
+        "Appendix B, Proposition B.1"
+      ],
+      "used": "Vanishing critical magnetization, uniqueness and continuity of the specified Gibbs state, in particular the beta-up-to-beta_c spectral passage.",
+      "excluded": "No uniform one-arm rate, quantitative mixing of spin fields or non-Gaussianity theorem."
+    },
+    {
+      "id": "DCP_BUBBLE",
+      "authors": "Hugo Duminil-Copin and Romain Panis",
+      "title": "New lower bounds for the (near) critical Ising and phi4 models’ two-point functions",
+      "arxiv": "2404.05700v2",
+      "url": "https://arxiv.org/html/2404.05700v2",
+      "location": "Theorem 1.8; Theorem 1.5 for the distinction from a logarithmic exponent",
+      "used": "Only the already inherited exclusion of Delta_sigma>3/4 by bubble divergence for the exact d=3 critical model.",
+      "excluded": "The source does not itself state the new strict upper restriction for the non-Gaussian pure-power target."
+    }
+  ],
+  "read_only_project_input": {
+    "repository": "ACACIA0047/ising-model",
+    "commit": "d3292f8e5292bf2bfe9588d6b737ab631dd12ea4",
+    "path": "research/critical-3d-ising-conformal-limit/work/exponent-obstruction.md",
+    "blob_sha": "fcf65894b27e9a56f0e8dc5561ee9673866a57dd",
+    "used": "Smeared target covariance plus MMS forces two-sided lattice powers; the argument is reconstructed in Section 8. The old upper interval included the endpoint."
+  },
+  "scope_check_not_a_dependency": {
+    "authors": "Romain Panis",
+    "arxiv": "2309.05797v2",
+    "title": "Triviality of the scaling limits of critical Ising and phi4 models with effective dimension at least four",
+    "url": "https://arxiv.org/html/2309.05797v2",
+    "location": "Theorem 7.1, hypothesis (7.1)",
+    "distinction": "The low-dimensional theorem assumes an actual long-range interaction J_0x comparable to |x|^(-d-d/2), besides its other hypotheses. Nearest-neighbor interactions do not satisfy that lower bound. A covariance power alone is not that interaction assumption; the theorem is not applied."
+  },
+  "source_warning": "No CJN coupling monotonicity. No independent-agent audit or formal certification. No novelty or comprehensive literature-absence claim.",
+  "review": "work/review-bubble-marginal-endpoint.md",
+  "checker": "checks/check_bubble_marginal_endpoint.py",
+  "check_report": "output/bubble-marginal-endpoint-checks.json",
+  "scope_exclusions": [
+    "No actual critical exponent is identified",
+    "No non-Gaussianity proof in the remaining open interval",
+    "No exclusion of logarithmic exponent 3/2 with unbounded slow factors",
+    "No full covariance convergence from (H)",
+    "No pure-power normalization, full field uniqueness or special conformal covariance",
+    "No weakening of the full-checkout consistency procedure"
+  ]
+}
