@@ -2,7 +2,45 @@
 
 从 [ENTRY.md](ENTRY.md) 开始；确切联合命题见 [input/problem.md](input/problem.md)，已证结果与原题缺口见 [output/status.md](output/status.md)。本 unit 独立研究实际临界最近邻模型，其他 unit 地位平等、只读。原始问题尚未解决。
 
-## 本续批：更多正则环带与更大的两源观察窗口
+## 最新续批：临界泡图本身的对数增长
+
+[临界泡图 Hardy 推论](work/critical-bubble-hardy-growth.md)从已审的 Duminil-Copin–Panis 原始下界直接推出
+
+\[
+\boxed{\mathcal B_R:=\sum_{x\in\Lambda_R}G(x)^2
+\ge c\log(2+R)\qquad(R\ge1).}
+\]
+
+证明先对未平方的临界不等式求和，再用常数独立于截断长度的离散 Hardy 算子。两个方向的 MMS 分别控制立方壳的磁化率和 \(\ell^1\) 球面的泡图，原点项也保留。原文 Remark 1.9 给的是 \(\mathcal B_{16n}^{2}\ge c\log n\)；本稿中的线性泡图下界是原始不等式的加强推论，未作优先权声明。[独立审读](work/review-critical-bubble-hardy-growth.md)核对完整证明与来源范围。
+
+保留内尺度历史项后，对每个固定 \(\gamma>2\)、所有充分大的整数半径 \(r,M\) 且 \(M\ge r^\gamma\)，另有
+\(\mathcal B_M-\mathcal B_r\ge c_\gamma\log(M/r)\)。平方协方差观察矩阵的算子范数也至少按 \(c\log N\) 增长。这里均为同一无限体积临界自由态的实际协方差；泡图质量尚未转化为随机删域电流的相交概率或有符号共形响应。
+
+## 同批：补偿后的删域递归与真正的共形目标
+
+[删域递归](work/annular-deficit-deleted-domain-recursion.md)从实际两色总流的非根端口组件 \(D\) 出发，保留其完整记录权重。减去源增广补偿后，两点函数的删域损失精确消去，剩下的是 \(O=\Gamma\setminus D\) 内较少奇数源的相关比。对每个环带分别设置连通缓冲区 \(B_j\)，有限恒等式为
+
+\[
+(\Omega_u+\beta_j)(d_j-1)
+=d_j\tau_j+\mathcal R_j-\Omega_ud_j(t_j-1).
+\]
+
+\(\tau_j\) 只对避开包含根 \(u\) 与第 \(j\) 环带的连通 \(B_j\) 的记录求和；两个删域源分区同时正或同时零，只在正权记录上取比率。它保留删域源分母及原图的环带权重；\(\mathcal R_j\) 是两种基础源法则下非根组件触窗期望的差。逐环带求和给出
+
+\[
+\boxed{\mathcal D_P\le C_{k,\kappa}\mathcal T_{P,\mathbf B}
++C_{k,\kappa}\epsilon
++C_{k,\kappa}\frac{M^2N^{-\kappa}}{L^2},}
+\qquad \epsilon=C_\kappa MN^{-\kappa},
+\]
+
+其中 \(\mathcal T_{P,\mathbf B}\) 是有限盒中 \((\tau_j)_+\) 的加权和再取 limsup。[完整独立审读](work/review-annular-deficit-deleted-domain-recursion.md)核对无除法组件恒等式、零源分区、两个根落入组件的情形和每环带的边界面积成本。**\(\mathcal T_{P,\mathbf B}\) 的小性仍未证明。** 即使原来只有三个远端口，剩余对象仍是随机删域中的两点比率；完整格点的两源定理尚未覆盖这类域。
+
+嵌套缓冲区的端口数确有总增量至多 \(k-1\) 的预算，但其增量只计入新遇到的非根组件，原有随机根重数没有随之消失。本稿保留这个有效求和，也保留它与所需协方差之间尚缺的连接。
+
+[状态中的共形接口](output/status.md)同时把四点相关除以 Wick 和，提取精确的异常根响应。两个中央差分分母、四点配置的 \(a^{11}\) 求和因子和所有根的有符号 SCT 组合均已独立核算。现有零阶对数混合，即使其奇源亏损另行消失，也尚不足以控制除以网格后的响应；真正的有符号抵消继续待证。
+
+## 前批：更多正则环带与更大的两源观察窗口
 
 [正则环带加强](work/regular-annuli-susceptibility-upgrade.md)重新使用原始 unit 已证、且已由本 unit 完整复核的全尺度磁化率下界 \(\chi_R\ge cR^{4/3}\)。在实际三维临界最近邻自由态中，对每个固定 \(\gamma>3/2\)，只要 \(M\ge r^\gamma\) 且 \(r\) 足够大，就有至少 \(c_\gamma\log(M/r)\) 个完整正则二进尺度环带位于 \([r,M/2]\)，并可保留任意预定的固定比例间隔。
 
@@ -21,7 +59,7 @@ x\in\Lambda_n,\ p\notin\Lambda_N}}
 
 这里是每个充分大 \(N\) 上、对所有远端点一致的完整内部整数计数律。窗口指数的充分范围由前批的 \(1/12\) 提高到 \(1/9\)，对数速率及单端口 \(\chi^2\) 的 \(\zeta<1/74\) 范围保持原值。[完整根审读](work/review-regular-annuli-susceptibility-upgrade.md)核对实际临界态、全尺度输入、真实计数、任意坐标方向和全部参数量词。磁化率下界保留原始 unit 的归属；端点与近临界一致性未被纳入新定理。
 
-## 同批：一般奇数远源的环带平均亏损
+## 前批：一般奇数远源的环带平均亏损
 
 [奇数源环带插入](work/odd-source-annular-deficit.md)直接从源色法则 \(\mu_{\{u\}\cup P}\) 出发，其中 \(P\) 为固定大小 \(|P|=k\) 的奇数远源集。它保留原始两色的完整内部计数与全图总计数，以共同子测度连接到一组 \(\mu_{uz}\) 两源局部分支。该局部边际路径给出新的明确预算。
 

@@ -1,10 +1,40 @@
 # 当前状态
 
-更新：2026-10-06，续批。**原始联合问题尚未解决。** 完整题面见 [input/problem.md](../input/problem.md)。最新续批将原始 unit 已证、已完整复核的全尺度 \(\chi_R\ge cR^{4/3}\) 用于实际临界模型的正则环带计数：尺度条件降为任意固定 \(\gamma>3/2\)，从而把单远源完整内部计数的 IIC 观察窗扩大到 \(N^\delta\)、任意固定 \(0<\delta<1/9\)，TV 速率仍为 \(C_\delta(\log N)^{-1/2}\)。一般奇数源另得到直接环带插入预算，额外方差成本为 \(CM^{5/3}N^{-\kappa}/L^2\)，但其中的单侧多点环带亏损 \(\mathcal D_P\) 尚未证明在显式增长尺度上趋零。此前单端口对数窗 \(\chi^2\)、局部固定自旋谱比较、完整证明与来源均保留。一般奇数源的定量增长窗／联合混合、完整四点余项及共形一阶有符号配对继续未解。
+更新：2026-10-06，续批。**原始联合问题尚未解决。** 完整题面见 [input/problem.md](../input/problem.md)。本批从已审的 Duminil-Copin–Panis 下界推出实际临界泡图 \(\mathcal B_R\ge c\log(2+R)\)，并保留其内尺度历史代价，给出 \(M\ge r^\gamma\)、固定 \(\gamma>2\) 时的环带泡图下界。一般奇数源的环带亏损 \(\mathcal D_P\) 则被精确递归到随机删域中的较少奇源响应，保留其未控平均量 \(\mathcal T_{P,\mathbf B}\) 与真实边界成本。前批完整正则环带的 \(\gamma>3/2\) 及两源内部完整计数的 \(\delta<1/9\) IIC 窗口保持不变。定量一般奇源增长窗与联合混合、完整四点余项及共形一阶有符号配对继续未解。此前单端口对数窗 \(\chi^2\)、局部固定自旋谱比较、完整证明与来源均保留。
 
 此前的任意固定奇数远源外部总电流混合、相对多点根平移、完整标记划分稳定和逐方向归一化根协方差趋零均保留。相关有限图反例表明增广误差与精确两点匹配仍不足以代替实际空间混合；原生折叠权重在完整均匀立方盒上可按面积指数增长。完整多桥反射补偿、固定纯幂全标度极限和原题其余联合要求继续未解。既有统一桥界、向量接触白噪声、Boolean Ward 交换、切线矩预算、精确源运输和正场乘积响应均保留。
 
-## 最新实际加强：临界正则环带与两源窗口
+## 最新实际下界：泡图的 Hardy 求和与环带历史代价
+
+[临界泡图稿](../work/critical-bubble-hardy-growth.md)和[独立审读](../work/review-critical-bubble-hardy-growth.md)固定实际临界无限自由态，记 \(q(k)=G(ke_1)\)、\(a_k=(k+1)q(k)\)。已审 DCP 原始不等式与立方壳 MMS 上界给
+
+\[
+\frac c n\le a_n\left(\frac1n\sum_{k=0}^{4n}a_k\right)
+\qquad(n\ge n_0).
+\tag{BG1}
+\]
+
+矩阵 \(K_{nk}=n^{-1}\mathbf1_{\{k\le4n\}}\) 的行列指标分别为 \(1\le n\le N\)、\(0\le k\le4N\)。用同一权重 \((j+1)^{-1/2}\) 核对两个 Schur 和，得到与 \(N\) 无关的 \(\ell^2\) 范数。先求和 (BG1) 再应用该估计，得到 \(\sum_{k\le4N}a_k^2\ge c\log N-C\)。半径 \(k\ge1\) 的三维 \(\ell^1\) 球面有 \(4k^2+2\ge(k+1)^2\) 个点，且球面上 \(G\ge q(k)\)。另保留原点的单位贡献，于是
+
+\[
+\boxed{\mathcal B_R=\sum_{x\in\Lambda_R}G(x)^2
+\ge c\log(2+R)\qquad(R\ge1).}
+\tag{BG2}
+\]
+
+这是同一无限临界态的有限观察和；没有把下界移植到观察盒的自由 Gibbs 法则。原始来源的 Theorem 1.8 与 Remark 1.9 已完整重开，后者三维结论为 \(\mathcal B_{16n}^{2}\ge c\log n\)。本次保留未平方的原不等式直到全尺度求和，得到更强的 (BG2)；未将其归为原文已写结论，也未作全球优先权声明。这个证明不使用红外界、此前 \(\chi_R\ge cR^{4/3}\)，或新采纳的方差密度定理。
+
+环带版本保留 \(A(r)=\sum_{k=0}^{3r}a_k\)。对整数 \(r\ge1,N,m\)，若 \(m>3r\)、\(m\ge\max(n_0,2)\) 与 \(N\ge m\)，同一个 Hardy 估计给
+
+\[
+\mathcal B_{4N}-\mathcal B_r
+\ge c\log\frac{N+1}{m}-C\frac{A(r)^2}{m-1}.
+\tag{BG3}
+\]
+
+这里 \(3r\) 的截断保证每个剩余菱形壳都位于 \(\Lambda_r\) 外。红外界只在这一步用于 \(A(r)\le C(r+1)\)；取 \(m\asymp(r+1)^2\)，得到对任意固定 \(\gamma>2\)、充分大的整数半径 \(r,M\) 且 \(M\ge r^\gamma\)，\(\mathcal B_M-\mathcal B_r\ge c_\gamma\log(M/r)\)。这不是用两个全局下界相减，也不是完整正则环带的计数结论。原有有限窗口 Rayleigh 位移恒等式另给平方协方差矩阵的范数至少 \(\mathcal B_N/8\ge c\log N\)，保留被只读审查的平等 unit 之归属和其更强结果的额外假设。随机删域相交与有符号 SCT 抵消仍缺自己的估计。
+
+## 前批实际加强：临界正则环带与两源窗口
 
 [正则环带加强稿](../work/regular-annuli-susceptibility-upgrade.md)和[完整根审读](../work/review-regular-annuli-susceptibility-upgrade.md)使用指定无限体积临界自由态的 \(\chi_R=\sum_{\Lambda_R}G(x)\)。原始 unit 的严格增长 \(\chi_R/R^{4/3}\to\infty\) 保留原归属；本次只需其较弱的全尺度下界。滑动红外界给一常数控制全部半径比，因此，对固定 \(\gamma>3/2\)、\(M\ge r^\gamma\)，
 
@@ -68,7 +98,7 @@ x\in\Lambda_n,\ p\notin\Lambda_N}}
 
 这是全部充分大外尺度上的完整第一色内部整数计数法则，未抽取子序列。前批 \(\delta<1/12\) 稿件与其独立审读保持冻结；本批只加强了正则环带供给。根 \(0\) 的密度成本 \(Cn^{37}\) 及 \(\zeta<1/74\) 的对数窗 \(\chi^2\) 推论保持原值。上述结果也未给出 \(\delta=1/9\) 的端点结论。
 
-## 同批有限定理与实际预算：奇数源环带亏损
+## 前批有限定理与实际预算：奇数源环带亏损
 
 [奇数源环带稿](../work/odd-source-annular-deficit.md)及[完整独立审读](../work/review-odd-source-annular-deficit.md)直接处理 \(\{u\}\cup P\) 源色，其中 \(|P|=k\) 为固定奇数、\(P\cap\Lambda_N=\varnothing\)。取 \(u\in\Lambda_n\)，并在 \(r\le R_j\le M/2\) 选择完整正则环带 \(\mathcal A_j\)。记
 
@@ -282,7 +312,239 @@ E_{\gamma_z^\Gamma}M_W.
 
 推导使用[源重数](../work/source-multiplicity-response.md)、[奇数源外部运输](../work/odd-source-total-current-mixing.md)及本批完整组件公式 (16)–(21)。Reflected investigator 提出并逐有限图核算，root 独立重算源归一化、组件概率比、协方差符号、正部和极限次序后保留在此。Source reviewer 随后完整复核 (OD7)–(OD12)，独立保留内部非空偶数源的组件记录、上面的显式端口计数界以及有限图 limsup，结论通过。它是既有恒等式的定向接口核查，未将重写记为 \(\mathcal D_P\) 的收敛证明，也未建立新的无限体积全局连通极限。
 
-## 同批来源更新：3.3.2 的原生方差密度
+## 本批删域递归：补偿恰好消去两点域损失
+
+[删域递归作者稿](../work/annular-deficit-deleted-domain-recursion.md)与[完整独立审读](../work/review-annular-deficit-deleted-domain-recursion.md)从 (OD7)–(OD12) 继续。以下非局部记录仍全部先定义在一张有限图 \(\Gamma\) 上。对 \(Q_u=\mu_{uP}\otimes\mu_0\) 下避开根 \(u\) 的端口组件 \(D=C_p\)，令 \(P_D=P\cap D\)、\(P'=P\setminus D\)、\(O=\Gamma\setminus D\)。内部完整权重 \(\mathcal I_D\) 求和两色源 \((P_D,0)\)、并要求总流连通整个 \(D\)。组件的每个端口各计一次。其精确概率为
+
+\[
+q_x(D)=
+\frac{\mathcal I_D Z_{xP'}^O Z_0^O}
+{Z_{xP}^\Gamma Z_0^\Gamma},
+\qquad x\notin D.
+\tag{DR1}
+\]
+
+正权非根记录含非零偶数个端口，因此 \(P'\) 为奇数集，且 \(|P'|\le k-2\)。若 \(q_u(D)>0\)，外部条件法则是 \(Q_O^{uP',0}\)。当 \(z\notin D\) 时，其插入概率为 \(a_z^D=G_{uz}^O g_{zP'}^O/g_{uP'}^O\)；当 \(z\in D\) 时为零。对避开两个根的记录，保留分区的恒等式是
+
+\[
+q_u(D)a_z^D
+=a_zq_z(D)\frac{G_{uz}^O}{G_{uz}^\Gamma}
+=\frac{\mathcal I_D Z_{uz}^O Z_{zP'}^O}
+{Z_{uP}^\Gamma Z_0^\Gamma}.
+\tag{DR2}
+\]
+
+零记录的左侧乘积记为零。GKS 保证当 \(Z_{uP'}^O=0\) 时分子也为零，所以这个无除法形式保留不共同支持的源扇区。不能先假设 \(q_z/q_u\) 总有定义。
+
+原协方差的组件分解为
+\(\operatorname{Cov}_{Q_u}(K,I_z)
+=\sum_{p,D:\,u\notin D}q_u(D)(a_z-a_z^D)\)。
+增广项 \(\alpha_z\) 对应非根记录的损失因子
+\(1-G_{uz}^O/G_{uz}^\Gamma\)；若 \(u\in D\)，该因子为一。
+用 (DR2) 减去 \(a_z\alpha_z\) 后，条件插入中的两点删域差精确消去。含另一个根的记录也被保留，最终是两种基础源法则 \(Q_u,Q_z\) 的非根记录概率差。
+
+### 连通缓冲区与剩余奇源比率
+
+取连接 \(u\) 及整个 \(\mathcal A_j\) 的 \(B\)，并令 \(B\cap P=\varnothing\)。好记录满足 \(D\cap B=\varnothing\)。此时 \(u,z\) 在 \(O\) 的同一分量中，故 \(Z_{uP'}^O,Z_{zP'}^O\) 同时为正或同时为零。对正权好记录定义
+
+\[
+\begin{aligned}
+b_j(D)&=\frac1{V_j}\sum_{z\in\mathcal A_j}
+G_{uz}^\Gamma\frac{g_{zP'}^O}{g_{uP'}^O},\\
+\beta_B&=\sum_{p,D:\,D\cap B=\varnothing}q_u(D)
+=k-E_{Q_u}\widehat K_B,\\
+\tau_j(B)&=\sum_{p,D:\,D\cap B=\varnothing}
+q_u(D)(1-b_j(D)).
+\end{aligned}
+\tag{DR3}
+\]
+
+零权记录的比率可赋任意有限值，不改变求和。这里仍使用原图的权重 \(G_{uz}^\Gamma/V_j\)，没有替换成删域权重。令 \(M_B^{x,P}\) 为 \(Q_x\) 下触及 \(B\) 的非根端口数。全部坏记录的精确余项为
+
+\[
+\mathcal R_j(B)
+=E_{Q_u}M_B^{u,P}
+-\sum_{z\in\mathcal A_j}\frac{a_z}{A_j}
+E_{Q_z}M_B^{z,P}.
+\tag{DR4}
+\]
+
+它包含组件触及另一根及不共同源支持的情形；第二项用 \(Q_z\)，没有误换为增广法则 \(\gamma_z\)。把好、坏记录重新合并得到
+
+\[
+\boxed{
+\begin{aligned}
+\operatorname{Cov}(K,U_j)-\overline\alpha_j
+&=\beta_B(1-d_j)+d_j\tau_j(B)+\mathcal R_j(B),\\
+(\Omega_u+\beta_B)(d_j-1)
+&=d_j\tau_j(B)+\mathcal R_j(B)
+-\Omega_ud_j(t_j-1).
+\end{aligned}
+}
+\tag{DR5}
+\]
+
+其中 \(\Omega_u+\beta_B=k-E_{Q_u}M_B^{u,P}\in[1,k]\)。这给出端口数的有限递归，但定义相关函数的域也随组件改变。
+
+### 逐环带面积成本与有限盒 limsup
+
+在 (OD6) 的实际临界几何中，对第 \(j\) 个环带单独取
+\(B_j=\Lambda_{\lceil3R_j\rceil}\subset\Lambda_{2M}\)。
+既有排根窗口估计只用纯自旋系数，给
+\(\limsup_\Gamma|\mathcal R_j^\Gamma|
+\le C_{k,\kappa}R_j^2N^{-\kappa}\)。
+各环带分别使用自己的缓冲区，因此
+\(\sum_{j<L}(L-j)R_j^2\le CM^2\)，
+不必在每一项都支付最外层的面积。定义
+
+\[
+\mathcal T_{P,\mathbf B}
+=\limsup_{\Gamma\uparrow\mathbb Z^3}
+\frac2{L^2}\sum_{j<L}(L-j)(\tau_j^\Gamma(B_j))_+.
+\tag{DR6}
+\]
+
+先对有限图不等式取正部、加权求和，再取 limsup，得到
+
+\[
+\boxed{
+\mathcal D_P\le C_{k,\kappa}\mathcal T_{P,\mathbf B}
++C_{k,\kappa}\epsilon
++C_{k,\kappa}\frac{M^2N^{-\kappa}}{L^2},
+\qquad \epsilon=C_\kappa MN^{-\kappa}.}
+\tag{DR7}
+\]
+
+非局部随机删域记录没有被声明存在普通无限体积极限。\((\tau_j)_+\le\beta_j\le k-1\) 保证 (DR6) 有限，尚未保证它小。若在 \(M=N^b\) 的参数中进一步使用 (DR7)，新增显式成本是 \(N^{2b-\kappa}/L^2\)，例如 \(b<\kappa/2\) 足以让它消失；下一节 (SV9) 仍直接使用 (OD6)，没有偷偷采用这个更强限制或假定 \(\mathcal T_{P,\mathbf B}\to0\)。
+
+原始 \(k=3\) 时，好记录留下单个远端口，但比率已成为随机删域中的 \(G_{zp}^O/G_{up}^O\)。完整格点的两源定理没有这个域量词，泡图下界也未自动比较这些相对分母。
+
+### 有限合并次数真正控制什么
+
+同一个总流下，对 \(u\in W_0\subset\cdots\subset W_L\)、\(W_L\cap P=\varnothing\)，
+\(H_j=\widehat K_{W_j}\) 的增量满足
+\(\Delta_j=H_j-H_{j-1}\ge0\)、\(\sum_j\Delta_j\le k-1\)。
+结合已证的同尺度 \(EU_j^2\le C_k+C_{k,\kappa}R_j^{5/3}N^{-\kappa}\) 之有限盒 limsup，Cauchy–Schwarz 给
+
+\[
+\limsup_\Gamma\frac2{L^2}
+\sum_{j<L}(L-j)
+\left|\operatorname{Cov}_{Q_u^\Gamma}
+(\Delta_j^\Gamma,U_j^\Gamma)\right|
+\le C_{k,\kappa}
+\left[L^{-1/2}
++\frac{M^{5/6}N^{-\kappa/2}}{L^2}\right].
+\tag{DR8}
+\]
+
+但 \(\Delta_j=M_{W_j}-M_{W_{j-1}}\)，每层共有的随机 \(K\) 在作差时消去；因此 (DR8) 没有控制 (OD8) 的 \(K\) 协方差。一条始终位于缓冲区外的端口组件可以不引起任何新合并，却通过删域响应出现在多个 \(\tau_j\) 中。完整作者稿、独立审稿及根复核均保留了这个区别。尚缺的是对 (DR3) 随机域、实际权重下的较少奇源比率进行一致或平均控制。
+
+## 同批共形接口：两点几何响应之外的有符号异常
+
+此次继续核对了增长窗结果与原始共形目标的实际尺度关系。固定相邻根 \(u,w\)、\(e=\{u,w\}\)、\(t=\tanh\beta_c\)，以及固定奇数远源集 \(P\)。保留全部源分母，令
+
+\[
+\lambda_p=\frac{G_{up}g_{P\setminus\{p\}}}{S_u},\qquad
+\nu_P=\sum_{p\in P}\lambda_p\mu_{up},\qquad
+r_P=\frac{f_w}{f_u},\qquad
+r_S=\frac{S_w}{S_u}
+=\sum_{p\in P}\lambda_p\frac{G_{wp}}{G_{up}}.
+\tag{SV1}
+\]
+
+这些有限图代数恒等式可通过有限自旋量与内部计数边际传到指定临界自由态。对已证的有界根移动分数
+\(\xi_e=t^{1-2(n_e\bmod2)}-1\)，由完整奇偶分区直接得到
+
+\[
+\boxed{\delta_{P,e}:=r_P-r_S
+=E_{\mu_{uP}}\xi_e-E_{\nu_P}\xi_e.}
+\tag{SV2}
+\]
+
+取 \(W=u+\Lambda_s\) 包含 \(e\)，且远源均在 \(W\) 外。依[边界奇偶源鞅](../work/boundary-parity-source-martingale.md)，令 \(H_W=R_W-1\) 为有限内部源分区比的中心化函数，\(\pi_W^u\) 为同一根 \(u\) 的 IIC 边界奇偶律，\(L_W^P,L_W^p\) 为相应有限源边界密度。完整内部计数在给定边界奇偶后具有相同条件核，因此
+
+\[
+\boxed{\delta_{P,e}
+=\left\langle H_W,
+L_W^P-\sum_p\lambda_pL_W^p\right\rangle_{L^2(\pi_W^u)}.}
+\tag{SV3}
+\]
+
+\(E_{\pi_W^u}H_W=0\)。这里没有把不同根的 IIC 参考法则混为同一个法则。记
+\(d_{u,w}(W)=E_{\pi_W^u}H_W^2\)，以及固定 \(P\) 的
+\(\eta_P(s)=\operatorname{TV}(\mu_{uP}|_{E(W)},\mu_{u\infty}|_{E(W)})\)。若远源均离 \(u\) 至少 \(N\)，两源误差由平移后的 \(\eta_1(s,N)\) 控制。TV 凸性与 \(\operatorname{osc}\xi_e=t^{-1}-t\) 给
+
+\[
+|\delta_{P,e}|\le(t^{-1}-t)
+[\eta_P(s)+\eta_1(s,N)].
+\tag{SV4}
+\]
+
+[有限立方盒的密度成本](../work/finite-cube-reflection-polynomial-density.md) \(K_k(s)\le C_ks^{20k+17}\) 与 \(\chi^2\le K\operatorname{TV}\) 则给
+
+\[
+|\delta_{P,e}|^2\le
+2d_{u,w}(W)\left[
+K_k(s)\eta_P(s)+K_1(s)\eta_1(s,N)\right].
+\tag{SV5}
+\]
+
+证明只需对 \(L_W^P-1\) 和 \(\sum_p\lambda_p(L_W^p-1)\) 使用 \(L^2\) 三角平方界，再对后一项用凸性。\(K_1(s)\) 的指数为 \(37\)。\(\eta_P\) 是这一固定源集的局部误差；把它替换成对所有源集的上确界时，(OD6) 中的 \(\mathcal D_P\) 也必须同时取上确界。
+
+### 一阶目标保留所有源方向的组合
+
+当 \(k=1\) 时，\(\delta_{P,e}=0\) 是代数恒等式，而 \(r_P-1\) 仍可包含两点函数本身的几何变化。对 \(k=3\)，令
+\(\theta(u,P)=f_u/S_u\in[1/3,1]\)，即四点相关除以三个 Wick 配对之和。精确地，
+
+\[
+\theta(w,P)-\theta(u,P)
+=\theta(u,P)\frac{\delta_{P,e}}{r_S}.
+\tag{SV6}
+\]
+
+对同一基点的正负根移动，用各自的 \(r_S^\pm\) 和 \(\delta_{P,e_\pm}\)；不能在除以网格前未经估计地删除这些分母。物理格距为 \(a\) 时，中央差分的未除网格响应为
+
+\[
+C^\theta_{i\mu,a}
+=\frac{\theta_a}{2}\left(
+\frac{\delta_{P_i,e_+}}{r_{S,i}^+}
+-\frac{\delta_{P_i,e_-}}{r_{S,i}^-}\right)
+=aD_{i\mu,a}\theta_a.
+\tag{SV7}
+\]
+
+一旦另行建立所需的 Riesz 两点极限，Wick 和具有相同的各点共形权重，四点共形目标便要求 \(\theta\) 是共形标量。非平凡共形四点函数可以沿单个坐标有非零导数；需控制的是 SCT 向量场下所有根与方向的有符号组合。对紧支撑于 \(\operatorname{Conf}_4(\mathbb R^3)\) 的光滑测试函数 \(F\)，具体目标为
+
+\[
+a^{11}\sum_{\boldsymbol x\in(a\mathbb Z^3)^4}
+F(\boldsymbol x)\sum_{i,\mu}v_\mu(x_i)
+C^\theta_{i\mu,a}(\boldsymbol x)\longrightarrow0.
+\tag{SV8}
+\]
+
+固定物理紧集的格点四元组数为 \(O(a^{-12})\)。因而逐项绝对值预算仍有净系数 \(a^{-1}\)，并没有体积小因子。若已有适当的分离通道极限，精确求和分部可按[一阶共形缺口](../work/first-order-conformal-gap.md)识别 (SV8) 的弱导数，不需要逐点 \(o(a)\)；该识别尚未证明导数为零。
+
+### 当前介观预算尚缺的一阶因子
+
+取 \(N\asymp a^{-1}\)、\(s=\lfloor N^\nu\rfloor\)、\(r=\lceil N^\alpha\rceil\)、\(M=\lfloor N^b\rfloor\)。一组兼容的固定参数是
+\(0<\kappa<1/3\)、\(\gamma>3/2\)、\(\gamma\alpha<b<3\kappa/5\)、\(\nu<\alpha\delta_0\)、\(0<\delta_0<1/9\)。它们可容纳任意固定 \(0<\nu<2/135\)。此处只有参数相容性；没有把未知 \(\mathcal D_P\) 宣告为小量。前批实际定理给 \(L\asymp\log N\)，并把 (OD6) 写为
+
+\[
+\eta_P(s)\le C\left[
+\sqrt{\mathcal D_P}+(\log N)^{-1/2}
++\frac{N^{5b/6-\kappa/2}}{\log N}
++N^{2\nu-\alpha}+N^{2\nu-\kappa}\right].
+\tag{SV9}
+\]
+
+各显式幂次均严格为负；分支 \(\eta_1(s,\lfloor r/2\rfloor)\) 已用它自身的 \(\delta_0<1/9\) 窗口条件控制。即使另外给定 \(\mathcal D_P=0\)，这套预算仍留下对数误差，不能据此关闭带 \(a^{-1}\) 的逐项绝对值估计。
+
+在 cut 配对中改取 \(s=(\log N)^\zeta\)，即使额外假设 \(\eta_P(s)=O((\log N)^{-1/2})\)，(SV5) 的一阶平方预算仍含
+\(N^2d_{u,w}(W)(\log N)^{(20k+17)\zeta-1/2}\)。现有 \(d_{u,w}(W)\to0\) 没有给这个量的所需速率。再额外加入关于 \(s\) 的固定幂次上界，也只会改善对数幂，无法让这项上界趋零。反向鞅已分解层与每个有限源终端密度的配对均为零，差密度亦然；源响应仍留在终端配对，增加层数没有自动给出平方函数增益。
+
+以上有限归一化及参数预算由 capacity investigator 推导，root 独立重算 (SV1)–(SV9)、中央差分的两个分母、四点计数和条件量词后记录。Capacity investigator 随后完整只读复核本段，另核同一根的公共参考态、(SV5) 的系数 \(2\)、固定 \(P\) 与上确界的区别、全部严格参数及 pre-source 鞅配对的共同观察窗范围，结论通过。它们保留了一条具体的有符号目标，并未证明所有 Ward 路线无效；泡图下界也没有代替这里仍缺的上界或抵消机制。
+
+## 前批来源更新：3.3.2 的原生方差密度
 
 [只读来源复核](../input/concurrent-refresh-9996-variance-density.md)固定提交 9996b6f663059cc14f1e9d1d6adf0dee2839449c，完整审读 3.3.2 的方差包络作者稿与审稿，另从已审临界输入重建所需的原生半径记忆不等式。其结论是：对每个固定 \(0<\rho<2/3\)，存在 \(a_\rho>0\)，使实际高斯加权自旋方差满足 \(V_N\ge a_\rho N^{9/2}\) 的实数宽度集合具有至少 \(\rho\) 的下对数密度。阈值可以依赖 \(\rho\)；该结果没有给每个充分大宽度的正振幅、正则变化或固定纯幂极限。
 
