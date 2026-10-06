@@ -2,7 +2,21 @@
 
 从 [ENTRY.md](ENTRY.md) 开始；确切联合命题见 [input/problem.md](input/problem.md)，已证结果与原题缺口见 [output/status.md](output/status.md)。本 unit 独立研究实际临界最近邻模型，其他 unit 地位平等、只读。原始问题尚未解决。
 
-## 最新续批：三远端口的退火响应回到原图外部法则
+## 最新来源续批：完整 Taylor 局部比较与实际磁化率细化
+
+[并行批次来源整合](input/concurrent-refresh-b465-source-normalization.md)只读核对平等 unit 3.3.2 的固定提交 b4652859，并保留其完整证明、审读和归属。其显式源重数细化将奇数源方差误差写成
+\[
+\limsup_\Gamma\operatorname{Var}U^\Gamma
+\le\mathcal D_P+\frac{Ck}{L}
++C_\kappa k\binom{k}{2}\frac{M^3D^{-\kappa}}{\chi_ML^2}.
+\]
+这里 \(D\) 是远端口尺度；实际 \(\chi_M\) 没有先被纯幂下界替换。该式已与本 unit 的三端口退火预算合并，未知外部项与缓冲区面积仍完整保留。
+
+同伴另证完整 Gaussian 奇数 Taylor 源平均的第一色内部电流，对每个固定 \(0<\delta<1/3\)、所有充分大实数 \(N\) 和 \(1\le n\le N^\delta\)，以 \(C(\log N)^{-1/2}\) 接近根 IIC。估计在固定宏观根范围及有界正倾斜上一致；\(N\) 是 Gaussian 宽度，正倾斜可依赖 \(N\)。这一结论保留所有源阶数和原始方差归一化，未变成固定三远端口的外部比较。原生振幅的非线性历史记录界和指定 Green 局部化的比较损失也已核读，采用范围见[完整整合审读](work/review-peer-b465-source-interfaces.md)。
+
+旧规范化径向恒等式还给任意有限区间的有符号积分界 \(\left|\int\mathcal R_{e^t}(z)\,dt\right|\le z^4/8\)。固定非零 \(z\) 时，此界不随晚起点趋零，仍不足以推出径向 Cauchy、固定纯幂振幅或特殊共形 Ward 消失。
+
+## 前批：三远端口的退火响应回到原图外部法则
 
 [三端口退火接口](work/three-port-annealed-annular-response.md)继续处理删域递归中的 \(\tau_j\)。当 \(|P|=3\) 时，每个非根带源组件恰含两个远端口；按实际组件权重先求和，可以把逐组件的两点相关比分母消去，改写为原图 \(Q^{up,ab}\) 下“远端口组件避开缓冲区”的概率。
 
@@ -15,7 +29,7 @@
 
 这使本通道不必先证明每个随机删域的统一比率稳定。所需外部混合仍须在近端根和缓冲区共同增长时成立；放大缓冲区也要支付它自身的边界面积。既有内部 IIC 速率及泡图下界尚未给出这一外部速率。
 
-## 同批共形接口：实际有界四点比值的弱子序列
+## 前批共形接口：实际有界四点比值的弱子序列
 
 四点相关除以 Wick 和的 \(\theta_a\) 满足 \(1/3\le\theta_a\le1\)。[状态中的完整弱星论证](output/status.md)因此对任意实网格序列 \(a_\ell\downarrow0\) 提取同一个 \(L^\infty(\operatorname{Conf}_4)\) 弱星子序列，并沿该子序列识别所有紧支撑光滑测试下的中央差分 Ward 响应。共同平移、立方正交对称及点标签置换也保留。论证只移动光滑测试，未要求 \(\theta_a\) 强收敛或逐点导数速率。
 
