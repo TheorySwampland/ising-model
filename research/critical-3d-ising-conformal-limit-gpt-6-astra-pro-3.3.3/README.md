@@ -2,7 +2,39 @@
 
 从 [ENTRY.md](ENTRY.md) 开始；确切联合命题见 [input/problem.md](input/problem.md)，已证结果与原题缺口见 [output/status.md](output/status.md)。本 unit 独立研究实际临界最近邻模型，其他 unit 地位平等、只读。原始问题尚未解决。
 
-## 本续批：完整局部源密度的半径成本
+## 本续批：有限盒反射与多项式局部源密度
+
+[有限盒反射与多项式密度](work/finite-cube-reflection-polynomial-density.md)补出了同一自由立方体内部的合法源反射。把镜面右侧的边与其左侧镜像配对，固定其余左侧电流；对配对总流中由总计数决定的路径换色，源分区满足精确受限恒等式。此构造只要求右侧的反射像包含在图内，保留完整计数、源碰撞及镜面顶点的奇偶。
+
+整数镜面将任意边界点的两个横坐标移到 0 或 1，再用至多两条边的 GKS 比较。结合实际临界有限域判据，得到
+
+\[
+\boxed{G^{\Lambda_r}_{\beta_c}(0,re_1)
+\ge\frac{t}{6(2r+1)^2},\qquad t=\tanh\beta_c.}
+\]
+
+这是完整自由盒中的两点下界。用有限个完全位于窗口外部的立方盒连接任意边界点，可在删去内部边的图 \(H=\mathbb Z^3\setminus E(\Lambda_R)\) 中证明
+
+\[
+G^H(v,v')\ge\kappa_R
+=\frac{t^{18}}{6^{16}(4R+5)^{32}}\ge cR^{-32}.
+\]
+
+将此下界代入已有完整源密度分解和固定端口配对，得到
+
+\[
+\boxed{
+\left\|\frac{d(\mu_{\{0\}\cup P}|_{E(\Lambda_R)})}
+{d(\mu_{0\infty}|_{E(\Lambda_R)})}\right\|_\infty
+\le C_kR^{20k+17},\quad |P|=k\text{ 为固定奇数},\quad P\subset\Lambda_R^c.
+}
+\]
+
+端口仍可紧贴窗口外侧，彼此无需分离。幂次来自明确的有限盒连接，尚未优化。完整内部 TV 与边界奇偶 TV 相等，且 \(\chi^2\le C_kR^{20k+17}\operatorname{TV}\)。[完整独立审读](work/review-finite-cube-reflection-polynomial-density.md)核对每个分色的权重、临界判据的方向、全部盒子的外部包含和分母。ADTW 的原始反射证明与本稿的有限域推广分别保留其假设。
+
+增长窗的密度成本现在已有多项式预算。边界响应 \(d(R)\) 与局部混合 \(\eta_k(R,m)\) 的所需速率、以及除以网格后的有符号配对，继续未解；这份下界也没有证明临界通量为 \(o(R)\)。原始联合问题尚未解决。
+
+## 此前续批：完整局部源密度的半径成本
 
 [局部源密度的半径界](work/radius-cost-local-source-density.md)在实际三维临界自由态中，把此前的面积指数密度预算改善为半径指数预算。令 \(u=0\)、\(W=\Lambda_R\)、\(t=\tanh\beta_c\)，奇数源集 \(P\subset W^c\) 的大小固定为 \(k\)。在全部内部整数电流 counts 上，有限源法则相对于根电流 IIC 的密度满足
 
@@ -23,9 +55,9 @@
 \le\min\{K_k(R)-1,\ K_k(R)\operatorname{TV}(q_W^P,\pi_W)\}.}
 \]
 
-面中心外侧的单端口还给出某个正质量记录上的 \(L\ge cR\)，排除对所有外侧端口都成立的半径无关密度界。该记录可能稀有，未由此得到随 \(R\) 不消失的 TV 或 \(\chi^2\) 下界。多项式上界及增长窗口的一阶响应仍待研究。[完整独立审读](work/review-radius-cost-local-source-density.md)逐项核对分区函数、外层路径、端口配对和完整内部观察空间。
+面中心外侧的单端口还给出某个正质量记录上的 \(L\ge cR\)，排除对所有外侧端口都成立的半径无关密度界。该记录可能稀有，未由此得到随 \(R\) 不消失的 TV 或 \(\chi^2\) 下界。这份早期证明留下的多项式密度问题已由上述有限盒反射进一步解决；增长窗口的一阶响应继续未解。[完整独立审读](work/review-radius-cost-local-source-density.md)逐项核对分区函数、外层路径、端口配对和完整内部观察空间。
 
-## 本续批：保留边界轮廓的温度微分算子
+## 此前续批：保留边界轮廓的温度微分算子
 
 [自由边界通量算子](work/free-boundary-flux-differential-operator.md)保留有限域的相关矩阵 \(C_\beta\)、邻接矩阵 \(A\) 和外邻边数向量 \(d\)。令 \(\varphi_\beta=t_\beta C_\beta d\)，并按全部四个标记出现次数定义 \(\mathcal R_{ab}=-\sum_{\{x,y\}}U_4(a,b,x,y)\)。则
 
