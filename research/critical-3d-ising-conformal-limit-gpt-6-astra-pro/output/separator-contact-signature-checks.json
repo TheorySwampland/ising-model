@@ -1,0 +1,107 @@
+{
+  "associativity_with_forgetting": 64,
+  "checker_sha256": "b5a6410041d5229b25a50eff1a87e9673f855a732871e58c455963b5e0362bcc",
+  "evidence": "Exact finite tests; general sewing is proved by raw-weight factorization.",
+  "guard": [
+    "All multiplicities summed; no truncated currents.",
+    "All four boundary parity vectors retained.",
+    "Same-colour joins only; incidence is not transitively closed.",
+    "Original common G-weighted source distribution and variance.",
+    "No critical bound or cone positivity inferred from exact transfer."
+  ],
+  "models": [
+    {
+      "augmented_contact": "53/65",
+      "component_sets": 9,
+      "defect": "81/104",
+      "edges": 3,
+      "name": "path",
+      "parity_sectors": 8,
+      "source_channels": 81,
+      "support_pair_sewing_checks": 192,
+      "variance": "48/5",
+      "vertices": 4
+    },
+    {
+      "augmented_contact": "17094481369/17898961369",
+      "component_sets": 12,
+      "defect": "129153/143641",
+      "edges": 4,
+      "name": "square",
+      "parity_sectors": 8,
+      "source_channels": 81,
+      "support_pair_sewing_checks": 768,
+      "variance": "4548/353",
+      "vertices": 4
+    },
+    {
+      "augmented_contact": "4522404520688969/4825331347806025",
+      "component_sets": 13,
+      "defect": "2136738809/2444412481",
+      "edges": 5,
+      "name": "shared-edge-triangles",
+      "parity_sectors": 8,
+      "source_channels": 81,
+      "support_pair_sewing_checks": 2048,
+      "variance": "197764/7025",
+      "vertices": 4
+    },
+    {
+      "augmented_contact": "352327196892129323/379833615096151467",
+      "component_sets": 38,
+      "defect": "5509402931/6408033267",
+      "edges": 7,
+      "name": "ladder",
+      "parity_sectors": 32,
+      "source_channels": 256,
+      "support_pair_sewing_checks": 16384,
+      "variance": "138651/7699",
+      "vertices": 6
+    },
+    {
+      "augmented_contact": "33427/55225",
+      "component_sets": 6,
+      "defect": "1291/2209",
+      "edges": 3,
+      "name": "zero-and-isolated",
+      "parity_sectors": 4,
+      "source_channels": 256,
+      "support_pair_sewing_checks": 128,
+      "variance": "47/5",
+      "vertices": 5
+    }
+  ],
+  "negative_control": {
+    "all_union_partitions": 15,
+    "boundary_charges": "all zero on connector",
+    "connector_class_weight": "1/64",
+    "four_distinct_source_class_weight": "81/16384",
+    "repeated_root_contact": [
+      false,
+      true
+    ],
+    "scope": "positive-probability current records, not a counterexample to an averaged inequality",
+    "source_and_total_count_guard": "same labels and same per-edge total integer counts"
+  },
+  "nonempty_parallel_vacuum_sector_probability": "81/706",
+  "shared_current_coupling": {
+    "augmented_marginal": "53217/390625",
+    "joint_probability": {
+      "(0, 0)": "1660672/1953125",
+      "(0, 1)": "201328/1953125",
+      "(1, 0)": "26368/1953125",
+      "(1, 1)": "64757/1953125"
+    },
+    "physical_marginal": "729/15625",
+    "scope": "Repeated fixed roots; identical joint connector law with four distinct pendant-source marks."
+  },
+  "totals": {
+    "odd_compatible_residual_cases": 62,
+    "ownership_checks": 3044,
+    "source_channels": 755,
+    "source_parity_sectors": 60,
+    "spin_current_partition_checks": 144,
+    "support_pair_sewing_checks": 19520
+  },
+  "unit": "Ising 3.3.1"
+}

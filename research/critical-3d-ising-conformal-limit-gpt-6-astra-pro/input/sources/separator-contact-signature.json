@@ -1,0 +1,98 @@
+{
+  "unit": "Ising 3.3.1",
+  "research_date": "2026-10-07",
+  "baseline": "ebfb540c78310f8b4ed4da2ea20fb96508fa8633",
+  "original_obligation": [
+    "O3"
+  ],
+  "scope": "Exact finite separator composition for original common-source physical and independently augmented contact. No new critical lower bound or uniform comparison modulus.",
+  "result": [
+    "Four source-subtracted boundary parity sets and three union partitions, augmented with direct red/blue component incidence, suffice for exact gluing.",
+    "A rectangular-avoidance weight table is closed under gluing and forgetting; at fixed source allocation its scalar storage is at most 2^(4s) Bell(s+4)^3 4^(s+4).",
+    "All fifteen nonempty subset-current boundary connectivity partitions and the full edgewise total current can agree while rooted augmented contact differs.",
+    "In the naive common four-current coupling, physical contact and augmented contact are not nested events. Exact off-diagonal probabilities are retained.",
+    "Complete source averaging keeps one denominator V^2 Z^4. The still-unproved reverse comparison is an explicitly signed contraction."
+  ],
+  "primary_input": {
+    "authors": [
+      "Michael Aizenman",
+      "Hugo Duminil-Copin"
+    ],
+    "title": "Marginal triviality of the scaling limits of critical 4D Ising and phi4 models",
+    "identifier": "arXiv:1912.07973v4",
+    "url": "https://arxiv.org/html/1912.07973v4",
+    "location": [
+      "Section 3.1 current definitions and partitions",
+      "Section 3.2 equations (3.11)-(3.14)"
+    ],
+    "used": "Finite current weights, physical four-point contact identity, and the probability-level independent-augmentation upper comparison.",
+    "excluded": "No samplewise event inclusion, four-dimensional scaling theorem, reverse comparison, GHS, DSS or critical exponent."
+  },
+  "prior_project_context": {
+    "repository": "ACACIA0047/ising-model",
+    "commit": "ebfb540c78310f8b4ed4da2ea20fb96508fa8633",
+    "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/tree-decomposition-contact.md",
+    "blob": "b3711fdd5b23bc7f2b0ef0d0970f8f176c43f72b",
+    "role": "Read to distinguish a coarse bag trace from exact current contact. Its DSS/treewidth theorem is not a premise of the new sewing argument."
+  },
+  "finite_assumption": [
+    "Finite free zero-field pair ferromagnet with finite nonnegative couplings",
+    "One nonzero nonnegative source; ordered G-weighted pairs and repeated marks retained",
+    "Deterministic edge-disjoint pieces with a shared vertex separator",
+    "Every interface edge and source vertex has one owner; all induced boundary parities retained"
+  ],
+  "critical_scope": "The identities apply to each genuine finite critical free box. No infinite-current convergence or uniform-in-scale estimate is inferred.",
+  "verification": {
+    "kind": "Written proof and analytic self-review with separately implemented exact finite calculations; not independent mathematical or formal certification.",
+    "file": {
+      "work/separator-contact-signature.md": {
+        "sha256": "21af642681c9f54fccbf4061db49f8f4447baecd5442bbe6f473147f44cdb4d8",
+        "git_blob": "25b5677d963723aff06e4861f7a4785f4a2ab92a"
+      },
+      "work/review-separator-contact-signature.md": {
+        "sha256": "451f7aa5f161189b86b49885827bd6de947770afee707317918cbd00bf86ae3a",
+        "git_blob": "21568c937feb96674f0c472f774e9b98629244d1"
+      },
+      "checks/check_separator_contact_signature.py": {
+        "sha256": "b5a6410041d5229b25a50eff1a87e9673f855a732871e58c455963b5e0362bcc",
+        "git_blob": "9ab3874619ff610ade05e265ad67327175dabafe"
+      },
+      "checks/check_separator_avoidance_kernel.py": {
+        "sha256": "252fea0ef0061925b12623a50b2ce92a8835590e2b86d6250f93a360ba1d1e45",
+        "git_blob": "e6ef1d5205fef23ec971bb3e164fd183c1eb77fc"
+      },
+      "output/separator-contact-signature-checks.json": {
+        "sha256": "dd0052495d672afde9bc3b097dac1a1864d9aec64fb8e3a3ec8736f0a83db7b7",
+        "git_blob": "179a782e6538e9f828327a8d51cdd074d5a8d986"
+      },
+      "output/separator-avoidance-kernel-checks.json": {
+        "sha256": "9c4308f9acb4c7740fba42350a2b43b71392b4b4ad4aaa7cd93e49927ba6acf0",
+        "git_blob": "98077876682f59d4cbac3de901ee11cb28d1c515"
+      }
+    },
+    "signature_check": {
+      "odd_compatible_residual_cases": 62,
+      "ownership_checks": 3044,
+      "source_channels": 755,
+      "source_parity_sectors": 60,
+      "spin_current_partition_checks": 144,
+      "support_pair_sewing_checks": 19520
+    },
+    "full_kernel_check": {
+      "model": "one unequal square",
+      "local_four_current_support_tuples_each": 625,
+      "global_four_current_support_tuples": 65536,
+      "matched_base_pairs": 124,
+      "avoidance_array_entries": 72
+    },
+    "negative_control": [
+      "All fifteen boundary union partitions still omit direct rooted incidence",
+      "Transitive colour changes do not define direct root-cluster intersection",
+      "Globally vacuum currents need not be locally vacuum",
+      "Neither event includes the other under the naive shared-current coupling"
+    ],
+    "no_large_volume_enumeration": true
+  },
+  "remaining_gap": "No sign bound for the source-preserving tensor contraction C*1_physical-1_augmented, no native capacity-spread lower bound, and no O1-O5 completion.",
+  "maintenance": "Only seven new Ising 3.3.1 files. Prior blocked publication is not retried. Ordinary Git failed DNS; full-checkout consistency and central generated views remain unrun."
+}
