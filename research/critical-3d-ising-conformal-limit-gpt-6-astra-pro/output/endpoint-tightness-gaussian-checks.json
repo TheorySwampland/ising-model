@@ -1,0 +1,147 @@
+{
+  "research_date": "2026-10-06",
+  "scope": "Finite exact and algebraic checks only; the conditional critical theorem has a written proof dependency.",
+  "models": [
+    {
+      "model": "isolated",
+      "vertices": 1,
+      "edges": 0,
+      "spin_states": 2,
+      "envelope_variance": "1",
+      "envelope_fourth_defect": "2",
+      "paley_zygmund_probability": "1",
+      "labelled_checks": 2,
+      "signed_mixed_checks": 232
+    },
+    {
+      "model": "independent_3",
+      "vertices": 3,
+      "edges": 0,
+      "spin_states": 8,
+      "envelope_variance": "6",
+      "envelope_fourth_defect": "36",
+      "paley_zygmund_probability": "3/4",
+      "labelled_checks": 43,
+      "signed_mixed_checks": 232
+    },
+    {
+      "model": "edge",
+      "vertices": 2,
+      "edges": 1,
+      "spin_states": 4,
+      "envelope_variance": "3",
+      "envelope_fourth_defect": "15",
+      "paley_zygmund_probability": "3/4",
+      "labelled_checks": 12,
+      "signed_mixed_checks": 232
+    },
+    {
+      "model": "weighted_path",
+      "vertices": 4,
+      "edges": 3,
+      "spin_states": 16,
+      "envelope_variance": "86/9",
+      "envelope_fourth_defect": "3844/27",
+      "paley_zygmund_probability": "35/72",
+      "labelled_checks": 119,
+      "signed_mixed_checks": 232
+    },
+    {
+      "model": "square",
+      "vertices": 4,
+      "edges": 4,
+      "spin_states": 16,
+      "envelope_variance": "287/17",
+      "envelope_fourth_defect": "134822/289",
+      "paley_zygmund_probability": "27/34",
+      "labelled_checks": 119,
+      "signed_mixed_checks": 232
+    },
+    {
+      "model": "star_hidden",
+      "vertices": 5,
+      "edges": 4,
+      "spin_states": 32,
+      "envelope_variance": "7",
+      "envelope_fourth_defect": "115/2",
+      "paley_zygmund_probability": "101/128",
+      "labelled_checks": 280,
+      "signed_mixed_checks": 232
+    },
+    {
+      "model": "zero_disconnected",
+      "vertices": 4,
+      "edges": 3,
+      "spin_states": 16,
+      "envelope_variance": "28/3",
+      "envelope_fourth_defect": "81",
+      "paley_zygmund_probability": "13/24",
+      "labelled_checks": 119,
+      "signed_mixed_checks": 232
+    },
+    {
+      "model": "cubic_cell",
+      "vertices": 8,
+      "edges": 12,
+      "spin_states": 256,
+      "envelope_variance": "18176/675",
+      "envelope_fourth_defect": "137061376/151875",
+      "paley_zygmund_probability": "4096/6075",
+      "labelled_checks": 2046,
+      "signed_mixed_checks": 232
+    }
+  ],
+  "algebra": {
+    "exponential_coefficient_identities": 79,
+    "integer_shell_and_floor_checks": 2000,
+    "DCP_denominator_multiplier": 225,
+    "polynomial_envelopes_checked": 17,
+    "variance_power": "9/2",
+    "normalized_tree_power": "0",
+    "normalized_collision_power": "-3/2",
+    "scope": "Only exact finite algebra; no critical correlation data or exponent fit."
+  },
+  "spectral": {
+    "rational_positive_mixtures": 3,
+    "reflection_quadratic_forms": 768,
+    "scope": "Tests the finite Gram identity, not the continuum Gamma integral or Ising covariance uniqueness."
+  },
+  "lee_yang_coefficient_algebra": {
+    "positive_parameter_profiles": 4,
+    "coefficient_checks": 52,
+    "scope": "Formal product inequalities, not a critical distribution or a zero approximation."
+  },
+  "failed_literal_all_order_import": {
+    "repeated_single_spin": {
+      "degree": 10,
+      "left": "944",
+      "literal_upper": "630"
+    },
+    "distinct_ten_vertex_path": {
+      "tangent": "255/256",
+      "left": "176505806603518607644071749898523486122752303854659935026640625/200867255532373784442745261542645325315275374222849104412672",
+      "literal_upper": "3411540824302736388215561455494482923956191953125/5708990770823839524233143877797980545530986496",
+      "elementary_left_lower_bound": "199139/256",
+      "elementary_right_upper_bound": 630
+    },
+    "scope": "Refutes the literal arbitrary-finite-graph/repeated-label input, not ADC main Gaussianity."
+  },
+  "totals": {
+    "spin_states": 350,
+    "labelled_checks": 2740,
+    "signed_mixed_checks": 1856
+  },
+  "rejected_controls": [
+    "apply nonnegative fourth-defect sign to a signed source",
+    "replace the universal entire-transform coefficient by 1/32",
+    "infer a limit from bounded two-sided ratios alone (synthetic sequence, not Ising)"
+  ],
+  "proof_boundaries": [
+    "All-scale envelope is an additional hypothesis, not measured data",
+    "Single-test tightness is over all integer scales, not a selected sequence",
+    "Gaussian approximation uses the actual scale-dependent covariance",
+    "The continuum drift example is not an Ising example",
+    "No original CFT obligation is completed"
+  ],
+  "checker_sha256": "488f618da7074e0cd268f536b5e06e463da9564da8aa450a9ff7a90826b7ac46"
+}

@@ -21,11 +21,10 @@
         "Appendix A.2, Proposition A.3, (A.10)-(A.13): one-/two-visit bounds",
         "Corollary A.2, (A.5): only intersection with a fixed deterministic set",
         "Section 4.2, text before (4.21)-(4.22): backbone chain and conditional backbone-avoiding depleted-current bound",
-        "Lemma 4.2: geometric annular covering",
-        "(6.44): finite higher-moment Wick-defect inequality"
+        "Lemma 4.2: geometric annular covering"
       ],
       "used": "Finite, dimension-independent current inequalities with their explicit event scope. Only deterministic missed-set monotonicity is used, not stochastic domination of intersection size. Standard free-current limits are used at fixed finite sources.",
-      "excluded": "The main d=4 scaling-limit theorem, the d=4 mixing theorem as an imported theorem about d=3, arbitrary source/interaction stochastic monotonicity, and general defect monotonicity under deletion.",
+      "excluded": "The main d=4 scaling-limit theorem, the d=4 mixing theorem as an imported theorem about d=3, arbitrary source/interaction stochastic monotonicity, and general defect monotonicity under deletion. The literal quantitative upper expression (6.44) is excluded by the explicit continuation correction.",
       "role_in_new_proof": "The 3D shell exponents, concentrated insertion, constrained switching construction, mixing, multi-annulus accumulation and smearing are derived separately in work/bubble-marginal-endpoint-gaussianity.md."
     },
     {
@@ -43,7 +42,7 @@
     {
       "id": "ADS_CRITICAL_CONTINUITY",
       "authors": "Michael Aizenman, Hugo Duminil-Copin and Vladas Sidoravicius",
-      "title": "Random Currents and Continuity of Ising Model’s Spontaneous Magnetization",
+      "title": "Random Currents and Continuity of Ising Model\u2019s Spontaneous Magnetization",
       "arxiv": "1311.1937v3",
       "url": "https://arxiv.org/html/1311.1937v3",
       "locations": [
@@ -56,12 +55,18 @@
     {
       "id": "DCP_BUBBLE",
       "authors": "Hugo Duminil-Copin and Romain Panis",
-      "title": "New lower bounds for the (near) critical Ising and phi4 models’ two-point functions",
+      "title": "New lower bounds for the (near) critical Ising and phi4 models\u2019 two-point functions",
       "arxiv": "2404.05700v2",
       "url": "https://arxiv.org/html/2404.05700v2",
       "location": "Theorem 1.8; Theorem 1.5 for the distinction from a logarithmic exponent",
       "used": "Only the already inherited exclusion of Delta_sigma>3/4 by bubble divergence for the exact d=3 critical model.",
       "excluded": "The source does not itself state the new strict upper restriction for the non-Gaussian pure-power target."
+    },
+    {
+      "id": "LY_SOURCE_REPAIR",
+      "source": "work/lee-yang-fourth-defect-repair.md",
+      "primary_attribution": "Newman--Wu, arXiv:1708.08820 / DOI 10.1007/s00220-019-03453-0, Section 1",
+      "used": "Ordinary weighted Ising Lee-Yang property. Paired bounded Hadamard factorization and the coefficientwise all-order source estimate are reconstructed; ordinary Wick domination for signed-envelope comparison has its separate switching proof."
     }
   ],
   "read_only_project_input": {
@@ -79,7 +84,7 @@
     "location": "Theorem 7.1, hypothesis (7.1)",
     "distinction": "The low-dimensional theorem assumes an actual long-range interaction J_0x comparable to |x|^(-d-d/2), besides its other hypotheses. Nearest-neighbor interactions do not satisfy that lower bound. A covariance power alone is not that interaction assumption; the theorem is not applied."
   },
-  "source_warning": "No CJN coupling monotonicity. No independent-agent audit or formal certification. No novelty or comprehensive literature-absence claim.",
+  "source_warning": "No CJN coupling monotonicity. No independent-agent audit or formal certification. No novelty or comprehensive literature-absence claim. The old literal all-order (6.44) input is not used; see continuation_correction_2026_10_06.",
   "review": "work/review-bubble-marginal-endpoint.md",
   "checker": "checks/check_bubble_marginal_endpoint.py",
   "check_report": "output/bubble-marginal-endpoint-checks.json",
@@ -90,5 +95,13 @@
     "No full covariance convergence from (H)",
     "No pure-power normalization, full field uniqueness or special conformal covariance",
     "No weakening of the full-checkout consistency procedure"
-  ]
+  ],
+  "continuation_correction_2026_10_06": {
+    "status": "literal_all_order_input_replaced",
+    "issue": "ADC (6.44) with an actual remaining spin moment fails as the general repeated-label finite inequality used here (ten fair-spin labels: 944 > 630).",
+    "repair": "work/lee-yang-fourth-defect-repair.md",
+    "scope": "Separated fourth-current/multiscale proof unchanged; all-moment consequence uses the proved Lee-Yang source bound and ordinary Wick domination.",
+    "does_not_refute": "ADC four-dimensional main Gaussianity theorem",
+    "original_proof_sha256": "1d174bebb06df6206e541c3d3daf8aa9978a28277c0f01637b1680aaa2dcab4b"
+  }
 }

@@ -6,6 +6,8 @@ This note gives a dimension-specific adaptation of the conditional intersection 
 
 **Result.** If the prescribed critical nearest-neighbor model on Z^3 has a two-sided correlation bound of order `(1+|x|)^(-3/2)`, every fixed compact positive source has asymptotically Gaussian normalized moments. Consequently the exact non-Gaussian pure-power target can hold only with `1/2 < Delta_sigma < 3/4`, improving the inherited non-strict upper restriction. This is a restriction on possible solutions of the target, not a construction of a solution and not an unconditional assertion that the lattice exponent exists.
 
+**Correction added 2026-10-06:** the literal upper expression ADC (6.44) is not valid as the required general repeated-label all-order inequality. Its use below has been replaced by the separately proved [Lee--Yang source bound](lee-yang-fourth-defect-repair.md). The separated fourth-point proof in Sections 2--6 is unchanged; see the repair for exact witnesses and dependency scope.
+
 [Source record](../input/sources/bubble-marginal-endpoint-gaussianity.json) | [Proof self-review](review-bubble-marginal-endpoint.md) | [Exact finite/algebraic checks](../checks/check_bubble_marginal_endpoint.py)
 
 ## 1. Hypothesis and statements
@@ -94,7 +96,7 @@ Here C_ij is the component in n_i+n_j. There is no assertion of arbitrary stocha
  \tag{7}
 \]
 
-* The finite Ising Wick-defect inequality (ADC (6.44), with its original attribution) bounds every higher even moment deficit by a sum of fourth deficits times lower spin moments. It allows repeated labels. Upper Wick domination and the ordinary four-point sign are used separately.
+* For the later all-order source deduction, use the [Lee--Yang repair](lee-yang-fourth-defect-repair.md), equations (5) and (7): a bounded positive Ising source has moment deficit at most binom(2j,4)(2j-5)!! D V^(j-2), and ordinary coefficientwise Wick domination extends this to signed probes by a positive envelope. The literal upper formula ADC (6.44) is not an input. These source facts are not used in the separated four-point proof.
 
 These inputs depend on ordinary spin GKS and switching, not on the disputed CJN coupling monotonicity of Ursell functions. Identities are first used in finite free exhaustions. The standard finite-source free-current weak limits are those in ADC Section 3.2. Under (H), marked components are finite: by (4), their probability to hit a sphere of radius R outside their fixed sources is at most C_ab/R. A single current component is a subset of the component after adding a sourceless current. For a pair with sources ux and uy, ordinary switching identifies its total-support law with that under P^{xy,empty} conditioned on u belonging to the marked x-component; the normalizing event has probability G(x,u)G(u,y)/G(x,y)>0. Thus its marked component is finite as well, including coincident sources. Countably many marked vertices then suffice. This also justifies the whole-component events below by exhaustion after the local inequalities are obtained. No estimate is made uniform in a growing outer source by interchanging limits.
 
@@ -347,10 +349,10 @@ Split the source-contracted D_4 sum into tuples with minimum separation at least
 
 Sum x_1 over the source support, x_2 in its l-neighborhood, and the other two labels by susceptibility row bounds. The resulting sum is at most C_f N^3 l^3 N^(3/2) N^(3/2)=C_f N^6l^3. There are only six possible close pairs, including repeated labels. Dividing by V_N^2 leaves C_f(l/N)^3, which tends to zero faster than the logarithmic error. This proves the first assertion in (2) without applying a separated-point theorem on collision diagonals.
 
-Contract the finite Wick-defect inequality from Section 2 with f(x/N). Upper Wick domination bounds its remaining lower moment, so for each fixed j>=2,
+Apply the repaired Lee--Yang positive-source coefficient bound from Section 2, with D=2 delta_N V_N^2. It gives, for each fixed j>=2,
 
 \[
- 0\le(2j-1)!!-{E M_N^{2j}\over V_N^j}\le C_j\delta_N.
+ 0\le(2j-1)!!-{E M_N^{2j}\over V_N^j}\le 2{2j\choose4}(2j-5)!!\,\delta_N.
  \tag{30}
 \]
 
