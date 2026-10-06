@@ -1,0 +1,1373 @@
+{
+  "schema": "ising-3.3.2-fifteenth-batch-v1",
+  "research_date": "2026-10-06",
+  "repository": "ACACIA0047/ising-model",
+  "own_repository_prefix": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/",
+  "original_problem_status": "open",
+  "original_target": "input/problem.md, unchanged",
+  "mathematical_source_checkpoint": "6a427f00b537682e2eef2cadf3c0a1dd7f38467f",
+  "source_tree": "ad7cb69cd41dcde15ccb52ea8889ca36ba07888f",
+  "previous_own_publication": "b4652859f56093cb4059b90b97d005c819f54763",
+  "own_baseline_record": "input/batch15-own-baseline.json",
+  "baseline_file_count": 265,
+  "modified_existing_paths": [
+    "README.md",
+    "output/status.md",
+    "work/source-audit.md",
+    "checks/README.md"
+  ],
+  "main_author_proof_count": 6,
+  "main_proof_reviews": [
+    {
+      "proof": "work/first-exit-flux-history.md",
+      "independent_review": "work/review-first-exit-hardy-potential.md",
+      "reviewer": "radial_batch15",
+      "verdict": "Final stated result accepted; all explicit limitations retained."
+    },
+    {
+      "proof": "work/finite-deletion-potential.md",
+      "independent_review": "work/review-first-exit-hardy-potential.md",
+      "reviewer": "radial_batch15",
+      "verdict": "Final stated result accepted; all explicit limitations retained."
+    },
+    {
+      "proof": "work/remote-deletion-prefix-variation.md",
+      "independent_review": "work/review-remote-deletion-prefix-variation.md",
+      "reviewer": "radial_batch15",
+      "verdict": "Final stated result accepted; all explicit limitations retained."
+    },
+    {
+      "proof": "work/pair-palm-signed-flow.md",
+      "independent_review": "work/review-pair-palm-signed-flow.md",
+      "reviewer": "interaction_batch15",
+      "verdict": "Final stated result accepted; all explicit limitations retained."
+    },
+    {
+      "proof": "work/complete-odd-annular-bound.md",
+      "independent_review": "work/review-complete-odd-annular-bound.md",
+      "reviewer": "root",
+      "verdict": "Final stated result accepted; all explicit limitations retained."
+    },
+    {
+      "proof": "work/total-fiber-capped-interaction.md",
+      "independent_review": "work/review-total-fiber-capped-interaction.md",
+      "reviewer": "amplitude_batch15",
+      "verdict": "Final stated result accepted; all explicit limitations retained."
+    }
+  ],
+  "root_read_record": "input/batch15-root-read-record.json",
+  "peer_source_archive": [
+    {
+      "canonical_path": "input/batch15-peer-3.3.3-adaptive-spectral-regularity.md",
+      "source_repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/adaptive-spectral-regularity.md",
+      "source_checkpoint": "6a427f00b537682e2eef2cadf3c0a1dd7f38467f",
+      "immutable_url": "https://github.com/ACACIA0047/ising-model/blob/6a427f00b537682e2eef2cadf3c0a1dd7f38467f/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/adaptive-spectral-regularity.md",
+      "bytes": 13741,
+      "sha256": "3c101f452617fae515af5e563d0fab9644ecd86e3ce06bf9c389274329fee60d",
+      "git_blob": "7680484a096691cdb42b0691ca1bca5cd16af385",
+      "original_relative_links": "Preserved verbatim as source evidence; resolve through the original immutable source URL.",
+      "declared_reads": [
+        {
+          "reviewer": "amplitude_batch15",
+          "ledger_path": "/workspace/scratch/721cd34a7607/batch15-amplitude-sources.json",
+          "json_pointer": "/peer_sources/2",
+          "declared_scope_fields": {
+            "read_scope": "Complete file; Sections 1–4 adopted for microscopic ratio transport, not later source-coupling consequences."
+          },
+          "claim_type": "verbatim declaration; metadata compiler does not expand or certify mathematical read scope"
+        },
+        {
+          "reviewer": "radial_batch15",
+          "ledger_path": "/workspace/scratch/721cd34a7607/batch15-radial-sources.json",
+          "json_pointer": "/sources/0",
+          "declared_scope_fields": {
+            "read_scope": "complete document",
+            "adoption": "precise proof scope described in batch15-radial-review-annular-annealed-inputs.md; no conclusion from document status labels"
+          },
+          "claim_type": "verbatim declaration; metadata compiler does not expand or certify mathematical read scope"
+        }
+      ]
+    },
+    {
+      "canonical_path": "input/batch15-peer-3.3.3-annealed-domain-mixing.md",
+      "source_repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/annealed-domain-mixing.md",
+      "source_checkpoint": "6a427f00b537682e2eef2cadf3c0a1dd7f38467f",
+      "immutable_url": "https://github.com/ACACIA0047/ising-model/blob/6a427f00b537682e2eef2cadf3c0a1dd7f38467f/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/annealed-domain-mixing.md",
+      "bytes": 41787,
+      "sha256": "9a9a260ac7c2169e9af645adbf7c0683de1dc9c8e52e3dae04d3542bfda9222e",
+      "git_blob": "4cefe26a41baa4b5a3ba434c6cd6aa2c6892b7f8",
+      "original_relative_links": "Preserved verbatim as source evidence; resolve through the original immutable source URL.",
+      "declared_reads": [
+        {
+          "reviewer": "radial_batch15",
+          "ledger_path": "/workspace/scratch/721cd34a7607/batch15-radial-sources.json",
+          "json_pointer": "/sources/1",
+          "declared_scope_fields": {
+            "read_scope": "complete sections 1–3 only; later sections not claimed fully read",
+            "adoption": "precise proof scope described in batch15-radial-review-annular-annealed-inputs.md; no conclusion from document status labels"
+          },
+          "claim_type": "verbatim declaration; metadata compiler does not expand or certify mathematical read scope"
+        }
+      ]
+    },
+    {
+      "canonical_path": "input/batch15-peer-3.3.3-annular-deficit-deleted-domain-recursion.md",
+      "source_repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/annular-deficit-deleted-domain-recursion.md",
+      "source_checkpoint": "6a427f00b537682e2eef2cadf3c0a1dd7f38467f",
+      "immutable_url": "https://github.com/ACACIA0047/ising-model/blob/6a427f00b537682e2eef2cadf3c0a1dd7f38467f/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/annular-deficit-deleted-domain-recursion.md",
+      "bytes": 24507,
+      "sha256": "a119847567137d07ef839624e003b8b2d12a7f3416c520aceed2f8e4175fdf7e",
+      "git_blob": "e8350191c91225589b4b6cc5fc0ec433eafed158",
+      "original_relative_links": "Preserved verbatim as source evidence; resolve through the original immutable source URL.",
+      "declared_reads": [
+        {
+          "reviewer": "radial_batch15",
+          "ledger_path": "/workspace/scratch/721cd34a7607/batch15-radial-sources.json",
+          "json_pointer": "/sources/2",
+          "declared_scope_fields": {
+            "read_scope": "complete document",
+            "adoption": "precise proof scope described in batch15-radial-review-annular-annealed-inputs.md; no conclusion from document status labels"
+          },
+          "claim_type": "verbatim declaration; metadata compiler does not expand or certify mathematical read scope"
+        }
+      ]
+    },
+    {
+      "canonical_path": "input/batch15-peer-3.3.3-critical-bubble-hardy-growth.md",
+      "source_repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/critical-bubble-hardy-growth.md",
+      "source_checkpoint": "6a427f00b537682e2eef2cadf3c0a1dd7f38467f",
+      "immutable_url": "https://github.com/ACACIA0047/ising-model/blob/6a427f00b537682e2eef2cadf3c0a1dd7f38467f/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/critical-bubble-hardy-growth.md",
+      "bytes": 10546,
+      "sha256": "3ee408346c6e3a7f8882b1a16e6b8a5f4cb12cc6a6f82d516772c6e71fc33669",
+      "git_blob": "fc7b6a9e885b49b49d32bb7dbfece789aa22b1da",
+      "original_relative_links": "Preserved verbatim as source evidence; resolve through the original immutable source URL.",
+      "declared_reads": [
+        {
+          "reviewer": "amplitude_batch15",
+          "ledger_path": "/workspace/scratch/721cd34a7607/batch15-amplitude-sources.json",
+          "json_pointer": "/peer_sources/0",
+          "declared_scope_fields": {
+            "read_scope": "Complete H1–H21 and all Sections 1–5, fetched at exact checkpoint and independently reconstructed."
+          },
+          "claim_type": "verbatim declaration; metadata compiler does not expand or certify mathematical read scope"
+        },
+        {
+          "reviewer": "radial_batch15",
+          "ledger_path": "/workspace/scratch/721cd34a7607/batch15-radial-sources.json",
+          "json_pointer": "/sources/14",
+          "declared_scope_fields": {
+            "read_scope": "complete document H1–H21; independent full proof reconstruction",
+            "adoption": "scope reconstructed in batch15-radial-review-first-exit-hardy-potential.md"
+          },
+          "claim_type": "verbatim declaration; metadata compiler does not expand or certify mathematical read scope"
+        },
+        {
+          "reviewer": "radial_batch15",
+          "ledger_path": "/workspace/scratch/721cd34a7607/batch15-radial-review-extra-source-records.json",
+          "json_pointer": "/sources/0",
+          "declared_scope_fields": {
+            "read_scope": "complete document H1–H21; independent full proof reconstruction",
+            "adoption": "scope reconstructed in batch15-radial-review-first-exit-hardy-potential.md"
+          },
+          "claim_type": "verbatim declaration; metadata compiler does not expand or certify mathematical read scope"
+        }
+      ]
+    },
+    {
+      "canonical_path": "input/batch15-peer-3.3.3-odd-source-total-current-mixing.md",
+      "source_repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/odd-source-total-current-mixing.md",
+      "source_checkpoint": "6a427f00b537682e2eef2cadf3c0a1dd7f38467f",
+      "immutable_url": "https://github.com/ACACIA0047/ising-model/blob/6a427f00b537682e2eef2cadf3c0a1dd7f38467f/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/odd-source-total-current-mixing.md",
+      "bytes": 22182,
+      "sha256": "5a104281b49128123dadf5cd230ae96f5a27a9b92dfcad7b31d4bae1fc9765b1",
+      "git_blob": "d70cd8ba867c3f3d3dfe48806d13d7bb811eb8d4",
+      "original_relative_links": "Preserved verbatim as source evidence; resolve through the original immutable source URL.",
+      "declared_reads": [
+        {
+          "reviewer": "radial_batch15",
+          "ledger_path": "/workspace/scratch/721cd34a7607/batch15-radial-sources.json",
+          "json_pointer": "/sources/3",
+          "declared_scope_fields": {
+            "read_scope": "complete document",
+            "adoption": "precise proof scope described in batch15-radial-review-annular-annealed-inputs.md; no conclusion from document status labels"
+          },
+          "claim_type": "verbatim declaration; metadata compiler does not expand or certify mathematical read scope"
+        },
+        {
+          "reviewer": "interaction_batch15",
+          "ledger_path": "/workspace/scratch/721cd34a7607/batch15-interaction-ledger.json",
+          "json_pointer": "/radial_review_dependencies/0",
+          "declared_scope_fields": {
+            "complete_read": false,
+            "read_and_adoption_scope": "Read through line 470 of 521. Complete finite mixture and inverse exterior tilt in sections 1-3 adopted and independently reconstructed. Later critical mixing/adaptive-bridge conclusions not premises of RP review."
+          },
+          "claim_type": "verbatim declaration; metadata compiler does not expand or certify mathematical read scope"
+        }
+      ]
+    },
+    {
+      "canonical_path": "input/batch15-peer-3.3.3-quadratic-annular-source-comparison.md",
+      "source_repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/quadratic-annular-source-comparison.md",
+      "source_checkpoint": "6a427f00b537682e2eef2cadf3c0a1dd7f38467f",
+      "immutable_url": "https://github.com/ACACIA0047/ising-model/blob/6a427f00b537682e2eef2cadf3c0a1dd7f38467f/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/quadratic-annular-source-comparison.md",
+      "bytes": 22695,
+      "sha256": "1d583e82a901b530d883d7ed09029d4cf89e26f8415f766051d39569541a6f0c",
+      "git_blob": "69250e88477e475c0659aa22615b92fb5910a8e0",
+      "original_relative_links": "Preserved verbatim as source evidence; resolve through the original immutable source URL.",
+      "declared_reads": [
+        {
+          "reviewer": "radial_batch15",
+          "ledger_path": "/workspace/scratch/721cd34a7607/batch15-radial-sources.json",
+          "json_pointer": "/sources/4",
+          "declared_scope_fields": {
+            "read_scope": "complete document",
+            "adoption": "precise proof scope described in batch15-radial-review-annular-annealed-inputs.md; no conclusion from document status labels"
+          },
+          "claim_type": "verbatim declaration; metadata compiler does not expand or certify mathematical read scope"
+        }
+      ]
+    },
+    {
+      "canonical_path": "input/batch15-peer-3.3.3-review-annular-deficit-deleted-domain-recursion.md",
+      "source_repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-annular-deficit-deleted-domain-recursion.md",
+      "source_checkpoint": "6a427f00b537682e2eef2cadf3c0a1dd7f38467f",
+      "immutable_url": "https://github.com/ACACIA0047/ising-model/blob/6a427f00b537682e2eef2cadf3c0a1dd7f38467f/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-annular-deficit-deleted-domain-recursion.md",
+      "bytes": 22860,
+      "sha256": "fcc5f245f038bf00ab344a1dc4f55b7353d217844f2cf3eb3f577bc1614ba46d",
+      "git_blob": "3b12bbc7ad1db0ace03f917350849be60531acbf",
+      "original_relative_links": "Preserved verbatim as source evidence; resolve through the original immutable source URL.",
+      "declared_reads": [
+        {
+          "reviewer": "radial_batch15",
+          "ledger_path": "/workspace/scratch/721cd34a7607/batch15-radial-sources.json",
+          "json_pointer": "/sources/5",
+          "declared_scope_fields": {
+            "read_scope": "complete document",
+            "adoption": "precise proof scope described in batch15-radial-review-annular-annealed-inputs.md; no conclusion from document status labels"
+          },
+          "claim_type": "verbatim declaration; metadata compiler does not expand or certify mathematical read scope"
+        }
+      ]
+    },
+    {
+      "canonical_path": "input/batch15-peer-3.3.3-review-critical-bubble-hardy-growth.md",
+      "source_repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-critical-bubble-hardy-growth.md",
+      "source_checkpoint": "6a427f00b537682e2eef2cadf3c0a1dd7f38467f",
+      "immutable_url": "https://github.com/ACACIA0047/ising-model/blob/6a427f00b537682e2eef2cadf3c0a1dd7f38467f/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-critical-bubble-hardy-growth.md",
+      "bytes": 17201,
+      "sha256": "eb0e9f21c17d3082131113f2e1d7cc3785827ce571db237daff74fa3b6529b25",
+      "git_blob": "1ac8e108bdd66cf4eb26aabae48a1ec70af15276",
+      "original_relative_links": "Preserved verbatim as source evidence; resolve through the original immutable source URL.",
+      "declared_reads": [
+        {
+          "reviewer": "amplitude_batch15",
+          "ledger_path": "/workspace/scratch/721cd34a7607/batch15-amplitude-sources.json",
+          "json_pointer": "/peer_sources/1",
+          "declared_scope_fields": {
+            "read_scope": "Complete review, fetched both by exact blob and by exact checkpoint path; developmental collaboration reported by that review retained."
+          },
+          "claim_type": "verbatim declaration; metadata compiler does not expand or certify mathematical read scope"
+        },
+        {
+          "reviewer": "radial_batch15",
+          "ledger_path": "/workspace/scratch/721cd34a7607/batch15-radial-sources.json",
+          "json_pointer": "/sources/15",
+          "declared_scope_fields": {
+            "read_scope": "complete document; independently reconstructed rather than adopting review label",
+            "adoption": "scope reconstructed in batch15-radial-review-first-exit-hardy-potential.md"
+          },
+          "claim_type": "verbatim declaration; metadata compiler does not expand or certify mathematical read scope"
+        },
+        {
+          "reviewer": "radial_batch15",
+          "ledger_path": "/workspace/scratch/721cd34a7607/batch15-radial-review-extra-source-records.json",
+          "json_pointer": "/sources/1",
+          "declared_scope_fields": {
+            "read_scope": "complete document; independently reconstructed rather than adopting review label",
+            "adoption": "scope reconstructed in batch15-radial-review-first-exit-hardy-potential.md"
+          },
+          "claim_type": "verbatim declaration; metadata compiler does not expand or certify mathematical read scope"
+        }
+      ]
+    },
+    {
+      "canonical_path": "input/batch15-peer-3.3.3-review-three-port-annealed-annular-response.md",
+      "source_repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-three-port-annealed-annular-response.md",
+      "source_checkpoint": "6a427f00b537682e2eef2cadf3c0a1dd7f38467f",
+      "immutable_url": "https://github.com/ACACIA0047/ising-model/blob/6a427f00b537682e2eef2cadf3c0a1dd7f38467f/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-three-port-annealed-annular-response.md",
+      "bytes": 28154,
+      "sha256": "9cc464d266d57c41943fe098a80dd44735924deae292899a025d4bc640db9d75",
+      "git_blob": "a590361266394ae21394dc9b943e3a621001f951",
+      "original_relative_links": "Preserved verbatim as source evidence; resolve through the original immutable source URL.",
+      "declared_reads": [
+        {
+          "reviewer": "radial_batch15",
+          "ledger_path": "/workspace/scratch/721cd34a7607/batch15-radial-sources.json",
+          "json_pointer": "/sources/6",
+          "declared_scope_fields": {
+            "read_scope": "complete document",
+            "adoption": "precise proof scope described in batch15-radial-review-annular-annealed-inputs.md; no conclusion from document status labels"
+          },
+          "claim_type": "verbatim declaration; metadata compiler does not expand or certify mathematical read scope"
+        }
+      ]
+    },
+    {
+      "canonical_path": "input/batch15-peer-3.3.3-source-multiplicity-response.md",
+      "source_repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/source-multiplicity-response.md",
+      "source_checkpoint": "6a427f00b537682e2eef2cadf3c0a1dd7f38467f",
+      "immutable_url": "https://github.com/ACACIA0047/ising-model/blob/6a427f00b537682e2eef2cadf3c0a1dd7f38467f/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/source-multiplicity-response.md",
+      "bytes": 32428,
+      "sha256": "83cfc2665a842569385795222eadc4c953f85aefef10040ec3e039db519be5b3",
+      "git_blob": "ed714c80d02efcaac1d3136261465a64e5869dd6",
+      "original_relative_links": "Preserved verbatim as source evidence; resolve through the original immutable source URL.",
+      "declared_reads": [
+        {
+          "reviewer": "radial_batch15",
+          "ledger_path": "/workspace/scratch/721cd34a7607/batch15-radial-sources.json",
+          "json_pointer": "/sources/7",
+          "declared_scope_fields": {
+            "read_scope": "complete sections 1–2 only; later sections not adopted by label",
+            "adoption": "precise proof scope described in batch15-radial-review-annular-annealed-inputs.md; no conclusion from document status labels"
+          },
+          "claim_type": "verbatim declaration; metadata compiler does not expand or certify mathematical read scope"
+        },
+        {
+          "reviewer": "interaction_batch15",
+          "ledger_path": "/workspace/scratch/721cd34a7607/batch15-interaction-ledger.json",
+          "json_pointer": "/radial_review_dependencies/1",
+          "declared_scope_fields": {
+            "complete_read": false,
+            "read_and_adoption_scope": "Read complete sections 1-2 through finite switching and first-entry proof and beginning of section 3 (through line 210). Only finite proof adopted; critical source-cutoff bridge bounds not used."
+          },
+          "claim_type": "verbatim declaration; metadata compiler does not expand or certify mathematical read scope"
+        }
+      ]
+    },
+    {
+      "canonical_path": "input/batch15-peer-3.3.3-source-normalized-return-flux.md",
+      "source_repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/source-normalized-return-flux.md",
+      "source_checkpoint": "6a427f00b537682e2eef2cadf3c0a1dd7f38467f",
+      "immutable_url": "https://github.com/ACACIA0047/ising-model/blob/6a427f00b537682e2eef2cadf3c0a1dd7f38467f/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/source-normalized-return-flux.md",
+      "bytes": 19440,
+      "sha256": "b0ee67e80a59355e88e45967faa373f678f315f2b318b93e3bfacb62227fc93c",
+      "git_blob": "9b34dd1fa00137e1210e3dd0ef1dc438a76767c7",
+      "original_relative_links": "Preserved verbatim as source evidence; resolve through the original immutable source URL.",
+      "declared_reads": [
+        {
+          "reviewer": "radial_batch15",
+          "ledger_path": "/workspace/scratch/721cd34a7607/batch15-radial-sources.json",
+          "json_pointer": "/sources/8",
+          "declared_scope_fields": {
+            "read_scope": "complete document; present four-source audit adopts pair normalization and direct one-hit cylinder estimate, not the stopped-backbone theorem by label",
+            "adoption": "precise proof scope described in batch15-radial-review-annular-annealed-inputs.md; no conclusion from document status labels"
+          },
+          "claim_type": "verbatim declaration; metadata compiler does not expand or certify mathematical read scope"
+        }
+      ]
+    },
+    {
+      "canonical_path": "input/batch15-peer-3.3.3-three-dimensional-flux-input-budget.md",
+      "source_repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/three-dimensional-flux-input-budget.md",
+      "source_checkpoint": "6a427f00b537682e2eef2cadf3c0a1dd7f38467f",
+      "immutable_url": "https://github.com/ACACIA0047/ising-model/blob/6a427f00b537682e2eef2cadf3c0a1dd7f38467f/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/three-dimensional-flux-input-budget.md",
+      "bytes": 20578,
+      "sha256": "8f00c9fefd4a12eb659f5bd42bf782ca7ea85d23b4e868913739be11daa9d651",
+      "git_blob": "08d00f899783503b3b47649dd83276124418fe71",
+      "original_relative_links": "Preserved verbatim as source evidence; resolve through the original immutable source URL.",
+      "declared_reads": [
+        {
+          "reviewer": "radial_batch15",
+          "ledger_path": "/workspace/scratch/721cd34a7607/batch15-radial-sources.json",
+          "json_pointer": "/sources/9",
+          "declared_scope_fields": {
+            "read_scope": "initial conventions and complete section 1, including (6)–(8)",
+            "adoption": "precise proof scope described in batch15-radial-review-annular-annealed-inputs.md; no conclusion from document status labels"
+          },
+          "claim_type": "verbatim declaration; metadata compiler does not expand or certify mathematical read scope"
+        }
+      ]
+    },
+    {
+      "canonical_path": "input/batch15-peer-3.3.3-three-port-annealed-annular-response.md",
+      "source_repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/three-port-annealed-annular-response.md",
+      "source_checkpoint": "6a427f00b537682e2eef2cadf3c0a1dd7f38467f",
+      "immutable_url": "https://github.com/ACACIA0047/ising-model/blob/6a427f00b537682e2eef2cadf3c0a1dd7f38467f/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/three-port-annealed-annular-response.md",
+      "bytes": 30002,
+      "sha256": "06d695d8612e8d86da352cab2f0ebc4682f1ccbb54b5ffb2ee5da137c3a68be5",
+      "git_blob": "fc59796fe4e631397afe94d9ba9c8b37b8a4a2ea",
+      "original_relative_links": "Preserved verbatim as source evidence; resolve through the original immutable source URL.",
+      "declared_reads": [
+        {
+          "reviewer": "radial_batch15",
+          "ledger_path": "/workspace/scratch/721cd34a7607/batch15-radial-sources.json",
+          "json_pointer": "/sources/10",
+          "declared_scope_fields": {
+            "read_scope": "complete document",
+            "adoption": "precise proof scope described in batch15-radial-review-annular-annealed-inputs.md; no conclusion from document status labels"
+          },
+          "claim_type": "verbatim declaration; metadata compiler does not expand or certify mathematical read scope"
+        }
+      ]
+    },
+    {
+      "canonical_path": "input/batch15-peer-pro-partition-ratio-second-moment.json",
+      "source_repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/input/sources/partition-ratio-second-moment.json",
+      "source_checkpoint": "6a427f00b537682e2eef2cadf3c0a1dd7f38467f",
+      "immutable_url": "https://github.com/ACACIA0047/ising-model/blob/6a427f00b537682e2eef2cadf3c0a1dd7f38467f/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/input/sources/partition-ratio-second-moment.json",
+      "bytes": 5679,
+      "sha256": "434bf2f3e7689afa366899ed67c9a39eff5b8d0589cc8d24f14245789e6732cb",
+      "git_blob": "b0c725ac14fc7b33aa549e50b6d38300294cdd36",
+      "original_relative_links": "Preserved verbatim as source evidence; resolve through the original immutable source URL.",
+      "declared_reads": [
+        {
+          "reviewer": "interaction_batch15",
+          "ledger_path": "/workspace/scratch/721cd34a7607/batch15-interaction-ledger.json",
+          "json_pointer": "/peer_sources/5",
+          "declared_scope_fields": {
+            "complete_read": true,
+            "read_and_adoption_scope": "Complete source manifest read; no checker execution or checker-result premise."
+          },
+          "claim_type": "verbatim declaration; metadata compiler does not expand or certify mathematical read scope"
+        },
+        {
+          "reviewer": "amplitude_batch15",
+          "ledger_path": "/workspace/scratch/721cd34a7607/batch15-amplitude-review-interaction-sources.json",
+          "json_pointer": "/provenance_jsons/0",
+          "declared_scope_fields": {
+            "read_scope": "Complete read as source provenance; execution counts not adopted."
+          },
+          "claim_type": "verbatim declaration; source matched by computed exact blob/SHA256/bytes because this scope record uses its staged path"
+        }
+      ]
+    },
+    {
+      "canonical_path": "input/batch15-peer-pro-separator-contact-signature.json",
+      "source_repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/input/sources/separator-contact-signature.json",
+      "source_checkpoint": "6a427f00b537682e2eef2cadf3c0a1dd7f38467f",
+      "immutable_url": "https://github.com/ACACIA0047/ising-model/blob/6a427f00b537682e2eef2cadf3c0a1dd7f38467f/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/input/sources/separator-contact-signature.json",
+      "bytes": 5547,
+      "sha256": "9db01973b81829cefa48c4d53c9920b674707018a815a667cc216775c2ffd2bd",
+      "git_blob": "370fcd89067504f38795f745203866a72bd05f6d",
+      "original_relative_links": "Preserved verbatim as source evidence; resolve through the original immutable source URL.",
+      "declared_reads": [
+        {
+          "reviewer": "interaction_batch15",
+          "ledger_path": "/workspace/scratch/721cd34a7607/batch15-interaction-ledger.json",
+          "json_pointer": "/peer_sources/6",
+          "declared_scope_fields": {
+            "complete_read": true,
+            "read_and_adoption_scope": "Complete source manifest read; source-path and dependency audit only."
+          },
+          "claim_type": "verbatim declaration; metadata compiler does not expand or certify mathematical read scope"
+        },
+        {
+          "reviewer": "amplitude_batch15",
+          "ledger_path": "/workspace/scratch/721cd34a7607/batch15-amplitude-review-interaction-sources.json",
+          "json_pointer": "/provenance_jsons/1",
+          "declared_scope_fields": {
+            "read_scope": "Complete read as source provenance; execution counts not adopted."
+          },
+          "claim_type": "verbatim declaration; source matched by computed exact blob/SHA256/bytes because this scope record uses its staged path"
+        }
+      ]
+    },
+    {
+      "canonical_path": "input/batch15-peer-pro-partition-ratio-second-moment.md",
+      "source_repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/partition-ratio-second-moment.md",
+      "source_checkpoint": "6a427f00b537682e2eef2cadf3c0a1dd7f38467f",
+      "immutable_url": "https://github.com/ACACIA0047/ising-model/blob/6a427f00b537682e2eef2cadf3c0a1dd7f38467f/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/partition-ratio-second-moment.md",
+      "bytes": 19113,
+      "sha256": "58470ec1acd4cb2a9beba51dfd8207b3df6ad6400405c46e0749be303f373c55",
+      "git_blob": "93a1a215c56a39cb3b3ad189341e85f56cd30c97",
+      "original_relative_links": "Preserved verbatim as source evidence; resolve through the original immutable source URL.",
+      "declared_reads": [
+        {
+          "reviewer": "amplitude_batch15",
+          "ledger_path": "/workspace/scratch/721cd34a7607/batch15-amplitude-review-interaction-sources.json",
+          "json_pointer": "/source_files/0",
+          "declared_scope_fields": {
+            "actual_read_scope": "Complete author proof read; finite raw partition/current component identities and connected-family bounds reconstructed. Giant K6 fraction and checker outputs not certified."
+          },
+          "claim_type": "verbatim declaration; metadata compiler does not expand or certify mathematical read scope"
+        },
+        {
+          "reviewer": "interaction_batch15",
+          "ledger_path": "/workspace/scratch/721cd34a7607/batch15-interaction-ledger.json",
+          "json_pointer": "/peer_sources/0",
+          "declared_scope_fields": {
+            "complete_read": true,
+            "read_and_adoption_scope": "Complete author manuscript read; finite normalization, positivity, truncation, connected homogeneous counterexample and small calibration reconstructed. Exact giant H2 rational is not separately recomputed."
+          },
+          "claim_type": "verbatim declaration; metadata compiler does not expand or certify mathematical read scope"
+        }
+      ]
+    },
+    {
+      "canonical_path": "input/batch15-peer-pro-review-partition-ratio-second-moment.md",
+      "source_repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/review-partition-ratio-second-moment.md",
+      "source_checkpoint": "6a427f00b537682e2eef2cadf3c0a1dd7f38467f",
+      "immutable_url": "https://github.com/ACACIA0047/ising-model/blob/6a427f00b537682e2eef2cadf3c0a1dd7f38467f/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/review-partition-ratio-second-moment.md",
+      "bytes": 6209,
+      "sha256": "a3f21dd4c0ff47a132d30b4533b97eb057be984093609a75797f8e1bfcaa6f06",
+      "git_blob": "46be9a588b658f4244ba81d35291e94003f3510b",
+      "original_relative_links": "Preserved verbatim as source evidence; resolve through the original immutable source URL.",
+      "declared_reads": [
+        {
+          "reviewer": "amplitude_batch15",
+          "ledger_path": "/workspace/scratch/721cd34a7607/batch15-amplitude-review-interaction-sources.json",
+          "json_pointer": "/source_files/1",
+          "declared_scope_fields": {
+            "actual_read_scope": "Complete self-review read in separate untruncated call after combined output omitted part. Review labels not adopted as premises."
+          },
+          "claim_type": "verbatim declaration; metadata compiler does not expand or certify mathematical read scope"
+        },
+        {
+          "reviewer": "interaction_batch15",
+          "ledger_path": "/workspace/scratch/721cd34a7607/batch15-interaction-ledger.json",
+          "json_pointer": "/peer_sources/1",
+          "declared_scope_fields": {
+            "complete_read": true,
+            "read_and_adoption_scope": "Complete review read as argument; prior validation labels/checker output not adopted."
+          },
+          "claim_type": "verbatim declaration; metadata compiler does not expand or certify mathematical read scope"
+        }
+      ]
+    },
+    {
+      "canonical_path": "input/batch15-peer-pro-review-separator-contact-signature.md",
+      "source_repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/review-separator-contact-signature.md",
+      "source_checkpoint": "6a427f00b537682e2eef2cadf3c0a1dd7f38467f",
+      "immutable_url": "https://github.com/ACACIA0047/ising-model/blob/6a427f00b537682e2eef2cadf3c0a1dd7f38467f/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/review-separator-contact-signature.md",
+      "bytes": 8161,
+      "sha256": "451f7aa5f161189b86b49885827bd6de947770afee707317918cbd00bf86ae3a",
+      "git_blob": "21568c937feb96674f0c472f774e9b98629244d1",
+      "original_relative_links": "Preserved verbatim as source evidence; resolve through the original immutable source URL.",
+      "declared_reads": [
+        {
+          "reviewer": "amplitude_batch15",
+          "ledger_path": "/workspace/scratch/721cd34a7607/batch15-amplitude-review-interaction-sources.json",
+          "json_pointer": "/source_files/3",
+          "declared_scope_fields": {
+            "actual_read_scope": "Complete self-review read; reported checker executions not rerun or certified."
+          },
+          "claim_type": "verbatim declaration; metadata compiler does not expand or certify mathematical read scope"
+        },
+        {
+          "reviewer": "interaction_batch15",
+          "ledger_path": "/workspace/scratch/721cd34a7607/batch15-interaction-ledger.json",
+          "json_pointer": "/peer_sources/3",
+          "declared_scope_fields": {
+            "complete_read": true,
+            "read_and_adoption_scope": "Complete review read; all mathematical assertions used independently reconstructed."
+          },
+          "claim_type": "verbatim declaration; metadata compiler does not expand or certify mathematical read scope"
+        }
+      ]
+    },
+    {
+      "canonical_path": "input/batch15-peer-pro-separator-contact-signature.md",
+      "source_repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/separator-contact-signature.md",
+      "source_checkpoint": "6a427f00b537682e2eef2cadf3c0a1dd7f38467f",
+      "immutable_url": "https://github.com/ACACIA0047/ising-model/blob/6a427f00b537682e2eef2cadf3c0a1dd7f38467f/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/separator-contact-signature.md",
+      "bytes": 24762,
+      "sha256": "21af642681c9f54fccbf4061db49f8f4447baecd5442bbe6f473147f44cdb4d8",
+      "git_blob": "25b5677d963723aff06e4861f7a4785f4a2ab92a",
+      "original_relative_links": "Preserved verbatim as source evidence; resolve through the original immutable source URL.",
+      "declared_reads": [
+        {
+          "reviewer": "amplitude_batch15",
+          "ledger_path": "/workspace/scratch/721cd34a7607/batch15-amplitude-review-interaction-sources.json",
+          "json_pointer": "/source_files/2",
+          "declared_scope_fields": {
+            "actual_read_scope": "Complete proof read and parity, source ownership, direct-incidence sewing, avoidance transform, and negative-control records reconstructed."
+          },
+          "claim_type": "verbatim declaration; metadata compiler does not expand or certify mathematical read scope"
+        },
+        {
+          "reviewer": "interaction_batch15",
+          "ledger_path": "/workspace/scratch/721cd34a7607/batch15-interaction-ledger.json",
+          "json_pointer": "/peer_sources/2",
+          "declared_scope_fields": {
+            "complete_read": true,
+            "read_and_adoption_scope": "Complete author manuscript read; residual parities, three partitions, direct incidence, sewing and avoidance transform reconstructed; counterexample weights and whole joint probability table derived analytically."
+          },
+          "claim_type": "verbatim declaration; metadata compiler does not expand or certify mathematical read scope"
+        }
+      ]
+    },
+    {
+      "canonical_path": "input/batch15-peer-pro-source-averaged-current-transfer.md",
+      "source_repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/source-averaged-current-transfer.md",
+      "source_checkpoint": "6a427f00b537682e2eef2cadf3c0a1dd7f38467f",
+      "immutable_url": "https://github.com/ACACIA0047/ising-model/blob/6a427f00b537682e2eef2cadf3c0a1dd7f38467f/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/source-averaged-current-transfer.md",
+      "bytes": 15186,
+      "sha256": "8eb5d5cb1df4ed449dda2c0c931a46aa248c3caed370317ec5019669bf97ed01",
+      "git_blob": "edbc0fe9b40466c788cbda2c66021c358ae8aa7a",
+      "original_relative_links": "Preserved verbatim as source evidence; resolve through the original immutable source URL.",
+      "declared_reads": [
+        {
+          "reviewer": "amplitude_batch15",
+          "ledger_path": "/workspace/scratch/721cd34a7607/batch15-amplitude-review-interaction-sources.json",
+          "json_pointer": "/source_files/4",
+          "declared_scope_fields": {
+            "actual_read_scope": "Complete proof read; sections 1-2 finite source normalization adopted. Forest extensions not a TF proof premise."
+          },
+          "claim_type": "verbatim declaration; metadata compiler does not expand or certify mathematical read scope"
+        },
+        {
+          "reviewer": "interaction_batch15",
+          "ledger_path": "/workspace/scratch/721cd34a7607/batch15-interaction-ledger.json",
+          "json_pointer": "/peer_sources/4",
+          "declared_scope_fields": {
+            "complete_read": true,
+            "read_and_adoption_scope": "Complete manuscript read; only finite original component normalization and deletion identities in sections 1-2 adopted; forest extension not used."
+          },
+          "claim_type": "verbatim declaration; metadata compiler does not expand or certify mathematical read scope"
+        }
+      ]
+    }
+  ],
+  "staging_to_canonical": {
+    "/workspace/scratch/721cd34a7607/batch15-amplitude-spectral-source.md": "input/batch15-peer-3.3.3-adaptive-spectral-regularity.md",
+    "batch15-amplitude-spectral-source.md": "input/batch15-peer-3.3.3-adaptive-spectral-regularity.md",
+    "/workspace/scratch/721cd34a7607/batch15-radial-source-adaptive.md": "input/batch15-peer-3.3.3-adaptive-spectral-regularity.md",
+    "batch15-radial-source-adaptive.md": "input/batch15-peer-3.3.3-adaptive-spectral-regularity.md",
+    "/workspace/scratch/721cd34a7607/batch15-radial-source-annealed-domain.md": "input/batch15-peer-3.3.3-annealed-domain-mixing.md",
+    "batch15-radial-source-annealed-domain.md": "input/batch15-peer-3.3.3-annealed-domain-mixing.md",
+    "/workspace/scratch/721cd34a7607/batch15-radial-source-deleted-recursion.md": "input/batch15-peer-3.3.3-annular-deficit-deleted-domain-recursion.md",
+    "batch15-radial-source-deleted-recursion.md": "input/batch15-peer-3.3.3-annular-deficit-deleted-domain-recursion.md",
+    "/workspace/scratch/721cd34a7607/batch15-amplitude-peer-bubble-proof.md": "input/batch15-peer-3.3.3-critical-bubble-hardy-growth.md",
+    "batch15-amplitude-peer-bubble-proof.md": "input/batch15-peer-3.3.3-critical-bubble-hardy-growth.md",
+    "/workspace/scratch/721cd34a7607/batch15-radial-source-odd-total.md": "input/batch15-peer-3.3.3-odd-source-total-current-mixing.md",
+    "batch15-radial-source-odd-total.md": "input/batch15-peer-3.3.3-odd-source-total-current-mixing.md",
+    "/workspace/scratch/721cd34a7607/batch15-radial-source-quadratic-exterior.md": "input/batch15-peer-3.3.3-quadratic-annular-source-comparison.md",
+    "batch15-radial-source-quadratic-exterior.md": "input/batch15-peer-3.3.3-quadratic-annular-source-comparison.md",
+    "/workspace/scratch/721cd34a7607/batch15-radial-source-deleted-review.md": "input/batch15-peer-3.3.3-review-annular-deficit-deleted-domain-recursion.md",
+    "batch15-radial-source-deleted-review.md": "input/batch15-peer-3.3.3-review-annular-deficit-deleted-domain-recursion.md",
+    "/workspace/scratch/721cd34a7607/batch15-amplitude-peer-bubble-review.md": "input/batch15-peer-3.3.3-review-critical-bubble-hardy-growth.md",
+    "batch15-amplitude-peer-bubble-review.md": "input/batch15-peer-3.3.3-review-critical-bubble-hardy-growth.md",
+    "/workspace/scratch/721cd34a7607/batch15-radial-source-three-port-review.md": "input/batch15-peer-3.3.3-review-three-port-annealed-annular-response.md",
+    "batch15-radial-source-three-port-review.md": "input/batch15-peer-3.3.3-review-three-port-annealed-annular-response.md",
+    "/workspace/scratch/721cd34a7607/batch15-radial-source-source-multiplicity.md": "input/batch15-peer-3.3.3-source-multiplicity-response.md",
+    "batch15-radial-source-source-multiplicity.md": "input/batch15-peer-3.3.3-source-multiplicity-response.md",
+    "/workspace/scratch/721cd34a7607/batch15-radial-source-return-flux.md": "input/batch15-peer-3.3.3-source-normalized-return-flux.md",
+    "batch15-radial-source-return-flux.md": "input/batch15-peer-3.3.3-source-normalized-return-flux.md",
+    "/workspace/scratch/721cd34a7607/batch15-radial-source-flux-budget.md": "input/batch15-peer-3.3.3-three-dimensional-flux-input-budget.md",
+    "batch15-radial-source-flux-budget.md": "input/batch15-peer-3.3.3-three-dimensional-flux-input-budget.md",
+    "/workspace/scratch/721cd34a7607/batch15-radial-source-three-port-annealed.md": "input/batch15-peer-3.3.3-three-port-annealed-annular-response.md",
+    "batch15-radial-source-three-port-annealed.md": "input/batch15-peer-3.3.3-three-port-annealed-annular-response.md",
+    "/workspace/scratch/721cd34a7607/batch15-interaction-source-partition-ratio-second-moment.json": "input/batch15-peer-pro-partition-ratio-second-moment.json",
+    "batch15-interaction-source-partition-ratio-second-moment.json": "input/batch15-peer-pro-partition-ratio-second-moment.json",
+    "/workspace/scratch/721cd34a7607/batch15-interaction-source-separator-contact-signature.json": "input/batch15-peer-pro-separator-contact-signature.json",
+    "batch15-interaction-source-separator-contact-signature.json": "input/batch15-peer-pro-separator-contact-signature.json",
+    "/workspace/scratch/721cd34a7607/batch15-interaction-source-partition-ratio-second-moment.md": "input/batch15-peer-pro-partition-ratio-second-moment.md",
+    "batch15-interaction-source-partition-ratio-second-moment.md": "input/batch15-peer-pro-partition-ratio-second-moment.md",
+    "/workspace/scratch/721cd34a7607/batch15-interaction-source-review-partition-ratio-second-moment.md": "input/batch15-peer-pro-review-partition-ratio-second-moment.md",
+    "batch15-interaction-source-review-partition-ratio-second-moment.md": "input/batch15-peer-pro-review-partition-ratio-second-moment.md",
+    "/workspace/scratch/721cd34a7607/batch15-interaction-source-review-separator-contact-signature.md": "input/batch15-peer-pro-review-separator-contact-signature.md",
+    "batch15-interaction-source-review-separator-contact-signature.md": "input/batch15-peer-pro-review-separator-contact-signature.md",
+    "/workspace/scratch/721cd34a7607/batch15-interaction-source-separator-contact-signature.md": "input/batch15-peer-pro-separator-contact-signature.md",
+    "batch15-interaction-source-separator-contact-signature.md": "input/batch15-peer-pro-separator-contact-signature.md",
+    "/workspace/scratch/721cd34a7607/batch15-interaction-source-source-averaged-current-transfer.md": "input/batch15-peer-pro-source-averaged-current-transfer.md",
+    "batch15-interaction-source-source-averaged-current-transfer.md": "input/batch15-peer-pro-source-averaged-current-transfer.md",
+    "batch15-amplitude-first-exit-flux.md": "work/first-exit-flux-history.md",
+    "/workspace/scratch/721cd34a7607/batch15-amplitude-first-exit-flux.md": "work/first-exit-flux-history.md",
+    "batch15-amplitude-deletion-potential.md": "work/finite-deletion-potential.md",
+    "/workspace/scratch/721cd34a7607/batch15-amplitude-deletion-potential.md": "work/finite-deletion-potential.md",
+    "batch15-root-remote-deletion-prefix-variation.md": "work/remote-deletion-prefix-variation.md",
+    "/workspace/scratch/721cd34a7607/batch15-root-remote-deletion-prefix-variation.md": "work/remote-deletion-prefix-variation.md",
+    "batch15-radial-pair-palm-signed-flow.md": "work/pair-palm-signed-flow.md",
+    "/workspace/scratch/721cd34a7607/batch15-radial-pair-palm-signed-flow.md": "work/pair-palm-signed-flow.md",
+    "batch15-radial-complete-odd-annular-bound.md": "work/complete-odd-annular-bound.md",
+    "/workspace/scratch/721cd34a7607/batch15-radial-complete-odd-annular-bound.md": "work/complete-odd-annular-bound.md",
+    "batch15-interaction-total-fiber-capped-interaction.md": "work/total-fiber-capped-interaction.md",
+    "/workspace/scratch/721cd34a7607/batch15-interaction-total-fiber-capped-interaction.md": "work/total-fiber-capped-interaction.md",
+    "batch15-amplitude-hardyaudit.md": "work/review-critical-bubble-hardy-input.md",
+    "/workspace/scratch/721cd34a7607/batch15-amplitude-hardyaudit.md": "work/review-critical-bubble-hardy-input.md",
+    "batch15-radial-review-annular-annealed-inputs.md": "work/review-annular-annealed-input.md",
+    "/workspace/scratch/721cd34a7607/batch15-radial-review-annular-annealed-inputs.md": "work/review-annular-annealed-input.md",
+    "batch15-interaction-audit.md": "work/review-interaction-source.md",
+    "/workspace/scratch/721cd34a7607/batch15-interaction-audit.md": "work/review-interaction-source.md",
+    "batch15-radial-review-first-exit-hardy-potential.md": "work/review-first-exit-hardy-potential.md",
+    "/workspace/scratch/721cd34a7607/batch15-radial-review-first-exit-hardy-potential.md": "work/review-first-exit-hardy-potential.md",
+    "batch15-radial-review-remote-deletion-prefix.md": "work/review-remote-deletion-prefix-variation.md",
+    "/workspace/scratch/721cd34a7607/batch15-radial-review-remote-deletion-prefix.md": "work/review-remote-deletion-prefix-variation.md",
+    "batch15-interaction-review-radial-pair-palm.md": "work/review-pair-palm-signed-flow.md",
+    "/workspace/scratch/721cd34a7607/batch15-interaction-review-radial-pair-palm.md": "work/review-pair-palm-signed-flow.md",
+    "batch15-root-review-complete-odd-annular-bound.md": "work/review-complete-odd-annular-bound.md",
+    "/workspace/scratch/721cd34a7607/batch15-root-review-complete-odd-annular-bound.md": "work/review-complete-odd-annular-bound.md",
+    "batch15-amplitude-review-interaction.md": "work/review-total-fiber-capped-interaction.md",
+    "/workspace/scratch/721cd34a7607/batch15-amplitude-review-interaction.md": "work/review-total-fiber-capped-interaction.md",
+    "batch15-root-scope-review.md": "work/review-fifteenth-batch-scope.md",
+    "/workspace/scratch/721cd34a7607/batch15-root-scope-review.md": "work/review-fifteenth-batch-scope.md",
+    "batch15-interaction-review-root-scope.md": "work/review-fifteenth-batch-report.md",
+    "/workspace/scratch/721cd34a7607/batch15-interaction-review-root-scope.md": "work/review-fifteenth-batch-report.md",
+    "batch15-amplitude-sources.json": "input/batch15-amplitude-sources.json",
+    "/workspace/scratch/721cd34a7607/batch15-amplitude-sources.json": "input/batch15-amplitude-sources.json",
+    "batch15-amplitude-deletion-potential-sources.json": "input/batch15-amplitude-deletion-potential-sources.json",
+    "/workspace/scratch/721cd34a7607/batch15-amplitude-deletion-potential-sources.json": "input/batch15-amplitude-deletion-potential-sources.json",
+    "batch15-amplitude-review-interaction-sources.json": "input/batch15-amplitude-review-interaction-sources.json",
+    "/workspace/scratch/721cd34a7607/batch15-amplitude-review-interaction-sources.json": "input/batch15-amplitude-review-interaction-sources.json",
+    "batch15-amplitude-final-ledger.json": "input/batch15-amplitude-final-ledger.json",
+    "/workspace/scratch/721cd34a7607/batch15-amplitude-final-ledger.json": "input/batch15-amplitude-final-ledger.json",
+    "batch15-amplitude-own-source-meta.json": "input/batch15-amplitude-own-source-meta.json",
+    "/workspace/scratch/721cd34a7607/batch15-amplitude-own-source-meta.json": "input/batch15-amplitude-own-source-meta.json",
+    "batch15-radial-sources.json": "input/batch15-radial-sources.json",
+    "/workspace/scratch/721cd34a7607/batch15-radial-sources.json": "input/batch15-radial-sources.json",
+    "batch15-radial-review-extra-source-records.json": "input/batch15-radial-review-extra-source-records.json",
+    "/workspace/scratch/721cd34a7607/batch15-radial-review-extra-source-records.json": "input/batch15-radial-review-extra-source-records.json",
+    "batch15-interaction-ledger.json": "input/batch15-interaction-ledger.json",
+    "/workspace/scratch/721cd34a7607/batch15-interaction-ledger.json": "input/batch15-interaction-ledger.json",
+    "batch15-radial-final-review-supplement.json": "input/batch15-radial-final-review-supplement.json",
+    "/workspace/scratch/721cd34a7607/batch15-radial-final-review-supplement.json": "input/batch15-radial-final-review-supplement.json",
+    "batch15-peer-source-inventory.json": "input/batch15-peer-source-inventory.json",
+    "/workspace/scratch/721cd34a7607/batch15-peer-source-inventory.json": "input/batch15-peer-source-inventory.json",
+    "batch15-own-baseline.json": "input/batch15-own-baseline.json",
+    "/workspace/scratch/721cd34a7607/batch15-own-baseline.json": "input/batch15-own-baseline.json",
+    "batch15-source-checkpoint.json": "input/batch15-source-checkpoint.json",
+    "/workspace/scratch/721cd34a7607/batch15-source-checkpoint.json": "input/batch15-source-checkpoint.json",
+    "batch15-root-read-record.json": "input/batch15-root-read-record.json",
+    "/workspace/scratch/721cd34a7607/batch15-root-read-record.json": "input/batch15-root-read-record.json",
+    "batch15-check-artifact.py": "checks/check_fifteenth_batch_artifact.py",
+    "/workspace/scratch/721cd34a7607/batch15-check-artifact.py": "checks/check_fifteenth_batch_artifact.py"
+  },
+  "historical_artifact_policy": "All copied bytes are final author/reviewer freezes. Their historical draft/review-request language and scratch names are preserved. Final review relations and approved identities here control adoption; previous intermediate hashes are provenance only unless separately archived. Original source-relative links in peer copies resolve at the immutable source URL.",
+  "approved_editorial_revisions": [
+    "Hardy audit: delete a comma in a displayed squared bubble exponent; no premise changed.",
+    "RP: full original ordered-index lift and cylinder/finite-measure/monotone-class passage added and independently reviewed.",
+    "OA: fixed-parameter total-measure extension and review attribution made explicit, with no changed estimate.",
+    "TF: direct Gaussian Poisson/spectral and source-differentiation proofs added and fully reviewed; ADC citation label corrected to Lemma A.1.",
+    "TF independent review: the missing plus sign in IR3 was restored; both surrounding prose and the original TF theorem already used the sum.",
+    "A pre-write artifact guard found two literal carriage-return bytes in the TF review's even/odd binomial display. Each was replaced by literal backslash-r so the intended LaTeX rm command is preserved. Reversing just these two byte replacements reconstructs the fully reviewed 88313ae1 version. Review/source/final-ledger and inventory fingerprints were updated; no mathematical claim changed and no canonical file had yet been written.",
+    "RV: final paragraph explicitly explores the B-deleted graph and makes new L disjoint from B; ADC source address corrected to sections3.1–3.2. Equations unchanged; radial verified exact two-prose reversal to the initial hash.",
+    "Root scope: PF27 small-relative-shift and separation hypotheses restored in the aggregate bound and the status summary. Independent final report review accepted the corrected version."
+  ],
+  "verification_scope": {
+    "mathematical_executable_run": false,
+    "critical_simulation_run": false,
+    "finite_current_enumeration_run": false,
+    "previous_mathematical_checkers_rerun": false,
+    "evidence": "Complete written proofs and separately scoped independent analytical reconstruction.",
+    "metadata_program": "checks/check_fifteenth_batch_artifact.py",
+    "metadata_report": "checks/batch15-artifact-report.json",
+    "hash_exclusions": [
+      "input/fifteenth-batch-sources.json",
+      "checks/batch15-artifact-report.json"
+    ],
+    "exclusion_reason": "Avoid recursive self-hashes; exact Git blob/readback checks include both files."
+  },
+  "publication_contract": {
+    "branch": "main",
+    "force": false,
+    "expected_parent_required": true,
+    "permitted_write_prefix": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/",
+    "fresh_parent_and_full_tree_required": true,
+    "all_outside_entries_must_match_parent": true,
+    "parent_role": "The actual parent is checked immediately before publication; later source files are not thereby adopted."
+  },
+  "artifacts": [
+    {
+      "canonical_path": "README.md",
+      "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/README.md",
+      "scratch_source": "batch15-readme-addition.md",
+      "role": "updated_overview",
+      "check_local_links": true,
+      "previous_git_blob": "e95c759365f14912af413ea7b1b5f516b0d8ee19",
+      "previous_text_retained": true,
+      "retention_note": "Prior text retained; only the README former-latest heading is renamed.",
+      "bytes": 58103,
+      "sha256": "fe5f41a6279ac6b9b402b03f503ddba2482db1d19840b16447f2f712b6b19bd5",
+      "git_blob": "24e6f209e8d9d52784c9f23986bd87e879ca7974"
+    },
+    {
+      "canonical_path": "checks/README.md",
+      "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/checks/README.md",
+      "scratch_source": "batch15-checks-addition.md",
+      "role": "updated_overview",
+      "check_local_links": true,
+      "previous_git_blob": "3daa38c59e04b542a53b0220c99ad16b9ecda732",
+      "previous_text_retained": true,
+      "retention_note": "Prior text retained; only the README former-latest heading is renamed.",
+      "bytes": 18332,
+      "sha256": "63744f607f92e12c867cd8e9def8418f47a20832f95027a5dc5cccba706e7fda",
+      "git_blob": "d3d6b4a598e3ab225d77b11afa27d39096773fca"
+    },
+    {
+      "canonical_path": "checks/check_fifteenth_batch_artifact.py",
+      "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/checks/check_fifteenth_batch_artifact.py",
+      "scratch_source": "batch15-check-artifact.py",
+      "role": "metadata_verifier",
+      "copy_is_byte_identical": true,
+      "check_local_links": false,
+      "bytes": 8016,
+      "sha256": "6b1436af04f20435260a95a8c192360dba40ba373096a8d6f02a589e7bf86c94",
+      "git_blob": "875536f3452fc57f178b9a1fadf0993aef3752d2"
+    },
+    {
+      "canonical_path": "input/batch15-amplitude-deletion-potential-sources.json",
+      "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/input/batch15-amplitude-deletion-potential-sources.json",
+      "scratch_source": "batch15-amplitude-deletion-potential-sources.json",
+      "role": "source_or_review_metadata",
+      "copy_is_byte_identical": true,
+      "check_local_links": false,
+      "bytes": 2780,
+      "sha256": "a022574998c30382a878f6ba0c96a7a961f0e1c0e98beca7f45e1e7888e57456",
+      "git_blob": "ddb8bb58b7d5db2ab1da204c24336aa5cdc7e909"
+    },
+    {
+      "canonical_path": "input/batch15-amplitude-final-ledger.json",
+      "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/input/batch15-amplitude-final-ledger.json",
+      "scratch_source": "batch15-amplitude-final-ledger.json",
+      "role": "source_or_review_metadata",
+      "copy_is_byte_identical": true,
+      "check_local_links": false,
+      "bytes": 8681,
+      "sha256": "486adc21e8dd49394a6ffecc20d5348bc8d2a131beee3cbd73a14ec67018300d",
+      "git_blob": "9983a0a8458a5c5a5f500b9e4f617180f55a9ad5"
+    },
+    {
+      "canonical_path": "input/batch15-amplitude-own-source-meta.json",
+      "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/input/batch15-amplitude-own-source-meta.json",
+      "scratch_source": "batch15-amplitude-own-source-meta.json",
+      "role": "source_or_review_metadata",
+      "copy_is_byte_identical": true,
+      "check_local_links": false,
+      "bytes": 4470,
+      "sha256": "91487e21dd2f3b114e9ad0942e07ae22e7e14d4f1767a27a0e918c9b0dd95943",
+      "git_blob": "0cd3bd32268e9201826025e51101a62fa8a28aa9"
+    },
+    {
+      "canonical_path": "input/batch15-amplitude-review-interaction-sources.json",
+      "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/input/batch15-amplitude-review-interaction-sources.json",
+      "scratch_source": "batch15-amplitude-review-interaction-sources.json",
+      "role": "source_or_review_metadata",
+      "copy_is_byte_identical": true,
+      "check_local_links": false,
+      "bytes": 17085,
+      "sha256": "d99489adb25f19f34d56fc14f4e547f6e45c9efd6ccc29979c1f89f803113011",
+      "git_blob": "22b6a732f717336d8676bbd716bf928aeaa1a722"
+    },
+    {
+      "canonical_path": "input/batch15-amplitude-sources.json",
+      "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/input/batch15-amplitude-sources.json",
+      "scratch_source": "batch15-amplitude-sources.json",
+      "role": "source_or_review_metadata",
+      "copy_is_byte_identical": true,
+      "check_local_links": false,
+      "bytes": 20925,
+      "sha256": "dc22a51b37404b91d95f3c1e06d937fed309634cec31a4a4a03056fa386bdf2e",
+      "git_blob": "13e173789aeee256b55c74ddb4a031fa714cc181"
+    },
+    {
+      "canonical_path": "input/batch15-interaction-ledger.json",
+      "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/input/batch15-interaction-ledger.json",
+      "scratch_source": "batch15-interaction-ledger.json",
+      "role": "source_or_review_metadata",
+      "copy_is_byte_identical": true,
+      "check_local_links": false,
+      "bytes": 19122,
+      "sha256": "c26c72b03ed030a174e2ac87a6a38a973e386add9f0af71423817def0c8ad0ba",
+      "git_blob": "5f6aaed3233a6f6fc812790260ca728d05f79214"
+    },
+    {
+      "canonical_path": "input/batch15-own-baseline.json",
+      "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/input/batch15-own-baseline.json",
+      "scratch_source": "batch15-own-baseline.json",
+      "role": "source_or_review_metadata",
+      "copy_is_byte_identical": true,
+      "check_local_links": false,
+      "bytes": 51600,
+      "sha256": "6fb5bdb8ad3f88f3955c1149c2d19c8bbb0ce1663063493465fcce7f0a71d1a1",
+      "git_blob": "bbb1b14bfe7e37aecb40928772d6544a1f9940c1"
+    },
+    {
+      "canonical_path": "input/batch15-peer-3.3.3-adaptive-spectral-regularity.md",
+      "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/input/batch15-peer-3.3.3-adaptive-spectral-regularity.md",
+      "scratch_source": "batch15-amplitude-spectral-source.md",
+      "role": "peer_source_copy",
+      "copy_is_byte_identical": true,
+      "check_local_links": false,
+      "bytes": 13741,
+      "sha256": "3c101f452617fae515af5e563d0fab9644ecd86e3ce06bf9c389274329fee60d",
+      "git_blob": "7680484a096691cdb42b0691ca1bca5cd16af385"
+    },
+    {
+      "canonical_path": "input/batch15-peer-3.3.3-annealed-domain-mixing.md",
+      "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/input/batch15-peer-3.3.3-annealed-domain-mixing.md",
+      "scratch_source": "batch15-radial-source-annealed-domain.md",
+      "role": "peer_source_copy",
+      "copy_is_byte_identical": true,
+      "check_local_links": false,
+      "bytes": 41787,
+      "sha256": "9a9a260ac7c2169e9af645adbf7c0683de1dc9c8e52e3dae04d3542bfda9222e",
+      "git_blob": "4cefe26a41baa4b5a3ba434c6cd6aa2c6892b7f8"
+    },
+    {
+      "canonical_path": "input/batch15-peer-3.3.3-annular-deficit-deleted-domain-recursion.md",
+      "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/input/batch15-peer-3.3.3-annular-deficit-deleted-domain-recursion.md",
+      "scratch_source": "batch15-radial-source-deleted-recursion.md",
+      "role": "peer_source_copy",
+      "copy_is_byte_identical": true,
+      "check_local_links": false,
+      "bytes": 24507,
+      "sha256": "a119847567137d07ef839624e003b8b2d12a7f3416c520aceed2f8e4175fdf7e",
+      "git_blob": "e8350191c91225589b4b6cc5fc0ec433eafed158"
+    },
+    {
+      "canonical_path": "input/batch15-peer-3.3.3-critical-bubble-hardy-growth.md",
+      "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/input/batch15-peer-3.3.3-critical-bubble-hardy-growth.md",
+      "scratch_source": "batch15-amplitude-peer-bubble-proof.md",
+      "role": "peer_source_copy",
+      "copy_is_byte_identical": true,
+      "check_local_links": false,
+      "bytes": 10546,
+      "sha256": "3ee408346c6e3a7f8882b1a16e6b8a5f4cb12cc6a6f82d516772c6e71fc33669",
+      "git_blob": "fc7b6a9e885b49b49d32bb7dbfece789aa22b1da"
+    },
+    {
+      "canonical_path": "input/batch15-peer-3.3.3-odd-source-total-current-mixing.md",
+      "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/input/batch15-peer-3.3.3-odd-source-total-current-mixing.md",
+      "scratch_source": "batch15-radial-source-odd-total.md",
+      "role": "peer_source_copy",
+      "copy_is_byte_identical": true,
+      "check_local_links": false,
+      "bytes": 22182,
+      "sha256": "5a104281b49128123dadf5cd230ae96f5a27a9b92dfcad7b31d4bae1fc9765b1",
+      "git_blob": "d70cd8ba867c3f3d3dfe48806d13d7bb811eb8d4"
+    },
+    {
+      "canonical_path": "input/batch15-peer-3.3.3-quadratic-annular-source-comparison.md",
+      "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/input/batch15-peer-3.3.3-quadratic-annular-source-comparison.md",
+      "scratch_source": "batch15-radial-source-quadratic-exterior.md",
+      "role": "peer_source_copy",
+      "copy_is_byte_identical": true,
+      "check_local_links": false,
+      "bytes": 22695,
+      "sha256": "1d583e82a901b530d883d7ed09029d4cf89e26f8415f766051d39569541a6f0c",
+      "git_blob": "69250e88477e475c0659aa22615b92fb5910a8e0"
+    },
+    {
+      "canonical_path": "input/batch15-peer-3.3.3-review-annular-deficit-deleted-domain-recursion.md",
+      "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/input/batch15-peer-3.3.3-review-annular-deficit-deleted-domain-recursion.md",
+      "scratch_source": "batch15-radial-source-deleted-review.md",
+      "role": "peer_source_copy",
+      "copy_is_byte_identical": true,
+      "check_local_links": false,
+      "bytes": 22860,
+      "sha256": "fcc5f245f038bf00ab344a1dc4f55b7353d217844f2cf3eb3f577bc1614ba46d",
+      "git_blob": "3b12bbc7ad1db0ace03f917350849be60531acbf"
+    },
+    {
+      "canonical_path": "input/batch15-peer-3.3.3-review-critical-bubble-hardy-growth.md",
+      "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/input/batch15-peer-3.3.3-review-critical-bubble-hardy-growth.md",
+      "scratch_source": "batch15-amplitude-peer-bubble-review.md",
+      "role": "peer_source_copy",
+      "copy_is_byte_identical": true,
+      "check_local_links": false,
+      "bytes": 17201,
+      "sha256": "eb0e9f21c17d3082131113f2e1d7cc3785827ce571db237daff74fa3b6529b25",
+      "git_blob": "1ac8e108bdd66cf4eb26aabae48a1ec70af15276"
+    },
+    {
+      "canonical_path": "input/batch15-peer-3.3.3-review-three-port-annealed-annular-response.md",
+      "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/input/batch15-peer-3.3.3-review-three-port-annealed-annular-response.md",
+      "scratch_source": "batch15-radial-source-three-port-review.md",
+      "role": "peer_source_copy",
+      "copy_is_byte_identical": true,
+      "check_local_links": false,
+      "bytes": 28154,
+      "sha256": "9cc464d266d57c41943fe098a80dd44735924deae292899a025d4bc640db9d75",
+      "git_blob": "a590361266394ae21394dc9b943e3a621001f951"
+    },
+    {
+      "canonical_path": "input/batch15-peer-3.3.3-source-multiplicity-response.md",
+      "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/input/batch15-peer-3.3.3-source-multiplicity-response.md",
+      "scratch_source": "batch15-radial-source-source-multiplicity.md",
+      "role": "peer_source_copy",
+      "copy_is_byte_identical": true,
+      "check_local_links": false,
+      "bytes": 32428,
+      "sha256": "83cfc2665a842569385795222eadc4c953f85aefef10040ec3e039db519be5b3",
+      "git_blob": "ed714c80d02efcaac1d3136261465a64e5869dd6"
+    },
+    {
+      "canonical_path": "input/batch15-peer-3.3.3-source-normalized-return-flux.md",
+      "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/input/batch15-peer-3.3.3-source-normalized-return-flux.md",
+      "scratch_source": "batch15-radial-source-return-flux.md",
+      "role": "peer_source_copy",
+      "copy_is_byte_identical": true,
+      "check_local_links": false,
+      "bytes": 19440,
+      "sha256": "b0ee67e80a59355e88e45967faa373f678f315f2b318b93e3bfacb62227fc93c",
+      "git_blob": "9b34dd1fa00137e1210e3dd0ef1dc438a76767c7"
+    },
+    {
+      "canonical_path": "input/batch15-peer-3.3.3-three-dimensional-flux-input-budget.md",
+      "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/input/batch15-peer-3.3.3-three-dimensional-flux-input-budget.md",
+      "scratch_source": "batch15-radial-source-flux-budget.md",
+      "role": "peer_source_copy",
+      "copy_is_byte_identical": true,
+      "check_local_links": false,
+      "bytes": 20578,
+      "sha256": "8f00c9fefd4a12eb659f5bd42bf782ca7ea85d23b4e868913739be11daa9d651",
+      "git_blob": "08d00f899783503b3b47649dd83276124418fe71"
+    },
+    {
+      "canonical_path": "input/batch15-peer-3.3.3-three-port-annealed-annular-response.md",
+      "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/input/batch15-peer-3.3.3-three-port-annealed-annular-response.md",
+      "scratch_source": "batch15-radial-source-three-port-annealed.md",
+      "role": "peer_source_copy",
+      "copy_is_byte_identical": true,
+      "check_local_links": false,
+      "bytes": 30002,
+      "sha256": "06d695d8612e8d86da352cab2f0ebc4682f1ccbb54b5ffb2ee5da137c3a68be5",
+      "git_blob": "fc59796fe4e631397afe94d9ba9c8b37b8a4a2ea"
+    },
+    {
+      "canonical_path": "input/batch15-peer-pro-partition-ratio-second-moment.json",
+      "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/input/batch15-peer-pro-partition-ratio-second-moment.json",
+      "scratch_source": "batch15-interaction-source-partition-ratio-second-moment.json",
+      "role": "peer_source_copy",
+      "copy_is_byte_identical": true,
+      "check_local_links": false,
+      "bytes": 5679,
+      "sha256": "434bf2f3e7689afa366899ed67c9a39eff5b8d0589cc8d24f14245789e6732cb",
+      "git_blob": "b0c725ac14fc7b33aa549e50b6d38300294cdd36"
+    },
+    {
+      "canonical_path": "input/batch15-peer-pro-partition-ratio-second-moment.md",
+      "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/input/batch15-peer-pro-partition-ratio-second-moment.md",
+      "scratch_source": "batch15-interaction-source-partition-ratio-second-moment.md",
+      "role": "peer_source_copy",
+      "copy_is_byte_identical": true,
+      "check_local_links": false,
+      "bytes": 19113,
+      "sha256": "58470ec1acd4cb2a9beba51dfd8207b3df6ad6400405c46e0749be303f373c55",
+      "git_blob": "93a1a215c56a39cb3b3ad189341e85f56cd30c97"
+    },
+    {
+      "canonical_path": "input/batch15-peer-pro-review-partition-ratio-second-moment.md",
+      "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/input/batch15-peer-pro-review-partition-ratio-second-moment.md",
+      "scratch_source": "batch15-interaction-source-review-partition-ratio-second-moment.md",
+      "role": "peer_source_copy",
+      "copy_is_byte_identical": true,
+      "check_local_links": false,
+      "bytes": 6209,
+      "sha256": "a3f21dd4c0ff47a132d30b4533b97eb057be984093609a75797f8e1bfcaa6f06",
+      "git_blob": "46be9a588b658f4244ba81d35291e94003f3510b"
+    },
+    {
+      "canonical_path": "input/batch15-peer-pro-review-separator-contact-signature.md",
+      "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/input/batch15-peer-pro-review-separator-contact-signature.md",
+      "scratch_source": "batch15-interaction-source-review-separator-contact-signature.md",
+      "role": "peer_source_copy",
+      "copy_is_byte_identical": true,
+      "check_local_links": false,
+      "bytes": 8161,
+      "sha256": "451f7aa5f161189b86b49885827bd6de947770afee707317918cbd00bf86ae3a",
+      "git_blob": "21568c937feb96674f0c472f774e9b98629244d1"
+    },
+    {
+      "canonical_path": "input/batch15-peer-pro-separator-contact-signature.json",
+      "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/input/batch15-peer-pro-separator-contact-signature.json",
+      "scratch_source": "batch15-interaction-source-separator-contact-signature.json",
+      "role": "peer_source_copy",
+      "copy_is_byte_identical": true,
+      "check_local_links": false,
+      "bytes": 5547,
+      "sha256": "9db01973b81829cefa48c4d53c9920b674707018a815a667cc216775c2ffd2bd",
+      "git_blob": "370fcd89067504f38795f745203866a72bd05f6d"
+    },
+    {
+      "canonical_path": "input/batch15-peer-pro-separator-contact-signature.md",
+      "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/input/batch15-peer-pro-separator-contact-signature.md",
+      "scratch_source": "batch15-interaction-source-separator-contact-signature.md",
+      "role": "peer_source_copy",
+      "copy_is_byte_identical": true,
+      "check_local_links": false,
+      "bytes": 24762,
+      "sha256": "21af642681c9f54fccbf4061db49f8f4447baecd5442bbe6f473147f44cdb4d8",
+      "git_blob": "25b5677d963723aff06e4861f7a4785f4a2ab92a"
+    },
+    {
+      "canonical_path": "input/batch15-peer-pro-source-averaged-current-transfer.md",
+      "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/input/batch15-peer-pro-source-averaged-current-transfer.md",
+      "scratch_source": "batch15-interaction-source-source-averaged-current-transfer.md",
+      "role": "peer_source_copy",
+      "copy_is_byte_identical": true,
+      "check_local_links": false,
+      "bytes": 15186,
+      "sha256": "8eb5d5cb1df4ed449dda2c0c931a46aa248c3caed370317ec5019669bf97ed01",
+      "git_blob": "edbc0fe9b40466c788cbda2c66021c358ae8aa7a"
+    },
+    {
+      "canonical_path": "input/batch15-peer-source-inventory.json",
+      "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/input/batch15-peer-source-inventory.json",
+      "scratch_source": "batch15-peer-source-inventory.json",
+      "role": "source_or_review_metadata",
+      "copy_is_byte_identical": true,
+      "check_local_links": false,
+      "bytes": 69734,
+      "sha256": "eebda1f936d42a582e36a8db16e80609fa6e1133672c1dbb696c1bf628c082f3",
+      "git_blob": "84fad191d7e7576d6955fc8d336a2a79c1215543"
+    },
+    {
+      "canonical_path": "input/batch15-radial-final-review-supplement.json",
+      "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/input/batch15-radial-final-review-supplement.json",
+      "scratch_source": "batch15-radial-final-review-supplement.json",
+      "role": "source_or_review_metadata",
+      "copy_is_byte_identical": true,
+      "check_local_links": false,
+      "bytes": 12449,
+      "sha256": "3d0907e3d24466e01de1d4cee83fe77f6cfce1de3c01aab861887c8c4d5203b5",
+      "git_blob": "f8a30b07bb86021d7e3b3ae18809681a483d01bd"
+    },
+    {
+      "canonical_path": "input/batch15-radial-review-extra-source-records.json",
+      "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/input/batch15-radial-review-extra-source-records.json",
+      "scratch_source": "batch15-radial-review-extra-source-records.json",
+      "role": "source_or_review_metadata",
+      "copy_is_byte_identical": true,
+      "check_local_links": false,
+      "bytes": 5359,
+      "sha256": "dce7552241422683fc76e81324e586787feb40385c3114192541cb445588456b",
+      "git_blob": "c3d5ec9b0dc05e0720959847cb2614c5cd7204b1"
+    },
+    {
+      "canonical_path": "input/batch15-radial-sources.json",
+      "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/input/batch15-radial-sources.json",
+      "scratch_source": "batch15-radial-sources.json",
+      "role": "source_or_review_metadata",
+      "copy_is_byte_identical": true,
+      "check_local_links": false,
+      "bytes": 29869,
+      "sha256": "008d539e953d3afe266e177a67ee51e2445ac368f7745a57071119e2961fcf86",
+      "git_blob": "4d9289a221a2bf66ae4283162c707ea4ff246938"
+    },
+    {
+      "canonical_path": "input/batch15-root-read-record.json",
+      "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/input/batch15-root-read-record.json",
+      "scratch_source": "batch15-root-read-record.json",
+      "role": "source_or_review_metadata",
+      "copy_is_byte_identical": true,
+      "check_local_links": false,
+      "bytes": 12539,
+      "sha256": "a30be950970dad6c3573fa0103ee79615139365247c47217c994e9f2faad6a8f",
+      "git_blob": "2bd8dc8b5b8c1f99aef63968be262e38b47ca4b1"
+    },
+    {
+      "canonical_path": "input/batch15-source-checkpoint.json",
+      "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/input/batch15-source-checkpoint.json",
+      "scratch_source": "batch15-source-checkpoint.json",
+      "role": "source_or_review_metadata",
+      "copy_is_byte_identical": true,
+      "check_local_links": false,
+      "bytes": 1349,
+      "sha256": "7bceff09c91150b389412a8c123fcd449c6895244ac1568842e0c4740f192414",
+      "git_blob": "ea4994098782e249d13c2284104b1cfd0939beff"
+    },
+    {
+      "canonical_path": "output/status.md",
+      "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/output/status.md",
+      "scratch_source": "batch15-status-addition.md",
+      "role": "updated_overview",
+      "check_local_links": true,
+      "previous_git_blob": "8c299432435fb07dee861581e00c65fb755f30d6",
+      "previous_text_retained": true,
+      "retention_note": "Prior text retained; only the README former-latest heading is renamed.",
+      "bytes": 121757,
+      "sha256": "e1c5a76af27556ad9590a2030c39477f1d7273d02ae2b78112baeb52c7982c55",
+      "git_blob": "e20c5837cc6f54c301222467dd8b8d1551f0e47c"
+    },
+    {
+      "canonical_path": "work/complete-odd-annular-bound.md",
+      "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/complete-odd-annular-bound.md",
+      "scratch_source": "batch15-radial-complete-odd-annular-bound.md",
+      "role": "main_proof",
+      "copy_is_byte_identical": true,
+      "check_local_links": true,
+      "bytes": 18285,
+      "sha256": "c2b4b5f392e3569686e0701521a46f6438cd336f3acf36e0b27e898f34c7fc85",
+      "git_blob": "e914ebde3788557dea94110e54ba1e09b63390a3"
+    },
+    {
+      "canonical_path": "work/finite-deletion-potential.md",
+      "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/finite-deletion-potential.md",
+      "scratch_source": "batch15-amplitude-deletion-potential.md",
+      "role": "main_proof",
+      "copy_is_byte_identical": true,
+      "check_local_links": true,
+      "bytes": 10782,
+      "sha256": "8d3489fab7bfffcc6313d95dc3fb762f7979541d9ecc43f947b6d2aa01166ded",
+      "git_blob": "b1637ba8ca7d3910f3b9879e1c89f98625366a9e"
+    },
+    {
+      "canonical_path": "work/first-exit-flux-history.md",
+      "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/first-exit-flux-history.md",
+      "scratch_source": "batch15-amplitude-first-exit-flux.md",
+      "role": "main_proof",
+      "copy_is_byte_identical": true,
+      "check_local_links": true,
+      "bytes": 24538,
+      "sha256": "4190d50403616063c2a45bc2816fdaeb56f40dd59e05658a01e5a977cdb2a694",
+      "git_blob": "a357ff0c805537def97466337fc055883bb03897"
+    },
+    {
+      "canonical_path": "work/pair-palm-signed-flow.md",
+      "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/pair-palm-signed-flow.md",
+      "scratch_source": "batch15-radial-pair-palm-signed-flow.md",
+      "role": "main_proof",
+      "copy_is_byte_identical": true,
+      "check_local_links": true,
+      "bytes": 28218,
+      "sha256": "a07afb6222807a51e336c6f5faf2f1fb11c0cf9e13878f827fc48acde720c2f3",
+      "git_blob": "201495cc415022cb4c2ef8d9d768270151648749"
+    },
+    {
+      "canonical_path": "work/remote-deletion-prefix-variation.md",
+      "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/remote-deletion-prefix-variation.md",
+      "scratch_source": "batch15-root-remote-deletion-prefix-variation.md",
+      "role": "main_proof",
+      "copy_is_byte_identical": true,
+      "check_local_links": true,
+      "bytes": 16035,
+      "sha256": "2d4e6f1e946026e78b33ff948919145cf045d2e37a2854fdcf368744f5edc098",
+      "git_blob": "7f1639bf6042ef778dae2f49feba84d2c0587901"
+    },
+    {
+      "canonical_path": "work/review-annular-annealed-input.md",
+      "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-annular-annealed-input.md",
+      "scratch_source": "batch15-radial-review-annular-annealed-inputs.md",
+      "role": "source_adoption_audit",
+      "copy_is_byte_identical": true,
+      "check_local_links": true,
+      "bytes": 25728,
+      "sha256": "889fac70d71114511deb6999f28e6fc376f8f11335404b23f15b3736fbf17c40",
+      "git_blob": "9c59abb8ec3e68cfa0098f80598d5d707f5918b3"
+    },
+    {
+      "canonical_path": "work/review-complete-odd-annular-bound.md",
+      "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-complete-odd-annular-bound.md",
+      "scratch_source": "batch15-root-review-complete-odd-annular-bound.md",
+      "role": "independent_review",
+      "copy_is_byte_identical": true,
+      "check_local_links": true,
+      "bytes": 11093,
+      "sha256": "9ad36de6c80b4893a7c3ded0282eaa2b46fb8b63fd53577d5b684cc95e73f524",
+      "git_blob": "1ef0e30ec89ea1d9d7d868a0caf68819f5c235fc"
+    },
+    {
+      "canonical_path": "work/review-critical-bubble-hardy-input.md",
+      "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-critical-bubble-hardy-input.md",
+      "scratch_source": "batch15-amplitude-hardyaudit.md",
+      "role": "source_adoption_audit",
+      "copy_is_byte_identical": true,
+      "check_local_links": true,
+      "bytes": 12189,
+      "sha256": "f744d51ea003af34d6cd18a00354578fb07122378f8d7cc549b67b7f77459584",
+      "git_blob": "a70be4037516c65b9fbe33014f6f826e7b38e5bf"
+    },
+    {
+      "canonical_path": "work/review-fifteenth-batch-report.md",
+      "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-fifteenth-batch-report.md",
+      "scratch_source": "batch15-interaction-review-root-scope.md",
+      "role": "independent_reporting_review",
+      "copy_is_byte_identical": true,
+      "check_local_links": true,
+      "bytes": 26190,
+      "sha256": "37a6c0f917c1b1eb85d7976d776c8080aecdbefc4e26f736056ebc26adf38bb0",
+      "git_blob": "11da9429304451902ad0deaf4fbf252eee342d53"
+    },
+    {
+      "canonical_path": "work/review-fifteenth-batch-scope.md",
+      "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-fifteenth-batch-scope.md",
+      "scratch_source": "batch15-root-scope-review.md",
+      "role": "root_scope_review",
+      "copy_is_byte_identical": true,
+      "check_local_links": true,
+      "bytes": 25916,
+      "sha256": "a555f7810455f31a6ac01c5b2e0bd8ddefce2385137d518fc0f01ff155bf7fbc",
+      "git_blob": "4031a6b3d9d3231b6a71b4ac23acf0b8f5d5cc25"
+    },
+    {
+      "canonical_path": "work/review-first-exit-hardy-potential.md",
+      "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-first-exit-hardy-potential.md",
+      "scratch_source": "batch15-radial-review-first-exit-hardy-potential.md",
+      "role": "independent_review",
+      "copy_is_byte_identical": true,
+      "check_local_links": true,
+      "bytes": 27237,
+      "sha256": "afe0dbf3e3b8c0cbc67e34f296b6cdbc96df9cb4b4705872f3d55dfcb870683e",
+      "git_blob": "a9524f1810c0980ef9ba7b4d9cf376cc03e4daf9"
+    },
+    {
+      "canonical_path": "work/review-interaction-source.md",
+      "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-interaction-source.md",
+      "scratch_source": "batch15-interaction-audit.md",
+      "role": "source_adoption_audit",
+      "copy_is_byte_identical": true,
+      "check_local_links": true,
+      "bytes": 15218,
+      "sha256": "5bfe8ce5e96166e9fd8388d6f3bdc025c4eb8a08f5175ab66c8804cb08e494f7",
+      "git_blob": "fc512b7c2473814388e935b124e23403764d5c8a"
+    },
+    {
+      "canonical_path": "work/review-pair-palm-signed-flow.md",
+      "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-pair-palm-signed-flow.md",
+      "scratch_source": "batch15-interaction-review-radial-pair-palm.md",
+      "role": "independent_review",
+      "copy_is_byte_identical": true,
+      "check_local_links": true,
+      "bytes": 14802,
+      "sha256": "f67c718945c0125f49045639152695e11f1db98c371ea4db675f2c9d8dfe3238",
+      "git_blob": "09318cbcc9f42ed93f78c0410aeb3bd8d8601cec"
+    },
+    {
+      "canonical_path": "work/review-remote-deletion-prefix-variation.md",
+      "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-remote-deletion-prefix-variation.md",
+      "scratch_source": "batch15-radial-review-remote-deletion-prefix.md",
+      "role": "independent_review",
+      "copy_is_byte_identical": true,
+      "check_local_links": true,
+      "bytes": 22033,
+      "sha256": "56ebe188fa1b2b682e359026cc9665f33cc1efff8f7707fdc1be3b9479a193eb",
+      "git_blob": "d7a0bacc176c028086d89a0d794a4aec61ae268a"
+    },
+    {
+      "canonical_path": "work/review-total-fiber-capped-interaction.md",
+      "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-total-fiber-capped-interaction.md",
+      "scratch_source": "batch15-amplitude-review-interaction.md",
+      "role": "independent_review",
+      "copy_is_byte_identical": true,
+      "check_local_links": true,
+      "bytes": 22826,
+      "sha256": "662b680b9bee705644d613c700a2b8bada0eed2e3c7d22bbf8339bef3c98f2db",
+      "git_blob": "898628480c5b86823f402f26ebbdaa785e1d0cac"
+    },
+    {
+      "canonical_path": "work/source-audit.md",
+      "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/source-audit.md",
+      "scratch_source": "batch15-source-audit-addition.md",
+      "role": "updated_overview",
+      "check_local_links": true,
+      "previous_git_blob": "68d25394c951f30ddc0ff448469d872bacaec91b",
+      "previous_text_retained": true,
+      "retention_note": "Prior text retained; only the README former-latest heading is renamed.",
+      "bytes": 85409,
+      "sha256": "f577bd243d80276c9ab84ce8259093ec8d53845c26c28f7325a9d2f1b409f24b",
+      "git_blob": "38b41dbc1704a7985bae1445152dc491b815a99b"
+    },
+    {
+      "canonical_path": "work/total-fiber-capped-interaction.md",
+      "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/total-fiber-capped-interaction.md",
+      "scratch_source": "batch15-interaction-total-fiber-capped-interaction.md",
+      "role": "main_proof",
+      "copy_is_byte_identical": true,
+      "check_local_links": true,
+      "bytes": 37571,
+      "sha256": "220ded8d52081e4d38c8bee2602762a2d81c20f52d84e2a1836454e6d38b2b3b",
+      "git_blob": "7110980745bd65e1ec35e45b35b5dc6b9dcdc9c7"
+    }
+  ]
+}

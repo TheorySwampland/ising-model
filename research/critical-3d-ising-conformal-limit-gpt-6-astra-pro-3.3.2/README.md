@@ -4,6 +4,58 @@ This is an independent research unit for the [complete fixed-lattice target](inp
 
 ## Latest research batch
 
+The fifteenth batch proves a quantitative comparison of complete first-exit records after a remote finite deletion, and an exact bounded exterior pair-current covariance for the complete selected scale flow. It also gives a strict native finite-set flux bound, a finite-deletion potential inequality, an all-order odd annular deficit estimate, and an exact conditional coloring kernel with a capped component-interaction criterion. The fixed pure-power, full-sequence non-Gaussian conformal-limit problem remains open.
+
+### Remote deletion and the actual path record
+
+Under the ordinary critical single-current IIC, let \(p\) be the first-exit record from \(x+\Lambda_\rho\), and let \(p^K\) be its law conditioned on zero current on a finite edge set \(K\). If the conditioning has positive probability and every endpoint of \(K\) is at distance at least \(R\ge2(\rho+1)\) from \(x\), then
+
+\[
+\operatorname{TV}(p^K,p)
+\le\min\{1,C|K|(1+\rho)/(1+R)\}.
+\]
+
+This includes every integer count on tested edges. A one-sided comparison of two exactly normalized branch laws removes the small branch denominators. The complete proof is [remote-deletion-prefix-variation.md](work/remote-deletion-prefix-variation.md), with [independent review](work/review-remote-deletion-prefix-variation.md). The full accumulated history has a recent part near the current root; its normalized effect remains an additional estimate.
+
+The [first-exit proof](work/first-exit-flux-history.md) and [finite-deletion potential](work/finite-deletion-potential.md), checked in the [combined review](work/review-first-exit-hardy-potential.md), retain the exact native identities
+
+\[
+\varphi(S)\ge\Psi(S)\ge
+\frac{1-\tanh(\beta_c)G(e_1)}{1-\tanh(\beta_c)}>1,
+\]
+\[
+0\le a_K(x)-a_L(x)
+\le\beta_c\sum_{uv\in L\setminus K}[G(x-u)+G(x-v)].
+\]
+
+Here \(a_K\) is the fixed-deletion far-endpoint amplitude and \(K\subset L\). The exact exit recursion retains the whole deleted set and the moving root. It is not yet a scalar recursion for the normalization.
+
+### The remaining signed flow is explicit
+
+For the exact Gaussian source \(f_N=w_N/\sqrt{V_N}\), put \(M_N(z)=\langle e^{z f_N\cdot\sigma}\rangle\), \(k_N=\tfrac12\partial_{\log N}\log V_N\), and \(a_N(u)=|u|^2/N^2-k_N\). The [pair Palm proof](work/pair-palm-signed-flow.md) and [review](work/review-pair-palm-signed-flow.md) show
+
+\[
+\partial_{\log N}\log M_N(z)
+=-z^2\operatorname{Cov}_{\Pi_{N,z}}
+\big(a_N(u),b_{u,s}\mathbf1_{\mathsf F_{u,d}}\big)+\varepsilon_N(z),
+\]
+\[
+|\varepsilon_N(z)|\le C_Zz^4
+\left[(1+d)^3/N^3+(1+s)^2\chi_N/N^3\right].
+\]
+
+The probability \(\Pi\) keeps the complete source list and original total current. The quantity \(b\in[0,1]\) reads its exterior after wiring the inner window. For \(s=N^\beta\), \(d=N^\alpha\), \(\beta<1/2\), \(\beta\le\alpha<1\), the error is absolutely integrable in \(dN/N\). The signed primitive of the displayed covariance remains open, even for this one probe.
+
+The [complete odd annular bound](work/complete-odd-annular-bound.md) and its [review](work/review-complete-odd-annular-bound.md) keep the actual odd Taylor denominator and identify the surviving pair exterior modulus. The [interaction and coloring proof](work/total-fiber-capped-interaction.md), with [independent review](work/review-total-fiber-capped-interaction.md), replaces an unnecessary unrestricted second moment by an exact capped logarithmic interaction and derives the actual selected total's conditional coloring kernel. Neither its biased detour term nor its joint overlap deficit has a proved decay rate.
+
+### Proof and source record
+
+The [batch scope review](work/review-fifteenth-batch-scope.md), its [independent reporting review](work/review-fifteenth-batch-report.md), and [fifteenth-batch-sources.json](input/fifteenth-batch-sources.json) distinguish the six native/finite main results, the three complete source-adoption audits, their separate reviews, and the unresolved original obligations. Peer inputs are pinned to `6a427f00b537682e2eef2cadf3c0a1dd7f38467f`; other units remain read-only. No mathematical executable or numerical scaling experiment was run. Metadata checks identify exact preserved files only.
+
+The fourteenth batch and earlier results follow as retained history.
+
+## Fourteenth batch (retained)
+
 The fourteenth batch proves a quantitative local current limit for the complete odd Gaussian Taylor source at fixed bounded positive tilt, including windows of radius \(N^\delta\) for every \(\delta<1/3\). It also proves a nonlinear constraint on the actual variance's past record and removes the near-selected part of the original radial source flow with an absolutely summable error. Complete proofs, independent reviews and exact source records are retained. The original fixed-power, full-sequence non-Gaussian conformal-limit problem remains open.
 
 ### The complete Taylor source on growing windows

@@ -1,0 +1,321 @@
+{
+  "schema_version": 1,
+  "research_date_utc": "2026-10-06",
+  "branch": "interaction_batch15",
+  "unit": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/",
+  "repository": "ACACIA0047/ising-model",
+  "fixed_checkpoint": "6a427f00b537682e2eef2cadf3c0a1dd7f38467f",
+  "prior_own_publication": "b4652859f56093cb4059b90b97d005c819f54763",
+  "original_problem_status": "OPEN: fixed pure-power normalization, all-mesh non-Gaussian critical 3D NN Ising conformal limit is not proved.",
+  "workspace_policy": {
+    "writes": "Only new batch15-interaction-* files outside repository",
+    "canonical_files_edited": false,
+    "peer_files_edited": false,
+    "repository_committed": false,
+    "remote_writes": false,
+    "later_checkpoint_expansion": false,
+    "AGENTS2_read": false
+  },
+  "routing_inputs": [
+    {
+      "local_path": "/workspace/scratch/721cd34a7607/ising-model/AGENTS.md",
+      "bytes": 997,
+      "lines": 30,
+      "sha256": "afe333ebbc3f829b825e8687cf14fe4281a03f577c9cb0444e46990ce3ec6a92",
+      "git_blob_sha1": "a25aef365903faa0f4faed1f8b6255385620b25d",
+      "complete_read": true,
+      "scope": "Repository instructions; AGENTS2.md not read."
+    },
+    {
+      "local_path": "/workspace/scratch/721cd34a7607/ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/ENTRY.md",
+      "bytes": 3159,
+      "lines": 27,
+      "sha256": "550fd7836f969dcda7af929c93cf24976bdbddffe59b5c11d0db093e9dfcbd5b",
+      "git_blob_sha1": "b84b6a5f8034785c81ecb7ef58c9bcf93d27511a",
+      "complete_read": true,
+      "scope": "Own unit routing/status entry."
+    },
+    {
+      "local_path": "/workspace/scratch/721cd34a7607/ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/input/problem.md",
+      "bytes": 2616,
+      "lines": 18,
+      "sha256": "21316aa9a66bea60c1372a682ac81416f84fa385c304cf0f89fe33d8a00ca816",
+      "git_blob_sha1": "f6353098d2c237c8bab5945f08eb0496ab962083",
+      "complete_read": true,
+      "scope": "Exact original problem, retained as open."
+    }
+  ],
+  "peer_sources": [
+    {
+      "repository": "ACACIA0047/ising-model",
+      "ref": "6a427f00b537682e2eef2cadf3c0a1dd7f38467f",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/partition-ratio-second-moment.md",
+      "local_path": "/workspace/scratch/721cd34a7607/batch15-interaction-source-partition-ratio-second-moment.md",
+      "bytes": 19113,
+      "lines": 338,
+      "sha256": "58470ec1acd4cb2a9beba51dfd8207b3df6ad6400405c46e0749be303f373c55",
+      "git_blob_sha1": "93a1a215c56a39cb3b3ad189341e85f56cd30c97",
+      "path_mapped_at_exact_checkpoint": true,
+      "complete_read": true,
+      "read_and_adoption_scope": "Complete author manuscript read; finite normalization, positivity, truncation, connected homogeneous counterexample and small calibration reconstructed. Exact giant H2 rational is not separately recomputed."
+    },
+    {
+      "repository": "ACACIA0047/ising-model",
+      "ref": "6a427f00b537682e2eef2cadf3c0a1dd7f38467f",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/review-partition-ratio-second-moment.md",
+      "local_path": "/workspace/scratch/721cd34a7607/batch15-interaction-source-review-partition-ratio-second-moment.md",
+      "bytes": 6209,
+      "lines": 33,
+      "sha256": "a3f21dd4c0ff47a132d30b4533b97eb057be984093609a75797f8e1bfcaa6f06",
+      "git_blob_sha1": "46be9a588b658f4244ba81d35291e94003f3510b",
+      "path_mapped_at_exact_checkpoint": true,
+      "complete_read": true,
+      "read_and_adoption_scope": "Complete review read as argument; prior validation labels/checker output not adopted."
+    },
+    {
+      "repository": "ACACIA0047/ising-model",
+      "ref": "6a427f00b537682e2eef2cadf3c0a1dd7f38467f",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/separator-contact-signature.md",
+      "local_path": "/workspace/scratch/721cd34a7607/batch15-interaction-source-separator-contact-signature.md",
+      "bytes": 24762,
+      "lines": 234,
+      "sha256": "21af642681c9f54fccbf4061db49f8f4447baecd5442bbe6f473147f44cdb4d8",
+      "git_blob_sha1": "25b5677d963723aff06e4861f7a4785f4a2ab92a",
+      "path_mapped_at_exact_checkpoint": true,
+      "complete_read": true,
+      "read_and_adoption_scope": "Complete author manuscript read; residual parities, three partitions, direct incidence, sewing and avoidance transform reconstructed; counterexample weights and whole joint probability table derived analytically."
+    },
+    {
+      "repository": "ACACIA0047/ising-model",
+      "ref": "6a427f00b537682e2eef2cadf3c0a1dd7f38467f",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/review-separator-contact-signature.md",
+      "local_path": "/workspace/scratch/721cd34a7607/batch15-interaction-source-review-separator-contact-signature.md",
+      "bytes": 8161,
+      "lines": 45,
+      "sha256": "451f7aa5f161189b86b49885827bd6de947770afee707317918cbd00bf86ae3a",
+      "git_blob_sha1": "21568c937feb96674f0c472f774e9b98629244d1",
+      "path_mapped_at_exact_checkpoint": true,
+      "complete_read": true,
+      "read_and_adoption_scope": "Complete review read; all mathematical assertions used independently reconstructed."
+    },
+    {
+      "repository": "ACACIA0047/ising-model",
+      "ref": "6a427f00b537682e2eef2cadf3c0a1dd7f38467f",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/source-averaged-current-transfer.md",
+      "local_path": "/workspace/scratch/721cd34a7607/batch15-interaction-source-source-averaged-current-transfer.md",
+      "bytes": 15186,
+      "lines": 217,
+      "sha256": "8eb5d5cb1df4ed449dda2c0c931a46aa248c3caed370317ec5019669bf97ed01",
+      "git_blob_sha1": "edbc0fe9b40466c788cbda2c66021c358ae8aa7a",
+      "path_mapped_at_exact_checkpoint": true,
+      "complete_read": true,
+      "read_and_adoption_scope": "Complete manuscript read; only finite original component normalization and deletion identities in sections 1-2 adopted; forest extension not used."
+    },
+    {
+      "repository": "ACACIA0047/ising-model",
+      "ref": "6a427f00b537682e2eef2cadf3c0a1dd7f38467f",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/input/sources/partition-ratio-second-moment.json",
+      "local_path": "/workspace/scratch/721cd34a7607/batch15-interaction-source-partition-ratio-second-moment.json",
+      "bytes": 5679,
+      "lines": 102,
+      "sha256": "434bf2f3e7689afa366899ed67c9a39eff5b8d0589cc8d24f14245789e6732cb",
+      "git_blob_sha1": "b0c725ac14fc7b33aa549e50b6d38300294cdd36",
+      "path_mapped_at_exact_checkpoint": true,
+      "complete_read": true,
+      "read_and_adoption_scope": "Complete source manifest read; no checker execution or checker-result premise."
+    },
+    {
+      "repository": "ACACIA0047/ising-model",
+      "ref": "6a427f00b537682e2eef2cadf3c0a1dd7f38467f",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/input/sources/separator-contact-signature.json",
+      "local_path": "/workspace/scratch/721cd34a7607/batch15-interaction-source-separator-contact-signature.json",
+      "bytes": 5547,
+      "lines": 98,
+      "sha256": "9db01973b81829cefa48c4d53c9920b674707018a815a667cc216775c2ffd2bd",
+      "git_blob_sha1": "370fcd89067504f38795f745203866a72bd05f6d",
+      "path_mapped_at_exact_checkpoint": true,
+      "complete_read": true,
+      "read_and_adoption_scope": "Complete source manifest read; source-path and dependency audit only."
+    }
+  ],
+  "own_sources": [
+    {
+      "repository": "ACACIA0047/ising-model",
+      "ref": "6a427f00b537682e2eef2cadf3c0a1dd7f38467f",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/marked-source-local-comparison.md",
+      "local_path": "/workspace/scratch/721cd34a7607/ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/marked-source-local-comparison.md",
+      "bytes": 23870,
+      "lines": 457,
+      "sha256": "c5e167eac6d5cfc1e9c774eef749e18ae834041f5a0e657585dede49d8663f96",
+      "git_blob_sha1": "ebc87fe90cb5138ab45c9da8ae18ecc71472cfb9",
+      "path_mapped_at_exact_checkpoint": true,
+      "complete_read": true,
+      "read_and_adoption_scope": "Complete 457 lines read. Original D/W=1/M, original selected mark, source-order/cloud substitution, Gaussian profile and ML35-ML43 checked. The theorem manuscript additionally rederives exactly its required source-neighbor and Gaussian bounds in TF19a-c and TF21a-d."
+    },
+    {
+      "repository": "ACACIA0047/ising-model",
+      "ref": "6a427f00b537682e2eef2cadf3c0a1dd7f38467f",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/even-taylor-surplus-radial-flow.md",
+      "local_path": "/workspace/scratch/721cd34a7607/ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/even-taylor-surplus-radial-flow.md",
+      "bytes": 24232,
+      "lines": 452,
+      "sha256": "cefcb17213ebd8083e97e9e5b95faa2f900c25fbb083cbbd4021d4314481c1b9",
+      "git_blob_sha1": "28b161dd43477f536cfc5578db0b4604735b5a46",
+      "path_mapped_at_exact_checkpoint": true,
+      "complete_read": false,
+      "read_and_adoption_scope": "Complete sections 1-5 and 7 read; ES4-ES15 and ES21-ES23 reconstructed. Later four-label and scalar root-product sections are not adopted. Finite actual selected normalization is independently rederived in TF8-TF11."
+    },
+    {
+      "repository": "ACACIA0047/ising-model",
+      "ref": "6a427f00b537682e2eef2cadf3c0a1dd7f38467f",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-concurrent-odd-source-deficit.md",
+      "local_path": "/workspace/scratch/721cd34a7607/ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-concurrent-odd-source-deficit.md",
+      "bytes": 32787,
+      "lines": 526,
+      "sha256": "2cd100981709e5d18e94a398191aa8134466ab4ce4268ca78e39bbae592dd16e",
+      "git_blob_sha1": "20260d5334b83c438235f3477fc87ceefb206cfc",
+      "path_mapped_at_exact_checkpoint": true,
+      "complete_read": false,
+      "read_and_adoption_scope": "Sections 1-2.1 and 6-7 read, including original count/source law and AD41-AD42. Middle annular/cardinality proof not independently certified or used."
+    },
+    {
+      "repository": "ACACIA0047/ising-model",
+      "ref": "6a427f00b537682e2eef2cadf3c0a1dd7f38467f",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/full-taylor-ghost-annulus.md",
+      "local_path": "/workspace/scratch/721cd34a7607/ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/full-taylor-ghost-annulus.md",
+      "bytes": 31643,
+      "lines": 513,
+      "sha256": "7b0e40ce9561df4168075d549b761946c7ead4f3262156ac1582c37eadf72217",
+      "git_blob_sha1": "d02d5b5abec6b9375b5cccd32f6aedd81e8acf3b",
+      "path_mapped_at_exact_checkpoint": true,
+      "complete_read": false,
+      "read_and_adoption_scope": "Sections 10-11 and scope/limitation text read. Only local-marginal versus original-total joint limitation is used; full ghost-annulus proof is not adopted."
+    }
+  ],
+  "radial_review_dependencies": [
+    {
+      "repository": "ACACIA0047/ising-model",
+      "ref": "6a427f00b537682e2eef2cadf3c0a1dd7f38467f",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/odd-source-total-current-mixing.md",
+      "local_path": "/workspace/scratch/721cd34a7607/batch15-radial-source-odd-total.md",
+      "bytes": 22182,
+      "lines": 521,
+      "sha256": "5a104281b49128123dadf5cd230ae96f5a27a9b92dfcad7b31d4bae1fc9765b1",
+      "git_blob_sha1": "d70cd8ba867c3f3d3dfe48806d13d7bb811eb8d4",
+      "path_mapped_at_exact_checkpoint": true,
+      "complete_read": false,
+      "read_and_adoption_scope": "Read through line 470 of 521. Complete finite mixture and inverse exterior tilt in sections 1-3 adopted and independently reconstructed. Later critical mixing/adaptive-bridge conclusions not premises of RP review."
+    },
+    {
+      "repository": "ACACIA0047/ising-model",
+      "ref": "6a427f00b537682e2eef2cadf3c0a1dd7f38467f",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/source-multiplicity-response.md",
+      "local_path": "/workspace/scratch/721cd34a7607/batch15-radial-source-source-multiplicity.md",
+      "bytes": 32428,
+      "lines": 552,
+      "sha256": "83cfc2665a842569385795222eadc4c953f85aefef10040ec3e039db519be5b3",
+      "git_blob_sha1": "ed714c80d02efcaac1d3136261465a64e5869dd6",
+      "path_mapped_at_exact_checkpoint": true,
+      "complete_read": false,
+      "read_and_adoption_scope": "Read complete sections 1-2 through finite switching and first-entry proof and beginning of section 3 (through line 210). Only finite proof adopted; critical source-cutoff bridge bounds not used."
+    }
+  ],
+  "primary_sources": [
+    {
+      "url": "https://arxiv.org/html/1912.07973v4",
+      "identity": "Aizenman-Duminil-Copin, arXiv:1912.07973v4",
+      "scope": "Read finite-current definitions and switching (3.1)-(3.9), four-point/independent-augmentation formulas (3.11)-(3.14), complete Lemma A.1 and Corollary A.2 arguments, and A.10-A.16. Standard finite GKS/pairing/four-point inputs adopted. No four-dimensional limiting theorem adopted.",
+      "read_refs": [
+        "turn393view0",
+        "turn396view0",
+        "turn396view1",
+        "turn397view0",
+        "turn397view1"
+      ]
+    },
+    {
+      "url": "https://arxiv.org/html/1912.07973v4",
+      "identity": "Same fixed version, Proposition 6.6",
+      "scope": "Full regular-scale proposition proof read for optional Panis qualitative mixing audit. Deeper regularity/backbone sources retained as published inputs rather than claimed independently reproved.",
+      "read_refs": [
+        "turn419view0",
+        "turn420view0"
+      ]
+    },
+    {
+      "url": "https://arxiv.org/html/2406.15243v1",
+      "identity": "Panis, arXiv:2406.15243v1",
+      "scope": "Read Theorem 2.4 in full, source/current definitions, relevant Theorem 3.1 scope, and complete section 5 proof via overlapping reads. The qualitative interpretation after TF25 uses its stated fixed-inner-window scope only; no 3D quantitative or logarithmic rate adopted. Backbone 4.6 statement read, full backbone proof not independently audited.",
+      "read_refs": [
+        "turn401view0",
+        "turn403view0",
+        "turn404view0",
+        "turn407view0",
+        "turn408view0",
+        "turn419view2"
+      ]
+    }
+  ],
+  "artifacts": [
+    {
+      "local_path": "/workspace/scratch/721cd34a7607/batch15-interaction-audit.md",
+      "bytes": 15218,
+      "lines": 175,
+      "sha256": "5bfe8ce5e96166e9fd8388d6f3bdc025c4eb8a08f5175ab66c8804cb08e494f7",
+      "git_blob_sha1": "fc512b7c2473814388e935b124e23403764d5c8a",
+      "purpose": "Full peer proof/source audit, analytic homogeneous obstruction and separator table reconstruction",
+      "status": "Frozen; root fully read and independently reconstructed with no defect reported."
+    },
+    {
+      "local_path": "/workspace/scratch/721cd34a7607/batch15-interaction-total-fiber-capped-interaction.md",
+      "bytes": 37571,
+      "lines": 643,
+      "sha256": "220ded8d52081e4d38c8bee2602762a2d81c20f52d84e2a1836454e6d38b2b3b",
+      "git_blob_sha1": "7110980745bd65e1ec35e45b35b5dc6b9dcdc9c7",
+      "purpose": "Full TF1-TF26 theorem, including self-contained TF19a-c and TF21a-d additions",
+      "status": "Frozen final; amplitude independently reconstructed with no mathematical defect, one citation label corrected before final freeze; root review in progress."
+    },
+    {
+      "local_path": "/workspace/scratch/721cd34a7607/batch15-interaction-review-radial-pair-palm.md",
+      "bytes": 14802,
+      "lines": 170,
+      "sha256": "f67c718945c0125f49045639152695e11f1db98c371ea4db675f2c9d8dfe3238",
+      "git_blob_sha1": "09318cbcc9f42ed93f78c0410aeb3bd8d8601cec",
+      "purpose": "Independent complete RP6-RP22 reconstruction with full occurrence/J scope and critical cylinder-monotone-class precision",
+      "status": "Frozen; no mathematical defect found."
+    }
+  ],
+  "concurrent_radial_object": {
+    "local_path": "/workspace/scratch/721cd34a7607/batch15-radial-pair-palm-signed-flow.md",
+    "bytes": 28218,
+    "lines": 466,
+    "sha256": "a07afb6222807a51e336c6f5faf2f1fb11c0cf9e13878f827fc48acde720c2f3",
+    "git_blob_sha1": "201495cc415022cb4c2ef8d9d768270151648749",
+    "scope": "Complete 27,101-byte core read and reconstructed (SHA256 ff43be15e5dd8508417cbac247e5cdd2ebb1ffaa830f1b00af80658a11a9627c, blob911cc59ae34301203cd4ed34d19d7468aba3aab6); final added cylinder/monotone-class paragraph read. Entire final proof covered by core plus amendment.",
+    "verdict": "Finite total-law identity and signed native flow valid with stated scope. Original tests independent of new auxiliary J; no arbitrary color-test switching; macroscopic root-position covariance remains open."
+  },
+  "mathematical_outputs": [
+    "TF1-TF3: exact capped logarithmic interaction under original unnormalized component submeasure; no L2 bound required.",
+    "TF4-TF7: finite critical cubic-box log partition ratio bounded by ((2 beta+144 beta^2)/tanh(beta)^2) times sum G(x,y)^2 over complete components.",
+    "TF8-TF13: actual surplus-selected raw normalizer and total density, exact labeled-strand color kernel, boundary-fiber kernel and original-total joint expectation/covariance.",
+    "TF14-TF18: one-edge sourced parity becomes bridge observable; exact detour localization error under actual selected law.",
+    "TF19-TF22 and additions: complete raw source-order/cloud tails; exact Gaussian spectral/Poisson variance comparison; source derivative proof of selected two-index intensity; logarithmically integrable native tails.",
+    "TF23-TF24: same-actual-exterior common-submeasure and finite Jensen-Shannon criterion, with no normalization by good-event probability.",
+    "TF25-TF26: fixed-branch local pair/exterior covariance bound and explicit extra source-mixture covariance."
+  ],
+  "unresolved": [
+    "No critical decay or logarithmic integrability estimate for capped component interaction is proved.",
+    "No quantitative selected-total detour probability or retained common-overlap estimate is proved.",
+    "No macroscopic source-position covariance or signed scale primitive is controlled by local pair mixing.",
+    "No pure-power exponent/amplitude, all-mesh law, persistent non-Gaussianity, final scalar OS axioms or conformal covariance is proved."
+  ],
+  "verification": {
+    "method": "Analytical proof reconstruction only",
+    "mathematical_executables_run": [],
+    "simulations_run": [],
+    "finite_graph_enumerations_run": [],
+    "metadata_tools": "uv run Python byte counts, SHA256 and Git blob SHA1; read-only GitHub blob/path identity checks",
+    "peer_checkers_read_or_executed": false,
+    "giant_K6_H2_rational": "Not separately recalculated; strict H2>6/5 independently established by exact analytic lower bound."
+  }
+}

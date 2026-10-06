@@ -12,6 +12,110 @@ Updated: 2026-10-06. Initial source snapshot: `f0b3f4bdf6165b10c6b543626709258e0
 | Required OS properties of the final field | Open as a conjunction | The fixed-power final field is not constructed. Several inherited tangent-field packages retain their own hypotheses and review status. |
 | Smooth separated correlations and all allowed Möbius maps | Open | Covariance identification or scale invariance alone does not establish the higher conformal hierarchy. |
 
+## Fifteenth batch: remote deletion and the bounded exterior flow
+
+The mathematical source checkpoint is `6a427f00b537682e2eef2cadf3c0a1dd7f38467f`, where all 265 own-unit files match the published fourteenth batch `b4652859f56093cb4059b90b97d005c819f54763`. The new proofs and their complete reviews are mapped in [fifteenth-batch-sources.json](../input/fifteenth-batch-sources.json). The [root scope report](../work/review-fifteenth-batch-scope.md), with [independent reporting review](../work/review-fifteenth-batch-report.md), preserves the original target and its remaining estimates. Every original obligation in the table above remains open.
+
+### 1. A strict native first-exit flux and its history loss
+
+With \(t=\tanh\beta_c\), \(g=G(e_1)<1\), and \(\lambda=(1-t)/(1-tg)\), the exact first-exit expansion gives
+
+\[
+G(0,z)=\sum_\delta r_\delta G^{K_\delta}(v_\delta,z),
+\qquad
+\varphi(S)\ge\Psi(S)=\sum_\delta r_\delta\ge\lambda^{-1}>1.
+\]
+
+The finite endpoint-independent prefix family retains traversed and tested-even edges and sums all integer counts. Unused-edge monotonicity and a leaf injection bound \(\Psi\) by the actual free-cut flux. The last-edge reweighting supplies the strict lower constant. For the ordinary local IIC,
+
+\[
+a_K(x)=\frac{\mu_{x\infty}(D_K)}{\mu_0(D_K)}
+=\lim_{z\to\infty}G^K(x,z)/G(x-z),\qquad
+\sum_\delta r_\delta a_{K_\delta}(v_\delta)=1.
+\]
+
+The loss equals \((1-\lambda)\Psi+\sum_\delta r_\delta(\lambda-a_{K_\delta})\). Its latter history term is not known to be small. In the PF27 regime \(R\ge6(n+1)\) and \(C_\kappa(n+1)R^{-\kappa}\le1\), absolute aggregate finite-target errors are at most \(C_\kappa n^2R^{-\kappa}\), every fixed \(0<\kappa<1/3\). This gives \(n\le R^\delta\), \(\delta<1/6\); relative errors allow \(\delta<1/3\), with both PF27 conditions eventually satisfied. Neither is a comparable-scale estimate. See [first-exit-flux-history.md](../work/first-exit-flux-history.md) and [review-first-exit-hardy-potential.md](../work/review-first-exit-hardy-potential.md).
+
+### 2. A deletion potential and a quantitative remote-prefix comparison
+
+The [potential proof](../work/finite-deletion-potential.md) establishes for arbitrary finite \(K\subset L\)
+
+\[
+0\le a_K(x)-a_L(x)
+\le\beta_c\sum_{uv\in L\setminus K}[G(x-u)+G(x-v)].
+\]
+
+It proves positivity precisely for roots in infinite deterministic components after deletion, including every admissible cubic exit branch. It also gives the exact history-dependent single-edge response. All derivatives are finite-volume derivatives, followed by fixed-set free exhaustion and the fixed-root far-endpoint limit.
+
+The [remote-prefix theorem](../work/remote-deletion-prefix-variation.md), separately [reviewed](../work/review-remote-deletion-prefix-variation.md), compares the IIC prefix law with the same IIC conditioned only on a remote zero-edge set \(K\):
+
+\[
+\operatorname{TV}(p^K,p)
+\le\min\{1,C|K|(1+\rho)/(1+R)\},\qquad R\ge2(\rho+1).
+\]
+
+The conditioning must have positive probability; every potentially tested edge of the radius-\(\rho\) window avoids \(K\). The bound includes the actual integer counts on tested edges but does not append untested or exterior counts. The proof uses \(d_{K\cup L}/(d_Kd_L)\ge1\) and compares only \((p-p^K)_+\), so no branch-probability inverse occurs. For \(|K|\le C(n+1)^3\), \(n\le R^\delta\), \(\rho\le R^\eta\), it is power-small and logarithmically integrable when \(3\delta+\eta<1\).
+
+A full accumulated path history has a recent part at the current root. If that part \(B\) is retained, the analogous normalized loss has a factor \(1/a_B(x)\). No uniform bound for that growing-history quantity is proved. Remote conditioning alone is not the actual full-history transition.
+
+### 3. The complete selected derivative and its summable replacement error
+
+For the exact Gaussian source and the complete even spectator Taylor law, the pair probability \(\Pi_{N,z}\) and the bounded wired-window exterior count \(b_{u,s}\) satisfy
+
+\[
+\partial_{\log N}\log M_N(z)
+=-z^2\operatorname{Cov}_{\Pi_{N,z}}
+(a_N(u),b_{u,s}\mathbf1_{\mathsf F_{u,d}})+\varepsilon_N(z),
+\]
+\[
+|\varepsilon_N(z)|\le C_Zz^4
+\left[(1+d)^3/N^3+(1+s)^2\chi_N/N^3\right].
+\]
+
+The full source occurrences, original selected index and original integer total are retained. The auxiliary partner is not a new argument of an original observable. Root-excluded two-switch counting includes coincident positions; its full Taylor sum removes the apparent source-order denominators. Centering uses the exact lattice variance. The native \(\chi_N\le CN^2\) makes the error logarithmically integrable for \(s=N^\beta\), \(\beta<1/2\), \(s\le d=N^\alpha\), \(\alpha<1\). The [proof](../work/pair-palm-signed-flow.md) and [review](../work/review-pair-palm-signed-flow.md) state the precise logarithmic endpoint alternatives too.
+
+The root scope report additionally derives the exact unlocalized identity with \(1-1/K_u\) and no replacement error. This is an algebraic diagnostic of the existing switch. The new result is the growing-window exterior replacement and its summed nonroot cost; no new mixing rate follows just from boundedness.
+
+### 4. Complete odd annular response and the actual exterior modulus
+
+The [odd annular bound](../work/complete-odd-annular-bound.md), with [independent root reconstruction](../work/review-complete-odd-annular-bound.md), bounds the actual \(H\)-normalized AD35 positive deficit before averaging over all odd orders. It retains source occurrences, a third source-order moment, the pair exterior discrepancy \(\mathfrak m_{2R_j}(s_j)\), microscopic root-ratio error, and boundary term \((1+s_j)^2(D-s_j)^{-\kappa}\). Proportional geometric buffers retain the \(M^2/L^2\) area gain; a common large buffer does not. There is no proved growing-window rate for the exterior modulus. This is distinct from signed macroscopic source-position cancellation.
+
+### 5. A capped interaction and the exact local color kernel
+
+The [interaction theorem](../work/total-fiber-capped-interaction.md), independently [reviewed](../work/review-total-fiber-capped-interaction.md), proves
+
+\[
+\Theta-\delta=\int(1-e^{-L})\,d\nu
+\asymp\int\min(L,1)\,d\nu,
+\quad L=\log\mathfrak R\ge0,\quad\nu(1)=1-\delta.
+\]
+
+On an actual finite free cubic box,
+
+\[
+L(S,T)\le
+\frac{2\beta+144\beta^2}{\tanh^2\beta}
+\sum_{x\in S,y\in T}G_\Omega(x,y)^2.
+\]
+
+This random sum concerns complete component vertices. Its capped average is not known to decay. The peer's growing-degree family invalidates a uniform unrestricted second-moment route but is not a cubic critical counterexample.
+
+Given the actual surplus-selected total, its vacuum color has the exact even-strand kernel. Its local restriction depends on the genuine outside connectivity partition and, for nonempty first-color sources, source parities. A one-edge parity score becomes a bridge observable; localization leaves the actual biased detour event. Raw complete-source/cloud and near-selected tails are integrable after multiplication by the native \(D_N\). The common-submeasure comparison keeps the actual exterior marginal, but its overlap deficit and macroscopic source-position term remain unestimated.
+
+### 6. Source decisions, remaining primitive and verification
+
+The [Hardy audit](../work/review-critical-bubble-hardy-input.md), [annular/three-port audit](../work/review-annular-annealed-input.md), and [interaction-source audit](../work/review-interaction-source.md) read the specified new peer author and review proofs in full and preserve exact hypotheses. Their ledgers distinguish direct full reads, partial auxiliary reads, retained deep theorems, and analytical reconstructions of reported finite examples. Twenty distinct peer source objects have byte-identical copies in this unit's input archive. Primary versions and actual proof scopes are recorded separately.
+
+The pure-power variance still requires a finite real limit of
+
+\[
+\int_{N_0}^N(k_R-\kappa_0)\,\frac{dR}{R},
+\qquad\kappa_0=3-\Delta_\sigma\in(2,5/2).
+\]
+
+For the single Gaussian probe, the summable error above reduces convergence of \(\log M_N(z)\) to the Cauchy property of the signed pair-covariance primitive. That estimate has not been proved. A determining mixed-probe family, fixed normalization, persistent non-Gaussianity and the final conformal hierarchy remain additional obligations.
+
+No mathematical executable, current enumeration, critical simulation, fitting or source-order experiment was run. Metadata checks and exact remote readback verify preservation, not infinite-volume mathematics. Four overview files are updated while earlier proof bytes and every other unit are preserved. The source checkpoint and the eventual fresh publication parent have distinct roles.
 ## Fourteenth batch: quantitative complete sources and the signed-flow boundary
 
 The mathematical input was pinned first at 9996b6f663059cc14f1e9d1d6adf0dee2839449c, with all 203 own-unit files unchanged from the published thirteenth batch. Complete late proof audits were made at ebfb540c78310f8b4ed4da2ea20fb96508fa8633. The final bounded source screen at 8c2ad838256aa53e6493bc50ae1f5b3cc6b1fe61 records the concurrent critical-annulus overlap and the corrected odd-source annular defect. A fresh remote parent is used for publication without changing unrelated paths. The exact file versions, full versus section reading scopes, revisions and independent reviews are retained in [fourteenth-batch-sources.json](../input/fourteenth-batch-sources.json).

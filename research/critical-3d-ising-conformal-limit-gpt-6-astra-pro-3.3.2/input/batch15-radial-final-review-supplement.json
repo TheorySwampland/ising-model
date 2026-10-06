@@ -1,0 +1,223 @@
+{
+  "schema": "critical-3d-ising-batch15-radial-final-review-supplement-v1",
+  "research_date_utc": "2026-10-06",
+  "repository": "ACACIA0047/ising-model",
+  "fixed_checkpoint": "6a427f00b537682e2eef2cadf3c0a1dd7f38467f",
+  "own_prior_publication": "b4652859f56093cb4059b90b97d005c819f54763",
+  "aggregate_ledger": {
+    "identity": {
+      "path": "/workspace/scratch/721cd34a7607/batch15-radial-sources.json",
+      "bytes": 29869,
+      "lines": 522,
+      "sha256": "008d539e953d3afe266e177a67ee51e2445ac368f7745a57071119e2961fcf86",
+      "git_blob": "4d9289a221a2bf66ae4283162c707ea4ff246938"
+    },
+    "status": "Preserved byte-for-byte at root request because peer inventory already embedded this freeze. This separate supplement adds the later RV source/review and completed root OA written-review reading without mutating prior provenance."
+  },
+  "new_reviewed_author_object": {
+    "identity": {
+      "path": "/workspace/scratch/721cd34a7607/batch15-root-remote-deletion-prefix-variation.md",
+      "bytes": 16035,
+      "lines": 267,
+      "sha256": "2d4e6f1e946026e78b33ff948919145cf045d2e37a2854fdcf368744f5edc098",
+      "git_blob": "7f1639bf6042ef778dae2f49feba84d2c0587901"
+    },
+    "root_reported_bytes": 16035,
+    "root_reported_sha256": "2d4e6f1e946026e78b33ff948919145cf045d2e37a2854fdcf368744f5edc098",
+    "verified_exact_author_freeze": true,
+    "publication_state": "new staged object, not asserted present at the fixed earlier checkpoint",
+    "read_scope": "all 267 original lines, complete seven sections and RV1–RV22; both final amended paragraphs additionally read and the exact two-prose-delta relation cryptographically verified",
+    "independent_reconstruction": "Finite prefix and conditional partition normalization; fixed-IIC passage; vacuum quotient by finite GKS; one-sided probability loss; all exact tested integer counts through a common kernel; cube flux and separation; positivity; scale-integrable bound; retained background RV22."
+  },
+  "author_freeze_history": [
+    {
+      "bytes": 15937,
+      "lines": 267,
+      "sha256": "45f0e3b7ea84c612e37d83f0ad19a84341089f09ff4a04182a507b2641f71f7d",
+      "git_blob": "8ccbf4349cadc367489635ac9567fa50f37424cf",
+      "status": "initial complete reviewed author freeze"
+    },
+    {
+      "identity": {
+        "path": "/workspace/scratch/721cd34a7607/batch15-root-remote-deletion-prefix-variation.md",
+        "bytes": 16035,
+        "lines": 267,
+        "sha256": "2d4e6f1e946026e78b33ff948919145cf045d2e37a2854fdcf368744f5edc098",
+        "git_blob": "7f1639bf6042ef778dae2f49feba84d2c0587901"
+      },
+      "changes": "The retained-background paragraph now explicitly explores in the B-deleted graph, with newly tested L disjoint from B and no new hyperbolic factors for absent edges. The ADC section address was corrected from section3.1 to sections3.1–3.2, where the fourth Ursell formula is in3.2. No equation changed.",
+      "verification": "Reversing exactly these two prose replacements reconstructs the initial 15937 bytes and SHA256 45f0e3b7…; the final amended paragraphs were both fully read."
+    }
+  ],
+  "new_independent_review": {
+    "identity": {
+      "path": "/workspace/scratch/721cd34a7607/batch15-radial-review-remote-deletion-prefix.md",
+      "bytes": 22033,
+      "lines": 309,
+      "sha256": "56ebe188fa1b2b682e359026cc9665f33cc1efff8f7707fdc1be3b9479a193eb",
+      "git_blob": "d7a0bacc176c028086d89a0d794a4aec61ae268a"
+    },
+    "author": "radial_batch15",
+    "reviewed_author_sha256": "2d4e6f1e946026e78b33ff948919145cf045d2e37a2854fdcf368744f5edc098",
+    "verdict": "accepted within exact stated scope; no mathematical correction requested",
+    "reconstruction_labels": "RR1–RR20",
+    "developmental_provenance": "Amplitude supplied the one-sided comparison. Radial checked that algebra before root wrote the reviewed manuscript; the complete frozen manuscript then received this separate independent reconstruction. Not a blind review.",
+    "latest_editorial_changes": "Opening records final author identity and retains initial history; section7 notes author incorporated absent-background precision; section8 corrects ADC address to sections3.1–3.2; final verdict names the final freeze. RR equations unchanged."
+  },
+  "review_freeze_history": [
+    {
+      "bytes": 21277,
+      "lines": 307,
+      "sha256": "b21c620ae54e2c3dd95c13e085a9a2e095a97c161b7e4add486d5f6a37b330cd",
+      "git_blob": "3f976b7aa40a9538f324b658190325cd0328a4a3",
+      "status": "initial complete RR review; root fully read and reported all derivations pass before final author prose precision"
+    }
+  ],
+  "prerequisites": [
+    {
+      "identity": {
+        "path": "/workspace/scratch/721cd34a7607/batch15-amplitude-first-exit-flux.md",
+        "bytes": 24538,
+        "lines": 425,
+        "sha256": "4190d50403616063c2a45bc2816fdaeb56f40dd59e05658a01e5a977cdb2a694",
+        "git_blob": "a357ff0c805537def97466337fc055883bb03897"
+      },
+      "read_scope": "complete frozen manuscript; the full PF/DP prerequisites were independently reconstructed before their use in the RV review"
+    },
+    {
+      "identity": {
+        "path": "/workspace/scratch/721cd34a7607/batch15-amplitude-deletion-potential.md",
+        "bytes": 10782,
+        "lines": 196,
+        "sha256": "8d3489fab7bfffcc6313d95dc3fb762f7979541d9ecc43f947b6d2aa01166ded",
+        "git_blob": "b1637ba8ca7d3910f3b9879e1c89f98625366a9e"
+      },
+      "read_scope": "complete frozen manuscript; the full PF/DP prerequisites were independently reconstructed before their use in the RV review"
+    },
+    {
+      "identity": {
+        "path": "/workspace/scratch/721cd34a7607/batch15-radial-review-first-exit-hardy-potential.md",
+        "bytes": 27237,
+        "lines": 415,
+        "sha256": "afe0dbf3e3b8c0cbc67e34f296b6cdbc96df9cb4b4705872f3d55dfcb870683e",
+        "git_blob": "a9524f1810c0980ef9ba7b4d9cf376cc03e4daf9"
+      },
+      "read_scope": "complete frozen manuscript; the full PF/DP prerequisites were independently reconstructed before their use in the RV review"
+    }
+  ],
+  "additional_completed_written_review_read": {
+    "identity": {
+      "path": "/workspace/scratch/721cd34a7607/batch15-root-review-complete-odd-annular-bound.md",
+      "bytes": 11093,
+      "lines": 165,
+      "sha256": "9ad36de6c80b4893a7c3ded0282eaa2b46fb8b63fd53577d5b684cc95e73f524",
+      "git_blob": "1ef0e30ec89ea1d9d7d868a0caf68819f5c235fc"
+    },
+    "read_scope": "entire 165-line root independent OA review fully read; final c2b4b5f392e3569686e0701521a46f6438cd336f3acf36e0b27e898f34c7fc85 author freeze accepted",
+    "chronological_update": "The preserved aggregate ledger correctly described its earlier state as not yet fully read. This supplement records completion after that state; it does not change the underlying review bytes."
+  },
+  "final_own_manuscript_freezes": [
+    {
+      "role": "author proof",
+      "scope": "exact actual selected-law Palm covariance with integrable near/nonroot remainder; signed primitive remains open",
+      "identity": {
+        "path": "/workspace/scratch/721cd34a7607/batch15-radial-pair-palm-signed-flow.md",
+        "bytes": 28218,
+        "lines": 466,
+        "sha256": "a07afb6222807a51e336c6f5faf2f1fb11c0cf9e13878f827fc48acde720c2f3",
+        "git_blob": "201495cc415022cb4c2ef8d9d768270151648749"
+      },
+      "unchanged_from_aggregate": true
+    },
+    {
+      "role": "author consequence",
+      "scope": "polynomial degree-three source-order annular positive-deficit bound under complete original H normalization; actual pair exterior modulus retained",
+      "identity": {
+        "path": "/workspace/scratch/721cd34a7607/batch15-radial-complete-odd-annular-bound.md",
+        "bytes": 18285,
+        "lines": 329,
+        "sha256": "c2b4b5f392e3569686e0701521a46f6438cd336f3acf36e0b27e898f34c7fc85",
+        "git_blob": "e914ebde3788557dea94110e54ba1e09b63390a3"
+      },
+      "unchanged_from_aggregate": true
+    },
+    {
+      "role": "independent source audit",
+      "scope": "complete four named peer documents and declared auxiliary/primary scopes; accepted within scope",
+      "identity": {
+        "path": "/workspace/scratch/721cd34a7607/batch15-radial-review-annular-annealed-inputs.md",
+        "bytes": 25728,
+        "lines": 341,
+        "sha256": "889fac70d71114511deb6999f28e6fc376f8f11335404b23f15b3736fbf17c40",
+        "git_blob": "9c59abb8ec3e68cfa0098f80598d5d707f5918b3"
+      },
+      "unchanged_from_aggregate": true
+    },
+    {
+      "role": "independent full mathematical review",
+      "scope": "complete frozen PF, final Hardy audit, DP; full underlying Hardy author/review and declared native/primary scopes; no correction requested",
+      "identity": {
+        "path": "/workspace/scratch/721cd34a7607/batch15-radial-review-first-exit-hardy-potential.md",
+        "bytes": 27237,
+        "lines": 415,
+        "sha256": "afe0dbf3e3b8c0cbc67e34f296b6cdbc96df9cb4b4705872f3d55dfcb870683e",
+        "git_blob": "a9524f1810c0980ef9ba7b4d9cf376cc03e4daf9"
+      },
+      "unchanged_from_aggregate": true
+    },
+    {
+      "role": "independent complete RV review",
+      "scope": "Complete root RV1–RV22 reconstructed in RR1–RR20; accepted, no mathematical correction requested; exact ordinary local IIC prefix law and all tested counts only. Final author prose precisions explicitly incorporated.",
+      "identity": {
+        "path": "/workspace/scratch/721cd34a7607/batch15-radial-review-remote-deletion-prefix.md",
+        "bytes": 22033,
+        "lines": 309,
+        "sha256": "56ebe188fa1b2b682e359026cc9665f33cc1efff8f7707fdc1be3b9479a193eb",
+        "git_blob": "d7a0bacc176c028086d89a0d794a4aec61ae268a"
+      }
+    }
+  ],
+  "all_radial_auxiliary_json_files": [
+    {
+      "identity": {
+        "path": "/workspace/scratch/721cd34a7607/batch15-radial-sources.json",
+        "bytes": 29869,
+        "lines": 522,
+        "sha256": "008d539e953d3afe266e177a67ee51e2445ac368f7745a57071119e2961fcf86",
+        "git_blob": "4d9289a221a2bf66ae4283162c707ea4ff246938"
+      },
+      "role": "aggregate source and artifact ledger, preserved unchanged"
+    },
+    {
+      "identity": {
+        "path": "/workspace/scratch/721cd34a7607/batch15-radial-review-extra-source-records.json",
+        "bytes": 5359,
+        "lines": 77,
+        "sha256": "dce7552241422683fc76e81324e586787feb40385c3114192541cb445588456b",
+        "git_blob": "c3d5ec9b0dc05e0720959847cb2614c5cd7204b1"
+      },
+      "role": "five exact checkpoint source records used when extending the aggregate ledger; existing helper retained unchanged"
+    },
+    {
+      "path": "/workspace/scratch/721cd34a7607/batch15-radial-final-review-supplement.json",
+      "role": "this final separate review/source supplement; its byte count and hashes are supplied out of band after writing to avoid a self-hash cycle"
+    }
+  ],
+  "review_scope_boundaries": [
+    "Conditioning is the ordinary critical single-current local IIC conditioned on all counts in a fixed finite edge set K being zero, with positive event probability.",
+    "K avoids every possibly inspected internal or crossing edge. The tested-count common kernel includes every actual tested multiplicity but does not append untested local counts, exterior counts, or an independent spectator current.",
+    "The remote comparison has no conditioning-amplitude denominator in its final bound. The retained-background comparison still has exactly 1/a_B(x); B is absent during exploration so the newly tested set is disjoint from B.",
+    "Finite free volume is exhausted at fixed finite sets and target; the target then tends to infinity; only subsequently do fixed-parameter laws vary along the scale family.",
+    "The numerical bound is integrable for 3 delta + eta < 1. It is not a complete-history mixing, joint-current, signed-Palm-covariance, or critical-field convergence theorem."
+  ],
+  "original_target_status": "OPEN",
+  "execution_and_write_scope": {
+    "AGENTS_md": "previously read complete",
+    "own_ENTRY_and_problem": "previously read complete",
+    "AGENTS2_md": "not read",
+    "mathematical_executable": "none",
+    "metadata": "uv run only for document bytes, hashes, source records, and ledger construction",
+    "repo_changes": "none; all new radial drafts and source copies remain in the absolute scratch root",
+    "commit_or_canonical_edit": "none; publication remains root-coordinated"
+  }
+}

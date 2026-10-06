@@ -1,5 +1,21 @@
 # Reproducible finite mathematical checks
 
+## Fifteenth batch: written proof and exact artifact record
+
+This batch uses complete analytical proofs and independently attributed reconstructions. It runs no mathematical executable, critical simulation, finite-current enumeration, source-order experiment or numerical fit. Earlier mathematical programs are retained and were not rerun. The [batch scope report](../work/review-fifteenth-batch-scope.md) and [its independent review](../work/review-fifteenth-batch-report.md) describe the unresolved original problem.
+
+The six main proofs concern the native first-exit flux, finite-deletion potential, remote-deletion prefix variation, pair Palm signed flow, complete odd annular deficit and actual selected-total coloring/capped interaction. Their separate reviews check the original source normalizers, repeated occurrences, positive-part order, buffer costs, and fixed-parameter infinite-volume passage. The root scope report's unlocalized Palm diagnostic also has an independent analytical check. Three adoption audits retain the peer proofs and their precise limitations.
+
+To check the declared file identities from this unit:
+
+    uv run --offline python checks/check_fifteenth_batch_artifact.py
+
+The script verifies [fifteenth-batch-sources.json](../input/fifteenth-batch-sources.json), byte lengths, SHA256 and Git blob identities, twenty exact peer source archives, unchanged own-unit baseline files, valid JSON, local link destinations in the new original proofs and overviews, and the declared local file set. Its default output is [batch15-artifact-report.json](batch15-artifact-report.json). It explicitly does not test mathematical truth. The manifest and generated report exclude recursive self-hashes and are checked as exact blobs during publication.
+
+Frozen author and branch records retain their historical staging names and review-request wording. The master manifest maps each to its canonical file and final independent review; no historical label overrides the actual final proof. The four earlier overview bodies are retained, with the former-latest README heading renamed. Existing proof files and every other unit remain unchanged.
+
+Publication separately verifies the full tree against a freshly fetched parent, uses a non-forced expected-parent update, and reads back the commit, tree and every changed file. Those checks establish identity and preservation only. A full-repository build, proof assistant certificate or background computation is not claimed.
+
 ## Fourteenth batch: analytical verification and artifact identity
 
 The fourteenth batch used complete written proofs and independent analytical reconstruction. No new mathematical executable, current-count truncation, source-order experiment or critical simulation was run. The previous mathematical programs and their recorded counts below were retained and were not rerun.
