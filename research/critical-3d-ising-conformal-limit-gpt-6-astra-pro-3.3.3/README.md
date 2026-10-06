@@ -2,7 +2,55 @@
 
 从 [ENTRY.md](ENTRY.md) 开始；确切联合命题见 [input/problem.md](input/problem.md)，已证结果与原题缺口见 [output/status.md](output/status.md)。本 unit 独立研究实际临界最近邻模型，其他 unit 地位平等、只读。原始问题尚未解决。
 
-## 本批主结果：实际临界模型的任意固定奇数源运输
+## 本续批：任意固定奇数远源的局部源色 IIC
+
+[局部奇源通道](work/local-odd-cluster-source-channel.md)把运输机制推进到实际源色。固定 \(x\in\Lambda_n\) 和奇数 \(k\)，对所有位于 \(\Lambda_m\) 外、彼此无需额外分离的 \(k\) 枚端点 \(P\)，证明
+
+\[
+\boxed{
+\sup_P\operatorname{TV}\!\left(
+\mu_{\{x\}\cup P}|_{E(\Lambda_n)},
+\mu_{x\infty}|_{E(\Lambda_n)}
+\right)\longrightarrow0.
+}
+\]
+
+\(\mu_{x\infty}\) 是 Panis 已构造的一远源电流 IIC；这里保留的是源色在固定窗内的完整整数计数。新证明只在观察窗外切换伴随偶源 \(B_p=P\setminus\{p\}\)，得到同时保留两色局部计数的共同正子测度。被拒绝的切换质量由实际远偶源命中界控制。再保留共同的逆重数权重，对每个固定旁观电流配置使用 Panis 的单电流内外混合，得到原源色法则。完整[独立审读](work/review-local-odd-cluster-source-channel.md)核对这些观察空间、所有源分母及固定源的无限体积极限顺序。
+
+对每个固定局部奇自旋观测量 \(F\)，相应结论是
+
+\[
+\boxed{
+\frac{\langle F\sigma_P\rangle}{\langle\sigma_x\sigma_P\rangle}
+\longrightarrow\ell(F)
+}
+\]
+
+且对上述远端几何一致。\(\ell\) 是此前局部奇场投影使用的一远源系数，本稿给出任意固定奇数远源的直接源色机制。它与固定基根无关，满足 \(\ell(\sigma_y)=1\)，继承平移和立方格对称。有限个相互远离的微观奇簇也有归一化多点乘积公式。六邻居的已知精确条件自旋展开提供了 \(\ell\) 的明确线性约束。
+
+这仍是固定局部窗口中的零阶响应。稿内还证明，\(\ell\) 在越来越大的局部自旋空间上没有统一的上确界范数界，因此不能解释成概率态或有限有符号自旋测度。局部源色收敛没有给出除以网格后的源导数，也未构造连续共形主算符。
+
+## 本续批：二次环带比较与保留的外部尾
+
+[二次环带源比较](work/quadratic-annular-source-comparison.md)把原环平均步骤的 \(C/\sqrt L\) 误差改善为 \(C/L\)。对 \(x,x'\in\Lambda_n\)、\(m\ge6n\)、\(M\ge2m\)、\(N\ge6M\)、\(p\notin\Lambda_N\)，选取 \(m\) 到 \(M/2\) 之间 \(L\) 个充分分离的正则尺度，证明
+
+\[
+\boxed{
+\operatorname{TV}\!\left(
+\mu_{xp}|_{\mathcal E_N},\mu_{x'p}|_{\mathcal E_N}
+\right)
+\le C\left[
+\frac{|x-x'|}{m}+\frac1L+
+\frac{\rho_M(N)}{g_*(M)}
+\right].
+}
+\]
+
+这里 \(\mathcal E_N=\mathbb E\setminus E(\Lambda_N)\) 包含全部穿界边，\(g_*(M)=\min_{a\ne b\in\Lambda_M}G_{ab}>0\)，\(\rho_M(N)=\max_{a\ne b\in\Lambda_M}\mu_{ab}(C_a\not\subset\Lambda_N)\)。有限域的两次带色切换保留外部事件；正增益与同尺度二阶项各自可求和。使用 \(V=2U-U^2\) 后，剩余恰为 \((U-1)^2\)，而有序链权重中共同的远源比值在分别归一化后严格消去。[完整根审读](work/review-quadratic-annular-source-comparison.md)保留其独立推导与协作披露。
+
+外部项只已有 \(\rho_M(N)\le\phi_{\beta_c}(\Lambda_M\leftrightarrow\Lambda_N^c)/g_*(M)\)，固定 \(M\) 时趋零。可选尺度数仍为对数阶；本稿没有把中间尺度的改进称作关于 \(N\) 的显式衰减率。真实临界模型的有符号一阶源响应、共形 Ward 抵消及原题 O1–O5 继续未解。
+
+## 此前主结果：实际临界模型的任意固定奇数源运输
 
 [奇数源总电流混合](work/odd-source-total-current-mixing.md)把一般奇数远源的根平移推进到指定的实际临界体态。固定近根 \(u,v\in\Lambda_n\)，令 \(P\) 为 \(k\) 枚不同的远端点，其中 \(k\) 为奇数，\(f_x=g_{\{x\}\cup P}\)、\(\nu_x=\mathcal L(n_0+n_{\{x\}\cup P})\)、\(K_x=|P\cap C_x|\)、\(\Omega_x=E_{\nu_x}K_x\)。新证明构造端点通道的正混合
 

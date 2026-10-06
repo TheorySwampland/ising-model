@@ -1,10 +1,164 @@
 # 当前状态
 
-更新：2026-10-06，续批。**原始联合问题尚未解决。** 完整题面见 [input/problem.md](../input/problem.md)。本批通过正混合与逆重数加权，证明指定实际临界体态中任意固定奇数远源的外部总电流混合、相对多点根平移和完整标记连通划分稳定。结合此前窗口定理，每个方向的归一化根协方差都定性趋零。证明仍含无显式速率的两源混合模，未获得共形方向的一阶抵消。
+更新：2026-10-06，续批。**原始联合问题尚未解决。** 完整题面见 [input/problem.md](../input/problem.md)。最新两项进展均来自指定实际临界体态：任意固定奇数远源的局部源色法则收敛到同一两源电流 IIC，固定局部奇观测量因而共享已有的一远源响应系数；二次环带修正把选定尺度数带来的误差从平方根倒数改为倒数，完整外部逃逸前因子仍保留。它们尚未给出网格尺度的一阶响应或共形抵消。
 
-同批完整核清两项有限图障碍：增广误差单独不支持任何消失模；即使再使所有端点的两点比值精确为一，仍需真实的外部法则输入。反射路线另保留原生源电流的完整折叠权重，证明其在完整均匀立方盒上可按面积指数增长。完整多桥反射补偿、固定纯幂全标度极限和原题其余联合要求继续未解。既有统一桥界、向量接触白噪声、Boolean Ward 交换、切线矩预算、精确源运输和正场乘积响应均保留。
+此前的任意固定奇数远源外部总电流混合、相对多点根平移、完整标记划分稳定和逐方向归一化根协方差趋零均保留。相关有限图反例表明增广误差与精确两点匹配仍不足以代替实际空间混合；原生折叠权重在完整均匀立方盒上可按面积指数增长。完整多桥反射补偿、固定纯幂全标度极限和原题其余联合要求继续未解。既有统一桥界、向量接触白噪声、Boolean Ward 交换、切线矩预算、精确源运输和正场乘积响应均保留。
 
-## 本批实际定理：任意固定奇数源的外部总电流运输
+## 最新实际定理：局部源色 IIC 与统一奇响应
+
+[完整证明](../work/local-odd-cluster-source-channel.md)固定源色在第一色，记 \(Q_x=\mu_{\{x\}\cup P}\otimes\mu_0\)。沿用 \(K_x,\Omega_x,a_p\) 的定义，每个混合分支为 \(\gamma_p=\mu_{xp}\otimes\mu_{B_p}\)、\(B_p=P\setminus\{p\}\)。若 \(S\) 是近根观察窗，令 \(\mathcal E_p^S\) 表示总流能在 \(E\setminus E(S)\) 上支持边界为 \(B_p\) 的有限子流，\(L_S=\sum_p\mathbf1_{\mathcal E_p^S}\)。只翻转该窗外子流上的带标签颜色，得到对
+\(Y_S=(n_1|_{E(S)},n_2|_{E(S)},N)\) 的精确恒等式
+
+\[
+G_{xp}g_{B_p}E_{\gamma_p}[U(Y_S)\mathbf1_{\mathcal E_p^S}]
+=f_xE_{Q_x}[U(Y_S)\mathbf1_{\mathcal E_p^S}].
+\tag{LC1}
+\]
+
+两色窗内完整计数逐项保留。由于 \(\mathcal E_p^S\subset\{x\leftrightarrow p\}\)，有 \(0\le L_S\le K_x\)。混合法则与 \((K_x/\Omega_x)Q_x\) 在 \(Y_S\) 上共享正子测度 \((L_S/\Omega_x)Q_x\)，两侧剩余质量同为
+\(\rho_S=\sum_pa_p\gamma_p((\mathcal E_p^S)^c)\)，故 TV 至多为 \(\rho_S\)。旁观偶源电流的源组件避开 \(S\) 即保证切换成功。已有实际源命中界给出
+
+\[
+\rho_{\Lambda_n}\le C_\kappa n^2
+\binom{k-1}{2}(m-n)^{-\kappa}.
+\]
+
+再使用共同外部权重 \(h_W=1/\max(1,\widehat K_W)\)，恢复原 \(Q_x\) 的完整局部颜色，误差至多为 \(e_x(W)+k\rho_S\)，其中
+\(e_x(W)=E_{Q_x}[M_W^x/\widehat K_W]\)。在每个分支中固定整份独立旁观电流后，\(h_W(n_1+n_2)\) 只依赖第一色的外部；Panis 的单电流内外混合因此合法适用。
+
+记 \(\mathfrak c_n(R)\) 为 \(\mu_{xp}\) 的固定内窗事件与 \(\mathbb E\setminus E(\Lambda_R)\) 外部事件的最大协方差，\(\eta_n(m)\) 为其局部法则距 Panis 的 \(\mu_{x\infty}\) 的最大 TV。原文 Theorem 2.4、(2.8)–(2.9) 和 Theorem 3.1 给出固定 \(n\) 时二者趋零。对 \(x\in\Lambda_n\)、奇数 \(|P|=k\)、\(P\cap\Lambda_m=\varnothing\)、\(n+1\le R<m\)，证明
+
+\[
+\boxed{
+\begin{aligned}
+&\operatorname{TV}\!\left(
+\mu_{\{x\}\cup P}|_{E(\Lambda_n)},\,
+\mu_{x\infty}|_{E(\Lambda_n)}
+\right)\\
+&\le C_\kappa R^2\binom{k}{2}(m-R)^{-\kappa}
++C_\kappa k n^2\binom{k-1}{2}(m-n)^{-\kappa}
++k\mathfrak c_n(R)+\eta_n(m),
+\qquad 0<\kappa<1/3.
+\end{aligned}
+}
+\tag{LC2}
+\]
+
+取 \(R=\lfloor m^{\kappa/4}\rfloor\) 后右侧趋零，对所有端点方向、直径和相互距离一致。IIC 边缘误差 \(\eta_n\) 没有再乘一个 \(k\)。旁观多源法则始终保留，未被错误送入 Panis 的两源假设；没有使用三维 IIC 一端性。固定有限源先作自由盒穷尽，利用其标记总流组件有限性通过 (LC1)，再令端点逃逸。
+
+### 局部奇观测量与相互远离的微观奇簇
+
+对固定局部奇集合 \(A\)，选有限边集 \(H\) 满足 \(\partial H=A\triangle\{x\}\)。完整奇偶分区求和给出
+
+\[
+\frac{g_{A\cup P}}{g_{\{x\}\cup P}}
+=E_{\mu_{\{x\}\cup P}}\Psi_H,
+\qquad
+\Psi_H(n)=\prod_{e\in H}
+(\tanh J_e)^{1-2(n(e)\bmod2)}.
+\tag{LC3}
+\]
+
+该正局部函数上下有界，常数只依赖固定 \(H\)。由 (LC2) 得
+\(g_{A\cup P}/g_{\{x\}\cup P}\to\ell(A)=E_{\mu_{x\infty}}\Psi_H>0\)。
+\(\ell\) 与路径选择和固定基根无关，且是此前[局部奇场投影](../work/fixed-odd-derivative-matching.md)已使用的一远源系数。新增的是任意固定奇数远源的一致响应与其直接源色证明。
+
+有限 Walsh 展开给每个固定局部奇观测量 \(F\)
+
+\[
+\boxed{
+\frac{\langle F\sigma_P\rangle}{g_{\{x\}\cup P}}
+\longrightarrow\ell(F),\qquad
+\ell(\sigma_z)=1,
+\qquad
+0<g_{A\triangle\{z\}}\le\ell(A)
+\le\sum_{a\in A}g_{A\setminus\{a\}}\le|A|.
+}
+\tag{LC4}
+\]
+
+它继承平移与立方格对称。逐个替换相互远离的固定微观奇簇，并对有限 Walsh 项相加，还得到
+
+\[
+\boxed{
+\frac{\left\langle\prod_{j=1}^{2s}\tau_{z_j}F_j\right\rangle}
+{g_{\{z_1,\ldots,z_{2s}\}}}
+\longrightarrow\prod_{j=1}^{2s}\ell(F_j).
+}
+\tag{LC5}
+\]
+
+各个 \(F_j\) 的支撑形状固定，中心彼此距离趋无穷。式 (LC5) 允许某个 \(\ell(F_j)=0\)，没有除以该系数。它是微观簇的归一化格点相关公式。
+
+该泛函在扩大的局部自旋空间上没有统一范数界。有限盒的边界条件磁化 \(M_R^{\rm bdry}=\langle\sigma_0\rangle_{\Lambda_R}^{\tau}\) 满足 DLR 给出的 \(\ell(M_R^{\rm bdry})=1\)，而边界单调性给出
+\(\|M_R^{\rm bdry}\|_\infty\le m_{\Lambda_R}^+(0)\to0\)。因此
+
+\[
+\|\ell\|_{\mathrm{odd}(\partial_{\rm out}\Lambda_R),\infty\to\mathbb R}
+\ge [m_{\Lambda_R}^+(0)]^{-1}\longrightarrow\infty.
+\tag{LC6}
+\]
+
+故它不能延伸成有限有符号自旋测度或概率态。稿中另保留六邻居的已知条件自旋展开及 \(8+12+6\) 个立方对称轨道对 \(\ell\) 的精确约束；接触残项与重叠自旋的乘积仍有严格正期望。完整[独立审读](../work/review-local-odd-cluster-source-channel.md)核对所有子测度、系数和 DLR 推论。局部源色趋于 IIC 的零阶结论并不控制
+\(a^{-1}(E_{\mu_{\{x\}\cup P_a}}\Psi_e-1)\)，也没有构造共形主算符。
+
+## 最新实际定理：二次环带源比较
+
+[二次修正证明](../work/quadratic-annular-source-comparison.md)直接改进实际两源电流的外部比较。在 \(m\ge6n\)、\(M\ge2m\)、\(N\ge6M\) 下，从 \(m\) 到 \(M/2\) 选 \(L\) 个充分分离的正则尺度，并对近根 \(x,x'\in\Lambda_n\) 使用相同远源 \(p\notin\Lambda_N\) 及相同许可端点集合。记
+
+\[
+g_*(M)=\min_{a\ne b\in\Lambda_M}G_{ab}>0,\qquad
+\rho_M(N)=\max_{a\ne b\in\Lambda_M}
+\mu_{ab}(C_a\not\subset\Lambda_N).
+\]
+
+对包含全部穿界边的 \(\mathcal E_N=\mathbb E\setminus E(\Lambda_N)\)，证明
+
+\[
+\boxed{
+\operatorname{TV}(\mu_{xp}|_{\mathcal E_N},\mu_{x'p}|_{\mathcal E_N})
+\le C\left[
+\frac{|x-x'|}{m}+\frac1L+\frac{\rho_M(N)}{g_*(M)}
+\right].
+}
+\tag{QA1}
+\]
+
+证明先固定被保留的 \(zp\) 色，比较另一色 \(\mu_{xz}\) 与 \(\mu_0\) 对 \(z'\) 的连接增益。对任意 \(0\le F(m)\le1\) 有
+
+\[
+0\le J(F)\le J(1)
+\le\frac{G_{xz'}G_{zz'}}{G_{xz}}-G_{zz'}^2.
+\tag{QA2}
+\]
+
+无 \(F\) 的界已有 ADC (A.13)。本稿的条件记录证明还保留任意第一色观测量，并完整计入“真空组件含 \(x\) 而避 \(z\)”的贡献。随后作两次带标签切换，每次翻转全部观察外边的流线，使原第一色外部事件准确转为新第二色事件。有序双插入的主项为
+\(G_{xz}G_{zz'}G_{z'p}\mu_{z'p}(F)/G_{xp}\)，正增益、同尺度项及两份外部余项全部保留。第一份余项求和产生
+\(B_x=\max_k|\mathcal A_k|/A_x(k)\le C/g_*(M)\)，故不能丢掉 (QA1) 的前因子。
+
+对均值为一的环平均 \(U\)，使用
+
+\[
+V=2U-U^2,\qquad
+\mu_{xp}(F)-Q_x[VF]=Q_x[(U-1)^2F].
+\tag{QA3}
+\]
+
+已证方差为 \(C/L\)，正增益按选中尺度的次序用 P4 几何求和，同尺度二阶矩单独支付 \(C/L\)。有序链总质量 \(c_x=1+O(1/L)\)。两根的原始链权重比含共同因子 \(G_{x'p}/G_{xp}\)，除以各自 \(c_x\) 后该因子严格消去；无需另假定其接近一。\(V\) 可取负值，论证只使用其有符号恒等式。
+
+固定所有端点和环带后，在有限自由盒中保留各盒自己的源分区；先把不等式化为有限数量的自旋相关系数、单电流 cylinder 期望及固定窗逃逸概率，再作无限体积极限。这避免了全局无限流线切换。完整[根审读](../work/review-quadratic-annular-source-comparison.md)保留所有常数预算、许可扇区的显式 MMS 核查及协作披露。
+
+外部项满足
+
+\[
+\rho_M(N)\le
+\frac{\phi_{\beta_c}(\Lambda_M\leftrightarrow\Lambda_N^c)}{g_*(M)},
+\tag{QA4}
+\]
+
+固定 \(M\) 时趋零；这使用条件 FK 对单电流的支配。若以 (QA4) 替代 (QA1) 中的电流尾，总分母是 \(g_*(M)^2\)。当 \(M/2\ge m^\gamma\)、\(\gamma>2\) 时，正则尺度定理可取 \(L\ge c_\gamma\log(M/m)\)。改善的是中间环带项的 \(1/L\)，外部尾仍无随 \(M,N\) 同时增长的显式速率。因此本批尚未获得网格一阶源响应、stress/trace 恢复或 O1–O5。
+
+## 此前实际定理：任意固定奇数源的外部总电流运输
 
 [完整证明](../work/odd-source-total-current-mixing.md)先在有限零场铁磁图上给出测度恒等式，再通过固定标记的自由盒穷尽应用于实际 \(\mathbb Z^3\) 临界自由态。令 \(P\) 为 \(k\) 枚不同的端点，其中 \(k\) 为奇数，\(x\notin P\)，并写
 
