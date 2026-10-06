@@ -1,8 +1,244 @@
 # 当前状态
 
-更新：2026-10-06，续批。**原始联合问题尚未解决。** 完整题面见 [input/problem.md](../input/problem.md)。已完成的主线包括任意固定 \(0<\kappa<1/3\) 的统一桥界与相对一步界、实际向量接触白噪声、Boolean Ward 交换、任意已有切线的矩与归一化预算、完整根簇比较，以及精确源运输和任意非负场的乘积响应。确定窗口已证明实际临界增广误差对固定奇数枚远端点一致趋零，另给完整偶源外部测度比较和真空颜色响应。本批精确排除根重数／连接协方差的一般非负性，并把反例转移到均匀有限诱导立方区域和彼此远离的端点。反射路线保留完整折叠域源权重。完整临界体态的单个有源协方差、完整多桥反射和特殊共形方向的抵消仍未得到所需控制。
+更新：2026-10-06，续批。**原始联合问题尚未解决。** 完整题面见 [input/problem.md](../input/problem.md)。本批通过正混合与逆重数加权，证明指定实际临界体态中任意固定奇数远源的外部总电流混合、相对多点根平移和完整标记连通划分稳定。结合此前窗口定理，每个方向的归一化根协方差都定性趋零。证明仍含无显式速率的两源混合模，未获得共形方向的一阶抵消。
 
-## 本批符号结论：一般根协方差可以为负
+同批完整核清两项有限图障碍：增广误差单独不支持任何消失模；即使再使所有端点的两点比值精确为一，仍需真实的外部法则输入。反射路线另保留原生源电流的完整折叠权重，证明其在完整均匀立方盒上可按面积指数增长。完整多桥反射补偿、固定纯幂全标度极限和原题其余联合要求继续未解。既有统一桥界、向量接触白噪声、Boolean Ward 交换、切线矩预算、精确源运输和正场乘积响应均保留。
+
+## 本批实际定理：任意固定奇数源的外部总电流运输
+
+[完整证明](../work/odd-source-total-current-mixing.md)先在有限零场铁磁图上给出测度恒等式，再通过固定标记的自由盒穷尽应用于实际 \(\mathbb Z^3\) 临界自由态。令 \(P\) 为 \(k\) 枚不同的端点，其中 \(k\) 为奇数，\(x\notin P\)，并写
+
+\[
+f_x=g_{\{x\}\cup P},\qquad
+\nu_x=\mathcal L(n_0+n_{\{x\}\cup P}),\qquad
+K_x=|P\cap C_x|,\quad \Omega_x=E_{\nu_x}K_x,
+\]
+
+\[
+h_p=g_{P\setminus\{p\}},\qquad
+S_x=\sum_{p\in P}G_{xp}h_p,\qquad
+a_{x,p}=\frac{G_{xp}h_p}{S_x}.
+\]
+
+每个 \(p\) 的两份电流独立取源 \(\{x,p\}\) 与 \(P\setminus\{p\}\)。其总流混合满足
+
+\[
+\boxed{
+\lambda_x=\sum_pa_{x,p}\mathcal L(n_{xp}+n_{P\setminus\{p\}}),
+\qquad
+S_x=f_x\Omega_x,\qquad
+\frac{d\lambda_x}{d\nu_x}=\frac{K_x}{\Omega_x}.
+}
+\tag{OM1}
+\]
+
+每个 switching 事件恰为 \(x\leftrightarrow p\)；源分区归一化给出
+\(G_{xp}h_p E_{\gamma_{x,p}}F=f_xE_{\nu_x}[F\mathbf1_{\{x\leftrightarrow p\}}]\)，相加即得 (OM1)。混合法则与原法则之间的重数因子没有被省略。
+
+### 共同外部权重精确恢复原测度
+
+取 \(W\supset\{u,v\}\)、\(W\cap P=\varnothing\)，外部保留所有不完全位于 \(W\) 内的边。已有确定读数满足 \(\widehat K_W=K_x+M_W^x\)。令
+
+\[
+h_W=\frac1{\max(1,\widehat K_W)},\qquad
+e_x=E_{\nu_x}\frac{M_W^x}{\widehat K_W}.
+\]
+
+则在完整外部 sigma 代数上有正测度恒等式
+
+\[
+\Omega_x h_W\lambda_x^{\mathrm{ext}}
+=\nu_x^{\mathrm{ext}}-\zeta_x,\qquad
+\zeta_x(F)=E_{\nu_x}\!\left[
+\frac{M_W^x}{\widehat K_W}\mathbf1_F\right]\ge0.
+\tag{OM2}
+\]
+
+其中 \(\zeta_x(1)=e_x\le\nu_x(M_W^x>0)\)。归一化后的 \(h_W\lambda_x^{\mathrm{ext}}\) 与原 \(\nu_x^{\mathrm{ext}}\) 的总变差至多为 \(e_x\)，没有额外的小分母。共同权重 \(h_W\in[1/k,1]\) 的归一化映射对 TV 的 Lipschitz 常数至多为 \(k\)。
+
+记
+
+\[
+\epsilon_p(W)=
+\operatorname{TV}(\mu_{up}|_{\mathrm{ext}(W)},
+\mu_{vp}|_{\mathrm{ext}(W)}),\qquad
+D_W=\operatorname{TV}(a_u,a_v)+\sum_pa_{u,p}\epsilon_p(W).
+\]
+
+有限图上因此证明
+
+\[
+\boxed{
+\begin{aligned}
+\operatorname{TV}(\nu_u^{\mathrm{ext}},\nu_v^{\mathrm{ext}})
+&\le e_u+e_v+kD_W,\\
+|\Omega_u-\Omega_v|
+&\le k(k-1)D_W+k(e_u+e_v).
+\end{aligned}}
+\tag{OM3}
+\]
+
+第二行直接由
+\(\lambda_x^{\mathrm{ext}}(h_W)=(1-e_x)/\Omega_x\) 得到，不再支付一遍非根重数误差。每个分支中的任意偶源电流 \(\mu_{P\setminus\{p\}}\) 只作共同独立随机化；两源混合定理的源位置条件仅施加于 \(\mu_{up}\) 与 \(\mu_{vp}\)。
+
+### 指定临界体态中的一致模
+
+固定近根盒 \(\Lambda_n\)。以 \(\mathfrak m_n(R)\) 表示 \(x,x'\in\Lambda_n\)、\(p\notin\Lambda_R\) 时，\(\mu_{xp}\) 与 \(\mu_{x'p}\) 在 \(E\setminus E(\Lambda_R)\) 上总变差的上确界。Panis 的三维 Theorem 2.4、(2.10) 给出 \(\mathfrak m_n(R)\downarrow0\)。其原文外部要求“两端均在 \(\Lambda_N\) 外”，本证明取 \(R\ge N+1\) 精确覆盖全部穿界边。它是实际无限体积定理，未被用作有限盒的一致估计。
+
+对固定奇数 \(k\)、\(0<\kappa<1/3\)、\(u,v\in\Lambda_n\)、\(|P|=k\)、\(P\cap\Lambda_m=\varnothing\)，已有两点比值界和非根命中界给出
+
+\[
+\operatorname{TV}(a_u,a_v)\le C_{\kappa,n}m^{-\kappa},
+\qquad
+e_x\le C_\kappa R^2\binom{k}{2}(m-R)^{-\kappa}.
+\]
+
+合并 (OM3) 及 \(f_v/f_u=(S_v/S_u)(\Omega_u/\Omega_v)\)，得到
+
+\[
+\boxed{
+\begin{aligned}
+&\operatorname{TV}\!\left(
+\nu_u|_{\mathrm{ext}(\Lambda_R)},
+\nu_v|_{\mathrm{ext}(\Lambda_R)}
+\right)
++|\Omega_u-\Omega_v|
++\left|\frac{f_v}{f_u}-1\right|\\
+&\qquad\le C_{\kappa,k,n}
+\left[\mathfrak m_n(R)+m^{-\kappa}
++R^2(m-R)^{-\kappa}\right],
+\qquad n+1\le R<m.
+\end{aligned}}
+\tag{OM4}
+\]
+
+取 \(R=\lfloor m^{\kappa/4}\rfloor\)，右侧为
+\(C[\mathfrak m_n(R)+m^{-\kappa/2}]\to0\)。对远端点方向、直径和相互距离一致，未要求各点彼此分离到统一尺度。奇数重复插入列表可先按自旋平方等于一约去偶重数，再应用其有限个可能的奇数源数。
+
+将当前根表示为单个标号 \(\star\)，并记录 \(P\cup\{\star\}\) 的完整连通划分 \(\mathcal R_x\)。当 \(M_W^x=0\) 时，它等于删去窗口内部边后把 \(W\) 接成 \(\star\) 的共同外部划分。于是
+
+\[
+\operatorname{TV}\!\left(
+\mathcal L_{\nu_u}(N^{\mathrm{ext}},\mathcal R_u),
+\mathcal L_{\nu_v}(N^{\mathrm{ext}},\mathcal R_v)\right)
+\le2(\beta_u+\beta_v)+kD_W,\qquad
+\beta_x=\nu_x(M_W^x>0).
+\tag{OM5}
+\]
+
+这包含 \(K_x\) 的整分布和所有标记连接事件。它没有同时把 \(u,v\) 当作两个独立根标号，也未自动允许增加另一份电流改变连通图。
+
+此前的 \(\delta_u/q_u=\Omega_v-\Omega_u+\alpha_u\) 与窗口界进一步给出
+
+\[
+\left|\frac{\delta_u}{q_u}\right|
+\le C_{\kappa,k,n}
+\left[\mathfrak m_n(R)+m^{-\kappa}
++R^2(m-R)^{-\kappa}+b_R\right]\longrightarrow0.
+\tag{OM6}
+\]
+
+两个方向各自趋零；其有限距离处的符号没有由此确定。完整[独立审读](../work/review-odd-source-total-current-mixing.md)保留所有归一化、共同正权重证明和原始文献的公式核对。三端点的定性相关函数结果此前已知，本批补入任意固定奇数源和完整外部总电流测度。无显式速率的 \(\mathfrak m_n,b_R\) 仍阻止把这些零阶界直接除以网格尺度；原题的共形一阶响应及 O1–O5 继续未解。
+
+## 同批反例：两点标量匹配仍缺少外部法则
+
+[增广误差单独的障碍](../work/augmentation-only-modulus-obstruction.md)从完整五环源分区得到：即使两项非负增广误差同时趋零，归一化协方差也可趋于非零负常数。它排除了任意消失模，包含此前尚未排除的平方根型，并分别给出固定根参数的版本和共同耦合的诱导立方薄域版本。[独立审读](../work/review-augmentation-only-modulus-obstruction.md)核对两种源方向、全部奇偶扇区、增广因式、网络替换和远端点几何。
+
+进一步的[精确两点匹配反例](../work/two-point-and-augmentation-obstruction.md)取一个明确 \(K_{2,4}\) 核心，星形强边参数 \(r\in(0,1)\)、弱叶边参数 \(y\)，并选择另一条弱边参数
+
+\[
+x(y)=\frac{y(1+2r^2+r^2y^2)}
+{r[1+(2+r^2)y^2]}.
+\]
+
+完整自旋迹公式使三个端点都精确满足 \(G_{up}=G_{wp}\)。两端网络替换另同时固定 \(\tanh J_{uw}=t_0\) 与 \(G_{uw}=g_*>t_0\)。所有 \(y>0\) 足够小时耦合仍有限且为正；源分区为 \(c_xy+O(y^3)\)、\(c_x>0\)。进入根窗口的非根端点组件至少需要三个跨弱割整数单位，其完整未归一化权重为 \(O(y^3)\)，所以除以正确源分母后得到 \(\alpha_u,\alpha_w=O(y^2)\)。已有排根配对界独立给出同一阶数。
+
+尽管 \(G_{up}=G_{wp}\)、\(S_u=S_w\) 对每个参数严格成立，仍有
+
+\[
+\boxed{
+\Omega_u-\Omega_w\longrightarrow
+c(g_*,r)=
+\frac{6(1+2r^2)(1-r^2)(1-g_*^2)}
+{(1+2r^2+3g_*)[3+g_*(1+2r^2)]}>0,
+\qquad
+\frac{\delta_u}{q_u}\longrightarrow-c(g_*,r).
+}
+\tag{PM1}
+\]
+
+例如 \(g_*=r=1/2\) 时，\(\Omega_u\to9/4\)、\(\Omega_w\to9/5\)、\(\delta_u/q_u\to-9/20\)、\(\delta_u\to-9/32\)。悬挂路径可使端点图距离发散，完整归一化核心法则和所有这些量均不变。该精确匹配族采用非均匀有限图；没有主张其具有均匀诱导立方盒实现。
+
+线性信息遗漏的奇自旋方向可以直接展示：
+
+\[
+\phi=\sigma_v-\frac{r}{1+2r^2}
+(\sigma_a+\sigma_b+\sigma_c),\qquad
+\langle\phi\sigma_p\rangle_{\rm star}=0,
+\]
+
+\[
+\langle\phi\sigma_a\sigma_b\sigma_c\rangle_{\rm star}
+=-\frac{2r^3(1-r^2)}{1+2r^2}\ne0.
+\tag{PM2}
+\]
+
+这排除仅凭增广误差和任意上述两点比值误差的普遍消失模，没有否定 (OM4) 使用的真实空间混合。正向稿另给精确测度诊断：若窗口只经两个根与外部相接、\(\tau=G_{uw}(W)\in(0,1)\) 且两点匹配，则
+
+\[
+\operatorname{TV}(\mu_{up}^{\mathrm{ext}},
+\mu_{wp}^{\mathrm{ext}})=\frac{1-\tau}{1+\tau}.
+\tag{PM3}
+\]
+
+在固定根参数反例中，\(\tau\to g_*\)，该外部单电流误差保持严格正值。两个外部奇边界扇区的完整分区权重证明了 (PM3)；它不是加入真空电流后的总流等式。[完整独立审读](../work/review-two-point-and-augmentation-obstruction.md)另核对源通道概率、固定参数量词和有限图适用边界。
+
+## 同批反射结果：原生电流权重及其面积增长
+
+[三端点原生折叠法则](../work/folded-three-port-current-measures.md)保持 matching 边自由辅助点细分的全部分区常数。在细分后的有限反射图上，设 \(C\) 为避开镜面的正半边根记录，\(E_C=G\setminus C\)、\(D_C=G\setminus(C\cup\theta C)\)。折叠单流记录和普通双流记录之间的完整归一化为
+
+\[
+\boxed{
+\Xi_C=\frac{Z_0(G)Z_0(D_C)}
+{Z_0(E_C)Z_0(\theta E_C)}.
+}
+\tag{FC1}
+\]
+
+当全部源在 \(C\) 内时，前者的记录权重等于 \(\Xi_C\) 乘后者。若只含三端点之一，还须保留外部伴随源相关的删域比值；零源分区记录按未归一化身份处理。三端点的加权镜面差因而精确写为
+
+\[
+W=D(u;P)-D(\theta u;P)=L_1+L_2+M-T.
+\tag{FC2}
+\]
+
+\(L_1\) 是单端点记录的伴随两点删域损失，\(L_2\) 来自两端点记录，\(M\) 是三端点记录的正配对项，\(T\) 是三端点源流的负项；四者均非负。特别是 \(L_2\) 不能因源奇偶误判而丢弃。混合域 switching 把前三项统一写成一个不支持伴随源子流的正预算。尚待证明的完整镜面比较仍为 \(T\le L_1+L_2+M\)，该分解本身未提供符号。
+
+正文另证明 \(\Xi_C\ge1\)：两侧消去 \(C,\theta C\) 后的边界函数是非负系数的偶自旋多项式，对它们逐项使用 GKS。还有一个完整带标签双流身份
+
+\[
+\Xi_C^{-1}
+=\mathbb P^{0,G;\,0,D_C}(\mathcal E_C).
+\tag{FC3}
+\]
+
+\(\mathcal E_C\) 要求内部 \(D_C\) 的每个组件承受偶数枚来自 \(C\) 的边界通量；这正是支持相应源子流的条件。失败意味着相应跨两侧连接，连接的逆命题因偶通量可能失效。原生权重是兼容概率的倒数，其分母没有被省去。
+
+对原始均匀立方盒
+\(\Lambda_L=\{1-L,\ldots,L\}\times\{-L,\ldots,L\}^2\)、镜面 \(x_1=1/2\)，取 \(C_L\) 为完整正半边，保留细分后的精确归一化。有
+
+\[
+\boxed{\Xi_{C_L}\ge
+\bigl(1+\tanh^4J\bigr)^{L(2L+1)}.}
+\tag{FC4}
+\]
+
+证明先选 \(L(2L+1)\) 个互不相交的跨面四边形，逐一精确得到因子 \(1+\tanh^4J\)，其余跨面边归一化为一；然后成对恢复所有同侧边，用
+\(\partial_{J_e}\log\Xi=2(G_e^\Lambda-G_e^{\Lambda_+})\ge0\) 通过到完整均匀盒。全半边确有正权重连通电流记录。此结论对每个 \(J>0\) 成立，包括 \(J=\beta_c\)。
+
+因此逐记录的一致常数 \(\Xi_C\) 上界已经被完整盒反例排除，带权平均和一致可积性仍可作为不同问题研究。普通总流组件几乎处处有限，不能单独为随体积变化的无界 \(\Xi_C\) 提供支配收敛。[完整根审读](../work/review-folded-three-port-current-measures.md)保留不同域切换、分区常数、连通内部核和面积恢复的全部核查，并披露形成过程中的协作，未把它计作额外外部认证。
+
+## 此前符号结论：一般根协方差可以为负
 
 [根协方差札记](../work/rooted-multiplicity-covariance-sign.md)考察
 
@@ -49,7 +285,7 @@ Q_u(\mathcal C,I_u=1)=\frac{75}{2403},
 
 这些细长有限域只扩张为一个环和三条射线，未通过自由盒穷尽完整临界体态。添加缺失边会改变源律，且该协方差没有已证的边单调性。因此 (CS1)–(CS2) 排除一般有限图或均匀有限诱导区域的非负协方差引理，未决定实际无限临界体态中的符号。
 
-该体态中下节的 \(\delta_u/q_u+\delta_w/q_w=\alpha_u+\alpha_w=o(1)\) 仍然成立。它没有给出两项各自的负部分控制；适用的直接估计或非线性补偿机制继续作为研究目标。有限反例也没有否定已证的精确运输和增广非负性。
+该体态中下节的 \(\delta_u/q_u+\delta_w/q_w=\alpha_u+\alpha_w=o(1)\) 仍然成立。它本身不控制各项；本批 (OM6) 加入真实空间混合后已使每项分别定性趋零。显式速率与共形一阶估计继续作为研究目标。有限反例没有否定已证的精确运输、增广非负性或新增实际混合结论。
 
 [独立审读](../work/review-rooted-multiplicity-covariance-sign.md)完整核对正文、四扇区全计数、两组负有理数、正树例、串联连通核和诱导几何。作者只执行一次纯标量 Fraction 算式核算，独立审读逐式手核，没有图搜索、current 截断或重复枚举。原题 O1–O5 继续保持未解。
 
@@ -125,7 +361,7 @@ Z_{B\triangle T}(W)Z_0(W)\ge Z_B(W)Z_T(W)
 
 该证明保留外部配置产生的正负混合场。2510.23423v2 §3.3 Lemma 3.3 已有相关的局部 wired/free 差由边界磁化平方控制的机制，正文保留归属并核对其完整证明。其三维一臂幂上界缺口没有被转述为 \(b_R\) 所有可能估计途径的否定。
 
-### 真空颜色闭合，有源颜色仍需控制
+### 真空颜色响应与原有双向恒等式
 
 相邻边 \(e=uw\subset E(W)\)、\(t=\tanh J_e>0\) 时，真空颜色奇偶分数 \(\Psi_e^0=t^{1-2(n_0(e)\bmod2)}\) 的均值为 \(g\)。精确倾斜和同边反奇偶重采样给出有序法则 \((uw,A_w)\)。对于有界的**外部总电流函数** \(F\)，交换颜色后仍保留函数值，因此
 
@@ -156,7 +392,7 @@ Z_{B\triangle T}(W)Z_0(W)\ge Z_B(W)Z_T(W)
 \tag{WM6}
 \]
 
-这里控制的是不同源法则下两项之和，尚未得到每项的符号。奇数源平移的混合域系数为 \(G_{uw}(W)f_w/f_u\)，两个方向系数之积趋向固定的 \(g^2<1\)；(WM3) 本身未消去这一归一化障碍。原题所需的一般源平移模和共形方向一阶抵消继续保留。
+这里控制的是不同源法则下两项之和，未给出每项的有限距离符号。奇数源平移的混合域系数为 \(G_{uw}(W)f_w/f_u\)，两个方向系数之积趋向固定的 \(g^2<1\)；(WM3) 本身未消去这一归一化障碍。新增 (OM1)–(OM6) 通过不同的正混合与共同逆重数权重，得到任意固定奇数源的实际定性运输和每项协方差趋零；显式速率与共形方向一阶抵消仍未解决。
 
 ## 同批反射进展：完整折叠源权重与负记录定位
 
@@ -452,7 +688,7 @@ E M_W^{x,P}\le
 }
 \tag{S3}
 \]
-分母 \(r\ge G_{uv}>0\)，与远源距离无关。最后两项均已有 (S1) 的界。尚未控制的是第一项在有一枚近源、任意奇数枚远源的真实法则下的协方差；外部可测性并不让这个协方差自动消失。完整证明见 [source-multiplicity-response.md](../work/source-multiplicity-response.md)，权重、无限体积通过和完整计数重放见[交叉复核](../work/review-source-multiplicity-response.md)。
+分母 \(G_{uv}\le r\le G_{uv}^{-1}\)，与远源距离无关。最后两项均已有 (S1) 的界。本批 (OM4) 控制了任意固定奇数枚远源的 \(\Omega_v-\Omega_u\)，结合 (S3) 也使第一项的源色协方差定性趋零；所用的额外输入是实际临界两源电流的外部空间混合。该协方差尚缺显式衰减率及共形一阶控制。完整恒等式证明见 [source-multiplicity-response.md](../work/source-multiplicity-response.md)，权重、无限体积通过和完整计数重放见[交叉复核](../work/review-source-multiplicity-response.md)。
 
 本次还完成 [80c8e183d047 固定端点批的只读审查](../input/concurrent-refresh-80c8e183d047.md)。两定向访问项与源分母通过核对；其固定宏观分离下界在明确两侧幂包络 \(G(x)\asymp |x|^{-p}\) 下仍为 \(N^{1-p}\)，可随尺度消失。原始 native 路径能否以固定正概率承载相关能量 \(O(N^{-p})\) 的质量分布，仍是另一个具体未解输入。审查没有把幂包络或该路径性质并入实际模型的无条件结论。
 
@@ -903,7 +1139,7 @@ f_x=g_{\{x\}\cup P},\qquad
 D_x=\sum_{p\in P}G(x-p)g_{P\setminus\{p\}}-f_x
 =f_x(\Omega_x-1).
 \]
-三个边界源时 \(D_x=-U_4(x,P)\)。此前的退火比较已使固定局部源移动的这一三源比值具有定性零阶连续性，本次没有推翻或重做该结果；缺失的是仅凭两点幂界不能提供的定量源模量和共形方向带符号抵消。
+三个边界源时 \(D_x=-U_4(x,P)\)。此前的退火比较已使固定局部源移动的这一三源比值具有定性零阶连续性；本批 (OM4) 借助实际临界外部空间混合，把源比值和完整外部总电流法则的定性连续性扩展至任意固定奇数枚端点。尚缺显式定量源模量和共形方向的带符号一阶抵消。
 见[完整推导与反例](../work/odd-port-ratio-obstruction.md)及
 [独立复核](../work/review-odd-port-ratio-obstruction.md)。
 
