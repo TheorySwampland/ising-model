@@ -23,10 +23,20 @@ Two inherited route restrictions matter immediately: the [fixed-dilation boundar
 
 ## Completed investigation
 
+The [plane-information theorem](../msg/boundary-information.md), with [independent review](../msg/boundary-information-review.md), proves a restriction on the boundary-posterior route. Under `G(x) <= C(1+|x|)^(-2 Delta)`, a fixed bulk test separated from the plane and any finite diagonal Gaussian plane record satisfy
+
+\[
+\mathbb E\bigl[\mathbb E(U_a\mid Y_a)^2\bigr]
+\le C_f a^{2\Delta-1}\sqrt{B_a},
+\qquad B_a=\|A_aG A_a\|_{\mathrm{HS}}^2.
+\]
+
+Thus bounded `B_a` captures vanishing bulk information when `Delta > 1/2`. Retaining a positive amount requires `B_a` at least of order `a^(2-4 Delta)` and forces divergent likelihood entropy relative to standard white noise. The target's full covariance convergence would supply the power envelope. This does not rule out covariance-matched references or a source-specific posterior theorem; the separate uniform boundary-saturation estimate is still missing.
+
 The [axial spectral reduction](../msg/scale-conformal.md), with [independent review](../msg/conformal-audit.md), reduces the complete pure-power covariance requirement to one native asymptotic: `G(n e_1) ~ A n^(-p)`, where `p = 2 Delta_sigma` and `c = A^(-1/2)`. Its converse imports the pinned inherited radiality theorem; the new review does not recertify that theorem. Equivalently, the axial transfer spectral mass must satisfy `M(s) ~ A s^p / Gamma(p+1)`. The actual spectral bounds and bubble divergence remain much weaker. The Duminil-Copin–Panis lower inequality has growing slack for `1 < p < 3/2`, so it cannot be treated as an equation fixing the exponent. No required asymptotic or full-law uniqueness has been proved.
 
 The [primary-source update](../msg/source-frontier.md) found no route-changing theorem among the inspected papers. Its useful scope checks include the still-open polynomial three-dimensional one-arm upper bound and the strict supercritical hypothesis of a recent macroscopic-cluster theorem. Search coverage is explicitly bounded and is not evidence that no proof exists elsewhere. Imported bibliographic records should use the correct name Romain Panis.
 
 ## Current investigation
 
-The plane-information estimate has completed independent review and is being integrated. Native current allocation and covariance-matched observation methods are receiving focused follow-up. [Coordination](../msg/research-direction.md) records the concrete questions. The original obligations above remain open.
+Native current allocation and covariance-matched observation methods are receiving focused follow-up. [Coordination](../msg/research-direction.md) records the concrete questions. The original obligations above remain open.
