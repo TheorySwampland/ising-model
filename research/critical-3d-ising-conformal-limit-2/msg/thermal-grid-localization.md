@@ -243,3 +243,5 @@ In particular, (10) bounds only the first term in
  \tag{21}
 \]
 The variance of the grid conditional mean may remain nonzero. Thus the result proves neither vanishing of a bare-energy limit nor positive response of a macroscopic spin smear, and does not exclude the Gaussian branch. Its new conclusion is the parameter-independent reconstruction of the complete thermal experiment, with an explicit finite observation count and total-variation error.
+
+The subsequent [noisy bulk-record theorem](thermal-noisy-record.md), with [independent review](thermal-noisy-record-review.md), makes this distinction sharper on the hypothetical Gaussian branch. At every fixed natural strength, the entire bounded-region Gaussian record asymptotically loses all conditional polynomial information about each finite bare-energy vector, with conditional Wasserstein convergence to its marginal law. If a positive energy variance survives, that record cannot recover the energy in \(L^2\), while the present raw grid can. The noisy-record theorem provides no uniformity as strength diverges and does not make the energy variance vanish.
