@@ -1,0 +1,86 @@
+{
+  "unit": "Ising 3.3.1",
+  "research_date": "2026-10-06",
+  "baseline": "21bffd256553e5c1d07b0ba5a71c80418b238a84",
+  "original_obligations": [
+    "O3"
+  ],
+  "claim": "For every fixed nonzero nonnegative smooth compact source in the actual critical free nearest-neighbor Z^3 state, delta_N >= c_f N G(N e_1)/(1+2 sum_{j=1}^N G(j e_1)) at every sufficiently large integer N. Additional two-sided power 1<p<3/2 gives delta_N >= c N^(1-p). Neither bound is asserted uniformly positive.",
+  "finite_inputs": [
+    {
+      "id": "NA_UPPER",
+      "repository": "ACACIA0047/ising-model",
+      "path": "research/critical-3d-ising-conformal-limit-2/msg/native-augmented-collision.md",
+      "commit": "21bffd256553e5c1d07b0ba5a71c80418b238a84",
+      "blob_sha": "2054dd3117b45bc616415c53e01df5fb7f92c416",
+      "location": "Finite physical law through equations (7)-(10), before the critical passage",
+      "used": "Only theta_native_augmented <= 2 delta - delta^2. Its full relevant finite proof is read and rederived in Section 2 of the new note, retaining source normalizers and even crossing counts.",
+      "excluded": "No two-augmented upper comparison; no imported critical passage; the later boundary exponent is comparison context only."
+    },
+    {
+      "id": "ADC_VISITS",
+      "authors": [
+        "Michael Aizenman",
+        "Hugo Duminil-Copin"
+      ],
+      "title": "Marginal triviality of the scaling limits of critical 4D Ising and phi4 models",
+      "arxiv": "1912.07973v4",
+      "url": "https://arxiv.org/html/1912.07973v4",
+      "location": "Appendix A.2, Proposition A.3, (A.10)-(A.13); finite proof preceding free exhaustion",
+      "used": "One- and two-visit bounds for same-domain sourced plus sourceless currents, source-averaged with original v coefficients; four-point physical switching.",
+      "excluded": "The text explicitly does not extend the chain proof to k>2. No such extension, dimension-four limiting theorem, or quantitative higher-moment formula (6.44) is used."
+    }
+  ],
+  "lattice_inputs": [
+    {
+      "id": "ADC_MMS",
+      "arxiv": "1912.07973v4",
+      "url": "https://arxiv.org/html/1912.07973v4",
+      "location": "Proposition 5.1, equation (5.3)",
+      "used": "Infinite-lattice axial monotonicity and g(|x|_1)<=G(x)<=g(|x|_infinity). Finite outer free graphs are only upper bounded by the infinite graph via GKS."
+    },
+    {
+      "id": "ADC_SLIDING_IR",
+      "arxiv": "1912.07973v4",
+      "url": "https://arxiv.org/html/1912.07973v4",
+      "location": "Theorem 5.6, (5.24)",
+      "used": "chi_R <= K(R/r)^2 chi_r for d>2 and beta<=beta_c. The fixed 1/beta_c factor is absorbed in K. This supplies all-scale fixed-ratio susceptibility comparisons, not an exact monotonicity."
+    },
+    {
+      "id": "FREE_STATE",
+      "used": "Ordinary finite-spin convergence of genuine free outer boxes at fixed finite source. The new critical passage involves only finite source moments and a finite minimum of source potentials. No random-domain Gibbs uniqueness or new infinite-current law is required."
+    }
+  ],
+  "credited_prior_mechanisms": [
+    {
+      "path": "work/source-cluster-capacity-and-deletion.md",
+      "blob_sha": "352e82e9320a7703b3acf8b8b0e52db1357a9dcc",
+      "used": "Credit for prior augmented occupation/energy method; not a capacity-to-deletion theorem."
+    },
+    {
+      "path": "work/magnetic-saturation-mesoscopic-defect.md",
+      "used": "Section 4 cross-pair collision removal, rederived in (19) of the new proof."
+    }
+  ],
+  "verification": {
+    "kind": "written proof, self-review and independent exact finite oracles; not independent-agent or formal certification",
+    "command": "uv run --offline python checks/check_native_path_capacity.py --output output/native-path-capacity-checks.json",
+    "two_reports_identical": true,
+    "base_checker": "checks/check_defect_controlled_hole_neutrality.py",
+    "base_checker_sha256": "44a765d846599cca5ad663df4f6f37945be4004c7eb6a2b0f4c494638cd32dc6",
+    "checker_sha256": "105bd0bf8293546f080607463983249c57a84d3e0f6b793bc0df4e4828ec6375",
+    "proof_sha256": "13b139df310fdd14ac16bc61180e5c580dab723189823bc803a2579b1a199d1c",
+    "review_sha256": "04a969f39a8c4fe6dd2f1c7d027c93f8322e3d93d8b6a972cb4488ea64501093"
+  },
+  "scope_guards": [
+    "The original smooth source is not changed or conditioned on separated marks.",
+    "The native path supplies a coordinate transversal, not path-index distance.",
+    "All energy diagonals and repeated source labels remain.",
+    "The p>1 axial summability assumption is only in the conditional power consequence.",
+    "The unconditional result is a lower relation, not a nonvanishing limit.",
+    "Near p=3/2 the previous peer boundary bound may be stronger.",
+    "No normalization, full-sequence spin limit, or conformal covariance is proved.",
+    "All other units are read-only and equal-status.",
+    "The complete-checkout consistency checker is not represented as run."
+  ]
+}
