@@ -2,7 +2,68 @@
 
 从 [ENTRY.md](ENTRY.md) 开始；确切联合命题见 [input/problem.md](input/problem.md)，已证结果与原题缺口见 [output/status.md](output/status.md)。本 unit 独立研究实际临界最近邻模型，其他 unit 地位平等、只读。原始问题尚未解决。
 
-## 本续批：单个远源在增长窗口内的定量 IIC 极限
+## 本续批：更多正则环带与更大的两源观察窗口
+
+[正则环带加强](work/regular-annuli-susceptibility-upgrade.md)重新使用原始 unit 已证、且已由本 unit 完整复核的全尺度磁化率下界 \(\chi_R\ge cR^{4/3}\)。在实际三维临界最近邻自由态中，对每个固定 \(\gamma>3/2\)，只要 \(M\ge r^\gamma\) 且 \(r\) 足够大，就有至少 \(c_\gamma\log(M/r)\) 个完整正则二进尺度环带位于 \([r,M/2]\)，并可保留任意预定的固定比例间隔。
+
+证明保留起止尺度的固定损失，从总磁化率增长真正数出正比例的好块；再以轴向比较、两点正二次谱和明确的对角反射核齐较宽环带上的 P1–P4。代入前批完整电流法则比较，得到
+
+\[
+\boxed{
+\sup_{\substack{1\le n\le\lfloor N^\delta\rfloor\\
+x\in\Lambda_n,\ p\notin\Lambda_N}}
+\operatorname{TV}\!\left(
+\mu_{xp}|_{E(\Lambda_n)},\mu_{x\infty}|_{E(\Lambda_n)}
+\right)
+\le C_\delta(\log N)^{-1/2},
+\qquad 0<\delta<1/9.}
+\]
+
+这里是每个充分大 \(N\) 上、对所有远端点一致的完整内部整数计数律。窗口指数的充分范围由前批的 \(1/12\) 提高到 \(1/9\)，对数速率及单端口 \(\chi^2\) 的 \(\zeta<1/74\) 范围保持原值。[完整根审读](work/review-regular-annuli-susceptibility-upgrade.md)核对实际临界态、全尺度输入、真实计数、任意坐标方向和全部参数量词。磁化率下界保留原始 unit 的归属；端点与近临界一致性未被纳入新定理。
+
+## 同批：一般奇数远源的环带平均亏损
+
+[奇数源环带插入](work/odd-source-annular-deficit.md)直接从源色法则 \(\mu_{\{u\}\cup P}\) 出发，其中 \(P\) 为固定大小 \(|P|=k\) 的奇数远源集。它保留原始两色的完整内部计数与全图总计数，以共同子测度连接到一组 \(\mu_{uz}\) 两源局部分支。该局部边际路径给出新的明确预算。
+
+令 \(f_x=\langle\sigma_x\sigma_P\rangle\)，在 \(L\) 个完整正则环带 \(\mathcal A_j\) 上定义
+
+\[
+\overline f_j=
+\frac{\sum_{z\in\mathcal A_j}G_{uz}f_z}
+{\sum_{z\in\mathcal A_j}G_{uz}},\qquad
+d_j=\frac{f_u}{\overline f_j},\qquad
+\mathcal D_P=
+\frac{2}{L^2}\sum_{j=1}^{L-1}(L-j)(d_j-1)_+.
+\]
+
+在正文指定的 \(n\ll r\le R_j\le M/2\ll N\)、\(0<\kappa<1/3\) 与小误差条件下，
+
+\[
+\boxed{
+\begin{aligned}
+&\operatorname{TV}\!\left(
+\mu_{\{u\}\cup P}|_{E(\Lambda_n)},
+\mu_{u\infty}|_{E(\Lambda_n)}
+\right)\\
+&\quad\le
+C_{k,\kappa}\left[
+L^{-1/2}+\sqrt{\mathcal D_P}
++\frac{M^{5/6}N^{-\kappa/2}}{L}
++\frac{n^2}{r}+n^2N^{-\kappa}
+\right]
++\eta_1(n,\lfloor r/2\rfloor).
+\end{aligned}}
+\]
+
+最后一项是相同根的已证两源局部误差；使用它的速率时仍须满足自身的窗口条件。混合权重可继续依赖 \(P\)，每个分支与同一 IIC 的比较通过 TV 凸性合并。
+
+三臂树上的精确计算表明，直接把两源两击不等式中的远腿替换为多点相关会漏掉带其他远源的连通分量。修正证明保留该分量的完整源分母，再按两种方向选择较小误差。正则性与旧磁化率下界给 \(G(0,R_je_1)\ge cR_j^{-5/3}\)，所有尺度的额外方差成本因此至多 \(CM^{5/3}N^{-\kappa}/L^2\)。[完整独立审读](work/review-odd-source-annular-deficit.md)核对有限分区、颜色、同尺度及重复标记、求和和自由极限。
+
+**\(\mathcal D_P\) 尚未被证明在显式增长尺度上趋零。** 上式是包含实际亏损值的无条件预算，一般奇数源的定量增长窗结论仍未取得；联合内外混合与除以网格后的有符号共形抵消也继续未解。
+
+本批另[只读复核了 3.3.2 的方差密度包络](input/concurrent-refresh-9996-variance-density.md)，保留其完整读取范围、来源和独立重算。该结果约束低方差尺度出现的频率；本批环带加强使用的是更早的全尺度磁化率输入。原始 O1–O5 继续未解。
+
+## 此前续批：单个远源在增长窗口内的定量 IIC 极限
 
 [增长窗内的两源 IIC 比较](work/growing-window-pair-source-iic.md)在实际三维临界最近邻自由态中证明：对每个固定 \(0<\delta<1/12\)，
 
@@ -30,7 +91,7 @@
 
 [完整独立审读](work/review-growing-window-pair-source-iic.md)核对交换、共同子测度、单一基准法则上的二阶矩、极限次序和参数范围。此处只处理一个远源。一般固定奇数源的证明仍含联合内部／外部混合模 \(\mathfrak c_n(R)\)；上述局部结论不替代该模，也未给出除以网格后的共形一阶抵消。
 
-## 同批：局部固定自旋后的通量余项与谱比较
+## 此前同批：局部固定自旋后的通量余项与谱比较
 
 [局部固定自旋余项](work/local-pin-flux-remainder.md)从有限自由立方体的精确四点余项中提取一项确定的抵消。令 \(C\) 为相关矩阵、\(A\) 为邻接矩阵、\(d\) 为外邻边数，\(s_y=\sum_{x\sim y}C_{xy}\)、\(D_s=\operatorname{diag}(s_y)\)，并记 \(t=\tanh\beta\)、\(\varphi=tCd\)，则
 
