@@ -1,0 +1,123 @@
+{
+  "unit": "Ising 3.3.1",
+  "research_date": "2026-10-07",
+  "baseline": "6a427f00b537682e2eef2cadf3c0a1dd7f38467f",
+  "original_obligation": [
+    "O3"
+  ],
+  "scope": "Exact finite likelihood/truncation identities and fixed-coupling induced width-three strip counterexample to untruncated moment control. Not a critical-cubic theorem or a counterexample to contact comparison.",
+  "result": [
+    "On any delta_N->0 sequence, fixed-L weighted-tail vanishing and limsup truncated second moment <=1 are equivalent to Theta_N->0. Quantitative two-sided bounds retain L.",
+    "The normalized switched pair has TV exactly Theta from Q tensor Q, while each marginal is within delta of Q. Its chi-square divergence is H2/(1-delta)^2-1.",
+    "The connected induced strip {1,...,m} x {0,1,2} x {0}, all K=log7 and all source weights one, has maximum degree four and fixed bag size six.",
+    "Both actual contacts are O(1/m) by a direct finite-column Doeblin/cumulant argument; H2 and H_(39/20) grow exponentially by 2^m connected two-part covers.",
+    "Exact nine-vertex induced-strip fixture has H2>3; infinite-length and small-defect conclusions are analytic, not extrapolations of this fixture."
+  ],
+  "primary_input": {
+    "authors": [
+      "Michael Aizenman",
+      "Hugo Duminil-Copin"
+    ],
+    "identifier": "arXiv:1912.07973v4",
+    "url": "https://arxiv.org/html/1912.07973v4",
+    "location": [
+      "Section 3.1 finite current weights and switching",
+      "Section 3.2 equations (3.11)--(3.14)",
+      "Appendix A.1 complete-component factorization",
+      "Appendix A.2 equation (A.10) one-visit identity"
+    ],
+    "used": "Finite weights, original physical contact identity, ordinary GKS, switched deletion and source-contracted one-visit identity only.",
+    "excluded": "No four-dimensional Gaussian theorem, critical exponent, arbitrary reverse contact bound, or naive shared-current samplewise inclusion."
+  },
+  "prior_input": {
+    "repository": "ACACIA0047/ising-model",
+    "commit": "6a427f00b537682e2eef2cadf3c0a1dd7f38467f",
+    "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/partition-ratio-second-moment.md",
+    "blob": "93a1a215c56a39cb3b3ad189341e85f56cd30c97",
+    "used": "Sections 1--2 identities, normalizers and earlier truncated sufficient criterion; Section 3 conditional-parity Bernoulli coupling reconstructed without importing its clique geometry.",
+    "authority": "Read and reconstructed. Prior self-review and finite check labels are not independent proof certification."
+  },
+  "assumption": [
+    "Finite free zero-field pair ferromagnet with finite nonnegative couplings",
+    "Same nonnegative source in both ordered G-weighted endpoint laws; repeated marks retained",
+    "The strip is a fixed-width induced subgraph at K=log7, not the original infinite critical state",
+    "Every strip vertex has source weight one, including every middle-row vertex"
+  ],
+  "analytic_proof": [
+    "Finite column future messages kept in a common Doeblin minorization with epsilon=exp(-6K)",
+    "Whole-group TV mixing controls all repeated fourth-cumulant index patterns",
+    "Connected-cover current weight lower bound via a conditional-parity iid Bernoulli spanning tree",
+    "Full-cover partition cancellation and a separate positive cut-energy bound retain every original edge",
+    "Fixed-cutoff equivalence and exact bounded distances are algebraic consequences, not new critical spatial estimates"
+  ],
+  "verification": {
+    "kind": "Complete proof, self-review and separately implemented exact finite calculations; no independent-agent or formal certification.",
+    "file": {
+      "work/likelihood-strip-obstruction.md": {
+        "sha256": "bed630f75816caddb49454e49cb458ae683007b53cc869fed3a6895d3f84ed50",
+        "git_blob": "a1c552c7f098ade4e4c5a774a7b7d4431112d277",
+        "bytes": 18028
+      },
+      "work/review-likelihood-strip-obstruction.md": {
+        "sha256": "851f84073cdd8b8e25e3c7c37ca6e52e8f56c28c8045d027b11cace878111cdb",
+        "git_blob": "426e745048b687722a7d62cb4b0baa7a7ca666ad",
+        "bytes": 6895
+      },
+      "checks/check_likelihood_strip_obstruction.py": {
+        "sha256": "3527945e34707f731159d796f470905a958e04a076719471397dee56fb0a2c7f",
+        "git_blob": "cef41c682b6527f10919fa613f25ed36a7432b51",
+        "bytes": 13457
+      },
+      "output/likelihood-strip-obstruction-checks.json": {
+        "sha256": "aad97aa9b7a96eb7e8f050b8b06f2dee7b5f47ea092755d6d7c0a8c0371a04f1",
+        "git_blob": "8f5b341573e0b5eab3efb805038f1ebf4fbaf618",
+        "bytes": 14278
+      }
+    },
+    "immutable_dependency": {
+      "checks/check_partition_ratio_second_moment.py": {
+        "sha256": "2d0b3f6733d196918a926bd094652228bedd6c334ece5141dd582c653b930560",
+        "git_blob": "9aebe7445ca9a6e3a29cd25e8963aceed9cfa9d4"
+      },
+      "checks/check_separator_contact_signature.py": {
+        "sha256": "b5a6410041d5229b25a50eff1a87e9673f855a732871e58c455963b5e0362bcc",
+        "git_blob": "9ab3874619ff610ade05e265ad67327175dabafe"
+      }
+    },
+    "coverage": {
+      "finite_likelihood_models": 7,
+      "raw_current_law_replays": 6,
+      "connected_component_records": 290,
+      "disjoint_records": 3516,
+      "fixed_cutoff_values": [
+        "3/2",
+        "2",
+        "4",
+        "10"
+      ],
+      "connected_two_part_covers": 14,
+      "actual_Doeblin_entries": 1600,
+      "finite_column_lengths": [
+        1,
+        2,
+        3,
+        8,
+        16
+      ],
+      "full_spin_vs_transfer_lengths": [
+        1,
+        2,
+        3
+      ]
+    },
+    "large_family": "All-m analytic estimates, not large-current enumeration. Small strip values do not prove the limits.",
+    "negative_control": [
+      "delta=1 normalizer excluded",
+      "weighted tail not replaced by tail probability",
+      "pair versus marginal total variation kept distinct",
+      "fixed local strip state not identified with critical cubic marginal"
+    ]
+  },
+  "remaining_gap": "No independently controlled critical truncated tail or truncated second moment, no source-preserving critical reverse comparison, no positive original fourth defect, and no completion of O1--O5.",
+  "maintenance": "Five new Ising 3.3.1 files only. Prior oracle and all peer units unchanged. Ordinary Git DNS failure; full-checkout consistency and central generated views unrun. Separate blocked material not retried."
+}

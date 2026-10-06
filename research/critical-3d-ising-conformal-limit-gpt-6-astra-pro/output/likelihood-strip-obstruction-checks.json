@@ -1,0 +1,355 @@
+{
+  "Doeblin_entry_checks": 1600,
+  "analytic_constant": {
+    "Doeblin_epsilon": "1/117649",
+    "H2_exponential_base": "382205952/244140625",
+    "H2_lower_prefactor": "390625/5951500145509072896",
+    "delta_upper_coefficient": "66478356721096169976",
+    "edge_exp_K": "7",
+    "fractional_base_fifth_power": "8156188036920358484088762557661080853676032/6071532165918824830441735684871673583984375",
+    "fractional_exponent": "39/20",
+    "p": "576/625",
+    "t": "24/25",
+    "theta_upper_coefficient": "1324209471302475056339712",
+    "variance_upper_coefficient": "4235364"
+  },
+  "baseline": "6a427f00b537682e2eef2cadf3c0a1dd7f38467f",
+  "checker_sha256": "3527945e34707f731159d796f470905a958e04a076719471397dee56fb0a2c7f",
+  "column_transfer": [
+    {
+      "columns": 1,
+      "delta": "3219659/3272481",
+      "direct_spin_replay": true,
+      "scope": "finite transfer values, not asymptotic inference",
+      "variance": "5427/625"
+    },
+    {
+      "columns": 2,
+      "delta": "4495006593936321289/4497771492552370326",
+      "direct_spin_replay": true,
+      "scope": "finite transfer values, not asymptotic inference",
+      "variance": "763645248198/21249090025"
+    },
+    {
+      "columns": 3,
+      "delta": "1047218150780128379884928765271649/1047389534767931733814606502805225",
+      "direct_spin_replay": true,
+      "scope": "finite transfer values, not asymptotic inference",
+      "variance": "19418038843211109/239909066232125"
+    },
+    {
+      "columns": 8,
+      "delta": "18163062846826106644894678018111519221937218256094397777889676801989647902660917525716787534241/18163896639038663390775607790821951547240651802776936675913579979775088276859501087090518750744",
+      "direct_spin_replay": false,
+      "scope": "finite transfer values, not asymptotic inference",
+      "variance": "97057134819402511832102966348075327769855454863048/168561911839718563586870032012135044632500515625"
+    },
+    {
+      "columns": 16,
+      "delta": "109362761608306359454546773728189874099145342272404956811732131370776179725498609949779291375296858118695430316176660786780107588237450321908348267112935537667024409641261881989327182009376117999/109367873041703429213897279229962673274201265459480905536629555240836738781676072826878343603008921893043123166351165805112281563578048870695147269699748232827401887670313407464672420903748132416",
+      "direct_spin_replay": false,
+      "scope": "finite transfer values, not asymptotic inference",
+      "variance": "6149250840300036941576421262380449720164546404226172525473767877087330118263455195465951854951881248/2669658119977389151485083361378365785373612982857939803462246771682339209132385977752852400515625"
+    }
+  ],
+  "finite_likelihood": [
+    {
+      "H2": "0",
+      "component_records": 1,
+      "delta": "1",
+      "disjoint_records": 0,
+      "edges": 0,
+      "marginal_TV": "None",
+      "name": "source_extinction",
+      "normalized_pair_TV": "None",
+      "raw_current_checked": true,
+      "theta": "1",
+      "threshold": [
+        {
+          "second_truncation": "0",
+          "threshold": "3/2",
+          "weighted_tail": "0"
+        },
+        {
+          "second_truncation": "0",
+          "threshold": "2",
+          "weighted_tail": "0"
+        },
+        {
+          "second_truncation": "0",
+          "threshold": "4",
+          "weighted_tail": "0"
+        },
+        {
+          "second_truncation": "0",
+          "threshold": "10",
+          "weighted_tail": "0"
+        }
+      ],
+      "variance": "1",
+      "vertices": 1,
+      "weighted_tail_guard": null
+    },
+    {
+      "H2": "1/2",
+      "component_records": 3,
+      "delta": "1/2",
+      "disjoint_records": 6,
+      "edges": 0,
+      "marginal_TV": "2/9",
+      "name": "isolated",
+      "normalized_pair_TV": "1/2",
+      "raw_current_checked": true,
+      "theta": "1/2",
+      "threshold": [
+        {
+          "second_truncation": "1/2",
+          "threshold": "3/2",
+          "weighted_tail": "0"
+        },
+        {
+          "second_truncation": "1/2",
+          "threshold": "2",
+          "weighted_tail": "0"
+        },
+        {
+          "second_truncation": "1/2",
+          "threshold": "4",
+          "weighted_tail": "0"
+        },
+        {
+          "second_truncation": "1/2",
+          "threshold": "10",
+          "weighted_tail": "0"
+        }
+      ],
+      "variance": "6",
+      "vertices": 3,
+      "weighted_tail_guard": null
+    },
+    {
+      "H2": "11994963046/44215575625",
+      "component_records": 12,
+      "delta": "709567/837218",
+      "disjoint_records": 28,
+      "edges": 4,
+      "marginal_TV": "9169758381/18169843340",
+      "name": "unequal_square",
+      "normalized_pair_TV": "184168271/202606756",
+      "raw_current_checked": true,
+      "theta": "184168271/202606756",
+      "threshold": [
+        {
+          "second_truncation": "4005072896/44215575625",
+          "threshold": "3/2",
+          "weighted_tail": "71203/837218"
+        },
+        {
+          "second_truncation": "6078916096/44215575625",
+          "threshold": "2",
+          "weighted_tail": "49779/837218"
+        },
+        {
+          "second_truncation": "11994963046/44215575625",
+          "threshold": "4",
+          "weighted_tail": "0"
+        },
+        {
+          "second_truncation": "11994963046/44215575625",
+          "threshold": "10",
+          "weighted_tail": "0"
+        }
+      ],
+      "variance": "647/55",
+      "vertices": 4,
+      "weighted_tail_guard": {
+        "threshold": "2",
+        "unweighted": "10812195/405213512",
+        "weighted": "49779/837218"
+      }
+    },
+    {
+      "H2": "553/1600",
+      "component_records": 10,
+      "delta": "3/4",
+      "disjoint_records": 24,
+      "edges": 3,
+      "marginal_TV": "421/1250",
+      "name": "hidden_center",
+      "normalized_pair_TV": "507/625",
+      "raw_current_checked": true,
+      "theta": "507/625",
+      "threshold": [
+        {
+          "second_truncation": "2/25",
+          "threshold": "3/2",
+          "weighted_tail": "17/100"
+        },
+        {
+          "second_truncation": "553/1600",
+          "threshold": "2",
+          "weighted_tail": "0"
+        },
+        {
+          "second_truncation": "553/1600",
+          "threshold": "4",
+          "weighted_tail": "0"
+        },
+        {
+          "second_truncation": "553/1600",
+          "threshold": "10",
+          "weighted_tail": "0"
+        }
+      ],
+      "variance": "48/5",
+      "vertices": 4,
+      "weighted_tail_guard": {
+        "threshold": "3/2",
+        "unweighted": "68/625",
+        "weighted": "17/100"
+      }
+    }
+  ],
+  "negative_control": [
+    "At delta=1 the switched probability is undefined; no division is made.",
+    "Pair TV is theta, even though its two marginal TVs are bounded by delta.",
+    "Dropping R from the truncated tail changes the retained identity.",
+    "Small-strip fixtures alone are not evidence for the infinite-length limits."
+  ],
+  "oracle_sha256": "b5a6410041d5229b25a50eff1a87e9673f855a732871e58c455963b5e0362bcc",
+  "prior_sha256": "2d0b3f6733d196918a926bd094652228bedd6c334ece5141dd582c653b930560",
+  "scope": "Fixed finite-coupling induced width-three strips, not the full critical cubic lattice. General statements use the written proof.",
+  "strip_fixture": [
+    {
+      "H2": "667478/3272481",
+      "component_records": 6,
+      "cover_terms": 2,
+      "delta": "3219659/3272481",
+      "disjoint_records": 10,
+      "edges": 2,
+      "marginal_TV": "344192/376875",
+      "maximum_degree": 2,
+      "normalized_pair_TV": "3387073/3391875",
+      "raw_current_checked": true,
+      "retained_H2_subsum": "980000/9817443",
+      "theta": "3387073/3391875",
+      "threshold": [
+        {
+          "second_truncation": "4802/29452329",
+          "threshold": "3/2",
+          "weighted_tail": "470596/29452329"
+        },
+        {
+          "second_truncation": "4802/29452329",
+          "threshold": "2",
+          "weighted_tail": "470596/29452329"
+        },
+        {
+          "second_truncation": "4802/29452329",
+          "threshold": "4",
+          "weighted_tail": "470596/29452329"
+        },
+        {
+          "second_truncation": "4802/29452329",
+          "threshold": "10",
+          "weighted_tail": "470596/29452329"
+        }
+      ],
+      "variance": "5427/625",
+      "vertices": 3,
+      "weighted_tail_guard": {
+        "threshold": "10",
+        "unweighted": "23059204/18407705625",
+        "weighted": "470596/29452329"
+      }
+    },
+    {
+      "H2": "835274953993446469399412635605124436139078667632770247155671/841442110866052976872957312709520975780705163764953613281250",
+      "component_records": 40,
+      "cover_terms": 4,
+      "delta": "4495006593936321289/4497771492552370326",
+      "disjoint_records": 270,
+      "edges": 7,
+      "marginal_TV": "74586475494899712/75092630969146055",
+      "maximum_degree": 3,
+      "normalized_pair_TV": "2537502658020685818552238015827744619/2537506451640758934327019164928361250",
+      "raw_current_checked": true,
+      "retained_H2_subsum": "43547277855142639848180997606153299730432/229316352978672808962176711321513916015625",
+      "theta": "2537502658020685818552238015827744619/2537506451640758934327019164928361250",
+      "threshold": [
+        {
+          "second_truncation": "352752989758245703613281250/2123366318965878440967165210803001",
+          "threshold": "3/2",
+          "weighted_tail": "74632792918321499/121439830298913998802"
+        },
+        {
+          "second_truncation": "352752989758245703613281250/2123366318965878440967165210803001",
+          "threshold": "2",
+          "weighted_tail": "74632792918321499/121439830298913998802"
+        },
+        {
+          "second_truncation": "630147250995287400152750863153743987844/2690372310767204014452944548799150330703515625",
+          "threshold": "4",
+          "weighted_tail": "74630459537233111/121439830298913998802"
+        },
+        {
+          "second_truncation": "630147250995287400152750863153743987844/2690372310767204014452944548799150330703515625",
+          "threshold": "10",
+          "weighted_tail": "74630459537233111/121439830298913998802"
+        }
+      ],
+      "variance": "763645248198/21249090025",
+      "vertices": 6,
+      "weighted_tail_guard": {
+        "threshold": "10",
+        "unweighted": "48776473605608787503931436759/36540092903626928654309075974968402",
+        "weighted": "74630459537233111/121439830298913998802"
+      }
+    },
+    {
+      "H2": "881991401701809011310489334273070055119945298778269471074659145592569971635699046951777586871500771521994231190525883646772903250413209926242456734137418617674925208795295362516584/265239569663499440545913482976690452410742072789494175145373117820241108263284548928815473620980926355791510723199406021249669973467571039414226820184246854469366371631622314453125",
+      "component_records": 218,
+      "cover_terms": 8,
+      "delta": "1047218150780128379884928765271649/1047389534767931733814606502805225",
+      "disjoint_records": 3178,
+      "edges": 12,
+      "marginal_TV": "5026114516064161195205102892673400832/5054864981482107061083520699462890625",
+      "maximum_degree": 4,
+      "normalized_pair_TV": "23548404189632163938125541527364874276429870282951869380043322738889/23548409838502596920733936185690516475739993110041250891265869140625",
+      "raw_current_checked": false,
+      "retained_H2_subsum": "293045996879882337629628690379265704952694995474964391753920921338854244352/836860627596779793372189022507948335831187228278024731444263935089111328125",
+      "theta": "23548404189632163938125541527364874276429870282951869380043322738889/23548409838502596920733936185690516475739993110041250891265869140625",
+      "threshold": [
+        {
+          "second_truncation": "2018318960466329103846828786988426834431802607053787711955316607281817549522290804006165832986196741302338615970703715420528342120144740355545831464/239824785496207282002546143227517751561823291284916944574496519727788665571961106318526492949055366381626226218773006200346852405149837925871748868056640625",
+          "threshold": "3/2",
+          "weighted_tail": "602491807192150497507632664298164896/3682228833168510001691975986424619140625"
+        },
+        {
+          "second_truncation": "2018318960466329103846828786988426834431802607053787711955316607281817549522290804006165832986196741302338615970703715420528342120144740355545831464/239824785496207282002546143227517751561823291284916944574496519727788665571961106318526492949055366381626226218773006200346852405149837925871748868056640625",
+          "threshold": "2",
+          "weighted_tail": "602491807192150497507632664298164896/3682228833168510001691975986424619140625"
+        },
+        {
+          "second_truncation": "33089500749594422215391452700258993280529703352130548121561763087165065618700425173864964659751026893958072788316776719676322860438397322191217712/2960799820940830642006742508981700636565719645492801784870327404046773649036556868129956703074757609649706496528061804942553733396911579331749986025390625",
+          "threshold": "4",
+          "weighted_tail": "13388645557472052223131415925566456/81827307403744666704266133031658203125"
+        },
+        {
+          "second_truncation": "33089500749594422215391452700258993280529703352130548121561763087165065618700425173864964659751026893958072788316776719676322860438397322191217712/2960799820940830642006742508981700636565719645492801784870327404046773649036556868129956703074757609649706496528061804942553733396911579331749986025390625",
+          "threshold": "10",
+          "weighted_tail": "13388645557472052223131415925566456/81827307403744666704266133031658203125"
+        }
+      ],
+      "variance": "19418038843211109/239909066232125",
+      "vertices": 9,
+      "weighted_tail_guard": {
+        "threshold": "10",
+        "unweighted": "136449772518860474513824242744293276565969617941869244563963608/588710245962564923018348404642262911893499827751031272281646728515625",
+        "weighted": "13388645557472052223131415925566456/81827307403744666704266133031658203125"
+      }
+    }
+  ],
+  "unit": "Ising 3.3.1",
+  "verification": "Exact finite regressions plus analytic self-review, not independent-agent or formal certification."
+}
