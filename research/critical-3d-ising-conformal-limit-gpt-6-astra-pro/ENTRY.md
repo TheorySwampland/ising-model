@@ -1,33 +1,25 @@
-# Research entry
+# Research entry — start here
 
-## Objective
+Read [HANDOFF.md](HANDOFF.md) before choosing the next task. This is the 2026-10-06 handoff of the existing pro unit, reconciled against live `main` at `af2cfee5ba27e5cc4e9b71d02ba26905b43466f0`. A later Git head takes precedence; inspect it before writing.
 
-Continue the fixed-model problem in [input/problem.md](input/problem.md): construct the specified full, pure-power, non-Gaussian conformal scaling limit of critical nearest-neighbor Ising on Z^3, or give a strict negation with the same model and quantifiers. Auxiliary theorems are progress, not completion of that objective.
+## Fixed objective and scope
 
-## Workspace and provenance
+The authoritative [problem](input/problem.md) is unchanged: the full pure-power, non-Gaussian conformal scaling limit of the specified critical nearest-neighbor Ising model on Z^3, with all stated moment, OS and Moebius quantifiers. O1--O5 remain open. Auxiliary theorems and counterexamples in different models are not completion.
 
-* Write only within `research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/`.
-* The predecessor `research/critical-3d-ising-conformal-limit/` is read-only. Do not edit its files, root-level status, or repository instructions.
-* The inherited starting commit is `5318328d10ccb2f469af4134f4d691abe71783bb`. See [input/provenance.json](input/provenance.json).
-* Follow the repository's `AGENTS.md`. Run computations directly in the available environment, with `uv run` for Python. Do not use GitHub Actions for computation.
-* Commit on `main` in coherent batches, preserving concurrent changes and using only fast-forward ref updates. Ordinary git transport is preferred; the initial environment could not resolve github.com, while the authenticated connector worked.
+Only `research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/` is writable. The predecessor, the separate `critical-3d-ising-conformal-limit-2` unit and repository instructions are read-only for this task. Follow the repository's `AGENTS.md`; compute locally with `uv run`, never with Actions. Commit coherent batches to `main`, reread its head and use non-forced fast-forward updates.
 
-## Evidence standard
+## Reading order
 
-Read predecessor results as candidate inputs. Identify every reused hypothesis and independently check any lemma on which a new theorem depends. Do not treat earlier review counts as proofs. Distinguish exact algebra, finite tests, conditional deductions, and results for the actual critical lattice. Record failed routes with their scope. Do not claim independent-agent review unless an independent agent actually performed it.
+1. [Handoff and publication state](HANDOFF.md), then [current status](output/status.md).
+2. [Fixed problem](input/problem.md), [live decision registry](input/research-plan.json), and [catalogue](CATALOG.md).
+3. The chosen route's proof and primary-source records. Read the [CJN reassessment](work/reassessment-2026-10-04.md) before importing thermal/cumulant monotonicity.
 
-## Mandatory reading order and current source alert
+The current sufficient capture target uses an ordered large-window limit or actual capture, not vanishing boundary ratio along the full source sequence at fixed dilation. Keep at most one active route and one genuinely different challenger; after two auxiliary-only batches reassess the original obstruction.
 
-Read this entry, [the generated current status](output/status.md), and the chosen route's proof/dependencies before continuing. Use [the complete catalogue](CATALOG.md) to locate preserved material; the most recent commit is not automatically the highest-priority route.
+## Recovery and validation
 
-The [2026-10-04 reassessment](work/reassessment-2026-10-04.md) found that a predecessor warning about CJN's coupling-monotonicity proof had been lost during continuation. Auxiliary inequality (43) has a checked counterexample; Theorem 1 (7) itself is not refuted. Treat imports of the latter as explicit hypotheses unless a separately checked proof repair is recorded. Alternating cumulant signs are a different input. The [current-Hessian repair](work/cjn-free-response-repair.md) recovers the finite sparse-response bound without the disputed monotonicity, but does not recover arbitrary original-to-weakened defect domination.
+[The recovery manifest](input/recovery/manifest.json) records 46 exact local-only source files, now preserved in ten verified recovery groups. They are recovered archives, not silently installed work files or certified claims. Verify with `uv run --offline python checks/restore_handoff_sources.py`; explicit per-capsule expansion refuses conflicting live bytes. The historical uniqueness draft requires an additional quarantine override. Do not apply stale front-page patches.
 
-## Continuing and maintaining the unit
+Run `uv run --offline python checks/check_research_consistency.py` in a full checkout. In a genuinely partial connector workspace use `--snapshot input/handoff-inventory-2026-10-06.json`; this mode reports unread bodies rather than pretending to verify them. Use `--write` only to regenerate current status/catalogue. The old registry, fronts and checker remain verbatim at `*.pre-handoff-2026-10-06.*` / `checks/check_research_consistency_pre_handoff.py`. The old checker is archival, not the current CLI.
 
-[research-plan.json](input/research-plan.json) holds the live obligation, route and declared-dependency decisions; the status page is generated from it. Every new claim must identify the original obligation it advances, its hypotheses and its exact proof/source dependencies. A conditional consequence of small fourth defect is not a positive critical defect. Inspect older source audits before reusing a theorem or claiming a result is new to this project.
-
-Preserve existing proof, source, checker and report paths and bytes unless a specifically justified correction is required; distinguish historical assertion text from current status through the overlay. Add a focused derivation with its limitations rather than automatically creating another ledger/review package. A catalogue entry is not a certification. The consistency checker validates declared metadata and links, not mathematical truth or undeclared dependencies.
-
-Run `uv run --offline python checks/check_research_consistency.py` in a full checkout. After changing the plan or adding material, use its `--write` option and review the generated status/catalogue diff. In a partial connector workspace only, use the explicit `--snapshot input/archive-inventory-2026-10-04.json` mode; that mode checks known paths and does not claim to have read unmaterialized historical files. Run the relevant mathematical checks separately.
-
-Keep at most one active route and one genuinely different challenger. After two auxiliary-only batches, reassess against the named original obstruction. Thermal-window refinements are currently parked pending a calibrated nonvanishing response mechanism. The next route is an audited, same-source native-current meeting lower-bound problem, as specified in the plan; no new positive critical estimate is asserted.
+Metadata checks do not certify mathematics or undeclared premises. Preserve historical evidence; record source corrections explicitly. Never infer random-domain uniqueness, a scale-uniform positive defect or any CFT obligation from successful finite regressions.
