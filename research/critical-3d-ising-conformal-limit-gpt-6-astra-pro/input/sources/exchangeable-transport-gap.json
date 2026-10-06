@@ -1,0 +1,81 @@
+{
+  "baseline": "03a9bfc31af54729b01497f79235d6822eb4cde6",
+  "date": "2026-10-07",
+  "maintenance": "Only five new own-unit files. Ordinary Git DNS failed; full-checkout consistency and generated views unrun. Peer units and prior checkers unchanged.",
+  "obligation": "O3",
+  "primary": [
+    {
+      "authors": "Aizenman; Duminil-Copin",
+      "id": "arXiv:1912.07973v4",
+      "location": "Section 3; Appendix A.2, (A.10)-(A.11)",
+      "url": "https://arxiv.org/html/1912.07973v4",
+      "used": "Finite switching, physical defect and one-/two-visit formulas. No four-dimensional limit or higher-visit bound."
+    },
+    {
+      "authors": "Chatterjee; Shao",
+      "id": "arXiv:0907.4450v3",
+      "location": "Section 2, Theorem 2.1",
+      "url": "https://arxiv.org/html/0907.4450v3",
+      "used": "Classical Curie-Weiss K=1/n and n^(3/4) non-Gaussian limit attribution. Complete moment/window proof is included here; no novelty claimed for that limit."
+    },
+    {
+      "authors": "Ellis; Newman",
+      "doi": "10.1007/BF01012508",
+      "title": "The statistics of Curie-Weiss models",
+      "url": "https://link.springer.com/article/10.1007/BF01012508",
+      "used": "Historical attribution, corroborated by Chatterjee-Shao Section 2; not an unread technical lemma.",
+      "year": 1978
+    }
+  ],
+  "prior": {
+    "blob": "ac0804da424816db22c3ac549c8279f7d3c612ee",
+    "commit": "03a9bfc31af54729b01497f79235d6822eb4cde6",
+    "path": "work/source-resolved-contact-transport.md",
+    "used": "Definitions, fixed-channel lower certificate, Hall transport, repeated-source exactness. Local complete copy hash verified; source-conditioned constraints retained."
+  },
+  "remaining_gap": "No positive critical-cubic source transport expectation, no source-preserving spatial comparator, and no O1-O5 completion.",
+  "result": [
+    "On homogeneous complete graphs, four-distinct-source cost lies between 2g-2g^2 and 2g+8g^2 for n>=6.",
+    "An exact nested-neighborhood size-flow formula computes the optimal contact without discarding root-hit mass.",
+    "The full all-one source certificate equals its pairing-optimized version; if g tends to zero and ng diverges, both are asymptotic to 2g.",
+    "At canonical Curie-Weiss K_n=1/n, the physical fourth defect tends to (3/2)(1-v0^(-2))>0 but sqrt(n) times either certificate tends to 2v0.",
+    "Deleting floor(a sqrt(n)) vertices at the inherited coupling has a nontrivial quartic-window susceptibility ratio v(a)/v(0)."
+  ],
+  "scope": "Exact exchangeable transport reduction and a non-Gaussian critical Curie-Weiss gap; not the prescribed critical cubic state.",
+  "unit": "Ising 3.3.1",
+  "verification": {
+    "abstract_exchangeable_laws": 30,
+    "deletion_checks": 3,
+    "file": {
+      "checks/check_exchangeable_transport_gap.py": {
+        "bytes": 9618,
+        "git_blob": "88d1dd7fa7456f2f41ac94e98de23671a44c8cdd",
+        "sha256": "153cf48a6de253544d8819c22ecfdddb660d9025b822a3f0ffcc4887580ada0f"
+      },
+      "output/exchangeable-transport-gap-checks.json": {
+        "bytes": 10971,
+        "git_blob": "165b0a2b4c029e9a1a762a40be6c4d73705241f1",
+        "sha256": "7c7f225c6017e75371e0bd5074867cb043b5ca76415bcdafcde346481ae1f084"
+      },
+      "work/exchangeable-transport-gap.md": {
+        "bytes": 18805,
+        "git_blob": "3c884e31998fc3c058417c750cf06839396a956b",
+        "sha256": "55d2fdf0a62a18798f9d90f686927a8f1f0da03c6a8ad966c101442db4c036d7"
+      },
+      "work/review-exchangeable-transport-gap.md": {
+        "bytes": 6692,
+        "git_blob": "0f65f6b2c47f36a335d09d2e36786d91a0752bfa",
+        "sha256": "3974a5e5cc59948580b9f1363a790be494a4b2ba6e57f68ca820d2159ad6eacd"
+      }
+    },
+    "immutable_dependency": {
+      "check_separator_contact_signature.py": "b5a6410041d5229b25a50eff1a87e9673f855a732871e58c455963b5e0362bcc",
+      "check_source_resolved_transport.py": "84d95e70b58aa94c241238f4c5f7f0f8c22e296c1c88b9d970881c0540281702"
+    },
+    "kind": "Written proof, self-review and exact finite checks; no independent-agent, referee or formal certification.",
+    "limit_boundary": "Finite rational t=1/n checks are not the finite canonical K=1/n model; both limits follow analytically, not from the displayed values.",
+    "physical_fixtures": 5,
+    "repeated_quadruples": 5650,
+    "two_visit_checks": 35
+  }
+}
