@@ -23,6 +23,14 @@ Two inherited route restrictions matter immediately: the [fixed-dilation boundar
 
 ## Completed investigation
 
+The [marked odd-component theorem](../msg/native-pairing.md) strengthens the inherited odd-union comparison. A reversible path switch proves that the three correctly weighted source pairings retain at least two-thirds of physical current meeting as direct intersection of the two individual marked odd components. The constant is sharp on finite total-current allocation fibers. For a nonnegative source, let `delta = -kappa_4(M)/(2 Var(M)^2)` and let `theta` be that direct intersection probability under the original source-pair distribution. Then
+
+\[
+\frac23\delta\le\theta\le\delta.
+\]
+
+The [independent review](../msg/native-pairing-review.md) checks the injection, repeated marks, original current weights, and the critical infinite-volume passage. The latter uses the primary source's absence of infinite sourced-double-current paths and an explicit cylinder-event escape bound. A positive critical-scale lower bound for `theta` is still missing; the comparison alone does not prove non-Gaussianity. The [initial geometry assessment](../msg/native-geometry.md) also records the exact external-coupling response of colored-fragment capture, whose sign remains unresolved, and preserves the distinct [fixed-channel and first-moment obstructions](../msg/native-intersection-review.md).
+
 The [plane-information theorem](../msg/boundary-information.md), with [independent review](../msg/boundary-information-review.md), proves a restriction on the boundary-posterior route. Under `G(x) <= C(1+|x|)^(-2 Delta)`, a fixed bulk test separated from the plane and any finite diagonal Gaussian plane record satisfy
 
 \[
@@ -39,4 +47,4 @@ The [primary-source update](../msg/source-frontier.md) found no route-changing t
 
 ## Current investigation
 
-Native current allocation and covariance-matched observation methods are receiving focused follow-up. [Coordination](../msg/research-direction.md) records the concrete questions. The original obligations above remain open.
+The marked-component comparison is established; the next native question is a positive intersection estimate using actual critical geometry. The covariance-matched observation calculation is undergoing final review. [Coordination](../msg/research-direction.md) records the concrete questions. The original obligations above remain open.
