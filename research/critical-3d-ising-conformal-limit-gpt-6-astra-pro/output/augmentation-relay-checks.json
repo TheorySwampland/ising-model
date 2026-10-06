@@ -1,0 +1,108 @@
+{
+  "unit": "Ising 3.3.1",
+  "scope": "Exact finite forest and serial-block theorems only; no cubic critical comparison certified.",
+  "forest_models": [
+    {
+      "name": "edge",
+      "fixed_channels": 16,
+      "nonempty_corridors": 2,
+      "raw_augmented_support_pairs": 12,
+      "mixed_defect": "7/8",
+      "weighted_augmented_collision": "23/25"
+    },
+    {
+      "name": "unequal-path",
+      "fixed_channels": 256,
+      "nonempty_corridors": 52,
+      "raw_augmented_support_pairs": 528,
+      "mixed_defect": "24067517/55790410",
+      "weighted_augmented_collision": "34797449740997/68121485370250"
+    },
+    {
+      "name": "branched-tree",
+      "fixed_channels": 625,
+      "nonempty_corridors": 132,
+      "raw_augmented_support_pairs": 2944,
+      "mixed_defect": "17652451/29184483",
+      "weighted_augmented_collision": "81676073827/123304440675"
+    },
+    {
+      "name": "zero-edge-forest",
+      "fixed_channels": 169,
+      "nonempty_corridors": 16,
+      "raw_augmented_support_pairs": 544,
+      "mixed_defect": "0",
+      "weighted_augmented_collision": "0"
+    }
+  ],
+  "block_tests": {
+    "squares": [
+      {
+        "tangent": "5/13",
+        "q": "17850625/212955649",
+        "eta": "8537921006490625/45350108441011201",
+        "false_edge_eta": "7284138050970625/45350108441011201"
+      },
+      {
+        "tangent": "3/5",
+        "q": "50625/124609",
+        "eta": "10793962881/15527402881",
+        "false_edge_eta": "10053770625/15527402881"
+      },
+      {
+        "tangent": "8/17",
+        "q": "1368408064/7676738689",
+        "eta": "21710474332076548096/58932316899189438721",
+        "false_edge_eta": "19137281624876548096/58932316899189438721"
+      }
+    ],
+    "series_graphs": 2,
+    "series_current_terms": 131072
+  },
+  "growing_path_algebra": [
+    {
+      "length": 1,
+      "physical": "9/25",
+      "augmentation_ratio": "41/25"
+    },
+    {
+      "length": 2,
+      "physical": "81/625",
+      "augmentation_ratio": "57/25"
+    },
+    {
+      "length": 4,
+      "physical": "6561/390625",
+      "augmentation_ratio": "89/25"
+    },
+    {
+      "length": 8,
+      "physical": "43046721/152587890625",
+      "augmentation_ratio": "153/25"
+    },
+    {
+      "length": 16,
+      "physical": "1853020188851841/23283064365386962890625",
+      "augmentation_ratio": "281/25"
+    },
+    {
+      "length": 32,
+      "physical": "3433683820292512484657849089281/542101086242752217003726400434970855712890625",
+      "augmentation_ratio": "537/25"
+    },
+    {
+      "length": 64,
+      "physical": "11790184577738583171520872861412518665678211592275841109096961/293873587705571876992184134305561419454666389193021880377187926569604314863681793212890625",
+      "augmentation_ratio": "1049/25"
+    }
+  ],
+  "fixed_channel_total": 1066,
+  "formal_polynomial_identities": 4,
+  "negative_controls": [
+    "A uniform fixed-pair linear augmentation bound fails on long paths.",
+    "A cycle cannot be replaced by one edge preserving only its two-point correlation.",
+    "Disconnected zero-source-correlation channels are omitted, not divided by zero."
+  ],
+  "base_checker_sha256": "44a765d846599cca5ad663df4f6f37945be4004c7eb6a2b0f4c494638cd32dc6",
+  "checker_sha256": "894965c54bea848bc4936cd93e048e00d8866e5776b3de31ce39a4ea75ea8420"
+}

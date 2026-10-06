@@ -1,0 +1,77 @@
+{
+  "unit": "Ising 3.3.1",
+  "research_date": "2026-10-06",
+  "baseline": "12782123354e8b789268e26249238e23b39b44c0",
+  "original_obligations": [
+    "O3"
+  ],
+  "scope": "Finite-forest exact contact relay identity; sharp logarithmic upper envelope in fixed channels and arbitrary two positive source averages; exact rooted serial-block composition; uniform square-block inequality. No full critical-lattice upper comparison.",
+  "new_results": [
+    "On a forest, q=product_corridor tanh(K_e)^2 and theta_aa=q[1+sum_corridor sech(K_e)^2], with all overlap/disconnected/repeated-label cases retained.",
+    "For original nonnegative source averages on a forest, delta_(w,v)<=Theta_aa<=delta_(w,v)[1-log(delta_(w,v))]. The optimality statement allows two different sources, not necessarily w=v.",
+    "A constant fixed-endpoint upper comparator fails for four distinct collinear labels at arbitrary large mutual separation, even at one fixed finite coupling.",
+    "For repeated endpoint channels on a serial two-terminal block graph, Q=product q_j and Theta_aa=Q[1+sum(eta_j/q_j-1)].",
+    "Uniform square blocks satisfy eta<=q[1+(1-q)+(1-q)^2/2]<=q(1-log q). Replacing a square by a two-point-equivalent edge strictly changes eta."
+  ],
+  "primary_sources": [
+    {
+      "authors": [
+        "Michael Aizenman",
+        "Hugo Duminil-Copin"
+      ],
+      "title": "Marginal triviality of the scaling limits of critical 4D Ising and phi4 models",
+      "arxiv": "1912.07973v4",
+      "url": "https://arxiv.org/html/1912.07973v4",
+      "locations": [
+        "Section 3.1, finite current representation and switching; (3.11), physical fourth-defect identity",
+        "Appendix A.2, (A.10)-(A.11), one-/two-visit formulas"
+      ],
+      "used": "Finite dimension-independent identities and distinction between physical two-current contact and four-current augmentation. The forest contact formula is proved separately from independent parity-conditioned edge counts. Only k=1,2 visits are used to explain the already known conditional positive augmented collision.",
+      "excluded": "No four-dimensional limit theorem, unproved k>2 visit chain, or reverse independent-augmentation comparison."
+    },
+    {
+      "authors": [
+        "Michael Aizenman",
+        "Almut Burchard"
+      ],
+      "title": "Holder Regularity and Dimension Bounds for Random Curves",
+      "arxiv": "math/9801027",
+      "url": "https://arxiv.org/abs/math/9801027",
+      "role": "Scope check only, not a theorem premise. The required scale-uniform crossing hypotheses have not been proved for the original native current path; no dimension claim is imported."
+    }
+  ],
+  "project_inputs": [
+    {
+      "path": "work/fixed-endpoint-path-defect.md",
+      "commit": "80c8e183d047a88f87735526d41d17044279d1e9",
+      "blob_sha": "967075e06ecf49a51016e1962b15a0bff7667437",
+      "role": "Starting spatial-capacity obstruction; its pointwise critical conclusion is not a premise of the new finite theorem."
+    },
+    {
+      "path": "work/source-cluster-collision.md",
+      "commit": "12782123354e8b789268e26249238e23b39b44c0",
+      "blob_sha": "c7a751dc3f1f1d6d0ebea038ee4ec78cb8d7648a",
+      "location": "Sections 1-2, equations (4)-(7)",
+      "role": "Already known positive source-averaged augmented collision under the explicit bubble-scale ratio; rederived from the two-visit formula in the new proof to identify what a full-graph modulus would accomplish."
+    },
+    {
+      "path": "checks/check_defect_controlled_hole_neutrality.py",
+      "commit": "12782123354e8b789268e26249238e23b39b44c0",
+      "blob_sha": "3eea394a3bfd180b15b378042a25e55e97f763c1",
+      "sha256": "44a765d846599cca5ad663df4f6f37945be4004c7eb6a2b0f4c494638cd32dc6",
+      "role": "Unmodified exact finite spin/current oracle. A shared computational oracle is not an independent mathematical review."
+    }
+  ],
+  "proof_sha256": "57c3974cd2ec0ee798e10ccfe026c42762be0dd76653d52ddfb310d63623c551",
+  "checker_sha256": "894965c54bea848bc4936cd93e048e00d8866e5776b3de31ce39a4ea75ea8420",
+  "evidence": "Complete finite proofs, self-review, independent raw spin/current and polynomial evaluations. No independent-agent or formal certification.",
+  "guards": [
+    "Correct G-weighted source normalizers; all repeated marks retained",
+    "Theta_aa refers to the intersection of two independent marked augmented components, not connectivity in an undifferentiated union of four currents",
+    "Block composition requires articulation separation and free boundary; the stated cyclic corollary uses repeated endpoint source channels",
+    "Two-point matching does not preserve eta",
+    "Fixed-channel and different-source counterexamples do not refute a same-common-source constant comparator",
+    "No assertion that the logarithmic modulus holds on arbitrary cyclic graphs or the full critical cubic lattice",
+    "No altered checker, approximate numerical tolerance, or partial-inventory consistency fallback"
+  ]
+}
