@@ -4,6 +4,8 @@ Written 2026-10-06. This note tests whether averaging the actual boundary respon
 
 These conclusions do not negate collective boundary prediction or uniform saturation. They identify why local posterior suppression and a worst-output Poincaré constant cannot themselves produce the desired strength decay. An averaged product involving the posterior inverse gap and energy remains a different, unresolved quantity. The conclusions hold before imposing a Gaussian scaling branch, so adding that branch or the conditional [finite-strength continuation theorem](source-strength-continuation.md) does not change these identities.
 
+The subsequent [collective block analysis](collective-boundary-response.md) extends this obstruction to arbitrary overlapping blocks of shrinking physical diameter. It retains both half-spaces in the conditioned graph and gives the exact covariance-norm replacement for the single-site precision used here. It does not rule out macroscopic blocks or an averaged gap–energy estimate.
+
 ## Actual one-site cavity
 
 Work in a finite symmetric free box of the critical nearest-neighbor Ising model. Its entire separating site plane has spin vector \(B\), with marginal \(\pi_0\). Let \(U\) be a real linear source in the positive open half-box and \(m(B)=\mathbb E[U\mid B]\). All plane configurations have positive probability.

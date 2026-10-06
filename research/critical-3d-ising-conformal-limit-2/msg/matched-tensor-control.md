@@ -10,6 +10,8 @@ The actual Ising estimates give its bounded deterministic envelope but do not gi
 
 This is a general sufficient mechanism and a precisely identified missing estimate. It is not a proof that the missing estimate fails for the specified model. The separate microscopic boundary-saturation requirement remains untouched.
 
+The subsequent [covariance-kernel example](posterior-kernel-compactness.md) strengthens the warning about operator shortcuts: compact covariance, the available positivity/MMSE bounds, and Gaussian finite-field moments still admit a noncompact source-covariance profile in a different observation experiment. The actual independent-Gaussian-channel structure is therefore essential to any proof along those lines. This example does not refute the criterion or its Ising hypothesis.
+
 ## Finite conditional Poincaré estimate
 
 Use the actual finite marginal of the infinite critical free state, with any hidden spins retained. Let

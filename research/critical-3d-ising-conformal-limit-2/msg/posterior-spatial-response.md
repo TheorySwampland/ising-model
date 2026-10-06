@@ -19,6 +19,8 @@ This is an exact-model estimate for the original source and the complete posteri
 
 It does **not** prove the required same-output spatial modulus. The remaining profile depends on every other observation. The exact offsite update introduces a mixed third posterior cumulant. The current native estimate for that cumulant is too large for deleting a neighborhood of fixed physical radius. Moreover, a field-free cavity retains an arbitrary random boundary law, so the zero-field MMS gradient estimate cannot then be applied to its conditional source response. These are two distinct unresolved steps; the diagonal-removal estimate does not bridge either one.
 
+The later [single-field response bound](posterior-connected-response.md) supplies the desired connected geometric factor when only one site is observed. Its proof does not survive the simultaneous fields of the plane record. The separate [covariance-kernel example](posterior-kernel-compactness.md) shows why compact deterministic covariance and the available snapshot inequalities alone cannot provide the missing modulus; that example deliberately uses a different observation experiment.
+
 ## Actual finite experiment
 
 Work first with a finite marginal of the infinite critical free state, retaining all hidden spins. Let
