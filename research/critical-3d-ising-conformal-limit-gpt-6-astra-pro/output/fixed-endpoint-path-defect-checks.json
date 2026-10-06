@@ -1,0 +1,97 @@
+{
+  "unit": "Ising 3.3.1",
+  "status": "passed",
+  "models": [
+    {
+      "model": "edge",
+      "counts": {
+        "fixed_quartets": 9,
+        "conditional_holes": 9,
+        "spin_current_checks": 9,
+        "visit_checks": 12,
+        "two_leg_trials": 27,
+        "deterministic_path_checks": 0,
+        "physical_support_pairs": 25
+      }
+    },
+    {
+      "model": "path4",
+      "counts": {
+        "fixed_quartets": 100,
+        "conditional_holes": 100,
+        "spin_current_checks": 100,
+        "visit_checks": 160,
+        "two_leg_trials": 300,
+        "deterministic_path_checks": 60,
+        "physical_support_pairs": 2401
+      }
+    },
+    {
+      "model": "square",
+      "counts": {
+        "fixed_quartets": 100,
+        "conditional_holes": 200,
+        "spin_current_checks": 100,
+        "visit_checks": 160,
+        "two_leg_trials": 600,
+        "deterministic_path_checks": 0,
+        "physical_support_pairs": 15376
+      }
+    },
+    {
+      "model": "square_tail",
+      "counts": {
+        "fixed_quartets": 225,
+        "conditional_holes": 435,
+        "spin_current_checks": 225,
+        "visit_checks": 375,
+        "two_leg_trials": 1305,
+        "deterministic_path_checks": 0,
+        "physical_support_pairs": 106275
+      }
+    },
+    {
+      "model": "star5",
+      "counts": {
+        "fixed_quartets": 225,
+        "conditional_holes": 225,
+        "spin_current_checks": 225,
+        "visit_checks": 375,
+        "two_leg_trials": 675,
+        "deterministic_path_checks": 0,
+        "physical_support_pairs": 18496
+      }
+    },
+    {
+      "model": "disconnected",
+      "counts": {
+        "fixed_quartets": 36,
+        "conditional_holes": 36,
+        "spin_current_checks": 36,
+        "visit_checks": 96,
+        "two_leg_trials": 108,
+        "deterministic_path_checks": 0,
+        "physical_support_pairs": 400
+      }
+    }
+  ],
+  "totals": {
+    "fixed_quartets": 695,
+    "conditional_holes": 1005,
+    "spin_current_checks": 695,
+    "visit_checks": 1178,
+    "two_leg_trials": 3015,
+    "deterministic_path_checks": 60,
+    "physical_support_pairs": 142973
+  },
+  "algebra_checks": 23,
+  "negative_controls": {
+    "four_distinct_vertices_fixed_path_two_visit": "1",
+    "false_geometric_mean_two_visit_bound": "10/13",
+    "fixed_endpoint_one_visit": "1",
+    "rank_one_source_mixture_one_visit": "75/559"
+  },
+  "scope": "Exact finite fixed-pair identities and trial inequalities; no infinite-volume certification.",
+  "base_checker_sha256": "44a765d846599cca5ad663df4f6f37945be4004c7eb6a2b0f4c494638cd32dc6",
+  "checker_sha256": "9f01da955df8f20d00b0e3fee1449929fc6ed91973ecb72de42d7b6bf5aca322"
+}
