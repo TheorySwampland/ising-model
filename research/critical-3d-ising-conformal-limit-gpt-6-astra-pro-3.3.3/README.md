@@ -27,6 +27,8 @@
 
 [任意有限偶数枚远源](work/multiple-remote-source-records.md)则已有定量进展：完整单电流根簇记录的总变差由带实际源连接权重的两点桥和控制。若观察球半径为 \(r=m^\alpha\)、源数为 \(O(m^\gamma)\)，则任意固定 \(\alpha+\gamma<1/6\) 给出收敛，无需远源彼此按同一尺度分离。
 
+[奇数边界源的精确替代式](work/odd-port-ratio-obstruction.md)进一步分离了多点响应中尚未受控的部分。一般有限铁磁模型里，多点源比值未必在对应两点比值的凸包内，逐项取绝对值也不能补救。正确公式是一个两点比值的凸平均，再乘以两种源部门中“源簇所含远端源数量的期望”之比。已有两点幂界控制前者，后者仍需额外的源连接信息。三个边界源的定性零阶连续性已经由此前退火比较得到；本次没有将它重新列为未知。两个有限非均匀反例及带权身份都有精确有理数检查和独立复核。
+
 对尚缺的真空项，[原始文献通量审查](work/review-vacuum-return-flux.md)重建了 EGPS Lemma 6.1，明确 backbone 的首次到达切分及 mixed-domain switching，并得到三维跨环上界
 \[
 v_0(n,R)\le |\partial\Lambda_n|
@@ -49,10 +51,18 @@ v_0(n,R)\le |\partial\Lambda_n|
 
 [Boolean Ward 交换式](work/boolean-ward-consistency.md)也经过精确有限代数和独立复核：非导子余项必须保留；其适当光滑插入趋零。有界特征函数版本沿上述任意切线同样为 \(O(a)\)。这使响应的交换关系闭合，但右边的特殊共形方向导数仍待证明为零。原题的固定纯幂全极限与非高斯性均未由这些辅助场结果得到。
 
+后续[磁化率预算](work/susceptibility-tangent-budget.md)采用原始 unit 早已证明的 \(\chi_N/N^{4/3}\to\infty\)，在完整复核其来源与量词后，将任意已有切线的归一化进一步收紧为
+\[
+d_a=o(a^{13/6}),\qquad d_aa^{-3/2}=o(a^{2/3}).
+\]
+相应单生成元、接触及组合交换式的离散余项改善为 \(o(a^{7/6})\)。这是相对于同一格点场上连续测试算子的误差，没有主张自旋切线收敛的速度；连续共形响应的零值仍未得到。旧磁化率定理和其原参考归一化推论保留明确归属。
+
 ## 证明与复核
 
 | 主题 | 完整推导 | 独立复核 |
 |---|---|---|
+| 旧严格磁化率增长在任意切线上的归一化与 Ward 预算 | [susceptibility-tangent-budget.md](work/susceptibility-tangent-budget.md) | [review-susceptibility-tangent-budget.md](work/review-susceptibility-tangent-budget.md) |
+| 奇数边界源两种失效捷径、带权替代及剩余簇乘数 | [odd-port-ratio-obstruction.md](work/odd-port-ratio-obstruction.md) | [review-odd-port-ratio-obstruction.md](work/review-odd-port-ratio-obstruction.md) |
 | 正支撑源移动耦合、精确条件化与有界枢轴响应 | [parity-discrepancy-source-coupling.md](work/parity-discrepancy-source-coupling.md) | [review-source-switching-couplings.md](work/review-source-switching-couplings.md) |
 | 任意有限偶数枚远源的完整根簇记录比较 | [multiple-remote-source-records.md](work/multiple-remote-source-records.md) | [review-source-switching-couplings.md](work/review-source-switching-couplings.md) |
 | 真空 one-arm 出界通量的原文重建与三维变分界 | [review-vacuum-return-flux.md](work/review-vacuum-return-flux.md) | [review-vacuum-return-flux-independent.md](work/review-vacuum-return-flux-independent.md) |
@@ -86,4 +96,6 @@ v_0(n,R)\le |\partial\Lambda_n|
 
 对 e31752d27c01 的[原生路径容量审查](input/concurrent-refresh-e31752d27c01.md)保留另一 unit 的正确全尺度缺陷下界、原始源权重和独立增广实验。该下界仍可衰减；审查另外证明仅有很多路径顶点不足以提供不消失缺陷，所需的是原生法则下的空间分散或相关能量控制。
 
-七份可重跑的整数／有理数检查保存在本 unit。新加入的 [源 switching 检查](output/source-switching-checks.json)验证完整计数类别、带标签颜色纤维、精确条件化、远源权重及正偶计数捷径。[Boolean Ward 与接触代数](output/boolean-ward-structure-checks.json)检查全部四点环 Walsh 基底、七点星配置及极向量变换。既有 [退火删域与电流耦合](output/annealed-domain-checks.json)、[配对缺陷与矩阵序](output/paired-defect-contraction-checks.json)、[四面体代数](checks/virial-tetrahedra.json)、[单路径与删域比值](output/current-path-checks.json)及[同时路径与无源桥接](output/simultaneous-current-path-checks.json)保留。它们验证有限公式；临界无限体积估计另有证明，没有由有限枚举推断临界指数、非高斯性或共形极限。
+随后对 [6a32221c2060 的定向审查](input/concurrent-refresh-6a32221c2060.md)核对高斯接触、严格加权径向增长和原生容量的主链。其增强的全尺度缺陷下界仍可消失。实际阅读范围和未审来源链分开记录；本 unit 的新归一化预算只依赖其中复用的更早磁化率定理。
+
+八份可重跑的整数／有理数检查保存在本 unit。新加入的 [奇数边界源反例](output/odd-port-ratio-counterexamples.json)枚举全部 32／64 个自旋配置，并独立核对五点图的高温展开。[源 switching 检查](output/source-switching-checks.json)验证完整计数类别、带标签颜色纤维、精确条件化、远源权重及正偶计数捷径。[Boolean Ward 与接触代数](output/boolean-ward-structure-checks.json)检查全部四点环 Walsh 基底、七点星配置及极向量变换。既有 [退火删域与电流耦合](output/annealed-domain-checks.json)、[配对缺陷与矩阵序](output/paired-defect-contraction-checks.json)、[四面体代数](checks/virial-tetrahedra.json)、[单路径与删域比值](output/current-path-checks.json)及[同时路径与无源桥接](output/simultaneous-current-path-checks.json)保留。它们验证有限公式；临界无限体积估计另有证明，没有由有限枚举推断临界指数、非高斯性或共形极限。

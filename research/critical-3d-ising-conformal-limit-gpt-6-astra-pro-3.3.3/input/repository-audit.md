@@ -80,3 +80,26 @@ Ward 批最终以并发推进后的 `6a32221c206051b56da3ad854809823ecfca0572` �
 随后完成的[正支撑源移动耦合](../work/parity-discrepancy-source-coupling.md)与[多远源根簇界](../work/multiple-remote-source-records.md)均在本 unit 新建。标准 labelled switching 机制保留 Panis 和 ADC 的原始出处，有限阶乘平衡、条件化法则与临界 passage 另有完整证明。根研究者逐式复核，并用有理数检查器重跑全整数计数类别与固定总电流颜色纤维；具体 hash 与覆盖范围保存在[独立复核](../work/review-source-switching-couplings.md)。
 
 对 EGPS `arXiv:2510.23423v1` 的[真空返回通量审查](../work/review-vacuum-return-flux.md)只采用已完整重建的 Lemma 6.1 及其有限图依赖。根研究者、作者和另一独立研究者分别核对源部门、删除图、首次到达探索及无限体积量词。高维好区域 Lemma 2.17 没有作为三维输入；全文其他未审结论不因这次定向审查获得认证。
+
+源耦合与返回通量批已提交为 `498cd1dce9df633c6e676987932835ecd6cf58b2`，
+父提交为 `80c8e183d047a88f87735526d41d17044279d1e9`，
+树为 `4bebba63886f17f5fd53494fbe2dbaf750464e20`。
+此前的并发提交恰在 pro unit 添加五份固定端点缺陷文件，本 unit 没有外来变化；
+它们仅作为保留的并发内容，未在本批作为新的数学输入。
+发布核验确认本批十一份文件的 Git blob 与模式一致，
+其余 1151 个 blob 及模式保持不变，其中其他 unit 路径为 1091 个。
+
+[6a32221c2060 的定向来源审查](concurrent-refresh-6a32221c2060.md)
+随后将高斯接触、加权径向矩和原生容量的实际读取范围独立保存，
+没有将全部二十四份文件或未审的 Lee–Yang 链一并认证。
+本 unit 采用的更强归一化预算只依赖较早 plain unit 的两份磁化率证明；
+根研究者自行获取两份固定 blob，复算完整严格增长反证并独立检查应用。
+[推导](../work/susceptibility-tangent-budget.md)及
+[复核](../work/review-susceptibility-tangent-budget.md)
+明确区别同一格点场上的算子离散余项与自旋切线本身尚无速率的收敛。
+
+[奇数边界源比值研究](../work/odd-port-ratio-obstruction.md)
+保留两个有限非均匀铁磁图的精确反例、正确的源簇乘数分解，
+以及它与已经证明的三源定性零阶连续性的衔接。
+独立研究者重跑一次完整有理数枚举，输出与封存报告逐字节一致；
+该有限计算不替代齐次临界模型中的未证定量源模量。
