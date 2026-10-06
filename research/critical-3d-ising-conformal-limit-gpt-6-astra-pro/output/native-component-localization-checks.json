@@ -1,0 +1,154 @@
+{
+  "status": "passed",
+  "scope": "Finite exact regression only. Infinite critical localization rests on the written proof and cited inputs.",
+  "models": [
+    {
+      "name": "single",
+      "vertices": 1,
+      "edges": 0,
+      "variance": "1",
+      "native_records": 1,
+      "theta": "1",
+      "delta": "1",
+      "domains": 1,
+      "dominated_records": 1,
+      "factorization_checks": 1,
+      "log_supermodular_faces": 0,
+      "moment_modulus_checks": 13,
+      "max_escape": "0",
+      "local_cylinder_checks": 1
+    },
+    {
+      "name": "edge",
+      "vertices": 2,
+      "edges": 1,
+      "variance": "1",
+      "native_records": 1,
+      "theta": "1",
+      "delta": "1",
+      "domains": 2,
+      "dominated_records": 2,
+      "factorization_checks": 1,
+      "log_supermodular_faces": 1,
+      "moment_modulus_checks": 26,
+      "max_escape": "0",
+      "local_cylinder_checks": 3
+    },
+    {
+      "name": "weighted_path",
+      "vertices": 5,
+      "edges": 4,
+      "variance": "7",
+      "native_records": 4,
+      "theta": "41/49",
+      "delta": "43/49",
+      "domains": 8,
+      "dominated_records": 32,
+      "factorization_checks": 4,
+      "log_supermodular_faces": 80,
+      "moment_modulus_checks": 104,
+      "max_escape": "0",
+      "local_cylinder_checks": 84
+    },
+    {
+      "name": "cycle_opposite",
+      "vertices": 4,
+      "edges": 4,
+      "variance": "50/17",
+      "native_records": 8,
+      "theta": "497/625",
+      "delta": "41/50",
+      "domains": 4,
+      "dominated_records": 18,
+      "factorization_checks": 8,
+      "log_supermodular_faces": 24,
+      "moment_modulus_checks": 52,
+      "max_escape": "9/25",
+      "local_cylinder_checks": 84
+    },
+    {
+      "name": "chorded_cycle",
+      "vertices": 4,
+      "edges": 5,
+      "variance": "459/59",
+      "native_records": 16,
+      "theta": "21361/23409",
+      "delta": "21809/23409",
+      "domains": 4,
+      "dominated_records": 36,
+      "factorization_checks": 16,
+      "log_supermodular_faces": 24,
+      "moment_modulus_checks": 52,
+      "max_escape": "155/459",
+      "local_cylinder_checks": 20
+    },
+    {
+      "name": "zero_disconnected",
+      "vertices": 5,
+      "edges": 4,
+      "variance": "5",
+      "native_records": 2,
+      "theta": "17/25",
+      "delta": "17/25",
+      "domains": 8,
+      "dominated_records": 16,
+      "factorization_checks": 2,
+      "log_supermodular_faces": 80,
+      "moment_modulus_checks": 104,
+      "max_escape": "0",
+      "local_cylinder_checks": 84
+    },
+    {
+      "name": "cubic_cell",
+      "vertices": 8,
+      "edges": 12,
+      "variance": "4003/675",
+      "native_records": 108,
+      "theta": "399052361/512768288",
+      "delta": "12576201/16024009",
+      "domains": 64,
+      "dominated_records": 576,
+      "factorization_checks": 108,
+      "log_supermodular_faces": 1792,
+      "moment_modulus_checks": 832,
+      "max_escape": "3187/16012",
+      "local_cylinder_checks": 20
+    }
+  ],
+  "reflection_models": [
+    {
+      "name": "path_five",
+      "augmented_hitting_mass": "49/36",
+      "reflected_covariance": "49/36",
+      "native_hitting_probability": "0"
+    },
+    {
+      "name": "cycle_six",
+      "augmented_hitting_mass": "122537/133225",
+      "reflected_covariance": "333/365",
+      "native_hitting_probability": "17/4634"
+    },
+    {
+      "name": "ladder_six",
+      "augmented_hitting_mass": "370561/314721",
+      "reflected_covariance": "219/187",
+      "native_hitting_probability": "85/2422"
+    }
+  ],
+  "geometry_checks": 12544,
+  "totals": {
+    "domains": 91,
+    "dominated_records": 681,
+    "factorization_checks": 140,
+    "log_supermodular_faces": 2001,
+    "moment_modulus_checks": 1183,
+    "local_cylinder_checks": 296
+  },
+  "guards": [
+    "Repeated marks and singletons retained",
+    "Zero couplings and disconnected graphs",
+    "Own free-box source normalization retained",
+    "No current truncation or fitted critical parameter"
+  ],
+  "checker_sha256": "410038fa3276fed446c28f6e5c436264c7f3f56967973c34312e82dd86e92de6"
+}
