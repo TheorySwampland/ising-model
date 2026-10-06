@@ -7,8 +7,15 @@ This is an independent research unit for the [complete fixed-lattice target](inp
 * [work/source-audit.md](work/source-audit.md): original target, primary-source checks, and the adoption boundary for prior results.
 * [work/local-odd-field-projection.md](work/local-odd-field-projection.md): actual-model local odd-field projection, fixed defect amplitudes, a growing translation window, and the unresolved current entrance estimate.
 * [work/review-local-odd-field-projection.md](work/review-local-odd-field-projection.md): independent proof and primary-source review, including the finite-volume uniform-integrability correction.
+* [work/lee-yang-coordinates.md](work/lee-yang-coordinates.md): compact scalar-law coordinates, exact centered responses, a sharp finite-root error, and the remaining low-root estimate.
+* [work/fourth-moment-variance-reconstruction.md](work/fourth-moment-variance-reconstruction.md): quantitative recovery of variance ratios from a non-Gaussian anchor, and the resulting conditional full-field theorem.
+* [checks/README.md](checks/README.md): reproducible finite rational and numerical checks with their precise limits.
 * [input/provenance.json](input/provenance.json): fixed repository snapshot and input blob identities.
 
 The first priority is a fixed exponent and amplitude together with convergence of the complete field law along all meshes. Compactness after a variance-dependent normalization is already available; it does not settle either priority. The three earlier units are read-only research sources with equal standing.
 
 The strongest new unconditional result is that every fixed local odd observable has one spin amplitude: subtracting that multiple of the spin field gives a residual that vanishes along all real meshes, in every finite L^p on Schwartz tests and in law in strong S′. The local support remains fixed; this does not select a limit or a fixed power for the spin field itself.
+
+The strongest new conditional result is that convergence of all separately standardized positive-source shapes, together with one non-Gaussian limiting anchor, forces convergence of the whole variance-normalized field, all mixed Schwartz moments, and regular variation. Relative variance convergence need not be supplied separately: the fourth-moment theorem reconstructs it with an O(m⁻²+a) finite-mesh error. The actual shape convergence, persistent anchor, and fixed pure-power amplitude remain unproved.
+
+Proof audits: [Lee–Yang review](work/review-lee-yang-coordinates.md), [sharp-bound addenda](work/review-lee-yang-addenda.md), [fourth-moment review](work/review-fourth-moment-variance.md), and [independent fourth-moment review](work/review-fourth-moment-variance-independent.md).

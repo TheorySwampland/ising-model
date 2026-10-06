@@ -1,0 +1,310 @@
+{
+  "baseline_commit": "f0b3f4bdf6165b10c6b543626709258e0f2dc13d",
+  "check_counts": {
+    "exact_abstract_squared_mass_bounds": {
+      "checks": 13373,
+      "failures": 0
+    },
+    "exact_chain_low_moments": {
+      "checks": 8,
+      "failures": 0
+    },
+    "exact_current_parity_and_domination": {
+      "checks": 2216,
+      "failures": 0
+    },
+    "exact_finite_bond_defect_ratios": {
+      "checks": 330,
+      "failures": 0
+    },
+    "exact_two_source_binder_algebra": {
+      "checks": 3151,
+      "failures": 0
+    },
+    "numerical_abstract_entire_metric_comparison": {
+      "checks": 32064,
+      "failures": 0
+    },
+    "numerical_chain_characteristic_and_edge_inequality": {
+      "checks": 695,
+      "failures": 0
+    },
+    "numerical_chain_finite_root_completion": {
+      "checks": 88,
+      "failures": 0
+    },
+    "numerical_chain_source_derivatives": {
+      "checks": 240,
+      "failures": 0
+    },
+    "numerical_truncated_integer_currents": {
+      "checks": 104,
+      "failures": 0
+    }
+  },
+  "dependencies": "Python standard library only",
+  "failures": [],
+  "numerical_precision": "binary64, not validated interval arithmetic",
+  "passed": true,
+  "python_version": "3.12.14",
+  "reproduce": "uv run --offline python checks/check_research_identities.py",
+  "scope": "Exact finite-graph rational identities and finite binary64 analytic samples. This is not a proof of any infinite-volume or scaling-limit conclusion, and it does not establish a critical non-Gaussian anchor.",
+  "script_sha256": "6eecd536121f6d81127853c46723c518b9bdfa6454084e338ca9755090af9d46",
+  "sections": {
+    "binder_identities": {
+      "independent_two_spin_comparison_only": [
+        {
+          "bias": "-3",
+          "bias_divided_by_q_squared": "-12",
+          "m": 2,
+          "reconstructed_ratio": "1",
+          "variance_ratio": "4"
+        },
+        {
+          "bias": "-36/25",
+          "bias_divided_by_q_squared": "-576/25",
+          "m": 4,
+          "reconstructed_ratio": "64/25",
+          "variance_ratio": "4"
+        },
+        {
+          "bias": "-132/289",
+          "bias_divided_by_q_squared": "-8448/289",
+          "m": 8,
+          "reconstructed_ratio": "1024/289",
+          "variance_ratio": "4"
+        },
+        {
+          "bias": "-516/4225",
+          "bias_divided_by_q_squared": "-132096/4225",
+          "m": 16,
+          "reconstructed_ratio": "16384/4225",
+          "variance_ratio": "4"
+        },
+        {
+          "bias": "-2052/66049",
+          "bias_divided_by_q_squared": "-2101248/66049",
+          "m": 32,
+          "reconstructed_ratio": "262144/66049",
+          "variance_ratio": "4"
+        }
+      ],
+      "overlapping_sources_included": true,
+      "positive_source_pairs": 121,
+      "q_values": [
+        "0",
+        "1/4",
+        "1/2",
+        "1",
+        "2"
+      ]
+    },
+    "bond_defect_ratios": {
+      "defect_source_cases": 163,
+      "includes_increased_and_decreased_positive_couplings": true,
+      "zero_or_negative_couplings_not_used_for_positive_amplitude_claim": true
+    },
+    "compact_squared_mass_coordinates": {
+      "extra_metric_comparison": "For h(0)=0 and Lip(h)<=1, x*h(x) changes by at most |x^2-y^2|; summing yields W1(nu_p,nu_q)<=sum|p_j^2-q_j^2|.",
+      "finite_rational_parameter_sequences": 80,
+      "maximum_entire_error_divided_by_squared_metric_bound": 0.9995804057238511,
+      "maximum_interpolation_derivative_error": 5.551115123125783e-17,
+      "ordered_pairs": 6400,
+      "parameter_warning": "The abstract compact parameters tested here are not asserted to be probability mgfs; the entire-function bounds are analytic statements.",
+      "universal_tail_equality_examples": [
+        {
+          "mass": "1/2",
+          "retained_roots": 1,
+          "squared_tail": "1/4",
+          "total_equal_masses": 2
+        },
+        {
+          "mass": "1/4",
+          "retained_roots": 2,
+          "squared_tail": "1/8",
+          "total_equal_masses": 4
+        },
+        {
+          "mass": "1/6",
+          "retained_roots": 3,
+          "squared_tail": "1/12",
+          "total_equal_masses": 6
+        },
+        {
+          "mass": "1/8",
+          "retained_roots": 4,
+          "squared_tail": "1/16",
+          "total_equal_masses": 8
+        },
+        {
+          "mass": "1/10",
+          "retained_roots": 5,
+          "squared_tail": "1/20",
+          "total_equal_masses": 10
+        },
+        {
+          "mass": "1/12",
+          "retained_roots": 6,
+          "squared_tail": "1/24",
+          "total_equal_masses": 12
+        },
+        {
+          "mass": "1/14",
+          "retained_roots": 7,
+          "squared_tail": "1/28",
+          "total_equal_masses": 14
+        },
+        {
+          "mass": "1/16",
+          "retained_roots": 8,
+          "squared_tail": "1/32",
+          "total_equal_masses": 16
+        },
+        {
+          "mass": "1/18",
+          "retained_roots": 9,
+          "squared_tail": "1/36",
+          "total_equal_masses": 18
+        },
+        {
+          "mass": "1/20",
+          "retained_roots": 10,
+          "squared_tail": "1/40",
+          "total_equal_masses": 20
+        },
+        {
+          "mass": "1/22",
+          "retained_roots": 11,
+          "squared_tail": "1/44",
+          "total_equal_masses": 22
+        },
+        {
+          "mass": "1/24",
+          "retained_roots": 12,
+          "squared_tail": "1/48",
+          "total_equal_masses": 24
+        },
+        {
+          "mass": "1/26",
+          "retained_roots": 13,
+          "squared_tail": "1/52",
+          "total_equal_masses": 26
+        },
+        {
+          "mass": "1/28",
+          "retained_roots": 14,
+          "squared_tail": "1/56",
+          "total_equal_masses": 28
+        },
+        {
+          "mass": "1/30",
+          "retained_roots": 15,
+          "squared_tail": "1/60",
+          "total_equal_masses": 30
+        },
+        {
+          "mass": "1/32",
+          "retained_roots": 16,
+          "squared_tail": "1/64",
+          "total_equal_masses": 32
+        }
+      ]
+    },
+    "current_identities": {
+      "direct_chain_current_cutoff_per_edge": 22,
+      "direct_factorial_orders_per_edge": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "exact_graphs": [
+        {
+          "edges": 2,
+          "even_source_sets": 4,
+          "factorial_orders_per_edge": [
+            0,
+            1,
+            2
+          ],
+          "graph": "chain_3",
+          "overlapping_source_boundary_pairs": 9,
+          "vertices": 3
+        },
+        {
+          "edges": 3,
+          "even_source_sets": 4,
+          "factorial_orders_per_edge": [
+            0,
+            1,
+            2
+          ],
+          "graph": "triangle_3",
+          "overlapping_source_boundary_pairs": 9,
+          "vertices": 3
+        },
+        {
+          "edges": 5,
+          "even_source_sets": 8,
+          "factorial_orders_per_edge": [
+            0,
+            1,
+            2
+          ],
+          "graph": "square_with_diagonal_4",
+          "overlapping_source_boundary_pairs": 43,
+          "vertices": 4
+        }
+      ],
+      "maximum_analytic_truncation_allowance": 4.554232755631199e-23,
+      "maximum_binary64_error": 5.551115123125783e-17
+    },
+    "three_spin_chain": {
+      "at_zero_entire_derivative_cases_included": true,
+      "characteristic_function": "(9 cos(3 theta) + 7 cos(theta))/16",
+      "coupling": "J = log(3)/2; tanh(J) = 1/2",
+      "exact_root_family_responses": {
+        "middle_zero_family": [
+          "2/5",
+          "1/5",
+          "2/5"
+        ],
+        "outer_zero_families": [
+          "3/10",
+          "2/5",
+          "3/10"
+        ],
+        "total_middle_family_mass": "2/11",
+        "total_outer_family_mass": "9/11"
+      },
+      "finite_difference_method": "central Richardson, h=1e-4 and h/2",
+      "fourth_moment": "46",
+      "inverse_fourth_remaining_tail_upper_bound": 2.331533347800018e-13,
+      "inverse_square_remaining_tail_upper_bound": 6.144091180494484e-05,
+      "maximum_chain_vs_gaussian_error_divided_by_metric_bound": 0.9864946329453771,
+      "maximum_characteristic_error": 0.0,
+      "maximum_completion_error_divided_by_sharp_bound": 0.10682763831154109,
+      "maximum_entire_source_derivative_error": 3.5007497855461626e-13,
+      "maximum_entire_source_derivative_tail_allowance": 3.881055908251081e-11,
+      "maximum_mass_derivative_error": 4.1496181490963124e-12,
+      "maximum_root_derivative_error": 4.165201517025707e-11,
+      "minimum_sampled_edge_inequality_slack": -2.220446049250313e-16,
+      "nonmonotone_source_direction_included": true,
+      "positive_zero_families": [
+        "theta0 + k*pi",
+        "pi/2 + k*pi",
+        "pi - theta0 + k*pi"
+      ],
+      "root_blocks_retained_for_series_checks": 1800,
+      "root_mass": "4/(11*rho_j^2)",
+      "roots_retained_for_series_checks": 5400,
+      "standardized_fourth_deficit": "179/121",
+      "theta0": "acos(sqrt(5)/3)",
+      "variance": "11/2"
+    }
+  },
+  "title": "Finite mathematical regression checks for critical-Ising research",
+  "total_checks": 52269,
+  "total_failures": 0
+}

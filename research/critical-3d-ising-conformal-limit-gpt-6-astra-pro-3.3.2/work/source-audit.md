@@ -235,4 +235,18 @@ The most economical starting point is the already available reduction to the act
 4. A nonvanishing fourth connected witness and higher Möbius covariance once a limit is constructed.
 
 Possible methods remain open, but repeating tightness, a Tauberian equivalence, a scale-flow reformulation or a generic positive-spectrum counterexample would not materially advance the initial priority. The report found no rigorous contradiction to the exact target and no source theorem closing its normalization or full-sequence gaps.
+## Accepted-version and recent-source check, 2026-10-06
+
+The version history of [Panis's IIC paper](https://arxiv.org/abs/2406.15243) lists v2, dated 2025-11-27, as the accepted version. The [retrieved PDF](https://arxiv.org/pdf/2406.15243.pdf) identifies itself as arXiv:2406.15243v2. The free-current definition, the complete mixing statement and scope paragraph, the local-limit argument, and the entrance/decoupling proof were checked against the v1 inputs used above.
+
+| Input used here | Pinned v1 location | Accepted v2 location | Scope relevant here |
+|---|---|---|---|
+| Free current law | After (2.7) | After (2.7), p. 10 | Infinite limit of finite free currents |
+| Local mixing and endpoint replacement | Theorem 2.4, (2.8)–(2.10) | Theorem 2.5, same equations, p. 10 | d≥3; fixed inner radius; qualitative in d=3 |
+| Local current IIC | Theorem 3.1 | Theorem 3.1, pp. 11–12 | All distant endpoints and directions; s=t=1 is included |
+| Backbone entrance cost | Section 5 | (5.15), p. 27 | The same r²/m term persists |
+
+The independent unit's local-odd amplitude and two-window arguments therefore keep their stated inputs. The theorem numbering in the proof remains explicitly pinned to v1. Stronger nonlocal assertions are not adopted.
+
+[Duminil-Copin–Panis 2404.05700](https://arxiv.org/abs/2404.05700) still lists the inspected v2 as its latest version. [Panis 2608.24868v1](https://arxiv.org/html/2608.24868v1), Theorems 1.1–1.2 and Corollary 1.4, gives near-critical mass bounds in d≥4. Those conclusions do not supply a three-dimensional normalization or law limit and are not used as such.
 
