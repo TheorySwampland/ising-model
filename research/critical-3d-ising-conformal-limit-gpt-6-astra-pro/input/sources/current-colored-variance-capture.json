@@ -1,0 +1,93 @@
+{
+  "research_date": "2026-10-06",
+  "baseline": "b9f89a746ec93a45897366370e86a1d2cbf63a2c",
+  "original_obligations": [
+    "O2",
+    "O3"
+  ],
+  "exact_scope": "Uniform O(1/L) capture of the original source variance by actual two-replica colored-FK fragments in a radius-LN buffer for critical nearest-neighbor Ising on Z^3, via a source-tilted current/colored coupling. No positive critical fourth defect or completed CFT obligation.",
+  "primary_inputs": [
+    {
+      "id": "CURRENT_FK_SPRINKLING",
+      "authors": "Titus Lupu and Wendelin Werner",
+      "title": "A note on Ising random currents, Ising-FK, loop-soups and the Gaussian free field",
+      "arxiv": "1511.05524",
+      "doi": "10.1214/16-ECP4733",
+      "url": "https://arxiv.org/abs/1511.05524",
+      "scope": "Historical attribution for single-current plus independent Bernoulli coupling; the finite identity, including sources and unequal couplings, is fully proved in Section 2."
+    },
+    {
+      "id": "SOURCED_SPRINKLING",
+      "authors": "Hugo Duminil-Copin, Christophe Garban, Vincent Tassion",
+      "title": "Long-Range Order for Critical Book-Ising and Book-Percolation",
+      "doi": "10.1007/s00220-023-04856-w",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10719209/",
+      "location": "Coupling paragraph immediately preceding the proof of Lemma 21",
+      "used": "Explicit sourced-current plus Bernoulli(1-exp(-beta)) construction of FK with p=1-exp(-2beta), conditioned on even source parity in each component.",
+      "excluded": "Book-graph ordering and planar critical estimates."
+    },
+    {
+      "id": "COLORED_REPRESENTATION",
+      "authors": "Diederik van Engelenburg, Lorca Heeney, Marcin Lis",
+      "title": "Double cluster swapping for spin models: Pfaffian relations and sharpness",
+      "arxiv": "2609.01362v1",
+      "url": "https://arxiv.org/html/2609.01362v1",
+      "location": "Sections 3.2–3.4",
+      "used": "Finite two-replica Ginibre rotation and conditional doubled-coupling FK representation; its zero-field Ising case is reconstructed.",
+      "excluded": "No FKG statement for the uncolored union, no domain monotonicity of restricted uncolored connectivity, no CFT theorem."
+    },
+    {
+      "id": "SLIDING_IR",
+      "authors": "Michael Aizenman and Hugo Duminil-Copin",
+      "arxiv": "1912.07973v4",
+      "url": "https://arxiv.org/html/1912.07973v4",
+      "location": "Theorem 5.6 (5.24), Proposition 5.1",
+      "used": "The dimension d>2 sliding-scale susceptibility bound and MMS, already inside the pinned native localization theorem.",
+      "excluded": "The dimension-four Gaussian scaling-limit theorem."
+    }
+  ],
+  "pinned_project_dependencies": [
+    {
+      "path": "work/native-component-finite-volume-localization.md",
+      "commit": "b9f89a746ec93a45897366370e86a1d2cbf63a2c",
+      "git_blob_sha1": "7884d5518d30a644b4882b25fff05251cf61dc5a",
+      "used": "Equations (16)–(21): local parity convergence and original critical source-averaged native escape <= min(1,324000 K^2 N/(R-N)). The earlier proof reconstructs the reflected screen, critical uniqueness passage, and infrared constants.",
+      "qualification": "Inherited analytic deduction inspected; its exact checker was rerun, not used as a substitute for the proof."
+    },
+    {
+      "path": "work/fragment-field-transport.md",
+      "commit": "b9f89a746ec93a45897366370e86a1d2cbf63a2c",
+      "git_blob_sha1": "f4601ab8d951305c9803ecd813c9788bae00b965",
+      "used": "Sections 1–3: source-biased sign inheritance, local H^{-s}, and fixed mixed-moment transport under omitted variance. Inspected through live connector.",
+      "qualification": "The new capture theorem supplies its previously missing growing-source hypothesis."
+    },
+    {
+      "path": "work/fk-fragment-variance-brackets.md",
+      "commit": "b9f89a746ec93a45897366370e86a1d2cbf63a2c",
+      "used": "Original-variance fourth-defect bracket; the required conditional-coloring and Holder proof is repeated in Section 6.",
+      "qualification": "No arbitrary-filtration positivity or statistical confidence-interval interpretation."
+    }
+  ],
+  "new_proof_content": [
+    "Total-current allocation counting identifies the overlap law under the positive source-connection tilt.",
+    "Conditionally on overlap, the standard sourced sprinkling lemma gives exact colored geometry and edgewise inclusion of the original single-current odd graph.",
+    "Quadratic-source size bias converts missing actual fragment variance into a missed source connection, bounded by native escape.",
+    "Finite outer-box passage plus the pinned uniform native escape estimate yields actual critical colored capture and installs it in existing field/defect criteria."
+  ],
+  "scope_exclusions": [
+    "No proof of E_col Q_B >= variance of a free-buffer spin source.",
+    "No bound on plus-boundary r^3 m_r^2/chi_r.",
+    "No claim that complete colored clusters remain in the buffer.",
+    "No assertion of all random-overlap-domain Gibbs uniqueness.",
+    "No automatic extension to query graphs depending on the sampled geometry.",
+    "No non-Gaussian critical-limit lower bound, pure-power normalization, uniqueness, or conformal covariance.",
+    "No independent-agent or formal verification claim; no literature-priority claim."
+  ],
+  "checks": {
+    "command": "uv run --offline python checks/check_current_colored_capture.py --output output/current-colored-capture-checks.json",
+    "report": "output/current-colored-capture-checks.json",
+    "checker_sha256": "19eb4add3d738518305e03d9c07ce278c6c619c18a2397cb69a0e3742e7fdb83",
+    "replay": "A second run produced byte-identical output; the inherited native-localization checker was also replayed against its pinned report.",
+    "repository_consistency": "Not run: ordinary Git DNS fails and the working copy is partial. The full-checkout checker was not weakened. No central generated view was regenerated."
+  }
+}
