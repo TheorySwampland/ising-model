@@ -4,6 +4,8 @@ Ising 3.3.1. Research date: 2026-10-06. Inspected remote baseline: `12782123354e
 
 The native path argument needs either additional native spatial spread or a justified transfer from two independent augmented clusters. This batch tests the latter route rather than asserting that branch capacities add. It gives an exact finite-forest formula, a sharp logarithmic continuity bound, and an exact series composition rule for two-terminal blocks. A square calculation extends the bound to chains containing genuine cycles and disproves compressing a block to an edge on the basis of its two-point function alone. None of these statements proves the corresponding bound on the full critical cubic lattice.
 
+Subsequent result: [parallel source sectors](parallel-augmentation-modulus.md) refute the unit-coefficient logarithmic envelope as a general finite-graph input, using a six-cycle and a separate common-source example. The forest and serial-square theorems below remain valid. The new note proves a coefficient-six logarithmic bound on all recursively constructed two-terminal series-parallel networks, only for its stated repeated-root and pendant-source experiments; the full critical common-source comparison remains open.
+
 [Source record](../input/sources/augmentation-relay-log-modulus.json) | [Exact checker](../checks/check_augmentation_relay.py) | [Self-review](review-augmentation-relay-log-modulus.md)
 
 ## 1. Three distinct contact experiments

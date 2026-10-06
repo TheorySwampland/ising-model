@@ -1,0 +1,53 @@
+{
+  "unit": "Ising 3.3.1",
+  "research_date": "2026-10-06",
+  "baseline": "6564870944b493157f007b4cdd11c36293a12501",
+  "original_obligations": [
+    "O3"
+  ],
+  "scope": "Finite rooted two-terminal serial/parallel current-contact composition, failure of the unit logarithmic modulus, and size-uniform replacement moduli on the recursively specified class. No critical common-source upper comparison.",
+  "new_results": [
+    "Parallel blocks have t=(t1+t2)/(1+t1*t2), eta=1-(1-eta1)*(1-eta2)/(1+t1*t2)^4, from retained induced uv source sectors.",
+    "A uniform six-cycle at K=log 7 violates eta<=q*(1-log q), certified above the rational upper bound 1-(1-q)^2/2.",
+    "Serial repetition preserves the violation as q tends to zero. Pendant tails give four distinct macroscopically separated labels in a fixed-coupling nearest-neighbor subgraph.",
+    "Five parallel twelve-edge paths at K=log 50 with the same source supported on both ports also violate the unit envelope, at a defect close to one.",
+    "Every recursively constructed two-terminal series-parallel network has eta<=min(1,q*(1+6*log(1/q)),2*sqrt(q)-2*q^(3/2)+q^2) in the opposite repeated-root experiment."
+  ],
+  "primary_input": {
+    "authors": [
+      "Michael Aizenman",
+      "Hugo Duminil-Copin"
+    ],
+    "title": "Marginal triviality of the scaling limits of critical 4D Ising and phi4 models",
+    "arxiv": "1912.07973v4",
+    "url": "https://arxiv.org/html/1912.07973v4",
+    "locations": [
+      "Section 3 current weights and switching, equation (3.11)",
+      "Appendix A.1 complete-component factorization",
+      "Appendix A.2 equation (A.10)"
+    ],
+    "used": "Finite current weights, repeated-mark physical contact identity and the double-sourceless root connection G(u,v)^2. The new block rules are proved by direct raw-weight factorization.",
+    "excluded": "No four-dimensional scaling theorem, generic current FKG ordering, k>2 visit-chain estimate, or critical two-point exponent."
+  },
+  "prior_own_proof": {
+    "repository": "ACACIA0047/ising-model",
+    "commit": "6564870944b493157f007b4cdd11c36293a12501",
+    "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/augmentation-relay-log-modulus.md",
+    "blob_before_annotation": "7b69316cce7613d82bfbf70275de342a055891c1",
+    "used": "Forest formula, its sharp logarithmic envelope, and serial block composition. Relevant finite arguments read and rederived. The general unit modulus there was only a candidate, not a theorem.",
+    "amendment": "A subsequent-result paragraph identifies the new counterexamples and narrower surviving theorem; the valid old theorem is unchanged."
+  },
+  "verification": {
+    "kind": "Written derivation, mathematical self-review and independent exact finite spin/current calculations; not independent-agent or formal certification.",
+    "checker": "checks/check_parallel_augmentation.py",
+    "checker_sha256": "0c85ee70b2997f676ca1e9848e86a9f9caab553cd83ac71876e372aadf807f4c",
+    "immutable_oracle": "checks/check_defect_controlled_hole_neutrality.py",
+    "immutable_oracle_blob": "3eea394a3bfd180b15b378042a25e55e97f763c1",
+    "immutable_oracle_sha256": "44a765d846599cca5ad663df4f6f37945be4004c7eb6a2b0f4c494638cd32dc6",
+    "report": "output/parallel-augmentation-checks.json",
+    "large_common_source_example": "Analytic branch estimate and exact proven composition, not raw enumeration of the 57-site model.",
+    "proof_blob": "fc0d065ef38c84e302d996a60b56d4e7bffa23d8"
+  },
+  "remaining_gap": "A vanishing modulus for the original common smooth source on the full critical cubic lattice is unproved. The rooted series-parallel theorem does not imply it. Native capacity spread, O1/O2/O4/O5 also remain unproved.",
+  "maintenance": "Only Ising 3.3.1 changes. Full checkout consistency check unrun; central generated views not regenerated. No validation rule relaxed."
+}
