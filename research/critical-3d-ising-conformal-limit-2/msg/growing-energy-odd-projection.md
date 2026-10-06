@@ -260,3 +260,5 @@ The new input is uniform control of centered thermal count insertions under boun
 The blocks remain microscopic relative to \(N\). The theorem proves neither \(\lambda_R\to0\), a limit for \(\lambda_R\), energy-variance vanishing, a macroscopic response lower bound, nor Gaussian exclusion. Its count bound does not supply a mass lower bound for a native or augmented current component.
 
 The number of blocks and source labels is fixed in every exponential estimate; no bound for an unbounded source sector produced by adaptive exploration follows.
+
+The subsequent [rooted thermal response theorem](rooted-thermal-response.md), with [independent review](rooted-thermal-response-review.md), gives a decaying power lower bound on the unit-box coefficient and controls the actual additive thermal amplitude through a positive finite-current bridge projection. It does not remove this theorem's separation condition or establish a nonvanishing coefficient.
