@@ -1,0 +1,238 @@
+# Source and target audit for the new independent Ising unit
+
+Audit date: 2026-10-06. Repository snapshot: **f0b3f4bdf6165b10c6b543626709258e0f2dc13d**. Existing research units were read only. This report is an input audit, not a certification of every inherited proof or a solution of the original problem.
+
+## 1. Exact target
+
+The two older units have the same mathematical target. The model is the ferromagnetic nearest-neighbor, unit-coupling, zero-field Ising model on \(\mathbb Z^3\), in the infinite-volume limit of free-boundary box Gibbs measures at \(\beta_c\). The target is existence of \(\Delta_\sigma\in(1/2,1)\) and one constant \(c>0\) such that
+
+\[
+\Phi_a(f)=c\,a^{3-\Delta_\sigma}\sum_x\sigma_x f(ax)
+\]
+
+converges for every mesh \(a\downarrow0\), without extraction, in \(\mathcal S'(\mathbb R^3)\), with all mixed real Schwartz moments. The limit must satisfy scalar OS regularity, Euclidean invariance, symmetry, reflection positivity and clustering; be non-Gaussian; have smooth separated correlations and \(S_2(x,y)=|x-y|^{-2\Delta_\sigma}\); and satisfy scalar covariance under every permitted Möbius map, including special conformal maps on their finite domains.
+
+The strongest interpretation of “fixed pure-power normalization” is essential: replacing \(c\,a^{3-\Delta_\sigma}\) by a variance normalizer, or by that power times an unspecified slowly varying factor, leaves an explicit obligation open.
+
+Pinned problem:
+https://github.com/ACACIA0047/ising-model/blob/f0b3f4bdf6165b10c6b543626709258e0f2dc13d/research/critical-3d-ising-conformal-limit/input/problem.md
+
+The second unit’s corresponding input agrees mathematically:
+https://github.com/ACACIA0047/ising-model/blob/f0b3f4bdf6165b10c6b543626709258e0f2dc13d/research/critical-3d-ising-conformal-limit-2/input/problem.md
+
+The authoritative upstream problem is pinned by both inputs to:
+https://github.com/chimingchang/theoretical-physics-research-atlas/blob/d0c8131eb9f51453042d264498160cf9bb410486/research/problems/13-three-dimensional-ising-limit.md
+
+## 2. What the source literature actually supplies
+
+### Critical Gibbs-state uniqueness
+
+Aizenman–Duminil-Copin–Sidoravicius, **1311.1937v3**, Theorem 1.2 and Corollary 1.4, applies to the present translation-invariant finite-range ferromagnet. Reflection positivity and transience of the associated nearest-neighbor walk in dimension three give the vanishing critical magnetization and a unique critical Gibbs state. Appendix B relates the continuity statements. This is uniqueness of the microscopic Gibbs measure at fixed lattice spacing. It does not imply uniqueness under changing mesh.
+
+Primary full text:
+https://arxiv.org/html/1311.1937v3
+
+Primary version record:
+https://arxiv.org/abs/1311.1937
+
+### Quantitative two-point information
+
+Duminil-Copin–Panis, **2404.05700v2**, has the correct state and model. For \(q(n)=G(ne_1)\), Theorem 1.3 at \(\beta_c\) gives
+
+\[
+q(n)\left[\chi_{4n}+n\sum_{0\le k\le4n}(k+2)q(k)\right]\ge c_*>0.
+\]
+
+Its sharp length is infinite at criticality. Theorem 1.5 says \(\eta\le1/2\) **if the exponent exists**. Theorem 1.8 gives \(B(\beta_c)=\sum_xG(x)^2=\infty\) in \(d=3,4\). The elementary infrared and Simon–Lieb comparisons give \(c(1+n)^{-2}\le q(n)\le C(1+n)^{-1}\), with MMS linking directions. The source does not state an unconditional pointwise \(n^{-3/2}\) lower envelope, exponent existence, regular variation, or asymptotic amplitude.
+
+Primary full text and exact theorem anchors:
+https://arxiv.org/html/2404.05700v2
+https://arxiv.org/html/2404.05700v2#S1.Thmtheorem3
+
+The author’s name is **Romain Panis**; inherited metadata elsewhere has occasionally misnamed him.
+
+### Transfer positivity and sliding-scale infrared bound
+
+Aizenman–Duminil-Copin, **1912.07973v4**, Proposition 5.3 and its spectral appendix supply the transfer representation; Section 5’s sliding-scale theorem is explicitly for nearest-neighbor models in \(d>2\) and \(\beta\le\beta_c\):
+
+\[
+\frac{\chi_L}{L^2}\le\frac{C(d)}{\beta_c}\frac{\chi_\ell}{\ell^2},
+\qquad L\ge\ell\ge1.
+\]
+
+The proposition’s displayed spectral statement initially has \(\beta<\beta_c\); the critical passage must be supplied by continuity, or directly through free finite-section transfer matrices. The old scale-drift note gives the latter. These auxiliary results are dimension-three inputs. The paper’s main Gaussian scaling-limit theorem is dimension four and cannot be imported as a theorem for this model.
+
+Primary record:
+https://arxiv.org/abs/1912.07973
+
+Journal record:
+https://annals.math.princeton.edu/2021/194-1/p03
+
+The archived author TeX was read directly at the pinned repository path:
+https://github.com/ACACIA0047/ising-model/blob/f0b3f4bdf6165b10c6b543626709258e0f2dc13d/research/critical-3d-ising-conformal-limit/input/arxiv/1912.07973v4/source/4D_triviality_June_2021_final.tex
+
+### Strong Schwartz-dual tightness
+
+Biermé–Durieu–Wang, *Generalized random fields and Lévy’s continuity theorem on the space of tempered distributions*, Lemma 5.2 and Theorem 5.1 / Theorem 2.3, explicitly use the strong topology. Equicontinuity of the characteristic functionals yields tightness; pointwise convergence to a functional continuous at zero yields weak convergence of laws for the strong topology. The current author PDF contains exactly the results cited in the old compactness note.
+
+Primary PDF:
+https://idpoisson.fr/bierme/Recherche/Publications/LevyTheorem.pdf
+
+### Papers whose titles can misleadingly suggest a solved obligation
+
+* Rychkov–Simmons-Duffin–Zan, **1612.02436**, extracts the critical four-point function from conformal bootstrap data. Its non-Gaussianity conclusion is not a construction of the specified nearest-neighbor scaling law. Primary record: https://arxiv.org/abs/1612.02436 .
+* Panis, **2406.15243v2**, constructs the local IIC limit in \(d\ge3\), but the susceptibility amplitude asymptotic in that paper requires \(d>4\). Its convergence is a distant-source conditioning limit of cluster configurations, not a dilation limit of spin fields. Primary record: https://arxiv.org/abs/2406.15243 .
+* Panis, **2608.24868v1**, proves near-critical mass statements in \(d\ge4\). No direct three-dimensional normalization theorem follows. Primary record: https://arxiv.org/abs/2608.24868 .
+* Duminil-Copin–Markar–Panis–Slade, **2605.21438**, has an abstract black-box framework for \(d>2\), but its listed Ising applications are above the upper critical dimension; the model hypotheses must be verified before invoking the abstract dimensional range. Primary record: https://arxiv.org/abs/2605.21438 .
+
+Current Panis publication/preprint list, read on the audit date:
+https://www.unige.ch/~panisr/research.html
+
+The bounded search and those primary checks found no previously overlooked theorem resolving fixed pure powers or full-sequence convergence for the exact \(d=3\) model. This is a coverage statement, not a claim of exhaustive literature absence.
+
+## 3. Existing normalization results that should be reused rather than reproduced
+
+Let \(N=1/a\), \(p=2\Delta_\sigma\), and
+
+\[
+V_N=\operatorname{Var}\!\left(\sum_x\sigma_x\psi(x/N)\right)
+\]
+
+for one fixed nonnegative smooth plateau \(\psi\).
+
+### Compactness and automatic moments: rechecked
+
+The old compactness proof uses the all-order Ising pairing bound, repeated sites included. A bound on \(V_N\) after the chosen scalar normalization controls the variance of every Schwartz test: partition the lattice into translated cubes of physical size between \(1/2\) and \(1\), use covariance positivity, and sum a rapidly decaying envelope. The corresponding characteristic functionals are equicontinuous.
+
+Conversely, scalar tightness of the positive plateau smear forces bounded variance, because
+
+\[
+\mathbb E X^4\le3(\mathbb EX^2)^2,\qquad
+\mathbb P\!\left(|X|\ge\sqrt{\mathbb EX^2/2}\right)\ge1/12.
+\]
+
+The higher pairing bounds then give uniform integrability for every mixed Schwartz product. Hence, for this lattice family, **law convergence already entails the requested mixed-moment convergence**. That step is not another independent physical assumption.
+
+With \(b_a=V_{1/a}^{-1/2}\), every sequence has a further nonzero distribution-valued limit, its plateau variance remaining one. This is an unconditional normalized subsequence theorem. **Neither old unit establishes an unconditional non-Gaussian subsequence.**
+
+Full derivation:
+https://github.com/ACACIA0047/ising-model/blob/f0b3f4bdf6165b10c6b543626709258e0f2dc13d/research/critical-3d-ising-conformal-limit/work/compactness-route.md
+
+### Regular variation, amplitude, and law shape are distinct
+
+The old normalization-flow and scale-drift notes already prove:
+
+* Full convergence of the variance-normalized covariance forces regular variation of \(b(a)\).
+* It is enough for this scalar conclusion to have the variance-ratio limits for dilations 2 and 3; an irrational ratio of logarithms is the key.
+* Writing \(b(a)=a^\kappa\ell(1/a)\), a nonzero finite pure-power limit needs the additional \(\ell(N)\to\ell_\infty\in(0,\infty)\).
+* With \(t=\log N\) and \(k(t)=\frac12\partial_t\log V_{e^t}\), regular variation is equivalent to \(k(t)\to\kappa\), using the proved uniform derivative bounds.
+* Constant amplitude is equivalent to convergence of \(\int^\infty[k(t)-\kappa]\,dt\) to a finite real number. Absolute integrability suffices, but is stronger than necessary.
+* Full-law convergence still needs Cauchy control of a determining characteristic-functional family, or the full moment hierarchy. Covariance uniqueness alone is insufficient.
+
+These claims were checked at the displayed algebra and compactness level; their difference between scalar normalizer and full law is correct.
+
+Pinned derivations:
+https://github.com/ACACIA0047/ising-model/blob/f0b3f4bdf6165b10c6b543626709258e0f2dc13d/research/critical-3d-ising-conformal-limit/work/normalization-flow.md
+https://github.com/ACACIA0047/ising-model/blob/f0b3f4bdf6165b10c6b543626709258e0f2dc13d/research/critical-3d-ising-conformal-limit/work/scale-drift.md
+
+### Axial asymptotic reduction: rechecked conditional on inherited radiality
+
+The second old unit already derives, for \(1<p<2\),
+
+\[
+G(ne_1)\sim A n^{-p}
+\quad\Longleftrightarrow\quad
+\text{full Schwartz covariance convergence with }c=A^{-1/2}.
+\]
+
+The forward implication uses an inherited theorem making every covariance tangent radial; it is not elementary MMS alone. Its proof uses axial regular variation, an additive gradient bound, compactness away from zero, and a Potter-type envelope with exponent below 3 to suppress contact mass. Radiality then identifies every tangent as the unit Riesz kernel. Riemann sums and rapid test decay give full covariance convergence, including arbitrary real meshes.
+
+For the positive transfer measure \(q(n)=\int e^{-ns}\,d\mu(s)\), this is equivalent to
+
+\[
+M(s):=\mu([0,s])\sim \frac{A}{\Gamma(p+1)}s^p.
+\]
+
+The self-contained Tauberian proof is sound: rescale \(\mu\), use bounded mass on compact intervals and exponential Laplace tails, identify every vague limit by Laplace uniqueness. The coefficient \(\Gamma(p+1)\) is correct. This reduction still does not prove the required asymptotic.
+
+Pinned proof and its review:
+https://github.com/ACACIA0047/ising-model/blob/f0b3f4bdf6165b10c6b543626709258e0f2dc13d/research/critical-3d-ising-conformal-limit-2/msg/scale-conformal.md
+https://github.com/ACACIA0047/ising-model/blob/f0b3f4bdf6165b10c6b543626709258e0f2dc13d/research/critical-3d-ising-conformal-limit-2/msg/conformal-audit.md
+
+Radiality dependency:
+https://github.com/ACACIA0047/ising-model/blob/f0b3f4bdf6165b10c6b543626709258e0f2dc13d/research/critical-3d-ising-conformal-limit/work/arbitrary-tangent-covariance.md
+
+The complete radiality note was read for assumptions and proof structure. Its two-chart continuation, auxiliary spectral-density proof, and inherited mirror theorem have not all been newly recertified in this bounded source audit. Adoption should preserve that dependency rather than presenting the covariance equivalence as newly independent of it.
+
+## 4. Where the real obstacle now sits
+
+### The available nonlinear lower inequality is not asymptotically an equation
+
+Under a hypothetical axial pure power \(q(n)\sim A n^{-p}\) and the radial covariance consequence, set \(I_p=\int_{[-1,1]^3}|u|^{-p}\,du\). Direct summation gives
+
+\[
+q(n)\left[\chi_{4n}+n\sum_{k\le4n}(k+2)q(k)\right]
+\sim A^2\left(4^{3-p}I_p+\frac{4^{2-p}}{2-p}\right)n^{3-2p}.
+\]
+
+For every \(1<p<3/2\), this diverges. Therefore the Duminil-Copin–Panis lower bound leaves growing slack throughout the candidate interior. This precludes extracting the physical exponent or amplitude merely by saturating that inequality. It remains possible that a stronger identity before the inequalities retains decisive information.
+
+### Positive transfer spectrum is also insufficient
+
+A positive density proportional to
+
+\[
+s^{p-1}e^{-s}[1+\epsilon\cos(\omega\log s)]
+\]
+
+has Laplace transform \(n^{-p}\) times a nonconstant periodic function of \(\log n\), up to the harmless \(n+1\) shift. Thus complete monotonicity and monotonicity of \(q(n+1)/q(n)\) allow recurrent logarithmic scale behavior. The old unit has already strengthened this diagnostic to fixed binary comparison fields preserving a long list of correlation and reflection inequalities, and separately to a logarithmic-amplitude example with unique normalized shape. Those comparisons do not establish the exact nearest-neighbor DLR structure.
+
+Pinned construction:
+https://github.com/ACACIA0047/ising-model/blob/f0b3f4bdf6165b10c6b543626709258e0f2dc13d/research/critical-3d-ising-conformal-limit/work/normalization-cycle-obstruction.md
+
+### The most concrete retained exact-model cancellation
+
+The old positive-source Lee–Yang result supplies an actual Ising identity beyond the covariance inequalities. For ordered source weights, every raw positive zero moves inward. For the normalized inverse-zero masses \(\pi_j\), however,
+
+\[
+\dot\pi_j=2\pi_j(\ell_j-k),\qquad
+k=\sum_j\pi_j\ell_j.
+\]
+
+The centered velocities have no sign. Raw ordering gives only local continuity, not a summable bound. A model-specific estimate on their centered dispersion, uniform as the observation support grows, could address scalar law shape; an amplitude estimate remains separate. A full-field route must retain a determining family of source shapes, not only one positive source.
+
+Pinned derivation:
+https://github.com/ACACIA0047/ising-model/blob/f0b3f4bdf6165b10c6b543626709258e0f2dc13d/research/critical-3d-ising-conformal-limit/work/source-weight-zero-comparison.md
+
+This is an explicit exact-model quantity worth investigating. The current source search provides no theorem controlling its accumulated large-scale drift.
+
+## 5. Other claims that must retain their own proof status
+
+The second unit’s current status adopts a new three-dimensional endpoint-Gaussianity proof under the **all-scale envelope** \(G(x)\asymp(1+|x|)^{-3/2}\), with a separate independent adoption review. It consequently records the stricter necessary target interval \(1/2<\Delta_\sigma<3/4\). This is an internal proved-claim package, not the direct content of the external four-dimensional theorem. Its review was read; the entire multiscale endpoint proof was not independently rerun in this audit. Selected-scale bounds or a merely logarithmic exponent do not meet the all-scale envelope premise.
+
+The old unit’s unconditional selected Euclidean tangent and possible contact decomposition similarly remain inherited analytic packages. They neither provide a pure power nor a unique law. The immediate new work should distinguish these obligations explicitly.
+
+The current \(-2\) status also contains an unconditional logarithmic improvement,
+
+\[
+\frac{N^2G(Ne_1)}{\log N}\to\infty,
+\]
+
+and its spectral counterpart. This may strengthen admissible error envelopes but still allows all candidate interior powers. The complete proof and review were located and read; it should not be mistaken for regular variation.
+
+Pinned locators:
+https://github.com/ACACIA0047/ising-model/blob/f0b3f4bdf6165b10c6b543626709258e0f2dc13d/research/critical-3d-ising-conformal-limit-2/msg/endpoint-gaussianity-review.md
+https://github.com/ACACIA0047/ising-model/blob/f0b3f4bdf6165b10c6b543626709258e0f2dc13d/research/critical-3d-ising-conformal-limit-2/msg/axial-logarithmic-growth.md
+https://github.com/ACACIA0047/ising-model/blob/f0b3f4bdf6165b10c6b543626709258e0f2dc13d/research/critical-3d-ising-conformal-limit-2/msg/axial-logarithmic-review.md
+
+## 6. Recommended starting boundary for independent work
+
+The most economical starting point is the already available reduction to the actual axial threshold measure plus the independent law-shape problem. A useful new theorem must prove something not yet contained in the equivalences:
+
+1. Existence of regular variation from exact Ising structure.
+2. Finite accumulated scalar amplitude drift, rather than only vanishing drift.
+3. Cauchy control of a determining family of normalized source laws, rather than covariance convergence.
+4. A nonvanishing fourth connected witness and higher Möbius covariance once a limit is constructed.
+
+Possible methods remain open, but repeating tightness, a Tauberian equivalence, a scale-flow reformulation or a generic positive-spectrum counterexample would not materially advance the initial priority. The report found no rigorous contradiction to the exact target and no source theorem closing its normalization or full-sequence gaps.
+

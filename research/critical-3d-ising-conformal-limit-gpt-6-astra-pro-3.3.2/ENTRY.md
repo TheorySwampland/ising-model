@@ -1,0 +1,27 @@
+# Independent research entry
+
+## Objective and scope
+
+Solve the complete fixed-lattice proposition in [input/problem.md](input/problem.md): a fixed pure-power normalization, a full non-Gaussian scaling limit of the critical free nearest-neighbor Ising state on Z³, all Schwartz mixed moments, the scalar OS axioms, and the specified Möbius covariance. A rigorous negation must address this exact model and its quantifiers.
+
+This independent unit begins at repository commit `f0b3f4bdf6165b10c6b543626709258e0f2dc13d`. The three pre-existing research units are read-only, equal-status sources. An earlier proof or review label is evidence to inspect, not an authority hierarchy. Only `research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/` is writable for this task; repository guides and other units stay outside its write scope.
+
+## Resume
+
+1. Read [output/status.md](output/status.md) and the complete target.
+2. Check the current remote branch and concurrent changes before publishing. Preserve every unrelated path and use non-forced updates to `main`.
+3. Read the chosen route's full proof, source assumptions, and outstanding estimate. [input/provenance.json](input/provenance.json) pins the initial source snapshot; [work/source-audit.md](work/source-audit.md) distinguishes adopted proofs from packages requiring further review.
+
+## Research direction
+
+The initial priority is the pair of independent obstructions: fixed pure-power amplitude and uniqueness of the full field law as the mesh tends to zero. Choose methods autonomously, investigate the actual obstruction deeply, and change direction when evidence warrants it. The mathematical target, rather than a preferred technique or a growing collection of auxiliary lemmas, determines progress.
+
+Useful existing reductions include variance-normalized compactness, automatic mixed-moment convergence, the scalar normalization cocycle, and an axial spectral formulation. Repeating these reductions is not a new solution. A rate or contraction estimate must retain its exact lattice state, source normalization, order of limits, and geometric scale quantifiers.
+
+Use independent agents for genuinely different mechanisms and consequential proof audits. Check counterexamples and hidden premises before treating a candidate estimate as established. Maintain full proofs and primary-source locations, and separate unconditional exact-model results, conditional theorems, and comparison examples.
+
+## Work and publication
+
+Keep durable proofs and useful failures in `work/`, primary-source and input records in `input/`, concise current conclusions in `output/`, and meaningful computational checks in `checks/`. Do computations locally; run Python with `uv run`. Do not use GitHub Actions for computation. Commit coherent research batches. Metadata checks and finite regressions do not certify an infinite-volume theorem.
+
+Continue until the original proposition is resolved or an explicit execution or mathematical limitation is reached. If a session ends while the problem remains open, record the strongest justified result and the precise next estimate without claiming completion.
