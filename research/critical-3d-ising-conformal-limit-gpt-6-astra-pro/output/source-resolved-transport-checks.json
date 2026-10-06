@@ -1,0 +1,498 @@
+{
+  "abstract": {
+    "Hall_subsets": 256,
+    "empty_observation_included": true,
+    "rectangular_laws": 32,
+    "sharp_one_marginal_TV": "1/10"
+  },
+  "baseline": "ddff5bbf64b1068af6b1abfe727342a64bf02927",
+  "checker_sha256": "84d95e70b58aa94c241238f4c5f7f0f8c22e296c1c88b9d970881c0540281702",
+  "fixture": [
+    {
+      "K4_primal_dual": null,
+      "delta": "1/3",
+      "disjoint_subcoupling_entries": 3,
+      "edges": 0,
+      "fixed_channels": 6,
+      "name": "independent",
+      "pairing_optimized_transport": "1/3",
+      "repeated_channels": 6,
+      "single_current_classes": 1,
+      "source": [
+        "1",
+        "1",
+        "1"
+      ],
+      "source_resolved_transport": "1/3",
+      "source_star": "1/3",
+      "strict_channels": [],
+      "unresolved_transport": "0",
+      "variance": "3",
+      "vertices": 3
+    },
+    {
+      "K4_primal_dual": null,
+      "delta": "1843949491/2841301875",
+      "disjoint_subcoupling_entries": 160,
+      "edges": 4,
+      "fixed_channels": 120,
+      "name": "unequal-tree",
+      "pairing_optimized_transport": "1843949491/2841301875",
+      "repeated_channels": 105,
+      "single_current_classes": 81,
+      "source": [
+        "1",
+        "0",
+        "2",
+        "1",
+        "3"
+      ],
+      "source_resolved_transport": "1843949491/2841301875",
+      "source_star": "5698287691543/10674771144375",
+      "strict_channels": [],
+      "unresolved_transport": "4547849/13874601",
+      "variance": "92325/3757",
+      "vertices": 5
+    },
+    {
+      "K4_primal_dual": null,
+      "delta": "1/2",
+      "disjoint_subcoupling_entries": 12,
+      "edges": 2,
+      "fixed_channels": 15,
+      "name": "zero-disconnected",
+      "pairing_optimized_transport": "1/2",
+      "repeated_channels": 15,
+      "single_current_classes": 9,
+      "source": [
+        "1",
+        "1",
+        "0",
+        "2"
+      ],
+      "source_resolved_transport": "1/2",
+      "source_star": "1/2",
+      "strict_channels": [],
+      "unresolved_transport": "1/3",
+      "variance": "6",
+      "vertices": 4
+    },
+    {
+      "K4_primal_dual": null,
+      "delta": "32543/36992",
+      "disjoint_subcoupling_entries": 72,
+      "edges": 4,
+      "fixed_channels": 55,
+      "name": "square",
+      "pairing_optimized_transport": "32543/36992",
+      "repeated_channels": 52,
+      "single_current_classes": 81,
+      "source": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ],
+      "source_resolved_transport": "11455279/13058176",
+      "source_star": "272/353",
+      "strict_channels": [
+        [
+          [
+            0,
+            1
+          ],
+          [
+            2,
+            3
+          ],
+          "4401/6001",
+          "225/289"
+        ],
+        [
+          [
+            0,
+            3
+          ],
+          [
+            1,
+            2
+          ],
+          "4401/6001",
+          "225/289"
+        ]
+      ],
+      "unresolved_transport": "3551/6001",
+      "variance": "4352/353",
+      "vertices": 4
+    },
+    {
+      "K4_primal_dual": null,
+      "delta": "685191935983481/742456392290809",
+      "disjoint_subcoupling_entries": 384,
+      "edges": 6,
+      "fixed_channels": 120,
+      "name": "unequal-disk",
+      "pairing_optimized_transport": "685191935983481/742456392290809",
+      "repeated_channels": 105,
+      "single_current_classes": 729,
+      "source": [
+        "1",
+        "2",
+        "1",
+        "3",
+        "0"
+      ],
+      "source_resolved_transport": "90435981869610810569/98040624145609037641",
+      "source_star": "11864083586974490255/14005803449372719663",
+      "strict_channels": [
+        [
+          [
+            0,
+            1
+          ],
+          [
+            2,
+            3
+          ],
+          "388626869/488713349",
+          "803169/995569"
+        ],
+        [
+          [
+            0,
+            1
+          ],
+          [
+            2,
+            4
+          ],
+          "400238469/488713349",
+          "368695341/439475245"
+        ],
+        [
+          [
+            0,
+            1
+          ],
+          [
+            3,
+            4
+          ],
+          "405481349/488713349",
+          "155749/181349"
+        ],
+        [
+          [
+            0,
+            3
+          ],
+          [
+            1,
+            2
+          ],
+          "3533191245/3642043469",
+          "2927551005/2978775581"
+        ],
+        [
+          [
+            0,
+            3
+          ],
+          [
+            1,
+            4
+          ],
+          "11695368465/11941587217",
+          "567705105/574520849"
+        ],
+        [
+          [
+            0,
+            3
+          ],
+          [
+            2,
+            4
+          ],
+          "806139297/838907297",
+          "145634517/150877397"
+        ],
+        [
+          [
+            0,
+            4
+          ],
+          [
+            1,
+            2
+          ],
+          "58679876173/61914738973",
+          "368695341/383072509"
+        ],
+        [
+          [
+            0,
+            4
+          ],
+          [
+            1,
+            3
+          ],
+          "24843653/26013653",
+          "155749/160949"
+        ],
+        [
+          [
+            0,
+            4
+          ],
+          [
+            2,
+            3
+          ],
+          "97480033/107884033",
+          "199773/219773"
+        ],
+        [
+          [
+            1,
+            2
+          ],
+          [
+            3,
+            4
+          ],
+          "160375577/161760025",
+          "22868477/22974973"
+        ],
+        [
+          [
+            1,
+            3
+          ],
+          [
+            2,
+            4
+          ],
+          "25358293/26013653",
+          "22868477/23392765"
+        ],
+        [
+          [
+            1,
+            4
+          ],
+          [
+            2,
+            3
+          ],
+          "11183135617/11941587217",
+          "22868477/24326477"
+        ]
+      ],
+      "unresolved_transport": "419725487379/514011164371",
+      "variance": "27248053/660245",
+      "vertices": 5
+    },
+    {
+      "K4_primal_dual": {
+        "augmentations": 1,
+        "disjoint_neighbor": [],
+        "family": [
+          7,
+          11,
+          15
+        ],
+        "flow": [
+          [
+            3,
+            12,
+            "4/187"
+          ]
+        ],
+        "left": {
+          "11": "48/935",
+          "15": "819/935",
+          "3": "4/187",
+          "7": "48/935"
+        },
+        "right": {
+          "12": "4/187",
+          "13": "48/935",
+          "14": "48/935",
+          "15": "819/935"
+        },
+        "value": "183/187"
+      },
+      "delta": "5285/5408",
+      "disjoint_subcoupling_entries": 93,
+      "edges": 6,
+      "fixed_channels": 55,
+      "name": "K4",
+      "pairing_optimized_transport": "116189/118976",
+      "repeated_channels": 52,
+      "single_current_classes": 729,
+      "source": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ],
+      "source_resolved_transport": "116189/118976",
+      "source_star": "52/55",
+      "strict_channels": [
+        [
+          [
+            0,
+            1
+          ],
+          [
+            2,
+            3
+          ],
+          "183/187",
+          "285/289"
+        ],
+        [
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            3
+          ],
+          "183/187",
+          "285/289"
+        ],
+        [
+          [
+            0,
+            3
+          ],
+          [
+            1,
+            2
+          ],
+          "183/187",
+          "285/289"
+        ]
+      ],
+      "unresolved_transport": "16703/17875",
+      "variance": "832/55",
+      "vertices": 4
+    },
+    {
+      "K4_primal_dual": null,
+      "delta": "19936/20339",
+      "disjoint_subcoupling_entries": 93,
+      "edges": 6,
+      "fixed_channels": 55,
+      "name": "three-source-K4",
+      "pairing_optimized_transport": "19936/20339",
+      "repeated_channels": 52,
+      "single_current_classes": 729,
+      "source": [
+        "1",
+        "0",
+        "2",
+        "3"
+      ],
+      "source_resolved_transport": "19936/20339",
+      "source_star": "11761349/12305095",
+      "strict_channels": [
+        [
+          [
+            0,
+            1
+          ],
+          [
+            2,
+            3
+          ],
+          "183/187",
+          "285/289"
+        ],
+        [
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            3
+          ],
+          "183/187",
+          "285/289"
+        ],
+        [
+          [
+            0,
+            3
+          ],
+          [
+            1,
+            2
+          ],
+          "183/187",
+          "285/289"
+        ]
+      ],
+      "unresolved_transport": "24547/26015",
+      "variance": "172/5",
+      "vertices": 4
+    }
+  ],
+  "marked_stability": [
+    {
+      "cost_array_L1": "11583/23104",
+      "escape": "36/95",
+      "lost_pair_labels": [
+        [
+          0,
+          3
+        ],
+        [
+          3,
+          0
+        ]
+      ],
+      "marked_TV": "36/95",
+      "name": "lost-cross-source",
+      "optimized_change": "27/152",
+      "resolved_change": "27/152"
+    },
+    {
+      "cost_array_L1": "385448457344/1699578147225",
+      "escape": "73205/138509",
+      "lost_pair_labels": [],
+      "marked_TV": "73205/138509",
+      "name": "hidden-ring-vertex",
+      "optimized_change": "2699303552/28259019075",
+      "resolved_change": "1121669633792/11897047030575"
+    },
+    {
+      "cost_array_L1": "42119208/451546139",
+      "escape": "23409/26015",
+      "lost_pair_labels": [],
+      "marked_TV": "23409/26015",
+      "name": "hidden-K4-vertex",
+      "optimized_change": "18978444/451546139",
+      "resolved_change": "18978444/451546139"
+    }
+  ],
+  "oracle_sha256": "b5a6410041d5229b25a50eff1a87e9673f855a732871e58c455963b5e0362bcc",
+  "scope": "Full finite proof with exact spin/current and primal/dual checks. No original critical positivity or formal certification.",
+  "symbolic_K4": {
+    "identity": "z*h^2-z^2*z4+2*t*(1-t^2)^4*h",
+    "method": "exact integer polynomial coefficients",
+    "positive_gap_numerator": "4*t^3*(1-t)^5*(1+t)^6"
+  },
+  "totals": {
+    "disjoint_subcoupling_entries": 817,
+    "fixed_channels": 426,
+    "graphs": 7,
+    "repeated_channels": 387
+  },
+  "unit": "Ising 3.3.1"
+}
