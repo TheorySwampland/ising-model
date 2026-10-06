@@ -1,0 +1,75 @@
+{
+  "scope": "Three fixed five-cycle fixtures; complete integer currents integrated by parity weights and exact positive-even support probabilities; no current-count cutoff, random search, critical simulation, or infinite-volume test.",
+  "status": "passed",
+  "script_sha256": "9a2a6fce4672058acca69647fc6c63e03bd2b6e965077af46ab03fab48103f7b",
+  "records": [
+    {
+      "name": "negative_cycle",
+      "ports": [
+        2,
+        3,
+        4
+      ],
+      "t": [
+        "1/2",
+        "1/2",
+        "1/10",
+        "1/2",
+        "1/10"
+      ],
+      "g": "134/267",
+      "mean_K": "2603/2403",
+      "mean_nonroot_neighbor_count": "50/2403",
+      "deletion_gain": "17/2403",
+      "augmentation_gain": "67/2403",
+      "vacuum_parity_covariance": "2303/641601",
+      "rooted_connection_covariance": "-95150/5774409"
+    },
+    {
+      "name": "negative_cycle_repeated_root_labels",
+      "ports": [
+        0,
+        0,
+        2,
+        3,
+        4
+      ],
+      "t": [
+        "1/2",
+        "1/2",
+        "1/10",
+        "1/2",
+        "1/10"
+      ],
+      "g": "134/267",
+      "mean_K": "7409/2403",
+      "mean_nonroot_neighbor_count": "50/2403",
+      "deletion_gain": "17/2403",
+      "augmentation_gain": "67/2403",
+      "vacuum_parity_covariance": "2303/641601",
+      "rooted_connection_covariance": "-95150/5774409"
+    },
+    {
+      "name": "uniform_cycle",
+      "ports": [
+        2,
+        3,
+        4
+      ],
+      "t": [
+        "3/5",
+        "3/5",
+        "3/5",
+        "3/5",
+        "3/5"
+      ],
+      "g": "285/421",
+      "mean_K": "871/421",
+      "mean_nonroot_neighbor_count": "72/421",
+      "deletion_gain": "3456/39995",
+      "augmentation_gain": "10296/39995",
+      "vacuum_parity_covariance": "63504/886205",
+      "rooted_connection_covariance": "30888/177241"
+    }
+  ]
+}

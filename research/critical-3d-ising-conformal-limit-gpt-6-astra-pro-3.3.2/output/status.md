@@ -12,6 +12,244 @@ Updated: 2026-10-06. Initial source snapshot: `f0b3f4bdf6165b10c6b543626709258e0
 | Required OS properties of the final field | Open as a conjunction | The fixed-power final field is not constructed. Several inherited tangent-field packages retain their own hypotheses and review status. |
 | Smooth separated correlations and all allowed Möbius maps | Open | Covariance identification or scale invariance alone does not establish the higher conformal hierarchy. |
 
+## Twelfth batch: Gaussian radius memory and Binder-relative local responses
+
+The research begins from 9de5395011351a5f67d1cea4f147eb008cc90358; all 114 pre-existing own-unit files matched that checkpoint. Publication is based on a separately refreshed head and preserves all unrelated paths. The [source and artifact record](../input/radius-vacuum-sources.json) pins the read objects and the exact frozen proofs. This batch supplies actual-model theorems and explicit source failures; it does not solve the original problem.
+
+### Unconditional variance recurrence
+
+For \(H_N=\sum_xG(x)e^{-|x|^2/(4N^2)}\), let
+\(\pi_N(x)=G(x)e^{-|x|^2/(4N^2)}/H_N\) and
+\(I_N=E_{\pi_N}[N/\sqrt{1+|x|^2}]\).
+The [memory proof](../work/gaussian-radius-memory.md) retains
+
+\[
+V_N=\pi^{3/2}N^3H_N(1+O(e^{-cN^2})),\quad
+0\le h_N:=\partial_{\log N}\log H_N\le3,\quad
+H_N^2(1+I_N)\ge cN^3.
+\]
+
+The displayed exponential comparison is for \(N\ge1\); the h bound is exact for every \(N>0\). The inverse radius is an exact integral of \(H_R/H_N\) over \(0<R<N\). With \(y(t)=e^{-3t/2}H_{e^t}\), its controlled memory obeys \(Z'=y-Z/2\), \(Z\ge y/2\), and \(y(y+Z)\ge c_0\). Its lower barrier and the sign of \((\log Z)'\) on small-y times prove
+
+\[
+\forall\,0<\rho<1/4\ \exists\,a_\rho>0:\quad
+\underline d_{\log}\{N:V_N\ge a_\rho N^{9/2}\}\ge\rho.
+\]
+
+The threshold depends on rho. This is a positive lower logarithmic density, not an eventual lower bound at all widths. It cannot be intersected with the earlier density-one-eighth relative-response set without a separate argument.
+
+A low width also has an exact earlier-width cost. For every \(\delta>0\),
+
+\[
+\sup_{1\le R\le N}\int_{\log R}^{\log N}
+(2+\delta/2-k_{e^u})\,du
+\ge\log(N^{3/2}/H_N)-C_\delta.
+\]
+
+Consequently \(\liminf V_N/N^{9/2}=0\) would force \(\liminf k_N\le2\). The result is not monotonicity or convergence of k.
+
+### Conditional Gamma radius and fixed amplitude
+
+Assume \(V_{\lambda N}/V_N\to\lambda^{3+\alpha}\) for every fixed \(\lambda>0\), with \(\alpha>1\). Then \(X_N=|x|^2/(4N^2)\) under pi converges to a unit-rate Gamma law of shape \(\alpha/2\). The inverse moment converges to
+
+\[
+I_N\longrightarrow
+\frac{\Gamma((\alpha-1)/2)}{2\Gamma(\alpha/2)}.
+\]
+
+The small-width uniform-integrability proof is required here. It implies \(\alpha\ge3/2\) and \(\liminf V_N/N^{9/2}>0\); at \(\alpha=3/2\) the slow factor is bounded away from zero, without a proved upper bound or limit.
+
+The [positive-moment supplement](../work/gaussian-radius-positive-moments.md) proves the unconditional exact bound
+
+\[
+E_{\pi_N}e^{\theta X_N}
+=\frac{H_{N/\sqrt{1-\theta}}}{H_N}
+\le(1-\theta)^{-3/2}\quad(0<\theta<1).
+\]
+
+Under the additional regular variation, every fixed positive real moment converges:
+\(E X_N^r\to\Gamma(\alpha/2+r)/\Gamma(\alpha/2)\).
+The actual pair-displacement law has the same limits via a uniform relative Poisson error at large N; the exact pi bound's constant is not asserted for that different law at all widths. Its [independent review](../work/review-gaussian-radius-positive-moments.md) also supplies an all-width finite exponential bound for the actual pair law.
+
+Thus \(h_N\to\alpha\), \(k_N\to\kappa=(3+\alpha)/2\), and a possible requested exponent must satisfy \(1/2<\Delta_\sigma\le3/4\). The numerical restriction agrees with DCP's existing axial-exponent theorem. Regular variation implying drift convergence was already adopted in this unit; the direct radius-moment calculation does not establish regular variation itself.
+
+For the fixed amplitude \(A_N=V_N/N^{2\kappa}\), exactly
+
+\[
+\int_{\log N_0}^{\log N}(k_{e^t}-\kappa)\,dt
+=\frac12\log(A_N/A_{N_0}).
+\]
+
+No Cauchy control of this improper signed integral is obtained. A limiting effective exponent remains weaker than the original fixed pure-power normalization.
+
+### Entire-source local response and a proved boundary rate
+
+On a finite graph, let \(Q=\mu_0\otimes\mu_T\), \(Q^+=\mu_{\{u,v\}}\otimes\mu_T\), with arbitrary even T. For repeated marked labels with weights a, write L_v for the root-v count, M_u for the u count when it misses v, and \(\alpha^a=E_{Q^+}L_v^a-E_Q L_v^a\). Put \(t=\tanh J_e\), \(g=G(u,v)\), and \(\Psi_e^0=t^{1-2(n_0(e)\bmod2)}\). The [Taylor theorem](../work/full-taylor-vacuum-response.md) proves
+
+\[
+\alpha^a=EM_u^a+\sum_j a_j\Gamma_j,\quad \Gamma_j\ge0,
+\]
+\[
+\operatorname{Cov}_Q(\Psi_e^0,L_v^a)
+=(g-t)EM_u^a+g\sum_j a_j\Gamma_j.
+\]
+
+This is nonnegative for nonnegative labels. It is not a sign theorem for covariance with the total-connection indicator.
+
+The complete odd Taylor law retains its true H_v normalization. Two selected occurrences remove the rare normalization exactly before estimates; repeated sites and the internal-window term remain. For the entire mixture's connection covariance, conditioning changes the label law to the other root. Its exact normalization and identity are
+
+\[
+\bar q_u=gH_v/H_u=g\,m_v/m_u\ge g^2,\qquad
+\bar\delta_u/\bar q_u=\Omega_v-\Omega_u+\bar\alpha_{u\leftarrow v}.
+\]
+
+The fixed-volume-to-critical and source-cutoff passages are separate, with the needed count and weighted-tail uniform integrability. This gives, for adjacent roots in a fixed macroscopic window and \(0<z\le Z\),
+
+\[
+\frac{|\bar\delta_u|}{\bar q_u z^2}
+\le C_{A,Z}\left[N^{-1}+\frac{R^2\chi_N}{N^3}
++\frac{R^3}{N^3}+b_R\right].
+\]
+
+The [boundary proof](../work/free-boundary-source-response.md) uses a common-domain path switch to obtain
+\(E I_B(u,x)=G_G(v,x)G_B(u,x)/G_G(u,v)\).
+The first exit from B bounds its deficit by a finite boundary sum. Passing only spin correlations at fixed R and using MMS yields
+
+\[
+b_R\le \min\{1,C(\chi_R/R^2)^2\}.
+\]
+
+Writing \(a_N=\chi_N/N^2\) and choosing \(R=\lfloor\sqrt N\rfloor\), the response budget becomes \(C[N^{-1}+a_N+a_{\sqrt N}^2]\). Under the explicit regular-variation hypothesis with \(\alpha<2\), it is logarithmically integrable, by the bound
+\(N^{-1}+N^{-(2-\alpha)}[L(N)+L(\sqrt N)^2]\).
+For a fixed pure power its rate is \(N^{-1}+N^{-(2\Delta_\sigma-1)}\). Unconditionally \(a_N\) is only bounded by these inputs; no polynomial three-dimensional plus-boundary one-arm estimate has been imported.
+
+### Even surplus and the relative count-parity remainder
+
+The even Palm mass is \(\pi_x=zf_N(x)m_x\). Removing one selected occurrence gives the root-x odd source with the same current boundary. For the location-dependent edge \(e_x=\{x,x+e_i\}\), the nonnegative vacuum parity response \(\zeta^i(x)\) of the surplus obeys
+
+\[
+0\le\zeta^i(x)\le g z^4\mu_N(x)A_N(R,z),\qquad
+\|\zeta^i\|_{1+q_N}\le4g z^4A_N(R,z).
+\]
+
+Here \(A_N(R,z)=C[R^2\chi_N/N^3+R^3/N^3]+e^{z^2/2}b_R\); it is a window budget, not the variance amplitude used earlier. This notation collision is local to the respective proofs.
+
+The [count supplement](../work/vacuum-count-response.md) proves the exact identities
+
+\[
+\operatorname{Cov}_Q(n_0(e),L_v^a)=J_e g\,\alpha^a,\qquad
+\operatorname{Cov}_Q(n_0(e)-J_e\Psi_e^0,L_v^a)=J_e t\,EM_u^a.
+\]
+
+Size bias followed by deleting one edge unit preserves the entire total connectivity partition. Uniform exponential moments of the single edge count justify its unbounded-observable passage. The derivative interpretation varies only the vacuum colour coupling, holding the sourced colour and source-list law fixed.
+
+For the even count-response measure \(\mathfrak c^i\), this gives
+
+\[
+0\le\mathfrak c^i-J_e\zeta^i,\qquad
+\|\mathfrak c^i-J_e\zeta^i\|_{1+q_N}
+\le C z^4\frac{\chi_N}{N^3}\le C z^4N^{-1}.
+\]
+
+The retained native lower bound \(B_N\gg N^{-3/4}/\log N\) therefore makes this difference integrable after division by \(z^4B_N\), with tail majorant \(CN^{-1/4}\log N\). The same applies to normalization by the actual surplus mass \(D_N(z)\asymp_Z z^4B_N\). This relative remainder is closed unconditionally. VC alone does not control the common response; the direct deletion argument below supplies a separate conditional estimate for it.
+
+### Direct component sum and the stronger relative estimate
+
+The [direct deletion proof](../work/direct-component-vacuum-response.md) applies the finite boundary theorem to an arbitrary component \(S\) avoiding neighboring roots \(u,v\). Its complement still contains their positive edge. With \(t=\tanh\beta_c\), \(g=G(u,v)\), the finite inequalities and the limit give the deterministic loss bound
+
+\[
+1-\frac{G^{\mathrm{free}}_{\mathbb Z^3\setminus S}(u,v)}g
+\le \frac6{g^2t^2}\sum_{y\in S}G(v-y)^2
+\]
+
+in the fixed finite-component interpretation of the proof. The finite-domain version precedes all current limits. Sum the actual component records before estimating their extent. The resulting source sum is precisely the expected nonroot label count at \(y\). The complete odd Taylor law gives \(EM_y\le z^2\ell_N(y)^2\), including repeated and internal labels, because the remaining odd marked series cancels its true normalizer.
+
+Define
+
+\[
+T_N=\sum_yG(y)^2\ell_N(y)^2,\qquad \ell_N=G*f_N.
+\]
+
+Both \(G^2\) and \(\ell_N^2\) are positive definite. Multiplying each by a Gaussian cutoff gives two summable positive-definite functions; their convolution has maximum at zero. Nonnegative monotone convergence then proves, uniformly in the root,
+
+\[
+0\le\bar\alpha_{u\leftarrow v}
+\le g^{-2}(1+6t^{-2})z^2(G^2*\ell_N^2)(v)
+\le Cz^2T_N.
+\]
+
+The convolution is finite at each fixed width by the native infrared bound and Gaussian decay. This statement is unconditional and does not assert unconditional decay of \(T_N\).
+
+The exact even Palm law now gives each positive local response separately:
+
+\[
+\|\zeta_N^i\|_{1+q_N}
++\|\mathfrak c_N^i\|_{1+q_N}\le Cz^4T_N.
+\]
+
+Here \(\sum_x(1+q_N(x))\mu_N(x)\le4\) retains the radial weight; the edge remains the location-dependent \(e_x\). The [source response review](../work/review-deletion-kernel-response.md) and [independent Palm review](../work/review-direct-component-response.md) check this passage, including the count's uniform integrability.
+
+Assume now \(V_{\lambda N}/V_N\to\lambda^{3+\alpha}\) with \(3/2\le\alpha<2\), and write \(p=3-\alpha\), \(L(N)=H_N/N^\alpha\). The [radial-to-pointwise proof](../work/gaussian-radial-square-convolution.md) gives
+\(G(x)\asymp(1+|x|)^{-p}L(1+|x|)\) by a fixed annulus and MMS; it proves comparison only, with no pointwise or angular amplitude limit. Its complete Gaussian convolution estimate yields
+
+\[
+T_N\le
+\begin{cases}
+CN^{3-3p}L(N)^3,&1<p<3/2,\\
+CN^{-3/2}L(N)[K_L(N)+L(N)^2],&p=3/2,
+\end{cases}
+\quad
+K_L(N)=1+\sum_{j\le\lceil2N\rceil}L(j)^2/j.
+\]
+
+The [independent native-path deduction](../work/gaussian-rv-native-path-lower-bound.md) gives
+
+\[
+B_N\ge cH_N/N^2=cN^{1-p}L(N).
+\]
+
+It uses the original source-distance formula, \(\sum_jq(j)<\infty\) from \(\alpha<2\), and the Gamma limit's positive annulus mass. Both current experiments keep the same actual variance. Its finite-box random-query second-moment proof is also retained. The [root review](../work/review-square-convolution-native-path.md) checks both complete deductions.
+
+Dividing proves \(T_N/B_N\in L^1(dN/N)\): the majorants are \(CN^{-2(p-1)}L(N)^2\) and \(CN^{-1}[K_L(N)+L(N)^2]\). Thus for every fixed \(Z<\infty\),
+
+\[
+\int^\infty\sup_{0<z\le Z}
+\frac{\|\zeta_N^i\|_{1+q_N}+\|\mathfrak c_N^i\|_{1+q_N}}
+{\mathscr D_N(z)}\,\frac{dN}{N}<\infty,
+\qquad
+\mathscr D_N(z)\asymp_Z z^4B_N.
+\]
+
+The individual full-mixture rooted total-connection covariance likewise has the local relative bound
+\[
+\sup_{\substack{|u|,|v|\le AN,\ u\sim v\\0<z\le Z}}
+\frac{|\bar\delta_u|}{\bar q_u z^2B_N}
+\le C_{A,Z}\left[\frac1{NB_N}+\frac{T_N}{B_N}\right]
+\in L^1(dN/N).
+\]
+
+This closes the conditional common-response gap left by the earlier window comparison. It does not prove its Gaussian regular-variation hypothesis. Under a pure covariance power envelope, summing even the common-response majorant over order \(N\) roots gives \(N^{3-2p}\), or \(\log N\) at \(p=3/2\), and does not yield a vanishing macroscopic bound. This is a limitation of that estimate, not a proof that the actual signed cancellation fails.
+
+The original equation remains
+\(\partial_{\log N}\log M_N(z)=-\nu_{N,z}(q_N-k_N)\).
+No identity equates its centered radial expression with either local vacuum response. That signed macroscopic relation, the fixed-amplitude primitive, and a persistent non-Gaussian anchor remain unproved.
+
+### Source and execution boundary
+
+The [independent memory review](../work/review-gaussian-radius-memory.md) supplies a positive quadratic transfer-measure proof for DCP's required off-axis estimate; neither a positive off-axis entry measure nor the excessive printed ADC mass bound is used.
+
+The [CJN finite obstruction](../work/cjn-restricted-colouring-counterexample.md) is a seven-edge, k=2 instance satisfying the displayed exclusions of Proposition 2(43). Its restricted coefficient R=1 has the wrong sign; its unrestricted R=-2 has the correct sign. The main theorem, unrestricted coefficient theorem, and Shlosman's Ursell signs are not disproved by this example. The audited proof is not used as a new higher-order signed input. The publisher landing page was read, but the full published article was not available in this audit.
+
+The [root peer audit](../work/review-fan-folded-cjn-batch12.md) and [source peer audit](../work/review-source-window-and-covariance-batch12.md) preserve complete read depths, exact normalizers, finite counterexamples and their noncritical-model boundaries. The [concurrent forest audit](../work/review-concurrent-common-source-forest-batch12.md) separately records the new common-source result at a2348651e1403e2863734533c96b49d9e2af8236, without lifting its acyclic premise to the native lattice.
+
+The final mathematical read checkpoint is 24a0185f8b342206a27ef52c0f932224f965604f. Its [odd-source mixing audit](../work/review-late-odd-source-mixing.md) accepts the actual critical exterior total-current and marked-partition comparison for every fixed odd number of remote distinct sources. It also yields the individual normalized rooted covariance's qualitative vanishing. This fixed-source gap is now closed and is retired from the current list. The proof retains a qualitative pair-current modulus with no logarithmic-integrability rate; it does not compare colored decompositions or automatically average full Taylor covariances. The source reviewer read the complete relevant Panis mixing proof, its three-dimensional annular step, and the regular-scale concentration proof, with the necessary version corrections and order of limits recorded.
+
+The [late finite-obstruction audit](../work/review-late-augmentation-obstructions.md) verifies that small augmentation gains, even with exact matching at three specified ports, need not control a finite rooted covariance. The hidden center is not matched, so this is not a counterexample with the entire two-point matrix equal. The [folded-current audit](../work/review-late-folded-current-measures.md) verifies the exact single-folded/independent-current factor \(\Xi_C\) and its area-exponential lower bound in full homogeneous boxes after the stated subdivision. The factor's large value does not prove a negative complete expectation or failed weighted averaging. These stronger peer results are credited within their proved hypotheses.
+
+Two unchanged exact checkers were independently rerun. All three source fixtures and all four colouring fixtures agree with the preserved reports, including exact bytes. No new critical simulation or broader scan was run. The infinite-volume results rest on the written proofs and their independent reviews.
+
+The session reaches a mathematical boundary at the original two primitives: the centered variance amplitude integral and the signed surplus-radius law integral. Neither has been proved convergent; a persistent non-Gaussian witness, full joint field uniqueness, the final OS conjunction and Möbius covariance also remain open. Local response control is retained without promoting it to a macroscopic law limit.
+
 ## Eleventh batch: conditional pins and full real-tilt response
 
 This batch starts from commit 7bbe933f4e1fa24d2923d70c6992c4f2c60e5644; all 90 existing files of this unit matched that remote checkpoint before work began. The original target and unit instructions were reread. The [source record](../input/positive-tilt-pinning-sources.json) retains exact inputs, proof identities, independent reviews, and reading depths. Every native statement concerns the prescribed infinite-volume free critical state and actual real observation widths.

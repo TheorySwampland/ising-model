@@ -1,0 +1,555 @@
+{
+  "scope": "Exactly one replay of each of the two frozen checkers in this branch, at their unchanged fixed fixtures; no new scan or fixture. Full parsed object and in-order record equality, and byte equality, checked against original reports.",
+  "status": "passed",
+  "created_utc": "2026-10-06T16:47:36.015100+00:00",
+  "commands": [
+    {
+      "cwd": "/workspace/scratch/721cd34a7607/batch12-source-exact-replay",
+      "command": "uv run /workspace/scratch/721cd34a7607/batch12-source-vacuum-parity-check.py > batch12-source-vacuum-parity-check-stdout.json",
+      "exit_code": 0
+    },
+    {
+      "cwd": "/workspace/scratch/721cd34a7607/batch12-source-exact-replay",
+      "command": "uv run /workspace/scratch/721cd34a7607/batch12-law-cjn-partition-explore.py > batch12-law-cjn-partition-explore-report.jsonl",
+      "exit_code": 0
+    },
+    {
+      "cwd": "/workspace/scratch/721cd34a7607/batch12-source-exact-replay",
+      "command": "uv run compare-replay.py",
+      "exit_code": 0
+    }
+  ],
+  "comparison_script": {
+    "path": "/workspace/scratch/721cd34a7607/batch12-source-exact-replay/compare-replay.py",
+    "bytes": 4404,
+    "sha256": "70b8e84e760f14577d47057af07243eb303f5292b8f3773dbd482712e1115d80"
+  },
+  "input_preservation_checks": [
+    {
+      "path": "/workspace/scratch/721cd34a7607/batch12-source-vacuum-parity-check.py",
+      "bytes": 5455,
+      "sha256": "9a2a6fce4672058acca69647fc6c63e03bd2b6e965077af46ab03fab48103f7b",
+      "unchanged": true
+    },
+    {
+      "path": "/workspace/scratch/721cd34a7607/batch12-source-vacuum-parity-check-report.json",
+      "bytes": 1837,
+      "sha256": "25f56fbf9d44aa506a52fdc3e3e358bacc11d2bfb2f691fdf2bb95a4101052b3",
+      "unchanged": true
+    },
+    {
+      "path": "/workspace/scratch/721cd34a7607/batch12-law-cjn-partition-explore.py",
+      "bytes": 2152,
+      "sha256": "fac0bbdcc49d568cdf8a81f5207dfae1c03782bf8ae1cc885e76a1774e3da68b",
+      "unchanged": true
+    },
+    {
+      "path": "/workspace/scratch/721cd34a7607/batch12-law-cjn-partition-explore-report.jsonl",
+      "bytes": 1222,
+      "sha256": "24a38c742a1aa86298b2621345ecd9e7bf074be3e39bef22745086b4341a9a00",
+      "unchanged": true
+    },
+    {
+      "path": "/workspace/scratch/721cd34a7607/batch12-source-full-taylor-vacuum-response.md",
+      "bytes": 25207,
+      "sha256": "b7441204678109c89e16fb3fc1eefd6718aa21417e8e435c4597ecddc318102c",
+      "unchanged": true
+    }
+  ],
+  "source_parity": {
+    "original_count": 3,
+    "replay_count": 3,
+    "same_count": true,
+    "all_records_in_order_equal": true,
+    "record_comparisons": [
+      {
+        "index": 0,
+        "fixture": "negative_cycle",
+        "same_fixture_key": true,
+        "equal_fields": [
+          "augmentation_gain",
+          "deletion_gain",
+          "g",
+          "mean_K",
+          "mean_nonroot_neighbor_count",
+          "name",
+          "ports",
+          "rooted_connection_covariance",
+          "t",
+          "vacuum_parity_covariance"
+        ],
+        "unequal_fields": [],
+        "exact_replayed_values": {
+          "name": "negative_cycle",
+          "ports": [
+            2,
+            3,
+            4
+          ],
+          "t": [
+            "1/2",
+            "1/2",
+            "1/10",
+            "1/2",
+            "1/10"
+          ],
+          "g": "134/267",
+          "mean_K": "2603/2403",
+          "mean_nonroot_neighbor_count": "50/2403",
+          "deletion_gain": "17/2403",
+          "augmentation_gain": "67/2403",
+          "vacuum_parity_covariance": "2303/641601",
+          "rooted_connection_covariance": "-95150/5774409"
+        }
+      },
+      {
+        "index": 1,
+        "fixture": "negative_cycle_repeated_root_labels",
+        "same_fixture_key": true,
+        "equal_fields": [
+          "augmentation_gain",
+          "deletion_gain",
+          "g",
+          "mean_K",
+          "mean_nonroot_neighbor_count",
+          "name",
+          "ports",
+          "rooted_connection_covariance",
+          "t",
+          "vacuum_parity_covariance"
+        ],
+        "unequal_fields": [],
+        "exact_replayed_values": {
+          "name": "negative_cycle_repeated_root_labels",
+          "ports": [
+            0,
+            0,
+            2,
+            3,
+            4
+          ],
+          "t": [
+            "1/2",
+            "1/2",
+            "1/10",
+            "1/2",
+            "1/10"
+          ],
+          "g": "134/267",
+          "mean_K": "7409/2403",
+          "mean_nonroot_neighbor_count": "50/2403",
+          "deletion_gain": "17/2403",
+          "augmentation_gain": "67/2403",
+          "vacuum_parity_covariance": "2303/641601",
+          "rooted_connection_covariance": "-95150/5774409"
+        }
+      },
+      {
+        "index": 2,
+        "fixture": "uniform_cycle",
+        "same_fixture_key": true,
+        "equal_fields": [
+          "augmentation_gain",
+          "deletion_gain",
+          "g",
+          "mean_K",
+          "mean_nonroot_neighbor_count",
+          "name",
+          "ports",
+          "rooted_connection_covariance",
+          "t",
+          "vacuum_parity_covariance"
+        ],
+        "unequal_fields": [],
+        "exact_replayed_values": {
+          "name": "uniform_cycle",
+          "ports": [
+            2,
+            3,
+            4
+          ],
+          "t": [
+            "3/5",
+            "3/5",
+            "3/5",
+            "3/5",
+            "3/5"
+          ],
+          "g": "285/421",
+          "mean_K": "871/421",
+          "mean_nonroot_neighbor_count": "72/421",
+          "deletion_gain": "3456/39995",
+          "augmentation_gain": "10296/39995",
+          "vacuum_parity_covariance": "63504/886205",
+          "rooted_connection_covariance": "30888/177241"
+        }
+      }
+    ],
+    "original_report": {
+      "path": "/workspace/scratch/721cd34a7607/batch12-source-vacuum-parity-check-report.json",
+      "bytes": 1837,
+      "sha256": "25f56fbf9d44aa506a52fdc3e3e358bacc11d2bfb2f691fdf2bb95a4101052b3"
+    },
+    "replay_report": {
+      "path": "/workspace/scratch/721cd34a7607/batch12-source-exact-replay/batch12-source-vacuum-parity-check-report.json",
+      "bytes": 1837,
+      "sha256": "25f56fbf9d44aa506a52fdc3e3e358bacc11d2bfb2f691fdf2bb95a4101052b3"
+    },
+    "byte_equal": true,
+    "parsed_report_equal": true,
+    "metadata_equal": true,
+    "replay_status": "passed",
+    "embedded_script_hash_matches_original_script": true
+  },
+  "law_cjn": {
+    "original_count": 4,
+    "replay_count": 4,
+    "same_count": true,
+    "all_records_in_order_equal": true,
+    "record_comparisons": [
+      {
+        "index": 0,
+        "fixture": "paper_remark_3",
+        "same_fixture_key": true,
+        "equal_fields": [
+          "R",
+          "case",
+          "edges",
+          "records",
+          "restrictions"
+        ],
+        "unequal_fields": [],
+        "exact_replayed_values": {
+          "case": "paper_remark_3",
+          "edges": [
+            [
+              "u",
+              "v"
+            ],
+            [
+              "u",
+              "v"
+            ],
+            [
+              "u",
+              "j2"
+            ],
+            [
+              "u",
+              "j3"
+            ],
+            [
+              "v",
+              "j4"
+            ]
+          ],
+          "restrictions": [
+            [
+              0,
+              2
+            ],
+            [
+              1,
+              3
+            ]
+          ],
+          "R": 1,
+          "records": [
+            {
+              "n": 1,
+              "Q": [
+                "j2",
+                "j3",
+                "j4",
+                "u"
+              ],
+              "colors": [
+                2,
+                2,
+                0,
+                0,
+                0
+              ],
+              "sign": 1
+            }
+          ]
+        }
+      },
+      {
+        "index": 1,
+        "fixture": "subdivided",
+        "same_fixture_key": true,
+        "equal_fields": [
+          "R",
+          "case",
+          "edges",
+          "records",
+          "restrictions"
+        ],
+        "unequal_fields": [],
+        "exact_replayed_values": {
+          "case": "subdivided",
+          "edges": [
+            [
+              "u",
+              "a"
+            ],
+            [
+              "a",
+              "v"
+            ],
+            [
+              "u",
+              "b"
+            ],
+            [
+              "b",
+              "v"
+            ],
+            [
+              "u",
+              "j2"
+            ],
+            [
+              "u",
+              "j3"
+            ],
+            [
+              "v",
+              "j4"
+            ]
+          ],
+          "restrictions": [
+            [
+              0,
+              4
+            ],
+            [
+              2,
+              5
+            ]
+          ],
+          "R": 1,
+          "records": [
+            {
+              "n": 1,
+              "Q": [
+                "j2",
+                "j3",
+                "j4",
+                "u"
+              ],
+              "colors": [
+                2,
+                2,
+                2,
+                2,
+                0,
+                0,
+                0
+              ],
+              "sign": 1
+            }
+          ]
+        }
+      },
+      {
+        "index": 2,
+        "fixture": "subdivided_no_restriction",
+        "same_fixture_key": true,
+        "equal_fields": [
+          "R",
+          "case",
+          "edges",
+          "records",
+          "restrictions"
+        ],
+        "unequal_fields": [],
+        "exact_replayed_values": {
+          "case": "subdivided_no_restriction",
+          "edges": [
+            [
+              "u",
+              "a"
+            ],
+            [
+              "a",
+              "v"
+            ],
+            [
+              "u",
+              "b"
+            ],
+            [
+              "b",
+              "v"
+            ],
+            [
+              "u",
+              "j2"
+            ],
+            [
+              "u",
+              "j3"
+            ],
+            [
+              "v",
+              "j4"
+            ]
+          ],
+          "restrictions": [],
+          "R": -2,
+          "records": [
+            {
+              "n": 1,
+              "Q": [
+                "j2",
+                "j3",
+                "j4",
+                "u"
+              ],
+              "colors": [
+                2,
+                2,
+                2,
+                2,
+                0,
+                0,
+                0
+              ],
+              "sign": 1
+            },
+            {
+              "n": 2,
+              "Q": [
+                "j3",
+                "j4"
+              ],
+              "colors": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                1,
+                1
+              ],
+              "sign": -1
+            },
+            {
+              "n": 2,
+              "Q": [
+                "j2",
+                "j4"
+              ],
+              "colors": [
+                0,
+                0,
+                0,
+                0,
+                1,
+                0,
+                1
+              ],
+              "sign": -1
+            },
+            {
+              "n": 2,
+              "Q": [
+                "j4",
+                "u"
+              ],
+              "colors": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                1
+              ],
+              "sign": -1
+            }
+          ]
+        }
+      },
+      {
+        "index": 3,
+        "fixture": "H2_sector_a",
+        "same_fixture_key": true,
+        "equal_fields": [
+          "R",
+          "case",
+          "edges",
+          "records",
+          "restrictions"
+        ],
+        "unequal_fields": [],
+        "exact_replayed_values": {
+          "case": "H2_sector_a",
+          "edges": [
+            [
+              "u",
+              "j2"
+            ],
+            [
+              "u",
+              "j3"
+            ],
+            [
+              "v",
+              "j4"
+            ]
+          ],
+          "restrictions": [
+            [
+              0,
+              2
+            ]
+          ],
+          "R": -2,
+          "records": [
+            {
+              "n": 2,
+              "Q": [
+                "j3",
+                "j4"
+              ],
+              "colors": [
+                0,
+                1,
+                1
+              ],
+              "sign": -1
+            },
+            {
+              "n": 2,
+              "Q": [
+                "j4",
+                "u"
+              ],
+              "colors": [
+                0,
+                0,
+                1
+              ],
+              "sign": -1
+            }
+          ]
+        }
+      }
+    ],
+    "original_report": {
+      "path": "/workspace/scratch/721cd34a7607/batch12-law-cjn-partition-explore-report.jsonl",
+      "bytes": 1222,
+      "sha256": "24a38c742a1aa86298b2621345ecd9e7bf074be3e39bef22745086b4341a9a00"
+    },
+    "replay_report": {
+      "path": "/workspace/scratch/721cd34a7607/batch12-source-exact-replay/batch12-law-cjn-partition-explore-report.jsonl",
+      "bytes": 1222,
+      "sha256": "24a38c742a1aa86298b2621345ecd9e7bf074be3e39bef22745086b4341a9a00"
+    },
+    "byte_equal": true,
+    "parsed_report_equal": true
+  }
+}

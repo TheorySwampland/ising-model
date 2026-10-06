@@ -71,3 +71,27 @@ Run the exact source/relay checker from this unit:
 The [preserved report](batch11-source-relay-algebra-report.json) records all 256 ordered Bernoulli-mask pairs for the square, the hit-count coefficients, and three exact integer-polynomial identities. The [batch source record](../input/positive-tilt-pinning-sources.json) retains the script and report SHA-256 identities. The implementation uses only the standard library and Fraction. Infinite current multiplicities are summed in the analytic parity reduction; no current-occupation cutoff or floating-point tolerance is used.
 
 The positive square-versus-effective-edge difference checks a specific failure to preserve the needed relay observable. It neither asserts failure of critical Ising mixing nor tests a continuum field. The [complete audit](../work/review-source-multiplicity-and-relay-batch11.md) explains the finite graph, source ownership, and the limits of transferring a tree or serial-block modulus to the critical cubic lattice. Analytical identities were reviewed separately; unchanged older checkers were not rerun.
+
+## Twelfth-batch exact current and colouring checks
+
+The two mathematical checkers use only the Python standard library. Their original code bytes and reports are retained.
+
+To replay the source-parity fixtures from this unit, use a fresh output directory so the archived report stays unchanged:
+
+    mkdir -p /tmp/ising-batch12-parity-replay
+    cd /tmp/ising-batch12-parity-replay
+    uv run --offline python /absolute/path/to/this/unit/checks/batch12-source-vacuum-parity-check.py
+
+The script writes its report in the current working directory. Replace the displayed absolute source path with the local unit path. The [preserved source report](batch12-source-vacuum-parity-check-report.json) has three fixed five-cycle fixtures. It integrates all integer currents into exact parity weights and the full positive-even support probability \(t_e^2\). It checks the component-deletion and vacuum-score identities, a negative total-connection covariance, and repeated root labels.
+
+The second checker writes its complete record list to standard output:
+
+    uv run --offline python checks/batch12-law-cjn-partition-explore.py
+
+Its [preserved report](batch12-law-cjn-partition-explore-report.jsonl) has four fixed colouring fixtures. It includes the restricted subdivided coefficient R=1, its unrestricted R=-2, the paper's direct-edge example and an asymmetric-sector example. Every three-colour assignment is examined for each permitted source-block record; integers and sets determine the answer without a tolerance.
+
+The [independent replay review](../work/review-exact-checkers-batch12.md) records one specified rerun of each unchanged program. All three source fixtures and all four colouring fixtures agree field by field and byte for byte with the original reports. The [comparison report](batch12-exact-replay-comparison-report.json), its archived comparison harness and input-hash record preserve the actual execution evidence. The comparison harness records the original scratch paths; the two commands above are the portable mathematical rerun entry points.
+
+The [full Taylor proof](../work/full-taylor-vacuum-response.md), [CJN finite proof](../work/cjn-restricted-colouring-counterexample.md), and their independent reviews carry the mathematical conclusions. These programs corroborate finite identities only. No current-count cutoff, random search, critical simulation, full-repository consistency run or scaling-limit certificate is claimed. Unchanged earlier-batch mathematical checkers were not rerun.
+
+The later [direct component estimate](../work/direct-component-vacuum-response.md), [Gaussian square-sum proof](../work/gaussian-radial-square-convolution.md), and [native-path deduction](../work/gaussian-rv-native-path-lower-bound.md) were checked analytically by their named independent reviewers. They caused no additional checker runs. The same is true of the three final fixed-checkpoint peer audits. Hash, JSON, scope and local-link checks identify the preserved artifacts; they are not mathematical proof certificates.

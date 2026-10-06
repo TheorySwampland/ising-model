@@ -4,6 +4,77 @@ This is an independent research unit for the [complete fixed-lattice target](inp
 
 ## Latest research batch
 
+The twelfth batch proves an unconditional recurrence bound for the actual Gaussian variance, extends the fixed-source window mechanism to the complete Taylor source, and derives a direct component-deletion estimate. Under an explicit Gaussian regular-variation hypothesis, the last estimate controls each local vacuum response even relative to the native non-Gaussian defect. Complete proofs, independent reviews, exact finite checks, and source pins are retained. The original fixed-power non-Gaussian conformal-limit problem remains open.
+
+For \(w_N(x)=e^{-|x|^2/(2N^2)}\), put \(V_N=\mathbb E(w_N\cdot\sigma)^2\), \(f_N=w_N/\sqrt{V_N}\), \(B_N=3-\mathbb E(f_N\cdot\sigma)^4\), and \(k_N=\tfrac12\partial_{\log N}\log V_N\). Every width \(N>0\) is real.
+
+### Actual variance: recurrence and a conditional exponent restriction
+
+The [Gaussian radius-memory theorem](work/gaussian-radius-memory.md) proves that for every fixed \(0<\rho<1/4\) there is \(a_\rho>0\) such that
+
+\[
+\liminf_{T\to\infty}\frac1T
+\int_1^{e^T}\mathbf1_{\{V_N\ge a_\rho N^{9/2}\}}\frac{dN}{N}\ge\rho.
+\]
+
+This is unconditional for the prescribed critical free state. The proof keeps the exact lattice Gaussian factors, converts the critical correlation inequality into an inverse-radius memory, and derives a positive-time-occupation bound from that memory. It gives neither an all-tail \(N^{9/2}\) lower bound without further assumptions nor a positive Binder anchor.
+
+If \(V_N=N^{3+\alpha}L(N)\) is regularly varying with \(\alpha>1\), the same theorem gives \(\alpha\ge3/2\) and \(\liminf V_N/N^{9/2}>0\). Hence a proposed fixed-power solution in the original interval must have
+
+\[
+\frac12<\Delta_\sigma\le\frac34.
+\]
+
+The [positive-radius supplement](work/gaussian-radius-positive-moments.md) gives all fixed positive radial moments of its Gamma limit and makes \(k_N\to(3+\alpha)/2\) explicit. Drift convergence from regular variation is an already retained principle; it still does not prove the finite signed primitive needed for a fixed amplitude. Duminil-Copin–Panis already obtain the matching numerical restriction from an axial exponent assumption. The present claims concern Gaussian variance and the unconditional recurrence theorem, with no new numerical exponent claim.
+
+The [independent memory review](work/review-gaussian-radius-memory.md) supplies a finite free-Ising transfer proof for the required off-axis gradient estimate, using a positive quadratic smear. The [moment review](work/review-gaussian-radius-positive-moments.md) checks the actual pair law and the precise range of its Poisson comparison.
+
+### Complete sources: local signs and a quantitative window
+
+The [full Taylor theorem](work/full-taylor-vacuum-response.md) preserves repeated labels, marked normalizers, signed radial marks and the even Palm factor. Its vacuum edge score has a nonnegative covariance with every nonnegative endpoint-rooted label count. A total-connection covariance can have a different sign. Its [independent review](work/review-full-taylor-vacuum-response.md) checks both the finite identity and the whole-list conditional reweighting.
+
+For \(a_R=\chi_R/R^2\), the [mixed-domain boundary theorem](work/free-boundary-source-response.md) proves
+
+\[
+b_R:=1-\frac{G^{\mathrm{free}}_{B_R}(u,v)}{G(u,v)}
+\le \min\{1,Ca_R^2\}
+\]
+
+for fixed neighboring roots. Combining it with the full Taylor response at \(R=\lfloor\sqrt N\rfloor\) gives a local error \(Cz^2[N^{-1}+a_N+a_{\sqrt N}^2]\). It is integrable against \(dN/N\) if the Gaussian variance is regularly varying with \(\alpha<2\). This conditional conclusion needs no unproved three-dimensional one-arm rate. The [boundary review](work/review-free-boundary-deficit.md) checks the source normalizations and every limit.
+
+The [vacuum count supplement](work/vacuum-count-response.md) identifies the count response with the augmentation gain. Its exact difference from the parity response has an \(O(z^4\chi_N/N^3)\) weighted bound. Combining the retained native Binder lower bound makes this difference integrable even after division by \(B_Nz^4\), without regular variation. The [count review](work/review-vacuum-count-response.md) preserves that unconditional statement.
+
+### Direct deletion: a relative bound for each response
+
+Put \(\ell_N=G*f_N\) and \(T_N=\sum_xG(x)^2\ell_N(x)^2\). The [direct component theorem](work/direct-component-vacuum-response.md) applies the mixed-domain boundary estimate to each actual deleted component and sums before choosing a deterministic window. The complete two-selected-label cancellation then gives
+
+\[
+0\le\bar\alpha_{u\leftarrow v}\le C z^2(G^2*\ell_N^2)(v)\le Cz^2T_N.
+\]
+
+The second inequality is a positive-definiteness argument with Gaussian cutoffs, which avoids multiplying nonsummable Fourier distributions. The exact even Palm factor transfers this to
+
+\[
+\|\zeta_N^i\|_{1+q_N}+\|\mathfrak c_N^i\|_{1+q_N}
+\le Cz^4T_N.
+\]
+
+Both bounds are unconditional native inequalities. The [square-convolution proof](work/gaussian-radial-square-convolution.md) and [independent native-path deduction](work/gaussian-rv-native-path-lower-bound.md) additionally show, under Gaussian regular variation with \(p=3-\alpha\in(1,3/2]\), that \(B_N\ge cN^{1-p}L(N)\) and \(T_N/B_N\in L^1(dN/N)\). For \(p<3/2\) its majorant is \(CN^{-2(p-1)}L(N)^2\); the endpoint retains \(CN^{-1}[1+\sum_{j\le2N}L(j)^2/j+L(N)^2]\).
+
+Consequently each response, normalized by the actual surplus mass \(\mathscr D_N(z)\asymp_Z z^4B_N\), has a finite logarithmic-scale integral, uniformly for \(0<z\le Z\). The [source review](work/review-deletion-kernel-response.md), [independent Palm and scope review](work/review-direct-component-response.md), and [root review of the two-point and capacity deductions](work/review-square-convolution-native-path.md) preserve the proof chain. This closes a conditional relative local estimate. Neither response has been identified with the original signed radial scale derivative.
+
+### Audited routes and the remaining problem
+
+The [root source audit](work/review-fan-folded-cjn-batch12.md) verifies the four-distinct-terminal fan transfer and the source-exact folded-domain formula, retaining their missing hypotheses. An [exact finite counterexample](work/cjn-restricted-colouring-counterexample.md) violates the arbitrary restricted-colouring claim in CJN arXiv:2207.12247v2, Proposition 2(43), while its unrestricted coefficient has the correct sign. It does not refute the main theorem or Shlosman's pointwise sign result; that auxiliary proof is not used in the new native deductions. The [window and covariance audit](work/review-source-window-and-covariance-batch12.md) separately checks six equal-status peer texts.
+
+The concurrent checkpoints add a [common-source forest review](work/review-concurrent-common-source-forest-batch12.md), a [fixed-odd-source mixing review](work/review-late-odd-source-mixing.md), a [finite obstruction review](work/review-late-augmentation-obstructions.md), and a [folded-current measure review](work/review-late-folded-current-measures.md). The actual fixed-odd-source qualitative exterior-law gap is now closed and is retired from the current list. Its unknown mixing rate remains distinct from the full Taylor radial problem. The forest theorem retains its acyclic premise; the finite matched-port counterexample does not match every exterior correlation; the full-box folded factor cannot be dropped from source-weighted averaging.
+
+The two exact finite programs retain all integer current multiplicities by analytic summation or complete edge-colour enumeration. The [replay review](work/review-exact-checkers-batch12.md) records agreement of all three source fixtures and all four colouring fixtures. They are checks of finite identities, not certificates of a scaling limit.
+
+The [current status](output/status.md), [root proof review](work/review-radius-vacuum-boundary-root.md), and [source manifest](input/radius-vacuum-sources.json) retain the exact remaining obligations: the centered variance primitive, the signed macroscopic surplus-radius primitive, a persistent non-Gaussian anchor, the full joint field law, and the final OS and Möbius properties.
+
+## Eleventh batch (retained)
+
 The eleventh batch separates the two-pin projection from the genuine conditional-variance residual, controls the whole real-tilt response at the fourth-defect scale, and derives exact radial equations for the actual Gaussian source. The state and all-real observation width remain those of the original problem. The fixed-power conformal-limit target remains open.
 
 Put \(w_N(x)=e^{-|x|^2/(2N^2)}\), \(f_N=w_N/\sqrt{V_N}\), \(Y_N=f_N\cdot\sigma\), and \(B_N=3-\mathbb EY_N^4\). The Gaussian gradients are \(Z_{i,N}=\sum_x(x_i/N)f_N(x)\sigma_x\), with \(K_N=\sum_iZ_{i,N}^2\). Write \(d_N=-\operatorname{Cov}(K_N,Y_N^2)\) and \(\delta_N(z)=\mathbb EK_N-\mathbb E[K_Ne^{zY_N}]/\mathbb Ee^{zY_N}\).
