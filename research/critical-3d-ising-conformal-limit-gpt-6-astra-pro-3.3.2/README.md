@@ -4,6 +4,48 @@ This is an independent research unit for the [complete fixed-lattice target](inp
 
 ## Latest research batch
 
+The tenth batch proves a signed four-point response inequality for the actual Gaussian spin source and connects its law to an exact spatial heat equation. A complete audit of Ding–Song–Sun's arbitrary-field covariance theorem supplies a previously missed Hessian argument: the negative fourth-cumulant matrix with two fixed marks is positive semidefinite on every finite ferromagnet. Its quantitative Schur bound, critical free-volume passage, and Gaussian reflection symmetry give a strictly negative gradient-energy response at every positive real scale. It proves quantitative Fisher-information, entropy, and projected DLR-score lower bounds in terms of the actual fourth defect. It also proves that the conditional covariance discarded by a proposed entropy-monotonicity argument has a logarithmically divergent integral. The new formulas apply to every sufficiently large real observation scale in the prescribed critical free state.
+
+With \(Y_N\) of variance one, \(B_N=3-\mathbb EY_N^4\), and \(U_{N,\varepsilon}=Y_N+\varepsilon G_0\), the new information bounds are
+
+\[
+I(U_{N,\varepsilon})-\frac1{1+\varepsilon^2}\ge\frac{B_N^2}{6(1+\varepsilon^2)^5},
+\qquad
+D\bigl(\mathcal L(U_{N,\varepsilon})\Vert\mathcal N(0,1+\varepsilon^2)\bigr)\ge\frac{B_N^2}{48(1+\varepsilon^2)^4}.
+\]
+
+The Gaussian source's exact heat identity introduces the nonnegative spatial-gradient energy \(K_N=N^2|\nabla X_N(0)|^2\). Integer stationarity and a uniform complex-center strip give an exponentially small center error for the whole MGF. With \(c_N=3-k_N\), its fourth coefficient yields
+
+\[
+\dot B_N=4c_NB_N+12\operatorname{Cov}(K_N,Y_N^2)+O(e^{-cN}).
+\]
+
+The [matrix theorem](work/fourth-cumulant-matrix-and-field-comparison.md) and [signed-energy continuation](work/gaussian-law-flow-signed-energy.md) now prove
+
+\[
+-\operatorname{Cov}(K_N,Y_N^2)\ge c\,\frac{\chi_{\lfloor N\rfloor}}{N^3}>0
+\]
+
+for all sufficiently large real N, with strict negativity of the covariance for every N>0. For every real z≠0, \(\operatorname{Cov}(K_N,e^{zY_N})<0\); the tilted energy \(\mathbb E[K_Ne^{zY_N}]/\mathbb E e^{zY_N}\) decreases as |z| increases. These statements concern the original centered lattice source. Positive-source fourth-root Minkowski also gives exact contraction of the raw fourth defect under lattice convolution, while the phase-mixture cumulant retains its separate variance-mixing term.
+
+The mass-normalized raw fourth defect \(A_N=B_NV_N^2/N^{12}\) consequently decreases strictly at every sufficiently large real scale and tends to zero. Its derivative retains the quantitative negative term \(-c\chi_{\lfloor N\rfloor}^3/N^9\) and an exponentially small center error. This cancellation uses mass normalization; the variance-normalized Binder flow still contains its competing positive term.
+
+The original infrared bound, the explicitly credited susceptibility refinement, and the retained native fourth-defect estimate then place the long-log-scale average of \(-\operatorname{Cov}(K_N,Y_N^2)/B_N\) between \(1/6\) and \(49/144\) in the liminf/limsup sense. The conditional energy cannot be replaced by its mean with an \(o(B_N)\) error at every large scale. An exactly translation-stationary phase-averaged family has the same scalar limits and an exact entropy equation; its remaining conditional-energy/score-curvature covariance has no proved sign.
+
+* [Fourth-cumulant matrix and absolute-field covariance comparison](work/fourth-cumulant-matrix-and-field-comparison.md), with [primary audit](work/review-dss-hessian-and-loewner.md), [independent continuation review](work/review-fourth-cumulant-and-signed-energy.md), and [root review](work/review-dss-signed-energy-root.md).
+* [Strict signed Gaussian energy response](work/gaussian-law-flow-signed-energy.md).
+* [Entropy, Fisher information, and projected DLR score](work/gaussian-law-flow-entropy-and-score.md).
+* [Gaussian spatial heat flow and conditional gradient energy](work/gaussian-law-flow-gradient-energy.md).
+* [Independent proof review](work/review-gaussian-law-flow-independent.md) and [root review](work/review-gaussian-law-flow-root.md).
+* [Source-coupling and return-flux review](work/review-source-couplings-and-return-flux-batch10.md), [fixed-endpoint and vector-contact review](work/review-fixed-endpoint-and-vector-contact-batch10.md), and [primary entropy checkpoint](work/newman-entropy-source-checkpoint-batch10.md).
+* [Pinned source and proof identities](input/gaussian-law-flow-sources.json).
+
+The [finite local amputation proof](work/local-dlr-four-point-amputation.md) also gives nonnegative components at degree at most two and an exact strictly positive regression-residual formula at a degree-three vertex with its three neighboring sources. The [degree-four calculation](work/degree-four-walsh-sign-obstruction.md) identifies the failure of a common-sign Walsh extension; its star example still obeys the amputated cone. Complete [independent](work/review-local-amputation-and-degree-four.md) and [root](work/review-local-amputation-root.md) reviews retain that distinction. These local statements do not settle the bulk degree-six cone.
+
+The information lower bounds still permit a Gaussian tangent. The real mixed energy transform now has a proved sign, but its magnitude relative to the variance-normalization term and its centered scale variation remain uncontrolled. Neither full-sequence scalar convergence nor the centered normalization integral needed for a fixed pure-power amplitude has been proved. The original conformal-limit problem remains unresolved.
+
+## Ninth batch (retained)
+
 The ninth batch proves new actual-model restrictions on both the Gaussian variance and the fourth defect. For a Gaussian lattice source, the variance has an exact positive Laplace representation with uniform strict logarithmic curvature; its three-scale inequality loses no multiplicative constant. The contact-normalized DLR response has a strictly negative sign at every positive real scale. A radial mass argument strengthens this to \(k_N-j_N\ge c\chi_{\lfloor N\rfloor}/N^2\) and \(N^{2/3}(k_N-j_N)\to\infty\). This concerns the volume center \(j_N\to3/2\), while the unknown critical exponent and its centered amplitude integral remain open.
 
 For every fixed nonzero nonnegative Schwartz probe, an adaptive finite-current capacity bound and a new strict weighted radial-moment theorem yield

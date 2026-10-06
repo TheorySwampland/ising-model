@@ -47,3 +47,17 @@ Its [report](../output/native-capacity-identities.json) records **1,115 exact ra
 The checker distinguishes the native marked odd component, an independent full-domain sourced-plus-vacuum component, and physical two-source current meeting. It retains coincident source marks and repeated query labels. Checks include exact one-visit probabilities, two-visit upper bounds with the retained subtraction, the finite native/augmented defect comparison, ordinary and sharpened nonnegative-vector capacity quotients, and a query selected from the observed native component. Three explicit nonnegative vectors per set are tested; this is not a numerical solution of the capacity supremum.
 
 The complete [capacity proof](../work/native-path-capacity-anchor.md), [root analytic review](../work/review-native-path-capacity-root.md), and [independent implementation review](../work/review-native-capacity-oracle.md) explain why the finite identities apply and where the critical-scale reasoning remains analytic. The checker uses no numerical \(\beta_c\), samples no critical field, and does not certify the missing macroscopic capacity lower bound. Unchanged older checks were not rerun for this batch.
+
+## Tenth-batch local amputation certificates
+
+The [local amputation proof](../work/local-dlr-four-point-amputation.md) and [degree-four sign obstruction](../work/degree-four-walsh-sign-obstruction.md) contain complete finite rational certificates. The independent source reviewer extracted and ran both certificates without modification. Their preserved copies can be run from this unit with
+
+```sh
+uv run --offline python checks/batch10-source-amputation-certificate.py
+uv run --offline python checks/batch10-source-degree4-certificate.py
+uv run --offline python checks/batch10-source-amputation-extra-checks.py
+```
+
+The third script also executes the first certificate before checking all 216 ordered source triples on the specified degree-two example. Its 653 exact assertions cover nonnegativity, the absent-contact zero, repeated marks, the contact coefficient, and the Schur elimination subtraction. The [frozen report](batch10-source-amputation-check-report.json) records the proof and script hashes. All scripts use only the Python standard library and `Fraction`.
+
+The two six-spin examples allow overlapping cycles; the degree-four coefficient is checked on all sixteen neighbor configurations. These checks verify the displayed finite identities. They do not certify a general matrix theorem, the bulk degree-six amputated cone, or any scaling limit. The [independent review](../work/review-local-amputation-and-degree-four.md) and [root review](../work/review-local-amputation-root.md) retain the analytic proofs and the precise scope. Unchanged previous-batch programs were not rerun for this batch.

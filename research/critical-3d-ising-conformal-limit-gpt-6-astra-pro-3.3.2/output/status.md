@@ -12,6 +12,163 @@ Updated: 2026-10-06. Initial source snapshot: `f0b3f4bdf6165b10c6b543626709258e0
 | Required OS properties of the final field | Open as a conjunction | The fixed-power final field is not constructed. Several inherited tangent-field packages retain their own hypotheses and review status. |
 | Smooth separated correlations and all allowed Möbius maps | Open | Covariance identification or scale invariance alone does not establish the higher conformal hierarchy. |
 
+## Tenth batch: actual law flow, information bounds, and conditional energy
+
+The [two new proofs](../work/gaussian-law-flow-entropy-and-score.md) and [their spatial counterpart](../work/gaussian-law-flow-gradient-energy.md) are complete, with a [separate independent review](../work/review-gaussian-law-flow-independent.md) and a [root review](../work/review-gaussian-law-flow-root.md). Their frozen identities and the read-only peer refresh are in [the source record](../input/gaussian-law-flow-sources.json). The model, positive Gaussian source, and all-real observation scale are fixed throughout.
+
+### Quantitative information survives projection
+
+Let \(w_N(x)=e^{-|x|^2/(2N^2)}\), \(V_N=\mathbb E(\sum_xw_N(x)\sigma_x)^2\), \(Y_N=V_N^{-1/2}\sum_xw_N(x)\sigma_x\), and \(B_N=3-\mathbb EY_N^4\). For an independent standard Gaussian \(G_0\), put \(U=Y_N+\varepsilon G_0\). With \(I\) denoting Fisher information and \(D\) relative entropy, the actual scalar Lee--Yang law gives
+
+\[
+I(U)-\frac1{1+\varepsilon^2}\ge\frac{B_N^2}{6(1+\varepsilon^2)^5},
+\qquad
+D\bigl(\mathcal L(U)\Vert\mathcal N(0,1+\varepsilon^2)\bigr)\ge\frac{B_N^2}{48(1+\varepsilon^2)^4}
+\quad(\varepsilon>0).
+\]
+
+The proof uses the exact third-Hermite norm \(6(1+\varepsilon^2)^3-9(1+\varepsilon^2)B_N+\kappa_6(Y_N)\), the Lee--Yang sixth cumulant bound, ordinary density integration by parts, and a completely justified integration over Gaussian noise variance. It makes no claim about entropy or Fisher information without smoothing.
+
+For the already defined contact-normalized DLR score \(T_N\), the exact cubic finite difference gives \(\mathbb E[T_NY_N^3]=3+O(N^{-1})\). Hence
+
+\[
+\left\|\mathbb E[T_N\mid U]-\frac{U}{1+\varepsilon^2}\right\|_2
+\ge\frac{(B_N/(1+\varepsilon^2)-C/N)_+}{\sqrt6(1+\varepsilon^2)^{3/2}}.
+\]
+
+This conditional-expectation assertion also holds at zero noise. Combining it with the ninth-batch bound \(N^{3/4}\log(2+N)B_N\to\infty\), the entropy and Fisher deficits are strictly larger than \(N^{-3/2}/\log^2N\), while the projected-score norm is strictly larger than \(N^{-3/4}/\log N\). The statements are uniform over every bounded noise range. Their unscaled lower bounds can still vanish.
+
+### The contact sign does not determine the entropy derivative
+
+Use \(t=\log N\), \(k_N=\tfrac12\partial_t\log V_N\), \(j_N=\tfrac12\partial_t\log\sum_xw_N(x)^2\), and \(\dot Y_N=\partial_tY_N\). For a fixed \(\varepsilon>0\), retain
+
+\[
+R_{N,\varepsilon}=\mathbb E\operatorname{Cov}(T_N,\dot Y_N\mid U_{N,\varepsilon}).
+\]
+
+The exact continuity equation and the established projected-score approximation imply
+
+\[
+\partial_t h(U_{e^t,\varepsilon})=j_{e^t}-k_{e^t}-R_{e^t,\varepsilon}+\rho_\varepsilon(t),
+\qquad \int_{t_0}^\infty|\rho_\varepsilon(t)|\,dt<\infty.
+\]
+
+Fixed-noise entropy has a uniform finite range. The contact integrates exactly, and the Gaussian variance-to-volume ratio is comparable to susceptibility. Consequently
+
+\[
+\boxed{\int_{t_0}^T R_{e^t,\varepsilon}\,dt=-\tfrac12\log\chi_{\lfloor e^T\rfloor}+O_{\varepsilon,t_0}(1)\longrightarrow-\infty.}
+\]
+
+The conditional covariance is therefore not an integrable error. No pointwise sign for it or monotonicity of the observed entropy is inferred.
+
+### Spatial heat flow identifies the mixed four-point response
+
+Give the Gaussian source a real center \(a\), with normalization fixed at center zero, and define \(X_N(a)\) as in the complete proof. It satisfies
+
+\[
+\dot X_N(a)=N^2\Delta_aX_N(a)+(3-k_N)X_N(a).
+\]
+
+For \(M_N(z)=\mathbb Ee^{zY_N}\), \(c_N=3-k_N\), and \(K_N=N^2|\nabla_aX_N(0)|^2\ge0\), the full MGF satisfies
+
+\[
+\dot M_N(z)=c_NzM'_N(z)-z^2\mathbb E[K_Ne^{zY_N}]+O_R(e^{-cN}),\qquad |z|\le R.
+\]
+
+Every needed derivative of the error has the same bound. The proof controls nonzero center Fourier modes by a complex strip of width N; continuous translation invariance at a fixed lattice phase is not assumed. All Poisson indices are retained, giving the exact nonnegative correction \(c_N-\mathbb EK_N\) as an averaged conditional vector-frequency variance, with size \(O(e^{-cN^2})\).
+
+Extracting the fourth coefficient after canceling the variance gives
+
+\[
+\dot B_N=4c_NB_N+12\operatorname{Cov}(K_N,Y_N^2)+O(e^{-cN}).
+\]
+
+Coordinate reflection annihilates the Wick cross terms, so the covariance is exactly a connected four-point contraction with two signed gradient weights. The later Hessian argument below supplies the full matrix sign and strictly negative native covariance. The two frozen core proofs retain their earlier sign-status sentences as historical statements; their identities and estimates are unchanged. Define
+
+\[
+A(T)=\frac1{T-t_0}\int_{t_0}^T\frac{-\operatorname{Cov}(K_{e^t},Y_{e^t}^2)}{B_{e^t}}\,dt.
+\]
+
+The native bounds give
+
+\[
+\boxed{\frac16\le\liminf_{T\to\infty}A(T)\le\limsup_{T\to\infty}A(T)\le\frac{49}{144}.}
+\]
+
+The lower endpoint uses \(V_N\le CN^5\) and \(B_N\le2\). The upper endpoint uses the original unit's independently audited \(\chi_N/N^{4/3}\to\infty\), together with the ninth-batch fourth-defect lower bound. Thus arbitrarily large scales have \(\operatorname{Cov}(K_N,Y_N^2)\le-\eta B_N\) for every fixed \(0<\eta<1/6\). Replacing \(\mathbb E[K_N\mid Y_N]\) by its mean with error \(o(B_N)\) at every large scale is impossible. The covariance sign is now known at every scale from the separate matrix theorem. A limiting average and a persistent positive B remain unproved.
+
+### Arbitrary-field Hessians close the signed-energy sign
+
+The [matrix theorem](../work/fourth-cumulant-matrix-and-field-comparison.md) uses the arbitrary signed external-field quantifier in Ding–Song–Sun, Corollary 1.3. For each fixed pair a,b and each signed field direction r, the scalar function \(t\mapsto\operatorname{Cov}_{tr}(\sigma_a,\sigma_b)\) has a maximum at zero. Its Hessian gives
+
+\[
+D^{ab}_{ij}=-\operatorname{cum}_0(\sigma_a,\sigma_b,\sigma_i,\sigma_j)\succeq0.
+\]
+
+The primary theorem's complete proof and the new deductions were independently audited. This corrects a missed implication in the earlier exploratory checkpoint; the valid Schur and tree calculations and the old review are preserved in the archive. The current [source audit](../work/review-dss-hessian-and-loewner.md), [independent review](../work/review-fourth-cumulant-and-signed-energy.md), and [root review](../work/review-dss-signed-energy-root.md) record the correction explicitly.
+
+Two auxiliary spins and an exact Schur complement yield the connected covariance comparison \(C_h\succeq C_H\) whenever \(H\ge|h|\). The same matrix theorem gives, for any positive source \(Y=f\cdot\sigma\) and signed linear source Z,
+
+\[
+-\operatorname{cum}_0(Z,Z,Y,Y)\ge2\sum_a f_a(Gf)_a\operatorname{Cov}_0(Z,\sigma_a)^2.
+\]
+
+The [Gaussian continuation](../work/gaussian-law-flow-signed-energy.md) passes these finite assertions to the specified critical free state with all source truncations justified. Conditional even/odd-site variance bounds prove strictness for the native Gaussian gradients. A fixed Gaussian-tail truncation, gradient-variance coercivity and weighted Cauchy–Schwarz give
+
+\[
+-\operatorname{Cov}(K_N,Y_N^2)\ge c\frac{\chi_{\lfloor N\rfloor}}{N^3},
+\qquad
+N^{5/3}[-\operatorname{Cov}(K_N,Y_N^2)]\longrightarrow\infty.
+\]
+
+The first bound holds at every sufficiently large real N; the covariance is strictly negative for every N>0. The strict-growth assertion credits the existing susceptibility refinement. It is an all-scale energy-response bound, not an improvement of the previously stronger Binder lower bound.
+
+For real z, the tilted field \(zb_Nw_N\) retains coordinate reflection. The absolute-field covariance theorem then shows that \(\mathbb E_zK_N\) is nonincreasing in |z|, and strictness near zero extends to
+
+\[
+\operatorname{Cov}(K_N,e^{zY_N})<0\qquad(z\in\mathbb R\setminus\{0\}).
+\]
+
+No sign for complex z is inferred. The variance-normalized fourth flow still compares the positive term \(4c_NB_N\) with the magnitude of this negative response. Equivalently, with \(\theta_N=-\operatorname{Cov}(K_N,Y_N^2)/B_N>0\),
+
+\[
+\partial_{\log N}\log B_N=4c_N-12\theta_N+O(e^{-cN}/B_N).
+\]
+
+The new sign alone does not compare \(\theta_N\) with \(c_N/3\), control the signed integral of this difference, or close higher marginal responses. Positive-source fourth-root Minkowski and lattice convolution contraction apply to the raw fourth defect. They do not prove monotonicity of the variance-normalized Binder quantity. The fixed pure-power amplitude and full law convergence remain open.
+
+There is a proved native monotonicity after mass normalization. With \(A_N=B_NV_N^2/N^{12}\), the growth term cancels exactly and
+
+\[
+\partial_{\log N}A_N\le-c\frac{\chi_{\lfloor N\rfloor}^3}{N^9}+Ce^{-cN}.
+\]
+
+Thus \(A_N\) decreases strictly at every sufficiently large real scale and tends to zero, using the retained bound \(A_N\le CN^{-2}\). Averaging the conditional raw cumulants over one center cell gives an exact heat-flow contraction at every scale. The cumulant of the random-center mixture also contains \(-3\operatorname{Var}_{\rm phase}(\operatorname{Var}(W_N\mid\mathrm{phase}))\), whose derivative sign is not supplied. These statements retain their respective normalizations and do not furnish a positive limiting Binder defect.
+
+### Exact finite local components and the degree-four obstruction
+
+The [local DLR amputation theorem](../work/local-dlr-four-point-amputation.md) proves \((G^{-1}D^{abc})_x\ge0\) at vertices of degree at most two, for arbitrary three sources including repetitions. At a degree-three vertex whose three neighbors are exactly a,b,c, it gives
+
+\[
+(G^{-1}D^{abc})_x=\frac{-d_x}{\tau_x}\,\mathcal R_x>0,
+\]
+
+where \(d_x<0\) is its cubic conditional-mean coefficient and \(\mathcal R_x\) is the squared regression residual of \(\sigma_a\sigma_b\sigma_c\) on all single spins. The formula permits arbitrary overlapping cycles in the rest of the graph. Finite local energy gives a volume-uniform bound under a bounded incident-coupling sum.
+
+The [degree-four formula](../work/degree-four-walsh-sign-obstruction.md) exhibits a positive cubic coefficient even with ferromagnetic couplings. Its five-spin star still satisfies the full one-leg cone. Thus it refutes a common-sign local-coefficient extension only. The general amputated cone and the bulk degree-six response retain their own missing signs and elimination subtraction. The [independent](../work/review-local-amputation-and-degree-four.md) and [root](../work/review-local-amputation-root.md) reviews, together with the preserved exact certificates, approve only these declared claims.
+
+### Exact phase averaging and the remaining entropy term
+
+An independent uniform lattice phase and its own averaged variance give an exactly translation-stationary scalar family \(\bar Y_N\). Its MGF differs from the original by \(O_R(e^{-cN})\); the two families have identical scalar subsequential limits and equivalent full real-scale scalar convergence. No Lee--Yang property is asserted for the phase mixture.
+
+At fixed positive observation noise, put \(Q_N(u)=\mathbb E[\bar K_N\mid\bar Y_N+\varepsilon G_0=u]\), let \(\mathsf S_N\) be the negative density score, and use the phase normalizing coefficient \(\bar c_N\). The exact entropy equation is
+
+\[
+\partial_t D_N=\bar c_N[(1+\varepsilon^2)I_N-1]+\operatorname{Cov}(Q_N(U),\mathsf S_N'(U)).
+\]
+
+The Fisher term is nonnegative. The conditional-energy/score-curvature covariance has no proved sign or summable bound. This equation identifies the term that still needs control; it does not prove a contraction or full law convergence. The centered pure-power normalization integral remains a separate unsolved estimate.
+
 ## Ninth batch: native variance curvature and quantitative fourth defect
 
 All new scale limits below run through every sufficiently large real \(N=a^{-1}\). They use the exact prescribed free critical state. The complete proofs, their independent reviews, and the pinned source identities are indexed in [the batch source record](../input/weighted-capacity-sources.json).
@@ -409,11 +566,11 @@ The moment cost has therefore improved from exponential to polynomial for majori
 
 The [source audit](../work/source-audit.md) checks the original quantifiers, critical Gibbs-state uniqueness, the published two-point lower inequality, normalized compactness, and the distinctions between regular variation, amplitude, and law shape. The available nonlinear lower inequality has growing slack throughout the candidate interior exponent range; it cannot be treated as an asymptotically saturated equation.
 
-The current route has reached an explicit obstruction: its available decoupling error contains r²/m. With all radii proportional to the observation scale n, that bound grows like n and gives no contraction. Dividing by a susceptibility would require a lower occupation or correlation estimate after deleting explored backbone edges; the available Griffiths comparison is an upper bound. Section 8 preserves this attempted argument and its exact missing estimate.
+The earlier entrance route retained an r²/m error at macroscopic radii. The subsequently reviewed native/augmented comparison and source-switching couplings sharpen the correct questions, but do not supply a positive collision anchor or the required common-odd-source exterior mixing. The present Gaussian heat route now signs the real mixed energy transform and bounds the fourth response quantitatively. Its magnitude relative to variance centering, its centered scale variation, and the separate conditioned entropy response remain uncontrolled. The exact nonzero cumulative terms must be retained in any proposed closure.
 
 The remaining estimates on the present route are concrete and independent:
 
-1. Establish full-scale convergence of the low normalized root coordinates for a countable determining positive cone, or an adequate macroscopic signed cluster-response bound. Individual-root estimates must account for the proved merger instability. The omitted high roots already have a uniform summable budget at the displayed cutoff.
+1. Control the actual mixed Gaussian gradient-energy transform or conditioned dilation velocity well enough to establish full-scale scalar law convergence. Equivalently, establish full-scale convergence of the low normalized root coordinates for a countable determining positive cone, or an adequate macroscopic signed cluster-response bound. Individual-root estimates must account for the proved merger instability. The omitted high roots already have a uniform summable budget at the displayed cutoff.
 2. Establish one persistent non-Gaussian anchor, for example a positive limiting fourth deficit. The finite native/augmented comparison and new adaptive capacity theorem give a concrete sufficient condition: the original native expectation of \(\operatorname{Cap}_{G_L}(G_Lw_N;S)/V_{N,L}\) must have a positive lower bound after fixed-source free exhaustion, uniformly as \(N\to\infty\). The proven path bound and strict radial moment growth give a quantitative decaying lower bound, but do not establish this condition. Neither a mass estimate alone nor mass together with a macroscopic diameter supplies the needed capacity.
 3. After regular variation identifies κ, establish a finite signed integral of k_ψ(t)−κ, where k_ψ=½∂_t log V_ψ. This is equivalent to a positive finite limit of e^(−2κt)V_ψ(t), and remains separate from regular variation. For the Gaussian probe, the exact new identity is \(\dot k=2(v-u)\). Uniform positive curvature and the signed contact relative to the volume center do not yet control this centered drift.
 

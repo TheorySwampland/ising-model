@@ -1,0 +1,24 @@
+{
+  "status": "passed",
+  "scope": "finite exact rational regression, not proof of arbitrary graphs or infinite-volume targets",
+  "main_proof_sha256": "67a9922ea543596e1f768214112ced87ce3326bbc86e92c1f0cc5ef93e33774b",
+  "degree4_proof_sha256": "fd0bac20f37a0248e5a425845f7209054d3a871419686112ebb00cb26c4e0bba",
+  "main_embedded_certificate": "batch10-source-amputation-certificate.py",
+  "main_certificate_sha256": "419203219302b7e2392155c4fbd2b4073667c9a1542987ecd18273c46615b7aa",
+  "degree4_embedded_certificate": "batch10-source-degree4-certificate.py",
+  "degree4_certificate_sha256": "6d5fbf546a2226bb2c41f43f2dc10d101572ae71ece09b658ebdf0236bd8d230",
+  "additional_run": {
+    "graph": "degree-two vertex 0 attached to 1,2; complete graph on vertices 1,...,5",
+    "ordered_triples": 216,
+    "exact_assertions": 653,
+    "checks": [
+      "degree-two nonnegativity at 0",
+      "vanishing if no source at 0",
+      "distinct source contact formula",
+      "Schur elimination with minus sign",
+      "a,a,b contact vectors"
+    ],
+    "script": "batch10-source-amputation-extra-checks.py",
+    "script_sha256": "e4fa8e27ece31b2cc86bb2bb54cddb369e16e1f546ea550ba811dcf791faed9a"
+  }
+}
