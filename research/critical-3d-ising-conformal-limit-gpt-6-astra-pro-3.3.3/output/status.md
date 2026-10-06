@@ -1,8 +1,161 @@
 # 当前状态
 
-更新：2026-10-06，续批。**原始联合问题尚未解决。** 完整题面见 [input/problem.md](../input/problem.md)。已完成的主线包括任意固定 \(0<\kappa<1/3\) 的统一桥界与相对一步界、实际向量接触白噪声、Boolean Ward 交换、任意已有切线的矩与归一化预算，以及正支撑源移动和完整根簇比较。本次从合法的目标内增源比较证明精确运输符号，关闭此前单桥问题，并通过 ghost 与有限重复标记处理得到任意非负场、所有端点奇偶的 singleton–product 协方差界。同批保留此前根连接补偿和六阶副本分离证书；它们的有限适用边界与新证明相容。完整多桥反射、相邻源的局部／外部协方差以及特殊共形方向的抵消仍未得到所需控制。
+更新：2026-10-06，续批。**原始联合问题尚未解决。** 完整题面见 [input/problem.md](../input/problem.md)。已完成的主线包括任意固定 \(0<\kappa<1/3\) 的统一桥界与相对一步界、实际向量接触白噪声、Boolean Ward 交换、任意已有切线的矩与归一化预算、完整根簇比较，以及精确源运输和任意非负场的乘积响应。本批通过确定窗口证明实际临界增广误差对固定奇数枚远端点一致趋零，另给完整偶源外部测度比较和真空颜色的局部响应界。反射路线保留离面端点的完整折叠域源权重，并将逐记录符号障碍定位到含至少三枚端点的奇数记录。有源颜色的单个协方差、完整多桥反射和特殊共形方向的抵消仍未得到所需控制。
 
-## 本次主结论：精确运输、三项非负余项与非负场推广
+## 本次主结论：确定窗口给出一致增广模
+
+固定互异近根 \(u,w\)，令 \(P\) 为 \(k\) 枚不同的奇数远端点，\(A_x=\{x\}\cup P\)、\(Q_x=\mu_0\otimes\mu_{A_x}\)、\(f_x=g_{A_x}\)、\(g=G_{uw}>0\)。根重数 \(K_x=|P\cap C_x|\) 的均值记作 \(\Omega_x\)。源对增广法则为 \(\widetilde Q_w=\mu_{A_w}\otimes\mu_{\{u,w\}}\)，精确运输已证明
+
+\[
+\alpha_u:=E_{\widetilde Q_w}K_w-\Omega_w
+=E_{Q_w}M_u+\sum_{p\in P}\Gamma_p\ge0.
+\]
+
+其中 \(M_u=|P\cap C_u|\mathbf1_{\{w\notin C_u\}}\)，每个 \(\Gamma_p\) 是端点组件避开 \(\{u,w\}\) 时的删域两点损失。[新窗口证明](../work/deterministic-window-augmentation-modulus.md)取确定 \(W\supset\{u,w\}\)、\(W\cap P=\varnothing\)，令 \(M_W\) 为碰到 \(W\) 却不含 \(w\) 的组件所含端点数，并把损失分成避开 \(W\) 的 \(\mathcal V_W\) 和其余部分。逐配置计数恰有
+
+\[
+\widehat K_W=K_w+M_W,\qquad
+0\le\alpha_u-\mathcal V_W\le E_{Q_w}M_W,
+\]
+
+\[
+0\le\mathcal V_W
+\le (k-E_{Q_w}\widehat K_W)b_W
+\le(k-1)b_W,\qquad
+b_W=1-\frac{G_{uw}(W,\mathrm{free})}{g}.
+\tag{WM1}
+\]
+
+近窗口而避开两根的端点数恰为 \(M_W-M_u\)，因而没有重复支付 \(E M_u\)。\(\widehat K_W\) 只看窗口外部总电流，包含所有穿界边。
+
+在指定实际三维临界自由态中，固定源自由盒耗尽先行，随后令远端点逃逸。已审的非根组件界和固定两点的 \(b_R\downarrow0\) 给出
+
+\[
+\boxed{
+\sup_{\substack{|P|=k\\P\cap\Lambda_m=\varnothing}}
+\alpha_u(P)
+\le C_\kappa\binom{k}{2}R^2(m-R)^{-\kappa}
++(k-1)b_R,\qquad 0<\kappa<\tfrac13.
+}
+\tag{WM2}
+\]
+
+选 \(R=\lfloor m^{\kappa/4}\rfloor\) 后，右侧为 \(C_{\kappa,k}m^{-\kappa/2}+(k-1)b_{\lfloor m^{\kappa/4}\rfloor}\to0\)。它对端点方向和相互距离一致，不要求端点彼此尺度可比。此处没有给出 \(b_R\) 的显式幂率；若另外证明 \(b_R=O(R^{-\zeta})\)，才可优化为指数 \(\kappa\zeta/(2+\zeta)\)。\(k=1\) 时全部重数误差恒为零。
+
+### 外部测度比较及其独立证明
+
+任意有限铁磁图、固定偶数源集 \(B\subset W\) 且 \(g_B(G)>0\) 时，
+
+\[
+\boxed{
+\mu_{B,G}|_{\mathrm{ext}(W)}
+\ge c_B(W,G)\mu_{0,G}|_{\mathrm{ext}(W)},\qquad
+c_B(W,G)=\frac{g_B(W)}{g_B(G)},\qquad
+\mathrm{TV}\le1-c_B(W,G).
+}
+\tag{WM3}
+\]
+
+外部为 \(E(G)\setminus E(W)\)，总变差采用 \(\sup_A|\mu(A)-\nu(A)|\)。作者的混合域 switching 保留 \(Z_B(G)Z_0(W)\) 与 \(Z_0(G)Z_B(W)\) 两边完整归一化；一般 \(B\) 的事件是内部每个组件包含偶数枚 \(B\)-源。[独立审读](../work/review-deterministic-window-augmentation-modulus.md)另外固定整个外部电流 \(m\)，令 \(T=\partial m\cap W\)，以
+
+\[
+Z_{B\triangle T}(W)Z_0(W)\ge Z_B(W)Z_T(W)
+\]
+
+直接比较每个外部原子的权重。两条证明一致，均覆盖零权重记录。固定源自由耗尽先给柱事件比较，再延伸到完整外部测度；这一步不需要组件有限性。保留任意同分布的独立有源电流后，比较仍成立，并经求和映射成为外部总电流界。
+
+由 DSS v3 Corollary 1.3 对任意符号条件场的协方差比较，结合 DLR 和场单调性，另有
+
+\[
+0\le g-G_{uw}(W,\mathrm{free})
+\le m_W^+(u)m_W^+(w).
+\tag{WM4}
+\]
+
+该证明保留外部配置产生的正负混合场。2510.23423v2 §3.3 Lemma 3.3 已有相关的局部 wired/free 差由边界磁化平方控制的机制，正文保留归属并核对其完整证明。其三维一臂幂上界缺口没有被转述为 \(b_R\) 所有可能估计途径的否定。
+
+### 真空颜色闭合，有源颜色仍需控制
+
+相邻边 \(e=uw\subset E(W)\)、\(t=\tanh J_e>0\) 时，真空颜色奇偶分数 \(\Psi_e^0=t^{1-2(n_0(e)\bmod2)}\) 的均值为 \(g\)。精确倾斜和同边反奇偶重采样给出有序法则 \((uw,A_w)\)。对于有界的**外部总电流函数** \(F\)，交换颜色后仍保留函数值，因此
+
+\[
+|\operatorname{Cov}_{Q_w}(\Psi_e^0,F)|
+\le g b_W\operatorname{osc}F,\qquad
+\frac{\operatorname{Cov}_{Q_w}(\Psi_e^0,\widehat K_W)}g
+=\mathcal V_W\ge0.
+\tag{WM5}
+\]
+
+后一个符号来自目标内增源的独立组件比较。与 \(\widehat K_W=K_w+M_W\) 合并，
+
+\[
+|\operatorname{Cov}_{Q_w}(\Psi_e^0,K_w)|
+\le g(k-1)b_R+(t^{-1}-t)E M_{\Lambda_R}
+\longrightarrow0
+\]
+
+对固定 \(k\) 的逃逸端点一致。一般有色函数必须保留倾斜后的顺序或同时交换颜色参数，正文和复核均明确这一点。
+
+对原来的有源根平移，定义 \(q_u=g f_w/f_u\ge g^2\) 及 \(\delta_u=\operatorname{Cov}_{Q_u}(K_u-1,\mathbf1_{\{u\leftrightarrow w\}})\)。精确条件法则给出
+
+\[
+\frac{\delta_u}{q_u}=\Omega_w-\Omega_u+\alpha_u,\qquad
+\boxed{\frac{\delta_u}{q_u}+\frac{\delta_w}{q_w}
+=\alpha_u+\alpha_w=o(1).}
+\tag{WM6}
+\]
+
+这里控制的是不同源法则下两项之和，尚未得到每项的符号。奇数源平移的混合域系数为 \(G_{uw}(W)f_w/f_u\)，两个方向系数之积趋向固定的 \(g^2<1\)；(WM3) 本身未消去这一归一化障碍。原题所需的一般源平移模和共形方向一阶抵消继续保留。
+
+## 同批反射进展：完整折叠源权重与负记录定位
+
+[折叠随机域札记](../work/dobrushin-folded-domain-source-weights.md)逐段核查 Aizenman Part III v3 的 Appendix D–F。Theorem F.2 的目标位于镜面，继承的 plus 条件仅来自原边界；它没有直接给出离面奇数端点的普通正场表示。新稿在有限反射铁磁图中建立独立的两针表示。matching 边可先以 \(\tanh^2L=\tanh J\) 的自由辅助自旋细分，精确保留原自旋边缘。
+
+令 \(u'=\theta u\)、\(P\) 位于 \(u\) 的严格半边。在无源电流的折叠根组件未命中镜面的条件下记录 \(C\)，其归一化为 \(Z_0-Z_{uu'}>0\)。记 \(D_C=G\setminus(C\cup\theta C)\)，\(\mathcal B_C(A)\) 为内部一份 \(A\)-源电流与一份真空电流的并集连通整个 \(C\) 的完整权重。则
+
+\[
+\rho_u(C)=\frac{\mathcal B_C(0)Z_0(D_C)}{Z_0-Z_{uu'}},\qquad
+R_C(A)=\frac{\mathcal B_C(A)}{\mathcal B_C(0)}
+\]
+
+给出独立于 \(P\) 的概率律和非负源权重比，并满足
+
+\[
+\langle\sigma_P\rangle_{+u,-u'}
+=E_{\rho_u}\!\left[
+R_C(\{u\}\cup(P\cap C))g_{P\setminus C}^{D_C}
+\right].
+\tag{FD1}
+\]
+
+未条件化的 \(h_p=g_{P\setminus p}^{G}\) 保持原样，完整镜面配对差恰为
+
+\[
+D(u;P)-D(u';P)
+=(1-G_{uu'})E_{\rho_u}B_P(C),
+\]
+
+\[
+B_P(C)=
+\sum_{p\in P\cap C}h_pR_C(up)
+-R_C(\{u\}\cup(P\cap C))g_{P\setminus C}^{D_C}.
+\tag{FD2}
+\]
+
+三条长度 \(m\) 的均匀树臂在全整数 current 权重求和后恰有 \(R_C(uabc)=t^{-3m}\)、\(R_C(up)=t^{-m}\)，\(t=\tanh J\)。因此真实被积函数满足 \(B_{\{a,b,c\}}(C)\le3t^{-m}-t^{-3m}<0\)，条件为 \(t^{2m}<1/3\)。这种 induced tree 可嵌入实际三维临界最近邻有限盒；相应无源记录有严格正权重。它否定逐记录非负的策略，没有给出完整平均的反例。
+
+[独立审读](../work/review-dobrushin-folded-domain-source-weights.md)核对折叠 switching、平面边计数、源分解和树臂全计数，并增加以下精确定位：\(P\cap C\) 为偶数集时 \(B_P(C)\ge0\)；为单点 \(\{p\}\) 时，
+
+\[
+B_P(C)=R_C(up)
+\left[g_{P\setminus p}^{G}-g_{P\setminus p}^{D_C}\right]\ge0
+\]
+
+由 GKS 域单调性成立。负记录因此必须含奇数枚且至少三枚端点。三端点问题的剩余补偿集中于根组件同时包含所有三点的源加权记录；其 \(R_C\) 可很大，普通 vacuum 概率估计尚不能控制平均。
+
+本批两份正文和两份独立审读都保留完整证明、来源及适用范围；未新增 checker 或枚举。O1–O5 全部仍未解决。
+
+## 已证基础：精确运输、三项非负余项与非负场推广
 
 对任意有限零场铁磁图、奇数长度端点列表 \(P=(p_1,\ldots,p_k)\)，定义
 

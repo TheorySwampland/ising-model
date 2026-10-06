@@ -2,7 +2,55 @@
 
 从 [ENTRY.md](ENTRY.md) 开始；确切联合命题见 [input/problem.md](input/problem.md)，已证结果与原题缺口见 [output/status.md](output/status.md)。本 unit 独立研究实际临界最近邻模型，其他 unit 地位平等、只读。原始问题尚未解决。
 
-## 本批新增：精确源运输与任意非负场的乘积响应
+## 本批新增：实际临界增广误差的一致消失
+
+[确定窗口与增广模](work/deterministic-window-augmentation-modulus.md)进一步控制了精确运输中的增广项。固定互异近根 \(u,w\)，令 \(P\) 为 \(k\) 枚不同的奇数远端点，\(Q_w=\mu_0\otimes\mu_{wP}\)，\(\widetilde Q_w=\mu_{wP}\otimes\mu_{uw}\)，\(K_x=|P\cap C_x|\) 为根组件内的端点数，并记 \(\alpha_u=E_{\widetilde Q_w}K_w-E_{Q_w}K_w\ge0\)。窗口 \(W\supset\{u,w\}\) 避开 \(P\) 时，\(M_W\) 统计碰到窗口、却不含根 \(w\) 的组件内端点数。逐记录补偿证明
+
+\[
+\alpha_u\le E_{Q_w}M_W+(k-1)b_W,\qquad
+b_W=1-\frac{G_{uw}(W,\mathrm{free})}{G_{uw}(\mathbb Z^3,\beta_c)}.
+\]
+
+已有非根窗口界与固定两点自由耗尽 \(b_R\downarrow0\) 因而给出实际临界模型中的
+
+\[
+\boxed{
+\sup_{\substack{|P|=k\\P\cap\Lambda_m=\varnothing}}\alpha_u(P)
+\le C_{\kappa,k}m^{-\kappa/2}
++(k-1)b_{\lfloor m^{\kappa/4}\rfloor}\longrightarrow0,
+\qquad 0<\kappa<\tfrac13.
+}
+\]
+
+这个结论对远端点方向和相互距离一致，没有预设临界纯幂或域截断幂率。窗口比较另给任意固定偶数源集 \(B\subset W\)、\(g_B(G)>0\) 时的完整外部电流 minorization
+
+\[
+\mu_{B,G}|_{\mathrm{ext}(W)}
+\ge \frac{g_B(W)}{g_B(G)}\mu_{0,G}|_{\mathrm{ext}(W)},
+\qquad
+\mathrm{TV}\le1-\frac{g_B(W)}{g_B(G)}.
+\]
+
+外部保留全部穿界边。完整混合域 switching 与[独立审读](work/review-deterministic-window-augmentation-modulus.md)中的逐外部原子 GKS 证明给出相同归一化；固定源的无限体积测度比较不需要组件有限性。保留任意独立有源电流后，该比较还控制真空颜色的局部奇偶响应，并使其与根重数的协方差一致趋零。DSS 的任意符号场比较给出 \(0\le G_{uw}-G_{uw}(W)\le m_W^+(u)m_W^+(w)\)；相关边界磁化平方机制保留原文归属，三维幂率未由当前输入得到。
+
+有源颜色的根平移仍需单独处理。已证的双向恒等式为 \(\delta_u/q_u+\delta_w/q_w=\alpha_u+\alpha_w=o(1)\)，其中 \(f_x=g_{xP}\)、\(\delta_u=\operatorname{Cov}_{Q_u}(K_u-1,\mathbf1_{\{u\leftrightarrow w\}})\)、\(q_u=G_{uw}f_w/f_u\ge G_{uw}^2\)。它控制两个指定源法则下的和；单个协方差的符号和一般奇数源平移的所需模尚未由此得到。
+
+## 同批新增：折叠随机域的完整源权重
+
+[折叠域源权重](work/dobrushin-folded-domain-source-weights.md)重新核对 Aizenman Part III 的 Appendix D–F，保留 F.2 对镜面插入点的限制，并为离面奇数端点建立独立的有限图正表示。两针条件态可在同一个无源折叠根组件记录律 \(\rho_u(C)\) 下写成
+
+\[
+\langle\sigma_P\rangle_{+u,-\theta u}
+=E_{\rho_u}\!\left[
+R_C(\{u\}\cup(P\cap C))\,g_{P\setminus C}^{D_C}
+\right].
+\]
+
+这里 \(D_C=G\setminus(C\cup\theta C)\)，\(R_C\) 是保留两份内部电流连通约束的源权重比。三条长度 \(m\) 的树臂精确给出 \(R_C(uabc)=t^{-3m}\)、\(R_C(up)=t^{-m}\)，\(t=\tanh J\)。这些记录可嵌入实际三维最近邻图，并在足够长的树臂上使加权镜面差的逐记录被积函数严格为负。因此完整镜面符号需要不同记录之间的加权补偿。
+
+[独立审读](work/review-dobrushin-folded-domain-source-weights.md)进一步证明：负记录必须包含奇数枚且至少三枚端点；单端点记录由 GKS 域单调性非负。三端点时，剩余负贡献只可能来自根组件同时包含全部三点的记录。源权重可以很大，单靠无源记录概率小尚不足以控制其平均。完整镜面不等式、共形方向的一阶消失以及原题 O1–O5 均保持未解。
+
+## 已证基础：精确源运输与任意非负场的乘积响应
 
 [精确 singleton 运输](work/exact-singleton-product-transport.md)证明了此前留下的有限图符号。对任意有限零场铁磁 Ising、任意奇数长度的端点列表 \(P=(p_1,\ldots,p_k)\)，定义
 
@@ -34,7 +82,7 @@ D(x;P)=\sum_{i=1}^kG_{xp_i}\langle\sigma_{P\setminus i}\rangle-\langle\sigma_x\s
 
 [完整镜面的剩余条件](work/matching-reflection-induction-residual.md)保留了尚缺的一步：新增另一条跨面桥后，加权反射差的完整分子为 \(A+tB+t^2C\)，已有归纳条件只控制 \(A\)。等价的双针条件态带有反对称正负场，且配对权重仍是未条件化偶矩，尚未落入上述正场定理。完整镜面配对补偿、奇数多点相对空间模及特殊共形抵消仍未证明；固定近邻因子 \(G_{uw}<1\) 本身不随远端点逃逸而趋一。原题 O1–O5 继续保持未解。
 
-## 同批保留：根连接误差与副本路线的精确边界
+## 此前保留：根连接误差与副本路线的精确边界
 
 以下两份冻结稿记录到达精确运输证明之前的有效中间结果；其中该单桥符号的“未解”状态已由上节更新。条件源序反例和有限副本锥分离结论保持原有适用范围。
 
@@ -177,6 +225,8 @@ d_a=o(a^{13/6}),\qquad d_aa^{-3/2}=o(a^{2/3}).
 
 | 主题 | 完整推导 | 独立复核 |
 |---|---|---|
+| 实际临界增广模、偶源外部测度比较与真空颜色响应 | [deterministic-window-augmentation-modulus.md](work/deterministic-window-augmentation-modulus.md) | [review-deterministic-window-augmentation-modulus.md](work/review-deterministic-window-augmentation-modulus.md) |
+| 折叠随机域的完整源权重与逐记录镜面补偿障碍 | [dobrushin-folded-domain-source-weights.md](work/dobrushin-folded-domain-source-weights.md) | [review-dobrushin-folded-domain-source-weights.md](work/review-dobrushin-folded-domain-source-weights.md) |
 | 精确源运输、三项非负余项、全奇偶非负场乘积响应 | [exact-singleton-product-transport.md](work/exact-singleton-product-transport.md) | [review-exact-singleton-product-transport.md](work/review-exact-singleton-product-transport.md) |
 | 完整 matching 镜面的桥增量、双针条件态与折叠残差 | [matching-reflection-induction-residual.md](work/matching-reflection-induction-residual.md) | 本批 root 逐式独立核对 |
 | 全奇数端点的根连接误差补偿、树图源序与条件障碍 | [rooted-connection-source-order.md](work/rooted-connection-source-order.md) | [review-rooted-connection-source-order.md](work/review-rooted-connection-source-order.md) |
