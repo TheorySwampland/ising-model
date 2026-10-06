@@ -1,0 +1,108 @@
+{
+  "checkpoint_commit": "e9edc94d1622c33f8b807ad1bb9c20044298184e",
+  "research_date": "2026-10-06",
+  "author": "radial_batch13",
+  "proposal_origin": "Root proposed the explicit K_R mixture from its EB cycle; radial branch derived and wrote the complete lattice proof. Source branch independently checked central steps and identified the missing diagonal RP; the actual-mixture negative test was then derived by radial and independently checked by source.",
+  "artifact": {
+    "path": "/workspace/scratch/721cd34a7607/batch13-radial-positive-lattice-boundary.md",
+    "sha256": "03501b67ad8d1e11bf4cddb5aa678f81a0c40e99318c9dd6487cfb3a575f9814",
+    "git_blob": "3c0a511b86882311dc97944bd3ad5ec564a66bc3",
+    "bytes": 25348
+  },
+  "local_read_input": [
+    {
+      "path": "/workspace/scratch/721cd34a7607/batch13-envelope-information-boundary.md",
+      "sha256": "922950e23854262b67bc55d76b623afb604fa4eb66940ba0f92ef7b5e87a792e",
+      "git_blob": "32dc7012433ea6627e4672c5ecc4de3a6cad6f78",
+      "bytes": 8977,
+      "read_scope": "Fresh complete rereading for this construction; earlier completely and independently reviewed by this author. LK1–LK8 and LK26–LK30 rederive the needed recursion, exact envelope, and density."
+    },
+    {
+      "path": "/workspace/scratch/721cd34a7607/batch13-radial-envelope-sharpness-check.md",
+      "sha256": "9a24482629c42c406f8ef80eedcac7d1ceb9533e2ed7f58a9d36675ae17df2ff",
+      "git_blob": "49eee090ea00540a3202ee56b8934b59e341e319",
+      "bytes": 9332,
+      "read_scope": "Complete independent review authored and fully read earlier in batch 13, retained as the cycle audit."
+    },
+    {
+      "path": "/workspace/scratch/721cd34a7607/batch13-amplitude-variance-density-envelope.md",
+      "sha256": "88e2966606bba80dcbcc6ce57a9d3f562bc8d10ce2abacdeb2b1287d1fb09e75",
+      "git_blob": "e4d63ad019252def59647351b0bc8caa105bda5d",
+      "bytes": 15612,
+      "read_scope": "Fresh complete rereading for this construction after a complete independent audit earlier in batch 13; identifies the native scalar input collection."
+    },
+    {
+      "path": "/workspace/scratch/721cd34a7607/batch13-review-variance-density.md",
+      "sha256": "e34422b6d49b1fb63927f22433711346ecc5d5f480f60e8412413c4507d0498b",
+      "git_blob": "6b4be6a806115ad2a5baec4053527144ee73ea52",
+      "bytes": 16371,
+      "read_scope": "Complete independent review authored and fully read earlier in batch 13, retained for the precise scope of the native envelope inputs."
+    }
+  ],
+  "native_read_input": [
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/gaussian-radius-memory.md",
+      "sha256": "7a8f4501ce388170d3d6ccc8c21b43463e2ceac11dbba473b594151e4e8d88fd",
+      "git_blob": "b034e6e2ba12e38c51fe0d0c667c3969223c1f80",
+      "bytes": 22726,
+      "read_scope": "Complete manuscript read earlier in batch 13; lines 30–205 freshly reread for this construction, including exact Gaussian square completion, positive spectral derivative bound, and the native DCP pointwise expression.",
+      "read_slice": {
+        "first_line": 30,
+        "last_line": 205,
+        "sha256": "8bfb2891435a8cccb2583763672ff49eca88a97a7a6b655cdd959710e84ef285",
+        "bytes": 7569
+      }
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-gaussian-radius-memory.md",
+      "sha256": "5a566e48ef8fd42125888d1c0f37138bc8cbeacd87560dfef64cea8131591b6a",
+      "git_blob": "308e6f30e3721ef63d237bfa3fd3dba14705f4c9",
+      "bytes": 15845,
+      "read_scope": "Complete independent review read earlier in batch 13; retained source and assumption audit. The kernel construction itself proves its displayed DCP-type inequality directly."
+    }
+  ],
+  "primary_read_input": [
+    {
+      "path": "/workspace/scratch/721cd34a7607/source-audit-input/research/critical-3d-ising-conformal-limit/input/arxiv/1912.07973v4/source/4D_triviality_June_2021_final.tex",
+      "sha256": "0c232e43c16f80cd41f210b2f31fa64d479c225fc0df12a00cde037bca5082d6",
+      "git_blob": "24cd9a673cc97a59fd427d72c84da6bd2977013f",
+      "bytes": 215026,
+      "read_scope": "Fresh section reading only: MMS reflection types, Proposition 5.1 radial comparisons, and adjoining Fourier introduction. No fresh full-paper reading is claimed. Native diagonal site RP is also proved directly in LK Section 8.",
+      "read_slice": {
+        "first_line": 1090,
+        "last_line": 1145,
+        "sha256": "33cae84302b4ba1ebc9bfca1a55220e7ae93814d8efa2ef68b8996cfb1d7e1cb",
+        "bytes": 3576
+      },
+      "source_url": "https://arxiv.org/abs/1912.07973v4"
+    }
+  ],
+  "frozen_companions": {
+    "EB": {
+      "path": "/workspace/scratch/721cd34a7607/batch13-envelope-information-boundary.md",
+      "sha256": "922950e23854262b67bc55d76b623afb604fa4eb66940ba0f92ef7b5e87a792e",
+      "git_blob": "32dc7012433ea6627e4672c5ecc4de3a6cad6f78",
+      "bytes": 8977,
+      "unchanged": true,
+      "non_tab_newline_ascii_controls": []
+    },
+    "SW": {
+      "path": "/workspace/scratch/721cd34a7607/batch13-radial-surplus-center-ward.md",
+      "sha256": "0e2d2821c9df8bf268aa9b75d2cdd5f5330954262b2e5b002e25e63b6607f6b7",
+      "git_blob": "12088cb89a2363f00e652cfcf1fc79fa93515f90",
+      "bytes": 20331,
+      "unchanged": true,
+      "non_tab_newline_ascii_controls": []
+    },
+    "ST": {
+      "path": "/workspace/scratch/721cd34a7607/batch13-radial-full-list-gaussian-tail.md",
+      "sha256": "a4dd73cb28951b166a870af5125e1210c263dd698c4b70155ebaaae4017db05c",
+      "git_blob": "ccb703e10d97abc514ee7b14e985f2efc411deb7",
+      "bytes": 12311,
+      "unchanged": true,
+      "non_tab_newline_ascii_controls": []
+    }
+  },
+  "scope": "LK1–LK47. Explicit comparison covariance only: PD; coordinate site/bond covariance RP; radial MMS comparisons; Fourier coordinate and k² monotonicity; ordinary/sliding IR; DCP-type scalar inequality; analytic positive Gaussian transform; logarithmic exponent and exact 2/3 occupation; no pure-power amplitude or RV. Actual-mixture diagonal site RP failure is fully proved, and the native nearest-neighbor Ising diagonal RP is proved directly. No Ising state, spin-algebra, Gibbs, current, or Binder reconstruction is claimed.",
+  "validation": "Complete manuscript self-read; no non-tab/newline ASCII control bytes. No numerical experiment or mathematical checker. Executable use only inspects text and computes these fingerprints. Source full-manuscript independent review is pending; pre-manuscript checks are not relabeled as such a review."
+}

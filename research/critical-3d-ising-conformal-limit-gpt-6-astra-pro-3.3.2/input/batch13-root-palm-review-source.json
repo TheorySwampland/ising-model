@@ -1,0 +1,143 @@
+{
+  "unit": "critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2",
+  "batch": 13,
+  "reviewer": "independent amplitude branch",
+  "review_file": "batch13-review-root-source-palm.md",
+  "review_bytes": 22929,
+  "review_sha256": "7eb2acc1de5f3884a05bd1e37f5980132a493429aba9ddaf12ed0366b448b01e",
+  "peer_ref": "c882646881acb955432c44993722077877b489c8",
+  "peer_parent_ref_reported_by_root": "e9edc94d1622c33f8b807ad1bb9c20044298184e",
+  "peer_manifest": "batch13-late-peer-input.json",
+  "decision": "pass for exact finite identities, IIC consequences and route-specific obstructions; no new spatial first-order or amplitude convergence estimate",
+  "inputs": [
+    {
+      "local_path": "batch13-late-input-root-source-palm-and-spatial-obstruction.md",
+      "bytes": 23786,
+      "git_blob": "6d118aa7610a2a4f8d37f95a08ef354e192cf4c8",
+      "sha256": "d9e88536079f7fd62348cb11a9613c42abaafba20b80977b4acc694da029d48d",
+      "read_scope": "Complete main proof read; every displayed finite and IIC identity independently reconstructed",
+      "published_blob_independently_verified": true
+    },
+    {
+      "local_path": "batch13-late-input-review-root-source-palm-and-spatial-obstruction.md",
+      "bytes": 14223,
+      "git_blob": "f4e399abb2678d63758d6dd152713e724d20333e",
+      "sha256": "fe61b06862a8c8fcdbb6fdd28f7917bd58f87d17373469b462a16c259af68acb",
+      "read_scope": "Complete root review read as audited evidence; authorial participation disclosed, not used as independent premise",
+      "published_blob_independently_verified": true
+    },
+    {
+      "local_path": "batch13-palm-dependency__current-source-transport.md",
+      "bytes": 28304,
+      "git_blob": "2beace67bf155cf0aff62f71cf0e680e7b92a04c",
+      "sha256": "15e34e631752efdddadcedbd932275ed7a619e176c878ff04ef58aec6e743ef7",
+      "read_scope": "Finite current section (1)-(4) read; later conditional spatial arguments not inputs to this audit",
+      "published_blob_independently_verified": true
+    },
+    {
+      "local_path": "batch13-palm-dependency__current-endpoint-response.md",
+      "bytes": 24672,
+      "git_blob": "9ca6413964b1475290895bf3246978a751a739fc",
+      "sha256": "1d017c9be3ce1b4a230df2828e0d3f3ce726ff4c91072e2e2fd64179812c75aa",
+      "read_scope": "Complete note read; independently checked factorial walk transport, J<1 support second-moment bound and positive-mixture endpoint obstruction",
+      "published_blob_independently_verified": true
+    },
+    {
+      "local_path": "ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/local-odd-field-projection.md",
+      "bytes": 30854,
+      "git_blob": "c5d0f8687bf57752aaaa1f0708692681b2b59573",
+      "sha256": "43f1b050e37c71b8786502da56f5cf727e7a85cf621f54334a2b3e3696a5b9f1",
+      "read_scope": "Complete proof read again; native multifactorial, fixed local odd amplitude, translation ratio, exact Poisson and exact TV overlap checked",
+      "published_blob_independently_verified": false
+    },
+    {
+      "local_path": "ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-local-odd-field-projection.md",
+      "bytes": 16010,
+      "git_blob": "f8232acadd99049a61f2992dd63fe67509b766ba",
+      "sha256": "138e315280cb4edefdaed781c791f06e9abc2802124ca9c837f9194584b701ec",
+      "read_scope": "Complete review read for provenance and earlier proof-scope clarifications; not used as substitute for direct proof reconstruction",
+      "published_blob_independently_verified": false
+    },
+    {
+      "local_path": "batch13-source-input-odd-source-total-current-mixing.md",
+      "bytes": 22182,
+      "git_blob": "d70cd8ba867c3f3d3dfe48806d13d7bb811eb8d4",
+      "sha256": "5a104281b49128123dadf5cd230ae96f5a27a9b92dfcad7b31d4bae1fc9765b1",
+      "read_scope": "Section 7 two-terminal exterior diagnostic (29) read; other sections not newly audited here",
+      "published_blob_independently_verified": false
+    }
+  ],
+  "retrieved_older_dependencies": [
+    {
+      "repository_path": "research/critical-3d-ising-conformal-limit/work/current-source-transport.md",
+      "ref": "34b8d2798df2fc0e76a1961bcbd2bb21b590bdf3",
+      "blob": "2beace67bf155cf0aff62f71cf0e680e7b92a04c"
+    },
+    {
+      "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/current-endpoint-response.md",
+      "ref": "e9edc94d1622c33f8b807ad1bb9c20044298184e",
+      "blob": "9ca6413964b1475290895bf3246978a751a739fc"
+    }
+  ],
+  "primary_sources": [
+    {
+      "url": "https://arxiv.org/html/2406.15243v1",
+      "locations": [
+        "Definitions and free current limit after (2.7)",
+        "Theorem 2.4 (2.8)-(2.10) and d=3 qualitative scope discussion",
+        "Theorem 3.1 full Section 3.1 construction proof (3.1)-(3.9)"
+      ],
+      "read_scope": "Freshly read stated local IIC theorem and complete construction proof; mixing Theorem 2.4 Section 5 retained as named earlier primary input, not reconstructed again in full here",
+      "used": "Single-distant-endpoint local current IIC for the properties of mu_{u,infinity}; fixed-window endpoint quantifiers",
+      "excluded": [
+        "d>=4 Proposition 3.2 nonlocal IIC properties in d=3",
+        "one-endedness premise",
+        "polynomial d=3 local mixing rate",
+        "equality of unshifted IIC full laws at different roots"
+      ]
+    },
+    {
+      "url": "https://arxiv.org/html/1912.07973v4",
+      "locations": [
+        "Section 3.1 (3.1)-(3.5)"
+      ],
+      "read_scope": "Finite integer-current definitions and spin partition normalizers freshly checked in this batch",
+      "used": "Normalization convention only; all reviewed finite Palm formulas reconstructed directly"
+    }
+  ],
+  "adopted_additional_explicit_content": [
+    "General-r off-edge source-change Radon-Nikodym density and exact total variation",
+    "IIC off-edge RN density Psi_e and exact positive TV exp(-2J), derived as equality of limiting measures",
+    "Exact subset expansion for edge-simple path/cycle second moments",
+    "Finite all-positive-coupling product lower bound, and homogeneous critical IIC path variance consequence",
+    "Fully normalized finite marked-root edge kernel, complete integer-count detailed balance and bondwise tautological flux cancellation"
+  ],
+  "existing_content_not_reannounced": [
+    "Root-edge IIC Poisson marginal",
+    "Exact TV coefficient t/(1-t^2) to Poisson",
+    "Fixed local odd amplitude and fixed translation ratio one",
+    "Multifactorial source-partition expectation identity",
+    "Finite positive bond perturbation amplitude",
+    "Fixed-path second-moment obstruction when J<1",
+    "Positive path-mixture endpoint support obstruction",
+    "Strong fixed local odd-field projection"
+  ],
+  "scope_guards": [
+    "Whole peer proof and peer root review read independently",
+    "No current checker execution or numerical extrapolation",
+    "No global density between different full source-parity laws",
+    "Finite pushforward measure equality extends from cylinders, rather than exchanging nonlocal-event limits",
+    "Each path finite before limits; nonconstant couplings need a uniform factor bound before a uniform exponential rate is asserted",
+    "One-edge positive variance and off-edge TV do not lower bound the particular signed spatial mean",
+    "Finite marked-root stationary averages depend on unknown source ratios and are not an independent spatial walk",
+    "General fixed-odd-port uniformity retains the separately audited colored theorem; IIC properties themselves rederived from old single-endpoint input"
+  ],
+  "unresolved": [
+    "Signed first-order expectation divided by mesh",
+    "Conformal Ward cancellation",
+    "Centered effective-exponent amplitude primitive Cauchy property",
+    "Fixed pure-power normalization",
+    "Full all-real-sequence non-Gaussian field limit"
+  ],
+  "write_scope": "New scratch review and fetched read-only input copies only; no canonical or other-unit changes and no commit"
+}

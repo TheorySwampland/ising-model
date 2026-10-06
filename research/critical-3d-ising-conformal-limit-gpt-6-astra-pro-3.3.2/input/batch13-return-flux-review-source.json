@@ -1,0 +1,99 @@
+{
+  "schema_version": 1,
+  "batch": 13,
+  "unit": "critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2",
+  "research_date": "2026-10-06",
+  "repository": "ACACIA0047/ising-model",
+  "ref": "c882646881acb955432c44993722077877b489c8",
+  "parent_ref": "e9edc94d1622c33f8b807ad1bb9c20044298184e",
+  "authorization": "parent root explicitly requested this two-file late inspection after freezing the original e9 task; no later versions were substituted for the four e9 inputs",
+  "peer_inputs": [
+    {
+      "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/source-normalized-return-flux.md",
+      "ref": "c882646881acb955432c44993722077877b489c8",
+      "remote_git_blob": "9b34dd1fa00137e1210e3dd0ef1dc438a76767c7",
+      "local_copy": {
+        "path": "/workspace/scratch/721cd34a7607/batch13-late-input-source-normalized-return-flux.md",
+        "bytes": 19440,
+        "sha256": "b0ee67e80a59355e88e45967faa373f678f315f2b318b93e3bfacb62227fc93c",
+        "git_blob": "9b34dd1fa00137e1210e3dd0ef1dc438a76767c7"
+      },
+      "permalink": "https://github.com/ACACIA0047/ising-model/blob/c882646881acb955432c44993722077877b489c8/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/source-normalized-return-flux.md",
+      "read_depth": "complete manuscript, all sections and proofs; independently reconstructed in late addendum",
+      "exact_remote_blob": true
+    },
+    {
+      "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-source-normalized-return-flux.md",
+      "ref": "c882646881acb955432c44993722077877b489c8",
+      "remote_git_blob": "ef4fb5daf008301c04c9655e4d35780c35d85119",
+      "local_copy": {
+        "path": "/workspace/scratch/721cd34a7607/batch13-late-input-review-source-normalized-return-flux.md",
+        "bytes": 24899,
+        "sha256": "547dee781b9f8c5b15c0fb184419a3b9540cc93b8dd14beca1ff8e22610e28d7",
+        "git_blob": "ef4fb5daf008301c04c9655e4d35780c35d85119"
+      },
+      "permalink": "https://github.com/ACACIA0047/ising-model/blob/c882646881acb955432c44993722077877b489c8/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-source-normalized-return-flux.md",
+      "read_depth": "complete manuscript, all sections and proofs; independently reconstructed in late addendum",
+      "exact_remote_blob": true
+    }
+  ],
+  "primary_reading": [
+    {
+      "url": "https://arxiv.org/html/2510.23423v2",
+      "version": "v2",
+      "fresh_read": [
+        "mixed-domain switching (5.5)–(5.6)",
+        "Definition 5.6 and backbone formulas (5.13)–(5.18)",
+        "complete Lemma 5.7 proof",
+        "stopped-prefix calculation (5.48)–(5.58)",
+        "complete Lemma 6.1 proof (6.3)–(6.10)",
+        "Lemma 2.17 hypotheses; dimension restriction in (6.11)–(6.15)",
+        "Theorem 1.12 hypothesis and following paragraph"
+      ],
+      "proof_reconstruction": "general source and leaf-domain extension independently reconstructed in late addendum",
+      "version_repairs": [
+        "remaining source in (5.53) is v b_l",
+        "final equality in (6.8) is an upper bound",
+        "second graph remains original G in finite calculation at (6.9)",
+        "prefix restriction in (6.10) is first exit from S; leaf-domain argument avoids revisited departure issue"
+      ],
+      "not_claimed": [
+        "full d>=4 domain-selection proof rederived",
+        "all primary references individually reread",
+        "three-dimensional polynomial upper one-arm rate"
+      ]
+    },
+    {
+      "url": "https://arxiv.org/html/1912.07973v4",
+      "version": "v4",
+      "fresh_read": [
+        "pointwise infrared (5.37)",
+        "Corollary 5.8 and complete proof (5.39)–(5.43)"
+      ],
+      "critical_specialization": "nearest-neighbor critical free Ising on Z^3, xi(beta_c)=infinity; g_*(M)>=c(1+M)^-2"
+    }
+  ],
+  "overlap_decision": {
+    "standard_input": "peer Section 7 (18) and own AT1 are inner/outer-boundary variants of the established one-hit switching majorant",
+    "adopted_peer_result": "finite arbitrary-even-source return flux and exact critical tail interfaces, two g_* powers via flux and three via vacuum one-arm reduction",
+    "own_additional_connection": "AT3 susceptibility majorant and AT5–AT10 conditional Gaussian regular variation plus e9 quadratic comparison",
+    "not_proved": "regular variation itself, growing-window three-dimensional flux estimate, log-scale integrable radial primitive"
+  },
+  "deliverables": [
+    {
+      "path": "/workspace/scratch/721cd34a7607/batch13-source-late-return-flux-review.md",
+      "bytes": 16910,
+      "sha256": "b9291256137f21341d734c7a16bd61bcc8e92a5da6a64f09b5c6f42a895e3ba0",
+      "git_blob": "90ddf7623b9ddcbbd7ab8c863dbcb7eefab7971a"
+    },
+    {
+      "path": "/workspace/scratch/721cd34a7607/batch13-source-annular-current-tail.md",
+      "bytes": 9327,
+      "sha256": "2b668633e4a26b2a3d916c99de9f773922379e07b7ea5e24e6b3cede4c6f12a8",
+      "git_blob": "b1426b15779375565a2e5804070251ec6bef5ad9"
+    }
+  ],
+  "source_mutations": "only new scratch copies were normalized to exact remote bytes if needed; old repository files and peer units remained read-only",
+  "mathematical_checkers": "none; hash computations verified file provenance only",
+  "original_problem_status": "OPEN"
+}

@@ -1,0 +1,63 @@
+{
+  "research_date": "2026-10-06",
+  "checkpoint_commit": "e9edc94d1622c33f8b807ad1bb9c20044298184e",
+  "reviewer": "source_batch13",
+  "status": "Complete independent whole-manuscript review; accepted within the explicitly enumerated covariance scope, including its proved failure of native diagonal covariance reflection positivity.",
+  "artifact": {
+    "path": "/workspace/scratch/721cd34a7607/batch13-source-kernel-independent-review.md",
+    "bytes": 22387,
+    "sha256": "2d1d80f8ebca5791d6d4c904ece7b81872e7dca18aa739731a0416b17518b6d4",
+    "git_blob": "0327cfbd315eb2ce5d37428b15a9536cece8699d"
+  },
+  "local_inputs": [
+    {
+      "path": "/workspace/scratch/721cd34a7607/batch13-radial-positive-lattice-boundary.md",
+      "bytes": 25348,
+      "sha256": "03501b67ad8d1e11bf4cddb5aa678f81a0c40e99318c9dd6487cfb3a575f9814",
+      "git_blob": "3c0a511b86882311dc97944bd3ad5ec564a66bc3",
+      "read_scope": "Fresh complete frozen manuscript from title through Section 9, every formula LK1–LK47 and all prose. Entire proof independently checked against calculations prepared before the freeze."
+    },
+    {
+      "path": "/workspace/scratch/721cd34a7607/batch13-radial-positive-lattice-boundary-input.json",
+      "bytes": 6583,
+      "sha256": "950bf2f706126ea0301f42bbe3d2c8b29e70120cd9c90b54a9cd49cb431f2b0d",
+      "git_blob": "61e40ab5af1479ee570f37cc8c2596936df6249a",
+      "read_scope": "Fresh complete metadata reading. Reported other-agent primary readings are not counted as this reviewer's fresh primary reading."
+    },
+    {
+      "path": "/workspace/scratch/721cd34a7607/batch13-envelope-information-boundary.md",
+      "bytes": 8977,
+      "sha256": "922950e23854262b67bc55d76b623afb604fa4eb66940ba0f92ef7b5e87a792e",
+      "git_blob": "32dc7012433ea6627e4672c5ecc4de3a6cad6f78",
+      "read_scope": "Fresh complete reading before reconstructing the product kernel: exact recursive root, ODE solutions, junction conditions, high-occupation times, and every real-time limit."
+    },
+    {
+      "path": "/workspace/scratch/721cd34a7607/batch13-amplitude-variance-density-envelope.md",
+      "bytes": 15612,
+      "sha256": "88e2966606bba80dcbcc6ce57a9d3f562bc8d10ce2abacdeb2b1287d1fb09e75",
+      "git_blob": "e4d63ad019252def59647351b0bc8caa105bda5d",
+      "read_scope": "Fresh complete reading for the boundary review; native Gaussian slope [0,3] kept separate from the tighter future-envelope slope, and all-ratio comparison and memory inputs checked for their actual scope."
+    }
+  ],
+  "primary_inputs": [
+    {
+      "source_url": "https://arxiv.org/html/2404.05700v2",
+      "authors": "Duminil-Copin and Panis",
+      "version": "arXiv:2404.05700v2",
+      "read_scope": "Fresh Theorem 1.3, formula (1.13), its entire displayed derivation (1.14)–(1.19), and adjacent Theorem 1.2 statement. This is a section reading, not a fresh complete paper or full random-current proof audit.",
+      "used_for": "Identify the critical d=3 native two-point denominator chi(4n)+n J(4n). The constructed kernel inequality is proved directly in KR16–KR19; the Ising theorem is not applied to that kernel.",
+      "retrieval_refs": [
+        "turn354view0",
+        "turn355view0",
+        "turn355view1",
+        "turn355view2"
+      ],
+      "local_full_source_copy_created": false
+    }
+  ],
+  "collaboration_provenance": "Root proposed the EB-based K_R mixture. Source independently reconstructed the comparison mechanism and initially supplied a three-point diagonal Gram obstruction for the product kernel. Radial supplied the extension to the actual mixture using the charge subsequence before freezing; Source independently rebuilt and verified it, then read every part of the frozen author manuscript. This is not relabeled as a second independent discovery.",
+  "covered_claims": "KR1–KR28 including KR15a–KR15b and the memory interface; complete LK1–LK47 table. Positive spectrum and coordinate covariance RP, specified MMS and Fourier monotonicities, ordinary and sliding IR, exact two component asymptotics, all fixed-threshold logarithmic density 2/3, pointwise critical-form product, axial exponent, bubble divergence, actual ratio subsequences, exact Gaussian variance and differentiated Poisson error, and explicit diagonal covariance RP failure.",
+  "not_claimed": "No Ising spin law, nearest-neighbor Gibbs specification, current law or switching identity, four-point Binder formula, or original-model fixed amplitude/full-sequence/non-Gaussian/conformal conclusion. Any separate massive lattice Green replacement lies outside this review and is not adopted here.",
+  "validation": "No mathematical checker or numerical experiment. Executable use only reads text and computes hashes/byte counts/control-byte inventory. Existing repository and all other units remained read only; only this new scratch review and metadata were written.",
+  "original_problem_status": "OPEN"
+}

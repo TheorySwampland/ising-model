@@ -4,6 +4,94 @@ This is an independent research unit for the [complete fixed-lattice target](inp
 
 ## Latest research batch
 
+The thirteenth batch improves the actual Gaussian-variance recurrence density from every \(\rho<1/4\) to every \(\rho<2/3\), proves uniform exponential control of the complete surplus source cloud, and separates its common Gaussian center from its internal radius. As \(z\downarrow0\), the full marked law approaches its four-label endpoint at a weighted \(O(z^2)\) rate, uniformly in \(N\). A separate massive lattice Green comparison shows why the specified two-point information, even with coordinate and diagonal covariance reflection positivity, still does not select a pure-power amplitude. The original problem remains open.
+
+Put \(w_N(x)=e^{-|x|^2/(2N^2)}\), \(V_N=E(w_N\cdot\sigma)^2\), \(f_N=w_N/\sqrt{V_N}\), \(Y_N=f_N\cdot\sigma\), \(B_N=3-EY_N^4>0\), and \(k_N=\tfrac12\partial_{\log N}\log V_N\). All observation widths are real.
+
+### Actual variance: a stronger occupation theorem
+
+The [variance-density proof](work/variance-density-envelope.md) and [independent review](work/review-variance-density-envelope.md) establish
+
+\[
+\forall\,0<\rho<\frac23\quad\exists\,a_\rho>0:\qquad
+\underline d_{\log}\{N:V_N\ge a_\rho N^{9/2}\}\ge\rho.
+\]
+
+The threshold depends on \(\rho\). This does not assert the endpoint \(2/3\) at a single threshold, an eventual lower bound at every width, regular variation, or a nonzero Binder limit. The proof combines the all-ratio infrared comparison with the exact radius-memory inequality. A decreasing future envelope limits its rising logarithmic slope to \(1/2\); a complete high excursion has memory growth at most one quarter of its duration. Keeping this excursion bound without an additive error gives the density above.
+
+The [scalar boundary construction](work/envelope-information-boundary.md), with its [complete review](work/review-envelope-information-boundary.md), attains density exactly \(2/3\) at every fixed positive threshold while its normalized amplitude has lower limit zero and upper limit infinity. The [positive product-kernel construction](work/positive-lattice-covariance-boundary.md) realizes this behavior with a positive covariance and an analytic Gaussian transform, but explicitly fails a native diagonal reflection condition. Its [independent review](work/review-positive-lattice-covariance-boundary.md) keeps that failure visible.
+
+The [massive lattice Green construction](work/massive-green-covariance-boundary.md) removes that particular defect. Its positive mixture of \((R^{-2}-\Delta)^{-1}\) kernels preserves coordinate site/bond and diagonal site covariance reflection positivity, the displayed MMS and Fourier comparisons, the infrared bounds and the critical-form pointwise lower inequality. Nevertheless, for every fixed \(\lambda>1\), two scale sequences have Gaussian-susceptibility ratios tending to \(\lambda^2\) and \(1\). The [complete independent review](work/review-massive-green-covariance-boundary.md) also proves the axial logarithmic exponent and bubble divergence. These are comparison covariances, with no claimed critical Ising Gibbs or current realization. They identify insufficiency of the listed extracted estimates, not a counterexample to the original problem or a proof that every two-point route must fail.
+
+### Complete marked sources: center, tails, and a uniform endpoint
+
+In the actual surplus-weighted even Taylor ensemble, retain the full list \((p_1,\ldots,p_m)\), both integer currents and the selected index. The [source-center theorem](work/full-source-gaussian-center.md) derives the exact order law and, in particular,
+
+\[
+m\le_{\rm st}4+2\operatorname{Pois}(z^2/2).
+\]
+
+The auxiliary Poisson and Bernoulli variables represent the integer \(m\); they give no independent-component description of the physical currents. At fixed relative positions, the common center is an exact discrete Gaussian of width \(N/\sqrt m\). Consequently, for \(0<z\le Z\),
+
+\[
+\mathfrak q_N(z)=3\mathfrak a_N(z)+\mathfrak j_N(z)
++O_Z(e^{-cN}),\qquad
+\mathfrak a_N=E_{\mathcal R_{N,z}}\frac1m,\quad
+\mathfrak j_N\ge0,
+\]
+
+\[
+\mathfrak a_N(z)\ge
+h(z)=\frac{z^2-2+2e^{-z^2/2}}{z^4},
+\qquad h(0)=\frac14.
+\]
+
+The exact discrete center mean is included in \(\mathfrak j_N\); an unbounded cross term is not omitted.
+
+The [full-list tail proof](work/full-list-gaussian-tail.md) establishes, for every fixed finite \(Z>0\) and fixed \(\theta\ge0\),
+
+\[
+\sup_{\substack{N\ge1\\0<z\le Z}}
+E_{\mathcal R_{N,z}}\exp\!\left(
+\theta m+\frac14\sum_{i=1}^m\frac{|p_i|^2}{N^2}
+\right)<\infty.
+\]
+
+Enlarging the Gaussian source with its original amplitude makes the numerator an exact new surplus partition. Positive-source fourth-root contraction bounds its fourth defect by a constant times \(B_N\), which cancels against the original denominator. The bound has no inverse-Binder loss and needs no regular variation.
+
+The [uniform four-label supplement](work/uniform-four-label-endpoint.md) strengthens the resulting small-tilt comparison. For every fixed finite \(Z>0\) and fixed \(\theta\ge0\), all \(N\ge1\) and \(0<z\le Z\),
+
+\[
+\int e^{\theta m+Q_N/4}\,
+|d\mathcal R_{N,z}-d\mathcal R_{N,0}|
+\le C_{Z,\theta}z^2,\qquad
+Q_N=\sum_i|p_i|^2/N^2.
+\]
+
+This concerns the complete marked current law and holds uniformly in \(N\). It does not assert convergence of the four-label geometry as \(N\to\infty\). The [root center review](work/review-full-source-gaussian-center.md), [independent center/tail review](work/review-complete-source-center-and-tail.md), and [endpoint review](work/review-uniform-four-label-endpoint.md) preserve the general-source variance coefficient, exact normalizers, and limit order.
+
+### Complete local current laws and audited source routes
+
+The [complete Taylor local theorem](work/full-taylor-local-current-limit.md) averages the entire odd source list with its actual rooted normalizer. After translating a root within a fixed macroscopic Gaussian window, the sourced local current converges to the established root IIC law on each fixed microscopic count window, uniformly for bounded positive tilt. Repeated occurrences are controlled before parity reduction, and all source-cardinality costs are summed with their true weights. The pair-current moduli remain qualitative in dimension three.
+
+For the complete even source, the same theorem compares the full single-current component records meeting \(v+\Lambda_r\) to vacuum:
+
+\[
+\operatorname{TV}\le C z^2
+\left[\frac{(1+r)^3}{N^3}
++\frac{(1+r)^2\chi_N}{N^3}\right].
+\]
+
+This is uniform in the window center and permits \(r=o(\sqrt N)\). The [odd/full-theorem review](work/review-complete-taylor-local-limit.md) and [independent even-record review](work/review-even-taylor-current-record.md) keep current observations distinct from spin scores and occurrence labels. The existing local odd spin amplitude and strong all-local field projection are retained results, not new discoveries.
+
+The [equal-status source/annular audit](work/review-local-source-and-annular-comparison.md) reconstructs the colored fixed-odd-source and quadratic exterior theorems. The [annular supplement](work/annular-current-tail.md) connects the outer-tail budget with the already specified conditional Gaussian regular variation, giving an \(O(1/\log N)\) exterior comparison. That displayed majorant is neither a log-scale-integrable bound nor a first-order spatial rate.
+
+The [cycle-cut audit](work/review-cycle-cut-contact.md), [source-flux audit](work/review-source-normalized-return-flux.md), and [Palm audit](work/review-root-source-palm.md) retain exact hypotheses, both source denominators, and overlap with earlier work. No acyclic deletion premise, full-current likelihood, or high-dimensional input is silently imported into the original three-dimensional state.
+
+The [status](output/status.md), [batch scope review](work/review-thirteenth-batch-scope.md), and [source/artifact manifest](input/thirteenth-batch-sources.json) identify the remaining centered variance primitive, signed internal-radius primitive, persistent non-Gaussian anchor, full joint law and OS/Möbius obligations. All other units remain read-only.
+
+## Twelfth batch (retained)
+
 The twelfth batch proves an unconditional recurrence bound for the actual Gaussian variance, extends the fixed-source window mechanism to the complete Taylor source, and derives a direct component-deletion estimate. Under an explicit Gaussian regular-variation hypothesis, the last estimate controls each local vacuum response even relative to the native non-Gaussian defect. Complete proofs, independent reviews, exact finite checks, and source pins are retained. The original fixed-power non-Gaussian conformal-limit problem remains open.
 
 For \(w_N(x)=e^{-|x|^2/(2N^2)}\), put \(V_N=\mathbb E(w_N\cdot\sigma)^2\), \(f_N=w_N/\sqrt{V_N}\), \(B_N=3-\mathbb E(f_N\cdot\sigma)^4\), and \(k_N=\tfrac12\partial_{\log N}\log V_N\). Every width \(N>0\) is real.

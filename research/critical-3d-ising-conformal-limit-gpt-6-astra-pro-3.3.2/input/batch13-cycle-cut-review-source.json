@@ -1,0 +1,188 @@
+{
+  "unit": "critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2",
+  "batch": 13,
+  "reviewer": "independent amplitude branch; parent also conducts a separate review",
+  "review_file": "batch13-review-cycle-cut-contact.md",
+  "review_sha256": "72b62a20d918389448271f2d07ad499eac6328f6b8ba28d828ca1034ca5bfc6d",
+  "review_bytes": 23133,
+  "decision": "pass at explicit finite-graph scope; native critical deterministic forest deletion has nonvanishing actual hit cost; no macro amplitude or full-law closure",
+  "read_only_peer_snapshot": {
+    "peer_snapshot_ref": "e9edc94d1622c33f8b807ad1bb9c20044298184e",
+    "files": [
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/cycle-cut-contact-stability.md",
+        "local": "work__cycle-cut-contact-stability.md",
+        "bytes": 20038,
+        "git_blob": "5ba1f810e458f993db2adbcf5912632229d13fc5",
+        "sha256": "3a1534e5d8ee982270ce5aa41e0e62ae588243fd00c286466d3da200a3d0b127",
+        "scope": "entire file read independently"
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/review-cycle-cut-contact-stability.md",
+        "local": "work__review-cycle-cut-contact-stability.md",
+        "bytes": 9189,
+        "git_blob": "ca881753559aade32021571354ef8c9324a47c9c",
+        "sha256": "f3fb7f2f47e7dc16055962881a7f701899f0e9c28e7845830be6fc457230f6d6",
+        "scope": "entire file read independently"
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/input/sources/cycle-cut-contact-stability.json",
+        "local": "input__sources__cycle-cut-contact-stability.json",
+        "bytes": 5674,
+        "git_blob": "6e697c50f32a6fe112c559cd62c377cb138bdda4",
+        "sha256": "610833ffc68affba3e16c44d0e6d5b9c1c0c15d3b49f50428369e6bc327b8db0",
+        "scope": "entire file read independently"
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/checks/check_cycle_cut_contact.py",
+        "local": "checks__check_cycle_cut_contact.py",
+        "bytes": 11842,
+        "git_blob": "15565e8d1911dc1f605017d33bd54042cb484add",
+        "sha256": "8f00c12ac8218bbf07711f7b4e7a1c85f12f04a284f831720a7560bd7e778e81",
+        "scope": "entire file read independently"
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/output/cycle-cut-contact-checks.json",
+        "local": "output__cycle-cut-contact-checks.json",
+        "bytes": 8766,
+        "git_blob": "a046d2eeef59ca9506184edfdef209d224321966",
+        "sha256": "c38138f2ec000bfa3db27dcced9bbb0b258a4f5f0b14f4fd52b0157b92e3c2b3",
+        "scope": "entire file read independently"
+      },
+      {
+        "local": "batch13-cycle-dependency__field-curvature-and-pinning-budget.md",
+        "bytes": 18459,
+        "git_blob": "1a6895ed4bce411138b7625a74f3c589c77fe08c",
+        "sha256": "b689f7e6af4883eecd39f9d2b374035f0d45acc69dcfa570811c9da5281bcb3a",
+        "scope": "entire retrieved file read independently"
+      },
+      {
+        "local": "batch13-cycle-dependency__check_source_fan_lifting.py",
+        "bytes": 14462,
+        "git_blob": "4015fc967ab1422d6b0a7cb3fc8c5eb3428cb01c",
+        "sha256": "e7fa77a12fdc325e2965eb54a20fea9c97ef31f737eea0c69755e2e254d3855c",
+        "scope": "entire retrieved file read independently"
+      }
+    ]
+  },
+  "retrieved_dependencies_ref": "a2348651e1403e2863734533c96b49d9e2af8236",
+  "retained_inputs": [
+    {
+      "local_path": "batch12-law-concurrent-common-source-forest.md",
+      "bytes": 15713,
+      "git_blob_of_local_bytes": "7f1034b2afd02738a1ad17dc2dfb6188e376d987",
+      "sha256": "52ff2bef799bb8bea23dd5fb750023bcf5d8f6f188c29c93c27f96c1fb7508aa",
+      "read_scope": "complete proof read; forest formula and positive remainder independently checked"
+    },
+    {
+      "local_path": "ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/fourth-cumulant-matrix-and-field-comparison.md",
+      "bytes": 18060,
+      "git_blob_of_local_bytes": "0737ca3d32e3fbb2078b86e61830b2560bdb92c7",
+      "sha256": "616be76c80f1fcdb409dd86d67d75ff69b19a467e8d2bd397c8f0fa03b26e93a",
+      "read_scope": "complete proof read for this cycle-cut audit"
+    },
+    {
+      "local_path": "ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/gaussian-radius-memory.md",
+      "bytes": 22726,
+      "git_blob_of_local_bytes": "b034e6e2ba12e38c51fe0d0c667c3969223c1f80",
+      "sha256": "7a8f4501ce388170d3d6ccc8c21b43463e2ceac11dbba473b594151e4e8d88fd",
+      "read_scope": "complete proof read earlier in this batch; Gaussian comparison and real-scale finite-volume passage used"
+    },
+    {
+      "local_path": "ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/gaussian-radius-positive-moments.md",
+      "bytes": 7467,
+      "git_blob_of_local_bytes": "38b0680eaa4bd13abf2d3279b794062ff580620c",
+      "sha256": "296344e027245008e3548a593e3f881c08f6b3e91a43933fd1f4e2515106d596",
+      "read_scope": "complete proof read earlier in this batch; Gaussian spectral regularity and real-scale definitions used"
+    },
+    {
+      "local_path": "ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-gaussian-radius-memory.md",
+      "bytes": 15845,
+      "git_blob_of_local_bytes": "308e6f30e3721ef63d237bfa3fd3dba14705f4c9",
+      "sha256": "5a566e48ef8fd42125888d1c0f37138bc8cbeacd87560dfef64cea8131591b6a",
+      "read_scope": "complete review read earlier in this batch; not treated as authority"
+    },
+    {
+      "local_path": "ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-gaussian-radius-positive-moments.md",
+      "bytes": 6973,
+      "git_blob_of_local_bytes": "f4a0f5c478952b982c17e80adc70d60654621fb5",
+      "sha256": "4ff2d211d4980213527c7d8c5a73d04bdf48fdcac226eaa38f48e4199633535f",
+      "read_scope": "complete review read earlier in this batch; not treated as authority"
+    }
+  ],
+  "primary_sources": [
+    {
+      "url": "https://arxiv.org/html/1912.07973v4",
+      "authors": [
+        "Michael Aizenman",
+        "Hugo Duminil-Copin"
+      ],
+      "read_scope": [
+        "Appendix A.1 Lemma A.1 and Corollary A.2 complete finite proofs freshly read",
+        "Appendix A.2 Proposition A.3 complete proof freshly read, vertex-label mismatch in (A.14)-(A.16) independently repaired",
+        "Section 5.3 Proposition 5.3, 5.4, 5.5 and Theorem 5.6 complete proof read earlier in this batch"
+      ],
+      "adopted": [
+        "finite one-visit switching",
+        "finite physical-to-augmented disentangling",
+        "finite two-visit inequality, optional for critical obstruction",
+        "d>2 fixed-ratio susceptibility bound (5.24) at beta_c"
+      ],
+      "excluded": [
+        "general random-current support FKG",
+        "k>2 visiting-chain estimate",
+        "4D triviality conclusions in 3D",
+        "printed spectral mass bound as an unreviewed premise"
+      ]
+    },
+    {
+      "url": "https://arxiv.org/html/2107.09243v3",
+      "authors": [
+        "Jian Ding",
+        "Jian Song",
+        "Rongfeng Sun"
+      ],
+      "read_scope": [
+        "Theorem 1.1 complete two-dimensional induction proof with Lemma 2.1 algebra",
+        "Corollary 1.3 differentiation proof",
+        "finite external-field and pinning assumptions"
+      ],
+      "adopted": [
+        "arbitrary-real-field finite scalar covariance maximum",
+        "its Hessian consequence, independently reconstructed"
+      ],
+      "excluded": [
+        "bond/deletion covariance Loewner order",
+        "critical exponential mixing",
+        "simultaneous equality of the two field-mixture decompositions"
+      ]
+    }
+  ],
+  "independent_mathematics": [
+    "full integer-record exterior factorization; one-record s and product s^2",
+    "exact TV=h for complete record law",
+    "nested finite FK partition coupling and 24 V^2 ell log(3/ell) moment loss",
+    "ordinary Wick upper moments reconstructed by switching, no quantitative cumulant deficit citation",
+    "unnormalized fourth-defect subtraction giving 12 log loss",
+    "DSS Hessian PSD and pinned-site F_z^4 <= delta V^2",
+    "critical first-mark marginal and uniform deterministic-cut quantifiers",
+    "new simple extension of feedback-deletion obstruction to Gaussian source and all sufficiently large real scales"
+  ],
+  "finite_check_status": {
+    "checker_and_oracle_read_completely": true,
+    "captured_output_read_completely": true,
+    "checker_oracle_and_output_hashes_verified": true,
+    "independent_reexecution": false,
+    "reason_not_reexecuted": "No concrete remaining numerical risk after analytic reconstruction; parent explicitly requested no new checker.",
+    "coverage_caution": "818 inside-record inequalities compress to component vertex sets; the complete integer-record claim is proved analytically."
+  },
+  "self_review_status": "peer self-review was fully read as an audited source, not adopted as independent evidence",
+  "unresolved": [
+    "fixed pure-power amplitude Cauchy primitive",
+    "regular variation of actual critical variance",
+    "all-scale non-Gaussian anchor",
+    "uniqueness of full variance-normalized field law",
+    "Möbius covariance of the proposed full limit"
+  ],
+  "publication_status": "new scratch review only; no canonical or peer file edited and no commit by this agent"
+}

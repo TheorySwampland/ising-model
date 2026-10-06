@@ -95,3 +95,19 @@ The [independent replay review](../work/review-exact-checkers-batch12.md) record
 The [full Taylor proof](../work/full-taylor-vacuum-response.md), [CJN finite proof](../work/cjn-restricted-colouring-counterexample.md), and their independent reviews carry the mathematical conclusions. These programs corroborate finite identities only. No current-count cutoff, random search, critical simulation, full-repository consistency run or scaling-limit certificate is claimed. Unchanged earlier-batch mathematical checkers were not rerun.
 
 The later [direct component estimate](../work/direct-component-vacuum-response.md), [Gaussian square-sum proof](../work/gaussian-radial-square-convolution.md), and [native-path deduction](../work/gaussian-rv-native-path-lower-bound.md) were checked analytically by their named independent reviewers. They caused no additional checker runs. The same is true of the three final fixed-checkpoint peer audits. Hash, JSON, scope and local-link checks identify the preserved artifacts; they are not mathematical proof certificates.
+
+## Thirteenth batch verification
+
+This batch adds analytical proofs and independent reviews. It runs no new numerical simulation or mathematical checker, and does not repeat the older finite programs. The cycle-cut program and its stored output were read with the source proof; their component-set enumeration scope is preserved in [the review](../work/review-cycle-cut-contact.md).
+
+The substantive verification consists of:
+
+* Complete independent reconstruction of the future-envelope density argument, including countable excursion endpoints and the corrected Fourier volume factor.
+* Independent full checks of the scalar and two lattice covariance comparisons, including the product kernel's negative diagonal Gram form, the Green kernel's coordinate/diagonal reflection forms, and both fixed-ratio subsequences.
+* Complete independent derivation of the surplus-order law, phase-dependent common center, unnormalized wider-source partition, fourth-defect cancellation, and weighted four-label endpoint.
+* Complete local-current source normalization, color-exchange and limit-order checks, with a separately focused even-record audit.
+* Read-only checks of the e9 and c882 peer proofs, their reviews and explicitly listed primary proof ranges, with earlier-result overlap retained.
+
+The source/artifact manifest [thirteenth-batch-sources.json](../input/thirteenth-batch-sources.json) pins every new deliverable and reviewer-specific input record. Publication checks compare all 156 baseline own files, copy each frozen proof without transformation, validate JSON and local Markdown destinations, reject unintended control characters, and compare the complete remote tree before a non-forced expected-parent update. Only the four own-unit overview files may differ among the 156 earlier own files. Every other unit and unrelated path must retain its original blob and mode at publication.
+
+These checks establish reproducibility and the stated finite/analytic conclusions. They do not certify the unresolved normalization, full-sequence law, non-Gaussian anchor or conformal-limit target.

@@ -12,6 +12,195 @@ Updated: 2026-10-06. Initial source snapshot: `f0b3f4bdf6165b10c6b543626709258e0
 | Required OS properties of the final field | Open as a conjunction | The fixed-power final field is not constructed. Several inherited tangent-field packages retain their own hypotheses and review status. |
 | Smooth separated correlations and all allowed Möbius maps | Open | Covariance identification or scale invariance alone does not establish the higher conformal hierarchy. |
 
+## Thirteenth batch: variance occupation and the complete source cloud
+
+The mathematical work starts from e9edc94d1622c33f8b807ad1bb9c20044298184e; all 156 own-unit files were verified against that checkpoint. Additional source proofs at c882646881acb955432c44993722077877b489c8 received separate complete inspections. Publication uses a refreshed remote parent and preserves every unrelated path. Exact read scopes, frozen versions, independent reviews and the final checkpoint screen are recorded in [thirteenth-batch-sources.json](../input/thirteenth-batch-sources.json).
+
+The original obligations in the table above all retain their stated open status. The following native theorems and comparison constructions sharpen the route and its boundary.
+
+### 1. Unconditional lower logarithmic density up to \(2/3\)
+
+Let \(H_N=\sum_xG(x)e^{-|x|^2/(4N^2)}\), \(t=\log N\), \(y(t)=e^{-3t/2}H_{e^t}\), and \(a(t)=e^{-2t}H_{e^t}\). The complete all-ratio infrared comparison gives \(a(u)\le C_Aa(t)\) for \(u\ge t\). Define
+
+\[
+A(t)=\sup_{u\ge t}a(u),\qquad Y(t)=e^{t/2}A(t).
+\]
+
+The supremum need not be attained. One has \(a\le A\le C_Aa\), \(-2\le(\log A)'\le0\) almost everywhere, and hence \(-3/2\le(\log Y)'\le1/2\). On a fixed tail interval, a fixed memory head can be chosen so that \(W'=Y-W/2\), \(W\ge Y\), and \(YW\ge c_*>0\).
+
+Choose \(0<\eta^2/c_*<1/2\). On \(Y\le\eta\), \((\log W)'\le-b_\eta\), where \(b_\eta=1/2-\eta^2/c_*\). A complete excursion above \(\eta\), of duration \(D\), satisfies
+
+\[
+Y(a+r)\le\eta\min(e^{r/2},e^{3(D-r)/2}),
+\qquad
+\log W(a+D)-\log W(a)\le D/4.
+\]
+
+The exact integration gives no additive cost per excursion. Countable excursions and both endpoint pieces are handled through absolute continuity. Therefore
+
+\[
+\underline d\{t:Y(t)>\eta\}
+\ge\frac{1/2-\eta^2/c_*}{3/4-\eta^2/c_*}.
+\]
+
+Letting the threshold be sufficiently small, and returning to the exact lattice variance, proves
+
+\[
+\forall\,0<\rho<2/3\quad\exists\,a_\rho>0:
+\qquad
+\underline d_{\log}\{N:V_N\ge a_\rho N^{9/2}\}\ge\rho.
+\]
+
+For example \(\eta^2/c_*=1/8\) gives density \(3/5\) at a corresponding fixed threshold. This improves the previous \(1/4\) range. Neither the endpoint at one threshold nor an eventual lower bound is proved. The density still cannot be intersected with the old \(1/8\) response set on the basis of the two separate density bounds.
+
+Proof: [variance-density-envelope.md](../work/variance-density-envelope.md). Independent review: [review-variance-density-envelope.md](../work/review-variance-density-envelope.md), including a fixed-Fourier-cube verification of the sliding infrared prefactor.
+
+### 2. What the covariance comparison establishes
+
+The [scalar construction](../work/envelope-information-boundary.md) has exact rising, falling and recovery cycles. Its memory satisfies the same displayed barrier, every fixed positive normalized threshold has logarithmic density \(2/3\), and its amplitude has lower limit zero and upper limit infinity.
+
+Two explicit lattice realizations of the corresponding covariance estimates are retained. The [product-exponential kernel](../work/positive-lattice-covariance-boundary.md) has an analytic Gaussian transform and coordinate covariance reflection positivity. Its actual mixture fails diagonal reflection positivity, as shown by a three-point negative Gram form. The [massive Green kernel](../work/massive-green-covariance-boundary.md) repairs that deficiency by taking
+
+\[
+G_*(x)=
+\frac{\sum_ja_j(R_j^{-2}-\Delta)^{-1}(0,x)}
+{\sum_ja_j(R_j^{-2}-\Delta)^{-1}(0,0)}.
+\]
+
+Its single-mass Gaussian sums obey \(H_R(N)\asymp\min(N^2,R^2)\), with exact end limits \(H_R(N)/N^2\to2\) when \(N/R\to0\), \(N\to\infty\), and \(H_R(N)/R^2\to1\) when \(R/N\to0\). These facts follow directly from the continuous-time walk representation, its Fourier transform and its second moment.
+
+The fixed positive mixture preserves positive definiteness, all specified coordinate and diagonal lattice covariance reflection forms, the displayed MMS and Fourier monotonicities, ordinary/sliding infrared bounds, and
+
+\[
+q_*(n)[\chi_*(4n)+nJ_*(4n)]\ge c>0.
+\]
+
+It also has the scalar susceptibility growth, axial logarithmic exponent \(-3/2\), the associated strict axial growth, and a divergent bubble. Nevertheless, for every fixed \(\lambda>1\), two scale sequences satisfy
+
+\[
+H_*(\lambda N_j)/H_*(N_j)\to\lambda^2,
+\qquad
+H_*(\lambda N'_j)/H_*(N'_j)\to1.
+\]
+
+Its variance has logarithmic exponent \(9/2\), without any positive finite pure-power amplitude. The [complete Green review](../work/review-massive-green-covariance-boundary.md) and [second geometry review](../work/review-massive-green-geometry.md) independently verify the reflection geometry, all crossover estimates and the actual ratio limits.
+
+The comparison is about the listed covariance conditions. No unit-spin Ising Gibbs specification or random-current/four-point structure has been constructed. The result rules out deducing regular variation from that collection alone; it does not rule out sharper native two-point estimates or the original Ising conjecture.
+
+### 3. Exact source order and the center contribution
+
+For the actual selected-surplus law \(\mathcal R_{N,z}\), keep the full ordered list, two currents and index. Its unnormalized mass is
+
+\[
+W_N(z)=M_N(z)\mathscr D_N(z)=z^2M_N(z)-zM_N'(z).
+\]
+
+The canonical scalar product \(M=e^{\gamma z^2/2}\prod_j(1+p_jz^2/2)\), \(\gamma+\sum p_j=1\), gives an exact mixture for the integer order:
+
+\[
+m\mid J
+\ \stackrel{\mathrm{law}}{=}\
+4+2\operatorname{Pois}(\gamma z^2/2)
++2\sum_{k\ne J}\operatorname{Bernoulli}
+\!\left(\frac{p_kz^2/2}{1+p_kz^2/2}\right),
+\]
+
+where \(P(J=j)\) is proportional to \(p_j^2/(1+p_jz^2/2)\). Thus \(m\le_{\rm st}4+2\operatorname{Pois}(z^2/2)\). This identity is for the order variable only.
+
+Condition on \(m\), all relative positions and the selected index. The common center has an exact discrete Gaussian law on a translated lattice, with variance parameter \(N^2/m\). Its nonzero discrete mean is retained. The [center proof](../work/full-source-gaussian-center.md) yields
+
+\[
+\mathfrak q_N(z)=3\mathfrak a_N(z)+\mathfrak j_N(z)+\epsilon_N(z),
+\quad \mathfrak j_N\ge0,\quad
+|\epsilon_N(z)|\le C_Ze^{-cN},
+\]
+
+\[
+\mathfrak a_N(z)=E(1/m)=W_N(z)^{-1}
+\int_0^zW_N(s)\frac{ds}{s}
+\ge h(z)=\frac{z^2-2+2e^{-z^2/2}}{z^4}.
+\]
+
+The source-order tail controls the small-width discrete centers after normalization, without a \(B_N^{-1}\) cost. The zero-tilt \(3/4\) center bound was already retained; the new result covers the complete positive-tilt source.
+
+### 4. Complete cloud tails and weighted four-label comparison
+
+Let \(Q_N=\sum_i|p_i|^2/N^2\), and enlarge the source to \(g_N=V_N^{-1/2}w_{\sqrt2N}\). A positive Gaussian convolution supplies \(v_{g_N}\le D^2\), \(B_{g_N}\le D^4B_N\), with one fixed \(D\). For an arbitrary positive source the correct mass is
+\[
+W_g(z)=z^2v_gM_g(z)-zM_g'(z).
+\]
+Keeping \(v_g\) is essential. The exact complete-list identity is
+
+\[
+E_{\mathcal R_{N,z}}e^{\theta m+Q_N/4}
+=\frac{W_{g_N}(e^\theta z)}{W_{f_N}(z)}.
+\]
+
+For each fixed finite \(Z>0\) and fixed finite \(\theta\ge0\), the scalar upper bound and the original surplus lower bound cancel \(z^4B_N\) and prove a uniform finite bound for \(N\ge1,\ 0<z\le Z\). The [tail proof](../work/full-list-gaussian-tail.md) therefore controls all labels, the diameter and centered cloud, including order-weighted moments. There is no regular-variation or Binder-rate assumption.
+
+The [four-label supplement](../work/uniform-four-label-endpoint.md) uses the exact quartic coefficient. Conditional on \(m=4\), the complete law equals \(\mathcal R_{N,0}\) for every \(z>0\), and
+\[
+\operatorname{TV}(\mathcal R_{N,z},\mathcal R_{N,0})
+=P_{\mathcal R_{N,z}}(m>4)\le1-e^{-z^2/2}.
+\]
+Subtracting the quartic coefficient from \(W_{g_N}(e^\theta z)\), with its true variance, further proves
+\[
+\int e^{\theta m+Q_N/4}
+|d\mathcal R_{N,z}-d\mathcal R_{N,0}|
+\le C_{Z,\theta}z^2.
+\]
+Thus \(|\mathfrak q_N(z)-\mathfrak q_N(0)|\le C_Zz^2\), uniformly in \(N\). This is a small-tilt theorem, not an \(N\to\infty\) shape limit or a log-scale-integrable error at fixed tilt.
+
+The [complete center/tail review](../work/review-complete-source-center-and-tail.md) independently verifies both main manuscripts and the original unweighted endpoint observation. It also shows that the particular exponential heat error needs only the elementary \(B_N\ge cN^{-9}\), rather than the sharper retained Binder rate. The [endpoint review](../work/review-uniform-four-label-endpoint.md) verifies the weighted strengthening.
+
+### 5. Native complete Taylor local current laws
+
+The [local theorem](../work/full-taylor-local-current-limit.md) sums the entire odd rooted Taylor law. Its order distribution has uniformly bounded moments, and its near-root occurrence count obeys, for \(|v|\le AN\),
+\[
+P(L_{v+\Lambda_d}>0)
+\le C_{A,Z}\left[\frac{\chi_d}{\chi_N}
++\frac{(1+d)^3}{N^3}\right].
+\]
+All occurrences, including repeated labels canceled from the source boundary, are counted. The fixed-odd colored comparison is applied only after this event is removed, and its polynomial source-cardinality costs are averaged without dividing by the far-list probability. With \(d=\lfloor\sqrt N\rfloor\) and an intermediate \(R=d^{\kappa/4}\), \(0<\kappa<1/3\), the moving-root local current converges to the translated root IIC, uniformly in bounded positive tilt. The pair-current moduli remain qualitative.
+
+For the even ensemble the exact identity \(E c_y=z\ell_N(y)m_{N,y}(z)\le z^2\ell_N(y)^2\), followed by a source-component color exchange, gives
+\[
+\operatorname{TV}(\mathcal R_{v+\Lambda_r}(n_{\rm sourced}),
+\mathcal R_{v+\Lambda_r}(n_{\rm vacuum}))
+\le Cz^2\left[\frac{(1+r)^3}{N^3}
++\frac{(1+r)^2\chi_N}{N^3}\right].
+\]
+The record contains the complete single-current components meeting the window, their integer counts and incident zero edges. It does not erase the separate occurrence list or compare whole IIC component records. Fixed current-count moments converge by parity-Poisson exponential uniform integrability.
+
+The bounded spin-toggle scores then give the stated pointwise positive-tilt local odd response with the already constructed coefficient \(\ell(F)\). The older strong projection of all fixed local spin fields remains an earlier theorem. Reviews: [complete Taylor limit](../work/review-complete-taylor-local-limit.md) and [even current record](../work/review-even-taylor-current-record.md).
+
+### 6. Peer source audits and exact remaining estimates
+
+The [local/annular audit](../work/review-local-source-and-annular-comparison.md) fully checks the e9 colored source and quadratic exterior proofs and their reviews. The retained quadratic error is \(C[|x-x'|/m+1/L+\rho_M(N)/g_*(M)]\). In the [annular supplement](../work/annular-current-tail.md), the actual one-hit bound gives
+\[
+\rho_M(N)/g_*(M)
+\le Cg_*(M)^{-2}(\chi_N/N^2)^2.
+\]
+The elementary one-hit mechanism is shared with the c882 source-flux note; the attribution and both denominators are explicit. Under the previously specified Gaussian regular variation with \(p\in(1,3/2]\), choosing \(M=N^\varepsilon,\ 0<\varepsilon<(p-1)/p\), gives a decaying outer term and an \(O(1/\log N)\) exterior comparison. No improvement of the separate local IIC moduli follows automatically.
+
+The [cycle-cut inspection](../work/review-cycle-cut-contact.md) checks the finite acyclic-deletion inequality and its actual cubic obstruction: every deterministic feedback-vertex deletion has a nonvanishing original marked hit probability. The [source-flux inspection](../work/review-source-normalized-return-flux.md) retains arbitrary even sources, the leaf-domain argument and mixed-domain last-hit normalizers. The [Palm inspection](../work/review-root-source-palm.md) identifies existing source-edge Poisson and fixed-local amplitude statements before adopting the new explicit exterior density and subset second moment. Neither full-source-sector singularity nor a stationary marked-root identity supplies a first-order mean estimate.
+
+Two original centered primitives remain:
+\[
+\int_{\log N_0}^{\log N}(k_{e^t}-\kappa)\,dt
+=\frac12\log\!\left[\frac{V_N/N^{2\kappa}}
+{V_{N_0}/N_0^{2\kappa}}\right],
+\]
+and, for each positive tilt in the retained determining family,
+\[
+\int^\infty
+\mathscr D_N(z)[3\mathfrak a_N(z)+\mathfrak j_N(z)-k_N]\,
+\frac{dN}{N}.
+\]
+The center error is absolutely integrable. No Cauchy estimate for either displayed signed primitive has been proved. Convergence of the second primitive would settle the variance-normalized single Gaussian observable; it would still leave the full joint field law to be identified.
+
+The current natural batch ends at this explicit mathematical boundary. A higher annular polynomial would require cancellation of retained-color insertion errors, including repeated-scale terms and source normalizers; a fourth centered moment estimate alone would not supply that cancellation. Large-scale internal-radius convergence and a persistent non-Gaussian defect remain unproved, as do the final OS and Möbius requirements. Proofs and limits are retained without claiming completion of the original target.
+
 ## Twelfth batch: Gaussian radius memory and Binder-relative local responses
 
 The research begins from 9de5395011351a5f67d1cea4f147eb008cc90358; all 114 pre-existing own-unit files matched that checkpoint. Publication is based on a separately refreshed head and preserves all unrelated paths. The [source and artifact record](../input/radius-vacuum-sources.json) pins the read objects and the exact frozen proofs. This batch supplies actual-model theorems and explicit source failures; it does not solve the original problem.

@@ -1,0 +1,108 @@
+{
+  "unit": "critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2",
+  "batch": 13,
+  "reviewer": "amplitude branch, independent of source draft author",
+  "review_file": "batch13-review-even-taylor-current-record.md",
+  "review_sha256": "5d7f10dc75a5def5a6c501e8de444023f21efd13f2b35739e7543ebd194beb61",
+  "review_bytes": 19400,
+  "decision": "pass for TC18-TC22, even-source Theorem 2, TC26 and corresponding local count integrability consequences; odd TC7 not independently certified by this focused review",
+  "inputs": [
+    {
+      "local_path": "batch13-source-full-taylor-local-current-limit.md",
+      "bytes": 23470,
+      "sha256": "22a0bf5372e1d7fbfb4003f0c7d75ceb2a1554f02bdbc61434291fc6373a349a",
+      "git_blob_of_local_bytes": "4df75189d3c1f3ebea6ffb2520d8ae84b747236a",
+      "read_scope": "Entire TC1-TC27 read; focused independent proof reconstruction and adoption TC18-TC22; TC7 odd theorem not independently reconstructed here"
+    },
+    {
+      "local_path": "batch13-source-input-multiple-remote-source-records.md",
+      "bytes": 8427,
+      "sha256": "11432a3e8edbbd4b4f7026c74080ee67581e94ca99f18f622344a08361202662",
+      "git_blob_of_local_bytes": "f39f109fa6aa50c2a3b8025eeff7e31d53ff47cf",
+      "read_scope": "Entire note read; finite complete-record involution and critical passage independently reconstructed; remote geometry estimate not needed"
+    },
+    {
+      "local_path": "batch13-source-input-annealed-domain-mixing.md",
+      "bytes": 41787,
+      "sha256": "9a9a260ac7c2169e9af645adbf7c0683de1dc9c8e52e3dae04d3542bfda9222e",
+      "git_blob_of_local_bytes": "4cefe26a41baa4b5a3ba434c6cd6aa2c6892b7f8",
+      "read_scope": "Sections 1-3 and beginning Section 4 read; fixed finite-cluster exhaustion passage checked"
+    },
+    {
+      "local_path": "batch13-review-cycle-cut-contact.md",
+      "bytes": 23133,
+      "sha256": "72b62a20d918389448271f2d07ad499eac6328f6b8ba28d828ca1034ca5bfc6d",
+      "git_blob_of_local_bytes": "0e1a050fbcf54be918ea6be46fe1c72330b4240f",
+      "read_scope": "Companion independent review; complete DSS theorem proof audited there"
+    },
+    {
+      "local_path": "ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/gaussian-radius-memory.md",
+      "bytes": 22726,
+      "sha256": "7a8f4501ce388170d3d6ccc8c21b43463e2ceac11dbba473b594151e4e8d88fd",
+      "git_blob_of_local_bytes": "b034e6e2ba12e38c51fe0d0c667c3969223c1f80",
+      "read_scope": "Complete retained proof read earlier in this batch; Gaussian uniform source upper estimates used"
+    },
+    {
+      "local_path": "ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/gaussian-radius-positive-moments.md",
+      "bytes": 7467,
+      "sha256": "296344e027245008e3548a593e3f881c08f6b3e91a43933fd1f4e2515106d596",
+      "git_blob_of_local_bytes": "38b0680eaa4bd13abf2d3279b794062ff580620c",
+      "read_scope": "Complete retained proof read earlier in this batch; actual real-scale Gaussian definitions and comparisons used"
+    }
+  ],
+  "primary_sources": [
+    {
+      "url": "https://arxiv.org/html/1912.07973v4",
+      "locations": [
+        "Section 3.1 Lemma 3.3 (3.6)",
+        "Section 3.2 footnote 3 and (3.10)"
+      ],
+      "read_scope": "Freshly inspected finite switching and fixed finite-source critical free-current existence and absence of infinite union components; reconstructed finite-record exhaustion passage. Underlying 2015 critical continuity theorem not newly reproved in this focused review.",
+      "needed_assumptions": [
+        "nearest-neighbor homogeneous critical free Ising on Z^3",
+        "finite even source sets held fixed through free-box exhaustion",
+        "two currents only for the no-infinite-component input"
+      ],
+      "excluded": [
+        "4D triviality conclusions",
+        "infinite IIC component finiteness",
+        "uniformity over source sets changing during outer-volume limit"
+      ]
+    },
+    {
+      "url": "https://arxiv.org/html/2107.09243v3",
+      "locations": [
+        "Corollary 1.3",
+        "Theorem 1.1 and Lemma 2.1 proof"
+      ],
+      "read_scope": "Complete theorem proof freshly audited in same-batch companion cycle-cut review; scalar covariance maximum integrated along nonnegative field f.",
+      "used": "Independent proof m_y(z)<=z ell_y for z>=0",
+      "excluded": [
+        "bond/deletion covariance Loewner order",
+        "unproved signed weighted covariance contraction"
+      ]
+    }
+  ],
+  "independent_checks": [
+    "Selected-occurrence switching works even when occurrence cancels from parity source set",
+    "M_N normalizer retained in E c_y=z ell_y H_y/M_N",
+    "Direct DSS integrated response provides a second derivation of the clipping bound",
+    "c_y counts all list occurrences and is even; C_A hit costs at least two occurrences",
+    "Exterior color exchange preserves full integer current weights and source constraints",
+    "Couple original vacuum to transformed sourced current; complete single-current records and incident zeros agree outside C_A",
+    "Near-source occurrence event plus first inner-boundary entrance yields volume and surface budgets",
+    "Critical exchange passed first at fixed finite C_A records before summation",
+    "Full Taylor countable list mixture handled in TV at fixed N,z; no rare-event normalizer loss",
+    "Gaussian upper estimates imply uniform real-scale O(z^2/N) fixed-window rate and o(sqrt N) growing-window convergence"
+  ],
+  "no_checker_execution": true,
+  "finite_proof_status": "Analytic reconstruction, no finite or numerical checker needed for remaining risks",
+  "unresolved": [
+    "Complete odd-source/IIC peer proof audited separately by root/source branch",
+    "Macroscopic radial source observable replacement",
+    "Fixed pure-power amplitude Cauchy primitive",
+    "Full-sequence spin-field law",
+    "Persistent non-Gaussian anchor"
+  ],
+  "storage_scope": "New scratch review only; no canonical or peer edits and no commit"
+}

@@ -1,0 +1,60 @@
+{
+  "research_date": "2026-10-06",
+  "reviewer": "amplitude_batch13",
+  "unit": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2",
+  "checkpoint_commit": "e9edc94d1622c33f8b807ad1bb9c20044298184e",
+  "artifact": {
+    "path": "/workspace/scratch/721cd34a7607/batch13-review-massive-green-covariance-boundary.md",
+    "bytes": 28368,
+    "sha256": "c99549d116accd766fbf19f0cb901668376504a88e3c725842cff102b15ea92b",
+    "git_blob": "5071de888c3237a23222d8a19c1be29d079bb2e5"
+  },
+  "reviewed_inputs": [
+    {
+      "path": "/workspace/scratch/721cd34a7607/batch13-massive-green-covariance-boundary.md",
+      "bytes": 19624,
+      "sha256": "610d31682e90e3309ef717f495fc889c75312b1bec1380cd5dae5dabd96739e6",
+      "git_blob": "a3dc81b713e50e8b0baf19b5d947350a71fa4d20",
+      "read_scope": "Original MG1–MG34 and all prose completely read, followed by independent full proof audit. Final version differs only by the verified 13-byte condition t>0 in Section 2.1; all remaining bytes reconstruct exactly to the completely read prior draft."
+    },
+    {
+      "path": "/workspace/scratch/721cd34a7607/batch13-envelope-information-boundary.md",
+      "bytes": 8977,
+      "sha256": "922950e23854262b67bc55d76b623afb604fa4eb66940ba0f92ef7b5e87a792e",
+      "git_blob": "32dc7012433ea6627e4672c5ecc4de3a6cad6f78",
+      "read_scope": "Complete EB1–EB21, all cycle solutions, recursive bounds, threshold occupation calculation, logarithmic exponent and fixed-power obstruction independently read and derived. No self-review adopted as authority."
+    }
+  ],
+  "verified_input_revision": {
+    "old_sha256": "39774b01e64b06a1a21c135460774b8bf918ba77b7dd2b82e55993ba821a5b25",
+    "old_bytes": 19611,
+    "old_git_blob": "f77e320e2594329ba3de390915128d0d250c4014",
+    "new_sha256": "610d31682e90e3309ef717f495fc889c75312b1bec1380cd5dae5dabd96739e6",
+    "new_bytes": 19624,
+    "byte_increase": 13,
+    "sole_change": "Section 2.1 initial sentence now starts For \\(t>0\\), the one-dimensional sequence in place of The one-dimensional sequence. Reversing this one replacement reproduces the old fingerprint exactly. No mathematical change for the integrated t>0 range."
+  },
+  "independence_record": "Uniform massive Gaussian crossover, both ratio endpoint constants and the transverse-Fourier axis lower bound were independently derived and reported to root before opening the MG manuscript. The complete MG and EB files were then read, and all MG1–MG34 checked independently. No peer self-review was read or used for this audit.",
+  "verdict": "Pass final MG1–MG34 at the exact listed comparison-covariance scope. No Ising Gibbs specification, unit-spin law, critical-temperature family, current construction or four-point inequality is inferred.",
+  "proof_audit": [
+    "Poisson generator Fourier transform, positive Laplace resolvent, total mass R^2, displacement second moment 6t and on-diagonal bound derived directly.",
+    "Uniform Gaussian and box crossover; two distinct dominated-convergence majorants for H_R(N)/N^2→2 when N/R→0; explicit large-ratio error 0≤1−H_R(N)/R^2≤(3/2)(R/N)^2.",
+    "All two-by-two Poisson Toeplitz minors including support zeros; finite intermediate-index Cauchy–Binet identity and convergent convolution passage; spatial norm sandwich and axis monotonicity.",
+    "Exact transverse Fourier axis representation and explicit c/n lower bound for n≤R. This replaces the need to invoke the factorial/Stirling estimate used by the main draft.",
+    "Coordinate-site and diagonal-site conditional separation, coordinate-bond square expansion with absolute-integrability mass reserve, and killed-walk symmetric finite-domain exhaustion for covariance reflection positivity.",
+    "Complete EB cycle and capped-power mixture algebra, critical-form lower bound, integrable spectral density and coordinate/axis Fourier monotonicities.",
+    "Gaussian transform constants, complete Laplace monotonicity and slope bound; dominant-mass estimates proving both actual scale-ratio limits; uniform displacement alias error for quadratic Gaussian variance."
+  ],
+  "additional_review_results": [
+    {
+      "labels": "A34–A37",
+      "statement": "For the comparison kernel, log q_*(n)/log n→−3/2 and n^2 q_*(n)/log n→∞. Upper bound from its box norm sandwich and susceptibility exponent; lower bound from the next mass on each R_j≤n<R_{j+1} interval."
+    },
+    {
+      "labels": "A38–A40",
+      "statement": "The comparison bubble diverges. Each j supplies a lower bound c D^-2 a_j^2 R_j=c D^-2 e^{2j} on the squared-covariance sum inside its l1 ball."
+    }
+  ],
+  "external_input_scope": "No external heat-kernel, CLT, total-positivity, reflection-positivity or critical-Ising theorem is invoked. Gaussian/Fourier integrals, Poisson laws, finite Gaussian covariance identities and finite determinant algebra are derived or explicitly checked in the proof. Input EB is a fully read elementary scalar construction.",
+  "validation": "Raw-byte SHA256 and Git blob fingerprints checked, final MG 13-byte change reversed and matched to the fully read old draft, and non-tab/non-newline ASCII control bytes absent. Python used only through uv run for fingerprints and metadata; no numerical mathematical checker or simulation. Existing inputs and all repository/other-unit files remain unchanged; no commit."
+}
