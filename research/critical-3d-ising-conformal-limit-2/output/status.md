@@ -41,10 +41,19 @@ The [plane-information theorem](../msg/boundary-information.md), with [independe
 
 Thus bounded `B_a` captures vanishing bulk information when `Delta > 1/2`. Retaining a positive amount requires `B_a` at least of order `a^(2-4 Delta)` and forces divergent likelihood entropy relative to standard white noise. The target's full covariance convergence would supply the power envelope. This does not rule out covariance-matched references or a source-specific posterior theorem; the separate uniform boundary-saturation estimate is still missing.
 
+The [covariance-matched calculation](../msg/matched-reference.md), with [independent review](../msg/matched-sobolev-audit.md), gives a concrete way past the standard-reference obstruction. For the actual diagonal Ising readout `Y_t = sqrt(t) A sigma + Z`, put `K = A G A`, and match the reference to `Q_t = N(0,I+tK)`. Its whitened Fisher information and relative entropy satisfy, at every finite strength,
+
+\[
+J_t\le t^3\operatorname{tr}K^3,
+\qquad H(P_t\mid Q_t)\le\frac{t^3}{6}\operatorname{tr}K^3.
+\]
+
+The cubic budget is uniformly bounded for natural plane observations under the power envelope when `1/2 < Delta < 2/3`, and yields uniform likelihood and source-mark Sobolev bounds. A conditional OU argument would give full posterior convergence from strong spatial control at every fixed Hermite degree. The fourth and sixth unmarked degrees are proved under explicit Gaussian-trace moment hypotheses. All-degree control and uniform microscopic boundary saturation remain unproved. This is stronger than the inherited fixed-volume Taylor coefficient, but it is not a new non-Gaussianity theorem.
+
 The [axial spectral reduction](../msg/scale-conformal.md), with [independent review](../msg/conformal-audit.md), reduces the complete pure-power covariance requirement to one native asymptotic: `G(n e_1) ~ A n^(-p)`, where `p = 2 Delta_sigma` and `c = A^(-1/2)`. Its converse imports the pinned inherited radiality theorem; the new review does not recertify that theorem. Equivalently, the axial transfer spectral mass must satisfy `M(s) ~ A s^p / Gamma(p+1)`. The actual spectral bounds and bubble divergence remain much weaker. The Duminil-Copin–Panis lower inequality has growing slack for `1 < p < 3/2`, so it cannot be treated as an equation fixing the exponent. No required asymptotic or full-law uniqueness has been proved.
 
 The [primary-source update](../msg/source-frontier.md) found no route-changing theorem among the inspected papers. Its useful scope checks include the still-open polynomial three-dimensional one-arm upper bound and the strict supercritical hypothesis of a recent macroscopic-cluster theorem. Search coverage is explicitly bounded and is not evidence that no proof exists elsewhere. Imported bibliographic records should use the correct name Romain Panis.
 
 ## Current investigation
 
-The marked-component comparison is established; the next native question is a positive intersection estimate using actual critical geometry. The covariance-matched observation calculation is undergoing final review. [Coordination](../msg/research-direction.md) records the concrete questions. The original obligations above remain open.
+The primary next question is a positive marked odd-component intersection estimate using actual critical geometry and the original source-pair law. The observation challenger needs a mechanism controlling all fixed tensor degrees or the complete source-posterior error, followed by a separate saturation estimate. Computing another isolated degree or extending a finite comparison is not the selected next task. The spectral route remains available when a genuine threshold or normalization-drift estimate is identified. [Coordination](../msg/research-direction.md) records the handoff. The original obligations above remain open.

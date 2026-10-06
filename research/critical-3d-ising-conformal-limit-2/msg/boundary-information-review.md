@@ -13,7 +13,7 @@ The main design restriction is valid under its explicit covariance hypothesis. F
 \quad \tfrac12<\Delta<1.
 \]
 
-The constant is independent of the chosen plane set, its diameter and its diagonal precision profile. A uniformly bounded Hilbert–Schmidt budget therefore gives vanishing explained variance for this linear smear. This is a conditional exact-lattice theorem, not a Gaussian replacement calculation. Its covariance upper bound is not presently proved for the target with any strictly positive anomalous exponent.
+The constant is independent of the chosen plane set, its diameter and its diagonal precision profile. A uniformly bounded Hilbert–Schmidt budget therefore gives vanishing explained variance for this linear smear. This is a conditional exact-lattice theorem, not a Gaussian replacement calculation. Its covariance upper bound is not presently proved unconditionally for the target with any strictly positive anomalous exponent, but the note correctly derives it under the target's full pure-power second-moment convergence.
 
 The natural surface experiment has bounded covariance operator norm on a fixed physical patch but divergent covariance Hilbert–Schmidt square. Its likelihood moments against standard white noise really diverge; the obstruction is not merely that an existing upper-bound proof fails. This conclusion is specific to that reference. It does not disqualify covariance-matched likelihoods, the operator-norm-based transport theorem or a source-specific posterior limit. Such a posterior limit would still need the separate uniform boundary saturation estimate identified in the note.
 
@@ -63,6 +63,8 @@ This is an entrywise absolute-source estimate, not the generally invalid Loewner
 because $K_{ii}=s_i$ and $B=\sum_{ij}K_{ij}^2$. Each step preserves arbitrary signed source coefficients. A dense readout with independent standard noise would have a nonconstant quadratic spin penalty and is outside this argument.
 
 ## Plane summation and limit order
+
+The later source-hypothesis amendment was also checked. The decreasing axial correlation $q(n)$ and the inequalities $q(|x|_1)\le\tau(x)\le q(|x|_\infty)$ are stated in [Duminil-Copin–Panis, arXiv:2404.05700v2, footnote 1](https://arxiv.org/html/2404.05700v2). A fixed nonnegative smooth test which is at least one on a sufficiently small cube gives order $n^6$ lattice pairs at spacing $1/n$ with displacement norm at most $n$. Its normalized variance is therefore at least $c n^{2\Delta}q(n)$. Full second-moment convergence bounds this variance at every large integer $n$, proving $q(n)\le Cn^{-2\Delta}$ and then the full covariance upper envelope. The proof needs no Gaussianity. The amendment correctly avoids claiming that an arbitrarily sparse scaling subsequence suffices.
 
 Let $p=2\Delta$, and assume $G(x,i)\le C(1+|x-i|)^{-p}$. For a source supported at distance at least $d>0$ from the plane, the compact-support proof of (8) is correct. In fact it extends to a real Schwartz source with the same separation: the triangle inequality gives
 
