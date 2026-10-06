@@ -1,6 +1,6 @@
 # Entropy retained across a microscopic interface
 
-Natural-budget slab observations leave an area-order amount of conditional mutual information between the complete microscopic configurations on the two sides of an interface. Consequently, a vanishing relative-entropy approximation of the full posterior by a left/right product measure cannot establish collective screening. This obstruction holds for the native nearest-neighbor Ising model, including actual pin colors and their induced signed fields. It does not give a lower bound for the conditional mutual information of fixed smooth source observables.
+Natural-budget slab observations leave an area-order amount of conditional mutual information between the complete microscopic configurations on the two sides of an interface. With probability tending to one, the posterior on a window straddling the interface also has total-variation distance tending to one from every left/right product law. Thus neither approximation can establish collective screening of the full microscopic state. These obstructions hold for the native nearest-neighbor Ising model, including actual pin colors and their induced signed fields. They do not give a lower bound for the conditional mutual information of fixed smooth source observables.
 
 All logarithms and information quantities below use natural units.
 
@@ -199,6 +199,78 @@ c_{\beta,1}=\frac{\beta^2}{2}\operatorname{sech}^8(6\beta+1).
 
 For every \(0<\eta<1\), the event \(J(Y)\ge c_{\beta,1}(1-\eta)m\) consequently has probability at least \(1-\mathbb E B(Y)/(\eta m)\). The sufficient condition here involves only observations at the selected endpoints. For bounded natural-precision profiles, their total precision and expected pin count are \(O(\alpha_N N^{p-1})\), so the probability tends to one whenever \(\alpha_N=o(N^{3-p})\). The finite-energy argument retains the actual posterior fields and pin colors; no uniform bound on all Gaussian observation values is assumed. This result has the same microscopic scope as (13).
 
+## Total variation from a product law
+
+The good matching pairs also yield a direct total-variation estimate. This uses affinity of probability laws rather than a converse to Pinsker's inequality. Set
+
+\[
+H=5\beta+1,
+\qquad
+d_\beta=\frac{\sinh\beta}{2e^{\beta+2H}},
+\qquad
+\rho_\beta=
+\sqrt{\frac{1+\sqrt{1-4d_\beta^2}}2}<1.
+\tag{13e}
+\]
+
+For every record covered by the previous section, write \(\pi_Y=\mu(\sigma_W\in\cdot\mid Y)\). Then, with total variation normalized to lie in \([0,1]\),
+
+\[
+\boxed{
+\inf_{Q_L,Q_R}
+\operatorname{TV}(\pi_Y,Q_L\otimes Q_R)
+\ge 1-\rho_\beta^{(m-B(Y))_+}.
+}
+\tag{13f}
+\]
+
+The infimum includes arbitrary probability laws on the two window configurations, and these laws may depend on the record.
+
+To prove this, consider a good conditional pair with law (5), now with \(|h|,|k|\le H\), and form the \(2\times2\) matrix \(M(s,t)=\sqrt{P_\beta^{h,k}(s,t)}\). Its Frobenius norm is one, while
+
+\[
+\det M=\frac{2\sinh\beta}{Z(\beta;h,k)}
+\ge d_\beta,
+\qquad
+Z(\beta;h,k)\le4e^{\beta+2H}.
+\]
+
+The two squared singular values sum to one and have product \((\det M)^2\), so \(\|M\|_{\mathrm{op}}\le\rho_\beta\). For \(q\) independent conditional pairs, the square-root probability matrix is the tensor product of their matrices. If \(Q_X\otimes Q_Z\) is any product law across the left and right endpoint vectors, its affinity with that conditional pair law is therefore at most
+
+\[
+\operatorname{Aff}(P,Q_X\otimes Q_Z)
+=\bigl(\sqrt{Q_X}\bigr)^{\mathsf T}
+\left(\bigotimes_{j=1}^q M_j\right)\sqrt{Q_Z}
+\le\rho_\beta^q.
+\tag{13g}
+\]
+
+Here \(\operatorname{Aff}(P,Q)=\sum_x\sqrt{P(x)Q(x)}\), and the two vectors in (13g) have Euclidean norm one. No independence within either endpoint vector is required of the product reference.
+
+Fix the record, retain its good pairs, and split their complement as \(O=(O_L,O_R)\). Under any full-window product reference \(Q_L\otimes Q_R\), the conditional law of the retained endpoints given \(O\) remains a product across the two sides. Conditional affinity is bounded by (13g), uniformly in every complement value with nonzero weight. Disintegration and Cauchy–Schwarz give
+
+\[
+\operatorname{Aff}(\pi_Y,Q_L\otimes Q_R)
+\le\rho_\beta^q
+\sum_o\sqrt{\pi_Y(O=o)Q(O=o)}
+\le\rho_\beta^q.
+\tag{13h}
+\]
+
+Complements with zero reference weight contribute zero. Since \(q\ge(m-B(Y))_+\) and \(\operatorname{TV}(P,Q)=1-\sum_x\min\{P(x),Q(x)\}\ge1-\operatorname{Aff}(P,Q)\), this proves (13f).
+
+In particular, for \(0<\eta<1\),
+
+\[
+\mathbb P\!\left(
+\inf_{Q_L,Q_R}\operatorname{TV}(\pi_Y,Q_L\otimes Q_R)
+\ge1-\rho_\beta^{(1-\eta)m}\right)
+\ge1-\frac{\mathbb E B(Y)}{\eta m}.
+\tag{13i}
+\]
+
+Thus the infimum tends to one in probability whenever the matching-endpoint budget is \(o(m)\), in particular for bounded natural profiles with \(\alpha_N=o(N^{3-p})\). The conclusion applies to the native infinite Gibbs state through the same finite-window DLR argument. It concerns microscopic window laws; coarse source observables may discard this dependence.
+
 ## Comparison with a cut Gibbs law
 
 Return to the finite-box zero-field law \(\mu\) with free boundary condition from the first section. Let \(\nu\) be obtained by deleting every bond crossing the interface. A separate, stronger constant is available for the prior relative entropy to this specific reference:
@@ -299,4 +371,4 @@ I(U;V\mid Y)
 
 Thus an established positive Gaussian-branch posterior covariance residual also yields a positive coarse conditional-information residual, with no separate entropy-convergence argument. A native upper bound forcing that coarse information to vanish would still be needed for a contradiction. The microscopic area bound (13) cannot provide such an upper bound.
 
-Independent review: [pass](entropy-interface-review.md), covering (1)–(21), including the infinite-state and typical-record statements (13a)–(13d).
+Independent review: [pass](entropy-interface-review.md), covering (1)–(21), including the infinite-state, typical-record, and direct-affinity statements (13a)–(13i). The affinity strengthening received a fresh independent proof check.

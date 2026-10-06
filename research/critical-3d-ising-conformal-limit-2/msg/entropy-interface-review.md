@@ -1,8 +1,8 @@
 # Review of information retained across an interface
 
-Date: 2026-10-06. This is an independent complete review of [entropy-interface-bound.md](entropy-interface-bound.md), equations (1)–(21), including the added statements (13a)–(13d). The full main note and its added sections were read before this review was finalized. The mutual-information decomposition, pair constant, channel costs, local posterior bound, Bayes identity, and smooth-source Hellinger inequality were independently derived.
+Date: 2026-10-06. This reviews [entropy-interface-bound.md](entropy-interface-bound.md), equations (1)–(21), including the added statements (13a)–(13i). The initial complete independent review covered the mutual-information decomposition, pair constant, channel costs, local posterior bound, Bayes identity, and smooth-source Hellinger inequality. The direct-affinity refinement was proposed during that review and then checked in full by a fresh reviewer who had not participated in its derivation. The written proof and that fresh review were both read before the addendum below was accepted.
 
-**Verdict: pass.** The main result gives an area-order lower bound on the averaged posterior mutual information of the complete microscopic left and right configurations under a subarea information budget. Its local version applies in an infinite Gibbs state and gives an area-order lower bound with probability tending to one when the observation budget at the matching endpoints is subarea. The finite-box comparison with the cut Gibbs posterior also holds under the same observation channel. These interface results supply no lower bound for the information of fixed smooth source observables. The separate final lemma correctly converts a positive averaged source covariance residual into positive conditional mutual information.
+**Verdict: pass.** The main result gives an area-order lower bound on the averaged posterior mutual information of the complete microscopic left and right configurations under a subarea information budget. Its local version applies in an infinite Gibbs state and gives an area-order lower bound with probability tending to one when the observation budget at the matching endpoints is subarea. A separate direct-affinity argument also makes the distance of the posterior window law from every left/right product law tend to one in total variation, in probability over the record. The finite-box comparison with the cut Gibbs posterior holds under the same observation channel. These interface results supply no lower bound for the information of fixed smooth source observables. The separate final lemma correctly converts a positive averaged source covariance residual into positive conditional mutual information.
 
 ## Induced matching and pair law
 
@@ -115,6 +115,38 @@ There are \(O(N^2)\) selected endpoints. Under a bounded natural profile, each h
 
 The conclusion is an extensive microscopic posterior mutual information with probability tending to one. It is not a uniform positive lower bound on every record, since sufficiently informative endpoint records can remove the corresponding pairs.
 
+## Direct-affinity addendum
+
+The fresh independent check of the written section (13e)–(13i) passes. This is a new proof of total-variation separation, not a deduction from the large mutual information or a reversed Pinsker inequality.
+
+Fix a supported record, retain its \(q\) good matching pairs, and condition on all other window spins. Each retained pair has \(|h|,|k|\le H=5\beta+1\). Its square-root probability matrix \(M\) satisfies
+
+\[
+\|M\|_{\mathrm F}^2=1,
+\qquad
+\det M=\frac{2\sinh\beta}{Z(\beta;h,k)},
+\qquad
+Z(\beta;h,k)\le4e^{\beta+2H}.
+\]
+
+Thus \(\det M\ge d_\beta>0\) for precisely the constant in (13e). In particular \(0<d_\beta<1/2\). The squared singular values sum to one and have product \((\det M)^2\), so their larger value is at most \((1+\sqrt{1-4d_\beta^2})/2\). This verifies the claimed uniform bound \(\|M\|_{\mathrm{op}}\le\rho_\beta<1\).
+
+The conditional law of the retained pairs is a product over pairs. Its square-root joint probability matrix, with all left endpoints indexing rows and all right endpoints indexing columns, is therefore \(\bigotimes_{j=1}^q M_j\). The square roots of any two endpoint-vector probability laws are unit Euclidean vectors. Their affinity with that conditional pair law is at most the operator norm of the tensor matrix, bounded by \(\rho_\beta^q\). This permits arbitrary dependence among the left endpoints and arbitrary dependence among the right endpoints in the reference law; only independence across the two sides is used.
+
+For an arbitrary full-window product reference \(Q_L\otimes Q_R\), condition on the split complement \(O=(O_L,O_R)\). The retained endpoint law remains a product across sides, namely \(Q_L(\cdot\mid O_L)\otimes Q_R(\cdot\mid O_R)\), on every fiber with positive reference weight. The affinity disintegrates exactly as the sum of the conditional affinities weighted by \(\sqrt{\pi_Y(O=o)Q(O=o)}\). Zero-weight fibers contribute zero, and these weights sum to at most one. Consequently,
+
+\[
+\operatorname{Aff}(\pi_Y,Q_L\otimes Q_R)
+\le\rho_\beta^q
+\le\rho_\beta^{(m-B(Y))_+}.
+\]
+
+Since \(\min\{p,q\}\le\sqrt{pq}\), total variation normalized to \([0,1]\) is at least one minus affinity. This proves (13f) uniformly over every product reference, including references chosen after seeing the record. The assertion is proved pointwise for each fixed record and all reference laws; no exchange of an infimum and an expectation is needed.
+
+On \(B(Y)\le\eta m\), the displayed lower bound is at least \(1-\rho_\beta^{(1-\eta)m}\). The earlier Markov estimate gives (13i), including its failure probability \(\mathbb E B(Y)/(\eta m)\). Hence the distance infimum tends to one in probability under the endpoint-budget condition, in particular for bounded natural profiles with \(\alpha_N=o(N^{3-p})\).
+
+The same finite-window local DLR justification gives the stated infinite-Gibbs-state scope. Coarse source observables can still discard this microscopic dependence. The new proof supplies no coarse-source lower bound.
+
 ## Cut Gibbs reference
 
 Each endpoint of a selected flat-interface bond has exactly one possible crossing neighbor, its selected partner. Deleting every crossing bond therefore changes the coupling within each selected pair and does not change its fields induced by the conditioned complement. This verifies the identical-field assertion used in (14)–(15).
@@ -180,6 +212,6 @@ This lemma can transfer a separately established nonzero averaged posterior cova
 
 ## Scope
 
-The reviewed results concern native Ising laws, their actual records, and exact information or local DLR identities. The finite-window information theorem applies directly inside an infinite Gibbs state. The local posterior argument gives a lower bound for each record in terms of its remaining good matching pairs, and hence an area-order bound with probability tending to one under the stated endpoint budget. The cut-reference divergence calculation remains restricted to the specified finite-box priors.
+The reviewed results concern native Ising laws, their actual records, and exact information, affinity, or local DLR identities. The finite-window information and affinity theorems apply directly inside an infinite Gibbs state. The local posterior arguments give lower bounds for each record in terms of its remaining good matching pairs, and hence an area-order information bound and total-variation separation with probability tending to one under the stated endpoint budget. The cut-reference divergence calculation remains restricted to the specified finite-box priors.
 
-There is no total-variation conclusion inferred from large entropy alone and no transfer of the interface lower bound to fixed smooth sources. The proof and this review establish neither non-Gaussianity of the critical scaling limit nor the full original research objective.
+The total-variation conclusion has its own direct-affinity proof; it is not inferred from large entropy. None of the interface lower bounds transfers to fixed smooth sources. The proof and this review establish neither non-Gaussianity of the critical scaling limit nor the full original research objective.
