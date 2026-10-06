@@ -21,7 +21,43 @@ The [local odd-field proof](../work/local-odd-field-projection.md) and its [inde
 * A fixed finite strictly positive bond perturbation has a finite positive far-field amplitude ratio. The source-incident single-edge current tends to Poisson(β_c), with an exact total variation error in terms of G(x−v)/G(x)−1. Joint edge independence is not asserted.
 * The inspected additive gradient and strict logarithmic lower-growth bound give uniform relative translation stability for displacements of size O(log |x|). They do not control displacements proportional to |x|.
 
-These use Panis v1's qualitative current IIC and fixed-window mixing in d≥3. Uniform exponential current bounds justify all unbounded local insertions. The proof's constants and limit order have been checked; no growing-support version of the IIC theorem is presumed.
+The odd-projection results use Panis v1’s qualitative current IIC and fixed-window mixing in d≥3. Uniform exponential current bounds justify all unbounded local insertions. The proof's constants and limit order have been checked; no growing-support version of the IIC theorem is presumed.
+
+## Quantitative even fields and projection of every fixed local observable
+
+The [even/all-local theorem](../work/even-and-all-local-projection.md), with [two](../work/review-even-local-fields-full-sequence.md) [independent reviews](../work/review-even-local-fields-source-audit.md), extends the fixed-local result beyond odd observables. For two fixed even local functions E,H,
+
+\[
+|\operatorname{Cov}(E,\tau_xH)|\le C_{E,H}G(x)^2.
+\]
+
+The proof first establishes a finite-current switching inequality by exact edge-color counting, then applies ordinary pairing and a fixed-shift GKS bound. The spin-correlation inequality is passed to infinite volume before any asymptotic estimate. This even-sector result needs no current-IIC convergence.
+
+Writing \(\mathcal E_N(f)=b_N\sum_x(\tau_xE-\mathbb EE)f(x/N)\), the native infrared bound and an explicit weighted lattice sum give
+
+\[
+\operatorname{Var}\mathcal E_N(f)
+\le C_{E,s,\psi}\frac{N}{\chi_{\lfloor N/4\rfloor}}p_s(f)^2
+=o(1/\log N)\,p_s(f)^2.
+\]
+
+The logarithmic conclusion uses the independently rechecked strict axial growth and MMS. It is uniform over a bounded test-seminorm ball, for every sufficiently large real N. Its constant and onset may depend on the fixed observable. The centered moment theorem upgrades this to all finite Lp norms, all mixed residual moments, and strong S′ law convergence to zero.
+
+For any fixed real local O, define \(\ell(O)=L(O_{\rm odd})\). Combining the centered even result with odd projection proves
+
+\[
+b_N\sum_x[\tau_xO-\mathbb EO-\ell(O)\sigma_x]f(x/N)
+\longrightarrow0
+\]
+
+with the same full real-scale, moment, and topology conclusions, and
+
+\[
+\frac{\operatorname{Cov}(O,\tau_xP)}{G(x)}
+\longrightarrow\ell(O)\ell(P).
+\]
+
+For \(\ell(O)\ne0\), the centered raw reference variance satisfies \(V_O/V_\psi\to\ell(O)^2\), identifying its own positive normalizer asymptotically. These are microscopic amplitude and field-comparison results at the still-unknown spin normalization. They do not determine that normalization or assert vanishing of the energy field under its own normalization.
 
 ## Conditional full-sequence improvement
 
@@ -98,7 +134,7 @@ The strict target exponent range and the full OS/Möbius assertions also retain 
 
 ## Verification and retained scope
 
-Complete independent reviews accompany the local-odd, Lee–Yang, fourth-moment, block-scale, source-response, and convex-moment proofs. The [finite-check report](research-identities.json) records 52,269 passing comparisons, including 19,078 exact rational comparisons. These validate finite identities and implementations, with explicit binary64 and truncation limits. They do not establish the open asymptotic inputs.
+Complete independent reviews accompany the local-odd, Lee–Yang, fourth-moment, block-scale, source-response, convex-moment, and even/all-local proofs. The [finite-check report](research-identities.json) records 52,269 passing comparisons, including 19,078 exact rational comparisons. These validate finite identities and implementations, with explicit binary64 and truncation limits. They do not establish the open asymptotic inputs.
 
 The source audit records the accepted IIC version's unchanged needed quantifiers and its theorem renumbering. All source theorem applications remain tied to their actual state, dimension, and order of limits.
 
