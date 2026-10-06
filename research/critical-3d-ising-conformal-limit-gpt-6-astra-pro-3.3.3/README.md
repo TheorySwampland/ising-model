@@ -2,7 +2,66 @@
 
 从 [ENTRY.md](ENTRY.md) 开始；确切联合命题见 [input/problem.md](input/problem.md)，已证结果与原题缺口见 [output/status.md](output/status.md)。本 unit 独立研究实际临界最近邻模型，其他 unit 地位平等、只读。原始问题尚未解决。
 
-## 本续批：完整源分母下的返回通量与根源切换
+## 本续批：有限边界上的根源响应与反向鞅
+
+[边界奇偶与源鞅](work/boundary-parity-source-martingale.md)把相邻根移动的外部响应写成有限割集上的显式函数。窗口 \(W\) 连通且包含边 \(e=uw\)，全部穿界边归入外部。令 \(T_W\) 为外部电流在 \(W\) 内留下的奇数边界集，\(P\subset W^c\) 为奇数远源集，并记
+
+\[
+R_W(T)=\frac{Z^W_{\{w\}\triangle T}}{Z^W_{\{u\}\triangle T}},
+\qquad H_W=R_W-1,\qquad
+r_P=\frac{g_{\{w\}\cup P}}{g_{\{u\}\cup P}}.
+\]
+
+有限源外部法则的密度恰为 \(R_W/r_P\)。每条完全位于 \(W\) 内、具有相同两端点的 factorial walk，包括重复边和附加循环，都具有同一个条件期望 \(R_W\in[t,t^{-1}]\)，其中 \(t=\tanh\beta_c\)。完整整数计数与源碰撞均保留；此前的长路径二阶矩增长与这个有界条件投影相容。
+
+在实际 current IIC 中，完整外部密度为 \(R_W\)、\(EH_W=0\)。若 \(d(W)\) 是两个 IIC 根的外部法则距离，则
+
+\[
+\boxed{
+d(W)=\tfrac12E|H_W|,
+\qquad EH_W^2\le(t^{-1}-t)d(W)\longrightarrow0.
+}
+\]
+
+证明先通过固定计数的条件律，再扩展到完整外部 σ 代数。TV 的取极值事件本身是一个有限穿界奇偶事件，因此 Panis 的三维外部混合可合法通过局部 IIC 极限。对任意连通递增穷尽，\(H_j=E[\xi_e\mid\mathcal F^{\rm out}_{W_j}]\) 是反向鞅；从 \(W_0=\{u,w\}\) 开始有精确预算
+
+\[
+\sum_{j\ge0}E(H_j-H_{j+1})^2=\frac{(1-t)^2}{t}.
+\]
+
+这一预算没有给出平方质量随空间半径分配的速率。有限远源下、窗口尚未碰到源时，各增量的均值为零，源响应继续留在终端边界均值中。
+
+对立方窗口，全部奇数割集均有质量至少 \(e^{-C_tR^2}\)。因此有限割集上可定义远源律相对于 IIC 的密度 \(L_W^P\)，并精确保留
+
+\[
+\boxed{
+r_P-1=\langle H_W,L_W^P-1\rangle_{L^2(\pi_W)},\qquad
+|r_P-1|^2\le(t^{-1}-t)d(W)\chi^2(q_W^P\Vert\pi_W).
+}
+\]
+
+固定窗的 \(\chi^2\) 收敛已经成立；增长窗上当前只有面积指数预算。共形方向所需的网格一阶响应仍要求进一步控制这个有符号配对。[完整独立审读](work/review-boundary-parity-source-martingale.md)记录源分母、条件极限、精确常数、面积构造及与已有投影工作的归属关系。
+
+## 本续批：源尾的平方磁化率预算
+
+[三维通量输入预算](work/three-dimensional-flux-input-budget.md)在实际自由临界态中证明，令 \(h_N=\chi_N/N^2\)、\(B_N=\sum_{x\in\Lambda_N}G(x)^2\)，对 \(N\ge8M+16\)，
+
+\[
+\boxed{
+\frac{\rho_M(N)}{g_*(M)}
+\le\frac{C h_N^2}{g_*(M)^2}
+\le C(1+M)^4 h_N^2
+\le C(1+M)^4\frac{B_N}{N}.
+}
+\]
+
+\(\rho_M\) 是近源组件逃逸概率的最大值，\(g_*(M)\) 是同一根窗内的最小两点相关。证明只添加一个独立真空，在首次逃逸球面上求和，并分别控制 switching 产生的两条相关腿；两个源分母都不能省去。相同的 \(h_N\) 还控制一个普通立方域内所有宏观内根的归一化边界通量，无需额外的 \(M^2\) 根转移损失。\(\chi_N=o(N^2)\)、\(Nq(N)\to0\) 与 \(B_N=o(N)\) 的等价性是充分输入；本稿没有证明实际模型满足这些严格衰减条件。
+
+温度比较保留更细的 \(6B_{2R}\) 两点导数界及 \(C(\beta_c-\beta)R B_{2R}\) 通量误差。将其粗化为普通红外预算 \(C(\beta_c-\beta)R^2\) 后，使误差消失的窗口无法同时进入已知次临界指数衰减区间。这一结论只限定所用上界的能力；原生泡图预算及更精细的边界响应仍须研究。[完整根审读](work/review-three-dimensional-flux-input-budget.md)还保留一般域根转移、折叠域维数范围，以及近源删域亏损与源逃逸事件的区别。
+
+新检索到的 2026 指数证书主张另有一份[限定范围的来源筛查](input/2026-exponent-certificate-source-screen.md)。其中两条公开展示的断言未通过直接代数核验；未审阅的正文和程序不作结论，相关指数区间没有被采用。原题 O1–O5 仍全部未闭合。
+
+## 此前续批：完整源分母下的返回通量与根源切换
 
 [带源归一化的返回通量](work/source-normalized-return-flux.md)把已有真空探索式推广到任意有限偶源集。令 \(A\) 为满足 \(g_A>0\) 的偶数源集、\(a\in S\)、\(B\subset V\setminus S\)、\(P=A\triangle\{a\}\)，完整有限图不等式为
 

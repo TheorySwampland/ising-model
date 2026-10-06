@@ -1,10 +1,177 @@
 # 当前状态
 
-更新：2026-10-06，续批。**原始联合问题尚未解决。** 完整题面见 [input/problem.md](../input/problem.md)。最新续批把电流逃逸定位到保留全部源分母的截域返回通量，并核清实际 current IIC 的单边 Poisson 边际、删去根邻边后的非零法则距离，以及有限标记根过程的逐边平衡恒等式。任意固定奇数远源的局部源色极限、统一局部奇响应与二次环带的 \(1/L\) 改进均保留。外部逃逸的显式速率及网格尺度的一阶有符号响应尚未闭合。
+更新：2026-10-06，续批。**原始联合问题尚未解决。** 完整题面见 [input/problem.md](../input/problem.md)。最新续批把相邻根的外部源响应精确压缩为有限边界奇偶函数，得到实际 current IIC 的反向鞅与精确平方预算；同时证明近源组件尾的平方磁化率界，并保留自由域温度比较中的原生泡图大小。有限边界的绝对连续性已建立，增长窗口的一阶有符号配对仍缺定量控制。此前完整源分母的返回通量、局部源色 IIC、统一奇响应、单边 Poisson 法则与二次环带的 \(1/L\) 改进均保留。
 
 此前的任意固定奇数远源外部总电流混合、相对多点根平移、完整标记划分稳定和逐方向归一化根协方差趋零均保留。相关有限图反例表明增广误差与精确两点匹配仍不足以代替实际空间混合；原生折叠权重在完整均匀立方盒上可按面积指数增长。完整多桥反射补偿、固定纯幂全标度极限和原题其余联合要求继续未解。既有统一桥界、向量接触白噪声、Boolean Ward 交换、切线矩预算、精确源运输和正场乘积响应均保留。
 
-## 最新源通量：有限偶源集与实际近源逃逸
+## 最新边界机制：有限奇偶割集上的源密度
+
+[边界奇偶与源鞅](../work/boundary-parity-source-martingale.md)首先在有限连通正耦合图上证明精确条件律。连通诱导窗口 \(W\) 含相邻根 \(u,w\) 及边 \(e=uw\)，奇数远源集 \(P\) 避开 \(W\)。外部边集是 \(E\setminus E(W)\)，包含全部穿界边。固定外部完整计数 \(m\)，令 \(T_W=\partial m\cap W\)，则 \(T_W\) 为奇数集，内部条件源集为 \(\{u\}\triangle T_W\)。定义
+
+\[
+R_W(T)=\frac{Z^W_{\{w\}\triangle T}}{Z^W_{\{u\}\triangle T}},
+\quad H_W(T)=R_W(T)-1,
+\quad r_P=\frac{Z_{\{w\}\cup P}}{Z_{\{u\}\cup P}}.
+\tag{BP1}
+\]
+
+内部每个偶源分区都严格为正。\(T_W\) 与 \(u,w\) 的可能碰撞始终按对称差处理。两个源法则的完整外部密度为
+
+\[
+\frac{d\mu_{\{w\}\cup P}^{\mathrm{out},W}}
+{d\mu_{\{u\}\cup P}^{\mathrm{out},W}}
+=\frac{R_W(T_W)}{r_P},
+\qquad t\le R_W\le t^{-1},\quad t=\tanh J_e.
+\tag{BP2}
+\]
+
+对原有奇偶 score \(\xi_e=t^{1-2(n_e\bmod2)}-1\)，条件期望为 \(H_W\)，其有限源均值为 \(r_P-1\)。有限源中心化时必须使用 \((H_W-(r_P-1))/r_P\)。对任意完全位于 \(W\) 内的整数遍历向量 \(k\ge0\)、\(\partial k=\{u,w\}\)，旧 factorial 源运输身份进一步给出
+
+\[
+E\!\left[
+\prod_{f\in E(W)}\frac{(n_f)_{k_f}}{J_f^{k_f}}
+\,\middle|\,\mathcal F_W^{\mathrm{out}}\right]
+=R_W(T_W).
+\tag{BP3}
+\]
+
+这包含重复边、额外循环及外部可测的可数概率混合。它控制所有这些路径的共同条件投影；原始长路径权重的二阶矩增长仍保留。
+
+### 实际 IIC、完整外部法则与反向鞅
+
+先在固定 \(W\) 上通过有限计数的条件核身份，再对外部测试事件使用单调类与概率测度唯一性，得到实际临界 current IIC 的完整外部密度 \(R_W\)。令 \(\pi_W\) 为根 \(u\) 的 IIC 割集律，\(d(W)\) 为两根 IIC 的外部 TV 距离，则
+
+\[
+EH_W=0,\qquad
+d(W)=\tfrac12E|H_W|,\qquad
+EH_W^2\le(t^{-1}-t)d(W).
+\tag{BP4}
+\]
+
+TV 的取极值事件是 \(\{H_W(T_W)>0\}\)，本身只依赖有限条穿界边。取 \(W=\Lambda_{N+1}\) 后，每条外部边的两端均在 \(\Lambda_N\) 外，符合 Panis 的外部约定。因此先用其三维定性混合，再通过该单个 cylinder 的 IIC 极限，合法得到 \(d(\Lambda_R)\to0\) 与 \(H_{\Lambda_R}\to0\) 于 \(L^2\)。没有交换无限外部事件的上确界与局部极限。
+
+任意连通递增穷尽 \(W_j\) 给出反向鞅 \(H_j=E[\xi_e\mid\mathcal F_{W_j}^{\mathrm{out}}]\)。令 \(D_j=H_j-H_{j+1}\)，则各 \(D_j\) 两两正交。若 \(W_0=\{u,w\}\)，有 \(H_0=\xi_e\) 和
+
+\[
+\boxed{\sum_{j\ge0}E D_j^2=\frac{(1-t)^2}{t}.}
+\tag{BP5}
+\]
+
+同一个两点窗口还使 (BP4) 的常数取等。这里仅证明该 score 的尾投影为零。固定有限远源下，只要 \(P\cap W_{j+1}=\varnothing\)，仍有 \(E_{\mu_{uP}}D_j=0\)、\(E_{\mu_{uP}}H_j=r_P-1\)；有符号响应留在终端边界均值，不能靠累计这些零均值增量将它消去。
+
+### 全部奇数割集的质量与真正剩余的配对
+
+对 \(W=\Lambda_R\)，两层立方表面上的树 join 加穿界边构成闭奇偶变换，保留每个顶点的源奇偶，并可把任意奇数割集变成另一奇数割集。所需边数至多 \(72R^2+48R+28\le148R^2\)。先求和完整整数计数再比较奇偶权重，得到
+
+\[
+\pi_W(T)\ge e^{-C_tR^2}\quad\text{对全部奇数 }T\subset\partial\Lambda_R,
+\qquad C_t=148|\log t|+25\log2.
+\tag{BP6}
+\]
+
+同一结论对固定有限远源成立。它依赖立方表面的明确连通几何，没有推广到任意带洞窗口。
+
+令 \(q_W^P\) 为有限远源在这个有限割集上的律，\(L_W^P=q_W^P/\pi_W\)。则
+
+\[
+\boxed{
+r_P-1=\langle H_W,L_W^P-1\rangle_{L^2(\pi_W)},
+\qquad
+|r_P-1|^2\le(t^{-1}-t)d(W)\chi^2(q_W^P\Vert\pi_W).
+}
+\tag{BP7}
+\]
+
+固定 \(R\)、固定奇数源个数时，已有局部源色极限给出 \(\chi^2(q_W^P\Vert\pi_W)\to0\)，对远源几何一致。增长窗上当前普遍预算只有 \(\chi^2\le e^{C_tR^2}-1\)。完整外部法则还保留远源顶点的奇偶，因此有限远源与 IIC 在该更大观察空间上互相奇异；(BP7) 的密度只在明确的有限割集上使用。
+
+在网格 \(a\) 上，真正需要进一步分析的是
+
+\[
+\frac{r_{P_a}-1}{a}
+=\frac{\langle H_{W_a},L_{W_a}^{P_a}-1\rangle}{a},
+\qquad
+\left|\frac{r_{P_a}-1}{a}\right|^2
+\le\frac{t^{-1}-t}{a^2}d(W_a)\chi^2(q_{W_a}^{P_a}\Vert\pi_{W_a}).
+\tag{BP8}
+\]
+
+没有得到右侧随网格的一致界或消失率，也没有识别可能非零的一阶有符号极限。完整[独立审读](../work/review-boundary-parity-source-martingale.md)核对全部条件、常数与极限；一般 occupation 条件投影、原始 factorial 身份及局部奇场系数继续保留已有归属。
+
+## 最新通量预算：两条相关腿给出平方磁化率
+
+[三维通量输入预算](../work/three-dimensional-flux-input-budget.md)使用实际临界自由态的
+
+\[
+\chi_N=\sum_{x\in\Lambda_N}G(x),\qquad
+B_N=\sum_{x\in\Lambda_N}G(x)^2,\qquad
+h_N=\chi_N/N^2.
+\]
+
+令 \(\rho_M(N)=\max_{a\ne b\in\Lambda_M}\mu^{ab}(C_a\not\subset\Lambda_N)\)、\(g_*(M)=\min_{a\ne b\in\Lambda_M}G(a-b)\)。对 \(N\ge8M+16\)，证明
+
+\[
+\boxed{
+\frac{\rho_M(N)}{g_*(M)}
+\le\frac{C h_N^2}{g_*(M)^2}
+\le C(1+M)^4h_N^2
+\le C(1+M)^4\frac{B_N}{N}.
+}
+\tag{FB1}
+\]
+
+先在有限图添加一个独立真空，对 \(\partial\Lambda_{N+1}\) 的可能命中点求和。两源 switching 给出 \(G(a-z)G(z-b)/G(a-b)\)，两个分子各由 MMS 和内盒求和控制为 \(C\chi_N/N^3\)。球面点数为 \(O(N^2)\)，随后再除二次环带定理原有的 \(g_*(M)\)。整个逃逸事件只依赖有限坐标，所以先形成该不等式再通过自由盒极限。没有对近源对求和，也没有额外根个数因子。
+
+保留较一般的自由域增益时，若 \(\Lambda_{N/2}\subset S_a\subset\Lambda_{3N/4}\)，定义 \(\Phi_N=\max_a\varphi_a(S_a)/N\)，还有
+
+\[
+\frac{\rho_M(N)}{g_*(M)}\le\frac{C h_N\Phi_N}{g_*(M)^2},
+\qquad
+\varphi_a(S)=t_c\sum_{u\in S,v\notin S:\,u\sim v}G^S(a,u).
+\tag{FB2}
+\]
+
+同一个普通立方域已经满足
+
+\[
+\sup_{a\in\Lambda_{\lfloor N/8\rfloor}}
+\frac{\varphi_a(\Lambda_{\lfloor5N/8\rfloor})}{N}\le Ch_N.
+\tag{FB3}
+\]
+
+因此 \(\chi_N=o(N^2)\iff Nq(N)\to0\iff B_N=o(N)\) 是实际近源尾和次线性立方通量的共同充分输入。这些严格衰减条件尚未证明；普通红外界只给有界性。若另有 \(\chi_N\le CN^{2-\varepsilon}\)，则 (FB1) 给出 \(C(1+M)^4N^{-2\varepsilon}\)，这是明确标注的条件推论。有限临界域的 Simon–Lieb 迭代只给 \(\varphi_a(S)\ge1\)，不能反转为构造小通量域的上界。
+
+一般不规则域若只在根 0 处获得增益，GKS 转移保留 \(G^S(0,a)^{-1}\)，增长根窗的当前估计会支付 \(M^2\)。这个损失不出现在 (FB3)。若仅用于允许每个根独立选域的变分尾界，平移同一域也可避免该损失，且明确不声称平移后还包含原来的整个宏观内盒。
+
+### 原生温度比较保留泡图，再核对次临界尺度
+
+令 \(\delta=\beta_c-\beta>0\)、\(\beta\ge\beta_c/2\)。有限自由盒的 Lebowitz 不等式与六个有向边方向上的 Cauchy–Schwarz 给出
+
+\[
+\partial_\beta G_\beta^{\Lambda_R}(a,u)\le6B_{2R},\qquad
+\frac{\varphi_{\beta_c,0}(\Lambda_R)}R
+\le\frac{\varphi_{\beta,0}(\Lambda_R)}R
++C\delta(1+R B_{2R}).
+\tag{FB4}
+\]
+
+\(\tanh\beta\) 前因子的导数也保留了。Duminil-Copin–Panis 的 sharp length \(L(\beta)\) 则按其原文使用 \(\beta\) 前因子和 \(1/2\) 阈值。核过其三维适用的指数上界与证明后，壳求和给 \(\chi_\beta\le CL(\beta)^2\)；Lebowitz 又给 \(\chi_\beta'\le6\chi_\beta^2\)、\(\chi_\beta\ge(6\delta)^{-1}\)。因此
+
+\[
+L(\beta)\ge c\delta^{-1/2},\qquad
+\frac{\varphi_{\beta,0}(\Lambda_R)}R
+\le C\max\{1,R/L(\beta)\}e^{-cR/L(\beta)}.
+\tag{FB5}
+\]
+
+没有使用仅在 \(d\ge4\) 证明的相关长度指数。若在 (FB4) 中再以普通红外界 \(B_{2R}\le CR\) 粗化误差，要求 \(\delta R^2\to0\) 会迫使 \(R/L(\beta)\to0\)，无法同时以 \(R/L(\beta)\to\infty\) 使 (FB5) 的显示上界趋零。这只说明这组充分上界的尺度要求冲突，没有给实际温度误差的下界。更细的自由域响应仍应从 (FB4) 的原生量出发。
+
+该稿及其[完整根审读](../work/review-three-dimensional-flux-input-budget.md)还核对了折叠域固定根包含与宏观内盒包含的区别、高维好域定理的维数范围，以及固定 peer 提交中 BD3/BD7/BD13 和 GD7–GD9 的有限证明。近源删域亏损与源组件逃逸是不同事件；未独立审完的 Taylor、regular-variation 与 Gaussian-projection 依赖链没有被用作输入。
+
+### 同批新文献筛查
+
+[2026 指数证书主张的限定筛查](../input/2026-exponent-certificate-source-screen.md)保留两条公开展示断言的直接代数检查，以及作者公开发布说明的完成范围。它不评断未读的订阅正文或未运行的程序，也未采用其指数区间。现有严格输入仍未完成原始 O1–O5。
+
+## 此前源通量：有限偶源集与实际近源逃逸
 
 [带源返回通量证明](../work/source-normalized-return-flux.md)沿用完整整数电流权重。有限图上取偶数源集 \(A\)、\(g_A>0\)、\(a\in S\subset V\)，令 \(P=A\triangle\{a\}\)，并取 \(B\subset V\setminus S\)。则
 
@@ -70,7 +237,7 @@ E_{\ell,H}(v)\bigr).
 
 因此可把近源尾转为原生真空双流一臂概率，但不能省去平方源分母。对相应 \(\rho_M(N)/g_*(M)\)，这种换法合计产生三次 \(g_*(M)^{-1}\)。普通立方截域与三维红外界在 (RF4) 里仍只给常数量级；已有逐点桥界也没有提供所需的有限域通量衰减。原论文 v2 的好截域定理仍只覆盖 \(d\ge4\)。[完整独立审读](../work/review-source-normalized-return-flux.md)核对这些假设、所有颜色和源碰撞，以及无限体积顺序。
 
-## 最新局部核查：Poisson 边际、删边 RN 与标记根平衡
+## 此前局部核查：Poisson 边际、删边 RN 与标记根平衡
 
 [根源 Palm 与空间障碍](../work/root-source-palm-and-spatial-obstruction.md)从完整奇偶分区推导精确局部公式。对 \(e=uw\)、\(A'=A\triangle\{u,w\}\)，记 \(r=Z_{A'}/Z_A\)、\(t=\tanh J_e\)、\(p_{J_e}(j)=e^{-J_e}J_e^j/j!\)。则
 
