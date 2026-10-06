@@ -114,6 +114,8 @@ The full-support three-fiber intersection fraction is therefore
 
 Hence no larger graph-uniform constant can replace `2/3` in either the odd or support theorem. This is fixed-fiber sharpness, not a claim of sharpness after summing every total current at one finite coupling and every diffuse source tuple.
 
+The later [fully averaged path construction](../../critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/native-saturation-heterogeneity.md#3-a-native-path-computation-and-fully-source-averaged-sharpness), inspected at commit `52f0157c128abeb6454e63df2eb7f0e2f3dd578a`, strengthens the sharpness statement for the **odd-component** theorem. On an \(m\)-vertex path with unit source at every vertex and \(\tanh K_m=1-m^{-3}\), the complete original source law approaches uniform independent endpoints, the physical defect tends to one, and the interval-intersection probability tends to \(2/3\). The research lead and native-geometry reviewer checked this finite-model argument analytically without rerunning its checks. The coupling varies with \(m\); this is neither a fixed-temperature cubic sharpness result nor a full-support-component sharpness result. The precise provenance and the companion seed-amplification obstruction are recorded in [the eighth-batch comparison](research-direction.md#eighth-research-batch).
+
 The fixed-channel exponential loss in [native-intersection-review.md](native-intersection-review.md) remains valid. The new theorem shows exactly why that loss cannot be carried through the complete three-pairing average.
 
 ## Original current weights
