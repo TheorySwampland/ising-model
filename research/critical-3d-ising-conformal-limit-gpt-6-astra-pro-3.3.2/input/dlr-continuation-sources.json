@@ -1,0 +1,32 @@
+{
+  "research_date": "2026-10-06",
+  "continuation_head": "b0c16379e27c23b0c4860848a411c60edbe00f27",
+  "previous_unit_commit": "902ef0a2fe0721c03f07e6e03535bb63d770dd4c",
+  "scope": "Read-only source context for the DLR continuation; no general conditional-centering theorem is imported as a premise.",
+  "primary_literature_context": [
+    {
+      "author": "Jérôme Dedecker",
+      "title": "A central limit theorem for stationary random fields",
+      "url": "https://helios2.mi.parisdescartes.fr/~jdedecke/a1.pdf",
+      "inspected": "Conditions (2.2), (2.3), Theorem 1, Remark 2, Corollary 2, and beginning of Section 5 proof",
+      "adoption": "Literature context only; generic theorem is not used to prove this unit's weighted joint limit."
+    },
+    {
+      "author": "Nabarun Deb",
+      "title": "Pivotal CLTs for Pseudolikelihood via Conditional Centering in Dependent Random Fields",
+      "arxiv": "2510.04972v1",
+      "url": "https://arxiv.org/html/2510.04972v1",
+      "inspected": "Introduction, Assumptions 2.1–2.3 and Theorems 2.1–2.2",
+      "adoption": "Literature context only; no general-network CLT or proof imported."
+    }
+  ],
+  "proof_inputs": [
+    "Single-site DLR derived directly from finite nearest-neighbor Ising Boltzmann weights",
+    "This unit work/even-and-all-local-projection.md: fixed even covariance bounded by a constant times G squared",
+    "Previously audited native infrared upper bound and variance-normalized spin-field compactness",
+    "Previously audited susceptibility growth and positive reference-probe variance comparison",
+    "Previously audited strong-dual Schwartz-space Levy theorem; no new topological premise"
+  ],
+  "parallel_source_audit": "../work/review-thermal-and-domain-sources.md",
+  "original_target_status": "Unresolved: fixed spin pure power, spin full sequence, non-Gaussian witness and the complete OS/conformal conclusion remain open."
+}

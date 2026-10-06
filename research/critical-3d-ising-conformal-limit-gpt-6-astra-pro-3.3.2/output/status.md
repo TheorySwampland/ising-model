@@ -59,6 +59,61 @@ with the same full real-scale, moment, and topology conclusions, and
 
 For \(\ell(O)\ne0\), the centered raw reference variance satisfies \(V_O/V_\psi\to\ell(O)^2\), identifying its own positive normalizer asymptotically. These are microscopic amplitude and field-comparison results at the still-unknown spin normalization. They do not determine that normalization or assert vanishing of the energy field under its own normalization.
 
+## Exact DLR score: an auxiliary full sequence and a normalization obstruction
+
+The [score structure proof](../work/dlr-score-structure.md) works directly with
+\(D_x=\sigma_x-\tanh(\beta_c\sum_{y\sim x}\sigma_y)\). Its covariance is zero beyond nearest neighbors, but its zero-frequency coefficient is strictly positive. A noncancelling fifth-order conditional spin coefficient gives, for every finite signed weight family,
+
+\[
+c_{\beta_c}\sum_xw_x^2
+\le\operatorname{Var}\sum_xw_xD_x
+\le2\sum_xw_x^2,\qquad c_{\beta_c}>0.
+\]
+
+The independent parity argument supplies a uniform exponential envelope. The [white-noise theorem](../work/dlr-score-white-noise.md) consequently has the following **actual-model auxiliary** full-sequence conclusion:
+
+\[
+W_N(f):=N^{-3/2}\sum_x f(x/N)D_x
+\Longrightarrow W(f),\qquad
+\mathbb E W(f)W(g)=s_D\int fg.
+\]
+
+This holds along every positive real scale, in strong S′ and with all mixed Schwartz moments. Along any subsequence on which the spin field \(X_N\) has a tangent \(U\), the joint limit is \((W,U)\) with independent components. For fixed score tests and a bounded spin phase, the joint moment factorization error is \(O(N^{-1}+\epsilon_N)\), where \(\epsilon_N=b_NN^{3/2}\to0\). The [labeled-component review](../work/review-dlr-score-white-noise.md) and [separate complex Stein proof](../work/review-dlr-score-stein-and-sources.md) verify the result by different arguments. The necessary pair self-averaging follows from the proved even-local covariance bound, without a Gibbs mixing-rate or a spin power-law premise.
+
+The contact response survives one order below that independent limit:
+
+\[
+\epsilon_N^{-1}\mathbb E[W_N(f)e^{iX_N(g)}]
+=i\kappa\left(\int fg\right)\mathbb E e^{iX_N(g)}
++O(N^{-1}+b_N),\qquad
+\kappa=\mathbb E\operatorname{sech}^2\!\left(\beta_c\sum_{y\sim0}\sigma_y\right).
+\]
+
+The contact-normalized insertion has variance of order \(\chi_N\), hence diverges. The fixed local representative \(m_x=\tanh(\beta_c\sum_{y\sim x}\sigma_y)\) has the same spin projection as \(\sigma_x\), but its vanishing spin-scale residual has a nonzero limiting pairing with the amplified score. Thus the local projection theorem cannot be multiplied by that insertion.
+
+For the variance-one reference smear \(Y_t\), its contact-normalized score \(T_t\), \(t=\log N\), and \(A_N=\sum_x\psi(x/N)^2\), the scalar identity is
+
+\[
+\log\frac{b_{\lambda N}}{b_N}
+=-\frac12\log\frac{A_{\lambda N}}{A_N}
++\int_{\log N}^{\log N+\log\lambda}\mathbb E[T_t\dot Y_t]\,dt.
+\]
+
+Native susceptibility growth forces the negative accumulated response, after subtracting \((T+\log T)/2\), to tend to positive infinity. It cannot be discarded as an integrable error. Neither the response's limiting mean nor the integral of its centered drift has been determined. The requested spin full sequence, its pure-power amplitude, and a persistent non-Gaussian witness therefore remain open.
+
+The [strengthened Gaussian-smoothing proof](../work/dlr-score-smoothed-projection.md) controls the conditional projection of this otherwise divergent insertion. Write \(U_{N,\varepsilon}=Y_N+\varepsilon Z\) with independent standard Gaussian \(Z\), let \(p_{N,\varepsilon}\) be its density, and set \(S_{N,\varepsilon}=-p'_{N,\varepsilon}/p_{N,\varepsilon}\). Then
+
+\[
+\left\|\mathbb E[T_N\mid U_{N,\varepsilon}]
+-S_{N,\varepsilon}(U_{N,\varepsilon})\right\|_2
+\le C_\psi\left[
+\frac1{N\varepsilon}
++b_N\varepsilon^{-2}e^{C_\psi b_N^2/\varepsilon^2}
+(1+b_N^2/\varepsilon^2)\right].
+\]
+
+Since \(b_NN^2\to0\), this is a vanishing **global** error for every shrinking radius with \(N\varepsilon_N\to\infty\). Weighted Cauchy--Schwarz and an exact shifted Gaussian kernel integral account for the small-density region without assuming independence of the error coefficient and the spin smear. An explicit Chebyshev lower bound separately gives compact-uniform comparison when \(\varepsilon_N\sqrt{\log N}\to\infty\). The updated independent review verifies both rates. These results do not establish convergence of the same-scale density score itself, an unsmoothed density or Fisher-information limit, or a unique spin tangent. The remaining obstacle is the cross-scale response, not an unaccounted denominator in these proved smoothed estimates.
+
 ## Conditional full-sequence improvement
 
 The [Lee–Yang coordinate theorem](../work/lee-yang-coordinates.md) identifies scalar standardized law convergence with convergence of every ordered normalized inverse-square zero mass p_j, equivalently ℓ¹ convergence of the squared masses. It retains escaping variance as the Gaussian exponential in the canonical entire function; it does not assume that every abstract parameter sequence defines a probability law.
@@ -136,6 +191,8 @@ The strict target exponent range and the full OS/Möbius assertions also retain 
 
 Complete independent reviews accompany the local-odd, Lee–Yang, fourth-moment, block-scale, source-response, convex-moment, and even/all-local proofs. The [finite-check report](research-identities.json) records 52,269 passing comparisons, including 19,078 exact rational comparisons. These validate finite identities and implementations, with explicit binary64 and truncation limits. They do not establish the open asymptotic inputs.
 
-The source audit records the accepted IIC version's unchanged needed quantifiers and its theorem renumbering. All source theorem applications remain tied to their actual state, dimension, and order of limits.
+The new [DLR report](dlr-score-identities.json) separately records **371 exact rational checks**: all six degree-five coefficients at three couplings, biased-product coefficients, the missing degree-six term, every possible overlapping cubic-star displacement, and finite Boltzmann contact/covariance/nonlinear integration-by-parts identities. It uses no numerical value of \(\beta_c\) and performs no numerical scaling-limit test. Complete proofs and independent graph/Stein/smoothing reviews establish the infinite-volume statements; the finite checker supplements their algebra.
+
+The source audit records the accepted IIC version's unchanged needed quantifiers and its theorem renumbering. The continuation also preserves a [pinned thermal and random-domain audit](../work/review-thermal-and-domain-sources.md): the proposed Gaussian quadratic-energy and complete cooling comparisons were already proved in another unit, and are not counted again as new results. Their independent finite arguments are separated from qualified CJN-dependent implications. Prior conditional-centering CLTs are recorded as literature context; the present weighted score and joint-spin statements retain their own complete proofs. All source theorem applications remain tied to their actual state, dimension, and order of limits.
 
 No claim is made that the original problem, either initial priority, or a non-Gaussian subsequence has been established. No proof in another unit is modified by this work.
