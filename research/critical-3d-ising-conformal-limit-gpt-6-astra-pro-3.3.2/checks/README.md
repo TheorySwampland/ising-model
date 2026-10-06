@@ -61,3 +61,13 @@ uv run --offline python checks/batch10-source-amputation-extra-checks.py
 The third script also executes the first certificate before checking all 216 ordered source triples on the specified degree-two example. Its 653 exact assertions cover nonnegativity, the absent-contact zero, repeated marks, the contact coefficient, and the Schur elimination subtraction. The [frozen report](batch10-source-amputation-check-report.json) records the proof and script hashes. All scripts use only the Python standard library and `Fraction`.
 
 The two six-spin examples allow overlapping cycles; the degree-four coefficient is checked on all sixteen neighbor configurations. These checks verify the displayed finite identities. They do not certify a general matrix theorem, the bulk degree-six amputated cone, or any scaling limit. The [independent review](../work/review-local-amputation-and-degree-four.md) and [root review](../work/review-local-amputation-root.md) retain the analytic proofs and the precise scope. Unchanged previous-batch programs were not rerun for this batch.
+
+## Eleventh-batch relay identity
+
+Run the exact source/relay checker from this unit:
+
+    uv run --offline python checks/batch11-source-relay-algebra.py
+
+The [preserved report](batch11-source-relay-algebra-report.json) records all 256 ordered Bernoulli-mask pairs for the square, the hit-count coefficients, and three exact integer-polynomial identities. The [batch source record](../input/positive-tilt-pinning-sources.json) retains the script and report SHA-256 identities. The implementation uses only the standard library and Fraction. Infinite current multiplicities are summed in the analytic parity reduction; no current-occupation cutoff or floating-point tolerance is used.
+
+The positive square-versus-effective-edge difference checks a specific failure to preserve the needed relay observable. It neither asserts failure of critical Ising mixing nor tests a continuum field. The [complete audit](../work/review-source-multiplicity-and-relay-batch11.md) explains the finite graph, source ownership, and the limits of transferring a tree or serial-block modulus to the critical cubic lattice. Analytical identities were reviewed separately; unchanged older checkers were not rerun.

@@ -12,6 +12,279 @@ Updated: 2026-10-06. Initial source snapshot: `f0b3f4bdf6165b10c6b543626709258e0
 | Required OS properties of the final field | Open as a conjunction | The fixed-power final field is not constructed. Several inherited tangent-field packages retain their own hypotheses and review status. |
 | Smooth separated correlations and all allowed Möbius maps | Open | Covariance identification or scale invariance alone does not establish the higher conformal hierarchy. |
 
+## Eleventh batch: conditional pins and full real-tilt response
+
+This batch starts from commit 7bbe933f4e1fa24d2923d70c6992c4f2c60e5644; all 90 existing files of this unit matched that remote checkpoint before work began. The original target and unit instructions were reread. The [source record](../input/positive-tilt-pinning-sources.json) retains exact inputs, proof identities, independent reviews, and reading depths. Every native statement concerns the prescribed infinite-volume free critical state and actual real observation widths.
+
+### The conditional-pin residual carries the scale budget
+
+Retain \(w_N(x)=e^{-|x|^2/(2N^2)}\), \(f_N=w_N/\sqrt{V_N}\), \(Y_N=f_N\cdot\sigma\), \(B_N=3-\mathbb EY_N^4\), \(r_{i,N}(x)=(x_i/N)f_N(x)\), \(Z_{i,N}=r_{i,N}\cdot\sigma\), and \(K_N=\sum_iZ_{i,N}^2\). Set \(d_N=-\operatorname{Cov}(K_N,Y_N^2)>0\).
+
+For distinct pins \(a,b\), put \(g=G(a-b)\), \(Z=r\cdot\sigma\), and \(s_a=\operatorname{Cov}(Z,\sigma_a)\). The [pinning theorem](../work/gaussian-pinning-residual.md) proves exactly
+
+\[
+\begin{aligned}
+-\kappa_4(Z,Z,\sigma_a,\sigma_b)
+={}&\frac{2g}{1-g^2}
+\left(s_a^2+s_b^2-2gs_as_b\right)\\
+&+\frac{1-g^2}{2}
+\left[\operatorname{Var}(Z\mid+-)-\operatorname{Var}(Z\mid++)\right].
+\end{aligned}
+\]
+
+Both terms are nonnegative. The conditional means \((s_a-s_b)/(1-g)\) and \((s_a+s_b)/(1+g)\) are retained. Repeated pins contribute \(2s_a^2\), with zero conditional residual. The finite-energy bound \(g\le\tanh(6\beta_c)<1\) controls the distinct-pin denominators.
+
+After summing with the Gaussian weights and three gradients, write \(d_N=P_N+R_N\). The full Gram projection has matching bounds
+
+\[
+P_N\asymp S_N\asymp\frac{\chi_{\lfloor N\rfloor}}{N^3},\qquad
+S_N=\sum_{i,a}f_N(a)(Gf_N)_a\operatorname{Cov}(Z_{i,N},\sigma_a)^2.
+\]
+
+The infrared bound and retained \(B_N\gg N^{-3/4}/\log N\) imply \(\int^\infty(P_N/B_N)\,dN/N<\infty\). This projection cannot supply the previously proved positive long-time mean of \(d_N/B_N\).
+
+Matrix Cauchy--Schwarz and the exact repeated-site diagonal give \(0\le R_N^{\le L}\le C[(1+L)/N]^3\). Thus \(R_N^{\le N^\alpha}/B_N\) is integrable against logarithmic scale for every \(0\le\alpha<3/4\). The adaptive separation radius \(N[B_N/\log^{1+\lambda}(2+N)]^{1/3}\), \(\lambda>0\), is also allowed.
+
+Positive-source four-linear Hölder and exact lattice Gaussian convolution give \(d_N\le CB_N\) and
+
+\[
+0\le R_N^{\mathrm{out}(R)}\le Ce^{-R^2/4}B_N.
+\]
+
+A fixed \(R\) controls only the tail's average size. Let \(R_N^{\mathrm{win}}\) restrict both pins to radius \(N\sqrt{4(1+\lambda)\log\log(3+N)}\) and their separation to exceed \(N^\alpha\). Then
+
+\[
+\int^\infty\frac{d_N-R_N^{\mathrm{win}}}{B_N}\frac{dN}{N}<\infty.
+\]
+
+The lower and upper long-time means of \(R_N/B_N\), or \(R_N^{\mathrm{win}}/B_N\), retain the bounds \(1/6\) and \(49/144\). No limiting mean is asserted. The [independent review](../work/review-pinning-and-inverse-covariance.md) and [root review](../work/review-positive-tilt-and-pinning-root.md) check the signs, denominators, Gaussian envelopes, and critical passage.
+
+### All real tilts are controlled by the fourth defect
+
+Write \(M_N(z)=\mathbb Ee^{zY_N}\), \(Q_N(z)=\mathbb E[K_Ne^{zY_N}]/M_N(z)\), and \(\delta_N(z)=Q_N(0)-Q_N(z)\). Reflection makes each tilted gradient mean zero. The [uniform real-tilt theorem](../work/uniform-real-tilt-cumulant-control.md) proves, for every \(N\ge1\) and real \(z\),
+
+\[
+0\le\delta_N(z)\le C_Ez^2B_N,\qquad
+\left|\delta_N(z)-\frac12d_Nz^2\right|
+\le C_Tz^4B_N^{3/2}.
+\]
+
+Its positive envelope \(u_N=b_Nw_{\sqrt2N}\) dominates \(f_N\) and the absolute gradients. Positive-field Loewner order and the separate entrywise DSS bound compare a signed variance loss to the scalar loss of this envelope. Scalar Lee--Yang bounds that loss by \(z^2\mathfrak q(u_N)^4/2\), while lattice convolution gives \(\mathfrak q(u_N)\le D B_N^{1/4}\).
+
+Positive polarization also proves
+
+\[
+\left|\sum_i\kappa_{2m}(Z_{i,N},Z_{i,N},Y_N,\ldots,Y_N)\right|
+\le(2m)!A^{2m}B_N^{m/2}\qquad(m\ge2).
+\]
+
+This magnitude estimate controls the analytic remainder. The scalar zero-free radius is at least \((12/B_N)^{1/4}\); the global continuation uses the real positive-field estimate only. No joint Lee--Yang factorization, higher signed cumulant sign, or matrix complete monotonicity is assumed.
+
+The retained common-center Gaussian formula for \(F_N=B_NV_N^2\), with the actual positive four-point kernel \(K_4=-\kappa_4\), gives
+
+\[
+\partial_{\log N}\log F_N
+=3+\mathbb E_{4,N}(\mathcal R_4/N^2)+O(e^{-cN^2})\ge3-O(e^{-cN^2}).
+\]
+
+The differentiated theta error is explicitly controlled. Combining this with the native heat identity yields, for all sufficiently large real \(N\)
+
+\[
+0\le d_N/B_N\le3/4+\varepsilon_N,\qquad
+\varepsilon_N\ge0,\qquad
+\int^\infty\varepsilon_N\,dN/N<\infty.
+\]
+
+For every \(0<\eta<1/6\), the set \(E_\eta=\{t:d_{e^t}/B_{e^t}\ge\eta\}\) therefore has lower logarithmic density at least \((1/6-\eta)/(3/4-\eta)>0\). On this same set, \(\delta_{e^t}(z)\ge c_\eta B_{e^t}\min(z^2,1)\) for every real \(z\). The same density bound holds for the subset defined using \(R^{\mathrm{win}}/B\). At \(\eta=1/12\) it equals \(1/8\). This common set for all real parameters does not give a persistent lower bound on \(B_N\).
+
+For \(H_N=z^2/2-\log M_N\), \(\Xi_N=zH_N'/H_N\), and \(\Theta_N=z^2\delta_N/H_N\),
+
+\[
+|\Xi_N(z)-4|+|\Theta_N(z)-12d_N/B_N|
+\le C z^2\sqrt{B_N}
+\quad\text{when }0<z^2\sqrt{B_N}\le1.
+\]
+
+The real-tilt and fourth-curvature responses agree quantitatively near a Gaussian regime. This is uniform on bounded real-parameter sets along \(B_N\to0\), with no interchange with a time average. The [complete independent review](../work/review-uniform-real-tilt-control.md) checks all constants and domains.
+
+The separate [inverse-covariance theorem](../work/inverse-covariance-real-tilt.md) gives
+
+\[
+\delta_N(z)\ge
+\frac{2(1-e^{-z^2/2})}{3-2e^{-z^2/2}}\,S_N.
+\]
+
+It uses finite covariance inverses and passes only the scalar inequality to infinite volume. This all-scale lower bound concerns the integrable projection \(S_N\). The [real-tilt balance](../work/real-tilt-energy-balance.md) supplies additional accumulated-response bounds, with its own [review](../work/review-real-tilt-balance.md).
+
+### Complete source averaging closes a local error
+
+The [source-multiplicity theorem](../work/positive-tilt-source-multiplicity.md) constructs the whole positive odd Taylor-source mixture, including repeated labels and labels at the root. For \(z>0\), if \(K_u\) counts labels in the root's total-current component and \(m_u(z)=\mathbb E_{zf_N}\sigma_u\), then
+
+\[
+\Omega_u(z)=\mathbb E K_u
+=\frac{z(Gf_N)_u}{m_u(z)},\qquad
+1\le\Omega_u(z)\le e^{z^2/2}.
+\]
+
+The two-switch root-exclusion estimate is averaged before bounding the rare marked normalizer. Its denominator cancels exactly. For a window of radius \(R\), the nonroot error is at most \(Cz^2(R^2\chi_{\lfloor N\rfloor}/N^3+R^3/N^3)\). The second term retains source labels inside the window. Root transfer reweights the entire joint list/current law, then resamples the edge. The critical passage fixes the source list first, then uses summable-source truncation and the count's uniform second moment.
+
+The [profile theorem](../work/positive-tilt-radial-response.md) proves, with \(\rho_u=1/\Omega_u\) and continuous zero-tilt values \(\rho_u(0)=\Omega_u(0)=1\),
+
+\[
+|\rho_u(z)-\rho_v(z)|+|\Omega_u(z)-\Omega_v(z)|
+\le C_{A,Z}z^2|u-v|/N
+\]
+
+for all sufficiently large real \(N\), \(|u|,|v|\le AN\), \(|u-v|\le N\), and \(0\le z\le Z\). It retains \(0\le G_{ux}-C_h(u,x)\le m_um_x\) as an entrywise statement with the actual means and linear-response subtraction. Together the two theorems bound the particular source-averaged parity/wired-exterior covariance by
+
+\[
+C_{A,Z}z^2\left(N^{-1}+R^2\chi_{\lfloor N\rfloor}/N^3+R^3/N^3\right).
+\]
+
+At \(R=\max\{2,\lfloor N^\alpha\rfloor\}\), \(0<\alpha<1/2\), its quotient by \(z^2\) is integrable in logarithmic scale. The assertion does not extend to every remote odd-source configuration. Multiplication by \(N\) loses summability, so the macroscopic equation must keep its signed cancellation. The [complete review](../work/review-positive-tilt-profile-batch11.md) records the attribution and separate derivations.
+
+### Exact multi-source cancellation reaches the macroscopic equation
+
+The [even Taylor proof](../work/even-taylor-surplus-radial-flow.md) constructs an unrooted even ordered source list, with weight \(z^m\prod_i f_{p_i}g_A/(m!M_N(z))\), and independent currents with boundaries \((\varnothing,A)\). Each component contains an even number \(c_C\) of labels counted with multiplicity. The complete ordered-pair switching identity is
+
+\[
+\mathbb E\sum_i a(p_i)(c_i-1)
+=z^2\sum_x a(x)\mu_N(x).
+\]
+
+The factor \(m(m-1)\) cancels the Taylor factorial, and the residual even sum cancels the MGF normalizer. With \(a=q_N-k_N\), the right side is zero. Subtracting the one-label intensity gives exactly
+
+\[
+\partial_{\log N}\log M_N(z)
+=-\mathbb E\sum_C(c_C-2)
+\sum_{i:p_i\in C}(q_N(p_i)-k_N).
+\]
+
+Zero- and two-label components vanish before taking absolute values. This calculation contains no path of adjacent root changes. The surviving component always has at least four labels, including repetitions at one site.
+
+Its positive location measure and mass are
+
+\[
+\nu_{N,z}(x)
+=\mathbb E\sum_{i:p_i=x}(c_i-2)
+=z^2\mu_N(x)(1-\rho_{N,z}(x)),
+\qquad
+\mathscr D_N(z)=\nu_{N,z}(1)=zH_N'(z),
+\]
+
+\[
+\frac{B_Nz^4}{6(1+z^2/2)}
+\le\mathscr D_N(z)\le\frac{B_Nz^4}{6}.
+\]
+
+The finite-list critical passage precedes the full Taylor mixture. Source-order fourth moments control the surplus, and the ordered-pair identity controls radial location tails, before the summable Gaussian source cutoff is removed. No current theorem uniform in a growing number of sources is assumed. The [independent review](../work/review-even-taylor-surplus.md) checks the repeated labels, all factors, and the corrected coefficient two in the intermediate bound for the even label count's second moment.
+
+For \(z\ne0\), write \(\nu^\star_{N,z}=\nu_{N,z}/\mathscr D_N(z)\), \(\mathfrak q_N(z)=\nu^\star_{N,z}(q_N)\), and \(\mathcal A_N(x)=\mu_N(x)a_N(x)\). At zero tilt the endpoint law is \(\mathcal A_N/B_N\). The [weighted comparison](../work/surplus-four-point-weighted-comparison.md) strengthens this fixed-scale limit to
+
+\[
+\left\|\nu_{N,z}-\frac{z^4}{6}\mathcal A_N\right\|_{1+q_N}
+\le C|z|^6B_N^{3/2}\quad(z\in\mathbb R),
+\]
+
+\[
+\left\|\nu^\star_{N,z}-\frac{\mathcal A_N}{B_N}\right\|_{1+q_N}
+\le C'z^2\sqrt{B_N}
+\quad(0<z^2\sqrt{B_N}\le1).
+\]
+
+The norm is \(\|\lambda\|_{1+q_N}=\sum_x(1+q_N(x))|\lambda(x)|\), so it controls the radial mean as well as total variation. One signed-slot polarization controls the local cumulant series. A larger positive Gaussian envelope gives the all-real weighted mass bound, using entrywise positivity before Loewner comparison. The [complete review](../work/review-surplus-weighted-comparison.md) verifies that order and the actual scalar normalization.
+
+The native flow becomes
+
+\[
+\partial_{\log N}\log M_N(z)
+=-\mathscr D_N(z)[\mathfrak q_N(z)-k_N],\qquad
+\partial_{\log N}\log B_N=4[\mathfrak q_N(0)-k_N].
+\]
+
+The weighted estimate also gives the direct, alias-free bound
+
+\[
+\left|\partial_{\log N}\left(\log M_N(z)+\frac{z^4}{24}B_N\right)\right|
+\le3C|z|^6B_N^{3/2}\quad(z\in\mathbb R).
+\]
+
+The heat equation identifies \(\mathfrak q_N(z)=3-z^2\delta_N(z)/\mathscr D_N(z)-\varepsilon_N^{\mathrm{heat}}(z)/\mathscr D_N(z)\). Thus this mean radius lies in \([0,3+\epsilon_N]\) on bounded nonzero real-tilt intervals, with the normalized error integrable uniformly down to zero tilt. This does not order it relative to \(k_N\).
+
+The scalar full-sequence criterion is now the finite convergence, for distinct positive \(z_j\to0\), of
+
+\[
+\int^{T}\mathscr D_{e^t}(z_j)
+[\mathfrak q_{e^t}(z_j)-k_{e^t}]\,dt.
+\]
+
+This is an explicit signed radial mark of a positive multi-source current measure. Its convergence is unproved. Exterior wiring adds the symmetric cross-component term \(c_kA_j+c_jA_k\); the native centering does not eliminate it. The results remove the two-label sector and the adjacent-path accumulation, while retaining the actual radial-drift obstruction.
+
+### Both original priorities retain a specific missing primitive
+
+The native \(\mu_N(x)=f_N(x)(Gf_N)_x\) is a probability measure. Let \(q_N(x)=|x|^2/N^2\), \(k_N=\tfrac12\partial_{\log N}\log V_N=\mathbb E_{\mu_N}q_N\), and \(a_N(x)=-\kappa_4(\sigma_x,Y_N,Y_N,Y_N)/(Gf_N)_x\). Marked pairing and GKS give \(0\le a_N\le2\), \(\mathbb E_{\mu_N}a_N=B_N\), and exactly
+
+\[
+\partial_{\log N}\log M_N(z)
+=z^2\operatorname{Cov}_{\mu_N}(q_N,\rho_{N,z}),\qquad
+\partial_{\log N}B_N=4\operatorname{Cov}_{\mu_N}(q_N,a_N).
+\]
+
+No phase averaging or lattice alias enters these equations. For distinct positive \(z_j\to0\), full real-sequence convergence of this scalar Gaussian probe is equivalent to finite limits of all signed primitives
+
+\[
+\int^{T}\operatorname{Cov}_{\mu_{e^t}}(q_{e^t},\rho_{e^t,z_j})\,dt.
+\]
+
+Uniform exponential integrability and the identity theorem prove the equivalence without interchanging an infinite-time integral and a Taylor series. The primitives' convergence is unproved. Joint field convergence needs the remaining source-shape and relative-normalization comparisons.
+
+Combining the fourth radial equation with the pinning decomposition gives
+
+\[
+\frac{\operatorname{Cov}_{\mu_N}(q_N,a_N)}{B_N}
+=c_N-3R_N/B_N+\epsilon_N,\qquad
+c_N=3-k_N,\qquad \epsilon_N\in L^1(dN/N).
+\]
+
+The surviving \(R_N/B_N\) has positive accumulated size and no proved centered primitive. A fixed finite nonzero Gaussian amplitude requires a fixed \(\kappa=3-\Delta_\sigma\) with
+
+\[
+\int^\infty(k_N-\kappa)\,\frac{dN}{N}
+\]
+
+convergent to a finite real value, equivalently \(V_N/N^{2\kappa}\to A\in(0,\infty)\). Existing \(\chi_N/N^{4/3}\to\infty\) makes any such exponent satisfy the strict necessary bound \(\Delta_\sigma<5/6\); it does not prove existence.
+
+### Source and rejected-route boundary
+
+The [read-only peer audit](../work/review-source-multiplicity-and-relay-batch11.md) checks six selected proof/review texts and four dependencies. It keeps the 3.3.3 source-multiplicity and susceptibility-budget assumptions and the 3.3.1 ownership/relay weights, including rare inverse correlations. Its exact square calculation shows why one effective edge need not preserve the needed relay observable. The [checker](../checks/batch11-source-relay-algebra.py) enumerates all 256 Bernoulli-mask pairs and proves three polynomial identities; its [report](../checks/batch11-source-relay-algebra-report.json) contains no critical simulation.
+
+The [two-spin reciprocal example](../work/reciprocal-transform-obstruction.md) refutes a joint real-vector reciprocal-MGF representation only. The [spatial Polchinski checkpoint](../work/spatial-polchinski-source-checkpoint.md) checks the primary interpolation and proves a distance-two antiferromagnetic obstruction for one heat-covariance substitution. A fixed-source susceptibility argument excludes a volume-uniform critical Glauber log-Sobolev constant. These conclusions do not exclude other renormalization schemes. All original obligations in the table remain open.
+
+### Concurrent proof refresh at the final checkpoint
+
+At commit f698ba07ee7d7bc709bd7314096ba1ded6e4a71f, every old file of this unit still matched the initial baseline. The [single-root source audit](../work/review-concurrent-singleton-transport-batch11.md) reads the new 3.3.3 transport proof, its complete review, and the preceding positive-field note. The root independently read the full new main proof. Target-pair component comparison retains the shared source partition, and finite pendant clones and a ghost handle repeated marks and both product parities.
+
+Its new same-state Gaussian consequence is, for \(z>0\),
+
+\[
+W_{N,u}(z)\ge G_{uw}W_{N,w}(z)\ge0,\qquad
+W_{N,x}(z)=z(Gf_N)_x-\mathbb E_{zf_N}\sigma_x.
+\]
+
+Full odd Taylor averaging proves this inequality before canceling the common \(M_N(z)\). Thus
+
+\[
+\frac{\nu^\star_{N,z}(u)}{f_N(u)}
+\ge G_{uw}\frac{\nu^\star_{N,z}(w)}{f_N(w)}
+\quad(z\ne0).
+\]
+
+The latter extends to negative real tilt by spin flip; the unnormalized \(W\) inequality reverses there. At a fixed neighboring pair, \(G_{uw}<1\) remains a fixed factor. This positive transport neither orders the surplus radius relative to \(k_N\) nor supplies its signed primitive.
+
+The [parallel-modulus audit](../work/review-concurrent-parallel-modulus-batch11.md) fully reads the 3.3.1 proof, self-review, and updated relay text. Its size-independent upper modulus is proved for recursive two-terminal series-parallel networks and the specified pendant extension. Full critical cubic geometry, arbitrary interior endpoint channels, and the growing common Gaussian source are outside those quantifiers. The high-coupling deleted-edge and concentrated-source counterexamples retain their actual scope; they are not counterexamples to the target critical field.
+
+The original obligations remain open after this concurrent refresh.
+
 ## Tenth batch: actual law flow, information bounds, and conditional energy
 
 The [two new proofs](../work/gaussian-law-flow-entropy-and-score.md) and [their spatial counterpart](../work/gaussian-law-flow-gradient-energy.md) are complete, with a [separate independent review](../work/review-gaussian-law-flow-independent.md) and a [root review](../work/review-gaussian-law-flow-root.md). Their frozen identities and the read-only peer refresh are in [the source record](../input/gaussian-law-flow-sources.json). The model, positive Gaussian source, and all-real observation scale are fixed throughout.

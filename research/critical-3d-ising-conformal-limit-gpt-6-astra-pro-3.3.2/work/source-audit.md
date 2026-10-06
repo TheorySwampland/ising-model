@@ -373,3 +373,58 @@ The [archived exploratory checkpoint](archive/fourth-cumulant-matrix-before-dss.
 The [local amputation proof](local-dlr-four-point-amputation.md), [degree-four coefficient calculation](degree-four-walsh-sign-obstruction.md), and their [independent](review-local-amputation-and-degree-four.md) and [root](review-local-amputation-root.md) reviews preserve all finite DLR and regression arguments. The original equal-status unit's first-zero cone and local-response notes were read by the normalization branch; their distinct one-leg cone is credited as the prior question. Sokal's 1982 discussion is historical context only. The official first version of arXiv:1905.00516 was inaccessible in the independent review and is not an adopted theorem premise. No present-day M-matrix open-status assertion or unverified zero-field counterexample is imported.
 
 The copied finite rational certificates and supplemental 653-assertion report are indexed in [checks](../checks/README.md). The comparison-model Binder sentence identified as unsupported was removed before freezing the final local proof. The new source manifest records the corrected final hashes and the earlier audit hashes separately.
+
+## Eleventh batch: positive-source averaging and the conditional-pin residual
+
+The continuation began at commit 7bbe933f4e1fa24d2923d70c6992c4f2c60e5644. All 90 files of this unit matched its remote Git blobs, with no missing or extra unit path, before new work. The root repository instructions, unit entry, and original fixed-lattice target were reread. The [source record](../input/positive-tilt-pinning-sources.json) retains this boundary and all frozen proof, review, and calculation identities.
+
+### Reused primary theorem and new deductions
+
+The arbitrary-signed-field version of Ding--Song--Sun, [arXiv:2107.09243v3](https://arxiv.org/pdf/2107.09243v3), retains its complete primary audit from batch ten. The new arguments distinguish its entrywise bound from the separately proved positive-field Loewner comparison. Neither a fixed entrywise inequality promoted to Loewner order nor a higher signed cumulant sign is used.
+
+The [pinning proof](gaussian-pinning-residual.md) retains conditional means and residual variances before taking limits. The [inverse-covariance continuation](inverse-covariance-real-tilt.md) uses finite inverses only and passes its scalar bounds through free boxes and fixed-scale summable-source truncation. The [independent](review-pinning-and-inverse-covariance.md) and [root](review-positive-tilt-and-pinning-root.md) reviews cover both complete proofs.
+
+The [uniform real-tilt proof](uniform-real-tilt-cumulant-control.md) uses scalar Lee--Yang cumulants, positive polarization, and exact native Gaussian convolution. Its relative Binder estimates use the infinite state's translation invariance after each fixed-scale finite statement has passed to that state. They are not asserted uniformly inside arbitrary finite free boxes. The \(3/4\) curvature bound additionally uses the retained [signed-current/common-center proof](signed-cumulant-current-response.md), Section 5, equations (5.3)--(5.7). The author and independent reviewer reread that complete proof and its review; the root rechecked the complete center reduction and switching input. The [new review](review-uniform-real-tilt-control.md) records the analytic radius, constants, all-real continuation, and density estimate.
+
+### Equal-status source review and complete Taylor normalization
+
+The [peer-mechanism audit](review-source-multiplicity-and-relay-batch11.md) fully reads the 3.3.3 source-multiplicity proof/review and susceptibility-budget proof/review, and the 3.3.1 augmentation-relay proof/review. Four dependencies retain their reading depths: the relevant first three annealed-domain sections, full adaptive-spectral text, multiple-remote-source proof, and source-cluster-collision proof. The root read the complete audit and checked the finite extensions, without claiming a second fresh full reading of all ten peer inputs.
+
+The source reviewer reopened the fixed-source current-finiteness passages and full all-ratio susceptibility proof in [Aizenman--Duminil-Copin, arXiv:1912.07973v4](https://arxiv.org/html/1912.07973v4), with the stated one-/two-visit identities in Appendix A. The [Panis input](https://arxiv.org/html/2406.15243v1) keeps its Lemma 2.3/Theorem 2.4 scope. Every finite switching operation needed for the new extension is supplied, including repeated Taylor labels. No nonlocal current-event limit is identified from local weak convergence alone.
+
+The [multiplicity extension](positive-tilt-source-multiplicity.md) credits the 3.3.3 starting mechanism. Full Taylor reweighting cancels the marked denominator; the old label law is not held fixed during a root transfer. An internal-label term remains in the wired-window error. The [profile/radial theorem](positive-tilt-radial-response.md) and [review](review-positive-tilt-profile-batch11.md) record the joint development and the root's \(z^2\) improvement. Integrable local covariance is proved for that complete positive-source average; the macroscopic signed primitive remains unproved.
+
+The susceptibility-budget check credits the existing \(\chi_N/N^{4/3}\to\infty\). Its strict necessary condition \(\Delta_\sigma<5/6\) is not an exponent-existence theorem. The ownership/relay audit keeps original endpoint weights and repeated-source terms. Its 256-mask square enumeration and three integer-polynomial checks were rerun to preserve the [report](../checks/batch11-source-relay-algebra-report.json). No simulation or floating-point evidence supplies a critical estimate.
+
+The [even Taylor proof](even-taylor-surplus-radial-flow.md) subsequently supplies complete ordered-pair cancellation before spatial transport, a positive surplus-current measure, the four-label endpoint, and the retained wiring cross term. The [independent audit](review-even-taylor-surplus.md) reopens the stated primary fixed-source passages and records its correction to the even-list second-moment coefficient. The [weighted supplement](surplus-four-point-weighted-comparison.md) controls the whole surplus endpoint measure and its radial moment by one-signed-slot polarization and a larger positive Gaussian envelope. Its [review](review-surplus-weighted-comparison.md) and the root check verify the all-real continuation and actual normalizer. The resulting quartic-subtracted drift bound has no lattice alias; no summability of the remaining fourth-defect power is asserted.
+
+### Primary checkpoints and their scope
+
+The [reciprocal checkpoint](reciprocal-transform-obstruction.md) contains an exact two-spin obstruction to a joint reciprocal-MGF representation. The law branch read Newman's 1975 scalar Lee--Yang text through Theorem 11. Shlosman's 1986 publisher record remained a locator because the attempted primary PDFs returned no readable proof. Camia--Jiang--Newman, [arXiv:2207.12247v2](https://arxiv.org/html/2207.12247v2), was read for Theorems 1 and 2, Theorem 2's complete short proof, and Section 2; its long Section 3 was not fully audited. Yu, [arXiv:2609.04610v1](https://arxiv.org/html/2609.04610v1), was inspected as a locator for the imported Ising sign theorem. No higher signed matrix conclusion is adopted from these partial or locator-only reads.
+
+The root and reviewer read Sections 1.1--1.2, equations (1.1)--(1.35), of Bauerschmidt--Dagallier, CPAM 77 (2024), 2568--2576, [DOI 10.1002/cpa.22172](https://onlinelibrary.wiley.com/doi/full/10.1002/cpa.22172), first online 16 October 2023. The cited earlier Polchinski criterion was not reread; the log-Sobolev theorem is not imported. The [checkpoint](spatial-polchinski-source-checkpoint.md) and [review](review-spatial-polchinski-checkpoint.md) prove the finite heat-precision sign obstruction and fixed-source critical susceptibility cost directly. The interpolation parameter remains distinct from observation width. No result excludes all spatial renormalization paths.
+
+The original fixed pure power, full-sequence non-Gaussian field, complete OS conjunction, and Möbius hierarchy remain unproved. The new estimates do not supply a persistent Binder anchor or either required centered macroscopic primitive.
+
+### Concurrent proof refresh at the final checkpoint
+
+At commit f698ba07ee7d7bc709bd7314096ba1ded6e4a71f, every old file of this unit still matched the initial baseline. The [single-root source audit](review-concurrent-singleton-transport-batch11.md) reads the new 3.3.3 transport proof, its complete review, and the preceding positive-field note. The root independently read the full new main proof. Target-pair component comparison retains the shared source partition, and finite pendant clones and a ghost handle repeated marks and both product parities.
+
+Its new same-state Gaussian consequence is, for \(z>0\),
+
+\[
+W_{N,u}(z)\ge G_{uw}W_{N,w}(z)\ge0,\qquad
+W_{N,x}(z)=z(Gf_N)_x-\mathbb E_{zf_N}\sigma_x.
+\]
+
+Full odd Taylor averaging proves this inequality before canceling the common \(M_N(z)\). Thus
+
+\[
+\frac{\nu^\star_{N,z}(u)}{f_N(u)}
+\ge G_{uw}\frac{\nu^\star_{N,z}(w)}{f_N(w)}
+\quad(z\ne0).
+\]
+
+The latter extends to negative real tilt by spin flip; the unnormalized \(W\) inequality reverses there. At a fixed neighboring pair, \(G_{uw}<1\) remains a fixed factor. This positive transport neither orders the surplus radius relative to \(k_N\) nor supplies its signed primitive.
+
+The [parallel-modulus audit](review-concurrent-parallel-modulus-batch11.md) fully reads the 3.3.1 proof, self-review, and updated relay text. Its size-independent upper modulus is proved for recursive two-terminal series-parallel networks and the specified pendant extension. Full critical cubic geometry, arbitrary interior endpoint channels, and the growing common Gaussian source are outside those quantifiers. The high-coupling deleted-edge and concentrated-source counterexamples retain their actual scope; they are not counterexamples to the target critical field.

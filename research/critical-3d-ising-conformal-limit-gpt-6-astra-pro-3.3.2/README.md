@@ -4,6 +4,88 @@ This is an independent research unit for the [complete fixed-lattice target](inp
 
 ## Latest research batch
 
+The eleventh batch separates the two-pin projection from the genuine conditional-variance residual, controls the whole real-tilt response at the fourth-defect scale, and derives exact radial equations for the actual Gaussian source. The state and all-real observation width remain those of the original problem. The fixed-power conformal-limit target remains open.
+
+Put \(w_N(x)=e^{-|x|^2/(2N^2)}\), \(f_N=w_N/\sqrt{V_N}\), \(Y_N=f_N\cdot\sigma\), and \(B_N=3-\mathbb EY_N^4\). The Gaussian gradients are \(Z_{i,N}=\sum_x(x_i/N)f_N(x)\sigma_x\), with \(K_N=\sum_iZ_{i,N}^2\). Write \(d_N=-\operatorname{Cov}(K_N,Y_N^2)\) and \(\delta_N(z)=\mathbb EK_N-\mathbb E[K_Ne^{zY_N}]/\mathbb Ee^{zY_N}\).
+
+The [uniform real-tilt theorem](work/uniform-real-tilt-cumulant-control.md) proves, for all \(N\ge1\) and real \(z\),
+
+\[
+0\le\delta_N(z)\le C z^2B_N,\qquad
+\left|\delta_N(z)-\tfrac12d_Nz^2\right|\le C z^4B_N^{3/2}.
+\]
+
+Positive-source fourth-cumulant Hölder, an exact lattice Gaussian envelope, and scalar Lee--Yang polarization control the signed gradients. For all sufficiently large real \(N\), a common-center Gaussian calculation also gives \(d_N/B_N\le3/4+\varepsilon_N\), with \(\varepsilon_N\ge0\) integrable against \(dN/N\). The established lower mean \(1/6\) then yields a single set of lower logarithmic density at least \(1/8\) on which
+
+\[
+d_N\ge B_N/12,\qquad
+\delta_N(z)\ge c B_N\min(z^2,1)\quad\text{for every real }z.
+\]
+
+The same scales can carry the localized conditional-pin residual below. These estimates are relative to \(B_N\) and still allow \(B_N\to0\). The complete [independent review](work/review-uniform-real-tilt-control.md) checks the analytic radius, real-axis continuation, and density constant. No higher signed matrix sign is assumed.
+
+The [two-pin theorem](work/gaussian-pinning-residual.md) gives an exact positive decomposition \(d_N=P_N+R_N\). Its full Gram projection satisfies
+
+\[
+P_N\asymp\frac{\chi_{\lfloor N\rfloor}}{N^3},\qquad
+\int^\infty\frac{P_N}{B_N}\,\frac{dN}{N}<\infty.
+\]
+
+For any \(0\le\alpha<3/4\), the residual from pin pairs at distance at most \(N^\alpha\) is also integrable after division by \(B_N\). The complete nonintegrable budget can be retained, modulo an integrable error, among more separated pins within radius \(N\sqrt{4(1+\lambda)\log\log(3+N)}\), for fixed \(\lambda>0\). A fixed macroscopic radius only gives a small tail average. The [inverse-covariance proof](work/inverse-covariance-real-tilt.md) gives a separate real-tilt lower bound for the projection; the [review](work/review-pinning-and-inverse-covariance.md) retains both conditional means and the order of limits.
+
+The [complete positive-source expansion](work/positive-tilt-source-multiplicity.md) extends the equal-status 3.3.3 unit's source-multiplicity mechanism. Repeated Taylor labels are kept, and averaging the entire source cancels the rare marked normalizer exactly. The [profile theorem](work/positive-tilt-radial-response.md) proves
+
+\[
+|\rho_{N,z}(u)-\rho_{N,z}(v)|
++|\rho_{N,z}(u)^{-1}-\rho_{N,z}(v)^{-1}|
+\le C_{A,Z}z^2|u-v|/N
+\]
+
+for all sufficiently large real \(N\), \(|u|,|v|\le AN\), \(|u-v|\le N\), and \(0\le z\le Z\). Here \(\rho_{N,z}(x)=\mathbb E_{zf_N}\sigma_x/[z(Gf_N)_x]\) for \(z>0\), with the continuous extension \(\rho_{N,0}=1\). It closes the particular source-averaged local parity/exterior covariance with an integrable logarithmic-scale error at window radius \(\max\{2,\lfloor N^\alpha\rfloor\}\), \(0<\alpha<1/2\). Arbitrary remote-source decorrelation and macroscopic radial cancellation retain their own missing estimates.
+
+With \(\mu_N(x)=f_N(x)(Gf_N)_x\), \(q_N(x)=|x|^2/N^2\), and \(k_N=\tfrac12\partial_{\log N}\log V_N=\mathbb E_{\mu_N}q_N\), the exact equation is
+
+\[
+\partial_{\log N}\log M_N(z)
+=z^2\operatorname{Cov}_{\mu_N}(q_N,\rho_{N,z}).
+\]
+
+Convergence of its signed improper integrals for a countable set of positive \(z\)'s accumulating at zero is equivalent to full real-sequence convergence of this scalar Gaussian probe. The fixed pure-power amplitude additionally needs some fixed \(\kappa=3-\Delta_\sigma\) for which \(\int^\infty(k_N-\kappa)\,dN/N\) has a finite limit. Neither condition, nor the full joint field, has been established.
+
+The [even Taylor theorem](work/even-taylor-surplus-radial-flow.md) removes that macroscopic path accumulation at the level of an exact identity. A total-current component with \(c_C\) source labels contributes with weight \(c_C-2\) per selected label. Every zero- or two-label component disappears. The remaining positive endpoint measure is
+
+\[
+\nu_{N,z}(x)=z^2\mu_N(x)(1-\rho_{N,z}(x)),\qquad
+\nu_{N,z}(1)=zH_N'(z),\quad H_N(z)=z^2/2-\log M_N(z).
+\]
+
+For \(z\ne0\), its normalized mean squared radius \(\mathfrak q_N(z)\) gives exactly
+
+\[
+\partial_{\log N}\log M_N(z)
+=-zH_N'(z)[\mathfrak q_N(z)-k_N].
+\]
+
+The [weighted comparison](work/surplus-four-point-weighted-comparison.md) controls this entire endpoint measure and its radial moment by the connected four-label endpoint law, with normalized weighted-variation error \(Cz^2\sqrt{B_N}\) when \(0<z^2\sqrt{B_N}\le1\). In particular, for every real \(z\),
+
+\[
+\left|\partial_{\log N}\left(\log M_N(z)+\frac{z^4B_N}{24}\right)\right|
+\le C|z|^6B_N^{3/2}.
+\]
+
+These equations have no center alias. The [even-source review](work/review-even-taylor-surplus.md) and [weighted review](work/review-surplus-weighted-comparison.md) check all list multiplicities, normalizers, and limits. They identify the signed surplus-radius primitive that remains to be controlled; neither \(B_N^{3/2}\) nor that signed drift has been proved integrable in scale.
+
+* [Real-tilt energy balance](work/real-tilt-energy-balance.md), with [independent review](work/review-real-tilt-balance.md).
+* [Complete profile and radial review](work/review-positive-tilt-profile-batch11.md) and [root batch review](work/review-positive-tilt-and-pinning-root.md).
+* [Read-only source-multiplicity, susceptibility-budget, and relay audit](work/review-source-multiplicity-and-relay-batch11.md), with its [exact finite checker](checks/batch11-source-relay-algebra.py).
+* [Reciprocal-transform obstruction](work/reciprocal-transform-obstruction.md) and [spatial Polchinski checkpoint](work/spatial-polchinski-source-checkpoint.md), with [independent spatial review](work/review-spatial-polchinski-checkpoint.md).
+* [Concurrent singleton-transport audit and native surplus corollary](work/review-concurrent-singleton-transport-batch11.md), and [parallel-modulus scope audit](work/review-concurrent-parallel-modulus-batch11.md).
+* [Pinned source and frozen artifact record](input/positive-tilt-pinning-sources.json).
+
+The source audit preserves complete reads, specified-lemma reads, and literature locators separately. Other units retain equal standing and were read only. A persistent non-Gaussian anchor and the needed centered macroscopic primitives remain unproved; the final OS and Möbius obligations remain open.
+
+## Tenth batch (retained)
+
 The tenth batch proves a signed four-point response inequality for the actual Gaussian spin source and connects its law to an exact spatial heat equation. A complete audit of Ding–Song–Sun's arbitrary-field covariance theorem supplies a previously missed Hessian argument: the negative fourth-cumulant matrix with two fixed marks is positive semidefinite on every finite ferromagnet. Its quantitative Schur bound, critical free-volume passage, and Gaussian reflection symmetry give a strictly negative gradient-energy response at every positive real scale. It proves quantitative Fisher-information, entropy, and projected DLR-score lower bounds in terms of the actual fourth defect. It also proves that the conditional covariance discarded by a proposed entropy-monotonicity argument has a logarithmically divergent integral. The new formulas apply to every sufficiently large real observation scale in the prescribed critical free state.
 
 With \(Y_N\) of variance one, \(B_N=3-\mathbb EY_N^4\), and \(U_{N,\varepsilon}=Y_N+\varepsilon G_0\), the new information bounds are
