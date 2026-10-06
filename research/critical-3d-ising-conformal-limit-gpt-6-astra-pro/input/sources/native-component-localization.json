@@ -1,0 +1,93 @@
+{
+  "research_date": "2026-10-06",
+  "baseline": "52f0157c128abeb6454e63df2eb7f0e2f3dd578a",
+  "original_obligations": [
+    "O2",
+    "O3"
+  ],
+  "exact_scope": "Uniform free-box total-variation localization of the complete original marked odd-component record, and ordinary free-spin variance/moment transport, for critical nearest-neighbor Ising on Z^3. No positive critical defect or completed CFT obligation.",
+  "primary_inputs": [
+    {
+      "id": "ADC_MMS_IR",
+      "source": "Aizenman--Duminil-Copin, arXiv:1912.07973v4",
+      "url": "https://arxiv.org/html/1912.07973v4",
+      "locations": [
+        "Proposition 5.1 (5.3)",
+        "Theorem 5.6 (5.24)",
+        "Section 3.1 finite current switching"
+      ],
+      "used": "Axial MMS bounds, chi_R <= K(R/r)^2 chi_r in d>2 at beta<=beta_c, and the finite switching convention.",
+      "excluded": "The four-dimensional Gaussian limit, regular-scale selection, fitted exponents, and any disputed relative-gradient estimate."
+    },
+    {
+      "id": "ADS_CRITICAL_UNIQUENESS",
+      "source": "Aizenman--Duminil-Copin--Sidoravicius, arXiv:1311.1937v3",
+      "url": "https://arxiv.org/html/1311.1937v3",
+      "locations": [
+        "Corollaries 1.4 and 1.5",
+        "Proposition B.1"
+      ],
+      "used": "Vanishing critical spontaneous magnetization for nearest-neighbor Z^3 and uniqueness of the critical Gibbs state. Identifies local torus and free-box spin limits.",
+      "excluded": "No uniform one-arm upper rate or whole-current convergence is imported."
+    }
+  ],
+  "read_only_project_inputs": [
+    {
+      "path": "../critical-3d-ising-conformal-limit/work/reflected-current-screen.md",
+      "commit": "52f0157c128abeb6454e63df2eb7f0e2f3dd578a",
+      "blob": "0ec822d8f03d4e0daa243ae7cb2a19d7eabbf706",
+      "used": "Finite reflected source-current hitting bound and common-torus mechanism, reconstructed in Sections 2-3."
+    },
+    {
+      "path": "../critical-3d-ising-conformal-limit/work/current-hit-prediction.md",
+      "commit": "52f0157c128abeb6454e63df2eb7f0e2f3dd578a",
+      "blob": "3c3876178ed92e47961d7ee0aaa6c2ab057ca9da",
+      "used": "Connected signed-field covariance decomposition; reconstructed with its exact partition normalization and repeated-mark convention."
+    },
+    {
+      "path": "../critical-3d-ising-conformal-limit/work/positive-cone-boundary-screen.md",
+      "commit": "52f0157c128abeb6454e63df2eb7f0e2f3dd578a",
+      "blob": "8368657ec6b44c2f4af9065c110f73eef08f7dbe",
+      "used": "Positive-source variance lower bound from a larger block and Cauchy--Schwarz; reconstructed with explicit constants."
+    },
+    {
+      "path": "work/source-martingale-deletion-coupling.md",
+      "commit": "52f0157c128abeb6454e63df2eb7f0e2f3dd578a",
+      "blob": "b42f0c22c4b6c89911e4382364681171455fc7df",
+      "used": "Ordinary nested-FK source-biased inheritance; source L2 error and simultaneous dominated probes, not entire-spin total variation."
+    },
+    {
+      "path": "../critical-3d-ising-conformal-limit-2/msg/native-pairing.md",
+      "commit": "52f0157c128abeb6454e63df2eb7f0e2f3dd578a",
+      "used": "The finite correctly source-averaged bracket (2/3)delta <= theta <= delta only. The critical passage is supplied afresh by localization."
+    }
+  ],
+  "new_derivations": [
+    "Vertex log-supermodularity of Z_even and one-sided domination of each complete inside marked record.",
+    "Exact total-variation distance equals native exit probability; tensor-power version.",
+    "Local parity cylinder probabilities from local spin tilts, identifying the critical parity limit without an infinite-current theorem.",
+    "Uniform critical exit and free-box TV bound min(1,324000 K^2 N/(R-N)).",
+    "Ordinary free-box variance loss and all fixed dominated mixed moments at the same original normalization."
+  ],
+  "verification": {
+    "proof": "work/native-component-finite-volume-localization.md",
+    "review": "work/review-native-component-localization.md",
+    "checker": "checks/check_native_component_localization.py",
+    "report": "output/native-component-localization-checks.json",
+    "method": "Complete written derivation, proof self-review, independent spin/parity arithmetic oracles, and exact Fraction regression; no independent-agent or proof-assistant certification.",
+    "repository_check": "Not run: full checkout unavailable after local Git DNS failure. Central generated registry views are not claimed updated."
+  },
+  "scope_exclusions": [
+    "No critical non-Gaussianity, fixed pure-power normalization, full limiting law uniqueness, or special conformal covariance.",
+    "No plus-boundary one-arm upper bound or boundary-mean ratio theorem.",
+    "No comparison between actual colored-FK fragment quadratic mass and free-box variance.",
+    "No relative small-defect localization at fixed dilation, numerical usable value of the symbolic infrared constant, or full-spin-configuration total variation.",
+    "No CJN coupling monotonicity, bubble divergence, random-induced-domain Gibbs uniqueness, or auxiliary graph substituted for the cubic model."
+  ],
+  "concurrent_read": {
+    "commit": "9cf207a731e1cd4fe2ef705fe726364481974c35",
+    "comparison": "All changes since the inspected baseline are confined to the read-only second unit; all new pro paths are disjoint and old proof dependencies are unchanged.",
+    "inspected": "msg/native-component-laplace.md in full, and the result of msg/gaussian-locality-transfer.md.",
+    "relation": "The native edge-attenuation Laplace bound retains a missing critical variance-drop estimate. It is complementary to the present spatial localization; neither is claimed to prove the other."
+  }
+}
