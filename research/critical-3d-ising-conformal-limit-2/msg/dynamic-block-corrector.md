@@ -374,3 +374,5 @@ Finally \(I_a=M_a-[X_a-X_a(0)]\) by (23), so uniform vanishing of the field incr
 ## Review
 
 Two independent derivations checked the projection loss estimate, polynomial bounds, infinite-volume conditional products, exact covariance cancellation, and both block localizations before this note was written. The final proof, quantitative relaxation estimate, nonlinear-cylinder extension, martingale limit, and time-reversal upgrade are checked in [the independent review](dynamic-block-review.md). No numerical computation or assumed critical dynamic exponent is used as proof.
+
+The later [positive-response theorem](dynamic-response-memory.md), with [independent review](dynamic-response-memory-review.md), uses these block bounds to control the total spatial heat-bath response and exclude a nonconstant homogeneous Gaussian Markov dynamical candidate under its explicit additional hypotheses. An explicit Gaussian memory process matches the resulting diffusive exponents and numerical correction tradeoff, so no static Gaussian exclusion follows.
