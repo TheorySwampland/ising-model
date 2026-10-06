@@ -1,0 +1,70 @@
+{
+  "research_date": "2026-10-06",
+  "repository": "ACACIA0047/ising-model",
+  "read_baseline_commit": "f5b22bdba1d5a2ce91498bf57f5db5750379d160",
+  "proof": "work/native-parity-saturation.md",
+  "review": "work/review-native-parity-saturation.md",
+  "claim_scope": "Finite coverage calculus, shared-even-background iid native saturation, original-defect deletion budget and exact scope counterexamples. No positive critical-scale estimate.",
+  "original_obligations": [
+    "O3"
+  ],
+  "internal_inputs": [
+    {
+      "path": "../critical-3d-ising-conformal-limit-2/msg/native-pairing.md",
+      "git_blob": "884e7922336e1ac9b77d9a7d536aac3e4e631f86",
+      "use": "Original source-averaged native odd-component intersection bracket; finite allocation injection and repeated marks inspected."
+    },
+    {
+      "path": "../critical-3d-ising-conformal-limit-2/msg/native-capacity.md",
+      "git_blob": "23e837a10e6d2a19b35c82c6c5705a3ace5c177a",
+      "use": "Vacancy factorization and the raw mixed-deletion sign obstruction inspected."
+    },
+    {
+      "path": "work/source-cluster-collision.md",
+      "git_blob": "c7a751dc3f1f1d6d0ebea038ee4ec78cb8d7648a",
+      "use": "Existing augmented component deletion identity, not a new result of this batch."
+    },
+    {
+      "path": "work/source-martingale-deletion-coupling.md",
+      "git_blob": "b42f0c22c4b6c89911e4382364681171455fc7df",
+      "use": "Source-specific fresh deleted-field coupling; inspected for later transport, not used in the finite coverage proof."
+    },
+    {
+      "path": "work/reassessment-2026-10-04.md",
+      "git_blob": "800ad0655b56aed214c8514a6b807e999d22fb16",
+      "use": "CJN source qualifications remain in force."
+    },
+    {
+      "path": "../critical-3d-ising-conformal-limit-2/msg/native-geometry.md",
+      "git_blob": "0c3d73eb0b239492f0a0d48a5b37c09a8db392f1",
+      "use": "Colored-buffer external-coupling covariance identity; its sign remains unresolved."
+    }
+  ],
+  "primary_inputs": [
+    {
+      "authors": "Michael Aizenman and Hugo Duminil-Copin",
+      "arxiv": "1912.07973v4",
+      "url": "https://arxiv.org/pdf/1912.07973",
+      "locator": "Section 3.1 and Appendix A: finite switching, four-defect and component factorization.",
+      "qualification": "Finite ferromagnetic identities only; no four-dimensional Gaussian limiting theorem."
+    }
+  ],
+  "excluded_inputs": [
+    "CJN coupling monotonicity (7)",
+    "CJN auxiliary inequality (43)",
+    "Uncolored double-cluster FKG",
+    "General random-domain uniqueness",
+    "Critical growing-source capture or positive native intersection"
+  ],
+  "checks": {
+    "script": "checks/check_native_parity_saturation.py",
+    "report": "output/checks/native-parity-saturation.json",
+    "script_sha256": "258f1e889297eb4af251e95c56b10101c6fba97f53c201a4e3349ad9872fa792",
+    "run": "uv run --offline python checks/check_native_parity_saturation.py --write-results output/checks/native-parity-saturation.json",
+    "arithmetic": "exact rational spin and parity enumeration",
+    "independent_agent_review": false,
+    "proof_assistant": false,
+    "full_checkout_consistency_executed": false
+  },
+  "registry_status": "Supplemental written derivation with self-review; audited research-plan declarations and O1-O5 statuses are not promoted."
+}

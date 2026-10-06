@@ -1,0 +1,129 @@
+{
+  "result": "passed",
+  "arithmetic": "fractions.Fraction; exhaustive untruncated parity and spin sums",
+  "models": [
+    {
+      "name": "isolated",
+      "vertices": 1,
+      "edges": 0,
+      "variance": "1",
+      "delta": "1",
+      "native_intersection": "1",
+      "deterministic_sets": 2,
+      "complete_alternation_checks": 1,
+      "iid_union_levels": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "name": "edge",
+      "vertices": 2,
+      "edges": 1,
+      "variance": "3",
+      "delta": "5/6",
+      "native_intersection": "7/9",
+      "deterministic_sets": 4,
+      "complete_alternation_checks": 5,
+      "iid_union_levels": [
+        "7/9",
+        "25/27",
+        "79/81",
+        "241/243"
+      ]
+    },
+    {
+      "name": "path_weighted",
+      "vertices": 4,
+      "edges": 3,
+      "variance": "86/9",
+      "delta": "2883/3698",
+      "native_intersection": "2699/3698",
+      "deterministic_sets": 16,
+      "complete_alternation_checks": 65,
+      "iid_union_levels": [
+        "2699/3698",
+        "69463/79507",
+        "25159277/27350408",
+        "277212707/294016886"
+      ]
+    },
+    {
+      "name": "square_opposite",
+      "vertices": 4,
+      "edges": 4,
+      "variance": "50/17",
+      "delta": "41/50",
+      "native_intersection": "497/625",
+      "deterministic_sets": 16,
+      "complete_alternation_checks": 65,
+      "iid_union_levels": [
+        "497/625",
+        "14601/15625",
+        "382433/390625",
+        "9700089/9765625"
+      ]
+    },
+    {
+      "name": "square_weighted",
+      "vertices": 4,
+      "edges": 4,
+      "variance": "1225/148",
+      "delta": "1249033/1500625",
+      "native_intersection": "1199953/1500625",
+      "deterministic_sets": 16,
+      "complete_alternation_checks": 65,
+      "iid_union_levels": [
+        "1199953/1500625",
+        "1690853401/1838265625",
+        "2152432418977/2251875390625",
+        "2682902916212329/2758547353515625"
+      ]
+    },
+    {
+      "name": "two_cycles",
+      "vertices": 5,
+      "edges": 6,
+      "variance": "214/19",
+      "delta": "19109/22898",
+      "native_intersection": "17815/22898",
+      "deterministic_sets": 32,
+      "complete_alternation_checks": 211,
+      "iid_union_levels": [
+        "17815/22898",
+        "4502899/4900172",
+        "1009975051/1048636808",
+        "220198090555/224408276912"
+      ]
+    },
+    {
+      "name": "disconnected_zero_edge",
+      "vertices": 4,
+      "edges": 3,
+      "variance": "7",
+      "delta": "47/98",
+      "native_intersection": "23/49",
+      "deterministic_sets": 16,
+      "complete_alternation_checks": 65,
+      "iid_union_levels": [
+        "23/49",
+        "241/343",
+        "1979/2401",
+        "14977/16807"
+      ]
+    }
+  ],
+  "negative_controls": {
+    "raw_submodularity_gap": "-1/50",
+    "saturated_submodularity_gap": "1/25",
+    "adaptive_actual_loss": "1/17",
+    "adaptive_naive_hit": "1/85"
+  },
+  "total_deterministic_sets": 102,
+  "total_complete_alternation_checks": 477,
+  "total_iid_union_levels": 28,
+  "limits": "Finite regressions only. No proof-assistant, independent-agent, full-unit consistency or critical scaling certification.",
+  "checker_sha256": "258f1e889297eb4af251e95c56b10101c6fba97f53c201a4e3349ad9872fa792"
+}
