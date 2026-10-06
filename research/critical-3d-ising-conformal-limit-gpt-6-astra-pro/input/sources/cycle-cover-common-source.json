@@ -1,0 +1,98 @@
+{
+  "unit": "Ising 3.3.1",
+  "research_date": "2026-10-07",
+  "baseline": "e9edc94d1622c33f8b807ad1bb9c20044298184e",
+  "original_obligations": [
+    "O3"
+  ],
+  "scope": "Unchanged finite cycle laws at arbitrary finite nonnegative couplings and one common nonnegative source. No full critical-cubic comparison.",
+  "claim": [
+    "For every C_n with n>=3: delta <= Theta_aa <= min(1,4 delta), uniformly in n, couplings and source.",
+    "If delta<=1/4, Theta_aa <= (1+max tanh K_i) delta+5 delta^2.",
+    "The whole cycle product r satisfies delta >= 2 sqrt(r)/(1+r); hence r<=delta^2.",
+    "Exact cover density conversions: V=alpha v and Delta=alpha delta+6r/(1-r^2), alpha=(1-r)/(1+r).",
+    "The good parity vertex submeasure has ratio (1-r^2)^(-1) to the projected short-path cover submeasure; projected contact is controlled by the entire deck-translation sum.",
+    "The linear constant extends to source-free one-point attachments and disjoint unions of the proved cycle class and forests. The quadratic refinement is not asserted under arbitrary component dilution."
+  ],
+  "finite_assumptions": [
+    "Zero field, free finite pair-ferromagnetic Ising model",
+    "A cycle with n>=3 and arbitrary finite nonnegative edge couplings",
+    "Two independent source pairs drawn from the same nonzero nonnegative source with the original G-weighted variance normalization",
+    "Repeated marks and zero-source-correlation channels retained correctly",
+    "Only vertex component laws, not full internal current records, are identified by cover projection"
+  ],
+  "primary_source": [
+    {
+      "authors": [
+        "Michael Aizenman",
+        "Hugo Duminil-Copin"
+      ],
+      "title": "Marginal triviality of the scaling limits of critical 4D Ising and phi4 models",
+      "arxiv": "1912.07973v4",
+      "url": "https://arxiv.org/html/1912.07973v4",
+      "location": [
+        "Section 3 finite current weights and switching",
+        "Eq. (3.11) physical fourth-defect identity",
+        "Eq. (3.13) independent-augmentation upper comparator"
+      ],
+      "used": "Finite definitions, the normalized physical contact identity, and delta<=Theta only.",
+      "excluded": "No reverse all-graph comparison or four-dimensional Gaussian scaling theorem."
+    },
+    {
+      "authors": [
+        "Joel L. Lebowitz"
+      ],
+      "title": "GHS and other Inequalities",
+      "url": "https://sites.math.rutgers.edu/~lebowitz/PUBLIST/jll.pub_101.pdf",
+      "location": "Eq. (1.8), printed page 88, PDF page 2",
+      "read_method": "Parsed text and visual screenshot of the printed inequality and field hypothesis.",
+      "used": "Third-cumulant nonpositivity for pair ferromagnets in nonnegative fields. The one-spin pin and its source contraction are rederived.",
+      "excluded": "No third-cumulant sign for arbitrary signed fields and no bond-cumulant monotonicity."
+    }
+  ],
+  "prior_own_input": [
+    {
+      "path": "work/common-source-forest-comparison.md",
+      "commit": "e9edc94d1622c33f8b807ad1bb9c20044298184e",
+      "blob_sha": "7f1034b2afd02738a1ad17dc2dfb6188e376d987",
+      "location": "Sections 1-5, in particular the positive remainder and common-source bound",
+      "used": "Finite open-chain Theta_m <= (1+tau) delta_m; its complete relevant proof was read, and density passage is proved in the new note.",
+      "excluded": "No assumption of the forest covariance product on the cycle."
+    },
+    {
+      "path": "work/pinned-ghs-macroscopic-defect.md",
+      "commit": "e9edc94d1622c33f8b807ad1bb9c20044298184e",
+      "blob_sha": "1f87808f431124106d803016a70bf63693fd09af",
+      "location": "Section 1, Eqs. (3)-(6)",
+      "used": "The existing deduction delta>=V/W^2; reconstructed with its primary GHS hypotheses.",
+      "excluded": "No critical power law, macroscopic pointwise lower bound or random-domain passage is needed."
+    }
+  ],
+  "limiting_argument": "For each fixed periodic cover with r<1, take the number m of repeated periods to infinity. Analytic 2x2 transfer decomposition and a dominated nonnegative contact sum give m delta_m -> Delta and m Theta_m -> J. Uniformity across different rings comes afterwards from the explicit r-to-delta estimate, not a uniform spectral gap.",
+  "critical_passage": "None is claimed. The target critical cubic graph has interacting source-bearing cycles not covered by this finite-cycle theorem.",
+  "verification": {
+    "kind": "Written derivation and mathematical self-review with independently evaluated finite spin/current/transfer expressions. No independent-agent or formal certification.",
+    "proof": "work/cycle-cover-common-source.md",
+    "proof_blob": "25339e57b238d1e1ef2ff6493a2deababddfb26c",
+    "checker": "checks/check_cycle_cover_contact.py",
+    "checker_sha256": "aa06ad2ab6a82385b85c8a15d172e36749be77ec786a200b8679d0bd986b6d56",
+    "checker_blob": "143234e75676c67ea02f2c45f9a48cee1101845e",
+    "report": "output/cycle-cover-contact-checks.json",
+    "report_sha256": "62268cc4e35beaca6da03328c2f9e820e92ee430d429f9508f546116de1db8e1",
+    "immutable_oracle": "checks/check_source_fan_lifting.py",
+    "immutable_oracle_sha256": "e7fa77a12fdc325e2965eb54a20fea9c97ef31f737eea0c69755e2e254d3855c",
+    "immutable_oracle_blob": "4015fc967ab1422d6b0a7cb3fc8c5eb3428cb01c",
+    "coverage": {
+      "cycle_fixtures": 7,
+      "arc_projection_checks": 179,
+      "good_vertex_records": 116,
+      "physical_channels": 2421,
+      "current_class_states": 1917,
+      "one_point_attachment": 1
+    },
+    "regression": "The previous forest checker was rerun unchanged and matched its preserved output byte-for-byte.",
+    "boundary": "The code uses the proved forest-density expression for J and does not claim to enumerate an infinite line or independently certify the dominated-convergence argument."
+  },
+  "remaining_gap": "A source-preserving contact comparison for interacting source-bearing cycles, or a native-capacity-spread mechanism, is unproved. No original CFT obligation is completed.",
+  "maintenance": "Only five new Ising 3.3.1 files. Ordinary Git fails local DNS; current GitHub tools expose reads but no writes. No remote publication or full-checkout consistency check is claimed. Central generated views unchanged; no verifier weakened. A separate manifest records the actual local export and final remote read."
+}

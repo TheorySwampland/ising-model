@@ -1,0 +1,230 @@
+{
+  "unit": "Ising 3.3.1",
+  "scope": "Finite cycles, original common source; periodic proof self-review, not CFT certification",
+  "model": [
+    {
+      "name": "triangle-common",
+      "sites": 3,
+      "source": [
+        "1",
+        "1",
+        "1"
+      ],
+      "cycle_product": "27/125",
+      "variance": "147/19",
+      "defect": "6691/7203",
+      "augmented_contact": "2541883/2600283",
+      "cover_variance": "12",
+      "cover_defect_density": "47/24",
+      "deck_contact_sum_from_forest_density": "7/3",
+      "projected_cover_contact": "28698859/29296875",
+      "good_probability": "45625/59584",
+      "exact_cover_upper_bound": "41124587293/10650759168",
+      "small_defect_branch": false,
+      "arc_projection_checks": 15,
+      "good_vertex_records": 7,
+      "physical_channels": 81,
+      "current_class_states": 27,
+      "missing_pressure_correction": "91125/361",
+      "missing_cover_density_factor": "15625/14896"
+    },
+    {
+      "name": "square-inhomogeneous",
+      "sites": 4,
+      "source": [
+        "1",
+        "1/3",
+        "2",
+        "0"
+      ],
+      "cycle_product": "189/13325",
+      "variance": "2238116/304065",
+      "defect": "251281581769/313072701841",
+      "augmented_contact": "59770130089017344141/71469878442584636045",
+      "cover_variance": "559529/73890",
+      "cover_defect_density": "3558566480023391/4112523011383376",
+      "deck_contact_sum_from_forest_density": "764183743886268871/844095348086437924",
+      "projected_cover_contact": "41274273220984155031808551589/49349649942890690458126953125",
+      "good_probability": "29533276825/30245899624",
+      "exact_cover_upper_bound": "23191851478950761794731137461027/16199904814406137665732133169152",
+      "small_defect_branch": false,
+      "arc_projection_checks": 15,
+      "good_vertex_records": 12,
+      "physical_channels": 81,
+      "current_class_states": 81,
+      "missing_pressure_correction": "1168074250568771/123098891860036",
+      "missing_cover_density_factor": "177555625/177519904"
+    },
+    {
+      "name": "cycle-single-site",
+      "sites": 4,
+      "source": [
+        "0",
+        "1",
+        "0",
+        "0"
+      ],
+      "cycle_product": "81/2665",
+      "variance": "1",
+      "defect": "1",
+      "augmented_contact": "1",
+      "cover_variance": "1373/1292",
+      "cover_defect_density": "3986123/3547832",
+      "deck_contact_sum_from_forest_density": "444185803625/393347246882",
+      "projected_cover_contact": "1",
+      "good_probability": "7102225/7540516",
+      "exact_cover_upper_bound": "58673129288424081113507/30657001932809720613632",
+      "small_defect_branch": false,
+      "arc_projection_checks": 1,
+      "good_vertex_records": 7,
+      "physical_channels": 1,
+      "current_class_states": 81,
+      "missing_pressure_correction": "647595/1669264",
+      "missing_cover_density_factor": "7102225/7095664"
+    },
+    {
+      "name": "pentagon-small-defect",
+      "sites": 5,
+      "source": [
+        "1",
+        "1",
+        "1",
+        "1",
+        "1"
+      ],
+      "cycle_product": "328080401001/3364064725956160501001",
+      "variance": "841016181407020025/164888968056280801",
+      "defect": "235392621216489553440295268401601/1131693147821512984316342961201601",
+      "augmented_contact": "6401160706257970810263622786336553480017740689772053288083364963201/30768894051392742396797471420309569430838783544069909288083364963201",
+      "cover_variance": "10201/2000",
+      "cover_defect_density": "212181203/1020100000",
+      "deck_contact_sum_from_forest_density": "5201/25000",
+      "projected_cover_contact": "392073062738362009008312086644116143403408088091155243922801/1884604227481419433429961487156638383403408088091155243922801",
+      "good_probability": "11544401800949437995357343126868509177618009/11544401803178989446273704327148936838040020",
+      "exact_cover_upper_bound": "139983519194972570331686279891906215755973071021102645084043484087568108713736440350120186979633803/666366064966211514907961424767657719265239738676358610271612627640292195742575608002000000000000000",
+      "small_defect_branch": true,
+      "arc_projection_checks": 45,
+      "good_vertex_records": 21,
+      "physical_channels": 625,
+      "current_class_states": 243,
+      "missing_pressure_correction": "3311051112855048930944175425706003/108753487146660761573497058244806404000000",
+      "missing_cover_density_factor": "11316931480422497251625825483124483322002001/11316931480422497251518188733603506360200000"
+    },
+    {
+      "name": "hexagon-small-defect",
+      "sites": 6,
+      "source": [
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1"
+      ],
+      "cycle_product": "1061520150601/17616999466514910180601",
+      "variance": "54986178731573120961636/8808499733788215165601",
+      "defect": "558653679421574808260713650589909009/3103586701657850300570982304193034009",
+      "augmented_contact": "2747921795549217485122553720959011311876709414656959532588243273806814861/15254932268767301827025141850964344733894502225527563348327149523806814861",
+      "cover_variance": "7803/1250",
+      "cover_defect_density": "14045603/78030000",
+      "deck_contact_sum_from_forest_density": "1351/7500",
+      "projected_cover_contact": "37851165921968785911117192480612147279954888712549681281601/210128604594477029963827653929073778592454888712549681281601",
+      "good_probability": "322897160441238257587276688988999508888783211/322897160479395369756813667272802882738588824",
+      "exact_cover_upper_bound": "598097903837963119048839723695863607184433181653575191338800889476537295740477670596086008472387701/3258205507676762720408436505231815259310961174845234650720573294493733129559218341803218000000000000",
+      "small_defect_branch": true,
+      "arc_projection_checks": 66,
+      "good_vertex_records": 31,
+      "physical_channels": 1296,
+      "current_class_states": 729,
+      "missing_pressure_correction": "3415896099876819530949929387657550225802827/121233855562729777251730002681795956021392501562500",
+      "missing_cover_density_factor": "310358670203186629909636693612218554436721201/310358670203186629908509868582086584716060000"
+    },
+    {
+      "name": "hexagon-positive-winding",
+      "sites": 6,
+      "source": [
+        "1",
+        "0",
+        "2",
+        "1",
+        "0",
+        "1/2"
+      ],
+      "cycle_product": "191102976/244140625",
+      "variance": "35109102025/1740974404",
+      "defect": "1230568540137612329089/1232649045001859100625",
+      "augmented_contact": "322356916042540265720107972015879/322359727402885263587494690765879",
+      "cover_variance": "35109102025/212150596",
+      "cover_defect_density": "800757143769471489654693409489/65376807388993807326404430625",
+      "deck_contact_sum_from_forest_density": "45729626993566802070319819551069337/2830556867786171441756299284517225",
+      "projected_cover_contact": "1510516290092535714169460931695155400015899/1510518266037424022215418517589569091796875",
+      "good_probability": "296206324462890625/611240479729495681",
+      "exact_cover_upper_bound": "182941528284768233551192243096123442323201171369570806684361/1137577334245322799010640403728732983189097852725103559361",
+      "small_defect_branch": false,
+      "arc_projection_checks": 28,
+      "good_vertex_records": 29,
+      "physical_channels": 256,
+      "current_class_states": 729,
+      "missing_pressure_correction": "43132855382705053649070000000000000000/532884783650785053804702810734401",
+      "missing_cover_density_factor": "59604644775390625/23084297339334049"
+    },
+    {
+      "name": "broken-cycle",
+      "sites": 4,
+      "source": [
+        "1",
+        "2",
+        "1",
+        "0"
+      ],
+      "cycle_product": "0",
+      "variance": "23376/2665",
+      "defect": "4159489/5692056",
+      "augmented_contact": "3843242631389/5053282803075",
+      "cover_variance": "23376/2665",
+      "cover_defect_density": "4159489/5692056",
+      "deck_contact_sum_from_forest_density": "3843242631389/5053282803075",
+      "projected_cover_contact": "3843242631389/5053282803075",
+      "good_probability": "1",
+      "exact_cover_upper_bound": "4159489/3557535",
+      "small_defect_branch": false,
+      "arc_projection_checks": 9,
+      "good_vertex_records": 9,
+      "physical_channels": 81,
+      "current_class_states": 27,
+      "missing_pressure_correction": "0",
+      "missing_cover_density_factor": "1"
+    }
+  ],
+  "one_point_attachment": {
+    "core_sites": 3,
+    "attached_sites": 5,
+    "variance": "80/7",
+    "defect": "341/400",
+    "contact": "2760917/3062500"
+  },
+  "negative_control": {
+    "omit_deck_translate_conditional_event_mass": "589824/9765625",
+    "lift_intervals": [
+      [
+        -1,
+        0
+      ],
+      [
+        3,
+        3
+      ]
+    ],
+    "same_lift_intersection": false,
+    "projected_intersection": true,
+    "statement": "Full internal edge/current record equality is not asserted by vertex projection."
+  },
+  "totals": {
+    "arc_projection_checks": 179,
+    "good_vertex_records": 116,
+    "physical_channels": 2421,
+    "current_class_states": 1917
+  },
+  "immutable_oracle_sha256": "e7fa77a12fdc325e2965eb54a20fea9c97ef31f737eea0c69755e2e254d3855c",
+  "checker_sha256": "aa06ad2ab6a82385b85c8a15d172e36749be77ec786a200b8679d0bd986b6d56"
+}
