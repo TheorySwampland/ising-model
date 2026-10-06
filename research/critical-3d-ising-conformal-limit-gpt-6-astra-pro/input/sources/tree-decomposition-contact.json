@@ -1,0 +1,83 @@
+{
+  "unit": "Ising 3.3.1",
+  "research_date": "2026-10-07",
+  "baseline": "4060cc9aa992a3ab9456849165191a791faffa8e",
+  "original_obligations": [
+    "O3"
+  ],
+  "scope": "Any finite free zero-field pair ferromagnet with one common nonnegative source and a deterministic tree decomposition. No full critical three-dimensional comparison or scaling limit.",
+  "new_result": [
+    "For two IID subtrees of a finite tree, contact is at most 2b-b^2 where b is the largest vertex occupation probability. Weighted elimination proof and general-law sharpness are explicit.",
+    "Connected original augmented components lift to connected bag traces without changing their law. Theta <= phi(beta_T) <= phi(b_T), with the actual original max-bag hitting and source-occupation costs.",
+    "Using the scoped DSS hidden-site bound gives Theta <= phi(min(1,(tw(H)+1)*sqrt(delta))). Constants do not depend on graph size, degree, couplings or source support.",
+    "Fixed-width ladders and square-cross-section tubes, including face-sharing cubes with source everywhere, are covered. Growing width requires k_N sqrt(delta_N) -> 0.",
+    "Bounded feedback vertex number gives a log-free square-root modulus. Forest and single-cycle linear bounds remain sharper on their classes."
+  ],
+  "primary_source": [
+    {
+      "authors": [
+        "Jian Ding",
+        "Jian Song",
+        "Rongfeng Sun"
+      ],
+      "title": "A New Correlation Inequality for Ising models with external fields",
+      "arxiv": "2107.09243v3",
+      "url": "https://arxiv.org/html/2107.09243v3",
+      "location": "Finite-graph model (1.1); Corollary 1.3, Eq. (1.4)",
+      "used": "Covariance maximum at zero for arbitrary signed magnetic fields. The negative Hessian, ghost Schur complement and F_x^4 <= delta V^2 are rederived in Section 4.",
+      "excluded": "No bond-deletion order, arbitrary signed-source estimate, or proof of the external theorem is asserted."
+    },
+    {
+      "authors": [
+        "Michael Aizenman",
+        "Hugo Duminil-Copin"
+      ],
+      "title": "Marginal triviality of the scaling limits of critical 4D Ising and phi4 models",
+      "arxiv": "1912.07973v4",
+      "url": "https://arxiv.org/html/1912.07973v4",
+      "location": "Eq. (3.11), Eq. (3.13), Appendix A.2 Eq. (A.10)",
+      "used": "Finite physical fourth-defect normalization, disentangling lower comparison delta <= Theta, and source-averaged one-visit identity Q(x in K)=F_x^2/V.",
+      "excluded": "No dimension-four scaling theorem, reversed all-graph comparator or visit-chain bound is imported."
+    }
+  ],
+  "prior_own_deduction": {
+    "path": "work/field-curvature-and-pinning-budget.md",
+    "commit": "a2348651e1403e2863734533c96b49d9e2af8236",
+    "blob_sha": "1a6895ed4bce411138b7625a74f3c589c77fe08c",
+    "location": "Sections 2-4; the Hessian and ghost deduction are reconstructed in the new proof",
+    "used": "F_x^4 <= delta V^2, valid also at hidden zero-source sites. No historical review flag is treated as independent validation."
+  },
+  "concurrent_work": {
+    "path": "work/cube-star-margin-and-block-tree.md",
+    "commit": "4060cc9aa992a3ab9456849165191a791faffa8e",
+    "blob_sha": "8b061b590165fa737f4921106b734bb2ad2bfb52",
+    "scope": "Read to distinguish one-vertex articulation closure from multi-vertex interfaces. Its polynomial certificate is not an input to the new theorem and was not independently replayed here."
+  },
+  "verification": {
+    "kind": "Complete written proof, self-review and exact finite spin/current/subtree checks. Not independent-agent, external-referee or formal certification.",
+    "proof": "work/tree-decomposition-contact.md",
+    "proof_blob": "b3711fdd5b23bc7f2b0ef0d0970f8f176c43f72b",
+    "checker": "checks/check_tree_decomposition_contact.py",
+    "checker_sha256": "f410ac4d4aa2d9cf46ed6c8234f79444d2ac218be59bb03da991f92d8a2a6de9",
+    "checker_blob": "80d3f8c97d71b20ca72f4a6e6bd5778abd61f08b",
+    "report": "output/tree-decomposition-contact-checks.json",
+    "report_sha256": "5993984dfda3a901e54052ece5bde1890222c150a67114a8bf55bd4a09765c19",
+    "immutable_oracle": "checks/check_source_fan_lifting.py",
+    "immutable_oracle_sha256": "e7fa77a12fdc325e2965eb54a20fea9c97ef31f737eea0c69755e2e254d3855c",
+    "coverage": {
+      "physical_graphs": 6,
+      "original_component_records": 165,
+      "subtree_laws": 292,
+      "weighted_subtree_records": 4412,
+      "tube_decompositions": 4
+    },
+    "negative_control": [
+      "Connectedness cannot be omitted.",
+      "The two samples must be independent and identically distributed.",
+      "Edge-covering bags without running intersection are invalid."
+    ],
+    "large_tubes": "Only graph decomposition checks, not large Ising enumeration."
+  },
+  "remaining_gap": "The graph width or original weighted bag cost grows in a full isotropic critical volume. No scale-independent original critical modulus, positive fourth defect or O1-O5 completion is obtained.",
+  "maintenance": "Only five new Ising 3.3.1 paths; peer units unchanged. Full-checkout consistency and central view regeneration unrun after ordinary Git DNS failure. Publication and byte read-back are recorded separately."
+}

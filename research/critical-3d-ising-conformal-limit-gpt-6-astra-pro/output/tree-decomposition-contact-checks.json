@@ -1,0 +1,170 @@
+{
+  "unit": "Ising 3.3.1",
+  "models": [
+    {
+      "name": "isolated-source",
+      "vertices": 4,
+      "positive_edges": 0,
+      "bag_size_bound": 1,
+      "delta": "1/2",
+      "Theta": "1/2",
+      "subtree_collision": "1/2",
+      "maximum_bag_hit": "9/14",
+      "bag_source_cost": "9/14",
+      "geometric_upper": "171/196",
+      "weighted_upper": "171/196",
+      "component_records": 3,
+      "subtree_records": 3,
+      "current_class_states": 1
+    },
+    {
+      "name": "unequal-ladder",
+      "vertices": 6,
+      "positive_edges": 7,
+      "bag_size_bound": 3,
+      "delta": "27637522158930961/38286395520795409",
+      "Theta": "39663979828233275706516300121/50457530086090583023645966681",
+      "subtree_collision": "48994229535579726909469966681/50457530086090583023645966681",
+      "maximum_bag_hit": "204895439666789/224627536348709",
+      "bag_source_cost": "1877380261329387/1123137681743545",
+      "geometric_upper": "50068174446625944749991080281/50457530086090583023645966681",
+      "weighted_upper": "1",
+      "component_records": 39,
+      "subtree_records": 7,
+      "current_class_states": 2187
+    },
+    {
+      "name": "source-bearing-shared-edge-book",
+      "vertices": 6,
+      "positive_edges": 9,
+      "bag_size_bound": 3,
+      "delta": "8601056604834879449075567/15313819827781733388697442",
+      "Theta": "228415986201746631455532160813566721122709954304641/381673155115933595244531283238316134436953554304641",
+      "subtree_collision": "324645193464144688828159546666359198656428954304641/381673155115933595244531283238316134436953554304641",
+      "maximum_bag_hit": "15499911111669605314876129/19536457076858475140536129",
+      "bag_source_cost": "25893577633241788029158387/19536457076858475140536129",
+      "geometric_upper": "365379451786851050554139358503471295642517954304641/381673155115933595244531283238316134436953554304641",
+      "weighted_upper": "1",
+      "component_records": 51,
+      "subtree_records": 5,
+      "current_class_states": 19683
+    },
+    {
+      "name": "tetrahedron",
+      "vertices": 4,
+      "positive_edges": 6,
+      "bag_size_bound": 4,
+      "delta": "6076603/7628644",
+      "Theta": "438791961647291801032/518241667974853515625",
+      "subtree_collision": "1",
+      "maximum_bag_hit": "1",
+      "bag_source_cost": "78411716/36423875",
+      "geometric_upper": "1",
+      "weighted_upper": "1",
+      "component_records": 14,
+      "subtree_records": 1,
+      "current_class_states": 729
+    },
+    {
+      "name": "cycle-and-isolated-source",
+      "vertices": 6,
+      "positive_edges": 5,
+      "bag_size_bound": 3,
+      "delta": "2901702493219/9985689207675",
+      "Theta": "80346295767792983551902959/268342334160220667702334375",
+      "subtree_collision": "2028994594605389724270873089/4025135012403310015535015625",
+      "maximum_bag_hit": "10739195320819/21147983913375",
+      "bag_source_cost": "13094707432921/21147983913375",
+      "geometric_upper": "338894343635843864125277489/447237223600367779503890625",
+      "weighted_upper": "382381961529734214059844509/447237223600367779503890625",
+      "component_records": 22,
+      "subtree_records": 6,
+      "current_class_states": 243
+    },
+    {
+      "name": "hidden-center",
+      "vertices": 6,
+      "positive_edges": 5,
+      "bag_size_bound": 2,
+      "delta": "163661/361805",
+      "Theta": "30538709/61145045",
+      "subtree_collision": "278861/361805",
+      "maximum_bag_hit": "769/1345",
+      "bag_source_cost": "177986/227305",
+      "geometric_upper": "1477249/1809025",
+      "weighted_upper": "49235199264/51667563025",
+      "component_records": 36,
+      "subtree_records": 6,
+      "current_class_states": 243
+    }
+  ],
+  "geometry": {
+    "tree_laws": 292,
+    "weighted_subtree_records": 4412,
+    "sharpness_family": [
+      {
+        "leaves": 2,
+        "b": "7/10",
+        "collision": "41/50",
+        "gap": "9/100"
+      },
+      {
+        "leaves": 5,
+        "b": "13/25",
+        "collision": "89/125",
+        "gap": "36/625"
+      },
+      {
+        "leaves": 20,
+        "b": "43/100",
+        "collision": "329/500",
+        "gap": "171/10000"
+      }
+    ],
+    "negative_control": {
+      "disconnected_contact": "1",
+      "false_bound": "8/9",
+      "dependent_singleton_contact": "1",
+      "false_independent_bound": "9/25",
+      "invalid_running_intersection": "rejected"
+    }
+  },
+  "tube_decomposition": [
+    {
+      "width": 1,
+      "length": 20,
+      "vertices": 20,
+      "edges": 19,
+      "maximum_bag_size": 2,
+      "scope": "combinatorial decomposition check only; no large Ising enumeration"
+    },
+    {
+      "width": 2,
+      "length": 3,
+      "vertices": 12,
+      "edges": 20,
+      "maximum_bag_size": 8,
+      "scope": "combinatorial decomposition check only; no large Ising enumeration"
+    },
+    {
+      "width": 2,
+      "length": 20,
+      "vertices": 80,
+      "edges": 156,
+      "maximum_bag_size": 8,
+      "scope": "combinatorial decomposition check only; no large Ising enumeration"
+    },
+    {
+      "width": 3,
+      "length": 8,
+      "vertices": 72,
+      "edges": 159,
+      "maximum_bag_size": 18,
+      "scope": "combinatorial decomposition check only; no large Ising enumeration"
+    }
+  ],
+  "theorem_scope": "Original finite free ferromagnets with a common nonnegative source; a tree decomposition is an analysis of connected sets, not a change of Gibbs law.",
+  "verification": "Exact finite spin/current/subtree checks; the general theorem is the written proof. No independent-agent or formal certification.",
+  "oracle_sha256": "e7fa77a12fdc325e2965eb54a20fea9c97ef31f737eea0c69755e2e254d3855c",
+  "checker_sha256": "f410ac4d4aa2d9cf46ed6c8234f79444d2ac218be59bb03da991f92d8a2a6de9"
+}
