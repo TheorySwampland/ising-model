@@ -171,6 +171,8 @@ No convergence norm for the random conditional covariance is asserted.
 
 ## Limit order and review
 
+The subsequent [actual-observation occupation theorem](current-observation-occupation.md), with [independent review](current-observation-review.md), combines this likelihood result with random-current deletion estimates at \(p=3/2\). It also checks the auxiliary-record argument when source and observation overlap by combining repeated site observations through an orthogonal noise rotation. The resulting occupation resolvent and positive zero-slab-mass atom remain conditional on the Gaussian branch and supply no uniform microscopic screening estimate.
+
 The mesh limit in (3), (8), and (9) is taken at each fixed bounded slab patch and fixed finite strength. The result supplies the actual Gaussian-record premise for a subsequent continuum slab calculation throughout \(1/2<\Delta<1\), including \(\Delta=3/4\). It neither interchanges that limit with increasing strength nor proves that microscopic signed pinning or a full microscopic slab is exhausted by such records.
 
 For the exact critical model, the inherited [pure-power exponent obstruction](scale-conformal.md#provenance) already forces \(p\le3/2\); the same restriction is explicitly rechecked in that note's [lower-bound calculation](scale-conformal.md#what-the-native-estimate-actually-gives). Thus the new application covers the surviving endpoint \(p=3/2\) as well as the strict lower range. The general observation theorem's interval \(p<2\) does not assert that larger exponents can occur in the specified model.

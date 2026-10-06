@@ -107,6 +107,8 @@ For example, below the endpoint the numerator is at least a constant times \(N^{
 
 ## Remaining intersection problem
 
+The subsequent [conditional decoration theorem](native-decoration-capacity.md#direct-mass-quantile-at-the-original-coupling), with [independent review](native-decoration-capacity-review.md), proves the same localized vertex-mass scale directly at the original critical coupling. It uses a conditional upper hitting comparison and the augmented occupation second moment, then the same independent localization input. That proof requires no offcritical attenuation; it does not improve the mass order or supply the intersection estimate below.
+
 Let \(\theta_{N,L}\) be the analogous meeting probability under the free-box law. The imported product-law identity gives
 
 \[
