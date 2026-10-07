@@ -173,6 +173,8 @@ For each fixed \(N\), bounded tilting also proves the actual relative-entropy an
 
 The slice density is \(\mathbb E[e^{\theta\mathcal B_N}\mid\mathscr P]/\mathbb E e^{\theta\mathcal B_N}\); its bounded Taylor expansion justifies both formulas even for the full plane. The remainder depends on \(N\). Consequently (7) is a logarithmic bound on the quadratic response coefficient, not a finite-amplitude \(O(\log N)\) entropy bound and not a positive limiting overlap of two entire translated straight lines.
 
+The subsequent [finite-amplitude theorem](finite-segment-amplitude.md) gives an explicit remainder through the scale \(|\theta|\le cN^{-1/2}\), using convex-order moment bounds for the energy score. It controls both physical-slice entropy directions and affinity in that window. It does not extend the estimate to a unit-strength shift of an arbitrarily long segment.
+
 ## What complete allocation retains
 
 On a finite folded graph \(H=(W,E)\), write \(\alpha=\sigma\tau\) and retain \(s=\sigma\), so \(\tau_a=\alpha_as_a\). The full law has the exact decomposition

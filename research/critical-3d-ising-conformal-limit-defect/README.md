@@ -16,6 +16,7 @@ The current results include canonical critical signed Gibbs states, an exact vec
 * [Planar prism bound](work/planar-prism-bound.md) proves \(F(S_N)=O(N\log N)\) through a normalized comparison to the coupled positive reference.
 * [Disorder composition](work/disorder-composition.md) controls normalized finite changes in arbitrary signed backgrounds; [nonplanar loop bound](work/nonplanar-loop-bound.md) extends the geometric upper estimate to every closed lattice twist.
 * [Physical slice response](work/physical-slice-response.md) proves finite endpoint energy susceptibility and a logarithmic Fisher bound for the complete spin slice. [Collective response](work/collective-response-transfer.md) and [allocation block](work/allocation-collective-lower.md) give polynomial bulk lower bounds whose critical-normalized right sides still vanish.
+* [Growing-segment amplitude](work/finite-segment-amplitude.md) controls full-spin entropy and affinity for coupling changes of order \(N^{-1/2}\). [Packet budget](work/packet-amplification-budget.md) proves that positive refinements of the current single-hub bulk witnesses cannot make their standardized yield stay positive.
 * [Critical rate](work/critical-modulus.md), [local energy bound](work/vector-energy-bound.md), and [segment shift](work/line-shift.md) state the quantitative controls and distinguish their spectral measures.
 * Detailed derivation and computation live in `work/` and `script/`; review and communication live in `msg/`.
 

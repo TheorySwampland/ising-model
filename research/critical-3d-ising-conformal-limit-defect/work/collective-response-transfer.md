@@ -266,6 +266,8 @@ The original sparse-bond note qualifies its CJN-based Hessian proof as unresolve
 
 The unconditional advance retained here is (4), its original-law four-source contraction (11), and the actual critical source-window and selected-plane lower estimates (2)–(3). Pure-power normalization, uniqueness of a bulk scaling limit, a nonzero limiting fourth cumulant, and full conformal covariance remain open.
 
+The subsequent [packet-amplification analysis](packet-amplification-budget.md) quantifies what refinement can recover from this seed. Every positive source-packet or arbitrary-hub certificate with the original tuple mass counted once has standardized value at most \(Ca\). Optimizing dilution using only the lower response in (11) stays inside that budget even if its error is removed. A separate four-leg thermal calculation gives an exact transport-budget obstruction and identifies vertex-pivotal count as the intermediate-star amplifier. These are bounds on specified certificate methods, not upper bounds on the actual fourth deficit or thermal response.
+
 ## Verification
 
 The local FK star proof and the exact source-component derivation of (17) were reconstructed independently in [star-response-lower.md](../msg/star-response-lower.md). A separate [non-author reading of the actual manuscript](../msg/collective-response-transfer-review.md) passed the FK normalization, window contraction, critical scaling, planar selection, and distinction between a vanishing guaranteed lower bound and an upper bound on the actual witness. No mathematical correction was required. These are analytical inequalities; no numerical experiment is presented as evidence for an asymptotic conclusion.

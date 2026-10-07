@@ -256,6 +256,15 @@ For the finite segment source \(\mathcal B_N=2\beta_c\sum_{k=-N}^N\alpha_{q_k}\)
 
 The proof uses positive transfer on finite symmetric strips, then passes through finite observed spin sets before exhausting the physical plane. It requires no unproved infinite-slice Markov property. This controls the quadratic entropy and affinity response; the finite-amplitude remainder depends on \(N\). An exact entropy decomposition retains a nonnegative conditional-orientation residual, shown nonzero in a literal cube. No uniform finite-amplitude full-spin or Perron overlap is proved.
 
+The subsequent [growing-segment amplitude theorem](../work/finite-segment-amplitude.md) controls that remainder in an explicit shrinking amplitude window. Allocation association puts a centered one-row energy sum below the corresponding two-row vector sum in convex order, so the vector's all-order moment bounds transfer to the segment score. With an explicit \(L_N\asymp\sqrt N\), and \(|\theta|L_N\le1/4\), the complete physical slice laws satisfy
+
+\[
+J(P_{\theta,N},P_0)
+\le6\theta^2\mathcal I_N+15\theta^4L_N^4.
+\]
+
+Both entropy directions and affinity have explicit bounds. At \(\theta_N=t/L_N\), \(|t|\le1/4\), this gives \(\limsup J\le15t^4\) and \(\liminf\mathcal A\ge(1+4t^4)^{-1/2}>0\). For \(\theta_N=N^{-3/4}\), symmetric entropy is \(O(N^{-1})\) and total variation is \(O(N^{-1/2})\). These bounds observe the full physical plane, not an allocation projection. The window does not include a unit-strength change on an arbitrarily long segment and does not settle the entire-line overlap or second inverse-gap endpoint.
+
 ### Smooth bulk response
 
 The [deletion-response bridge](../work/smooth-bulk-response.md) now gives a lower comparison with four separately smoothed bulk legs. For nonnegative pairwise disjoint source weights, let \(M_i\) be the four linear spin sums, \(F_i(x)=\langle M_i\sigma_x\rangle\), and let \(\Delta_e^-C_{34}\) be the decrease of \(\langle M_3M_4\rangle\) under a normalized literal flip of one bulk bond \(e=uv\). Then
@@ -289,6 +298,17 @@ The complementary [allocation bridge](../work/smooth-bulk-allocation.md) folds t
 Here \(b_{\beta_c}>0\) is explicit, and \(\mathcal I\) is a sum of conditional products of two-source FK connector probabilities in complementary induced color domains. Its four external coordinates are independently smeared; the neighboring connectors are auxiliary vertices. A finite reveal argument and pivot insertion prove the estimate without assuming a fourth-cumulant lower bound. Finite-energy paths make the certificate positive but only exponentially small at macroscopic separation. A critical-scale lower estimate remains open. No comparison between the twisted allocation deficit and the ordinary-bulk deficit is assumed.
 
 For the full allocation block certificate, a [growing-block theorem](../work/allocation-collective-lower.md) retains the even conditional correction and proves \(-\kappa_4(M)\ge\sum_{z\in B}\langle M\sigma_z\rangle^4\) under explicit pivot-correlation budgets. The infrared bound permits order \(a^{-1}\) pivots in a fixed physical cube, giving \(-\kappa_4(M_a)\ge ca^{7-4\Delta}\) for a repeated smooth profile. This is a collective gain within that certificate, weaker than the preceding source-star bound; it neither lower-bounds the discarded two-neighbor subcertificate nor supplies a nonzero continuum amplitude.
+
+The [packet budget theorem](../work/packet-amplification-budget.md) now quantifies a limitation of these pointwise seeds in the actual critical model. For four fixed nonnegative disjoint smooth probes with variances \(V_{a,i}\), even the tuplewise optimal single-hub envelope
+
+\[
+\mathcal H_a^*=2\sum_{\mathbf x}\left(\prod_iw_{a,i}(x_i)\right)
+\sup_z\prod_{i=1}^4G(x_i,z)
+\]
+
+satisfies \(\mathcal H_a^*\le Ca\sqrt{\prod_i V_{a,i}}\). This controls every positive source-packet refinement and adaptive hub choice that counts each original source tuple at most once. The proved local-star response seed also lies below this envelope, even if its dilution error is removed. Thus those refinements cannot produce a surviving standardized witness. The estimate does not upper-bound the actual fourth cumulant, the actual collective response, or a new inequality for simultaneous hub occupation.
+
+The allocation investigation retains that distinction. A [dense finite-tree calibration](../work/allocation-dense-model.md) shows that collective amplification can exceed the earlier sparse budget, while another finite tree proves that its even conditional correction cannot simply be discarded. An [exact pendant-spin reduction](../work/allocation-row-budget.md) shows that a universal positive replacement using only a local squared-correlation row budget would be equivalent, up to constants, to a positive-charge inverse-bubble lower bound. Neither such a universal coefficient nor an improved critical cubic lower bound is obtained. These finite-model results identify the extra theorem required; they are not counterexamples to the bulk target.
 
 ## Excluded shortcut
 
@@ -331,9 +351,12 @@ The finite deformation formula in the bridge note does recover a true lattice \(
 | Endpoint measure and transfer fidelity interface | Independent algebra review in [endpoint report](../msg/segment-vector-bridge.md) and [coboundary report](../msg/vector-coboundary.md) |
 | Boundary-step plane response, transport, and entropy | [Independent written review](../msg/boundary-step-response.md), including the entropy and affinity addendum |
 | Endpoint energy and full physical-slice Fisher response | Independent transfer, conditional-expectation, and orientation audit in [physical-slice report](../msg/physical-slice-response.md) |
+| Controlled amplitude on a growing segment | Convex-order, exponential remainder, and two-direction entropy audit in [amplitude report](../msg/finite-segment-amplitude.md) |
 | Four-smooth-leg deletion and dilution response | Primary-source and one-bond audit in [literature report](../msg/bulk-nongaussian-literature.md); separate [window proof review](../msg/smooth-bulk-response-review.md) |
 | Four-smooth-leg allocation certificate | Independent six-partition, conditional reveal, pivot, and FK audit in [allocation bridge report](../msg/smooth-bulk-allocation.md) |
 | Source-window lower bound and growing allocation block | [Local-star review](../msg/star-response-lower.md), [window and scaling review](../msg/collective-response-transfer-review.md), and [block audit](../msg/allocation-collective-lower.md) |
+| Optimized positive packet ceiling | [Source-root budget audit](../msg/packet-star-budget.md), [hub proof review](../msg/hub-packet-review.md), and separately scoped [thermal budget](../msg/thermal-response-budget.md) |
+| Dense allocation and universal row-budget interface | [Finite-tree review](../msg/allocation-dense-model-review.md) and [pendant reduction review](../msg/allocation-row-budget.md) |
 | Transverse positivity and dipole obstruction | [Actual-state check](../msg/transverse-rp-check.md) and [comparison check](../msg/gradient-comparison-check.md) |
 
 The [exact enumeration](../script/exact_check.py) and its [result](../work/exact-check.json) check 32,768 full moment-comparison chains and 128 FK partition identities across all 32 gauge classes of the cube at four rational values of \(\tanh K\). They also check the frustrated-square formulas. Arithmetic is exact; displayed decimal temperatures are not asserted to equal \(\beta_c\). The closed-loop certificate separately verifies its integer polynomial identities and rational sign bounds. These computations verify finite algebra, not the continuum or thermodynamic theorem. Already passed checks were not rerun without a new concern.
@@ -348,6 +371,6 @@ The growing partition-ratio loss has been bypassed for the actual straight vecto
 
 The planar free energy is now controlled between a perimeter lower bound and a perimeter-times-logarithm upper bound; arbitrary closed loops have an upper bound of order length times its squared logarithm. Exact composition makes these bounds usable for finite changes in arbitrary critical signed backgrounds. The planar prism estimate and translated allocation transport both encounter a one-dimensional restriction of the bulk propagator. Proving summability of that restriction, or improving the geometric comparison without it, is a concrete common frontier; its finiteness is not inferred from the current infrared bound. The necessity of the extra logarithm in the nonplanar construction is also not established.
 
-The four-smooth-leg bridges now supply actual normalized comparisons and polynomial collective lower bounds. What remains missing is a lower bound that stays positive at the critical normalization; the available explicit lower bounds vanish. The original moment convergence, full law, and conformal requirements remain additional obligations. The local classification now rules out every fixed finite-range ordinary random-field interpretation of the displacement probe, so future shape matching must specify the permitted renormalized object rather than silently using that interpretation. The energy/vector comparison and the logarithmic physical-slice Fisher bound provide a concrete endpoint route while retaining the finite-amplitude and orientation gaps.
+The four-smooth-leg bridges now supply actual normalized comparisons and polynomial collective lower bounds. What remains missing is a lower bound that stays positive at the critical normalization. The positive-packet ceiling proves that refinements of the existing single-hub or local-star response seeds cannot supply it, even with zero dilution error. A stronger actual response estimate or a genuinely collective current comparison is required. The original moment convergence, full law, and conformal requirements remain additional obligations. The local classification rules out every fixed finite-range ordinary random-field interpretation of the displacement probe, so future shape matching must specify the permitted renormalized object. The physical-slice response is now controlled through amplitudes of order \(N^{-1/2}\), while unit-strength shifts, orientation transport over the entire line, and the second inverse-gap endpoint remain open.
 
 Neighboring units were consulted read-only. The source-star lower estimate was adopted with explicit credit and an independent current derivation; other deletion-clock and sparse-bond interfaces were audited within their stated scope rather than imported as non-Gaussianity results. External inputs are identified in the individual notes. The [coordination record](../msg/research-direction.md) preserves assignments, decisions, and the next research step. The active research goal remains open.
