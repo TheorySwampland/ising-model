@@ -1,12 +1,12 @@
 # Artifact catalogue
 
-Generated from the actual unit tree: 683 files. Inclusion indicates availability, not proof certification.
+Generated from the actual unit tree: 692 files. Inclusion indicates availability, not proof certification.
 
 [Research entry](ENTRY.md) | [Current status](output/status.md) | [Research registry](input/research-plan.json)
 
 Pending bundle members are described in the [recovery guide](input/recovery/README.md); they are not installed proof bodies.
 
-## Derivation and working note (159)
+## Derivation and working note (162)
 
 * [work/adaptive-overlap-defect-certificates.md](work/adaptive-overlap-defect-certificates.md)
 * [work/all-strength-gaussian-posterior.md](work/all-strength-gaussian-posterior.md)
@@ -14,6 +14,7 @@ Pending bundle members are described in the [recovery guide](input/recovery/READ
 * [work/annealed-deletion-response-operator.md](work/annealed-deletion-response-operator.md)
 * [work/articulation-current-transfer.md](work/articulation-current-transfer.md)
 * [work/augmentation-relay-log-modulus.md](work/augmentation-relay-log-modulus.md)
+* [work/augmented-iic-infinite-overlap.md](work/augmented-iic-infinite-overlap.md)
 * [work/axial-cone-tangent-rotation.md](work/axial-cone-tangent-rotation.md)
 * [work/bag-tree-replica-quotient.md](work/bag-tree-replica-quotient.md)
 * [work/batch-7-readout-audit.md](work/batch-7-readout-audit.md)
@@ -113,6 +114,7 @@ Pending bundle members are described in the [recovery guide](input/recovery/READ
 * [work/parity-core-source-comparison.md](work/parity-core-source-comparison.md)
 * [work/partition-dilation-balanced-squares.md](work/partition-dilation-balanced-squares.md)
 * [work/partition-ratio-second-moment.md](work/partition-ratio-second-moment.md)
+* [work/physical-iic-deficit-interface.md](work/physical-iic-deficit-interface.md)
 * [work/pinned-ghs-macroscopic-defect.md](work/pinned-ghs-macroscopic-defect.md)
 * [work/polynomial-cumulant-hierarchy.md](work/polynomial-cumulant-hierarchy.md)
 * [work/quadratic-overlap-information.md](work/quadratic-overlap-information.md)
@@ -123,6 +125,7 @@ Pending bundle members are described in the [recovery guide](input/recovery/READ
 * [work/replica-deletion-iteration.md](work/replica-deletion-iteration.md)
 * [work/replica-zero-constraint.md](work/replica-zero-constraint.md)
 * [work/restricted-component-boundary-sources.md](work/restricted-component-boundary-sources.md)
+* [work/retained-cover-fusion-obstruction.md](work/retained-cover-fusion-obstruction.md)
 * [work/rooted-parity-corridors.md](work/rooted-parity-corridors.md)
 * [work/scalar-lee-yang-posterior-calibration.md](work/scalar-lee-yang-posterior-calibration.md)
 * [work/schur-pinning-capacity.md](work/schur-pinning-capacity.md)
@@ -339,11 +342,12 @@ Pending bundle members are described in the [recovery guide](input/recovery/READ
 * [input/recovery/payload-17.b64](input/recovery/payload-17.b64)
 * [input/recovery/unavailable-rooted-contact.json](input/recovery/unavailable-rooted-contact.json)
 
-## Proof review (78)
+## Proof review (81)
 
 * [work/review-annealed-charge-trace.md](work/review-annealed-charge-trace.md)
 * [work/review-annealed-deletion-response.md](work/review-annealed-deletion-response.md)
 * [work/review-augmentation-relay-log-modulus.md](work/review-augmentation-relay-log-modulus.md)
+* [work/review-augmented-iic-infinite-overlap.md](work/review-augmented-iic-infinite-overlap.md)
 * [work/review-bag-tree-overlap.md](work/review-bag-tree-overlap.md)
 * [work/review-binary-channel-bracketing.md](work/review-binary-channel-bracketing.md)
 * [work/review-binary-ising-source.md](work/review-binary-ising-source.md)
@@ -390,11 +394,13 @@ Pending bundle members are described in the [recovery guide](input/recovery/READ
 * [work/review-parity-core-min-cuts.md](work/review-parity-core-min-cuts.md)
 * [work/review-partition-dilation.md](work/review-partition-dilation.md)
 * [work/review-partition-ratio-second-moment.md](work/review-partition-ratio-second-moment.md)
+* [work/review-physical-iic-deficit-interface.md](work/review-physical-iic-deficit-interface.md)
 * [work/review-polynomial-cumulant-hierarchy.md](work/review-polynomial-cumulant-hierarchy.md)
 * [work/review-quadratic-overlap-information.md](work/review-quadratic-overlap-information.md)
 * [work/review-random-deletion-stability.md](work/review-random-deletion-stability.md)
 * [work/review-replica-deletion-iteration.md](work/review-replica-deletion-iteration.md)
 * [work/review-replica-zero-constraint.md](work/review-replica-zero-constraint.md)
+* [work/review-retained-cover-fusion-obstruction.md](work/review-retained-cover-fusion-obstruction.md)
 * [work/review-screened-deletion-response.md](work/review-screened-deletion-response.md)
 * [work/review-selected-bubble-scales.md](work/review-selected-bubble-scales.md)
 * [work/review-separator-contact-signature.md](work/review-separator-contact-signature.md)
@@ -601,7 +607,7 @@ Pending bundle members are described in the [recovery guide](input/recovery/READ
 * [output/wire-transport-invariance-checks.json](output/wire-transport-invariance-checks.json)
 * [output/wired-source-bracket-checks.json](output/wired-source-bracket-checks.json)
 
-## Source record (112)
+## Source record (115)
 
 * [input/sources/adaptive-overlap-defect-certificates.json](input/sources/adaptive-overlap-defect-certificates.json)
 * [input/sources/all-strength-gaussian-posterior.json](input/sources/all-strength-gaussian-posterior.json)
@@ -609,6 +615,7 @@ Pending bundle members are described in the [recovery guide](input/recovery/READ
 * [input/sources/annealed-deletion-response.json](input/sources/annealed-deletion-response.json)
 * [input/sources/articulation-current-transfer.json](input/sources/articulation-current-transfer.json)
 * [input/sources/augmentation-relay-log-modulus.json](input/sources/augmentation-relay-log-modulus.json)
+* [input/sources/augmented-iic-infinite-overlap.json](input/sources/augmented-iic-infinite-overlap.json)
 * [input/sources/axial-cone-tangent-rotation.json](input/sources/axial-cone-tangent-rotation.json)
 * [input/sources/binary-channel-order.json](input/sources/binary-channel-order.json)
 * [input/sources/boundary-local-witness.json](input/sources/boundary-local-witness.json)
@@ -674,6 +681,7 @@ Pending bundle members are described in the [recovery guide](input/recovery/READ
 * [input/sources/parallel-augmentation-modulus.json](input/sources/parallel-augmentation-modulus.json)
 * [input/sources/parity-core-min-cuts.json](input/sources/parity-core-min-cuts.json)
 * [input/sources/partition-ratio-second-moment.json](input/sources/partition-ratio-second-moment.json)
+* [input/sources/physical-iic-deficit-interface.json](input/sources/physical-iic-deficit-interface.json)
 * [input/sources/pinned-ghs-macroscopic-defect.json](input/sources/pinned-ghs-macroscopic-defect.json)
 * [input/sources/positive-kernel-contraction.json](input/sources/positive-kernel-contraction.json)
 * [input/sources/quintic-rooted-spatial-control.json](input/sources/quintic-rooted-spatial-control.json)
@@ -682,6 +690,7 @@ Pending bundle members are described in the [recovery guide](input/recovery/READ
 * [input/sources/replica-deletion-iteration.json](input/sources/replica-deletion-iteration.json)
 * [input/sources/replica-zero-constraint.json](input/sources/replica-zero-constraint.json)
 * [input/sources/restricted-component-boundary-sources.json](input/sources/restricted-component-boundary-sources.json)
+* [input/sources/retained-cover-fusion-obstruction.json](input/sources/retained-cover-fusion-obstruction.json)
 * [input/sources/rooted-parity-corridors.json](input/sources/rooted-parity-corridors.json)
 * [input/sources/scalar-lee-yang-posterior-calibration.json](input/sources/scalar-lee-yang-posterior-calibration.json)
 * [input/sources/schur-pinning-capacity.json](input/sources/schur-pinning-capacity.json)

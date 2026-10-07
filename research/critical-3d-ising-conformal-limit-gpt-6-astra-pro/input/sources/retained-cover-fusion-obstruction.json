@@ -1,0 +1,64 @@
+{
+  "unit": "Ising 3.3.1",
+  "date": "2026-10-07",
+  "research_checkpoint": "89dfea4590614f873591fe4e6b86fdb3be9fc2f5",
+  "obligations": [
+    "O3"
+  ],
+  "scope": "Exact finite Ising refutation of the ratio-retaining local cover sufficient condition. This is not a refutation of the full source-averaged A_w<=2delta_w challenger or of the critical model target.",
+  "result": [
+    "Three-vertex path with central source one, leaf sources zero, tanh K=1/2, U=H: Lambda_H(H)=49/144 exceeds 2B4(H)=2/9 by 17/144.",
+    "The actual two-vacuum component on this tree includes each leaf independently with probability q=tanh^2 K=1/4. Two-component union coverage divided by one-component full coverage is (2-q)^2=49/16>2.",
+    "All ambient partition factors are present. For every root-containing connected S, B2(S)=B4(S)=(sinh^2 K)^(|S|-1); W(H)=16/9.",
+    "The exact full source average remains A_w=delta_w=1. Local cover excesses can be compensated by contributions from other union sets, so the global factor-two bound is not disproved.",
+    "A strictly positive local gap persists after sufficiently small positive leaf-source perturbations by continuity of finite source polynomials. This is an existence statement, not an enumerated critical-lattice family.",
+    "For m independent copies with unit central sources, A=delta=1/m while the selected union retains the same local gap. For fixed m>=3, weak positive connections and positive leaf-source perturbations preserve local failure and delta<1/2. Small global defect alone cannot repair the termwise bound."
+  ],
+  "hypotheses": [
+    "Finite free tree at the explicitly stated finite ferromagnetic coupling; source marks remain after repeated-boundary cancellation.",
+    "The local activity and ambient partition-ratio definitions are exactly those in native-fusion-obstruction.md."
+  ],
+  "primary": [],
+  "internal_inputs": [
+    {
+      "path": "work/native-fusion-obstruction.md",
+      "commit": "030e67a8e1ca0061371c8052e3cebebd818759fa",
+      "git_blob": "8f0bc64c468602890108eb3fdd737efedeb43df5",
+      "used": "Sections 1-3, actual Q law and B2/B4/W/Lambda identities. The new finite tree calculation tests the previously still-open local sufficient bound; the original two counterexamples remain valid.",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/030e67a8e1ca0061371c8052e3cebebd818759fa/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/native-fusion-obstruction.md"
+    },
+    {
+      "path": "work/source-averaged-current-transfer.md",
+      "commit": "030e67a8e1ca0061371c8052e3cebebd818759fa",
+      "git_blob": "edbc0fe9b40466c788cbda2c66021c358ae8aa7a",
+      "used": "The inherited exact correction identity (8)-(10) and forest comparison (18), kept distinct from the refuted local sufficient condition.",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/030e67a8e1ca0061371c8052e3cebebd818759fa/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/source-averaged-current-transfer.md"
+    }
+  ],
+  "later_source_verification": "The two internally pinned own-unit inputs have identical blobs at 030e67a8 and the author read checkpoint 89dfea45; the latter was read through the connector before drafting.",
+  "verification": {
+    "kind": "Complete written proof, separate analytical review and root reconstruction; no formal certification or inference from simulation.",
+    "proof": "work/retained-cover-fusion-obstruction.md",
+    "independent_review": "work/review-retained-cover-fusion-obstruction.md",
+    "scope": "Full RC1-RC15, independent exact tree-current reconstruction and written review of the local fractions, union-set compensation, global A=delta=1, positive source continuity and the m-copy small-defect extension. No new enumerator or critical extrapolation.",
+    "tests": "No new finite checker is needed for these explicit derivations. Earlier mathematical reports retain their original scope.",
+    "files": {
+      "work/retained-cover-fusion-obstruction.md": {
+        "bytes": 13899,
+        "git_blob": "8d7c0c6b41ec8d0a08c1d3b97da634e4a5380f78",
+        "sha256": "9e09ec048b41a8a9466c6df17d7775a6868c6ac9bb520c777df6d59f503b1cc9"
+      },
+      "work/review-retained-cover-fusion-obstruction.md": {
+        "bytes": 12650,
+        "git_blob": "f7d4c485896d07baca0f765ebca48355004e25b8",
+        "sha256": "8d534ea7eb180cb0c671492180de65cb76e9dfcbae012c8ccf2b7ed3ab0d65dd"
+      }
+    }
+  },
+  "remaining": "The global averaged A_w<=2delta_w remains open. Any proof using activity exchange must permit redistribution among different union sets or use a different argument.",
+  "exclusions": [
+    "A counterexample to global A_w<=2delta_w",
+    "A critical nearest-neighbor full-lattice counterexample",
+    "A disproof of the original conformal-limit conjecture"
+  ]
+}

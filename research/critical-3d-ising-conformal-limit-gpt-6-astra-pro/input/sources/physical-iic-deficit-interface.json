@@ -1,0 +1,130 @@
+{
+  "unit": "Ising 3.3.1",
+  "date": "2026-10-07",
+  "research_checkpoint": "030e67a8e1ca0061371c8052e3cebebd818759fa",
+  "obligations": [
+    "O3"
+  ],
+  "scope": "An exact finite original-source physical-current/deletion interface, followed by a one-sided critical local-IIC passage under an explicit partner-escape hypothesis. It reconstructs inherited identities and specifies the still-open growing-source gain.",
+  "result": [
+    "With F_x=sum_aw_aG(x,a), pi_w^x(a)=w_aG(x,a)/F_x and nu_w(x)=w_xF_x/V, R_w(x,y)=-kappa4(M,M,sigma_x,sigma_y)/(2F_xF_y) is the two-original-current root-connection probability averaged over independent partners pi_w^x and pi_w^y.",
+    "eta_w(x,y)=Cov(M^2,sigma_x sigma_y)/(F_xF_y)=2(1-R_w(x,y)). Repeated marks give R(x,x)=1 and eta(x,x)=0.",
+    "Exactly 1-R_w(x,y)=E_(Q_w^x)[F_y^(Gamma minus K)/F_y^Gamma], using the complete sourced-plus-vacuum component and zero-extended surviving original source potential.",
+    "R_w(x,y)>=G(x,y)max(F_y/F_x,F_x/F_y)>=G(x,y), a finite bound which is not a common-scale positive fusion gain.",
+    "The original average closes without normalization changes: delta_w=sum_xy nu_w(x)nu_w(y)R_w(x,y)=E_(Q_w)[1-V(Gamma minus K)/V(Gamma)].",
+    "For every fixed N define R_N^* by the free-volume spin-moment limit; it need not be identified with nonlocal infinite-current connectivity. Under partner escape, q_original-IIC(x,y)<=liminf_N R_N^*(x,y), with roots fixed.",
+    "A smooth compact positive plateau ensures partner escape by actual susceptibility divergence. A uniform R_N^*>=c for all supported pairs at distance <=epsilon N would give delta_N>=c/m_(R,epsilon)>0 by a finite partition of the source cube. That premise remains unproved."
+  ],
+  "hypotheses": [
+    "Finite free zero-field ferromagnetic graphs, nonzero nonnegative source and unchanged surviving weights/couplings; omit roots and endpoint channels with zero normalizer.",
+    "Repeated source occurrences remain marks after parity cancellation; a deleted diagonal contributes zero to the surviving source potential.",
+    "Critical specialization first fixes a finite compact source and a local observation window, then exhausts free boxes, then increases the source scale under explicit partner escape, and finally increases the observation window.",
+    "PI26 is a sufficient unproved growing-source hypothesis, not an inference from the fixed-root IIC limit."
+  ],
+  "primary": [
+    {
+      "authors": "Michael Aizenman; Hugo Duminil-Copin",
+      "identifier": "arXiv:1912.07973v4",
+      "url": "https://arxiv.org/html/1912.07973v4",
+      "locations": [
+        "(3.6)-(3.11)",
+        "Lemma A.1(A.1)-(A.3)",
+        "Corollary A.2(A.4), (A.7)",
+        "Proposition A.3(A.10)"
+      ],
+      "used": "Finite four-point switching, complete-component factorization, sourced-plus-vacuum visit formula and the probability direction of augmentation. Reconstructed with the exact source weights; no new priority claim."
+    },
+    {
+      "authors": "Romain Panis",
+      "identifier": "arXiv:2406.15243v1",
+      "url": "https://arxiv.org/html/2406.15243v1",
+      "locations": [
+        "Theorem 3.1(3.1)",
+        "Theorems 1.3-1.4"
+      ],
+      "used": "Local original-current IIC convergence only. The d>4 positive avoidance theorem is a countercheck to unrestricted nonlocal-event passage, not an input to a d=3 avoidance assertion."
+    },
+    {
+      "authors": "Hugo Duminil-Copin; Romain Panis",
+      "identifier": "arXiv:2404.05700v2",
+      "url": "https://arxiv.org/html/2404.05700v2",
+      "locations": [
+        "Theorem 1.8"
+      ],
+      "used": "Actual bubble and thus susceptibility divergence establish partner escape for the explicitly stated compact plateau source."
+    }
+  ],
+  "internal_inputs": [
+    {
+      "path": "work/source-averaged-current-transfer.md",
+      "commit": "030e67a8e1ca0061371c8052e3cebebd818759fa",
+      "git_blob": "edbc0fe9b40466c788cbda2c66021c358ae8aa7a",
+      "used": "Sections 1-2, inherited full-current endpoint weights and fourth-defect/deletion normalization. PI16-PI17 recover them exactly.",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/030e67a8e1ca0061371c8052e3cebebd818759fa/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/source-averaged-current-transfer.md"
+    },
+    {
+      "path": "work/deletion-variance-clock.md",
+      "commit": "030e67a8e1ca0061371c8052e3cebebd818759fa",
+      "git_blob": "b9e66583e6289859428f7bdceb3f924339802ef0",
+      "used": "The actual complete-lifetime law and EJ_0=delta normalization. No critical jump probability is imported.",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/030e67a8e1ca0061371c8052e3cebebd818759fa/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/deletion-variance-clock.md"
+    },
+    {
+      "path": "../critical-3d-ising-conformal-limit-2/msg/native-pairing.md",
+      "commit": "030e67a8e1ca0061371c8052e3cebebd818759fa",
+      "git_blob": "9686faa3fef15cace6315cd5a62e7932700eb72d",
+      "used": "Finite (7)-(8), including repeated marks, source-pair weights and individual odd-component event: (2/3)delta<=theta_odd,int<=delta. Its separate infinite-current passage is unnecessary here.",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/030e67a8e1ca0061371c8052e3cebebd818759fa/research/critical-3d-ising-conformal-limit-2/msg/native-pairing.md"
+    },
+    {
+      "path": "../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/single-current-occupancy.md",
+      "commit": "030e67a8e1ca0061371c8052e3cebebd818759fa",
+      "git_blob": "a7a78599ff9c6c0a09e032e6a7ca56a605fe14b9",
+      "used": "Sections 6.1-6.3 finite-tree augmentation obstruction, used only to distinguish the original and augmented laws.",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/030e67a8e1ca0061371c8052e3cebebd818759fa/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/single-current-occupancy.md"
+    },
+    {
+      "path": "../critical-3d-ising-conformal-limit/work/iic-end-dichotomy.md",
+      "commit": "030e67a8e1ca0061371c8052e3cebebd818759fa",
+      "git_blob": "bb9ca02faf8babc324f5ff417f4cf4e2437d9f71",
+      "used": "Sections (4)-(8) checked for scope: a total-number-of-ends alternative under its explicit two-sided power-law premise. Neither one-endedness nor root-connection probability one is adopted.",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/030e67a8e1ca0061371c8052e3cebebd818759fa/research/critical-3d-ising-conformal-limit/work/iic-end-dichotomy.md"
+    },
+    {
+      "path": "../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/deletion-transfer.md",
+      "commit": "030e67a8e1ca0061371c8052e3cebebd818759fa",
+      "git_blob": "b66744db36854cf9c1e79ea23b843d9969c9b0c5",
+      "used": "Sections 5-6, the same eta_N and sufficient averaged heat/fractional response criteria. Its source-scale regularity or positive gap remains a hypothesis.",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/030e67a8e1ca0061371c8052e3cebebd818759fa/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/deletion-transfer.md"
+    }
+  ],
+  "verification": {
+    "kind": "Complete written proof, separate analytical review and root reconstruction; no formal certification or inference from simulation.",
+    "proof": "work/physical-iic-deficit-interface.md",
+    "independent_review": "work/review-physical-iic-deficit-interface.md",
+    "scope": "Full PI1-PI27: root/partner probabilities, repeated-label/deleted-diagonal conventions, exact partition cancellation, source-averaged recovery, outer-volume-first local liminf and the growing-source partition criterion.",
+    "tests": "No new finite checker is needed for these explicit derivations. Earlier mathematical reports retain their original scope.",
+    "files": {
+      "work/physical-iic-deficit-interface.md": {
+        "bytes": 22382,
+        "git_blob": "4d2714ab3fabe34025249f972edcc2debc9e6768",
+        "sha256": "d425ff3172e94bb45d92f7eaaccb317e4985c7e0c56860e63061055665b5e62d"
+      },
+      "work/review-physical-iic-deficit-interface.md": {
+        "bytes": 16901,
+        "git_blob": "fb0bfb917421d819ea59c1779f940586387eacc1",
+        "sha256": "b4c82bc205810ac3dcd0ab38093a2ee18dc58e092ac634ca26ef2fecd3c731e7"
+      }
+    }
+  },
+  "attribution": "Finite switching, source-averaged deletion and peer odd-pairing are inherited and reconstructed, not newly claimed. The note organizes their exact common-source interface and the conservative IIC comparison with explicit quantifiers.",
+  "remaining": "Prove liminf_N sum_xy nu_N(x)nu_N(y)R_N^*(x,y)>0, or a positive macroscopic original-variance jump probability. Fixed roots and added-vacuum overlap do not establish either.",
+  "exclusions": [
+    "An unproved reverse of local-to-global liminf",
+    "Infinite random-deleted-domain disintegration",
+    "Probability-one original two-IIC connection",
+    "Uniform growing-source fusion",
+    "Positive original fourth-defect amplitude",
+    "Completed fixed-power field or conformal limit"
+  ]
+}
