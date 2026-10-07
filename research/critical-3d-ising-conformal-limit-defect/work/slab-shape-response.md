@@ -622,6 +622,8 @@ D\ge\exp[(4\beta+\epsilon)L]
 
 makes the complete-slab total variation \(O(L e^{-\epsilon L})\), affinity deficit \(O(L^2e^{-2\epsilon L})\), and both entropies together \(O(L^2e^{-\epsilon L})\), uniformly in the slab thickness. These are literal unit-strength finite rung flips. Their distance from the observation region grows rapidly; this does not address unit-strength segments touching the observed slab or the entire translated straight line.
 
+The subsequent [unit-strength localization theorem](unit-shift-localization.md) improves (50)–(51) to total variation \(O(L/D)\), affinity deficit \(O(L^2/D^2)\), and symmetric entropy \(O(L^3/D^2)\), using the normalized signed energy product comparison along the admissible coupling path. The [larger-amplitude midpoint theorem](finite-amplitude-slab-response.md) separately enlarges the one-sided softening window for a segment crossing the observed slab. The signed-amplitude determinant estimates above retain their stated scope.
+
 ## Scope and review
 
 The boundary theorem (11)–(16) covers two finite nonnegative profiles with independent signs of their amplitudes. The uniform-segment theorem uses a common amplitude to control the central-to-outside connected partition ratios. No claim of association for an arbitrarily signed linear combination, or for mixed vector components, is made.
