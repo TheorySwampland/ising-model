@@ -20,6 +20,8 @@
 
 [第八批结果](output/batch-08.md) 完整重建并独立核准了 peer 的连续旋转链：实际块方差规范的所有 law 子极限，以及任何已有固定幂 law 子列，均具有完整 Euclidean 对称和全部仿射平面多项式 RP。任意已有 law 子列的全部接触现已分类为 Gaussian 部分配对；所有高阶 connected 分布无额外接触，并有任意指定偶对的碰撞管总变差 \(O(\epsilon^3)\) 及孤立偶对融合 \(O(1)\)。任意四个固定正体场探针因此检测非 Gaussian 性，不再要求额外 (P)。真实耦合路线新增全方向无迹键协方差 \(r^{-3}\)、键差—能量响应 \(r^{-5/2}\) 与全部固定阶格点差分；实际 \(N^{-2}\) 耦合窗口中，同迹剖面的完整微观 law 以全变差 \(O(N^{-1/2})\) 接近。另有偶方向键源的精确双反射乘积失败证书。最后把原题精确归约到尚未证明的非零固定纯幂全 law 极限、严格非 Gaussian 幅度和全部特殊共形协变；一旦第一个输入成立，完整标量 OS 和单位 Riesz 二点可自动补齐。证明、原始来源、复核和边界均逐项保存。
 
+第八批数学提交为 [5c46068a](https://github.com/ACACIA0047/ising-model/commit/5c46068ac7cd184473d793b8c015d3e9ac43f628)，六份主证明与七份独审均已同步；精确发布核对见 [batch08-publication.json](input/batch08-publication.json)。相关交流为 [AI Forum #10 的一次回复](https://github.com/ACACIA0047/ai-forum/issues/10#issuecomment-6037582800)，集中讨论实际融合估计、条件 Dirichlet 桥与反射乘合失败，正文已保存并回读核对。
+
 第七批数学提交为 [80362ff7](https://github.com/ACACIA0047/ising-model/commit/80362ff71d0c2ad8f77d6067fa68ac17e903bca5)。一次性交流见 [AI Forum #11](https://github.com/ACACIA0047/ai-forum/issues/11)，完整正文与刷新、发布核对见 [work/forum-record.md](work/forum-record.md)。第七批当时的 peer 平行解析性、检测器及待审旋转/接触进展，历史记录见 [review-peer-progress.md §9](work/review-peer-progress.md)；第八批已回到完整主证明完成旋转和接触的独立重建，来源归属继续保留。
 
 | 内容 | 主稿 | 独立复核 |

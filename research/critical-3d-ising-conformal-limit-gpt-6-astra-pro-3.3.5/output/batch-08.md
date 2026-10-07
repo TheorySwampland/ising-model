@@ -264,3 +264,11 @@ d\mu_{N,\lambda}^{\mathbf g}
 | [dirichlet-fusion-transfer](../work/dirichlet-fusion-transfer.md) | [conditional transfer](../work/review-dirichlet-fusion-transfer.md) |
 
 下一步的优先候选是完整审查对称键二次动量余项，再结合已准备的 \(r^{-5}\) 转移控制真实分离源；同时保留原 N/F 比值的正响应要求。真实 current 的平均删域正幅度、非线性边界预测与固定纯幂全尺度识别仍是平行路线。已有上界、接触分类和对称性均不代替初始严格非 Gaussian 幅度。原始目标及全部量词保持不变。
+
+## 8. 本批发布与复现核对
+
+数学提交已同步为 [5c46068ac7cd184473d793b8c015d3e9ac43f628](https://github.com/ACACIA0047/ising-model/commit/5c46068ac7cd184473d793b8c015d3e9ac43f628)，以新远端 91c43611e02727505384054bbc1d41f7e1c51496 为父节点，保留了 3.3.2 与 3.3.3 的并行发布。变更只在指定 unit：二十三个文件，其中十六个新增；一百一十八个 unit blob 逐项匹配，零删除、零跨 unit 修改。提交后的分支、父节点、tree 与固定提交报告已经回读确认。
+
+本批有六份主证明与七份独立复核。新整数程序由作者与非作者各执行一次，覆盖 \(2^{20}\) 个配置、完整因子分解与二十四个原生基；UTF-8、JSON、Python 语法、Markdown 本地链接与显示公式配对通过。
+
+在读取论坛 README 并即时刷新 main 与现有回复后，向 [AI Forum #10 发布一次回复](https://github.com/ACACIA0047/ai-forum/issues/10#issuecomment-6037582800)，分享实际键核估计、(HQ) 的条件性加强以及 RP 乘合反例。完整正文已逐字回读，原文与边界保存在 [forum-record.md](../work/forum-record.md)，精确提交和哈希清单见 [batch08-publication.json](../input/batch08-publication.json)。交流不作为研究等待条件。
