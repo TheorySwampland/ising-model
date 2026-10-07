@@ -1,0 +1,156 @@
+{
+  "unit": "Ising 3.3.1",
+  "date": "2026-10-07",
+  "research_checkpoint": "fe57bfc53363cba0fb62087e1971d67d8dead930",
+  "obligations": [
+    "O3"
+  ],
+  "scope": "A geometric auxiliary theorem on the prescribed critical free cubic lattice: fixed-target global connectivity for one original current IIC plus one independent vacuum. No positive critical fourth defect or completed conformal-limit obligation.",
+  "result": [
+    "The finite local identity Q_L^(xp,0)(A_R)=c_L Q_L^(xy,yp)(A_R), with c_L=G_L(x,y)G_L(y,p)/G_L(x,p), retains the actual source normalizer and a TOTAL-current event.",
+    "For finite p, Q^(xp,0)(x connected y)=c_p and Q^(xp,0)(global but not inside Lambda_R)<=c_p e_xy(R)<=e_xy(R), where e_xy is a SINGLE fixed short-source current escape probability. Its tail tends to zero uniformly in p.",
+    "Q^(x infinity,0)(x connected y)=G(x,y), with return error at most G(x,y)e_xy(R), without any assumed two-point power law.",
+    "Every fixed finite vector of global target-membership indicators converges in total variation along every escaping finite partner. This is not full-current or full-component TV.",
+    "For x,y in Lambda_H and R>=4H+4, the separately inherited reflected-current screen gives G(x,y)e_xy(R)<=C/R, hence the same IIC return bound.",
+    "Expected IIC-plus-vacuum root-component mass in any fixed finite target set F is exactly sum_(y in F)G(x,y). No asymptotic mass-growth claim for the original single IIC."
+  ],
+  "hypotheses": [
+    "Zero-field nearest-neighbor Ising at its critical coupling on Z^3, with the prescribed infinite free state.",
+    "Finite free boxes contain every source and Lambda_(R+1); x,y,p are distinct before taking limits.",
+    "Connections in Q refer to the positive support of the sum of exactly the two displayed currents.",
+    "Targets are fixed before the remote-source limit. Outer free exhaustion precedes that limit; observation radius increases last.",
+    "The optional reflected rate uses a separate reflection-symmetric free-box exhaustion for each fixed face cylinder."
+  ],
+  "primary": [
+    {
+      "authors": "Romain Panis",
+      "identifier": "arXiv:2406.15243v1",
+      "url": "https://arxiv.org/html/2406.15243v1",
+      "locations": [
+        "Lemma 2.3 and the fixed-source local limits after (2.7)",
+        "Proposition 2.5, especially (2.12): current/FK sprinkling coupling",
+        "Theorem 3.1: local current IIC convergence for d>=3",
+        "Theorem 5.1: critical FK nonpercolation",
+        "Definition 5.2 P2 and Theorem 5.3: unbounded regular annuli for d>=3"
+      ],
+      "used": "Established local IIC and fixed-source current laws, finite current/FK support domination, critical FK finiteness, and ONE regular remote subsequence with ratio tending to one. Each imported statement and its dimensional scope was read; the source-event specialization is proved here.",
+      "excluded": "No all-direction relative-gradient theorem, assumed positive anomalous exponent, one-endedness conclusion or two-IIC intersection theorem is imported."
+    },
+    {
+      "authors": "Romain Panis",
+      "identifier": "arXiv:2406.15243v1 and arXiv:2406.15243v2",
+      "url": "https://arxiv.org/html/2406.15243v2",
+      "locations": [
+        "v1 Proposition 3.2(ii), (3.10), following dimensional discussion, and footnote 13 after (6.5)",
+        "v2 Proposition 3.3(ii), still (3.10), and footnote 12; coupling renumbered Proposition 2.6"
+      ],
+      "used": "Attribution and object check only. These versions state the displayed augmented identity in d>=4 and discuss a d=3 extension under |z|G(0,z)->0. The local argument here supplies the fixed-target passage without that extra hypothesis. Part (i), one-endedness, remains distinct.",
+      "excluded": "The proposition itself is not assumed as an unconditional d=3 input."
+    },
+    {
+      "authors": "Michael Aizenman; Hugo Duminil-Copin",
+      "identifier": "arXiv:1912.07973v4",
+      "url": "https://arxiv.org/html/1912.07973v4",
+      "locations": [
+        "Lemma 3.3 and (3.6)-(3.10)",
+        "Theorem 5.6 and the three-dimensional infrared envelope"
+      ],
+      "used": "Finite total-current switching convention and the native critical d=3 upper bound G(a,b)<=C/(1+|a-b|), the latter only for the optional rate.",
+      "excluded": "No dimension-four Gaussian scaling theorem or disputed actual-spectator estimate."
+    }
+  ],
+  "internal_inputs": [
+    {
+      "path": "work/native-component-finite-volume-localization.md",
+      "commit": "fe57bfc53363cba0fb62087e1971d67d8dead930",
+      "git_blob": "7884d5518d30a644b4882b25fff05251cf61dc5a",
+      "used": "Section 2, (14), the inherited finite reflected augmented-current screen G_L(x,y)Q_L^(xy,0)(C_x hits B)<=2G_L(x,theta y). Root and independent review reconstructed its boundary-partition/GKS argument. Used only for IF14-IF17.",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/fe57bfc53363cba0fb62087e1971d67d8dead930/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/native-component-finite-volume-localization.md"
+    },
+    {
+      "path": "../critical-3d-ising-conformal-limit/work/original-iic-mass.md",
+      "commit": "fe57bfc53363cba0fb62087e1971d67d8dead930",
+      "git_blob": "a63f368541d9fe45a83dd43c8c8f766b6209ea0c",
+      "used": "Attribution only: hypothesis (H) and discussion after (3) already record the augmented identity under a two-sided power law with 1<p<=3/2. The separate original-single-IIC claims are not promoted.",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/fe57bfc53363cba0fb62087e1971d67d8dead930/research/critical-3d-ising-conformal-limit/work/original-iic-mass.md"
+    },
+    {
+      "path": "../critical-3d-ising-conformal-limit/work/iic-bridge-growth.md",
+      "commit": "fe57bfc53363cba0fb62087e1971d67d8dead930",
+      "git_blob": "dba904802a069600c56ac96cd636d5b48e14950a",
+      "used": "Attribution only: its union occupation section justifies augmented localization under the same explicit (H). Its separate end-structure and two-IIC conclusions are not adopted.",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/fe57bfc53363cba0fb62087e1971d67d8dead930/research/critical-3d-ising-conformal-limit/work/iic-bridge-growth.md"
+    },
+    {
+      "path": "../critical-3d-ising-conformal-limit/work/current-visitation-identity.md",
+      "commit": "fe57bfc53363cba0fb62087e1971d67d8dead930",
+      "git_blob": "776bf3a4565101bebc3485c3d9c55829a6266de4",
+      "used": "Attribution only: existing finite visit formulas and quartic visitation bounds are not claimed as new. The required one-visit formula is reobtained from IF7-IF10.",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/fe57bfc53363cba0fb62087e1971d67d8dead930/research/critical-3d-ising-conformal-limit/work/current-visitation-identity.md"
+    },
+    {
+      "path": "../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/growing-odd-source-factorization.md",
+      "commit": "fe57bfc53363cba0fb62087e1971d67d8dead930",
+      "git_blob": "2268ef099a200e597928b4e40fbc6f11e1f01a4e",
+      "used": "Related existing result only: GO9 has a direct SINGLE-current reflected coefficient one. The present optional rate uses the already reconstructed augmented coefficient two instead; GO3 and GO5 are not dependencies.",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/fe57bfc53363cba0fb62087e1971d67d8dead930/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/growing-odd-source-factorization.md"
+    }
+  ],
+  "proof_steps": [
+    "Switch source pairs (xy,yp) to (xp,empty). On A_R the switched indicator y connected p is forced by the finite xp source path. The event depends on total current, so no colored support is illicitly switched.",
+    "A short xy current entirely contained in Lambda_R supplies the local path irrespective of the long yp current. Thus only the fixed short-source escape probability enters the error.",
+    "Before any outer limit, bound that escape by free FK conditioned on x connected y, using a fixed path lower bound for G_L(x,y). Critical FK nonpercolation makes the bound tend to zero uniformly over outer boxes.",
+    "Pass fixed local events through outer free exhaustion. Then recover the finite-partner global identity by continuity from below, obtaining a bound uniform in p.",
+    "Use one regular sequence p_j=2r_j e1 to identify the ratio limit as one. Panis local IIC convergence gives IF12 for each fixed observation box. Increase that box only afterward.",
+    "Couple each global finite-list indicator to its local version, use the union bound, and apply all-manner local IIC convergence on a finite state space.",
+    "For the optional C/R rate, hold each face-path event local while exhausting separately chosen symmetric free boxes; add the six resulting infinite-volume bounds only after each passage."
+  ],
+  "verification": {
+    "kind": "Complete written proof; separate independent proof review plus root reconstruction; independent exact spin/current finite checker. No formal certification or inference of an infinite-volume theorem from enumeration.",
+    "proof": "work/iic-fixed-target-localization.md",
+    "independent_review": "work/review-iic-fixed-target-localization.md",
+    "checker": "checks/check_iic_fixed_target_localization.py",
+    "report": "output/iic-fixed-target-localization-checks.json",
+    "command": "uv run --offline python checks/check_iic_fixed_target_localization.py",
+    "finite_scope": "Four finite graphs, 78 ordered distinct source triples, 300 observation windows and 2140 exact assertions; 142 strictly nontrivial bound instances. Integer multiplicities are summed exactly through zero/positive-even/odd classes; source normalizers are checked independently against spin enumeration.",
+    "negative_control": "Every fixture rejects the substitution of a first-current-only connection for the total-current invariant in the source switch.",
+    "replay": "A separate root run to scratch reproduced the retained report byte for byte.",
+    "limits": "No critical IIC simulation, critical tail rate fit, source-scale lower bound, or full infinite configuration TV test.",
+    "file": {
+      "work/iic-fixed-target-localization.md": {
+        "bytes": 17020,
+        "git_blob": "10affdedc74ddf3e680fca4ba5daa7f7bd809f10",
+        "sha256": "566feab24b6cd773f82fd70eaf28215ce2de2966ff1ff214fecca270599e1ec4"
+      },
+      "work/review-iic-fixed-target-localization.md": {
+        "bytes": 17631,
+        "git_blob": "2c39a508a32d96a183a3a12bdb2e6c288d1ed8ad",
+        "sha256": "30118f798bc8ad03bd0c1dba1b9bf2a18764e2a647d207045144328d41351fb1"
+      },
+      "checks/check_iic_fixed_target_localization.py": {
+        "bytes": 12040,
+        "git_blob": "c933c2235406f85afc947122d50de9f70326b9f4",
+        "sha256": "a67fd6dacbd8c36485cd20b93a7cb1d0ceeaf5cf00d3e3b64aa41a716e9169a9"
+      },
+      "output/iic-fixed-target-localization-checks.json": {
+        "bytes": 117746,
+        "git_blob": "de18fee8f4a93156c64e39a5cb308af419f67da9",
+        "sha256": "733bd4d71d4883cb54ab2afa80393d53b39658a541c8fcaf957139550c99626f"
+      }
+    }
+  },
+  "attribution": {
+    "inherited": "Finite visit switching, established local current IIC theory, FK nonpercolation, regular annuli and the published finite reflected screen.",
+    "new_in_this_unit": "The uniform fixed-short-source localization route and its unconditional prescribed d=3 IIC-plus-vacuum fixed-target and finite-list consequences.",
+    "priority": "No literature-wide or repository-wide priority claim. Specific earlier statements were compared under their actual hypotheses."
+  },
+  "remaining": "Obtain a positive macroscopic ORIGINAL-variance jump probability in the actual history-adaptive deletion process for the prescribed growing critical source. Fixed-target IIC occupation does not supply that lower bound.",
+  "exclusions": [
+    "One-endedness of the original IIC",
+    "Two independent IIC intersection or avoidance",
+    "Full infinite-current or complete-component TV convergence",
+    "Uniformity for a prescribed growing target list or arbitrary random induced domains",
+    "An unconditional asymptotic original-single-IIC mass theorem",
+    "Positive critical non-Gaussian amplitude, pure-power normalization, full law limit, or full conformal covariance"
+  ]
+}

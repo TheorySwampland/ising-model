@@ -28,11 +28,11 @@ Current obligations, source qualifications, claim dependencies and route decisio
 
 **Active:** Whole-lifetime critical original-variance jump probability / non-Gaussian defect
 
-**Next:** Use the actual sourced-plus-vacuum deletion history at unchanged critical coupling to prove a positive limsup, then if possible liminf, for a jump >=epsilon times the ORIGINAL source variance somewhere before extinction. The new theorem gives delta >=(27/200)epsilon^4 p^2 with no deletion-count loss. Keep fixed finite source, outer free exhaustion, then source-scale limits in that order.
+**Next:** Use the actual sourced-plus-vacuum deletion history at unchanged critical coupling to prove a positive limsup, then if possible liminf, for a jump >=epsilon times the ORIGINAL source variance somewhere before extinction. The new theorem gives delta >=(27/200)epsilon^4 p^2 with no deletion-count loss. Keep fixed finite source, outer free exhaustion, then source-scale limits in that order. The new one-IIC-plus-vacuum fixed-target localization is available as a geometric input; a prescribed growing-source or random-remainder transfer still requires a new estimate.
 
 **Challenger:** Same-positive-source independent augmented/augmented meeting A_w versus physical delta_w, retaining ambient partition ratios. The peer native-odd/augmented bound concerns another law. Pointwise hitting/loss and the stripped intrinsic cover-fusion shortcuts have exact Ising counterexamples; the retained local interface and A_w<=2delta_w remain open.
 
-**Parked:** Further clock constants, raw count horizons, local tree/cube decoration and extra small-graph tests without a native critical lower estimate. Ordered large-window capture may provide geometric input, but fixed-dilation full-sequence boundary-ratio smallness is disproved and not retried. O1/O2/O4/O5 retain their separate missing conclusions.
+**Parked:** Further clock constants, raw count horizons, local tree/cube decoration and extra small-graph tests without a native critical lower estimate. Ordered large-window capture may provide geometric input, but fixed-dilation full-sequence boundary-ratio smallness is disproved and not retried. O1/O2/O4/O5 retain their separate missing conclusions. Further fixed-target IIC variants are parked unless they supply a growing-source geometric interface for this lower estimate.
 
 ## Current proof map
 
@@ -47,6 +47,12 @@ Adopts the peer annealed supermartingale and proves a new complete-lifetime squa
 Actual Ising one-edge and four-vertex-path counterexamples reject only the stated conditional and stripped-intrinsic shortcuts. The same-source A<=2delta conjecture and retained-ratio local interface remain open.
 
 [Proof](../work/native-fusion-obstruction.md) | [Source record](../input/sources/native-fusion-obstruction.json). published written derivation; exact finite source/current calculations and proof inspection, not a critical-lattice counterexample
+
+### Fixed-target IIC-plus-vacuum localization
+
+Actual critical cubic free-state fixed-target identity and finite-list convergence with no assumed power law. The optional reflected C/R bound is inherited and localized. No history-adaptive growing-source lower amplitude or original CFT completion.
+
+[Proof](../work/iic-fixed-target-localization.md) | [Source record](../input/sources/iic-fixed-target-localization.json). published written derivation; independently reviewed fixed-target theorem, with explicit primary and repository inputs
 
 ### Published magnetic-resolvent persistence
 

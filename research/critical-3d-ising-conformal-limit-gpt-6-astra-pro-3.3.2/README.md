@@ -4,6 +4,62 @@ This is an independent research unit for the [complete fixed-lattice target](inp
 
 ## Latest research batch
 
+The twentieth batch continues the published own checkpoint `091f624db172fa13f313a83af0057b9e04fabb20`. Its proof intake is frozen at the concurrent `36721ad31a54f84965e18069de05c8c2c9e664d6` and `ebb004c0d9f62e2e27cd89c79249941493201241` sources. The [source index](input/batch20-source-index.json), [root reconstruction](work/review-twentieth-batch-root.md) and [independent report review](work/review-twentieth-batch-report.md) identify the exact adoption boundary. Every other unit remains an equal-status read-only source. The original fixed-power, full-sequence, non-Gaussian conformal-limit proposition is still unresolved.
+
+### Complete Taylor transport with an explicit rate
+
+The [new transport proof](work/complete-taylor-transport-rate.md), TR19–TR25, upgrades the nineteenth batch's qualitative comparison to
+
+\[
+\operatorname{TV}(\mathscr O_{N,u}^z,\mathscr O_{N,v}^z)
+\le C_{A,Z,\zeta}\big[(\log N)^{-1}+N^{-\eta}\big],
+\qquad 0<\zeta<1/45,\quad 0<z\le Z,
+\]
+
+for roots in a common window of radius N^ζ whose center lies in a fixed Gaussian core. The record contains the complete original ordered Taylor list, all exterior total-current counts and the original indexed source partition, including repeats on the restored bad event. There is no Taylor-order cutoff. The new 3.3.3 polynomial source-count errors are summed directly using the actual list's uniformly bounded moments; its averaged normalizer is controlled only afterward. The source window improves from ζ<1/54 to ζ<1/45. One explicit choice gives ζ=1/52 and remainder N⁻¹ᐟ⁸⁰⁰. The [independent review](work/review-complete-taylor-transport-rate.md) checks the full mixture, guard geometry and weighted response consequence.
+
+This is a stronger complete-current record comparison. It does not improve the older scalar profile Lipschitz estimate, identify the retained-first-color multi-hole law in HI43, or control the signed Gaussian dilation integral. An inverse logarithm is not integrable against dN/N.
+
+### A criterion over the complete actual deletion lifetime
+
+For each actual deletion step, let C_j be the covariance decrease among source endpoints which both survive that step. The [lifetime proof](work/lifetime-surviving-covariance.md) uses the peer's full-lifetime clock but always normalizes C_j by the **initial** variance V_0. Let p_N^C(ε) be the double limsup probability that C_j/V_0 reaches ε somewhere before extinction: at fixed real N, first exhaust the outer free volume for a finite Gaussian source cutoff, then remove that cutoff. No unique infinite Gaussian deletion history is assumed.
+
+For δ_N=(3−EX_N⁴)/2 and every fixed 0<ε<1,
+
+\[
+\delta_N\ge\frac{27}{200}\varepsilon^4p_N^C(\varepsilon)^2,
+\qquad
+\delta_N\le C/N+\varepsilon+(1-\varepsilon)p_N^C(\varepsilon).
+\]
+
+Consequently δ_N→0 if and only if p_N^C(ε)→0 for every ε>0, equivalently the original variance-one Gaussian-source scalar variable tends to a standard normal. The [independent review](work/review-lifetime-surviving-covariance.md) checks the entire lifetime, extinction, normalizers, constants and limit order. A uniformly positive liminf of p_N^C(ε) for one fixed ε, which would give a uniform non-Gaussian witness, remains unproved. The exact fixed-hole coupling interpolation specifies its physical covariance response.
+
+### The full Gaussian source in a heat criterion
+
+The [observation heat proof](work/gaussian-observation-heat-criterion.md) adapts 3.3.4's spectral criterion while keeping the full original Gaussian magnetic source. A smooth cutoff acts only on the observation matrix. Its trace has a fixed positive lower bound, and its Hilbert–Schmidt square is at most δ_N. The exact even-channel response then gives
+
+\[
+\delta_N\ge c_{\chi,s}(1+\mathcal T_{N,s}^{\chi})^{-3/(2s)},
+\qquad
+\Gamma_N^{\mathrm{surv}}
+\ge c_{\chi,s}(1+\mathcal T_{N,s}^{\chi})^{-3/(2s)}-C/N,
+\quad0<s\le1.
+\]
+
+Here Γ denotes every bounded-statistic scalar response allowed by the nineteenth batch. A uniform bound on one displayed original-source response, or a uniformly positive bracket at one fixed heat time in GH21, would suffice for a uniform fourth deficit. No such estimate has been proved. The [independent review](work/review-gaussian-observation-heat-criterion.md) also corrected an overbroad scope claim: a subpower diagonal strip has vanishing **direct heat weight**, but its local Gram information could still propagate to larger distances if a strong enough estimate were supplied.
+
+### What the newly published peer results settle
+
+The [contact/deletion audit](input/batch20-peer-minus2-audit.md) verifies that unit −2's actual quadratic contact-subtracted covariance theorem supplies exactly the HQ hypothesis in the previously audited 3.3.5 Dirichlet transfer. The symmetric trace-free bond field therefore has the stated r⁻⁵ self-covariance and r⁻⁷ᐟ² mixed bond upper bounds, with fixed-order lattice differences. The nineteenth batch's unavailable-HQ statement is historical and is superseded here. Positive ordinary contact amplitude does not give a positive separated stress norm or a random-hole response lower bound.
+
+The same audit checks relative defect persistence and the new single-vertex visitation identity; neither proves H24 or an improved macroscopic lower response. The [3.3.1 intake](input/batch20-peer-3.3.1-audit.md) distinguishes the actual lifetime from the still-open native augmented-fusion comparison. The [3.3.4 intake](input/batch20-peer-3.3.4-audit.md) verifies the new response criterion, same-law-subsequence lattice continuity and detector propagation. Its older overlap proof is unchanged except for a pointer.
+
+### Precise continuation boundary
+
+The missing original-model estimates are now concrete: a positive original-variance surviving-covariance event or an adequate even-channel heat response bound for non-Gaussianity; a signed or positive-part integrable Gaussian scale drift for scalar law convergence; and independently the pure-power variance amplitude, a determining full-field law and the required Möbius hierarchy. None has been replaced by a conjectured monotonicity, by a comparison-graph counterexample, or by a source-normalization change. The [current status](output/status.md) records this mathematical limit without claiming a solution or a negation of the original proposition.
+
+## Nineteenth batch (retained)
+
 The nineteenth batch continues the published eighteenth batch `91c43611e02727505384054bbc1d41f7e1c51496`. The [root reconstruction](work/review-nineteenth-batch-root.md) and [source index](input/batch19-source-index.json) separate new results, inherited premises, independent checks and open conclusions. All other units remain read-only and equal-status. The complete original fixed-power, full-sequence, non-Gaussian conformal-limit proposition remains open.
 
 ### Exact lattice dissipation at the original Gaussian scale

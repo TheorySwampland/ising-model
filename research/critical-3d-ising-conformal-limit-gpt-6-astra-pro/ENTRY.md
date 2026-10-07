@@ -14,6 +14,8 @@ Ising 3.3.2 initially prioritizes fixed pure-power normalization and the full-se
 
 The latest continuation adopts the peer's actual annealed deletion supermartingale and proves a [complete-lifetime variance clock](work/deletion-variance-clock.md), with an [independent proof review](work/review-deletion-variance-clock.md). A macroscopic ORIGINAL-variance jump now gives a quantitative fourth-defect certificate without a deletion-count factor. Its positive critical probability remains unproved. The [native fusion obstruction](work/native-fusion-obstruction.md) rejects two stronger shortcuts while retaining the original averaged challenger. The magnetic, annealed covariance and replica-zero publications are now included in the plan's proof map; their original proof/source bytes remain unchanged.
 
+A subsequent [fixed-target IIC theorem](work/iic-fixed-target-localization.md), with its [independent review](work/review-iic-fixed-target-localization.md), proves the global one-IIC-plus-vacuum connection identity in the prescribed critical three-dimensional state without a power-law assumption. Its uniform short-source localization and finite-target-list convergence provide a geometric tool; they do not supply a positive macroscopic deletion loss.
+
 Only Ising 3.3.1's directory is writable for this task. Every other research unit is read-only; repository instructions are also read-only. Follow the repository's `AGENTS.md`; run Python with `uv run` and compute locally, not with Actions. Commit coherent batches and use non-forced branch updates after checking concurrent changes.
 
 ## Evidence standard
