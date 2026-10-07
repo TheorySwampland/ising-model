@@ -1,0 +1,661 @@
+{
+  "baseline": "874d79e46dae54191e2227a9a500a8901da04b24",
+  "checker_sha256": "f962e49425c694646d850845a0b0633cc47db8ab94facae756a41b8581f4e56e",
+  "dependency_sha256": {
+    "current": "b5a6410041d5229b25a50eff1a87e9673f855a732871e58c455963b5e0362bcc",
+    "replica": "06573c7289da801781303aeacc376d2a4041e2d2ba57f1e66765a98e781098ac"
+  },
+  "heavy_source_calibration": [
+    {
+      "delta": "1/6",
+      "heavy_deletion_probability": "1/3",
+      "k": 2,
+      "remaining_D_ratio": "1/3",
+      "spins": 9,
+      "squared_probability_over_delta": "2/3"
+    },
+    {
+      "delta": "1/12",
+      "heavy_deletion_probability": "1/4",
+      "k": 3,
+      "remaining_D_ratio": "1/4",
+      "spins": 28,
+      "squared_probability_over_delta": "3/4"
+    },
+    {
+      "delta": "1/30",
+      "heavy_deletion_probability": "1/6",
+      "k": 5,
+      "remaining_D_ratio": "1/6",
+      "spins": 126,
+      "squared_probability_over_delta": "5/6"
+    },
+    {
+      "delta": "1/110",
+      "heavy_deletion_probability": "1/11",
+      "k": 10,
+      "remaining_D_ratio": "1/11",
+      "spins": 1001,
+      "squared_probability_over_delta": "10/11"
+    },
+    {
+      "delta": "1/930",
+      "heavy_deletion_probability": "1/31",
+      "k": 30,
+      "remaining_D_ratio": "1/31",
+      "spins": 27001,
+      "squared_probability_over_delta": "30/31"
+    },
+    {
+      "delta": "1/10100",
+      "heavy_deletion_probability": "1/101",
+      "k": 100,
+      "remaining_D_ratio": "1/101",
+      "spins": 1000001,
+      "squared_probability_over_delta": "100/101"
+    }
+  ],
+  "models": [
+    {
+      "annealed": [
+        {
+          "ED_over_D": "0",
+          "Jensen_parameter": "6/5",
+          "current_records": 1,
+          "eighth_identity": true
+        }
+      ],
+      "counts": {
+        "current_record_persistence": 1,
+        "deterministic_vertex_weakenings": 2,
+        "induced_spin_parity_moment_equalities": 10,
+        "magnetic_order_checks": 8,
+        "one_step_destruction_bounds": 3,
+        "sequential_ever_hit_bounds": 6,
+        "sixth_eighth_and_annealed_checks": 1,
+        "source_weakenings": 2
+      },
+      "delta": "1",
+      "iteration": [
+        {
+          "ever_hit_half_squared": "0",
+          "mean_loss": "0",
+          "step": 0
+        },
+        {
+          "ever_hit_half_squared": "1",
+          "mean_loss": "1",
+          "step": 1
+        },
+        {
+          "ever_hit_half_squared": "1",
+          "mean_loss": "1",
+          "step": 2
+        }
+      ],
+      "name": "single",
+      "nontrivial_examples": [],
+      "vertices": 1
+    },
+    {
+      "annealed": [
+        {
+          "ED_over_D": "7/18",
+          "Jensen_parameter": "11/15",
+          "current_records": 3,
+          "eighth_identity": true
+        }
+      ],
+      "counts": {
+        "current_record_persistence": 24,
+        "deterministic_vertex_weakenings": 16,
+        "induced_spin_parity_moment_equalities": 80,
+        "magnetic_order_checks": 36,
+        "one_step_destruction_bounds": 42,
+        "sequential_ever_hit_bounds": 12,
+        "sixth_eighth_and_annealed_checks": 14,
+        "source_weakenings": 2
+      },
+      "delta": "1/2",
+      "iteration": [
+        {
+          "ever_hit_half_squared": "0",
+          "mean_loss": "0",
+          "step": 0
+        },
+        {
+          "ever_hit_half_squared": "2/3",
+          "mean_loss": "1/2",
+          "step": 1
+        },
+        {
+          "ever_hit_half_squared": "14/15",
+          "mean_loss": "4/5",
+          "step": 2
+        },
+        {
+          "ever_hit_half_squared": "1",
+          "mean_loss": "1",
+          "step": 3
+        },
+        {
+          "ever_hit_half_squared": "1",
+          "mean_loss": "1",
+          "step": 4
+        },
+        {
+          "ever_hit_half_squared": "1",
+          "mean_loss": "1",
+          "step": 5
+        }
+      ],
+      "name": "independent-unequal",
+      "nontrivial_examples": [
+        {
+          "D_ratio": "8/9",
+          "V_loss": "2",
+          "remaining": 2,
+          "z": "22/45"
+        },
+        {
+          "D_ratio": "17/18",
+          "V_loss": "1",
+          "remaining": 3,
+          "z": "11/45"
+        }
+      ],
+      "vertices": 4
+    },
+    {
+      "annealed": [
+        {
+          "ED_over_D": "5/112",
+          "Jensen_parameter": "123/112",
+          "current_records": 3,
+          "eighth_identity": true
+        }
+      ],
+      "counts": {
+        "current_record_persistence": 5,
+        "deterministic_vertex_weakenings": 4,
+        "edge_weakenings": 2,
+        "induced_spin_parity_moment_equalities": 20,
+        "magnetic_order_checks": 12,
+        "one_step_destruction_bounds": 9,
+        "sequential_ever_hit_bounds": 8,
+        "sixth_eighth_and_annealed_checks": 3,
+        "source_weakenings": 2
+      },
+      "delta": "7/8",
+      "iteration": [
+        {
+          "ever_hit_half_squared": "0",
+          "mean_loss": "0",
+          "step": 0
+        },
+        {
+          "ever_hit_half_squared": "1",
+          "mean_loss": "7/8",
+          "step": 1
+        },
+        {
+          "ever_hit_half_squared": "1",
+          "mean_loss": "1",
+          "step": 2
+        },
+        {
+          "ever_hit_half_squared": "1",
+          "mean_loss": "1",
+          "step": 3
+        }
+      ],
+      "name": "edge",
+      "nontrivial_examples": [
+        {
+          "D_ratio": "25/224",
+          "V_loss": "11/5",
+          "remaining": 1,
+          "z": "1353/1568"
+        },
+        {
+          "D_ratio": "25/224",
+          "V_loss": "11/5",
+          "remaining": 2,
+          "z": "1353/1568"
+        }
+      ],
+      "vertices": 2
+    },
+    {
+      "annealed": [
+        {
+          "ED_over_D": "354575/4228246",
+          "Jensen_parameter": "70059117/65537813",
+          "current_records": 9,
+          "eighth_identity": true
+        }
+      ],
+      "counts": {
+        "current_record_persistence": 41,
+        "deterministic_vertex_weakenings": 16,
+        "edge_weakenings": 6,
+        "induced_spin_parity_moment_equalities": 80,
+        "magnetic_order_checks": 36,
+        "one_step_destruction_bounds": 42,
+        "sequential_ever_hit_bounds": 12,
+        "sixth_eighth_and_annealed_checks": 14,
+        "source_weakenings": 2
+      },
+      "delta": "192193/232562",
+      "iteration": [
+        {
+          "ever_hit_half_squared": "0",
+          "mean_loss": "0",
+          "step": 0
+        },
+        {
+          "ever_hit_half_squared": "38809/44330",
+          "mean_loss": "192193/232562",
+          "step": 1
+        },
+        {
+          "ever_hit_half_squared": "1",
+          "mean_loss": "359909197/367099117",
+          "step": 2
+        },
+        {
+          "ever_hit_half_squared": "1",
+          "mean_loss": "1",
+          "step": 3
+        },
+        {
+          "ever_hit_half_squared": "1",
+          "mean_loss": "1",
+          "step": 4
+        },
+        {
+          "ever_hit_half_squared": "1",
+          "mean_loss": "1",
+          "step": 5
+        }
+      ],
+      "name": "unequal-path",
+      "nontrivial_examples": [
+        {
+          "D_ratio": "33800/192193",
+          "V_loss": "422/65",
+          "remaining": 4,
+          "z": "29564947374/36938149249"
+        },
+        {
+          "D_ratio": "71825/384386",
+          "V_loss": "357/65",
+          "remaining": 5,
+          "z": "25011104769/36938149249"
+        }
+      ],
+      "vertices": 4
+    },
+    {
+      "annealed": [
+        {
+          "ED_over_D": "19672695/590850544",
+          "Jensen_parameter": "3311105469/2954252720",
+          "current_records": 12,
+          "eighth_identity": true
+        }
+      ],
+      "counts": {
+        "current_record_persistence": 49,
+        "deterministic_vertex_weakenings": 16,
+        "edge_weakenings": 8,
+        "induced_spin_parity_moment_equalities": 80,
+        "magnetic_order_checks": 36,
+        "one_step_destruction_bounds": 42,
+        "sequential_ever_hit_bounds": 12,
+        "sixth_eighth_and_annealed_checks": 14,
+        "source_weakenings": 2
+      },
+      "delta": "625901/696200",
+      "iteration": [
+        {
+          "ever_hit_half_squared": "0",
+          "mean_loss": "0",
+          "step": 0
+        },
+        {
+          "ever_hit_half_squared": "20849/21299",
+          "mean_loss": "625901/696200",
+          "step": 1
+        },
+        {
+          "ever_hit_half_squared": "1",
+          "mean_loss": "49348181/49586845",
+          "step": 2
+        },
+        {
+          "ever_hit_half_squared": "1",
+          "mean_loss": "1",
+          "step": 3
+        },
+        {
+          "ever_hit_half_squared": "1",
+          "mean_loss": "1",
+          "step": 4
+        },
+        {
+          "ever_hit_half_squared": "1",
+          "mean_loss": "1",
+          "step": 5
+        }
+      ],
+      "name": "hidden-square",
+      "nontrivial_examples": [
+        {
+          "D_ratio": "130321/1251802",
+          "V_loss": "3276/361",
+          "remaining": 4,
+          "z": "2711795379111/3134016494408"
+        },
+        {
+          "D_ratio": "2215457/20028832",
+          "V_loss": "2915/361",
+          "remaining": 5,
+          "z": "9651872442135/12536065977632"
+        }
+      ],
+      "vertices": 4
+    },
+    {
+      "annealed": [
+        {
+          "ED_over_D": "4962011360/51435304137",
+          "Jensen_parameter": "2482082438/2449300197",
+          "current_records": 20,
+          "eighth_identity": true
+        }
+      ],
+      "counts": {
+        "current_record_persistence": 135,
+        "deterministic_vertex_weakenings": 32,
+        "edge_weakenings": 10,
+        "induced_spin_parity_moment_equalities": 160,
+        "magnetic_order_checks": 68,
+        "one_step_destruction_bounds": 90,
+        "sequential_ever_hit_bounds": 14,
+        "sixth_eighth_and_annealed_checks": 30,
+        "source_weakenings": 2
+      },
+      "delta": "6099289/7901721",
+      "iteration": [
+        {
+          "ever_hit_half_squared": "0",
+          "mean_loss": "0",
+          "step": 0
+        },
+        {
+          "ever_hit_half_squared": "734777/919197",
+          "mean_loss": "6099289/7901721",
+          "step": 1
+        },
+        {
+          "ever_hit_half_squared": "201854537/203142537",
+          "mean_loss": "1198582315884101/1252411439530365",
+          "step": 2
+        },
+        {
+          "ever_hit_half_squared": "1",
+          "mean_loss": "3240396933046469/3256269742778949",
+          "step": 3
+        },
+        {
+          "ever_hit_half_squared": "1",
+          "mean_loss": "1",
+          "step": 4
+        },
+        {
+          "ever_hit_half_squared": "1",
+          "mean_loss": "1",
+          "step": 5
+        },
+        {
+          "ever_hit_half_squared": "1",
+          "mean_loss": "1",
+          "step": 6
+        }
+      ],
+      "name": "five-cycle",
+      "nontrivial_examples": [
+        {
+          "D_ratio": "986123/18297867",
+          "V_loss": "6144/545",
+          "remaining": 11,
+          "z": "5083304833024/5314475186503"
+        },
+        {
+          "D_ratio": "274249123/3092339523",
+          "V_loss": "14928/1417",
+          "remaining": 15,
+          "z": "61754211057440/69088177424539"
+        }
+      ],
+      "vertices": 5
+    },
+    {
+      "annealed": [
+        {
+          "ED_over_D": "143121/21985600",
+          "Jensen_parameter": "5203707/4397120",
+          "current_records": 15,
+          "eighth_identity": true
+        }
+      ],
+      "counts": {
+        "current_record_persistence": 65,
+        "deterministic_vertex_weakenings": 16,
+        "edge_weakenings": 12,
+        "induced_spin_parity_moment_equalities": 80,
+        "magnetic_order_checks": 36,
+        "one_step_destruction_bounds": 45,
+        "sequential_ever_hit_bounds": 12,
+        "sixth_eighth_and_annealed_checks": 15,
+        "source_weakenings": 2
+      },
+      "delta": "5285/5408",
+      "iteration": [
+        {
+          "ever_hit_half_squared": "0",
+          "mean_loss": "0",
+          "step": 0
+        },
+        {
+          "ever_hit_half_squared": "1",
+          "mean_loss": "5285/5408",
+          "step": 1
+        },
+        {
+          "ever_hit_half_squared": "1",
+          "mean_loss": "3307763/3312400",
+          "step": 2
+        },
+        {
+          "ever_hit_half_squared": "1",
+          "mean_loss": "331221/331240",
+          "step": 3
+        },
+        {
+          "ever_hit_half_squared": "1",
+          "mean_loss": "1",
+          "step": 4
+        },
+        {
+          "ever_hit_half_squared": "1",
+          "mean_loss": "1",
+          "step": 5
+        }
+      ],
+      "name": "K4",
+      "nontrivial_examples": [
+        {
+          "D_ratio": "121/3020",
+          "V_loss": "656/55",
+          "remaining": 3,
+          "z": "213351987/223449800"
+        },
+        {
+          "D_ratio": "121/3020",
+          "V_loss": "656/55",
+          "remaining": 5,
+          "z": "213351987/223449800"
+        }
+      ],
+      "vertices": 4
+    },
+    {
+      "annealed": [
+        {
+          "ED_over_D": "485/2954",
+          "Jensen_parameter": "1443/1477",
+          "current_records": 6,
+          "eighth_identity": true
+        }
+      ],
+      "counts": {
+        "current_record_persistence": 34,
+        "deterministic_vertex_weakenings": 16,
+        "edge_weakenings": 6,
+        "induced_spin_parity_moment_equalities": 80,
+        "magnetic_order_checks": 36,
+        "one_step_destruction_bounds": 42,
+        "sequential_ever_hit_bounds": 12,
+        "sixth_eighth_and_annealed_checks": 14,
+        "source_weakenings": 2
+      },
+      "delta": "211/294",
+      "iteration": [
+        {
+          "ever_hit_half_squared": "0",
+          "mean_loss": "0",
+          "step": 0
+        },
+        {
+          "ever_hit_half_squared": "169/210",
+          "mean_loss": "211/294",
+          "step": 1
+        },
+        {
+          "ever_hit_half_squared": "18929/19425",
+          "mean_loss": "25547/27195",
+          "step": 2
+        },
+        {
+          "ever_hit_half_squared": "1",
+          "mean_loss": "1",
+          "step": 3
+        },
+        {
+          "ever_hit_half_squared": "1",
+          "mean_loss": "1",
+          "step": 4
+        },
+        {
+          "ever_hit_half_squared": "1",
+          "mean_loss": "1",
+          "step": 5
+        }
+      ],
+      "name": "zero-edge",
+      "nontrivial_examples": [
+        {
+          "D_ratio": "200/633",
+          "V_loss": "22/5",
+          "remaining": 8,
+          "z": "31746/44521"
+        },
+        {
+          "D_ratio": "425/1266",
+          "V_loss": "17/5",
+          "remaining": 9,
+          "z": "24531/44521"
+        }
+      ],
+      "vertices": 4
+    },
+    {
+      "counts": {
+        "deterministic_vertex_weakenings": 256,
+        "edge_weakenings": 24,
+        "induced_spin_parity_moment_equalities": 1280,
+        "magnetic_order_checks": 516,
+        "source_weakenings": 2
+      },
+      "current_scope": "not run on this graph",
+      "delta": "20357955095/21190042624",
+      "name": "full-cube",
+      "nontrivial_examples": [
+        {
+          "D_ratio": "173532236087035/4058855082292568",
+          "V_loss": "2578055936/57639605",
+          "remaining": 15,
+          "z": "2237886660888767676873153/2340792903751405920573200"
+        },
+        {
+          "D_ratio": "806857849295659769/10390669010668974080",
+          "V_loss": "461446287/11527921",
+          "remaining": 31,
+          "z": "102543201584300764726182981/119848596672071983133347840"
+        }
+      ],
+      "vertices": 8
+    }
+  ],
+  "moment_only_countercheck": {
+    "eighth_identity_rejects_relaxation": true,
+    "scope": "NOT actual deletion: source weights reset on survival.",
+    "state_check": [
+      {
+        "ED_over_D": "3",
+        "eighth_balance_residual": "-45/8",
+        "n": 4
+      },
+      {
+        "ED_over_D": "15/4",
+        "eighth_balance_residual": "-1575/512",
+        "n": 16
+      },
+      {
+        "ED_over_D": "63/16",
+        "eighth_balance_residual": "-29295/32768",
+        "n": 64
+      },
+      {
+        "ED_over_D": "255/64",
+        "eighth_balance_residual": "-485775/2097152",
+        "n": 256
+      }
+    ]
+  },
+  "negative_control": [
+    "No deterministic upper D monotonicity is assumed.",
+    "The sequential ever-hit flag is not replaced by the final defect.",
+    "Artificial resets are not current deletion and fail the eighth identity.",
+    "The full cube is spin/parity verification only, not raw-current enumeration."
+  ],
+  "scalar_algebra": {
+    "rational_identities": 44,
+    "scope": "Finite paired products are algebra tests, not asserted Ising laws."
+  },
+  "scope": "Exact finite checks. The critical microscopic-hole result is analytic, not simulated.",
+  "totals": {
+    "current_record_persistence": 354,
+    "deterministic_vertex_weakenings": 374,
+    "edge_weakenings": 68,
+    "induced_spin_parity_moment_equalities": 1870,
+    "magnetic_order_checks": 784,
+    "one_step_destruction_bounds": 315,
+    "sequential_ever_hit_bounds": 88,
+    "sixth_eighth_and_annealed_checks": 105,
+    "source_weakenings": 18
+  },
+  "unit": "Ising 3.3.1"
+}
