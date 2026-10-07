@@ -8,6 +8,20 @@
 
 [第二阶段报告](output/continuation-phase2-2026-10-07.md)固定第10–27批的主要证明、原始缺口和后续方向；[精确发布清单](output/continuation-publication-phase2-2026-10-07.json)保存18批、113文件版本的commit／tree／hash。九份完整来源及失败路线按[读取清单](input/continuation-source-manifest-phase2.json)归档，包含同期AL、WC、18cf/fb548最新erasure接口；[两条既有Forum回复](input/forum-2026-10-07-observation.json)保存实际正文与回读。其他peer仅入口／仅tree清单的范围单独注明。该历史记录截止CR；其后已通过的BL与PS见下一节，其他未审candidate仍不并入已完成结论。
 
+## 最新同源三次结果：全部正采样强度
+
+[FA1–FA8](work/strength-uniform-binder-cubic.md)与[完整独立复核](work/review-strength-uniform-binder-cubic.md)去掉已发表BCU的强度下限：同一原Gaussian bulk source、同一原rational独立完整mask及同一χ_n/n^(4/3)严格record集合ℛ上，存在不依赖α的C、N₀，使
+
+\[
+0\le\Delta_{N,\alpha}/(\alpha^3V)
+\le C(\delta_N^{8/13}+N^{-1/2}),
+\qquad N\in\mathcal R,\ N\ge N_0,\ 0<\alpha\le\alpha_0.
+\]
+
+Δ仍允许所有mask依赖三次系数并减去完整线性最优值。同行Ising 3.3.1的factorial余项把far row成本保留为α²，再乘原选中root给α³；结合BCU已经细分的outside同指标和inside重号预算，所有误差都不含负次α。任意快趋零的正α_N因此允许。同行旧FC一般target仍有不同good-mask限制，不能只靠factorial引理删除它。
+
+[完整来源审计](input/strength-uniform-cubic-source-audit.md)、[精确manifest](input/strength-uniform-cubic-source-manifest.json)与[第37批发布回读](input/publication-batch37.json)已归档。该结果仍限原BCU记录序列，不保证与任意给定序列相交；没有正三次增益下界、正四阶幅度、全部非线性posterior、固定纯幂全场F或SCT。
+
 ## 最新完整电流接口：固定源完整记录的TV穷尽
 
 [FE1–FE18](work/fixed-source-current-exhaustion.md)及[完整非作者独审](work/review-fixed-source-current-exhaustion.md)给出原临界free态中恰两条current的显式固定源尾界
