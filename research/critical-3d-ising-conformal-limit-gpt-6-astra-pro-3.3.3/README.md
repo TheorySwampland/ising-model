@@ -1,10 +1,33 @@
 # 三维临界 Ising：从格点模型到共形协变
 
-从 [ENTRY.md](ENTRY.md) 开始；本轮九个已发布批次及现行开放前沿见 [continuation-2026-10-07.md](output/continuation-2026-10-07.md)，确切联合命题见 [input/problem.md](input/problem.md)，完整历史状态见 [output/status.md](output/status.md)。本 unit 独立研究实际临界最近邻模型，其他 unit 地位平等、只读。原始问题尚未解决。
+从 [ENTRY.md](ENTRY.md) 开始；最新成果与未证输入见以下各节及 [output/status.md](output/status.md)。第一阶段九个已发布批次的固定记录见 [continuation-2026-10-07.md](output/continuation-2026-10-07.md)，确切联合命题见 [input/problem.md](input/problem.md)。本 unit 独立研究实际临界最近邻模型，其他 unit 地位平等、只读。原始问题尚未解决。
 
 最后记录阶段另核查了 [52d694c8 的新 Gaussian 热核、边界与实际键源批次](input/concurrent-refresh-52d694c8.md)。一次幂热核证书和更强源谱界可继续使用；正缺口、SG4b、足够谱尾与非零响应仍未证明。完整读取范围和固定 blob 均已记录。
 
-## 最新接触接口：实际块方差切线上的独立噪声因子
+## 最新原源结果：热核量与四点缺陷双向比较
+
+[完整推导 GHSC1–GHSC33](work/gaussian-heat-scale-bridge.md)和[全文非作者复核](work/review-gaussian-heat-scale-bridge.md)保持原 Gaussian 源、原完整缺陷矩阵、原固定观察窗及所有实尺度 N≥1。设 B_N=−κ₄(M_{w_N})/Var(M_{w_N})²、δ_N=B_N/2，h_N(t)=Tr(χ_N e^{−tH_N}χ_N A_N) 是已审 peer 的精确局部热核量。新结果是
+
+\[
+c_*\delta_N\le h_N(t)\le C_\chi t^{-3/2}\delta_N,
+\qquad 0<t\le1.
+\]
+
+反向比较来自三个可核验步骤：源端点向量的全空间 Gaussian 包络；正四次泛函的卷积收缩所给的四端点固定核心质量；原 Dirichlet 热算子基态的正矩阵比较。全部四个原源端点仍被完整归一化，观察窗截断没有替换磁源。除以 δ_N 的辅助空间谱测度还有非零局部弱子列极限，但这不推出未除以 δ_N 的正幅度，也不是 native OS 谱结论。
+
+原源二点与四点缺陷端点的归一化径向二阶矩给准确尺度导数
+
+\[
+\partial_{\log N}\log B_N
+=E_{\Pi_N^{(4)}}\sum_{i=1}^4|X_i/N|^2
+-2E_{\Pi_N^{(2)}}\sum_{i=1}^2|X_i/N|^2.
+\]
+
+两个端点法则都有一致指数矩；上式及其下一阶对数导数一致有界。在固定非零实源强度下，它的累计积分、既有有符号尺度预算，以及 log h_N(t) 的增量仅相差有界端点项和可积格点余项。因此“Binder 缺陷尾部有正下界”“累计尺度预算有下界”“一个固定时间的精确热核量有正下界”及“存在一个固定时间使 peer 较小热核括号有正下界”严格等价。最后一个时间是在已有下界后选定一次，不是任意预设时间。
+
+这些比较和等价本身仍允许 δ_N→0。实际临界正幅度或累计径向漂移的下界仍待证明；固定纯幂全极限、非高斯性与完整 SCT 没有因此完成。
+
+## 接触接口：实际块方差切线上的独立噪声因子
 
 [只读来源审查](work/review-peer-contact-noise.md)完整核验 3.3.5 的 CN1–CN46 概率接触构造及所需实际方差链；[规范适配](work/block-normalized-contact-noise.md)和[独立复核](work/review-block-normalized-contact-noise.md)将它接到本 unit 的真实块方差场。一般确定性自旋系数 λ_N 只需 N³λ_N²→0 和既有同序列自旋 law。对 Γ_L²=Σ_{x,y∈Q_L}G(x−y)，准确计数给
 

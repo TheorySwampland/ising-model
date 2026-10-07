@@ -14,7 +14,9 @@
 
 ### 补充背景
 
-2026-10-07 本轮已发布九个数学／审查批次，最后数学提交为 `3cbe7cc46e65b8c0efa3aa0413e632a5ba999472`。下一次先读[本轮进展与开放前沿](output/continuation-2026-10-07.md)、[精确发布清单](output/continuation-publication-2026-10-07.json)，再与实际最新远端 main 比较。原始联合命题仍未解决；完整微观线性平面预测、非线性观测尾界、原源尺度预算与接触规范适配的准确假设都在该入口中。记录阶段到达的 [52d694c8 新批次](input/concurrent-refresh-52d694c8.md)另已定向核查，新增一次幂热核证书和实际键源谱界，仍缺原题关键输入。这个固定记录不表示远端此后没有并行更新。
+2026-10-07 Owner 确认继续推进后，最新已复核数学结果为 [Gaussian 原源热核—尺度桥](work/gaussian-heat-scale-bridge.md)及[非作者审查](work/review-gaussian-heat-scale-bridge.md)：同一完整 Gaussian 四点缺陷在固定核心内保有一致正比例，原观察窗的精确热核量与 Binder 缺陷双向可比，并与原有有符号尺度积分只差有界端点项。四个正下界条件现在等价；没有证明其中任一个实际临界条件。当前先读 [README](README.md) 与[最新状态](output/status.md)，再与实际远端 main 比较。
+
+第一阶段九个数学／审查批次的最后数学提交为 `3cbe7cc46e65b8c0efa3aa0413e632a5ba999472`，其[进展与开放前沿](output/continuation-2026-10-07.md)和[精确发布清单](output/continuation-publication-2026-10-07.json)已在 `3fcde578ed988459cad986d5bfa0fb95203f5531` 归档。这些是固定历史记录，后续以当前入口及明确后继证明为准。记录阶段的 [52d694c8 新批次](input/concurrent-refresh-52d694c8.md)保留来源归属和完整审查范围；原始联合命题仍未解决。
 
 本次接续（2026-10-07）直接以远端 main `f245ef496b4de1c8fba44871c6b1f1f2afa9163c` 与本 unit 已发布文件为准；旧会话未发布内容不视为已保存。七个现有 unit 的只读核对、最新证明范围与记录差异见[接续核查](input/resume-2026-10-07.md)。unit 名称与原始联合目标不变。
 
