@@ -14,6 +14,8 @@
 
 ### 补充背景
 
+2026-10-07 最新边界证书为[弱噪声三测试立方预测 WN1–WN24](work/weak-noise-cubic-certificate.md)及[全文非作者审查](work/review-weak-noise-cubic-certificate.md)。在 (P)、同序列 (R)、1<p<2 的同一个实际解析场律下，任意固定正体／平面探针的 A=−κ₄(X,Y,Y,Y)>0 当且仅当该律非高斯。三个不随 α 或格距变化的平滑观测能构造立方预测器，其超出完整连续线性基准的 score 除以 α³ 趋于 A²/(6||h||_H⁶)。有限稀疏格点记录的全部所需矩也已传递；本批尚不比较全部随机 mask-adaptive 微观线性最优值，也没有提供实际 A 的正下界。
+
 2026-10-07 最新键源推进为[实际 susceptibility 改善与 Green 系数障碍 GP1–GP31](work/green-source-budget.md)及[全文非作者复核](work/review-green-source-budget.md)。不假设标度律，真实 full-bond 与 mixed Q–bond 点界分别取得 (χ_R/R²)²、χ_R/R² 的改善；正半空间 Poisson 平滑仍是同一真实 OS 偶扇区向量。任意有限 trace-free symmetric profile 若仅经当前 Dirichlet 上界证明 R⁻¹ 逼近，实际边系数成本必须至少 cR⁴，不能满足 CR²/χ_R 的目标预算。这是该上界方法的严格限制，不是实际 OS 误差下界，也不否定 ES30。
 
 2026-10-07 最新实际键场结果为[偶扇区谱证书 ES1–ES40](work/even-sector-spectral-certificate.md)及[完整非作者复核](work/review-even-sector-spectral-certificate.md)。两个逆二阶向量在真实 native OS 偶扇区中存在；所需六次幂谱界被准确写为尚未证明的有限键源逼近条件。一个 81 自旋真实最近邻自由盒的整数反例排除常数 1 的方向 Wick 反射支配，两个独立算法均已随证明保存。该反例不否定临界模型中的额外比较或更大常数。

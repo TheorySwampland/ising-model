@@ -2,7 +2,57 @@
 
 第一阶段固定接续记录：[九个已发布批次与原始开放前沿](continuation-2026-10-07.md)；[逐批实际父提交、完整树核验和文件哈希](continuation-publication-2026-10-07.json)。[272d7a69 来源核查](../input/concurrent-refresh-272d7a69.md)和 [52d694c8 新批次核查](../input/concurrent-refresh-52d694c8.md)保留各自固定时间的来源及缺口。后续最新结果置于本页前端；以下历史状态与较旧待办以明确的后继证明为准。
 
-更新：2026-10-07，实际 susceptibility 改善与 Green 源成本障碍批次。**原始联合问题尚未解决。** 完整题面见 [input/problem.md](../input/problem.md)。本次从实际远端 main 接续，完成[七个 unit 的只读核查](../input/resume-2026-10-07.md)，并按 Owner 的继续指示推进。既有完整线性平面投影、非线性余项和观测尾界保持原来的两点条件；接触概率因子保持实际 Γ 规范的范围。其他 unit 保持只读，结论依假设、证明和固定来源判断。
+更新：2026-10-07，三个固定平滑观测的弱噪声立方证书批次。**原始联合问题尚未解决。** 完整题面见 [input/problem.md](../input/problem.md)。本次从实际远端 main 接续，完成[七个 unit 的只读核查](../input/resume-2026-10-07.md)，并按 Owner 的继续指示推进。既有完整线性平面投影、非线性余项和观测尾界保持原来的两点条件；接触概率因子保持实际 Γ 规范的范围。其他 unit 保持只读，结论依假设、证明和固定来源判断。
+
+## 当前有限矩证书：弱噪声三测试与 α³ 增益
+
+[WN1–WN24 正文](../work/weak-noise-cubic-certificate.md)及[完整独立审查](../work/review-weak-noise-cubic-certificate.md)在 (P)、同序列 (R)、1<p<2 下使用 CP 已选定的同一实际体场律 μ 和平面迹。对每个固定非零非负 f、ρ、h，体源离平面有正距离且 ρh≠0，令 X=Φ(f)、Y=τ(ρh)。正文证明 μ 非高斯当且仅当 A=−κ₄(X,Y,Y,Y)>0。证明依赖实际解析 U₄≤0 的非零集、非退化四面体的 Euclidean 移动、连通的三平面点配置域及 p<2 的无 contact 迹传递；没有从有限格点严格性推断宏观振幅。
+
+在 H=L²(ρdz) 上，T(g)=τ(ρg)、C 为有界正 Riesz 算子、v=Cov(X,τ(·))。连续记录 Z_α(g)=T(g)+α^{−1/2}W(g) 的完整线性投影为 ℓ_α=Z_α[k_α]、k_α=α(I+αC)^{−1}v，score 为 Q_α=α⟨v,(I+αC)^{−1}v⟩。选取固定紧支平滑 h₀、h₁，在 suppρ 上分别等于 v、Cv；Cv 的平滑性由局部可积 Riesz 核对紧支测试卷积、转移导数得到。
+
+两项近似 L̃_α=αZ_α(h₀)−α²Z_α(h₁) 的精确平方成本是
+
+\[
+\epsilon_\alpha^2
+=\alpha^5\langle C^2v,(I+\alpha C)^{-1}C^2v\rangle_H
+\le\alpha^5\|C^2v\|_H^2.
+\]
+
+这使用所有 α>0 有效的代数 resolvent 恒等式，不需要 α||C||<1。若只保留第一项，成本本可与立方增益同为 α³，故第二项不可省。
+
+写 n=||h||_H²、ν=EY²、r=n/α，立方 C_α=Z_α(h)³−3(ν+r)Z_α(h) 的全部方差为
+
+\[
+S_\alpha=6r^3+18\nu r^2+9(EY^4-\nu^2)r
++(EY^6-6\nu EY^4+9\nu^3).
+\]
+
+条件 Gaussian Hermite 四个不同次数给该式，不把真实 Y 假设为 Gaussian。所有独立 Gaussian 四阶累积量消失，故残差信号
+
+\[
+\widetilde b_\alpha
+=\kappa_4(X,Y,Y,Y)
+-\alpha\kappa_4(T(h_0),Y,Y,Y)
++\alpha^2\kappa_4(T(h_1),Y,Y,Y)
+=-A+O(\alpha).
+\]
+
+取 P_α=L̃_α+(b̃_α/S_α)C_α，score 𝒥_α(P)=2E(XP)−EP² 精确满足
+
+\[
+\mathcal J_\alpha(P_\alpha)-Q_\alpha
+=\widetilde b_\alpha^2/S_\alpha-\epsilon_\alpha^2,
+\qquad
+\lim_{\alpha\downarrow0}\alpha^{-3}
+[\mathcal J_\alpha(P_\alpha)-Q_\alpha]
+=\frac{A^2}{6n^3}.
+\]
+
+Gaussian 正规序不保证 C_α 对真实线性空间正交；该式仍保留其交叉项和全部方差。于是非高斯时，每个充分小的固定 α 都有严格增益，且 liminf α^{−3}E|m_α−ℓ_α|²≥A²/(6n³)。没有宣称完整非线性能量具有 O(α³) 上界；SL 原有 O(α²) 上界仍有效。
+
+有限格点记录继续用 π_{a,z}=1−exp[−αc²a^{2−p}ρ(az)]、Z_a(g)=a^Δ/(αc)Σ_{z∈B}σ_zg(az)。固定 α 时，条件居中的 Bernoulli 噪声的第 j 阶累积量总绝对值≤C_{j,α}a^{(j−2)Δ}，无 singleton 的矩分拆给每个固定偶阶统一界；条件均值的正系数 Wick 包络与 Hölder 处理 body/record 混合矩。因此全部需要的六阶与四阶矩极限严格成立。
+
+真实有限 posterior M_{a,N} 只用恒等式 E M²−E|M−P|²=2E(XP)−EP²；并未假定左侧两项分别收敛。总次序为 N→∞、原同律 a 序列→0、最后 α↓0，未交换增长系数的最优值与格距极限。本批线性基准是完整连续记录；全部随机 mask-adaptive 微观线性投影的极限仍属额外待证接口。实际正 A、原问题 F、SG4b 及高偶阶 SCT 继续开放。
 
 ## 当前键源输入：susceptibility 改善与整个 Dirichlet 方法的限制
 

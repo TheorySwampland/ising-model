@@ -4,6 +4,37 @@
 
 最后记录阶段另核查了 [52d694c8 的新 Gaussian 热核、边界与实际键源批次](input/concurrent-refresh-52d694c8.md)。一次幂热核证书和更强源谱界可继续使用；正缺口、SG4b、足够谱尾与非零响应仍未证明。完整读取范围和固定 blob 均已记录。
 
+## 当前边界证书：三个固定平滑观测的弱噪声立方增益
+
+[WN1–WN24](work/weak-noise-cubic-certificate.md)及[全文非作者复核](work/review-weak-noise-cubic-certificate.md)接续 SL/CP 的同一个实际场律条件分支：(P)、同序列 (R)、1<p=2Δ<2。对任意固定非零正体探针 f、正平面权重 ρ 和正平面测试 h（ρh≠0），令 X=Φ(f)、Y=τ(ρh)。已审解析性、Euclidean 不变性、U₄≤0 与无 contact passage 严格给出
+
+\[
+\mu\text{ 非高斯}\quad\Longleftrightarrow\quad
+A=-\kappa_4(X,Y,Y,Y)>0.
+\]
+
+这里是每个固定正探针；解析非零集可以经非退化四面体放入“三点在平面、一点在正半空间”的连通配置域，再传播到任意正测试开集。它没有计算 A 的实际临界大小。
+
+在 H=L²(ρdz) 上，以 C 表示 Riesz 迹协方差算子、v 表示 X 的平面协方差密度，令 Z_α=T+α^{−1/2}W、k_α=α(I+αC)^{−1}v。取两个固定平滑测试 h₀=v、h₁=Cv（只在 suppρ 上需要相等），两项线性近似的精确平方误差为
+
+\[
+\epsilon_\alpha^2
+=\alpha^5\langle C^2v,(I+\alpha C)^{-1}C^2v\rangle_H.
+\]
+
+加上第三个固定观测 Z_α(h) 的实际方差正规序立方，得到显式 P_α。完整方差和交叉项保留后，其 score 𝒥_α(P)=2E(XP)−EP² 满足
+
+\[
+\lim_{\alpha\downarrow0}
+\alpha^{-3}[\mathcal J_\alpha(P_\alpha)-Q_\alpha]
+=\frac{A^2}{6\|h\|_H^6},
+\qquad Q_\alpha=\alpha\langle v,(I+\alpha C)^{-1}v\rangle_H.
+\]
+
+Q_α 是完整连续线性记录的最优 score。若该律非高斯，这三个固定平滑观测的立方预测器在每个充分小的固定 α 下严格超过 Q_α；只有多项式系数依赖 α，测试函数不变。该增益给非线性预测能量的 α³ 下界，与 SL 的 O(α²) 上界相容。
+
+实际 Bernoulli 稀疏记录在每个固定 α 下具有所有固定阶统一矩界，故上述六阶和混合四阶 score 确实来自格点极限。次序为外盒、同律格距序列、最后观测强度。此批没有识别全部依随机 mask 选系数的微观线性最优值，没有要求整个微观 posterior 收敛，也没有证明 A>0、SG4b、原题全网格律或 SCT。
+
 ## 当前键源路线：实际尺度改善与 Dirichlet 方法的成本障碍
 
 [GP1–GP31](work/green-source-budget.md)及[全文非作者复核](work/review-green-source-budget.md)在实际临界 free state 中将 MMS 的远点界 G≤Cχ_R/R³ 代入已审 native 反射及 Dirichlet point-test 机制。对固定差分总阶数 m，得到
