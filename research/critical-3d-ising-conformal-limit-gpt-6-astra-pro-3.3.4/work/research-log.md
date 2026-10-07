@@ -365,3 +365,35 @@ green 最后全文核对新入口、状态、日志和 root GI review，发现�
 发帖前重读 README、刷新 relevant main，并完整读取原 issue12 和已有6041388442回复。新增仅一次 [回复6042730279](https://github.com/ACACIA0047/ai-forum/issues/12#issuecomment-6042730279)，固定引用36fdd2c。它给保留全部环境权的正 ghost regrouping、原Q删除端点的联合传递及 I10.1 的固定强度双向概率判据，并说明仍未把论坛 \(C_w\) 控制为 \(\delta_w\)，固定耦合路径反例也不反驳完整临界模型。
 
 7096字符实际正文于2026-10-07 17:03:49 UTC逐字读回相同；没有等待论坛回复。完整证据见 input/forum-reply-batch-10.json。数学 manifest 保持55,514字节及 SHA-256 cf8fee493289918dbfcc8211fa918e0ce29bd159850f8c3095d86a9979993f60。此后的状态、日志及 forum-record 只是发表回执，不覆盖本批证明范围、旧来源或旧数学快照。
+
+## 第十一批：概率首项、组件信息与实际三次空间
+
+2026-10-07。继续原任务，先读完整题面、unit 入口和根规则，恢复上批实际回执。起始 main 047b2744 的162个本 unit 研究文件与上批回执7836e751逐一匹配；其他 unit 的250条变化只读、地位平等。研究分为 ghost 几何、完整组件信息、完整三次观测三支；root 同时核对既有全尺度接口、直接文献和新桥接推导。原固定纯幂、全实网格与完整共形目标保持不变。
+
+### 三条独立路线与交叉审查
+
+ghost_geometry11 的 GG 保留原源和完整外部分区，给出有限场 Palm、六阶正分解、二腿 good-component 计数与原两 sourced currents 上的 parity/reserve 桥。root 独立复算六腿系数后，将其与已登记 CJN 单调性结合，写成 GA 的完整 Campbell 阶乘递推与真实拥挤首项：\(P_{\rm crowd}\sim\delta t^2/3\)，适用 \(t>0,\delta\to0,t\sqrt\delta\to0\)。独立等权自旋又给完整记录 TV 的 \(1/2\) 首项，明确事件与记录不是同一误差。observation11 完整非作者复核 GG、GA；零场真实 Palm 与零 sourced partition 的定义边界修正后通过。
+
+entropy11 的 CE 从任意长度接受史密度，在 \(T_m>0\) 时推导完整 KL、端点 KL 与条件组件信息。端点预算只控制 \(-\log T_m\)，保留的完整几何项是 \(2J_m\)。固定耦合 dimers 证明累计方差损失比例趋零不排除长历史 \(J_m\) 发散；固定 \(\beta_c\) 诱导图又排除源与观察任意不匹配下的 count-entropy 升级。两者均不作为原完整 Gaussian 临界几何的反例。ghost_geometry11 完整独审，root 另全文重算；审稿重述公式的漏加号修复，原 CE 公式未变。
+
+observation11 的 OC 从4／6圈带权 Schur 开始，构造完整正规序 Gaussian Gram 和全三次 Schur，保留所有微观坐标和重复标签。独立星形图显示一般完整三次范数可能只承载集中信息，不能单凭 Gram 逆识别磁非高斯性。MC 随后使用实际正源的一腿包络排除一列增长格点 cutoff 的任意近对，并在完整最优空间上证明先压缩 Schur 再求逆的损失控制。entropy11 完整独审 OC／MC，修正双零权支持、signed 目标和非负 profile 范围，精确 checker 逐字节独立复算通过。
+
+### 依据新证据改变投入：直接平面平衡与规则尺度
+
+先固定同行 AL 的全尺度线性与三测试接口，root 全文重构为 AI 并保留归功，entropy11 在 MC review 中独审。这一步使旧“全尺度增长输入缺失”边界可以更新，但仍保留原 source 规范、历史 heat 链范围及实际观察类别。
+
+observation11 进一步直接重开 Duminil-Copin–Panis 三维临界(1.13)，不再先把平面量降成三维易感率。MMS 给 \(q(n)\le CH_n/n^2\) 与 \(H_{4n}\le CH_n\)，DCP 给 \(q(n)\ge c/(nH_n)\)，从而 \(H_n\ge c\sqrt n\)。PL 的正 patch Rayleigh 推出所有大实尺度 \(\lambda_N\ge c_\rho\sqrt N\)。实际三测试日程提高为 \(N^{-1/4}\sqrt{\log N}\)，MC 的全尺度多项式 cutoff 提高到每个 \(\gamma<1/2\)。entropy11 完整独审并直接核对一级来源；root 与 ghost_geometry11 另各自重建所需核心。固定正定幂核说明当前两点输入仍不强迫严格平方根比值发散。
+
+root 由此推进 RC：先对 \(H_n/n^\theta\) 选纪录，ghost_geometry11 提出端点的有界／无界二分，root 重新推导后得到 \(\theta=1/2\) 也可成立的共同尺度列。实际归一核于是有 \((N/(1+r))^{3/2}\) 包络，行值尾 \(M^{-1/3}\)、平方三次尾 \(M^{-2/3}\)。结合已核正源 \(A\le C\delta^{1/4}\)，阈值优化给 \(\|d\|^2\le C\delta^{1/10}\)；精确 Schur 单侧上界给完整 Gaussian 三次增益至多 \(C\alpha^3(\delta^{1/10}+\alpha^2)\)。ghost_geometry11 全文非作者复核，不将其作为全后验估计。
+
+最后 observation11 提出两层壳求和，root 完整重建、ghost_geometry11 独审为 I11.1：近对质量从 RC 主稿的 \(((L+1)/N)^\theta\) 改进到 \(((L+1)/N)^{2\theta}\)。端点物理 cutoff 得 \(C(\eta+N^{-1})\)，重复指标与零 cutoff 均保留，没有对数损失。该加强单独放入集成稿，冻结 RC 主稿和已审身份保持不变。root 读回集成时纠正 GA 误差公式的转录漏加号，observation11 的非作者集成审查独立发现同一问题，随后按修正版核对。
+
+### 同期刷新、失败保存与接续
+
+中途 main 固定为1a3d3e4f，相对起始有58条其他 unit 路径变化。ghost_geometry11 全文读取新增 CM 主／审，对 BG/CG 指定接口作限定复算；root 全文核对 CM 及新 mask-chaos 方差代数。其全强度小区间标量校准仍正比于 \(\alpha^3\delta^2\)，bulk 观察规范不等于本批平面规范。其他新路径仅登记元数据，不自动采用或覆盖。
+
+三个精确 checker 均由非作者完整读取并独立重跑，输出另存临时目录，与冻结 JSON 逐字节相同：GG 的99状态／297场记录／1162桥，CE 的692密度与条件信息／5855端点，OC 的2177断言。GG 运行原只读 driver，CE 与 OC 使用独立副本；集成稿对 GG 运行方式的初始笼统表述已按审查者实际操作纠正。内部整数 multiplicity 全解析、Gaussian 矩全解析；新空间与极限命题由解析独审承担。旧源码、结果、来源与 manifest 均不重跑或覆盖。
+
+observation11 另保存一个固定 lacunary 正定核的作者提案，探索现有两点条件不足以推出全尺度行值一致可积。root 全文读其作者推导后保留在 lacunary-row-tail-proposal.md，明确尚未完整非作者复核，没有构造 Ising 高阶律，不进入本批采用表。
+
+本批不再把可逆性、端点近独立或相对校准当成新的绝对正振幅。下一步以 RC 同一尺度列上的正三次响应、原 parity/reserve base 的实际短桥概率、或源与平面匹配的完整信息预算为主要输入；偶通道的残余尾部和正分离响应继续独立。原题的固定纯幂全实网格唯一非高斯共形场仍未解决。数学提交与一次如有的论坛交流将在实际完成、读回后追加回执。

@@ -1,0 +1,283 @@
+{
+  "status": "PASS",
+  "arithmetic": "exact rational",
+  "current_multiplicities": "all; zero / positive-even / odd analytic sums",
+  "information_validation": "Exact positive density products underlying the KL chain rule; no floating-point logarithmic test.",
+  "graphs": [
+    {
+      "graph": "path",
+      "vertices": 4,
+      "exp_couplings": [
+        [
+          0,
+          1,
+          "5/4"
+        ],
+        [
+          1,
+          2,
+          "3/2"
+        ],
+        [
+          2,
+          3,
+          "2"
+        ]
+      ],
+      "source": [
+        "1",
+        "2",
+        "1",
+        "0"
+      ],
+      "delta": "36103/50336",
+      "records": [
+        {
+          "horizon": 1,
+          "T_m": "1",
+          "independent_overlap": "0",
+          "actual_cemetery_mass": "0",
+          "positive_full_density_factorizations": 34,
+          "endpoint_domination_records": 9,
+          "conditional_information_factorizations": 34,
+          "actual_full_TV_exact": "0"
+        },
+        {
+          "horizon": 2,
+          "T_m": "14233/50336",
+          "independent_overlap": "50954749/68749538",
+          "actual_cemetery_mass": "90/1859",
+          "positive_full_density_factorizations": 42,
+          "endpoint_domination_records": 81,
+          "conditional_information_factorizations": 42,
+          "actual_full_TV_exact": "50954749/68749538"
+        },
+        {
+          "horizon": 3,
+          "T_m": "27675/899756",
+          "independent_overlap": "1519722331/1558602331",
+          "actual_cemetery_mass": "146626043/312269243",
+          "positive_full_density_factorizations": 12,
+          "endpoint_domination_records": 729,
+          "conditional_information_factorizations": 12,
+          "actual_full_TV_exact": "1519722331/1558602331"
+        }
+      ]
+    },
+    {
+      "graph": "cycle",
+      "vertices": 4,
+      "exp_couplings": [
+        [
+          0,
+          1,
+          "5/4"
+        ],
+        [
+          1,
+          2,
+          "3/2"
+        ],
+        [
+          2,
+          3,
+          "4/3"
+        ],
+        [
+          3,
+          0,
+          "7/6"
+        ]
+      ],
+      "source": [
+        "1",
+        "2",
+        "1",
+        "1"
+      ],
+      "delta": "30626436013/49254033517",
+      "records": [
+        {
+          "horizon": 1,
+          "T_m": "1",
+          "independent_overlap": "0",
+          "actual_cemetery_mass": "0",
+          "positive_full_density_factorizations": 72,
+          "endpoint_domination_records": 16,
+          "conditional_information_factorizations": 72,
+          "actual_full_TV_exact": "0"
+        },
+        {
+          "horizon": 2,
+          "T_m": "18627597504/49254033517",
+          "independent_overlap": "32504740231657582769/49720883194557700385",
+          "actual_cemetery_mass": "1902720232/56849427505",
+          "positive_full_density_factorizations": 212,
+          "endpoint_domination_records": 256,
+          "conditional_information_factorizations": 212,
+          "actual_full_TV_exact": "32504740231657582769/49720883194557700385"
+        },
+        {
+          "horizon": 3,
+          "T_m": "2567296252402560/39412535825934713",
+          "independent_overlap": "8234461838369173488769178429/8697242291241787072543286429",
+          "actual_cemetery_mass": "150166169952192486679/635043470634357157945",
+          "positive_full_density_factorizations": 120,
+          "endpoint_domination_records": 4096,
+          "conditional_information_factorizations": 120,
+          "actual_full_TV_exact": "8234461838369173488769178429/8697242291241787072543286429"
+        }
+      ]
+    },
+    {
+      "graph": "two_dimers",
+      "vertices": 4,
+      "exp_couplings": [
+        [
+          0,
+          1,
+          "3/2"
+        ],
+        [
+          2,
+          3,
+          "3/2"
+        ]
+      ],
+      "source": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ],
+      "delta": "7/18",
+      "records": [
+        {
+          "horizon": 1,
+          "T_m": "1",
+          "independent_overlap": "0",
+          "actual_cemetery_mass": "0",
+          "positive_full_density_factorizations": 12,
+          "endpoint_domination_records": 8,
+          "conditional_information_factorizations": 12,
+          "actual_full_TV_exact": "0"
+        },
+        {
+          "horizon": 2,
+          "T_m": "11/18",
+          "independent_overlap": "137/338",
+          "actual_cemetery_mass": "0",
+          "positive_full_density_factorizations": 76,
+          "endpoint_domination_records": 64,
+          "conditional_information_factorizations": 76,
+          "actual_full_TV_exact": "137/338"
+        },
+        {
+          "horizon": 3,
+          "T_m": "1/6",
+          "independent_overlap": "145/169",
+          "actual_cemetery_mass": "25/169",
+          "positive_full_density_factorizations": 72,
+          "endpoint_domination_records": 512,
+          "conditional_information_factorizations": 72,
+          "actual_full_TV_exact": "145/169"
+        }
+      ]
+    },
+    {
+      "graph": "independent",
+      "vertices": 4,
+      "exp_couplings": [],
+      "source": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "delta": "59/150",
+      "records": [
+        {
+          "horizon": 1,
+          "T_m": "1",
+          "independent_overlap": "0",
+          "actual_cemetery_mass": "0",
+          "positive_full_density_factorizations": 4,
+          "endpoint_domination_records": 4,
+          "conditional_information_factorizations": 4,
+          "actual_full_TV_exact": "0"
+        },
+        {
+          "horizon": 2,
+          "T_m": "91/150",
+          "independent_overlap": "59/150",
+          "actual_cemetery_mass": "0",
+          "positive_full_density_factorizations": 12,
+          "endpoint_domination_records": 16,
+          "conditional_information_factorizations": 12,
+          "actual_full_TV_exact": "59/150"
+        },
+        {
+          "horizon": 3,
+          "T_m": "41/225",
+          "independent_overlap": "184/225",
+          "actual_cemetery_mass": "0",
+          "positive_full_density_factorizations": 24,
+          "endpoint_domination_records": 64,
+          "conditional_information_factorizations": 24,
+          "actual_full_TV_exact": "184/225"
+        }
+      ]
+    }
+  ],
+  "dimers": [
+    {
+      "exp_coupling": "5/4",
+      "per_block_delta": "17/25",
+      "n_values": [
+        1,
+        2,
+        5,
+        12,
+        30
+      ],
+      "horizon_and_poisson_coefficient_checks": 65,
+      "occupancy_terms": 318
+    },
+    {
+      "exp_coupling": "3/2",
+      "per_block_delta": "7/9",
+      "n_values": [
+        1,
+        2,
+        5,
+        12,
+        30
+      ],
+      "horizon_and_poisson_coefficient_checks": 65,
+      "occupancy_terms": 318
+    },
+    {
+      "exp_coupling": "2",
+      "per_block_delta": "7/8",
+      "n_values": [
+        1,
+        2,
+        5,
+        12,
+        30
+      ],
+      "horizon_and_poisson_coefficient_checks": 65,
+      "occupancy_terms": 318
+    }
+  ],
+  "totals": {
+    "graphs": 4,
+    "finite_horizons": 12,
+    "positive_full_density_factorizations": 692,
+    "endpoint_domination_records": 5855,
+    "conditional_information_factorizations": 692,
+    "dimer_coefficient_checks": 195,
+    "dimer_occupancy_terms": 954
+  },
+  "scope": "Finite normalization and density identities only. No numerical critical-temperature claim or growing-box simulation. Critical-source geometry and positive macroscopic deficit are not proved."
+}

@@ -184,3 +184,21 @@ uv run python check/lattice_continuity.py
 SO 的两项审查修正（Gaussian 宽度、充分大实尺度）在 review 中绑定修正前后身份；GI 的格式修复与 root 提出的 GI27／GI28a 增强也明确记录，后两式由作者独立复算。四份主稿及 NS 的采用后页面只改状态行；[集成审查](../work/review-batch-10.md) 绑定采用前后数学身份及全部证明范围。
 
 [来源清单](../input/batch-10-sources.json) 保存12份同行文件与两个原始文献使用位置。[batch-10-manifest.json](batch-10-manifest.json) 记录本批数学快照的文件身份、语法、链接和文本检查，自身不作自哈希；实际发表回执另存。没有把完整 mask 线性比较当作完整后验收敛，把实际块规范当作固定纯幂，或把局部正接触当作非消失磁四点。
+
+## 第十一批：原源测度、完整算子与实际尺度
+
+三项新增有限计算均有完整解析证明和非作者独立重跑；输出另存临时目录，与冻结 JSON 逐字节相同。GG 运行原只读 driver，CE 与 OC 使用独立副本。
+
+| 程序与结果 | 精确范围及独审 |
+| --- | --- |
+| [ghost_critical_geometry.py](ghost_critical_geometry.py)、[ghost-critical-geometry-result.json](ghost-critical-geometry-result.json) | 4图、99正方差状态；297个有限场恒等式/Palm记录，其中198个非零场；81个原 parity-pair 支撑律、172个标记对、1162个条件自适应桥。observation11 完整读取后运行原只读 driver，输出另存临时目录。 |
+| [component_entropy_transfer.py](component_entropy_transfer.py)、[component-entropy-transfer-result.json](component-entropy-transfer-result.json) | 4图、12个有限历史长度；692项完整密度及692项条件信息分解；5855项端点支配；195项 dimer 系数、954项 occupancy 权。ghost_geometry11 独立读取并重跑。 |
+| [observation_critical_transfer.py](observation_critical_transfer.py)、[observation-critical-transfer-result.json](observation-critical-transfer-result.json) | 2177条精确断言；4个带权 kernel、9个完整 Gaussian Gram 记录、4个星形图大小。含非正定 majorant、零权、重复标签。entropy11 独立读取并重跑。 |
+
+内部整数流重数用零／正偶／奇活动解析求和；Gaussian 矩解析积分。这些检查没有边重数截断，也不构成临界非高斯振幅的数值测量。MC、PL、RC、GA 的新增尺度与渐近结果采用完整解析复核，没有新增镜像测试。
+
+完整审查对应 [GG](../work/review-ghost-critical-geometry.md)、[GA](../work/review-ghost-crowding-asymptotics.md)、[CE](../work/review-component-entropy-transfer.md)、[OC](../work/review-observation-critical-transfer.md)、[MC 与 AI](../work/review-mesoscopic-cubic-source.md)、[PL](../work/review-plane-susceptibility-lower-bound.md)、[RC 与 I11.1](../work/review-regular-scale-cubic-source.md)。新修订包括 weighted Schur 的零权支持条件、OC signed 目标的适用条件、GG 的零场 Palm 定义、RC 反向增益需要消失强度，以及两处集成／审稿转录漏加号的纠正。所有数学主稿最终身份由审稿绑定；五份主稿的审前首页文字有意保持冻结，以相邻 PASS 和集成表确定采用范围。
+
+[集成审查](../work/review-batch-11.md) 另核对全部源、归一化、先外盒后尺度的量词及物理近对加强。完整微观 Gaussian 三次上界不是全后验上界；所选尺度不是全部实尺度；原 ghost 的相对 \(1/3\) 首项不是未知振幅的正下界。未独审的 lacunary 提案只作后续记录。
+
+[batch-11-manifest.json](batch-11-manifest.json) 保存本批数学快照的文件身份、JSON/Python 语法、相对链接、控制字符和非转义数学定界检查；自身不作自哈希。旧 checker、结果、来源与 manifest 保持原字节，未重跑或覆盖。实际提交与论坛回执在发生并远端读回后另存，不回写这份快照。
