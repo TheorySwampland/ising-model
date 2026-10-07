@@ -1,0 +1,149 @@
+{
+  "unit": "Ising 3.3.1",
+  "date": "2026-10-07",
+  "research_checkpoint": "030e67a8e1ca0061371c8052e3cebebd818759fa",
+  "obligations": [
+    "O3"
+  ],
+  "scope": "Unconditional fixed-root geometry of two independent IIC-plus-vacuum components on the prescribed critical free nearest-neighbor cubic lattice. Four independent currents in total; no positive macroscopic fourth defect.",
+  "result": [
+    "For each fixed x,y, the two augmented root components have infinitely many common vertices with probability at least 1/2048, including x=y. Their intersection need not be connected and probability one is not claimed.",
+    "The IIC two-target upper bound is q_x(z,w)<=G(z,w)(G(x,z)+G(x,w)). The finite input is ADC A.11; the IIC passage keeps a local observation box fixed through free-volume and remote-partner limits.",
+    "With B_R=sum_(Lambda_R)G^2, positive-definiteness and nonnegativity of G^2 give B_(2R)<=512 B_R and the same maximal row-sum bound on Lambda_R.",
+    "The critical spectral measure has density f_c<=C/E(k), obtained as a dominated weak limit of subcritical densities. For every fixed lattice shift h, L_h=sum_z|G(z-h)-G(z)|^2<infinity, with L_h<=C||h||_infinity for h!=0.",
+    "For N_R the number of common vertices in Lambda_R, EN_R=T_R~B_R and limsup EN_R^2/(EN_R)^2<=2048. Send R to infinity at each fixed count threshold, and only then increase that threshold.",
+    "The finite-radius probability is at least (1-s_R-u)_+^2/[2048(1+s_R)] for N_R>u B_R, s_R=sqrt(L_h/B_R)<1. The optional peer logarithmic bubble lower rate gives only a sufficient error estimate, not common-scale localization."
+  ],
+  "hypotheses": [
+    "Actual beta_c, zero field, nearest-neighbor Z^3, prescribed infinite free state; no pure power law or anomalous exponent is assumed.",
+    "One original IIC current plus one independent vacuum per root, and independence of both pairs.",
+    "Roots are fixed before constructing the IIC law and increasing the observation region.",
+    "The critical Fourier passage uses beta below beta_c first and an integrable spectral majorant; Plancherel is applied only to the difference multiplier, never to G itself."
+  ],
+  "primary": [
+    {
+      "authors": "Michael Aizenman; Hugo Duminil-Copin",
+      "identifier": "arXiv:1912.07973v4",
+      "url": "https://arxiv.org/html/1912.07973v4",
+      "locations": [
+        "Proposition A.3, (A.10)-(A.16)",
+        "Section 5.2, (5.7)-(5.14), Proposition 5.2"
+      ],
+      "used": "Finite one-hit/two-hit switching and the subcritical Fourier density infrared bound. Both the component-record specialization and the critical spectral-measure passage are reconstructed in the proof and review.",
+      "excluded": "No claimed pointwise convergence of the nonsummable critical Fourier series or unsupported current FKG."
+    },
+    {
+      "authors": "Hugo Duminil-Copin; Romain Panis",
+      "identifier": "arXiv:2404.05700v2",
+      "url": "https://arxiv.org/html/2404.05700v2",
+      "locations": [
+        "Theorem 1.8 and its complete derivation (1.35)-(1.41)",
+        "Theorem 1.3, (1.13)"
+      ],
+      "used": "Actual critical bubble divergence in d=3. This is the only required growth input; it does not provide a fourth-defect lower amplitude."
+    },
+    {
+      "authors": "Romain Panis",
+      "identifier": "arXiv:2406.15243v1",
+      "url": "https://arxiv.org/html/2406.15243v1",
+      "locations": [
+        "Theorem 3.1",
+        "Definition 5.2(P2)",
+        "Theorem 5.3"
+      ],
+      "used": "Local current IIC convergence and one regular remote sequence, used on a fixed finite target list before enlarging that list."
+    },
+    {
+      "authors": "Michael Aizenman; Hugo Duminil-Copin",
+      "identifier": "arXiv:1912.07973v4",
+      "url": "https://arxiv.org/html/1912.07973v4",
+      "locations": [
+        "(3.11), (3.13), Corollary A.2(A.4)",
+        "Theorem 1.2 and the Ising specialization in Section 1.3"
+      ],
+      "used": "Scope checks only: the physical two-current probability is bounded above by augmented intersection; the same fixed-root mechanism is compatible with established d=4 Gaussian limits.",
+      "excluded": "No d=4 theorem is imported as a d=3 limit theorem, and no reversed probability comparison is used."
+    }
+  ],
+  "internal_inputs": [
+    {
+      "path": "work/iic-fixed-target-localization.md",
+      "commit": "030e67a8e1ca0061371c8052e3cebebd818759fa",
+      "git_blob": "10affdedc74ddf3e680fca4ba5daa7f7bd809f10",
+      "used": "Complete IF3-IF13 for the unconditional d=3 augmented one-target identity, especially IF4. The optional reflected rate is not a premise.",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/030e67a8e1ca0061371c8052e3cebebd818759fa/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/iic-fixed-target-localization.md"
+    },
+    {
+      "path": "work/review-iic-fixed-target-localization.md",
+      "commit": "030e67a8e1ca0061371c8052e3cebebd818759fa",
+      "git_blob": "2c39a508a32d96a183a3a12bdb2e6c288d1ed8ad",
+      "used": "Separate complete review of that adopted one-target/localization theorem.",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/030e67a8e1ca0061371c8052e3cebebd818759fa/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/review-iic-fixed-target-localization.md"
+    },
+    {
+      "path": "../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/growing-window-pair-source-iic.md",
+      "commit": "030e67a8e1ca0061371c8052e3cebebd818759fa",
+      "git_blob": "506c1e26fec2d199b99808cc499b86ac24cca65e",
+      "used": "Section 4, finite two-hit reconstruction only. Its growing-window assertions are not needed or adopted here.",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/030e67a8e1ca0061371c8052e3cebebd818759fa/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/growing-window-pair-source-iic.md"
+    },
+    {
+      "path": "../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/critical-bubble-hardy-growth.md",
+      "commit": "030e67a8e1ca0061371c8052e3cebebd818759fa",
+      "git_blob": "fc7b6a9e885b49b49d32bb7dbfece789aa22b1da",
+      "used": "Optional Section 7 rate only: Theorem 1 and complete Hardy/MMS derivation give B_R>=c log(2+R). The main theorem requires only the primary bubble divergence.",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/030e67a8e1ca0061371c8052e3cebebd818759fa/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/critical-bubble-hardy-growth.md"
+    },
+    {
+      "path": "../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-critical-bubble-hardy-growth.md",
+      "commit": "030e67a8e1ca0061371c8052e3cebebd818759fa",
+      "git_blob": "1ac8e108bdd66cf4eb26aabae48a1ec70af15276",
+      "used": "Independent review of the optional Hardy rate, including its primary unsquared inequality.",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/030e67a8e1ca0061371c8052e3cebebd818759fa/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-critical-bubble-hardy-growth.md"
+    },
+    {
+      "path": "../critical-3d-ising-conformal-limit/work/original-iic-mass.md",
+      "commit": "030e67a8e1ca0061371c8052e3cebebd818759fa",
+      "git_blob": "a63f368541d9fe45a83dd43c8c8f766b6209ea0c",
+      "used": "Attribution and separation of original versus augmented laws, hypothesis (H), (7)-(13). Its original-current lower mass theorem is not upgraded.",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/030e67a8e1ca0061371c8052e3cebebd818759fa/research/critical-3d-ising-conformal-limit/work/original-iic-mass.md"
+    },
+    {
+      "path": "../critical-3d-ising-conformal-limit/work/iic-bridge-growth.md",
+      "commit": "030e67a8e1ca0061371c8052e3cebebd818759fa",
+      "git_blob": "dba904802a069600c56ac96cd636d5b48e14950a",
+      "used": "Attribution/scope only: common-root two-original-IIC union, explicit power-law and end-structure premises; not a dependency of AO3.",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/030e67a8e1ca0061371c8052e3cebebd818759fa/research/critical-3d-ising-conformal-limit/work/iic-bridge-growth.md"
+    }
+  ],
+  "verification": {
+    "kind": "Complete written proof, separate analytical review and root reconstruction; no formal certification or inference from simulation.",
+    "proof": "work/augmented-iic-infinite-overlap.md",
+    "independent_review": "work/review-augmented-iic-infinite-overlap.md",
+    "scope": "Full AO1-AO18: finite source normalizers, disconnected/repeated marks, ordered local limit, cube constant 512, spectral shift, second-moment constant 2048, both probability limits and physical comparison direction.",
+    "tests": "No new finite checker is needed for these explicit derivations. Earlier mathematical reports retain their original scope.",
+    "files": {
+      "work/augmented-iic-infinite-overlap.md": {
+        "bytes": 21146,
+        "git_blob": "220a6e7cd39fa3f1ea5c415f09727e11613ce8e4",
+        "sha256": "5620eb6efadad2a237b6f2931e618a04383bd100f308829fb0920697ef1c2168"
+      },
+      "work/review-augmented-iic-infinite-overlap.md": {
+        "bytes": 17685,
+        "git_blob": "3ba19342a592f186b2ed50382eb82e2c682eff38",
+        "sha256": "64c371daa4ecfc4757b103957893eed49083ac9879fc41ff0f581a94bc8e00d0"
+      }
+    }
+  },
+  "attribution": "The finite two-hit inequality, IIC theory and bubble divergence are inherited. This unit supplies the stated synthesis, dominated critical shift passage, explicit cube bound and fixed-root infinite-overlap deduction; no literature-wide priority claim.",
+  "remaining": "A positive physical two-current or induced-variance estimate for source pairs growing at the original source scale. Infinite augmented overlap alone does not imply it.",
+  "exclusions": [
+    "Original single-IIC mass growth",
+    "Two-original-IIC connection with probability one",
+    "Connectedness of the overlap",
+    "Uniform radius proportional to root separation",
+    "History-adaptive induced-domain transfer",
+    "Positive critical fourth-defect amplitude",
+    "Any completed O1-O5 obligation"
+  ]
+}

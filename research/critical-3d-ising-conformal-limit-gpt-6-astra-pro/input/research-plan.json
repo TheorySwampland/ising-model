@@ -19,7 +19,7 @@
       "id": "O3",
       "goal": "Non-Gaussianity of the specified limiting field",
       "status": "open",
-      "gap": "No positive macroscopic ORIGINAL-variance jump probability or other scale-uniform fourth-defect lower bound is proved for the prescribed critical source. Complete-lifetime clock control and a quantitative jump certificate now hold, but do not provide the needed geometric probability."
+      "gap": "The actual source-averaged physical fourth-defect lower amplitude remains unproved. Lifetime jump certificates, fixed-root augmented IIC infinite overlap and exact killed-potential identities do not supply a uniform growing-source gain; no vacua-removal lower comparison is known here."
     },
     {
       "id": "O4",
@@ -137,9 +137,11 @@
       "statement": "Critical bubble divergence in d=3, implying susceptibility divergence",
       "evidence": [
         "input/sources/magnetic-saturation-mesoscopic-defect.json",
-        "input/sources/schur-pinning-capacity.json"
+        "input/sources/schur-pinning-capacity.json",
+        "input/sources/augmented-iic-infinite-overlap.json",
+        "input/sources/physical-iic-deficit-interface.json"
       ],
-      "note": "Duminil-Copin--Panis Theorem 1.8 is used only to make chi_N and the mesoscopic separation tend to infinity; it does not establish a positive limiting fourth defect."
+      "note": "Duminil-Copin--Panis v2 Theorem 1.8. Actual d=3 bubble divergence supplies susceptibility/partner escape and the fixed-root augmented second-moment theorem. No positive original fourth defect follows."
     },
     {
       "id": "GHS_NONNEGATIVE_FIELDS",
@@ -242,6 +244,15 @@
         "input/sources/iic-fixed-target-localization.json"
       ],
       "note": "Panis v1 Lemma 2.3, Proposition 2.5, Theorems 3.1, 5.1, 5.3 and Definition 5.2 P2. Only one regular remote subsequence is used; no all-direction ratio or one-endedness assumption."
+    },
+    {
+      "id": "SUBCRITICAL_FOURIER_IR",
+      "status": "established_input",
+      "statement": "Nonnegative subcritical nearest-neighbor Fourier density with uniform bound C/E(k) for beta_c/2<=beta<beta_c.",
+      "evidence": [
+        "input/sources/augmented-iic-infinite-overlap.json"
+      ],
+      "note": "ADC v4 Section 5.2, (5.7)-(5.14), Proposition 5.2. The critical dominated spectral-measure passage and fixed shift L2 statement are separate deductions; no pointwise critical Fourier-series limit."
     }
   ],
   "claims": [
@@ -1346,7 +1357,7 @@
       "proofs": [
         "work/native-fusion-obstruction.md"
       ],
-      "note": "One-edge conditional hitting/loss ratio can diverge; four-vertex path has intrinsic sum3433/54>2B4=560/9. The retained-ratio interface and general A<=2delta remain open and are not refuted."
+      "note": "The published one-edge conditional and four-path stripped-intrinsic counterexamples remain valid. A later separate retained-local counterexample now also rejects the ratio-retaining local sufficient condition. The global same-source A<=2delta is still open."
     },
     {
       "id": "NATIVE_REFLECTED_AUGMENTED_SCREEN",
@@ -1389,9 +1400,94 @@
         "work/review-iic-fixed-target-localization.md"
       ],
       "note": "IF14-IF17: for x,y in Lambda_H and R>=4H+4, G(x,y)e_xy(R)<=C/R and the IIC global-but-not-local probability has the same bound. Each face uses a separate symmetric free exhaustion of a fixed cylinder. This optional quantitative input is unnecessary for qualitative IF3-IF13."
+    },
+    {
+      "id": "CRITICAL_COVARIANCE_FIXED_SHIFT_L2",
+      "title": "Critical Fourier density and square-summable fixed covariance shifts",
+      "status": "rechecked",
+      "requires": [
+        "SUBCRITICAL_FOURIER_IR",
+        "CURRENT"
+      ],
+      "proofs": [
+        "work/augmented-iic-infinite-overlap.md",
+        "work/review-augmented-iic-infinite-overlap.md"
+      ],
+      "note": "AO9-AO10: dominated spectral-measure limit from beta<beta_c; L_h<=C||h||_infinity for nonzero fixed shifts in d=3. G itself is not asserted to be in l2."
+    },
+    {
+      "id": "IIC_AUGMENTED_TWO_TARGET_OCCUPATION",
+      "title": "Fixed-root two-target upper occupation bound in the augmented current IIC",
+      "status": "rechecked",
+      "requires": [
+        "CURRENT",
+        "PANIS_CURRENT_IIC_INPUTS"
+      ],
+      "proofs": [
+        "work/augmented-iic-infinite-overlap.md",
+        "work/review-augmented-iic-infinite-overlap.md"
+      ],
+      "note": "AO5-AO6: ADC finite two-hit inequality is reconstructed and passed through fixed local windows and one regular partner sequence. No growing-target convergence assertion."
+    },
+    {
+      "id": "IIC_AUGMENTED_INFINITE_OVERLAP",
+      "title": "Uniform positive probability of infinitely many common vertices for fixed augmented IIC roots",
+      "status": "rechecked",
+      "requires": [
+        "IIC_AUGMENTED_FIXED_TARGET_LOCALIZATION",
+        "IIC_AUGMENTED_TWO_TARGET_OCCUPATION",
+        "CRITICAL_COVARIANCE_FIXED_SHIFT_L2",
+        "DCP_BUBBLE_DIVERGENCE"
+      ],
+      "proofs": [
+        "work/augmented-iic-infinite-overlap.md",
+        "work/review-augmented-iic-infinite-overlap.md"
+      ],
+      "note": "AO3 and AO7-AO16: G^2 positive-definiteness gives cube 512 and second moment 2048. Any fixed roots have infinite four-current component overlap with probability >=1/2048. Not connected intersection, probability one or a critical fourth-defect lower bound."
+    },
+    {
+      "id": "PHYSICAL_CURRENT_SOURCE_POTENTIAL_INTERFACE",
+      "title": "Exact original-source even-channel, physical connection and remaining-potential identities",
+      "status": "rechecked",
+      "requires": [
+        "CURRENT"
+      ],
+      "proofs": [
+        "work/physical-iic-deficit-interface.md",
+        "work/review-physical-iic-deficit-interface.md"
+      ],
+      "note": "PI1-PI19, PI25-PI27: eta=2(1-R), eta/2=E_Qx F_y^remaining/F_y, delta=E_(nu tensor nu)R=E_Q(original variance loss). The source-scale positive gain in PI26 is a sufficient unproved premise."
+    },
+    {
+      "id": "PHYSICAL_IIC_LOCAL_LIMINF_INTERFACE",
+      "title": "One-sided original two-IIC comparison under explicit partner escape",
+      "status": "rechecked",
+      "requires": [
+        "PHYSICAL_CURRENT_SOURCE_POTENTIAL_INTERFACE",
+        "PANIS_CURRENT_IIC_INPUTS",
+        "DCP_BUBBLE_DIVERGENCE"
+      ],
+      "proofs": [
+        "work/physical-iic-deficit-interface.md",
+        "work/review-physical-iic-deficit-interface.md"
+      ],
+      "note": "PI20-PI23: compact smooth plateau source forces partner escape; q_original-IIC(x,y)<=liminf_N R_N^*(x,y). Only fixed roots, local events and spin-defined free-volume limits. No reverse global passage or probability-one claim."
+    },
+    {
+      "id": "RETAINED_LOCAL_COVER_COUNTEREXAMPLE",
+      "title": "Full ambient partition ratios do not repair the local cover-fusion bound",
+      "status": "rechecked",
+      "requires": [
+        "CURRENT"
+      ],
+      "proofs": [
+        "work/retained-cover-fusion-obstruction.md",
+        "work/review-retained-cover-fusion-obstruction.md"
+      ],
+      "note": "Exact three-vertex path, central source one and tanh K=1/2: retained Lambda=49/144>2B4=32/144. Strict gap persists for small positive leaf sources. Global A=delta=1 in the base fixture, so A<=2delta remains open."
     }
   ],
-  "coverage": "The main claim graph retains its inherited proof qualifications and adds only the specifically reconstructed current-deletion inputs and new lifetime/failed-fusion results. Recovered publications are now indexed. All-unit survey links describe exact scope, not wholesale certification; supplemental source identifiers and unavailable history remain separately qualified. The fixed-target IIC batch adds only its specifically checked local IIC/FK/regular-annulus inputs, adopted reflected screen and ordered-limit consequences.",
+  "coverage": "The main claim graph retains its inherited proof qualifications and adds only the specifically reconstructed current-deletion inputs and new lifetime/failed-fusion results. Recovered publications are now indexed. All-unit survey links describe exact scope, not wholesale certification; supplemental source identifiers and unavailable history remain separately qualified. The fixed-target IIC batch adds only its specifically checked local IIC/FK/regular-annulus inputs, adopted reflected screen and ordered-limit consequences. The next batch independently proves fixed-root augmented infinite overlap, reconstructs the physical two-current source-potential interface, and refutes the ratio-retaining local cover bound. Its finite, local-limit and growing-source statements remain separate.",
   "review_date": "2026-10-07",
   "records": [
     {
@@ -1405,7 +1501,7 @@
       "title": "Exact obstructions to stronger native-fusion shortcuts",
       "proof": "work/native-fusion-obstruction.md",
       "source": "input/sources/native-fusion-obstruction.json",
-      "scope": "Actual Ising one-edge and four-vertex-path counterexamples reject only the stated conditional and stripped-intrinsic shortcuts. The same-source A<=2delta conjecture and retained-ratio local interface remain open.",
+      "scope": "The original one-edge and four-path counterexamples reject their specified stronger shortcuts. Their then-open retained local interface is subsequently refuted by the separate three-vertex note now indexed below; the global A<=2delta remains open.",
       "evidence_status": "published written derivation; exact finite source/current calculations and proof inspection, not a critical-lattice counterexample"
     },
     {
@@ -1414,6 +1510,27 @@
       "source": "input/sources/iic-fixed-target-localization.json",
       "scope": "Actual critical cubic free-state fixed-target identity and finite-list convergence with no assumed power law. The optional reflected C/R bound is inherited and localized. No history-adaptive growing-source lower amplitude or original CFT completion.",
       "evidence_status": "published written derivation; independently reviewed fixed-target theorem, with explicit primary and repository inputs"
+    },
+    {
+      "title": "Positive-probability infinite overlap of augmented current IICs",
+      "proof": "work/augmented-iic-infinite-overlap.md",
+      "source": "input/sources/augmented-iic-infinite-overlap.json",
+      "scope": "Actual d=3 fixed-root four-current overlap probability at least 1/2048; no original two-current or common-scale fourth-defect lower bound.",
+      "evidence_status": "published written derivation; full independent proof review and root reconstruction with exact primary inputs"
+    },
+    {
+      "title": "Physical two-current and killed source-potential interface",
+      "proof": "work/physical-iic-deficit-interface.md",
+      "source": "input/sources/physical-iic-deficit-interface.json",
+      "scope": "Exact finite source weights identify eta/2 with physical nonconnection and a remaining-potential ratio; critical passage is only local and one-sided. Growing-source gain remains an explicit hypothesis.",
+      "evidence_status": "published written derivation; inherited finite identities reconstructed and conservative IIC/partition deductions independently reviewed"
+    },
+    {
+      "title": "Counterexample to the retained local cover bound",
+      "proof": "work/retained-cover-fusion-obstruction.md",
+      "source": "input/sources/retained-cover-fusion-obstruction.json",
+      "scope": "A three-vertex tree refutes the local Lambda<=2B4 bound even with full environment factors; all-union compensation leaves the global same-source comparison open.",
+      "evidence_status": "published written derivation; exact analytic tree-current calculation with independent written review, not critical-lattice extrapolation"
     },
     {
       "title": "Published magnetic-resolvent persistence",
@@ -1509,16 +1626,17 @@
   ],
   "current_route": {
     "active": "Whole-lifetime critical original-variance jump probability / non-Gaussian defect",
-    "next": "Use the actual sourced-plus-vacuum deletion history at unchanged critical coupling to prove a positive limsup, then if possible liminf, for a jump >=epsilon times the ORIGINAL source variance somewhere before extinction. The new theorem gives delta >=(27/200)epsilon^4 p^2 with no deletion-count loss. Keep fixed finite source, outer free exhaustion, then source-scale limits in that order. The new one-IIC-plus-vacuum fixed-target localization is available as a geometric input; a prescribed growing-source or random-remainder transfer still requires a new estimate.",
-    "challenger": "Same-positive-source independent augmented/augmented meeting A_w versus physical delta_w, retaining ambient partition ratios. The peer native-odd/augmented bound concerns another law. Pointwise hitting/loss and the stripped intrinsic cover-fusion shortcuts have exact Ising counterexamples; the retained local interface and A_w<=2delta_w remain open.",
-    "parked": "Further clock constants, raw count horizons, local tree/cube decoration and extra small-graph tests without a native critical lower estimate. Ordered large-window capture may provide geometric input, but fixed-dilation full-sequence boundary-ratio smallness is disproved and not retried. O1/O2/O4/O5 retain their separate missing conclusions. Further fixed-target IIC variants are parked unless they supply a growing-source geometric interface for this lower estimate."
+    "next": "Obtain a positive actual critical original-source average sum_(x,y)nu_N(x)nu_N(y)R_N^*(x,y), equivalently a positive expected original variance loss. The physical interface gives R=1-E_Qx F_y^remaining/F_y and a sufficient near-source-scale pair gain; neither is proved. Alternatively prove a positive limsup, then liminf, for a macroscopic ORIGINAL-variance jump somewhere in the genuine complete deletion lifetime, which yields delta >=(27/200)epsilon^4 p^2. Keep finite source, outer free exhaustion and source-scale limits in order. Fixed-root four-current infinite overlap alone is not that estimate.",
+    "challenger": "Global same-positive-source independent full-augmented/full-augmented meeting A_w<=2delta_w. The peer odd-pairing law differs. Conditional pointwise, stripped intrinsic and now even ratio-retaining per-union cover bounds all have exact Ising counterexamples; a viable global proof must permit compensation across union sets or change its argument.",
+    "parked": "After two IIC auxiliary batches, further fixed-root geometry, radius constants and end-structure variants are parked unless they supply the original common-scale response. Also park clock constants, bare count horizons, local decoration and extra finite fixtures without an actual critical gain. The refuted local cover estimate is not retried; fixed-dilation full-sequence boundary-ratio smallness also stays rejected. O1/O2/O4/O5 keep their separate missing conclusions."
   },
   "warnings": [
     "CJN auxiliary inequality (43) has a checked counterexample; the main coupling-monotonicity assertion (7) is not refuted but has an unresolved proof gap. All imports remain conditional. Alternating Ursell signs are a separate input.",
     "The recovered overlap-boundary-historical capsule contains a stronger random-induced-domain Gibbs-uniqueness assertion. It is quarantined; live work/overlap-buffer-saturation.md uses only selected-free disintegration. Passing finite checks does not validate that stronger assertion.",
     "The local preset-cycle capsule and the published cycle-budget note are distinct versions. Preserve both; do not infer that the overlap-dependent extension was already included on main.",
     "A positive response for a modified model or a local auxiliary graph does not complete the fixed-lattice CFT proposition.",
-    "The inspected peer annealed theorem proves average D contraction and a linear m delta variance budget without CJN7; it does not repair deterministic fourth-cumulant monotonicity. The general same-source augmented/augmented A<=2delta conjecture is distinct from the valid native-odd/augmented comparison."
+    "The inspected peer annealed theorem proves average D contraction and a linear m delta variance budget without CJN7; it does not repair deterministic fourth-cumulant monotonicity. The general same-source augmented/augmented A<=2delta conjecture is distinct from the valid source-averaged direct odd/odd pairing comparison.",
+    "Fixed-root augmented IIC infinite overlap concerns four currents and an observation radius taken after the roots are fixed. The finite physical-current comparison points the opposite way for lower bounds. The retained local cover condition has a new exact counterexample; the global same-source A<=2delta remains open."
   ],
   "recovery_manifest": "input/recovery/manifest.json",
   "schema_version": 3,
