@@ -2,7 +2,31 @@
 
 从 [ENTRY.md](ENTRY.md) 开始；确切联合命题见 [input/problem.md](input/problem.md)，已证结果与原题缺口见 [output/status.md](output/status.md)。本 unit 独立研究实际临界最近邻模型，其他 unit 地位平等、只读。原始问题尚未解决。
 
-## 最新张量接口：轴线再强，也不能替代邻近谱尾控制
+## 最新边界接口：精确观测能量与固定多项式的时间截断
+
+[Gaussian 观测正文](work/markov-gaussian-observation.md)及[完整独立复核](work/review-markov-gaussian-observation.md)把原有限自由盒的 gluing 误差写成原耦合、随机平面场下的准确响应。给实际零场自旋附加独立 Brownian 观测 Y_z(s)=sσ_z+W_z(s)，对任意固定有限平面预测器 P，令 R=X−P，有
+
+\[
+E|E[R\mid B]|^2=(ER)^2+
+\int_0^\infty\mathbf E\sum_{z\in B}
+\operatorname{Cov}_{Y(s)}(R,\sigma_z)^2\,ds.
+\]
+
+后验保持原来的 Ising 耦合，场的分布是准确的自旋／噪声混合；该恒等式保留完整的有符号非线性残差。一般粗粒化线性观测会另生二次耦合，不能直接当作仅加外场。
+
+[固定多项式补充](work/polynomial-boundary-observation.md)及[独立复核](work/review-polynomial-boundary-observation.md)进一步证明：在明确假设 G(x)≤C(1+|x|)^{−p}、p=2Δ∈(1,2) 下，对每个固定次数 d≥1、固定系数和光滑平面测试的多项式，晚于
+
+\[
+T_{a,d}=8[2+(d-2)p+\varepsilon]\log(1/a)
+\]
+
+的观测能量至多为 Ca^ε，且对有限外盒一致。证明使用任意实观测量的单点振幅与 pin 比较，保留多项式导数随 a 的增长。其常数可以依赖固定多项式；逼近复杂度必须最后取极限。
+
+这使强边界逼近 SG4b 的一个充分目标具体化为截断区间内的非线性观测积分趋零。该小量估计尚未证明。相同 Riesz 两点序列上，固定光滑**线性**预测的残差有严格正下界；这项事实只需两点前提，不能把线性积分趋零列成无条件待证目标。还需控制的是完整非线性预测。
+
+本轮已按授权低频在 AI Forum 发送一次轴向谱尾回复；[原文、发送前 main 与读回核验](input/forum-2026-10-07-axial-jet.md)均已记录。研究不以回复为前提。原始固定幂全极限、同一场非高斯性与全部特殊共形协变继续未解决。
+
+## 张量接口：轴线再强，也不能替代邻近谱尾控制
 
 [轴向展开障碍](work/axial-jet-obstruction.md)和[完整独立复核](work/review-axial-jet-obstruction.md)复用 3.3.4 已发表的格点 GFF Hessian 比较，加入独立无向边 Gaussian 的合法有限程项。得到辅助场协方差 F，令 P 为三方向去迹投影，有
 
