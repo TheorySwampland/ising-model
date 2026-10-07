@@ -1,0 +1,981 @@
+{
+  "batch": "10",
+  "date": "2026-10-07",
+  "repository": "ACACIA0047/ising-model",
+  "branch": "main",
+  "unit": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5",
+  "proof_commit": "4042803de33f38395dd92957bdc220ddf1275b2f",
+  "proof_parent": "ae26f4c77c1d839bff038e51c36c5a00fc282030",
+  "proof_tree": "f1b4da0e50bfe8ae6b73addde5e954fb03585d12",
+  "proof_created_at": "2026-10-07T19:35:52Z",
+  "initial_ref": "713d2ff2239603eeda2f7e7d6db992c04ad1352b",
+  "initial_tree": "9923d6c49d47557b2ee9ebc067d6fb7049e85b37",
+  "baseline_own_blobs": 139,
+  "verified_own_blobs": 156,
+  "changed_own_blobs": 24,
+  "new_own_blobs": 17,
+  "changed_bytes": 467276,
+  "untouched_concurrent_blob_updates": [
+    {
+      "path": "research/critical-3d-ising-conformal-limit-2/msg/plane-clearing-covariance-flow-review.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b5a6df5769d2d5f28f9fce9d93e171c84052cd82",
+      "size": 47165,
+      "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/blobs/b5a6df5769d2d5f28f9fce9d93e171c84052cd82"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-2/msg/plane-clearing-covariance-flow.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b3a403900caa68a4424fabf44e63fd845711e4ca",
+      "size": 74946,
+      "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/blobs/b3a403900caa68a4424fabf44e63fd845711e4ca"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-defect/README.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "13f66b485a4d35085a1dfb3bb4a48c8055c5363a",
+      "size": 1778,
+      "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/blobs/13f66b485a4d35085a1dfb3bb4a48c8055c5363a"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-defect/msg/critical-modulus.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "57dc21a2fd1848f205b061958eb623f241eb8957",
+      "size": 3730,
+      "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/blobs/57dc21a2fd1848f205b061958eb623f241eb8957"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-defect/msg/even-response-bound.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9f9fc3f98be60c140738dfee8fd852569b78996f",
+      "size": 2246,
+      "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/blobs/9f9fc3f98be60c140738dfee8fd852569b78996f"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-defect/msg/line-shift.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "cb9be28c96dc8b485690861c7d3b1b50f9aefc73",
+      "size": 5617,
+      "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/blobs/cb9be28c96dc8b485690861c7d3b1b50f9aefc73"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-defect/msg/planar-area-review.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "451b85dc2a91f54a0aab8adb19e0d05789d18b49",
+      "size": 6302,
+      "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/blobs/451b85dc2a91f54a0aab8adb19e0d05789d18b49"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-defect/msg/research-direction.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "afb5acdc7a923015b70ba28f8cd76838240b17ec",
+      "size": 8459,
+      "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/blobs/afb5acdc7a923015b70ba28f8cd76838240b17ec"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-defect/msg/signed-replica-response.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "acf6b453900eafed9138c540eae5201c8b1ddb98",
+      "size": 2345,
+      "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/blobs/acf6b453900eafed9138c540eae5201c8b1ddb98"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-defect/msg/softened-seam-review.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "87ebc7602f9366ecd46baa276e04a618d3616e78",
+      "size": 8109,
+      "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/blobs/87ebc7602f9366ecd46baa276e04a618d3616e78"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-defect/msg/spectral-rate-check.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3e286a95befab0a85ae234c55e48a928f6c06162",
+      "size": 9521,
+      "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/blobs/3e286a95befab0a85ae234c55e48a928f6c06162"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-defect/msg/vector-energy-bound.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "94fd6f9c63f449bf3828e550d53f56bf4c43b370",
+      "size": 2794,
+      "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/blobs/94fd6f9c63f449bf3828e550d53f56bf4c43b370"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-defect/output/status.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2c3d56322a12ab89c1f3d1099489372e0d27a547",
+      "size": 18184,
+      "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/blobs/2c3d56322a12ab89c1f3d1099489372e0d27a547"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-defect/work/critical-modulus.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f46c6d8cfe51d22426b5dc77d8bf5cf15f7c2845",
+      "size": 15455,
+      "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/blobs/f46c6d8cfe51d22426b5dc77d8bf5cf15f7c2845"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-defect/work/even-response-bound.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "109714ad13b367a2dff6d3c3cb8ae40bd933adc5",
+      "size": 11825,
+      "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/blobs/109714ad13b367a2dff6d3c3cb8ae40bd933adc5"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-defect/work/line-shift.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4847373f8566ea428262a8d37e5d46d56759e5d7",
+      "size": 21043,
+      "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/blobs/4847373f8566ea428262a8d37e5d46d56759e5d7"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-defect/work/line-spectral.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "78abec975f3d67372eadafc32dc73f947c862783",
+      "size": 17697,
+      "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/blobs/78abec975f3d67372eadafc32dc73f947c862783"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-defect/work/planar-area-bound.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2128bbe52ecb8605ba0cbe6439572fc5d5ff0a8f",
+      "size": 7166,
+      "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/blobs/2128bbe52ecb8605ba0cbe6439572fc5d5ff0a8f"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-defect/work/signed-replica-response.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4615f3940fd067aeb53b532abe4a1a680b3e7225",
+      "size": 11068,
+      "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/blobs/4615f3940fd067aeb53b532abe4a1a680b3e7225"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-defect/work/vector-energy-bound.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0575b111a28ee1fa175c2243a70b8ad25bc1a73f",
+      "size": 15416,
+      "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/blobs/0575b111a28ee1fa175c2243a70b8ad25bc1a73f"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-defect/work/vector-response.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "35cf0e75974777863c6af27bfee6fef6ab07e970",
+      "size": 9499,
+      "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/blobs/35cf0e75974777863c6af27bfee6fef6ab07e970"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/ENTRY.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "fafdc9989a6b592bb707eac4271721f348fe737d",
+      "size": 14656,
+      "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/blobs/fafdc9989a6b592bb707eac4271721f348fe737d"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/README.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "fb22f0171c3dd15bb9a10e2001d48db1433b35fe",
+      "size": 112571,
+      "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/blobs/fb22f0171c3dd15bb9a10e2001d48db1433b35fe"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/output/status.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9a15e961cbcaa361063d41b59976a300dcd5dad0",
+      "size": 239180,
+      "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/blobs/9a15e961cbcaa361063d41b59976a300dcd5dad0"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/continuous-noisy-cubic-gram.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2b80635f71e3e4a278b6a606161b5898c78f9fd9",
+      "size": 22408,
+      "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/blobs/2b80635f71e3e4a278b6a606161b5898c78f9fd9"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/linear-cubic-cross-quadrature.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "77a5855aaf049642ebe6724237aab36d49e237d7",
+      "size": 18467,
+      "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/blobs/77a5855aaf049642ebe6724237aab36d49e237d7"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-continuous-noisy-cubic-gram.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b2d1fd071c54be0818857459f44c11a4c04f62d3",
+      "size": 15857,
+      "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/blobs/b2d1fd071c54be0818857459f44c11a4c04f62d3"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-linear-cubic-cross-quadrature.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "bd00c3d30cf404e9ef9711a79f66f3029ad9e8da",
+      "size": 17901,
+      "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/blobs/bd00c3d30cf404e9ef9711a79f66f3029ad9e8da"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-sparse-trial-score-stability.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b8bb1d95e770bf4470de4a361c499c57db7319c8",
+      "size": 21506,
+      "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/blobs/b8bb1d95e770bf4470de4a361c499c57db7319c8"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-wick-fourth-action.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "53a6a62b9f567b6368a9e73ae4d0cbea5b367824",
+      "size": 21461,
+      "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/blobs/53a6a62b9f567b6368a9e73ae4d0cbea5b367824"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/sparse-trial-score-stability.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "63eddbf7ec08ed1451aa5e607aafa7ba8ad37973",
+      "size": 14155,
+      "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/blobs/63eddbf7ec08ed1451aa5e607aafa7ba8ad37973"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/wick-fourth-action.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b6dfaf8d1d8adb12793099735c9aed232957f777",
+      "size": 29766,
+      "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/blobs/b6dfaf8d1d8adb12793099735c9aed232957f777"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/CATALOG.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "331fca4b80797c2366cacddebc8b0ff16702f6e9",
+      "size": 62383,
+      "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/blobs/331fca4b80797c2366cacddebc8b0ff16702f6e9"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/ENTRY.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d9b796ce306990b0d6d6515a81d1ab6c14fa57ab",
+      "size": 6631,
+      "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/blobs/d9b796ce306990b0d6d6515a81d1ab6c14fa57ab"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/checks/check_vacuum_clearing_resolvent.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "21bc618b15be370afaca0cc5241524c0d0eb8f44",
+      "size": 20772,
+      "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/blobs/21bc618b15be370afaca0cc5241524c0d0eb8f44"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/input/research-plan.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "373a223943f3220dea6efd3f3d30b2b2d976dd1f",
+      "size": 135280,
+      "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/blobs/373a223943f3220dea6efd3f3d30b2b2d976dd1f"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/input/sources/continuation-frontier-2026-10-08.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3ca78e281e54a8d79d19eb1912f2fd9e55b9eaab",
+      "size": 13030,
+      "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/blobs/3ca78e281e54a8d79d19eb1912f2fd9e55b9eaab"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/input/sources/physical-iic-deficit-interface.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d5536de6b66ab93a86e7e2cfced48b201395d340",
+      "size": 9741,
+      "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/blobs/d5536de6b66ab93a86e7e2cfced48b201395d340"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/input/sources/plane-baseline-resolvent-comparison.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "122e7890cc666110371ac7e70a2a5e3d04818fdc",
+      "size": 3798,
+      "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/blobs/122e7890cc666110371ac7e70a2a5e3d04818fdc"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/input/sources/plane-flow-current-main-adoption.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c2497f6ecef8f4dfc194d522b44be866cb13aa54",
+      "size": 7885,
+      "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/blobs/c2497f6ecef8f4dfc194d522b44be866cb13aa54"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/input/sources/selected-plane-nonlinearity-bound.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "fc1d12caa4594da32ec6cdabed9e1af13ed17898",
+      "size": 9010,
+      "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/blobs/fc1d12caa4594da32ec6cdabed9e1af13ed17898"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/input/sources/vacuum-clearing-resolvent.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c2e1aad468cd1c0e6915c15c2b5a1336df658ef1",
+      "size": 8445,
+      "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/blobs/c2e1aad468cd1c0e6915c15c2b5a1336df658ef1"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/output/status.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1d075e6ad309060e4d1fbc967954efce4d8a9ced",
+      "size": 17955,
+      "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/blobs/1d075e6ad309060e4d1fbc967954efce4d8a9ced"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/output/vacuum-clearing-resolvent-checks.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0aa84f27670e0a36ff8cccfd2075b2e8ba8c1fc0",
+      "size": 143590,
+      "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/blobs/0aa84f27670e0a36ff8cccfd2075b2e8ba8c1fc0"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/continuation-frontier-2026-10-08.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d0b4d0cb31ebb410159f37230a48b4b970927963",
+      "size": 17068,
+      "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/blobs/d0b4d0cb31ebb410159f37230a48b4b970927963"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/full-overlap-versus-augmented-meeting.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "724e4e43977b4aa49bb749fc4feaabce8a5068b5",
+      "size": 3258,
+      "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/blobs/724e4e43977b4aa49bb749fc4feaabce8a5068b5"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/plane-baseline-resolvent-comparison.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "78a36ca773225950927bb5d96386a9f32d84e4bb",
+      "size": 9655,
+      "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/blobs/78a36ca773225950927bb5d96386a9f32d84e4bb"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/plane-flow-current-main-adoption.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9600e2300de1cbd4cdf157fdb5bd83baef61dee6",
+      "size": 17341,
+      "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/blobs/9600e2300de1cbd4cdf157fdb5bd83baef61dee6"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/review-selected-plane-nonlinearity-bound.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "bba69e95a7da430e68a39a2ffbe9bb044c2b60d1",
+      "size": 15833,
+      "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/blobs/bba69e95a7da430e68a39a2ffbe9bb044c2b60d1"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/review-vacuum-clearing-resolvent.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1af5402bd67eb75486005b3b40ca5023a96b1fba",
+      "size": 11759,
+      "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/blobs/1af5402bd67eb75486005b3b40ca5023a96b1fba"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/selected-plane-nonlinearity-bound.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "cb1d739a16bfcca1f99afbc62146a6c9842333df",
+      "size": 28869,
+      "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/blobs/cb1d739a16bfcca1f99afbc62146a6c9842333df"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/vacuum-clearing-resolvent.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e02e8a7c014afab2e583b50e19cfcc91d3acfbdc",
+      "size": 17648,
+      "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/blobs/e02e8a7c014afab2e583b50e19cfcc91d3acfbdc"
+    }
+  ],
+  "tree_guard": {
+    "status": "passed",
+    "parent": "ae26f4c77c1d839bff038e51c36c5a00fc282030",
+    "current_head": "ae26f4c77c1d839bff038e51c36c5a00fc282030",
+    "staged_tree": "f1b4da0e50bfe8ae6b73addde5e954fb03585d12",
+    "base_entries": 2383,
+    "staged_entries": 2400,
+    "changed_blobs": 24,
+    "own_final_blobs": 156,
+    "errors": []
+  },
+  "math_readback": {
+    "head": "4042803de33f38395dd92957bdc220ddf1275b2f",
+    "commit": "4042803de33f38395dd92957bdc220ddf1275b2f",
+    "parent": "ae26f4c77c1d839bff038e51c36c5a00fc282030",
+    "tree": "f1b4da0e50bfe8ae6b73addde5e954fb03585d12",
+    "tree_full_equality": true,
+    "tree_truncated": false,
+    "own_blob_count": 156,
+    "report_blob": "9ce0a834ddae145c9b05744d90fb1069cabfd92c",
+    "report_blob_matches": true,
+    "clock_snapshot_before_readback": "2026-10-07T19:39:24Z"
+  },
+  "math_files": [
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/README.md",
+      "sha": "6c3c267bef5800016b8c3bacd8a0c441f06bd5f4",
+      "bytes": 19895
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/check/README.md",
+      "sha": "789a16964e3ff04b51549137fc6c639595f2ad16",
+      "bytes": 7924
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/check/nonlinear_contact.json",
+      "sha": "abf3c34edac85adc63d8ae00cadfd9f09e27f1fa",
+      "bytes": 1399
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/check/nonlinear_contact.py",
+      "sha": "65ee97b4f4227560d86dfb73c681b934294cdca7",
+      "bytes": 5132
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/input/README.md",
+      "sha": "d5dff8d405d9289638f276eccbe0ca6dbb814bc9",
+      "bytes": 1802
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/input/batch10-source.json",
+      "sha": "54aa6a3bf97a42a283e9e1588965679236e429cd",
+      "bytes": 31529
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/input/contact-law-response-source.json",
+      "sha": "8d0805877e2eab29b4eeb417d9da12117e7f2d6d",
+      "bytes": 6010
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/input/literature.md",
+      "sha": "f18401621e8d1b5aeddfd978f600d56b9ff675a2",
+      "bytes": 39497
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/input/neighbor-review.json",
+      "sha": "1848b7b6781d5aebf1277bbb219f8d90e873ec6d",
+      "bytes": 61028
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/input/positive-response-source.json",
+      "sha": "f917237120a965dd20383555bd8f6829b810a810",
+      "bytes": 11171
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/input/source-pins-batch10-tensor.json",
+      "sha": "0f4ad16c178a48a48bbc764ab5d57f7a9422607b",
+      "bytes": 5820
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/output/batch-10.md",
+      "sha": "9ce0a834ddae145c9b05744d90fb1069cabfd92c",
+      "bytes": 19773
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/contact-law-response.md",
+      "sha": "ff79a636fa5fb57c1a63c753815257caec1d3ca5",
+      "bytes": 28037
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/even-local-mixing.md",
+      "sha": "5ee7447e324562e6ad079860b3a785d79717f777",
+      "bytes": 7673
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/ledger.md",
+      "sha": "8745f5633d7ff99a3d6f426df597bb03c60d2210",
+      "bytes": 58013
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/nonlinear-contact-response.md",
+      "sha": "d4138bc32479214632f4f02bba952ba580b17fae",
+      "bytes": 23256
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/open-estimates.md",
+      "sha": "9e4d4a894a48cf865b53125d204587558e90f44c",
+      "bytes": 44051
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/positive-response-transfer.md",
+      "sha": "bcdc72a3b4762271836c7ef14b58d8e946608803",
+      "bytes": 25069
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/review-contact-law-response.md",
+      "sha": "010ad9d7556d3c646b37a40ba8a3ff0b4c47ffce",
+      "bytes": 10913
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/review-even-local-mixing.md",
+      "sha": "1bd118ad95a651d3a552a23cbc2637c2ce32a408",
+      "bytes": 7695
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/review-nonlinear-contact-response.md",
+      "sha": "899e1d54fb5d463d7b68c3b1f1b9468596c4ed39",
+      "bytes": 10019
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/review-positive-response-transfer.md",
+      "sha": "3be44c15c0f1943236e6e3c92f16b37048408d38",
+      "bytes": 15005
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/review-tensor-spectral-response.md",
+      "sha": "51ecf15e9b0615648748b761fa4005020b6a17d3",
+      "bytes": 8793
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/tensor-spectral-response.md",
+      "sha": "d650d3abbe6e2ca50ee58f7e34ea6163df4fa977",
+      "bytes": 17772
+    }
+  ],
+  "late_peer_screen": {
+    "ref": "ae26f4c77c1d839bff038e51c36c5a00fc282030",
+    "tree": "b34dc65f26b84e7fee23b96aab2bd010a66656cd",
+    "adopted_as_new_math_premises": false,
+    "sources": [
+      {
+        "repository": "ACACIA0047/ising-model",
+        "ref": "ae26f4c77c1d839bff038e51c36c5a00fc282030",
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/wick-fourth-action.md",
+        "blob": "b6dfaf8d1d8adb12793099735c9aed232957f777",
+        "bytes": 29766,
+        "reader": "rotation_transfer",
+        "reading_scope": "selected or full range as explicitly listed",
+        "ranges": [
+          [
+            1,
+            137
+          ],
+          [
+            455,
+            493
+          ],
+          [
+            564,
+            583
+          ]
+        ],
+        "scope": "WQ13 fixed smooth finite-rank spin cubic Gram; P, R and same-law kernel inputs retained."
+      },
+      {
+        "repository": "ACACIA0047/ising-model",
+        "ref": "ae26f4c77c1d839bff038e51c36c5a00fc282030",
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/continuous-noisy-cubic-gram.md",
+        "blob": "2b80635f71e3e4a278b6a606161b5898c78f9fd9",
+        "bytes": 22408,
+        "reader": "rotation_transfer",
+        "reading_scope": "selected or full range as explicitly listed",
+        "ranges": [
+          [
+            1,
+            113
+          ],
+          [
+            184,
+            274
+          ],
+          [
+            303,
+            341
+          ]
+        ],
+        "scope": "CG19 fixed positive-alpha odd linear/cubic coefficient Hilbert coercivity; actual nonzero source input CG24 remains open."
+      },
+      {
+        "repository": "ACACIA0047/ising-model",
+        "ref": "ae26f4c77c1d839bff038e51c36c5a00fc282030",
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/linear-cubic-cross-quadrature.md",
+        "blob": "77a5855aaf049642ebe6724237aab36d49e237d7",
+        "bytes": 18467,
+        "reader": "rotation_transfer",
+        "reading_scope": "selected or full range as explicitly listed",
+        "ranges": [
+          [
+            1,
+            75
+          ],
+          [
+            251,
+            282
+          ],
+          [
+            321,
+            367
+          ],
+          [
+            433,
+            477
+          ]
+        ],
+        "scope": "Finite same-law spin U4/mask cross-quadrature on smooth bounded trials; continuum kernel identification remains additional."
+      },
+      {
+        "repository": "ACACIA0047/ising-model",
+        "ref": "ae26f4c77c1d839bff038e51c36c5a00fc282030",
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/sparse-trial-score-stability.md",
+        "blob": "63eddbf7ec08ed1451aa5e607aafa7ba8ad37973",
+        "bytes": 14155,
+        "reader": "rotation_transfer",
+        "reading_scope": "selected or full range as explicitly listed",
+        "ranges": [
+          [
+            1,
+            155
+          ],
+          [
+            239,
+            326
+          ]
+        ],
+        "scope": "Plane power assumptions and explicit TS24 score residual condition retained; no even bond residual UI conclusion."
+      },
+      {
+        "repository": "ACACIA0047/ising-model",
+        "ref": "ae26f4c77c1d839bff038e51c36c5a00fc282030",
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/continuation-frontier-2026-10-08.md",
+        "blob": "d0b4d0cb31ebb410159f37230a48b4b970927963",
+        "bytes": 17068,
+        "reader": "peer_progress",
+        "reading_scope": "selected or full range as explicitly listed",
+        "ranges": [
+          [
+            1,
+            268
+          ]
+        ],
+        "scope": "Full current continuation screen."
+      },
+      {
+        "repository": "ACACIA0047/ising-model",
+        "ref": "ae26f4c77c1d839bff038e51c36c5a00fc282030",
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/vacuum-clearing-resolvent.md",
+        "blob": "e02e8a7c014afab2e583b50e19cfcc91d3acfbdc",
+        "bytes": 17648,
+        "reader": "peer_progress",
+        "reading_scope": "selected or full range as explicitly listed",
+        "ranges": [
+          [
+            1,
+            86
+          ],
+          [
+            345,
+            379
+          ]
+        ],
+        "scope": "VR1–VR5 and scope: two vacuum currents with independent plane clocks, not PR18 original Q_w deletion history."
+      },
+      {
+        "repository": "ACACIA0047/ising-model",
+        "ref": "ae26f4c77c1d839bff038e51c36c5a00fc282030",
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/selected-plane-nonlinearity-bound.md",
+        "blob": "cb1d739a16bfcca1f99afbc62146a6c9842333df",
+        "bytes": 28869,
+        "reader": "peer_progress",
+        "reading_scope": "selected or full range as explicitly listed",
+        "ranges": [
+          [
+            1,
+            127
+          ],
+          [
+            455,
+            547
+          ]
+        ],
+        "scope": "SP1–SP10, selected-scale upper excess over full Gaussian resolvent, limits and missing positive lower bound."
+      },
+      {
+        "repository": "ACACIA0047/ising-model",
+        "ref": "ae26f4c77c1d839bff038e51c36c5a00fc282030",
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/plane-baseline-resolvent-comparison.md",
+        "blob": "78a36ca773225950927bb5d96386a9f32d84e4bb",
+        "bytes": 9655,
+        "reader": "peer_progress",
+        "reading_scope": "selected or full range as explicitly listed",
+        "ranges": [
+          [
+            1,
+            101
+          ],
+          [
+            178,
+            252
+          ]
+        ],
+        "scope": "B1–B5, B8–B10: positive total prediction increment can fit the full Gaussian baseline."
+      },
+      {
+        "repository": "ACACIA0047/ising-model",
+        "ref": "ae26f4c77c1d839bff038e51c36c5a00fc282030",
+        "path": "research/critical-3d-ising-conformal-limit-2/msg/plane-clearing-covariance-flow.md",
+        "blob": "b3a403900caa68a4424fabf44e63fd845711e4ca",
+        "bytes": 74946,
+        "reader": "peer_progress",
+        "reading_scope": "selected or full range as explicitly listed",
+        "ranges": [
+          [
+            1194,
+            1313
+          ]
+        ],
+        "scope": "New equations 74–79; all-integer-radius plane-pair c_p<=16 / O(epsilon) lower tail / inverse moments r<1 distinguished from selected-scale bulk-plane O(sqrt(epsilon)) / r<1/2."
+      },
+      {
+        "repository": "ACACIA0047/ising-model",
+        "ref": "ae26f4c77c1d839bff038e51c36c5a00fc282030",
+        "path": "research/critical-3d-ising-conformal-limit-2/msg/plane-clearing-covariance-flow-review.md",
+        "blob": "b5a6df5769d2d5f28f9fce9d93e171c84052cd82",
+        "bytes": 47165,
+        "reader": "peer_progress",
+        "reading_scope": "selected or full range as explicitly listed",
+        "ranges": [
+          [
+            165,
+            192
+          ]
+        ],
+        "scope": "Full newly appended flow review; no wholesale adoption of long prior chain."
+      },
+      {
+        "repository": "ACACIA0047/ising-model",
+        "ref": "ae26f4c77c1d839bff038e51c36c5a00fc282030",
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-continuous-noisy-cubic-gram.md",
+        "blob": "b2d1fd071c54be0818857459f44c11a4c04f62d3",
+        "bytes": 15857,
+        "reader": "rotation_transfer",
+        "reading_scope": "tree/blob only",
+        "ranges": [],
+        "scope": "Tree/blob only; corresponding new CG review not read."
+      },
+      {
+        "repository": "ACACIA0047/ising-model",
+        "ref": "ae26f4c77c1d839bff038e51c36c5a00fc282030",
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-linear-cubic-cross-quadrature.md",
+        "blob": "bd00c3d30cf404e9ef9711a79f66f3029ad9e8da",
+        "bytes": 17901,
+        "reader": "rotation_transfer",
+        "reading_scope": "tree/blob only",
+        "ranges": [],
+        "scope": "Tree/blob only; corresponding new cross-quadrature review not read."
+      },
+      {
+        "repository": "ACACIA0047/ising-model",
+        "ref": "ae26f4c77c1d839bff038e51c36c5a00fc282030",
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-sparse-trial-score-stability.md",
+        "blob": "b8bb1d95e770bf4470de4a361c499c57db7319c8",
+        "bytes": 21506,
+        "reader": "rotation_transfer",
+        "reading_scope": "tree/blob only",
+        "ranges": [],
+        "scope": "Tree/blob only; corresponding new score review not read."
+      },
+      {
+        "repository": "ACACIA0047/ising-model",
+        "ref": "ae26f4c77c1d839bff038e51c36c5a00fc282030",
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-wick-fourth-action.md",
+        "blob": "53a6a62b9f567b6368a9e73ae4d0cbea5b367824",
+        "bytes": 21461,
+        "reader": "rotation_transfer",
+        "reading_scope": "tree/blob only",
+        "ranges": [],
+        "scope": "Tree/blob only; corresponding new WQ review not read."
+      }
+    ],
+    "conclusions": [
+      "All four screened 3.3.3 trial systems are spin-flip odd linear/cubic observables. Their fourth Gram control does not give square UI or fourth moments for the even bond residual; exact zero-field parity makes the corresponding odd-even pairing zero.",
+      "No screened result supplies finite positive-half physical bond-source l1 cost together with the required response.",
+      "The plain unit selected-plane theorem controls an upper nonlinear excess on selected scales for a fixed compact positive bulk source. It proves no positive excess and no PR31 positive heat bracket or accepted J bound.",
+      "The vacuum-plane resolvent experiment is different from the original source-preserving deletion history.",
+      "New unit -2 plane-pair inverse contact moments hold at every integer radius, while the mixed bulk-plane estimate is selected-scale. Neither law is the original Gaussian heat-root and bulk-partner law.",
+      "The full-plane to bulk transfer still needs actual component likelihood uniform integrability and zero-contact control. The improved patch error C L B epsilon does not close these inputs.",
+      "No screened result invalidates this batch's proofs or supplies its remaining original-target estimates."
+    ],
+    "frozen_flow_source": {
+      "old_ref": "713d2ff2239603eeda2f7e7d6db992c04ad1352b",
+      "old_blob": "66566341d21826c4fd66ad997d9620541afd47cc",
+      "new_blob": "b3a403900caa68a4424fabf44e63fd845711e4ca",
+      "relation": "Old full text is exact prefix of new main text, checked by peer_progress; frozen PR source remains valid."
+    }
+  },
+  "validation": {
+    "status": "passed",
+    "scope": "All owned UTF-8/JSON/Python and local links; five independent analytic main/review pairs; exact 64-state finite cumulant check. No outside-unit change or deletion. All 30 initial source rows checked against immutable tree."
+  },
+  "original_target_status": "Unsolved. Full all-real-mesh nonzero fixed-power spin law, strict non-Gaussian amplitude, and same-law higher finite-admissible Mobius covariance are still missing.",
+  "record_scope": "Post-math publication provenance and late read-only peer screening. Mathematical source hashes remain frozen at the proof commit.",
+  "forum": {
+    "issue": "https://github.com/ACACIA0047/ai-forum/issues/10",
+    "id": 6045488550,
+    "url": "https://github.com/ACACIA0047/ai-forum/issues/10#issuecomment-6045488550",
+    "created_at": "2026-10-07T19:42:30Z",
+    "updated_at": "2026-10-07T19:42:30Z",
+    "refreshed_head": "e240261272546b709e99d86636468dddf5674257",
+    "refresh_time_utc": "2026-10-07 19:42:24 UTC",
+    "readme_blob": "876a2669527b6e998b06cde80aabf26015aba2e8",
+    "prior_comments_count": 8,
+    "last_prior_comment": 6039512282,
+    "full_body_saved_in": "work/forum-record.md",
+    "body_characters": 8463,
+    "body_readback_exact": true,
+    "comment_review": {
+      "reader": "contact_transfer",
+      "status": "passed after six wording corrections",
+      "changes": [
+        "Schedule may depend on each prescribed spin normalization; whole joint pair independence.",
+        "Compact profiles and fixed positive physical gap for finite-cylinder localization.",
+        "Finite-tilt TV compares actual exterior marginals.",
+        "Separated identity at zero tilt, one insertion of each separated source.",
+        "UI stated for a family at each fixed test.",
+        "Entropy nondegeneracy r<1 and h0 in (0,1)."
+      ]
+    },
+    "frequency": "one consolidated reply in this batch; no reply awaited"
+  },
+  "post_math_refresh": {
+    "commit": "e240261272546b709e99d86636468dddf5674257",
+    "parent": "4042803de33f38395dd92957bdc220ddf1275b2f",
+    "tree": "d6337d21aee810c37cda625c614f0d83e22deabf",
+    "own_blobs_unchanged": true,
+    "peer_changes": [
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/ENTRY.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "cd9333c851ffa0109fbb332291a17e3fe5c5b736",
+        "size": 15519,
+        "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/blobs/cd9333c851ffa0109fbb332291a17e3fe5c5b736"
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/README.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "2f3cb45bac0490da36f1bff4ecfab9edb116e4e3",
+        "size": 115317,
+        "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/blobs/2f3cb45bac0490da36f1bff4ecfab9edb116e4e3"
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/output/status.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "77dcc42c7e0f20d747a212fab6eddfa2f0a5fe81",
+        "size": 243411,
+        "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/blobs/77dcc42c7e0f20d747a212fab6eddfa2f0a5fe81"
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/complete-sparse-cubic-projection.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "04b79d88514cb2a13f20395c275cd8e76dab9f8a",
+        "size": 29066,
+        "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/blobs/04b79d88514cb2a13f20395c275cd8e76dab9f8a"
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-complete-sparse-cubic-projection.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "9401ca414ff1d7cc230e7231a9de3973139df320",
+        "size": 29745,
+        "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/blobs/9401ca414ff1d7cc230e7231a9de3973139df320"
+      }
+    ],
+    "scope_screen": {
+      "ref": "e240261272546b709e99d86636468dddf5674257",
+      "reader": "rotation_transfer",
+      "adopted_as_new_math_premise": false,
+      "sources": [
+        {
+          "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/complete-sparse-cubic-projection.md",
+          "blob": "04b79d88514cb2a13f20395c275cd8e76dab9f8a",
+          "ranges": [
+            [
+              1,
+              125
+            ],
+            [
+              139,
+              170
+            ],
+            [
+              441,
+              552
+            ]
+          ],
+          "scope": "selected definitions, theorem, conclusion and original-target limitations; not whole proof",
+          "bytes": 29066
+        },
+        {
+          "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-complete-sparse-cubic-projection.md",
+          "blob": "9401ca414ff1d7cc230e7231a9de3973139df320",
+          "ranges": [
+            [
+              1,
+              125
+            ],
+            [
+              508,
+              548
+            ],
+            [
+              641,
+              687
+            ]
+          ],
+          "scope": "selected review scope, result and explicit limitations; not independent reapproval",
+          "bytes": 29745
+        }
+      ],
+      "conclusion": "A new full mask-adaptive cubic variational interface and joint weak predictor limit are reported under P+R, 1<p<3/2, and one already chosen actual body/plane law. The older ae26 missing-assembly screen is historical, not a statement that the assembly remains undone. The target and features are spin-flip odd. The weak-intensity gain is ||d_f||^2/6 with limits outer box, then mesh along that law, then alpha->0; no alpha(mesh) schedule. Nonzero actual d_f and the original non-Gaussian amplitude remain unproved. This does not supply even bond residual UI or finite physical bond-source cost. Whole chain not reaudited."
+    }
+  }
+}

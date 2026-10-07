@@ -14,6 +14,10 @@
 
 ### 补充背景
 
+2026-10-07 [完整稀疏三次投影 SC1–SC40](work/complete-sparse-cubic-projection.md)及[682 行完整非作者审查](work/review-complete-sparse-cubic-projection.md)已完成。在实际两点 (P)、同序列 Riesz (R)、1<p<3/2 和一个固定的实际 body/plane 场律下，全部 mask-adaptive 一次／三次系数的微观最优能量严格趋于连续完整 Gram 最优值，实际最优预测器与固定场／记录测试联合弱收敛。新证明补齐同律 u₄/u₆ 强 L²、正间距 body-to-three-plane source、全部残差与 TS 最优值夹逼；超出完整线性的弱强度首项为 ||d_f||²_{Sym³L²(ρ)}/6，其中 d_f 是同律混合四累积量核。两处审查修订已记录。这里仍未证明实际 d_f 非零、F、完整后验充分性或 SCT；下方“综合稿待审”等旧段落由本条和最新状态接续。
+
+2026-10-07 四个三次正规方程组件及各自完整非作者审查已发布：[连续完整 Gram CG](work/continuous-noisy-cubic-gram.md)、[双向交叉求积 KQ](work/linear-cubic-cross-quadrature.md)、[Wick／四累积量作用 WQ](work/wick-fourth-action.md)、[稠密试探分数 TS](work/sparse-trial-score-stability.md)。CG 对同一连续 noisy trace 给 Γ_α≥diag(αI,α³I/6)；KQ/WQ 保留全部实际 mask 重复标签，补齐固定试探的其余作用块与正规序场意义。TS 在 1<p<3/2 下以先格距、再稠密试探、最后坏 mask 阈值的顺序传递最优值；残差识别仍为独立输入。完整微观三次投影综合稿正单独复核，原始 F、严格非高斯幅度及 SCT 仍未关闭。
+
 2026-10-07 [SR 随机协方差行界](work/sparse-row-norm.md)、[CO 六累积量全部碰撞层](work/overlapping-sixth-cumulants.md)与[BF 三元组波动及格点均值](work/disjoint-triple-fluctuation.md)连同三份完整独审已接续 NK。SR 给固定矩阶一致界与任意固定多项式坏 mask 预算；CO 用一个正半定 majorant 覆盖共享一、二、三个点，证明自然有界 trial 的碰撞残差均方≤Ca^p。BF 精确计数 Bernoulli 共享输入，保留两个 unordered 1/6 因子，将完整 U₆ mask action 化为确定性格点六核积分，误差≤Ca^η，1<p<5/3、0<η<2−6p/5。该右端仍是格点核；完整连续正规方程另行推进。
 
 2026-10-07 [有限六累积量及稀疏逆稳定性 NK1–NK33](work/normal-ordered-kernel-notes.md)、[全文非作者独审](work/review-normal-ordered-kernel.md)和[独立六环证明 SE](work/six-cycle-envelope-audit.md)已补上新的核输入。有限实际 U₆ 满足 −W^{¬e}≤U₆≤2W^{¬e}，平方不超过六十个无向六环乘积之和的 576 倍；全部形式重复标签保留。平面 (P) 下六点体积 L² 的范围为 p<5/3，四点为 p<3/2。1<p<3/2 时重叠 cross Gram 有确定性算子界、其余部分有平均 HS 界，结合 TC 得正规序完整线性／三次逆矩阵的概率紧性；尚非完整最优三次极限。

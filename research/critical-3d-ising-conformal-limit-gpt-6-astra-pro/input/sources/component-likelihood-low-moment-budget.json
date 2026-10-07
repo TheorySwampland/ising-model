@@ -1,0 +1,93 @@
+{
+  "unit": "Ising 3.3.1",
+  "date": "2026-10-08",
+  "research_checkpoint": "ae26f4c77c1d839bff038e51c36c5a00fc282030",
+  "obligations": [
+    "O3"
+  ],
+  "original_problem_status": "O1-O5 remain open. No positive critical fourth-defect amplitude is proved.",
+  "publication": "Introduced by this natural research batch; find its immutable introducing commit with git log --diff-filter=A -- the proof path.",
+  "scope": "Exact finite full-current source transfer, and an entire family of actual critical straight connected supports with fixed original macroscopic source profiles.",
+  "result": [
+    "A finite path gives E_Qp[L log L]=2 ell log coth(beta), ruling out a graph-universal finite entropy shortcut through the parity-singular full-current law.",
+    "On every positive-coupling tree, A_uv A_p<=2 A_up A_vp, with ordered repeated plane marks and sharp factor two; no arbitrary cyclic extension.",
+    "For all axis-normal induced straight supports in a fixed macroscopic cube that meet both prescribed blocks, all q moments through q_lo=2+8 log cosh(beta_c)/log coth(beta_c)>2 have vanishing total contribution.",
+    "The whole family entropy tends to zero exponentially times R^(1/2), using the crossing-even-current partition subseries, and its second moment is at most O(R^(-5/2)).",
+    "The sufficient low-q and peer high-q thresholds are separated by 10[beta_c-log cosh(beta_c)]/log coth(beta_c)>0."
+  ],
+  "hypotheses": [
+    "u_R(x)=u(x/R), v_R(x)=v(x/R), where fixed nonzero nonnegative smooth u,v are supported in the two prescribed opposite blocks.",
+    "Actual selected square-root-contact radii from the inspected Hardy/MMS construction; fixed K and fixed queried patch multiplier L>=K.",
+    "Each complete support keeps the exterior partition ratio, full integer multiplicities and marked diagonals.",
+    "Take genuine free outer boxes first at each fixed R,L,K, then the selected R limit."
+  ],
+  "internal_inputs": [
+    {
+      "path": "../critical-3d-ising-conformal-limit-2/msg/plane-vacuum-clearing.md",
+      "git_blob": "f858933975587f6cb144c791107958c9fa82beb7",
+      "commit": "ae26f4c77c1d839bff038e51c36c5a00fc282030",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/ae26f4c77c1d839bff038e51c36c5a00fc282030/research/critical-3d-ising-conformal-limit-2/msg/plane-vacuum-clearing.md",
+      "used": "(53)-(61) exact component factorization, original normalizers, closed-record passage and the actual high-q straight-path obstruction; new cutoff, tree and family bounds are proved in LM1-LM18.",
+      "role": "proof input"
+    },
+    {
+      "path": "../critical-3d-ising-conformal-limit-2/msg/plane-vacuum-clearing-review.md",
+      "git_blob": "cec1d3abc5c4b4ddca5fba64c9b3373345f14598",
+      "commit": "ae26f4c77c1d839bff038e51c36c5a00fc282030",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/ae26f4c77c1d839bff038e51c36c5a00fc282030/research/critical-3d-ising-conformal-limit-2/msg/plane-vacuum-clearing-review.md",
+      "used": "Corresponding likelihood/high-moment review read as corroboration; exact formulas independently recomputed.",
+      "role": "review evidence, not a substitute for proof"
+    },
+    {
+      "path": "../critical-3d-ising-conformal-limit-2/msg/plane-clearing-covariance-flow.md",
+      "git_blob": "b3a403900caa68a4424fabf44e63fd845711e4ca",
+      "commit": "ae26f4c77c1d839bff038e51c36c5a00fc282030",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/ae26f4c77c1d839bff038e51c36c5a00fc282030/research/critical-3d-ising-conformal-limit-2/msg/plane-clearing-covariance-flow.md",
+      "used": "(74)-(79) source normalizers and enlarged-patch plane variance/clock comparison; these are not bulk density moment bounds.",
+      "role": "proof input"
+    },
+    {
+      "path": "../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/square-root-plane-contacts.md",
+      "git_blob": "77a199ed444beac95363118679e9e1748b455c94",
+      "commit": "ae26f4c77c1d839bff038e51c36c5a00fc282030",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/ae26f4c77c1d839bff038e51c36c5a00fc282030/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/square-root-plane-contacts.md",
+      "used": "SQ5-SQ15 actual selected envelope and source normalizers; fixed-block lower covariance distances remain below n.",
+      "role": "proof input"
+    },
+    {
+      "path": "../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/critical-bubble-hardy-growth.md",
+      "git_blob": "fc7b6a9e885b49b49d32bb7dbfece789aa22b1da",
+      "commit": "ae26f4c77c1d839bff038e51c36c5a00fc282030",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/ae26f4c77c1d839bff038e51c36c5a00fc282030/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/critical-bubble-hardy-growth.md",
+      "used": "H1-H15 complete logarithmic bubble proof read and its weighted Hardy/Cauchy-Schwarz calculation independently reconstructed in this batch. H3/H16-H21 were read but not used. DCP (1.13) retains its accepted primary audit.",
+      "role": "proof input"
+    },
+    {
+      "path": "input/sources/pinned-ghs-macroscopic-defect.json",
+      "git_blob": "da406851bde3f75dd33f91665b9b6d5535db5923",
+      "commit": "ae26f4c77c1d839bff038e51c36c5a00fc282030",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/ae26f4c77c1d839bff038e51c36c5a00fc282030/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/input/sources/pinned-ghs-macroscopic-defect.json",
+      "used": "Retained primary provenance of DCP (1.13), MMS and L(beta_c)=infinity.",
+      "role": "primary audit locator"
+    }
+  ],
+  "verification": {
+    "kind": "Complete analytic derivation and final-file independent mathematical review; no numerical beta_c or simulation input.",
+    "proof": "work/component-likelihood-low-moment-budget.md",
+    "independent_review": "work/review-component-likelihood-low-moment-budget.md",
+    "scope": "LM1-LM18, all current factors, R powers, family counting and ordered limits.",
+    "files": {
+      "work/component-likelihood-low-moment-budget.md": {
+        "bytes": 12944,
+        "git_blob": "3d4e3dcbf6a0bd1e507e9678f8302e38a5b86555",
+        "sha256": "6a658e8b6f2cfc53ad39d115ee8dbe072f2d6bcbbb7eefa1921a2b4aac388b54"
+      },
+      "work/review-component-likelihood-low-moment-budget.md": {
+        "bytes": 9696,
+        "git_blob": "c550680d3faf8a1e74b17a7d049ee5f605e4648b",
+        "sha256": "fd1fe07f932853a2de10bf6ecc278634642122ad62f9b2619b59ddd4cecaf903"
+      }
+    }
+  },
+  "remaining": "No global support entropy or UI estimate; bent, branched and cyclic supports are outside the theorem, and mixed contact tails do not bound the tree likelihood product."
+}

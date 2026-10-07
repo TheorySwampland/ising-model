@@ -208,6 +208,7 @@
 
 - [出版方/DOI](https://doi.org/10.1007/BF01651330) 已核元数据及摘要，未把未取得的 PDF 当作逐页核验。所需有限 Ising association 在 [cluster-transfer.md](../work/cluster-transfer.md) 中由单调热浴更新直接给出完整证明。
 - 对两个有界 Lipschitz 柱函数，四个单调协方差给常数 1 的协方差上界，之后的多项式和完整张量聚类由本单元独立推导。
+- 第十批已取得并直接阅读 [1971 年原文 PDF](https://math.bme.hu/~balint/oktatas/perkolacio/percolation_papers/fortuin_kasteleyn_ginibre.pdf) 的 Proposition 1，核对关联性前提；此前仅元数据的历史读取状态不被倒改。四个 FKG 组合、振荡常数 1/4 与准局部延拓在本批 NC7、EL3、DR14 分别写出证明。
 
 ## L25：自由态单调耗尽的 GKS 形式
 
@@ -320,3 +321,13 @@
 第八批核验日期：2026-10-07。L13 的 Biermé–Durieu–Wang 原始 v1 PDF 重新打开，补核 Lemma 5.2 和 Theorem 5.1 的强 \(\mathcal S'\) 紧性范围。ADC v4 的有限 switching (3.7)、MMS 与 Theorem 5.6 已由根节点及独立分支再核；热迹使用真实三维 \(p=1\) 而非额外 Gaussian 前提。peer 方法的完整固定 ref/blob 和采用范围保存在 neighbor-review.json；论坛未同步的二次动量张量余项只是后续待核输入。
 
 第九批核验日期：2026-10-07。L13 的 Biermé–Durieu–Wang 原始 v1 PDF 再核 Theorem 2.1、强／弱 Borel 关系与完整随机分布 law 的特征泛函识别，用于 contact-noise 的有限维正 Gaussian 去卷积后的全场构造。正定性由实际有限条件区块证明，不由这个一般概率定理假定。L18 的 DSS Theorem 1.1 / Corollary 1.3 重新直接打开，用于有限 signed Hessian、两点 Schur 与非负场 Loewner 比较；L35 的配对 Lee–Yang 乘积及 2、12、24 常数在本 unit 独立重算。ADC v4 的 Prop.5.1、Theorem 5.6、有限 switching 及 fixed-source infinite-volume 范围再核；其四维 triviality 未用于三维。所有 peer 来源及晚到并行结果的读取范围另见 [neighbor-review.json](neighbor-review.json) 与各独审。
+
+## L38：固定偶集合的有限图 switching 分割
+
+**Sébastien Ott, Yvan Velenik**, *Asymptotics of even-even correlations in the Ising model*, arXiv:1804.08323v3（2020-03-25 修订版）；Probability Theory and Related Fields **175** (2019), 309–340。
+
+- [作者全文 PDF](https://www.unige.ch/~velenik/papers/OV18.pdf)；[arXiv 元数据](https://arxiv.org/abs/1804.08323)。root 与两位非作者分支分别打开并阅读有限 current 定义、Lemma 2.1、式 (4) 和 Lemma 2.3／式 (7) 的完整证明。
+- 采用的是有限零场铁磁图上的奇子集分割上界。先用完整 source 分量的偶奇性和 switching，再丢掉分离指标，给 EL1；固定集合下的有限和直接通过自由穷竭，所以可在原临界态使用。论文的次临界 OZ 渐近、路径耦合和不相交渐近未被用于临界点。
+- [even-local-mixing.md](../work/even-local-mixing.md) 对每个奇—奇因子使用 L24 的振荡比较，再以有限 even Walsh 展开得到固定 cylinder 的 r⁻² 上界。实际局部接触系数恰是固定偶函数，故可把既有条件协方差的 L² 自平均率加强到 N⁻¹。没有得到随支撑增长一致的常数。
+
+第十批核验日期：2026-10-07。正响应分支另直接读取 ADC arXiv:1912.07973v4 的 §3.2、附录 A 两目标范围，以及 Duminil-Copin–Panis arXiv:2404.05700v2 的 Theorem 1.8 与 (1.35)–(1.41)，只用于核对物理／增强方向和实际三维泡图发散。固定根 IIC 构造的历史输入明确保留，不由这些核验重新证明。完整源和范围见 [positive-response-source.json](positive-response-source.json)；本批没有得到原 heat 根律下的严格交叠或相互作用小量。

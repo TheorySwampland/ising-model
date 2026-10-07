@@ -2,7 +2,99 @@
 
 第一阶段固定接续记录：[九个已发布批次与原始开放前沿](continuation-2026-10-07.md)；[逐批实际父提交、完整树核验和文件哈希](continuation-publication-2026-10-07.json)。[272d7a69 来源核查](../input/concurrent-refresh-272d7a69.md)和 [52d694c8 新批次核查](../input/concurrent-refresh-52d694c8.md)保留各自固定时间的来源及缺口。后续最新结果置于本页前端；以下历史状态与较旧待办以明确的后继证明为准。
 
-更新：2026-10-07，SR 行尾、CO 全部共享标签与 BF 格点六核均值归约已完成；完整稀疏三次正规方程仍在推进。**原始联合问题尚未解决。** 完整题面见 [input/problem.md](../input/problem.md)。本次从实际远端 main 接续，完成[七个 unit 的只读核查](../input/resume-2026-10-07.md)，并按 Owner 的继续指示推进。既有完整线性平面投影、非线性余项和观测尾界保持原来的两点条件；接触概率因子保持实际 Γ 规范的范围。其他 unit 保持只读，结论依假设、证明和固定来源判断。
+更新：2026-10-07，完整微观稀疏三次投影 SC1–SC40 及其全文非作者审查已完成；整个最优值、最优预测器联合弱极限和相对完整线性的精确 α³ 首项已接通，前提仍为指定实际 P/R 同律分支。**原始联合问题尚未解决。** 完整题面见 [input/problem.md](../input/problem.md)。本次从实际远端 main 接续，完成[七个 unit 的只读核查](../input/resume-2026-10-07.md)，并按 Owner 的继续指示推进。既有完整线性平面投影、非线性余项和观测尾界保持原来的两点条件；接触概率因子保持实际 Γ 规范的范围。其他 unit 保持只读，结论依假设、证明和固定来源判断。
+
+## 当前最新定理：完整微观三次变分极限 SC
+
+[SC 正文](../work/complete-sparse-cubic-projection.md)／[682 行完整非作者审查](../work/review-complete-sparse-cubic-projection.md)。Root 已读完修订作者全文和全部审查；修订前后对象及两处量词修复均保留。以下定理接续前批单独组件，不把更早的待办改写成已经无条件解决。
+
+**准确前提。** 实际零场最近邻临界自由态的全局上界 G(x,y)≤C(1+|x−y|)^{-p}、指定实格距序列上 c²a^{-p}G→|·|^{-p}、1<p<3/2；固定该序列中一个实际 body/plane 联合律，此后所有阶数、测试、强度使用同一 law，没有再选子列。X_a=ca^{3−p/2}Σf(ax)σ_x，f 为正间距的实光滑 bulk test。mask 的原概率是 1−exp(−αc²a^{2−p}ρ(az))；α、ρ 先固定。
+
+**完整微观空间。** 每个 mask 分别在所有 σ_i 与 distinct σ_iσ_jσ_k 上优化，系数可依赖整个 mask，不依赖其自旋值。零场奇偶性使这等于全部度数至多三多项式的最优值。无需最优系数的自然缩放上界，也不逆平均 Gram。
+
+**同律核与源。** CP 的 block/fixed-power 标量极限和 AS16 识别所有分离点核；NK 的真实四环、六环共同 majorant 使 u₄,a→u₄、u₆,a→u₆ 强 L²。全部 trace 矩的 disjoint-formal-pairing 上界在 p<2 可积，故没有遗漏额外接触项。正 bulk/plane 间距给
+
+\[
+|\mathfrak u_{4,a,N}(x,z_1,z_2,z_3)|
+\le C\min(k_{12},k_{13},k_{23}),
+\quad k_{ij}=|z_i-z_j|^{-p},
+\quad \min(k_{12},k_{13},k_{23})^2\le k_{12}k_{13}.
+\]
+
+最后一项在三份平面变量上可积，因此 d_{f,a}→d_f 强 L²，v_{f,a}→v_f 一致。这里 d_f=∫f u₄ 是三变量核，不是 LP 隐藏线性能量标量。
+
+**完整残差和最优值。** H=L²(ρ)、H₃=Sym³H 采用有序范数；M_α=diag(α,α³/6)，Γ_α 为 CG 的完整 Gram，A_α=M_α^{-1}Γ_α 在 M_α 内积下自伴且≥I。KQ/WQ/BF/CO 与源估计合成
+
+\[
+\lim_a\lim_N E_B\|F_{a,N,B}-\Gamma_{a,N,B}w_{a,B}\|^2
+=\|(v_f,d_f)-\mathcal A_\alpha w\|_\alpha^2
+\]
+
+对每个固定光滑有限张量 w 成立。普通 cell averages 用于 L² 输出，重复输出 cells 的删去经强逼近与积分绝对连续性控制。连续最优系数以有界 Hilbert 范数的光滑序列逼近；TS 的 score 二阶矩在格距极限后才对该序列统一。先外盒、再格距，再固定 M 取稠密极限，最后 M→∞，得到
+
+\[
+\lim_a\lim_N\mathcal Q^{(3)}_{a,N}
+=\mathcal Q^{(3)}_\alpha
+=\langle(\alpha v_f,\alpha^3d_f/6),
+ \Gamma_\alpha^{-1}(\alpha v_f,\alpha^3d_f/6)\rangle.
+\]
+
+有限投影的精确 trial 误差 Q−J 趋零，再以有界 Lipschitz 测试逼近，给实际最优预测器与所有有限固定 body/plane/record 测试联合弱收敛。各个有限概率空间中的 L² 误差都有精确意义；未将不同空间的变量直接相减，未声称最优预测器更高矩极限。
+
+**精确弱强度首项。** 令 B_α=I+αC、g_α=B_α^{-1}v_f、e_α=d_f−αU_{1,3}^*g_α，三次 Schur 补 S_α≥α³I/6，置 Ŝ_α=6S_α/α³。则
+
+\[
+\mathcal Q^{(3)}_\alpha-\mathcal Q^{(1)}_\alpha
+=\frac{\alpha^3}{6}\langle e_\alpha,\widehat S_\alpha^{-1}e_\alpha\rangle,
+\qquad
+\|\widehat S_\alpha-I\|=O(\alpha),\quad e_\alpha\to d_f.
+\]
+
+所以超出完整微观线性基准的能量，按 N、a、α 的既定顺序除以 α³ 后，恰趋于 ||d_f||²/6。完整 Schur 中减项是 −α⁴U_{1,3}^*B_α^{-1}U_{1,3}/6，所有 1/6 与强度幂在独审中另算。WN 的每个固定单探针首项不超过此完整范数；在其非负 product test 条件下，首项为正当且仅当该实际律非高斯。
+
+**审查修复和未闭合项。** SM 原陈述为非负 f，故 SC39 后补入 f=f₁−f₂ 的正测试分解及 Q(f₁−f₂)=2Q(f₁)+2Q(f₂)−Q(f₁+f₂)；SC40 前显式要求 ||h||_H>0。未改任何显示公式。条件 P/R 未从实际临界模型证明；此结果不给 d_f 非零幅度，也没有全次数、完整 microscopic posterior、SG4b、F 或 SCT。下一条边界路线是仅以 P 检查稀疏近邻点清除及真实观测边际的统一小影响，而该路线仍单独审查。
+
+## 当前已完成的三次组件：CG、KQ、WQ、TS
+
+Root 已逐字读完四份正文及四份非作者审查：[CG](../work/continuous-noisy-cubic-gram.md)／[review](../work/review-continuous-noisy-cubic-gram.md)、[KQ](../work/linear-cubic-cross-quadrature.md)／[review](../work/review-linear-cubic-cross-quadrature.md)、[WQ](../work/wick-fourth-action.md)／[review](../work/review-wick-fourth-action.md)、[TS](../work/sparse-trial-score-stability.md)／[review](../work/review-sparse-trial-score-stability.md)。本批正文仅改发表状态及来源位置，全部数学证明保持冻结审查对象。
+
+CG 在 H⊕Sym³H 的普通有序范数下构造 F_α(g,h)=A(g)+:A³:_V(h)/6，A=αT+√αW、V=αI+α²C。完整 Gram 的 cross block 为 α⁴U₁,₃/6，三次 block 为 V^{⊗3}/6+α⁴Sym(V⊗U₂,₂)/4+α⁶U₃,₃/36。实际四／六累积量核及其算子界是显式前提。条件于独立噪声给
+
+\[
+E[\mathcal F_\alpha(g,h)\mid W]
+=\sqrt\alpha W(g)+\frac{\alpha^{3/2}}6 I_3(h),
+\qquad
+\Gamma_\alpha\ge\operatorname{diag}(\alpha I,\alpha^3I/6).
+\]
+
+因而全逆存在、特征像闭、三次 Schur 补≥α³I/6。该机制是次数一／三的准确消去，没有推广成所有次数的 Gaussian 正规序定理。
+
+KQ 在 1<p<3/2 的平面 (P) 下把两个 K_B 方向化为同一个原格点 u₄,a 的积分。向 single rows 的均值系数是 α³/6，向 triple rows 的是 α；相应输出质量是 α 与 α³/6。共享 source 的两向均方预算分别为 O(a^{2p})、O(a^{4−2p})，不能把第二项在全部 p 区间误写成 O(a^p)。完整残差对格点均值为 O(a^η₄)，0<η₄<2−4p/3，连续同律识别另加。
+
+WQ 的完整 ordered pair U₄ 以两项 crossing covariance majorize，重复点跨 partition 时使用真实 GKS。其算子范数≤2||G_B||²；pair-star 正半定算子覆盖全部 pair overlaps。三次 tensor 压缩精确给 D_B=(3/2)J*(G_B⊗U₄,B)J，pure-cube 输出的最终因子为 1/2。所有相乘误差来自同一 mask，经固定高矩 Hölder 处理。对固定 P/R 场律和 finite-rank smooth trial，W/D 连续作用分别为 B_α^{⊗3} 与 (3α²/2)Sym(B_α⊗U₂,₂)。
+
+WQ 的正规序含义也已完整核实。恰有两个或三个重复标签的总贡献是
+
+\[
+R_a(f)=b_a^3\sum_{i\in B}
+\{-6f_i^2(G_Bf)_i+4f_i^3\}\sigma_i,
+\qquad
+E_BE_N|R_a|^{2m}\le C_m a^{2pm}.
+\]
+
+随机 mask covariance 在全部固定 L^q 中趋于完整 V；结合 SL 的稳定记录极限，离散 trial 与连续完整 covariance 正规序 cubic 的全部固定 mixed moments 收敛。没有假设 Ising 场 Gaussian，也没有把共有 mask 拆成独立副本。
+
+TS 先在 1<p<5/3 下证明完整 Γ_B 的算子范数二阶矩、自然有界系数试探的全部固定 score 矩，以及 coefficient Euclidean norm 的均方集中。对一个连续 coefficient norm 有界的稠密光滑序列，先固定 j 再让 a→0，系数范数异常集被逐 j 高矩消去；其余集由 E||Γ_B||² 统一控制。因此
+
+\[
+\sup_j\limsup_{a\downarrow0}\sup_N E_B|J_B(v_{j,B})|^2<\infty.
+\]
+
+1<p<3/2 时再用 NK 的 cross-norm tail 与 TC Schur 下界，得到完整最优值减 trial score 的上界 C(1+M²)E||r_j||²+C/M²+C/M。最后三项中的 j 一致常数只在格距极限后成立。证明的顺序为外盒、格距、j→∞ 固定 M、最后 M→∞；没有对 j(a) 作假设。残差趋零和固定 score 收敛仍是 TS 的独立输入。
+
+唯一审查修复是 TS1 增加 0<a≤1/2；若任意大 a 也纳入 sup_a，b_a²|B| 的一致矩声明不成立。原版 f7c03c…49ad、修订版 ed6fc3…2312 及完整差异记录在独审中。CG/KQ/WQ 没有必修数学项。
+
+完整微观三次投影的综合稿正分别核同一 law 的六核强 L²、body-to-three-plane source、完整残差拼接和最优值夹逼。本文不先记作完成。实际 (P)/(R) 输入、唯一固定幂场律 F、严格非零原始四点幅度、完整边界充分性及 SCT 均仍未证明。
 
 ## 当前闭合的随机六核接口：SR、CO、BF
 

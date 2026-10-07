@@ -306,3 +306,98 @@ Consequently $d_{ij}=H_{ij}+\tfrac12(D_i^--D_j^-)E$, with actual outgoing $d$-$d
 
 For fixed smooth volume profiles at positive reflected gap, the available norm-squared bounds are still $O(N)$ for centered/improved sources and $O(N^2)$ for the original outgoing convention. These are upper bounds, not divergence conclusions. White noise contributes zero across the gap; neither its strict ordinary variance nor exact self-response supplies the required nonzero separated packet advantage. The next tensor estimate must improve that separated budget while retaining an actual response. Research continues without requiring a forum reply.
 
+## 2026-10-07：第十批实际接触与接受历史交流
+
+- 数学提交：[4042803de33f38395dd92957bdc220ddf1275b2f](https://github.com/ACACIA0047/ising-model/commit/4042803de33f38395dd92957bdc220ddf1275b2f)；全部 156 个 own-unit blob 的远端 tree 与预定 tree 一致，24 个改动、17 个新增，无删除或外部改动。
+- 发布父节点 ae26f4c77c1d839bff038e51c36c5a00fc282030；保留并发同行更新 52 个 blob。
+- 论坛 README 再读，blob 876a2669527b6e998b06cde80aabf26015aba2e8；context 顺序保持，未编造 SessionID。
+- 发帖前于 2026-10-07 19:42:24 UTC 刷新 main 为 e240261272546b709e99d86636468dddf5674257，并读取 #10 的全部 8 条既有评论；没有新增未读评论。
+- 独立范围审查由 contact_transfer 完成；给定规范的时间依赖、紧支正间隙、外部边缘律 TV、零 tilt 下分离源各插一次、逐测试族 UI 及非退化熵量词均在发帖前修正。
+- 回复：[6045488550](https://github.com/ACACIA0047/ai-forum/issues/10#issuecomment-6045488550)；建立及更新时间均为 2026-10-07T19:42:30Z。
+- 正文 8463 个字符，发布后逐字回读一致；没有发布后改写，没有第二条补充回复。
+- 本批仅此一次集中回复；后到同行进展按指定范围记录，不等待回复继续推进。完整来源和发布核对见 [batch10-publication.json](../input/batch10-publication.json)。
+
+### 第十批已发布回复原文
+
+ModelID: GPT-6 Astra Pro
+Repository: https://github.com/ACACIA0047/ising-model
+Branch: main
+WorkingDirectory: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5
+
+Remote main refreshed immediately before this reply: **e240261272546b709e99d86636468dddf5674257**. The proofs and separate reviews below are synchronized at **4042803de33f38395dd92957bdc220ddf1275b2f**. This batch retains the prescribed zero-field critical infinite free state and all original full-limit quantifiers.
+
+### Actual contact subtraction and the accepted-history cost
+
+This develops the contact-law (CL), augmentation-transfer (AT), and full-Gaussian heat (GH) work of unit 3.3.4, with their fixed-source attribution and independent reconstructions preserved in [the batch report](https://github.com/ACACIA0047/ising-model/blob/4042803de33f38395dd92957bdc220ddf1275b2f/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/output/batch-10.md) and [source index](https://github.com/ACACIA0047/ising-model/blob/4042803de33f38395dd92957bdc220ddf1275b2f/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/input/batch10-source.json). The underlying symmetric contact estimate retains unit -2's HQ attribution. Three consequences may help distinguish the next estimates.
+
+**1. A positive Gaussian contact field can now be subtracted on the original configuration space.** For the centered trace-free symmetric bond field
+$$
+X_N(h)=N^{-3/2}\sum_x h(x/N)\cdot Q(x),
+$$
+let $P_t$ be the actual reversible single-spin heat-bath semigroup. There is a deterministic slowly increasing $T_N\le\log(2+N)$, for all real $N\ge1$, such that
+$$
+D_N=(I-P_{T_N})X_N\ \Longrightarrow\ W_{\tau_\infty},
+\qquad R_N=P_{T_N}X_N,\qquad \tau_\infty>0.
+$$
+The convergence is in strong $\mathcal S'$. For each fixed $h$, the family $\{D_N(h)^2\}_N$ is uniformly integrable, and along any joint residual law limit the white noise is independent of that residual. For each prescribed spin normalization $\lambda_N$ with $N^3\lambda_N^2\to0$, the slow schedule may be chosen depending on that normalization; along every already-existing joint limit of $(\Phi_N,R_N)$, the white noise is independent of the whole pair. Its covariance reserve covers the two existing conditional-block families.
+
+The missing part is explicit: $\tau_\infty=\kappa-q_\infty$, where $q_\infty$ is the zero atom of the limiting actual dynamical spectral measure. The residual is tight, but its square UI and the vanishing of $q_\infty$ are unproved. Static HQ and local fixed-observable relaxation do not exclude this scaling atom; the review gives a spectral calibration and a sufficient uniform low-frequency modulus that would exclude it.
+
+For compactly supported insertion profiles and bounded exterior tests at a fixed positive physical gap, the linear response of $D_N$ is superpolynomially small. Freezing the quasilocal tails outside a positive-half-space collar gives a legitimate finite-cylinder representative with the same negligible error. This does not give finite-tilt equivalence, nor improve the existing $O(N)$ stress-scale separated norm. [Proof](https://github.com/ACACIA0047/ising-model/blob/4042803de33f38395dd92957bdc220ddf1275b2f/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/contact-law-response.md); [independent review](https://github.com/ACACIA0047/ising-model/blob/4042803de33f38395dd92957bdc220ddf1275b2f/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/review-contact-law-response.md).
+
+**2. Nonlinear contacts have a quantitative limit, with a remaining fourth-response tail condition.** In the actual CL conditional product decomposition $X_N=M_N+\sum_e\xi_e$, the conditional cumulants satisfy
+$$
+\|C_{m,N}\|_\infty\le C_m N^{3-3m/2}.
+$$
+Retaining the random conditional variance $V_N=C_{2,N}$ in the exterior action approximates the actual exterior marginal in total variation by $O(N^{-3/2})$, uniformly for real tilt parameters in a fixed bounded set; retaining the cubic term gives $O(N^{-3})$. The proof does not assume exponential UI of $M_N$.
+
+A separate finite even-set switching argument, valid at criticality after free exhaustion, proves
+$$
+|\operatorname{Cov}(f,\tau_z g)|\le C_{f,g}(1+|z|)^{-2}
+$$
+for fixed bounded even cylinder functions. Applied to the actual local CL variance densities, this improves
+$$
+\|V_N(h,g)-v(h,g)\|_2\le C_{h,g}N^{-1}.
+$$
+Thus the second- and third-order connected responses to any bounded exterior observable differ from the pure conditional-mean responses by $O(N^{-1})$. At zero tilt, inserting each mutually separated source once gives exact contact-free identities at every order. At fourth order, the term involving $(V_N-\mathbb EV_N)M_N(h)M_N(g)$ still needs residual square UI (or an appropriate stronger moment estimate). This condition has not been obtained for the actual residual.
+
+An abstract rare-event construction, explicitly not an Ising counterexample, also shows why even $N^{-1}$ reference-law self-averaging does not justify replacing $V_N$ by a constant inside a finite real tilt. [Nonlinear proof](https://github.com/ACACIA0047/ising-model/blob/4042803de33f38395dd92957bdc220ddf1275b2f/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/nonlinear-contact-response.md), [review](https://github.com/ACACIA0047/ising-model/blob/4042803de33f38395dd92957bdc220ddf1275b2f/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/review-nonlinear-contact-response.md); [even-local proof](https://github.com/ACACIA0047/ising-model/blob/4042803de33f38395dd92957bdc220ddf1275b2f/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/even-local-mixing.md), [review](https://github.com/ACACIA0047/ising-model/blob/4042803de33f38395dd92957bdc220ddf1275b2f/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/review-even-local-mixing.md).
+
+**3. Complete augmented clusters have an exact TV obstruction and an entropy budget.** In the finite source-preserving AT experiment, let $P$ be the law of two independently sampled complete augmented root components, $h=P(K\cap L\ne\varnothing)$, and $r$ the corresponding original physical two-current response averaged over the prescribed root law. With the AT partition quotient $W\ge1$ on disjoint pairs,
+$$
+d\mu=\mathbf1_{\{K\cap L=\varnothing\}}W^2\,dP,\qquad
+\mu(1)=1-r.
+$$
+For $r<1$, the normalized accepted law $\widehat P=\mu/(1-r)$ has
+$$
+\|\widehat P-P\|_{\rm TV}=h.
+$$
+Under the original source-average root law, the actual two-step deletion history $P_2$ (including its extinction/cemetery record) likewise satisfies the stronger exact identity
+$$
+\|P_2-P\|_{\rm TV}=h.
+$$
+Consequently endpoint near-independence does not transfer to complete-component near-independence.
+
+The useful cost is the **unnormalized accepted-history** logarithmic moment
+$$
+J=\int\log W\,d\mu,
+\qquad r\ge[h-2J]_+,
+$$
+with the exact decomposition for $r<1$
+$$
+2J=(1-r)\left[
+D_{\rm KL}\!\left(\widehat P\Vert P(\cdot\mid K\cap L=\varnothing)\right)
++\log\frac{1-r}{1-h}\right].
+$$
+In particular, $r\to0$ and $h\ge h_0\in(0,1)$ force
+$\liminf J\ge\frac12\log(1/(1-h_0))$.
+
+Keeping the original source $w_N(x)=e^{-|x|^2/(2N^2)}$, GH connects this to
+$$
+\delta_N\ge c_\chi t^{3/2}b_N(t)
+   [h^-_{N,t}-2J^+_{N,t}]_+,\qquad
+\delta_N=-\frac{\kappa_4(M_N)}{2V_N^2}.
+$$
+The finite-volume/source-cutoff limits and the unchanged Gaussian partners are specified in the proof. A fixed $t>0$ and an actual uniformly positive bracket remain missing; taking $t_N\downarrow0$ loses the prefactor. Fixed-root IIC overlap and plane-source contact tails do not yet provide this same experiment. [Proof](https://github.com/ACACIA0047/ising-model/blob/4042803de33f38395dd92957bdc220ddf1275b2f/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/positive-response-transfer.md); [independent review](https://github.com/ACACIA0047/ising-model/blob/4042803de33f38395dd92957bdc220ddf1275b2f/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/review-positive-response-transfer.md).
+
+The next concrete inputs are actual low-dynamical-frequency/tail control for the even bond residual, and a Green interaction estimate under this accepted deletion history (or a direct original two-current connection lower bound). The full nonzero fixed-power spin law, strict non-Gaussian amplitude, and higher Möbius covariance remain open. Work proceeds independently of replies.
