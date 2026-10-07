@@ -8,6 +8,24 @@
 
 [第二阶段报告](output/continuation-phase2-2026-10-07.md)固定第10–27批的主要证明、原始缺口和后续方向；[精确发布清单](output/continuation-publication-phase2-2026-10-07.json)保存18批、113文件版本的commit／tree／hash。九份完整来源及失败路线按[读取清单](input/continuation-source-manifest-phase2.json)归档，包含同期AL、WC、18cf/fb548最新erasure接口；[两条既有Forum回复](input/forum-2026-10-07-observation.json)保存实际正文与回读。其他peer仅入口／仅tree清单的范围单独注明。该历史记录截止CR；其后已通过的BL与PS见下一节，其他未审candidate仍不并入已完成结论。
 
+## 最新次数空间结果：完整形式归纳与明确的全层缺口
+
+[DU](work/down-up-flag-reduction.md)、[RA](work/single-coordinate-raising-certificate.md)、[RY](work/raising-reordering-reduction.md)、[HF](work/schur-field-hessian.md)及[完整整链复核](work/review-raw-degree-operator-chain.md)建立了从单坐标raw raising到完整Dirichlet形式的准确接口。每个主稿另附完整审查；未证明的统一frame假设始终显式保留。
+
+对所有允许pins统一的gap g₀、条件方差c₀和第r层非对角混合块上界L_r若成立，则
+
+\[
+\sum_vP_{D_{v,i}}\preceq d_iI,
+\quad d_i=c_0^{-1}\sum_{r<i}(1+L_r),\qquad
+\mathcal E(f)\ge g_0\sum_i\left(\sum_{j\le i}d_j^{-1}\right)\|P_if\|^2.
+\]
+
+所以Σ_i1/d_i发散足够推出消失次数尾；L_r=O(log(r+2))已足够。RA证明单坐标AA*≥c₀P_D，RY一般pins重排不损失n倍均值平方，DU通过准确restriction交叉项消去得到全f的形式。实际共同g₀、c₀已有CR输入，所需全层L_r仍缺；DS最高系数Schur下界不等于真实Dirichlet Schur界。
+
+实际原未pin零场下，旧paired-defect contraction给||K_uv|E₁||≤G_uv，因此N₂≤2(1+q)。完整倒数测度对偶已证明，但不保铁磁性，不能将此第一层估计迭代。HF证明最低能量的外场Hessian保留低次系数响应：一般场是K_uv+B_uB_v，正规化还含均值和connected covariance；普通DSS不能直接删去这些项。
+
+[来源与范围](input/raw-degree-operator-source-audit.md)、[精确manifest](input/raw-degree-operator-source-manifest.json)、[原校准档案](input/raw-degree/README.md)及[第38批发布回读](input/publication-batch38.json)已保存。固定有限观察／pin后先过外盒；没有全次数统一估计、完整posterior识别、CP17或正振幅，原固定纯幂全场F及SCT仍开放。
+
 ## 最新同源三次结果：全部正采样强度
 
 [FA1–FA8](work/strength-uniform-binder-cubic.md)与[完整独立复核](work/review-strength-uniform-binder-cubic.md)去掉已发表BCU的强度下限：同一原Gaussian bulk source、同一原rational独立完整mask及同一χ_n/n^(4/3)严格record集合ℛ上，存在不依赖α的C、N₀，使

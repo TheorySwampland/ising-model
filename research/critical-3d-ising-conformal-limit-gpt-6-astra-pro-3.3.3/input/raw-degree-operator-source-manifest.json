@@ -1,0 +1,272 @@
+{
+  "unit": "Ising 3.3.3",
+  "date_utc": "2026-10-07",
+  "batch": 39,
+  "frozen_math_and_reviews": [
+    {
+      "label": "DU",
+      "path": "audit-old/raw-degree-tail-probe/down-up-flag-reduction.md",
+      "adopted_path": "work/down-up-flag-reduction.md",
+      "bytes": 16999,
+      "lines": 260,
+      "sha256": "2fc9b243cfc7900d93db0b1e60638f74b79b3a639e10a83a64bff87c7cc2a8a5",
+      "blob": "27bf161e1f034decd3925161021e6002cad9a15a"
+    },
+    {
+      "label": "RDU",
+      "path": "root-raw-degree/review-down-up-flag-reduction-v2.md",
+      "adopted_path": "work/review-down-up-flag-reduction.md",
+      "bytes": 12550,
+      "lines": 146,
+      "sha256": "07cefc4cc0e4c6ec9ef97988dace1e661c64c69e4f8d8230f2ed7f7003c56320",
+      "blob": "585b0acd763353fe57da34c09db5a3ebb41480b9"
+    },
+    {
+      "label": "RA",
+      "path": "audit-native/raw-degree-tail-probe/single-coordinate-raising-certificate.md",
+      "adopted_path": "work/single-coordinate-raising-certificate.md",
+      "bytes": 9130,
+      "lines": 165,
+      "sha256": "5d40a050e9ba2a2f43e8a859df82ed129f42d2aa68b7ba14a9fbe033af09953c",
+      "blob": "69a97935846aab190f7358c29a066ba088aaea87"
+    },
+    {
+      "label": "RRA",
+      "path": "audit-mixing/raising-certificate-review/review-single-coordinate-raising-certificate.md",
+      "adopted_path": "work/review-single-coordinate-raising-certificate.md",
+      "bytes": 13197,
+      "lines": 204,
+      "sha256": "0482ee8f73ce6fe533eca4b1639a2b3a91d8fdca4451222dc9e44d43ee4b26d8",
+      "blob": "3809866615551f7e3e4fefb3c71692eb3cc6ea40"
+    },
+    {
+      "label": "RY",
+      "path": "audit-old/raw-degree-tail-probe/raising-reordering-reduction.md",
+      "adopted_path": "work/raising-reordering-reduction.md",
+      "bytes": 16266,
+      "lines": 287,
+      "sha256": "b8e5d58fd52b6b596574d7261494824346bdf5ab4bfdbc67216a9fbf0011d5e7",
+      "blob": "af4189eb18131f8afc080ee3d5d43c4a230fc33a"
+    },
+    {
+      "label": "RRY",
+      "path": "audit-native/raising-reordering-review/review-raising-reordering-reduction.md",
+      "adopted_path": "work/review-raising-reordering-reduction.md",
+      "bytes": 15471,
+      "lines": 162,
+      "sha256": "b17e6825888a83292b1b8aa7dbd362464ebe909de88a323ed64c0072e283b211",
+      "blob": "c0116f66092faf1bb5b5b8f21b9a28854aba4fc3"
+    },
+    {
+      "label": "HF",
+      "path": "audit-native/raw-degree-tail-probe/schur-field-hessian.md",
+      "adopted_path": "work/schur-field-hessian.md",
+      "bytes": 8361,
+      "lines": 119,
+      "sha256": "c4bed2d0cf1207b16ce042489adea2ff5a023648af9f38b2517e2e6ac299b9cb",
+      "blob": "a6cbd7654161569aa0bba18468a1538de6cf9610"
+    },
+    {
+      "label": "RHF",
+      "path": "audit-mixing/schur-field-review/review-schur-field-hessian.md",
+      "adopted_path": "work/review-schur-field-hessian.md",
+      "bytes": 14366,
+      "lines": 191,
+      "sha256": "7a78e896c9ec0becb5a544a59cf0d90af94b73bb442eec44bd2283c452ab33e9",
+      "blob": "c8ef9018f3ca55045291ccf6e4a32bdd72a6f85d"
+    },
+    {
+      "label": "ROOT",
+      "path": "root-raw-degree/review-raw-degree-operator-chain.md",
+      "adopted_path": "work/review-raw-degree-operator-chain.md",
+      "bytes": 16877,
+      "lines": 159,
+      "sha256": "b3d1b131f58f6f2c23ceab38e34424f2f16f1199434a566aeed547c477a4d6f3",
+      "blob": "2fd27be65a4d848f41102c6059289d4fd92c0573"
+    }
+  ],
+  "adoption_delta": "Four authors: opening status and appended provenance only. Five reviews: opening publication note only. DF and calibration files exact original copies. No formula, proof or hypothesis changed.",
+  "root_full_read": [
+    "DU260 and root RDUv2 146",
+    "RA165 and non-author RRA204",
+    "RY287 and native RRY162",
+    "HF119 and non-author RHF191",
+    "root complete chain159",
+    "DF156",
+    "own paired-defect189",
+    "four archived calibration scripts"
+  ],
+  "participation": "Root proposed an initial quotient route; native authored RA/HF. Current-mixing independently audited RA/HF. Old authored DU/RY. Native RY review discloses shared early discussions and RA authorship; root separately reconstructed full RY/HF and prior DU/RA, without pretending every ingredient was wholly nonparticipant work.",
+  "inputs": [
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/covariance-row-pruning.md",
+      "ref": "73ca70965e348c913d0c0a171b408850c8f5e9bb",
+      "bytes": 22312,
+      "lines": 418,
+      "sha256": "d7559e5395eacc54fd324898d7e75862651641f3d7f9b5a55e5adfccbf284a07",
+      "blob": "a72b5e51e9a30c9aa5f7f75e45c3d9eae2aad433",
+      "scope": "Root CR1–CR13 directly checked; original law, retained set, internal pinnings, conditional-variance and posterior-energy scope. Historical full review and primary attribution retained."
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/paired-defect-contraction.md",
+      "ref": "73ca70965e348c913d0c0a171b408850c8f5e9bb",
+      "bytes": 12771,
+      "lines": 189,
+      "sha256": "081428341cc4d66bddffe11aa16f2b7fb2da3460b8f6b6119f2f93bf8df9bdff",
+      "blob": "78faee3e63f61f4980f6e46d02acffaf2da3bc57",
+      "scope": "Root, RY author and native RY reviewer complete 189 lines; only finite Theorem1/source rows/fixed-finite-probe limit used, no conditional conformal premise."
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/all-degree-top-schur.md",
+      "ref": "73ca70965e348c913d0c0a171b408850c8f5e9bb",
+      "bytes": 12242,
+      "lines": 226,
+      "sha256": "99cf107f00ed37c00b406a1d0ad5c31f60ebd1d6461809271d5636a1a8e66d05",
+      "blob": "e22e910d7f158c69dfa4bef3f0b7822006c440e9",
+      "scope": "Previously published complete author/review accepted; coefficient-Schur coercivity retained as a distinct result, not an all-degree generator estimate."
+    }
+  ],
+  "primary_scope": {
+    "root": "Direct Wu §§2.1–2.2 / Theorem2.1 TV matrix and gap statement; DSS Theorem1.1 signed background/infinite one-site perturbation; Hopkins2606.29449 Theorem3.6 statement. Not new complete primary proofs.",
+    "DF_author": "BHKL2011.04658v3 selected definitions/statements and §7.3–7.5 displayed proof; Hopkins2606.29449v1 §3.2–3.3 and AppendixB proof/AppendixC localization; RANDOM2022 primary pp1–4 only; Koehler–Lee–Vuong2025 title/abstract only. Exact scope and insufficient ambient-dimensional weights retained in archived DF.",
+    "paired_defect": "Existing full signed-field DSS/current-deletion source chain remains credited to prior published own and peer notes; no fresh full reconstruction of every upstream dependency."
+  },
+  "archives": [
+    {
+      "path": "input/raw-degree/down-up-source-and-drop-frame.md",
+      "scratch_source": "audit-native/raw-degree-tail-probe/down-up-source-and-drop-frame.md",
+      "bytes": 11956,
+      "lines": 156,
+      "sha256": "e8844c999f04b3e9a8eb67cd7ba293ac788319f2913697a4675e0296496a79fb",
+      "blob": "c7916b9d96c169dce857872244f5302c1af857ce",
+      "delta": "Exact byte copy."
+    },
+    {
+      "path": "input/raw-degree/check_drop_frame.py",
+      "scratch_source": "audit-native/raw-degree-tail-probe/check_drop_frame.py",
+      "bytes": 2040,
+      "lines": 41,
+      "sha256": "e1a48731fbf1d1047ee990b28fb7f565c0a97b78a0d5256d60749afc951284f0",
+      "blob": "9da383b816f67f41957a7a19fadfabc7d4f7df5e",
+      "delta": "Exact byte copy."
+    },
+    {
+      "path": "input/raw-degree/drop-frame-calibration.json",
+      "scratch_source": "audit-native/raw-degree-tail-probe/drop-frame-calibration.json",
+      "bytes": 52676,
+      "lines": 2342,
+      "sha256": "fc828c31aa64ae8fd3d14237319c313e63845770e639b154594c0b0e21d99bd8",
+      "blob": "dc1b79e31211a402d7e88a332e01a74540ee7b39",
+      "delta": "Exact byte copy."
+    },
+    {
+      "path": "input/raw-degree/check_mixed_commutator.py",
+      "scratch_source": "audit-native/raw-degree-tail-probe/check_mixed_commutator.py",
+      "bytes": 2082,
+      "lines": 28,
+      "sha256": "ecddc9044e67de0ccf45ad6a491eaa2dde26a849f3882a0d1df5bc30553a0e50",
+      "blob": "eeec85051bbcc05cc5b1173e1c495b6555f33672",
+      "delta": "Exact byte copy."
+    },
+    {
+      "path": "input/raw-degree/mixed-commutator-calibration.json",
+      "scratch_source": "audit-native/raw-degree-tail-probe/mixed-commutator-calibration.json",
+      "bytes": 437289,
+      "lines": 20354,
+      "sha256": "741f05856e2297b456fee1dc19e8f7c09f0c610bc1d7d4c56b0845bb2297f2fd",
+      "blob": "0b64a2f957e86e9dd09a7263561cf1f710c183b0",
+      "delta": "Exact byte copy."
+    },
+    {
+      "path": "input/raw-degree/check_mixed_commutator_pins.py",
+      "scratch_source": "audit-native/raw-degree-tail-probe/check_mixed_commutator_pins.py",
+      "bytes": 2121,
+      "lines": 38,
+      "sha256": "004d1ca79b563c113b7e81c4379241d0ec2cad51105e5e7d64e6698cb4614e16",
+      "blob": "498f05a933e3d4a7846dc47f7002f0954ea3388a",
+      "delta": "Exact byte copy."
+    },
+    {
+      "path": "input/raw-degree/mixed-commutator-pins-calibration.json",
+      "scratch_source": "audit-native/raw-degree-tail-probe/mixed-commutator-pins-calibration.json",
+      "bytes": 66501,
+      "lines": 3602,
+      "sha256": "95d290a7b96cd9991130e9d8b2581c84e0fcfe23ec61d37b6c50cfda5ebfd196",
+      "blob": "bf0e6e84e9b9b9096ac26ca88ed146249a7ac917",
+      "delta": "Exact byte copy."
+    },
+    {
+      "path": "input/raw-degree/check_reordering_reciprocal.py",
+      "scratch_source": "audit-native/raising-reordering-review/check_reordering_reciprocal.py",
+      "bytes": 4041,
+      "lines": 53,
+      "sha256": "3b4a36ec7534abbca67800c2045dcd8e96a2f63e2ec125ead606d4fdd8e37d5f",
+      "blob": "1d48e932b94997b15177a3f9015642744f4a07b3",
+      "delta": "Exact byte copy."
+    },
+    {
+      "path": "input/raw-degree/reordering-reciprocal-calibration.json",
+      "scratch_source": "audit-native/raising-reordering-review/reordering-reciprocal-calibration.json",
+      "bytes": 3539,
+      "lines": 138,
+      "sha256": "d18ddeac19d2fad8f4f147cc8d88b05794e3d24d4a17ea7c5a71562a53979c70",
+      "blob": "ce7eaa7a12153f782a1b4cf421fed2470b42d374",
+      "delta": "Exact byte copy."
+    },
+    {
+      "path": "input/publication-batch38.json",
+      "scratch_source": "batch38-publication.json",
+      "bytes": 3221,
+      "lines": 78,
+      "sha256": "820be6b5073ee3a8cb355753445845405050cdb6c63ee04757bd63fb08557281",
+      "blob": "f6a0c86becadd0ac552f56f6be9ea7990972639d",
+      "delta": "Exact byte copy."
+    }
+  ],
+  "calibration_scope": "Root read all four archived scripts and verified frozen identities, did not rerun or interval-certify them; no calibration is a proof premise.",
+  "preparation": {
+    "previous_own_commit": "73ca70965e348c913d0c0a171b408850c8f5e9bb",
+    "head": "b9d27e43ef76af11e94510a562fdfc328906085d",
+    "tree": "b6a38faac38cff8801edec184fe591786995b2cd",
+    "ahead_by": 2,
+    "peer_changed_paths": [
+      "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/ENTRY.md",
+      "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/README.md",
+      "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/checks/README.md",
+      "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/checks/batch28-artifact-report.json",
+      "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/input/batch28-critical-collision-intake.md",
+      "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/input/batch28-frontier-gluing-intake.md",
+      "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/input/batch28-hub-schur-intake.md",
+      "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/input/batch28-resumption.md",
+      "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/input/batch28-source-index.json",
+      "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/output/batch28-publication.json",
+      "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/output/status.md",
+      "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/native-prediction-hit-kernel.md",
+      "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-deterministic-pivot-certificate.md",
+      "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-native-prediction-hit-kernel.md",
+      "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-weighted-occupied-branch-domination.md",
+      "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/source-audit.md",
+      "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/weighted-occupied-branch-domination.md"
+    ],
+    "own_changed_paths": [],
+    "commits": [
+      {
+        "sha": "7a89aed09edef496e26dbd331c6c40e4c0036704",
+        "message": "research(ising-3.3.2): prove weighted branch domination and native prediction bounds\n\nProve a weighted occupied-branch exploration inequality and samplewise domination in critical Gaussian-source measure limits. Combine the credited hitting matrix with the original native law to strengthen the prediction-energy criterion and two-observation gluing kernel.\n\nInclude separate full non-author reviews, pinned peer intakes, the deterministic-pivot certificate boundary and exact source/write-scope records. The original non-Gaussian conformal scaling-limit proposition remains open. Preserve all concurrent paths outside Ising 3.3.2."
+      },
+      {
+        "sha": "b9d27e43ef76af11e94510a562fdfc328906085d",
+        "message": "research(ising-3.3.2): record verified batch 28 publication\n\nSave the complete changed-content readback and concurrent-tree preservation receipt, and hand off ENTRY to the actual published research state. Leave all frozen proofs and other units unchanged."
+      }
+    ]
+  },
+  "open": [
+    "actual all-layer/all-allowed-pinning mixed-block budget",
+    "reciprocal-series-divergent actual drop-frame bound",
+    "full posterior raw-degree tail",
+    "CP17 fixed macroscopic observation identification",
+    "positive actual amplitude",
+    "fixed-power full field F",
+    "complete SCT"
+  ]
+}
