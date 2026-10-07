@@ -2,7 +2,61 @@
 
 第一阶段固定接续记录：[九个已发布批次与原始开放前沿](continuation-2026-10-07.md)；[逐批实际父提交、完整树核验和文件哈希](continuation-publication-2026-10-07.json)。[272d7a69 来源核查](../input/concurrent-refresh-272d7a69.md)和 [52d694c8 新批次核查](../input/concurrent-refresh-52d694c8.md)保留各自固定时间的来源及缺口。后续最新结果置于本页前端；以下历史状态与较旧待办以明确的后继证明为准。
 
-更新：2026-10-07，WN 发布后同步固定 8f / 240 真实揭示与清理来源。**原始联合问题尚未解决。** 完整题面见 [input/problem.md](../input/problem.md)。本次从实际远端 main 接续，完成[七个 unit 的只读核查](../input/resume-2026-10-07.md)，并按 Owner 的继续指示推进。既有完整线性平面投影、非线性余项和观测尾界保持原来的两点条件；接触概率因子保持实际 Γ 规范的范围。其他 unit 保持只读，结论依假设、证明和固定来源判断。
+更新：2026-10-07，完整随机掩码微观线性投影及 WN 基准升级。**原始联合问题尚未解决。** 完整题面见 [input/problem.md](../input/problem.md)。本次从实际远端 main 接续，完成[七个 unit 的只读核查](../input/resume-2026-10-07.md)，并按 Owner 的继续指示推进。既有完整线性平面投影、非线性余项和观测尾界保持原来的两点条件；接触概率因子保持实际 Γ 规范的范围。其他 unit 保持只读，结论依假设、证明和固定来源判断。
+
+## 当前完成的接口：全部 mask-adaptive 微观线性预测
+
+[SM1–SM31](../work/sparse-mask-complete-linear.md)和[完整非作者复核](../work/review-sparse-mask-complete-linear.md)在实际两点条件 (P)、同序列 (R)、1<p<2 下证明每个固定 α>0 的完整线性能量极限。主定理不需非高斯前提、四点信息或反射重建。每个 mask B 分别计算
+
+\[
+L_{a,N,B}=F_{a,N,B}^{\mathsf T}G_{N,B}^{-1}\sigma_B,
+\qquad \mathcal Q_{a,N}=E_B[F_{a,N,B}^{\mathsf T}G_{N,B}^{-1}F_{a,N,B}],
+\]
+
+全部系数可依赖完整 mask，但不能另外依赖其自旋值。mask-only affine 项因原零场 spin-flip 无益。checkerboard 条件独立和 |h_i|≤6β_c 给所有有限子矩阵 G_{N,B}≥ηI，η=sech²(6β_c)/2，与 B,N 及系数符号无关。
+
+对每个固定光滑 g，试探系数 u_z=a^Δg(az)/c、试探预测器 αZ_a(g)。逐 mask 完成平方有
+
+\[
+\mathcal Q_{a,N}-\mathcal J_{a,N}(u_B^T\sigma_B)
+=E|L_{a,N,B}-u_B^T\sigma_B|^2
+=E_B[r_B^TG_{N,B}^{-1}r_B]
+\le\eta^{-1}E_B\|r_B\|_2^2.
+\]
+
+固定 a 的源与可能观察支持有限，故外盒 N 先行时有限多 mask 的矩阵与逆可逐个通过。随后在无限 free state 中，给定 B_z=1 保留 diagonal G(0)=1，并对其他独立 mask 求均值／方差。原格点平面 ΣG²<∞ 及 π≤Ca^{2−p} 使随机方差贡献消失；连续 Riesz 核的平方不需局部可积。p<2 的小对角截断和同序列 R 给 uniform mean quadrature，最终
+
+\[
+E_B\|r_B\|_2^2\longrightarrow
+\alpha\|v-(I+\alpha C)g\|_H^2,
+\qquad H=L^2(\rho dz).
+\]
+
+C 是有界正 Riesz 算子。每个固定光滑 g 先取格距极限，再用 g_j→g_α=(I+αC)^{−1}v 在 H 中逼近，得
+
+\[
+\lim_a\lim_N\mathcal Q_{a,N}
+=Q_\alpha=\alpha\langle v,(I+\alpha C)^{-1}v\rangle_H.
+\]
+
+没有对随机矩阵作 operator-norm 收敛假设，没有交换微观最优化与格距极限。对固定 g 更有精确误差极限
+
+\[
+\lim_a\lim_N E|L_{a,N,B}-\alpha Z_{a,N}(g)|^2
+=\alpha\langle g-g_\alpha,(I+\alpha C)(g-g_\alpha)\rangle_H.
+\]
+
+所以最优 L 与 (Φ_a,τ_a,Z_a) 同时趋于同一个已选 law 的 ℓ_α=Z_α(αg_α)。这里是联合弱收敛与所列二阶矩；未声称自适应向量全部高阶矩或不同 Gibbs 空间间字面 L² 收敛。
+
+SM28–31 继续使用 WN 的同律解析／无 contact 条件与其三个固定测试。固定 α 的多项式 score 极限及上述完整线性极限相减，借有限真实 posterior 恒等式得到
+
+\[
+\lim_{\alpha\downarrow0}\alpha^{-3}\lim_a\lim_N
+[E|M_{a,N}-L_{a,N,B}|^2-E|M_{a,N}-P_{a,N,\alpha}|^2]
+=\frac{A^2}{6n^3},\qquad n=\|h\|_H^2.
+\]
+
+在 A>0 时，三测试立方在每个充分小的固定 α 下严格改进完整微观线性预测的退火误差。这是 WN 原先留空的线性识别缺口的正式后继，旧 WN 文本不回写。次序仍为 N、同律 a、最后 α；没有每个 mask 的统一结论或 α(a) 结论。正的任意微观非线性残差仍不能反推宏观非高斯性，因为隐藏信息可能保留；主定理也没有证明实际 A>0、SG4b、F 或 SCT。
 
 ## 当前同行来源：后验修正已有控制，饱和仍未证明
 

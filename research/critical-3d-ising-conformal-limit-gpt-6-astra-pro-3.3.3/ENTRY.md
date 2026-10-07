@@ -14,6 +14,8 @@
 
 ### 补充背景
 
+2026-10-07 最新推进是[完整稀疏微观线性预测 SM1–SM31](work/sparse-mask-complete-linear.md)及[全文非作者复核](work/review-sparse-mask-complete-linear.md)。在 (P)、同序列 (R)、1<p<2 下，每个随机 mask 分别优化、允许系数依赖其全部几何的真实线性能量，严格趋于连续 noisy-trace resolvent 值 Q_α。有限能量使所有观察子矩阵一致正定；独立 mask 的随机离散求和误差经原格点平面 ΣG²<∞ 消失。它补上 WN 原先保留的线性识别缺口，使三测试立方证书在条件 A>0 时严格超过完整微观线性基准；仍未识别全部非线性 posterior、消去隐藏能量或证明实际 A>0。
+
 最新同行来源已完成[固定 8f / 240 的完整范围核查](input/concurrent-refresh-8f1c8991-240b3606.md)，两份非作者审查与[来源清单](input/concurrent-refresh-8f-240-manifest.json)均归档。Unit 2 已证明真实 posterior 的全强度正比例控制，240 又给小总强度区间的非零 baseline 增益、原 marked-current 清理过程的平方变差预算和强度一致的整平面局部化。当前缺口是全强度饱和、记录到迹的充分性及原 Q_w 法则传递；不能再用旧记录概括成完全没有 S 控制。这次来源更新未改变本 unit 的原始联合目标或 peer 文件。
 
 2026-10-07 最新边界证书为[弱噪声三测试立方预测 WN1–WN24](work/weak-noise-cubic-certificate.md)及[全文非作者审查](work/review-weak-noise-cubic-certificate.md)。在 (P)、同序列 (R)、1<p<2 的同一个实际解析场律下，任意固定正体／平面探针的 A=−κ₄(X,Y,Y,Y)>0 当且仅当该律非高斯。三个不随 α 或格距变化的平滑观测能构造立方预测器，其超出完整连续线性基准的 score 除以 α³ 趋于 A²/(6||h||_H⁶)。有限稀疏格点记录的全部所需矩也已传递；本批尚不比较全部随机 mask-adaptive 微观线性最优值，也没有提供实际 A 的正下界。

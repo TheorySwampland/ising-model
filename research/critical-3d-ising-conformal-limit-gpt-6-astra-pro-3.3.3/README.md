@@ -4,6 +4,35 @@
 
 最后记录阶段另核查了 [52d694c8 的新 Gaussian 热核、边界与实际键源批次](input/concurrent-refresh-52d694c8.md)。一次幂热核证书和更强源谱界可继续使用；正缺口、SG4b、足够谱尾与非零响应仍未证明。完整读取范围和固定 blob 均已记录。
 
+## 最新结果：完整随机掩码线性投影的极限
+
+[SM1–SM31](work/sparse-mask-complete-linear.md)与[全文非作者审查](work/review-sparse-mask-complete-linear.md)补上了 WN 明确保留的一个接口。在 (P)、同序列 (R)、1<p=2Δ<2 下，沿用固定强度 α 的真实稀疏 mask B。对每个实际 mask 单独求最佳线性预测，允许系数依赖整个 mask，记其 covariance 子矩阵为 G_{N,B}、目标与观察自旋的相关向量为 F_{a,N,B}，则
+
+\[
+\lim_{a\downarrow0}\lim_{N\to\infty}
+E_B[F_{a,N,B}^{\mathsf T}G_{N,B}^{-1}F_{a,N,B}]
+=Q_\alpha=\alpha\langle v,(I+\alpha C)^{-1}v\rangle_{L^2(\rho dz)}.
+\]
+
+这是每个随机矩阵先求逆、再平均的结果。证明先用有限能量得到所有子矩阵 G_{N,B}≥ηI；对固定光滑试探 g，把与完整最优值的差准确写为 residual 的逆矩阵二次型。条件于一个点已被观察，其余 mask 仍独立；Σ_{Z²}G²<∞ 使随机误差为 O(a^{2−p})，p<2 控制 Riesz 小对角。最终
+
+\[
+E_B\|r_B\|_2^2\longrightarrow
+\alpha\|v-(I+\alpha C)g\|_{L^2(\rho dz)}^2.
+\]
+
+每个固定 g 先取外盒／格距极限，之后才用光滑 g_j 逼近 (I+αC)^{−1}v，即可夹住全部 mask-adaptive 最优值。它还给真实最优预测器的平滑统计 L² 逼近和同一 law 的联合弱极限；没有把仅定义为 Hilbert 等价类的函数在格点求值。
+
+因此 WN 的固定三测试立方预测器现在能与完整微观线性基准比较。若同一个实际解析场律的 A=−κ₄(X,Y,Y,Y)>0，则其改进满足
+
+\[
+\lim_{\alpha\downarrow0}\alpha^{-3}\lim_{a\downarrow0}\lim_{N\to\infty}
+\{E|M_{a,N}-L_{a,N,B}|^2-E|M_{a,N}-P_{a,N,\alpha}|^2\}
+=\frac{A^2}{6\|h\|_{L^2(\rho dz)}^6}>0.
+\]
+
+这里是 mask 退火平均的严格改进，不是每个 mask 的统一优势。真实非线性 posterior M 本身不需已收敛。**已补上的只是完整线性识别；实际 A 的正下界、非线性隐藏能量和原始共形目标仍开放。** WN 旧批中“尚未比较全部微观线性”的措辞保留其历史范围，以本后继定理为准。
+
 ## 最新只读来源核查：真实揭示已有加强
 
 [固定 8f / 240 的接续核查](input/concurrent-refresh-8f1c8991-240b3606.md)、[8f 完整源审](input/review-peer-clearing-8f1c8991.md)、[240 完整源审](input/review-peer-clearing-240b3606.md)与[精确来源清单](input/concurrent-refresh-8f-240-manifest.json)已保存。Unit 2 的 erasure 定理已经控制真实后验修正：每个强度都有固定正比例的预测量；新增结果还允许在一个固定小总强度区间内，从非零 baseline 继续获得正增益。当前不能再沿用“完全没有修正项控制”的旧表述。
