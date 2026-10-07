@@ -199,6 +199,8 @@ The pointwise bounds \(2\mathcal T_z^\Lambda\ge F_1^\Lambda(z)q^\Lambda(z)\) and
 \]
 At a zero source weight, \(\pi_R(z)=0\), so no quotient is needed. Thus two independent draws from this conditioned endpoint marginal coincide with probability at most \(C/\chi_R\). This is a source-biased marginal estimate; it proves neither macroscopic endpoint separation nor a lower bound on the fourth-deficit amplitude.
 
+The subsequent [endpoint diffusion theorem](endpoint-diffusion.md) strengthens this marginal control for all four fixed smooth probes: for every \(\varepsilon>0\), \(\|\pi_{i,R}\|_\infty\le C_\varepsilon R^{-3+\varepsilon}\), and every ball of radius \(R^{1-\delta}\) has uniformly vanishing mass. Its proof uses translation invariance and smooth interpolation of the unchanged source weights and does not need radial monotonicity.
+
 ## Product seed with the exact occupation divisor
 
 Now assume additionally \(|\Omega_R|\le CR^3\), and put

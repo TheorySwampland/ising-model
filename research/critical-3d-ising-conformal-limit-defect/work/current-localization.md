@@ -306,6 +306,8 @@ If \(S_{\rho,\mathrm{crit}}>0\), equation (14) ensures that the conditioning eve
 
 Indeed, eventually \(C_\Lambda\le C_*+\varepsilon\); take the volume limit in (15), then let \(\varepsilon\downarrow0\). A quantitative conditional-occupation estimate useful for the subsequent mesh limit remains additional work.
 
+The later [separator-clearing theorem](current-separator-clearing.md) identifies the one- and two-hub masses with exact vacuum-deletion differences of the original mixed fourth deficit. Independent marks give its collision-contact Laplace transform and an explicit relative contraction for a complete separating slab. The mark budget grows with the exterior cross section; a compact source-excluding occupation estimate remains additional work.
+
 ## Audit
 
 The canonical proof received independent text audits of the arbitrary-label theorem, switch, normalization, both parity ensembles, conditional GHS, and normalized occupation formulas. The exact primary statement of Lemma 3.3 was inspected. Every repeated-label step is explicit above, including the distinction between physical marks and their source set, pivot coincidences, and zero-partition-function limits.
