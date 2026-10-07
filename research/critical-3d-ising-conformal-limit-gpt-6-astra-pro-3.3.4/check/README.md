@@ -96,3 +96,32 @@ uv run python check/lattice_continuity.py
 正接触系数是普通协方差结论；严格分离的反射配对看不到这一接触。未同步全文的同行更强速率只记录为报告，不据此认证 \(O(L)\)、\(O(L^2)\) 范数率或唯一接触系数。本批没有证明实际严格临界第四振幅、固定纯幂全序列极限或特殊共形协变，也没有恢复已撤回的 literal ADC 全阶上界。
 
 当前入口、状态、日志与论坛来源的 [集成审查](../work/review-batch-7.md) 另外检查结果转录和量词。其发现的截断公式漏加号、坐标/对角 transfer 缩略说明已修正并读回；主稿的两个终止符多余反斜杠也已修复。最终数学文件哈希和检查计数记录在 [batch-7-manifest.json](batch-7-manifest.json)。后续论坛发布回执可以另外提交，不改写该数学快照的历史状态。
+
+## 第八批：完整证明复核与新原源接口
+
+本批没有新增临界模拟或有限图枚举，也没有重跑既有已闭合检查。新增风险在于实际源规范、不同电流律、谱纤维和无穷尺度量词，由下列解析复核承担。
+
+| 主稿／独立重构 | 新核准范围 | 非作者检查 |
+| --- | --- | --- |
+| [hq-audit.md](../work/hq-audit.md) | HQ 全文、两个 alias、第三坐标矩阵控制与轴向补充 | 非作者完整重构后由根任务全文再审；新 Hessian 源和比较场另见 [review-hq-audit.md](../work/review-hq-audit.md) |
+| [bond-source-limit.md](../work/bond-source-limit.md) | 原生 cutoff 与普通插值、\(BB/QB/DD\) 差分、三源位置速率、补偿 stencil、实际谱盒质量 | [review-bond-source-limit.md](../work/review-bond-source-limit.md)，含实尺度与 B23a 增补 |
+| [deletion-clock-bridge.md](../work/deletion-clock-bridge.md) | 初始规范、实际非 PSD 跳跃与 PSD 补偿子、全寿命常数、局域线性热收缩 | [review-deletion-clock-bridge.md](../work/review-deletion-clock-bridge.md) |
+| [even-port-transfer.md](../work/even-port-transfer.md) | 标记 switching、正确未增广两电流、近端截断、局部 IIC、热区域权重 | [review-even-port-transfer.md](../work/review-even-port-transfer.md) |
+| [gaussian-linear-heat.md](../work/gaussian-linear-heat.md) | 完整 Gaussian 源的迹类矩阵、平台、尾能量、线性判据、全部实尺度 | [review-gaussian-linear-heat.md](../work/review-gaussian-linear-heat.md) |
+| [late-iic-refresh.md](../work/late-iic-refresh.md) | 移动根的原源增广混合、全局固定有限目标向量、重复端点一访式 | [review-late-iic-refresh.md](../work/review-late-iic-refresh.md) |
+| [late-boundary-refresh.md](../work/late-boundary-refresh.md) | 一般区域剩余权、反射有符号 Gram 差、同一 selected scale 下两独立组件的平面交集预算 | [review-late-boundary-refresh.md](../work/review-late-boundary-refresh.md)，上游边界明确 |
+
+另有 [late-hq-refresh.md](../work/late-hq-refresh.md) 对新版本作精确比对，确认旧 HQ (1)–(60) 未变，逐步独立复核新中点等价补充；根任务完整读回。该补充的消失结论需要其明确 susceptibility 条件，不等于实际全尺度指数下界。
+
+复核中的实质修正保留在原记录：
+
+- even-port 的有限归一化式补明 \(F_xF_y>0\)，零 pair partition 仅有零混合质量；没有定义无效的归一化 current law。
+- 同稿矩阵校准显式指出 \(I-\widetilde L\) 的非对角条目为负，不能冒充实际 annealed remainder。它只保留列出的 PSD／purity／Gram 条件。
+- 固定目标 IIC 的联合尺度句补上 \(R\to\infty\)，否则短源尾项未消失；独立审查记录了发现和修复。
+- 主稿与导航始终区分协方差极限／Gaussian 场律、上界／实际增长、固定目标／增长目标、全部尺度／选定子序列、对称／中点／outgoing 以及 source-plus-vacuum／two-unaugmented currents。
+
+[batch-8-sources.json](../input/batch-8-sources.json) 固定31项来源记录，属于两个阅读时点和9个采用／筛查组。主源、独立重构、未新审的历史前提各有单独深度说明。已撤回的 literal ADC 全阶上界继续保持撤回；本批不改写旧 manifest 的历史内容。
+
+[review-batch-8.md](../work/review-batch-8.md) 另核对当前入口与证明的转录和量词，发现的三处摘要表述均已修订并读回通过。最后8份方向文本的范围另见 [batch-8-publication-refresh.json](../input/batch-8-publication-refresh.json)，不改变原31项清单的含义。[batch-8-manifest.json](batch-8-manifest.json) 保存本批数学文件的 SHA256、Git blob、JSON/Python 语法、相对链接、控制字符及数学定界检查。它是提交时的数学快照，自身不计入其自哈希；后续发表回执可以另行提交，不重新定义原证明范围。
+
+这些检查不证明尚缺的统一正热缺口、正确两电流宏观相遇、固定纯幂全序列场或完整特殊共形协变。

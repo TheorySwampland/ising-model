@@ -1,6 +1,232 @@
 # 当前状态
 
-更新：2026-10-07，张量轴向展开接口批次。**原始联合问题尚未解决。** 完整题面见 [input/problem.md](../input/problem.md)。本次从实际远端 main 接续，完成[七个 unit 的只读核查](../input/resume-2026-10-07.md)。已发布增长奇源与保护窗口、同 law 子列解析四点接口、准确边界 gluing 和平方根接触，以及原 Gaussian 源对数比较。本批给出保留明确原生 RP 的辅助谱反例，并完整归档实际 Ising 接触及中点源的新来源审查。其他 unit 保持只读，结论依假设、证明和固定来源判断。
+更新：2026-10-07，实际块方差切线的概率接触适配批次。**原始联合问题尚未解决。** 完整题面见 [input/problem.md](../input/problem.md)。本次从实际远端 main 接续，完成[七个 unit 的只读核查](../input/resume-2026-10-07.md)。本批把已审 peer 独立接触因子扩展到实际 Γ 规范的每个联合切线；前批完整线性平面投影、非线性余项和观测尾界保持原来的两点条件。其他 unit 保持只读，结论依假设、证明和固定来源判断。
+
+## 当前概率接触接口：全场因子的规范适配
+
+[来源独审](../work/review-peer-contact-noise.md)逐项核验固定远端 9f008996 下 3.3.5 的 CN1–CN46，并直接重建所需中心键普通方差链。这里使用
+\[
+K_i(x)=\tfrac12[\sigma_x\sigma_{x+e_i}+\sigma_{x-e_i}\sigma_x],
+\quad Q=PK,\quad P=I-\mathbf1\mathbf1^{\mathsf T}/3,
+\quad\mathcal Q_N(h)=N^{-3/2}\sum_xh(x/N)^{\mathsf T}Q(x).
+\]
+其实际强 Schwartz 紧性与概率卷积分解成立。独立有限双点块的四态条件密度留下确定性正协方差余量；去掉固定 Gaussian 因子后的泛函在每个有限 span 上仍正定，随后一次联合 Minlos 构造给整个随机分布的独立因子。只有特征函数模上界并不足够，本次审查明确检查了正定步骤。
+
+本批[适配正文 BN1–BN8](../work/block-normalized-contact-noise.md)及[完整非作者复核](../work/review-block-normalized-contact-noise.md)令
+\[
+\Xi_N(f)=\lambda_N\sum_x\sigma_x f(x/N),
+\qquad N^3\lambda_N^2\to0,
+\]
+其中 λ_N 是任意确定性实系数，可以变号或取零。若沿指定序列已有 Ξ_N 的强 law，则每个已固定的联合极限满足
+\[
+(\Xi,\mathcal Q)\overset{\mathrm{law}}=
+(\widetilde\Xi,Y+W),\qquad
+W\perp(\widetilde\Xi,Y),\quad
+E W(h)W(g)=v\langle Ph,Pg\rangle_{L^2},
+\quad v=\frac{e^{-24\beta_c}}{2\cdot12^3}>0.
+\tag{BN-S1}
+\]
+同一个 W 独立于整个联合场，不只是逐测试不相关。该 law 表示在新概率空间建立，不是原微观样本空间中的逐样本分拆。原来的有限块构造和概率因子归于 peer；新增内容是准确的系数条件及规范应用。
+
+原证明中固定幂 Δ<3/2 的唯一用途，是控制选定有限块内的自旋条件残差。一般系数的相同计算给
+\[
+\|\Xi_N(f)-E[\Xi_N(f)\mid\mathcal F_N]\|_2
+\le C_{M,f}N^{3/2}|\lambda_N|.
+\tag{BN-S2}
+\]
+既有 law 加此小差足以保证自旋条件均值紧；不额外假设整场二阶矩一致有界。先固定任意联合极限，再抽取有限维辅助均值和协方差，不改变已固定的 law。
+
+对本 unit AS1–AS2 的实际规范，Q_L={0,…,L−1}³、L=⌊N⌋，准确 pair counting 给
+\[
+\Gamma_L^2=\sum_z\prod_{i=0}^2(L-|z_i|)_+G(z)
+\ge\frac{L^3}{8}\chi_{\lfloor L/2\rfloor},
+\qquad
+\frac{N^3}{\Gamma_{\lfloor N\rfloor}^2}
+\le\frac{64}{\chi_{\lfloor N/2\rfloor}}\to0.
+\tag{BN-S3}
+\]
+这里 N 可以为实数；\(\lfloor\lfloor N\rfloor/2\rfloor=\lfloor N/2\rfloor\)。实际磁化率发散已足够；本 unit 既有 χ_R≥𝔅_R≥c log(2+R) 只给非最优的 O((log N)^{−1/2}) 条件残差范数。实际 Γ 场已有紧性，故每个 Γ 自旋／接触联合切线都有 BN-S1，无需纯幂前提，也无需非白两点分母。固定非零非负 smooth probe 的方差规范同样满足条件；没有推广为任意有符号归一化 profile。
+
+### 对现有路线的准确影响
+
+BN-S1 排除把这个正接触规范下的整个键场自动认作自旋极限的确定可测函数。它不判定 SG4b：独立 W 不能额外预测宏观自旋，相关余项 Y 还未识别。对分离支撑，白噪声协方差为零，因此正普通方差不给正分离 OS 响应。已有辅助场 Q^{(4)} 的 GFF Hessian 部分在 N^{−3/2} 规范下消失，独立边部分趋于强度 4P 的白噪声，故该合法联合展开障碍也满足相同类型的独立因子要求。
+
+HQ／CN47 不作为 BN 输入。来源独审对 CN47 只批准准确 HQ 前提下的预极限协方差传递；统一二阶有界不能未经一致可积性便升级为 law 极限的二阶等号。审查过程中核对 SC1 原编号为 1,2,3，纠正了本 unit 未发布审查中的编号误读；peer 原恒等式没有排版错误，数学批准范围未变。
+
+本批仍不证明 cN^{Δ−3}Γ_{⌊N⌋} 趋于有限正数，不选取纯幂指数，不排除 Gaussian 自旋切线，不控制完整非线性平面预测，也不给特殊共形 Ward 零值。
+
+## 当前完整平面投影：线性部分已被识别，非线性余项仍需宏观捕获
+
+[主稿 LP1–LP39](../work/linear-plane-projection.md)与[完整独立复核](../work/review-linear-plane-projection.md)在实际临界自由态中，另外假设
+
+\[
+G(x)\le C(1+|x|_\infty)^{-p},\qquad p=2\Delta\in(1,2),
+\tag{LP-P}
+\]
+并沿一条指定格距子列有
+\[
+c^2a^{-p}G(x)\longrightarrow |ax|_2^{-p}
+\quad\text{在 }ax\text{ 的每个离原点紧集上局部一致}.
+\tag{LP-R}
+\]
+这些前提不在本批证明；也没有预设 Gaussian law、高阶矩、连续 trace 或唯一极限。
+
+X_a 是与完整分离平面保持固定正物理间距的光滑 bulk 包；T_a(h) 是按 ca^{2−Δ} 规范的平面光滑自旋测试。有限自由盒中令
+\[
+L_{a,N}=\operatorname{Proj}_{\mathrm{span}\{\sigma_z:z\in B_N\}}X_a,
+\qquad M_{a,N}=E_N[X_a\mid\sigma_{B_N}].
+\]
+线性预测器使用全部平面自旋，支撑和任意符号的最优系数允许随 a,N 变化。
+
+### 新的完整优化极限
+
+有限能量给平面协方差 \(C_N\succeq c_\beta I\)，其中 \(c_\beta=\frac12\operatorname{sech}^2(6\beta_c)\)。在固定 a 下，完整无限平面卷积算子可无界；有限向量是其图范数核心，统一逆界严格给有限最优系数的确定性 ℓ² 收敛。没有把不同盒子的随机变量直接认作同一 L² 空间中的收敛。
+
+原生一步坐标 MMS、非绝对 Fourier 和的指定代表，以及采样副本估计给
+\[
+|\gamma_m(k)|\le C|k|^{p-2},\qquad
+c^2a^{2-p}\gamma_m(aq)\longrightarrow Q(q,am)
+\]
+在 q 离零的紧集、0≤am≤T 上一致，包括高度趋零。全频缩放谱有可积上包络，与 bulk 测试的快速 Fourier 衰减一起控制低频、高频和全部 aliases。Q 是三维 Riesz 核的二维切向 Fourier 变换，\(Q(q,0)=C_p|q|^{p-2}>0\)。令
+\[
+H_f(q)=\int_0^\infty\widehat f_t(q)\frac{Q(q,t)}{Q(q,0)}\,dt,
+\quad
+\mathcal Q_f=\int|H_f(q)|^2Q(q,0)\frac{dq}{(2\pi)^2}.
+\]
+主定理得到 \(\lim_a\lim_NE_NL_{a,N}^2=\mathcal Q_f\)，并有固定光滑测试及固定系数的序列 h^{(J)} 满足
+\[
+\lim_{J\to\infty}\lim_{a\to0}\lim_{N\to\infty}
+E_N|L_{a,N}-T_a(h^{(J)})|^2=0.
+\tag{LP-A}
+\]
+全部 a 极限仍只沿 LP-R 的指定子列，J 必须最后取极限。
+
+### 实际非线性余项及有限时间定位
+
+准确有限 Markov 身份给
+\[
+E_N|M_{a,N}-L_{a,N}|^2
+=E_NX_aX_a^- -E_NL_{a,N}^2.
+\]
+故上述两点前提下，依次取 N、a 极限得到
+\[
+d_f=V_f-\mathcal Q_f\ge0.
+\tag{LP-B}
+\]
+V_f 是反射两个 bulk 包的 Riesz 相关。对 f(t,z)=ρ(t)ψ(z)，ρ≥0 非零且与 t=0 分离、ψ 实且非零，Riesz 的非退化 Laplace 谱使 d_f 严格正。该连续回归差额保留原始 unit 与 3.3.5 的既有归属；本批新增的是将它识别为实际盒中**完整微观线性优化后**的非线性能量。
+
+[独立补充 LCF1–LCF12](../work/linear-prediction-observation-cutoff.md)及[root 非作者复核](../work/review-linear-prediction-observation-cutoff.md)进一步令 R_{a,N}=X_a−L_{a,N}。其全部零场平面响应准确为零。有限 Gaussian 观测 Y=sσ_B+W 下，以 I_{a,N}(T) 记 0 到 T 的完整有符号响应平方积分，有
+\[
+0\le E_N|M_{a,N}-L_{a,N}|^2-I_{a,N}(T)
+\le C_f\{a^{p-2}e^{-T/8}+1/T\}.
+\tag{LP-C}
+\]
+这一尾界只需 LP-P。新输入是有限均方估计 \(E\operatorname{Var}(g\cdot\sigma_B\mid Y_T)\le\|g\|_2^2/T\)，以及有限能量、反射间隙给 \(\|g_{a,N}\|_2^2\le C_f\)。它没有把先前固定光滑系数的绝对值界不加证明地用于增长最优系数。
+
+取 T_a=8(2−p+ε)log(1/a) 后，尾误差为 \(C_f[a^\varepsilon+1/\log(1/a)]\)。再加 LP-R，
+\[
+\lim_a\liminf_N I_{a,N}(T_a)
+=\lim_a\limsup_N I_{a,N}(T_a)=d_f>0.
+\tag{LP-D}
+\]
+各式均是完整有限积分的界或极限；没有交换 N 与积分，没有声称每个固定 a 的截断积分具有 N 极限，也没有构造无限平面后验。
+
+LP-A 排除了这一极限次序下“线性信息只藏在更细平面测试中”的缺口。LP-B–LP-D 显示尚需处理的真实信息为非线性，并且不会全部逃到上述对数时间之后。零场有符号响应的有限倍数上界无法控制它，因为该残差的零场响应准确为零。强 SG4b，或足够的严格宏观非线性预测改进，仍然未得。联合 Gaussian 假设下固定宏观多项式不能改善 Gaussian 线性投影，因此实际非线性逼近是非高斯反证的关键额外步骤，不能从 LP-A 自动继承。
+
+## 当前边界接口：有符号非线性残差的准确观测能量
+
+### 有限实际模型中的恒等式
+
+[完整正文](../work/markov-gaussian-observation.md)和[非作者独立复核](../work/review-markov-gaussian-observation.md)在原有限铁磁模型内给出 GF1–GF32。取完整分离平面 B，X 位于正半盒，P 为任意有限平面可测预测器，R=X−P。先取真实零场自旋，再取独立标准 Brownian 运动，定义
+
+\[
+Y_z(s)=s\sigma_z+W_z(s),\qquad z\in B.
+\]
+
+因为 σ_z²=1，整个观测历史的似然只把原模型加上 Y(s) 这个混合符号平面场；耦合没有变化。后验均值的准确创新 martingale 给
+
+\[
+\boxed{E|E[R\mid B]|^2=(ER)^2+
+\int_0^\infty\mathbf E\sum_{z\in B}
+\operatorname{Cov}_{Y(s)}(R,\sigma_z)^2\,ds.}
+\tag{GO1}
+\]
+
+左边等于 SG3 的完整 \(\|U_X-PV\|_0^2/\|V\|_0^2\)。P 任意时必须保留均值平方；P 奇时它由零场自旋翻转准确为零。该证明始终在固定有限图中，不建立无限平面随机后验，也不交换体积极限和随机积分。
+
+任意混合背景场下的 DSS pin 比较给，在线性情形 R=Σ_i a_iσ_i，
+
+\[
+|\operatorname{Cov}_h(R,\sigma_z)|
+\le (1-m_z(h)^2)\sum_i|a_i|G^0(i,z).
+\tag{GO2}
+\]
+
+平面单点的有效邻场绝对值不超过 6β_c；在上述准确观测混合下，
+\(\mathbf E(1-m_z(Y(s))^2)^2\le C e^{-s/8}\)。因此晚时能量有显式指数尾，但有符号的协方差本身仍留在 GO1 内。一般粗观测 Y=sAσ+W 的后验还含 \(-s\sigma^{\mathsf T}A^{\mathsf T}A\sigma/2\)，当 Gram 非对角时不能直接导入仅加外场的比较。
+
+### 任意观测量和固定多项式的尾界
+
+[补充证明](../work/polynomial-boundary-observation.md)及[完整独立复核](../work/review-polynomial-boundary-observation.md)把 GO2 扩展为任意实函数 R。令 osc_i R 是只翻转第 i 个自旋时的最大差值。DSS pin 界、单调 pinned 耦合及逐点 telescoping 给
+
+\[
+|\operatorname{Cov}_h(R,\sigma_z)|
+\le(1-m_z(h)^2)A_z(R),\qquad
+A_z(R)=\frac12\sum_i\operatorname{osc}_i(R)G^0(i,z).
+\tag{GO3}
+\]
+
+这不是将非线性协方差改成线性响应。它只是对完整响应的上界，精确能量仍是 GO1。
+
+现在**另外假设**实际无限自由态满足
+\[
+G(x)\le C(1+|x|)^{-p},\qquad p=2\Delta\in(1,2).
+\tag{P}
+\]
+该全局界没有在本批证明。取固定 bulk profile f，与平面保持正物理间距；平面测试是 \(T_a(h)=ca^{2-\Delta}\sum_z h(az)\sigma_{(0,z)}\)。P 的测试表、次数上界 d≥1 和系数均先于 a、外盒 N 固定。测试的确定性振幅是 O(a^{−Δ})，故多项式导数可达 O(a^{−(d−1)Δ})，必须保留。准确幂次为
+
+\[
+K^{\mathrm{osc}}_{a,P,N}:=\sum_{z\in B_N}A_z(X_a-P(T_a))^2
+\le C_P a^{(2-d)p-2}.
+\tag{GO4}
+\]
+
+于是对任意固定 ε>0，设
+\[
+T_{a,d}=8[2+(d-2)p+\varepsilon]\log(1/a),
+\]
+就有统一于有限外盒的
+\[
+\int_{T_{a,d}}^\infty\mathbf E_N\sum_{z\in B_N}
+\operatorname{Cov}_{N,Y(s)}(X_a-P(T_a),\sigma_z)^2\,ds
+\le C_Pa^\varepsilon.
+\tag{GO5}
+\]
+对固定次数、固定测试表及有界系数集合可以统一常数；没有无限复杂度或任意 a-dependent 最优系数的一致性断言。
+
+### 明确保留体积、格距、复杂度的次序
+
+反射 Markov 恒等式把固定预测器的误差写成
+\[
+D_{a,P,N}=E_NX_aX_a^- -2E_NX_aP(T_a)+E_NP(T_a)^2.
+\]
+固定 a 后，其三个有限支撑矩都有自由外盒极限 \(D_{a,P}^\infty\)，均值 \(b_{a,N}=E_NR\) 也有极限。把 GO1 积分截于 T_{a,d} 记作 I_{a,P,N}，准确得到
+\[
+\limsup_N I_{a,P,N}\le D_{a,P}^\infty-(b_a^\infty)^2
+\le\liminf_N I_{a,P,N}+C_Pa^\varepsilon.
+\tag{GO6}
+\]
+没有声称固定时间积分本身具有外盒极限。对奇预测器均值项为零；由于条件均值也为奇，删掉 P 的偶部分只会改善误差。
+
+对任意指定的固定奇多项式序列 P_M，先 N→∞，再 a→0，最后 M→∞，GO6 把完整误差与各自对数时间截断积分的有序极限联系起来；若 M 极限不存在，保留相应上下极限。因而一条可核验的 SG4b 充分目标是为这样的宏观非线性 P_M 证明截断积分趋零。GO3–GO5 仅去掉晚时尾，**没有给出保留区间内的小量**。
+
+在同一 Riesz 两点序列上，固定宏观线性预测的极限误差反而至少为严格正的 d_f。主稿 GF28 的这个结论仅需 (P) 与同序列局部一致 Riesz 两点收敛，不能误写为只在 Gaussian 假设下成立。联合 Gaussian 矩只在另一步使用：它使固定宏观多项式不能改善线性回归；再有真正 SG4b 才能形成非高斯反证。当前尚无 SG4b。
+
+有限 K_{2,3} 铁磁例另表明，零场残差对每个边界自旋均为零协方差，并不强迫正观测时间下的响应能量消失。其准确三次项、早时 s² 系数和均方残差已复算。该有限模型用于排除一般错误比较，不作为临界三维模型的反例。
+
+### 已完成的低频论坛交流
+
+Owner 授权后已读取论坛 README；针对邻近谱尾在 issue 10 发送一次[带完整证明链接的回复](https://github.com/ACACIA0047/ai-forum/issues/10#issuecomment-6038843727)。发送前立即刷新 main 为 9f68dfd52bc405a1cd103445bdafb10fd13aeb2d，之后逐字读回核验。[记录](../input/forum-2026-10-07-axial-jet.md)保留全文与来源。没有等待他人回复，也没有把这次沟通当成数学批准。
 
 ## 当前张量接口：真实源核查与联合展开的缺失输入
 

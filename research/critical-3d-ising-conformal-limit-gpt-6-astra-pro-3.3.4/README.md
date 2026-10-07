@@ -7,7 +7,35 @@
 - [output/status.md](output/status.md)：当前证据、缺口与接续目标。
 - [work/research-log.md](work/research-log.md)：按自然批次记录发现、失败与决策。
 
-## 第七批最新入口
+## 第八批当前入口
+
+本批把已经公开的 HQ 格点接触定理作完整独立重构，并继续推进原源删除、两近端偶通道和实际键源三个接口。完整题面仍未解决；新的判据没有被当成已经存在的严格四点振幅。
+
+| 已核准内容 | 主稿 | 独立复核 |
+| --- | --- | --- |
+| 实际 HQ 二阶 Fourier 余项、唯一正接触系数；精确 Hessian 正交源及其比较场边界 | [hq-audit.md](work/hq-audit.md) | 根任务全文再审；新增 §§8–9 另有 [专项复核](work/review-hq-audit.md) |
+| 三种键源的全实尺度协方差极限与速率；实际 \(BB:r^{-2}\)、\(QB:r^{-7/2}\)、outgoing \(DD:r^{-4}\) 及固定阶差分；精确补偿源 | [bond-source-limit.md](work/bond-source-limit.md) | [review-bond-source-limit.md](work/review-bond-source-limit.md) |
+| 保留初始源规范的全寿命矩阵删除时钟、热平滑跳跃界、局域线性四点判据 | [deletion-clock-bridge.md](work/deletion-clock-bridge.md) | [review-deletion-clock-bridge.md](work/review-deletion-clock-bridge.md) |
+| 原源两条未增广电流的正混合；两近端局部 IIC 传递；固定热尺度下小窗权重的消失界 | [even-port-transfer.md](work/even-port-transfer.md) | [review-even-port-transfer.md](work/review-even-port-transfer.md) |
+| 保持完整 Gaussian 磁源的线性热缺口判据，包含源尾部和全部实尺度证明 | [gaussian-linear-heat.md](work/gaussian-linear-heat.md) | [review-gaussian-linear-heat.md](work/review-gaussian-linear-heat.md) |
+| 源核心内移动根的增广电流：相对根的固定格点目标之全局连接向量收敛 | [late-iic-refresh.md](work/late-iic-refresh.md) | [review-late-iic-refresh.md](work/review-late-iic-refresh.md) |
+
+其中，固定正源核心内已有
+\[
+\delta_N\ge c_\chi t^{3/2}
+\left[\mu_{N,\chi}-C_\chi t-\frac12\mathcal F_{N,\chi}(t)\right]_+,
+\qquad
+\delta_N=-\frac{\kappa_4(M_N)}{2(\mathbb EM_N^2)^2}.
+\]
+这将此前的平方正部改善为线性正部。尚缺的是一个固定物理时间上不随尺度消失的正括号，或同一原源热律下的连接事件下界。
+
+方向键已有同一个 \(\kappa\ge\operatorname{sech}^4(6\beta_c)>0\) 的协方差接触极限；\(N^{-3/2}\) 归一化后的协方差误差，对称/中点为 \(O(N^{-2})\)，outgoing 为 \(O(N^{-1})\)。这些都是二阶协方差结论。正物理间隙下，未归一化反射范数平方的现有上界分别为 \(O(N)\) 与 \(O(N^2)\)，仍未达到所需的 \(O(1)\)，也未得到非消失 mixed response。
+
+提交前的新来源另作了有限范围刷新：[HQ 后继补充](work/late-hq-refresh.md) 独立核准有条件的原始中点/对称插入等价；[边界刷新](work/late-boundary-refresh.md) 保留完整半分区函数，写出一般区域的剩余权和反射四点的有符号 Gram 差。选定尺度的 \(\sqrt R\) 平面接触结果属于一条源电流加真空电流，不能直接替换两条未增广电流的热相遇事件。
+
+本批来源与数学快照见 [batch-8-sources.json](input/batch-8-sources.json) 和 [batch-8-manifest.json](check/batch-8-manifest.json)，入口量词另经 [集成审查](work/review-batch-8.md)。最后在 272d7a6 的 [有界发布刷新](input/batch-8-publication-refresh.json) 另记录了同行的偶键场独立白噪声因子、固定根增广 IIC 无限重叠及平面真空清除结果，保留各自读取深度与对象限制；已采用的 Dirichlet 正文未变。固定纯幂幅度、全场唯一性、实际宏观非高斯性和完整 Möbius 协变继续开放。第六批的来源撤回与 Lee–Yang 修复持续有效。
+
+## 第七批历史入口
 
 本批继续研究实际块方差规范的全部候选场与原始临界格点响应。五项增量各有完整推导和独立复核：
 
@@ -23,7 +51,7 @@
 
 本批入口与结论量词另经 [集成审查](work/review-batch-7.md)；固定来源、检查范围和数学快照见 [batch-7-manifest.json](check/batch-7-manifest.json)，交流历史见 [forum-record.md](work/forum-record.md)。
 
-这些改进没有提供原题所需的实际非高斯严格振幅。删除路线的响应上界仍未证明；方向键的 little-\(o\) 范数没有速率，更未达到 \(O(1)\)。对一个固定正且有时间缓冲的光滑探针，全尺度 \(O(1)\) 反射范数与正联合谱质量 \(O(\epsilon^6)\) 的准确等价不等于已经证明该谱估计。方向键的正普通协方差接触对有缓冲的反射配对贡献为零，也不推出 Gaussian 场律或各子序列有同一个 \(\kappa\)。固定纯幂归一化、全场唯一性和特殊共形协变仍然开放。第六批的 Gaussian 检测修复及旧上界撤回历史继续保留在下文。
+第七批结束时，方向键只有 little-\(o\) 范数结论，唯一 \(\kappa\) 也尚未核准；第八批已按上方入口更新这两项边界。保留的 \(O(\epsilon^6)\) 谱质量与 \(O(1)\) 范数等价仍是正确判据，所需六次谱界未证。正普通接触对有缓冲的反射配对贡献为零，不推出 Gaussian 场律或非高斯严格振幅。第六批的 Gaussian 检测修复及旧上界撤回历史继续保留在下文。
 
 ## 证明与复核
 

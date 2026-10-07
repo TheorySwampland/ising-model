@@ -1,5 +1,7 @@
 # A strictly positive contact in the traceless bond covariance
 
+**Batch-8 successor.** The finite parity-conditioning lower bound below remains an input. The subsequently published HQ proof has been independently reconstructed in [hq-audit.md](hq-audit.md), and [bond-source-limit.md](bond-source-limit.md) now proves a unique actual contact coefficient, full real-scale covariance limits for three source conventions, and their rates. The descriptions below of an unavailable manuscript and unproved uniqueness record the earlier batch-7 boundary. Neither the later result nor this proof asserts an actual Gaussian bond-field law.
+
 Date: 2026-10-07, research batch 7. Author: root research process. [Independent review](review-bond-contact.md) by the critical-deficit branch, separate from the author and from the bond-reflection author. **The finite variance bound and the limiting contact-matrix conclusion pass that review.** The qualitative contact theorem used below was separately reviewed in [review-bond-reflection.md](review-bond-reflection.md).
 
 The result concerns the original critical free Ising state. Its volume-normalized directional bond covariance has only a contact in every covariance subsequential limit, and the coefficient of that contact is uniformly strictly positive. This is a statement about ordinary covariances. It gives no positive reflected pairing between strictly separated supports and no Gaussian law for a bond-field limit.
