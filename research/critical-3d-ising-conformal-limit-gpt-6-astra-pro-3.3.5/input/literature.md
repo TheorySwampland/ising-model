@@ -247,3 +247,39 @@
 - 真正源簇外部无源分解、\(\log Z_\varnothing\) 的 GKS 超模步骤，以及固定耦合的树枝比较反例均有本 unit 完整独立证明；后两项另作独立复核。
 
 第五批检索/核验日期：2026-10-07。新旧来源均按实际维数、温区、源集合和边界条件使用，未把文献中的目标陈述当成已成立的三维临界估计。
+
+## L30：分数 Gaussian 场的限制与外部条件分解
+
+**Asad Lodhia, Scott Sheffield, Xin Sun, Samuel S. Watson**, *Fractional Gaussian fields: a survey*, arXiv:1407.5598v2，2016-02-05。
+
+- [版本元数据](https://arxiv.org/abs/1407.5598v2)；[成功读取的 PDF](https://arxiv.org/pdf/1407.5598)。无版本后缀的 PDF 首页明确标记 v2 与 2016-02-05；直接带 v2 的 PDF 入口本轮一度返回不可访问，未把失败请求记为读取。
+- 直接核验 §7、Theorem 7.1、Eq. (7.1)：\(s>1/2\) 时可作可测的余维一限制，所得 \(\mathrm{FGF}_{s-1/2}\) 带确定性归一化常数。\(s=3/2-\Delta\) 与本题 \(\Delta<1\) 的平面 Riesz 迹一致。
+- §5、Proposition 5.4 与其后讨论给完整外部条件的分数调和分解，并在正整数 \(s\) 时进一步得到边界 germ 的决定性。这里不把“完整外部条件”换成仅 sharp boundary trace，也不将该段充分条件扩写为未经证明的 iff。
+- [plane-trace.md](../work/plane-trace.md) 的 Ising 薄层误差由实际二点差分证明；[boundary-prediction.md](../work/boundary-prediction.md) 的单位规范 Fourier/Bessel 常数与严格 Schur 残差独立重算。高斯限制和分数非局部性本身不主张首创。
+
+## L31：Gaussian germ-Markov 的必要 RKHS 局部性
+
+**G. Kallianpur, V. Mandrekar**, *The Markov property for generalized gaussian random fields*, Annales de l'Institut Fourier **24**(2) (1974)，143–167，DOI 10.5802/aif.509。
+
+- [官方扫描 PDF](https://aif.centre-mersenne.org/item/10.5802/aif.509.pdf)；[官方元数据](https://www.numdam.org/articles/10.5802/aif.509/)。主进程直接读取定义与 Lemma 4 的证明，独立研究分支另核对主 Theorem 1 的额外条件。
+- 印刷页 145–146、(2.2)–(2.3) 的定义涉及投影交换及边界邻域交。Lemma 4（页 149–150）给必要条件：对所有开集有该 Markov 性时，RKHS 中不交分布支撑的元素正交；该必要方向没有先假设 dual process 存在。
+- [boundary-markov-audit.md](../work/boundary-markov-audit.md) 用独立 Fourier 计算，将 Riesz inverse-covariance 能量写成分数 Dirichlet 双积分。两个不交非负 bump 的内积严格负，故目标范围 \(\Delta>1/2\) 的 Gaussian Riesz 场不满足该 germ-Markov 定义。这不证明实际 Ising 的 Markov 继承。
+- Rozanov 1977 及 1979 后续论文只核到官方元数据，未取得全文；不将通常概括为逆谱多项式的等价定理当作本批输入，具体失败入口保存在审计主稿。
+
+## L32：条件独立性所需的更强收敛
+
+**Martin Barbie, Abhishek Gupta**, *The Topology of Information on the Space of Probability Measures over Product of Polish Spaces*, arXiv:1402.6364v1，2014-02-25；正文标题略去 Product，期刊为 Journal of Mathematical Economics **52** (2014)，98–111，DOI 10.1016/j.jmateco.2014.04.003。
+
+- [原始正文 v1](https://arxiv.org/html/1402.6364v1)；[版本元数据](https://arxiv.org/abs/1402.6364)。直接核验 §3 的弱收敛失败例、Theorem 4.5 的条件乘积映射及其证明、随后反例。
+- Theorem 4.5 的一份一致边缘 law 使用 information topology，另一份使用弱拓扑。结论不能在把前者也换成弱拓扑后保留；论文未证明 Ising 的边界通道满足这种较强收敛。
+- 本 unit 的固定宏观多项式 \(L^2\) 逼近条件及误差恒等式独立证明。固定 \(K_{2,3}\) 单元和 Riesz 原子扰动反例只用于逐项审计本研究中可能误用的继承论证，不主张一般闭性失败是新发现。
+
+## L33：GFF 刻画中已输入的调和性与缩放
+
+**Juhan Aru, Ellen Powell**, *A characterisation of the continuum Gaussian free field in arbitrary dimensions*, Journal de l'École polytechnique — Mathématiques **9** (2022)，1101–1120，DOI 10.5802/jep.201。
+
+- [官方全文 PDF](https://jep.centre-mersenne.org/item/10.5802/jep.201.pdf)；[官方文章页](https://jep.centre-mersenne.org/articles/10.5802/jep.201/)。主进程与独立研究分支分别读取 Definition 2、Theorem 3 及之后的假设讨论。
+- Definition 2 已要求独立的域内缩放副本与 Laplace 调和扩张，涂抹缩放为 \(r^{1+d/2}\)；Theorem 3 还包含四矩和零边界方差前提。这不是任意格点 DLR 与未知指数的无条件分类。
+- 本批不从这篇刻画倒推出尚未证明的 Ising 调和条件均值、经典维数或 Markov 性。实际可接续输入是 [boundary-prediction.md](../work/boundary-prediction.md) 的固定非线性边界预测误差上界。
+
+第六批核验日期：2026-10-07。既有 L19 的临界上下界与 L20 的 MMS/RP 几何另经逐式复读，用于真实块源上界和正转移谱。新来源只在已检查的假设范围内使用，未改变完整原题。
