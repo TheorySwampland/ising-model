@@ -311,6 +311,8 @@ For the actual two sourced currents the joining probability is \(t^{2L}\). Addin
 
 This example is consistent with the later [localized theorem](current-localization.md). At each core hub, both the physical all-source-and-hub probability and the decorated overlap probability equal \(t^{2L}\). The physical events at different core hubs are identical, whereas the decorated overlap events are not. Pointwise localization therefore holds with equality even though the reverse comparison of the two union events fails. Its conditional physical occupation is exactly \(L+1\), retaining the divisor required by the example.
 
+The subsequent [actual critical-state theorem](shifted-current-seed.md) needs no tree substitution. For a fixed radial first source and a hub window containing its support, conditional joining-component occupation is at least \(c\chi_R\), whereas the bubble is at most \(CR\). In a window of \(O(R^3)\) sites, the product-seed certificate with the exact conditional divisor is consequently at most \(C/R\) after standardization. This applies to the stated source-containing geometry, not to every possible weighted or source-excluding window.
+
 ## Thermal integration and its observable budget
 
 A separately audited [four-leg thermal calculation](../msg/thermal-response-budget.md) examines the other proposed amplification route. Let \(W_R\) consist of the bonds incident to the third source, so \(|W_R|\asymp R^3\). Weaken only these bonds from \(\beta_c\) to \(\beta_c-s\), keeping every source weight fixed. The endpoint-star response gives the exact comparison

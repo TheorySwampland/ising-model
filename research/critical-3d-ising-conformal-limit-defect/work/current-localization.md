@@ -266,6 +266,8 @@ A useful upper bound on this conditional occupation is additional work. Equation
 
 The [two-hub calculation](../msg/two-hub-switching.md) supplies an exact partition identity for the corresponding second moment. Its valid upper bound retains both the original deficit and shifted fourth deficits. The current infrared estimates of those terms do not yet control the conditional occupation at the scale needed in (15). The [tree calibration](packet-amplification-budget.md) shows why the divisor cannot universally be replaced by the ordinary two-point bubble.
 
+The later [shifted-seed theorem](shifted-current-seed.md) proves a susceptibility-scale lower bound for that conditional occupation in the actual critical model when the first fixed smooth source is radial and the hub window contains it. It excludes a bubble-sized upper divisor in this geometry and bounds the product certificate with its exact divisor by a vanishing standardized quantity. The stronger shifted-deficit numerator in (2) remains distinct from that product certificate.
+
 ## Volume limit
 
 The theorem and occupation identity are finite-volume statements. Fix finite smear weights and a finite pivot weight before taking a free-box critical exhaustion; in a lattice scaling problem, fix the lattice spacing first. Suppose the local spin moments converge to the chosen critical Gibbs state. The pointwise conclusion that follows directly is
