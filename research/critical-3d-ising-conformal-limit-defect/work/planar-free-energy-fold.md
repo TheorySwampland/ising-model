@@ -1,6 +1,6 @@
 # Planar allocation interpolation and a comparison obstruction
 
-Research date: 2026-10-08. This investigation does not obtain a perimeter or perimeter-times-logarithm upper bound for the full homogeneous critical model. It proves additional structure for that exact model and rules out a specific, initially promising graph-uniform comparison for the folded interpolation. The existing subarea upper bound remains the strongest growth conclusion established here.
+Research date: 2026-10-08. This initial investigation proves additional structure for the exact planar model and rules out a specific, initially promising graph-uniform comparison for the folded interpolation. It stops at the subarea bound. The subsequent [finite-prism theorem](planar-prism-bound.md) now proves a perimeter-times-logarithm upper bound using a different, valid comparison to the coupled positive reference. A strict perimeter upper bound remains open.
 
 ## Actual planar model
 
@@ -218,4 +218,4 @@ The boundary cut function and the concave cardinality function are submodular. T
 
 The reviewer `graphical_estimate/even_fk_audit` independently checked the exact-model submodularity, finite-interface complement identity, rectangle concavity and monotonicity, and sign of the paired integrand. The even boundary refinement in (7) uses the already reviewed boundary-oscillation lemma. The cactus construction and its exact rational arithmetic were independently checked by `graphical_estimate/ginibre_product` and its `polynomial` reviewer; their complete derivation is linked above.
 
-The outstanding model-specific estimate is control of the rung-field response in the full homogeneous folded half-space, retaining its normalization and geometry. The successful reflection-odd vector bound does not control this interpolation automatically. No perimeter or logarithmic-perimeter upper bound has been proved in this pass; the false comparison (8) and the logical role of allocation FKG are now explicit, so that route need not be retried under an invalid independent-half domination premise.
+The rung-field response remains distinct from the successful reflection-odd vector bound. The false comparison (8) and the logical role of allocation FKG are explicit, so that route need not be retried under an invalid independent-half domination premise. The later [prism proof](planar-prism-bound.md) obtains the perimeter-times-logarithm estimate by bounding \(L_+-L_h\) by the cross-layer propagator of the coupled positive model while restoring a finite cut. It does not restore (8) or claim the sharper perimeter law.

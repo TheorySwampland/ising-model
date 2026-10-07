@@ -4,6 +4,8 @@
 
 A large planar twist has zero free-energy density per spanning area at the actual critical coupling. The following direct estimate retains the finite patch and the precise free-boundary bulk reference, without invoking a dual gauge scaling limit or a perimeter-law assumption.
 
+The later [finite-prism theorem](planar-prism-bound.md) strengthens this qualitative result to \(F(S_N)=O(N\log N)\) for square patches and gives an explicit bound in terms of perimeter and area for every finite planar patch. The boundary-modulus argument below remains valid independently.
+
 For a finite nonempty set \(S\subset\mathbb Z^2\), let the flipped primal bonds be
 
 \[

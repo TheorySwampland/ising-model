@@ -50,7 +50,23 @@ F_N\le2\beta_cN^2m_c(r)+8\beta_cNr,
 \qquad F_N/N^2\longrightarrow0.
 \]
 
-The proof pairs opposite coupling parameters through a half-space gauge change and controls the remaining error by distance from the physical line; the displayed constant includes the later even-boundary refinement. It also covers planar families whose bounded-depth boundary layer has vanishing area fraction. The [planar allocation theorem](../work/planar-free-energy-fold.md) further proves submodularity of the finite-patch cost, finite-interface complement symmetry, and concavity and monotonicity in rectangular side lengths. The long-strip cost per length \(\tau(M)\) exists and is positive, with \(\tau(M)/M\to0\). No width-uniform bound for \(\tau\), perimeter upper bound, or perimeter-times-logarithm upper bound is proved.
+The proof pairs opposite coupling parameters through a half-space gauge change and controls the remaining error by distance from the physical line; the displayed constant includes the later even-boundary refinement. It also covers planar families whose bounded-depth boundary layer has vanishing area fraction. The [planar allocation theorem](../work/planar-free-energy-fold.md) further proves submodularity of the finite-patch cost, finite-interface complement symmetry, and concavity and monotonicity in rectangular side lengths.
+
+The stronger [finite-prism theorem](../work/planar-prism-bound.md) now proves, for every finite planar patch with area \(A\) and edge perimeter \(P\),
+
+\[
+\boxed{F(S)\le\beta_cK_{\rm IR}P
+\left[3+\log\left(1+\frac{2A}{P}\right)\right].}
+\]
+
+Thus \(F(S_N)=O(N\log N)\) for squares. Cutting a finite prism in both folded layers makes the insertion exactly gauge-trivial; restoring the cut edges costs at most a sum of full-space propagators across their reflected endpoints. The key normalized comparison is \(L_+-L_h\le M_+\), with the coupled positive reference retained. This avoids the false uncoupled-half comparison. The sharper bound before using the infrared estimate is
+
+\[
+F(S)\le2\beta_c\left[
+P\sum_{r=0}^RG_c(2r+1,1,0)+A G_c(2R+2,0,0)\right].
+\]
+
+The positive long-strip cost \(\tau(M)\) consequently obeys \(\tau(M)\le2\beta_cK_{\rm IR}[3+\log(1+M)]\). A strict perimeter bound would follow from summability of the displayed one-dimensional propagator restriction, which remains unproved. Neither a specific perimeter counterterm nor a renormalized continuum line limit is identified.
 
 The [signed FK comparison](../work/fk-domination.md), an established method rederived here, gives
 
@@ -236,6 +252,7 @@ The finite deformation formula in the bridge note does recover a true lattice \(
 | Critical inverse-distance response and spectral tail | [Independent source and algebra review](../msg/spectral-rate-check.md), with the primary-source scope recorded in [critical modulus](../work/critical-modulus.md) |
 | Planar subarea free energy | [Independent written-proof review](../msg/planar-area-review.md), including the patch-depth and limit order |
 | Planar submodularity, strip cost, and half-graph obstruction | [Planar follow-up](../msg/planar-free-energy-fold.md), with independently checked [cactus certificate](../msg/overlap-cactus-obstruction.md) |
+| Planar perimeter-times-logarithm bound | Two independent proof audits and a research-lead reconstruction recorded in [prism report](../msg/planar-prism-bound.md) |
 | Product boundary bound and even quotient | Independent structural review recorded in [even-response report](../msg/even-response-bound.md) |
 | Shifted segment and softened seam | Independent transfer review recorded in [line-shift report](../msg/line-shift.md), with a separate [softened-seam review](../msg/softened-seam-review.md) |
 | Exact vector variance and inverse-transfer control | Independent written-proof review recorded in [local energy report](../msg/vector-energy-bound.md) |
@@ -259,6 +276,8 @@ A separate [product-comparison investigation](../msg/covariance-product-check.md
 The leading concrete question is now the gap between the proved \(C(n)=O(n^{-2})\) bound and displacement-scale \(n^{-4}\) behavior, with operator matching and a nonzero amplitude still required. The first vector susceptibility is settled. A next quantitative target is the second inverse-gap moment, or equivalent first longitudinal moment \(\sum_n(n+1)C(n)\), which the current quadratic spectral-tail estimate leaves at its logarithmic endpoint. The translated-segment kernel has such control, but transferring it to the original vector requires a new estimate on its ground-state factor.
 
 The growing partition-ratio loss has been bypassed for the actual straight vector and planar normal channel by spatial folding. Its allocation law retains the correct normalization and positive association. A more general [signed-replica comparison](../work/signed-replica-response.md) remains open, but is no longer a prerequisite for the straight-line bound. The next model-specific route is finer control of the folded mixed-color correlations and their allocation covariance, or a genuine shape Ward comparison that retains the finite-step and contact terms. The Gaussian contact theorem also makes clear that the leading local noise must not be confused with the desired separated displacement information.
+
+The planar free energy is now controlled between a perimeter lower bound and a perimeter-times-logarithm upper bound. Its prism estimate and the translated allocation transport both encounter a one-dimensional restriction of the bulk propagator. Proving summability of that restriction, or improving the geometric comparison without it, is a concrete common frontier; its finiteness is not inferred from the current infrared bound.
 
 The four-smooth-leg bridges now supply actual normalized comparisons: a diluted defect response with controlled error, and a complementary-color FK connector certificate with no fourth-cumulant premise on its right side. The missing bulk input is a critical-scale collective lower estimate for either object; the one-bond and elementary finite-energy witnesses are proved too small to supply it. The original moment convergence, full law, and conformal requirements remain additional obligations. The contact-noise obstruction also rules out fixed local random-field interpretations of the displacement probe, so future shape matching must specify the permitted renormalized object rather than silently using that interpretation.
 

@@ -90,3 +90,13 @@ The [boundary-step theorem](../work/boundary-step-response.md) gives the full tr
 The [planar follow-up](../work/planar-free-energy-fold.md) proves submodularity, rectangle concavity, and a positive strip pressure with zero limiting area density. It does not improve the growth order to perimeter or perimeter times logarithm. Exact tube and cactus examples now rule out replacing the folded spin or overlap correlations by those of an uncoupled half-graph uniformly over finite domains. The successful bulk-product estimate remains valid. A local endpoint FKG refinement supplies a strict constant but no extra power; the [allocation-deficit report](allocation-deficit.md) explains why the geometry between endpoints must enter any such improvement.
 
 The completed contact and local-noise batch is committed at `0b2f289`. All new adopted inequalities have independent written reviews; earlier passed enumerations were not rerun. The full bulk target remains active.
+
+## Prism continuation
+
+The [finite-prism bound](../work/planar-prism-bound.md) resolves the earlier perimeter-times-logarithm question for planar patches. The key change is a valid normalized comparison to the **coupled** positive reference: allocation monotonicity gives \(S_h,T_h\ge T_+\), hence \(L_+-L_h\le M_+\). Cutting both identical layers along a finite prism makes the signed rungs gauge-trivial; restoring the cut edges is then bounded by the ordinary propagator across reflected endpoints. For area \(A\) and perimeter \(P\),
+
+\[
+F(S)\le\beta_cK_{\rm IR}P[3+\log(1+2A/P)].
+\]
+
+This proves \(O(N\log N)\) for square loops and logarithmic width control of the strip pressure. The exact pre-infrared bound keeps \(\sum_{r\le R}G_c(2r+1,1,0)\); its summability would give a strict perimeter upper bound. No such summability, counterterm identification, or continuum defect limit is assumed. The theorem received two independent written audits and a separate reconstruction by the research lead. The preceding half-graph counterexamples remain valid and explain why the coupled reference matters.
