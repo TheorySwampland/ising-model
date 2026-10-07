@@ -256,7 +256,7 @@ Every closed index-grid loop bounds a finite index plaquette chain, so (5) appli
 
 The [digitization transport theorem](digitization-transport.md) transfers the result at an additive \(O(N)\) cost to any fixed periodic word convention with the same segment displacements. Directions \((p,p,q)\), their signed coordinate permutations, and body diagonals are covered in this way. The further finite-polygon consequence is stated in [reflection-polygon-bound.md](reflection-polygon-bound.md).
 
-The argument uses a lattice reflection. It does not establish the corresponding bound for an arbitrary rational reflection plane, or for a generic direction such as \((1,2,3)\). No continuum rotation invariance, line counterterm, or conformal limit is assumed.
+The argument uses a lattice reflection. It does not establish the corresponding bound for an arbitrary rational reflection plane, or for a generic direction such as \((1,2,3)\). The subsequent [patch-composition obstruction](patch-composition-obstruction.md) shows that summing the present coordinate and diagonal patch bounds necessarily retains two logarithms on one explicit generic polygon, even after changing periodic words. This is a method obstruction, not a lower bound on the actual free energy. No continuum rotation invariance, line counterterm, or conformal limit is assumed.
 
 ## Review
 
