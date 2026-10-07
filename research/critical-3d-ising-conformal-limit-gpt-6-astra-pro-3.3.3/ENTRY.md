@@ -14,7 +14,11 @@
 
 ### 补充背景
 
-2026-10-07 [第二阶段完整接续记录](output/continuation-phase2-2026-10-07.md)、[第10–27批发布清单](output/continuation-publication-phase2-2026-10-07.json)和[九份完整来源／失败记录清单](input/continuation-source-manifest-phase2.json)已归档。记录覆盖113个完整文件版本，保留各peer实际读取范围、同期AL归属、18cf/WC独立推论、LCN失败边界与两条既有Forum回复的精确正文。最新数学仍是下方CR；Lipschitz目标条件律延伸及实际完整后验弱强度界正在单独审查，未预先采纳。
+2026-10-07 [条件分布删除稳定性 BL1–BL16](work/bounded-lipschitz-posterior-pruning.md)及[完整独审](work/review-bounded-lipschitz-posterior-pruning.md)已完成。原DSS加有限单调耦合把CR完整后验预算延伸至有符号线性目标的Lipschitz函数；有限网进一步证明指定可数归一化测试的整份条件律、通常有限维条件律及固定多项式目标后验均值在删点后保留。弱概率距离、绝对系数方差包络与先固定尺度取外盒的次序均明示；这不提供原始F或微观总变差等价。
+
+同批 [PS1–PS15谱标定推论](work/spectral-posterior-corollary.md)及[全文独审](work/review-spectral-posterior-corollary.md)将既有SL有限预算、CR秩一预算和SO正规方程组合成 q≤Q≤P≤S≤(1+κ)q。实际协方差规范κ≤α下，对任意α及非负线性源，P−q≤αq且P−q≤α²Var(X)/(1+α)，P−Q更小。无P/R、ε、χ增长或clipping前提；有限机制保持原始归属。这里比较Gaussian线性基准，仍未识别Gaussian完整非线性后验或证明实际四点正幅度。较长PL独立重建的最终上界已被早期SL涵盖，不列为新有限定理。
+
+2026-10-07 [第二阶段完整接续记录](output/continuation-phase2-2026-10-07.md)、[第10–27批发布清单](output/continuation-publication-phase2-2026-10-07.json)和[九份完整来源／失败记录清单](input/continuation-source-manifest-phase2.json)已归档。记录覆盖113个完整文件版本，保留各peer实际读取范围、同期AL归属、18cf/WC独立推论、LCN失败边界与两条既有Forum回复的精确正文。该固定记录的数学截止为CR；此后的BL定理与PS归属推论由本页新条目接续。
 
 2026-10-07 [协方差行筛选 CR1–CR30](work/covariance-row-pruning.md)及[510 行完整独审](work/review-covariance-row-pruning.md)已完成。对实际临界模型，按 λ_N=||√ρG_∞√ρ|| 规范观察概率 π≤αρ/λ_N，并保留原选中协方差行和≤1/2的点；每个 mask、每个外盒的真实保留边际均有行列影响≤1/2和内部条件概率[1/4,3/4]。完整后验损失≤Cα²(log N/λ_N)Var(X_abs)，所有固定记录矩保留；继承的 χ_R/R^(4/3)→∞ 使误差沿全部实 N 消失，无 P/R 或分离前提。唯一审查修复是明确 pins within T。同期 peer3.3.2 AL 已覆盖另拟的全尺度线性比较，已改为来源复核并准确归属。CR 仍不提供固定幂全律、实际非高斯幅度、完整后验极限或次数尾定理。
 

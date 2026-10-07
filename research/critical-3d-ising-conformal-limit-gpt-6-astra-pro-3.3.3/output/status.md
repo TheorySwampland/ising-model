@@ -2,15 +2,40 @@
 
 第一阶段固定接续记录：[九个已发布批次与原始开放前沿](continuation-2026-10-07.md)；[逐批实际父提交、完整树核验和文件哈希](continuation-publication-2026-10-07.json)。[272d7a69 来源核查](../input/concurrent-refresh-272d7a69.md)和 [52d694c8 新批次核查](../input/concurrent-refresh-52d694c8.md)保留各自固定时间的来源及缺口。后续最新结果置于本页前端；以下历史状态与较旧待办以明确的后继证明为准。
 
-更新：2026-10-07，无额外 P/R 假设的实际协方差行筛选 CR1–CR30 与完整独审已完成；每个保留 mask 的小影响、全实尺度后验损失和全部固定记录矩均已证明。同期 AL 全尺度线性比较按 peer 来源归属。**原始联合问题尚未解决。** 完整题面见 [input/problem.md](../input/problem.md)。本次从实际远端 main 接续，完成[七个 unit 的只读核查](../input/resume-2026-10-07.md)，并按 Owner 的继续指示推进。既有完整线性平面投影、非线性余项和观测尾界保持原来的两点条件；接触概率因子保持实际 Γ 规范的范围。其他 unit 保持只读，结论依假设、证明和固定来源判断。
+更新：2026-10-07，实际条件律删除稳定性 BL1–BL16 与完整独审已完成；既有SL/CR/SO的任意强度谱标定 PS1–PS15 也已独审通过。前者控制完整目标条件律的指定弱距离，后者给实际完整后验与完整线性基准的精确相对及绝对上界。有限机制与同期AL均保留原来源归属。**原始联合问题尚未解决。** 完整题面见 [input/problem.md](../input/problem.md)。本次从实际远端 main 接续，完成[七个 unit 的只读核查](../input/resume-2026-10-07.md)，并按 Owner 的继续指示推进。既有完整线性平面投影、非线性余项和观测尾界保持原来的两点条件；接触概率因子保持实际 Γ 规范的范围。其他 unit 保持只读，结论依假设、证明和固定来源判断。
 
 ## 固定接续记录更新
 
 [第二阶段报告](continuation-phase2-2026-10-07.md)、[第10–27批精确发布清单](continuation-publication-phase2-2026-10-07.json)、[九份完整来源／失败记录与逐项读取范围](../input/continuation-source-manifest-phase2.json)现已保存。原始F、实际正四点幅度、SG4b及全阶SCT仍开放。18cf的全尺度whole-plane线性系数预算、WC的native Z普通下尾及其δ^{3/2}有限校准均保留独立推导与来源区别；同期AL完整复核而不另冒领AR。新defect及部分contact/tensor增量仅按已实际读取深度记录。两条既有Forum评论已精确归档，本记录不重新发帖。
 
-后续CR到Lipschitz目标和可数测试条件律的延伸，以及小行和下完整后验线性上界，正在各自完整独审；它们尚未加入本页已证明结果。
+上述记录截止后的BL/PS已分别完成全文独审。原拟借clipping和Dobrushin得到的PL线性上界，被已发表SL的直接平方恒等式覆盖，已按继承组合处理；不作为新的有限后验机制。三点响应与higher-degree余项、bulk/plane likelihood熵和实际偶谱窗口继续单列为研究任务。
 
-## 当前最新实际定理：CR 全尺度协方差行筛选
+## 最新实际后验结果：条件分布稳定性与谱标定
+
+[BL1–BL16](../work/bounded-lipschitz-posterior-pruning.md)及[完整非作者审查](../work/review-bounded-lipschitz-posterior-pruning.md)将CR从线性目标推广到整份指定目标条件律。对 signed spin-linear 向量 X_k 及满足 |Φ(u)−Φ(v)|≤Σl_k|u_k−v_k| 的函数，取正包络 Z=Σl_kX_k^{abs}。有限有序耦合和原DSS给每次pin的半跳≤E[Zσ_i]，从而在实际CR筛选下
+
+\[
+E|E[\Phi(X)\mid B,\sigma_B]-E[\Phi(X)\mid T,\sigma_T]|^2
+\le C_\rho\alpha^2\varepsilon_N\operatorname{Var}(Z).
+\]
+
+若 Var(X_k^{abs})≤s_k²，选择固定 a_k>0、Σa_k≤1、Σa_ks_k<∞，在 可数乘积 K=[−1,1]^{ℕ} 上用 d(y,y′)=Σa_k|y_k−y′_k| 观察 Y=(tanh X_k)。整个单位Lipschitz类的有限一致网把逐测试估计升级为两份完整条件律之间 E D²→0，沿全部实尺度且对外盒一致。通常 R^m bounded-Lipschitz条件律、固定多项式目标的后验均值以及统一Lipschitz损失的Bayes风险也保留。先固定N取无限自由态，再过尺度；不要求P/R或已存在场律。此处的弱距离并不等于微观条件律总变差，也未识别有限个宏观记录的充分性。
+
+[PS1–PS15](../work/spectral-posterior-corollary.md)及[完整独审](../work/review-spectral-posterior-corollary.md)另将既有SL/CR/SO结果作精确谱标定。令 P 为完整reveal后验能量、Q 为每个mask分别优化的完整线性能量，q=v^T(I−Π+K)^{-1}v 为完整确定性系数能量及匹配Gaussian的完整线性基准，其中 K=√ΠG√Π、κ=||K||、v=√ΠF、S=||v||²。非负目标满足
+
+\[
+q\le Q\le P\le S\le(1+\kappa)q,\qquad S\le\kappa\operatorname{Var}(X),
+\]
+\[
+0\le P-Q\le P-q\le\kappa q,\qquad
+P-q\le\frac{\kappa^2}{1+\kappa}\operatorname{Var}(X).
+\]
+
+实际λ_N规范给κ≤α，因此上述比较对任意α和每个有定义的实尺度成立。它不需要χ增长、infrared、ε_N、筛选或小α。signed目标保留2α²Var(X_abs)/(1+α)的安全绝对界，不冒推signed相对式。SL早已包含完整后验预算和显式线性平方恒等式；PS只登记谱规范与正规方程的组合推论。O(α²)上界不能决定α³三次信号是否非零，Gaussian的完整非线性后验及原始F/非高斯幅度/SCT仍开放。
+
+BL作者冻结稿202行、独审129行均由root全文核读；没有数学修订。PS作者冻结稿136行、root独审70行均全文读回；发表只将与旧偶谱SP冲突的编号一致改为PS，公式不变。两个误差界分别推导，未串接错误方向κq≤κS/(1+κ)。外盒极限、signed源包络和Gaussian线性／非线性边界均在完整证明中检查。
+
+## 已证明的实际基础：CR 全尺度协方差行筛选
 
 [407 行作者证明](../work/covariance-row-pruning.md)／[510 行完整非作者审查](../work/review-covariance-row-pruning.md)。两稿均由 root 全文读完。v1→v2 唯一修复为 CR8 的 additional pins 明确限定 within T；公式不变。所有实际估计使用指定最近邻临界自由态，不要求 P、R、预先存在场律或 Gaussianity。
 

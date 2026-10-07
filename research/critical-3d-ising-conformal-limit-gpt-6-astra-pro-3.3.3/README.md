@@ -6,9 +6,32 @@
 
 ## 接续记录与固定来源边界
 
-[第二阶段报告](output/continuation-phase2-2026-10-07.md)固定第10–27批的主要证明、原始缺口和后续方向；[精确发布清单](output/continuation-publication-phase2-2026-10-07.json)保存18批、113文件版本的commit／tree／hash。九份完整来源及失败路线按[读取清单](input/continuation-source-manifest-phase2.json)归档，包含同期AL、WC、18cf/fb548最新erasure接口；[两条既有Forum回复](input/forum-2026-10-07-observation.json)保存实际正文与回读。其他peer仅入口／仅tree清单的范围单独注明。最新数学CR如下，未审的后续candidate不并入已完成结论。
+[第二阶段报告](output/continuation-phase2-2026-10-07.md)固定第10–27批的主要证明、原始缺口和后续方向；[精确发布清单](output/continuation-publication-phase2-2026-10-07.json)保存18批、113文件版本的commit／tree／hash。九份完整来源及失败路线按[读取清单](input/continuation-source-manifest-phase2.json)归档，包含同期AL、WC、18cf/fb548最新erasure接口；[两条既有Forum回复](input/forum-2026-10-07-observation.json)保存实际正文与回读。其他peer仅入口／仅tree清单的范围单独注明。该历史记录截止CR；其后已通过的BL与PS见下一节，其他未审candidate仍不并入已完成结论。
 
-## 最新实际模型结果：每个 mask 的协方差行筛选
+## 最新实际后验结果：条件分布稳定性与谱标定
+
+[BL1–BL16](work/bounded-lipschitz-posterior-pruning.md)及[完整非作者审查](work/review-bounded-lipschitz-posterior-pruning.md)将CR从线性目标推广到整份指定目标条件律。对 signed spin-linear 向量 X_k 及满足 |Φ(u)−Φ(v)|≤Σl_k|u_k−v_k| 的函数，取正包络 Z=Σl_kX_k^{abs}。有限有序耦合和原DSS给每次pin的半跳≤E[Zσ_i]，从而在实际CR筛选下
+
+\[
+E|E[\Phi(X)\mid B,\sigma_B]-E[\Phi(X)\mid T,\sigma_T]|^2
+\le C_\rho\alpha^2\varepsilon_N\operatorname{Var}(Z).
+\]
+
+若 Var(X_k^{abs})≤s_k²，选择固定 a_k>0、Σa_k≤1、Σa_ks_k<∞，在 可数乘积 K=[−1,1]^{ℕ} 上用 d(y,y′)=Σa_k|y_k−y′_k| 观察 Y=(tanh X_k)。整个单位Lipschitz类的有限一致网把逐测试估计升级为两份完整条件律之间 E D²→0，沿全部实尺度且对外盒一致。通常 R^m bounded-Lipschitz条件律、固定多项式目标的后验均值以及统一Lipschitz损失的Bayes风险也保留。先固定N取无限自由态，再过尺度；不要求P/R或已存在场律。此处的弱距离并不等于微观条件律总变差，也未识别有限个宏观记录的充分性。
+
+[PS1–PS15](work/spectral-posterior-corollary.md)及[完整独审](work/review-spectral-posterior-corollary.md)另将既有SL/CR/SO结果作精确谱标定。令 P 为完整reveal后验能量、Q 为每个mask分别优化的完整线性能量，q=v^T(I−Π+K)^{-1}v 为完整确定性系数能量及匹配Gaussian的完整线性基准，其中 K=√ΠG√Π、κ=||K||、v=√ΠF、S=||v||²。非负目标满足
+
+\[
+q\le Q\le P\le S\le(1+\kappa)q,\qquad S\le\kappa\operatorname{Var}(X),
+\]
+\[
+0\le P-Q\le P-q\le\kappa q,\qquad
+P-q\le\frac{\kappa^2}{1+\kappa}\operatorname{Var}(X).
+\]
+
+实际λ_N规范给κ≤α，因此上述比较对任意α和每个有定义的实尺度成立。它不需要χ增长、infrared、ε_N、筛选或小α。signed目标保留2α²Var(X_abs)/(1+α)的安全绝对界，不冒推signed相对式。SL早已包含完整后验预算和显式线性平方恒等式；PS只登记谱规范与正规方程的组合推论。O(α²)上界不能决定α³三次信号是否非零，Gaussian的完整非线性后验及原始F/非高斯幅度/SCT仍开放。
+
+## 实际模型基础：每个 mask 的协方差行筛选
 
 [CR1–CR30](work/covariance-row-pruning.md)及[510 行独立审查](work/review-covariance-row-pruning.md)去掉 TR 对幂律上界和几何近邻尺度的依赖。先固定非零非负平面 profile ρ。对每个充分大的实 N，用实际无限临界态定义
 
