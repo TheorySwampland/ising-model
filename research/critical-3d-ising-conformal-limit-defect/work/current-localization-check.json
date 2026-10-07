@@ -1,0 +1,122 @@
+{
+  "status": "NO_COUNTEREXAMPLE_IN_BOUNDED_CHECK",
+  "graphs_checked": 728,
+  "models_checked": 4412,
+  "inequalities_checked": 66180,
+  "uniform_parameters": [
+    [
+      6,
+      5
+    ],
+    [
+      3,
+      2
+    ],
+    [
+      2,
+      1
+    ],
+    [
+      5,
+      1
+    ]
+  ],
+  "heterogeneous_parameters": [
+    [
+      101,
+      100
+    ],
+    [
+      6,
+      5
+    ],
+    [
+      3,
+      2
+    ],
+    [
+      2,
+      1
+    ],
+    [
+      3,
+      1
+    ],
+    [
+      5,
+      1
+    ],
+    [
+      20,
+      1
+    ]
+  ],
+  "five_vertex_heterogeneous_models": 1000,
+  "six_vertex_heterogeneous_models": 500,
+  "random_seed": 81723,
+  "smallest_ratio_witness": {
+    "vertices": 5,
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        0,
+        3
+      ],
+      [
+        0,
+        4
+      ]
+    ],
+    "exp_couplings": [
+      [
+        6,
+        5
+      ],
+      [
+        6,
+        5
+      ],
+      [
+        6,
+        5
+      ],
+      [
+        6,
+        5
+      ]
+    ],
+    "a_b_c_d_z": [
+      1,
+      2,
+      3,
+      4,
+      0
+    ],
+    "event_numerator_scaled": 202716958081,
+    "Z_empty_scaled": 13845841,
+    "Z_ab_scaled": 450241,
+    "Z_cd_scaled": 450241,
+    "Z_to_pivot_scaled": [
+      2496791,
+      2496791,
+      2496791,
+      2496791
+    ],
+    "comparison_lhs": 38862323332690958943977761,
+    "comparison_rhs": 38862323332690958943977761,
+    "ratio": "1",
+    "difference": 0
+  },
+  "scope": "All connected labelled five-vertex graphs with 4 to 10 edges at four uniform rational exp couplings, plus the stated seeded heterogeneous samples. Six-vertex events require the five terminals, not the internal vertex, to be connected. Finite checks are not a theorem.",
+  "script_sha256": "b7479e6ed5acb596304d4da944e2f2a001ec3e501ba6a9fc3216787aedd17e4d",
+  "invocation": "uv run research/critical-3d-ising-conformal-limit-defect/work/current-localization-check.py --max-edges 10 --random-cases 1000 --internal-cases 500",
+  "execution_session_id": 82143,
+  "execution_exit_code": 0
+}

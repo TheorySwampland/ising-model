@@ -129,6 +129,26 @@ The [growing-segment estimate](../work/finite-segment-amplitude.md) controls a f
 
 The [positive-packet theorem](../work/packet-amplification-budget.md) changes the bulk strategy more decisively. Even selecting the best auxiliary hub separately for every four-source tuple, every mass-conserving positive refinement of the pointwise hub seeds has standardized yield at most \(Ca\). The currently proved local-star response seed lies in this class even if the dilution error is set to zero. Improving that error or splitting the same source mass more finely cannot produce the missing positive limit. A new collective identity or stronger actual response input is necessary.
 
-The allocation study clarifies what such an input would require. The odd conditional projection admits a dense Gram lower estimate, but its even correction can exceed the proposed gain in an exact finite tree. Another finite tree achieves substantial dense capture when that correction vanishes, so the earlier global sparse budget is not an algebraic necessity. A universal theorem using only a local squared-correlation row budget is equivalent, through literal pendant spins, to a positive-charge inverse-bubble inequality. These [finite-model results](../work/allocation-row-budget.md) do not prove a critical cubic lower bound. In current language, ordinary switching supplies a decorated four-current event; a localized comparison with the physical two-current collision still needs proof.
+The allocation study clarifies what such an input would require. The odd conditional projection admits a dense Gram lower estimate, but its even correction can exceed the proposed gain in an exact finite tree. Another finite tree achieves substantial dense capture when that correction vanishes, so the earlier global sparse budget is not an algebraic necessity. A universal theorem using only a local squared-correlation row budget is equivalent, through literal pendant spins, to a positive-charge inverse-bubble inequality. These [finite-model results](../work/allocation-row-budget.md) do not prove a critical cubic lower bound. The subsequent localized-current theorem below resolves the physical two-current comparison; controlling its conditional occupation remains separate.
 
 The disorder and nonplanar geometry batch is committed at `e4c3ca8`. The complete bulk objective remains active and unresolved.
+
+## Localized current continuation
+
+The [localized theorem](../work/current-localization.md) proves
+
+\[
+G_{ab}G_{cd}\,\mathbb P^{ab,cd}
+(a,b,c,d,z\text{ in one component})
+\ge\prod_{i\in\{a,b,c,d\}}G_{iz}.
+\]
+
+Switching changes the source sets to \(az,bcdz\). Adding \(az\) increases each connection from \(b,c,d\) to \(\{a,z\}\) by the classical source-monotonicity lemma. In both ensembles, the component of \(z\) contains one or three of the other three terminals. This parity identity converts the three marginal comparisons into the needed all-terminal comparison; pinned-spin GHS supplies the product lower bound. Independent proof audits and a primary-source check establish the theorem. The finite exact checks remain separately scoped evidence, rather than its proof.
+
+For four nonnegative independent smooth legs, the new inequality sums over physical collision occupation. The fourth deficit equals twice the source-pair normalizer times the collision probability, so its resulting lower certificate has an explicit conditional-occupation divisor. This genuinely changes the identity available for collective amplification. It does not justify dropping that divisor, replacing it by an unconditioned bubble, or declaring a critical normalized lower bound. The source-weighted conditional occupation and its two-hub correlation are now concrete quantities to estimate.
+
+The [two-hub follow-up](two-hub-switching.md) resolves their exact terminal-partition algebra. Subtracting a six-spin moment removes some disconnected contributions, leaving the physical all-connected mass plus two explicitly nonnegative partition masses. Rewriting the same identity through energy covariances and an auxiliary bond derivative retains the necessary source-path term. Sylvester's independently established sixth-Ursell sign bounds that derivative without assuming cumulant monotonicity. The proved infrared budget still loses the collective gain. A useful refinement must quantify the remaining partition cancellation or conditional occupation, rather than replace a negatively signed six-spin moment by its Wick upper bound.
+
+The [variance-normalized occupation audit](hub-occupation-upper.md) makes that loss quantitative: using only the localized product seed and the established generic second-moment majorant produces a certificate at most \(CR^{-2}\) times the product of source standard deviations. This restriction concerns that chosen seed and majorant, not the actual fourth deficit or the stronger shifted-cumulant seed in the localization theorem.
+
+The amplitude, packet-budget, and dense-allocation batch is committed at `f374f14`. Full-mesh convergence, all moments, non-Gaussianity, and conformal covariance of the prescribed bulk field remain unproved.

@@ -99,6 +99,8 @@ Normalizing a small packet does not change this accounting. Multilinearity resto
 
 This specifies the entire method class controlled by (4). It does not exclude new inequalities that exploit simultaneous hub occupations, signed cancellations, or a different collective event.
 
+The subsequent [current-localization theorem](current-localization.md) supplies such a simultaneous-occupation inequality. It bounds the probability that the physical two-current collision component contains a specified hub, then permits summation over hubs. Converting its occupation first moment into the collision probability retains the expected occupation conditional on collision as a divisor. This is an additional identity beyond the positive packet budget; no critical-scale bound on that divisor is inferred from (4).
+
 ## The arbitrary-hub seed
 
 For hubs distinct from the four source sites, (5) also follows directly from the previously reviewed [one-pivot allocation inequality, equation (14)](allocation-collective-lower.md), using four point-source profiles. At a source site it reduces to the credited source-root inequality. The following independent positive-field derivation records the classical correlation input explicitly.
@@ -289,7 +291,7 @@ because \(12\beta_c/\sinh(12\beta_c)<1\). Summing arbitrary packets with the con
 
 Equation (20) concerns an output computed from the particular proved seed (18). It does not upper-bound the actual \(A_{\mathcal E}\), its response, or a certificate using an independently stronger response lower estimate. It shows precisely that improving the dilution error alone cannot turn this seed into a nonzero standardized continuum witness.
 
-## Occupation counts need a new identity
+## Occupation normalization
 
 Positive averaging in (6) has unit mass at each source tuple. Replacing it by an unnormalized hub sum changes the required inequality. The exact tree calculation in [hub-current-bound.md](../msg/hub-current-bound.md) shows why a universal local bubble divisor cannot justify that change.
 
@@ -306,6 +308,8 @@ Take a length-\(L\) core path, two source leaves attached at each end, and a fix
 Every one of the \(L+1\) core hubs saturates the lower seed. Thus a universal bound \(Q\ge(2/B)\sum_k\prod_iG(x_i,u_k)\) must pay \(B\ge L+1\), although \(\sup_z\sum_wG(z,w)^2\) stays bounded at this fixed coupling.
 
 For the actual two sourced currents the joining probability is \(t^{2L}\). Adding an independent vacuum current to each source current changes the component-intersection probability to \(t^{2L}[1+L(1-t^2)]\), and their expected overlap count on the core is \((L+1)t^{2L}\). These exact factors retain the distinction between physical joining, augmented intersection, and occupation. The analogous augmented-current obstruction is already recorded in the neighboring [scale-transfer note, Section 4](../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/scale-transfer.md); the new use here is the simultaneous saturation of all hub seeds. This finite tree does not model the full critical cubic state. It rules out a graph-uniform shortcut to escaping (6).
+
+This example is consistent with the later [localized theorem](current-localization.md). At each core hub, both the physical all-source-and-hub probability and the decorated overlap probability equal \(t^{2L}\). The physical events at different core hubs are identical, whereas the decorated overlap events are not. Pointwise localization therefore holds with equality even though the reverse comparison of the two union events fails. Its conditional physical occupation is exactly \(L+1\), retaining the divisor required by the example.
 
 ## Thermal integration and its observable budget
 
