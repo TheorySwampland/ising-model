@@ -2,7 +2,28 @@
 
 第一阶段固定接续记录：[九个已发布批次与原始开放前沿](continuation-2026-10-07.md)；[逐批实际父提交、完整树核验和文件哈希](continuation-publication-2026-10-07.json)。[272d7a69 来源核查](../input/concurrent-refresh-272d7a69.md)和 [52d694c8 新批次核查](../input/concurrent-refresh-52d694c8.md)保留各自固定时间的来源及缺口。后续最新结果置于本页前端；以下历史状态与较旧待办以明确的后继证明为准。
 
-更新：2026-10-07，有限六环平方界、全部实 mesh 的体积核控制及正规序三次逆稳定性；完整稀疏三次正规方程仍在推进。**原始联合问题尚未解决。** 完整题面见 [input/problem.md](../input/problem.md)。本次从实际远端 main 接续，完成[七个 unit 的只读核查](../input/resume-2026-10-07.md)，并按 Owner 的继续指示推进。既有完整线性平面投影、非线性余项和观测尾界保持原来的两点条件；接触概率因子保持实际 Γ 规范的范围。其他 unit 保持只读，结论依假设、证明和固定来源判断。
+更新：2026-10-07，SR 行尾、CO 全部共享标签与 BF 格点六核均值归约已完成；完整稀疏三次正规方程仍在推进。**原始联合问题尚未解决。** 完整题面见 [input/problem.md](../input/problem.md)。本次从实际远端 main 接续，完成[七个 unit 的只读核查](../input/resume-2026-10-07.md)，并按 Owner 的继续指示推进。既有完整线性平面投影、非线性余项和观测尾界保持原来的两点条件；接触概率因子保持实际 Γ 规范的范围。其他 unit 保持只读，结论依假设、证明和固定来源判断。
+
+## 当前闭合的随机六核接口：SR、CO、BF
+
+三份正文 [SR](../work/sparse-row-norm.md)、[CO](../work/overlapping-sixth-cumulants.md)、[BF](../work/disjoint-triple-fluctuation.md)均经过全文非作者审查：[SR review](../work/review-sparse-row-norm.md)、[CO review](../work/review-overlapping-sixth-cumulants.md)、[BF review](../work/review-disjoint-triple-fluctuation.md)。Root 已完整读核所有正文与审查。
+
+SR 的 log(1/a) Bernoulli tilt 使用平面 ΣG²<∞，对整个 potential-row maximum 给 P(Y>M₀+R)≤Ca^{θR−2}，0<θ<2−p；θ、R 与强度固定。其独审明确推导所有固定正矩一致界及 E[Y^q1_{Y>M₀+R}]≤C_{q,R}a^{θR−2}。它不让参数或矩阶随 mesh 增长。
+
+CO 从 σ_x²=1 的 log-mgf 递推得到
+
+\[
+U_6(x,x,a_1,a_2,a_3,a_4)
+=-2\sum_{j=1}^4G_{xa_j}U_4(x,a_1,\ldots,\widehat a_j,\ldots,a_4).
+\]
+
+每个形式位置保留其 multiplicity。同一个 M_B=4Σ_xR_x^*L_x^*G_{B\setminus x}L_xR_x 为正半定且逐项非负，覆盖 U₆ 的全部 overlap，并满足 ||M_B||≤24s₂||G_B||。完整五／四／三点 mask 计数给 E[|t|ᵀM_B|t|]≤Ca^p，SR 固定高矩和坏事件给 E||U₆^ovt||²≤Ca^p。前提仅为 (P)、1<p<2 和 |t_{B,S}|≤Ca^{3p/2}；后者没有外推至最优系数。
+
+BF 对 arbitrary finite Bernoulli array 证明确定性三元组 trial 的精确 variance bound L²(1+3λ+3λ²/2)Q，其中 Q 按 disjoint S,T 的 π_Sπ_T|K_ST|² 加权。交集 r=1,2,3 分别贡献 3λ²/2、3λ、1。对 K=U₆，NK 给 Q≤C，故 off-overlap 波动≤Ca^p；再与 CO 相加，整个实际 U₆_B action 已接到 deterministic disjoint mean。
+
+π_Sb_a⁶=α³a⁶ρ_a^{⊗3}，π_TU₆=α³a⁶ρ_a^{⊗3}u₆,a，分别确定输出与输入的 unordered 因子 1/6。去掉积分中的重复 cell 并以固定 smooth ρ,h 替代其离散采样后，BF24 给全 action 对同一格点核积分的 squared residual≤Ca^η，1<p<5/3、0<η<2−6p/5。它没有先假定连续六核、Gaussian 性或另选场律。
+
+三项均先固定 a 做自由外盒极限，随后处理所有实 mesh。后续完整三次正规方程还需其他 Gram 块的 action、同一实际 law 的强核识别及对 dense trials 统一处理坏 mask。原始 F、实际 A>0、SG4b 与 SCT 没有因此闭合。
 
 ## 当前已证核预算与尚需处理的随机标签
 

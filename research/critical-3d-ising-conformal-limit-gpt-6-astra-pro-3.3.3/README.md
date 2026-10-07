@@ -4,6 +4,38 @@
 
 最后记录阶段另核查了 [52d694c8 的新 Gaussian 热核、边界与实际键源批次](input/concurrent-refresh-52d694c8.md)。一次幂热核证书和更强源谱界可继续使用；正缺口、SG4b、足够谱尾与非零响应仍未证明。完整读取范围和固定 blob 均已记录。
 
+## 最新随机求积结果：全部六阶 mask 标签已经计入
+
+[SR](work/sparse-row-norm.md)及[独审](work/review-sparse-row-norm.md)对额外平面 (P)、1<p<2 的实际独立 mask 证明
+
+\[
+P(\|G_B\|>M_0+R)\le\min\{1,Ca^{\theta R-2}\},
+\qquad 0<\theta<2-p.
+\]
+
+常数不随 R 变化，因此固定任意矩阶均有一致界；选足够大的固定 R 可压住任意预先指定的多项式坏 mask 贡献。Gaussian 三次配对及九项 G U₄ 的算子界分别为 ||G_B||³ 与 3||G_B||³，包含全部重合。
+
+[CO](work/overlapping-sixth-cumulants.md)及[独审](work/review-overlapping-sixth-cumulants.md)将共享标签的第六累积量部分放在同一个非负正半定 majorant M_B 下，||M_B||≤24s₂(B)||G_B||。它完整计入五、四、三个不同观测点及 majorant 添加的项。对任何满足 |t_{B,S}|≤Ca^{3p/2} 的系数，
+
+\[
+E_B\|U_{6,B}^{\rm ov}t_B\|^2\le Ca^p.
+\]
+
+这里允许完整 mask 依赖，但尚未证明任意最优系数满足这个大小预算。
+
+[BF](work/disjoint-triple-fluctuation.md)及[root 完整非作者独审](work/review-disjoint-triple-fluctuation.md)处理不同三元组间的 Bernoulli 波动。其纯有限不等式含准确因子 1+3λ+3λ²/2，λ=Σπ；要求 deterministic trial。结合 NK 与 CO，在 1<p<5/3 下，对固定光滑对称 h、b_a=a^{p/2}/c，
+
+\[
+E_B\sum_{S\in\binom B3}
+\left|(U_{6,B}b_a^3h)_S
+-b_a^3\frac{\alpha^3}{6}
+\int u_{6,a}(aS,\mathbf y)h(\mathbf y)\rho^{\otimes3}(\mathbf y)
+\,d\mathbf y\right|^2
+\le Ca^\eta,\quad 0<\eta<2-6p/5.
+\]
+
+此处 u_{6,a} 是同一个实际格点律的胞元核。共享 mask 标签先由 CO 处理，然后才用体积小对角预算比较确定性积分；没有给一个重复观测点乘两个 π。该式已完成整个第六累积量块的格点均值归约，仍需同一律的核识别、其余 Gram 块和完整最优值的极限论证。
+
 ## 最新核输入：六环平方界与正规序逆稳定性
 
 [NK1–NK33](work/normal-ordered-kernel-notes.md)、[完整非作者复核](work/review-normal-ordered-kernel.md)与[独立六环证明 SE](work/six-cycle-envelope-audit.md)给出一个有限、与维数无关的实际 Ising 累积量估计。若 W^{¬e} 是避开指定形式标签边 e 的十二个三配对之和，则

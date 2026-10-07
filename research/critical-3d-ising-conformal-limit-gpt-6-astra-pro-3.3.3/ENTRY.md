@@ -14,6 +14,8 @@
 
 ### 补充背景
 
+2026-10-07 [SR 随机协方差行界](work/sparse-row-norm.md)、[CO 六累积量全部碰撞层](work/overlapping-sixth-cumulants.md)与[BF 三元组波动及格点均值](work/disjoint-triple-fluctuation.md)连同三份完整独审已接续 NK。SR 给固定矩阶一致界与任意固定多项式坏 mask 预算；CO 用一个正半定 majorant 覆盖共享一、二、三个点，证明自然有界 trial 的碰撞残差均方≤Ca^p。BF 精确计数 Bernoulli 共享输入，保留两个 unordered 1/6 因子，将完整 U₆ mask action 化为确定性格点六核积分，误差≤Ca^η，1<p<5/3、0<η<2−6p/5。该右端仍是格点核；完整连续正规方程另行推进。
+
 2026-10-07 [有限六累积量及稀疏逆稳定性 NK1–NK33](work/normal-ordered-kernel-notes.md)、[全文非作者独审](work/review-normal-ordered-kernel.md)和[独立六环证明 SE](work/six-cycle-envelope-audit.md)已补上新的核输入。有限实际 U₆ 满足 −W^{¬e}≤U₆≤2W^{¬e}，平方不超过六十个无向六环乘积之和的 576 倍；全部形式重复标签保留。平面 (P) 下六点体积 L² 的范围为 p<5/3，四点为 p<3/2。1<p<3/2 时重叠 cross Gram 有确定性算子界、其余部分有平均 HS 界，结合 TC 得正规序完整线性／三次逆矩阵的概率紧性；尚非完整最优三次极限。
 
 2026-10-07 [最高三次层 TC1–TC19](work/top-degree-coercivity.md)及[独审](work/review-top-degree-coercivity.md)给任意有限 bounded-degree Ising 观测集合、任意低次消去后的统一下界 E|P|²≥c₃Σ|b_S|²，因而完整三次 Schur 补≥c₃I。[实际临界平面 RG1–RG16](work/critical-plane-raw-gram.md)及[独审](work/review-critical-plane-raw-gram.md)同时证明更强的 raw 线性／三次全 Gram 一致下界不成立：确定平面与实际稀疏 mask 都发生退化。稀疏退化只需实际 infrared 界，(P) 仅改善速率；正规序剪切后的系数范数也趋零，所以与 TC 不矛盾。完整三次投影极限仍需实际核与随机余项控制。
