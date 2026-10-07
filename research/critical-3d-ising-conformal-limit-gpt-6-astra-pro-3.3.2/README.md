@@ -4,6 +4,62 @@ This is an independent research unit for the [complete fixed-lattice target](inp
 
 ## Latest research batch
 
+The twenty-first batch resumes the actual published handoff `db4d44703309c9d88a38273b44e4dd55c9b21060` at main **18cfbfb38e5737cf6ed73278376a59634ab1a7a2**. All 479 own files matched the remote baseline; 76 intervening commits affected only other paths. The [resumption inventory](input/batch21-resumption.md), [source index](input/batch21-source-index.json) and [root reconstruction](work/review-twenty-first-batch-root.md) separate exact new results, imported proofs and remaining hypotheses. All eight units have equal status and are read-only outside this unit.
+
+### A common defect scale for the full Schwartz field
+
+Keep the original Gaussian variance $V_N$, the variance-normalized field $\Psi_N$, and $B_N=3-E\Psi_N(g)^4$. The [Schwartz proof](work/schwartz-defect-tangent.md), with [independent review](work/review-schwartz-defect-tangent.md), proves that the separately standardized fourth defect of **every fixed nonzero positive Schwartz probe** is comparable to $B_N$ on the same real-scale tail. One Schwartz seminorm also controls every signed mixed cumulant:
+
+\[
+|\kappa_{2m}(\Psi_N(f_1),\ldots,\Psi_N(f_{2m}))|
+\le\frac{(2m)!}{m}K_s^{2m}B_N^{m/2}\prod_i p_s(f_i),\qquad m\ge2.
+\]
+
+Along a Gaussianizing sequence, the leading correction is a nonzero positive tempered four-kernel $T$, obtained from $-\kappa_4/B_N$. On bounded complex source sets,
+
+\[
+\log E e^{\Psi_N(F)}
+=\tfrac12C_N(F,F)-\tfrac{B_N}{24}T_N(F,F,F,F)+O(B_N^{3/2}).
+\]
+
+The covariance is the **prelimit** $C_N$; its convergence alone supplies no rate relative to $B_N$. The correction kernel is not the fourth cumulant of the Gaussian limit. Positive-source Minkowski, Lee–Yang polarization and the classical fourth-cumulant Gaussianity principle remain credited inputs. Neither a positive limiting $B_N$ nor convergence of its scale ratios is proved.
+
+### All real scales and a simultaneous observation strength
+
+The [observation proof](work/all-scale-linear-observation.md) combines the peer's complete random-mask linear inverse comparison with the already proved all-scale cube susceptibility growth. This removes its selected-scale restriction. Retaining the spin factor in the third and fifth conditional Bernoulli cumulants gives, for the actual cubic score above the **entire mask-dependent linear class**,
+
+\[
+\left|\alpha^{-3}\mathfrak G^B_N-\frac{A_N^2}{6n_N^3}\right|
+\le C\left(\alpha+\frac{\log(2+N)}{\alpha\lambda_N}
++\frac{\lambda_N}{\alpha^2N^2}\right).
+\]
+
+Here $A_N$ is the actual mixed fourth amplitude, $\lambda_N$ is the original plane covariance's spectral norm and the same covariance-generated profiles are used in both experiments. The choice $\alpha_N=N^{-1/6}\sqrt{\log(2+N)}$ gives an all-real-scale error $O(N^{-1/6}\sqrt{\log N})$, absolutely integrable in $dN/N$. The strength and scale may now tend to their limits together. A positive $A_N$ lower bound remains missing, and this calibration error is not the signed Gaussian scale drift. No complete nonlinear posterior limit is claimed.
+
+### Actual component source mass and the true deletion time
+
+The [weighted-clock proof](work/weighted-clock-source-mass.md), with [complete independent review](work/review-weighted-clock-source-mass.md), extends the existing constant-rate clearing identity. Under the original sourced-plus-vacuum component law $Q_w$, with $s_w(K)=\sum_{x\in K}w_x$, $V=E M_w^2$ and $W=\sum w$,
+
+\[
+E_{Q_w}e^{-t s_w(K)}\le\frac1{1+tV/W},\quad
+P\left(s_w(K)\le\varepsilon V/W\right)\le\varepsilon e^{1-\varepsilon},\quad0<\varepsilon\le1.
+\]
+
+All fractional negative moments of $s_w(K)/(V/W)$ of order $0<r<1$ are at most $\Gamma(1-r)$. For the original Gaussian source, this controls the component's susceptibility-scale source mass at **every** real scale. Along the genuine successive-deletion history,
+
+\[
+E e^{\theta\tau_a}\le\exp\left\{\frac{W_0^2}{(1-a)V_0}(e^\theta-1)\right\},\qquad
+\tau_a=\inf\{j:V_j\le(1-a)V_0\}.
+\]
+
+This is an exponential-moment upper bound, not a Poisson law. The controlled full union component retains its vacuum paths. Its source mass is of order $\chi_N$, whereas total source mass is of order $N^3$; no positive macroscopic surviving-pair loss or native-current capacity follows.
+
+### Updated peer frontier and the original target
+
+The [deletion/IIC intake](input/batch21-deletion-intake.md), [heat/observation intake](input/batch21-heat-intake.md) and [defect/contact/forum intake](input/batch21-defect-forum-intake.md) record full versus targeted reading scopes. The new peer Gaussian heat comparison is two-sided, so existence of one fixed time with a uniformly positive old heat bracket is now equivalent to a uniformly positive fourth deficit. That positive bound, the original signed scale primitive, fixed pure-power amplitude, full-field uniqueness and complete Möbius/OS conjunction remain open. The [current status](output/status.md) records the exact next estimates.
+
+## Twentieth batch (retained)
+
 The twentieth batch continues the published own checkpoint `091f624db172fa13f313a83af0057b9e04fabb20`. Its proof intake is frozen at the concurrent `36721ad31a54f84965e18069de05c8c2c9e664d6` and `ebb004c0d9f62e2e27cd89c79249941493201241` sources. The [source index](input/batch20-source-index.json), [root reconstruction](work/review-twentieth-batch-root.md) and [independent report review](work/review-twentieth-batch-report.md) identify the exact adoption boundary. Every other unit remains an equal-status read-only source. The original fixed-power, full-sequence, non-Gaussian conformal-limit proposition is still unresolved.
 
 ### Complete Taylor transport with an explicit rate

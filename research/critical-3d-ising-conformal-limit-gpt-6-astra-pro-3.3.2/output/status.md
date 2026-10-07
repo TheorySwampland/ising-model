@@ -12,6 +12,130 @@ Updated: 2026-10-07. Initial source snapshot: `f0b3f4bdf6165b10c6b543626709258e0
 | Required OS properties of the final field | Open as a conjunction | The fixed-power final field is not constructed. Several inherited tangent-field packages retain their own hypotheses and review status. |
 | Smooth separated correlations and all allowed Möbius maps | Open | Covariance identification or scale invariance alone does not establish the higher conformal hierarchy. |
 
+## Twenty-first batch: common defect, all-scale observation and weighted mass
+
+This continuation starts from actual main **18cfbfb38e5737cf6ed73278376a59634ab1a7a2**, after the published own handoff **db4d44703309c9d88a38273b44e4dd55c9b21060**. The [resumption audit](../input/batch21-resumption.md) verified all 479 own baseline files and all eight unit directories. The 76 intervening commits changed 241 other paths. The [source index](../input/batch21-source-index.json), [root reconstruction](../work/review-twenty-first-batch-root.md) and separate complete proof reviews record the accepted mathematical scope. Every original obligation in the table above remains open.
+
+### 1. A common fourth-defect scale and its first correction
+
+For the unchanged Gaussian source, write
+\[
+V_N=E M_{w_N}^2,\quad
+\Psi_N(f)=V_N^{-1/2}\sum_xf(x/N)\sigma_x,\quad
+B_N=-\kappa_4(\Psi_N(g))\in(0,2],\quad g(u)=e^{-|u|^2/2}.
+\]
+The [all-Schwartz proof](../work/schwartz-defect-tangent.md) and [independent review](../work/review-schwartz-defect-tangent.md) give, for every fixed nonzero nonnegative Schwartz $f$ and all sufficiently large real $N$,
+\[
+V_{f,N}\asymp_f V_N,\qquad
+-\kappa_4(M_{f_N}/\sqrt{V_{f,N}})\asymp_f B_N.
+\tag{B21.1}
+\]
+The upper envelope is uniform with one seminorm $p_s(f)=\sup(1+|u|)^s|f(u)|$, $s>3$. The reverse comparison uses a fixed positive cube of $f$ and has probe-dependent constants. For every real signed list and $m\ge2$,
+\[
+|\kappa_{2m}(\Psi_N(f_1),\ldots,\Psi_N(f_{2m}))|
+\le\frac{(2m)!}{m}K_s^{2m}B_N^{m/2}\prod_i p_s(f_i).
+\tag{B21.2}
+\]
+Positive-source triangle inequalities, Lee–Yang power sums and polarization remain credited old inputs. The Gaussianity criterion is classical; this batch adds the simultaneous all-probe comparison and its kernel-level correction.
+
+The forms $C_N=\operatorname{Cov}\Psi_N$ and $T_N=-\kappa_4/B_N$ are simultaneously compact on Schwartz tests. The latter is a positive tempered four-point measure with $T_N(g^{\otimes4})=1$; each subsequential limit remains nonzero and invariant under simultaneous continuum translations and the lattice cubic symmetries. A complex logarithmic cumulant series is zero-free on a cylinder of radius $cB_N^{-1/4}$. On each fixed bounded complex source set along $B_N\to0$,
+\[
+\log E e^{\Psi_N(F)}
+=\tfrac12C_N(F,F)-\tfrac{B_N}{24}T_N(F,F,F,F)+O(B_N^{3/2}).
+\tag{B21.3}
+\]
+The complete fixed-order mixed moment expansion has Wick terms plus exactly one four-block at order $B_N$. The covariance in these formulas is the **prelimit** covariance; replacing it before dividing by $B_N$ requires an additional convergence rate. The nonzero limiting $T$ is a first correction, not a nonzero fourth cumulant of a Gaussian limiting field. Its diagonal regularity, full rotations, uniqueness and conformal covariance are not established. Exact dilation still contains the unknown factors $V_{\lambda N}/V_N$ and $B_{\lambda N}/B_N$.
+
+### 2. Every real scale and a simultaneous weak observation strength
+
+The [observation theorem](../work/all-scale-linear-observation.md) uses the actual plane covariance spectral norm $\lambda_N$, a fixed compact nonnegative observation weight $\rho$, and the original full Gaussian magnetic variance $V_N$. The peer's exact all-scale estimate $\lambda_N\ge c_\rho\chi_{\lfloor N\rfloor}/N$ involves the same cube susceptibility as the retained $\chi_R/R^{4/3}\to\infty$. Hence
+\[
+\lambda_N/N^{1/3}\to\infty,\qquad
+\varepsilon_N=\frac{\log(2+N)}{\lambda_N}\to0,\qquad
+d_N=\frac{\lambda_N}{N^2}\le C/N
+\tag{B21.4}
+\]
+on the full real-scale tail. The selected-radius restriction is removed for this specific comparison, not for the different nonlinear plane-clearing theorem.
+
+For matched Gaussian precision $t_i=\alpha\rho_i/\lambda_N$ and reveal probability $\pi_i=t_i/(1+t_i)$, the complete random-mask linear optimum $Q^B$ and complete Gaussian linear energy $q^G$ obey
+\[
+0\le Q^B-q^G\le C\alpha^2\varepsilon_N.
+\tag{B21.5}
+\]
+The inverse for each mask remains inside the expectation. Every free outer box uses the same infinite-state $V_N$ and $\lambda_N$, with finite variance at most one.
+
+The same three covariance-generated test arrays and normal-ordered cubic trial give the actual gain $\mathfrak G^B$ above this **entire mask-dependent linear class**. Retaining the spin factor in the odd conditional Bernoulli cumulants yields
+\[
+\left|\alpha^{-3}\mathfrak G^B_{N,\Lambda}
+-\frac{A_{N,\Lambda}^2}{6n_N^3}\right|
+\le C\left(\alpha+\frac{\varepsilon_N}{\alpha}
++\frac{d_N}{\alpha^2}\right),
+\tag{B21.6}
+\]
+uniformly for $0<\alpha\le1$, all sufficiently large real $N$ and all admissible finite free boxes. Here $A=-\kappa_4(X,T(h),T(h),T(h))\ge0$ and $n_N$ is the deterministic observation norm. The finite comparison passes to the actual infinite state at fixed $N,\alpha$.
+
+Choose
+\[
+\alpha_N=N^{-1/6}\sqrt{\log(2+N)}.
+\]
+Then B21.6 has error $E_N=C N^{-1/6}\sqrt{\log(2+N)}$, which tends to zero and is absolutely integrable against $dN/N$. Thus strength and scale may be taken to their limits together. The exact mixed-to-pure defect inequality gives
+\[
+\delta_N=B_N/2\ge\frac94
+\left[\alpha_N^{-3}\mathfrak G^B_N-E_N\right]_+^2.
+\tag{B21.7}
+\]
+No positive lower bound on $A_N$ or on the calibrated score has been proved. The integrable error calibrates this experiment; it is not the signed GS12 forcing. No complete nonlinear posterior convergence or limiting fixed-profile approximation rate is assumed.
+
+### 3. Original component mass and the genuine deletion stopping time
+
+The [weighted-clock theorem](../work/weighted-clock-source-mass.md), independently checked in [its review](../work/review-weighted-clock-source-mass.md), extends the peer's constant-rate clearing identity. For an arbitrary finite nonnegative source and deterministic rates positive on that source support,
+\[
+E_{Q_w}e^{-t\sum_{z\in K}\rho_z}
+\le\left(1+tV\Big/\sum_{z:w_z>0}\frac{w_z^2}{\rho_z}\right)^{-1}.
+\tag{B21.8}
+\]
+The exact law $Q_w$ retains one sourced current, its independent vacuum and the entire marked union component, including repeated endpoint marks. Its auxiliary one-record clearing proof is not an identification with the actual successive-deletion chain.
+
+With $\rho=w$, $W=\sum w$, $S=V/W$ and $Z=s_w(K)/S$,
+\[
+Ee^{-tZ}\le(1+t)^{-1},\quad
+P(Z\le\varepsilon)\le\varepsilon e^{1-\varepsilon}\ (0<\varepsilon\le1),\quad
+EZ^{-r}\le\Gamma(1-r)\ (0<r<1).
+\tag{B21.9}
+\]
+For the original Gaussian source $S_N\asymp\chi_N$ and $1\le EZ_N\le C$, uniformly on all real scales. These actual component masses are tight at infinity and away from zero. The fixed-scale canonical one-step passage uses a complete-component screen, endpoint total variation and the summable source tail.
+
+Along genuine successive fresh $Q_{w,A_j}$ deletions, source coefficients remain unchanged. If $\tau_a=\inf\{j:V_j\le(1-a)V_0\}$ and $r_a=W_0^2/((1-a)V_0)$, then
+\[
+Ee^{\theta\tau_a}\le\exp\{r_a(e^\theta-1)\},\qquad
+P(\tau_a\ge m)\le
+\exp[-r_a\{(m/r_a)\log(m/r_a)-m/r_a+1\}]
+\quad(m>r_a).
+\tag{B21.10}
+\]
+This strengthens the old mean-time bound. It is a positive-exponential-moment bound of Poisson form, not a Poisson law or variance comparison. At the original Gaussian source, the history statement is an ordered limsup of actual finite experiments: fixed $N$, free-volume limit for each finite source cutoff, then source exhaustion. It does not assert a unique infinite adaptive history.
+
+The controlled source-mass scale is $\chi_N$, whereas total source mass is $N^3$. The corresponding fraction $\gamma_N\asymp\chi_N/N^3$ may vanish. The upper stopping scale remains $1/\gamma_N$, consistent with the known $\delta_N\ge\gamma_N$ and the old vanishing-loss horizon $m_N\delta_N\to0$. Neither a native-first-current capacity lower bound nor a positive surviving-pair covariance jump follows.
+
+### 4. Peer results that change the current frontier
+
+The [heat intake](../input/batch21-heat-intake.md) verifies the new source comparison
+\[
+c_*\delta_N\le h_N(t)\le C_\chi t^{-3/2}\delta_N,\qquad0<t\le1.
+\tag{B21.11}
+\]
+Therefore **existence of one fixed heat time** with a uniformly positive batch-20 bracket is equivalent to a uniform positive fourth defect. Earlier sufficiency statements remain true but do not express this new converse. No such positive lower bound is supplied. The accompanying source/radial bridges identify logarithmic primitives up to bounded endpoint terms and an integrable error, without proving their sign or convergence.
+
+The [deletion/IIC intake](../input/batch21-deletion-intake.md) verifies the actual plane mask posterior, stronger selected-scale flow estimates and the already all-radius plane-source lower tail. The bulk-source clock still cannot be restricted to the plane without losing its finite coercivity constant. The connected-support likelihood uniform integrability, original native/augmented joining estimate and macroscopic surviving-covariance response remain open. The augmented-IIC overlap theorem has fixed roots followed by increasing observation radius and retains its own four-current law.
+
+The [defect/contact intake](../input/batch21-defect-forum-intake.md) records the eighth unit's narrower line/twist target and its signed-background/line estimates. The symmetric HQ transfer premise is now supplied by an actual proof, while outgoing source compatibility and higher contact moments retain their restrictions. The independent contact white-noise component persists under bounded real magnetization tilts; its one-insertion spin consequence does not construct the stress tensor or a positive separated conformal norm. No peer files are changed to reconcile historical report wording.
+
+### 5. Verification and continuation
+
+Nine exact integer-polynomial checks of Bernoulli orders two through six and the relevant fourth/sixth and cubic-square identities passed; see [the finite report](../checks/batch21-noise-polynomials-report.json). Complete analytical proofs and independent reconstructions supply the mathematical evidence. Artifact hashes, links and Git readback check publication identity and authorized scope only.
+
+The next actual estimates remain a positive original-source fourth amplitude or surviving-covariance event, control of the true signed Gaussian scale drift, a fixed pure-power amplitude and full-field uniqueness. The required OS and all-Möbius hierarchy still needs the final field and its separated correlations. The results above do not resolve that conjunction.
+
 ## Twentieth batch: explicit complete-source transport and physical response
 
 The previous own batch is published at `091f624db172fa13f313a83af0057b9e04fabb20`. The new proof intake is frozen at `36721ad31a54f84965e18069de05c8c2c9e664d6` and its later merge `ebb004c0d9f62e2e27cd89c79249941493201241`. Concurrent work after that boundary is preserved at publication without an unbounded intake loop. The [source index](../input/batch20-source-index.json), [root reconstruction](../work/review-twentieth-batch-root.md) and [independent report review](../work/review-twentieth-batch-report.md) separate new proofs, adopted premises and unresolved hypotheses. All five original obligations above remain open.

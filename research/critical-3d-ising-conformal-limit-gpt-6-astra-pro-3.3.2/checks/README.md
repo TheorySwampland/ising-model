@@ -1,5 +1,15 @@
 # Reproducible finite mathematical checks
 
+## Twenty-first batch: exact conditional-noise coefficients
+
+Run from this unit:
+
+    uv run python checks/batch21-noise-polynomials.py
+
+The [standard-library checker](batch21-noise-polynomials.py) independently generates Bernoulli cumulants from the moment/cumulant recurrence and then substitutes the matched precision. It also generates the conditional fourth/sixth moment polynomials, the mixed fourth partition multiplicity and the normal-ordered cubic square. The [recorded run](batch21-noise-polynomials-report.json) passes **nine exact integer-polynomial identities**, without numerical tolerances. These coefficients are the finite algebra in [the all-scale observation proof](../work/all-scale-linear-observation.md).
+
+The checks do not establish the uniform analytic estimates, source hypotheses, infinite-volume passage or original non-Gaussian conformal limit. Those claims are addressed by complete written proofs and separate reviews in the [batch root reconstruction](../work/review-twenty-first-batch-root.md). No critical simulation, fitted exponent or current enumeration was run in this batch. Byte, link and publication-scope checks are separately recorded in [the source index](../input/batch21-source-index.json); they certify artifact identity only. Earlier mathematical checks were not rerun.
+
 ## Seventeenth batch: analytical review and exact preservation
 
 The [source manifest](../input/seventeenth-batch-sources.json), [scope report](../work/review-seventeenth-batch-scope.md) and [report review](../work/review-seventeenth-batch-report.md) map the seven principal proof/interface manuscripts, complete independent reviews, peer source archives and actual source-reading scopes. Written derivations provide the mathematical evidence. The original fixed pure-power, full-sequence non-Gaussian conformal-limit target remains open.
