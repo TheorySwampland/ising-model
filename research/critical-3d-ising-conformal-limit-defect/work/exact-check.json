@@ -1,0 +1,341 @@
+{
+  "scope": "Finite, free, zero-field Q3 and a frustrated four-cycle; no limit theorem.",
+  "arithmetic": "Exact Python integers and Fraction; decimal values are display only.",
+  "temperature_note": "K=atanh(t) is sampled at rational t; no sample is asserted to be beta_c.",
+  "script_sha256": "d619d6864129a80186ee7462965a4e1900faab297558d8fb6f16828fe42c2778",
+  "cube": {
+    "vertex_count": 8,
+    "edge": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        0,
+        4
+      ],
+      [
+        1,
+        3
+      ],
+      [
+        1,
+        5
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        2,
+        6
+      ],
+      [
+        3,
+        7
+      ],
+      [
+        4,
+        5
+      ],
+      [
+        4,
+        6
+      ],
+      [
+        5,
+        7
+      ],
+      [
+        6,
+        7
+      ]
+    ],
+    "positive_spanning_tree_edge": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        0,
+        4
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        4,
+        5
+      ],
+      [
+        4,
+        6
+      ],
+      [
+        6,
+        7
+      ]
+    ],
+    "chord_edge_index": [
+      3,
+      4,
+      6,
+      7,
+      10
+    ],
+    "class_negative_edge_bitmask": [
+      0,
+      8,
+      16,
+      24,
+      64,
+      72,
+      80,
+      88,
+      128,
+      136,
+      144,
+      152,
+      192,
+      200,
+      208,
+      216,
+      1024,
+      1032,
+      1040,
+      1048,
+      1088,
+      1096,
+      1104,
+      1112,
+      1152,
+      1160,
+      1168,
+      1176,
+      1216,
+      1224,
+      1232,
+      1240
+    ],
+    "gauge_class_count": 32,
+    "spin_configuration_count_per_class": 256,
+    "bond_configuration_count": 4096,
+    "component_partition_count": 958,
+    "all_spin_subset_count": 256,
+    "moment_chain_checked": "|<sigma_S>_eta| <= phi_eta(E_S) <= phi_+(E_S) = <sigma_S>_+",
+    "partition_identity_checked": "Z_eta/Z_+ = phi_+(A_eta)",
+    "temperature": [
+      {
+        "tanh_K": "1/10",
+        "K_approximation": 0.10033534773107558,
+        "checks": {
+          "partition_identity": 32,
+          "full_moment_chain": 8192,
+          "odd_spin_flip_zero": 4096,
+          "nonempty_even_moment": 4064
+        },
+        "nonempty_even_final_bound_equalities": 127,
+        "minimum_partition_ratio": {
+          "exact": "99940797/100061609",
+          "decimal_approximation": 0.9987926238523708
+        },
+        "minimum_partition_ratio_class": 23,
+        "status": "pass"
+      },
+      {
+        "tanh_K": "2/9",
+        "K_approximation": 0.2259925618715286,
+        "checks": {
+          "partition_identity": 32,
+          "full_moment_chain": 8192,
+          "odd_spin_flip_zero": 4096,
+          "nonempty_even_moment": 4064
+        },
+        "nonempty_even_final_bound_equalities": 127,
+        "minimum_partition_ratio": {
+          "exact": "14152523/14587275",
+          "decimal_approximation": 0.9701964897487707
+        },
+        "minimum_partition_ratio_class": 23,
+        "status": "pass"
+      },
+      {
+        "tanh_K": "1/2",
+        "K_approximation": 0.5493061443340549,
+        "checks": {
+          "partition_identity": 32,
+          "full_moment_chain": 8192,
+          "odd_spin_flip_zero": 4096,
+          "nonempty_even_moment": 4064
+        },
+        "nonempty_even_final_bound_equalities": 127,
+        "minimum_partition_ratio": {
+          "exact": "189/425",
+          "decimal_approximation": 0.4447058823529412
+        },
+        "minimum_partition_ratio_class": 23,
+        "status": "pass"
+      },
+      {
+        "tanh_K": "4/5",
+        "K_approximation": 1.0986122886681098,
+        "checks": {
+          "partition_identity": 32,
+          "full_moment_chain": 8192,
+          "odd_spin_flip_zero": 4096,
+          "nonempty_even_moment": 4064
+        },
+        "nonempty_even_final_bound_equalities": 127,
+        "minimum_partition_ratio": {
+          "exact": "53217/3578849",
+          "decimal_approximation": 0.014869864584954548
+        },
+        "minimum_partition_ratio_class": 23,
+        "status": "pass"
+      }
+    ]
+  },
+  "frustrated_square": {
+    "edge": [
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        3,
+        0
+      ]
+    ],
+    "negative_edge_index": 3,
+    "opposite_positive_edge_index": [
+      0,
+      2
+    ],
+    "temperature": [
+      {
+        "tanh_K": "1/10",
+        "K_approximation": 0.10033534773107558,
+        "positive_edge_mean": {
+          "exact": "10/101",
+          "decimal_approximation": 0.09900990099009901
+        },
+        "opposite_positive_edge_product_mean": {
+          "exact": "0",
+          "decimal_approximation": 0.0
+        },
+        "opposite_positive_edge_covariance": {
+          "exact": "-100/10201",
+          "decimal_approximation": -0.009802960494069209
+        },
+        "signed_edge_variance": {
+          "exact": "10101/10201",
+          "decimal_approximation": 0.9901970395059307
+        },
+        "ferromagnetic_edge_variance": {
+          "exact": "98999901/100020001",
+          "decimal_approximation": 0.9898010398940108
+        },
+        "status": "pass"
+      },
+      {
+        "tanh_K": "2/9",
+        "K_approximation": 0.2259925618715286,
+        "positive_edge_mean": {
+          "exact": "18/85",
+          "decimal_approximation": 0.21176470588235294
+        },
+        "opposite_positive_edge_product_mean": {
+          "exact": "0",
+          "decimal_approximation": 0.0
+        },
+        "opposite_positive_edge_covariance": {
+          "exact": "-324/7225",
+          "decimal_approximation": -0.044844290657439445
+        },
+        "signed_edge_variance": {
+          "exact": "6901/7225",
+          "decimal_approximation": 0.9551557093425606
+        },
+        "ferromagnetic_edge_variance": {
+          "exact": "40916029/43256929",
+          "decimal_approximation": 0.9458838143595446
+        },
+        "status": "pass"
+      },
+      {
+        "tanh_K": "1/2",
+        "K_approximation": 0.5493061443340549,
+        "positive_edge_mean": {
+          "exact": "2/5",
+          "decimal_approximation": 0.4
+        },
+        "opposite_positive_edge_product_mean": {
+          "exact": "0",
+          "decimal_approximation": 0.0
+        },
+        "opposite_positive_edge_covariance": {
+          "exact": "-4/25",
+          "decimal_approximation": -0.16
+        },
+        "signed_edge_variance": {
+          "exact": "21/25",
+          "decimal_approximation": 0.84
+        },
+        "ferromagnetic_edge_variance": {
+          "exact": "189/289",
+          "decimal_approximation": 0.6539792387543253
+        },
+        "status": "pass"
+      },
+      {
+        "tanh_K": "4/5",
+        "K_approximation": 1.0986122886681098,
+        "positive_edge_mean": {
+          "exact": "20/41",
+          "decimal_approximation": 0.4878048780487805
+        },
+        "opposite_positive_edge_product_mean": {
+          "exact": "0",
+          "decimal_approximation": 0.0
+        },
+        "opposite_positive_edge_covariance": {
+          "exact": "-400/1681",
+          "decimal_approximation": -0.2379535990481856
+        },
+        "signed_edge_variance": {
+          "exact": "1281/1681",
+          "decimal_approximation": 0.7620464009518144
+        },
+        "ferromagnetic_edge_variance": {
+          "exact": "103761/776161",
+          "decimal_approximation": 0.13368489269623185
+        },
+        "status": "pass"
+      }
+    ]
+  },
+  "total": {
+    "full_moment_chain": 32768,
+    "nonempty_even_moment": 16256,
+    "partition_identity": 128,
+    "negative_square_covariance": 4
+  },
+  "status": "pass"
+}
