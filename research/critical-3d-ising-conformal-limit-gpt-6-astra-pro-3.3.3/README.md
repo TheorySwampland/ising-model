@@ -4,7 +4,35 @@
 
 最后记录阶段另核查了 [52d694c8 的新 Gaussian 热核、边界与实际键源批次](input/concurrent-refresh-52d694c8.md)。一次幂热核证书和更强源谱界可继续使用；正缺口、SG4b、足够谱尾与非零响应仍未证明。完整读取范围和固定 blob 均已记录。
 
-## 最新原源结果：热核量与四点缺陷双向比较
+## 最新边界结果：稀疏平面记录与线性预测误差
+
+[SL1–SL25 完整推导](work/sparse-plane-linear-observation.md)和[全文独立复核](work/review-sparse-plane-linear-observation.md)接续 unit 2 在固定 8f1c8991 的真实揭示预测下界。对非负线性体源 U，独立非均匀掩码 B 的完整后验 M=E[U|B,σ_B] 有显式线性统计 T=Σ_{z∈B}E[Uσ_z]σ_z。若
+
+\[
+A=\sum_z\pi_z F_z^2,\quad
+D=\sum_{z\ne v}\pi_z\pi_vF_zF_vG(z-v),
+\quad F_z=E[U\sigma_z],
+\]
+
+则 A²/(A+D)≤EM²≤A，且 E|M−T|²≤D；优化一个标量后误差至多 AD/(A+D)。已证实际选定尺度上 A 与揭示强度 λ 同阶，D=O(λ²)，所以这种稀疏记录中的预测可以线性近似。这是对已揭示自旋的预测，不是 LP 的完整平面残差。
+
+在明确 (P)、同序列 (R)、1<p=2Δ<2 下，对每个已固定的实际体场／平面场联合律，揭示概率 π_{a,z}=1−exp[−αc²a^{2−p}ρ(az)] 的重标线性记录在强分布空间趋于
+
+\[
+Z_\alpha(h)=\tau(\rho h)+\alpha^{-1/2}W_\rho(h),
+\qquad E W_\rho(h)W_\rho(k)=\int\rho hk,
+\]
+
+其中 W_ρ 与整个原场联合律独立。此处 ρ≥0 光滑紧支撑，α>0 固定。稳定线性记录极限和变分投影随后给出**实际连续后验** m_α=E[Φ(f)|Z_α] 的界。令 v_f 是体场对平面点的 Riesz 协方差，H=L²(ρ dz)，C_ρ 是 H 上的平面 Riesz 协方差算子，则完整连续线性预测为 ℓ_α=Z_α[α(I+αC_ρ)^{-1}v_f]，且
+
+\[
+0\le E|m_\alpha-\ell_\alpha|^2
+\le\alpha^2\langle v_f,C_\rho(I+\alpha C_\rho)^{-1}v_f\rangle_H.
+\]
+
+这一结论适用于全部 1<p<2，不需要完整平面似然极限。掩码始终保留在有限记录内；没有证明所有微观信息只剩这些连续线性统计，也没有让强度随网格变化以推断完整恢复。宏观非线性改进是否严格为正仍待额外输入。
+
+## 原源结果：热核量与四点缺陷双向比较
 
 [完整推导 GHSC1–GHSC33](work/gaussian-heat-scale-bridge.md)和[全文非作者复核](work/review-gaussian-heat-scale-bridge.md)保持原 Gaussian 源、原完整缺陷矩阵、原固定观察窗及所有实尺度 N≥1。设 B_N=−κ₄(M_{w_N})/Var(M_{w_N})²、δ_N=B_N/2，h_N(t)=Tr(χ_N e^{−tH_N}χ_N A_N) 是已审 peer 的精确局部热核量。新结果是
 

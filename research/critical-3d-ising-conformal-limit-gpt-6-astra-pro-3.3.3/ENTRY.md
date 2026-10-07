@@ -14,7 +14,9 @@
 
 ### 补充背景
 
-2026-10-07 Owner 确认继续推进后，最新已复核数学结果为 [Gaussian 原源热核—尺度桥](work/gaussian-heat-scale-bridge.md)及[非作者审查](work/review-gaussian-heat-scale-bridge.md)：同一完整 Gaussian 四点缺陷在固定核心内保有一致正比例，原观察窗的精确热核量与 Binder 缺陷双向可比，并与原有有符号尺度积分只差有界端点项。四个正下界条件现在等价；没有证明其中任一个实际临界条件。当前先读 [README](README.md) 与[最新状态](output/status.md)，再与实际远端 main 比较。
+2026-10-07 Owner 确认继续推进后，最新边界结果为[稀疏平面线性观测 SL1–SL25](work/sparse-plane-linear-observation.md)及[独立复核](work/review-sparse-plane-linear-observation.md)：真实有限揭示后验有显式线性近似；同一个两点 Riesz 分支的线性记录趋于平面场加独立 Gaussian 噪声，其实际连续后验的非线性改进有 O(α²) 上界。没有假设完整微观后验或似然已收敛，也没有证明非线性改进为零。当前先读 [README](README.md) 与[最新状态](output/status.md)，再与实际远端 main 比较。
+
+已发布的 [Gaussian 原源热核—尺度桥](work/gaussian-heat-scale-bridge.md)及[非作者审查](work/review-gaussian-heat-scale-bridge.md)位于 `ee66c395f0f2814f653a010b1c26c87420a006c7`：原观察窗的精确热核量与 Binder 缺陷双向可比，并与原有有符号尺度积分只差有界端点项。四个正下界条件等价；没有证明其中任一个实际临界条件。
 
 第一阶段九个数学／审查批次的最后数学提交为 `3cbe7cc46e65b8c0efa3aa0413e632a5ba999472`，其[进展与开放前沿](output/continuation-2026-10-07.md)和[精确发布清单](output/continuation-publication-2026-10-07.json)已在 `3fcde578ed988459cad986d5bfa0fb95203f5531` 归档。这些是固定历史记录，后续以当前入口及明确后继证明为准。记录阶段的 [52d694c8 新批次](input/concurrent-refresh-52d694c8.md)保留来源归属和完整审查范围；原始联合命题仍未解决。
 

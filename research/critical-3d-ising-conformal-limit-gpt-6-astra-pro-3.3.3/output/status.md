@@ -2,7 +2,51 @@
 
 第一阶段固定接续记录：[九个已发布批次与原始开放前沿](continuation-2026-10-07.md)；[逐批实际父提交、完整树核验和文件哈希](continuation-publication-2026-10-07.json)。[272d7a69 来源核查](../input/concurrent-refresh-272d7a69.md)和 [52d694c8 新批次核查](../input/concurrent-refresh-52d694c8.md)保留各自固定时间的来源及缺口。后续最新结果置于本页前端；以下历史状态与较旧待办以明确的后继证明为准。
 
-更新：2026-10-07，Gaussian 原源热核—尺度桥批次。**原始联合问题尚未解决。** 完整题面见 [input/problem.md](../input/problem.md)。本次从实际远端 main 接续，完成[七个 unit 的只读核查](../input/resume-2026-10-07.md)，并按 Owner 的继续指示推进。既有完整线性平面投影、非线性余项和观测尾界保持原来的两点条件；接触概率因子保持实际 Γ 规范的范围。其他 unit 保持只读，结论依假设、证明和固定来源判断。
+更新：2026-10-07，稀疏平面线性观测批次。**原始联合问题尚未解决。** 完整题面见 [input/problem.md](../input/problem.md)。本次从实际远端 main 接续，完成[七个 unit 的只读核查](../input/resume-2026-10-07.md)，并按 Owner 的继续指示推进。既有完整线性平面投影、非线性余项和观测尾界保持原来的两点条件；接触概率因子保持实际 Γ 规范的范围。其他 unit 保持只读，结论依假设、证明和固定来源判断。
+
+## 当前揭示接口：线性记录极限与实际连续后验上界
+
+[SL1–SL25](../work/sparse-plane-linear-observation.md)及[完整非作者复核](../work/review-sparse-plane-linear-observation.md)全文读取固定 8f1c8991 的 unit 2 实际揭示预测正文和审查，保留其有限投影下界与临界 clearing-to-prediction 归属。本批不依赖完整清除历史的新比较，而从已审 DSS pin 界、有限投影及本 unit SQ 几何分别重建需要的估计。
+
+对零场有限铁磁 Ising、非负 U=Σw_xσ_x，独立掩码 π_z，记 F_z=E[Uσ_z]、A=Σπ_zF_z²、D=Σ_{z≠v}π_zπ_vF_zF_vG(z−v)。完整后验 M=E[U|B,σ_B] 和明确统计 T=Σ_{z∈B}F_zσ_z 满足
+
+\[
+\frac{A^2}{A+D}\le EM^2\le A,\qquad
+E|M-T|^2\le D,\qquad
+E\left|M-\frac{A}{A+D}T\right|^2
+\le\frac{AD}{A+D}.
+\]
+
+每个掩码上的完整最佳线性预测也满足最后的退火误差界。D≤κ_πA，κ_π=max_zΣ_{v≠z}π_vG(z−v)。已有实际选定尺度和方差一的非负块源给 A≍λ、κ_π≤Cλ，因此解释方差为正 O(λ)，而可见稀疏记录的非线性剩余平方至多 O(λ²)。这项估计不适用于 LP 的任意符号残差 X−L，也不把其完整平面能量 d_f 判为零。
+
+在 (P)、同序列 (R)、p∈(1,2) 的条件分支，选定任一实际强体场／平面场联合律 (Φ,τ)。固定 α>0、非零光滑紧支撑 ρ≥0，采用 π_{a,z}=1−exp[−αc²a^{2−p}ρ(az)]。对每个 h，
+
+\[
+Z_a(h)=\frac{a^\Delta}{\alpha c}\sum_{z\in B}\sigma_z h(az)
+\ \Longrightarrow\ 
+Z_\alpha(h)=\tau(\rho h)+\alpha^{-1/2}W_\rho(h),
+\]
+
+且 (Φ_a,τ_a,Z_a) 在强分布拓扑联合依律收敛，W_ρ 独立于整个 (Φ,τ)，协方差为 ∫ρhk。条件 Bernoulli 方差中的 σ_z²=1 给确定性噪声；一致三阶余项和紧支撑负 Sobolev 范数界完成全场稳定极限。这里只识别线性记录，没有识别完整非线性微观似然。
+
+对固定非负分离体测试 f，记 v_f(z)=∫f(t,y)(t²+|y−z|²)^{−p/2}dt dy，I_f=∫ρv_f²，J_f=∬ρ(z)v_f(z)ρ(y)v_f(y)|z−y|^{−p}dzdy。原微观后验在外盒先趋无穷、然后指定网格序列的 liminf/limsup 中满足
+
+\[
+\frac{\alpha I_f^2}{I_f+\alpha J_f}
+\le\liminf E M_a^2\le\limsup E M_a^2\le\alpha I_f.
+\]
+
+固定线性记录的极限与有限 posterior 上界，通过有界连续柱测试及稠密性给真正的连续条件期望 m_α=E[Φ(f)|Z_α] 同样的 αI_f 上界。无须声称 M_a 收敛或交换条件期望与弱极限。H=L²(ρdz) 上的有界正算子 C_ρ 给完整连续线性预测
+
+\[
+\ell_\alpha=Z_\alpha\!\left[\alpha(I+\alpha C_\rho)^{-1}v_f\right],
+\quad
+0\le E|m_\alpha-\ell_\alpha|^2
+\le\alpha^2\langle v_f,C_\rho(I+\alpha C_\rho)^{-1}v_f\rangle_H
+\le\alpha^2J_f.
+\]
+
+以上覆盖全部 1<p<2，并给 α 最后趋零时的共同一阶解释方差 I_f。上界没有排除严格宏观非线性改进；没有给出 full-plane likelihood、隐藏能量消失、SG4b、非高斯下界、固定幂全极限或 SCT。
 
 ## 当前原源接口：精确空间热核与有符号尺度预算
 
