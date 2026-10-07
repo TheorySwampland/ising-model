@@ -8,6 +8,30 @@
 
 [第二阶段报告](output/continuation-phase2-2026-10-07.md)固定第10–27批的主要证明、原始缺口和后续方向；[精确发布清单](output/continuation-publication-phase2-2026-10-07.json)保存18批、113文件版本的commit／tree／hash。九份完整来源及失败路线按[读取清单](input/continuation-source-manifest-phase2.json)归档，包含同期AL、WC、18cf/fb548最新erasure接口；[两条既有Forum回复](input/forum-2026-10-07-observation.json)保存实际正文与回读。其他peer仅入口／仅tree清单的范围单独注明。该历史记录截止CR；其后已通过的BL与PS见下一节，其他未审candidate仍不并入已完成结论。
 
+## 最新 SQ 结果：全强度三次界与非零占据几何
+
+[SB](work/square-root-scale-binder-cubic.md)与[完整非作者复核](work/review-square-root-scale-binder-cubic.md)在原 SQ 序列上证明
+
+\[
+\frac{E_B(\|P_{3,B}X_R\|^2-\|P_{1,B}X_R\|^2)}{\alpha^3V_R}
+\le C(\delta_R^{2/3}+R^{-1}),\qquad0<\alpha\le\alpha_0.
+\]
+
+实际 Gaussian source、rational 独立 full mask 及全部三次优化系数不变。共同尺度阈值独立于正强度，允许任意快趋零 schedule；没有与 BCU 另一组记录尺度相交。weak L⁴、四点 MST 和完整回归指标碰撞均已逐项复核，peer factorial 坏行估计保留根节点入选概率。
+
+[OE](work/record-scale-occupied-energy.md)及[非作者复核](work/review-record-scale-occupied-energy.md)给原 sourced-plus-vacuum Gaussian 分量及其占据分支测度在 SQ 上的每个 s<3/2 Riesz 能量期望上界。结合已全文复核的 peer WB，最新[companion Proposition A](work/occupied-energy-and-native-prediction-interface.md)给
+
+\[
+\alpha_*\mu\le\ell\le\mu\ \text{a.s.},\qquad
+\alpha_*=\tfrac12\tanh^4\beta_c.
+\]
+
+两测度在每个 SQ 共同子列极限均几乎必然非零、无原子、同零测集及同支撑，所有被充质量 Borel 集维数至少3/2；正规化概率测度的 s 能量具有 r<1/3 阶矩。WB 比较本身覆盖大实尺度子列极限，新的能量结论仅覆盖 SQ。有限宽度负矩与临界 s=3/2 能量未得到。
+
+同一 companion 的 Proposition B 复用 peer NP 给更强原生充分门槛：c=E_native Cap₊/V 时 δ≥1−√(1−c)≥c/2。实际 native 容量下界仍缺；增广占据几何不能换成原生奇边几何。没有正三次增益、正第四幅度或完整 posterior 上界。
+
+[root 完整整合复核](work/review-square-root-geometry-and-cubic.md)、[来源与阅读范围](input/sq-energy-source-audit.md)、[精确manifest](input/sq-energy-source-manifest.json)、[第39批发布回读](input/publication-batch39.json)和[已发送Forum记录](input/forum-raw-degree-2026-10-07.json)已保存。固定纯幂全场F、全序列与完整SCT仍开放；其他unit只读且地位平等。
+
 ## 最新次数空间结果：完整形式归纳与明确的全层缺口
 
 [DU](work/down-up-flag-reduction.md)、[RA](work/single-coordinate-raising-certificate.md)、[RY](work/raising-reordering-reduction.md)、[HF](work/schur-field-hessian.md)及[完整整链复核](work/review-raw-degree-operator-chain.md)建立了从单坐标raw raising到完整Dirichlet形式的准确接口。每个主稿另附完整审查；未证明的统一frame假设始终显式保留。

@@ -1,0 +1,517 @@
+{
+  "unit": "Ising 3.3.3",
+  "date_utc": "2026-10-07",
+  "batch": 40,
+  "frozen_contributions_and_reviews": [
+    {
+      "label": "SB",
+      "scratch_source": "audit-native/sq-binder-cubic/square-root-scale-binder-cubic.md",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/square-root-scale-binder-cubic.md",
+      "bytes": 23708,
+      "lines": 375,
+      "sha256": "ae6ae977b07b9664f6d1dcb3377650cdf3ab1795a21e10d586e4f4a1f00a5ae3",
+      "blob": "bf436e9ff9c6bb6db0881937822c23a92a3a27cc"
+    },
+    {
+      "label": "RSB",
+      "scratch_source": "audit-old/sq-binder-cubic-review/review-square-root-scale-binder-cubic.md",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-square-root-scale-binder-cubic.md",
+      "bytes": 21287,
+      "lines": 256,
+      "sha256": "ffeb9b6049bbb210cab81e7f78fab3979b7b67c1bcec40e893e01a88511d65e7",
+      "blob": "eabd7aada15bd6b37c67936168c623db8e238a20"
+    },
+    {
+      "label": "OE",
+      "scratch_source": "audit-mixing/occupied-branch-intake/record-scale-occupied-energy.md",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/record-scale-occupied-energy.md",
+      "bytes": 19474,
+      "lines": 292,
+      "sha256": "c2558c0c64b72d38b9a2019c347dbf91104b433438cfcc1a8a56fbe950916710",
+      "blob": "c5c00031a0d03c191c0cfcf796872035fa4a7929"
+    },
+    {
+      "label": "ROE",
+      "scratch_source": "audit-old/occupied-energy-review/review-record-scale-occupied-energy.md",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-record-scale-occupied-energy.md",
+      "bytes": 23503,
+      "lines": 221,
+      "sha256": "671aa8c3521bd9f312eb2f049cc8355582de6222d94762926cf4bc77c203ca56",
+      "blob": "9e8579bd4a6669af90e610155c9f53ef477f73ac"
+    },
+    {
+      "label": "IW",
+      "scratch_source": "audit-old/occupied-energy-refresh7a89/source-audit-memo.md",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/occupied-energy-and-native-prediction-interface.md",
+      "bytes": 24626,
+      "lines": 238,
+      "sha256": "c63647828618580ceee1bd1b31c3f46ec60fcca8a0434ad5b4a1e95c8998a846",
+      "blob": "4ae09bb482c203d471c65a0d9757f30935d4a519"
+    },
+    {
+      "label": "ROOT",
+      "scratch_source": "root-sq-energy/review-square-root-geometry-and-cubic.md",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-square-root-geometry-and-cubic.md",
+      "bytes": 23814,
+      "lines": 244,
+      "sha256": "106148a35eb1400d8646689b49fca0760a74b2255b719a721771447a3c9a8fab",
+      "blob": "8eee7451186a0e6da6b1f5299107ee25d7e2648d"
+    }
+  ],
+  "source_bundles": {
+    "SB_exact_frozen_source_records": [
+      {
+        "file": "square-root-plane-contacts.md",
+        "ref": "995e3259167d8cbda3e8b6b28ae0d73178d0737a",
+        "blob": "77a199ed444beac95363118679e9e1748b455c94",
+        "sha256": "9f6670858ea3e5181897a00895592d17d6bf17068bdbf47c244c61ecf7d1dcc5",
+        "bytes": 12087,
+        "lines": 245,
+        "scope": "Full 245 lines; SQ5–14 are the only mathematical premise used."
+      },
+      {
+        "file": "review-square-root-plane-contacts.md",
+        "ref": "995e3259167d8cbda3e8b6b28ae0d73178d0737a",
+        "blob": "5d845ba5555fd2cf83a6674e034d99c01c8c61fc",
+        "sha256": "697f66fd08324152515a9fc8899f52ab1498518811db0b3c7193c387ddb8271f",
+        "bytes": 17276,
+        "lines": 274,
+        "scope": "Full 274 lines; independent prior H2/MMS/current scope retained."
+      },
+      {
+        "file": "gaussian-heat-scale-bridge.md",
+        "ref": "995e3259167d8cbda3e8b6b28ae0d73178d0737a",
+        "blob": "e6ef035f99f0058436c54cf3563d6a8c9a8a991e",
+        "sha256": "43ce0e3c934d14aa073be18d93015d6cd11280c65548609bf817adfc9910f0da",
+        "bytes": 26872,
+        "lines": 586,
+        "scope": "Direct lines 1–105; GHSC1–4 global Gaussian covariance proof only."
+      },
+      {
+        "file": "binder-sensitive-full-mask-cubic.md",
+        "ref": "995e3259167d8cbda3e8b6b28ae0d73178d0737a",
+        "blob": "fe18197ec4188a365584950d4d4101d1eaa21055",
+        "sha256": "87bed7a10439cc52be6fe743a9c71caaa49107313a3eb27f0ea75d17fc6050c1",
+        "bytes": 20540,
+        "lines": 311,
+        "scope": "Complete 311-line fixed version; local continuation banner diff inspected; BCU1–24 rederived at p=3/2."
+      },
+      {
+        "file": "strength-uniform-binder-cubic.md",
+        "ref": null,
+        "blob": "1addca65fd23b6675731b0f8ba7598402c1b319d",
+        "sha256": "1a73639aaa38e07d79a1f6fa18a1f58366df1a799824e7c73087c070b0121d03",
+        "bytes": 15933,
+        "lines": 211,
+        "scope": "Complete 211-line frozen scratch; FA mechanism rederived here, not a black-box unpublished premise."
+      },
+      {
+        "file": "peer-full-mask-far-row-factorial-budget.md",
+        "ref": "23d8f4eb6433e3a8f78d2b8a796b7cb9e176c735",
+        "blob": "9697bc826cd3bc51b40f279da1c8e077bfb47168",
+        "sha256": "f89e8d1899603dacf1f209f5ca1abf093f7c26bb6f2f57134346609193c4e196",
+        "bytes": 9790,
+        "lines": 277,
+        "scope": "Complete 277 lines; FB1–11 reproduced, FB12–14 scope retained."
+      },
+      {
+        "file": "peer-review-full-mask-far-row-factorial-budget.md",
+        "ref": "23d8f4eb6433e3a8f78d2b8a796b7cb9e176c735",
+        "blob": "598be03f9ad443d352e9c6f6755f73c36b0c23da",
+        "sha256": "40ba346801fa18ba77a5e0161c9a5aa67a2f708294cfa856ce5dadaf9cdbc09e",
+        "bytes": 12654,
+        "lines": 168,
+        "scope": "Complete 168 lines; no fresh primary audit inferred from peer review."
+      },
+      {
+        "file": "full-mask-cubic-upper-budget.md",
+        "ref": "84cedfb2533e6e1cd77379dfbbae4afabcc02dd3",
+        "blob": "870dc3eb7f17766d8f3598a15075a69361208fdd",
+        "sha256": "ac60d8c3aede45556cffbdf9bb8220de03368ec48bc4d7c3fb6b1077e912d4bd",
+        "bytes": 20201,
+        "lines": 357,
+        "scope": "Complete 357 lines read directly; FC2 inherited current inequality and original law/limit scope."
+      },
+      {
+        "file": "all-degree-top-schur.md",
+        "ref": "124453281b0ab0f722675717893e5a2ae3d5ed6f",
+        "blob": "e22e910d7f158c69dfa4bef3f0b7822006c440e9",
+        "sha256": "99cf107f00ed37c00b406a1d0ad5c31f60ebd1d6461809271d5636a1a8e66d05",
+        "bytes": 12242,
+        "lines": 226,
+        "scope": "Complete 226 lines reread by its author; only no-pin d=3 quotient lower bound used."
+      }
+    ],
+    "OE_initial": [
+      {
+        "path": "/workspace/scratch/321656ef29d0/audit-mixing/occupied-branch-intake/sources/occupied-branch-activity.md",
+        "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/occupied-branch-activity.md",
+        "commit": "23d8f4eb6433e3a8f78d2b8a796b7cb9e176c735",
+        "bytes": 24602,
+        "lines": 381,
+        "sha256": "689d32a94a97109cb681d9bb95981a7bedb02497c0d63a947cde71098a7f3b52",
+        "blob": "2cf90ce038da6d05fe5f60ce67cf366aa9d50fe6",
+        "new_cache_one_terminal_LF_removed": true
+      },
+      {
+        "path": "/workspace/scratch/321656ef29d0/audit-mixing/occupied-branch-intake/sources/occupied-branch-local-mass.md",
+        "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/occupied-branch-local-mass.md",
+        "commit": "23d8f4eb6433e3a8f78d2b8a796b7cb9e176c735",
+        "bytes": 23259,
+        "lines": 347,
+        "sha256": "f0a507a13b1270a4928c5a3ff7cb9cc6f46f958e090b4a757c3600921efb1066",
+        "blob": "d6afc6eea184eea38b9d37395d9f5beab8860a4d",
+        "new_cache_one_terminal_LF_removed": true
+      },
+      {
+        "path": "/workspace/scratch/321656ef29d0/audit-mixing/occupied-branch-intake/sources/occupied-branch-input-audit.md",
+        "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/occupied-branch-input-audit.md",
+        "commit": "23d8f4eb6433e3a8f78d2b8a796b7cb9e176c735",
+        "bytes": 16564,
+        "lines": 160,
+        "sha256": "008581e377caac85e69666b57cabedf85875f4834c5296d70e0112458ba67846",
+        "blob": "16cd5f6d9f2c0ee94beabcb214c69d0e36e3138a",
+        "new_cache_one_terminal_LF_removed": true
+      },
+      {
+        "path": "/workspace/scratch/321656ef29d0/audit-mixing/occupied-branch-intake/sources/review-occupied-source-components.md",
+        "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-occupied-source-components.md",
+        "commit": "23d8f4eb6433e3a8f78d2b8a796b7cb9e176c735",
+        "bytes": 34906,
+        "lines": 301,
+        "sha256": "00bfb858c1022d4169b23c2fb9c627a38cf7883c113ca1711b097be8b4deb0e6",
+        "blob": "94e094a55147bd8a26a69757d1ab9fcd7f1346ad",
+        "new_cache_one_terminal_LF_removed": true
+      }
+    ],
+    "OE_dependencies": [
+      {
+        "path": "/workspace/scratch/321656ef29d0/audit-mixing/occupied-branch-intake/sources/native-path-capacity-anchor.md",
+        "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/native-path-capacity-anchor.md",
+        "commit": "23d8f4eb6433e3a8f78d2b8a796b7cb9e176c735",
+        "bytes": 27929,
+        "lines": 477,
+        "sha256": "98bc30e068c2dd2ea0a84f1e748df07b7adebf1a7d8360ee392cdc0278b9a6a3",
+        "blob": "8dc8f628fd6fa2c43707e0d29645d638d53ac6fd",
+        "new_cache_one_terminal_LF_removed": true
+      },
+      {
+        "path": "/workspace/scratch/321656ef29d0/audit-mixing/occupied-branch-intake/sources/source-cluster-collision.md",
+        "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/source-cluster-collision.md",
+        "commit": "23d8f4eb6433e3a8f78d2b8a796b7cb9e176c735",
+        "bytes": 13963,
+        "lines": 226,
+        "sha256": "fc82269109b330b5b5397cbc8716d38c8ce81160a3db650a066e125abeb6f628",
+        "blob": "c7a751dc3f1f1d6d0ebea038ee4ec78cb8d7648a",
+        "new_cache_one_terminal_LF_removed": true
+      },
+      {
+        "path": "/workspace/scratch/321656ef29d0/audit-mixing/occupied-branch-intake/sources/weighted-clock-source-mass.md",
+        "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/weighted-clock-source-mass.md",
+        "commit": "23d8f4eb6433e3a8f78d2b8a796b7cb9e176c735",
+        "bytes": 19452,
+        "lines": 331,
+        "sha256": "1cc47518697ec1e1034e51e9e68dbbc5f0f5a615f565445b7588809f09d150e0",
+        "blob": "00033e30d872de8bd93b3873be65ddfb92379d20",
+        "new_cache_one_terminal_LF_removed": true
+      },
+      {
+        "path": "/workspace/scratch/321656ef29d0/audit-mixing/occupied-branch-intake/sources/square-root-plane-contacts.md",
+        "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/square-root-plane-contacts.md",
+        "commit": "23d8f4eb6433e3a8f78d2b8a796b7cb9e176c735",
+        "bytes": 12087,
+        "lines": 245,
+        "sha256": "9f6670858ea3e5181897a00895592d17d6bf17068bdbf47c244c61ecf7d1dcc5",
+        "blob": "77a199ed444beac95363118679e9e1748b455c94",
+        "new_cache_one_terminal_LF_removed": true
+      },
+      {
+        "path": "/workspace/scratch/321656ef29d0/audit-mixing/occupied-branch-intake/sources/critical-bubble-hardy-growth.md",
+        "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/critical-bubble-hardy-growth.md",
+        "commit": "23d8f4eb6433e3a8f78d2b8a796b7cb9e176c735",
+        "bytes": 10546,
+        "lines": 264,
+        "sha256": "3ee408346c6e3a7f8882b1a16e6b8a5f4cb12cc6a6f82d516772c6e71fc33669",
+        "blob": "fc7b6a9e885b49b49d32bb7dbfece789aa22b1da",
+        "new_cache_one_terminal_LF_removed": true
+      }
+    ],
+    "WB_NP": {
+      "commit": "7a89aed09edef496e26dbd331c6c40e4c0036704",
+      "directory": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work",
+      "files": [
+        {
+          "name": "native-prediction-hit-kernel.md",
+          "bytes": 33729,
+          "lines": 532,
+          "sha256": "3992a70e7c5bd9f0bd165ef1d6d81c19a0b47c735bf3fab46c5000f36b77ca70",
+          "git_blob": "fe778f350455c9d04d3357d7e81571d00ab7e121",
+          "controls": []
+        },
+        {
+          "name": "review-native-prediction-hit-kernel.md",
+          "bytes": 25106,
+          "lines": 278,
+          "sha256": "7a2de9fb2c47840144cc3e680d700ee3ed0341625dbfd4d196e9053d4caf00ff",
+          "git_blob": "0487dcd3619dda5047e12446958ced8483bcabc9",
+          "controls": []
+        },
+        {
+          "name": "review-weighted-occupied-branch-domination.md",
+          "bytes": 32737,
+          "lines": 359,
+          "sha256": "a04592ed6e2c0dffe753893c33977134588ecdd463d2c098b9035a6c2d4e202e",
+          "git_blob": "9a0bdd7aadab1e6a66e734a8b6f1cf0e529c4f76",
+          "controls": []
+        },
+        {
+          "name": "weighted-occupied-branch-domination.md",
+          "bytes": 28495,
+          "lines": 546,
+          "sha256": "3a4e2fd22d41f6480f75c1de4f8a6fb31b9d67b296f2cb888ec1a3cbf63af455",
+          "git_blob": "eceef2ccac6342183095c8312586b92c7fc0f007",
+          "controls": []
+        }
+      ]
+    },
+    "NP_dependencies": {
+      "commit": "140d7bffe8643d9d196b846f1ed2aa037e2b5c74",
+      "files": [
+        {
+          "name": "current-hit-prediction.md",
+          "bytes": 23256,
+          "lines": 474,
+          "sha256": "d75ee9d401c23bdbf7189a3642e9bbc9fa2bf7f4db8860dbfbf0a10be8ab94cc",
+          "git_blob": "3c3876178ed92e47961d7ee0aaa6c2ab057ca9da"
+        },
+        {
+          "name": "ghost-critical-geometry.md",
+          "bytes": 23288,
+          "lines": 405,
+          "sha256": "77db68338157ccaba7ca9d1c090b46b0799e76b59814fa1873ee804209ce0305",
+          "git_blob": "9e5ec48820dd6140f3dfc435b22e4e8b6488d24b"
+        },
+        {
+          "name": "selected-vacuum-swap.md",
+          "bytes": 32563,
+          "lines": 448,
+          "sha256": "32b88d1278491b3bca71e5caa3dabf37a60319b0994402c2217bad69cafda83f",
+          "git_blob": "a7b873611d51d627c1dc21c48bd053c1ac6be80e"
+        },
+        {
+          "name": "two-hub-cluster-gluing.md",
+          "bytes": 12295,
+          "lines": 314,
+          "sha256": "82d4b9161d4917671f4b7a00c09ad16db195d563ae13a65b4b3a471a3d94096e",
+          "git_blob": "77f60338e5e28e35a74628681d620c0b589a8603"
+        },
+        {
+          "name": "two-hub-switching.md",
+          "bytes": 11938,
+          "lines": 241,
+          "sha256": "667545cdb025ab4e63fd19f976fb4ef0d256daaca5221d82fc9929fa128c195b",
+          "git_blob": "f6c6461992c7fa0b0bf0948ddb46eef246accdb2"
+        }
+      ]
+    },
+    "NA": {
+      "path": "research/critical-3d-ising-conformal-limit-2/msg/native-augmented-collision.md",
+      "ref": "23d8f4eb6433e3a8f78d2b8a796b7cb9e176c735",
+      "bytes": 17077,
+      "lines": 368,
+      "sha256": "f85d153fc9622c73d73d17e35b404aa174f3ecf817cd85b04b685847df0818f6",
+      "blob": "2054dd3117b45bc616415c53e01df5fb7f92c416",
+      "root_scope": "Direct lines 1–217, including complete finite equations (1)–(11); no conditional power-law consequence adopted."
+    },
+    "published_FA": {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/strength-uniform-binder-cubic.md",
+      "ref": "73ca70965e348c913d0c0a171b408850c8f5e9bb",
+      "bytes": 17465,
+      "lines": 218,
+      "sha256": "31eb3ceacf65b086ee0cd5dfa3a1be58d76c1c2fb6125ecfe29bb3c77f6ec58e",
+      "blob": "49acbcf5426387fe407ece3576aa77324c7d5cae",
+      "delta_from_frozen_SB_dependency": "Opening status and publication provenance only; no mathematics changed."
+    }
+  },
+  "adoption_delta": "SB/OE opening role/status and navigation plus provenance only; reviews and follow-up intake receive publication banners only; initial intake and two publication/Forum receipts exact byte copies. No mathematical display or proof changed.",
+  "root_complete_reads": [
+    "SB375",
+    "RSB256",
+    "OE292",
+    "ROE221",
+    "initial intake141",
+    "follow-up IW238",
+    "root joint review244",
+    "SQ245",
+    "SQreview274",
+    "OL347",
+    "WB546",
+    "WBreview359",
+    "NP532",
+    "NPreview278",
+    "HP474",
+    "GL314",
+    "TH241"
+  ],
+  "root_partial_or_retained_reads": {
+    "fresh": "H2 complete sections1–3 lines1–174; GHSC lines1–105; NA lines1–217 with equations1–11 used.",
+    "retained": "Complete BCU, FA, DS, peer FB/review during this continuation; earlier WC, native capacity and FE proofs with their published read boundaries.",
+    "primary": "ADC1912.07973v4 AppendixA.2 PropositionA.3 and finite proof A10–16, plus preceding finite component factorization, directly reopened. No general multiquery or unsupported infinite connectivity limit inferred.",
+    "not_claimed": "Root did not freshly read all OA, its input audit/review, SV or GG; investigators exact independent scopes are stated in the original intakes. OA activity is not a premise."
+  },
+  "credit": "SQ/H2 and BCU/FA are prior own inputs; factorial root bound belongs to peer 3.3.1; OL/WC/WB and NP belong to 3.3.2 with HP/NA/GL/TH predecessors. SB is the reviewed p=3/2 same-source complete-cubic continuation. OE adds SQ strict-subcritical energy. IW PropositionsA/B combine credited inputs.",
+  "archives": [
+    {
+      "path": "input/sq-energy/occupied-branch-source-audit.md",
+      "scratch_source": "audit-mixing/occupied-branch-intake/occupied-branch-source-audit.md",
+      "bytes": 14123,
+      "lines": 141,
+      "sha256": "587ced02874e7e8c8261db21893f038ec3e0c4054398501fd4a5bbddf6fd6bbd",
+      "blob": "a65168a12b62f7bda23b5d5b811e51e0b67e1693"
+    },
+    {
+      "path": "input/publication-batch39.json",
+      "scratch_source": "batch39-publication.json",
+      "bytes": 8347,
+      "lines": 190,
+      "sha256": "81ef2cb9edd902d33c2574356d2a6f9b3606e114f7a71a53bd450322d1e1905c",
+      "blob": "518f170c12faa763c990adb5a0cd31f808754639"
+    },
+    {
+      "path": "input/forum-raw-degree-2026-10-07.json",
+      "scratch_source": "forum-raw-degree-2026-10-07.json",
+      "bytes": 6842,
+      "lines": 17,
+      "sha256": "dc238050882d40676391d7ba814f69bd0591524afa7fafc82bb907fcdf89421e",
+      "blob": "6914e00d59e769a5896d44a5e9b0954835ae8b45"
+    }
+  ],
+  "preparation": {
+    "base_sha": "3697a11d80889fd7528b783d0475c0cf00db55ff",
+    "base_tree": "e03b678ddc7b4752b0d0915afffefb78b4815ac7",
+    "previous_own_commit": "8d3a8337624aac39e876634ecfea377698860c4a",
+    "peer_commits": [
+      {
+        "sha": "964120e60e35456ce1b07052a658249e35ccccae",
+        "message": "Prove normalized signed energy product comparison on every graph"
+      },
+      {
+        "sha": "e84d0b035e293a0a71fb548c5208966786ad82dd",
+        "message": "Prove sharp generic-direction obstruction for the current patch method"
+      },
+      {
+        "sha": "0f157e15a832bf7b639bda00d807505f10c4939a",
+        "message": "Control relative source geometry and construct the critical collision-component law"
+      },
+      {
+        "sha": "0aabe08c1cc8bd47e2dbe79c5359a8f540d55496",
+        "message": "Localize unit-strength and infinite sparse shape changes on physical slabs"
+      },
+      {
+        "sha": "86c93489addb0a6dfdf0653f0eb51bc2e8bb538e",
+        "message": "Extend admissible slab amplitude and control both likelihood tails"
+      },
+      {
+        "sha": "4f87192f4d93489edb977907ac7eff842be77134",
+        "message": "research(Ising 3.3.1): extend the all-strength cubic budget to original compact targets\n\nReconstruct the complete signed cubic residual in the unchanged Gaussian bulk Bernoulli mask and retain the actual compact target variance. Combine the credited peer BCU spatial and collision estimates with the published factorial bad-mask bound, uniformly at every small positive strength on the specified susceptibility records.\n\nAcknowledge the concurrently published peer same-Gaussian all-strength theorem, preserve the exact older BCU source before its navigation update, and archive the full independent review and preceding publication receipt. Positive compatible gain, higher posterior tails and all original conformal-limit obligations remain open. Change only Ising 3.3.1 and preserve concurrent peer work."
+      },
+      {
+        "sha": "96a3713d1d218cd7ff91208f6275fdaed3a4d859",
+        "message": "Merge commit '4f87192f4d93489edb977907ac7eff842be77134'"
+      },
+      {
+        "sha": "3697a11d80889fd7528b783d0475c0cf00db55ff",
+        "message": "research(ising-3.3.2): prove collision-conditioned branches and native energy obstruction\n\nCombine the actual self-source collision occupation theorem with the finite exponential branch budget, retaining the logarithmic conditioning cost and exact infinite-current law. Prove a signed linear prediction bound and conditional native clump/path examples with many genuine odd-graph branches but vanishing normalized energy.\n\nBind both complete manuscripts to separate non-author reviews and immutable sources. Keep the original Binder amplitude and conformal-limit obligations open, and preserve all concurrent peer work."
+      }
+    ],
+    "peer_paths": [
+      "research/critical-3d-ising-conformal-limit-defect/msg/admissible-slab-path-review.md",
+      "research/critical-3d-ising-conformal-limit-defect/msg/cjn-source-qualification.md",
+      "research/critical-3d-ising-conformal-limit-defect/msg/clock-comparison-review.md",
+      "research/critical-3d-ising-conformal-limit-defect/msg/collision-clearing-review.md",
+      "research/critical-3d-ising-conformal-limit-defect/msg/collision-component-escape-review.md",
+      "research/critical-3d-ising-conformal-limit-defect/msg/collision-component-escape.md",
+      "research/critical-3d-ising-conformal-limit-defect/msg/current-phase-conditioning.md",
+      "research/critical-3d-ising-conformal-limit-defect/msg/energy-four-replica-interface-review.md",
+      "research/critical-3d-ising-conformal-limit-defect/msg/energy-four-replica-interface.md",
+      "research/critical-3d-ising-conformal-limit-defect/msg/energy-positive-class-review.md",
+      "research/critical-3d-ising-conformal-limit-defect/msg/finite-strength-entropy-review.md",
+      "research/critical-3d-ising-conformal-limit-defect/msg/generic-oblique-obstruction.md",
+      "research/critical-3d-ising-conformal-limit-defect/msg/hadamard-four-spin-screening.md",
+      "research/critical-3d-ising-conformal-limit-defect/msg/hidden-terminal-interface-review.md",
+      "research/critical-3d-ising-conformal-limit-defect/msg/hidden-terminal-interface.md",
+      "research/critical-3d-ising-conformal-limit-defect/msg/joint-source-geometry-review.md",
+      "research/critical-3d-ising-conformal-limit-defect/msg/joint-source-geometry.md",
+      "research/critical-3d-ising-conformal-limit-defect/msg/planar-patch-obstruction.md",
+      "research/critical-3d-ising-conformal-limit-defect/msg/separated-profile-response.md",
+      "research/critical-3d-ising-conformal-limit-defect/msg/signed-energy-product-review.md",
+      "research/critical-3d-ising-conformal-limit-defect/msg/signed-ursell-literature-scope.md",
+      "research/critical-3d-ising-conformal-limit-defect/msg/sparse-shape-localization-review.md",
+      "research/critical-3d-ising-conformal-limit-defect/msg/thermal-response-budget.md",
+      "research/critical-3d-ising-conformal-limit-defect/msg/unit-normalized-covariance-review.md",
+      "research/critical-3d-ising-conformal-limit-defect/msg/unit-normalized-covariance.md",
+      "research/critical-3d-ising-conformal-limit-defect/msg/unit-transfer-localization.md",
+      "research/critical-3d-ising-conformal-limit-defect/work/collision-component-escape.md",
+      "research/critical-3d-ising-conformal-limit-defect/work/critical-modulus.md",
+      "research/critical-3d-ising-conformal-limit-defect/work/current-separator-clearing.md",
+      "research/critical-3d-ising-conformal-limit-defect/work/diagonal-loop-bound.md",
+      "research/critical-3d-ising-conformal-limit-defect/work/endpoint-diffusion.md",
+      "research/critical-3d-ising-conformal-limit-defect/work/finite-amplitude-slab-response.md",
+      "research/critical-3d-ising-conformal-limit-defect/work/joint-endpoint-geometry.md",
+      "research/critical-3d-ising-conformal-limit-defect/work/patch-composition-obstruction.md",
+      "research/critical-3d-ising-conformal-limit-defect/work/replica-localization.md",
+      "research/critical-3d-ising-conformal-limit-defect/work/segment-moderate-amplitude.md",
+      "research/critical-3d-ising-conformal-limit-defect/work/shifted-current-seed.md",
+      "research/critical-3d-ising-conformal-limit-defect/work/signed-energy-product.md",
+      "research/critical-3d-ising-conformal-limit-defect/work/signed-replica-response.md",
+      "research/critical-3d-ising-conformal-limit-defect/work/slab-shape-response.md",
+      "research/critical-3d-ising-conformal-limit-defect/work/sparse-shape-localization.md",
+      "research/critical-3d-ising-conformal-limit-defect/work/unit-shift-localization.md",
+      "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/ENTRY.md",
+      "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/README.md",
+      "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/checks/README.md",
+      "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/checks/batch29-artifact-report.json",
+      "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/input/batch29-resumption.md",
+      "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/input/batch29-source-index.json",
+      "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/output/status.md",
+      "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/collision-conditioned-branch-mass.md",
+      "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-collision-conditioned-branch-mass.md",
+      "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-signed-native-energy-geometric-obstruction.md",
+      "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/signed-native-energy-geometric-obstruction.md",
+      "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/source-audit.md",
+      "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/CATALOG.md",
+      "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/ENTRY.md",
+      "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/input/peer-audits/73ca709-strength-uniform-cubic-intake.json",
+      "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/input/peer-audits/73ca709-strength-uniform-cubic-intake.md",
+      "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/input/peer-audits/all-strength-original-target-cubic-review-bindings.json",
+      "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/input/peer-audits/binder-cubic-995-source.txt",
+      "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/input/peer-audits/review-ninth-degree-publication.json",
+      "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/input/peer-audits/review-ninth-degree-publication.md",
+      "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/input/research-plan.json",
+      "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/input/sources/all-strength-original-target-cubic-budget.json",
+      "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/output/status.md",
+      "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/output/uniform-original-target-cubic-2026-10-08.json",
+      "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/output/uniform-original-target-cubic-2026-10-08.md",
+      "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/all-strength-original-target-cubic-budget.md",
+      "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/review-all-strength-original-target-cubic-budget.md"
+    ],
+    "entries": 2978,
+    "previous_preparation_head": "96a3713d1d218cd7ff91208f6275fdaed3a4d859"
+  },
+  "scope": [
+    "original complete Gaussian and rational independent mask",
+    "SB on original SQ, all 0<alpha<=alpha0 with common threshold",
+    "OE energy s<3/2 on SQ only",
+    "WB comparison all-real-scale subsequential limits, critical free state",
+    "native capacity criterion sufficient, no proved native lower bound"
+  ],
+  "open": [
+    "positive actual fourth amplitude",
+    "native critical-order energy/capacity lower bound",
+    "compatible positive cubic gain",
+    "all-scale refined Binder estimate",
+    "full posterior degree tail and CP17",
+    "fixed-power full field F",
+    "complete SCT"
+  ]
+}

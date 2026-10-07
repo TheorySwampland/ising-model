@@ -14,6 +14,8 @@
 
 ### 补充背景
 
+2026-10-07 UTC [SQ 完整三次 SB](work/square-root-scale-binder-cubic.md)及[独审](work/review-square-root-scale-binder-cubic.md)通过：原完整 Gaussian mask 的增益／(α³V)≤C(δ_R^{2/3}+R^{-1})，同一 SQ 序列、全部0<α≤α₀。新增[占据分量能量 OE](work/record-scale-occupied-energy.md)与[已读 peer WB/NP 衔接](work/occupied-energy-and-native-prediction-interface.md)，给 SQ 极限中几乎必然非零、无原子且同支撑的分量／分支测度，维数至少3/2；原生正容量仍缺。[完整复核](work/review-square-root-geometry-and-cubic.md)和[来源](input/sq-energy-source-audit.md)已保存；原正幅度、完整posterior、F和SCT仍开放。
+
 2026-10-07 UTC [raw次数完整形式 DU](work/down-up-flag-reduction.md)、[单坐标raising RA](work/single-coordinate-raising-certificate.md)、[一般pins重排与倒数对偶 RY](work/raising-reordering-reduction.md)、[外场Hessian HF](work/schur-field-hessian.md)及[完整整链复核](work/review-raw-degree-operator-chain.md)通过。新增条件归纳明确只需Σ_i1/d_i发散；L_r=O(log(r+2))已足够，实际全层／全允许pins预算仍未证明。复用旧paired-defect取得未pin N₂≤2(1+q)，不冒充全次数尾。[来源、独审及校准](input/raw-degree-operator-source-audit.md)已保存；CP17、正振幅、F和SCT仍开放。
 
 2026-10-07 UTC [全正强度同源三次界 FA1–FA8](work/strength-uniform-binder-cubic.md)及[完整独立复核](work/review-strength-uniform-binder-cubic.md)通过：复用Ising 3.3.1的factorial far-row预算，原Gaussian bulk source、原rational完整mask、原BCU records不变，Δ/(α³V)≤C(δ^(8/13)+N^(−1/2))现对全部0<α≤α₀统一成立，允许α任意快趋零。仅去掉该同源定理的强度下限；未证明全实尺度Binder界、一般target扩展或正振幅。[来源与量词](input/strength-uniform-cubic-source-audit.md)已保存，F及SCT仍开放。
