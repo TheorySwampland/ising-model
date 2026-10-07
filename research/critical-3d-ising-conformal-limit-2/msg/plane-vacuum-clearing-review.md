@@ -76,3 +76,48 @@ The dependency check read the finite identities in [visited deletion loss](visit
 * **Mark budget and conclusion.** At fixed \(\lambda>0\), the selected-scale input gives \(a_R\to0\), hence \(p_R(\lambda)\sim\lambda a_R\) and \(M\asymp\lambda R^3/\chi_R\). The native infrared bound \(\chi_R\le CR^2\) forces \(M\to\infty\). Both terms in (23) therefore vanish whenever \(m_R\delta_R\to0\), proving (24) for every fixed positive \(\varepsilon\). The explicit event \(B\ne\varnothing\) avoids treating an empty mark set as successful coverage; its complement has probability at most \(e^{-M}\) in this limit.
 
 The obstruction has exactly the claimed scope. The double-vacuum clearing union contains every retained mark, so reproducing or containing that union under the specified joint experiment would force the forbidden full mark coverage. Grouping many marks within one complete query component does not evade the bound. The proof does not exclude arbitrary recouplings with hidden or resampled marks, a changed source distribution, or clearing a smaller subset selected for its covariance-loss contribution. It supplies neither the missing spin-posterior correction nor a non-Gaussianity conclusion. No unresolved mathematical issue remains in (17)–(24) under these restrictions.
+
+## Contact selection supplement, 2026-10-07
+
+Reviewer: Lacia. Verdict: **PASS for equations (25)–(30), including the block-source comparison, the bound uniform over all positive mark strengths, and the stated order of limits.** The complete revised [main proof](plane-vacuum-clearing.md), including (1)–(30), was read at SHA-256 `2ba269d91de5db55359f2480413b8ff1b0f77e0ac159227f4a95263879c83eb3`. The subsequent three-sentence clarification of the fixed-radius contact-quantile passage was read exactly. The final frozen manuscript reviewed here has SHA-256 `3fef4c8df4a4a680ad813e8a185cd0cbdddd0a743483ff7a945da24f10835d39`. No mathematical correction is required.
+
+The complete preceding review was read and is retained verbatim, including its historical manuscript hashes. The new deductions were independently reconstructed before the appendix was written. Their inherited inputs are the finite conditional-loss theorem and compact spatial estimate in [visited deletion loss](visited-deletion-loss.md), equations (3), (8), and (16), together with the selected-scale contact bounds and source comparisons already retained in the main proof. The positive-source fourth-root norm and its finite translation cover were checked in §§1–2 of the cited [defect-norm proof](../../critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/defect-norm-spatial-converse.md). This supplement does not claim a fresh primary-paper audit of the earlier contact theorem. No finite checker, simulation, or numerical extrapolation was used.
+
+* **Mixture and finite loss.** With disjoint source supports, the ordered cross-pair weights sum to exactly \(2C_H/V\). Reversing the pair leaves both the current boundary and its marked complete component unchanged, because its two distinct source marks belong to the same component. The remaining weights are the same-support mixture. This proves (25) without a factor-two ambiguity. The loss \(\ell_H\) in both components of the mixture remains the variance loss of the full original source \(w^++w^-\), with its original \(V\).
+
+    For every \(z\) with \(F_H(z)>0\), the visited-loss theorem gives
+    \[
+    E_{Q_{w,H}}[\ell_H\mathbf1_{\{z\in K\}}]
+    =p_zL_z\le2p_zm_z
+    =\frac{F_H(z)U_H(z)}{V^2}.
+    \]
+    The left side is zero when \(F_H(z)=0\), so the unconditioned inequality remains valid there. Summing over the plane and using nonnegativity in the exact mixture proves (26). Both denominators are original-source normalizers. No conditional loss is formed on a zero-probability visit.
+
+* **Spatial comparison for both source choices.** For the smooth two-block source, the compact estimate (16) bounds \(U_R(z)\) on any fixed observation box, even when the positive source plateau is elsewhere. Its use on the source-free plane is therefore valid. The proof does not require a lower bound for \(F_R(z)\) on that plane.
+
+    For block indicators, choose fixed smooth nonnegative profiles \(h,g\) with a nonzero bump \(h\) contained in one block and an envelope \(g\) above both blocks. At every sufficiently large lattice scale, \(h_R\le w_R\le g_R\). Positivity of the fourth-cumulant tensor gives \(U_{w_R}(z)\le U_{g_R}(z)\) and \(D(h_R)\le D(w_R)\). The smooth-source spatial estimate gives \(U_{g_R}(z)\le C D(g_R)/R^3\) throughout the plane. The inherited fourth-root Minkowski inequality and a finite translate cover of \(g\) by a smaller positive plateau of \(h\), with a margin for integer rounding, give \(D(g_R)\le C D(h_R)\). Thus the claimed bound \(U_{w_R}(z)\le C D_R/R^3\) follows for block indicators as well. This uses source-coefficient positivity and translation in the original state, not fourth-cumulant monotonicity under a deleted domain.
+
+    Multiplying by \(F_R(z)\le C\chi_R\), summing \(O(R^2)\) plane sites, and dividing by \(V_R^2\) gives \(C\delta_R\chi_R/R\). For \(R\ge1\), this is bounded by a fixed constant times \(\delta_Rt_R\). The definition \(t_R=\chi_R/(R+1)\) retains the exact identity \(a_Rt_R=1\) and does not redefine the earlier \(s_R\).
+
+* **Cross mass and contact selection.** For the indicator source, \(\alpha_R=c_R/(1+c_R)\ge c_0/2\). For the smooth source, the earlier cross-covariance lower bound and total-variance upper bound give the same positive lower bound with profile-dependent constants. Averaging the uniform endpoint contact estimates in (6) under the actual cross-pair weights gives \(E_{Q_{\times,R}}M_R\asymp t_R\). The density in (28) is therefore normalized and nonnegative. Its loss mean is exactly \(E_{Q_{\times,H}}[\ell_HM_R]/E_{Q_{\times,H}}M_R\), which proves (28). The defect on the right belongs to the original bulk spin source; it is not a new defect assigned to the selected component law.
+
+* **One finite-volume tail for every strength.** At fixed selected \(R\), the source support and the plane are finite. Original moment convergence gives the required limits of \(F_H,U_H,V_H,D_H,C_H\). The limiting original defect is strictly positive at this fixed scale, so enlarging the outer box transfers the bound in (27) to \(C\delta_Ht_R\) with uniform constants. No monotonicity of the finite-box quartic tensor is needed for that transfer.
+
+    The retained closed-component exhaustion also gives convergence in law of \(M_R\), which takes values in the finite set \(\{0,\ldots,|\Pi_R|\}\), under the finite endpoint mixture. In particular its mean converges. After decreasing the contact-quantile constants by fixed factors, there is one outer-box threshold, depending on \(R\), for which \(P(a_RM_R\ge b)\ge c_*\). The event in this last statement does not involve \(\lambda\), so the same threshold works for all strengths. This verifies the explicit clarification in the final manuscript.
+
+* **Uniform conditional bound.** Independent marking gives hit probability \(q_\lambda(K)=1-e^{-\lambda a_RM_R(K)}\) conditional on the entire component. Averaging the marks therefore gives precisely the density in (29). For every \(\lambda>0\), its denominator is positive on the finite-volume tail just described. The two estimates in (26), (27), and \(a_Rt_R=1\) give
+    \[
+    E_{Q_{\times,H}}[\ell_Hq_\lambda]
+    \le C\delta_H\min\{1,\lambda\}.
+    \]
+    On the fixed contact-quantile event, \(q_\lambda\ge1-e^{-b\lambda}\). Concavity on \([0,1]\) and monotonicity above one imply
+    \[
+    E_{Q_{\times,H}}q_\lambda
+    \ge c_*(1-e^{-b\lambda})
+    \ge c_*(1-e^{-b})\min\{1,\lambda\}.
+    \]
+    The cancellation proves (29) with one constant for every positive \(\lambda\), including arbitrarily small strengths and strengths depending on the outer box or radius. The excluded value \(\lambda=0\) would have a zero conditioning probability and is correctly absent.
+
+* **Ordered limit and scope.** Both bounds hold on one fixed-\(R\) finite-volume tail before taking a supremum over strengths. Consequently taking the supremum first and then the outer-box limit superior gives (30) directly from \(\delta_H\to\delta_R\); no interchange of a pointwise strength limit with a supremum is assumed. The outer-box threshold may depend on \(R\), and the radius varies only after exhaustion. The argument needs no limiting adaptive history.
+
+The appendix proves that these two explicit selections still have vanishing mean bulk variance loss on a branch with \(\delta_R\to0\). It correctly distinguishes this conclusion from the positive loss of the independent-mark, double-vacuum clearing experiment. The displayed densities change the component selection, while the original source coefficients, couplings, and variance normalizer remain fixed. The proof neither constructs containment between the two experiments nor rules out arbitrary event tilts, other couplings, or a different selection based on covariance loss. All claims in (25)–(30) pass within that stated scope.

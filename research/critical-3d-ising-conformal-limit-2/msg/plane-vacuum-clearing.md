@@ -1,6 +1,6 @@
 # Plane marks and double-vacuum clearing
 
-Date: 2026-10-07. This note combines the newly reviewed square-root contact theorem with an inherited exact clearing identity. It proves a positive cumulative covariance loss for the actual critical model, on selected scales and for the specific independent-mark, double-vacuum experiment below. No power-law exponent or field-law premise is imposed. The [independent review](plane-vacuum-clearing-review.md) passes equations (1)–(16), the smooth-source extension, and the complete exhaustion and scope statements; its dated supplement passes the fixed-source query obstruction (17)–(24).
+Date: 2026-10-07. This note combines the newly reviewed square-root contact theorem with an inherited exact clearing identity. It proves a positive cumulative covariance loss for the actual critical model, on selected scales and for the specific independent-mark, double-vacuum experiment below. No power-law exponent or field-law premise is imposed. The [independent review](plane-vacuum-clearing-review.md) records the proof audit and dated supplements. Their scope includes equations (1)–(16), the smooth-source extension and ordered exhaustion, the fixed-source query obstruction (17)–(24), and the contact-selection bounds (25)–(30).
 
 ## Finite clearing identity
 
@@ -301,6 +301,102 @@ For the marks in (8), fix \(\lambda>0\) and use the selected radii. Equation (7)
 Thus grouping marks within complete bulk-query components does not remove a fixed positive fraction of this independent mark set at the vanishing-loss horizon. The double-vacuum clearing union contains every mark, including isolated marks and marks whose later rooted query is skipped. Literal reproduction or domination of that union by the specified bulk-query procedure would require covering all those marks, which (24) excludes.
 
 This obstruction is restricted to the stated joint experiment: the independent mark seed is retained, and every bulk query has its exact fixed-source conditional law. It gives no result for arbitrary couplings with hidden or resampled marks, changes of the source distribution, or removal of a smaller subset chosen because it carries most of the covariance loss. It does not bound the spin-posterior correction discussed below.
+
+## Contact selection and bulk variance loss
+
+Date: 2026-10-07. Two natural selections of an original bulk component also have small variance loss when its fourth defect is small: weighting by its number of plane contacts, and conditioning on hitting the independent plane marks. The latter bound is uniform over every strength \(\lambda>0\). These estimates concern the loss of the selected bulk component itself and require no coverage of the mark set.
+
+First work in a finite free graph \(H\), with the same disjoint nonnegative sources \(w^+,w^-\), \(w=w^++w^-\), and positive cross covariance \(C_H\) as in (4). Use the original \(V,D,\delta,F_H\) from (17), and define
+\[
+U_H(z)=-\kappa_{4,H}(M_w,M_w,M_w,\sigma_z),\qquad
+\ell_H(K)=1-\frac{V_w(H\setminus K)}{V},\qquad
+M_R(K)=|K\cap\Pi_R|.
+\]
+Let \(Q_{\times,H}\) be the cross-pair component law in (4), and let \(Q_{w,H}\) be the actual bulk-source law in (17). Reversing the ordered source pair leaves its component law unchanged. Therefore the latter law has the exact mixture
+\[
+\boxed{
+Q_{w,H}=\alpha_H Q_{\times,H}+(1-\alpha_H)Q_{{\rm same},H},
+\qquad \alpha_H=\frac{2C_H(w^+,w^-)}{V}.
+}
+\tag{25}
+\]
+Here \(Q_{{\rm same},H}\) denotes the normalized mixture of pairs from the same source support. The original source coefficients occur in both laws without retuning.
+
+The finite [visited-loss bound](visited-deletion-loss.md#conditional-loss), equations (3) and (8), applies to every observed vertex, including the source-free plane. It gives
+\[
+E_{Q_{w,H}}[\ell_H\mathbf1_{\{z\in K\}}]
+\le \frac{F_H(z)U_H(z)}{V^2}.
+\]
+Terms with \(F_H(z)=0\) vanish. Summing and using (25), together with \(E_{Q_{w,H}}\ell_H=\delta\), proves the finite inequalities
+\[
+\boxed{
+E_{Q_{\times,H}}\ell_H\le\frac{\delta}{\alpha_H},
+\qquad
+E_{Q_{\times,H}}[\ell_H M_R]
+\le\frac1{\alpha_H V^2}\sum_{z\in\Pi_R}F_H(z)U_H(z).
+}
+\tag{26}
+\]
+The factor \(V^2\) retains both original normalizers; no current remainder variance has replaced it.
+
+Now use the selected critical scales and either of the fixed two-block sources from (21). Put \(t_R=\chi_R/(R+1)\), so \(a_Rt_R=1\) and \(t_R\asymp s_R\) from (6). The compact-source spatial bound [visited deletion loss, (16)](visited-deletion-loss.md#compact-source-plateau) applies to \(w_R=f^+(\cdot/R)+f^-(\cdot/R)\) and the entire fixed observation box containing \(\Pi_R\):
+\[
+\sup_{z\in\Pi_R}U_R(z)\le C D_R/R^3.
+\]
+Its positive plateau may lie in either source block; the observation plane need not lie in that plateau. Only this bound on \(U_R\) is used, so no lower bound on the plane potential is needed. For the block-indicator source, choose a fixed smooth envelope above both blocks and a nonzero smooth positive bump below the source inside one block. Fourth-tensor positivity bounds \(U_{w_R}\) by the envelope response, while the credited positive fourth-root norm and finite translation cover bound the envelope defect by a constant times the bump defect, and hence by \(D_R\). This gives the same bound for the block source. All envelopes, bumps, and cover constants are fixed independently of \(R\).
+
+Together with (21), this yields
+\[
+\boxed{
+\sup_{z\in\Pi_R}F_R(z)\le C\chi_R,\qquad
+\frac1{V_R^2}\sum_{z\in\Pi_R}F_R(z)U_R(z)
+\le C\delta_R t_R.
+}
+\tag{27}
+\]
+The cross-covariance comparison in (15) and its smooth-source extension gives \(\alpha_R\ge c>0\). The contact bounds (6) give \(E_{Q_{\times,R}}M_R\asymp t_R\). For each fixed selected \(R\), convergence of the finitely many original moments \(F_H(z),U_H(z),V_H,D_H,C_H\), and of the contact first moments makes these same comparisons valid in all sufficiently large true free outer boxes, with uniform constants. In particular (26) then gives \(E_{Q_{\times,H}}[\ell_HM_R]\le C\delta_Ht_R\). The closed-component exhaustion below also passes the law of the finite-valued contact count \(M_R\) under this finite endpoint mixture. Reducing the quantile constants \(b,c_*\) in (7) by fixed factors if necessary therefore gives one fixed-\(R\) tail of boxes on which that quantile holds. This tail is independent of \(\lambda\).
+
+Define the contact-size-biased component law by its exact density
+\[
+\boxed{
+\frac{dQ^*_{\times,H}}{dQ_{\times,H}}(K)
+=\frac{M_R(K)}{E_{Q_{\times,H}}M_R},
+\qquad
+E_{Q^*_{\times,H}}\ell_H\le C\delta_H.
+}
+\tag{28}
+\]
+This follows by dividing the preceding joint bound by the positive contact mean. The right side uses the fourth defect of the original bulk source, rather than a defect recomputed under the selected component law.
+
+For the other selection, let \(q_\lambda(K)=1-e^{-\lambda a_RM_R(K)}\), and condition the cross-pair component to hit the independent marks with probability (8). Averaging the mark seed gives the exact law
+\[
+\boxed{
+\frac{dQ^{\mathrm{hit},\lambda}_{\times,H}}{dQ_{\times,H}}(K)
+=\frac{q_\lambda(K)}{E_{Q_{\times,H}}q_\lambda},
+\qquad
+\sup_{\lambda>0}E_{Q^{\mathrm{hit},\lambda}_{\times,H}}\ell_H
+\le C\delta_H.
+}
+\tag{29}
+\]
+Indeed, (26)--(27) and \(q_\lambda\le\min\{1,\lambda a_RM_R\}\) bound the numerator by \(C\delta_H\min\{1,\lambda\}\). The contact quantile in (7), valid on the same fixed-scale tail of outer boxes, bounds its denominator below by
+\(c_*(1-e^{-b\lambda})\ge c\min\{1,\lambda\}\).
+Thus the constant in (29) is independent of the strength, including strengths depending on \(R\) or on the outer box.
+
+To state the passage precisely, first fix the selected radius \(R\), use \(a_R\) from the original infinite state, and perform each finite experiment with its own original variance and defect. The uniform finite-tail estimates and \(\delta_H\to\delta_R\) give
+\[
+\boxed{
+\limsup_{H\uparrow\mathbb Z^3}E_{Q^*_{\times,H}}\ell_H
+\le C\delta_R,\qquad
+\limsup_{H\uparrow\mathbb Z^3}\sup_{\lambda>0}
+E_{Q^{\mathrm{hit},\lambda}_{\times,H}}\ell_H
+\le C\delta_R.
+}
+\tag{30}
+\]
+Only afterward does \(R\) vary along the selected sequence. No outer-box threshold uniform in \(R\) is asserted, and no infinite adaptive history is needed.
+
+The selection changes the component law by exactly the displayed density, while retaining the original source coefficients, couplings, and loss normalizer. Consequently these two selections have vanishing mean bulk loss on any branch with \(\delta_R\to0\), despite the positive marked-plane clearing loss in (16). This is a restriction on contact-size bias and independent-mark-hit conditioning. It supplies no conclusion about arbitrary event tilts, different component couplings, or other subsets selected for their covariance-loss contribution.
 
 ## Ordered passage to the actual state
 
