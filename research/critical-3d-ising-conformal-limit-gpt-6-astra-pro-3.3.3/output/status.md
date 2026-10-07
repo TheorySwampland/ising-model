@@ -2,7 +2,57 @@
 
 第一阶段固定接续记录：[九个已发布批次与原始开放前沿](continuation-2026-10-07.md)；[逐批实际父提交、完整树核验和文件哈希](continuation-publication-2026-10-07.json)。[272d7a69 来源核查](../input/concurrent-refresh-272d7a69.md)和 [52d694c8 新批次核查](../input/concurrent-refresh-52d694c8.md)保留各自固定时间的来源及缺口。后续最新结果置于本页前端；以下历史状态与较旧待办以明确的后继证明为准。
 
-更新：2026-10-07，近邻观测点筛选 TR 与两个有限次数边界 TP 及两份完整独审已完成；完整三次投影 SC 保持其指定 P/R 同律范围，全尺度协方差行筛选另行复核。**原始联合问题尚未解决。** 完整题面见 [input/problem.md](../input/problem.md)。本次从实际远端 main 接续，完成[七个 unit 的只读核查](../input/resume-2026-10-07.md)，并按 Owner 的继续指示推进。既有完整线性平面投影、非线性余项和观测尾界保持原来的两点条件；接触概率因子保持实际 Γ 规范的范围。其他 unit 保持只读，结论依假设、证明和固定来源判断。
+更新：2026-10-07，无额外 P/R 假设的实际协方差行筛选 CR1–CR30 与完整独审已完成；每个保留 mask 的小影响、全实尺度后验损失和全部固定记录矩均已证明。同期 AL 全尺度线性比较按 peer 来源归属。**原始联合问题尚未解决。** 完整题面见 [input/problem.md](../input/problem.md)。本次从实际远端 main 接续，完成[七个 unit 的只读核查](../input/resume-2026-10-07.md)，并按 Owner 的继续指示推进。既有完整线性平面投影、非线性余项和观测尾界保持原来的两点条件；接触概率因子保持实际 Γ 规范的范围。其他 unit 保持只读，结论依假设、证明和固定来源判断。
+
+## 当前最新实际定理：CR 全尺度协方差行筛选
+
+[407 行作者证明](../work/covariance-row-pruning.md)／[510 行完整非作者审查](../work/review-covariance-row-pruning.md)。两稿均由 root 全文读完。v1→v2 唯一修复为 CR8 的 additional pins 明确限定 within T；公式不变。所有实际估计使用指定最近邻临界自由态，不要求 P、R、预先存在场律或 Gaussianity。
+
+**有限机制。** 原 Bernoulli mask B 的行和 Y_i=Σ_{j≠i}ξ_jK_{ij} 排除 ξ_i，因而与是否选中 i 独立。K 对称、逐 entry 非负并支配原 covariance。设 m_i=EY_i、v_i=VarY_i、δ=q−max m_i>0。T={i∈B:Y_i≤q} 的每个实际边际具有 c_{ij}≤G_{ij}≤K_{ij}，行列影响和均≤q；自旋翻转给全部内部完整条件概率在[(1−q)/2,(1+q)/2]内。给隐藏外部自旋任意 pins 不属于该概率区间结论。
+
+删点 D=B\T 的概率≤π_iv_i/(q−m_i)²。原始 DSS 归一化 pin inequality 和鞅揭示给
+
+\[
+E|M_B-M_T|^2\le\frac{\max v_i}{\delta^2}
+\sum_i\pi_i(F_i^{abs})^2,
+\qquad
+\sum_i\pi_i(F_i^{abs})^2
+\le\operatorname{Var}(X_{abs})\|\Pi^{1/2}G\Pi^{1/2}\|.
+\]
+
+第二式是实际联合 covariance 的 rank-one Loewner 界；取范数而非 trace。删后指标不独立也无妨。对于原记录的确定系数 a_i，直接计入所有 covariance 交叉项还给
+
+\[
+E R_D^2\le\frac{(1+q)\max v_i}{\delta^2}\sum_i\pi_i a_i^2.
+\]
+
+它使用 E[(1+Y_i)1_{Y_i>q}]≤(1+q)v_i/(q−m_i)²，无随机最大行矩需求。
+
+**真实协方差规范与全实尺度。** 固定 ρ≥0、ρ非零，λ_N=||√ρ_NG_∞√ρ_N||。正 patch 上 Rayleigh 测试、任意 normal/tangential 平移的 covariance Cauchy–Schwarz 与有限覆盖给 χ_floorN≤CρNλ_N；真实 infrared 平面求和给 λ_N≤CρN。继承原 unit 的严格全尺度 χ_R/R^{4/3}→∞，得到
+
+\[
+\lambda_N/N^{1/3}\to\infty,
+\qquad \varepsilon_N=\log(2+N)/\lambda_N
+=o(N^{-1/3}\log(2+N)).
+\]
+
+原增长证明由 DCP 反射下界及 sliding infrared 反证给出；正文、独审保留完整固定来源和实际适用维数。其结果不是本批新增，也不提供固定纯幂指数。
+
+只要原独立观察概率 π_i≤αρ_i/λ_N，就有 m≤Cρα、v≤Cραε_N、||Π^{1/2}G_HΠ^{1/2}||≤α。最后一个范数比较对 signed vector 先取绝对值，未从 GKS entrywise order 冒推 Loewner order。取 q=1/2、固定 α≤α₀ 使 m≤1/4，得到
+
+\[
+E|M_B-M_T|^2\le C_\rho\alpha^2\varepsilon_N\operatorname{Var}_H(X_{abs}),
+\qquad E M_B^2,\ E\mathcal E_T(M_T,M_T)
+\le\alpha\operatorname{Var}_H(X_{abs}).
+\]
+
+同一 mask 规则对每个外盒、每个原 mask 都给 c 行列和≤1/2和内部条件概率[1/4,3/4]。非负源可按其实际无限态方差规范使 Var_H≤1；有符号源仍须保留 Var(X_abs)。不要求源和平面分离，不声称保留集有几何间距。
+
+**所有固定记录矩。** j_N=√λ_N/N，若 |a_i|≤Aj_N，则 Σπ_ia_i²≤Cα，删除记录二阶矩≤Cα²ε_N。原记录按 S=Σπ_ia_iσ_i 与 U=Σ(ξ_i−π_i)a_iσ_i 分解；S 用真实 Wick 偶矩，U 条件于自旋按无 singleton 的有限 set partitions 展开，得到每个固定偶矩统一界。删点偶矩逐项由正 Ising 矩支配原记录偶矩；插值给删点误差→0于每个有限 L^r。固定 products 及相应一致矩的联合目标随后传递。
+
+rational π=s/(1+s) 与 exponential π=1−e^{-s} 的自然无偏记录乘 α 后，系数为 j_Nh(s/π)，比例在固定强度大尺度一致有界；使用原系数而非删后 dependent mask 的逆概率。固定 N 先过自由外盒，有限 spin atoms 的正性使 posterior 连续，有限 mask 求和合法；之后再取所有实 N。只对固定 N 的 ℓ¹非负源另用截断，不交换全平面、强度或次数极限。
+
+**同期来源与未闭合项。** 在 CR 最终独审期间，3.3.2 AL 已于固定76bb提交 complete-linear 与 simultaneous cubic 比较。Root 已全读 AL420行及 review170行，单独 investigator 正重建来源；原拟相同比较转为 intake。CR 新贡献是 row rule 与完整 posterior/record预算，AL 不是其后加前提。此结果仍不能用小影响谱隙代替原始 polynomial-degree approximation，不能把固定次数最优值损失一般压到完整后验损失。原始 F、实际正四点幅度、完整后验充分性／SG4b、α→∞饱和与全阶 SCT 全部保持开放。
 
 ## 当前最新约化：TR 后验保留筛选与 TP 次数边界
 

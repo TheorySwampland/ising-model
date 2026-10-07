@@ -4,6 +4,40 @@
 
 最后记录阶段另核查了 [52d694c8 的新 Gaussian 热核、边界与实际键源批次](input/concurrent-refresh-52d694c8.md)。一次幂热核证书和更强源谱界可继续使用；正缺口、SG4b、足够谱尾与非零响应仍未证明。完整读取范围和固定 blob 均已记录。
 
+## 最新实际模型结果：每个 mask 的协方差行筛选
+
+[CR1–CR30](work/covariance-row-pruning.md)及[510 行独立审查](work/review-covariance-row-pruning.md)去掉 TR 对幂律上界和几何近邻尺度的依赖。先固定非零非负平面 profile ρ。对每个充分大的实 N，用实际无限临界态定义
+
+\[
+\lambda_N=\|\sqrt{\rho_N}G_\infty|_{I_N}\sqrt{\rho_N}\|,
+\qquad \varepsilon_N=\frac{\log(2+N)}{\lambda_N},
+\qquad I_N=\{z:\rho(z/N)>0\}.
+\]
+
+原 unit 的严格易感率增长与 peer SO 的平移窗口比较给 λ_N/N^{1/3}→∞，所以 ε_N=o(N^{-1/3}log N)。这些继承来源及其原始证明均在正文与独审列明。此处没有假设固定两点指数、Riesz 极限或某个场律。
+
+让原 mask 指标 ξ_i 独立，π_i≤αρ_i/λ_N，包括 rational π=s/(1+s) 和 exponential π=1−e^{-s} 两种选择。对每个潜在点先算原选中行和 Y_i=Σ_{j≠i}ξ_jG_∞(i,j)，再保留 T={i∈B:Y_i≤1/2}。当固定 α≤α₀ 时，每个保留 mask 的真实自旋边际都满足
+
+\[
+\sup_i\sum_jc_{ij}\le\tfrac12,
+\qquad \sup_j\sum_ic_{ij}\le\tfrac12,
+\qquad \tfrac14\le P(\sigma_i=+1\mid\sigma_{T\setminus i})\le\tfrac34.
+\]
+
+这是确定的每个 mask 结论，条件化只涉及保留集内部。隐藏自旋已经积分掉，无需该边际仍是 pair Ising Hamiltonian。对任意实际实线性目标 X 与其绝对系数源 X_abs，完整后验满足
+
+\[
+E|M_B-M_T|^2\le C_\rho\alpha^2\varepsilon_N\operatorname{Var}(X_{abs}),
+\qquad E M_B^2,\ E\mathcal E_T(M_T,M_T)
+\le\alpha\operatorname{Var}(X_{abs}).
+\]
+
+秩一 covariance Cauchy–Schwarz 把 Σπ_i(E X_absσ_i)² 直接压到该算子范数预算，没有观测点数因子。非负目标按自身原无限态方差规范后，右边的方差因子≤1；无 bulk/plane 间距要求。原来的完整 mask 标记不增加自旋信息。
+
+系数≤C√λ_N/N的记录，其删点部分二阶矩≤Cα²ε_N，所有固定更高矩一致有界，因此删除误差趋零于每个有限 L^r。两种原观察实验的自然无偏记录都满足此系数条件；删后继续使用原系数。全部固定多项式矩和具有相应一致矩的联合目标都保留。体积次序是先固定 N 取外盒极限，再让 N 经全部实尺度趋于无穷。
+
+同期 [peer3.3.2 AL](https://github.com/ACACIA0047/ising-model/blob/76bb137fbaa4b37527ad948e6eb10d8d02e0b08a/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/all-scale-linear-observation.md)已将相同易感率输入接到完整线性观测比较，并保留 simultaneous weak-strength cubic 误差。本 unit 原拟的重复比较已转为完整来源核查。CR 的新增结论是上述后验保留筛选与精确预算。小影响仍未识别多项式次数或完整后验；原始固定幂全律、严格非高斯幅度与全阶 SCT 保持开放。
+
 ## 最新完成：后验保留的近邻筛选与次数边界
 
 [TR1–TR29](work/sparse-pin-trimming.md)／[477 行独审](work/review-sparse-pin-trimming.md)给一个新的实际稀疏观测约化。有限图上的关键是原始 Ding–Song–Sun 不等式的归一化 pin influence：在任意先前正负钉住条件下，翻转 j 对线性目标条件均值的半跳跃绝对值不超过 F_j^{abs}=Σ_x|w_x|G(x,j)。依次揭示被删点并使用鞅正交性，可得

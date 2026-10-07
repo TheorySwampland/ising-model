@@ -14,6 +14,8 @@
 
 ### 补充背景
 
+2026-10-07 [协方差行筛选 CR1–CR30](work/covariance-row-pruning.md)及[510 行完整独审](work/review-covariance-row-pruning.md)已完成。对实际临界模型，按 λ_N=||√ρG_∞√ρ|| 规范观察概率 π≤αρ/λ_N，并保留原选中协方差行和≤1/2的点；每个 mask、每个外盒的真实保留边际均有行列影响≤1/2和内部条件概率[1/4,3/4]。完整后验损失≤Cα²(log N/λ_N)Var(X_abs)，所有固定记录矩保留；继承的 χ_R/R^(4/3)→∞ 使误差沿全部实 N 消失，无 P/R 或分离前提。唯一审查修复是明确 pins within T。同期 peer3.3.2 AL 已覆盖另拟的全尺度线性比较，已改为来源复核并准确归属。CR 仍不提供固定幂全律、实际非高斯幅度、完整后验极限或次数尾定理。
+
 2026-10-07 [近邻观测点筛选 TR](work/sparse-pin-trimming.md)与[完整独审](work/review-sparse-pin-trimming.md)已完成：仅在实际两点上界 (P)、1<p<2 下，删除稀疏 mask 的近邻点对使正间距线性目标的完整后验均方损失趋零；小固定强度时，保留的真实边际以超多项式高概率具有行列和≤1/2的条件影响界，全部固定记录矩也保留。[有限次数边界 TP](work/trim-polynomial-caution.md)及[独审](work/review-trim-polynomial-caution.md)排除两个未经证明的转移：完整后验损失不能一般控制固定次数最优值损失，小影响热浴也不保持原始多项式次数。TP 是有限星图的五次目标，未否定原目标类或定量次数逼近。全尺度协方差行筛选正单独复核；本条不预支其结论。
 
 2026-10-07 [完整稀疏三次投影 SC1–SC40](work/complete-sparse-cubic-projection.md)及[682 行完整非作者审查](work/review-complete-sparse-cubic-projection.md)已完成。在实际两点 (P)、同序列 Riesz (R)、1<p<3/2 和一个固定的实际 body/plane 场律下，全部 mask-adaptive 一次／三次系数的微观最优能量严格趋于连续完整 Gram 最优值，实际最优预测器与固定场／记录测试联合弱收敛。新证明补齐同律 u₄/u₆ 强 L²、正间距 body-to-three-plane source、全部残差与 TS 最优值夹逼；超出完整线性的弱强度首项为 ||d_f||²_{Sym³L²(ρ)}/6，其中 d_f 是同律混合四累积量核。两处审查修订已记录。这里仍未证明实际 d_f 非零、F、完整后验充分性或 SCT；下方“综合稿待审”等旧段落由本条和最新状态接续。
