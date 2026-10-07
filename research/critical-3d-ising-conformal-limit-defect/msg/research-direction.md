@@ -152,3 +152,9 @@ The [two-hub follow-up](two-hub-switching.md) resolves their exact terminal-part
 The [variance-normalized occupation audit](hub-occupation-upper.md) makes that loss quantitative: using only the localized product seed and the established generic second-moment majorant produces a certificate at most \(CR^{-2}\) times the product of source standard deviations. This restriction concerns that chosen seed and majorant, not the actual fourth deficit or the stronger shifted-cumulant seed in the localization theorem.
 
 The amplitude, packet-budget, and dense-allocation batch is committed at `f374f14`. Full-mesh convergence, all moments, non-Gaussianity, and conformal covariance of the prescribed bulk field remain unproved.
+
+## Structured geometry continuation
+
+The [fixed-surface theorem](../work/structured-loop-bound.md) proves \(F(\gamma)=O_K(\ell\log\ell)\) for every fine-grid cycle contained in an integer dilation of a fixed finite coordinate cubical \(2\)-complex. Face excursions are closed along their own square boundaries with total perimeter at most \(3\ell\). The residual consists of complete macroscopic edges and has length at most \(2\ell\); its dyadic depth is bounded by the fixed number of those edges. This removes the second logarithm without a homology assumption and uniformly over microscopic turns or repeated face crossings.
+
+The three-plane and connector-plane subclasses have universal constants; a cube surface has coefficient \(9\). The geometry includes regular nonplanar smooth examples and survives a controlled number of plaquette changes. It does not cover a generic oblique space curve, and Hausdorff closeness alone is not a controlled filling. Independent geometry audits passed. The remaining unrestricted logarithm and the continuum line counterterm remain separate questions.

@@ -22,6 +22,8 @@ F(\mathcal L)=O\!\left(\ell\log^2(2+\ell)\right)
 
 uniformly over the geometry, including the distances between different components. The empty chain has \(F(\varnothing)=0\). This extends the planar perimeter-logarithm theorem to all finite closed cubic lattice twists. It is a bare lattice bound; no renormalized loop or bulk continuum limit is asserted.
 
+The later [structured-loop theorem](structured-loop-bound.md) improves the order to \(O_K(\ell\log\ell)\) for loops on dilates of a fixed finite coordinate cubical surface complex, without restricting the number of microscopic turns. The extra logarithm in (2) remains for unrestricted geometries.
+
 ## Composition and planar input
 
 The disorder composition theorem in [disorder-composition.md](disorder-composition.md) gives, on every finite free graph,
