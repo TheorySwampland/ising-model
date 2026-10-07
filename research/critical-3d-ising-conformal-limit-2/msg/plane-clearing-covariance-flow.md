@@ -1190,3 +1190,69 @@ G_H(x,y)P_H^{xy,0}(C_x\not\subset\Lambda_L)
 At fixed \(R,x,y\), the denominator converges to \(G(x-y)>0\), or equals one for the diagonal pair. The image correlations tend to zero as \(L\to\infty\), by the retained infrared bound. The finite current-count convergence in [plane clearing, (33)](plane-vacuum-clearing.md#whole-plane-contact-localization) applies also to the empty source set. Local current convergence and this uniform escape bound therefore pass complete closed records, and hence the finite contact law, for every pair used in \(Q_g\). This argument needs no opposite-block endpoint estimate or escape rate uniform in \(R\). At fixed radius, \(1\le M_\Pi\le|\Pi|\), so its negative moments also pass without an additional uniform-integrability assumption.
 
 No infinite-plane clock process or uniform localization of complete-plane regression coefficients is asserted. In particular, (67)--(69) concern a plane observing source. Their transfer to the original bulk source would require an additional argument. They do not supply a bulk positive-contact lower tail, an integrable bulk-profile tail, full boundary recovery, or non-Gaussianity.
+
+## Mixed bulk-plane source contact, 2026-10-08
+
+The plane-source estimate also controls the original current law with one source drawn from the bulk and the other from the queried plane. This corollary preserves (1)--(73) at commit \(713d2ff\). It requires no small fourth defect. Its source averaging is essential for the uniform selected-scale statement below.
+
+First keep the finite graph and clock of (66). Let \(u,g\ge0\) be deterministic nonzero sources, with \(g\) supported on the finite queried set \(\Pi\), and suppose \(C_{ug}:=C_H(u,g)>0\). Write \(V_u=C_H(u,u)\), \(V_g=C_H(g,g)\), and
+\[
+Q_{u,g}=\sum_{x,y}\frac{u_xg_yG_H(x,y)}{C_{ug}}P_H^{xy,0},
+\qquad
+A_{ug}=\frac{\sqrt{V_uV_g}}{C_{ug}}\ge1,
+\qquad c_g=\frac{\sum_yg_y^2}{aV_g}.
+\]
+Only pairs of positive weight are included. Diagonal pairs retain the sourceless marked-root convention from (69). Let \(X=a|C_x\cap\Pi|\). Since the second marked endpoint belongs to \(\Pi\), \(X\ge a>0\), including for diagonal pairs.
+
+The same clearing identity gives \(E_{Q_{u,g}}e^{-tX}=E C_{A_t}(u,g)/C_{ug}\). In every remaining graph, covariance Cauchy--Schwarz and GKS yield
+\[
+0\le C_{A_t}(u,g)\le\sqrt{V_u(A_t)V_g(A_t)}
+\le\sqrt{V_uV_g(A_t)}.
+\]
+The last inequality uses \(u\ge0\) and restriction of its unchanged coefficients. Jensen and the plane variance bound in (69) therefore prove
+\[
+\boxed{
+\begin{aligned}
+E_{Q_{u,g}}e^{-tX}
+&\le\min\!\left\{1,A_{ug}\sqrt{\frac{c_g}{c_g+t}}\right\},\\
+Q_{u,g}(X\le\varepsilon)
+&\le\min\!\left\{1,e A_{ug}\sqrt{\frac{c_g\varepsilon}{1+c_g\varepsilon}}\right\},\\
+E_{Q_{u,g}}X^{-r}
+&\le A_{ug}c_g^r\frac{\Gamma(1/2-r)}{\sqrt\pi},
+\qquad 0<r<\tfrac12.
+\end{aligned}}
+\tag{74}
+\]
+The second line takes \(t=\varepsilon^{-1}\). For the third, integrate the first bound without its minimum against \(t^{r-1}/\Gamma(r)\); after \(t=c_gs\), the integral is the beta integral \(B(r,1/2-r)\). Neither the endpoint \(r=1/2\) nor any reciprocal moment of a bulk-bulk component is asserted.
+
+For a uniform actual-critical example, use the selected radii, \(h=h_R\), \(a=a_R=(R+1)/\chi_R\), the plane \(\Pi_R\), and the positive block \(A_R^+\) in [plane clearing, (5)--(7)](plane-vacuum-clearing.md#actual-critical-contact-input). Take \(g=\mathbf1_{\Pi_R}\), and either \(u=\mathbf1_{A_R^+}\), or \(u_x=f(x/R)\) for one fixed nonzero nonnegative smooth function compactly supported in the interior of \(3e_1+[-1,1]^3\). Then
+\[
+\boxed{
+V_u\asymp R^6h,\qquad V_g\asymp R^4h,
+\qquad C_{ug}\asymp R^5h,
+\qquad A_{ug}\le C_f,\qquad c_g\asymp1.
+}
+\tag{75}
+\]
+Here are the spatial details needed for the mixed normalizer. The selected construction has \(n\ge16R\), \(h=G(ne_1)\), and its past-scale envelope on distances at most \(n\). For \(x\in A_R^+\), \(y\in\Pi_R\), one has \(|x-y|_1\le8R\). MMS and axial monotonicity give \(G(x-y)\ge G(|x-y|_1e_1)\ge h\). Summing over the positive mass of \(u\) and the plane gives \(C_{ug}\ge c_f R^5h\). The three-dimensional shell sum of the selected envelope gives \(\sup_{y\in\Pi_R}\sum_xu_xG(x-y)\le C_fR^3h\), and hence the reverse bound. The same three-dimensional sum and the corresponding lower bound for pairs in the source block prove the stated \(V_u\) comparison; the two-dimensional shell sum, including the onsite term, proves the \(V_g\) comparison already used in (67). Finally \(a_R\asymp(R^2h)^{-1}\) proves the claim about \(c_g\). A fixed smooth source has a positive lower bound on a fixed subbox, so its total coefficient mass is comparable to \(R^3\), giving the lower comparisons for all sufficiently large selected radii.
+
+At each fixed \(R\), all source sums are finite. Their free-box covariances converge to the quantities in (75), so the comparisons hold uniformly on a sufficiently late tail of containing free boxes. The arbitrary-endpoint screen and complete-record passage proved after (73) apply to these mixed endpoint pairs as well. They pass (74), with the original infinite-state value \(a_R\) kept fixed. In particular, under the original infinite-volume mixed law,
+\[
+\boxed{
+Q_{u,g}(a_RM_{\Pi_R}\le\varepsilon)\le C_f\sqrt\varepsilon,
+\qquad
+\sup_R E_{Q_{u,g}}(a_RM_{\Pi_R})^{-r}\le C_{f,r}
+\quad(0<r<\tfrac12).
+}
+\tag{76}
+\]
+The supremum is over the sufficiently large selected radii. This excludes a zero atom in any weak limit of these mixed contact laws. It does not give a uniform estimate for a prescribed individual bulk endpoint: replacing \(u\) by a point source can make \(A_{ug}\) diverge.
+
+The law in (76) retains one actual plane endpoint. It is distinct from the opposite-bulk-source law, its first-crossing law, and its contact-size-biased law. For the latter law \(dQ^*/dQ=X/E_QX\), the existing \(E_QX\asymp1\) already gives \(Q^*(X\le\varepsilon)\le C\varepsilon\). More precisely,
+\[
+E_{Q^*}X^{-1}=\frac{Q(X>0)}{E_QX}\le C,
+\qquad
+E_{Q^*}[X^{-1}\mathbf1_{\{X\le\varepsilon\}}]
+=\frac{Q(0<X\le\varepsilon)}{E_QX}.
+\]
+Bounded first reciprocal moments are therefore automatic. Uniform integrability of \(X^{-1}\) under \(Q^*\) is the missing estimate for the small-positive bulk contact tail; the separate mass \(Q(X=0)\) must also be controlled before excluding a limiting zero atom. The mixed-source theorem extends the class of original source laws with a proved contact lower tail, while leaving the component-likelihood and unregularized bulk-leakage gaps open.
