@@ -39,3 +39,40 @@ This review did not reopen the broad archive, the peer boundary-gluing note or i
 The new result is the quantitative combination of an inherited exact clearing identity with the SQ contact quantile. It concerns two full integer currents and an independent mark batch. It gives no native single-parity clearing theorem, no lower bound for a fixed-source adaptive deletion horizon, and no iteration theorem on the resulting random punctured graph.
 
 The predictor obstruction is correctly stated: \(P=H-S\), with entrywise \(S\ge0\), does not turn the positive lower bound on \(H\) into a predictor lower bound. The note also correctly avoids every-radius control, probability tending to one, vanishing remaining covariance at increasing strength, microscopic boundary saturation, and a non-Gaussianity conclusion. Subject to these explicit limits and the pinned SQ input, all sixteen numbered displays and the smooth-source extension pass this review.
+
+## Fixed-source query supplement, 2026-10-07
+
+Verdict: **PASS for the fixed-source query obstruction, equations (17)–(24), with its stated conditional-law and limit restrictions.** This is a fresh review of the added subsection. The reviewer reconstructed the proposed bounds before reading the saved subsection, then read the complete updated author note, including the clarification that independence concerns the padded component and domain sequence \((K_j,A_j)\), not the retained marks or stopping flags. The preceding review and its historical SHA-256 remain unchanged.
+
+The final inspected author snapshot has SHA-256 `ca3ad0c594de7f1e99e796555ec76eb453ffdc2c65d728e807d2eb74b89fa4e5`.
+
+The dependency check read the finite identities in [visited deletion loss](visited-deletion-loss.md), particularly (3), (8), and (9); the actual-query definition and cumulative loss proof through (16) in [annealed defect deletion](annealed-defect-deletion.md); and the direct fixed-factor susceptibility proof in [contact covariance](anisotropic-contact-covariance.md#susceptibility-and-bubble-comparison), equation (64). These are the precise inherited inputs used below. No numerical checker or simulation was run, and the supplement does not reopen the earlier contact theorem or certify an additional contact estimate.
+
+* **Retained seed and padding.** At every active step the conditional component kernel, given the entire prior record and the mark set \(B\), is exactly \(Q_{w,A_j}\). After a mark-dependent stopping decision, extending the history with that same kernel preserves this property; after source extinction the cemetery kernel is deterministic and also independent of \(B\). Induction therefore makes the padded sequence \((K_j,A_j)_{j\le m}\) independent of \(B\). The actual stopped union is a subset of the padded union. The variance threshold \(\tau\) depends only on the domain sequence, so its stopped union is likewise independent of the marks. A marginal query-law assertion without conditioning on \(B\) would not suffice for this step.
+
+* **Finite coverage estimate.** For \(j<\tau\), the denominator is \(V_j\ge V/2>0\), while ordinary GKS gives \(F_{A_j}(z)\le F_H(z)\). Thus the exact one-visit probability is at most \(2F_H(z)^2/V\). Sum over the at most \(m\) queries included in the variance-stopped union; its component sets are disjoint, including the component that first crosses the threshold. Independence of the mark seed then gives exactly the expectation bound in (19). For \(M=p|\Pi|\), the Bernoulli lower-tail bound is \(P(|B|<M/2)\le e^{-M/8}\). On its complement, coverage of an \(\varepsilon\)-fraction costs at least \(\varepsilon M/2\) hits, so Markov's inequality supplies the second term in (18), with constant \(4\) and with \(p\) canceled. Outside \(\{\tau\le m\}\), the variance-stopped and padded unions agree. Finally, the inherited mean loss bound \(E(1-V_m/V)\le2m\delta\) gives \(P(\tau\le m)\le4m\delta\). This proves (18), also for any allowed earlier stopping rule. Zero-source remainders require no division by zero.
+
+* **Original defect lower bound.** On the positive source support, \(F_H(x)>0\). The inherited endpoint profile satisfies \(m_x\ge p_x=F_H(x)^2/V\) and \(\delta=\sum_xw_xF_H(x)m_x/V\). Hence
+
+    \[
+    \delta\ge\frac{\sum_xw_xF_H(x)^3}{V^2}.
+    \]
+
+    Jensen's inequality with weights \(w_x/W\), equivalently weighted Hölder, gives \(\sum_xw_xF_H(x)^3\ge(\sum_xw_xF_H(x))^3/W^2=V^3/W^2\). This proves (20) with constant one. The defect, variance, source mass, and endpoint potentials all belong to the original finite graph. No normalized-defect monotonicity is used.
+
+* **Bulk-source scale.** The block source and the stipulated fixed smooth profiles are bounded, have support in a fixed multiple of the scale box, and have source mass comparable to \(R^3\). A fixed positive plateau contains a smaller cube; retaining overlapping pairs there gives \(V_R\ge cR^3\chi_{cR}\). The directly verified fixed-factor susceptibility comparison turns this into \(cR^3\chi_R\). The support diameter gives the matching variance upper bound and \(F_R(z)\le C\chi_R\) for \(z\in\Pi_R\). Thus
+
+    \[
+    \frac1{|\Pi_R|}\sum_{z\in\Pi_R}\frac{F_R(z)^2}{V_R}
+    \le C\frac{\chi_R}{R^3},\qquad
+    \delta_R\ge\frac{V_R}{(W_R^{\rm mass})^2}
+    \ge c\frac{\chi_R}{R^3}.
+    \]
+
+    This verifies (21)–(22). A common positive scalar normalization cancels from both the query law and every displayed ratio. The argument concerns these fixed source shapes; it does not silently extend the estimate to arbitrary scale-dependent coefficient arrays.
+
+* **Ordered finite-box passage.** At fixed \(R\), the source support is finite. In all sufficiently large free outer boxes, covariance domination bounds the potentials by their original-state values and variance convergence gives \(V_{R,H}\ge V_R/2\). Equation (20) holds in each such box with its own original \(\delta_{R,H}\), so the constants in (22) are uniform there. Fixed-source fourth-moment convergence then gives \(\delta_{R,H}\to\delta_R\). Apply the finite probability bound first and take the outer-box limit superior at fixed \(R,m,p\); this proves (23). The argument needs no limit law for the entire component history, no uniform exhaustion rate in \(R\) or \(m\), and no identification of different randomly punctured models.
+
+* **Mark budget and conclusion.** At fixed \(\lambda>0\), the selected-scale input gives \(a_R\to0\), hence \(p_R(\lambda)\sim\lambda a_R\) and \(M\asymp\lambda R^3/\chi_R\). The native infrared bound \(\chi_R\le CR^2\) forces \(M\to\infty\). Both terms in (23) therefore vanish whenever \(m_R\delta_R\to0\), proving (24) for every fixed positive \(\varepsilon\). The explicit event \(B\ne\varnothing\) avoids treating an empty mark set as successful coverage; its complement has probability at most \(e^{-M}\) in this limit.
+
+The obstruction has exactly the claimed scope. The double-vacuum clearing union contains every retained mark, so reproducing or containing that union under the specified joint experiment would force the forbidden full mark coverage. Grouping many marks within one complete query component does not evade the bound. The proof does not exclude arbitrary recouplings with hidden or resampled marks, a changed source distribution, or clearing a smaller subset selected for its covariance-loss contribution. It supplies neither the missing spin-posterior correction nor a non-Gaussianity conclusion. No unresolved mathematical issue remains in (17)–(24) under these restrictions.

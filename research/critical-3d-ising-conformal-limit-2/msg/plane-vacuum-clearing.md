@@ -1,6 +1,6 @@
 # Plane marks and double-vacuum clearing
 
-Date: 2026-10-07. This note combines the newly reviewed square-root contact theorem with an inherited exact clearing identity. It proves a positive cumulative covariance loss for the actual critical model, on selected scales and for the specific independent-mark, double-vacuum experiment below. No power-law exponent or field-law premise is imposed. The [independent review](plane-vacuum-clearing-review.md) passes all sixteen numbered displays and the complete exhaustion and scope statements.
+Date: 2026-10-07. This note combines the newly reviewed square-root contact theorem with an inherited exact clearing identity. It proves a positive cumulative covariance loss for the actual critical model, on selected scales and for the specific independent-mark, double-vacuum experiment below. No power-law exponent or field-law premise is imposed. The [independent review](plane-vacuum-clearing-review.md) passes equations (1)–(16), the smooth-source extension, and the complete exhaustion and scope statements; its dated supplement passes the fixed-source query obstruction (17)–(24).
 
 ## Finite clearing identity
 
@@ -203,6 +203,104 @@ on each remaining graph, with zero coefficients at removed vertices. The two sel
 This is a fixed positive loss for a normalized positive bulk source under the specific mark-driven clearing law.
 
 The same conclusion holds for fixed nonnegative, nonzero smooth profiles \(f^\pm\in C_c^\infty(\pm3e_1+(-1,1)^3)\). Set \(L_R^\pm=\sum_x f^\pm(x/R)\sigma_x\), and normalize \(W_R^f=(L_R^++L_R^-)/\sqrt{\operatorname{Var}(L_R^++L_R^-)}\) before clearing. For all sufficiently large selected radii, the Riemann sums give \(\sum_xf^\pm(x/R)\ge c_fR^3\), while the profiles have a fixed finite supremum. SQ15 therefore gives \(\operatorname{Cov}(L_R^+,L_R^-)\ge c_fR^6h_j\); the shell estimate used in (15) bounds each self-variance, and hence the total variance, above by \(C_fR^6h_j\). Applying (11) and retaining the nonnegative self-variance losses yields \(\mathbb E\operatorname{Var}_{D_R(\lambda)}(W_R^f)\le1-\kappa_f\delta_\lambda\) with \(\kappa_f>0\) independent of the selected radius and strength. The profiles need not be reflection matched. The coefficients remain those of the original normalized smooth bulk source throughout the mark-driven clearing experiment.
+
+## Fixed-source query obstruction
+
+Date: 2026-10-07. A fixed bulk-source deletion chain cannot literally reproduce the independent-mark clearing experiment at a vanishing-loss horizon, even by grouping many marks into each deleted component. The conclusion below requires the genuine bulk query kernel conditional on the entire history, including the mark seed.
+
+First let \(H\) be finite, let \(w\ge0\) be nonzero, and write
+\[
+V=\operatorname{Var}_H\sum_xw_x\sigma_x,\qquad
+D=-\kappa_{4,H}\!\left(\sum_xw_x\sigma_x\right),\qquad
+\delta=\frac{D}{2V^2},\qquad
+F_H(z)=\sum_xw_xG_H(x,z),\qquad W=\sum_xw_x.
+\tag{17}
+\]
+Use the [actual query law \(Q_{w,A}\)](annealed-defect-deletion.md#finite-model-and-intrinsic-weight): choose the ordered source pair with weights \(w_aw_bG_A(a,b)/V_w(A)\), sample the sourced and vacuum currents, and delete the complete component of the marked source. The coefficients of \(w\) are restricted to each remainder without retuning.
+
+Independently mark a nonempty finite set \(\Pi\subset H\) with a common probability \(p\in(0,1]\). Let \(B\) be the mark set and \(M=p|\Pi|\). Starting from \(A_0=H\), require the conditional law of every query, given all preceding records and \(B\), to be exactly \(Q_{w,A_j}\). At source extinction use the empty-component cemetery rule. A stopping decision may depend on the marks and the query record. If it stops before a deterministic cap \(m\), pad the history to \(m\) with further genuine queries. The removed union of the original stopped procedure is contained in that of the padded chain.
+
+The transition kernel of the padded chain does not depend on \(B\). Induction on the number of queries therefore shows that the component and domain sequence \((K_j,A_j)\) is independent of \(B\); this assertion does not include the retained marks or stopping flags themselves. This is where retaining the exact conditional query law is essential. For every \(0<\varepsilon\le1\), the padded chain satisfies the finite bound
+\[
+\boxed{
+\mathbb P\!\left(B\ne\varnothing,
+ |B\cap(H\setminus A_m)|\ge\varepsilon|B|\right)
+\le e^{-M/8}
+ +\frac{4m}{\varepsilon|\Pi|}
+       \sum_{z\in\Pi}\frac{F_H(z)^2}{V}
+ +4m\delta.
+}
+\tag{18}
+\]
+The same upper bound applies to any of the allowed stopped procedures.
+
+To prove it, set \(V_j=V_w(A_j)\), let \(\tau\) be the first \(j\) with \(V_j<V/2\), and put \(U_m^*=H\setminus A_{m\wedge\tau}\). Before \(\tau\), the exact [one-visit identity](visited-deletion-loss.md), equation (3), and ordinary GKS give
+\[
+Q_{w,A_j}(z\in K_{j+1})
+=\frac{F_{A_j}(z)^2}{V_j}
+\le\frac{2F_H(z)^2}{V},\qquad
+\mathbb E|B\cap U_m^*|
+=p\,\mathbb E|\Pi\cap U_m^*|
+\le2mp\sum_{z\in\Pi}\frac{F_H(z)^2}{V}.
+\tag{19}
+\]
+Here \(F_A\) is extended by zero off \(A\). Distinct deleted components are disjoint, so their visit indicators sum to the stopped-union indicator. The independence already proved applies also to this variance-stopped history.
+
+The [annealed loss budget](annealed-defect-deletion.md#actual-successive-deletion), equation (16), gives \(\mathbb P(\tau\le m)\le4m\delta\), by monotonicity of \(1-V_j/V\) and Markov's inequality. Also \(\mathbb P(|B|<M/2)\le e^{-M/8}\). On the complement of this last event, removing an \(\varepsilon\)-fraction of the marks requires at least \(\varepsilon M/2\) removed marks. Apply Markov's inequality to (19), and add the probability of \(\tau\le m\), to obtain (18). In particular, the factor \(p\) cancels from the second term. Marks already lying in a removed component are counted once, regardless of whether a separate rooted query would have been skipped.
+
+For use at the bulk scale, a finite universal defect lower bound follows from the already reviewed [visited-loss identities](visited-deletion-loss.md), equations (3), (8), and (9). Those identities give \(p_x=F_H(x)^2/V\le m_x\) and \(\delta=\sum_xw_xF_H(x)m_x/V\). Weighted Hölder, together with \(\sum_xw_xF_H(x)=V\), yields
+\[
+\boxed{
+\delta\ge\frac{\sum_xw_xF_H(x)^3}{V^2}
+\ge\frac{V}{W^2}.
+}
+\tag{20}
+\]
+All quantities in this inequality use the original source and original finite graph.
+
+Now take the unnormalized two-block source \(w_R=\mathbf1_{A_R^+}+\mathbf1_{A_R^-}\), or the fixed smooth source \(w_R(x)=f^+(x/R)+f^-(x/R)\) used after (16). Multiplying either by its original normalizing constant changes neither its query law nor any ratio in (18) or (20). In the original critical state write \(V_R,F_R,W_R^{\rm mass}\) for the quantities in (17), and set \(\gamma_R=\chi_R/R^3\). These sources satisfy
+\[
+W_R^{\rm mass}\asymp R^3,\qquad
+V_R\asymp R^3\chi_R,\qquad
+\sup_{z\in\Pi_R}F_R(z)\le C\chi_R.
+\tag{21}
+\]
+Indeed, each source is bounded and supported in a fixed multiple of the scale box. Fixed-factor susceptibility comparison gives the upper bounds. The block source has a positive cube of side comparable to \(R\); each smooth nonzero nonnegative source has such a cube on which its coefficients are bounded below. Pair overlap in that cube, followed by the same fixed-factor comparison, gives the variance lower bound. The comparison itself has the elementary covariance proof recorded in [contact covariance](anisotropic-contact-covariance.md#susceptibility-and-bubble-comparison), equation (64), and assumes no power law. Riemann sums give the smooth source-mass comparison.
+
+Since \(|\Pi_R|\asymp R^2\), equations (20)–(21) imply
+\[
+\frac1{|\Pi_R|}\sum_{z\in\Pi_R}\frac{F_R(z)^2}{V_R}
+\le C\gamma_R,
+\qquad \delta_R\ge c\gamma_R.
+\tag{22}
+\]
+For each fixed \(R\), the same bounds hold with uniform constants in all sufficiently large finite free outer boxes: their covariances are bounded above by the original critical covariance, and their source variance converges to \(V_R>0\). The source coefficients and their mass are unchanged once the box contains their support. Their fourth defects also converge at this fixed scale.
+
+Apply (18) there, then take the outer-box limit superior at fixed \(R,m,p\). With \(M=p|\Pi_R|\), this gives
+\[
+\boxed{
+\limsup_{H\uparrow\mathbb Z^3}
+\mathbb P_H\!\left(B\ne\varnothing,
+ |B\cap(H\setminus A_m)|\ge\varepsilon|B|\right)
+\le e^{-M/8}+\frac{C}{\varepsilon}m\delta_R.
+}
+\tag{23}
+\]
+This ordered statement does not assume an infinite-volume law for a growing adaptive history. Its finite bound is valid for every \(p>0\), including probabilities that depend on \(R\).
+
+For the marks in (8), fix \(\lambda>0\) and use the selected radii. Equation (7) gives \(a_R\to0\), so \(M\asymp\lambda R^3/\chi_R\). The actual infrared bound \(\chi_R\le CR^2\) makes \(M\to\infty\). Consequently, whenever the deterministic query caps satisfy \(m_R\delta_R\to0\),
+\[
+\boxed{
+\lim_{j\to\infty}\limsup_{H\uparrow\mathbb Z^3}
+\mathbb P_H\!\left(B_{R_j}(\lambda)\ne\varnothing,
+ |B_{R_j}(\lambda)\cap(H\setminus A_{m_{R_j}})|
+ \ge\varepsilon|B_{R_j}(\lambda)|\right)=0.
+}
+\tag{24}
+\]
+Thus grouping marks within complete bulk-query components does not remove a fixed positive fraction of this independent mark set at the vanishing-loss horizon. The double-vacuum clearing union contains every mark, including isolated marks and marks whose later rooted query is skipped. Literal reproduction or domination of that union by the specified bulk-query procedure would require covering all those marks, which (24) excludes.
+
+This obstruction is restricted to the stated joint experiment: the independent mark seed is retained, and every bulk query has its exact fixed-source conditional law. It gives no result for arbitrary couplings with hidden or resampled marks, changes of the source distribution, or removal of a smaller subset chosen because it carries most of the covariance loss. It does not bound the spin-posterior correction discussed below.
 
 ## Ordered passage to the actual state
 
