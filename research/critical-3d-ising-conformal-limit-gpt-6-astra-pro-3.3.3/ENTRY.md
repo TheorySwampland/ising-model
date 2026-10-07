@@ -14,6 +14,8 @@
 
 ### 补充背景
 
+2026-10-07 UTC [固定源双current完整记录 FE1–FE18](work/fixed-source-current-exhaustion.md)及[137行完整非作者独审](work/review-fixed-source-current-exhaustion.md)通过：原任意固定有限偶源A、B恰两条current，显式逃逸≤C|K|t^(−2|γ_A|−2|γ_B|)/L，完整标记分量顶点／两色整数边计数以TV收敛。保留已有ADC／Unit2分量有限性信用；路径常数不能充当宏观统一估计。[固定2031定位／双hub来源核查](input/fixed-source-exhaustion/defect-2031-intake.md)确认条件占据量和竞争分区仍是实质缺口，[本批来源及极限次序](input/fixed-source-exhaustion-source-audit.md)已保存。正幅度、F与SCT仍开放。
+
 2026-10-07 UTC [原完整体mask的Binder敏感三次界 BCU1–BCU24](work/binder-sensitive-full-mask-cubic.md)及[304行完整非作者独审](work/review-binder-sensitive-full-mask-cubic.md)通过：在原χ_n/n^(4/3)严格记录尺度、N/λ_N≤α≤α₀上，Δ₃/(α³V_N)≤C(δ_N^(8/13)+N^(−1/2))。Δ₃含全部mask自适应三次特征及完整线性消去；同源插值、三维MST计数与所有Bernoulli回归碰撞均已证明。允许固定小正α，未供给实际正增益，也不覆盖任意预定子序列或完整posterior。[来源／同行PL-RC核查](input/binder-cubic-source-audit.md)与[上一批真实发布](input/publication-batch35.json)已归档。原始正幅度、F与SCT仍开放。
 
 2026-10-07 UTC [完整分量单平面接触 SH1–SH22](work/single-contact-halfspace-bound.md)及[124行完整非作者独审](work/review-single-contact-halfspace-bound.md)已完成。原始source-plus-vacuum完整分量的单接触概率≤tanh²β_c·Σ_P F_u^+F_v^−/C(u,v)，保留原端点normalizer、自由半空间与严格穷尽顺序。有限patch另留C/L逃逸项。实际边界响应的消失仍未证明。已检查的[FH有限孔洞](input/halfspace-contact/finite-hole-parity-checkpoint.md)表明二孔删图上界不能做Möbius系数提取；[来源与BN全局分支核查](input/halfspace-contact-source-audit.md)明确原始空间信息仍缺。正幅度、F和SCT仍开放。

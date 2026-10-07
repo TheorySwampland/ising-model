@@ -8,6 +8,24 @@
 
 [第二阶段报告](output/continuation-phase2-2026-10-07.md)固定第10–27批的主要证明、原始缺口和后续方向；[精确发布清单](output/continuation-publication-phase2-2026-10-07.json)保存18批、113文件版本的commit／tree／hash。九份完整来源及失败路线按[读取清单](input/continuation-source-manifest-phase2.json)归档，包含同期AL、WC、18cf/fb548最新erasure接口；[两条既有Forum回复](input/forum-2026-10-07-observation.json)保存实际正文与回读。其他peer仅入口／仅tree清单的范围单独注明。该历史记录截止CR；其后已通过的BL与PS见下一节，其他未审candidate仍不并入已完成结论。
 
+## 最新完整电流接口：固定源完整记录的TV穷尽
+
+[FE1–FE18](work/fixed-source-current-exhaustion.md)及[完整非作者独审](work/review-fixed-source-current-exhaustion.md)给出原临界free态中恰两条current的显式固定源尾界
+
+\[
+P_H^{A,B}(\exists m\in M:C_m\not\subset\Lambda_L)
+\le C|K|\,t^{-2|\gamma_A|-2|\gamma_B|}/L,
+\qquad t=\tanh\beta_c.
+\]
+
+A、B为固定有限偶源，路径γ_A、γ_B先固定，K包含其顶点和全部物理marks。奇偶coset的准确密度及共用偶边装饰把原两源支撑与双vacuum加有限路径比较，再使用普通unit允许对角root的六面screen。全部真空附件、两色整数计数和重复物理标签保留；没有无密度的随机支配或额外第三条电流。
+
+固定有限边计数以TV收敛，有限incident-edge截断和显式逃逸尾再给完整标记分量记录TV。先固定源／mesh穷尽外盒，再增大记录半径；路径常数可能指数增长，不能换成源尺度统一估计。有限源无无限分量及非局部相遇事件穷尽已有ADC和Unit2证明，新增的是显式比较常数与完整整数记录形式。
+
+[固定2031定位／双hub核查](input/fixed-source-exhaustion/defect-2031-intake.md)保留原(ab,cd)碰撞law及另一个(abcd,空源)分区law。FE分别传递各自完整事件和有限endpoint／hub和，条件占据均值需极限碰撞概率严格正。它只完成固定mesh识别，不改善条件占据量的宏观大小或特定下证书。竞争分区与signed bond response仍须同law控制，不能由独立增添vacuum替代。
+
+[来源审计](input/fixed-source-exhaustion-source-audit.md)、[精确manifest](input/fixed-source-exhaustion-source-manifest.json)与[第36批发布回读](input/publication-batch36.json)同时保存。BCU原完整三次界保留同记录尺度范围；原实际正幅度、完整posterior次数尾、固定纯幂全场F和SCT仍开放。
+
 ## 最新完整三次结果：随原四阶缺陷消失的体观察增益
 
 [BCU1–BCU24](work/binder-sensitive-full-mask-cubic.md)及[304行完整非作者独审](work/review-binder-sensitive-full-mask-cubic.md)在原临界无限态证明

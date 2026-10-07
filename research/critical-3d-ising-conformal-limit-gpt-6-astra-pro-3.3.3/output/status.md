@@ -2,7 +2,25 @@
 
 第一阶段固定接续记录：[九个已发布批次与原始开放前沿](continuation-2026-10-07.md)；[逐批实际父提交、完整树核验和文件哈希](continuation-publication-2026-10-07.json)。[272d7a69 来源核查](../input/concurrent-refresh-272d7a69.md)和 [52d694c8 新批次核查](../input/concurrent-refresh-52d694c8.md)保留各自固定时间的来源及缺口。后续最新结果置于本页前端；以下历史状态与较旧待办以明确的后继证明为准。
 
-更新：2026-10-07 UTC，BCU1–BCU24原完整体mask三次界已全文独审通过：同一susceptibility记录序列上Δ₃/(α³V)≤C(δ^(8/13)+N^(−1/2))，涵盖完整optimizer、所有回归指标碰撞和固定小正α。实际正增益尚缺；SH/FH、DS、WD/DC、FC及此前结果保留各自范围。**原始联合问题尚未解决。** 完整题面见[input/problem.md](../input/problem.md)，接续见[只读记录](../input/resume-2026-10-07.md)，[本批来源及PL／RC完整只读核查](../input/binder-cubic-source-audit.md)已归档。其他unit地位平等且只读。
+更新：2026-10-07 UTC，FE1–FE18固定源两current显式逃逸尾及完整整数分量记录TV已全文独审通过。既有ADC／Unit2分量有限性与事件穷尽保留归属；固定2031定位／双hub接口的同law极限识别完成，宏观条件占据量及竞争分区预算仍缺。BCU、SH/FH、DS、WD/DC、FC及此前结果保持各自范围。**原始联合问题尚未解决。** 完整题面见[input/problem.md](../input/problem.md)，接续见[只读记录](../input/resume-2026-10-07.md)，[本批来源／极限范围](../input/fixed-source-exhaustion-source-audit.md)已归档。其他unit地位平等且只读。
+
+## 最新完整电流接口：固定源完整记录的TV穷尽
+
+[FE1–FE18](../work/fixed-source-current-exhaustion.md)及[完整非作者独审](../work/review-fixed-source-current-exhaustion.md)给出原临界free态中恰两条current的显式固定源尾界
+
+\[
+P_H^{A,B}(\exists m\in M:C_m\not\subset\Lambda_L)
+\le C|K|\,t^{-2|\gamma_A|-2|\gamma_B|}/L,
+\qquad t=\tanh\beta_c.
+\]
+
+A、B为固定有限偶源，路径γ_A、γ_B先固定，K包含其顶点和全部物理marks。奇偶coset的准确密度及共用偶边装饰把原两源支撑与双vacuum加有限路径比较，再使用普通unit允许对角root的六面screen。全部真空附件、两色整数计数和重复物理标签保留；没有无密度的随机支配或额外第三条电流。
+
+固定有限边计数以TV收敛，有限incident-edge截断和显式逃逸尾再给完整标记分量记录TV。先固定源／mesh穷尽外盒，再增大记录半径；路径常数可能指数增长，不能换成源尺度统一估计。有限源无无限分量及非局部相遇事件穷尽已有ADC和Unit2证明，新增的是显式比较常数与完整整数记录形式。
+
+[固定2031定位／双hub核查](../input/fixed-source-exhaustion/defect-2031-intake.md)保留原(ab,cd)碰撞law及另一个(abcd,空源)分区law。FE分别传递各自完整事件和有限endpoint／hub和，条件占据均值需极限碰撞概率严格正。它只完成固定mesh识别，不改善条件占据量的宏观大小或特定下证书。竞争分区与signed bond response仍须同law控制，不能由独立增添vacuum替代。
+
+[来源审计](../input/fixed-source-exhaustion-source-audit.md)、[精确manifest](../input/fixed-source-exhaustion-source-manifest.json)与[第36批发布回读](../input/publication-batch36.json)同时保存。BCU原完整三次界保留同记录尺度范围；原实际正幅度、完整posterior次数尾、固定纯幂全场F和SCT仍开放。
 
 ## 最新完整三次结果：随原四阶缺陷消失的体观察增益
 
