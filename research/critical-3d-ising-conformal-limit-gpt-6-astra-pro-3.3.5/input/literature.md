@@ -129,6 +129,15 @@
 - 已核验 §2.1、印刷页 3–4 的 Eqs. (6)–(7)：Gaussian 四点 Wick 分解及对应 double-trace 维数。这里仅参照显式 Gaussian 模型；不使用其大自旋或 bootstrap 结论来填补格点证明。
 - [四点条件证书](../work/stress-gaussian-criterion.md) 的球谐 Wick 积分与常数由 Rodrigues 公式独立推导，无需假定相互作用理论的 OPE 完备性。Fock 能隙段只是独立解释，主证明不依赖它。
 
+## L16：平面反射形式的原始背景
+
+**Konrad Osterwalder, Robert Schrader**, *Axioms for Euclidean Green's Functions*, *Communications in Mathematical Physics* **31** (1973), 83–112。
+
+- [出版社与 DOI 记录](https://doi.org/10.1007/BF01645738) 已核验作者、1973 年 6 月、卷页和摘要；[Project Euclid 原始 PDF 地址](https://projecteuclid.org/journals/communications-in-mathematical-physics/volume-31/issue-2/Axioms-for-Euclidean-Greens-functions/cmp/1103858969.pdf) 在根节点本轮访问时要求额外安全检查，未从该入口读取全文。
+- 此条仅标注平面 OS 形式的原始背景，不以未读取的重构证明填补格点缺口。[有限格点证书](../work/lattice-os-certificate.md) 所需 site-reflection、Gram 商空间和 Cauchy–Schwarz 均直接给出证明；[平面连续证书](../work/plane-os-gaussian-criterion.md) 把相应正性明确作为输入。
+
 ## 范围结论
+
+第三批的平面与两方向证书继续使用 L14 的同一规范。其有限格点版本只依赖直接证明的共同反射正形式；不需要以完整径向或共形重构作为非高斯不等式的前提。
 
 已核验来源提供了可执行的重整化结构与明确反误用条件；没有一个来源替本单元完成固定三维 Ising 的原始目标。文献导出的工作判断见 [文献路线](../work/literature-route.md)。有限状态换元障碍的一个精确处理见 [辅助场表示](../work/auxiliary-field.md)；该处理是本单元重算的 Gaussian 恒等式，不声称其技巧本身具有文献首创性。

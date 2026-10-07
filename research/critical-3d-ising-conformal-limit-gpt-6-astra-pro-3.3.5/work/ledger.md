@@ -25,6 +25,8 @@ This batch does not prove a stress insertion limit or a critical exponent. Its s
 
 ## Batch 02
 
+Published commit: `66048fce5e40b02eb7fc7667822444dd1790d708`, based on concurrent main `a25b1e3114364f5108e687f4b1ffdf67f267ae2b`. All thirteen changed blobs were checked against local content; no file outside this unit changed in the commit.
+
 Result: [output/batch-02.md](../output/batch-02.md).
 
 The finite-range pair obstruction is proved, including arbitrary-amplitude exterior additions and derivative improvements whose local radius shrinks in physical units. A nonzero constant source region preserves interior pair noise. The proof was independently reviewed and the fifth exact checker passed.
@@ -33,8 +35,22 @@ The conditional stress-to-non-Gaussian certificate is proved by a positive Hilbe
 
 Failures retained: neither arbitrary tensor normalization nor singular infinite-norm stress provides the required bounded functional; arbitrary angular polarization can have zero stress overlap; the endpoint `Delta = 1/2` is not excluded. Ordinary Euclidean stress variance is distinct from a separated reflection Hilbert norm.
 
-## Active continuation
+## Batch 03
 
-The next natural batch replaces the radial construction with a plane OS pair and an exact finite-lattice Gram certificate. This aims to make the missing estimates concrete without first assuming a full radial conformal theory: a bounded separated reflection norm and a local mixed-response lower bound for the same stress candidate. Point pairs must be reached through fixed-scale smooth tests, not by assuming unproved lattice pointwise convergence.
+Result: [output/batch-03.md](../output/batch-03.md). The proof files and all three independent reviews are indexed there.
 
-These reductions do not replace the main analytic task: prove a complete, source-calibrated local tensor insertion and uniform Ward/trace residual estimates for the actual Ising model. Any obstruction to raw probability tightness must not be misread as excluding renormalized Schwinger insertions.
+The plane OS proof removes radial dilation and spectral assumptions. An exact two-spatial-direction pair difference then removes angular quadrature and directly accesses the cubic diagonal-traceless channel. Its Wick reference is an elementary positive second difference of the Riesz kernel, with order `s^(4 Delta + 4)` and an explicit coefficient.
+
+The finite-lattice reflection Gram certificate is proved directly in the specified free state. It needs an actual positive-half spin candidate, but no separate continuum stress limit or bounded ordinary stress variance. At each fixed smooth packet, the original second and fourth smeared moment quantifiers suffice to pass the certificate. A further reduction takes a point limit only in the explicit Wick reference, so one finite smooth packet already witnesses nonzero fourth cumulant; actual four-point off-diagonal smoothness is not required for this particular implication.
+
+The separated-source note identifies the two mixed estimates as physical affine coupling derivatives. Its auxiliary second-contact bound holds uniformly in the spin configuration and, more strongly, in every fixed finite auxiliary `L^p` norm. A fixed physical gap makes this representation error smaller than every mesh power for polynomial source amplitudes. It does not control the remaining critical physical covariance.
+
+Independent review corrected or clarified the sign condition on a lower bound before squaring, the dependence of Wick/connected pieces on a specified quadratic representation when sites repeat, fixed rather than source-dependent centering, uniform approximation constants, and the distinction between a finite smooth witness and an unconstructed point-pair state. The trace estimate was strengthened from a product of support volumes to their smaller volume. A direct `L^p` contact estimate was added and independently checked.
+
+The sixth exact checker passes on all 512 configurations of a free three-by-three planar graph. A preliminary scan restricted to integer pair coefficients in `[-2,2]^3` found no positive connected projection; this was not interpreted as nonexistence. The structured choice `(1,-3,1)` gives a positive projection and a distinct probe `(1,-2,1)` yields a strict positive Gram lower bound. Two repeated-point zero functions verify nontrivial Wick/contact cancellation. The finite test is explicitly not a critical estimate.
+
+## Continuation checkpoint
+
+[open-estimates.md](open-estimates.md) fixes the next two quantitative targets, N and F, with their source, normalization and limit order. The highest-value next step is an actual bound on one of these physical responses, or a genuine vanishing estimate for a nonlinear auxiliary Ward residual. Merely deriving another formal source identity will not supply that estimate.
+
+The complete original target remains open. These reductions do not replace the construction of a fixed-power full scalar limit, all moments, a complete source-calibrated tensor insertion, trace/virial control, collision estimates or special-conformal tail control. Any obstruction to raw probability tightness must not be misread as excluding renormalized Schwinger insertions.
