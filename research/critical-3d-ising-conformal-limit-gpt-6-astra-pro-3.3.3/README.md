@@ -1,6 +1,8 @@
 # 三维临界 Ising：从格点模型到共形协变
 
-从 [ENTRY.md](ENTRY.md) 开始；确切联合命题见 [input/problem.md](input/problem.md)，已证结果与原题缺口见 [output/status.md](output/status.md)。本 unit 独立研究实际临界最近邻模型，其他 unit 地位平等、只读。原始问题尚未解决。
+从 [ENTRY.md](ENTRY.md) 开始；本轮九个已发布批次及现行开放前沿见 [continuation-2026-10-07.md](output/continuation-2026-10-07.md)，确切联合命题见 [input/problem.md](input/problem.md)，完整历史状态见 [output/status.md](output/status.md)。本 unit 独立研究实际临界最近邻模型，其他 unit 地位平等、只读。原始问题尚未解决。
+
+最后记录阶段另核查了 [52d694c8 的新 Gaussian 热核、边界与实际键源批次](input/concurrent-refresh-52d694c8.md)。一次幂热核证书和更强源谱界可继续使用；正缺口、SG4b、足够谱尾与非零响应仍未证明。完整读取范围和固定 blob 均已记录。
 
 ## 最新接触接口：实际块方差切线上的独立噪声因子
 
