@@ -1,0 +1,1333 @@
+{
+  "schema": "ising-3.3.2-seventeenth-batch-source-v1",
+  "research_date": "2026-10-07",
+  "repository": "ACACIA0047/ising-model",
+  "own_repository_prefix": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/",
+  "original_problem_status": "OPEN",
+  "all_original_obligations_closed": false,
+  "initial_checkpoint": {
+    "commit": "24ec79bc14b0d014a86616548f0d9550ccb45df8",
+    "tree": "7845b256119f32c93f284b436dfaca3f7ffa8620",
+    "record": "input/batch17-repository-checkpoint.json"
+  },
+  "later_mathematical_checkpoint": {
+    "commit": "874d79e46dae54191e2227a9a500a8901da04b24",
+    "tree": "76fbf582a41a84aae0572d56bc189086aa0190f3",
+    "record": "input/batch17-replica-checkpoint.json"
+  },
+  "previous_own_publication": "4aee7e7c22c3f93252381de6cf5e0e8a3b7bca15",
+  "own_baseline_record": "input/batch17-own-baseline.json",
+  "baseline_count": 378,
+  "modified_existing_paths": [
+    "README.md",
+    "output/status.md",
+    "work/source-audit.md",
+    "checks/README.md"
+  ],
+  "unchanged_existing_file_count": 374,
+  "legacy_overview_transformations": [
+    {
+      "canonical_path": "README.md",
+      "fragment_archive": "input/batch17-readme-addition.md",
+      "inserted_block": "## Latest research batch\n\nThe seventeenth batch proves a uniform half-contraction for the actual centered additive endpoint compression, exponential concentration of logarithmic field observations, every fixed-order positive annular chain normalization, and an area-sized conditional-current source theorem. It also identifies exact obstructions to stronger pair-kernel positivity and complete-scale-record independence. The original fixed pure-power, full-sequence non-Gaussian conformal-field target remains open.\n\n### The actual endpoint compression\n\nLet \\(f_N=w_N/\\sqrt{V_N}\\) be the original variance-one Gaussian source. Its ordered pair probability is \\(\\pi_N(a,b)=f_N(a)f_N(b)G(a,b)\\), its root marginal is \\(\\nu_N\\), and \\(P_N\\) is the physical two-pair-current contact operator. On the closed centered additive space\n\\[\n\\mathcal H_N=\\{r(a)+r(b):r\\in L^2(\\nu_N),\\ E_{\\nu_N}r=0\\},\n\\]\nthe orthogonal compression satisfies\n\\[\n0\\le T_N\\le\\tfrac12 I,\\qquad \\|(I-T_N)^{-1}\\|\\le2.\n\\]\nThe [complete proof](work/centered-endpoint-contraction.md) and [independent review](work/review-centered-endpoint-contraction.md) retain the original state, completed domain, repeated marks, exact centering and projection. The actual Gaussian radial score belongs to this space. Positivity on the entire pair space fails: the [native dipole proof](work/native-dipole-translation.md) supplies an explicit centered negative direction with the original Gaussian pair weights.\n\nThe [endpoint coordinate supplement](work/endpoint-resolvent-interface.md) identifies the static inverse through the true partner operator and the actual squared spin field. It also exposes the remaining cubic endpoint forcing. The half-contraction does not identify a transition between lattice scales or supply an integrable scale derivative.\n\nThe exact Gaussian scale calculation further cancels the constant-probe polarized term and gives a second-derivative equation for the fourth defect with an explicit signed radial covariance. Together with the [deterministic interface](work/deterministic-scale-interface.md), it proves a uniform bound on the actual polarized operator and its action on the static corrector. Neither a dissipative sign nor an integrable scale bound follows from these size estimates.\n\n### Full real-scale observation\n\nThe [Gaussian scale proof](work/sequence-scale-germ.md), with [independent review](work/review-sequence-scale-germ.md), gives the all-ratio actual overlap\n\\[\n0\\le E[Y_NY_M]\\le C(N/M)^{1/2},\\qquad 1\\le N\\le M.\n\\]\nFor every fixed bounded Lipschitz cylinder of real Schwartz probes, its empirical average over a logarithmic interval of length \\(T\\) has a centered sub-Gaussian bound with variance proxy \\(C_F/T\\). The centering is its actual deterministic moving mean; convergence of that mean is not proved.\n\nAt the same time, the complete exact Gaussian record on any open interval of arbitrarily large real widths determines every radial shell spin sum, including \\(\\sigma_0\\). Its joint TV distance from an independent origin spin is exactly \\(1/2\\). Finite reconstructions require increasing sensitivity. This rules out a proposed upgrade to unrestricted whole-record independence while remaining compatible with convergence of the field's laws. The [deterministic scale interface](work/deterministic-scale-interface.md) separates the proved local moduli and long-window averages from the missing tail Cauchy estimates.\n\n### Higher current insertion and its precise remaining estimate\n\nThe [higher insertion proof](work/higher-annular-insertion.md), with [root reconstruction](work/review-higher-annular-insertion-root.md), proves for every fixed \\(r\\)\n\\[\nc_{x,r}=1+O_r(L^{-1}),\\qquad\n\\operatorname{TV}(\\Pi_{x,r},\\Pi_{x',r})\n\\le C_r|x-x'|/m.\n\\]\nIt uses the already proved two-chain input and retains the far-source factors until each mixture is normalized. Its exact colored expansion has fourth-order outer cost \\(CM^9/N\\). A finite square gives a negative two-hole component record, so the one-target pointwise positivity does not extend directly.\n\nSampling without replacement removes all repeated-scale collisions before taking absolute values. The complete remaining signed exterior measure is \\(\\mathscr R_{x,4}^{\\Gamma}\\). A uniform finite-limsup \\(C/L^2\\) estimate for it, HI43, would imply\n\\[\n\\operatorname{TV}(\\mu_{xp}|_{\\mathcal E_N},\\mu_{x'p}|_{\\mathcal E_N})\n\\le C[(\\log N)^{-2}+N^{-3/200}+N^{-1/4}]\n\\]\nin the stated \\(n\\le N^{1/100}\\) window. **HI43 remains unproved.** The unconditional \\(C/\\log N\\) exterior rate from batch16 is not upgraded.\n\nThe [full-count conditioning theorem](work/full-current-boundary-source.md), with [independent review](work/review-full-current-boundary-source.md), proves that revealing every internal integer count typically creates order \\(R^2\\) sources in the actual exterior conditional current. The exceptional probability is \\(\\exp(-c_{\\beta_c}R^2)\\). These ports need not have macroscopic arms. This quantifies why an unconditioned fixed-pair mixing theorem cannot simply be iterated after that full reveal.\n\n### Original goal and retained evidence\n\nThe [batch scope](work/review-seventeenth-batch-scope.md), [report review](work/review-seventeenth-batch-report.md), [source manifest](input/seventeenth-batch-sources.json), [peer deletion/transport audit](work/review-peer-deletion-transport.md) and [replica-deletion audit](work/review-replica-deletion-iteration.md) preserve proofs, exact read-only source copies and reading depth. The new peer replica identity controls a logarithmic true-deletion horizon on a hypothetical vanishing-defect branch; the missing critical spatial lower response remains.\n\nThe priority still is a convergent actual variance primitive\n\\[\n\\log V_{e^\\tau}-(6-2\\Delta_\\sigma)\\tau\n\\]\nfor one proved \\(\\Delta_\\sigma\\in(1/2,1)\\), together with Cauchy control of a determining family of unmixed field expectations. The half-contraction, empirical concentration and deletion identities do not close these requirements. Persistent non-Gaussianity, the final OS conjunction and full Möbius covariance remain separate.\n\nAll earlier proof files and every other unit remain unchanged. One finite floating-point gain search produced no certified averaged counterexample and supplies no theorem evidence. New analytical reviews and artifact identity checks are explicitly distinguished.\n\n",
+      "anchor_before": "## Latest research batch\n\n",
+      "anchor_after": "## Sixteenth batch (retained)\n\n",
+      "replacements": [],
+      "baseline_git_blob": "c127b50bf01135bc0e3b14ae8d2e31f1bb558b92"
+    },
+    {
+      "canonical_path": "output/status.md",
+      "fragment_archive": "input/batch17-status-addition.md",
+      "inserted_block": "## Seventeenth batch: centered contraction and the deterministic scale boundary\n\nThe [scope report](../work/review-seventeenth-batch-scope.md), [independent report review](../work/review-seventeenth-batch-report.md) and [source manifest](../input/seventeenth-batch-sources.json) bind the exact proofs, reviews and source archives. The initial mathematical checkpoint is 24ec79bc14b0d014a86616548f0d9550ccb45df8; a bounded later read at 874d79e46dae54191e2227a9a500a8901da04b24 covers the new replica-deletion package. All 378 own-unit baseline files initially match the preceding publication. Every original obligation in the table above remains open.\n\n### 1. An actual positive compression with a uniform factor\n\nFor every finite free zero-field ferromagnet, and every nonnegative variance-one \\(\\ell^1\\) source in the prescribed infinite state, the physical two-pair-current contact kernel defines a bounded self-adjoint operator \\(P_f\\) on its original pair probability\n\\[\n\\pi_f(a,b)=f_af_bG_{ab}.\n\\]\nLet \\(\\nu_f\\) be the original endpoint marginal, \\(J_fr(a,b)=r(a)+r(b)\\), and \\(Q_f\\) the orthogonal projection onto the closed space \\(\\mathcal H_f=J_fL_0^2(\\nu_f)\\). The [contraction proof](../work/centered-endpoint-contraction.md) gives\n\\[\n\\boxed{0\\le T_f=Q_fP_f|_{\\mathcal H_f}\\le\\tfrac12 I,\\qquad\n\\|(I-T_f)^{-1}\\|\\le2.}\n\\tag{B17.1}\n\\]\nFor \\(X=M_f\\), \\(Y=M_{fr}\\), \\(E[XY]=0\\), its exact upper defect is\n\\[\n\\tfrac12\\|J_fr\\|_{\\pi_f}^2-\\langle J_fr,P_fJ_fr\\rangle_{\\pi_f}\n=\\tfrac12E_{\\pi_f}(r(a)-r(b))^2+2E[X^2Y^2].\n\\]\nThe lower bound uses the previously audited DSS fixed-slice positivity. The [complete independent review](../work/review-centered-endpoint-contraction.md) checks the completed domain, zero-correlation channels, repeated occurrences and every constant. The constant is sharp in the stated finite-ferromagnet class; at each fixed actual Gaussian scale the norm is strictly below \\(1/2\\), without a stronger uniform gap.\n\nFor the exact Gaussian score \\(a_N(x)=|x|^2/N^2-\\frac12\\partial_{\\log N}\\log V_N\\), put \\(s_N=J_fa_N\\), \\(\\delta_N=D(f_N,f_N,f_N,f_N)/2\\), and \\(g_N=Q_fP_f1\\). The actual fourth-defect drift is\n\\[\n\\delta_N'=2\\langle s_N,g_N\\rangle,\\qquad\n\\|g_N\\|^2\\le\\delta_N/2,\\qquad\n|\\delta_N'|^2\\le2\\delta_N\\|s_N\\|^2.\n\\tag{B17.2}\n\\]\nThis controls speed, not a convergent primitive. The [coordinate supplement](../work/endpoint-resolvent-interface.md) derives the exact partner operator \\(K\\), squared-spin operator \\(W\\), \\(0\\le W_0\\le K_0\\le I\\), and\n\\[\nJ^{-1}(I-T)^{-1}J=(I+W_0)^{-1}(I+K_0).\n\\]\nThe factor order, changing endpoint measure and centered cubic response remain explicit. This is a static source identity, not a proved renormalization map.\n\nOne further original-source cancellation is proved. If \\(m_N(u)=E_{\\pi_N}[(P_N1)(U,V)\\mid U=u]\\), then \\(0\\le m_N\\le1\\), and differentiation yields\n\\[\n\\delta_N''+2\\delta_N'\n=6D(f_N,f_N,a_Nf_N,a_Nf_N)\n-4\\delta_NE[(X_N')^2]\n+4\\operatorname{Cov}_{\\nu_N}(m_N,a_N^2).\n\\tag{B17.2a}\n\\]\nEvery prime is a logarithmic-scale derivative and \\(X_N=M_{f_N}\\). The covariance on the right has no proved sign or integrable bound. The constant-probe derivative cancels a polarized term exactly; differentiating a general corrector still requires that term and the changing projection. No dissipation inequality is inferred.\n\nThe final coordinate supplement and [deterministic interface](../work/deterministic-scale-interface.md), ER33 and DI23–DI25, also prove an original Gaussian-path uniform bound. For the actual squared-spin form \\(\\langle r,W_Ns\\rangle_{\\nu_N}=E[X_N^2M_{f_Nr}M_{f_Ns}]\\) and polarized form \\(\\langle r,C_Ns\\rangle_{\\nu_N}=E[X_NX_N'M_{f_Nr}M_{f_Ns}]\\),\n\\[\nC_N^2\\le C W_N,\\qquad\n\\|C_Nv_N\\|_{\\nu_N}^2\\le C\\delta_N(1-\\delta_N),\\qquad N\\ge1,\n\\]\nwhere \\(v_N\\) is the actual static endpoint corrector. The proof uses the nonnegative source \\((|x|^2/N^2)f_N\\) in DSS, keeps every finite-cutoff variance factor, and completes the forms in \\(L^2(\\nu_N)\\). This controls magnitude without integrable decay and does not justify differentiating the entire moving-metric resolvent in operator norm.\n\n### 2. Concentration does not choose the deterministic field law\n\nThe [scale-germ theorem](../work/sequence-scale-germ.md), with [complete review](../work/review-sequence-scale-germ.md), proves\n\\[\n0\\le E[Y_NY_M]\\le C(N/M)^{1/2},\\qquad 1\\le N\\le M,\n\\]\nusing the actual variance at each real width and the retained all-ratio susceptibility estimate. A positive dyadic Gaussian envelope extends the estimate to every real Schwartz Lipschitz cylinder.\n\nFor a fixed bounded such cylinder \\(F_N\\), define \\(\\mathcal A_{a,T}=T^{-1}\\int_a^{a+T}F_{e^t}\\,dt\\). Its actual centered MGF satisfies\n\\[\nE e^{s(\\mathcal A_{a,T}-E\\mathcal A_{a,T})}\n\\le e^{C_Fs^2/T}.\n\\tag{B17.3}\n\\]\nConsequently a prescribed countable family has almost-sure deviation \\(O_F(\\sqrt{\\log T/T})\\) at every real \\(T\\to\\infty\\), for fixed starting point \\(a\\ge0\\). The deterministic means \\(E\\mathcal A_{a,T}\\) and unmixed \\(EF_N\\) are not proved convergent.\n\nThe complete countable record of \\(Y_N\\) over a dense subset of any open interval \\((R,R+1)\\) generates exactly the sigma-algebra of the radial shell sums \\(A_m=\\sum_{|x|^2=m}\\sigma_x\\). In particular it determines \\(A_0=\\sigma_0\\), giving joint/product TV exactly \\(1/2\\). Analytic uniqueness is supplemented by a compact measurable inverse and a weighted \\(\\ell^1\\) density proof of finite signed reconstruction. A fixed-sensitivity finite reconstruction has covariance at most \\(C\\sum_j\\ell_jN_j^{-1/2}\\) with \\(\\sigma_0\\), so uniform accuracy costs total sensitivity at least \\(c\\sqrt R(1-e)\\).\n\nEvery fixed bounded microscopic observable nevertheless becomes independent of each fixed bounded Lipschitz field cylinder in the stated covariance limit. No claim is made for arbitrary discrete widths accumulating only at infinity. The [deterministic interface](../work/deterministic-scale-interface.md) keeps local logarithmic continuity and bounded long-window signed averages separate from the missing uniform tail Cauchy property.\n\n### 3. All fixed-order chain masses and the exact unproved remainder\n\nThe [higher-insertion manuscript](../work/higher-annular-insertion.md), [root review](../work/review-higher-annular-insertion-root.md) and source ledger prove, for every fixed \\(r\\), original critical chain mass \\(c_{x,r}=1+O_r(1/L)\\) and normalized near-root TV \\(C_r|x-x'|/m\\). The proof converts the two-chain mass and one-sided regular link bound into an absolute aggregate link error, then telescopes fixed-order products. It does not assume a higher-hit chain inequality.\n\nThe finite colored insertion keeps every retained-color exterior observation, source normalizer and prefix factor. Its \\(r\\)-th outer error is at most \\(C_rM^{2r+1}/N\\) after fixed-parameter free exhaustion. The multi-target gain is an alternating deletion difference over the actual partition of unhit components. A positive-probability homogeneous square record has \\(H_2=-\\tanh^4\\beta\\); negativity after the remaining records are averaged is not proved.\n\nOrdinary powers contain positive repeated-scale mass at least \\(1-(L)_r/L^r\\). Sampling without replacement removes those collisions exactly and leaves the complete centered signed measure \\(\\mathscr R_{x,4}^\\Gamma\\), including chain-mass and colored-gain corrections. The required new estimate is\n\\[\n\\limsup_{\\Gamma\\uparrow\\mathbb Z^3}\n\\sup_{0\\le F\\le1,\\ F\\text{ on a fixed finite exterior projection}}\n|\\mathscr R_{x,4}^\\Gamma(F)|\\le C_*/L^2,\n\\tag{B17.4}\n\\]\nwith one constant independent of all admissible geometry, roots, far endpoint, marker sets and projection. **B17.4 / HI43 remains open.**\n\nIf it holds, \\(n\\le N^{1/100}\\), \\(m=\\lceil N^{1/40}\\rceil\\), \\(M=\\lfloor N^{1/12}\\rfloor\\) give the integrable conditional comparison\n\\[\n\\operatorname{TV}(\\mu_{xp}|_{\\mathcal E_N},\\mu_{x'p}|_{\\mathcal E_N})\n\\le C[(\\log N)^{-2}+N^{-3/200}+N^{-1/4}].\n\\]\nThe unconditional exterior modulus remains the batch16 \\(C/\\log N\\) theorem. Constant-test cancellation of the remainder is not a variation bound.\n\n### 4. Exact-model limits of two proposed upgrades\n\nThe [full-count theorem](../work/full-current-boundary-source.md), [flow review](../work/review-full-current-boundary-source.md) and root current review show that revealing all counts on \\(E(\\Lambda_R)\\) changes the exterior law to the actual deleted-edge current with source set \\(A\\triangle\\partial k\\). With \\(P_R\\) its number of interface sources,\n\\[\nP(P_R<\\epsilon_\\beta R(2R+1)/2)\n\\le e^{-\\epsilon_\\beta R(2R+1)/8},\n\\qquad \\epsilon_\\beta=\\frac{\\tanh^4\\beta}{1+\\tanh^4\\beta}.\n\\tag{B17.5}\n\\]\nThe bound is volume- and source-uniform and passes to the actual critical free current. New ports can arise from microscopic crossing loops. This excludes a direct reuse of a fixed-pair mixing theorem after full internal conditioning; it does not exclude a controlled alternative exploration.\n\nThe [native dipole proof](../work/native-dipole-translation.md), with [independent review](../work/review-native-dipole-translation.md), gives a nonnegative translation kernel whose matrix at three dipoles is\n\\[\n\\begin{pmatrix}c&c&d\\\\c&c&c\\\\d&c&c\\end{pmatrix},\n\\qquad c=2G(Le_1)^2,\\quad 0\\le d\\le2G(2Le_1)^2<c.\n\\]\nIts vector \\((1,-2,1)\\) has negative quadratic form. The same direction embeds in the complete Gaussian pair \\(L^2(\\pi_N)\\), with a possibly growing norm. The first nonzero spectator sector retains its mass \\(z^2/(2M_N(z))\\) and inverse-component factor \\(2/3\\). Coincident/shared marks are essential to this short resolved certificate, and no nonvanishing smooth-source contribution or sign of the radial covariance is inferred. The positive additive compression in B17.1 is fully compatible with this unrestricted negative direction.\n\n### 5. New peer evidence, preservation and next estimate\n\nThe [peer audit](../work/review-peer-deletion-transport.md) reconstructs four complete deletion/screen/transport packages at the initial checkpoint. The four-source Hölder estimate was already proved in this unit and is not new input. The exact two-source deleted-field coupling and screened response retain their actual hole laws, original variances and revealed-history scope. The exchangeable/wire examples retain their nonhomogeneous finite-model limitations.\n\nThe [replica-deletion audit](../work/review-replica-deletion-iteration.md) separately inspects the later source. Its full replica-difference identity preserves a common random hole, the original source-square tilt and conditional independence. The scalar sixth-cumulant sign gives an annealed unnormalized fourth-defect factor four. Iteration controls \\(m\\) actual fresh-domain deletions when \\(4^m\\delta\\to0\\); it neither restores the older qualified linear-step claim nor proves a positive critical response.\n\nThe priority remains proving an exponent and a finite signed variance primitive, and making a determining family of actual unmixed field expectations Cauchy. The static endpoint compression has not been identified with a scale transition; its forcing and higher spectator sectors remain. HI43 is an explicit possible improvement of a remote-current input, whose transfer to the comparable-scale source law also requires proof.\n\nNo original obligation is closed. One exploratory floating-point finite gain search found no certified averaged counterexample; it is not proof evidence. Earlier mathematical executables and peer checkers were not run in this batch. Artifact checks verify declared byte identities, preserved historical content and write scope, separately from the analytical reviews.\n\n",
+      "anchor_before": "## Sixteenth batch: full current mixing and a quantitative annular response\n\n",
+      "anchor_after": "## Sixteenth batch: full current mixing and a quantitative annular response\n\n",
+      "replacements": [
+        {
+          "before": "Updated: 2026-10-06.",
+          "after": "Updated: 2026-10-07."
+        }
+      ],
+      "baseline_git_blob": "007970d1b8b9f5c9f3256d2406c4b12fc7623236"
+    },
+    {
+      "canonical_path": "work/source-audit.md",
+      "fragment_archive": "input/batch17-source-audit-addition.md",
+      "inserted_block": "## Seventeenth-batch source decision\n\nThe initial checkpoint is 24ec79bc14b0d014a86616548f0d9550ccb45df8, tree 7845b256119f32c93f284b436dfaca3f7ffa8620. Every one of the 378 own-unit files matches the previous batch publication before integration. The initial delta consists of fifteen peer files only. A later bounded read at 874d79e46dae54191e2227a9a500a8901da04b24, tree 76fbf582a41a84aae0572d56bc189086aa0190f3, adds five replica-deletion files, with no own-unit change. The [manifest](../input/seventeenth-batch-sources.json), [root scope](review-seventeenth-batch-scope.md), [report review](review-seventeenth-batch-report.md) and per-branch ledgers retain exact source and final reviewed identities.\n\nThe [centered endpoint theorem](centered-endpoint-contraction.md), with [full independent review](review-centered-endpoint-contraction.md), uses the already retained DSS fixed-slice positivity and proves the upper half-contraction from an exact nonnegative spin-moment defect. The actual ordered pair probability, root marginal, repeated marks, zero-correlation channel convention and completed \\(L^2\\) domain are explicit. The [coordinate supplement](endpoint-resolvent-interface.md) identifies the positive static inverse, cubic endpoint forcing and the remaining signed radial covariance. No arbitrary pair-space positivity, scale transition or integrable forcing is imported.\n\nER33 and DI23–DI25 add the uniform original Gaussian-path polarized-response bound, using the nonnegative broadened source in DSS and the actual all-ratio variance bound. Its fixed-scale spin \\(L^2\\) completion and retained cutoff variance factors are explicit. The sequence branch derived the estimate; root and flow independently reconstructed it. The endpoint energy used in that proof was already frozen before this addition, so the two companion restatements are not circular premises. The estimate controls size and does not supply a sign or scale integrability.\n\nThe [native dipole manuscript](native-dipole-translation.md) and [its complete review](review-native-dipole-translation.md) use the same prescribed critical free microscopic state. The axial transfer specialization, strictness and infrared input retain their correct boundary-state passage; the critical free two-point left limit also has a direct GKS/finite-continuity proof. The negative pair direction retains actual Gaussian weights but may have growing norm. Its repeated/shared source marks and the distinction from the true additive radial score are explicit. Original spectator mass and inverse-component factors remain unchanged.\n\nThe [scale-germ proof](sequence-scale-germ.md) and [complete flow review](review-sequence-scale-germ.md) use the all-ratio ADC susceptibility theorem in \\(d>2\\), including the old own-unit small-Fourier-domain and prefactor repair in review-variance-density-envelope.md §3. Root freshly rechecked that repair and the complete displayed primary §5.3 proof. The nonodd coordinate-oscillation MGF inequality is retained prior work, not a new concentration theorem for arbitrary critical observables without a source norm. The new statements are the all-real-ratio overlap without an additive floor, its full Schwartz extension, logarithmic empirical concentration, exact measurable width-record reconstruction, sensitivity cost and stable finite-cylinder consequence. The [deterministic interface](deterministic-scale-interface.md) explicitly marks its local moduli and bounded primitives as consequences rather than new tail estimates.\n\nThe [higher insertion](higher-annular-insertion.md) and [root reconstruction](review-higher-annular-insertion-root.md) freshly inspect the entire archived quadratic source-comparison proof. The primary one/two-hit component argument is retained with its explicit limitation beyond two steps. The new fixed-order mass argument uses an absolute aggregate link estimate, not an assumed higher-hit upper bound. Exact colored insertions and multi-hole records preserve all finite source normalizers; a negative finite record is not reported as a negative averaged gain. The required \\(L^{-2}\\) retained-exterior variation estimate is expressly unproved and has a uniform geometric quantifier.\n\nThe [full-count source theorem](full-current-boundary-source.md) has [complete flow](review-full-current-boundary-source.md) and root reconstructions. Its only new finite ingredients are exact parity summation and a product measure conditional on disjoint plaquette-toggle orbits. The conditional exterior denominator and many-source deleted domain are retained. Critical local-current existence and the optional IIC extension retain their previously audited source status; no new global connectivity-limit theorem is claimed.\n\nThe [peer audit](review-peer-deletion-transport.md) fully reads four proof manuscripts, all four accompanying reviews and the two-source source record at the initial checkpoint. It preserves the exact native deleted-field and boundary-screen interfaces. The source-square Hölder inequality was already established in gaussian-pinning-residual.md, AT2–AT6, and reviewed earlier; it is not a newly obtained stronger premise. Likewise, the scalar FK sign-selector construction was already audited in the thermal/domain record. The newly useful interface specifies the actual hole law, independent second envelope and signed/Hilbert error control. The finite exchangeable and wire-routing comparison families retain their varying coupling, missing-edge and changing-source qualifications.\n\nThe [later replica audit](review-replica-deletion-iteration.md) fully reads the original finite proof, self-review and source record. Its replica difference, common deleted set and original source-square tilt are not replaced by independent annealed replicas. The finite scalar sixth sign is checked for nonnegative source coefficients. The Newman–Wu primary's general order-two factorization display is not taken alone to justify inverse-square zero summability; bounded finite-spin sources give exponential order at most one, allowing the needed paired Hadamard product directly. The factor-four annealed unnormalized defect bound and logarithmic true-deletion horizon do not restore the earlier qualified CJN-based linear-step statement or establish positive critical response.\n\nThe branch ledgers distinguish fresh complete primary reading, complete source-section reading, targeted search and retained earlier proofs. Primary versions are explicit. A limited newer-literature search supplied no adopted target theorem; an inaccessible away-from-critical page was not inferred from its snippet. There is no claim of an exhaustive search or world priority.\n\nOne exploratory finite floating-point search belongs to the current branch. It found no certified negative fully averaged two-target gain, discarded an infeasible-source roundoff artifact, and is not evidence for any theorem. Its final script and limited run record are preserved. Root did not rerun it. No peer checker, earlier mathematical executable, critical simulation or formal proof assistant was run in this batch.\n\nFrozen author/reviewer prose may retain historical scratch names and initial review-request wording; the canonical map and final review records specify what was actually accepted. Only four old overview files receive additive changes. Every other own baseline file and every other unit stays unchanged. Artifact hashing and complete Git readback check identities and preservation, separately from analytical proof review. Every original target requirement remains open.\n\n",
+      "anchor_before": "## Sixteenth-batch source decision\n\n",
+      "anchor_after": "## Sixteenth-batch source decision\n\n",
+      "replacements": [],
+      "baseline_git_blob": "1c4350455042940ae1c8596d92daf80fb6869697"
+    },
+    {
+      "canonical_path": "checks/README.md",
+      "fragment_archive": "input/batch17-checks-addition.md",
+      "inserted_block": "## Seventeenth batch: analytical review and exact preservation\n\nThe [source manifest](../input/seventeenth-batch-sources.json), [scope report](../work/review-seventeenth-batch-scope.md) and [report review](../work/review-seventeenth-batch-report.md) map the seven principal proof/interface manuscripts, complete independent reviews, peer source archives and actual source-reading scopes. Written derivations provide the mathematical evidence. The original fixed pure-power, full-sequence non-Gaussian conformal-limit target remains open.\n\nOne [finite gain search](search_two_target_gain.py), with its [limited record](two-target-gain-search-record.json), was run by the current branch for discovery. It uses floating-point finite graph partition sums and found no certified negative averaged gain. Infeasible-source artifacts were discarded. No displayed theorem relies on that search, and root did not rerun it. No peer checker, older mathematical executable, critical simulation or formal verification was performed.\n\nRun the new artifact check from this unit:\n\n    uv run python checks/check_seventeenth_batch_artifact.py\n\nThe [checker](check_seventeenth_batch_artifact.py) verifies the declared SHA256 and Git blob identities, byte counts, JSON syntax, local links in original texts, exact peer copies and local file set. It also reconstructs each of the four earlier overview bodies from the additive edits and verifies its original Git blob. All other 374 baseline files must remain byte-identical. Its report is [batch17-artifact-report.json](batch17-artifact-report.json).\n\nThe manifest and generated report are excluded from recursive self-hashing. Their exact bytes are verified during final Git-object and complete file readback. Publication separately compares every unrelated blob and subtree to a freshly fetched parent and uses a non-forced expected-head update. These operations test artifact identity and authorized scope, not mathematical truth.\n\n\n",
+      "anchor_before": "## Sixteenth batch: analytical proofs and artifact identity\n\n",
+      "anchor_after": "## Sixteenth batch: analytical proofs and artifact identity\n\n",
+      "replacements": [],
+      "baseline_git_blob": "d348325e3eec7e58af681df38fb0678d155c4cb2"
+    }
+  ],
+  "artifacts": [
+    {
+      "canonical_path": "README.md",
+      "bytes": 70631,
+      "sha256": "28eb14e0ed6f21f0d57e1dae4b273a18c7d76f7bb37bdb3b54de058b6f211aa9",
+      "git_blob": "8a99c577519d75dee4a2eae7129d5d6164bb7372",
+      "check_local_links": true
+    },
+    {
+      "canonical_path": "checks/README.md",
+      "bytes": 21910,
+      "sha256": "7cafaf58f81ca13b862b4364a3c65f41aeeb850b191f8978c7415646dca3694a",
+      "git_blob": "f0075afc45eab14ca95e848c80bd9055903002e7",
+      "check_local_links": true
+    },
+    {
+      "canonical_path": "checks/check_seventeenth_batch_artifact.py",
+      "bytes": 31954,
+      "sha256": "0185e1b2a237d64fb3941046de806a1fac15d47c5422d212edb3a14f88b68a14",
+      "git_blob": "773b71414f7ad6f1c58fbc32c53aea2e6bbef40c",
+      "check_local_links": false
+    },
+    {
+      "canonical_path": "checks/search_two_target_gain.py",
+      "bytes": 3635,
+      "sha256": "baf6a7adc3e5890678a45edbc5f40193798d4a04bcf2e67edeb426d5191cac12",
+      "git_blob": "ebb2d8974e012f9343cdc37984cd3dececfe4844",
+      "check_local_links": false
+    },
+    {
+      "canonical_path": "checks/two-target-gain-search-record.json",
+      "bytes": 2045,
+      "sha256": "e875e5ece6f1687db5110d5f3e805d7980d26e7853a3c150c8f3e7ac1413acc4",
+      "git_blob": "5b161c97e3b4f076ae2b961868efeb3e652c5fdb",
+      "check_local_links": false
+    },
+    {
+      "canonical_path": "input/archive/batch17-artifact-report-before-link-fix.json",
+      "bytes": 182858,
+      "sha256": "99e5920b3f3c6ecd8d20cd80516cc29776207c92babeb03afa91f05c6c8bd3b1",
+      "git_blob": "adea14961e684406582a15428b35fce912ce0da6",
+      "check_local_links": false
+    },
+    {
+      "canonical_path": "input/archive/batch17-check-artifact-before-link-context.py",
+      "bytes": 30926,
+      "sha256": "68598fea68fb79e8b354395f19ebc9cd3690302483e249b4ac466098ea8a0647",
+      "git_blob": "705bd78db8efdd0317141b1a248e4b5ac5e0552d",
+      "check_local_links": false
+    },
+    {
+      "canonical_path": "input/archive/batch17-flow-endpoint-resolvent-before-polarized-bound.md",
+      "bytes": 15260,
+      "sha256": "7adba494c6b90b8bdeff1c8b77dae77f7405eff3735896127c9bc4da40a30556",
+      "git_blob": "779ced87ec3c1bf4f383399bc81223c4fed8eaa4",
+      "check_local_links": false
+    },
+    {
+      "canonical_path": "input/archive/batch17-flow-endpoint-resolvent-ledger-before-polarized-bound.json",
+      "bytes": 11516,
+      "sha256": "d8337166b8462a0a19033f0d487135176d0704a8f807553d01e1b61571642af6",
+      "git_blob": "575e0711cd25b84f562e3ea15fc38d93a2042624",
+      "check_local_links": false
+    },
+    {
+      "canonical_path": "input/archive/batch17-flow-endpoint-resolvent-ledger-before-review-notation-refresh.json",
+      "bytes": 15411,
+      "sha256": "b40777fd75b8b8007d961c618a886e6411f17739d08fd1c116524e768e5b3a49",
+      "git_blob": "bcca9ee9b51bd535aa9c54c1daec37eb0d195d65",
+      "check_local_links": false
+    },
+    {
+      "canonical_path": "input/archive/batch17-flow-review-deterministic-interface-before-polarized-bound.md",
+      "bytes": 5883,
+      "sha256": "bd3c537cc69c62f52df4c1b71f856cf085c2d19899b45adbd8f2cef5f9cf4a10",
+      "git_blob": "eb09ec94f14aaca05fdfce161efd19697a66cca4",
+      "check_local_links": false
+    },
+    {
+      "canonical_path": "input/archive/batch17-sequence-deterministic-interface-before-polarized-bound.md",
+      "bytes": 13124,
+      "sha256": "a655b39c46b95eee73bcff2f682305e5f083af67b53c13d4773bc5824f7be289",
+      "git_blob": "26c19dcbe84fe6748abc9ea9778539cc67579edf",
+      "check_local_links": false
+    },
+    {
+      "canonical_path": "input/archive/batch17-sequence-review-endpoint-resolvent-before-cumulant-notation.json",
+      "bytes": 4490,
+      "sha256": "c087f5098464ed6d26a61e8b493220bceec7a088bd8512034d861c41d3bd57d2",
+      "git_blob": "87a364393b0dcce7734d4954eac09ac6e67cad7a",
+      "check_local_links": false
+    },
+    {
+      "canonical_path": "input/archive/batch17-sequence-review-endpoint-resolvent-before-cumulant-notation.md",
+      "bytes": 11692,
+      "sha256": "58bc9b4adc7305a3e5b6819403ba5a1f3337c3d579723d878e0b6a2e4d302c81",
+      "git_blob": "dae58dd12a8502d5a2ffbee8a8b6ddea6cd243c2",
+      "check_local_links": false
+    },
+    {
+      "canonical_path": "input/archive/batch17-sequence-scale-germ-before-source-clarification.md",
+      "bytes": 27528,
+      "sha256": "ae6ae2e27a48e3fca7f45e95ed4f137352c7e5470a7edc2e8da4469e8c15f373",
+      "git_blob": "3ef81c7c928b2ebb71e0754fcb693470d7cc503a",
+      "check_local_links": false
+    },
+    {
+      "canonical_path": "input/archive/batch17-sequence-source-ledger-before-clarification.json",
+      "bytes": 9658,
+      "sha256": "c57d687bded3b936b5974824e93e500f5a99d637299e298996bb3a16d178fcc2",
+      "git_blob": "a20137376d0bd534c5c3e5b18b0b1cad517133a8",
+      "check_local_links": false
+    },
+    {
+      "canonical_path": "input/batch17-check-artifact-link-fix.json",
+      "bytes": 2546,
+      "sha256": "553512c9fc0530cf7aed47fd84be4736c9b1a83d960b1c2ce6177454f96b09bb",
+      "git_blob": "ff1ca39af587916134e841f30e2e1309e912a7de",
+      "check_local_links": false
+    },
+    {
+      "canonical_path": "input/batch17-checks-addition.md",
+      "bytes": 1965,
+      "sha256": "4ce8adec443706ddb02b0346ca62a14d9c15a360d3929dfe7da24af539200c52",
+      "git_blob": "0298bbbcf0cb5f70cd4e27b69bb831d8fe2fb930",
+      "check_local_links": false
+    },
+    {
+      "canonical_path": "input/batch17-current-review-batch-scope.json",
+      "bytes": 18557,
+      "sha256": "77d0658f534236d03a4c185099fec0367d76f390d7291ffafdd34a14a790288f",
+      "git_blob": "c95aacb215164a172ac093c7a48efa75d795628b",
+      "check_local_links": false
+    },
+    {
+      "canonical_path": "input/batch17-current-review-replica-deletion-iteration-sources.json",
+      "bytes": 8128,
+      "sha256": "e28ae1c0d0adb8e768f2bf771d86614262f2aa45d0370e87a2b64ea5d8e6eb90",
+      "git_blob": "c277ace3086f133bfaa5986f2cc685cbaceeea4f",
+      "check_local_links": false
+    },
+    {
+      "canonical_path": "input/batch17-current-source-ledger.json",
+      "bytes": 15505,
+      "sha256": "2a4cf0a069c89a3004991187780eafa28fcd00ede6d690e82a46853de314e7fc",
+      "git_blob": "edcc750d68fd53f4351e7cc96ce0d50fe17bbefe",
+      "check_local_links": false
+    },
+    {
+      "canonical_path": "input/batch17-flow-cross-review-ledger.json",
+      "bytes": 13609,
+      "sha256": "9691a30a10263f4368c3983b4ea997b6ab94624a9016499e921e954b56767910",
+      "git_blob": "379f22378ca7c51385ebb9cab8226b95676f48dc",
+      "check_local_links": false
+    },
+    {
+      "canonical_path": "input/batch17-flow-endpoint-resolvent-ledger.json",
+      "bytes": 17956,
+      "sha256": "d067bf14db46a42b678a10333829cf4828d74965ace901c4ac0e385986e452fe",
+      "git_blob": "209f8140a15373d44c4d09bc39ecefd0ada9a37a",
+      "check_local_links": false
+    },
+    {
+      "canonical_path": "input/batch17-flow-source-ledger.json",
+      "bytes": 18325,
+      "sha256": "24eb6768075ca83439ac75a2029a03daebac4d878c0bc00067dbcfad148215ef",
+      "git_blob": "3b4f320048b0ddf83af0b26aea62bbb7dfe45d24",
+      "check_local_links": false
+    },
+    {
+      "canonical_path": "input/batch17-own-baseline.json",
+      "bytes": 210679,
+      "sha256": "07713bafaf2b6edb6d0e4f4aaf7a8295a1cd221a80ec1d5e69efeca8e314a699",
+      "git_blob": "acb334c68b6015241d34576f73adfd48dab56464",
+      "check_local_links": false
+    },
+    {
+      "canonical_path": "input/batch17-peer-exchangeable-transport-gap.md",
+      "bytes": 18805,
+      "sha256": "55d2fdf0a62a18798f9d90f686927a8f1f0da03c6a8ad966c101442db4c036d7",
+      "git_blob": "3c884e31998fc3c058417c750cf06839396a956b",
+      "check_local_links": false
+    },
+    {
+      "canonical_path": "input/batch17-peer-replica-deletion-iteration-sources.json",
+      "bytes": 5736,
+      "sha256": "1c6eef575263b85b59628cc18d00ef9ad5489ae72989eefe6ebc640a0da45a4e",
+      "git_blob": "b428be79667f7bc52ca36a0d21d4404e3853d62d",
+      "check_local_links": false
+    },
+    {
+      "canonical_path": "input/batch17-peer-replica-deletion-iteration.md",
+      "bytes": 18375,
+      "sha256": "1102940e58eda4dc1c73af45c53db67ece17eb2fe6d057d268ceac28f94e99cf",
+      "git_blob": "1f86ff555e55b3428ede262d2fde9a10c2028ce3",
+      "check_local_links": false
+    },
+    {
+      "canonical_path": "input/batch17-peer-review-exchangeable-transport-gap.md",
+      "bytes": 6692,
+      "sha256": "3974a5e5cc59948580b9f1363a790be494a4b2ba6e57f68ca820d2159ad6eacd",
+      "git_blob": "0f65f6b2c47f36a335d09d2e36786d91a0752bfa",
+      "check_local_links": false
+    },
+    {
+      "canonical_path": "input/batch17-peer-review-replica-deletion-iteration.md",
+      "bytes": 6289,
+      "sha256": "ffdaf174f8198c1002a80fc03e2a2c23ce2a787593fecbd2e43e6137368e81dd",
+      "git_blob": "77bb618bf803567ccbf83475fd828a825e6a1bcf",
+      "check_local_links": false
+    },
+    {
+      "canonical_path": "input/batch17-peer-review-screened-deletion-response.md",
+      "bytes": 9314,
+      "sha256": "b33d05f2a5173e8d169b2e640414fc6ed6542274d32409f138a8a3da44de60c0",
+      "git_blob": "c59b678832957f412141f4d5b22855baafa31da1",
+      "check_local_links": false
+    },
+    {
+      "canonical_path": "input/batch17-peer-review-two-source-deletion-stability.md",
+      "bytes": 6288,
+      "sha256": "db1f71d1bb019b35d0d76f14ed4346523fa50a959eac6ca1ef72802e7910d5ba",
+      "git_blob": "fd0c599ffb00290ab903fa9ad50975e5a143f7c7",
+      "check_local_links": false
+    },
+    {
+      "canonical_path": "input/batch17-peer-review-wire-transport-invariance.md",
+      "bytes": 10014,
+      "sha256": "babc855978f1f9398d7752ad0e034279bf989747aeaa26b715a7959d19c6b389",
+      "git_blob": "028bfe4a462ea02ea1ad5b28a514c385bc5e4eaa",
+      "check_local_links": false
+    },
+    {
+      "canonical_path": "input/batch17-peer-screened-deletion-response.md",
+      "bytes": 24129,
+      "sha256": "5e38bbe625d276853b8e4fbdc2d85eb5d850851ab9b9a1160a33c5364e571c05",
+      "git_blob": "40f45841803330e05faa715bf47a154973f7d300",
+      "check_local_links": false
+    },
+    {
+      "canonical_path": "input/batch17-peer-two-source-deletion-stability-sources.json",
+      "bytes": 5870,
+      "sha256": "12164cda6478a6e7ceb0676f19065a1a713ca7167f92decc2b0e8757e6384e7e",
+      "git_blob": "35a136bace18a25e3aa5279e1d0c79bd58be4e28",
+      "check_local_links": false
+    },
+    {
+      "canonical_path": "input/batch17-peer-two-source-deletion-stability.md",
+      "bytes": 18891,
+      "sha256": "4fb3dc4fed3b746c427b00a365668e7b8e3b6c0e4522c8980f80f53a9e2e247c",
+      "git_blob": "1359fc64341c374f7cca4f5a8858e208b87eabfa",
+      "check_local_links": false
+    },
+    {
+      "canonical_path": "input/batch17-peer-wire-transport-invariance.md",
+      "bytes": 26109,
+      "sha256": "fc5653edf6ce4a941667c9a4f66bca1203f2119ab6d0e9007d495b111b4230c5",
+      "git_blob": "278aff2e857adf655e66267bc92c2fca0f3b842e",
+      "check_local_links": false
+    },
+    {
+      "canonical_path": "input/batch17-readme-addition.md",
+      "bytes": 6365,
+      "sha256": "d52c8d10c4a12cc27a8e3170a903a248fca6c9d56b2046a0f3ceddbcec8f0486",
+      "git_blob": "c21a999ed83fe0fffc2ca0dcd35dae672095138a",
+      "check_local_links": false
+    },
+    {
+      "canonical_path": "input/batch17-replica-checkpoint.json",
+      "bytes": 345342,
+      "sha256": "ed27a4d80fee4366ca6add10b3bb9331743d921590ad5318712ab4fa02f0bee5",
+      "git_blob": "6a82c2d5daf12f27cb4dad16255263149aa9a746",
+      "check_local_links": false
+    },
+    {
+      "canonical_path": "input/batch17-repository-checkpoint.json",
+      "bytes": 348303,
+      "sha256": "439c539a9fbec6a579bc80d1248ff7038aa4373bc99d855afe1df851c2ae6627",
+      "git_blob": "717921ea7382b4fc9969a1d2da95e53a73e0f3f0",
+      "check_local_links": false
+    },
+    {
+      "canonical_path": "input/batch17-root-read-record.json",
+      "bytes": 44147,
+      "sha256": "0274e1ef2373d304176457e5a19a5c5cae7d113eea07413307adf7190fe0dc2f",
+      "git_blob": "043de2edaa6f4a89ddde12f74a143f25d8430c54",
+      "check_local_links": false
+    },
+    {
+      "canonical_path": "input/batch17-sequence-deterministic-interface-ledger.json",
+      "bytes": 6098,
+      "sha256": "5c29d8f4bed8742fd22784af6dc70ab5d1345e57cae2d487a8db36b652f7d0dc",
+      "git_blob": "0243081bd4bb898bf156b8841bff3898d91a3ca1",
+      "check_local_links": false
+    },
+    {
+      "canonical_path": "input/batch17-sequence-review-endpoint-resolvent.json",
+      "bytes": 5344,
+      "sha256": "1f41bf8b1ec66bcd813c64b126ff37934c8a58624426e1d5d280617ce795dd23",
+      "git_blob": "5b93155c7054c600dcd0df8e366e391c3957f736",
+      "check_local_links": false
+    },
+    {
+      "canonical_path": "input/batch17-sequence-review-native-dipole-translation.json",
+      "bytes": 11723,
+      "sha256": "d1d7bf552f0b4195037a8c7336e22e6c88ed846f6c1e77ba444d480bfdf02754",
+      "git_blob": "5e654a8897d266a1a4a7279561ff0fa009f2f710",
+      "check_local_links": false
+    },
+    {
+      "canonical_path": "input/batch17-sequence-source-ledger.json",
+      "bytes": 11741,
+      "sha256": "3e26d221076c86a8bd6bb92e4676495e1f0be7a56bed19578bde217daefb5637",
+      "git_blob": "c0bd076c255af6138dfda7902cff942bd824448c",
+      "check_local_links": false
+    },
+    {
+      "canonical_path": "input/batch17-source-audit-addition.md",
+      "bytes": 7601,
+      "sha256": "d7dae695ad4eb11845f251dc0ec3d743a1f5734988e3d2b20adee3e006a3ae27",
+      "git_blob": "3ee8b2955adec604e81076370266cf7cd35c7827",
+      "check_local_links": false
+    },
+    {
+      "canonical_path": "input/batch17-status-addition.md",
+      "bytes": 11569,
+      "sha256": "c50b813a5f3b12add3d986fb9622b64449423f45045930285670504533a5f79a",
+      "git_blob": "4b40493262f41bfc381e0a95a110df3b093cbaff",
+      "check_local_links": false
+    },
+    {
+      "canonical_path": "output/status.md",
+      "bytes": 143972,
+      "sha256": "6ae2aaa0c7031b85474d48e16c37d06b99886385d12e763947eb40fe66227543",
+      "git_blob": "913cecd50947e9a7bc7dd589b816b88e23affd1b",
+      "check_local_links": true
+    },
+    {
+      "canonical_path": "work/centered-endpoint-contraction.md",
+      "bytes": 15381,
+      "sha256": "fb0ebd6c5e0e203b9edfb0b34a38b75129bb2ab24df0530653a17d3b54abe165",
+      "git_blob": "61f3afa17da55f46c885f0ef7d8f4f7d5dcc5995",
+      "check_local_links": true
+    },
+    {
+      "canonical_path": "work/deterministic-scale-interface.md",
+      "bytes": 18137,
+      "sha256": "0658b996c85f9d4e77556d9b09dd8cdf9a100d6fa692a2bcc47c5c3820695886",
+      "git_blob": "50aaea5d98f0266a7b3c52adee8d99479c673a4e",
+      "check_local_links": true
+    },
+    {
+      "canonical_path": "work/endpoint-resolvent-interface.md",
+      "bytes": 16884,
+      "sha256": "62e138ab4faec3db0671b488c467a4691395e76432ccfa8d35d0239650cccf2c",
+      "git_blob": "f31537fa813eecdef9db30081d1fa1dded4bc6ac",
+      "check_local_links": true
+    },
+    {
+      "canonical_path": "work/full-current-boundary-source.md",
+      "bytes": 12272,
+      "sha256": "a05db79495e7d3fa7b8535cd67764470e71dab5e368f2843149492f64aca0f2c",
+      "git_blob": "c409a10e3dc66e9f5a43d6a271b9a6dbdec89108",
+      "check_local_links": true
+    },
+    {
+      "canonical_path": "work/higher-annular-insertion.md",
+      "bytes": 30018,
+      "sha256": "05eaf7ffb0337ecf20378995376558c5a357cc4e668c2649f2d5f71c8b41aba1",
+      "git_blob": "b44260b1e272456b0bb331259c4a99cf83910e08",
+      "check_local_links": true
+    },
+    {
+      "canonical_path": "work/native-dipole-translation.md",
+      "bytes": 25821,
+      "sha256": "c1acda267f5323de28ac48daf383cc980a84454d6079c1d44ec34bdb4c60de11",
+      "git_blob": "7096acdb47f50a8d2b8685dcad370929e93624dc",
+      "check_local_links": true
+    },
+    {
+      "canonical_path": "work/review-centered-endpoint-contraction.md",
+      "bytes": 16582,
+      "sha256": "5ac0ccbf28d216e45d99d4bedf7850be438ebcb412be82086fad70903d032c67",
+      "git_blob": "2f59855c8bee59b3538115f16fd3e18953437a16",
+      "check_local_links": true
+    },
+    {
+      "canonical_path": "work/review-deterministic-scale-interface.md",
+      "bytes": 8188,
+      "sha256": "0dd91ebca2c77204e95ecbe8e982f8ac77d0145b41b698ce2f97663b70797fa0",
+      "git_blob": "f0a5a3404e5e14919111b2c81a83050d3254a369",
+      "check_local_links": true
+    },
+    {
+      "canonical_path": "work/review-endpoint-resolvent-interface.md",
+      "bytes": 11702,
+      "sha256": "99a15e7fc8fefd190a00a7c98e8e04f4a843552dcfe59ac757e49299c69c476d",
+      "git_blob": "f66907275ad0a7653a520a41e0b3aee3a5fcb7a6",
+      "check_local_links": true
+    },
+    {
+      "canonical_path": "work/review-full-current-boundary-source.md",
+      "bytes": 7556,
+      "sha256": "c4d9c804d2bc0d1ecaa88532a631b61dae4f50f704b0f79933d3397bd3aff6c6",
+      "git_blob": "3fa5b45019a784c95852cae6bf98995fc628016f",
+      "check_local_links": true
+    },
+    {
+      "canonical_path": "work/review-higher-annular-insertion-root.md",
+      "bytes": 15021,
+      "sha256": "f717d8bda4446ac4cc67b42ace3485061d6132a0b124defca178b5422cb6b01e",
+      "git_blob": "e8c5273735243d53f806010b7fe6b73af9e0db88",
+      "check_local_links": true
+    },
+    {
+      "canonical_path": "work/review-native-dipole-translation.md",
+      "bytes": 20096,
+      "sha256": "dfe8a2b722edc93b362e4ccccb72cb4d023ad96e9b582620015ece6f2ebc8e0b",
+      "git_blob": "453ae58a8cfb14d40a1f5021c33afc8c1646f050",
+      "check_local_links": true
+    },
+    {
+      "canonical_path": "work/review-peer-deletion-transport.md",
+      "bytes": 18802,
+      "sha256": "7cae66fc447c5e196ad985a5b561cb5af0bf0f79f7d8f05a3c5ccaf05790653e",
+      "git_blob": "cbdd222e41c54e14ae5693cb41bae7ed06c3dc82",
+      "check_local_links": true
+    },
+    {
+      "canonical_path": "work/review-replica-deletion-iteration.md",
+      "bytes": 11693,
+      "sha256": "9b6677a2c2dafcb3558a72febbc1078eaea026fcfa4aee56fbee5c35b1c15fd2",
+      "git_blob": "c35f052e06d5c2dd362ac025584b00191eaaac16",
+      "check_local_links": true
+    },
+    {
+      "canonical_path": "work/review-sequence-scale-germ.md",
+      "bytes": 16796,
+      "sha256": "8d78cc4ee2b965870e0257548c025a310add6e67211d2cb5eb128317db266bb4",
+      "git_blob": "c1899f068a0971af36bcd7fbc832fc85d313223e",
+      "check_local_links": true
+    },
+    {
+      "canonical_path": "work/review-seventeenth-batch-report.md",
+      "bytes": 17896,
+      "sha256": "bc71808c8091b0272da6176af8bf47bfda207e1db9e7f878c1d1dd50f63815cb",
+      "git_blob": "f5ec454366276843653f13648a013b96f4adc11d",
+      "check_local_links": true
+    },
+    {
+      "canonical_path": "work/review-seventeenth-batch-scope.md",
+      "bytes": 21686,
+      "sha256": "e4fbd91f1b8dd13cb6c1e56742e8df56dbdd64b176620b06fd20dc6fbaa39b50",
+      "git_blob": "be7048042981be3129f5149f6472539763959a75",
+      "check_local_links": true
+    },
+    {
+      "canonical_path": "work/sequence-scale-germ.md",
+      "bytes": 28760,
+      "sha256": "d217fb10cd9da018be7db157e9c38117e4fe6f712b4819405e622b9850914c8a",
+      "git_blob": "dd9c09ba93a021e22f8db686d06c747068ec2876",
+      "check_local_links": true
+    },
+    {
+      "canonical_path": "work/source-audit.md",
+      "bytes": 98965,
+      "sha256": "6a28509ad80cb12bf59f606ba868bc508c1aa5d560be5e0674274b14038f3e8b",
+      "git_blob": "53a7639d56e01467bab849164d401f45abc65b46",
+      "check_local_links": true
+    }
+  ],
+  "staging_to_canonical": [
+    {
+      "staging_file": "batch17-check-artifact.py",
+      "canonical_path": "checks/check_seventeenth_batch_artifact.py",
+      "bytes": 31954,
+      "sha256": "0185e1b2a237d64fb3941046de806a1fac15d47c5422d212edb3a14f88b68a14",
+      "git_blob": "773b71414f7ad6f1c58fbc32c53aea2e6bbef40c",
+      "copied_without_edit": true
+    },
+    {
+      "staging_file": "batch17-current-search-gain.py",
+      "canonical_path": "checks/search_two_target_gain.py",
+      "bytes": 3635,
+      "sha256": "baf6a7adc3e5890678a45edbc5f40193798d4a04bcf2e67edeb426d5191cac12",
+      "git_blob": "ebb2d8974e012f9343cdc37984cd3dececfe4844",
+      "copied_without_edit": true
+    },
+    {
+      "staging_file": "batch17-current-search-gain-record.json",
+      "canonical_path": "checks/two-target-gain-search-record.json",
+      "bytes": 2045,
+      "sha256": "e875e5ece6f1687db5110d5f3e805d7980d26e7853a3c150c8f3e7ac1413acc4",
+      "git_blob": "5b161c97e3b4f076ae2b961868efeb3e652c5fdb",
+      "copied_without_edit": true
+    },
+    {
+      "staging_file": "batch17-artifact-report-before-link-fix.json",
+      "canonical_path": "input/archive/batch17-artifact-report-before-link-fix.json",
+      "bytes": 182858,
+      "sha256": "99e5920b3f3c6ecd8d20cd80516cc29776207c92babeb03afa91f05c6c8bd3b1",
+      "git_blob": "adea14961e684406582a15428b35fce912ce0da6",
+      "copied_without_edit": true
+    },
+    {
+      "staging_file": "batch17-check-artifact-before-link-context.py",
+      "canonical_path": "input/archive/batch17-check-artifact-before-link-context.py",
+      "bytes": 30926,
+      "sha256": "68598fea68fb79e8b354395f19ebc9cd3690302483e249b4ac466098ea8a0647",
+      "git_blob": "705bd78db8efdd0317141b1a248e4b5ac5e0552d",
+      "copied_without_edit": true
+    },
+    {
+      "staging_file": "batch17-flow-endpoint-resolvent-before-polarized-bound.md",
+      "canonical_path": "input/archive/batch17-flow-endpoint-resolvent-before-polarized-bound.md",
+      "bytes": 15260,
+      "sha256": "7adba494c6b90b8bdeff1c8b77dae77f7405eff3735896127c9bc4da40a30556",
+      "git_blob": "779ced87ec3c1bf4f383399bc81223c4fed8eaa4",
+      "copied_without_edit": true
+    },
+    {
+      "staging_file": "batch17-flow-endpoint-resolvent-ledger-before-polarized-bound.json",
+      "canonical_path": "input/archive/batch17-flow-endpoint-resolvent-ledger-before-polarized-bound.json",
+      "bytes": 11516,
+      "sha256": "d8337166b8462a0a19033f0d487135176d0704a8f807553d01e1b61571642af6",
+      "git_blob": "575e0711cd25b84f562e3ea15fc38d93a2042624",
+      "copied_without_edit": true
+    },
+    {
+      "staging_file": "batch17-flow-endpoint-resolvent-ledger-before-review-notation-refresh.json",
+      "canonical_path": "input/archive/batch17-flow-endpoint-resolvent-ledger-before-review-notation-refresh.json",
+      "bytes": 15411,
+      "sha256": "b40777fd75b8b8007d961c618a886e6411f17739d08fd1c116524e768e5b3a49",
+      "git_blob": "bcca9ee9b51bd535aa9c54c1daec37eb0d195d65",
+      "copied_without_edit": true
+    },
+    {
+      "staging_file": "batch17-flow-review-deterministic-interface-before-polarized-bound.md",
+      "canonical_path": "input/archive/batch17-flow-review-deterministic-interface-before-polarized-bound.md",
+      "bytes": 5883,
+      "sha256": "bd3c537cc69c62f52df4c1b71f856cf085c2d19899b45adbd8f2cef5f9cf4a10",
+      "git_blob": "eb09ec94f14aaca05fdfce161efd19697a66cca4",
+      "copied_without_edit": true
+    },
+    {
+      "staging_file": "batch17-sequence-deterministic-interface-before-polarized-bound.md",
+      "canonical_path": "input/archive/batch17-sequence-deterministic-interface-before-polarized-bound.md",
+      "bytes": 13124,
+      "sha256": "a655b39c46b95eee73bcff2f682305e5f083af67b53c13d4773bc5824f7be289",
+      "git_blob": "26c19dcbe84fe6748abc9ea9778539cc67579edf",
+      "copied_without_edit": true
+    },
+    {
+      "staging_file": "batch17-sequence-review-endpoint-resolvent-before-cumulant-notation.json",
+      "canonical_path": "input/archive/batch17-sequence-review-endpoint-resolvent-before-cumulant-notation.json",
+      "bytes": 4490,
+      "sha256": "c087f5098464ed6d26a61e8b493220bceec7a088bd8512034d861c41d3bd57d2",
+      "git_blob": "87a364393b0dcce7734d4954eac09ac6e67cad7a",
+      "copied_without_edit": true
+    },
+    {
+      "staging_file": "batch17-sequence-review-endpoint-resolvent-before-cumulant-notation.md",
+      "canonical_path": "input/archive/batch17-sequence-review-endpoint-resolvent-before-cumulant-notation.md",
+      "bytes": 11692,
+      "sha256": "58bc9b4adc7305a3e5b6819403ba5a1f3337c3d579723d878e0b6a2e4d302c81",
+      "git_blob": "dae58dd12a8502d5a2ffbee8a8b6ddea6cd243c2",
+      "copied_without_edit": true
+    },
+    {
+      "staging_file": "batch17-sequence-scale-germ-before-source-clarification.md",
+      "canonical_path": "input/archive/batch17-sequence-scale-germ-before-source-clarification.md",
+      "bytes": 27528,
+      "sha256": "ae6ae2e27a48e3fca7f45e95ed4f137352c7e5470a7edc2e8da4469e8c15f373",
+      "git_blob": "3ef81c7c928b2ebb71e0754fcb693470d7cc503a",
+      "copied_without_edit": true
+    },
+    {
+      "staging_file": "batch17-sequence-source-ledger-before-clarification.json",
+      "canonical_path": "input/archive/batch17-sequence-source-ledger-before-clarification.json",
+      "bytes": 9658,
+      "sha256": "c57d687bded3b936b5974824e93e500f5a99d637299e298996bb3a16d178fcc2",
+      "git_blob": "a20137376d0bd534c5c3e5b18b0b1cad517133a8",
+      "copied_without_edit": true
+    },
+    {
+      "staging_file": "batch17-check-artifact-link-fix.json",
+      "canonical_path": "input/batch17-check-artifact-link-fix.json",
+      "bytes": 2546,
+      "sha256": "553512c9fc0530cf7aed47fd84be4736c9b1a83d960b1c2ce6177454f96b09bb",
+      "git_blob": "ff1ca39af587916134e841f30e2e1309e912a7de",
+      "copied_without_edit": true
+    },
+    {
+      "staging_file": "batch17-checks-addition.md",
+      "canonical_path": "input/batch17-checks-addition.md",
+      "bytes": 1965,
+      "sha256": "4ce8adec443706ddb02b0346ca62a14d9c15a360d3929dfe7da24af539200c52",
+      "git_blob": "0298bbbcf0cb5f70cd4e27b69bb831d8fe2fb930",
+      "copied_without_edit": true
+    },
+    {
+      "staging_file": "batch17-current-review-batch-scope.json",
+      "canonical_path": "input/batch17-current-review-batch-scope.json",
+      "bytes": 18557,
+      "sha256": "77d0658f534236d03a4c185099fec0367d76f390d7291ffafdd34a14a790288f",
+      "git_blob": "c95aacb215164a172ac093c7a48efa75d795628b",
+      "copied_without_edit": true
+    },
+    {
+      "staging_file": "batch17-current-review-replica-deletion-iteration-sources.json",
+      "canonical_path": "input/batch17-current-review-replica-deletion-iteration-sources.json",
+      "bytes": 8128,
+      "sha256": "e28ae1c0d0adb8e768f2bf771d86614262f2aa45d0370e87a2b64ea5d8e6eb90",
+      "git_blob": "c277ace3086f133bfaa5986f2cc685cbaceeea4f",
+      "copied_without_edit": true
+    },
+    {
+      "staging_file": "batch17-current-source-ledger.json",
+      "canonical_path": "input/batch17-current-source-ledger.json",
+      "bytes": 15505,
+      "sha256": "2a4cf0a069c89a3004991187780eafa28fcd00ede6d690e82a46853de314e7fc",
+      "git_blob": "edcc750d68fd53f4351e7cc96ce0d50fe17bbefe",
+      "copied_without_edit": true
+    },
+    {
+      "staging_file": "batch17-flow-cross-review-ledger.json",
+      "canonical_path": "input/batch17-flow-cross-review-ledger.json",
+      "bytes": 13609,
+      "sha256": "9691a30a10263f4368c3983b4ea997b6ab94624a9016499e921e954b56767910",
+      "git_blob": "379f22378ca7c51385ebb9cab8226b95676f48dc",
+      "copied_without_edit": true
+    },
+    {
+      "staging_file": "batch17-flow-endpoint-resolvent-ledger.json",
+      "canonical_path": "input/batch17-flow-endpoint-resolvent-ledger.json",
+      "bytes": 17956,
+      "sha256": "d067bf14db46a42b678a10333829cf4828d74965ace901c4ac0e385986e452fe",
+      "git_blob": "209f8140a15373d44c4d09bc39ecefd0ada9a37a",
+      "copied_without_edit": true
+    },
+    {
+      "staging_file": "batch17-flow-source-ledger.json",
+      "canonical_path": "input/batch17-flow-source-ledger.json",
+      "bytes": 18325,
+      "sha256": "24eb6768075ca83439ac75a2029a03daebac4d878c0bc00067dbcfad148215ef",
+      "git_blob": "3b4f320048b0ddf83af0b26aea62bbb7dfe45d24",
+      "copied_without_edit": true
+    },
+    {
+      "staging_file": "batch17-peer-exchangeable-transport-gap.md",
+      "canonical_path": "input/batch17-peer-exchangeable-transport-gap.md",
+      "bytes": 18805,
+      "sha256": "55d2fdf0a62a18798f9d90f686927a8f1f0da03c6a8ad966c101442db4c036d7",
+      "git_blob": "3c884e31998fc3c058417c750cf06839396a956b",
+      "copied_without_edit": true
+    },
+    {
+      "staging_file": "batch17-peer-replica-deletion-iteration-sources.json",
+      "canonical_path": "input/batch17-peer-replica-deletion-iteration-sources.json",
+      "bytes": 5736,
+      "sha256": "1c6eef575263b85b59628cc18d00ef9ad5489ae72989eefe6ebc640a0da45a4e",
+      "git_blob": "b428be79667f7bc52ca36a0d21d4404e3853d62d",
+      "copied_without_edit": true
+    },
+    {
+      "staging_file": "batch17-peer-replica-deletion-iteration.md",
+      "canonical_path": "input/batch17-peer-replica-deletion-iteration.md",
+      "bytes": 18375,
+      "sha256": "1102940e58eda4dc1c73af45c53db67ece17eb2fe6d057d268ceac28f94e99cf",
+      "git_blob": "1f86ff555e55b3428ede262d2fde9a10c2028ce3",
+      "copied_without_edit": true
+    },
+    {
+      "staging_file": "batch17-peer-review-exchangeable-transport-gap.md",
+      "canonical_path": "input/batch17-peer-review-exchangeable-transport-gap.md",
+      "bytes": 6692,
+      "sha256": "3974a5e5cc59948580b9f1363a790be494a4b2ba6e57f68ca820d2159ad6eacd",
+      "git_blob": "0f65f6b2c47f36a335d09d2e36786d91a0752bfa",
+      "copied_without_edit": true
+    },
+    {
+      "staging_file": "batch17-peer-review-replica-deletion-iteration.md",
+      "canonical_path": "input/batch17-peer-review-replica-deletion-iteration.md",
+      "bytes": 6289,
+      "sha256": "ffdaf174f8198c1002a80fc03e2a2c23ce2a787593fecbd2e43e6137368e81dd",
+      "git_blob": "77bb618bf803567ccbf83475fd828a825e6a1bcf",
+      "copied_without_edit": true
+    },
+    {
+      "staging_file": "batch17-peer-review-screened-deletion-response.md",
+      "canonical_path": "input/batch17-peer-review-screened-deletion-response.md",
+      "bytes": 9314,
+      "sha256": "b33d05f2a5173e8d169b2e640414fc6ed6542274d32409f138a8a3da44de60c0",
+      "git_blob": "c59b678832957f412141f4d5b22855baafa31da1",
+      "copied_without_edit": true
+    },
+    {
+      "staging_file": "batch17-peer-review-two-source-deletion-stability.md",
+      "canonical_path": "input/batch17-peer-review-two-source-deletion-stability.md",
+      "bytes": 6288,
+      "sha256": "db1f71d1bb019b35d0d76f14ed4346523fa50a959eac6ca1ef72802e7910d5ba",
+      "git_blob": "fd0c599ffb00290ab903fa9ad50975e5a143f7c7",
+      "copied_without_edit": true
+    },
+    {
+      "staging_file": "batch17-peer-review-wire-transport-invariance.md",
+      "canonical_path": "input/batch17-peer-review-wire-transport-invariance.md",
+      "bytes": 10014,
+      "sha256": "babc855978f1f9398d7752ad0e034279bf989747aeaa26b715a7959d19c6b389",
+      "git_blob": "028bfe4a462ea02ea1ad5b28a514c385bc5e4eaa",
+      "copied_without_edit": true
+    },
+    {
+      "staging_file": "batch17-peer-screened-deletion-response.md",
+      "canonical_path": "input/batch17-peer-screened-deletion-response.md",
+      "bytes": 24129,
+      "sha256": "5e38bbe625d276853b8e4fbdc2d85eb5d850851ab9b9a1160a33c5364e571c05",
+      "git_blob": "40f45841803330e05faa715bf47a154973f7d300",
+      "copied_without_edit": true
+    },
+    {
+      "staging_file": "batch17-peer-two-source-deletion-stability-sources.json",
+      "canonical_path": "input/batch17-peer-two-source-deletion-stability-sources.json",
+      "bytes": 5870,
+      "sha256": "12164cda6478a6e7ceb0676f19065a1a713ca7167f92decc2b0e8757e6384e7e",
+      "git_blob": "35a136bace18a25e3aa5279e1d0c79bd58be4e28",
+      "copied_without_edit": true
+    },
+    {
+      "staging_file": "batch17-peer-two-source-deletion-stability.md",
+      "canonical_path": "input/batch17-peer-two-source-deletion-stability.md",
+      "bytes": 18891,
+      "sha256": "4fb3dc4fed3b746c427b00a365668e7b8e3b6c0e4522c8980f80f53a9e2e247c",
+      "git_blob": "1359fc64341c374f7cca4f5a8858e208b87eabfa",
+      "copied_without_edit": true
+    },
+    {
+      "staging_file": "batch17-peer-wire-transport-invariance.md",
+      "canonical_path": "input/batch17-peer-wire-transport-invariance.md",
+      "bytes": 26109,
+      "sha256": "fc5653edf6ce4a941667c9a4f66bca1203f2119ab6d0e9007d495b111b4230c5",
+      "git_blob": "278aff2e857adf655e66267bc92c2fca0f3b842e",
+      "copied_without_edit": true
+    },
+    {
+      "staging_file": "batch17-readme-addition.md",
+      "canonical_path": "input/batch17-readme-addition.md",
+      "bytes": 6365,
+      "sha256": "d52c8d10c4a12cc27a8e3170a903a248fca6c9d56b2046a0f3ceddbcec8f0486",
+      "git_blob": "c21a999ed83fe0fffc2ca0dcd35dae672095138a",
+      "copied_without_edit": true
+    },
+    {
+      "staging_file": "batch17-sequence-deterministic-interface-ledger.json",
+      "canonical_path": "input/batch17-sequence-deterministic-interface-ledger.json",
+      "bytes": 6098,
+      "sha256": "5c29d8f4bed8742fd22784af6dc70ab5d1345e57cae2d487a8db36b652f7d0dc",
+      "git_blob": "0243081bd4bb898bf156b8841bff3898d91a3ca1",
+      "copied_without_edit": true
+    },
+    {
+      "staging_file": "batch17-sequence-review-endpoint-resolvent.json",
+      "canonical_path": "input/batch17-sequence-review-endpoint-resolvent.json",
+      "bytes": 5344,
+      "sha256": "1f41bf8b1ec66bcd813c64b126ff37934c8a58624426e1d5d280617ce795dd23",
+      "git_blob": "5b93155c7054c600dcd0df8e366e391c3957f736",
+      "copied_without_edit": true
+    },
+    {
+      "staging_file": "batch17-sequence-review-native-dipole-translation.json",
+      "canonical_path": "input/batch17-sequence-review-native-dipole-translation.json",
+      "bytes": 11723,
+      "sha256": "d1d7bf552f0b4195037a8c7336e22e6c88ed846f6c1e77ba444d480bfdf02754",
+      "git_blob": "5e654a8897d266a1a4a7279561ff0fa009f2f710",
+      "copied_without_edit": true
+    },
+    {
+      "staging_file": "batch17-sequence-source-ledger.json",
+      "canonical_path": "input/batch17-sequence-source-ledger.json",
+      "bytes": 11741,
+      "sha256": "3e26d221076c86a8bd6bb92e4676495e1f0be7a56bed19578bde217daefb5637",
+      "git_blob": "c0bd076c255af6138dfda7902cff942bd824448c",
+      "copied_without_edit": true
+    },
+    {
+      "staging_file": "batch17-source-audit-addition.md",
+      "canonical_path": "input/batch17-source-audit-addition.md",
+      "bytes": 7601,
+      "sha256": "d7dae695ad4eb11845f251dc0ec3d743a1f5734988e3d2b20adee3e006a3ae27",
+      "git_blob": "3ee8b2955adec604e81076370266cf7cd35c7827",
+      "copied_without_edit": true
+    },
+    {
+      "staging_file": "batch17-status-addition.md",
+      "canonical_path": "input/batch17-status-addition.md",
+      "bytes": 11569,
+      "sha256": "c50b813a5f3b12add3d986fb9622b64449423f45045930285670504533a5f79a",
+      "git_blob": "4b40493262f41bfc381e0a95a110df3b093cbaff",
+      "copied_without_edit": true
+    },
+    {
+      "staging_file": "batch17-root-centered-endpoint-contraction.md",
+      "canonical_path": "work/centered-endpoint-contraction.md",
+      "bytes": 15381,
+      "sha256": "fb0ebd6c5e0e203b9edfb0b34a38b75129bb2ab24df0530653a17d3b54abe165",
+      "git_blob": "61f3afa17da55f46c885f0ef7d8f4f7d5dcc5995",
+      "copied_without_edit": true
+    },
+    {
+      "staging_file": "batch17-sequence-deterministic-interface.md",
+      "canonical_path": "work/deterministic-scale-interface.md",
+      "bytes": 18137,
+      "sha256": "0658b996c85f9d4e77556d9b09dd8cdf9a100d6fa692a2bcc47c5c3820695886",
+      "git_blob": "50aaea5d98f0266a7b3c52adee8d99479c673a4e",
+      "copied_without_edit": true
+    },
+    {
+      "staging_file": "batch17-flow-endpoint-resolvent-interface.md",
+      "canonical_path": "work/endpoint-resolvent-interface.md",
+      "bytes": 16884,
+      "sha256": "62e138ab4faec3db0671b488c467a4691395e76432ccfa8d35d0239650cccf2c",
+      "git_blob": "f31537fa813eecdef9db30081d1fa1dded4bc6ac",
+      "copied_without_edit": true
+    },
+    {
+      "staging_file": "batch17-current-cut-source-proliferation.md",
+      "canonical_path": "work/full-current-boundary-source.md",
+      "bytes": 12272,
+      "sha256": "a05db79495e7d3fa7b8535cd67764470e71dab5e368f2843149492f64aca0f2c",
+      "git_blob": "c409a10e3dc66e9f5a43d6a271b9a6dbdec89108",
+      "copied_without_edit": true
+    },
+    {
+      "staging_file": "batch17-current-higher-insertion.md",
+      "canonical_path": "work/higher-annular-insertion.md",
+      "bytes": 30018,
+      "sha256": "05eaf7ffb0337ecf20378995376558c5a357cc4e668c2649f2d5f71c8b41aba1",
+      "git_blob": "b44260b1e272456b0bb331259c4a99cf83910e08",
+      "copied_without_edit": true
+    },
+    {
+      "staging_file": "batch17-flow-native-dipole-translation.md",
+      "canonical_path": "work/native-dipole-translation.md",
+      "bytes": 25821,
+      "sha256": "c1acda267f5323de28ac48daf383cc980a84454d6079c1d44ec34bdb4c60de11",
+      "git_blob": "7096acdb47f50a8d2b8685dcad370929e93624dc",
+      "copied_without_edit": true
+    },
+    {
+      "staging_file": "batch17-current-review-centered-endpoint-contraction.md",
+      "canonical_path": "work/review-centered-endpoint-contraction.md",
+      "bytes": 16582,
+      "sha256": "5ac0ccbf28d216e45d99d4bedf7850be438ebcb412be82086fad70903d032c67",
+      "git_blob": "2f59855c8bee59b3538115f16fd3e18953437a16",
+      "copied_without_edit": true
+    },
+    {
+      "staging_file": "batch17-flow-review-deterministic-interface.md",
+      "canonical_path": "work/review-deterministic-scale-interface.md",
+      "bytes": 8188,
+      "sha256": "0dd91ebca2c77204e95ecbe8e982f8ac77d0145b41b698ce2f97663b70797fa0",
+      "git_blob": "f0a5a3404e5e14919111b2c81a83050d3254a369",
+      "copied_without_edit": true
+    },
+    {
+      "staging_file": "batch17-sequence-review-endpoint-resolvent.md",
+      "canonical_path": "work/review-endpoint-resolvent-interface.md",
+      "bytes": 11702,
+      "sha256": "99a15e7fc8fefd190a00a7c98e8e04f4a843552dcfe59ac757e49299c69c476d",
+      "git_blob": "f66907275ad0a7653a520a41e0b3aee3a5fcb7a6",
+      "copied_without_edit": true
+    },
+    {
+      "staging_file": "batch17-flow-review-cut-source-proliferation.md",
+      "canonical_path": "work/review-full-current-boundary-source.md",
+      "bytes": 7556,
+      "sha256": "c4d9c804d2bc0d1ecaa88532a631b61dae4f50f704b0f79933d3397bd3aff6c6",
+      "git_blob": "3fa5b45019a784c95852cae6bf98995fc628016f",
+      "copied_without_edit": true
+    },
+    {
+      "staging_file": "batch17-root-review-higher-insertion.md",
+      "canonical_path": "work/review-higher-annular-insertion-root.md",
+      "bytes": 15021,
+      "sha256": "f717d8bda4446ac4cc67b42ace3485061d6132a0b124defca178b5422cb6b01e",
+      "git_blob": "e8c5273735243d53f806010b7fe6b73af9e0db88",
+      "copied_without_edit": true
+    },
+    {
+      "staging_file": "batch17-sequence-review-native-dipole-translation.md",
+      "canonical_path": "work/review-native-dipole-translation.md",
+      "bytes": 20096,
+      "sha256": "dfe8a2b722edc93b362e4ccccb72cb4d023ad96e9b582620015ece6f2ebc8e0b",
+      "git_blob": "453ae58a8cfb14d40a1f5021c33afc8c1646f050",
+      "copied_without_edit": true
+    },
+    {
+      "staging_file": "batch17-root-peer-review.md",
+      "canonical_path": "work/review-peer-deletion-transport.md",
+      "bytes": 18802,
+      "sha256": "7cae66fc447c5e196ad985a5b561cb5af0bf0f79f7d8f05a3c5ccaf05790653e",
+      "git_blob": "cbdd222e41c54e14ae5693cb41bae7ed06c3dc82",
+      "copied_without_edit": true
+    },
+    {
+      "staging_file": "batch17-current-review-replica-deletion-iteration.md",
+      "canonical_path": "work/review-replica-deletion-iteration.md",
+      "bytes": 11693,
+      "sha256": "9b6677a2c2dafcb3558a72febbc1078eaea026fcfa4aee56fbee5c35b1c15fd2",
+      "git_blob": "c35f052e06d5c2dd362ac025584b00191eaaac16",
+      "copied_without_edit": true
+    },
+    {
+      "staging_file": "batch17-flow-review-sequence-scale-germ.md",
+      "canonical_path": "work/review-sequence-scale-germ.md",
+      "bytes": 16796,
+      "sha256": "8d78cc4ee2b965870e0257548c025a310add6e67211d2cb5eb128317db266bb4",
+      "git_blob": "c1899f068a0971af36bcd7fbc832fc85d313223e",
+      "copied_without_edit": true
+    },
+    {
+      "staging_file": "batch17-current-review-batch-scope.md",
+      "canonical_path": "work/review-seventeenth-batch-report.md",
+      "bytes": 17896,
+      "sha256": "bc71808c8091b0272da6176af8bf47bfda207e1db9e7f878c1d1dd50f63815cb",
+      "git_blob": "f5ec454366276843653f13648a013b96f4adc11d",
+      "copied_without_edit": true
+    },
+    {
+      "staging_file": "batch17-root-scope.md",
+      "canonical_path": "work/review-seventeenth-batch-scope.md",
+      "bytes": 21686,
+      "sha256": "e4fbd91f1b8dd13cb6c1e56742e8df56dbdd64b176620b06fd20dc6fbaa39b50",
+      "git_blob": "be7048042981be3129f5149f6472539763959a75",
+      "copied_without_edit": true
+    },
+    {
+      "staging_file": "batch17-sequence-scale-germ.md",
+      "canonical_path": "work/sequence-scale-germ.md",
+      "bytes": 28760,
+      "sha256": "d217fb10cd9da018be7db157e9c38117e4fe6f712b4819405e622b9850914c8a",
+      "git_blob": "dd9c09ba93a021e22f8db686d06c747068ec2876",
+      "copied_without_edit": true
+    }
+  ],
+  "peer_source_archive": [
+    {
+      "canonical_path": "input/batch17-peer-two-source-deletion-stability.md",
+      "source_repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/two-source-deletion-stability.md",
+      "source_commit": "24ec79bc14b0d014a86616548f0d9550ccb45df8",
+      "source_tree": "7845b256119f32c93f284b436dfaca3f7ffa8620",
+      "source_git_blob": "1359fc64341c374f7cca4f5a8858e208b87eabfa",
+      "bytes": 18891,
+      "sha256": "4fb3dc4fed3b746c427b00a365668e7b8e3b6c0e4522c8980f80f53a9e2e247c",
+      "git_blob": "1359fc64341c374f7cca4f5a8858e208b87eabfa",
+      "read_scope": "Complete original text read by root; analytical acceptance is separately scoped in the peer reviews.",
+      "local_link_policy": "Exact upstream bytes; relative links retain upstream meaning, not rewritten."
+    },
+    {
+      "canonical_path": "input/batch17-peer-screened-deletion-response.md",
+      "source_repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/screened-deletion-response.md",
+      "source_commit": "24ec79bc14b0d014a86616548f0d9550ccb45df8",
+      "source_tree": "7845b256119f32c93f284b436dfaca3f7ffa8620",
+      "source_git_blob": "40f45841803330e05faa715bf47a154973f7d300",
+      "bytes": 24129,
+      "sha256": "5e38bbe625d276853b8e4fbdc2d85eb5d850851ab9b9a1160a33c5364e571c05",
+      "git_blob": "40f45841803330e05faa715bf47a154973f7d300",
+      "read_scope": "Complete original text read by root; analytical acceptance is separately scoped in the peer reviews.",
+      "local_link_policy": "Exact upstream bytes; relative links retain upstream meaning, not rewritten."
+    },
+    {
+      "canonical_path": "input/batch17-peer-exchangeable-transport-gap.md",
+      "source_repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/exchangeable-transport-gap.md",
+      "source_commit": "24ec79bc14b0d014a86616548f0d9550ccb45df8",
+      "source_tree": "7845b256119f32c93f284b436dfaca3f7ffa8620",
+      "source_git_blob": "3c884e31998fc3c058417c750cf06839396a956b",
+      "bytes": 18805,
+      "sha256": "55d2fdf0a62a18798f9d90f686927a8f1f0da03c6a8ad966c101442db4c036d7",
+      "git_blob": "3c884e31998fc3c058417c750cf06839396a956b",
+      "read_scope": "Complete original text read by root; analytical acceptance is separately scoped in the peer reviews.",
+      "local_link_policy": "Exact upstream bytes; relative links retain upstream meaning, not rewritten."
+    },
+    {
+      "canonical_path": "input/batch17-peer-wire-transport-invariance.md",
+      "source_repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/wire-transport-invariance.md",
+      "source_commit": "24ec79bc14b0d014a86616548f0d9550ccb45df8",
+      "source_tree": "7845b256119f32c93f284b436dfaca3f7ffa8620",
+      "source_git_blob": "278aff2e857adf655e66267bc92c2fca0f3b842e",
+      "bytes": 26109,
+      "sha256": "fc5653edf6ce4a941667c9a4f66bca1203f2119ab6d0e9007d495b111b4230c5",
+      "git_blob": "278aff2e857adf655e66267bc92c2fca0f3b842e",
+      "read_scope": "Complete original text read by root; analytical acceptance is separately scoped in the peer reviews.",
+      "local_link_policy": "Exact upstream bytes; relative links retain upstream meaning, not rewritten."
+    },
+    {
+      "canonical_path": "input/batch17-peer-review-two-source-deletion-stability.md",
+      "source_repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/review-two-source-deletion-stability.md",
+      "source_commit": "24ec79bc14b0d014a86616548f0d9550ccb45df8",
+      "source_tree": "7845b256119f32c93f284b436dfaca3f7ffa8620",
+      "source_git_blob": "fd0c599ffb00290ab903fa9ad50975e5a143f7c7",
+      "bytes": 6288,
+      "sha256": "db1f71d1bb019b35d0d76f14ed4346523fa50a959eac6ca1ef72802e7910d5ba",
+      "git_blob": "fd0c599ffb00290ab903fa9ad50975e5a143f7c7",
+      "read_scope": "Complete original text read by root; analytical acceptance is separately scoped in the peer reviews.",
+      "local_link_policy": "Exact upstream bytes; relative links retain upstream meaning, not rewritten."
+    },
+    {
+      "canonical_path": "input/batch17-peer-review-screened-deletion-response.md",
+      "source_repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/review-screened-deletion-response.md",
+      "source_commit": "24ec79bc14b0d014a86616548f0d9550ccb45df8",
+      "source_tree": "7845b256119f32c93f284b436dfaca3f7ffa8620",
+      "source_git_blob": "c59b678832957f412141f4d5b22855baafa31da1",
+      "bytes": 9314,
+      "sha256": "b33d05f2a5173e8d169b2e640414fc6ed6542274d32409f138a8a3da44de60c0",
+      "git_blob": "c59b678832957f412141f4d5b22855baafa31da1",
+      "read_scope": "Complete original text read by root; analytical acceptance is separately scoped in the peer reviews.",
+      "local_link_policy": "Exact upstream bytes; relative links retain upstream meaning, not rewritten."
+    },
+    {
+      "canonical_path": "input/batch17-peer-review-exchangeable-transport-gap.md",
+      "source_repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/review-exchangeable-transport-gap.md",
+      "source_commit": "24ec79bc14b0d014a86616548f0d9550ccb45df8",
+      "source_tree": "7845b256119f32c93f284b436dfaca3f7ffa8620",
+      "source_git_blob": "0f65f6b2c47f36a335d09d2e36786d91a0752bfa",
+      "bytes": 6692,
+      "sha256": "3974a5e5cc59948580b9f1363a790be494a4b2ba6e57f68ca820d2159ad6eacd",
+      "git_blob": "0f65f6b2c47f36a335d09d2e36786d91a0752bfa",
+      "read_scope": "Complete original text read by root; analytical acceptance is separately scoped in the peer reviews.",
+      "local_link_policy": "Exact upstream bytes; relative links retain upstream meaning, not rewritten."
+    },
+    {
+      "canonical_path": "input/batch17-peer-review-wire-transport-invariance.md",
+      "source_repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/review-wire-transport-invariance.md",
+      "source_commit": "24ec79bc14b0d014a86616548f0d9550ccb45df8",
+      "source_tree": "7845b256119f32c93f284b436dfaca3f7ffa8620",
+      "source_git_blob": "028bfe4a462ea02ea1ad5b28a514c385bc5e4eaa",
+      "bytes": 10014,
+      "sha256": "babc855978f1f9398d7752ad0e034279bf989747aeaa26b715a7959d19c6b389",
+      "git_blob": "028bfe4a462ea02ea1ad5b28a514c385bc5e4eaa",
+      "read_scope": "Complete original text read by root; analytical acceptance is separately scoped in the peer reviews.",
+      "local_link_policy": "Exact upstream bytes; relative links retain upstream meaning, not rewritten."
+    },
+    {
+      "canonical_path": "input/batch17-peer-two-source-deletion-stability-sources.json",
+      "source_repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/input/sources/two-source-deletion-stability.json",
+      "source_commit": "24ec79bc14b0d014a86616548f0d9550ccb45df8",
+      "source_tree": "7845b256119f32c93f284b436dfaca3f7ffa8620",
+      "source_git_blob": "35a136bace18a25e3aa5279e1d0c79bd58be4e28",
+      "bytes": 5870,
+      "sha256": "12164cda6478a6e7ceb0676f19065a1a713ca7167f92decc2b0e8757e6384e7e",
+      "git_blob": "35a136bace18a25e3aa5279e1d0c79bd58be4e28",
+      "read_scope": "Complete original text read by root; analytical acceptance is separately scoped in the peer reviews.",
+      "local_link_policy": "Exact upstream bytes; relative links retain upstream meaning, not rewritten."
+    },
+    {
+      "canonical_path": "input/batch17-peer-replica-deletion-iteration.md",
+      "source_repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/replica-deletion-iteration.md",
+      "source_commit": "874d79e46dae54191e2227a9a500a8901da04b24",
+      "source_tree": "76fbf582a41a84aae0572d56bc189086aa0190f3",
+      "source_git_blob": "1f86ff555e55b3428ede262d2fde9a10c2028ce3",
+      "bytes": 18375,
+      "sha256": "1102940e58eda4dc1c73af45c53db67ece17eb2fe6d057d268ceac28f94e99cf",
+      "git_blob": "1f86ff555e55b3428ede262d2fde9a10c2028ce3",
+      "read_scope": "Complete original text read by root; analytical acceptance is separately scoped in the peer reviews.",
+      "local_link_policy": "Exact upstream bytes; relative links retain upstream meaning, not rewritten."
+    },
+    {
+      "canonical_path": "input/batch17-peer-review-replica-deletion-iteration.md",
+      "source_repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/review-replica-deletion-iteration.md",
+      "source_commit": "874d79e46dae54191e2227a9a500a8901da04b24",
+      "source_tree": "76fbf582a41a84aae0572d56bc189086aa0190f3",
+      "source_git_blob": "77bb618bf803567ccbf83475fd828a825e6a1bcf",
+      "bytes": 6289,
+      "sha256": "ffdaf174f8198c1002a80fc03e2a2c23ce2a787593fecbd2e43e6137368e81dd",
+      "git_blob": "77bb618bf803567ccbf83475fd828a825e6a1bcf",
+      "read_scope": "Complete original text read by root; analytical acceptance is separately scoped in the peer reviews.",
+      "local_link_policy": "Exact upstream bytes; relative links retain upstream meaning, not rewritten."
+    },
+    {
+      "canonical_path": "input/batch17-peer-replica-deletion-iteration-sources.json",
+      "source_repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/input/sources/replica-deletion-iteration.json",
+      "source_commit": "874d79e46dae54191e2227a9a500a8901da04b24",
+      "source_tree": "76fbf582a41a84aae0572d56bc189086aa0190f3",
+      "source_git_blob": "b428be79667f7bc52ca36a0d21d4404e3853d62d",
+      "bytes": 5736,
+      "sha256": "1c6eef575263b85b59628cc18d00ef9ad5489ae72989eefe6ebc640a0da45a4e",
+      "git_blob": "b428be79667f7bc52ca36a0d21d4404e3853d62d",
+      "read_scope": "Complete original text read by root; analytical acceptance is separately scoped in the peer reviews.",
+      "local_link_policy": "Exact upstream bytes; relative links retain upstream meaning, not rewritten."
+    }
+  ],
+  "main_proof_reviews": [
+    {
+      "proof": {
+        "canonical_path": "work/higher-annular-insertion.md",
+        "bytes": 30018,
+        "sha256": "05eaf7ffb0337ecf20378995376558c5a357cc4e668c2649f2d5f71c8b41aba1",
+        "git_blob": "b44260b1e272456b0bb331259c4a99cf83910e08"
+      },
+      "reviews": [
+        {
+          "canonical_path": "work/review-higher-annular-insertion-root.md",
+          "bytes": 15021,
+          "sha256": "f717d8bda4446ac4cc67b42ace3485061d6132a0b124defca178b5422cb6b01e",
+          "git_blob": "e8c5273735243d53f806010b7fe6b73af9e0db88"
+        }
+      ],
+      "accepted_scope": "HI1–HI41 auxiliary results; HI42 and HI43 unproved, HI44 conditional.",
+      "original_target_closed": false
+    },
+    {
+      "proof": {
+        "canonical_path": "work/full-current-boundary-source.md",
+        "bytes": 12272,
+        "sha256": "a05db79495e7d3fa7b8535cd67764470e71dab5e368f2843149492f64aca0f2c",
+        "git_blob": "c409a10e3dc66e9f5a43d6a271b9a6dbdec89108"
+      },
+      "reviews": [
+        {
+          "canonical_path": "work/review-full-current-boundary-source.md",
+          "bytes": 7556,
+          "sha256": "c4d9c804d2bc0d1ecaa88532a631b61dae4f50f704b0f79933d3397bd3aff6c6",
+          "git_blob": "3fa5b45019a784c95852cae6bf98995fc628016f"
+        },
+        {
+          "canonical_path": "work/review-higher-annular-insertion-root.md",
+          "bytes": 15021,
+          "sha256": "f717d8bda4446ac4cc67b42ace3485061d6132a0b124defca178b5422cb6b01e",
+          "git_blob": "e8c5273735243d53f806010b7fe6b73af9e0db88"
+        }
+      ],
+      "accepted_scope": "CP1–CP16 full-current conditioning only; no macroscopic arm assertion.",
+      "original_target_closed": false
+    },
+    {
+      "proof": {
+        "canonical_path": "work/native-dipole-translation.md",
+        "bytes": 25821,
+        "sha256": "c1acda267f5323de28ac48daf383cc980a84454d6079c1d44ec34bdb4c60de11",
+        "git_blob": "7096acdb47f50a8d2b8685dcad370929e93624dc"
+      },
+      "reviews": [
+        {
+          "canonical_path": "work/review-native-dipole-translation.md",
+          "bytes": 20096,
+          "sha256": "dfe8a2b722edc93b362e4ccccb72cb4d023ad96e9b582620015ece6f2ebc8e0b",
+          "git_blob": "453ae58a8cfb14d40a1f5021c33afc8c1646f050"
+        }
+      ],
+      "accepted_scope": "DT1–DT22 exact native obstruction; negative witness norm not uniform.",
+      "original_target_closed": false
+    },
+    {
+      "proof": {
+        "canonical_path": "work/sequence-scale-germ.md",
+        "bytes": 28760,
+        "sha256": "d217fb10cd9da018be7db157e9c38117e4fe6f712b4819405e622b9850914c8a",
+        "git_blob": "dd9c09ba93a021e22f8db686d06c747068ec2876"
+      },
+      "reviews": [
+        {
+          "canonical_path": "work/review-sequence-scale-germ.md",
+          "bytes": 16796,
+          "sha256": "8d78cc4ee2b965870e0257548c025a310add6e67211d2cb5eb128317db266bb4",
+          "git_blob": "c1899f068a0971af36bcd7fbc832fc85d313223e"
+        }
+      ],
+      "accepted_scope": "SG1–SG29 with source clarification; fixed bounded Lipschitz cylinders, no deterministic mean convergence.",
+      "original_target_closed": false
+    },
+    {
+      "proof": {
+        "canonical_path": "work/centered-endpoint-contraction.md",
+        "bytes": 15381,
+        "sha256": "fb0ebd6c5e0e203b9edfb0b34a38b75129bb2ab24df0530653a17d3b54abe165",
+        "git_blob": "61f3afa17da55f46c885f0ef7d8f4f7d5dcc5995"
+      },
+      "reviews": [
+        {
+          "canonical_path": "work/review-centered-endpoint-contraction.md",
+          "bytes": 16582,
+          "sha256": "5ac0ccbf28d216e45d99d4bedf7850be438ebcb412be82086fad70903d032c67",
+          "git_blob": "2f59855c8bee59b3538115f16fd3e18953437a16"
+        }
+      ],
+      "accepted_scope": "AC1–AC21 including final forcing rename and Schur bound; compression, not invariant subspace or scale map.",
+      "original_target_closed": false
+    },
+    {
+      "proof": {
+        "canonical_path": "work/endpoint-resolvent-interface.md",
+        "bytes": 16884,
+        "sha256": "62e138ab4faec3db0671b488c467a4691395e76432ccfa8d35d0239650cccf2c",
+        "git_blob": "f31537fa813eecdef9db30081d1fa1dded4bc6ac"
+      },
+      "reviews": [
+        {
+          "canonical_path": "work/review-endpoint-resolvent-interface.md",
+          "bytes": 11702,
+          "sha256": "99a15e7fc8fefd190a00a7c98e8e04f4a843552dcfe59ac757e49299c69c476d",
+          "git_blob": "f66907275ad0a7653a520a41e0b3aee3a5fcb7a6"
+        }
+      ],
+      "accepted_scope": "ER1–ER32 independently reviewed; ER33 sequence-origin proof independently reconstructed by root and flow.",
+      "original_target_closed": false
+    },
+    {
+      "proof": {
+        "canonical_path": "work/deterministic-scale-interface.md",
+        "bytes": 18137,
+        "sha256": "0658b996c85f9d4e77556d9b09dd8cdf9a100d6fa692a2bcc47c5c3820695886",
+        "git_blob": "50aaea5d98f0266a7b3c52adee8d99479c673a4e"
+      },
+      "reviews": [
+        {
+          "canonical_path": "work/review-deterministic-scale-interface.md",
+          "bytes": 8188,
+          "sha256": "0dd91ebca2c77204e95ecbe8e982f8ac77d0145b41b698ce2f97663b70797fa0",
+          "git_blob": "f0a5a3404e5e14919111b2c81a83050d3254a369"
+        }
+      ],
+      "accepted_scope": "DI1–DI25 complete; uniform polarized estimate without scale integrability.",
+      "original_target_closed": false
+    }
+  ],
+  "root_read_record": "input/batch17-root-read-record.json",
+  "scope_report": "work/review-seventeenth-batch-scope.md",
+  "scope_review": "work/review-seventeenth-batch-report.md",
+  "historical_identity_policy": "Frozen author/source ledgers can describe a review as pending or bind a pre-clarification name; exact historical files and canonical maps retain that record. The explicit final proof/review pairs above and final report review govern accepted content. No frozen predecessor is overwritten.",
+  "artifact_self_hash_exclusions": [
+    "input/seventeenth-batch-sources.json",
+    "checks/batch17-artifact-report.json"
+  ],
+  "publication_policy": "Fresh parent and complete tree comparison; non-forced expected-head update; every changed file read back and both hashes checked. No unrelated blob or peer unit modified.",
+  "mathematical_execution": {
+    "discovery_only": "checks/search_two_target_gain.py",
+    "record": "checks/two-target-gain-search-record.json",
+    "certified_counterexample_found": false,
+    "used_to_prove_theorem": false,
+    "rerun_by_root": false,
+    "other_math_programs_run": false
+  },
+  "prohibited_file_contents_read": false,
+  "verification_boundary": "Analytical derivations and scoped independent reviews are mathematical evidence. Metadata checks and Git identities are preservation evidence only, not formal certification.",
+  "metadata_gate_correction": {
+    "initial_report": "input/archive/batch17-artifact-report-before-link-fix.json",
+    "initial_checker": "input/archive/batch17-check-artifact-before-link-context.py",
+    "correction_record": "input/batch17-check-artifact-link-fix.json",
+    "first_run_failures": [
+      "Display-math [(I+K_t)a_t](x) was parsed as a Markdown link to x.",
+      "The same-run generated report link was checked before the initial report had been written."
+    ],
+    "passed_at_first_run": [
+      "374 unchanged baseline blobs",
+      "four exact overview restorations and replays",
+      "12 exact peer archives",
+      "declared local file set"
+    ],
+    "mathematical_manuscripts_changed": false,
+    "correction_scope": "Exclude explicit LaTex math spans from Markdown link parsing; allow only the validated report destination generated by this invocation. Other local links still require existence.",
+    "required_followup": "Run the corrected final metadata gate and keep its final report before publication."
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "scope": "Floating-point search for a negative fully averaged two-target source-insertion gain on small finite ferromagnetic graphs; not a theorem check or a critical simulation.",
+  "script": {
+    "path": "/workspace/scratch/721cd34a7607/batch17-current-search-gain.py",
+    "bytes": 3635,
+    "line_count": 89,
+    "sha256": "baf6a7adc3e5890678a45edbc5f40193798d4a04bcf2e67edeb426d5191cac12",
+    "git_blob": "ebb2d8974e012f9343cdc37984cd3dececfe4844"
+  },
+  "method": "Current root-component partition recursion from finite spin partition sums; fixed retained-color support is treated as connected geometry; all integer current multiplicities are summed analytically in those partition sums.",
+  "temperature_values": [
+    0.1,
+    0.2217,
+    0.5,
+    1.0,
+    2.0
+  ],
+  "critical_value_used": false,
+  "initial_rejected_output": "An unfiltered disconnected graph had an infeasible root-other source sector. Floating roundoff produced a spurious negative probability; that output was rejected, not used as evidence.",
+  "correction": "Added exact graph reachability screening before comparing source and vacuum probabilities.",
+  "observed_runs": [
+    {
+      "fixed_retained_support": false,
+      "attempted_random_trials_per_vertex_count": 1000,
+      "vertex_counts": [
+        4,
+        5,
+        6
+      ],
+      "disconnected_cases": "skipped after correction",
+      "negative_found": false
+    },
+    {
+      "fixed_retained_support": true,
+      "attempted_random_trials_per_vertex_count": 1500,
+      "vertex_counts": [
+        4,
+        5,
+        6
+      ],
+      "disconnected_cases": "skipped",
+      "negative_found": false
+    }
+  ],
+  "valid_comparison_count": "Not separately recorded; attempted random trials include skipped disconnected source cases.",
+  "certified_counterexample_found": false,
+  "supports_any_manuscript_theorem": false,
+  "analytical_negative_record": "The four-cycle H_2=-t^4 is derived separately by exact empty/full-polygon and two-path formulas; no numerical search output is used."
+}

@@ -1,0 +1,51 @@
+{
+  "schema": "ising-3.3.2-batch17-checker-link-context-fix-v1",
+  "scope": "Two metadata false positives only; no mathematical-file edits or mathematical validation.",
+  "old_checker": {
+    "path": "/workspace/scratch/721cd34a7607/batch17-check-artifact-before-link-context.py",
+    "bytes": 30926,
+    "sha256": "68598fea68fb79e8b354395f19ebc9cd3690302483e249b4ac466098ea8a0647",
+    "git_blob": "705bd78db8efdd0317141b1a248e4b5ac5e0552d"
+  },
+  "new_checker": {
+    "path": "/workspace/scratch/721cd34a7607/batch17-check-artifact.py",
+    "bytes": 31954,
+    "sha256": "0185e1b2a237d64fb3941046de806a1fac15d47c5422d212edb3a14f88b68a14",
+    "git_blob": "773b71414f7ad6f1c58fbc32c53aea2e6bbef40c"
+  },
+  "observed_gate_report": {
+    "path": "/workspace/scratch/721cd34a7607/ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/checks/batch17-artifact-report.json",
+    "bytes": 182858,
+    "sha256": "99e5920b3f3c6ecd8d20cd80516cc29776207c92babeb03afa91f05c6c8bd3b1",
+    "git_blob": "adea14961e684406582a15428b35fce912ce0da6",
+    "all_matched": false,
+    "failures": [
+      {
+        "reason": "unresolved own-unit relative link",
+        "path": "checks/README.md",
+        "target": "batch17-artifact-report.json"
+      },
+      {
+        "reason": "unresolved own-unit relative link",
+        "path": "work/deterministic-scale-interface.md",
+        "target": "x"
+      }
+    ]
+  },
+  "fixes": [
+    {
+      "observed_failure": "work/deterministic-scale-interface.md display-math matrix action was misparsed as a Markdown link with target x.",
+      "change": "Blank explicit single-backslash LaTeX inline and display math spans before either link pattern; retain string length and newline positions.",
+      "boundary": "No change to mathematical source bytes; prose links outside those delimited spans retain the existing parser and validation."
+    },
+    {
+      "observed_failure": "checks/README.md linked to checks/batch17-artifact-report.json before the first gate report was written.",
+      "change": "Accept the already confined current invocation report destination when pending generation; record generated_report_destination, pending_generation and accepted separately from actual existence.",
+      "boundary": "Only exact self.report_rel may be pending; every other local destination must already exist within the unit."
+    }
+  ],
+  "checker_executed_during_this_fix": false,
+  "new_tests_added_or_executed": false,
+  "repository_files_written": false,
+  "mathematical_files_modified": false
+}

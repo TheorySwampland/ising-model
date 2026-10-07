@@ -1,0 +1,106 @@
+{
+  "unit": "Ising 3.3.1",
+  "date": "2026-10-07",
+  "baseline": "24ec79bc14b0d014a86616548f0d9550ccb45df8",
+  "obligation": "O3",
+  "scope": "Full replica-difference identity, exact sixth balance, and logarithmically many true deletions without the disputed coupling monotonicity. No positive original critical defect.",
+  "result": [
+    "The original current-averaged two-deleted-replica difference law equals the original two-replica difference law tilted by (M+Mprime)^2/(2V).",
+    "For every real signed field h, E_Q f_deleted(h)^2=f_original(h)^2 Var_h(M)/V.",
+    "E_Q D_deleted=D+6 V^2 E_Q ell^2-kappa6/(2V), hence E_Q D_deleted<=4D by scalar Lee-Yang positivity.",
+    "Actual sequential deletion has expected relative variance loss at most min(1,2(4^m-1)delta/3); accepted packing has the separate geometric-series bound.",
+    "The compensated process D_j-6(V_0-V_j)^2 is a supermartingale, not a nonnegative one.",
+    "One final exact-envelope FK coupling transfers the cumulative loss to genuine deleted-field squared W2 with the original normalization."
+  ],
+  "assumption": [
+    "Finite free zero-field pair ferromagnet with finite nonnegative interactions.",
+    "Nonnegative source coefficients are inherited on each induced remainder.",
+    "Ordered G-weighted pairs and repeated source marks are retained.",
+    "Real tilted fields may be signed; the current source is nonnegative.",
+    "Source extinction is absorbing; denominators are never assigned at zero variance."
+  ],
+  "primary": [
+    {
+      "authors": "Aizenman; Duminil-Copin",
+      "identifier": "arXiv:1912.07973v4",
+      "url": "https://arxiv.org/html/1912.07973v4",
+      "location": "Section 3, (3.2)-(3.6), (3.11); Appendix A.1",
+      "used": "Finite current weights, switching and original deletion identity. Connected 2K coloring and the full replica identity are derived in the manuscript. No dimension-four limit."
+    },
+    {
+      "authors": "Newman; Wu",
+      "doi": "10.1007/s00220-019-03453-0",
+      "url": "https://link.springer.com/article/10.1007/s00220-019-03453-0",
+      "location": "Section 1 first paragraph; published Proposition 13 and its proof",
+      "used": "Explicit nonnegative weighted Ising Lee-Yang property and symmetric product representation. Only the scalar sixth-cumulant sign is used."
+    }
+  ],
+  "prior": [
+    {
+      "path": "work/two-source-deletion-stability.md",
+      "git_blob": "1359fc64341c374f7cca4f5a8858e208b87eabfa",
+      "used": "Section 4 exact deterministic-envelope coupling, re-inspected and re-executed unchanged."
+    },
+    {
+      "path": "work/sequential-source-packing.md",
+      "git_blob": "a97a1c1e09f4571576c58367fae04dda2f2626f4",
+      "used": "Complete component factorization, sequential accepted law and previous nonmonotone square-root continuity scope."
+    },
+    {
+      "path": "work/many-source-deletions.md",
+      "git_blob": "b4be6d4825b944f06efbd168497b6e8f07deb0b0",
+      "used": "Read qualified conditional linear budget; its CJN monotonicity is NOT imported. The present logarithmic horizon does not reinstate the former linear one."
+    }
+  ],
+  "verification": {
+    "kind": "Complete written derivation, self-review and exact finite computation; not independent mathematical or formal certification.",
+    "models": 8,
+    "counts": {
+      "compensated_drifts": 105,
+      "difference_law_atoms": 1475,
+      "difference_moments": 525,
+      "field_identities": 315,
+      "history_permutations": 958,
+      "iteration_steps": 44,
+      "nonextinct_induced_models": 105,
+      "stopping_bounds": 132
+    },
+    "file": {
+      "work/replica-deletion-iteration.md": {
+        "bytes": 18375,
+        "sha256": "1102940e58eda4dc1c73af45c53db67ece17eb2fe6d057d268ceac28f94e99cf",
+        "git_blob": "1f86ff555e55b3428ede262d2fde9a10c2028ce3"
+      },
+      "work/review-replica-deletion-iteration.md": {
+        "bytes": 6289,
+        "sha256": "ffdaf174f8198c1002a80fc03e2a2c23ce2a787593fecbd2e43e6137368e81dd",
+        "git_blob": "77bb618bf803567ccbf83475fd828a825e6a1bcf"
+      },
+      "checks/check_replica_deletion_iteration.py": {
+        "bytes": 13405,
+        "sha256": "06573c7289da801781303aeacc376d2a4041e2d2ba57f1e66765a98e781098ac",
+        "git_blob": "076e9664382ab0cc20a41dcfda78d0f0108ba8c5"
+      },
+      "output/replica-deletion-iteration-checks.json": {
+        "bytes": 12415,
+        "sha256": "63b2aa7c5cab2b33118f9e3ab8c4bd22d72e848b093ca245937b016c7cd7d4d2",
+        "git_blob": "438829aaddf3333c9aff70437d771f8d9e4d4a03"
+      }
+    },
+    "oracle": {
+      "path": "checks/check_separator_contact_signature.py",
+      "bytes": 19125,
+      "sha256": "b5a6410041d5229b25a50eff1a87e9673f855a732871e58c455963b5e0362bcc",
+      "git_blob": "9ab3874619ff610ade05e265ad67327175dabafe"
+    },
+    "replay": "Two final runs reproduce the same report byte-for-byte; the previous two-source checker also reproduces its unchanged report. Further isolated/postpublication replay is recorded separately.",
+    "negative_control": [
+      "Omitting the source-sum-square tilt changes the full difference law.",
+      "Dropping the sixth-cumulant subtraction changes the exact balance.",
+      "The average bound is not deterministic cumulant monotonicity.",
+      "Accepted marginal control is not independence; squared W2 is not total variation."
+    ]
+  },
+  "remaining_gap": "No spatial lower bound for cumulative variance loss at the actual critical source scale, no contradiction to the vanishing-defect branch, and no O1-O5 completion.",
+  "maintenance": "Only five new own-unit files. Ordinary Git failed DNS; complete-checkout consistency and central generated views remain unrun. Peer units and prior checkers unchanged."
+}

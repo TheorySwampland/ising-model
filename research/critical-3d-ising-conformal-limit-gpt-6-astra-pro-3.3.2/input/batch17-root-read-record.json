@@ -1,0 +1,764 @@
+{
+  "schema": "ising-3.3.2-batch17-root-read-v1",
+  "recorded_at_utc": "2026-10-07T06:27:27.039870+00:00",
+  "initial_checkpoint": "24ec79bc14b0d014a86616548f0d9550ccb45df8",
+  "later_checkpoint": "874d79e46dae54191e2227a9a500a8901da04b24",
+  "original_problem_status": "OPEN",
+  "prohibited_file_contents_read": false,
+  "retained_source_read": [
+    {
+      "repository_path": "AGENTS.md",
+      "checkpoint": "24ec79bc14b0d014a86616548f0d9550ccb45df8",
+      "bytes": 997,
+      "sha256": "afe333ebbc3f829b825e8687cf14fe4281a03f577c9cb0444e46990ce3ec6a92",
+      "git_blob": "a25aef365903faa0f4faed1f8b6255385620b25d",
+      "read_scope": "Complete current repository guide; no prohibited second-guide content read.",
+      "use": "Instructions only."
+    },
+    {
+      "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/ENTRY.md",
+      "checkpoint": "24ec79bc14b0d014a86616548f0d9550ccb45df8",
+      "bytes": 3159,
+      "sha256": "550fd7836f969dcda7af929c93cf24976bdbddffe59b5c11d0db093e9dfcbd5b",
+      "git_blob": "b84b6a5f8034785c81ecb7ef58c9bcf93d27511a",
+      "read_scope": "Complete.",
+      "use": "Own unit scope and original objective."
+    },
+    {
+      "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/input/problem.md",
+      "checkpoint": "24ec79bc14b0d014a86616548f0d9550ccb45df8",
+      "bytes": 2616,
+      "sha256": "21316aa9a66bea60c1372a682ac81416f84fa385c304cf0f89fe33d8a00ca816",
+      "git_blob": "f6353098d2c237c8bab5945f08eb0496ab962083",
+      "read_scope": "Complete.",
+      "use": "All original target quantifiers; unchanged and OPEN."
+    },
+    {
+      "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/output/status.md",
+      "checkpoint": "24ec79bc14b0d014a86616548f0d9550ccb45df8",
+      "bytes": 132402,
+      "sha256": "8aefc6018a09b70f2f9b0338f19cba1bcb1ddd2420105819aac361dce64b6da9",
+      "git_blob": "007970d1b8b9f5c9f3256d2406c4b12fc7623236",
+      "read_scope": "Complete current batch16 section and original-obligation table; historical remainder only partly read/searched.",
+      "use": "Baseline status, not a fresh complete historical audit."
+    },
+    {
+      "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/input/batch15-peer-3.3.3-quadratic-annular-source-comparison.md",
+      "checkpoint": "24ec79bc14b0d014a86616548f0d9550ccb45df8",
+      "bytes": 22695,
+      "sha256": "1d583e82a901b530d883d7ed09029d4cf89e26f8415f766051d39569541a6f0c",
+      "git_blob": "69250e88477e475c0659aa22615b92fb5910a8e0",
+      "read_scope": "Complete 522-line archived proof; initial 1–180 followed by full 175–522.",
+      "use": "Exact quadratic input, observed color, own normalizers, complete two-hit proof and fixed-order chain base."
+    },
+    {
+      "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-variance-density-envelope.md",
+      "checkpoint": "24ec79bc14b0d014a86616548f0d9550ccb45df8",
+      "bytes": 16371,
+      "sha256": "e34422b6d49b1fb63927f22433711346ecc5d5f480f60e8412413c4507d0498b",
+      "git_blob": "6b4be6a806115ad2a5baec4053527144ee73ea52",
+      "read_scope": "Lines 1–150, including complete section3 small-Fourier-cube proof; remainder not freshly read.",
+      "use": "Only the corrected all-ratio bridge is a new fresh source check."
+    },
+    {
+      "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/gaussian-pinning-residual.md",
+      "checkpoint": "24ec79bc14b0d014a86616548f0d9550ccb45df8",
+      "bytes": 26395,
+      "sha256": "5f355f4955e602cdfcbe8b35321d2f2709e0eaead45c182e13920dc3e50cc626",
+      "git_blob": "0c6f58edae860f97418ff68417417b3cfd7210f9",
+      "read_scope": "Fresh AT2–AT8 region, lines 520–635; other portions not freshly reread completely.",
+      "use": "Existing source-four Holder overlap and retained variance/deletion boundary."
+    },
+    {
+      "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-pinning-and-inverse-covariance.md",
+      "checkpoint": "24ec79bc14b0d014a86616548f0d9550ccb45df8",
+      "bytes": 11287,
+      "sha256": "2b7cbb698cec86d849cb1821beaf5bdf4a1bf2676f38d8386c7d7889e384a9b4",
+      "git_blob": "2bc89f0bad87a97b5d2d6909b7bd789ace4935ca",
+      "read_scope": "Fresh section7, lines136–178; not a complete fresh file read.",
+      "use": "Prior review of the overlap inequality."
+    },
+    {
+      "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-thermal-and-domain-sources.md",
+      "checkpoint": "24ec79bc14b0d014a86616548f0d9550ccb45df8",
+      "bytes": 11500,
+      "sha256": "3b6bcc992b0147b28e2baa9f4d1d2b86ee00cba7c9364a9d175bad3c0cfe5375",
+      "git_blob": "42edd6aae5ec6e9e0a85aec77660d64f3964dfd7",
+      "read_scope": "Complete 103 lines freshly read.",
+      "use": "Previously audited scalar FK sign selector; not relabeled new."
+    },
+    {
+      "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/native-history-forgetting.md",
+      "checkpoint": "24ec79bc14b0d014a86616548f0d9550ccb45df8",
+      "bytes": 23020,
+      "sha256": "0869b7876ddd42be48a3d9e7dffd61e5a7a96c208d320550d01c653baae0178c",
+      "git_blob": "14c8c1de19be2fc99ac6df42020191bc570aaf17",
+      "read_scope": "Complete freshly read.",
+      "use": "Retained native-history boundary and source-sensitivity context."
+    },
+    {
+      "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/fourth-cumulant-matrix-and-field-comparison.md",
+      "checkpoint": "24ec79bc14b0d014a86616548f0d9550ccb45df8",
+      "bytes": 18060,
+      "sha256": "616be76c80f1fcdb409dd86d67d75ff69b19a467e8d2bd397c8f0fa03b26e93a",
+      "git_blob": "0737ca3d32e3fbb2078b86e61830b2560bdb92c7",
+      "read_scope": "Targeted search by root this batch; complete required source slices independently freshly checked in branch records.",
+      "use": "Previously audited DSS source-slice input; no claim of fresh whole-file root audit."
+    },
+    {
+      "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/pair-palm-signed-flow.md",
+      "checkpoint": "24ec79bc14b0d014a86616548f0d9550ccb45df8",
+      "bytes": 28218,
+      "sha256": "a07afb6222807a51e336c6f5faf2f1fb11c0cf9e13878f827fc48acde720c2f3",
+      "git_blob": "201495cc415022cb4c2ef8d9d768270151648749",
+      "read_scope": "Retained previous complete root audit; branches freshly read complete RP1–RP22 this batch.",
+      "use": "Original pair/Palm/spectator normalizers and all-order signed flow."
+    },
+    {
+      "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/quantitative-current-mixing.md",
+      "checkpoint": "24ec79bc14b0d014a86616548f0d9550ccb45df8",
+      "bytes": 30797,
+      "sha256": "16f5264942b8601483867e43b642baf0a625faf605345ffb7b29898eda179c6b",
+      "git_blob": "8d0be7f535acafa29eb83295af7add58c5e5c9f1",
+      "read_scope": "Retained previous complete root audit; only relevant follow-up scopes freshly read in branches.",
+      "use": "Batch16 current-mixing theorem, not newly proved here."
+    },
+    {
+      "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/quantitative-annular-deficit.md",
+      "checkpoint": "24ec79bc14b0d014a86616548f0d9550ccb45df8",
+      "bytes": 18913,
+      "sha256": "264650f6065f3417fa5b00653e251bb9a58deb08ebfb410f5bb8bb3bcf92ac8b",
+      "git_blob": "9617e59493a831b6400763a2f31d5b8df6100582",
+      "read_scope": "Retained previous complete root audit.",
+      "use": "Batch16 actual tail and unconditioned C/log N exterior bound."
+    },
+    {
+      "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/mixing-normalization-interface.md",
+      "checkpoint": "24ec79bc14b0d014a86616548f0d9550ccb45df8",
+      "bytes": 10856,
+      "sha256": "b3979bcdae51781b08c96b466cf247b400ceff0b794302a495c93ee61ad40d78",
+      "git_blob": "3e9b71f5c6c75e0b6823219a5e987f4b24328a5b",
+      "read_scope": "Retained previous complete root audit; fresh complete flow-branch read recorded separately.",
+      "use": "Full law versus fixed variance amplitude separation."
+    },
+    {
+      "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/checks/check_sixteenth_batch_artifact.py",
+      "checkpoint": "24ec79bc14b0d014a86616548f0d9550ccb45df8",
+      "bytes": 8016,
+      "sha256": "948a13bf96dba9ef19227927d82037b301d6bb063f3978771f22f65234bdfc22",
+      "git_blob": "c3aafab6751a4181ea47089755bea2b2705a1eb5",
+      "read_scope": "Complete source read; not run.",
+      "use": "Metadata-check precedent only, not mathematical evidence."
+    }
+  ],
+  "new_artifact_read": [
+    {
+      "staging_file": "batch17-check-artifact.py",
+      "canonical_path": "checks/check_seventeenth_batch_artifact.py",
+      "bytes": 31954,
+      "sha256": "0185e1b2a237d64fb3941046de806a1fac15d47c5422d212edb3a14f88b68a14",
+      "git_blob": "773b71414f7ad6f1c58fbc32c53aea2e6bbef40c",
+      "copied_without_edit": true,
+      "root_read_scope": "Complete original checker and complete final link-context/generated-report correction diff read. Metadata only; no mathematical source changed."
+    },
+    {
+      "staging_file": "batch17-current-search-gain.py",
+      "canonical_path": "checks/search_two_target_gain.py",
+      "bytes": 3635,
+      "sha256": "baf6a7adc3e5890678a45edbc5f40193798d4a04bcf2e67edeb426d5191cac12",
+      "git_blob": "ebb2d8974e012f9343cdc37984cd3dececfe4844",
+      "copied_without_edit": true,
+      "root_read_scope": "Complete exploratory script read; not rerun by root and not used as theorem evidence."
+    },
+    {
+      "staging_file": "batch17-current-search-gain-record.json",
+      "canonical_path": "checks/two-target-gain-search-record.json",
+      "bytes": 2045,
+      "sha256": "e875e5ece6f1687db5110d5f3e805d7980d26e7853a3c150c8f3e7ac1413acc4",
+      "git_blob": "5b161c97e3b4f076ae2b961868efeb3e652c5fdb",
+      "copied_without_edit": true,
+      "root_read_scope": "Complete final source/review/run record read by root; branch primary reading claims stay attributed to that branch."
+    },
+    {
+      "staging_file": "batch17-artifact-report-before-link-fix.json",
+      "canonical_path": "input/archive/batch17-artifact-report-before-link-fix.json",
+      "bytes": 182858,
+      "sha256": "99e5920b3f3c6ecd8d20cd80516cc29776207c92babeb03afa91f05c6c8bd3b1",
+      "git_blob": "adea14961e684406582a15428b35fce912ce0da6",
+      "copied_without_edit": true,
+      "root_read_scope": "Exact first-run report preserved; complete failure list and summary inspected. Full metadata body fingerprinted, not claimed to be a semantic reading of every repeated identity entry."
+    },
+    {
+      "staging_file": "batch17-check-artifact-before-link-context.py",
+      "canonical_path": "input/archive/batch17-check-artifact-before-link-context.py",
+      "bytes": 30926,
+      "sha256": "68598fea68fb79e8b354395f19ebc9cd3690302483e249b4ac466098ea8a0647",
+      "git_blob": "705bd78db8efdd0317141b1a248e4b5ac5e0552d",
+      "copied_without_edit": true,
+      "root_read_scope": "Complete first installed checker read before its first run; preserved exact pre-correction bytes."
+    },
+    {
+      "staging_file": "batch17-flow-endpoint-resolvent-before-polarized-bound.md",
+      "canonical_path": "input/archive/batch17-flow-endpoint-resolvent-before-polarized-bound.md",
+      "bytes": 15260,
+      "sha256": "7adba494c6b90b8bdeff1c8b77dae77f7405eff3735896127c9bc4da40a30556",
+      "git_blob": "779ced87ec3c1bf4f383399bc81223c4fed8eaa4",
+      "copied_without_edit": true,
+      "root_read_scope": "Preserved historical freeze; final proof and complete recorded changes reviewed. No claim that root freshly reread every historical ledger."
+    },
+    {
+      "staging_file": "batch17-flow-endpoint-resolvent-ledger-before-polarized-bound.json",
+      "canonical_path": "input/archive/batch17-flow-endpoint-resolvent-ledger-before-polarized-bound.json",
+      "bytes": 11516,
+      "sha256": "d8337166b8462a0a19033f0d487135176d0704a8f807553d01e1b61571642af6",
+      "git_blob": "575e0711cd25b84f562e3ea15fc38d93a2042624",
+      "copied_without_edit": true,
+      "root_read_scope": "Preserved historical freeze; final proof and complete recorded changes reviewed. No claim that root freshly reread every historical ledger."
+    },
+    {
+      "staging_file": "batch17-flow-endpoint-resolvent-ledger-before-review-notation-refresh.json",
+      "canonical_path": "input/archive/batch17-flow-endpoint-resolvent-ledger-before-review-notation-refresh.json",
+      "bytes": 15411,
+      "sha256": "b40777fd75b8b8007d961c618a886e6411f17739d08fd1c116524e768e5b3a49",
+      "git_blob": "bcca9ee9b51bd535aa9c54c1daec37eb0d195d65",
+      "copied_without_edit": true,
+      "root_read_scope": "Preserved historical freeze; final proof and complete recorded changes reviewed. No claim that root freshly reread every historical ledger."
+    },
+    {
+      "staging_file": "batch17-flow-review-deterministic-interface-before-polarized-bound.md",
+      "canonical_path": "input/archive/batch17-flow-review-deterministic-interface-before-polarized-bound.md",
+      "bytes": 5883,
+      "sha256": "bd3c537cc69c62f52df4c1b71f856cf085c2d19899b45adbd8f2cef5f9cf4a10",
+      "git_blob": "eb09ec94f14aaca05fdfce161efd19697a66cca4",
+      "copied_without_edit": true,
+      "root_read_scope": "Preserved historical freeze; final proof and complete recorded changes reviewed. No claim that root freshly reread every historical ledger."
+    },
+    {
+      "staging_file": "batch17-sequence-deterministic-interface-before-polarized-bound.md",
+      "canonical_path": "input/archive/batch17-sequence-deterministic-interface-before-polarized-bound.md",
+      "bytes": 13124,
+      "sha256": "a655b39c46b95eee73bcff2f682305e5f083af67b53c13d4773bc5824f7be289",
+      "git_blob": "26c19dcbe84fe6748abc9ea9778539cc67579edf",
+      "copied_without_edit": true,
+      "root_read_scope": "Preserved historical freeze; final proof and complete recorded changes reviewed. No claim that root freshly reread every historical ledger."
+    },
+    {
+      "staging_file": "batch17-sequence-review-endpoint-resolvent-before-cumulant-notation.json",
+      "canonical_path": "input/archive/batch17-sequence-review-endpoint-resolvent-before-cumulant-notation.json",
+      "bytes": 4490,
+      "sha256": "c087f5098464ed6d26a61e8b493220bceec7a088bd8512034d861c41d3bd57d2",
+      "git_blob": "87a364393b0dcce7734d4954eac09ac6e67cad7a",
+      "copied_without_edit": true,
+      "root_read_scope": "Preserved historical freeze; final proof and complete recorded changes reviewed. No claim that root freshly reread every historical ledger."
+    },
+    {
+      "staging_file": "batch17-sequence-review-endpoint-resolvent-before-cumulant-notation.md",
+      "canonical_path": "input/archive/batch17-sequence-review-endpoint-resolvent-before-cumulant-notation.md",
+      "bytes": 11692,
+      "sha256": "58bc9b4adc7305a3e5b6819403ba5a1f3337c3d579723d878e0b6a2e4d302c81",
+      "git_blob": "dae58dd12a8502d5a2ffbee8a8b6ddea6cd243c2",
+      "copied_without_edit": true,
+      "root_read_scope": "Preserved historical freeze; final proof and complete recorded changes reviewed. No claim that root freshly reread every historical ledger."
+    },
+    {
+      "staging_file": "batch17-sequence-scale-germ-before-source-clarification.md",
+      "canonical_path": "input/archive/batch17-sequence-scale-germ-before-source-clarification.md",
+      "bytes": 27528,
+      "sha256": "ae6ae2e27a48e3fca7f45e95ed4f137352c7e5470a7edc2e8da4469e8c15f373",
+      "git_blob": "3ef81c7c928b2ebb71e0754fcb693470d7cc503a",
+      "copied_without_edit": true,
+      "root_read_scope": "Preserved historical freeze; final proof and complete recorded changes reviewed. No claim that root freshly reread every historical ledger."
+    },
+    {
+      "staging_file": "batch17-sequence-source-ledger-before-clarification.json",
+      "canonical_path": "input/archive/batch17-sequence-source-ledger-before-clarification.json",
+      "bytes": 9658,
+      "sha256": "c57d687bded3b936b5974824e93e500f5a99d637299e298996bb3a16d178fcc2",
+      "git_blob": "a20137376d0bd534c5c3e5b18b0b1cad517133a8",
+      "copied_without_edit": true,
+      "root_read_scope": "Preserved historical freeze; final proof and complete recorded changes reviewed. No claim that root freshly reread every historical ledger."
+    },
+    {
+      "staging_file": "batch17-check-artifact-link-fix.json",
+      "canonical_path": "input/batch17-check-artifact-link-fix.json",
+      "bytes": 2546,
+      "sha256": "553512c9fc0530cf7aed47fd84be4736c9b1a83d960b1c2ce6177454f96b09bb",
+      "git_blob": "ff1ca39af587916134e841f30e2e1309e912a7de",
+      "copied_without_edit": true,
+      "root_read_scope": "Complete final correction ledger read; two metadata parsing failures and the limited fix scope checked."
+    },
+    {
+      "staging_file": "batch17-checks-addition.md",
+      "canonical_path": "input/batch17-checks-addition.md",
+      "bytes": 1965,
+      "sha256": "4ce8adec443706ddb02b0346ca62a14d9c15a360d3929dfe7da24af539200c52",
+      "git_blob": "0298bbbcf0cb5f70cd4e27b69bb831d8fe2fb930",
+      "copied_without_edit": true,
+      "root_read_scope": "Complete final overview fragment and final mathematical changes read; report reviewer independently checked scope."
+    },
+    {
+      "staging_file": "batch17-current-review-batch-scope.json",
+      "canonical_path": "input/batch17-current-review-batch-scope.json",
+      "bytes": 18557,
+      "sha256": "77d0658f534236d03a4c185099fec0367d76f390d7291ffafdd34a14a790288f",
+      "git_blob": "c95aacb215164a172ac093c7a48efa75d795628b",
+      "copied_without_edit": true,
+      "root_read_scope": "Complete final source/review/run record read by root; branch primary reading claims stay attributed to that branch."
+    },
+    {
+      "staging_file": "batch17-current-review-replica-deletion-iteration-sources.json",
+      "canonical_path": "input/batch17-current-review-replica-deletion-iteration-sources.json",
+      "bytes": 8128,
+      "sha256": "e28ae1c0d0adb8e768f2bf771d86614262f2aa45d0370e87a2b64ea5d8e6eb90",
+      "git_blob": "c277ace3086f133bfaa5986f2cc685cbaceeea4f",
+      "copied_without_edit": true,
+      "root_read_scope": "Complete final source/review/run record read by root; branch primary reading claims stay attributed to that branch."
+    },
+    {
+      "staging_file": "batch17-current-source-ledger.json",
+      "canonical_path": "input/batch17-current-source-ledger.json",
+      "bytes": 15505,
+      "sha256": "2a4cf0a069c89a3004991187780eafa28fcd00ede6d690e82a46853de314e7fc",
+      "git_blob": "edcc750d68fd53f4351e7cc96ce0d50fe17bbefe",
+      "copied_without_edit": true,
+      "root_read_scope": "Complete final source/review/run record read by root; branch primary reading claims stay attributed to that branch."
+    },
+    {
+      "staging_file": "batch17-flow-cross-review-ledger.json",
+      "canonical_path": "input/batch17-flow-cross-review-ledger.json",
+      "bytes": 13609,
+      "sha256": "9691a30a10263f4368c3983b4ea997b6ab94624a9016499e921e954b56767910",
+      "git_blob": "379f22378ca7c51385ebb9cab8226b95676f48dc",
+      "copied_without_edit": true,
+      "root_read_scope": "Complete final source/review/run record read by root; branch primary reading claims stay attributed to that branch."
+    },
+    {
+      "staging_file": "batch17-flow-endpoint-resolvent-ledger.json",
+      "canonical_path": "input/batch17-flow-endpoint-resolvent-ledger.json",
+      "bytes": 17956,
+      "sha256": "d067bf14db46a42b678a10333829cf4828d74965ace901c4ac0e385986e452fe",
+      "git_blob": "209f8140a15373d44c4d09bc39ecefd0ada9a37a",
+      "copied_without_edit": true,
+      "root_read_scope": "Complete final source/review/run record read by root; branch primary reading claims stay attributed to that branch."
+    },
+    {
+      "staging_file": "batch17-flow-source-ledger.json",
+      "canonical_path": "input/batch17-flow-source-ledger.json",
+      "bytes": 18325,
+      "sha256": "24eb6768075ca83439ac75a2029a03daebac4d878c0bc00067dbcfad148215ef",
+      "git_blob": "3b4f320048b0ddf83af0b26aea62bbb7dfe45d24",
+      "copied_without_edit": true,
+      "root_read_scope": "Complete final source/review/run record read by root; branch primary reading claims stay attributed to that branch."
+    },
+    {
+      "staging_file": "batch17-peer-exchangeable-transport-gap.md",
+      "canonical_path": "input/batch17-peer-exchangeable-transport-gap.md",
+      "bytes": 18805,
+      "sha256": "55d2fdf0a62a18798f9d90f686927a8f1f0da03c6a8ad966c101442db4c036d7",
+      "git_blob": "3c884e31998fc3c058417c750cf06839396a956b",
+      "copied_without_edit": true,
+      "root_read_scope": "Complete pinned original proof/review/source record read; acceptance scoped separately."
+    },
+    {
+      "staging_file": "batch17-peer-replica-deletion-iteration-sources.json",
+      "canonical_path": "input/batch17-peer-replica-deletion-iteration-sources.json",
+      "bytes": 5736,
+      "sha256": "1c6eef575263b85b59628cc18d00ef9ad5489ae72989eefe6ebc640a0da45a4e",
+      "git_blob": "b428be79667f7bc52ca36a0d21d4404e3853d62d",
+      "copied_without_edit": true,
+      "root_read_scope": "Complete pinned original proof/review/source record read; acceptance scoped separately."
+    },
+    {
+      "staging_file": "batch17-peer-replica-deletion-iteration.md",
+      "canonical_path": "input/batch17-peer-replica-deletion-iteration.md",
+      "bytes": 18375,
+      "sha256": "1102940e58eda4dc1c73af45c53db67ece17eb2fe6d057d268ceac28f94e99cf",
+      "git_blob": "1f86ff555e55b3428ede262d2fde9a10c2028ce3",
+      "copied_without_edit": true,
+      "root_read_scope": "Complete pinned original proof/review/source record read; acceptance scoped separately."
+    },
+    {
+      "staging_file": "batch17-peer-review-exchangeable-transport-gap.md",
+      "canonical_path": "input/batch17-peer-review-exchangeable-transport-gap.md",
+      "bytes": 6692,
+      "sha256": "3974a5e5cc59948580b9f1363a790be494a4b2ba6e57f68ca820d2159ad6eacd",
+      "git_blob": "0f65f6b2c47f36a335d09d2e36786d91a0752bfa",
+      "copied_without_edit": true,
+      "root_read_scope": "Complete pinned original proof/review/source record read; acceptance scoped separately."
+    },
+    {
+      "staging_file": "batch17-peer-review-replica-deletion-iteration.md",
+      "canonical_path": "input/batch17-peer-review-replica-deletion-iteration.md",
+      "bytes": 6289,
+      "sha256": "ffdaf174f8198c1002a80fc03e2a2c23ce2a787593fecbd2e43e6137368e81dd",
+      "git_blob": "77bb618bf803567ccbf83475fd828a825e6a1bcf",
+      "copied_without_edit": true,
+      "root_read_scope": "Complete pinned original proof/review/source record read; acceptance scoped separately."
+    },
+    {
+      "staging_file": "batch17-peer-review-screened-deletion-response.md",
+      "canonical_path": "input/batch17-peer-review-screened-deletion-response.md",
+      "bytes": 9314,
+      "sha256": "b33d05f2a5173e8d169b2e640414fc6ed6542274d32409f138a8a3da44de60c0",
+      "git_blob": "c59b678832957f412141f4d5b22855baafa31da1",
+      "copied_without_edit": true,
+      "root_read_scope": "Complete pinned original proof/review/source record read; acceptance scoped separately."
+    },
+    {
+      "staging_file": "batch17-peer-review-two-source-deletion-stability.md",
+      "canonical_path": "input/batch17-peer-review-two-source-deletion-stability.md",
+      "bytes": 6288,
+      "sha256": "db1f71d1bb019b35d0d76f14ed4346523fa50a959eac6ca1ef72802e7910d5ba",
+      "git_blob": "fd0c599ffb00290ab903fa9ad50975e5a143f7c7",
+      "copied_without_edit": true,
+      "root_read_scope": "Complete pinned original proof/review/source record read; acceptance scoped separately."
+    },
+    {
+      "staging_file": "batch17-peer-review-wire-transport-invariance.md",
+      "canonical_path": "input/batch17-peer-review-wire-transport-invariance.md",
+      "bytes": 10014,
+      "sha256": "babc855978f1f9398d7752ad0e034279bf989747aeaa26b715a7959d19c6b389",
+      "git_blob": "028bfe4a462ea02ea1ad5b28a514c385bc5e4eaa",
+      "copied_without_edit": true,
+      "root_read_scope": "Complete pinned original proof/review/source record read; acceptance scoped separately."
+    },
+    {
+      "staging_file": "batch17-peer-screened-deletion-response.md",
+      "canonical_path": "input/batch17-peer-screened-deletion-response.md",
+      "bytes": 24129,
+      "sha256": "5e38bbe625d276853b8e4fbdc2d85eb5d850851ab9b9a1160a33c5364e571c05",
+      "git_blob": "40f45841803330e05faa715bf47a154973f7d300",
+      "copied_without_edit": true,
+      "root_read_scope": "Complete pinned original proof/review/source record read; acceptance scoped separately."
+    },
+    {
+      "staging_file": "batch17-peer-two-source-deletion-stability-sources.json",
+      "canonical_path": "input/batch17-peer-two-source-deletion-stability-sources.json",
+      "bytes": 5870,
+      "sha256": "12164cda6478a6e7ceb0676f19065a1a713ca7167f92decc2b0e8757e6384e7e",
+      "git_blob": "35a136bace18a25e3aa5279e1d0c79bd58be4e28",
+      "copied_without_edit": true,
+      "root_read_scope": "Complete pinned original proof/review/source record read; acceptance scoped separately."
+    },
+    {
+      "staging_file": "batch17-peer-two-source-deletion-stability.md",
+      "canonical_path": "input/batch17-peer-two-source-deletion-stability.md",
+      "bytes": 18891,
+      "sha256": "4fb3dc4fed3b746c427b00a365668e7b8e3b6c0e4522c8980f80f53a9e2e247c",
+      "git_blob": "1359fc64341c374f7cca4f5a8858e208b87eabfa",
+      "copied_without_edit": true,
+      "root_read_scope": "Complete pinned original proof/review/source record read; acceptance scoped separately."
+    },
+    {
+      "staging_file": "batch17-peer-wire-transport-invariance.md",
+      "canonical_path": "input/batch17-peer-wire-transport-invariance.md",
+      "bytes": 26109,
+      "sha256": "fc5653edf6ce4a941667c9a4f66bca1203f2119ab6d0e9007d495b111b4230c5",
+      "git_blob": "278aff2e857adf655e66267bc92c2fca0f3b842e",
+      "copied_without_edit": true,
+      "root_read_scope": "Complete pinned original proof/review/source record read; acceptance scoped separately."
+    },
+    {
+      "staging_file": "batch17-readme-addition.md",
+      "canonical_path": "input/batch17-readme-addition.md",
+      "bytes": 6365,
+      "sha256": "d52c8d10c4a12cc27a8e3170a903a248fca6c9d56b2046a0f3ceddbcec8f0486",
+      "git_blob": "c21a999ed83fe0fffc2ca0dcd35dae672095138a",
+      "copied_without_edit": true,
+      "root_read_scope": "Complete final overview fragment and final mathematical changes read; report reviewer independently checked scope."
+    },
+    {
+      "staging_file": "batch17-sequence-deterministic-interface-ledger.json",
+      "canonical_path": "input/batch17-sequence-deterministic-interface-ledger.json",
+      "bytes": 6098,
+      "sha256": "5c29d8f4bed8742fd22784af6dc70ab5d1345e57cae2d487a8db36b652f7d0dc",
+      "git_blob": "0243081bd4bb898bf156b8841bff3898d91a3ca1",
+      "copied_without_edit": true,
+      "root_read_scope": "Complete final source/review/run record read by root; branch primary reading claims stay attributed to that branch."
+    },
+    {
+      "staging_file": "batch17-sequence-review-endpoint-resolvent.json",
+      "canonical_path": "input/batch17-sequence-review-endpoint-resolvent.json",
+      "bytes": 5344,
+      "sha256": "1f41bf8b1ec66bcd813c64b126ff37934c8a58624426e1d5d280617ce795dd23",
+      "git_blob": "5b93155c7054c600dcd0df8e366e391c3957f736",
+      "copied_without_edit": true,
+      "root_read_scope": "Complete final source/review/run record read by root; branch primary reading claims stay attributed to that branch."
+    },
+    {
+      "staging_file": "batch17-sequence-review-native-dipole-translation.json",
+      "canonical_path": "input/batch17-sequence-review-native-dipole-translation.json",
+      "bytes": 11723,
+      "sha256": "d1d7bf552f0b4195037a8c7336e22e6c88ed846f6c1e77ba444d480bfdf02754",
+      "git_blob": "5e654a8897d266a1a4a7279561ff0fa009f2f710",
+      "copied_without_edit": true,
+      "root_read_scope": "Complete final source/review/run record read by root; branch primary reading claims stay attributed to that branch."
+    },
+    {
+      "staging_file": "batch17-sequence-source-ledger.json",
+      "canonical_path": "input/batch17-sequence-source-ledger.json",
+      "bytes": 11741,
+      "sha256": "3e26d221076c86a8bd6bb92e4676495e1f0be7a56bed19578bde217daefb5637",
+      "git_blob": "c0bd076c255af6138dfda7902cff942bd824448c",
+      "copied_without_edit": true,
+      "root_read_scope": "Complete final source/review/run record read by root; branch primary reading claims stay attributed to that branch."
+    },
+    {
+      "staging_file": "batch17-source-audit-addition.md",
+      "canonical_path": "input/batch17-source-audit-addition.md",
+      "bytes": 7601,
+      "sha256": "d7dae695ad4eb11845f251dc0ec3d743a1f5734988e3d2b20adee3e006a3ae27",
+      "git_blob": "3ee8b2955adec604e81076370266cf7cd35c7827",
+      "copied_without_edit": true,
+      "root_read_scope": "Complete final overview fragment and final mathematical changes read; report reviewer independently checked scope."
+    },
+    {
+      "staging_file": "batch17-status-addition.md",
+      "canonical_path": "input/batch17-status-addition.md",
+      "bytes": 11569,
+      "sha256": "c50b813a5f3b12add3d986fb9622b64449423f45045930285670504533a5f79a",
+      "git_blob": "4b40493262f41bfc381e0a95a110df3b093cbaff",
+      "copied_without_edit": true,
+      "root_read_scope": "Complete final overview fragment and final mathematical changes read; report reviewer independently checked scope."
+    },
+    {
+      "staging_file": "batch17-root-centered-endpoint-contraction.md",
+      "canonical_path": "work/centered-endpoint-contraction.md",
+      "bytes": 15381,
+      "sha256": "fb0ebd6c5e0e203b9edfb0b34a38b75129bb2ab24df0530653a17d3b54abe165",
+      "git_blob": "61f3afa17da55f46c885f0ef7d8f4f7d5dcc5995",
+      "copied_without_edit": true,
+      "root_read_scope": "Complete final manuscript read, or complete predecessor plus every final mathematical/source change. Separate analytical reports specify authorship and the actual independent-reconstruction scope."
+    },
+    {
+      "staging_file": "batch17-sequence-deterministic-interface.md",
+      "canonical_path": "work/deterministic-scale-interface.md",
+      "bytes": 18137,
+      "sha256": "0658b996c85f9d4e77556d9b09dd8cdf9a100d6fa692a2bcc47c5c3820695886",
+      "git_blob": "50aaea5d98f0266a7b3c52adee8d99479c673a4e",
+      "copied_without_edit": true,
+      "root_read_scope": "Complete final manuscript read, or complete predecessor plus every final mathematical/source change. Separate analytical reports specify authorship and the actual independent-reconstruction scope."
+    },
+    {
+      "staging_file": "batch17-flow-endpoint-resolvent-interface.md",
+      "canonical_path": "work/endpoint-resolvent-interface.md",
+      "bytes": 16884,
+      "sha256": "62e138ab4faec3db0671b488c467a4691395e76432ccfa8d35d0239650cccf2c",
+      "git_blob": "f31537fa813eecdef9db30081d1fa1dded4bc6ac",
+      "copied_without_edit": true,
+      "root_read_scope": "Complete final manuscript read, or complete predecessor plus every final mathematical/source change. Separate analytical reports specify authorship and the actual independent-reconstruction scope."
+    },
+    {
+      "staging_file": "batch17-current-cut-source-proliferation.md",
+      "canonical_path": "work/full-current-boundary-source.md",
+      "bytes": 12272,
+      "sha256": "a05db79495e7d3fa7b8535cd67764470e71dab5e368f2843149492f64aca0f2c",
+      "git_blob": "c409a10e3dc66e9f5a43d6a271b9a6dbdec89108",
+      "copied_without_edit": true,
+      "root_read_scope": "Complete final manuscript read, or complete predecessor plus every final mathematical/source change. Separate analytical reports specify authorship and the actual independent-reconstruction scope."
+    },
+    {
+      "staging_file": "batch17-current-higher-insertion.md",
+      "canonical_path": "work/higher-annular-insertion.md",
+      "bytes": 30018,
+      "sha256": "05eaf7ffb0337ecf20378995376558c5a357cc4e668c2649f2d5f71c8b41aba1",
+      "git_blob": "b44260b1e272456b0bb331259c4a99cf83910e08",
+      "copied_without_edit": true,
+      "root_read_scope": "Complete final manuscript read, or complete predecessor plus every final mathematical/source change. Separate analytical reports specify authorship and the actual independent-reconstruction scope."
+    },
+    {
+      "staging_file": "batch17-flow-native-dipole-translation.md",
+      "canonical_path": "work/native-dipole-translation.md",
+      "bytes": 25821,
+      "sha256": "c1acda267f5323de28ac48daf383cc980a84454d6079c1d44ec34bdb4c60de11",
+      "git_blob": "7096acdb47f50a8d2b8685dcad370929e93624dc",
+      "copied_without_edit": true,
+      "root_read_scope": "Complete final manuscript read, or complete predecessor plus every final mathematical/source change. Separate analytical reports specify authorship and the actual independent-reconstruction scope."
+    },
+    {
+      "staging_file": "batch17-current-review-centered-endpoint-contraction.md",
+      "canonical_path": "work/review-centered-endpoint-contraction.md",
+      "bytes": 16582,
+      "sha256": "5ac0ccbf28d216e45d99d4bedf7850be438ebcb412be82086fad70903d032c67",
+      "git_blob": "2f59855c8bee59b3538115f16fd3e18953437a16",
+      "copied_without_edit": true,
+      "root_read_scope": "Complete final manuscript read, or complete predecessor plus every final mathematical/source change. Separate analytical reports specify authorship and the actual independent-reconstruction scope."
+    },
+    {
+      "staging_file": "batch17-flow-review-deterministic-interface.md",
+      "canonical_path": "work/review-deterministic-scale-interface.md",
+      "bytes": 8188,
+      "sha256": "0dd91ebca2c77204e95ecbe8e982f8ac77d0145b41b698ce2f97663b70797fa0",
+      "git_blob": "f0a5a3404e5e14919111b2c81a83050d3254a369",
+      "copied_without_edit": true,
+      "root_read_scope": "Complete final manuscript read, or complete predecessor plus every final mathematical/source change. Separate analytical reports specify authorship and the actual independent-reconstruction scope."
+    },
+    {
+      "staging_file": "batch17-sequence-review-endpoint-resolvent.md",
+      "canonical_path": "work/review-endpoint-resolvent-interface.md",
+      "bytes": 11702,
+      "sha256": "99a15e7fc8fefd190a00a7c98e8e04f4a843552dcfe59ac757e49299c69c476d",
+      "git_blob": "f66907275ad0a7653a520a41e0b3aee3a5fcb7a6",
+      "copied_without_edit": true,
+      "root_read_scope": "Complete final manuscript read, or complete predecessor plus every final mathematical/source change. Separate analytical reports specify authorship and the actual independent-reconstruction scope."
+    },
+    {
+      "staging_file": "batch17-flow-review-cut-source-proliferation.md",
+      "canonical_path": "work/review-full-current-boundary-source.md",
+      "bytes": 7556,
+      "sha256": "c4d9c804d2bc0d1ecaa88532a631b61dae4f50f704b0f79933d3397bd3aff6c6",
+      "git_blob": "3fa5b45019a784c95852cae6bf98995fc628016f",
+      "copied_without_edit": true,
+      "root_read_scope": "Complete final manuscript read, or complete predecessor plus every final mathematical/source change. Separate analytical reports specify authorship and the actual independent-reconstruction scope."
+    },
+    {
+      "staging_file": "batch17-root-review-higher-insertion.md",
+      "canonical_path": "work/review-higher-annular-insertion-root.md",
+      "bytes": 15021,
+      "sha256": "f717d8bda4446ac4cc67b42ace3485061d6132a0b124defca178b5422cb6b01e",
+      "git_blob": "e8c5273735243d53f806010b7fe6b73af9e0db88",
+      "copied_without_edit": true,
+      "root_read_scope": "Complete final manuscript read, or complete predecessor plus every final mathematical/source change. Separate analytical reports specify authorship and the actual independent-reconstruction scope."
+    },
+    {
+      "staging_file": "batch17-sequence-review-native-dipole-translation.md",
+      "canonical_path": "work/review-native-dipole-translation.md",
+      "bytes": 20096,
+      "sha256": "dfe8a2b722edc93b362e4ccccb72cb4d023ad96e9b582620015ece6f2ebc8e0b",
+      "git_blob": "453ae58a8cfb14d40a1f5021c33afc8c1646f050",
+      "copied_without_edit": true,
+      "root_read_scope": "Complete final manuscript read, or complete predecessor plus every final mathematical/source change. Separate analytical reports specify authorship and the actual independent-reconstruction scope."
+    },
+    {
+      "staging_file": "batch17-root-peer-review.md",
+      "canonical_path": "work/review-peer-deletion-transport.md",
+      "bytes": 18802,
+      "sha256": "7cae66fc447c5e196ad985a5b561cb5af0bf0f79f7d8f05a3c5ccaf05790653e",
+      "git_blob": "cbdd222e41c54e14ae5693cb41bae7ed06c3dc82",
+      "copied_without_edit": true,
+      "root_read_scope": "Complete final manuscript read, or complete predecessor plus every final mathematical/source change. Separate analytical reports specify authorship and the actual independent-reconstruction scope."
+    },
+    {
+      "staging_file": "batch17-current-review-replica-deletion-iteration.md",
+      "canonical_path": "work/review-replica-deletion-iteration.md",
+      "bytes": 11693,
+      "sha256": "9b6677a2c2dafcb3558a72febbc1078eaea026fcfa4aee56fbee5c35b1c15fd2",
+      "git_blob": "c35f052e06d5c2dd362ac025584b00191eaaac16",
+      "copied_without_edit": true,
+      "root_read_scope": "Complete final manuscript read, or complete predecessor plus every final mathematical/source change. Separate analytical reports specify authorship and the actual independent-reconstruction scope."
+    },
+    {
+      "staging_file": "batch17-flow-review-sequence-scale-germ.md",
+      "canonical_path": "work/review-sequence-scale-germ.md",
+      "bytes": 16796,
+      "sha256": "8d78cc4ee2b965870e0257548c025a310add6e67211d2cb5eb128317db266bb4",
+      "git_blob": "c1899f068a0971af36bcd7fbc832fc85d313223e",
+      "copied_without_edit": true,
+      "root_read_scope": "Complete final manuscript read, or complete predecessor plus every final mathematical/source change. Separate analytical reports specify authorship and the actual independent-reconstruction scope."
+    },
+    {
+      "staging_file": "batch17-current-review-batch-scope.md",
+      "canonical_path": "work/review-seventeenth-batch-report.md",
+      "bytes": 17896,
+      "sha256": "bc71808c8091b0272da6176af8bf47bfda207e1db9e7f878c1d1dd50f63815cb",
+      "git_blob": "f5ec454366276843653f13648a013b96f4adc11d",
+      "copied_without_edit": true,
+      "root_read_scope": "Complete final manuscript read, or complete predecessor plus every final mathematical/source change. Separate analytical reports specify authorship and the actual independent-reconstruction scope."
+    },
+    {
+      "staging_file": "batch17-root-scope.md",
+      "canonical_path": "work/review-seventeenth-batch-scope.md",
+      "bytes": 21686,
+      "sha256": "e4fbd91f1b8dd13cb6c1e56742e8df56dbdd64b176620b06fd20dc6fbaa39b50",
+      "git_blob": "be7048042981be3129f5149f6472539763959a75",
+      "copied_without_edit": true,
+      "root_read_scope": "Complete final manuscript read, or complete predecessor plus every final mathematical/source change. Separate analytical reports specify authorship and the actual independent-reconstruction scope."
+    },
+    {
+      "staging_file": "batch17-sequence-scale-germ.md",
+      "canonical_path": "work/sequence-scale-germ.md",
+      "bytes": 28760,
+      "sha256": "d217fb10cd9da018be7db157e9c38117e4fe6f712b4819405e622b9850914c8a",
+      "git_blob": "dd9c09ba93a021e22f8db686d06c747068ec2876",
+      "copied_without_edit": true,
+      "root_read_scope": "Complete final manuscript read, or complete predecessor plus every final mathematical/source change. Separate analytical reports specify authorship and the actual independent-reconstruction scope."
+    }
+  ],
+  "primary_read": [
+    {
+      "url": "https://arxiv.org/html/2107.09243v3",
+      "authors": "Ding–Song–Sun",
+      "root_fresh_scope": "Theorem1.1, complete finite section2 induction including Lemma2.1, Corollary1.3 and its complete first proof; alternative proof only through the recorded display region, not claimed complete.",
+      "adopted": "Scalar covariance maximum at zero along signed finite rays, then fixed nonnegative-source Hessian slice. No full pair-space PSD or field Loewner assertion.",
+      "root_refs": [
+        "turn535view0",
+        "turn543view0",
+        "turn544view0",
+        "turn544view1",
+        "turn544view2",
+        "turn547view0"
+      ]
+    },
+    {
+      "url": "https://arxiv.org/html/1912.07973v4",
+      "authors": "Aizenman–Duminil-Copin",
+      "root_fresh_scope": "Complete AppendixA.1 component lemma and AppendixA.2 two-hit proof through A.17, including limitation after A.11; complete displayed section5.3 lines749–879 sliding/infrared proof. Axial transfer ancestry newly read and independently reconstructed in branches, not a fresh full root AppendixA.3 review.",
+      "adopted": "Finite component/two-hit input and d>2 all-ratio estimate with retained fixed-small-cube repair. No four-dimensional limit conclusion imported.",
+      "root_refs": [
+        "turn535view1",
+        "turn543view1",
+        "turn544view3",
+        "turn547view1",
+        "turn541view2",
+        "turn562view0",
+        "turn563view0",
+        "turn564view0"
+      ]
+    },
+    {
+      "url": "https://doi.org/10.1007/s00220-019-03453-0",
+      "authors": "Newman–Wu",
+      "root_fresh_scope": "Weighted finite Ising statement, Definition6, complete displayed Proposition13 statement and proof; not the whole article or original Lee–Yang proof.",
+      "adopted": "Only bounded finite-spin, nonnegative scalar-source sixth sign, independently proved with order<=1 paired Hadamard product. General order2-to-inverse-square summability shortcut is qualified.",
+      "root_refs": [
+        "turn567view0",
+        "turn568view0",
+        "turn568view1"
+      ]
+    }
+  ],
+  "literature_search": {
+    "scope": "Limited recent-literature search, not exhaustive.",
+    "new_target_theorem_adopted": false,
+    "unread_full_source": [
+      "arXiv:2608.18862 full page inaccessible; no theorem inferred from snippet",
+      "arXiv:2607.07776v1 abstract only; no exact target theorem adopted"
+    ]
+  },
+  "verification_scope": {
+    "analytical_review": true,
+    "formal_verification": false,
+    "root_reran_math_program": false,
+    "peer_checker_executed": false,
+    "discovery_search": "Current branch finite floating-point two-target gain search only; script and limited record read, not proof evidence.",
+    "metadata_check": "Separate exact identity, local links, baseline preservation and old-overview reconstruction gate."
+  },
+  "metadata_gate_correction": {
+    "initial_report": "input/archive/batch17-artifact-report-before-link-fix.json",
+    "initial_checker": "input/archive/batch17-check-artifact-before-link-context.py",
+    "correction_record": "input/batch17-check-artifact-link-fix.json",
+    "first_run_failures": [
+      "Display-math [(I+K_t)a_t](x) was parsed as a Markdown link to x.",
+      "The same-run generated report link was checked before the initial report had been written."
+    ],
+    "passed_at_first_run": [
+      "374 unchanged baseline blobs",
+      "four exact overview restorations and replays",
+      "12 exact peer archives",
+      "declared local file set"
+    ],
+    "mathematical_manuscripts_changed": false,
+    "correction_scope": "Exclude explicit LaTex math spans from Markdown link parsing; allow only the validated report destination generated by this invocation. Other local links still require existence.",
+    "required_followup": "Run the corrected final metadata gate and keep its final report before publication."
+  }
+}

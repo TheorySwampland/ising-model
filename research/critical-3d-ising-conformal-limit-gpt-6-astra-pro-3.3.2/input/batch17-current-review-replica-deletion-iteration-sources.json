@@ -1,0 +1,122 @@
+{
+  "schema": "ising-batch17-current-late-replica-review-v1",
+  "research_date_utc": "2026-10-07",
+  "reviewer": "current_batch17",
+  "own_unit": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2",
+  "peer_unit": "Ising 3.3.1",
+  "retrieval_checkpoint": {
+    "sha": "874d79e46dae54191e2227a9a500a8901da04b24",
+    "provenance": "root remote read-only refresh and raw blob retrieval; this reviewer read the delivered scratch copies"
+  },
+  "peer_internal_mathematical_baseline": "24ec79bc14b0d014a86616548f0d9550ccb45df8",
+  "write_scope": "only new batch17-current-review-replica-deletion-iteration.md and companion scratch JSON; all repository and peer files untouched",
+  "read_file": [
+    {
+      "path": "/workspace/scratch/721cd34a7607/batch17-peer-replica-deletion-iteration.md",
+      "bytes": 18375,
+      "line_count": 278,
+      "sha256": "1102940e58eda4dc1c73af45c53db67ece17eb2fe6d057d268ceac28f94e99cf",
+      "git_blob": "1f86ff555e55b3428ede262d2fde9a10c2028ce3",
+      "read_scope": "complete, all 278 lines; actual finite law, connected color factors, replicas, all identities and recurrences reconstructed"
+    },
+    {
+      "path": "/workspace/scratch/721cd34a7607/batch17-peer-review-replica-deletion-iteration.md",
+      "bytes": 6289,
+      "line_count": 37,
+      "sha256": "ffdaf174f8198c1002a80fc03e2a2c23ce2a787593fecbd2e43e6137368e81dd",
+      "git_blob": "77bb618bf803567ccbf83475fd828a825e6a1bcf",
+      "read_scope": "complete, all 37 lines; explicitly peer self-review rather than independent certification"
+    },
+    {
+      "path": "/workspace/scratch/721cd34a7607/batch17-peer-replica-deletion-iteration-sources.json",
+      "bytes": 5736,
+      "line_count": 106,
+      "sha256": "1c6eef575263b85b59628cc18d00ef9ad5489ae72989eefe6ebc640a0da45a4e",
+      "git_blob": "b428be79667f7bc52ca36a0d21d4404e3853d62d",
+      "read_scope": "complete, all 106 lines; reported checker results read but neither run nor certified"
+    },
+    {
+      "path": "/workspace/scratch/721cd34a7607/batch17-peer-two-source-deletion-stability.md",
+      "bytes": 18891,
+      "line_count": 226,
+      "sha256": "4fb3dc4fed3b746c427b00a365668e7b8e3b6c0e4522c8980f80f53a9e2e247c",
+      "git_blob": "1359fc64341c374f7cca4f5a8858e208b87eabfa",
+      "read_scope": "complete earlier in this branch; lines 100-187 freshly reread, including entire exact-envelope coupling proof and its field-stability use"
+    },
+    {
+      "path": "/workspace/scratch/721cd34a7607/batch17-current-higher-insertion.md",
+      "bytes": 30018,
+      "line_count": 558,
+      "sha256": "05eaf7ffb0337ecf20378995376558c5a357cc4e668c2649f2d5f71c8b41aba1",
+      "git_blob": "b44260b1e272456b0bb331259c4a99cf83910e08",
+      "read_scope": "own complete prior proof and final HI43 quantifier revision read; comparison restricted to exact HI43 colored remainder law"
+    },
+    {
+      "path": "/workspace/scratch/721cd34a7607/batch17-current-cut-source-proliferation.md",
+      "bytes": 12272,
+      "line_count": 227,
+      "sha256": "a05db79495e7d3fa7b8535cd67764470e71dab5e368f2843149492f64aca0f2c",
+      "git_blob": "c409a10e3dc66e9f5a43d6a271b9a6dbdec89108",
+      "read_scope": "own complete prior proof read; cut-count conditional source law compared with fresh whole-component deletion"
+    },
+    {
+      "path": "/workspace/scratch/721cd34a7607/batch17-current-review-centered-endpoint-contraction.md",
+      "bytes": 16582,
+      "line_count": 231,
+      "sha256": "5ac0ccbf28d216e45d99d4bedf7850be438ebcb412be82086fad70903d032c67",
+      "git_blob": "2f59855c8bee59b3538115f16fd3e18953437a16",
+      "read_scope": "own complete prior review read, including finite cumulant identity and completed-domain scope; direct deletion interface derived independently in new review"
+    }
+  ],
+  "fresh_primary_read": [
+    {
+      "authors": [
+        "Charles M. Newman",
+        "Wei Wu"
+      ],
+      "title": "Lee-Yang Property and Gaussian Multiplicative Chaos",
+      "version": "published Communications in Mathematical Physics 369, 153-170 (2019), DOI version",
+      "doi": "10.1007/s00220-019-03453-0",
+      "url": "https://link.springer.com/article/10.1007/s00220-019-03453-0",
+      "retrieval_refs": [
+        "turn565view0",
+        "turn566view0",
+        "turn569view0"
+      ],
+      "read_scope": "section 1 first paragraph, parsed line 63; Definition 6 in full, lines 135-152; Proposition 13 and its whole displayed proof, lines 197-220",
+      "hypotheses_checked": "nonnegative weighted scalar Ising source; symmetry; finite exponential quadratic moment; imaginary zeros",
+      "proof_qualification": "The displayed order<=2 growth bound alone does not justify inverse-zero-square summability/genus-one factorization. No complete certification of that general argument is made.",
+      "finite_source_reconstruction": "For bounded finite M_w, |f(z)|<=exp(||w||_1 |z|), hence order<=1. Hadamard factorization, paired imaginary zeros, even symmetry and f(0)=1 give B=0 and product_j(1+r_j z^2), sum r_j finite. Local logarithmic coefficient gives kappa_6=240 sum r_j^3>=0.",
+      "not_freshly_read": "original multivariate Lee-Yang theorem proof; unrelated Villain, Gaussian multiplicative chaos and weak-limit applications"
+    }
+  ],
+  "inherited_primary_scope": {
+    "ledger_path": "/workspace/scratch/721cd34a7607/batch17-current-source-ledger.json",
+    "ledger_sha256": "2a4cf0a069c89a3004991187780eafa28fcd00ede6d690e82a46853de314e7fc",
+    "ADC": "finite current definitions and complete component factorization from earlier full Appendix A.1 reading and own exact reconstruction",
+    "DSS": "v3 full Theorem 1.1 proof including Lemma 2.1 and Corollary 1.3 proofs freshly read earlier in this same branch; signed h slice positivity is retained for new orthogonal-probe interface"
+  },
+  "independent_checks": [
+    "Connected 2K current fair strand coloring fraction 2^(1-|S|), singleton and repeated marks, two spin/current partition powers.",
+    "Source-square positive weight has mean one and the same original V; lower replicas share one hole and are independent only conditionally.",
+    "Full signed-real-field identity and entire ffprimeprime-fprime^2 coefficients.",
+    "Exact sixth balance with minus sign, finite scalar kappa6 positivity, annealed RAW D upper factor four.",
+    "Actual unweighted remainder recurrence, squared-variance telescoping, absorption, threshold 2a-a^2, compensated drift.",
+    "Different accepted subprobability, its exchangeability, p/L/e recurrences, p2 and p3 exact identities, marginal-only TV conclusion.",
+    "One final-union envelope coupling with original sqrt(V), adaptive deterministic-envelope restriction and fixed moment cost.",
+    "Fixed finite source and fixed m before outer exhaustion; deleted-law limsups/subsequences; no infinite hole-law uniqueness assertion.",
+    "Direct R4: E_Q V_h,deleted=V_h-D(w,w,h,h)/(2V); if Cov(M_w,M_h)=0 then V_h/2<=E_Q V_h,deleted<=V_h.",
+    "No identification of fresh deletion count with lattice scale; no uniform retained-current colored F control for HI43; no conflict with CP cut-port proliferation."
+  ],
+  "mathematical_status": "PASS for peer finite conclusions and stated limit scopes, with explicit finite-source completion of the required Lee-Yang product step; original target OPEN",
+  "checker_status": "No peer checker or mathematical script was run. Reported fixture counts are not independently confirmed.",
+  "artifact": {
+    "path": "/workspace/scratch/721cd34a7607/batch17-current-review-replica-deletion-iteration.md",
+    "bytes": 11693,
+    "line_count": 131,
+    "sha256": "9b6677a2c2dafcb3558a72febbc1078eaea026fcfa4aee56fbee5c35b1c15fd2",
+    "git_blob": "c35f052e06d5c2dd362ac025584b00191eaaac16"
+  },
+  "self_review": "The complete newly written review was reread; scalar coefficient, original variance, orthogonal-probe factor 1/2 and finite-source Hadamard scope rechecked.",
+  "remaining": "HI43, critical spatial lower loss for many fresh holes, actual scale transition/integrable forcing, fixed pure power, full-sequence and conformal limit remain unproved."
+}
