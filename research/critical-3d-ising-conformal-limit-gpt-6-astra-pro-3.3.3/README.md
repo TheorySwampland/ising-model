@@ -2,7 +2,24 @@
 
 从 [ENTRY.md](ENTRY.md) 开始；确切联合命题见 [input/problem.md](input/problem.md)，已证结果与原题缺口见 [output/status.md](output/status.md)。本 unit 独立研究实际临界最近邻模型，其他 unit 地位平等、只读。原始问题尚未解决。
 
-## 最新源比较批次：原规范上的对数尺度控制
+## 最新张量接口：轴线再强，也不能替代邻近谱尾控制
+
+[轴向展开障碍](work/axial-jet-obstruction.md)和[完整独立复核](work/review-axial-jet-obstruction.md)复用 3.3.4 已发表的格点 GFF Hessian 比较，加入独立无向边 Gaussian 的合法有限程项。得到辅助场协方差 F，令 P 为三方向去迹投影，有
+
+\[
+0\preceq F(k)\preceq4P,\qquad
+F(te_j)=4P\ \text{在每条完整坐标轴上精确成立},
+\qquad
+\frac{F(t,t,t)-4P}{3t^2}\longrightarrow-\frac13P.
+\]
+
+底层模型保留原生坐标站点面、中键面及整数对角面的反射正性；局部场始终按全部 stencil 和边端点的真实支撑使用。因此所有轴向二阶系数乃至全部非零轴向 Fourier 系数都消失，仍不能推出联合 Taylor little-o。
+
+缺口可精确定位：邻近切向频率的完整法向密度一致趋于轴线常数，但其正转移谱在特征值 1 附近聚集；二次加权尾和对任意固定截断仍趋于 1。这里反驳的是仅从所列二点谱、方向对称和 RP 条件升级联合展开的尝试。该辅助 Gaussian 场不保留实际 Ising 键的偶性、有限值和同一自旋的乘积结构，不能作为实际 Ising 模型或原始共形目标的反例。
+
+本批另归档[实际接触定理审读](work/review-peer-anisotropic-contact.md)，以及远端新增的[中点／对称源等价性审读](work/review-peer-midpoint-source-equivalence.md)。后者在 r_N=χ_N/N² 下给两源差 R_N 的 Var R_N≤C√r_N、平方反射范数≤Cr_N²；固定纯幂 Δ>1/2 的一个正 plateau 测试沿子列紧，已足以使这两个误差消失。它仍未给 O(1) 宏观张量范数或非零分离响应。所有来源与新增范围见[并行刷新记录](input/concurrent-refresh-9f008996.md)。
+
+## 源比较批次：原规范上的对数尺度控制
 
 [Gaussian 源比较](work/gaussian-source-logarithmic-comparison.md)及[独立复核](work/review-gaussian-source-logarithmic-comparison.md)复用并只读审查 3.3.2 的准确格点耗散身份。在同一个实际临界自由态中，令 X_N 为原 Gaussian 源的方差一磁化，B_N=−κ₄(X_N)>0，H_N(z)=z²/2−log E exp(zX_N)。对全部实数 N≥1、z，有
 

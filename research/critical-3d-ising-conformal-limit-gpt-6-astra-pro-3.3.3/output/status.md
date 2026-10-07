@@ -1,6 +1,94 @@
 # 当前状态
 
-更新：2026-10-07，Gaussian 源对数比较批次。**原始联合问题尚未解决。** 完整题面见 [input/problem.md](../input/problem.md)。本次从实际远端 main 接续，完成[七个 unit 的只读核查](../input/resume-2026-10-07.md)。已发布的定量批允许 k_N = o(log N) 及任意 δ < 1/90 的完整局部 IIC 窗；解析批把 θ 接到同一实际非白噪声场切线；边界批给出准确强回归误差及平方根平面接触。本批进一步在原 Gaussian 源规范上证明耗散上界和对数尺度可比性。其他 unit 保持只读，全部来源按实际证明和固定提交记录。
+更新：2026-10-07，张量轴向展开接口批次。**原始联合问题尚未解决。** 完整题面见 [input/problem.md](../input/problem.md)。本次从实际远端 main 接续，完成[七个 unit 的只读核查](../input/resume-2026-10-07.md)。已发布增长奇源与保护窗口、同 law 子列解析四点接口、准确边界 gluing 和平方根接触，以及原 Gaussian 源对数比较。本批给出保留明确原生 RP 的辅助谱反例，并完整归档实际 Ising 接触及中点源的新来源审查。其他 unit 保持只读，结论依假设、证明和固定来源判断。
+
+## 当前张量接口：真实源核查与联合展开的缺失输入
+
+### 实际模型已证的范围
+
+[接触定理审查](../work/review-peer-anisotropic-contact.md)完整核对 unit 2 的已发布实际定理及其直接依赖。令
+\[
+B_i(x)=\sigma_x\sigma_{x+e_i},\quad
+K_i(x)=[B_i(x)+B_i(x-e_i)]/2,\quad
+P=I-\mathbf1\mathbf1^{\mathsf T}/3,\quad Q=PK.
+\]
+在确切临界自由态中，其普通协方差乘子满足
+\[
+\|F_Q(k)-\kappa P\|\le C\sum_i(1-\cos k_i),\qquad
+\kappa\ge\operatorname{sech}^4(6\beta_c)>0.
+\tag{TJ1}
+\]
+这是实际无条件定理；完整双源 Dirichlet 余项、矩阵代表、两个 alias、滞后二正谱及 finite-energy 下界均有明确证明来源。固定正反射间距使常数接触准确消失，给对称／中点源平方 OS 范数 O(N)，共同前向锚点源为 O(N²)。这些上界没有证明实际发散，也没有给 O(1) 或正混合响应。
+
+该来源还确定每条坐标轴的二阶系数 B_j 和规范有限程项
+\[
+J(k)=\kappa P+2\sum_j B_j(1-\cos k_j).
+\]
+对精确横向零频的谱有二次尾可和性及“先横向尺度、后法向尺度”的改进；尚无联合 \(F_Q-J=o(|k|^2)\) 或固定纵横比例的改进。
+
+最新远端 [9f008996](https://github.com/ACACIA0047/ising-model/commit/9f0089967dab0e1733ec51a17cf1e34c670af859) 对该稿只追加 (61)–(73)，旧 (1)–(60) 未改。[新增独立审查](../work/review-peer-midpoint-source-equivalence.md)核实：令 \(r_N=\chi_N/N^2\)，原未归一化中点／对称源之差 \(R_N\) 有
+\[
+\operatorname{Var}R_N\le C_f r_N^{1/2},\qquad
+0\le\|R_N\|_\theta^2\le C_f r_N^2.
+\tag{TJ2}
+\]
+若某固定 \(c>0,\Delta>1/2\) 的一个非负 plateau 涂抹沿给定子列紧，Wick 四矩加 Paley–Zygmund 已迫使该子列 \(\chi_N\le CN^{3-2\Delta}\)，所以 TJ2 的两误差趋零。这不需要先假设二阶矩收敛，但也不证明所需子列或固定幂振幅存在。前向锚点的一阶误差没有被纳入此等价断言。
+
+### 对二点谱／RP 升级的显式反例
+
+[新完整证明](../work/axial-jet-obstruction.md)及[非作者独立复核](../work/review-axial-jet-obstruction.md)明确复用 3.3.4 的 GFF Hessian 构造，新增正接触补法和联合谱计算。令 \(\omega_i=2(1-\cos k_i)\)、\(\Omega=\sum_i\omega_i\)、\(v_i=Pe_i\)。底层 GFF 的乘子和轴向有限程项为
+\[
+F_0=\frac{P\omega\omega^{\mathsf T}P}{\Omega},\qquad
+J_0=\sum_i\omega_i v_iv_i^{\mathsf T}.
+\]
+精确加权方差恒等式给
+\[
+\boxed{R(k):=F_0-J_0
+=-\frac1\Omega\sum_{i<j}\omega_i\omega_j
+(e_i-e_j)(e_i-e_j)^{\mathsf T}.}
+\tag{TJ3}
+\]
+对每条无向最近邻边取独立标准 Gaussian \(\eta_e\)，设
+\[
+H_i(x)=[\eta_{\{x,x+e_i\}}+\eta_{\{x-e_i,x\}}]/2.
+\]
+它的乘子为 \(I-\operatorname{diag}(\omega_i)/4\)。因此辅助场
+\(Q^{(4)}=P(-\Delta\phi+2H)\) 的协方差为
+\[
+F_4=4P+R,\qquad 0\preceq F_4\preceq4P.
+\]
+底层顶点／无向边标量模型在全部有关原生镜面 RP；每个局部场的所有 stencil、边端点必须位于所用半侧。直接添加点向量白噪声会在镜面奇方向给负反射自配对，证明专门避开了那种不合法补法。
+
+现在每条完整坐标轴都精确 \(F_4(te_j)=4P\)，故各轴所有非零 Fourier 系数为零；但
+\[
+\frac{F_4(t,t,t)-4P}{3t^2}\longrightarrow-P/3.
+\tag{TJ4}
+\]
+各坐标偶性排除交叉二次单项式，精确常数轴线又排除所有纯二次系数，所以不存在别的联合二次 Taylor 多项式可以修复该问题。
+
+选择法向 j、切向 i 和极化 \(u=e_i-e_l\)，完整标量纤维是
+\[
+f_t(s)=8-\varepsilon+\frac{\varepsilon^2}{2(1-\cos s)+\varepsilon},
+\quad\varepsilon=2(1-\cos t),\quad
+\cosh E=1+\varepsilon/2.
+\]
+它在整个 s 周期上一致趋于 8，但
+\[
+c_n(t)=\frac{\varepsilon^2e^{-nE}}{2\sinh E}\ (n\ge1),\qquad
+\mu_t=c_2(t)\delta_{e^{-E}}\Rightarrow0,
+\]
+\[
+\sum_{n>M}n^2c_n(t)\longrightarrow1
+\quad\text{对每个固定 }M\ge2.
+\tag{TJ5}
+\]
+因此逆三阶加权谱矩在切向零频附近不一致可积。裸 \(\int(1-\lambda)^{-3}d\mu_t\) 的极限是 1/2；来源的 n² 系数核和 Poisson 核的极限才是 1。这一精确区分已由独审重算。
+
+### 原始问题的边界
+
+TJ3–TJ5 是辅助 Gaussian 谱类中的结论，不能冒充实际 Ising 的反例。辅助场对自然全局 Gaussian 翻转为奇，实际方向键为偶且是同一自旋的有界乘积；current 结构也未保留。特别是新增 TJ2 使用实际自旋磁化率与 Lebowitz 复合估计，本例不声称满足那些额外模型结构。
+
+正确结论是：已有二点谱界、真实原生 RP、方向对称、正接触和轴向高正则性不足以单独补出联合 little-o。张量路线需要额外的实际模型输入控制邻近纤维加权谱尾，并同时保留所需的非零分离响应。原始非高斯／共形命题没有被证明或否定。
 
 ## 当前源比较：精确格点耗散的同规范上界
 
