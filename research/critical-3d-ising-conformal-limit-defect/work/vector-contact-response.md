@@ -1,0 +1,172 @@
+# Contact subtraction for the line-vector response
+
+## Result and role
+
+The [spatial-folding theorem](replica-localization.md) makes the original straight-twist vector covariance summable. This supplies an exact local quadratic subtraction and a uniform bound on the remaining macroscopic source response. It also identifies the leading covariance at a weaker, contact normalization. Neither statement constructs a continuum displacement field or proves a central limit theorem.
+
+Fix one component of the lattice vector in [vector-response.md](vector-response.md). Its mean is zero and its stationary covariance satisfies
+
+\[
+C(n)=\mu_\eta(V(0)V(n))\ge0,\qquad
+C(n)\le A/n^2\ (n\ge1),\qquad
+A=2K_{\rm IR}^2\left(\frac{\sinh(2\beta_c)}q\right)^2.
+\]
+
+Write
+
+\[
+\chi=C(0)+2\sum_{n=1}^\infty C(n)\in(0,\infty).
+\tag{1}
+\]
+
+For a real square-summable source \(h=(h_k)_{k\in\mathbb Z}\), define \(Y(h)=\sum_kh_kV(k)\) by its \(L^2(\mu_\eta)\) limit. Then
+
+\[
+\boxed{\quad
+\mathcal Q(h):=\chi\sum_kh_k^2-\operatorname{Var}Y(h)
+=\sum_{n=1}^\infty C(n)\sum_k(h_{k+n}-h_k)^2\ge0.
+\quad}
+\tag{2}
+\]
+
+For a real Schwartz function \(h\) on \(\mathbb R\), put \(h_a(k)=h(ak)\). For \(0<a\le1/2\),
+
+\[
+\boxed{\quad
+0\le\mathcal Q(h_a)
+\le A\big(16\|h\|_{L^2}^2+5\|h'\|_{L^2}^2\big).
+\quad}
+\tag{3}
+\]
+
+Thus the raw quadratic response equals a local term of order \(a^{-1}\), minus a uniformly bounded nonnegative remainder. This resolves one contact contribution explicitly rather than treating it as a putative macroscopic displacement signal.
+
+## Exact quadratic identity
+
+For finite support, stationarity gives
+
+\[
+\operatorname{Var}Y(h)
+=C(0)\sum_kh_k^2+2\sum_{n\ge1}C(n)\sum_kh_kh_{k+n}.
+\]
+
+Subtract this from (1) times \(\sum h_k^2\), and use
+
+\[
+\sum_k(h_{k+n}-h_k)^2
+=2\sum_kh_k^2-2\sum_kh_kh_{k+n}.
+\]
+
+This proves (2). Absolute summability of \(C\) also gives \(\operatorname{Var}Y(h)\le\chi\|h\|_{\ell^2}^2\), for example by Cauchy–Schwarz in each translated inner product. Finite truncations of any \(\ell^2\) source are therefore Cauchy in \(L^2\), and the bounded quadratic forms pass to the limit. The series on the right of (2) is finite, since each difference norm is at most \(4\|h\|_{\ell^2}^2\).
+
+For an absolutely summable source, \(Y(h)\) is a bounded random variable because the local vector is bounded. Consequently the normalized source partition function has
+
+\[
+\log\mu_\eta(e^{tY(h)})
+=\frac{t^2}{2}\operatorname{Var}Y(h)+O_h(t^3).
+\]
+
+Subtracting \(\tfrac12t^2\chi\sum h_k^2\) from this logarithm leaves quadratic coefficient \(-\mathcal Q(h)/2\). With the free-energy convention \(-\log Z\), the corresponding remainder has positive coefficient \(\mathcal Q(h)/2\). Only the quadratic coefficient is being renormalized here; no uniform bound on the higher-order source remainder is asserted.
+
+## Longitudinal momentum
+
+The absolutely convergent covariance Fourier series is
+
+\[
+S(\theta)=C(0)+2\sum_{n=1}^\infty C(n)\cos(n\theta),
+\qquad \theta\in[-\pi,\pi].
+\]
+
+It is nonnegative, since it is the continuous spectral density of a stationary covariance, and \(S(0)=\chi\). Equation (2) has the Fourier symbol
+
+\[
+\psi(\theta)=\chi-S(\theta)
+=2\sum_{n=1}^\infty C(n)(1-\cos(n\theta))\ge0.
+\]
+
+The inverse-square upper bound gives
+
+\[
+\boxed{\quad
+\psi(\theta)\le A\left(\pi|\theta|-\frac{\theta^2}{2}\right)
+\le\pi A|\theta|,qquad |\theta|\le\pi.
+\quad}
+\tag{4}
+\]
+
+Indeed, \(\sum_{n\ge1}(1-\cos(n\theta))/n^2=\pi|\theta|/2-\theta^2/4\) on this interval. One direct derivation expands \(-\log(1-re^{i\theta})\), takes its imaginary part, sends \(r\uparrow1\), and integrates the limiting sine series \((\pi-\theta)/2\) from zero to \(\theta\in[0,2\pi]\); the integrated series is absolutely convergent. Symmetry handles negative \(\theta\).
+
+Thus the local subtraction leaves a quadratic form bounded by the lattice version of a half derivative of the source. The momentum \(\theta\) here is Fourier dual to longitudinal translation; it is distinct from the positive transfer eigenvalue \(\lambda\) used in the line spectral theorem. Equation (4) bounds the change from zero momentum, not a global Lipschitz estimate for \(S\).
+
+## Macroscopic source estimate
+
+Let \(D_n(a)=\sum_k[h(a(k+n))-h(ak)]^2\). The fundamental theorem of calculus and Cauchy–Schwarz give
+
+\[
+D_n(a)\le an\sum_k\int_{ak}^{a(k+n)}|h'(x)|^2\,dx
+=a n^2\|h'\|_{L^2}^2.
+\tag{5}
+\]
+
+The equality holds because almost every real point belongs to exactly \(n\) of these intervals. Also
+
+\[
+D_n(a)\le4\sum_kh(ak)^2,
+\qquad
+\sum_kh(ak)^2\le\frac2a\|h\|_{L^2}^2+2a\|h'\|_{L^2}^2.
+\tag{6}
+\]
+
+To obtain the sampling estimate, for \(x\in[ak,a(k+1)]\) use \(|h(ak)|^2\le2|h(x)|^2+2a\int_{ak}^{a(k+1)}|h'|^2\), integrate in \(x\), and sum over cells.
+
+Take \(N=\lfloor1/a\rfloor\). For \(n\le N\), (5) and \(C(n)\le A/n^2\) give a contribution at most \(A\|h'\|_2^2\). For the tail, \(\sum_{n>N}n^{-2}\le1/N\le2a\), so (6) gives at most
+
+\[
+8Aa\left(\frac2a\|h\|_2^2+2a\|h'\|_2^2\right)
+\le16A\|h\|_2^2+4A\|h'\|_2^2.
+\]
+
+Their sum proves (3). The numerical constants are convenient, not optimal. No continuum covariance identification or uniform approximation to the unsmeared correlator is used.
+
+## Contact covariance at a weaker normalization
+
+Define the auxiliary line variable
+
+\[
+X_a(h)=\sqrt a\sum_{k\in\mathbb Z}h(ak)V(k).
+\tag{7}
+\]
+
+Then (2)–(3) imply
+
+\[
+\operatorname{Var}X_a(h)
+=a\chi\sum_kh(ak)^2-a\mathcal Q(h_a)
+\longrightarrow\chi\int_{\mathbb R}h(x)^2\,dx.
+\tag{8}
+\]
+
+For example the diagonal error is explicitly bounded by
+
+\[
+\left|\operatorname{Var}X_a(h)-\chi\|h\|_2^2\right|
+\le a\left[2\chi\|h\|_2\|h'\|_2
++A(16\|h\|_2^2+5\|h'\|_2^2)\right].
+\tag{9}
+\]
+
+Here \(|a\sum_kh(ak)^2-\int h^2|\le a\int|(h^2)'|\le2a\|h\|_2\|h'\|_2\), obtained cell by cell. Polarization gives, for real Schwartz \(h,g\),
+
+\[
+\operatorname{Cov}(X_a(h),X_a(g))
+\longrightarrow\chi\int h(x)g(x)\,dx.
+\tag{10}
+\]
+
+This argument proves convergence of covariances to a contact kernel, often called white-noise covariance. The separate [associated-line theorem](line-average-limit.md) supplies the additional input for Gaussian convergence in law of each fixed component's finite family of smears. Covariance convergence by itself would not imply that assertion or convergence of higher moments.
+
+## Displacement boundary
+
+The proposed physical displacement normalization is much stronger: the elementary bulge has normal displacement and segment length of order \(a\), suggesting a local factor \(a^{-2}\) only after a shape Ward matching theorem. Its smeared candidate would be proportional to \(a^{-1}\sum_k h(ak)V(k)\), whose quadratic contact term is of order \(a^{-3}\). The present subtraction leaves an upper remainder of order \(a^{-2}\), which need not stay finite. Thus (3) is useful ultraviolet control, not convergence at the displacement normalization.
+
+The original target concerns a three-dimensional bulk spin field and all of its Schwartz moments. The one-dimensional variables (7) are auxiliary defect observables; their contact covariance does not answer that target or supply a bulk interaction witness. The result here identifies exactly which leading quadratic information is local and how much remains uncontrolled after its removal.
