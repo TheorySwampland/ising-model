@@ -253,6 +253,8 @@ At criticality, a source move across distance \(O(R)\) therefore costs only \(cR
 
 The new actual-model conclusions are the unchanged radial-source convolution bound, the conditional occupation growth (1), the critical bubble obstruction (2), and the exact-divisor product ceiling (12). A nonzero continuum fourth cumulant remains unresolved.
 
+The later [joint-source theorem](joint-endpoint-geometry.md#source-containing-occupation) removes the radial-profile restriction at an arbitrarily small power loss: \(c_R\ge c_\varepsilon R^{-\varepsilon}\chi_R\), and the exact-divisor product certificate is at most \(C_\varepsilon R^{-1+\varepsilon}\) after standardization. The [component escape theorem](collision-component-escape.md) also supplies the actual critical component-set law and convergence of each fixed-window occupation expectation. The sharper radial bounds above keep their advantage of no power loss.
+
 ## Verification
 
 The complete finite operator calculation and radial argument are recorded in [shifted-seed-operator.md](../msg/shifted-seed-operator.md). The separate [written review](../msg/shifted-seed-operator-review.md) passed the radial proof, normalization, ordered volume passage, enlarged source-containing window, and exact-divisor product ceiling in both that note and this canonical text. The research lead independently checked the endpoint-spread corollary and its collision-conditioned source law. The susceptibility and source-transport inputs have their own repository-backed reviews. No numerical scan, assumed double-current FKG property, thermal monotonicity of fourth cumulants, or fitted exponent is used.

@@ -102,7 +102,7 @@ No old finite checker, current simulation, or numerical critical exponent was us
 
 ## Final-file check
 
-The final audited main-file SHA-256, including the mixed covariance-loss supplement (7a)–(7c) and its critical passage (14), is `010f5e075989e12597f7e744a8dcadda477d4cb02ca5b52e6d84f28a81493929`.
+The audited main-file version including the mixed covariance-loss supplement (7a)–(7c) and its critical passage (14) has SHA-256 `010f5e075989e12597f7e744a8dcadda477d4cb02ca5b52e6d84f28a81493929`. The later component-escape backlink changes only the scope discussion; its new limiting-law assertion is proved and reviewed separately in [collision-component-escape.md](../work/collision-component-escape.md). The formulas audited here are unchanged.
 
 The intrinsic activity in the main manuscript retains marked physical locations when source parity cancels; in particular, a singleton supports the four-coincident-mark case. The complement partition factor and coefficient two match (A1). The full-record interchange in its (5) is one-to-one, includes isolated marks, and keeps both current colors. Its (7) has no missing factor two.
 

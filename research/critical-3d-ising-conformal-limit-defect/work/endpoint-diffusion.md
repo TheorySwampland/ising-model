@@ -215,6 +215,8 @@ Its upper bound is the logarithm of the support cardinality, and its lower bound
 
 These statements concern the normalized source endpoint conditioned on joining. They do not lower-bound \(D_R\) beyond (6), construct a continuum field, or imply that any macroscopic weak limit of the endpoint law is nonatomic.
 
+The [joint endpoint theorem](joint-endpoint-geometry.md) adds a uniform conditional atom bound and relative-coordinate nonconcentration. It proves the needed convolution comparison for arbitrary fixed nonnegative smooth profiles, with an arbitrarily small power loss and no radial assumption.
+
 ## Verification
 
 The more general finite source-transport comparison and the complete interpolation argument are recorded in [endpoint-ballmass.md](../msg/endpoint-ballmass.md). The [independent written audit](../msg/endpoint-ballmass-review.md) passed that proof and this canonical version, including the simpler polynomial lower input, fixed index set, elementary periodization, dilation-based signed kernel, and final diffuse estimate. Its explicit large-\(R\) quantifier clarification is included above. The critical polynomial lower input was already independently checked in the source-star note. No numerical test or unknown scaling exponent is used.
