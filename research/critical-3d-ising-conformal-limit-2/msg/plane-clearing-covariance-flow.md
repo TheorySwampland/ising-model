@@ -456,3 +456,221 @@ This reconstructs a mean resolvent order without a pathwise domain comparison. R
 The benchmark \(q_R(t)\) is deterministic at each original scale but need not converge as \(R\) varies. Horizons are fixed. No growing-strength interchange, operator-norm concentration, full-plane recovery, field-likelihood identification, transfer to the fixed bulk-source augmented deletion chain, or non-Gaussianity conclusion follows. In particular, positive mean plane-clearing loss and explained spin variance are compatible with the deterministic reduction in (22)--(27). The result identifies the covariance evolution and the finite-strength posterior approximation on a vanishing-defect branch; it does not contradict that branch.
 
 The proofs use the inherited replica identity, mixed annealed contraction, fixed-pair Hessian positivity, fourth-root norm, compact-source response estimate, native additive gradient bound, selected-scale contact envelope, and scalar clearing variation. No checker or simulation was run. Only this manuscript and its fresh independent review belong to the new result.
+
+## All-strength profile supplement, 2026-10-07
+
+This supplement preserves the preceding manuscript at commit bf326c8. It extends the unweighted profile and martingale conclusions to all strengths. Within this supplement, the deterministic compensator, loss, and posterior approximations (22)--(28) retain their fixed-horizon scope; a separate quantitative extension follows below.
+
+First consider any one finite clock experiment. The original joint covariance of \(M_w\) and the plane spins is positive semidefinite. Its Schur inequality gives
+\[
+f_0\in\operatorname{Ran}K_0,\qquad
+f_0^{\mathsf T}K_0^+f_0\le1,\qquad
+\boxed{\|\overline f_T\|_2^2\le\frac1{4T}\quad(T>0).}
+\tag{30}
+\]
+Here \(K_0^+\) denotes the Moore--Penrose inverse. The last inequality follows eigenvalue by eigenvalue from \(s/(1+Ts)^2\le1/(4T)\). It includes a singular covariance matrix because \(f_0\) has no kernel component.
+
+Put
+\[
+E_T=E\sup_{0\le t\le T}\|f_t-\overline f_t\|_2^2,\qquad
+Q_T^f=\sum_{0<t\le T}\|\Delta f_t\|_2^2.
+\]
+The actual profile is coordinatewise nonnegative and decreasing. For \(t\ge T\), its norm is at most \(\|f_T\|_2\), while the resolvent profile has norm at most \(\|\overline f_T\|_2\). Every coordinate's remaining total decrement is at most its value at \(T\). Consequently the following estimates are exact in a finite graph:
+\[
+\boxed{
+\begin{aligned}
+E\sup_{t\ge0}\|f_t-\overline f_t\|_2^2
+&\le4E_T+\frac{3}{2T},\\
+\sum_{t>T}\|\Delta f_t\|_2^2&\le\|f_T\|_2^2,\\
+E Q_\infty^f&\le E Q_T^f+
+  \min\left\{2E_T+\frac1{2T},\frac1T\right\},\\
+E\sup_{t\ge0}\|N_t\|_2^2&\le4E Q_\infty^f.
+\end{aligned}}
+\tag{31}
+\]
+For the first line, the squared tail difference is at most \(2\|f_T\|_2^2+2\|\overline f_T\|_2^2\), hence at most \(4\sup_{t\le T}\|f_t-\overline f_t\|_2^2+6\|\overline f_T\|_2^2\). For the third line's first alternative, use \(\|f_T\|_2^2\le2\|f_T-\overline f_T\|_2^2+2\|\overline f_T\|_2^2\). For its second alternative, coordinate decrease gives \(T\|f_T\|_2^2\le\int_0^T\|f_t\|_2^2\,dt=\Lambda_T\), while \(E\Lambda_T=E\ell_T\le1\). Pathwise \(Q_\infty^f\le\|f_0\|_2^2\), so the compensated profile martingale is bounded in \(L^2\) on the whole time axis. Isometry and Doob justify the last line. All plane sites have been cleared by their last first-arrival time in a finite experiment.
+
+Use (10) and (21) in (31), first with fixed \(T\). Taking the defect limit and then \(T\to\infty\) proves the all-strength profile convergence. The bracket admits a quantitative bound: in the ordered finite-box interpretation of the main text, \(E Q_\infty^f\le CT\delta_R^{1/3}+1/T\). Choose the finite \(T=\delta_R^{-1/6}\) at each original radius, before taking its outer-box limit. This gives
+\[
+\boxed{
+E\sup_{t\ge0}\|f_t-\overline f_t\|_2^2\longrightarrow0,\qquad
+E Q_\infty^f\le C\delta_R^{1/6},\qquad
+E\sup_{t\ge0}\|N_t\|_2^2\le C\delta_R^{1/6}.
+}
+\tag{32}
+\]
+
+The same conclusions hold for the plane observing source \(p=\mathbf1_{\Pi_R}\). Denote its normalized profile and martingale by \(f^p,N^p\), its original variance by \(V_p\), and its defect by \(\delta_p\); define \(E_T^p,Q_T^{f^p}\) by replacing \(f\) with \(f^p\) above. Indeed, with \(h=p/\sqrt{aV_p}\),
+\[
+f_t^p=K_th,\qquad \overline f_t^p=\overline K_th,\qquad
+\|h\|_\infty\le C/R.
+\]
+Equation (19) supplies its fixed-horizon profile convergence, and (30)--(31) hold unchanged for this source. The plane version of (10) and (12) give
+\[
+\boxed{
+\begin{aligned}
+E Q_\infty^{f^p}&\le CT\delta_p^{1/3}+\frac1T,\\
+E Q_\infty^{f^p}
++E\sup_{t\ge0}\|N_t^p\|_2^2
+&\le C\delta_p^{1/6}\le C\delta_R^{1/102}.
+\end{aligned}
+}
+\tag{33}
+\]
+Optimize at the finite \(T=\delta_p^{-1/6}\). The spatial estimates in this display have the same ordered finite-box meaning as (10). The plane profile converges uniformly over all strengths, and its bracket and martingale have the displayed rates.
+
+This additionally makes the tested-matrix convergence (19) uniform over all strengths. For any deterministic \(h_R\) with \(\|h_R\|_\infty\le B/R\), entrywise positivity and \(aV_p\le CR^2\) give
+\[
+|K_th_R|\le(B/R)K_tp\le C B f_t^p,\qquad
+\|\overline K_th_R\|_2\le\|h_R\|_2/t\le C B/t.
+\]
+Combine these bounds on \(t\ge T\) with the plane version of (30)--(31). The expected squared tail difference is at most \(C_B(E_T^p+T^{-1}+T^{-2})\). Equation (19) handles the fixed head. Therefore
+\[
+\boxed{E\sup_{t\ge0}\|(K_t-\overline K_t)h_R\|_2^2\longrightarrow0.}
+\tag{34}
+\]
+This tests a prescribed deterministic vector sequence; it is not operator-norm convergence.
+
+There is also an all-strength version of the matrix-noise estimate. If \(b_t\) is deterministic measurable with \(\sup_{t\ge0}\|b_t\|_\infty\le B/R\), then at every jump
+\(\|\Delta\mathsf M_t b_t\|_2\le C B\|\Delta f_t^p\|_2\).
+Its global martingale integral exists in \(L^2\), and
+\[
+\boxed{
+E\sup_{t\ge0}\left\|\int_0^t d\mathsf M_s\,b_s\right\|_2^2
+\le C_B E Q_\infty^{f^p}\le C_B\delta_R^{1/102}.
+}
+\tag{35}
+\]
+
+### Scalar compensated loss
+
+A separate finite-graph estimate controls the scalar martingale at all strengths without spatial assumptions. Retain the original \(V>0\), set \(d_t=D_w(A_t)/(2V^2)\), and write \(Q_\infty^\ell=\sum_{t>0}(\Delta\ell_t)^2\). The mixed annealed contraction makes \(d_t\) a nonnegative supermartingale starting at \(\delta\). The fixed-pair positive form gives
+\[
+\bigl(U_A^{(3)}(z)\bigr)^2\le2D_w(A)F_A(z)^2.
+\]
+Together with the rooted squared-jump bound (3) of [plane-clearing variation](plane-clearing-variation.md), this bounds the conditional scalar squared-jump intensity by
+\((4/3)\sqrt{d_{t-}}\,d\Lambda_t\).
+
+Put \(d_*=\sup_{t\ge0}d_t\). The predictable compensator identity, first on a finite horizon, gives
+\[
+E\int_0^\infty\sqrt{d_{t-}}\,d\Lambda_t
+=E\int_0^\infty\sqrt{d_{t-}}\,d\ell_t
+\le E\sqrt{d_*}
+\le\int_0^\infty\min\{1,\delta/u^2\}\,du
+=2\sqrt\delta.
+\]
+The penultimate step is the maximal inequality for the nonnegative supermartingale \(d_t\). For integrability, moment Cauchy--Schwarz gives \(D_w(A)\le2V_w(A)^2\), and GKS gives \(V_w(A)\le V\), so \(0\le d_t\le1\). Thus the predictable integrand is bounded; monotone passage from finite horizons is legitimate. The loss is increasing with total increment at most one, which proves the first inequality. If \(\delta=0\), the maximal inequality gives \(d_*=0\) almost surely. Consequently
+\[
+\boxed{
+E Q_\infty^\ell\le\min\left\{1,\frac83\sqrt\delta\right\},\qquad
+E\sup_{t\ge0}|\ell_t-\Lambda_t|^2\le4E Q_\infty^\ell.
+}
+\tag{36}
+\]
+As for the profile martingale, the pathwise bound \(Q_\infty^\ell\le1\) supplies global \(L^2\) control and justifies Doob. This estimate uses no spatial or selected-scale hypothesis.
+
+For every all-strength critical conclusion above, take true free outer boxes first at fixed \(R\), then let the selected radius grow on the branch \(\delta_R\to0\). The displayed tail inequalities are already exact in each finite experiment and uniform in the outer box. The qualitative profile proofs send their auxiliary fixed \(T\) to infinity only after those two limits. The quantitative bracket bounds instead choose a finite deterministic \(T_R\) at each fixed radius, using the head estimate's uniform linear dependence on \(T\); the outer-box limit still comes first. No infinite-volume clock history is assumed.
+
+Equations (32)--(36) supersede the preceding fixed-horizon restriction only for the stated unweighted profiles, brackets, and martingales. They do not control the integral of the profile error over an unbounded interval. In particular, (36) keeps the actual loss close to its own random compensator; it does not identify that compensator with \(q_R\) at all strengths. Deterministic loss and posterior approximation, plane recovery, and the positive-contact lower tail remain outside this supplement.
+
+## Quantitative strength window, 2026-10-07
+
+A separate estimate gives an explicit growing interval for the deterministic loss and posterior approximations. It uses the selected plane envelope to replace the polynomial approximation in the proof of (19) by a finite resolvent identity. Constants below are independent of the horizon \(T\), the selected radius, and the eventual containing free box; they may depend on the fixed observing shape and a stated deterministic test bound.
+
+Identify the plane with \(\mathbb Z^2\), and extend its vectors by zero. The selected envelope, including the onsite term, gives the entrywise convolution bound
+\[
+0\le K_0(y,z)\le k_R(y-z),\qquad
+k_R(v)=C R^{-1/2}(1+|v|_\infty)^{-3/2}
+             \mathbf1_{\{|v|_\infty\le C_0R\}}.
+\]
+A two-dimensional shell sum and Young's inequality yield
+\[
+\boxed{
+\|k_R\|_{6/5}\le C R^{-1/3},\qquad
+\|K_0^3\|_{2\to\infty}\le\|k_R*k_R*k_R\|_2\le C/R.
+}
+\tag{37}
+\]
+The exponent \(6/5\) in the three convolutions gives the final exponent \(2\). Restricting intermediate sums to the plane patch only decreases the positive convolution bound.
+
+For \(\|h\|_\infty\le B/R\), put \(b_t=(I+tK_0)^{-1}h\). The exact identity
+\[
+b_t=h-tK_0h+t^2K_0^2h-t^3K_0^3b_t
+\]
+uses three terms and a remainder. The row bound (11), (37), and \(\|b_t\|_2\le\|h\|_2\le CB\) prove
+\[
+\boxed{\|b_t\|_\infty\le CB(1+t)^3/R.}
+\tag{38}
+\]
+For a fixed terminal time \(t>0\), apply (17) on \(0\le s\le t\) with the deterministic test \(b_t\). Its noise integrand is
+\[
+(I+sK_0)b_t=(1-s/t)b_t+(s/t)h.
+\]
+It therefore has the same sup-norm bound as in (38). The terminal variable is \((K_t-\overline K_t)h\). Since the drift is \(-K_sX_s\) with \(K_s\succeq0\), the squared-norm energy identity bounds its second moment directly by its martingale bracket, without a Gronwall factor. The proof of (16), with its linear time factor explicit, gives
+\[
+\boxed{
+E\|(K_t-\overline K_t)h\|_2^2
+\le C_B t(1+t)^6\delta_p^{1/3}.
+}
+\tag{39}
+\]
+
+The same dissipative energy estimate in (20) gives
+\[
+E\|Y_t\|_2^2\le C\bigl(t\delta_R^{1/3}+t^3\delta_p^{1/3}\bigr).
+\]
+Here the \(t^3\) term comes from bounding the squared jumps of \(\int_0^t s\,d\mathsf M_s f_0\) by \(t^2\) times the plane-source bracket. Since
+\(f_t-\overline f_t=Y_t-t(K_t-\overline K_t)f_0\),
+equations (12) and (39) yield the terminal profile estimate
+\[
+\boxed{
+E\|f_t-\overline f_t\|_2^2
+\le C t(1+t)^8\delta_R^{1/51}.
+}
+\tag{40}
+\]
+This is a terminal-time bound, which suffices for the next integral estimate.
+
+Both profiles have uniformly bounded Euclidean norm. Cauchy--Schwarz in time therefore gives
+\[
+E\sup_{s\le T}|\Lambda_s-q_R(s)|^2
+\le CT\int_0^T E\|f_t-\overline f_t\|_2^2\,dt
+\le CT^3(1+T)^8\delta_R^{1/51}.
+\]
+Combining this with the original scalar variation bound proves
+\[
+\boxed{
+E\sup_{s\le T}|\ell_s-q_R(s)|^2
+\le C\left[T\delta_R+T^3(1+T)^8\delta_R^{1/51}\right].
+}
+\tag{41}
+\]
+The term \(T\delta_R\) may also be replaced by \(\min\{T\delta_R,\sqrt{\delta_R}\}\), with a constant adjustment, using (36).
+
+These are quantitative bounds in the same ordered finite-box sense as (10). At each fixed radius, a chosen finite \(T_R\) is deterministic, and the outer-box limit is still taken before varying that radius. In particular,
+\[
+T_R=o(\delta_R^{-1/561}),\qquad \delta_R\longrightarrow0
+\]
+makes the right side of (41) vanish. An explicit example and its resulting rate are
+\[
+\boxed{
+T_R=\delta_R^{-1/1122},\qquad
+E\sup_{s\le T_R}|\ell_s-q_R(s)|^2
+\le C\delta_R^{1/102}.
+}
+\tag{42}
+\]
+The same squared-error rate holds for \(\Lambda-q_R\). The exponents follow from \(51\cdot11=561\), since the large-\(T\) term in (41) is \(T^{11}\delta_R^{1/51}\).
+
+Finally the exact finite sandwich (26) holds throughout each such interval. At the explicit choice (42), each of its two normalized posterior errors satisfies
+\[
+\boxed{
+\sup_{s\le T_R}\frac{H_s-P_s}{V},\qquad
+\sup_{s\le T_R}\frac{E|m_s-\widehat U_s|^2}{V}
+\le C\delta_R^{1/204}.
+}
+\tag{43}
+\]
+The two quantities are bounded separately. Their rate is the square root of the squared-loss error in (42), because \(E\ell_s-q_R(s)\le E|\ell_s-q_R(s)|\). The positive cross-source correction is covered by applying this estimate to the sum source and then (28).
+
+This section extends (22)--(28) to the stated explicit strength window; it does not give their all-strength convergence. No relation established here makes \(T_R\) comparable with \(a_R^{-1}\), so the window does not establish microscopic plane recovery, saturation of the cumulative loss, or a positive-contact lower-tail estimate.
