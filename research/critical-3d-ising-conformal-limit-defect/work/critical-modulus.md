@@ -2,6 +2,8 @@
 
 Research date: 2026-10-08.
 
+This note retains the general signed-background inverse-distance estimate. The later [spatial-folding theorem](replica-localization.md) strengthens it to inverse-square decay for the specific straight vector and planar normal channel; it does not extend that stronger rate to every local probe in an arbitrary signed background.
+
 ## Result
 
 The search did not produce a proved power or explicit logarithmic upper rate for the three-dimensional critical plus-boundary magnetization used in [the thermodynamic note](thermodynamic-limit.md). A recent primary paper explicitly identifies a polynomial upper bound as open. There is nevertheless a quantitative improvement for *two fixed local probes*: a further established comparison of Newman, combined with the pointwise infrared bound, gives covariance \(O(r^{-1})\), uniformly over every deterministic zero-field background \(|\kappa_e|\le\beta_c\).

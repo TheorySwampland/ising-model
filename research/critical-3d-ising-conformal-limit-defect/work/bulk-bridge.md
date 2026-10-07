@@ -240,6 +240,8 @@ Thus nonzero mixed \(T\) forces a nonzero diagonal fourth cumulant for a real Sc
 
 A worthwhile twist bridge must quantitatively compare a Gaussian-subtracted deformation observable with (17), uniformly as the lattice spacing vanishes, while keeping four smooth legs or controlling their fusion. Nearest-neighbor line moves directly access (13), not (17). Equations (8) and (16) isolate two separate failure mechanisms: unsubtracted deformation response contains a Gaussian contribution, and a subtracted microscopic response can still survive a Gaussian coarse-field limit. Neither is repaired just by declaring a displacement operator or imposing its expected dimension.
 
+There is now also an actual-model contact calibration. The [associated-line limit](line-average-limit.md), strengthened by [uniform exponential moments](line-moment-bound.md), proves a Gaussian contact limit with all mixed Schwartz moments for each scalar component of the native twist vector, separately. Its normalization and one-dimensional test functions differ from the displacement candidate and the original bulk spin field. This reinforces the need to identify the correct separated observable; it is not a Gaussianity result for the target bulk law.
+
 ## Dependency and review
 
 The entry and inputs were read at repository HEAD `220b5e1a1840366cc043966e098aa6dd82dd1632`. The two arXiv sources above were inspected directly on 2026-10-08. Their continuum formulas motivate and calibrate this note; they are not imported as rigorous Ising scaling-limit theorems.

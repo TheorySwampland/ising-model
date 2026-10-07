@@ -2,6 +2,8 @@
 
 Research date: 2026-10-08. The theorem below improves the previously recorded one-sided critical mixing estimate to a product of two boundary-sensitivity moduli. It applies to arbitrary deterministic signed or weakened nearest-neighbor couplings \(|\kappa_e|\le\beta_c\), with zero external field. Its proof uses the signed FK exploration already established in [thermodynamic-limit.md](thermodynamic-limit.md), conditional independence, and spin-flip symmetry. It uses no positivity of signed energy covariances and no current measure with signed weights.
 
+The subsequent [spatial-folding theorem](replica-localization.md) gives a stronger explicit inverse-square estimate for the actual straight vector and planar normal response. The present result retains the broader arbitrary-background and prescribed-boundary scope specified below.
+
 The principal consequences are
 
 \[

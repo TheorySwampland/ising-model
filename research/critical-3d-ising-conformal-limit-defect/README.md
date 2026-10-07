@@ -2,13 +2,15 @@
 
 This unit studies the [complete critical three-dimensional Ising bulk problem](input/problem.md) through the lattice twist line, under [ENTRY.md](ENTRY.md). The bulk proposition remains unresolved.
 
-The current results include finite-lattice defect estimates, canonical critical signed Gibbs states, an exact vector shape probe with \(C(n)=O(n^{-1})\), subarea planar-loop free energy, and a summable endpoint response for a shifted straight segment. None establishes a continuum displacement limit or bulk non-Gaussianity.
+The current results include canonical critical signed Gibbs states, an exact vector shape probe with \(C(n)=O(n^{-2})\), a uniform product bound for planar normal responses, subarea planar-loop free energy, and controlled shifted-segment responses. Each scalar line component also has a Gaussian contact limit with every mixed Schwartz moment. These are defect results; the complete bulk problem remains open.
 
 * [Current status](output/status.md) separates proved statements, source corollaries, counterexamples, and the original obligations.
 * [Research direction](msg/research-direction.md) records the team assignment and the next missing estimate.
 * [Vector response](work/vector-response.md) defines the concrete straight-line observable and its exact relation to shape changes.
 * [Spectral argument](work/line-spectral.md) identifies the positivity that survives in that geometry.
+* [Spatial folding](work/replica-localization.md) proves the summable vector bound without a growing partition-ratio loss.
+* [Line limit](work/line-average-limit.md), [moment bound](work/line-moment-bound.md), and [contact response](work/vector-contact-response.md) separate the leading local noise from the stronger displacement normalization.
 * [Critical rate](work/critical-modulus.md), [local energy bound](work/vector-energy-bound.md), and [segment shift](work/line-shift.md) state the quantitative controls and distinguish their spectral measures.
 * Detailed derivation and computation live in `work/` and `script/`; review and communication live in `msg/`.
 
-The next question is stronger control of the vector spectral weight near zero longitudinal energy, beyond the proved cumulative \(O(\varepsilon)\) bound. The [signed replica identity](work/signed-replica-response.md) isolates a possible route to two propagators, with its unresolved normalization loss made explicit. Nonzero bare response and microscopic non-Gaussianity remain insufficient for the required bulk conclusion.
+The next question is stronger control beyond the proved cumulative \(O(\varepsilon^2)\) spectral bound, including its second inverse-gap endpoint and a shape Ward identification. The [endpoint bridge](work/segment-vector-bridge.md) isolates the translated ground-state factor that prevents an immediate transfer of stronger control. The leading contact limit and nonzero bare response do not establish the required bulk non-Gaussianity.

@@ -46,10 +46,33 @@ The next research pass produced actual estimates beyond the initial qualitative 
 
 The finite proofs, literature interfaces, and new limit passages received targeted independent reviews. No old enumeration was rerun. The status document links the relevant review for each claim.
 
-## Current mechanism
+## Replica comparison stage
 
 The remaining vector target is sharper than \(1/n\): first obtain a summable kernel, then investigate the displacement-scale \(n^{-4}\) behavior and operator matching. The [signed replica note](../work/signed-replica-response.md) gives an exact formula with two propagators on complementary agreement domains at doubled couplings. The proved comparison loses \((Z_{|\kappa|}/Z_\kappa)^2\); this factor grows exponentially for long defects. Removing it, while retaining the actual signed agreement law, is a concrete next estimate.
 
 The ferromagnetic agreement-set FKG lattice condition fails on an explicitly embedded frustrated square, even within \(|\kappa|\le\beta_c\). That excludes one proof step, not the desired uniform two-propagator inequality. Useful further work must address the averaged random-domain law or retain its cancellations; dropping the domain restriction leaves a model at twice the critical coupling and cannot yield the required decay.
 
 A distinct possible bridge is the relation between the shifted-segment endpoint measure and the centered vector measure. Their equality, low-energy domination, and width-uniform endpoint overlap are not proved. Neither the endpoint sum rule nor the softened-seam susceptibility may be substituted for a bound on the original vector. The bulk target still additionally needs four smooth legs and a nonvanishing interaction witness.
+
+## Spatial folding decision
+
+The growing partition-ratio loss is now bypassed for the actual straight vector. The proof committed at `4cb6612` folds the two spatial halves of the twist, gauges the right half, and obtains two identical ferromagnetic layers with arbitrary signed on-site couplings. The signs become a modular allocation field and preserve FKG. The [result](../work/replica-localization.md) is
+
+\[
+C(n)\le v^2[G_c(0,0,n)^2+G_c(0,1,n)^2]
+\le2v^2K_{\rm IR}^2n^{-2}.
+\]
+
+Thus vector susceptibility is finite and its cumulative low-energy mass is \(O(\varepsilon^2)\), with all inverse-gap moments below order two finite. The same fold controls reflection-odd normal responses for arbitrary planar closed twist configurations. It neither proves the corresponding statement for every signed background nor restores transverse reflection positivity.
+
+The competing investigations supplied useful restrictions. The [actual-state transverse witness](../work/transverse-cancellation.md) proves a negative reflection form even for a centered spin-even observable. The [transfer analysis](../work/vector-coboundary.md) proves that a finite translation has a nonvanishing correction and distinguishes a pathwise difference from a transfer Poisson equation. The [endpoint bridge](../work/segment-vector-bridge.md) retains a genuine line-changing kernel with a finite second inverse-gap moment; the original vector still needs control of its translated Perron-amplitude factor to inherit that endpoint.
+
+The new finite-graph [product scan](covariance-product-check.md) tested the broader unresolved comparison, without rerunning the earlier raw-moment certification. No sampled violation was found, and an independent exact proof covers cactus graphs. These are side evidence for the broader graph question; the actual straight-line theorem is proved analytically by folding and does not depend on passing samples.
+
+## Current mechanism
+
+The next spectral endpoint is order two, equivalently \(\sum_n(n+1)C(n)<\infty\), followed by displacement-scale \(n^{-4}\) control and a shape Ward normalization. The correct folded probability law is now available. Useful further work should quantify its mixed-color correlations or allocation covariance, or control the dressing in the endpoint bridge, rather than return to the global partition-ratio estimate as if it were still necessary for the straight line.
+
+The fold also gives a genuine fluctuation theorem. One scalar component is an increasing allocation observable and hence associated; [Newman's block theorem](../work/line-average-limit.md) gives its contact-normalized Gaussian law for every finite family of real Schwartz smears. The [all-order folded bound](../work/line-moment-bound.md) provides uniform exponential moments and all mixed moment convergence for that one component, separately for either axis. No joint two-component or distribution-space statement is adopted.
+
+The [contact analysis](../work/vector-contact-response.md) identifies the exact local quadratic term and a bounded source remainder. It also proves that the elementary vector under pure displacement multiplication cannot be made tight by deterministic centering. This is an actual-model ultraviolet obstruction, not a negative answer about renormalized Schwinger functionals or operator mixing. The Gaussian contact field is auxiliary and does not resolve the three-dimensional bulk target. Four smooth bulk legs, a nonvanishing interaction witness, and the original full convergence and conformal requirements remain outstanding.

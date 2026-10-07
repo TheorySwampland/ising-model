@@ -128,7 +128,7 @@ C(0)=\frac{s^2}{2q^2}>0,
 \tag{11}
 \]
 
-This exact identity supersedes the earlier crude finite-energy lower bound. The same local-energy note proves a uniform inverse-transfer estimate \(\int\lambda^{-1}d\rho\le K_4C(0)\), \(K_4=e^{32\beta_c}\coth^4\beta_c\). It excludes an atom at zero and gives \(C(n)\ge C(0)K_4^{-n}>0\). These are local nondegeneracy statements, not positive mass near \(\lambda=1\); they still allow exponential decay. The independent [critical-rate estimate](critical-modulus.md) also gives \(C(n)\le4K_{\rm IR}(s/q)^2/n\) and \(\rho([1-\varepsilon,1])=O(\varepsilon)\). Neither side identifies a macroscopic displacement limit.
+This exact identity supersedes the earlier crude finite-energy lower bound. The same local-energy note proves a uniform inverse-transfer estimate \(\int\lambda^{-1}d\rho\le K_4C(0)\), \(K_4=e^{32\beta_c}\coth^4\beta_c\). It excludes an atom at zero and gives \(C(n)\ge C(0)K_4^{-n}>0\). These are local nondegeneracy statements, not positive mass near \(\lambda=1\); they still allow exponential decay. The later [spatial-folding theorem](replica-localization.md) improves the earlier inverse-distance upper estimate to \(C(n)\le2K_{\rm IR}^2(s/q)^2/n^2\) and \(\rho([1-\varepsilon,1])=O(\varepsilon^2)\). Neither side identifies a macroscopic displacement limit.
 
 ## Missing estimate
 
@@ -141,6 +141,8 @@ For a conformal line defect with a correctly normalized displacement field, the 
 \tag{12}
 \]
 
-Even a sharp two-sided estimate would be a useful intermediate goal. Neither the exponent nor a positive limit is a premise of the work above. An upper estimate of the appropriate strength would improve the now proved \(O(\varepsilon)\) spectral tail to, for example, \(\rho([1-\varepsilon,1])\lesssim\varepsilon^4\); a matching lower tail or regular-variation statement would address nonvanishing. Establishing this stronger tail for the actual critical twisted model is the central missing estimate. The available critical comparison gives finite inverse-gap moments only below order one, and the boundary-magnetization modulus does not close that gap.
+Even a sharp two-sided estimate would be a useful intermediate goal. Neither the exponent nor a positive limit is a premise of the work above. An upper estimate of the appropriate strength would improve the now proved \(O(\varepsilon^2)\) spectral tail to, for example, \(\rho([1-\varepsilon,1])\lesssim\varepsilon^4\); a matching lower tail or regular-variation statement would address nonvanishing. The folding theorem gives finite inverse-gap moments below order two. Its endpoint at order two and the stronger displacement normalization remain unresolved.
 
 At mesh \(a\), an elementary bulge has normal displacement and line length both of order \(a\), so identifying (3) with displacement would require a factor of order \(a^{-2}\), with its normalization fixed by a proved shape Ward identity. The covariance would then require \(a^{-4}C(\lfloor z/a\rfloor)\) control. Equation (9) alone cannot bound this rescaling. Moreover, the Gaussian obstruction in [the bridge note](bulk-bridge.md) applies even if a nonzero displacement limit is obtained: a separate interaction-sensitive comparison to four smooth bulk legs remains necessary.
+
+The subsequent [contact-limit theorem and normalization obstruction](vector-contact-response.md) sharpen this warning: the elementary vector with this pure multiplicative normalization is not tight as an ordinary random distribution, even after deterministic centering. A displacement construction must handle contact terms or genuine operator mixing; this does not exclude a renormalized shape Schwinger functional.

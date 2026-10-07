@@ -89,7 +89,7 @@ The inverse-square upper bound gives
 \[
 \boxed{\quad
 \psi(\theta)\le A\left(\pi|\theta|-\frac{\theta^2}{2}\right)
-\le\pi A|\theta|,qquad |\theta|\le\pi.
+\le\pi A|\theta|,\qquad |\theta|\le\pi.
 \quad}
 \tag{4}
 \]
@@ -163,10 +163,39 @@ Here \(|a\sum_kh(ak)^2-\int h^2|\le a\int|(h^2)'|\le2a\|h\|_2\|h'\|_2\), obtaine
 \tag{10}
 \]
 
-This argument proves convergence of covariances to a contact kernel, often called white-noise covariance. The separate [associated-line theorem](line-average-limit.md) supplies the additional input for Gaussian convergence in law of each fixed component's finite family of smears. Covariance convergence by itself would not imply that assertion or convergence of higher moments.
+This argument proves convergence of covariances to a contact kernel, often called white-noise covariance. The separate [associated-line theorem](line-average-limit.md) supplies the additional input for Gaussian convergence in law of each fixed component's finite family of smears, and the [folded exponential bound](line-moment-bound.md) proves convergence of all their mixed moments. Covariance convergence by itself would not imply either assertion.
+
+The contact amplitude \(\chi\) receives contributions from the entire summable lattice covariance. It does not require a transfer atom at \(\lambda=0\), which the local inverse-transfer estimate has already excluded. A continuum contact limit and absence of that microscopic spectral atom are therefore compatible.
 
 ## Displacement boundary
 
 The proposed physical displacement normalization is much stronger: the elementary bulge has normal displacement and segment length of order \(a\), suggesting a local factor \(a^{-2}\) only after a shape Ward matching theorem. Its smeared candidate would be proportional to \(a^{-1}\sum_k h(ak)V(k)\), whose quadratic contact term is of order \(a^{-3}\). The present subtraction leaves an upper remainder of order \(a^{-2}\), which need not stay finite. Thus (3) is useful ultraviolet control, not convergence at the displacement normalization.
+
+For the elementary vector alone, the scalar CLT now proves a sharper obstruction. Fix a nonzero real Schwartz function \(h\), and put
+
+\[
+D_a(h)=a^{-1}\sum_kh(ak)V(k)=a^{-3/2}X_a(h).
+\]
+
+By [the associated-line theorem](line-average-limit.md), \(X_a(h)\) converges to a centered Gaussian with strictly positive variance \(\chi\|h\|_2^2\). Therefore, for every deterministic centering \(b_a\in\mathbb R\) and every fixed \(M<\infty\),
+
+\[
+\boxed{\quad
+\mathbb P\big(|D_a(h)-b_a|\le M\big)\longrightarrow0.
+\quad}
+\tag{11}
+\]
+
+Indeed, the event asks that \(X_a(h)\) lie in an interval of radius \(Ma^{3/2}\) centered at \(a^{3/2}b_a\). If the centers escape to infinity, tightness of \(X_a(h)\) makes its probability vanish. Every bounded sequence of centers has a convergent subsequence; along that subsequence, the interval eventually lies in an arbitrarily small closed neighborhood of a fixed point. Portmanteau and the absence of Gaussian atoms make its limiting probability zero. Applying these two alternatives to a putative subsequence with positive limiting probability proves (11).
+
+The variance divergence is correspondingly precise:
+
+\[
+\operatorname{Var}D_a(h)
+=\chi a^{-3}\|h\|_2^2+O_h(a^{-2}).
+\tag{12}
+\]
+
+Equation (11), rather than variance divergence alone, proves failure of tightness. It rules out a real random-distribution limit of this elementary vector under pure \(a^{-2}\) local multiplication, even after deterministic additions. Any such distributional convergence would imply tightness of each fixed test evaluation; choose a nonzero compactly supported smooth test for \(\mathcal D'\), or any nonzero Schwartz test for \(\mathcal S'\). It does not rule out a displacement Schwinger functional defined with contact counterterms, a different observable with genuine operator mixing, or a shape Ward limit. Subtracting a local covariance term in the source free energy is not itself subtraction of a deterministic random-field mean.
 
 The original target concerns a three-dimensional bulk spin field and all of its Schwartz moments. The one-dimensional variables (7) are auxiliary defect observables; their contact covariance does not answer that target or supply a bulk interaction witness. The result here identifies exactly which leading quadratic information is local and how much remains uncontrolled after its removal.

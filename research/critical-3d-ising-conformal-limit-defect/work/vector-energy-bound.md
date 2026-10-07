@@ -34,6 +34,8 @@ At least half the spectral mass lies in \((1/(2K_4),1)\). These constants are in
 
 This settles the previously open local question of whether the nonzero total measure could be concentrated entirely at \(\lambda=0\). It cannot: every longitudinal separation has a strictly positive correlation. This is control of large transfer energy and local randomness, not a lower bound on arbitrarily small energy. It is compatible with a mass gap or with any of several power laws.
 
+The later [spatial-folding theorem](replica-localization.md) now supplies \(C(n)=O(n^{-2})\), finite susceptibility, and inverse-gap moments of order below two for the actual vector. The comparisons and calibration below describe why the local transfer bounds and the earlier inverse-distance estimate alone did not give that conclusion. The remaining inverse-gap endpoint is now order two, not the first moment.
+
 For small energy, the separate critical comparison proves \(C(n)\le4K_{\rm IR}v^2/n\) and finite fractional inverse-gap moments for every exponent below one. Neither that result nor (2) proves
 
 \[

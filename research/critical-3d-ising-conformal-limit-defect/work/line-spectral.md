@@ -41,6 +41,8 @@ The state is reflection positive with respect to the two longitudinal reflection
 
 The subsequent [local inverse-transfer estimate](vector-energy-bound.md) additionally proves \(\rho_F(\{0\})=0\) for these fixed finite-support slice observables. The compactness proof below alone permits such an atom; its exclusion uses that extra local estimate. The separate [critical covariance comparison](critical-modulus.md) supplies \(C_F(n)=O(n^{-1})\) and quantitative small-energy upper bounds.
 
+For the specific straight-line vector, the further [spatial-folding result](replica-localization.md) improves this to \(O(n^{-2})\), finite susceptibility, and inverse-gap moments below order two. It is a model-specific strengthening, not an assertion of inverse-square decay for every local slice observable.
+
 The positivity is in this particular longitudinal channel. No corresponding conclusion for an arbitrarily bent line, a tilted reflection plane, or a general signed background follows from this argument. A general observable occupying several \(z\)-slices is also outside the direct statement (3), because overlapping translates need not have this moment representation starting at \(n=0\).
 
 ## Transfer operator on a transverse strip

@@ -2,6 +2,8 @@
 
 Research date: 2026-10-08. Status: the replica identity and the partition-ratio-dependent comparison below are proved. The proposed comparison with a uniform product of two critical bulk propagators remains unproved and is not refuted by this note. The independently established [squared boundary-modulus theorem](even-response-bound.md) does not depend on the unresolved comparison.
 
+The subsequent [spatial-folding theorem](replica-localization.md) bypasses this loss for the actual straight vector and the normal channel of planar closed defects. It uses different spatial layers with ferromagnetic interiors. The unrestricted signed-background question below remains open, but is no longer a prerequisite for that vector's summability.
+
 ## Target
 
 For two disjoint nearest-neighbor bonds \(e=xy\), \(f=uv\), a useful stronger statement would be

@@ -52,7 +52,7 @@ For any fixed finite family of real Schwartz functions \(f_1,\ldots,f_m\),
 \tag{4}
 \]
 
-The component \(i\) is fixed throughout each assertion (4). A joint Gaussian law combining both vector components is not asserted. Nor are convergence of all moments, a functional invariance principle, or convergence in a distribution-space topology being claimed here.
+The component \(i\) is fixed throughout each assertion (4). The separate [all-order moment theorem](line-moment-bound.md) now upgrades (4) to convergence of every mixed Schwartz moment for that fixed component. A joint Gaussian law combining both vector components, a functional invariance principle, or convergence in a distribution-space topology is not asserted.
 
 ## Association of the scalar probe
 
@@ -150,7 +150,7 @@ The covariance limit associated with (4) is local in the line coordinate: it is 
 
 The Gaussian field in (4) describes the leading coarse line fluctuation at the normalization \(\sqrt a\sum_kV_i(k)f(ak)\). The candidate displacement smear would instead involve \(a^{-1}\sum_kV_i(k)f(ak)\), before appropriate local subtraction and operator matching. These normalizations differ by \(a^{-3/2}\). Thus a Gaussian contact limit here neither identifies the separated displacement correlations nor establishes Gaussianity or non-Gaussianity of the critical bulk spin field.
 
-No moment-convergence conclusion beyond the separately controlled covariance is inferred from weak convergence alone. The original bulk full-sequence, all-moment, OS, and conformal requirements remain unchanged.
+Weak convergence alone does not imply moment convergence. The [folded exponential bound](line-moment-bound.md) supplies the additional uniform integrability that proves all mixed moments in (4). The original bulk full-sequence, all-moment, OS, and conformal requirements remain unchanged.
 
 ## Review
 

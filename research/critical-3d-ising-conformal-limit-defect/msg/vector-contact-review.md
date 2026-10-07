@@ -116,3 +116,48 @@ Subtracting the local quadratic term from this logarithm leaves second derivativ
 Sampled Schwartz functions lie in \(\ell^1\) for every fixed mesh, so both source and quadratic statements apply to them. Mere membership in \(\ell^2\) would not by itself establish source exponential integrability, and the note avoids that overstatement.
 
 Finally, multiplying the unsmeared lattice vector by \(a^{-2}\), then smearing with the line measure \(a\), gives \(a^{-1}Y(h_a)\). Its variance contact term is of order \(a^{-3}\), and the present residual upper bound is of order \(a^{-2}\). Thus the power count in the displacement section is correct and does not supply a finite displacement limit. The established result remains a contact covariance and quadratic source estimate in the straight-defect channel, distinct from the original bulk-field target.
+
+## Addendum: displacement normalization
+
+Date: 2026-10-08, after the separate [associated-line CLT](../work/line-average-limit.md) was written and source-reviewed. This addendum audits the new implication from that CLT, taking its fixed-component Schwartz-test statement as input. It does not repeat the association proof or the literature verification.
+
+The added normalization obstruction in [the contact-response note](../work/vector-contact-response.md), equations (11)–(12), is valid. For a fixed nonzero real Schwartz function \(h\), the new input is
+
+\[
+X_a(h)\Longrightarrow Z_h,
+\qquad Z_h\sim\mathcal N(0,\chi\|h\|_2^2),
+\qquad \chi\|h\|_2^2>0.
+\]
+
+The limiting law has no atoms. A useful general lemma is that if \(X_a\) converges weakly to any atomless real law and \(\delta_a\downarrow0\), then
+
+\[
+\sup_{c\in\mathbb R}\mathbb P(|X_a-c|\le\delta_a)\longrightarrow0.
+\]
+
+To check the uniformity in \(c\), argue by contradiction along a sequence with probabilities bounded below. Tightness of \(X_a\) rules out a subsequence of centers escaping every compact set. A bounded subsequence of centers has a further subsequence converging to a point \(c\). For any fixed \(\varepsilon>0\), its shrinking intervals eventually lie in the closed interval \([c-\varepsilon,c+\varepsilon]\). Portmanteau bounds their limiting probability by \(\mathbb P(|Z-c|\le\varepsilon)\). Letting \(\varepsilon\downarrow0\) gives zero. These alternatives apply to an arbitrary allegedly violating sequence, so no boundedness assumption on the original centers is needed.
+
+Now
+
+\[
+D_a(h)=a^{-3/2}X_a(h),
+\qquad
+\{|D_a(h)-b_a|\le M\}
+=\{|X_a(h)-a^{3/2}b_a|\le Ma^{3/2}\}.
+\]
+
+The lemma proves the claimed limit for every deterministic \(b_a\) and fixed \(0\le M<\infty\). This is stronger than merely saying that the centered variance diverges. In particular no deterministic shift can make these test evaluations tight.
+
+The variance statement follows directly from the already checked \(O_h(a)\) error for \(X_a\):
+
+\[
+\operatorname{Var}D_a(h)
+=a^{-3}\operatorname{Var}X_a(h)
+=\chi a^{-3}\|h\|_2^2+O_h(a^{-2}).
+\]
+
+Variance divergence alone would not have proved the absence of tightness; the nonatomic CLT is the additional ingredient that does so.
+
+The random-distribution implication is correctly scoped. The elementary density multiplied by \(a^{-2}\), with the lattice line measure included, acts on \(h\) as \(D_a(h)\). Adding a deterministic distribution changes that evaluation by a deterministic number \(b_a(h)\), already covered above. Convergence in law in a distribution topology would imply convergence, and hence tightness, of each fixed continuous test evaluation. For a local distribution topology, choose nonzero \(h\in C_c^\infty(\mathbb R)\), which is also Schwartz; arbitrary Schwartz tests directly cover tempered distributions. One such test and one fixed vector component therefore suffice to rule it out; no joint CLT for both vector components is required. The read-only skeptic check independently confirmed this argument and the variance expansion.
+
+This excludes only that elementary observable with pure local multiplication and deterministic additions. It does not exclude a contact-renormalized Schwinger functional, a different observable containing random operator mixing, or a shape Ward limit. A quadratic counterterm in the logarithm of a source partition function changes second source derivatives; it is not a deterministic shift of the random field. The written note preserves this distinction and does not extend the conclusion to the original three-dimensional bulk-field target.

@@ -1,6 +1,6 @@
 # Research status
 
-Opened 2026-10-08 at repository revision `220b5e1a1840366cc043966e098aa6dd82dd1632`. The complete [entry](../ENTRY.md) and [input](../input/README.md), including every quantifier in [the problem](../input/problem.md), were read before research. The foundational batch is committed at `9a788db`, the first vector/spectral construction at `1067d59`, and the critical rate and planar-area estimates at `8c40632`. The full bulk problem is **unresolved**; no rigorous negation has been obtained.
+Opened 2026-10-08 at repository revision `220b5e1a1840366cc043966e098aa6dd82dd1632`. The complete [entry](../ENTRY.md) and [input](../input/README.md), including every quantifier in [the problem](../input/problem.md), were read before research. Main committed stages are the foundation `9a788db`, first vector spectrum `1067d59`, critical rate and planar area `8c40632`, shifted-segment control `85ca60d`, and spatial folding `4cb6612`. The full bulk problem is **unresolved**; no rigorous negation has been obtained.
 
 ## Original obligation
 
@@ -108,14 +108,45 @@ C(n)=\int_{[0,1]}\lambda^n\,d\rho(\lambda),
 
 Consequently the kernel is nonnegative, completely monotone in lattice separation, log-convex, and tends to zero. Positive transfer comes from the unfrustrated longitudinal couplings; arbitrary signed geometries do not inherit it. The subsequent [local energy theorem](../work/vector-energy-bound.md) proves the exact contact value \(C(0)=s^2/(2q^2)\), where \(s=\sinh(2\beta_c)\), and an inverse-transfer bound \(\int\lambda^{-1}d\rho\le K_4C(0)\). Thus \(\rho(\{0\})=0\) and \(C(n)\ge C(0)K_4^{-n}>0\). A conditional-variance argument gives a positive local Dirichlet form as well. These bounds do not prove spectral weight arbitrarily close to \(1\), a mass gap, a power law, or a continuum Ward identity.
 
-For this exact probe, the new rate theorem gives, with \(s=\sinh(2\beta_c)\),
+The [spatial-folding theorem](../work/replica-localization.md) now improves the original vector estimate to a product of bulk propagators. After gauging the right spatial half, the two halves are identical ferromagnetic layers with signed on-site couplings between them. Those signs become a modular field of the allocation law, which preserves FKG. This gives, with \(v=\sinh(2\beta_c)/q\),
 
 \[
-C(n)\le\frac{4K_{\rm IR}(s/q)^2}{n},
-\qquad \rho([1-\varepsilon,1])\le32K_{\rm IR}(s/q)^2\varepsilon.
+0\le C(n)\le v^2[G_c(0,0,n)^2+G_c(0,1,n)^2]
+\le\frac{2K_{\rm IR}^2v^2}{n^2}.
 \]
 
-It also proves \(\int(1-\lambda)^{-\alpha}\,d\rho<\infty\) for every \(0<\alpha<1\), finite-difference bounds, and an \(O((1+\log N)/N)\) upper variance for line averages. The squared boundary estimate supplies the additional bound \(C(n)\le(s/q)^2m_c(\lfloor(n-2)/2\rfloor)^2\), \(n\ge2\). Neither bound controls the proposed \(n^{-4}\) normalization or proves a positive low-energy amplitude.
+There is no growing partition-ratio factor. Hence the actual two-sided susceptibility \(\chi_V=\sum_{n\in\mathbb Z}C(|n|)\) is finite and positive, with
+
+\[
+\chi_V\le v^2\left(\frac12+\frac{2\pi^2K_{\rm IR}^2}{3}\right),
+\qquad \rho([1-\varepsilon,1])\le32K_{\rm IR}^2v^2\varepsilon^2.
+\]
+
+All inverse-gap moments of order \(0<\alpha<2\) are finite. The endpoint \(\alpha=2\), the desired \(n^{-4}\) response, its nonzero amplitude, and shape Ward matching remain unproved. The earlier \(m_c^2\) and inverse-distance bounds remain valid in their broader signed-background scope.
+
+The same two-layer theorem covers an arbitrary planar branch patch placed in a reflection plane. Its reflection-odd difference of opposite normal bulge insertions has a nonnegative correlation bounded uniformly by the same two cross products of bulk propagators. This applies to planar closed twist configurations and does not require line translation symmetry. It does not assign a stationary spectral measure to a curved line or cover arbitrary nonplanar geometry.
+
+### Contact limit
+
+One scalar vector component is an increasing function of the allocation field: \(V_y(k)=v[\mathbf1_A(p_k)+\mathbf1_A(q_k)-1]\). Its stationary process is associated. The [associated-line theorem](../work/line-average-limit.md) and finite susceptibility prove that, for either fixed component separately,
+
+\[
+Y_a(f)=\sqrt a\sum_kf(ak)V_i(k)
+\]
+
+converges for every finite family of real Schwartz tests to Gaussian contact fluctuations with covariance \(\chi_V\int fg\). The [all-order folded-moment bound](../work/line-moment-bound.md) supplies a uniform small exponential moment and upgrades this to convergence of every mixed Schwartz moment for that fixed component. No joint law combining both components or a distribution-space topology is asserted by these statements.
+
+The [contact subtraction](../work/vector-contact-response.md) identifies the local quadratic term explicitly. With \(h_a(k)=h(ak)\),
+
+\[
+\mathcal Q(h_a)=\chi_V\sum_kh_a(k)^2
+-\operatorname{Var}\sum_kh_a(k)V_i(k)
+=\sum_{n\ge1}C(n)\sum_k[h_a(k+n)-h_a(k)]^2\ge0.
+\]
+
+It is uniformly bounded for each smooth macroscopic source, with an explicit \(L^2/H^1\) bound and a Fourier multiplier bounded by a constant times \(|\theta|\). This subtracts the leading contact covariance, not all higher source terms.
+
+At the proposed elementary displacement normalization, \(a^{-1}\sum h(ak)V_i(k)=a^{-3/2}Y_a(h)\), the scalar CLT proves non-tightness even after arbitrary deterministic centering for every nonzero test. Its variance has leading term \(\chi_Va^{-3}\|h\|_2^2\). This is a rigorous obstruction to a purely multiplicative random-field limit of that elementary probe. It does not exclude a contact-renormalized Schwinger functional, suitable operator mixing, a shape Ward limit, or the original bulk spin-field target.
 
 ### Shifted segment
 
@@ -131,6 +162,8 @@ Here \(q=H_1<1\) has an explicit uniform strict upper bound. Each \(\mathcal E_N
 
 The probability spectral measure for \(H_N\) has support reaching 1; it is distinct from the centered vector measure \(\rho\). No width-uniform positive endpoint overlap or inequality transferring its low-energy behavior to \(\rho\) is proved.
 
+The [endpoint bridge](../work/segment-vector-bridge.md) gives the additional exact kernel \(G_N=H_N-2H_{N+1}+H_{N+2}\), with an explicit line-changing insertion and \(\sum_{N\ge0}(N+1)G_N=1-\nu_{\rm shift}(\{1\})\le1\). Its finite second inverse-gap moment comes from a translated ground-state factor. That factor cannot simply be dropped to identify \(G_N\) with the original vector. The [transfer calculation](../work/vector-coboundary.md) quantifies a nonvanishing finite-step correction and identifies the unresolved vector endpoint with an \(L^2\) Poisson or ground-state fidelity bound. A pathwise longitudinal coboundary is separately ruled out by the positive linear growth of the vector's partial-sum variance.
+
 The same note treats the softened real-coupling path between the original and translated seams. Its line pressure exists, is continuously differentiable and convex, has zero endpoint values and strictly negative interior values. The bond susceptibility integrated over the interpolation parameter is finite. The proof does not establish susceptibility finiteness at either original endpoint, and the nonzero intermediate line cost prevents interpreting this path as cost-free geometric translation.
 
 ## Excluded shortcut
@@ -138,7 +171,9 @@ The same note treats the softened real-coupling path between the original and tr
 * **Importing GKS into a twist.** An exact free \(2\times3\times3\) box with a closed interior elementary twist loop has negative covariance between two disjoint positive bond energies at the exact three-dimensional critical coupling. The [integer-polynomial certificate](../script/closed_loop_certificate.py) proves this on a rational interval containing that coupling, without a numerical estimate of \(\beta_c\).
 * **Nonzero shape response implies bulk interaction.** A finite Gaussian connection-Laplacian model has two disjoint literal twist flips with connected ratio \(49/45>1\), while all bulk linear-field cumulants above order two vanish. See [the bridge calculation](../work/bulk-bridge.md).
 * **A summed microscopic Wick-subtracted response suffices.** Independent Ising dimers have a summed response equal to \(-2t\) while their normalized total spin converges to a Gaussian with every fixed moment. The same note proves this exact ultraviolet obstruction. Two fused microscopic legs need controlled conversion into smooth bulk legs.
-* **The current spectral controls imply summability.** The [local energy note](../work/vector-energy-bound.md) constructs an auxiliary local vector from five independent critical planar Ising copies, with the same four-axis algebra, positive transfer, finite conditional randomness, and \(C(n)\asymp1/n\). Its susceptibility diverges logarithmically. Its geometry and symmetry are explicitly different from the cubic twist, so it excludes an inference from those ingredients alone, not a summability theorem for the actual vector.
+* **Positive transfer and the earlier inverse-distance bound imply summability.** The [local energy note](../work/vector-energy-bound.md) constructs an auxiliary local vector with those properties and logarithmically divergent susceptibility. The actual cubic vector's summability is now proved by the additional spatial-folding structure, which that calibration does not reproduce.
+* **Transverse reflection supplies a positive gradient estimate.** In the actual critical state, a centered spin-even half-space observable has compensated transverse reflection form \(-a_\beta^2<0\). The [transverse audit](../work/transverse-cancellation.md) also disproves two coefficient-preserving dipole comparisons in their stated strip/cube settings. These facts do not affect longitudinal reflection positivity or allocation FKG; the folding proof uses the latter.
+* **Finite-shift identities automatically control the original vector's second inverse-gap moment.** The [endpoint bridge](../work/segment-vector-bridge.md) and [transfer analysis](../work/vector-coboundary.md) retain the translated Perron-amplitude factor. They identify exact useful sum rules and explicit obstructions to deleting that factor, rather than claiming equality of the two spectral measures.
 
 The finite deformation formula in the bridge note does recover a true lattice \(U_4\). It is a useful measurement identity, not a new lower bound on the critical-scale fourth cumulant.
 
@@ -159,14 +194,21 @@ The finite deformation formula in the bridge note does recover a true lattice \(
 | Shifted segment and softened seam | Independent transfer review recorded in [line-shift report](../msg/line-shift.md), with a separate [softened-seam review](../msg/softened-seam-review.md) |
 | Exact vector variance and inverse-transfer control | Independent written-proof review recorded in [local energy report](../msg/vector-energy-bound.md) |
 | Signed replica formula and normalization loss | Independent exact-algebra review recorded in [replica report](../msg/signed-replica-response.md), including the overlap lattice-condition obstruction |
+| Spatial folding, product bound, planar normal response | Independent finite-geometry and allocation-FKG review recorded in [folding report](../msg/replica-localization.md) |
+| Scalar contact law and all mixed moments | Source and block-limit audit in [line-limit report](../msg/line-average-limit.md); separate all-order and Gaussian-comparison audit in [moment report](../msg/line-moment-bound.md) |
+| Quadratic contact subtraction and normalization obstruction | [Independent contact review](../msg/vector-contact-review.md), including the non-tightness addendum |
+| Endpoint measure and transfer fidelity interface | Independent algebra review in [endpoint report](../msg/segment-vector-bridge.md) and [coboundary report](../msg/vector-coboundary.md) |
+| Transverse positivity and dipole obstruction | [Actual-state check](../msg/transverse-rp-check.md) and [comparison check](../msg/gradient-comparison-check.md) |
 
 The [exact enumeration](../script/exact_check.py) and its [result](../work/exact-check.json) check 32,768 full moment-comparison chains and 128 FK partition identities across all 32 gauge classes of the cube at four rational values of \(\tanh K\). They also check the frustrated-square formulas. Arithmetic is exact; displayed decimal temperatures are not asserted to equal \(\beta_c\). The closed-loop certificate separately verifies its integer polynomial identities and rational sign bounds. These computations verify finite algebra, not the continuum or thermodynamic theorem. Already passed checks were not rerun without a new concern.
 
+A separate [product-comparison investigation](../msg/covariance-product-check.md) performed 234,504 new exact comparisons and 45 long-ladder tests for the previously unresolved connected-response inequality, with nine independent transfer-calibration identities. All passed within the recorded scope. The same note proves the same-graph coefficient-one inequality for cactus graphs and records a reinforcing-subtraction witness. Passing overlapping-cycle samples is numerical evidence only; it is not the proof of the folding theorem or a proof for arbitrary signed graphs.
+
 ## Next estimate
 
-The leading concrete question is now the gap between the proved vector bound \(C(n)=O(n^{-1})\), equivalently its available \(O(\varepsilon)\) cumulative spectral control, and a possible displacement bound of order \(n^{-4}\). A conformal displacement identification would suggest a nonzero limit \(n^4C(n)\to c_V\), but neither the exponent nor the positive amplitude is assumed. Stronger cancellation or an estimate with two propagators is needed before even a summable vector susceptibility is available. The shifted-segment sum rule and the interpolation-averaged susceptibility are actual controls in different channels; transferring them to the original vector is an unresolved mathematical step.
+The leading concrete question is now the gap between the proved \(C(n)=O(n^{-2})\) bound and displacement-scale \(n^{-4}\) behavior, with operator matching and a nonzero amplitude still required. The first vector susceptibility is settled. A next quantitative target is the second inverse-gap moment, or equivalent first longitudinal moment \(\sum_n(n+1)C(n)\), which the current quadratic spectral-tail estimate leaves at its logarithmic endpoint. The translated-segment kernel has such control, but transferring it to the original vector requires a new estimate on its ground-state factor.
 
-The [signed-replica investigation](../work/signed-replica-response.md) makes one candidate precise. Conditional on the agreement set of two replicas, the two relevant propagators live in complementary random domains at doubled couplings. A product comparison is proved with the factor \((Z_{|\kappa|}/Z_\kappa)^2\), giving an inverse-square bound for a fixed finite sign perturbation but losing uniformity exponentially as a defect grows. The exact agreement-set lattice condition needed by a ferromagnetic FKG proof fails already on a weakened cubic frustrated square. That failure does not refute a uniform product-propagator inequality; controlling the signed random-domain average without the partition-ratio loss remains the next concrete mechanism to test.
+The growing partition-ratio loss has been bypassed for the actual straight vector and planar normal channel by spatial folding. Its allocation law retains the correct normalization and positive association. A more general [signed-replica comparison](../work/signed-replica-response.md) remains open, but is no longer a prerequisite for the straight-line bound. The next model-specific route is finer control of the folded mixed-color correlations and their allocation covariance, or a genuine shape Ward comparison that retains the finite-step and contact terms. The Gaussian contact theorem also makes clear that the leading local noise must not be confused with the desired separated displacement information.
 
 In parallel, a bulk bridge must compare a Gaussian-subtracted response to a fourth cumulant with four fixed smooth bulk test functions. It must control fused-leg and ultraviolet errors and give a nonvanishing lower bound. The current response identities and Gaussian calibrations delineate that task without assuming its answer.
 
