@@ -1,0 +1,51 @@
+{
+  "unit": "Ising 3.3.1",
+  "date": "2026-10-08",
+  "current_parent": "1ceed41df13de010e0050c2f52e16c7a84474de0",
+  "proof_body_preservation": [
+    {
+      "repository_path": "research/critical-3d-ising-conformal-limit-defect/work/planar-prism-bound.md",
+      "original_commit": "047b2744f581ba861fe41424c559588792a20d72",
+      "original": {
+        "bytes": 9891,
+        "git_blob": "61fd10a1eeda166376cb027dc6b5f377ce35e992",
+        "sha256": "97ef7a8ae1c2c34effa47cac278105e86b9e38339ba07bd38eec7d06ae12ff8c"
+      },
+      "current_commit": "1ceed41df13de010e0050c2f52e16c7a84474de0",
+      "current": {
+        "bytes": 10337,
+        "git_blob": "e84a201020532ecf1fd619cb276bd80875a9fa40",
+        "sha256": "865fb22e3bfa181fafa9f37dfc1d92bd64db014d6b3bad039ee1e6439405f104"
+      },
+      "inserted_downstream_pointer": "The later [disorder-composition theorem](disorder-composition.md) transfers this homogeneous bound to finite planar-flux changes in arbitrary critical signed backgrounds. Combined with a [dyadic rectangular filling](nonplanar-loop-bound.md), it also gives \\(O(\\ell\\log^2\\ell)\\) for every finite closed, possibly nonplanar loop. Those extensions use additional exact composition and chain arguments; they do not follow from a single prism alone.\n\n",
+      "verification": "Deleting exactly this one two-line downstream-result pointer recovers every original proof byte. No new theorem in the pointer is imported; the retained proof and review hashes stay at the original inspection."
+    },
+    {
+      "repository_path": "research/critical-3d-ising-conformal-limit-defect/work/smooth-bulk-response.md",
+      "original_commit": "047b2744f581ba861fe41424c559588792a20d72",
+      "original": {
+        "bytes": 18743,
+        "git_blob": "4572aada6509f7402ae488ee53060e42696040f6",
+        "sha256": "da474c22abd23964c105b8b4dabc876a40de8a7b6fd15e759f5497f76a53090c"
+      },
+      "current_commit": "1ceed41df13de010e0050c2f52e16c7a84474de0",
+      "current": {
+        "bytes": 19521,
+        "git_blob": "cdc1e96d2366340bad95445b1fd6b6c6633f1e4b",
+        "sha256": "5d1988b29106da13331031af008250ea8e8d8d1daa1e6abfa16283baa56d5fb7"
+      },
+      "inserted_downstream_pointer": "A subsequent [source-window calculation](collective-response-transfer.md) proves an unconditional lower bound for specified windows: \\(A_{\\mathcal E_{a,3}}\\ge ca^{6-4\\Delta}\\) when the window contains all bonds incident to the third smooth source, and \\(A_{\\mathcal P_a}\\ge ca^{7-4\\Delta}\\) for at least one mesh-dependent planar subwindow. The proof controls the local thermal derivative by conditioning on the exterior FK clusters. That selected plane may meet the third source and is not a prescribed separating plane. The explicit fourth-cumulant lower bounds obtained after the error estimate still vanish; this statement does not bound the actual optimized witness from above. The same note retains a stronger, credited source-star lower bound with all four smooth legs.\n\n",
+      "verification": "Deleting exactly this one two-line downstream-result pointer recovers every original proof byte. No new theorem in the pointer is imported; the retained proof and review hashes stay at the original inspection."
+    }
+  ],
+  "historical_scope_archive": {
+    "original_repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/open-estimates.md",
+    "commit": "67c8b2cc5939459aa2e53f5789241954927905c4",
+    "archive_path": "input/peer-audits/ising-3.3.5-open-estimates-67c8b2c.txt",
+    "bytes": 44051,
+    "git_blob": "9e4d4a894a48cf865b53125d204587558e90f44c",
+    "sha256": "f0e1a7c055337ac2913ef8839ffc7909183aa7da3234b09bed793f37e2a1a10e",
+    "reason": "The live peer scope ledger has substantive new sections. Preserve the exact older, fully inspected source as a text archive instead of attributing its earlier review to new material. The current peer file is materialized at its new tree blob unchanged."
+  },
+  "boundary": "This is exact byte/source provenance synchronization, not an audit of the later theorems named in new pointers or the full new peer ledger."
+}

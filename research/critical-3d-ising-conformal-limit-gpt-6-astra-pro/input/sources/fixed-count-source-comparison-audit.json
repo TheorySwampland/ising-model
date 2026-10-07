@@ -1,0 +1,72 @@
+{
+  "unit": "Ising 3.3.1",
+  "date": "2026-10-08",
+  "research_checkpoint": "545da60a15bcc9aa5bd01447194c144b2afbd353",
+  "obligations": [
+    "O3"
+  ],
+  "scope": "An exact finite graph-uniform source-product obstruction after complete support summation at fixed count; it is not an actual full-critical-model or entropy counterexample.",
+  "result": [
+    "FC6 retains every exterior factor and sums all current multiplicities: on a tree W_S(a,b) Z_ext^2/Z_H^2=t^d s^(ell-d)(1-s)^boundary.",
+    "FC9-FC10 sum every count-one support and plane diagonal source: K_uv K_pp/(K_up K_vp)=m-2+2/(1-t^2), unbounded at fixed uniform positive coupling.",
+    "FC12-FC14 identify the missing conditional covariance exactly. A supportwise factor-one equality does not justify a product of count-projected likelihoods.",
+    "The actual count-one density stays at most (1+t)/(1-t); the four source normalizers and their non-three-dimensional scaling are retained. No full count entropy divergence is inferred."
+  ],
+  "internal_inputs": [
+    {
+      "path": "work/connected-support-separator-obstruction.md",
+      "bytes": 16394,
+      "git_blob": "e2218f4c065c20de88f7dc87c649df3b79135197",
+      "sha256": "b9305d39c3816a4b7a40c32e1f603388ca0202f8f8de2c209f9d89f414e12d89",
+      "commit": "e539912cf0114839dc64fb69c521e57ed8b36bd0",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/e539912cf0114839dc64fb69c521e57ed8b36bd0/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/connected-support-separator-obstruction.md",
+      "used": "Activity definitions and separately proved cyclic pointwise context; not needed for the independent tree counterexample."
+    },
+    {
+      "path": "work/contact-count-entropy-reduction.md",
+      "bytes": 12555,
+      "git_blob": "8379eadfc3330b215ed8f063ff2614a8b74eef64",
+      "sha256": "fda163cd35608b1210c6dc3707f2fad60a85316867756c636e55455fcbb4f500",
+      "commit": "e539912cf0114839dc64fb69c521e57ed8b36bd0",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/e539912cf0114839dc64fb69c521e57ed8b36bd0/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/contact-count-entropy-reduction.md",
+      "used": "Original count submeasure and unproved entropy premise."
+    },
+    {
+      "path": "work/horizon-entropy-clearing-criterion.md",
+      "bytes": 22490,
+      "git_blob": "fdd4af53822352f0f48a36c21ba772cb2671ea10",
+      "sha256": "64257b47f744204d96c1f057ea8bc0cbebb5589f135a998bf77fcd3e6fcabe8a",
+      "commit": "1c11cc551e54a8b81d6dbb12edce0313979dc548",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/1c11cc551e54a8b81d6dbb12edce0313979dc548/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/horizon-entropy-clearing-criterion.md",
+      "used": "Original profiles, separate source normalizers and ordered limit context."
+    },
+    {
+      "path": "work/low-branching-support-budget.md",
+      "bytes": 21351,
+      "git_blob": "8450dac03f86b39b0cc15fcb72c76109187a8665",
+      "sha256": "0400ba6c94e097961e3ebb8eee61d737e16b59c94549b90291429cff7f7683bc",
+      "commit": "e539912cf0114839dc64fb69c521e57ed8b36bd0",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/e539912cf0114839dc64fb69c521e57ed8b36bd0/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/low-branching-support-budget.md",
+      "used": "Actual low-density theorem is contextual; it is not contradicted by the finite-tree model."
+    }
+  ],
+  "verification": {
+    "proof": "work/fixed-count-source-comparison-audit.md",
+    "review": "work/review-fixed-count-source-comparison-audit.md",
+    "files": {
+      "work/fixed-count-source-comparison-audit.md": {
+        "bytes": 13037,
+        "git_blob": "c42ebd41a1fe0e0219a8b6a8e17d7b65f0e01020",
+        "sha256": "f54b1d519be51f01e8209388729d4c641a7024ddb8e3f778704c7ed044317bb8"
+      },
+      "work/review-fixed-count-source-comparison-audit.md": {
+        "bytes": 10095,
+        "git_blob": "79589ab71c46937d2dc4b54dcbf61be6c5d619f2",
+        "sha256": "afb796d44bd1d7f791326395d806323403126e28bcee1768d722dfd6222b4eef"
+      }
+    },
+    "kind": "Full non-author finite-current reconstruction of FC1-FC16, then coordinator full author/review read. No numerical enumeration was needed.",
+    "archive_boundary": "The completed scratch investigation and independent review are published byte-for-byte; writing-stage statements are historical, not assertions that a published file has not been placed in the repository."
+  },
+  "remaining": "A full-lattice averaged comparison could still use its actual normalizer/geometry. The current original-reference dense count entropy remains open."
+}

@@ -1,0 +1,76 @@
+{
+  "unit": "Ising 3.3.1",
+  "date": "2026-10-08",
+  "research_checkpoint": "047b2744f581ba861fe41424c559588792a20d72",
+  "obligations": [
+    "O3"
+  ],
+  "scope": "Actual full-spin likelihood and affinity for growing finite planar twists; no assertion about current-source count marginals.",
+  "result": [
+    "TA4 gives exact affinity exp(-F0+F/2), where F0 is the free-energy cost of deleting the same patch bonds.",
+    "Finite ordinary GKS interpolation proves A log cosh(beta_c)<=F0<=beta_c A. The peer prism bound then makes square affinity decay exponentially in N^2 and total variation tend to one.",
+    "TA10-TA11 credit the earlier independent K1-K2 entropy deduction: D(mu+||muS)/N^2 tends to 2 beta_c g_nn>0.",
+    "Every fixed-patch law is still mutually absolutely continuous; no infinite-patch limit or count-KL lower bound is asserted."
+  ],
+  "internal_inputs": [
+    {
+      "path": "../critical-3d-ising-conformal-limit-defect/work/planar-prism-bound.md",
+      "bytes": 10337,
+      "git_blob": "e84a201020532ecf1fd619cb276bd80875a9fa40",
+      "sha256": "865fb22e3bfa181fafa9f37dfc1d92bd64db014d6b3bad039ee1e6439405f104",
+      "commit": "1ceed41df13de010e0050c2f52e16c7a84474de0",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/1ceed41df13de010e0050c2f52e16c7a84474de0/research/critical-3d-ising-conformal-limit-defect/work/planar-prism-bound.md",
+      "used": "Full actual prism proof read and independently reconstructed with its retained allocation-FKG and infrared inputs. Current file differs only by the explicitly recorded downstream-result pointer; retained proof inspection and mathematical use are unchanged.",
+      "retained_inspection": {
+        "commit": "047b2744f581ba861fe41424c559588792a20d72",
+        "url": "https://github.com/ACACIA0047/ising-model/blob/047b2744f581ba861fe41424c559588792a20d72/research/critical-3d-ising-conformal-limit-defect/work/planar-prism-bound.md",
+        "bytes": 9891,
+        "git_blob": "61fd10a1eeda166376cb027dc6b5f377ce35e992",
+        "sha256": "97ef7a8ae1c2c34effa47cac278105e86b9e38339ba07bd38eec7d06ae12ff8c",
+        "used": "Full actual prism proof read and independently reconstructed with its retained allocation-FKG and infrared inputs."
+      },
+      "source_synchronization": "input/peer-audits/ordinary-fold-parent-source-sync.json"
+    },
+    {
+      "path": "../critical-3d-ising-conformal-limit-defect/msg/planar-prism-bound.md",
+      "bytes": 3686,
+      "git_blob": "548d1f50303c8ad39c60cdd8177d3cb6d8c1eba4",
+      "sha256": "760125ae3085d269b575b711746e6b8f9a1d6b7d149d33b84c565f5b48628b84",
+      "commit": "047b2744f581ba861fe41424c559588792a20d72",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/047b2744f581ba861fe41424c559588792a20d72/research/critical-3d-ising-conformal-limit-defect/msg/planar-prism-bound.md",
+      "used": "Full report read; its accounts of prior review do not substitute for the reconstruction."
+    },
+    {
+      "path": "work/defect-047b-scope-audit.md",
+      "bytes": 18392,
+      "git_blob": "31c04176b34a68a3e777b110000984473ded7e16",
+      "sha256": "e35747a239a2698478204ff98d4d30a5300a1fe12fb807b51142ffc360f84e99",
+      "used": "Exact independently derived K1-K2 source and broader bounded intake; the same-batch Git history locates this own proof."
+    },
+    {
+      "path": "work/review-defect-twist-relative-entropy.md",
+      "bytes": 9151,
+      "git_blob": "946122d00d0afd319d69e8a3b90ff09d4d840cec",
+      "sha256": "332cf6bc9966530a7c8beeb729ee33dfd322a4f02f93e28bc65aca89f0eea415",
+      "used": "Separate full K1-K2/prism review retained unchanged."
+    }
+  ],
+  "verification": {
+    "proof": "work/finite-twist-affinity-obstruction.md",
+    "review": "work/review-finite-twist-affinity-obstruction.md",
+    "files": {
+      "work/finite-twist-affinity-obstruction.md": {
+        "bytes": 7317,
+        "git_blob": "57be83d8f5a17530ecc9f52ebe65591c17293b31",
+        "sha256": "87eff4c688a8c6ef145e112f5915d868397f27355c8b335aba6899b9fc718003"
+      },
+      "work/review-finite-twist-affinity-obstruction.md": {
+        "bytes": 8659,
+        "git_blob": "20a882e0cd451f074fa7a86569c6836ff4a67b69",
+        "sha256": "bb2113389c00f937c77f4e801ebc6222f888ad40b68487aade5cf03a50ed17b2"
+      }
+    },
+    "kind": "Complete non-author analytic review of TA1-TA11; requested empty-patch domain clarification and final link synchronization read back exactly. No new finite numerical test."
+  },
+  "remaining": "Data processing cannot convert large full-spin KL or small full-spin affinity into corresponding lower bounds after arbitrary observation. No map to the original current-count source laws is established."
+}
