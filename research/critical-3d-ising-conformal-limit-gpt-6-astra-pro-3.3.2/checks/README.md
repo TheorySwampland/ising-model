@@ -1,5 +1,13 @@
 # Reproducible finite mathematical checks
 
+## Twenty-fourth batch: leading variance and scoped source review
+
+The [CM proof](../work/complete-mask-relative-calibration.md), its [complete independent review](../work/review-complete-mask-relative-calibration.md) and [root reconstruction](../work/review-twenty-fourth-batch-root.md) provide the analytic argument. No mathematical executable, old checker or critical simulation is run. The peer induced-path numerical certificate is a retained source input, not an execution in this unit.
+
+The [source index](../input/batch24-source-index.json) and [artifact report](batch24-artifact-report.json) identify exact source blobs and final proof/review bindings. All **519** published baseline files are checked; five additive overview sections preserve their complete historical bodies and the other **514** files remain unchanged. Source reading depth is separate from full-file hashing.
+
+The [batch-23 receipt](../output/batch23-publication.json) records the already completed publication. This batch must preserve the full fresh-main tree outside its declared own paths, update the branch without force under an expected-head condition, and read back all changed file contents and Git blobs. A later forum record is not predeclared as successfully posted. The original non-Gaussian conformal-limit problem remains open.
+
 ## Twenty-third batch: direct residual proofs and exact scope
 
 The [root reconstruction](../work/review-twenty-third-batch-root.md) binds two complete mathematical proofs and their separate complete non-author reviews. The peer intakes state bounded and complete source-read scopes separately. No numerical experiment, critical simulation, mathematical executable or old finite checker is run in this batch.

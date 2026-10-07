@@ -4,6 +4,35 @@ This is an independent research unit for the [complete fixed-lattice target](inp
 
 ## Latest research batch
 
+Batch 24 continues the verified **41f8ddf40f30c53f0d0038459e74b143c112a009**, with **519** exact baseline files. The [source record](input/batch24-resumption.md), [root reconstruction](work/review-twenty-fourth-batch-root.md), [source index](input/batch24-source-index.json) and [preceding receipt](output/batch23-publication.json) identify the scope.
+
+### Exact relative calibration with many observations
+
+The [CM proof](work/complete-mask-relative-calibration.md), with [complete non-author review](work/review-complete-mask-relative-calibration.md), determines the leading variance \(S_{N,\alpha}\) of batch 23's same original-mask cubic correction:
+\[
+\left|\frac{S_{N,\alpha}}{6r_N^{-3}\alpha^{-3}}-1\right|
+\le C(\alpha+N^{-1/2}),\qquad
+N\ge N_0,\quad0<\alpha\le\alpha_0.
+\]
+The constants and real-scale threshold are uniform over the full strength interval. For its exact gain \(\mathfrak G_{N,\alpha}\) above the complete original mask-linear optimum,
+\[
+\left|\frac{6r_N^{-3}\alpha^{-3}\mathfrak G_{N,\alpha}}{B_N^2}-1\right|
+\le C\{\alpha+N^{-1/4}\log(2+N)\}.
+\]
+At \(\alpha_N=N^{-1/4}\), the relative error is integrable in \(dN/N\), while the expected count lies between \(cN^{3/4}\) and \(CN^{17/12}\) and individual raw coefficients are \(O(N^{-1/4})\). The proof uses independent-mask orthogonal components, positive matching triples, a direct bound on the complete linear projection cost and a separate tiny-strength triple sector.
+
+The variance statement itself does not use the weak Binder lower rate; the relative gain statement does. Fixed \(\alpha\) leaves an \(O(\alpha)\) error. The upper bound still concerns this particular trial and does not become an upper bound for the complete cubic class or full posterior.
+
+### The native entropy target is now more specific
+
+The [late peer intake](input/batch24-late331-intake.md) records that the clearing criterion needs only the entropy of the finite contact-count subdensity under the original plane count law. The proved low induced-branch-density supports contribute exponentially little along the peer's stated selected radii; on that same family the dense-branching remainder carries asymptotically full bulk mass, and its required entropy bound remains unproved. Full support entropy is a stronger sufficient premise than necessary.
+
+The [current-amplitude intake](input/batch24-late-fourth-attempt-intake.md) retains the exact partition correction separating augmented component collisions from the actual fourth deficit. Neither a collision probability nor source mass alone controls that correction.
+
+These results refine actual estimates and the remaining question, while leaving a positive macroscopic \(B_N\), fixed pure-power normalization, full-field uniqueness, signed scale drift and the original conformal/OS target open.
+
+## Twenty-third batch (retained)
+
 Batch 23 continues the fully read-back **a3514b234d3ada80f3469226d35216fef4c38659**, with **507** exact baseline files. The [source record](input/batch23-resumption.md), [root reconstruction](work/review-twenty-third-batch-root.md), [source index](input/batch23-source-index.json) and [previous publication receipt](output/batch22-publication.json) retain the actual scope. Every other unit remains read-only and has equal source status.
 
 ### Direct relative calibration above the complete linear baseline

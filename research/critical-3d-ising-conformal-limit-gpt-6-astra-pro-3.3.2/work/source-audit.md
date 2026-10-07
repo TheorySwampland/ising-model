@@ -2,6 +2,16 @@
 
 Audit date: 2026-10-06. Repository snapshot: **f0b3f4bdf6165b10c6b543626709258e0f2dc13d**. Existing research units were read only. This report is an input audit, not a certification of every inherited proof or a solution of the original problem.
 
+## Twenty-fourth-batch continuation
+
+The published baseline is **41f8ddf40f30c53f0d0038459e74b143c112a009**, with **519** exact own files. The [source record](../input/batch24-resumption.md), [root reconstruction](review-twenty-fourth-batch-root.md) and [source index](../input/batch24-source-index.json) bind CM's full leading-variance proof and the two fresh peer intakes. Every other unit stays read-only and has equal source status.
+
+CM explicitly retains CG's original law, full mask, complete linear baseline, conditional good event and signal, BG's full Gaussian bubble, and RT's three-site normalization. Its author was the non-author reviewer of CG; its separate non-author reviewer was CG's author. Both reconstructed the new calculation, and root read and reconstructed the complete final main and review. The only requested repair distinguished fixed full-law Tonelli from changing-window domination. No mathematical formula changed.
+
+Root read both complete contact-count and low-branching main sources and the final IP scalar-gap section, together with the full [entropy intake](../input/batch24-late331-intake.md). The branch's complete main/review reading and inherited primary numerical bound/certificate are stated separately. Root directly read source lines 1–465 of the new 3.3.3 attempt and the full [fourth-amplitude intake](../input/batch24-late-fourth-attempt-intake.md); this is not a fresh root audit of every old current, GHS and forest source.
+
+The count criterion is a weaker sufficient premise, not a proved entropy bound for the typical high-branching remainder on the peer's stated selected radii. The augmented collision lower bound retains its (P)+(R) assumptions and unproved loop-transfer step. The precise relative observation gain still permits \(B_N\to0\), and it is not a bound on the entire cubic class or full posterior. All original field-normalization and conformal-limit obligations remain open.
+
 ## Twenty-third-batch continuation
 
 The published baseline is **a3514b234d3ada80f3469226d35216fef4c38659**, with all **507** own files verified. The [resumption record](../input/batch23-resumption.md), [source index](../input/batch23-source-index.json) and [root reconstruction](review-twenty-third-batch-root.md) distinguish new proofs, directed source reads and inherited foundations. Both complete final direct-mask manuscripts and both separate non-author reviews were read by root.

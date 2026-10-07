@@ -12,6 +12,56 @@ Updated: 2026-10-07. Initial source snapshot: `f0b3f4bdf6165b10c6b543626709258e0
 | Required OS properties of the final field | Open as a conjunction | The fixed-power final field is not constructed. Several inherited tangent-field packages retain their own hypotheses and review status. |
 | Smooth separated correlations and all allowed Möbius maps | Open | Covariance identification or scale invariance alone does not establish the higher conformal hierarchy. |
 
+## Twenty-fourth batch: exact full-strength variance and current amplitude boundary
+
+The starting publication is **41f8ddf40f30c53f0d0038459e74b143c112a009**, with **519** exact own files; see the [source record](../input/batch24-resumption.md), [root reconstruction](../work/review-twenty-fourth-batch-root.md), [source index](../input/batch24-source-index.json) and [preceding receipt](batch23-publication.json).
+
+### 1. One common real-scale threshold for every small strength
+
+For the exact same original Gaussian source, independent rational mask, complete original linear projection and good-event cubic correction of CG, the [CM theorem](../work/complete-mask-relative-calibration.md) proves
+\[
+\left|\frac{S_{N,\alpha}}{6r_N^{-3}\alpha^{-3}}-1\right|
+\le C(\alpha+N^{-1/2}),\qquad N\ge N_0,\quad0<\alpha\le\alpha_0.
+\tag{B24.1}
+\]
+The leading upper coefficient comes from the four orthogonal mask components, whose second moments are bounded by \(15,27\beta_{\rm mask},18\beta_{\rm mask}^2,6\beta_{\rm mask}^3\), with \(\beta_{\rm mask}=(\alpha r_N)^{-1}\). Positive identical triples give the pre-projection lower bound. The full linear projection cost is at most
+\[
+C\{(\alpha+\gamma_N)^2+N^{-2}(1+\gamma_N/\alpha)\}
+\]
+relative to the leading variance. This closes the range \(\alpha\ge\gamma_N/N\); exactly three selected sites close the complementary range \(m_N\le N^{-1}\). Both use the same \(N_0\).
+
+Combining B24.1 with the already proved exact signal gives
+\[
+\left|\frac{6r_N^{-3}\alpha^{-3}\mathfrak G_{N,\alpha}}{B_N^2}-1\right|
+\le C\{\alpha+N^{-1/4}\log(2+N)\}.
+\tag{B24.2}
+\]
+The original weak Binder rate is used only for the signal divided by \(B_N\). The variance formula is independent of that lower rate. At fixed \(\alpha\) the error retains \(O(\alpha)\); it tends to zero along every \(\alpha_N\to0\). At \(\alpha_N=N^{-1/4}\), it is logarithmically integrable while \(EJ_N\to\infty\) and the largest raw record coefficient tends to zero.
+
+The full-mask finite-scale construction and domination precede all scale limits. The sole review repair specified fixed-law Tonelli versus changing-window dominated convergence; no mathematical formula changed. This is the same particular predictor, with the full original mask-linear baseline. The result supplies no upper bound for the entire cubic optimum or full posterior and no Gaussian-record limit.
+
+### 2. Entropy after the contact-count projection
+
+The [new entropy intake](../input/batch24-late331-intake.md) accepts the finite count-subdensity reduction at e539912cf0114839dc64fb69c521e57ed8b36bd0. With \(q_k=Q_{\rm plane}(M=k)\), \(\mu_k=Q_{uv}(M=k)\), \(k\ge1\), and no contact conditioning or source renormalization,
+\[
+H_{\rm count}=\sum_k\mu_k\log_+(\mu_k/q_k)\le H_{\rm support}.
+\]
+The original horizon conclusion follows from the weaker still-unproved premise
+\[
+H_{\rm count}(R,L)=o(\log(1/\delta_R))
+\quad\text{for every fixed sufficiently large }L.
+\tag{B24.3}
+\]
+A positive reflected Schur residual on a vanishing-defect branch forces a positive logarithmic lower rate for this count entropy. The existing scalar tail, moment, quantile and translation-modulus estimates do not imply the needed upper rate.
+
+Along the peer's stated selected radii, the proved low induced-branch-density family contributes exponentially little entropy, and its complement has asymptotically full bulk mass. Branching counts induced graph vertices of degree at least three; it is not native-current capacity. The reference plane count law is unchanged when the negligible family is removed. The typical remainder's entropy is still open.
+
+### 3. The augmented-current compensation remains distinct
+
+The [late fourth-attempt intake](../input/batch24-late-fourth-attempt-intake.md) records the actual identity \(\delta_N=A_N-\mathcal C_N\), where \(A_N\) concerns collision of two independent sourced-plus-vacuum components and \(\mathcal C_N\ge0\) is the disjoint-component partition compensation. The positive \(A_N\) second-moment bound in that source assumes (P)+(R), \(1<p<3/2\), on a specified sequence. A uniform incomplete cancellation of \(\mathcal C_N\) remains missing even under those assumptions.
+
+The new CM theorem, count-entropy reduction and actual compensation audit do not produce a positive original \(B_N\). Neither a particular-trial upper bound nor a Gaussian-compatible full-source variance saturation mechanism can be substituted for that input. Microscopic Markov structure alone does not identify limiting boundary conditional projections. Fixed pure-power amplitude, full-field uniqueness, true signed GS12 drift and the specified conformal/OS conjunction remain open.
+
 ## Twenty-third batch: actual complete-mask cubic residuals
 
 The starting publication is **a3514b234d3ada80f3469226d35216fef4c38659**, with **507** verified own files. See the [source record](../input/batch23-resumption.md), [root reconstruction](../work/review-twenty-third-batch-root.md), [source index](../input/batch23-source-index.json) and [preceding publication receipt](batch22-publication.json). All original obligations above remain open.
