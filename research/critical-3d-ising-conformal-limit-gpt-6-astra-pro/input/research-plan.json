@@ -19,7 +19,7 @@
       "id": "O3",
       "goal": "Non-Gaussianity of the specified limiting field",
       "status": "open",
-      "gap": "The actual source-averaged fourth-defect lower amplitude remains unproved. The peer growing plane window now has a proved fixed enlarged-patch extension. A next sufficient estimate is HE5: original support entropy o(log(1/delta_R)) at each fixed patch. Only a specified entire straight-support family has a proved vanishing entropy/low-moment budget; all-support entropy, integrated bulk drift and an independent positive nonlinear excess remain open. The exact conditional reflected plane-linear recovery is not itself non-Gaussianity. Fixed-root IIC and lifetime jump criteria retain their source-law/scale gaps."
+      "gap": "The original source-averaged positive fourth-defect amplitude remains unproved. The fixed enlarged-plane growing window is proved. A strictly weaker sufficient transfer premise now asks for o(log(1/delta_R)) count entropy only on supports above a fixed positive branch-density threshold, relative to the unchanged plane reference. The complementary all-space family has a proved vanishing q-moment/entropy budget. Even the resulting conditional complete-plane linear cross recovery is not itself non-Gaussianity; an independent positive physical/nonlinear or reflected gap is still required. Scalar positive-source defect branches now compare on all scales, but actual source laws and fixed-root/growing-root interfaces remain distinct."
     },
     {
       "id": "O4",
@@ -262,7 +262,37 @@
         "work/horizon-entropy-clearing-criterion.md",
         "input/sources/horizon-entropy-clearing-criterion.json"
       ],
-      "note": "HE5 is an unproved sufficient estimate, not a refuted statement or a detected algebraic flaw. The straight-support budget controls only its stated subfamily. It must remain a flagged source for the actual recovery application."
+      "note": "HE5 remains an unproved stronger sufficient estimate. The current weaker count-entropy premise can discard all supports below a fixed positive branch-density threshold, by C1-C16 and LB1-LB21. No all-support entropy rate or original non-Gaussian amplitude is proved."
+    },
+    {
+      "id": "FSS_ISING_PHASE_TRANSITION_IR",
+      "status": "established_input",
+      "statement": "For the unit unordered-edge nearest-neighbor Ising model in dimension three, the FSS spontaneous-magnetization infrared argument gives beta_c<=I(3)/2=W/6.",
+      "evidence": [
+        "input/sources/induced-path-likelihood-budget.json"
+      ],
+      "note": "Primary FSS 1976 Section 2, Theorem 3.1 (3.1)-(3.3) and Ising/nonzero-field continuation directly read. The rational upper bound on W and the path contraction are separate proved deductions, not numerical primary inputs."
+    },
+    {
+      "id": "BULK_HORIZON_DENSE_COUNT_ENTROPY",
+      "status": "proof_gap",
+      "statement": "For every fixed enlarged patch L on a selected delta_R->0 branch, H_dense= sum_(k>=1) mu_dense(k) log_+(mu_dense(k)/q_k)=o(log(1/delta_R)), where q is the unchanged original plane count law and mu_dense is the original positive-contact bulk submeasure on supports with B(S)>epsilon_*(|S|-1).",
+      "evidence": [
+        "work/contact-count-entropy-reduction.md",
+        "work/low-branching-support-budget.md",
+        "input/sources/low-branching-support-budget.json"
+      ],
+      "note": "This remains an unproved actual-model estimate. LB19-LB21 make it equivalent to the full count-entropy rate; C4 makes that rate weaker than the previous full-support premise. Neither reference law nor bulk submass is conditioned or renormalized."
+    },
+    {
+      "id": "CYCLIC_SUPPORT_FACTOR_TWO",
+      "status": "refuted_auxiliary",
+      "statement": "The tree inequality A_uv(S) A_p(S)<=2 A_up(S) A_vp(S) extends to every connected induced cubic support with uniform beta_c, separating plane and reflected point roots.",
+      "evidence": [
+        "work/connected-support-separator-obstruction.md",
+        "input/sources/connected-support-separator-obstruction.json"
+      ],
+      "note": "CS10-CS20 refute this pointwise extension on a fixed ten-cycle plus leaf at the actual critical coupling. This is not a refutation of a macroscopic smooth-source average, general low moments, or the global same-source collision candidate."
     }
   ],
   "claims": [
@@ -1607,7 +1637,7 @@
         "work/component-likelihood-low-moment-budget.md",
         "work/review-component-likelihood-low-moment-budget.md"
       ],
-      "note": "LM3-LM7: exact finite-path entropy obstruction and tree multiport bound with nonuniform positive couplings, ordered repeated marks and sharp constant two. No arbitrary cyclic-support theorem."
+      "note": "LM3-LM7: exact finite-path entropy obstruction and tree multiport bound with nonuniform positive couplings, ordered repeated marks and sharp constant two. No arbitrary cyclic-support theorem. The cyclic extension is now explicitly refuted by CRITICAL_PLANE_SEPARATOR_PORT_COUNTEREXAMPLE; the tree statement is unchanged."
     },
     {
       "id": "CRITICAL_STRAIGHT_SUPPORT_LOW_MOMENTS",
@@ -1674,11 +1704,233 @@
         "work/review-horizon-entropy-clearing-criterion.md"
       ],
       "note": "HE6-HE7 and HE23-HE24: exact RP/masked-linear comparison and conditional N_R/V_R->0. The mathematical implication is reviewed; its original-model entropy premise and original non-Gaussianity are unproved."
+    },
+    {
+      "id": "RATIONAL_CRITICAL_COUPLING_UPPER_BOUND",
+      "title": "Certified beta_c<13/50 from the primary infrared theorem and exact return arithmetic",
+      "status": "rechecked",
+      "targets": [
+        "O3"
+      ],
+      "requires": [
+        "FSS_ISING_PHASE_TRANSITION_IR"
+      ],
+      "proofs": [
+        "work/induced-path-likelihood-budget.md",
+        "work/review-induced-path-likelihood-budget.md"
+      ],
+      "note": "IP11-IP16: analytic n^(-3/2) return tail, exact 1024-term integer sum and rational contraction for q<=101/100. No simulated critical temperature, decimal Watson integral or identification of a periodic state with the original free state."
+    },
+    {
+      "id": "CRITICAL_ALL_SPACE_PATH_LIKELIHOOD_BUDGET",
+      "title": "Vanishing original likelihood moments and entropy over all finite induced paths",
+      "status": "rechecked",
+      "targets": [
+        "O3"
+      ],
+      "requires": [
+        "CURRENT",
+        "PEER_HARDY_SQ_ENVELOPE",
+        "RATIONAL_CRITICAL_COUPLING_UPPER_BOUND"
+      ],
+      "proofs": [
+        "work/induced-path-likelihood-budget.md",
+        "work/review-induced-path-likelihood-budget.md"
+      ],
+      "note": "IP1-IP16: original fixed opposite sources and selected radii, all lengths/turns/excursions and multiple plane contacts, each full collar before its own outer limit. Moment interval 1<=q<=101/100; no branching or chord is silently called a path."
+    },
+    {
+      "id": "CONNECTED_SPANNING_CURRENT_COLOR_IDENTITY",
+      "title": "Exact connected-support total-current color factor and cycle/leaf activity formulas",
+      "status": "rechecked",
+      "targets": [
+        "O3"
+      ],
+      "requires": [
+        "CURRENT"
+      ],
+      "proofs": [
+        "work/connected-support-separator-obstruction.md",
+        "work/review-connected-support-separator-obstruction.md"
+      ],
+      "note": "CS3-CS9: W_S=2^(1-|S|) times the connected spanning current sum at doubled coupling. Includes diagonal roots and all integer multiplicities. Independent exact finite calibrations do not replace the analytic derivation."
+    },
+    {
+      "id": "CRITICAL_PLANE_SEPARATOR_PORT_COUNTEREXAMPLE",
+      "title": "Actual uniform-critical pointwise port-comparison counterexample with a plane separator",
+      "status": "rechecked",
+      "targets": [
+        "O3"
+      ],
+      "requires": [
+        "CONNECTED_SPANNING_CURRENT_COLOR_IDENTITY",
+        "RATIONAL_CRITICAL_COUPLING_UPPER_BOUND",
+        "CURRENT"
+      ],
+      "proofs": [
+        "work/connected-support-separator-obstruction.md",
+        "work/review-connected-support-separator-obstruction.md"
+      ],
+      "note": "CS10-CS20: uniform ten-cycle plus leaf, reflected microscopic point roots, a rational interval sign proof for 0<tanh(beta)<=1/3 and positive original infinite-volume atom. A universal replacement constant is also impossible when arbitrary nonuniform couplings are allowed; that broader assertion is not made at fixed uniform beta_c."
+    },
+    {
+      "id": "ORIGINAL_CONTACT_COUNT_ENTROPY_REDUCTION",
+      "title": "Original finite-alphabet count entropy, exact cutoff and necessary logarithmic growth",
+      "status": "rechecked",
+      "targets": [
+        "O3"
+      ],
+      "requires": [
+        "ORIGINAL_SUPPORT_ENTROPY_CUTOFF",
+        "FIXED_ENLARGED_PLANE_GROWING_WINDOW",
+        "CURRENT"
+      ],
+      "proofs": [
+        "work/contact-count-entropy-reduction.md",
+        "work/review-contact-count-entropy-reduction.md"
+      ],
+      "note": "C1-C13: conditional expectation/Jensen, true singleton q_1>=c_L a_R, unchanged cutoff and quantitative reflected deficit lower bound eta/672. The finite scalar nonimplication example is not an Ising model counterexample. No sufficient entropy premise is asserted proved."
+    },
+    {
+      "id": "CRITICAL_LOW_BRANCH_DENSITY_BUDGET",
+      "title": "Vanishing likelihood moments and entropy for every induced support below one fixed positive branch-density threshold",
+      "status": "rechecked",
+      "targets": [
+        "O3"
+      ],
+      "requires": [
+        "CONNECTED_SPANNING_CURRENT_COLOR_IDENTITY",
+        "CRITICAL_ALL_SPACE_PATH_LIKELIHOOD_BUDGET",
+        "DCP_BUBBLE_DIVERGENCE",
+        "CURRENT",
+        "ORIGINAL_SUPPORT_ENTROPY_CUTOFF"
+      ],
+      "proofs": [
+        "work/low-branching-support-budget.md",
+        "work/review-low-branching-support-budget.md"
+      ],
+      "note": "LB1-LB19: cycles included, B(S)<=epsilon_*(|S|-1), no spatial or length cutoff; spanning-tree color bound, full ambient collar, preorder embedding entropy and exact IP contraction. LB23-LB27 proves failure only of the unrestricted relaxed slot-tree majorant, whose factor becomes 5t^(2-q). LB21a uses q=1 and the independent C/L localization to show the low-density event has bulk probability tending to zero, without a vanishing-defect hypothesis."
+    },
+    {
+      "id": "DENSE_REMAINDER_COUNT_ENTROPY_EQUIVALENCE",
+      "title": "The needed count-entropy rate can be restricted to high branch-density bulk records",
+      "status": "rechecked",
+      "targets": [
+        "O3"
+      ],
+      "requires": [
+        "ORIGINAL_CONTACT_COUNT_ENTROPY_REDUCTION",
+        "CRITICAL_LOW_BRANCH_DENSITY_BUDGET"
+      ],
+      "proofs": [
+        "work/low-branching-support-budget.md",
+        "work/review-low-branching-support-budget.md",
+        "work/contact-count-entropy-reduction.md"
+      ],
+      "note": "C14-C16 and LB20-LB21: original reference q retained for both subdensities; H_dense<=H_count<=H_dense+H_low,count+log 2 and H_low,count->0. This proves equivalence of the rates, not that either rate holds."
+    },
+    {
+      "id": "DENSE_COUNT_ENTROPY_CONDITIONAL_RECOVERY",
+      "title": "Conditional original bulk clearing and reflected plane-linear cross recovery from the reduced count premise",
+      "status": "conditional",
+      "targets": [
+        "O3"
+      ],
+      "requires": [
+        "BULK_HORIZON_DENSE_COUNT_ENTROPY",
+        "DENSE_REMAINDER_COUNT_ENTROPY_EQUIVALENCE",
+        "ORIGINAL_CONTACT_COUNT_ENTROPY_REDUCTION",
+        "FIXED_ENLARGED_PLANE_GROWING_WINDOW",
+        "CURRENT"
+      ],
+      "proofs": [
+        "work/contact-count-entropy-reduction.md",
+        "work/low-branching-support-budget.md",
+        "work/horizon-entropy-clearing-criterion.md"
+      ],
+      "note": "At the unchanged T_R=delta_R^(-1/336), and then R before L, the reduced unproved premise implies the previously derived cross-clearing and N_R/V_R->0 conclusions. Those conclusions alone do not prove non-Gaussianity."
+    },
+    {
+      "id": "PEER_POSITIVE_SCHWARTZ_DEFECT_COMPARISON",
+      "title": "All-scale comparison of the original Gaussian-source and fixed positive bulk-source defects",
+      "status": "rechecked",
+      "targets": [
+        "O3"
+      ],
+      "requires": [
+        "FOURTH_DEFECT_SOURCE_NORM",
+        "CURRENT"
+      ],
+      "proofs": [
+        "work/positive-source-clock-and-defect-adoption.md",
+        "../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/schwartz-defect-tangent.md"
+      ],
+      "note": "Peer SD3-SD8, rederived as PC1-PC5: integer positive tilings compare variance and raw fourth root in both directions. The factor-two Binder convention is retained. The same scale sequences and logarithmic horizons agree up to constants; current source laws, signed tests and plane traces are not interchanged."
+    },
+    {
+      "id": "PEER_WEIGHTED_SOURCE_MASS_BULK_TRANSFER",
+      "title": "Weighted-clock source-mass tails and their valid opposite-bulk component transfer",
+      "status": "rechecked",
+      "targets": [
+        "O3"
+      ],
+      "requires": [
+        "CURRENT",
+        "PEER_HARDY_SQ_ENVELOPE",
+        "FINITE_CLEARING_POSTERIOR_SANDWICH"
+      ],
+      "proofs": [
+        "work/positive-source-clock-and-defect-adoption.md",
+        "../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/weighted-clock-source-mass.md"
+      ],
+      "note": "Peer WC1-WC21 with independently reconstructed PC6-PC12: weighted Cauchy/clearing ODE, original source-mass lower tails and negative moments, exact Q_w mixture dominance. Controlled source mass is not plane contact count. Soft-plane worst-case removal gives a bound >=1, and the true-history exponential horizon remains compatible with delta->0."
     }
   ],
-  "coverage": "The main claim graph retains its inherited proof qualifications and adds only the specifically reconstructed current-deletion inputs and new lifetime/failed-fusion results. Recovered publications are now indexed. All-unit survey links describe exact scope, not wholesale certification; supplemental source identifiers and unavailable history remain separately qualified. The fixed-target IIC batch adds only its specifically checked local IIC/FK/regular-annulus inputs, adopted reflected screen and ordered-limit consequences. The next batch independently proves fixed-root augmented infinite overlap, reconstructs the physical two-current source-potential interface, and refutes the ratio-retaining local cover bound. Its finite, local-limit and growing-source statements remain separate. The 2026-10-08 batch adds independently reviewed rooted mixed clearing, general-rate backward resolvent, actual posterior sandwich, an original-critical S_alpha modulus and exact Gaussian-baseline comparisons. A separate source audit credits the concurrent stronger peer result and every-radius/mixed-source contact tails; it does not re-certify all historical upstream proofs.",
+  "coverage": "The main claim graph retains its inherited proof qualifications and adds only the specifically reconstructed current-deletion inputs and new lifetime/failed-fusion results. Recovered publications are now indexed. All-unit survey links describe exact scope, not wholesale certification; supplemental source identifiers and unavailable history remain separately qualified. The fixed-target IIC batch adds only its specifically checked local IIC/FK/regular-annulus inputs, adopted reflected screen and ordered-limit consequences. The next batch independently proves fixed-root augmented infinite overlap, reconstructs the physical two-current source-potential interface, and refutes the ratio-retaining local cover bound. Its finite, local-limit and growing-source statements remain separate. The 2026-10-08 batch adds independently reviewed rooted mixed clearing, general-rate backward resolvent, actual posterior sandwich, an original-critical S_alpha modulus and exact Gaussian-baseline comparisons. A separate source audit credits the concurrent stronger peer result and every-radius/mixed-source contact tails; it does not re-certify all historical upstream proofs. The support/count batch additionally gives exact FSS-based critical-coupling arithmetic, all-space induced-path and low-branch-density budgets, a uniform-critical microscopic cyclic separator obstruction, and a finite-count entropy reduction with the actual unproved rate retained. Fresh peer reads at e240/67c8/76bb update the completed conditional cubic passage, acceptance-weighted entropy, all-scale positive-source defect comparison and weighted-clock scope without wholesale historical re-certification.",
   "review_date": "2026-10-08",
   "records": [
+    {
+      "title": "A fixed positive branch-density budget and the exact all-tree method boundary",
+      "proof": "work/low-branching-support-budget.md",
+      "source": "input/sources/low-branching-support-budget.json",
+      "scope": "Actual original critical law, original fixed profiles and q reference, all-space supports including cycles. Its vanishing family budget reduces the remaining count entropy to high branch-density records. The unrestricted slot-tree sum fails as a method, not as an actual entropy counterexample. Its q=1 consequence shows the high branch-density complement carries asymptotically all bulk probability; no entropy control for that complement follows.",
+      "evidence_status": "published written derivation; exact source and bounded independent-review scope are recorded; no original critical amplitude is claimed"
+    },
+    {
+      "title": "Original contact-count entropy and its remaining-submeasure formulation",
+      "proof": "work/contact-count-entropy-reduction.md",
+      "source": "input/sources/contact-count-entropy-reduction.json",
+      "scope": "Finite-alphabet entropy and exact conditional clearing/reflected implications. The reference remains the original plane count law. The required sublogarithmic entropy rate is unproved; the scalar counterexample imposes only its explicitly listed estimates.",
+      "evidence_status": "published written derivation; exact source and bounded independent-review scope are recorded; no original critical amplitude is claimed"
+    },
+    {
+      "title": "All-space induced-path likelihood budget and a rigorous critical-coupling certificate",
+      "proof": "work/induced-path-likelihood-budget.md",
+      "source": "input/sources/induced-path-likelihood-budget.json",
+      "scope": "All finite induced paths, without spatial or length cutoff, have vanishing original likelihood q moments for 1<=q<=101/100 and vanishing entropy. The infrared primary input and analytic/finite exact certificate prove beta_c<13/50.",
+      "evidence_status": "published written derivation; exact source and bounded independent-review scope are recorded; no original critical amplitude is claimed"
+    },
+    {
+      "title": "Uniform-critical cyclic separator obstruction to the tree port comparison",
+      "proof": "work/connected-support-separator-obstruction.md",
+      "source": "input/sources/connected-support-separator-obstruction.json",
+      "scope": "A real fixed microscopic point-source record in the original critical cubic state refutes the factor-two pointwise cyclic extension. It does not refute the prescribed macroscopic average or the global collision challenger.",
+      "evidence_status": "published written derivation; exact source and bounded independent-review scope are recorded; no original critical amplitude is claimed"
+    },
+    {
+      "title": "Latest peer positive-source defect and weighted-clock adoption",
+      "proof": "work/positive-source-clock-and-defect-adoption.md",
+      "source": "input/sources/positive-source-clock-and-defect-adoption.json",
+      "scope": "The actual Gaussian and fixed positive compact-source vanishing-defect branches are comparable on all real scales. Original component-law source-mass tails transfer to Q_uv; no plane-count entropy bound follows from the supplied weighted clock.",
+      "evidence_status": "published written derivation; exact source and bounded independent-review scope are recorded; no original critical amplitude is claimed"
+    },
+    {
+      "title": "Completed conditional cubic passage and distinct accepted-history entropy",
+      "proof": "work/late-peer-cubic-and-accepted-entropy-audit.md",
+      "source": "input/sources/late-peer-cubic-and-accepted-entropy-audit.json",
+      "scope": "The complete microscopic cubic optimum passage is now closed under explicit P/R/law hypotheses. Finite accepted-history entropy algebra is independently reconstructed. Its two-component acceptance-weighted J is distinct from the one-component plane-to-bulk count entropy; positive amplitudes remain unproved.",
+      "evidence_status": "published written derivation; exact source and bounded independent-review scope are recorded; no original critical amplitude is claimed"
+    },
     {
       "title": "Actual straight-support low moments and exact tree source transfer",
       "proof": "work/component-likelihood-low-moment-budget.md",
@@ -1856,10 +2108,10 @@
     }
   ],
   "current_route": {
-    "active": "Original bulk-source contact transfer / all-strength nonlinear prediction and non-Gaussian defect",
-    "next": "Target an actual averaged support likelihood estimate at T_R=delta_R^(-1/336), for example H_RL=E_Qp[L_RL log_+L_RL]=o(log(1/delta_R)) for every fixed enlarged patch. The exact entropy cutoff and fixed-L growing-window extension now imply bulk cross-clearing and reflected complete-plane linear cross recovery conditionally on that estimate. All straight induced supports in a fixed macroscopic box have vanishing q moments through q_lo>2 and vanishing entropy, but bent, branched and cyclic supports remain outside that budget. Alternatively control integrated bulk ridge drift after the original bias or produce independent positive complete nonlinear excess. Keep original currents, source profiles, variance, clock, marked diagonals and outer-box-before-scale limits; no L(R) or theorem from a mere peer label.",
-    "challenger": "Global same-positive-source independent full-augmented/full-augmented meeting A_w<=2delta_w. The peer full-spin-overlap prediction obstruction is a different observable; the Jensen barrier at six is not an actual A_w/delta_w lower bound. Conditional pointwise, stripped intrinsic and retained local-cover shortcuts remain refuted.",
-    "parked": "Further fixed-root IIC/end-structure variants, bare count horizons, bounded-strength rate optimization and generic local decoration are parked unless they control the named original bulk gap. Positive total prediction, positive vacuum-clearing loss and complete-plane linear recovery alone are already compatible with the Gaussian benchmark. O1/O2/O4/O5 retain their separate missing conclusions."
+    "active": "Original bulk-source count transfer and the physical non-Gaussian fourth-defect gap",
+    "next": "At each fixed L, target H_dense=sum mu_dense(k) log_+(mu_dense(k)/q_k)=o(log(1/delta_R)) on selected delta_R->0 branches. Here q is the unchanged original plane count law and mu_dense the original positive-contact bulk submeasure on B(S)>epsilon_*(|S|-1). C and LB prove its equivalence to the full count rate and exclude the complementary family. Keep the original a_R, profiles, variance, diagonals and outer-volume-before-R-before-L order. By adopted SD3-SD8, the logarithm can equivalently use the complete Gaussian-source B_R, without changing any current law. A positive physical or nonlinear/Schur gap remains necessary to turn conditional recovery into non-Gaussianity.",
+    "challenger": "Global same-positive-source independent full-augmented/full-augmented meeting A_w<=2delta_w. The accepted-history identity mu=1_disjoint W^2P gives h-r<=2J with J=int log W dmu; J<=h/4 would suffice, but is unproved. The two-component accepted J and one-component plane/bulk count entropy have no established common change-of-law channel. Fixed-root IIC overlap still needs the original growing-root/partner transfer or a positive fixed-heat-scale bracket.",
+    "parked": "After these auxiliary batches, stop further fixed-topology enumeration and relaxed all-tree decoration: LB27 shows that its exact backbone factor 5t^(2-q) is >=1 at q=1 and >1 at q>1. The soft-plane weighted-clock removal is also explicitly vacuous. Further work must control actual high branch-density geometry/plane contacts/exterior compensation or obtain a physical positive response. Bare source-mass tails, total clearing loss, linear recovery and defect-normalized first corrections do not supply that amplitude. O1/O2/O4/O5 retain their independent gaps."
   },
   "warnings": [
     "CJN auxiliary inequality (43) has a checked counterexample; the main coupling-monotonicity assertion (7) is not refuted but has an unresolved proof gap. All imports remain conditional. Alternating Ursell signs are a separate input.",
@@ -1872,7 +2124,11 @@
     "The known baseline derivative and complete finite-increment prediction LOWER bounds are each covered by the full Gaussian-resolvent increment. This does not prove an upper bound for the actual posterior.",
     "The every-radius reciprocal contact bound concerns a plane-pair law; the mixed square-root tail has an actual plane endpoint. Contact-size bias and bulk connected-support likelihood retain different laws. Uniform bulk likelihood integrability and integrated all-strength bulk drift are unproved.",
     "Realized covariance drops can fail PSD order and positive observing sources can have signed resolvent coefficients. The valid absolute envelopes must be retained.",
-    "The new defect unit has equal status. Its current status was read, but no new signed-state or spectral theorem is a premise of this batch without its full source-specific proof audit."
+    "The new defect unit has equal status. Its current status was read, but no new signed-state or spectral theorem is a premise of this batch without its full source-specific proof audit.",
+    "The actual critical cyclic support counterexample has fixed reflected point roots. It refutes the pointwise extension of a tree port bound, not the original macroscopic smooth-source average or global same-source meeting bound.",
+    "The low-branch-density class has vanishing original likelihood entropy and vanishing bulk probability. Its high-density complement carries asymptotically full bulk mass, but the needed count entropy is unproved. The relaxed all-tree divergence is a failure of that upper-majorant method only.",
+    "Peer complete cubic assembly is no longer pending under its explicit P, R and fixed actual-law hypotheses. These hypotheses and a nonzero mixed fourth amplitude remain unproved. The accepted-history entropy and the own count entropy remain different measures.",
+    "All-scale positive Schwartz defect comparability changes scalar normalizers only. Weighted-clock lower tails concern source occupation, not central-plane counts; their direct soft-plane removal and stopping-horizon combination do not close the original gain."
   ],
   "recovery_manifest": "input/recovery/manifest.json",
   "schema_version": 3,
@@ -2523,8 +2779,8 @@
       "MMS"
     ]
   },
-  "continuation_report": "work/continuation-frontier-2026-10-08.md",
-  "continuation_sources": "input/sources/continuation-frontier-2026-10-08.json",
-  "continuation_publication": "output/continuation-publication-2026-10-07.md",
-  "continuation_publication_record": "output/continuation-publication-2026-10-07.json"
+  "continuation_report": "output/support-entropy-continuation-2026-10-08.md",
+  "continuation_sources": "input/sources/low-branching-support-budget.json",
+  "continuation_publication": "output/support-entropy-continuation-2026-10-08.md",
+  "continuation_publication_record": "output/support-entropy-continuation-2026-10-08.json"
 }

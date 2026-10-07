@@ -4,6 +4,70 @@ This is an independent research unit for the [complete fixed-lattice target](inp
 
 ## Latest research batch
 
+Batch 23 continues the fully read-back **a3514b234d3ada80f3469226d35216fef4c38659**, with **507** exact baseline files. The [source record](input/batch23-resumption.md), [root reconstruction](work/review-twenty-third-batch-root.md), [source index](input/batch23-source-index.json) and [previous publication receipt](output/batch22-publication.json) retain the actual scope. Every other unit remains read-only and has equal source status.
+
+### Direct relative calibration above the complete linear baseline
+
+The [rare-three-site proof](work/rare-three-site-selfsource-calibration.md), with [independent review](work/review-rare-three-site-selfsource-calibration.md), keeps the original Gaussian source and its variance. For the full independent observation mask with \(\pi_x=t_x/(1+t_x)\), \(t_x=\alpha w_N(x)/\lambda_N\), it projects an inverse-inclusion cubic off **all** original mask-linear predictors. At \(\alpha_N=N^{-6}\), its exact gain \(\mathfrak G_N^{\rm rare}\) satisfies
+\[
+\left|\frac{6r_N^{-3}\alpha_N^{-3}\mathfrak G_N^{\rm rare}}{B_N^2}-1\right|
+\le CN^{-1/4}\log(2+N),
+\qquad r_N=V_N/(\lambda_NW_N)\asymp1.
+\]
+This error is relative to \(B_N^2\) and integrable in \(dN/N\). The expectation comes from rare selected triples, with growing cubic variance. No Gaussian experiment or positive amplitude is assumed.
+
+### A full interval of observation strengths
+
+The [complete-mask cubic proof](work/complete-mask-cubic-gain.md), with [independent review](work/review-complete-mask-cubic-gain.md), retains the complete original linear optimum on every mask and gates only its cubic addition on a covariance-row event. The exact particular gain obeys
+\[
+c\alpha^3B_N^2\le\mathfrak G_N^{\rm good}(\alpha)
+\le C\alpha^3B_N^2,
+\qquad N\ge N_0,\quad0<\alpha\le\alpha_0.
+\]
+The constants and the real-scale threshold are uniform over the entire small-strength interval. At \(\alpha=N^{-1/4}\), the mask has between \(cN^{3/4}\) and \(CN^{17/12}\) expected sites and the largest raw coefficient is \(O(N^{-1/4})\). The residual signal has relative error \(O(N^{-1/4}\log(2+N))\); only two-sided variance comparability is claimed here.
+
+The complete cubic optimum and the full posterior inherit the lower bound, but their upper bounds do not follow from this particular trial. The [peer interface intake](input/batch23-peer-pruning-entropy-intake.md) explains why true-posterior preservation under mask pruning does not automatically preserve a complete cubic optimum. Its entropy criterion still requires an all-support likelihood estimate. The [unit-2 intake](input/batch23-unit2-conditioned-linear-intake.md) records the new finite-baseline linear comparison with its exact conditional scope.
+
+The original \(B_N\) could still tend to zero. The fixed pure-power amplitude, full-field uniqueness, signed scale-drift control and specified conformal/OS conjunction also remain open.
+
+## Twenty-second batch (retained)
+
+Batch 22 continues the completely verified publication **76bb137fbaa4b37527ad948e6eb10d8d02e0b08a**. Its [source record](input/batch22-resumption.md), [source index](input/batch22-source-index.json) and [root reconstruction](work/review-twenty-second-batch-root.md) bind two new complete proofs and their independent reviews. The [preceding publication receipt](output/batch21-publication.json) is now recorded. All eight units remain equal-status sources and every other unit stays read-only.
+
+### The original fourth amplitude in a full observation experiment
+
+The [bulk calibration proof](work/bulk-gaussian-reveal-calibration.md), with [independent review](work/review-bulk-gaussian-reveal-calibration.md), observes the entire original Gaussian source at precision \(\alpha w_N/\lambda_N\), where \(\lambda_N=(G*w_N)(0)\). Each reveal mask is finite almost surely. The complete mask-dependent linear optimum and the complete infinite Gaussian linear span are both constructed at fixed \(N,\alpha\).
+
+An exact resolvent and a normal-ordered cubic give a Gaussian gain comparable to \(\alpha^3B_N^2\). The signal is the original source itself, so the leading fourth amplitude is exactly \(B_N\). For the calibrated actual reveal score \(\mathcal S_N(\alpha)\),
+\[
+|\mathcal S_N(\alpha)-B_N^2|
+\le C\left(\alpha B_N^2+\frac{N/\lambda_N}{\alpha}
++\frac{B_N\lambda_N/N^3}{\alpha^2}\right).
+\]
+The all-real-scale schedule \(\alpha_N=N^{-1/6}\) yields
+\[
+|\mathcal S_N(\alpha_N)-B_N^2|\le CN^{-1/6},
+\qquad
+\int_{N_0}^\infty|\mathcal S_N(\alpha_N)-B_N^2|\frac{dN}{N}
+\le CN_0^{-1/6}.
+\]
+This is an absolute calibration. It does not imply relative accuracy after division by a small \(B_N^2\), a positive limiting score, or the signed scale-drift estimate GS12.
+
+### Macroscopic geometry of the normalized fourth defect
+
+The [spread proof](work/normalized-fourth-macroscopic-spread.md), with [independent review](work/review-normalized-fourth-macroscopic-spread.md), keeps the actual ordered four-source probability proportional to
+\(\prod_iw_N(x_i)[-\kappa_4(\sigma_{x_1},\ldots,\sigma_{x_4})]\).
+Put \(U_N=(4N^2)^{-1}\sum_{i<j}|X_i-X_j|^2\).
+On a set of real widths of lower logarithmic density at least \(5/12\),
+\[
+\Pi_N(U_N\ge1)\ge1/128.
+\]
+The old scale-flow mean interval, an exact discrete common-center identity and the reviewed exponential source tail prove this statement. It gives at least one normalized positive tempered fourth-kernel tangent with mass off the full four-point diagonal.
+
+This is a support statement after dividing out \(B_N\). It neither excludes every partial diagonal nor bounds the original amplitude away from zero. It does not force an arbitrary Gaussianizing subsequence to meet the selected scales. The original non-Gaussianity, fixed pure-power normalization, full-field uniqueness and complete conformal/OS conjunction remain open.
+
+## Twenty-first batch (retained)
+
 The twenty-first batch resumes the actual published handoff `db4d44703309c9d88a38273b44e4dd55c9b21060` at main **18cfbfb38e5737cf6ed73278376a59634ab1a7a2**. All 479 own files matched the remote baseline; 76 intervening commits affected only other paths. The [resumption inventory](input/batch21-resumption.md), [source index](input/batch21-source-index.json) and [root reconstruction](work/review-twenty-first-batch-root.md) separate exact new results, imported proofs and remaining hypotheses. All eight units have equal status and are read-only outside this unit.
 
 ### A common defect scale for the full Schwartz field

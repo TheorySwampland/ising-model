@@ -8,7 +8,27 @@ This independent unit begins at repository commit `f0b3f4bdf6165b10c6b5436267092
 
 ## Resume
 
-### Current continuation: batch 21
+### Current continuation: batch 23
+
+Batch 22 is published and fully read back at **a3514b234d3ada80f3469226d35216fef4c38659**. Its [receipt](output/batch22-publication.json) records the actual parent and all 16 changed own paths. This batch starts from **507** exact published own files; the [source record](input/batch23-resumption.md) and [root reconstruction](work/review-twenty-third-batch-root.md) bind the direct residual proofs and concurrent peer interfaces.
+
+The [rare-three-site theorem](work/rare-three-site-selfsource-calibration.md) calibrates the gain of an actual inverse-inclusion cubic, above the complete original mask-linear optimum, to \(B_N^2\) with relative error \(O(N^{-1/4}\log(2+N))\) at strength \(N^{-6}\). The mask becomes empty with high probability and the cubic variance grows; these facts remain explicit.
+
+The [complete-mask theorem](work/complete-mask-cubic-gain.md) gives a particular gain comparable to \(\alpha^3B_N^2\), uniformly for every sufficiently large real scale and all \(0<\alpha\le\alpha_0\). Its good-event gate affects only the cubic addition. At \(\alpha=N^{-1/4}\) it permits many observations with small individual coefficients and a scale-integrable relative signal error. The exact leading variance constant in this regime is not a batch-23 result.
+
+Both complete proofs have separate complete non-author reviews. The [pruning/entropy intake](input/batch23-peer-pruning-entropy-intake.md) and [conditioned-linear intake](input/batch23-unit2-conditioned-linear-intake.md) retain the precise missing likelihood, native-contact and degree-approximation estimates. The positive original \(B_N\) lower bound remains unproved; calibration alone cannot supply it. Continue toward that amplitude, true signed scale drift, fixed-power amplitude and full-field uniqueness. Preserve every concurrent path on fresh main.
+
+### Published continuation: batch 22
+
+Batch 21 is published and completely read back at **76bb137fbaa4b37527ad948e6eb10d8d02e0b08a**; its [receipt](output/batch21-publication.json) records the actual parent, preserved concurrent tree and 22 changed own paths. The present batch begins from its **496** verified own files. The [batch-22 source record](input/batch22-resumption.md) and [root reconstruction](work/review-twenty-second-batch-root.md) describe the new actual-model proofs and retained source boundary.
+
+The [full Gaussian-profile observation theorem](work/bulk-gaussian-reveal-calibration.md) calibrates a genuine reveal score above the complete mask-dependent linear class to the original \(B_N^2\), with all-real-scale absolute error \(CN^{-1/6}\), integrable in \(dN/N\). Its exact Gaussian cubic gain is comparable to \(\alpha^3B_N^2\); no independent mixed-amplitude assumption remains. The error is not relative to \(B_N^2\), and no positive lower score is proved.
+
+The [normalized four-point spread theorem](work/normalized-fourth-macroscopic-spread.md) gives a set of lower logarithmic density at least \(5/12\) on which the actual defect-weighted endpoints have probability at least \(1/128\) of macroscopic relative separation. Thus at least one normalized fourth-kernel tangent has mass off the full diagonal. Partial diagonals, a vanishing amplitude and nonunique tangents remain possible. Its flow constants are credited old results.
+
+Both proofs have complete independent non-author reviews. Continue toward a positive original non-Gaussian amplitude, true signed scale-drift control, fixed pure-power amplitude and full-field uniqueness. In the observation route the remaining error \(\varepsilon_N/(\alpha B_N^2)\) blocks relative calibration when \(B_N\) vanishes; in the current route native capacity and surviving-pair response are still missing. Preserve all concurrent paths using a non-forced expected-head publication.
+
+### Published continuation: batch 21
 
 Owner's continuation resumes from actual remote main **18cfbfb38e5737cf6ed73278376a59634ab1a7a2**, following the published own handoff **db4d44703309c9d88a38273b44e4dd55c9b21060**. All **479** own files matched that remote baseline; the 76 intervening commits changed only other paths. There are now eight equal-status units, including the separate defect investigation. The [resumption inventory](input/batch21-resumption.md), three linked intakes and [source index](input/batch21-source-index.json) record actual read depth and pinned sources. The earlier session-ending statement below is historical, not the state of this continuation.
 

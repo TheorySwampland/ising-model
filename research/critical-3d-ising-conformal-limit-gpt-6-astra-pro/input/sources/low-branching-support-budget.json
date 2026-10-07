@@ -1,0 +1,88 @@
+{
+  "unit": "Ising 3.3.1",
+  "date": "2026-10-08",
+  "research_checkpoint": "1c11cc551e54a8b81d6dbb12edce0313979dc548",
+  "obligations": [
+    "O3"
+  ],
+  "publication": "Introduced in this natural support/count batch; obtain its immutable introducing commit through the proof path history.",
+  "scope": "The actual critical original opposite-bulk and plane source laws on selected radii, all finite connected induced supports throughout space, and a single fixed positive branch-density threshold independent of patch enlargement.",
+  "result": [
+    "LB1-LB18: there are epsilon_*>0 and Theta<1 such that all supports with B(S)<=epsilon_*(|S|-1) contribute at most C_(q,L) R^(1/2) Theta^(4R) to the original likelihood q moment, for every 1<=q<=101/100. Cyclic supports, arbitrary lengths and excursions are included.",
+    "LB19-LB21: support and projected-count entropy contributions from that family vanish. The needed full count-entropy rate is equivalent to the remainder rate, with the original q_k denominator unchanged.",
+    "LB21a: q=1 and the uniform fixed-patch zero-contact bound imply Q_uv(B(C)<=epsilon_*(|C|-1))->0 on selected radii, with no delta->0 premise. The high branch-density complement carries asymptotically full original bulk mass.",
+    "LB23-LB27: in the relaxed coordinate-slot all-tree majorant, z=t^2(1-t^2)^4 and the least root T=z(1+T)^5 equals t^2/(1-t^2). Summing arbitrary side branches leaves the backbone factor 5t^(2-q), which is >=1 at q=1 and >1 at q>1 at actual critical t. This method does not yield an all-tree budget."
+  ],
+  "hypotheses": [
+    "Fixed nonzero nonnegative original smooth profiles in the opposite blocks and original selected-scale C_uv,V_p normalizers; repeated marks retained.",
+    "B counts vertices of degree at least three in the graph induced by the full component vertex set; it is not degree in an arbitrarily chosen occupied backbone.",
+    "Each fixed support has its full ambient collar inside the finite graph before free exhaustion. Only then sum its original infinite-state atom bound over the countable all-space family, and then let the selected radius grow.",
+    "The q=1 full-law probability consequence first takes R at each fixed L and then L to infinity; its event is independent of L. It introduces no L(R) and uses no entropy premise.",
+    "The original plane reference is never conditioned on the low or high branch-density class, and no bulk submass is normalized.",
+    "The high branch-density count entropy remains unproved. The relaxed-tree divergence is not a counterexample to a true embedded-tree or full-support entropy estimate."
+  ],
+  "internal_inputs": [
+    {
+      "path": "work/induced-path-likelihood-budget.md",
+      "git_blob": "67f769c0e42446e0d7588eb2cda35a109cc77cef",
+      "used": "IP1-IP2 original source laws and normalizers; IP11-IP16 actual beta_c<13/50 and uniform strict lambda_q contraction. Primary infrared audit and exact arithmetic are inherited, not rerun.",
+      "role": "proof input",
+      "publication": "Same natural batch; frozen blob identifies the exact reviewed bytes."
+    },
+    {
+      "path": "work/review-induced-path-likelihood-budget.md",
+      "git_blob": "5554d3cb3e88f5d0a7934b8f49a2440b49dfca12",
+      "used": "Separate non-author certification of the exact IP input.",
+      "role": "proof input",
+      "publication": "Same natural batch; frozen blob identifies the exact reviewed bytes."
+    },
+    {
+      "path": "work/connected-support-separator-obstruction.md",
+      "git_blob": "e2218f4c065c20de88f7dc87c649df3b79135197",
+      "used": "CS5 connected total-current color factor; the short proof is independently rederived as LB5. No false cyclic port comparison is used.",
+      "role": "proof input",
+      "publication": "Same natural batch; frozen blob identifies the exact reviewed bytes."
+    },
+    {
+      "path": "work/contact-count-entropy-reduction.md",
+      "git_blob": "8379eadfc3330b215ed8f063ff2614a8b74eef64",
+      "used": "C14-C16 conditional Jensen/log2 split for two bulk subdensities over one unchanged original plane count reference.",
+      "role": "proof input",
+      "publication": "Same natural batch; frozen blob identifies the exact reviewed bytes."
+    },
+    {
+      "path": "work/horizon-entropy-clearing-criterion.md",
+      "git_blob": "fdd4af53822352f0f48a36c21ba772cb2671ea10",
+      "used": "Section 2 original zero-contact bound Q_uv(M=0)<=C/L, used only for the q=1 probability consequence LB21a; no use of the HE5 entropy premise.",
+      "role": "proof input",
+      "commit": "1c11cc551e54a8b81d6dbb12edce0313979dc548"
+    },
+    {
+      "path": "input/sources/augmented-iic-infinite-overlap.json",
+      "git_blob": "77fd734c5e610f3d04fd904209092e51255e10bf",
+      "used": "Retained primary Duminil-Copin--Panis v2 Theorem 1.8 and complete bubble-divergence audit. G^2<=G supplies chi_c=infinity in the elementary high-temperature t_c>=1/5 argument.",
+      "role": "retained primary audit locator",
+      "commit": "1c11cc551e54a8b81d6dbb12edce0313979dc548"
+    }
+  ],
+  "verification": {
+    "proof": "work/low-branching-support-budget.md",
+    "independent_review": "work/review-low-branching-support-budget.md",
+    "files": {
+      "work/low-branching-support-budget.md": {
+        "bytes": 21351,
+        "git_blob": "8450dac03f86b39b0cc15fcb72c76109187a8665",
+        "sha256": "0400ba6c94e097961e3ebb8eee61d737e16b59c94549b90291429cff7f7683bc"
+      },
+      "work/review-low-branching-support-budget.md": {
+        "bytes": 15120,
+        "git_blob": "6906014d0c88afa40a6e1c670bdbaa9ecea71487",
+        "sha256": "9836f50ce6953b05f8a0582986c07f3c0c02e5ad45f2571c5af088ce1ec7dbc5"
+      }
+    },
+    "kind": "Complete final LB1-LB27 and LB21a independently reconstructed. Coordinator separately checked the full activity/collar/count/source normalizations and the high-temperature expansion; no new numerical fixture was needed.",
+    "scope": "Spanning-tree union/color bound; exact g<=2B+1; preorder degree-word count without an extra chord-choice factor; binomial entropy and fixed contraction; unchanged-reference entropy splitting; q=1 mass consequence; least generating-series root and relaxed-majorant boundary.",
+    "review_contribution": "The q=1 full bulk probability consequence LB21a was identified in independent review, added to the author proof and then checked with the final author hash."
+  },
+  "remaining": "Control the original-reference contact-count entropy or the actual bulk Laplace contribution of the high branch-density family, which now has bulk probability tending to one. A positive original fourth-defect/nonlinear amplitude and the full O1-O5 target remain unproved."
+}

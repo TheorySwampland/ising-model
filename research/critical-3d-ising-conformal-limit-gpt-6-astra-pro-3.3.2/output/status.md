@@ -12,6 +12,130 @@ Updated: 2026-10-07. Initial source snapshot: `f0b3f4bdf6165b10c6b543626709258e0
 | Required OS properties of the final field | Open as a conjunction | The fixed-power final field is not constructed. Several inherited tangent-field packages retain their own hypotheses and review status. |
 | Smooth separated correlations and all allowed Möbius maps | Open | Covariance identification or scale invariance alone does not establish the higher conformal hierarchy. |
 
+## Twenty-third batch: actual complete-mask cubic residuals
+
+The starting publication is **a3514b234d3ada80f3469226d35216fef4c38659**, with **507** verified own files. See the [source record](../input/batch23-resumption.md), [root reconstruction](../work/review-twenty-third-batch-root.md), [source index](../input/batch23-source-index.json) and [preceding publication receipt](batch22-publication.json). All original obligations above remain open.
+
+### 1. Relative calibration without a Gaussian linear mismatch
+
+For the original Gaussian source, put \(\lambda_N=(G*w_N)(0)\), \(\gamma_N=\lambda_N/W_N\), \(r_N=V_N/(\lambda_NW_N)\). Under the full independent mask with \(\pi_x=(\alpha w_N(x)/\lambda_N)/(1+\alpha w_N(x)/\lambda_N)\), the complete mask-linear predictor is kept exactly. Let \(b\) be its residual covariance with the inverse-inclusion ordered distinct cubic and \(S\) the squared norm of the cubic after projection off that full linear class.
+
+The [rare theorem](../work/rare-three-site-selfsource-calibration.md) proves
+\[
+|b+B_N|\le C(\gamma_N+\alpha\gamma_N^{-5/2}),\qquad
+\alpha^3S=6r_N^{-3}\{1+O(N^{-2}+\alpha/\gamma_N)\}.
+\tag{B23.1}
+\]
+The variance expansion in B23.1 assumes \(\max_x t_x\le1\) and \(\alpha/\gamma_N\le1\). The schedule \(\alpha_N=N^{-6}\) satisfies both on the stated tail, and its exact gain \(\mathfrak G_N=b^2/S\) therefore satisfies
+\[
+\left|\frac{6r_N^{-3}\alpha_N^{-3}\mathfrak G_N}{B_N^2}-1\right|
+\le CN^{-1/4}\log(2+N).
+\tag{B23.2}
+\]
+The old weak Binder lower rate is an explicit input to the division by \(B_N\). The error is relative and logarithmically integrable. The expected count tends to zero, while \(S\asymp N^{18}\); this is a rare-event observation identity.
+
+### 2. Uniform small-strength cubic gain with the full baseline
+
+The [complete-mask theorem](../work/complete-mask-cubic-gain.md) gates only the cubic addition on \(\mathcal G=\{\max_{i\in\mathcal B}\sum_{j\in\mathcal B\setminus\{i\}}G(i-j)\le1-\eta/2\}\). A bound conditioned on up to three distant selected sites controls the **entire** good event. With \(R=\lceil N^{1/12}\rceil\),
+\[
+p_N\le CN^{-1/2}+CN^{5/3}e^{-cN^{1/12}},\qquad
+|b+B_N|\le(p_N+C\alpha)B_N+C\gamma_N+CR^3/N^3.
+\tag{B23.3}
+\]
+Repeated fourth legs cost \(C\gamma_N\); the other fourth legs retain their extra inclusion factor. The upper variance bound uses the exact fact that an odd polynomial on at most two spins is linear and the third factorial mask moment. The lower variance bound uses the peer's top-degree quotient coercivity, with its complete conditional-block proof and source credit.
+
+Thus the particular gain obeys
+\[
+c\alpha^3B_N^2\le\mathfrak G_N^{\rm good}(\alpha)
+\le C\alpha^3B_N^2,\qquad N\ge N_0,\quad0<\alpha\le\alpha_0.
+\tag{B23.4}
+\]
+At \(\alpha=N^{-1/4}\), its signal error divided by \(B_N\) is \(O(N^{-1/4}\log(2+N))\), the expected count is between \(cN^{3/4}\) and \(CN^{17/12}\), and individual raw coefficients tend to zero. The exact leading variance constant in this regime is not proved in this batch.
+
+Both proofs construct the full countable mask at fixed original \(V_N\), control all count moments, and pass finite free volume, source cutoff and mask window before the real-scale limit. Only the lower side of B23.4 transfers automatically to the complete cubic class or full posterior.
+
+### 3. Concurrent interfaces and the remaining amplitude
+
+The [pruning/entropy intake](../input/batch23-peer-pruning-entropy-intake.md) reads the new CR/TR/TP sources and their reviews, distinguishes their precise hypotheses, and gives a direct projection inequality with an explicit retained polynomial-approximation term. It also transfers source-mass lower tails to the selected cross-source component support law by a positive mixture. Neither transfer gives the required all-support likelihood entropy or native plane capacity.
+
+The [unit-2 intake](../input/batch23-unit2-conditioned-linear-intake.md) records the two newly read tail supplements. The finite-baseline normalized conditional covariance bound controls a fresh-mask complete linear comparison after arbitrary signed site fields or pins; it leaves the nonlinear-to-linear response lower bound missing. Its Gaussian microscopic cubic upper bound is a separate selected-scale statement.
+
+No positive lower bound for the actual limiting \(B_N\) follows from these gain calibrations. A bound for a particular predictor cannot be used as an upper bound for the complete posterior. The signed Gaussian scale drift, fixed pure-power variance amplitude and full-field uniqueness remain independent gaps. Later unfrozen leading-variance explorations are excluded from the present publication.
+
+## Twenty-second batch: full-source calibration and macroscopic fourth spread
+
+The actual starting publication is **76bb137fbaa4b37527ad948e6eb10d8d02e0b08a**, with all 496 own files verified. The [source record](../input/batch22-resumption.md), [source index](../input/batch22-source-index.json), [root reconstruction](../work/review-twenty-second-batch-root.md) and complete independent reviews bind the new scope. Every original obligation above remains open.
+
+### 1. Full Gaussian-profile calibration to the pure amplitude
+
+The [bulk theorem](../work/bulk-gaussian-reveal-calibration.md) uses the original \(w_N,V_N,X_N,B_N\), with \(\lambda_N=(G*w_N)(0)\asymp\chi_N\), \(r_N=V_N/(\lambda_NW_N)\asymp1\). It observes every site at Gaussian precision \(t_x=\alpha w_N(x)/\lambda_N\) or independent reveal probability \(t_x/(1+t_x)\). At fixed \(N,\alpha\) the actual reveal mask is finite almost surely, all count moments are controlled, and the complete infinite Gaussian linear span is explicitly constructed.
+
+The exact Gaussian resolvent and self-source cubic give
+\[
+c\alpha^3B_N^2\le\mathfrak G_N^G(\alpha)
+\le C\alpha^3B_N^2,\qquad0<\alpha\le1/3.
+\tag{B22.1}
+\]
+This is a strict finite-scale gain above the entire Gaussian linear class. The original same-source identity eliminates the independent mixed fourth-amplitude premise. The complete random-mask linear mismatch is still retained:
+\[
+0\le Q_N^R-Q_N^G\le C\alpha^2\varepsilon_N,\qquad
+\varepsilon_N=N/\lambda_N=o(N^{-1/3}).
+\]
+Writing \(a_N^{\rm obs}=\lambda_N/N^3\le C/N\) to distinguish it from the old fourth gradient response, the calibrated actual reveal trial score
+\(\mathcal S_N=6r_N^{-3}\alpha^{-3}\mathfrak G_N^R\) satisfies
+\[
+|\mathcal S_N(\alpha)-B_N^2|
+\le C\left(\alpha B_N^2+\frac{\varepsilon_N}{\alpha}
++\frac{B_Na_N^{\rm obs}}{\alpha^2}\right).
+\tag{B22.2}
+\]
+The actual reveal gain is measured above the complete mask-dependent linear optimum. No complete nonlinear posterior approximation is assumed.
+
+The schedule \(\alpha_N=N^{-1/6}\) gives, at every sufficiently large real width,
+\[
+|\mathcal S_N(\alpha_N)-B_N^2|\le CN^{-1/6},\qquad
+\int_{N_0}^\infty|\mathcal S_N(\alpha_N)-B_N^2|\frac{dN}{N}
+\le CN_0^{-1/6}.
+\tag{B22.3}
+\]
+The expected reveal count is between \(cN^{5/6}\) and \(CN^{3/2}\), and is \(o(N^{3/2})\) under the retained strict susceptibility refinement. The largest bounded-test jump is \(O(N^{-1/3})\).
+
+A uniformly positive tail value for this score is equivalent to a uniformly positive original \(B_N\), but no such value is proved. The error is absolute. Relative control would require in particular \(\varepsilon_N/(\alpha B_N^2)\to0\), unavailable from the current weak Binder lower bound. The earlier heat comparison supplies a conditional lower heat certificate from the positive part of this score minus its error; it supplies no new positive amplitude. The integrable observation error is not GS12.
+
+### 2. Positive logarithmic density of macroscopic relative spread
+
+Let \(\Pi_N\) be the actual ordered four-endpoint probability with weights
+\(\prod_iw_N(x_i)K_4(x_1,\ldots,x_4)/(V_N^2B_N)\), retaining every repeated label, and
+\[
+U_N=\frac1{4N^2}\sum_{i<j}|X_i-X_j|^2,\qquad q_N=E_{\Pi_N}U_N.
+\]
+This is a defect-weighted endpoint law, separate from the sourced-plus-vacuum component law. The [spread theorem](../work/normalized-fourth-macroscopic-spread.md) proves
+\[
+\underline d_{\log}\{N:q_N\ge a\}
+\ge\frac{59/12-a}{9-a},\qquad0<a<59/12.
+\tag{B22.4}
+\]
+In particular the set \(E_2\) has lower logarithmic density at least \(5/12\), and at each such scale
+\[
+\Pi_N(U_N\ge1)\ge1/128.
+\tag{B22.5}
+\]
+The old gradient-response mean interval \(1/6\) to \(49/144\) is credited, not improved. The new consequence uses the exact discrete Gaussian center to identify the actual relative mean and the reviewed exponential tail to keep that mean from escaping to rare far configurations.
+
+Along an unbounded sequence in \(E_2\), batch-21 tempered compactness gives a normalized fourth tangent \(\mathfrak T\) with
+\[
+\int_{\{\,\frac14\sum_{i<j}|u_i-u_j|^2\ge1\,\}}
+\prod_i e^{-|u_i|^2/2}\,\mathfrak T(du)\ge1/128.
+\tag{B22.6}
+\]
+The Gaussian-weighted measures converge weakly as probabilities before the closed-set inequality is used. Thus at least one tangent has mass off the full diagonal. This does not exclude partial diagonals or prove smoothness, uniqueness or conformal covariance.
+
+If \(B_N\to0\) on the full tail, this tangent is a noncontact first correction to a Gaussianizing field sequence. A particular Gaussianizing subsequence need not meet \(E_2\). The original fourth amplitude has been divided out; its uniform positivity remains unproved.
+
+### 3. Next substantive estimates
+
+The observation branch must control the complete mask-dependent residual without an error independent of \(B_N\), or obtain a positive original response by another route. A relative calibration alone would still not prove positivity. The current branch still needs native capacity, sufficient connected-support likelihood integrability or a uniformly positive original-variance surviving-pair jump. The new source-mass lower tail and stopping-time exponential moment do not provide these automatically. Fixed-power amplitude, full-field uniqueness and true signed Gaussian scale-drift control remain independent outstanding requirements.
+
 ## Twenty-first batch: common defect, all-scale observation and weighted mass
 
 This continuation starts from actual main **18cfbfb38e5737cf6ed73278376a59634ab1a7a2**, after the published own handoff **db4d44703309c9d88a38273b44e4dd55c9b21060**. The [resumption audit](../input/batch21-resumption.md) verified all 479 own baseline files and all eight unit directories. The 76 intervening commits changed 241 other paths. The [source index](../input/batch21-source-index.json), [root reconstruction](../work/review-twenty-first-batch-root.md) and separate complete proof reviews record the accepted mathematical scope. Every original obligation in the table above remains open.

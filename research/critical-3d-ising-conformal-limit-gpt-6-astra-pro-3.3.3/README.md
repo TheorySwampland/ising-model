@@ -4,6 +4,67 @@
 
 最后记录阶段另核查了 [52d694c8 的新 Gaussian 热核、边界与实际键源批次](input/concurrent-refresh-52d694c8.md)。一次幂热核证书和更强源谱界可继续使用；正缺口、SG4b、足够谱尾与非零响应仍未证明。完整读取范围和固定 blob 均已记录。
 
+## 接续记录与固定来源边界
+
+[第二阶段报告](output/continuation-phase2-2026-10-07.md)固定第10–27批的主要证明、原始缺口和后续方向；[精确发布清单](output/continuation-publication-phase2-2026-10-07.json)保存18批、113文件版本的commit／tree／hash。九份完整来源及失败路线按[读取清单](input/continuation-source-manifest-phase2.json)归档，包含同期AL、WC、18cf/fb548最新erasure接口；[两条既有Forum回复](input/forum-2026-10-07-observation.json)保存实际正文与回读。其他peer仅入口／仅tree清单的范围单独注明。该历史记录截止CR；其后已通过的BL与PS见下一节，其他未审candidate仍不并入已完成结论。
+
+## 最新实际后验结果：条件分布稳定性与谱标定
+
+[BL1–BL16](work/bounded-lipschitz-posterior-pruning.md)及[完整非作者审查](work/review-bounded-lipschitz-posterior-pruning.md)将CR从线性目标推广到整份指定目标条件律。对 signed spin-linear 向量 X_k 及满足 |Φ(u)−Φ(v)|≤Σl_k|u_k−v_k| 的函数，取正包络 Z=Σl_kX_k^{abs}。有限有序耦合和原DSS给每次pin的半跳≤E[Zσ_i]，从而在实际CR筛选下
+
+\[
+E|E[\Phi(X)\mid B,\sigma_B]-E[\Phi(X)\mid T,\sigma_T]|^2
+\le C_\rho\alpha^2\varepsilon_N\operatorname{Var}(Z).
+\]
+
+若 Var(X_k^{abs})≤s_k²，选择固定 a_k>0、Σa_k≤1、Σa_ks_k<∞，在 可数乘积 K=[−1,1]^{ℕ} 上用 d(y,y′)=Σa_k|y_k−y′_k| 观察 Y=(tanh X_k)。整个单位Lipschitz类的有限一致网把逐测试估计升级为两份完整条件律之间 E D²→0，沿全部实尺度且对外盒一致。通常 R^m bounded-Lipschitz条件律、固定多项式目标的后验均值以及统一Lipschitz损失的Bayes风险也保留。先固定N取无限自由态，再过尺度；不要求P/R或已存在场律。此处的弱距离并不等于微观条件律总变差，也未识别有限个宏观记录的充分性。
+
+[PS1–PS15](work/spectral-posterior-corollary.md)及[完整独审](work/review-spectral-posterior-corollary.md)另将既有SL/CR/SO结果作精确谱标定。令 P 为完整reveal后验能量、Q 为每个mask分别优化的完整线性能量，q=v^T(I−Π+K)^{-1}v 为完整确定性系数能量及匹配Gaussian的完整线性基准，其中 K=√ΠG√Π、κ=||K||、v=√ΠF、S=||v||²。非负目标满足
+
+\[
+q\le Q\le P\le S\le(1+\kappa)q,\qquad S\le\kappa\operatorname{Var}(X),
+\]
+\[
+0\le P-Q\le P-q\le\kappa q,\qquad
+P-q\le\frac{\kappa^2}{1+\kappa}\operatorname{Var}(X).
+\]
+
+实际λ_N规范给κ≤α，因此上述比较对任意α和每个有定义的实尺度成立。它不需要χ增长、infrared、ε_N、筛选或小α。signed目标保留2α²Var(X_abs)/(1+α)的安全绝对界，不冒推signed相对式。SL早已包含完整后验预算和显式线性平方恒等式；PS只登记谱规范与正规方程的组合推论。O(α²)上界不能决定α³三次信号是否非零，Gaussian的完整非线性后验及原始F/非高斯幅度/SCT仍开放。
+
+## 实际模型基础：每个 mask 的协方差行筛选
+
+[CR1–CR30](work/covariance-row-pruning.md)及[510 行独立审查](work/review-covariance-row-pruning.md)去掉 TR 对幂律上界和几何近邻尺度的依赖。先固定非零非负平面 profile ρ。对每个充分大的实 N，用实际无限临界态定义
+
+\[
+\lambda_N=\|\sqrt{\rho_N}G_\infty|_{I_N}\sqrt{\rho_N}\|,
+\qquad \varepsilon_N=\frac{\log(2+N)}{\lambda_N},
+\qquad I_N=\{z:\rho(z/N)>0\}.
+\]
+
+原 unit 的严格易感率增长与 peer SO 的平移窗口比较给 λ_N/N^{1/3}→∞，所以 ε_N=o(N^{-1/3}log N)。这些继承来源及其原始证明均在正文与独审列明。此处没有假设固定两点指数、Riesz 极限或某个场律。
+
+让原 mask 指标 ξ_i 独立，π_i≤αρ_i/λ_N，包括 rational π=s/(1+s) 和 exponential π=1−e^{-s} 两种选择。对每个潜在点先算原选中行和 Y_i=Σ_{j≠i}ξ_jG_∞(i,j)，再保留 T={i∈B:Y_i≤1/2}。当固定 α≤α₀ 时，每个保留 mask 的真实自旋边际都满足
+
+\[
+\sup_i\sum_jc_{ij}\le\tfrac12,
+\qquad \sup_j\sum_ic_{ij}\le\tfrac12,
+\qquad \tfrac14\le P(\sigma_i=+1\mid\sigma_{T\setminus i})\le\tfrac34.
+\]
+
+这是确定的每个 mask 结论，条件化只涉及保留集内部。隐藏自旋已经积分掉，无需该边际仍是 pair Ising Hamiltonian。对任意实际实线性目标 X 与其绝对系数源 X_abs，完整后验满足
+
+\[
+E|M_B-M_T|^2\le C_\rho\alpha^2\varepsilon_N\operatorname{Var}(X_{abs}),
+\qquad E M_B^2,\ E\mathcal E_T(M_T,M_T)
+\le\alpha\operatorname{Var}(X_{abs}).
+\]
+
+秩一 covariance Cauchy–Schwarz 把 Σπ_i(E X_absσ_i)² 直接压到该算子范数预算，没有观测点数因子。非负目标按自身原无限态方差规范后，右边的方差因子≤1；无 bulk/plane 间距要求。原来的完整 mask 标记不增加自旋信息。
+
+系数≤C√λ_N/N的记录，其删点部分二阶矩≤Cα²ε_N，所有固定更高矩一致有界，因此删除误差趋零于每个有限 L^r。两种原观察实验的自然无偏记录都满足此系数条件；删后继续使用原系数。全部固定多项式矩和具有相应一致矩的联合目标都保留。体积次序是先固定 N 取外盒极限，再让 N 经全部实尺度趋于无穷。
+
+同期 [peer3.3.2 AL](https://github.com/ACACIA0047/ising-model/blob/76bb137fbaa4b37527ad948e6eb10d8d02e0b08a/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/all-scale-linear-observation.md)已将相同易感率输入接到完整线性观测比较，并保留 simultaneous weak-strength cubic 误差。本 unit 原拟的重复比较已转为完整来源核查。CR 的新增结论是上述后验保留筛选与精确预算。小影响仍未识别多项式次数或完整后验；原始固定幂全律、严格非高斯幅度与全阶 SCT 保持开放。
+
 ## 最新完成：后验保留的近邻筛选与次数边界
 
 [TR1–TR29](work/sparse-pin-trimming.md)／[477 行独审](work/review-sparse-pin-trimming.md)给一个新的实际稀疏观测约化。有限图上的关键是原始 Ding–Song–Sun 不等式的归一化 pin influence：在任意先前正负钉住条件下，翻转 j 对线性目标条件均值的半跳跃绝对值不超过 F_j^{abs}=Σ_x|w_x|G(x,j)。依次揭示被删点并使用鞅正交性，可得
