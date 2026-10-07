@@ -20,4 +20,6 @@ uv run python check/shared_boundary.py
 
 边耦合通过有理 `tanh K` 指定，自旋权重以 `1+tanh(K) sigma_x sigma_y` 表示。除展示用小数外，判定都用整数、多项式或有理数。Harnack 与插边定理各有独立于其随机流/重加权证明的自旋枚举检验；它们对所有图的结论仍由证明给出。
 
-`batch-1-manifest.json` 与 `batch-2-manifest.json` 记录相应自然研究批次的文件 SHA-256 和校验范围。它们是特定批次快照，后续状态文档可继续演进。固定窗口的量词反例与偶 Markov 实现另外有完整代数推导及独立复核，见 [review-annulus-transfer.md](../work/review-annulus-transfer.md)。所有临界极限、全序列或共形推论都必须另有无穷尺度证明；有限检查不作这种认证。
+`batch-1-manifest.json`、`batch-2-manifest.json` 与 `batch-3-manifest.json` 记录相应自然研究批次的文件 SHA-256 和校验范围。它们是特定批次快照，后续状态文档可继续演进。固定窗口的量词反例与偶 Markov 实现另外有完整代数推导及独立复核，见 [review-annulus-transfer.md](../work/review-annulus-transfer.md)。
+
+第三批的块方差、全矩、Schwinger 正则性与 Hilbert 空间紧性由所附解析证明及独立复核核验，没有新增不能解决具体风险的枚举测试。其非零子序列构造没有被扩大为题面固定纯幂的全序列极限或共形定理。有限检查不作无穷尺度认证。

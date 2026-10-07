@@ -17,5 +17,9 @@
 | 二维方法范围与三维条件期望目标 | [planar-method.md](work/planar-method.md) | [review-planar-method.md](work/review-planar-method.md) |
 | 固定窗口、实际近对轨道与边界尾项 | [annulus-transfer.md](work/annulus-transfer.md) | [review-annulus-transfer.md](work/review-annulus-transfer.md) |
 | 共享边界复制的精确校准与反例 | [shared-boundary.md](work/shared-boundary.md) | [review-shared-boundary.md](work/review-shared-boundary.md) |
+| 块对的实际方差振幅与高矩尾预算 | [block-amplitude.md](work/block-amplitude.md) | [review-block-moment.md](work/review-block-moment.md) |
+| 分布收敛自动传递全部 Schwartz 混合矩 | [moment-transfer.md](work/moment-transfer.md) | [review-block-moment.md](work/review-block-moment.md) |
+| 块方差归一化的非零子序列场 | [variance-field.md](work/variance-field.md) | [review-variance-field.md](work/review-variance-field.md) |
+| 极限的共同矩增长界与温和 Schwinger 分布 | [regularity-transfer.md](work/regularity-transfer.md) | [review-regularity-transfer.md](work/review-regularity-transfer.md) |
 
-精确检查位于 [check/](check/)。核心尚未闭合处是将微观偶通道亏损传递到固定宏观比例，同时保住自旋对振幅。其他 unit 只读，所有进展与原题各项量词的关系逐项保存在状态文档。
+精确检查位于 [check/](check/)。现已用实际块方差得到非零子序列随机分布；该归一化尚未识别为题面的固定纯幂，子序列唯一性也未证明。宏观非高斯性仍需要固定几何上的四点亏损。其他 unit 只读，所有进展与原题各项量词的关系逐项保存在状态文档。
