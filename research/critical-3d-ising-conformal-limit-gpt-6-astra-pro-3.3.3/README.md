@@ -2,7 +2,24 @@
 
 从 [ENTRY.md](ENTRY.md) 开始；确切联合命题见 [input/problem.md](input/problem.md)，已证结果与原题缺口见 [output/status.md](output/status.md)。本 unit 独立研究实际临界最近邻模型，其他 unit 地位平等、只读。原始问题尚未解决。
 
-## 最新边界接口：精确观测能量与固定多项式的时间截断
+## 最新边界结论：完整微观线性预测的极限与正非线性能量
+
+[完整微观平面投影](work/linear-plane-projection.md)及[全文独立复核](work/review-linear-plane-projection.md)证明了一个严格条件定理：假设实际两点函数有 G(x)≤C(1+|x|)^{−p}、1<p=2Δ<2，且同一指定格距子列局部一致趋于单位 Riesz 核。令 L_{a,N} 是以有限盒内**全部**微观平面自旋作出的最优线性预测，M_{a,N}=E_N[X_a|B_N]。存在固定光滑测试族 h^{(J)}，其系数独立于 a,N，使
+
+\[
+\lim_{J\to\infty}\lim_{a\to0}\lim_{N\to\infty}
+E_N|L_{a,N}-T_a(h^{(J)})|^2=0,
+\qquad
+\lim_{a\to0}\lim_{N\to\infty}E_N|M_{a,N}-L_{a,N}|^2=d_f.
+\]
+
+对正文规定的非零分离产品包，d_f>0。有限能量控制原有限盒协方差的逆；其图范数核心严格处理外盒极限；一步 MMS 与采样频率副本估计控制完整谱积分。因此该结论覆盖任意符号、随盒子与格距变化的全部微观线性系数。它没有假设 Gaussian law，也没有证明所列两点前提。
+
+[观测截断补充](work/linear-prediction-observation-cutoff.md)和[独立复核](work/review-linear-prediction-observation-cutoff.md)还把此正非线性能量留在 T_a=8(2−p+ε)log(1/a) 之前。关键有限估计是：对 L=g·σ_B，以 g·Y(T)/T 作预测的均方误差为 ||g||₂²/T；最优系数满足统一的 ||g_{a,N}||₂²≤C_f。由此完整残差的晚时能量至多为 C_f[a^ε+1/log(1/a)]。
+
+零场中，X_a−L_{a,N} 对每一个平面自旋的协方差准确为零；随机观测场下仍有趋于 d_f>0 的能量。因此仅以这些零场有符号响应控制全部观测能量的比较不能成立。剩余目标是捕获这项**非线性**能量的宏观预测，而不是继续增加线性测试。原始非高斯共形全极限仍未解决。
+
+## 边界观测接口：精确能量与固定多项式的时间截断
 
 [Gaussian 观测正文](work/markov-gaussian-observation.md)及[完整独立复核](work/review-markov-gaussian-observation.md)把原有限自由盒的 gluing 误差写成原耦合、随机平面场下的准确响应。给实际零场自旋附加独立 Brownian 观测 Y_z(s)=sσ_z+W_z(s)，对任意固定有限平面预测器 P，令 R=X−P，有
 

@@ -1,6 +1,84 @@
 # 当前状态
 
-更新：2026-10-07，边界 Gaussian 观测与固定多项式批次。**原始联合问题尚未解决。** 完整题面见 [input/problem.md](../input/problem.md)。本次从实际远端 main 接续，完成[七个 unit 的只读核查](../input/resume-2026-10-07.md)。增长奇源、同 law 子列解析核、准确 gluing、原 Gaussian 源比较及张量轴向障碍均有已发布证明。本批把强边界问题写成准确观测能量，并在明确两点幂上界下控制每个固定多项式的晚时尾项。其他 unit 保持只读，结论依假设、证明和固定来源判断。
+更新：2026-10-07，完整微观线性投影与观测时间截断批次。**原始联合问题尚未解决。** 完整题面见 [input/problem.md](../input/problem.md)。本次从实际远端 main 接续，完成[七个 unit 的只读核查](../input/resume-2026-10-07.md)。本批在明确两点前提下，识别全部微观线性平面预测器的极限及其严格正的非线性余项，并控制随盒子变化的最优系数对应的观测晚时尾。此前各批成果及其原始假设保留于后文。其他 unit 保持只读，结论依假设、证明和固定来源判断。
+
+## 当前完整平面投影：线性部分已被识别，非线性余项仍需宏观捕获
+
+[主稿 LP1–LP39](../work/linear-plane-projection.md)与[完整独立复核](../work/review-linear-plane-projection.md)在实际临界自由态中，另外假设
+
+\[
+G(x)\le C(1+|x|_\infty)^{-p},\qquad p=2\Delta\in(1,2),
+\tag{LP-P}
+\]
+并沿一条指定格距子列有
+\[
+c^2a^{-p}G(x)\longrightarrow |ax|_2^{-p}
+\quad\text{在 }ax\text{ 的每个离原点紧集上局部一致}.
+\tag{LP-R}
+\]
+这些前提不在本批证明；也没有预设 Gaussian law、高阶矩、连续 trace 或唯一极限。
+
+X_a 是与完整分离平面保持固定正物理间距的光滑 bulk 包；T_a(h) 是按 ca^{2−Δ} 规范的平面光滑自旋测试。有限自由盒中令
+\[
+L_{a,N}=\operatorname{Proj}_{\mathrm{span}\{\sigma_z:z\in B_N\}}X_a,
+\qquad M_{a,N}=E_N[X_a\mid\sigma_{B_N}].
+\]
+线性预测器使用全部平面自旋，支撑和任意符号的最优系数允许随 a,N 变化。
+
+### 新的完整优化极限
+
+有限能量给平面协方差 \(C_N\succeq c_\beta I\)，其中 \(c_\beta=\frac12\operatorname{sech}^2(6\beta_c)\)。在固定 a 下，完整无限平面卷积算子可无界；有限向量是其图范数核心，统一逆界严格给有限最优系数的确定性 ℓ² 收敛。没有把不同盒子的随机变量直接认作同一 L² 空间中的收敛。
+
+原生一步坐标 MMS、非绝对 Fourier 和的指定代表，以及采样副本估计给
+\[
+|\gamma_m(k)|\le C|k|^{p-2},\qquad
+c^2a^{2-p}\gamma_m(aq)\longrightarrow Q(q,am)
+\]
+在 q 离零的紧集、0≤am≤T 上一致，包括高度趋零。全频缩放谱有可积上包络，与 bulk 测试的快速 Fourier 衰减一起控制低频、高频和全部 aliases。Q 是三维 Riesz 核的二维切向 Fourier 变换，\(Q(q,0)=C_p|q|^{p-2}>0\)。令
+\[
+H_f(q)=\int_0^\infty\widehat f_t(q)\frac{Q(q,t)}{Q(q,0)}\,dt,
+\quad
+\mathcal Q_f=\int|H_f(q)|^2Q(q,0)\frac{dq}{(2\pi)^2}.
+\]
+主定理得到 \(\lim_a\lim_NE_NL_{a,N}^2=\mathcal Q_f\)，并有固定光滑测试及固定系数的序列 h^{(J)} 满足
+\[
+\lim_{J\to\infty}\lim_{a\to0}\lim_{N\to\infty}
+E_N|L_{a,N}-T_a(h^{(J)})|^2=0.
+\tag{LP-A}
+\]
+全部 a 极限仍只沿 LP-R 的指定子列，J 必须最后取极限。
+
+### 实际非线性余项及有限时间定位
+
+准确有限 Markov 身份给
+\[
+E_N|M_{a,N}-L_{a,N}|^2
+=E_NX_aX_a^- -E_NL_{a,N}^2.
+\]
+故上述两点前提下，依次取 N、a 极限得到
+\[
+d_f=V_f-\mathcal Q_f\ge0.
+\tag{LP-B}
+\]
+V_f 是反射两个 bulk 包的 Riesz 相关。对 f(t,z)=ρ(t)ψ(z)，ρ≥0 非零且与 t=0 分离、ψ 实且非零，Riesz 的非退化 Laplace 谱使 d_f 严格正。该连续回归差额保留原始 unit 与 3.3.5 的既有归属；本批新增的是将它识别为实际盒中**完整微观线性优化后**的非线性能量。
+
+[独立补充 LCF1–LCF12](../work/linear-prediction-observation-cutoff.md)及[root 非作者复核](../work/review-linear-prediction-observation-cutoff.md)进一步令 R_{a,N}=X_a−L_{a,N}。其全部零场平面响应准确为零。有限 Gaussian 观测 Y=sσ_B+W 下，以 I_{a,N}(T) 记 0 到 T 的完整有符号响应平方积分，有
+\[
+0\le E_N|M_{a,N}-L_{a,N}|^2-I_{a,N}(T)
+\le C_f\{a^{p-2}e^{-T/8}+1/T\}.
+\tag{LP-C}
+\]
+这一尾界只需 LP-P。新输入是有限均方估计 \(E\operatorname{Var}(g\cdot\sigma_B\mid Y_T)\le\|g\|_2^2/T\)，以及有限能量、反射间隙给 \(\|g_{a,N}\|_2^2\le C_f\)。它没有把先前固定光滑系数的绝对值界不加证明地用于增长最优系数。
+
+取 T_a=8(2−p+ε)log(1/a) 后，尾误差为 \(C_f[a^\varepsilon+1/\log(1/a)]\)。再加 LP-R，
+\[
+\lim_a\liminf_N I_{a,N}(T_a)
+=\lim_a\limsup_N I_{a,N}(T_a)=d_f>0.
+\tag{LP-D}
+\]
+各式均是完整有限积分的界或极限；没有交换 N 与积分，没有声称每个固定 a 的截断积分具有 N 极限，也没有构造无限平面后验。
+
+LP-A 排除了这一极限次序下“线性信息只藏在更细平面测试中”的缺口。LP-B–LP-D 显示尚需处理的真实信息为非线性，并且不会全部逃到上述对数时间之后。零场有符号响应的有限倍数上界无法控制它，因为该残差的零场响应准确为零。强 SG4b，或足够的严格宏观非线性预测改进，仍然未得。联合 Gaussian 假设下固定宏观多项式不能改善 Gaussian 线性投影，因此实际非线性逼近是非高斯反证的关键额外步骤，不能从 LP-A 自动继承。
 
 ## 当前边界接口：有符号非线性残差的准确观测能量
 
