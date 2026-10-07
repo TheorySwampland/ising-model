@@ -2,7 +2,33 @@
 
 第一阶段固定接续记录：[九个已发布批次与原始开放前沿](continuation-2026-10-07.md)；[逐批实际父提交、完整树核验和文件哈希](continuation-publication-2026-10-07.json)。[272d7a69 来源核查](../input/concurrent-refresh-272d7a69.md)和 [52d694c8 新批次核查](../input/concurrent-refresh-52d694c8.md)保留各自固定时间的来源及缺口。后续最新结果置于本页前端；以下历史状态与较旧待办以明确的后继证明为准。
 
-更新：2026-10-07，实际局部条件创新与 OS Schur 投影距离；完整稀疏微观线性识别和 GR 必要窗口已完成。**原始联合问题尚未解决。** 完整题面见 [input/problem.md](../input/problem.md)。本次从实际远端 main 接续，完成[七个 unit 的只读核查](../input/resume-2026-10-07.md)，并按 Owner 的继续指示推进。既有完整线性平面投影、非线性余项和观测尾界保持原来的两点条件；接触概率因子保持实际 Γ 规范的范围。其他 unit 保持只读，结论依假设、证明和固定来源判断。
+更新：2026-10-07，完整三次 Schur 的有限稳定性及实际临界 raw Gram 退化；稀疏三次正规方程仍在推进。**原始联合问题尚未解决。** 完整题面见 [input/problem.md](../input/problem.md)。本次从实际远端 main 接续，完成[七个 unit 的只读核查](../input/resume-2026-10-07.md)，并按 Owner 的继续指示推进。既有完整线性平面投影、非线性余项和观测尾界保持原来的两点条件；接触概率因子保持实际 Γ 规范的范围。其他 unit 保持只读，结论依假设、证明和固定来源判断。
+
+## 当前三次空间的正确稳定性：TC 与 RG
+
+[TC 正文](../work/top-degree-coercivity.md)与[独审](../work/review-top-degree-coercivity.md)已证明任意低次消去后的最高三次层一致下界。对原始 block Gram [[G,K],[Kᵀ,H]]，有
+
+\[
+S=H-K^{\mathsf T}G^{-1}K\succeq c_3I,\qquad
+Q_{\le3}=F^{\mathsf T}G^{-1}F+
+(A-K^{\mathsf T}G^{-1}F)^{\mathsf T}
+S^{-1}(A-K^{\mathsf T}G^{-1}F).
+\]
+
+给定三次系数 t 并同时取其最优完整线性补偿，分数差准确等于 (d−St)ᵀS^{−1}(d−St)，不超过 c₃^{−1}||d−St||²。有限能量证明确实允许相邻三元组及任意低次 cancellation；固定 mesh 先取自由外盒极限。
+
+[RG 正文](../work/critical-plane-raw-gram.md)与[独审](../work/review-critical-plane-raw-gram.md)在同一个实际 β_c 最近邻三维模型中排除了控制所有 raw 系数的更强下界。实际 bond covariance 的平面 row sum≤C log(e+L)，每条边均值≥tanh β_c，故 σ_o(Y−EY) 的 raw coefficient 范数至少为固定正常数，而方差≤C log(e+L)/m。此等式完全不需 root 与边的自旋独立。
+
+确定 R×R 平面短边给 λ_min≤C log(e+R)/R²。对原独立稀疏 mask，选 1<s<2 为采样指数、固定 α,c>0 和非零光滑 ρ；从两个正小区域选择 root 与 disjoint-edge matching。完整观测边数的均值为 a^{2−2s}，Chernoff 与 root 空集概率控制给同一个高概率事件，在其上所有包含外盒的
+
+\[
+\lambda_{\min}(\mathsf G^{\rm raw}_{a,N,B})
+\le Ca^{2s-2}\log(e+a^{-1}).
+\]
+
+这项实际退化不假设 (P) 或 Riesz 场律。另有 p>1 的 (P) 时去掉 logarithm，在 SL/SM 的 s=p 实验中即 Ca^{2p−2}。正规序后的同一多项式恰为平均 ζ_{oxy} 加 root-to-endpoint 的小线性项，其系数平方和≤(1+Ca²)/m→0，故不与 TC 冲突。
+
+后续需要正规序四／六核、共享 mask 标签以及完整 linear Schur 校正的真实残差估计；TC 并未自动提供它们。两份正文、两份完整非作者审查均已读回。原始 F、严格四阶信号、完整后验和 SCT 仍开放。
 
 ## 当前实际谱入口核查：局部有限能量与长程 Schur 距离
 

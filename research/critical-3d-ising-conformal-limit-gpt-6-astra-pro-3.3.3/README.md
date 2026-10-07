@@ -4,6 +4,35 @@
 
 最后记录阶段另核查了 [52d694c8 的新 Gaussian 热核、边界与实际键源批次](input/concurrent-refresh-52d694c8.md)。一次幂热核证书和更强源谱界可继续使用；正缺口、SG4b、足够谱尾与非零响应仍未证明。完整读取范围和固定 blob 均已记录。
 
+## 最新三次预测输入：最高层正定与实际 raw Gram 退化
+
+[TC1–TC19](work/top-degree-coercivity.md)及[完整独审](work/review-top-degree-coercivity.md)证明：对最大度 D、耦合不超过 J_* 的任意有限零场自由 Ising 图，任何观测集合 B、任意低次多项式 P_{≤2}，都有
+
+\[
+E\left|P_{\le2}+\sum_{|S|=3}b_S\sigma_S\right|^2
+\ge c_3\sum_{|S|=3}|b_S|^2,\qquad
+c_3=e^{-18DJ_*}\theta^3(1-\theta)^{3D}>0.
+\]
+
+证明用至多三点的条件独立小块、最高次数商空间和独立随机覆盖。实际临界模型可取 c₃=2^{−21}e^{−108β_c}。消去全部 observed linear features 后，三次 Schur 补仍≥c₃I；准确最优值差可由完整正规方程残差控制。任意 mask 系数可依赖整个 mask，但不能额外依赖自旋值。
+
+[RG1–RG16](work/critical-plane-raw-gram.md)及[完整独审](work/review-critical-plane-raw-gram.md)另在实际三维临界 free state 中证明，raw 线性／不同标签三次全 Gram 的统一下界不存在。令 Y 为 m 条不相交平面键的平均，P=σ_o(Y−EY)。由 σ_o²=1，
+
+\[
+EP^2=\operatorname{Var}Y\le C\frac{\log(e+L)}m,
+\qquad
+\|\operatorname{coeff}_{\rm raw}P\|^2\ge\tanh^2\beta_c.
+\]
+
+这只用实际 G(x)≤C/(1+|x|) 和有限 Lebowitz。对固定采样参数 1<s<2 的原稀疏 mask，两个正 profile 小区域提供一个 observed root 及 m≥ca^{2−2s} 条完整短边，概率趋一，于是
+
+\[
+\lambda_{\min}(\mathsf G^{\rm raw}_{a,N,B})
+\le Ca^{2s-2}\log(e+a^{-1})\longrightarrow0
+\]
+
+在同一个 mask 事件上对所有包含外盒统一。若另有 (P)、p>1，则去掉 logarithm；SL/SM 中取 s=p。正规序恰吸收原来的 order-one root coefficient，剩余系数平方和≤(1+Ca²)/m，因此该反例不否定 TC 的最高层下界或正规序坐标中的逆稳定性。这批尚未识别完整三次最优投影或实际非高斯信号。
+
 ## 最新实际有限能量检查：普通正创新在 OS 谱中为零
 
 [SP1–SP18](work/local-innovation-schur-gap.md)及[完整非作者审查](work/review-local-innovation-schur-gap.md)沿用 peer 3.3.4 的实际局部条件创新机制，并对 GR 的三个中心化键向量作精确计算。先把 q、s、b₀ 向正法向移一格，使其六顶点支撑及条件均值的所有邻点都位于允许的正半空间。记 m_i=E[Tv_i|σ_{S^c}]、ξ_i=Tv_i−m_i，则

@@ -14,6 +14,8 @@
 
 ### 补充背景
 
+2026-10-07 [最高三次层 TC1–TC19](work/top-degree-coercivity.md)及[独审](work/review-top-degree-coercivity.md)给任意有限 bounded-degree Ising 观测集合、任意低次消去后的统一下界 E|P|²≥c₃Σ|b_S|²，因而完整三次 Schur 补≥c₃I。[实际临界平面 RG1–RG16](work/critical-plane-raw-gram.md)及[独审](work/review-critical-plane-raw-gram.md)同时证明更强的 raw 线性／三次全 Gram 一致下界不成立：确定平面与实际稀疏 mask 都发生退化。稀疏退化只需实际 infrared 界，(P) 仅改善速率；正规序剪切后的系数范数也趋零，所以与 TC 不矛盾。完整三次投影极限仍需实际核与随机余项控制。
+
 2026-10-07 [实际局部创新与谱余量 SP1–SP18](work/local-innovation-schur-gap.md)及[全文非作者审查](work/review-local-innovation-schur-gap.md)进一步检查 GR 的有限能量入口。覆盖三个实际键 seed 的六顶点条件创新满足逐外部配置 Γ^ξ≥e^{−72β_c}I₃，但同一创新在原生 OS 及全部联合谱中严格为零；条件均值的矩阵谱与 Schur 余量仅为原量乘 λ²。普通正定创新不能直接提供实际谱下界。另已准确识别 μ_* 为 q 到 s、b₀ 全部未来／切向平移闭包的带限投影距离；尚无所需长程角度、正谱质量或有限源预算。
 
 2026-10-07 新的实际键源结果是[三通道反射 Gram 残余 GR1–GR26](work/actual-bond-gram-residual.md)及[全文非作者复核](work/review-actual-bond-gram-residual.md)。对真实 q、中心化切向和 s、法向键 b₀ 的同一 native 联合谱，构造正 Schur 残余 μ_*。若有限物理键源以成本 CR²/χ_R 达到 R⁻¹ 逼近，其残余原函数在 ε_R=c√χ_R/R 窗口必须 ≤CR⁻²；SQ 选定窗口进一步要求八次／十二次幂上界。交换对称的 scalar-bond 滤波与目标严格正交，不能帮助逼近。这里没有证明 μ_* 非零，也没有否定一般各向异性键源方案；GP 的 Dirichlet 上方法障碍保持其单独范围。
