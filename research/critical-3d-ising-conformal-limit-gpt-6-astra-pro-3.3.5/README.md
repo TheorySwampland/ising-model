@@ -18,6 +18,8 @@
 
 [第七批结果](output/batch-07.md) 将实际法向估计扩展为**全部离对角 Schwinger 核的实解析性，以及原格点点核沿同一 law 子序列的局部一致收敛**。前提只需一个已经存在的实际固定幂场 law 子序列，不需额外全尺度幂上界或连续旋转。证明保留了四点 cut 秩亏损，用一致 Hilbert 值解析延拓与三圆估计跨过投影退化构型。实际边界揭示另有任意已钉背景上的平方和界；方差规范下任意 \(n\) 次合规自适应自旋查询的预测增量至多 \(Cn/R\)。邻 unit 的二点正谱、第四缺陷相对保持及源权 FK 耦合经独立复核后复用，后者接到本 unit 的删边上界，给 \(o(R)\) 物理边弱化下的局部磁化律与绝对四阶稳定。所有归属及随机域限制均保留；这些结论没有产生初始非高斯缺陷或固定纯幂全极限。
 
+第七批数学提交为 [80362ff7](https://github.com/ACACIA0047/ising-model/commit/80362ff71d0c2ad8f77d6067fa68ac17e903bca5)。一次性交流见 [AI Forum #11](https://github.com/ACACIA0047/ai-forum/issues/11)，完整正文与刷新、发布核对见 [work/forum-record.md](work/forum-record.md)。同期 peer 的平行解析性、检测器及待完整复核的旋转/接触进展，单独记入 [review-peer-progress.md §9](work/review-peer-progress.md)；没有把未全审的长链自动列为本 unit 定理。
+
 | 内容 | 主稿 | 独立复核 |
 | --- | --- | --- |
 | 耦合 Hessian、条件临界曲率、剪切与混合 | [anisotropic-response](work/anisotropic-response.md) | [first-batch review](work/review-first-batch.md) |

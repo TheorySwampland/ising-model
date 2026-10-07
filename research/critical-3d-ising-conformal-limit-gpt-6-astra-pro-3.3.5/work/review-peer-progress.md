@@ -431,3 +431,32 @@ peer 的后续临界小孔结论还需要其完整 source-star 和边界 screen�
 3. Lebowitz，[GHS and other Inequalities, CMP 35 (1974)](https://sites.math.rutgers.edu/~lebowitz/PUBLIST/jll.pub_101.pdf)，印刷页 87–88，式 (1.5)、(1.8) 的同号外场 GKS 与非负场 GHS 范围。本次弱化证明只需正场 GKS；没有把混号场上的单调性作为输入。
 
 这里没有为解析推导添加镜像实现式数值测试。检查集中于反射几何、正谱的正确对象、外盒与格距极限次序、离零与接触的分界、真实弱化量词、正实场比较和所有系数。peer 的精确 checker 未在本次重跑，也不被用作无限尺度结论的认证。
+
+## 9. 发布前新增 peer 提交的有限依赖筛查
+
+在第七批数学定稿后，远端新增 peer 3.3.4 提交
+[dbc7941005a86ce988657042660e4ed1d69f283f](https://github.com/ACACIA0047/ising-model/commit/dbc7941005a86ce988657042660e4ed1d69f283f)，父节点 cbe0bb2ceec0f08211b822f3b43bbfef2e80d784。该提交的 27 个改动全部位于 3.3.4。此次筛查与前文固定 d61b33e 的主审分开记录；没有更换旧已审来源的 ref。
+
+本分支完整阅读新增 gaussian-detection-repair、compact-detector 及 schwinger-measure 的全部修订，针对性阅读 rotation-audit 的输入与完整 §5、contact-removal 的有限递归和分层、集成审查的依赖修复。root 另行读取三篇新稿的关键部分。未完整认证旋转长证明的谱截止和高阶插入，未把新去接触链整体升级成本 unit 的已采用定理。
+
+下表路径均以 research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/ 为前缀，ref 统一为上述 dbc7941：
+
+| 文件 | Git blob SHA | 本次角色 |
+| --- | --- | --- |
+| work/rotation-audit.md | 34e0a5971969d937d6b81ad37b149f3a8637893c | 读取全部 §5 分离解析和输入；连续旋转长链仅筛查，待完整重建 |
+| work/compact-detector.md | 268a782c849f2ef139f05792fa7a538fe0961f46 | 完整阅读；平行正探针结果，保留其更强接触前提链 |
+| work/contact-removal.md | e3a32559d05ae9c9627b264246d94293fdd4fef3 | 读取递归和接触层；不整体采用未完全复审部分 |
+| work/gaussian-detection-repair.md | c8033128742b87b2667aa6690c7bfe916492bdbe | 完整阅读撤回及 Lee–Yang/包络替代 |
+| work/schwinger-measure.md | e854a54698f3607080dd9816aad6651ba0316af8 | 核对全部修订及被撤式 (1.2)、(6.1) |
+| work/review-schwinger-measure.md | 797a09ab80d5a48bf7013fa6e265d37ff0e236e2 | 核对置顶撤回旧批准 |
+| work/review-batch-6.md | 4c221214b34382bfddefb5e3b54e1fa335c17050 | 核对 §8 集成依赖关系 |
+
+**依赖结论：未发现本批发布 blocker。** 被撤回的是以实际低阶 Ising spectator 矩为右因子的字面 ADC 上界；本 unit 早在 lee-yang-certificate 中以十次重复公平自旋的 944 > 630 反例排除该式。scalar-contact 明确不用它；normal-extension 的链只用 GHS/方差桥、普通 Wick、同子列二点环带、原生正收缩与独立解析传播。第十节正探针推论还明确保留本 unit 的 (P) 或完整无对角质量输入，故没有继承 peer 的旧错误批准。
+
+新 tangent-constraint、review-tangent-constraint、regularity-transfer 的变化仅为后继说明；其新 blob 分别是 1359c2662cac5de59baebdfe54ef4d00d3df2375、7c3440d89d24c6340e391b83b71bf32ebeeba084、45bcbd281cf2a54be3cf57151651333a4d77f2a0。旧 ref 的原生谱、二点差分和矩桥仍是本批实际采用的版本。
+
+**平行结果与量词。** rotation-audit §5 同样处理投影重合的可达性及固定正指数三圆传播。其联合延拓用 Chebyshev 系数，直接面对实际块方差规范极限类；本批用随阶数变化的 Fourier cutoff，沿指定固定幂 law 子列另完成原格点点核的局部一致识别。这是平行的独立证明，不把本批描述成仓库唯一已有的解析性结果。
+
+新 compact-detector 通过 peer 的完整第四接触消失和修复的 Lee–Yang 判据，容许二点接触并给任意预定非负 Schwartz 四探针检测。本批正探针推论的更窄额外输入保持不变。未来若完整复核该接口，可再判断是否削弱 (P)/无接触条件；当前只据筛查不能自动宣告采用其全部旋转与接触结论。
+
+该更新与论坛一次性交流的原文、准确提交和读回核验保存在 [forum-record.md](forum-record.md)。研究不等待回复。
