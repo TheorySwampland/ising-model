@@ -226,3 +226,55 @@ The positivity is inherited from reflection positivity of the finite observables
 No rate uniform in \(N\) for that transverse limit is proved. Thus the conclusion does not apply with \(L\asymp N\), and the existing \(O(N)\) bound for fixed compact symmetric or midpoint sources is unchanged.
 
 Supplement review complete for equations (47)–(60). An additional independent audit of the Abel, weighted-moment, and coefficient-decay argument also passed. The full main proof through (60) is reviewed.
+
+## Dated supplement: midpoint source equivalence
+
+Date: 2026-10-07. The appended main-proof supplement, equations (61)–(73), passes independent reconstruction. The previous review remains unchanged. The new result bounds the difference between the centered midpoint and symmetric sources at their original unnormalized coefficients. Its intrinsic hypothesis for vanishing is \(\chi_N=o(N^2)\); this hypothesis is not asserted unconditionally.
+
+### Susceptibility and distant correlation
+
+The fixed-factor comparison uses only the actual spin covariance. For integer \(M\), each displacement \(z\in\Lambda_M\) has at least \((M+1)^3\) ordered realizations inside \(\Lambda_M\). Since the state is spin-flip invariant, the variance of its spin sum is therefore at least \((M+1)^3\chi_M\).
+
+For \(M=\lceil AN\rceil\), partition this block into \(J\le C_A\) boxes of diameter at most \(N\). Each box sum has variance at most its number of sites times \(\chi_N\). The ordinary covariance norm triangle inequality, followed by Cauchy–Schwarz over the \(J\) boxes, bounds the full variance by \(J|\Lambda_M|\chi_N\). The ratio \(|\Lambda_M|/(M+1)^3\) is at most \(8\), proving \(\chi_{AN}\le C_A\chi_N\). This also bounds \(\chi_M\), with the harmless fixed enlargement \(M\le(A+1)N\). The argument works for real \(N\ge1\), including the stated integer rounding.
+
+For the bubble sum, set \(L=\sqrt{\chi_M}\ge1\). The infrared envelope and cubic-shell counting give \(\sum_{|z|_\infty\le L}G(z)^2\le CL\). On the complement inside \(\Lambda_M\), one factor is at most \(C/L\), so the sum is at most \(C\chi_M/L\). If \(L>M\), the complement is empty and the first estimate still suffices. Thus the bubble over a fixed multiple of the source scale is bounded by \(C_A\sqrt{\chi_N}\), as required in (64).
+
+The primary [Aizenman–Duminil-Copin Proposition 5.1, equation (5.4)](https://arxiv.org/html/1912.07973v4#S5.SS1) was checked directly. It compares \(G(u)\) and \(G(z)\) when \(|z|_\infty\ge3|u|_\infty\). With \(b=\min(\delta/4,1/2)\), every \(u\in\Lambda_{\lfloor bN\rfloor}\) satisfies this condition whenever \(|z|_\infty\ge\delta N\). The averaging box lies in \(\Lambda_N\) and contains at least \(c_\delta N^3\) sites for large \(N\). Hence (65) holds uniformly over every such \(z\), without an upper-distance cutoff. This uses the actual critical two-point function and does not assume radial monotonicity or a pointwise scaling limit.
+
+### Centering, support, and the two norms
+
+Reindexing the symmetric source gives the edge coefficient \([f(x/N)+f((x+e_i)/N)]/2\). Its total signed coefficient sum is zero because each directional sum equals \(\sum_xf(x/N)\). Consequently replacing each bond by its centered version leaves that source unchanged, and subtracting it from the explicitly centered midpoint source gives exactly (66).
+
+The midpoint error of a fixed \(C_c^2\) profile is \(O(N^{-2})\), with \(O(N^3)\) possible edge coefficients and total absolute mass \(O(N)\). The support remains in a fixed enlarged physical compact set. Its positive time gap survives the finite endpoint shifts, so both reflection positivity and the distant-correlation estimate apply to the same observable at the original plane.
+
+For ordinary variance, the Griffiths and Lebowitz inequalities bound the absolute contribution of signed coefficients by two nonnegative products of spin correlations. Each row is a finite sum over displacements in a fixed enlarged box, with only bounded endpoint shifts. Applying \(2ab\le a^2+b^2\) and (64) gives
+\[
+\operatorname{Var}R_N
+\le C_fN^{-4}N^3\sqrt{\chi_N}
+=C_f\left(\frac{\chi_N}{N^2}\right)^{1/2}.
+\]
+The mean is exactly zero, so this is also \(E R_N^2\).
+
+For the reflected form, every endpoint displacement in both Lebowitz products has size at least a fixed positive multiple of \(N\). Equation (65) bounds each correlation by \(C_f\chi_N/N^3\). The square of the total absolute coefficient mass is \(O(N^2)\), giving
+\[
+0\le\|R_N\|_\theta^2
+\le C_fN^2\left(\frac{\chi_N}{N^3}\right)^2
+=C_f\left(\frac{\chi_N}{N^2}\right)^2.
+\]
+Its lower bound is actual site-reflection positivity for the centered positive-half observable. The ordinary and reflected estimates use different summations; neither is obtained by silently replacing one covariance with the other.
+
+### Tightness consequence and response scope
+
+For the nonnegative plateau test in (70), the Ising four-point inequality gives \(E X_N^4\le3(E X_N^2)^2\), where \(X_N=\Phi_N(\varphi)\). Applying Paley–Zygmund to \(X_N^2\) yields
+\[
+\mathbb P\!\left(X_N^2\ge\tfrac12 E X_N^2\right)\ge\frac1{12}.
+\]
+Therefore tightness along the specified subsequence forces bounded second moments along that same subsequence. Otherwise these probabilities contradict tightness at arbitrarily large fixed thresholds. This inference does not identify the moments of a weak limit.
+
+Since \(\varphi\ge1\) on \([-1,1]^3\), positivity of all spin correlations permits restriction of its variance to \(\Lambda_N\times\Lambda_N\). Each displacement in \(\Lambda_N\) occurs at least \((\lfloor N\rfloor+1)^3\) times. The resulting lower bound is precisely (71), and bounded variance gives \(\chi_N\le CN^{3-2\Delta}\). Substitution into the intrinsic estimates proves the powers \(N^{(1-2\Delta)/2}\) for ordinary variance and \(N^{2-4\Delta}\) for the squared reflection norm. Both vanish when \(\Delta>1/2\). Only tightness of this one fixed test is used; existence of the law subsequence itself remains a premise.
+
+Taking the square root of the reflected bound gives \(\|R_N\|_\theta\le C_fr_N\). Reflection Cauchy–Schwarz proves (73), and the reverse triangle inequality bounds the difference of the two source norms by the same quantity. These conclusions concern norms rather than their squares, and response convergence requires the stated bounded comparison norms. Ordinary response convergence against uniformly \(L^2\)-bounded observables follows from the ordinary bound.
+
+The supplement does not establish a vanishing outgoing-source remainder, a uniform norm for either stress source, a nonzero separated response, or identification with a global Ward score. Its result is the stated conditional equivalence of the exact midpoint and symmetric conventions.
+
+Supplement review complete for equations (61)–(73). An additional independent audit of the susceptibility comparison, bubble estimate, primary MMS input, and tightness consequence also passed. The full main proof through (73) is reviewed.

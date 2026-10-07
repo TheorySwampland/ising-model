@@ -626,3 +626,150 @@ This formula is a limit of finite observables, not an assertion that an unsmeare
  \tag{60}
 \]
 The integer lower cutoff can be rounded up without affecting the estimate. The order of limits is essential. For a smooth profile this improves the corresponding transverse-limit bound \(O(N^{-1})\) obtained from (43), but it supplies no uniform approximation at \(L\asymp N\). The fixed compact three-dimensional source bound remains \(O(N)\), and no new nonzero mixed response or N/F certificate is proved by this supplement.
+
+## Midpoint source equivalence
+
+Date: 2026-10-07. This supplement compares exactly the centered midpoint and symmetric sources in (5), at their original unnormalized coefficients. It gives an intrinsic sufficient condition for their difference to vanish. Neither a point-field limit nor a global two-point power envelope is needed.
+
+Write
+\[
+ G(z)=E[\sigma_0\sigma_z],\qquad
+ \Lambda_N=\{z\in\mathbb Z^3:|z|_\infty\le N\},\qquad
+ \chi_N=\sum_{z\in\Lambda_N}G(z),\qquad
+ r_N=\frac{\chi_N}{N^2},\quad N\ge1.
+ \tag{61}
+\]
+The scale \(N\) may be real. Fix \(f\in C_c^2(\{y_0>0\})\), keep the time reflection \(\theta\) from (6), and set
+\[
+ R_N=D_N^{\rm mid}(f)-D_N^{\rm sym}(f).
+ \tag{62}
+\]
+For all sufficiently large \(N\), there is a constant depending on the model and this fixed profile such that
+\[
+ \boxed{
+ E R_N^2=\operatorname{Var}R_N\le C_f r_N^{1/2},
+ \qquad
+ 0\le\|R_N\|_\theta^2\le C_f r_N^2.
+ }
+ \tag{63}
+\]
+These inequalities are unconditional. Thus along any sequence for which \(\chi_N=o(N^2)\), both the ordinary \(L^2\) norm and the reflection norm of this difference tend to zero. The condition \(\chi_N=o(N^2)\) is not asserted unconditionally here.
+
+### Susceptibility and bubble comparison
+
+For every fixed \(A\ge1\),
+\[
+ \chi_{AN}\le C_A\chi_N,
+ \qquad
+ \sum_{z\in\Lambda_{AN}}G(z)^2\le C_A\sqrt{\chi_N}.
+ \tag{64}
+\]
+The first inequality has a direct covariance proof. Let \(M=\lceil AN\rceil\). In the variance of the spin sum over \(\Lambda_M\), each displacement in \(\Lambda_M\) occurs at least \((M+1)^3\) times, so
+\[
+ \operatorname{Var}\Big(\sum_{x\in\Lambda_M}\sigma_x\Big)
+ \ge (M+1)^3\chi_M.
+\]
+Partition \(\Lambda_M\) into \(J\le C_A\) boxes, each of \(\ell^\infty\) diameter at most \(N\). By \(G\ge0\), the variance of the spin sum on a box \(U\) is at most \(|U|\chi_N\). Covariance Cauchy–Schwarz for the sum of these \(J\) variables gives an upper bound \(J|\Lambda_M|\chi_N\). Since \(|\Lambda_M|/(M+1)^3\le8\), this proves the first part of (64), including integer rounding.
+
+For the second part use the actual infrared estimate \(G(z)\le C(1+|z|_\infty)^{-1}\) already used in the main proof. Put \(L=\sqrt{\chi_M}\ge1\). The contribution of \(|z|_\infty\le L\) to the squared-correlation sum is at most \(CL\). On the remaining sites, \(G(z)^2\le (C/L)G(z)\), so their contribution is at most \(C\chi_M/L\). This remains valid if \(L>M\), when the remaining region is empty. The first part of (64) now yields the claimed square-root bound.
+
+MMS also gives, for every fixed \(\delta>0\),
+\[
+ \sup_{|z|_\infty\ge\delta N}G(z)
+ \le C_\delta\frac{\chi_N}{N^3}
+ \qquad\hbox{for all sufficiently large }N.
+ \tag{65}
+\]
+Indeed, [Proposition 5.1, equation (5.4), of Aizenman–Duminil-Copin](https://arxiv.org/html/1912.07973v4) gives \(G(u)\ge G(z)\) when \(|z|_\infty\ge3|u|_\infty\). Average over the box of radius \(\lfloor\min(\delta/4,1/2)N\rfloor\), which lies in \(\Lambda_N\) and has at least \(c_\delta N^3\) sites for large \(N\). This proves (65) directly in the actual critical state. It is a susceptibility estimate, not an inference from a pointwise field limit.
+
+### Exact centered remainder
+
+Reindexing the two symmetric bonds in (5) gives the exact expression
+\[
+ \begin{aligned}
+ R_N&=\sum_x\big[
+ a_{N,1}(x)(B_1(x)-E B_1)
+ -a_{N,2}(x)(B_2(x)-E B_2)\big],\\
+ a_{N,i}(x)
+ &=f((x+e_i/2)/N)
+ -\tfrac12\big[f(x/N)+f((x+e_i)/N)\big].
+ \end{aligned}
+ \tag{66}
+\]
+The symmetric source itself is already centered; its total directional coefficient sum is zero after this reindexing. Thus (66) retains precisely the midpoint centering in (5), and \(E R_N=0\).
+
+Taylor's theorem for this fixed \(C_c^2\) function gives
+\[
+ \sup_{x,i}|a_{N,i}(x)|\le C_fN^{-2},\qquad
+ \#\{(x,i):a_{N,i}(x)\ne0\}\le C_fN^3,
+ \qquad
+ \sum_{x,i}|a_{N,i}(x)|\le C_fN.
+ \tag{67}
+\]
+All anchors lie in a fixed enlarged physical compact set. Since the original support has a positive time gap and every reindexing moves an endpoint by at most one lattice step, the full remainder support stays strictly positive for large \(N\).
+
+Apply the ordinary Lebowitz bond bound to (66). Its two products of correlations have endpoint shifts of at most two lattice units. The inequality \(2ab\le a^2+b^2\), followed by summing the displacement and enlarging a fixed box, gives
+\[
+ \operatorname{Var}R_N
+ \le C_fN^{-4}N^3
+       \sum_{z\in\Lambda_{AN}}G(z)^2
+ \le C_fN^{-1}\sqrt{\chi_N}
+ =C_fr_N^{1/2}.
+ \tag{68}
+\]
+The fixed \(A\) depends only on the source compact set; constants absorb the finite endpoint shifts. This proves the first part of (63) without using any reflected covariance comparison.
+
+For the reflection form, every pair of spin endpoints from the remainder and its reflection is separated by at least \(\delta_f N\), for a fixed \(\delta_f>0\). Apply (65) to both correlations in each Lebowitz product. The squared total coefficient mass in (67) then gives
+\[
+ 0\le\|R_N\|_\theta^2
+ \le C_f N^2\left(\frac{\chi_N}{N^3}\right)^2
+ =C_f r_N^2.
+ \tag{69}
+\]
+Nonnegativity comes from actual site-reflection positivity for the centered remainder. This proves the second part of (63), at the original plane and physical support gap.
+
+### Fixed-power law subsequence
+
+Suppose an already existing subsequence \(N_k\to\infty\) has a fixed normalization
+\[
+ \Phi_N(\varphi)=cN^{\Delta-3}
+ \sum_x\sigma_x\varphi(x/N),\qquad c>0,
+ \tag{70}
+\]
+with \(\Delta>1/2\), and the random distributions converge in law along that subsequence. In fact, only tightness of one fixed nonnegative smooth compact plateau test \(\varphi\ge1\) on \([-1,1]^3\) is needed below.
+
+For this test the ordinary Ising Wick bound gives
+\(E\Phi_N(\varphi)^4\le3(E\Phi_N(\varphi)^2)^2\). Paley–Zygmund applied to its square gives probability at least \(1/12\) of reaching half its second moment. Tightness therefore forces \(\sup_k E\Phi_{N_k}(\varphi)^2<\infty\): an unbounded subsequence of second moments would put this fixed positive probability at arbitrarily large values. Positivity of \(G\) and the same block pair count as above give
+\[
+ E\Phi_N(\varphi)^2
+ \ge c^2N^{2\Delta-6}(\lfloor N\rfloor+1)^3\chi_N,
+ \qquad
+ \chi_N\le C N^{3-2\Delta}
+ \quad\hbox{along the given subsequence}.
+ \tag{71}
+\]
+No convergence of a pointwise two-point kernel, no additional moment-convergence premise, and no global power envelope were used in this implication.
+
+Consequently (63) yields on that same subsequence
+\[
+ \boxed{
+ \operatorname{Var}R_N\le C_f N^{(1-2\Delta)/2}\longrightarrow0,
+ \qquad
+ \|R_N\|_\theta^2\le C_f N^{2-4\Delta}\longrightarrow0.
+ }
+ \tag{72}
+\]
+The constants may depend on the fixed profile, the fixed normalization, and the bound for this one test on the chosen subsequence.
+
+### Response and scope
+
+For any actual positive-half observable \(F_N\) with uniformly bounded reflection norm, the difference of the two reflected responses obeys
+\[
+ \left|(D_N^{\rm mid}(f),F_N)_\theta
+       -(D_N^{\rm sym}(f),F_N)_\theta\right|
+ \le C_f r_N\|F_N\|_\theta.
+ \tag{73}
+\]
+Thus it tends to zero under the intrinsic condition, and is \(O(N^{1-2\Delta})\) on the law subsequence above. Reflection-norm triangle inequalities also show that the two source norms differ by at most \(C_fr_N\). The ordinary response difference against any uniformly \(L^2\)-bounded observable tends to zero by the first bound in (63).
+
+This comparison retains the original unnormalized source coefficients, the midpoint baseline centering, and the fixed reflection gap. It concerns only the midpoint and symmetric definitions in (5). The outgoing convention has a first-order coefficient remainder and is not covered by this vanishing assertion. No nonzero separated response, uniform compact stress norm, identification of an arbitrary global Ward score, or N/F lower certificate follows from source equivalence alone.
