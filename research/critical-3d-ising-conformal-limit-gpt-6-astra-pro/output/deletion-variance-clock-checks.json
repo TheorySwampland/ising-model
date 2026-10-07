@@ -1,0 +1,1737 @@
+{
+  "status": "PASS",
+  "pinned_peer_ref": "f245ef496b4de1c8fba44871c6b1f1f2afa9163c",
+  "script_sha256": "5b51b52d8141bf9c909c486fbcba805edb17fad29abec52d615aaa64a1f9ffb8",
+  "arithmetic": "fractions.Fraction; no floating-point acceptance tests",
+  "current_multiplicity_cutoff": null,
+  "imports_repository_oracles": false,
+  "induced_states": 70,
+  "checks": {
+    "B2/B4 exchange": 174,
+    "D stopping tail": 96,
+    "D-stopped bracket identity": 96,
+    "D-stopped clock mean": 96,
+    "D-stopped mean loss budget": 96,
+    "D-stopped optional supermartingale": 96,
+    "D-stopped real quadratic variation": 96,
+    "Lee-Yang sixth bound": 70,
+    "annealed supermartingale": 210,
+    "bracket mass intermediate bound": 981,
+    "clock Doob maximal concentration": 945,
+    "clock optional bracket": 945,
+    "clock optional mean": 945,
+    "conditional bracket bound": 58,
+    "conditional drift": 58,
+    "conditional variance nonnegative": 58,
+    "crossing last step included": 4635,
+    "extinction absorption": 12,
+    "full maximum Ville tail nodes": 24,
+    "heavy source current DP": 6,
+    "heavy source exact delta": 6,
+    "heavy source half-defect tail": 6,
+    "heavy source magnetic coefficient": 6,
+    "induced variance monotonicity": 309,
+    "intrinsic B2 identity": 70,
+    "intrinsic B4 identity": 210,
+    "inverse clock event inclusion": 28,
+    "inverse clock uniform deterministic bound": 136,
+    "lifecycle bracket identity": 24,
+    "lifecycle clock L2 budget": 96,
+    "lifecycle clock coarse L2 budget": 96,
+    "lifecycle clock mean": 24,
+    "lifecycle error exact tail decomposition": 384,
+    "lifecycle error optimized cubic bound": 96,
+    "lifecycle error unoptimized tail bound": 384,
+    "lifecycle jump exact tail decomposition": 384,
+    "lifecycle jump non-Gaussianity criterion": 28,
+    "lifecycle jump optimized cubic bound": 96,
+    "lifecycle jump unoptimized tail bound": 384,
+    "lifecycle mean loss budget": 24,
+    "lifecycle predictable maximum tail": 96,
+    "lifecycle square-loss budget": 96,
+    "native kernel normalization": 70,
+    "native kernel positivity": 70,
+    "native versus intrinsic Q": 232,
+    "negative control odd-support kernel": 1,
+    "negative control omitted crossing": 7,
+    "nonnegative actual jump": 926,
+    "nonnegative cumulants": 70,
+    "path probability": 35,
+    "peer magnetic comparison": 290,
+    "peer mean loss budget": 35,
+    "peer optional relative L1": 315,
+    "peer optional supermartingale": 315,
+    "peer relative downside": 140,
+    "peer relative maximal probability": 105,
+    "predictable bracket identity": 981,
+    "predictable drift square bound": 926,
+    "radical-grouped conditional sum identity": 24,
+    "real and predictable quadratic variation": 24,
+    "sixth exact balance": 58,
+    "sixth squared-loss bound": 58,
+    "source-count lifetime bound": 136,
+    "spin-current correlations": 158,
+    "spin-current partition": 70,
+    "squared-loss versus drift": 58,
+    "stopped clock L2 bound": 981,
+    "stopped clock mean": 981,
+    "stopped source mass": 981,
+    "stronger lifecycle jump criterion": 28,
+    "unstopped clock coarse L2 budget": 24,
+    "unstopped clock weighted L2 budget": 24,
+    "unstopped error exact tail bound": 96,
+    "unstopped error square-root tail bound": 96,
+    "unstopped jump exact tail bound": 96,
+    "unstopped jump square-root tail bound": 96,
+    "unstopped square-loss weighted budget": 24,
+    "weighted layer-cake tail nodes": 24
+  },
+  "exact_check_total": 21235,
+  "fixtures": [
+    {
+      "name": "one marked spin",
+      "n": 1,
+      "edges": [],
+      "w": [
+        "3/2"
+      ],
+      "h": [
+        "2"
+      ],
+      "state_audit": [
+        {
+          "active": 1,
+          "V": "9/4",
+          "D": "81/8",
+          "T": "729/4",
+          "kernel": {
+            "0": "1"
+          },
+          "drift": "9/4",
+          "loss_second": "81/16",
+          "conditional_variance": "0"
+        }
+      ],
+      "path_audit": {
+        "delta": "1",
+        "magnetic_a": "6/5",
+        "stopping_rule_instances": 108,
+        "clock_samples": [
+          {
+            "horizon": 1,
+            "paths": 1,
+            "v": "2/3",
+            "M": "3/2",
+            "expected_clock_bracket": "0",
+            "expected_loss": "1"
+          }
+        ],
+        "crossing_negative_control": {
+          "horizon": 1,
+          "v": "1/4",
+          "M": "1",
+          "crossing_probability": "1",
+          "incorrect_clock_mean": "1"
+        }
+      },
+      "lifecycle_audit": {
+        "positive_source_count": 1,
+        "lifetime_samples": [
+          {
+            "horizon": 1,
+            "paths": 1,
+            "M": "3/2",
+            "expected_loss": "1",
+            "expected_clock": "1",
+            "expected_bracket": "0",
+            "expected_real_quadratic_variation": "1",
+            "expected_drift_quadratic_variation": "1"
+          }
+        ],
+        "direct_lifetime_sample": {
+          "horizon": 1,
+          "paths": 1,
+          "expected_loss": "1",
+          "expected_clock": "1",
+          "expected_bracket": "0",
+          "expected_real_quadratic_variation": "1",
+          "expected_drift_quadratic_variation": "1"
+        },
+        "direct_lifetime_events": [
+          {
+            "epsilon": "1/10",
+            "clock_error_tail": "0",
+            "actual_jump_tail": "1",
+            "predictable_drift_tail": "1",
+            "inverse_clock_tail": "1"
+          },
+          {
+            "epsilon": "1/3",
+            "clock_error_tail": "0",
+            "actual_jump_tail": "1",
+            "predictable_drift_tail": "1",
+            "inverse_clock_tail": "1"
+          },
+          {
+            "epsilon": "2/3",
+            "clock_error_tail": "0",
+            "actual_jump_tail": "1",
+            "predictable_drift_tail": "1",
+            "inverse_clock_tail": "1"
+          },
+          {
+            "epsilon": "9/10",
+            "clock_error_tail": "0",
+            "actual_jump_tail": "1",
+            "predictable_drift_tail": "1",
+            "inverse_clock_tail": "1"
+          }
+        ],
+        "inverse_clock_terminal_below_one": false,
+        "inverse_clock_terminal_above_one": false
+      },
+      "odd_support_negative_control": null
+    },
+    {
+      "name": "one unequal weighted edge",
+      "n": 2,
+      "edges": [
+        [
+          0,
+          1,
+          "3/2"
+        ]
+      ],
+      "w": [
+        "1",
+        "2"
+      ],
+      "h": [
+        "0",
+        "3/2"
+      ],
+      "state_audit": [
+        {
+          "active": 1,
+          "V": "1",
+          "D": "2",
+          "T": "16",
+          "kernel": {
+            "0": "1"
+          },
+          "drift": "1",
+          "loss_second": "1",
+          "conditional_variance": "0"
+        },
+        {
+          "active": 2,
+          "V": "4",
+          "D": "32",
+          "T": "1024",
+          "kernel": {
+            "0": "1"
+          },
+          "drift": "4",
+          "loss_second": "16",
+          "conditional_variance": "0"
+        },
+        {
+          "active": 3,
+          "V": "85/13",
+          "D": "12146/169",
+          "T": "7383760/2197",
+          "kernel": {
+            "0": "77/221",
+            "1": "576/1105",
+            "2": "144/1105"
+          },
+          "drift": "6073/1105",
+          "loss_second": "91145/2873",
+          "conditional_variance": "1855296/1221025"
+        }
+      ],
+      "path_audit": {
+        "delta": "6073/7225",
+        "magnetic_a": "47071470/36881329",
+        "stopping_rule_instances": 144,
+        "clock_samples": [
+          {
+            "horizon": 2,
+            "paths": 3,
+            "v": "2/3",
+            "M": "3/2",
+            "expected_clock_bracket": "1855296/52200625",
+            "expected_loss": "1"
+          }
+        ],
+        "crossing_negative_control": {
+          "horizon": 1,
+          "v": "1/4",
+          "M": "1",
+          "crossing_probability": "961/1105",
+          "incorrect_clock_mean": "5836153/7983625"
+        }
+      },
+      "lifecycle_audit": {
+        "positive_source_count": 2,
+        "lifetime_samples": [
+          {
+            "horizon": 2,
+            "paths": 3,
+            "M": "3/2",
+            "expected_loss": "1",
+            "expected_clock": "1",
+            "expected_bracket": "1855296/52200625",
+            "expected_real_quadratic_variation": "98633/122825",
+            "expected_drift_quadratic_variation": "40063729/52200625"
+          }
+        ],
+        "direct_lifetime_sample": {
+          "horizon": 2,
+          "paths": 3,
+          "expected_loss": "1",
+          "expected_clock": "1",
+          "expected_bracket": "1855296/52200625",
+          "expected_real_quadratic_variation": "98633/122825",
+          "expected_drift_quadratic_variation": "40063729/52200625"
+        },
+        "direct_lifetime_events": [
+          {
+            "epsilon": "1/10",
+            "clock_error_tail": "529/1105",
+            "actual_jump_tail": "1",
+            "predictable_drift_tail": "1",
+            "inverse_clock_tail": "1"
+          },
+          {
+            "epsilon": "1/3",
+            "clock_error_tail": "144/1105",
+            "actual_jump_tail": "1",
+            "predictable_drift_tail": "1",
+            "inverse_clock_tail": "1"
+          },
+          {
+            "epsilon": "2/3",
+            "clock_error_tail": "0",
+            "actual_jump_tail": "961/1105",
+            "predictable_drift_tail": "1",
+            "inverse_clock_tail": "961/1105"
+          },
+          {
+            "epsilon": "9/10",
+            "clock_error_tail": "0",
+            "actual_jump_tail": "77/221",
+            "predictable_drift_tail": "0",
+            "inverse_clock_tail": "77/221"
+          }
+        ],
+        "inverse_clock_terminal_below_one": true,
+        "inverse_clock_terminal_above_one": true
+      },
+      "odd_support_negative_control": {
+        "actual": {
+          "0": "77/221",
+          "1": "576/1105",
+          "2": "144/1105"
+        },
+        "odd_only": {
+          "0": "4/17",
+          "1": "52/85",
+          "2": "13/85"
+        }
+      }
+    },
+    {
+      "name": "unequal chain, zero deletion coordinate",
+      "n": 3,
+      "edges": [
+        [
+          0,
+          1,
+          "3/2"
+        ],
+        [
+          1,
+          2,
+          "5/4"
+        ]
+      ],
+      "w": [
+        "1",
+        "0",
+        "2"
+      ],
+      "h": [
+        "0",
+        "3/2",
+        "1/2"
+      ],
+      "state_audit": [
+        {
+          "active": 1,
+          "V": "1",
+          "D": "2",
+          "T": "16",
+          "kernel": {
+            "0": "1"
+          },
+          "drift": "1",
+          "loss_second": "1",
+          "conditional_variance": "0"
+        },
+        {
+          "active": 3,
+          "V": "1",
+          "D": "2",
+          "T": "16",
+          "kernel": {
+            "0": "25/169",
+            "2": "144/169"
+          },
+          "drift": "1",
+          "loss_second": "1",
+          "conditional_variance": "0"
+        },
+        {
+          "active": 4,
+          "V": "4",
+          "D": "32",
+          "T": "1024",
+          "kernel": {
+            "0": "1"
+          },
+          "drift": "4",
+          "loss_second": "16",
+          "conditional_variance": "0"
+        },
+        {
+          "active": 5,
+          "V": "5",
+          "D": "34",
+          "T": "1040",
+          "kernel": {
+            "1": "4/5",
+            "4": "1/5"
+          },
+          "drift": "17/5",
+          "loss_second": "13",
+          "conditional_variance": "36/25"
+        },
+        {
+          "active": 6,
+          "V": "4",
+          "D": "32",
+          "T": "1024",
+          "kernel": {
+            "0": "81/1681",
+            "2": "1600/1681"
+          },
+          "drift": "4",
+          "loss_second": "16",
+          "conditional_variance": "0"
+        },
+        {
+          "active": 7,
+          "V": "2845/533",
+          "D": "11675026/284089",
+          "T": "212740690000/151419437",
+          "kernel": {
+            "0": "21213/303277",
+            "1": "46656/1516385",
+            "3": "16640/23329",
+            "4": "8000/303277",
+            "6": "5904/36985"
+          },
+          "drift": "5837513/1516385",
+          "loss_second": "2638950017/161646641",
+          "conditional_variance": "3462505966656/2299423468225"
+        }
+      ],
+      "path_audit": {
+        "delta": "5837513/8094025",
+        "magnetic_a": "45393544728750/34076558025169",
+        "stopping_rule_instances": 180,
+        "clock_samples": [
+          {
+            "horizon": 3,
+            "paths": 7,
+            "v": "2/3",
+            "M": "3/2",
+            "expected_clock_bracket": "3462505966656/65513240700625",
+            "expected_loss": "1"
+          }
+        ],
+        "crossing_negative_control": {
+          "horizon": 1,
+          "v": "1/4",
+          "M": "1",
+          "crossing_probability": "1234321/1516385",
+          "incorrect_clock_mean": "7205364883673/12273658099625"
+        }
+      },
+      "lifecycle_audit": {
+        "positive_source_count": 2,
+        "lifetime_samples": [
+          {
+            "horizon": 2,
+            "paths": 7,
+            "M": "3/2",
+            "expected_loss": "1",
+            "expected_clock": "1",
+            "expected_bracket": "3462505966656/65513240700625",
+            "expected_real_quadratic_variation": "648062093/921100045",
+            "expected_drift_quadratic_variation": "42630910397969/65513240700625"
+          }
+        ],
+        "direct_lifetime_sample": {
+          "horizon": 2,
+          "paths": 7,
+          "expected_loss": "1",
+          "expected_clock": "1",
+          "expected_bracket": "3462505966656/65513240700625",
+          "expected_real_quadratic_variation": "648062093/921100045",
+          "expected_drift_quadratic_variation": "42630910397969/65513240700625"
+        },
+        "direct_lifetime_events": [
+          {
+            "epsilon": "1/10",
+            "clock_error_tail": "388129/1516385",
+            "actual_jump_tail": "1",
+            "predictable_drift_tail": "1",
+            "inverse_clock_tail": "1"
+          },
+          {
+            "epsilon": "1/3",
+            "clock_error_tail": "282064/1516385",
+            "actual_jump_tail": "1",
+            "predictable_drift_tail": "1",
+            "inverse_clock_tail": "1"
+          },
+          {
+            "epsilon": "2/3",
+            "clock_error_tail": "0",
+            "actual_jump_tail": "1",
+            "predictable_drift_tail": "1",
+            "inverse_clock_tail": "1234321/1516385"
+          },
+          {
+            "epsilon": "9/10",
+            "clock_error_tail": "0",
+            "actual_jump_tail": "21213/303277",
+            "predictable_drift_tail": "0",
+            "inverse_clock_tail": "21213/303277"
+          }
+        ],
+        "inverse_clock_terminal_below_one": true,
+        "inverse_clock_terminal_above_one": true
+      },
+      "odd_support_negative_control": null
+    },
+    {
+      "name": "unequal triangle",
+      "n": 3,
+      "edges": [
+        [
+          0,
+          1,
+          "2"
+        ],
+        [
+          1,
+          2,
+          "3/2"
+        ],
+        [
+          2,
+          0,
+          "5/4"
+        ]
+      ],
+      "w": [
+        "1",
+        "2",
+        "1/2"
+      ],
+      "h": [
+        "2",
+        "0",
+        "3"
+      ],
+      "state_audit": [
+        {
+          "active": 1,
+          "V": "1",
+          "D": "2",
+          "T": "16",
+          "kernel": {
+            "0": "1"
+          },
+          "drift": "1",
+          "loss_second": "1",
+          "conditional_variance": "0"
+        },
+        {
+          "active": 2,
+          "V": "4",
+          "D": "32",
+          "T": "1024",
+          "kernel": {
+            "0": "1"
+          },
+          "drift": "4",
+          "loss_second": "16",
+          "conditional_variance": "0"
+        },
+        {
+          "active": 3,
+          "V": "37/5",
+          "D": "2482/25",
+          "T": "138128/25",
+          "kernel": {
+            "0": "21/37",
+            "1": "64/185",
+            "2": "16/185"
+          },
+          "drift": "1241/185",
+          "loss_second": "42781/925",
+          "conditional_variance": "42816/34225"
+        },
+        {
+          "active": 4,
+          "V": "1/4",
+          "D": "1/8",
+          "T": "1/4",
+          "kernel": {
+            "0": "1"
+          },
+          "drift": "1/4",
+          "loss_second": "1/16",
+          "conditional_variance": "0"
+        },
+        {
+          "active": 5,
+          "V": "241/164",
+          "D": "45281/13448",
+          "T": "9255121/275684",
+          "kernel": {
+            "0": "1881/9881",
+            "1": "1600/9881",
+            "4": "6400/9881"
+          },
+          "drift": "45281/39524",
+          "loss_second": "9139921/6481936",
+          "conditional_variance": "9522000/97634161"
+        },
+        {
+          "active": 6,
+          "V": "261/52",
+          "D": "63513/1352",
+          "T": "15929469/8788",
+          "kernel": {
+            "0": "105/377",
+            "2": "16/377",
+            "4": "256/377"
+          },
+          "drift": "7057/1508",
+          "loss_second": "1764821/78416",
+          "conditional_variance": "86160/142129"
+        },
+        {
+          "active": 7,
+          "V": "6487/700",
+          "D": "37608241/245000",
+          "T": "45566049323/4287500",
+          "kernel": {
+            "0": "313632/1135225",
+            "1": "540/6487",
+            "2": "16929/1135225",
+            "3": "900/45409",
+            "4": "2160/6487",
+            "5": "242064/1135225",
+            "6": "208/3493"
+          },
+          "drift": "37608241/4540900",
+          "loss_second": "17363071987/244510000",
+          "conditional_variance": "3116589538851/1288735800625"
+        }
+      ],
+      "path_audit": {
+        "delta": "37608241/42081169",
+        "magnetic_a": "1773521771749806/1414379791114081",
+        "stopping_rule_instances": 180,
+        "clock_samples": [
+          {
+            "horizon": 3,
+            "paths": 13,
+            "v": "2/3",
+            "M": "3/2",
+            "expected_clock_bracket": "68965700686832304/2424259129852582009",
+            "expected_loss": "1"
+          }
+        ],
+        "crossing_negative_control": {
+          "horizon": 1,
+          "v": "1/4",
+          "M": "1",
+          "crossing_probability": "79092/87325",
+          "incorrect_clock_mean": "17600656788/21744012325"
+        }
+      },
+      "lifecycle_audit": {
+        "positive_source_count": 3,
+        "lifetime_samples": [
+          {
+            "horizon": 3,
+            "paths": 13,
+            "M": "3/2",
+            "expected_loss": "1",
+            "expected_clock": "1",
+            "expected_bracket": "3447155507018500272692784/118415654792133932974037089",
+            "expected_real_quadratic_variation": "60852411052462983/70590857634352679",
+            "expected_drift_quadratic_variation": "98632325348456876504162769/118415654792133932974037089"
+          }
+        ],
+        "direct_lifetime_sample": {
+          "horizon": 3,
+          "paths": 13,
+          "expected_loss": "1",
+          "expected_clock": "1",
+          "expected_bracket": "3447155507018500272692784/118415654792133932974037089",
+          "expected_real_quadratic_variation": "60852411052462983/70590857634352679",
+          "expected_drift_quadratic_variation": "98632325348456876504162769/118415654792133932974037089"
+        },
+        "direct_lifetime_events": [
+          {
+            "epsilon": "1/10",
+            "clock_error_tail": "15832243/39084175",
+            "actual_jump_tail": "1",
+            "predictable_drift_tail": "1",
+            "inverse_clock_tail": "1"
+          },
+          {
+            "epsilon": "1/3",
+            "clock_error_tail": "3604/45409",
+            "actual_jump_tail": "1",
+            "predictable_drift_tail": "1",
+            "inverse_clock_tail": "1"
+          },
+          {
+            "epsilon": "2/3",
+            "clock_error_tail": "4204/188123",
+            "actual_jump_tail": "2984904/3231025",
+            "predictable_drift_tail": "1",
+            "inverse_clock_tail": "1050696/1135225"
+          },
+          {
+            "epsilon": "9/10",
+            "clock_error_tail": "2880/1680133",
+            "actual_jump_tail": "691632/1135225",
+            "predictable_drift_tail": "0",
+            "inverse_clock_tail": "691632/1135225"
+          }
+        ],
+        "inverse_clock_terminal_below_one": true,
+        "inverse_clock_terminal_above_one": true
+      },
+      "odd_support_negative_control": null
+    },
+    {
+      "name": "unequal four-cycle",
+      "n": 4,
+      "edges": [
+        [
+          0,
+          1,
+          "3/2"
+        ],
+        [
+          1,
+          2,
+          "4/3"
+        ],
+        [
+          2,
+          3,
+          "5/4"
+        ],
+        [
+          3,
+          0,
+          "7/6"
+        ]
+      ],
+      "w": [
+        "1",
+        "0",
+        "2",
+        "1/3"
+      ],
+      "h": [
+        "0",
+        "3",
+        "1",
+        "0"
+      ],
+      "state_audit": [
+        {
+          "active": 1,
+          "V": "1",
+          "D": "2",
+          "T": "16",
+          "kernel": {
+            "0": "1"
+          },
+          "drift": "1",
+          "loss_second": "1",
+          "conditional_variance": "0"
+        },
+        {
+          "active": 3,
+          "V": "1",
+          "D": "2",
+          "T": "16",
+          "kernel": {
+            "0": "25/169",
+            "2": "144/169"
+          },
+          "drift": "1",
+          "loss_second": "1",
+          "conditional_variance": "0"
+        },
+        {
+          "active": 4,
+          "V": "4",
+          "D": "32",
+          "T": "1024",
+          "kernel": {
+            "0": "1"
+          },
+          "drift": "4",
+          "loss_second": "16",
+          "conditional_variance": "0"
+        },
+        {
+          "active": 5,
+          "V": "5",
+          "D": "34",
+          "T": "1040",
+          "kernel": {
+            "1": "4/5",
+            "4": "1/5"
+          },
+          "drift": "17/5",
+          "loss_second": "13",
+          "conditional_variance": "36/25"
+        },
+        {
+          "active": 6,
+          "V": "4",
+          "D": "32",
+          "T": "1024",
+          "kernel": {
+            "0": "49/625",
+            "2": "576/625"
+          },
+          "drift": "4",
+          "loss_second": "16",
+          "conditional_variance": "0"
+        },
+        {
+          "active": 7,
+          "V": "353/65",
+          "D": "182402/4225",
+          "T": "83403472/54925",
+          "kernel": {
+            "0": "413/4589",
+            "1": "28224/573625",
+            "3": "29952/44125",
+            "4": "576/22945",
+            "6": "720/4589"
+          },
+          "drift": "91201/22945",
+          "loss_second": "25829729/1491425",
+          "conditional_variance": "800271936/526473025"
+        },
+        {
+          "active": 8,
+          "V": "1/9",
+          "D": "2/81",
+          "T": "16/729",
+          "kernel": {
+            "0": "1"
+          },
+          "drift": "1/9",
+          "loss_second": "1/81",
+          "conditional_variance": "0"
+        },
+        {
+          "active": 9,
+          "V": "928/765",
+          "D": "1468352/585225",
+          "T": "1983702272/89539425",
+          "kernel": {
+            "0": "52/493",
+            "1": "441/4930",
+            "8": "3969/4930"
+          },
+          "drift": "22943/22185",
+          "loss_second": "19294697/16971525",
+          "conditional_variance": "409444/6076225"
+        },
+        {
+          "active": 10,
+          "V": "1/9",
+          "D": "2/81",
+          "T": "16/729",
+          "kernel": {
+            "2": "1"
+          },
+          "drift": "1/9",
+          "loss_second": "1/81",
+          "conditional_variance": "0"
+        },
+        {
+          "active": 11,
+          "V": "928/765",
+          "D": "1468352/585225",
+          "T": "1983702272/89539425",
+          "kernel": {
+            "0": "100/6409",
+            "2": "576/6409",
+            "3": "441/4930",
+            "8": "19845/166634",
+            "10": "285768/416585"
+          },
+          "drift": "22943/22185",
+          "loss_second": "19294697/16971525",
+          "conditional_variance": "409444/6076225"
+        },
+        {
+          "active": 12,
+          "V": "1625/369",
+          "D": "5050850/136161",
+          "T": "64113683600/50243409",
+          "kernel": {
+            "0": "297/2665",
+            "4": "64/2665",
+            "8": "2304/2665"
+          },
+          "drift": "101017/23985",
+          "loss_second": "160159793/8850465",
+          "conditional_variance": "22883584/63920025"
+        },
+        {
+          "active": 13,
+          "V": "35380/6273",
+          "D": "1684830944/39350529",
+          "T": "363896226900736/246845868417",
+          "kernel": {
+            "0": "4148469/154124125",
+            "1": "523908/6164965",
+            "4": "26624/1232993",
+            "5": "112896/6164965",
+            "9": "48960/72529",
+            "12": "650916/3759125"
+          },
+          "drift": "210603868/55484685",
+          "loss_second": "5654364191224/348055429005",
+          "conditional_variance": "628762450534984/342061141061025"
+        },
+        {
+          "active": 14,
+          "V": "1625/369",
+          "D": "5050850/136161",
+          "T": "64113683600/50243409",
+          "kernel": {
+            "0": "14553/1665625",
+            "2": "171072/1665625",
+            "6": "64/2665",
+            "8": "112896/1665625",
+            "10": "1327104/1665625"
+          },
+          "drift": "101017/23985",
+          "loss_second": "160159793/8850465",
+          "conditional_variance": "22883584/63920025"
+        },
+        {
+          "active": 15,
+          "V": "780706/127881",
+          "D": "881866415972/16353550161",
+          "T": "4442417821822937056/2091308348138841",
+          "kernel": {
+            "0": "3379049588/138663144425",
+            "1": "57760857/11093051554",
+            "2": "206785224/10666395725",
+            "3": "30648618/426655829",
+            "4": "1152000/426655829",
+            "6": "7200000/426655829",
+            "7": "7166250/426655829",
+            "8": "409799250/5546525777",
+            "9": "229408200/5546525777",
+            "11": "243453600/426655829",
+            "12": "120094002/5546525777",
+            "14": "1501175025/11093051554"
+          },
+          "drift": "220466603993/49918731993",
+          "loss_second": "137160410974770533/6383657365996833",
+          "conditional_variance": "60931536160843436100/30763948194925453729"
+        }
+      ],
+      "path_audit": {
+        "delta": "220466603993/304750929218",
+        "magnetic_a": "325145835750384177866394/243027617381031417720245",
+        "stopping_rule_instances": 216,
+        "clock_samples": [
+          {
+            "horizon": 4,
+            "paths": 34,
+            "v": "2/3",
+            "M": "3/2",
+            "expected_clock_bracket": "52030882519281909215327833893/940292251764153038807770521925",
+            "expected_loss": "1"
+          }
+        ],
+        "crossing_negative_control": {
+          "horizon": 1,
+          "v": "1/4",
+          "M": "1",
+          "crossing_probability": "8948214025/11093051554",
+          "incorrect_clock_mean": "1972782357894283601825/3380617768944678904772"
+        }
+      },
+      "lifecycle_audit": {
+        "positive_source_count": 3,
+        "lifetime_samples": [
+          {
+            "horizon": 3,
+            "paths": 34,
+            "M": "3/2",
+            "expected_loss": "1",
+            "expected_clock": "1",
+            "expected_bracket": "1539066499690763210887883127897/27268475301160438125425345135825",
+            "expected_real_quadratic_variation": "145845619086107321809/209965175669904928810",
+            "expected_drift_quadratic_variation": "34804222006806359049459431422891/54536950602320876250850690271650"
+          }
+        ],
+        "direct_lifetime_sample": {
+          "horizon": 3,
+          "paths": 34,
+          "expected_loss": "1",
+          "expected_clock": "1",
+          "expected_bracket": "1539066499690763210887883127897/27268475301160438125425345135825",
+          "expected_real_quadratic_variation": "145845619086107321809/209965175669904928810",
+          "expected_drift_quadratic_variation": "34804222006806359049459431422891/54536950602320876250850690271650"
+        },
+        "direct_lifetime_events": [
+          {
+            "epsilon": "1/10",
+            "clock_error_tail": "2510240777/5546525777",
+            "actual_jump_tail": "1",
+            "predictable_drift_tail": "1",
+            "inverse_clock_tail": "1"
+          },
+          {
+            "epsilon": "1/3",
+            "clock_error_tail": "2144837529/11093051554",
+            "actual_jump_tail": "1",
+            "predictable_drift_tail": "1",
+            "inverse_clock_tail": "1"
+          },
+          {
+            "epsilon": "2/3",
+            "clock_error_tail": "868808130624/127265033953265",
+            "actual_jump_tail": "123904949502641/127265033953265",
+            "predictable_drift_tail": "1",
+            "inverse_clock_tail": "8948214025/11093051554"
+          },
+          {
+            "epsilon": "9/10",
+            "clock_error_tail": "868808130624/127265033953265",
+            "actual_jump_tail": "652489550/5546525777",
+            "predictable_drift_tail": "0",
+            "inverse_clock_tail": "652489550/5546525777"
+          }
+        ],
+        "inverse_clock_terminal_below_one": true,
+        "inverse_clock_terminal_above_one": true
+      },
+      "odd_support_negative_control": null
+    },
+    {
+      "name": "disconnected, observing source survives extinction",
+      "n": 4,
+      "edges": [
+        [
+          0,
+          1,
+          "5/3"
+        ],
+        [
+          2,
+          3,
+          "7/5"
+        ]
+      ],
+      "w": [
+        "1",
+        "2",
+        "0",
+        "0"
+      ],
+      "h": [
+        "0",
+        "1",
+        "3",
+        "2"
+      ],
+      "state_audit": [
+        {
+          "active": 1,
+          "V": "1",
+          "D": "2",
+          "T": "16",
+          "kernel": {
+            "0": "1"
+          },
+          "drift": "1",
+          "loss_second": "1",
+          "conditional_variance": "0"
+        },
+        {
+          "active": 2,
+          "V": "4",
+          "D": "32",
+          "T": "1024",
+          "kernel": {
+            "0": "1"
+          },
+          "drift": "4",
+          "loss_second": "16",
+          "conditional_variance": "0"
+        },
+        {
+          "active": 3,
+          "V": "117/17",
+          "D": "23778/289",
+          "T": "20341008/4913",
+          "kernel": {
+            "0": "96/221",
+            "1": "100/221",
+            "2": "25/221"
+          },
+          "drift": "1321/221",
+          "loss_second": "139657/3757",
+          "conditional_variance": "70500/48841"
+        },
+        {
+          "active": 5,
+          "V": "1",
+          "D": "2",
+          "T": "16",
+          "kernel": {
+            "4": "1"
+          },
+          "drift": "1",
+          "loss_second": "1",
+          "conditional_variance": "0"
+        },
+        {
+          "active": 6,
+          "V": "4",
+          "D": "32",
+          "T": "1024",
+          "kernel": {
+            "4": "1"
+          },
+          "drift": "4",
+          "loss_second": "16",
+          "conditional_variance": "0"
+        },
+        {
+          "active": 7,
+          "V": "117/17",
+          "D": "23778/289",
+          "T": "20341008/4913",
+          "kernel": {
+            "4": "96/221",
+            "5": "100/221",
+            "6": "25/221"
+          },
+          "drift": "1321/221",
+          "loss_second": "139657/3757",
+          "conditional_variance": "70500/48841"
+        },
+        {
+          "active": 9,
+          "V": "1",
+          "D": "2",
+          "T": "16",
+          "kernel": {
+            "8": "1"
+          },
+          "drift": "1",
+          "loss_second": "1",
+          "conditional_variance": "0"
+        },
+        {
+          "active": 10,
+          "V": "4",
+          "D": "32",
+          "T": "1024",
+          "kernel": {
+            "8": "1"
+          },
+          "drift": "4",
+          "loss_second": "16",
+          "conditional_variance": "0"
+        },
+        {
+          "active": 11,
+          "V": "117/17",
+          "D": "23778/289",
+          "T": "20341008/4913",
+          "kernel": {
+            "8": "96/221",
+            "9": "100/221",
+            "10": "25/221"
+          },
+          "drift": "1321/221",
+          "loss_second": "139657/3757",
+          "conditional_variance": "70500/48841"
+        },
+        {
+          "active": 13,
+          "V": "1",
+          "D": "2",
+          "T": "16",
+          "kernel": {
+            "12": "1"
+          },
+          "drift": "1",
+          "loss_second": "1",
+          "conditional_variance": "0"
+        },
+        {
+          "active": 14,
+          "V": "4",
+          "D": "32",
+          "T": "1024",
+          "kernel": {
+            "12": "1"
+          },
+          "drift": "4",
+          "loss_second": "16",
+          "conditional_variance": "0"
+        },
+        {
+          "active": 15,
+          "V": "117/17",
+          "D": "23778/289",
+          "T": "20341008/4913",
+          "kernel": {
+            "12": "96/221",
+            "13": "100/221",
+            "14": "25/221"
+          },
+          "drift": "1321/221",
+          "loss_second": "139657/3757",
+          "conditional_variance": "70500/48841"
+        }
+      ],
+      "path_audit": {
+        "delta": "1321/1521",
+        "magnetic_a": "11018046/8725205",
+        "stopping_rule_instances": 216,
+        "clock_samples": [
+          {
+            "horizon": 4,
+            "paths": 3,
+            "v": "2/3",
+            "M": "3/2",
+            "expected_clock_bracket": "23500/771147",
+            "expected_loss": "1"
+          }
+        ],
+        "crossing_negative_control": {
+          "horizon": 1,
+          "v": "1/4",
+          "M": "1",
+          "crossing_probability": "196/221",
+          "incorrect_clock_mean": "258916/336141"
+        }
+      },
+      "lifecycle_audit": {
+        "positive_source_count": 2,
+        "lifetime_samples": [
+          {
+            "horizon": 2,
+            "paths": 3,
+            "M": "3/2",
+            "expected_loss": "1",
+            "expected_clock": "1",
+            "expected_bracket": "23500/771147",
+            "expected_real_quadratic_variation": "148157/177957",
+            "expected_drift_quadratic_variation": "1855541/2313441"
+          }
+        ],
+        "direct_lifetime_sample": {
+          "horizon": 2,
+          "paths": 3,
+          "expected_loss": "1",
+          "expected_clock": "1",
+          "expected_bracket": "23500/771147",
+          "expected_real_quadratic_variation": "148157/177957",
+          "expected_drift_quadratic_variation": "1855541/2313441"
+        },
+        "direct_lifetime_events": [
+          {
+            "epsilon": "1/10",
+            "clock_error_tail": "121/221",
+            "actual_jump_tail": "1",
+            "predictable_drift_tail": "1",
+            "inverse_clock_tail": "1"
+          },
+          {
+            "epsilon": "1/3",
+            "clock_error_tail": "25/221",
+            "actual_jump_tail": "1",
+            "predictable_drift_tail": "1",
+            "inverse_clock_tail": "1"
+          },
+          {
+            "epsilon": "2/3",
+            "clock_error_tail": "0",
+            "actual_jump_tail": "196/221",
+            "predictable_drift_tail": "1",
+            "inverse_clock_tail": "196/221"
+          },
+          {
+            "epsilon": "9/10",
+            "clock_error_tail": "0",
+            "actual_jump_tail": "96/221",
+            "predictable_drift_tail": "0",
+            "inverse_clock_tail": "96/221"
+          }
+        ],
+        "inverse_clock_terminal_below_one": true,
+        "inverse_clock_terminal_above_one": true
+      },
+      "odd_support_negative_control": null
+    },
+    {
+      "name": "unequal complete four-vertex graph",
+      "n": 4,
+      "edges": [
+        [
+          0,
+          1,
+          "3/2"
+        ],
+        [
+          0,
+          2,
+          "5/4"
+        ],
+        [
+          0,
+          3,
+          "7/6"
+        ],
+        [
+          1,
+          2,
+          "4/3"
+        ],
+        [
+          1,
+          3,
+          "6/5"
+        ],
+        [
+          2,
+          3,
+          "8/7"
+        ]
+      ],
+      "w": [
+        "1",
+        "1/2",
+        "2",
+        "3/2"
+      ],
+      "h": [
+        "0",
+        "1",
+        "3",
+        "2"
+      ],
+      "state_audit": [
+        {
+          "active": 1,
+          "V": "1",
+          "D": "2",
+          "T": "16",
+          "kernel": {
+            "0": "1"
+          },
+          "drift": "1",
+          "loss_second": "1",
+          "conditional_variance": "0"
+        },
+        {
+          "active": 2,
+          "V": "1/4",
+          "D": "1/8",
+          "T": "1/4",
+          "kernel": {
+            "0": "1"
+          },
+          "drift": "1/4",
+          "loss_second": "1/16",
+          "conditional_variance": "0"
+        },
+        {
+          "active": 3,
+          "V": "85/52",
+          "D": "6073/1352",
+          "T": "461485/8788",
+          "kernel": {
+            "0": "77/221",
+            "1": "144/1105",
+            "2": "576/1105"
+          },
+          "drift": "6073/4420",
+          "loss_second": "91145/45968",
+          "conditional_variance": "115956/1221025"
+        },
+        {
+          "active": 4,
+          "V": "4",
+          "D": "32",
+          "T": "1024",
+          "kernel": {
+            "0": "1"
+          },
+          "drift": "4",
+          "loss_second": "16",
+          "conditional_variance": "0"
+        },
+        {
+          "active": 5,
+          "V": "241/41",
+          "D": "90562/1681",
+          "T": "148081936/68921",
+          "kernel": {
+            "0": "1881/9881",
+            "1": "6400/9881",
+            "4": "1600/9881"
+          },
+          "drift": "45281/9881",
+          "loss_second": "9139921/405121",
+          "conditional_variance": "152352000/97634161"
+        },
+        {
+          "active": 6,
+          "V": "481/100",
+          "D": "212929/5000",
+          "T": "19545581/12500",
+          "kernel": {
+            "0": "2233/12025",
+            "2": "9216/12025",
+            "4": "576/12025"
+          },
+          "drift": "212929/48100",
+          "loss_second": "97469857/4810000",
+          "conditional_variance": "96515136/144600625"
+        },
+        {
+          "active": 7,
+          "V": "52353/6820",
+          "D": "2131251201/23256200",
+          "T": "18919096712397/3965182100",
+          "kernel": {
+            "0": "31943/180327",
+            "1": "2320/25761",
+            "2": "32832/300545",
+            "3": "865280/1983597",
+            "4": "1600/25761",
+            "5": "80688/3305995",
+            "6": "200000/1983597"
+          },
+          "drift": "236805689/39671940",
+          "loss_second": "10321285748281/270562630800",
+          "conditional_variance": "247624053436616/98366426460225"
+        },
+        {
+          "active": 8,
+          "V": "9/4",
+          "D": "81/8",
+          "T": "729/4",
+          "kernel": {
+            "0": "1"
+          },
+          "drift": "9/4",
+          "loss_second": "81/16",
+          "conditional_variance": "0"
+        },
+        {
+          "active": 9,
+          "V": "1261/340",
+          "D": "1082089/57800",
+          "T": "204877361/491300",
+          "kernel": {
+            "0": "1189/8245",
+            "1": "63504/107185",
+            "8": "28224/107185"
+          },
+          "drift": "1082089/428740",
+          "loss_second": "77274889/11213200",
+          "conditional_variance": "5990665716/11488624225"
+        },
+        {
+          "active": 10,
+          "V": "169/61",
+          "D": "49022/3721",
+          "T": "60534844/226981",
+          "kernel": {
+            "0": "1309/10309",
+            "2": "8100/10309",
+            "8": "900/10309"
+          },
+          "drift": "24511/10309",
+          "loss_second": "7533443/1257698",
+          "conditional_variance": "71573625/212550962"
+        },
+        {
+          "active": 11,
+          "V": "41917/8515",
+          "D": "2355696392/72505225",
+          "T": "118395296050118/123476398175",
+          "kernel": {
+            "0": "646355/5491127",
+            "1": "20781684/356923255",
+            "2": "481545/5491127",
+            "3": "2321865/5491127",
+            "8": "7640325/71384651",
+            "9": "2926125/71384651",
+            "10": "59074596/356923255"
+          },
+          "drift": "1177848196/356923255",
+          "loss_second": "143771351417329/12156806065300",
+          "conditional_variance": "477158246078362029/509576839839180100"
+        },
+        {
+          "active": 12,
+          "V": "3185/452",
+          "D": "6531553/102152",
+          "T": "14724675665/5771588",
+          "kernel": {
+            "0": "189/1469",
+            "4": "2304/7345",
+            "8": "4096/7345"
+          },
+          "drift": "133297/29380",
+          "loss_second": "58773613/2655952",
+          "conditional_variance": "83333376/53949025"
+        },
+        {
+          "active": 13,
+          "V": "1926829/197780",
+          "D": "2225083426409/19558464200",
+          "T": "589411203002167409/96706826236900",
+          "kernel": {
+            "0": "5666020977/95272059905",
+            "1": "1633640400/19054411981",
+            "4": "33429760/657048689",
+            "5": "20923043904/95272059905",
+            "8": "945955584/8661096355",
+            "9": "7250432000/19054411981",
+            "12": "1801961280/19054411981"
+          },
+          "drift": "2225083426409/381088239620",
+          "loss_second": "2850858751660307893/75371632032043600",
+          "conditional_variance": "33882566445178979907876/9076765398541908609025"
+        },
+        {
+          "active": 14,
+          "V": "184756/21685",
+          "D": "44813402348/470239225",
+          "T": "9716286179894036/2039427518825",
+          "kernel": {
+            "0": "6031891/77046805",
+            "2": "18753525/200321693",
+            "4": "197568/5356195",
+            "6": "49612500/200321693",
+            "8": "1790460/18211063",
+            "10": "420086016/1001608465",
+            "12": "5171445/200321693"
+          },
+          "drift": "78345109/14008510",
+          "loss_second": "537605957106739/15796276046200",
+          "conditional_variance": "14059865435707791/5102197162922600"
+        },
+        {
+          "active": 15,
+          "V": "205575390/16030783",
+          "D": "55931971488103926/256986003593089",
+          "T": "69124715917439637449349630/4119686857638030058687",
+          "kernel": {
+            "0": "3167498339345/36617049635893",
+            "1": "1383233244120/36617049635893",
+            "2": "2294738495685/73234099271786",
+            "3": "3882448513125/73234099271786",
+            "4": "1317530032000/36617049635893",
+            "5": "201384297576/10769720481145",
+            "6": "1065083906250/36617049635893",
+            "7": "5653611290250/36617049635893",
+            "8": "200986389450/2153944096229",
+            "9": "104630006250/2153944096229",
+            "10": "10889692877448/183085248179465",
+            "11": "9095055424000/36617049635893",
+            "12": "2438982748125/73234099271786",
+            "13": "990147250125/73234099271786",
+            "14": "2073754982250/36617049635893"
+          },
+          "drift": "3107331749339107/366170496358930",
+          "loss_second": "371147888362658118313231/4695999814505837553752",
+          "conditional_variance": "1883109881828859127278720047627/268161664807490336774781489800"
+        }
+      ],
+      "path_audit": {
+        "delta": "3107331749339107/4695693441516900",
+        "magnetic_a": "26315445246975669018719732284455/19311021200901669791862559114898",
+        "stopping_rule_instances": 216,
+        "clock_samples": [
+          {
+            "horizon": 4,
+            "paths": 75,
+            "v": "2/3",
+            "M": "3/2",
+            "expected_clock_bracket": "7041613080509070222946371748467466610697107/163725308090710738036060456633423722964020000",
+            "expected_loss": "1"
+          }
+        ],
+        "crossing_negative_control": {
+          "horizon": 1,
+          "v": "1/4",
+          "M": "1",
+          "crossing_probability": "66170161420048/183085248179465",
+          "incorrect_clock_mean": "51403160859852210108155054284/214928049778701939043257614625"
+        }
+      },
+      "lifecycle_audit": {
+        "positive_source_count": 4,
+        "lifetime_samples": [
+          {
+            "horizon": 4,
+            "paths": 75,
+            "M": "3/2",
+            "expected_loss": "1",
+            "expected_clock": "1",
+            "expected_bracket": "20339780116338671121531773595119549455184260042458212453847036533719933398076967/413906561841626685586917385027077334820328021612601169781288299754384084868620000",
+            "expected_real_quadratic_variation": "34266879828363074410074545378836912407172326360553/58325672038870210424271471225136079085339968223600",
+            "expected_drift_quadratic_variation": "74278070107950838142885719064571632576383081556151606130647938606248946367603961/137968853947208895195639128342359111606776007204200389927096099918128028289540000"
+          }
+        ],
+        "direct_lifetime_sample": {
+          "horizon": 4,
+          "paths": 75,
+          "expected_loss": "1",
+          "expected_clock": "1",
+          "expected_bracket": "20339780116338671121531773595119549455184260042458212453847036533719933398076967/413906561841626685586917385027077334820328021612601169781288299754384084868620000",
+          "expected_real_quadratic_variation": "34266879828363074410074545378836912407172326360553/58325672038870210424271471225136079085339968223600",
+          "expected_drift_quadratic_variation": "74278070107950838142885719064571632576383081556151606130647938606248946367603961/137968853947208895195639128342359111606776007204200389927096099918128028289540000"
+        },
+        "direct_lifetime_events": [
+          {
+            "epsilon": "1/10",
+            "clock_error_tail": "66616015495737582949003/93647442444155980190453",
+            "actual_jump_tail": "1",
+            "predictable_drift_tail": "1",
+            "inverse_clock_tail": "1"
+          },
+          {
+            "epsilon": "1/3",
+            "clock_error_tail": "23530811887445886024955/158350113094726141133402",
+            "actual_jump_tail": "220853229649554105847501/221048166885307003639501",
+            "predictable_drift_tail": "1",
+            "inverse_clock_tail": "1"
+          },
+          {
+            "epsilon": "2/3",
+            "clock_error_tail": "352458816807116742132912768000/104642226253940547763634239900561",
+            "actual_jump_tail": "316041591950173402209/705547931328780732970",
+            "predictable_drift_tail": "0",
+            "inverse_clock_tail": "81651362111298/183085248179465"
+          },
+          {
+            "epsilon": "9/10",
+            "clock_error_tail": "0",
+            "actual_jump_tail": "11396201662615/73234099271786",
+            "predictable_drift_tail": "0",
+            "inverse_clock_tail": "11396201662615/73234099271786"
+          }
+        ],
+        "inverse_clock_terminal_below_one": true,
+        "inverse_clock_terminal_above_one": true
+      },
+      "odd_support_negative_control": null
+    }
+  ],
+  "heavy_source": [
+    {
+      "k": 2,
+      "horizon": 2,
+      "delta": "1/6",
+      "m_delta": "1/3",
+      "m_sqrt_delta_squared": "2/3",
+      "heavy_hit_probability": "19/33",
+      "heavy_hit_decimal": 0.575757576
+    },
+    {
+      "k": 3,
+      "horizon": 3,
+      "delta": "1/12",
+      "m_delta": "1/4",
+      "m_sqrt_delta_squared": "3/4",
+      "heavy_hit_probability": "281/476",
+      "heavy_hit_decimal": 0.590336134
+    },
+    {
+      "k": 5,
+      "horizon": 5,
+      "delta": "1/30",
+      "m_delta": "1/6",
+      "m_sqrt_delta_squared": "5/6",
+      "heavy_hit_probability": "71413751/118320006",
+      "heavy_hit_decimal": 0.603564464
+    },
+    {
+      "k": 8,
+      "horizon": 8,
+      "delta": "1/72",
+      "m_delta": "1/9",
+      "m_sqrt_delta_squared": "8/9",
+      "heavy_hit_probability": "1332711379643/2175362878995",
+      "heavy_hit_decimal": 0.612638651
+    },
+    {
+      "k": 16,
+      "horizon": 16,
+      "delta": "1/272",
+      "m_delta": "1/17",
+      "m_sqrt_delta_squared": "16/17",
+      "heavy_hit_probability": "11134634764797552277260954517646621/17913754920708729329235000092756205",
+      "heavy_hit_decimal": 0.621569002
+    },
+    {
+      "k": 32,
+      "horizon": 32,
+      "delta": "1/1056",
+      "m_delta": "1/33",
+      "m_sqrt_delta_squared": "32/33",
+      "heavy_hit_probability": "3846548286677605142318810412587689877642645655630652414486629793567714483499160436490103927577/6138590074555877128822713472187788817469168053576879562839768774102947714278901530757228961337",
+      "heavy_hit_decimal": 0.626617552
+    }
+  ]
+}

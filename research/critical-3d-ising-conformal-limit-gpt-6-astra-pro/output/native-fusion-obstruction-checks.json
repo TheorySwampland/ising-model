@@ -1,0 +1,1093 @@
+{
+  "arithmetic": "exact fractions.Fraction; all current multiplicities resummed",
+  "check": "native-fusion-obstruction",
+  "four_vertex_path": {
+    "A": "701/968",
+    "D": "1443/16",
+    "M4": "114",
+    "V": "33/4",
+    "V_squared_A": "6309/128",
+    "delta": "481/726",
+    "direct_current_Q": [
+      {
+        "independent_Q_hit_probability": "75/176",
+        "probability": "1/11",
+        "variance_loss": "1/3",
+        "vertices": [
+          0
+        ]
+      },
+      {
+        "independent_Q_hit_probability": "27/44",
+        "probability": "3/44",
+        "variance_loss": "17/33",
+        "vertices": [
+          1
+        ]
+      },
+      {
+        "independent_Q_hit_probability": "31/44",
+        "probability": "3/22",
+        "variance_loss": "7/11",
+        "vertices": [
+          0,
+          1
+        ]
+      },
+      {
+        "independent_Q_hit_probability": "27/44",
+        "probability": "3/44",
+        "variance_loss": "17/33",
+        "vertices": [
+          2
+        ]
+      },
+      {
+        "independent_Q_hit_probability": "37/44",
+        "probability": "0",
+        "variance_loss": "25/33",
+        "vertices": [
+          0,
+          2
+        ]
+      },
+      {
+        "independent_Q_hit_probability": "9/11",
+        "probability": "9/88",
+        "variance_loss": "25/33",
+        "vertices": [
+          1,
+          2
+        ]
+      },
+      {
+        "independent_Q_hit_probability": "10/11",
+        "probability": "19/176",
+        "variance_loss": "29/33",
+        "vertices": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "independent_Q_hit_probability": "75/176",
+        "probability": "1/11",
+        "variance_loss": "1/3",
+        "vertices": [
+          3
+        ]
+      },
+      {
+        "independent_Q_hit_probability": "67/88",
+        "probability": "0",
+        "variance_loss": "7/11",
+        "vertices": [
+          0,
+          3
+        ]
+      },
+      {
+        "independent_Q_hit_probability": "37/44",
+        "probability": "0",
+        "variance_loss": "25/33",
+        "vertices": [
+          1,
+          3
+        ]
+      },
+      {
+        "independent_Q_hit_probability": "41/44",
+        "probability": "0",
+        "variance_loss": "29/33",
+        "vertices": [
+          0,
+          1,
+          3
+        ]
+      },
+      {
+        "independent_Q_hit_probability": "31/44",
+        "probability": "3/22",
+        "variance_loss": "7/11",
+        "vertices": [
+          2,
+          3
+        ]
+      },
+      {
+        "independent_Q_hit_probability": "41/44",
+        "probability": "0",
+        "variance_loss": "29/33",
+        "vertices": [
+          0,
+          2,
+          3
+        ]
+      },
+      {
+        "independent_Q_hit_probability": "10/11",
+        "probability": "19/176",
+        "variance_loss": "29/33",
+        "vertices": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "independent_Q_hit_probability": "1",
+        "probability": "1/11",
+        "variance_loss": "1",
+        "vertices": [
+          0,
+          1,
+          2,
+          3
+        ]
+      }
+    ],
+    "full_union_cover_obstruction": {
+      "by_intersection_size": {
+        "1": {
+          "intrinsic": "280/9",
+          "ordered_count": 12,
+          "retained": "113/6"
+        },
+        "2": {
+          "intrinsic": "1225/54",
+          "ordered_count": 8,
+          "retained": "1417/96"
+        },
+        "3": {
+          "intrinsic": "76/9",
+          "ordered_count": 4,
+          "retained": "19/3"
+        },
+        "4": {
+          "intrinsic": "4/3",
+          "ordered_count": 1,
+          "retained": "4/3"
+        }
+      },
+      "intrinsic": "3433/54",
+      "intrinsic_margin_twice_B4_minus_I": "-73/54",
+      "ordered_count": 25,
+      "ordered_covers": [
+        {
+          "B2_S": "1",
+          "B2_T": "16/9",
+          "S": [
+            0
+          ],
+          "T": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "W_intersection": "1",
+          "ambient_ratio": "3/4",
+          "intermediate_ratio": "3/4",
+          "intersection": [
+            0
+          ],
+          "intrinsic_contribution": "16/9",
+          "retained_contribution": "4/3"
+        },
+        {
+          "B2_S": "1",
+          "B2_T": "16/9",
+          "S": [
+            1
+          ],
+          "T": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "W_intersection": "1",
+          "ambient_ratio": "9/16",
+          "intermediate_ratio": "9/16",
+          "intersection": [
+            1
+          ],
+          "intrinsic_contribution": "16/9",
+          "retained_contribution": "1"
+        },
+        {
+          "B2_S": "2",
+          "B2_T": "19/9",
+          "S": [
+            0,
+            1
+          ],
+          "T": [
+            1,
+            2,
+            3
+          ],
+          "W_intersection": "1",
+          "ambient_ratio": "9/16",
+          "intermediate_ratio": "9/16",
+          "intersection": [
+            1
+          ],
+          "intrinsic_contribution": "38/9",
+          "retained_contribution": "19/8"
+        },
+        {
+          "B2_S": "2",
+          "B2_T": "16/9",
+          "S": [
+            0,
+            1
+          ],
+          "T": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "W_intersection": "4/3",
+          "ambient_ratio": "9/16",
+          "intermediate_ratio": "9/16",
+          "intersection": [
+            0,
+            1
+          ],
+          "intrinsic_contribution": "8/3",
+          "retained_contribution": "2"
+        },
+        {
+          "B2_S": "1",
+          "B2_T": "16/9",
+          "S": [
+            2
+          ],
+          "T": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "W_intersection": "1",
+          "ambient_ratio": "9/16",
+          "intermediate_ratio": "9/16",
+          "intersection": [
+            2
+          ],
+          "intrinsic_contribution": "16/9",
+          "retained_contribution": "1"
+        },
+        {
+          "B2_S": "2",
+          "B2_T": "16/9",
+          "S": [
+            1,
+            2
+          ],
+          "T": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "W_intersection": "4/3",
+          "ambient_ratio": "27/64",
+          "intermediate_ratio": "27/64",
+          "intersection": [
+            1,
+            2
+          ],
+          "intrinsic_contribution": "8/3",
+          "retained_contribution": "3/2"
+        },
+        {
+          "B2_S": "19/9",
+          "B2_T": "2",
+          "S": [
+            0,
+            1,
+            2
+          ],
+          "T": [
+            2,
+            3
+          ],
+          "W_intersection": "1",
+          "ambient_ratio": "9/16",
+          "intermediate_ratio": "9/16",
+          "intersection": [
+            2
+          ],
+          "intrinsic_contribution": "38/9",
+          "retained_contribution": "19/8"
+        },
+        {
+          "B2_S": "19/9",
+          "B2_T": "19/9",
+          "S": [
+            0,
+            1,
+            2
+          ],
+          "T": [
+            1,
+            2,
+            3
+          ],
+          "W_intersection": "4/3",
+          "ambient_ratio": "27/64",
+          "intermediate_ratio": "27/64",
+          "intersection": [
+            1,
+            2
+          ],
+          "intrinsic_contribution": "361/108",
+          "retained_contribution": "361/192"
+        },
+        {
+          "B2_S": "19/9",
+          "B2_T": "16/9",
+          "S": [
+            0,
+            1,
+            2
+          ],
+          "T": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "W_intersection": "16/9",
+          "ambient_ratio": "27/64",
+          "intermediate_ratio": "27/64",
+          "intersection": [
+            0,
+            1,
+            2
+          ],
+          "intrinsic_contribution": "19/9",
+          "retained_contribution": "19/12"
+        },
+        {
+          "B2_S": "1",
+          "B2_T": "16/9",
+          "S": [
+            3
+          ],
+          "T": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "W_intersection": "1",
+          "ambient_ratio": "3/4",
+          "intermediate_ratio": "3/4",
+          "intersection": [
+            3
+          ],
+          "intrinsic_contribution": "16/9",
+          "retained_contribution": "4/3"
+        },
+        {
+          "B2_S": "2",
+          "B2_T": "19/9",
+          "S": [
+            2,
+            3
+          ],
+          "T": [
+            0,
+            1,
+            2
+          ],
+          "W_intersection": "1",
+          "ambient_ratio": "9/16",
+          "intermediate_ratio": "9/16",
+          "intersection": [
+            2
+          ],
+          "intrinsic_contribution": "38/9",
+          "retained_contribution": "19/8"
+        },
+        {
+          "B2_S": "2",
+          "B2_T": "16/9",
+          "S": [
+            2,
+            3
+          ],
+          "T": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "W_intersection": "4/3",
+          "ambient_ratio": "9/16",
+          "intermediate_ratio": "9/16",
+          "intersection": [
+            2,
+            3
+          ],
+          "intrinsic_contribution": "8/3",
+          "retained_contribution": "2"
+        },
+        {
+          "B2_S": "19/9",
+          "B2_T": "2",
+          "S": [
+            1,
+            2,
+            3
+          ],
+          "T": [
+            0,
+            1
+          ],
+          "W_intersection": "1",
+          "ambient_ratio": "9/16",
+          "intermediate_ratio": "9/16",
+          "intersection": [
+            1
+          ],
+          "intrinsic_contribution": "38/9",
+          "retained_contribution": "19/8"
+        },
+        {
+          "B2_S": "19/9",
+          "B2_T": "19/9",
+          "S": [
+            1,
+            2,
+            3
+          ],
+          "T": [
+            0,
+            1,
+            2
+          ],
+          "W_intersection": "4/3",
+          "ambient_ratio": "27/64",
+          "intermediate_ratio": "27/64",
+          "intersection": [
+            1,
+            2
+          ],
+          "intrinsic_contribution": "361/108",
+          "retained_contribution": "361/192"
+        },
+        {
+          "B2_S": "19/9",
+          "B2_T": "16/9",
+          "S": [
+            1,
+            2,
+            3
+          ],
+          "T": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "W_intersection": "16/9",
+          "ambient_ratio": "27/64",
+          "intermediate_ratio": "27/64",
+          "intersection": [
+            1,
+            2,
+            3
+          ],
+          "intrinsic_contribution": "19/9",
+          "retained_contribution": "19/12"
+        },
+        {
+          "B2_S": "16/9",
+          "B2_T": "1",
+          "S": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "T": [
+            0
+          ],
+          "W_intersection": "1",
+          "ambient_ratio": "3/4",
+          "intermediate_ratio": "3/4",
+          "intersection": [
+            0
+          ],
+          "intrinsic_contribution": "16/9",
+          "retained_contribution": "4/3"
+        },
+        {
+          "B2_S": "16/9",
+          "B2_T": "1",
+          "S": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "T": [
+            1
+          ],
+          "W_intersection": "1",
+          "ambient_ratio": "9/16",
+          "intermediate_ratio": "9/16",
+          "intersection": [
+            1
+          ],
+          "intrinsic_contribution": "16/9",
+          "retained_contribution": "1"
+        },
+        {
+          "B2_S": "16/9",
+          "B2_T": "2",
+          "S": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "T": [
+            0,
+            1
+          ],
+          "W_intersection": "4/3",
+          "ambient_ratio": "9/16",
+          "intermediate_ratio": "9/16",
+          "intersection": [
+            0,
+            1
+          ],
+          "intrinsic_contribution": "8/3",
+          "retained_contribution": "2"
+        },
+        {
+          "B2_S": "16/9",
+          "B2_T": "1",
+          "S": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "T": [
+            2
+          ],
+          "W_intersection": "1",
+          "ambient_ratio": "9/16",
+          "intermediate_ratio": "9/16",
+          "intersection": [
+            2
+          ],
+          "intrinsic_contribution": "16/9",
+          "retained_contribution": "1"
+        },
+        {
+          "B2_S": "16/9",
+          "B2_T": "2",
+          "S": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "T": [
+            1,
+            2
+          ],
+          "W_intersection": "4/3",
+          "ambient_ratio": "27/64",
+          "intermediate_ratio": "27/64",
+          "intersection": [
+            1,
+            2
+          ],
+          "intrinsic_contribution": "8/3",
+          "retained_contribution": "3/2"
+        },
+        {
+          "B2_S": "16/9",
+          "B2_T": "19/9",
+          "S": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "T": [
+            0,
+            1,
+            2
+          ],
+          "W_intersection": "16/9",
+          "ambient_ratio": "27/64",
+          "intermediate_ratio": "27/64",
+          "intersection": [
+            0,
+            1,
+            2
+          ],
+          "intrinsic_contribution": "19/9",
+          "retained_contribution": "19/12"
+        },
+        {
+          "B2_S": "16/9",
+          "B2_T": "1",
+          "S": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "T": [
+            3
+          ],
+          "W_intersection": "1",
+          "ambient_ratio": "3/4",
+          "intermediate_ratio": "3/4",
+          "intersection": [
+            3
+          ],
+          "intrinsic_contribution": "16/9",
+          "retained_contribution": "4/3"
+        },
+        {
+          "B2_S": "16/9",
+          "B2_T": "2",
+          "S": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "T": [
+            2,
+            3
+          ],
+          "W_intersection": "4/3",
+          "ambient_ratio": "9/16",
+          "intermediate_ratio": "9/16",
+          "intersection": [
+            2,
+            3
+          ],
+          "intrinsic_contribution": "8/3",
+          "retained_contribution": "2"
+        },
+        {
+          "B2_S": "16/9",
+          "B2_T": "19/9",
+          "S": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "T": [
+            1,
+            2,
+            3
+          ],
+          "W_intersection": "16/9",
+          "ambient_ratio": "27/64",
+          "intermediate_ratio": "27/64",
+          "intersection": [
+            1,
+            2,
+            3
+          ],
+          "intrinsic_contribution": "19/9",
+          "retained_contribution": "19/12"
+        },
+        {
+          "B2_S": "16/9",
+          "B2_T": "16/9",
+          "S": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "T": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "W_intersection": "64/27",
+          "ambient_ratio": "27/64",
+          "intermediate_ratio": "27/64",
+          "intersection": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "intrinsic_contribution": "4/3",
+          "retained_contribution": "4/3"
+        }
+      ],
+      "original_factor_two_trivial_because_delta_exceeds_half": true,
+      "retained": "3961/96",
+      "retained_local_interface_violated_for_this_union": false,
+      "retained_margin_twice_B4_minus_Lambda": "6037/288",
+      "stronger_intrinsic_bound_refuted": true,
+      "twice_B4": "560/9",
+      "union": [
+        0,
+        1,
+        2,
+        3
+      ]
+    },
+    "induced_activity_table": [
+      {
+        "B2": "0",
+        "B4": "0",
+        "W": "1",
+        "independent_spin_D": "0",
+        "independent_spin_V": "0",
+        "vertices": []
+      },
+      {
+        "B2": "1",
+        "B4": "1",
+        "W": "1",
+        "independent_spin_D": "2",
+        "independent_spin_V": "1",
+        "vertices": [
+          0
+        ]
+      },
+      {
+        "B2": "1",
+        "B4": "1",
+        "W": "1",
+        "independent_spin_D": "2",
+        "independent_spin_V": "1",
+        "vertices": [
+          1
+        ]
+      },
+      {
+        "B2": "2",
+        "B4": "8",
+        "W": "4/3",
+        "independent_spin_D": "15",
+        "independent_spin_V": "3",
+        "vertices": [
+          0,
+          1
+        ]
+      },
+      {
+        "B2": "1",
+        "B4": "1",
+        "W": "1",
+        "independent_spin_D": "2",
+        "independent_spin_V": "1",
+        "vertices": [
+          2
+        ]
+      },
+      {
+        "B2": "0",
+        "B4": "0",
+        "W": "1",
+        "independent_spin_D": "4",
+        "independent_spin_V": "2",
+        "vertices": [
+          0,
+          2
+        ]
+      },
+      {
+        "B2": "2",
+        "B4": "8",
+        "W": "4/3",
+        "independent_spin_D": "15",
+        "independent_spin_V": "3",
+        "vertices": [
+          1,
+          2
+        ]
+      },
+      {
+        "B2": "19/9",
+        "B4": "181/9",
+        "W": "16/9",
+        "independent_spin_D": "179/4",
+        "independent_spin_V": "11/2",
+        "vertices": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "B2": "1",
+        "B4": "1",
+        "W": "1",
+        "independent_spin_D": "2",
+        "independent_spin_V": "1",
+        "vertices": [
+          3
+        ]
+      },
+      {
+        "B2": "0",
+        "B4": "0",
+        "W": "1",
+        "independent_spin_D": "4",
+        "independent_spin_V": "2",
+        "vertices": [
+          0,
+          3
+        ]
+      },
+      {
+        "B2": "0",
+        "B4": "0",
+        "W": "1",
+        "independent_spin_D": "4",
+        "independent_spin_V": "2",
+        "vertices": [
+          1,
+          3
+        ]
+      },
+      {
+        "B2": "0",
+        "B4": "0",
+        "W": "4/3",
+        "independent_spin_D": "17",
+        "independent_spin_V": "4",
+        "vertices": [
+          0,
+          1,
+          3
+        ]
+      },
+      {
+        "B2": "2",
+        "B4": "8",
+        "W": "4/3",
+        "independent_spin_D": "15",
+        "independent_spin_V": "3",
+        "vertices": [
+          2,
+          3
+        ]
+      },
+      {
+        "B2": "0",
+        "B4": "0",
+        "W": "4/3",
+        "independent_spin_D": "17",
+        "independent_spin_V": "4",
+        "vertices": [
+          0,
+          2,
+          3
+        ]
+      },
+      {
+        "B2": "19/9",
+        "B4": "181/9",
+        "W": "16/9",
+        "independent_spin_D": "179/4",
+        "independent_spin_V": "11/2",
+        "vertices": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "B2": "16/9",
+        "B4": "280/9",
+        "W": "64/27",
+        "independent_spin_D": "1443/16",
+        "independent_spin_V": "33/4",
+        "vertices": [
+          0,
+          1,
+          2,
+          3
+        ]
+      }
+    ],
+    "model": {
+      "edges": [
+        {
+          "tanh_K": "1/2",
+          "u": 0,
+          "v": 1
+        },
+        {
+          "tanh_K": "1/2",
+          "u": 1,
+          "v": 2
+        },
+        {
+          "tanh_K": "1/2",
+          "u": 2,
+          "v": 3
+        }
+      ],
+      "joint_edge_state_assignments_on_full_graph": 125,
+      "name": "four_vertex_path_t_half_unit_source",
+      "source_weights": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ],
+      "spin_assignments_on_full_graph": 16,
+      "vertices": [
+        0,
+        1,
+        2,
+        3
+      ]
+    },
+    "original_factor_two_margin_D_minus_V_squared_A": "5235/128",
+    "original_factor_two_violated_in_this_fixture": false
+  },
+  "method": [
+    "Direct five-state current enumeration on every induced domain",
+    "Direct full-domain ordered marked-source computation of Q",
+    "Direct physical two-sourced-current meeting computation",
+    "Independent spin enumeration for W, V, G, M4, and D",
+    "Exact enumeration of all 25 nonzero ordered full-path covers"
+  ],
+  "one_edge": {
+    "A": "3617/3698",
+    "D": "3590",
+    "M4": "1957",
+    "V": "43",
+    "V_squared_A": "3617/2",
+    "conditional_obstruction": {
+      "first_component": [
+        0
+      ],
+      "h_minus_2_loss": "2/43",
+      "positive_first_component_probability": "3/172",
+      "stronger_pointwise_bound_refuted": true
+    },
+    "delta": "1795/1849",
+    "direct_current_Q": [
+      {
+        "independent_Q_hit_probability": "16/43",
+        "probability": "3/172",
+        "variance_loss": "7/43",
+        "vertices": [
+          0
+        ]
+      },
+      {
+        "independent_Q_hit_probability": "169/172",
+        "probability": "27/43",
+        "variance_loss": "42/43",
+        "vertices": [
+          1
+        ]
+      },
+      {
+        "independent_Q_hit_probability": "1",
+        "probability": "61/172",
+        "variance_loss": "1",
+        "vertices": [
+          0,
+          1
+        ]
+      }
+    ],
+    "induced_activity_table": [
+      {
+        "B2": "0",
+        "B4": "0",
+        "W": "1",
+        "independent_spin_D": "0",
+        "independent_spin_V": "0",
+        "vertices": []
+      },
+      {
+        "B2": "1",
+        "B4": "1",
+        "W": "1",
+        "independent_spin_D": "2",
+        "independent_spin_V": "1",
+        "vertices": [
+          0
+        ]
+      },
+      {
+        "B2": "36",
+        "B4": "1296",
+        "W": "1",
+        "independent_spin_D": "2592",
+        "independent_spin_V": "36",
+        "vertices": [
+          1
+        ]
+      },
+      {
+        "B2": "61/3",
+        "B4": "3289/3",
+        "W": "4/3",
+        "independent_spin_D": "3590",
+        "independent_spin_V": "43",
+        "vertices": [
+          0,
+          1
+        ]
+      }
+    ],
+    "model": {
+      "edges": [
+        {
+          "tanh_K": "1/2",
+          "u": 0,
+          "v": 1
+        }
+      ],
+      "joint_edge_state_assignments_on_full_graph": 5,
+      "name": "one_edge_t_half_source_1_6",
+      "source_weights": [
+        "1",
+        "6"
+      ],
+      "spin_assignments_on_full_graph": 4,
+      "vertices": [
+        0,
+        1
+      ]
+    },
+    "original_factor_two_margin_D_minus_V_squared_A": "3563/2",
+    "original_factor_two_violated_in_this_fixture": false
+  },
+  "schema_version": 1,
+  "scope": {
+    "floating_probe_rerun": false,
+    "general_A_le_2_delta": "open; no proof or counterexample supplied",
+    "general_retained_Lambda_le_2_B4": "open; no proof or counterexample supplied",
+    "no_critical_lattice_or_scaling_limit_conclusion": true,
+    "refuted_bounds": [
+      "Uniform conditional h(S) <= 2 loss(S)",
+      "Intrinsic cover sum I_U <= 2 B4(U)"
+    ]
+  },
+  "status": "passed"
+}
