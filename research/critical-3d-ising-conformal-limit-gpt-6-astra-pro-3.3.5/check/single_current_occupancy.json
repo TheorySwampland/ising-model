@@ -1,0 +1,388 @@
+{
+  "status": "passed",
+  "coupling": "K=log(2)",
+  "method": "exact aggregation of even-positive/odd/zero multiplicities",
+  "graphs": [
+    {
+      "name": "triangle",
+      "vertices": 3,
+      "edges": 3,
+      "aggregated_states": 27,
+      "source_pair": [
+        0,
+        1
+      ],
+      "G_ab": "15/19",
+      "h": [
+        "1/1",
+        "1/1",
+        "3/5"
+      ],
+      "edge_checks": [
+        {
+          "edge": [
+            0,
+            1
+          ],
+          "response": "68/125",
+          "source_edge_open": "7/10",
+          "endpoint_min": "1/1"
+        },
+        {
+          "edge": [
+            1,
+            2
+          ],
+          "response": "6/25",
+          "source_edge_open": "1/2",
+          "endpoint_min": "3/5"
+        },
+        {
+          "edge": [
+            2,
+            0
+          ],
+          "response": "6/25",
+          "source_edge_open": "1/2",
+          "endpoint_min": "3/5"
+        }
+      ],
+      "vertex_sets_checked": 1,
+      "vertex_set_equalities": 0,
+      "minimum_vertex_slack": "9/25"
+    },
+    {
+      "name": "square_with_diagonal",
+      "vertices": 4,
+      "edges": 5,
+      "aggregated_states": 243,
+      "source_pair": [
+        0,
+        2
+      ],
+      "G_ab": "273/305",
+      "h": [
+        "1/1",
+        "51/91",
+        "1/1",
+        "51/91"
+      ],
+      "edge_checks": [
+        {
+          "edge": [
+            0,
+            1
+          ],
+          "response": "204/1729",
+          "source_edge_open": "41/91",
+          "endpoint_min": "51/91"
+        },
+        {
+          "edge": [
+            1,
+            2
+          ],
+          "response": "204/1729",
+          "source_edge_open": "41/91",
+          "endpoint_min": "51/91"
+        },
+        {
+          "edge": [
+            2,
+            3
+          ],
+          "response": "204/1729",
+          "source_edge_open": "41/91",
+          "endpoint_min": "51/91"
+        },
+        {
+          "edge": [
+            3,
+            0
+          ],
+          "response": "204/1729",
+          "source_edge_open": "41/91",
+          "endpoint_min": "51/91"
+        },
+        {
+          "edge": [
+            0,
+            2
+          ],
+          "response": "9248/32123",
+          "source_edge_open": "107/182",
+          "endpoint_min": "1/1"
+        }
+      ],
+      "vertex_sets_checked": 3,
+      "vertex_set_equalities": 0,
+      "minimum_vertex_slack": "765/1729"
+    },
+    {
+      "name": "pendant_tree",
+      "vertices": 6,
+      "edges": 5,
+      "aggregated_states": 243,
+      "source_pair": [
+        0,
+        2
+      ],
+      "G_ab": "9/25",
+      "h": [
+        "1/1",
+        "1/1",
+        "1/1",
+        "1/5",
+        "1/25",
+        "1/125"
+      ],
+      "edge_checks": [
+        {
+          "edge": [
+            0,
+            1
+          ],
+          "response": "1/1",
+          "source_edge_open": "1/1",
+          "endpoint_min": "1/1"
+        },
+        {
+          "edge": [
+            1,
+            2
+          ],
+          "response": "1/1",
+          "source_edge_open": "1/1",
+          "endpoint_min": "1/1"
+        },
+        {
+          "edge": [
+            1,
+            3
+          ],
+          "response": "0/1",
+          "source_edge_open": "1/5",
+          "endpoint_min": "1/5"
+        },
+        {
+          "edge": [
+            3,
+            4
+          ],
+          "response": "0/1",
+          "source_edge_open": "1/25",
+          "endpoint_min": "1/25"
+        },
+        {
+          "edge": [
+            4,
+            5
+          ],
+          "response": "0/1",
+          "source_edge_open": "1/125",
+          "endpoint_min": "1/125"
+        }
+      ],
+      "vertex_sets_checked": 15,
+      "vertex_set_equalities": 8,
+      "minimum_vertex_slack": "0/1"
+    },
+    {
+      "name": "cube",
+      "vertices": 8,
+      "edges": 12,
+      "aggregated_states": 531441,
+      "source_pair": [
+        0,
+        7
+      ],
+      "G_ab": "139563/163285",
+      "h": [
+        "1/1",
+        "451613/646125",
+        "451613/646125",
+        "451613/646125",
+        "451613/646125",
+        "451613/646125",
+        "451613/646125",
+        "1/1"
+      ],
+      "edge_checks": [
+        {
+          "edge": [
+            0,
+            1
+          ],
+          "response": "2266016/14416341",
+          "source_edge_open": "2639/5169",
+          "endpoint_min": "451613/646125"
+        },
+        {
+          "edge": [
+            0,
+            2
+          ],
+          "response": "2266016/14416341",
+          "source_edge_open": "2639/5169",
+          "endpoint_min": "451613/646125"
+        },
+        {
+          "edge": [
+            0,
+            4
+          ],
+          "response": "2266016/14416341",
+          "source_edge_open": "2639/5169",
+          "endpoint_min": "451613/646125"
+        },
+        {
+          "edge": [
+            1,
+            3
+          ],
+          "response": "1220992/14416341",
+          "source_edge_open": "94097/215375",
+          "endpoint_min": "451613/646125"
+        },
+        {
+          "edge": [
+            1,
+            5
+          ],
+          "response": "1220992/14416341",
+          "source_edge_open": "94097/215375",
+          "endpoint_min": "451613/646125"
+        },
+        {
+          "edge": [
+            2,
+            3
+          ],
+          "response": "1220992/14416341",
+          "source_edge_open": "94097/215375",
+          "endpoint_min": "451613/646125"
+        },
+        {
+          "edge": [
+            2,
+            6
+          ],
+          "response": "1220992/14416341",
+          "source_edge_open": "94097/215375",
+          "endpoint_min": "451613/646125"
+        },
+        {
+          "edge": [
+            3,
+            7
+          ],
+          "response": "2266016/14416341",
+          "source_edge_open": "2639/5169",
+          "endpoint_min": "451613/646125"
+        },
+        {
+          "edge": [
+            4,
+            5
+          ],
+          "response": "1220992/14416341",
+          "source_edge_open": "94097/215375",
+          "endpoint_min": "451613/646125"
+        },
+        {
+          "edge": [
+            4,
+            6
+          ],
+          "response": "1220992/14416341",
+          "source_edge_open": "94097/215375",
+          "endpoint_min": "451613/646125"
+        },
+        {
+          "edge": [
+            5,
+            7
+          ],
+          "response": "2266016/14416341",
+          "source_edge_open": "2639/5169",
+          "endpoint_min": "451613/646125"
+        },
+        {
+          "edge": [
+            6,
+            7
+          ],
+          "response": "2266016/14416341",
+          "source_edge_open": "2639/5169",
+          "endpoint_min": "451613/646125"
+        }
+      ],
+      "vertex_sets_checked": 63,
+      "vertex_set_equalities": 18,
+      "minimum_vertex_slack": "0/1"
+    }
+  ],
+  "pendant_branch": [
+    {
+      "m": 1,
+      "h": "1/5",
+      "A": "9/25",
+      "h_over_A": "5/9"
+    },
+    {
+      "m": 2,
+      "h": "1/25",
+      "A": "81/625",
+      "h_over_A": "25/81"
+    },
+    {
+      "m": 3,
+      "h": "1/125",
+      "A": "729/15625",
+      "h_over_A": "125/729"
+    },
+    {
+      "m": 4,
+      "h": "1/625",
+      "A": "6561/390625",
+      "h_over_A": "625/6561"
+    },
+    {
+      "m": 5,
+      "h": "1/3125",
+      "A": "59049/9765625",
+      "h_over_A": "3125/59049"
+    },
+    {
+      "m": 6,
+      "h": "1/15625",
+      "A": "531441/244140625",
+      "h_over_A": "15625/531441"
+    },
+    {
+      "m": 7,
+      "h": "1/78125",
+      "A": "4782969/6103515625",
+      "h_over_A": "78125/4782969"
+    },
+    {
+      "m": 8,
+      "h": "1/390625",
+      "A": "43046721/152587890625",
+      "h_over_A": "390625/43046721"
+    },
+    {
+      "m": 9,
+      "h": "1/1953125",
+      "A": "387420489/3814697265625",
+      "h_over_A": "1953125/387420489"
+    },
+    {
+      "m": 10,
+      "h": "1/9765625",
+      "A": "3486784401/95367431640625",
+      "h_over_A": "9765625/3486784401"
+    }
+  ],
+  "limitations": "Finite checks support algebra; they do not prove a critical Z3 occupancy scale."
+}

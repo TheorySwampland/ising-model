@@ -165,6 +165,7 @@
 - Theorem 1.8 无需预设 η 存在即证明 d=3、4 的临界 bubble 发散。本单元将其与正探针紧性和 MMS 组合，得固定纯幂紧性必有 Δ≤3/4；这不是直接移用以 η 存在为前提的 Theorem 1.5。
 - Theorem 1.3 证明中的 (1.17) 为标量反射差分界；不能对它作有符号四点替换来证明应力 N。Remark 1.9 的 B_{16R}²≥c log R 允许 Δ=3/4 端点。
 - 已核到 HTML 与成功读取的 PDF 在后续式编号上有一位差异：HTML 证明末式 (1.41)、Remark (1.42)，PDF 对应 (1.40)、(1.41)。引用以定理/Remark 名称与公式内容共同定位。
+- 第五批将 (1.17) 的反射区域和最大坐标一步几何逐项匹配，同时另由 L20 的正二次型谱给常数 10 的独立证明。没有把脚注 4 的非轴向单独序列直接当作具有非负谱测度；[two-point-upgrade.md](../work/two-point-upgrade.md) 使用轴向与横移相关之和，避免该不充分推断。
 
 ## L20：精确 switching 与增强簇访问界
 
@@ -174,6 +175,8 @@
 - 本单元使用有限图着色切换独立证明全阶 Gaussian 支配，特别补足全部重复标签；增强簇的二阶矩计算严格区分真实事件与加无源电流后的事件。
 - 主文显示式 (6.44) 的 raw S_{2n−4} 剩余因子不能按字面对重复标签使用：十个同点 Ising 自旋给 944>630。该问题保留在 [Lee–Yang 审计](../work/lee-yang-certificate.md)，本单元不用它。L21、L23 中对应安全版本使用 Wick 剩余因子。
 - 四维 Gaussian 标度定理不能移用于三维最近邻模型；bubble 发散也不是该定理的反向非高斯判据。
+- 第五批另直接读取 §5.1 的 (5.2)–(5.4)、Proposition 5.3 的 (5.16)–(5.17) 及 Proposition 5.9 证明中的 (5.47)。横向向量 \(q=(\delta_0+\delta_b)/\sqrt2\) 给 \(w_k=G(ke_1)+G(ke_1+b)\) 的正谱，其质量 \(1+G(b)\le2\)。这足以独立推出本 unit 所需的差分估计；没有使用一般有符号交叉谱或依赖印刷比值式。
+- 真正单源簇删域稿的最后 q 下界，也可由 Lemma A.1 / (A.7) 的增强删域恒等式和 Ising 域单调性得到。本 unit 额外证明真正单簇相交事件本身也从下控制同一个删域量；归属和这两个事件的区别保存在 [独立复核](../work/review-single-current-occupancy.md)。
 
 ## L21：effective dimension 条件与真实/增强事件方向
 
@@ -213,3 +216,34 @@
 - [translation-restoration.md](../work/translation-restoration.md) 第 8 节用两副本的 (σ+τ)/2、(σ−τ)/2 展开直接补全所需有限零场 GKS 协方差非负性，并据此证明自由态的耗尽独立与格点平移不变。
 
 第四批检索/核验日期仍为 2026-10-07。其他 current 路线查阅的数值 bootstrap、作者综述及其未用范围，连同无法取得的扫描来源，逐项保存在 [current-intersection.md](../work/current-intersection.md) 的来源表；没有将其移作固定三维模型的已证非高斯下界。
+
+## L26：单 current 的奇偶分解与严格超临界一臂下界
+
+**Ulrik Thinggaard Hansen, Boris Kjær, Frederik Ravn Klausen**, *The Uniform Even Subgraph and Its Connection to Phase Transitions of Graphical Representations of the Ising Model*, Communications in Mathematical Physics **406**, 124 (2025)，2025-05-07。
+
+- [出版方正式全文](https://link.springer.com/article/10.1007/s00220-025-05297-3)；[arXiv:2306.05130](https://arxiv.org/abs/2306.05130)。已直接读取模型定义、Theorem 2.5、Theorem 1.5 与 Corollary 1.6。
+- Theorem 2.5 的无源 single current 支持为 odd subgraph 并上独立 Bernoulli \(1-\operatorname{sech}\beta\)。本 unit 的 [有源版本](../work/single-current-occupancy.md) 从 multiplicity 的奇偶级数直接推导，明确保留原耦合。
+- Corollary 1.6 的 \(c/k\) 一臂下界要求 \(\beta>\beta_c\)，且用于无源单 current。没有将其用于三维临界有源占据条件 H。论文所综述的经典分解不主张首创。
+
+## L27：2026 年超临界 current 唯一性与混合
+
+**Ulrik Thinggaard Hansen, Frederik Ravn Klausen**, *The Supercritical Loop O(1) and Random Current Models: Uniqueness and Mixing*, [arXiv:2603.28520v2](https://arxiv.org/html/2603.28520v2)，2026-08-17。
+
+- 直接核验 Theorems 1.1–1.2、4.1–4.2：loop O(1) 要求 \(x>x_c\)，single current 要求 \(\beta>\beta_c\)。§4 处理固定有限 bulk sources，严格超临界前提保留。
+- Gibbs 唯一性及指数 ratio weak mixing 依赖其超临界 FK 输入。该版本没有提供 \(\beta=\beta_c\) 下真实 source cluster 的宏观占据或四点交叉正下界。
+
+## L28：双 current 的拓扑端数不替代临界单簇估计
+
+**Ulrik Thinggaard Hansen, Frederik Ravn Klausen**, *The End of the Double Random Current*, [arXiv:2607.07616v1](https://arxiv.org/abs/2607.07616v1)，2026-07-08。
+
+- 本轮仅直接核验原始摘要及版本：对象为传递、amenable、one-ended 图上双 current 的 one-endedness。摘要明确说明相关 Ising/FK Gibbs 结论已有 Raoufi 的证明，本论文不新证这些分类。
+- 不把拓扑端数结论视为临界三维单源占据指数或非高斯四点幅度估计；本 unit 的有限删域定理不依赖此文。
+
+## L29：current 单调性的适用边界
+
+**Frederik Ravn Klausen**, *On monotonicity and couplings of random currents and the loop-O(1)-model*, ALEA **19** (2022), 151–161，[arXiv:2006.15897v2](https://arxiv.org/abs/2006.15897v2)，v2 2021-06-04。
+
+- 本轮核验作者元数据、摘要及其单调性反例的研究范围，仅用来提示不能默认 current FKG 或任意源／域随机单调性。该文不是本 unit 新不等式的证明前提。
+- 真正源簇外部无源分解、\(\log Z_\varnothing\) 的 GKS 超模步骤，以及固定耦合的树枝比较反例均有本 unit 完整独立证明；后两项另作独立复核。
+
+第五批检索/核验日期：2026-10-07。新旧来源均按实际维数、温区、源集合和边界条件使用，未把文献中的目标陈述当成已成立的三维临界估计。
