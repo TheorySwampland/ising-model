@@ -1,6 +1,78 @@
 # 当前状态
 
-更新：2026-10-07，边界 gluing 与平面接触批次。**原始联合问题尚未解决。** 完整题面见 [input/problem.md](../input/problem.md)。本次从实际远端 main 接续，完成[七个 unit 的只读核查](../input/resume-2026-10-07.md)。已发布的定量批允许 k_N = o(log N) 及任意 δ < 1/90 的完整局部 IIC 窗；解析批把 θ 接到同一实际非白噪声场切线，并保留全尺度白噪声边界。本批给出原模型的精确强边界误差、微观正截断限制及平方根平面接触定理。其他 unit 保持只读，全部来源按实际证明和固定提交记录。
+更新：2026-10-07，Gaussian 源对数比较批次。**原始联合问题尚未解决。** 完整题面见 [input/problem.md](../input/problem.md)。本次从实际远端 main 接续，完成[七个 unit 的只读核查](../input/resume-2026-10-07.md)。已发布的定量批允许 k_N = o(log N) 及任意 δ < 1/90 的完整局部 IIC 窗；解析批把 θ 接到同一实际非白噪声场切线；边界批给出准确强回归误差及平方根平面接触。本批进一步在原 Gaussian 源规范上证明耗散上界和对数尺度可比性。其他 unit 保持只读，全部来源按实际证明和固定提交记录。
+
+## 当前源比较：精确格点耗散的同规范上界
+
+[完整正文](../work/gaussian-source-logarithmic-comparison.md)在 [091f624d](https://github.com/ACACIA0047/ising-model/commit/091f624db172fa13f313a83af0057b9e04fabb20) 的 RD／GS／H 精确身份之上证明新比较；[主会话独立复核](../work/review-gaussian-source-logarithmic-comparison.md)重建了全部新增推导及条件后果。[提交前刷新](../input/concurrent-refresh-9f008996.md)确认所用文件在新的并行 main 上未改变。
+
+对 \(w_N(x)=e^{-|x|^2/(2N^2)}\)、\(V_N=\langle w_N,Gw_N\rangle\)、\(f_N=V_N^{-1/2}w_N\)、\(X_N=M_{f_N}\)，定义
+
+\[
+B_N=-\kappa_4(X_N)>0,\quad
+H_N(z)=z^2/2-\log Ee^{zX_N},\quad
+D_N(z)=z^2-z\partial_z\log Ee^{zX_N}.
+\]
+
+保留实际整数平移 \(\delta_i=\tau_{e_i}-I\)，原耗散为
+
+\[
+\mathscr D(h)=\sum_i\int_0^1
+\{\operatorname{Var}_0M_{\delta_i h}
+-\operatorname{Var}_{(1-t)h+t\tau_{e_i}h}M_{\delta_i h}\}\,dt,\qquad h\ge0.
+\]
+
+正场中的方差取其真实均值。所用同伴格点身份和本批结论分别为
+
+\[
+\partial_{\log N}H_N(z)=\lambda_ND_N(z)
+-N^2\mathscr D(|z|f_N)+\epsilon_N(z),\qquad
+|\epsilon_N(z)|\le CN^{-2}|z|^4B_N,
+\tag{LC1}
+\]
+\[
+0\le N^2\mathscr D(|z|f_N)\le C|z|^4B_N,\qquad
+0\le\lambda_N=N^2\sum_i\operatorname{Var}_0M_{\delta_i f_N}\le C,
+\tag{LC2}
+\]
+\[
+|\partial_{\log N}H_N(z)|\le C|z|^4B_N,\qquad
+|\partial_{\log N}B_N|\le CB_N.
+\tag{LC3}
+\]
+
+这些常数独立于全部实数 \(N\ge1\)；没有改换 Gaussian 源宽度下的规范。具体而言，原归一化包络 \(u_N=CV_N^{-1/2}w_{\sqrt2N}\) 同时支配正插值源和 \(|N\delta_if_N|\)，而精确格点 Gaussian 卷积给 \(u_N\le C'p_N*f_N\)。DSS 的零场二阶导数使正源 quartic 在正锥凸，从而其四次方根对平移概率卷积收缩。独立两 pin Schur 补又给所需 Loewner 比较；它适用于任意有符号测试，不要求差分方向与源正交。
+
+Lee–Yang 双边比较
+
+\[
+\frac{B_Nz^4}{24(1+z^2\sqrt{B_N/12})}
+\le H_N(z)\le\frac{B_Nz^4}{24}
+\]
+
+遂给
+
+\[
+(M/N)^{-C}\le B_M/B_N\le(M/N)^C,\qquad M\ge N\ge1,
+\]
+\[
+|\partial_{\log N}\log H_N(z)|\le C(1+z^2)\quad(z\ne0).
+\tag{LC4}
+\]
+
+该结论允许缺陷衰减、允许远端大对数区间仍有变化，未证明正的 Binder 极限或单源 Cauchy。固定 \(z\ne0\) 时令
+\[
+J_N(z)=\lambda_ND_N(z)/H_N(z)
+-N^2\mathscr D(|z|f_N)/H_N(z).
+\]
+正的 Binder liminf 等价于 \(\int_{N_0}^R J_N(z)\,dN/N\) 对全部晚端点 R 有统一下界；一个更强的充分条件是负部可积。两者均未证，LC2 的逐项大小不能代替该有符号累计。
+
+正文另核对实际 surviving-pair 孔洞响应 \(\Gamma_N^{\rm hole}\) 的历史后果：\(0\le B_N/2-\Gamma_N^{\rm hole}\le C\gamma_N\)。LC3 与已有相对可积输入可推出 \(\gamma_N/B_N\to0\)，但更强的
+\[
+0\le1-\Gamma_N^{\rm hole}/(B_N/2)
+=o(N^{-1/4}\log(2+N))
+\]
+已直接属于 peer 的 AP36 加 H33。这里不增加新的 Binder 下界，不将单源结果升级为全部 Schwartz 场或固定纯幂振幅。
 
 ## 当前边界推进：保留完整真空因子的强逼近
 
