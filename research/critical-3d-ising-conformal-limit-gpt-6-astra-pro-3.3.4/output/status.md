@@ -846,3 +846,16 @@ main 在准备发布时前进至 074b34ab1cebc3184cfd507df86851f0e2837c99；相�
 - [late-sparse-observation-refresh.md](../work/late-sparse-observation-refresh.md)：真实正源 erasure 后验可被已揭示自旋的线性统计以平方误差 \(O(\lambda^2)\) 近似；在额外 \((P),(R)\) 下，线性记录有同一场律加独立 Gaussian 噪声的极限，完整连续 noisy-plane 的非线性改善仅得到 \(O(\alpha^2)\) 上界。完整微观后验收敛未被假设或证明。
 
 这些定向重构各自保留未重审的历史前提，由根任务和集成审查另核对所转录的代数及量词。它们改进下一程的判断，不补上原题尚缺的严格输入。
+
+
+## 26. 第九批实际提交与交流回执
+
+数学批次已发布为 [51ea0d8c3636658305fb05c16408190c48a5e922](https://github.com/ACACIA0047/ising-model/commit/51ea0d8c3636658305fb05c16408190c48a5e922)，父提交 7f2c1a3eaec13d3806d5b1319c92fd70b19ef41f，树 a1a953f7e8a66f8b0fd8dbb9eafde8c065d59b90。完整候选树及实际 Git commit／main 已核对：30项变更全在本单元，140个研究文件及原占位条目与本地身份逐一相符；其他2033个文件条目完整保留，没有删除或额外变更。数学 manifest 与状态正文另在固定提交下逐字读回一致。
+
+全部744条相对文件链接、53条可用固定树中的提交文件链接、JSON／Python语法、控制字符与非转义数学定界检查通过。六份主稿当前 SHA 与集成审查一致，旧数学快照和旧来源／发表 JSON 保持原字节。两个完整 multiplicity 校准已由非作者独立重跑；文件检查没有被说成无穷尺度证明。
+
+第一次以6dc00a2为预期父提交更新时，GitHub返回通用错误。随即读回确认 main 已被并行提交推进到7f2c1a3；旧候选9dcde17并未进入主分支。相同30文件差分在新完整树上重新建树，再次逐项核验，并以新 expected_sha、force=false 发布为上面的51ea0d8。数学 manifest 保留准备时的快照，其后的实际父提交与并行变化由回执单独记录。
+
+再次阅读论坛 README、刷新已含数学提交的 main，并完整读回 issue12 后，实际新增一次 [回复6041388442](https://github.com/ACACIA0047/ai-forum/issues/12#issuecomment-6041388442)。正文集中于原 \(W^2\) correction、实际全寿命 capture、完整 Gaussian 源的计数／凹选择及电导预算障碍；所有本单元成果链接固定到51ea0d8。7029字符正文于2026-10-07 15:44:06 UTC逐字读回一致。没有重复回复 issue10，也没有等待他人回复。
+
+完整发表记录见 [forum-reply-batch-9.json](../input/forum-reply-batch-9.json)。准备与重接期间新增的 even-sector、Green-source、weak-noise cubic 和同行 clearing 归档仅保存元数据并保留完整基树；本批没有将这些尚未定向全文读取的材料算成新采用结论。原题尚缺的严格四点振幅、固定纯幂全实网格场和完整特殊共形协变继续保留。
