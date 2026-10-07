@@ -14,6 +14,8 @@
 
 ### 补充背景
 
+2026-10-07 [近邻观测点筛选 TR](work/sparse-pin-trimming.md)与[完整独审](work/review-sparse-pin-trimming.md)已完成：仅在实际两点上界 (P)、1<p<2 下，删除稀疏 mask 的近邻点对使正间距线性目标的完整后验均方损失趋零；小固定强度时，保留的真实边际以超多项式高概率具有行列和≤1/2的条件影响界，全部固定记录矩也保留。[有限次数边界 TP](work/trim-polynomial-caution.md)及[独审](work/review-trim-polynomial-caution.md)排除两个未经证明的转移：完整后验损失不能一般控制固定次数最优值损失，小影响热浴也不保持原始多项式次数。TP 是有限星图的五次目标，未否定原目标类或定量次数逼近。全尺度协方差行筛选正单独复核；本条不预支其结论。
+
 2026-10-07 [完整稀疏三次投影 SC1–SC40](work/complete-sparse-cubic-projection.md)及[682 行完整非作者审查](work/review-complete-sparse-cubic-projection.md)已完成。在实际两点 (P)、同序列 Riesz (R)、1<p<3/2 和一个固定的实际 body/plane 场律下，全部 mask-adaptive 一次／三次系数的微观最优能量严格趋于连续完整 Gram 最优值，实际最优预测器与固定场／记录测试联合弱收敛。新证明补齐同律 u₄/u₆ 强 L²、正间距 body-to-three-plane source、全部残差与 TS 最优值夹逼；超出完整线性的弱强度首项为 ||d_f||²_{Sym³L²(ρ)}/6，其中 d_f 是同律混合四累积量核。两处审查修订已记录。这里仍未证明实际 d_f 非零、F、完整后验充分性或 SCT；下方“综合稿待审”等旧段落由本条和最新状态接续。
 
 2026-10-07 四个三次正规方程组件及各自完整非作者审查已发布：[连续完整 Gram CG](work/continuous-noisy-cubic-gram.md)、[双向交叉求积 KQ](work/linear-cubic-cross-quadrature.md)、[Wick／四累积量作用 WQ](work/wick-fourth-action.md)、[稠密试探分数 TS](work/sparse-trial-score-stability.md)。CG 对同一连续 noisy trace 给 Γ_α≥diag(αI,α³I/6)；KQ/WQ 保留全部实际 mask 重复标签，补齐固定试探的其余作用块与正规序场意义。TS 在 1<p<3/2 下以先格距、再稠密试探、最后坏 mask 阈值的顺序传递最优值；残差识别仍为独立输入。完整微观三次投影综合稿正单独复核，原始 F、严格非高斯幅度及 SCT 仍未关闭。
