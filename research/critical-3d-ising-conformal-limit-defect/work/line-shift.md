@@ -383,7 +383,7 @@ Equivalently, by the nonnegative geometric series and Tonelli,
 \tag{26}
 \]
 
-The susceptibility is therefore finite for almost every interpolating coupling. Equations (25)–(26) do not establish finiteness at \(t=0\) or \(t=1\), and do not concern the vector measure \(\rho\) from the displacement candidate.
+The susceptibility is therefore finite for almost every interpolating coupling. Equations (25)–(26) alone do not establish finiteness at \(t=0\) or \(t=1\). The later [physical-slice theorem](physical-slice-response.md) proves it at both endpoints using allocation positivity and the spatial-folding vector bound, and compares their nonnegative longitudinal moments. This additional argument does not justify endpoint pressure differentiation or a bound uniform in the interpolation parameter.
 
 Here is the full finite-width derivation and limit. Write
 

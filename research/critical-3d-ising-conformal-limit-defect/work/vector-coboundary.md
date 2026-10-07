@@ -286,6 +286,8 @@ A reflection-even correction changes the question rather than removing this issu
 
 This domain obstruction concerns that particular derivation, not the existence of the vector susceptibility. The separate folding estimate controls the latter directly at the original critical state without constructing a surrounding family satisfying the dominated-coupling hypothesis.
 
+The later [physical-slice theorem](physical-slice-response.md) gives another exact interface: the native vector covariance and the endpoint one-bond energy covariance are comparable within a factor two after the fixed normalization. Their second inverse-gap finiteness is consequently equivalent. The energy source admits the one-sided weakened-coupling path within \(|\kappa|\le\beta_c\), although neither endpoint parameter regularity nor a finite fidelity bound has yet been proved. The logarithmic finite-segment Fisher upper estimate in that note concerns the actual physical slice and is obtained without assuming that its infinite-width process is Markov.
+
 ## What the current vector rate implies
 
 In the cyclic spectral space of the actual centered vector, \(P\) is multiplication by \(\lambda\) and its source is the constant function \(1\). An \(L^2\) preimage under \((I-P)^\gamma\) exists exactly when

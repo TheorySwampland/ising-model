@@ -173,6 +173,8 @@ The inequality is one of positive measures on every Borel set, not just a pointw
 
 This states a precise straight-energy-to-vector implication. The integrated softened-seam theorem controls \(\int_0^1\chi_X(t)\,dt\), however, and does not bound its value at \(t=0\). Furthermore the full square symmetry used in (13) is broken along that one-bond softening path. Equation (14) alone does not turn the integrated estimate into an endpoint spectral estimate.
 
+The subsequent [physical-slice argument](physical-slice-response.md) supplies the complementary pointwise bound using allocation positivity. Together with the positive-measure implication here, it gives \(C_V(n)/v^2\le C_X(n)\le2C_V(n)/v^2\) at the geometric endpoint. Thus energy susceptibility is finite and the second inverse-gap finiteness question is equivalent for the two channels. The upper pointwise comparison is not promoted to a reverse spectral-measure domination, and it does not hold along the whole softened path by this symmetry argument.
+
 One finite-separation consequence is immediate and valid without that missing step. Since \(H_2=\mu_\eta(Q(0)Q(1))\le1\), (13) gives
 
 \[

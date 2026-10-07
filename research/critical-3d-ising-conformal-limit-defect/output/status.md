@@ -173,7 +173,11 @@ The stronger [finite-energy obstruction](../work/local-noise-obstruction.md) cov
 
 For \(\Delta>1/2\), and in particular displacement dimension \(2\), this proves non-tightness under any deterministic centering. The proof conditions on finitely many separated slice regions and extracts independent fair coins; it requires no CLT or global Markov property. A separate [filter theorem](../work/longitudinal-filter-obstruction.md) covers fixed finite longitudinal linear filters, including mixing both vector components. If their first nonzero coefficient moment has order \(m\), displacement-normalized smears are non-tight for \(m\le1\) and vanish in every finite \(L^p\) for \(m\ge2\).
 
-These results constrain ordinary random-field constructions. They do not exclude contact-renormalized Schwinger functionals, more general multiple-slice operators, mesh-dependent renormalization or support, or a properly defined shape Ward limit. The original bulk field is smeared in three dimensions with exponent below its independent local-noise threshold, so these obstructions do not negate that target.
+The subsequent [finite-word theorem](../work/local-coboundary-obstruction.md) closes the exception for arbitrary fixed multiple-slice local observables. It classifies a local function by exact longitudinal differences \(\delta H=H\circ T-H\). If \(F\) is not a difference up to a constant, or is one difference of such a function, its displacement-normalized smears are non-tight under any deterministic centering. If \(F-\mu F=\delta^2H\), their variance is \(O(a\log(2/a))\) and they tend to zero in every finite \(L^p\). The finite-state word graph proves that these cases exhaust all fixed local functions, including arbitrary nonlinear and transverse mixing.
+
+More generally, if the intrinsic difference order is \(m\), a nondegenerate pure-power line-field limit is possible only at \(\Delta=m+1/2\). Above that value there is anti-concentration; below it the fixed-test variance tends to zero. No existence or Gaussianity claim is made at the half-integer endpoint.
+
+These results constrain ordinary random-field constructions. They leave contact-renormalized Schwinger functionals, mesh-dependent observables or support, nonlocal dressing, and a properly specified shape Ward limit open. The original bulk field is smeared in three dimensions with exponent below its independent local-noise threshold, so these obstructions do not negate that target.
 
 ### Shifted segment
 
@@ -191,7 +195,7 @@ The probability spectral measure for \(H_N\) has support reaching 1; it is disti
 
 The [endpoint bridge](../work/segment-vector-bridge.md) gives the additional exact kernel \(G_N=H_N-2H_{N+1}+H_{N+2}\), with an explicit line-changing insertion and \(\sum_{N\ge0}(N+1)G_N=1-\nu_{\rm shift}(\{1\})\le1\). Its finite second inverse-gap moment comes from a translated ground-state factor. That factor cannot simply be dropped to identify \(G_N\) with the original vector. The [transfer calculation](../work/vector-coboundary.md) quantifies a nonvanishing finite-step correction and identifies the unresolved vector endpoint with an \(L^2\) Poisson or ground-state fidelity bound. A pathwise longitudinal coboundary is separately ruled out by the positive linear growth of the vector's partial-sum variance.
 
-The same note treats the softened real-coupling path between the original and translated seams. Its line pressure exists, is continuously differentiable and convex, has zero endpoint values and strictly negative interior values. The bond susceptibility integrated over the interpolation parameter is finite. The proof does not establish susceptibility finiteness at either original endpoint, and the nonzero intermediate line cost prevents interpreting this path as cost-free geometric translation.
+The same note treats the softened real-coupling path between the original and translated seams. Its line pressure exists, is continuously differentiable and convex, has zero endpoint values and strictly negative interior values. The bond susceptibility integrated over the interpolation parameter is finite. Its endpoint susceptibility is now settled separately below; the nonzero intermediate line cost still prevents interpreting this path as cost-free geometric translation.
 
 The [boundary-step theorem](../work/boundary-step-response.md) now sums the allocation response over a complete plane of probe positions. If \(\alpha=2\mathbf1_A-1\), \(u\) softens the one-row step, and \(g_r=G_c(2r+1,0,0)\), then
 
@@ -202,6 +206,25 @@ The [boundary-step theorem](../work/boundary-step-response.md) now sums the allo
 \]
 
 The profile's total transverse variation is exactly \(2g_r\). A monotone coupling of the original and one-step-translated allocations has optimal expected disagreement cost \(\sum_{r\le R}g_r=O(\log R)\) per longitudinal slice through depth \(R\). Bounded local odds turn this into symmetrized relative entropy at most \(24\beta_c\sum_{r\le R}g_r\) and affinity at least \(\exp[-6\beta_c\sum_{r\le R}g_r]\), a polynomial lower bound uniform across the entire remaining transverse direction. These statements concern allocation variables. Coarse-graining gives no lower bound on the full-spin or translated Perron overlap, and the integrated susceptibility does not settle the vector's original spectral endpoint.
+
+The [physical-slice response theorem](../work/physical-slice-response.md) retains the missing orientation information and proves a separate full-spin estimate. At either geometric endpoint, the centered covariance \(A(n)\) of one plaquette bond energy satisfies
+
+\[
+\frac{C_V(n)}{v^2}\le A(n)\le\frac{2C_V(n)}{v^2}
+\le\frac{4K_{\rm IR}^2}{n^2},\qquad n\ge1.
+\]
+
+Thus its susceptibility is finite, and its second inverse-gap finiteness is equivalent to that of the vector. This is a comparison of moments and nonnegative weighted sums; no reverse ordering of the spectral measures is inferred. The one-rung softening path stays within the dominated-coupling range, but no twice-differentiable infinite-line pressure or endpoint fidelity bound follows automatically.
+
+For the finite segment source \(\mathcal B_N=2\beta_c\sum_{k=-N}^N\alpha_{q_k}\), the Fisher information of the **complete physical spin slice** at zero tilt obeys
+
+\[
+\mathcal I_N\le4\beta_c^2
+\left[1+\frac{8\pi^2}{3}K_{\rm IR}^2
++16K_{\rm IR}^2\log(2N)\right].
+\]
+
+The proof uses positive transfer on finite symmetric strips, then passes through finite observed spin sets before exhausting the physical plane. It requires no unproved infinite-slice Markov property. This controls the quadratic entropy and affinity response; the finite-amplitude remainder depends on \(N\). An exact entropy decomposition retains a nonnegative conditional-orientation residual, shown nonzero in a literal cube. No uniform finite-amplitude full-spin or Perron overlap is proved.
 
 ### Smooth bulk response
 
@@ -214,7 +237,16 @@ The [deletion-response bridge](../work/smooth-bulk-response.md) now gives a lowe
 
 where \((1-\tanh\beta_c)/2\le\gamma_e\le1/2\). This adapts a primary-source random-current deletion argument with its normalization retained; no fused microscopic legs replace the cumulant on the left.
 
-A diluted finite bond window gives \(-\kappa_4\ge2pA_{\mathcal E}-2p^2B_{\mathcal E}\), with \(A\) a weighted sum of actual normalized flip responses and \(B\) an explicit nonnegative propagator error. At the target normalization \(a^{3-\Delta}\), the single-bond witness is uniformly \(O(a^{4-4\Delta})\), so it vanishes for every requested \(\Delta<1\). For a bounded macroscopic planar window, \(B\le Ca^{2-4\Delta}\log(2/a)\). A lower bound on the collective response strong enough to survive its error is still missing. The comparison is genuine four-smooth-leg control, but does not establish a nonzero limiting cumulant.
+A diluted finite bond window gives \(-\kappa_4\ge2pA_{\mathcal E}-2p^2B_{\mathcal E}\), with \(A\) a weighted sum of actual normalized flip responses and \(B\) an explicit nonnegative propagator error. At the target normalization \(a^{3-\Delta}\), the single-bond witness is uniformly \(O(a^{4-4\Delta})\), so it vanishes for every requested \(\Delta<1\). For a bounded macroscopic planar window, \(B\le Ca^{2-4\Delta}\log(2/a)\).
+
+The [source-window theorem](../work/collective-response-transfer.md) now gives an unconditional collective lower estimate. A local FK star calculation proves
+
+\[
+\sum_{e\ni x}\partial_{K_e}G(x,y)
+\ge\frac{12}{\sinh(12\beta_c)}G(x,y),\qquad x\ne y.
+\]
+
+Consequently a window incident to one complete smooth source has \(A\ge ca^{6-4\Delta}\), and some mesh-dependent planar subwindow has \(A\ge ca^{7-4\Delta}\). The corresponding explicit dilution lower bounds still vanish. A credited and independently reconstructed source-star inequality gives the stronger bulk lower bound \(-\kappa_4\ge ca^{6-4\Delta}\) for four disjoint nonnegative smooth tests. Its right side also vanishes for the requested exponent range. These are lower bounds, not upper bounds on the true cumulant or its optimized witness.
 
 The complementary [allocation bridge](../work/smooth-bulk-allocation.md) folds the ordinary, undefected bulk across a reflection plane. For four nonnegative left-half smears \(A_i\), their reflected copies \(B_i\), and \(S_i=(A_i+B_i)/2\), \(D_i=(A_i-B_i)/2\), let \(\mathfrak D_{ij|kl}=-\kappa(S_i,S_j,D_k,D_l)\). Allocation FKG makes each deficit nonnegative. Retaining all six partitions and all reflected connected terms gives
 
@@ -225,6 +257,8 @@ The complementary [allocation bridge](../work/smooth-bulk-allocation.md) folds t
 \]
 
 Here \(b_{\beta_c}>0\) is explicit, and \(\mathcal I\) is a sum of conditional products of two-source FK connector probabilities in complementary induced color domains. Its four external coordinates are independently smeared; the neighboring connectors are auxiliary vertices. A finite reveal argument and pivot insertion prove the estimate without assuming a fourth-cumulant lower bound. Finite-energy paths make the certificate positive but only exponentially small at macroscopic separation. A critical-scale lower estimate remains open. No comparison between the twisted allocation deficit and the ordinary-bulk deficit is assumed.
+
+For the full allocation block certificate, a [growing-block theorem](../work/allocation-collective-lower.md) retains the even conditional correction and proves \(-\kappa_4(M)\ge\sum_{z\in B}\langle M\sigma_z\rangle^4\) under explicit pivot-correlation budgets. The infrared bound permits order \(a^{-1}\) pivots in a fixed physical cube, giving \(-\kappa_4(M_a)\ge ca^{7-4\Delta}\) for a repeated smooth profile. This is a collective gain within that certificate, weaker than the preceding source-star bound; it neither lower-bounds the discarded two-neighbor subcertificate nor supplies a nonzero continuum amplitude.
 
 ## Excluded shortcut
 
@@ -261,10 +295,13 @@ The finite deformation formula in the bridge note does recover a true lattice \(
 | Scalar contact law, all mixed moments, and distribution-space convergence | Source and block-limit audit in [line-limit report](../msg/line-average-limit.md); separate all-order audit in [moment report](../msg/line-moment-bound.md); Hermite tightness and topology review in [joint-limit interface](../msg/vector-joint-limit.md) |
 | Quadratic contact subtraction and normalization obstruction | [Independent contact review](../msg/vector-contact-review.md), including the non-tightness addendum |
 | General fixed local noise and longitudinal mixing obstruction | Independent [finite-energy proof review](../msg/local-noise-review.md), [adversarial scope review](../msg/local-noise-skeptic.md), and [scalar/matrix filter audit](../msg/longitudinal-filter-review.md) |
+| Arbitrary fixed finite-range observable and intrinsic difference order | Independent [finite-word algebra audit](../msg/local-coboundary-algebra-review.md) and [block-noise and general-exponent audit](../msg/local-coboundary-noise-review.md) |
 | Endpoint measure and transfer fidelity interface | Independent algebra review in [endpoint report](../msg/segment-vector-bridge.md) and [coboundary report](../msg/vector-coboundary.md) |
 | Boundary-step plane response, transport, and entropy | [Independent written review](../msg/boundary-step-response.md), including the entropy and affinity addendum |
+| Endpoint energy and full physical-slice Fisher response | Independent transfer, conditional-expectation, and orientation audit in [physical-slice report](../msg/physical-slice-response.md) |
 | Four-smooth-leg deletion and dilution response | Primary-source and one-bond audit in [literature report](../msg/bulk-nongaussian-literature.md); separate [window proof review](../msg/smooth-bulk-response-review.md) |
 | Four-smooth-leg allocation certificate | Independent six-partition, conditional reveal, pivot, and FK audit in [allocation bridge report](../msg/smooth-bulk-allocation.md) |
+| Source-window lower bound and growing allocation block | [Local-star review](../msg/star-response-lower.md), [window and scaling review](../msg/collective-response-transfer-review.md), and [block audit](../msg/allocation-collective-lower.md) |
 | Transverse positivity and dipole obstruction | [Actual-state check](../msg/transverse-rp-check.md) and [comparison check](../msg/gradient-comparison-check.md) |
 
 The [exact enumeration](../script/exact_check.py) and its [result](../work/exact-check.json) check 32,768 full moment-comparison chains and 128 FK partition identities across all 32 gauge classes of the cube at four rational values of \(\tanh K\). They also check the frustrated-square formulas. Arithmetic is exact; displayed decimal temperatures are not asserted to equal \(\beta_c\). The closed-loop certificate separately verifies its integer polynomial identities and rational sign bounds. These computations verify finite algebra, not the continuum or thermodynamic theorem. Already passed checks were not rerun without a new concern.
@@ -279,6 +316,6 @@ The growing partition-ratio loss has been bypassed for the actual straight vecto
 
 The planar free energy is now controlled between a perimeter lower bound and a perimeter-times-logarithm upper bound. Its prism estimate and the translated allocation transport both encounter a one-dimensional restriction of the bulk propagator. Proving summability of that restriction, or improving the geometric comparison without it, is a concrete common frontier; its finiteness is not inferred from the current infrared bound.
 
-The four-smooth-leg bridges now supply actual normalized comparisons: a diluted defect response with controlled error, and a complementary-color FK connector certificate with no fourth-cumulant premise on its right side. The missing bulk input is a critical-scale collective lower estimate for either object; the one-bond and elementary finite-energy witnesses are proved too small to supply it. The original moment convergence, full law, and conformal requirements remain additional obligations. The contact-noise obstruction also rules out fixed local random-field interpretations of the displacement probe, so future shape matching must specify the permitted renormalized object rather than silently using that interpretation.
+The four-smooth-leg bridges now supply actual normalized comparisons and polynomial collective lower bounds. What remains missing is a lower bound that stays positive at the critical normalization; the available explicit lower bounds vanish. The original moment convergence, full law, and conformal requirements remain additional obligations. The local classification now rules out every fixed finite-range ordinary random-field interpretation of the displacement probe, so future shape matching must specify the permitted renormalized object rather than silently using that interpretation. The energy/vector comparison and the logarithmic physical-slice Fisher bound provide a concrete endpoint route while retaining the finite-amplitude and orientation gaps.
 
-No neighboring unit's theorem was adopted in this batch. Related records were consulted read-only; external inputs used in proofs are identified in the individual notes. The [coordination record](../msg/research-direction.md) preserves assignments, decisions, and the next research step. The active research goal remains open.
+Neighboring units were consulted read-only. The source-star lower estimate was adopted with explicit credit and an independent current derivation; other deletion-clock and sparse-bond interfaces were audited within their stated scope rather than imported as non-Gaussianity results. External inputs are identified in the individual notes. The [coordination record](../msg/research-direction.md) preserves assignments, decisions, and the next research step. The active research goal remains open.

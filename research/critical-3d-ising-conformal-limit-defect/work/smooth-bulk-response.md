@@ -269,6 +269,8 @@ The first inequality uses (17) bond by bond; the second retains the two spatial 
 
 The leading term \(A_{\mathcal E}\) is a weighted sum of exact normalized local flip responses, by (9). What remains missing is a collective lower estimate for that weighted response relative to its explicit interaction error. A planar sign-flip geometry does not by itself supply it; deleting only those bonds hit by a source current is not the same operation as deleting the entire separating plane.
 
+A subsequent [source-window calculation](collective-response-transfer.md) proves an unconditional lower bound for specified windows: \(A_{\mathcal E_{a,3}}\ge ca^{6-4\Delta}\) when the window contains all bonds incident to the third smooth source, and \(A_{\mathcal P_a}\ge ca^{7-4\Delta}\) for at least one mesh-dependent planar subwindow. The proof controls the local thermal derivative by conditioning on the exterior FK clusters. That selected plane may meet the third source and is not a prescribed separating plane. The explicit fourth-cumulant lower bounds obtained after the error estimate still vanish; this statement does not bound the actual optimized witness from above. The same note retains a stronger, credited source-star lower bound with all four smooth legs.
+
 ## What folding does and does not add
 
 The spatial allocation law gives an exact additional identity for homogeneous reflection-related fields, recorded with full proof in [folded-bulk-fourpoint.md](../msg/folded-bulk-fourpoint.md). For four nonnegative half-space probes \(X_f,X_g,X_h,X_k\), with reflected copies denoted by primes, let
