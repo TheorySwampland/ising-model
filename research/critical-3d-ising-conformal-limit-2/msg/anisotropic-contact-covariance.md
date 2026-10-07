@@ -4,7 +4,7 @@ Date: 2026-10-07. In the actual infinite-volume free critical nearest-neighbor I
 
 This is a statement about actual covariances. It does not assert Gaussian convergence, convergence of higher moments, or identification of second moments of an arbitrary subsequential field law without uniform integrability.
 
-The [completed independent review](anisotropic-contact-covariance-review.md) reconstructs the full proof and axial supplement, equations (1)–(60), including the representative and alias passages, source-convention estimates, axial second-order coefficient, and transverse-first reflection limit.
+The [completed independent review](anisotropic-contact-covariance-review.md) reconstructs the full proof and both supplements, equations (1)–(73), including the representative and alias passages, axial second-order coefficient, transverse-first reflection limit, and intrinsic midpoint source equivalence.
 
 ## Statement
 
