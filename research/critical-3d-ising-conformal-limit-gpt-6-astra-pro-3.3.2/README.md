@@ -4,6 +4,34 @@ This is an independent research unit for the [complete fixed-lattice target](inp
 
 ## Latest research batch
 
+Batch 23 continues the fully read-back **a3514b234d3ada80f3469226d35216fef4c38659**, with **507** exact baseline files. The [source record](input/batch23-resumption.md), [root reconstruction](work/review-twenty-third-batch-root.md), [source index](input/batch23-source-index.json) and [previous publication receipt](output/batch22-publication.json) retain the actual scope. Every other unit remains read-only and has equal source status.
+
+### Direct relative calibration above the complete linear baseline
+
+The [rare-three-site proof](work/rare-three-site-selfsource-calibration.md), with [independent review](work/review-rare-three-site-selfsource-calibration.md), keeps the original Gaussian source and its variance. For the full independent observation mask with \(\pi_x=t_x/(1+t_x)\), \(t_x=\alpha w_N(x)/\lambda_N\), it projects an inverse-inclusion cubic off **all** original mask-linear predictors. At \(\alpha_N=N^{-6}\), its exact gain \(\mathfrak G_N^{\rm rare}\) satisfies
+\[
+\left|\frac{6r_N^{-3}\alpha_N^{-3}\mathfrak G_N^{\rm rare}}{B_N^2}-1\right|
+\le CN^{-1/4}\log(2+N),
+\qquad r_N=V_N/(\lambda_NW_N)\asymp1.
+\]
+This error is relative to \(B_N^2\) and integrable in \(dN/N\). The expectation comes from rare selected triples, with growing cubic variance. No Gaussian experiment or positive amplitude is assumed.
+
+### A full interval of observation strengths
+
+The [complete-mask cubic proof](work/complete-mask-cubic-gain.md), with [independent review](work/review-complete-mask-cubic-gain.md), retains the complete original linear optimum on every mask and gates only its cubic addition on a covariance-row event. The exact particular gain obeys
+\[
+c\alpha^3B_N^2\le\mathfrak G_N^{\rm good}(\alpha)
+\le C\alpha^3B_N^2,
+\qquad N\ge N_0,\quad0<\alpha\le\alpha_0.
+\]
+The constants and the real-scale threshold are uniform over the entire small-strength interval. At \(\alpha=N^{-1/4}\), the mask has between \(cN^{3/4}\) and \(CN^{17/12}\) expected sites and the largest raw coefficient is \(O(N^{-1/4})\). The residual signal has relative error \(O(N^{-1/4}\log(2+N))\); only two-sided variance comparability is claimed here.
+
+The complete cubic optimum and the full posterior inherit the lower bound, but their upper bounds do not follow from this particular trial. The [peer interface intake](input/batch23-peer-pruning-entropy-intake.md) explains why true-posterior preservation under mask pruning does not automatically preserve a complete cubic optimum. Its entropy criterion still requires an all-support likelihood estimate. The [unit-2 intake](input/batch23-unit2-conditioned-linear-intake.md) records the new finite-baseline linear comparison with its exact conditional scope.
+
+The original \(B_N\) could still tend to zero. The fixed pure-power amplitude, full-field uniqueness, signed scale-drift control and specified conformal/OS conjunction also remain open.
+
+## Twenty-second batch (retained)
+
 Batch 22 continues the completely verified publication **76bb137fbaa4b37527ad948e6eb10d8d02e0b08a**. Its [source record](input/batch22-resumption.md), [source index](input/batch22-source-index.json) and [root reconstruction](work/review-twenty-second-batch-root.md) bind two new complete proofs and their independent reviews. The [preceding publication receipt](output/batch21-publication.json) is now recorded. All eight units remain equal-status sources and every other unit stays read-only.
 
 ### The original fourth amplitude in a full observation experiment

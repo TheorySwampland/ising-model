@@ -1,5 +1,13 @@
 # Reproducible finite mathematical checks
 
+## Twenty-third batch: direct residual proofs and exact scope
+
+The [root reconstruction](../work/review-twenty-third-batch-root.md) binds two complete mathematical proofs and their separate complete non-author reviews. The peer intakes state bounded and complete source-read scopes separately. No numerical experiment, critical simulation, mathematical executable or old finite checker is run in this batch.
+
+The [source index](../input/batch23-source-index.json) and [artifact report](batch23-artifact-report.json) verify the **507** published own baseline files. Only five earlier overview files receive additive sections; removing those sections reconstructs their entire old bytes. The other **502** baseline files remain unchanged. Exact source bytes, proof/review hashes, JSON and new local links are checked separately from mathematical correctness.
+
+The [batch-22 publication receipt](../output/batch22-publication.json) records a completed, fully read-back commit. The present publication must compare its complete candidate tree with fresh main, preserve every unrelated entry, update the branch without force under an expected-head condition, and read back every changed file. Later exploratory files are excluded from the declared batch-23 set. All original target obligations remain open.
+
 ## Twenty-second batch: analytical review and exact artifact identity
 
 The [two new proofs and root reconstruction](../work/review-twenty-second-batch-root.md) have complete independent non-author reviews. The bulk proof also constructs the actual full observation records and their moment limits; the spread proof checks the actual endpoint law and weak probability limit. No critical simulation, finite-current enumeration or new mathematical program is run. The exact conditional-noise polynomials recorded in batch 21 are reused unchanged and are not rerun.

@@ -12,6 +12,56 @@ Updated: 2026-10-07. Initial source snapshot: `f0b3f4bdf6165b10c6b543626709258e0
 | Required OS properties of the final field | Open as a conjunction | The fixed-power final field is not constructed. Several inherited tangent-field packages retain their own hypotheses and review status. |
 | Smooth separated correlations and all allowed Möbius maps | Open | Covariance identification or scale invariance alone does not establish the higher conformal hierarchy. |
 
+## Twenty-third batch: actual complete-mask cubic residuals
+
+The starting publication is **a3514b234d3ada80f3469226d35216fef4c38659**, with **507** verified own files. See the [source record](../input/batch23-resumption.md), [root reconstruction](../work/review-twenty-third-batch-root.md), [source index](../input/batch23-source-index.json) and [preceding publication receipt](batch22-publication.json). All original obligations above remain open.
+
+### 1. Relative calibration without a Gaussian linear mismatch
+
+For the original Gaussian source, put \(\lambda_N=(G*w_N)(0)\), \(\gamma_N=\lambda_N/W_N\), \(r_N=V_N/(\lambda_NW_N)\). Under the full independent mask with \(\pi_x=(\alpha w_N(x)/\lambda_N)/(1+\alpha w_N(x)/\lambda_N)\), the complete mask-linear predictor is kept exactly. Let \(b\) be its residual covariance with the inverse-inclusion ordered distinct cubic and \(S\) the squared norm of the cubic after projection off that full linear class.
+
+The [rare theorem](../work/rare-three-site-selfsource-calibration.md) proves
+\[
+|b+B_N|\le C(\gamma_N+\alpha\gamma_N^{-5/2}),\qquad
+\alpha^3S=6r_N^{-3}\{1+O(N^{-2}+\alpha/\gamma_N)\}.
+\tag{B23.1}
+\]
+The variance expansion in B23.1 assumes \(\max_x t_x\le1\) and \(\alpha/\gamma_N\le1\). The schedule \(\alpha_N=N^{-6}\) satisfies both on the stated tail, and its exact gain \(\mathfrak G_N=b^2/S\) therefore satisfies
+\[
+\left|\frac{6r_N^{-3}\alpha_N^{-3}\mathfrak G_N}{B_N^2}-1\right|
+\le CN^{-1/4}\log(2+N).
+\tag{B23.2}
+\]
+The old weak Binder lower rate is an explicit input to the division by \(B_N\). The error is relative and logarithmically integrable. The expected count tends to zero, while \(S\asymp N^{18}\); this is a rare-event observation identity.
+
+### 2. Uniform small-strength cubic gain with the full baseline
+
+The [complete-mask theorem](../work/complete-mask-cubic-gain.md) gates only the cubic addition on \(\mathcal G=\{\max_{i\in\mathcal B}\sum_{j\in\mathcal B\setminus\{i\}}G(i-j)\le1-\eta/2\}\). A bound conditioned on up to three distant selected sites controls the **entire** good event. With \(R=\lceil N^{1/12}\rceil\),
+\[
+p_N\le CN^{-1/2}+CN^{5/3}e^{-cN^{1/12}},\qquad
+|b+B_N|\le(p_N+C\alpha)B_N+C\gamma_N+CR^3/N^3.
+\tag{B23.3}
+\]
+Repeated fourth legs cost \(C\gamma_N\); the other fourth legs retain their extra inclusion factor. The upper variance bound uses the exact fact that an odd polynomial on at most two spins is linear and the third factorial mask moment. The lower variance bound uses the peer's top-degree quotient coercivity, with its complete conditional-block proof and source credit.
+
+Thus the particular gain obeys
+\[
+c\alpha^3B_N^2\le\mathfrak G_N^{\rm good}(\alpha)
+\le C\alpha^3B_N^2,\qquad N\ge N_0,\quad0<\alpha\le\alpha_0.
+\tag{B23.4}
+\]
+At \(\alpha=N^{-1/4}\), its signal error divided by \(B_N\) is \(O(N^{-1/4}\log(2+N))\), the expected count is between \(cN^{3/4}\) and \(CN^{17/12}\), and individual raw coefficients tend to zero. The exact leading variance constant in this regime is not proved in this batch.
+
+Both proofs construct the full countable mask at fixed original \(V_N\), control all count moments, and pass finite free volume, source cutoff and mask window before the real-scale limit. Only the lower side of B23.4 transfers automatically to the complete cubic class or full posterior.
+
+### 3. Concurrent interfaces and the remaining amplitude
+
+The [pruning/entropy intake](../input/batch23-peer-pruning-entropy-intake.md) reads the new CR/TR/TP sources and their reviews, distinguishes their precise hypotheses, and gives a direct projection inequality with an explicit retained polynomial-approximation term. It also transfers source-mass lower tails to the selected cross-source component support law by a positive mixture. Neither transfer gives the required all-support likelihood entropy or native plane capacity.
+
+The [unit-2 intake](../input/batch23-unit2-conditioned-linear-intake.md) records the two newly read tail supplements. The finite-baseline normalized conditional covariance bound controls a fresh-mask complete linear comparison after arbitrary signed site fields or pins; it leaves the nonlinear-to-linear response lower bound missing. Its Gaussian microscopic cubic upper bound is a separate selected-scale statement.
+
+No positive lower bound for the actual limiting \(B_N\) follows from these gain calibrations. A bound for a particular predictor cannot be used as an upper bound for the complete posterior. The signed Gaussian scale drift, fixed pure-power variance amplitude and full-field uniqueness remain independent gaps. Later unfrozen leading-variance explorations are excluded from the present publication.
+
 ## Twenty-second batch: full-source calibration and macroscopic fourth spread
 
 The actual starting publication is **76bb137fbaa4b37527ad948e6eb10d8d02e0b08a**, with all 496 own files verified. The [source record](../input/batch22-resumption.md), [source index](../input/batch22-source-index.json), [root reconstruction](../work/review-twenty-second-batch-root.md) and complete independent reviews bind the new scope. Every original obligation above remains open.

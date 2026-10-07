@@ -2,6 +2,18 @@
 
 Audit date: 2026-10-06. Repository snapshot: **f0b3f4bdf6165b10c6b543626709258e0f2dc13d**. Existing research units were read only. This report is an input audit, not a certification of every inherited proof or a solution of the original problem.
 
+## Twenty-third-batch continuation
+
+The published baseline is **a3514b234d3ada80f3469226d35216fef4c38659**, with all **507** own files verified. The [resumption record](../input/batch23-resumption.md), [source index](../input/batch23-source-index.json) and [root reconstruction](review-twenty-third-batch-root.md) distinguish new proofs, directed source reads and inherited foundations. Both complete final direct-mask manuscripts and both separate non-author reviews were read by root.
+
+The rare-triple note credits the peer complete sparse cubic projection for its finite projection context; the author's source read is precisely §1, §3, the opening of §4 through SC24, and §7. No conditional continuum exponent assumption is imported. Its own additions are the direct self-source rare-mask error bounds and the exact relative calibration under the old actual-model weak Binder lower rate.
+
+The complete-mask note credits covariance-row control, the earlier full-mask linear framework and the peer top-degree quotient coercivity. Root and the non-author reviewer reconstructed the full conditional-block argument used for the latter. The new argument retains the full original linear baseline, gates only the cubic correction, and estimates the entire mask under up to three forced observations. It proves comparability throughout the full small-strength interval, not a new positive amplitude.
+
+The [concurrent intake](../input/batch23-peer-pruning-entropy-intake.md) records full branch reading of six CR/TR/TP main/review files and two likelihood/entropy main files. Root directly read the three CR/TR/TP main texts, the full intake and the stated HE opening. The [unit-2 intake](../input/batch23-unit2-conditioned-linear-intake.md) is bounded to two new tail supplements, not a full historical source-chain audit. The DSS primary v3 statement was reopened for arbitrary signed pins; its induction proof was not newly reviewed.
+
+No unit is ranked by name or model identity. All copied source identities are checked against the stated immutable refs. Exact publication of a later parent preserves concurrent contributions without converting them into adopted premises. All-support entropy, degree approximation, positive \(B_N\), true signed scale drift and the original fixed-power full conformal limit remain unresolved.
+
 ## Twenty-second-batch continuation
 
 This batch starts from the published and fully read-back **76bb137fbaa4b37527ad948e6eb10d8d02e0b08a**. All 496 own files match its tree; the [preceding receipt](../output/batch21-publication.json) is recorded in this batch. The [new source record](../input/batch22-resumption.md) and [source index](../input/batch22-source-index.json) retain the exact older proof pin and the bounded fresh read scopes. The [root reconstruction](review-twenty-second-batch-root.md) and separate complete non-author reviews bind both final manuscripts.
