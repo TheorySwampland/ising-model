@@ -1,0 +1,75 @@
+{
+  "unit": "Ising 3.3.1",
+  "date": "2026-10-08",
+  "research_checkpoint": "1c11cc551e54a8b81d6dbb12edce0313979dc548",
+  "obligations": [
+    "O3"
+  ],
+  "original_problem_status": "O1-O5 remain open; no positive original critical fourth-defect amplitude is proved.",
+  "publication": "Introduced in this natural research batch; its immutable introducing commit is available with git log --diff-filter=A -- the proof path.",
+  "scope": "Finite contact-count pushforward of the same original bulk positive-contact submeasure relative to the unchanged original plane-source count law; conditional horizon recovery and exact exclusion of all induced paths from the remaining entropy rate.",
+  "result": [
+    "C1-C6: l_count(k)=mu_k/q_k=E_Qp[L_support|M=k]. The nonnegative count entropy is finite at each fixed radius and no larger than support entropy, and gives the identical exact clearing cutoff.",
+    "C8-C9: the true singleton plane atom gives q_1>=c_L a_R with no spurious factor two in the normalized spin partition ratio. This does not control bulk mu_1.",
+    "C10-C11: a finite-alphabet abstract example satisfies the explicitly listed scalar contact-tail, positive-moment and translation-continuity estimates while violating the needed entropy rate; it is not an Ising counterexample.",
+    "C12-C13: along a vanishing-defect branch with positive reflected Schur deficit, count entropy has a quantitative logarithmic lower bound, including eta/672 for a sufficiently large fixed patch.",
+    "C14-C16: splitting bulk count mass into induced paths and the remainder, both over the same original q_k, gives H_rest<=H_count<=H_rest+H_path,count+log 2. The all-path contribution vanishes, so the needed sublogarithmic rate is equivalent to the remainder rate."
+  ],
+  "hypotheses": [
+    "C7 and its equivalent C16, H_rest,count=o(log(1/delta_R)) for every fixed L on a selected delta_R->0 branch, remain unproved actual-model hypotheses.",
+    "The positive-contact bulk law is not normalized to mass one; zero-contact mass is bounded separately. The reference count law is never conditioned on path or nonpath records.",
+    "Only the reflected Schur statements require reflection-matched profiles; original scales, source, defect, rates and outer-box-before-scale-before-L limits are unchanged.",
+    "The scalar nonimplication example imposes only its displayed estimates, not unlisted current or Gibbs identities."
+  ],
+  "internal_inputs": [
+    {
+      "path": "work/horizon-entropy-clearing-criterion.md",
+      "git_blob": "fdd4af53822352f0f48a36c21ba772cb2671ea10",
+      "used": "HE1-HE24, especially the plane Laplace/localization inputs, proved fixed-L growing window and reflected exact comparison. Its entropy premise is not assumed proved.",
+      "role": "proof input",
+      "commit": "1c11cc551e54a8b81d6dbb12edce0313979dc548",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/1c11cc551e54a8b81d6dbb12edce0313979dc548/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/horizon-entropy-clearing-criterion.md"
+    },
+    {
+      "path": "work/review-horizon-entropy-clearing-criterion.md",
+      "git_blob": "6f1877d37a2a7672d452ce4cf033cd403da5bd8c",
+      "used": "Certification of the earlier long current/spatial chain; the needed reflected constants were independently recomputed again.",
+      "role": "proof input",
+      "commit": "1c11cc551e54a8b81d6dbb12edce0313979dc548",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/1c11cc551e54a8b81d6dbb12edce0313979dc548/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/review-horizon-entropy-clearing-criterion.md"
+    },
+    {
+      "path": "work/induced-path-likelihood-budget.md",
+      "git_blob": "67f769c0e42446e0d7588eb2cda35a109cc77cef",
+      "used": "IP10-IP16 excludes the entire all-space finite induced-path entropy contribution, with actual beta_c and no extra spatial cutoff.",
+      "role": "proof input",
+      "publication": "Same natural batch; the frozen Git blob identifies these bytes before the introducing commit is known."
+    },
+    {
+      "path": "work/review-induced-path-likelihood-budget.md",
+      "git_blob": "5554d3cb3e88f5d0a7934b8f49a2440b49dfca12",
+      "used": "Separate non-author audit of the path theorem; the count reviewer contributed to the earlier path derivation and does not claim independent path authorship.",
+      "role": "proof input",
+      "publication": "Same natural batch; the frozen Git blob identifies these bytes before the introducing commit is known."
+    }
+  ],
+  "verification": {
+    "kind": "Complete final C1-C16 manuscript independently reviewed and constants, Jensen/log2 splitting, singleton ratio and finite scalar example separately recomputed.",
+    "scope": "Unconditional finite/count identities and conditional implications only. No proof of C7/C16 or positive quartic amplitude.",
+    "proof": "work/contact-count-entropy-reduction.md",
+    "independent_review": "work/review-contact-count-entropy-reduction.md",
+    "files": {
+      "work/contact-count-entropy-reduction.md": {
+        "bytes": 12555,
+        "git_blob": "8379eadfc3330b215ed8f063ff2614a8b74eef64",
+        "sha256": "fda163cd35608b1210c6dc3707f2fad60a85316867756c636e55455fcbb4f500"
+      },
+      "work/review-contact-count-entropy-reduction.md": {
+        "bytes": 8937,
+        "git_blob": "627fc86d95754e9500fb8b491d7337d2f5ac95c8",
+        "sha256": "23d0782289a27fb489f0d44ea6604d1fc980a2a1e9a008cdf3a690238ccf59ab"
+      }
+    }
+  },
+  "remaining": "Control the original q-referenced count entropy carried by branched or cyclic induced supports, or prove an alternative original bulk transfer/positive physical loss estimate. Finite alphabet and the existing scalar bounds alone do not suffice."
+}

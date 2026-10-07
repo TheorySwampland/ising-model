@@ -1,0 +1,114 @@
+{
+  "unit": "Ising 3.3.1",
+  "date": "2026-10-08",
+  "research_checkpoint": "1c11cc551e54a8b81d6dbb12edce0313979dc548",
+  "obligations": [
+    "O3"
+  ],
+  "original_problem_status": "O1-O5 remain open; no positive original critical fourth-defect amplitude is proved.",
+  "publication": "Introduced in this natural research batch; its immutable introducing commit is available with git log --diff-filter=A -- the proof path.",
+  "scope": "All finite induced nearest-neighbor path supports in the actual three-dimensional critical free state, anywhere in space and of any length, with the original fixed opposite bulk profiles and original finite plane reference law.",
+  "result": [
+    "IP4-IP10: full collar and geometric endpoint sums give a likelihood q-moment budget C_(q,L) R^(3/2-2q) lambda_q^(4R), lambda_q=5t^(2-q)(1-t^2)^4, whenever lambda_q<1. The entire path-family support entropy is at most C_L R^(1/2) lambda_1^(4R).",
+    "IP11-IP15: primary FSS infrared normalization, an analytic random-walk return tail, and an exact 1024-term integer certificate prove beta_c<13/50 for unit coupling on unordered nearest-neighbor edges.",
+    "IP16: exact rational inequalities give lambda_q<1 at the actual beta_c for every 1<=q<=101/100; hence the stated all-space likelihood moments and entropy vanish."
+  ],
+  "hypotheses": [
+    "Fixed nonzero nonnegative smooth u,v in the prescribed opposite macroscopic blocks, selected square-root radii and fixed enlarged patch L; the source law is not chosen after observing the support.",
+    "The support induced by its vertex set is a simple path. A general component containing a path, a chord, a branch or a cycle is not covered.",
+    "For each fixed support put its complete collar in the free outer box before passing to the original state. Then sum the countably many nonnegative atom bounds. No unbounded-family outer-limit interchange or artificial finite-volume collar.",
+    "Likelihood remains the unrenormalized positive-contact bulk subdensity under the original Q_p; repeated diagonal plane marks and the squared exterior partition factor are retained."
+  ],
+  "internal_inputs": [
+    {
+      "path": "work/component-likelihood-low-moment-budget.md",
+      "git_blob": "3d4e3dcbf6a0bd1e507e9678f8302e38a5b86555",
+      "used": "LM1-LM4 and LM8: original support law, exact tree activities and selected source/plane normalizers; final full proof and review read.",
+      "role": "proof input",
+      "commit": "1c11cc551e54a8b81d6dbb12edce0313979dc548",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/1c11cc551e54a8b81d6dbb12edce0313979dc548/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/component-likelihood-low-moment-budget.md"
+    },
+    {
+      "path": "work/review-component-likelihood-low-moment-budget.md",
+      "git_blob": "c550680d3faf8a1e74b17a7d049ee5f605e4648b",
+      "used": "Previous independent verification of the specified original source and tree inputs, not a proof for all supports.",
+      "role": "proof input",
+      "commit": "1c11cc551e54a8b81d6dbb12edce0313979dc548",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/1c11cc551e54a8b81d6dbb12edce0313979dc548/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/review-component-likelihood-low-moment-budget.md"
+    },
+    {
+      "path": "../critical-3d-ising-conformal-limit-2/msg/plane-vacuum-clearing.md",
+      "git_blob": "f858933975587f6cb144c791107958c9fa82beb7",
+      "used": "Exact original closed-support component law and fixed-source ordered-limit passage, particularly (53)-(61). Inherited full audit retained.",
+      "role": "proof input",
+      "commit": "1c11cc551e54a8b81d6dbb12edce0313979dc548",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/1c11cc551e54a8b81d6dbb12edce0313979dc548/research/critical-3d-ising-conformal-limit-2/msg/plane-vacuum-clearing.md"
+    },
+    {
+      "path": "../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/square-root-plane-contacts.md",
+      "git_blob": "77a199ed444beac95363118679e9e1748b455c94",
+      "used": "SQ selected original-state normalizers; the complete proof was read in the preceding batch.",
+      "role": "proof input",
+      "commit": "1c11cc551e54a8b81d6dbb12edce0313979dc548",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/1c11cc551e54a8b81d6dbb12edce0313979dc548/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/square-root-plane-contacts.md"
+    }
+  ],
+  "verification": {
+    "kind": "Complete final proof read and independently recomputed; standalone exact arithmetic checker replayed by the coordinator and independently reconstructed with math.comb by the reviewer.",
+    "scope": "IP1-IP16, including finite/infinite normalization, geometric source sum, all-space path count, full collar, FSS normalization, analytic tail and exact contraction interval.",
+    "exact_report_scope": "Finite integer/rational comparisons only. Analytic current identities, infrared theorem and the infinite random-walk tail are proved/read separately. No Monte Carlo or decimal critical-temperature input.",
+    "independent_numerator_sha256": "29407a21218806b60eeaffa840aa2f9b42f444e17b298ba4dfcae950b963ef31",
+    "proof": "work/induced-path-likelihood-budget.md",
+    "independent_review": "work/review-induced-path-likelihood-budget.md",
+    "files": {
+      "work/induced-path-likelihood-budget.md": {
+        "bytes": 12248,
+        "git_blob": "67f769c0e42446e0d7588eb2cda35a109cc77cef",
+        "sha256": "af43b5735ddc17dd31dc24946c71ff91ca708e9f82f2e3c48b21c2e0e98847ac"
+      },
+      "work/review-induced-path-likelihood-budget.md": {
+        "bytes": 10291,
+        "git_blob": "5554d3cb3e88f5d0a7934b8f49a2440b49dfca12",
+        "sha256": "a485dc34c8cdf28e81c8061e232bcae5024075110ce6169f9353e9a97606ddc0"
+      },
+      "checks/check_induced_path_ir_constants.py": {
+        "bytes": 3231,
+        "git_blob": "48ce94af2c79a615ea6873ac2ae17d0a36c28a24",
+        "sha256": "adb3ae1bbdf39ef2039a67c5912ea8a0311ca05f2b874ad76bfcfa6259ae0ec8"
+      },
+      "output/induced-path-ir-constants.json": {
+        "bytes": 7007,
+        "git_blob": "4c34ba9e8eff4e24cbef55c8cce2633dd28827e5",
+        "sha256": "bf00762de9caad9e7778d27513690a027f3ec47ce9c0626d914706183e94a144"
+      }
+    }
+  },
+  "remaining": "No all-support likelihood bound, no branching/cyclic count-entropy bound, and no positive physical critical amplitude is obtained. The earlier straight family permits a larger q interval on its narrower geometry.",
+  "primary": [
+    {
+      "authors": [
+        "Jurg Frohlich",
+        "Barry Simon",
+        "Thomas Spencer"
+      ],
+      "title": "Infrared Bounds, Phase Transitions and Continuous Symmetry Breaking",
+      "year": 1976,
+      "doi": "10.1007/BF01608557",
+      "url": "https://math.caltech.edu/SimonPapers/65.pdf",
+      "locations": [
+        "Section 2 unordered-edge Hamiltonian, printed page 81",
+        "Theorem 3.1 (3.1)-(3.3), printed page 85",
+        "Ising and nonzero-field continuation, printed page 86"
+      ],
+      "used": "For N=1, unit-length spins and each unordered edge counted once, spontaneous magnetization gives beta_c<=I(3)/2=W/6.",
+      "reading_scope": "Coordinator and independent reviewer checked the directly retrieved primary PDF text. Screenshot requests did not return inspectable image blocks; no separate successful scan-image inspection is claimed.",
+      "not_used": "The quoted numerical Watson integral and numerical/simulation critical temperature. No periodic limiting state is identified with the prescribed critical free state."
+    }
+  ],
+  "certificate": {
+    "partial_sum_cutoff": 1024,
+    "watson_upper": "698471/448000",
+    "strict_beta_upper": "13/50",
+    "actual_q_interval": "[1,101/100]"
+  }
+}

@@ -1,0 +1,85 @@
+{
+  "unit": "Ising 3.3.1",
+  "date": "2026-10-08",
+  "research_checkpoint": "1c11cc551e54a8b81d6dbb12edce0313979dc548",
+  "obligations": [
+    "O3"
+  ],
+  "original_problem_status": "O1-O5 remain open; no positive original critical fourth-defect amplitude is proved.",
+  "publication": "Introduced in this natural research batch; its immutable introducing commit is available with git log --diff-filter=A -- the proof path.",
+  "scope": "A finite connected-support inequality fails inside the actual uniform critical cubic model, for fixed reflected point roots and a separating coordinate plane. An additional nonuniform example excludes a universal replacement constant across all couplings.",
+  "result": [
+    "CS5-CS9: exact two-color connected-support activity equals 2^(1-|S|) times the connected spanning one-current sum at doubled edge coupling, with explicit cycle and leaf formulas and repeated marks.",
+    "CS10-CS16: an induced ten-cycle plus one leaf has A_uv A_p>2 A_up A_vp for every 0<tanh(beta)<=1/3; the exact polynomial remainder is at least 148175762/1162261467 after division by q^2.",
+    "The separately certified beta_c<13/50 places the actual critical coupling in that interval. The source points are reflected in the separating queried plane.",
+    "CS17-CS19: with arbitrary positive nonuniform couplings, the ratio can tend to coth(2J), ruling out every finite universal constant in that broader class.",
+    "CS20: 11 internal plus 44 crossing edges give Z_ext^2/Z_H^2>=exp(-110 beta), so this fixed record retains positive atom mass after original free exhaustion."
+  ],
+  "hypotheses": [
+    "The uniform critical counterexample concerns fixed microscopic point sources; it is not a counterexample to the prescribed macroscopic smooth-source averaged likelihood or entropy estimate.",
+    "The unbounded-ratio conclusion permits varying nonuniform couplings. No such unbounded-ratio claim is made for the fixed uniform beta_c model.",
+    "The induced support is allowed to be asymmetric even when the ambient state and roots have reflection symmetry.",
+    "All activities include ordered plane pairs, their diagonal marks, full positive current support and the common squared exterior factor."
+  ],
+  "internal_inputs": [
+    {
+      "path": "work/component-likelihood-low-moment-budget.md",
+      "git_blob": "3d4e3dcbf6a0bd1e507e9678f8302e38a5b86555",
+      "used": "LM1-LM7 define the actual support activities and prove the tree factor-two comparison now shown not to extend to this cycle.",
+      "role": "proof input",
+      "commit": "1c11cc551e54a8b81d6dbb12edce0313979dc548",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/1c11cc551e54a8b81d6dbb12edce0313979dc548/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/component-likelihood-low-moment-budget.md"
+    },
+    {
+      "path": "work/induced-path-likelihood-budget.md",
+      "git_blob": "67f769c0e42446e0d7588eb2cda35a109cc77cef",
+      "used": "IP11-IP15 supply the actual critical-temperature upper bound; the cyclic author read this precise input without claiming another independent primary audit.",
+      "role": "proof input",
+      "publication": "Same natural batch; the frozen Git blob identifies these bytes before the introducing commit is known."
+    },
+    {
+      "path": "work/review-induced-path-likelihood-budget.md",
+      "git_blob": "5554d3cb3e88f5d0a7934b8f49a2440b49dfca12",
+      "used": "The cyclic reviewer previously checked the primary FSS normalization and exact walk certificate here; this earlier audit is reused.",
+      "role": "proof input",
+      "publication": "Same natural batch; the frozen Git blob identifies these bytes before the introducing commit is known."
+    },
+    {
+      "path": "../critical-3d-ising-conformal-limit-2/msg/plane-vacuum-clearing.md",
+      "git_blob": "f858933975587f6cb144c791107958c9fa82beb7",
+      "used": "Original closed-component source law/exterior factor, used only at fixed roots and finite queried patch.",
+      "role": "proof input",
+      "commit": "1c11cc551e54a8b81d6dbb12edce0313979dc548",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/1c11cc551e54a8b81d6dbb12edce0313979dc548/research/critical-3d-ising-conformal-limit-2/msg/plane-vacuum-clearing.md"
+    }
+  ],
+  "verification": {
+    "kind": "Complete final CS1-CS20 manuscript independently reviewed; coordinator replayed the exact checker and compared report bytes. Reviewer separately reconstructed polynomial coefficients, positive interval bound, all 16 four-cycle entries and three rational ratios.",
+    "scope": "324 exact kernel entries in five fixtures; full integer multiplicities are summed analytically into three edge states. No current cutoff, floating-point decision or random sample.",
+    "proof": "work/connected-support-separator-obstruction.md",
+    "independent_review": "work/review-connected-support-separator-obstruction.md",
+    "files": {
+      "work/connected-support-separator-obstruction.md": {
+        "bytes": 16394,
+        "git_blob": "e2218f4c065c20de88f7dc87c649df3b79135197",
+        "sha256": "b9305d39c3816a4b7a40c32e1f603388ca0202f8f8de2c209f9d89f414e12d89"
+      },
+      "work/review-connected-support-separator-obstruction.md": {
+        "bytes": 11060,
+        "git_blob": "60fd27f8bbaa3f5db1430fb3594f46b18c08a69d",
+        "sha256": "bea26f5a4c5439285a83a7d950ae4c1387de4b0ec43f84d503e75211f3aff795"
+      },
+      "checks/check_connected_support_separator.py": {
+        "bytes": 10076,
+        "git_blob": "05815a2f4b74c0bff32bd776038a6cafde1fac03",
+        "sha256": "b58f98f110875ab4a5be6b6c272e19ff1ec44d20b366f176d3c5655d19623f4c"
+      },
+      "output/connected-support-separator-checks.json": {
+        "bytes": 9841,
+        "git_blob": "09517da7d725562651c41af46cdd3ce92ddb044f",
+        "sha256": "08fc2f40117cfbef3440a509b5cea5ff22fd7c1af3468b8b6bdfaf5d5ccc3fc3"
+      }
+    }
+  },
+  "remaining": "The tree factor-two comparison cannot be used on arbitrary cyclic records without an extra correction or compensating average. The actual macroscopic support-averaged entropy/low-moment estimate and original global collision candidates remain open."
+}

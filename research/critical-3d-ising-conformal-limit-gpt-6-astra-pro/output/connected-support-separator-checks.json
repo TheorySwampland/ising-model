@@ -1,0 +1,533 @@
+{
+  "scope": "Exact finite zero-field ferromagnets, including a uniform-coupling induced cubic support with reflected roots; the symbolic interval covers beta_c once the separately proved beta_c bound is supplied.",
+  "color_count_factor": "2^(1-|S|)",
+  "all_integer_multiplicities_summed": true,
+  "edge_classes": [
+    "zero",
+    "positive even",
+    "odd"
+  ],
+  "full_kernel_entry_equalities": 324,
+  "examples": [
+    {
+      "name": "C4_nonseparating",
+      "edges_exp_J": [
+        [
+          0,
+          1,
+          "101/100"
+        ],
+        [
+          1,
+          2,
+          "3/2"
+        ],
+        [
+          2,
+          3,
+          "101/100"
+        ],
+        [
+          3,
+          0,
+          "3/2"
+        ]
+      ],
+      "u": 0,
+      "v": 1,
+      "ports": [
+        2,
+        3
+      ],
+      "ports_separate_sources": false,
+      "positions": null,
+      "cycle_formula_equals_full_current_class_sum": true,
+      "activities_order": [
+        "A_uv",
+        "A_p",
+        "A_up",
+        "A_vp"
+      ],
+      "activities": [
+        "26794271882005123/11508247867392000000",
+        "1339446430523/282037248000000",
+        "452481887/276480000000",
+        "452481887/276480000000"
+      ],
+      "ratio_Auv_Ap_over_2Aup_Avp": "199874648200125570496489025/96830245027912168441482242",
+      "factor_two_inequality": false,
+      "exact_matrix_entries_checked": 16
+    },
+    {
+      "name": "C4_with_leaf_separating",
+      "edges_exp_J": [
+        [
+          0,
+          1,
+          "101/100"
+        ],
+        [
+          1,
+          2,
+          "3/2"
+        ],
+        [
+          2,
+          3,
+          "101/100"
+        ],
+        [
+          3,
+          0,
+          "3/2"
+        ],
+        [
+          1,
+          4,
+          "2"
+        ]
+      ],
+      "u": 0,
+      "v": 4,
+      "ports": [
+        1,
+        2,
+        3
+      ],
+      "ports_separate_sources": true,
+      "positions": null,
+      "cycle_formula_equals_full_current_class_sum": true,
+      "activities_order": [
+        "A_uv",
+        "A_p",
+        "A_up",
+        "A_vp"
+      ],
+      "activities": [
+        "26794271882005123/12275464391884800000",
+        "154760406049584941/34098512199680000000",
+        "76047417540979663/34098512199680000000",
+        "96836464180538989/61377321959424000000"
+      ],
+      "ratio_Auv_Ap_over_2Aup_Avp": "4618726215484617197557497199435/3280981521376506812092210482326",
+      "factor_two_inequality": false,
+      "exact_matrix_entries_checked": 25
+    },
+    {
+      "name": "induced_cubic_subgraph_plane_separator",
+      "edges_exp_J": [
+        [
+          0,
+          5,
+          "10"
+        ],
+        [
+          5,
+          7,
+          "10"
+        ],
+        [
+          7,
+          1,
+          "101/100"
+        ],
+        [
+          1,
+          2,
+          "3/2"
+        ],
+        [
+          2,
+          3,
+          "101/100"
+        ],
+        [
+          3,
+          8,
+          "3/2"
+        ],
+        [
+          8,
+          6,
+          "10"
+        ],
+        [
+          6,
+          0,
+          "10"
+        ],
+        [
+          1,
+          4,
+          "2"
+        ]
+      ],
+      "u": 0,
+      "v": 4,
+      "ports": [
+        1,
+        2,
+        3
+      ],
+      "ports_separate_sources": true,
+      "positions": {
+        "0": [
+          1,
+          0,
+          2
+        ],
+        "1": [
+          0,
+          0,
+          0
+        ],
+        "2": [
+          1,
+          0,
+          0
+        ],
+        "3": [
+          2,
+          0,
+          0
+        ],
+        "4": [
+          0,
+          0,
+          -1
+        ],
+        "5": [
+          0,
+          0,
+          2
+        ],
+        "6": [
+          2,
+          0,
+          2
+        ],
+        "7": [
+          0,
+          0,
+          1
+        ],
+        "8": [
+          2,
+          0,
+          1
+        ]
+      },
+      "cycle_formula_equals_full_current_class_sum": true,
+      "activities_order": [
+        "A_uv",
+        "A_p",
+        "A_up",
+        "A_vp"
+      ],
+      "activities": [
+        "2802942099818579949469544547/3422887608320000000000000",
+        "1514406423393595168161509335058541/872921912311808000000000000000",
+        "71609140433192036642940637863/85572190208000000000000000",
+        "103613395455160943186881743154821/174584382462361600000000000000"
+      ],
+      "ratio_Auv_Ap_over_2Aup_Avp": "4611454429490364579933116272163080461774435/3224227735383528365836077700823433688829126",
+      "factor_two_inequality": false,
+      "exact_matrix_entries_checked": 81
+    },
+    {
+      "name": "uniform_cubic_support_reflected_roots",
+      "edges_exp_J": [
+        [
+          0,
+          5,
+          "5/4"
+        ],
+        [
+          5,
+          7,
+          "5/4"
+        ],
+        [
+          7,
+          1,
+          "5/4"
+        ],
+        [
+          1,
+          2,
+          "5/4"
+        ],
+        [
+          2,
+          3,
+          "5/4"
+        ],
+        [
+          3,
+          8,
+          "5/4"
+        ],
+        [
+          8,
+          6,
+          "5/4"
+        ],
+        [
+          6,
+          0,
+          "5/4"
+        ],
+        [
+          1,
+          4,
+          "5/4"
+        ]
+      ],
+      "u": 7,
+      "v": 4,
+      "ports": [
+        1,
+        2,
+        3
+      ],
+      "ports_separate_sources": true,
+      "positions": {
+        "0": [
+          1,
+          0,
+          2
+        ],
+        "1": [
+          0,
+          0,
+          0
+        ],
+        "2": [
+          1,
+          0,
+          0
+        ],
+        "3": [
+          2,
+          0,
+          0
+        ],
+        "4": [
+          0,
+          0,
+          -1
+        ],
+        "5": [
+          0,
+          0,
+          2
+        ],
+        "6": [
+          2,
+          0,
+          2
+        ],
+        "7": [
+          0,
+          0,
+          1
+        ],
+        "8": [
+          2,
+          0,
+          1
+        ]
+      },
+      "cycle_formula_equals_full_current_class_sum": true,
+      "activities_order": [
+        "A_uv",
+        "A_p",
+        "A_up",
+        "A_vp"
+      ],
+      "activities": [
+        "151520029733754072174321/17179869184000000000000000000",
+        "202851976482988804306521/17179869184000000000000000000",
+        "52142747152384900100979/17179869184000000000000000000",
+        "278809399799951801428179/17179869184000000000000000000"
+      ],
+      "ratio_Auv_Ap_over_2Aup_Avp": "1096374476311398794799579569/1037148495283947903037879138",
+      "factor_two_inequality": false,
+      "exact_matrix_entries_checked": 81
+    },
+    {
+      "name": "ten_cycle_uniform_reflected_roots_interval_witness",
+      "edges_exp_J": [
+        [
+          0,
+          1,
+          "5/4"
+        ],
+        [
+          1,
+          2,
+          "5/4"
+        ],
+        [
+          2,
+          3,
+          "5/4"
+        ],
+        [
+          3,
+          4,
+          "5/4"
+        ],
+        [
+          4,
+          5,
+          "5/4"
+        ],
+        [
+          5,
+          6,
+          "5/4"
+        ],
+        [
+          6,
+          7,
+          "5/4"
+        ],
+        [
+          7,
+          8,
+          "5/4"
+        ],
+        [
+          8,
+          9,
+          "5/4"
+        ],
+        [
+          9,
+          0,
+          "5/4"
+        ],
+        [
+          0,
+          10,
+          "5/4"
+        ]
+      ],
+      "u": 9,
+      "v": 10,
+      "ports": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "ports_separate_sources": true,
+      "positions": {
+        "0": [
+          0,
+          0,
+          0
+        ],
+        "1": [
+          1,
+          0,
+          0
+        ],
+        "2": [
+          2,
+          0,
+          0
+        ],
+        "3": [
+          3,
+          0,
+          0
+        ],
+        "4": [
+          3,
+          0,
+          1
+        ],
+        "5": [
+          3,
+          0,
+          2
+        ],
+        "6": [
+          2,
+          0,
+          2
+        ],
+        "7": [
+          1,
+          0,
+          2
+        ],
+        "8": [
+          0,
+          0,
+          2
+        ],
+        "9": [
+          0,
+          0,
+          1
+        ],
+        "10": [
+          0,
+          0,
+          -1
+        ]
+      },
+      "cycle_formula_equals_full_current_class_sum": true,
+      "activities_order": [
+        "A_uv",
+        "A_p",
+        "A_up",
+        "A_vp"
+      ],
+      "activities": [
+        "20617163895897867668977641681/43980465111040000000000000000000000",
+        "4355632426149192245030721/4398046511104000000000000000000",
+        "578433814630328780953101/3518437208883200000000000000000",
+        "16281377241735381814473057/17592186044416000000000000000000"
+      ],
+      "ratio_Auv_Ap_over_2Aup_Avp": "488224685140059749774005871769/320010639860938265882213331250",
+      "factor_two_inequality": false,
+      "exact_matrix_entries_checked": 121
+    }
+  ],
+  "uniform_interval_proof": {
+    "variable": "q=tanh(J)",
+    "interval": "0 < q <= 1/3",
+    "difference_polynomial_coefficients": {
+      "2": 4,
+      "3": 4,
+      "4": -14,
+      "5": -40,
+      "6": -50,
+      "7": -28,
+      "8": -32,
+      "9": -100,
+      "10": -82,
+      "11": 4,
+      "12": 28,
+      "13": -76,
+      "14": -178,
+      "15": -116,
+      "16": -32,
+      "17": 260,
+      "18": 590,
+      "19": 216,
+      "20": -462,
+      "21": -364,
+      "22": 100,
+      "23": 112
+    },
+    "proof": "Retain the constant 4 in P/q^2, discard all other positive terms, and evaluate every negative term at q=1/3.",
+    "P_over_q_squared_lower_bound": "148175762/1162261467",
+    "strictly_positive": true,
+    "critical_temperature_input_not_checked_by_this_program": "A separately established beta_c < 13/50 implies tanh(beta_c) < 1/3."
+  }
+}
