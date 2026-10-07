@@ -89,3 +89,67 @@ Thus a full quasi-local reflected pairing need not vanish or be nonnegative. The
 The peer [stress criterion](../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/stress-gaussian-criterion.md) and its [review](../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/review-stress-gaussian-criterion.md) were read in full. Its imported abstract implication checks: a uniformly bounded functional with an \(s^3\) overlap gives an \(s^6\) norm lower bound, while the degree-two angular Wick calculation gives the displayed coefficient \(64\pi\Delta(2\Delta+1)/15\) and power \(s^{4\Delta+4}\). The radial prefactor cancellation and final four-linear polarization are correct under their stated hypotheses. The optional published continuum stress normalization and generalized-free-field discussion are not inputs to this lattice bridge and were not separately re-audited here.
 
 The present proof establishes quantitative statements at each mesh and passage of the displayed errors to zero. It does not construct a common continuum Hilbert space, a full scalar limit, a bounded nonzero physical stress state, a Ward overlap, or spherical inversion positivity. No critical exponent, Gaussian exclusion, or conformal theorem for the fixed three-dimensional Ising model follows from the reviewed bridge alone.
+
+## Dated supplement: interior conditional update
+
+Date: 2026-10-07. **Verdict: the complete new supplement, equations (21)–(24), passes.** Its finite conditional-expectation argument was reconstructed independently. The relevant DLR definitions in [the heat-bath force note](dynamic-locality.md), and the projection, polynomial, and locality arguments through (12) of [the parity-layer correction](dynamic-block-corrector.md), were also read. This supplement audits the new physical reflection statement without reopening the preceding auxiliary calculation.
+
+For a finite update set \(U\), \(\mathsf E_U\) is the orthogonal projection onto functions of \(\sigma_{U^c}\) in the actual Gibbs \(L^2\) space. Reflection invariance gives
+\[
+\theta\mathsf E_U=\mathsf E_{\theta U}\theta.
+\]
+If \(U\subset H_+\) and \(P\) is positive-half measurable, then \(\mathsf E_{\theta U}P=P\). Ordinary conditional-expectation self-adjointness therefore proves
+\[
+(\mathsf E_UD-D,P)_\theta
+=E[(\mathsf E_{\theta U}\theta D-\theta D)P]=0.
+\]
+The additional hypothesis that \(\mathsf E_UD\) is positive-half measurable is essential for interpreting this identity inside the positive reflection quotient. With it, \(R=\mathsf E_UD-D\) is an allowed positive-half cylinder, and the same identity with \(P=R\) proves \(\|R\|_\theta^2=0\). Equivalently, the two choices of \(P\) used in the main proof give the same nullity by reflection symmetry. No independence between infinite half-spaces is used.
+
+Finite-set DLR justifies the stated support rule in the prescribed infinite-volume state. Integrating the spins in \(U\) leaves only the old observable coordinates outside \(U\) and the external vertex boundary of \(U\). Requiring their union to stay in \(H_+\) is sufficient; the main note explicitly also requires positive-half measurability of both the original and updated cylinder.
+
+For a word of updates, the argument applies at every step only because every intermediate observable has positive-half support. Its mean is preserved at each step, so its centered reflection class is exactly the original centered class. A finite linear combination with real deterministic coefficients consequently acts on that class by the coefficient sum \(c\). This proves (22) without positivity or a uniform size bound on the coefficients.
+
+It follows that the centered mixed entry is multiplied by \(c\), and its squared reflection norm by \(c^2\). Hence (23) preserves the squared-response-to-norm ratio when \(c\ne0\) and \(m_D^2>0\). If \(c=0\), the centered output is null and every mixed entry is zero. If the original norm is zero, reflection Cauchy–Schwarz already makes its mixed entry zero. The proof correctly excludes division in both cases.
+
+The inherited parity-layer construction satisfies the required support condition. For a cylinder, finite-set DLR and the absence of edges within one parity identify an entire parity update with finitely many effective single-site updates on the active coordinates. Each intermediate single-site update stays in the same one-step support enlargement; it introduces only neighboring coordinates of the opposite parity. Thus a word of at most \(3m\) parity layers has every intermediate support within distance \(3m\) of the original support.
+
+A degree-at-most-\(m\) polynomial in \(\mathsf E\mathsf O\mathsf E\) is a finite combination of such words, with coefficient sum \(p(1)\). The strict condition \(3m<\operatorname{dist}(\operatorname{supp}D,H_+^c)\) keeps the whole dependency cone inside \(H_+\), proving (24). The same argument applies to \(\mathsf O\mathsf E\mathsf O\). Therefore the translation-covariant average \(\mathsf T_m\), whose two constituent polynomials both have value one at one, also preserves the centered reflection class exactly.
+
+This is an algebraic statement for all real finite cylinders, including nonlinear bond probes. It does not extend the inherited quantitative \(L^2\) approximation estimate to a new observable class. An interior heat-bath correction may lower an ordinary variance or Dirichlet energy while leaving the physical plane certificate unchanged. The supplement closes that particular correction strategy within its support range; it neither rules out different signed physical profiles nor gives an estimate after the dependency cone reaches the separator. No new stress norm, mixed-response lower bound, or original critical-limit conclusion is asserted.
+
+## Dated supplement: boundary conditional flux
+
+Date: 2026-10-07. **Verdict: the complete boundary supplement, equations (25)–(30), passes.** The raw reflected-form identity, actual critical finite-cylinder construction, conditional kernel, and simultaneous symmetry construction were independently reconstructed. A separate bounded audit also checked every cross term in the symmetry construction. No main or peer file was changed.
+
+At a reflection-fixed plane site, \(\mathsf E_x\) commutes with reflection and is an ordinary \(L^2\) orthogonal projection. The ranges of \(\mathsf E_x\) and \(I-\mathsf E_x\) are therefore orthogonal in the raw reflected bilinear form as well. Since it preserves the mean, centering introduces no extra term:
+\[
+\mathcal R(D)-\mathcal R(\mathsf E_xD)
+=E[\theta((I-\mathsf E_x)D)(I-\mathsf E_x)D].
+\]
+The binary residual identity is \((I-\mathsf E_x)D=(\sigma_x-m_x)\partial_xD\). Both derivatives are measurable without \(\sigma_x\), and \(\theta m_x=m_x\). Conditioning on the other spins gives \(E[(\sigma_x-m_x)^2\mid\sigma_{x^c}]=v_x\), proving exactly (25). This identity alone imposes no sign on the product of the two derivatives.
+
+The witness remains in the specified original critical state. The three-site set has four plane neighbors and five other neighbors at each end, totaling fourteen external sites. Their prescribed event \(\Omega\) has probability at least \((1+e^{12\beta_c})^{-14}\): the one-site lower conditional probability survives conditioning on only a subset by the tower property. Finite-set DLR on the three sites depends only on these fourteen boundary spins. Once \(\Omega\) is fixed, it gives the exact kernel (27), with \(H=2\beta_c\) and \(h=5\beta_c\), even after averaging all more distant spins. No independent-half-space conditional law is assumed.
+
+For \(D_0\), reflection fixes the plane-pattern indicator and exchanges the positive and negative end patterns. The derivative product is therefore precisely \(\mathbf1_\Omega f(i)f(j)\). Summation over the central spin contributes
+\[
+\sum_{\xi=\pm1}
+e^{\xi[H+\beta(i+j)]}\operatorname{sech}^2[H+\beta(i+j)]
+=2\operatorname{sech}[H+\beta(i+j)].
+\]
+This verifies the normalization \(2P(\Omega)/Z_\Omega\) and the symmetric matrix in (28). Its determinant has no remaining factor involving \(h\). The identity
+\[
+\cosh(H+2\beta)\cosh(H-2\beta)
+=\cosh^2H+\sinh^2(2\beta)
+\]
+makes it strictly negative for \(\beta=\beta_c>0\). The positive diagonal and the displayed vector with opposite-sign entries respectively give strictly positive and strictly negative flux, as claimed. Both witnesses are bounded cylinders at the fixed coupling.
+
+The optional symmetry construction also retains the sign without hidden interference. In the fixed order on \(B_0\), its four plane patterns are
+\[
+(+,+,-,+),\qquad(-,-,+,-),\qquad
+(-,+,+,+),\qquad(+,-,-,-).
+\]
+They are pairwise distinct assignments on the same four reflection-fixed sites. The derivative at the origin changes none of these indicators, so every mixed product of derivatives from distinct components vanishes pointwise in (25). Global spin flip changes the derivative sign, but changes both reflected and unreflected derivative signs; their product is unchanged. The critical free state and \(v_0\) are invariant under both spin flip and spatial-axis exchange. Thus all four diagonal fluxes equal the original one, and the coefficient signs in \(D_*\) disappear upon squaring. This proves the exact factor four in (30), together with its stated even and odd symmetries. These two symmetries alone do not identify a full cubic irreducible tensor.
+
+The support distinction is correctly retained. The initial \(D_0,D_*\) are measurable in the closed positive half, where the ordinary finite-plane conditioning and free-exhaustion proof supplies reflection positivity. Their plane heat-bath updates introduce the negative neighbor through \(m_0\), so the updated expressions are not asserted to be admissible half-space states. Negative flux therefore disproves monotone decrease of the raw form; it does not contradict reflection positivity. Strict-positive-half observables independent of the updated plane spin have zero flux instead.
+
+This supplement gives actual-model counterexamples to the boundary monotonicity shortcut. It proves no sign or bound for the unresolved physical stress response ratio and does not constrain a different positive-half tensor construction or the original critical-limit target.

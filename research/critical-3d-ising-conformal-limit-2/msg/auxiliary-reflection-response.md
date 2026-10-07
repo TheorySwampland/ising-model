@@ -257,3 +257,169 @@ The finite auxiliary representation and response identities remain valid. Their 
 The peer stress theorem remains a conditional continuum criterion. Plane reflection positivity established here does not imply positivity under spherical inversion. Nor does it construct a continuum stress, a nonzero normalized Ward overlap, a scalar scaling limit, or conformal covariance. No stress-based Gaussian exclusion for the specified Ising model follows from this audit.
 
 Update, 2026-10-07: the subsequently reviewed [plane certificate](plane-os-adoption-review.md) at peer commit `9a6f54e` avoids the spherical-inversion premise altogether. Its finite smooth packet needs only the original plane form, scalar smeared moments, and quantitative bounds for actual positive-half candidates. The same review supplies a site-plane version of the physical embedding and the auxiliary cutoff argument. The remaining physical tensor norm and mixed response are still unproved; the contact-null conclusion above remains unchanged.
+
+## Dated supplement: interior conditional update
+
+Date: 2026-10-07. The finite-block DLR orthogonality used in the [local heat-bath force](dynamic-locality.md) has an exact consequence for the [plane response ratio](plane-os-adoption-review.md). This consequence concerns the physical spin state directly: an interior heat-bath correction cannot improve that ratio by reducing ordinary \(L^2\) fluctuations. The [independent supplement review](auxiliary-reflection-response-review.md#dated-supplement-interior-conditional-update) passes.
+
+Use the site reflection \(\theta(x_0,x_1,x_2)=(-x_0,x_1,x_2)\), \(H_+=\{x_0>0\}\), and real finite spin cylinders. For a finite \(U\subset H_+\), let
+\[
+ \mathsf E_UF=E[F\mid\sigma_{U^c}].
+\]
+The nearest-neighbor DLR kernel makes this a cylinder depending on the old support outside \(U\) and the external vertex boundary \(\partial U\). Suppose both \(D\) and \(\mathsf E_UD\) are \(H_+\)-measurable; the explicit sufficient condition is
+\(\operatorname{supp}D\cup U\cup\partial U\subset H_+\).
+Reflection invariance gives \(\theta\mathsf E_U=\mathsf E_{\theta U}\theta\). Conditional-expectation self-adjointness and \(\mathsf E_{\theta U}P=P\), for every positive-half cylinder \(P\), yield
+\[
+ \boxed{
+ (\mathsf E_UD,P)_\theta
+ =E[(\mathsf E_{\theta U}\theta D)P]
+ =E[(\theta D)\mathsf E_{\theta U}P]
+ =(D,P)_\theta.
+ }
+ \tag{21}
+\]
+Taking \(P=D\) and \(P=\mathsf E_UD\) shows
+\(\|\mathsf E_UD-D\|_\theta^2=0\).
+The update preserves the mean, so this applies to centered observables as well. This proof uses finite-block conditional expectations in the specified Gibbs state; it does not assume conditional independence of infinite half-spaces.
+
+Iterate (21) along a finite word of updates, requiring every intermediate cylinder support to remain in \(H_+\). Every such word acts as the identity in the physical reflection quotient. More generally, for a finite real linear combination of admissible words \(\mathsf T=\sum_wc_w\mathsf E_w\), put \(c=\sum_wc_w\). Then
+\[
+ \boxed{
+ [\,\mathsf TD-E\mathsf TD\,]_\theta
+ =c[\,D-ED\,]_\theta.
+ }
+ \tag{22}
+\]
+Thus, writing \(B_D=(D-ED,P-EP)_\theta\) and \(m_D^2=\|D-ED\|_\theta^2\),
+\[
+ B_{\mathsf TD}=cB_D,\qquad m_{\mathsf TD}^2=c^2m_D^2,\qquad
+ \frac{|B_{\mathsf TD}|^2}{m_{\mathsf TD}^2}
+ =\frac{|B_D|^2}{m_D^2}
+ \quad(c\ne0,\ m_D^2>0).
+ \tag{23}
+\]
+If \(c=0\), the corrected observable is a null vector and has zero mixed entry. If \(m_D^2=0\), the original mixed entry is already zero. Neither case licenses division.
+
+For the [existing parity-layer corrector](dynamic-block-corrector.md), let \(\mathsf E,\mathsf O\) denote updates of the even and odd sublattices and set \(\mathsf A=\mathsf E\mathsf O\mathsf E\). On a cylinder, each layer reduces to finitely many effective updates and enlarges its dependency support by at most one lattice step. Consequently a polynomial \(p(\mathsf A)\) of degree at most \(m\) satisfies
+\[
+ \boxed{
+ 3m<g:=\operatorname{dist}(\operatorname{supp}D,H_+^c)
+ \ \Longrightarrow\
+ [\,p(\mathsf A)(D-ED)\,]_\theta
+ =p(1)[\,D-ED\,]_\theta.
+ }
+ \tag{24}
+\]
+The inequality keeps every intermediate dependency cone strictly in the positive half. The inherited \(Q_m\) obeys \(Q_m(1)=1\), and its translation-covariant average \(\mathsf T_m\) has the same radius \(3m\), so both preserve the centered reflection vector exactly in this range. This algebraic conclusion applies to nonlinear cylinders too; it does not extend the earlier quantitative approximation bounds beyond their stated observable class.
+
+In particular, applying these interior corrections to an \(E_g\) probe cannot improve its certificate ratio, even if an ordinary variance or Dirichlet-energy estimate improves. The result does not constrain a genuinely different signed bond profile, nor does it establish an estimate once the update dependency cone reaches the separator.
+
+## Dated supplement: boundary conditional flux
+
+Date: 2026-10-07. A heat-bath update on the reflection plane has an exact flux formula whose sign is not fixed. The following finite-cylinder construction proves both signs in the original critical cubic state. It tests a possible extension of the interior correction argument; it does not produce a new stress estimate. The [independent supplement review](auxiliary-reflection-response-review.md#dated-supplement-boundary-conditional-flux) passes.
+
+Keep the site reflection and write \(\overline H_+=\{x_0\ge0\}\). Only in this supplement, the initial witness may depend on plane spins. For any real cylinder \(F\), define the raw centered reflected form
+\[
+ \mathcal R(F)=E[(\theta(F-EF))(F-EF)].
+\]
+For an \(\overline H_+\)-measurable cylinder this is nonnegative by the finite-plane conditioning proof and free exhaustion. For a general cylinder it need not be nonnegative.
+
+Let \(x=\theta x\) lie on the plane and put
+\[
+ m_x=\tanh\!\left(\beta_c\sum_{y\sim x}\sigma_y\right),
+ \qquad v_x=1-m_x^2,\qquad
+ \partial_xD=\frac{D(\sigma_x=1)-D(\sigma_x=-1)}2.
+\]
+The single-site conditional projection \(\mathsf E_x\) commutes with \(\theta\), preserves means, and satisfies
+\((I-\mathsf E_x)D=(\sigma_x-m_x)\partial_xD\).
+Its ordinary \(L^2\) self-adjointness and idempotence therefore give
+\[
+ \boxed{
+ \begin{aligned}
+ \mathcal F_x(D)
+ &:=\mathcal R(D)-\mathcal R(\mathsf E_xD)\\
+ &=E[\theta((I-\mathsf E_x)D)(I-\mathsf E_x)D]\\
+ &=E[v_x(\theta\partial_xD)\partial_xD].
+ \end{aligned}
+ }
+ \tag{25}
+\]
+The last equality conditions only on the other spins at one site. A strictly \(H_+\)-measurable \(D\) does not depend on \(\sigma_x\), so \(\mathsf E_xD=D\) and (25) is zero. Nonzero flux concerns the boundary-touching class. Its updated representative generally depends on both halves, so \(\mathcal R(\mathsf E_xD)\) is a raw form, not the squared norm of an admissible half-space state.
+
+Here is an explicit native witness. Let \(e_0,e_1,e_2\) be the time and two spatial coordinate vectors, \(x=0\), \(a=e_0\), \(b=-e_0\), and define the external boundary of the three-vertex set \(\{a,0,b\}\) by
+\[
+ \begin{aligned}
+ B_0&=\{e_1,-e_1,e_2,-e_2\},\\
+ B_+&=\{2e_0,e_0+e_1,e_0-e_1,e_0+e_2,e_0-e_2\},\\
+ B_-&=\theta B_+.
+ \end{aligned}
+\]
+Choose the plane pattern \(\omega=(+,+,-,+)\) in the displayed order on \(B_0\). Let \(\Omega\) be the cylinder event with pattern \(\omega\) on \(B_0\) and all spins positive on \(B_+\cup B_-\). Its probability is positive. More explicitly, single-site finite energy gives
+\[
+ P(\Omega)\ge p_\beta^{14}>0,\qquad
+ p_\beta=(1+e^{12\beta})^{-1},\qquad \beta=\beta_c.
+ \tag{26}
+\]
+This follows by successively specifying the fourteen spins; the same lower conditional probability holds after averaging over any unspecified spins.
+
+The finite-set DLR kernel, followed by the tower property, identifies the conditional law of
+\(i=\sigma_a,j=\sigma_b,\xi=\sigma_0\), given \(\Omega\), as
+\[
+ P(i,j,\xi\mid\Omega)
+ =Z_\Omega^{-1}
+ \exp\{h(i+j)+\xi[H+\beta(i+j)]\},
+ \qquad H=2\beta,\quad h=5\beta.
+ \tag{27}
+\]
+Indeed the four specified plane neighbors supply \(H\); the five other neighbors of each end supply \(h\). The kernel depends on no exterior spin beyond \(B_0\cup B_+\cup B_-\). Thus (27) is valid in the prescribed infinite-volume state without any infinite-half-space Markov assertion.
+
+For a real function \(f\) on \(\{+1,-1\}\), take the closed-half observable
+\[
+ D_0=\sigma_0 f(\sigma_a)
+ \mathbf1_{\{\sigma_{B_0}=\omega\}}
+ \mathbf1_{\{\sigma_{B_+}=+\}}.
+\]
+The product of its reflected and unreflected single-site derivatives is \(\mathbf1_\Omega f(i)f(j)\). Summing \(\xi\) in (25) by (27) gives the exact two-dimensional quadratic form
+\[
+ \boxed{
+ \mathcal F_0(D_0)=\frac{2P(\Omega)}{Z_\Omega}\,f^{\mathsf T}Kf,
+ \qquad
+ K_{ij}=e^{h(i+j)}\operatorname{sech}[H+\beta(i+j)].
+ }
+ \tag{28}
+\]
+Order the entries by \(+1,-1\). The diagonal entries are positive, and
+\[
+ \boxed{
+ \det K
+ =\operatorname{sech}(H+2\beta)\operatorname{sech}(H-2\beta)
+  -\operatorname{sech}^2H<0.
+ }
+ \tag{29}
+\]
+To check strictness, use
+\(\cosh(H+2\beta)\cosh(H-2\beta)=\cosh^2H+\sinh^2(2\beta)\).
+The factors \(e^{2h}\) and \(e^{-2h}\) cancel from the determinant.
+Hence \(f=(1,0)\) gives positive flux. The choice
+\(f=(\sqrt{K_{--}},-\sqrt{K_{++}})\) gives
+\[
+ f^{\mathsf T}Kf
+ =2\sqrt{K_{++}K_{--}}
+   \big(\sqrt{K_{++}K_{--}}-K_{+-}\big)<0.
+\]
+Both examples are bounded cylinders at the fixed \(\beta_c\). Their updated values contain
+\(\tanh[H+\beta(\sigma_a+\sigma_b)]\) on the specified positive boundary pattern, and depend nontrivially on the negative-half spin \(\sigma_b\).
+
+The witness can also retain global spin-flip evenness and the spatial-axis-exchange oddness relevant to the two-direction packet. Let \(\mathsf JF(\sigma)=F(-\sigma)\), and let \(\rho\) exchange \(e_1,e_2\). Set
+\[
+ \boxed{
+ D_*=D_0+\mathsf JD_0-\rho D_0-\rho\mathsf JD_0,
+ \qquad
+ \mathsf JD_*=D_*,\quad \rho D_*=-D_*,
+ \quad \mathcal F_0(D_*)=4\mathcal F_0(D_0).
+ }
+ \tag{30}
+\]
+The last equality has no omitted interference term. The four components require the pairwise distinct plane patterns \(\omega,-\omega,\rho\omega,-\rho\omega\). The derivative \(\partial_0\) does not alter these indicators, and reflection fixes every plane coordinate. Thus every cross term in (25) vanishes pointwise. The four diagonal terms agree because the critical free state and \(v_0\) are invariant under \(\mathsf J,\rho\), both of which commute with the reflection and the site update. Equation (30) therefore preserves either flux sign. These two symmetry properties do not by themselves identify a pure full-cubic \(E_g\) irreducible field.
+
+Consequently the interior quotient identity has no universal extension as a decreasing raw reflected form for boundary-site heat-bath updates, even in this spin-flip-even, axis-exchange-odd class. This is not a violation of reflection positivity: the updated functions cross the plane. Nor is it an obstruction to the original critical limit or to a different positive-half tensor construction. It rules out this monotonicity shortcut without estimating the unresolved physical response ratio.
