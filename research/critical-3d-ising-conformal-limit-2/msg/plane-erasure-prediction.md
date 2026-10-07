@@ -555,3 +555,190 @@ The constants are independent of the selected radius and strength. The first sta
 For the order of passage, fix the source scale, the reveal probability, a finite approximating array, and a finite record patch first. The corresponding true finite free-box moments and posterior sums converge to the prescribed state, with positive finite spin atoms. Then enlarge the finite patches to exhaust the plane and take the approximants in (33); conditional expectations converge in \(L^2\). Only after this fixed-scale construction apply the selected-radius estimate (37). This argument never optimizes over all plane sites of a changing outer box and makes no claim that its resulting finite-box regression coefficients converge; that is a separate conclusion of the peer LP theorem under its additional hypotheses.
 
 The supports of the approximants are finite but may grow with the source scale and desired error. No uniform observation patch of radius \(O(R)\), coefficient localization, or finite mark budget is supplied. The spectral comparison belongs to the original translation-invariant law, not to an individual pinned posterior. The uncontrolled nonlinear deficit remains the obstacle to residual screening, full boundary saturation and a Gaussian contradiction. This dated supplement preserves the preceding text through (31); its dependency checkpoint is d0b5edf84505528d7f834175029911a9065673c9.
+
+## Initial cubic plane response, 2026-10-08
+
+This supplement gives a quantitative bound for the entire initial cubic response tensor on the selected critical scales, and then for all cubic predictors in a finite Gaussian site-observation experiment. It uses neither a power-law premise nor a spin-field scaling limit. The peer [weak-noise certificate](../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/weak-noise-cubic-certificate.md), WN11–WN20, and [weak-noise transfer](../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/weak-noise-transfer.md), WT15–WT19, at peer checkpoint 439fcf14a0e6d729b29bc23f4e132f2abed93787 supply the fixed-probe motivation. The calculation below bounds every microscopic cubic coefficient array, rather than assuming a positive signal for a fixed probe. The corrected marked cubic tensor was already identified in [matched reference, (10)](matched-reference.md#a-source-specific-sufficient-remainder). See the [independent review of both supplements](plane-erasure-prediction-review.md#initial-cubic-response-and-native-restart-review-2026-10-08).
+
+Let \(w_R(x)=f(x/R)\) be one fixed nonzero nonnegative compact smooth bulk source, or one of the fixed block sources already covered above. Use the original critical state, the finite patch \(\Pi_R\), and the selected scales. In this section normalize by the variance of this source itself:
+\[
+X=\frac{U_R}{\sqrt{V}},\quad V=E U_R^2,\quad
+\delta=\frac{\mathcal D(U_R,U_R,U_R,U_R)}{2V^2},\qquad
+P=\frac{\sum_{i\in\Pi_R}\sigma_i}{\sqrt{V_p}},\quad
+V_p=E\left(\sum_{i\in\Pi_R}\sigma_i\right)^2.
+\]
+Write \(\mathcal D=-\kappa_4\), \(h=h_R\), and \(a=a_R\). The retained selected-scale comparisons and the sharpened trace estimate [covariance flow, (53)](plane-clearing-covariance-flow.md#adapted-ridge-and-mean-prediction-gap-2026-10-08) give
+\[
+\begin{gathered}
+V\asymp R^6h,\qquad V_p\asymp R^4h,\qquad
+a\asymp(R^2h)^{-1},\qquad
+\sup_{i\in\Pi_R}\{E[X\sigma_i],E[P\sigma_i]\}\le C\sqrt h,\\
+0<ch\le\delta\le1,\qquad h\ge cR^{-3/2},\qquad
+\mathcal D(P,P,P,P)\le C\delta^{1/7},\\
+\mathcal B_3(Z):=
+a^3\sum_{i,j,k\in\Pi_R}\mathcal D(Z,\sigma_i,\sigma_j,\sigma_k)^2.
+\end{gathered}
+\tag{39}
+\]
+All ordered triples, including repeated sites, occur in this definition. The new estimates are
+\[
+\boxed{\quad
+\mathcal B_3(X)\le C\delta^{1/7},\qquad
+\mathcal B_3(P)\le C\delta^{2/35}.
+\quad}
+\tag{40}
+\]
+
+Here is the spatial calculation. The four-spin current minimum-pair bound, also used in [matched reference, (14)](matched-reference.md#fourth-and-sixth-degree-on-a-plane), gives, for \(Z=X\) or \(P\),
+\[
+\begin{aligned}
+0\le T^Z_{ijk}:=\mathcal D(Z,\sigma_i,\sigma_j,\sigma_k)
+&\le2\min\{E[Z\sigma_i]G(j,k),E[Z\sigma_j]G(i,k),E[Z\sigma_k]G(i,j)\}\\
+&\le C h^{3/2}
+\left(\frac{R}{1+d_{ijk}}\right)^{3/2},\qquad
+d_{ijk}=\max\{|i-j|_\infty,|i-k|_\infty,|j-k|_\infty\}.
+\end{aligned}
+\tag{41}
+\]
+The first line follows by summing the original four-spin switching bound against the nonnegative coefficients of \(Z\). For a repeated label it follows from \(\sigma_i^2=1\) and the same two-point GKS inequalities. In the second line choose a longest pair, use (39), and use the selected past-scale envelope \(G(i,j)\le Ch[R/(1+|i-j|_\infty)]^{3/2}\). The onsite bound is included; no covariance of a conditioned or cleared state is substituted here.
+
+For fixed \(i\), the number of ordered pairs \((j,k)\) with diameter in the unit shell at \(r\) is at most \(C(1+r)^3\). Squaring (41), summing over \(O(R^2)\) first sites, and using \(a^3\asymp R^{-6}h^{-3}\) bounds the part with \(d_{ijk}\le\varepsilon R\) by \(C(\varepsilon+R^{-1})\). On its complement use (41) for one factor and positivity for the other. Since \(\sum T^Z_{ijk}=V_p^{3/2}\mathcal D(Z,P,P,P)\), this proves, for \(R^{-1}\le\varepsilon\le1\),
+\[
+\boxed{\quad
+\mathcal B_3(Z)\le C\left[
+\varepsilon+R^{-1}
++\varepsilon^{-3/2}\mathcal D(Z,P,P,P)\right].
+\quad}
+\tag{42}
+\]
+The positive-source fourth-root inequality gives
+\(\mathcal D(X,P,P,P)\le\mathcal D(X,X,X,X)^{1/4}\mathcal D(P,P,P,P)^{3/4}\le C\delta^{5/14}\).
+For clarity, this inequality is the same one proved in peer WT19: zero-field covariance maximality in every signed field direction makes the Hessian of \(\mathcal D(w,w,w,w)\) nonnegative on the positive source cone. Convexity and fourth-degree homogeneity make its fourth root subadditive there; differentiate that triangle inequality along \(P+tX\). Zero cases follow by continuity. Choose \(\varepsilon=\delta^{1/7}\) for \(X\) and \(\varepsilon=\delta^{2/35}\) for \(P\), increasing the choices to \(R^{-1}\) when needed. Equation (39) absorbs every resulting \(R^{-1}\) term into the claimed powers. This proves (40).
+
+There is a consequence for a whole polynomial space, not just fixed smooth tests. Set \(\xi_i=\sqrt a\,\sigma_i\), \(K=E[\xi\xi^{\mathsf T}]\), \(f_0=E[X\xi]\), and observe
+\(Y=\eta+\sqrt\alpha\,\xi\), where \(\eta\) is an independent standard Gaussian vector and \(\alpha>0\). These are diagonal site observations, with their actual Ising posterior. Put
+\[
+\begin{gathered}
+u_\alpha=(I+\alpha K)^{-1}f_0,\quad
+\ell_\alpha=\sqrt\alpha\,u_\alpha^{\mathsf T}Y,\quad
+Q_R(\alpha)=E\ell_\alpha^2
+=\alpha f_0^{\mathsf T}(I+\alpha K)^{-1}f_0,\\
+\mathcal G_3(R,\alpha)
+=\sup_{\deg H\le3}\{2E[XH(Y)]-E H(Y)^2\}-Q_R(\alpha),\\
+\boxed{\quad
+0\le\mathcal G_3(R,\alpha)
+\le C\alpha^3\left[
+\delta^{1/7}+\alpha^2(1+\alpha)^4\delta^{2/35}\right].
+\quad}
+\end{gathered}
+\tag{43}
+\]
+The supremum includes all polynomial coefficients on the growing microscopic patch; they may depend on \(R,\alpha\). Spin-flip symmetry of \((X,Y)\) makes its even polynomial part orthogonal to the target and odd part, so only linear and cubic terms can improve the score.
+
+To prove (43), use a symmetric ordered coefficient tensor \(A\) for the cubic part, and subtract its projection onto the entire linear span of \(Y\). This subtraction leaves its independent Gaussian degree-three part \(\sum_{i,j,k}A_{ijk}:\eta_i\eta_j\eta_k:\) unchanged, with variance \(6\|A\|_{\rm HS}^2\). All other Gaussian degrees are orthogonal to it, even after averaging the spins. The residual \(X-\ell_\alpha\) is orthogonal to every linear record. Wick ordering at the actual covariance \(I+\alpha K\) therefore gives its covariance with this cubic as the contraction of \(-\alpha^{3/2}A\) against
+\(\mathcal D(X-\alpha u_\alpha\cdot\xi,\xi,\xi,\xi)\).
+Pair terms cancel by linear orthogonality; the independent noise has zero fourth cumulant. Cauchy–Schwarz and optimization over the cubic coefficients yield the exact finite upper bound
+\[
+\mathcal G_3(R,\alpha)
+\le\frac{\alpha^3}{6}
+\left\|\mathcal D(X-\alpha u_\alpha\cdot\xi,\xi^{\otimes3})\right\|_{\rm HS}^2.
+\tag{44}
+\]
+No invertibility estimate for a raw linear-plus-cubic spin Gram matrix is used.
+
+The uniform smoothing calculation [covariance flow, (54)–(55)](plane-clearing-covariance-flow.md#adapted-ridge-and-mean-prediction-gap-2026-10-08), applied to the original covariance, gives for every \(\alpha>0\)
+\[
+\|u_\alpha\|_\infty\le C(1+\alpha)^2/R,
+\qquad
+\sqrt a\,|(u_\alpha)_i|
+\le\frac{C(1+\alpha)^2}{\sqrt{V_p}}.
+\tag{45}
+\]
+Indeed the resolvent expansion in that proof gives \(\|(K+sI)^{-1}f_0\|_\infty\le C(s^{-1}+s^{-2}+s^{-3})/R\); put \(s=1/\alpha\) and divide by \(\alpha\). Entrywise positivity of the original fourth tensor then dominates the absolute tensor of \(u_\alpha\cdot\xi\) by \(C(1+\alpha)^2\) times that of \(P\). Apply (40) and \(\|A-B\|^2\le2\|A\|^2+2\|B\|^2\) in (44), proving (43). No sign of the regression coefficients is assumed.
+
+Consequently, on a branch with \(\delta_R\to0\), every microscopic cubic gain vanishes whenever \(\alpha_R=o(\delta_R^{-2/315})\). For example \(\alpha_R=\delta_R^{-1/315}\) gives \(\mathcal G_3=O(\delta_R^{1/35})\). This is an upper bound on a fixed polynomial degree under Gaussian site observations. It is distinct from the covariance-flow theorem for the full erasure posterior. The peer Gaussian/erasure polynomial comparison, SO25, requires a fixed finite test list and does not transfer (43)'s whole cubic class to mask-dependent predictors. Higher degrees, later conditional tensors, the complete infinite plane and \(N_R\) remain uncontrolled by this supplement.
+
+All tensors in (39)–(42) concern the prescribed infinite state with finite source and plane supports. Their finite free-box moments converge with those supports fixed. The positive trace and ridge inputs have the ordered finite-box passage already established in the covariance-flow note; hence (43) also holds on the sufficiently large outer-box tail, with uniform constants, before varying selected \(R\) and \(\alpha\). No Gaussian scaling hypothesis or convergence of a full nonlinear posterior is used.
+
+## Linear mask comparison after actual fields, 2026-10-08
+
+The peer [sparse-observation comparison, SO3–SO7](../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/sparse-observation-equivalence.md#2-a-finite-relative-bound-for-the-complete-mask-dependent-linear-class), at checkpoint 439fcf14a0e6d729b29bc23f4e132f2abed93787, already proves the zero-field relative bound for arbitrary nonuniform masks. The following is a uniform extension after arbitrary finite signed site fields and hard pins. It includes actual finite erasure and independent Gaussian site-record baselines. Standardizing by the conditional variances is essential; no positive lower bound for those variances is assumed uniformly over the fields.
+
+Work first in a finite free critical nearest-neighbor box. Condition on a baseline record \(Y_0\) whose likelihood factors over sites. Remove its pinned vertices and retain the resulting finite signed fields \(h_i\) on the remaining graph. All pair couplings remain the original nonnegative nearest-neighbor couplings. In particular independent Gaussian site observations have this form, since their likelihood's spin-square term is constant. Let \(I\subset\Pi_R\) consist of the unpinned observed sites. Write
+\[
+m_i=E[\sigma_i\mid Y_0],\quad
+C_{ij}=\operatorname{Cov}(\sigma_i,\sigma_j\mid Y_0),\quad
+v_i=C_{ii},\quad D_v=\operatorname{diag}(v_i),\quad
+c_i=\operatorname{Cov}(U,\sigma_i\mid Y_0).
+\]
+Here \(U\) is a fixed real spin linear source, independent of the fresh mask below. Pinned parts are removed by centering. Every \(v_i>0\) at finite fields. Put \(S=D_v^{-1/2}CD_v^{-1/2}\) and \(\eta_{\rm rel}=\tfrac12e^{-24\beta_c}\). The uniform assertions are
+\[
+\boxed{\qquad
+S\succeq\eta_{\rm rel}I,\qquad S_{ii}=1,
+\qquad 0\le S_{ij}\le G_H(i,j),
+\qquad S_2:=\max_{j\in I}\sum_{i\in I\setminus\{j\}}G_H(i,j)^2
+\le C_0\log(2+R).
+\qquad}
+\tag{46}
+\]
+To prove the matrix assertion, write the marginal mean at \(i\) as \(\tanh(h_i+b_i)\). The effective cavity field \(b_i\) is half the logarithm of the two partition sums with \(\sigma_i\) fixed, excluding \(h_i\). Their pointwise Boltzmann-weight ratio lies between \(e^{-12\beta_c}\) and \(e^{12\beta_c}\), so \(|b_i|\le6\beta_c\). Thus \(v_i=\operatorname{sech}^2(h_i+b_i)\). After fixing all other spins, the remaining neighbor sum \(s_i\) also satisfies \(|s_i|\le6\beta_c\). The inequality \(\cosh x/\cosh y\le e^{|x-y|}\) gives
+\[
+\operatorname{Var}(\sigma_i\mid\hbox{all other spins},Y_0)
+=\operatorname{sech}^2(h_i+s_i)\ge e^{-24\beta_c}v_i.
+\]
+Conditioning outside either checkerboard class leaves its active spins independent. Applying total variance to \(\sum_i b_i'(\sigma_i-m_i)/\sqrt{v_i}\) gives a lower bound \(e^{-24\beta_c}\) times the coefficient square sum in that class. Adding the two bounds proves \(S\succeq\eta_{\rm rel}I\).
+
+The normalized entry bound uses the one-site field-retuning argument already given in (27). The binary slope
+\[
+\frac{C_{ij}}{v_i}
+=\tfrac12\left(E[\sigma_j\mid\sigma_i=+1,Y_0]
+              -E[\sigma_j\mid\sigma_i=-1,Y_0]\right)
+\]
+does not depend on \(h_i\). Retune only that field to \(-b_i\). Its marginal variance is then one, so the same slope is the retuned covariance. FKG and [DSS Corollary 1.3](https://arxiv.org/html/2107.09243v3), followed by zero-field domain comparison after pin removal, bound it between zero and \(G_H(i,j)\). Interchanging \(i,j\) gives \(C_{ij}\le G_H(i,j)\min(v_i,v_j)\), hence \(0\le S_{ij}\le G_H(i,j)\). Finally the same infrared input used in peer SO27 gives \(G_H\le G_\infty\le C/(1+|i-j|_\infty)\); the planar square sum is logarithmic. Every constant in (46) is independent of the field magnitudes, baseline strength, pin pattern and outer box.
+
+Independently of the conditional spins and of the baseline, reveal each site of \(I\) with a fresh probability \(q\in(0,1)\), retaining the fresh mask \(B\). Define
+\[
+\begin{gathered}
+M_q=(1-q)D_v+qC,\quad u=M_q^{-1}c,\quad
+T_B=\sum_{i\in B}u_i(\sigma_i-m_i),\quad
+q_{\rm lin}=q\,c^{\mathsf T}M_q^{-1}c,\\
+E[(U-E[U\mid Y_0])T_B\mid Y_0]
+=E[T_B^2\mid Y_0]=q_{\rm lin},\qquad
+q_{\rm lin}=q(1-q)\sum_i v_i u_i^2+q^2u^{\mathsf T}Cu.
+\end{gathered}
+\tag{47}
+\]
+All coefficients may depend on the complete baseline. Let
+\(L_B=c_B^{\mathsf T}C_B^{-1}(\sigma_B-m_B)\)
+be the optimal centered linear predictor for each fresh mask, and let
+\(Q_{\rm mask}(Y_0,q)=E_B[c_B^{\mathsf T}C_B^{-1}c_B]\).
+This class permits arbitrary coefficient dependence on the entire fresh mask, but not additional dependence on its revealed values. A mask-only intercept cannot improve the centered score because the fresh mask is independent of the spins.
+
+For \(r_B=c_B-C_Bu_B\), the diagonal in (47) cancels exactly. Conditional on \(i\in B\),
+\[
+\begin{aligned}
+r_i&=\sum_{j\ne i}(q-\mathbf1_{\{j\in B\}})C_{ij}u_j,\\
+E_B\sum_{i\in B}\frac{r_i^2}{v_i}
+&=q^2(1-q)\sum_j v_j u_j^2\sum_{i\ne j}S_{ij}^2,\\
+Q_{\rm mask}(Y_0,q)-q_{\rm lin}
+&=E[|L_B-T_B|^2\mid Y_0]
+=E_B[r_B^{\mathsf T}C_B^{-1}r_B].
+\end{aligned}
+\tag{48}
+\]
+Independence of the other fresh mask bits proves the weighted second line; completing the square separately for every mask proves the third. Since \(C_B^{-1}=D_{v,B}^{-1/2}S_B^{-1}D_{v,B}^{-1/2}\), equations (46)–(48) give
+\[
+\boxed{\quad
+0\le Q_{\rm mask}(Y_0,q)-q_{\rm lin}
+\le\eta_{\rm rel}^{-1}qS_2\,q_{\rm lin}
+\le Cq\log(2+R)\,q_{\rm lin}.
+\quad}
+\tag{49}
+\]
+The first inequality uses \(q(1-q)\sum_jv_ju_j^2\le q_{\rm lin}\). If \(c=0\), both scores vanish. At \(q=0\) the mask is empty and both scores are zero; at \(q=1\) the full mask is deterministic and the two predictors coincide. An empty active set likewise contributes zero. No division by any vanishing conditional prediction score is required.
+
+Thus a fresh exponential-clock increment \(q=1-e^{-a_Rt}\) has relative error at most \(Ca_Rt\log(2+R)\), uniformly after every such native baseline. In particular it vanishes uniformly for \(0\le t\le T_R\) whenever \(a_RT_R\log R\to0\); the selected bound \(a_R\le CR^{-1/2}\) supplies the sufficient window \(T_R=o(\sqrt R/\log R)\). This is a comparison of two complete conditional linear prediction problems, centered at the actual baseline means. It gives no lower bound on either score in terms of the remaining nonlinear variance. The random optimizer and subsequent conditional tensors are not controlled by (49).
+
+For exhaustion, fix the source, the finite support of the baseline record, its field and pin realization, and the observing patch before taking free outer boxes. Finite spin atoms and their fixed finite-field tilts converge; each limiting active variance is positive. Equation (46) bounds the standardized inverses uniformly, while the raw inverses need only converge at that fixed realization. There are finitely many fresh masks at this stage. The two conditional prediction energies lie between zero and \(\operatorname{Var}(U\mid Y_0)\le\|U\|_\infty^2\). Hence averaging finite Gaussian site-record or erasure baselines also passes: each output law is a finite mixture of fixed channel laws whose weights are converging spin probabilities. Their sum supplies a common integrable bound, and the bounded energies and pointwise convergence permit dominated convergence. Only then vary the selected source scale. No infinite Gaussian-plane conditioning or infinite baseline history is passed through this argument. General Gaussian linear measurements that alter pair interactions are outside its stated scope.
+
+The new inputs in these two supplements are the selected-scale initial tensor bound (40), its complete Gaussian cubic consequence (43), and the uniform native-conditioning restart (49). The unconditioned relative mask bound is inherited from SO7; the variance standardization and growing-strength application supply its conditional extension here. The earlier proof through (38) and every historical review paragraph remain unchanged. No full-plane nonlinear recovery, all-degree posterior approximation or non-Gaussianity conclusion is asserted.
