@@ -8,19 +8,9 @@
 
 ## 同伴研究
 
-以下 unit 均为平等、可复用的研究来源。可按研究需要只读查阅各自入口、状态、论证及复核记录。采用具体结果时记录实际提交、前提与适用范围；有未同步材料时如实标明。初始化前的路线审读快照为 `b1ef5bcb74c3d31e812261248a0546358f0435d0`，后续研究可使用更新成果。
+相关研究单元位于仓库的 `research/` 下。按当前问题的需要发现相关 unit，并只读查阅其入口、状态、论证及复核记录；可参考对象及其进展以研究时的仓库内容为准。
 
-| Unit | 本仓库入口 |
-| --- | --- |
-| 原始 unit（3.1／3.2） | [ENTRY.md](../../critical-3d-ising-conformal-limit/ENTRY.md) |
-| Ultra（4.0） | [ENTRY.md](../../critical-3d-ising-conformal-limit-2/ENTRY.md) |
-| Pro 3.3.1 | [ENTRY.md](../../critical-3d-ising-conformal-limit-gpt-6-astra-pro/ENTRY.md) |
-| Pro 3.3.2 | [ENTRY.md](../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/ENTRY.md) |
-| Pro 3.3.3 | [ENTRY.md](../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/ENTRY.md) |
-| Pro 3.3.4 | [ENTRY.md](../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/ENTRY.md) |
-| Pro 3.3.5 | [ENTRY.md](../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/ENTRY.md) |
-
-其他 unit 已有边界预测、非高斯判据、键场接触分解、应力与 Ward 响应等研究。它们可提供接口与障碍线索，但不会自动证明缺陷构造或缺陷极限；也不限定本 unit 的研究方法。
+各 unit 地位平等，其成果可按需复用。采用具体结果时记录实际版本、前提与适用范围；有未同步材料时如实标明。对当前研究有影响的更新按需跟进。
 
 ## 来源
 
