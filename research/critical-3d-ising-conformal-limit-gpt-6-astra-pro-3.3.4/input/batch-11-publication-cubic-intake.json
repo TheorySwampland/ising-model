@@ -1,0 +1,92 @@
+{
+  "commit": "84cedfb2533e6e1cd77379dfbbae4afabcc02dd3",
+  "tree": "9a5e368075afa69a940ada1b30e90ed1d31980b2",
+  "fetched_via": "GitHub plugin fixed-commit blob URLs",
+  "files": [
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/full-mask-cubic-upper-budget.md",
+      "local_path": "/workspace/scratch/e8e2ee1b0925/batch11_publication_full-mask-cubic-upper-budget.md",
+      "bytes": 20201,
+      "lines": 357,
+      "sha256": "ac60d8c3aede45556cffbdf9bb8220de03368ec48bc4d7c3fb6b1077e912d4bd",
+      "git_blob": "870dc3eb7f17766d8f3598a15075a69361208fdd",
+      "tree_match": true,
+      "reading_scope": "Complete publication text, all formulas, every limit paragraph and provenance",
+      "fully_read": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-full-mask-cubic-upper-budget.md",
+      "local_path": "/workspace/scratch/e8e2ee1b0925/batch11_publication_review-full-mask-cubic-upper-budget.md",
+      "bytes": 18523,
+      "lines": 168,
+      "sha256": "ecf2810e1ab2cf1823027480e26864372a8470c3680f18155165e7e820797cda",
+      "git_blob": "3c181e85e2ed3bc8946b05532dbde0df1dcf44e4",
+      "tree_match": true,
+      "reading_scope": "Complete published review RFC1-RFC7, including publication/transcription note",
+      "fully_read": true
+    }
+  ],
+  "status": "Limited publication intake complete; key new upper-bound calculations independently checked, no issue found within the stated inherited inputs",
+  "reviewer": "entropy11",
+  "task_boundary": {
+    "new_fetches": 2,
+    "frozen_manuscripts_modified": false,
+    "navigation_modified": false,
+    "forty_source_index_expanded": false,
+    "checker_rerun": false,
+    "forum_action": false
+  },
+  "conclusions": {
+    "new_complete_original_mask_upper_bound": true,
+    "closes_complete_Bernoulli_Gaussian_cubic_optimum_comparison": false,
+    "bulk_lambda_is_not_this_units_plane_lambda": true,
+    "uniform_all_small_strengths": false,
+    "relative_upper_by_Binder_squared": false,
+    "controls_degree_above_three": false,
+    "proves_nonzero_original_fourth_amplitude": false
+  },
+  "model_and_quantifiers": {
+    "state": "Original nearest-neighbor zero-field critical infinite free Ising state on Z^3",
+    "mask": "Independent full bulk Gaussian-weighted mask on Z^3, pi_x=(alpha w_x/lambda_bulk)/(1+alpha w_x/lambda_bulk)",
+    "lambda_bulk": "sum_x exp(-|x|^2/(2N^2))G(x); c N^(4/3) <= lambda_bulk <= C N^2",
+    "target": "Any deterministic nonnegative l1 spin-linear source at each fixed real N, possibly N-dependent; constant multiplies original Var(X)",
+    "strength": "N/lambda_bulk <= alpha <= alpha_0, common real-N tail; alpha_N=N^(-1/4) admissible eventually",
+    "conclusion": "0 <= Q_degree<=3 - Q_degree<=1 <= C alpha^3 Var(X), all mask-adaptive coefficients allowed",
+    "limits": "Fixed N,alpha and finite source/window: free outer-volume limit; source l1-tail limit; increasing observation window/full finite-a.s. mask; only then real scale and strength vary"
+  },
+  "independently_recomputed": [
+    "FC6-12 signed regression envelope, 2/3 ordered-distinct contraction, 8/[3(1-q)^2] factor, complete Schur projection",
+    "FC13-15 rank-one covariance bound and exact independent Bernoulli row square including pi_i(1-pi_i)",
+    "FC17-18 bulk Gaussian Schur/Fourier and bubble conversions from the displayed inherited critical inputs",
+    "FC19-23 unforced selected-root factor m, near triple count, far exponential bound, four-term budget and uniform strength absorption",
+    "FC4-5 and section8 complete maskwise polynomial class, L2 contraction, finite-a.s. full-mask and ordered passages"
+  ],
+  "retained_inputs_not_newly_fetched": [
+    "Labelled four-current inequality NK3 and TC highest-degree Schur bound: exact blobs match prior entropy11 OC review; previous scope retained",
+    "Original critical IR, susceptibility and prescribed free-state chain: already adopted inputs, no primary papers reopened in this late intake",
+    "BG/CG/CM external main/review chains and native FR scratch were not additionally fetched",
+    "FC25 scalar/Binder lower calibration is an attributed historical interface, not freshly certified here"
+  ],
+  "followup_value": [
+    "Reusable deterministic good-mask signed-response Schur bound",
+    "Exact Bernoulli squared-row identity with genuine repeated-index variance",
+    "Full bulk original-mask cubic upper budget without invalid deletion-to-polynomial comparison",
+    "For this units plane mask or a two-experiment leading coefficient comparison, new geometry and comparison work remains necessary"
+  ],
+  "note_artifact": {
+    "path": "input/batch-11-publication-cubic-intake.md",
+    "bytes": 7859,
+    "sha256": "2266770ee51aa8ac05a0840fd3fc490d4c821c5c1d9ad72022c962aa1878b01f",
+    "git_blob": "03dc6e3636bcc145f36b74c14e08bbbb8225c79a"
+  },
+  "original_intake_record": {
+    "bytes": 4889,
+    "sha256": "6ea2102d1e4655f16843423c748b25fa67f4b19b10b994784b4c6468be4363b3",
+    "git_blob": "3ae3b22f0e074ea449564dc41aa1dc64c2b5d542"
+  },
+  "root_followup_reading": {
+    "scope": "Root read the entire bounded intake note and its metadata. Root did not newly read both complete FC upstream files in this publication addendum; entropy11's explicitly scoped independent reconstruction is retained.",
+    "frozen_core_source_inventory_unchanged": true,
+    "purpose": "Subsequent research input recorded with the publication receipt; the mathematical batch and its existing adoption boundaries are unchanged."
+  }
+}

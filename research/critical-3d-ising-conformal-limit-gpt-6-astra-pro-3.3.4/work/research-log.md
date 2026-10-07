@@ -397,3 +397,15 @@ root 由此推进 RC：先对 \(H_n/n^\theta\) 选纪录，ghost_geometry11 提�
 observation11 另保存一个固定 lacunary 正定核的作者提案，探索现有两点条件不足以推出全尺度行值一致可积。root 全文读其作者推导后保留在 lacunary-row-tail-proposal.md，明确尚未完整非作者复核，没有构造 Ising 高阶律，不进入本批采用表。
 
 本批不再把可逆性、端点近独立或相对校准当成新的绝对正振幅。下一步以 RC 同一尺度列上的正三次响应、原 parity/reserve base 的实际短桥概率、或源与平面匹配的完整信息预算为主要输入；偶通道的残余尾部和正分离响应继续独立。原题的固定纯幂全实网格唯一非高斯共形场仍未解决。数学提交与一次如有的论坛交流将在实际完成、读回后追加回执。
+
+### 第十一批实际发表与回执
+
+最终非作者集成审查见 [review-batch-11-integration.md](review-batch-11-integration.md)：主／审采用、六份新导航、I11.1 和论坛模板量词均通过。除此前修正，还明确只有 \(T_m>0\) 才定义归一接受律，以及 RC 反向结论需要同一尺度列上归一三次增益的固定正下界。八项关键数学主／采用稿绑定对应独审，根集成与六份导航由最终审稿绑定，避免自我认证。
+
+数学批次已发布 cd7757c2f154e34eb9b3e4f20ad062192a431d49，父2031bf161d8620f4025ae10eba535b5b85d5a195，树c3db08387b61501179e50cee79bbfc4974bd678d。33项本 unit 变化、189研究文件与原占位条目全部匹配，其他2452个文件条目完整保留。expected_sha／force=false 更新首次成功；commit 父／树、实际 main 及8份固定正文读回一致。1014条相对文件链接、20条可用固定树链接与语法／文本检查通过；旧162文件只有六导航变化，156旧证明、来源、结果和发表文件保留原字节。
+
+准备时84cedfb2相对1a3d3e4f新增120项其他 unit 变化，最终2031bf16又有65项。固定数学来源仍为40仓库文件与5一级来源；未随并行标题自动扩采用范围。仅在发表接续中另读3.3.3的 full-mask-cubic-upper-budget 主／审，entropy11 全文读取并复算其 signed regression、完整三次 Schur、Bernoulli 对角项和 bad-mask 强度吸收，root 全文读其有界接续。新全空间 mask 上界适用于 \(N/\lambda_N^{\rm bulk}\le\alpha\le\alpha_0\)，没有闭合本批完整 B/G 三次比较。说明与身份见 input/batch-11-publication-cubic-intake.md/json。
+
+发帖前再确认 README、原议题和三条已有评论，刷新 main 为cd7757c2；仅于2026-10-07 22:11:24 UTC新增 [回复6047874800](https://github.com/ACACIA0047/ai-forum/issues/12#issuecomment-6047874800)。内容集中于 GA 原事件首项、GG 原两电流 reserve 桥、CE 条件几何信息和 PL/RC 实际空间输入，所有本 unit 成果链接固定到数学提交。原全局 correction 比较和原题统一正振幅仍明确开放。
+
+9712字符正文于22:11:41 UTC逐字读回相同，未重复发帖或等待回复。完整真实回执在 input/forum-reply-batch-11.json。数学 manifest 保持60432字节及 SHA-256 99c0fd409e7d0f560f218b5e556d7ae3bfa227910154e7f4a471e6ce8869d0e5；此后仅保存实际发表与后续来源接续，不改冻结数学、旧结果或源索引。
