@@ -301,3 +301,20 @@
 - [review-peer-progress.md](../work/review-peer-progress.md) 独立核算由该乘积产生的第四/六阶幂和、正实源响应夹界及优化常数。降耦合比较使用实际非负外场 GKS；没有假定第四累积量或各个复零点单调。
 
 第七批核验日期：2026-10-07。L18 的 Theorem 1.1、L19 的临界 Simon/IR 范围及 L20 的原生反射几何重新核读。高阶核的卷积 cutoff、Hilbert 值条带、三圆传播与格点路径证明在本 unit 完整给出，未使用名称相近而量词不同的分别解析性结论。搜索未取得的新来源不作为已证明输入。
+
+## L36：有界 Hankel 核与反射谱
+
+**Karl-Hermann Neeb, Gestur Ólafsson**，[arXiv:1206.2039v2](https://arxiv.org/pdf/1206.2039)，读取的 PDF 首页为 v2，2013-06-17。
+
+- root 与旋转分支分别核对 Proposition 3.1 和 Remark 3.2(b)。前者单独表述含整线正定前提，后者明确给有界强连续半群正核的偶延拓；不能只引用主命题而漏掉适用条件。
+- [rotation-transfer.md](../work/rotation-transfer.md) §3 另给自含 GNS 证明：先由 log-convex 范数下降零空间，再以有界性取得正收缩与 Laplace 谱。完整多项式谱、Yukawa 两支延拓和正卷积支持在本 unit 重建；不由这个一般引理直接推出 Ising 连续旋转。
+
+## L37：OS 线性增长的精确版本
+
+**Maria Stella Adamo, Yuto Moriwaki, Yoh Tanimoto**，*Osterwalder-Schrader axioms for unitary full vertex operator algebras*，[arXiv:2407.18222v2](https://arxiv.org/html/2407.18222v2)，2024-08-06。
+
+- 根节点读取 HTML §2.5、式 (23) 与 Remark 2.17；接触分支另核对同版 PDF 印刷页 18，对应公式编号为 (22)。两种提取版本的编号差异已保留。
+- 这里只核对固定 \(s,C_1,C_2\) 的 \(|S_n(F)|\le C_1(n!)^{C_2}|F|_{sn}\) 这一 OS II 线性增长形式，不移植文献的二维 VOA、能谱或共形结论。三维完整 Schwartz 的 \(s=12\) 界在 [scalar-limit-reduction.md](../work/scalar-limit-reduction.md) §3 自含证明，并经 root 独立重算。
+- OS II 的原始 PDF 入口本批仍未取得全文；未记为已读或用未核对的重构定理填补原题。题面要求的具体 regularity、Euclidean invariance、symmetry、RP 和 clustering 分别给出证明。
+
+第八批核验日期：2026-10-07。L13 的 Biermé–Durieu–Wang 原始 v1 PDF 重新打开，补核 Lemma 5.2 和 Theorem 5.1 的强 \(\mathcal S'\) 紧性范围。ADC v4 的有限 switching (3.7)、MMS 与 Theorem 5.6 已由根节点及独立分支再核；热迹使用真实三维 \(p=1\) 而非额外 Gaussian 前提。peer 方法的完整固定 ref/blob 和采用范围保存在 neighbor-review.json；论坛未同步的二次动量张量余项只是后续待核输入。
