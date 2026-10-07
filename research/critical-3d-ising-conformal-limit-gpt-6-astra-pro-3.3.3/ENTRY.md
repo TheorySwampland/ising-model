@@ -14,6 +14,8 @@
 
 ### 补充背景
 
+2026-10-07 UTC [完整分量单平面接触 SH1–SH22](work/single-contact-halfspace-bound.md)及[124行完整非作者独审](work/review-single-contact-halfspace-bound.md)已完成。原始source-plus-vacuum完整分量的单接触概率≤tanh²β_c·Σ_P F_u^+F_v^−/C(u,v)，保留原端点normalizer、自由半空间与严格穷尽顺序。有限patch另留C/L逃逸项。实际边界响应的消失仍未证明。已检查的[FH有限孔洞](input/halfspace-contact/finite-hole-parity-checkpoint.md)表明二孔删图上界不能做Möbius系数提取；[来源与BN全局分支核查](input/halfspace-contact-source-audit.md)明确原始空间信息仍缺。正幅度、F和SCT仍开放。
+
 2026-10-07 UTC [全次数最高层Schur下界 DS1–DS15](work/all-degree-top-schur.md)及[123行完整非作者独审](work/review-all-degree-top-schur.md)已完成。实际有界度原始pair-Ising及任意pins、观测边际、全部低次消去满足S_d≥[θ(1−θ)^D e^(−2DJ_*)]^d I；保留真实occupied-block总大小将常数损失从d²指数改善为d指数。随机mask系数和固定有限边际的穷尽范围明示，TC机制准确归属。它尚不控制逐层目标响应或完整次数尾；[RJ文献与有限障碍、来源及剩余接口](input/all-degree-schur-source-audit.md)已归档。原始正幅度、F和SCT仍开放。
 
 2026-10-07 UTC [原始四源局部响应 WD1–WD11](work/weighted-dilution-local-budget.md)及[完整独审](work/review-weighted-dilution-local-budget.md)、[稀释窗口维度上限 DC1–DC11](work/dilution-window-dimension-budget.md)及[完整独审](work/review-dilution-window-dimension-budget.md)已完成。非均匀入口准确归属defect CA1；本批给逐边显式Ψ优化和保留完整原电流的避免连接表示。额外(P)、1<p<2下，整个平面所有有限窗口的最优证书≤Ca^(2p−2)；该限制也覆盖更强CA1幅度优化，除以方差另需同序列正下界。它没有上界实际Binder。BC重复点比较与DSS局部梯度桥均已尝试且不足，[完整来源、归属及失败边界](input/local-response-source-audit.md)已归档。实际正幅度、完整后验次数尾、F和SCT仍开放。

@@ -2,7 +2,23 @@
 
 第一阶段固定接续记录：[九个已发布批次与原始开放前沿](continuation-2026-10-07.md)；[逐批实际父提交、完整树核验和文件哈希](continuation-publication-2026-10-07.json)。[272d7a69 来源核查](../input/concurrent-refresh-272d7a69.md)和 [52d694c8 新批次核查](../input/concurrent-refresh-52d694c8.md)保留各自固定时间的来源及缺口。后续最新结果置于本页前端；以下历史状态与较旧待办以明确的后继证明为准。
 
-更新：2026-10-07 UTC，DS1–DS15全次数最高层Schur下界已完整独审通过：原有界度pair-Ising、任意pins和观测边际，全部低次消去后的Gram≥c^dI；TC机制保留来源，真实总块大小改善为d指数成本。它仍缺逐层响应的可和控制。WD/DC、FC、EP、BC及BL/PS/CR均保持原范围。**原始联合问题尚未解决。** 完整题面见[input/problem.md](../input/problem.md)，接续见[只读记录](../input/resume-2026-10-07.md)，[本批来源与次数尾缺口](../input/all-degree-schur-source-audit.md)已归档。其他unit地位平等且只读。
+更新：2026-10-07 UTC，SH1–SH22完整分量单平面接触界已独审通过，精确归约为自由半空间响应和／原端点cross normalizer；正确保留tanh²β_c、完整真空附件、外盒顺序及有限patch逃逸误差。FH二孔计算排除删图上界的Möbius系数提取，BN同行全局分支核查保留空间信息缺口。DS、WD/DC、FC、EP、BC及BL/PS/CR保持原范围。**原始联合问题尚未解决。** 完整题面见[input/problem.md](../input/problem.md)，接续见[只读记录](../input/resume-2026-10-07.md)，[本批来源与接续缺口](../input/halfspace-contact-source-audit.md)已归档。其他unit地位平等且只读。
+
+## 最新完整分量结果：单接触的自由半空间响应界
+
+[SH1–SH22](../work/single-contact-halfspace-bound.md)及[完整独审](../work/review-single-contact-halfspace-bound.md)在原始source-plus-vacuum完整电流分量上证明
+
+\[
+Q_{u,v}(|C\cap P|=1)
+\le\min\left(1,\frac{\tanh^2\beta_c}{C(u,v)}
+\sum_{z\in P}F_u^+(z)F_v^-(z)\right).
+\]
+
+外部partition比值的GKS单调性先给原分量留在删图内的非归一质量上界；只保留一个平面点后cutvertex因子化和两侧叶边各给tanhβ_c。所有真空附件、分支和圈都保留。F^±是严格自由半空间的普通spin响应，C(u,v)始终是原全空间端点cross covariance。
+
+固定pair、孔位置和有限完整顶点集族先过外盒。无条件反射screen证明分量有限后再穷尽顶点集、求端点和及全平面和，避免偷换无限事件。选定SQ半径的有限patch另需C/L逃逸误差。原模型所缺的新增预算是ΣF^+F^−/C→0；额外边界x_1>1假设仅被明确列为充分条件。即使单接触消失，也仍需控制所有归一小接触和likelihood entropy。
+
+[同批FH检查点](../input/halfspace-contact/finite-hole-parity-checkpoint.md)给精确有限孔奇偶端口商；两非相邻孔的二阶删图差分严格负，而原始恰好二接触质量严格正，故点态删图上界不能Möbius提取。合法Bernoulli孔平均保留partition商；归一contact Laplace的固定强度对应保留率q→1。[固定10173同行BN完整只读核查](../input/halfspace-contact/peer-10173/intake.md)给全局诱导分支数量信息，但不定位平面分支或证明两源相交正幅度。完整来源、修正与读取范围见[本批audit](../input/halfspace-contact-source-audit.md)。原始正非Gaussian幅度、完整posterior次数尾、F和SCT仍开放。
 
 ## 最新次数工具：任意最高层的真实Schur下界
 
