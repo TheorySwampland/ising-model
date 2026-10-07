@@ -37,6 +37,8 @@ Failures retained: neither arbitrary tensor normalization nor singular infinite-
 
 ## Batch 03
 
+Published commit: `9a6f54e80dde7256554c160575daefc5797b2065`. The complete forty-six-file unit inventory was verified after publication; only this unit's paths were changed by the batch.
+
 Result: [output/batch-03.md](../output/batch-03.md). The proof files and all three independent reviews are indexed there.
 
 The plane OS proof removes radial dilation and spectral assumptions. An exact two-spatial-direction pair difference then removes angular quadrature and directly accesses the cubic diagonal-traceless channel. Its Wick reference is an elementary positive second difference of the Riesz kernel, with order `s^(4 Delta + 4)` and an explicit coefficient.
@@ -49,8 +51,28 @@ Independent review corrected or clarified the sign condition on a lower bound be
 
 The sixth exact checker passes on all 512 configurations of a free three-by-three planar graph. A preliminary scan restricted to integer pair coefficients in `[-2,2]^3` found no positive connected projection; this was not interpreted as nonexistence. The structured choice `(1,-3,1)` gives a positive projection and a distinct probe `(1,-2,1)` yields a strict positive Gram lower bound. Two repeated-point zero functions verify nontrivial Wick/contact cancellation. The finite test is explicitly not a critical estimate.
 
+## Batch 04
+
+Result: [output/batch-04.md](../output/batch-04.md). This batch follows the existing anisotropic, Ward and alternative current routes through actual estimates and independent reviews.
+
+The fixed-model critical bubble divergence theorem, positive-probe tightness and MMS comparison give the necessary exponent bound `Delta <= 3/4`, without assuming a pointwise exponent already exists. The endpoint remains admissible to this argument; an arbitrary lacunary subsequence is not covered by the full-scale conclusion.
+
+Three new 3.3.4 notes were read at the pinned `9a6f54...` snapshot and independently re-proved for their actual use: field law convergence implies all Schwartz mixed moments, a common regularity bound controls complete Schwinger test functions, and real block-variance normalization gives tight nonzero subsequential fields. Those constructions are attributed to that unit. This unit adds a common prelimit seminorm, full-kernel moment convergence, and the actual auxiliary estimate `E ||Y_a - Psi_a||_-6^2 <= C a`, using the fixed critical Simon lower bound. The block norm has not been identified with a pure power.
+
+The common-translation auxiliary Ward insertion is now bounded by `O(a^2)` for fixed smooth macroscopic packets, unconditionally for the real variance-normalized auxiliary family. Higher order stencils give any prescribed even order. This preserves the full cutoff Ward quantity and does not assert microscopic residual tightness. Full fixed-power law convergence, when available, automatically gives dilation covariance; subsequences only give scale orbits. A positive-mass log-periodic Gaussian example records why the distinction matters.
+
+For the actual NN Eg source, the available absolute-value baseline is still `O(a^-4)`. A three-layer finite box disproves a signed Wick upper bound at every positive coupling, and the corresponding infinite strip has an exponentially growing actual reflection-norm/Wick ratio at fixed coupling. Perron vacuum weights were included and independently checked. These are method counterexamples, not counterexamples to the original full Z3 model.
+
+Conditional on an actual scalar law limit and its Riesz two-point distribution, all scalar moment kernels are positive densities dominated by Wick products; they have quantitative collision-mass bounds and local Lp regularity, without a claim of off-diagonal smoothness. An association proof transfers two-point decay to bounded cylinders, polynomials with an explicit logarithmic loss, and complete Schwartz tensor clustering.
+
+The exact true-current averaged crossing criterion and its positive-probe coefficient were established. Two-sided scalar powers give an augmented-cluster intersection lower bound below `Delta = 3/4`, but the comparison has the wrong direction for a true-current lower bound. A long-bridge example rules out a graph-uniform multiplicative reverse comparison. A genuine single-current occupation condition H is stated as an unproved sufficient input. A separate MMS lemma shows that full-family tightness and one nonzero separated scalar covariance supply the two-sided powers, once those scalar inputs exist.
+
+For every actual Ising law limit, Lee–Yang closure now makes non-Gaussianity equivalent to a strictly negative fourth cumulant of some fixed nonnegative compact smooth probe. The Newman product gives explicit all-moment defect bounds and nearest-zero bounds. Both the stress certificate and true-current criterion connect to this same scalar target. The nearest normalized zero can still escape to infinity; its location on the imaginary axis is not a non-Gaussian lower bound.
+
+Three additional exact checkers passed. A displayed raw remaining-moment formula was rejected by ten repeated copies of one Ising spin (`944 > 630`); the proof uses a directly established Gaussian remaining factor instead. All significant new statements have independent review files, with source applicability and failed paths retained.
+
 ## Continuation checkpoint
 
-[open-estimates.md](open-estimates.md) fixes the next two quantitative targets, N and F, with their source, normalization and limit order. The highest-value next step is an actual bound on one of these physical responses, or a genuine vanishing estimate for a nonlinear auxiliary Ward residual. Merely deriving another formal source identity will not supply that estimate.
+[open-estimates.md](open-estimates.md) fixes N/F and the alternative positive-probe/true-current targets with their normalization and limit order. Common translation has now yielded an actual vanishing estimate; the next local Ward work must address rotation, trace or local source structure. On the scalar route, stronger two-point control or an actual fourth-deficit lower bound has higher value than repeating the existing sign and augmented-current upper bounds.
 
-The complete original target remains open. These reductions do not replace the construction of a fixed-power full scalar limit, all moments, a complete source-calibrated tensor insertion, trace/virial control, collision estimates or special-conformal tail control. Any obstruction to raw probability tightness must not be misread as excluding renormalized Schwinger insertions.
+The complete original target remains open. A fixed-power nonzero full scalar limit has not been constructed; once an actual law limit exists, all Schwartz moment quantifiers are now covered by the reviewed ferromagnetic bridge. A complete source-calibrated tensor insertion, trace/virial control, higher-point off-diagonal smoothness, rotations and special-conformal tail control are still missing. Scalar collision estimates do not remove stress Ward contact terms. Any obstruction to raw probability tightness must not be misread as excluding renormalized Schwinger insertions.

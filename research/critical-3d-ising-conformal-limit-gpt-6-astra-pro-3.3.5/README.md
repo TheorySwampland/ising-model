@@ -10,6 +10,8 @@
 
 [第三批结果](output/batch-03.md) 将证书落实为有限格点的反射 Gram 不等式及两个实际各向异性响应。两个空间方向的 pair 差已有精确 Wick 公式；非高斯推论无需先构造径向谱或真实点四点函数。分离源的辅助二阶接触也已在每个固定有限矩范数中证明超代数衰减。物理反射范数及非零局部响应仍是关键未证估计。
 
+[第四批结果](output/batch-04.md) 取得固定模型的必要指数界 **\(\Delta\le3/4\)**，并把真实方差规范的非零子序列场接入精确辅助模型，给出整个负阶 Hilbert 距离均方 \(O(a)\) 的实际估计。共同平移的辅助 Ward 插入已证明 \(O(a^2)\) 消失。对已有实际场 law 极限，全部矩与共同正则性可自动传递；条件二点 Riesz 核还给全部标量核的接触质量控制及聚类。非高斯性现在有明确的等价标量目标：一个非负紧支撑探针的严格四阶缺陷，或其正确归一化后的有限 Lee–Yang 零点。应力范数的通用有符号 Wick 上界和 current 增强概率的常数反向比较均有精确失败记录。
+
 | 内容 | 主稿 | 独立复核 |
 | --- | --- | --- |
 | 耦合 Hessian、条件临界曲率、剪切与混合 | [anisotropic-response](work/anisotropic-response.md) | [first-batch review](work/review-first-batch.md) |
@@ -22,6 +24,13 @@
 | 平面 OS、球谐及两个方向的显式证书 | [plane-os-gaussian-criterion](work/plane-os-gaussian-criterion.md) | [plane criterion review](work/review-plane-os-gaussian-criterion.md) |
 | 有限格点 Gram 证书与真实光滑四点见证 | [lattice-os-certificate](work/lattice-os-certificate.md) | [lattice certificate review](work/review-lattice-os-certificate.md) |
 | 分离各向异性源、物理响应及辅助接触衰减 | [separated-source-response](work/separated-source-response.md) | [separated response review](work/review-separated-source-response.md) |
+| 邻单元全矩、正则性与方差规范的独立复核及预极限加强 | [review-neighbor-moment](work/review-neighbor-moment.md) | [scalar review](work/review-scalar-contact.md) |
+| 实际方差规范的辅助同极限与均方速率 | [variance-auxiliary](work/variance-auxiliary.md) | [cluster/auxiliary review](work/review-cluster-auxiliary.md) |
+| 连续平移、定量 Ward 插入与全尺度量词 | [translation-restoration](work/translation-restoration.md) | [translation review](work/review-translation-restoration.md) |
+| 真实最近邻各向异性范数的 Wick 支配反例 | [stress-norm-estimate](work/stress-norm-estimate.md) | [stress norm review](work/review-stress-norm-estimate.md) |
+| 全阶标量无接触测度与聚类的条件传递 | [scalar-contact](work/scalar-contact.md)、[cluster-transfer](work/cluster-transfer.md) | [scalar review](work/review-scalar-contact.md)、[cluster review](work/review-cluster-auxiliary.md) |
+| 固定幂紧性的指数障碍、真实与增强 current 交叉 | [exponent-obstruction](work/exponent-obstruction.md)、[current-intersection](work/current-intersection.md) | [exponent/current review](work/review-exponent-current.md) |
+| Lee–Yang 正探针、全部矩缺陷与非高斯等价条件 | [lee-yang-certificate](work/lee-yang-certificate.md) | [Lee–Yang review](work/review-lee-yang-certificate.md) |
 
 ## Reproduction
 
@@ -33,4 +42,4 @@
 
 ## Continuation
 
-持续记录见 [work/ledger.md](work/ledger.md)，精确待证估计与完整目标对照见 [work/open-estimates.md](work/open-estimates.md)。下一步优先对同一个实际各向异性候选证明分离反射范数界或局部两方向响应下界，并继续处理含接触 Ward 残差、完整张量、迹和特殊共形尾项。原题关于指数区间、固定幂归一化、全序列与全矩、OS 和非高斯性的量词全部保留。
+持续记录见 [work/ledger.md](work/ledger.md)，精确待证估计与完整目标对照见 [work/open-estimates.md](work/open-estimates.md)。下一步在真实各向异性 N/F、未增强的 source-current 几何、正磁化四阶缺陷及固定纯幂二点控制之间按实际估计调整投入；共同平移的宏观残差已不再是同等级缺口。完整张量、局部接触与迹、连续旋转和特殊共形尾项仍需证明。原题关于固定模型、纯幂归一化、全序列与全矩、OS 和非高斯性的量词全部保留。

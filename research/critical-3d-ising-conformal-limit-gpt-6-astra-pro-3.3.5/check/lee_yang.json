@@ -1,0 +1,169 @@
+{
+  "scope": "Exact finite zero-field ferromagnets; no claim about critical 3D scaling.",
+  "arithmetic": "fractions.Fraction; high-temperature weights 1+t*sigma_i*sigma_j",
+  "models": [
+    {
+      "name": "single_spin",
+      "configurations": 2,
+      "variance": "1",
+      "fourth_deficit": "2",
+      "positive_probe": [
+        "1"
+      ],
+      "all_checks_passed": true,
+      "orders": [
+        {
+          "order": 4,
+          "defect": "2",
+          "upper": "2"
+        },
+        {
+          "order": 6,
+          "defect": "14",
+          "upper": "30"
+        },
+        {
+          "order": 8,
+          "defect": "104",
+          "upper": "420"
+        },
+        {
+          "order": 10,
+          "defect": "944",
+          "upper": "6300"
+        },
+        {
+          "order": 12,
+          "defect": "10394",
+          "upper": "103950"
+        }
+      ]
+    },
+    {
+      "name": "three_independent_weighted_spins",
+      "configurations": 8,
+      "variance": "14",
+      "fourth_deficit": "196",
+      "positive_probe": [
+        "1",
+        "2",
+        "3"
+      ],
+      "all_checks_passed": true,
+      "orders": [
+        {
+          "order": 4,
+          "defect": "196",
+          "upper": "196"
+        },
+        {
+          "order": 6,
+          "defect": "28456",
+          "upper": "41160"
+        },
+        {
+          "order": 8,
+          "defect": "3597328",
+          "upper": "8067360"
+        },
+        {
+          "order": 10,
+          "defect": "492864736",
+          "upper": "1694145600"
+        },
+        {
+          "order": 12,
+          "defect": "77721135808",
+          "upper": "391347633600"
+        }
+      ]
+    },
+    {
+      "name": "inhomogeneous_ferromagnetic_square",
+      "configurations": 16,
+      "variance": "595/37",
+      "fourth_deficit": "578411/1369",
+      "positive_probe": [
+        "1",
+        "1/2",
+        "2",
+        "3/2"
+      ],
+      "all_checks_passed": true,
+      "orders": [
+        {
+          "order": 4,
+          "defect": "578411/1369",
+          "upper": "578411/1369"
+        },
+        {
+          "order": 6,
+          "defect": "2734934030/50653",
+          "upper": "5162318175/50653"
+        },
+        {
+          "order": 8,
+          "defect": "12776723912939/1874161",
+          "upper": "43002110397750/1874161"
+        },
+        {
+          "order": 10,
+          "defect": "70122062118100910/69343957",
+          "upper": "383793835299918750/69343957"
+        },
+        {
+          "order": 12,
+          "defect": "460918006604046600311/2565726409",
+          "upper": "3767895978056952328125/2565726409"
+        }
+      ]
+    },
+    {
+      "name": "path_with_zero_probe_weights",
+      "configurations": 16,
+      "variance": "6",
+      "fourth_deficit": "57",
+      "positive_probe": [
+        "1",
+        "0",
+        "2",
+        "0"
+      ],
+      "all_checks_passed": true,
+      "orders": [
+        {
+          "order": 4,
+          "defect": "57",
+          "upper": "57"
+        },
+        {
+          "order": 6,
+          "defect": "2784",
+          "upper": "5130"
+        },
+        {
+          "order": 8,
+          "defect": "131979",
+          "upper": "430920"
+        },
+        {
+          "order": 10,
+          "defect": "7311414",
+          "upper": "38782800"
+        },
+        {
+          "order": 12,
+          "defect": "484656969",
+          "upper": "3839497200"
+        }
+      ]
+    }
+  ],
+  "ten_repeated_labels": {
+    "left_W10_minus_S10": 944,
+    "raw_remaining_moment_RHS": "630",
+    "raw_formula_fails": true,
+    "positive_probe_Gaussian_remaining_upper": 6300
+  },
+  "all_checks_passed": true
+}

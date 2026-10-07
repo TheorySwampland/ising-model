@@ -1,0 +1,71 @@
+{
+  "status": "passed",
+  "graph": "free 3 by 2 by 2 nearest-neighbor box in Z^3",
+  "vertices": 12,
+  "edges": 20,
+  "configurations": 4096,
+  "beta": "log(2)/2; not a critical-point estimate",
+  "integer_partition_sum": 16394562,
+  "partition_polynomial_coefficients_in_exp_two_beta": [
+    2,
+    0,
+    0,
+    16,
+    28,
+    32,
+    132,
+    320,
+    450,
+    656,
+    824,
+    656,
+    450,
+    320,
+    132,
+    32,
+    28,
+    16,
+    0,
+    0,
+    2
+  ],
+  "source": "A=ab+cd-ac-bd=(a-d)(b-c), a,b,c,d=00,10,01,11",
+  "mean": "0",
+  "reflection_norm_squared": "2048/101201",
+  "wick_reference": "84934656/10241642401",
+  "connected_projection": "122324992/10241642401",
+  "norm_to_wick_ratio": "101201/41472",
+  "transfer_checks": [
+    {
+      "exp_two_beta": "3/2",
+      "eigenvalues_A_d_dprime": [
+        "225/64",
+        "1125/64",
+        "45/64"
+      ],
+      "perron_lower_bound": "390625/4096",
+      "ratio_growth_factor_lower_bound": "625/576"
+    },
+    {
+      "exp_two_beta": "2",
+      "eigenvalues_A_d_dprime": [
+        "36",
+        "108",
+        "12"
+      ],
+      "perron_lower_bound": "6561/16",
+      "ratio_growth_factor_lower_bound": "81/64"
+    },
+    {
+      "exp_two_beta": "3",
+      "eigenvalues_A_d_dprime": [
+        "576",
+        "1152",
+        "288"
+      ],
+      "perron_lower_bound": "4096",
+      "ratio_growth_factor_lower_bound": "16/9"
+    }
+  ],
+  "scope": "finite algebra and transfer eigenvector checks; no critical extrapolation"
+}

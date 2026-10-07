@@ -1,0 +1,237 @@
+{
+  "status": "passed",
+  "arithmetic": "exact fractions and Laurent polynomials",
+  "stencils": [
+    {
+      "K": 1,
+      "d_K_r": [
+        "1/2"
+      ],
+      "odd_moments_through_2K_minus_1": [
+        "1"
+      ],
+      "leading_error_c_K": "1/6",
+      "absolute_remainder_L_K": "1/6",
+      "passed": true
+    },
+    {
+      "K": 2,
+      "d_K_r": [
+        "2/3",
+        "-1/12"
+      ],
+      "odd_moments_through_2K_minus_1": [
+        "1",
+        "0"
+      ],
+      "leading_error_c_K": "-1/30",
+      "absolute_remainder_L_K": "1/18",
+      "passed": true
+    },
+    {
+      "K": 3,
+      "d_K_r": [
+        "3/4",
+        "-3/20",
+        "1/60"
+      ],
+      "odd_moments_through_2K_minus_1": [
+        "1",
+        "0",
+        "0"
+      ],
+      "leading_error_c_K": "1/140",
+      "absolute_remainder_L_K": "47/2100",
+      "passed": true
+    },
+    {
+      "K": 4,
+      "d_K_r": [
+        "4/5",
+        "-1/5",
+        "4/105",
+        "-1/280"
+      ],
+      "odd_moments_through_2K_minus_1": [
+        "1",
+        "0",
+        "0",
+        "0"
+      ],
+      "leading_error_c_K": "-1/630",
+      "absolute_remainder_L_K": "1957/198450",
+      "passed": true
+    },
+    {
+      "K": 5,
+      "d_K_r": [
+        "5/6",
+        "-5/21",
+        "5/84",
+        "-5/504",
+        "1/1260"
+      ],
+      "odd_moments_through_2K_minus_1": [
+        "1",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "leading_error_c_K": "1/2772",
+      "absolute_remainder_L_K": "5141/1122660",
+      "passed": true
+    },
+    {
+      "K": 6,
+      "d_K_r": [
+        "6/7",
+        "-15/56",
+        "5/63",
+        "-1/56",
+        "1/385",
+        "-1/5544"
+      ],
+      "odd_moments_through_2K_minus_1": [
+        "1",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "leading_error_c_K": "-1/12012",
+      "absolute_remainder_L_K": "317143/144074700",
+      "passed": true
+    },
+    {
+      "K": 7,
+      "d_K_r": [
+        "7/8",
+        "-7/24",
+        "7/72",
+        "-7/264",
+        "7/1320",
+        "-7/10296",
+        "1/24024"
+      ],
+      "odd_moments_through_2K_minus_1": [
+        "1",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "leading_error_c_K": "1/51480",
+      "absolute_remainder_L_K": "339463219/313053741000",
+      "passed": true
+    },
+    {
+      "K": 8,
+      "d_K_r": [
+        "8/9",
+        "-14/45",
+        "56/495",
+        "-7/198",
+        "56/6435",
+        "-2/1287",
+        "8/45045",
+        "-1/102960"
+      ],
+      "odd_moments_through_2K_minus_1": [
+        "1",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "leading_error_c_K": "-1/218790",
+      "absolute_remainder_L_K": "4470608581/8217660701250",
+      "passed": true
+    },
+    {
+      "K": 9,
+      "d_K_r": [
+        "9/10",
+        "-18/55",
+        "7/55",
+        "-63/1430",
+        "9/715",
+        "-2/715",
+        "9/20020",
+        "-9/194480",
+        "1/437580"
+      ],
+      "odd_moments_through_2K_minus_1": [
+        "1",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "leading_error_c_K": "1/923780",
+      "absolute_remainder_L_K": "2775888997787/10027372202347500",
+      "passed": true
+    },
+    {
+      "K": 10,
+      "d_K_r": [
+        "10/11",
+        "-15/44",
+        "20/143",
+        "-15/286",
+        "12/715",
+        "-5/1144",
+        "15/17017",
+        "-5/38896",
+        "5/415701",
+        "-1/1847560"
+      ],
+      "odd_moments_through_2K_minus_1": [
+        "1",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "leading_error_c_K": "-1/3879876",
+      "absolute_remainder_L_K": "78923988980371/553973747363536500",
+      "passed": true
+    }
+  ],
+  "central_difference_sharpness": {
+    "field": "Z(x)=2cos(x_1+Theta)+2cos(3x_1+3Theta), Theta uniform",
+    "real_probes": [
+      "Z(f)=cos(Theta)",
+      "Z(g)=sin(3Theta)"
+    ],
+    "E_sin1_cos1_squared_sin3": "1/8",
+    "E_cos1_cubed_cos3": "1/8",
+    "laurent_cubic_identity": "passed",
+    "R4_real_exact": "sin(a)^3/(2a)",
+    "R4_real_taylor_coefficients_by_power_of_a": {
+      "0": "0",
+      "2": "1/2",
+      "4": "-1/4",
+      "6": "13/240"
+    },
+    "R4_real_over_a_squared_limit": "1/2",
+    "complex_witness_in_manuscript": "-4*i*sin(a)^3/a",
+    "complex_witness_over_a_squared_limit": "-4*i",
+    "passed": true
+  }
+}

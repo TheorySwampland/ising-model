@@ -141,3 +141,75 @@
 第三批的平面与两方向证书继续使用 L14 的同一规范。其有限格点版本只依赖直接证明的共同反射正形式；不需要以完整径向或共形重构作为非高斯不等式的前提。
 
 已核验来源提供了可执行的重整化结构与明确反误用条件；没有一个来源替本单元完成固定三维 Ising 的原始目标。文献导出的工作判断见 [文献路线](../work/literature-route.md)。有限状态换元障碍的一个精确处理见 [辅助场表示](../work/auxiliary-field.md)；该处理是本单元重算的 Gaussian 恒等式，不声称其技巧本身具有文献首创性。
+
+## L17：非负磁化射线的任意有限图 GHS
+
+**Federico Camia, Christophe Garban, Charles M. Newman**, *Planar Ising magnetization field I. Uniqueness of the critical scaling limit*, [arXiv:1205.6610v5](https://arxiv.org/html/1205.6610v5)。
+
+- 直接核对 Theorem 3.6：所引用的 GHS 不等式对任意有限铁磁图和非均匀非负外场成立。本单元只使用这一有限图定理，不使用二维标度构造。
+- [矩桥接复核](../work/review-neighbor-moment.md) 对固定正探针的外场射线积分，独立重推亚 Gaussian 生成函数界。有限体积到无限 Schwartz 和的极限顺序另行证明。
+
+## L18：协方差比较的适用方向
+
+**Jian Ding, Jian Song, Rongfeng Sun**, *A new correlation inequality for Ising models with external fields*, [arXiv:2107.09243v3](https://arxiv.org/html/2107.09243v3)。
+
+- 核对 Corollary 1.3 和 Remark 1.4。零外场相关提供可用的协方差上界；GHS 的非负外场射线不自动等同于任意有符号场射线上的逐参数单调性。
+- 该源用于核查一般有限图磁化界，未提供本题所需的有符号 Eg 反射范数估计。
+
+## L19：最近邻临界二点下界、MMS 和三维 bubble 发散
+
+**Hugo Duminil-Copin, Romain Panis**, *New lower bounds for the (near) critical Ising and φ⁴ models’ two-point functions*, arXiv:2404.05700v2，2025-01-10，CMP 接受版本。
+
+- [HTML v2](https://arxiv.org/html/2404.05700v2)；[PDF v2](https://arxiv.org/pdf/2404.05700v2)。核对模型 (1.1)–(1.3) 为自由边界最近邻极限，范数约定为 ℓ∞。
+- 脚注 1 的 MMS 轴向比较、(1.6) 实空间红外上界、(1.7) 临界 Simon 下界适用于本固定模型。后者给真实块方差 Γ_L²≥cL⁴，是本单元辅助同极限均方 O(a) 的实际输入。
+- Theorem 1.8 无需预设 η 存在即证明 d=3、4 的临界 bubble 发散。本单元将其与正探针紧性和 MMS 组合，得固定纯幂紧性必有 Δ≤3/4；这不是直接移用以 η 存在为前提的 Theorem 1.5。
+- Theorem 1.3 证明中的 (1.17) 为标量反射差分界；不能对它作有符号四点替换来证明应力 N。Remark 1.9 的 B_{16R}²≥c log R 允许 Δ=3/4 端点。
+- 已核到 HTML 与成功读取的 PDF 在后续式编号上有一位差异：HTML 证明末式 (1.41)、Remark (1.42)，PDF 对应 (1.40)、(1.41)。引用以定理/Remark 名称与公式内容共同定位。
+
+## L20：精确 switching 与增强簇访问界
+
+**Michael Aizenman, Hugo Duminil-Copin**, *Marginal triviality of the scaling limits of critical 4D Ising and φ⁴ models*, arXiv:1912.07973v4，2021-06-17；Annals of Mathematics **194** (2021), 163–235。
+
+- [HTML v4](https://arxiv.org/html/1912.07973v4)；[PDF v4](https://arxiv.org/pdf/1912.07973v4)；[期刊页面](https://annals.math.princeton.edu/2021/194-1/p03)。逐式核对 Lemma 3.3、(3.6)、四点 (3.11)、Appendix A 的 Lemma A.1、Corollary A.2、Proposition A.3、(A.10)–(A.11)。这些有限图概率恒等式及访问界没有 d=4 限制。
+- 本单元使用有限图着色切换独立证明全阶 Gaussian 支配，特别补足全部重复标签；增强簇的二阶矩计算严格区分真实事件与加无源电流后的事件。
+- 主文显示式 (6.44) 的 raw S_{2n−4} 剩余因子不能按字面对重复标签使用：十个同点 Ising 自旋给 944>630。该问题保留在 [Lee–Yang 审计](../work/lee-yang-certificate.md)，本单元不用它。L21、L23 中对应安全版本使用 Wick 剩余因子。
+- 四维 Gaussian 标度定理不能移用于三维最近邻模型；bubble 发散也不是该定理的反向非高斯判据。
+
+## L21：effective dimension 条件与真实/增强事件方向
+
+**Romain Panis**, *Triviality of the scaling limits of critical Ising and φ⁴ models with effective dimension at least four*, arXiv:2309.05797v2，2025-04-30。
+
+- [HTML v2](https://arxiv.org/html/2309.05797v2)。核对 Corollary 3.3 的 MMS、Propositions 4.7–4.8、(4.17) 的真实 U₄ 概率、(4.18) 的 q_true≤q_aug，以及 Appendix C 的有限 bubble 充分条件。
+- Theorem 1.9 / Corollary 1.11 的三维例子具有 |x|^{-9/2} 长程尾；Theorem 7.1 同样需要明确的两侧长程耦合假设。仅假定最近邻模型某候选 Δ=3/4，不符合这些假设。
+- 该版本引言脚注 4 明确将三维最近邻 non-triviality 列为未解；这里只据其核验范围定位瓶颈，不将文献状态当成不可解性定理。
+
+## L22：Lee–Yang 规范乘积与 Gaussian 等价条件
+
+**Charles M. Newman**, *Inequalities for Ising Models and Field Theories which Obey the Lee-Yang Theorem*, Communications in Mathematical Physics **41**, 1–9 (1975)。
+
+- 已完整读取[原论文扫描 PDF](https://fig.if.usp.br/~marchett/rg/inequalities-ising-models-field-theories-which-obey-lee-yang-theorem_newman.pdf)。Theorem 1 对非负权重的射线给纯虚零点；Proposition 2 给含非负 Gaussian 因子的规范乘积；Theorems 3、5、7、10 分别涉及累积量、矩、最近零点和场闭性。
+- [lee-yang-certificate.md](../work/lee-yang-certificate.md) 对本模型真实自由体积/Schwartz 极限重新证明闭性，随后给全矩缺陷的逐系数常数、正紧支撑见证以及 h=s_a z 的归一化关系。经典 Gaussian 判据不主张首创。
+- Lee–Yang 零点落在虚轴不提供归一化零点高度的统一上界；因此不能用该定理单独完成本题非高斯性。
+
+## L23：高阶 Gaussian 缺陷的安全剩余因子
+
+**Michael Aizenman**, *A geometric perspective on the scaling limits of critical Ising and φ⁴_d models*, arXiv:2112.04248v3，2022-10-03。
+
+- [HTML v3](https://arxiv.org/html/2112.04248v3)。直接核对 Proposition 7.2 的显示式 (7.1)，右侧是 Gaussian/Wick 剩余因子；同文稍后的显示式 (7.6) 又有 raw-moment 写法，本单元不使用后者。
+- 这一来源支持 L20 的公式使用审计。实际采用的单正探针全矩缺陷界由 L22 规范乘积和本单元逐系数望远镜重新证明，不依赖有疑点的显示式。
+
+## L24：有限铁磁关联性
+
+**C. M. Fortuin, P. W. Kasteleyn, J. Ginibre**, *Correlation inequalities on some partially ordered sets*, Communications in Mathematical Physics **22**, 89–103 (1971)。
+
+- [出版方/DOI](https://doi.org/10.1007/BF01651330) 已核元数据及摘要，未把未取得的 PDF 当作逐页核验。所需有限 Ising association 在 [cluster-transfer.md](../work/cluster-transfer.md) 中由单调热浴更新直接给出完整证明。
+- 对两个有界 Lipschitz 柱函数，四个单调协方差给常数 1 的协方差上界，之后的多项式和完整张量聚类由本单元独立推导。
+
+## L25：自由态单调耗尽的 GKS 形式
+
+**D. G. Kelly, S. Sherman**, *General Griffiths' Inequalities on Correlations in Ising Ferromagnets*, Journal of Mathematical Physics **9**, 466–484 (1968)。
+
+- [DOI](https://doi.org/10.1063/1.1664600)。本轮出版社全文与 DOI 重定向返回不可获取，未声称读取正文。
+- [translation-restoration.md](../work/translation-restoration.md) 第 8 节用两副本的 (σ+τ)/2、(σ−τ)/2 展开直接补全所需有限零场 GKS 协方差非负性，并据此证明自由态的耗尽独立与格点平移不变。
+
+第四批检索/核验日期仍为 2026-10-07。其他 current 路线查阅的数值 bootstrap、作者综述及其未用范围，连同无法取得的扫描来源，逐项保存在 [current-intersection.md](../work/current-intersection.md) 的来源表；没有将其移作固定三维模型的已证非高斯下界。
