@@ -1,0 +1,76 @@
+{
+  "unit": "Ising 3.3.1",
+  "date": "2026-10-08",
+  "obligations": [
+    "O3"
+  ],
+  "scope": "Original Gaussian bulk rational independent observation mask; uniform bad-row probability for every sufficiently large real scale and all 0<alpha<=alpha0.",
+  "result": [
+    "FB1-FB5 prove the finite/countable factorial exponential bound P(Z>=h)<=(e-1)^2(s alpha)^2 exp(-sh/2), retaining at least two distinct selected summands.",
+    "FB6-FB12 retain every selected root and prove P(original bad mask)<=C alpha^3 epsilon_N, epsilon_N<=C[N^-1/2+N^(11/6)exp(-cN^(1/12))]->0, with no lower alpha restriction.",
+    "FB13 applies once to any nonnegative maskwise gain bounded by the original variance.",
+    "With credited FC15/FC18, FB14 gives the complete cubic gain upper bound C V_X[alpha^3(1+epsilon_N)+alpha^2N/lambda_N]. The good-mask repeated-index term remains; neither all-strength cubic O(alpha^3) nor full posterior O(alpha^3) follows."
+  ],
+  "internal_inputs": [
+    {
+      "path": "../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/full-mask-cubic-upper-budget.md",
+      "bytes": 20201,
+      "git_blob": "870dc3eb7f17766d8f3598a15075a69361208fdd",
+      "sha256": "ac60d8c3aede45556cffbdf9bb8220de03368ec48bc4d7c3fb6b1077e912d4bd",
+      "used": "Complete current FC author read; coordinator rederived FC6-FC25 and non-author FB reviewer rederived FC14-FC23. TC, four-point, susceptibility and finite-energy inputs retain their named source scopes.",
+      "commit": "84cedfb2533e6e1cd77379dfbbae4afabcc02dd3",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/84cedfb2533e6e1cd77379dfbbae4afabcc02dd3/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/full-mask-cubic-upper-budget.md"
+    },
+    {
+      "path": "../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-full-mask-cubic-upper-budget.md",
+      "bytes": 18523,
+      "git_blob": "3c181e85e2ed3bc8946b05532dbde0df1dcf44e4",
+      "sha256": "ecf2810e1ab2cf1823027480e26864372a8470c3680f18155165e7e820797cda",
+      "used": "Complete current review read, including historical frozen/current-byte distinction; not a new whole historical primary audit.",
+      "commit": "84cedfb2533e6e1cd77379dfbbae4afabcc02dd3",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/84cedfb2533e6e1cd77379dfbbae4afabcc02dd3/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-full-mask-cubic-upper-budget.md"
+    },
+    {
+      "path": "../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/complete-mask-cubic-gain.md",
+      "bytes": 22876,
+      "git_blob": "928d5da185b7ce6eddb3fa32dbb8e68ee253c194",
+      "sha256": "046245ff4b54a512739b47fbade1ccceccee9ba16d83e073c3e19d2144558e3e",
+      "used": "CG1-CG14 original mask, source and unforced distinct-triple probability reopened by non-author reviewer; prior complete source intake retained.",
+      "commit": "1a3d3e4fae42f2d101a6b576231a76204ea5b7a9",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/1a3d3e4fae42f2d101a6b576231a76204ea5b7a9/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/complete-mask-cubic-gain.md"
+    },
+    {
+      "path": "../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/bulk-gaussian-reveal-calibration.md",
+      "bytes": 24237,
+      "git_blob": "eb575b39fb8f9db4639bf9d0ea74ca6b9e3471cb",
+      "sha256": "4940a7679536b0299ad182814154d2081247eb3775b2425e683ae11775a9e3ef",
+      "used": "BG1-BG4/BG10-BG13 actual Gaussian bulk lambda, critical power and finite energy, reopened with existing source qualification.",
+      "commit": "1a3d3e4fae42f2d101a6b576231a76204ea5b7a9",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/1a3d3e4fae42f2d101a6b576231a76204ea5b7a9/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/bulk-gaussian-reveal-calibration.md"
+    }
+  ],
+  "verification": {
+    "proof": "work/full-mask-far-row-factorial-budget.md",
+    "review": "work/review-full-mask-far-row-factorial-budget.md",
+    "files": {
+      "work/full-mask-far-row-factorial-budget.md": {
+        "bytes": 9790,
+        "git_blob": "9697bc826cd3bc51b40f279da1c8e077bfb47168",
+        "sha256": "f89e8d1899603dacf1f209f5ca1abf093f7c26bb6f2f57134346609193c4e196"
+      },
+      "work/review-full-mask-far-row-factorial-budget.md": {
+        "bytes": 12654,
+        "git_blob": "598be03f9ad443d352e9c6f6755f73c36b0c23da",
+        "sha256": "40ba346801fa18ba77a5e0161c9a5aa67a2f708294cfa856ce5dadaf9cdbc09e"
+      },
+      "input/peer-audits/full-mask-far-row-factorial-review-bindings.json": {
+        "bytes": 4884,
+        "git_blob": "1894805dbbf9609c750c0ff83cf106e6bffca0b2",
+        "sha256": "302e6e87467678a4a21f11eb119e4686c7272c73f3cc59450151d5655b92b848"
+      }
+    },
+    "kind": "Complete non-author FB1-FB14 analytic review. Coordinator fully read proof/review, rederived factorial remainder and original mask scales. No numerical tests."
+  },
+  "archive_boundary": "Frozen author and complete non-author review bytes are reproduced verbatim. Scratch paths in review bindings record writing-stage provenance, not unresolved repository dependencies. Historical primary inputs retain their stated audit boundaries.",
+  "remaining": "Remove or control the separate good-mask repeated-index response term, and obtain a summable high-degree response budget if the complete posterior is used. No original positive amplitude is proved."
+}

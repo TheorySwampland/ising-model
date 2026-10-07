@@ -1,0 +1,93 @@
+{
+  "unit": "Ising 3.3.1",
+  "date": "2026-10-08",
+  "obligations": [
+    "O3"
+  ],
+  "scope": "Actual critical fixed nonnegative compact smooth self-source, no radial condition, and a fixed positive-core hub cube. Outer free-volume limit at each fixed scale precedes large real scales.",
+  "result": [
+    "OC2-OC7 retain the exact correlated-pair source mixture, physical repeated marks and D_n C_n=2 sum_z T_n,z>=sum_z F_n L_n>=2 S_n.",
+    "OC8-OC12 use MS fixed-dilation variance/susceptibility and PC2 scalar positive-source comparison to prove liminf_n C_n,R>=c_f chi_R in a positive-core cube that need not contain the entire source.",
+    "OC13-OC14 give B_AR<=C_A sqrt(chi_R), so the exact conditional union-component occupation/bubble ratio diverges. No lower susceptibility power is required.",
+    "OC15 bounds only the specified product-seed certificate with its exact occupation divisor by C chi_R/R^3<=C/R. It does not upper-bound the actual normalized deficit, stronger shifted-deficit numerator, intersections, pivotal counts or Gamma."
+  ],
+  "internal_inputs": [
+    {
+      "path": "input/peer-audits/current-localization-173-source.txt",
+      "bytes": 12496,
+      "git_blob": "6474e76899df1989d1ba200a30d3453a69f452e6",
+      "sha256": "1be17bb95e4c65308afcbf2a59c63c1dbc598c7de6693fc2405253719c7bb243",
+      "used": "Complete arbitrary-label sharper localization and exact source-mixture occupation; independently reconstructed by coordinator and the complete OC reviewer.",
+      "origin": {
+        "repository_path": "research/critical-3d-ising-conformal-limit-defect/work/current-localization.md",
+        "commit": "1739c5b956c9a7c87cc5c6dfc84eecf7c0145c9a",
+        "url": "https://github.com/ACACIA0047/ising-model/blob/1739c5b956c9a7c87cc5c6dfc84eecf7c0145c9a/research/critical-3d-ising-conformal-limit-defect/work/current-localization.md",
+        "archive": "Exact old peer bytes, stored as text without rewriting its relative writing-stage links. The archive is introduced by this own-unit batch."
+      }
+    },
+    {
+      "path": "../critical-3d-ising-conformal-limit-defect/msg/current-localization-proof-review.md",
+      "bytes": 5188,
+      "git_blob": "7fbc47473928875929506fb7e84d22666efff111",
+      "sha256": "429fc7104ce47f35abfd9616556785011f39f8a0ebe4bcfa06167d39f1a989bb",
+      "used": "Complete detailed peer review read; its distinct-mark boundary retained. Canonical repeated-mark proof independently reconstructed here rather than inferred from that label.",
+      "commit": "1739c5b956c9a7c87cc5c6dfc84eecf7c0145c9a",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/1739c5b956c9a7c87cc5c6dfc84eecf7c0145c9a/research/critical-3d-ising-conformal-limit-defect/msg/current-localization-proof-review.md"
+    },
+    {
+      "path": "work/ordinary-fold-mesoscopic-source-separation.md",
+      "bytes": 13754,
+      "git_blob": "7561d5417e1bf8fe1140139ada40ab6290694c3d",
+      "sha256": "8dfb8091e30cbc05bdde1a392386517c14d1dee7418305b2feeb40c2d5ba1414",
+      "used": "MS4-MS8 original susceptibility divergence, infrared upper bound, fixed dilation and compact-source variance comparison. Retained historical primary audit scope.",
+      "commit": "2031bf161d8620f4025ae10eba535b5b85d5a195",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/2031bf161d8620f4025ae10eba535b5b85d5a195/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ordinary-fold-mesoscopic-source-separation.md"
+    },
+    {
+      "path": "work/positive-source-clock-and-defect-adoption.md",
+      "bytes": 12381,
+      "git_blob": "3571a9631fc76917a80bf74ad92fb48e89237c91",
+      "sha256": "f7c44e4cdaa8b8fe6e3a6ad11da616aa42fbce76fe639607e67eda2a3e3dc0aa",
+      "used": "PC2 unnormalized positive-source fourth-root comparison, not a current source-law transfer.",
+      "commit": "2031bf161d8620f4025ae10eba535b5b85d5a195",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/2031bf161d8620f4025ae10eba535b5b85d5a195/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/positive-source-clock-and-defect-adoption.md"
+    }
+  ],
+  "primary_reopened": {
+    "url": "https://www.ihes.fr/~duminil/publi/2021XORII.pdf",
+    "location": "Section3.2 Lemma3.3, printed page17",
+    "scope": "Added first-source set must lie inside the target set. The needed A=az subset {a,z} satisfies the original statement. Same-graph cluster factorization/GKS only; no unrestricted current FKG or planar scaling theorem."
+  },
+  "verification": {
+    "proof": "work/critical-collision-occupation-budget.md",
+    "review": "work/review-critical-collision-occupation-budget.md",
+    "supplementary_review": "work/review-critical-collision-occupation-stress-check.md",
+    "files": {
+      "work/critical-collision-occupation-budget.md": {
+        "bytes": 12855,
+        "git_blob": "c63824888ac55f4063728e43da1e10a592d3295f",
+        "sha256": "7c41d07541d86e864e59c92872ba75f2538e3f90132b910a8f10ebecf20f87d9"
+      },
+      "work/review-critical-collision-occupation-budget.md": {
+        "bytes": 16132,
+        "git_blob": "ca12d43445d50f0feb436b27764ddfc3c6705807",
+        "sha256": "d73bda32fa154b0fcf36a93a675d871e59374cf3ee79a04e2092059266d1813f"
+      },
+      "work/review-critical-collision-occupation-stress-check.md": {
+        "bytes": 8999,
+        "git_blob": "4b8c3574b9d051b8ff9269c58898837c5eea40f5",
+        "sha256": "e3f8c544ce4aec6a8938c752ea53acbc8fb230ae5f6318ce0dda0210f313fa5e"
+      },
+      "input/peer-audits/critical-collision-occupation-review-bindings.json": {
+        "bytes": 7034,
+        "git_blob": "db3f7ee68aa7f44f0511628aecac6158611898d1",
+        "sha256": "34179fd0811046f69e22ea2c9968b13477654a062fa6b7c787edcc619cd87cd4"
+      }
+    },
+    "kind": "Complete non-author OC1-OC15 review plus a separate bounded independent stress-check. Coordinator fully read all three and reconstructed normalization, positive-core cancellation, bubble split and exact-divisor limit."
+  },
+  "concurrent_related_result": "The already published defect-unit shifted-seed result at94a540d proves related radial source-containing occupation and product-certificate conclusions. OC was independently prepared from the earlier1739c5b localization. Its distinct contribution is arbitrary nonradial same-profile positive-core windows and the B_AR<=C sqrt(chi_R) comparison; self-source alone is not a new mechanism. Neither source/window theorem contains the other as stated.",
+  "related_work_record": "input/sources/current-localization-and-cubic-budget-intake.json",
+  "archive_boundary": "Frozen author and complete non-author review bytes are reproduced verbatim. Scratch paths in review bindings record writing-stage provenance, not unresolved repository dependencies. Historical primary inputs retain their stated audit boundaries. The original1739c5b canonical bytes are preserved explicitly;94a540d adds only two navigation lines to that local proof. The later peer occupation theorem is adopted with exact scope in the related-work record.",
+  "remaining": "A positive original collective fourth amplitude. No conclusion for four arbitrary disjoint source profiles in a core-only window or for arbitrary changing hub weights follows."
+}

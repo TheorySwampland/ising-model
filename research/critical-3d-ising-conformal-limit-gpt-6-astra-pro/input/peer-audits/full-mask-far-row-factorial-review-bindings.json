@@ -1,0 +1,93 @@
+{
+  "unit": "Ising 3.3.1",
+  "date": "2026-10-08",
+  "reviewer": "survey_early",
+  "independence": "Full non-author analytic review; reviewer independently reconstructed finite factorial remainder, countable limit, selected-root probability and FC14 repeated-index limitation.",
+  "verdict": "PASS unchanged for FB1-FB14, attribution and all limit paragraphs",
+  "review": {
+    "path": "peer-read/review-full-mask-far-row-factorial-budget.md",
+    "identity": {
+      "bytes": 12654,
+      "lines": 168,
+      "sha256": "40ba346801fa18ba77a5e0161c9a5aa67a2f708294cfa856ce5dadaf9cdbc09e",
+      "git_blob": "598be03f9ad443d352e9c6f6755f73c36b0c23da"
+    }
+  },
+  "source_scope": [
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/full-mask-cubic-upper-budget.md",
+      "ref": "84cedfb2533e6e1cd77379dfbbae4afabcc02dd3",
+      "identity": {
+        "bytes": 20201,
+        "lines": 357,
+        "sha256": "ac60d8c3aede45556cffbdf9bb8220de03368ec48bc4d7c3fb6b1077e912d4bd",
+        "git_blob": "870dc3eb7f17766d8f3598a15075a69361208fdd"
+      },
+      "read_scope": "Complete FC1-FC25, all limit paragraphs and adoption provenance. FC14-FC23 independently reconstructed."
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-full-mask-cubic-upper-budget.md",
+      "ref": "84cedfb2533e6e1cd77379dfbbae4afabcc02dd3",
+      "identity": {
+        "bytes": 18523,
+        "lines": 168,
+        "sha256": "ecf2810e1ab2cf1823027480e26864372a8470c3680f18155165e7e820797cda",
+        "git_blob": "3c181e85e2ed3bc8946b05532dbde0df1dcf44e4"
+      },
+      "read_scope": "Complete current review, including distinct frozen historical identities and historical-source boundaries."
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/complete-mask-cubic-gain.md",
+      "ref": "1a3d3e4fae42f2d101a6b576231a76204ea5b7a9",
+      "identity": {
+        "bytes": 22876,
+        "lines": 392,
+        "sha256": "046245ff4b54a512739b47fbade1ccceccee9ba16d83e073c3e19d2144558e3e",
+        "git_blob": "928d5da185b7ce6eddb3fa32dbb8e68ee253c194"
+      },
+      "read_scope": "CG1-CG14 and their proof text reopened. Pin credited through FC; materialized exact blob rehashed, no fresh fetch of this historical commit."
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/bulk-gaussian-reveal-calibration.md",
+      "ref": "1a3d3e4fae42f2d101a6b576231a76204ea5b7a9",
+      "identity": {
+        "bytes": 24237,
+        "lines": 484,
+        "sha256": "4940a7679536b0299ad182814154d2081247eb3775b2425e683ae11775a9e3ef",
+        "git_blob": "eb575b39fb8f9db4639bf9d0ea74ca6b9e3471cb"
+      },
+      "read_scope": "Opening/source section, BG1-BG4 and BG10-BG13 proof text reopened. Pin credited through FC; materialized exact blob rehashed, no fresh fetch of this historical commit."
+    }
+  ],
+  "checks": {
+    "finite_H2": "Exact nonnegative sum over distinct subsets of size at least two; E H2<=A^2 exp(A)/2; x>=3 gives pointwise H2>=exp(sZ)/2.",
+    "countable": "Monotone nonnegative subset expansion; E Z finite implies Z finite almost surely and all subtracted sums converge. No finite expected number of selections required by lemma.",
+    "strength": "alpha0<=eta/[16(e-1)] implies required alpha<=h/[2(e-1)]; scale threshold sh>=3 is independent of alpha.",
+    "selected_roots": "Far row excludes root bit; each possible root keeps its inclusion probability in the countable union.",
+    "near_rows": "Ordered distinct root/neighbor/neighbor count yields C m (alpha L^3/lambda)^2.",
+    "uniform_rate": "P(bad)<=C alpha^3 epsilon_N with epsilon_N<=C[N^-1/2+N^(11/6) exp(-cN^(1/12))]->0.",
+    "remaining_good_term": "Exact Bernoulli repeated-index variance remains and gives alpha^2 N/lambda; no all-strength complete cubic O(alpha^3) conclusion.",
+    "ordered_limits": "Original covariance/mask fixed; finite source+window, then free outer box, positive summable source tail, full mask window, then N/alpha variation."
+  },
+  "no_fresh_historical_primary_audit": true,
+  "numerical_tests_run": false,
+  "repository_or_remote_mutations": false,
+  "requested_corrections": [],
+  "scope_limitations": [
+    "No positive original limiting fourth amplitude.",
+    "No all-strength complete-cubic O(alpha^3) theorem.",
+    "No complete nonlinear-posterior O(alpha^3) theorem.",
+    "No O1-O5 closure.",
+    "No full re-audit of upstream susceptibility/infrared or coercivity primary proofs."
+  ],
+  "author_identity": {
+    "path": "peer-read/full-mask-far-row-factorial-budget.md",
+    "identity": {
+      "bytes": 9790,
+      "lines": 277,
+      "sha256": "f89e8d1899603dacf1f209f5ca1abf093f7c26bb6f2f57134346609193c4e196",
+      "git_blob": "9697bc826cd3bc51b40f279da1c8e077bfb47168"
+    },
+    "name": "root"
+  }
+}

@@ -1,0 +1,130 @@
+{
+  "unit": "Ising 3.3.1",
+  "date": "2026-10-08",
+  "verdict": "PASS unchanged for OC1-OC15 and source/limit scope",
+  "reviewer": "survey_early",
+  "author": {
+    "name": "root",
+    "path": "peer-read/critical-collision-occupation-budget.md",
+    "identity": {
+      "bytes": 12855,
+      "lines": 382,
+      "sha256": "7c41d07541d86e864e59c92872ba75f2538e3f90132b910a8f10ebecf20f87d9",
+      "git_blob": "c63824888ac55f4063728e43da1e10a592d3295f"
+    }
+  },
+  "review": {
+    "path": "peer-read/review-critical-collision-occupation-budget.md",
+    "identity": {
+      "bytes": 16132,
+      "lines": 204,
+      "sha256": "d73bda32fa154b0fcf36a93a675d871e59374cf3ee79a04e2092059266d1813f",
+      "git_blob": "ca12d43445d50f0feb436b27764ddfc3c6705807"
+    }
+  },
+  "review_independence": "Non-author analytic review of the new composition. Reviewer authored the earlier MS input and discloses that authorship; its previously completed separate analytic review is not replaced.",
+  "sources": [
+    {
+      "path": "research/critical-3d-ising-conformal-limit-defect/work/current-localization.md",
+      "ref": "1739c5b956c9a7c87cc5c6dfc84eecf7c0145c9a",
+      "identity": {
+        "bytes": 12496,
+        "lines": 311,
+        "sha256": "1be17bb95e4c65308afcbf2a59c63c1dbc598c7de6693fc2405253719c7bb243",
+        "git_blob": "6474e76899df1989d1ba200a30d3453a69f452e6"
+      },
+      "read_scope": "Complete canonical author read; arbitrary-label switch, source comparison, both parity identities, rooted GHS cases, smearing and occupation normalizers independently reconstructed.",
+      "provenance": "Fresh GitHub connector fixed-ref fetch plus exact cache and local byte comparison."
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-defect/msg/current-localization-proof-review.md",
+      "ref": "1739c5b956c9a7c87cc5c6dfc84eecf7c0145c9a",
+      "identity": {
+        "bytes": 5188,
+        "lines": 89,
+        "sha256": "429fc7104ce47f35abfd9616556785011f39f8a0ebe4bcfa06167d39f1a989bb",
+        "git_blob": "7fbc47473928875929506fb7e84d22666efff111"
+      },
+      "read_scope": "Complete review read; its explicit distinct-label boundary retained.",
+      "provenance": "Exact root-materialized source and rehashed local bytes."
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-defect/msg/current-localization-proof.md",
+      "ref": "1739c5b956c9a7c87cc5c6dfc84eecf7c0145c9a",
+      "identity": {
+        "bytes": 2197,
+        "lines": 26,
+        "sha256": "8b40b6cf596dad4ab20c4836e025e3c2dbe5ee0ab1253969fc103a2591eaec63",
+        "git_blob": "bae76e2705d06a5442bfe48e02b0bf8d2005960f"
+      },
+      "read_scope": "Complete handoff read as provenance; not substituted for the proof.",
+      "provenance": "Exact root-materialized source and rehashed local bytes."
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ordinary-fold-mesoscopic-source-separation.md",
+      "ref": "2031bf161d8620f4025ae10eba535b5b85d5a195",
+      "identity": {
+        "bytes": 13754,
+        "lines": 314,
+        "sha256": "8dfb8091e30cbc05bdde1a392386517c14d1dee7418305b2feeb40c2d5ba1414",
+        "git_blob": "7561d5417e1bf8fe1140139ada40ab6290694c3d"
+      },
+      "read_scope": "MS4 and MS5-MS8 cube/variance proof reopened; actual infrared and susceptibility inputs retain historical audits. Reviewer authored MS, so no fresh independent certification of MS is claimed.",
+      "provenance": "Published own source and rehashed current bytes."
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/positive-source-clock-and-defect-adoption.md",
+      "ref": "2031bf161d8620f4025ae10eba535b5b85d5a195",
+      "identity": {
+        "bytes": 12381,
+        "lines": 293,
+        "sha256": "f7c44e4cdaa8b8fe6e3a6ad11da616aa42fbce76fe639607e67eda2a3e3dc0aa",
+        "git_blob": "3571a9631fc76917a80bf74ad92fb48e89237c91"
+      },
+      "read_scope": "PC1-PC3 and complete comparison mechanism reopened; only unnormalized positive-source fourth-root comparison used.",
+      "provenance": "Published own source and rehashed current bytes."
+    }
+  ],
+  "primary_reopened": {
+    "url": "https://www.ihes.fr/~duminil/publi/2021XORII.pdf",
+    "location": "Section 3.2, Lemma 3.3, printed page 17 / PDF page index 16",
+    "tool_refs": [
+      "turn97view0",
+      "turn98view0"
+    ],
+    "fresh_scope": "Exact source-monotonicity statement and proof checked. Added first-source set A must lie in target V. Canonical application A=az subset {a,z} satisfies the condition, including a=z.",
+    "not_claimed": "No new complete primary audit of GHS, DSS, infrared, or susceptibility-divergence proofs."
+  },
+  "canonical_fresh_cache": {
+    "path": "peer-read/current-localization-173-source.md",
+    "identity": {
+      "bytes": 12496,
+      "lines": 311,
+      "sha256": "1be17bb95e4c65308afcbf2a59c63c1dbc598c7de6693fc2405253719c7bb243",
+      "git_blob": "6474e76899df1989d1ba200a30d3453a69f452e6"
+    }
+  },
+  "checks": {
+    "OC1_OC3": "Original compact source, exact ordered tuple density with pair correlations divided by V_n^2, repeated physical marks retained, and positive D_n from diagonal fourth tensor.",
+    "OC4_OC7": "Arbitrary-label sharper localization yields T>=F L/2>=F^4. Two exact normalization identities yield D_n C_n=2 sum T and product certificate 2S_n/C_n.",
+    "OC8_OC10": "Fixed positive-core geometry; infinite-state potential bounds from MS fixed dilation; h fixed positive compact and h<=min(f,1); PC2 yields D(h)>=c D(f) only as scalar spin comparison.",
+    "OC11_OC12": "Fixed R finite source/hub spin moments converge before any potential lower estimate; liminf actual finite conditional occupation>=c chi_R without identifying a limiting current event.",
+    "OC13_OC14": "Bubble split works for every M>=1, including M>AR. M=floor sqrt(chi_R) yields B_AR<=C_A sqrt(chi_R); susceptibility divergence gives conditional occupation/bubble ratio to infinity.",
+    "OC15": "S_n converges; reciprocal liminf positive; original variance comparison yields exact-divisor seed ceiling C chi_R/R^3<=C/R. No upper bound on D_R/V_R^2 or Gamma."
+  },
+  "requested_corrections": [],
+  "numerical_tests": {
+    "run": false,
+    "reason": "Exact proof review; no numerical check needed or substituted."
+  },
+  "scope_limitations": [
+    "Specified fixed compact nonnegative self-source and positive-core hub window.",
+    "No optimization over arbitrary scale-dependent pivot weights or windows.",
+    "No four-disjoint-profile conclusion.",
+    "Union collision-component occupation includes source arms; not current intersection or pivotal count.",
+    "Fixed R before free outer liminf/limsup; no infinite-current conditioned law or uniform outer rate asserted.",
+    "Product-seed certificate only, not an upper bound on actual localized mass, true fourth deficit or Gamma.",
+    "O1-O5 and positive original limiting amplitude remain open."
+  ],
+  "repository_or_remote_mutations": false
+}

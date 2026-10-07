@@ -1,0 +1,632 @@
+{
+  "unit": "Ising 3.3.1",
+  "date": "2026-10-08",
+  "verdict": "PASS within bounded editorial, provenance and declared-scope review",
+  "reviewer": "survey_geometry",
+  "independence": "Reviewer authored CR. This publication review does not replace survey_stress full CR1-CR20 mathematical review or its six-line publication-byte extension. Reviewer separately completed the non-author AP1-AP17 review, retained as its own artifact.",
+  "execution_boundary": {
+    "assembly_executed": false,
+    "repository_writes": false,
+    "remote_mutations": false,
+    "full_consistency_checker_replayed": false,
+    "mathematical_tests_run": false,
+    "scratch_outputs_only": true
+  },
+  "read_scope": {
+    "complete": [
+      "ENTRY.md",
+      "output/ordinary-fold-transport-2026-10-08.md",
+      "output/ordinary-fold-transport-2026-10-08.json",
+      "input/sources/ordinary-fold-conditional-resampling.json",
+      "input/sources/ordinary-fold-all-pair-transport.json",
+      "input/peer-audits/review-sixth-ordinary-fold-publication.md",
+      "input/peer-audits/review-sixth-ordinary-fold-publication.json",
+      "work/review-ordinary-fold-conditional-resampling.md"
+    ],
+    "research_plan": "Complete JSON decoded and compared to2031; all changed/new source, claim, record, route, warning and continuation declarations, every O1-O5 statement and new-claim dependency closure inspected. No new semantic proof audit of unchanged historical entries.",
+    "proofs": "Frozen byte identities and declared scope checked; CR exact whole-byte typography transition checked, with independent stress addendum. Existing non-author mathematical reviews remain separate.",
+    "catalog_status": "Changed/current-route entries and exact file identities checked."
+  },
+  "checks": {
+    "head_observed": "3e1d41d133a29671ffd0bee4f83d9fba6f1b2b0c",
+    "bindings": {
+      "ENTRY.md": {
+        "bytes": 14374,
+        "sha256": "60fae49bc234956b529fd4f30750b5c93c3d72aba06e82b6743b8f994054f52d",
+        "git_blob": "24e7dba02e88ac3513623f8ef19cf3591d44e1fd"
+      },
+      "input/research-plan.json": {
+        "bytes": 182654,
+        "sha256": "d317344c572fbf9db31436bb958638838753284f297de072b87ae867bc3064d0",
+        "git_blob": "522338ae0d3ba5c7a24553c6e9b51016186268dc"
+      },
+      "output/ordinary-fold-transport-2026-10-08.md": {
+        "bytes": 10537,
+        "sha256": "eb183780507ad7b587a2c54bb3374a4f6cc49a7c96ce134ef427042035e4f434",
+        "git_blob": "54666cf30811a41d6517adb125f0c6038c001846"
+      },
+      "output/ordinary-fold-transport-2026-10-08.json": {
+        "bytes": 5278,
+        "sha256": "ba904cd77d61aa7369a42213c96caed395148f557ab40b58cf2258a773a85169",
+        "git_blob": "bd22aabb132ecdc4061cf4a9ca44cca54fa093ba"
+      },
+      "input/sources/ordinary-fold-conditional-resampling.json": {
+        "bytes": 5073,
+        "sha256": "6976fbc39221fe9aadbf29e814d4115fd789cc377923e9cb656a535955fc0acd",
+        "git_blob": "cfe478f2d552e8d9c91b9fced5d43fccd5dbedba"
+      },
+      "input/sources/ordinary-fold-all-pair-transport.json": {
+        "bytes": 4941,
+        "sha256": "1cc8e11c29395a146b661564f39ea0d09c87ee92e1fc7df19bd1f36300c7f0f1",
+        "git_blob": "43fbc3328eaedb5b909a2b910097d33edd5f5909"
+      },
+      "input/peer-audits/review-sixth-ordinary-fold-publication.md": {
+        "bytes": 7146,
+        "sha256": "936e33a6dd30db14707b4815fc585b21b5d3ab6309a2036cb3ae9b718fa85d40",
+        "git_blob": "16fbe90abce98523060f93ac9c545f9c00f4eedc"
+      },
+      "input/peer-audits/review-sixth-ordinary-fold-publication.json": {
+        "bytes": 18651,
+        "sha256": "dc3fb60fabd8c03da84fe923dee1b510ab4347f09adca0a735b2b081034b307f",
+        "git_blob": "595aebfc705dfd202a6eccf1b3332ab4a479b44e"
+      },
+      "input/peer-audits/ordinary-fold-all-pair-transport-review-bindings.json": {
+        "bytes": 3418,
+        "sha256": "0f47649af3250e33b6c4f93a9a8a1a04eab8706c8805ba2ba963b217ab080338",
+        "git_blob": "65f3dcad473224f7855a1ebec3885971690f205a"
+      },
+      "output/status.md": {
+        "bytes": 32311,
+        "sha256": "58b9ff227741cf1a88225b02d012b3299b18dbdf4d44cfbaa4184c994878e8ab",
+        "git_blob": "7a3c85be5cf9bb18a8c5dea79cb071ffaeb8d6c1"
+      },
+      "CATALOG.md": {
+        "bytes": 72573,
+        "sha256": "e860fa8129d5cf3529f3b26229881d84d3369d3792bf943a75a2ed380eaa9866",
+        "git_blob": "09adb5eaebc2e06b08e691e0f922dfd5a066b6ab"
+      },
+      "work/ordinary-fold-conditional-resampling.md": {
+        "bytes": 16038,
+        "sha256": "5befaeab65e2204dae86e0476a3885b8e48fe593151a25c5cb0cb25b8c942fe5",
+        "git_blob": "1bcfc80835908f099c188457707cec97a3f05764"
+      },
+      "work/review-ordinary-fold-conditional-resampling.md": {
+        "bytes": 13052,
+        "sha256": "3ff62dfe6bf0f72006cc71a30863384bed06d7f9a11f84d11a143c4917b05441",
+        "git_blob": "9ef9a56740bb2bc85362c4d517843a122c899ece"
+      },
+      "work/ordinary-fold-all-pair-transport.md": {
+        "bytes": 14843,
+        "sha256": "7dedf7639a1f20061fc5ad7a5e7a90cea7e1c3e1a1a45c612f3f5c0d7ddc6e97",
+        "git_blob": "32e0f99af9b87c52a759c886064760192bfd9526"
+      },
+      "work/review-ordinary-fold-all-pair-transport.md": {
+        "bytes": 11433,
+        "sha256": "479643f9767df815ba3a689527f93b81762e192fd9e0aca384737355c91d79b3",
+        "git_blob": "ef95898bb93f45e52bc55a9079e0891f62a19606"
+      }
+    },
+    "source_identity_checks": [
+      {
+        "declaration": "input/sources/ordinary-fold-conditional-resampling.json",
+        "path": "work/ordinary-fold-connector-defect-interface.md",
+        "actual": {
+          "bytes": 17588,
+          "sha256": "99db438802019b51641c47ff12f7f8b2d810cad8fe8c3b7a13aa1833758d76da",
+          "git_blob": "cf5f3169f76b13178e109013523be707ff3a531b"
+        }
+      },
+      {
+        "declaration": "input/sources/ordinary-fold-conditional-resampling.json",
+        "path": "work/ordinary-fold-mesoscopic-source-separation.md",
+        "actual": {
+          "bytes": 13754,
+          "sha256": "8dfb8091e30cbc05bdde1a392386517c14d1dee7418305b2feeb40c2d5ba1414",
+          "git_blob": "7561d5417e1bf8fe1140139ada40ab6290694c3d"
+        }
+      },
+      {
+        "declaration": "input/sources/ordinary-fold-conditional-resampling.json",
+        "path": "../critical-3d-ising-conformal-limit-defect/work/smooth-bulk-allocation.md",
+        "actual": {
+          "bytes": 15461,
+          "sha256": "c2a902a6cc4d14651d777945bcb6af95baf6c838b79f14f1d20c6f6fb12a6371",
+          "git_blob": "48198d0e86364ef8c23ef8ec5c84163752fdbd06"
+        }
+      },
+      {
+        "declaration": "input/sources/ordinary-fold-conditional-resampling.json",
+        "path": "work/ordinary-fold-conditional-resampling.md",
+        "actual": {
+          "bytes": 16038,
+          "sha256": "5befaeab65e2204dae86e0476a3885b8e48fe593151a25c5cb0cb25b8c942fe5",
+          "git_blob": "1bcfc80835908f099c188457707cec97a3f05764"
+        }
+      },
+      {
+        "declaration": "input/sources/ordinary-fold-conditional-resampling.json",
+        "path": "work/review-ordinary-fold-conditional-resampling.md",
+        "actual": {
+          "bytes": 13052,
+          "sha256": "3ff62dfe6bf0f72006cc71a30863384bed06d7f9a11f84d11a143c4917b05441",
+          "git_blob": "9ef9a56740bb2bc85362c4d517843a122c899ece"
+        }
+      },
+      {
+        "declaration": "input/sources/ordinary-fold-all-pair-transport.json",
+        "path": "work/ordinary-fold-connector-defect-interface.md",
+        "actual": {
+          "bytes": 17588,
+          "sha256": "99db438802019b51641c47ff12f7f8b2d810cad8fe8c3b7a13aa1833758d76da",
+          "git_blob": "cf5f3169f76b13178e109013523be707ff3a531b"
+        }
+      },
+      {
+        "declaration": "input/sources/ordinary-fold-all-pair-transport.json",
+        "path": "work/ordinary-fold-direct-insertion-obstruction.md",
+        "actual": {
+          "bytes": 8822,
+          "sha256": "9768b9bdad3249b5efbf9005003ccead66284682a705e62a1686595fe7d95533",
+          "git_blob": "41f14ee0e004aabf02eb64871652433b1ee16f66"
+        }
+      },
+      {
+        "declaration": "input/sources/ordinary-fold-all-pair-transport.json",
+        "path": "../critical-3d-ising-conformal-limit-defect/work/smooth-bulk-allocation.md",
+        "actual": {
+          "bytes": 15461,
+          "sha256": "c2a902a6cc4d14651d777945bcb6af95baf6c838b79f14f1d20c6f6fb12a6371",
+          "git_blob": "48198d0e86364ef8c23ef8ec5c84163752fdbd06"
+        }
+      },
+      {
+        "declaration": "input/sources/ordinary-fold-all-pair-transport.json",
+        "path": "work/ordinary-fold-all-pair-transport.md",
+        "actual": {
+          "bytes": 14843,
+          "sha256": "7dedf7639a1f20061fc5ad7a5e7a90cea7e1c3e1a1a45c612f3f5c0d7ddc6e97",
+          "git_blob": "32e0f99af9b87c52a759c886064760192bfd9526"
+        }
+      },
+      {
+        "declaration": "input/sources/ordinary-fold-all-pair-transport.json",
+        "path": "work/review-ordinary-fold-all-pair-transport.md",
+        "actual": {
+          "bytes": 11433,
+          "sha256": "479643f9767df815ba3a689527f93b81762e192fd9e0aca384737355c91d79b3",
+          "git_blob": "ef95898bb93f45e52bc55a9079e0891f62a19606"
+        }
+      },
+      {
+        "declaration": "input/sources/ordinary-fold-all-pair-transport.json",
+        "path": "input/peer-audits/ordinary-fold-all-pair-transport-review-bindings.json",
+        "actual": {
+          "bytes": 3418,
+          "sha256": "0f47649af3250e33b6c4f93a9a8a1a04eab8706c8805ba2ba963b217ab080338",
+          "git_blob": "65f3dcad473224f7855a1ebec3885971690f205a"
+        }
+      }
+    ],
+    "source_identity_entries": 11,
+    "source_identity_unique_paths": 9,
+    "handoff_frozen_proofs_checked": 4,
+    "scratch_identity_paths": {
+      "unchanged": [
+        "work/ordinary-fold-all-pair-transport.md",
+        "work/review-ordinary-fold-all-pair-transport.md",
+        "input/peer-audits/ordinary-fold-all-pair-transport-review-bindings.json"
+      ],
+      "CR_exact_six_spacing_transform": {
+        "old": {
+          "bytes": 16038,
+          "sha256": "5ccf449b4d3428601fe96496fd896fc0e261e9531eb96ae7ead6873b97243366",
+          "git_blob": "e3a66423767b9224b7722d8217edfe37b1edb49e"
+        },
+        "publication": {
+          "bytes": 16038,
+          "sha256": "5befaeab65e2204dae86e0476a3885b8e48fe593151a25c5cb0cb25b8c942fe5",
+          "git_blob": "1bcfc80835908f099c188457707cec97a3f05764"
+        },
+        "changed_lines": [
+          77,
+          117,
+          128,
+          168,
+          282,
+          317
+        ]
+      },
+      "CR_review_exact_original_prefix": {
+        "original": {
+          "bytes": 11031,
+          "sha256": "0ded5e5a19a2d5df5091a53c62ec4dcf6558a72f2b7e5032e70b48892f03ca73",
+          "git_blob": "60ed8c335e1a1bbc6d1389e986f6cd6900c7c743"
+        },
+        "publication": {
+          "bytes": 13052,
+          "sha256": "3ff62dfe6bf0f72006cc71a30863384bed06d7f9a11f84d11a143c4917b05441",
+          "git_blob": "9ef9a56740bb2bc85362c4d517843a122c899ece"
+        },
+        "only_addendum_appended": true
+      }
+    },
+    "historical_2031_receipt_local_git_verified": {
+      "commit": "2031bf161d8620f4025ae10eba535b5b85d5a195",
+      "parent": "1739c5b956c9a7c87cc5c6dfc84eecf7c0145c9a",
+      "tree": "2d4e782deaf0826f76d4dc0b145c05edaa8e56f4",
+      "changed_own_paths": 20,
+      "outside_blobs": 1831,
+      "remote_readback_not_replayed": true
+    },
+    "historical_review_all_declared_bindings_match_2031": true,
+    "local_markdown_links_checked": 65,
+    "links": [
+      {
+        "path": "ENTRY.md",
+        "target": "work/continuation-frontier-2026-10-08.md"
+      },
+      {
+        "path": "ENTRY.md",
+        "target": "output/ordinary-fold-transport-2026-10-08.md"
+      },
+      {
+        "path": "ENTRY.md",
+        "target": "output/support-entropy-continuation-2026-10-08.md"
+      },
+      {
+        "path": "ENTRY.md",
+        "target": "output/status.md"
+      },
+      {
+        "path": "ENTRY.md",
+        "target": "input/problem.md"
+      },
+      {
+        "path": "ENTRY.md",
+        "target": "CATALOG.md"
+      },
+      {
+        "path": "ENTRY.md",
+        "target": "work/ordinary-fold-connector-defect-interface.md"
+      },
+      {
+        "path": "ENTRY.md",
+        "target": "output/ordinary-fold-continuation-2026-10-08.md"
+      },
+      {
+        "path": "ENTRY.md",
+        "target": "work/ordinary-fold-mesoscopic-source-separation.md"
+      },
+      {
+        "path": "ENTRY.md",
+        "target": "work/ordinary-fold-record-source-separation.md"
+      },
+      {
+        "path": "ENTRY.md",
+        "target": "work/ordinary-fold-direct-insertion-obstruction.md"
+      },
+      {
+        "path": "ENTRY.md",
+        "target": "output/ordinary-fold-separation-2026-10-08.md"
+      },
+      {
+        "path": "ENTRY.md",
+        "target": "work/ordinary-fold-conditional-resampling.md"
+      },
+      {
+        "path": "ENTRY.md",
+        "target": "work/ordinary-fold-all-pair-transport.md"
+      },
+      {
+        "path": "ENTRY.md",
+        "target": "output/ordinary-fold-transport-2026-10-08.md"
+      },
+      {
+        "path": "ENTRY.md",
+        "target": "work/plane-flow-current-main-adoption.md"
+      },
+      {
+        "path": "ENTRY.md",
+        "target": "work/horizon-entropy-clearing-criterion.md"
+      },
+      {
+        "path": "ENTRY.md",
+        "target": "work/contact-count-entropy-reduction.md"
+      },
+      {
+        "path": "ENTRY.md",
+        "target": "work/induced-path-likelihood-budget.md"
+      },
+      {
+        "path": "ENTRY.md",
+        "target": "work/low-branching-support-budget.md"
+      },
+      {
+        "path": "ENTRY.md",
+        "target": "work/connected-support-separator-obstruction.md"
+      },
+      {
+        "path": "ENTRY.md",
+        "target": "work/positive-source-clock-and-defect-adoption.md"
+      },
+      {
+        "path": "ENTRY.md",
+        "target": "work/fixed-count-source-comparison-audit.md"
+      },
+      {
+        "path": "ENTRY.md",
+        "target": "work/defect-047b-scope-audit.md"
+      },
+      {
+        "path": "ENTRY.md",
+        "target": "work/finite-twist-affinity-obstruction.md"
+      },
+      {
+        "path": "ENTRY.md",
+        "target": "work/late-peer-cubic-and-accepted-entropy-audit.md"
+      },
+      {
+        "path": "ENTRY.md",
+        "target": "work/current-main-physical-gap-audit.md"
+      },
+      {
+        "path": "ENTRY.md",
+        "target": "work/vacuum-clearing-resolvent.md"
+      },
+      {
+        "path": "ENTRY.md",
+        "target": "work/selected-plane-nonlinearity-bound.md"
+      },
+      {
+        "path": "ENTRY.md",
+        "target": "work/plane-baseline-resolvent-comparison.md"
+      },
+      {
+        "path": "ENTRY.md",
+        "target": "output/clearing-resolvent-publication-2026-10-08.md"
+      },
+      {
+        "path": "ENTRY.md",
+        "target": "output/horizon-entropy-publication-2026-10-08.md"
+      },
+      {
+        "path": "ENTRY.md",
+        "target": "output/support-entropy-continuation-2026-10-08.json"
+      },
+      {
+        "path": "ENTRY.md",
+        "target": "output/ordinary-fold-continuation-2026-10-08.json"
+      },
+      {
+        "path": "ENTRY.md",
+        "target": "output/ordinary-fold-separation-2026-10-08.json"
+      },
+      {
+        "path": "ENTRY.md",
+        "target": "output/ordinary-fold-transport-2026-10-08.json"
+      },
+      {
+        "path": "ENTRY.md",
+        "target": "output/support-entropy-continuation-2026-10-08.md"
+      },
+      {
+        "path": "ENTRY.md",
+        "target": "output/ordinary-fold-continuation-2026-10-08.md"
+      },
+      {
+        "path": "ENTRY.md",
+        "target": "output/ordinary-fold-separation-2026-10-08.md"
+      },
+      {
+        "path": "ENTRY.md",
+        "target": "output/ordinary-fold-transport-2026-10-08.md"
+      },
+      {
+        "path": "ENTRY.md",
+        "target": "output/recovery-publication-2026-10-07.md"
+      },
+      {
+        "path": "ENTRY.md",
+        "target": "input/research-plan.json"
+      },
+      {
+        "path": "ENTRY.md",
+        "target": "work/reassessment-2026-10-04.md"
+      },
+      {
+        "path": "ENTRY.md",
+        "target": "work/cjn-free-response-repair.md"
+      },
+      {
+        "path": "ENTRY.md",
+        "target": "input/recovery/README.md"
+      },
+      {
+        "path": "output/ordinary-fold-transport-2026-10-08.md",
+        "target": "../input/problem.md"
+      },
+      {
+        "path": "output/ordinary-fold-transport-2026-10-08.md",
+        "target": "../input/research-plan.json"
+      },
+      {
+        "path": "output/ordinary-fold-transport-2026-10-08.md",
+        "target": "status.md"
+      },
+      {
+        "path": "output/ordinary-fold-transport-2026-10-08.md",
+        "target": "../ENTRY.md"
+      },
+      {
+        "path": "output/ordinary-fold-transport-2026-10-08.md",
+        "target": "../work/ordinary-fold-connector-defect-interface.md"
+      },
+      {
+        "path": "output/ordinary-fold-transport-2026-10-08.md",
+        "target": "../work/ordinary-fold-mesoscopic-source-separation.md"
+      },
+      {
+        "path": "output/ordinary-fold-transport-2026-10-08.md",
+        "target": "../work/ordinary-fold-record-source-separation.md"
+      },
+      {
+        "path": "output/ordinary-fold-transport-2026-10-08.md",
+        "target": "../work/ordinary-fold-conditional-resampling.md"
+      },
+      {
+        "path": "output/ordinary-fold-transport-2026-10-08.md",
+        "target": "../work/review-ordinary-fold-conditional-resampling.md"
+      },
+      {
+        "path": "output/ordinary-fold-transport-2026-10-08.md",
+        "target": "../input/sources/ordinary-fold-conditional-resampling.json"
+      },
+      {
+        "path": "output/ordinary-fold-transport-2026-10-08.md",
+        "target": "../work/ordinary-fold-all-pair-transport.md"
+      },
+      {
+        "path": "output/ordinary-fold-transport-2026-10-08.md",
+        "target": "../work/review-ordinary-fold-all-pair-transport.md"
+      },
+      {
+        "path": "output/ordinary-fold-transport-2026-10-08.md",
+        "target": "../input/peer-audits/ordinary-fold-all-pair-transport-review-bindings.json"
+      },
+      {
+        "path": "output/ordinary-fold-transport-2026-10-08.md",
+        "target": "../input/sources/ordinary-fold-all-pair-transport.json"
+      },
+      {
+        "path": "output/ordinary-fold-transport-2026-10-08.md",
+        "target": "ordinary-fold-separation-2026-10-08.md"
+      },
+      {
+        "path": "output/ordinary-fold-transport-2026-10-08.md",
+        "target": "../input/peer-audits/review-sixth-ordinary-fold-publication.md"
+      },
+      {
+        "path": "output/ordinary-fold-transport-2026-10-08.md",
+        "target": "../input/peer-audits/review-sixth-ordinary-fold-publication.json"
+      },
+      {
+        "path": "output/ordinary-fold-transport-2026-10-08.md",
+        "target": "ordinary-fold-transport-2026-10-08.json"
+      },
+      {
+        "path": "output/ordinary-fold-transport-2026-10-08.md",
+        "target": "recovery-publication-2026-10-07.md"
+      },
+      {
+        "path": "work/review-ordinary-fold-conditional-resampling.md",
+        "target": "ordinary-fold-conditional-resampling.md"
+      }
+    ],
+    "registry": {
+      "claims": 128,
+      "sources": 34,
+      "records": 41,
+      "new_claim_ids": [
+        "ORDINARY_FOLD_CONDITIONAL_RESAMPLING",
+        "ORDINARY_FOLD_ALL_PAIR_TRANSPORT"
+      ],
+      "new_claim_dependencies_resolve": true,
+      "source_registry_unchanged": false,
+      "original_obligations": {
+        "O1": "open",
+        "O2": "open",
+        "O3": "open",
+        "O4": "open",
+        "O5": "open"
+      },
+      "source_statuses_unchanged": true,
+      "modified_existing_source": "ORDINARY_FOLD_COLLECTIVE_POSITIVITY: evidence/note added; proof_gap retained",
+      "positive_integral_wording_resolved": "nonnegative prefix-priority integral"
+    },
+    "source_scope_errors": [],
+    "pinned_input_git_objects_and_urls_verified": [
+      {
+        "commit": "c3f7add0236531688e29a4e6b82e1539f11e8cf4",
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ordinary-fold-connector-defect-interface.md",
+        "git_blob": "cf5f3169f76b13178e109013523be707ff3a531b"
+      },
+      {
+        "commit": "2031bf161d8620f4025ae10eba535b5b85d5a195",
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ordinary-fold-mesoscopic-source-separation.md",
+        "git_blob": "7561d5417e1bf8fe1140139ada40ab6290694c3d"
+      },
+      {
+        "commit": "047b2744f581ba861fe41424c559588792a20d72",
+        "path": "research/critical-3d-ising-conformal-limit-defect/work/smooth-bulk-allocation.md",
+        "git_blob": "48198d0e86364ef8c23ef8ec5c84163752fdbd06"
+      },
+      {
+        "commit": "c3f7add0236531688e29a4e6b82e1539f11e8cf4",
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ordinary-fold-connector-defect-interface.md",
+        "git_blob": "cf5f3169f76b13178e109013523be707ff3a531b"
+      },
+      {
+        "commit": "2031bf161d8620f4025ae10eba535b5b85d5a195",
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ordinary-fold-direct-insertion-obstruction.md",
+        "git_blob": "41f14ee0e004aabf02eb64871652433b1ee16f66"
+      },
+      {
+        "commit": "047b2744f581ba861fe41424c559588792a20d72",
+        "path": "research/critical-3d-ising-conformal-limit-defect/work/smooth-bulk-allocation.md",
+        "git_blob": "48198d0e86364ef8c23ef8ec5c84163752fdbd06"
+      }
+    ],
+    "new_claim_transitive_dependency_statuses": {
+      "ORDINARY_FOLD_CONDITIONAL_RESAMPLING": {
+        "CRITICAL_IR_ENVELOPE": "established_input",
+        "CURRENT": "established_input",
+        "DCP_BUBBLE_DIVERGENCE": "established_input",
+        "ORDINARY_FOLD_CONDITIONAL_RESAMPLING": "rechecked",
+        "ORDINARY_FOLD_MESOSCOPIC_SOURCE_SEPARATION": "rechecked",
+        "ORIGINAL_FOLD_CONNECTOR_DEFECT_DOMINATION": "rechecked",
+        "PEER_ORDINARY_FOLD_CONNECTOR": "established_input"
+      },
+      "ORDINARY_FOLD_ALL_PAIR_TRANSPORT": {
+        "CURRENT": "established_input",
+        "ORDINARY_FOLD_ALL_PAIR_TRANSPORT": "rechecked",
+        "ORIGINAL_FOLD_CONNECTOR_DEFECT_DOMINATION": "rechecked",
+        "PAIRED_DIRECT_INSERTION_REVERSE_OBSTRUCTION": "rechecked",
+        "PEER_ORDINARY_FOLD_CONNECTOR": "established_input"
+      }
+    },
+    "coordinator_reported_gate": {
+      "indexed_files": 795,
+      "claims": 128,
+      "sources": 34,
+      "records": 41,
+      "dependency_paths": 179,
+      "pins": 174,
+      "local_links": 1765,
+      "markdown_files": 341,
+      "negative_controls": 13,
+      "recovery_groups": 10,
+      "recovery_members": 46,
+      "replayed_by_this_reviewer": false
+    }
+  },
+  "scope_findings": {
+    "original_normalizer": "V_R^2 unchanged; fixed R then finite deterministic maximum then outer-volume limsup.",
+    "CR": "Exact conditional-copy density and finite priority integral, signed loss budget and finite retained-connector nonmonotonicity; no positive normalized mass, fixed t-window or inverse from optimized Gamma.",
+    "AP": "Explicit degree/rung assumptions; complete same-source nonnegative remainder identity; genuine finite-line compensation only with a common first pivot and correct24=6x4 coefficient.",
+    "challenger": "Unnormalized dense bulk contact submeasure, original unconditioned plane-count reference and original limit order retained; entropy rate and independent physical gap unproved.",
+    "O1-O5": "All open."
+  },
+  "historical_receipt": "2031 remains preceding source-separation publication; parent/tree/20own/1831outside independently checked locally. Its remote readback and old artifact-gate execution are historical, not rerun here. Archived old ENTRY/plan hashes match2031, not current indices.",
+  "editorial_corrections": [
+    "ENTRY labels source-separation handoff as that earlier batch rather than latest.",
+    "New CR claim note uses nonnegative prefix-priority integral.",
+    "Six CR TeX spacing changes transparently recorded in source/handoff and independent addendum; exact byte transition checked."
+  ],
+  "publication_boundary": "Current seventh batch remained staged when bound at parent3e1d41d133a29671ffd0bee4f83d9fba6f1b2b0c. This report does not certify a remote push. Introducing commit identifies batch.",
+  "review_markdown_identity": {
+    "bytes": 11591,
+    "lines": 71,
+    "sha256": "959142cc177a8b46ab54aa57f91ebc1febeea8e0c031508318c33bb57b3be940",
+    "git_blob": "933bd83cfe465ffb3edc0e516eb70668f6cb21c9"
+  }
+}
