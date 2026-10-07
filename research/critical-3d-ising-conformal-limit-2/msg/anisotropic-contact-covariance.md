@@ -981,3 +981,194 @@ The lower cutoff is the displayed condition on integer \(r\), equivalently a cei
 Equation (60) used a hard transverse square and first sent its width to infinity at fixed \(N\). Equations (88)–(89) instead use a smooth finite window, give its error uniformly in both scales, and allow any simultaneous growth with \(L_N/N\to\infty\). They do not assert the same error for a hard indicator window.
 
 Uniform boundedness in (78) and (82) leaves the scale window \(n|p|\asymp1\) uncontrolled by a vanishing bound. Thus it does not justify exchanging the weighted moment with \(p\to0\), removing the possible angular degree-two remainder, or asserting a joint quadratic Taylor expansion. For \(L\asymp N\), (89) still gives only \(m_{N,L}^2=O(N^{-1})\) at the square-root area normalization. Multiplying the source back by \(L\) gives \(O(N)\) for the unnormalized product profile, exactly the existing compact-source order. No nonzero separated response or uniform compact stress norm follows from this supplement.
+
+## Logarithmic cutoff and signed plane response
+
+Date: 2026-10-08. A finite tangential logarithmic cutoff retains unit amplitude on a disk of radius proportional to \(N\) and improves the squared reflection norm to \(o(N)\). The accompanying response estimate controls the signed scalar response summed over the whole tangential plane, with an explicit susceptibility normalization for any finite quadratic packet. This gives a response upper bound, not a nonzero response or a bounded compact stress insertion.
+
+### Arbitrary tangential coefficient
+
+Fix the axis \(j\), the site reflection \(\theta_j\), and the bounded real vector profile \(h\) supported in \([\delta,M]\) from (84). Retain \(J_N(p)\) from (85). For any real finitely supported function \(b\) on \(H_j\), put
+\[
+ \begin{aligned}
+ A_N(b)&=\sum_{z\in H_j}\sum_n
+       b(z)h(n/N)^{\mathsf T}Q(z+ne_j),\\
+ \mathcal E_\perp(b)&=\sum_{z\in H_j}\sum_{\ell=1}^2
+       |b(z+e_\ell)-b(z)|^2,\\
+ d_N&=NJ_N(0)\ge0,\qquad d_N\longrightarrow0.
+ \end{aligned}
+ \tag{90}
+\]
+Here \(e_1,e_2\) in the energy denote the two tangential coordinate vectors, regardless of the name of the normal axis. The last limit is (89). Every observable is finite, centered, and strictly in the positive half-space once \(\delta N>1\), independently of the tangential support size.
+
+The Fourier identity (85), the bound (86), and discrete Parseval now give
+\[
+ \begin{aligned}
+ \left|\|A_N(b)\|_{\theta_j}^2
+       -J_N(0)\|b\|_{\ell^2}^2\right|
+ &\le C_hN\mathcal E_\perp(b),\\
+ 0\le\|A_N(b)\|_{\theta_j}^2
+ &\le \frac{d_N}{N}\|b\|_{\ell^2}^2
+       +C_hN\mathcal E_\perp(b).
+ \end{aligned}
+ \tag{91}
+\]
+This uses the same comparison \(|p|^2\le C\sum_\ell|e^{ip_\ell}-1|^2\) as (87). No smooth interpolation or normalization of \(b\) is required.
+
+### Finite logarithmic cutoff
+
+Fix \(a\ge2\), let \(R\ge e\), and use the Euclidean norm on \(H_j\). Define
+\[
+ b_{N,R}(z)=
+ \begin{cases}
+ 1,&|z|\le aN,\\
+ \displaystyle\frac{\log(aNR/|z|)}{\log R},
+       &aN<|z|<aNR,\\
+ 0,&|z|\ge aNR.
+ \end{cases}
+ \qquad A_{N,R}^{\rm cap}=A_N(b_{N,R}).
+ \tag{92}
+\]
+This is an actual finite source, with its original unit amplitude on the central disk. Uniformly for real \(N\ge1\) and \(R\ge e\),
+\[
+ \mathcal E_\perp(b_{N,R})\le\frac{C}{\log R},
+ \qquad
+ \|b_{N,R}\|_{\ell^2}^2
+ \le C_aN^2\left(1+\frac{R^2}{(\log R)^2}\right).
+ \tag{93}
+\]
+For the first bound, the clipped logarithm is constant off the annulus. Every nonzero nearest-neighbor difference is bounded by
+\(C/[\max(aN,|z|)\log R]\), with the annulus enlarged by one lattice step. Summing its square over two-dimensional shells gives \(C\log R/(\log R)^2\); the two enlarged boundary shells contribute at most \(C/(\log R)^2\). For the second bound, count the core and compare the annulus with
+\[
+ \frac{C}{(\log R)^2}
+ \int_{aN}^{aNR}
+       r\big[\log(aNR/r)\big]^2\,dr
+ \le\frac{C(aNR)^2}{(\log R)^2}.
+\]
+The lattice boundary terms obey the same estimate. Constants are independent of the real radii and their rounding.
+
+Combining (91) and (93) proves
+\[
+ \boxed{
+ \|A_{N,R}^{\rm cap}\|_{\theta_j}^2
+ \le C_{h,a}N
+ \left[
+ d_N\left(1+\frac{R^2}{(\log R)^2}\right)
+       +\frac1{\log R}
+ \right].
+ }
+ \tag{94}
+\]
+In particular, any choice \(R_N\to\infty\) with \(d_NR_N^2\to0\) gives \(\|A_{N,R_N}^{\rm cap}\|_{\theta_j}^2=o(N)\). Such a choice exists because \(d_N\to0\), including when some \(d_N\) vanish. This statement alone does not compare the response of the enlarged source with that of a prescribed compact source.
+
+### Actual quadratic packet and its far response
+
+Fix a compact set \(K\subset\{y_j>0\}\). For each sufficiently large \(N\), let
+\[
+ \begin{aligned}
+ P_N&=\sum_{u,v}c_{uv}^{(N)}
+       [\sigma_u\sigma_v-G(u-v)],
+       \qquad u/N,v/N\in K,\\
+ M_N&=\sum_{u,v}|c_{uv}^{(N)}|,
+       \qquad \nu_N=\frac{\chi_N}{N^3}M_N.
+ \end{aligned}
+ \tag{95}
+\]
+The pair list is finite, with arbitrary real signed coefficients. Repeated pairs and internal coincidences are permitted; a coincident centered pair is zero. The definition of \(M_N\) refers to the displayed pair list and need not be minimal. The susceptibility \(\chi_N\) is exactly (61). Since \(\chi_N\ge1\), the case \(\nu_N=0\) means that this list has all coefficients zero.
+
+The centered-pair Lebowitz bound and (65) imply
+\[
+ \|P_N\|_{\theta_j}\le C_K\nu_N.
+ \tag{96}
+\]
+Indeed every cross-reflection endpoint distance is at least \(c_KN\), so the squared norm of each centered pair is at most \(C_K(\chi_N/N^3)^2\). The triangle inequality in the actual reflection seminorm then proves (96), without a sign assumption on the coefficients.
+
+There is a constant \(a_0\), depending only on \(K,\delta,M\), for which the following far estimate holds:
+\[
+ \left|\operatorname{Cov}
+       (Q_i(z+ne_j),\theta_jP_N)\right|
+ \le C_K\nu_N|z|^{-5/2},
+ \quad
+ |z|\ge a_0N,\quad \delta N\le n\le MN.
+ \tag{97}
+\]
+The estimate concerns the whole finite packet. To verify its geometry, enclose the reflected packet endpoints in a fixed box of diameter \(O_K(N)\), and take a source box of radius a sufficiently small multiple of \(|z|\) around \(z+ne_j\). Once \(|z|/N\) exceeds the fixed constant \(a_0\), the three native normals in (DF8) of the [Dirichlet transfer proof](../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/dirichlet-fusion-transfer.md) separate both entire boxes with gap proportional to \(|z|\). The same remains true after each prescribed inward translation. Equivalent Euclidean and maximum norms change only constants. All of the packet endpoints stay on the required side of each cut, including those in every pair in (95).
+
+In each of these reflection forms, including each inward translate, the same centered-pair triangle argument gives packet norm at most \(C_K\nu_N\): every cross-reflection distance is at least \(c|z|\ge c a_0N\), so (65) again applies at scale \(N\). Translations and native reflections preserve the internal centering \(G(u-v)\). The one-sided argument in Section 7 of the transfer proof is linear in the external observable and depends on it only through these reflection norms. Repeating that argument with \(P_N\) in place of one centered pair replaces its external \(R^{-1}\) cost by \(C_K\nu_N\). Its source point cost is still \(|z|^{-5/2}\), proving (97).
+
+More explicitly, each fixed source-center difference of order \(q\) has the signed form bound \(C_q\nu_N|z|^{-q}\mathcal D(f)^{1/2}\) for a finite source \(f\) in the source box. The same cutoff and \((|z|^{-2}I+L)^{-1/2}\) filtering used in (DF26)–(DF28), with fixed order three for the point test, gives (97). Different native transfer operators are used separately and are never multiplied. The hypotheses are exactly the adopted (HQ) and the finite packet norms just proved; no pointwise scaling limit or internal fusion regularity is used.
+
+### Absolute plane sum and cutoff error
+
+Increase the fixed constant \(a\) in (92), if necessary, so that \(a\ge a_0\). Define the scalar response
+\[
+ \begin{aligned}
+ \mathcal B_N
+ &=\sum_{z\in H_j}\sum_n h(n/N)^{\mathsf T}
+       \operatorname{Cov}(Q(z+ne_j),\theta_jP_N),\\
+ \mathcal B_{N,R}^{\rm cap}
+ &=(A_{N,R}^{\rm cap},P_N)_{\theta_j}.
+ \end{aligned}
+ \tag{98}
+\]
+For each fixed \(N\), the first sum is absolutely convergent: there are only \(O_h(N)\) normal coordinates, the bounded tangential region is finite, and (97) is summable at infinity in two tangential dimensions. It defines only a scalar response. No infinite-plane spin observable or its reflection norm is asserted.
+
+For every real \(T\ge a\), shell summation of (97) gives
+\[
+ \sum_{|z|\ge TN}\sum_n
+ \left|h(n/N)^{\mathsf T}
+       \operatorname{Cov}(Q(z+ne_j),\theta_jP_N)\right|
+ \le C_{h,K}\nu_N\sqrt N\,T^{-1/2}.
+ \tag{99}
+\]
+There are \(O_h(N)\) normal terms, and the tangential tail is bounded by \(C(TN)^{-1/2}\). This estimate is uniform in the coefficients and the length of the pair list except through \(\nu_N\).
+
+The logarithmic transition gives a sharper comparison than simply discarding the region outside the central disk:
+\[
+ \boxed{
+ |\mathcal B_N-\mathcal B_{N,R}^{\rm cap}|
+ \le \frac{C_{h,K,a}\nu_N\sqrt N}{\log R},
+ \qquad R\ge e.
+ }
+ \tag{100}
+\]
+On \(aN<|z|<aNR\), the missing coefficient is \(\log(|z|/(aN))/\log R\). Summing this times the bound in (97) is at most a constant times
+\[
+ \frac{\nu_NN(aN)^{-1/2}}{\log R}
+       \int_1^R u^{-3/2}\log u\,du
+ \le \frac{C_a\nu_N\sqrt N}{\log R}.
+\]
+Lattice shells satisfy the same bound. Outside \(aNR\), (99) gives \(C_a\nu_N\sqrt N R^{-1/2}\), which is also bounded by the right side of (100) for \(R\ge e\). Inside \(aN\) the coefficient is exactly one. Taking absolute values only for this error estimate is legitimate for arbitrary signed packet and source coefficients.
+
+### Optimized signed response bound
+
+For large \(N\) with \(0<d_N\le e^{-4}\), choose \(R=d_N^{-1/4}\). Then (94) gives
+\[
+ \|A_{N,d_N^{-1/4}}^{\rm cap}\|_{\theta_j}^2
+ \le \frac{C_{h,a}N}{1+\log(1/d_N)}.
+ \tag{101}
+\]
+The terms \(d_N\) and \(d_N^{1/2}/(\log(1/d_N))^2\) in (94) are bounded by a constant times \((1+\log(1/d_N))^{-1}\). Reflection Cauchy–Schwarz, (96), and (100) consequently yield
+\[
+ \boxed{
+ |\mathcal B_N|
+ \le C_{h,K,a}\nu_N
+       \sqrt{\frac{N}{1+\log(1/d_N)}}
+ \quad(0<d_N\le e^{-4}).
+ }
+ \tag{102}
+\]
+Here the cutoff error is \(O(\nu_N\sqrt N/\log(1/d_N))\), which is no larger than the displayed bound. If \(d_N=0\) at a sufficiently large fixed \(N\), (94) gives \(\|A_{N,R}^{\rm cap}\|_{\theta_j}^2\le C_{h,a}N/\log R\). Letting \(R\to\infty\) in Cauchy–Schwarz and (100) then proves \(\mathcal B_N=0\). This is a limit of finite-source estimates for the already absolutely convergent scalar sum, without introducing an infinite-source reflection vector.
+
+Thus, whenever \(\nu_N>0\),
+\[
+ \frac{|\mathcal B_N|}{\nu_N\sqrt N}\longrightarrow0.
+ \tag{103}
+\]
+Zero values of \(\nu_N\) give \(\mathcal B_N=0\) separately. The bound is unconditional with the displayed susceptibility normalization. In particular, along the fixed-power law subsequence (70)–(71), a centered packet \(\Phi_N(\varphi)\Phi_N(\psi)-E[\Phi_N(\varphi)\Phi_N(\psi)]\), with fixed smooth tests supported in \(K\), has \(M_N\le C N^{2\Delta}\) and \(\nu_N\le C\). The same holds for any fixed finite real linear combination of such packets. Therefore \(\mathcal B_N=o(\sqrt N)\) there. Only the susceptibility consequence of the stated tightness assumption is needed; no pointwise two-point power envelope or four-point limit is added.
+
+### Scope
+
+The source in (92) is finite and retains its central coefficients while its lateral support grows. Its \(o(N)\) squared-norm bound accompanies an actual signed-response estimate: (99)–(100) control the whole-plane scalar response, and (102) improves its previous \(O(\nu_N\sqrt N)\) upper bound by a factor tending to zero.
+
+This does not show that the logarithmic source preserves a prescribed compact source's response. The added annulus can contribute on the original \(\nu_N\sqrt N\) scale, and no lower bound for either response is proved. No uniform \(O(1)\) compact stress norm or N/F certificate follows. The spatial response-tail bound (99) is also distinct from uniform integrability of the weighted transfer measures in (82); the spectral transition \(n|p|\asymp1\) and joint second-derivative continuity remain unresolved.

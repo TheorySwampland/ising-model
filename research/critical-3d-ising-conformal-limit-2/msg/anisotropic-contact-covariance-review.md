@@ -362,3 +362,99 @@ The simultaneous statement is for the smooth tangential window in (84). The proo
 The momentum split leaves a bounded contribution at \(n|p|\asymp1\), rather than a contribution proved to vanish. Consequently the new uniform moment does not remove the possible angular degree-two remainder, justify exchanging the weighted moment with \(p\to0\), or establish a joint quadratic Taylor expansion. No separated response lower bound, uniform compact stress norm, or N/F certificate follows from this supplement.
 
 Supplement review complete for equations (74)–(89), with the earlier review preserved verbatim. The full main proof through (89) is reviewed.
+
+## Dated supplement: logarithmic cutoff and signed plane response
+
+Date: 2026-10-08. Equations (90)–(103) of the saved main supplement pass independent reconstruction. The reviewed main blob is `4e0d10852acbb972706ab5a314b32c6c73a584bb`, with SHA256 `c2e7d45d748a070b5b7e67902e2458287103a8a9feaa4d3261b5beaf37339d2b`. This review independently read the complete new supplement, the field and reflection definitions, (42), the axial weighted tail (51), the susceptibility estimate (65), the tightness consequence (70)–(71), and the fiber estimates (74)–(89).
+
+The [anisotropic fusion adoption review](anisotropic-fusion-adoption-review.md), blob `a0bc42f1bbc8a8862aa6892c0e8a21fd1af27506`, was read in full. The [Dirichlet transfer proof](../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/dirichlet-fusion-transfer.md) was independently reconstructed, especially its common-cut geometry (DF8)–(DF10), finite-source filtering (DF13), point test (DF21), and one-sided argument (DF24)–(DF28). Its current blob `2b6c7512428873a6c0e158b45af5ebe0dfcb61b4` differs from the adopted blob `a51e8ffcc5823000693a74635c7f653fd8845463` only in opening provenance and status paragraphs; the mathematical transfer argument is unchanged.
+
+The new conclusions are a finite source with unit amplitude on a physical disk and squared reflection norm \(o(N)\), together with an actual signed whole-plane response that is \(o(\nu_N\sqrt N)\). The second conclusion uses the response tail and is additional to a finite-window norm estimate.
+
+### Arbitrary coefficient and finite capacity estimate
+
+For every real finitely supported tangential coefficient \(b\), the Fourier identity in (85) gives
+\[
+ \|A_N(b)\|_{\theta_j}^2
+ =\int |\widehat b(p)|^2J_N(p)\,\frac{dp}{(2\pi)^2}.
+\]
+All local spin endpoints are strictly on the positive side once \(\delta N>1\), regardless of the tangential diameter. Axial reflection preserves each component of the symmetric field and sends the normal separation to exactly \(n+m\). Thus this is the actual positive reflection form for a finite centered observable.
+
+Subtracting \(J_N(0)\|b\|_2^2\), using \(|J_N(p)-J_N(0)|\le C_hN|p|^2\), and comparing \(|p|^2\) with the squared nearest-neighbor difference symbols proves both lines of (91). No smoothness or amplitude normalization of \(b\) is needed. The profile \(h\) is only bounded and supported at a fixed positive normal gap; the argument never estimates a normal derivative of \(h\). Positivity of \(J_N(0)\) and the weighted axial tail give \(d_N\ge0\) and \(d_N\to0\).
+
+For the clipped logarithm in (92), a nonzero edge difference is at most \(C/[\max(aN,|z|)\log R]\), and occurs only in the annulus enlarged by one lattice step. A two-dimensional shell contains \(O(r+1)\) sites. Summing squared differences therefore gives \(C/\log R\), with the inner and outer boundary shells contributing at most \(C/(\log R)^2\). This remains uniform for real radii, since \(aN\ge2\) and \(R\ge e\).
+
+The core contributes \(O_a(N^2)\) to the squared coefficient mass. In the annulus the relevant integral satisfies
+\[
+ \frac1{(\log R)^2}
+ \int_{aN}^{aNR}r\big[\log(aNR/r)\big]^2\,dr
+ \le\frac{C(aNR)^2}{(\log R)^2}.
+\]
+Unit-width shell comparison and the bounded boundary terms give the same lattice estimate. These calculations establish (93), including its constants independent of \(N,R\), and substitution into (91) gives (94).
+
+The existence assertion following (94) also includes zero defects. For example, for large \(N\), the choice \(R_N=(d_N+N^{-1})^{-1/4}\) tends to infinity and obeys \(d_NR_N^2\le\sqrt{d_N}\to0\). Every source in this sequence is finite and retains exactly its original central coefficients. Its growing lateral support is an essential part of the conclusion.
+
+### Packet seminorm at the original and native plane
+
+Compactness of \(K\subset\{y_j>0\}\) gives a fixed positive lower bound for its normal coordinate. Hence every endpoint and reflected endpoint in the squared seminorm of a centered pair are separated by \(c_KN\). Lebowitz removes the internal pairing and bounds the remaining covariance by two products of cross-plane correlations. Equation (65) bounds each factor by \(C_K\chi_N/N^3\), so the seminorm of each centered pair is at most \(C_K\chi_N/N^3\). The triangle inequality in the reflection Hilbert quotient proves
+\[
+ \|P_N\|_{\theta_j}
+ \le\sum_{u,v}|c_{uv}^{(N)}|
+       \|\sigma_u\sigma_v-G(u-v)\|_{\theta_j}
+ \le C_K\nu_N.
+\]
+This verifies (96) for arbitrary real signed coefficients. Repeated pairs merely enlarge the allowed coefficient mass. A coincident centered pair is identically zero and causes no exception.
+
+The input (65) controls all displacements beyond a fixed multiple of \(N\), not just a shell near \(N\). Its primary MMS statement was checked in [Aizenman–Duminil-Copin, Proposition 5.1 and equation (5.4)](https://arxiv.org/html/1912.07973v4#S5.SS1): in three dimensions, correlations at a point of maximum norm at least three times another's are no larger. Averaging over a box of radius \(\lfloor\min(\delta/4,1/2)N\rfloor\) gives the displayed susceptibility bound with \(c_\delta N^3\) comparison sites. This is the precise uniformity needed for arbitrarily distant native cuts.
+
+For \(x=z+ne_j\), \(|z|\ge a_0N\), and \(\delta N\le n\le MN\), the reflected packet fits in a box of diameter \(O_K(N)\), while its distance from \(x\) is comparable to \(|z|\). Enlarging the fixed \(a_0\) makes that packet box and a sufficiently small source box fit inside the two boxes used in (DF8). The three native normals form a unimodular basis and separate every source endpoint from every packet endpoint. The prescribed inward translation consumes only a fixed fraction of the separation, leaving a common gap \(c|z|\). The finitely many fixed-order source translations used by the cutoff argument fit after increasing the geometric threshold.
+
+In every required reflection form the inward-translated packet consequently has all cross-reflection endpoint distances at least \(c|z|\ge c'a_0N\). Applying (65) at the original scale \(N\) and repeating the centered-pair triangle inequality gives the same bound \(C_K\nu_N\), uniform over these geometries. Native reflections and translations preserve internal displacements up to lattice symmetry, so they also preserve the exact centering. No internal separation condition on a pair is introduced.
+
+### One-sided transfer for the whole signed packet
+
+The extension of the adopted one-sided proof can be made directly at the signed-form level. For each of the three native directions and each fixed difference order \(q\), the positive contraction contributes the spectral cost \(C_q|z|^{-q}\). The source reflection seminorm costs \(C\mathcal D(f)^{1/2}\) by (HQ), while the external packet costs \(C_K\nu_N\) by the preceding argument. Thus the analogue of (DF25) is
+\[
+ \left|\sum_x\overline{f(x)}^{\mathsf T}
+       \nabla_v^q\operatorname{Cov}(Q(x),\theta_jP_N)\right|
+ \le C_q\nu_N|z|^{-q}\mathcal D(f)^{1/2}
+\]
+for every finite source in the selected box. Linearity retains the complete packet and its signs. Each native transfer acts only in its own reflection space.
+
+Put \(r\asymp|z|\), take the finite source cutoff \(\chi\), and apply the ordinary filter \((r^{-2}I+L)^{-1/2}\) as in (DF26). The actual test source is always a cutoff times the filtered vector, hence remains finite and in the required box. The cutoff product estimate yields \(\|\nabla_v^q u_r\|_2\le C_q\nu_Nr^{-q}\). Taking the fixed order \(s=3\) gives \(\|A_{r,3}^{1/2}u_r\|_2\le C\nu_N\). The squared point-test cost in (DF21) is \(Cr^{-5}\), because \(2s=6>5\). Their product proves (97), with exponent \(-5/2\) and the displayed susceptibility normalization. This reconstruction uses neither point-field approximation nor regularity in the internal spin separation.
+
+### Absolute response and logarithmic error
+
+At fixed \(N\), the normal sum has \(O_h(N)\) terms. The bounded tangential region is finite, while the far point estimate is summable in two dimensions. Therefore \(\mathcal B_N\) in (98) is an absolutely convergent scalar sum. Shell summation gives
+\[
+ N\sum_{|z|\ge TN}|z|^{-5/2}
+ \le C\sqrt N\,T^{-1/2},
+\]
+which proves (99) after multiplying by \(\nu_N\) and the fixed profile bound. The constants are independent of the number and signs of the packet coefficients, except through \(\nu_N\).
+
+The coefficient error vanishes on the central disk. On the transition annulus it is exactly \(\log(|z|/(aN))/\log R\). Its weighted shell sum is bounded by
+\[
+ \frac{C\nu_N\sqrt N}{\log R}
+ \int_1^R u^{-3/2}\log u\,du
+ \le\frac{C\nu_N\sqrt N}{\log R}.
+\]
+The integral to infinity is finite. Unit-width lattice shell bounds give the same estimate with a constant independent of the real radii. Beyond the outer radius, (99) gives \(C\nu_N\sqrt N R^{-1/2}\), and \((\log R)R^{-1/2}\) is bounded for \(R\ge e\). These facts prove (100). Absolute values are used to control this difference; Cauchy–Schwarz is subsequently applied to the original signed cap response. No positivity of a mixed response is assumed.
+
+### Optimization and zero case
+
+For \(0<d_N\le e^{-4}\), set \(\ell=\log(1/d_N)\ge4\) and \(R=e^{\ell/4}\). The bracket in (94) becomes bounded by a constant times
+\[
+ e^{-\ell}+\frac{16e^{-\ell/2}}{\ell^2}+\frac4\ell
+ \le\frac C{1+\ell}.
+\]
+This proves (101). Cauchy–Schwarz at the original plane, together with (96), bounds the signed cap response by \(C\nu_N\sqrt{N/(1+\ell)}\). Equation (100) contributes at most \(C\nu_N\sqrt N/\ell\), which fits under the same bound. Thus (102) follows with constants independent of the coefficient list and \(N\).
+
+When \(d_N=0\), fix that sufficiently large \(N\) and let \(R\to\infty\). Equation (94) drives the finite-source seminorm to zero, while (100) drives its signed response to the already defined scalar sum. Cauchy–Schwarz therefore proves \(\mathcal B_N=0\). There is no infinite-plane reflection vector in this argument. If \(\nu_N=0\), positivity of \(\chi_N\) forces all displayed coefficients to vanish, so the response is separately zero. On every sequence with \(\nu_N>0\), dividing (102) by \(\nu_N\sqrt N\), and treating zero defects as above, proves (103).
+
+For the fixed-power normalization in (70), a smooth product packet has coefficient mass at most \(CN^{2\Delta-6}N^6=CN^{2\Delta}\). Equation (71) gives \(\chi_N\le CN^{3-2\Delta}\) on the specified law subsequence, so \(\nu_N\le C\). The same estimate holds for a fixed finite linear combination by the triangle inequality for coefficient mass. Consequently \(\mathcal B_N=o(\sqrt N)\) there. The law subsequence is used only for this susceptibility upper bound; the normalized conclusion (103) does not require it.
+
+### Scope
+
+The supplement establishes a new norm gain for the finite logarithmic source and a vanishing gain for an actual signed plane response. It does not show that the enlarged source preserves a prescribed compact source's response: the entire added annulus can contribute at the original \(\nu_N\sqrt N\) scale. Nor does it supply a separated response lower bound, a uniform compact stress norm, or an N/F certificate. The spatial tail estimate used in (99)–(100) does not imply uniform integrability of the weighted transfer measures, remove the spectral transition at \(n|p|\asymp1\), or establish joint second-derivative continuity.
+
+Supplement review complete for equations (90)–(103). The earlier 36,571-byte review was preserved verbatim. The full main proof through (103) is reviewed.
