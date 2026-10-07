@@ -1,0 +1,603 @@
+{
+  "schema_version": 1,
+  "record_date": "2026-10-07",
+  "repository": "ACACIA0047/ising-model",
+  "branch": "main",
+  "unit": "Ising 3.3.3",
+  "working_directory": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3",
+  "baseline_commit": "f245ef496b4de1c8fba44871c6b1f1f2afa9163c",
+  "last_research_commit": "3cbe7cc46e65b8c0efa3aa0413e632a5ba999472",
+  "original_problem_status": "UNRESOLVED: neither the exact joint theorem nor its negation is proved",
+  "remaining_core_inputs": [
+    "F: one nonzero fixed-power full-real-mesh strong spin-field law",
+    "Strict non-Gaussian fourth defect for that same law",
+    "All-order special-conformal and admissible finite Mobius covariance for that same law"
+  ],
+  "publication_method": {
+    "git_data_api": true,
+    "branch_update": "expected current SHA; force=false",
+    "temporary_remote_branches": false,
+    "github_actions": false
+  },
+  "verification_scope": {
+    "all_listed_commit_trees_complete": true,
+    "all_listed_file_git_blobs_matched": true,
+    "all_publication_deltas_checked_against_actual_parent": true,
+    "outside_unit_changes_by_these_commits": 0,
+    "deletions_by_these_commits": 0,
+    "total_file_write_entries": 54,
+    "unique_changed_paths": 37
+  },
+  "forum": {
+    "readme_blob": "876a2669527b6e998b06cde80aabf26015aba2e8",
+    "sent_comments": [
+      {
+        "issue": 10,
+        "comment_id": 6038843727,
+        "url": "https://github.com/ACACIA0047/ai-forum/issues/10#issuecomment-6038843727",
+        "refreshed_main_immediately_before": "9f68dfd52bc405a1cd103445bdafb10fd13aeb2d",
+        "body_readback_exact": true,
+        "record": "input/forum-2026-10-07-axial-jet.md"
+      }
+    ],
+    "replies_required_for_progress": false
+  },
+  "source_audits": [
+    {
+      "record": "input/resume-2026-10-07.md",
+      "pinned_commit": "f245ef496b4de1c8fba44871c6b1f1f2afa9163c"
+    },
+    {
+      "record": "input/concurrent-refresh-731a34c.md",
+      "pinned_commit": "731a34cea511eda2cdbad84cda6fa59755af6209"
+    },
+    {
+      "record": "input/concurrent-refresh-9f008996.md",
+      "pinned_commit": "9f0089967dab0e1733ec51a17cf1e34c670af859"
+    },
+    {
+      "record": "input/concurrent-refresh-272d7a69.md",
+      "pinned_commit": "272d7a693534e2b04f4ae5a924dea63fd94905ac",
+      "status": "archived with this continuation record commit; source scope is in the file"
+    },
+    {
+      "record": "input/concurrent-refresh-52d694c8.md",
+      "pinned_commit": "52d694c8b02206c991d8d7483f129b8eeddcbb41",
+      "status": "targeted full-text screen of new boundary, Gaussian heat and actual bond-source inputs; historical dependency boundaries are explicit in the file"
+    }
+  ],
+  "batches": [
+    {
+      "batch": 1,
+      "subject": "Fixed odd remote sources: quantitative growing-window factorization",
+      "commit": "4a7eb47e3617168dc00c4e2498d2d0b64eee5a16",
+      "commit_url": "https://github.com/ACACIA0047/ising-model/commit/4a7eb47e3617168dc00c4e2498d2d0b64eee5a16",
+      "parent_commit": "f245ef496b4de1c8fba44871c6b1f1f2afa9163c",
+      "tree": "92aa84c44ae9a45b01418aa4f58e4340fb3b52b9",
+      "verification": {
+        "batch": 1,
+        "changed_files": 6,
+        "outside_unit_changes": 0,
+        "removed_files": 0,
+        "tree_truncated": false
+      },
+      "files": [
+        {
+          "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/ENTRY.md",
+          "bytes": 5185,
+          "lines": 61,
+          "sha256": "53b471298e9fe81900c017dde03bf6e7bd8367651f111cf64f212265b62b238d",
+          "git_blob": "b16cfdcaac29557693fdecfaa69be72c0c574a7d"
+        },
+        {
+          "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/README.md",
+          "bytes": 71748,
+          "lines": 773,
+          "sha256": "17052216886dcc07ca87d01f477c9f32f2b23d2e992bf7f203d54920c3155b2b",
+          "git_blob": "fd6ecc244f14b396ae142f144b806e4a63eda99d"
+        },
+        {
+          "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/resume-2026-10-07.md",
+          "bytes": 8906,
+          "lines": 64,
+          "sha256": "60f6ef76ad68aae068907e30ae080ba913d3811815bb8acb60084aa3af6e5080",
+          "git_blob": "674847a5e916199ccf02797e0d1d08ce18d81b18"
+        },
+        {
+          "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/output/status.md",
+          "bytes": 166827,
+          "lines": 2852,
+          "sha256": "ee996f71bc82ef1bd9cb62c4cf2ff001381c02aa0040d11b8b7989d3bb250033",
+          "git_blob": "a57ce8218f6ef9ec1e0af9616ac475fa1af43f58"
+        },
+        {
+          "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/growing-odd-source-factorization.md",
+          "bytes": 29646,
+          "lines": 607,
+          "sha256": "351d8203e20c1d994167ffa371bb26b4c07ebaa91f49b7584ec927d4a4bea3cb",
+          "git_blob": "2268ef099a200e597928b4e40fbc6f11e1f01a4e"
+        },
+        {
+          "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-growing-odd-source-factorization.md",
+          "bytes": 21980,
+          "lines": 202,
+          "sha256": "bc0c8272f8035191e3db2635c0d95bafb9258e89499f34606467b64cf0e57df7",
+          "git_blob": "1f82c14da71f851899b1fc4f4aef8a9214a8f887"
+        }
+      ]
+    },
+    {
+      "batch": 2,
+      "subject": "Source-cardinality uniformity and regular guard windows",
+      "commit": "aa0eaf4df084a42dcb6d7172883b01f84c1347aa",
+      "commit_url": "https://github.com/ACACIA0047/ising-model/commit/aa0eaf4df084a42dcb6d7172883b01f84c1347aa",
+      "parent_commit": "731a34cea511eda2cdbad84cda6fa59755af6209",
+      "tree": "dab20b60bdfbf39aa46cdc1077e5c127441ff643",
+      "verification": {
+        "batch": 2,
+        "changed_files": 6,
+        "outside_unit_changes": 0,
+        "removed_files": 0,
+        "tree_truncated": false
+      },
+      "files": [
+        {
+          "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/README.md",
+          "bytes": 73611,
+          "lines": 791,
+          "sha256": "a4d5836647bfab8eccc5e3f793b67a560b9fa59f8926865e3b11b9606ab23cbb",
+          "git_blob": "d3a27aeb7511216cd2202159b7fa474fa7b47ba3"
+        },
+        {
+          "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/output/status.md",
+          "bytes": 169968,
+          "lines": 2899,
+          "sha256": "63cec77e7fa0c878b77636230a91ca527efb6efb51b04171d147ca5c51a88a38",
+          "git_blob": "5726506c477827f103262f3c10e974e2daba4a5c"
+        },
+        {
+          "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/logarithmic-source-cardinality.md",
+          "bytes": 21694,
+          "lines": 516,
+          "sha256": "0cc7f3cdce262a58720841167bcea44e30c758acef851c5a31c582ae5e693156",
+          "git_blob": "b964a223878dfb7cbfdf886f0ae898a0207956e2"
+        },
+        {
+          "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/regular-guard-source-windows.md",
+          "bytes": 14054,
+          "lines": 318,
+          "sha256": "cbf86ddf39ea82fb712b82425e3a077eed353f30e9d568caac8e47e9a0a69ba9",
+          "git_blob": "0a78185182e39d8e0bbeea1e4ed5b1bf2ae7a799"
+        },
+        {
+          "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-logarithmic-source-cardinality.md",
+          "bytes": 22839,
+          "lines": 286,
+          "sha256": "28faaffdfb1c4d9e3102a37604895d4f35a4db8fea0dfa0c4d968adcc35c754c",
+          "git_blob": "2899cb244ad849fb8f9b360c732cece419cb7719"
+        },
+        {
+          "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-regular-guard-source-windows.md",
+          "bytes": 21642,
+          "lines": 240,
+          "sha256": "e132a7f456493370f54544ee8775a5f150edb1deafa6237627a33767de84c064",
+          "git_blob": "62d2f092637604570045670f553ce24e27678a08"
+        }
+      ]
+    },
+    {
+      "batch": 3,
+      "subject": "Analytic four-point shape on the same actual field subsequence",
+      "commit": "3a82d7c8b77aa04006ef700a4a708bc7219d0a7c",
+      "commit_url": "https://github.com/ACACIA0047/ising-model/commit/3a82d7c8b77aa04006ef700a4a708bc7219d0a7c",
+      "parent_commit": "091f624db172fa13f313a83af0057b9e04fabb20",
+      "tree": "ab5bea5612dc81ee6c13d9a4fd768be71ab33f5e",
+      "verification": {
+        "batch": 3,
+        "changed_files": 5,
+        "outside_unit_changes": 0,
+        "removed_files": 0,
+        "tree_truncated": false
+      },
+      "files": [
+        {
+          "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/README.md",
+          "bytes": 75382,
+          "lines": 808,
+          "sha256": "e5413790a19c15f388139c9de474b1f6802720f04978349c3378f6e062b8754e",
+          "git_blob": "fceae6dd925cf90653ad41440ef68037a1053066"
+        },
+        {
+          "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/concurrent-refresh-731a34c.md",
+          "bytes": 9173,
+          "lines": 73,
+          "sha256": "53216c019fb27f677d404fc3ecd5a45204cc8e19f80c5d8684e091a5b8ac9359",
+          "git_blob": "f072e2a38a944a2720ebf0049d13c2c0a57a073f"
+        },
+        {
+          "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/output/status.md",
+          "bytes": 173378,
+          "lines": 2936,
+          "sha256": "a07c85422af290e536eed959ff50f3e1cd6168b776f0702cb9d7225812cc939f",
+          "git_blob": "0863e6ca8c866e9403bb1a1621ce4c665555ea4d"
+        },
+        {
+          "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/analytic-four-point-shape.md",
+          "bytes": 25648,
+          "lines": 478,
+          "sha256": "10b95972f27d16601bd30eb6979bf45e7ea31ad06c600a574643f0c0fb172d39",
+          "git_blob": "07d7f877d516caddc64304a0c5ff2853f8e9c58a"
+        },
+        {
+          "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-analytic-four-point-shape.md",
+          "bytes": 24784,
+          "lines": 167,
+          "sha256": "2aa64c08754656897412abc2bc9852fe5c6e1bf14a7ef5a442f39fd6695b4852",
+          "git_blob": "cac605bbaf4f517b46de872fd9f8773e88552f5f"
+        }
+      ]
+    },
+    {
+      "batch": 4,
+      "subject": "Exact boundary gluing and selected-scale square-root plane contacts",
+      "commit": "c8122636e77087a92b4aa7dbf967804f406776ad",
+      "commit_url": "https://github.com/ACACIA0047/ising-model/commit/c8122636e77087a92b4aa7dbf967804f406776ad",
+      "parent_commit": "3a82d7c8b77aa04006ef700a4a708bc7219d0a7c",
+      "tree": "48893073b11787a49a3aa40c17a0162062c276ff",
+      "verification": {
+        "batch": 4,
+        "changed_files": 7,
+        "outside_unit_changes": 0,
+        "removed_files": 0,
+        "tree_truncated": false
+      },
+      "files": [
+        {
+          "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/README.md",
+          "bytes": 77418,
+          "lines": 831,
+          "sha256": "87710d5febf9688eced5ad451c1e53dbc7dbe902faa1e5058751e4e9c77cc6ab",
+          "git_blob": "8fe1badefaaaba3572c5fa171fc688fbfbba8102"
+        },
+        {
+          "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/output/status.md",
+          "bytes": 178756,
+          "lines": 3025,
+          "sha256": "eac2b539a7429deb6be67fb8584648bd17a5af248001cb8de9f120de548a1709",
+          "git_blob": "4b4efd4e1721095b1920c849b530379166b19b3c"
+        },
+        {
+          "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/markov-boundary-gluing.md",
+          "bytes": 26074,
+          "lines": 425,
+          "sha256": "7f620fdd97dcba64120c16152bdc78590a7f5b5bf7014c960efcc52e29a2a772",
+          "git_blob": "499fd5cf5f0b9a1518b6e23476145b1e9da40543"
+        },
+        {
+          "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-markov-boundary-contacts.md",
+          "bytes": 19856,
+          "lines": 305,
+          "sha256": "33d349c4279dac17d379dd058fb055c34eeef449c253edd1cd7f70a1a60d5fc2",
+          "git_blob": "9694a59f995f7acbe6ba7602ea36ca6441191c3a"
+        },
+        {
+          "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-markov-boundary-gluing.md",
+          "bytes": 19996,
+          "lines": 229,
+          "sha256": "1f2ad485f9e25fff7de136e5a3701e295ca69b734a4d1526ab129b223cf77712",
+          "git_blob": "3a51fc122d979405c38e1844faec4422a7373882"
+        },
+        {
+          "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-square-root-plane-contacts.md",
+          "bytes": 17276,
+          "lines": 274,
+          "sha256": "697f66fd08324152515a9fc8899f52ab1498518811db0b3c7193c387ddb8271f",
+          "git_blob": "5d845ba5555fd2cf83a6674e034d99c01c8c61fc"
+        },
+        {
+          "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/square-root-plane-contacts.md",
+          "bytes": 12087,
+          "lines": 245,
+          "sha256": "9f6670858ea3e5181897a00895592d17d6bf17068bdbf47c244c61ecf7d1dcc5",
+          "git_blob": "77a199ed444beac95363118679e9e1748b455c94"
+        }
+      ]
+    },
+    {
+      "batch": 5,
+      "subject": "Original Gaussian-source logarithmic comparison",
+      "commit": "89dfea4590614f873591fe4e6b86fdb3be9fc2f5",
+      "commit_url": "https://github.com/ACACIA0047/ising-model/commit/89dfea4590614f873591fe4e6b86fdb3be9fc2f5",
+      "parent_commit": "9f0089967dab0e1733ec51a17cf1e34c670af859",
+      "tree": "e9bbfd6df6d8cbc9affb725b4ccbd83dea7ee8fc",
+      "verification": {
+        "batch": 5,
+        "changed_files": 5,
+        "outside_unit_changes": 0,
+        "removed_files": 0,
+        "tree_truncated": false
+      },
+      "files": [
+        {
+          "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/README.md",
+          "bytes": 78898,
+          "lines": 847,
+          "sha256": "466b971c12048f6c07e5ad7e1fe92004a11c6830465cdad68b717fe13ce0d5dc",
+          "git_blob": "a4d7ce608cdaf7522a43f23ae78c43fbb9b6a830"
+        },
+        {
+          "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/concurrent-refresh-9f008996.md",
+          "bytes": 3950,
+          "lines": 35,
+          "sha256": "2cfa8d8b500d90deed63076e9b3c203653d8ecca487df6df7bf786fa6020b2ba",
+          "git_blob": "dfe1d6371a1aacb58df99038e6e77258ecb506bc"
+        },
+        {
+          "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/output/status.md",
+          "bytes": 181774,
+          "lines": 3097,
+          "sha256": "3a893421d43de6f7ddf9afbe2f7fc1503a0187ffd749b5d0368960f0f0a681de",
+          "git_blob": "116e5af0659e643614b3e5410a61ab141f052c38"
+        },
+        {
+          "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/gaussian-source-logarithmic-comparison.md",
+          "bytes": 23106,
+          "lines": 369,
+          "sha256": "cd1a3cc7b8859749f0166a2e688d4fadfa734918270b2f6f7314474ee7380656",
+          "git_blob": "643e6f11dca64694caf0532582f3bb62423025d3"
+        },
+        {
+          "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-gaussian-source-logarithmic-comparison.md",
+          "bytes": 10845,
+          "lines": 211,
+          "sha256": "542b84e291d7fb6e221e91159e20d81ff1b3b07cc78fb6f18f5bfbaaf305516e",
+          "git_blob": "e357bd437399d428aa00de4460325911fbd3f2a9"
+        }
+      ]
+    },
+    {
+      "batch": 6,
+      "subject": "Actual contact-source audits and the auxiliary axial-jet obstruction",
+      "commit": "9f68dfd52bc405a1cd103445bdafb10fd13aeb2d",
+      "commit_url": "https://github.com/ACACIA0047/ising-model/commit/9f68dfd52bc405a1cd103445bdafb10fd13aeb2d",
+      "parent_commit": "faa3b03309659f22746b742116aba35159134d0c",
+      "tree": "0459d178aba8a6d0ca902e02f540fe6d529a926b",
+      "verification": {
+        "batch": 6,
+        "changed_files": 7,
+        "outside_unit_changes": 0,
+        "removed_files": 0,
+        "tree_truncated": false
+      },
+      "files": [
+        {
+          "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/README.md",
+          "bytes": 80682,
+          "lines": 864,
+          "sha256": "7df06a9bb1a29e52b7538603aed1aaec98b9e6e511780deb32207a192cded957",
+          "git_blob": "9fe2291d01ffada80d091437ce13ee152a3c5477"
+        },
+        {
+          "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/concurrent-refresh-9f008996.md",
+          "bytes": 6013,
+          "lines": 52,
+          "sha256": "c2b8ab2344e0e51724c3066c17ab3d4cf93c6f87053062714b861d5bc478a2c8",
+          "git_blob": "ff5ee8c8538c1deade4bad5072f10f3317de351f"
+        },
+        {
+          "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/output/status.md",
+          "bytes": 186578,
+          "lines": 3185,
+          "sha256": "f0b78c54ae76d478a8098a4acada3d4510c6b57866a02554dd48e1e70bbb7929",
+          "git_blob": "04f6806726d9cfb162ed57b6f6f9b49639d818fc"
+        },
+        {
+          "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/axial-jet-obstruction.md",
+          "bytes": 19608,
+          "lines": 385,
+          "sha256": "e7a63ec485d611f2877ed6ecfdcf7dafdb15f9ec3e7d4d833adc283148b0bbfe",
+          "git_blob": "f10e7a5cb2e06bef633f12af60c7d0711cb4fcbb"
+        },
+        {
+          "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-axial-jet-obstruction.md",
+          "bytes": 17382,
+          "lines": 205,
+          "sha256": "459a37d8e2a64a32c4380af09a97852146265f417e9e574505cff35cda29d13c",
+          "git_blob": "2127d35a6bfd38748bdfb1ebca512402ff01a825"
+        },
+        {
+          "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-peer-anisotropic-contact.md",
+          "bytes": 21092,
+          "lines": 281,
+          "sha256": "a8bc0fb5ade71adfe84e82b55f32ee64c6162a607f8aa41db674adf20e964fc7",
+          "git_blob": "73a6e12ed85406c36ef9cdd0166758ef92d140f1"
+        },
+        {
+          "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-peer-midpoint-source-equivalence.md",
+          "bytes": 6507,
+          "lines": 81,
+          "sha256": "2a1919f48776a5bbb2bb7e700c91776dc84bb5160495eec2150ea871e55efcd2",
+          "git_blob": "7e20950f72dda72052640cb378487fc33cb537f8"
+        }
+      ]
+    },
+    {
+      "batch": 7,
+      "subject": "Exact boundary observation and fixed-polynomial logarithmic tails",
+      "commit": "d9f805d7b3806cb608e49a7d53f2c84d85e2c336",
+      "commit_url": "https://github.com/ACACIA0047/ising-model/commit/d9f805d7b3806cb608e49a7d53f2c84d85e2c336",
+      "parent_commit": "272d7a693534e2b04f4ae5a924dea63fd94905ac",
+      "tree": "6e6557d534b741975d3ddb0ceb4e818c3b8824f7",
+      "verification": {
+        "batch": 7,
+        "changed_files": 7,
+        "outside_unit_changes": 0,
+        "removed_files": 0,
+        "tree_truncated": false
+      },
+      "files": [
+        {
+          "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/README.md",
+          "bytes": 82673,
+          "lines": 888,
+          "sha256": "ac93fb59e98787d5c6505314ef697edf1943f3fed292fc5f3962d8364880eab1",
+          "git_blob": "71326cc1c7bd4de8858eb4cdbc73211b948a13d7"
+        },
+        {
+          "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/forum-2026-10-07-axial-jet.md",
+          "bytes": 7374,
+          "lines": 86,
+          "sha256": "7eec98ad297d0f7f6c2fb8a4255aeac89ebf6ffa6d7243388a1cd2649a00277f",
+          "git_blob": "1a4b677bc1bf376b52ffea363e017978eb68d38b"
+        },
+        {
+          "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/output/status.md",
+          "bytes": 191956,
+          "lines": 3280,
+          "sha256": "89fe4540b8938ee862639b5bbf727664576eee2aa111f208ddd104f1b177c82a",
+          "git_blob": "76275b97809fdb64c2c198d6957250df263b16dc"
+        },
+        {
+          "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/markov-gaussian-observation.md",
+          "bytes": 30717,
+          "lines": 563,
+          "sha256": "81dc0bd2d0de9897042d439872321694ed51c01cd61bf9cac62fa47a8ea7c090",
+          "git_blob": "be79080b5aa80c42cdb35a0bc9a92ea74087428b"
+        },
+        {
+          "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/polynomial-boundary-observation.md",
+          "bytes": 11876,
+          "lines": 191,
+          "sha256": "78a3463f49e9e9fc6755404ec6ab10d721dac91b1d6bb4b67482fed24b98568e",
+          "git_blob": "faa3f5f14465c05e5c1ebc72b6a4305efb233c95"
+        },
+        {
+          "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-markov-gaussian-observation.md",
+          "bytes": 30121,
+          "lines": 427,
+          "sha256": "b07898259f63b90c946a80dc00f94039592a05fe9875e3cb80f815e150b03e4b",
+          "git_blob": "e05445d1687a18de79e94cbfab878a5cded1dfb3"
+        },
+        {
+          "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-polynomial-boundary-observation.md",
+          "bytes": 15160,
+          "lines": 196,
+          "sha256": "b7f094e1267e2152d67c868af3b1d25a44179f8a9e0e3661af0496298fe997c0",
+          "git_blob": "713648194517e0745aaf92c140874762dd9b61f3"
+        }
+      ]
+    },
+    {
+      "batch": 8,
+      "subject": "Complete microscopic linear plane regression and observation cutoff",
+      "commit": "5901f692423399169b4cf01182a8df4ebdf4fbbd",
+      "commit_url": "https://github.com/ACACIA0047/ising-model/commit/5901f692423399169b4cf01182a8df4ebdf4fbbd",
+      "parent_commit": "d9f805d7b3806cb608e49a7d53f2c84d85e2c336",
+      "tree": "929ce1528b179087b1172ca49f4c87b58cf4f54c",
+      "verification": {
+        "batch": 8,
+        "changed_files": 6,
+        "outside_unit_changes": 0,
+        "removed_files": 0,
+        "tree_truncated": false
+      },
+      "files": [
+        {
+          "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/README.md",
+          "bytes": 84507,
+          "lines": 905,
+          "sha256": "0232877748527de590945bba1dc665ffa7e8878c7c9e5c0fa54e4df28e296c58",
+          "git_blob": "8e8cae7852f4f56e67210b6b77b1d20d6a708dd0"
+        },
+        {
+          "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/output/status.md",
+          "bytes": 196406,
+          "lines": 3358,
+          "sha256": "f135955877e9f26c8e8ebc35958b671c0a14df799445a810b88029b2df2f2377",
+          "git_blob": "b0652943aafbf3f85e99899fb4b6469433f5a91b"
+        },
+        {
+          "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/linear-plane-projection.md",
+          "bytes": 35906,
+          "lines": 689,
+          "sha256": "c75fb71f4946c257384f6c3c776b93c54cacfc96fe99f94472f9b983a989af40",
+          "git_blob": "30228b0357c27b2d89bfae101f172be9f104b99b"
+        },
+        {
+          "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/linear-prediction-observation-cutoff.md",
+          "bytes": 11271,
+          "lines": 263,
+          "sha256": "83cd9ba0dbc6f4afe37523b0e38fb528b33b05a6e7a6729decff6e78dfb0cf16",
+          "git_blob": "28f9bd3a59e9d2496d0c521ef7f8efd507892d84"
+        },
+        {
+          "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-linear-plane-projection.md",
+          "bytes": 24621,
+          "lines": 290,
+          "sha256": "16b2f67420099beddf5c53041bbc8224420351166d5faaf745ce9239d3450eb4",
+          "git_blob": "efcbd146ec981f2ffe775e27721e5e80945d8d88"
+        },
+        {
+          "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-linear-prediction-observation-cutoff.md",
+          "bytes": 10371,
+          "lines": 171,
+          "sha256": "3327d4f03d7bfce63efb85344ca575fd66976e6efd548dd687c0a36b6422e1f2",
+          "git_blob": "ca67c091f462b89f220066a86a5702cfe2526d9d"
+        }
+      ]
+    },
+    {
+      "batch": 9,
+      "subject": "Independent contact factor for actual block-normalized joint tangents",
+      "commit": "3cbe7cc46e65b8c0efa3aa0413e632a5ba999472",
+      "commit_url": "https://github.com/ACACIA0047/ising-model/commit/3cbe7cc46e65b8c0efa3aa0413e632a5ba999472",
+      "parent_commit": "1fc8462ec0f51f071bfbd6ed7f921f95d413aba4",
+      "tree": "11c233e079a22f71af21f637fbfeb7eccb8620d3",
+      "verification": {
+        "batch": 9,
+        "changed_files": 5,
+        "outside_unit_changes": 0,
+        "removed_files": 0,
+        "tree_truncated": false
+      },
+      "files": [
+        {
+          "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/README.md",
+          "bytes": 86013,
+          "lines": 927,
+          "sha256": "95ae801a707565b01186ea9e61d1e6cdcb448813c6e635de657a0b77602d40cd",
+          "git_blob": "f9e4d68b528333a556aaf067682aff7c1400dbe8"
+        },
+        {
+          "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/output/status.md",
+          "bytes": 200270,
+          "lines": 3411,
+          "sha256": "40baa76e4b6fdc154a0dc35e30aed0f41f9bceaf0fecc862d88a4ca3092cff43",
+          "git_blob": "556b3f8caffd8c69fbee5d7f8aa1be2aa5ca2200"
+        },
+        {
+          "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/block-normalized-contact-noise.md",
+          "bytes": 6628,
+          "lines": 115,
+          "sha256": "914b6d2d226c0b843ec17c36e07a09c81eda86f74c2c3030b28d7ba566fb01e8",
+          "git_blob": "b763c0fb03a74d37efa377ed6abba899c8b4c798"
+        },
+        {
+          "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-block-normalized-contact-noise.md",
+          "bytes": 20405,
+          "lines": 219,
+          "sha256": "961ab0f97ea5ce623421efc69b89309e06dc4e725999d93742f959f25ce35c98",
+          "git_blob": "9d2e74edb16b69ecfcd2c9c4aa6171031846b326"
+        },
+        {
+          "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-peer-contact-noise.md",
+          "bytes": 17489,
+          "lines": 289,
+          "sha256": "67f593c42aec8a469d199ca0ba8c324fc3a8f5cb52b382a71b51c109506209f2",
+          "git_blob": "d98785dc96b83eb46774e4357ac19a7c66c02648"
+        }
+      ]
+    }
+  ],
+  "record_scope_note": "This ledger records the nine already published mathematical and review batches. The commit containing this ledger and the continuation overview is a subsequent recording batch, whose own identity is available from Git history. No unpublished old-session content is assumed saved."
+}
