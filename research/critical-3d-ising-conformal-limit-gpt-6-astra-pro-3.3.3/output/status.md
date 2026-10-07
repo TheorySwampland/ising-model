@@ -2,7 +2,33 @@
 
 第一阶段固定接续记录：[九个已发布批次与原始开放前沿](continuation-2026-10-07.md)；[逐批实际父提交、完整树核验和文件哈希](continuation-publication-2026-10-07.json)。[272d7a69 来源核查](../input/concurrent-refresh-272d7a69.md)和 [52d694c8 新批次核查](../input/concurrent-refresh-52d694c8.md)保留各自固定时间的来源及缺口。后续最新结果置于本页前端；以下历史状态与较旧待办以明确的后继证明为准。
 
-更新：2026-10-07 UTC，BC1–BC31 已完整独审通过：实际 Gaussian 四点缺陷在正对数密度的运行纪录尺度上满足全部点对近碰撞上界，并有无任何 pair-diagonal 质量的非零 normalized tempered 四核。BL/PS、CR 及既有条件三次预测结论保持其明确范围。**原始联合问题尚未解决。** 完整题面见 [input/problem.md](../input/problem.md)，七个原有 unit 的接续核对见[只读记录](../input/resume-2026-10-07.md)，新来源和并发 main 边界见[本批来源核查](../input/fourth-separation-source-audit.md)。其他 unit 地位平等且只读，结论依假设、证明与固定来源判断。
+更新：2026-10-07 UTC，EP1–EP23 已完整独审通过：原临界固定耦合、完整宏观源、真实分隔面上的逐记录树型比较无统一常数，高分支 comb 仍有该障碍；所列原记录的概率／熵却指数衰减，平均 count-entropy 路线保持开放。BC 的正密度尺度全部点对分离、BL/PS/CR 和既有条件三次预测结论保持各自明确范围。**原始联合问题尚未解决。** 完整题面见 [input/problem.md](../input/problem.md)，七个原有 unit 的接续核对见[只读记录](../input/resume-2026-10-07.md)，本批来源及并发边界见[两次完整核查](../input/component-entropy/README.md)。其他 unit 地位平等且只读。
+
+## 最新电流结果：固定耦合的真实分隔面与剩余平均预算
+
+[EP1–EP23](../work/separating-cycle-port-obstruction.md)及[全文独审](../work/review-separating-cycle-port-obstruction.md)在实际三维临界模型中，完整保留原 sourced-plus-vacuum 分量律、全部源端点和外部配分函数。将一个长环置于原坐标平面，两条法向树枝载有固定光滑宏观正源。若 A_uv、A_up、A_vp、A_p 是同一完整支撑 S 的原电流端点权重和，则
+
+\[
+\frac{A_{uv}A_p}{A_{up}A_{vp}}=\frac{n}{R_n},
+\qquad
+1\le R_n\longrightarrow\frac{(1+t)^2}{t(1-t)},
+\quad t=\tanh\beta_c.
+\]
+
+因此没有适用于全部原始分量的固定常数树型 port 比较。这里的查询集是真正分隔面，耦合固定，源形状固定；共同 current 着色和一般环公式保留同期 CS 的已发表归属。
+
+实际诱导图可取环长 n_R=4⌊R^(1/4)⌋、法向树枝长度4R。沿既有 SQ 选定半径，原清理参数满足 T_R a_R n_R=O(R^(−55/224))。每隔三个轴点加一个叶片后，仍有同一无界比值，诱导分支密度趋于1/4，因而属于 LB 的高分支剩余类。然而这仅描述一组指定记录：若 e_R 为该 unicyclic 支撑边数，则
+
+\[
+Q_{uv}(C=S_R)\le C R^{-9/2}\kappa^{e_R},\qquad
+E_{Q_p}[L_{uv}\log_+L_{uv};C=S_R]
+\le C_L R^{-7/2}\kappa^{e_R},
+\quad \kappa=t(1-t^2)^4<1.
+\]
+
+精确外部 collar、原 normalizers 和有限盒→固定半径自由态顺序支撑这些界；所列低矩也趋零。高分支成员身份不能升级为该记录的宏观概率，逐记录比较的失败也不能否定原平均熵充分条件。
+
+[76bb/e539 两次完整 intake 与来源边界](../input/component-entropy/README.md)明确区分：既有 HE 充分 entropy 条件、LM straight-family、CS 共同公式、LB 低分支原预算和 CC 接触计数投影。剩余任务仍是原高分支 count subdensity 的平均率，或另一条保留原源的响应预算。独立检查覆盖570个精确环核元素及6个实际诱导图，脚本和输出均保存；它们补充一般证明。此批没有取得实际正 B_N、原完整场 F 或 SCT。
 
 ## 最新实际四点结果：正密度尺度上的全部点对分离
 

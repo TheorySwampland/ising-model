@@ -14,6 +14,8 @@
 
 ### 补充背景
 
+2026-10-07 UTC [真实分隔面逐记录障碍 EP1–EP23](work/separating-cycle-port-obstruction.md)及[完整非作者复核](work/review-separating-cycle-port-obstruction.md)已完成。固定临界耦合、完整固定光滑源求和下，环加法向树枝的原分量比值 n/R_n 无界；真实坐标平面确实分隔两源。高分支 comb 的诱导分支密度趋于1/4，原归一化接触在HE清理时限上仍趋零。所列单个分量的原始概率、熵和一段低矩贡献却指数衰减；未否定平均 count-entropy 路线。同期CS已发表的共同着色与环公式准确归属；[两份完整来源核查](input/component-entropy/README.md)、精确有理数检查和上一批发布／Forum回读均已归档。原实际正幅度、F、SCT继续开放。
+
 2026-10-07 UTC [四点碰撞收缩 BC1–BC31](work/fourth-block-collision-separation.md)与[完整非作者审查](work/review-fourth-block-collision-separation.md)已完成。有限 fixed-pair PSD 四张量给 m₂³≤m₄m₀²；原始 DSS 使该不等式适用于实际 Gaussian 缺陷端点律。结合既有增长和尺度上导数，A(N)/N^γ 的运行纪录集合有下对数密度≥(59/12−γ)/(9−γ)，并在其上给所有点对近碰撞概率≤C_γε^(γ/3)，0<γ<59/12。γ=2 时密度≥5/12，γ=4 时密度≥11/60。可抽取一个在全部 pair diagonals 上均无质量的非零 normalized tempered 四核，四个固定支持两两分离的光滑探针能检测它。旧 MS 的全对角线外质量、SD 紧性和原增长均准确保留来源；新结论仍除以原始 B_N，实际正幅度、F 和 SCT 均未证明。[来源与同期 main 边界](input/fourth-separation-source-audit.md)已归档。
 
 2026-10-07 [条件分布删除稳定性 BL1–BL16](work/bounded-lipschitz-posterior-pruning.md)及[完整独审](work/review-bounded-lipschitz-posterior-pruning.md)已完成。原DSS加有限单调耦合把CR完整后验预算延伸至有符号线性目标的Lipschitz函数；有限网进一步证明指定可数归一化测试的整份条件律、通常有限维条件律及固定多项式目标后验均值在删点后保留。弱概率距离、绝对系数方差包络与先固定尺度取外盒的次序均明示；这不提供原始F或微观总变差等价。

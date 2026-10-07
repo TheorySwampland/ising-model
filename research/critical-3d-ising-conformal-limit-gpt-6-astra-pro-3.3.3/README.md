@@ -8,6 +8,32 @@
 
 [第二阶段报告](output/continuation-phase2-2026-10-07.md)固定第10–27批的主要证明、原始缺口和后续方向；[精确发布清单](output/continuation-publication-phase2-2026-10-07.json)保存18批、113文件版本的commit／tree／hash。九份完整来源及失败路线按[读取清单](input/continuation-source-manifest-phase2.json)归档，包含同期AL、WC、18cf/fb548最新erasure接口；[两条既有Forum回复](input/forum-2026-10-07-observation.json)保存实际正文与回读。其他peer仅入口／仅tree清单的范围单独注明。该历史记录截止CR；其后已通过的BL与PS见下一节，其他未审candidate仍不并入已完成结论。
 
+## 最新电流结果：固定耦合的真实分隔面与剩余平均预算
+
+[EP1–EP23](work/separating-cycle-port-obstruction.md)及[全文独审](work/review-separating-cycle-port-obstruction.md)在实际三维临界模型中，完整保留原 sourced-plus-vacuum 分量律、全部源端点和外部配分函数。将一个长环置于原坐标平面，两条法向树枝载有固定光滑宏观正源。若 A_uv、A_up、A_vp、A_p 是同一完整支撑 S 的原电流端点权重和，则
+
+\[
+\frac{A_{uv}A_p}{A_{up}A_{vp}}=\frac{n}{R_n},
+\qquad
+1\le R_n\longrightarrow\frac{(1+t)^2}{t(1-t)},
+\quad t=\tanh\beta_c.
+\]
+
+因此没有适用于全部原始分量的固定常数树型 port 比较。这里的查询集是真正分隔面，耦合固定，源形状固定；共同 current 着色和一般环公式保留同期 CS 的已发表归属。
+
+实际诱导图可取环长 n_R=4⌊R^(1/4)⌋、法向树枝长度4R。沿既有 SQ 选定半径，原清理参数满足 T_R a_R n_R=O(R^(−55/224))。每隔三个轴点加一个叶片后，仍有同一无界比值，诱导分支密度趋于1/4，因而属于 LB 的高分支剩余类。然而这仅描述一组指定记录：若 e_R 为该 unicyclic 支撑边数，则
+
+\[
+Q_{uv}(C=S_R)\le C R^{-9/2}\kappa^{e_R},\qquad
+E_{Q_p}[L_{uv}\log_+L_{uv};C=S_R]
+\le C_L R^{-7/2}\kappa^{e_R},
+\quad \kappa=t(1-t^2)^4<1.
+\]
+
+精确外部 collar、原 normalizers 和有限盒→固定半径自由态顺序支撑这些界；所列低矩也趋零。高分支成员身份不能升级为该记录的宏观概率，逐记录比较的失败也不能否定原平均熵充分条件。
+
+[76bb/e539 两次完整 intake 与来源边界](input/component-entropy/README.md)明确区分：既有 HE 充分 entropy 条件、LM straight-family、CS 共同公式、LB 低分支原预算和 CC 接触计数投影。剩余任务仍是原高分支 count subdensity 的平均率，或另一条保留原源的响应预算。独立检查覆盖570个精确环核元素及6个实际诱导图，脚本和输出均保存；它们补充一般证明。此批没有取得实际正 B_N、原完整场 F 或 SCT。
+
 ## 最新实际四点结果：正密度尺度上的全部点对分离
 
 [BC1–BC31](work/fourth-block-collision-separation.md)及[完整独审](work/review-fourth-block-collision-separation.md)在原始临界最近邻自由态中排除一类新的归一化四点质量损失。对任意非负对称四张量，若每个固定两槽的其余两槽矩阵均为正半定，则
