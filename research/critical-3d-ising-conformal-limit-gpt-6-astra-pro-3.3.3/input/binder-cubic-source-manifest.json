@@ -1,0 +1,287 @@
+{
+  "unit": "Ising 3.3.3",
+  "date_utc": "2026-10-07",
+  "batch": 36,
+  "frozen_author": {
+    "path": "root-binder-cubic/binder-sensitive-full-mask-cubic.md",
+    "bytes": 19379,
+    "lines": 304,
+    "sha256": "b39847d0a30bb01438528c18f111c9203a26b0a357168937be67f38f652afa80",
+    "blob": "4fbde8b955878b3543cce93d78aa0653b88e31d5"
+  },
+  "frozen_non_author_review": {
+    "path": "audit-mixing/binder-cubic-review/review-binder-sensitive-full-mask-cubic.md",
+    "bytes": 20939,
+    "lines": 304,
+    "sha256": "df59fad06f57f58699f718a1b3e05fc10a0e87706164c67ebf4ff8b46e352adb",
+    "blob": "796fed09f22778c8d1a99a653eb06372c8b38ff0"
+  },
+  "adoption_delta": "Opening author publication status and end provenance; review adds publication note. All BCU1-24 mathematics and scale/limit conventions unchanged.",
+  "root_full_read": [
+    "BCU author 304 lines",
+    "RB non-author review 304 lines",
+    "FC 357 lines",
+    "strict susceptibility growth 162 lines",
+    "peer PL author 263/review 165 and RC author 259/review 271 lines"
+  ],
+  "own_inputs": [
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/full-mask-cubic-upper-budget.md",
+      "bytes": 20201,
+      "lines": 357,
+      "sha256": "ac60d8c3aede45556cffbdf9bb8220de03368ec48bc4d7c3fb6b1077e912d4bd",
+      "blob": "870dc3eb7f17766d8f3598a15075a69361208fdd",
+      "scope": "Root and reviewer complete 357-line reread. FC2, actual source bounds, exact unforced good mask and full-mask ordered limits imported."
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/all-degree-top-schur.md",
+      "bytes": 12242,
+      "lines": 226,
+      "sha256": "99cf107f00ed37c00b406a1d0ad5c31f60ebd1d6461809271d5636a1a8e66d05",
+      "blob": "e22e910d7f158c69dfa4bef3f0b7822006c440e9",
+      "scope": "Root complete author and review at prior adoption; non-author reviewer complete current 226 lines. Only no-pin d=3 finite marginal Schur bound used."
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/gaussian-heat-scale-bridge.md",
+      "bytes": 26872,
+      "lines": 586,
+      "sha256": "43ce0e3c934d14aa073be18d93015d6cd11280c65548609bf817adfc9910f0da",
+      "blob": "e6ef035f99f0058436c54cf3563d6a8c9a8a991e",
+      "scope": "Root direct 1-96 and reviewer complete GHSC1-4 proof. Later heat conclusions not used as new premises."
+    }
+  ],
+  "peer_method_and_comparison": [
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/plane-susceptibility-lower-bound.md",
+      "ref": "cd7757c2f154e34eb9b3e4f20ad062192a431d49",
+      "blob": "63955e94e48893c58da008df87c7ceb999bde8c8",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/cd7757c2f154e34eb9b3e4f20ad062192a431d49/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/plane-susceptibility-lower-bound.md",
+      "identity": {
+        "bytes": 14829,
+        "lines": 263,
+        "sha256": "5cbedb6ae4c62f89fda8be03c879d188e972e21f2e887d3685e92721a3794a42",
+        "blob": "63955e94e48893c58da008df87c7ceb999bde8c8"
+      },
+      "root_scope": "Full author/review text read and proof steps independently reconstructed. Comparative/methodological source, not a black-box BCU premise."
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/review-plane-susceptibility-lower-bound.md",
+      "ref": "cd7757c2f154e34eb9b3e4f20ad062192a431d49",
+      "blob": "ab4b569907a70bdd6a5289711f7021d1bc99a57b",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/cd7757c2f154e34eb9b3e4f20ad062192a431d49/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/review-plane-susceptibility-lower-bound.md",
+      "identity": {
+        "bytes": 14967,
+        "lines": 165,
+        "sha256": "4490cd568930edb53f39d8b598558c083a1bde5bc67575bdbd302d43006dbe11",
+        "blob": "ab4b569907a70bdd6a5289711f7021d1bc99a57b"
+      },
+      "root_scope": "Full author/review text read and proof steps independently reconstructed. Comparative/methodological source, not a black-box BCU premise."
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/regular-scale-cubic-source.md",
+      "ref": "cd7757c2f154e34eb9b3e4f20ad062192a431d49",
+      "blob": "0dce4059c5f0168ce4bc97db21681a151998e6f3",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/cd7757c2f154e34eb9b3e4f20ad062192a431d49/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/regular-scale-cubic-source.md",
+      "identity": {
+        "bytes": 12753,
+        "lines": 259,
+        "sha256": "9efdd0b8a0afdcf965f5eeef4209d3ecff9f249a874240b32e57d09726db2e8c",
+        "blob": "0dce4059c5f0168ce4bc97db21681a151998e6f3"
+      },
+      "root_scope": "Full author/review text read and proof steps independently reconstructed. Comparative/methodological source, not a black-box BCU premise."
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/review-regular-scale-cubic-source.md",
+      "ref": "cd7757c2f154e34eb9b3e4f20ad062192a431d49",
+      "blob": "419f341340c90aff9cd6888a0b5066bca842f836",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/cd7757c2f154e34eb9b3e4f20ad062192a431d49/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/review-regular-scale-cubic-source.md",
+      "identity": {
+        "bytes": 19107,
+        "lines": 271,
+        "sha256": "f1e5cb60506ffb09a63c43fdeddd9ce7f49cc45cb7874a50905265956e874272",
+        "blob": "419f341340c90aff9cd6888a0b5066bca842f836"
+      },
+      "root_scope": "Full author/review text read and proof steps independently reconstructed. Comparative/methodological source, not a black-box BCU premise."
+    }
+  ],
+  "strict_growth": {
+    "path": "research/critical-3d-ising-conformal-limit/work/susceptibility-growth-refinement.md",
+    "ref": "3e1d41d133a29671ffd0bee4f83d9fba6f1b2b0c",
+    "bytes": 6506,
+    "lines": 162,
+    "sha256": "2067e547a26e054abc41b6d012f55eefd3288b7fd3d45e988b224ecb6e41181b",
+    "blob": "291f4e8547cb2201c2b0be9a8de993ea032d4d8b",
+    "scope": "Root and reviewer entire proof. Exact new cache compared with prior cache differing only by one extra final LF; prior cache left unchanged."
+  },
+  "primary_statement_checks": [
+    {
+      "url": "https://arxiv.org/html/1912.07973v4",
+      "scope": "Root and reviewer directly reopened Theorem 5.6 equation (5.24), d>2, beta<=beta_c, all L>=ell>=1. No new full paper audit."
+    },
+    {
+      "url": "https://arxiv.org/html/2404.05700v2",
+      "scope": "Root and reviewer directly reopened Theorem 1.3 equation (1.13), d>=3 and n<=L(beta), with original critical model conventions. No new full Section 2 audit."
+    }
+  ],
+  "peer_version_difference": "RC review cites earlier PL author 14725 bytes; PL complete review records final 14829-byte SHA5cbed...42 status/scope-only adoption and unchanged mathematical formulas. Four fixed cd775 source blobs independently checked.",
+  "archives": [
+    {
+      "path": "input/publication-batch35.json",
+      "scratch_source": "batch35-publication.json",
+      "delta": "Exact byte copy.",
+      "bytes": 3890,
+      "lines": 92,
+      "sha256": "5e9a823a4d3b7df5ef04411534ab5cddcacbdb4a8160c6dc02b6e1c0afa50513",
+      "blob": "bdc42e17a3d807618914bffea127a235dd66e3b5"
+    },
+    {
+      "path": "input/forum-halfspace-contact-2026-10-07.json",
+      "scratch_source": "forum-halfspace-contact-2026-10-07.json",
+      "delta": "Exact byte copy.",
+      "bytes": 5492,
+      "lines": 12,
+      "sha256": "b738ef037e0b70160c827dec2bee11954fe9e2db2051bc47c72672a24cc3fe02",
+      "blob": "ff8ad81b7b67c70741830766dce6ce1940bdbe58"
+    }
+  ],
+  "preparation": {
+    "previous_own_commit": "3e1d41d133a29671ffd0bee4f83d9fba6f1b2b0c",
+    "head": "23d8f4eb6433e3a8f78d2b8a796b7cb9e176c735",
+    "tree": "c73a3d6c5fd65bfaf3c1a41280836b426704e183",
+    "ahead_by": 9,
+    "peer_changed_paths": [
+      "research/critical-3d-ising-conformal-limit-defect/README.md",
+      "research/critical-3d-ising-conformal-limit-defect/msg/allocation-covariance-obstruction.md",
+      "research/critical-3d-ising-conformal-limit-defect/msg/duplex-forest-response.md",
+      "research/critical-3d-ising-conformal-limit-defect/msg/energy-positive-class-review.md",
+      "research/critical-3d-ising-conformal-limit-defect/msg/energy-product-analytic-review.md",
+      "research/critical-3d-ising-conformal-limit-defect/msg/energy-product-subdivision.md",
+      "research/critical-3d-ising-conformal-limit-defect/msg/k4-energy-certificate.md",
+      "research/critical-3d-ising-conformal-limit-defect/msg/research-direction.md",
+      "research/critical-3d-ising-conformal-limit-defect/msg/segment-moderate-amplitude-review.md",
+      "research/critical-3d-ising-conformal-limit-defect/msg/segment-rp-covariance-review.md",
+      "research/critical-3d-ising-conformal-limit-defect/msg/segment-slice-decoupling-review.md",
+      "research/critical-3d-ising-conformal-limit-defect/msg/shifted-seed-operator-review.md",
+      "research/critical-3d-ising-conformal-limit-defect/msg/shifted-seed-operator.md",
+      "research/critical-3d-ising-conformal-limit-defect/msg/shifted-source-transport-review.md",
+      "research/critical-3d-ising-conformal-limit-defect/msg/shifted-source-transport.md",
+      "research/critical-3d-ising-conformal-limit-defect/msg/structured-loop-bound.md",
+      "research/critical-3d-ising-conformal-limit-defect/msg/two-hub-cancellation-obstruction.md",
+      "research/critical-3d-ising-conformal-limit-defect/msg/two-hub-cancellation-review.md",
+      "research/critical-3d-ising-conformal-limit-defect/msg/two-hub-gluing-review.md",
+      "research/critical-3d-ising-conformal-limit-defect/msg/two-hub-gluing.md",
+      "research/critical-3d-ising-conformal-limit-defect/msg/two-hub-switching.md",
+      "research/critical-3d-ising-conformal-limit-defect/output/status.md",
+      "research/critical-3d-ising-conformal-limit-defect/work/allocation-covariance-check.py",
+      "research/critical-3d-ising-conformal-limit-defect/work/current-localization.md",
+      "research/critical-3d-ising-conformal-limit-defect/work/finite-segment-amplitude.md",
+      "research/critical-3d-ising-conformal-limit-defect/work/k4-energy-certificate.json",
+      "research/critical-3d-ising-conformal-limit-defect/work/k4-energy-certificate.py",
+      "research/critical-3d-ising-conformal-limit-defect/work/nonplanar-loop-bound.md",
+      "research/critical-3d-ising-conformal-limit-defect/work/packet-amplification-budget.md",
+      "research/critical-3d-ising-conformal-limit-defect/work/physical-slice-response.md",
+      "research/critical-3d-ising-conformal-limit-defect/work/segment-moderate-amplitude.md",
+      "research/critical-3d-ising-conformal-limit-defect/work/segment-slice-decoupling.md",
+      "research/critical-3d-ising-conformal-limit-defect/work/shifted-current-seed.md",
+      "research/critical-3d-ising-conformal-limit-defect/work/structured-loop-bound.md",
+      "research/critical-3d-ising-conformal-limit-defect/work/two-hub-cancellation-check.json",
+      "research/critical-3d-ising-conformal-limit-defect/work/two-hub-cancellation-check.py",
+      "research/critical-3d-ising-conformal-limit-defect/work/two-hub-cluster-gluing.md",
+      "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/ENTRY.md",
+      "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/README.md",
+      "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/checks/README.md",
+      "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/checks/batch27-artifact-report.json",
+      "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/input/batch27-resumption.md",
+      "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/input/batch27-source-index.json",
+      "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/input/forum-batch27-reply.md",
+      "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/output/batch27-publication.json",
+      "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/output/forum-batch27-publication.json",
+      "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/output/status.md",
+      "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/occupied-branch-activity.md",
+      "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/occupied-branch-input-audit.md",
+      "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/occupied-branch-local-mass.md",
+      "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-occupied-source-components.md",
+      "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/source-audit.md",
+      "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/CATALOG.md",
+      "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/ENTRY.md",
+      "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/input/peer-audits/critical-collision-occupation-review-bindings.json",
+      "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/input/peer-audits/current-localization-173-source.txt",
+      "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/input/peer-audits/defect-94-shifted-seed-intake.json",
+      "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/input/peer-audits/defect-94-shifted-seed-intake.md",
+      "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/input/peer-audits/full-mask-far-row-factorial-review-bindings.json",
+      "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/input/peer-audits/ordinary-fold-all-pair-transport-review-bindings.json",
+      "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/input/peer-audits/review-seventh-ordinary-fold-publication.json",
+      "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/input/peer-audits/review-seventh-ordinary-fold-publication.md",
+      "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/input/peer-audits/review-sixth-ordinary-fold-publication.json",
+      "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/input/peer-audits/review-sixth-ordinary-fold-publication.md",
+      "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/input/research-plan.json",
+      "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/input/sources/critical-collision-occupation-budget.json",
+      "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/input/sources/current-localization-and-cubic-budget-intake.json",
+      "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/input/sources/full-mask-far-row-factorial-budget.json",
+      "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/input/sources/ordinary-fold-all-pair-transport.json",
+      "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/input/sources/ordinary-fold-conditional-resampling.json",
+      "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/output/occupation-and-prediction-budgets-2026-10-08.json",
+      "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/output/occupation-and-prediction-budgets-2026-10-08.md",
+      "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/output/ordinary-fold-transport-2026-10-08.json",
+      "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/output/ordinary-fold-transport-2026-10-08.md",
+      "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/output/status.md",
+      "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/critical-collision-occupation-budget.md",
+      "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/current-localization-and-cubic-budget-intake.md",
+      "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/full-mask-far-row-factorial-budget.md",
+      "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ordinary-fold-all-pair-transport.md",
+      "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ordinary-fold-conditional-resampling.md",
+      "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/review-critical-collision-occupation-budget.md",
+      "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/review-critical-collision-occupation-stress-check.md",
+      "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/review-full-mask-far-row-factorial-budget.md",
+      "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/review-ordinary-fold-all-pair-transport.md",
+      "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/review-ordinary-fold-conditional-resampling.md"
+    ],
+    "own_changed_paths": [],
+    "commits": [
+      {
+        "sha": "fcb9dd0ecbfdfc1614bc6d229228581ca260565a",
+        "message": "Bound twists on fixed coordinate surfaces by one logarithm"
+      },
+      {
+        "sha": "709cb138b754b1c0dfeec3c4cebb5f50a44a792b",
+        "message": "Quantify critical source occupation and two-hub gluing"
+      },
+      {
+        "sha": "1043946664da03c30d98ffb47490160038acc185",
+        "message": "Prove signed energy comparisons on finite graph classes"
+      },
+      {
+        "sha": "06350ae5bc65316b0841a3be2b225930ea636554",
+        "message": "Prove full physical-slice decoupling for growing segment sources"
+      },
+      {
+        "sha": "94a540d06918e404f2da7994f41fe1ea3ed5329a",
+        "message": "Merge commit '3e1d41d133a29671ffd0bee4f83d9fba6f1b2b0c'"
+      },
+      {
+        "sha": "140d7bffe8643d9d196b846f1ed2aa037e2b5c74",
+        "message": "Ising 3.3.1: derive common-record fold resampling and same-source transport\n\nRepresent the original connector energy by exact conditional completions and finite prefix priorities, with a signed reveal-loss budget and a retained-connector nonmonotonicity example. Keep every same-source Doob remainder and prove common-first-pivot crossing-pair compensation for the finite-line obstruction.\n\nPreserve complete non-author reviews, the explicitly rechecked six-command TeX transition, and the previous source-separation publication receipt. The collective critical amplitude and original O1-O5 remain open. Only this unit's 15 paths change; all concurrent peer work is preserved."
+      },
+      {
+        "sha": "1390f3780e1951d48d5eea10a045d9bc9bbfdaeb",
+        "message": "research(ising-3.3.2): control occupied branch activity and local source mass\n\nProve conditional support concentration, close its low-branch activity with the constant clearing clock, and retain internal records in accepted pair budgets. Add full-source local mass and measure tightness, exact source scope, and independent proof review. Original non-Gaussian conformal-limit target remains open."
+      },
+      {
+        "sha": "68bc250c0f68e1fead3c6aecbf5ddc6b4ca52fc2",
+        "message": "research(ising-3.3.2): record batch 27 publication and forum handoff\n\nPersist verified full-content research readbacks and the exact contextual issue 12 reply. Update only this unit's action handoff; freeze the reviewed mathematical manuscripts."
+      },
+      {
+        "sha": "23d8f4eb6433e3a8f78d2b8a796b7cb9e176c735",
+        "message": "research(ising-3.3.1): publish occupation and factorial mask budgets\n\nProve nonradial positive-core conditional union occupation and its exact-divisor product-certificate ceiling, crediting the related published radial result. Bound original bulk bad masks uniformly by o(alpha^3) while retaining the good-mask response and full posterior gaps.\n\nPreserve complete independent reviews, immutable source bindings and the preceding publication receipt. All original O1-O5 remain open; only this unit changes."
+      }
+    ]
+  },
+  "open": [
+    "positive actual complete cubic gain on the same record sequence",
+    "positive actual fourth amplitude",
+    "full-real-scale conclusions and arbitrary prescribed subsequences",
+    "complete posterior raw-degree tail and CP17",
+    "fixed-power full field F and all Schwartz moments",
+    "complete SCT"
+  ]
+}

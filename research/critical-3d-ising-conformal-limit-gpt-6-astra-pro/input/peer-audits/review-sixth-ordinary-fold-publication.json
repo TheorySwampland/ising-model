@@ -1,0 +1,385 @@
+{
+  "unit": "Ising 3.3.1",
+  "date": "2026-10-08",
+  "verdict": "PASS within the bounded publication wording, scope, status and provenance review",
+  "reviewer": "survey_early",
+  "independence": "The reviewer authored MS and FCB. This is not an independent mathematical certification of those proofs. Their separate complete non-author analytic reviews are by survey_stress; the coordinator also read and reconstructed the stated inputs. DI has a separate non-author review.",
+  "execution_boundary": {
+    "assembly_script_executed": false,
+    "repository_files_written": false,
+    "remote_mutations": false,
+    "full_consistency_checker_replayed": false,
+    "scratch_outputs_only": true
+  },
+  "read_scope": {
+    "complete": [
+      "ENTRY.md",
+      "input/research-plan.json",
+      "input/sources/ordinary-fold-mesoscopic-source-separation.json",
+      "input/sources/ordinary-fold-record-source-separation.json",
+      "input/sources/ordinary-fold-direct-insertion-obstruction.json",
+      "output/ordinary-fold-separation-2026-10-08.md",
+      "output/ordinary-fold-separation-2026-10-08.json",
+      "input/peer-audits/defect-afe-current-frontier-intake.md",
+      "input/peer-audits/defect-afe-current-frontier-intake.json",
+      "input/peer-audits/ordinary-fold-record-source-separation-intake.json"
+    ],
+    "research_plan": "New MS/FCB/DI source and claim nodes, corresponding records, current_route, O3 gap, all O1-O5 statuses and continuation pointers; not a new full audit of historical claims.",
+    "proofs": "Previously frozen proofs and reviews retained; this audit checks reported scope and identity without repeating analytic review. DI statement, model, sign and final scope were checked against the report."
+  },
+  "bindings": {
+    "ENTRY.md": {
+      "bytes": 13131,
+      "sha256": "57d0a9753c9a28f3582ffeda4c7bf0a9ef4f03fbd06259310c401d3b96855601",
+      "git_blob": "f8e5fc103edd47a089b688567a154570234aa442"
+    },
+    "input/research-plan.json": {
+      "bytes": 178465,
+      "sha256": "929fd1977e5c9bb2964db9781c75ccaf9e10d41cb045fdc7e318ab80e98847c7",
+      "git_blob": "f794e6103e20d1d244186ac7a291043583a9950b"
+    },
+    "input/sources/ordinary-fold-mesoscopic-source-separation.json": {
+      "bytes": 5351,
+      "sha256": "0fe40903bbe1ff218fc5a2e3c8e23015cfa31d5362086d4d22273b99a2513038",
+      "git_blob": "e3ac4753bddb8b018beb5e26dac6bf50499acb8d"
+    },
+    "input/sources/ordinary-fold-record-source-separation.json": {
+      "bytes": 10235,
+      "sha256": "b574d429fd4b727f7a73aa58a8f62ea00ed74dac1ffa678323754cdb634d4783",
+      "git_blob": "5bef196809adbadfb6c2e0d16cdac677a0475f35"
+    },
+    "input/sources/ordinary-fold-direct-insertion-obstruction.json": {
+      "bytes": 3423,
+      "sha256": "dfa4c8d7535531463cce36efee4fc948381d392e482e74dd50eb341644f26147",
+      "git_blob": "18ecd84e06fcd82ad8c0df6dd67dde6a88424afb"
+    },
+    "output/ordinary-fold-separation-2026-10-08.md": {
+      "bytes": 13594,
+      "sha256": "7c513c70e5e937b65a302fd2540b866d8a288560601b370123804ef15529ca83",
+      "git_blob": "800f49d57fddb99b5a6820737cbb2da26c018edf"
+    },
+    "output/ordinary-fold-separation-2026-10-08.json": {
+      "bytes": 6103,
+      "sha256": "95cf0f326227ffbbf3bd709da752b05d4303e8e6efe52e90ce619cb63398a1c3",
+      "git_blob": "dd3ddb7055e27787dac2a3a7e38c9e76ec8822f1"
+    },
+    "input/peer-audits/defect-afe-current-frontier-intake.md": {
+      "bytes": 16487,
+      "sha256": "92074b40aa6fef902106e4f996262e3c994196f106c0857c98d43ddf47b99da1",
+      "git_blob": "39e136980fb16063cd3760a0c23ab5a7cd166748"
+    },
+    "input/peer-audits/defect-afe-current-frontier-intake.json": {
+      "bytes": 6800,
+      "sha256": "8e46a832617bdb627a74d848050ddbbc019b7ed23fd90ad55e946ca3f1bd717e",
+      "git_blob": "a0a503f175e0fdf1d20caf3c42577f12c400ff12"
+    },
+    "input/peer-audits/ordinary-fold-record-source-separation-intake.json": {
+      "bytes": 2857,
+      "sha256": "79712ec8542780b20d88662f8bb89ceb4b7b65abc0a7bcd52fa48abfe58b5b0f",
+      "git_blob": "f593bb7c3bb945dda7b280d055c917f99c1c3cb2"
+    }
+  },
+  "frozen_proof_review_bindings": {
+    "work/ordinary-fold-mesoscopic-source-separation.md": {
+      "bytes": 13754,
+      "sha256": "8dfb8091e30cbc05bdde1a392386517c14d1dee7418305b2feeb40c2d5ba1414",
+      "git_blob": "7561d5417e1bf8fe1140139ada40ab6290694c3d"
+    },
+    "work/review-ordinary-fold-mesoscopic-source-separation.md": {
+      "bytes": 12033,
+      "sha256": "2eddb4e458fe6d7a45b33674f0904ed0015ae3fb036f6f72ba675fcd8b081682",
+      "git_blob": "a1087d59d59b8d08da92ceb0160f11a64988a36c"
+    },
+    "work/ordinary-fold-record-source-separation.md": {
+      "bytes": 17746,
+      "sha256": "b2c889c3fd0bc2afd0c76b5dd67aa6d8ceb9c6bf4bbf970fb3bc79bda8b3b465",
+      "git_blob": "32643609e7fd374a3068ddced040aaee01945d0b"
+    },
+    "work/review-ordinary-fold-record-source-separation.md": {
+      "bytes": 11250,
+      "sha256": "c254643f5279d3e377416b63c191c0d598707d8c5f2480577afd5ba8f8aef041",
+      "git_blob": "a91bf721ac395e38a6e68c38a5b90a929714d79b"
+    },
+    "work/ordinary-fold-direct-insertion-obstruction.md": {
+      "bytes": 8822,
+      "sha256": "9768b9bdad3249b5efbf9005003ccead66284682a705e62a1686595fe7d95533",
+      "git_blob": "41f14ee0e004aabf02eb64871652433b1ee16f66"
+    },
+    "work/review-ordinary-fold-direct-insertion-obstruction.md": {
+      "bytes": 7995,
+      "sha256": "9305c972aa5e92bc171044b92f341bc50ca35dde1bcada4f676f70e8f03ed607",
+      "git_blob": "1a25e6440071c8a84e9c921f449997e987d00ed1"
+    }
+  },
+  "identity_validation": {
+    "source_entries_checked": 24,
+    "unique_source_paths": 20,
+    "mismatches": [],
+    "handoff_current_proofs_checked": 6,
+    "frontier_memo_verified_from_handoff_and_manifest": true,
+    "details": [
+      {
+        "declared_by": "input/sources/ordinary-fold-mesoscopic-source-separation.json",
+        "path": "work/ordinary-fold-connector-defect-interface.md",
+        "actual": {
+          "bytes": 17588,
+          "sha256": "99db438802019b51641c47ff12f7f8b2d810cad8fe8c3b7a13aa1833758d76da",
+          "git_blob": "cf5f3169f76b13178e109013523be707ff3a531b"
+        }
+      },
+      {
+        "declared_by": "input/sources/ordinary-fold-mesoscopic-source-separation.json",
+        "path": "../critical-3d-ising-conformal-limit-defect/work/smooth-bulk-allocation.md",
+        "actual": {
+          "bytes": 15461,
+          "sha256": "c2a902a6cc4d14651d777945bcb6af95baf6c838b79f14f1d20c6f6fb12a6371",
+          "git_blob": "48198d0e86364ef8c23ef8ec5c84163752fdbd06"
+        }
+      },
+      {
+        "declared_by": "input/sources/ordinary-fold-mesoscopic-source-separation.json",
+        "path": "work/physical-iic-deficit-interface.md",
+        "actual": {
+          "bytes": 22382,
+          "sha256": "d425ff3172e94bb45d92f7eaaccb317e4985c7e0c56860e63061055665b5e62d",
+          "git_blob": "4d2714ab3fabe34025249f972edcc2debc9e6768"
+        }
+      },
+      {
+        "declared_by": "input/sources/ordinary-fold-mesoscopic-source-separation.json",
+        "path": "work/augmented-iic-infinite-overlap.md",
+        "actual": {
+          "bytes": 21146,
+          "sha256": "5620eb6efadad2a237b6f2931e618a04383bd100f308829fb0920697ef1c2168",
+          "git_blob": "220a6e7cd39fa3f1ea5c415f09727e11613ce8e4"
+        }
+      },
+      {
+        "declared_by": "input/sources/ordinary-fold-mesoscopic-source-separation.json",
+        "path": "work/selected-bubble-source-scales.md",
+        "actual": {
+          "bytes": 10628,
+          "sha256": "2a75797970130f7a6a7e660059187caf976868b47a54c3b692a1123403628604",
+          "git_blob": "52a3cd27eddcf7fa424140b96cbca0f200cf78a4"
+        }
+      },
+      {
+        "declared_by": "input/sources/ordinary-fold-mesoscopic-source-separation.json",
+        "path": "work/ordinary-fold-mesoscopic-source-separation.md",
+        "actual": {
+          "bytes": 13754,
+          "sha256": "8dfb8091e30cbc05bdde1a392386517c14d1dee7418305b2feeb40c2d5ba1414",
+          "git_blob": "7561d5417e1bf8fe1140139ada40ab6290694c3d"
+        }
+      },
+      {
+        "declared_by": "input/sources/ordinary-fold-mesoscopic-source-separation.json",
+        "path": "work/review-ordinary-fold-mesoscopic-source-separation.md",
+        "actual": {
+          "bytes": 12033,
+          "sha256": "2eddb4e458fe6d7a45b33674f0904ed0015ae3fb036f6f72ba675fcd8b081682",
+          "git_blob": "a1087d59d59b8d08da92ceb0160f11a64988a36c"
+        }
+      },
+      {
+        "declared_by": "input/sources/ordinary-fold-record-source-separation.json",
+        "path": "../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/fourth-block-collision-separation.md",
+        "actual": {
+          "bytes": 25840,
+          "sha256": "1feb63749cb96b924b96a320a1d55fa1d3e9f4101caac6302d9968f07080881e",
+          "git_blob": "69b2d6aa2cc34ae6d0581ffad514faed5881eb8b"
+        }
+      },
+      {
+        "declared_by": "input/sources/ordinary-fold-record-source-separation.json",
+        "path": "../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-fourth-block-collision-separation.md",
+        "actual": {
+          "bytes": 19499,
+          "sha256": "b04dbeb05a9d275a301793a413eb35717e46a9e7ce1a1e83a02f20d61ec67de2",
+          "git_blob": "dba25b7d2369af2ed571e03deb32bf614174ffcf"
+        }
+      },
+      {
+        "declared_by": "input/sources/ordinary-fold-record-source-separation.json",
+        "path": "../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/gaussian-law-flow-gradient-energy.md",
+        "actual": {
+          "bytes": 24302,
+          "sha256": "845dbb0c6dde2e4e49a926dd9c93d39a35b91643b578d0b2affc691463383058",
+          "git_blob": "40df2e0064ab7415e42bf4893a81209dc0cc439c"
+        }
+      },
+      {
+        "declared_by": "input/sources/ordinary-fold-record-source-separation.json",
+        "path": "../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/normalized-fourth-macroscopic-spread.md",
+        "actual": {
+          "bytes": 15413,
+          "sha256": "f047ea493edce954fb42ea079de8446dd004d58236955dd31993ae8931809f1c",
+          "git_blob": "8e7b30a201b60e074f42aa5628c495d289e46b01"
+        }
+      },
+      {
+        "declared_by": "input/sources/ordinary-fold-record-source-separation.json",
+        "path": "../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/gaussian-heat-scale-bridge.md",
+        "actual": {
+          "bytes": 26872,
+          "sha256": "43ce0e3c934d14aa073be18d93015d6cd11280c65548609bf817adfc9910f0da",
+          "git_blob": "e6ef035f99f0058436c54cf3563d6a8c9a8a991e"
+        }
+      },
+      {
+        "declared_by": "input/sources/ordinary-fold-record-source-separation.json",
+        "path": "../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/complete-source-separation.md",
+        "actual": {
+          "bytes": 27442,
+          "sha256": "52f35479e684217b5fdd5e2bfe284c6adb93c7c798091df56dd97b8cffb721f3",
+          "git_blob": "88943b1c8af6720db554adff6dc7441f037b48b7"
+        }
+      },
+      {
+        "declared_by": "input/sources/ordinary-fold-record-source-separation.json",
+        "path": "../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/schwartz-defect-tangent.md",
+        "actual": {
+          "bytes": 20416,
+          "sha256": "119352355451b4ae3c70dffff9f93532454b38445d1d94556b9e86f4b8eabf79",
+          "git_blob": "27ef8230523c78b41ca443801188119f90d42d78"
+        }
+      },
+      {
+        "declared_by": "input/sources/ordinary-fold-record-source-separation.json",
+        "path": "work/positive-source-clock-and-defect-adoption.md",
+        "actual": {
+          "bytes": 12381,
+          "sha256": "f7c44e4cdaa8b8fe6e3a6ad11da616aa42fbce76fe639607e67eda2a3e3dc0aa",
+          "git_blob": "3571a9631fc76917a80bf74ad92fb48e89237c91"
+        }
+      },
+      {
+        "declared_by": "input/sources/ordinary-fold-record-source-separation.json",
+        "path": "work/ordinary-fold-connector-defect-interface.md",
+        "actual": {
+          "bytes": 17588,
+          "sha256": "99db438802019b51641c47ff12f7f8b2d810cad8fe8c3b7a13aa1833758d76da",
+          "git_blob": "cf5f3169f76b13178e109013523be707ff3a531b"
+        }
+      },
+      {
+        "declared_by": "input/sources/ordinary-fold-record-source-separation.json",
+        "path": "work/ordinary-fold-mesoscopic-source-separation.md",
+        "actual": {
+          "bytes": 13754,
+          "sha256": "8dfb8091e30cbc05bdde1a392386517c14d1dee7418305b2feeb40c2d5ba1414",
+          "git_blob": "7561d5417e1bf8fe1140139ada40ab6290694c3d"
+        }
+      },
+      {
+        "declared_by": "input/sources/ordinary-fold-record-source-separation.json",
+        "path": "work/ordinary-fold-record-source-separation.md",
+        "actual": {
+          "bytes": 17746,
+          "sha256": "b2c889c3fd0bc2afd0c76b5dd67aa6d8ceb9c6bf4bbf970fb3bc79bda8b3b465",
+          "git_blob": "32643609e7fd374a3068ddced040aaee01945d0b"
+        }
+      },
+      {
+        "declared_by": "input/sources/ordinary-fold-record-source-separation.json",
+        "path": "work/review-ordinary-fold-record-source-separation.md",
+        "actual": {
+          "bytes": 11250,
+          "sha256": "c254643f5279d3e377416b63c191c0d598707d8c5f2480577afd5ba8f8aef041",
+          "git_blob": "a91bf721ac395e38a6e68c38a5b90a929714d79b"
+        }
+      },
+      {
+        "declared_by": "input/sources/ordinary-fold-record-source-separation.json",
+        "path": "input/peer-audits/ordinary-fold-record-source-separation-intake.json",
+        "actual": {
+          "bytes": 2857,
+          "sha256": "79712ec8542780b20d88662f8bb89ceb4b7b65abc0a7bcd52fa48abfe58b5b0f",
+          "git_blob": "f593bb7c3bb945dda7b280d055c917f99c1c3cb2"
+        }
+      },
+      {
+        "declared_by": "input/sources/ordinary-fold-direct-insertion-obstruction.json",
+        "path": "work/ordinary-fold-connector-defect-interface.md",
+        "actual": {
+          "bytes": 17588,
+          "sha256": "99db438802019b51641c47ff12f7f8b2d810cad8fe8c3b7a13aa1833758d76da",
+          "git_blob": "cf5f3169f76b13178e109013523be707ff3a531b"
+        }
+      },
+      {
+        "declared_by": "input/sources/ordinary-fold-direct-insertion-obstruction.json",
+        "path": "work/ordinary-fold-mesoscopic-source-separation.md",
+        "actual": {
+          "bytes": 13754,
+          "sha256": "8dfb8091e30cbc05bdde1a392386517c14d1dee7418305b2feeb40c2d5ba1414",
+          "git_blob": "7561d5417e1bf8fe1140139ada40ab6290694c3d"
+        }
+      },
+      {
+        "declared_by": "input/sources/ordinary-fold-direct-insertion-obstruction.json",
+        "path": "work/ordinary-fold-direct-insertion-obstruction.md",
+        "actual": {
+          "bytes": 8822,
+          "sha256": "9768b9bdad3249b5efbf9005003ccead66284682a705e62a1686595fe7d95533",
+          "git_blob": "41f14ee0e004aabf02eb64871652433b1ee16f66"
+        }
+      },
+      {
+        "declared_by": "input/sources/ordinary-fold-direct-insertion-obstruction.json",
+        "path": "work/review-ordinary-fold-direct-insertion-obstruction.md",
+        "actual": {
+          "bytes": 7995,
+          "sha256": "9305c972aa5e92bc171044b92f341bc50ca35dde1bcada4f676f70e8f03ed607",
+          "git_blob": "1a25e6440071c8a84e9c921f449997e987d00ed1"
+        }
+      }
+    ]
+  },
+  "registry": {
+    "counts": {
+      "claims": 126,
+      "sources": 34,
+      "records": 39
+    },
+    "new_claims": [
+      "ORDINARY_FOLD_MESOSCOPIC_SOURCE_SEPARATION",
+      "ORDINARY_FOLD_RECORD_SOURCE_SEPARATION",
+      "PAIRED_DIRECT_INSERTION_REVERSE_OBSTRUCTION"
+    ],
+    "new_claim_dependencies_resolve": true,
+    "original_obligations": {
+      "O1": "open",
+      "O2": "open",
+      "O3": "open",
+      "O4": "open",
+      "O5": "open"
+    }
+  },
+  "scope_findings": {
+    "MS": "All sufficiently large real scales; unchanged original V_R; additive O(log^-2(2+chi_R)) removal at a diverging sublinear radius; same liminf/limsup/vanishing branches. No relative Gamma estimate or amplitude.",
+    "FCB": "For fixed gamma in (0,59/12), fixed epsilon in (0,1/sqrt(216)), all sufficiently large R in the named record set, with threshold depending on epsilon; free outer limit first at fixed R. Error is C delta_R epsilon^(gamma/3), not relative to Gamma. gamma=2 example has density 5/12 and exponent 2/3. No intersection with an arbitrary prescribed branch.",
+    "DI": "Finite uniform positive-coupling induced cubic line, paired four delta sources, every deterministic order. Strictly positive -Cov(F_plus,G_minus) but zero complete direct energies and retained paired I. No full-cubic, fixed-smooth-source, or same-profile all-pair counterexample.",
+    "frontier": "Nine fixed-commit texts and explicitly qualified reviews are archived. MS sublinear and FCB record-scale macroscopic restrictions are now distinguished. A hub packet upper bound needs an unproved per-tuple budget representation before it can apply to Gamma.",
+    "route": "One active collective connector positivity route and one original-reference dense count-entropy challenger; global A_w<=2delta_w and accepted-history candidates remain parked and open."
+  },
+  "editorial_resolution": "DI source result[0] was clarified by coordinator to strictly positive -Cov(F_ab,G_cd); source read back after that one metadata edit. Frozen proof/review bytes unchanged.",
+  "authoring_provenance": "DI opening Scratch theorem / No repository or peer file is changed is immutable writing-stage provenance, not a current publication assertion.",
+  "publication_boundary": {
+    "preceding_receipt": "c3f7add0236531688e29a4e6b82e1539f11e8cf4",
+    "current_batch": "Identified by its introducing Git commit after publication, not by the preceding c3f7add receipt. This review does not itself certify a remote push.",
+    "prior_artifact_receipt": "c3f7add receipt and its 768-file/123-claim/33-source/36-record gate are explicitly historical. The new 126/34/39 counts do not overwrite that receipt."
+  },
+  "coordinator_reported_current_gate": "784 files, 126 claims, 34 sources, 39 records, 173 dependency paths, 168 pins, 1725 links, 335 Markdown files; not replayed by this publication reviewer.",
+  "limitations": [
+    "No new independent proof audit of MS or FCB by their author.",
+    "No new primary-source or entire historical hierarchy review.",
+    "No fresh remote publication verification.",
+    "No original positive limiting amplitude or O1-O5 closure is established."
+  ],
+  "review_markdown_identity": {
+    "bytes": 7146,
+    "sha256": "936e33a6dd30db14707b4815fc585b21b5d3ab6309a2036cb3ae9b718fa85d40",
+    "git_blob": "16fbe90abce98523060f93ac9c545f9c00f4eedc"
+  }
+}

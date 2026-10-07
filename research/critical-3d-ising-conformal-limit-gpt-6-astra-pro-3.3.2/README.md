@@ -4,6 +4,39 @@ This is an independent research unit for the [complete fixed-lattice target](inp
 
 ## Latest research batch
 
+The twenty-seventh batch continues the fully published batch26 and its verified handoff. All **551** own files were matched to actual main before edits. The [resumption record](input/batch27-resumption.md), [source index](input/batch27-source-index.json) and [complete non-author review](work/review-occupied-source-components.md) state source and proof scopes separately.
+
+### Actual occupied branches and their global exception class
+
+Let \(Q_N\) be the original ordered Gaussian-source law of a sourced current plus an independent vacuum current. Let K be the complete positive-support component, and let \(\widehat b(K)\) count vertices with at least three distinct occupied incident edges. The [activity proof](work/occupied-branch-activity.md) gives, for fixed positive constants,
+\[
+E_{Q_N}\!\left[e^{c_{\rm occ}|K|};
+ \widehat b(K)\le\varepsilon_{\rm occ}|K|\right]\le C e_N,
+\qquad e_N=\frac{\|w_N\|_2^2}{V_N}=o(N^{-4/3}).
+\]
+The proof uses the credited AI induced-branch activity input, conditional independence after fixing both current parities, the cubic lattice's two vertex colors, and the existing general-rate WC clock bound. It holds before limits in finite induced cubic graphs at fixed positive coupling in the adopted range. Its constants are not uniform as the coupling tends to zero.
+
+The old BN consequences now apply to \(\widehat b\), with \(\mathsf S_N=V_N/W_N\asymp\chi_N\): lower-tail tightness away from zero, an explicit Laplace bound, a zero-branch atom comparable to \(\mathsf S_N^{-1}\), bounded regularized negative moments below order one, and growth \(\mathsf S_N^{r-1}\) above order one. The endpoint order one remains undetermined within its constant lower and logarithmic upper bounds. The complete count has infinite mean at each fixed N while remaining finite almost surely.
+
+The accepted interaction extension keeps complete internal records. Both actual accepted marginals are dominated by the original Q law, including occupied-edge events. The low-occupied-branch class contributes at most \(C e_N\) to the independent event probability, accepted mass and accepted logarithmic interaction budget. The unweighted two-step deletion bound retains its additional \(\delta_N\).
+
+### Spatial information with the full source unchanged
+
+The [local proof](work/occupied-branch-local-mass.md) contracts the already proved two-visit inequality:
+\[
+E_{Q_N}M_{w_N}(K)^2\le2\|G*w_N\|_\infty^2\le C\chi_N^2.
+\]
+This is an old-input consequence, not a new visitation theorem. Conditional parity finite energy gives occupied-branch positive-moment comparisons. Keeping \(Q_N,F_N,V_N\) fixed and using \(w_N1_D\) only as an observer yields, for every fixed macroscopic cube D,
+\[
+Q_N\{\text{occupied branch mass observed in D}\ge c_D\chi_N\}
+\ge a_D>0
+\]
+at all sufficiently large real N. Gaussian-weighted component and occupied-branch measures have jointly tight laws and controlled, nonzero intensities in every open observation region. The proof does not show that every such region is charged in each sample, or that an occupied-branch limit is unique, diffuse or almost surely nonzero.
+
+These branches belong to the augmented positive support. They need not belong to the native odd first-current component required by the physical collision-capacity inequality. The new results do not make the dense accepted-pair response positive. The original non-Gaussian witness, fixed normalization, full field law and specified conformal/OS conjunction remain unproved.
+
+## Twenty-sixth batch (retained)
+
 The twenty-sixth batch continues the fully verified [batch25 publication](output/batch25-publication.json), with 540 exact own files. The [source record](input/batch26-resumption.md), [source index](input/batch26-source-index.json) and [final report review](work/review-twenty-sixth-batch-report.md) retain the original model and each reader's actual source scope.
 
 ### Total induced branching in the original component law

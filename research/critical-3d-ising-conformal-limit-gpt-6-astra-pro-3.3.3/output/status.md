@@ -2,7 +2,43 @@
 
 第一阶段固定接续记录：[九个已发布批次与原始开放前沿](continuation-2026-10-07.md)；[逐批实际父提交、完整树核验和文件哈希](continuation-publication-2026-10-07.json)。[272d7a69 来源核查](../input/concurrent-refresh-272d7a69.md)和 [52d694c8 新批次核查](../input/concurrent-refresh-52d694c8.md)保留各自固定时间的来源及缺口。后续最新结果置于本页前端；以下历史状态与较旧待办以明确的后继证明为准。
 
-更新：2026-10-07 UTC，SH1–SH22完整分量单平面接触界已独审通过，精确归约为自由半空间响应和／原端点cross normalizer；正确保留tanh²β_c、完整真空附件、外盒顺序及有限patch逃逸误差。FH二孔计算排除删图上界的Möbius系数提取，BN同行全局分支核查保留空间信息缺口。DS、WD/DC、FC、EP、BC及BL/PS/CR保持原范围。**原始联合问题尚未解决。** 完整题面见[input/problem.md](../input/problem.md)，接续见[只读记录](../input/resume-2026-10-07.md)，[本批来源与接续缺口](../input/halfspace-contact-source-audit.md)已归档。其他unit地位平等且只读。
+更新：2026-10-07 UTC，FE1–FE18固定源两current显式逃逸尾及完整整数分量记录TV已全文独审通过。既有ADC／Unit2分量有限性与事件穷尽保留归属；固定2031定位／双hub接口的同law极限识别完成，宏观条件占据量及竞争分区预算仍缺。BCU、SH/FH、DS、WD/DC、FC及此前结果保持各自范围。**原始联合问题尚未解决。** 完整题面见[input/problem.md](../input/problem.md)，接续见[只读记录](../input/resume-2026-10-07.md)，[本批来源／极限范围](../input/fixed-source-exhaustion-source-audit.md)已归档。其他unit地位平等且只读。
+
+## 最新完整电流接口：固定源完整记录的TV穷尽
+
+[FE1–FE18](../work/fixed-source-current-exhaustion.md)及[完整非作者独审](../work/review-fixed-source-current-exhaustion.md)给出原临界free态中恰两条current的显式固定源尾界
+
+\[
+P_H^{A,B}(\exists m\in M:C_m\not\subset\Lambda_L)
+\le C|K|\,t^{-2|\gamma_A|-2|\gamma_B|}/L,
+\qquad t=\tanh\beta_c.
+\]
+
+A、B为固定有限偶源，路径γ_A、γ_B先固定，K包含其顶点和全部物理marks。奇偶coset的准确密度及共用偶边装饰把原两源支撑与双vacuum加有限路径比较，再使用普通unit允许对角root的六面screen。全部真空附件、两色整数计数和重复物理标签保留；没有无密度的随机支配或额外第三条电流。
+
+固定有限边计数以TV收敛，有限incident-edge截断和显式逃逸尾再给完整标记分量记录TV。先固定源／mesh穷尽外盒，再增大记录半径；路径常数可能指数增长，不能换成源尺度统一估计。有限源无无限分量及非局部相遇事件穷尽已有ADC和Unit2证明，新增的是显式比较常数与完整整数记录形式。
+
+[固定2031定位／双hub核查](../input/fixed-source-exhaustion/defect-2031-intake.md)保留原(ab,cd)碰撞law及另一个(abcd,空源)分区law。FE分别传递各自完整事件和有限endpoint／hub和，条件占据均值需极限碰撞概率严格正。它只完成固定mesh识别，不改善条件占据量的宏观大小或特定下证书。竞争分区与signed bond response仍须同law控制，不能由独立增添vacuum替代。
+
+[来源审计](../input/fixed-source-exhaustion-source-audit.md)、[精确manifest](../input/fixed-source-exhaustion-source-manifest.json)与[第36批发布回读](../input/publication-batch36.json)同时保存。BCU原完整三次界保留同记录尺度范围；原实际正幅度、完整posterior次数尾、固定纯幂全场F和SCT仍开放。
+
+## 最新完整三次结果：随原四阶缺陷消失的体观察增益
+
+[BCU1–BCU24](../work/binder-sensitive-full-mask-cubic.md)及[304行完整非作者独审](../work/review-binder-sensitive-full-mask-cubic.md)在原临界无限态证明
+
+\[
+0\le\frac{\Delta_{N,\alpha}}{\alpha^3V_N}
+\le C\bigl(\delta_N^{8/13}+N^{-1/2}\bigr),
+\qquad N\in\mathcal R,\quad N/\lambda_N\le\alpha\le\alpha_0.
+\]
+
+ℛ是原χ_n/n^(4/3)的无界严格记录序列；w_N是全Gaussian体源，δ_N=−κ₄(M_w)/(2V_N²)。Δ是原独立Bernoulli mask中全部三次多项式相对全部一次多项式的真实投影增量，包含所有微观特征和任意mask自适应系数。没有修改原π_x=(αw_x/λ)/(1+αw_x/λ)、源或normalizer。强度范围包括α_N=N^(−1/4)和固定小正α。
+
+新证明从同源非负四点张量的精确L¹恒等式和三维18/5弱尾得到8/13插值，另用四标签MST估计支付外部重复回归指标，保留所有重复物理点及全Gaussian尾。完整线性回归的外部均值仍保留δ因子；真正抽样碰撞和坏mask余项随N消失。所用完整最高层Schur为DS的d=3结论。
+
+因此同一记录尺度上δ→0迫使完整三次归一增益→0，固定正强度不需要另趋零。若能在同一序列证明该增益有正下界，则可推出δ正下界；这个实际正增益尚未建立。记录序列不保证与任意预定Gaussian化序列相交，结论也不控制完整posterior的增长次数尾。旧FC所有实尺度／任意非负可和目标的范围保留。
+
+[本批来源审计](../input/binder-cubic-source-audit.md)完整记录与同行3.3.4平面Gaussian PL/RC定理的区别和方法信用、已核对的版本差异及极限次序；[精确manifest](../input/binder-cubic-source-manifest.json)保存原作者、非作者及source身份。[SH/FH论坛说明](../input/forum-halfspace-contact-2026-10-07.json)与[第35批完整发布回读](../input/publication-batch35.json)同时归档。原始实际正非Gaussian幅度、固定纯幂全场F、完整OS／SCT仍开放。
 
 ## 最新完整分量结果：单接触的自由半空间响应界
 

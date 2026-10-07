@@ -1,0 +1,67 @@
+{
+  "unit": "Ising 3.3.1",
+  "date": "2026-10-08",
+  "obligations": [
+    "O3"
+  ],
+  "scope": "Exact same-source ordinary-fold remainder identity under explicit OF degree/rung bounds, and a finite uniform-line all-pair compensation with one common first pivot.",
+  "result": [
+    "AP1-AP8 give D(f)=D_ref(f)+8 lambda_beta^2 W_eta+8 E_eta+8 T_eta, with nonnegative reflected, discarded-insertion and conditional-transport terms and kappa_beta I_eta<=W_eta<=I_eta/4.",
+    "AP9 is an unproved recovery premise, not a theorem that the retained connector controls a fixed fraction of the original deficit in critical boxes.",
+    "AP10-AP16 reconstruct all six biased-allocation pairings on the genuine finite uniform line. Crossing and nested pairs compensate the DI disjoint-pair covariance at one central first reveal.",
+    "AP17 sums only quartets balanced about that same first pivot, retaining the original source coefficients and 24=6 times4 multiplicity. It does not exchange a source sum with per-quartet order maxima."
+  ],
+  "internal_inputs": [
+    {
+      "path": "work/ordinary-fold-connector-defect-interface.md",
+      "bytes": 17588,
+      "git_blob": "cf5f3169f76b13178e109013523be707ff3a531b",
+      "sha256": "99db438802019b51641c47ff12f7f8b2d810cad8fe8c3b7a13aa1833758d76da",
+      "used": "Complete original fold and finite connector scope; OF1-OF10 supplies the identity, insertion inequality, conditional FKG and finite-energy constants.",
+      "commit": "c3f7add0236531688e29a4e6b82e1539f11e8cf4",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/c3f7add0236531688e29a4e6b82e1539f11e8cf4/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ordinary-fold-connector-defect-interface.md"
+    },
+    {
+      "path": "work/ordinary-fold-direct-insertion-obstruction.md",
+      "bytes": 8822,
+      "git_blob": "41f14ee0e004aabf02eb64871652433b1ee16f66",
+      "sha256": "9768b9bdad3249b5efbf9005003ccead66284682a705e62a1686595fe7d95533",
+      "used": "Complete DI1-DI12: actual finite line allocation law, paired obstruction and exact reveal transport identity. New all-pair compensation is rederived.",
+      "commit": "2031bf161d8620f4025ae10eba535b5b85d5a195",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/2031bf161d8620f4025ae10eba535b5b85d5a195/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ordinary-fold-direct-insertion-obstruction.md"
+    },
+    {
+      "path": "../critical-3d-ising-conformal-limit-defect/work/smooth-bulk-allocation.md",
+      "bytes": 15461,
+      "git_blob": "48198d0e86364ef8c23ef8ec5c84163752fdbd06",
+      "sha256": "c2a902a6cc4d14651d777945bcb6af95baf6c838b79f14f1d20c6f6fb12a6371",
+      "used": "Equations10-22 reopened in review; prior complete finite allocation/connector audit retained without wholesale historical recertification.",
+      "commit": "047b2744f581ba861fe41424c559588792a20d72",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/047b2744f581ba861fe41424c559588792a20d72/research/critical-3d-ising-conformal-limit-defect/work/smooth-bulk-allocation.md"
+    }
+  ],
+  "verification": {
+    "proof": "work/ordinary-fold-all-pair-transport.md",
+    "review": "work/review-ordinary-fold-all-pair-transport.md",
+    "files": {
+      "work/ordinary-fold-all-pair-transport.md": {
+        "bytes": 14843,
+        "git_blob": "32e0f99af9b87c52a759c886064760192bfd9526",
+        "sha256": "7dedf7639a1f20061fc5ad7a5e7a90cea7e1c3e1a1a45c612f3f5c0d7ddc6e97"
+      },
+      "work/review-ordinary-fold-all-pair-transport.md": {
+        "bytes": 11433,
+        "git_blob": "ef95898bb93f45e52bc55a9079e0891f62a19606",
+        "sha256": "479643f9767df815ba3a689527f93b81762e192fd9e0aca384737355c91d79b3"
+      },
+      "input/peer-audits/ordinary-fold-all-pair-transport-review-bindings.json": {
+        "bytes": 3418,
+        "git_blob": "65f3dcad473224f7855a1ebec3885971690f205a",
+        "sha256": "0f47649af3250e33b6c4f93a9a8a1a04eab8706c8805ba2ba963b217ab080338"
+      }
+    },
+    "kind": "Full non-author AP1-AP17 review of the final explicitly bounded graph hypotheses. Coordinator fully read author/review and independently rederived source coefficients, biased chain and all-pair factors. No numerical test."
+  },
+  "archive_boundary": "Author and review are reproduced byte-for-byte. Their scratch names and writing-stage statements record their original creation; this source record and the introducing Git commit identify the repository publication. No historical primary audit is silently extended. The author file was named ordinary-fold-all-pair-transport-exploration.md at its frozen scratch stage; its identical bytes are published under the proof path above.",
+  "remaining": "A common admissible order recovering a sufficient collective fraction in the original three-dimensional boxes. No graph-uniform inverse, unrestricted global line inverse or original positive amplitude is established."
+}

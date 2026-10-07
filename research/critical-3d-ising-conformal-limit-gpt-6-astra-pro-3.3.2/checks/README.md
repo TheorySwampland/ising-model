@@ -1,5 +1,13 @@
 # Reproducible finite mathematical checks
 
+## Twenty-seventh batch: occupied-support proofs and record verification
+
+The [activity proof](../work/occupied-branch-activity.md), [localized mass proof](../work/occupied-branch-local-mass.md) and [complete non-author review](../work/review-occupied-source-components.md) provide the mathematical validation. They check actual integer-current parity conditioning, complete binary support records, two-color concentration, the constant-rate clock identity, original-source observation normalization and accepted internal-record symmetry. No mathematical executable, simulation or unchanged checker is run.
+
+The [source index](../input/batch27-source-index.json) and [artifact report](batch27-artifact-report.json) check the exact 551-file own baseline, source identities, proof/review bindings and new links. Only five previous overviews receive new sections. Removing those sections and reversing the two declared retained-heading updates in ENTRY and README recovers their full previous bytes; the other 546 prior files remain unchanged. These are file and write-scope checks, not a certification of the infinite-volume target.
+
+The [batch26 receipt](../output/batch26-publication.json) is already published. The current batch preserves every undeclared entry on fresh main, uses a non-forced expected-parent update and reads every changed file back in full. A publication or Forum receipt is recorded only after its actual success. All original target obligations remain open.
+
 ## Twenty-sixth batch: component-law proof and source verification
 
 The [BN theorem](../work/source-component-branch-count.md) and [complete non-author review](../work/review-source-component-branch-count.md) provide the analytic evidence: exact source laws, induced degrees, complete-component total variation, fixed-limit normalizers, the zero-branch atom, gamma integrals and the primary-supported infinite-mean conclusion. The [BC intake](../input/batch26-fourth-separation-intake.md) separately reconstructs the stronger normalized four-point geometry. No mathematical executable, simulation or old checker is run.
