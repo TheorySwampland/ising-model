@@ -1,0 +1,50 @@
+{
+  "unit": "Ising 3.3.1",
+  "date": "2026-10-08",
+  "obligations": [
+    "O3"
+  ],
+  "scope": "Exact finite uniform induced-line counterexample to a graph-uniform paired reverse comparison. It neither refutes the original full cubic model nor the same-profile all-pair sum.",
+  "result": [
+    "DI1-DI7 derive the actual ordinary-fold overlap Markov chain from independent physical tree bond products and compute strictly positive -Cov(F_ab,G_cd) for four disjoint ordered sources, where F_ab and G_cd are the plus-color and minus-color correlations.",
+    "DI8-DI11: the complete direct derivatives have disjoint deterministic pivot supports. Both complete direct energies and the retained FK connector energy are zero for every deterministic reveal order, including the finite maximum.",
+    "DI12 exactly separates the full reveal increment into the conditional direct insertion and two nonnegative conditional-distribution transport terms. A uniform paired reverse comparison cannot omit those terms.",
+    "The example allows beta=beta_c and arbitrarily separated point sources, but remains a finite induced line with decaying covariance. Other source pairings can compensate in an all-source sum; their failure is not asserted."
+  ],
+  "internal_inputs": [
+    {
+      "path": "work/ordinary-fold-connector-defect-interface.md",
+      "bytes": 17588,
+      "git_blob": "cf5f3169f76b13178e109013523be707ff3a531b",
+      "sha256": "99db438802019b51641c47ff12f7f8b2d810cad8fe8c3b7a13aa1833758d76da",
+      "used": "Finite actual allocation, connector and common-past definitions; exact finite-tree calculation is rederived independently.",
+      "commit": "c3f7add0236531688e29a4e6b82e1539f11e8cf4",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/c3f7add0236531688e29a4e6b82e1539f11e8cf4/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ordinary-fold-connector-defect-interface.md"
+    },
+    {
+      "path": "work/ordinary-fold-mesoscopic-source-separation.md",
+      "bytes": 13754,
+      "git_blob": "7561d5417e1bf8fe1140139ada40ab6290694c3d",
+      "sha256": "8dfb8091e30cbc05bdde1a392386517c14d1dee7418305b2feeb40c2d5ba1414",
+      "used": "Context for the source-collision restriction; it does not supply or assume the reverse comparison refuted here."
+    }
+  ],
+  "verification": {
+    "proof": "work/ordinary-fold-direct-insertion-obstruction.md",
+    "review": "work/review-ordinary-fold-direct-insertion-obstruction.md",
+    "files": {
+      "work/ordinary-fold-direct-insertion-obstruction.md": {
+        "bytes": 8822,
+        "git_blob": "41f14ee0e004aabf02eb64871652433b1ee16f66",
+        "sha256": "9768b9bdad3249b5efbf9005003ccead66284682a705e62a1686595fe7d95533"
+      },
+      "work/review-ordinary-fold-direct-insertion-obstruction.md": {
+        "bytes": 7995,
+        "git_blob": "1a25e6440071c8a84e9c921f449997e987d00ed1",
+        "sha256": "9305c972aa5e92bc171044b92f341bc50ca35dde1bcada4f676f70e8f03ed607"
+      }
+    },
+    "kind": "Full non-author exact analytic review of DI1-DI12; coordinator independently reconstructed the Markov chain, all covariance factors and the complete transport identity. No numerical enumeration or extra primary theorem was needed."
+  },
+  "remaining": "A model-specific lower estimate for the prescribed all-source collective certificate, or a proved compensation across source pairings and conditional-transport contributions."
+}

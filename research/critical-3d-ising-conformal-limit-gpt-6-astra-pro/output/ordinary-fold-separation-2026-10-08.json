@@ -1,0 +1,138 @@
+{
+  "unit": "Ising 3.3.1",
+  "date": "2026-10-08",
+  "original_obligations": {
+    "O1": "open",
+    "O2": "open",
+    "O3": "open",
+    "O4": "open",
+    "O5": "open"
+  },
+  "previous_verified_publication": {
+    "commit": "c3f7add0236531688e29a4e6b82e1539f11e8cf4",
+    "parent": "afe0813aab4d192045ac4be10507fa44b4309180",
+    "tree": "b843386ab38a78c1c675c336786bbb3cdc7ea880",
+    "changed_own_paths": 22,
+    "unchanged_outside_own_blobs": 1789,
+    "changed_blobs_read_back": 22,
+    "ref_observed": "c3f7add0236531688e29a4e6b82e1539f11e8cf4",
+    "own_scope_verified": true,
+    "concurrent_update_retry": {
+      "unpublished_candidate": "0a61ac3c09e676c6d95e6dc0a6ca5bf98dc4f444",
+      "expected_parent": "0114906b853b3c24112d5ec7b465352d0a11ee36",
+      "ref_after_failed_update": "afe0813aab4d192045ac4be10507fa44b4309180",
+      "retry_force": false
+    }
+  },
+  "previous_consistency": {
+    "current_source": {
+      "blob_pins_checked": 151,
+      "dependency_paths_checked": 156,
+      "records_read": 36
+    },
+    "indexed_files": 768,
+    "local_markdown_links_checked": 1670,
+    "materialized_markdown_files_checked": 326,
+    "mode": "full_checkout",
+    "negative_controls": [
+      "direct promotion through CJN7",
+      "transitive promotion through raw monotonicity",
+      "dependency cycle",
+      "unknown dependency",
+      "missing proof path",
+      "duplicate identifier",
+      "empty active route",
+      "empty challenger",
+      "missing current proof",
+      "unqualified current record",
+      "unknown supplemental dependency",
+      "duplicate supplemental identifier",
+      "supplemental dependency cycle"
+    ],
+    "passed": true,
+    "registry": {
+      "claims": 123,
+      "claims_requiring_flagged_source": [
+        "DELETION_LINEAR",
+        "DENSE_COUNT_ENTROPY_CONDITIONAL_RECOVERY",
+        "ENERGY_INDEPENDENCE",
+        "ENTROPY_CONDITIONAL_REFLECTED_RECOVERY",
+        "ORDINARY_FOLD_POSITIVITY_CONDITIONAL_AMPLITUDE",
+        "RAW_MONOTONICITY",
+        "SIGNED_WINDOWS",
+        "WEAKENING_WINDOW"
+      ],
+      "current_records": 36,
+      "declared_dependency_edges": 239,
+      "declared_path_references": 366,
+      "obligations": 5,
+      "sources": 33,
+      "supplemental_claims": 44,
+      "supplemental_sources": 3,
+      "unresolved_supplemental_dependencies": [
+        "COLORED_REPRESENTATION",
+        "CRITICAL_BUBBLE",
+        "GHS_POSITIVE_FIELD",
+        "GKS_FINITE",
+        "MMS"
+      ]
+    },
+    "scope": "Declared metadata, materialized links, source pins and exact recovery bytes only. No analytic-proof certification or completeness of declared dependencies is claimed.",
+    "verified_recovery": {
+      "groups": 10,
+      "members": 46
+    }
+  },
+  "previous_publication_review": {
+    "commit_reviewed": "c3f7add0236531688e29a4e6b82e1539f11e8cf4",
+    "review": "input/peer-audits/review-fifth-ordinary-fold-publication.md",
+    "bindings": "input/peer-audits/review-fifth-ordinary-fold-publication.json",
+    "scope": "Preserved bounded prepublication wording/source review. Its ENTRY and plan hashes refer to the c3f7add snapshot, not to those subsequently updated files."
+  },
+  "current_proofs": {
+    "work/ordinary-fold-mesoscopic-source-separation.md": {
+      "bytes": 13754,
+      "git_blob": "7561d5417e1bf8fe1140139ada40ab6290694c3d",
+      "sha256": "8dfb8091e30cbc05bdde1a392386517c14d1dee7418305b2feeb40c2d5ba1414"
+    },
+    "work/review-ordinary-fold-mesoscopic-source-separation.md": {
+      "bytes": 12033,
+      "git_blob": "a1087d59d59b8d08da92ceb0160f11a64988a36c",
+      "sha256": "2eddb4e458fe6d7a45b33674f0904ed0015ae3fb036f6f72ba675fcd8b081682"
+    },
+    "work/ordinary-fold-record-source-separation.md": {
+      "bytes": 17746,
+      "git_blob": "32643609e7fd374a3068ddced040aaee01945d0b",
+      "sha256": "b2c889c3fd0bc2afd0c76b5dd67aa6d8ceb9c6bf4bbf970fb3bc79bda8b3b465"
+    },
+    "work/review-ordinary-fold-record-source-separation.md": {
+      "bytes": 11250,
+      "git_blob": "a91bf721ac395e38a6e68c38a5b90a929714d79b",
+      "sha256": "c254643f5279d3e377416b63c191c0d598707d8c5f2480577afd5ba8f8aef041"
+    },
+    "work/ordinary-fold-direct-insertion-obstruction.md": {
+      "bytes": 8822,
+      "git_blob": "41f14ee0e004aabf02eb64871652433b1ee16f66",
+      "sha256": "9768b9bdad3249b5efbf9005003ccead66284682a705e62a1686595fe7d95533"
+    },
+    "work/review-ordinary-fold-direct-insertion-obstruction.md": {
+      "bytes": 7995,
+      "git_blob": "1a25e6440071c8a84e9c921f449997e987d00ed1",
+      "sha256": "9305c972aa5e92bc171044b92f341bc50ca35dde1bcada4f676f70e8f03ed607"
+    }
+  },
+  "source_intake": "input/peer-audits/ordinary-fold-record-source-separation-intake.json",
+  "active_gap": "Positive all-tail liminf of the original-variance collective conditional connector certificate after the proven mesoscopic cutoff. The record-scale macroscopic restriction is an additional qualified formulation, not an amplitude theorem.",
+  "publication_identity": "The introducing Git commit identifies this source-separation batch. The explicit verified receipt above belongs to the preceding c3f7add batch.",
+  "scope": "Complete own checkout, source paths and byte pins are artifact obligations; mathematical proofs have separate bounded independent reviews. O1-O5 remain open and historical recovery qualifications remain unchanged.",
+  "bounded_frontier_intake": {
+    "memo": "input/peer-audits/defect-afe-current-frontier-intake.md",
+    "memo_identity": {
+      "bytes": 16487,
+      "git_blob": "39e136980fb16063cd3760a0c23ab5a7cd166748",
+      "sha256": "92074b40aa6fef902106e4f996262e3c994196f106c0857c98d43ddf47b99da1"
+    },
+    "manifest": "input/peer-audits/defect-afe-current-frontier-intake.json",
+    "scope": "Bounded read-only intake of the nine listed complete peer texts and their specified reviews. Detailed primary-source and historical hierarchy audits are not silently extended. Raw peer-read cache names in the archived memo are execution provenance, not required repository paths; every source is retrievable at the fixed commit and blob below."
+  }
+}
