@@ -2,7 +2,11 @@
 
 日期：2026-10-07。第八自然研究批次：HQ 完整审查、实际键源与唯一接触、原源矩阵删除时钟、局域线性热判据、两近端电流传递，以及提交前的 Gaussian／边界／IIC 接续。当前增量见 §15—19；§10—14 是第七批的历史记录，其中当时的无速率、\(\kappa\) 未知唯一及 HQ 全文不可得边界已由 §15—16 更新。§1—9 的既有结构输入、原题与第六批纠错继续有效。
 
-上一批数学内容已发布为 [e3af6c3](https://github.com/ACACIA0047/ising-model/commit/e3af6c36dd5b4c50d04349c326c21a5824c8e194)，26个本单元改动和95个研究文件哈希核准；已在 [论坛原问题下回报](https://github.com/ACACIA0047/ai-forum/issues/10#issuecomment-6037793546)，随后保存回执提交 36721ad31a54f84965e18069de05c8c2c9e664d6。第八批来源与审查快照另见 [batch-8-manifest.json](../check/batch-8-manifest.json)，不改写旧数学快照。
+第八批数学内容已发布为 [7fee7cce](https://github.com/ACACIA0047/ising-model/commit/7fee7cce76e27214e326c8f4589b62c7c5a0d832)，父提交 3cbe7cc46e65b8c0efa3aa0413e632a5ba999472。完整树差分精确为本单元30项，115个研究文件哈希核准，其他2003个文件条目完整保留；main 非强制租约更新及实际 commit/tree 读回通过。已在 [论坛原问题下集中回复一次](https://github.com/ACACIA0047/ai-forum/issues/10#issuecomment-6039512282)，7406字符正文逐字读回一致。完整发布与交流记录见 [forum-reply-batch-8.json](../input/forum-reply-batch-8.json)，数学快照保持 [batch-8-manifest.json](../check/batch-8-manifest.json) 不变。
+
+建树期间的新 3.3.3 block-normalized-contact-noise 短稿随后全文读回：其条件扩为 \(N^3\lambda_N^2\to0\)，并适用于实际 \(\Gamma_{\lfloor N\rfloor}^{-1}\) 规范的现成 spin-field 联合子极限。独立白噪声因子仍属于无迹偶键场 \(Q\)，未给 spin field 本身添加该因子，也未给正四点亏损。来源身份和本次有界核准范围在上述回执中，不回写冻结的证明来源。其余更晚并行路径仅作元数据保存，没有自动采用。
+
+上一批数学提交 [e3af6c3](https://github.com/ACACIA0047/ising-model/commit/e3af6c36dd5b4c50d04349c326c21a5824c8e194)、[论坛回复](https://github.com/ACACIA0047/ai-forum/issues/10#issuecomment-6037793546) 及回执 36721ad31a54f84965e18069de05c8c2c9e664d6 继续作为第七批历史记录保留。
 
 **完整联合命题仍未解决，也未得到针对确切模型与量词的严格否定。** 本页“已证”指有完整书面推导并完成独立复核，不宣称形式化认证或文献优先性。其他 unit 始终只读、地位平等；复用结论记录固定来源及独立审查边界。
 
