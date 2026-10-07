@@ -1,0 +1,225 @@
+# Plane marks and double-vacuum clearing
+
+Date: 2026-10-07. This note combines the newly reviewed square-root contact theorem with an inherited exact clearing identity. It proves a positive cumulative covariance loss for the actual critical model, on selected scales and for the specific independent-mark, double-vacuum experiment below. No power-law exponent or field-law premise is imposed. The [independent review](plane-vacuum-clearing-review.md) passes all sixteen numbered displays and the complete exhaustion and scope statements.
+
+## Finite clearing identity
+
+Let \(H\) be a finite graph with nonnegative Ising couplings and zero field. Write \(G_H(x,y)=\langle\sigma_x\sigma_y\rangle_H\) and let \(\mathcal Z_H^A\) be its current partition sum with parity source set \(A\). A current here has full integer edge occupations. Sample two independent sourceless currents, and for a deterministic mark set \(B\subset H\) let \(S(B)\) be the union of every positive-support component of their sum meeting \(B\). Isolated marked vertices are included. Put \(D(B)=H\setminus S(B)\), with the induced free Ising law on this graph, and extend \(G_{D(B)}(x,y)\) by zero if either labelled endpoint was removed.
+
+For distinct \(x,y\) with \(G_H(x,y)>0\), let \(P_H^{xy,0}\) be the independent product of a current with sources \(\{x,y\}\) and a sourceless current. Its total positive-support component \(C_x\) contains both endpoints. Then
+
+\[
+\boxed{
+\mathbb E_H^{0,0}G_{D(B)}(x,y)
+=G_H(x,y)P_H^{xy,0}(C_x\cap B=\varnothing).
+}
+\tag{1}
+\]
+
+This is the inherited [clearing identity, (15b)](../../critical-3d-ising-conformal-limit/work/current-hit-prediction.md#clearing-the-observed-current-component). Its exact partition proof matters for identifying the experiment. Reveal the complete internal current record \(r\) of all components touching \(B\), with vertex union \(S\); all crossing occupations in both currents are zero. If \(W(r)\) denotes the revealed weight and \(D=H\setminus S\), its double-vacuum probability is
+
+\[
+\frac{W(r)(\mathcal Z_D^\varnothing)^2}
+{(\mathcal Z_H^\varnothing)^2}.
+\tag{2}
+\]
+
+Multiplication by \(G_D(x,y)=\mathcal Z_D^{\{x,y\}}/\mathcal Z_D^\varnothing\) replaces the numerator by \(W(r)\mathcal Z_D^{\{x,y\}}\mathcal Z_D^\varnothing\), taken as zero if a label is absent. Summing these records is exactly the unnormalized sourced-plus-vacuum mass whose source component avoids \(B\). Its total normalizer is \(\mathcal Z_H^{\{x,y\}}\mathcal Z_H^\varnothing=G_H(x,y)(\mathcal Z_H^\varnothing)^2\), proving (1). If \(G_H(x,y)=0\), both covariance sides are zero by ferromagnetic monotonicity; no source probability with zero normalizer is needed.
+
+Let \(\Pi\subset H\) be finite and mark its vertices independently with probabilities \(p_z\), independently of the currents. Averaging (1) gives
+
+\[
+\frac{\mathbb E_{B,0,0}G_{D(B)}(x,y)}{G_H(x,y)}
+=E_H^{xy,0}\prod_{z\in C_x\cap\Pi}(1-p_z).
+\tag{3}
+\]
+
+For deterministic nonnegative arrays \(w^+,w^-\) with disjoint supports and positive cross covariance, set
+
+\[
+C_H(w^+,w^-)=\sum_{x,y}w_x^+w_y^-G_H(x,y),
+\qquad
+Q_H=\sum_{x,y}\frac{w_x^+w_y^-G_H(x,y)}{C_H(w^+,w^-)}P_H^{xy,0}.
+\tag{4}
+\]
+
+Only pairs with positive numerator are included. The same ratio identity holds after replacing the left side of (3) by \(\mathbb E C_{D(B)}(w^+,w^-)/C_H(w^+,w^-)\) and its right side by the expectation under \(Q_H\). The coefficients remain fixed and are zeroed at deleted vertices. They may depend deterministically on the scale, but not on the sampled currents or marks.
+
+## Actual critical contact input
+
+Now use the prescribed critical free nearest-neighbor Ising state on \(\mathbb Z^3\). Write
+
+\[
+\Lambda_R=[-R,R]^3\cap\mathbb Z^3,
+\quad \chi_R=\sum_{z\in\Lambda_R}G(z),
+\quad A_R^\pm=\pm3Re_1+\Lambda_R,
+\quad \Pi_R=\{0\}\times[-R,R]^2.
+\tag{5}
+\]
+
+The peer [square-root contact proof](../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/square-root-plane-contacts.md), SQ9–SQ19, supplies a deterministic sequence \(R_j\to\infty\), numbers \(h_j>0\), and model-dependent positive constants such that, with \(R=R_j\) and \(s_R=(R+1)^2h_j\),
+
+\[
+\chi_R\asymp(R+1)^3h_j,
+\qquad s_R\ge c\sqrt{R+1},
+\qquad
+c s_R\le E^{xy,0}M_R\le C s_R,
+\quad E^{xy,0}M_R^2\le C s_R^2,
+\tag{6}
+\]
+
+where \(M_R=|C_x\cap\Pi_R|\), uniformly in \(x\in A_R^+\), \(y\in A_R^-\). The proof uses the actual logarithmic bubble lower bound to select an axial past-scale envelope with exponent \(3/2\). This envelope is a selected-scale estimate, not an assumed correlation exponent. The one- and two-hit formulas concern the full sourced-plus-vacuum total component, including its attached vacuum paths.
+
+Define the deterministic scale
+
+\[
+a_R=\frac{R+1}{\chi_R}.
+\]
+
+Paley–Zygmund and (6) give constants \(b,c_*>0\), independent of the selected radius and endpoints, with
+
+\[
+P^{xy,0}(a_R M_R\ge b)\ge c_*,
+\qquad E^{xy,0}(a_R M_R)\le C,
+\qquad a_R\le C(R+1)^{-1/2}.
+\tag{7}
+\]
+
+In particular, the normalizing scale in (7) retains \(\chi_R/(R+1)\); replacing it merely by the sufficient threshold \(\sqrt R\) would lose this correlation-adapted budget.
+
+## Uniform mark-strength certificate
+
+For every \(\lambda\ge0\), mark each vertex of \(\Pi_R\) independently with probability
+
+\[
+p_R(\lambda)=1-\exp(-\lambda a_R).
+\tag{8}
+\]
+
+Sample an independent pair of original sourceless currents and delete all their components touching at least one mark. In the actual infinite state the deleted union is almost surely finite for each fixed \(R\); the ordered exhaustion justification follows below. Let \(D_R(\lambda)\) denote the remaining induced graph. Formula (3) becomes the exact Laplace transform
+
+\[
+\boxed{
+\frac{\mathbb E G_{D_R(\lambda)}(x,y)}{G(x-y)}
+=E^{xy,0}e^{-\lambda a_R M_R}.
+}
+\tag{9}
+\]
+
+Consequently, with the same \(b,c_*\) for every \(\lambda\), every selected \(R\), and every allowed endpoint pair,
+
+\[
+\boxed{
+c_*(1-e^{-b\lambda})
+\le 1-\frac{\mathbb E G_{D_R(\lambda)}(x,y)}{G(x-y)}
+\le \min\{1,C\lambda\}.
+}
+\tag{10}
+\]
+
+The lower bound uses the event in (7); the upper bound uses \(1-e^{-t}\le t\) and the first moment. Set \(\delta_\lambda=c_*(1-e^{-b\lambda})\). Averaging under the exact mixture (4) gives
+
+\[
+\boxed{
+\mathbb E C_{D_R(\lambda)}(w^+,w^-)
+\le(1-\delta_\lambda)C(w^+,w^-)
+}
+\tag{11}
+\]
+
+for arbitrary deterministic nonnegative arrays on the opposite blocks. Every fixed \(\lambda>0\) therefore removes a fixed positive fraction of their cross covariance. The certificate is uniform over all strengths. It does not assert that the remaining covariance tends to zero as \(\lambda\to\infty\).
+
+The exact expected number of marks and its useful upper bound are
+
+\[
+\mathbb E|B_R(\lambda)|
+=|\Pi_R|(1-e^{-\lambda a_R})
+\le\lambda|\Pi_R|\frac{R+1}{\chi_R}
+\asymp \lambda\frac{R^3}{\chi_R}.
+\tag{12}
+\]
+
+The comparison in the final expression refers to the upper-budget quantity. Since \(a_R\to0\), for each fixed \(\lambda>0\) the exact expectation is asymptotic to \(\lambda|\Pi_R|a_R\), and hence comparable to \(\lambda R^3/\chi_R\). In particular \(p_R(\lambda)=O_\lambda(R^{-1/2})\) and \(\mathbb E|B_R(\lambda)|=O_\lambda(R^{3/2})\). These asymptotic budget statements are at fixed strength; the exact formula and (10) hold for every strength. This counts marks, not deleted vertices or their total current occupation.
+
+## Cumulative component query and bulk source
+
+Fix the marks, order them deterministically, and expose their double-vacuum components successively. Let \(D_0=H\). At a mark already removed, do nothing and put \(v_j=0\). Otherwise the next mark \(z_j\) is in \(D_{j-1}\), its entire current component is removed, and
+
+\[
+v_j(x)=\mathbf1_{\{x\in D_{j-1}\}}G_{D_{j-1}}(x,z_j).
+\]
+
+The complement currents are conditionally fresh independent sourceless currents on \(D_{j-1}\). The singleton clearing identity therefore gives the inherited exact rank-one decomposition
+
+\[
+G_H-\mathbb E G_{D(B)}
+=\mathbb E\sum_j v_jv_j^{\mathsf T}.
+\tag{13}
+\]
+
+It also follows directly from [the same source, (15c)](../../critical-3d-ising-conformal-limit/work/current-hit-prediction.md#clearing-the-observed-current-component). Combining (11) and (13), then averaging the marks, proves the positive cumulative loss
+
+\[
+\mathbb E\sum_j (w^+\!\cdot v_j)(w^-\!\cdot v_j)
+\ge\delta_\lambda C(w^+,w^-).
+\tag{14}
+\]
+
+This accounts for puncturing at every step within this one mark batch. These queries are rooted sourceless double-current queries at the successive marked vertices. In a paired-label description their source labels are \((z_j,z_j)\), whose parity source set is empty. Their root changes with the query; it is not the fixed bulk source used in a sourced deletion history.
+
+There is also an actual bulk variance consequence. Set
+
+\[
+\Gamma_R^2=\operatorname{Var}\sum_{x\in\Lambda_R}\sigma_x,
+\qquad U_R^\pm=\Gamma_R^{-1}\sum_{x\in A_R^\pm}\sigma_x,
+\qquad c_R=\operatorname{Cov}(U_R^+,U_R^-).
+\]
+
+Translation invariance gives \(\operatorname{Var}(U_R^\pm)=1\). On the selected scales, SQ15 bounds every cross-block correlation below by \(c h_j\), while the same past-scale shell sum used for SQ14 gives \(\chi_{2R}\le C(R+1)^3h_j\). Hence
+
+\[
+\Gamma_R^2\le|\Lambda_R|\chi_{2R}\le C(R+1)^6h_j,
+\qquad c_0\le c_R\le1
+\tag{15}
+\]
+
+for one \(c_0>0\). Use the unchanged deterministic coefficients of
+
+\[
+W_R=\frac{U_R^++U_R^-}{\sqrt{2+2c_R}},
+\qquad \operatorname{Var}(W_R)=1,
+\]
+
+on each remaining graph, with zero coefficients at removed vertices. The two self-variance losses are nonnegative, and the cross loss is at least \(\delta_\lambda c_R\). Thus
+
+\[
+\boxed{
+\mathbb E\operatorname{Var}_{D_R(\lambda)}(W_R)
+\le1-\frac{c_0}{2}\delta_\lambda.
+}
+\tag{16}
+\]
+
+This is a fixed positive loss for a normalized positive bulk source under the specific mark-driven clearing law.
+
+The same conclusion holds for fixed nonnegative, nonzero smooth profiles \(f^\pm\in C_c^\infty(\pm3e_1+(-1,1)^3)\). Set \(L_R^\pm=\sum_x f^\pm(x/R)\sigma_x\), and normalize \(W_R^f=(L_R^++L_R^-)/\sqrt{\operatorname{Var}(L_R^++L_R^-)}\) before clearing. For all sufficiently large selected radii, the Riemann sums give \(\sum_xf^\pm(x/R)\ge c_fR^3\), while the profiles have a fixed finite supremum. SQ15 therefore gives \(\operatorname{Cov}(L_R^+,L_R^-)\ge c_fR^6h_j\); the shell estimate used in (15) bounds each self-variance, and hence the total variance, above by \(C_fR^6h_j\). Applying (11) and retaining the nonnegative self-variance losses yields \(\mathbb E\operatorname{Var}_{D_R(\lambda)}(W_R^f)\le1-\kappa_f\delta_\lambda\) with \(\kappa_f>0\) independent of the selected radius and strength. The profiles need not be reflection matched. The coefficients remain those of the original normalized smooth bulk source throughout the mark-driven clearing experiment.
+
+## Ordered passage to the actual state
+
+First fix \(R\), a finite deterministic \(B\subset\Pi_R\), and the finitely many source endpoints. Prove (1) and (13) in finite free boxes \(H_N\). Their current laws and finite correlations have their prescribed critical free limits. The critical total components used here, both double-vacuum components at finitely many marked vertices and the fixed sourced-plus-vacuum component, are almost surely finite; this is the component-finiteness input explicitly retained in the SQ proof.
+
+For the left side of (1), restrict to complete closed component records with \(S(B)\subset\Lambda_K\). Boundary crossing occupations are zero, so this is a finite record event. On each such record the remaining covariance is \(G_{H_N\setminus S}(x,y)\), which converges to the critical free covariance on \(\mathbb Z^3\setminus S\). There are only finitely many possible vertex sets \(S\subset\Lambda_K\); any countable internal occupation record can be summed because the observable depends on it only through \(S\). Finite-dimensional current convergence and boundedness \(0\le G_D(x,y)\le1\) justify the restricted limit. The escape probability is made small by first passing \(N\to\infty\) at fixed \(K\), then increasing \(K\), using almost sure finiteness. The same closed-component truncation under the sourced law passes the avoidance event on the right side. This proves the actual-state identity.
+
+At fixed \(R\), averaging the independent marks is a finite sum over subsets of \(\Pi_R\), and the endpoint mixture is also finite. Thus both commute with this exhaustion. The rank-one formula passes by the same finite closed-record truncation, with at most \(|\Pi_R|\) queries and each fixed matrix entry of \(\sum_jv_jv_j^{\mathsf T}\) bounded by \(|\Pi_R|\). Only after this fixed-scale passage are the uniform contact bounds applied along \(R_j\to\infty\). No exhaustion rate uniform in \(R\), no simultaneous growing-box limit, and no increasing-strength interchange are required.
+
+## Novelty and remaining gap
+
+The exact clearing and rank-one identities are inherited. The new conclusion is their quantitative combination with SQ14, SQ17 and SQ18: the actual marked-plane contraction (10), its cumulative version (14), and the normalized bulk consequence (16), with the budget (12).
+
+The older [native capacity identity](native-capacity.md) clears components of a **single even parity graph** and is dual to a single native odd component. Its probability is different from the double full-current probability here. The [decoration calculation](native-decoration-capacity.md) conditions on an original odd component and retains the mixed kernel \(G_DG_H\); it does not supply this homogeneous-plane contraction. The [fixed-strength plane prediction theorem](source-filtering-anchor.md) concerns a Gaussian auxiliary record under a hypothetical Gaussian moment branch. None of these identities alone contained the contact quantile used in (7).
+
+For the actual spin predictor, the inherited decomposition is \(P_{xy}(B)=H_{xy}(B)-S_{xy}(B)\), where \(H=G-\mathbb E G_{D(B)}\) and the correction is entrywise nonnegative. A lower bound on \(H\) therefore supplies no lower bound on \(P\) without controlling that correction. The result does not prove microscopic boundary saturation, a fixed-source adaptive-horizon lower bound, or non-Gaussianity. The homogeneous SQ contact estimate also has not been proved on the random punctured graph left after this batch, so (10) cannot simply be iterated there. The constants apply on a deterministic unbounded radius sequence, with no assertion of every-radius control or a probability tending to one.
+
+## Source and review record
+
+The source pin is c8122636e77087a92b4aa7dbf967804f406776ad. The square-root contact main text has blob 77a199ed444beac95363118679e9e1748b455c94; its companion boundary-gluing main text has blob 499fd5cf5f0b9a1518b6e23476145b1e9da40543. The two main texts and all three accompanying peer reviews were read completely for this batch. The inherited clearing identity was checked directly in current-hit-prediction.md, blob 3c3876178ed92e47961d7ee0aaa6c2ab057ca9da, including its conditional rank-one proof. The native-capacity, decoration and plane-prediction comparisons above use only their relevant stated identities and scope. No old finite checker or current simulation was rerun.
