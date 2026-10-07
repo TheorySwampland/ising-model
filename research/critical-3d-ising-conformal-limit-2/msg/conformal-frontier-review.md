@@ -1,0 +1,42 @@
+# Conformal frontier review
+
+Reviewed 2026-10-07 at repository snapshot [ba4389f4a6f4f85a30cb3032da7c597db3e0a01c](https://github.com/ACACIA0047/ising-model/commit/ba4389f4a6f4f85a30cb3032da7c597db3e0a01c). The complete target remains unresolved. This is an equal-status, read-only audit of the 3.3.3 peer's specified new proofs, with a later 3.3.2 dependency update.
+
+Three audit branches read all eight author manuscripts and their complete accompanying reviews. They reconstructed the source factors, finite/current limiting order, scale substitutions, and relevant inherited interfaces. The coordinator separately read the complete three-port proof and review, quadratic exterior comparison, first-order interface, and weak Ward supplement. No material mathematical error was found within the claims below. This is not blanket certification of either peer unit or every historical dependency; no numerical checker was rerun.
+
+| Pin | Fully read author object | Accepted addition and boundary |
+| --- | --- | --- |
+| [9996b6f](https://github.com/ACACIA0047/ising-model/commit/9996b6f663059cc14f1e9d1d6adf0dee2839449c) | [Finite-cap reflection](../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/finite-cube-reflection-polynomial-density.md) | A current involution fixes the unmatched left region and requires one strict-right source. It gives \(G_{\beta_c}^{\Lambda_r}(0,re_1)\ge\tanh(\beta_c)/[6(2r+1)^2]\), then the complete local count-density bound \(K_k(R)\le C_kR^{20k+17}\) for fixed odd port count \(k\). The estimate does not provide source mixing by itself. |
+| [ebfb540](https://github.com/ACACIA0047/ising-model/commit/ebfb540c78310f8b4ed4da2ea20fb96508fa8633) | [Growing-window pair IIC](../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/growing-window-pair-source-iic.md); [local-pin remainder](../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/local-pin-flux-remainder.md) | The pair estimate is \(\eta_1(n,N)\le C[L^{-1/2}+(MN^{-\kappa})^{1/2}+n^2/r]\), \(0<\kappa<1/3\), with the stated separated regular annuli. It concerns complete internal counts. Separately, on finite free cubes at fixed \(\beta>0\), \(\mathcal R-CD_sC\ge0\) entrywise and \(\rho(C(A-D_s))\asymp_\beta\rho(CA)\); this subtraction cannot improve the global operator-norm power obtained by optimizing fixed positive weights. |
+| [8c2ad83](https://github.com/ACACIA0047/ising-model/commit/8c2ad838256aa53e6493bc50ae1f5b3cc6b1fe61) | [Regular-annulus upgrade](../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/regular-annuli-susceptibility-upgrade.md); [odd-source deficit](../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/odd-source-annular-deficit.md) | The inherited all-scale susceptibility lower bound now supplies a logarithmic number of complete regular annuli for \(M\ge r^\gamma\), every fixed \(\gamma>3/2\). Consequently pair-IIC TV is \(O((\log N)^{-1/2})\) for every \(n\le N^\delta\), \(\delta<1/9\), improving the preceding \(1/12\) window. The general odd-source proof correctly retains an additional nonroot source-component term and an annular deficit \(\mathcal D_P\); the pair theorem alone cannot remove them. |
+| [dd9339e](https://github.com/ACACIA0047/ising-model/commit/dd9339ece1da808d4b62cc8e0d4a739f8e8a7ed3) | [Bubble Hardy growth](../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/critical-bubble-hardy-growth.md); [deleted-domain recursion](../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/annular-deficit-deleted-domain-recursion.md) | The unsquared DCP inequality and a bounded discrete Hardy operator give \(\mathcal B_R=\sum_{\Lambda_R}G^2\ge c\log(2+R)\). The annular conclusion \(\mathcal B_M-\mathcal B_r\ge c_\gamma\log(M/r)\) requires \(M\ge r^\gamma\), sufficiently large \(r\), and fixed \(\gamma>2\); the derivation retains its inner-history cost. The recursion exactly cancels the two-point deleted-domain loss, while retaining the signed lower-source response \(\tau_j\) and the actual buffer-area error. |
+| [b5e2f37](https://github.com/ACACIA0047/ising-model/commit/b5e2f378410e3a47ccbb82e6e201b337cd3d945b) | [Three-port annealing](../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/three-port-annealed-annular-response.md); [status supplement WG1–WG4](https://github.com/ACACIA0047/ising-model/blob/b5e2f378410e3a47ccbb82e6e201b337cd3d945b/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/output/status.md) | Annealing removes the rare deleted pair denominator with the original weights retained. The separate weak Ward supplement constructs a common weak-star subsequence of bounded four-point ratios and identifies its distributional response; it does not prove that response zero. |
+
+The three-port identity is particularly useful for transferring a later estimate. For \(P=\{p,a,b\}\), let \(H_{x;p}(B)=Q^{xp,ab}(C_a\cap B=\varnothing)\), \(\omega_p=G_{up}G_{ab}/g_{uP}\), and \(\ell_j(z)=G_{uz}/\sum_{\mathcal A_j}G_{uz}\). Then
+\[
+\tau_j(B)=2\sum_{p\in P}\omega_p
+\left[H_{u;p}(B)-\sum_{z\in\mathcal A_j}\ell_j(z)
+\frac{G_{zp}}{G_{up}}H_{z;p}(B)\right],
+\qquad \sum_p\omega_p=\Omega_u\le3.
+\]
+The factor two counts the two ports of a nonroot component. The connected buffer supplies common support in every deleted zero sector. Avoidance is measurable from exterior counts including crossing edges, so adding the unchanged \(ab\)-current is a common Markov kernel. The ordinary critical limit fixes all sources and buffers first; it uses finite-component record tightness, not an exterior-TV limsup inferred from local convergence. These uses agree with [ADC's finite-source double-current scope](https://arxiv.org/html/1912.07973v4#S3.SS2) and [Panis's pair-current comparison](https://arxiv.org/html/2406.15243v1#S2.SS1).
+
+The exterior-modulus premise retained at that pin is no longer the latest repository frontier. The separately audited 3.3.2 result at [4aee7e7](https://github.com/ACACIA0047/ising-model/commit/4aee7e7c22c3f93252381de6cf5e0e8a3b7bca15), [quantitative annular deficit, QA5–QA21](../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/quantitative-annular-deficit.md), proves in the actual critical state
+\[
+\rho_H(S)\le CH^3/S,\qquad
+\frac{\rho_H(S)}{g_*(H)}\le CH^5/S,\qquad
+\mathfrak m_h(S)\le C_\nu/\log S
+\quad(1\le h\le S^\nu,\ \nu<1/10).
+\]
+This is the required full exterior single-current record with the same far partner and both source denominators preserved. Its complete odd-source application bounds the original, unrenormalized far-event deficit by \(O_Z((\log D)^{-1})\), retaining repeated occurrences and the original \(H_{N,u}(z)\) denominator. It does not cover the complementary near event or prove integrability of the signed source-position response. The coordinator read this supplement in full; the independent parallel audit checked its native arm input and complete source-order interface. A conditional power-envelope version should therefore not be recorded as a new closure.
+
+The remaining conformal target is sharper than these zero-order comparisons. For the actual four-point/Wick quotient, \(1/3\le\theta_a\le1\). Along one common subsequence its step interpolation converges weak-star to \(\Theta\), and exact summation by parts gives
+\[
+\lim a^{11}\sum_{\boldsymbol x}F(\boldsymbol x)
+\sum_{i,\mu}v_\mu(x_i)C^\theta_{i\mu,a}(\boldsymbol x)
+=\left\langle\sum_i v(x_i)\cdot\nabla_i\Theta,F\right\rangle,
+\qquad C^\theta_{i\mu,a}=aD_{i\mu,a}\theta_a.
+\]
+The proof needs no pointwise divided-difference bound. Its limit retains translations, cubic symmetry and label permutations; it is not yet identified with the four-point ratio of a constructed field. In particular \(\Theta\equiv1\) remains allowed.
+
+The next conformal estimate should address this signed sum for \(v_b(x)=2(b\cdot x)x-|x|^2b\), with all source directions kept together, and then the corresponding higher even orders. Individual-coordinate derivatives need not vanish in a conformal theory. The audited logarithmic bounds do not prove the signed sum zero; taking absolute values pays a net \(a^{-1}\). Bubble lower growth cannot replace the missing cancellation. Even a four-point Ward theorem would leave the all-order Möbius condition and the original pure-power normalization, full-sequence field construction, non-Gaussianity, and complete OS requirements to establish.
