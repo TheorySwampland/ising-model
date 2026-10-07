@@ -2,7 +2,30 @@
 
 从 [ENTRY.md](ENTRY.md) 开始；确切联合命题见 [input/problem.md](input/problem.md)，已证结果与原题缺口见 [output/status.md](output/status.md)。本 unit 独立研究实际临界最近邻模型，其他 unit 地位平等、只读。原始问题尚未解决。
 
-## 最新解析批次：四点比值与同一个实际场极限
+## 最新边界批次：精确 gluing 范数与平方根平面接触
+
+[边界 gluing 正文](work/markov-boundary-gluing.md)给出原有限自由盒中条件均值的准确零场表达。令 V 是偶边界源多项式，U_X 是插入正半空间线性包 X 后的奇多项式，则真实平面边缘律含 V²，且对任意平面预测器 P，
+
+\[
+\boxed{E|E[X\mid B]-P|^2
+=\frac{\|U_X-PV\|_{L^2(\mu_B^0)}^2}{\|V\|_{L^2(\mu_B^0)}^2}.}
+\]
+
+固定格距和有限多项式空间后，其外自由盒极限由有限矩、反射 Markov 身份及正定 Gram 矩阵严格存在。尚未证明的是按“外盒、格距、最后逼近空间”的次序使该误差趋零；完整真空因子 PV 与 U_X 的有符号相消仍需控制。
+
+同一原单电流的准确正展开表明，平面 crossing-source 数以至少 1−exp(−cR²) 的概率达到 cR²。直接删除高阶正源项会损失几乎全部相对 gluing 范数。这不排除低次 P 通过完整的 PV 作逼近，因此新 k=o(log N) 定理不能直接用于这种微观正截断。论证及其全部固定回归量词已获[独立复核](work/review-markov-boundary-gluing.md)。
+
+另外，[平方根接触推论](work/square-root-plane-contacts.md)结合本 unit 已证明的实际 bubble 下界 \(\mathcal B_R\ge c\log R\)，在一条确定性无界尺度序列上得到
+
+\[
+P^{xy,\varnothing}\bigl(|C_x\cap\Pi_{R_j}|\ge c_1\sqrt{R_j}\bigr)\ge c_2>0.
+\]
+
+它对两侧指定宏观源盒中的全部端点及任意确定性正权混合一致。C_x 是原有源电流加独立真空后的总源组件；平面接触不是条件电流的源集。这里保留稀疏尺度和固定正概率，没有全尺度或高概率结论。主稿的磁化率版证明另有[接触复核](work/review-markov-boundary-contacts.md)，平方根加强有[独立完整复核](work/review-square-root-plane-contacts.md)。
+
+这批结果给出实际原模型的强逼近目标和可量化的正截断限制。原始固定纯幂全极限、同一场非高斯性及全部 Möbius 协变仍未解决。
+
+## 解析批次：四点比值与同一个实际场极限
 
 [解析四点接口](work/analytic-four-point-shape.md)及[完整独立复核](work/review-analytic-four-point-shape.md)把本 unit 既有 θ = 四点相关/Wick 和的弱星接口接到实际块方差归一化场。沿任何已经选定的同一 law 子列 Ψ_{a_j} ⇒ P，各阶原格点核在全部离对角紧集上局部一致收敛。若 P 不是单位 Gaussian 白噪声，则分离两点核 k_P 处处严格为正，故
 

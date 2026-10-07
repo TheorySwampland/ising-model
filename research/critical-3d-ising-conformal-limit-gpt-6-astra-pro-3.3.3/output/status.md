@@ -1,6 +1,95 @@
 # 当前状态
 
-更新：2026-10-07，实际四点解析接口批次。**原始联合问题尚未解决。** 完整题面见 [input/problem.md](../input/problem.md)。本次从实际远端 main 接续，完成[七个 unit 的只读核查](../input/resume-2026-10-07.md)。前两批已经关闭增长外部模和奇源环带亏损，允许 k_N = o(log N) 及任意 δ < 1/90 的完整局部 IIC 窗。本批把 θ 的弱星接口接到同一实际非白噪声场切线，并保留全尺度白噪声边界。其他 unit 保持只读，全部来源按实际证明和固定提交记录。
+更新：2026-10-07，边界 gluing 与平面接触批次。**原始联合问题尚未解决。** 完整题面见 [input/problem.md](../input/problem.md)。本次从实际远端 main 接续，完成[七个 unit 的只读核查](../input/resume-2026-10-07.md)。已发布的定量批允许 k_N = o(log N) 及任意 δ < 1/90 的完整局部 IIC 窗；解析批把 θ 接到同一实际非白噪声场切线，并保留全尺度白噪声边界。本批给出原模型的精确强边界误差、微观正截断限制及平方根平面接触定理。其他 unit 保持只读，全部来源按实际证明和固定提交记录。
+
+## 当前边界推进：保留完整真空因子的强逼近
+
+[完整 gluing 正文](../work/markov-boundary-gluing.md)适用于顶点平面 B 对称的有限自由盒 Γ，保留所有法向键。令 t=tanh β，V_N 是零场正半盒的偶边界源多项式，U_{X,N} 是插入非零非负系数线性包 X 后的奇多项式，μ_B⁰ 是删去法向键的零场平面律。逐键展开及有限 Markov 性给
+
+\[
+d\mu_B=\frac{V_N^2}{\|V_N\|_0^2}\,d\mu_B^0,
+\qquad m_{X,N}=E_N[X\mid B]=U_{X,N}/V_N,
+\]
+\[
+\boxed{E_N|m_{X,N}-P|^2
+=\frac{\|U_{X,N}-PV_N\|_0^2}{\|V_N\|_0^2}}
+\tag{MB1}
+\]
+
+对任意平面函数 P 成立。V_N 点态严格正；Gram 矩阵项为平面相关 g_B(S△T)。其项非负不允许丢掉 U_X−PV 的有符号交叉项。
+
+### 固定有限回归的体积极限已证明，统一强逼近未证明
+
+固定 a、固定 M 后，X_a 和有限组平面多项式都是固定有限自旋集上的函数。以真正线性独立的函数为基，记混合矩向量 b_N、Gram 矩阵 G_N，则
+
+\[
+D_{N,a,M}=E_N[X_aX_a^-]-b_N^T G_N^{-1}b_N.
+\tag{MB2}
+\]
+
+临界自由有限矩收敛、固定有限自旋边缘的 finite energy 正支撑，使极限 Gram 正定并可取逆。因此每个固定 a、M 的 lim_{N→∞}D_{N,a,M} 存在；没有假设无限平面条件均值本身已收敛，也没有跨 a、M 的统一最小特征值。
+
+对正文所定的有限平面探针／多项式类，真正的待证条件仍为
+
+\[
+\boxed{\lim_{M\to\infty}\limsup_{a\downarrow0}\lim_{N\to\infty}
+\inf_{P\in\mathcal P_{a,M}}
+\frac{\|U_{X_a,N}-PV_N\|_0^2}{\|V_N\|_0^2}=0.}
+\tag{MB3}
+\]
+
+此处使用的固定 c、Δ 仍是拟用于原题的参数，尚未证明其标度极限存在。若用于反证一条假设 Gaussian 子列，全部量必须沿那一条子列，并另行建立 bulk／trace 的共同收敛。在非退化有限 Gaussian Gram 极限下可传递最优回归；逐 mesh 改变系数本身不提供一般的固定 decoder 或连续迹充分性。
+
+### 正源截断为何不能直接控制 MB3
+
+归一化的正平方展开 \(\|U_X\|_0^2\) 恰是原**单电流**两源 law 的源权混合，权重正比于 w_xw_yG_Γ(x,θy)。它没有另加真空。其两侧 crossing-parity 源集记 S、T。平面 patch 中 R(2R+1) 个不交小方格的准确 parity toggle 轨道给
+
+\[
+P(|S|<\varepsilon_\beta R(2R+1)/2)
+\le e^{-\varepsilon_\beta R(2R+1)/8},
+\qquad\varepsilon_\beta=\frac{(\tanh\beta)^4}{1+(\tanh\beta)^4}.
+\tag{MB4}
+\]
+
+常数不依赖可行源集、其源数和 patch 外部图。于是直接保留 |S|≤K 的正多项式 U_X^{≤K}，在 K 小于上述面积阈值时满足
+
+\[
+\frac{\|U_X^{\le K}\|_0^2}{\|U_X\|_0^2}\le e^{-c_\beta R^2},
+\qquad
+\frac{\|U_X-U_X^{\le K}\|_0^2}{\|U_X\|_0^2}\ge1-2e^{-c_\beta R^2}.
+\tag{MB5}
+\]
+
+V 的展开也满足同样结论。这个正截断不是对全部低次多项式的正交投影；低次 P 的 PV 仍有完整高阶真空系数。因此 MB5 不给 MB3 的下界。其分母与真实条件误差的转换因子为 E_Γ[XX⁻]，也不能无条件当成统一宏观正数。
+
+总切向动量的平滑另有准确限制：三次局部边界项只产生 \(\widehat h(-(k_1+k_2+k_3))\) 乘一个模为一的平移相位；k₁=K、k₂=−K、k₃=0 的高相对动量仍会通过。固定局部奇算符投影不自动提供增长支撑、增长次数、系数插入范数及逆 Gram 范数的一致控制。[gluing 独立复核](../work/review-markov-boundary-gluing.md)逐式覆盖上述身份、体积极限、正截断和准确适用边界。
+
+### 实际总源组件的平方根平面接触
+
+主稿先用实际 χ_R≥cR^{4/3}，在轴向 q∈(5/3,2) 的记录尺度证明接触数至少 cχ_R/R 的固定正概率结论；[独立接触复核](../work/review-markov-boundary-contacts.md)另核一／二 hit、源分母、对角项与闭分量体积极限。
+
+[平方根补充稿](../work/square-root-plane-contacts.md)用本 unit 已证 \(\mathcal B_R\ge c_H\log(2+R)\) 改善阈值。MMS 与准确 shell count 给
+
+\[
+\mathcal B_R\le26\sum_{r\le R}\frac{F(r)^2}{r+1},
+\qquad F(r)=(r+1)^{3/2}G(re_1),
+\qquad\limsup_r F(r)\ge\sqrt{c_H/26}.
+\tag{MB6}
+\]
+
+分别处理 F 有界和无界，得到一条确定性 n_j 与固定有限 C_rec，使全部 r≤n_j 的 F(r)≤C_recF(n_j)，同时 F(n_j)≥η>0。令 R_j=⌊n_j/16⌋，二维 shell sum、一／二 hit 和 Paley–Zygmund 给
+
+\[
+\boxed{P^{xy,\varnothing}\!\left(
+|C_x\cap\Pi_{R_j}|\ge c_1\sqrt{R_j}\right)\ge c_2>0,}
+\tag{MB7}
+\]
+
+一致于 x∈3R_je₁+Λ_{R_j}、y∈−3R_je₁+Λ_{R_j}；Π_R={0}×[−R,R]²。任意确定性端点概率混合保持同一常数，包含权重正比于 w_x⁺w_y⁻G(x−y) 的非负源包。
+
+这里 C_x 是原有源电流加独立真空电流的**总**源组件，区别于 MB4 的单电流实验。接触顶点没有被识别为条件电流源。MB7 只在可能稀疏的 R_j 上给固定正概率，既非全尺度也非高概率或远大于 √R。它只限制保留全部接触的少点记录，不排除 first-entry 选择或积分掉大量接触。[平方根独立复核](../work/review-square-root-plane-contacts.md)重建了所需 Hardy bubble 输入和全部端点、混合与有限体积量词。
+
+上述结果尚未估计 U_X−PV 的关键有符号相消，也没有得到连续迹 Markov 性、Gaussian 排除或原始共形极限。
 
 ## 最新解析接口：同 law 子列的原格点核与四点比值
 
