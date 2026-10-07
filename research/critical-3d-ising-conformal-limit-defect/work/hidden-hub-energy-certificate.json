@@ -1,0 +1,103 @@
+{
+  "claim": "abs(Cov_signed(01,23)) <= 2*G_abs(0,2)^2",
+  "scope": "One hidden hub; all four spokes h>=0; probes 01,23 both alpha; all four cross bonds J; arbitrary finite alpha,J.",
+  "variables": {
+    "c": "cosh(2h) >= 1",
+    "y": "exp(4*abs(J)) >= 1",
+    "z": "exp(2*abs(alpha)) >= 1",
+    "d": "2*c^2-1"
+  },
+  "substitution": "c=1+C, y=1+Y, z=1+Z, with C,Y,Z>=0",
+  "positive_polynomial": "P=d*y^2+1; Q=d*y^2-1; M=z^2*P+4*c*y*z+2*y",
+  "signed_polynomial": "P_+=P; P_-=y^2+d; N_+=(y-1)*(d*y-1); N_-=(y-1)*(y-d)",
+  "signed_denominator": "M_s=z^2*P_s+4*c*y*z+2*y for alpha>=0; M_s=P_s+4*c*y*z+2*y*z^2 for alpha<=0",
+  "certificate_polynomial": "F=z^2*Q^2*M_s^2-4*numerator_sign*y*N_s*M^2",
+  "hash_encoding": "SHA256 of ASCII compact JSON [[list(exponent),coefficient],...], lexicographically sorted, zero coefficients omitted",
+  "certificate": [
+    {
+      "cross_sign": 1,
+      "probe_sign": 1,
+      "numerator_sign": 1,
+      "nonzero_coefficient_count": 543,
+      "negative_coefficient_count": 0,
+      "minimum_nonzero_coefficient": 1,
+      "degree": [
+        8,
+        8,
+        6
+      ],
+      "canonical_sha256": "78f2cd60017aea708d56bb46ace7986faeb128068035cf516f501478659d9ca2"
+    },
+    {
+      "cross_sign": 1,
+      "probe_sign": -1,
+      "numerator_sign": 1,
+      "nonzero_coefficient_count": 409,
+      "negative_coefficient_count": 0,
+      "minimum_nonzero_coefficient": 1,
+      "degree": [
+        8,
+        8,
+        6
+      ],
+      "canonical_sha256": "4620bd7f2fba0dca6c3d9cd785c27862f8ac5b302697e1628b458b4a22aae313"
+    },
+    {
+      "cross_sign": -1,
+      "probe_sign": 1,
+      "numerator_sign": 1,
+      "nonzero_coefficient_count": 472,
+      "negative_coefficient_count": 0,
+      "minimum_nonzero_coefficient": 1,
+      "degree": [
+        8,
+        8,
+        6
+      ],
+      "canonical_sha256": "cae67b8c40a05dcc9ff8098de856f3607714956a99cf8ddb713a371c73577d58"
+    },
+    {
+      "cross_sign": -1,
+      "probe_sign": 1,
+      "numerator_sign": -1,
+      "nonzero_coefficient_count": 473,
+      "negative_coefficient_count": 0,
+      "minimum_nonzero_coefficient": 1,
+      "degree": [
+        8,
+        8,
+        6
+      ],
+      "canonical_sha256": "7e861075dc628f1d3413296497df93feab960fff6aa711ab39ecc7ca21b35874"
+    },
+    {
+      "cross_sign": -1,
+      "probe_sign": -1,
+      "numerator_sign": 1,
+      "nonzero_coefficient_count": 377,
+      "negative_coefficient_count": 0,
+      "minimum_nonzero_coefficient": 1,
+      "degree": [
+        8,
+        8,
+        6
+      ],
+      "canonical_sha256": "f49ae2177236b2819209ece7e5add9c2dd54f0440811e763b3567b2a6154e877"
+    },
+    {
+      "cross_sign": -1,
+      "probe_sign": -1,
+      "numerator_sign": -1,
+      "nonzero_coefficient_count": 383,
+      "negative_coefficient_count": 0,
+      "minimum_nonzero_coefficient": 1,
+      "degree": [
+        8,
+        8,
+        6
+      ],
+      "canonical_sha256": "f1a262b5b5bd94b8e482d1e1d2b94cdbe8385f060a21b499dfec5c02bc1d71f9"
+    }
+  ],
+  "all_coefficients_nonnegative": true
+}

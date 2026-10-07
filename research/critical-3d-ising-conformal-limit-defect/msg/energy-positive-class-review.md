@@ -112,6 +112,8 @@ Distinct path interiors are independent conditional on all core spins, so consta
 
 The forest duplex reduction and its path response were independently reviewed by `finite_audit/contact_skeptic`. They have \(K_e=\tfrac12\log\cosh(2J_e)\), \(\tanh K_e=\tanh^2J_e\), and binary influence at most \(\tanh K_e\). Equal and disconnected endpoint cases are included. The known square-chain obstruction prevents extending that halfgraph-square bound to cyclic halfgraphs merely by articulation factorization.
 
+The subsequent [hidden-terminal interface](hidden-terminal-interface.md), with its [independent review](hidden-terminal-interface-review.md), adds a sufficient criterion for balanced hidden components attached to at most three probe terminals. It also retains the induced four-spin term in an exact cavity energy-odds reduction. Direct domination of these odds by the absolute reference is false, even at weak cubic couplings; the full-reference product inequality remains open.
+
 ## Frontier
 
 These arguments do not prove (1) on an arbitrary larger graph, do not prove it after adding arbitrary edges between subdivision interiors, and do not establish a graph-uniform critical three-dimensional energy estimate. Marginalizing a larger graph onto four observed vertices may generate a four-spin interaction, outside the K4 pair-interaction theorem. Likewise, the forest overlap identity ceases to be a pair-interaction law once the halfgraph has cycles. The finite positive classes strengthen the evidence and isolate valid mechanisms; the general frontier is unchanged.
