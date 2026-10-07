@@ -59,7 +59,7 @@ Since \(A(0)\le1\),
 \tag{4}
 \]
 
-The energy's own positive longitudinal spectral measure consequently has inverse-gap moments of every order below two. This resolves the finiteness of the original energy source's endpoint susceptibility using additional folding structure. The earlier softened-seam integral alone did not prove it. Finiteness of (4) by itself does not justify twice differentiating the infinite-line pressure at the endpoint; that would require the corresponding parameter-limit control.
+The energy's own positive longitudinal spectral measure consequently has inverse-gap moments of every order below two. This resolves the finiteness of the original energy source's endpoint susceptibility using additional folding structure. The earlier softened-seam integral alone did not prove it. Finiteness of (4) by itself does not justify twice differentiating the infinite-line pressure at the endpoint. The subsequent [pressure regularity theorem](softened-pressure-regularity.md) supplies the required uniform parameter-limit control through the general signed energy bound, and proves continuous one-sided endpoint curvature.
 
 There is also a useful reverse comparison. The exact square-group decomposition in [segment-vector-bridge.md, (13)–(14)](segment-vector-bridge.md) gives \(\rho_V\le v^2\rho_A\), where \(\rho_A\) is the centered energy measure. Combining its moment inequality with (2) yields
 
@@ -176,6 +176,8 @@ The slice density is \(\mathbb E[e^{\theta\mathcal B_N}\mid\mathscr P]/\mathbb E
 The subsequent [finite-amplitude theorem](finite-segment-amplitude.md) gives an explicit remainder through the scale \(|\theta|\le cN^{-1/2}\), using convex-order moment bounds for the energy score. It controls both physical-slice entropy directions and affinity in that window. It does not extend the estimate to a unit-strength shift of an arbitrarily long segment.
 
 The later [conditional reflection-positive argument](segment-slice-decoupling.md) proves that the entire physical-plane law converges back in total variation and both entropy directions at fixed normalized amplitude. Keeping the Gaussian comparison's finite matrix norm then gives [uniform decoupling](segment-moderate-amplitude.md) through an explicit interval of order \(\sqrt{\log N/N}\). Neither argument requires the infinite-slice Markov property or a tilted-state energy covariance bound.
+
+The newer [tilted-plane theorem](tilted-plane-response.md) applies the general energy bound in the actual tilted state. It proves a logarithmic Fisher bound at every amplitude in \([0,1]\), together with \(-\log\mathcal A(P_s,P_t)\le C(t-s)^2\log(2N)\) for every pair of such amplitudes. In particular a literal unit-strength shift through the observed plane has a polynomial affinity lower bound. This controls finite-source Rényi divergence of order one half; it does not establish a positive infinite-line overlap or a logarithmic bound on either relative entropy.
 
 ## What complete allocation retains
 
@@ -369,7 +371,7 @@ Therefore data processing bounds full observed spin entropy by the entropy of th
 
 The annealed probability that two sites lie in one color-FK cluster is \(S(a,b)+T(a,b)=L_h(a,b)\), the normalized original intralayer spin correlation. For the critical fold it is bounded by \(G_c\). This fact does not yet bound the change of the trace partition between coupled allocation domains. In particular, a two-contact event need not consist of independent arms, and comparison through hybrid color domains must retain its normalization. The present work obtains no such entropy estimate.
 
-The controlled result of this note is the actual energy susceptibility (4), the logarithmic full physical-slice Fisher response (7), and the conditional-color bounds (14)–(21). The subsequent decoupling theorems cover the shrinking amplitude interval specified above. Unit-strength physical overlap and the vector's second inverse-gap endpoint still require further information. No continuum Ward generator or non-Gaussian bulk conclusion is inferred.
+The controlled result of this note is the actual energy susceptibility (4), the logarithmic full physical-slice Fisher response (7), and the conditional-color bounds (14)–(21). The subsequent decoupling and tilted-plane theorems add shrinking-amplitude convergence and polynomial unit-strength finite-segment affinity. A positive entire-line physical overlap and the vector's second inverse-gap endpoint still require further information. No continuum Ward generator or non-Gaussian bulk conclusion is inferred.
 
 ## Review
 

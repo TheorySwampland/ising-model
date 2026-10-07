@@ -383,7 +383,7 @@ Equivalently, by the nonnegative geometric series and Tonelli,
 \tag{26}
 \]
 
-The susceptibility is therefore finite for almost every interpolating coupling. Equations (25)–(26) alone do not establish finiteness at \(t=0\) or \(t=1\). The later [physical-slice theorem](physical-slice-response.md) proves it at both endpoints using allocation positivity and the spatial-folding vector bound, and compares their nonnegative longitudinal moments. This additional argument does not justify endpoint pressure differentiation or a bound uniform in the interpolation parameter.
+The susceptibility is therefore finite for almost every interpolating coupling. Equations (25)–(26) alone do not establish finiteness at \(t=0\) or \(t=1\). The later [physical-slice theorem](physical-slice-response.md) proves it at both endpoints using allocation positivity and the spatial-folding vector bound. The subsequent [pressure regularity theorem](softened-pressure-regularity.md), using the general signed energy comparison along the entire path, now proves uniform susceptibility, \(p\in C^2([0,1])\), and equality in the integrated susceptibility bound. Its derivatives at the two endpoints are one-sided; fidelity still requires a different inverse-gap estimate.
 
 Here is the full finite-width derivation and limit. Write
 
@@ -425,7 +425,7 @@ Put \(a_{\beta,W}=(\cosh(2\beta)-q_W)/\sinh(2\beta)\). Symmetry gives \(p_W'(1)=
 \tag{28}
 \]
 
-For every fixed \(t,n\), the canonical-state theorem and the strip exhaustion argument give \(C_{t,W_r}(n)\to C_t(n)\). These bounded pointwise limits are measurable in \(t\). For each finite partial sum in (28), dominated convergence in \(t\) passes to the width limit. The summands are nonnegative, so the integral of that partial sum is at most \(a_\beta/\beta\). Monotone convergence in the number of terms proves (25). This argument deliberately concludes an inequality: susceptibility mass could concentrate in the interpolation parameter or escape to longer longitudinal scales in the width limit.
+For every fixed \(t,n\), the canonical-state theorem and the strip exhaustion argument give \(C_{t,W_r}(n)\to C_t(n)\). These bounded pointwise limits are measurable in \(t\). For each finite partial sum in (28), dominated convergence in \(t\) passes to the width limit. The summands are nonnegative, so the integral of that partial sum is at most \(a_\beta/\beta\). Monotone convergence in the number of terms proves (25). This argument alone concludes an inequality: susceptibility mass could concentrate in the interpolation parameter or escape to longer longitudinal scales. The later pressure regularity theorem excludes both losses by a uniform summable covariance bound and joint parameter-and-width convergence.
 
 There is a well-defined full-lattice line pressure along this path,
 
