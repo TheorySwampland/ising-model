@@ -114,3 +114,11 @@ The [source-window theorem](../work/collective-response-transfer.md) proves an u
 The [allocation block theorem](../work/allocation-collective-lower.md) gives a separate growing-block gain while retaining the even conditional correction. Its correlation budgets allow order \(a^{-1}\) pivots and yield a polynomial full-certificate lower bound for a repeated smooth profile. This does not imply a lower bound for the smaller two-neighbor connector certificate or improve the best source-star order. The next quantitative requirement is a nonvanishing critical-normalized lower bound, not merely finite or polynomial positivity.
 
 The planar prism theorem is committed at `de05268`. The full original bulk target remains active and unresolved.
+
+## Disorder composition and general geometry
+
+The [composition theorem](../work/disorder-composition.md) applies classical positive multispin correlation inequalities to exact high-temperature cycle coordinates. It proves \(R_{\eta\theta}\ge R_\eta R_\theta\), subadditivity of \(F=-\log R\), reverse triangle bounds, and monotonicity in the unsigned coupling magnitudes. Consequently the cost of any finite change in any canonical \(|\kappa|\le\beta_c\) background is bounded in absolute value by the homogeneous critical cost of the changed flux. No inverse normalization of the original background appears.
+
+The [nonplanar construction](../work/nonplanar-loop-bound.md) decomposes each Euler loop dyadically into coordinate-plane rectangles. Three coordinate-block swaps suffice at each node, and total perimeter at each level is at most four times the original length. Composition plus the planar prism estimate gives \(F(\mathcal L)=O(\ell\log^2\ell)\) for every finite closed lattice twist, including intersections and disconnected components. The geometry and finite-box gauge passage received independent reviews.
+
+These results make finite geometric changes quantitatively comparable without restricting the background to a plane or straight line. They do not imply signed-background GKS, identify physical-state fidelity with a partition ratio, or determine the continuum line counterterm. Removing logarithms or controlling a renormalized shape limit remains separate work.

@@ -78,6 +78,36 @@ The [signed FK comparison](../work/fk-domination.md), an established method rede
 
 The second inequality concerns normalized free-boundary spin moments. It has no inverse defect-ratio loss, even when the bare insertion is exponentially small. It is not a comparison of connected energy correlations.
 
+The [disorder-composition theorem](../work/disorder-composition.md) supplies a second normalization-preserving comparison. On every finite free graph, write \(R_\eta=Z_\eta/Z_+\) and \(F_\eta=-\log R_\eta\). Then
+
+\[
+R_{\eta\theta}\ge R_\eta R_\theta,
+\qquad F_{\eta\theta}\le F_\eta+F_\theta,
+\qquad |F_\eta-F_\theta|\le F_{\eta\theta}.
+\]
+
+The high-temperature cycle coordinates represent \(R_\eta\) as a spin monomial in a positive multispin model, to which the classical Kelly–Sherman inequality applies. The proof retains the exact normalization and covers zero couplings by continuity. It does not assert GKS for a signed spin background.
+
+For every deterministic critical signed coupling field \(|\kappa_e|\le\beta_c\), any finite flip mask \(D\) consequently satisfies
+
+\[
+\boxed{\left|\log\mu_\kappa
+\left(e^{-2\sum_{e\in D}\kappa_e\sigma_e}\right)\right|
+\le F_{\rm hom}(\mathcal L(D)).}
+\]
+
+Here \(\mathcal L(D)\) is the flux boundary of the finite change, and the right side is its cost in the homogeneous unfrustrated critical model. It is independent of the original, possibly infinite background. A pure gauge change has ratio one; this does not make the two spin laws identical or give an affinity bound.
+
+Composition also extends the geometric estimate beyond planarity. The [dyadic rectangular filling](../work/nonplanar-loop-bound.md) of any finite closed dual \(\mathbb Z_2\) chain of total length \(\ell>0\) proves, with \(m=\lceil\log_2\ell\rceil\),
+
+\[
+\boxed{F(\mathcal L)\le4\beta_cK_{\rm IR}\ell
+\left[3m+\frac{\log2}{2}m(m+1)\right]
+=O(\ell\log^2(2+\ell)).}
+\]
+
+The estimate permits intersections and disconnected components, without a separation cost between components. At each dyadic level, three coordinate-block commutations produce rectangles of total perimeter at most four times the original walk length. Gauge equivalence and finite-graph composition are passed through a common containing box before the planar bounds are used. This upper bound and the existing linear lower bound apply to every finite closed lattice twist. The same bound controls finite deformation free-energy increments in arbitrary critical signed backgrounds. It does not identify a renormalization counterterm or a continuum loop law.
+
 ### Critical thermodynamic limit
 
 The [thermodynamic note](../work/thermodynamic-limit.md) combines Newman's signed FK comparison with the Aizenman–Duminil-Copin–Sidoravicius critical magnetization theorem. It establishes a unique Gibbs state for every deterministic dimensionless coupling field \(|\kappa_e|\le\beta_c\), including an infinite sheet. This is a corollary of known results with the normalization and transfer steps made explicit.
@@ -279,6 +309,8 @@ The finite deformation formula in the bridge note does recover a true lattice \(
 | Gauge, deformation, sharp finite range bound, subtraction | Full derivation plus independent algebra review recorded in [lattice response report](../msg/lattice-response.md) |
 | Cycle bound, four-color packing, critical closed-loop counterexample | Independent cycle/geometry review and exact certificate, recorded in [graphical report](../msg/graphical-estimate.md) |
 | FK domination | [Independent proof audit](../msg/finite-audit.md), including the corrected free-limit scope |
+| Disorder composition and background-independent cost comparison | Exact cycle-coordinate, multispin positivity, zero-coupling, and infinite-limit audit in [composition report](../msg/disorder-composition.md) |
+| General nonplanar loop upper bound | Independent rectangular-chain and gauge/limit reviews in [nonplanar report](../msg/nonplanar-loop-bound.md) |
 | Thermodynamic uniqueness and uniform clustering | Primary-source interface and stopped-exploration [review](../msg/thermodynamic-boundary-review.md) |
 | Gaussian and dimer obstruction | Independent exact-algebra review recorded in [bridge report](../msg/bulk-bridge.md) |
 | Straight-line spectrum | Independent written-proof review recorded in [spectral report](../msg/line-spectral.md) |
@@ -314,7 +346,7 @@ The leading concrete question is now the gap between the proved \(C(n)=O(n^{-2})
 
 The growing partition-ratio loss has been bypassed for the actual straight vector and planar normal channel by spatial folding. Its allocation law retains the correct normalization and positive association. A more general [signed-replica comparison](../work/signed-replica-response.md) remains open, but is no longer a prerequisite for the straight-line bound. The next model-specific route is finer control of the folded mixed-color correlations and their allocation covariance, or a genuine shape Ward comparison that retains the finite-step and contact terms. The Gaussian contact theorem also makes clear that the leading local noise must not be confused with the desired separated displacement information.
 
-The planar free energy is now controlled between a perimeter lower bound and a perimeter-times-logarithm upper bound. Its prism estimate and the translated allocation transport both encounter a one-dimensional restriction of the bulk propagator. Proving summability of that restriction, or improving the geometric comparison without it, is a concrete common frontier; its finiteness is not inferred from the current infrared bound.
+The planar free energy is now controlled between a perimeter lower bound and a perimeter-times-logarithm upper bound; arbitrary closed loops have an upper bound of order length times its squared logarithm. Exact composition makes these bounds usable for finite changes in arbitrary critical signed backgrounds. The planar prism estimate and translated allocation transport both encounter a one-dimensional restriction of the bulk propagator. Proving summability of that restriction, or improving the geometric comparison without it, is a concrete common frontier; its finiteness is not inferred from the current infrared bound. The necessity of the extra logarithm in the nonplanar construction is also not established.
 
 The four-smooth-leg bridges now supply actual normalized comparisons and polynomial collective lower bounds. What remains missing is a lower bound that stays positive at the critical normalization; the available explicit lower bounds vanish. The original moment convergence, full law, and conformal requirements remain additional obligations. The local classification now rules out every fixed finite-range ordinary random-field interpretation of the displacement probe, so future shape matching must specify the permitted renormalized object rather than silently using that interpretation. The energy/vector comparison and the logarithmic physical-slice Fisher bound provide a concrete endpoint route while retaining the finite-amplitude and orientation gaps.
 

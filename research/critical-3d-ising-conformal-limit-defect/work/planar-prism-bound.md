@@ -257,6 +257,8 @@ F(S)\le2\beta P\sum_{r\ge0}G_c(2r+1,1,0).
 
 Here \(S\) is kept finite during that limit, and the cap term vanishes by the infrared bound. Condition (16) is unnecessary for the unconditional result (1). The present argument determines neither a perimeter counterterm nor a continuum limit after subtracting it, and it makes no claim about nonplanar loops or the bulk non-Gaussian conformal limit.
 
+The later [disorder-composition theorem](disorder-composition.md) transfers this homogeneous bound to finite planar-flux changes in arbitrary critical signed backgrounds. Combined with a [dyadic rectangular filling](nonplanar-loop-bound.md), it also gives \(O(\ell\log^2\ell)\) for every finite closed, possibly nonplanar loop. Those extensions use additional exact composition and chain arguments; they do not follow from a single prism alone.
+
 ## Review
 
 The prism construction and comparison (4) were developed in a delegated FK investigation. Two independent reviewers checked the allocation monotonicity, layer symmetry, gauge at the cut endpoint, factor two, mirror distances, cap count, optimization, and finite-volume limit. The research lead independently reproduced the same argument; another delegated check of the normalized comparison also passed. The review record is in [the accompanying message](../msg/planar-prism-bound.md). The ingredients are the finite allocation FKG theorem already proved in this unit, ferromagnetic GKS monotonicity, and the established critical infrared bound; no new external correlation estimate is assumed.
