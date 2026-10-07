@@ -2,7 +2,35 @@
 
 第一阶段固定接续记录：[九个已发布批次与原始开放前沿](continuation-2026-10-07.md)；[逐批实际父提交、完整树核验和文件哈希](continuation-publication-2026-10-07.json)。[272d7a69 来源核查](../input/concurrent-refresh-272d7a69.md)和 [52d694c8 新批次核查](../input/concurrent-refresh-52d694c8.md)保留各自固定时间的来源及缺口。后续最新结果置于本页前端；以下历史状态与较旧待办以明确的后继证明为准。
 
-更新：2026-10-07，完整随机掩码微观线性投影及 WN 基准升级。**原始联合问题尚未解决。** 完整题面见 [input/problem.md](../input/problem.md)。本次从实际远端 main 接续，完成[七个 unit 的只读核查](../input/resume-2026-10-07.md)，并按 Owner 的继续指示推进。既有完整线性平面投影、非线性余项和观测尾界保持原来的两点条件；接触概率因子保持实际 Γ 规范的范围。其他 unit 保持只读，结论依假设、证明和固定来源判断。
+更新：2026-10-07，实际三通道 Gram 的必要残余窗口；完整稀疏微观线性识别已在前批完成。**原始联合问题尚未解决。** 完整题面见 [input/problem.md](../input/problem.md)。本次从实际远端 main 接续，完成[七个 unit 的只读核查](../input/resume-2026-10-07.md)，并按 Owner 的继续指示推进。既有完整线性平面投影、非线性余项和观测尾界保持原来的两点条件；接触概率因子保持实际 Γ 规范的范围。其他 unit 保持只读，结论依假设、证明和固定来源判断。
+
+## 当前实际源约束：Schur 残余、物理成本与各向异性
+
+[GR 正文](../work/actual-bond-gram-residual.md)及[完整非作者复核](../work/review-actual-bond-gram-residual.md)使用实际临界 free state，不加入幂律场律、OPE、张量转动或辅助 Gaussian 模型。三个中心化偶向量 q、s、b₀ 在同一个完整 cylinder native OS 空间中，其正联合谱矩阵写成
+
+\[
+dM/d\tau=
+\begin{pmatrix}d&c^*\\c&D\end{pmatrix},\qquad
+d\mu_*=(d-c^*D^\dagger c)\,d\tau,\qquad
+0\le\mu_*\le\mu_q.
+\]
+
+D 可以奇异；正性给 c∈Ran D，完成平方提供真正的实际 Gram 下界。对任意有限正半空间物理键源，先合并相同边，B=Σ|c_e|。其 normal powers 全部非负；只在 |p_i|≤π/2 反解对称键平均因子，从而 |H_q|≤2B，没有在整环面除以有零点的因子。
+
+以 η=1−λα(p)、ρ²=(1−λ)²+w(p) 表示两个可比的 joint 频率，令 Φ_X(t)=∫_{0<h_X≤t}h_X⁻⁴dμ_*。GR17–18 证明实际误差至少是相应 Φ 在 t_B=min(t₀,[8(1+B)]^{−1/2}) 的四分之一。normal primitive 保留其 (1−λ)⁻⁴ integrand，结论更强，未被写成 joint 目标的等价命题。
+
+因此若误差≤C/R 且成本≤CR²/χ_R，必有
+
+\[
+\Phi_X(c\sqrt{\chi_R}/R)\le CR^{-2},\qquad
+\mu_*\{h_X\le c\sqrt{\chi_R}/R\}\le C\chi_R^2R^{-6}.
+\]
+
+在 SQ 选定尺度上，χ_R≥cR^{3/2}，故 r_j=dR_j^{−1/4} 处分别需要 r_j⁸、r_j¹² 上界。没有控制选定半径之间的比值，不能补成全频率上界。只用 q 的有限平移时，必要条件涉及整个 μ_q；一般键源的条件涉及允许任意谱回归后的 μ_*，后者可能为零，且抽象回归本身没有有限物理系数预算。
+
+切向交换使 q 和三个 primitive 为负扇区、s 与 b₀ 为正扇区。对称滤波不能改善误差；任何候选都可先取交换反对称部分而不增成本。真正有用的 companion 滤波必须各向异性。谱交叉项在 p₁=p₂ 上为零，但 μ_q 的切向边缘已有连续密度，该直线零质量；不能由此推出邻域质量幂次。GP 改善后的 mixed bound 仍等于两个 norm 上界的乘积，也没有相对 Schur 对齐信息。
+
+当前没有 μ_* 非零性、任何正质量下界或对一般 ES25/ES30 的否定。GR 给出了实际必要条件与一个确切无效源族；它不同于 GP 仅针对 Dirichlet 上界证书的障碍。原始 F、A>0、隐藏边界充分性及完整 SCT 均未关闭。
 
 ## 当前完成的接口：全部 mask-adaptive 微观线性预测
 

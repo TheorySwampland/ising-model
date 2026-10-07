@@ -4,6 +4,30 @@
 
 最后记录阶段另核查了 [52d694c8 的新 Gaussian 热核、边界与实际键源批次](input/concurrent-refresh-52d694c8.md)。一次幂热核证书和更强源谱界可继续使用；正缺口、SG4b、足够谱尾与非零响应仍未证明。完整读取范围和固定 blob 均已记录。
 
+## 最新实际键源约束：完整 Gram 的必要残余窗口
+
+[GR1–GR26](work/actual-bond-gram-residual.md)与[全文非作者审查](work/review-actual-bond-gram-residual.md)在同一个实际原生 OS 空间中，使用 q=K₁−K₂、中心化 s=K₁+K₂ 与法向中心化键 b₀ 的正 3×3 联合谱矩阵。对后两通道作允许奇异矩阵的 Schur 消除，得到 0≤μ_*≤μ_q。任意有限正半空间键源 b 的实际边系数质量 B(b)=Σ_e|c_e| 控制其低频 q 系数，故
+
+\[
+\|a_X-b\|_\theta^2\ge
+\frac14\int_{0<h_X\le t_B}h_X^{-4}\,d\mu_*,
+\qquad t_B=\min\{t_0,[8(1+B(b))]^{-1/2}\},
+\]
+
+其中 joint primitive 的 h_J=ρ，Poisson primitive 的 h_P=η，且 η 与 ρ 一致可比；更强的 normal primitive 有相应的 η 窗口下界。这个下界来自实际正 Gram，未倒转 HQ 的 Dirichlet 上界。
+
+若尚未证明的 ES 型证书成立，即误差≤C/R、物理边成本≤CR²/χ_R，则在更大的 ε_R=c√χ_R/R 窗口必有 Φ_X(ε_R)≤CR⁻²。SQ 所给 χ_{R_j}≥cR_j^{3/2} 进一步要求
+
+\[
+\Phi_X(r_j)\le Cr_j^8,\qquad
+\mu_*\{h_X\le r_j\}\le Cr_j^{12},
+\qquad r_j=dR_j^{-1/4}.
+\]
+
+这里只是选定窗口；没有所有小频率的结论。若只重组 q 的平移项，右侧测度可换成整个 μ_q。允许一般实际键源时，必须计入另外两通道可能的谱消除及其物理成本。切向坐标交换另给精确排除：所有 normal-only 或交换对称的 s、b₀ 滤波与三个各向异性目标严格正交，添加它们只增加平方误差。
+
+**GR 没有给 μ_* 的非零性或正下界，也没有证明或反驳一般有限源逼近。** 它把该路线所需的实际谱消除程度说清楚；完整六次谱界、正响应和 SCT 仍开放。
+
 ## 最新结果：完整随机掩码线性投影的极限
 
 [SM1–SM31](work/sparse-mask-complete-linear.md)与[全文非作者审查](work/review-sparse-mask-complete-linear.md)补上了 WN 明确保留的一个接口。在 (P)、同序列 (R)、1<p=2Δ<2 下，沿用固定强度 α 的真实稀疏 mask B。对每个实际 mask 单独求最佳线性预测，允许系数依赖整个 mask，记其 covariance 子矩阵为 G_{N,B}、目标与观察自旋的相关向量为 F_{a,N,B}，则

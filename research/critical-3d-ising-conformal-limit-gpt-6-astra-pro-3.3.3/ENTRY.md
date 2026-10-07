@@ -14,6 +14,8 @@
 
 ### 补充背景
 
+2026-10-07 新的实际键源结果是[三通道反射 Gram 残余 GR1–GR26](work/actual-bond-gram-residual.md)及[全文非作者复核](work/review-actual-bond-gram-residual.md)。对真实 q、中心化切向和 s、法向键 b₀ 的同一 native 联合谱，构造正 Schur 残余 μ_*。若有限物理键源以成本 CR²/χ_R 达到 R⁻¹ 逼近，其残余原函数在 ε_R=c√χ_R/R 窗口必须 ≤CR⁻²；SQ 选定窗口进一步要求八次／十二次幂上界。交换对称的 scalar-bond 滤波与目标严格正交，不能帮助逼近。这里没有证明 μ_* 非零，也没有否定一般各向异性键源方案；GP 的 Dirichlet 上方法障碍保持其单独范围。
+
 2026-10-07 最新推进是[完整稀疏微观线性预测 SM1–SM31](work/sparse-mask-complete-linear.md)及[全文非作者复核](work/review-sparse-mask-complete-linear.md)。在 (P)、同序列 (R)、1<p<2 下，每个随机 mask 分别优化、允许系数依赖其全部几何的真实线性能量，严格趋于连续 noisy-trace resolvent 值 Q_α。有限能量使所有观察子矩阵一致正定；独立 mask 的随机离散求和误差经原格点平面 ΣG²<∞ 消失。它补上 WN 原先保留的线性识别缺口，使三测试立方证书在条件 A>0 时严格超过完整微观线性基准；仍未识别全部非线性 posterior、消去隐藏能量或证明实际 A>0。
 
 最新同行来源已完成[固定 8f / 240 的完整范围核查](input/concurrent-refresh-8f1c8991-240b3606.md)，两份非作者审查与[来源清单](input/concurrent-refresh-8f-240-manifest.json)均归档。Unit 2 已证明真实 posterior 的全强度正比例控制，240 又给小总强度区间的非零 baseline 增益、原 marked-current 清理过程的平方变差预算和强度一致的整平面局部化。当前缺口是全强度饱和、记录到迹的充分性及原 Q_w 法则传递；不能再用旧记录概括成完全没有 S 控制。这次来源更新未改变本 unit 的原始联合目标或 peer 文件。
