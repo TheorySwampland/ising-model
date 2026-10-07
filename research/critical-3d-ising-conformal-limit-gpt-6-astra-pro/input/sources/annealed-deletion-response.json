@@ -1,0 +1,117 @@
+{
+  "assumption": [
+    "Finite free zero-field pair ferromagnet, finite nonnegative couplings.",
+    "One nonzero nonnegative source, ordered G-weighted marks, one sourced plus one vacuum current.",
+    "Punctured graph covariances use inherited couplings and zero on deleted observed coordinates.",
+    "Signed probes and partitions are deterministic before the hole is sampled.",
+    "Infinite critical application is through fixed-source, finite-observation free spin moment limits."
+  ],
+  "baseline": "e51eef63b1cb869c7d8d9c64b97d4762eaa749e9",
+  "inspected_own_input": [
+    {
+      "blob": "ac0804da424816db22c3ac549c8279f7d3c612ee",
+      "path": "work/source-resolved-contact-transport.md",
+      "reading_scope": "Full mounted copy; live pinned Sections 1-2 source/deletion convention. Its finite switching identity is reconstructed.",
+      "sha256": "c7aaf0e352b41cd5e1a5f385d60a1dea2338d92eda897a25b672c9f5eafb9c43"
+    },
+    {
+      "blob": "c67a18908942b09acbf998649300e5dba9dc4cd3",
+      "path": "work/schur-pinning-capacity.md",
+      "reading_scope": "Live pinned lines 1-115. Prior use of the DSS Hessian/Schur mechanism is acknowledged; the pinning theorem is not an input."
+    },
+    {
+      "blob": "3c884e31998fc3c058417c750cf06839396a956b",
+      "path": "work/exchangeable-transport-gap.md",
+      "reading_scope": "Mounted full manuscript, with Section 5 reread for the classical all-moment Curie-Weiss calibration. No transport lemma is needed for the new matrix theorem.",
+      "sha256": "55d2fdf0a62a18798f9d90f686927a8f1f0da03c6a8ad966c101442db4c036d7"
+    }
+  ],
+  "maintenance": "Five new own-unit files only. Ordinary Git DNS failure; no exposed create/update action at discovery. No write via unlisted endpoint, no permission change, no full-checkout consistency or central generated-view claim.",
+  "obligation": [
+    "O3"
+  ],
+  "primary_input": [
+    {
+      "authors": [
+        "Jian Ding",
+        "Jian Song",
+        "Rongfeng Sun"
+      ],
+      "id": "arXiv:2107.09243v3",
+      "location": "Corollary 1.3, equation (1.4), and its proof in Section 3",
+      "title": "A New Correlation Inequality for Ising models with external fields",
+      "url": "https://arxiv.org/html/2107.09243v3",
+      "used": "A fixed-pair scalar covariance has its maximum at zero over all signed field directions. The finite Hessian is rederived; no finite-field matrix order is assumed."
+    },
+    {
+      "authors": [
+        "Michael Aizenman",
+        "Hugo Duminil-Copin"
+      ],
+      "id": "arXiv:1912.07973v4",
+      "location": "Section 3 equation (3.11); Appendix A.1 Lemma A.1 and first equality in (A.7); Appendix A.2 equation (A.10)",
+      "url": "https://arxiv.org/html/1912.07973v4",
+      "used": "Finite source/current contact, exact free-complement disintegration and the one-visit identity. No four-dimensional scaling theorem."
+    }
+  ],
+  "remaining_gap": "No positive bounded-rank/macroscopic response capture for the prescribed critical smooth source, no critical defect lower limit, and no O1-O5 completion.",
+  "research_date": "2026-10-07",
+  "result": [
+    "L=G-E_Q G_(H minus K)=-kappa4(M,M,.,.)/(2V) is PSD and at most G in Loewner order, unlike a deterministic deletion difference.",
+    "Every rooted source-potential relative loss and corresponding one-leg physical meeting probability is at most sqrt(delta), uniformly in the root.",
+    "D L D, D_xx=sqrt(w_x/F_x), is PSD with trace one and delta squared <= purity <= delta.",
+    "A rank-r response capture t gives the lower certificate delta>=t squared/r. Source partitions give bounded exact scores monotone under refinement.",
+    "Uniform-source vertex-transitive graphs have Perron eigenvalue delta and Laplacian response energy chi prime/chi squared; finite heat/resolvent bounds follow.",
+    "Vanishing critical defect forces bounded-rank response capture to vanish; positive macroscopic capture itself remains unproved."
+  ],
+  "scope": "Actual source-weighted free-deletion covariance, its matrix order, uniform rooted response and spectral/partition score. No positive limiting critical defect.",
+  "unit": "Ising 3.3.1",
+  "verification": {
+    "coverage": {
+      "graphs": 9,
+      "matrix_identity_entries": 158,
+      "one_leg_response": 34,
+      "projection_scores": 36,
+      "resolvent_scalar_checks": 9,
+      "signed_probes": 350,
+      "source_pairs": 132
+    },
+    "file": {
+      "checks/check_annealed_deletion_response.py": {
+        "bytes": 14593,
+        "git_blob": "4864035740ed762259bbfa1c4e6f79ab0ce9bba3",
+        "sha256": "5bea7b1ec2607a68ae53b2df3c0e27d8e2602bbdbc8183c5264c36de9463ba32"
+      },
+      "output/annealed-deletion-response-checks.json": {
+        "bytes": 15313,
+        "git_blob": "11362fbfdce1f17269510909c918f4e381467115",
+        "sha256": "661413fe814903e0e7a4d02f5ed5997a2ef67cef759ac3656330f33ec67a3e5d"
+      },
+      "work/annealed-deletion-response-operator.md": {
+        "bytes": 20462,
+        "git_blob": "9ef95b8c88f94c1cdd8bdfc5c8b5962854441aa2",
+        "sha256": "4e919eff8a39b84c0bf98f10b7957fb60b2fee1b9ba05f2e3571efadd2989abd"
+      },
+      "work/review-annealed-deletion-response.md": {
+        "bytes": 7448,
+        "git_blob": "0995af0558482c91e82f101168a4055622a6f7cd",
+        "sha256": "a1c01a3cc73ec6506643e1c1d141644b2c6335b32ae970078e3338981c4d73da"
+      }
+    },
+    "immutable_oracle": {
+      "bytes": 19125,
+      "git_blob": "9ab3874619ff610ade05e265ad67327175dabafe",
+      "path": "checks/check_separator_contact_signature.py",
+      "sha256": "b5a6410041d5229b25a50eff1a87e9673f855a732871e58c455963b5e0362bcc"
+    },
+    "kind": "Complete written deduction, self-review and exact finite arithmetic. Not independent-agent, external-referee or proof-assistant certification.",
+    "negative_control": {
+      "fixed_deleted_covariance_quadratic": "-9/25",
+      "signed_source_quadratic": "-4/5",
+      "wrong_singleton_hole_quadratic": "-1/5"
+    },
+    "no_critical_simulation": true,
+    "replay": "Retained source-resolved check matches its archived report; final new report replay is byte-identical. Isolation replay recorded in the export manifest.",
+    "source_pair_count_convention": "Source-pair iterations include zero-correlation contributions; not a count of feasible distinct channels."
+  }
+}

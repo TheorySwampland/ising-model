@@ -1,0 +1,85 @@
+{
+  "unit": "Ising 3.3.1",
+  "date": "2026-10-07",
+  "baseline": "9a6f54e80dde7256554c160575daefc5797b2065",
+  "obligation": "O3",
+  "result_status": "Finite and fixed-finite-source admissibility audit; no improved deletion horizon or positive critical defect.",
+  "result": [
+    "At a scalar zero of multiplicity m every positive-Q remainder has multiplicity at least m-1, with the exact leading-derivative square sum rule.",
+    "A source-erasing current event yields a strict imaginary-field Laguerre bound, finite connected-source simplicity and explicit derivative/spacing bounds.",
+    "A fixed finite spanning tree transfers strictness through the true free-volume limit; its degenerating source-scale constant is not a non-Gaussian certificate.",
+    "The binomial calibration is rigid within the stated integer-support/parity class; the previously excluded reset violates the complete identity by one at a parent zero.",
+    "A connected positive-coupling Gaussian sequence separates finite simplicity from variance-normalized zero localization."
+  ],
+  "prior": [
+    {
+      "path": "work/replica-deletion-iteration.md",
+      "git_blob": "1f86ff555e55b3428ede262d2fde9a10c2028ce3",
+      "commit": "874d79e46dae54191e2227a9a500a8901da04b24",
+      "used": "Complete replica difference proof and entire identity; complete local bytes reread and remote blob reconfirmed."
+    },
+    {
+      "path": "work/magnetic-resolvent-defect-persistence.md",
+      "status": "prior local export, not published at current own-unit checkpoint",
+      "used": "Explicit source-reset construction and its already proved eighth-order failure; unchanged checker replayed."
+    }
+  ],
+  "primary": [
+    {
+      "authors": "Aizenman; Duminil-Copin",
+      "identifier": "arXiv:1912.07973v4",
+      "url": "https://arxiv.org/html/1912.07973v4",
+      "location": "Section 3 and Appendix A.1",
+      "used": "Finite current definition and component factorization; no four-dimensional limit."
+    },
+    {
+      "authors": "Newman; Wu",
+      "doi": "10.1007/s00220-019-03453-0",
+      "url": "https://link.springer.com/article/10.1007/s00220-019-03453-0",
+      "location": "Section 1 and Proposition 13",
+      "used": "Nonnegative weighted Ising Lee-Yang property and paired product; simplicity and the current deletion rule are derived separately."
+    }
+  ],
+  "verification": {
+    "kind": "Written proof, self-review, exact finite computation; not independent mathematical or formal certification.",
+    "file": {
+      "work/replica-zero-constraint.md": {
+        "bytes": 17107,
+        "sha256": "8b05cd8ec39d90e4debc954d2bee1a67238ac0c47b79daafa12fe46dfcbc2308",
+        "git_blob": "c515ac8a809bc431e9d6c2371107c9f261bacd0d"
+      },
+      "work/review-replica-zero-constraint.md": {
+        "bytes": 7001,
+        "sha256": "266ffd464fa74b977146cf6b4806ff4194db35bf2c32b43008fafde16988ae35",
+        "git_blob": "8d7bfef6cc000e0ce352123334d8bb99c6864252"
+      },
+      "checks/check_replica_zero_constraint.py": {
+        "bytes": 10075,
+        "sha256": "7eede97befea578af15578257ce2cea033cb3c333ba215a4d476d0d92fa9cf87",
+        "git_blob": "4a1a2f28eea34ecb1a946fbdeda66645e26b7ec8"
+      },
+      "output/replica-zero-constraint-checks.json": {
+        "bytes": 6607,
+        "sha256": "7bf344f63f82dfb10c8cc92b7ec3d96bb26f071aa088782fe37d20612334bab9",
+        "git_blob": "b7ab4f14016582253275ba526654c701ff65bae2"
+      }
+    },
+    "models": 9,
+    "totals": {
+      "Laurent_coefficients": 53,
+      "forced_zero_derivatives": 23,
+      "leading_coefficient_rules": 3,
+      "remainder_factor_checks": 59,
+      "signed_imaginary_fields": 27,
+      "square_free_connected_polynomials": 5
+    },
+    "negative_control": [
+      "Simple zeros need not be inherited.",
+      "Unconditioned current-edge independence is not used.",
+      "The source-reset process violates the full identity although two lower balances hold.",
+      "Finite simplicity does not imply a non-Gaussian limit."
+    ]
+  },
+  "maintenance": "Five new own-unit files only. No remote write; ordinary Git DNS failure. Full-checkout consistency and generated views unrun. Peer units and prior checkers unchanged.",
+  "remaining_gap": "No uniform bound for the first variance-normalized zero of the prescribed critical smooth source; no positive original deletion response/capacity estimate and no longer iteration horizon."
+}
