@@ -12,7 +12,7 @@ Current obligations, source qualifications, claim dependencies and route decisio
 |---|---|---|---|
 | O1 | A fixed pure power and one normalization constant, with 1/2 < Delta_sigma < 1 | open | Selected scales and chi_N normalization do not prove regular variation, remove slow factors, or establish the strict exponent. |
 | O2 | Full S′(R^3) convergence without subsequences and all Schwartz mixed moments | open | Tightness, nonzero normalized tangents and along-subsequence Schwartz moment convergence are rechecked; a unique full limit at the prescribed normalization remains unproved. |
-| O3 | Non-Gaussianity of the specified limiting field | open | The original positive fourth-defect amplitude is still unproved. The active original-fold criterion delta_R>=4b Gamma_R now permits all-scale diverging source separation with additive o(1) loss, and fixed macroscopic separation on a positive-density record set with loss O(delta_R epsilon^(gamma/3)). Neither statement proves positive Gamma, Gamma>=c delta or an arbitrarybranch intersection. A finite actual fold refutes only a paired direct-insertion reverse shortcut. The original-reference dense count-entropy challenger and its independent physical/nonlinear or reflected gap remain separate open estimates. |
+| O3 | Non-Gaussianity of the specified limiting field | open | The original positive fourth-defect amplitude is still unproved. The original-fold certificate has all-scale additive source separation and qualified record-scale macroscopic separation. A common-record resampling integral now gives a concrete sufficient collective estimate, with an explicit signed conditional loss and no fixed reveal-window theorem. The finite-line paired obstruction is repaired by crossing/nested pairings under one balanced first pivot, but no corresponding common-order critical-box comparison is proved. The distinct original-reference dense count-entropy challenger and its independent physical/nonlinear or reflected gap remain open. |
 | O4 | All required OS axioms, Euclidean invariance and clustering for the final field | open | Every susceptibility/fixed-smear normalized tangent now has a separate direct Euclidean-symmetry and all-plane reflection-positivity proof. The specified fixed-power full limiting field and the full target conjunction are still missing. |
 | O5 | Smooth separated n-point functions, normalized S2 and covariance under every permitted Moebius map | open | Separated analytic moment representatives are rechecked for normalized tangents. No special conformal covariance or full hierarchy for the prescribed fixed-power final field has been established. |
 
@@ -39,18 +39,33 @@ Current obligations, source qualifications, claim dependencies and route decisio
 * For original versus finite-patch twisted full-spin laws, KL is area order and affinity is exponentially small in area. These lower/separation bounds do not pass in the same direction to arbitrary marginals; no current-source count-law identification is established.
 * The new mesoscopic connector restriction is additive and holds on the full real tail. The macroscopic restriction is relative to delta_R on a specific positive-density record set; it is not a relative Gamma estimate or an arbitrarybranch selection theorem.
 * The paired direct-insertion obstruction uses an actual finite induced line at uniform positive coupling. It does not refute the same-profile sum over all source quadruples or the prescribed full critical cubic model.
+* The common-record completion density contains 1/pi_T(record); independent records or conditioning only on their agreement gives a different law. Retained connectors need not be allocation-monotone.
+* A positive random-prefix integral is sufficient but not proved equivalent to optimized Gamma. Its mass may concentrate near reveal-density endpoints; no fixed-width window is certified.
+* The finite-line all-pair compensation shares one first pivot for every summed balanced quartet. Summing source-dependent order maxima does not give a lower bound for one admissible original-box order.
 
 ## Current route
 
-**Active:** Ordinary-bulk spatial allocation: positive normalized collective conditional connectors with separated source points
+**Active:** Original ordinary-fold amplitude through collective conditional resampling and one source-compatible deterministic reveal order
 
-**Next:** Prove liminf_R Gamma_R^sep>0 under the unchanged original variance and common reveal past; MS17 makes this equivalent to the previous all-tail Gamma premise. The all-scale cutoff r_R=floor(sqrt(chi_R)/log(2+chi_R)) removes close sources at additive o(1) cost. On the explicit BC record set, FCB6 additionally removes a fixed macroscopic epsilon R at cost C delta_R epsilon^(gamma/3); gamma2 gives density at least5/12 and exponent2/3. This selected result does not cover an arbitrary prescribed branch. The next estimate must control collective original color-domain connections or actual compensation across source pairings and conditional transport. DI rules out a graph-uniform paired direct-insertion reverse shortcut; it does not refute the all-source or full-cubic route.
+**Next:** Target liminf_R Gamma_R^sep>0 under the unchanged original variance. CR12-CR15 give a sufficient positive common-record two-completion integral over a deterministic source-scale prefix, with the MS source restriction and no additional pivot factor. Bound its explicit CR19 combined seed-minus-conditional-loss term before the outer limsup, or obtain a common admissible order capturing enough of the complete source sum. AP7 identifies the reflected deficit, discarded insertion and conditional transport; AP17 proves a common first-pivot compensation only on a finite line. Neither a fixed reveal-density window, an optimized-to-average reverse estimate, nor a critical-box remainder bound is known. The FCB macroscopic version remains restricted to its named record set.
 
 **Challenger:** Original-plane high-branch-density count entropy at the unchanged growing horizon: H_dense=sum mu_dense(k) log_+(mu_dense(k)/q_k)=o(log(1/delta_R)) for each fixed L. Keep the original unconditioned q reference and outer-volume-before-R-before-L order. C/LB prove the reduction; FC shows that a graph-uniform product of projected mixed-source means cannot close the remaining comparison. Even the entropy premise gives only clearing/reflected linear recovery and still needs an independent appropriate physical/nonlinear or reflected gap.
 
 **Parked:** The global same-source A_w<=2delta_w and accepted-history h-r<=2J, J<=h/4 candidate remain open and retained, but are not an additional active route. Fixed-topology enumeration, relaxed all-tree decorations, direct soft-plane clock removal and the old BG relative trial error are not current targets. Twist near-perimeter free energy and translated allocation-slice entropy do not supply the original source-count change of law. All original O1/O2/O4/O5 and the actual positive amplitude retain their separate obligations.
 
 ## Current proof map
+
+### Common-record conditional resampling
+
+Exact same-record conditional completions, finite prefix-priority integration, and an original-variance sufficient connector criterion. The critical lower estimate remains unproved.
+
+[Proof](../work/ordinary-fold-conditional-resampling.md) | [Source record](../input/sources/ordinary-fold-conditional-resampling.json). published written derivation; complete separate non-author review and exact source scope are recorded; original collective positivity remains unproved
+
+### Same-source transport and all-pair line compensation
+
+Exact same-source ordinary-fold remainder identity under explicit OF degree/rung bounds, and a finite uniform-line all-pair compensation with one common first pivot.
+
+[Proof](../work/ordinary-fold-all-pair-transport.md) | [Source record](../input/sources/ordinary-fold-all-pair-transport.json). published written derivation; complete separate non-author review and exact source scope are recorded; no three-dimensional inverse or positive amplitude is claimed
 
 ### All-scale removal of near source quadruples
 

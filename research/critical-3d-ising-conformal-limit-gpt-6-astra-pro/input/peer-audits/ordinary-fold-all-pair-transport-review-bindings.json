@@ -1,0 +1,82 @@
+{
+  "schema": "ising-3.3.1-independent-review-binding-v1",
+  "unit": "Ising 3.3.1",
+  "reviewer": "survey_geometry",
+  "author_agent": "survey_stress",
+  "verdict": "PASS",
+  "author": {
+    "path": "peer-read/ordinary-fold-all-pair-transport-exploration.md",
+    "bytes": 14843,
+    "lines": 245,
+    "sha256": "7dedf7639a1f20061fc5ad7a5e7a90cea7e1c3e1a1a45c612f3f5c0d7ddc6e97",
+    "git_blob": "32e0f99af9b87c52a759c886064760192bfd9526",
+    "read_scope": "Full final manuscript, AP1-AP17 and all scope paragraphs",
+    "one_eof_lf": true
+  },
+  "review": {
+    "path": "peer-read/review-ordinary-fold-all-pair-transport.md",
+    "bytes": 11433,
+    "lines": 134,
+    "sha256": "479643f9767df815ba3a689527f93b81762e192fd9e0aca384737355c91d79b3",
+    "git_blob": "ef95898bb93f45e52bc55a9079e0891f62a19606",
+    "read_scope": "Complete independent non-author mathematical review",
+    "one_eof_lf": true
+  },
+  "inputs": [
+    {
+      "path": "peer-read/ordinary-fold-connector-defect-interface.md",
+      "bytes": 17588,
+      "lines": 375,
+      "sha256": "99db438802019b51641c47ff12f7f8b2d810cad8fe8c3b7a13aa1833758d76da",
+      "git_blob": "cf5f3169f76b13178e109013523be707ff3a531b",
+      "read_scope": "Full OF1-OF19 and scope reread; AP dependency is OF1-OF10",
+      "one_eof_lf": true
+    },
+    {
+      "path": "peer-read/ordinary-fold-direct-insertion-obstruction.md",
+      "bytes": 8822,
+      "lines": 187,
+      "sha256": "9768b9bdad3249b5efbf9005003ccead66284682a705e62a1686595fe7d95533",
+      "git_blob": "41f14ee0e004aabf02eb64871652433b1ee16f66",
+      "read_scope": "Full DI1-DI12 and scope reread; exact line law rederived; reviewer authored DI, not AP",
+      "one_eof_lf": true
+    },
+    {
+      "path": "ising-model/research/critical-3d-ising-conformal-limit-defect/work/smooth-bulk-allocation.md",
+      "bytes": 15461,
+      "lines": 323,
+      "sha256": "c2a902a6cc4d14651d777945bcb6af95baf6c838b79f14f1d20c6f6fb12a6371",
+      "git_blob": "48198d0e86364ef8c23ef8ec5c84163752fdbd06",
+      "read_scope": "Reopened equations (10)-(22); earlier full peer and allocation audit retained",
+      "one_eof_lf": true,
+      "commit": "047b2744f581ba861fe41424c559588792a20d72"
+    }
+  ],
+  "scope_correction": {
+    "superseded_author_sha256": "7f9a51c6b1226f0fe0e5204eef503b4c69280cac253d34c3ea2fda382c30fcb8",
+    "final_hypotheses": "deg_H(i)<=6, h_i>=0, h_i+beta deg_H(i)<=6beta for AP1-AP9",
+    "blocking_issue_remaining": false
+  },
+  "independent_reconstruction": [
+    "AP2 coefficient/sign from reflected cumulant expansion",
+    "AP3-AP7 common-past mixture, complete nonnegative insertion and transport decomposition",
+    "AP8-AP9 finite-energy constants and recovery coefficient",
+    "AP10-AP14 actual biased allocation Markov chain, six pair covariances and first-pivot connector",
+    "AP15-AP17 original line Ursell, 24=6x4 source multiplicity and one common balanced cut"
+  ],
+  "limitations": [
+    "No reverse comparison in critical cubic boxes",
+    "No uniform positive Gamma amplitude",
+    "No source-dependent adaptive reveal",
+    "No infinite allocation law or optimization/limit exchange",
+    "No new audit of every historical primary correlation theorem",
+    "No original O1-O5 closure"
+  ],
+  "validation": {
+    "numerical_tests": false,
+    "mathematical_derivation": true,
+    "byte_hash_checks": true,
+    "repo_edits": false,
+    "author_edits": false
+  }
+}
