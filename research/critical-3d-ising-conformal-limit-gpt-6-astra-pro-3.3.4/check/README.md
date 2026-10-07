@@ -1,0 +1,21 @@
+# 检查说明
+
+本目录保存与证明中具体代数风险对应的精确检查。所有脚本只使用 Python 标准库；使用仓库规定的 `uv run` 执行。
+
+在本单元目录运行：
+
+```bash
+uv run python check/even_fusion.py
+uv run python check/scale_transfer.py
+uv run python check/contact_normalization.py
+```
+
+| 脚本 | 验证对象 | 保存结果 |
+| --- | --- | --- |
+| even_fusion.py | 两个多项式恒等式；120 个有限图；48 个尖锐四环；15 个细分矩形；3 个随机流支撑实例；96 个非负场图与 3 个强场尖锐例 | even_fusion_result.json |
+| scale_transfer.py | 24,010 个源点比较、22,834 个有定义的归一化比较、24,010 个相关函数种子比较；链相遇和二阶矩；星图反例；另以不同枚举实现独立复核 48 个融合图与 3 个矩形 | scale-transfer-result.json |
+| contact_normalization.py | 4 个平移不变有限周期模型中 4,514 个四元组；端点原子、接触求和及重合点等号；四块见证系数 | contact_normalization_result.json |
+
+边耦合通过有理 `tanh K` 指定，自旋权重以 `1+tanh(K) sigma_x sigma_y` 表示。除展示用小数外，判定都用整数、多项式或有理数。Harnack 与插边定理各有独立于其随机流/重加权证明的自旋枚举检验；它们对所有图的结论仍由证明给出。
+
+`batch-1-manifest.json` 记录首个研究批次的文件 SHA-256 和校验范围。这是特定批次快照，后续文档可继续演进。所有临界极限、全序列或共形推论都必须另有无穷尺度证明；有限检查不作这种认证。

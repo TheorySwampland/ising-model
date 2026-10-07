@@ -1,0 +1,97 @@
+{
+  "status": "all checks passed",
+  "arithmetic": "exact rational; only table display uses floating point",
+  "symbolic": {
+    "covariance_identity": "exact",
+    "cross_wick_identity": "exact"
+  },
+  "random_graph": {
+    "graph_count": 120,
+    "vertex_range": [
+      4,
+      9
+    ],
+    "seed": 20261007,
+    "comparison": "exact rational",
+    "zero_wick_count": 4,
+    "minimum_normalized_slack": "2109045375360/3607438120348379"
+  },
+  "sharpness": {
+    "four_cycle_equality_count": 48,
+    "comparison": "exact rational"
+  },
+  "rectangle": {
+    "direct_perimeter_enumeration_count": 15,
+    "mesoscopic_table": [
+      {
+        "R": 10,
+        "r": 1,
+        "tau": "1/4",
+        "D_exact": "128/353",
+        "D_decimal": 0.3626062322946176,
+        "D_at_fixed_r_1": 0.3626062322946176
+      },
+      {
+        "R": 20,
+        "r": 2,
+        "tau": "1/4",
+        "D_exact": "2048/67073",
+        "D_decimal": 0.030533895904462302,
+        "D_at_fixed_r_1": 0.3626062322946176
+      },
+      {
+        "R": 40,
+        "r": 4,
+        "tau": "1/4",
+        "D_exact": "524288/4295360513",
+        "D_decimal": 0.00012205913762377599,
+        "D_at_fixed_r_1": 0.3626062322946176
+      },
+      {
+        "R": 80,
+        "r": 8,
+        "tau": "1/4",
+        "D_exact": "34359738368/18446744099479355393",
+        "D_decimal": 1.8626451466288718e-09,
+        "D_at_fixed_r_1": 0.3626062322946176
+      },
+      {
+        "R": 160,
+        "r": 16,
+        "tau": "1/4",
+        "D_exact": "147573952589676412928/340282366920938463574055071874025521153",
+        "D_decimal": 4.336808689942018e-19,
+        "D_at_fixed_r_1": 0.3626062322946176
+      }
+    ]
+  },
+  "parity_support": {
+    "source_parity_support_cases": [
+      {
+        "vertices": 4,
+        "edges": 4,
+        "current_connection_exact": "121/289",
+        "bernoulli_minorization_exact": "19/75"
+      },
+      {
+        "vertices": 4,
+        "edges": 6,
+        "current_connection_exact": "141557712/149690837",
+        "bernoulli_minorization_exact": "1898061496/3486784401"
+      },
+      {
+        "vertices": 5,
+        "edges": 4,
+        "current_connection_exact": "1",
+        "bernoulli_minorization_exact": "1093/8100"
+      }
+    ]
+  },
+  "field_response": {
+    "nonnegative_field_graph_count": 96,
+    "sharp_pinned_pair_count": 3,
+    "comparison": "exact rational",
+    "seed": 20261008
+  },
+  "limitation": "Finite checks support the included proofs; no inference about the full critical Z^3 scaling limit is made."
+}

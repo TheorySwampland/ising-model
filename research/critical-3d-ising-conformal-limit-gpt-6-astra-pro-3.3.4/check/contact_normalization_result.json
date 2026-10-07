@@ -1,0 +1,106 @@
+{
+  "arithmetic": "exact integer spin weights and Fraction moments",
+  "scope": "finite checks only; analytic proof is in work/contact-normalization.md",
+  "contact_case": [
+    {
+      "dimension": 1,
+      "period": 8,
+      "source_length": 3,
+      "tanh_coupling": "0",
+      "quadruple_count": 81,
+      "variance": "3",
+      "max_endpoint_atom": "1/3",
+      "total_defect": "1/3",
+      "one_pair_contact": [
+        "1/3",
+        "1/3"
+      ],
+      "any_pair_contact": [
+        "1/3",
+        "1/3"
+      ],
+      "independent_endpoint_probability": [
+        "1/3",
+        "7/9"
+      ],
+      "passed": true
+    },
+    {
+      "dimension": 1,
+      "period": 8,
+      "source_length": 3,
+      "tanh_coupling": "1/3",
+      "quadruple_count": 81,
+      "variance": "14961/3281",
+      "max_endpoint_atom": "5471/14961",
+      "total_defect": "46251467/74610507",
+      "one_pair_contact": [
+        "8329099/24870169",
+        "42578837/74610507"
+      ],
+      "any_pair_contact": [
+        "46251467/74610507",
+        "46251467/74610507"
+      ],
+      "independent_endpoint_probability": [
+        "8329099/24870169",
+        "178801471/223831521"
+      ],
+      "passed": true
+    },
+    {
+      "dimension": 2,
+      "period": 3,
+      "source_length": 2,
+      "tanh_coupling": "2/5",
+      "quadruple_count": 256,
+      "variance": "1123104244/85535881",
+      "max_endpoint_atom": "1/4",
+      "total_defect": "288021578715434281/315340785722702884",
+      "one_pair_contact": [
+        "1/4",
+        "288021578715434281/315340785722702884"
+      ],
+      "any_pair_contact": [
+        "264677920378394281/315340785722702884",
+        "288021578715434281/315340785722702884"
+      ],
+      "independent_endpoint_probability": [
+        "1/4",
+        "1"
+      ],
+      "passed": true
+    },
+    {
+      "dimension": 3,
+      "period": 2,
+      "source_length": 2,
+      "tanh_coupling": "1/4",
+      "quadruple_count": 4096,
+      "variance": "1292750/67337",
+      "max_endpoint_atom": "1/8",
+      "total_defect": "12147643609/26739241000",
+      "one_pair_contact": [
+        "1/8",
+        "12147643609/26739241000"
+      ],
+      "any_pair_contact": [
+        "1261869977753/3342405125000",
+        "12147643609/26739241000"
+      ],
+      "independent_endpoint_probability": [
+        "1/8",
+        "1"
+      ],
+      "passed": true
+    }
+  ],
+  "witness_case": {
+    "mixed_defect": "8/175",
+    "full_defect": "2784/49",
+    "eta": "1",
+    "rho": "2/35",
+    "passed": true
+  },
+  "passed": true
+}
