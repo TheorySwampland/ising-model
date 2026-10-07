@@ -155,6 +155,7 @@
 
 - 核对 Corollary 1.3 和 Remark 1.4。零外场相关提供可用的协方差上界；GHS 的非负外场射线不自动等同于任意有符号场射线上的逐参数单调性。
 - 该源用于核查一般有限图磁化界，未提供本题所需的有符号 Eg 反射范数估计。
+- 第七批重新直接读取 Theorem 1.1 与式 (1.3)：任意有限混号背景场上，施加 \(g+h\) 与 \(g-h\) 的磁化差不超过零背景的对应差，允许一个新查询点的 \(h_z=+\infty\)。已钉点先从比较图移去，诱导场进入 \(g\)。[boundary-response.md](../work/boundary-response.md) 用此证明实际揭示鞅的平方和及指数矩界，而不是仅由协方差上界除以可能很小的条件自旋方差。该论文严格高温的指数混合推论没有用于临界点。
 
 ## L19：最近邻临界二点下界、MMS 和三维 bubble 发散
 
@@ -283,3 +284,37 @@
 - 本批不从这篇刻画倒推出尚未证明的 Ising 调和条件均值、经典维数或 Markov 性。实际可接续输入是 [boundary-prediction.md](../work/boundary-prediction.md) 的固定非线性边界预测误差上界。
 
 第六批核验日期：2026-10-07。既有 L19 的临界上下界与 L20 的 MMS/RP 几何另经逐式复读，用于真实块源上界和正转移谱。新来源只在已检查的假设范围内使用，未改变完整原题。
+
+## L34：FK 与自旋的共同表示
+
+**Robert G. Edwards, Alan D. Sokal**, *Generalization of the Fortuin-Kasteleyn-Swendsen-Wang representation and Monte Carlo algorithm*, Physical Review D **38** (1988), 2009，1988-09-15。
+
+- [出版方摘要与元数据](https://journals.aps.org/prd/abstract/10.1103/PhysRevD.38.2009)；[DOI](https://doi.org/10.1103/PhysRevD.38.2009)。根节点与独立分支分别读到官方摘要，全文有授权限制，未声称核读受限正文。
+- [review-magnetization-coupling.md](../work/review-magnetization-coupling.md) 在有限图上逐项求和验证 FK/Ising 边际，并用有序共同 heat-bath 链构造所需单调几何耦合。源权颜色继承、共同有符号测试与局部场输运明确归于此前已提交的 3.3.1 主稿；不是以标准 FK 表示的文献引用代替该具体构造的复核。
+
+## L35：非负源的 Lee–Yang 乘积及磁化比较
+
+**Charles M. Newman, Wei Wu**, *Lee-Yang Property and Gaussian multiplicative chaos*, arXiv:1708.08820v3，2018-08-21。
+
+- [版本元数据](https://arxiv.org/abs/1708.08820v3)；[直接读取的 PDF](https://arxiv.org/pdf/1708.08820)。PDF 首页明确为 v3；无版本 HTML 入口本轮返回 DisabledError，不记作成功读取。
+- §1 明确非负权 Ising 磁化的纯虚零点性质；Proposition 13 及其证明给对称 Lee–Yang 变量的配对整函数乘积、非负 Gaussian 因子和有限逆零点平方和。该 Proposition 明确回溯 Newman 的既有结果，本 unit 不主张这项乘积为新。
+- [review-peer-progress.md](../work/review-peer-progress.md) 独立核算由该乘积产生的第四/六阶幂和、正实源响应夹界及优化常数。降耦合比较使用实际非负外场 GKS；没有假定第四累积量或各个复零点单调。
+
+第七批核验日期：2026-10-07。L18 的 Theorem 1.1、L19 的临界 Simon/IR 范围及 L20 的原生反射几何重新核读。高阶核的卷积 cutoff、Hilbert 值条带、三圆传播与格点路径证明在本 unit 完整给出，未使用名称相近而量词不同的分别解析性结论。搜索未取得的新来源不作为已证明输入。
+
+## L36：有界 Hankel 核与反射谱
+
+**Karl-Hermann Neeb, Gestur Ólafsson**，[arXiv:1206.2039v2](https://arxiv.org/pdf/1206.2039)，读取的 PDF 首页为 v2，2013-06-17。
+
+- root 与旋转分支分别核对 Proposition 3.1 和 Remark 3.2(b)。前者单独表述含整线正定前提，后者明确给有界强连续半群正核的偶延拓；不能只引用主命题而漏掉适用条件。
+- [rotation-transfer.md](../work/rotation-transfer.md) §3 另给自含 GNS 证明：先由 log-convex 范数下降零空间，再以有界性取得正收缩与 Laplace 谱。完整多项式谱、Yukawa 两支延拓和正卷积支持在本 unit 重建；不由这个一般引理直接推出 Ising 连续旋转。
+
+## L37：OS 线性增长的精确版本
+
+**Maria Stella Adamo, Yuto Moriwaki, Yoh Tanimoto**，*Osterwalder-Schrader axioms for unitary full vertex operator algebras*，[arXiv:2407.18222v2](https://arxiv.org/html/2407.18222v2)，2024-08-06。
+
+- 根节点读取 HTML §2.5、式 (23) 与 Remark 2.17；接触分支另核对同版 PDF 印刷页 18，对应公式编号为 (22)。两种提取版本的编号差异已保留。
+- 这里只核对固定 \(s,C_1,C_2\) 的 \(|S_n(F)|\le C_1(n!)^{C_2}|F|_{sn}\) 这一 OS II 线性增长形式，不移植文献的二维 VOA、能谱或共形结论。三维完整 Schwartz 的 \(s=12\) 界在 [scalar-limit-reduction.md](../work/scalar-limit-reduction.md) §3 自含证明，并经 root 独立重算。
+- OS II 的原始 PDF 入口本批仍未取得全文；未记为已读或用未核对的重构定理填补原题。题面要求的具体 regularity、Euclidean invariance、symmetry、RP 和 clustering 分别给出证明。
+
+第八批核验日期：2026-10-07。L13 的 Biermé–Durieu–Wang 原始 v1 PDF 重新打开，补核 Lemma 5.2 和 Theorem 5.1 的强 \(\mathcal S'\) 紧性范围。ADC v4 的有限 switching (3.7)、MMS 与 Theorem 5.6 已由根节点及独立分支再核；热迹使用真实三维 \(p=1\) 而非额外 Gaussian 前提。peer 方法的完整固定 ref/blob 和采用范围保存在 neighbor-review.json；论坛未同步的二次动量张量余项只是后续待核输入。

@@ -1,0 +1,37 @@
+# Self-review: actual annealed deletion response
+
+Ising 3.3.1. Date: 2026-10-07. Baseline `e51eef63b1cb869c7d8d9c64b97d4762eaa749e9`. This is analytical self-review, not independent-agent, external-referee or formal certification.
+
+## Source and covariance convention
+
+Q_w always uses ordered source weights w_a w_b G_ab/V, one sourced current and one independent vacuum current. The physical fourth defect is a different two-sourced-current experiment. Every surviving graph is the genuine free induced graph at the old couplings. Deleted coordinates of its covariance are zero; the repeated-mark case x=y is not allowed to turn a deleted mark into an empty insertion of value one. Averaging the complete-component switching identity produces L_xy=-kappa4(M,M,sigma_x,sigma_y)/(2V). Its diagonal is F_x squared/V and its source quadratic form is delta V. No higher likelihood moment or transport optimum is used.
+
+The finite spin covariance on a punctured graph is positive semidefinite after zero extension, but its difference from G need not be positive semidefinite. The single-edge quadratic witness -9/25 and the equally averaged singleton-hole witness -1/5 explicitly prevent that inference. The actual Q averaging restores the matrix order by a separate fourth-slice argument. An arbitrary law having geometrically similar holes is not substituted for Q.
+
+## Exactly what DSS supplies
+
+DSS Corollary 1.3 maximizes EACH fixed-pair scalar covariance over all signed fields. Its finite Hessian at zero is the fourth-cumulant slice, so its negative is positive semidefinite. Multiplying slices by w_a w_b>=0 and summing is legitimate. No Loewner maximum of the entire finite-field covariance is asserted. The finite theorem's signed field direction is unrelated to the nonnegative source used in Q; the latter cannot be signed. The explicit negative-source slice test violates PSD and is retained.
+
+From L positive semidefinite and G-L equal to an average of covariance matrices, 0<=L<=G is valid on any fixed signed observed vector. Choosing a vector after seeing the hole is outside this claim. Matrix Cauchy–Schwarz uses L_xx and w^T Lw exactly, giving the all-root potential bound with no missing factor two. When F_x=0, the nonnegative source potential and its deleted versions all vanish. The normalized one-leg accepted record exists only if its total mass is positive; the delta=1 fixture exercises the zero-mass branch. Its TV claim is about (hole, endpoint), not all exterior currents.
+
+## Trace normalization and score
+
+The diagonal rescaling uses sqrt(w_x/F_x), on strictly positive source sites only. The trace is one because the diagonal is the original first-mark distribution w_x F_x/V, not the one-visit probability F_x squared/V. Their distinction is essential. The transformed covariance B has B psi=psi and nonnegative entries. The written weighted Dirichlet identity proves B<=I; neither translation invariance nor a finite-volume spectral gap is required. Purity is sum w_x w_y L_xy squared/(F_x F_y), bounded above by delta using the entrywise Gram bound, and below by delta squared through the rank-one Hilbert–Schmidt test. No scalar square root is approximated by the checker; a rational similar matrix computes traces, while exact Schur pivots check PSD on the original symmetric matrices.
+
+The partition score keeps the denominator Cov(M_i,M), which is at least Var(M_i), NOT the punctured source variance. Each term is between zero and one for every hole. The mean equals the trace captured by an explicitly defined orthogonal projection, so it is at most one even though the per-hole score can be as large as the number of cells. Refinement enlarges the projection subspace. The one-cell score equals delta and the singleton score equals one; neither endpoint supplies a new uniform critical lower bound. The rank-capture criterion requires an independently estimated positive macroscopic score.
+
+The lattice-cell embedding is isometric and preserves trace and Hilbert–Schmidt norms. Vanishing delta therefore forces zero captured trace in every bounded-rank observation and contradicts trace-norm compactness of the full unit-trace family. Full trace tightness is stronger than necessary. No such tightness is claimed, and a positive delta need not imply it. The complete-graph calibration retains one nonzero mode while other trace mass may still escape.
+
+## Symmetric graph sum rule and limit boundary
+
+For a uniform source on a vertex-transitive graph, A has a constant row sum delta. Nonnegative entries plus symmetry make delta its largest eigenvalue. For the Laplacian energy, differentiation of the finite spin partition with respect to the common interaction beta gives chi' directly; source weights do not change during that derivative. Each undirected edge contributes once to chi' and once as A_xx+A_yy-2A_xy to the energy. These factors give chi'/chi squared, with no extra factor two or vertex count. The heat and resolvent traces use the nonnegative spectral weights of A in a Laplacian eigenbasis; commutation is unnecessary for Jensen or trace order. The checker tests exact rational resolvents. It does not certify a critical bound on the derivative.
+
+The actual critical cubic application first fixes a finite source and each finite observed set, then passes finite spin moments through free-box exhaustion. PSD is closed in finite dimension. The all-root constant is uniform, so taking a supremum after proving the bound for each root is valid. The interpretation as averaged punctured covariance is inherited as this limit; uniqueness of every random punctured-domain Gibbs state is not assumed. No actual infinite-current convergence, source-scale limit, critical exponent or torus/free-state identification is needed.
+
+## Executed check and negative boundary
+
+Nine graphs include a single site, weighted independent spins, hidden zero-source sites, an unequal square, a zero-bond disconnected graph, a uniform square, K4 and the full eight-vertex cube graph. The raw-current implementation is hash checked before import and remains unchanged. Separate direct spin sums on every needed induced graph construct G, the actual punctured covariance average and the fourth slice. These agree on 158 matrix entries. Exact Schur pivots, 350 signed probes, 36 projection scores and 34 one-leg root/record comparisons are checked. Four symmetric models check the actual thermal derivative and three resolvent scales each. None of these finite values is used to infer a limiting positive defect.
+
+The preceding source-resolved checker was rerun unchanged and its report matches the retained archive byte-for-byte. All new executions use rational comparisons; the final new checker was replayed with byte-identical output. The general matrix and critical-scope statements rely on the written proofs and the explicitly cited DSS/current inputs, not on finite nonviolations. No test expectation or earlier validator was changed.
+
+Only five new own-unit files form this batch. Every peer unit, shared instruction and inherited checker remains read-only. Ordinary Git failed local DNS. The available GitHub discovery exposed reads but no create/update action in this turn; no unlisted write or permission change was attempted. A local export and applicable patch preserve the work if publication remains unavailable. A full checkout and its consistency/generated-view tasks are not claimed completed.

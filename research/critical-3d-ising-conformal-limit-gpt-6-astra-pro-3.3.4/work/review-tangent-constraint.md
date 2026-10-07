@@ -1,5 +1,7 @@
 # 协方差反射谱、光滑性与白噪声判据的独立复核
 
+> 第六批后继说明（2026-10-07）：本审查的四点矩形 \(11/12\) 张成计算仍是对“直接照搬二点局部椭圆步骤”的有效反例。[rotation-audit.md](rotation-audit.md) §5 独立展开严格切口可达方向与三圆解析传播，补齐包括投影 ties 的全部分离配置；因此该直接障碍已不再阻止本类的高点解析结论。它从未证明高点不光滑。
+
 日期：2026-10-07。复核对象：[tangent-constraint.md](tangent-constraint.md)。本记录由主稿作者之外的研究者逐项重建证明；使用本单元已核准的 [two-point-kernel.md](two-point-kernel.md)、[scale-orbit.md](scale-orbit.md) 与 [block-correlation.md](block-correlation.md)。没有修改其他 unit，也没有用有限数值样本支持无限尺度断言。
 
 **结论。** 主稿的原生对角反射正谱、全部法向大步差分、离零二点核 \(C^\infty\)、正核二择一、白噪声排除的七个等价条件及条件性全比例易感率增长均通过。条件指数范围与混质量例的白噪声 tangent 也通过。唯一要求补齐的数学说明是：使用 Duminil-Copin–Panis 的指数定理前，以 MMS 将轴向指数推广为所有空间点的统一指数；该修正已经作者写入主稿并实际读回。本审查下文明确给出该步骤。

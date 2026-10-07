@@ -12,7 +12,59 @@ Updated: 2026-10-07. Initial source snapshot: `f0b3f4bdf6165b10c6b543626709258e0
 | Required OS properties of the final field | Open as a conjunction | The fixed-power final field is not constructed. Several inherited tangent-field packages retain their own hypotheses and review status. |
 | Smooth separated correlations and all allowed Möbius maps | Open | Covariance identification or scale invariance alone does not establish the higher conformal hierarchy. |
 
-## Seventeenth batch: centered contraction and the deterministic scale boundary
+## Eighteenth batch: the complete real-tilt endpoint operator
+
+Continuation starts from actual remote main `f245ef496b4de1c8fba44871c6b1f1f2afa9163c`, keeping unit identity Ising 3.3.2. All 443 previous own-unit files were matched to remote blobs before changes. The [equal-status all-unit audit](../input/batch18-unit-audit.md) records current evidence and differences from stale concise reports; [source identity](../input/batch18-source-index.json) is separate from proof certification. No original obligation in the table has changed to solved.
+
+### 1. New analytic theorem
+
+For an actual nonnegative variance-one source X, let M(t)=E₀e^(tX). For any signed linear Y with E₀XY=0,
+
+\[
+\operatorname{Var}_tY\ge\frac{\operatorname{Var}_0Y}{M(t)}
++\frac{E_0[Y^2(\cosh(tX)-1)]}{M(t)^2}.
+\tag{B18.1}
+\]
+
+This retains the tilted mean. Its proof uses symmetry, E₀[Y(sinh(tX)−tX)]=E₀[Ysinh(tX)], the pointwise bound |sinh u−u|≤cosh u−1, and weighted Cauchy–Schwarz. Without source orthogonality, the established lower bound is Var₀Y/M(t)². The full [proof](../work/finite-tilt-endpoint-response.md), [independent derivation](../work/finite-tilt-independent-derivation.md) and [final-file review](../work/review-finite-tilt-endpoint-response.md) reconstruct the imported DSS-to-Loewner deduction and the new lower bound separately.
+
+Let K_t represent actual tilted covariance on the fixed original endpoint L²(ν), K=K₀, and A_z=K−z⁻¹∫₀ᶻK_tdt. The exact centered pair form is ⟨Jr,T_zJs⟩_π=2⟨r,A_zs⟩_ν. Then
+
+\[
+0\le T_z\le\frac{b_f(z)}2 I,
+\quad b_f(z)=1-\frac1z\int_0^z M(t)^{-1}dt
+\le1-\frac1z\int_0^z e^{-t^2/2}dt<1.
+\tag{B18.2}
+\]
+
+The gap retains b_f(‖r‖²−⟨r,Kr⟩)+2z⁻¹∫ E₀[Y_r²(cosh(tX)−1)]/M(t)²dt. The inverse is uniformly bounded by [1−b_*(z)/2]⁻¹<2. For each fixed actual Gaussian scale, positive correlations and Hilbert–Schmidt compactness give strict inequality below b_f/2. The exact-M bound is sharp over finite ferromagnets, attained by two independent equal-source spins. The small-z expansion T_z=(z²/6)T_f+O_f(z⁴) recovers the old contact compression and its exact upper gap.
+
+The [rational finite checker](../checks/finite-tilt-covariance.py) verifies all relevant matrix comparisons and the two-copy identity in 7 finite examples, including unequal sources, a path, a cycle and a complete graph. All 189 principal minors passed. The [result](finite-tilt-covariance.json) also records the sharp centered equality and the single-spin counterexample to an uncentered M⁻¹ bound. These checks are calibration, not infinite-lattice proof.
+
+### 2. Original forcing and unresolved integral
+
+The row identity is A_z1=1−m_z/[zGf], with q_f(z)=⟨1,A_z1⟩=1−L′(z)/z. For the exact Gaussian scale score a_N∈L²₀(ν_N), the old PR20–PR22 equation becomes
+
+\[
+\partial_{\log N}L_N(z)=-z^2\langle a_N,A_{N,z}1\rangle_{\nu_N},
+\]
+\[
+|\partial_{\log N}L_N(z)|^2
+\le z^4q_f(z)\left[b_f(z)\operatorname{Var}_0Y_{a_N}-\mathcal E_z(a_N)\right].
+\tag{B18.3}
+\]
+
+The main theorem includes the general path's score-domain hypothesis; ℓ¹ differentiability by itself would not guarantee L²(ν). Gaussian broadening verifies it for the prescribed source. All finite cutoffs retain the original variance and tilt. The optional Lee–Yang mass formula gives q_f(z)≤B_fz²/6 and its corresponding lower bound, with that factorization dependency explicitly separated.
+
+The remaining estimate is FT26: the signed integral of ⟨a_N,A_{N,z}1⟩ over log N must be tail-Cauchy, uniformly over arbitrary late interval endpoints. Neither positivity nor the bounded static inverse gives this property. FT27 remains the independent actual variance primitive for a fixed exponent and amplitude. Even one scalar law's convergence would leave a determining family of mixed field cylinders and the non-Gaussian/conformal requirements to establish.
+
+### 3. Updated peer intake
+
+The `-2` unit's genuine complete-component deletion now has annealed D₄ contraction and E[1−(V_m/V₀)²]≤2mδ. The old exponential deletion budget in the retained batch 17 report is superseded for this exact experiment. Ising 3.3.1 has already proved uniform source-weighted colored-fragment capture; its stale concise status is not used to reopen that task. Ising 3.3.4's overlap uniqueness and Gaussian-spectator repair, and Ising 3.3.5's conditional separated-analytic theorem, retain their stated premises.
+
+A forum announcement explicitly marked unsynchronized is not treated as a saved proof. The next work pursues actual lower loss under the improved deletion horizon and a lattice-translation dissipation formula for the complete source deficit. These are independent attempts to control the original macroscopic problem, not assumptions that it is already solved.
+
+## Seventeenth batch: centered contraction and the deterministic scale boundary (retained)
 
 The [scope report](../work/review-seventeenth-batch-scope.md), [independent report review](../work/review-seventeenth-batch-report.md) and [source manifest](../input/seventeenth-batch-sources.json) bind the exact proofs, reviews and source archives. The initial mathematical checkpoint is 24ec79bc14b0d014a86616548f0d9550ccb45df8; a bounded later read at 874d79e46dae54191e2227a9a500a8901da04b24 covers the new replica-deletion package. All 378 own-unit baseline files initially match the preceding publication. Every original obligation in the table above remains open.
 

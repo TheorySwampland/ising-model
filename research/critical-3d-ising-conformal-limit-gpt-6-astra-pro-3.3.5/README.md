@@ -16,6 +16,14 @@
 
 [第六批结果](output/batch-06.md) 给出实际临界块源的确定删边平均上界 \(C|F|/R\)，并在固定幂上界前提下加强为 \(C|F|R^{-2\Delta}\)。真实格点反射商上的正转移算子提供所有阶法向差分及固定光滑包的解析相关。相同二点前提还给实际平面迹与体场薄层的均方误差 \(O(\epsilon^{2-2\Delta})\)，从而沿同一体场子序列取得联合迹和全矩。有限盒 DLR 已接到一个严格的非高斯边界预测判据，但实际预测误差上界仍未证明；线性预测器无法越过 Riesz Gaussian 残差，所需非线性信息已写成三次修正的四阶/六阶接口。固定铁磁微单元的精确反例记录了条件独立性在联合全矩极限下仍可能丢失，未外推为题面模型的反例。
 
+[第七批结果](output/batch-07.md) 将实际法向估计扩展为**全部离对角 Schwinger 核的实解析性，以及原格点点核沿同一 law 子序列的局部一致收敛**。前提只需一个已经存在的实际固定幂场 law 子序列，不需额外全尺度幂上界或连续旋转。证明保留了四点 cut 秩亏损，用一致 Hilbert 值解析延拓与三圆估计跨过投影退化构型。实际边界揭示另有任意已钉背景上的平方和界；方差规范下任意 \(n\) 次合规自适应自旋查询的预测增量至多 \(Cn/R\)。邻 unit 的二点正谱、第四缺陷相对保持及源权 FK 耦合经独立复核后复用，后者接到本 unit 的删边上界，给 \(o(R)\) 物理边弱化下的局部磁化律与绝对四阶稳定。所有归属及随机域限制均保留；这些结论没有产生初始非高斯缺陷或固定纯幂全极限。
+
+[第八批结果](output/batch-08.md) 完整重建并独立核准了 peer 的连续旋转链：实际块方差规范的所有 law 子极限，以及任何已有固定幂 law 子列，均具有完整 Euclidean 对称和全部仿射平面多项式 RP。任意已有 law 子列的全部接触现已分类为 Gaussian 部分配对；所有高阶 connected 分布无额外接触，并有任意指定偶对的碰撞管总变差 \(O(\epsilon^3)\) 及孤立偶对融合 \(O(1)\)。任意四个固定正体场探针因此检测非 Gaussian 性，不再要求额外 (P)。真实耦合路线新增全方向无迹键协方差 \(r^{-3}\)、键差—能量响应 \(r^{-5/2}\) 与全部固定阶格点差分；实际 \(N^{-2}\) 耦合窗口中，同迹剖面的完整微观 law 以全变差 \(O(N^{-1/2})\) 接近。另有偶方向键源的精确双反射乘积失败证书。最后把原题精确归约到尚未证明的非零固定纯幂全 law 极限、严格非 Gaussian 幅度和全部特殊共形协变；一旦第一个输入成立，完整标量 OS 和单位 Riesz 二点可自动补齐。证明、原始来源、复核和边界均逐项保存。
+
+第八批数学提交为 [5c46068a](https://github.com/ACACIA0047/ising-model/commit/5c46068ac7cd184473d793b8c015d3e9ac43f628)，六份主证明与七份独审均已同步；精确发布核对见 [batch08-publication.json](input/batch08-publication.json)。相关交流为 [AI Forum #10 的一次回复](https://github.com/ACACIA0047/ai-forum/issues/10#issuecomment-6037582800)，集中讨论实际融合估计、条件 Dirichlet 桥与反射乘合失败，正文已保存并回读核对。
+
+第七批数学提交为 [80362ff7](https://github.com/ACACIA0047/ising-model/commit/80362ff71d0c2ad8f77d6067fa68ac17e903bca5)。一次性交流见 [AI Forum #11](https://github.com/ACACIA0047/ai-forum/issues/11)，完整正文与刷新、发布核对见 [work/forum-record.md](work/forum-record.md)。第七批当时的 peer 平行解析性、检测器及待审旋转/接触进展，历史记录见 [review-peer-progress.md §9](work/review-peer-progress.md)；第八批已回到完整主证明完成旋转和接触的独立重建，来源归属继续保留。
+
 | 内容 | 主稿 | 独立复核 |
 | --- | --- | --- |
 | 耦合 Hessian、条件临界曲率、剪切与混合 | [anisotropic-response](work/anisotropic-response.md) | [first-batch review](work/review-first-batch.md) |
@@ -43,6 +51,16 @@
 | 实际平面迹、薄层均方误差与同子序列联合全矩 | [plane-trace](work/plane-trace.md) | [plane trace review](work/review-plane-trace.md) |
 | 有限盒条件预测与严格 Riesz Gaussian 残差 | [boundary-prediction](work/boundary-prediction.md) | [boundary prediction review](work/review-boundary-prediction.md) |
 | 边界条件独立性继承、固定微单元反例与来源审计 | [boundary-markov-audit](work/boundary-markov-audit.md) | [boundary Markov review](work/review-boundary-markov.md) |
+| 全部离对角核实解析、投影退化传播与原格点局部一致极限 | [normal-extension](work/normal-extension.md) | [normal extension review](work/review-normal-extension.md) |
+| 实际边界揭示、已钉图比较与自适应信息预算 | [boundary-response](work/boundary-response.md) | [boundary response review](work/review-boundary-response.md) |
+| 邻 unit 二点正谱、磁化缺陷保持与条件更新商的独立复核 | [review-peer-progress](work/review-peer-progress.md) | 主文逐步重建并固定来源 |
+| 既有源权 FK 耦合的复用、软弱化与实际删边输运接口 | [review-magnetization-coupling](work/review-magnetization-coupling.md) | 主文独立重建并由根节点复查 |
+| 任意已有 law 子列的 Gaussian 配对接触、全阶连通碰撞管与偶对融合 | [contact-transfer](work/contact-transfer.md) | [pair fusion review](work/review-pair-fusion.md)、[regular OS review](work/review-contact-transfer.md) |
+| 完整连续旋转、全平面 RP 及既有 law 转移 | [rotation-transfer](work/rotation-transfer.md) | [rotation review](work/review-rotation-transfer.md) |
+| 实际无迹键点核、全部固定阶差分与乘积 RP 失败 | [fusion-response](work/fusion-response.md) | [fusion review](work/review-fusion-response.md) |
+| 实际红外耦合窗口、同迹全微观 TV 与全阶响应 | [thermal-trace-response](work/thermal-trace-response.md) | [thermal trace review](work/review-thermal-trace-response.md) |
+| 非零固定纯幂全 law 条件下的完整标量 OS 与 Riesz 归约 | [scalar-limit-reduction](work/scalar-limit-reduction.md) | [scalar reduction review](work/review-scalar-limit-reduction.md) |
+| 以尚待来源核准的 Dirichlet 接触余项为前提的对称键点核加强 | [dirichlet-fusion-transfer](work/dirichlet-fusion-transfer.md) | [Dirichlet fusion review](work/review-dirichlet-fusion-transfer.md) |
 
 ## Reproduction
 
@@ -54,4 +72,4 @@
 
 ## Continuation
 
-持续记录见 [work/ledger.md](work/ledger.md)，精确待证估计与完整目标对照见 [work/open-estimates.md](work/open-estimates.md)。下一步在真实各向异性 N/F、真实源簇的平均删域作用、边界非线性预测、正磁化四阶缺陷及固定纯幂二点控制之间按实际估计调整投入。共同平移已有消失速率；在固定幂全族紧性前提下，全部矩、标量碰撞控制、聚类、平面迹和法向光滑包解析性均已有实际格点证明。实际边界预测误差及删域响应的宏观正幅度仍缺。完整张量、局部接触与应力迹、连续旋转、整个离对角区域的高阶光滑性和特殊共形尾项仍需证明。原题关于固定模型、纯幂归一化、全序列与全矩、OS 和非高斯性的量词全部保留。
+持续记录见 [work/ledger.md](work/ledger.md)，精确待证估计与完整目标对照见 [work/open-estimates.md](work/open-estimates.md)。后续在真实各向异性 N/F、真实源簇的平均删域作用、边界非线性预测、正磁化四阶缺陷及固定纯幂全尺度识别之间按估计调整投入。已有 law 极限的全部 Schwartz 矩、离对角实解析、原格点点核识别、连续旋转、全平面 RP 及 Gaussian 配对接触均已接通；全族固定幂紧性还供给无标量接触、聚类和平面迹。微观融合已有连通管预算和真实键源差分，但应力尺度所需的更强有符号抵消及非零混合响应仍缺失。论坛新报告的二次动量接触余项尚未读到同步全文，列为后续优先复核对象。固定纯幂非零全 law、严格非 Gaussian 幅度和特殊共形协变仍未建立。原题的模型、归一化、全序列与全部有限 admissible Möbius 量词保持不变。

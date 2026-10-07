@@ -1,5 +1,9 @@
 # Reflection deficit: positive-cone reduction and a failed quadratic Gram structure
 
+> 第六批依赖修复（2026-10-07）：Gaussian iff \(Q_4=0\) 现在引用 [gaussian-detection-repair.md](gaussian-detection-repair.md) 的正源 Lee–Yang 与正包络证明。旧 schwinger-measure 中字面 ADC 全阶上界已撤回；本稿的实际反射、Wick 支配、解析/接触及有限反例论证不使用该错误上界。
+
+> 第六批接续（2026-10-07）：本稿固定 \(h_*\) 检测与所有有限反例继续有效。在 [rotation-audit.md](rotation-audit.md) 的独立解析性审查后，[compact-detector.md](compact-detector.md) 将定性检测推广到任意四个预定正 Schwartz 探针，包括有缓冲的固定紧支撑半空间块；[smooth-packet.md](smooth-packet.md) 另给有限带符号包到本稿 \(h_*\) 的定量转换。第四缺陷核的非正定反例没有被新方法撤销，实际严格尺度振幅仍未证明。
+
 Date: 2026-10-07. Status: proved finite-graph reduction, fixed-probe limit criterion and exact counterexamples, checked in [the independent review](review-reflection-deficit.md); the strict macroscopic critical deficit remains unproved. This note continues [even-response.md](even-response.md) and [block-correlation.md](block-correlation.md).
 
 The useful positive conclusion is a reduction to a matched reflection geometry, with exact constants. An arbitrary four-block witness already separated two against two by one actual reflection plane can be converted into a reflected diagonal witness with nonnegative weights. In that geometry the earlier Wick Gram ratio is exactly one. A different proposed improvement is false: the negative fourth-cumulant reflection kernel is not a positive semidefinite quadratic form, even on the span of two distinct positive-weight spin pairs in a complete planar free rectangle. Thus ordinary reflection positivity cannot be applied again to that difference kernel.

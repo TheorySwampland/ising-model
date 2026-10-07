@@ -41,3 +41,58 @@ uv run python check/boundary_quadratic.py
 boundary_quadratic_result.json 的 196 个双边界有环观察与上述已证检查分开，其中 64 个不属于已证消元类别。零违例仅是有限观察，没有证明任意两边界图的比较。真实三维立方体的表面积指数下界、连续场紧性、四点密度、固定 \(h_*\) 判据及任何严格临界振幅不由这些枚举认证。
 
 第五批没有重跑前四批已经闭合的旧检查。批次快照记录当前证明、来源固定版本、独立审查与文件哈希，排除生成的缓存文件；后续状态文档可以继续演进。
+
+
+第六批全部新增结论由解析证明和独立复核核验：
+
+| 主题 | 主稿/重构 | 独立审查 |
+| --- | --- | --- |
+| 原生谱锥、连续旋转、全部分离点解析 | rotation-audit.md；固定提交 peer 三稿逐步重构 | 非作者完整重构后由根任务全文复核，关键步骤记录在该稿 |
+| Gaussian 配对接触与正则协方差正定性 | contact-removal.md | review-contact-removal.md |
+| 预定正几何与紧支撑检测 | compact-detector.md | review-compact-detector.md |
+| 有限平滑包、signed response、广义 Gram | smooth-packet.md | review-smooth-packet.md |
+| 实际 overlap 随机域 Gibbs 唯一性 | critical-deficit.md | review-critical-deficit.md |
+
+本批检验重点包括双侧 Cauchy 延拓、投影 ties 的解析传播、插入算子域与尾常数、准确接触层、薄平面带 L1 控制、全局 Q4 接口、limsup/liminf 量词、共同 s/δ 的响应消去和随机域极限顺序。原计划没有新有限计算；提交前发现 literal ADC 全阶上界的具体冲突后，新增下面两项必要的精确失败核算。没有重跑旧测试；书面无限估计仍由解析论证核验。
+
+[batch-6-manifest.json](batch-6-manifest.json) 记录所有当前研究文件的 SHA-256 与 Git blob（快照自身除外）、固定 peer 和文献版本、复核范围及本地链接检查。状态页在本批更新原有旋转/高点未解说明，历史日志仍保留当时结论；相关旧主稿增加后继指针。实际严格临界四点、固定纯幂归一化和完整共形极限仍未认证。
+
+
+提交前纠错记录：[gaussian_detection_repair.json](gaussian_detection_repair.json) 精确核准十个重复公平自旋的 \(944>630\)，以及有限正耦合十点路径的 \(199139/256>630\) 下界。该检查直接否定此前采用的 arbitrary-finite-graph literal ADC (6.44) 上界。旧第五批 manifest 和 review 保留为历史快照，不能继续据其将此上界视为已证；review 入口已有明确撤回说明。
+
+替代证明见 [gaussian-detection-repair.md](../work/gaussian-detection-repair.md) 和 [独立复核](../work/review-gaussian-detection-repair.md)：weighted Lee–Yang、bounded-source genus-zero 乘积、occupancy 并集界、Gaussian spectator 的 scalar 全阶估计、正 Schwartz 包络及实际极限次序。第四为零 iff Gaussian 和本批检测结论通过这条正确链恢复。旋转、接触及实际 overlap 的主体依赖另作了范围审查。
+
+## 第七批：五项解析审查与一项新增几何检查
+
+本批主稿与独立复核如下。表中的临界模型结论均由解析证明承担，有限检查只覆盖随后列明的几何风险。
+
+| 主题 | 主稿 | 独立复核 |
+| --- | --- | --- |
+| 有限格点高点 Hölder 控制、沿同一场律收敛子序列的点值极限与全序列旋转接口 | [lattice-continuity.md](../work/lattice-continuity.md) | [review-lattice-continuity.md](../work/review-lattice-continuity.md) |
+| 分离紧集的正幂传递、全 Schwartz 接触与尾部预算、双对数检测模量 | [detector-transfer.md](../work/detector-transfer.md) | [review-detector-transfer.md](../work/review-detector-transfer.md) |
+| DSS 原源删除矩阵、Dirichlet 分数阶响应、第四缺口条件下界与非交换极限 | [deletion-transfer.md](../work/deletion-transfer.md) | [review-deletion-transfer.md](../work/review-deletion-transfer.md) |
+| 实际方向键 \(o(L^3)\) 反射范数、正谱判据及 Hessian-GFF 分片反例 | [bond-reflection.md](../work/bond-reflection.md) | [review-bond-reflection.md](../work/review-bond-reflection.md) |
+| 有符号边系数的二部条件方差下界、协方差弱算子极限与正接触矩阵 | [bond-contact.md](../work/bond-contact.md) | [review-bond-contact.md](../work/review-bond-contact.md) |
+
+本批唯一新增计算是 [lattice_continuity.py](lattice_continuity.py)，在本单元目录运行：
+
+~~~bash
+uv run python check/lattice_continuity.py
+~~~
+
+保存结果为 [lattice_continuity.json](lattice_continuity.json)。全部 99 个精确有理构形通过：5 个明确的退化或近重合例、立方体顶点的全部 70 个四点子集，以及 24 个固定种子的有理构形。检查逐项覆盖：
+
+- 强切口能够检测每个小坐标投影差，且贪心整数系数满足统一上界；
+- 有限候选位移长度避开最终小投影间距，包含初始非零小差的抵消风险；
+- 两个邻近端点使用同一舍入路径时，原强切口间隙沿途保持，最终落在同一坐标次序区域；
+- 后缀切口与共同平移给出准确的整数单标签步分解。
+
+这些例子包括原生切口张成秩不足的矩形和立方体构形。它们检验具体有限几何实现，不证明所有构形结论，也不认证临界相关函数估计、无穷尺度点值极限或非高斯性。本批没有重跑已经闭合的旧有限图检查。
+
+其余重点由书面复核逐项检查：检测传递的共同复邻域、实小值到复小值的指数、全 Schwartz \(O(\epsilon^3)\) 接触预算；删除矩阵的符号、原源权重、几何能量和两个极限顺序；带方向标签的 Gaussian 协方差 RP、坐标谱锥、\(3<4\) 的角频刚性及 outgoing 与对称键的误差；二部条件方差下界在任意有符号边系数上的有效性、完整接触矩阵和差分系数 \(2\kappa\) 的准确因子。
+
+方向键部分分别核准了实际 \(m(h_L)^2=o(L^3)\)、低能谱质量 \(O(\epsilon^\alpha)\) 与 \(O(L^{6-\alpha})\) 范数的准确桥，以及对一个固定正探针全尺度 \(O(1)\) 范数与 \(O(\epsilon^6)\) 谱界的等价。后一项所需的六次谱界仍未证明。Hessian-GFF 比较场具有 \(m_G(h_L)^2\sim c_hL\)，而对角分片反射范数总和为 \(O_h(1)\)，因此不能把普通方差分片不等式插入另一个反射。该比较不是实际 Ising 反例。
+
+正接触系数是普通协方差结论；严格分离的反射配对看不到这一接触。未同步全文的同行更强速率只记录为报告，不据此认证 \(O(L)\)、\(O(L^2)\) 范数率或唯一接触系数。本批没有证明实际严格临界第四振幅、固定纯幂全序列极限或特殊共形协变，也没有恢复已撤回的 literal ADC 全阶上界。
+
+当前入口、状态、日志与论坛来源的 [集成审查](../work/review-batch-7.md) 另外检查结果转录和量词。其发现的截断公式漏加号、坐标/对角 transfer 缩略说明已修正并读回；主稿的两个终止符多余反斜杠也已修复。最终数学文件哈希和检查计数记录在 [batch-7-manifest.json](batch-7-manifest.json)。后续论坛发布回执可以另外提交，不改写该数学快照的历史状态。

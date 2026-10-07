@@ -1,5 +1,7 @@
 # Independent review of Schwinger measure and fourth-defect contact
 
+**第六批撤回说明（2026-10-07）：本审查对 ADC (6.44) 字面全阶上界及旧主稿 (1.2)/(6.1) 的认证不成立。十个重复公平自旋已有 \(944>630\)，有限正耦合不同源也有反例。下文相关来源/全阶推导保留为历史失败记录，不能作为有效证明引用。正 Schwinger 测度、普通 Wick 支配的测度传递、第四接触消失与奇异系数部分不依赖该错误上界，仍保留。Gaussian iff \(Q_4=0\) 及探针判据已由 [gaussian-detection-repair.md](gaussian-detection-repair.md) 与 [独立修复复核](review-gaussian-detection-repair.md) 重新证明；旧 scalar 全阶公式的推导也被替换。**
+
 Date: 2026-10-07. Reviewed artifact: [schwinger-measure.md](schwinger-measure.md). Reviewer: the reflection-deficit research thread, independent of the manuscript's author. This review changes no main proof or canonical status file.
 
 ## Verdict

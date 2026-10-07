@@ -1,0 +1,267 @@
+{
+  "algebra": {
+    "binomial_degrees": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "edge_discriminants": [
+      {
+        "discriminant": "-1/10",
+        "tanh_K": "1/10"
+      },
+      {
+        "discriminant": "-1/2",
+        "tanh_K": "1/2"
+      },
+      {
+        "discriminant": "-3/5",
+        "tanh_K": "3/5"
+      }
+    ],
+    "guard": "A simple parent zero imposes multiplicity >=0, not inheritance of the zero.",
+    "reset": [
+      {
+        "n": 4,
+        "reset_square_average_at_zero": "1",
+        "true_square_average_at_zero": "0"
+      },
+      {
+        "n": 16,
+        "reset_square_average_at_zero": "1",
+        "true_square_average_at_zero": "0"
+      },
+      {
+        "n": 64,
+        "reset_square_average_at_zero": "1",
+        "true_square_average_at_zero": "0"
+      },
+      {
+        "n": 256,
+        "reset_square_average_at_zero": "1",
+        "true_square_average_at_zero": "0"
+      }
+    ]
+  },
+  "baseline": "9a6f54e80dde7256554c160575daefc5797b2065",
+  "dependency_sha256": {
+    "current_oracle": "b5a6410041d5229b25a50eff1a87e9673f855a732871e58c455963b5e0362bcc",
+    "replica_checker": "06573c7289da801781303aeacc376d2a4041e2d2ba57f1e66765a98e781098ac"
+  },
+  "models": [
+    {
+      "connected": true,
+      "counts": {
+        "Laurent_coefficients": 1,
+        "remainder_factor_checks": 1,
+        "signed_imaginary_fields": 3,
+        "square_free_connected_polynomials": 1
+      },
+      "full_component_probability": "1",
+      "multiplicity_at_exp_2z_minus_one": 0,
+      "name": "single-weighted",
+      "parent_gcd_degree": 0,
+      "parent_polynomial_degree": 2,
+      "source": [
+        "2"
+      ],
+      "tree_cover_lower": "1",
+      "vertices": 1
+    },
+    {
+      "connected": true,
+      "counts": {
+        "Laurent_coefficients": 3,
+        "remainder_factor_checks": 3,
+        "signed_imaginary_fields": 3,
+        "square_free_connected_polynomials": 1
+      },
+      "full_component_probability": "3/5",
+      "multiplicity_at_exp_2z_minus_one": 0,
+      "name": "connected-edge",
+      "parent_gcd_degree": 0,
+      "parent_polynomial_degree": 2,
+      "source": [
+        "1",
+        "1"
+      ],
+      "tree_cover_lower": "9/25",
+      "vertices": 2
+    },
+    {
+      "connected": true,
+      "counts": {
+        "Laurent_coefficients": 5,
+        "leading_coefficient_rules": 1,
+        "remainder_factor_checks": 5,
+        "signed_imaginary_fields": 3,
+        "square_free_connected_polynomials": 1
+      },
+      "full_component_probability": "525/6253",
+      "multiplicity_at_exp_2z_minus_one": 1,
+      "name": "unequal-source-path",
+      "parent_gcd_degree": 0,
+      "parent_polynomial_degree": 3,
+      "source": [
+        "1",
+        "2",
+        "0"
+      ],
+      "tree_cover_lower": "9/169",
+      "vertices": 3
+    },
+    {
+      "connected": true,
+      "counts": {
+        "Laurent_coefficients": 7,
+        "remainder_factor_checks": 13,
+        "signed_imaginary_fields": 3,
+        "square_free_connected_polynomials": 1
+      },
+      "full_component_probability": "639/2225",
+      "multiplicity_at_exp_2z_minus_one": 0,
+      "name": "four-cycle",
+      "parent_gcd_degree": 0,
+      "parent_polynomial_degree": 4,
+      "source": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ],
+      "tree_cover_lower": "81/4225",
+      "vertices": 4
+    },
+    {
+      "connected": true,
+      "counts": {
+        "Laurent_coefficients": 7,
+        "remainder_factor_checks": 14,
+        "signed_imaginary_fields": 3,
+        "square_free_connected_polynomials": 1
+      },
+      "full_component_probability": "40113/48125",
+      "multiplicity_at_exp_2z_minus_one": 0,
+      "name": "hidden-source-K4",
+      "parent_gcd_degree": 0,
+      "parent_polynomial_degree": 4,
+      "source": [
+        "1",
+        "2",
+        "1",
+        "0"
+      ],
+      "tree_cover_lower": "729/15625",
+      "vertices": 4
+    },
+    {
+      "connected": false,
+      "counts": {
+        "Laurent_coefficients": 9,
+        "forced_zero_derivatives": 20,
+        "leading_coefficient_rules": 1,
+        "remainder_factor_checks": 5,
+        "signed_imaginary_fields": 3
+      },
+      "full_component_probability": "0",
+      "multiplicity_at_exp_2z_minus_one": 5,
+      "name": "five-independent",
+      "parent_gcd_degree": 4,
+      "parent_polynomial_degree": 5,
+      "source": [
+        "1",
+        "1",
+        "1",
+        "1",
+        "1"
+      ],
+      "tree_cover_lower": null,
+      "vertices": 5
+    },
+    {
+      "connected": false,
+      "counts": {
+        "Laurent_coefficients": 7,
+        "remainder_factor_checks": 6,
+        "signed_imaginary_fields": 3
+      },
+      "full_component_probability": "0",
+      "multiplicity_at_exp_2z_minus_one": 0,
+      "name": "two-identical-edges",
+      "parent_gcd_degree": 2,
+      "parent_polynomial_degree": 4,
+      "source": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ],
+      "tree_cover_lower": null,
+      "vertices": 4
+    },
+    {
+      "connected": false,
+      "counts": {
+        "Laurent_coefficients": 11,
+        "remainder_factor_checks": 9,
+        "signed_imaginary_fields": 3
+      },
+      "full_component_probability": "0",
+      "multiplicity_at_exp_2z_minus_one": 0,
+      "name": "three-identical-edges",
+      "parent_gcd_degree": 4,
+      "parent_polynomial_degree": 6,
+      "source": [
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1"
+      ],
+      "tree_cover_lower": null,
+      "vertices": 6
+    },
+    {
+      "connected": false,
+      "counts": {
+        "Laurent_coefficients": 3,
+        "forced_zero_derivatives": 3,
+        "leading_coefficient_rules": 1,
+        "remainder_factor_checks": 3,
+        "signed_imaginary_fields": 3
+      },
+      "full_component_probability": "0",
+      "multiplicity_at_exp_2z_minus_one": 2,
+      "name": "zero-bond-disconnection",
+      "parent_gcd_degree": 1,
+      "parent_polynomial_degree": 2,
+      "source": [
+        "1",
+        "0",
+        "1"
+      ],
+      "tree_cover_lower": null,
+      "vertices": 3
+    }
+  ],
+  "scope": "Exact finite checks. General zero inheritance and limiting statements use the written proof; no critical positivity or iteration improvement is certified.",
+  "totals": {
+    "Laurent_coefficients": 53,
+    "forced_zero_derivatives": 23,
+    "leading_coefficient_rules": 3,
+    "remainder_factor_checks": 59,
+    "signed_imaginary_fields": 27,
+    "square_free_connected_polynomials": 5
+  },
+  "unit": "Ising 3.3.1"
+}
