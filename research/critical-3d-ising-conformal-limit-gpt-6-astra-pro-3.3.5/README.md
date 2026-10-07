@@ -12,6 +12,8 @@
 
 [第四批结果](output/batch-04.md) 取得固定模型的必要指数界 **\(\Delta\le3/4\)**，并把真实方差规范的非零子序列场接入精确辅助模型，给出整个负阶 Hilbert 距离均方 \(O(a)\) 的实际估计。共同平移的辅助 Ward 插入已证明 \(O(a^2)\) 消失。对已有实际场 law 极限，全部矩与共同正则性可自动传递；条件二点 Riesz 核还给全部标量核的接触质量控制及聚类。非高斯性现在有明确的等价标量目标：一个非负紧支撑探针的严格四阶缺陷，或其正确归一化后的有限 Lee–Yang 零点。应力范数的通用有符号 Wick 上界和 current 增强概率的常数反向比较均有精确失败记录。
 
+[第五批结果](output/batch-05.md) 证明固定幂全族紧性与一个正探针紧性、块方差幂上界、全尺度二点幂上界等价。因此不必先识别精确 Riesz 核，就可控制全部标量碰撞质量并取得完整聚类。实际 MMS 反射与正谱还给离原点等度 Lipschitz 界，将分离涂抹二点极限升级为局部一致点态极限；全族与任意稀疏子序列的量词分别保留。真实单 current 的源簇则已有删域响应下界，以及直接由物理能量响应控制的源簇开边概率下界。宏观平均删域响应仍是未证估计；树枝反例排除一般图上的增强占据常数反向比较。
+
 | 内容 | 主稿 | 独立复核 |
 | --- | --- | --- |
 | 耦合 Hessian、条件临界曲率、剪切与混合 | [anisotropic-response](work/anisotropic-response.md) | [first-batch review](work/review-first-batch.md) |
@@ -31,6 +33,9 @@
 | 全阶标量无接触测度与聚类的条件传递 | [scalar-contact](work/scalar-contact.md)、[cluster-transfer](work/cluster-transfer.md) | [scalar review](work/review-scalar-contact.md)、[cluster review](work/review-cluster-auxiliary.md) |
 | 固定幂紧性的指数障碍、真实与增强 current 交叉 | [exponent-obstruction](work/exponent-obstruction.md)、[current-intersection](work/current-intersection.md) | [exponent/current review](work/review-exponent-current.md) |
 | Lee–Yang 正探针、全部矩缺陷与非高斯等价条件 | [lee-yang-certificate](work/lee-yang-certificate.md) | [Lee–Yang review](work/review-lee-yang-certificate.md) |
+| 固定幂强紧性的二点等价条件及同步碰撞预算 | [power-tightness](work/power-tightness.md) | [power-tightness review](work/review-power-tightness.md) |
+| 二点正谱、一步反射差分与局部一致升级 | [two-point-upgrade](work/two-point-upgrade.md) | [two-point review](work/review-two-point-upgrade.md) |
+| 真实单 current 的删域与物理开边响应 | [single-current-occupancy](work/single-current-occupancy.md) | [single-current review](work/review-single-current-occupancy.md) |
 
 ## Reproduction
 
@@ -42,4 +47,4 @@
 
 ## Continuation
 
-持续记录见 [work/ledger.md](work/ledger.md)，精确待证估计与完整目标对照见 [work/open-estimates.md](work/open-estimates.md)。下一步在真实各向异性 N/F、未增强的 source-current 几何、正磁化四阶缺陷及固定纯幂二点控制之间按实际估计调整投入；共同平移的宏观残差已不再是同等级缺口。完整张量、局部接触与迹、连续旋转和特殊共形尾项仍需证明。原题关于固定模型、纯幂归一化、全序列与全矩、OS 和非高斯性的量词全部保留。
+持续记录见 [work/ledger.md](work/ledger.md)，精确待证估计与完整目标对照见 [work/open-estimates.md](work/open-estimates.md)。下一步在真实各向异性 N/F、真实源簇的平均删域作用、正磁化四阶缺陷及固定纯幂二点控制之间按实际估计调整投入。共同平移已有消失速率；一旦固定幂全族紧性成立，全部矩、标量碰撞控制与聚类已有传递证明，二点离对角局部正则性也已有实际格点依据。完整张量、局部接触与迹、连续旋转、全部高阶光滑性和特殊共形尾项仍需证明。原题关于固定模型、纯幂归一化、全序列与全矩、OS 和非高斯性的量词全部保留。

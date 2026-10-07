@@ -14,6 +14,7 @@ uv run python check/lattice_os.py
 uv run python check/eg_wick_obstruction.py
 uv run python check/translation_restoration.py
 uv run python check/lee_yang.py
+uv run python check/single_current_occupancy.py
 ```
 
 Each writes a deterministic JSON report beside its script. The first two enumerate a small cube or star with integer Boltzmann weights at `beta = log(2)/2`; this value is not an estimate of the three-dimensional critical inverse temperature. The auxiliary response check uses exact rational matrices and polynomial dependence on `tanh(1)` to keep noncommuting source directions and omitted-contact errors visible. The stencil check verifies the quadratic-kernel commutator and a nonzero nonlinear-potential defect.
@@ -23,5 +24,7 @@ The second-batch pair check verifies conditional block factorization for a range
 The third-batch reflection check enumerates all 512 configurations of a three-by-three planar free graph. It checks a positive signed connected projection using a distinct, nonsaturating auxiliary probe, while every individual connected entry is negative. Two repeated-site representations verify exact cancellation between a nonzero Wick form and its contact cumulant. The plane Wick constants and separated-source bounds have independent analytic reviews rather than additional numerical copies of their proofs.
 
 The fourth-batch Eg check enumerates all 4096 configurations of an actual free three-by-two-by-two nearest-neighbor box, and checks three exact transfer eigenvectors at three rational values of `exp(2 beta)`. The associated proofs establish the signed-Wick obstruction at every positive coupling and an unbounded norm-to-Wick ratio on an infinite strip; no critical extrapolation is made from the finite check. The translation check uses exact Fraction arithmetic for derivative stencils of orders two through twenty, plus a Laurent-polynomial calculation of a nonzero real fourth-order translation residual. The Lee–Yang check enumerates four finite ferromagnets with positive probes and verifies even-moment defect bounds through order twelve; it also records the exact repeated-label audit `944 > 630` for a raw-remaining-moment formula that must not be used as printed.
+
+The fifth-batch current check uses K = log 2 and exactly sums each edge multiplicity into zero, positive-even and odd states with weights 1, 1/4 and 3/4. Four graphs, including the three-dimensional unit cube, give twenty-five edge-response and finite-energy checks and eighty-two nonempty deleted-vertex-set checks. The source-cluster open-edge bound is included. All arithmetic is rational; there is no multiplicity cutoff. The infinite tree-branch formula is independently proved, and its first ten exact ratios are recorded. These finite checks do not estimate a critical source-occupation exponent.
 
 These checks verify signs, coefficients, and explicit counterexamples. Infinite-volume arguments, non-tightness, distribution-space transfer, and any conditional continuum implication are proved in the linked mathematical notes; no finite check is presented as their replacement.

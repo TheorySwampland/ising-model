@@ -4,6 +4,8 @@
 
 ## 1. 条件及结论
 
+**第五批接续。** [power-tightness.md](power-tightness.md) 已证明固定幂全族紧性供给任何 law 子极限的二点衰减上界，从而满足本稿的条件 (1.1)。在这个全尺度前提下，完整聚类无需等待精确 Riesz 等式；若仅有方差规范的非零子序列场，或仅有任意稀疏尺度局部控制，则未由该论证证明 (1.1)。本稿以下条件传递证明保留原貌。
+
 设 \(\Phi_a\Rightarrow\Phi\) 沿一个固定索引范围成立。全部 Schwartz 混合矩、一致可积性及共同半范数由 [review-neighbor-moment.md](review-neighbor-moment.md) 提供。连续平移不变性由精确格点平移及移动探针界传递，见 [translation-restoration.md](translation-restoration.md)；此步对子序列极限也成立。
 
 只要极限二点型满足
