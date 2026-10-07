@@ -1,0 +1,127 @@
+{
+  "unit": "Ising 3.3.1",
+  "date": "2026-10-07",
+  "baseline": "874d79e46dae54191e2227a9a500a8901da04b24",
+  "obligation": "O3",
+  "scope": "One-sided unnormalized fourth-defect persistence under real weakening, its original-current rare-destruction bound, and the actual critical microscopic-hole consequence. No positive limiting defect or longer variance-deletion horizon.",
+  "result": [
+    "Dtilde >= D (1-sqrt(3 T (V-Vtilde)/(10 D^2)))_+^2, with original T=kappa6, for decreased nonnegative couplings and source coefficients.",
+    "Original Q deletion: E D_deleted / D >= (1-sqrt(3T/(20DV)))_+^2; a fixed-factor downward defect jump has probability O(sqrt(delta)).",
+    "An independent heavy-source family proves the square-root variance-cost and rare-jump orders cannot be uniformly improved.",
+    "For the prescribed smooth critical cubic source, every modification covered by a ball of radius o(N^(1/4)) preserves at least (1-o(1)) of the original unnormalized D, uniformly in its position. No matching upper bound is asserted.",
+    "The previous variance budget controls an ever-hit downward-defect event on the narrower horizon 4^m sqrt(delta)->0; its variance horizon remains unimproved.",
+    "The next Taylor coefficient gives the exact eighth-order deletion balance. A source-reset process satisfying the first and sixth balances fails this eighth identity, so it is not an Ising-deletion counterexample."
+  ],
+  "hypothesis": [
+    "Finite free zero-field pair ferromagnet; finite nonnegative interactions; nonzero nonnegative original source.",
+    "Weakened interactions and coefficients only decrease; there is no surviving-coupling retuning or source variance renormalization.",
+    "The current hole is the actual sourced-plus-vacuum full marked component with ordered G-weighted pairs and repeated labels.",
+    "Critical statement uses the original infinite free state, fixed f>=0 in C_c^infinity, and fixed-source free outer exhaustion before any source-scale limit.",
+    "The critical lower bound is relative and one-sided; it does not assert a positive Binder constant or a matching upper perturbation bound."
+  ],
+  "primary": [
+    {
+      "authors": "Charles M. Newman; Wei Wu",
+      "doi": "10.1007/s00220-019-03453-0",
+      "url": "https://link.springer.com/article/10.1007/s00220-019-03453-0",
+      "location": "Section 1 first paragraph; Proposition 13 and proof",
+      "used": "Nonnegative weighted Ising Lee-Yang property and paired product. Sixth power-sum inequalities and magnetic Jensen bounds are explicitly derived here; no zero ordering is imported."
+    },
+    {
+      "authors": "Joel L. Lebowitz",
+      "title": "GHS and other Inequalities",
+      "journal": "Communications in Mathematical Physics 35, 87-92 (1974)",
+      "url": "https://sites.math.rutgers.edu/~lebowitz/PUBLIST/jll.pub_101.pdf",
+      "location": "Equations (1.5), (1.8); printed pages 87-88, rendered and inspected",
+      "used": "Ordinary GKS in nonnegative fields and GHS for the independently rederived pinned-source star lower bound."
+    },
+    {
+      "authors": "Michael Aizenman; Hugo Duminil-Copin",
+      "identifier": "arXiv:1912.07973v4",
+      "url": "https://arxiv.org/html/1912.07973v4",
+      "location": "Section 3; Appendix A.1-A.2; Proposition 5.1 and Theorem 5.6",
+      "used": "Finite source-switching/deletion, one-visit identity, and d>2 beta<=beta_c susceptibility estimates only. No four-dimensional limit theorem."
+    }
+  ],
+  "prior": [
+    {
+      "path": "work/replica-deletion-iteration.md",
+      "git_blob": "1f86ff555e55b3428ede262d2fde9a10c2028ce3",
+      "used": "Inspected full local proof, remote sixth/iteration range; exact generating identity and previous 4^m bound. Its unchanged checker is replayed."
+    },
+    {
+      "path": "work/screened-deletion-response.md",
+      "git_blob": "40f45841803330e05faa715bf47a154973f7d300",
+      "used": "Sections 1-3 only: boundary-vertex whole-source screen and actual critical source envelope; no later IIC or history claim imported."
+    },
+    {
+      "path": "work/pinned-ghs-macroscopic-defect.md",
+      "git_blob": "1f87808f431124106d803016a70bf63693fd09af",
+      "used": "Section 1, equations (3)-(6): source-star and delta>=V/W^2; full needed derivation reconstructed."
+    }
+  ],
+  "verification": {
+    "kind": "Written derivation and mathematical self-review with separately organized exact finite calculations; not independent mathematical or formal certification.",
+    "file": {
+      "work/magnetic-resolvent-defect-persistence.md": {
+        "bytes": 19636,
+        "sha256": "22d89d1624d96e7e01b67a6ae6c1cf475ca62405887280fc4117324e1b5238ab",
+        "git_blob": "b4f2d23e84d25ab57415459d223c74e995b8860c"
+      },
+      "work/review-magnetic-resolvent-defect-persistence.md": {
+        "bytes": 6653,
+        "sha256": "0b61e5e598d8e084af1d3c0b2499d4727795f00751ea410f59fbf47ba24dba51",
+        "git_blob": "d6c7cbd3023f6231d26710c99501aded7d77c3a4"
+      },
+      "checks/check_magnetic_resolvent_persistence.py": {
+        "bytes": 13949,
+        "sha256": "f962e49425c694646d850845a0b0633cc47db8ab94facae756a41b8581f4e56e",
+        "git_blob": "5652284ce27da7e67ab1432c445fd4a63488fec9"
+      },
+      "output/magnetic-resolvent-persistence-checks.json": {
+        "bytes": 17111,
+        "sha256": "ab97bdc1e6c82667754a9557ebeacd19eaca0f77514590f929ef01559cb4bbf0",
+        "git_blob": "fea98acb3d195efc3b57790f8f68d87641c6248b"
+      }
+    },
+    "dependency": {
+      "checks/check_replica_deletion_iteration.py": {
+        "bytes": 13405,
+        "sha256": "06573c7289da801781303aeacc376d2a4041e2d2ba57f1e66765a98e781098ac",
+        "git_blob": "076e9664382ab0cc20a41dcfda78d0f0108ba8c5"
+      },
+      "checks/check_separator_contact_signature.py": {
+        "bytes": 19125,
+        "sha256": "b5a6410041d5229b25a50eff1a87e9673f855a732871e58c455963b5e0362bcc",
+        "git_blob": "9ab3874619ff610ade05e265ad67327175dabafe"
+      }
+    },
+    "models": 9,
+    "counts": {
+      "current_record_persistence": 354,
+      "deterministic_vertex_weakenings": 374,
+      "edge_weakenings": 68,
+      "induced_spin_parity_moment_equalities": 1870,
+      "magnetic_order_checks": 784,
+      "one_step_destruction_bounds": 315,
+      "sequential_ever_hit_bounds": 88,
+      "sixth_eighth_and_annealed_checks": 105,
+      "source_weakenings": 18
+    },
+    "paired_product_algebra": {
+      "rational_identities": 44,
+      "scope": "Finite paired products are algebra tests, not asserted Ising laws."
+    },
+    "heavy_source_fixtures": 6,
+    "negative_control": [
+      "No deterministic upper D monotonicity is assumed.",
+      "The sequential ever-hit flag is not replaced by the final defect.",
+      "Artificial resets are not current deletion and fail the eighth identity.",
+      "The full cube is spin/parity verification only, not raw-current enumeration."
+    ],
+    "eighth_balance_guard": "The artificial source-reset process has residual -60(n-1)(n-2)/n^3, whereas actual finite current laws satisfy the equality.",
+    "run": "Initial final and repeat reports agree byte-for-byte; the preceding replica checker also reproduces its unchanged report. Isolated patch replay recorded in external manifest."
+  },
+  "remaining_gap": "No improved 4^m upper horizon and no original critical positive macroscopic variance response or fourth-defect lower limit. O1-O5 remain open.",
+  "publication": "Not published in this turn at record creation: available GitHub actions are reads; ordinary Git failed local DNS. Five new files only. No peer or old verifier changed; full-checkout consistency and central generation unrun."
+}
