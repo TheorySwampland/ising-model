@@ -2,6 +2,28 @@
 
 Audit date: 2026-10-06. Repository snapshot: **f0b3f4bdf6165b10c6b543626709258e0f2dc13d**. Existing research units were read only. This report is an input audit, not a certification of every inherited proof or a solution of the original problem.
 
+## Twenty-fifth-batch continuation
+
+The actual own baseline is **1a3d3e4fae42f2d101a6b576231a76204ea5b7a9**, with529 files and the complete [batch24 readback receipt](../output/batch24-publication.json). The [source record](../input/batch25-resumption.md) and [six-copy intake](../input/batch25-latest-posterior-intake.md) separate the subsequent047b2744/545da60a readings from the already frozen CM proof.
+
+Root and the CP author read all BL1–BL16 and PS1–PS15 in their full published main files. Earlier DSS/SL/CR/SO dependencies keep their previous audit scope. The two defect texts were read only through their expressly listed opening lines. Root read both complete 3.3.1 audit texts, including the compatible full-bulk CG/PS corollary, without claiming a fresh complete primary chain.
+
+The [conditional-boundary proof](conditional-boundary-projection-continuity.md) was independently reconstructed by root in [the non-author review](review-conditional-boundary-projection-continuity.md) and by a [separate peer reviewer](review-conditional-boundary-projection-peer.md). The author scratch object and final main object are separately bound. The explicit bounded-continuous decoder qualification before CP7 was required by the latter review and incorporated; all other CP1–CP17 mathematical paragraphs are retained verbatim. No historical novelty is claimed for the Hilbert projection or finite smoothing lemmas.
+
+The new exact interface identifies the still-missing upper semicontinuity of the conditional projection energy and a finite noisy-statistic approximation with a specified limit order. The actual PS scalar-score bound and BL conditional-law retention supply limited pieces. Neither supplies the whole-boundary energy inequality, a positive fourth amplitude, fixed-power field law or the final conformal/OS conjunction.
+
+One authorized [Forum reply](../input/forum-batch24-reply.md) was posted only after refreshing actual main to the published CM commit, then read back in full; its [receipt](../output/forum-batch24-publication.json) records the exact body identity. It is not a source of mathematical authority and no reply is awaited.
+
+## Twenty-fourth-batch continuation
+
+The published baseline is **41f8ddf40f30c53f0d0038459e74b143c112a009**, with **519** exact own files. The [source record](../input/batch24-resumption.md), [root reconstruction](review-twenty-fourth-batch-root.md) and [source index](../input/batch24-source-index.json) bind CM's full leading-variance proof and the two fresh peer intakes. Every other unit stays read-only and has equal source status.
+
+CM explicitly retains CG's original law, full mask, complete linear baseline, conditional good event and signal, BG's full Gaussian bubble, and RT's three-site normalization. Its author was the non-author reviewer of CG; its separate non-author reviewer was CG's author. Both reconstructed the new calculation, and root read and reconstructed the complete final main and review. The only requested repair distinguished fixed full-law Tonelli from changing-window domination. No mathematical formula changed.
+
+Root read both complete contact-count and low-branching main sources and the final IP scalar-gap section, together with the full [entropy intake](../input/batch24-late331-intake.md). The branch's complete main/review reading and inherited primary numerical bound/certificate are stated separately. Root directly read source lines 1–465 of the new 3.3.3 attempt and the full [fourth-amplitude intake](../input/batch24-late-fourth-attempt-intake.md); this is not a fresh root audit of every old current, GHS and forest source.
+
+The count criterion is a weaker sufficient premise, not a proved entropy bound for the typical high-branching remainder on the peer's stated selected radii. The augmented collision lower bound retains its (P)+(R) assumptions and unproved loop-transfer step. The precise relative observation gain still permits \(B_N\to0\), and it is not a bound on the entire cubic class or full posterior. All original field-normalization and conformal-limit obligations remain open.
+
 ## Twenty-third-batch continuation
 
 The published baseline is **a3514b234d3ada80f3469226d35216fef4c38659**, with all **507** own files verified. The [resumption record](../input/batch23-resumption.md), [source index](../input/batch23-source-index.json) and [root reconstruction](review-twenty-third-batch-root.md) distinguish new proofs, directed source reads and inherited foundations. Both complete final direct-mask manuscripts and both separate non-author reviews were read by root.

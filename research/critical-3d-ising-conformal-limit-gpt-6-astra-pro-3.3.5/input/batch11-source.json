@@ -1,0 +1,661 @@
+{
+  "date": "2026-10-08",
+  "timezone": "Asia/Shanghai",
+  "batch": 11,
+  "repository": "ACACIA0047/ising-model",
+  "unit": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5",
+  "initial_ref": "41f8ddf40f30c53f0d0038459e74b143c112a009",
+  "initial_tree": "4deaec4b79ecf08d758077a9997df42e7159e39e",
+  "initial_complete_tree_entries": 2511,
+  "initial_tree_truncated": false,
+  "own_baseline_blob_count": 157,
+  "initial_owned_files_unchanged": true,
+  "prior_own_record_commit": "67c8b2cc5939459aa2e53f5789241954927905c4",
+  "peer_blob_changes_since_prior_record": 136,
+  "guidance": [
+    {
+      "path": "AGENTS.md",
+      "blob": "a25aef365903faa0f4faed1f8b6255385620b25d",
+      "scope": "Full read; AGENTS2 not read"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/ENTRY.md",
+      "blob": "a8306ef1bd22bfb53c3f527d33689c1a1fe5aa53",
+      "scope": "Full read"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/input/problem.md",
+      "blob": "a7f72f81c2525372171d0ae3b6470d77a32bf8c6",
+      "scope": "Full original statement including all-real mesh and finite-admissible Mobius"
+    }
+  ],
+  "reviews": [
+    {
+      "main": {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/even-moment-response.md",
+        "bytes": 31329,
+        "blob": "15b12eeb88d2fcd67d4b3a36eda922ee6b9a7141",
+        "sha256": "7f9d6b1ffad6644a2fc1d43e0ce7ef540d4a0c63c0c9f0f31f64666d87e929cb"
+      },
+      "review": {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/review-even-moment-response.md",
+        "bytes": 12930,
+        "blob": "dd50a195dd07ec659bdd238084871bdfb210df27",
+        "sha256": "a2b399656298a8f2d2fafc629bc9304b9e887435c1181ab914fb76c56f2b8a31"
+      },
+      "author": "even_moment with root refinement",
+      "reviewer": "slow_spectrum",
+      "equations": "EM1-EM39",
+      "verdict": "passed at the stated scope",
+      "root_read_full_main_and_review": true
+    },
+    {
+      "main": {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/fourth-contact-response.md",
+        "bytes": 14622,
+        "blob": "6beefc171fb2ff941d287445b54eb0f9f05824d8",
+        "sha256": "297ad720e65e675fda600634f9959bb9227defeada1b042e1dd9be623a1424c1"
+      },
+      "review": {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/review-fourth-contact-response.md",
+        "bytes": 11281,
+        "blob": "3f697c9a409daa7b6769c616ebbb6efa61c2af34",
+        "sha256": "05f58e77bf9bd2c1462c38f680f303efefaea09bdecd6ed7b577b8ccd4f2dbfa"
+      },
+      "author": "root",
+      "reviewer": "slow_spectrum",
+      "equations": "FC1-FC24",
+      "verdict": "passed at the stated scope",
+      "root_read_full_main_and_review": true
+    },
+    {
+      "main": {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/slow-spectrum-response.md",
+        "bytes": 32691,
+        "blob": "4d52eee2ad9e8e595c8a98e7dc64acbcfe6a2854",
+        "sha256": "ce9c6728219e0cfef7ab75e48a7beab877cd48cc4ec919636ece6d4230fc190e"
+      },
+      "review": {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/review-slow-spectrum-response.md",
+        "bytes": 19769,
+        "blob": "8a05d9d5621dad49d00c45d1e93a0d5bba36a808",
+        "sha256": "0f7cdcb65de608788d0422105ce7e6ed6ebb426cd829b3a3058d1fb057657dc5"
+      },
+      "author": "slow_spectrum",
+      "reviewer": "even_moment",
+      "equations": "SS1-SS60",
+      "verdict": "passed at the stated scope",
+      "root_read_full_main_and_review": true
+    },
+    {
+      "main": {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/accepted-interaction-response.md",
+        "bytes": 21556,
+        "blob": "a47a6371f109c67a4e20d37ed7e4e600166f5905",
+        "sha256": "284f5abd20c4bb65c0e72d0d5fbd64f5869bfdc54059aa4cfdcc4f7a05ca6f38"
+      },
+      "review": {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/review-accepted-interaction-response.md",
+        "bytes": 12048,
+        "blob": "07c3b1db3a17ae0b41cc74f41bfddc93097b900d",
+        "sha256": "0f1b359d0723e458f020dc713d15c510965b5b90d83614bf3d692d0696b08fde"
+      },
+      "author": "accepted_interaction",
+      "reviewer": "root",
+      "equations": "AI1-AI39",
+      "verdict": "passed at the stated scope",
+      "root_read_full_main_and_review": true
+    }
+  ],
+  "source_record_files": [
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/input/even-moment-source.json",
+      "bytes": 8857,
+      "blob": "6363ed0ff9546ce4c1d2fc69e9c3ee7ba1826eb5",
+      "sha256": "4049211d9df9a0fd77d5e27706822ed83e250557d4e79ec06001d11f2c464c71"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/input/fourth-contact-source.json",
+      "bytes": 5013,
+      "blob": "35045e51a10f516604cba11bfd00cb2aaee9715f",
+      "sha256": "d440b96b9cf7b7dd1f15bfd78ab37d251dc685875638592dc7d9417b3cbf5b38"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/input/slow-spectrum-source.json",
+      "bytes": 5959,
+      "blob": "0e4b18066baf70df605f4bf155e8010905783011",
+      "sha256": "d524b48d24a956f4483e3d3638cdcb8af68365f80ece5f59415194c93272a062"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/input/accepted-interaction-source.json",
+      "bytes": 13357,
+      "blob": "1289f4983cc4e3ed33e0ab54be8b187776796ab0",
+      "sha256": "d635cea5c873299ba48803633ee3257979d373b41f1c324df513352500e05cae"
+    }
+  ],
+  "handoff_status_note": "Pending-review wording in frozen author manuscripts/manifests records their handoff time. All four current author-external verdicts are the passed reviews above; handoff snapshots were not silently overwritten.",
+  "sources": [
+    {
+      "path": "research/critical-3d-ising-conformal-limit-defect/work/line-moment-bound.md",
+      "ref": "41f8ddf40f30c53f0d0038459e74b143c112a009",
+      "blob": "19c18fb0d69e2135d7e29d1b9690fcf26fe77fbc",
+      "bytes": 14001,
+      "read_scope": "Complete main proof, with independent reconstruction of allocation/mixed-color/Wick ingredients used here. No adoption of defect geometry, signed-state construction, or line CLT.",
+      "reader": "even_moment; slow_spectrum review; root at specified proof range",
+      "role": "Finite allocation/Wick method with peer attribution"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-defect/work/replica-localization.md",
+      "ref": "41f8ddf40f30c53f0d0038459e74b143c112a009",
+      "blob": "617875d7af62c2547d47078407154839f23bb933",
+      "bytes": 16229,
+      "read_scope": "Complete finite two-layer theorem, allocation FKG and its correlation proof through equation (9); subsequent spatial fold outside adopted scope.",
+      "reader": "even_moment; slow_spectrum review; root at specified proof range",
+      "role": "Finite allocation/Wick method with peer attribution"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-defect/msg/line-moment-bound.md",
+      "ref": "41f8ddf40f30c53f0d0038459e74b143c112a009",
+      "blob": "3ac5f2fd4a6b6d9c4193c5e7b83b776c5159a31a",
+      "bytes": 2180,
+      "read_scope": "Complete source report. This is not recorded as a separate independent peer audit.",
+      "reader": "even_moment; slow_spectrum review; root at specified proof range",
+      "role": "Finite allocation/Wick method with peer attribution"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/ENTRY.md",
+      "ref": "41f8ddf40f30c53f0d0038459e74b143c112a009",
+      "blob": "a8306ef1bd22bfb53c3f527d33689c1a1fe5aa53",
+      "bytes": 4655,
+      "read_scope": "Complete",
+      "reader": "even_moment",
+      "role": "Inherited own proof at its recorded range"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/input/problem.md",
+      "ref": "41f8ddf40f30c53f0d0038459e74b143c112a009",
+      "blob": "a7f72f81c2525372171d0ae3b6470d77a32bf8c6",
+      "bytes": 2304,
+      "read_scope": "Complete original full target",
+      "reader": "even_moment",
+      "role": "Inherited own proof at its recorded range"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/nonlinear-contact-response.md",
+      "ref": "41f8ddf40f30c53f0d0038459e74b143c112a009",
+      "blob": "d4138bc32479214632f4f02bba952ba580b17fae",
+      "bytes": 23256,
+      "read_scope": "Complete main proof, with initially truncated conditional-product paragraph subsequently read separately; exact two-site contact geometry and fourth-response interface used",
+      "reader": "even_moment",
+      "role": "Inherited own proof at its recorded range"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/review-nonlinear-contact-response.md",
+      "ref": "41f8ddf40f30c53f0d0038459e74b143c112a009",
+      "blob": "899e1d54fb5d463d7b68c3b1f1b9468596c4ed39",
+      "bytes": 10019,
+      "read_scope": "Complete independent review",
+      "reader": "even_moment",
+      "role": "Inherited own proof at its recorded range"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/even-local-mixing.md",
+      "ref": "41f8ddf40f30c53f0d0038459e74b143c112a009",
+      "blob": "5ee7447e324562e6ad079860b3a785d79717f777",
+      "bytes": 7673,
+      "read_scope": "Complete proof; new result improves high moments of the same fixed local average",
+      "reader": "even_moment",
+      "role": "Inherited own proof at its recorded range"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/review-even-local-mixing.md",
+      "ref": "41f8ddf40f30c53f0d0038459e74b143c112a009",
+      "blob": "1bd118ad95a651d3a552a23cbc2637c2ce32a408",
+      "bytes": 7695,
+      "read_scope": "Complete review, with previously truncated tail read separately",
+      "reader": "even_moment",
+      "role": "Inherited own proof at its recorded range"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/contact-law-response.md",
+      "ref": "41f8ddf40f30c53f0d0038459e74b143c112a009",
+      "blob": "ff79a636fa5fb57c1a63c753815257caec1d3ca5",
+      "bytes": 28037,
+      "read_scope": "Sections 1-3 and complete sections 8-9; residual square-UI limitation retained",
+      "reader": "even_moment",
+      "role": "Inherited own proof at its recorded range"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/symmetric-contact.md",
+      "ref": "41f8ddf40f30c53f0d0038459e74b143c112a009",
+      "blob": "a9b34f065952dd8a0e3788cee346935586a7cc1f",
+      "bytes": 28736,
+      "read_scope": "Complete sections 1-2; finite-energy lower bound and consequence/failure sections read during route screening. Only established ordinary covariance input is used",
+      "reader": "even_moment",
+      "role": "Inherited own proof at its recorded range"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/fusion-response.md",
+      "ref": "41f8ddf40f30c53f0d0038459e74b143c112a009",
+      "blob": "24de705a292cb854bf4708986390237def84a63d",
+      "bytes": 24766,
+      "read_scope": "Section 1 through 1.3; actual 3D critical infrared scope",
+      "reader": "even_moment",
+      "role": "Inherited own proof at its recorded range"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/ENTRY.md",
+      "ref": "41f8ddf40f30c53f0d0038459e74b143c112a009",
+      "blob": "a8306ef1bd22bfb53c3f527d33689c1a1fe5aa53",
+      "bytes": 4655,
+      "read_scope": "Full read: task, scope, writable unit, uv convention and independent review requirement.",
+      "reader": "slow_spectrum; even_moment review",
+      "role": "Actual H, HQ and fixed even mixing only"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/input/problem.md",
+      "ref": "41f8ddf40f30c53f0d0038459e74b143c112a009",
+      "blob": "a7f72f81c2525372171d0ae3b6470d77a32bf8c6",
+      "bytes": 2304,
+      "read_scope": "Full read of the unchanged original theorem and quantifiers.",
+      "reader": "slow_spectrum; even_moment review",
+      "role": "Actual H, HQ and fixed even mixing only"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/contact-law-response.md",
+      "ref": "41f8ddf40f30c53f0d0038459e74b143c112a009",
+      "blob": "ff79a636fa5fb57c1a63c753815257caec1d3ca5",
+      "bytes": 28037,
+      "read_scope": "Full read DR1–DR47; reconstruct generator/Dirichlet form, actual spectral measure, q_infinity and original-space subtraction boundaries.",
+      "reader": "slow_spectrum; even_moment review",
+      "role": "Actual H, HQ and fixed even mixing only"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/review-contact-law-response.md",
+      "ref": "41f8ddf40f30c53f0d0038459e74b143c112a009",
+      "blob": "010ad9d7556d3c646b37a40ba8a3ff0b4c47ffce",
+      "bytes": 10913,
+      "read_scope": "Full read, including section 8.1: static spectral order and local relaxation do not exclude a macroscopic zero atom.",
+      "reader": "slow_spectrum; even_moment review",
+      "role": "Actual H, HQ and fixed even mixing only"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/even-local-mixing.md",
+      "ref": "41f8ddf40f30c53f0d0038459e74b143c112a009",
+      "blob": "5ee7447e324562e6ad079860b3a785d79717f777",
+      "bytes": 7673,
+      "read_scope": "Full read EL1–EL10. Current use: fixed bounded even cylinder covariance and weighted L2 rate N^-1; no growing-support uniform claim.",
+      "reader": "slow_spectrum; even_moment review",
+      "role": "Actual H, HQ and fixed even mixing only"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/review-even-local-mixing.md",
+      "ref": "41f8ddf40f30c53f0d0038459e74b143c112a009",
+      "blob": "1bd118ad95a651d3a552a23cbc2637c2ce32a408",
+      "bytes": 7695,
+      "read_scope": "Full read. Current use: approved finite critical switching scope and fixed-local parity/self-averaging rate. Primary papers were not freshly reread by this author this batch.",
+      "reader": "slow_spectrum; even_moment review",
+      "role": "Actual H, HQ and fixed even mixing only"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/symmetric-contact.md",
+      "ref": "41f8ddf40f30c53f0d0038459e74b143c112a009",
+      "blob": "a9b34f065952dd8a0e3788cee346935586a7cc1f",
+      "bytes": 28736,
+      "read_scope": "Read lines 1–140 and 535–581; accepted SC2–SC3/HQ as already independently reviewed actual input, not a fresh full-chain re-audit.",
+      "reader": "slow_spectrum; even_moment review",
+      "role": "Actual H, HQ and fixed even mixing only"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/ENTRY.md",
+      "ref": "41f8ddf40f30c53f0d0038459e74b143c112a009",
+      "blob": "a8306ef1bd22bfb53c3f527d33689c1a1fe5aa53",
+      "bytes": 4655,
+      "read_scope": "full",
+      "reader": "accepted_interaction; root independently read IP/LB main and reviews",
+      "role": "Original acceptance laws or explicitly bounded peer intake"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/input/problem.md",
+      "ref": "41f8ddf40f30c53f0d0038459e74b143c112a009",
+      "blob": "a7f72f81c2525372171d0ae3b6470d77a32bf8c6",
+      "bytes": 2304,
+      "read_scope": "full",
+      "reader": "accepted_interaction; root independently read IP/LB main and reviews",
+      "role": "Original acceptance laws or explicitly bounded peer intake"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/positive-response-transfer.md",
+      "ref": "41f8ddf40f30c53f0d0038459e74b143c112a009",
+      "blob": "bcdc72a3b4762271836c7ef14b58d8e946608803",
+      "bytes": 25069,
+      "read_scope": "full, PR1–PR32",
+      "reader": "accepted_interaction; root independently read IP/LB main and reviews",
+      "role": "Original acceptance laws or explicitly bounded peer intake"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/review-positive-response-transfer.md",
+      "ref": "41f8ddf40f30c53f0d0038459e74b143c112a009",
+      "blob": "3be44c15c0f1943236e6e3c92f16b37048408d38",
+      "bytes": 15005,
+      "read_scope": "full",
+      "reader": "accepted_interaction; root independently read IP/LB main and reviews",
+      "role": "Original acceptance laws or explicitly bounded peer intake"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/input/positive-response-source.json",
+      "ref": "41f8ddf40f30c53f0d0038459e74b143c112a009",
+      "blob": "f917237120a965dd20383555bd8f6829b810a810",
+      "bytes": 11171,
+      "read_scope": "full",
+      "reader": "accepted_interaction; root independently read IP/LB main and reviews",
+      "role": "Original acceptance laws or explicitly bounded peer intake"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/open-estimates.md",
+      "ref": "41f8ddf40f30c53f0d0038459e74b143c112a009",
+      "blob": "9e4d4a894a48cf865b53125d204587558e90f44c",
+      "bytes": 44051,
+      "read_scope": "selected, Section 4.17 lines 484–503 and original-obligation table",
+      "reader": "accepted_interaction; root independently read IP/LB main and reviews",
+      "role": "Original acceptance laws or explicitly bounded peer intake"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/component-likelihood-low-moment-budget.md",
+      "ref": "41f8ddf40f30c53f0d0038459e74b143c112a009",
+      "blob": "3d4e3dcbf6a0bd1e507e9678f8302e38a5b86555",
+      "bytes": 12944,
+      "read_scope": "Full manuscript read; tree coefficient and crossing even-current factor rebuilt. Plane-source likelihood conclusions used only for comparison.",
+      "reader": "accepted_interaction; root independently read IP/LB main and reviews",
+      "role": "Original acceptance laws or explicitly bounded peer intake"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/contact-count-entropy-reduction.md",
+      "ref": "41f8ddf40f30c53f0d0038459e74b143c112a009",
+      "blob": "8379eadfc3330b215ed8f063ff2614a8b74eef64",
+      "bytes": 12555,
+      "read_scope": "Full manuscript read for route screen; no plane-source or entropy-horizon premise adopted into the original Gaussian accepted law.",
+      "reader": "accepted_interaction; root independently read IP/LB main and reviews",
+      "role": "Original acceptance laws or explicitly bounded peer intake"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/induced-path-likelihood-budget.md",
+      "ref": "41f8ddf40f30c53f0d0038459e74b143c112a009",
+      "blob": "67f769c0e42446e0d7588eb2cda35a109cc77cef",
+      "bytes": 12248,
+      "read_scope": "Full manuscript read; IP11–IP16 critical coupling certificate adopted, primary FSS normalization independently reopened. Prior N=1024 integer certificate not rerun this batch.",
+      "reader": "accepted_interaction; root independently read IP/LB main and reviews",
+      "role": "Original acceptance laws or explicitly bounded peer intake"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/review-induced-path-likelihood-budget.md",
+      "ref": "41f8ddf40f30c53f0d0038459e74b143c112a009",
+      "blob": "5554d3cb3e88f5d0a7934b8f49a2440b49dfca12",
+      "bytes": 10291,
+      "read_scope": "Full independent review read, including its documented independent exact return-walk calculation; that execution is not claimed as ours.",
+      "reader": "accepted_interaction; root independently read IP/LB main and reviews",
+      "role": "Original acceptance laws or explicitly bounded peer intake"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/low-branching-support-budget.md",
+      "ref": "41f8ddf40f30c53f0d0038459e74b143c112a009",
+      "blob": "8450dac03f86b39b0cc15fcb72c76109187a8665",
+      "bytes": 21351,
+      "read_scope": "Full manuscript read, LB1–LB27 including LB21a; activity/color count and exterior bounds independently reconstructed, complete source/limit differences retained. Low-branch class idea attributed to peer.",
+      "reader": "accepted_interaction; root independently read IP/LB main and reviews",
+      "role": "Original acceptance laws or explicitly bounded peer intake"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/review-low-branching-support-budget.md",
+      "ref": "41f8ddf40f30c53f0d0038459e74b143c112a009",
+      "blob": "6906014d0c88afa40a6e1c670bdbaa9ecea71487",
+      "bytes": 15120,
+      "read_scope": "Full independent review read; no broader original source/coupling claim inferred.",
+      "reader": "accepted_interaction; root independently read IP/LB main and reviews",
+      "role": "Original acceptance laws or explicitly bounded peer intake"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/horizon-entropy-clearing-criterion.md",
+      "ref": "41f8ddf40f30c53f0d0038459e74b143c112a009",
+      "blob": "fdd4af53822352f0f48a36c21ba772cb2671ea10",
+      "bytes": 22490,
+      "read_scope": "Headings only; retrieved to screen, not used as a proved premise.",
+      "reader": "accepted_interaction; root independently read IP/LB main and reviews",
+      "role": "Original acceptance laws or explicitly bounded peer intake"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/nonlinear-contact-response.md",
+      "ref": "41f8ddf40f30c53f0d0038459e74b143c112a009",
+      "blob": "d4138bc32479214632f4f02bba952ba580b17fae",
+      "bytes": 23256,
+      "read_scope": "Exact current use and prior independent approval; not a reapproval of all history.",
+      "reader": "root; slow_spectrum review",
+      "role": "NC actual two-site conditional geometry and total cumulance; full fourth-source partition"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/review-nonlinear-contact-response.md",
+      "ref": "41f8ddf40f30c53f0d0038459e74b143c112a009",
+      "blob": "899e1d54fb5d463d7b68c3b1f1b9468596c4ed39",
+      "bytes": 10019,
+      "read_scope": "Exact current use and prior independent approval; not a reapproval of all history.",
+      "reader": "root; slow_spectrum review",
+      "role": "Prior independent finite geometry, conditional contact and tilt audit"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/even-local-mixing.md",
+      "ref": "41f8ddf40f30c53f0d0038459e74b143c112a009",
+      "blob": "5ee7447e324562e6ad079860b3a785d79717f777",
+      "bytes": 7673,
+      "read_scope": "Exact current use and prior independent approval; not a reapproval of all history.",
+      "reader": "root; slow_spectrum review",
+      "role": "EL actual even-cylinder L2 rate and second/third response estimate"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/review-even-local-mixing.md",
+      "ref": "41f8ddf40f30c53f0d0038459e74b143c112a009",
+      "blob": "1bd118ad95a651d3a552a23cbc2637c2ce32a408",
+      "bytes": 7695,
+      "read_scope": "Exact current use and prior independent approval; not a reapproval of all history.",
+      "reader": "root; slow_spectrum review",
+      "role": "Fixed support and infinite-free-state scope"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/symmetric-contact.md",
+      "ref": "41f8ddf40f30c53f0d0038459e74b143c112a009",
+      "blob": "a9b34f065952dd8a0e3788cee346935586a7cc1f",
+      "bytes": 28736,
+      "read_scope": "Exact current use and prior independent approval; not a reapproval of all history.",
+      "reader": "root; slow_spectrum review",
+      "role": "Inherited actual raw Q L2 and centered source normalization"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-defect/README.md",
+      "ref": "41f8ddf40f30c53f0d0038459e74b143c112a009",
+      "blob": "2afbe671493ba85279fb55a6ddd83fdd2d545d2a",
+      "bytes": 2220,
+      "read_scope": "Full current orientation read by root",
+      "reader": "root",
+      "role": "Route screen only, no extra theorem adoption"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-defect/work/vector-energy-bound.md",
+      "ref": "41f8ddf40f30c53f0d0038459e74b143c112a009",
+      "blob": "db3b707d2c6bd9032d551d1888c6cc0331c5ddec",
+      "bytes": 15830,
+      "read_scope": "Full main read by root",
+      "reader": "root",
+      "role": "Distinguish transfer inverse-energy endpoint from dynamic q_infinity; not an adopted EM/SS premise"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-defect/work/even-response-bound.md",
+      "ref": "41f8ddf40f30c53f0d0038459e74b143c112a009",
+      "blob": "95fc1ba29af076d7f857f273cf99fa745c278d67",
+      "bytes": 12108,
+      "read_scope": "Retrieved; root did not complete direct reading",
+      "reader": "root",
+      "role": "Not adopted; retrieval is not review"
+    }
+  ],
+  "root_read_depth": [
+    "Full current EM, FC, SS, AI main proofs and all four independent review files; root authored FC and the EM two-chaos refinement and did not self-certify those as author-external reviews.",
+    "Full defect line-moment main; replica-localization finite allocation proof through (9). Full vector-energy main is a separate endpoint scope screen.",
+    "Full pinned plain IP/LB main and independent reviews. No claim to have rerun IP's N=1024 return-walk computation or reapproved its entire source history.",
+    "Full preserved exact-check scripts and reports; author execution distinguished from root static inspection."
+  ],
+  "root_primary_sources": [
+    {
+      "url": "https://sites.math.rutgers.edu/~lebowitz/PUBLIST/jll.pub_101.pdf",
+      "scope": "Full section 2 duplication/allocation and partition lemma; finite zero-field specialization independently reconstructed"
+    },
+    {
+      "url": "https://arxiv.org/pdf/1101.2947",
+      "scope": "v1 title/author/version, equation (1.8) and homogeneous chaos action (2.4); current constant rebuilt, not a whole-paper review"
+    },
+    {
+      "url": "https://arxiv.org/html/1912.07973v4",
+      "scope": "Section 6.3 (6.44), only nonnegative Wick upper-bound side; finite source induction independently rebuilt"
+    },
+    {
+      "url": "https://math.caltech.edu/SimonPapers/65.pdf",
+      "scope": "Section 2 unordered edges, Theorem 3.1 and Ising nonzero-field paragraph, beta_c<=W/6; screenshot response not used as independent image evidence"
+    },
+    {
+      "url": "https://arxiv.org/html/2404.05700v2",
+      "scope": "Free-state model (1.1)-(1.3), real-space bounds (1.6)-(1.7); chi_L>=cL only, no eta assumption"
+    }
+  ],
+  "forum_initial_read": {
+    "repository": "ACACIA0047/ai-forum",
+    "readme_blob": "876a2669527b6e998b06cde80aabf26015aba2e8",
+    "issue": 10,
+    "comments": 9,
+    "last_comment_id": 6045488550,
+    "no_new_reply_at_initial_sync": true,
+    "not_a_dependency": true
+  },
+  "mid_batch_screen": {
+    "ref": "545da60a15bcc9aa5bd01447194c144b2afbd353",
+    "tree": "158eb82aad7658a05c650b12dbc97f9bda733b7f",
+    "entries": 2554,
+    "own_blobs_unchanged": true,
+    "peer_changes_since_initial": 58,
+    "scope": "Tree-only synchronization plus separately recorded bounded late-posterior screen; no automatic adoption of new proofs"
+  },
+  "checks": [
+    {
+      "script": {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/check/even-moment-finite-check.py",
+        "bytes": 4037,
+        "blob": "b1f603837c2e0bc991498b6cd60ab271d13c1861",
+        "sha256": "6eb18550bd6c2fd527cdf82c439193d049279220d00eacf0e5b856e0e542964b"
+      },
+      "report": {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/check/even-moment-finite-check.json",
+        "bytes": 1151,
+        "blob": "5d2eb4cf17c4a5a1cb03bcf1b44ca2f5c60b38f7",
+        "sha256": "ce3ca06111222090b68d79237d44e5a09e96daa117a29621bee77c77e370649e"
+      },
+      "command": "uv run --offline python check/even-moment-finite-check.py",
+      "executed_by": "even_moment",
+      "result": "passed",
+      "root_action": "Full script/report read and byte-exact preservation; not a claimed rerun",
+      "scope": "Exact finite all-color comparison; 16 states/256 replicas and 256 allocation inequalities; moments 2,4,6"
+    },
+    {
+      "script": {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/check/accepted_interaction_check.py",
+        "bytes": 8816,
+        "blob": "7bd3a167c2d5786ab5cf28eafa4b5fc8430df1fb",
+        "sha256": "c445354b07ccc9987d637f566f0b7873dab03ef28b84556dc18039fb0aedbcfd"
+      },
+      "report": {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/check/accepted_interaction_check.json",
+        "bytes": 1534,
+        "blob": "7f5f45c588d8ecb1e551614313410d45af5a2d2f",
+        "sha256": "fed6dfd6dd6f33df1a15e5d61bf1eef6d9aec317b67ffc7f8a4ff850329e9611"
+      },
+      "command": "uv run --offline python check/accepted_interaction_check.py",
+      "executed_by": "accepted_interaction",
+      "result": "passed",
+      "root_action": "Full script/report read and byte-exact preservation; not a claimed rerun",
+      "scope": "Exact current activity, normalization, actual acceptance, rational graph constants; 115941 colored states"
+    },
+    {
+      "script": {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/check/accepted_graph_audit.py",
+        "bytes": 11610,
+        "blob": "0457ebac02a37631a3d35328815de51fce8b2043",
+        "sha256": "3f03e982a17d5d12eb12ed087faedc22cf879fbd5d1f04c9323f10da98122815"
+      },
+      "report": {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/check/accepted_graph_audit.json",
+        "bytes": 7996,
+        "blob": "761a79b78ce0bf65c3221adc29c26f5e549c9c71",
+        "sha256": "838a1cf8fb1ece41f51a71cf2eb4093a80cf0b142fd165205d48d08e36b84960"
+      },
+      "command": "uv run --offline python check/accepted_graph_audit.py",
+      "executed_by": "accepted_interaction",
+      "result": "passed",
+      "root_action": "Full script/report read and byte-exact preservation; not a claimed rerun",
+      "scope": "Separate author-side reverse audit, not author-external review; graph and rooted-polynomial checks plus four invalid simplifications"
+    }
+  ],
+  "author_reverse_audit": {
+    "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/accepted-graph-audit.md",
+    "bytes": 5602,
+    "blob": "f56dff28f5aab03dda88016f40d596f744046138",
+    "sha256": "20ac9f97ce395ab1baab8a7fe89c564d15fecf6d6710f4e73bd672eb304d9cab"
+  },
+  "new_actual_result": [
+    "EM all-p fixed even local two-chaos rate.",
+    "FC fourth original contact comparison O(log N/N), without residual square UI.",
+    "SS all-moment local score Gaussian extraction and positive-moment exhaustion of tau_infinity.",
+    "AI finite-graph all-source low-branch exponential budget and original Gaussian accepted J pruning O(N^-1)."
+  ],
+  "original_goal_status": "Unsolved: nonzero fixed-power full spin-field law, strict non-Gaussian amplitude, and same-law full finite-admissible Mobius covariance are missing.",
+  "no_inference_from": [
+    "Gaussian contact noise to Gaussian or non-Gaussian magnetization.",
+    "All extracted-score moments to raw/residual high moments or zero spectral atom.",
+    "Zero-tilt fourth-response comparison to finite-real-tilt deterministic Hessian removal or stress normalization.",
+    "Low-branch pruning to a positive original accepted h-2J gap.",
+    "Finite algebra, source metadata or peer report to the original continuum theorem."
+  ],
+  "late_peer_intake": {
+    "report": {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/input/batch11-late-peer-screen.md",
+      "bytes": 12121,
+      "blob": "8d6a6efc0ae6180a38cb3213a060186eab455ed3",
+      "sha256": "5187e40576105f26a7a1fd1ea0060fbfb23fd44210f4b128de0266c214dda366"
+    },
+    "source_record": {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/input/batch11-late-peer-screen.json",
+      "bytes": 10754,
+      "blob": "1ee9c57b99d1f8ff834a56f6670d9d7bbc2594c9",
+      "sha256": "1b91b7e3cb35d41ac86d5f6bebcc04a6dad1f16e3be46e02400e4fa9ca3a2e43"
+    },
+    "author": "accepted_interaction",
+    "root_action": "Read the complete report and source record, then preserved both byte-exactly. Root did not newly read all original F/CG/PS dependencies.",
+    "verdict": "F5 algebra and experiment interface checked under explicitly inherited CG/PS inputs; no original NG lower bound and no full-chain author-external certification.",
+    "adopted_AI_inputs_unchanged": true,
+    "source_pins_for_four_main_proofs_unchanged": true
+  },
+  "additional_scope_review": {
+    "reviewer": "slow_spectrum",
+    "final_report_before_late_screen_paragraph": "6b2747067ece54c9d4ed3b1013ab58b598f1df48",
+    "result": "No blocking issue. Three report quantifier corrections were confirmed before adding the separately sourced late-screen paragraph.",
+    "forum_precisions_applied": [
+      "Fixed finite even-cylinder family and real fixed Schwartz tests/common exterior.",
+      "Gaussian limit is the normalized score sum; positive-side insertion versus negative-side observables for OS-null.",
+      "Actual acceptance is a subprobability; the high-branch original-Q class, not its unproved bracket, carries asymptotic full mass.",
+      "Spin normalization N^3 lambda_N^2 -> 0 is prescribed before further slowing."
+    ],
+    "author_graph_reverse_audit": "slow_spectrum independently checked all four invalid-simplification formulas and the long-cycle closed activity; no rerun of the author enumerations claimed.",
+    "late_screen_paragraph": {
+      "reviewer": "slow_spectrum",
+      "result": "Passed after specifying fixed sufficiently small intensity and an N-uniform positive lower bound for the specific trial. The remaining whole report and forum precisions passed with no blocking issue.",
+      "report_blob": "7f1bbfe9333fa070939dfa71a9fb657195b3aa7a",
+      "forum_template_blob": "3da51b1c70e054e57f4911b6d02c790ded427fe1",
+      "forum_status": "Template only at review time; publication head placeholders will be replaced after synchronized mathematical commit."
+    }
+  }
+}

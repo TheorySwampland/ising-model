@@ -1,0 +1,85 @@
+{
+  "batch": 11,
+  "date": "2026-10-08",
+  "timezone": "Asia/Shanghai",
+  "repository": "ACACIA0047/ising-model",
+  "baseline_ref": "41f8ddf40f30c53f0d0038459e74b143c112a009",
+  "main": {
+    "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/fourth-contact-response.md",
+    "bytes": 14622,
+    "blob": "6beefc171fb2ff941d287445b54eb0f9f05824d8",
+    "sha256": "297ad720e65e675fda600634f9959bb9227defeada1b042e1dd9be623a1424c1"
+  },
+  "independent_review": {
+    "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/review-fourth-contact-response.md",
+    "bytes": 11281,
+    "blob": "3f697c9a409daa7b6769c616ebbb6efa61c2af34",
+    "sha256": "05f58e77bf9bd2c1462c38f680f303efefaea09bdecd6ed7b577b8ccd4f2dbfa"
+  },
+  "status": "FC1-FC24 passed author-external review by slow_spectrum; original goal unsolved.",
+  "new_input": {
+    "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/even-moment-response.md",
+    "bytes": 31329,
+    "blob": "15b12eeb88d2fcd67d4b3a36eda922ee6b9a7141",
+    "sha256": "7f9d6b1ffad6644a2fc1d43e0ce7ef540d4a0c63c0c9f0f31f64666d87e929cb",
+    "role": "EM24: actual contact all-Lp bound with one p-independent constant",
+    "review": {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/review-even-moment-response.md",
+      "bytes": 12930,
+      "blob": "dd50a195dd07ec659bdd238084871bdfb210df27",
+      "sha256": "a2b399656298a8f2d2fafc629bc9304b9e887435c1181ab914fb76c56f2b8a31"
+    }
+  },
+  "inherited_inputs": [
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/nonlinear-contact-response.md",
+      "ref": "41f8ddf40f30c53f0d0038459e74b143c112a009",
+      "blob": "d4138bc32479214632f4f02bba952ba580b17fae",
+      "role": "NC actual two-site conditional geometry and total cumulance; full fourth-source partition",
+      "reading_boundary": "Exact current use and prior independent approval; not a reapproval of all history."
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/review-nonlinear-contact-response.md",
+      "ref": "41f8ddf40f30c53f0d0038459e74b143c112a009",
+      "blob": "899e1d54fb5d463d7b68c3b1f1b9468596c4ed39",
+      "role": "Prior independent finite geometry, conditional contact and tilt audit",
+      "reading_boundary": "Exact current use and prior independent approval; not a reapproval of all history."
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/even-local-mixing.md",
+      "ref": "41f8ddf40f30c53f0d0038459e74b143c112a009",
+      "blob": "5ee7447e324562e6ad079860b3a785d79717f777",
+      "role": "EL actual even-cylinder L2 rate and second/third response estimate",
+      "reading_boundary": "Exact current use and prior independent approval; not a reapproval of all history."
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/review-even-local-mixing.md",
+      "ref": "41f8ddf40f30c53f0d0038459e74b143c112a009",
+      "blob": "1bd118ad95a651d3a552a23cbc2637c2ce32a408",
+      "role": "Fixed support and infinite-free-state scope",
+      "reading_boundary": "Exact current use and prior independent approval; not a reapproval of all history."
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/symmetric-contact.md",
+      "ref": "41f8ddf40f30c53f0d0038459e74b143c112a009",
+      "blob": "a9b34f065952dd8a0e3788cee346935586a7cc1f",
+      "role": "Inherited actual raw Q L2 and centered source normalization",
+      "reading_boundary": "Exact current use and prior independent approval; not a reapproval of all history."
+    }
+  ],
+  "new_proof": [
+    "Fourth source derivative is a five-variable cumulant including bounded exterior F.",
+    "Exact 6+3+4+1 total-cumulance partition at one common conditional record.",
+    "L2/Linfinity interpolation gives N^(3/p) for two residuals; p proportional to log N closes fourth contact at O(log N/N).",
+    "Gaussian-square rare-event calibration demonstrates sharp logarithmic loss for the stated abstract norm budget.",
+    "Exponential rare-event calibration retains all Cp/N contact moments and all fixed reference moments but fails finite-real-tilt deterministic contact removal."
+  ],
+  "not_proved": [
+    "Raw or residual square UI or uniform high moments.",
+    "Individual fourth response limit; fifth or all-order repeated-source contact equivalence.",
+    "Finite-real-tilt replacement of random quadratic contact; bounded stress or nonzero stress response.",
+    "Original non-Gaussian conformal full limit."
+  ],
+  "calibration_scope": "Both probability calibrations are non-Ising auxiliary examples, not counterexamples to the specified critical model.",
+  "finite_check_scope": "No new duplicate cumulant enumeration: the old NC exact finite check is inherited, and the new cumulant proof was independently recomputed analytically."
+}

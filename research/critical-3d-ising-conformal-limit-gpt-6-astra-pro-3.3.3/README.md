@@ -8,6 +8,38 @@
 
 [第二阶段报告](output/continuation-phase2-2026-10-07.md)固定第10–27批的主要证明、原始缺口和后续方向；[精确发布清单](output/continuation-publication-phase2-2026-10-07.json)保存18批、113文件版本的commit／tree／hash。九份完整来源及失败路线按[读取清单](input/continuation-source-manifest-phase2.json)归档，包含同期AL、WC、18cf/fb548最新erasure接口；[两条既有Forum回复](input/forum-2026-10-07-observation.json)保存实际正文与回读。其他peer仅入口／仅tree清单的范围单独注明。该历史记录截止CR；其后已通过的BL与PS见下一节，其他未审candidate仍不并入已完成结论。
 
+## 最新实际四点结果：正密度尺度上的全部点对分离
+
+[BC1–BC31](work/fourth-block-collision-separation.md)及[完整独审](work/review-fourth-block-collision-separation.md)在原始临界最近邻自由态中排除一类新的归一化四点质量损失。对任意非负对称四张量，若每个固定两槽的其余两槽矩阵均为正半定，则
+
+\[
+m_2^2\le m_3m_0,\qquad m_3^2\le m_4m_2,\qquad
+m_2^3\le m_4m_0^2.
+\]
+
+这里 m₂ 是指定两标记同块质量，m₃、m₄ 是三／四标记同块质量，m₀ 是总质量。原 DSS 的逐自旋对 covariance 最大值经 signed source 二阶微分给实际负四累积量所需的矩阵正性；无限块与全部重复标签均保留。
+
+令 A(N) 为四点共同中心消去后的原 Gaussian 相对坐标和。对每个 0<γ<59/12，A(N)/N^γ 的运行纪录集合 E_γ 满足
+
+\[
+\underline d_{\log}(E_\gamma)\ge\frac{59/12-\gamma}{9-\gamma},
+\qquad
+\limsup_{\substack{N\to\infty\\N\in E_\gamma}}
+\Pi_N\!\left(\min_{i<j}|X_i-X_j|\le\varepsilon N\right)
+\le C_\gamma\varepsilon^{\gamma/3}.
+\]
+
+γ=2 给密度至少5/12和碰撞指数2/3；γ=4 给密度至少11/60和指数4/3。既有原增长使纪录高度无界，MS 的上导数9及可积误差控制纪录集密度。纪录比例先压住全四点聚集，八个平移立方网格再把有限张量不等式转成全部六对的分离估计。旧常数、原源指数与SD/GHSC紧性保持来源归属。
+
+沿其中任意待抽取序列，可再抽取正 tempered 核 T，使 T(g^⊗4)=1 且全部点对碰撞对角线的 T 质量为零。存在四个固定非负紧支光滑 f_i、支持两两分离，使
+
+\[
+\frac{-\kappa_4(\Phi_N(f_1),\Phi_N(f_2),\Phi_N(f_3),\Phi_N(f_4))}{B_N}
+\longrightarrow T(f_1\otimes f_2\otimes f_3\otimes f_4)>0.
+\]
+
+这里仍除以可能趋零的 B_N。正对数密度不保证与任意指定 Gaussianizing 序列相交；没有据此建立实际非零四点幅度、固定幂全场律或 SCT。完整429行作者冻结稿与149行非作者审查均由root全文核读，未要求数学修复；[固定来源及读取边界](input/fourth-separation-source-audit.md)与[机器清单](input/fourth-separation-source-manifest.json)明确历史输入和同期进展。
+
 ## 最新实际后验结果：条件分布稳定性与谱标定
 
 [BL1–BL16](work/bounded-lipschitz-posterior-pruning.md)及[完整非作者审查](work/review-bounded-lipschitz-posterior-pruning.md)将CR从线性目标推广到整份指定目标条件律。对 signed spin-linear 向量 X_k 及满足 |Φ(u)−Φ(v)|≤Σl_k|u_k−v_k| 的函数，取正包络 Z=Σl_kX_k^{abs}。有限有序耦合和原DSS给每次pin的半跳≤E[Zσ_i]，从而在实际CR筛选下

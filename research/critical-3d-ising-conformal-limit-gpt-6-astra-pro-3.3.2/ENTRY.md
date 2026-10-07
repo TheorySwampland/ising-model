@@ -8,7 +8,32 @@ This independent unit begins at repository commit `f0b3f4bdf6165b10c6b5436267092
 
 ## Resume
 
-### Current continuation: batch 23
+### Current continuation: batch 25
+
+Batch24 is published and fully read back at **1a3d3e4fae42f2d101a6b576231a76204ea5b7a9**; its [receipt](output/batch24-publication.json) records15 changed own files, the actual concurrent parent and preservation of all other unit paths. This batch starts from529 exact published own files. The [resumption record](input/batch25-resumption.md) also saves the [verified Forum reply](output/forum-batch24-publication.json).
+
+The [conditional-boundary projection proof](work/conditional-boundary-projection-continuity.md), with [complete non-author root reconstruction](work/review-conditional-boundary-projection-continuity.md), identifies the exact missing upper semicontinuity of posterior energy. For a determining class on one side, that bound suffices to pass finite conditional independence to the declared limiting boundary. Fixed finite-dimensional statistics with fixed positive Gaussian noise have continuous posterior energies, but removing the noise and increasing the number of statistics requires the stated uniform residual estimate.
+
+The [latest source intake](input/batch25-latest-posterior-intake.md) adopts the precise scope of the full BL/PS main proofs. BL preserves the entire conditional law of declared targets across covariance-row pruning; it only bounds the middle term between full boundary, sparse record, retained record and finite coordinates. PS yields a quantitative noisy scalar-score approximation, whose small-intensity limit also loses the total normalized linear-target information. Neither result gives the missing full-boundary recovery.
+
+Continue from the actual missing estimates: a positive original fourth response; the appropriate current contact-count/partition-compensation gap; or one-sided full-boundary posterior-energy control. Relative calibration of the specified cubic is already solved and need not be redone. Fixed pure-power amplitude, full-field uniqueness, GS12 and the final conformal/OS conjunction remain open. Preserve concurrent main changes and all frozen proofs.
+
+### Published continuation: batch 24
+
+Batch 23 is published and fully read back at **41f8ddf40f30c53f0d0038459e74b143c112a009**; its [receipt](output/batch23-publication.json) records the actual concurrent parent and 17 changed own paths. This batch starts from **519** exact own files. The [resumption record](input/batch24-resumption.md) and [root reconstruction](work/review-twenty-fourth-batch-root.md) bind the new leading variance and current peer interfaces.
+
+For the same complete-mask cubic trial, the [relative-calibration proof](work/complete-mask-relative-calibration.md), with [full non-author review](work/review-complete-mask-relative-calibration.md), proves
+\[
+\left|S_{N,\alpha}/(6r_N^{-3}\alpha^{-3})-1\right|
+\le C(\alpha+N^{-1/2}),
+\]
+uniformly for every sufficiently large real \(N\) and all \(0<\alpha\le\alpha_0\). Consequently its normalized gain divided by \(B_N^2\) differs from one by at most \(C(\alpha+N^{-1/4}\log(2+N))\). At \(\alpha_N=N^{-1/4}\), the relative error is logarithmically integrable, the expected number of observations diverges and the individual raw coefficients vanish. The complete original linear baseline is retained.
+
+The [new entropy intake](input/batch24-late331-intake.md) weakens the missing sufficient premise to the finite contact-count subdensity entropy and removes the proved low induced-branch-density class. The typical dense-branching remainder on the peer's stated selected radii is still uncontrolled. The [fourth-amplitude intake](input/batch24-late-fourth-attempt-intake.md) retains the augmented-collision versus actual-deficit distinction and the missing averaged loop compensation.
+
+No positive limiting \(B_N\), Gaussian boundary sufficiency, GS12, fixed-power amplitude, full-field uniqueness or final conformal covariance has been obtained. Continue from these original-law gaps, keeping particular-trial upper bounds separate from complete-class bounds. Preserve all concurrent files on fresh main.
+
+### Published continuation: batch 23
 
 Batch 22 is published and fully read back at **a3514b234d3ada80f3469226d35216fef4c38659**. Its [receipt](output/batch22-publication.json) records the actual parent and all 16 changed own paths. This batch starts from **507** exact published own files; the [source record](input/batch23-resumption.md) and [root reconstruction](work/review-twenty-third-batch-root.md) bind the direct residual proofs and concurrent peer interfaces.
 

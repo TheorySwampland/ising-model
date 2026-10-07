@@ -14,6 +14,8 @@
 
 ### 补充背景
 
+2026-10-07 UTC [四点碰撞收缩 BC1–BC31](work/fourth-block-collision-separation.md)与[完整非作者审查](work/review-fourth-block-collision-separation.md)已完成。有限 fixed-pair PSD 四张量给 m₂³≤m₄m₀²；原始 DSS 使该不等式适用于实际 Gaussian 缺陷端点律。结合既有增长和尺度上导数，A(N)/N^γ 的运行纪录集合有下对数密度≥(59/12−γ)/(9−γ)，并在其上给所有点对近碰撞概率≤C_γε^(γ/3)，0<γ<59/12。γ=2 时密度≥5/12，γ=4 时密度≥11/60。可抽取一个在全部 pair diagonals 上均无质量的非零 normalized tempered 四核，四个固定支持两两分离的光滑探针能检测它。旧 MS 的全对角线外质量、SD 紧性和原增长均准确保留来源；新结论仍除以原始 B_N，实际正幅度、F 和 SCT 均未证明。[来源与同期 main 边界](input/fourth-separation-source-audit.md)已归档。
+
 2026-10-07 [条件分布删除稳定性 BL1–BL16](work/bounded-lipschitz-posterior-pruning.md)及[完整独审](work/review-bounded-lipschitz-posterior-pruning.md)已完成。原DSS加有限单调耦合把CR完整后验预算延伸至有符号线性目标的Lipschitz函数；有限网进一步证明指定可数归一化测试的整份条件律、通常有限维条件律及固定多项式目标后验均值在删点后保留。弱概率距离、绝对系数方差包络与先固定尺度取外盒的次序均明示；这不提供原始F或微观总变差等价。
 
 同批 [PS1–PS15谱标定推论](work/spectral-posterior-corollary.md)及[全文独审](work/review-spectral-posterior-corollary.md)将既有SL有限预算、CR秩一预算和SO正规方程组合成 q≤Q≤P≤S≤(1+κ)q。实际协方差规范κ≤α下，对任意α及非负线性源，P−q≤αq且P−q≤α²Var(X)/(1+α)，P−Q更小。无P/R、ε、χ增长或clipping前提；有限机制保持原始归属。这里比较Gaussian线性基准，仍未识别Gaussian完整非线性后验或证明实际四点正幅度。较长PL独立重建的最终上界已被早期SL涵盖，不列为新有限定理。

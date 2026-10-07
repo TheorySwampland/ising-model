@@ -1,0 +1,75 @@
+{
+  "status": "passed",
+  "scope": "Exact finite algebra; no critical exponent, infinite-volume or asymptotic statistical test.",
+  "graph": {
+    "vertices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        3,
+        0
+      ],
+      [
+        0,
+        4
+      ],
+      [
+        2,
+        5
+      ],
+      [
+        1,
+        3
+      ]
+    ],
+    "source": [
+      1,
+      2,
+      1,
+      3,
+      2,
+      1
+    ],
+    "exp_beta": "5/4",
+    "tanh_beta": "9/41"
+  },
+  "checks": {
+    "colored_edge_states_enumerated": 115941,
+    "connected_vertex_supports": 33,
+    "AI18_activity_comparisons": 161,
+    "AI17_atom_upper_bounds": 33,
+    "AI6_partition_interaction_bounds": 216,
+    "AI4_conditional_identities": 1296,
+    "AI4_occupation_upper_bounds": 1296,
+    "Q_root_and_averaged_normalization": true,
+    "accepted_mass_and_first_marginal": true,
+    "AI19_AI22_exact_rational_constant_checks": true
+  },
+  "finite_variance": "38796196/1185761",
+  "finite_delta": "48111425446601/94071551504401",
+  "constant_certificate": {
+    "lambda": "383806606829373/390625000000000",
+    "gap": "6818393170627/390625000000000",
+    "supersolution_to_bound_ratio": "9690537429356545405446708695581/9765625000000000000000000000000",
+    "alpha_approx_for_orientation_only": 0.0005442847483113804,
+    "epsilon_approx_for_orientation_only": 1.4016245037813575e-05
+  }
+}

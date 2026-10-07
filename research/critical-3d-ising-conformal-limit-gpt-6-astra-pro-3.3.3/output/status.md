@@ -2,7 +2,39 @@
 
 第一阶段固定接续记录：[九个已发布批次与原始开放前沿](continuation-2026-10-07.md)；[逐批实际父提交、完整树核验和文件哈希](continuation-publication-2026-10-07.json)。[272d7a69 来源核查](../input/concurrent-refresh-272d7a69.md)和 [52d694c8 新批次核查](../input/concurrent-refresh-52d694c8.md)保留各自固定时间的来源及缺口。后续最新结果置于本页前端；以下历史状态与较旧待办以明确的后继证明为准。
 
-更新：2026-10-07，实际条件律删除稳定性 BL1–BL16 与完整独审已完成；既有SL/CR/SO的任意强度谱标定 PS1–PS15 也已独审通过。前者控制完整目标条件律的指定弱距离，后者给实际完整后验与完整线性基准的精确相对及绝对上界。有限机制与同期AL均保留原来源归属。**原始联合问题尚未解决。** 完整题面见 [input/problem.md](../input/problem.md)。本次从实际远端 main 接续，完成[七个 unit 的只读核查](../input/resume-2026-10-07.md)，并按 Owner 的继续指示推进。既有完整线性平面投影、非线性余项和观测尾界保持原来的两点条件；接触概率因子保持实际 Γ 规范的范围。其他 unit 保持只读，结论依假设、证明和固定来源判断。
+更新：2026-10-07 UTC，BC1–BC31 已完整独审通过：实际 Gaussian 四点缺陷在正对数密度的运行纪录尺度上满足全部点对近碰撞上界，并有无任何 pair-diagonal 质量的非零 normalized tempered 四核。BL/PS、CR 及既有条件三次预测结论保持其明确范围。**原始联合问题尚未解决。** 完整题面见 [input/problem.md](../input/problem.md)，七个原有 unit 的接续核对见[只读记录](../input/resume-2026-10-07.md)，新来源和并发 main 边界见[本批来源核查](../input/fourth-separation-source-audit.md)。其他 unit 地位平等且只读，结论依假设、证明与固定来源判断。
+
+## 最新实际四点结果：正密度尺度上的全部点对分离
+
+[BC1–BC31](../work/fourth-block-collision-separation.md)及[完整独审](../work/review-fourth-block-collision-separation.md)在原始临界最近邻自由态中排除一类新的归一化四点质量损失。对任意非负对称四张量，若每个固定两槽的其余两槽矩阵均为正半定，则
+
+\[
+m_2^2\le m_3m_0,\qquad m_3^2\le m_4m_2,\qquad
+m_2^3\le m_4m_0^2.
+\]
+
+这里 m₂ 是指定两标记同块质量，m₃、m₄ 是三／四标记同块质量，m₀ 是总质量。原 DSS 的逐自旋对 covariance 最大值经 signed source 二阶微分给实际负四累积量所需的矩阵正性；无限块与全部重复标签均保留。
+
+令 A(N) 为四点共同中心消去后的原 Gaussian 相对坐标和。对每个 0<γ<59/12，A(N)/N^γ 的运行纪录集合 E_γ 满足
+
+\[
+\underline d_{\log}(E_\gamma)\ge\frac{59/12-\gamma}{9-\gamma},
+\qquad
+\limsup_{\substack{N\to\infty\\N\in E_\gamma}}
+\Pi_N\!\left(\min_{i<j}|X_i-X_j|\le\varepsilon N\right)
+\le C_\gamma\varepsilon^{\gamma/3}.
+\]
+
+γ=2 给密度至少5/12和碰撞指数2/3；γ=4 给密度至少11/60和指数4/3。既有原增长使纪录高度无界，MS 的上导数9及可积误差控制纪录集密度。纪录比例先压住全四点聚集，八个平移立方网格再把有限张量不等式转成全部六对的分离估计。旧常数、原源指数与SD/GHSC紧性保持来源归属。
+
+沿其中任意待抽取序列，可再抽取正 tempered 核 T，使 T(g^⊗4)=1 且全部点对碰撞对角线的 T 质量为零。存在四个固定非负紧支光滑 f_i、支持两两分离，使
+
+\[
+\frac{-\kappa_4(\Phi_N(f_1),\Phi_N(f_2),\Phi_N(f_3),\Phi_N(f_4))}{B_N}
+\longrightarrow T(f_1\otimes f_2\otimes f_3\otimes f_4)>0.
+\]
+
+这里仍除以可能趋零的 B_N。正对数密度不保证与任意指定 Gaussianizing 序列相交；没有据此建立实际非零四点幅度、固定幂全场律或 SCT。完整429行作者冻结稿与149行非作者审查均由root全文核读，未要求数学修复；[固定来源及读取边界](../input/fourth-separation-source-audit.md)与[机器清单](../input/fourth-separation-source-manifest.json)明确历史输入和同期进展。
 
 ## 固定接续记录更新
 
