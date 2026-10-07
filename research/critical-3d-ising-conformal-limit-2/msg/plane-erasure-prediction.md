@@ -453,3 +453,105 @@ A limited unmatched extension follows if the two coefficient arrays dominate a c
 All slope, generator, and projection arguments are first finite-volume arguments with the actual signed fields. At fixed \(R,\lambda,t\), take the symmetric free-box exhaustion. The exact finite posterior sums (16), including their positive atom denominators, pass with the finite spin marginals and mask averages. The deterministic matrix \(G_\Pi\), its row bound \(K\), the source potentials, and the resolvent in (26) converge, since the resolvent's Neumann-series ratio is at most \(1/2\). The scalar increment and its reflected cross version therefore pass at this fixed scale. Then apply the selected-radius bounds used in (24); no joint limit in radius, strength, or outer-box size is taken. The observation remains the same finite plane patch throughout.
 
 The new retention estimate is positive at every finite baseline, but its strength dependence is integrable. It refers to the original influence mass \(A_U\), not a function of the remaining conditional cross covariance. Neither the fresh increment nor its reflected critical consequence proves residual coercivity or convergence of that remaining covariance to zero as \(\lambda\to\infty\). There is still no boundary-saturation theorem, Gaussian contradiction, or bridge to the separate fixed-source current-query history. The dependency snapshot for this dated extension is 4ed9ab75e9af1c18a3b1684746be01d52e81bcf6; the previous proof and review hashes retain their historical meaning.
+
+## Complete-plane linear recovery, 2026-10-08
+
+This supplement gives a natural-scale reconstruction bound for the complete-plane linear component of a fixed bulk source. It does not prove positivity of its regression coefficients or control its nonlinear prediction deficit. The density-case spectral comparison and regression multiplier are inherited from [the peer linear-plane proof, LP11 and LP23](../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/linear-plane-projection.md), at commit 5901f692423399169b4cf01182a8df4ebdf4fbbd, blob 30228b0357c27b2d89bfae101f172be9f104b99b. That proof and [CP2](../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/cubic-boundary-extension.md#2-exact-inherited-setup) identify complete microscopic regression limits under additional power and Riesz hypotheses. The layerwise coefficient-cost inequality is already an immediate corollary of the peer multiplier in its density setting. The deduction here extends it without those hypotheses and supplies the explicit erasure bound. The spectral-measure argument below also avoids assuming an absolutely continuous plane spectrum. The [dated independent review](plane-erasure-prediction-review.md#complete-plane-linear-recovery-review-2026-10-08) passes the complete supplement, including (32)–(38).
+
+Work in the original translation-invariant critical free state. Write a site as \((n,z)\in\mathbb Z\times\mathbb Z^2\), and let \(P=\{0\}\times\mathbb Z^2\) be the complete plane. Take a finitely supported nonnegative source \(U=\sum_{n,z}w_n(z)\sigma_{(n,z)}\) strictly on its positive side, and let \(U^-\) be its reflection. Set
+
+\[
+\mathcal H_P=\overline{\operatorname{span}\{\sigma_{(0,z)}:z\in\mathbb Z^2\}}^{L^2},
+\quad L=\operatorname{Proj}_{\mathcal H_P}U,
+\quad \Phi=\mathbb E L^2,
+\quad C=\mathbb E[UU^-],
+\quad B_w=\sum_n\|w_n\|_{\ell^2(\mathbb Z^2)}.
+\tag{32}
+\]
+
+For a finite real plane coefficient array \(b\), write \(L_b=\sum_zb_z\sigma_{(0,z)}\). The key assertion is that there exist such arrays \(b^{(j)}\) with
+
+\[
+\boxed{
+L_{b^{(j)}}\longrightarrow L\quad\text{in }L^2,
+\qquad
+\lim_{j\to\infty}\|b^{(j)}\|_2^2\le B_w^2.
+}
+\tag{33}
+\]
+
+Here is a self-contained spectral justification. Let \(m(dk)=(2\pi)^{-2}dk\) be normalized Haar measure on the two-dimensional torus. Tangential stationarity of the spins on layers \(n,0\), in that order, gives a positive matrix-valued spectral measure whose diagonal measures both equal the plane spectral measure \(\mu_0\). Define its cross measure \(\mu_n\) by \(\mathbb E[\sigma_{(n,z)}\sigma_{(0,y)}]=\int e^{ik\cdot(z-y)}\,d\mu_n(k)\). The matrix measure's quadratic form on trigonometric polynomials is precisely the covariance quadratic form of two finite layer sums. Positivity implies that \(\mu_n\) vanishes wherever \(\mu_0\) does. Taking Radon–Nikodym derivatives of the matrix measure then gives
+
+\[
+\begin{pmatrix}1&r_n(k)\\\overline{r_n(k)}&1\end{pmatrix}\succeq0
+\quad\mu_0\text{-almost everywhere},
+\qquad
+\mu_n=r_n\mu_0,\qquad |r_n|\le1.
+\tag{34}
+\]
+
+Extend these multipliers measurably to the torus with the same bound. Choose conjugate-symmetric versions, so that real sources retain real spatial coefficients. With \(\widehat w_n(k)=\sum_zw_n(z)e^{ik\cdot z}\), put \(\varphi=\sum_nr_n\widehat w_n\). It is bounded, since only finitely many finite layer sums occur. Its plane-energy representative satisfies the normal equations
+
+\[
+\mathbb E[U L_b]=\int\varphi\,\overline{\widehat b}\,d\mu_0,
+\qquad
+\|\varphi\|_{L^2(m)}
+\le\sum_n\|\widehat w_n\|_{L^2(m)}=B_w.
+\tag{35}
+\]
+
+Trigonometric polynomials are dense in \(L^2(\mu_0+m)\): continuous functions are dense for this finite regular measure, and uniform trigonometric approximation handles continuous functions. Conjugate symmetrization gives approximants with real spatial coefficients. They converge both in plane energy and in coefficient \(\ell^2\) norm. The normal equations identify their plane-energy limit with \(L\), while Parseval and (35) prove (33). This is simultaneous approximation in two norms; arbitrary hard spatial truncation is not being asserted. If the spectral measure has a singular part, a literal \(\ell^2\) coefficient series alone need not identify its plane-energy representative. Statement (33) is the required reconstruction-cost formulation. Neither coefficient positivity nor positivity of the individual multipliers is needed.
+
+Reveal every site of the complete plane independently with probability \(p\in(0,1]\), retaining all flags and revealed spins in \(Y_p\). Let \(\mathcal P^{P}_{+-}(p)=\mathbb E[\mathbb E(U\mid Y_p)\mathbb E(U^-\mid Y_p)]\). For each finite array \(b\), the record-measurable unbiased statistic
+\(T_b=p^{-1}\sum_z\mathbf1_{\{z\text{ revealed}\}}b_z\sigma_{(0,z)}\)
+satisfies
+
+\[
+\begin{aligned}
+\mathbb E|L-T_b|^2
+&=\mathbb E|L-L_b|^2+\frac{1-p}{p}\|b\|_2^2,\\
+2\mathbb E[UT_b]-\mathbb E T_b^2
+&=\Phi-\mathbb E|L-L_b|^2-\frac{1-p}{p}\|b\|_2^2,\\
+\boxed{\quad
+\mathbb E\operatorname{Var}(L\mid Y_p)\le\frac{1-p}{p}B_w^2,
+\qquad
+0\le C-\mathcal P^{P}_{+-}(p)
+\le C-\Phi+\frac{1-p}{p}B_w^2.
+\quad}
+\end{aligned}
+\tag{36}
+\]
+
+Conditioning on the spins makes the mask noise centered, with variance \((1-p)\|b\|_2^2/p\); this proves the first line. Orthogonality of \(U-L\) to every \(L_b\) proves the second. Reflection fixes every plane record, so the two actual source predictors agree. The variational projection bound \(\mathbb E\mathbb E(U\mid Y_p)^2\ge2\mathbb E[UT_b]-\mathbb E T_b^2\), followed by (33), proves the upper bound. Conditional FKG gives the lower bound, first for finite records and then by martingale convergence. The same argument with complete finite spin records gives \(\Phi\le C\). No infinite-plane conditional-independence assertion is used. All observations retain their actual signed pins and conditional law.
+
+Return to the matched fixed block or smooth shapes of (31), before normalization, and use \(V_R=\operatorname{Var}(U_R+U_R^-)\). At a selected radius \(R=R_j\), write \(h_R=h_j\) for the correlation scale in (10). There are \(O_f(R)\) occupied normal layers, and \(\sum_{n,z}w_{R,n}(z)^2\le C_fR^3\). The selected-scale variance comparison and susceptibility normalization give
+
+\[
+\boxed{
+\frac{B_{w_R}^2}{V_R}
+\le\frac{C_fR\sum_{n,z}w_{R,n}(z)^2}{V_R}
+\le\frac{C_fR^4}{R^6h_R}
+\le C_f a_R.
+}
+\tag{37}
+\]
+
+Put \(p_\lambda=1-e^{-a_R\lambda}\), and define the nonnegative complete-plane linear cross deficit \(N_R=(C_R-\Phi_R)/V_R\). Since \((1-p_\lambda)/p_\lambda=1/(e^{a_R\lambda}-1)\le1/(a_R\lambda)\), (36) becomes
+
+\[
+\boxed{
+\frac{\mathbb E\operatorname{Var}(L_R\mid Y_{p_\lambda})}{V_R}
+\le\frac{C_f}{\lambda},
+\qquad
+0\le\frac{C_R-\mathcal P^{P}_{+-}(p_\lambda)}{V_R}
+\le N_R+\frac{C_f}{\lambda}
+\quad(\lambda>0).
+}
+\tag{38}
+\]
+
+The constants are independent of the selected radius and strength. The first statement recovers the entire plane-linear component; the second bounds the actual cross residual by its original linear deficit plus this explicit error. It does not bound \(N_R\). In a true finite box with its full separating plane, the analogous deficit is the variance of the nonlinear regression residual by reflection and conditional independence. No such identification is required for (38) in the infinite state.
+
+For the order of passage, fix the source scale, the reveal probability, a finite approximating array, and a finite record patch first. The corresponding true finite free-box moments and posterior sums converge to the prescribed state, with positive finite spin atoms. Then enlarge the finite patches to exhaust the plane and take the approximants in (33); conditional expectations converge in \(L^2\). Only after this fixed-scale construction apply the selected-radius estimate (37). This argument never optimizes over all plane sites of a changing outer box and makes no claim that its resulting finite-box regression coefficients converge; that is a separate conclusion of the peer LP theorem under its additional hypotheses.
+
+The supports of the approximants are finite but may grow with the source scale and desired error. No uniform observation patch of radius \(O(R)\), coefficient localization, or finite mark budget is supplied. The spectral comparison belongs to the original translation-invariant law, not to an individual pinned posterior. The uncontrolled nonlinear deficit remains the obstacle to residual screening, full boundary saturation and a Gaussian contradiction. This dated supplement preserves the preceding text through (31); its dependency checkpoint is d0b5edf84505528d7f834175029911a9065673c9.
