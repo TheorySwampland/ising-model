@@ -220,3 +220,130 @@ The inherited [erasure increment bound](product-record-stability.md#erasure-incr
 The correction comparison applies to this independent mask under the original zero-field spin law. It is not a statement for every mask, an adaptive mask, an arbitrary conditioned baseline, or arbitrary signed source arrays. For the fixed positive source shapes, (15) gives a positive fraction at every strength, while (13) makes the relative correction vanish at small strength. Neither conclusion gives full recovery of the microscopic boundary or saturation of the source predictor. The general-source estimate (9) deteriorates at large strength, and the fixed-shape improvement (15) still leaves a possibly positive correction there. Neither a Gaussian contradiction nor a positive lower bound for the distinct fixed-source deletion history follows. The obstruction in companion (17)–(24) remains valid.
 
 The source pin is 9ccd912169dcdf14bf5fb48f6a79394d5b63acee. The companion clearing blob is 49c7577146e50ba4f9d28378ed368ce17712f7f0; its peer square-root contact input, including SQ13–SQ15, has blob 77a199ed444beac95363118679e9e1748b455c94. The erasure-increment blob is d3a5a322ddc9643785e978e8b65a79f1179cc671; the inherited current-prediction blob is 3c3876178ed92e47961d7ee0aaa6c2ab057ca9da. The companion and the square-root contact main text were already reviewed completely. This bounded investigation reopened only the relevant finite prediction, remainder, union, erasure-increment, and reflected-plane comparison statements. No historical checker or simulation was rerun.
+
+## Baseline erasure supplement, 2026-10-07
+
+This supplement proves a quantitative increment after a nonzero independent erasure baseline. It retains the actual residual covariances and applies to the finite plane patch; it requires no reconstruction of the complete separating plane. The critical consequence is local in total observation strength. The [dated independent review](plane-erasure-prediction-review.md#baseline-erasure-supplement-review-2026-10-07) passes (17)–(25). The original sixteen-display proof and its historical review snapshot are unchanged.
+
+Keep the finite zero-field ferromagnetic graph, nonnegative source, and finite patch of (1). Let \(G_\Pi=(G_H(z,v))_{z,v\in\Pi}\), put \(K=1+\kappa_\Pi\), and write \(\mathcal P_U(p)\) for the averaged prediction from an independent probability-\(p\) mask. For its actual baseline record \(Y=(B,\sigma_B)\), define
+
+\[
+c_z(Y)=\operatorname{Cov}(U,\sigma_z\mid Y),\qquad
+v_z(Y)=\operatorname{Var}(\sigma_z\mid Y),\qquad
+L=\sum_{z\in\Pi}F_z\sigma_z,
+\quad F_z=\mathbb E[U\sigma_z],\quad A_U=\sum_{z\in\Pi}F_z^2.
+\tag{17}
+\]
+
+The conditional measure retains every pin and its induced signed field. FKG and the native signed-field covariance comparison give \(0\le c_z(Y)\le F_z\); at pinned sites \(c_z=v_z=0\). The covariance comparison first uses the unpinned graph and then its ordinary domain comparison with \(H\).
+
+Total covariance and the original erasure upper doses give
+
+\[
+\begin{aligned}
+\mathbb E\sum_zF_zc_z(Y)
+&=A_U-\mathbb E[\mathbb E(U\mid Y)\mathbb E(L\mid Y)]
+\ge(1-pK)A_U,\\
+\boxed{\quad
+\mathbb E\sum_zc_z(Y)^2\ge(1-pK)_+^2A_U.
+\quad}
+\end{aligned}
+\tag{18}
+\]
+
+Here the doses bound the two explained variances by \(pA_U\) and \(p\|G_\Pi F\|_2^2\), respectively. Since \(G_\Pi\) is symmetric with nonnegative row sums bounded by \(K\), its operator norm is at most \(K\). Cauchy–Schwarz bounds their mixed prediction by \(pKA_U\). A second Cauchy–Schwarz inequality, now against the deterministic vector \(F\), proves (18); nonnegativity supplies the positive part. If \(A_U=0\), all assertions with this source are immediate.
+
+Add a fresh independent probability-\(q\) mask on the same patch, with \(0\le q\le1\), and keep both masks and every revealed spin. Their union has probability \(r=p+q-pq\). The complete mask flags are ancillary given the union and its spins, so its terminal posterior is the ordinary probability-\(r\) erasure posterior. In particular,
+
+\[
+\boxed{
+\mathcal P_U(p+q-pq)-\mathcal P_U(p)
+\ge\frac{q(1-pK)_+^2 A_U}{1+q\kappa_\Pi}.
+}
+\tag{19}
+\]
+
+To check the conditional step, center the fresh statistic at the actual baseline means:
+
+\[
+T_Y=\sum_z\mathbf1_{\{z\text{ freshly marked}\}}
+       c_z(Y)(\sigma_z-\mathbb E[\sigma_z\mid Y]).
+\]
+
+Writing \(A_Y=\sum_zc_z(Y)^2\), its conditional moments satisfy
+
+\[
+\operatorname{Cov}(U,T_Y\mid Y)=qA_Y,
+\qquad
+\operatorname{Var}(T_Y\mid Y)\le q(1+q\kappa_\Pi)A_Y.
+\tag{20}
+\]
+
+The diagonal uses \(v_z\le1\); the off-diagonal uses the signed-field comparison with the original \(G_H\). Conditional projection onto the new record gives an explained-variance increment at least \(qA_Y/(1+q\kappa_\Pi)\). Average and apply (18). Previously pinned coordinates contribute zero even if freshly marked again. Thus neither mask overlap nor signed conditioning is discarded.
+
+For a fixed rate \(a>0\), set \(p_\lambda=1-e^{-a\lambda}\). Apply (19) with \(q=1-e^{-a\,d\lambda}\) and let \(d\lambda\downarrow0\). The finite mask average is a polynomial in \(p\), so
+
+\[
+\frac{d}{d\lambda}\mathcal P_U(p_\lambda)
+\ge a A_U(1-Kp_\lambda)_+^2.
+\tag{21}
+\]
+
+The factor in (18)–(21) is substantive only while the original overlap scale \(pK\) stays below one. The estimate cannot be restarted at a large baseline by replacing the original covariance with a realized conditional covariance without a new argument.
+
+For two nonnegative sources, reflection matching can be dispensed with. Write \(F_z^\pm=\mathbb E[U^\pm\sigma_z]\), \(A_\pm=\sum_z(F_z^\pm)^2\), \(c_z^\pm(Y)=\operatorname{Cov}(U^\pm,\sigma_z\mid Y)\), and define
+
+\[
+J=\sum_zF_z^+F_z^-,\qquad
+Q=(F^+)^{\mathsf T}G_\Pi F^-,\qquad
+\boxed{
+\mathbb E\sum_zc_z^+(Y)c_z^-(Y)
+\ge[J-2pQ]_+
+\ge[J-2pK\sqrt{A_+A_-}]_+.
+}
+\tag{22}
+\]
+
+Indeed, \(0\le c_z^\pm\le F_z^\pm\) gives
+\(c_z^+c_z^-\ge F_z^+c_z^-+F_z^-c_z^+-F_z^+F_z^-\).
+After summation and expectation, total covariance subtracts the two baseline mixed predictions between \(U^-\) and \(L^+=\sum_zF_z^+\sigma_z\), and between \(U^+\) and \(L^-=\sum_zF_z^-\sigma_z\). Entrywise \(P\le H\), the singleton identity, and the current union bound give each mixed prediction an upper bound \(pQ\). All coefficient arrays are nonnegative, including those of \(L^\pm\). Finally \(Q\le K\sqrt{A_+A_-}\). This proof uses no positive-semidefinite remainder assertion.
+
+Let \(\mathcal P_{+-}(p)\) denote the averaged cross predictor. Independent exponential reveal clocks give the exact finite generator, with pinned terms defined as zero:
+
+\[
+\boxed{
+\frac{d}{d\lambda}\mathcal P_{+-}(p_\lambda)
+=a\,\mathbb E\sum_{z:v_z(Y)>0}
+       \frac{c_z^+(Y)c_z^-(Y)}{v_z(Y)}
+\ge a[J-2p_\lambda Q]_+.
+}
+\tag{23}
+\]
+
+The equality is the conditional binary increment (14), since its two slopes are \(c_z^\pm/v_z\). Every unpinned vertex has reveal rate \(a\); there is no extra survival factor outside the expectation, as the conditional covariances already vanish at pinned sites. The inequality uses \(v_z\le1\) and (22). This directly controls a cross-prediction increment after the nontrivial baseline, with its actual conditional law intact.
+
+Return to the fixed positive block or smooth source shapes of (10), take \(a=a_R\), and use the selected critical radii. SQ13–SQ15 and the same source-mass bounds used there imply
+
+\[
+a_RK\le C,\qquad
+a_RJ\ge c_fV_R,\qquad
+\frac{J}{\sqrt{A_+A_-}}\ge\vartheta_f>0.
+\tag{24}
+\]
+
+The potentials \(F_z^\pm\) are uniformly comparable to their fixed source masses times \(h_j\); hence \(J\asymp_f\sqrt{A_+A_-}\asymp_f V_R(R+1)^2h_j\). This verifies both source-dependent bounds. Since \(p_\lambda\le a_R\lambda\), choose one \(\lambda_f^*>0\) so that \(2p_\lambda Q\le J/2\) for \(0\le\lambda\le\lambda_f^*\). Equations (23)–(24) give, for every sufficiently large selected radius,
+
+\[
+\boxed{
+\mathcal P_{+-}(p_{\lambda_2})-\mathcal P_{+-}(p_{\lambda_1})
+\ge c_f'(\lambda_2-\lambda_1)V_R
+\quad\text{if }0\le\lambda_1\le\lambda_2\le\lambda_f^*.
+}
+\tag{25}
+\]
+
+The baseline may therefore have any nonzero strength in this fixed small interval, provided the final strength stays inside it. Under common normalization by \(\sqrt{V_R}\), the right side is \(c_f'(\lambda_2-\lambda_1)\). Equivalently, the averaged actual conditional cross covariance decreases by at least this amount, by total covariance. Reflection matching and a full-plane observation are unnecessary.
+
+All finite statements precede the free-box passage. At fixed \(R\), the source supports and patch are finite, and the exact posterior sums (16) converge. Their finite mask averages are polynomials in \(p\), so both the union comparison and the integrated cross increment pass at this fixed scale. Covariance domination and fixed-source convergence supply the bounds in (24) with uniform constants on the sufficiently large outer-box tail. Only then vary the selected radius; no exhaustion rate uniform in radius or observation strength is asserted. This finite-patch result has no omitted outside-plane tail because it concerns its own prediction increment, rather than recovery of the complete plane conditional mean.
+
+The new input is the retained original influence (18) and its cross version (22), not just the elementary conditional projection bound (20). It provides a local strength interval of actual residual-prediction growth. When the baseline overlap becomes large, these lower bounds can become zero. The result does not prove an all-strength residual coercivity estimate, full boundary saturation, a Gaussian contradiction, or positive loss under the separate fixed-source current-query law. A full-separator response argument still returns the older unproved half-space sensitivity criterion; that argument is not duplicated here. This investigation adds only this dated supplement and its independent review.
