@@ -1,0 +1,101 @@
+{
+  "unit": "Ising 3.3.1",
+  "date": "2026-10-08",
+  "obligations": [
+    "O3"
+  ],
+  "scope": "Original full Gaussian bulk rational Bernoulli mask for AB2-AB7; finite bounded-degree ferromagnetic Ising marginal for DS and AB8-AB11 calibration. These are different explicitly named scopes.",
+  "result": [
+    "Credit the peer all-degree top Schur bound S_k>=c^k I, including arbitrary pins and observed marginals that need not remain pair models. At critical cubic parameters c=2^-7 exp(-12 beta_c).",
+    "AB2-AB6 give an exact nonnegative layer expansion and Tail_d<=C alpha^3 epsilon_N V_X+sum_(k>d)c^-k R_k for the original complete mask. The bad-mask cost is paid once for the entire tail.",
+    "Each R_k is a good-mask squared full residual response. Its exact forced-tuple formula preserves the complete forced mask in the low-degree projection and in the good event; it is not alpha^k times a fixed unconditioned tensor.",
+    "The elementary factorial/exponential moment gives a rigorous fixed-scale closure only. The mean mask size can diverge on admissible vanishing-strength branches, so it supplies no scale-uniform degree tail.",
+    "The original cubic residual is still a signed linear spin source; after cubic subtraction the degree-five residual is not. No iterative positive-source or FC envelope is established.",
+    "AB8-AB11 explicitly realize exponential raw Schur decay (1-t^2)^m and the uniform Jackson inequality E(f,f)/[(1-t)(d+1)] together on independent ferromagnetic dimers. This calibrates the distinction between raw Gram coercivity and a full Dirichlet form comparison; it is not a counterexample to critical degree approximation."
+  ],
+  "internal_inputs": [
+    {
+      "path": "../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/all-degree-top-schur.md",
+      "bytes": 12242,
+      "sha256": "99cf107f00ed37c00b406a1d0ad5c31f60ebd1d6461809271d5636a1a8e66d05",
+      "git_blob": "e22e910d7f158c69dfa4bef3f0b7822006c440e9",
+      "commit": "d8e193435e166080505cf25d84a2390e8a26f89d",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/d8e193435e166080505cf25d84a2390e8a26f89d/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/all-degree-top-schur.md",
+      "used": "Complete current DS author read by AB author, complete non-author reviewer and coordinator. Conditioning all original outside spins, full block coefficient vector and isolated-set exponent independently reconstructed."
+    },
+    {
+      "path": "../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-all-degree-top-schur.md",
+      "bytes": 13241,
+      "sha256": "edfd5074a04daf7b25cbb1d537fbd000a037dde6bfa64255da881325c4ecaa39",
+      "git_blob": "44f6caa2328c9c501ab19584771a5c081b1f98a4",
+      "commit": "d8e193435e166080505cf25d84a2390e8a26f89d",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/d8e193435e166080505cf25d84a2390e8a26f89d/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-all-degree-top-schur.md",
+      "used": "Complete current review read. Old frozen versus current status/provenance wrappers explicitly distinguished; no relabelling of old hashes."
+    },
+    {
+      "path": "../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/raw-degree-tail/source-obstruction-memo.md",
+      "bytes": 16415,
+      "sha256": "87511e0bfd61ef8c46656cb9383f517cbfba55c369fce2d0231c170a52d6cdf4",
+      "git_blob": "d131ffbcd5a360385a30bd0d08837992d3e51eb9",
+      "commit": "d8e193435e166080505cf25d84a2390e8a26f89d",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/d8e193435e166080505cf25d84a2390e8a26f89d/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/raw-degree-tail/source-obstruction-memo.md",
+      "used": "Complete memo read, and its signed-residual and operator calculations reconstructed. Its bounded external literature-access report is credited as that report, not a new coordinator full-paper audit."
+    },
+    {
+      "path": "../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/full-mask-cubic-upper-budget.md",
+      "bytes": 20201,
+      "sha256": "ac60d8c3aede45556cffbdf9bb8220de03368ec48bc4d7c3fb6b1077e912d4bd",
+      "git_blob": "870dc3eb7f17766d8f3598a15075a69361208fdd",
+      "commit": "d8e193435e166080505cf25d84a2390e8a26f89d",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/d8e193435e166080505cf25d84a2390e8a26f89d/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/full-mask-cubic-upper-budget.md",
+      "used": "Previously reopened complete current FC author and review; AB needs its exact cubic residual/response distinction and same full original mask. Historical primary scopes remain as in the preceding intake."
+    },
+    {
+      "path": "work/full-mask-far-row-factorial-budget.md",
+      "bytes": 9790,
+      "sha256": "f89e8d1899603dacf1f209f5ca1abf093f7c26bb6f2f57134346609193c4e196",
+      "git_blob": "9697bc826cd3bc51b40f279da1c8e077bfb47168",
+      "commit": "23d8f4eb6433e3a8f78d2b8a796b7cb9e176c735",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/23d8f4eb6433e3a8f78d2b8a796b7cb9e176c735/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/full-mask-far-row-factorial-budget.md",
+      "used": "Complete frozen FB1-FB14, used once for the total bad-mask posterior-tail contribution."
+    },
+    {
+      "path": "work/review-full-mask-far-row-factorial-budget.md",
+      "bytes": 12654,
+      "sha256": "40ba346801fa18ba77a5e0161c9a5aa67a2f708294cfa856ce5dadaf9cdbc09e",
+      "git_blob": "598be03f9ad443d352e9c6f6755f73c36b0c23da",
+      "commit": "23d8f4eb6433e3a8f78d2b8a796b7cb9e176c735",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/23d8f4eb6433e3a8f78d2b8a796b7cb9e176c735/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/review-full-mask-far-row-factorial-budget.md",
+      "used": "Complete FB non-author review; mathematical bytes unchanged in this batch."
+    }
+  ],
+  "verification": {
+    "proof": "work/d8e193-all-degree-schur-intake-and-budget.md",
+    "review": "work/review-all-degree-schur-intake-and-budget.md",
+    "files": {
+      "work/d8e193-all-degree-schur-intake-and-budget.md": {
+        "bytes": 17206,
+        "sha256": "969f7d01b954d8e4c289685b22693e3d74cdc155963d7156a6cfc6cd670ca5fb",
+        "git_blob": "3681345e054af065266abe0aa3c6cc05b4581eed"
+      },
+      "work/review-all-degree-schur-intake-and-budget.md": {
+        "bytes": 18856,
+        "sha256": "f800a80672d97ee583802eaee2e1b67d5032d251dac9f6a741d324db0cc68e47",
+        "git_blob": "aa4749f204ac7424657362e4e00c31bfdca31db7"
+      },
+      "input/peer-audits/all-degree-schur-review-bindings.json": {
+        "bytes": 3339,
+        "sha256": "ac285ec55be7e407ec52bea3ab4c1e556b5ab57fb210ecfb6b8a243c8571fb5d",
+        "git_blob": "5e9c6fcc04d7fe1c8cd8e165f95f7a74182cf826"
+      },
+      "work/d8e193-degree-intake.json": {
+        "bytes": 1964,
+        "sha256": "256edb285650d3ccf5057fbb223269ccbde106ceed26ef1abcbc916f1e45bd81",
+        "git_blob": "62fa3b3a2bcc6f4d8070360ea13dd397dfdf254a"
+      }
+    },
+    "kind": "Full independent non-author AB1-AB11 review, with independent dimer spectral and degree-filtration reconstruction. Coordinator fully read and reconstructed the author and review. No numerical enumeration."
+  },
+  "archive_boundary": "Author, complete review and both manifests are copied verbatim. The work-level degree-intake JSON preserves the author relative link. Scratch cache paths inside historical manifests record writing-stage provenance, not unresolved repository dependencies; the immutable remote URLs and this current source record locate the actual inputs.",
+  "remaining": "A scale-uniform summable higher residual response budget for the original mask, or a compatible actual Dirichlet/observed-coordinate approximation theorem. Neither DS nor the dimer example settles it. No positive original fourth amplitude, full field convergence or conformal covariance follows."
+}

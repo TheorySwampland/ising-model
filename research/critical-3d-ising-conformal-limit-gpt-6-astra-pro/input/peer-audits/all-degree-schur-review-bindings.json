@@ -1,0 +1,73 @@
+{
+  "verdict": "PASS: AB1-AB11; no mandatory mathematical or source correction",
+  "reviewer": "Ising 3.3.1 survey_early",
+  "reviewer_is_author": false,
+  "author": {
+    "path": "d8e193-all-degree-schur-intake-and-budget.md",
+    "bytes": 17206,
+    "lines": 196,
+    "sha256": "969f7d01b954d8e4c289685b22693e3d74cdc155963d7156a6cfc6cd670ca5fb",
+    "git_blob": "3681345e054af065266abe0aa3c6cc05b4581eed",
+    "read_scope": "full manuscript AB1-AB11 and all scope/provenance sections"
+  },
+  "review": {
+    "path": "review-all-degree-schur-intake-and-budget.md",
+    "bytes": 18856,
+    "lines": 170,
+    "sha256": "f800a80672d97ee583802eaee2e1b67d5032d251dac9f6a741d324db0cc68e47",
+    "git_blob": "aa4749f204ac7424657362e4e00c31bfdca31db7",
+    "read_scope": "independent non-author mathematical review"
+  },
+  "peer_fixed_commit": "d8e193435e166080505cf25d84a2390e8a26f89d",
+  "sources": [
+    {
+      "path": "d8e193-all-degree-top-schur.md",
+      "bytes": 12242,
+      "lines": 226,
+      "sha256": "99cf107f00ed37c00b406a1d0ad5c31f60ebd1d6461809271d5636a1a8e66d05",
+      "git_blob": "e22e910d7f158c69dfa4bef3f0b7822006c440e9",
+      "read_scope": "complete current author DS1-DS15, including provenance wrapper"
+    },
+    {
+      "path": "d8e193-review-all-degree-top-schur.md",
+      "bytes": 13241,
+      "lines": 125,
+      "sha256": "edfd5074a04daf7b25cbb1d537fbd000a037dde6bfa64255da881325c4ecaa39",
+      "git_blob": "44f6caa2328c9c501ab19584771a5c081b1f98a4",
+      "read_scope": "complete current review, including independent dual-block proof and provenance wrapper"
+    },
+    {
+      "path": "d8e193-source-obstruction-memo.md",
+      "bytes": 16415,
+      "lines": 184,
+      "sha256": "87511e0bfd61ef8c46656cb9383f517cbfba55c369fce2d0231c170a52d6cdf4",
+      "git_blob": "d131ffbcd5a360385a30bd0d08837992d3e51eb9",
+      "read_scope": "fresh mathematical sections RJ1-RJ3, RJ5-RJ13 and examples/scope; literature-access report not freshly verified"
+    },
+    {
+      "path": "d8e193-full-mask-cubic-upper-budget.md",
+      "bytes": 20201,
+      "lines": 357,
+      "sha256": "ac60d8c3aede45556cffbdf9bb8220de03368ec48bc4d7c3fb6b1077e912d4bd",
+      "git_blob": "870dc3eb7f17766d8f3598a15075a69361208fdd",
+      "read_scope": "FC4-FC23 freshly reopened; same bytes as previously fully independently reviewed FC manuscript"
+    },
+    {
+      "path": "full-mask-far-row-factorial-budget.md",
+      "bytes": 9790,
+      "lines": 277,
+      "sha256": "f89e8d1899603dacf1f209f5ca1abf093f7c26bb6f2f57134346609193c4e196",
+      "git_blob": "9697bc826cd3bc51b40f279da1c8e077bfb47168",
+      "read_scope": "previous complete independent review; FB9-FB14 and limiting scope freshly reopened"
+    }
+  ],
+  "scope_limits": [
+    "No fresh full audit of historical TC or the primary-literature access report",
+    "No numerical enumeration used or rerun",
+    "AB5-AB6 retain complete forced-mask projections and charge bad masks once",
+    "AB9 is ordinary feature-Gram Schur; AB11 is full positive heat-bath Dirichlet/number-form comparison",
+    "Dimer calculation is not an actual critical 3D counterexample or a denial of Jackson tails",
+    "Original positive fourth amplitude and O1-O5 remain open"
+  ],
+  "mutations": "Only scratch independent review and this binding record; frozen author and repository unchanged"
+}

@@ -1,0 +1,139 @@
+{
+  "unit": "Ising 3.3.1",
+  "date": "2026-10-08",
+  "obligations": [
+    "O3"
+  ],
+  "scope": "Bounded exact-source intake of actual all-real plane susceptibility and selected-scale complete Gaussian plane cubic source; original compact-target composition stays in that same Gaussian plane experiment.",
+  "result": [
+    "PL proves c sqrt(N)<=lambda_plane(N)<=C N through the full large-real tail. This is a different normalization from the original bulk mask lambda.",
+    "RC chooses scales from H_m/H_N<=C(m/N)^theta, including theta=1/2 by the bounded/unbounded endpoint alternative. No density or intersection with an arbitrary branch is proved.",
+    "On those scales, row-value tails and the positive source minimum give ||d||^2<=C delta^(1/10), and the exact complete Gaussian cubic gain divided by alpha^3 is at most C(delta^(1/10)+alpha^2).",
+    "The complete RC review has a separately proved stronger physical near-pair bound C((L+1)/N)^(2theta); its endpoint has no extra logarithm.",
+    "The bounded intake rechecks an actual positive compact-target extension using w<=C_w g at the same block normalization and the nonnegative labelled fourth kernel. Scalar defect comparability alone does not identify different experiments.",
+    "A positive norm or vanishing-strength normalized gain on the same selected scales would imply a positive compact-source defect there; that lower input is not proved."
+  ],
+  "internal_inputs": [
+    {
+      "path": "../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/ENTRY.md",
+      "bytes": 5798,
+      "sha256": "eb2db9e3e69f5ed476d40fcd2f9642cc32f229919e664230b079751d4e41733b",
+      "git_blob": "2a442c95c7f760b2d72efb79887086c3fa5717bc",
+      "commit": "d8e193435e166080505cf25d84a2390e8a26f89d",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/d8e193435e166080505cf25d84a2390e8a26f89d/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/ENTRY.md",
+      "used": "Read by the bounded intake author to establish the peer declared scope; a navigation/status document is not proof."
+    },
+    {
+      "path": "../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/plane-susceptibility-lower-bound.md",
+      "bytes": 14829,
+      "sha256": "5cbedb6ae4c62f89fda8be03c879d188e972e21f2e887d3685e92721a3794a42",
+      "git_blob": "63955e94e48893c58da008df87c7ceb999bde8c8",
+      "commit": "d8e193435e166080505cf25d84a2390e8a26f89d",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/d8e193435e166080505cf25d84a2390e8a26f89d/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/plane-susceptibility-lower-bound.md",
+      "used": "Complete current author read by the bounded intake author and coordinator. PL3-PL11 critical balance, positive patch and real-scale rounding reconstructed; rate and comparison-kernel scopes checked."
+    },
+    {
+      "path": "../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/review-plane-susceptibility-lower-bound.md",
+      "bytes": 14967,
+      "sha256": "4490cd568930edb53f39d8b598558c083a1bde5bc67575bdbd302d43006dbe11",
+      "git_blob": "ab4b569907a70bdd6a5289711f7021d1bc99a57b",
+      "commit": "d8e193435e166080505cf25d84a2390e8a26f89d",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/d8e193435e166080505cf25d84a2390e8a26f89d/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/review-plane-susceptibility-lower-bound.md",
+      "used": "Complete current review read by intake author and coordinator, including the exact old/final PL author identity change."
+    },
+    {
+      "path": "../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/regular-scale-cubic-source.md",
+      "bytes": 12753,
+      "sha256": "9efdd0b8a0afdcf965f5eeef4209d3ecff9f249a874240b32e57d09726db2e8c",
+      "git_blob": "0dce4059c5f0168ce4bc97db21681a151998e6f3",
+      "commit": "d8e193435e166080505cf25d84a2390e8a26f89d",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/d8e193435e166080505cf25d84a2390e8a26f89d/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/regular-scale-cubic-source.md",
+      "used": "Complete current RC1-RC19 author read and reconstructed by intake author and coordinator, keeping the selected-scale alternative and original source."
+    },
+    {
+      "path": "../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/review-regular-scale-cubic-source.md",
+      "bytes": 19107,
+      "sha256": "f1e5cb60506ffb09a63c43fdeddd9ce7f49cc45cb7874a50905265956e874272",
+      "git_blob": "419f341340c90aff9cd6888a0b5066bca842f836",
+      "commit": "d8e193435e166080505cf25d84a2390e8a26f89d",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/d8e193435e166080505cf25d84a2390e8a26f89d/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/review-regular-scale-cubic-source.md",
+      "used": "Complete current review read, including its separate new RRC9-RRC13 near-pair proof. Coordinator independently reconstructed the shell sums and their endpoint without a logarithm."
+    },
+    {
+      "path": "../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/mesoscopic-cubic-source.md",
+      "bytes": 16324,
+      "sha256": "6e25d89f8baf19463ee78ea96cee84472848fee115e86a92630c46d8034f14ce",
+      "git_blob": "9b5413d2908c8b08403910723066d1afa942fe0a",
+      "commit": "d8e193435e166080505cf25d84a2390e8a26f89d",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/d8e193435e166080505cf25d84a2390e8a26f89d/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/mesoscopic-cubic-source.md",
+      "used": "Complete read by bounded intake author, including MC9, MC22-MC24 used source envelope and positive-cone interpolation. Coordinator checked the reconstructed used interfaces; not a new complete audit of every historical MC premise."
+    },
+    {
+      "path": "../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/observation-critical-transfer.md",
+      "bytes": 34718,
+      "sha256": "d741f5c62b88db8ea26808c3307829f89f7e99184b901fa018196c7f675d6067",
+      "git_blob": "6279eff8d6cbe2a07497fbffde17270511c9b711",
+      "commit": "d8e193435e166080505cf25d84a2390e8a26f89d",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/d8e193435e166080505cf25d84a2390e8a26f89d/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/observation-critical-transfer.md",
+      "used": "Bounded intake author reopened OC10-OC27 and adjacent cycle-operator context. Complete microscopic Gaussian Schur space and strict independent-noise lower bound preserved; no whole historical OC audit claimed."
+    },
+    {
+      "path": "../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/weak-noise-transfer.md",
+      "bytes": 26486,
+      "sha256": "7ca7c80bc18a16bad16d78f252eb8dddf488bd425bc4302839b77880eda6952e",
+      "git_blob": "68cc84dfc6564ef627f0888c349b2477e87d688b",
+      "commit": "d8e193435e166080505cf25d84a2390e8a26f89d",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/d8e193435e166080505cf25d84a2390e8a26f89d/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/weak-noise-transfer.md",
+      "used": "Bounded intake author reopened WT18-WT21 positive-source convexity and fourth-root interfaces; original primary DSS audit boundary retained."
+    },
+    {
+      "path": "../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/sparse-observation-equivalence.md",
+      "bytes": 21394,
+      "sha256": "90b602c79259ad5b985f33e1be90400c46b7d74a91bd696524541df6eb8654e9",
+      "git_blob": "ce911f807040958e116d17113ce1d529c4325006",
+      "commit": "d8e193435e166080505cf25d84a2390e8a26f89d",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/d8e193435e166080505cf25d84a2390e8a26f89d/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/sparse-observation-equivalence.md",
+      "used": "Bounded intake author reopened SO33-SO36 with the original target/block normalization; prior primary source chain is not newly certified."
+    },
+    {
+      "path": "work/positive-source-clock-and-defect-adoption.md",
+      "bytes": 12381,
+      "sha256": "f7c44e4cdaa8b8fe6e3a6ad11da616aa42fbce76fe639607e67eda2a3e3dc0aa",
+      "git_blob": "3571a9631fc76917a80bf74ad92fb48e89237c91",
+      "commit": "2031bf161d8620f4025ae10eba535b5b85d5a195",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/2031bf161d8620f4025ae10eba535b5b85d5a195/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/positive-source-clock-and-defect-adoption.md",
+      "used": "PC2-PC4 scalar fixed-positive-source comparability only; direct target replacement has its own pointwise labelled-kernel derivation."
+    },
+    {
+      "path": "work/ordinary-fold-connector-defect-interface.md",
+      "bytes": 17588,
+      "sha256": "99db438802019b51641c47ff12f7f8b2d810cad8fe8c3b7a13aa1833758d76da",
+      "git_blob": "cf5f3169f76b13178e109013523be707ff3a531b",
+      "commit": "23d8f4eb6433e3a8f78d2b8a796b7cb9e176c735",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/23d8f4eb6433e3a8f78d2b8a796b7cb9e176c735/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ordinary-fold-connector-defect-interface.md",
+      "used": "The known direction delta>=4 b Gamma is preserved; it has no converse supplying Gamma from a plane-tensor upper bound."
+    }
+  ],
+  "verification": {
+    "proof": "input/peer-audits/d8e193-plane-source-intake.md",
+    "files": {
+      "input/peer-audits/d8e193-plane-source-intake.md": {
+        "bytes": 15692,
+        "sha256": "6bd8eef339bdeb781f9652b1a4128473bee510f0e1cdf2dd94d5edb0f378b178",
+        "git_blob": "54ca9f692ed26a11b1a587311f735576e209046d"
+      },
+      "input/peer-audits/d8e193-plane-source-intake.json": {
+        "bytes": 7623,
+        "sha256": "b00bb578d9c7110831c489b95bd9d0731985419ae4c6d8356a702d3c9c810eab",
+        "git_blob": "e4e1921be3119e3e2f54c8cddcede483a6e2875c"
+      }
+    },
+    "kind": "Bounded non-author source intake plus coordinator complete PL/RC author/review and intake reads, with independent finite inequality/scale reconstructions. This is not a newly certified whole peer unit, all-degree predictor theorem or complete historical primary audit."
+  },
+  "primary_reopened": {
+    "url": "https://arxiv.org/html/2404.05700v2",
+    "scope": "Direct actual free-state/MMS, critical sharp-length statement, Theorem1.3/(1.13) and infrared bounds. Other historical DSS/current/block-normalization inputs retain their named prior audits."
+  },
+  "identity_boundary": "RC review names a 14725-byte older PL author. The current 14829-byte PL author and current full PL review have their own exact pins; the latter explains the 104-byte scope-only addition. No old hash is relabelled as current. Scratch cache references in the frozen intake/manifest are provenance, with stable repository inputs declared above.",
+  "remaining": "A positive same-experiment separated mixed plane amplitude, and any required all-real-scale extension. No original count-entropy estimate, occupied-current plane law, full Bernoulli/Gaussian optimum comparison, full posterior bound, or reverse ordinary Gamma inequality follows."
+}
