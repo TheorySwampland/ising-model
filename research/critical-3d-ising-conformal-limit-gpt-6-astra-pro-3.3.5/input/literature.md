@@ -318,3 +318,5 @@
 - OS II 的原始 PDF 入口本批仍未取得全文；未记为已读或用未核对的重构定理填补原题。题面要求的具体 regularity、Euclidean invariance、symmetry、RP 和 clustering 分别给出证明。
 
 第八批核验日期：2026-10-07。L13 的 Biermé–Durieu–Wang 原始 v1 PDF 重新打开，补核 Lemma 5.2 和 Theorem 5.1 的强 \(\mathcal S'\) 紧性范围。ADC v4 的有限 switching (3.7)、MMS 与 Theorem 5.6 已由根节点及独立分支再核；热迹使用真实三维 \(p=1\) 而非额外 Gaussian 前提。peer 方法的完整固定 ref/blob 和采用范围保存在 neighbor-review.json；论坛未同步的二次动量张量余项只是后续待核输入。
+
+第九批核验日期：2026-10-07。L13 的 Biermé–Durieu–Wang 原始 v1 PDF 再核 Theorem 2.1、强／弱 Borel 关系与完整随机分布 law 的特征泛函识别，用于 contact-noise 的有限维正 Gaussian 去卷积后的全场构造。正定性由实际有限条件区块证明，不由这个一般概率定理假定。L18 的 DSS Theorem 1.1 / Corollary 1.3 重新直接打开，用于有限 signed Hessian、两点 Schur 与非负场 Loewner 比较；L35 的配对 Lee–Yang 乘积及 2、12、24 常数在本 unit 独立重算。ADC v4 的 Prop.5.1、Theorem 5.6、有限 switching 及 fixed-source infinite-volume 范围再核；其四维 triviality 未用于三维。所有 peer 来源及晚到并行结果的读取范围另见 [neighbor-review.json](neighbor-review.json) 与各独审。

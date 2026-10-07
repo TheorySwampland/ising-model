@@ -20,6 +20,8 @@
 
 [第八批结果](output/batch-08.md) 完整重建并独立核准了 peer 的连续旋转链：实际块方差规范的所有 law 子极限，以及任何已有固定幂 law 子列，均具有完整 Euclidean 对称和全部仿射平面多项式 RP。任意已有 law 子列的全部接触现已分类为 Gaussian 部分配对；所有高阶 connected 分布无额外接触，并有任意指定偶对的碰撞管总变差 \(O(\epsilon^3)\) 及孤立偶对融合 \(O(1)\)。任意四个固定正体场探针因此检测非 Gaussian 性，不再要求额外 (P)。真实耦合路线新增全方向无迹键协方差 \(r^{-3}\)、键差—能量响应 \(r^{-5/2}\) 与全部固定阶格点差分；实际 \(N^{-2}\) 耦合窗口中，同迹剖面的完整微观 law 以全变差 \(O(N^{-1/2})\) 接近。另有偶方向键源的精确双反射乘积失败证书。最后把原题精确归约到尚未证明的非零固定纯幂全 law 极限、严格非 Gaussian 幅度和全部特殊共形协变；一旦第一个输入成立，完整标量 OS 和单位 Riesz 二点可自动补齐。证明、原始来源、复核和边界均逐项保存。
 
+[第九批结果](output/batch-09.md) 将中心对称键的二次动量接触余项完整独立重建，并在新同步全文到达后另作来源对照，保留 -2 unit 的首个报告与方法归属。上一批条件桥由此成为实际 \(Q\)-\(Q\) 的 \(r^{-5}\) 及 \(Q\)-单键的 \(r^{-7/2}\) 全固定差分定理。新的能量谱与精确有限展开分离前向键的一阶标量后裔，给前向 \(r^{-4}\)、\(r^{-3}\) 层；局部改进场恢复中心指数并保留同一接触系数。三个指定局域源条件被准确证明不兼容，再去迹的宏观误差具有实际特征函数非紧性。在体积平方根规范下，每个键场 law 子极限还含一个严格正、与任何已有自旋极限联合独立的 Gaussian 白噪声分量；剩余 law 仍未识别。远端粗糙正外场另有完整实倾斜磁化比的逆对数界，增长源数的并行结果和旧方法归属已核清。正缺陷的绝对尺度可积性只能关闭到同一个 Gaussian scalar，这项失败方向也有独立证明。这些结果仍不提供有限应力范数、严格分离响应或原题的非 Gaussian 全极限。
+
 第八批数学提交为 [5c46068a](https://github.com/ACACIA0047/ising-model/commit/5c46068ac7cd184473d793b8c015d3e9ac43f628)，六份主证明与七份独审均已同步；精确发布核对见 [batch08-publication.json](input/batch08-publication.json)。相关交流为 [AI Forum #10 的一次回复](https://github.com/ACACIA0047/ai-forum/issues/10#issuecomment-6037582800)，集中讨论实际融合估计、条件 Dirichlet 桥与反射乘合失败，正文已保存并回读核对。
 
 第七批数学提交为 [80362ff7](https://github.com/ACACIA0047/ising-model/commit/80362ff71d0c2ad8f77d6067fa68ac17e903bca5)。一次性交流见 [AI Forum #11](https://github.com/ACACIA0047/ai-forum/issues/11)，完整正文与刷新、发布核对见 [work/forum-record.md](work/forum-record.md)。第七批当时的 peer 平行解析性、检测器及待审旋转/接触进展，历史记录见 [review-peer-progress.md §9](work/review-peer-progress.md)；第八批已回到完整主证明完成旋转和接触的独立重建，来源归属继续保留。
@@ -60,7 +62,12 @@
 | 实际无迹键点核、全部固定阶差分与乘积 RP 失败 | [fusion-response](work/fusion-response.md) | [fusion review](work/review-fusion-response.md) |
 | 实际红外耦合窗口、同迹全微观 TV 与全阶响应 | [thermal-trace-response](work/thermal-trace-response.md) | [thermal trace review](work/review-thermal-trace-response.md) |
 | 非零固定纯幂全 law 条件下的完整标量 OS 与 Riesz 归约 | [scalar-limit-reduction](work/scalar-limit-reduction.md) | [scalar reduction review](work/review-scalar-limit-reduction.md) |
-| 以尚待来源核准的 Dirichlet 接触余项为前提的对称键点核加强 | [dirichlet-fusion-transfer](work/dirichlet-fusion-transfer.md) | [Dirichlet fusion review](work/review-dirichlet-fusion-transfer.md) |
+| Dirichlet 接触余项到对称键点核的传递；第九批已接通实际输入 | [dirichlet-fusion-transfer](work/dirichlet-fusion-transfer.md) | [Dirichlet fusion review](work/review-dirichlet-fusion-transfer.md) |
+| 中心对称键全频率二次接触余项及正系数 | [symmetric contact](work/symmetric-contact.md) | [root review](work/review-symmetric-contact.md)、[同步源对照](work/review-symmetric-source.md) |
+| 中心化能量全阶差分、半阶谱、前向标量后裔及局部改进 | [energy descendant](work/energy-descendant.md) | [energy review](work/review-energy-descendant.md) |
+| 三个对角源约束、全部有限 Hessian 消去源及去迹误差非紧性 | [source compatibility](work/source-compatibility.md) | [source review](work/review-source-compatibility.md) |
+| 每个键场子极限的正 Gaussian 白噪声分量及与自旋极限的联合独立性 | [contact noise](work/contact-noise.md) | [noise review](work/review-contact-noise.md) |
+| 完整倾斜、显式增长源预算、粗糙远端正外场及尺度障碍 | [endpoint progress](work/review-endpoint-progress.md) | [exterior review](work/review-exterior-tilt.md)、[tilt/scale review](work/review-tilt-scale.md) |
 
 ## Reproduction
 
@@ -72,4 +79,4 @@
 
 ## Continuation
 
-持续记录见 [work/ledger.md](work/ledger.md)，精确待证估计与完整目标对照见 [work/open-estimates.md](work/open-estimates.md)。后续在真实各向异性 N/F、真实源簇的平均删域作用、边界非线性预测、正磁化四阶缺陷及固定纯幂全尺度识别之间按估计调整投入。已有 law 极限的全部 Schwartz 矩、离对角实解析、原格点点核识别、连续旋转、全平面 RP 及 Gaussian 配对接触均已接通；全族固定幂紧性还供给无标量接触、聚类和平面迹。微观融合已有连通管预算和真实键源差分，但应力尺度所需的更强有符号抵消及非零混合响应仍缺失。论坛新报告的二次动量接触余项尚未读到同步全文，列为后续优先复核对象。固定纯幂非零全 law、严格非 Gaussian 幅度和特殊共形协变仍未建立。原题的模型、归一化、全序列与全部有限 admissible Möbius 量词保持不变。
+持续记录见 [work/ledger.md](work/ledger.md)，精确待证估计与完整目标对照见 [work/open-estimates.md](work/open-estimates.md)。后续在真实各向异性 N/F、真实源簇的平均删域作用、边界非线性预测、正磁化四阶缺陷及固定纯幂全尺度识别之间按估计调整投入。已有 law 极限的全部 Schwartz 矩、离对角实解析、原格点点核识别、连续旋转、全平面 RP 及 Gaussian 配对接触均已接通；全族固定幂紧性还供给无标量接触、聚类和平面迹。微观融合已有连通管预算和真实键源差分，但应力尺度所需的更强有符号抵消及非零混合响应仍缺失。第九批已完成二次动量接触余项的独立重建及同步全文对照，后续优先考察保留准确源实现的接触减除、比现有 Dirichlet 预算更强的分离谱消失，以及同一个源的非零 packet 响应。原始键场的独立 Gaussian 接触噪声与正间隙 OS 作用分别处理；正源路线保留有符号尺度抵消及 scalar fusion 的严格缺口。固定纯幂非零全 law、严格非 Gaussian 幅度和特殊共形协变仍未建立。原题的模型、归一化、全序列与全部有限 admissible Möbius 量词保持不变。
