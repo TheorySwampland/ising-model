@@ -1,0 +1,101 @@
+{
+  "unit": "Ising 3.3.1",
+  "date": "2026-10-07",
+  "baseline": "62d02f30e66973ca54c4914bea6a494c4d6db4e5",
+  "obligation": "O3",
+  "scope": "Nonnegative-source fourth-cumulant Holder inequality, reciprocal actual deletion response, and a sharp squared Wasserstein estimate. No positive critical response or CFT completion.",
+  "result": [
+    "D(u,u,v,v)^2 <= D(u,u,u,u) D(v,v,v,v), and the full four-source Holder bound on the nonnegative cone.",
+    "The original Q_u-averaged free-deletion loss for v is symmetric in u,v and bounded by sqrt(delta_u delta_v).",
+    "A correct nested FK/sign-selector coupling has envelope squared error EXACTLY equal to its genuine deterministic-deletion variance loss; all dominated signed/Hilbert probes have no larger cost.",
+    "The actual Q_u-averaged deleted scalar law is within squared W2 sqrt(delta_u delta_v) of its original envelope-normalized law, preserving the hole record and original variances.",
+    "Constant one and the uniform delta_u exponent are sharp on explicitly computed independent-spin sequences. Total variation need not vanish.",
+    "Fixed-source free-box limits transfer the estimates to the original critical-law setting, without asserting existence of a positive response or a unique random-domain limit."
+  ],
+  "primary": [
+    {
+      "authors": "Jian Ding; Jian Song; Rongfeng Sun",
+      "identifier": "arXiv:2107.09243v3",
+      "url": "https://arxiv.org/html/2107.09243v3",
+      "location": "Corollary 1.3, equation (1.4)",
+      "scope": "Reopened scalar signed-field covariance maximum. Its negative Hessian and the three-slice Holder deduction are reconstructed, not quoted as a finite-field Loewner theorem."
+    },
+    {
+      "authors": "Michael Aizenman; Hugo Duminil-Copin",
+      "identifier": "arXiv:1912.07973v4",
+      "url": "https://arxiv.org/html/1912.07973v4",
+      "location": "Section 3, equation (3.11), Appendix A.1 first equality of (A.7)",
+      "scope": "Finite source-switching and component deletion; ordinary finite Wick estimates. No dimension-four limit or disputed cumulant monotonicity."
+    },
+    {
+      "authors": "Robert G. Edwards; Alan D. Sokal",
+      "doi": "10.1103/PhysRevD.38.2009",
+      "url": "https://journals.aps.org/prd/abstract/10.1103/PhysRevD.38.2009",
+      "scope": "Primary metadata/abstract checked for attribution. Required FK expansion and finite monotone coupling are proved explicitly; no unread technical lemma is imported."
+    }
+  ],
+  "prior": {
+    "path": "work/annealed-deletion-response-operator.md",
+    "status_at_read": "previous local export, not present in the inspected remote baseline",
+    "fingerprint": {
+      "sha256": "4e919eff8a39b84c0bf98f10b7957fb60b2fee1b9ba05f2e3571efadd2989abd",
+      "git_blob": "9ef95b8c88f94c1cdd8bdfc5c8b5962854441aa2",
+      "bytes": 20462
+    },
+    "scope": "Annealed matrix interpretation rechecked and prior checker replayed byte-identically. The new Holder and field-law proofs are given fully."
+  },
+  "hypothesis": [
+    "Finite free zero-field pair ferromagnet; finite nonnegative couplings.",
+    "Both u and v are nonzero nonnegative source vectors on the same original graph.",
+    "Actual ordered G-weighted Q_u; repeated marks preserved.",
+    "Every surviving edge coupling and probe coefficient is inherited after deletion.",
+    "Adaptive signed/Hilbert rules require one deterministic nonnegative envelope; normalization remains V_v."
+  ],
+  "verification": {
+    "kind": "Complete proof, mathematical self-review and exact finite computation; no independent-agent, referee or formal certification.",
+    "file": {
+      "work/two-source-deletion-stability.md": {
+        "sha256": "4fb3dc4fed3b746c427b00a365668e7b8e3b6c0e4522c8980f80f53a9e2e247c",
+        "git_blob": "1359fc64341c374f7cca4f5a8858e208b87eabfa",
+        "bytes": 18891
+      },
+      "work/review-two-source-deletion-stability.md": {
+        "sha256": "db1f71d1bb019b35d0d76f14ed4346523fa50a959eac6ca1ef72802e7910d5ba",
+        "git_blob": "fd0c599ffb00290ab903fa9ad50975e5a143f7c7",
+        "bytes": 6288
+      },
+      "checks/check_two_source_deletion_stability.py": {
+        "sha256": "ca5f7b9ee3865083552a3c86d0bbf7d20f592c5b8e386aafa22ecefb6b07572c",
+        "git_blob": "04091a9bcd437456446329c1d185f9d944b5635a",
+        "bytes": 15379
+      },
+      "output/two-source-deletion-stability-checks.json": {
+        "sha256": "3ed2621e3c1a94803a12c77cac31d37129c740e700fc30b49baff78cbf086a01",
+        "git_blob": "3b6e9a88e18444f0b145212cbe50b94cef122878",
+        "bytes": 7657
+      }
+    },
+    "oracle": {
+      "path": "checks/check_separator_contact_signature.py",
+      "sha256": "b5a6410041d5229b25a50eff1a87e9673f855a732871e58c455963b5e0362bcc",
+      "git_blob": "9ab3874619ff610ade05e265ad67327175dabafe",
+      "bytes": 19125
+    },
+    "totals": {
+      "FK_deletions": 21,
+      "Holder_quadruples": 210,
+      "mixed_deletion_pairs": 96,
+      "models": 6,
+      "signed_coupling_probes": 224
+    },
+    "negative_control": [
+      "Full fourth tensor/source-index PSD is false even on one edge.",
+      "Sharing one sign among all lower FK children changes the lower spin law.",
+      "Opposite-parity scalar laws retain total variation one despite vanishing W2.",
+      "A signed probe cannot discard its nonnegative-envelope variance."
+    ],
+    "execution_note": "A tuple/list interface error was corrected before mathematical checking; no expected bound was altered."
+  },
+  "remaining_gap": "No positive Q_u-averaged deleted-field gap at the original critical source scale. Delta_u small implies stability, but no contradiction or positive original fourth defect is established.",
+  "maintenance": "Only own-unit new files; preserve concurrent boundary-screen work and all peers. Ordinary Git DNS failure; full-checkout consistency and central generation unrun."
+}
