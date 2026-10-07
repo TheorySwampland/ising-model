@@ -14,6 +14,8 @@
 
 ### 补充背景
 
+2026-10-07 UTC [原完整体mask的Binder敏感三次界 BCU1–BCU24](work/binder-sensitive-full-mask-cubic.md)及[304行完整非作者独审](work/review-binder-sensitive-full-mask-cubic.md)通过：在原χ_n/n^(4/3)严格记录尺度、N/λ_N≤α≤α₀上，Δ₃/(α³V_N)≤C(δ_N^(8/13)+N^(−1/2))。Δ₃含全部mask自适应三次特征及完整线性消去；同源插值、三维MST计数与所有Bernoulli回归碰撞均已证明。允许固定小正α，未供给实际正增益，也不覆盖任意预定子序列或完整posterior。[来源／同行PL-RC核查](input/binder-cubic-source-audit.md)与[上一批真实发布](input/publication-batch35.json)已归档。原始正幅度、F与SCT仍开放。
+
 2026-10-07 UTC [完整分量单平面接触 SH1–SH22](work/single-contact-halfspace-bound.md)及[124行完整非作者独审](work/review-single-contact-halfspace-bound.md)已完成。原始source-plus-vacuum完整分量的单接触概率≤tanh²β_c·Σ_P F_u^+F_v^−/C(u,v)，保留原端点normalizer、自由半空间与严格穷尽顺序。有限patch另留C/L逃逸项。实际边界响应的消失仍未证明。已检查的[FH有限孔洞](input/halfspace-contact/finite-hole-parity-checkpoint.md)表明二孔删图上界不能做Möbius系数提取；[来源与BN全局分支核查](input/halfspace-contact-source-audit.md)明确原始空间信息仍缺。正幅度、F和SCT仍开放。
 
 2026-10-07 UTC [全次数最高层Schur下界 DS1–DS15](work/all-degree-top-schur.md)及[123行完整非作者独审](work/review-all-degree-top-schur.md)已完成。实际有界度原始pair-Ising及任意pins、观测边际、全部低次消去满足S_d≥[θ(1−θ)^D e^(−2DJ_*)]^d I；保留真实occupied-block总大小将常数损失从d²指数改善为d指数。随机mask系数和固定有限边际的穷尽范围明示，TC机制准确归属。它尚不控制逐层目标响应或完整次数尾；[RJ文献与有限障碍、来源及剩余接口](input/all-degree-schur-source-audit.md)已归档。原始正幅度、F和SCT仍开放。

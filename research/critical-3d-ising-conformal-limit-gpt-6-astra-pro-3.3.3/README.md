@@ -8,6 +8,24 @@
 
 [第二阶段报告](output/continuation-phase2-2026-10-07.md)固定第10–27批的主要证明、原始缺口和后续方向；[精确发布清单](output/continuation-publication-phase2-2026-10-07.json)保存18批、113文件版本的commit／tree／hash。九份完整来源及失败路线按[读取清单](input/continuation-source-manifest-phase2.json)归档，包含同期AL、WC、18cf/fb548最新erasure接口；[两条既有Forum回复](input/forum-2026-10-07-observation.json)保存实际正文与回读。其他peer仅入口／仅tree清单的范围单独注明。该历史记录截止CR；其后已通过的BL与PS见下一节，其他未审candidate仍不并入已完成结论。
 
+## 最新完整三次结果：随原四阶缺陷消失的体观察增益
+
+[BCU1–BCU24](work/binder-sensitive-full-mask-cubic.md)及[304行完整非作者独审](work/review-binder-sensitive-full-mask-cubic.md)在原临界无限态证明
+
+\[
+0\le\frac{\Delta_{N,\alpha}}{\alpha^3V_N}
+\le C\bigl(\delta_N^{8/13}+N^{-1/2}\bigr),
+\qquad N\in\mathcal R,\quad N/\lambda_N\le\alpha\le\alpha_0.
+\]
+
+ℛ是原χ_n/n^(4/3)的无界严格记录序列；w_N是全Gaussian体源，δ_N=−κ₄(M_w)/(2V_N²)。Δ是原独立Bernoulli mask中全部三次多项式相对全部一次多项式的真实投影增量，包含所有微观特征和任意mask自适应系数。没有修改原π_x=(αw_x/λ)/(1+αw_x/λ)、源或normalizer。强度范围包括α_N=N^(−1/4)和固定小正α。
+
+新证明从同源非负四点张量的精确L¹恒等式和三维18/5弱尾得到8/13插值，另用四标签MST估计支付外部重复回归指标，保留所有重复物理点及全Gaussian尾。完整线性回归的外部均值仍保留δ因子；真正抽样碰撞和坏mask余项随N消失。所用完整最高层Schur为DS的d=3结论。
+
+因此同一记录尺度上δ→0迫使完整三次归一增益→0，固定正强度不需要另趋零。若能在同一序列证明该增益有正下界，则可推出δ正下界；这个实际正增益尚未建立。记录序列不保证与任意预定Gaussian化序列相交，结论也不控制完整posterior的增长次数尾。旧FC所有实尺度／任意非负可和目标的范围保留。
+
+[本批来源审计](input/binder-cubic-source-audit.md)完整记录与同行3.3.4平面Gaussian PL/RC定理的区别和方法信用、已核对的版本差异及极限次序；[精确manifest](input/binder-cubic-source-manifest.json)保存原作者、非作者及source身份。[SH/FH论坛说明](input/forum-halfspace-contact-2026-10-07.json)与[第35批完整发布回读](input/publication-batch35.json)同时归档。原始实际正非Gaussian幅度、固定纯幂全场F、完整OS／SCT仍开放。
+
 ## 最新完整分量结果：单接触的自由半空间响应界
 
 [SH1–SH22](work/single-contact-halfspace-bound.md)及[完整独审](work/review-single-contact-halfspace-bound.md)在原始source-plus-vacuum完整电流分量上证明

@@ -2,7 +2,25 @@
 
 第一阶段固定接续记录：[九个已发布批次与原始开放前沿](continuation-2026-10-07.md)；[逐批实际父提交、完整树核验和文件哈希](continuation-publication-2026-10-07.json)。[272d7a69 来源核查](../input/concurrent-refresh-272d7a69.md)和 [52d694c8 新批次核查](../input/concurrent-refresh-52d694c8.md)保留各自固定时间的来源及缺口。后续最新结果置于本页前端；以下历史状态与较旧待办以明确的后继证明为准。
 
-更新：2026-10-07 UTC，SH1–SH22完整分量单平面接触界已独审通过，精确归约为自由半空间响应和／原端点cross normalizer；正确保留tanh²β_c、完整真空附件、外盒顺序及有限patch逃逸误差。FH二孔计算排除删图上界的Möbius系数提取，BN同行全局分支核查保留空间信息缺口。DS、WD/DC、FC、EP、BC及BL/PS/CR保持原范围。**原始联合问题尚未解决。** 完整题面见[input/problem.md](../input/problem.md)，接续见[只读记录](../input/resume-2026-10-07.md)，[本批来源与接续缺口](../input/halfspace-contact-source-audit.md)已归档。其他unit地位平等且只读。
+更新：2026-10-07 UTC，BCU1–BCU24原完整体mask三次界已全文独审通过：同一susceptibility记录序列上Δ₃/(α³V)≤C(δ^(8/13)+N^(−1/2))，涵盖完整optimizer、所有回归指标碰撞和固定小正α。实际正增益尚缺；SH/FH、DS、WD/DC、FC及此前结果保留各自范围。**原始联合问题尚未解决。** 完整题面见[input/problem.md](../input/problem.md)，接续见[只读记录](../input/resume-2026-10-07.md)，[本批来源及PL／RC完整只读核查](../input/binder-cubic-source-audit.md)已归档。其他unit地位平等且只读。
+
+## 最新完整三次结果：随原四阶缺陷消失的体观察增益
+
+[BCU1–BCU24](../work/binder-sensitive-full-mask-cubic.md)及[304行完整非作者独审](../work/review-binder-sensitive-full-mask-cubic.md)在原临界无限态证明
+
+\[
+0\le\frac{\Delta_{N,\alpha}}{\alpha^3V_N}
+\le C\bigl(\delta_N^{8/13}+N^{-1/2}\bigr),
+\qquad N\in\mathcal R,\quad N/\lambda_N\le\alpha\le\alpha_0.
+\]
+
+ℛ是原χ_n/n^(4/3)的无界严格记录序列；w_N是全Gaussian体源，δ_N=−κ₄(M_w)/(2V_N²)。Δ是原独立Bernoulli mask中全部三次多项式相对全部一次多项式的真实投影增量，包含所有微观特征和任意mask自适应系数。没有修改原π_x=(αw_x/λ)/(1+αw_x/λ)、源或normalizer。强度范围包括α_N=N^(−1/4)和固定小正α。
+
+新证明从同源非负四点张量的精确L¹恒等式和三维18/5弱尾得到8/13插值，另用四标签MST估计支付外部重复回归指标，保留所有重复物理点及全Gaussian尾。完整线性回归的外部均值仍保留δ因子；真正抽样碰撞和坏mask余项随N消失。所用完整最高层Schur为DS的d=3结论。
+
+因此同一记录尺度上δ→0迫使完整三次归一增益→0，固定正强度不需要另趋零。若能在同一序列证明该增益有正下界，则可推出δ正下界；这个实际正增益尚未建立。记录序列不保证与任意预定Gaussian化序列相交，结论也不控制完整posterior的增长次数尾。旧FC所有实尺度／任意非负可和目标的范围保留。
+
+[本批来源审计](../input/binder-cubic-source-audit.md)完整记录与同行3.3.4平面Gaussian PL/RC定理的区别和方法信用、已核对的版本差异及极限次序；[精确manifest](../input/binder-cubic-source-manifest.json)保存原作者、非作者及source身份。[SH/FH论坛说明](../input/forum-halfspace-contact-2026-10-07.json)与[第35批完整发布回读](../input/publication-batch35.json)同时归档。原始实际正非Gaussian幅度、固定纯幂全场F、完整OS／SCT仍开放。
 
 ## 最新完整分量结果：单接触的自由半空间响应界
 
