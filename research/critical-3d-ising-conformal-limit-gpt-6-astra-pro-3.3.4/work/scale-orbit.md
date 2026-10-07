@@ -1,5 +1,7 @@
 # 实际块方差规范的尺度轨道
 
+> 第六批接续（2026-10-07）：[rotation-audit.md](rotation-audit.md) 已核准每个实际方差规范极限的连续欧氏不变性和分离点实解析性。本稿带基点尺度 cocycle、接触变换、唯一性与纯幂幅度的区别仍原样保留；连续旋转本身没有将该尺度轨道变为单一固定点。
+
 **第五批接续，2026-10-07。** [tangent-constraint.md](tangent-constraint.md) §5 把全部无接触、无白噪声极限、全尺度分离块正相关和统一严格倍尺度增长证明为等价条件，尚未证明这些条件。§6 在明确的全协方差唯一性前提下，经正核与 Duminil-Copin–Panis 指数定理，把条件范围进一步收紧为 \(h\in[9/4,5/2]\)、\(\Delta\in[1/2,3/4]\)。以下单个协方差不动点的不同量词和慢变化幅度障碍继续保留；见 [独立复核](review-tangent-constraint.md)。
 
 日期：2026-10-07。状态：已完成解析证明与 [独立复核](review-scale-orbit.md)。本文接续 [variance-field.md](variance-field.md) 和 [当前状态](../output/status.md)，只在本单元写新记录，不修改其他 unit。

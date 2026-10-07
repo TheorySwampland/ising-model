@@ -1,5 +1,7 @@
 # Schwinger measure and the contact-free fourth defect
 
+> 第六批接续（2026-10-07）：[contact-removal.md](contact-removal.md) 将第四接触识别推广到全阶 Gaussian 配对接触，证明所有三阶以上 connected 分布全局绝对连续，并补出正则二点协方差的普通正定性。[rotation-audit.md](rotation-audit.md) 给全部分离密度实解析代表；[compact-detector.md](compact-detector.md) 因而使任意固定正四探针都能检测每个非高斯极限。本稿的正测度和第四检测证明保留，旧文有关更高正则性/去接触正定性的保留由上述后继证明更新；实际严格四点幅度仍未证明。
+
 Date: 2026-10-07. Scope: every actual-block-variance field-limit law \(P\) of the prescribed critical free nearest-neighbor Ising state on \(\mathbb Z^3\). This note proves a positive-measure description of all even Schwinger distributions, locally bounded densities at separated configurations, and a globally locally integrable density for the negative fourth cumulant. It does not prove that this fourth density is nonzero or that every higher separated kernel is smooth.
 
 The main inputs already proved in this unit are [variance-field.md](variance-field.md), [moment-transfer.md](moment-transfer.md), [two-point-kernel.md](two-point-kernel.md), and the exponent-free contact estimate in [contact-normalization.md](contact-normalization.md). The extra finite correlation inequality is explicitly identified below.
@@ -12,22 +14,26 @@ Write \(S_{n,\Lambda}(x_1,\ldots,x_n)=\mathbb E_\Lambda\prod_i\sigma_{x_i}\) in 
 =\sum_{\pi\in\operatorname{Pair}(2m)}
        \prod_{\{i,j\}\in\pi}G_\Lambda(x_i,x_j),
 \]
-and let \(Q_{4,\Lambda}=-U_{4,\Lambda}\). We use the following dimension-independent finite-current inequalities:
+and let \(Q_{4,\Lambda}=-U_{4,\Lambda}\). We use ordinary finite Wick domination,
 \[
-0\le S_{2m,\Lambda}\le\mathcal W_{2m,\Lambda},
+0\le S_{2m,\Lambda}\le\mathcal W_{2m,\Lambda}.
 \tag{1.1}
 \]
+Its independent switching proof is short. For distinct marks, switching the pair \(x_1,x_j\) gives
 \[
-0\le\mathcal W_{2m,\Lambda}-S_{2m,\Lambda}
-\le\frac32
- \sum_{\substack{I\subset\{1,\ldots,2m\}\\|I|=4}}
- Q_{4,\Lambda}(\mathbf x_I)
- S_{2m-4,\Lambda}(\mathbf x_{I^c}),\qquad m\ge2.
-\tag{1.2}
+G_{1j}S_{2m-2}^{\widehat{1j}}
+ =S_{2m}\mathbb P^{A,\varnothing}(x_1\leftrightarrow x_j).
 \]
-Here \(S_0=1\). The directly checked primary statement is ADC, arXiv:1912.07973v4, equation (6.44), which attributes the finite switching argument to Aizenman (1982), Proposition 12.1. Equation (1.2) precedes ADC's use of its four-dimensional tree bound: its finite-current content does not impose \(d=4\). No four-dimensional Gaussian scaling theorem is used in this note. The constant \(3/2\) is a convenient published bound, not a sharp constant asserted here.
+The component of \(x_1\) contains another source. Summing its connection indicators gives
+\[
+ S_{2m}\le\sum_{j=2}^{2m}G_{1j}S_{2m-2}^{\widehat{1j}}.
+ \tag{1.2R}
+\]
+GKS and induction imply (1.1). A complete repeated-label and measure-compatible derivation also appears in [contact-removal.md](contact-removal.md), §1.
 
-If a cited formulation starts with distinct sites, marked repetitions follow by a direct finite-graph device. Attach a separate leaf to the original site for each repeated mark, with ferromagnetic coupling \(K\), and use the distinct leaves as marked sites. Summing over each unmarked leaf contributes \(2\cosh K\), independent of its parent spin, so the marginal on the original graph is exactly unchanged. As \(K\to\infty\), each marked leaf agrees with its parent in probability and all finite correlations converge to the required repeated-mark correlation. All inequalities in (1.1)–(1.2) pass by continuity. This construction is a finite algebraic proof of the marked extension, not a change to the target model.
+**Sixth-batch correction.** The former additional upper bound (1.2), imported literally from ADC (6.44) with the actual lower moment \(S_{2m-4}\), has been withdrawn. Ten occurrences of one fair spin give \(944>630\). The error, a distinct-source finite counterexample, and a valid Lee–Yang replacement are recorded in [gaussian-detection-repair.md](gaussian-detection-repair.md). Reading the primary display did not validate its use in the asserted generality.
+
+Marked repetitions in (1.1), (1.2R) and the fourth inequality below follow by a finite graph device: attach a distinct ferromagnetic leaf for each marked occurrence. Summing the leaves leaves the parent-spin marginal unchanged; every labelled term carries the same positive power of \(\tanh K\), or one can let \(K\to\infty\). This proves the marked extension of these valid statements. It does not rescue the withdrawn upper bound.
 
 For the fourth term we also use the already reviewed switching identity
 \[
@@ -219,17 +225,29 @@ The coefficients in (5.1) are fixed, without an arbitrary fourth contact counter
 
 ## 6. The fourth density detects every possible non-Gaussian limit
 
-Passing (1.2) to positive tensor-product measures gives
+The former measure upper bound (6.1), with an actual spectator Schwinger measure, is withdrawn together with the old finite (1.2). This section uses the separately proved [Lee–Yang repair](gaussian-detection-repair.md), which preserves the needed conclusion.
+
+For any nonnegative Schwartz \(h\), put \(V_h=\mathbb E_PX(h)^2\) and \(q(h)=-\kappa_{4,P}(X(h))\). Weighted finite-source Lee–Yang factorization and an occupancy union bound give, after the actual infinite-state and field-subsequence passages,
 \[
-\boxed{\quad
-0\le\mathsf W_{2m,P}-\mathsf S_{2m,P}
-\le\frac32\sum_{|I|=4}
- \mathsf Q_{4,P}^{\,I}\otimes
- \mathsf S_{2m-4,P}^{\,I^c}.
-\quad}
-\tag{6.1}
+0\le(2m-1)!!V_h^m-\mathbb E_PX(h)^{2m}
+\le\binom{2m}{4}(2m-5)!!\,V_h^{m-2}q(h),
+\qquad m\ge2.
+\tag{6.3}
 \]
-The product on the right uses disjoint index sets, so it is well defined even when the remaining Schwinger measure has contacts. The same compact-test approximation as in §3 proves passage of the finite inequality. In particular,
+Here \((-1)!!=1\). This replaces the old derivation of (6.3), improves its coefficient from \(3/2\) to one, and retains a Gaussian spectator moment.
+
+For any real Schwartz \(f_1,\ldots,f_{2m}\), choose a common positive Schwartz envelope \(|f_i|\le a_i h\). Ordinary Wick domination makes
+\(\mathsf D_{2m,P}=\mathsf W_{2m,P}-\mathsf S_{2m,P}\)
+a positive measure. Consequently
+\[
+ |\mathsf D_{2m,P}(f_1,\ldots,f_{2m})|
+ \le\left(\prod_i a_i\right)
+ \binom{2m}{4}(2m-5)!!V_h^{m-2}q(h).
+ \tag{6.1R}
+\]
+No product with an actual lower Schwinger measure is asserted here.
+
+If \(\mathsf Q_{4,P}=0\), every such \(q(h)\) vanishes. Equation (6.1R) gives all mixed Wick moments, and odd moments vanish by symmetry. The common exponential moment bounds ensure that every real linear combination has its Gaussian moment-determined law. Conversely a Gaussian field has zero fourth cumulant. Hence
 \[
 \boxed{\qquad
 P\text{ is Gaussian}\quad\Longleftrightarrow\quad
@@ -239,19 +257,9 @@ q_P=0\text{ almost everywhere}.
 \qquad}
 \tag{6.2}
 \]
+The repair supplies the required proof for the full real Schwartz class; it does not assume a signed source has Lee–Yang zeros.
 
-Indeed Gaussianity implies Wick's formula and hence zero fourth defect. Conversely, if \(\mathsf Q_{4,P}=0\), (6.1) makes every even moment measure equal its covariance Wick measure, and odd moments vanish. For any finite real Schwartz family, every real linear combination therefore has all moments of the appropriate centered Gaussian. The common exponential-moment bound from moment-transfer.md gives moment determinacy (or permits direct identification of its entire moment-generating function). All such combinations are Gaussian, so the evaluation family is jointly Gaussian and the field law is Gaussian.
-
-This implication neither identifies the covariance as the free-field kernel nor proves that an actual limit is Gaussian. It establishes that a non-Gaussian field in this class cannot hide exclusively in a higher cumulant while its fourth measure vanishes.
-
-The scalar version is also explicit. For a nonnegative compact smooth \(f\), set \(V=\mathbb E\Psi(f)^2\) and \(q(f)=-\kappa_4(\Psi(f))\). Equations (1.1)–(1.2) and moment convergence give
-\[
-0\le(2m-1)!!\,V^m-\mathbb E\Psi(f)^{2m}
-\le\frac32\binom{2m}{4}(2m-5)!!\,V^{m-2}q(f),
-\quad m\ge2,
-\tag{6.3}
-\]
-where \((-1)!!=1\). This is a quantitative all-moment budget, with a deliberately nonsharp published constant. It supplies no positive lower bound for \(q(f)\).
+This equivalence does not identify a free-field covariance, establish a nonzero fourth density, or determine whether the actual limit is Gaussian. It proves that a non-Gaussian field in this specific Ising tangent class cannot hide only in a higher cumulant. The new derivation and its infinite-limit order are checked in [review-gaussian-detection-repair.md](review-gaussian-detection-repair.md).
 
 ## 7. A nonzero defect admits a native-plane separated witness
 
@@ -272,16 +280,17 @@ Translation invariance of \(P\) moves the separating plane to \(\{x_1=0\}\), whi
 
 **Native-plane witness criterion.** A variance-normalized field limit is non-Gaussian if and only if it has four nonnegative compact smooth probes, two in each open coordinate half-space and all supports disjoint, whose mixed fourth cumulant is strictly negative.
 
-The forward implication uses both the finite Gaussian comparison and the absence of fourth contact. The reverse implication is immediate for a Gaussian field. This criterion can be combined with the positive-cone reflection symmetrization in [reflection-deficit.md](reflection-deficit.md) to search using a single matched positive half-space block. No continuum boundary trace or conditional sigma algebra of pointwise field values is introduced here.
+The forward implication uses the corrected positive-source Lee–Yang Gaussianity criterion and the absence of fourth contact. The reverse implication is immediate for a Gaussian field. This criterion can be combined with the positive-cone reflection symmetrization in [reflection-deficit.md](reflection-deficit.md) to search using a single matched positive half-space block. No continuum boundary trace or conditional sigma algebra of pointwise field values is introduced here.
 
 The criterion only identifies sufficient and necessary witnesses after a field limit has been selected. Producing a strictly positive fourth density, or a uniform lattice witness along actual critical scales, remains the unresolved non-Gaussian step.
 
 ## Source and review boundary
 
-- Aizenman and Duminil-Copin, [arXiv:1912.07973v4, §6.3, equation (6.44)](https://arxiv.org/html/1912.07973v4#S6.SS3): the dimension-independent finite-current Gaussian comparison (1.1)–(1.2). Its cited original is M. Aizenman, *Geometric analysis of \(\varphi^4\) fields and Ising models. I, II*, Comm. Math. Phys. 86 (1982), 1–48, Proposition 12.1, [DOI](https://doi.org/10.1007/BF01205659). The displayed ADC statement was directly checked; no claim is made here to have re-proved the original proposition.
+- Aizenman–Duminil-Copin, [arXiv:1912.07973v4](https://arxiv.org/html/1912.07973v4), finite switching (3.6)–(3.7), supplies the directly reconstructed ordinary Wick recursion. The literal upper display (6.44), adopted in the fifth batch, is now explicitly withdrawn in that claimed generality; the failure and replacement are retained in gaussian-detection-repair.md.
+- Newman–Wu, [arXiv:1708.08820v3](https://arxiv.org/html/1708.08820v3), §1 and Proposition 13: weighted positive Ising sources have imaginary Lee–Yang zeros, with the stated entire-product scope. The repaired scalar and signed-envelope estimates are derived independently in this unit.
 - The same ADC source, equation (3.11), and this unit's [scale-transfer.md](scale-transfer.md): the fourth current inequality with its normalization and marked convention.
 - [contact-normalization.md](contact-normalization.md), §4, and [its independent review](review-contact-normalization.md): the full nonnegative weighted near-pair contribution, including all six possible close pairs.
 - [two-point-kernel.md](two-point-kernel.md): the positive displacement covariance and locally bounded separated two-point density; [variance-field.md](variance-field.md) and [moment-transfer.md](moment-transfer.md): tightness, common moment bounds and all mixed-moment passage.
-- The measure passage, absence of singular fourth contact, exact singular coefficients, Gaussianity criterion and witness selection have passed [independent review](review-schwinger-measure.md). Finite numerical tests cannot certify these limit statements.
+- The measure passage, fourth-contact removal and singular coefficients retain the valid parts of [the historical review](review-schwinger-measure.md). Its approval of the withdrawn all-order upper bound was incorrect; Gaussianity detection now uses [the independent repair review](review-gaussian-detection-repair.md). Exact finite witnesses detect the source error, while the new infinite passages are justified analytically.
 
 The complete original target remains open: neither the nonzero fourth density nor full-sequence fixed-power normalization, all higher smooth separated kernels, rotation invariance, or Möbius covariance is proved by this note.

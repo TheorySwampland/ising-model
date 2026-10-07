@@ -41,3 +41,23 @@ uv run python check/boundary_quadratic.py
 boundary_quadratic_result.json 的 196 个双边界有环观察与上述已证检查分开，其中 64 个不属于已证消元类别。零违例仅是有限观察，没有证明任意两边界图的比较。真实三维立方体的表面积指数下界、连续场紧性、四点密度、固定 \(h_*\) 判据及任何严格临界振幅不由这些枚举认证。
 
 第五批没有重跑前四批已经闭合的旧检查。批次快照记录当前证明、来源固定版本、独立审查与文件哈希，排除生成的缓存文件；后续状态文档可以继续演进。
+
+
+第六批全部新增结论由解析证明和独立复核核验：
+
+| 主题 | 主稿/重构 | 独立审查 |
+| --- | --- | --- |
+| 原生谱锥、连续旋转、全部分离点解析 | rotation-audit.md；固定提交 peer 三稿逐步重构 | 非作者完整重构后由根任务全文复核，关键步骤记录在该稿 |
+| Gaussian 配对接触与正则协方差正定性 | contact-removal.md | review-contact-removal.md |
+| 预定正几何与紧支撑检测 | compact-detector.md | review-compact-detector.md |
+| 有限平滑包、signed response、广义 Gram | smooth-packet.md | review-smooth-packet.md |
+| 实际 overlap 随机域 Gibbs 唯一性 | critical-deficit.md | review-critical-deficit.md |
+
+本批检验重点包括双侧 Cauchy 延拓、投影 ties 的解析传播、插入算子域与尾常数、准确接触层、薄平面带 L1 控制、全局 Q4 接口、limsup/liminf 量词、共同 s/δ 的响应消去和随机域极限顺序。原计划没有新有限计算；提交前发现 literal ADC 全阶上界的具体冲突后，新增下面两项必要的精确失败核算。没有重跑旧测试；书面无限估计仍由解析论证核验。
+
+[batch-6-manifest.json](batch-6-manifest.json) 记录所有当前研究文件的 SHA-256 与 Git blob（快照自身除外）、固定 peer 和文献版本、复核范围及本地链接检查。状态页在本批更新原有旋转/高点未解说明，历史日志仍保留当时结论；相关旧主稿增加后继指针。实际严格临界四点、固定纯幂归一化和完整共形极限仍未认证。
+
+
+提交前纠错记录：[gaussian_detection_repair.json](gaussian_detection_repair.json) 精确核准十个重复公平自旋的 \(944>630\)，以及有限正耦合十点路径的 \(199139/256>630\) 下界。该检查直接否定此前采用的 arbitrary-finite-graph literal ADC (6.44) 上界。旧第五批 manifest 和 review 保留为历史快照，不能继续据其将此上界视为已证；review 入口已有明确撤回说明。
+
+替代证明见 [gaussian-detection-repair.md](../work/gaussian-detection-repair.md) 和 [独立复核](../work/review-gaussian-detection-repair.md)：weighted Lee–Yang、bounded-source genus-zero 乘积、occupancy 并集界、Gaussian spectator 的 scalar 全阶估计、正 Schwartz 包络及实际极限次序。第四为零 iff Gaussian 和本批检测结论通过这条正确链恢复。旋转、接触及实际 overlap 的主体依赖另作了范围审查。

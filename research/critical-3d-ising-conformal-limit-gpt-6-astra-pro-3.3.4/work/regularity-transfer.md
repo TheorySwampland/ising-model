@@ -1,5 +1,7 @@
 # 从铁磁场的分布极限到统一 Schwinger 正则性
 
+> 第六批接续（2026-10-07）：本稿的共同矩增长和 tempered Schwinger 构造，结合 [clustering.md](clustering.md) 与经独立重构的 [rotation-audit.md](rotation-audit.md)，现在为每个实际方差规范子序列场提供题面所列 scalar OS 结构以及全部分离点实解析性。完整固定纯幂全序列场、非高斯性及特殊共形协变仍未构造；本文原有仅立方对称的范围说明是当批历史状态。
+
 **第五批接续，2026-10-07。** 对指定三维临界模型的实际方差规范极限，[schwinger-measure.md](schwinger-measure.md) 现将偶阶 Schwinger 分布识别为正测度，给出局部有界分离密度及全空间无奇异接触的第四连通密度；[tangent-constraint.md](tangent-constraint.md) 给二点离零 \(C^\infty\)。这些较专门的结论均已独立复核，不改变下文一般条件正则性定理的范围，也没有证明高阶全分离光滑性。
 
 日期：2026-10-07。状态：条件定理及完整桥接证明；不主张文献新颖性。本文只收束 [moment-transfer.md](moment-transfer.md) 的正则性后果，不证明题面所需的纯幂规范、全序列场极限、非高斯性或共形性。

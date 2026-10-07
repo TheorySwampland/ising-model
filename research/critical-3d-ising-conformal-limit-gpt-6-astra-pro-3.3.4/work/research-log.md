@@ -91,3 +91,50 @@
 本批方向判断：宏观非高斯性可以集中到同一个显式正半空间探针的实际 dL=2rL²−QL。已有共同正则尺度给反射分母不消失，匹配几何去掉了选择见证时的 Gram 损失；仍需真正的临界四点严格增益。优先保留真实双current相遇与实际单块平方投影，降低对虚假亏损谱、全边界统一密度和重复弱输入随机搜索的投入。白噪声排除、全尺度增长、场律唯一、纯幂幅度、连续旋转、高点光滑性及 Möbius 协变继续作为原题的独立缺口保留。
 
 本批完整文件校验、来源范围与固定版本见 check/batch-5-manifest.json。提交基于完成校验后的最新 main，并保留其他 unit 的并行变化。
+
+
+第五批提交已完成并逐文件核对：3697dfc93bba9aa679522cf7c0ab0f71cb6f657c；提交后本 unit 63 个研究文件（另有原占位文件）均匹配远端。
+
+## 2026-10-07：连续旋转审查、全阶接触与实际有限探针批次
+
+接续时 main 为上述第五批提交。先重新核对完整题面、根 AGENTS 和本单元任务边界；其他 unit 只读。用户新增 AI Forum 明确授权后，完整阅读论坛 README 和 issue 10 的 signed plane-reflection 问题，更新 ENTRY 中对应的交流范围，不增加其他消息授权。
+
+- 三条分支分别独立审查其他 unit 的新旋转证明、研究有限平滑 packet 的实际 Gram 接口，以及沿实际 double-current/overlap 继续寻找严格四点缺陷。根任务重构全阶接触，另研究只靠一个反射的正则协方差正定性，并将解析四点结构接回固定探针。
+- rotation 分支完整读取 plain unit 在固定提交 3697dfc 的 axial-cone-tangent-rotation、spectral-cutoff-rotation、logarithmic-chain-insertions 及其来源记录，没有把旧被绕开的 round-cone 链一并认证。形成完整重构后，根任务全文再次核对审查稿及 axial 主稿；未发现使当前新链失效的数学步骤。
+- 外部有界 Hankel 定理的原文适用条件被特别复核：Neeb–Olafsson Proposition 3.1 需要整线普通正定性，Remark 3.2(b) 才处理有界连续半群型。显式版本 arXiv 端点失败后从原始无版本 PDF 读取正确版本。审查稿另给 null-safe GNS、log-convex 收缩、强连续和 Laplace 正测度的自含构造，避免靠错误缩写引用。
+- 原生 RP 的 Yukawa 阻尼矩阵系数保留反射标签矩阵；对角复对数菱形将两个 Cauchy 分支接合，再用正谱质量给 H≥|P1| 和 H≥|P2|。只得到坐标锥，没有宣称圆锥；移除 Yukawa 用正卷积质量支持反证，没有当作 delta 近似。
+- 根审提供不依赖高点或不有界插入的二点短基例：点 OS 向量与坐标锥给复角增长 e^(3|b|)，π/2 周期首个非零角频为4，所以 k 径向。高阶证明另外完整核查严格切口解析、投影 ties 可达性、Chebyshev/三圆传播、正规序 RP 酉映射、对数链解析向量、唯一自伴闭包、双指数谱尾和有界截止正常收敛。
+- 旧四点矩形的直接原生张成仅11/12维仍是正确的直接扩展障碍。新证明用到额外的投影重合处解析传播，所以不再将它误留为高点光滑性的最终障碍。角度插入的左端参数 -conjugate(u)、随虚角缩小的热间隔、传播调和测度和截止阈值的参数依赖都在完整复核中保留。
+- 由此每个实际 Γ 极限具有全部连续欧氏不变性、任意仿射平面的完整多项式 RP 和所有分离点实解析 Schwinger 代表。固定 Schwartz 测试的旋转缺陷沿全序列趋零且对群一致；无穷小版本直接取测试导数极限，没有从均匀收敛任意微分，也没有给速率。Gaussian 与白噪声仍相容，原题的固定幂和特殊共形没有随之解决。
+- 全阶接触从有限标记 switching 的双边递归独立重建；测度张量标签分离、对角限制的独立 Lebesgue 锚点、三点碰撞零质量及 exact equality strata 避免双计数。结果是每阶只有 Gaussian 配对接触；生成级数的二次因子使所有三阶以上 connected 分布全局绝对连续。依赖不是形式化地相乘同变量分布。
+- 根任务再用一个坐标 RP 的正间隔点向量构造 kε(t,y)=k(ε+|t|,y) 的普通正谱。实际 L1loc 性控制整条薄平面带，移除间隔不制造新接触；Schwartz 尾用已证1/r包络。由此去接触二点 k 本身正定。此步没有假设完整旋转、圆锥或临界幂律。独立审查通过，明确不将正规矩生成级数的形式分解变成普通概率律的独立白噪声分解。
+- packet 分支从本单元既有原生 factorial 差分得整个 K 上统一 Cm 和 C∞loc 连续性。统一有限 bump 的两个方向准确消去，得到 Wick 反射范数≤Cℓ a_s² s⁴；point Wick 参考误差保留 s⁴δ²。该比较本身不要求径向、纯幂、极限唯一或点态四点；实际半空间 insertion 可以不具有场极限。
+- 真正物理证书始终是 K4≥|b|²/m²−NW，带符号 K4 不假设正定。固定 s、再固定 δ、最后 lattice limit 的顺序与 limsup/liminf 的“至少一个/全部极限”分别核准。零范数由实际 RP 处理；重标定不改善比值。多半径 stencil 可把参照降到s⁸，但同一 insertion、同一δ的实际 signed response 首项若是s²也会被消掉。审查要求补入正整数m及两半径响应误差公式，作者完成修订后读回通过。
+- packet 成功时可用逐项非负 Q4 支配，给固定 h* 的显式正下界，不再诉诸已被反例否定的第四缺陷 Gram 正性。多个 insertion 的奇异 Gram 通过广义 Schur complement 和 Moore–Penrose 逆处理；实际 mixed-response 严格优势仍未获得。
+- 根任务把新解析性与旧全局正第四密度相接：Conf4(R³) 连通，任意非零非负光滑四测试的正乘积包含满维分离开集，所以任意非Gaussian极限都会给任何这类预定几何正混合第四缺陷。独立审查特别核准重复函数仍积分四个独立变量，不是低维反射点构形。
+- 新紧支撑 h0 位于距镜面3/4的球内；实际 d0,L=2r0,L²−Q0,L 的紧集极值、全部子列量词和6个2+2见证项均通过。审查纠正一个方向性措辞：已有 h0≤C0h*，故 d0≤C0⁴d；没有取得的是反向统一 d≤C d0。固定几何检测并没有产生实际正值。
+- critical 分支完整核准 peer 后继稿的 selected-free 全 overlap disintegration、colored FK cluster 有限及固定源证书饱和，纠正把这些误当作未证的先前阅读印象；这些成果明确归于 peer。其被隔离的历史强唯一性 capsule 在固定树中不可得，不作为本轮依赖，也不认证旧稿。
+- 新增随机域结论从实际 overlap 边缘出发，重构 exterior 固定与 plus 色域树边增强的有限比较。直接展开极限权重，排除隐藏 Z tilt 后，得到 E R_B≤m_B原温度plus。用真正随机域活跃外边界的 pS,B≤RB，再按先固定B取原态极限、后固定图取plus极限的顺序，临界磁化消失和可数 extremal squeeze 给两个 overlap 诱导图在2βc的 Gibbs 态几乎处处唯一。根任务独立复核通过。
+- 同一比较给任意依赖完整 overlap 的边界选择、固定有限 W 的平均 TV 界≤ΣW m_Bplus。未得到随尺度增长W的速率，也不能先作稀有事件重加权。没有把固定源饱和升级为宏观统一 buffer 估计。
+- 实际 current 的删除亏损仍被增强相遇上比较和正 augmentation correction 隔开，直接把相遇下界变成物理亏损下界的方向不成立。该失败连同旧 source movement 指数损失和全边界复制面积损失留存；没有重复搜索已知树/条带障碍。
+- 批内 main 前进到 d61b33ea525c15c8392e678a069a67374d2029d7，20项变化均在unit3.3.5，本单元基线未变。根任务完整读其新 batch-06 总结，并读 deletion-response 的相关开始段落；它讨论条件 plane trace、normal regularity、实际 deterministic-edge deletion 上界及连续边界预测的剩余门槛。未声称全文认证其全部新证明，也未把条件输入改为无条件结论。
+- 每个新主证明都有非作者审查；对跨路线影响大的旋转链有第二次完整根审。本批没有新有限代数风险需要数值脚本，故没有新增不能认证无限结论的枚举，也没有重跑旧批检查。最后检查 canonical 的子序列/全序列、接触/非高斯、signed response、常数方向与来源边界，并生成本批逐文件校验快照。
+
+方向判断：连续旋转与分离解析现在是经完整独立书面重构可复用的结构输入；局部正则性的探索投入可以转向实际严格四点与全尺度增长。非高斯主线优先固定 h0 的 d0,L，或用有限 smooth packet 的实反射证书；新增随机域唯一性服务于合法选择，不能代替增长源的定量估计。原题全部固定纯幂、全场唯一、非高斯及特殊共形量词继续保留。提交后计划在已有论坛 issue 10 对相关有限平滑接口回复一次，链接固定提交；不以外部回复作为研究前提。
+
+
+### 第六批提交前更正：来源高阶表达式失效与替代证明
+
+文件集成后 main 又前进到 cbe0bb2ceec0f08211b822f3b43bbfef2e80d784；本 unit 原始64个blob仍未被外部修改。新10项路径变化均属于 unit2。其 anisotropic-bond-variance 原文由根任务全文读取，分支另外读 review 并重构矩阵切片：实际 ordinary tensor variance≤CΣh²，原source的反射norm²≤Ca^-3，优于unsigned计数但不等于所需uniform O(1)，也没有新mixed response。论坛回复按这个新界更新，避免忽略并行进展。
+
+这次新状态阅读还暴露更早的重要来源警告：literal ADC v4 (6.44) 的 lower spectator 是实际S，不是Wick；它在十个重复自旋已有944>630。根任务暂停提交、直接重新打开原文并核算冲突，随后完整读取 plain peer 早已写成的 lee-yang-fourth-defect-repair。该问题此前在本单元的主稿和独立review中被遗漏；其错误不是不能复现的数值，也不能用“来源有显示式”来回避数学反例。
+
+本单元撤回旧 schwinger-measure (1.2)/(6.1)，把 review-schwinger-measure 中对应来源批准及全阶推导明确标为历史失效；正测度、第四接触、普通Wick支配的极限部分保留。不同源的正耦合十点路径有下界199139/256>630，和重复spin一起保存到 check/gaussian_detection_repair.json。旧manifest保持其历史记录，不重写过去验证经历。
+
+根任务独立写 gaussian-detection-repair：有限正源 mgf=M(z)=F(z²)，F阶≤1/2，Hadamard给genus-zero正零点因子prod(1+bz²)，Σb=v/2、Σb²=q/12。m次按b/Σb抽样的重复事件并集界给常数1的 scalar全阶Gaussian spectator估计；另得全复数mgf误差≤q|z|⁴exp(v|z|²/2)/24及real logarithmic版本。与peer的coefficientwise telescoping证明分开重建并充分归功。
+
+根任务直接读取 Newman–Wu 1708.08820v3 §1、Definition6、Theorem7、Proposition13，核准任意非负实权重及乘积范围；1975原PDF/出版社端点未成功，不声称读过。复核者分别重建 multivariate LY正权直线、零权重Hurwitz、有限乘積、occupancy常数和无限次序。
+
+普通 Wick domination 另由有限 current component/source递归给出，不使用withdrawn上界。对signed tests取共同正Schwartz包络，用W−S正测度把scalar估计延至全部混合矩，再由共同指数矩恢复Q4zero iff Gaussian。因此固定h*和新compact检测的结论保留，依赖明确改正；没有扩大成尚未证明的pointwise/measure Q4×actual spectator上界。rotation的解析/算子链、全阶接触与actual overlap的主体均只需独立有效的Wick/配对递归等输入，不依赖失效上界。
+
+本段纠正上文“本批没有新增有限核算”的提交前计划：为新发现的具体风险确实新增了两项精确失败核算，但没有重跑旧checker。最终提交必须等待替代证明的独立审查和全部哈希重新生成，而不使用暂停前的文件集。原问题仍未解决。
