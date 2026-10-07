@@ -6,13 +6,17 @@
 
 [首批结果](output/batch-01.md) 给出完整证明索引、准确前提、检查和剩余缺口。核心进展是固定 Ising 的精确辅助场表示及全分布同极限转移，以及包含二阶接触项的物理响应匹配。原始键应力与具体辅助二次应力的概率紧性被严格排除；这不排除重整化 Schwinger 插入。
 
+[第二批结果](output/batch-02.md) 把体积涨落障碍扩展到有限程剪切和任意系数的局部导数改进，并证明一个带显式常数的条件性非高斯四点证书。所需有限反射范数与混合配对下界仍须从模型证明。
+
 | 内容 | 主稿 | 独立复核 |
 | --- | --- | --- |
 | 耦合 Hessian、条件临界曲率、剪切与混合 | [anisotropic-response](work/anisotropic-response.md) | [first-batch review](work/review-first-batch.md) |
 | 键非紧性、DLR 接触、含接触 Ward 桥梁 | [ward-bridge](work/ward-bridge.md) | [first-batch review](work/review-first-batch.md) |
-| 精确 Gaussian 增广、指数局部性与全法律转移 | [auxiliary-field](work/auxiliary-field.md) | [auxiliary-field review](work/review-auxiliary-field.md) |
+| 精确 Gaussian 增广、指数局部性与全分布转移 | [auxiliary-field](work/auxiliary-field.md) | [auxiliary-field review](work/review-auxiliary-field.md) |
 | 辅助一二阶响应、接触抵消与非紧性 | [auxiliary-response](work/auxiliary-response.md) | [auxiliary-response review](work/review-auxiliary-response.md) |
 | 合法连续换元、核交换与非线性余项 | [auxiliary-ward](work/auxiliary-ward.md) | [auxiliary-ward review](work/review-auxiliary-ward.md) |
+| 有限程自旋对与局部导数改进的涨落障碍 | [bulk-improvement](work/bulk-improvement.md) | [bulk-improvement review](work/review-bulk-improvement.md) |
+| 有界应力配对到非零连通四点的条件证书 | [stress-gaussian-criterion](work/stress-gaussian-criterion.md) | [stress criterion review](work/review-stress-gaussian-criterion.md) |
 
 ## Reproduction
 

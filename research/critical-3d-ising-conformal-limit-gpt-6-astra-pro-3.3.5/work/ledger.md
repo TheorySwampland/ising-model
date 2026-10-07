@@ -15,17 +15,26 @@ The complete proposition in [input/problem.md](../input/problem.md) remains the 
 
 ## Batch 01
 
+Published commit: `e9ade21f1e1f951b75a4b66dd5d2e4cd69608ccd`, based on concurrent main `4a73a5201f04651cf8bdc34794c6c2f369728dc8`. All twenty-four changed blobs were verified against local content; no file outside this unit changed in the commit.
+
 Scope: finite anisotropic response, cubic tensor completeness, raw stress fluctuation, exact auxiliary-field equivalence, physical second-order response, and a legal auxiliary Ward identity.
 
 Result: [output/batch-01.md](../output/batch-01.md). Proofs, failed shortcuts, source applicability, and independent reviews are indexed there. Four exact checks passed. Important refinements made during review were the distinction between auxiliary representative dependence and physical response independence, all higher contact terms for an auxiliary null score, the precise \(\mathcal S'\) law topology, and the moment/exponent condition for the geometric generator error.
 
 This batch does not prove a stress insertion limit or a critical exponent. Its strongest positive step is an exact continuous-variable formulation whose magnetization full-law and full-moment target is equivalent to the original model in the required exponent range. Its strongest exclusion is non-tightness of raw local bond and specific auxiliary quadratic stress smears, rather than merely divergent variance.
 
+## Batch 02
+
+Result: [output/batch-02.md](../output/batch-02.md).
+
+The finite-range pair obstruction is proved, including arbitrary-amplitude exterior additions and derivative improvements whose local radius shrinks in physical units. A nonzero constant source region preserves interior pair noise. The proof was independently reviewed and the fifth exact checker passed.
+
+The conditional stress-to-non-Gaussian certificate is proved by a positive Hilbert norm, one uniformly bounded functional, and an explicit Wick kernel. The degree-two angular projection has Gaussian order `s^(4 Delta + 4)`, while a finite stress response of order `s^3` forces squared norm of order `s^6`. Their strict exponent gap for `Delta > 1/2` gives a positive connected projection and then one real Schwartz test with a nonzero fourth cumulant. Independent review improved the constant using Rodrigues' formula and removed the need for a full OPE or spectral classification. A radial stress state is a sufficient realization, not an established Ising input.
+
+Failures retained: neither arbitrary tensor normalization nor singular infinite-norm stress provides the required bounded functional; arbitrary angular polarization can have zero stress overlap; the endpoint `Delta = 1/2` is not excluded. Ordinary Euclidean stress variance is distinct from a separated reflection Hilbert norm.
+
 ## Active continuation
 
-Two follow-up questions are being developed as the next natural batch:
+The next natural batch replaces the radial construction with a plane OS pair and an exact finite-lattice Gram certificate. This aims to make the missing estimates concrete without first assuming a full radial conformal theory: a bounded separated reflection norm and a local mixed-response lower bound for the same stress candidate. Point pairs must be reached through fixed-scale smooth tests, not by assuming unproved lattice pointwise convergence.
 
-1. Does the raw-stress obstruction persist for finite-range shear probes and arbitrary local derivative improvements? The candidate proof uses isolated spin pairs inside a region where the metric source is constant, so the improvement has no dependence on the retained interior spins.
-2. Can a finite-norm, Ward-coupled stress yield a quantitative non-Gaussian certificate once the needed continuum/radial structure is constructed? The candidate compares a spin-two projected pair norm with the explicit Wick reference; all continuum premises must remain visible.
-
-Neither question replaces the main analytic task: prove a complete, source-calibrated local tensor insertion and uniform Ward/trace residual estimates for the actual Ising model. Any obstruction to raw probability tightness must not be misread as excluding renormalized Schwinger insertions.
+These reductions do not replace the main analytic task: prove a complete, source-calibrated local tensor insertion and uniform Ward/trace residual estimates for the actual Ising model. Any obstruction to raw probability tightness must not be misread as excluding renormalized Schwinger insertions.

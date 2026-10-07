@@ -105,13 +105,29 @@
 - 已核验 §3，特别是 Eqs. (3.6)–(3.9)：所构造的 generalized-free-field 应力作为局部守恒的生成元密度存在，但其涂抹对象仍有无限真空涨落，只是适当域上的二次型，并非 Wightman 场。
 - 因而“构造了一个形式局部守恒应力”不能单独排除 Gaussian 极限。若本单元以应力证非高斯，需证明相应有限矩、局域归属与非零作用，而不能忽略这些正则性量词。
 
-## L13：随机温和分布的法律收敛
+## L13：随机温和分布的依分布收敛
 
 **Hermine Biermé, Olivier Durieu, Yizao Wang**, *Generalized random fields and Lévy's continuity theorem on the space of tempered distributions*, arXiv:1706.09326v1，2017-06-28。
 
 - [作者版本](https://arxiv.org/abs/1706.09326v1)；[PDF](https://arxiv.org/pdf/1706.09326v1)。
-- 独立复核时核验 PDF 第 4 页的 Theorem 2.3 与 Corollary 2.4：特征泛函逐点收敛到零点连续的泛函，给出随机温和分布的法律收敛，并明确强／弱分布拓扑下法律收敛的等价。
+- 独立复核时核验 PDF 第 4 页的 Theorem 2.3 与 Corollary 2.4：特征泛函逐点收敛到零点连续的泛函，给出随机温和分布的依分布收敛，并明确强／弱分布拓扑下依分布收敛的等价。
 - 在 [辅助场表示](../work/auxiliary-field.md) 中仅用于把已经证明的特征泛函差趋零转为两个模型的同极限结论；该一般定理并未提供 Ising 的候选极限本身。
+
+## L14：应力与标量三点的 Ward 归一化
+
+**H. Osborn, A. Petkou**, *Implications of Conformal Invariance in Field Theories for General Dimensions*, arXiv:hep-th/9307010v2，1993-08-04；*Annals of Physics* **231** (1994), 311–362。arXiv 作者元数据与该版本首页将第二作者写作 **A. Petkos**。
+
+- [核验版本](https://arxiv.org/abs/hep-th/9307010v2)；[已读取 PDF](https://arxiv.org/pdf/hep-th/9307010)；[DOI](https://doi.org/10.1006/aphy.1994.1045)。无版本后缀的 PDF 返回正文明确标注 v2、1993-08-04；带 v2 后缀的 PDF 请求在本批一度返回 DisabledError。
+- 已核验正文印刷页 7、10、23：Eq. (2.23) 的应力二点张量、Eqs. (3.1)–(3.2) 的应力—标量—标量结构，以及 Eq. (6.20) 的接触 Ward 归一化。三维标量二点系数为一时，所用约定给出三点系数 \(-3\Delta/(8\pi)\)。
+- 在 [四点条件证书](../work/stress-gaussian-criterion.md) 中，只把它作为已构造连续 CFT 的充分机制。有限范数应力与径向正 Hilbert 重构仍为额外前提；它不构造固定 Ising 的标度极限。
+
+## L15：Gaussian 自旋二比较的原始参照
+
+**A. Liam Fitzpatrick, Jared Kaplan, David Poland, David Simmons-Duffin**, *The Analytic Bootstrap and AdS Superhorizon Locality*, arXiv:1212.3616v2，2013-01-24；初版 2012-12-14；*JHEP* **12** (2013), 004。
+
+- [核验版本](https://arxiv.org/abs/1212.3616v2)；[已读取 PDF](https://arxiv.org/pdf/1212.3616)；[DOI](https://doi.org/10.1007/JHEP12(2013)004)。
+- 已核验 §2.1、印刷页 3–4 的 Eqs. (6)–(7)：Gaussian 四点 Wick 分解及对应 double-trace 维数。这里仅参照显式 Gaussian 模型；不使用其大自旋或 bootstrap 结论来填补格点证明。
+- [四点条件证书](../work/stress-gaussian-criterion.md) 的球谐 Wick 积分与常数由 Rodrigues 公式独立推导，无需假定相互作用理论的 OPE 完备性。Fock 能隙段只是独立解释，主证明不依赖它。
 
 ## 范围结论
 
