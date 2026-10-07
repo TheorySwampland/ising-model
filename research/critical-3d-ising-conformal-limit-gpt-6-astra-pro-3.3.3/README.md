@@ -2,7 +2,23 @@
 
 从 [ENTRY.md](ENTRY.md) 开始；确切联合命题见 [input/problem.md](input/problem.md)，已证结果与原题缺口见 [output/status.md](output/status.md)。本 unit 独立研究实际临界最近邻模型，其他 unit 地位平等、只读。原始问题尚未解决。
 
-## 最新边界批次：精确 gluing 范数与平方根平面接触
+## 最新源比较批次：原规范上的对数尺度控制
+
+[Gaussian 源比较](work/gaussian-source-logarithmic-comparison.md)及[独立复核](work/review-gaussian-source-logarithmic-comparison.md)复用并只读审查 3.3.2 的准确格点耗散身份。在同一个实际临界自由态中，令 X_N 为原 Gaussian 源的方差一磁化，B_N=−κ₄(X_N)>0，H_N(z)=z²/2−log E exp(zX_N)。对全部实数 N≥1、z，有
+
+\[
+0\le N^2\mathscr D(|z|f_N)\le C|z|^4B_N,\qquad
+|\partial_{\log N}B_N|\le CB_N,\qquad
+|\partial_{\log N}\log H_N(z)|\le C(1+z^2)\quad(z\ne0).
+\]
+
+核心是以原来的方差因子构造同一个正 Gaussian 包络，通过正源 quartic 凸性及平移概率卷积控制它，再用两 pin 的 Schur 补取得对任意有符号差分的 Loewner 比较。没有预设不同源宽度的 Binder 比率。因此任意 M≥N≥1 的 B_M/B_N 被 (M/N) 的固定正、负幂夹住。
+
+这仍允许 B_N 趋零。要证明正的 Binder liminf，需要原耗散与方差补偿项之差在无界对数时间上的有符号累计下界；现有逐项 O(B_N) 估计不提供它。孔洞响应与 B_N/2 的相对比率趋一已经由 peer 历史 AP36 给出更强直接推论，本批明确保留该归属，不将其重新认领为新的非高斯定理。
+
+提交前[刷新至 9f008996](input/concurrent-refresh-9f008996.md)，确认本批所用 RD／GS／H 来源未改变，保留其他 unit 的并行更新。原始非高斯共形全极限继续未解决。
+
+## 边界批次：精确 gluing 范数与平方根平面接触
 
 [边界 gluing 正文](work/markov-boundary-gluing.md)给出原有限自由盒中条件均值的准确零场表达。令 V 是偶边界源多项式，U_X 是插入正半空间线性包 X 后的奇多项式，则真实平面边缘律含 V²，且对任意平面预测器 P，
 

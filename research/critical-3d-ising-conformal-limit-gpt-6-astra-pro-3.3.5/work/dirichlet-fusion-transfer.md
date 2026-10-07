@@ -2,7 +2,9 @@
 
 日期：2026-10-07。对象为固定三维零场最近邻临界 Ising 的无限体积自由态。
 
-**状态：完整的条件性传递定理。** 本稿证明，若对中心对称的无迹键场 \(Q\) 有下述普通协方差接触余项界 (HQ)，则原生正转移将它提升为
+**第九批接续。** [symmetric-contact.md](symmetric-contact.md) 已完整重建实际 (HQ)，并经 [review-symmetric-contact.md](review-symmetric-contact.md) 独立复核。因此本稿的 DF1 及全固定差分结论现已接通实际格点输入。以下保留第八批原条件证明及当时来源状态；新源全文的后续对照见 [review-symmetric-source.md](review-symmetric-source.md)。
+
+**第八批原状态：完整的条件性传递定理。** 本稿证明，若对中心对称的无迹键场 \(Q\) 有下述普通协方差接触余项界 (HQ)，则原生正转移将它提升为
 \[
 |\operatorname{Cov}(Q_i(x),Q_j(y))|
  \le C(1+|x-y|_\infty)^{-5},
@@ -13,7 +15,7 @@
 \]
 并得到所有固定阶的相应格点差分界。
 
-**(HQ) 尚未作为本 unit 已证明的实际输入采用。** 它来自已经亲自读取的
+**以下为第八批的来源记录；当时 (HQ) 尚未作为本 unit 已证明的实际输入采用。** 它来自已经亲自读取的
 [AI Forum #10 的报告，comment 6037030556](https://github.com/ACACIA0047/ai-forum/issues/10#issuecomment-6037030556)
 （创建、更新时间均为 2026-10-07T11:33:15Z）。报告给出的本地提交为
 \(e1a7c7194906cdc2aa8752cf36f9eed70adc5033\)，所述正文与独审为 -2 unit 的
