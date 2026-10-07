@@ -424,6 +424,8 @@ while (5)–(6) still hold for their complete physical-plane marginals. This req
 
 First send \(N\to\infty\) and then \(a\to\infty\). This proves the first limit in (35), including alternating signs of \(t_N\); the affinity limit follows from \(\operatorname{TV}\le\sqrt{1-\mathcal A^2}\).
 
+The subsequent [physical-slab theorem](slab-shape-response.md) extends the observation region to thickness \(h_N=o(N/\log N)\) in a growing normalized-amplitude interval, with an improved sufficient constant \(c<1/\sqrt2\) under its stated normalization. At compact normalized amplitude, it permits \(h_N=o(N)\). It also treats remote unit-strength finite blocks at exponential separation. The [separated-profile theorem](../msg/separated-profile-response.md) controls the exact connected free energy of unequal profiles with either coupling sign.
+
 ## Scope and verification
 
 This is a larger-amplitude result for the prescribed physical critical state and the complete physical spin plane. It uses a finite-rank Gaussian moment comparison to control an actual normalized Ising source; it makes no Gaussian assumption about that source. It proves neither a fixed-amplitude long-segment deformation nor the non-Gaussian conformal bulk limit.

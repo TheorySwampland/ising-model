@@ -376,6 +376,8 @@ Since \(0\le(1-R)_+\le1\), Cauchy–Schwarz yields
 
 Equations (28), (30), and (32) prove (8)–(9). In conjunction with (5) and (10), they prove the rate (11). These estimates treat the actual physical density (27) throughout.
 
+The [determinant extension](segment-moderate-amplitude.md) and subsequent [growing-slab theorem](slab-shape-response.md) enlarge this amplitude and observation window. The latter proves both entropy directions for the complete physical slab using finite-strip boundary projections before the transverse limit.
+
 ## Scope and verification
 
 The proof uses only results already obtained for the specified critical straight state: allocation association, the energy \(n^{-2}\) bound, convex-order Laplace bounds, complete-half-space site reflection positivity, and the physical-plane Fisher estimate. The exponential covariance estimate and conditional affinity lemma are proved above. No central limit theorem, tilted-state covariance estimate, continuum assumption, or color-kernel mixing premise is needed.
