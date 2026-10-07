@@ -779,3 +779,271 @@ E_{z,A}(\Delta F_b(y))^2
 where \(K_{\rm del}\) is the queried component. For signed \(b\), the variance difference in the second term need not be nonnegative. The step discarding it in the nonnegative-source proof of (6) is unavailable. Moreover, (47) weights the resulting vector with the random post-query inverse covariance. The established unweighted bracket bounds supply neither of these missing controls.
 
 All identities above concern the original zero-field cleared graph and its actual rooted-current kernel. The critical lower-bound interpretation of (49) uses only the already retained ordered finite-box passage; no convergence of a random pseudoinverse is presumed. The supplement does not extend (41)--(43), bound \(\int_T^\infty\|f_t\|_2^2\,dt\), identify full-plane recovery, or prove non-Gaussianity. It records the exact compensated leakage and the actual-law obstruction to replacing its control by a small raw inverse-metric bracket.
+
+## Adapted ridge and mean prediction gap, 2026-10-08
+
+This supplement preserves equations (1)--(50) and their proofs at commit \(d0b5edf\). A ridge in the plane covariance gives a small compensated innovation estimate without a microscopic inverse-covariance factor. Letting that ridge depend on the remaining observation time gives an exact nonnegative representation of the finite-horizon mean loss gap. It improves the strength window for the posterior errors and, through a separate martingale estimate, for uniform mean-square approximation of the actual loss. The earlier quantitative bounds remain valid.
+
+For \(\eta>0\), on the full zero-extended plane coordinate space, put
+\[
+Q_\eta=K+\eta I,\qquad
+\beta_\eta=Q_\eta^{-1}f,\qquad
+r_\eta=v-f^{\mathsf T}Q_\eta^{-1}f.
+\]
+Use the new-minus-old jump convention of (45), and freeze \(\beta_\eta\) before each rooted query. Quadratic completion gives
+\[
+\boxed{
+\begin{aligned}
+\zeta_\eta&=\Delta f-\Delta K\beta_\eta
+            =f'-(K'+\eta I)\beta_\eta,\\
+J_\eta&=\zeta_\eta^{\mathsf T}(K'+\eta I)^{-1}\zeta_\eta\ge0,\\
+r'_\eta-r_\eta
+&=\Delta v-2\beta_\eta^{\mathsf T}\Delta f
+  +\beta_\eta^{\mathsf T}\Delta K\beta_\eta-J_\eta.
+\end{aligned}}
+\tag{51}
+\]
+On a newly deleted coordinate, \(\zeta_\eta=-\eta\beta_\eta\). Its contribution \(\eta|\beta_\eta|^2\) is included in \(J_\eta\); the ridge innovation is not set to zero there.
+
+For a deterministic differentiable ridge \(\eta(t)>0\), equation (5) and \(f-K\beta_\eta=\eta\beta_\eta\) give
+\[
+\boxed{
+\begin{aligned}
+dr_{\eta(t)}
+&=\bigl(\eta'(t)-\eta(t)^2\bigr)\|\beta_{\eta(t)}\|_2^2\,dt
+ +dL_t-d\mathcal J_t,\\
+L_t&=-\mathfrak m_t-2\int_0^t\beta_{\eta(s),s-}^{\mathsf T}dN_s
+ +\int_0^t\beta_{\eta(s),s-}^{\mathsf T}d\mathsf M_s\,
+                 \beta_{\eta(s),s-}.
+\end{aligned}
+}
+\tag{52}
+\]
+where \(\mathcal J_t=\sum_{0<s\le t}J_{\eta(s),s}\), and all coefficients are evaluated before the jump. The linear part of the jump has conditional rate \(-\|f-K\beta_\eta\|_2^2\); the time derivative of the ridge contributes \(\eta'\|\beta_\eta\|_2^2\). These observations also derive (52) directly from the quadratic rooted identity. The signed auxiliary regression source changes no observing source or current law. In each finite graph the displayed martingales are integrable on a bounded interval whenever these coefficients are bounded.
+
+First sharpen the positive-source trace comparison. Retain \(P\) and \(S_\varepsilon=M_s\) from the proof of (12). Their coefficients satisfy
+\[
+\|s\|_\infty\le\frac C{\varepsilon R\sqrt{V_p}},\qquad
+\sum_xs_x\le\frac{CR^2}{\sqrt{V_p}}.
+\]
+Let \(u\) be the indicator of a fixed bulk box of side \(O(R)\) containing the support of \(S_\varepsilon\). The compact-response argument also gives
+\(\sup_{x\in\operatorname{supp}u}\mathcal D(u,u,u,e_x)\le CD/R^3\).
+Indeed, average common lattice translations of \(u,u,u,e_x\) over \(cR^3\) vectors. All translated copies of \(u\) and all translated points lie in one enlarged indicator \(U\). Translation invariance and fourth-tensor positivity bound \(cR^3\mathcal D(u,u,u,e_x)\) by \(\mathcal D(U,U,U,U)\). The positive fourth-root translation-cover bound, using a positive bump beneath the original nonzero source shape, bounds the latter by \(CD\). This is the same original-state argument as (8) and (15).
+
+Positivity now improves the slab coefficient estimate to
+\[
+\mathcal D(S_\varepsilon,S_\varepsilon,S_\varepsilon,S_\varepsilon)
+\le\|s\|_\infty^3\sum_xs_x\mathcal D(u,u,u,e_x)
+\le\frac{CD}{\varepsilon^3R^4V_p^2}
+\le C\delta_R\varepsilon^{-3}.
+\]
+For small \(\varepsilon\), set \(Y_\varepsilon=S_\varepsilon/\|S_\varepsilon\|_2\). The existing bound \(\|P-S_\varepsilon\|_2\le C\varepsilon^{1/4}\) gives \(\|S_\varepsilon\|_2\ge1/2\) and
+\[
+1-E[P Y_\varepsilon]
+=\tfrac12\|P-Y_\varepsilon\|_2^2
+\le2\|P-S_\varepsilon\|_2^2\le C\varepsilon^{1/2}.
+\]
+Apply the positive-source angle comparison [endpoint corrector, (25)](endpoint-schur-corrector.md#positive-source-angle), with \(Y_\varepsilon\) and \(P\) as its two unit-variance variables. It yields
+\[
+\boxed{
+\delta_p\le C\left(\delta_R\varepsilon^{-3}+\varepsilon^{1/2}\right),
+\qquad
+\delta_p\le C\delta_R^{1/7}
+\quad\text{at }\varepsilon=\delta_R^{2/7}.
+}
+\tag{53}
+\]
+The coefficient bound includes \(\varepsilon R<1\), as in the original trace proof. Constants absorb defects bounded away from zero. All comparisons in this paragraph use the same ordered free-box passage as (12); no translation invariance of a random remainder is assumed.
+
+There is uniform smoothing on every actual remainder. Entrywise GKS gives \(0\le K_A\le K_0\), so the convolution majorant in (37) dominates every positive integer product of \(K_A\). A shell sum and five-fold Young inequality give
+\[
+\boxed{
+\|k_R\|_{5/4}\le CR^{-2/5},\qquad
+\|K_A^{5/2}\|_{2\to\infty}^2
+=\max_y(K_A^5)_{yy}
+\le\|k_R*k_R*k_R*k_R*k_R\|_\infty
+\le C/R^2.
+}
+\tag{54}
+\]
+The fractional matrix power is defined by positive-semidefinite spectral calculus; no entrywise positivity of that fractional power is used. The onsite term is included in the same shell estimate. Block positivity from (44) implies
+\(\|K^{1/2}\beta_\eta\|_2^2\le f^{\mathsf T}K^+f\le v\le1\).
+Consequently \(\|K^3\beta_\eta\|_\infty\le C/R\). The exact resolvent expansion
+\[
+\beta_\eta=\eta^{-1}f-\eta^{-2}Kf+\eta^{-3}K^2f
+                    -\eta^{-3}K^3\beta_\eta
+\]
+and the uniform row and profile bounds give
+\[
+\boxed{
+\|\beta_\eta\|_\infty
+\le\frac C R(\eta^{-1}+\eta^{-2}+\eta^{-3})
+\le\frac C{R\eta^3}\quad(0<\eta\le1).
+}
+\tag{55}
+\]
+This bound holds pathwise on every remainder, with the original normalizers.
+
+The jump domination underlying (35) also permits predictable coefficients. Indeed, if \(b_t\) is chosen from the state before the query and \(\|b_t\|_\infty\le B/R\), entrywise nonpositivity of \(\Delta K_t\) gives, at each jump,
+\[
+\boxed{
+\|\Delta K_t b_t\|_2
+\le (B/R)\|(-\Delta K_t)p\|_2
+\le CB\|\Delta f_t^p\|_2,
+\qquad p=\mathbf1_{\Pi_R}.
+}
+\tag{56}
+\]
+Here \(\Delta f_t^p=\Delta K_t p/\sqrt{aV_p}\) and \(aV_p\le CR^2\). Thus the statement is a pathwise inequality, independent of whether \(b_t\) is deterministic. For a fixed \(0<\eta\le1\), use (55), \((K_t+\eta I)^{-1}\preceq\eta^{-1}I\), (32)--(33), and the sharper trace comparison (53) to obtain
+\[
+\boxed{
+E\sum_{t>0}J_{\eta,t}
+\le C\left[
+\eta^{-1}\delta_R^{1/6}
++\eta^{-7}\delta_R^{1/42}
+\right].
+}
+\tag{57}
+\]
+For example, \(\eta=\delta_R^{1/588}\) makes this expected all-strength ridge energy \(O(\delta_R^{1/84})\). This controls the regularized innovation; it is not yet the unregularized quantity in (47).
+
+For an exact finite-horizon identity, fix a deterministic \(T>0\) and choose
+\(\eta(t)=(T-t)^{-1}\) on \(0\le t<T\). Then \(\eta'=\eta^2\), so the drift in (52) vanishes. At time zero,
+\(r_{1/T,0}=1-f_0^{\mathsf T}(K_0+T^{-1}I)^{-1}f_0=1-q_R(T)\).
+As \(t\uparrow T\), the subtracted quadratic form tends to zero, so \(r_{\eta(t),t}\to v_T\). There is almost surely no arrival exactly at deterministic \(T\). The finite graph has finitely many jumps, and the regression coefficients remain bounded, tending to zero at the endpoint. Taking expectations in (52) therefore gives
+\[
+\boxed{
+E\ell_T-q_R(T)
+=E\sum_{0<t<T}
+\bigl(\Delta f_t-\Delta K_t\beta_{\eta(t),t-}\bigr)^{\mathsf T}
+(K_t+(T-t)^{-1}I)^{-1}
+\bigl(\Delta f_t-\Delta K_t\beta_{\eta(t),t-}\bigr)
+\ge0.
+}
+\tag{58}
+\]
+The inverse is again evaluated after the query. This identity concerns the actual complete-component clearing process.
+
+Write \(\tau=T-t\). Equation (55) bounds the predictable regression coefficient by \(C\tau(1+\tau)^2/R\), while the new ridge inverse has operator norm at most \(\tau\). Equations (56) and (58), followed by the finite-horizon brackets (10) and its plane version, yield
+\[
+\begin{aligned}
+E\ell_T-q_R(T)
+&\le 2T E Q_T^f+CT^3(1+T)^4E Q_T^{f^p}\\
+&\le C\left[T^2\delta_R^{1/3}
+             +T^4(1+T)^4\delta_p^{1/3}\right].
+\end{aligned}
+\]
+Using the sharper trace comparison (53) and applying the same estimate at every \(s\le T\) proves
+\[
+\boxed{
+0\le\sup_{0\le s\le T}\bigl(E\ell_s-q_R(s)\bigr)
+\le C\left[T^2\delta_R^{1/3}
+             +T^4(1+T)^4\delta_R^{1/21}\right].
+}
+\tag{59}
+\]
+The supremum is outside the expectation. Constants do not depend on \(T\). As elsewhere, the spatial estimates have the ordered finite-box interpretation: choose each finite deterministic \(T_R\) at fixed radius, take true free outer boxes first, and then let the selected radius grow along \(\delta_R\to0\). The finite identity (58) itself needs no critical or spatial hypothesis.
+
+For \(T\ge1\), the large-horizon term in (59) is \(T^8\delta_R^{1/21}\). Hence the mean gap vanishes for \(T_R=o(\delta_R^{-1/168})\). An explicit rate is
+\[
+\boxed{
+T_R=\delta_R^{-1/336},\qquad
+\sup_{0\le s\le T_R}\bigl(E\ell_s-q_R(s)\bigr)
+\le C\delta_R^{1/42}.
+}
+\tag{60}
+\]
+The exact prediction sandwich (26) now gives, separately,
+\[
+\boxed{
+\sup_{0\le s\le T_R}\frac{H_s-P_s}{V}
+\le C\delta_R^{1/42},\qquad
+\sup_{0\le s\le T_R}\frac{E|m_s-\widehat U_s|^2}{V}
+\le C\delta_R^{1/42}.
+}
+\tag{61}
+\]
+The corresponding positive cross-source correction follows by applying (59) to the sum source and using (28). These are direct mean-gap and posterior bounds. The following additional argument controls the actual random loss.
+
+For each terminal horizon \(T\), let \(L_T^{[T]}\) denote the terminal value of the martingale (52) with the backward ridge \(\eta(t)=(T-t)^{-1}\), and let \(\mathcal J_T^{[T]}\) denote its accumulated nonnegative jump cost. Block positivity gives
+\[
+\|\beta_{1/\tau}\|_2^2\le\tau/4,
+\]
+by \(s/(s+\tau^{-1})^2\le\tau/4\). At a jump, the profile part of \(L^{[T]}\) is bounded using this Euclidean norm, and the matrix part satisfies
+\[
+|\beta^{\mathsf T}\Delta K\beta|^2
+\le\|\beta\|_2^2\|\Delta K\beta\|_2^2
+\le CT^3(1+T)^4\|\Delta f^p\|_2^2.
+\]
+Martingale isometry, with the square of the sum bounded by three times the sum of squares, therefore gives
+\[
+E|L_T^{[T]}|^2
+\le C\left[E Q_T^\ell+T E Q_T^f
+                  +T^3(1+T)^4E Q_T^{f^p}\right].
+\]
+Use the scalar head bound employed in (41), its all-strength improvement (36), and the profile brackets. Define
+\[
+\boxed{
+\begin{aligned}
+\varepsilon_T&=T^2\delta_R^{1/3}
+                  +T^4(1+T)^4\delta_R^{1/21},\\
+\Xi_T&=\min\{T\delta_R,\sqrt{\delta_R}\}+\varepsilon_T,\\
+E|L_T^{[T]}|^2&\le C\Xi_T.
+\end{aligned}}
+\tag{62}
+\]
+No orthogonality between the three martingales in (52) is required.
+
+The integrated identity (52) holds pathwise as
+\(g_T:=\ell_T-q_R(T)=\mathcal J_T^{[T]}-L_T^{[T]}\).
+Both \(\ell_T\) and \(q_R(T)\) lie in \([0,1]\), so \(g_T\le1\). Since \(\mathcal J_T^{[T]}\ge0\),
+\[
+g_T^2=g_T\mathcal J_T^{[T]}-g_TL_T^{[T]}
+\le\mathcal J_T^{[T]}+\tfrac12g_T^2+\tfrac12|L_T^{[T]}|^2.
+\]
+Equations (59) and (62) imply the terminal estimate
+\[
+\boxed{
+E|\ell_T-q_R(T)|^2
+\le2E\mathcal J_T^{[T]}+E|L_T^{[T]}|^2
+\le C\Xi_T.
+}
+\tag{63}
+\]
+The martingale is allowed to depend on the terminal horizon; no maximal inequality for that family is asserted.
+
+For a uniform bound, use only monotonicity of \(\ell_t\) and the deterministic continuous function \(q_R(t)\). Since \(0\le q_R(T)\le1\), a grid in its values with mesh \(0<\gamma\le1\), including times zero and \(T\), has at most \(2+\gamma^{-1}\) deterministic times and changes \(q_R\) by at most \(\gamma\) between consecutive times. Flat portions cause no difficulty. On each interval, monotonicity bounds the absolute error by the larger endpoint absolute error plus \(\gamma\). Apply (63) at those deterministic times and use that \(\Xi_t\) increases with \(t\) to obtain
+\[
+E\sup_{0\le t\le T}|\ell_t-q_R(t)|^2
+\le C\bigl(\Xi_T/\gamma+\gamma^2\bigr).
+\]
+Choose \(\gamma=\Xi_T^{1/3}\) when \(0<\Xi_T\le1\); when \(\Xi_T>1\), the loss error is bounded by one. Equation (36) then also controls its compensator:
+\[
+\boxed{
+\begin{aligned}
+E\sup_{0\le t\le T}|\ell_t-q_R(t)|^2
+&\le C\Xi_T^{2/3},\\
+E\sup_{0\le t\le T}|\Lambda_t-q_R(t)|^2
+&\le C\left(\Xi_T^{2/3}+\sqrt{\delta_R}\right).
+\end{aligned}}
+\tag{64}
+\]
+These estimates use the same ordered finite-box passage as (59). Thus the actual loss and its compensator converge uniformly in mean square on every interval \(T_R=o(\delta_R^{-1/168})\). At the explicit choice in (60),
+\[
+\boxed{
+E\sup_{0\le t\le\delta_R^{-1/336}}|\ell_t-q_R(t)|^2
++E\sup_{0\le t\le\delta_R^{-1/336}}|\Lambda_t-q_R(t)|^2
+\le C\delta_R^{1/63}.
+}
+\tag{65}
+\]
+The posterior bounds retain the sharper rate \(\delta_R^{1/42}\) in (61), since they follow directly from the mean gap.
+
+The unbounded-strength gap remains open. For fixed \(\eta\), (52) instead gives exactly
+\[
+E\ell_\infty-q_R(\infty)
+=E\int_0^\infty\eta^2\|\beta_{\eta,t}\|_2^2\,dt
+ +E\sum_{t>0}J_{\eta,t}
+ -\left[q_R(\infty)-f_0^{\mathsf T}(K_0+\eta I)^{-1}f_0\right].
+\]
+Equation (57) controls the middle term. It does not control the difference between the integrated random ridge drift and the final deterministic bracketed term, uniformly in the selected radius. In particular, the backward ridge estimate grows with \(T\), and no estimate here permits \(T\to\infty\) uniformly. The supplement does not bound the full leakage (47), prove cumulative-loss saturation or full-plane recovery, or establish non-Gaussianity.
