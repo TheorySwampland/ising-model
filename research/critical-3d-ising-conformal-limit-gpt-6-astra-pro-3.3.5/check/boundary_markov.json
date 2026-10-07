@@ -1,0 +1,543 @@
+{
+  "scope": "Exact finite K_{2,3} zero-field Ising cells; no fixed-Z3 critical or scaling-limit claim.",
+  "arithmetic": "fractions.Fraction; original Boltzmann weights exp(K)^sum_edges(sigma_i*sigma_j).",
+  "checks": [
+    "32 original Boltzmann weights per coupling",
+    "conditional factorization and exact monotone conditional means",
+    "boundary covariance matrix and its exact inverse",
+    "both mixed covariance vectors and the DLR second-moment identity",
+    "strict Schur residual equals hidden nonlinear conditional-mean variance",
+    "reviewer's independent rational tanh(K) closed forms"
+  ],
+  "models": [
+    {
+      "exp_K": "1",
+      "tanh_K": "0",
+      "configurations": 32,
+      "original_Boltzmann_partition": "32",
+      "conditional_means": [
+        {
+          "boundary": [
+            -1,
+            -1,
+            -1
+          ],
+          "m": "0"
+        },
+        {
+          "boundary": [
+            -1,
+            -1,
+            1
+          ],
+          "m": "0"
+        },
+        {
+          "boundary": [
+            -1,
+            1,
+            -1
+          ],
+          "m": "0"
+        },
+        {
+          "boundary": [
+            -1,
+            1,
+            1
+          ],
+          "m": "0"
+        },
+        {
+          "boundary": [
+            1,
+            -1,
+            -1
+          ],
+          "m": "0"
+        },
+        {
+          "boundary": [
+            1,
+            -1,
+            1
+          ],
+          "m": "0"
+        },
+        {
+          "boundary": [
+            1,
+            1,
+            -1
+          ],
+          "m": "0"
+        },
+        {
+          "boundary": [
+            1,
+            1,
+            1
+          ],
+          "m": "0"
+        }
+      ],
+      "boundary_covariance_M": [
+        [
+          "1",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "1",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "1"
+        ]
+      ],
+      "M_inverse": [
+        [
+          "1",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "1",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "1"
+        ]
+      ],
+      "positive_principal_minors": [
+        "1",
+        "1",
+        "1"
+      ],
+      "c_left": [
+        "0",
+        "0",
+        "0"
+      ],
+      "c_right": [
+        "0",
+        "0",
+        "0"
+      ],
+      "r": "0",
+      "v": "0",
+      "conditional_mean_coefficients": {
+        "a": "0",
+        "b": "0"
+      },
+      "linear_boundary_regression_variance": "0",
+      "Schur_residual": "0",
+      "hidden_conditional_mean_variance": "0",
+      "strict_residual_expected": false,
+      "all_checks_passed": true
+    },
+    {
+      "exp_K": "3/2",
+      "tanh_K": "5/13",
+      "configurations": 32,
+      "original_Boltzmann_partition": "1285921/23328",
+      "conditional_means": [
+        {
+          "boundary": [
+            -1,
+            -1,
+            -1
+          ],
+          "m": "-665/793"
+        },
+        {
+          "boundary": [
+            -1,
+            -1,
+            1
+          ],
+          "m": "-5/13"
+        },
+        {
+          "boundary": [
+            -1,
+            1,
+            -1
+          ],
+          "m": "-5/13"
+        },
+        {
+          "boundary": [
+            -1,
+            1,
+            1
+          ],
+          "m": "5/13"
+        },
+        {
+          "boundary": [
+            1,
+            -1,
+            -1
+          ],
+          "m": "-5/13"
+        },
+        {
+          "boundary": [
+            1,
+            -1,
+            1
+          ],
+          "m": "5/13"
+        },
+        {
+          "boundary": [
+            1,
+            1,
+            -1
+          ],
+          "m": "5/13"
+        },
+        {
+          "boundary": [
+            1,
+            1,
+            1
+          ],
+          "m": "665/793"
+        }
+      ],
+      "boundary_covariance_M": [
+        [
+          "1",
+          "2425/7609",
+          "2425/7609"
+        ],
+        [
+          "2425/7609",
+          "1",
+          "2425/7609"
+        ],
+        [
+          "2425/7609",
+          "2425/7609",
+          "1"
+        ]
+      ],
+      "M_inverse": [
+        [
+          "38174353/32293728",
+          "-18451825/64587456",
+          "-18451825/64587456"
+        ],
+        [
+          "-18451825/64587456",
+          "38174353/32293728",
+          "-18451825/64587456"
+        ],
+        [
+          "-18451825/64587456",
+          "-18451825/64587456",
+          "38174353/32293728"
+        ]
+      ],
+      "positive_principal_minors": [
+        "1",
+        "52016256/57896881",
+        "334821371904/440537367529"
+      ],
+      "c_left": [
+        "47045/98917",
+        "47045/98917",
+        "47045/98917"
+      ],
+      "c_right": [
+        "47045/98917",
+        "47045/98917",
+        "47045/98917"
+      ],
+      "r": "2425/7609",
+      "v": "539425/1285921",
+      "conditional_mean_coefficients": {
+        "a": "485/1586",
+        "b": "-125/1586"
+      },
+      "linear_boundary_regression_variance": "2213232025/5340429913",
+      "Schur_residual": "27000000/5340429913",
+      "hidden_conditional_mean_variance": "27000000/5340429913",
+      "strict_residual_expected": true,
+      "all_checks_passed": true
+    },
+    {
+      "exp_K": "2",
+      "tanh_K": "3/5",
+      "configurations": 32,
+      "original_Boltzmann_partition": "5425/32",
+      "conditional_means": [
+        {
+          "boundary": [
+            -1,
+            -1,
+            -1
+          ],
+          "m": "-63/65"
+        },
+        {
+          "boundary": [
+            -1,
+            -1,
+            1
+          ],
+          "m": "-3/5"
+        },
+        {
+          "boundary": [
+            -1,
+            1,
+            -1
+          ],
+          "m": "-3/5"
+        },
+        {
+          "boundary": [
+            -1,
+            1,
+            1
+          ],
+          "m": "3/5"
+        },
+        {
+          "boundary": [
+            1,
+            -1,
+            -1
+          ],
+          "m": "-3/5"
+        },
+        {
+          "boundary": [
+            1,
+            -1,
+            1
+          ],
+          "m": "3/5"
+        },
+        {
+          "boundary": [
+            1,
+            1,
+            -1
+          ],
+          "m": "3/5"
+        },
+        {
+          "boundary": [
+            1,
+            1,
+            1
+          ],
+          "m": "63/65"
+        }
+      ],
+      "boundary_covariance_M": [
+        [
+          "1",
+          "153/217",
+          "153/217"
+        ],
+        [
+          "153/217",
+          "1",
+          "153/217"
+        ],
+        [
+          "153/217",
+          "153/217",
+          "1"
+        ]
+      ],
+      "M_inverse": [
+        [
+          "40145/16736",
+          "-33201/33472",
+          "-33201/33472"
+        ],
+        [
+          "-33201/33472",
+          "40145/16736",
+          "-33201/33472"
+        ],
+        [
+          "-33201/33472",
+          "-33201/33472",
+          "40145/16736"
+        ]
+      ],
+      "positive_principal_minors": [
+        "1",
+        "23680/47089",
+        "2142208/10218313"
+      ],
+      "c_left": [
+        "867/1085",
+        "867/1085",
+        "867/1085"
+      ],
+      "c_right": [
+        "867/1085",
+        "867/1085",
+        "867/1085"
+      ],
+      "r": "153/217",
+      "v": "4401/5425",
+      "conditional_mean_coefficients": {
+        "a": "51/130",
+        "b": "-27/130"
+      },
+      "linear_boundary_regression_variance": "2255067/2837275",
+      "Schur_residual": "46656/2837275",
+      "hidden_conditional_mean_variance": "46656/2837275",
+      "strict_residual_expected": true,
+      "all_checks_passed": true
+    },
+    {
+      "exp_K": "3",
+      "tanh_K": "4/5",
+      "configurations": 32,
+      "original_Boltzmann_partition": "1114400/729",
+      "conditional_means": [
+        {
+          "boundary": [
+            -1,
+            -1,
+            -1
+          ],
+          "m": "-364/365"
+        },
+        {
+          "boundary": [
+            -1,
+            -1,
+            1
+          ],
+          "m": "-4/5"
+        },
+        {
+          "boundary": [
+            -1,
+            1,
+            -1
+          ],
+          "m": "-4/5"
+        },
+        {
+          "boundary": [
+            -1,
+            1,
+            1
+          ],
+          "m": "4/5"
+        },
+        {
+          "boundary": [
+            1,
+            -1,
+            -1
+          ],
+          "m": "-4/5"
+        },
+        {
+          "boundary": [
+            1,
+            -1,
+            1
+          ],
+          "m": "4/5"
+        },
+        {
+          "boundary": [
+            1,
+            1,
+            -1
+          ],
+          "m": "4/5"
+        },
+        {
+          "boundary": [
+            1,
+            1,
+            1
+          ],
+          "m": "364/365"
+        }
+      ],
+      "boundary_covariance_M": [
+        [
+          "1",
+          "1312/1393",
+          "1312/1393"
+        ],
+        [
+          "1312/1393",
+          "1",
+          "1312/1393"
+        ],
+        [
+          "1312/1393",
+          "1312/1393",
+          "1"
+        ]
+      ],
+      "M_inverse": [
+        [
+          "3768065/325377",
+          "-1827616/325377",
+          "-1827616/325377"
+        ],
+        [
+          "-1827616/325377",
+          "3768065/325377",
+          "-1827616/325377"
+        ],
+        [
+          "-1827616/325377",
+          "-1827616/325377",
+          "3768065/325377"
+        ]
+      ],
+      "positive_principal_minors": [
+        "1",
+        "219105/1940449",
+        "26355537/2703045457"
+      ],
+      "c_left": [
+        "6724/6965",
+        "6724/6965",
+        "6724/6965"
+      ],
+      "c_right": [
+        "6724/6965",
+        "6724/6965",
+        "6724/6965"
+      ],
+      "r": "1312/1393",
+      "v": "34096/34825",
+      "conditional_mean_coefficients": {
+        "a": "164/365",
+        "b": "-128/365"
+      },
+      "linear_boundary_regression_variance": "45212176/46630675",
+      "Schur_residual": "442368/46630675",
+      "hidden_conditional_mean_variance": "442368/46630675",
+      "strict_residual_expected": true,
+      "all_checks_passed": true
+    }
+  ],
+  "all_checks_passed": true
+}
