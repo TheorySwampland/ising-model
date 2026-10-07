@@ -1,0 +1,591 @@
+{
+  "baseline": "24ec79bc14b0d014a86616548f0d9550ccb45df8",
+  "checker_sha256": "06573c7289da801781303aeacc376d2a4041e2d2ba57f1e66765a98e781098ac",
+  "independent_calibration": [
+    {
+      "loss": "0",
+      "remaining_D": 2,
+      "step": 0,
+      "vertices": 1
+    },
+    {
+      "loss": "1",
+      "remaining_D": 0,
+      "step": 1,
+      "vertices": 1
+    },
+    {
+      "loss": "1",
+      "remaining_D": 0,
+      "step": 2,
+      "vertices": 1
+    },
+    {
+      "loss": "0",
+      "remaining_D": 4,
+      "step": 0,
+      "vertices": 2
+    },
+    {
+      "loss": "1/2",
+      "remaining_D": 2,
+      "step": 1,
+      "vertices": 2
+    },
+    {
+      "loss": "1",
+      "remaining_D": 0,
+      "step": 2,
+      "vertices": 2
+    },
+    {
+      "loss": "1",
+      "remaining_D": 0,
+      "step": 3,
+      "vertices": 2
+    },
+    {
+      "loss": "0",
+      "remaining_D": 10,
+      "step": 0,
+      "vertices": 5
+    },
+    {
+      "loss": "1/5",
+      "remaining_D": 8,
+      "step": 1,
+      "vertices": 5
+    },
+    {
+      "loss": "2/5",
+      "remaining_D": 6,
+      "step": 2,
+      "vertices": 5
+    },
+    {
+      "loss": "3/5",
+      "remaining_D": 4,
+      "step": 3,
+      "vertices": 5
+    },
+    {
+      "loss": "4/5",
+      "remaining_D": 2,
+      "step": 4,
+      "vertices": 5
+    },
+    {
+      "loss": "1",
+      "remaining_D": 0,
+      "step": 5,
+      "vertices": 5
+    },
+    {
+      "loss": "1",
+      "remaining_D": 0,
+      "step": 6,
+      "vertices": 5
+    },
+    {
+      "loss": "0",
+      "remaining_D": 18,
+      "step": 0,
+      "vertices": 9
+    },
+    {
+      "loss": "1/9",
+      "remaining_D": 16,
+      "step": 1,
+      "vertices": 9
+    },
+    {
+      "loss": "2/9",
+      "remaining_D": 14,
+      "step": 2,
+      "vertices": 9
+    },
+    {
+      "loss": "1/3",
+      "remaining_D": 12,
+      "step": 3,
+      "vertices": 9
+    },
+    {
+      "loss": "4/9",
+      "remaining_D": 10,
+      "step": 4,
+      "vertices": 9
+    },
+    {
+      "loss": "5/9",
+      "remaining_D": 8,
+      "step": 5,
+      "vertices": 9
+    },
+    {
+      "loss": "2/3",
+      "remaining_D": 6,
+      "step": 6,
+      "vertices": 9
+    },
+    {
+      "loss": "7/9",
+      "remaining_D": 4,
+      "step": 7,
+      "vertices": 9
+    },
+    {
+      "loss": "8/9",
+      "remaining_D": 2,
+      "step": 8,
+      "vertices": 9
+    },
+    {
+      "loss": "1",
+      "remaining_D": 0,
+      "step": 9,
+      "vertices": 9
+    },
+    {
+      "loss": "1",
+      "remaining_D": 0,
+      "step": 10,
+      "vertices": 9
+    }
+  ],
+  "models": [
+    {
+      "counts": {
+        "compensated_drifts": 1,
+        "difference_law_atoms": 1,
+        "difference_moments": 5,
+        "field_identities": 3,
+        "iteration_steps": 3,
+        "nonextinct_induced_models": 1,
+        "stopping_bounds": 9
+      },
+      "edges": 0,
+      "initial_delta": "1",
+      "iteration": [
+        {
+          "accepted_mass": "1",
+          "mean_loss": "0",
+          "step": 0
+        },
+        {
+          "accepted_mass": "1",
+          "mean_loss": "1",
+          "step": 1
+        },
+        {
+          "accepted_mass": "0",
+          "mean_loss": "1",
+          "step": 2
+        }
+      ],
+      "largest_tested_ED_ratio": "0",
+      "name": "single",
+      "source": [
+        "1"
+      ],
+      "vertices": 1
+    },
+    {
+      "counts": {
+        "compensated_drifts": 14,
+        "difference_law_atoms": 148,
+        "difference_moments": 70,
+        "field_identities": 42,
+        "history_permutations": 18,
+        "iteration_steps": 6,
+        "nonextinct_induced_models": 14,
+        "stopping_bounds": 18
+      },
+      "edges": 0,
+      "initial_delta": "1/2",
+      "iteration": [
+        {
+          "accepted_mass": "1",
+          "mean_loss": "0",
+          "step": 0
+        },
+        {
+          "accepted_mass": "1",
+          "mean_loss": "1/2",
+          "step": 1
+        },
+        {
+          "accepted_mass": "1/2",
+          "mean_loss": "4/5",
+          "step": 2
+        },
+        {
+          "accepted_mass": "1/9",
+          "mean_loss": "1",
+          "step": 3
+        },
+        {
+          "accepted_mass": "0",
+          "mean_loss": "1",
+          "step": 4
+        },
+        {
+          "accepted_mass": "0",
+          "mean_loss": "1",
+          "step": 5
+        }
+      ],
+      "largest_tested_ED_ratio": "1/2",
+      "name": "independent-unequal",
+      "source": [
+        "1",
+        "2",
+        "1",
+        "0"
+      ],
+      "vertices": 4
+    },
+    {
+      "counts": {
+        "compensated_drifts": 3,
+        "difference_law_atoms": 7,
+        "difference_moments": 15,
+        "field_identities": 9,
+        "history_permutations": 2,
+        "iteration_steps": 4,
+        "nonextinct_induced_models": 3,
+        "stopping_bounds": 12
+      },
+      "edges": 1,
+      "initial_delta": "7/8",
+      "iteration": [
+        {
+          "accepted_mass": "1",
+          "mean_loss": "0",
+          "step": 0
+        },
+        {
+          "accepted_mass": "1",
+          "mean_loss": "7/8",
+          "step": 1
+        },
+        {
+          "accepted_mass": "1/8",
+          "mean_loss": "1",
+          "step": 2
+        },
+        {
+          "accepted_mass": "0",
+          "mean_loss": "1",
+          "step": 3
+        }
+      ],
+      "largest_tested_ED_ratio": "5/112",
+      "name": "edge",
+      "source": [
+        "1",
+        "1"
+      ],
+      "vertices": 2
+    },
+    {
+      "counts": {
+        "compensated_drifts": 14,
+        "difference_law_atoms": 148,
+        "difference_moments": 70,
+        "field_identities": 42,
+        "history_permutations": 58,
+        "iteration_steps": 6,
+        "nonextinct_induced_models": 14,
+        "stopping_bounds": 18
+      },
+      "edges": 3,
+      "initial_delta": "192193/232562",
+      "iteration": [
+        {
+          "accepted_mass": "1",
+          "mean_loss": "0",
+          "step": 0
+        },
+        {
+          "accepted_mass": "1",
+          "mean_loss": "192193/232562",
+          "step": 1
+        },
+        {
+          "accepted_mass": "40369/232562",
+          "mean_loss": "359909197/367099117",
+          "step": 2
+        },
+        {
+          "accepted_mass": "280800/39651821",
+          "mean_loss": "1",
+          "step": 3
+        },
+        {
+          "accepted_mass": "0",
+          "mean_loss": "1",
+          "step": 4
+        },
+        {
+          "accepted_mass": "0",
+          "mean_loss": "1",
+          "step": 5
+        }
+      ],
+      "largest_tested_ED_ratio": "1/2",
+      "name": "unequal-path",
+      "source": [
+        "1",
+        "0",
+        "2",
+        "1"
+      ],
+      "vertices": 4
+    },
+    {
+      "counts": {
+        "compensated_drifts": 14,
+        "difference_law_atoms": 148,
+        "difference_moments": 70,
+        "field_identities": 42,
+        "history_permutations": 64,
+        "iteration_steps": 6,
+        "nonextinct_induced_models": 14,
+        "stopping_bounds": 18
+      },
+      "edges": 4,
+      "initial_delta": "625901/696200",
+      "iteration": [
+        {
+          "accepted_mass": "1",
+          "mean_loss": "0",
+          "step": 0
+        },
+        {
+          "accepted_mass": "1",
+          "mean_loss": "625901/696200",
+          "step": 1
+        },
+        {
+          "accepted_mass": "70299/696200",
+          "mean_loss": "49348181/49586845",
+          "step": 2
+        },
+        {
+          "accepted_mass": "9747/5134475",
+          "mean_loss": "1",
+          "step": 3
+        },
+        {
+          "accepted_mass": "0",
+          "mean_loss": "1",
+          "step": 4
+        },
+        {
+          "accepted_mass": "0",
+          "mean_loss": "1",
+          "step": 5
+        }
+      ],
+      "largest_tested_ED_ratio": "4/17",
+      "name": "hidden-square",
+      "source": [
+        "1",
+        "0",
+        "2",
+        "1"
+      ],
+      "vertices": 4
+    },
+    {
+      "counts": {
+        "compensated_drifts": 30,
+        "difference_law_atoms": 700,
+        "difference_moments": 150,
+        "field_identities": 90,
+        "history_permutations": 536,
+        "iteration_steps": 7,
+        "nonextinct_induced_models": 30,
+        "stopping_bounds": 21
+      },
+      "edges": 5,
+      "initial_delta": "6099289/7901721",
+      "iteration": [
+        {
+          "accepted_mass": "1",
+          "mean_loss": "0",
+          "step": 0
+        },
+        {
+          "accepted_mass": "1",
+          "mean_loss": "6099289/7901721",
+          "step": 1
+        },
+        {
+          "accepted_mass": "1802432/7901721",
+          "mean_loss": "1198582315884101/1252411439530365",
+          "step": 2
+        },
+        {
+          "accepted_mass": "3680258560/199905639579",
+          "mean_loss": "3240396933046469/3256269742778949",
+          "step": 3
+        },
+        {
+          "accepted_mass": "97329152000/187311584285523",
+          "mean_loss": "1",
+          "step": 4
+        },
+        {
+          "accepted_mass": "0",
+          "mean_loss": "1",
+          "step": 5
+        },
+        {
+          "accepted_mass": "0",
+          "mean_loss": "1",
+          "step": 6
+        }
+      ],
+      "largest_tested_ED_ratio": "1/2",
+      "name": "five-cycle",
+      "source": [
+        "1",
+        "1",
+        "0",
+        "1",
+        "2"
+      ],
+      "vertices": 5
+    },
+    {
+      "counts": {
+        "compensated_drifts": 15,
+        "difference_law_atoms": 175,
+        "difference_moments": 75,
+        "field_identities": 45,
+        "history_permutations": 242,
+        "iteration_steps": 6,
+        "nonextinct_induced_models": 15,
+        "stopping_bounds": 18
+      },
+      "edges": 6,
+      "initial_delta": "5285/5408",
+      "iteration": [
+        {
+          "accepted_mass": "1",
+          "mean_loss": "0",
+          "step": 0
+        },
+        {
+          "accepted_mass": "1",
+          "mean_loss": "5285/5408",
+          "step": 1
+        },
+        {
+          "accepted_mass": "123/5408",
+          "mean_loss": "3307763/3312400",
+          "step": 2
+        },
+        {
+          "accepted_mass": "363/703040",
+          "mean_loss": "331221/331240",
+          "step": 3
+        },
+        {
+          "accepted_mass": "363/58492928",
+          "mean_loss": "1",
+          "step": 4
+        },
+        {
+          "accepted_mass": "0",
+          "mean_loss": "1",
+          "step": 5
+        }
+      ],
+      "largest_tested_ED_ratio": "5/112",
+      "name": "K4",
+      "source": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ],
+      "vertices": 4
+    },
+    {
+      "counts": {
+        "compensated_drifts": 14,
+        "difference_law_atoms": 148,
+        "difference_moments": 70,
+        "field_identities": 42,
+        "history_permutations": 38,
+        "iteration_steps": 6,
+        "nonextinct_induced_models": 14,
+        "stopping_bounds": 18
+      },
+      "edges": 3,
+      "initial_delta": "211/294",
+      "iteration": [
+        {
+          "accepted_mass": "1",
+          "mean_loss": "0",
+          "step": 0
+        },
+        {
+          "accepted_mass": "1",
+          "mean_loss": "211/294",
+          "step": 1
+        },
+        {
+          "accepted_mass": "83/294",
+          "mean_loss": "25547/27195",
+          "step": 2
+        },
+        {
+          "accepted_mass": "80/3087",
+          "mean_loss": "1",
+          "step": 3
+        },
+        {
+          "accepted_mass": "0",
+          "mean_loss": "1",
+          "step": 4
+        },
+        {
+          "accepted_mass": "0",
+          "mean_loss": "1",
+          "step": 5
+        }
+      ],
+      "largest_tested_ED_ratio": "1/2",
+      "name": "zero-edge",
+      "source": [
+        "1",
+        "0",
+        "1",
+        "2"
+      ],
+      "vertices": 4
+    }
+  ],
+  "negative_control": {
+    "deterministic_cumulant_monotonicity_not_assumed": true,
+    "sixth_subtraction_required": true,
+    "unweighted_difference_wrong": true
+  },
+  "oracle_sha256": "b5a6410041d5229b25a50eff1a87e9673f855a732871e58c455963b5e0362bcc",
+  "scope": "Exact finite laws and recurrences. No independent mathematical certification or positive critical limit.",
+  "totals": {
+    "compensated_drifts": 105,
+    "difference_law_atoms": 1475,
+    "difference_moments": 525,
+    "field_identities": 315,
+    "history_permutations": 958,
+    "iteration_steps": 44,
+    "nonextinct_induced_models": 105,
+    "stopping_bounds": 132
+  },
+  "unit": "Ising 3.3.1"
+}
