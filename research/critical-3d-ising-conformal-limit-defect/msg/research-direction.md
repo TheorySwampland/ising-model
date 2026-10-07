@@ -2,6 +2,8 @@
 
 Date: 2026-10-08. Starting repository revision: `220b5e1`. The unit's `ENTRY.md`, `input/README.md`, and complete `input/problem.md` have been read. The full bulk proposition remains the target; starting the unit is not a substitute for solving that proposition.
 
+This record preserves successive research decisions. Statements of what remained open at an earlier stage are superseded by the later continuation sections and the current [status](../output/status.md). In particular, the general signed energy comparison is now proved, remote unit-strength changes have polynomial separation control, and the admissible positive-amplitude window is substantially wider. The complete bulk proposition remains unresolved.
+
 ## First question
 
 For a finite free box, let `eta` be the bond-sign field obtained by crossing a dual surface with closed boundary line. Can the normalized signed Gibbs law be controlled uniformly as the bare line partition-function ratio becomes small? In parallel, can a separated shape response remove contributions that are additive and local along the line?
@@ -187,7 +189,7 @@ A six-distinct-mark tree has \(H=D=0\) with a positive covariance-product term. 
 
 The [finite comparison batch](energy-positive-class-review.md) proves coefficient-one energy covariance domination by the full positive-reference cross products for \(K_4\), all its subdivisions, and all graphs without a \(K_4\) minor, with articulation gluing. The proofs retain arbitrary inhomogeneous signed couplings. Cofacial Pfaffian reduction handles the minor-free class; a separate two-observable odds-ratio argument handles \(K_4\). Its exact polynomial certificate covers the continuous coupling domain, and an independent direct-spin reconstruction matched every coefficient hash. Subdivision uses conditional path regression and the full reference propagators, rather than an uncoupled substitution.
 
-The forest-duplex overlap law reduces exactly to a ferromagnetic Ising model with \(\tanh K_e=\tanh^2J_e\), giving an arbitrary-rung-field bound by the uncoupled forest square. Cyclic halfgraphs need additional terms. An actual critical-coupling diamond chain rules out every uniform comparison to the same signed model's \(L^2+M^2\); it does not disprove the full positive-reference comparison. The homogeneous critical lattice and the entire softened-step path remain outside the positive finite classes.
+The forest-duplex overlap law reduces exactly to a ferromagnetic Ising model with \(\tanh K_e=\tanh^2J_e\), giving an arbitrary-rung-field bound by the uncoupled forest square. Cyclic halfgraphs need additional terms. An actual critical-coupling diamond chain rules out every uniform comparison to the same signed model's \(L^2+M^2\); it does not disprove the full positive-reference comparison. At this stage the homogeneous critical lattice and the entire softened-step path remained outside the positive finite classes; the clock continuation below resolves the full-reference comparison there.
 
 ## Physical slice decoupling
 
@@ -211,6 +213,74 @@ The [separated-profile result](separated-profile-response.md) controls the exact
 
 ## Hidden-terminal continuation
 
-The [trace criterion](hidden-terminal-interface.md) proves the full-reference energy inequality when each hidden component is balanced and attaches to at most three probe terminals. General elimination produces a quartic term whose cancellation with the pair interaction must be retained. The cavity energy contraction \(\tanh|K_E|\) is comparable to the actual covariance, with a volume-independent cubic constant; its required spatial decay is open. Weak cubic examples disprove inherited odds domination, while an exact six-polynomial certificate excludes one symmetric hidden-hub family as a counterexample source.
+The [trace criterion](hidden-terminal-interface.md) proves the full-reference energy inequality when each hidden component is balanced and attaches to at most three probe terminals. General elimination produces a quartic term whose cancellation with the pair interaction must be retained. The cavity energy contraction \(\tanh|K_E|\) is comparable to the actual covariance, with a volume-independent cubic constant; its required spatial decay was open at this stage. Weak cubic examples disprove inherited odds domination, while an exact six-polynomial certificate excludes one symmetric hidden-hub family as a counterexample source.
 
-The [four-replica interface](energy-four-replica-interface.md) makes two further routes concrete: grouped FK coefficient positivity for the coefficient-one bound, or a normalized connected-current phase bound giving coefficient two. Neither is established. A local Hadamard covariance calculation excludes an unrestricted monomial Ginibre argument without producing a counterexample to the Ising target. This audited batch is committed at `14dcbab`. Further finite scans of already covered classes are not the next step; the normalized comparison is the missing estimate.
+The [four-replica interface](energy-four-replica-interface.md) makes two further routes concrete: grouped FK coefficient positivity for the coefficient-one bound, or a normalized connected-current phase bound giving coefficient two. Neither was established in that batch. A local Hadamard covariance calculation excludes an unrestricted monomial Ginibre argument without producing a counterexample to the Ising target. This audited batch is committed at `14dcbab`. The subsequent clock theorem resolves the normalized phase target and the coefficient-one inequality directly; the stronger grouped-coefficient positivity remains unproved and is no longer needed for this result.
+
+## General clock comparison
+
+The [signed energy product theorem](../work/signed-energy-product.md) proves on every finite free zero-field Ising graph, for arbitrary finite couplings with \(J_e\ge|\kappa_e|\),
+
+\[
+|\operatorname{Cov}_\kappa(\sigma_x\sigma_y,\sigma_u\sigma_v)|
+\le G_J(x,u)G_J(y,v)+G_J(x,v)G_J(y,u).
+\]
+
+Probe vertices may repeat and probe pairs need not be interaction edges. The coefficient one is sharp. Two identical Ising replicas are exactly a four-state clock model. On a doubled eight-state covering, each parity sector turns products of character sums and differences into a square, with odd terms vanishing. Expanding the mixed \(J,\kappa\) interaction with coefficients \(J_e\pm\kappa_e\ge0\) gives normalized character domination. The two required clock characters reconstruct the energy covariance and the positive-reference crossing products with their exact factors.
+
+The same comparison proves \(|U_4^\kappa|\le-U_4^J\), ferromagnetic monotonicity of the fourth deficit, and the normalized connected-current disorder-phase inequality. It passes to every canonical cubic field \(|\kappa_e|\le\beta_c\) through finite free boxes. The [clock review](clock-comparison-review.md), [complete theorem audit](signed-energy-product-review.md), and research-lead reconstruction all passed. No numerical premise enters. This batch, including the earlier interfaces and their scope corrections, is committed at `964120e`.
+
+Two alternatives supplied useful boundary information. The [augmented-current calculation](current-phase-conditioning.md) shows why conditioning a current connectivity event does not preserve the tempting parity average. The [primary-source qualification](cjn-source-qualification.md) gives a seven-edge counterexample to a restricted-coloring intermediate assertion in a general-order Ursell-monotonicity proof. It does not negate that work's main theorem. The present fourth-order comparison is self-contained and does not depend on that assertion. The same-model propagator and uncoupled-halfgraph obstructions remain valid; neither is the full positive-reference theorem just proved.
+
+The energy estimate now gives inverse-square separated shape interaction in every critical signed background, including full-strength changes. It also bounds the cavity contraction \(\tanh|K_E|\) through its established comparison with covariance. It is an upper comparison and does not itself give a positive critical-normalized bulk fourth cumulant.
+
+## Unit and sparse shape continuation
+
+The [unit-strength theorem](../work/unit-shift-localization.md) uses the general comparison along two disjoint reflected coupling paths, each staying in \([-\beta_c,\beta_c]\). The normalized connected logarithm is at most \(2\beta_c^2K_{\rm IR}^2L^2/D^2\). The physical two-boundary projection consequently gives complete-slab total variation \(O(L/D)\), affinity deficit \(O(L^2/D^2)\), and both entropies bounded by \(O(L^3/D^2)\). These estimates replace the earlier exponential separation requirement. A one-sided change has forward entropy \(O(L^2/D^2)\). Slab thickness is unrestricted; the source blocks must remain outside it.
+
+The [transfer calculation](unit-transfer-localization.md) keeps the correct physical intertwiner and the source partition mean. Its normalized source spectral tail is \(O(L^2\varepsilon^2)\). A separate lower bound shows that squaring the same unit source would incur an exponential second-moment cost, so the admissible reflected interpolation is essential to the improvement. The [written covariance audit](unit-normalized-covariance-review.md) and operator review passed.
+
+The [sparse-profile theorem](../work/sparse-shape-localization.md) also treats infinitely many unit-strength changes. For amplitudes \(0\le w_j^\pm\le1\) outside the slab, finiteness of
+
+\[
+\mathcal H(w^\pm,w^\pm)
+=\sum_{i,j\ge1}\frac{w_i^\pm w_j^\pm}{(i+j)^2}
+\]
+
+implies absolute continuity of the canonical modified slab law. The proof gives an actual Cauchy bound on finite-source densities, rather than assuming an infinite product or inferring a density from weak convergence. For a one-sided change, the density is in \(L^2\) and its forward entropy is bounded by \(8\beta_c^2K_{\rm IR}^2\mathcal H\). Offsets \(D2^k\) give total variation \(O(D^{-1})\), even with infinitely many literal flips. Offsets \(D\lceil k(1+\log k)^p\rceil\), \(p>1/2\), also satisfy the criterion. The [independent Cauchy and limit audit](sparse-shape-localization-review.md) passed. No reverse-entropy or converse singularity assertion is made for infinite profiles. This response batch is committed at `0aabe08`.
+
+## Admissible amplitude continuation
+
+The [finite-amplitude slab theorem](../work/finite-amplitude-slab-response.md) applies the uniform energy comparison along the entire positive softening path. A central block has variance proportional to its length in every intermediate signed background; reflected exterior blocks contribute only a logarithmic connected ratio. Hellinger comparison gives
+
+\[
+\operatorname{TV}(P_{N,h,\theta},P_{0,h})
+\le C\theta\sqrt{h+\log(2N)},\qquad 0\le\theta\le1.
+\]
+
+The upper and lower likelihood tails admit different bounds. Combining their explicit estimates gives vanishing of both relative entropies whenever \(N\theta_N^4[h_N+\log(2N)]\to0\). Thus at a single physical plane, total variation vanishes for \(\theta_N=o((\log N)^{-1/2})\), and both entropies vanish for \(\theta_N=o((N\log N)^{-1/4})\). The earlier two-sign determinant window remains valid separately; this enlarged window concerns admissible positive softening. The [path audit](admissible-slab-path-review.md) and [entropy audit](finite-strength-entropy-review.md) passed, including centering in the correct intermediate state. The batch is committed at `86c9348`.
+
+Fixed nonzero-amplitude changes through the observed slab and entire-line translated Perron overlap remain open. The new uniform covariance estimate makes further pressure and fidelity questions meaningful, but no extra infinite-length differentiability or overlap theorem is adopted without proof.
+
+## Relative source and component continuation
+
+The [joint-source theorem](../work/joint-endpoint-geometry.md) proves the smooth convolution lower bound \(F_i\ge c_\varepsilon R^{-\varepsilon}\chi_Rw_i\), with all four original profiles retained. A positive polynomial reproducer handles support edges before the MMS comparison. Conditional endpoint bounds combine with separated-pair estimates to give full joint atom \(O(R^{-111/13+\varepsilon})\) and full relative-coordinate atom \(O(R^{-72/13+\varepsilon})\). Relative boxes of radius \(R^{8/13-\delta}\) have vanishing mass. The theorem also extends the source-containing occupation obstruction to every fixed smooth profile: occupation is at least \(c_\varepsilon R^{4/3-\varepsilon}\), and the standardized exact-divisor product certificate is at most \(C_\varepsilon R^{-1+\varepsilon}\). Its [independent review](joint-source-geometry-review.md) passed all exponents and the occupation addendum.
+
+The [collision escape theorem](../work/collision-component-escape.md) combines vacuum clearing, a free-graph screening inequality, and the original source-star lower bound to prove
+
+\[
+\nu_{R,\mathrm{crit}}(K\not\subseteq\Lambda_L)
+\le\min\{1,CR^4/L\}.
+\]
+
+Local partition observables give limits of fixed component-set atoms; the tail proves tightness and hence total-variation convergence to an actual critical law on finite connected sets. Fixed finite-hub occupations therefore converge as expectations. Fractional radius moments of order \(p<1\) are \(O(R^{4p})\), and truncating the clearing slab costs at most \(CR^4/L\). The [independent screen and limit audit](collision-component-escape-review.md) passed. These results do not prove tightness at radius proportional to \(R\), an infinite colored-current law, or a positive normalized fourth deficit. The current batch is committed at `0f157e1`.
+
+## Generic patch obstruction
+
+The [patch-composition theorem](../work/patch-composition-obstruction.md) settles a limitation of the current geometric method. For \([(XY^2Z^3)^N,Z^N]\), every decomposition into the controlled coordinate and diagonal patches has total perimeter \(\Omega(N\log N)\) and accumulated perimeter-logarithm price \(\Omega(N\log^2N)\). The existing dyadic upper construction matches these orders. Slice counting proves the estimate; a separate projection and area-formula argument confirms it. Fixed periodic digitization changes cost only \(O(N)\) and cannot remove the obstruction. The [review record](generic-oblique-obstruction.md) distinguishes this method price from actual free energy. The geometry batch is committed at `e84d0b0`.
+
+## Current frontier
+
+The next bulk input remains normalized control of the shifted fourth-deficit profile in a compact source-excluding window, or another actual response lower bound beyond the positive-packet budget. The clock theorem permits fourth-order monotonicity to be used independently of the qualified general-order source, but does not supply that scale estimate. The actual collision-component law now permits occupation and escape questions to be stated without an unproved event limit. Its present \(R^4/L\) tail is too weak for a window of radius proportional to \(R\).
+
+For the defect, the second inverse-gap endpoint, a nonzero separated response amplitude, a properly renormalized shape Ward relation, and a fixed-strength shift through the observation region remain open. Generic oblique one-logarithm free-energy control needs a new estimate beyond recombining the present patch library. Full-mesh bulk convergence, every Schwartz moment, the prescribed pure-power normalization, non-Gaussianity, and full Möbius covariance remain the original unresolved requirements. This continuation made substantive progress and does not mark the research goal complete.
