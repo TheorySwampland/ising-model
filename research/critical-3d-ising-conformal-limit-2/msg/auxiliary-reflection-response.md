@@ -191,6 +191,8 @@ Under the two-sided power hypothesis of the earlier energy regime \(1<p<3/2\), t
 
 Signed tensor coefficients may cancel the leading scalar contribution, but the absolute estimate (14) does not prove such a cancellation. A usable finite stress functional still needs a bound on the actual reflected spin-bond tensor channel, or on a justified improved physical insertion, together with a nonzero Ward overlap. Removing the explicitly controlled Gaussian contact noise supplies neither missing estimate.
 
+The subsequent [anisotropic bond theorem](anisotropic-bond-variance.md), dated 2026-10-07 and checked in its [independent review](anisotropic-bond-variance-review.md), improves this bound for the spatial two-direction insertion. Its diagonal-reflection argument proves \(\operatorname{Var}\sum_xh_x(B_i(x)-B_j(x))\le C\sum_xh_x^2\) in the actual critical infinite state, hence squared time-reflection norm at most \(Ca^{-3}\) for bounded coefficients in a fixed physical region. The midpoint coefficient correction obeys the same final bound. This is a bound on the signed physical observable, obtained through ordinary variance; it is still not a uniform separated norm or a lower bound on the mixed response. The covariance slicing inequality has not been proved after inserting an additional time reflection.
+
 ## Field-change score is contact-null
 
 The Ward note defines, for a finite matrix \(M\),

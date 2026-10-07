@@ -366,3 +366,15 @@ with all fixed mixed Schwartz spin and energy moments. The observables on the le
 The Gaussian-branch conclusions are conditional theorems about the actual critical Ising state. The Gaussian branch itself, the critical power, and a nonzero or unique energy limit are not proved. An independent or vanishing energy sector is consistent with those conclusions. Equation (33) describes a controlled joint deformation without assuming that branch. No positive microscopic thermal response, Gaussian exclusion, susceptibility-scale native growth, or conformal uniqueness follows.
 
 The subsequent [finite-grid localization theorem](thermal-grid-localization.md), with [independent review](thermal-grid-localization-review.md), uses only the upper-envelope energy estimates here. It reconstructs the complete weak thermal experiment in total variation from finitely many microscopic grid spins, with one critical conditional kernel shared by all profiles and parameters in the stated class. A grid of \(N^{2+o(1)}\) spins suffices, including for decaying profiles after a stochastic-tail estimate. The result controls the residual energy conditional on that grid; it does not identify the grid likelihood with continuum Gaussian traces or make the grid conditional-mean energy vanish.
+
+## Dated supplement: directional energy collapse
+
+Date: 2026-10-07. The subsequent [anisotropic bond theorem](anisotropic-bond-variance.md#thermal-normalization), with its [independent review](anisotropic-bond-variance-review.md#thermal-consequence), strengthens the directional conclusion. Directly in the original critical state, its volume-order variance bound gives
+\[
+ E|\mathcal E_{N,i}(g)-\mathcal E_{N,j}(g)|^2
+ \le C N^{2p-3}\|g\|_2^2\longrightarrow0
+ \qquad(1<p<3/2).
+\]
+This difference estimate uses only the chosen normalization \(\chi_N=N^{3-p}\), not a Gaussian or additional power-law premise. Adding the upper power envelope used for joint tightness here makes all three directional coordinates equal almost surely in every joint energy-field limit.
+
+Retaining that upper power envelope, for a fixed Schwartz profile with \(\sum_i g_i=0\) pointwise, cell averaging preserves that equality. The total normalized thermal insertion then has \(L^2\) norm \(O(N^{p-3/2})\). The weighted exponential estimate above and the exact summable-interaction density give full microscopic total-variation distance \(O(N^{p-3/2})\) for each sufficiently small fixed signed perturbation parameter. Thus the deformation in (33) is trivial for these trace-free profiles without assuming Gaussianity or energy-spin independence. This conclusion does not make the common scalar energy field vanish.
