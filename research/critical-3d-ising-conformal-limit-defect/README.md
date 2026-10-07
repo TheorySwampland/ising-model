@@ -11,6 +11,8 @@ The current results include canonical critical signed Gibbs states, an exact vec
 * [Spatial folding](work/replica-localization.md) proves the summable vector bound without a growing partition-ratio loss.
 * [Line limit](work/line-average-limit.md), [moment bound](work/line-moment-bound.md), and [distribution limit](work/line-distribution-limit.md) establish the scalar Gaussian contact field; [contact response](work/vector-contact-response.md) identifies its quadratic subtraction.
 * [Local-noise obstruction](work/local-noise-obstruction.md) and [longitudinal filter](work/longitudinal-filter-obstruction.md) constrain ordinary displacement random-field constructions and retain the scope of possible operator mixing.
+* [Smooth bulk response](work/smooth-bulk-response.md) compares a normalized defect response to a cumulant with four separately smeared bulk legs and quantifies its collective error; [smooth bulk allocation](work/smooth-bulk-allocation.md) gives a second lower certificate through complementary FK connectors.
+* [Boundary-step response](work/boundary-step-response.md) controls a plane-summed susceptibility, optimal allocation transport, and the entropy of a translated line; [planar free energy](work/planar-free-energy-fold.md) records submodularity and the limit of uncoupled-layer comparisons.
 * [Critical rate](work/critical-modulus.md), [local energy bound](work/vector-energy-bound.md), and [segment shift](work/line-shift.md) state the quantitative controls and distinguish their spectral measures.
 * Detailed derivation and computation live in `work/` and `script/`; review and communication live in `msg/`.
 

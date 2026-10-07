@@ -46,11 +46,11 @@ Thus a macroscopic bare line insertion cannot acquire a nonzero expectation usin
 The subsequent [planar cancellation theorem](../work/planar-area-bound.md) supplies an upper estimate at the actual critical coupling. For the boundary of an \(N\times N\) planar sheet and \(0\le r<N/2\),
 
 \[
-F_N\le4\beta_cN^2m_c(r)+8\beta_cNr,
+F_N\le2\beta_cN^2m_c(r)+8\beta_cNr,
 \qquad F_N/N^2\longrightarrow0.
 \]
 
-The proof pairs opposite coupling parameters through a half-space gauge change and controls the remaining error by distance from the physical line. It also covers planar families whose bounded-depth boundary layer has vanishing area fraction. This excludes a positive area-density term for those loops, but does not close the gap between the perimeter lower bound and a perimeter upper bound.
+The proof pairs opposite coupling parameters through a half-space gauge change and controls the remaining error by distance from the physical line; the displayed constant includes the later even-boundary refinement. It also covers planar families whose bounded-depth boundary layer has vanishing area fraction. The [planar allocation theorem](../work/planar-free-energy-fold.md) further proves submodularity of the finite-patch cost, finite-interface complement symmetry, and concavity and monotonicity in rectangular side lengths. The long-strip cost per length \(\tau(M)\) exists and is positive, with \(\tau(M)/M\to0\). No width-uniform bound for \(\tau\), perimeter upper bound, or perimeter-times-logarithm upper bound is proved.
 
 The [signed FK comparison](../work/fk-domination.md), an established method rederived here, gives
 
@@ -177,6 +177,39 @@ The [endpoint bridge](../work/segment-vector-bridge.md) gives the additional exa
 
 The same note treats the softened real-coupling path between the original and translated seams. Its line pressure exists, is continuously differentiable and convex, has zero endpoint values and strictly negative interior values. The bond susceptibility integrated over the interpolation parameter is finite. The proof does not establish susceptibility finiteness at either original endpoint, and the nonzero intermediate line cost prevents interpreting this path as cost-free geometric translation.
 
+The [boundary-step theorem](../work/boundary-step-response.md) now sums the allocation response over a complete plane of probe positions. If \(\alpha=2\mathbf1_A-1\), \(u\) softens the one-row step, and \(g_r=G_c(2r+1,0,0)\), then
+
+\[
+\int_0^1\sum_{y,z}
+\operatorname{Cov}_{\nu_u}(\alpha_{r,y,0},\alpha_{0,1,z})\,du
+\le g_r/\beta_c.
+\]
+
+The profile's total transverse variation is exactly \(2g_r\). A monotone coupling of the original and one-step-translated allocations has optimal expected disagreement cost \(\sum_{r\le R}g_r=O(\log R)\) per longitudinal slice through depth \(R\). Bounded local odds turn this into symmetrized relative entropy at most \(24\beta_c\sum_{r\le R}g_r\) and affinity at least \(\exp[-6\beta_c\sum_{r\le R}g_r]\), a polynomial lower bound uniform across the entire remaining transverse direction. These statements concern allocation variables. Coarse-graining gives no lower bound on the full-spin or translated Perron overlap, and the integrated susceptibility does not settle the vector's original spectral endpoint.
+
+### Smooth bulk response
+
+The [deletion-response bridge](../work/smooth-bulk-response.md) now gives a lower comparison with four separately smoothed bulk legs. For nonnegative pairwise disjoint source weights, let \(M_i\) be the four linear spin sums, \(F_i(x)=\langle M_i\sigma_x\rangle\), and let \(\Delta_e^-C_{34}\) be the decrease of \(\langle M_3M_4\rangle\) under a normalized literal flip of one bulk bond \(e=uv\). Then
+
+\[
+-\kappa(M_1,M_2,M_3,M_4)
+\ge\gamma_e[F_1(u)F_2(u)+F_1(v)F_2(v)]\Delta_e^-C_{34},
+\]
+
+where \((1-\tanh\beta_c)/2\le\gamma_e\le1/2\). This adapts a primary-source random-current deletion argument with its normalization retained; no fused microscopic legs replace the cumulant on the left.
+
+A diluted finite bond window gives \(-\kappa_4\ge2pA_{\mathcal E}-2p^2B_{\mathcal E}\), with \(A\) a weighted sum of actual normalized flip responses and \(B\) an explicit nonnegative propagator error. At the target normalization \(a^{3-\Delta}\), the single-bond witness is uniformly \(O(a^{4-4\Delta})\), so it vanishes for every requested \(\Delta<1\). For a bounded macroscopic planar window, \(B\le Ca^{2-4\Delta}\log(2/a)\). A lower bound on the collective response strong enough to survive its error is still missing. The comparison is genuine four-smooth-leg control, but does not establish a nonzero limiting cumulant.
+
+The complementary [allocation bridge](../work/smooth-bulk-allocation.md) folds the ordinary, undefected bulk across a reflection plane. For four nonnegative left-half smears \(A_i\), their reflected copies \(B_i\), and \(S_i=(A_i+B_i)/2\), \(D_i=(A_i-B_i)/2\), let \(\mathfrak D_{ij|kl}=-\kappa(S_i,S_j,D_k,D_l)\). Allocation FKG makes each deficit nonnegative. Retaining all six partitions and all reflected connected terms gives
+
+\[
+-\kappa(A_1,A_2,A_3,A_4)
+\ge\frac43\sum_{|P|=2}\mathfrak D_{P|P^c}
+\ge\frac{4b_{\beta_c}}3\sum_{|P|=2}\mathcal I_{P|P^c}.
+\]
+
+Here \(b_{\beta_c}>0\) is explicit, and \(\mathcal I\) is a sum of conditional products of two-source FK connector probabilities in complementary induced color domains. Its four external coordinates are independently smeared; the neighboring connectors are auxiliary vertices. A finite reveal argument and pivot insertion prove the estimate without assuming a fourth-cumulant lower bound. Finite-energy paths make the certificate positive but only exponentially small at macroscopic separation. A critical-scale lower estimate remains open. No comparison between the twisted allocation deficit and the ordinary-bulk deficit is assumed.
+
 ## Excluded shortcut
 
 * **Importing GKS into a twist.** An exact free \(2\times3\times3\) box with a closed interior elementary twist loop has negative covariance between two disjoint positive bond energies at the exact three-dimensional critical coupling. The [integer-polynomial certificate](../script/closed_loop_certificate.py) proves this on a rational interval containing that coupling, without a numerical estimate of \(\beta_c\).
@@ -185,6 +218,7 @@ The same note treats the softened real-coupling path between the original and tr
 * **Positive transfer and the earlier inverse-distance bound imply summability.** The [local energy note](../work/vector-energy-bound.md) constructs an auxiliary local vector with those properties and logarithmically divergent susceptibility. The actual cubic vector's summability is now proved by the additional spatial-folding structure, which that calibration does not reproduce.
 * **Transverse reflection supplies a positive gradient estimate.** In the actual critical state, a centered spin-even half-space observable has compensated transverse reflection form \(-a_\beta^2<0\). The [transverse audit](../work/transverse-cancellation.md) also disproves two coefficient-preserving dipole comparisons in their stated strip/cube settings. These facts do not affect longitudinal reflection positivity or allocation FKG; the folding proof uses the latter.
 * **Finite-shift identities automatically control the original vector's second inverse-gap moment.** The [endpoint bridge](../work/segment-vector-bridge.md) and [transfer analysis](../work/vector-coboundary.md) retain the translated Perron-amplitude factor. They identify exact useful sum rules and explicit obstructions to deleting that factor, rather than claiming equality of the two spectral measures.
+* **The folded layers can be replaced by uncoupled free layers.** An [exact tube certificate](../msg/halfspace-tube-certificate.md) disproves every fixed finite-domain comparison constant for the same-layer spin propagator, including at \(\beta_c\). A separate [cactus construction](../msg/overlap-cactus-obstruction.md) rules out the analogous squared-half-graph bound for overlap covariance in the weakened cubic class. Neither example disproves a special estimate in the full homogeneous infinite half-space or the established bound using full bulk \(G_c\).
 
 The finite deformation formula in the bridge note does recover a true lattice \(U_4\). It is a useful measurement identity, not a new lower bound on the critical-scale fourth cumulant.
 
@@ -201,6 +235,7 @@ The finite deformation formula in the bridge note does recover a true lattice \(
 | Vector geometry, normalization, variance | [Independent vector review](../msg/vector-response-review.md), including the finite-volume centering clarification |
 | Critical inverse-distance response and spectral tail | [Independent source and algebra review](../msg/spectral-rate-check.md), with the primary-source scope recorded in [critical modulus](../work/critical-modulus.md) |
 | Planar subarea free energy | [Independent written-proof review](../msg/planar-area-review.md), including the patch-depth and limit order |
+| Planar submodularity, strip cost, and half-graph obstruction | [Planar follow-up](../msg/planar-free-energy-fold.md), with independently checked [cactus certificate](../msg/overlap-cactus-obstruction.md) |
 | Product boundary bound and even quotient | Independent structural review recorded in [even-response report](../msg/even-response-bound.md) |
 | Shifted segment and softened seam | Independent transfer review recorded in [line-shift report](../msg/line-shift.md), with a separate [softened-seam review](../msg/softened-seam-review.md) |
 | Exact vector variance and inverse-transfer control | Independent written-proof review recorded in [local energy report](../msg/vector-energy-bound.md) |
@@ -210,6 +245,9 @@ The finite deformation formula in the bridge note does recover a true lattice \(
 | Quadratic contact subtraction and normalization obstruction | [Independent contact review](../msg/vector-contact-review.md), including the non-tightness addendum |
 | General fixed local noise and longitudinal mixing obstruction | Independent [finite-energy proof review](../msg/local-noise-review.md), [adversarial scope review](../msg/local-noise-skeptic.md), and [scalar/matrix filter audit](../msg/longitudinal-filter-review.md) |
 | Endpoint measure and transfer fidelity interface | Independent algebra review in [endpoint report](../msg/segment-vector-bridge.md) and [coboundary report](../msg/vector-coboundary.md) |
+| Boundary-step plane response, transport, and entropy | [Independent written review](../msg/boundary-step-response.md), including the entropy and affinity addendum |
+| Four-smooth-leg deletion and dilution response | Primary-source and one-bond audit in [literature report](../msg/bulk-nongaussian-literature.md); separate [window proof review](../msg/smooth-bulk-response-review.md) |
+| Four-smooth-leg allocation certificate | Independent six-partition, conditional reveal, pivot, and FK audit in [allocation bridge report](../msg/smooth-bulk-allocation.md) |
 | Transverse positivity and dipole obstruction | [Actual-state check](../msg/transverse-rp-check.md) and [comparison check](../msg/gradient-comparison-check.md) |
 
 The [exact enumeration](../script/exact_check.py) and its [result](../work/exact-check.json) check 32,768 full moment-comparison chains and 128 FK partition identities across all 32 gauge classes of the cube at four rational values of \(\tanh K\). They also check the frustrated-square formulas. Arithmetic is exact; displayed decimal temperatures are not asserted to equal \(\beta_c\). The closed-loop certificate separately verifies its integer polynomial identities and rational sign bounds. These computations verify finite algebra, not the continuum or thermodynamic theorem. Already passed checks were not rerun without a new concern.
@@ -222,6 +260,6 @@ The leading concrete question is now the gap between the proved \(C(n)=O(n^{-2})
 
 The growing partition-ratio loss has been bypassed for the actual straight vector and planar normal channel by spatial folding. Its allocation law retains the correct normalization and positive association. A more general [signed-replica comparison](../work/signed-replica-response.md) remains open, but is no longer a prerequisite for the straight-line bound. The next model-specific route is finer control of the folded mixed-color correlations and their allocation covariance, or a genuine shape Ward comparison that retains the finite-step and contact terms. The Gaussian contact theorem also makes clear that the leading local noise must not be confused with the desired separated displacement information.
 
-In parallel, a bulk bridge must compare a Gaussian-subtracted response to a fourth cumulant with four fixed smooth bulk test functions. It must control fused-leg and ultraviolet errors and give a nonvanishing lower bound. The current response identities and Gaussian calibrations delineate that task without assuming its answer.
+The four-smooth-leg bridges now supply actual normalized comparisons: a diluted defect response with controlled error, and a complementary-color FK connector certificate with no fourth-cumulant premise on its right side. The missing bulk input is a critical-scale collective lower estimate for either object; the one-bond and elementary finite-energy witnesses are proved too small to supply it. The original moment convergence, full law, and conformal requirements remain additional obligations. The contact-noise obstruction also rules out fixed local random-field interpretations of the displacement probe, so future shape matching must specify the permitted renormalized object rather than silently using that interpretation.
 
 No neighboring unit's theorem was adopted in this batch. Related records were consulted read-only; external inputs used in proofs are identified in the individual notes. The [coordination record](../msg/research-direction.md) preserves assignments, decisions, and the next research step. The active research goal remains open.
