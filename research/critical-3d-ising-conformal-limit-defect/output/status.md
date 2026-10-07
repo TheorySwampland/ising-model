@@ -78,6 +78,15 @@ The [signed FK comparison](../work/fk-domination.md), an established method rede
 
 The second inequality concerns normalized free-boundary spin moments. It has no inverse defect-ratio loss, even when the bare insertion is exponentially small. It is not a comparison of connected energy correlations.
 
+A separate [finite energy theorem](../msg/energy-positive-class-review.md) now proves, for disjoint actual edge observables and \(J\ge|\kappa|\),
+
+\[
+|\operatorname{Cov}_\kappa(\sigma_x\sigma_y,\sigma_u\sigma_v)|
+\le G_J(x,u)G_J(y,v)+G_J(x,v)G_J(y,u)
+\]
+
+whenever every graph block is either \(K_4\)-minor-free or a subdivision of \(K_4\). The first class uses a cofacial embedding and the signed boundary Pfaffian identity. The \(K_4\) case has a short analytic two-observable reduction and an independent exact polynomial certificate covering every finite coupling magnitude. A path-conditioning argument proves subdivision closure; articulation blocks factor for bond observables. This does not prove the bound on arbitrary larger graphs or the full critical cubic lattice. For duplicated layers over a forest, an exact overlap reduction gives the stronger square of the uncoupled forest propagator for arbitrary signed rung fields.
+
 The [disorder-composition theorem](../work/disorder-composition.md) supplies a second normalization-preserving comparison. On every finite free graph, write \(R_\eta=Z_\eta/Z_+\) and \(F_\eta=-\log R_\eta\). Then
 
 \[
@@ -353,6 +362,7 @@ The [cluster-gluing theorem](../work/two-hub-cluster-gluing.md) separately prove
 * **Transverse reflection supplies a positive gradient estimate.** In the actual critical state, a centered spin-even half-space observable has compensated transverse reflection form \(-a_\beta^2<0\). The [transverse audit](../work/transverse-cancellation.md) also disproves two coefficient-preserving dipole comparisons in their stated strip/cube settings. These facts do not affect longitudinal reflection positivity or allocation FKG; the folding proof uses the latter.
 * **Finite-shift identities automatically control the original vector's second inverse-gap moment.** The [endpoint bridge](../work/segment-vector-bridge.md) and [transfer analysis](../work/vector-coboundary.md) retain the translated Perron-amplitude factor. They identify exact useful sum rules and explicit obstructions to deleting that factor, rather than claiming equality of the two spectral measures.
 * **The folded layers can be replaced by uncoupled free layers.** An [exact tube certificate](../msg/halfspace-tube-certificate.md) disproves every fixed finite-domain comparison constant for the same-layer spin propagator, including at \(\beta_c\). A separate [cactus construction](../msg/overlap-cactus-obstruction.md) rules out the analogous squared-half-graph bound for overlap covariance in the weakened cubic class. Neither example disproves a special estimate in the full homogeneous infinite half-space or the established bound using full bulk \(G_c\).
+* **Allocation association bounds its covariance by the same signed model's spin products.** The [four-cycle and diamond-chain calculation](../msg/allocation-covariance-obstruction.md) disproves the coefficient-one \(L^2+M^2\) bound and every fixed prefactor in either \(L^2\) or \(L^2+M^2\), with all intralayer couplings exactly \(\beta_c\) and rung magnitudes at most \(\beta_c\). This is a comparison to the signed model's own spin correlations. It does not refute the full positive-reference bound or an estimate specific to the actual softened straight defect.
 
 The finite deformation formula in the bridge note does recover a true lattice \(U_4\). It is a useful measurement identity, not a new lower bound on the critical-scale fourth cumulant.
 
@@ -363,6 +373,8 @@ The finite deformation formula in the bridge note does recover a true lattice \(
 | Gauge, deformation, sharp finite range bound, subtraction | Full derivation plus independent algebra review recorded in [lattice response report](../msg/lattice-response.md) |
 | Cycle bound, four-color packing, critical closed-loop counterexample | Independent cycle/geometry review and exact certificate, recorded in [graphical report](../msg/graphical-estimate.md) |
 | FK domination | [Independent proof audit](../msg/finite-audit.md), including the corrected free-limit scope |
+| Signed energy product bound on finite graph classes | Independent [analytic and certificate review](../msg/energy-positive-class-review.md), with exact [K4 coefficient metadata](../work/k4-energy-certificate.json) |
+| Arbitrary-rung same-model product obstruction | Exact [four-cycle and diamond derivation](../msg/allocation-covariance-obstruction.md), with independently checked transfer factors and the retained [symbolic checker](../work/allocation-covariance-check.py) |
 | Disorder composition and background-independent cost comparison | Exact cycle-coordinate, multispin positivity, zero-coupling, and infinite-limit audit in [composition report](../msg/disorder-composition.md) |
 | General nonplanar loop upper bound | Independent rectangular-chain and gauge/limit reviews in [nonplanar report](../msg/nonplanar-loop-bound.md) |
 | One logarithm on fixed coordinate surface complexes | Independent chain closure, macroscopic skeleton, constant, and perturbation audits in [structured geometry report](../msg/structured-loop-bound.md) |

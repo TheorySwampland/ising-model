@@ -1,0 +1,563 @@
+{
+  "schema_version": 1,
+  "claim": "abs(Cov_signed(01,23)) <= G_abs(02)*G_abs(13) + G_abs(03)*G_abs(12)",
+  "scope": "Four zero-field Ising spins, arbitrary finite real pair couplings; subgraphs by zero couplings.",
+  "edge_order": [
+    [
+      0,
+      1
+    ],
+    [
+      0,
+      2
+    ],
+    [
+      0,
+      3
+    ],
+    [
+      1,
+      2
+    ],
+    [
+      1,
+      3
+    ],
+    [
+      2,
+      3
+    ]
+  ],
+  "source_masks": {
+    "empty": 0,
+    "01": 3,
+    "02": 5,
+    "03": 9,
+    "12": 6,
+    "13": 10,
+    "23": 12,
+    "0123": 15
+  },
+  "source_definition": "N_A^s(x) = sum_{F subset E: boundary(F)=A} product_{e in F} s_e*x_e",
+  "domain": "x_e=abs(tanh(kappa_e)) in [0,1); u_e=x_e/(1-x_e) in [0,infinity)",
+  "denominator_positivity": "Z_s=2^(-4)*sum_sigma product_e(1+s_e*x_e*sigma_i*sigma_j)>0, since every factor is strictly positive.",
+  "gauge_reduction": {
+    "checked_sign_assignments": 64,
+    "gauge": "g=(1,s01,s02,s03); s'_ij=s_ij*g_i*g_j",
+    "canonical_classes": 8,
+    "zero_coupling": "Either sign may be assigned; gauge identities remain exact. Also follows by continuity.",
+    "covariance_factor": "g0*g1*g2*g3; absolute covariance and unsigned RHS are invariant."
+  },
+  "pairing_relabeling": [
+    {
+      "vertex_permutation": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "edge_permutation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "observed_pairing": [
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "source_equivariance_verified": true
+    },
+    {
+      "vertex_permutation": [
+        0,
+        2,
+        1,
+        3
+      ],
+      "edge_permutation": [
+        1,
+        0,
+        2,
+        3,
+        5,
+        4
+      ],
+      "observed_pairing": [
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "source_equivariance_verified": true
+    },
+    {
+      "vertex_permutation": [
+        0,
+        3,
+        1,
+        2
+      ],
+      "edge_permutation": [
+        2,
+        0,
+        1,
+        4,
+        5,
+        3
+      ],
+      "observed_pairing": [
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "source_equivariance_verified": true
+    }
+  ],
+  "polynomial": "P_(s,epsilon)=(N02+*N13+ + N03+*N12+)*Z_s^2 + epsilon*(N0123_s*Z_s-N01_s*N23_s)*Z_+^2",
+  "transformation": "Q(u)=product_i(1+u_i)^4 * P(u_i/(1+u_i))",
+  "coefficient_formula": "q_beta=sum_{alpha<=beta} p_alpha*product_i binom(4-alpha_i,beta_i-alpha_i)",
+  "factorization": {
+    "variables": "(a,b,c,d,e,f)=(s01*x01,s02*x02,s03*x03,s12*x12,s13*x13,s23*x23)",
+    "identity": "C=(1-a^2)*(1-f^2)*(b*e*(1-c^2)*(1-d^2)+c*d*(1-b^2)*(1-e^2))",
+    "verified_classes": 8
+  },
+  "hash_encoding": "SHA256 of ASCII json.dumps([[list(exponent),coefficient],...],separators=(',',':')), sorted by exponent, zero coefficients omitted",
+  "polynomial_count": 16,
+  "all_coefficients_nonnegative": true,
+  "certificate": [
+    {
+      "label": "ppp_minus",
+      "signs": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "epsilon": -1,
+      "degree": [
+        4,
+        4,
+        4,
+        4,
+        4,
+        4
+      ],
+      "raw_nonzero_coefficient_count": 852,
+      "transformed_nonzero_coefficient_count": 14909,
+      "transformed_zero_coefficient_count": 716,
+      "minimum_nonzero_transformed_coefficient": 2,
+      "negative_transformed_coefficient_count": 0,
+      "canonical_transformed_sha256": "bad7fa8547106157d06baab22f74d293cfb46582647a82bdd6b3a0601a7dc383"
+    },
+    {
+      "label": "ppp_plus",
+      "signs": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "epsilon": 1,
+      "degree": [
+        4,
+        4,
+        4,
+        4,
+        4,
+        4
+      ],
+      "raw_nonzero_coefficient_count": 764,
+      "transformed_nonzero_coefficient_count": 15072,
+      "transformed_zero_coefficient_count": 553,
+      "minimum_nonzero_transformed_coefficient": 2,
+      "negative_transformed_coefficient_count": 0,
+      "canonical_transformed_sha256": "6cedca8846e7a1f934ccf0280d1572eb541d5d7eff74cac0b9d86177fbf7ca68"
+    },
+    {
+      "label": "ppm_minus",
+      "signs": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        -1
+      ],
+      "epsilon": -1,
+      "degree": [
+        4,
+        4,
+        4,
+        4,
+        4,
+        4
+      ],
+      "raw_nonzero_coefficient_count": 780,
+      "transformed_nonzero_coefficient_count": 13747,
+      "transformed_zero_coefficient_count": 1878,
+      "minimum_nonzero_transformed_coefficient": 2,
+      "negative_transformed_coefficient_count": 0,
+      "canonical_transformed_sha256": "02d507db491d885217607dd14d92324c62b0a39311c281af082be87cf7254dbf"
+    },
+    {
+      "label": "ppm_plus",
+      "signs": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        -1
+      ],
+      "epsilon": 1,
+      "degree": [
+        4,
+        4,
+        4,
+        4,
+        4,
+        4
+      ],
+      "raw_nonzero_coefficient_count": 716,
+      "transformed_nonzero_coefficient_count": 14014,
+      "transformed_zero_coefficient_count": 1611,
+      "minimum_nonzero_transformed_coefficient": 2,
+      "negative_transformed_coefficient_count": 0,
+      "canonical_transformed_sha256": "71feb44b061444e285f686d6a7a18494942d187d4e1143e9b07c1c1099e388e7"
+    },
+    {
+      "label": "pmp_minus",
+      "signs": [
+        1,
+        1,
+        1,
+        1,
+        -1,
+        1
+      ],
+      "epsilon": -1,
+      "degree": [
+        4,
+        4,
+        4,
+        4,
+        4,
+        4
+      ],
+      "raw_nonzero_coefficient_count": 748,
+      "transformed_nonzero_coefficient_count": 13881,
+      "transformed_zero_coefficient_count": 1744,
+      "minimum_nonzero_transformed_coefficient": 2,
+      "negative_transformed_coefficient_count": 0,
+      "canonical_transformed_sha256": "773ad83950627b07fbcbef9215d401145dd6a7b9da1b2904e84e13433c8e4b57"
+    },
+    {
+      "label": "pmp_plus",
+      "signs": [
+        1,
+        1,
+        1,
+        1,
+        -1,
+        1
+      ],
+      "epsilon": 1,
+      "degree": [
+        4,
+        4,
+        4,
+        4,
+        4,
+        4
+      ],
+      "raw_nonzero_coefficient_count": 756,
+      "transformed_nonzero_coefficient_count": 13867,
+      "transformed_zero_coefficient_count": 1758,
+      "minimum_nonzero_transformed_coefficient": 2,
+      "negative_transformed_coefficient_count": 0,
+      "canonical_transformed_sha256": "1d5bd39c7a7dfac559a1f256558f49affc2922fc9ab3690f3e9af9af253c76ee"
+    },
+    {
+      "label": "pmm_minus",
+      "signs": [
+        1,
+        1,
+        1,
+        1,
+        -1,
+        -1
+      ],
+      "epsilon": -1,
+      "degree": [
+        4,
+        4,
+        4,
+        4,
+        4,
+        4
+      ],
+      "raw_nonzero_coefficient_count": 756,
+      "transformed_nonzero_coefficient_count": 13867,
+      "transformed_zero_coefficient_count": 1758,
+      "minimum_nonzero_transformed_coefficient": 2,
+      "negative_transformed_coefficient_count": 0,
+      "canonical_transformed_sha256": "6c00a5ac890bb74e2602a56bf8a8d52ad5cf65824c6f60fcbb19c6d0c5ea2a51"
+    },
+    {
+      "label": "pmm_plus",
+      "signs": [
+        1,
+        1,
+        1,
+        1,
+        -1,
+        -1
+      ],
+      "epsilon": 1,
+      "degree": [
+        4,
+        4,
+        4,
+        4,
+        4,
+        4
+      ],
+      "raw_nonzero_coefficient_count": 748,
+      "transformed_nonzero_coefficient_count": 13881,
+      "transformed_zero_coefficient_count": 1744,
+      "minimum_nonzero_transformed_coefficient": 2,
+      "negative_transformed_coefficient_count": 0,
+      "canonical_transformed_sha256": "87ca05882fbc4496f94ddb1372c1284e68b997b23c61a6e6ecb4eff97c769cde"
+    },
+    {
+      "label": "mpp_minus",
+      "signs": [
+        1,
+        1,
+        1,
+        -1,
+        1,
+        1
+      ],
+      "epsilon": -1,
+      "degree": [
+        4,
+        4,
+        4,
+        4,
+        4,
+        4
+      ],
+      "raw_nonzero_coefficient_count": 748,
+      "transformed_nonzero_coefficient_count": 13881,
+      "transformed_zero_coefficient_count": 1744,
+      "minimum_nonzero_transformed_coefficient": 2,
+      "negative_transformed_coefficient_count": 0,
+      "canonical_transformed_sha256": "3c7ffa1883b247c87045bb4e258448c7d6af59945b04a52e6476fc38eb32317a"
+    },
+    {
+      "label": "mpp_plus",
+      "signs": [
+        1,
+        1,
+        1,
+        -1,
+        1,
+        1
+      ],
+      "epsilon": 1,
+      "degree": [
+        4,
+        4,
+        4,
+        4,
+        4,
+        4
+      ],
+      "raw_nonzero_coefficient_count": 756,
+      "transformed_nonzero_coefficient_count": 13867,
+      "transformed_zero_coefficient_count": 1758,
+      "minimum_nonzero_transformed_coefficient": 2,
+      "negative_transformed_coefficient_count": 0,
+      "canonical_transformed_sha256": "cd0734b31cd7b28524c87fc31d4a3d2ae693eac6e34d99458566d34b92d1cb9a"
+    },
+    {
+      "label": "mpm_minus",
+      "signs": [
+        1,
+        1,
+        1,
+        -1,
+        1,
+        -1
+      ],
+      "epsilon": -1,
+      "degree": [
+        4,
+        4,
+        4,
+        4,
+        4,
+        4
+      ],
+      "raw_nonzero_coefficient_count": 756,
+      "transformed_nonzero_coefficient_count": 13867,
+      "transformed_zero_coefficient_count": 1758,
+      "minimum_nonzero_transformed_coefficient": 2,
+      "negative_transformed_coefficient_count": 0,
+      "canonical_transformed_sha256": "e58f34f3e5b3fbf0ad4eb0ae393b3b8d8aa6674cb9d0bdd4bf55775646b48ea0"
+    },
+    {
+      "label": "mpm_plus",
+      "signs": [
+        1,
+        1,
+        1,
+        -1,
+        1,
+        -1
+      ],
+      "epsilon": 1,
+      "degree": [
+        4,
+        4,
+        4,
+        4,
+        4,
+        4
+      ],
+      "raw_nonzero_coefficient_count": 748,
+      "transformed_nonzero_coefficient_count": 13881,
+      "transformed_zero_coefficient_count": 1744,
+      "minimum_nonzero_transformed_coefficient": 2,
+      "negative_transformed_coefficient_count": 0,
+      "canonical_transformed_sha256": "890100a73b7337b001269c1edb5f99eb5a2bcdbe75ef5c378fad9cc55ced6f4b"
+    },
+    {
+      "label": "mmp_minus",
+      "signs": [
+        1,
+        1,
+        1,
+        -1,
+        -1,
+        1
+      ],
+      "epsilon": -1,
+      "degree": [
+        4,
+        4,
+        4,
+        4,
+        4,
+        4
+      ],
+      "raw_nonzero_coefficient_count": 716,
+      "transformed_nonzero_coefficient_count": 14014,
+      "transformed_zero_coefficient_count": 1611,
+      "minimum_nonzero_transformed_coefficient": 2,
+      "negative_transformed_coefficient_count": 0,
+      "canonical_transformed_sha256": "96c09dcb28257dab203d74be43b0a380178798e4309b4efad11ea00917c18c43"
+    },
+    {
+      "label": "mmp_plus",
+      "signs": [
+        1,
+        1,
+        1,
+        -1,
+        -1,
+        1
+      ],
+      "epsilon": 1,
+      "degree": [
+        4,
+        4,
+        4,
+        4,
+        4,
+        4
+      ],
+      "raw_nonzero_coefficient_count": 780,
+      "transformed_nonzero_coefficient_count": 13747,
+      "transformed_zero_coefficient_count": 1878,
+      "minimum_nonzero_transformed_coefficient": 2,
+      "negative_transformed_coefficient_count": 0,
+      "canonical_transformed_sha256": "48fd04e964bb7d881078da5557ce682cf4e323fd99d96a07f3f20d0802644c29"
+    },
+    {
+      "label": "mmm_minus",
+      "signs": [
+        1,
+        1,
+        1,
+        -1,
+        -1,
+        -1
+      ],
+      "epsilon": -1,
+      "degree": [
+        4,
+        4,
+        4,
+        4,
+        4,
+        4
+      ],
+      "raw_nonzero_coefficient_count": 780,
+      "transformed_nonzero_coefficient_count": 13342,
+      "transformed_zero_coefficient_count": 2283,
+      "minimum_nonzero_transformed_coefficient": 2,
+      "negative_transformed_coefficient_count": 0,
+      "canonical_transformed_sha256": "03e6b6d3bbe6462e20d5cb35569348fc6b0c8ffaefadcbbb6a4580db954a0cc0"
+    },
+    {
+      "label": "mmm_plus",
+      "signs": [
+        1,
+        1,
+        1,
+        -1,
+        -1,
+        -1
+      ],
+      "epsilon": 1,
+      "degree": [
+        4,
+        4,
+        4,
+        4,
+        4,
+        4
+      ],
+      "raw_nonzero_coefficient_count": 668,
+      "transformed_nonzero_coefficient_count": 13021,
+      "transformed_zero_coefficient_count": 2604,
+      "minimum_nonzero_transformed_coefficient": 2,
+      "negative_transformed_coefficient_count": 0,
+      "canonical_transformed_sha256": "e9aefe23838c0bc4c65a8cc55f7fe1e8ecc2d4ae6af21b5ce46da3d9e5e9a2da"
+    }
+  ]
+}
