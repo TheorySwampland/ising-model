@@ -43,7 +43,7 @@ for endpoint separation greater than \(r\), with the relevant neighborhood insid
 
 The bound gives \(o(1)\) for fixed local flips at diverging lattice separation. It gives neither a decay exponent nor control of the increasingly many bonds needed to approximate a macroscopic shape deformation. The next meaningful target is convergence of the separated mixed ratio for fixed macroscopic smooth deformations, followed by a justified mixed shape derivative and operator matching.
 
-An elementary plaquette flip can mix with length, corner, and scalar defect contributions. Opposite-bulge transverse-vector projection is a plausible way to suppress scalar contamination, but it needs a precise reflection/gauge action and a matching theorem. Neither a displacement law \(\langle D_i(z)D_j(w)\rangle=C_D\delta_{ij}|z-w|^{-4}\) nor nonzero \(C_D\) is proved. Even a proved nonzero coefficient would not alone imply bulk non-Gaussianity.
+An elementary plaquette flip can mix with length, corner, and scalar defect contributions. The subsequent [opposite-bulge vector construction](../work/vector-response.md) supplies the precise reflection/gauge action and eliminates scalar contamination. Its continuum matching theorem remains missing. Neither a displacement law \(\langle D_i(z)D_j(w)\rangle=C_D\delta_{ij}|z-w|^{-4}\) nor nonzero \(C_D\) is proved. Even a proved nonzero coefficient would not alone imply bulk non-Gaussianity.
 
 ## Review
 

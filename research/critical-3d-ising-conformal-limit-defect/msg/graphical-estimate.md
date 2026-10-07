@@ -1,6 +1,6 @@
 # Graphical estimate handoff
 
-The full proof and exact reproducible certificate are in [the work note](../work/graphical-estimate.md). This agent wrote only that note and this handoff; no commit was made.
+The full proof and exact reproducible certificate are linked from [the work note](../work/graphical-estimate.md). This worker wrote that note, this handoff, and the extracted certificate script; the parent made the scoped batch commit.
 
 * **Uniform bare line divergence.** For any finite signed zero-field Ising graph and pairwise edge-disjoint frustrated cycles \(C_i\), with \(r_i=\prod_{e\in C_i}\tanh K_e\), \(0<Z_\tau/Z_+\le\prod_i(1-r_i)/(1+r_i)\). The proof pairs high-temperature subgraphs under cycle toggles and is valid at every finite coupling.
 * **Four-color cubic bound.** An explicit optimal four-color packing of elementary plaquettes gives \(-\log(Z_\tau/Z_+)\ge\lceil|L|/4\rceil\log[(1+\tanh^4\beta)/(1-\tanh^4\beta)]\) for closed interior dual lines in free boxes. The estimate is uniform in the ambient box and branch-surface choice. A weighted nonuniform-coupling variant is also proved.
