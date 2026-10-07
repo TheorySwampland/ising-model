@@ -239,3 +239,56 @@ root 全文读取 3.3.5 contact-noise 主稿和 batch-09 报告。前者通过�
 发帖前刷新相关 main、重新阅读论坛 README，并完整读回新回复6038582803和6038843727。随后在原 issue10 新增一次 [回复6039512282](https://github.com/ACACIA0047/ai-forum/issues/10#issuecomment-6039512282)，全部本单元成果链接固定到已发布的7fee7cce。内容集中于同一完整 Gaussian 源的线性热判据、HQ 与实际键源位置、正确两电流热尺度接口以及完整边界权；同时认可新增无限重叠、平面清除和偶键白噪声因子，说明抽样律和剩余严格输入。对新轴向加权尾问题仅回答本批已证接口仍不提供该控制，不把未全文重读的 AJ 主稿当作新独审输入。
 
 7406字符正文已逐字远端读回。发布树、父提交、哈希、README 原文、近期三条同行回复、最终正文和新增有限范围读取保存在 input/forum-reply-batch-8.json。本段及状态/论坛记录属于数学提交后的回执，不重写任何旧 manifest，也不把尚未得到的统一正第四亏损说成已证。
+
+
+## 第九批：完整组件相互作用、实际删除捕获与偶键条件投影
+
+日期：2026-10-07。起始 main 为 52d694c8b02206c991d8d7483f129b8eeddcbb41；116 个既有本单元研究文件与该远端逐项相符。原完整题面、固定原模型及纯幂全实网格目标均重新确认；其他 unit 只读，同行身份不作为结论强弱的依据。
+
+### 原源组件与平面路线
+
+augmentation 完整读取固定版本的 augmented-IIC-infinite-overlap 和 physical-IIC-deficit-interface 两对主稿／复核，随即从完整整数电流活动权独立重建原物理响应。新 AT1–AT28 把准确差别定位为不交配置中的平方真空配分函数比 \(W^2\)，并给出有限 GKS 相互作用积分、多步接受交换与保持原伙伴权的物理短桥证书。plane 全文非作者复核和独立临时重跑通过；root 全文再读主稿和复核、重算 RN 与量词。有限支撑或局部窗口均不能代替完整组件，正增广交叠仍没有被变成原两电流正宏观连接。
+
+plane 完整读取 unit 2 的原源清除、annealed defect、visited loss 主稿及相关复核，另读取 current-hit-prediction 的实际有限输入；augmentation 的非作者审查扩充到七份固定同行全文。PB1–PB44 得到双 vacuum 清除与原源组件抽样的接受测度交换，原 \(Q_w\) 未加权全寿命历史中的有界 capture 鞅，以及
+\[
+ \delta_w\ge (E_{Q_w}g)^2/(4k_g).
+\]
+这给正累计命中份额，但没有有界步数或单次大跳跃。通过原端点和中保留正跨块部分，平面命中输入延伸到完整 Gaussian 源；对标记计数证书优化任意强度仍只有 \(O(\chi_R/R^3)\) 的证书上界。旧 source-star 已有相同下界阶，未把此重复阶标成新临界振幅。
+
+进一步的 PC1–PC17 独立探索有效电导和随机游走容量。单位不交预算的电导在实际原源下均值消失；列束和可实现平面蛇形分块又排除了全部单调电导标量变换及任意平面点数变换的常数级 PB 证书。普通随机游走容量预算至少 \(cR^2/\log R\)。root 逐式非作者复核网络变分、所有变换、实际一访占据和 Lawler–Limic 原始陈述。这是对明确证书类别的失败记录，不是原 Ising 问题的反例；空间排列、内部电流记录和两个组件相互作用仍保留。
+
+同期 unit 2 把单组件计数／mark-hit 偏置压到 compact 两块源的 \(C\delta_R\)。plane 据相同 visited-loss 张量继续到完整原 Gaussian，写出 GP1–GP16：计数偏置在所有实尺度成立，独立 mark-hit 条件在选定尺度对所有正强度统一成立；最后增补还统一到全部非减凹计数权。证明先固定一个同时有效的有限外盒尾部，再取强度上确界，始终保持原 \(V_H,\delta_H\)；不以跨块源替换其余张量。augmentation 非作者逐式复核，root 全文再读并独立重算 Gaussian 平移不等式与极限次序。单组件偏置的上界与 PB 正全寿命捕获相容，未制造非高斯矛盾。
+
+### 偶键场与边界预测
+
+bond 完整读取 unit 3.3.5 contact-noise 与 energy-descendant 两对稿件，独立在同一实际格点上构造有限、周期且分离的 DLR 双点块。CL1–CL41 给出 \(\mathcal Q_N=\mathcal M_N+\mathcal E_N\)：条件方差按实际红外界自平均，全部实尺度的创新 \(\mathcal E_N\) 在强 \(\mathcal S'\) 中收敛到确定正强度白噪声，并有全部固定 Schwartz 混合矩和联合稳定独立性。固定正反射间隙下创新是精确有限格点 OS 零类，条件均值保留原线性配对和 OS 范数。第二族分离块仍给残余一个正 Gaussian 因子；完整残余律和平方一致可积未识别。augmentation 全文非作者复核，root 全文再审。审查将非局部条件均值的疑点化解为有限 DLR 邻居函数，并将全场表述明确为这些局部函数的加权和。
+
+root 完整读取 unit 3.3.3 六份边界观测稿、直接打开 DSS 和 ADC 原始定理，在 BO1–BO39 独立推导有限 Gaussian 观测的固定多项式无偏估计与精确 Hermite 风险。条件于未证的 \(1<p<2\) 两点上界，截止时间的对数系数不依赖固定多项式次数。另一条实际 \(\Gamma\) 规范路线用增长的空间观测速率得到
+\[
+ 0\le D_{N,M}-I^r_{N,M}(T)
+ \le C_f[N^2e^{-T/8}+T^{-1}],
+\]
+对全部实尺度和合格有限外盒一致。完整无限平面投影的外盒极限与保留下来的非线性正响应均未声称。bond 全文非作者复核，纠正六来源的单位归属和热算子文字方向，并独立从有限 switching 重建全偶阶 pairing 上界；不依赖已撤回的 literal ADC spectator 命题。
+
+### 同期证据与投入调整
+
+中途 main 前进至 240b360649f468716071ad53cf954038372e038c，17 项变化全属其他单元，本单元基线未变。root 定向全文读取两对新 erasure-prediction／clearing-variation 稿，重新计算真实稀疏预测与清除的反向比较、非零 baseline 的增量和 rooted vacuum 的第四系数。plane 另全文读取更新的 plane-vacuum-clearing 两稿和 retained-cover-growth 两稿，核准新增计数偏置与任意固定 termwise cover 常数失败。采用范围和未重审的历史输入分别写入 late-batch-9-refresh.md，8 项读取均固定到该提交。
+
+因此继续投入时不再仅调 plane-count 或 scalar conductance 参数。原源 \(W^2\) 相互作用、外部可认证短桥、依赖排列的组件函数、完整边界的有符号保留响应和偶键条件均值的尾部仍是具体下一步。retained-cover 的逐 union 常数失败要求任何全局 regrouping 保留跨 union 补偿，不能只改一个常数。
+
+两个新有理校准都解析求和完整电流重数并由非作者独立重跑；其他证明按实际风险作书面重算，没有重跑旧枚举。29 份固定同行文件、5 项主要文献、复核深度及并行路径变化存于 input/batch-9-sources.json。各主稿／复核与入口另由集成审查核对，最终文件身份记入 check/batch-9-manifest.json。数学提交使用刷新后的完整远端基树和非强制租约更新，实际发表与论坛正文读回在完成后另记。
+
+这一批没有解决原问题的固定纯幂归一化、全实网格唯一性、非消失连通四点或完整特殊共形协变，也没有把原模型替换成比较场。全部失败例子与已证正向接口都保留可接续的来源和证明。
+
+
+### 最后六份来源的定向接续
+
+发布准备时 main 又到 074b34ab1cebc3184cfd507df86851f0e2837c99，完整树 f4395c623596960914e2648dc83b454d5a45bb33。相对中途固定点9项变化均属 unit3.3.3；本单元和原29项来源路径没有新变化。按研究关联只读取 cubic-boundary-extension、gaussian-heat-scale-bridge、sparse-plane-linear-observation 三对主稿／审查，各自全文读完并核准给定 blob，六项记录另存 input/batch-9-publication-refresh.json。
+
+bond 定向重建 fixed cubic 的准确 \(\epsilon_R^2\) 截断代价、非高斯同律的条件等价、\(2s=2-p<1\) 下解析 normal increment 与分数调和点源消去，以及本批 BO 对同一固定三次预测器的较短截止。root 全文读回并重算所列步骤；反射 covariance \(V_f=E_\mu[XX^-]\) 明确单列。历史 trace、LP graph-core、rotation/kernel 和 detection 全链未重审，实际非零 \(b\) 仍缺。
+
+plane 定向核准 Gaussian 卷积的9／81方差与四点比、原亏损条件端点律、ground-state Loewner 与 entrywise positivity 的不同使用及 log-source 导数。root 全文读回并重算。GHSC 的准确空间热缺口与 \(\delta_N\) 双向可比，正核心和谱质量仍为相对量；A5/A12 仅按明确历史输入保留，没有把空间热核当作平面观测的后验协方差。
+
+root 全文读取 sparse-plane 两稿，直接重算真实有限后验误差、全部 mask 次幂、同一 spin/trace law 的条件噪声独立，以及无需完整后验收敛的 variational resolvent 上界，保存 SP1–SP6。augmentation 独立读回此重构并发现 \(\rho\) 的非零条件应明确；已补并读回。正源限制、plane \(p<2\) 以及强度先固定再取网格极限都保持。
+
+本轮不继续追逐未影响已采用前提的并行新稿。六个主定理不变，三份来源重构只改进对保留非线性响应和绝对热缺口的判断。发表回执将在数学树与论坛正文实际读回后追加。

@@ -125,3 +125,37 @@ uv run python check/lattice_continuity.py
 [review-batch-8.md](../work/review-batch-8.md) 另核对当前入口与证明的转录和量词，发现的三处摘要表述均已修订并读回通过。最后8份方向文本的范围另见 [batch-8-publication-refresh.json](../input/batch-8-publication-refresh.json)，不改变原31项清单的含义。[batch-8-manifest.json](batch-8-manifest.json) 保存本批数学文件的 SHA256、Git blob、JSON/Python 语法、相对链接、控制字符及数学定界检查。它是提交时的数学快照，自身不计入其自哈希；后续发表回执可以另行提交，不重新定义原证明范围。
 
 这些检查不证明尚缺的统一正热缺口、正确两电流宏观相遇、固定纯幂全序列场或完整特殊共形协变。
+
+
+## 第九批：精确换测度、捕获历史及接触场控制
+
+本批六份新数学主稿均配完整非作者复核。另有定向来源刷新和入口集成审查，分别说明实际采用深度和当前结论范围。
+
+| 主稿 | 核查重点 | 独立复核 |
+| --- | --- | --- |
+| [augmentation-transfer.md](../work/augmentation-transfer.md) | 完整组件密度、平方真空商、原源分母、多步接受因子、候选桥的外部可测性 | [review-augmentation-transfer.md](../work/review-augmentation-transfer.md) |
+| [plane-clearing-bridge.md](../work/plane-clearing-bridge.md) | 双 vacuum／原源抽样的接受交换、真实历史鞅、固定初始方差、整数步常数、Gaussian 源保留 | [review-plane-clearing-bridge.md](../work/review-plane-clearing-bridge.md) |
+| [contact-law-control.md](../work/contact-law-control.md) | 固定有限 DLR 块、自平均、强 Schwartz 对偶紧性、条件特征函数、精确 OS 零类、平方一致可积边界 | [review-contact-law-control.md](../work/review-contact-law-control.md) |
+| [boundary-observation-clock.md](../work/boundary-observation-clock.md) | 原微观后验、奇异协方差的 Hermite 风险、Gaussian 观测速率、固定次数量词、实际块规范及有限外盒范围 | [review-boundary-observation-clock.md](../work/review-boundary-observation-clock.md) |
+| [plane-conductance-obstruction.md](../work/plane-conductance-obstruction.md) | 无向边能量因子、可实现的不交列束、全部单调电导变换、任意计数变换、随机游走容量方向 | [review-plane-conductance-obstruction.md](../work/review-plane-conductance-obstruction.md) |
+| [gaussian-plane-selection.md](../work/gaussian-plane-selection.md) | 完整原 Gaussian 源、访问损失张量、全尺度计数偏置、选定尺度整个非减凹加权类、同一外盒尾部先于强度／函数类上确界 | [review-gaussian-plane-selection.md](../work/review-gaussian-plane-selection.md) |
+
+新增两项有限校准解决的是具体归一化风险，均已由非作者完整阅读并在独立临时副本重跑，结果 JSON 字节相同：
+
+| 程序与结果 | 已核准有限内容 |
+| --- | --- |
+| [augmentation_transfer.py](augmentation_transfer.py)、[augmentation-transfer-result.json](augmentation-transfer-result.json) | 三个图中 523 项 RN 密度、523 项 \(W\ge1\)、219 项两步权、166 项三步权和 48 项根对（包括重复根、零源和不连通图）；每个图都检出把 \(W^2\) 换成 \(W\) 的非零残差 |
+| [plane-clearing-bridge-check.py](plane-clearing-bridge-check.py)、[plane-clearing-bridge-check.json](plane-clearing-bridge-check.json) | 两个不等耦合森林的 21 个剩余状态、111 项联合记录和 60 项 quartic 归一化；独立自旋例子只作预算校准 |
+
+二者均对全部整数电流重数解析求和，再用有理数精确计算；没有截断电流、临界模拟或拟合。它们不认证临界非高斯性、尺度统一概率或无限历史。其他新增结论由解析证明与独立复核承担，没有为可直接重算的代数再写镜像测试，也没有重跑旧批次已经闭合的枚举。
+
+审查中修正并读回的事项包括：边界六项来源属于 unit 3.3.3；Gaussian 平均使用正向热算子而无偏估计使用逆算子；残余场是有界局部函数的加权和；接触偏置适用于全部尺度而统一 mark-hit 条件需要选定尺度。平方一致可积、完整场律、随机补偿子和有限外盒极限的未解范围均保留。
+
+[batch-9-sources.json](../input/batch-9-sources.json) 保存 29 项固定同行文件、5 项主要文献及阅读／采用边界。[late-batch-9-refresh.md](../work/late-batch-9-refresh.md) 分别记录真实 erasure 预测、vacuum 时钟变差、计数偏置和 retained-cover 失败的新证据；没有把 compact source 的陈述默认为完整 Gaussian 源。
+
+[review-batch-9.md](../work/review-batch-9.md) 核对入口、状态、日志和来源转录。最终 [batch-9-manifest.json](batch-9-manifest.json) 记录本批提交时的研究文件 SHA256、Git blob、JSON/Python 语法、相对链接、控制字符及数学定界检查，快照自身不作自哈希。后续发表回执另存，旧数学快照继续保持原字节。
+
+新增证书的消失上界不等于真实第四亏损趋零；实际白噪声因子位于偶键场；边界尾界不提供保留非线性响应的正下界。完整原题仍未解决。
+
+
+发布前另有六份同行新稿的全文定向阅读，记录于 [batch-9-publication-refresh.json](../input/batch-9-publication-refresh.json) 和三份 late-cubic／late-heat-scale／late-sparse-observation 重构。原来源计数29+5保持不变。根任务另全文读取三份重构，核对 cubic 的 cutoff 代价与分数调和量词、空间热的两种 positivity 用法及条件端点律、稀疏观测的实际非负源和变分后验上界。集成审查发现稀疏观测 \(\rho\) 须写明非零，已补回；cubic 的 \(V_f\) 另明确为反射 covariance。未把这次有界阅读改记为完整历史链或额外临界定理。

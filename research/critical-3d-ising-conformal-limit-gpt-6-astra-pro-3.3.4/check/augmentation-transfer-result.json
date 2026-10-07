@@ -1,0 +1,121 @@
+{
+  "status": "PASS",
+  "arithmetic": "exact rational",
+  "current_state": "zero / positive even / odd; all multiplicities analytically summed",
+  "model": [
+    {
+      "graph": "path",
+      "vertex_count": 4,
+      "exp_coupling": [
+        [
+          0,
+          1,
+          "2"
+        ],
+        [
+          1,
+          2,
+          "3/2"
+        ],
+        [
+          2,
+          3,
+          "5/4"
+        ]
+      ],
+      "source": [
+        "1",
+        "2",
+        "1",
+        "3"
+      ],
+      "rn_checks": 175,
+      "weighted_exchange_checks": 78,
+      "three_step_checks": 66,
+      "w_ge_one_checks": 175,
+      "root_pair_checks_including_repeated_root": 16,
+      "delta": "144081413/265242757",
+      "augmented_intersection": "6312081348941/11146826862925",
+      "interaction_penalty": "257059967616/11146826862925",
+      "wrong_W_in_place_of_W_squared_residual": "8576221312/706871947405"
+    },
+    {
+      "graph": "cycle_with_chord",
+      "vertex_count": 4,
+      "exp_coupling": [
+        [
+          0,
+          1,
+          "2"
+        ],
+        [
+          1,
+          2,
+          "3/2"
+        ],
+        [
+          2,
+          3,
+          "5/4"
+        ],
+        [
+          3,
+          0,
+          "4/3"
+        ],
+        [
+          0,
+          2,
+          "7/6"
+        ]
+      ],
+      "source": [
+        "1",
+        "2",
+        "1",
+        "0"
+      ],
+      "rn_checks": 174,
+      "weighted_exchange_checks": 89,
+      "three_step_checks": 61,
+      "w_ge_one_checks": 174,
+      "root_pair_checks_including_repeated_root": 16,
+      "delta": "107871853721/126698266809",
+      "augmented_intersection": "1780390413139463939377/1977391059013339666225",
+      "interaction_penalty": "871423638775623451168/17796519531120056996025",
+      "wrong_W_in_place_of_W_squared_residual": "22005338597984/804823897051035"
+    },
+    {
+      "graph": "disconnected",
+      "vertex_count": 4,
+      "exp_coupling": [
+        [
+          0,
+          1,
+          "2"
+        ],
+        [
+          2,
+          3,
+          "3/2"
+        ]
+      ],
+      "source": [
+        "1",
+        "0",
+        "2",
+        "1"
+      ],
+      "rn_checks": 174,
+      "weighted_exchange_checks": 52,
+      "three_step_checks": 39,
+      "w_ge_one_checks": 174,
+      "root_pair_checks_including_repeated_root": 16,
+      "delta": "3121/4802",
+      "augmented_intersection": "77407/115934",
+      "interaction_penalty": "7200/405769",
+      "wrong_W_in_place_of_W_squared_residual": "288/31213"
+    }
+  ],
+  "scope": "Finite free ferromagnetic graphs only; no critical-lattice estimate or uniform growing-scale claim."
+}

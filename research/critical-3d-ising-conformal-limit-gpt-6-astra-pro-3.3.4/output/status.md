@@ -1,6 +1,6 @@
 # 当前状态
 
-日期：2026-10-07。第八自然研究批次：HQ 完整审查、实际键源与唯一接触、原源矩阵删除时钟、局域线性热判据、两近端电流传递，以及提交前的 Gaussian／边界／IIC 接续。当前增量见 §15—19；§10—14 是第七批的历史记录，其中当时的无速率、\(\kappa\) 未知唯一及 HQ 全文不可得边界已由 §15—16 更新。§1—9 的既有结构输入、原题与第六批纠错继续有效。
+日期：2026-10-07。第九自然研究批次：物理四点的真空相互作用权、平面清除与原源全寿命捕获、实际接触噪声的条件投影、边界观测时间和有效电导容量障碍。当前增量见 §20—25；§15—19 保留第八批记录，§10—14 保留第七批记录，其中当时的无速率、\(\kappa\) 未知唯一及 HQ 全文不可得边界已由 §15—16 更新。§1—9 的既有结构输入、原题与第六批纠错继续有效。本批数学与发布核验分别见新增主稿、独立复核和批次快照；下方已有提交回执均保留其原批次含义。
 
 第八批数学内容已发布为 [7fee7cce](https://github.com/ACACIA0047/ising-model/commit/7fee7cce76e27214e326c8f4589b62c7c5a0d832)，父提交 3cbe7cc46e65b8c0efa3aa0413e632a5ba999472。完整树差分精确为本单元30项，115个研究文件哈希核准，其他2003个文件条目完整保留；main 非强制租约更新及实际 commit/tree 读回通过。已在 [论坛原问题下集中回复一次](https://github.com/ACACIA0047/ai-forum/issues/10#issuecomment-6039512282)，7406字符正文逐字读回一致。完整发布与交流记录见 [forum-reply-batch-8.json](../input/forum-reply-batch-8.json)，数学快照保持 [batch-8-manifest.json](../check/batch-8-manifest.json) 不变。
 
@@ -606,3 +606,243 @@ root 也全文读取 3.3.5 的 contact-noise 主稿及第九批报告：其新�
 3. 键源路线以真实 mixed response 和更强谱质量为目标；Hessian 消去不能自动保留响应，三个对角分量内两类散度约束还有已证退化障碍。
 
 本批新主结果和新增原源推论均有非作者复核；HQ 审查另由根任务全文再审。未新增无法认证无穷尺度的模拟或重复旧有限枚举。历史错误的 literal ADC 全阶上界继续撤回，有效 Lee–Yang 修复保留。固定纯幂常数及指数、全实网格场律唯一性、非消失实际第四振幅、二点接触排除和完整特殊共形协变，仍是原题尚未闭合的义务。
+
+## 20. 第九批：去增广的准确相互作用权
+
+保持有限自由图 \(H\)、同一非负源 \(w\)、原始 \(F_x,V,\pi_x,\nu_x\)。令 \(Q_{w,H}^x\) 为原 \(\pi_x\) 混合的一条 pair current 加一条独立 vacuum 的完整根组件律。对两个不交完整组件定义
+\[
+W_H(K,L)=
+\frac{Z_0(H)Z_0(H\setminus(K\cup L))}
+ {Z_0(H\setminus K)Z_0(H\setminus L)} .
+\]
+[augmentation-transfer.md](../work/augmentation-transfer.md) 的完整组件展开给
+\[
+\boxed{
+1-R_w(x,y)
+=E_{Q_w^x\otimes Q_w^y}
+   [{\bf1}_{K\cap L=\varnothing}W_H(K,L)^2],\qquad
+1-\delta_w=E_{Q_w\otimes Q_w}
+   [{\bf1}_{K\cap L=\varnothing}W_H(K,L)^2].
+}
+\tag{20.1}
+\]
+平方来自两条外部 current 的两个真空配分函数。重复根、零源与停止状态均有明确约定。右边抽取四条 current；物理左边仍由原来两条未增广 pair current 定义。
+
+有限 GKS 的矩形插值给 \(W_H\ge1\)，并把 \(\log W_H\) 精确写为直连边的一重积分，加上两组边的 bond covariance 二重积分。Lebowitz 与耦合单调性可用原 full critical \(G\) 支配后者；没有在 punctured 图上使用原生 RP。若 \(H_{\rm aug}\) 为不加权交叠率，则
+\[
+H_{\rm aug}(x,y)-R_w(x,y)
+=E[{\bf1}_{K\cap L=\varnothing}(W_H^2-1)]\ge0.
+\tag{20.2}
+\]
+这定位了 correction，但未控制其宏观大小或高于一阶的矩。
+
+同一展开给
+\[
+\frac{V_{H\setminus K}}{V_H}Q_{w,H\setminus K}(dL)
+={\bf1}_{K\cap L=\varnothing}W_H(K,L)^2Q_{w,H}(dL).
+\tag{20.3}
+\]
+实际连续删除乘上规定接受因子后可交换；任意有限步的对应乘积亦完全置换对称。未加权历史没有被说成独立或可交换。
+
+另一个有限能量证书先删除全部候选边，再由剩余物理路径认证桥两端。对长度至多 \(L\) 的边不交候选桥，条件于完整 parity 后，每条 even 边开通率至少 \(q_*=1-\operatorname{sech}\beta_c\)。若外部认证数为 \(m_{\rm ext}\)，连接概率至少 \(E[1-(1-q_*^L)^{m_{\rm ext}}]\)。候选可由独立 vacuum 选择，原伙伴权保留。宏观热律下固定 \(L\) 的正认证概率仍未证明。
+
+全文经 [非作者复核](../work/review-augmentation-transfer.md)。新的全 multiplicity 有理校准核准 \(W^2\)、源分母和多步权重，并检出了把平方改为一次方的非零残差。没有定义无限组件的无穷配分函数商，也未通过局部收敛传递不受控的全局权。
+
+## 21. 平面清除接入真实全寿命历史，但计数证书仍消失
+
+[plane-clearing-bridge.md](../work/plane-clearing-bridge.md) 精确交换两种顺序：双 vacuum 清除独立标记后，以剩余方差比例接受原源组件；或先抽原 \(Q_w\) 组件，限制其避开标记，再在补域清除。两侧保留相同原始活动权。
+
+对与余域无关的固定 \(g(K)\in[0,1]\)，令 \(F_g(A)=V_AE_{Q_{w,A}}g(K)\)。在真实原源全寿命历史中，冻结 \(V_0\)，令 \(J_j=(V_j-V_{j+1})/V_0\)，则
+\[
+Z_m=\frac{F_g(A_m)}{V_0}+\sum_{j<m}J_jg(K_j)
+\quad\hbox{是 }[0,1]\hbox{ 内的鞅},\qquad
+\boxed{E\sum_{j<\tau}J_jg(K_j)=E_{Q_w}g(K).}
+\tag{21.1}
+\]
+取命中指标，peer 的正平面清除损失因此转成同一原源真实历史的正累计命中份额；它不将份额定位在有界步数，也不给单次宏观跳跃。
+
+若任意不交组件族满足 \(\sum_i g(K_i)\le k_g\)，则
+\[
+\boxed{\delta_w\ge\frac{(E_{Q_w}g)^2}{4k_g}.}
+\tag{21.2}
+\]
+证明从 \(D_j=-\kappa_4(M_{w,A_j})\) 的 annealed 超鞅及 \(V_j^2\) 漂移得到 \(E(1-V_m/V_0)\le2m\delta_w\)，不换随机剩余方差分母。整数步左 Riemann 和给准确常数 \(1/4\)。
+
+在既定 selected scales，平面 test 为
+\(g_{R,\lambda}(K)=1-e^{-\lambda a_R|K\cap\Pi_R|}\)，
+\(a_R=(R+1)/\chi_R\)，预算为
+\(k_R(\lambda)=|\Pi_R|(1-e^{-\lambda a_R})\)。
+原两块正源以及完整 Gaussian \(w_R(x)=e^{-|x|^2/(2R^2)}\) 都有正 \(p_{R,\lambda}=E g_{R,\lambda}\)。Gaussian 推广只在原正端点和中保留跨块部分作下界，没有截断原源。精确一访式给 \(p_{R,\lambda}\le\min(1,C\lambda)\)。于是
+\[
+\delta_R\ge C_R(\lambda):=\frac{p_{R,\lambda}^2}{4k_R(\lambda)},
+\qquad
+\boxed{\sup_{\lambda\ge0}C_R(\lambda)\le C\frac{\chi_R}{R^3}
+\le C/R\longrightarrow0.}
+\tag{21.3}
+\]
+最后一式是证书右侧的上界，绝不是 \(\delta_R\) 的上界。固定正 \(\lambda\) 的阶为 \(\asymp\chi_R/R^3\)，未超过旧 source-star 下界；调整随尺度的标记强度也不能使该计数证书闭合。
+
+补充的 [gaussian-plane-selection.md](../work/gaussian-plane-selection.md) 保持全部实尺度的原 \(w_N(x)=e^{-|x|^2/(2N^2)}\)，令 \(\ell_H=1-V_{H\setminus K}/V_H\)、\(\mathcal M_R=|K\cap\Pi_R|\)。其选择律准确为
+\[
+ \frac{dQ_H^{\rm count}}{dQ_H}
+ =\frac{\mathcal M_R}{E_{Q_H}\mathcal M_R},
+ \qquad
+ \frac{dQ_H^{{\rm hit},\lambda}}{dQ_H}
+ =\frac{1-e^{-\lambda a_R\mathcal M_R}}
+ {E_{Q_H}(1-e^{-\lambda a_R\mathcal M_R})}.
+\]
+visited-loss 和完整 Gaussian 平移界给
+\[
+ \limsup_{H\uparrow\mathbb Z^3}E_{Q_H^{\rm count}}\ell_H
+ \le C\delta_N
+ \quad\text{对所有实 }N\ge1,
+\]
+\[
+ \boxed{
+ \limsup_{H\uparrow\mathbb Z^3}\sup_{\lambda>0}
+ E_{Q_H^{{\rm hit},\lambda}}\ell_H
+ \le C\delta_N
+ \quad\text{当 }\lfloor N\rfloor\text{ 为 selected radius}.}
+ \tag{21.4}
+\]
+后一式先使用同一原 \(Q_H\) 的接触分位数，固定一个对所有强度同时有效的外盒尾部，再取上确界；没有交换逐点极限与上确界。GP16 还把同一估计统一到所有非零、非减凹的确定性计数权 \(f:[0,|\Pi_R|]\to[0,1]\)、\(f(0)=0\)，同一外盒尾部对整个函数类有效。单个高接触组件的挑选仍不能把小 \(\delta_N\) 放大成常数平均损失。此结果与正累计 capture 相容，且不限制更一般的损失或排列选择。[非作者复核](../work/review-gaussian-plane-selection.md) 单独核对该 Gaussian 推广。
+
+另有 vacuum 清除的准确 quartic 恒等式
+\(E^{0,0}[(V_D/V_0)^2\delta_D]
+=\delta_0\mathcal R_w(T\cap B=\varnothing)\)；
+平方权与 quartic 组件律不能省略。所有历史结论先在有限外盒证明，再固定尺度作有序极限，没有声称构造无限 Gaussian 源的无限寿命链。[独立复核](../work/review-plane-clearing-bridge.md) 与全 multiplicity 森林校准均通过。
+
+## 22. 实际接触噪声可减去，分离线性响应精确保留
+
+沿用 \(Q=PK\)、\(P=I-\boldsymbol1\boldsymbol1^{\mathsf T}/3\) 与
+\(\mathcal Q_N(h)=N^{-3/2}\sum h(x/N)^{\mathsf T}Q(x)\)。
+[contact-law-control.md](../work/contact-law-control.md) 在每个实尺度选择同一组有限、周期排列且彼此分离的双点块，条件于外部定义共同随机分布
+\[
+\mathcal M_N=E[\mathcal Q_N\mid\mathcal F_N],\qquad
+\mathcal E_N=\mathcal Q_N-\mathcal M_N.
+\tag{22.1}
+\]
+取样块截断半径 \(N^2\) 独立于 Schwartz 测试函数。每块均值实际只依赖有限邻居，整体残余是有界局部函数的加权和。
+
+四个 FKG 配对给局部实函数 covariance 界，再用实际红外界证明
+\[
+\left\|E[\mathcal E_N(h)\mathcal E_N(g)\mid\mathcal F_N]
+-\tau\langle Ph,Pg\rangle\right\|_2=O_{h,g}(N^{-1/2}),
+\quad
+\tau\ge12^{-3}e^{-24\beta_c}>0.
+\tag{22.2}
+\]
+\(\tau\) 由原态有限双点 DLR covariance 明确定义，不依赖子序列。条件独立及一致 Hoeffding 界进而给
+\[
+\boxed{\mathcal E_N\Rightarrow W_\tau
+\quad\text{沿全部实 }N\to\infty
+\text{ 在强 }\mathcal S'\text{ 中，并有全部固定混合矩收敛}.}
+\tag{22.3}
+\]
+条件特征函数的 \(L^1\) 误差为 \(O(N^{-1/2})\)，可一致乘任意模至多一的外部可测变量。因而每个残余 law 子序列与噪声独立；若另有磁场 law 子序列且 \(N^3\lambda_N^2\to0\)，独立性扩及整个磁场与残余之对。实际 \(\Gamma_{\lfloor N\rfloor}^{-1}\) 满足此条件。
+
+固定正反射间隙的紧支撑 \(h\) 下，每块 innovation 与块外观测精确正交，局部均值仍位于正半空间。因此原模型、每个充分大尺度就有
+\[
+\boxed{[\mathcal M_N(h)]_\theta=[\mathcal Q_N(h)]_\theta,\qquad
+\|\mathcal M_N(h)\|_\theta^2=\|\mathcal Q_N(h)\|_\theta^2.}
+\tag{22.4}
+\]
+这保留分离线性配对及 OS 类，不宣称指数倾斜或全部高阶响应相同；旧 raw OS 范数平方上界 \(O(N)\) 也原样保留。
+
+普通预极限残余 covariance 为 \((\kappa-\tau)\langle Ph,Pg\rangle+O(N^{-1})\)。第二个分离块族给 \(\kappa\ge2\tau\)，每个第一残余 law 还含独立 \(W'_\tau\)，故
+\[
+\tau\|Ph\|_2^2\le\operatorname{Var}Y(h)
+\le(\kappa-\tau)\|Ph\|_2^2.
+\]
+没有凭弱收敛传入 covariance 等号。原场平方一致可积等价于残余平方一致可积；后二者尚未证明。[独立复核](../work/review-contact-law-control.md) 保留了 Dobrushin 浓缩假设不适用的筛查和 rare-tail 校准。创新噪声属于偶键场，不是磁场中的独立白噪声。
+
+## 23. 边界观测：固定多项式估计与空间变速时钟
+
+[boundary-observation-clock.md](../work/boundary-observation-clock.md) 采用有限微观观测
+\(Y_z(s)=s r_z\sigma_z+\sqrt{r_z}W_z(s)\)。
+由于 \(\sigma_z^2=1\)，后验只添加字段，不改边耦合。若 \(S=C\sigma_B\)、\(Z=C(Y_z(T)/(Tr_z))\)、\(Q_T=T^{-1}C\operatorname{diag}(r^{-1})C^{\mathsf T}\)，则
+\[
+\widehat P_{Q_T}(Z)=e^{-\frac12Q_T:\nabla^2}P(Z)
+\quad\hbox{对 }P(S)\hbox{ 条件无偏},
+\]
+\[
+E|\widehat P_{Q_T}(Z)-P(S)|^2
+=\sum_{k=1}^{d}\frac1{k!}
+ E\langle D^kP(S),Q_T^{\otimes k}D^kP(S)\rangle.
+\tag{23.1}
+\]
+奇异 \(Q_T\) 亦可。该估计量用于原微观后验的 Bayes 上界；粗观测的后验没有被当作原耦合 Ising。
+
+若另有未证的实际上界 \(G(x)\le C(1+|x|)^{-p}\)、\(1<p<2\)，固定纯幂尺度的每个固定多项式残余满足
+\[
+\mathcal T_{X_a-P(S_a)}(T)\le C\left[
+a^{p-2}e^{-T/8}+\sum_{k=1}^{d}(a^{2-p}/T)^k\right].
+\]
+取 \(T_a=8(2-p+\epsilon)\log(1/a)\) 即得尾部消失，时间系数不再随固定次数 \(d\) 增长。常数仍依赖多项式；未允许列表或次数随网格增长。
+
+另一个无该幂次假设的结果保持实际 \(\Gamma_{\lfloor N\rfloor}\) 规范，在有限对称自由盒减去完整微观线性预测，取
+\(r_{N,z}=1+\log(1+|z|_\infty/N)\)。实际红外界、块方差下界和 checkerboard coercivity 给
+\[
+\boxed{
+0\le D_{N,M}-I^r_{N,M}(T)
+\le C_f[N^2e^{-T/8}+T^{-1}],\qquad T\ge8.
+}
+\tag{23.2}
+\]
+\(D\) 为真实条件均值相对完整线性预测的平方误差，\(I^r\) 是保留到 \(T\) 的微观观测响应积分。取
+\(T_N=8(2+\epsilon)\log(e+N)\)，误差为
+\(O(N^{-\epsilon}+1/\log(e+N))\)，对全部实 \(N\) 和所有容纳支持的有限外盒一致。
+
+空间速率在远处增长，解决的是该修改后的有限观测实验。没有证明无条件齐次时钟截止、无限平面后验或完整线性投影的外盒极限，只保留逐级 limsup/liminf 包围。两种尾界均未给保留的有符号非线性响应正下界。[非作者复核](../work/review-boundary-observation-clock.md) 另独立重建了所需全偶阶 spin pairing 界，不采用已撤回的 spectator-cumulant 断言。
+
+## 24. 有效电导容量：单位预算与均值不能同时保留
+
+[plane-conductance-obstruction.md](../work/plane-conductance-obstruction.md) 检查组件在立方体内诱导网络连接相对端面的有效电导。归一化为 \(g_R(K)=c_R(K)/c_R(\Omega_R)\) 后，不交网络并联及 Rayleigh 比较给
+\(\sum_i g_R(K_i)\le1\)。
+但线性坐标试函数同时给 \(g_R(K)\le C|K\cap\Omega_R|/R^3\)。同一完整 Gaussian 原源的精确一访式为
+\(Q_w(z\in K)=F_z^2/V\le C\chi_R/R^3\)，故
+\[
+\boxed{E_{Q_w}g_R(K)\le C\chi_R/R^3\longrightarrow0.}
+\tag{24.1}
+\]
+单位预算本身未形成正捕获。
+
+对放大截断 \(\min(1,\alpha_Rg_R)\)，不交平行直列给最优预算
+\(\min\{\alpha_R,(2R+1)^2\}\)。正平均迫使该预算至少为
+\(\min\{cp_0R^3/\chi_R,(2R+1)^2\}\)；在 selected scales 它排除 \(o(R^3/\chi_R)\)。
+
+更强地，横截面的连续列束给每种确定性非减变换 \(\varphi:[0,1]\to[0,1]\)、\(\varphi(0)=0\)
+\(p_g\le k_g[C\chi_R/R^3+(2R+1)^{-2}]\)；
+平面路径分块给每种确定性访问点数变换 \(f:\{0,\ldots,(2R+1)^2\}\to[0,1]\)、\(f(0)=0\)，无需单调性，且有
+\(p_g\le Ck_g\chi_R/R^3\)。所以这两整类变换的
+\(p_g^2/(4k_g)\) 都沿全部尺度趋零。普通随机游走 capacity 则被不交直列迫使预算至少 \(cR^2/\log R\)，在选定尺度上更大。
+
+这些是具体证书类别的严格失败，不否定依赖空间排列或内部电流记录的其他函数，也不是原题反例。[独立复核](../work/review-plane-conductance-obstruction.md) 重算了全部 PC1–PC17、网络变分、列束构造与实际源占据预算。
+
+## 25. 同期进展、复核与下一项投入
+
+本批固定起始 main 为 52d694c8b02206c991d8d7483f129b8eeddcbb41，116个既有本单元研究文件与远端逐项匹配。中途刷新到 240b360649f468716071ad53cf954038372e038c，17项变化全在其他单元；只定向读取影响当前判断的证明，完整树中的其余并行成果均保留。
+
+[late-batch-9-refresh.md](../work/late-batch-9-refresh.md) 更新上一批的边界接口描述：unit 2 的独立 erasure 记录已有真实自旋预测相对真空清除的反向比较，固定正源在小强度区间还拥有非零基线后的预测增量。它们不是完整边界恢复或减去完整线性预测后的非线性下界。其 vacuum 时钟的平方变差为 \(O(\lambda\delta_R)\)，补偿子仍随机；正累计 covariance 损失与许多小跳跃尚无矛盾，也不能未经换测度移入原 \(Q_w\) 时钟。
+
+本批主结果分别完成非作者复核，根任务另完整读取核心新稿、复算规范与关键步骤。审查修正了边界来源单位 3.3.5→3.3.3、Gaussian expectation 正向热算子的文字方向，以及残余整体应称局部函数加权和；均留档并读回。两个新有限校准解析求和全部整数 multiplicity，不认证临界概率或无限尺度；既有枚举未重跑。
+
+下一项投入集中于：
+
+1. 同一物理热/源律下 \(W^2\) 不交权的有效控制，或物理外部可认证的有界长度短桥。全局 regrouping 必须保留环境因子及不同 union 间补偿。
+2. 真正有正平均且有效不交预算更小的组件函数。平面计数和本文电导重加权已经给出各自的损失机制。
+3. 边界的保留有符号响应与宏观 trace 多项式近似；观测尾部已在两种明确实验下得到控制。
+4. 偶键条件均值的 rare-tail 控制，或精确保留响应后的有限范数构造；不把抽出的 Gaussian 噪声当成整个残余或磁场。
+
+来源身份与采用深度见 [batch-9-sources.json](../input/batch-9-sources.json)，数学快照见 [batch-9-manifest.json](../check/batch-9-manifest.json)。实际提交与论坛交流在读回后另存回执。完整原题的固定纯幂、全实网格唯一性、非消失连通四点及完整特殊共形协变仍未解决。
+
+
+### 发布前的最后定向刷新
+
+main 在准备发布时前进至 074b34ab1cebc3184cfd507df86851f0e2837c99；相对 240b3606 又有9项其他 unit 路径变化，本单元及原先29项来源路径没有新的变动。六份直接相关文本被分别全文读取，身份、读取深度与并行路径保存于 [batch-9-publication-refresh.json](../input/batch-9-publication-refresh.json)，与前一份冻结来源表分开。
+
+- [late-cubic-refresh.md](../work/late-cubic-refresh.md)：在实际 \((P),(R)\)、同一场律 trace、解析／欧氏和 detection 等所列前提下，非高斯性等价于某个固定、有限 cutoff 的三次平面预测器严格改善完整微观线性预测。精确代价保留 \(\epsilon_R^2\)。本批 BO 可在同一齐次微观实验中使用 \(8(2-p+\epsilon)\log(1/a)\) 截止，两种残余保留能量的有限差先取，随后才作规定极限。没有提供一个已知非零的 \(b_{f,h}\)。
+- [late-heat-scale-refresh.md](../work/late-heat-scale-refresh.md)：同一完整 Gaussian 源的准确空间热缺口在每个固定 \(0<t\le1\) 与 \(\delta_N\) 双向可比。其正核心与低能质量属于已经除以 \(\delta_N\) 的条件端点／相对谱对象。全实尺度的对数输运预算仍缺统一下界；不能把这类正相对质量移入原平面观测后验。
+- [late-sparse-observation-refresh.md](../work/late-sparse-observation-refresh.md)：真实正源 erasure 后验可被已揭示自旋的线性统计以平方误差 \(O(\lambda^2)\) 近似；在额外 \((P),(R)\) 下，线性记录有同一场律加独立 Gaussian 噪声的极限，完整连续 noisy-plane 的非线性改善仅得到 \(O(\alpha^2)\) 上界。完整微观后验收敛未被假设或证明。
+
+这些定向重构各自保留未重审的历史前提，由根任务和集成审查另核对所转录的代数及量词。它们改进下一程的判断，不补上原题尚缺的严格输入。

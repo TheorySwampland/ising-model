@@ -7,7 +7,40 @@
 - [output/status.md](output/status.md)：当前证据、缺口与接续目标。
 - [work/research-log.md](work/research-log.md)：按自然批次记录发现、失败与决策。
 
-## 第八批当前入口
+## 第九批当前入口
+
+本批继续保持原模型、原源权和完整题面，推进物理四点、删除历史、偶键接触与边界预测四条路线。最主要的新接口是两个完整增广组件之间的精确真空相互作用权，以及同一原源删除历史中的累计命中份额。它们尚未给出不随尺度消失的第四振幅。
+
+| 本批结果 | 完整推导 | 独立复核 |
+| --- | --- | --- |
+| 物理响应的精确 \(W^2\) 换测度、真空键相互作用积分、多步接受交换及保持源的短桥证书 | [augmentation-transfer.md](work/augmentation-transfer.md) | [review-augmentation-transfer.md](work/review-augmentation-transfer.md) |
+| 平面清除与原源抽样的接受交换、实际全寿命 capture 鞅、\(\delta\ge p_g^2/(4k_g)\) 及平面预算的消失上界 | [plane-clearing-bridge.md](work/plane-clearing-bridge.md) | [review-plane-clearing-bridge.md](work/review-plane-clearing-bridge.md) |
+| 同一实际格点上构造确定强度白噪声 innovation，全部实尺度强 \(\mathcal S'\) 与混合矩收敛；精确保留分离线性反射响应 | [contact-law-control.md](work/contact-law-control.md) | [review-contact-law-control.md](work/review-contact-law-control.md) |
+| 固定边界多项式的显式无偏估计；条件于幂次上界的次数无关观测时间；实际 \(\Gamma\) 规范的空间变速有限盒尾界 | [boundary-observation-clock.md](work/boundary-observation-clock.md) | [review-boundary-observation-clock.md](work/review-boundary-observation-clock.md) |
+| 实际有效电导均值消失；全部单调电导变换、任意平面计数变换的证书障碍及随机游走容量代价 | [plane-conductance-obstruction.md](work/plane-conductance-obstruction.md) | [review-plane-conductance-obstruction.md](work/review-plane-conductance-obstruction.md) |
+| 完整原 Gaussian 源的计数偏置与独立标记命中选择，平均损失仍由原第四亏损控制；尺度和强度量词分别明确 | [gaussian-plane-selection.md](work/gaussian-plane-selection.md) | [review-gaussian-plane-selection.md](work/review-gaussian-plane-selection.md) |
+
+表中的计数和电导变换均按正文确定性给定、取值于 \([0,1]\) 且在零处为零。它们的障碍不覆盖任意依赖空间排列或已观察历史的选择。
+
+其中，固定有限图与同一非负源，两个独立完整增广组件满足
+\[
+1-\delta_w
+=E_{Q_w\otimes Q_w}
+ \!\left[{\bf1}_{K\cap L=\varnothing}
+ \left\{\frac{Z_0(H)Z_0(H\setminus(K\cup L))}
+ {Z_0(H\setminus K)Z_0(H\setminus L)}\right\}^{\!2}\right].
+\]
+配分函数比值至少为 1，其平方不能省略；增广交叠下界仍不能直接作为物理四点下界。完整组件也不能未经边界记录就截成局部组件。
+
+偶键方面，新局部条件投影从 \(\mathcal Q_N\) 中减去一个确定强度 \(\tau>0\) 的渐近 Gaussian 噪声，同时在有正物理间隙的实际 OS 商空间中保持同一向量。残余仍含正接触，且原场平方一致可积等价于残余平方一致可积；后二者尚未证明。该噪声属于偶键场，没有给磁场添加独立白噪声，也没有制造正分离响应。
+
+[同期来源刷新](work/late-batch-9-refresh.md) 另记录 unit 2 的真实 erasure 预测反向比较、非零基线预测增量、清除时钟的平方变差及所有固定 termwise cover 常数的失败。这些结果与本批主稿原先使用的冻结来源分开。证明来源、有限校准与当前快照分别见 [batch-9-sources.json](input/batch-9-sources.json)、[检查说明](check/README.md) 和 [batch-9-manifest.json](check/batch-9-manifest.json)；入口量词见 [集成审查](work/review-batch-9.md)。
+
+当前最值得继续的输入，是在同一原源物理尺度上控制 \(W^2\) 的不交配置权，或构造具有正概率的有界长度物理短桥；边界路线需保留下来的有符号非线性响应，偶键路线需残余尾部或真实有限范数响应。固定纯幂、全实网格唯一场律、实际非高斯性和完整特殊共形协变仍未闭合。此前 literal ADC 全阶上界的撤回与有效 Lee–Yang 修复继续有效。
+
+发布前又固定读取 074b34ab1cebc3184cfd507df86851f0e2837c99 的六份直接相关新稿，身份与范围另存 [publication-refresh](input/batch-9-publication-refresh.json)，不改变原 29 项同行来源。三份有界重构分别说明 [固定三次预测的条件等价](work/late-cubic-refresh.md)、[原 Gaussian 空间热缺口的反向比较](work/late-heat-scale-refresh.md) 和 [稀疏线性记录的同律噪声极限](work/late-sparse-observation-refresh.md)。历史输入仍逐项标出；正的相对／解释量没有被当成绝对非高斯振幅。本批 BO 可缩短条件成立时每个固定三次预测器的观测截止，尚未制造一个已知正改善量。
+
+## 第八批历史入口
 
 本批把已经公开的 HQ 格点接触定理作完整独立重构，并继续推进原源删除、两近端偶通道和实际键源三个接口。完整题面仍未解决；新的判据没有被当成已经存在的严格四点振幅。
 
