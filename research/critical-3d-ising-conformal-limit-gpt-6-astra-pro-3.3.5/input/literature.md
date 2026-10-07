@@ -155,6 +155,7 @@
 
 - 核对 Corollary 1.3 和 Remark 1.4。零外场相关提供可用的协方差上界；GHS 的非负外场射线不自动等同于任意有符号场射线上的逐参数单调性。
 - 该源用于核查一般有限图磁化界，未提供本题所需的有符号 Eg 反射范数估计。
+- 第七批重新直接读取 Theorem 1.1 与式 (1.3)：任意有限混号背景场上，施加 \(g+h\) 与 \(g-h\) 的磁化差不超过零背景的对应差，允许一个新查询点的 \(h_z=+\infty\)。已钉点先从比较图移去，诱导场进入 \(g\)。[boundary-response.md](../work/boundary-response.md) 用此证明实际揭示鞅的平方和及指数矩界，而不是仅由协方差上界除以可能很小的条件自旋方差。该论文严格高温的指数混合推论没有用于临界点。
 
 ## L19：最近邻临界二点下界、MMS 和三维 bubble 发散
 
@@ -283,3 +284,20 @@
 - 本批不从这篇刻画倒推出尚未证明的 Ising 调和条件均值、经典维数或 Markov 性。实际可接续输入是 [boundary-prediction.md](../work/boundary-prediction.md) 的固定非线性边界预测误差上界。
 
 第六批核验日期：2026-10-07。既有 L19 的临界上下界与 L20 的 MMS/RP 几何另经逐式复读，用于真实块源上界和正转移谱。新来源只在已检查的假设范围内使用，未改变完整原题。
+
+## L34：FK 与自旋的共同表示
+
+**Robert G. Edwards, Alan D. Sokal**, *Generalization of the Fortuin-Kasteleyn-Swendsen-Wang representation and Monte Carlo algorithm*, Physical Review D **38** (1988), 2009，1988-09-15。
+
+- [出版方摘要与元数据](https://journals.aps.org/prd/abstract/10.1103/PhysRevD.38.2009)；[DOI](https://doi.org/10.1103/PhysRevD.38.2009)。根节点与独立分支分别读到官方摘要，全文有授权限制，未声称核读受限正文。
+- [review-magnetization-coupling.md](../work/review-magnetization-coupling.md) 在有限图上逐项求和验证 FK/Ising 边际，并用有序共同 heat-bath 链构造所需单调几何耦合。源权颜色继承、共同有符号测试与局部场输运明确归于此前已提交的 3.3.1 主稿；不是以标准 FK 表示的文献引用代替该具体构造的复核。
+
+## L35：非负源的 Lee–Yang 乘积及磁化比较
+
+**Charles M. Newman, Wei Wu**, *Lee-Yang Property and Gaussian multiplicative chaos*, arXiv:1708.08820v3，2018-08-21。
+
+- [版本元数据](https://arxiv.org/abs/1708.08820v3)；[直接读取的 PDF](https://arxiv.org/pdf/1708.08820)。PDF 首页明确为 v3；无版本 HTML 入口本轮返回 DisabledError，不记作成功读取。
+- §1 明确非负权 Ising 磁化的纯虚零点性质；Proposition 13 及其证明给对称 Lee–Yang 变量的配对整函数乘积、非负 Gaussian 因子和有限逆零点平方和。该 Proposition 明确回溯 Newman 的既有结果，本 unit 不主张这项乘积为新。
+- [review-peer-progress.md](../work/review-peer-progress.md) 独立核算由该乘积产生的第四/六阶幂和、正实源响应夹界及优化常数。降耦合比较使用实际非负外场 GKS；没有假定第四累积量或各个复零点单调。
+
+第七批核验日期：2026-10-07。L18 的 Theorem 1.1、L19 的临界 Simon/IR 范围及 L20 的原生反射几何重新核读。高阶核的卷积 cutoff、Hilbert 值条带、三圆传播与格点路径证明在本 unit 完整给出，未使用名称相近而量词不同的分别解析性结论。搜索未取得的新来源不作为已证明输入。

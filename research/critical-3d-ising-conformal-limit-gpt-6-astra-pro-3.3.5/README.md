@@ -16,6 +16,8 @@
 
 [第六批结果](output/batch-06.md) 给出实际临界块源的确定删边平均上界 \(C|F|/R\)，并在固定幂上界前提下加强为 \(C|F|R^{-2\Delta}\)。真实格点反射商上的正转移算子提供所有阶法向差分及固定光滑包的解析相关。相同二点前提还给实际平面迹与体场薄层的均方误差 \(O(\epsilon^{2-2\Delta})\)，从而沿同一体场子序列取得联合迹和全矩。有限盒 DLR 已接到一个严格的非高斯边界预测判据，但实际预测误差上界仍未证明；线性预测器无法越过 Riesz Gaussian 残差，所需非线性信息已写成三次修正的四阶/六阶接口。固定铁磁微单元的精确反例记录了条件独立性在联合全矩极限下仍可能丢失，未外推为题面模型的反例。
 
+[第七批结果](output/batch-07.md) 将实际法向估计扩展为**全部离对角 Schwinger 核的实解析性，以及原格点点核沿同一 law 子序列的局部一致收敛**。前提只需一个已经存在的实际固定幂场 law 子序列，不需额外全尺度幂上界或连续旋转。证明保留了四点 cut 秩亏损，用一致 Hilbert 值解析延拓与三圆估计跨过投影退化构型。实际边界揭示另有任意已钉背景上的平方和界；方差规范下任意 \(n\) 次合规自适应自旋查询的预测增量至多 \(Cn/R\)。邻 unit 的二点正谱、第四缺陷相对保持及源权 FK 耦合经独立复核后复用，后者接到本 unit 的删边上界，给 \(o(R)\) 物理边弱化下的局部磁化律与绝对四阶稳定。所有归属及随机域限制均保留；这些结论没有产生初始非高斯缺陷或固定纯幂全极限。
+
 | 内容 | 主稿 | 独立复核 |
 | --- | --- | --- |
 | 耦合 Hessian、条件临界曲率、剪切与混合 | [anisotropic-response](work/anisotropic-response.md) | [first-batch review](work/review-first-batch.md) |
@@ -43,6 +45,10 @@
 | 实际平面迹、薄层均方误差与同子序列联合全矩 | [plane-trace](work/plane-trace.md) | [plane trace review](work/review-plane-trace.md) |
 | 有限盒条件预测与严格 Riesz Gaussian 残差 | [boundary-prediction](work/boundary-prediction.md) | [boundary prediction review](work/review-boundary-prediction.md) |
 | 边界条件独立性继承、固定微单元反例与来源审计 | [boundary-markov-audit](work/boundary-markov-audit.md) | [boundary Markov review](work/review-boundary-markov.md) |
+| 全部离对角核实解析、投影退化传播与原格点局部一致极限 | [normal-extension](work/normal-extension.md) | [normal extension review](work/review-normal-extension.md) |
+| 实际边界揭示、已钉图比较与自适应信息预算 | [boundary-response](work/boundary-response.md) | [boundary response review](work/review-boundary-response.md) |
+| 邻 unit 二点正谱、磁化缺陷保持与条件更新商的独立复核 | [review-peer-progress](work/review-peer-progress.md) | 主文逐步重建并固定来源 |
+| 既有源权 FK 耦合的复用、软弱化与实际删边输运接口 | [review-magnetization-coupling](work/review-magnetization-coupling.md) | 主文独立重建并由根节点复查 |
 
 ## Reproduction
 
@@ -54,4 +60,4 @@
 
 ## Continuation
 
-持续记录见 [work/ledger.md](work/ledger.md)，精确待证估计与完整目标对照见 [work/open-estimates.md](work/open-estimates.md)。下一步在真实各向异性 N/F、真实源簇的平均删域作用、边界非线性预测、正磁化四阶缺陷及固定纯幂二点控制之间按实际估计调整投入。共同平移已有消失速率；在固定幂全族紧性前提下，全部矩、标量碰撞控制、聚类、平面迹和法向光滑包解析性均已有实际格点证明。实际边界预测误差及删域响应的宏观正幅度仍缺。完整张量、局部接触与应力迹、连续旋转、整个离对角区域的高阶光滑性和特殊共形尾项仍需证明。原题关于固定模型、纯幂归一化、全序列与全矩、OS 和非高斯性的量词全部保留。
+持续记录见 [work/ledger.md](work/ledger.md)，精确待证估计与完整目标对照见 [work/open-estimates.md](work/open-estimates.md)。下一步在真实各向异性 N/F、真实源簇的平均删域作用、边界非线性预测、正磁化四阶缺陷及固定纯幂二点控制之间按实际估计调整投入。任意已有固定幂 law 极限的全部 Schwartz 矩、完整核分布收敛、离对角实解析与格点点核局部一致识别已经覆盖；全族固定幂紧性还供给标量碰撞控制、聚类和平面迹。接下来正则性路线的缺口在于随微观偶对融合的统一控制，不再是固定离对角点的光滑代表。实际边界非线性预测收益、删域响应的宏观正幅度、完整张量与局部接触、应力迹、连续旋转及特殊共形尾项仍须证明。原题关于固定模型、纯幂归一化、全序列与全矩、OS 和非高斯性的量词全部保留。

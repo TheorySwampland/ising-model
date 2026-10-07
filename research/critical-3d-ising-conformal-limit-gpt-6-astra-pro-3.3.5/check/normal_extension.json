@@ -1,0 +1,173 @@
+{
+  "status": "passed",
+  "arithmetic": "exact fractions; no floating point",
+  "normal_count_up_to_sign": 9,
+  "rectangle": {
+    "points": [
+      [
+        "-2",
+        "-1",
+        "0"
+      ],
+      [
+        "-2",
+        "1",
+        "0"
+      ],
+      [
+        "2",
+        "-1",
+        "0"
+      ],
+      [
+        "2",
+        "1",
+        "0"
+      ]
+    ],
+    "column_count_with_translations": 15,
+    "rank": 11,
+    "ambient_dimension": 12,
+    "null_covector": [
+      0,
+      0,
+      1,
+      0,
+      0,
+      -1,
+      0,
+      0,
+      -1,
+      0,
+      0,
+      1
+    ],
+    "null_covector_annihilates_every_column": true,
+    "rank_after_adding_null_covector": 12
+  },
+  "escape": {
+    "vector": [
+      -1,
+      -1,
+      -3,
+      1,
+      -1,
+      1,
+      -1,
+      1,
+      -1,
+      1,
+      1,
+      3
+    ],
+    "belongs_to_rectangle_cut_span": true,
+    "epsilon": "1/10",
+    "points": [
+      [
+        "-21/10",
+        "-11/10",
+        "-3/10"
+      ],
+      [
+        "-19/10",
+        "9/10",
+        "1/10"
+      ],
+      [
+        "19/10",
+        "-9/10",
+        "-1/10"
+      ],
+      [
+        "21/10",
+        "11/10",
+        "3/10"
+      ]
+    ],
+    "all_coordinate_projections_distinct": true,
+    "rank": 12
+  },
+  "cube_four_point_scan": {
+    "sample_count": 70,
+    "rank_histogram": {
+      "10": 6,
+      "11": 6,
+      "12": 58
+    },
+    "representative_per_rank": {
+      "10": [
+        [
+          "-1",
+          "-1",
+          "-1"
+        ],
+        [
+          "-1",
+          "-1",
+          "1"
+        ],
+        [
+          "-1",
+          "1",
+          "-1"
+        ],
+        [
+          "-1",
+          "1",
+          "1"
+        ]
+      ],
+      "11": [
+        [
+          "-1",
+          "-1",
+          "-1"
+        ],
+        [
+          "-1",
+          "-1",
+          "1"
+        ],
+        [
+          "1",
+          "1",
+          "-1"
+        ],
+        [
+          "1",
+          "1",
+          "1"
+        ]
+      ],
+      "12": [
+        [
+          "-1",
+          "-1",
+          "-1"
+        ],
+        [
+          "-1",
+          "-1",
+          "1"
+        ],
+        [
+          "-1",
+          "1",
+          "-1"
+        ],
+        [
+          "1",
+          "-1",
+          "-1"
+        ]
+      ]
+    },
+    "scope": "all 4-element subsets of the eight cube vertices only"
+  },
+  "two_point_scan": {
+    "sample_count": 124,
+    "every_rank_equals_six": true,
+    "scope": "nonzero displacements in {-2,-1,0,1,2}^3 only"
+  },
+  "limitation": "Finite checks do not establish a universal rank classification or any analytic regularity theorem."
+}
