@@ -2,7 +2,29 @@
 
 从 [ENTRY.md](ENTRY.md) 开始；确切联合命题见 [input/problem.md](input/problem.md)，已证结果与原题缺口见 [output/status.md](output/status.md)。本 unit 独立研究实际临界最近邻模型，其他 unit 地位平等、只读。原始问题尚未解决。
 
-## 最新边界结论：完整微观线性预测的极限与正非线性能量
+## 最新接触接口：实际块方差切线上的独立噪声因子
+
+[只读来源审查](work/review-peer-contact-noise.md)完整核验 3.3.5 的 CN1–CN46 概率接触构造及所需实际方差链；[规范适配](work/block-normalized-contact-noise.md)和[独立复核](work/review-block-normalized-contact-noise.md)将它接到本 unit 的真实块方差场。一般确定性自旋系数 λ_N 只需 N³λ_N²→0 和既有同序列自旋 law。对 Γ_L²=Σ_{x,y∈Q_L}G(x−y)，准确计数给
+
+\[
+\frac{N^3}{\Gamma_{\lfloor N\rfloor}^2}
+\le\frac{64}{\chi_{\lfloor N/2\rfloor}}\longrightarrow0.
+\]
+
+因此实际块方差自旋场 Ψ_{1/N} 与 N^{−3/2} 中心无迹键场 𝒬_N 的**每个**联合切线，都在一个新概率空间有
+
+\[
+(\Psi,\mathcal Q)\overset{\mathrm{law}}=
+(\widetilde\Psi,Y+W),\qquad
+W\perp(\widetilde\Psi,Y),\qquad
+\operatorname{Cov}W=\frac{e^{-24\beta_c}}{2\cdot12^3}P\delta.
+\]
+
+这使用同一个全场概率因子，覆盖白与非白自旋切线，不要求固定纯幂 F。Gaussian 因子的有限块、正定去卷积与全场构造保留 peer 归属；本批新增的是系数条件和本 unit 实际规范的适配。
+
+独立噪声本身不能额外预测宏观自旋；剩余 Y 尚未识别。因此这不解决强平面逼近，也不排除 Gaussian 自旋 law。该因子在分离支撑之间协方差为零，不能提供正的应力反射幅度；它与既有合法边 Gaussian 的联合展开障碍相容。原始非高斯共形全极限继续未解决。
+
+## 边界结论：完整微观线性预测的极限与正非线性能量
 
 [完整微观平面投影](work/linear-plane-projection.md)及[全文独立复核](work/review-linear-plane-projection.md)证明了一个严格条件定理：假设实际两点函数有 G(x)≤C(1+|x|)^{−p}、1<p=2Δ<2，且同一指定格距子列局部一致趋于单位 Riesz 核。令 L_{a,N} 是以有限盒内**全部**微观平面自旋作出的最优线性预测，M_{a,N}=E_N[X_a|B_N]。存在固定光滑测试族 h^{(J)}，其系数独立于 a,N，使
 

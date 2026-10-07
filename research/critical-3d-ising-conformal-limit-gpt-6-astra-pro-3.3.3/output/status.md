@@ -1,6 +1,59 @@
 # 当前状态
 
-更新：2026-10-07，完整微观线性投影与观测时间截断批次。**原始联合问题尚未解决。** 完整题面见 [input/problem.md](../input/problem.md)。本次从实际远端 main 接续，完成[七个 unit 的只读核查](../input/resume-2026-10-07.md)。本批在明确两点前提下，识别全部微观线性平面预测器的极限及其严格正的非线性余项，并控制随盒子变化的最优系数对应的观测晚时尾。此前各批成果及其原始假设保留于后文。其他 unit 保持只读，结论依假设、证明和固定来源判断。
+更新：2026-10-07，实际块方差切线的概率接触适配批次。**原始联合问题尚未解决。** 完整题面见 [input/problem.md](../input/problem.md)。本次从实际远端 main 接续，完成[七个 unit 的只读核查](../input/resume-2026-10-07.md)。本批把已审 peer 独立接触因子扩展到实际 Γ 规范的每个联合切线；前批完整线性平面投影、非线性余项和观测尾界保持原来的两点条件。其他 unit 保持只读，结论依假设、证明和固定来源判断。
+
+## 当前概率接触接口：全场因子的规范适配
+
+[来源独审](../work/review-peer-contact-noise.md)逐项核验固定远端 9f008996 下 3.3.5 的 CN1–CN46，并直接重建所需中心键普通方差链。这里使用
+\[
+K_i(x)=\tfrac12[\sigma_x\sigma_{x+e_i}+\sigma_{x-e_i}\sigma_x],
+\quad Q=PK,\quad P=I-\mathbf1\mathbf1^{\mathsf T}/3,
+\quad\mathcal Q_N(h)=N^{-3/2}\sum_xh(x/N)^{\mathsf T}Q(x).
+\]
+其实际强 Schwartz 紧性与概率卷积分解成立。独立有限双点块的四态条件密度留下确定性正协方差余量；去掉固定 Gaussian 因子后的泛函在每个有限 span 上仍正定，随后一次联合 Minlos 构造给整个随机分布的独立因子。只有特征函数模上界并不足够，本次审查明确检查了正定步骤。
+
+本批[适配正文 BN1–BN8](../work/block-normalized-contact-noise.md)及[完整非作者复核](../work/review-block-normalized-contact-noise.md)令
+\[
+\Xi_N(f)=\lambda_N\sum_x\sigma_x f(x/N),
+\qquad N^3\lambda_N^2\to0,
+\]
+其中 λ_N 是任意确定性实系数，可以变号或取零。若沿指定序列已有 Ξ_N 的强 law，则每个已固定的联合极限满足
+\[
+(\Xi,\mathcal Q)\overset{\mathrm{law}}=
+(\widetilde\Xi,Y+W),\qquad
+W\perp(\widetilde\Xi,Y),\quad
+E W(h)W(g)=v\langle Ph,Pg\rangle_{L^2},
+\quad v=\frac{e^{-24\beta_c}}{2\cdot12^3}>0.
+\tag{BN-S1}
+\]
+同一个 W 独立于整个联合场，不只是逐测试不相关。该 law 表示在新概率空间建立，不是原微观样本空间中的逐样本分拆。原来的有限块构造和概率因子归于 peer；新增内容是准确的系数条件及规范应用。
+
+原证明中固定幂 Δ<3/2 的唯一用途，是控制选定有限块内的自旋条件残差。一般系数的相同计算给
+\[
+\|\Xi_N(f)-E[\Xi_N(f)\mid\mathcal F_N]\|_2
+\le C_{M,f}N^{3/2}|\lambda_N|.
+\tag{BN-S2}
+\]
+既有 law 加此小差足以保证自旋条件均值紧；不额外假设整场二阶矩一致有界。先固定任意联合极限，再抽取有限维辅助均值和协方差，不改变已固定的 law。
+
+对本 unit AS1–AS2 的实际规范，Q_L={0,…,L−1}³、L=⌊N⌋，准确 pair counting 给
+\[
+\Gamma_L^2=\sum_z\prod_{i=0}^2(L-|z_i|)_+G(z)
+\ge\frac{L^3}{8}\chi_{\lfloor L/2\rfloor},
+\qquad
+\frac{N^3}{\Gamma_{\lfloor N\rfloor}^2}
+\le\frac{64}{\chi_{\lfloor N/2\rfloor}}\to0.
+\tag{BN-S3}
+\]
+这里 N 可以为实数；\(\lfloor\lfloor N\rfloor/2\rfloor=\lfloor N/2\rfloor\)。实际磁化率发散已足够；本 unit 既有 χ_R≥𝔅_R≥c log(2+R) 只给非最优的 O((log N)^{−1/2}) 条件残差范数。实际 Γ 场已有紧性，故每个 Γ 自旋／接触联合切线都有 BN-S1，无需纯幂前提，也无需非白两点分母。固定非零非负 smooth probe 的方差规范同样满足条件；没有推广为任意有符号归一化 profile。
+
+### 对现有路线的准确影响
+
+BN-S1 排除把这个正接触规范下的整个键场自动认作自旋极限的确定可测函数。它不判定 SG4b：独立 W 不能额外预测宏观自旋，相关余项 Y 还未识别。对分离支撑，白噪声协方差为零，因此正普通方差不给正分离 OS 响应。已有辅助场 Q^{(4)} 的 GFF Hessian 部分在 N^{−3/2} 规范下消失，独立边部分趋于强度 4P 的白噪声，故该合法联合展开障碍也满足相同类型的独立因子要求。
+
+HQ／CN47 不作为 BN 输入。来源独审对 CN47 只批准准确 HQ 前提下的预极限协方差传递；统一二阶有界不能未经一致可积性便升级为 law 极限的二阶等号。审查过程中核对 SC1 原编号为 1,2,3，纠正了本 unit 未发布审查中的编号误读；peer 原恒等式没有排版错误，数学批准范围未变。
+
+本批仍不证明 cN^{Δ−3}Γ_{⌊N⌋} 趋于有限正数，不选取纯幂指数，不排除 Gaussian 自旋切线，不控制完整非线性平面预测，也不给特殊共形 Ward 零值。
 
 ## 当前完整平面投影：线性部分已被识别，非线性余项仍需宏观捕获
 
