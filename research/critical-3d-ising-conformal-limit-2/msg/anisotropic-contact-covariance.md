@@ -4,7 +4,7 @@ Date: 2026-10-07. In the actual infinite-volume free critical nearest-neighbor I
 
 This is a statement about actual covariances. It does not assert Gaussian convergence, convergence of higher moments, or identification of second moments of an arbitrary subsequential field law without uniform integrability.
 
-The [completed independent review](anisotropic-contact-covariance-review.md) reconstructs the full proof, equations (1)–(46), including the representative and alias passages and the source-convention estimates.
+The [completed independent review](anisotropic-contact-covariance-review.md) reconstructs the full proof and axial supplement, equations (1)–(60), including the representative and alias passages, source-convention estimates, axial second-order coefficient, and transverse-first reflection limit.
 
 ## Statement
 
@@ -482,3 +482,147 @@ The contact-subtracted gradient estimate (42) holds for every finite vector coef
 These upper bounds still diverge and prove neither divergence nor uniform boundedness of the actual separated norm. No nonzero mixed response to the scalar packet or positive lower bound on the normalization-invariant certificate ratio has been obtained. The N/F target remains open.
 
 The multiplier and covariance statements are unconditional for the specified critical model. They do not use a stronger two-point power upper bound, a Gaussian scaling premise, or a different lattice law. The positive ordinary contact coefficient does not give a positive separated OS norm: disjoint reflected supports annihilate precisely this contribution.
+
+## Second-order axial supplement
+
+Date: 2026-10-07. The preceding proof has a further consequence for each canonical axial restriction. Its quadratic coefficient exists, its positive covariance tail has a finite second moment, and the resulting nearest-neighbor derivative contact can be identified. These are statements in the same actual critical state. They do not establish a joint quadratic Taylor expansion of the three-dimensional multiplier.
+
+Fix an axis \(j\), use the closed-octant representative specified after (37), and define
+\[
+ \mathsf F_j(t)=\mathsf F(t e_j),\qquad
+ C_n^{(j)}=\frac1{2\pi}\int_{-\pi}^{\pi}
+ e^{int}\mathsf F_j(t)\,dt.
+ \tag{47}
+\]
+The negative half of the axis is defined by evenness and the endpoints periodically. These coefficients are Fourier coefficients of the canonical transverse zero mode. No absolute convergence of a transverse covariance sum is being assumed.
+
+First, the axial density in (47) is a legitimate limit of the good tangential fibers from (15). On every region \(\delta\le |t|\le\pi\), the normal first-derivative bound following (33) is uniform in the tangential momenta. Loewner monotonicity of (37) gives a path-independent tangential corner limit for each fixed nonzero \(t\). Equicontinuity then gives uniform convergence on that region. On \(|t|\le\delta\), (30) bounds both a nearby fiber and its canonical axial value by \(C\delta^2\) from \(\kappa P\), once both tangential coordinates are at most \(\delta\). Thus convergence of the complete one-dimensional density is uniform as the tangential coordinates tend to zero through good fibers. Axial evenness handles their signs. The same reasoning applies to every axis.
+
+Every Fourier coefficient therefore converges, and all the matrix Hausdorff inequalities pass to (47). In particular, there is a finite positive matrix measure \(M_j\) on \([0,1]\), annihilating \(\mathbf1\), such that
+\[
+ C_n^{(j)}=\int_{[0,1]}\lambda^{n-2}\,dM_j(\lambda)
+ \succeq0\quad(n\ge2).
+ \tag{48}
+\]
+One may construct this measure by polarization of the scalar Hausdorff measures; uniqueness of their moments makes the resulting matrix measure positive. It has no atom at \(1\), since the Fourier coefficients of the continuous density \(\mathsf F_j\) tend to zero. This passage never specializes the original almost-everywhere representation to an unverified exceptional fiber.
+
+### Weighted covariance sum
+
+Abel convergence of the continuous density at \(t=0\), combined with positivity in (48), gives the positive matrix sum
+\[
+ \sum_{n\ge2}C_n^{(j)}
+ =\tfrac12\big[\kappa P-C_0^{(j)}-2C_1^{(j)}\big].
+ \tag{49}
+\]
+Indeed the Abel weights increase to one, so monotone convergence applies to every nonnegative quadratic form. Taking traces shows that the series converges absolutely in matrix norm. Its Fourier series consequently represents \(\mathsf F_j\) uniformly. Subtracting its value at zero gives
+\[
+ 2\sum_{n\ge2}(1-\cos nt)C_n^{(j)}
+ =\kappa P-\mathsf F_j(t)
+   -2(1-\cos t)C_1^{(j)}.
+ \tag{50}
+\]
+The left side is positive semidefinite and the right side is \(O(t^2)\) by (30). Divide any finite partial sum on the left by \(t^2\), bound it by the full sum, and let \(t\to0\). The resulting partial sums of \(\sum n^2C_n^{(j)}\) are bounded in matrix order. Positivity and the finite-dimensional trace therefore prove
+\[
+ \begin{aligned}
+ &\sum_{n\ge2}n^2\|C_n^{(j)}\|<\infty,\\
+ D_j:=\sum_{n\ge2}n^2 C_n^{(j)}
+ &=\int_{[0,1)}
+   \frac{4-3\lambda+\lambda^2}{(1-\lambda)^3}
+   \,dM_j(\lambda).
+ \end{aligned}
+ \tag{51}
+\]
+The scalar kernel at \(\lambda=0\) equals \(4\), as required for the lag-two term. The equality follows by summing the nonnegative series \(\sum_{n\ge2}n^2\lambda^{n-2}\).
+
+In the Poisson decomposition, (51) is precisely the finiteness of the high-part inverse-third moment:
+\[
+ I_j:=\int_{[1/2,1)}
+ \frac{1+\lambda}{\lambda(1-\lambda)^3}
+ \,dM_j(\lambda)
+ <\infty.
+ \tag{52}
+\]
+Here finiteness means a finite positive matrix, equivalently a finite trace integral. For the matrix high Poisson part \(g_j(t)=\int_{[1/2,1)}\lambda^{-2}P_\lambda(t)\,dM_j(\lambda)\), the loss quotient is
+\[
+ \frac{g_j(0)-g_j(t)}{2(1-\cos t)}
+ =\int_{[1/2,1)}
+ \frac{1+\lambda}
+ {\lambda(1-\lambda)[(1-\lambda)^2+2\lambda(1-\cos t)]}
+ \,dM_j(\lambda),
+\]
+which increases to \(I_j\) as \(t\downarrow0\). The kernel in (51) equals the kernel in (52) minus \(1/\lambda\) on this high part; its low part is uniformly bounded. Thus both formulations give the same integrability statement, with all short-lag corrections retained.
+
+The weighted norm convergence in (51) allows twice differentiating the axial Fourier series uniformly. In particular \(\mathsf F_j\) is \(C^2\) on the circle, and
+\[
+ \boxed{
+ \mathsf F(t e_j)=\kappa P+t^2 B_j+o(t^2),\qquad
+ B_j=-C_1^{(j)}-D_j.
+ }
+ \tag{53}
+\]
+Thus its second derivative at zero is \(2B_j\), including the unconstrained lag-one contribution. The Hausdorff representation also makes \(C_n^{(j)}\) nonincreasing in Loewner order for \(n\ge2\). For \(\lceil n/2\rceil\le r\le n\), one has \(C_r^{(j)}\succeq C_n^{(j)}\). Comparison with this block of the vanishing weighted tail in (51) proves
+\[
+ \boxed{n^3\|C_n^{(j)}\|\longrightarrow0.}
+ \tag{54}
+\]
+This is an actual decay statement for the transverse zero-mode coefficients defined in (47).
+
+### Cubic coefficient and derivative contact
+
+The permutation fixing the spatial axis \(j\) and exchanging the other two axes also fixes \(B_j\) by conjugation on field components. Its two one-dimensional eigenspaces in the trace-free component space are spanned by \(Pe_j\) and by the difference of the other two component vectors. Since \(|Pe_j|^2=2/3\), put
+\[
+ R_j=\tfrac32(Pe_j)(Pe_j)^{\mathsf T},\qquad
+ B_j=b_LR_j+b_T(P-R_j).
+ \tag{55}
+\]
+Here \(R_j\) is an orthogonal rank-one projection. Permuting the three axes shows that the same two finite real coefficients \(b_L,b_T\) work for every \(j\). No sign for either coefficient is asserted.
+
+A canonical finite-range contact multiplier is therefore
+\[
+ \mathsf J(k)=\kappa P+
+ 2\sum_{j=0}^2 B_j(1-\cos k_j).
+ \tag{56}
+\]
+It is the unique correction of this specified nearest-neighbor cosine form with the axial jets (53). Adding a finite-range term of order \(|k|^4\), for example, preserves those jets; no uniqueness among all finite-range corrections is asserted. Its real-space bilinear form is
+\[
+ \kappa\sum_x h_x^{\mathsf T}Pg_x
+ +\sum_{x,j}(h_{x+e_j}-h_x)^{\mathsf T}
+ B_j(g_{x+e_j}-g_x).
+ \tag{57}
+\]
+The Fourier kernel in (56) is supported at displacement zero and at the six nearest neighbors. Hence (57) vanishes exactly between two coefficient supports whose lattice distance exceeds one, in particular between the reflected compact sources at the fixed positive physical gap for all sufficiently large \(N\).
+
+Subtracting (56) is justified. The proved remainder is still globally \(O(\sum_j(1-\cos k_j))\), and is \(o(t^2)\) on each individual axis. No joint \(o(|k|^2)\) statement follows here. In particular, the argument does not justify exchanging (51) with a tangential momentum tending to zero: uniform convergence of the unweighted densities does not imply uniform integrability of their inverse-third spectral moments. An angular degree-two remainder has not been eliminated for the actual bond field.
+
+### Transverse zero-mode reflection estimate
+
+There is a restricted separated-source consequence of (51). Fix a real bounded vector profile \(h\) with compact support in \((\delta,M)\), where \(0<\delta<M<\infty\). Let \(W_L\) be the square \(\{-L,\ldots,L\}^2\) in the integer plane perpendicular to \(e_j\), and use reflection \(\theta_j\) in the plane \(x_j=0\). Define the actual finite observable
+\[
+ H_{N,L}=|W_L|^{-1/2}
+ \sum_{z\in W_L}\sum_{n\in\mathbb Z}
+ h(n/N)^{\mathsf T}Q(z+n e_j).
+ \tag{58}
+\]
+Its full local support lies in the positive half-space for large \(N\). For each fixed \(N\), the normalized transverse square produces a product Fejér kernel. The uniform boundary passage before (48) therefore gives
+\[
+ \begin{aligned}
+ J_N&:=\lim_{L\to\infty}\|H_{N,L}\|_{\theta_j}^2\\
+ &=\sum_{n,m}h(n/N)^{\mathsf T}
+ C_{n+m}^{(j)}h(m/N)\ge0.
+ \end{aligned}
+ \tag{59}
+\]
+This formula is a limit of finite observables, not an assertion that an unsmeared infinite-plane observable exists. Every contributing \(n+m\) is at least \(2\delta N\), and there are at most \(C_hN\) pairs with a prescribed sum. Consequently
+\[
+ \begin{aligned}
+ 0\le J_N
+ &\le C_hN\sum_{r\ge2\delta N}\|C_r^{(j)}\|\\
+ &\le \frac{C_h}{N}
+       \sum_{r\ge2\delta N}r^2\|C_r^{(j)}\|
+ =o(N^{-1}),\\
+ \boxed{\lim_{N\to\infty}N\lim_{L\to\infty}
+ \|H_{N,L}\|_{\theta_j}^2=0.}
+ \end{aligned}
+ \tag{60}
+\]
+The integer lower cutoff can be rounded up without affecting the estimate. The order of limits is essential. For a smooth profile this improves the corresponding transverse-limit bound \(O(N^{-1})\) obtained from (43), but it supplies no uniform approximation at \(L\asymp N\). The fixed compact three-dimensional source bound remains \(O(N)\), and no new nonzero mixed response or N/F certificate is proved by this supplement.

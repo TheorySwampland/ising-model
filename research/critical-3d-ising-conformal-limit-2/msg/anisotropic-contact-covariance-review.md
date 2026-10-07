@@ -147,3 +147,82 @@ The main proof establishes actual covariance limits and bounds. It does not esta
 The bounds \(O(N)\) and \(O(N^2)\) remain upper bounds that diverge with \(N\). They supply neither a uniform stress norm nor a nonzero scalar-packet response. The main proof retains these limits explicitly.
 
 Review complete for equations (1)–(46). An additional independent check of the finite-energy lower bound and the final source estimates also passed.
+
+## Dated supplement: axial second-order covariance
+
+Date: 2026-10-07. The appended main-proof supplement, equations (47)–(60), passes independent reconstruction. The previous review remains unchanged. The new result establishes a second-order expansion on each canonical momentum axis, a finite weighted matrix moment, and a restricted reflection estimate with the transverse limit taken first. It does not improve the proved bound for a fixed compact three-dimensional source.
+
+### Canonical axis and positive measure
+
+The boundary representative from (37) gives a path-independent tangential corner limit for fixed nonzero normal momentum. This passage is uniform on every compact normal region away from zero: the normal derivative bound is uniform in tangential momenta, so the fibers and their limit are equicontinuous. A finite covering of such a region upgrades pointwise convergence to uniform convergence.
+
+Near normal momentum zero, (30) controls both the nearby fiber and the axial limit by \(C(t^2+|k'|^2)\) from \(\kappa P\). Choosing the normal region small and then taking \(k'\to0\) proves uniform convergence on the full normal circle. Evenness and the continuous periodic endpoint convention handle negative momenta and \(\pm\pi\).
+
+Consequently every normal Fourier coefficient converges along good tangential fibers, and every matrix Hausdorff inequality passes to the canonical axis. Polarizing the unique scalar measures constructs a positive matrix measure \(M_j\); the quadratic dependence is preserved by moment uniqueness. Since all coefficients annihilate \(\mathbf1\), so does the measure.
+
+The exclusion of an atom at \(1\) is proved anew by the Riemann–Lebesgue lemma for the continuous axial density. It is not inferred merely from weak convergence of measures that individually have no such atom. The coefficients \(C_n^{(j)}\) are those of \(\mathsf F(te_j)\), not the point covariance at displacement \(ne_j\) and not an assumed absolutely convergent transverse covariance sum.
+
+### Abel sum and axial derivative
+
+The Abel step precedes, and justifies, absolute Fourier convergence. The Poisson value at the origin tends to \(\kappa P\), while the tail
+\[
+2\sum_{n\ge2}r^n C_n^{(j)}
+\]
+increases in matrix order as \(r\uparrow1\). Removing the two finite terms gives exactly (49). Taking the finite-dimensional trace proves \(\sum_{n\ge2}\|C_n^{(j)}\|<\infty\), so the subsequent cosine identity is valid everywhere:
+\[
+2\sum_{n\ge2}(1-\cos nt)C_n^{(j)}
+=\kappa P-\mathsf F_j(t)-2(1-\cos t)C_1^{(j)}.
+\]
+Its sign and factor two are correct.
+
+The full left side is positive and bounded by \(Ct^2P\). For every finite partial sum, division by \(t^2\) and the limit \(t\to0\) therefore bound the corresponding sum of \(n^2C_n^{(j)}\). Positivity and the trace give
+\[
+\sum_{n\ge2}n^2\|C_n^{(j)}\|<\infty.
+\]
+This order of argument avoids assuming second differentiability in order to prove it.
+
+The moment kernel is exactly
+\[
+\sum_{n\ge2}n^2\lambda^{n-2}
+=\frac{4-3\lambda+\lambda^2}{(1-\lambda)^3}.
+\]
+Its value at \(\lambda=0\) is \(4\). On the high part, the inverse-third Poisson kernel in (52) exceeds this expression by \(1/\lambda\). That difference is integrable there, and the low part of the displayed kernel is bounded. Thus (51) and (52) have the same integrability content. The loss quotient in (52) includes the correct denominator \(2(1-\cos t)\).
+
+The weighted norm sum permits uniform twice differentiation of the cosine series, giving
+\[
+\mathsf F_j''(0)=-2C_1^{(j)}
+-2\sum_{n\ge2}n^2C_n^{(j)}=2B_j.
+\]
+This verifies the coefficient and the retained lag-one term in (53). No sign of \(B_j\) follows from the positivity of the large-lag coefficients alone.
+
+For the tail conclusion, the Hausdorff representation gives \(C_r^{(j)}\succeq C_n^{(j)}\) whenever \(2\le r\le n\). Hence, for large \(n\),
+\[
+n^3\|C_n^{(j)}\|
+\le8\sum_{r=\lceil n/2\rceil}^{n}r^2\|C_r^{(j)}\|
+\longrightarrow0.
+\]
+This proves (54) for the stated transverse zero-mode coefficients.
+
+### Cubic form and local subtraction
+
+The stabilizer of axis \(j\) exchanges the other two components. Its eigenspaces within the trace-free plane are the line through \(Pe_j\) and its orthogonal complement. Since \(|Pe_j|^2=2/3\), \(R_j=(3/2)(Pe_j)(Pe_j)^{\mathsf T}\) is the correctly normalized rank-one projection. Commutation with this stabilizer, followed by permutation of the axes, gives the same two real numbers \(b_L,b_T\) in (55).
+
+The multiplier \(2B_j(1-\cos k_j)\) has axial quadratic coefficient \(B_j\). Its Fourier bilinear form is the \(B_j\)-weighted product of discrete gradients, with no extra factor. Thus (56)–(57) identify a specific finite-range contact correction. Its kernel is supported at zero and the six nearest neighbors, so it vanishes between coefficient supports at lattice distance greater than one.
+
+After this subtraction the established remainder is globally \(O(|k|^2)\) near zero and \(o(t^2)\) on each axis. The proof does not interchange the finite inverse-third moment with a tangential limit. Uniform convergence of the unweighted densities alone would not permit that exchange. In particular, no joint \(o(|k|^2)\) remainder or new fixed-profile reflected estimate has been established.
+
+### Transverse-first reflection limit
+
+The additional estimate (58)–(60) is valid with its stated order of limits. At fixed \(N\), only finitely many normal coefficients occur. The transverse square average has normalized squared Fourier transform equal to a product Fejér kernel. The uniform fiber convergence already proved identifies each limiting coefficient, and therefore gives the finite sum in (59). This remains a limit of actual finite observables.
+
+All contributing normal centers are greater than \(\delta N\), so their reflected separation is at least \(2\delta N\). For each prescribed sum \(r=n+m\), there are \(O(N)\) possible ordered pairs. Boundedness of the profile and matrix Cauchy–Schwarz therefore give
+\[
+0\le J_N\le C_hN\sum_{r\ge2\delta N}\|C_r^{(j)}\|
+\le\frac{C_h}{N}\sum_{r\ge2\delta N}r^2\|C_r^{(j)}\|
+=o(N^{-1}).
+\]
+The positivity is inherited from reflection positivity of the finite observables. For smooth profiles, the earlier gradient bound in this same transverse-first limit is \(O(N^{-1})\): its tangential boundary contribution vanishes as \(L\to\infty\) at fixed \(N\).
+
+No rate uniform in \(N\) for that transverse limit is proved. Thus the conclusion does not apply with \(L\asymp N\), and the existing \(O(N)\) bound for fixed compact symmetric or midpoint sources is unchanged.
+
+Supplement review complete for equations (47)–(60). An additional independent audit of the Abel, weighted-moment, and coefficient-decay argument also passed. The full main proof through (60) is reviewed.
