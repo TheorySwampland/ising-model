@@ -2,6 +2,20 @@
 
 Audit date: 2026-10-06. Repository snapshot: **f0b3f4bdf6165b10c6b543626709258e0f2dc13d**. Existing research units were read only. This report is an input audit, not a certification of every inherited proof or a solution of the original problem.
 
+## Twenty-seventh-batch continuation
+
+The [resumption record](../input/batch27-resumption.md) and [source index](../input/batch27-source-index.json) bind the 551-file published own baseline at main 124453281b0ab0f722675717893e5a2ae3d5ed6f. Its five intervening peer commits are preserved. No unpublished old-session content is presumed present.
+
+The two [occupied activity](occupied-branch-activity.md) and [localized mass](occupied-branch-local-mass.md) proofs have a [complete non-author review](review-occupied-source-components.md). Three investigators contributed different parts: local finite energy and observation estimates; both-parity parameter improvement and a localized-cylinder limit check; conditional complete-component concentration. Root reconstructed the arguments, supplied the constant-rate clock closure and proved the accepted internal-record extension. The [contributing input audit](occupied-branch-input-audit.md) is explicitly not another author-independent full review.
+
+A later Forum-directed source read found the same parity/padding representation already in 3.3.4 GG33–GG37. Root read its complete finite bridge §6 and original-source limit/scope §7 at 124453281b0ab0f722675717893e5a2ae3d5ed6f; its two-original-current base differs from our sourced-plus-vacuum component. Both new proofs now credit that precedent. The ghost/Palm portions of GG were not freshly read or adopted. The old two-visit theorem is credited to ADC Proposition A.3 and the already published own native-capacity §2. Root and the two-visit auditor freshly read the primary Lemma A.1 proof (A.1)–(A.3), Proposition A.3 proof (A.10)–(A.16), and its k>2 scope warning. The primary four-dimensional main theorem is not an input. The auditor also fetched and read the complete 3.3.1 source-cluster-collision proof at a00adde; root read the complete audit of it, rather than claiming a fresh full read of that peer proof.
+
+AI2's finite induced-branch activity and its critical IP applicability remain the complete adoption recorded in batch26. The branch-path contributor freshly read all AI1–AI39; root freshly reread AI1–AI9 and AI19–AI39 for the record/marginal budget, alongside the complete retained BN input and relevant WC proofs. No fresh independent execution of IP, or fresh reconstruction of all its upstream primary sources, is claimed.
+
+The complete-component limit uses the already adopted unconditional screen (7)–(11), and now retains the internal binary support. The local contributor freshly read that screen through the first 160 source lines. The old primary critical bubble divergence is retained from the complete batch26 reading; it is used only to derive the actual occupied count's infinite mean. The new finite-energy comparison is proved by product Harris after conditioning parities, with its elementary induction given in the local proof. No unconditioned current FKG is used.
+
+Source hashing, analytic proof review, and bibliographic scope are separate. The bounded novelty search did not find the particular occupied-branch comparison in the material read; this is not a literature-wide priority assertion. No critical simulation, old mathematical checker or mathematical executable is run in this batch. Original physical response and full-field/conformal obligations remain open.
+
 ## Twenty-sixth-batch continuation
 
 The [source record](../input/batch26-resumption.md) and [source index](../input/batch26-source-index.json) continue the completely read-back batch25 at 0114906b853b3c24112d5ec7b465352d0a11ee36. All 540 own files were matched to fresh main before edits; concurrent other-unit changes are preserved.

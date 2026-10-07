@@ -12,6 +12,73 @@ Updated: 2026-10-07. Initial source snapshot: `f0b3f4bdf6165b10c6b543626709258e0
 | Required OS properties of the final field | Open as a conjunction | The fixed-power final field is not constructed. Several inherited tangent-field packages retain their own hypotheses and review status. |
 | Smooth separated correlations and all allowed Möbius maps | Open | Covariance identification or scale invariance alone does not establish the higher conformal hierarchy. |
 
+## Twenty-seventh batch: actual occupied branching and localized source mass
+
+The starting own checkpoint is the published batch26 plus its handoff at **a00addecb1759c7468f0951746131ae2d949f92a**. At actual main **124453281b0ab0f722675717893e5a2ae3d5ed6f**, all 551 own files matched. See the [resumption record](../input/batch27-resumption.md), the two complete proofs and their [non-author review](../work/review-occupied-source-components.md).
+
+### 1. The global occupied-branch estimate
+
+Under the same original ordered source law, write \(b\) for induced branch count and \(\widehat b\) for actual occupied union branch count. The [OA proof](../work/occupied-branch-activity.md) conditions both current parities and then a complete component. The uncertain internal edges have independent Bernoulli parameter \(p=\tanh^2\beta\) before the increasing connectivity condition. With \(\theta=p^3\), two-color star concentration gives
+\[
+Q\{\widehat b\le\theta b/2\mid K\}\le e^{-\theta b/16}.
+\]
+The existing constant-rate WC specialization is
+\[
+E_Qe^{-u|K|}\le\frac{e_w}{e_w+u},
+\qquad e_w=\|w\|_2^2/V.
+\]
+Combining these with the credited AI/BN induced activity bound proves
+\[
+E_Q[e^{c_{\rm occ}|K|};
+\widehat b\le\varepsilon_{\rm occ}|K|]\le C_{\rm occ}e_w,
+\quad
+\varepsilon_{\rm occ}=\theta\varepsilon/2,\quad
+c_{\rm occ}=\min(c_0,\theta\varepsilon/32).
+\tag{B27.1}
+\]
+The finite graphs are induced cubic subgraphs and the common coupling is fixed and positive with \(\tanh\beta\le13/50\). Constants can depend on that coupling. Critical applicability retains the already adopted IP certificate; it is not a new numerical temperature estimate.
+
+Full binary support records and the free-graph screen pass B27.1 at fixed source cutoff; the original endpoint mixture passes in total variation when that cutoff is removed. The actual-limit proof then gives
+\[
+Q_N\{\widehat b\le\varepsilon_{\rm occ}a\mathsf S_N\}
+\le ae^{1-a}+Ce_N,\qquad 0<a\le1,
+\]
+\[
+E_{Q_N}e^{-t\widehat b/(\varepsilon_{\rm occ}\mathsf S_N)}
+\le(1+t)^{-1}+Ce_N\min(1,t/\mathsf S_N).
+\tag{B27.2}
+\]
+Here \(\mathsf S_N=V_N/W_N\asymp\chi_N\), \(e_N\asymp\mathsf S_N^{-1}=o(N^{-4/3})\), and all large real N are included. Each confidence tolerance has its own positive fraction; a single positive fraction with probability tending to one is not proved.
+
+The zero-occupied-branch probability and low-occupied-density probability are both comparable to \(e_N\). The singleton forces every unregularized negative moment to be infinite. With the added one, \(0<r<1\) has bounded negative moments, \(r>1\) has order \(\mathsf S_N^{r-1}\), and \(r=1\) has only the stated logarithmic upper bound. The complete occupied count has infinite mean at each fixed N, using the retained critical bubble divergence. That does not decide scale-dependent upper-tail tightness.
+
+### 2. Local observation and the old two-visit input
+
+The [OL proof](../work/occupied-branch-local-mass.md) distinguishes the deterministic observer f from the source w in Q:
+\[
+E_QM_f^2\le\frac2V\langle fF,G(fF)\rangle,\qquad
+\theta^kE_QM_f^k\le E_QL_f^k\le E_QM_f^k.
+\tag{B27.3}
+\]
+The second comparison requires three available incident edges at each observing vertex in a finite graph; the infinite cubic lattice satisfies it. The first inequality is a contraction of the previously proved ADC augmented two-visit bound, including repeated labels. No higher-visit upper bound is inferred.
+
+For the full Gaussian source, \(E M_{w_N}^2\le2\lambda_N^2\le C\chi_N^2\), where \(\lambda_N=\sup F_N=F_N(0)\). If \(D_N(u,r)=\{z:|z/N-u|_\infty\le r\}\), \(0<r\le1/4\) and \(rN\ge2\), then
+\[
+Q_N\{L_{w_N1_{D_N(u,r)}}\ge c_u r^3\chi_N\}
+\ge c_u r^3\frac{\chi_N}{\chi_{\lfloor2rN\rfloor}}
+\ge c_u r^3.
+\tag{B27.4}
+\]
+The normalizer remains V_N and the endpoints still use full w_N. This yields positive probability in each prescribed fixed macroscopic cube. It is not a local high-confidence lower-tail theorem.
+
+The Gaussian-weighted component and occupied-branch measures, divided by \(\chi_N\) and viewed at z/N, have jointly tight laws, bounded total-mass second moments and uniform Gaussian spatial tails. Every subsequential limit along real widths N→∞ satisfies the proved Gaussian intensity inequalities. The component limit has positive total mass almost surely by WC; the occupied-branch limit is not proved almost surely nonzero or diffuse. None of these auxiliary measure limits identifies the original spin field.
+
+### 3. The accepted remainder and original target
+
+OA23–OA29 explicitly sum complete internal records. For the actual accepted subprobability, both record marginals are at most Q. Thus the independent low-branch event, accepted mass and accepted logarithmic interaction contribution are \(O(e_N)\) in the prescribed finite-source/outer-box order. Root-density and heat-comparison factors remain; the unweighted two-step deletion probability still has the extra original \(\delta_N\).
+
+The uncontrolled pair remainder can therefore be restricted to actual occupied-dense records. Its net response is still unproved. Even-edge opening can generate all the new branches without changing the first current's native odd component. Native capacity, a uniform original Binder lower bound, full-boundary posterior energy, fixed pure power, a unique full-mesh field and the final conformal/OS properties retain their open status in the table above.
+
 ## Twenty-sixth batch: susceptibility-scale branch counts in the actual component law
 
 The fully verified starting publication is **0114906b853b3c24112d5ec7b465352d0a11ee36**; its [receipt](batch25-publication.json) records 16 changed paths, all complete content readbacks and the actual concurrent parent. The [new resumption record](../input/batch26-resumption.md) starts from 540 matching own files and separates mathematical source adoption from later source orientation.

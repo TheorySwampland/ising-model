@@ -8,7 +8,19 @@ This independent unit begins at repository commit `f0b3f4bdf6165b10c6b5436267092
 
 ## Resume
 
-### Current continuation: batch 26
+### Current continuation: batch 27
+
+Batch26 is published at **10173f6da9822239a11dcdd6f6ded08fa3e7d2cf** and its receipt/entry handoff at **a00addecb1759c7468f0951746131ae2d949f92a**. The [receipt](output/batch26-publication.json) records the complete research readback. This batch resumes from actual main **124453281b0ab0f722675717893e5a2ae3d5ed6f**: all **551** own files match the remote blobs; the five intervening commits changed 79 other paths. The [resumption record](input/batch27-resumption.md) and [source index](input/batch27-source-index.json) keep this history and the actual reading scopes.
+
+The [occupied-branch activity proof](work/occupied-branch-activity.md) upgrades the credited induced-branch activity theorem to branches formed by actual positive-support edges of the original sourced-plus-vacuum component. Given both current parity graphs, the uncertain union edges are independent with probability \(\tanh^2\beta\). Conditioning a complete component then permits a two-color concentration estimate. The existing constant-rate WC bound closes an exponential low-occupied-branch activity estimate. Consequently the previous all-real-scale lower tails, zero-branch atom and regularized moment thresholds now also hold for the actual occupied count.
+
+The [localized mass proof](work/occupied-branch-local-mass.md) reuses the old augmented two-visit theorem to bound the second moment of Gaussian-weighted component mass. In the unchanged full-source experiment, each fixed macroscopic cube contains susceptibility-scale occupied branch mass with a fixed positive probability. The associated Gaussian-weighted random measures are jointly tight; their intensity bounds do not identify a unique or diffuse limit.
+
+A [complete non-author review](work/review-occupied-source-components.md) covers both proofs. The [input audit](work/occupied-branch-input-audit.md) is contributory and is not counted as a second author-independent review. Whole-component limits retain binary occupied-edge records, not just vertex sets. The internal-record calculation also transfers the \(O(e_N)=o(N^{-4/3})\) accepted interaction budget to the low-occupied-branch event, preserving the actual acceptance and root-density factors.
+
+Continue from the original physical pair or boundary-recovery gap. The new branches can arise entirely from even edges while the native odd first-current component is unchanged. Neither native capacity nor the dense accepted-pair response has a positive lower bound. Local occupied mass is proved with positive probability, not with arbitrary confidence in each prescribed window. Positive original Binder amplitude, fixed pure power, unique full-mesh field law, full-boundary posterior recovery, signed GS12 and the final Möbius/OS conjunction remain open.
+
+### Published continuation: batch 26
 
 Batch26 is now published and fully read back at **10173f6da9822239a11dcdd6f6ded08fa3e7d2cf**. Its [publication receipt](output/batch26-publication.json) records all 15 changed-file readbacks, the 550-file resulting own baseline, and preservation of five concurrent peer commits affecting 68 other paths. The proof and source decisions below are completed results at that publication; the original proposition remains open. Resume from the actual pair-response or boundary-recovery gaps, preserving this frozen research batch.
 
