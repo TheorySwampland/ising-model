@@ -19,7 +19,7 @@
       "id": "O3",
       "goal": "Non-Gaussianity of the specified limiting field",
       "status": "open",
-      "gap": "The original positive fourth-defect amplitude is still unproved. The original-fold certificate has all-scale additive source separation and qualified record-scale macroscopic separation. A common-record resampling integral now gives a concrete sufficient collective estimate, with an explicit signed conditional loss and no fixed reveal-window theorem. The finite-line paired obstruction is repaired by crossing/nested pairings under one balanced first pivot, but no corresponding common-order critical-box comparison is proved. The distinct original-reference dense count-entropy challenger and its independent physical/nonlinear or reflected gap remain open. The new nonradial core occupation theorem and the related peer radial theorem exclude a bubble-sized union-occupation divisor in their stated geometries; their product-seed ceiling does not bound the true defect or the active Gamma. The all-strength factorial bad-row budget leaves the distinct good-mask cubic response term and full posterior tail unproved. An all-degree Schur lower bound now leaves a precisely defined summable mask-dependent response budget. The selected-scale plane tensor upper bound gives a deficit conversion only if a positive norm or compatible vanishing-strength gain is established independently; none has been established. The new UB4 complete cubic upper bound now holds at every small positive strength for a fixed compact original target on the BCU record set. It needs an independently positive same-experiment gain to give a positive defect; the existing Gaussian trial lower bound proportional to delta_g^2 remains compatible with this upper estimate as delta_g tends to zero."
+      "gap": "The original positive fourth-defect amplitude is still unproved. The original-fold certificate has all-scale additive source separation and qualified record-scale macroscopic separation. A common-record resampling integral now gives a concrete sufficient collective estimate, with an explicit signed conditional loss and no fixed reveal-window theorem. The finite-line paired obstruction is repaired by crossing/nested pairings under one balanced first pivot, but no corresponding common-order critical-box comparison is proved. The distinct original-reference dense count-entropy challenger and its independent physical/nonlinear or reflected gap remain open. The new nonradial core occupation theorem and the related peer radial theorem exclude a bubble-sized union-occupation divisor in their stated geometries; their product-seed ceiling does not bound the true defect or the active Gamma. The all-strength factorial bad-row budget leaves the distinct good-mask cubic response term and full posterior tail unproved. An all-degree Schur lower bound now leaves a precisely defined summable mask-dependent response budget. The selected-scale plane tensor upper bound gives a deficit conversion only if a positive norm or compatible vanishing-strength gain is established independently; none has been established. The new UB4 complete cubic upper bound now holds at every small positive strength for a fixed compact original target on the BCU record set. It needs an independently positive same-experiment gain to give a positive defect; the existing Gaussian trial lower bound proportional to delta_g^2 remains compatible with this upper estimate as delta_g tends to zero. BR5 now improves the complete bulk cubic upper budget to delta_f^(2/3)+N^-1 on the separate H scale set, still needing positive compatible gain. FS17 controls the direct sixth-cumulant response but FS6 retains the full cubic-projection correction; neither is a complete posterior bound."
     },
     {
       "id": "O4",
@@ -400,12 +400,12 @@
     {
       "id": "PEER_ALL_DEGREE_SCHUR",
       "status": "established_input",
-      "statement": "For a finite observed marginal of an original degree-D ferromagnetic Ising graph with couplings bounded by J, its complete raw degree-k top Schur is at least [theta(1-theta)^D exp(-2DJ)]^k I, including arbitrary pins.",
+      "statement": "For a finite observed marginal of an original zero-field degree-D ferromagnetic pair-Ising graph with couplings bounded by J, its complete raw degree-k top Schur is at least [theta(1-theta)^D exp(-2DJ)]^k I, including arbitrary pins.",
       "evidence": [
         "input/sources/d8e193-all-degree-schur-intake-and-budget.json",
         "work/review-all-degree-schur-intake-and-budget.md"
       ],
-      "note": "Complete current DS author/review and independent coefficient-vector/dual-block reconstruction. This is an ordinary Gram bound, not a scale-uniform posterior tail or full Dirichlet-number comparison."
+      "note": "Complete current DS author/review and independent coefficient-vector/dual-block reconstruction. This is an ordinary Gram bound, not a scale-uniform posterior tail or full Dirichlet-number comparison. The original external field is zero; arbitrary fixed pins are allowed. With an additional uniformly bounded external field h_*, the printed DS extension replaces DJ by DJ+h_*. The current critical application has no such additional field."
     },
     {
       "id": "PEER_BINDER_SENSITIVE_BULK_CUBIC",
@@ -417,6 +417,26 @@
         "input/peer-audits/73ca709-strength-uniform-cubic-intake.json"
       ],
       "note": "Complete fixed995e325 BCU author/review/source audit read with independent spatial/regression reconstruction. That older theorem has N/lambda<=alpha<=alpha0; its good-mask calculation precedes the floor. Concurrent peer73ca709 already publishes the same-Gaussian all-strength combination with credited own FB; the new FA proof/review and source audit were completely read in the separate bounded intake. UB also independently proves the fixed compact-target residual extension. No positive gain or full posterior theorem is imported."
+    },
+    {
+      "id": "PEER_AXIAL_ENDPOINT_SCALES",
+      "status": "established_input",
+      "statement": "Original critical axial H_n>=c sqrt(n), with one unbounded endpoint scale set satisfying H_m/H_N<=C_H sqrt(m/N) for1<=m<=N.",
+      "evidence": [
+        "input/sources/bulk-cubic-budget-on-plane-records.json",
+        "work/review-bulk-cubic-budget-on-plane-records.md"
+      ],
+      "note": "PL/RC actual lower-bound and endpoint selector only, with named original DCP/MMS scope. No plane observation optimizer, density or arbitrary-branch intersection is imported."
+    },
+    {
+      "id": "PEER_FINITE_SIX_POINT_CYCLES",
+      "status": "established_input",
+      "statement": "Finite labelled zero-field sixth cumulant is bounded in absolute value by twice every pair-avoiding matching sum; its square is bounded by576 times the sum of six-cycles, including repeated physical marks.",
+      "evidence": [
+        "input/sources/fifth-residual-six-point-budget.json",
+        "work/review-fifth-residual-six-point-budget.md"
+      ],
+      "note": "NK5-NK12 independently reconstructed from finite NK2/NK3 with their recorded historical switching audit. No sign of kappa6, planar power premise or current-coupling monotonicity is needed."
     }
   ],
   "claims": [
@@ -2275,11 +2295,67 @@
         "work/review-all-strength-original-target-cubic-budget.md"
       ],
       "note": "UB1-UB12, with the original full Gaussian bulk mask and actual target variance. Fixed Gaussian or nonnegative compact smooth target, unbounded chi/n^(4/3) record scales, all0<alpha<=alpha0. Positive complete gain is an unproved sufficient input; no projection monotonicity or full posterior conclusion."
+    },
+    {
+      "id": "AXIAL_SCALE_ORIGINAL_TARGET_CUBIC_BUDGET",
+      "title": "Complete original-target cubic bound with two-thirds defect power on axial regular scales",
+      "status": "rechecked",
+      "targets": [
+        "O3"
+      ],
+      "requires": [
+        "PEER_AXIAL_ENDPOINT_SCALES",
+        "PEER_BINDER_SENSITIVE_BULK_CUBIC",
+        "ALL_STRENGTH_ORIGINAL_TARGET_CUBIC_BUDGET",
+        "FULL_MASK_FAR_ROW_FACTORIAL_BUDGET",
+        "PEER_POSITIVE_SCHWARTZ_DEFECT_COMPARISON",
+        "ORDINARY_FOLD_MESOSCOPIC_SOURCE_SEPARATION",
+        "PEER_ALL_DEGREE_SCHUR"
+      ],
+      "proofs": [
+        "work/bulk-cubic-budget-on-plane-records.md",
+        "work/review-bulk-cubic-budget-on-plane-records.md"
+      ],
+      "note": "BR1-BR19: original full bulk mask, actual fixed target variance, all small positive strengths; chi comparable to N H and no MST endpoint log. The different H and susceptibility record sets are not identified or intersected. Positive gain remains an unproved input."
+    },
+    {
+      "id": "FIFTH_DIRECT_SIX_POINT_RESPONSE_BUDGET",
+      "title": "Complete fifth response identity and original-mask direct sixth-cumulant budget",
+      "status": "rechecked",
+      "targets": [
+        "O3"
+      ],
+      "requires": [
+        "PEER_FINITE_SIX_POINT_CYCLES",
+        "PEER_COMPLETE_CUBIC_UPPER_BUDGET",
+        "PEER_ALL_DEGREE_SCHUR",
+        "FULL_MASK_FAR_ROW_FACTORIAL_BUDGET",
+        "FULL_MASK_HIGHER_RESIDUAL_RESPONSE_INTERFACE"
+      ],
+      "proofs": [
+        "work/fifth-residual-six-point-budget.md",
+        "work/review-fifth-residual-six-point-budget.md"
+      ],
+      "note": "FS1-FS24 bound only the direct t5 term after full linear regression, while retaining the actual cubic cross correction. Exact15 mask-walk classes and the five-leaf nonzero-correction calibration are proved. The full fifth and posterior uniform tail remain open."
     }
   ],
-  "coverage": "The main claim graph retains its inherited proof qualifications and adds only the specifically reconstructed current-deletion inputs and new lifetime/failed-fusion results. Recovered publications are now indexed. All-unit survey links describe exact scope, not wholesale certification; supplemental source identifiers and unavailable history remain separately qualified. The fixed-target IIC batch adds only its specifically checked local IIC/FK/regular-annulus inputs, adopted reflected screen and ordered-limit consequences. The next batch independently proves fixed-root augmented infinite overlap, reconstructs the physical two-current source-potential interface, and refutes the ratio-retaining local cover bound. Its finite, local-limit and growing-source statements remain separate. The 2026-10-08 batch adds independently reviewed rooted mixed clearing, general-rate backward resolvent, actual posterior sandwich, an original-critical S_alpha modulus and exact Gaussian-baseline comparisons. A separate source audit credits the concurrent stronger peer result and every-radius/mixed-source contact tails; it does not re-certify all historical upstream proofs. The support/count batch additionally gives exact FSS-based critical-coupling arithmetic, all-space induced-path and low-branch-density budgets, a uniform-critical microscopic cyclic separator obstruction, and a finite-count entropy reduction with the actual unproved rate retained. Fresh peer reads at e240/67c8/76bb update the completed conditional cubic passage, acceptance-weighted entropy, all-scale positive-source defect comparison and weighted-clock scope without wholesale historical re-certification. The current-main continuation independently combines same-bulk CG and PS in F5, archives complete bounded a351/41f8/13d peer audits, and corrects the old relative-trial comparison frontier. It does not re-certify every inherited input or adopt the newer defect batch without its separate read. The ordinary-fold continuation adds an original-variance optimized connector interface, a compatible scalar prediction bound, an exact fixed-count conditional-covariance obstruction and actual twist affinity separation. It changes the active route to the direct ordinary-model connector lower amplitude, retaining count entropy as the distinct challenger and all original obligations as open. The source-separation batch proves all-scale mesoscopic removal, composes the fully qualified current BC record-scale theorem with the original Gamma certificate, and identifies the exact paired conditional-transport obstruction. Original positive amplitude and all original field/conformal obligations remain open. The next ordinary-fold batch gives a same-record conditional-completion representation and random-prefix integral, an explicit signed loss budget, a retained-connector nonmonotonicity example, and an exact same-source nonnegative remainder decomposition with finite-line crossing-pair compensation. These provide precise sufficient criteria and preserve the original amplitude gap. The occupation/budget batch explicitly credits the newly published peer radial shifted-seed theorem and adds a nonradial self-source positive-core composition with a sqrt-susceptibility bubble bound. Its exact-divisor ceiling concerns only the specified product certificate. The independent factorial far-row proof makes bad masks uniformly o(alpha^3), while retaining the complete cubic good-mask repeated-index and full posterior degree-tail gaps. The degree-response batch credits the peer all-degree Schur theorem and derives an exact original full-mask higher residual interface with a single bad-event cost. A finite dimer calibration separates ordinary Gram decay from an actual Jackson form. The bounded plane intake preserves its all-real susceptibility versus selected-scale tensor quantifiers and adds no positive-amplitude premise. The every-strength cubic batch adopts the newer same-source BCU spatial and full-regression estimates, combines the published factorial bad-mask probability, and rechecks fixed positive compact targets in the same original Gaussian bulk mask. It removes the observation-strength lower cutoff on the stated record scales and retains all positive-amplitude and full-posterior gaps.",
+  "coverage": "The main claim graph retains its inherited proof qualifications and adds only the specifically reconstructed current-deletion inputs and new lifetime/failed-fusion results. Recovered publications are now indexed. All-unit survey links describe exact scope, not wholesale certification; supplemental source identifiers and unavailable history remain separately qualified. The fixed-target IIC batch adds only its specifically checked local IIC/FK/regular-annulus inputs, adopted reflected screen and ordered-limit consequences. The next batch independently proves fixed-root augmented infinite overlap, reconstructs the physical two-current source-potential interface, and refutes the ratio-retaining local cover bound. Its finite, local-limit and growing-source statements remain separate. The 2026-10-08 batch adds independently reviewed rooted mixed clearing, general-rate backward resolvent, actual posterior sandwich, an original-critical S_alpha modulus and exact Gaussian-baseline comparisons. A separate source audit credits the concurrent stronger peer result and every-radius/mixed-source contact tails; it does not re-certify all historical upstream proofs. The support/count batch additionally gives exact FSS-based critical-coupling arithmetic, all-space induced-path and low-branch-density budgets, a uniform-critical microscopic cyclic separator obstruction, and a finite-count entropy reduction with the actual unproved rate retained. Fresh peer reads at e240/67c8/76bb update the completed conditional cubic passage, acceptance-weighted entropy, all-scale positive-source defect comparison and weighted-clock scope without wholesale historical re-certification. The current-main continuation independently combines same-bulk CG and PS in F5, archives complete bounded a351/41f8/13d peer audits, and corrects the old relative-trial comparison frontier. It does not re-certify every inherited input or adopt the newer defect batch without its separate read. The ordinary-fold continuation adds an original-variance optimized connector interface, a compatible scalar prediction bound, an exact fixed-count conditional-covariance obstruction and actual twist affinity separation. It changes the active route to the direct ordinary-model connector lower amplitude, retaining count entropy as the distinct challenger and all original obligations as open. The source-separation batch proves all-scale mesoscopic removal, composes the fully qualified current BC record-scale theorem with the original Gamma certificate, and identifies the exact paired conditional-transport obstruction. Original positive amplitude and all original field/conformal obligations remain open. The next ordinary-fold batch gives a same-record conditional-completion representation and random-prefix integral, an explicit signed loss budget, a retained-connector nonmonotonicity example, and an exact same-source nonnegative remainder decomposition with finite-line crossing-pair compensation. These provide precise sufficient criteria and preserve the original amplitude gap. The occupation/budget batch explicitly credits the newly published peer radial shifted-seed theorem and adds a nonradial self-source positive-core composition with a sqrt-susceptibility bubble bound. Its exact-divisor ceiling concerns only the specified product certificate. The independent factorial far-row proof makes bad masks uniformly o(alpha^3), while retaining the complete cubic good-mask repeated-index and full posterior degree-tail gaps. The degree-response batch credits the peer all-degree Schur theorem and derives an exact original full-mask higher residual interface with a single bad-event cost. A finite dimer calibration separates ordinary Gram decay from an actual Jackson form. The bounded plane intake preserves its all-real susceptibility versus selected-scale tensor quantifiers and adds no positive-amplitude premise. The every-strength cubic batch adopts the newer same-source BCU spatial and full-regression estimates, combines the published factorial bad-mask probability, and rechecks fixed positive compact targets in the same original Gaussian bulk mask. It removes the observation-strength lower cutoff on the stated record scales and retains all positive-amplitude and full-posterior gaps. The axial/fifth-response batch proves the original bulk all-strength cubic budget C_f(delta_f^(2/3)+N^-1) on the distinct RC endpoint H scale set, independently retaining compact-target regression and every collision. It also gives the full two-stage fifth response and a direct sixth-cumulant annealed budget; the cubic cross correction and full posterior tail remain open. A source-statement precision makes the original zero-field hypothesis of DS explicit without changing its frozen proof or any actual critical application.",
   "review_date": "2026-10-08",
   "records": [
+    {
+      "title": "Axial-scale original-target complete cubic budget",
+      "proof": "work/bulk-cubic-budget-on-plane-records.md",
+      "source": "input/sources/bulk-cubic-budget-on-plane-records.json",
+      "scope": "Original critical free zero-field infinite state; original Gaussian bulk rational Bernoulli mask; target Gaussian or one fixed nonzero nonnegative compact smooth f; all0<alpha<=alpha0 on the covariance-defined RC endpoint H scale set. Original target variance and fourth deficit retained.",
+      "evidence_status": "published written derivation; complete non-author BR1-BR19 review with exact source scopes and preserved original scales/mask/variance"
+    },
+    {
+      "title": "Fifth residual and direct six-point response budget",
+      "proof": "work/fifth-residual-six-point-budget.md",
+      "source": "input/sources/fifth-residual-six-point-budget.json",
+      "scope": "Finite free zero-field pair ferromagnets for FS1-FS14 and the star; original critical full Gaussian-profile bulk mask with an arbitrary deterministic nonnegative summable spin-linear target and its own variance for FS15-FS24. Complete mask and complete lower projections retained.",
+      "evidence_status": "published written derivation; complete non-author FS1-FS24 review; full cubic correction explicitly unestimated, no whole primary recertification"
+    },
     {
       "title": "All-strength original-target complete cubic budget",
       "proof": "work/all-strength-original-target-cubic-budget.md",
@@ -2612,7 +2688,7 @@
   ],
   "current_route": {
     "active": "Original ordinary-fold amplitude through collective conditional resampling and one source-compatible deterministic reveal order",
-    "next": "Target liminf_R Gamma_R^sep>0 under the unchanged original variance. CR12-CR15 give a sufficient actual common-record two-completion integral over a deterministic source-scale prefix, with the MS source restriction and no extra pivot factor. Bound its CR19 combined seed-minus-conditional-loss term before the outer limsup, or produce one admissible deterministic order capturing enough of the complete source sum. AP retains reflected, insertion and transport remainders; its common-pivot compensation is only a finite-line result. No fixed reveal-density window or critical-box remainder bound is known. The exact-divisor product seed has a vanishing certificate and supplies no Gamma upper bound. New UB4 controls complete cubic prediction for all small strengths on its specified records, but gives no positive gain or comparison to Gamma; it is a qualified interface, not a second active route. The FCB macroscopic version retains its own record set, with no arbitrary intersection asserted.",
+    "next": "Target liminf_R Gamma_R^sep>0 under the unchanged original variance. CR12-CR15 give a sufficient actual common-record two-completion integral over a deterministic source-scale prefix, with the MS source restriction and no extra pivot factor. Bound its CR19 combined seed-minus-conditional-loss term before the outer limsup, or produce one admissible deterministic order capturing enough of the complete source sum. AP retains reflected, insertion and transport remainders; its common-pivot compensation is only a finite-line result. No fixed reveal-density window or critical-box remainder bound is known. The exact-divisor product seed has a vanishing certificate and supplies no Gamma upper bound. New UB4 controls complete cubic prediction for all small strengths on its specified records, but gives no positive gain or comparison to Gamma; it is a qualified interface, not a second active route. The FCB macroscopic version retains its own record set, with no arbitrary intersection asserted. BR supplies a stronger qualified upper interface on its different H-selected scales, without a positive gain or scale-set intersection. FS6/FS18 keep the unestimated complete cubic cross correction in the fifth layer; a future joint estimate must retain that same-mask dependence.",
     "challenger": "Original-plane high-branch-density count entropy at the unchanged growing horizon: H_dense=sum mu_dense(k) log_+(mu_dense(k)/q_k)=o(log(1/delta_R)) for each fixed L. Keep the original unconditioned q reference and outer-volume-before-R-before-L order. C/LB prove the reduction; FC shows that a graph-uniform product of projected mixed-source means cannot close the remaining comparison. Even the entropy premise gives only clearing/reflected linear recovery and still needs an independent appropriate physical/nonlinear or reflected gap.",
     "parked": "The global same-source A_w<=2delta_w and accepted-history h-r<=2J, J<=h/4 candidate remain open and retained, but are not an additional active route. Fixed-topology enumeration, relaxed all-tree decorations, direct soft-plane clock removal and the old BG relative trial error are not current targets. Twist near-perimeter free energy and translated allocation-slice entropy do not supply the original source-count change of law. All original O1/O2/O4/O5 and the actual positive amplitude retain their separate obligations."
   },
@@ -2651,7 +2727,10 @@
     "Plane susceptibility is all-real, but RC tensor regularity is selected-scale with no proved density. Plane/bulk normalization and Gaussian/Bernoulli observation laws remain distinct.",
     "UB removes the alpha lower cutoff by substituting the published FB bad-mask probability into the newer BCU complete response proof. The old coarse FC good-mask estimate alone still would not give that conclusion.",
     "For compact targets, source domination is applied to the explicit signed residual coefficient sums. Projection increments are not asserted to be monotone under positive source domination.",
-    "The every-strength upper bound remains on chi/n^(4/3) record scales. Its compatible positive gain premise, full posterior higher degrees and full-scale amplitude remain unproved."
+    "The every-strength upper bound remains on chi/n^(4/3) record scales. Its compatible positive gain premise, full posterior higher degrees and full-scale amplitude remain unproved.",
+    "BR H endpoint scales and UB/BCU susceptibility records are different; no intersection, density or all-real-scale Binder statement is inferred.",
+    "FS17 is a direct sixth-cumulant response estimate after complete linear regression. The true fifth response also subtracts H35^T S3^-1 r3; the two same-mask factors cannot be averaged independently.",
+    "DS original zero-field graph is implicit in the older AB transcription and is now explicit in the current source statement. Pins may have either sign; an additional external field bound h_* changes exp(-2DJ) to exp(-2(DJ+h_*)). No field-uniform extension without a bound is asserted."
   ],
   "recovery_manifest": "input/recovery/manifest.json",
   "schema_version": 3,
@@ -3302,8 +3381,8 @@
       "MMS"
     ]
   },
-  "continuation_report": "output/uniform-original-target-cubic-2026-10-08.md",
-  "continuation_sources": "input/sources/all-strength-original-target-cubic-budget.json",
-  "continuation_publication": "output/uniform-original-target-cubic-2026-10-08.md",
-  "continuation_publication_record": "output/uniform-original-target-cubic-2026-10-08.json"
+  "continuation_report": "output/axial-cubic-and-fifth-response-2026-10-08.md",
+  "continuation_sources": "input/sources/bulk-cubic-budget-on-plane-records.json",
+  "continuation_publication": "output/axial-cubic-and-fifth-response-2026-10-08.md",
+  "continuation_publication_record": "output/axial-cubic-and-fifth-response-2026-10-08.json"
 }
