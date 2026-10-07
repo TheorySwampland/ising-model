@@ -4,6 +4,12 @@
 
 更新：2026-10-07，无额外 P/R 假设的实际协方差行筛选 CR1–CR30 与完整独审已完成；每个保留 mask 的小影响、全实尺度后验损失和全部固定记录矩均已证明。同期 AL 全尺度线性比较按 peer 来源归属。**原始联合问题尚未解决。** 完整题面见 [input/problem.md](../input/problem.md)。本次从实际远端 main 接续，完成[七个 unit 的只读核查](../input/resume-2026-10-07.md)，并按 Owner 的继续指示推进。既有完整线性平面投影、非线性余项和观测尾界保持原来的两点条件；接触概率因子保持实际 Γ 规范的范围。其他 unit 保持只读，结论依假设、证明和固定来源判断。
 
+## 固定接续记录更新
+
+[第二阶段报告](continuation-phase2-2026-10-07.md)、[第10–27批精确发布清单](continuation-publication-phase2-2026-10-07.json)、[九份完整来源／失败记录与逐项读取范围](../input/continuation-source-manifest-phase2.json)现已保存。原始F、实际正四点幅度、SG4b及全阶SCT仍开放。18cf的全尺度whole-plane线性系数预算、WC的native Z普通下尾及其δ^{3/2}有限校准均保留独立推导与来源区别；同期AL完整复核而不另冒领AR。新defect及部分contact/tensor增量仅按已实际读取深度记录。两条既有Forum评论已精确归档，本记录不重新发帖。
+
+后续CR到Lipschitz目标和可数测试条件律的延伸，以及小行和下完整后验线性上界，正在各自完整独审；它们尚未加入本页已证明结果。
+
 ## 当前最新实际定理：CR 全尺度协方差行筛选
 
 [407 行作者证明](../work/covariance-row-pruning.md)／[510 行完整非作者审查](../work/review-covariance-row-pruning.md)。两稿均由 root 全文读完。v1→v2 唯一修复为 CR8 的 additional pins 明确限定 within T；公式不变。所有实际估计使用指定最近邻临界自由态，不要求 P、R、预先存在场律或 Gaussianity。

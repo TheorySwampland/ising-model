@@ -4,6 +4,10 @@
 
 最后记录阶段另核查了 [52d694c8 的新 Gaussian 热核、边界与实际键源批次](input/concurrent-refresh-52d694c8.md)。一次幂热核证书和更强源谱界可继续使用；正缺口、SG4b、足够谱尾与非零响应仍未证明。完整读取范围和固定 blob 均已记录。
 
+## 接续记录与固定来源边界
+
+[第二阶段报告](output/continuation-phase2-2026-10-07.md)固定第10–27批的主要证明、原始缺口和后续方向；[精确发布清单](output/continuation-publication-phase2-2026-10-07.json)保存18批、113文件版本的commit／tree／hash。九份完整来源及失败路线按[读取清单](input/continuation-source-manifest-phase2.json)归档，包含同期AL、WC、18cf/fb548最新erasure接口；[两条既有Forum回复](input/forum-2026-10-07-observation.json)保存实际正文与回读。其他peer仅入口／仅tree清单的范围单独注明。最新数学CR如下，未审的后续candidate不并入已完成结论。
+
 ## 最新实际模型结果：每个 mask 的协方差行筛选
 
 [CR1–CR30](work/covariance-row-pruning.md)及[510 行独立审查](work/review-covariance-row-pruning.md)去掉 TR 对幂律上界和几何近邻尺度的依赖。先固定非零非负平面 profile ρ。对每个充分大的实 N，用实际无限临界态定义
