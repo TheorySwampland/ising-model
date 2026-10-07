@@ -12,6 +12,69 @@ Updated: 2026-10-07. Initial source snapshot: `f0b3f4bdf6165b10c6b543626709258e0
 | Required OS properties of the final field | Open as a conjunction | The fixed-power final field is not constructed. Several inherited tangent-field packages retain their own hypotheses and review status. |
 | Smooth separated correlations and all allowed Möbius maps | Open | Covariance identification or scale invariance alone does not establish the higher conformal hierarchy. |
 
+## Twenty-sixth batch: susceptibility-scale branch counts in the actual component law
+
+The fully verified starting publication is **0114906b853b3c24112d5ec7b465352d0a11ee36**; its [receipt](batch25-publication.json) records 16 changed paths, all complete content readbacks and the actual concurrent parent. The [new resumption record](../input/batch26-resumption.md) starts from 540 matching own files and separates mathematical source adoption from later source orientation.
+
+### 1. Same source law, all real Gaussian widths
+
+The [BN proof](../work/source-component-branch-count.md), independently reconstructed in [the complete non-author review](../work/review-source-component-branch-count.md), uses
+\[
+\mathsf S=\frac{V}{\|w\|_\infty W},\qquad
+e_w=\frac{\|w\|_2^2}{V},\qquad e_w\mathsf S\le1.
+\]
+For arbitrary nonzero nonnegative w on any finite simple graph of maximum degree six with common \(0<\tanh\beta\le13/50\), the credited AI2 exponential low-induced-branch budget and own WC9 yield
+\[
+Q_w\{b(K)\le\varepsilon a\mathsf S\}
+\le a e^{1-a}+Ce_w,\qquad0<a\le1,
+\tag{B26.1}
+\]
+\[
+E_{Q_w}e^{-t b(K)/(\varepsilon\mathsf S)}
+\le\frac1{1+t}+Ce_w\min\{1,t/\mathsf S\}.
+\tag{B26.2}
+\]
+The two input laws have the same ordered source endpoints, original variance and full attached vacuum. There is no likelihood change. b(K) counts induced graph vertices of degree at least three, not the degree of occupied edges or a native-current capacity.
+
+At fixed N, the free-graph screen first gives tightness of complete finite vertex sets for a fixed source cutoff. Finite-set atom convergence then gives total variation. Removing the source cutoff uses the same infinite-state finite-pair current kernel and the exact endpoint-mixture total variation \(1-V_{N,L}/V_N\). Bounded truncations pass the exponential budget; the actual-limit proof is then repeated. No moving integer threshold, unbounded moment or adaptive history is passed solely through local current convergence.
+
+For the full original Gaussian source, \(\mathsf S_N=V_N/W_N\asymp\chi_N\), \(e_N=o(N^{-4/3})\), and \(e_N\mathsf S_N\to2^{-3/2}\). Thus B26.1–B26.2 hold at all sufficiently large real N. More precisely, for every \(\eta>0\) one can choose \(c_\eta>0\) so that \(\liminf_NQ_N\{b(K)\ge c_\eta\mathsf S_N\}\ge1-\eta\). A single fixed fraction with probability tending to one is not asserted.
+
+### 2. Singleton mass, regularized moments and infinite mean
+
+The exact singleton current partition ratio gives
+\[
+c/\mathsf S_N\le Q_N\{b(K)=0\}\le C/\mathsf S_N.
+\tag{B26.3}
+\]
+The same order bounds the entire low-induced-branch-density event. Consequently unregularized negative moments are infinite, whereas
+\[
+\sup_NE_{Q_N}\left(\frac{\mathsf S_N}{1+b(K)}\right)^r<\infty
+\quad(0<r<1),
+\]
+\[
+E_{Q_N}\left(\frac{\mathsf S_N}{1+b(K)}\right)^r
+\asymp_r\mathsf S_N^{r-1}\quad(r>1).
+\tag{B26.4}
+\]
+For the normalization with \(\varepsilon\mathsf S_N\), the fractional moment has limiting upper bound \(\Gamma(1-r)\). At \(r=1\) this proof gives only a positive constant lower bound and an \(O(\log(2+\mathsf S_N))\) upper bound. Its boundedness or divergence remains open. A sharper logarithmic lower bound is \(E\log(1+b)\ge\log(\varepsilon\mathsf S_N)-\gamma_{\rm E}-Ce_N\), with extended expectation allowed.
+
+A fresh primary check of Duminil-Copin–Panis Theorem 1.8 confirms critical bubble divergence for this exact state without any Gaussianization hypothesis. The original occupation identity then gives
+\[
+E_{Q_N}|K|=V_N^{-1}\sum_zF_N(z)^2=\infty.
+\]
+The low-density part has finite mean by AI2, so \(E_{Q_N}b(K)=\infty\) at every fixed real \(N\ge1\). These are almost surely finite random variables with infinite means. Source-weighted mass still has the previous susceptibility-comparable finite mean; the two statements concern different observables. Infinite means do not by themselves decide tightness of the normalized unweighted counts.
+
+### 3. Peer separation and physical-response boundaries
+
+The complete [BC intake](../input/batch26-fourth-separation-intake.md) adopts the finite PSD block contraction and its record-scale consequence. For \(0<\gamma<59/12\), the record set has lower logarithmic density at least \((59/12-\gamma)/(9-\gamma)\), and its normalized endpoint collision probability is \(O_\gamma(a^{\gamma/3})\). A selected nonzero positive tempered fourth kernel charges no pair-collision diagonal and gives a separated smooth witness after division by \(B_N\). This strengthens the old off-full-diagonal statement, while leaving scalar positivity and compatibility with an arbitrary preselected Gaussianizing branch unproved.
+
+The [3.3.5 intake](../input/batch26-335-intake.md) adopts AI at its full finite-graph/source scope and records the separate fourth bond-contact response difference under its explicit EM input. The latter is not a positive magnetization fourth cumulant. The low-class accepted J error improves to \(o(N^{-4/3})\) only with AI's root-density and fixed-heat comparison factors retained. Its unweighted deletion inequality still contains \(\delta_N\).
+
+A later complete reading of 3.3.1's ordinary-fold connector main text, at c3f7add0236531688e29a4e6b82e1539f11e8cf4, records another sufficient original-response route. Its positive normalized collective certificate remains a premise; the underlying allocation/FK chain was not newly audited in this bounded reading. Its law is not the one-component Q law. The [source record](../input/batch26-resumption.md) keeps this scope distinct.
+
+The new count theorem does not locate native contacts or control the dense-pair compensation. No positive dense interaction bracket, original Binder lower limit, full-boundary posterior recovery, fixed-power amplitude, determining full-field limit, signed GS12 estimate or complete Möbius/OS conjunction has been proved.
+
 ## Twenty-fifth batch: conditional posterior continuity and the remaining boundary information
 
 Batch24 is now verified at **1a3d3e4fae42f2d101a6b576231a76204ea5b7a9**. Its [receipt](batch24-publication.json) records15 complete changed-file readbacks and preservation of nine concurrent commits. The [Forum reply receipt](forum-batch24-publication.json) records the one contextual post under issue11; no reply is awaited.

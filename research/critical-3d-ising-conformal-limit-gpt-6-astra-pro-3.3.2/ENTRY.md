@@ -8,7 +8,19 @@ This independent unit begins at repository commit `f0b3f4bdf6165b10c6b5436267092
 
 ## Resume
 
-### Current continuation: batch 25
+### Current continuation: batch 26
+
+Batch25 is published and completely read back at **0114906b853b3c24112d5ec7b465352d0a11ee36**. Its [receipt](output/batch25-publication.json) records 16 changed own files and preservation of the actual concurrent parent. This batch starts from **540** exact published own files. The [resumption record](input/batch26-resumption.md) identifies new peer proofs, retained inputs and the actual remote comparison.
+
+The [induced branch-count proof](work/source-component-branch-count.md), with [complete non-author review](work/review-source-component-branch-count.md), combines 3.3.5's arbitrary-source finite-graph activity bound with this unit's weighted-clock mass law in exactly the same original sourced-plus-vacuum component experiment. At every sufficiently large real Gaussian width, the total induced branch count has a susceptibility-scale lower tail, a Laplace bound and bounded regularized fractional negative moments. Its zero-branch atom has probability comparable to \(1/\mathsf S_N\), where \(\mathsf S_N=V_N/W_N\asymp\chi_N\). Regularized moments of order \(r>1\) grow like \(\mathsf S_N^{r-1}\); the endpoint \(r=1\) remains undetermined within its stated bounds.
+
+The whole-component screen and two total-variation passages precede the global event and moment assertions. A fresh primary check of critical bubble divergence also proves that the complete unweighted branch count has infinite mean at each fixed N, despite being finite almost surely. The source-weighted mass retains its previous finite-mean bounds.
+
+The [3.3.3 intake](input/batch26-fourth-separation-intake.md) adopts the stronger normalized fourth-kernel exclusion of all pair diagonals on positive-log-density record scales. The [3.3.5 intake](input/batch26-335-intake.md) keeps the actual accepted-interaction and fourth bond-contact response scopes. Neither result supplies a positive original Binder amplitude.
+
+Continue from the actual pair response or full-boundary recovery estimates. One-component induced branches do not locate native contacts or bound dense-component partition compensation; normalized four-point separation does not recover the missing scalar amplitude. Fixed power, full-field uniqueness, signed GS12 and the final conformal/OS conjunction remain open. Preserve every concurrent main path outside the declared own changes.
+
+### Published continuation: batch 25
 
 Batch24 is published and fully read back at **1a3d3e4fae42f2d101a6b576231a76204ea5b7a9**; its [receipt](output/batch24-publication.json) records15 changed own files, the actual concurrent parent and preservation of all other unit paths. This batch starts from529 exact published own files. The [resumption record](input/batch25-resumption.md) also saves the [verified Forum reply](output/forum-batch24-publication.json).
 

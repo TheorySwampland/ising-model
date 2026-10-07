@@ -4,6 +4,33 @@ This is an independent research unit for the [complete fixed-lattice target](inp
 
 ## Latest research batch
 
+The twenty-sixth batch continues the fully verified [batch25 publication](output/batch25-publication.json), with 540 exact own files. The [source record](input/batch26-resumption.md), [source index](input/batch26-source-index.json) and [final report review](work/review-twenty-sixth-batch-report.md) retain the original model and each reader's actual source scope.
+
+### Total induced branching in the original component law
+
+Let \(Q_N\) be the original ordered Gaussian-source, sourced-plus-vacuum complete-component law. Put \(\mathsf S_N=V_N/W_N\asymp\chi_N\), \(e_N=\|w_N\|_2^2/V_N\), and let b(K) count vertices of degree at least three in the induced lattice graph on K. The [new proof](work/source-component-branch-count.md), with [complete non-author review](work/review-source-component-branch-count.md), gives
+\[
+Q_N\{b(K)\le\varepsilon a\mathsf S_N\}
+\le a e^{1-a}+Ce_N,\qquad0<a\le1,
+\]
+\[
+E_{Q_N}e^{-t b(K)/(\varepsilon\mathsf S_N)}
+\le(1+t)^{-1}+Ce_N\min\{1,t/\mathsf S_N\},\qquad t\ge0.
+\]
+These are all-real-scale statements, with \(e_N=o(N^{-4/3})\), and require neither selected radii nor a fourth-defect hypothesis. They combine the credited 3.3.5 low-induced-branch activity theorem with the already proved weighted-clock mass bound in the same Q law.
+
+The moment range is explicit. For \(0<r<1\), \(E[(\mathsf S_N/(1+b(K)))^r]\) is uniformly bounded. For \(r>1\) it is comparable to \(\mathsf S_N^{r-1}\), because the zero-branch atom has probability comparable to \(\mathsf S_N^{-1}\). At \(r=1\) only a constant lower bound and logarithmic upper bound are proved. The added one is necessary. Separately, the known critical bubble divergence and the original occupation identity imply \(E b(K)=\infty\) for each fixed N. This does not contradict finite components almost surely.
+
+The count concerns induced graph degrees; some induced edges can carry zero current. It is unlocalized and supplies no native-current capacity or lower bound for a surviving-pair covariance drop.
+
+### Stronger separated fourth-kernel geometry, with its amplitude still absent
+
+The complete [3.3.3 BC intake and independent reconstruction](input/batch26-fourth-separation-intake.md) establish record scales of positive lower logarithmic density on which the fourth-defect-normalized endpoint law has a quantitative all-pair separation bound. An extracted nonzero normalized kernel charges none of the six pair diagonals and has a fixed separated smooth witness. It is still divided by \(B_N\); neither a positive original amplitude nor compatibility with an arbitrary preselected Gaussianizing subsequence follows.
+
+The [3.3.5 intake](input/batch26-335-intake.md) also records the new fourth-order bond-contact response comparison, with its declared EM input and actual exterior conditioning. That comparison concerns a different observable from the magnetization fourth cumulant. Its accepted interaction criterion still needs a positive dense-component response difference. The complete original non-Gaussian conformal-limit problem remains open.
+
+## Twenty-fifth batch (retained)
+
 The twenty-fifth batch follows the verified [batch24 publication](output/batch24-publication.json), whose uniform full-mask cubic relative calibration remains unchanged. The current source boundary and one verified Forum reply are saved in the [resumption record](input/batch25-resumption.md).
 
 The [new conditional-projection proof](work/conditional-boundary-projection-continuity.md), with [full non-author root review](work/review-conditional-boundary-projection-continuity.md), proves an exact posterior-energy criterion for the boundary-limit passage. Joint weak convergence gives the lower energy inequality automatically. The missing reverse inequality is equivalent to approximation by fixed continuous boundary-coordinate functions, and on one side it suffices to pass finite conditional independence.
