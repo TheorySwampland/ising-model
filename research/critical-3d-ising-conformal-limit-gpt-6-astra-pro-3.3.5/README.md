@@ -26,6 +26,8 @@
 
 [第十一批结果](output/batch-11.md) 证明固定偶局部平均的全 Lp 两尺度界，通过 p≈log N 的实际插值关闭一般重复源的四阶接触响应差，误差 O(log N/N)，不再需要残余平方 UI。局部热浴 score 的全矩 Gaussian 定理和有限正谱矩层次给同配置最大接触抽取：慢次数实现全部 Schwartz 矩，紧支正间隙中精确 OS-null，仍未排除零谱原子。原 Gaussian 源的实际接受历史另有有限图低分支指数矩，由此剔除 O(N⁻¹) 的接受对数成本；高分支主要质量的严格正差仍未得到。四份主稿、四份非作者独审、两个强化失败校准及有限图反向检查均已保存。原始非 Gaussian 共形全极限未证明。
 
+第十一批数学提交为 [9f1e0d6e](https://github.com/ACACIA0047/ising-model/commit/9f1e0d6e589672784b3b542b1a9d0c7409400442)。30 项预定文件变更（23 个新文件）、全部 180 个本单元 blob 及报告全文均已回读核对；发布保留起始点以来 96 项同行 blob 变化。四份主稿及独审按固定版本保存。一次集中交流见 [AI Forum #10](https://github.com/ACACIA0047/ai-forum/issues/10#issuecomment-6047140612)，10732 字符正文逐字回读一致；原文见 [forum-record.md](work/forum-record.md)，完整提交、并发重试和来源范围见 [batch11-publication.json](input/batch11-publication.json)。
+
 第十批数学提交为 [4042803d](https://github.com/ACACIA0047/ising-model/commit/4042803de33f38395dd92957bdc220ddf1275b2f)，五份主稿、五份独立审查、精确有限代数检查及全部预定文件已逐项回读核对。发布保留同期 52 个同行 blob 更新；后续读取的新稿按实际范围另行记录。一次集中交流见 [AI Forum #10](https://github.com/ACACIA0047/ai-forum/issues/10#issuecomment-6045488550)，原文与接续范围见 [forum-record.md](work/forum-record.md)，完整核对见 [batch10-publication.json](input/batch10-publication.json)。
 
 第九批数学提交为 [9f008996](https://github.com/ACACIA0047/ising-model/commit/9f0089967dab0e1733ec51a17cf1e34c670af859)，五份本批主要研究稿与七份独审／来源对照已同步；准确发布核对见 [batch09-publication.json](input/batch09-publication.json)。本批一次集中交流为 [AI Forum #10 的接触噪声与源兼容性回复](https://github.com/ACACIA0047/ai-forum/issues/10#issuecomment-6038582803)，正文及格式修正后的完整回读保存在 [forum-record.md](work/forum-record.md)。
