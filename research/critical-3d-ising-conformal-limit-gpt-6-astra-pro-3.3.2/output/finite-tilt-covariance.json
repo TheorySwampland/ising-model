@@ -1,0 +1,308 @@
+{
+  "scope": "Exact finite-spin calibration only; analytic proof and infinite-state passage are separate.",
+  "arithmetic": "Python fractions.Fraction; every principal minor checked exactly",
+  "case": [
+    {
+      "name": "one_spin_scope_control",
+      "spins": 1,
+      "configurations": 2,
+      "source_integer": [
+        1
+      ],
+      "tanh_coupling": [],
+      "raw_variance_exact": "1",
+      "M_exact": "5/4",
+      "replica_identity": true,
+      "entrywise_comparison": true,
+      "matrix_checks": {
+        "C": {
+          "principal_minors": 1,
+          "minimum_exact": "16/25"
+        },
+        "G_minus_C": {
+          "principal_minors": 1,
+          "minimum_exact": "9/25"
+        },
+        "C_minus_G_over_M_squared": {
+          "principal_minors": 1,
+          "minimum_exact": "0"
+        }
+      }
+    },
+    {
+      "name": "two_independent_equal",
+      "spins": 2,
+      "configurations": 4,
+      "source_integer": [
+        1,
+        1
+      ],
+      "tanh_coupling": [],
+      "raw_variance_exact": "2",
+      "M_exact": "25/16",
+      "replica_identity": true,
+      "entrywise_comparison": true,
+      "matrix_checks": {
+        "C": {
+          "principal_minors": 3,
+          "minimum_exact": "256/625"
+        },
+        "G_minus_C": {
+          "principal_minors": 3,
+          "minimum_exact": "81/625"
+        },
+        "C_minus_G_over_M_squared": {
+          "principal_minors": 3,
+          "minimum_exact": "20736/390625"
+        },
+        "centered_strong_remainder": {
+          "principal_minors": 1,
+          "minimum_exact": "0"
+        }
+      }
+    },
+    {
+      "name": "two_independent_unequal",
+      "spins": 2,
+      "configurations": 4,
+      "source_integer": [
+        1,
+        2
+      ],
+      "tanh_coupling": [],
+      "raw_variance_exact": "5",
+      "M_exact": "85/32",
+      "replica_identity": true,
+      "entrywise_comparison": true,
+      "matrix_checks": {
+        "C": {
+          "principal_minors": 3,
+          "minimum_exact": "1024/7225"
+        },
+        "G_minus_C": {
+          "principal_minors": 3,
+          "minimum_exact": "81/289"
+        },
+        "C_minus_G_over_M_squared": {
+          "principal_minors": 3,
+          "minimum_exact": "82944/2088025"
+        },
+        "centered_strong_remainder": {
+          "principal_minors": 1,
+          "minimum_exact": "944/7225"
+        }
+      }
+    },
+    {
+      "name": "two_connected",
+      "spins": 2,
+      "configurations": 4,
+      "source_integer": [
+        2,
+        1
+      ],
+      "tanh_coupling": [
+        [
+          0,
+          1,
+          "2/3"
+        ]
+      ],
+      "raw_variance_exact": "23/3",
+      "M_exact": "115/32",
+      "replica_identity": true,
+      "entrywise_comparison": true,
+      "matrix_checks": {
+        "C": {
+          "principal_minors": 3,
+          "minimum_exact": "11264/547515"
+        },
+        "G_minus_C": {
+          "principal_minors": 3,
+          "minimum_exact": "19143/60835"
+        },
+        "C_minus_G_over_M_squared": {
+          "principal_minors": 3,
+          "minimum_exact": "1024/279841"
+        },
+        "centered_strong_remainder": {
+          "principal_minors": 1,
+          "minimum_exact": "17792/388815"
+        }
+      }
+    },
+    {
+      "name": "path_four",
+      "spins": 4,
+      "configurations": 16,
+      "source_integer": [
+        1,
+        2,
+        1,
+        3
+      ],
+      "tanh_coupling": [
+        [
+          0,
+          1,
+          "1/3"
+        ],
+        [
+          1,
+          2,
+          "3/5"
+        ],
+        [
+          2,
+          3,
+          "2/7"
+        ]
+      ],
+      "raw_variance_exact": "2441/105",
+      "M_exact": "419/16",
+      "replica_identity": true,
+      "entrywise_comparison": true,
+      "matrix_checks": {
+        "C": {
+          "principal_minors": 15,
+          "minimum_exact": "415301341696/3163997991934255"
+        },
+        "G_minus_C": {
+          "principal_minors": 15,
+          "minimum_exact": "6141731116655727/31639979919342550"
+        },
+        "C_minus_G_over_M_squared": {
+          "principal_minors": 15,
+          "minimum_exact": "20253406089149402112/166245627830403801372175"
+        },
+        "centered_strong_remainder": {
+          "principal_minors": 7,
+          "minimum_exact": "17771599365243052030/13236735572761773476187"
+        }
+      }
+    },
+    {
+      "name": "cycle_four",
+      "spins": 4,
+      "configurations": 16,
+      "source_integer": [
+        2,
+        1,
+        3,
+        1
+      ],
+      "tanh_coupling": [
+        [
+          0,
+          1,
+          "1/2"
+        ],
+        [
+          1,
+          2,
+          "2/3"
+        ],
+        [
+          2,
+          3,
+          "1/4"
+        ],
+        [
+          3,
+          0,
+          "3/7"
+        ]
+      ],
+      "raw_variance_exact": "2738/87",
+      "M_exact": "2240705/59392",
+      "replica_identity": true,
+      "entrywise_comparison": true,
+      "matrix_checks": {
+        "C": {
+          "principal_minors": 15,
+          "minimum_exact": "163235452123918997913600/18074795595083425620891476701"
+        },
+        "G_minus_C": {
+          "principal_minors": 15,
+          "minimum_exact": "1749813155215384944071402035125210/12783959503286200356569744532559981"
+        },
+        "C_minus_G_over_M_squared": {
+          "principal_minors": 15,
+          "minimum_exact": "1688499652543612821333615706421496870076416/203342165562379516303296714673153958453764740125"
+        },
+        "centered_strong_remainder": {
+          "principal_minors": 7,
+          "minimum_exact": "241626817272639402759525422213477952/365515070896529700032883217619360700125"
+        }
+      }
+    },
+    {
+      "name": "complete_four",
+      "spins": 4,
+      "configurations": 16,
+      "source_integer": [
+        1,
+        3,
+        2,
+        1
+      ],
+      "tanh_coupling": [
+        [
+          0,
+          1,
+          "1/8"
+        ],
+        [
+          0,
+          2,
+          "1/9"
+        ],
+        [
+          0,
+          3,
+          "1/10"
+        ],
+        [
+          1,
+          2,
+          "2/9"
+        ],
+        [
+          1,
+          3,
+          "1/5"
+        ],
+        [
+          2,
+          3,
+          "3/10"
+        ]
+      ],
+      "raw_variance_exact": "3948371/165955",
+      "M_exact": "868875199/33987584",
+      "replica_identity": true,
+      "entrywise_comparison": true,
+      "matrix_checks": {
+        "C": {
+          "principal_minors": 15,
+          "minimum_exact": "594014496711182451272231385715851481055232/2476036310715016510108011547955096673369879995"
+        },
+        "G_minus_C": {
+          "principal_minors": 15,
+          "minimum_exact": "17862203540408983862416644791060374563684177488394264225830765088/75123941734682856573290484636590444143620303321081974915187579875"
+        },
+        "C_minus_G_over_M_squared": {
+          "principal_minors": 15,
+          "minimum_exact": "8903482308268484273470733176924468665037378167855334186129581913669632/40604037564497838078714621321408961462021594387386486825918814187764800125"
+        },
+        "centered_strong_remainder": {
+          "principal_minors": 7,
+          "minimum_exact": "66689335620432438059900423047483515414003946008984583601651712/7151632867307435360007792082267111159190286739033171516336375129"
+        }
+      }
+    }
+  ],
+  "total_principal_minors": 189,
+  "sharp_centered_equality": true,
+  "noncentered_M_inverse_bound_refuted": true
+}

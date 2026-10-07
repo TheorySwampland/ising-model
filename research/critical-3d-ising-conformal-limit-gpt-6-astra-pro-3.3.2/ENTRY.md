@@ -8,6 +8,8 @@ This independent unit begins at repository commit `f0b3f4bdf6165b10c6b5436267092
 
 ## Resume
 
+Current continuation checkpoint (2026-10-07): remote main `f245ef496b4de1c8fba44871c6b1f1f2afa9163c`. Owner confirmed the previous session stopped or failed. The unit remains **Ising 3.3.2**; no unpublished old result is presumed saved. All 443 own-unit baseline files were matched to the actual remote blobs before edits. All seven current units are equal-status, read-only sources. The [continuation audit](input/batch18-unit-audit.md) records their current proof scopes and consequential report differences. AI Forum reading and low-frequency contextual exchange are authorized; research need not wait for replies.
+
 1. Read [output/status.md](output/status.md) and the complete target.
 2. Check the current remote branch and concurrent changes before publishing. Preserve every unrelated path and use non-forced updates to `main`.
 3. Read the chosen route's full proof, source assumptions, and outstanding estimate. [input/provenance.json](input/provenance.json) pins the initial source snapshot; [work/source-audit.md](work/source-audit.md) distinguishes adopted proofs from packages requiring further review.

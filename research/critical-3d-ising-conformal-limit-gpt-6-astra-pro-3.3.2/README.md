@@ -4,6 +4,53 @@ This is an independent research unit for the [complete fixed-lattice target](inp
 
 ## Latest research batch
 
+The eighteenth batch resumes the existing **Ising 3.3.2** unit from actual remote main `f245ef496b4de1c8fba44871c6b1f1f2afa9163c`. The [all-unit audit](input/batch18-unit-audit.md) records the original target, all seven equal-status units, proof-reading depth, newly available annealed deletion contraction, and the distinction between published files and announced unpublished work. All 443 own-unit baseline files were verified against that remote tree. The complete original problem remains open.
+
+### Complete real-tilt endpoint response
+
+For the actual nonnegative variance-one source X=Σf_xσ_x, write M(t)=E₀e^(tX), and let Var_t include the actual tilted mean. The new [finite-tilt theorem](work/finite-tilt-endpoint-response.md) proves, for every signed linear Y with E₀[XY]=0,
+
+\[
+\operatorname{Var}_tY\ge
+\frac{\operatorname{Var}_0Y}{M(t)}+
+\frac{E_0[Y^2(\cosh(tX)-1)]}{M(t)^2}.
+\]
+
+Its short proof uses spin-flip symmetry and a weighted Cauchy–Schwarz inequality. A two-independent-spin example attains the bound. The lower bound for an arbitrary signed direction is instead M(t)^(−2) Var₀Y; a single spin shows why the orthogonality premise matters.
+
+Retain the original endpoint marginal ν_x=f_x(Gf)_x and partner operator K. Let K_t represent the actual tilted covariance on this fixed endpoint space and define
+
+\[
+\mathsf A_z=K-z^{-1}\int_0^zK_t\,dt,
+\qquad b_f(z)=1-z^{-1}\int_0^z M(t)^{-1}\,dt.
+\]
+
+The centered additive pair compression, defined by ⟨Jr,T_zJs⟩=2⟨r,A_zs⟩, obeys
+
+\[
+0\le T_z\le\tfrac12b_f(z)I,
+\qquad
+b_f(z)\le1-z^{-1}\int_0^z e^{-t^2/2}\,dt<1.
+\]
+
+This is the complete real tilt, with every source order and the original normalization retained. Its small-tilt expansion recovers the earlier physical four-point half-contraction with the factor z²/6. At each fixed actual Gaussian scale the new operator is compact and the bound is strict; no improved uniform-in-scale gap is asserted.
+
+The [independent derivation](work/finite-tilt-independent-derivation.md), [final-file proof review](work/review-finite-tilt-endpoint-response.md) and [exact finite calibration](output/finite-tilt-covariance.json) separate the analytical proof, completed infinite-source passage and finite regression. The calibration checks 7 finite graphs and 189 principal minors using rational arithmetic; it supplies no critical scaling theorem.
+
+### The actual scale problem remains visible
+
+The previously established PR20–PR22 scalar equation becomes
+
+\[
+\partial_{\log N}\log M_N(z)
+=-z^2\langle a_N,\mathsf A_{N,z}1\rangle_{\nu_N},
+\qquad a_N(x)=|x|^2/N^2-\tfrac12\partial_{\log N}\log V_N.
+\]
+
+The new operator supplies a positive-form Cauchy estimate for this entire drift. It does not make the signed scale integral tail-Cauchy. The independent fixed-amplitude primitive log V_N−(6−2Δσ)log N, a scale-uniform non-Gaussian witness, the determining full field law and special conformal covariance remain unresolved. The current [status](output/status.md) identifies these original obligations separately.
+
+## Seventeenth batch (retained)
+
 The seventeenth batch proves a uniform half-contraction for the actual centered additive endpoint compression, exponential concentration of logarithmic field observations, every fixed-order positive annular chain normalization, and an area-sized conditional-current source theorem. It also identifies exact obstructions to stronger pair-kernel positivity and complete-scale-record independence. The original fixed pure-power, full-sequence non-Gaussian conformal-field target remains open.
 
 ### The actual endpoint compression
