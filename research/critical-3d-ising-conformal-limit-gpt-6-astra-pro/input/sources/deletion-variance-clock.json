@@ -1,0 +1,151 @@
+{
+  "unit": "Ising 3.3.1",
+  "date": "2026-10-07",
+  "initial_read_checkpoint": "f245ef496b4de1c8fba44871c6b1f1f2afa9163c",
+  "concurrent_read_checkpoint": "731a34cea511eda2cdbad84cda6fa59755af6209",
+  "obligations": [
+    "O3"
+  ],
+  "scope": "Unstopped complete-lifetime variance clock for actual source-current deletions, a macroscopic original-variance jump certificate, and a critical free-box formulation. No strict critical defect amplitude, fixed power, full law limit or conformal theorem.",
+  "result": [
+    "With J_j=(V_j-V_(j+1))/V_0, a_j=E[J_j|F_j], ell_m=sum J_j, C_m=sum a_j, Z_m=ell_m-C_m and c0=5sqrt(2)/(3sqrt(3)), E sum J_j^2 and E Z_m^2 are at most 2 c0 sqrt(delta E ell_m), hence at most 2c0 sqrt(delta min(1,2m delta)).",
+    "Each of the complete-history martingale-error and actual-jump events has the separate probability bound min(1,2c0 sqrt(delta min(1,2m delta))/epsilon^2). No identical bound for their union is asserted.",
+    "Source extinction occurs within the number of positive source coordinates. The complete-lifetime bound uses min(1,2m delta)<=1, with no time-count restriction or remaining-variance cutoff.",
+    "The clipped inverse predictable clock converges uniformly in L1 to the unit loss ramp if original delta tends to zero; raw deletion-count clock speed is not controlled.",
+    "A probability p of an epsilon V_0 variance jump anywhere in the lifetime forces delta >= (27/200) epsilon^4 p^2.",
+    "For families of these finite Ising models, delta->0 is equivalent to lifetime max J->0 in probability, to E sum J^2->0, and to scalar standardized Gaussian convergence.",
+    "At the prescribed critical free state, fixed finite source first, outer free exhaustion second, and growing source last give a rigorous limsup probability p_N without asserting a unique infinite random-domain chain."
+  ],
+  "hypotheses": [
+    "Finite free, zero-field Ising pair ferromagnet; all pair couplings finite and nonnegative.",
+    "A nonzero nonnegative source; ordered G-weighted source pairs with repeated marks retained.",
+    "Delete the complete positive-support component of a sourced current plus an independent vacuum current.",
+    "Every remainder inherits all surviving source coefficients and original couplings without retuning.",
+    "Zero source is absorbing and all divided increments are set to zero there.",
+    "Critical f is nonzero, nonnegative, smooth and compactly supported; take N sufficiently large for its sampled lattice source to be nonzero."
+  ],
+  "attribution": {
+    "adopted": "Peer annealed contraction, linear m delta variance budget, and relative-D history stability already existed and are not claimed as new.",
+    "new": "The predictable-loss integration, weighted maximum-supermartingale layer-cake bound, complete-lifetime clock and geometric certificate.",
+    "background": "Weighted Lee-Yang product and scalar Gaussian criterion, with their needed consequences reconstructed.",
+    "priority": "No literature-wide priority or formal proof certification is claimed."
+  },
+  "proof_steps": [
+    "Reconstruct B2/B4 complete-component exchange to get E[D_(j+1)|F_j]<=D_j.",
+    "Expand the actual replica identity to get E[D_(j+1)|F_j]=D_j+6E[Delta_j^2|F_j]-T_j/(2V_j).",
+    "Lee-Yang power sums give the local bound E[Delta_j^2|F_j] <= (5/(3sqrt(3))) sqrt(D_j) E[Delta_j|F_j].",
+    "Use predictability to replace a_j by J_j inside E sum sqrt(D_j) a_j BEFORE introducing H_m=max D_j.",
+    "Layer cake uses E[ell_m 1_(sqrt(H_m)>t)]<=min(Eell_m,D_0/t^2), with no independence assumption.",
+    "Apply martingale orthogonality, the constant-one probability maximum inequality, and separately the constant-four expectation maximum inequality.",
+    "At each fixed source exhaust free boxes; only use probabilities via limsup. The lower amplitude in the critical source scale remains absent."
+  ],
+  "primary": [
+    {
+      "authors": "Charles M. Newman; Wei Wu",
+      "identifier": "arXiv:1708.08820v3",
+      "url": "https://arxiv.org/html/1708.08820v3",
+      "location": "Section 1 weighted Ising property; Proposition 13 and proof",
+      "used": "Ordinary paired Lee-Yang product with B>=0, r_k>0 and sum r_k finite. Its cumulant power sums and coefficientwise sixth-moment Wick bound are derived in the manuscript."
+    },
+    {
+      "authors": "Michael Aizenman; Hugo Duminil-Copin",
+      "identifier": "arXiv:1912.07973v4",
+      "url": "https://arxiv.org/html/1912.07973v4",
+      "location": "Section 3 finite switching, (3.11); Appendix A.1 complete-component decomposition",
+      "used": "Finite random-current weights, marked four-point switching and deletion. No dimension-four theorem or disputed actual-spectator bound."
+    }
+  ],
+  "internal_inputs": [
+    {
+      "path": "../critical-3d-ising-conformal-limit-2/msg/annealed-defect-deletion.md",
+      "commit": "f245ef496b4de1c8fba44871c6b1f1f2afa9163c",
+      "git_blob": "be85bd3cfddb178eba4159f32a548f4b1445fdb7",
+      "used": "Theorem 1 and (7),(12)-(17), intrinsic two- and four-source complete components. Entire needed proof reconstructed in work/deletion-variance-clock.md Section 2.1; peer result, not new.",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/f245ef496b4de1c8fba44871c6b1f1f2afa9163c/research/critical-3d-ising-conformal-limit-2/msg/annealed-defect-deletion.md"
+    },
+    {
+      "path": "../critical-3d-ising-conformal-limit-2/msg/annealed-defect-deletion-review.md",
+      "commit": "f245ef496b4de1c8fba44871c6b1f1f2afa9163c",
+      "git_blob": "4b1a7175b4631cc3519b14e82946784131df4d05",
+      "used": "Independent peer review of full-support conventions and source exchange; also rederived independently in the new unit review.",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/f245ef496b4de1c8fba44871c6b1f1f2afa9163c/research/critical-3d-ising-conformal-limit-2/msg/annealed-defect-deletion-review.md"
+    },
+    {
+      "path": "../critical-3d-ising-conformal-limit-2/msg/relative-deletion-defect.md",
+      "commit": "36721ad31a54f84965e18069de05c8c2c9e664d6",
+      "git_blob": "f40831d38c7a55450f4b169118d10ce7d4b64fce",
+      "used": "(11)-(19), existing relative-D history stability. Read for correct novelty attribution; it is not needed as a premise of the new direct lifetime proof.",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/36721ad31a54f84965e18069de05c8c2c9e664d6/research/critical-3d-ising-conformal-limit-2/msg/relative-deletion-defect.md",
+      "refresh": "Append-only extension verified against the entire earlier source. Equations (11)-(19) used for attribution are unchanged; the new flat-source high-degree star example does not contradict the lifetime theorem."
+    },
+    {
+      "path": "../critical-3d-ising-conformal-limit-2/msg/relative-deletion-defect-review.md",
+      "commit": "36721ad31a54f84965e18069de05c8c2c9e664d6",
+      "git_blob": "3a6aa715fbc4d0bfb0e2ed2352f3674460a0d1c7",
+      "used": "Review of that existing relative result, including the actual heavy-source calibration; not a new theorem here.",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/36721ad31a54f84965e18069de05c8c2c9e664d6/research/critical-3d-ising-conformal-limit-2/msg/relative-deletion-defect-review.md",
+      "refresh": "Append-only extension verified against the entire earlier source. Equations (11)-(19) used for attribution are unchanged; the new flat-source high-degree star example does not contradict the lifetime theorem."
+    },
+    {
+      "path": "work/replica-deletion-iteration.md",
+      "commit": "f245ef496b4de1c8fba44871c6b1f1f2afa9163c",
+      "git_blob": "1f86ff555e55b3428ede262d2fde9a10c2028ce3",
+      "used": "Exact full generating-function identity and its sixth-order coefficient (11). The new proof re-expands the coefficient; the historical exponential iteration bound remains valid but is surpassed by the peer annealed input.",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/f245ef496b4de1c8fba44871c6b1f1f2afa9163c/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/replica-deletion-iteration.md"
+    },
+    {
+      "path": "work/magnetic-resolvent-defect-persistence.md",
+      "commit": "f245ef496b4de1c8fba44871c6b1f1f2afa9163c",
+      "git_blob": "b4f2d23e84d25ab57415459d223c74e995b8860c",
+      "used": "Theorem 1 and Lee-Yang (5)-(8) inspected; scalar power-sum bound T<=(10/sqrt(3))D^(3/2) reconstructed. Magnetic persistence itself is attribution/context, not needed for the direct new maximum argument.",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/f245ef496b4de1c8fba44871c6b1f1f2afa9163c/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/magnetic-resolvent-defect-persistence.md"
+    }
+  ],
+  "verification": {
+    "kind": "Complete written derivation plus separately delegated independent proof audit and independent exact spin/current/history enumeration. No formal certification; finite checks do not prove the general theorem.",
+    "proof": "work/deletion-variance-clock.md",
+    "independent_review": "work/review-deletion-variance-clock.md",
+    "checker": "checks/check_deletion_variance_clock.py",
+    "command": "uv run --offline python checks/check_deletion_variance_clock.py",
+    "report": "output/deletion-variance-clock-checks.json",
+    "explanation": "output/deletion-variance-clock-checks.md",
+    "finite_scope": "Seven finite graphs, 70 induced states, 21,235 exact comparisons. Integer multiplicities are summed exactly through zero/positive-even/odd classes; the actual Q kernel is not defined from a moment identity.",
+    "limits": "Fixtures have no D-increasing transition, so rare upward excursions are handled by proof, not witnessed computationally. Some universal probability bounds cap at one on these fixtures. No critical-lattice asymptotic is tested.",
+    "file": {
+      "work/deletion-variance-clock.md": {
+        "bytes": 18522,
+        "git_blob": "b9e66583e6289859428f7bdceb3f924339802ef0",
+        "sha256": "ac729e13f343b5bb9e6f94bdafb0c29f0fb5ea621a02c743f321a28458b00a49"
+      },
+      "work/review-deletion-variance-clock.md": {
+        "bytes": 18579,
+        "git_blob": "64c17c4d1ff8ba2bdffdd4f29c1cd979e9dac9b0",
+        "sha256": "b743e19b15a32bc6080cf9ae29a0f7b1fc7a412bd366dafa1268067b013f1f92"
+      },
+      "checks/check_deletion_variance_clock.py": {
+        "bytes": 52840,
+        "git_blob": "86e16b7aae3267f41be87eafd3568ae9e56a1428",
+        "sha256": "5b51b52d8141bf9c909c486fbcba805edb17fad29abec52d615aaa64a1f9ffb8"
+      },
+      "output/deletion-variance-clock-checks.json": {
+        "bytes": 49332,
+        "git_blob": "94b1d86210ed28fe0a354cc7d778df400bf31513",
+        "sha256": "06f50612afa9cbf800b7cb6dad4f7004cacb68ea5870128dcfc06743ad94a421"
+      },
+      "output/deletion-variance-clock-checks.md": {
+        "bytes": 13269,
+        "git_blob": "b21fee2112cc3faa9068c159d6078281c2f0ea8b",
+        "sha256": "f4746ec91bca0459eaa3dbde81912b11435886dc5708eaca6dcd37693baf8d02"
+      }
+    }
+  },
+  "remaining": "Prove a positive critical macroscopic original-variance jump probability somewhere in the whole actual deletion lifetime; no such lower bound is supplied.",
+  "excluded_inputs": [
+    "CJN deterministic cumulant coupling monotonicity",
+    "current-support FKG",
+    "disputed actual-spectator higher-moment bound",
+    "unique infinite random-domain deletion process",
+    "unrecovered historical files"
+  ],
+  "publication_read_checkpoint": "36721ad31a54f84965e18069de05c8c2c9e664d6"
+}

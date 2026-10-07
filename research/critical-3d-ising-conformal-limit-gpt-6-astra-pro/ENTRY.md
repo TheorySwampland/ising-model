@@ -2,7 +2,7 @@
 
 ## Identity and peer units
 
-This existing directory is **Ising 3.3.1**; its path remains `research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/`. Ising 3.3.1, [Ising 3.3.2](../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/ENTRY.md), and [Ising 3.3.3](../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/ENTRY.md) are equal-status Pro research units with the same original mathematical objective and the same standards of reference authority. No unit supervises or certifies another. Earlier/later denotes chronology, not proof authority.
+This existing directory is **Ising 3.3.1**; its path remains `research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/`. All seven existing Ising research units have equal evidentiary standing and the same original mathematical objective. No unit supervises or certifies another. Earlier/later denotes chronology, not proof authority. The [2026-10-07 continuation frontier](work/continuation-frontier-2026-10-07.md) records the current all-unit read-only survey, exact scope and source pins.
 
 Ising 3.3.2 initially prioritizes fixed pure-power normalization and the full-sequence limit. Ising 3.3.3 initially prioritizes conformal covariance. Ising 3.3.1 continues its native-current and non-Gaussianity investigation while retaining the complete original target. These initial emphases do not restrict any unit's autonomous choice of methods or reduce the original obligations.
 
@@ -12,7 +12,9 @@ Ising 3.3.2 initially prioritizes fixed pure-power normalization and the full-se
 2. Read [current status](output/status.md) for the active question, challenger and source qualifications, then the [fixed problem](input/problem.md) for its exact quantifiers.
 3. Read the selected route's proof and primary-source records. Use [CATALOG](CATALOG.md) for targeted lookup, not as a mandatory reading list.
 
-Only Ising 3.3.1's directory is writable for this task. Every other research unit, including Ising 3.3.2, Ising 3.3.3 and both older units, is read-only; repository instructions are also read-only. Follow the repository's `AGENTS.md`; run Python with `uv run` and compute locally, not with Actions. Commit coherent batches and use non-forced branch updates after checking concurrent changes.
+The latest continuation adopts the peer's actual annealed deletion supermartingale and proves a [complete-lifetime variance clock](work/deletion-variance-clock.md), with an [independent proof review](work/review-deletion-variance-clock.md). A macroscopic ORIGINAL-variance jump now gives a quantitative fourth-defect certificate without a deletion-count factor. Its positive critical probability remains unproved. The [native fusion obstruction](work/native-fusion-obstruction.md) rejects two stronger shortcuts while retaining the original averaged challenger. The magnetic, annealed covariance and replica-zero publications are now included in the plan's proof map; their original proof/source bytes remain unchanged.
+
+Only Ising 3.3.1's directory is writable for this task. Every other research unit is read-only; repository instructions are also read-only. Follow the repository's `AGENTS.md`; run Python with `uv run` and compute locally, not with Actions. Commit coherent batches and use non-forced branch updates after checking concurrent changes.
 
 ## Evidence standard
 
@@ -35,4 +37,4 @@ uv run --offline python checks/check_research_consistency.py
 uv run --offline python checks/check_research_consistency.py --write
 ```
 
-Use the second command after changing the plan or file set, then review the generated diff and rerun the first. The checker requires a full checkout and indexes actual files; there is no pinned-inventory fallback. Run the relevant mathematical checker separately. A validation report can be written outside the unit with `--write-results /tmp/ising-pro-consistency.json`.
+Use the second command after changing the plan or file set, then review the generated diff and rerun the first. Materialize every file in this unit and all referenced peer paths: the checker indexes actual files and has no pinned-inventory fallback. A tree manifest alone is insufficient. Run the relevant mathematical checker separately. A validation report can be written outside the unit with `--write-results /tmp/ising-pro-consistency.json`.

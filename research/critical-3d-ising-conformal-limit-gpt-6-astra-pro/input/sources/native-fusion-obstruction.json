@@ -1,0 +1,89 @@
+{
+  "unit": "Ising 3.3.1",
+  "date": "2026-10-07",
+  "read_checkpoint": "f245ef496b4de1c8fba44871c6b1f1f2afa9163c",
+  "obligation": "O3",
+  "scope": "Two exact finite-Ising counterexamples to stronger conditional or stripped-intrinsic collision shortcuts. The original averaged factor-two conjecture remains open.",
+  "statements": {
+    "conditional_failure": "For a one-edge graph, tanh K=1/2, w=(1,6), a positive-Q singleton has h-2ell=2/43; w=(epsilon,1) gives h/ell unbounded.",
+    "union_grouping": "The full augmented/augmented A_w has an exact union-weighted B2/B2 cover sum retaining both exterior partitions. The ratio-retaining local interface Lambda_U<=2B4(U) is sufficient, not shown necessary.",
+    "valid_partition_bound": "Ambient ratio <=W(H minus intersection)/W(H)<=1/W(intersection), by GKS vertex log-supermodularity and deletion of crossing edges.",
+    "stripped_intrinsic_failure": "A four-vertex path with tanh K=1/2 and unit weights has sum B2(S)B2(T)/W(S intersect T)=3433/54>2B4(U)=560/9, excess73/54.",
+    "retained_countercheck": "On the same path Lambda_U(U)=3961/96 and 2B4-Lambda=6037/288>0. The original D-V^2A=5235/128>0 and delta=481/726>1/2.",
+    "not_conclusions": [
+      "No proof or counterexample of the general same-source A<=2delta.",
+      "No proof or counterexample of the retained-ratio local interface.",
+      "No positive critical cubic defect or conformal-limit conclusion."
+    ]
+  },
+  "hypotheses": [
+    "Finite free zero-field pair ferromagnets; finite nonnegative couplings.",
+    "Same nonnegative source in both independent ordered-pair averages, repeated marks retained.",
+    "Q is a full positive-support sourced-plus-vacuum component; distinct from native odd-component pairing."
+  ],
+  "internal_inputs": [
+    {
+      "path": "work/source-averaged-current-transfer.md",
+      "commit": "f245ef496b4de1c8fba44871c6b1f1f2afa9163c",
+      "git_blob": "edbc0fe9b40466c788cbda2c66021c358ae8aa7a",
+      "used": "Sections1-2 exact Q and partition correction, Section4 (18) existing forest comparison."
+    },
+    {
+      "path": "../critical-3d-ising-conformal-limit-2/msg/annealed-defect-deletion.md",
+      "commit": "f245ef496b4de1c8fba44871c6b1f1f2afa9163c",
+      "git_blob": "be85bd3cfddb178eba4159f32a548f4b1445fdb7",
+      "used": "Positive connected B4 and exact annealed B2/B4 exchange; independent overlapping B2/B2 collision not automatically controlled."
+    },
+    {
+      "path": "../critical-3d-ising-conformal-limit-2/msg/native-pairing.md",
+      "commit": "f245ef496b4de1c8fba44871c6b1f1f2afa9163c",
+      "git_blob": "9686faa3fef15cace6315cd5a62e7932700eb72d",
+      "used": "Distinguish the earlier native-first comparison from two independent full Q components."
+    },
+    {
+      "path": "work/mincut-contact-and-source-benchmark.md",
+      "commit": "f245ef496b4de1c8fba44871c6b1f1f2afa9163c",
+      "git_blob": "2e4b2aef2c6faeca809e351ff3999a3914f6909b",
+      "used": "Context only: an earlier different six-cycle counterexample to a stronger source benchmark."
+    }
+  ],
+  "additional_pinned_read_only_reference": {
+    "repository_path": "research/critical-3d-ising-conformal-limit-2/msg/native-augmented-collision.md",
+    "commit": "f245ef496b4de1c8fba44871c6b1f1f2afa9163c",
+    "git_blob": "2054dd3117b45bc616415c53e01df5fb7f92c416",
+    "url": "https://github.com/ACACIA0047/ising-model/blob/f245ef496b4de1c8fba44871c6b1f1f2afa9163c/research/critical-3d-ising-conformal-limit-2/msg/native-augmented-collision.md",
+    "used": "Complete native-first record and rho/ell/h comparison; never substitute full Q for its first record."
+  },
+  "verification": {
+    "proof": "work/native-fusion-obstruction.md",
+    "checker": "checks/check_native_fusion_obstruction.py",
+    "report": "output/native-fusion-obstruction-checks.json",
+    "command": "uv run --offline python checks/check_native_fusion_obstruction.py",
+    "method": "Direct exact five-state joint current multiplicity sum for B2/B4 and independently a full-domain ordered-mark sum for Q. Separate spin enumeration verifies moments and all normalizers. All 25 nonzero ordered path covers retained.",
+    "result": "PASS; stated conditional, stripped-intrinsic, retained-ratio and original-normalization fractions reproduced.",
+    "file": {
+      "work/native-fusion-obstruction.md": {
+        "bytes": 24826,
+        "git_blob": "8f0bc64c468602890108eb3fdd737efedeb43df5",
+        "sha256": "d17b9c8633aa01c84adeb1a943d57f3c1a2e0930e317f36565801e6852c1cfd9"
+      },
+      "checks/check_native_fusion_obstruction.py": {
+        "bytes": 20509,
+        "git_blob": "48caac88305a9edc825e69119ec41c74b897acac",
+        "sha256": "3b77ad0f3cbc27da8e9c0426248c57ed8ab461cff512efd97195759d98397667"
+      },
+      "output/native-fusion-obstruction-checks.json": {
+        "bytes": 23176,
+        "git_blob": "de3c24a952b49e24d85a4d3870befec8fa16b42f",
+        "sha256": "04747bd4d9bb964f80b1300a41c091ad06f2654abb274265e96d3297584f684d"
+      }
+    },
+    "scope": "Exact finite witnesses and normalization checks. General factorization/GKS statements depend on their written proof. No inference from finite search to the all-graph bound.",
+    "exploration": "A separate uncertified 32-background floating local search produced no factor-two counterexample. The manuscript records its limits; it is not rerun or used as a premise."
+  },
+  "excluded_inputs": [
+    "CJN coupling monotonicity",
+    "unconditional current FKG",
+    "disputed actual-spectator bound"
+  ]
+}

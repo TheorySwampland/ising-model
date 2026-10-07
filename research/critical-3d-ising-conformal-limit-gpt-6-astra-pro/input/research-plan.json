@@ -19,7 +19,7 @@
       "id": "O3",
       "goal": "Non-Gaussianity of the specified limiting field",
       "status": "open",
-      "gap": "No scale-uniform positive fourth defect or independent macroscopic non-Gaussian response has been established for the prescribed source sequence. Finite capture criteria and Gaussian-compatible responses do not supply the missing native growing-source estimate."
+      "gap": "No positive macroscopic ORIGINAL-variance jump probability or other scale-uniform fourth-defect lower bound is proved for the prescribed critical source. Complete-lifetime clock control and a quantitative jump certificate now hold, but do not provide the needed geometric probability."
     },
     {
       "id": "O4",
@@ -1271,11 +1271,113 @@
         "work/all-strength-gaussian-posterior.md"
       ],
       "note": "On sequences satisfying the all-inner-scale growth condition, delta_N(f0)->0 for one fixed positive compact test forces the complete Gaussian/BSC/erasure nonlinear prediction excess of every unchanged smooth compact source to vanish uniformly over bounded inverse-susceptibility strengths. Erasure uses its best fixed-coefficient linear baseline. Thus a positive liminf macroscopic excess forces a positive liminf original fourth defect on that class. The proof uses subsequence HS extraction and the full all-strength theorem, not degree truncation or covariance weak convergence. No independent positive excess or quantitative modulus is supplied."
+    },
+    {
+      "id": "PEER_ANNEALED_D_DELETION",
+      "title": "Actual current-component annealed contraction of the unnormalized fourth defect",
+      "status": "rechecked",
+      "requires": [
+        "CURRENT"
+      ],
+      "proofs": [
+        "work/deletion-variance-clock.md",
+        "work/review-deletion-variance-clock.md"
+      ],
+      "note": "Adoption of equal-status -2 Theorem 1, independently reconstructed by intrinsic B2/B4 exchange. Arbitrary nonnegative observer; no deterministic D domain monotonicity or new priority claim."
+    },
+    {
+      "id": "EXACT_REPLICA_SIXTH_BALANCE_CURRENT",
+      "title": "Exact sixth-order balance of the genuine sourced-plus-vacuum deletion law",
+      "status": "rechecked",
+      "requires": [
+        "CURRENT"
+      ],
+      "proofs": [
+        "work/replica-deletion-iteration.md",
+        "work/review-deletion-variance-clock.md"
+      ],
+      "note": "Published full replica identity re-inspected and its coefficient independently re-expanded. This declaration adds navigation for the exact identity, not a claim of a new proof of the historical 4^m bound."
+    },
+    {
+      "id": "LIFETIME_CURRENT_VARIANCE_CLOCK",
+      "title": "Unstopped actual-deletion variance clock through source extinction",
+      "status": "rechecked",
+      "requires": [
+        "PEER_ANNEALED_D_DELETION",
+        "EXACT_REPLICA_SIXTH_BALANCE_CURRENT",
+        "LY_BOUNDED_SOURCE"
+      ],
+      "proofs": [
+        "work/deletion-variance-clock.md",
+        "work/review-deletion-variance-clock.md"
+      ],
+      "note": "New predictable-loss/layer-cake proof: E sum J^2 and E Z_m^2 <=2c0 sqrt(delta Eell_m), c0=5sqrt(2)/(3sqrt(3)); complete lifetime has no time-count or remaining-variance restriction. This is a finite/free-box theorem, not a positive critical amplitude."
+    },
+    {
+      "id": "LIFETIME_ORIGINAL_VARIANCE_JUMP_CERTIFICATE",
+      "title": "Macroscopic whole-lifetime original-variance jump certificate and Gaussian diagnostic",
+      "status": "rechecked",
+      "requires": [
+        "LIFETIME_CURRENT_VARIANCE_CLOCK",
+        "LY_BOUNDED_SOURCE"
+      ],
+      "proofs": [
+        "work/deletion-variance-clock.md",
+        "work/review-deletion-variance-clock.md"
+      ],
+      "note": "A genuine event of probability p with a jump >=epsilon V_original implies delta >=(27/200)epsilon^4 p^2. Vanishing delta is equivalent to absence of macroscopic lifetime jumps and scalar Gaussianization. Critical p_N is an outer-free-box limsup; its positive scale lower bound is unproved."
+    },
+    {
+      "id": "NATIVE_FUSION_SHORTCUT_COUNTEREXAMPLES",
+      "title": "Exact Ising obstructions to conditional loss comparison and stripped intrinsic fusion",
+      "status": "rechecked",
+      "requires": [
+        "CURRENT"
+      ],
+      "proofs": [
+        "work/native-fusion-obstruction.md"
+      ],
+      "note": "One-edge conditional hitting/loss ratio can diverge; four-vertex path has intrinsic sum3433/54>2B4=560/9. The retained-ratio interface and general A<=2delta remain open and are not refuted."
     }
   ],
-  "coverage": "The main claim graph retains its recorded proof qualifications and source dependencies. Published supplemental declarations are stored separately until their remaining source identifiers are mapped; neither catalogue inclusion nor metadata consistency certifies mathematics. The current proof map and route describe the continuation frontier.",
-  "review_date": "2026-10-06",
+  "coverage": "The main claim graph retains its inherited proof qualifications and adds only the specifically reconstructed current-deletion inputs and new lifetime/failed-fusion results. Recovered publications are now indexed. All-unit survey links describe exact scope, not wholesale certification; supplemental source identifiers and unavailable history remain separately qualified.",
+  "review_date": "2026-10-07",
   "records": [
+    {
+      "title": "Complete-lifetime variance clock and original-defect certificate",
+      "proof": "work/deletion-variance-clock.md",
+      "source": "input/sources/deletion-variance-clock.json",
+      "scope": "Adopts the peer annealed supermartingale and proves a new complete-lifetime squared-jump/clock bound. A positive original-variance jump event forces delta >=(27/200)epsilon^4 p^2; the critical lower probability is still missing.",
+      "evidence_status": "published written derivation; complete new proof independently reviewed and finite current kernel checked, without promoting critical O1-O5"
+    },
+    {
+      "title": "Exact obstructions to stronger native-fusion shortcuts",
+      "proof": "work/native-fusion-obstruction.md",
+      "source": "input/sources/native-fusion-obstruction.json",
+      "scope": "Actual Ising one-edge and four-vertex-path counterexamples reject only the stated conditional and stripped-intrinsic shortcuts. The same-source A<=2delta conjecture and retained-ratio local interface remain open.",
+      "evidence_status": "published written derivation; exact finite source/current calculations and proof inspection, not a critical-lattice counterexample"
+    },
+    {
+      "title": "Published magnetic-resolvent persistence",
+      "proof": "work/magnetic-resolvent-defect-persistence.md",
+      "source": "input/sources/magnetic-resolvent-defect-persistence.json",
+      "scope": "Published at a610a386; one-sided unnormalized-D persistence under true weakening. Peer annealed deletion now supplies stronger history control. No positive original critical defect is obtained.",
+      "evidence_status": "published written derivation; inspected needed source and proof inputs, preserving the original source review qualifications"
+    },
+    {
+      "title": "Recovered annealed covariance response operator",
+      "proof": "work/annealed-deletion-response-operator.md",
+      "source": "input/sources/annealed-deletion-response.json",
+      "scope": "Exact recovery at 041d614c. The true Q-averaged covariance has a DSS-Hessian Loewner response and all-root control; no source-scale positive response is supplied.",
+      "evidence_status": "published written derivation; restored source bytes are indexed without claiming a new whole-proof certification"
+    },
+    {
+      "title": "Recovered imaginary-field replica-zero constraint",
+      "proof": "work/replica-zero-constraint.md",
+      "source": "input/sources/replica-zero-constraint.json",
+      "scope": "Exact recovery at 041d614c. Positive squares enforce multiplicity and derivative constraints on genuine deletions. They give no bounded variance-normalized first zero for the critical source.",
+      "evidence_status": "published written derivation; restored source bytes are indexed without promoting the missing critical zero estimate"
+    },
     {
       "title": "Boundary and fragment capture",
       "proof": "work/boundary-normalized-variance-capture.md",
@@ -1348,16 +1450,17 @@
     }
   ],
   "current_route": {
-    "active": "Native growing-source capture / independent positive defect",
-    "next": "Study the ordered large-window limit lim_(L->infinity) limsup_(N->infinity) b_(N,L)=0 or estimate actual captured variance directly. Do not retry full-sequence b_(N,L)->0 at fixed L; that target is disproved. A positive fourth-defect mechanism must be obtained separately.",
-    "challenger": "A direct lower bound for the two-sourced-current physical meeting, at the unchanged source average and normalization.",
-    "parked": "Further recoloring variants, thermal-window constants, local tree/cube decoration and higher finite test counts without a native scale estimate. O1/O2/O4/O5 remain separate open obligations."
+    "active": "Whole-lifetime critical original-variance jump probability / non-Gaussian defect",
+    "next": "Use the actual sourced-plus-vacuum deletion history at unchanged critical coupling to prove a positive limsup, then if possible liminf, for a jump >=epsilon times the ORIGINAL source variance somewhere before extinction. The new theorem gives delta >=(27/200)epsilon^4 p^2 with no deletion-count loss. Keep fixed finite source, outer free exhaustion, then source-scale limits in that order.",
+    "challenger": "Same-positive-source independent augmented/augmented meeting A_w versus physical delta_w, retaining ambient partition ratios. The peer native-odd/augmented bound concerns another law. Pointwise hitting/loss and the stripped intrinsic cover-fusion shortcuts have exact Ising counterexamples; the retained local interface and A_w<=2delta_w remain open.",
+    "parked": "Further clock constants, raw count horizons, local tree/cube decoration and extra small-graph tests without a native critical lower estimate. Ordered large-window capture may provide geometric input, but fixed-dilation full-sequence boundary-ratio smallness is disproved and not retried. O1/O2/O4/O5 retain their separate missing conclusions."
   },
   "warnings": [
     "CJN auxiliary inequality (43) has a checked counterexample; the main coupling-monotonicity assertion (7) is not refuted but has an unresolved proof gap. All imports remain conditional. Alternating Ursell signs are a separate input.",
     "The recovered overlap-boundary-historical capsule contains a stronger random-induced-domain Gibbs-uniqueness assertion. It is quarantined; live work/overlap-buffer-saturation.md uses only selected-free disintegration. Passing finite checks does not validate that stronger assertion.",
     "The local preset-cycle capsule and the published cycle-budget note are distinct versions. Preserve both; do not infer that the overlap-dependent extension was already included on main.",
-    "A positive response for a modified model or a local auxiliary graph does not complete the fixed-lattice CFT proposition."
+    "A positive response for a modified model or a local auxiliary graph does not complete the fixed-lattice CFT proposition.",
+    "The inspected peer annealed theorem proves average D contraction and a linear m delta variance budget without CJN7; it does not repair deterministic fourth-cumulant monotonicity. The general same-source augmented/augmented A<=2delta conjecture is distinct from the valid native-odd/augmented comparison."
   ],
   "recovery_manifest": "input/recovery/manifest.json",
   "schema_version": 3,
@@ -2007,5 +2110,7 @@
       "GKS_FINITE",
       "MMS"
     ]
-  }
+  },
+  "continuation_report": "work/continuation-frontier-2026-10-07.md",
+  "continuation_sources": "input/sources/continuation-frontier-2026-10-07.json"
 }
