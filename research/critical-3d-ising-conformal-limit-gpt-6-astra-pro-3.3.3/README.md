@@ -4,6 +4,12 @@
 
 最后记录阶段另核查了 [52d694c8 的新 Gaussian 热核、边界与实际键源批次](input/concurrent-refresh-52d694c8.md)。一次幂热核证书和更强源谱界可继续使用；正缺口、SG4b、足够谱尾与非零响应仍未证明。完整读取范围和固定 blob 均已记录。
 
+## 最新只读来源核查：真实揭示已有加强
+
+[固定 8f / 240 的接续核查](input/concurrent-refresh-8f1c8991-240b3606.md)、[8f 完整源审](input/review-peer-clearing-8f1c8991.md)、[240 完整源审](input/review-peer-clearing-240b3606.md)与[精确来源清单](input/concurrent-refresh-8f-240-manifest.json)已保存。Unit 2 的 erasure 定理已经控制真实后验修正：每个强度都有固定正比例的预测量；新增结果还允许在一个固定小总强度区间内，从非零 baseline 继续获得正增益。当前不能再沿用“完全没有修正项控制”的旧表述。
+
+240 的实际 marked double-vacuum 过程另有 EΣ(Δloss)²≤Cλδ_R，以及有限 patch 到整平面接触分布的 C/L 总变差尾，对全部强度一致。前者只把 loss 与随机 compensator 的差控制为小量，后者只移除空间 patch 尾；都没有给原 Q_w 第四缺陷的正下界。大强度饱和、归一化小接触量尾、完整记录到平滑迹的充分性，以及 original-current 传递仍开放。两份固定源审保留作者归属及各自读取范围，旧 272/52 记录作为历史不改写。
+
 ## 当前边界证书：三个固定平滑观测的弱噪声立方增益
 
 [WN1–WN24](work/weak-noise-cubic-certificate.md)及[全文非作者复核](work/review-weak-noise-cubic-certificate.md)接续 SL/CP 的同一个实际场律条件分支：(P)、同序列 (R)、1<p=2Δ<2。对任意固定非零正体探针 f、正平面权重 ρ 和正平面测试 h（ρh≠0），令 X=Φ(f)、Y=τ(ρh)。已审解析性、Euclidean 不变性、U₄≤0 与无 contact passage 严格给出

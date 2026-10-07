@@ -2,7 +2,26 @@
 
 第一阶段固定接续记录：[九个已发布批次与原始开放前沿](continuation-2026-10-07.md)；[逐批实际父提交、完整树核验和文件哈希](continuation-publication-2026-10-07.json)。[272d7a69 来源核查](../input/concurrent-refresh-272d7a69.md)和 [52d694c8 新批次核查](../input/concurrent-refresh-52d694c8.md)保留各自固定时间的来源及缺口。后续最新结果置于本页前端；以下历史状态与较旧待办以明确的后继证明为准。
 
-更新：2026-10-07，三个固定平滑观测的弱噪声立方证书批次。**原始联合问题尚未解决。** 完整题面见 [input/problem.md](../input/problem.md)。本次从实际远端 main 接续，完成[七个 unit 的只读核查](../input/resume-2026-10-07.md)，并按 Owner 的继续指示推进。既有完整线性平面投影、非线性余项和观测尾界保持原来的两点条件；接触概率因子保持实际 Γ 规范的范围。其他 unit 保持只读，结论依假设、证明和固定来源判断。
+更新：2026-10-07，WN 发布后同步固定 8f / 240 真实揭示与清理来源。**原始联合问题尚未解决。** 完整题面见 [input/problem.md](../input/problem.md)。本次从实际远端 main 接续，完成[七个 unit 的只读核查](../input/resume-2026-10-07.md)，并按 Owner 的继续指示推进。既有完整线性平面投影、非线性余项和观测尾界保持原来的两点条件；接触概率因子保持实际 Γ 规范的范围。其他 unit 保持只读，结论依假设、证明和固定来源判断。
+
+## 当前同行来源：后验修正已有控制，饱和仍未证明
+
+[固定 8f / 240 接续核查](../input/concurrent-refresh-8f1c8991-240b3606.md)归档了两份全文非作者源审和精确 blob/哈希清单。Unit 2 在 8f 已有真实 erasure 结论
+
+\[
+\frac{pA_U}{1+p\kappa_\Pi}\le\overline P_U\le\overline H_U\le pA_U,
+\qquad
+0\le\overline S_U\le\frac{p^2\kappa_\Pi A_U}{1+p\kappa_\Pi},
+\qquad
+\overline P_{+-}(\lambda)\ge\eta_f\overline H_{+-}(\lambda)
+\quad(\lambda\ge0).
+\]
+
+因此旧记录中“尚无 S 控制”只能按其固定历史和来源范围理解，不能覆盖现状。240 的新 baseline 定理保留旧 signed pinning 和真正 posterior 分母，给 EΣc_z²≥(1−pK)_+²ΣF_z²；双正源的精确 generator 为 a_REΣ_{v_z>0}c_z^+c_z^-/v_z，外面没有多余 survival factor。由此对 SQ 选定尺度上的两块指标源或固定正 smooth 源形状，在固定小总强度区间 0≤λ₁≤λ₂≤λ_f* 上，解释协方差增益≥c_f(λ₂−λ₁)V_R。它不能在任意大基线后重新套用原影响量。
+
+240 的另两项新结果为：同一个静态双 vacuum 样本的清理历史满足 E𝓜_λ²=EΣ(Δloss)²≤Cλδ_R，𝓜=loss−Λ 而 Λ 仍为随机 compensator；完整 sourced-plus-vacuum 组件的逃逸概率≤C/L，因而固定 a_R 归一化的有限 patch/整平面接触分布 TV 差≤C/L，对全部强度和阈值一致。前者没有把历史增量之和变成选中并集重新删除的损失；后者没有证明 a_RM_{R,∞} 在尺度极限中远离零。
+
+8f 另已排除 retained independent marks 下的 vanishing-loss Q_w 全覆盖方案，以及 contact-size/hit tilt 制造原源宏观 loss 的方案。retained-cover 任意逐项常数也被有限树族反驳；该族仍服从同源森林的全局补偿，不能当成原三维模型的反例。当前仍需原 Q_w 法则/损失的有效传递、全强度残余控制与 SG4b 的固定平滑迹充分性。此次来源更新没有关闭 F、原第四振幅或完整 SCT；ES/GP 的实际六次谱质量及正响应也没有增加新输入。
 
 ## 当前有限矩证书：弱噪声三测试与 α³ 增益
 
