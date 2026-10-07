@@ -4,6 +4,38 @@
 
 最后记录阶段另核查了 [52d694c8 的新 Gaussian 热核、边界与实际键源批次](input/concurrent-refresh-52d694c8.md)。一次幂热核证书和更强源谱界可继续使用；正缺口、SG4b、足够谱尾与非零响应仍未证明。完整读取范围和固定 blob 均已记录。
 
+## 最新完成：整个微观三次最优值与精确四点首项
+
+[完整定理 SC1–SC40](work/complete-sparse-cubic-projection.md)与[全文独审](work/review-complete-sparse-cubic-projection.md)已将前批组件接成一个实际微观变分极限定理。前提为全局两点上界 (P)、同一实格距序列的单位 Riesz 渐近 (R)、1<p<3/2，并固定其中一个实际 body/plane 联合场律。观察强度 α>0、非负平滑紧支 profile ρ 和有正法向间距的实 bulk test f 均先固定。
+
+对每个实际随机 mask B，允许系数依赖其全部几何，分别在所有一次及三次单项式中优化。有限外盒先趋于全空间，随后沿上述同律格距趋零，得到
+
+\[
+\lim_{a\downarrow0}\lim_{N\to\infty}
+ E_B E_N|L^{(3)}_{a,N,B}|^2
+=\mathcal Q^{(3)}_\alpha
+=\langle\mathbf b_f,\Gamma_\alpha^{-1}\mathbf b_f\rangle,
+\qquad
+\mathbf b_f=(\alpha v_f,\alpha^3d_f/6).
+\]
+
+这里 A=ατ(ρ·)+√αW，W 独立于整个实际场律；连续特征为 A(g)+:A³:_V(h)/6，V 是 A 的完整 covariance。d_f(z₁,z₂,z₃)=∫f(x)u₄(x,z₁,z₂,z₃)dx，而 v_f 是相应二点核积分。最优预测器本身与任意有限固定 body、plane、record 测试联合弱收敛；没有声称不同概率空间上的字面 L² 收敛。
+
+新综合证明以同一个场律识别全部源和作用。AS/CP 给分离点收敛，NK 的实际四环／六环控制给 u₄、u₆ 强 L²；正 body/plane 间距另给混合源共同可积平方上界。KQ/WQ/BF/CO 的格点均值经该强收敛接到连续正规方程。光滑有限张量仅用于固定试探；最优系数无需逐点有界。TS 按外盒、格距、稠密试探、坏 mask 阈值的顺序传递整个最优值。
+
+与已证明的完整微观线性极限结合，进一步取得精确首项
+
+\[
+\lim_{\alpha\downarrow0}\alpha^{-3}
+ \lim_{a\downarrow0}\lim_{N\to\infty}
+ \big(\mathcal Q^{(3)}_{a,N}-\mathcal Q^{(1)}_{a,N}\big)
+=\frac16\|d_f\|^2_{\operatorname{Sym}^3 L^2(\rho dz)}.
+\]
+
+这里每个 α 均先取完整格距极限；不涉及 α(a)。对既定的非负分离 product bulk test 与非零 ρ，WN 的解析判据使右端为正当且仅当该实际场律非高斯。这个条件性等价仍未给出实际正幅度。d_f 也不是旧 LP 中同名的隐藏线性能量标量。
+
+独审只要求两处范围修复：以正测试分解和二次极化覆盖实有符号 f；在单探针比较中显式要求 ||h||_{L²(ρ)}>0。完整修订前后对象、两处差异及来源读取范围都已保存。此定理完成度数至多三的极限；所有次数和完整后验、原始 F、严格非高斯幅度、完整 Möbius/SCT 仍需新的实际估计。下方较早的“综合稿待审”状态保留为研究过程记录。
+
 ## 最新三次组件：连续完整 Gram、全部作用与稠密试探
 
 四份正文 [CG](work/continuous-noisy-cubic-gram.md)、[KQ](work/linear-cubic-cross-quadrature.md)、[WQ](work/wick-fourth-action.md)、[TS](work/sparse-trial-score-stability.md)及四份完整独立审查已接上 TC、NK、SR、CO、BF。它们处理三个不同问题，前提保持分明。
