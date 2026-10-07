@@ -1,0 +1,230 @@
+{
+  "kind": "independent_mathematical_review_bindings",
+  "reviewer": "survey_stress",
+  "unit": "Ising 3.3.1",
+  "date_utc": "2026-10-07",
+  "verdict": "PASS for BR1-BR19 at stated scope",
+  "author_role": "survey_early; reviewer is non-author",
+  "manuscript": {
+    "file": "peer-read/bulk-cubic-budget-on-plane-records.md",
+    "bytes": 20349,
+    "lf": 337,
+    "sha256": "200a6003b19aadd0e289e9249bb4d76562a4dc86ca2aeb4f573fdaa9e70306af",
+    "git_blob": "fd02042a9b9a10c937295baa60cac8e0521b967d"
+  },
+  "author_manifest": {
+    "file": "peer-read/bulk-cubic-budget-on-plane-records.json",
+    "bytes": 12941,
+    "lf": 179,
+    "sha256": "ad8d2e9b3e79d6015285d35d73b1ec230dd142a71d9976fcb63a032c87cae875",
+    "git_blob": "03e3e486fa1b019450396007c15c74fbb9ed48d5"
+  },
+  "review": {
+    "file": "peer-read/review-bulk-cubic-budget-on-plane-records.md",
+    "bytes": 17162,
+    "lf": 140,
+    "sha256": "551978823335cb0ab2a25b0c470ff4ba94d764d9c5423278c6e9791d60c750e8",
+    "git_blob": "60b7899f06d27abf0b6f8f8bf0efe70037adedb5"
+  },
+  "corrections": [
+    {
+      "kind": "source path only",
+      "old_manifest_sha256": "cc7e54534f070d618b6a735e68e05d6e537d5d2e75c6b95ecac90f0f0310eb26",
+      "new_manifest_sha256": "ad8d2e9b3e79d6015285d35d73b1ec230dd142a71d9976fcb63a032c87cae875",
+      "description": "Author changed DS all-degree-top-schur repository path from 3.3.4 to 3.3.3; exact inverse replacement reproduces old hash; manuscript unchanged."
+    }
+  ],
+  "sources": [
+    {
+      "file": "peer-read/d8e193-plane-source/plane-susceptibility-lower-bound.md",
+      "bytes": 14829,
+      "lf": 263,
+      "sha256": "5cbedb6ae4c62f89fda8be03c879d188e972e21f2e887d3685e92721a3794a42",
+      "git_blob": "63955e94e48893c58da008df87c7ceb999bde8c8",
+      "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/plane-susceptibility-lower-bound.md",
+      "commit": "d8e193435e166080505cf25d84a2390e8a26f89d",
+      "reviewer_read_scope": "PL sections 1-3 directly reopened; H balance independently reconstructed. Later applications are not premises."
+    },
+    {
+      "file": "peer-read/d8e193-plane-source/review-plane-susceptibility-lower-bound.md",
+      "bytes": 14967,
+      "lf": 165,
+      "sha256": "4490cd568930edb53f39d8b598558c083a1bde5bc67575bdbd302d43006dbe11",
+      "git_blob": "ab4b569907a70bdd6a5289711f7021d1bc99a57b",
+      "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/review-plane-susceptibility-lower-bound.md",
+      "commit": "d8e193435e166080505cf25d84a2390e8a26f89d",
+      "reviewer_read_scope": "Complete review read; inherited targeted primary statement/proof audit distinguished from current review."
+    },
+    {
+      "file": "peer-read/d8e193-plane-source/regular-scale-cubic-source.md",
+      "bytes": 12753,
+      "lf": 259,
+      "sha256": "9efdd0b8a0afdcf965f5eeef4209d3ecff9f249a874240b32e57d09726db2e8c",
+      "git_blob": "0dce4059c5f0168ce4bc97db21681a151998e6f3",
+      "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/regular-scale-cubic-source.md",
+      "commit": "d8e193435e166080505cf25d84a2390e8a26f89d",
+      "reviewer_read_scope": "RC definitions, endpoint selector and envelope directly reopened; only H lower bound/selector adopted."
+    },
+    {
+      "file": "peer-read/d8e193-plane-source/review-regular-scale-cubic-source.md",
+      "bytes": 19107,
+      "lf": 271,
+      "sha256": "f1e5cb60506ffb09a63c43fdeddd9ce7f49cc45cb7874a50905265956e874272",
+      "git_blob": "419f341340c90aff9cd6888a0b5066bca842f836",
+      "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/review-regular-scale-cubic-source.md",
+      "commit": "d8e193435e166080505cf25d84a2390e8a26f89d",
+      "reviewer_read_scope": "Complete review read including section 9; only scale-selection premises used."
+    },
+    {
+      "file": "ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/input/peer-audits/binder-cubic-995-source.txt",
+      "bytes": 20540,
+      "lf": 311,
+      "sha256": "87bed7a10439cc52be6fe743a9c71caaa49107313a3eb27f0ea75d17fc6050c1",
+      "git_blob": "fe18197ec4188a365584950d4d4101d1eaa21055",
+      "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/binder-sensitive-full-mask-cubic.md",
+      "commit": "995e3259167d8cbda3e8b6b28ae0d73178d0737a",
+      "reviewer_read_scope": "Complete fixed 995 author read for UB this session; interpolation, MST and regression recomputed here at p=3/2. Exact archive rechecked."
+    },
+    {
+      "file": "ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-binder-sensitive-full-mask-cubic.md",
+      "bytes": 21315,
+      "lf": 306,
+      "sha256": "3570de86bc4a2ef77146d30647fed5ba1bb80e5de316d34765e94f37ac61badf",
+      "git_blob": "1271fab52b59ddd2b026f441f8112de85f2a2925",
+      "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-binder-sensitive-full-mask-cubic.md",
+      "commit": "995e3259167d8cbda3e8b6b28ae0d73178d0737a",
+      "reviewer_read_scope": "Complete fixed 995 review read for UB this session; current source identity checked."
+    },
+    {
+      "file": "ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/binder-cubic-source-audit.md",
+      "bytes": 7892,
+      "lf": 69,
+      "sha256": "e8c706f552df8e6d5e8394fc67cd08d9d227f9c8be9da1662f91988f5146563d",
+      "git_blob": "ad68dd298a41fbdfc3449060f3333b5846511cb7",
+      "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/binder-cubic-source-audit.md",
+      "commit": "995e3259167d8cbda3e8b6b28ae0d73178d0737a",
+      "reviewer_read_scope": "Complete fixed 995 audit read for UB this session; current source identity checked."
+    },
+    {
+      "file": "peer-read/all-strength-original-target-cubic-budget.md",
+      "bytes": 13049,
+      "lf": 323,
+      "sha256": "526bec8f27432df98db39a2b66cd6152bcbe7bc10252ee598cfce38cb2a9e2e6",
+      "git_blob": "1f1121cf418ce6ef377819e167704ba225bd6c46",
+      "repository_path": null,
+      "commit": null,
+      "reviewer_read_scope": "Complete author previously independently reviewed by this reviewer; frozen byte identity rechecked."
+    },
+    {
+      "file": "peer-read/review-all-strength-original-target-cubic-budget.md",
+      "bytes": 16853,
+      "lf": 169,
+      "sha256": "4590cd9f7293214eb4461a0ae6b9fd7c3ff91c08a2d77499eaf04f788d1977e2",
+      "git_blob": "cb907b954a87d525074d36ee2bd1b78f2949fc57",
+      "repository_path": null,
+      "commit": null,
+      "reviewer_read_scope": "This reviewer authored the prior UB independent review; not counted as another independent source review."
+    },
+    {
+      "file": "ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/full-mask-far-row-factorial-budget.md",
+      "bytes": 9790,
+      "lf": 277,
+      "sha256": "f89e8d1899603dacf1f209f5ca1abf093f7c26bb6f2f57134346609193c4e196",
+      "git_blob": "9697bc826cd3bc51b40f279da1c8e077bfb47168",
+      "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/full-mask-far-row-factorial-budget.md",
+      "commit": "23d8f4eb6433e3a8f78d2b8a796b7cb9e176c735",
+      "reviewer_read_scope": "Full FB proof reopened; raw FB11 independently re-evaluated with lambda >= c N^(3/2)."
+    },
+    {
+      "file": "ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/review-full-mask-far-row-factorial-budget.md",
+      "bytes": 12654,
+      "lf": 168,
+      "sha256": "40ba346801fa18ba77a5e0161c9a5aa67a2f708294cfa856ce5dadaf9cdbc09e",
+      "git_blob": "598be03f9ad443d352e9c6f6755f73c36b0c23da",
+      "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/review-full-mask-far-row-factorial-budget.md",
+      "commit": "23d8f4eb6433e3a8f78d2b8a796b7cb9e176c735",
+      "reviewer_read_scope": "Complete earlier review retained; no new upstream full audit asserted."
+    },
+    {
+      "file": "ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ordinary-fold-mesoscopic-source-separation.md",
+      "bytes": 13754,
+      "lf": 314,
+      "sha256": "8dfb8091e30cbc05bdde1a392386517c14d1dee7418305b2feeb40c2d5ba1414",
+      "git_blob": "7561d5417e1bf8fe1140139ada40ab6290694c3d",
+      "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ordinary-fold-mesoscopic-source-separation.md",
+      "commit": "23d8f4eb6433e3a8f78d2b8a796b7cb9e176c735",
+      "reviewer_read_scope": "MS section 2 reopened; original-state doubling and fixed-profile variance independently reconstructed."
+    },
+    {
+      "file": "ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/positive-source-clock-and-defect-adoption.md",
+      "bytes": 12381,
+      "lf": 293,
+      "sha256": "f7c44e4cdaa8b8fe6e3a6ad11da616aa42fbce76fe639607e67eda2a3e3dc0aa",
+      "git_blob": "3571a9631fc76917a80bf74ad92fb48e89237c91",
+      "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/positive-source-clock-and-defect-adoption.md",
+      "commit": "23d8f4eb6433e3a8f78d2b8a796b7cb9e176c735",
+      "reviewer_read_scope": "PC1-PC5 reopened; only original-state fixed-positive-source scalar comparison adopted."
+    },
+    {
+      "file": "peer-read/d8e193-all-degree-top-schur.md",
+      "bytes": 12242,
+      "lf": 226,
+      "sha256": "99cf107f00ed37c00b406a1d0ad5c31f60ebd1d6461809271d5636a1a8e66d05",
+      "git_blob": "e22e910d7f158c69dfa4bef3f0b7822006c440e9",
+      "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/all-degree-top-schur.md",
+      "commit": "d8e193435e166080505cf25d84a2390e8a26f89d",
+      "reviewer_read_scope": "DS definitions/block proof and cubic constant reopened; complete proof/review read in earlier AB intake."
+    },
+    {
+      "file": "ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/gaussian-heat-scale-bridge.md",
+      "bytes": 26872,
+      "lf": 586,
+      "sha256": "43ce0e3c934d14aa073be18d93015d6cd11280c65548609bf817adfc9910f0da",
+      "git_blob": "e6ef035f99f0058436c54cf3563d6a8c9a8a991e",
+      "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/gaussian-heat-scale-bridge.md",
+      "commit": null,
+      "reviewer_read_scope": "GHSC1-GHSC4 directly reopened; no later heat theorem adopted."
+    }
+  ],
+  "concurrent_navigation": {
+    "BCU_historical_commit": "995e3259167d8cbda3e8b6b28ae0d73178d0737a",
+    "historical_blob": "fe18197ec4188a365584950d4d4101d1eaa21055",
+    "fixed_archive": {
+      "file": "ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/input/peer-audits/binder-cubic-995-source.txt",
+      "bytes": 20540,
+      "lf": 311,
+      "sha256": "87bed7a10439cc52be6fe743a9c71caaa49107313a3eb27f0ea75d17fc6050c1",
+      "git_blob": "fe18197ec4188a365584950d4d4101d1eaa21055"
+    },
+    "cache": "peer-read/ninth-995-peer-cache.json",
+    "exact_cache_archive_match": true,
+    "current_peer_blob": "706494dcd194dbb2ec16f751b160143dec847d57",
+    "scope": "Historical local_cache path is not an assertion about the now-updated peer path. Exact adopted source remains pinned to 995."
+  },
+  "verified": [
+    "BR1-BR8 critical H lower bound, endpoint dichotomy, H-selected chi comparable to NH, Gaussian normalization",
+    "BR9-BR11 global Gaussian potential, squared row, full bulk normalized p=3/2 envelope",
+    "BR12-BR14 discrete three-label tail exponent 4, exact same-source L1 identity, delta^(2/3)",
+    "BR15 labeled MST matching, forest count, dyadic sum without endpoint logarithm, all repeated labels",
+    "BR16 actual compact-target variance and positive-source fourth-root conversion",
+    "BR17 signed linear regression, ordinary-L2 complete cubic Schur, all four mask strata with correct repeated-bit factors",
+    "BR18 raw FB all-strength bad-mask probability alpha^3/N and original target normalization",
+    "BR19 ordered fixed-scale exhaustion, complete mask stabilization, uniform strengths, conditional converse"
+  ],
+  "nonclaims": [
+    "No positive gain or positive original magnetic deficit lower bound",
+    "No full posterior tail or complete nonlinear posterior upper bound",
+    "No current-law identification, Gamma comparison or count entropy estimate",
+    "No density/intersection claim for H-selected scales, no original O1-O5 resolution"
+  ],
+  "primary_boundary": "No fresh full primary-paper audit; exact printed PL/RC/BCU and own adopted primary statements were independently checked for this composition. Prior bounded audit scopes retained.",
+  "execution": {
+    "mathematical_proof_reconstruction": true,
+    "hash_identity_checks": true,
+    "numerical_tests": false,
+    "gate": false,
+    "assembly_scripts": false,
+    "repository_modifications": false,
+    "author_modifications": false
+  }
+}
