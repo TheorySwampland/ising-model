@@ -249,3 +249,93 @@ The endpoint [Schur estimate](endpoint-schur-corrector.md) is a static corrector
 The new conclusion is relative stability of an existing fourth defect under genuine current-selected deletion, using both a deterministic lower bound and annealed upper control. It remains compatible with \(\delta_N\to0\). It proves no positive macroscopic defect, fixed pure-power normalization, full field limit, or conformal covariance.
 
 The complete peer proof, all constants in (5)--(7), and the stopped-supermartingale synthesis were independently reconstructed before this artifact was written. The research lead proposed the actual-history sharpness extension, which was separately checked. The [fresh full review](relative-deletion-defect-review.md) passes equations (1)--(20), including bounded stopping, the changing variance denominator, extinction, sharpness, and the ordered free-volume passage.
+
+## Supplement: flat source and zero endpoint forcing
+
+Date: 2026-10-07. This supplement strengthens the unrestricted sharpness calibration while leaving (1)--(20) unchanged. Equal bounded source coefficients on their support, even together with exactly zero forcing in the native Schur estimate, do not improve the square-root relative-history horizon. The example has a vertex of growing degree and couplings tending to zero; it supplies no counterexample for the prescribed cubic model.
+
+Let \(H_n\) be the star with center \(o\) and \(n\ge2\) leaves. Every edge has coupling \(\beta=\operatorname{arctanh}t\), with \(0<t<1\). Give every leaf source coefficient one and the center coefficient zero, and let \(M\) be the sum of the leaf spins. Conditional on \(\sigma_o=\pm1\), the leaves are independent with means \(\pm t\). Consequently
+\[
+\begin{aligned}
+\Phi_n(z):=Ee^{zM}
+&=\frac{(\cosh z+t\sinh z)^n+(\cosh z-t\sinh z)^n}{2}\\
+&=(\cosh^2z-t^2\sinh^2z)^{n/2}
+  \cosh\!\left(n\operatorname{arctanh}(t\tanh z)\right).
+\end{aligned}
+\tag{21}
+\]
+The first expression is entire; the second is its analytic factorization near zero, with the branches equal to one and zero respectively there. Expanding its logarithm gives the exact cumulants
+\[
+\begin{aligned}
+V(n,t)&=n+n(n-1)t^2,\\
+D(n,t)&=2n+8n(n-1)t^2+(2n^4-8n^2+6n)t^4,\\
+T(n,t)&=16n+136n(n-1)t^2\\
+&\quad +(80n^4-320n^2+240n)t^4\\
+&\quad +(16n^6-80n^4+184n^2-120n)t^6.
+\end{aligned}
+\tag{22}
+\]
+Choose \(t=t_n=n^{-5/8}\), fixed throughout the deletion history for this model. Writing \(V_n,D_n,T_n,\delta_n\) for its original quantities, (22) gives
+\[
+V_n\sim n,\qquad D_n\sim2n^{3/2},\qquad
+T_n\sim16n^{9/4},\qquad
+\delta_n\sim n^{-1/2},\qquad
+\frac{T_n}{D_nV_n}\sim8\sqrt{\delta_n}.
+\tag{23}
+\]
+
+For the native endpoint construction of [the Schur note](endpoint-schur-corrector.md), put \(X=M/\sqrt{V_n}\). Every leaf has normalized coefficient \(f_i=V_n^{-1/2}\) and covariance \(\ell_i=E[\sigma_iX]=\sqrt{V_n}/n\); hence \(\nu_i=f_i\ell_i=1/n\). The unsourced center is excluded from the endpoint support. Leaf-permutation symmetry and \(\sum_i f_iE[\sigma_iX^3]=EX^4\) imply
+\[
+(W1)(i)=\frac{E[\sigma_iX^3]}{\ell_i}
+=EX^4=3-2\delta_n,
+\qquad m(i)=\delta_n,\qquad h(i)=m(i)-\delta_n=0.
+\tag{24}
+\]
+Thus the Schur forcing, corrector, and corrector energy all vanish exactly, even though (23) saturates the square-root order of the sixth-to-fourth ratio.
+
+The same family calibrates the actual unweighted deletion process. As long as the center survives, a remainder with \(s\) leaves is the star \(H_s\) with the original coupling \(\beta_n\) and unchanged unit leaf coefficients. Its endpoint-pair normalization is \(V(s,t_n)=s[1+(s-1)t_n^2]\). Distinct marks force the two marked edges into the sourced current and therefore hit the center. Their total endpoint probability is \((s-1)t_n^2/[1+(s-1)t_n^2]\). Repeated marks have the remaining probability. On a tree both currents are even on every unforced edge, independently across edges; their total count on such an edge is positive with probability
+\[
+1-\operatorname{sech}^2\beta_n=t_n^2.
+\]
+For repeated marks the component reaches the center precisely when its marked edge is positive. It follows that
+\[
+P_{Q_{w,H_s}}(o\in K)
+=\frac{s t_n^2}{1+(s-1)t_n^2}.
+\tag{25}
+\]
+This also agrees with the exact full-component occupation \((G_{H_s}w)_o^2/V(s,t_n)\). If the center is avoided, the deleted component is exactly one leaf. Therefore, for fixed \(c>0\) and \(m_n=\lfloor c n^{1/4}\rfloor\), its exact survival probability is
+\[
+P(o\text{ survives through }m_n)
+=\prod_{j=0}^{m_n-1}
+\frac{1-t_n^2}{1+(n-j-1)t_n^2}
+\longrightarrow e^{-c}.
+\tag{26}
+\]
+Indeed the hit probability in (25) is \(n^{-1/4}(1+o(1))\), uniformly over \(n-m_n\le s\le n\); the sum of its squares over the horizon tends to zero. No coupling or source coefficient is reset after deletion.
+
+Before a center hit, \(s=n-j\) and the exact polynomials (22) show uniformly for \(j\le m_n\) that \(D(s,t_n)/D_n\to1\) and that its normalized defect divided by \(\delta_n\) tends to one. Once the center is deleted, all remaining source spins are independent. Their unnormalized defect is at most \(2n=o(D_n)\), at the hit and at every later time.
+
+The normalized defect has the same failure behavior. Conditional on a center hit at \(s\ge2\), the number \(L\) of deleted leaves has the mixture law
+\[
+L\ \stackrel{d}{=}
+\begin{cases}
+2+\operatorname{Bin}(s-2,t_n^2),&\text{with probability }(s-1)/s,\\
+1+\operatorname{Bin}(s-1,t_n^2),&\text{with probability }1/s.
+\end{cases}
+\tag{27}
+\]
+These are respectively the distinct-mark and repeated-mark cases. The other edge counts retain their independent even-current laws. In particular \(L\) is stochastically bounded by \(2+\operatorname{Bin}(n,t_n^2)\), uniformly over the possible hit time. Thus \(L=O_P(1)\). After the hit, each further deletion removes one independent leaf. The surviving leaf count \(r_j\) consequently satisfies \(r_j/n\to1\) uniformly through the horizon, in probability on the hit event. Its normalized defect is \(1/r_j\), so \((1/r_j)/\delta_n\to0\). The zero convention at extinction changes nothing, since the probability of losing a positive fraction of the leaves at the hit tends to zero.
+
+Writing \(R_j=D_j/D_n\) and retaining \(q_j\) from (3), we have proved, for every fixed \(0<\eta<1\),
+\[
+\begin{aligned}
+P\!\left(\max_{j\le m_n}|R_j-1|>\eta\right)&\longrightarrow1-e^{-c},\\
+P\!\left(\max_{j\le m_n}|q_j/\delta_n-1|>\eta\right)&\longrightarrow1-e^{-c},\\
+m_n\sqrt{\delta_n}&\longrightarrow c,
+\qquad m_n\delta_n\longrightarrow0.
+\end{aligned}
+\tag{28}
+\]
+The variance ratio still tends uniformly to one in probability: before the hit this follows from (22), and afterward from \(r_j/n\to1\) and \(V_n\sim n\). The example therefore respects the earlier absolute variance-loss theorem while showing failure of relative fourth-defect persistence on the square-root horizon.
+
+This supplement excludes obtaining a stronger universal horizon merely from flat source coefficients and zero original Schur forcing. It retains genuine currents, their integer multiplicities, complete positive-support components, and unchanged sources at every step. The center has degree \(n\), the coupling \(\beta_n\) tends to zero, and the geometry is a star with an unsourced center. The result does not address bounded-degree fixed-coupling graphs or the prescribed smooth source in the critical cubic lattice. The [independent supplement review](relative-deletion-defect-review.md#supplement-review-flat-source-and-zero-endpoint-forcing) passes (21)--(28), including the exact current transition, both relative-history limits, and this scope restriction.
