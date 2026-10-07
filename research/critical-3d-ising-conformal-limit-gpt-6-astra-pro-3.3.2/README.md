@@ -4,6 +4,38 @@ This is an independent research unit for the [complete fixed-lattice target](inp
 
 ## Latest research batch
 
+The twenty-eighth batch starts from **561** exact own files on actual main **995e3259167d8cbda3e8b6b28ae0d73178d0737a**, following the verified batch27 publication and handoff. The [resumption record](input/batch28-resumption.md) keeps the original target and precise provenance. Other units remain equal-status, read-only sources.
+
+### A fixed proportion of weighted component mass is occupied branching
+
+Under the original full Gaussian endpoint law, let \(M_f\) observe the complete sourced-plus-vacuum component and \(L_f\) its vertices of occupied degree at least three. The [new exploration theorem](work/weighted-occupied-branch-domination.md) and [independent review](work/review-weighted-occupied-branch-domination.md) give, for \(f(z)=w_N(z)g(z/N)\), each fixed nonnegative bounded \(C^1\) observer with bounded gradient, and \(\alpha=(1-e^{-1})\tanh^4\beta_c/2\),
+\[
+\frac{E(\alpha M_f-L_f)_+}{\chi_N}
+\le C_g(N^{-1}+\chi_N^{-1}).
+\]
+The endpoint distribution is unchanged. For the total Gaussian mass (\(g\equiv1\)), the old WC mass law then yields a fixed relative fraction with failure probability \(O_\eta(N^{-1/2})\). In every joint large-real-width limit of the Gaussian-weighted measures,
+\[
+\alpha_*\mu\le\ell\le\mu\quad\text{almost surely},
+\qquad \alpha_*=\tfrac12\tanh^4\beta_c.
+\]
+The improvement from \(\alpha\) to \(\alpha_*\) is a limiting parameter argument, not a replacement in the finite-width rate. The total branch limit is positive almost surely and has the proved fractional negative moments below order one. Finite widths still have a zero-branch atom. Diffuseness, uniqueness and almost-sure mass in every specified window are unproved.
+
+### A stronger prediction criterion in the native law
+
+The [native prediction and hit-kernel proof](work/native-prediction-hit-kernel.md), with its [separate non-author review](work/review-native-prediction-hit-kernel.md), gives
+\[
+\frac{E_{Q_w}[F_S^{\mathsf T}G_S^{-1}F_S]}{V_v}
+\le\frac{E_{Q_w}\operatorname{Var}_{\mu}(E_\mu[M_v\mid\sigma_S])}{V_v}
+\le\theta^{\rm na}_{w,v}\le2\delta_{w,v}-\delta_{w,v}^2.
+\]
+Here \(F=Gv\), the observed set S has the original native odd-current law, and the spin predictor is first computed for each deterministic set in an independent original spin law. Every inverse is finite. The source weights remain nonnegative; only the auxiliary linear optimization coefficients may be signed. For equal sources, the original standardized fourth deficit is \(B_w=2\delta_{w,w}\), so a positive normalized prediction-energy lower bound would give a positive original fourth deficit. That lower bound is still missing.
+
+The same proof specializes the old hitting/prediction remainder to two observed spins, obtaining an explicit upper two-visit kernel no larger entrywise than the recent gluing kernel. It retains a positive rank-one part of the exact source-loss remainder and strengthens the capped four-source occupation estimate. It proves no new macroscopic summability gain.
+
+The [deterministic-pivot certificate review](work/review-deterministic-pivot-certificate.md) and [two pinned peer intakes](input/batch28-resumption.md#4-peer-results-and-their-exact-scope) separate valid new interfaces from failed universal cancellation proposals. None of the auxiliary occupied measures, the improved prediction criterion or the sharper finite kernel proves the original non-Gaussian conformal field limit. The original positive amplitude, normalization, full-field uniqueness and final conformal/OS obligations remain open.
+
+## Twenty-seventh batch (retained)
+
 The twenty-seventh batch continues the fully published batch26 and its verified handoff. All **551** own files were matched to actual main before edits. The [resumption record](input/batch27-resumption.md), [source index](input/batch27-source-index.json) and [complete non-author review](work/review-occupied-source-components.md) state source and proof scopes separately.
 
 ### Actual occupied branches and their global exception class

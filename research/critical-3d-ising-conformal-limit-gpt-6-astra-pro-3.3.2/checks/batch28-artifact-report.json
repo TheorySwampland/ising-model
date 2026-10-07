@@ -1,0 +1,469 @@
+{
+  "kind": "artifact identity and scope check; not a mathematical theorem verifier",
+  "unit": "Ising 3.3.2",
+  "batch": 28,
+  "baseline_main": "995e3259167d8cbda3e8b6b28ae0d73178d0737a",
+  "baseline_files": 561,
+  "full_baseline_blobs_matched": true,
+  "prepublication_baseline_match_head": "0d8319c926cf651c90d84d506d61cc55bd54e430",
+  "frozen_old_files_unchanged": 556,
+  "overviews_with_new_sections": [
+    "ENTRY.md",
+    "README.md",
+    "output/status.md",
+    "work/source-audit.md",
+    "checks/README.md"
+  ],
+  "declared_retained_heading_changes": [
+    {
+      "file": "ENTRY.md",
+      "old": "### Current continuation: batch 27",
+      "new": "### Published continuation: batch 27"
+    },
+    {
+      "file": "README.md",
+      "old": "## Latest research batch",
+      "new": "## Twenty-seventh batch (retained)"
+    }
+  ],
+  "complete_old_overview_bytes_recovered": true,
+  "complete_declared_set": [
+    "ENTRY.md",
+    "README.md",
+    "checks/README.md",
+    "checks/batch28-artifact-report.json",
+    "input/batch28-critical-collision-intake.md",
+    "input/batch28-frontier-gluing-intake.md",
+    "input/batch28-hub-schur-intake.md",
+    "input/batch28-resumption.md",
+    "input/batch28-source-index.json",
+    "output/status.md",
+    "work/native-prediction-hit-kernel.md",
+    "work/review-deterministic-pivot-certificate.md",
+    "work/review-native-prediction-hit-kernel.md",
+    "work/review-weighted-occupied-branch-domination.md",
+    "work/source-audit.md",
+    "work/weighted-occupied-branch-domination.md"
+  ],
+  "resulting_own_file_count": 572,
+  "non_metadata_final_files": [
+    {
+      "path": "ENTRY.md",
+      "bytes": 26316,
+      "sha256": "54980b23f492d89fce6a45bfb70f4570b1b7d5cfbdc749be3a9a6ad77f5e8f94",
+      "git_blob": "8a1e28fd58fb7dcfcf22c79300a0880c700d0a59"
+    },
+    {
+      "path": "README.md",
+      "bytes": 111778,
+      "sha256": "6e7bd0cb65eb01927efb5cd800894c19a4cc2abfd16422e1d79d1a6844201fcf",
+      "git_blob": "1d5845b50abb598b0bc88f8ba4eb180950445be0"
+    },
+    {
+      "path": "checks/README.md",
+      "bytes": 33061,
+      "sha256": "874ac5903b516e55403d861b83d66171e054d116bdd22e25a50adfd156b8532f",
+      "git_blob": "12ba67f1e8d195f9b4d0b1f9bdf81c95a374a467"
+    },
+    {
+      "path": "input/batch28-critical-collision-intake.md",
+      "bytes": 4825,
+      "sha256": "b1c60a53c7a393ee032caac325ce35c23b70f6e245afc06efbdf723c2820b6bb",
+      "git_blob": "fafdeac7df24b6436c05277593c7fd2cf8261290"
+    },
+    {
+      "path": "input/batch28-frontier-gluing-intake.md",
+      "bytes": 14187,
+      "sha256": "568f49893e875765101eb4254dfcf3b9f37f04fcc0e7c6a4fe235d064c1f3de1",
+      "git_blob": "9585a99d822e3449e593cfbf0195b5a08475426c"
+    },
+    {
+      "path": "input/batch28-hub-schur-intake.md",
+      "bytes": 17963,
+      "sha256": "0e72fb0db608e1a6b7f46e3a50b6b1067974c5d4df7720fc0c48057001721088",
+      "git_blob": "307e7dadea3ad8b8f74f785e3d684bbc8f521d6d"
+    },
+    {
+      "path": "input/batch28-resumption.md",
+      "bytes": 16607,
+      "sha256": "990cc2ad4b316977ac5014b1a2d331cb163b0581a3af8289984d97555997decf",
+      "git_blob": "be6e1d606a6d5925dc53e568b5ae8acdcfcfc42b"
+    },
+    {
+      "path": "output/status.md",
+      "bytes": 217260,
+      "sha256": "0e8d1887a990195e43c87e29aca68af19a6a16971cc135617cb8ae2c60541ec3",
+      "git_blob": "e606862e0529a851fab1b6f79864663db9ad864b"
+    },
+    {
+      "path": "work/native-prediction-hit-kernel.md",
+      "bytes": 33729,
+      "sha256": "3992a70e7c5bd9f0bd165ef1d6d81c19a0b47c735bf3fab46c5000f36b77ca70",
+      "git_blob": "fe778f350455c9d04d3357d7e81571d00ab7e121"
+    },
+    {
+      "path": "work/review-deterministic-pivot-certificate.md",
+      "bytes": 19676,
+      "sha256": "432d9654a0d922326d24ccd36ae8048ea2a1448c566c82836cb13e0fbf108718",
+      "git_blob": "41dc8392430fd8589bc3f3a2dc40de500477f118"
+    },
+    {
+      "path": "work/review-native-prediction-hit-kernel.md",
+      "bytes": 25106,
+      "sha256": "7a2de9fb2c47840144cc3e680d700ee3ed0341625dbfd4d196e9053d4caf00ff",
+      "git_blob": "0487dcd3619dda5047e12446958ced8483bcabc9"
+    },
+    {
+      "path": "work/review-weighted-occupied-branch-domination.md",
+      "bytes": 32737,
+      "sha256": "a04592ed6e2c0dffe753893c33977134588ecdd463d2c098b9035a6c2d4e202e",
+      "git_blob": "9a0bdd7aadab1e6a66e734a8b6f1cf0e529c4f76"
+    },
+    {
+      "path": "work/source-audit.md",
+      "bytes": 121414,
+      "sha256": "d7f2c84f7b78188b655ca0a4d9c840125635e178ce5bb080389ed75e09d3f6ec",
+      "git_blob": "a19345e53408e90b3e915c508b7639eb8d5f2c82"
+    },
+    {
+      "path": "work/weighted-occupied-branch-domination.md",
+      "bytes": 28495,
+      "sha256": "3a4e2fd22d41f6480f75c1de4f8a6fb31b9d67b296f2cb888ec1a3cbf63af455",
+      "git_blob": "eceef2ccac6342183095c8312586b92c7fc0f007"
+    }
+  ],
+  "source_index": {
+    "path": "input/batch28-source-index.json",
+    "bytes": 33210,
+    "sha256": "651ff277e62e2df2d1ac98971de5d01e0c78e65dc7700a9beea92587dcf7fc7f",
+    "git_blob": "2a79b5dbb5caae9d3d51cf84be4246855615c4b8"
+  },
+  "bound_canonical_proofs_and_reviewed_intakes": [
+    {
+      "path": "work/weighted-occupied-branch-domination.md",
+      "sha256": "3a4e2fd22d41f6480f75c1de4f8a6fb31b9d67b296f2cb888ec1a3cbf63af455",
+      "review": "work/review-weighted-occupied-branch-domination.md"
+    },
+    {
+      "path": "work/native-prediction-hit-kernel.md",
+      "sha256": "3992a70e7c5bd9f0bd165ef1d6d81c19a0b47c735bf3fab46c5000f36b77ca70",
+      "review": "work/review-native-prediction-hit-kernel.md"
+    },
+    {
+      "path": "input/batch28-hub-schur-intake.md",
+      "sha256": "0e72fb0db608e1a6b7f46e3a50b6b1067974c5d4df7720fc0c48057001721088",
+      "review": "work/review-deterministic-pivot-certificate.md"
+    }
+  ],
+  "np_displayed_math_blocks_unchanged": true,
+  "np_editorial_diff_blocks": [
+    [
+      "replace",
+      2,
+      3,
+      2,
+      5
+    ],
+    [
+      "replace",
+      34,
+      35,
+      36,
+      37
+    ],
+    [
+      "replace",
+      257,
+      258,
+      259,
+      260
+    ],
+    [
+      "replace",
+      529,
+      530,
+      531,
+      532
+    ]
+  ],
+  "local_links_checked": [
+    {
+      "from": "ENTRY.md",
+      "target": "input/batch28-resumption.md"
+    },
+    {
+      "from": "ENTRY.md",
+      "target": "input/batch28-source-index.json"
+    },
+    {
+      "from": "ENTRY.md",
+      "target": "work/weighted-occupied-branch-domination.md"
+    },
+    {
+      "from": "ENTRY.md",
+      "target": "work/review-weighted-occupied-branch-domination.md"
+    },
+    {
+      "from": "ENTRY.md",
+      "target": "work/native-prediction-hit-kernel.md"
+    },
+    {
+      "from": "ENTRY.md",
+      "target": "work/review-native-prediction-hit-kernel.md"
+    },
+    {
+      "from": "ENTRY.md",
+      "target": "input/batch28-hub-schur-intake.md"
+    },
+    {
+      "from": "ENTRY.md",
+      "target": "work/review-deterministic-pivot-certificate.md"
+    },
+    {
+      "from": "ENTRY.md",
+      "target": "input/batch28-frontier-gluing-intake.md"
+    },
+    {
+      "from": "ENTRY.md",
+      "target": "input/batch28-critical-collision-intake.md"
+    },
+    {
+      "from": "README.md",
+      "target": "input/batch28-resumption.md"
+    },
+    {
+      "from": "README.md",
+      "target": "work/weighted-occupied-branch-domination.md"
+    },
+    {
+      "from": "README.md",
+      "target": "work/review-weighted-occupied-branch-domination.md"
+    },
+    {
+      "from": "README.md",
+      "target": "work/native-prediction-hit-kernel.md"
+    },
+    {
+      "from": "README.md",
+      "target": "work/review-native-prediction-hit-kernel.md"
+    },
+    {
+      "from": "README.md",
+      "target": "work/review-deterministic-pivot-certificate.md"
+    },
+    {
+      "from": "README.md",
+      "target": "input/batch28-resumption.md#4-peer-results-and-their-exact-scope"
+    },
+    {
+      "from": "checks/README.md",
+      "target": "../work/review-weighted-occupied-branch-domination.md"
+    },
+    {
+      "from": "checks/README.md",
+      "target": "../work/review-native-prediction-hit-kernel.md"
+    },
+    {
+      "from": "checks/README.md",
+      "target": "../work/review-deterministic-pivot-certificate.md"
+    },
+    {
+      "from": "checks/README.md",
+      "target": "../input/batch28-source-index.json"
+    },
+    {
+      "from": "checks/README.md",
+      "target": "../input/batch28-resumption.md"
+    },
+    {
+      "from": "checks/README.md",
+      "target": "batch28-artifact-report.json"
+    },
+    {
+      "from": "input/batch28-critical-collision-intake.md",
+      "target": "batch28-hub-schur-intake.md"
+    },
+    {
+      "from": "input/batch28-critical-collision-intake.md",
+      "target": "../work/weighted-occupied-branch-domination.md"
+    },
+    {
+      "from": "input/batch28-resumption.md",
+      "target": "problem.md"
+    },
+    {
+      "from": "input/batch28-resumption.md",
+      "target": "../output/batch27-publication.json"
+    },
+    {
+      "from": "input/batch28-resumption.md",
+      "target": "../output/forum-batch27-publication.json"
+    },
+    {
+      "from": "input/batch28-resumption.md",
+      "target": "../work/weighted-occupied-branch-domination.md"
+    },
+    {
+      "from": "input/batch28-resumption.md",
+      "target": "../work/native-prediction-hit-kernel.md"
+    },
+    {
+      "from": "input/batch28-resumption.md",
+      "target": "../work/weighted-occupied-branch-domination.md"
+    },
+    {
+      "from": "input/batch28-resumption.md",
+      "target": "../work/review-weighted-occupied-branch-domination.md"
+    },
+    {
+      "from": "input/batch28-resumption.md",
+      "target": "../work/native-prediction-hit-kernel.md"
+    },
+    {
+      "from": "input/batch28-resumption.md",
+      "target": "../work/review-native-prediction-hit-kernel.md"
+    },
+    {
+      "from": "input/batch28-resumption.md",
+      "target": "batch28-hub-schur-intake.md"
+    },
+    {
+      "from": "input/batch28-resumption.md",
+      "target": "../work/review-deterministic-pivot-certificate.md"
+    },
+    {
+      "from": "input/batch28-resumption.md",
+      "target": "batch28-frontier-gluing-intake.md"
+    },
+    {
+      "from": "input/batch28-resumption.md",
+      "target": "batch28-critical-collision-intake.md"
+    },
+    {
+      "from": "input/batch28-resumption.md",
+      "target": "batch28-source-index.json"
+    },
+    {
+      "from": "input/batch28-resumption.md",
+      "target": "../checks/batch28-artifact-report.json"
+    },
+    {
+      "from": "input/batch28-resumption.md",
+      "target": "batch28-source-index.json"
+    },
+    {
+      "from": "input/batch28-resumption.md",
+      "target": "../work/native-prediction-hit-kernel.md"
+    },
+    {
+      "from": "input/batch28-resumption.md",
+      "target": "batch28-critical-collision-intake.md"
+    },
+    {
+      "from": "output/status.md",
+      "target": "../input/batch28-resumption.md"
+    },
+    {
+      "from": "output/status.md",
+      "target": "../input/batch28-source-index.json"
+    },
+    {
+      "from": "output/status.md",
+      "target": "../work/weighted-occupied-branch-domination.md"
+    },
+    {
+      "from": "output/status.md",
+      "target": "../work/review-weighted-occupied-branch-domination.md"
+    },
+    {
+      "from": "output/status.md",
+      "target": "../work/native-prediction-hit-kernel.md"
+    },
+    {
+      "from": "output/status.md",
+      "target": "../work/review-native-prediction-hit-kernel.md"
+    },
+    {
+      "from": "output/status.md",
+      "target": "../input/batch28-hub-schur-intake.md"
+    },
+    {
+      "from": "output/status.md",
+      "target": "../work/review-deterministic-pivot-certificate.md"
+    },
+    {
+      "from": "output/status.md",
+      "target": "../input/batch28-critical-collision-intake.md"
+    },
+    {
+      "from": "work/native-prediction-hit-kernel.md",
+      "target": "review-native-prediction-hit-kernel.md"
+    },
+    {
+      "from": "work/native-prediction-hit-kernel.md",
+      "target": "../input/batch28-source-index.json"
+    },
+    {
+      "from": "work/native-prediction-hit-kernel.md",
+      "target": "../input/batch28-source-index.json"
+    },
+    {
+      "from": "work/source-audit.md",
+      "target": "../input/batch28-resumption.md"
+    },
+    {
+      "from": "work/source-audit.md",
+      "target": "../input/batch28-source-index.json"
+    },
+    {
+      "from": "work/source-audit.md",
+      "target": "weighted-occupied-branch-domination.md"
+    },
+    {
+      "from": "work/source-audit.md",
+      "target": "review-weighted-occupied-branch-domination.md"
+    },
+    {
+      "from": "work/source-audit.md",
+      "target": "native-prediction-hit-kernel.md"
+    },
+    {
+      "from": "work/source-audit.md",
+      "target": "review-native-prediction-hit-kernel.md"
+    },
+    {
+      "from": "work/source-audit.md",
+      "target": "../input/batch28-hub-schur-intake.md"
+    },
+    {
+      "from": "work/source-audit.md",
+      "target": "review-deterministic-pivot-certificate.md"
+    },
+    {
+      "from": "work/source-audit.md",
+      "target": "../input/batch28-frontier-gluing-intake.md"
+    },
+    {
+      "from": "work/source-audit.md",
+      "target": "../input/batch28-critical-collision-intake.md"
+    },
+    {
+      "from": "work/weighted-occupied-branch-domination.md",
+      "target": "review-weighted-occupied-branch-domination.md"
+    }
+  ],
+  "preserved_historical_relative_links": [
+    {
+      "from": "input/batch28-frontier-gluing-intake.md",
+      "original_relative_target": "batch28-two-hub-response-research.md",
+      "canonical_crosswalk": "input/batch28-resumption.md §3 and input/batch28-source-index.json historical_intake_crosswalk"
+    },
+    {
+      "from": "input/batch28-frontier-gluing-intake.md",
+      "original_relative_target": "manifest.json",
+      "canonical_crosswalk": "input/batch28-resumption.md §3 and input/batch28-source-index.json historical_intake_crosswalk"
+    }
+  ],
+  "numerical_or_automated_math_proof_test": false,
+  "scope": "Complete own baseline and source blob verification; direct proof reviews supply mathematical validation. Publication is separately verified after its actual remote update."
+}
