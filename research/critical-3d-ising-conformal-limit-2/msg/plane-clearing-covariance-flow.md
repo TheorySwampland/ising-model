@@ -674,3 +674,108 @@ Finally the exact finite sandwich (26) holds throughout each such interval. At t
 The two quantities are bounded separately. Their rate is the square root of the squared-loss error in (42), because \(E\ell_s-q_R(s)\le E|\ell_s-q_R(s)|\). The positive cross-source correction is covered by applying this estimate to the sum source and then (28).
 
 This section extends (22)--(28) to the stated explicit strength window; it does not give their all-strength convergence. No relation established here makes \(T_R\) comparable with \(a_R^{-1}\), so the window does not establish microscopic plane recovery, saturation of the cumulative loss, or a positive-contact lower-tail estimate.
+
+## Schur residual and inverse-metric jump, 2026-10-08
+
+This supplement preserves equations (1)--(43) and their proofs at commit \(63e6734\). It identifies the exact remaining Schur leakage and shows why the raw profile bracket cannot be made small after inverse-covariance weighting. It supplies no upper bound on the accumulated-loss tail.
+
+Retain the original finite clock experiment, the fixed observing source \(w\ge0\), and the original normalizers \(V>0,a>0\). Put \(v_t=V_w(A_t)/V=1-\ell_t\). The covariance matrix of \(M_{w,A_t}/\sqrt V\) and the plane variables \((\sqrt a\,\sigma_z)_{z\in\Pi}\), with zero extension, is
+\[
+\mathcal C_t=
+\begin{pmatrix}v_t&f_t^{\mathsf T}\\ f_t&K_t\end{pmatrix}\succeq0.
+\]
+Thus \(f_t\in\operatorname{Ran}K_t\), and the Schur residual is well defined:
+\[
+\boxed{
+\beta_t=K_t^+f_t,\qquad
+r_t=v_t-f_t^{\mathsf T}K_t^+f_t,\qquad
+0\le r_t\le v_t\le1.
+}
+\tag{44}
+\]
+The Moore--Penrose inverse acts as zero on deleted coordinates. For a finite Ising graph with finite couplings, the covariance restricted to alive plane coordinates is strictly positive definite. Its range is therefore exactly that coordinate subspace. Empty plane covariance has zero inverse.
+
+For one legal rooted query, use unprimed quantities before deletion and primed quantities afterward, and freeze \(\beta=K^+f\) before the query. In this supplement \(\Delta f=f'-f\), \(\Delta K=K'-K\), and \(\Delta v=v'-v\) are jump increments. Define the compensated innovation
+\[
+\zeta=f'-K'\beta=\Delta f-\Delta K\beta.
+\]
+It belongs to \(\operatorname{Ran}K'\), since both terms in its first expression do. Completing the square in the new covariance gives the exact identity
+\[
+\boxed{
+r'-r=\Delta v-2\beta^{\mathsf T}\Delta f
++\beta^{\mathsf T}\Delta K\beta
+-\zeta^{\mathsf T}(K')^+\zeta.
+}
+\tag{45}
+\]
+The inverse in the final term is the covariance **after** the query.
+
+For the conditional mean of the first three terms, use the auxiliary signed observing source
+\[
+b_x=\frac{w_x}{\sqrt V}
+-\sqrt a\,\beta_x\mathbf1_{\{x\in\Pi\}},
+\]
+restricted to the current graph. This is only an algebraic variance decomposition; the actual clearing experiment and its original source \(w\) are unchanged. Since \(K\beta=f\), this source has zero covariance with every alive plane spin:
+\[
+F_b(z)=F_w(z)/\sqrt V-\sqrt a\,(G_{\Pi\Pi}\beta)_z=0.
+\]
+The quadratic rooted identity (1) extends to signed observing sources by bilinearity. Therefore
+\(E_{z,A}[V_b(A')-V_b(A)]=-F_b(z)^2=0\).
+The variance change is exactly the first three terms in (45). Consequently, for every alive queried root \(z\),
+\[
+\boxed{
+E_{z,A}(r-r')
+=E_{z,A}\!\left[\zeta^{\mathsf T}(K')^+\zeta\right]\ge0.
+}
+\tag{46}
+\]
+Skipped arrivals contribute zero. Thus \(r_t\) is a nonnegative supermartingale. Summing its conditional decrements yields, for each finite horizon and then for the complete finite experiment,
+\[
+\boxed{
+\begin{aligned}
+r_0-E r_T
+&=E\sum_{0<t\le T}\zeta_t^{\mathsf T}K_t^+\zeta_t,\\
+E\ell_\infty-q_R(\infty)
+&=E\sum_{t>0}\zeta_t^{\mathsf T}K_t^+\zeta_t,\qquad
+q_R(\infty)=f_0^{\mathsf T}K_0^+f_0 .
+\end{aligned}
+}
+\tag{47}
+\]
+Here \(\zeta_t=\Delta f_t-\Delta K_t\beta_{t-}\), and \(K_t\) denotes the post-jump matrix. All plane sites are removed by the last first-arrival time, so \(f_\infty=K_\infty=0\), \(r_\infty=v_\infty=1-\ell_\infty\). There are finitely many queries and finitely many possible induced remainders, so these inverse-weighted terms are integrable in the fixed finite graph. Equation (47) is an exact nonnegative leakage formula, not an upper estimate for that leakage.
+
+The raw profile increment has a different inverse-metric behavior. If an alive root \(z\) is queried at time \(t\), then
+\((K_{t-})_{zz}=a\), while the query removes \(z\) and hence \((\Delta f_t)_z=-(f_{t-})_z\). The vector \(\Delta f_t\) is supported on the old alive plane, so it lies in \(\operatorname{Ran}K_{t-}\). Weighted Cauchy--Schwarz gives
+\[
+\boxed{
+(\Delta f_t)^{\mathsf T}K_{t-}^+\Delta f_t
+\ge\frac{|(\Delta f_t)_z|^2}{(K_{t-})_{zz}}
+=\frac{F_{A_{t-}}(z)^2}{V}.
+}
+\tag{48}
+\]
+This inverse is the covariance **before** the query. Conditional root rates are \(a\); therefore
+\[
+\boxed{
+E\sum_{0<t\le T}(\Delta f_t)^{\mathsf T}K_{t-}^+\Delta f_t
+\ge E\int_0^T\|f_t\|_2^2\,dt
+=E\Lambda_T=E\ell_T.
+}
+\tag{49}
+\]
+The identity and inequality hold in every finite graph, without a spatial hypothesis. For the two-block sources of the inherited positive clearing certificate, the right side has a positive lower bound at each fixed positive strength on the selected critical scales, after the stipulated free-box exhaustion. Thus the raw inverse-metric bracket cannot vanish in that actual experiment, even though its unweighted counterpart in (32) does vanish on a small-defect branch.
+
+Equation (49) does not bound the compensated quantity in (47). Its numerator is \(\Delta f\), whereas (47) has \(\Delta f-\Delta K K^+f\); its inverse is \(K_{t-}^+\), whereas (47) uses \(K_t^+\). Neither substitution is justified.
+
+The signed source \(b\) also explains why the earlier coordinate bound does not directly control (47). The algebraic rooted identity remains
+\[
+E_{z,A}(\Delta F_b(y))^2
++E_{z,A}\!\left[
+\bigl(V_b(A)-V_b(A')\bigr)\mathbf1_{\{y\in K_{\rm del}\}}
+\right]
+=G_A(y,z)\mathcal D_A(b,b,e_y,e_z),
+\tag{50}
+\]
+where \(K_{\rm del}\) is the queried component. For signed \(b\), the variance difference in the second term need not be nonnegative. The step discarding it in the nonnegative-source proof of (6) is unavailable. Moreover, (47) weights the resulting vector with the random post-query inverse covariance. The established unweighted bracket bounds supply neither of these missing controls.
+
+All identities above concern the original zero-field cleared graph and its actual rooted-current kernel. The critical lower-bound interpretation of (49) uses only the already retained ordered finite-box passage; no convergence of a random pseudoinverse is presumed. The supplement does not extend (41)--(43), bound \(\int_T^\infty\|f_t\|_2^2\,dt\), identify full-plane recovery, or prove non-Gaussianity. It records the exact compensated leakage and the actual-law obstruction to replacing its control by a small raw inverse-metric bracket.
