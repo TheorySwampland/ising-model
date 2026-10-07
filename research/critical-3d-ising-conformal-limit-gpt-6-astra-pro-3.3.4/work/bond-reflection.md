@@ -1,5 +1,7 @@
 # Directional bonds: the reflection norm, its spectral budget, and a slicing obstruction
 
+**Batch-8 successor.** This batch-7 proof and its slicing obstruction remain valid. The now-available full HQ proof has since been independently reconstructed in [hq-audit.md](hq-audit.md). It gives the actual \(O(N)\) symmetric/midpoint and \(O(N^2)\) outgoing squared reflection-norm bounds. [bond-source-limit.md](bond-source-limit.md) adds source-convention covariance rates, exact compensated sources, and actual fixed-seed spectral bounds \(O(\epsilon^5)\) and \(O(\epsilon^4)\). The old unavailable-source and no-rate descriptions below are historical; the \(O(\epsilon^6)\) bounded-norm input remains unproved.
+
 **Review status:** §§1–6 have passed the packet-transfer branch's full [independent review](review-bond-reflection.md), with an additional root review of the actual covariance-limit passage. The strictly positive ordinary contact coefficient is proved separately in [bond-contact.md](bond-contact.md); it does not imply a positive separated reflection norm.
 
 2026-10-07, research batch 7. This is a second-moment investigation of the actual anisotropic bond insertion. It proves the qualitative actual-model improvement \(m(h_L)^2=o(L^3)\), supplies an exact positive-spectral formulation of the remaining bounded-norm estimate, and gives a counterexample to a proposed reflection-norm slicing argument. It does **not** establish an \(O(1)\) Ising norm or the required response estimate, and the Gaussian comparison field below is not an Ising counterexample.

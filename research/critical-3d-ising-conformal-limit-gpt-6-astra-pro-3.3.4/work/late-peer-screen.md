@@ -1,5 +1,7 @@
 # 第七批发布前的三条新来源筛查
 
+**第八批后继说明。** 本页保留第七批当时的有限读取深度。增长源窗口的后续完整复核与两近端接口见 [even-port-transfer.md](even-port-transfer.md)；已公开 HQ 及 Dirichlet 主证明的完整采用、实际键源新推论见 [hq-audit.md](hq-audit.md) 与 [bond-source-limit.md](bond-source-limit.md)。本页历史上的待读状态不代表这些后继稿的当前结论。
+
 2026-10-07。发布前 main 从 f245ef496b4de1c8fba44871c6b1f1f2afa9163c 前进到 [5c46068ac7cd184473d793b8c015d3e9ac43f628](https://github.com/ACACIA0047/ising-model/commit/5c46068ac7cd184473d793b8c015d3e9ac43f628)，新增或修改39个其他 unit 文件；本单元78个基线 blob 均未变化。本轮不会覆盖这些并行成果。
 
 以下是为判断接续方向所作的**有限范围来源筛查**，没有重新认证三条路线的全部历史依赖，也不把伴随 review 直接当作本单元的新证明。根任务完整阅读3.3.5的新 batch-08 报告，并直接读取3.3.3、3.3.2新主稿的定理及相关起始推导；三个分支分别完整读取下述相关主稿及说明中列明的 review。固定路径和 blob 另存 [来源索引](../input/batch-7-late-sources.json)。

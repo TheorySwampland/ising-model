@@ -1,0 +1,930 @@
+{
+  "batch": 8,
+  "date": "2026-10-07",
+  "generated_utc": "2026-10-07 13:53:08 UTC",
+  "repository": "https://github.com/ACACIA0047/ising-model",
+  "write_scope": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/",
+  "previous_mathematics_commit": "e3af6c36dd5b4c50d04349c326c21a5824c8e194",
+  "previous_receipt_commit": "36721ad31a54f84965e18069de05c8c2c9e664d6",
+  "source_snapshot_commit": "ebb004c0d9f62e2e27cd89c79249941493201241",
+  "source_snapshot_tree": "aae8bb6f5a5eaa2878f409884d6ac5141e9902d1",
+  "final_orientation_commit": "272d7a693534e2b04f4ae5a924dea63fd94905ac",
+  "final_orientation_tree": "93d9ee4f65e8cf2dc0db012aa2205e2c849fc1d0",
+  "scope": "Independent actual HQ reconstruction; BB/QB/outgoing-DD fixed-order lattice derivative bounds and all-real-scale covariance convergence rates; exact compensated and Hessian-orthogonal source limitations; fixed-original-normalization full-lifetime deletion matrix martingale; linear heat deficit criteria for compact smooth and full Gaussian sources; correct two-unaugmented-current mixing and local IIC transfer; global fixed-relative-target augmented IIC mixture; weighted boundary Gram identities and selected-plane overlap budget.",
+  "source_records": {
+    "proof_index": "input/batch-8-sources.json",
+    "groups": 9,
+    "records": 31,
+    "late_other_paths": 61,
+    "additional_orientation_index": "input/batch-8-publication-refresh.json",
+    "additional_records": 8,
+    "additional_other_paths_since_frozen_read": 56,
+    "scope_boundary": "Reading, independently recalculated scope and inherited prerequisites are distinguished. Additional orientation does not redefine the frozen proof-source index."
+  },
+  "verification": {
+    "independent_reviews": [
+      "work/review-hq-audit.md",
+      "work/review-bond-source-limit.md",
+      "work/review-deletion-clock-bridge.md",
+      "work/review-even-port-transfer.md",
+      "work/review-gaussian-linear-heat.md",
+      "work/review-late-iic-refresh.md",
+      "work/review-late-boundary-refresh.md"
+    ],
+    "hq_core": "Complete non-author reconstruction by reflection branch and complete root read/recalculation; review-hq-audit independently reviews new sections 8-9, not a second complete review of the core spectral proof.",
+    "late_hq": "Exact old/new comparison and new (61)-(73) reconstruction in work/late-hq-refresh.md; completely read back by root, with susceptibility condition retained.",
+    "integration_review": "work/review-batch-8.md",
+    "integration_status": "Passed after all three reported summary corrections were fixed and read back by the non-author reviewer.",
+    "final_refresh_review": "AO/PI/clearing transcription and forum additions passed by their reading branch; 8/56 counts and added links independently checked. The Delta<3/2 condition in the bond/spin joint-factor orientation was made explicit.",
+    "new_simulations_or_finite_enumerations": [],
+    "old_checks_rerun": false,
+    "source_correction_retained": "Literal ADC all-order actual-spectator upper bound remains withdrawn; the independently reconstructed Lee-Yang scalar Gaussian-spectator bound and positive Schwartz envelope remain in use.",
+    "final_file_checks": {
+      "status": "passed",
+      "research_files_including_manifest": 115,
+      "files_hashed_excluding_manifest": 114,
+      "markdown_files": 85,
+      "python_files": 8,
+      "json_files_including_manifest": 22,
+      "syntax_checks_excluding_manifest": {
+        "json": 21,
+        "python": 8
+      },
+      "relative_links_checked": 591,
+      "relative_link_scope": "File targets only, with read-only peer targets checked by pinned tree; heading anchors and external URL availability are not validated by this check.",
+      "read_only_peer_links_verified_against_tree": [
+        {
+          "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/axial-cone-tangent-rotation.md",
+          "git_blob": "b370be55b0198bf6c3e97caa23de5a71c0ee1732"
+        },
+        {
+          "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/boundary-normalized-variance-capture.md",
+          "git_blob": "c3269cdcf5c00d8a180ff1f4699b0decccf02a3d"
+        }
+      ],
+      "issues": {
+        "control_characters": [],
+        "math_delimiters": [],
+        "local_links_missing": [],
+        "syntax": [],
+        "conflict_markers": [],
+        "baseline_missing": [],
+        "own_remote_changes": []
+      }
+    },
+    "excluded_local_derived_cache_files": [
+      "check/__pycache__/boundary_quadratic.cpython-312.pyc",
+      "check/__pycache__/even_fusion.cpython-312.pyc",
+      "check/__pycache__/scale_transfer.cpython-312.pyc"
+    ],
+    "mathematical_limit": "Metadata checks are not asymptotic evidence. Written proofs and scoped non-author reviews carry the mathematical claims."
+  },
+  "remaining_unproved": [
+    "Nonvanishing normalized actual macroscopic connected fourth amplitude or uniform fixed-time positive heat bracket.",
+    "Joining in the correct original-source two-unaugmented-current physical-scale law, or a usable reverse de-augmentation comparison.",
+    "Bounded raw reflected directional insertion norm with nonvanishing useful mixed response, or the missing sixth-power spectral mass bound.",
+    "Identification/uniqueness of the full traceless bond-field law; a peer independent white-noise factor is distinct from an entirely Gaussian law.",
+    "Spin-covariance contact exclusion, field-law uniqueness, and fixed positive pure-power normalization and exponent.",
+    "Full-real-mesh non-Gaussian conformal scaling limit, including complete special conformal covariance."
+  ],
+  "publication": {
+    "status_at_snapshot_creation": "Mathematical files prepared. Actual commit, branch update and forum reply are recorded only after remote readback in a separate receipt.",
+    "method": "Build on the latest complete remote tree, preserve every non-owned blob, commit with that parent, and update main with expected-head lease and force=false.",
+    "remote_own_blob_entries_at_baseline_including_placeholder": 97,
+    "preserved_remote_placeholder": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/.gitkeep",
+    "scope_of_this_manifest": "Immutable mathematical snapshot. Does not hash itself or later receipt edits, and does not modify prior batch manifests.",
+    "changed_local_paths_before_adding_this_manifest": [
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/ENTRY.md",
+        "old_git_blob": "f870f6d02b9cf98260f8ca9378a3e8ca5642c00d",
+        "new_git_blob": "0f8fbbd81513bf8219763977a069e86c2e55ae41"
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/README.md",
+        "old_git_blob": "3b41a5bbed17a6fc976ff59177eb91633638670a",
+        "new_git_blob": "511e484d8591350089a2c188792786aa916c0e2d"
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/check/README.md",
+        "old_git_blob": "cac255e48a9ae8d382bb9577f0b47209fe2df00a",
+        "new_git_blob": "746c5326f580d98f349b02d15a89d2747d861642"
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/input/README.md",
+        "old_git_blob": "8ed2352cef550c8f6fd6a5a0beb0de3f19ce7454",
+        "new_git_blob": "d487fdfaa93b3db11bf2831c6b2faa3dd9bb80d3"
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/input/batch-8-publication-refresh.json",
+        "old_git_blob": null,
+        "new_git_blob": "91f76f32710e0a8cea990310b936d0fcc8427953"
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/input/batch-8-sources.json",
+        "old_git_blob": null,
+        "new_git_blob": "3f91ae16ee01c2614134aeb29b054aa301dcf344"
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/output/status.md",
+        "old_git_blob": "cb7bd2a4f456a99e8da811e999b8f57575e4aa11",
+        "new_git_blob": "a6342191ffada1417e360f38798d99a53dd8bf6e"
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/bond-contact.md",
+        "old_git_blob": "92e6372a1672c0dc0d982d020a9ade8773e29946",
+        "new_git_blob": "1e3fe58892b95b615e457c9dddbe75a4196a368d"
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/bond-reflection.md",
+        "old_git_blob": "73ad69adb4c941fdcd623bc95f6d8df875e08a27",
+        "new_git_blob": "9250bef99e6f643d1383f02c151a04bd655f815d"
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/bond-source-limit.md",
+        "old_git_blob": null,
+        "new_git_blob": "b8e7e4b9bc294fa1e0ec56ccbea4bb8d33601277"
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/boundary-quadratic.md",
+        "old_git_blob": "2decb2f7579941f40f8a210a226cc54297c81718",
+        "new_git_blob": "680d75e9ec0f6112f7c2bdabb0d48bf55a497f6a"
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/deletion-clock-bridge.md",
+        "old_git_blob": null,
+        "new_git_blob": "7d90327b580c73606c0e26f1eb117a8def5c0706"
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/deletion-transfer.md",
+        "old_git_blob": "b66744db36854cf9c1e79ea23b843d9969c9b0c5",
+        "new_git_blob": "f7c2431152e0fe57f7112f5c04e38c9bd0d1ca59"
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/even-port-transfer.md",
+        "old_git_blob": null,
+        "new_git_blob": "260354ef66eb616dfaab97f83a852b441a200da8"
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/gaussian-linear-heat.md",
+        "old_git_blob": null,
+        "new_git_blob": "69d3fdd2268db928b815f1b003e0f630e01c5d3d"
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/hq-audit.md",
+        "old_git_blob": null,
+        "new_git_blob": "a23aaaf5cb9f570ecd89b10fbfd34eeb1c19eab7"
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/late-boundary-refresh.md",
+        "old_git_blob": null,
+        "new_git_blob": "b59b3e00ab4e84298649a11f9ba4a9ff4bf0d0c7"
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/late-hq-refresh.md",
+        "old_git_blob": null,
+        "new_git_blob": "be85acb313594a3706b1e57b9877c7eabec54c76"
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/late-iic-refresh.md",
+        "old_git_blob": null,
+        "new_git_blob": "570f68dbdba4a490b92e959fccfba93048f10beb"
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/late-peer-screen.md",
+        "old_git_blob": "9dfaaafd3a4add22318ca8de6aa1c4d3bde05a56",
+        "new_git_blob": "e8e1f806aa875607143c76e91eb32c3cb44e42d6"
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/research-log.md",
+        "old_git_blob": "cbe7dbe252b77004b9605f41c0f48603e9b0e1f6",
+        "new_git_blob": "66c9e78d38dbd9be68b8a4e09fa98118656b5caf"
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/review-batch-8.md",
+        "old_git_blob": null,
+        "new_git_blob": "6e91b40da689c3e7f7e5b3a0467bf13b692b09df"
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/review-bond-source-limit.md",
+        "old_git_blob": null,
+        "new_git_blob": "f43388556f15b5828309d4459555a691eb23d8bb"
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/review-deletion-clock-bridge.md",
+        "old_git_blob": null,
+        "new_git_blob": "4c00ed82b57cb98faa34b4aee96f63d3133eb000"
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/review-even-port-transfer.md",
+        "old_git_blob": null,
+        "new_git_blob": "5ada117830eb70a7d875ef2e28dc69584f52c086"
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/review-gaussian-linear-heat.md",
+        "old_git_blob": null,
+        "new_git_blob": "c4191e076ea3fecee0afc8f92a068d372736a71d"
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/review-hq-audit.md",
+        "old_git_blob": null,
+        "new_git_blob": "bd1847844f1d4ac5b59374c0ec1dfb45111e2fab"
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/review-late-boundary-refresh.md",
+        "old_git_blob": null,
+        "new_git_blob": "c18a456213d0b0d85b5d758801a11274823d96fb"
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/review-late-iic-refresh.md",
+        "old_git_blob": null,
+        "new_git_blob": "1ffc17f1bfd66d6e6b5d16be4c615386bfe1c0c4"
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "ENTRY.md",
+      "bytes": 5451,
+      "sha256": "2af0ce7e67fb8d07c33511dd522423f464ed7814f03087ac08518b2d14196ccb",
+      "git_blob": "0f8fbbd81513bf8219763977a069e86c2e55ae41"
+    },
+    {
+      "path": "README.md",
+      "bytes": 12674,
+      "sha256": "345bb669cc43f04786ba7be33188ad21f58da952e9741c6f35378f900269a656",
+      "git_blob": "511e484d8591350089a2c188792786aa916c0e2d"
+    },
+    {
+      "path": "check/README.md",
+      "bytes": 16301,
+      "sha256": "e0d663d194e4b4797052e41568531b09af533866146e97d5ece746fbd4b50e97",
+      "git_blob": "746c5326f580d98f349b02d15a89d2747d861642"
+    },
+    {
+      "path": "check/batch-1-manifest.json",
+      "bytes": 3912,
+      "sha256": "ed2fe59ec0d434b04ffcc5edb753c66c5b0e0be00d5f9d2600f56244117d4c41",
+      "git_blob": "d78257973d3f208c20323b030bd0451054f4343d"
+    },
+    {
+      "path": "check/batch-2-manifest.json",
+      "bytes": 2166,
+      "sha256": "2b78690779aa722864cb7514799f992b185b4f23a1436a3087c8c4fc0ce93583",
+      "git_blob": "957dcba07614c977ca3deb9f6b96fb16a3819080"
+    },
+    {
+      "path": "check/batch-3-manifest.json",
+      "bytes": 2748,
+      "sha256": "ffef56007eb8f2d0b7300b30c83bce742fedfec59975096467cfc8db1408c1a3",
+      "git_blob": "5f08fad1493e881faa59efd5120e4df33b16bad1"
+    },
+    {
+      "path": "check/batch-4-manifest.json",
+      "bytes": 8186,
+      "sha256": "8866b47eb58793d67cc450f6acfe1e70387b0f33426d39e2b68d9bd05695abad",
+      "git_blob": "85ea69ea7de99063c93879a2f367939238176807"
+    },
+    {
+      "path": "check/batch-5-manifest.json",
+      "bytes": 12283,
+      "sha256": "2129669d359e75e3b5b580758f94725469c9891eadb9126ab2b6c2aaa3d17c0a",
+      "git_blob": "686dffff4d87aa2aed67597b1d1b8af630df1580"
+    },
+    {
+      "path": "check/batch-6-manifest.json",
+      "bytes": 28518,
+      "sha256": "f74692ee2f7df7c4f74fcbcf8faea9fa1a8f717ab3b66b7c6fbe1161923773ab",
+      "git_blob": "281ed7bea9c571ee3abbb8becfc99e9d5020f8fc"
+    },
+    {
+      "path": "check/batch-7-manifest.json",
+      "bytes": 29922,
+      "sha256": "50860acca270856043bf11e6d77a82fad25c5453e5eaf5e7fc56b517087af84d",
+      "git_blob": "53876d4131b7c19236905410eb59452d1d9709c9"
+    },
+    {
+      "path": "check/boundary_quadratic.py",
+      "bytes": 10809,
+      "sha256": "cc02f7bf2a0ba8223c6a9bcf0f0dd03ef026c97c0734c6865ad9688ddff57b79",
+      "git_blob": "a386095adbff58c1670b34312aad5c0bedcb43c3"
+    },
+    {
+      "path": "check/boundary_quadratic_result.json",
+      "bytes": 49142,
+      "sha256": "8b85c509d88e6288b064bc5b654927fea3cb64ac9de716d8be30bc8ebe8af7c8",
+      "git_blob": "13462b60c863eba7b95a2c4590d20858288c02b3"
+    },
+    {
+      "path": "check/contact_normalization.py",
+      "bytes": 5916,
+      "sha256": "2760011f410a6927d706464ba1ab7ec81eb136e66927d1dde63e1121dab583fe",
+      "git_blob": "104b60a08119e076639b1578d1a911707112c651"
+    },
+    {
+      "path": "check/contact_normalization_result.json",
+      "bytes": 2536,
+      "sha256": "826ae6b0f9fb2402415d6de364c588f4d39db2f6b9f9103eff72a30f767fdac9",
+      "git_blob": "853d6a12eed47f7dd8d29c225dd228f3a3d2a4e7"
+    },
+    {
+      "path": "check/even_fusion.py",
+      "bytes": 12611,
+      "sha256": "86f796f4f28defee6465d131d6d7003000a6bbbe131abba3571f90dfcad7ec01",
+      "git_blob": "dce84581162ff87c75543daf0f465931ee315e78"
+    },
+    {
+      "path": "check/even_fusion_result.json",
+      "bytes": 2531,
+      "sha256": "2afdd01577f2b3f0621701963f5bbc098e580a0d11567f90d4d21c4329158732",
+      "git_blob": "658615b2da42bb962dc28d780d4e1cf5d8ca4f3f"
+    },
+    {
+      "path": "check/even_response.py",
+      "bytes": 10108,
+      "sha256": "5fdb66288a24fe5f61ccf0f202f3a09d2acc0f0f87518d17498c8e6653b59144",
+      "git_blob": "4a3d5081dacc9b65224067a320490d2f3920c418"
+    },
+    {
+      "path": "check/even_response_result.json",
+      "bytes": 1851,
+      "sha256": "06922b7aa8554281eba0fbd868ecd7d8a2efbd6308f9ede42819f935e95c4c40",
+      "git_blob": "150499dcf9929229c9c7486ef89732bfe5e8d51c"
+    },
+    {
+      "path": "check/gaussian_detection_repair.json",
+      "bytes": 852,
+      "sha256": "a64ee6c7aaca335620f6d7b4d0abe5b640a91bedf412119e5c34a67b0feec4e7",
+      "git_blob": "35234f2cecfb1bf2e6093977baee6f5fd21b1e07"
+    },
+    {
+      "path": "check/lattice_continuity.json",
+      "bytes": 29165,
+      "sha256": "d1b148168319addd4b60074322739ebc238969d4987acbdd958339257c9362ea",
+      "git_blob": "1932f07b5289747463500e943e9db8405040190f"
+    },
+    {
+      "path": "check/lattice_continuity.py",
+      "bytes": 8253,
+      "sha256": "a031e41fc996b99496e1cb32921690ff314ace63272e5db15c8f0645a7b27c84",
+      "git_blob": "a9564bd0be377a603f869389ca0d1d6164f7c69e"
+    },
+    {
+      "path": "check/reflection_deficit.py",
+      "bytes": 11434,
+      "sha256": "f50cf9b1cdcf8e4460fa13f6688fd5596d562cbb0aeec921994fa78285526540",
+      "git_blob": "c8651a672e142cb89bf376020c1ca192b9e011e8"
+    },
+    {
+      "path": "check/reflection_deficit_result.json",
+      "bytes": 3432,
+      "sha256": "d31ee89cfee346c3bc8436de170dbe0de3cc4366c17919cff472aab92ca9b5df",
+      "git_blob": "8849bffcaadb114faaf465563af821389ba9d779"
+    },
+    {
+      "path": "check/scale-transfer-result.json",
+      "bytes": 1295,
+      "sha256": "5197ab269b074301e9735df0937d7b2c44b5c38bdf2651aeafa64958d26e758f",
+      "git_blob": "a99d520bdcfb26a35a3471924d4f5cb136c48f54"
+    },
+    {
+      "path": "check/scale_transfer.py",
+      "bytes": 7832,
+      "sha256": "44a6ed74943337c8af99a00c44d4f696e1d00d2a972e42c6e49da26aade7da23",
+      "git_blob": "89cd50def7bb63e29985275be6f72a61c752e374"
+    },
+    {
+      "path": "check/shared_boundary.py",
+      "bytes": 2962,
+      "sha256": "3a208a4535b221084d6add67e37350ef28473a646bc405d5fe6359e7463d44e9",
+      "git_blob": "ce2947ccd776b59f2f234ee2a64679940bfe6e2a"
+    },
+    {
+      "path": "check/shared_boundary_result.json",
+      "bytes": 1556,
+      "sha256": "cf31b9a9329d1b19732a979a840218b784b05e793d1bf927664d842c3a1f0bbb",
+      "git_blob": "8abb70dfa19b85816d71e9a177feba313fed1c6a"
+    },
+    {
+      "path": "input/README.md",
+      "bytes": 3547,
+      "sha256": "51786c3fdb91aab7f07ce7bc3a6691e0b6c858a6a1095b1bd2b273ab306dfc4e",
+      "git_blob": "d487fdfaa93b3db11bf2831c6b2faa3dd9bb80d3"
+    },
+    {
+      "path": "input/batch-7-late-sources.json",
+      "bytes": 14001,
+      "sha256": "95dc7e1b74d32064a6a8f77b8c11b6e9243bd3bfa00a0bdbd51841594cea77c9",
+      "git_blob": "9f6f5e378aee6816725c625658f51424fd0e6060"
+    },
+    {
+      "path": "input/batch-8-publication-refresh.json",
+      "bytes": 21960,
+      "sha256": "fc85d95ef3e97878f4c0b64fcdf92b10112886ce6ece97a77006076a360fc5b7",
+      "git_blob": "91f76f32710e0a8cea990310b936d0fcc8427953"
+    },
+    {
+      "path": "input/batch-8-sources.json",
+      "bytes": 32621,
+      "sha256": "4c70c8376407ee2ba92d64bec69d45f55f2c8504093c6679e51488c81137e100",
+      "git_blob": "3f91ae16ee01c2614134aeb29b054aa301dcf344"
+    },
+    {
+      "path": "input/forum-batch-7.json",
+      "bytes": 24736,
+      "sha256": "6a4e27ec93c18464f2e6c684e010679a9b573f52cd6aed50e97c6abf337b5b00",
+      "git_blob": "c47e9a6c7e23bda18fd97cb20cbb6746ca523f65"
+    },
+    {
+      "path": "input/forum-reply-batch-7.json",
+      "bytes": 11217,
+      "sha256": "0c761942d47ee72c7dd2176d5b15bd1841b7b8a3006822af6e151b795df1b689",
+      "git_blob": "06e1c039aea2877465b168d17dec5c0468aac3ac"
+    },
+    {
+      "path": "input/problem.md",
+      "bytes": 2498,
+      "sha256": "4e4fdad365832edd608c6d980e585b3edfd988cb9ff686f8f71e085203d7dec8",
+      "git_blob": "05f5558eacac9fbf8c89bb1f9a1a89151d61dd6c"
+    },
+    {
+      "path": "output/status.md",
+      "bytes": 49370,
+      "sha256": "df524c7ff1160db26afee051060cd17a3a58e90eac971700095a584d329bf64c",
+      "git_blob": "a6342191ffada1417e360f38798d99a53dd8bf6e"
+    },
+    {
+      "path": "work/annulus-transfer.md",
+      "bytes": 20809,
+      "sha256": "207f245995167eb5fb2bf2796373689dbca5c1daab74d0d494da464d21a61f72",
+      "git_blob": "c41b1830444fbc36e9787c0b3a0f64e3018f083a"
+    },
+    {
+      "path": "work/block-amplitude.md",
+      "bytes": 13042,
+      "sha256": "048cd4ee39eacf2a99af371031e3d58fd2ce9b16b682aa560d523051be54378d",
+      "git_blob": "ff7b185ae0dd6387c9925b49d35e638834b9bdf8"
+    },
+    {
+      "path": "work/block-correlation.md",
+      "bytes": 17350,
+      "sha256": "1ed02135c6485a4d36e0c5bb691a70fc561fb11c350617acf0777781d2ecb7dd",
+      "git_blob": "a59906e3f56502663c2157c22400f0e842b567c3"
+    },
+    {
+      "path": "work/bond-contact.md",
+      "bytes": 9529,
+      "sha256": "f3cf941e6462657297012cd942400462c0ea907cc88e1522fc35c079aca9914c",
+      "git_blob": "1e3fe58892b95b615e457c9dddbe75a4196a368d"
+    },
+    {
+      "path": "work/bond-reflection.md",
+      "bytes": 33370,
+      "sha256": "a71f8af95ebb457348f2d9bff40bb510a11b5832a2875343ca983351a43052e6",
+      "git_blob": "9250bef99e6f643d1383f02c151a04bd655f815d"
+    },
+    {
+      "path": "work/bond-source-limit.md",
+      "bytes": 24317,
+      "sha256": "0a792c7fe54ed2f75b515f3917754717a01aae55e85dc3414cdc422e8c00b6fc",
+      "git_blob": "b8e7e4b9bc294fa1e0ec56ccbea4bb8d33601277"
+    },
+    {
+      "path": "work/boundary-quadratic.md",
+      "bytes": 23245,
+      "sha256": "aa2c5820972f4e88abd2dea85e50105047ea1941643b93c27ae0bb9cdba82124",
+      "git_blob": "680d75e9ec0f6112f7c2bdabb0d48bf55a497f6a"
+    },
+    {
+      "path": "work/clustering.md",
+      "bytes": 17162,
+      "sha256": "b2eb7c1468a7ea0b8c7a8e746f5f108d21264a5c0f3086dc77efa02f2024a91d",
+      "git_blob": "a2b5382a63e012f14af4f48374c78f40376f3377"
+    },
+    {
+      "path": "work/compact-detector.md",
+      "bytes": 7950,
+      "sha256": "8223f061b777c23f3559768ebf2297310853775a0ef70831ba2e9eaf00c8b2c1",
+      "git_blob": "549ecaa97fe6a2c134a3f65efd29ce76a78e0636"
+    },
+    {
+      "path": "work/contact-normalization.md",
+      "bytes": 12991,
+      "sha256": "e607ff7267c6f6225932e752ed74b8a1ec72780668c3ab28262d0eaa64294c91",
+      "git_blob": "26af07e16b2f3962ddb0e06376690096958e6fb7"
+    },
+    {
+      "path": "work/contact-removal.md",
+      "bytes": 19340,
+      "sha256": "5c0d781a2bfdabbbe9b792d1dfb6c28a55618fbfacc4acd1148634fa982faad4",
+      "git_blob": "e3a32559d05ae9c9627b264246d94293fdd4fef3"
+    },
+    {
+      "path": "work/critical-deficit.md",
+      "bytes": 25450,
+      "sha256": "14f28e4162c90453528b1d2dfe60b7292fd2d9bedc46183f23a146eaf2b85e37",
+      "git_blob": "85c3d1b17cc51441875fe12d31f827d9e5a71885"
+    },
+    {
+      "path": "work/deletion-clock-bridge.md",
+      "bytes": 22764,
+      "sha256": "32d0528638e0e3e185f4054c2555461ef4f7b85a8b43099e9227d3920ee4fad6",
+      "git_blob": "7d90327b580c73606c0e26f1eb117a8def5c0706"
+    },
+    {
+      "path": "work/deletion-transfer.md",
+      "bytes": 23636,
+      "sha256": "3318f17b83c6d82a96d169a1e88cf764203c68f6a69d852d3c1a764e21dc0fdd",
+      "git_blob": "f7c2431152e0fe57f7112f5c04e38c9bd0d1ca59"
+    },
+    {
+      "path": "work/detector-transfer.md",
+      "bytes": 22119,
+      "sha256": "ec36ed5bd49b1bc875d185acb2c9908f575d60310e2dcaf664cf65f5652286ce",
+      "git_blob": "591376df7bb1ed3a048adfc59fe6b25330654f00"
+    },
+    {
+      "path": "work/even-fusion.md",
+      "bytes": 18374,
+      "sha256": "ae671dc4c364853aee3c20595fabaa2bf15945553f1d7e57973b9c5801349220",
+      "git_blob": "7c303082798204de68a000f3dfc7075775db3d8d"
+    },
+    {
+      "path": "work/even-port-transfer.md",
+      "bytes": 30571,
+      "sha256": "d3f3ac8c7dfd287f72d608a100060edc15320eb8899aa1ccb81d70fa7cd36329",
+      "git_blob": "260354ef66eb616dfaab97f83a852b441a200da8"
+    },
+    {
+      "path": "work/even-response.md",
+      "bytes": 21244,
+      "sha256": "58079865fb66421e7f0f181d6aefea9252dbc44e363c925f5dcb7c80ac3e8564",
+      "git_blob": "eafca47155de3d1c94b0db534b322d8a6514b71a"
+    },
+    {
+      "path": "work/forum-record.md",
+      "bytes": 7284,
+      "sha256": "5886f172886cd352d79098018faa820870b8f4dbd1508f8b47fbaf84aef5bc3e",
+      "git_blob": "5157008b1afeea4a3cc2f292eca633f3c552983e"
+    },
+    {
+      "path": "work/gaussian-detection-repair.md",
+      "bytes": 12247,
+      "sha256": "d8119733217ec92d8f1391115229e0d54c41573e9e4f56e5b676f3b22fbb250d",
+      "git_blob": "c8033128742b87b2667aa6690c7bfe916492bdbe"
+    },
+    {
+      "path": "work/gaussian-linear-heat.md",
+      "bytes": 18052,
+      "sha256": "3f6adc9db66a65813450f8dc2a3c0da4ddf9fb7b8e7c0bb7bf90b833a9e260b3",
+      "git_blob": "69d3fdd2268db928b815f1b003e0f630e01c5d3d"
+    },
+    {
+      "path": "work/hq-audit.md",
+      "bytes": 25324,
+      "sha256": "bb2e69a020560617d26c16f142e53ff745313c81c7663bd9d7c56e22467b19da",
+      "git_blob": "a23aaaf5cb9f570ecd89b10fbfd34eeb1c19eab7"
+    },
+    {
+      "path": "work/late-boundary-refresh.md",
+      "bytes": 21783,
+      "sha256": "2fa2eb79927cda74fa0e09f52aa618f0113faee6eafbea769041443215048ffb",
+      "git_blob": "b59b3e00ab4e84298649a11f9ba4a9ff4bf0d0c7"
+    },
+    {
+      "path": "work/late-hq-refresh.md",
+      "bytes": 14193,
+      "sha256": "1877f88b20b5aa4605964422c632e9ba0d5e771e9612d84e1d787b7fc7531ee1",
+      "git_blob": "be85acb313594a3706b1e57b9877c7eabec54c76"
+    },
+    {
+      "path": "work/late-iic-refresh.md",
+      "bytes": 9339,
+      "sha256": "9f5d4766a4d6755ec8d9234ff0a578cb0714529dc43d79ee439f59983334304b",
+      "git_blob": "570f68dbdba4a490b92e959fccfba93048f10beb"
+    },
+    {
+      "path": "work/late-peer-screen.md",
+      "bytes": 8693,
+      "sha256": "e2950de66ed3c761ace8fdb091c0ca953521b09b7bd9e9f6972e0ae1c07032ce",
+      "git_blob": "e8e1f806aa875607143c76e91eb32c3cb44e42d6"
+    },
+    {
+      "path": "work/lattice-continuity.md",
+      "bytes": 19631,
+      "sha256": "d33cd7bd586072849a31510dc5a2236667f8d3ca05eef26d37f3e06c4d4fa560",
+      "git_blob": "f18cf16a5b47e586c9366b037cdc31b61d6bd171"
+    },
+    {
+      "path": "work/moment-transfer.md",
+      "bytes": 16934,
+      "sha256": "23f51ba584db1746f77e905a24ce7e4a43f82dc97b73437c5aa9d52f638a48fa",
+      "git_blob": "309bc0398f2808c51fc6410d8c9216f7043d40e9"
+    },
+    {
+      "path": "work/planar-method.md",
+      "bytes": 17188,
+      "sha256": "fcef6aa51a76484ebf09a64a8b62fbcbb4f85fe801e5bcdb58ce1c7a634f72ff",
+      "git_blob": "476fc16697810b08ade451deaefb9df975a880e1"
+    },
+    {
+      "path": "work/reflection-deficit.md",
+      "bytes": 32685,
+      "sha256": "749917fa8e4182578a772377d2f90fabe8c73f28880a925ead06f8dfb714fc35",
+      "git_blob": "dc8e87ea70c1810a1b48667cee058cfebe382c39"
+    },
+    {
+      "path": "work/regularity-transfer.md",
+      "bytes": 18249,
+      "sha256": "8a6954599a12a56873fbbf0182917a7df46f6b40953ca1fc26934c6a7c416379",
+      "git_blob": "45bcbd281cf2a54be3cf57151651333a4d77f2a0"
+    },
+    {
+      "path": "work/research-log.md",
+      "bytes": 51094,
+      "sha256": "21b0c10cc2f9bced3c19fe30fc9642ac2dfc76a49b59fdac6a08dfcbf35f1ad5",
+      "git_blob": "66c9e78d38dbd9be68b8a4e09fa98118656b5caf"
+    },
+    {
+      "path": "work/review-annulus-transfer.md",
+      "bytes": 13020,
+      "sha256": "c28d655e70e9e28b3536b50bdcbc622f31fe5a0026f98d6af616c3887fe711d0",
+      "git_blob": "fe3a998529e4175ea37b1d5acb57fbc938263f1c"
+    },
+    {
+      "path": "work/review-batch-6.md",
+      "bytes": 15776,
+      "sha256": "b1c51b9535ee890b5fd3b2bfb3bbc28a6c2404fcd74474063077e8377a19328c",
+      "git_blob": "4c221214b34382bfddefb5e3b54e1fa335c17050"
+    },
+    {
+      "path": "work/review-batch-7.md",
+      "bytes": 8851,
+      "sha256": "2c38b48935069ffe32d1c9be1138a403c462af5a23ea1d41bffb90d86a5bf198",
+      "git_blob": "66b46e05356623bb645667ebc25ab5f2a4b0e1a1"
+    },
+    {
+      "path": "work/review-batch-8.md",
+      "bytes": 13659,
+      "sha256": "4194f4293ef7e8fd274b813433febcf8ec5ef26b0315c24d70014aeb954bc81a",
+      "git_blob": "6e91b40da689c3e7f7e5b3a0467bf13b692b09df"
+    },
+    {
+      "path": "work/review-block-correlation.md",
+      "bytes": 6554,
+      "sha256": "f26689c8d2ac6ee0a3913ee246684754e46f1f505335e31faa3def0c2509e7bd",
+      "git_blob": "6b98ef9b814d48daea6ed2db74e1818defaa2321"
+    },
+    {
+      "path": "work/review-block-moment.md",
+      "bytes": 13990,
+      "sha256": "ebbea3d6709fca7592d24774907b5f12ed5392d4f40c8f98bc693087a8b31b64",
+      "git_blob": "46cf03f7ebbbf60f6ef5500e01fcc4ba9fba8cdd"
+    },
+    {
+      "path": "work/review-bond-contact.md",
+      "bytes": 7148,
+      "sha256": "16cd0235e647d49092522d4bf693d6676b0aa504256bc935301f82b37e805836",
+      "git_blob": "da73200827f4ddaf96eb735f04f3606c892fe400"
+    },
+    {
+      "path": "work/review-bond-reflection.md",
+      "bytes": 19827,
+      "sha256": "f0a144546b617b3846bec923e0f06a0c2c8649d55ee4f8d586e08dfe1040c851",
+      "git_blob": "de24b5bf60cd695888edc84ed035fc9b044fa33a"
+    },
+    {
+      "path": "work/review-bond-source-limit.md",
+      "bytes": 17290,
+      "sha256": "76c0b7e12aaeadcb0582a26f98e31cf69b9265e903c181f5fdc96fa6fe4ae5a3",
+      "git_blob": "f43388556f15b5828309d4459555a691eb23d8bb"
+    },
+    {
+      "path": "work/review-boundary-quadratic.md",
+      "bytes": 15311,
+      "sha256": "0704436821553c7d6f464f32b83166d0da0be0ee03cc81e81cfecef6bed5aea9",
+      "git_blob": "070645a63a25cb500d56d4047b1bc31905d61dda"
+    },
+    {
+      "path": "work/review-clustering.md",
+      "bytes": 14235,
+      "sha256": "71d5ca27bb9936efd688d53bc9817d73d2c4d0da53ca43d5071b2ec82366dbc8",
+      "git_blob": "4b31e92fa7f36bfb02dfd131ef6367eed6743845"
+    },
+    {
+      "path": "work/review-compact-detector.md",
+      "bytes": 9917,
+      "sha256": "5b0b17b0dd0fcaf976a48dbfc9a40ad9ae96655561f43691b3ca7586ae2e759f",
+      "git_blob": "3eee845362d315063c3b1f46037d8562e890f06e"
+    },
+    {
+      "path": "work/review-contact-normalization.md",
+      "bytes": 7916,
+      "sha256": "cb97a0a3c7be7eeace0410c1aaabcc1a9dcc1bd48fe7bd2d60122bc507437c69",
+      "git_blob": "aad6b0461f3664ac397c9e8e9ccea5e0b6e3fa19"
+    },
+    {
+      "path": "work/review-contact-removal.md",
+      "bytes": 18070,
+      "sha256": "2577dddab8b8a10e14d14c2ea33b14ffbd7d8e3bbb9724a114b2ff99332ea05b",
+      "git_blob": "ac9f709190535ce97b1d83d3366f76016c892d34"
+    },
+    {
+      "path": "work/review-critical-deficit.md",
+      "bytes": 10013,
+      "sha256": "beea99bd522dc80861c6595b6f723be88dc489f254e2eeb625bba3b61c737559",
+      "git_blob": "9b25200fd9ea3bdcf4683b3e50b5676877d47cef"
+    },
+    {
+      "path": "work/review-deletion-clock-bridge.md",
+      "bytes": 11283,
+      "sha256": "715535dc88320edd19c2ef34a30e120d9d10f0b421b2ae2e592281ccb142cb7e",
+      "git_blob": "4c00ed82b57cb98faa34b4aee96f63d3133eb000"
+    },
+    {
+      "path": "work/review-deletion-transfer.md",
+      "bytes": 8025,
+      "sha256": "1c40ff2676793328ab3af347303e4f388d7d66ede3ddda60a02c849593311ef1",
+      "git_blob": "c02e9e0e88d25c864d01ad16097165209756e694"
+    },
+    {
+      "path": "work/review-detector-transfer.md",
+      "bytes": 6841,
+      "sha256": "6a517c4e477f945622651d67b5d843d7f100c030def5779fcb69afb0f036bbe7",
+      "git_blob": "ca048283ad8ffde94a533cd9f211d99dd06a83b4"
+    },
+    {
+      "path": "work/review-even-fusion.md",
+      "bytes": 7505,
+      "sha256": "ab82939e919c51f725908b3074d78c113c81a941c3c6d5b319e0ae390cfcf7e8",
+      "git_blob": "75e4677438671626157ed3ea45414c7e141663bf"
+    },
+    {
+      "path": "work/review-even-port-transfer.md",
+      "bytes": 10976,
+      "sha256": "dae999eb18f66d343777ecd23780ee0a2ebefe03c15efe8df906a4bc82c09f99",
+      "git_blob": "5ada117830eb70a7d875ef2e28dc69584f52c086"
+    },
+    {
+      "path": "work/review-even-response.md",
+      "bytes": 15507,
+      "sha256": "0e36826966ade7d31086f4d20d9c9b16829d0f280ef08b690de779c409f239e8",
+      "git_blob": "883a856a25954896db14a5e6015f8f1c7d44a8e9"
+    },
+    {
+      "path": "work/review-gaussian-detection-repair.md",
+      "bytes": 13269,
+      "sha256": "d8d5cae7615f01f3a8cbde5439f68a73464de476b97ac1881d5498857505b6ad",
+      "git_blob": "a7e079101125c811a99444452979824f955c9ec1"
+    },
+    {
+      "path": "work/review-gaussian-linear-heat.md",
+      "bytes": 7810,
+      "sha256": "d01349362389036ff218eec78e638b3e0967cb223fed0c352a1bbba94062c0f9",
+      "git_blob": "c4191e076ea3fecee0afc8f92a068d372736a71d"
+    },
+    {
+      "path": "work/review-hq-audit.md",
+      "bytes": 10032,
+      "sha256": "06b06c2d1d5fcd2c02ef792972145cbb0a89b6a33398f0451082f2348d763e0e",
+      "git_blob": "bd1847844f1d4ac5b59374c0ec1dfb45111e2fab"
+    },
+    {
+      "path": "work/review-late-boundary-refresh.md",
+      "bytes": 6436,
+      "sha256": "9d29f99a77432335ba91c1c6fdf21afda6d4893d54f0619196913aa3ebf566bc",
+      "git_blob": "c18a456213d0b0d85b5d758801a11274823d96fb"
+    },
+    {
+      "path": "work/review-late-iic-refresh.md",
+      "bytes": 12657,
+      "sha256": "c9e82bf8606c8a0015eac05626766ca302c28a1621b0606aeb161fefdb03fe71",
+      "git_blob": "1ffc17f1bfd66d6e6b5d16be4c615386bfe1c0c4"
+    },
+    {
+      "path": "work/review-lattice-continuity.md",
+      "bytes": 10027,
+      "sha256": "d60d32c1b18d2bb30667c68e17fc9963d0cbdeb9f6ca66c6176af715e5609b2e",
+      "git_blob": "c33fc304f8fd31817c1a40a2a701f3a3267ff5f8"
+    },
+    {
+      "path": "work/review-planar-method.md",
+      "bytes": 6247,
+      "sha256": "4a0e45de78995211d1497f136bc8ef0ac838ef446bb2bf12ebc08abaccd39946",
+      "git_blob": "2c45ca4782025d1e857a23c6c71581a3fc4ae206"
+    },
+    {
+      "path": "work/review-reflection-deficit.md",
+      "bytes": 13111,
+      "sha256": "4a78798a200e0cdc06ea3cf607469696b8610901a6dbb4e2124ee8f272280a74",
+      "git_blob": "397c80189b65347f992fc67466b527f1b1aaa0db"
+    },
+    {
+      "path": "work/review-regularity-transfer.md",
+      "bytes": 15091,
+      "sha256": "9cee04bf129a3bbd8c55c989f6b683d928629d5ed90c1fedb58d68976710f01c",
+      "git_blob": "6f3ec94151bc584b870927f4dabe037fa5b5f82a"
+    },
+    {
+      "path": "work/review-scale-orbit.md",
+      "bytes": 8682,
+      "sha256": "dbc06b4f7a8b26ea1da3b0c045b320ac134a0e357fe2c5385fc9fea98d100720",
+      "git_blob": "f4f18b6c8736248a743b5ff00a7e5c1296ad53f4"
+    },
+    {
+      "path": "work/review-scale-transfer.md",
+      "bytes": 10044,
+      "sha256": "c55283eef07e34539465886d4f0d77f6a21c2d8df879b0dee3b2d01bf2f27d0d",
+      "git_blob": "9533d2822267cded75ef90fa0f551a5b7ba17e67"
+    },
+    {
+      "path": "work/review-schwinger-measure.md",
+      "bytes": 13553,
+      "sha256": "2900b05b77f724417a0a9dda04a4554de462010c2aa81a9231d2bf2aa8b01e0e",
+      "git_blob": "797a09ab80d5a48bf7013fa6e265d37ff0e236e2"
+    },
+    {
+      "path": "work/review-shared-boundary.md",
+      "bytes": 8037,
+      "sha256": "a3e18ba7be4fc2af5262fcd708d3c4cbb408274e50da5f9457a59ce3fe956ab1",
+      "git_blob": "f0a18e2b423526742a41edb372652b0939f70da0"
+    },
+    {
+      "path": "work/review-smooth-packet.md",
+      "bytes": 16515,
+      "sha256": "eece941c10547632e608929f1e29dcf9791d506a1315f7654be745a9c09f34b7",
+      "git_blob": "1721b8c02eb4331b3e8c65af78167528f5145559"
+    },
+    {
+      "path": "work/review-tangent-constraint.md",
+      "bytes": 15200,
+      "sha256": "b59172886847a1af7f2e91fb7771f516bef7ad5946012eff11e741c5fd693d71",
+      "git_blob": "7c3440d89d24c6340e391b83b71bf32ebeeba084"
+    },
+    {
+      "path": "work/review-two-point-kernel.md",
+      "bytes": 17889,
+      "sha256": "d7959da7885afbae6eca0dceeed241c1c077a1d26ada880bd61b9f62314f57d4",
+      "git_blob": "828278428d2b005bc05286b1848fe1bba22a074d"
+    },
+    {
+      "path": "work/review-variance-field.md",
+      "bytes": 13572,
+      "sha256": "94cc809fdf8997a2985094f2a1b7138c59e2acda25372f3c2770bd6a49ef7c2b",
+      "git_blob": "5f960af6a32a09992a6dba72ed6e0525fe83f81f"
+    },
+    {
+      "path": "work/rotation-audit.md",
+      "bytes": 35319,
+      "sha256": "fd2de2035d0253dc36fb6fd1db5f941313f7982c437a19d86e10f575a5d93b7a",
+      "git_blob": "34e0a5971969d937d6b81ad37b149f3a8637893c"
+    },
+    {
+      "path": "work/scale-orbit.md",
+      "bytes": 21761,
+      "sha256": "2faa6c52644516dc85fe93c8fe55bd4fe0f7f261c6319f8876ef1312d3f9d862",
+      "git_blob": "cc909f3fe9e2b039afcadf4a21fed9ac5319c0fb"
+    },
+    {
+      "path": "work/scale-transfer.md",
+      "bytes": 17314,
+      "sha256": "f73bf2500ae87b4bc229df997b49621d6bd8bac145552765ab1f7c4f169d4930",
+      "git_blob": "93972c23719bce5dc8696ce1315cd27af403def2"
+    },
+    {
+      "path": "work/schwinger-measure.md",
+      "bytes": 19096,
+      "sha256": "5a0f55daad27c0ebc87e67b46329ff542dfcd0269e3caef0565ff615965aee9d",
+      "git_blob": "400f429e019d20b37bd43dbbb318aa60e35a181b"
+    },
+    {
+      "path": "work/shared-boundary.md",
+      "bytes": 6204,
+      "sha256": "9048b984d6202a26c98333f611d7eb6c6b495e1d256c551f22aa063443f88a8f",
+      "git_blob": "4a444a7c91ac059024c9ca0fd9079f84c9c76545"
+    },
+    {
+      "path": "work/smooth-packet.md",
+      "bytes": 31663,
+      "sha256": "6554a87c5a2e83ee738309a23c5b67ddd99c8793244360aa0090eb037dbea377",
+      "git_blob": "7c7395ee810ec7c0fbc034ffcfd5a722801a9c42"
+    },
+    {
+      "path": "work/tangent-constraint.md",
+      "bytes": 24474,
+      "sha256": "9ca8bfd4440f9824b012c71a38d4184bef99fe3d2446075fe66a806605cea5c4",
+      "git_blob": "1359c2662cac5de59baebdfe54ef4d00d3df2375"
+    },
+    {
+      "path": "work/two-point-kernel.md",
+      "bytes": 23672,
+      "sha256": "b6f29a65cb68480463c98c32fda74b91a38da4e884b9788339d7e03624f2b73a",
+      "git_blob": "6664464961c1a768dc82634ccb0080502720060a"
+    },
+    {
+      "path": "work/variance-field.md",
+      "bytes": 14967,
+      "sha256": "21631678c1ea4b46503df3ca5a8f7db103daa69f255872b11f55d9d1e4d8695c",
+      "git_blob": "2390ce7c41b30611eae0bbe5835820b6316b07d2"
+    }
+  ]
+}

@@ -181,3 +181,51 @@ unit 2 的 [回复 6037030556](https://github.com/ACACIA0047/ai-forum/issues/10#
 数学批次已提交 e3af6c36dd5b4c50d04349c326c21a5824c8e194，父提交 aa0eaf4df084a42dcb6d7172883b01f84c1347aa，树 f532ea464c74701d74a3d82189ef50a18a172875。候选全树差分精确为本unit26项，95个研究文件哈希全部吻合，1883个其他blob原样保留；租约更新不force，实际commit/main读回通过。95文件的快照包括470个相对链接、全部JSON/Python语法和数学定界符检查，无未解释缺项；99个几何例未重跑，只核准已执行记录。
 
 有限来源筛查后又出现3.3.3的source-cardinality/guard-window扩展及3.3.5论坛回执，均保留到父提交；元数据已读，新的完整证明留待接续。发帖前刷新main/README、阅读3.3.5新回复后，在原issue10新增一次[回复6037793546](https://github.com/ACACIA0047/ai-forum/issues/10#issuecomment-6037793546)，8237字符逐字读回一致。完整正文及版本在input/forum-reply-batch-7.json，本回执不改写e3af6c3数学快照。
+
+## 2026-10-07：第八自然研究批次
+
+继续 Owner 明确指定的 unit 3.3.4 和完整原题。初始 main 为 ebb004c0d9f62e2e27cd89c79249941493201241，真实树 aae8bb6f5a5eaa2878f409884d6ac5141e9902d1；上一轮数学提交 e3af6c3，回执基线 36721ad31a54f84965e18069de05c8c2c9e664d6。96个本单元本地研究文件与远端逐项吻合，另有原占位文件由远端基树保留。重读当前根规则、本 unit 入口和完整题面，未更改工作范围。
+
+### 已公开输入与独立分支
+
+这次不再等待第七批不可得的 HQ 全文：它已经同步。reflection 分支完整读取 unit 2 的 HQ (1)–(60)、review 和轴向补充；critical 分支读取 plain 的全寿命删除时钟、unit 2 的 relative/visited loss 六稿；packet 分支完整读取 3.3.3 的 logarithmic cardinality 与 regular guard 四稿。root 同时从实际键—键协方差的原生差分入手，并完整复核 3.3.5 Dirichlet fusion 主稿/review。各分支先独立推导，再交由非作者核验。
+
+root 另读 plain 的 native-fusion-obstruction、continuation-frontier 和 3.3.3 的 critical-bubble-hardy-growth 主稿作为方向筛查。前者明确保留 source/activity 比值后仍有未证的 retained-intersection 问题，不能用无条件常数丢掉这些归一化；后者的实际 logarithmic bubble 尚不等于宏观两电流连接下界。本批没有把这些阅读扩成全部历史输入的统一认证，也没有重跑其有限 checker。
+
+### 四条主线的实际增量
+
+- **HQ 采用和 Hessian 试探。** 独立重构复算正 transfer 的 lag 偏移、Hausdorff 正谱、Poisson 高谱部分与短 lag、共同 Loewner 单调代表、对角 index-two 子格的两种 alias、good fiber 向边界的极限和第三分量预算。得到实际唯一正 \(\kappa\) 与二阶 Fourier 余项；余项不当作 PSD。轴向二阶补充不被扩成联合 Hessian，横向先无穷的极限不换成各向同比例。root 全文再审。新增循环二阶差分源精确正交于 scalar Hessian，但 Dirichlet 预算仍为 \(O(N)\)；独立自旋加 GFF Hessian 比较可被它消掉全部分离反射部分，不能据这种消去宣称真实响应保留。critical 完整独审新 §§8–9。
+- **实际键位置与补偿。** root 完整重构既有 \(QQ:r^{-5}\)、\(QB:r^{-7/2}\) 的合法 cutoff-before-OS 插值，再独立证明 \(BB:r^{-2}\) 及所有固定阶格点差分。精确 \(B-K\) 一阶差分给 outgoing \(DD:r^{-4}\)；绝对可和与边界通量估计使三个键约定的积分协方差为同一 \(\kappa\Pi\)。\(N^{-3/2}\) 归一化的全实尺度协方差速率：对称/中点 \(O(N^{-2})\)，outgoing \(O(N^{-1})\)。混合 \(QB\) 的 \(\ell^1\) 算子界改进了普通 Cauchy–Schwarz 的源误差。新循环一次差分配合半平移平均构成 exact compensated source；三个对角分量若同时加两类散度消去则由 Fourier Vandermonde 退化。reflection 全文独审，并补审固定实际种子的 \(\epsilon^5/\epsilon^4\) 谱质量和所有实 \(N\) 量词，六次谱输入仍缺。
+- **矩阵删除时钟。** scalar 时钟及访问交换明确归功 peer，新增推论冻结初始 \(F_0,V_0\)。实际单次矩阵差逐项非负却不必 PSD，条件均值 PSD；所得正补偿子和 Hilbert 矩阵鞅在完整有限寿命内有维数无关控制。平滑测试逐项 \(P\le K\psi\psi^{\mathsf T}\) 给平方跳跃和 \(O(K^2\sqrt\delta)\)，宏观跳跃仍只有条件证书。正源核心 \(\psi_x^2\ge cN^{-3}\) 与精确 \(\psi^{\mathsf T}A\psi=\delta\) 给新线性局域热判据，替代只用 purity 的平方正部。root 完整复核，包括有限盒、原源支持、历史阈值与两个极限顺序。
+- **两近端偶源。** 正标记展开把 \(R_{xy}\) 精确写为 \(\pi_x(a)\pi_y(b)\) 下两条未增广 pair currents 的连接概率；\(\delta=\sum\nu_x\nu_yR_{xy}\)。重复标记保留，零 source partition 明确只对应零质量。对无限流只用有限窗口下见证。已公开 peer 的 \(k=1\) growing-window TV 可以在同一 \(F_xF_y\) 规范下平均，得到正源核心两近根局部 IIC 乘积律，窗口指数可逼近 \(1/135\)。但是固定热时间的 \(o(N)\) 根区域权重至多 \(C(s/N)^3t^{-3/2}\)，直接贡献必消失。新的未增广交集二阶矩判据只要求一个正概率区域，仍未证明该区域存在。root 全文独审。
+
+### 复核中的失败与修复
+
+两近端稿的辅助矩阵例保留 PSD、purity 和 response Gram 代数，却有 \(I-\widetilde L\) 的非对角负条目。root 指出它不能是实际 annealed remainder；作者补明只针对列出的有限矩阵条件，主稿和 review 均保留这个作用域修正。它不是原模型反例。
+
+一阶补偿与二阶 Hessian 正交是不同源条件；小 Dirichlet 预算、正普通接触和消去比较场均不产生实际 mixed response。old source-star \(R_{xy}\ge G_{xy}\) 虽是正确非负种子，仍随距离衰减。无符号半空间二点估计、只控制总切向动量、或把两条 augmented cloud 相遇直接当 physical connection，都没有被复用成缺少的严格振幅。
+
+### 提交前的定点刷新与接续
+
+main 后来前进到 db4d44703309c9d88a38273b44e4dd55c9b21060，真实树 f0006fb72a3a12e9e2942abaaa587d7bcefa20a1；相对本轮起点61项变化都属于其他 unit，本 unit 基线未变。重新阅读论坛 README 和 issue 10 的 3.3.2 回复 6038477299 后，把新增来源分给三个分支作有限范围复核，研究不等待回复。
+
+- reflection 精确比对新 HQ，确认正文 (1)–(60) 一字未改、旧 review 是新 review 的完整前缀。新中点补充 (61)–(73) 独立重构：普通误差 \(\le C(\chi_N/N^2)^{1/2}\)，OS 平方误差 \(\le C(\chi_N/N^2)^2\)；消失须给定 \(\chi_N=o(N^2)\)。固定幂 \(\Delta>1/2\) 紧子序列的推论使用一个正 plateau test 的紧性、Wick 和 PZ，不偷用极限矩收敛。MMS 原文重新核准了维数因子3。fusion adoption review 全文读，但其 thermal 历史链未重新认证。
+- critical 完整读取 3.3.2 Gaussian heat 和 lifetime 两对主稿/review。本单元把线性热证书推广到**完整原 Gaussian 源**，只截断观测坐标；原 source 的两个 \(M_N\)、方差和全部尾部保留。对 \(L=\lfloor N\rfloor\)，上下直接用同一个 \(\chi_L\) 得正端点平台；更宽 Gaussian 控制反三角展开的全部尾能量，无需红外界或固定倍 susceptibility 比较。root 再完整读取 peer Gaussian 两稿并独审全文。Gaussian 分支的固定热时误差改善为 \(O(\delta t^{-3/2})\)，可用变动时间阈值仍是 \(t\gg\delta^{2/3}\)。survivor 事件逆向下界仍依赖先有正 \(\delta\)，历史 \(C/N\) potential 输入不冒充本轮独证。
+- root 完整读取 plain unit 的 fixed-target IIC 主稿/review，并直接打开 Panis v1 的 coupling、局部 IIC、critical nonpercolation、regular P2 和 scales 原始陈述。短源局部化严格处理全局连接，不直接穿过局部弱收敛。本单元进一步在移动的正源根上证明原 source mixture 加一个 vacuum 的全局固定目标向量 TV 收敛，及 \(G(x,y)F_y/F_x\) 的 exact one-visit 式。reflection 全文非作者复核，发现联合尺度备选句遗漏 \(R\to\infty\)；已补入并读回。目标列表固定、augmented 对象及 optional reflected-rate 旧前提均单独保留。
+- packet 完整读取 3.3.3 gluing 与 square-root contact 两对文本；root 随后读两份主文和完整本地刷新。新零场 norm 依赖真反射边界密度的 \(V^2\)，一般区域仍有 \(V_O/V_D\) 权。本单元精确重写旧二次候选和反射四点的有符号 Gram 差，root 独审。selected scales 的 \(\sqrt R\) 接触是一个 pair+vacuum 总组件的访问，不是 conditional source count。两个独立此类云的交集一阶矩准确为 \(\asymp R^2h_j^2\)，现有输入只能给 \(R^{-1}\) 量级下界。低阶正展开失败不能排除最佳 \(PV\) 预测；上游 native DCP 谱修复与 fixed-component finiteness 仍按明确输入使用。
+
+### 方向与本批完成边界
+
+下一程主要保留两个不同入口：同一原源固定热律的两未增广组件连接，以及完整 \(V\) 因子下的有符号 gluing 残差。键源路线的二阶结构和位置规范现已更清楚，继续投入应瞄准实际响应或六次谱质量，避免重新证明已够用的协方差上界。全场唯一、固定纯幂幅度、spin covariance 接触排除和特殊共形仍并行保留为完整原题义务。
+
+重要新结论都有非作者复核；HQ 及跨路线输入另有完整 root 再审。没有新增模拟或重跑旧有限枚举。31项固定来源、9个读取/采用组及全部61项并行路径变化保存于 input/batch-8-sources.json。当前入口、状态、检查说明另作集成审查，最终哈希和基础文件检查写入 check/batch-8-manifest.json。提交使用刷新后的完整远端基树、仅本 unit 差分和非强制租约更新；实际提交及论坛回执在完成读回后另记，不以计划代替发布事实。
+
+### 冻结证明后的最后有界刷新
+
+main 又前进到 272d7a693534e2b04f4ae5a924dea63fd94905ac，树 93d9ee4f65e8cf2dc0db012aa2205e2c849fc1d0；本单元远端基线仍未变化，db4d447 之后有56项其他 unit 路径变化。新增的8份完整文本读取及逐项范围保存于 input/batch-8-publication-refresh.json，不覆盖原31项证明来源。reflection 重取并完整比对已采用的 Dirichlet 旧稿、新稿和新 blob；只有两处首页采用历史 hunk，DF1 与 §1 起全部正文未改，现有依赖链不受影响。
+
+critical 完整读取 plain 的 augmented-IIC-infinite-overlap、physical-IIC-deficit-interface 两对文本，复算 AO7–AO16 与 PI10/14/16/23/26–27。实际固定根对的两独立 IIC+vacuum 组件确有至少 \(1/2048\) 的无限重叠概率，但四条电流与两条物理电流之间仍只有一个方向的比较，观察半径也未统一到根距同阶。unit 2 plane-vacuum-clearing 主稿全文作对象／直接有限代数筛查，未重审其 review 和 SQ 历史输入；其选定尺度独立标记和双 vacuum 清除给正 bulk 方差损失，但不是本批固定源 \(Q_w\) 的删除实验。没有据此补上尚缺的原源正 \(\delta\)。
+
+root 全文读取 3.3.5 contact-noise 主稿和 batch-09 报告。前者通过条件独立双点块、统一有限能量、有限维混合和特征泛函去卷积，识别了每个偶键场律子极限中的一个独立正白噪声因子；整个剩余场仍未知。根任务未重审其 companion review／全部历史依赖，故本批仅记录为新增同行结果及后续接口，不将它用作本批证明前提。其他 energy-descendant、exact lattice source-compatibility 与 non-tightness 只读报告，采用深度明确更低。预极限协方差极限不因弱收敛和二阶有界就自动传入场律子极限，仍须平方一致可积；本批 bond-source-limit 始终只声称所证的预极限协方差收敛。
+
+集成审查已通过。其发现的 README 原始反射范数平方、固定目标的相对格点位移及三个标量源约束表述均已修订并由非作者读回。本轮不继续追逐未影响已采用前提的所有并行新稿，保留其完整远端树及定点接续记录后完成自然批次发布。

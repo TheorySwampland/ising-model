@@ -1,5 +1,7 @@
 # Original-source deletion and a fractional even-channel criterion
 
+**Batch-8 successors.** [deletion-clock-bridge.md](deletion-clock-bridge.md) preserves these matrices along the actual deletion history and strengthens the heat certificate to a linear one after observation localization inside a positive source core. [even-port-transfer.md](even-port-transfer.md) supplies its exact two-current source weights, an unaugmented intersection criterion, and a quantitative local IIC transfer. The new results leave the strict physical-scale heat gap unproved; this batch-7 fractional and unlocalized theorem remains valid.
+
 **Review status:** the full proof and its original-source, sign, and scale-quantifier interfaces have passed the root's [independent review](review-deletion-transfer.md). The large-scale threshold \(N_g\) and the distinction between a controlled subsequence and all sufficiently large scales are explicit below.
 
 Date: 2026-10-07, batch 7. This note concerns the actual infinite-volume free, zero-field, nearest-neighbor critical Ising state on \(\mathbb Z^3\). The new result is a quantitative lower bound for its normalized fourth deficit in terms of a **positive, explicitly weighted even-channel response**. The weights retain the original source. A uniformly bounded fractional response, or a suitable response bound at one fixed diffusive scale, would give a strictly positive fourth deficit. Neither required estimate is proved here.
