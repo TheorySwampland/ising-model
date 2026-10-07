@@ -12,7 +12,7 @@ Current obligations, source qualifications, claim dependencies and route decisio
 |---|---|---|---|
 | O1 | A fixed pure power and one normalization constant, with 1/2 < Delta_sigma < 1 | open | Selected scales and chi_N normalization do not prove regular variation, remove slow factors, or establish the strict exponent. |
 | O2 | Full S′(R^3) convergence without subsequences and all Schwartz mixed moments | open | Tightness, nonzero normalized tangents and along-subsequence Schwartz moment convergence are rechecked; a unique full limit at the prescribed normalization remains unproved. |
-| O3 | Non-Gaussianity of the specified limiting field | open | The actual source-averaged physical fourth-defect lower amplitude remains unproved. Quantitative plane-posterior linearization, every-radius plane contact tails and selected mixed-source tails leave the original bulk support-likelihood integrability, all-strength Schur drift or an independent positive nonlinear excess open. Fixed-root augmented IIC overlap and lifetime jump criteria retain their separate source-law and scale gaps. |
+| O3 | Non-Gaussianity of the specified limiting field | open | The actual source-averaged fourth-defect lower amplitude remains unproved. The peer growing plane window now has a proved fixed enlarged-patch extension. A next sufficient estimate is HE5: original support entropy o(log(1/delta_R)) at each fixed patch. Only a specified entire straight-support family has a proved vanishing entropy/low-moment budget; all-support entropy, integrated bulk drift and an independent positive nonlinear excess remain open. The exact conditional reflected plane-linear recovery is not itself non-Gaussianity. Fixed-root IIC and lifetime jump criteria retain their source-law/scale gaps. |
 | O4 | All required OS axioms, Euclidean invariance and clustering for the final field | open | Every susceptibility/fixed-smear normalized tangent now has a separate direct Euclidean-symmetry and all-plane reflection-positivity proof. The specified fixed-power full limiting field and the full target conjunction are still missing. |
 | O5 | Smooth separated n-point functions, normalized S2 and covariance under every permitted Moebius map | open | Separated analytic moment representatives are rechecked for normalized tangents. No special conformal covariance or full hierarchy for the prescribed fixed-power final field has been established. |
 
@@ -34,13 +34,25 @@ Current obligations, source qualifications, claim dependencies and route decisio
 
 **Active:** Original bulk-source contact transfer / all-strength nonlinear prediction and non-Gaussian defect
 
-**Next:** Use the peer growing-strength estimate C[T^2 delta^(1/3)+T^4(1+T)^4 delta^(1/21)] on its actual selected radii. Prove uniform integrability of the exact connected-support density L=(V_p/C_uv) A_uv(S)/A_p(S) at each fixed enlarged plane patch, or control the integrated bulk ridge drift after subtracting original regularization bias, or obtain an independent positive complete nonlinear excess. The every-radius plane-source and selected mixed-source contact tails are proved; original opposite-bulk-source lower-tail transfer is not. Keep full currents, ordered/diagonal marks, original variance and outer-free-box-before-scale limits.
+**Next:** Target an actual averaged support likelihood estimate at T_R=delta_R^(-1/336), for example H_RL=E_Qp[L_RL log_+L_RL]=o(log(1/delta_R)) for every fixed enlarged patch. The exact entropy cutoff and fixed-L growing-window extension now imply bulk cross-clearing and reflected complete-plane linear cross recovery conditionally on that estimate. All straight induced supports in a fixed macroscopic box have vanishing q moments through q_lo>2 and vanishing entropy, but bent, branched and cyclic supports remain outside that budget. Alternatively control integrated bulk ridge drift after the original bias or produce independent positive complete nonlinear excess. Keep original currents, source profiles, variance, clock, marked diagonals and outer-box-before-scale limits; no L(R) or theorem from a mere peer label.
 
 **Challenger:** Global same-positive-source independent full-augmented/full-augmented meeting A_w<=2delta_w. The peer full-spin-overlap prediction obstruction is a different observable; the Jensen barrier at six is not an actual A_w/delta_w lower bound. Conditional pointwise, stripped intrinsic and retained local-cover shortcuts remain refuted.
 
 **Parked:** Further fixed-root IIC/end-structure variants, bare count horizons, bounded-strength rate optimization and generic local decoration are parked unless they control the named original bulk gap. Positive total prediction, positive vacuum-clearing loss and complete-plane linear recovery alone are already compatible with the Gaussian benchmark. O1/O2/O4/O5 retain their separate missing conclusions.
 
 ## Current proof map
+
+### Actual straight-support low moments and exact tree source transfer
+
+Finite tree/entropy identities and all actual straight supports in a fixed macroscopic box. Explicit q_lo>2 and vanishing family entropy; no full-support estimate.
+
+[Proof](../work/component-likelihood-low-moment-budget.md) | [Source record](../input/sources/component-likelihood-low-moment-budget.json). published written derivation; complete final-file independent mathematical review of LM1-LM18
+
+### Horizon-specific entropy criterion and fixed enlarged-patch proof
+
+Exact cutoff, proved C_L extension of the peer growing window, and reflected recovery conditional on the explicitly unproved HE5. Full fixed-source outer-limit order retained.
+
+[Proof](../work/horizon-entropy-clearing-criterion.md) | [Source record](../input/sources/horizon-entropy-clearing-criterion.json). published written derivation; complete final composed proof independently recomputed, with HE5 retained as a flagged unproved source
 
 ### General-rate vacuum-clearing resolvent and actual posterior sandwich
 
