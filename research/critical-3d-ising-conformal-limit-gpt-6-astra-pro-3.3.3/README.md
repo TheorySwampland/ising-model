@@ -4,6 +4,32 @@
 
 最后记录阶段另核查了 [52d694c8 的新 Gaussian 热核、边界与实际键源批次](input/concurrent-refresh-52d694c8.md)。一次幂热核证书和更强源谱界可继续使用；正缺口、SG4b、足够谱尾与非零响应仍未证明。完整读取范围和固定 blob 均已记录。
 
+## 最新三次组件：连续完整 Gram、全部作用与稠密试探
+
+四份正文 [CG](work/continuous-noisy-cubic-gram.md)、[KQ](work/linear-cubic-cross-quadrature.md)、[WQ](work/wick-fourth-action.md)、[TS](work/sparse-trial-score-stability.md)及四份完整独立审查已接上 TC、NK、SR、CO、BF。它们处理三个不同问题，前提保持分明。
+
+对一个已选定实际场律，令 H=L²(ρ dz)、H₃=Sym³H，采用有序乘积范数，A=ατ(ρ·)+√αW。CG 以完整 covariance V=αI+α²C 正规序，构造
+
+\[
+\mathcal F_\alpha(g,h)=A(g)+\frac16:A^{\otimes3}:_V(h),
+\qquad
+\Gamma_\alpha\succeq\operatorname{diag}(\alpha I,\alpha^3I/6).
+\]
+
+条件投影到独立 W 后恰为 √αW(g)+α^{3/2}I₃(h)/6，一次和三次 Gaussian chaos 正交，因此得到整个 Gram 的下界、完整有界逆及闭的特征像。四／六累积量保留在 Gram 中；具体核输入与同一 law 的 trace 矩识别在正文中明确列出。
+
+KQ 在平面 (P)、1<p<3/2 下证明 K_B=U₄ 的双向完整作用接到确定性原格点核均值。WQ 处理 W_B 和九项 G U₄，得到连续作用 B_α^{⊗3} 与 (3α²/2)Sym(B_α⊗U₂,₂)。共享 mask 的误差乘积经高矩 Hölder 控制，pair／triple 重复标签按实际不同观察点计数。WQ 另证明自然离散三次 trial 的极限恰为完整 covariance 正规序三次记录，全部固定混合矩可传递。
+
+TS 证明完整正规序矩阵的 E||Γ_B||²≤C，仅使用六点 off-overlap 的 HS 二阶矩，并不假设其更高矩。对 Hilbert 范数有界的光滑稠密试探序列，
+
+\[
+\sup_j\limsup_{a\downarrow0}\sup_N E_B|J_B(v_{j,B})|^2<\infty .
+\]
+
+这里 sup_j 位于格距极限之外，允许试探的逐点上界随 j 增大。结合 NK 的逆矩阵概率紧性，TS 给出固定 M 后取外盒／格距、再 j→∞、最后 M→∞ 的最优值夹逼。完整残差与分数极限仍须独立证明；综合稿尚在单独审查中。
+
+四份非作者审查分别为 [CG review](work/review-continuous-noisy-cubic-gram.md)、[KQ review](work/review-linear-cubic-cross-quadrature.md)、[WQ review](work/review-wick-fourth-action.md)、[TS review](work/review-sparse-trial-score-stability.md)。TS 审查发现的唯一范围修复是显式加上 0<a≤1/2，修订前后对象和差异均已记录。原始实际非高斯共形联合命题没有因此解决。
+
 ## 最新随机求积结果：全部六阶 mask 标签已经计入
 
 [SR](work/sparse-row-norm.md)及[独审](work/review-sparse-row-norm.md)对额外平面 (P)、1<p<2 的实际独立 mask 证明
