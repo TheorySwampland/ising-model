@@ -1,0 +1,122 @@
+{
+  "unit": "Ising 3.3.1",
+  "research_date": "2026-10-07",
+  "baseline": "e51eef63b1cb869c7d8d9c64b97d4762eaa749e9",
+  "obligation": "O3: actual native deletion response; no original obligation completed",
+  "result": [
+    "Exterior correlation loss under arbitrary interior edge deletion is bounded by the original same-vertex boundary kernel sum G(x,u)G(u,z), uniformly in pre-existing finite deletions.",
+    "The whole-source version adds the original first-mark mass inside the enclosing region; all reference normalizers are retained.",
+    "For the prescribed critical smooth source, a cube of radius r costs at most C_f[(r+1)^3/N^3+(r+1)^2 chi_N/N^3], hence holes of radius o(sqrt(N)) have vanishing original-normalized variance response.",
+    "Ordinary-current IIC amplitudes have a boundary-area potential bound O((n+1)^2/D), improving the preceding volume-sized history estimate.",
+    "The complete tested first-exit record, including every tested integer count, has TV at most C(n+1)^2(rho+1)/(1+D) under a remote zero-edge conditioning with positive mass.",
+    "First-exit branch amplitudes have a retained outward-ray lower bound one half times t to a constant times (n+2)^2; this remains exponentially small."
+  ],
+  "primary": [
+    {
+      "authors": "Aizenman; Duminil-Copin",
+      "identifier": "arXiv:1912.07973v4",
+      "url": "https://arxiv.org/html/1912.07973v4",
+      "location": "Section 3; Appendix A.1 and A.2 (A.10); Proposition 5.1; Proposition 5.3; Theorem 5.6 (5.24)",
+      "used": "Finite current component factorization, one-visit switching, GKS/Lebowitz; native MMS, positive transverse quadratic transfer and sliding infrared inputs.",
+      "excluded": "No four-dimensional limit theorem, arbitrary current-support FKG, or Ursell bond monotonicity."
+    },
+    {
+      "authors": "Romain Panis",
+      "identifier": "arXiv:2406.15243v1",
+      "url": "https://arxiv.org/html/2406.15243v1",
+      "location": "Theorem 3.1 (3.1), single ordinary current, d>=3; definitions Section 2.1",
+      "used": "Local zero-count-cylinder limit defining the fixed-deletion amplitude. The finite-prefix probability limit uses a fixed finite family.",
+      "excluded": "Proposition 3.2 one-visit IIC statement and high-dimensional susceptibility theorem are not used."
+    },
+    {
+      "authors": "Duminil-Copin; Panis",
+      "identifier": "arXiv:2404.05700v2",
+      "url": "https://arxiv.org/html/2404.05700v2",
+      "location": "Theorem 1.3 (1.13) with L(beta_c)=infinity",
+      "used": "Only through the inspected fixed-shift proof: native axial lower bound c n^-2. Not a claimed critical exponent."
+    }
+  ],
+  "inspected_dependency": [
+    {
+      "unit": "3.3.2",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/finite-deletion-potential.md",
+      "blob": "b1637ba8ca7d3910f3b9879e1c89f98625366a9e",
+      "read_scope": "Complete manuscript; DP1-DP10, DP12-DP15. Existing potential argument, not credited as new."
+    },
+    {
+      "unit": "3.3.2",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/remote-deletion-prefix-variation.md",
+      "blob": "7f1639bf6042ef778dae2f49feba84d2c0587901",
+      "read_scope": "Full needed proof in Sections 1-5 and the retained-background limitation RV22; reconstructed in new Sections 4-5."
+    },
+    {
+      "unit": "3.3.2",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/first-exit-flux-history.md",
+      "blob": "a357ff0c805537def97466337fc055883bb03897",
+      "read_scope": "Sections 1-6 through PF19, Section 8 and initial retained recursion; only prefix factorization, flux and fixed-deletion definitions used."
+    },
+    {
+      "unit": "3.3.1",
+      "path": "work/fixed-endpoint-path-defect.md",
+      "blob": "967075e06ecf49a51016e1962b15a0bff7667437",
+      "read_scope": "Full local source file available; Section 4 re-read and pinned remotely. Only fixed-shift ratio proof, not four-defect conclusion used."
+    }
+  ],
+  "assumption": [
+    "Finite free zero-field pair ferromagnet, finite nonnegative couplings; K is internal to a finite vertex region U.",
+    "Exterior covariance queries and first-exit endpoints are outside U. Source weights are nonnegative, with an explicit interior-source term.",
+    "Native infinite statements first fix finite edge sets and source scale, then exhaust free volume; amplitudes next send the distant source to infinity.",
+    "Remote prefix conditioning is a zero-current-count cylinder, avoids all possible tested edges and has strictly positive IIC mass.",
+    "No additional nearby history denominator is canceled; untested/exterior count records are not compared by the common tested-count kernel."
+  ],
+  "verification": {
+    "kind": "Complete derivation and analytic self-review with separately implemented exact finite spin/current calculations. Not independent-agent or formal certification.",
+    "file": {
+      "work/screened-deletion-response.md": {
+        "bytes": 24129,
+        "sha256": "5e38bbe625d276853b8e4fbdc2d85eb5d850851ab9b9a1160a33c5364e571c05",
+        "git_blob": "40f45841803330e05faa715bf47a154973f7d300"
+      },
+      "work/review-screened-deletion-response.md": {
+        "bytes": 9314,
+        "sha256": "b33d05f2a5173e8d169b2e640414fc6ed6542274d32409f138a8a3da44de60c0",
+        "git_blob": "c59b678832957f412141f4d5b22855baafa31da1"
+      },
+      "checks/check_screened_deletion_response.py": {
+        "bytes": 20785,
+        "sha256": "cae9e286a16cf579df61c333ac7727e29e7575e9b30e53defe3754d9d3009836",
+        "git_blob": "caf44bda216c26005cf902c19fe9b8dc4229ec0e"
+      },
+      "output/screened-deletion-response-checks.json": {
+        "bytes": 5866,
+        "sha256": "fe01c595e94a3fa65c9e238ea5c951022d219ffd2e4020f5a0187a3e879d9200",
+        "git_blob": "8c8501c3767164bba037067076819ef397051798"
+      }
+    },
+    "coverage": {
+      "current_one_visits": 514,
+      "current_screen_records": 76,
+      "edge_response": 6593,
+      "pair_screens": 2816,
+      "source_budgets": 1016
+    },
+    "prefix_fixtures": 4,
+    "complete_prefix_records": 10,
+    "cubic_boundary_radii": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "negative_control": [
+      "Strict screen versus internal-deletion loss",
+      "Interior source cannot be discarded",
+      "Exit-outside-U assumption enforced",
+      "Zero conditioning mass not normalized"
+    ],
+    "numerics": "Rational arithmetic only. Hyperbolic classes sum all current multiplicities; log lower partial sums certify a stronger finite edge-kernel inequality. Native exponents and limits are analytic, not simulated."
+  },
+  "remaining_gap": "No source-scale positive physical contact, uniform comparable-scale deletion contraction, fixed pure-power normalization, full-field uniqueness, complete OS limit or conformal covariance.",
+  "maintenance": "Five new own-unit paths. Peers and inherited checkers unchanged. Ordinary Git failed local DNS; full-checkout consistency and generated views remain unrun. Separate previously blocked material is not retried."
+}

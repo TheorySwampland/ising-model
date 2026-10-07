@@ -1,0 +1,245 @@
+{
+  "baseline": "e51eef63b1cb869c7d8d9c64b97d4762eaa749e9",
+  "checker_sha256": "cae9e286a16cf579df61c333ac7727e29e7575e9b30e53defe3754d9d3009836",
+  "fixture": [
+    {
+      "current_one_visits": 125,
+      "current_screen_records": 18,
+      "edge_response": 200,
+      "edges": 4,
+      "name": "unequal-path",
+      "pair_screens": 96,
+      "source_budgets": 64,
+      "vertices": 5
+    },
+    {
+      "current_one_visits": 64,
+      "current_screen_records": 8,
+      "edge_response": 120,
+      "edges": 4,
+      "name": "unequal-square",
+      "pair_screens": 32,
+      "source_budgets": 64,
+      "vertices": 4
+    },
+    {
+      "current_one_visits": 216,
+      "current_screen_records": 32,
+      "edge_response": 1005,
+      "edges": 7,
+      "name": "unequal-ladder",
+      "pair_screens": 312,
+      "source_budgets": 104,
+      "vertices": 6
+    },
+    {
+      "current_one_visits": 64,
+      "current_screen_records": 8,
+      "edge_response": 306,
+      "edges": 6,
+      "name": "unequal-K4",
+      "pair_screens": 48,
+      "source_budgets": 96,
+      "vertices": 4
+    },
+    {
+      "edge_response": 4872,
+      "edges": 12,
+      "name": "unequal-cube",
+      "pair_screens": 2268,
+      "source_budgets": 648,
+      "vertices": 8
+    },
+    {
+      "current_one_visits": 45,
+      "current_screen_records": 10,
+      "edge_response": 90,
+      "edges": 3,
+      "name": "zero-edge-disconnected",
+      "pair_screens": 60,
+      "source_budgets": 40,
+      "vertices": 5
+    }
+  ],
+  "geometry": [
+    {
+      "cut_edges": 6,
+      "radius": 0,
+      "vertex_boundary": 1,
+      "vertices": 1
+    },
+    {
+      "cut_edges": 54,
+      "radius": 1,
+      "vertex_boundary": 26,
+      "vertices": 27
+    },
+    {
+      "cut_edges": 150,
+      "radius": 2,
+      "vertex_boundary": 98,
+      "vertices": 125
+    },
+    {
+      "cut_edges": 294,
+      "radius": 3,
+      "vertex_boundary": 218,
+      "vertices": 343
+    },
+    {
+      "cut_edges": 486,
+      "radius": 4,
+      "vertex_boundary": 386,
+      "vertices": 729
+    }
+  ],
+  "negative_control": {
+    "conditioning_zero_mass_excluded": true,
+    "inside_source_loss_with_empty_cut": "6/5",
+    "integer_counts": "all counts summed by hyperbolic parity classes, not truncated",
+    "screen_is_not_equality": true
+  },
+  "prefix": [
+    {
+      "deleted_cases": [
+        {
+          "deleted": 16,
+          "direct_bound": "223509982176/20895051983381",
+          "edge_kernel_checked": true,
+          "tv": "978649881300000/166622425347991553",
+          "vertex_screen_bound": "57098416477138866/143666418142616825"
+        },
+        {
+          "deleted": 0,
+          "direct_bound": "0",
+          "edge_kernel_checked": true,
+          "tv": "0",
+          "vertex_screen_bound": "57098416477138866/143666418142616825"
+        }
+      ],
+      "free_cut_flux": "835362/3659045",
+      "name": "separated-cyclic-prefix",
+      "prefix_mass": "157720104729/700132545305",
+      "prefix_states": 4
+    },
+    {
+      "deleted_cases": [
+        {
+          "deleted": 4,
+          "direct_bound": "2187/270101",
+          "edge_kernel_checked": true,
+          "tv": "28431/4030738",
+          "vertex_screen_bound": "48022596/373009481"
+        },
+        {
+          "deleted": 0,
+          "direct_bound": "0",
+          "edge_kernel_checked": true,
+          "tv": "0",
+          "vertex_screen_bound": "48022596/373009481"
+        }
+      ],
+      "free_cut_flux": "6/5",
+      "name": "unequal-ladder",
+      "prefix_mass": "538590/474241",
+      "prefix_states": 2
+    },
+    {
+      "deleted_cases": [
+        {
+          "deleted": 2048,
+          "direct_bound": "631434623579052526362285/9784305244759301282978512",
+          "edge_kernel_checked": true,
+          "tv": "15098347832136075/345978533626332014",
+          "vertex_screen_bound": "62230442312486091042080/103293289328006898113777"
+        },
+        {
+          "deleted": 0,
+          "direct_bound": "0",
+          "edge_kernel_checked": true,
+          "tv": "0",
+          "vertex_screen_bound": "62230442312486091042080/103293289328006898113777"
+        }
+      ],
+      "free_cut_flux": "3209/2665",
+      "name": "unequal-cube",
+      "prefix_mass": "18398693215/16674209264",
+      "prefix_states": 3
+    },
+    {
+      "deleted_cases": [
+        {
+          "deleted": 8,
+          "zero_conditioning_mass": true
+        },
+        {
+          "deleted": 0,
+          "direct_bound": "0",
+          "edge_kernel_checked": true,
+          "tv": "0",
+          "vertex_screen_bound": "2"
+        }
+      ],
+      "free_cut_flux": "3/13",
+      "name": "separated-path",
+      "prefix_mass": "3/13",
+      "prefix_states": 1
+    }
+  ],
+  "scope": "Finite exact spin, all-multiplicity parity and prefix checks. Native asymptotics are analytic, not simulated.",
+  "strict_screen_examples": [
+    {
+      "actual_loss": "860254395/16257929962",
+      "full_screen_loss": "135552/2371205",
+      "model": "unequal-ladder",
+      "new": 2,
+      "old": 0,
+      "query": [
+        0,
+        1
+      ],
+      "region": [
+        2,
+        3
+      ]
+    },
+    {
+      "actual_loss": "41800080/563997209",
+      "full_screen_loss": "4183200/11962693",
+      "model": "unequal-K4",
+      "new": 1,
+      "old": 0,
+      "query": [
+        2,
+        3
+      ],
+      "region": [
+        0,
+        1
+      ]
+    },
+    {
+      "actual_loss": "333562411131709500/22759926883758607771",
+      "full_screen_loss": "17395097234076/564900324964661",
+      "model": "unequal-cube",
+      "new": 2048,
+      "old": 0,
+      "query": [
+        0,
+        1
+      ],
+      "region": [
+        6,
+        7
+      ]
+    }
+  ],
+  "totals": {
+    "current_one_visits": 514,
+    "current_screen_records": 76,
+    "edge_response": 6593,
+    "pair_screens": 2816,
+    "source_budgets": 1016
+  },
+  "unit": "Ising 3.3.1"
+}
