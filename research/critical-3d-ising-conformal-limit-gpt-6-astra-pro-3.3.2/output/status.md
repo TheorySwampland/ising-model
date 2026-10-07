@@ -12,6 +12,80 @@ Updated: 2026-10-07. Initial source snapshot: `f0b3f4bdf6165b10c6b543626709258e0
 | Required OS properties of the final field | Open as a conjunction | The fixed-power final field is not constructed. Several inherited tangent-field packages retain their own hypotheses and review status. |
 | Smooth separated correlations and all allowed Möbius maps | Open | Covariance identification or scale invariance alone does not establish the higher conformal hierarchy. |
 
+## Twenty-second batch: full-source calibration and macroscopic fourth spread
+
+The actual starting publication is **76bb137fbaa4b37527ad948e6eb10d8d02e0b08a**, with all 496 own files verified. The [source record](../input/batch22-resumption.md), [source index](../input/batch22-source-index.json), [root reconstruction](../work/review-twenty-second-batch-root.md) and complete independent reviews bind the new scope. Every original obligation above remains open.
+
+### 1. Full Gaussian-profile calibration to the pure amplitude
+
+The [bulk theorem](../work/bulk-gaussian-reveal-calibration.md) uses the original \(w_N,V_N,X_N,B_N\), with \(\lambda_N=(G*w_N)(0)\asymp\chi_N\), \(r_N=V_N/(\lambda_NW_N)\asymp1\). It observes every site at Gaussian precision \(t_x=\alpha w_N(x)/\lambda_N\) or independent reveal probability \(t_x/(1+t_x)\). At fixed \(N,\alpha\) the actual reveal mask is finite almost surely, all count moments are controlled, and the complete infinite Gaussian linear span is explicitly constructed.
+
+The exact Gaussian resolvent and self-source cubic give
+\[
+c\alpha^3B_N^2\le\mathfrak G_N^G(\alpha)
+\le C\alpha^3B_N^2,\qquad0<\alpha\le1/3.
+\tag{B22.1}
+\]
+This is a strict finite-scale gain above the entire Gaussian linear class. The original same-source identity eliminates the independent mixed fourth-amplitude premise. The complete random-mask linear mismatch is still retained:
+\[
+0\le Q_N^R-Q_N^G\le C\alpha^2\varepsilon_N,\qquad
+\varepsilon_N=N/\lambda_N=o(N^{-1/3}).
+\]
+Writing \(a_N^{\rm obs}=\lambda_N/N^3\le C/N\) to distinguish it from the old fourth gradient response, the calibrated actual reveal trial score
+\(\mathcal S_N=6r_N^{-3}\alpha^{-3}\mathfrak G_N^R\) satisfies
+\[
+|\mathcal S_N(\alpha)-B_N^2|
+\le C\left(\alpha B_N^2+\frac{\varepsilon_N}{\alpha}
++\frac{B_Na_N^{\rm obs}}{\alpha^2}\right).
+\tag{B22.2}
+\]
+The actual reveal gain is measured above the complete mask-dependent linear optimum. No complete nonlinear posterior approximation is assumed.
+
+The schedule \(\alpha_N=N^{-1/6}\) gives, at every sufficiently large real width,
+\[
+|\mathcal S_N(\alpha_N)-B_N^2|\le CN^{-1/6},\qquad
+\int_{N_0}^\infty|\mathcal S_N(\alpha_N)-B_N^2|\frac{dN}{N}
+\le CN_0^{-1/6}.
+\tag{B22.3}
+\]
+The expected reveal count is between \(cN^{5/6}\) and \(CN^{3/2}\), and is \(o(N^{3/2})\) under the retained strict susceptibility refinement. The largest bounded-test jump is \(O(N^{-1/3})\).
+
+A uniformly positive tail value for this score is equivalent to a uniformly positive original \(B_N\), but no such value is proved. The error is absolute. Relative control would require in particular \(\varepsilon_N/(\alpha B_N^2)\to0\), unavailable from the current weak Binder lower bound. The earlier heat comparison supplies a conditional lower heat certificate from the positive part of this score minus its error; it supplies no new positive amplitude. The integrable observation error is not GS12.
+
+### 2. Positive logarithmic density of macroscopic relative spread
+
+Let \(\Pi_N\) be the actual ordered four-endpoint probability with weights
+\(\prod_iw_N(x_i)K_4(x_1,\ldots,x_4)/(V_N^2B_N)\), retaining every repeated label, and
+\[
+U_N=\frac1{4N^2}\sum_{i<j}|X_i-X_j|^2,\qquad q_N=E_{\Pi_N}U_N.
+\]
+This is a defect-weighted endpoint law, separate from the sourced-plus-vacuum component law. The [spread theorem](../work/normalized-fourth-macroscopic-spread.md) proves
+\[
+\underline d_{\log}\{N:q_N\ge a\}
+\ge\frac{59/12-a}{9-a},\qquad0<a<59/12.
+\tag{B22.4}
+\]
+In particular the set \(E_2\) has lower logarithmic density at least \(5/12\), and at each such scale
+\[
+\Pi_N(U_N\ge1)\ge1/128.
+\tag{B22.5}
+\]
+The old gradient-response mean interval \(1/6\) to \(49/144\) is credited, not improved. The new consequence uses the exact discrete Gaussian center to identify the actual relative mean and the reviewed exponential tail to keep that mean from escaping to rare far configurations.
+
+Along an unbounded sequence in \(E_2\), batch-21 tempered compactness gives a normalized fourth tangent \(\mathfrak T\) with
+\[
+\int_{\{\,\frac14\sum_{i<j}|u_i-u_j|^2\ge1\,\}}
+\prod_i e^{-|u_i|^2/2}\,\mathfrak T(du)\ge1/128.
+\tag{B22.6}
+\]
+The Gaussian-weighted measures converge weakly as probabilities before the closed-set inequality is used. Thus at least one tangent has mass off the full diagonal. This does not exclude partial diagonals or prove smoothness, uniqueness or conformal covariance.
+
+If \(B_N\to0\) on the full tail, this tangent is a noncontact first correction to a Gaussianizing field sequence. A particular Gaussianizing subsequence need not meet \(E_2\). The original fourth amplitude has been divided out; its uniform positivity remains unproved.
+
+### 3. Next substantive estimates
+
+The observation branch must control the complete mask-dependent residual without an error independent of \(B_N\), or obtain a positive original response by another route. A relative calibration alone would still not prove positivity. The current branch still needs native capacity, sufficient connected-support likelihood integrability or a uniformly positive original-variance surviving-pair jump. The new source-mass lower tail and stopping-time exponential moment do not provide these automatically. Fixed-power amplitude, full-field uniqueness and true signed Gaussian scale-drift control remain independent outstanding requirements.
+
 ## Twenty-first batch: common defect, all-scale observation and weighted mass
 
 This continuation starts from actual main **18cfbfb38e5737cf6ed73278376a59634ab1a7a2**, after the published own handoff **db4d44703309c9d88a38273b44e4dd55c9b21060**. The [resumption audit](../input/batch21-resumption.md) verified all 479 own baseline files and all eight unit directories. The 76 intervening commits changed 241 other paths. The [source index](../input/batch21-source-index.json), [root reconstruction](../work/review-twenty-first-batch-root.md) and separate complete proof reviews record the accepted mathematical scope. Every original obligation in the table above remains open.

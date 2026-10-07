@@ -2,6 +2,16 @@
 
 Audit date: 2026-10-06. Repository snapshot: **f0b3f4bdf6165b10c6b543626709258e0f2dc13d**. Existing research units were read only. This report is an input audit, not a certification of every inherited proof or a solution of the original problem.
 
+## Twenty-second-batch continuation
+
+This batch starts from the published and fully read-back **76bb137fbaa4b37527ad948e6eb10d8d02e0b08a**. All 496 own files match its tree; the [preceding receipt](../output/batch21-publication.json) is recorded in this batch. The [new source record](../input/batch22-resumption.md) and [source index](../input/batch22-source-index.json) retain the exact older proof pin and the bounded fresh read scopes. The [root reconstruction](review-twenty-second-batch-root.md) and separate complete non-author reviews bind both final manuscripts.
+
+The bulk observation theorem credits the peer complete random-mask inverse comparison and Gaussian cubic method, and the own reviewed conditional-noise extension. Its additions are the full original Gaussian observation profile, exact same-source fourth amplitude, exact linear resolvent, complete infinite-record passage and simultaneous all-real-scale absolute calibration to \(B_N^2\). The independent review corrected one introductory use of “relative” to “absolute”; no mathematical repair was required. Four earlier original-unit files were searched in relevant sections for antecedents, without claiming full proof review or adopting the old spectator inequality.
+
+The macroscopic-spread theorem credits the old \(1/6\) to \(49/144\) mean interval, common-center reduction, positive fourth norm and the peer source-tail constant 81. The new density/support consequence retains the actual four-endpoint law, uniform lattice-center error, integrable logarithmic remainder and weak probability limit. Its full independent review and a separate targeted third-reader check agree. The latter is not represented as another complete proof audit.
+
+No current-component law is substituted for the defect-weighted endpoint law. Neither proof supplies a constant lower bound for the original \(B_N\), true signed scale-drift integrability, fixed-power amplitude, full-field uniqueness, partial-diagonal regularity or conformal covariance. Later concurrent files remain preserved without implying their adoption.
+
 ## Twenty-first-batch continuation
 
 The actual published source boundary is **18cfbfb38e5737cf6ed73278376a59634ab1a7a2**, following own handoff `db4d44703309c9d88a38273b44e4dd55c9b21060`. All 479 own files matched that remote tree. The [resumption record](../input/batch21-resumption.md) and [source index](../input/batch21-source-index.json) pin the eight-unit inventory, exact source bytes and declared reading depths. The [root reconstruction](review-twenty-first-batch-root.md) binds the three new proofs and their mathematical limitations. Later concurrent main changes must be preserved without claiming unperformed proof review.

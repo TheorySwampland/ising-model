@@ -1,5 +1,13 @@
 # Reproducible finite mathematical checks
 
+## Twenty-second batch: analytical review and exact artifact identity
+
+The [two new proofs and root reconstruction](../work/review-twenty-second-batch-root.md) have complete independent non-author reviews. The bulk proof also constructs the actual full observation records and their moment limits; the spread proof checks the actual endpoint law and weak probability limit. No critical simulation, finite-current enumeration or new mathematical program is run. The exact conditional-noise polynomials recorded in batch 21 are reused unchanged and are not rerun.
+
+The [source index](../input/batch22-source-index.json) and [artifact report](batch22-artifact-report.json) record final file hashes, source identities, JSON and local-link checks, and the declared publication set. All 496 published baseline files are checked; exactly five overview paths receive additive new sections, and their entire historical bodies are reconstructed and byte matched. Every other baseline file remains unchanged. These are identity and scope checks, separate from proof review.
+
+Publication checks the complete candidate tree against fresh main, preserves every unrelated entry, uses a non-forced expected-head update, and reads back every changed file. The [already successful batch-21 receipt](../output/batch21-publication.json) is included here; the batch-22 receipt is created only after its actual publication. The original non-Gaussian conformal-limit target remains open.
+
 ## Twenty-first batch: exact conditional-noise coefficients
 
 Run from this unit:

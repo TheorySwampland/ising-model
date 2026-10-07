@@ -1,0 +1,13 @@
+# Bounded cross-check of MS mean arithmetic and probability passage
+
+2026-10-07, peer-unit auditor. Read-only target: own work/normalized-fourth-macroscopic-spread.md, SHA256 f047ea493edce954fb42ea079de8446dd004d58236955dd31993ae8931809f1c. The manuscript was read completely for orientation; this is only the requested independent cross-check of its source mean interval and weak-probability passage, not a duplicate full manuscript review.
+
+- Reopened gaussian-law-flow-gradient-energy.md §§5–6, especially (5.2), (6.2a) and (6.3). Reflection kills the gradient/source covariance exactly, so the old integrand -Cov(K,Y²)/B equals MS's d/B. The old averaged primitive is T - (log V)/6 - (log B)/12 plus a bounded endpoint error. V upper exponent 5 and B≤2 give 1/6; V lower exponent 13/3 and log B≥-3T/4+o(T) give 1-13/18+1/16=49/144. This is correctly attributed as an existing result.
+- Reopened uniform-real-tilt-cumulant-control.md UD1–UD7. The raw derivative and common-center normalization used in MS have the same source conventions. In the actual endpoint law, q=9-12d/B+eta with log-integrable eta therefore yields lower average 9-12(49/144)=59/12 and upper average 9-12(1/6)=7. The pointwise bound q≤9+|eta| uses the separately retained signed-gradient positivity, not entrywise -U4 alone.
+- Averaging q≤a+(9-a)1_{q≥a}+|eta| gives the asserted lower density. At a=2 it is (59/12-2)/7=5/12. No selected-subsequence conclusion has been promoted to a full-tail amplitude bound.
+- The source exponential bound is a raw-normalizer ratio; it has no hidden B inverse. Its truncation at 64 gives q≤1+64 P(U≥1)+1/2, hence the deliberately weakened 1/128 mass bound.
+- Reopened schwartz-defect-tangent.md SD19–SD23. Schwartz convergence of its positive tempered measures yields convergence against compactly supported continuous tests after smoothing, using uniform local mass. Multiplication by the fixed product Gaussian produces the actual endpoint probabilities. MS17 ensures tightness, while SD18 also preserves their unit mass. Thus this is weak convergence of probabilities, not just vague convergence to a subprobability.
+- For the closed set F={U≥1}, Portmanteau has the direction limsup mu_N(F)≤mu(F), exactly as used. Uniform tails permit a compact witness outside the full diagonal. A proper partial diagonal can still support that witness; MS states this limitation. The sequence chosen from the positive-density set need not intersect an arbitrarily prescribed Gaussianizing sequence.
+
+No mathematical correction was found in the requested range. The full independent review is owned by the assigned reviewer; this note does not certify every historical input or the entire theorem stack.
+
