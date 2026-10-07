@@ -14,7 +14,9 @@
 
 ### 补充背景
 
-2026-10-07 Owner 确认继续推进后，最新边界结果为[稀疏平面线性观测 SL1–SL25](work/sparse-plane-linear-observation.md)及[独立复核](work/review-sparse-plane-linear-observation.md)：真实有限揭示后验有显式线性近似；同一个两点 Riesz 分支的线性记录趋于平面场加独立 Gaussian 噪声，其实际连续后验的非线性改进有 O(α²) 上界。没有假设完整微观后验或似然已收敛，也没有证明非线性改进为零。当前先读 [README](README.md) 与[最新状态](output/status.md)，再与实际远端 main 比较。
+2026-10-07 Owner 确认继续推进后，最新边界结果为[宏观三次预测 CP1–CP28](work/cubic-boundary-extension.md)及[全文非作者复核](work/review-cubic-boundary-extension.md)：在明确 (P)、同序列 (R)、1<p=2Δ<2 下，选定一个实际场律，其非高斯性当且仅当某个固定宏观奇三次多项式严格改进完整微观线性平面预测。判据有准确的四／六矩与线性截断成本；必要方向使用真实解析四点核和分数 Poisson 延拓，不假设极限 Markov 性。尚未证明实际非零信号或隐藏边界能量消失。当前先读 [README](README.md) 与[最新状态](output/status.md)，再与实际远端 main 比较。
+
+前批[稀疏平面线性观测 SL1–SL25](work/sparse-plane-linear-observation.md)及[独立复核](work/review-sparse-plane-linear-observation.md)已在 `4ed9ab75e9af1c18a3b1684746be01d52e81bcf6` 发布：真实有限揭示后验有显式线性近似；同一个两点 Riesz 分支的线性记录趋于平面场加独立 Gaussian 噪声，实际连续后验的非线性改进有 O(α²) 上界。没有假设完整微观后验或似然已收敛，也没有证明非线性改进为零。
 
 已发布的 [Gaussian 原源热核—尺度桥](work/gaussian-heat-scale-bridge.md)及[非作者审查](work/review-gaussian-heat-scale-bridge.md)位于 `ee66c395f0f2814f653a010b1c26c87420a006c7`：原观察窗的精确热核量与 Binder 缺陷双向可比，并与原有有符号尺度积分只差有界端点项。四个正下界条件等价；没有证明其中任一个实际临界条件。
 

@@ -4,7 +4,31 @@
 
 最后记录阶段另核查了 [52d694c8 的新 Gaussian 热核、边界与实际键源批次](input/concurrent-refresh-52d694c8.md)。一次幂热核证书和更强源谱界可继续使用；正缺口、SG4b、足够谱尾与非零响应仍未证明。完整读取范围和固定 blob 均已记录。
 
-## 最新边界结果：稀疏平面记录与线性预测误差
+## 最新判据：非高斯性与严格三次预测改进等价
+
+[CP1–CP28 完整证明](work/cubic-boundary-extension.md)和[全文非作者复核](work/review-cubic-boundary-extension.md)在已有 (P)、同序列 (R)、1<p=2Δ<2 的条件分支中，选定同一个实际体场律 μ 及其平面迹，证明
+
+\[
+\mu\text{ 非高斯}
+\quad\Longleftrightarrow\quad
+\text{某个固定宏观奇三次预测器严格改进完整微观线性预测。}
+\]
+
+这里完整微观线性基线是 LP 已处理的全部平面自旋最优投影，允许任意符号、随盒与格距变化的系数。新预测器在所选律确定之后固定；不随网格增加次数或改变系数。若 X=Φ(f)、Y=τ(h)、v=EY²，L_R 是完整连续 Riesz 回归的固定光滑截断，则令 C_h=Y³−3vY、S_h=EC_h²，有
+
+\[
+\lim_{a\downarrow0}\lim_{N\to\infty}
+E_N|M_{a,N}-(L_{R,a}+\lambda C_{h,a})|^2
+=d_f+\epsilon_R^2-2\lambda b_R+\lambda^2S_h,
+\]
+
+其中 b_R 是两项实际四阶截断矩之差，ε_R²≤C_fR^{p−4} 是明确线性截断成本。对非零非负 h，v³/4≤S_h≤18v³。故一个有限、可核查的严格改进证书为 b_R²/S_h>ε_R²；没有省去截断代价，也没有把 Gaussian Wick 正规序当作真实线性正交化。
+
+必要方向利用真实 current 的三配对界：固定三个不同平面源后，四点截断核在剩余平面坐标上有界并趋零。若所有三次信号都消失，完整 Riesz 回归迫使该核满足分数 Poisson 延拓；离对角解析性迫使它在三个源点外分数调和。有界性排除所有点源，随后唯一性使整个四点核为零，已审 Lee–Yang 机制再推出 Gaussian law。所有迹、矩与核属于原先选定的同一个实际 law。
+
+这项等价给出有限四／六矩检测接口，尚未给出实际临界的正信号。正的两点预测缺陷 d_f 分解为宏观非线性能量与非负的隐藏边界能量；CP 只说明非高斯时前者对某个体包严格为正，没有证明后者为零。SG4b、固定幂全网格律及完整 SCT 继续未解决。
+
+## 揭示接口：稀疏平面记录与线性预测误差
 
 [SL1–SL25 完整推导](work/sparse-plane-linear-observation.md)和[全文独立复核](work/review-sparse-plane-linear-observation.md)接续 unit 2 在固定 8f1c8991 的真实揭示预测下界。对非负线性体源 U，独立非均匀掩码 B 的完整后验 M=E[U|B,σ_B] 有显式线性统计 T=Σ_{z∈B}E[Uσ_z]σ_z。若
 
