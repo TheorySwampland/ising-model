@@ -773,3 +773,211 @@ For any actual positive-half observable \(F_N\) with uniformly bounded reflectio
 Thus it tends to zero under the intrinsic condition, and is \(O(N^{1-2\Delta})\) on the law subsequence above. Reflection-norm triangle inequalities also show that the two source norms differ by at most \(C_fr_N\). The ordinary response difference against any uniformly \(L^2\)-bounded observable tends to zero by the first bound in (63).
 
 This comparison retains the original unnormalized source coefficients, the midpoint baseline centering, and the fixed reflection gap. It concerns only the midpoint and symmetric definitions in (5). The outgoing convention has a first-order coefficient remainder and is not covered by this vanishing assertion. No nonzero separated response, uniform compact stress norm, identification of an arbitrary global Ward score, or N/F lower certificate follows from source equivalence alone.
+
+## Uniform fiber moment and finite-width reflection bound
+
+Date: 2026-10-08. The positive-transfer second moment in (51) is uniformly bounded over every tangential momentum, using the subsequently adopted pointwise covariance and center-difference estimates. A smooth finite tangential window also gives an explicit error in the transverse limit (60). In particular, that reflection estimate now holds in a simultaneous limit when the tangential width grows faster than the normal scale. The bound for a fixed compact three-dimensional profile remains \(O(N)\).
+
+### Additional covariance input
+
+Keep exactly the symmetric field \(Q\) in (1), in the same infinite-volume free critical state, and write \(\mathsf C(x)=E[Q(0)Q(x)^{\mathsf T}]\). The additional input is equation (4) of the [anisotropic fusion adoption review](anisotropic-fusion-adoption-review.md): for each fixed lattice direction \(v\) and nonnegative integer \(m\),
+\[
+ \|\nabla_v^m\mathsf C(x)\|
+ \le C_{m,v}(1+|x|)^{-5-m},
+ \qquad
+ \nabla_v\mathsf C(x)=\mathsf C(x+v)-\mathsf C(x).
+ \tag{74}
+\]
+Its proof is the peer Dirichlet transfer theorem (DF4), with the actual hypothesis (HQ) supplied by (42). The adoption review pins the fully reconstructed transfer proof and its review; its own blob is a0bc42f1bbc8a8862aa6892c0e8a21fd1af27506, and the audited transfer-proof blob is a51e8ffcc5823000693a74635c7f653fd8845463. This supplement uses the zero-order case and the case of two differences in one tangential coordinate. The general fixed-order version is recorded below for completeness. These are differences of the bond center, not of the internal spin separation. No bound uniform in the differentiation order is required.
+
+Fix an axis \(j\), identify its perpendicular integer plane \(H_j\) with \(\mathbb Z^2\), and take \(p\in[-\pi,\pi]^2\). Define
+\[
+ \begin{aligned}
+ \mathsf K_n^{(j)}(p)
+ &=\sum_{z\in H_j}e^{-ip\cdot z}\mathsf C(ne_j+z),\\
+ \mathsf F(te_j+p)
+ &=\sum_{n\in\mathbb Z}e^{-int}\mathsf K_n^{(j)}(p),\\
+ \mathsf K_n^{(j)}(0)&=C_n^{(j)}.
+ \end{aligned}
+ \tag{75}
+\]
+All sums in the first two lines converge absolutely by (74). In particular, the first line is continuous in \(p\), and the full covariance multiplier has a continuous Fourier representative. It agrees almost everywhere with the multiplier already constructed, and agrees with its canonical axial restriction (47): the uniform tangential passage preceding (48) identifies the same continuous boundary value. The final equality in (75) therefore follows by taking the normal Fourier coefficient. Absolute transverse summation is a consequence of the new input here; it was not an assumption in (47).
+
+Every coordinate reflection acts on \(Q\) as an even scalar without a component shift. Consequently \(\mathsf C(ne_j+z)\) is even in each tangential coordinate. The matrices in (75) are real symmetric and annihilate \(\mathbf1\).
+
+### Tangential difference and weighted sum
+
+In this subsection \(n\ge2\), and constants may depend on the fixed order but not on \(n,p\). Summing (74) over the two-dimensional plane gives
+\[
+ \begin{aligned}
+ \sum_{z\in H_j}\|\mathsf C(ne_j+z)\|&\le Cn^{-3},\\
+ \sum_{z\in H_j}|z|^2\|\mathsf C(ne_j+z)\|&\le Cn^{-1},\\
+ \sum_{z\in H_j}\|\nabla_v^m\mathsf C(ne_j+z)\|
+ &\le C_m n^{-3-m}
+ \quad(v\hbox{ a tangential coordinate direction}).
+ \end{aligned}
+ \tag{76}
+\]
+These bounds follow by two-dimensional shell summation, or comparison with the corresponding radial integrals. For example, the second sum is bounded by a constant times \(\int_0^\infty r^3(n^2+r^2)^{-5/2}\,dr=C/n\). The finitely many central terms obey the same bound. The first tangential moment is absolutely summable and vanishes by evenness.
+
+Put \(q=|p|\), with the Euclidean norm of the displayed torus representative. Subtract the vanishing first moment from the Fourier difference and use \(|e^{-iu}-1+iu|\le u^2/2\). For the second estimate below, choose a tangential coordinate with \(|p_\ell|\ge q/\sqrt2\) and sum by parts \(m\) times. Its Fourier factor satisfies \(|e^{ip_\ell}-1|\ge2|p_\ell|/\pi\). Combining this with the zero-order bound in (76) proves
+\[
+ \begin{aligned}
+ \|\mathsf K_n^{(j)}(p)-\mathsf K_n^{(j)}(0)\|
+ &\le Cq^2 n^{-1},\\
+ \|\mathsf K_n^{(j)}(p)\|
+ &\le C_m n^{-3}(1+nq)^{-m}.
+ \end{aligned}
+ \tag{77}
+\]
+The second line at \(q=0\) is just the zero-order estimate. At \(q>0\), summation by parts first gives \(C_mq^{-m}n^{-3-m}\); taking the smaller of this and \(Cn^{-3}\) gives the displayed form. Absolute convergence in (76) justifies the summation by parts. Only \(m=2\) will be needed for the weighted tail.
+
+The resulting full-fiber improvement of (51) is
+\[
+ \boxed{
+ \sup_{j=0,1,2}\ \sup_{p\in[-\pi,\pi]^2}
+ \sum_{n\ge2}n^2\|\mathsf K_n^{(j)}(p)\|<\infty.
+ }
+ \tag{78}
+\]
+To prove it, set \(\mathcal B_j=\sum_{n\ge2}n^2\|C_n^{(j)}\|<\infty\), using (51). At \(p=0\), (78) is precisely this estimate. For \(0<q\le1\), split the sum at the real threshold \(q^{-1}\), without requiring it to be an integer:
+\[
+ \begin{aligned}
+ \sum_{2\le n\le q^{-1}}n^2\|\mathsf K_n^{(j)}(p)\|
+ &\le \mathcal B_j+Cq^2\sum_{2\le n\le q^{-1}}n
+ \le \mathcal B_j+C,\\
+ \sum_{\substack{n\ge2\\n>q^{-1}}}n^2
+       \|\mathsf K_n^{(j)}(p)\|
+ &\le Cq^{-2}\sum_{\substack{n\ge2\\n>q^{-1}}}n^{-3}
+ \le C.
+ \end{aligned}
+ \tag{79}
+\]
+The first sum may be empty. For \(1\le q\le\sqrt2\pi\), the same \(m=2\) bound applies directly to every \(n\ge2\), and \(q^{-2}\sum n^{-3}\le C\). These three regimes prove (78). There are only three normal axes, so their finite constants can be maximized.
+
+### Positive matrix measure and normal derivative
+
+The matrix Hausdorff inequalities underlying (14) and (48) hold almost everywhere in \(p\). Each of their finite linear combinations is continuous by (75), so positivity extends to every \(p\). The Hausdorff theorem and polarization therefore give a finite positive matrix measure \(\mathcal M_{j,p}\), annihilating \(\mathbf1\), such that
+\[
+ \mathsf K_n^{(j)}(p)
+ =\int_{[0,1]}\lambda^{n-2}\,d\mathcal M_{j,p}(\lambda)
+ \succeq0,\qquad n\ge2.
+ \tag{80}
+\]
+There is no atom at \(1\), since (76) implies \(\mathsf K_n^{(j)}(p)\to0\). As in (51), positive partial sums and monotone convergence give
+\[
+ \begin{aligned}
+ \mathsf D_j(p)
+ &:=\sum_{n\ge2}n^2\mathsf K_n^{(j)}(p)\\
+ &=\int_{[0,1)}
+ \frac{4-3\lambda+\lambda^2}{(1-\lambda)^3}
+ \,d\mathcal M_{j,p}(\lambda),\\
+ \sum_{n\ge2}n^2\|\mathsf K_n^{(j)}(p)\|
+ &\le\operatorname{tr}\mathsf D_j(p)
+ \le2\|\mathsf D_j(p)\|.
+ \end{aligned}
+ \tag{81}
+\]
+The last line uses positivity term by term and the fact that \(\mathsf D_j(p)\) acts on the two-dimensional trace-free component space. Conversely, \(\|\mathsf D_j(p)\|\le\sum n^2\|\mathsf K_n^{(j)}(p)\|\). Thus no dimension-dependent tangential cutoff enters the matrix-norm argument. Since \(2\le4-3\lambda+\lambda^2\le4\) on \([0,1]\), (78) and (81) imply
+\[
+ \sup_{j,p}\int_{[0,1)}(1-\lambda)^{-3}
+       \,d\operatorname{tr}\mathcal M_{j,p}(\lambda)<\infty.
+ \tag{82}
+\]
+The high-part Poisson moment from (52) is uniformly bounded as well: on \([1/2,1)\), its kernel is at most \(3(1-\lambda)^{-3}\). This is uniform boundedness of the weighted measures, not uniform integrability near \(\lambda=1\).
+
+For each fixed \(p\), the normal cosine series in (75) is twice continuously differentiable. Equation (78), together with the uniformly bounded lag-one coefficient, gives
+\[
+ \begin{aligned}
+ \partial_t^2\mathsf F(te_j+p)
+ &=-2\mathsf K_1^{(j)}(p)\cos t
+   -2\sum_{n\ge2}n^2\mathsf K_n^{(j)}(p)\cos(nt),\\
+ \sup_{j,p,t}\|\partial_t^2\mathsf F(te_j+p)\|&<\infty.
+ \end{aligned}
+ \tag{83}
+\]
+The differentiation is uniform in \(t\) for each fixed \(p\). The bound is uniform in \(p\), but the proof does not give uniform convergence of the differentiated tails as \(p\to0\), or joint continuity of these second derivatives at zero momentum.
+
+### Smooth finite tangential window
+
+Fix a real bounded vector profile \(h\), supported in \([\delta,M]\) for \(0<\delta<M<\infty\), and a real \(g\in C_c^1(\mathbb R^2)\). Let \(N,L\ge1\) be real scales. On the same lattice and with the same site reflection \(\theta_j\), define
+\[
+ \begin{aligned}
+ b_L(z)&=L^{-1}g(z/L),\qquad h_n=h(n/N),\\
+ A_{N,L}
+ &=\sum_{z\in H_j}\sum_{n\in\mathbb Z}
+ b_L(z)h_n^{\mathsf T}Q(z+ne_j),\\
+ m_{N,L}^2&=\|A_{N,L}\|_{\theta_j}^2.
+ \end{aligned}
+ \tag{84}
+\]
+The factor \(L^{-1}\) is the square-root area normalization in two tangential dimensions. Every sum is finite. All contributing centers have normal coordinate at least \(\delta N\), while every bond endpoint is at normal distance at most one from its center. Thus the full source is strictly in the positive half-space once \(\delta N>1\), for every \(L\). Its expectation is zero because \(EQ=0\). No regularity of \(h\) beyond boundedness and this support condition is needed.
+
+Set \(\widehat b_L(p)=\sum_z b_L(z)e^{-ip\cdot z}\). Fourier inversion of the finite tangential sums gives
+\[
+ \begin{aligned}
+ J_N(p)&=\sum_{n,m}h_n^{\mathsf T}
+      \mathsf K_{n+m}^{(j)}(p)h_m,\\
+ m_{N,L}^2
+ &=\int_{[-\pi,\pi]^2}
+       |\widehat b_L(p)|^2J_N(p)\,\frac{dp}{(2\pi)^2},\\
+ J_N(0)&=J_N\quad\hbox{from (59)}.
+ \end{aligned}
+ \tag{85}
+\]
+Reflection sends \(Q(z+ne_j)\) to \(Q(z-ne_j)\) without a component shift, so the normal separation is exactly \(n+m\). All these separations are at least \(2\delta N\). In particular, (80) also makes \(J_N(p)\ge0\) for large \(N\): its quadratic form is the integral of the square of the finite vector polynomial \(\sum_n\lambda^{n-1}h_n\) against \(\mathcal M_{j,p}\). Positivity of \(m_{N,L}^2\) already follows from the actual reflection form.
+
+There are \(O_h(N^2)\) contributing pairs \((n,m)\), each with \(n+m\ge2\delta N\). The first line of (77) therefore gives
+\[
+ |J_N(p)-J_N(0)|
+ \le Cq^2\sum_{n,m}
+       \frac{|h_n|\,|h_m|}{n+m}
+ \le C_hNq^2.
+ \tag{86}
+\]
+On the tangential torus, \(q^2\le C\sum_{\ell=1}^2|e^{ip_\ell}-1|^2\). Discrete Parseval and the mean-value bound for the fixed \(C_c^1\) function \(g\) imply, uniformly for \(L\ge1\),
+\[
+ \begin{aligned}
+ \|b_L\|_{\ell^2}^2&\le C_g,\\
+ \int q^2|\widehat b_L(p)|^2\,\frac{dp}{(2\pi)^2}
+ &\le C\sum_{z,\ell}|b_L(z+e_\ell)-b_L(z)|^2
+ \le C_gL^{-2}.
+ \end{aligned}
+ \tag{87}
+\]
+Indeed each coefficient difference is \(O_g(L^{-2})\), and only \(O_g(L^2)\) sites can contribute. Combining (85)–(87) proves the quantitative finite-width comparison
+\[
+ \boxed{
+ \left|m_{N,L}^2-\|b_L\|_{\ell^2}^2J_N(0)\right|
+ \le C_{h,g}\frac{N}{L^2}.
+ }
+ \tag{88}
+\]
+The constants are independent of both real scales, once \(N\) is large enough for the fixed normal support gap.
+
+For completeness, the weighted axial tail from (51) makes the first term explicit. For each prescribed integer \(r=n+m\), at most \(C_hN\) pairs contribute. Hence (60) gives
+\[
+ \begin{aligned}
+ 0\le J_N(0)
+ &\le\frac{C_h}{N}
+   \sum_{\substack{r\ge2\\r\ge2\delta N}}
+        r^2\|C_r^{(j)}\|
+ =:\frac{\varepsilon_h(N)}{N},
+ \qquad \varepsilon_h(N)\longrightarrow0,\\
+ 0\le m_{N,L}^2
+ &\le\frac{C_g\varepsilon_h(N)}{N}
+       +C_{h,g}\frac{N}{L^2},\\
+ \boxed{\quad
+ N m_{N,L_N}^2\longrightarrow0
+ \quad\hbox{for every }L_N/N\longrightarrow\infty.
+ \quad}
+ \end{aligned}
+ \tag{89}
+\]
+The lower cutoff is the displayed condition on integer \(r\), equivalently a ceiling. This proves a simultaneous limit of finite positive-half observables, with no mesh-dependent infinite-plane conditioning.
+
+### Scope of the improvement
+
+Equation (60) used a hard transverse square and first sent its width to infinity at fixed \(N\). Equations (88)–(89) instead use a smooth finite window, give its error uniformly in both scales, and allow any simultaneous growth with \(L_N/N\to\infty\). They do not assert the same error for a hard indicator window.
+
+Uniform boundedness in (78) and (82) leaves the scale window \(n|p|\asymp1\) uncontrolled by a vanishing bound. Thus it does not justify exchanging the weighted moment with \(p\to0\), removing the possible angular degree-two remainder, or asserting a joint quadratic Taylor expansion. For \(L\asymp N\), (89) still gives only \(m_{N,L}^2=O(N^{-1})\) at the square-root area normalization. Multiplying the source back by \(L\) gives \(O(N)\) for the unnormalized product profile, exactly the existing compact-source order. No nonzero separated response or uniform compact stress norm follows from this supplement.

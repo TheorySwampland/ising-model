@@ -278,3 +278,87 @@ Taking the square root of the reflected bound gives \(\|R_N\|_\theta\le C_fr_N\)
 The supplement does not establish a vanishing outgoing-source remainder, a uniform norm for either stress source, a nonzero separated response, or identification with a global Ward score. Its result is the stated conditional equivalence of the exact midpoint and symmetric conventions.
 
 Supplement review complete for equations (61)–(73). An additional independent audit of the susceptibility comparison, bubble estimate, primary MMS input, and tightness consequence also passed. The full main proof through (73) is reviewed.
+
+## Dated supplement: uniform fiber moment and finite window
+
+Date: 2026-10-08. Equations (74)–(89) of the saved main supplement pass independent reconstruction. This review read that supplement in full, checked its field and transfer definitions in (1), (10)–(20), its exact covariance input (42), and the axial argument (47)–(60). The additional pointwise input is the adopted theorem (4) in the [anisotropic fusion adoption review](anisotropic-fusion-adoption-review.md), whose blob is `a0bc42f1bbc8a8862aa6892c0e8a21fd1af27506`. The reviewed main blob is `7ad6c5be7ad6abd0fca5d79ffc0e8c81d71b3d0a`.
+
+The new conclusions are a uniformly bounded positive second moment over all tangential fibers, and an explicit finite-window error for actual positive-half observables. The earlier fixed compact-source bound remains unchanged.
+
+### Input and Fourier representative
+
+The adopted estimate concerns exactly the same symmetric trace-free field, centering, and critical free state. Taking zero differences in its first argument and a fixed number of center differences in its second gives (74), with equivalent Euclidean and maximum norms absorbed into the constants. These are lattice translations of the whole local field. The proof does not replace them by differences of the spin separation inside a bond.
+
+The dependency is not circular: the already proved estimate (42) supplies the peer hypothesis (HQ); that transfer theorem yields the subsequently adopted pointwise estimate; the new supplement combines this estimate with the earlier axial moment (51). Neither the new fiber moment nor the finite-window conclusion is used to establish (42) or the adopted transfer theorem.
+
+The zero-order bound is summable in all three displacement coordinates. Hence the full Fourier series defines a continuous representative of the original covariance multiplier, and each transverse series in (75) converges absolutely. The uniform tangential passage before (48) identifies its value on the axis with the earlier canonical restriction. Thus the identity \(\mathsf K_n^{(j)}(0)=C_n^{(j)}\) is justified, rather than a choice of values for an almost-everywhere multiplier.
+
+Axial coordinate reflections preserve each component of the symmetric field without shifting its center. This gives the required evenness in each tangential coordinate. Together with covariance symmetry and translation invariance, it makes the fiber matrices real symmetric. Their null vector \(\mathbf1\) follows from the exact trace-free identity for \(Q\).
+
+### Tangential estimate and the weighted split
+
+For fixed normal separation \(n\ge2\), two-dimensional shell summation of \((n^2+|z|^2)^{-5/2}\) gives the mass bound \(Cn^{-3}\). Inserting \(|z|^2\) gives \(Cn^{-1}\), since
+\[
+ \int_0^\infty r^3(n^2+r^2)^{-5/2}\,dr
+ =\frac{C}{n}.
+\]
+The same summation after \(m\) fixed tangential differences gives \(C_mn^{-3-m}\). The first moment is absolutely convergent and vanishes by evenness.
+
+Subtracting this zero first moment and using the quadratic exponential remainder proves the first line of (77) for every displayed torus representative \(p\). For the second line, one coordinate satisfies \(|p_\ell|\ge|p|/\sqrt2\). Summation by parts in that coordinate, justified by absolute convergence of the translated series, supplies the factor \(|e^{ip_\ell}-1|^m\). On \([-\pi,\pi]\), its modulus is bounded below by \(2|p_\ell|/\pi\). Taking the smaller of the resulting bound and the zero-order bound gives \(C_mn^{-3}(1+n|p|)^{-m}\), including \(p=0\).
+
+Write \(q=|p|\). Below the real threshold \(q^{-1}\), the difference from the axial fiber contributes at most
+\[
+ Cq^2\sum_{2\le n\le q^{-1}}n\le C.
+\]
+Above that threshold, the second-difference bound contributes at most
+\[
+ Cq^{-2}\sum_{n>q^{-1}}n^{-3}\le C
+ \qquad(0<q\le1).
+\]
+The existing axial moment controls the remaining lower part. The same second-difference bound applies directly when \(q\ge1\); at \(q=0\), (51) is the desired estimate. Empty lower sums and nonintegral cutoffs cause no exception. This proves (78) with constants uniform in both the tangential momentum and the three normal axes.
+
+### Positive measure and differentiation
+
+Every finite Hausdorff combination is continuous in \(p\). Its almost-everywhere positivity therefore extends to every momentum. Applying the scalar Hausdorff theorem to quadratic forms and using uniqueness for polarization constructs the positive matrix measure in (80). Its total mass is \(\mathsf K_2^{(j)}(p)\), and it annihilates \(\mathbf1\). The bound \(\|\mathsf K_n^{(j)}(p)\|\le Cn^{-3}\) excludes an atom at \(1\).
+
+The kernel identity in (81) is exact:
+\[
+ \sum_{n\ge2}n^2\lambda^{n-2}
+ =\frac{4-3\lambda+\lambda^2}{(1-\lambda)^3}.
+\]
+In particular, its value at \(\lambda=0\) is \(4\), so no lag-two contribution is lost. Positive partial sums and monotone convergence justify integration up to the singular endpoint. For a positive matrix, its operator norm is at most its trace; conversely, the trace here is at most twice the norm because the matrix acts on the two-dimensional trace-free space. These facts verify both directions of the comparison used in (81).
+
+The numerator of the kernel lies between \(2\) and \(4\) on \([0,1]\), proving (82). On the high half of that interval, the additional Poisson factor \((1+\lambda)/\lambda\) is at most \(3\), so the stated high-part bound follows as well. This establishes uniform boundedness of the inverse-third moments. It supplies no uniform integrability near \(\lambda=1\).
+
+For each fixed \(p\), the weighted absolute series allows two normal derivatives, uniformly in the normal coordinate. The lag-one term is retained with the factor \(-2\cos t\), and is uniformly bounded by the zero-order covariance sum. This gives the formula and uniform bound in (83). The proof does not assert uniform convergence of the differentiated tails over \(p\), so it does not imply joint continuity of the second derivatives at zero momentum.
+
+### Actual finite observable and window error
+
+The sampled coefficients in (84) have finite support for every pair of real scales \(N,L\ge1\). Once \(\delta N>1\), every spin endpoint in every contributing symmetric bond lies strictly in the original positive half-space. Reflection consequently acts on a legitimate finite observable, with zero expectation, and introduces neither an auxiliary state nor an infinite-plane conditioning operation.
+
+Reflecting the center at normal coordinate \(n\) sends it to \(-n\), so the reflected covariance has normal separation exactly \(n+m\). Fourier inversion in the two tangential coordinates therefore gives (85) with the factor \(dp/(2\pi)^2\). For large \(N\), all these lags are at least two. The measure in (80) represents \(J_N(p)\) as the integral of the quadratic form of
+\[
+ \sum_n\lambda^{n-1}h(n/N),
+\]
+which has precisely the power needed for \(\lambda^{n+m-2}\). Thus \(J_N(p)\ge0\); independently, the finite observable has a nonnegative reflection norm.
+
+There are \(O_h(N^2)\) contributing ordered pairs, with each denominator \(n+m\ge2\delta N\). The first line of (77) gives \(|J_N(p)-J_N(0)|\le C_hN|p|^2\), as in (86). Boundedness and the fixed support gap of \(h\) suffice; no derivative of \(h\) is used.
+
+For the tangential sample \(b_L(z)=L^{-1}g(z/L)\), each nearest-neighbor coefficient difference is \(O_g(L^{-2})\). Only \(O_g(L^2)\) sites contribute because \(g\) has fixed compact support. Discrete Parseval and the torus comparison between \(|p|^2\) and the sum of squared difference symbols prove (87), uniformly for real \(L\ge1\). Integrating (86) against \(|\widehat b_L|^2\) gives exactly the error \(C_{h,g}N/L^2\) in (88). The factor \(\|b_L\|_{\ell^2}^2\) multiplying the axial value is retained; no Riemann-sum limit for that factor is needed.
+
+For each prescribed integer \(r=n+m\), at most \(C_hN\) ordered pairs occur. The axial weighted tail therefore gives
+\[
+ 0\le J_N(0)
+ \le\frac{C_h}{N}
+ \sum_{r\ge\lceil2\delta N\rceil}r^2\|C_r^{(j)}\|
+ =o(N^{-1}).
+\]
+For sufficiently large \(N\), the displayed lower cutoff is already at least two. The bounded coefficient mass from (87) and the error in (88) now imply \(Nm_{N,L_N}^2\to0\) whenever \(L_N/N\to\infty\). Both scales may be real and may tend to infinity simultaneously.
+
+### Scope
+
+The simultaneous statement is for the smooth tangential window in (84). The proof gives no corresponding \(N/L^2\) error for a hard square indicator. At \(L\asymp N\), it yields only \(m_{N,L}^2=O(N^{-1})\) with the square-root area normalization; restoring the original tangential amplitude multiplies the squared norm by \(L^2\) and recovers the existing \(O(N)\) compact-source order.
+
+The momentum split leaves a bounded contribution at \(n|p|\asymp1\), rather than a contribution proved to vanish. Consequently the new uniform moment does not remove the possible angular degree-two remainder, justify exchanging the weighted moment with \(p\to0\), or establish a joint quadratic Taylor expansion. No separated response lower bound, uniform compact stress norm, or N/F certificate follows from this supplement.
+
+Supplement review complete for equations (74)–(89), with the earlier review preserved verbatim. The full main proof through (89) is reviewed.
