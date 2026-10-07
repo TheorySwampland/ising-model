@@ -165,6 +165,18 @@ The [stronger localized seed](../work/shifted-current-seed.md) now proves a mode
 
 The source comparison \(Q(a,b,c,d)\ge G(a,z)Q(z,b,c,d)\) also supplies polynomial transport at criticality. Its normalized version retains a second correlation factor. Positive hierarchies starting only from repeated-label identities reproduce exactly the previously bounded hub envelope. These facts redirect the occupation route toward source-excluding windows or stronger genuinely separated seeds; they do not supply a nonzero normalized fourth cumulant.
 
+## Endpoint diffusion continuation
+
+The [endpoint theorem](../work/endpoint-diffusion.md) proves \(\|\pi_{i,R}\|_\infty\le C_\varepsilon R^{-3+\varepsilon}\) for each collision-conditioned source marginal, with all four smooth probes unchanged and no radial assumption. For each fixed \(0<\delta<1\), every ball of radius \(R^{1-\delta}\) has uniformly vanishing mass; maximum atom and collision probability have logarithmic exponent \(-3\). A positive interpolation, exact lattice sampling, and high-order smoothing turn the existing polynomial deficit lower bound into this actual marginal estimate. The [written review](endpoint-ballmass-review.md) passed its normalization and ordered limits. It does not exclude \(R/\log R\) concentration or supply a nonzero normalized deficit.
+
+## Separator clearing continuation
+
+The [mixed four-source clearing identity](../work/current-separator-clearing.md) expresses the expected deficit after vacuum-component removal as the original deficit times collision-component avoidance, with every source coefficient unchanged. Exponential mark clocks give an exact contact transform. For a full separating slab of \(\ell\) levels, disjoint from all sources, the remaining expected deficit is at most \(e^{-t\lambda\ell}\) times the original; rate \(1/\ell\) gives \(e^{-t}\). The [independent review](collision-clearing-review.md) passed the component normalization and separator argument. Its full transverse mark set grows during outer-box exhaustion, so compact source-excluding control and a positive critical deficit amplitude remain open.
+
+The clearing identity also proves \(2\mathcal T_z=\sum_iF_iq_i-2\sum_{ij\mid k\ell}\mathbb E[\Delta_zC_{ij}\Delta_zC_{k\ell}]\), with nonnegative two-point loss products. Combined with the existing lower seed, the unnormalized local occupation mass \(2\mathcal T_z\) lies between \(\max_iF_iq_i\) and \(\sum_iF_iq_i\). This gives a factor-four characterization even in compact source-excluding windows; it does not bound that profile relative to the original deficit at growing scale. The remaining target can therefore be stated entirely through these shifted local spin cumulants.
+
+The endpoint and clearing batch, including the separately scoped shell-transport limitation, is committed at `e9de6d2`.
+
 ## Cluster gluing continuation
 
 The [gluing theorem](../work/two-hub-cluster-gluing.md) quantifies the remaining partition mass \(H\). Independent source clusters glue with a vacuum partition ratio at least one, while source restriction to a complement has a different ratio at most one. Their exact formulas yield a lower bound by the independent-cluster product minus the intersection probability. A source-path kernel and its nonnegative correlation-loss remainder make that error explicit. Its present infrared majorant does not improve the previous critical scale.
@@ -186,3 +198,19 @@ The [determinant extension](../work/segment-moderate-amplitude.md) keeps the fin
 The entire Gibbs configuration has a nontrivial normal likelihood limit at fixed \(t\ne0\); if \(|t_N|\to\infty\) within the allowed interval, its total variation from the original state tends to one while the plane's tends to zero. This corollary follows from the associated energy-row CLT and a direct overlap estimate. It clarifies what the observed plane can detect and does not imply a Gaussian bulk spin field. Unit-strength displacement and the second inverse-gap endpoint remain unresolved.
 
 The structured geometry and critical occupation batches are committed at `fcb9dd0` and `709cb13`; the signed-energy finite-class batch is committed at `1043946`. The original full bulk target remains active.
+
+## Oblique reflection continuation
+
+The [diagonal site fold](../work/diagonal-loop-bound.md) proves a one-logarithm upper bound for genuine oblique staircase sheets. Its hard-rung limit reproduces the positive cubic reference; a common layer-exchange involution permits the missing fixed-plane bonds to be restored at no upper-bound cost. The [rational polygon reduction](../work/reflection-polygon-bound.md) covers fixed embedded polygons with signed coordinate permutations of \((p,p,q)\) as side directions, without a common plane. [Ordered digitization transport](../work/digitization-transport.md) supplies a linear cost between fixed periodic conventions in arbitrary directions. The remaining absolute geometric question includes \((1,2,3)\)-type directions and generic smooth oblique curves. The proofs and their independent audits are committed at `b90514b`.
+
+## Growing slab continuation
+
+The [physical-slab theorem](../work/slab-shape-response.md) proves vanishing total variation, both entropies, and affinity deficit for thickness \(h_N=o(N/\log N)\) and the stated source interval of order \(\sqrt{\log N/N}\). At compact normalized amplitude, any \(h_N=o(N)\) is allowed. Its finite-strip two-boundary projection retains physical orientations and avoids an infinite-plane Markov assumption. A direct determinant estimate on the combined nonnegative profile improves the sufficient normalized constant to \(c<1/\sqrt2\); entropy interpolation preserves the natural slab window.
+
+The [separated-profile result](separated-profile-response.md) controls the exact signed connected logarithm for unequal profiles. Increasing separation permits larger amplitudes, reaching literal unit-strength finite flips when the distance is exponential in their length. The slab theorem likewise controls observation of two such remote blocks uniformly in slab thickness. These are quantified remote finite-source results; a unit-strength deformation through the observed slab and the translated entire-line overlap remain unproved. The response batch is committed at `a72b2c9`.
+
+## Hidden-terminal continuation
+
+The [trace criterion](hidden-terminal-interface.md) proves the full-reference energy inequality when each hidden component is balanced and attaches to at most three probe terminals. General elimination produces a quartic term whose cancellation with the pair interaction must be retained. The cavity energy contraction \(\tanh|K_E|\) is comparable to the actual covariance, with a volume-independent cubic constant; its required spatial decay is open. Weak cubic examples disprove inherited odds domination, while an exact six-polynomial certificate excludes one symmetric hidden-hub family as a counterexample source.
+
+The [four-replica interface](energy-four-replica-interface.md) makes two further routes concrete: grouped FK coefficient positivity for the coefficient-one bound, or a normalized connected-current phase bound giving coefficient two. Neither is established. A local Hadamard covariance calculation excludes an unrestricted monomial Ginibre argument without producing a counterexample to the Ising target. This audited batch is committed at `14dcbab`. Further finite scans of already covered classes are not the next step; the normalized comparison is the missing estimate.
