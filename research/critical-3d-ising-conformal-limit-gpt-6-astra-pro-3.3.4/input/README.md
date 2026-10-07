@@ -38,3 +38,12 @@
 
 
 [batch-9-publication-refresh.json](batch-9-publication-refresh.json) 另存最后 074b34ab 的六份同行主／审全文读取，以及相对 240b3606 的9项其他单元路径变化。它们涉及 fixed cubic prediction、Gaussian spatial heat/scale 和 sparse linear observation；各有本单元有界重构及清楚的历史采用范围。此后刷新若仅影响并行基树，由实际提交回执记录，不继续覆盖原来源清单。
+
+
+## 第十批来源
+
+[batch-10-sources.json](batch-10-sources.json) 固定起始034ce36d的10份同行全文和晚批次b1ef5bcb的2份全文。五个起始主／审组分别为 Green-source、even-sector spectral、actual-bond Gram、weak-noise cubic 和 sparse-mask complete linear；晚批次为 local-innovation Schur gap。逐项保留 Git blob、SHA-256、字节、读取者和实际重构范围，旧数学链仍按原有审计边界引用。
+
+本批重新打开 DSS 任意符号场的 covariance 比较与 ADC 有限 current／三维红外陈述的实际使用位置；没有声称重新证明整篇文献。普通 pairing 使用有效有限递推，不恢复已撤回的 literal spectator 上界。NS 的无限记录校准则给自含证明，没有导入未读的 Gaussian 测度等价定理。
+
+[晚批次刷新](../work/late-batch-10-refresh.md) 与四条主路线分别记录；纯幂 P/R 分支、实际块规范、原完整 Gaussian 源、有限外盒和所选尺度不会因摘要合并而混同。全部旧来源与发表 JSON 保留原字节。

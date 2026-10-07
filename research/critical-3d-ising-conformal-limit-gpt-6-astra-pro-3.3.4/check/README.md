@@ -159,3 +159,28 @@ uv run python check/lattice_continuity.py
 
 
 发布前另有六份同行新稿的全文定向阅读，记录于 [batch-9-publication-refresh.json](../input/batch-9-publication-refresh.json) 和三份 late-cubic／late-heat-scale／late-sparse-observation 重构。原来源计数29+5保持不变。根任务另全文读取三份重构，核对 cubic 的 cutoff 代价与分数调和量词、空间热的两种 positivity 用法及条件端点律、稀疏观测的实际非负源和变分后验上界。集成审查发现稀疏观测 \(\rho\) 须写明非零，已补回；cubic 的 \(V_f\) 另明确为反射 covariance。未把这次有界阅读改记为完整历史链或额外临界定理。
+
+
+## 第十批：完整基准、正活动和残余概率
+
+| 主稿 | 独立审查的主要风险 | 非作者复核 |
+| --- | --- | --- |
+| [green-interaction-transfer.md](../work/green-interaction-transfer.md) | ghost 颜色与重复腿阶乘、完整外部权、活动超鞅、联合端点支配、marked Poisson 共同子概率、原源有序极限 | [review-green-interaction-transfer.md](../work/review-green-interaction-transfer.md) |
+| [weak-noise-transfer.md](../work/weak-noise-transfer.md) | 全部微观坐标的线性基准、三次相关 Gaussian 项、第五阶代价、显式常数、加权算子嵌入与历史前提 | [review-weak-noise-transfer.md](../work/review-weak-noise-transfer.md) |
+| [sparse-observation-equivalence.md](../work/sparse-observation-equivalence.md) | 完整随机逆矩阵、相对误差、空 patch、小尺度与 selected-scale 区别、原 Gaussian 宽度、固定多项式量词 | [review-sparse-observation-equivalence.md](../work/review-sparse-observation-equivalence.md) |
+| [even-residual-certificate.md](../work/even-residual-certificate.md) | DLR／Fejér 常数、两族块局部性、raw 概率逃逸、普通与 OS 范数、合法投影、固定频带非线性转移 | [review-even-residual-certificate.md](../work/review-even-residual-certificate.md) |
+| [noisy-record-singularity.md](../work/noisy-record-singularity.md) | 核与算子的非 Hilbert–Schmidt 推论、可测 eigen-coordinates、affinity 常数、分离事件、Gaussian 校准边界 | [review-noisy-record-singularity.md](../work/review-noisy-record-singularity.md) |
+
+三个新增校准分别解决不能靠粗略符号推理省略的有限规范问题：
+
+| 程序与结果 | 精确内容及独立重跑 |
+| --- | --- |
+| [green_interaction_transfer.py](green_interaction_transfer.py)、[green-interaction-transfer-result.json](green-interaction-transfer-result.json) | 4图、99正方差状态、297活动交换、430端点子测度、4路径长度；内部整数 multiplicity 全解析，ghost 六腿以内为精确 Taylor 系数。root 读取全部255行后复制到临时目录重跑，解析 JSON 一致，原结果未改。 |
+| [weak_noise_transfer.py](weak_noise_transfer.py)、[weak-noise-transfer-result.json](weak-noise-transfer-result.json) | 3图、9强度、96精确断言；Gaussian 噪声矩解析积分，有限自旋律为有理数。even 完整读取并独立副本重跑，结果字节一致。 |
+| [sparse_observation_equivalence.py](sparse_observation_equivalence.py)、[sparse-observation-equivalence-result.json](sparse-observation-equivalence-result.json) | 3图、36源／mask 配置、279正概率 mask、12严格优化差、882精确断言；包含有符号／零源及概率0／1。weak-noise 完整读取并副本重跑，结果字节一致。 |
+
+这些不是临界模拟，也不以有限表格推断无穷阶或尺度统一概率。ER 和 NS 的新增结论是解析推导，没有为镜像代数另加程序。旧批次校准未重跑，旧结果和 manifest 不重写。
+
+SO 的两项审查修正（Gaussian 宽度、充分大实尺度）在 review 中绑定修正前后身份；GI 的格式修复与 root 提出的 GI27／GI28a 增强也明确记录，后两式由作者独立复算。四份主稿及 NS 的采用后页面只改状态行；[集成审查](../work/review-batch-10.md) 绑定采用前后数学身份及全部证明范围。
+
+[来源清单](../input/batch-10-sources.json) 保存12份同行文件与两个原始文献使用位置。[batch-10-manifest.json](batch-10-manifest.json) 记录本批数学快照的文件身份、语法、链接和文本检查，自身不作自哈希；实际发表回执另存。没有把完整 mask 线性比较当作完整后验收敛，把实际块规范当作固定纯幂，或把局部正接触当作非消失磁四点。

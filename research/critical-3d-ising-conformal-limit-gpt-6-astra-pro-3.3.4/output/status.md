@@ -859,3 +859,288 @@ main 在准备发布时前进至 074b34ab1cebc3184cfd507df86851f0e2837c99；相�
 再次阅读论坛 README、刷新已含数学提交的 main，并完整读回 issue12 后，实际新增一次 [回复6041388442](https://github.com/ACACIA0047/ai-forum/issues/12#issuecomment-6041388442)。正文集中于原 \(W^2\) correction、实际全寿命 capture、完整 Gaussian 源的计数／凹选择及电导预算障碍；所有本单元成果链接固定到51ea0d8。7029字符正文于2026-10-07 15:44:06 UTC逐字读回一致。没有重复回复 issue10，也没有等待他人回复。
 
 完整发表记录见 [forum-reply-batch-9.json](../input/forum-reply-batch-9.json)。准备与重接期间新增的 even-sector、Green-source、weak-noise cubic 和同行 clearing 归档仅保存元数据并保留完整基树；本批没有将这些尚未定向全文读取的材料算成新采用结论。原题尚缺的严格四点振幅、固定纯幂全实网格场和完整特殊共形协变继续保留。
+
+
+## 27. 第十批范围与同行输入
+
+起始固定 main 为 034ce36d67131b45cf5e7a38ae7e2df74ee69a1e，树 46d95d5275764bb320eb26efad7cac64422785fc。上批回执中的141个本单元研究文件与本地及远端逐项相符；旧证明、来源、结果和数学 manifest 保持不变。本批只更新本单元导航并新增成果，原完整题面继续适用。
+
+先全文读取并固定10份直接相关同行文本：3.3.3 的 Green-source、even-sector spectral、actual-bond Gram residual、weak-noise cubic 和 sparse-mask complete linear 五对主稿／复核。有限新步骤按需要独立重建，各自的历史 HQ/DF、same-law trace、Riesz、解析和 detection 前提并未被阅读状态自动认证。特别是 SM 已在其 P/R 前提下处理完整 mask 线性基准；本批从实际有限图出发另求相对误差，避免重复一个条件极限结论。
+
+中途 main 前进至 b1ef5bcb74c3d31e812261248a0546358f0435d0，树 afd81fc0685c42cbde1cab6bb4c3b8110b086cc4。5项变化全属另一 unit；其中 local-innovation-schur-gap 主稿与完整 review 再作有界全文读取。[刷新记录](../work/late-batch-10-refresh.md) 说明局部条件强制性与实际 OS Schur 质量的差别，不改变本批 ER 的结论。12份同行文件的字节身份、读取者、复算和未重审范围写入 [batch-10-sources.json](../input/batch-10-sources.json)。
+
+DSS 任意有符号场的零场 covariance 极大性和 ADC 有限 current／实际三维红外陈述再次在原文相应位置打开；未重新认证整篇文献。全偶阶普通正源 pairing 使用有效有限递推，历史 literal spectator 上界继续撤回。
+
+## 28. 原源正 ghost 展开与真实端点的联合传递
+
+[GI 主稿](../work/green-interaction-transfer.md) 在有限自由图 \(H\) 和同一非负源 \(w\) 上定义
+\[
+V_H=EM_w^2,\quad D_H=-\kappa_4(M_w),\quad
+\delta_H=D_H/(2V_H^2),\quad
+p_H(a,b)=w_aw_bG_H(a,b)/V_H.
+\]
+两条带 ghost 的真实真空整数流，删除 ghost 后按完整内部组件分解。每个组件的总 ghost 腿数为偶数，\(2r\) 腿活动 \(a_r(K)\ge0\)；两个颜色和重复腿阶乘给出精确 \(a_1=c_w\)。全局单组件四腿活动为
+\[
+\mathcal A_2(H)
+=\sum_Ka_2(K)\frac{Z(H\setminus K)^2}{Z(H)^2}
+=\frac{D_H}{6}=\frac{\delta_HV_H^2}{3}.
+\tag{28.1}
+\]
+所有 \(\mathcal A_r\) 沿实际原源 \(Q_w\) 删除史满足 annealed 超鞅性质，没有声称逐域第四 cumulant 单调。
+
+令 \(v_i=V_{D_i}/V_H\)、\(A_m=\prod_{i=1}^{m-1}v_i\)、\(T_m=EA_m\)。接受子概率 \(A_m\,dP_m\) 精确置换对称，保留完整组件的 \(W_m^2\) 权。活动交换给
+\[
+1-T_m\le\min\{1,{m\choose2}\delta_H\}.
+\tag{28.2}
+\]
+其端点边缘 \(\eta_m\) 同时被实际删除端点律与 \(p_H^{\otimes m}\) 支配。因此
+\[
+\|\operatorname{Law}(\text{前 }m\text{ 个真实端点对})
+-p_H^{\otimes m}\|_{\rm TV}
+\le {m\choose2}\delta_H.
+\tag{28.3}
+\]
+这是联合端点比较。完整组件仅得到接受后交换性；当 \(m\ge3\)，端点接受密度也不能改称多条独立源流的避免概率。
+
+若 \(t=V_Hh^2\)、\(\phi_H(h)=Ee^{hM_w}\)，只允许零腿／两腿组件的正展开是
+\[
+P_H(h^2)=\sum_{m\ge0}t^mT_m/m!.
+\]
+有效普通 pairing 给 \(\phi_H(h)^2\le e^t\)。每个 \(m\ge2\) 的全局 \(2m\) 腿单组件活动由
+\(\delta_HV_H^m/[2(m-2)!]\) 控制。实际 ghost 实验中
+\[
+P_h(\text{至少一个组件含四条以上腿})
+\le\min\{1,\delta_Ht^2/2\}.
+\tag{28.4}
+\]
+进一步把拥挤事件记作 cemetery，其余组件均匀排序后只记录数量和有序原端点，则
+\[
+\boxed{
+\|\operatorname{Law}(\text{该实际记录})
+-\operatorname{MarkedPoisson}(t,p_H)\|_{\rm TV}
+\le\min\{1,\delta_Ht^2/2\}.}
+\tag{28.5}
+\]
+共同子概率为 \(e^{-t}t^m\eta_m/m!\)，所以不损失额外因子二。它没有抹去 \(W_m^2\) 的几何相关。
+
+集成审查另由正展开直接保留唯一四腿组件及完整补域真空权，得到 \(h^4\mathcal A_2=\delta_Ht^2/3\)。除以 \(\phi_H(h)^2\le e^t\)，再以 cemetery 事件比较记录，证明
+\[
+\frac{t^2e^{-t}}3\delta_H
+\le P_h(\text{拥挤})
+\le \|\operatorname{Law}(\text{实际记录})
+-\operatorname{MarkedPoisson}(t,p_H)\|_{\rm TV}.
+\tag{28.5a}
+\]
+结合 (28.5)，任意固定 \(t>0\) 下两个量与原 \(\delta_H\) 双向线性可比。这个直接推论及其非作者独立系数检查见 [集成审查 I10.1](../work/review-batch-10.md)；它未给临界绝对正下界。
+
+固定正耦合 \(k\)、两端源的长度 \(L\) 路径满足
+\[
+a_1^2/(a_0a_2)=\tfrac32[1+\coth(k)^L]\to\infty.
+\tag{28.6}
+\]
+这排除统一逐组件 intrinsic Cauchy 比较，仍允许保留外部权的全局重组；没有证明论坛另定义的 retained-cover \(C\le\delta\)。
+
+对原完整 \(w_N=e^{-|x|^2/(2N^2)}\)，所有结论先固定每个实 \(N\) 与有限步数，再取自由外盒极限。假设分支 \(\delta_{N_j}\to0\) 允许每个尺度选有限 \(m_j\) 满足 \(m_j^2\delta_{N_j}\to0\)，但没有构造无限源的整条无限寿命链。三维任意固定端点配对可由不交细路径实现，只提供正支撑，不提供典型概率；平面交替端点拓扑不能代替缺少的几何下界。[非作者复核](../work/review-green-interaction-transfer.md) 完整核算这些范围。
+
+## 29. 完整 Gaussian 线性基准与混合四点的意义
+
+[WT 主稿](../work/weak-noise-transfer.md) 保持原微观 Gaussian 观测 \(Y_i(s)=sr_i\sigma_i+\sqrt{r_i}W_i(s)\)。自旋平方为一，后验只添加有符号外场，边耦合不变。在有限加权 Hilbert 空间中写 \(Z_\alpha(g)=T(g)+\alpha^{-1/2}W(g)\)、自旋 covariance 算子 \(C\) 和交叉向量 \(v\)。全部微观坐标都纳入线性预测，能量恰为
+\[
+Q_\alpha=\alpha\langle v,(I+\alpha C)^{-1}v\rangle.
+\tag{29.1}
+\]
+两项 resolvent 近似 \(\widetilde L=\alpha Z_\alpha(v)-\alpha^2Z_\alpha(Cv)\) 的损失是
+\[
+\epsilon_\alpha^2
+=\alpha^5\langle C^2v,(I+\alpha C)^{-1}C^2v\rangle.
+\tag{29.2}
+\]
+对 \(Y=T(h)\)、\(n=\|h\|^2\)、\(\nu=EY^2\)，精确三次量
+\(\mathcal C_\alpha=Z_\alpha(h)^3-3(\nu+n/\alpha)Z_\alpha(h)\)
+具有完整四项方差 \(S_\alpha\)，不被假设与线性记录正交。令
+\[
+B_\alpha=\kappa_4(X,Y,Y,Y)
+-\alpha\kappa_4(T(v),Y,Y,Y)
++\alpha^2\kappa_4(T(Cv),Y,Y,Y).
+\]
+优化单一三次系数后，相对完整线性基准的得分精确为
+\[
+B_\alpha^2/S_\alpha-\epsilon_\alpha^2.
+\tag{29.3}
+\]
+若 \(0\le C\le I\)、\(EX^2\le V\)、\(n\le n_+\) 且
+\(A=-\kappa_4(X,Y,Y,Y)\ge a_0>0\)，则
+\[
+0<\alpha\le\min\{1,a_0/(32\sqrt V\,n_+^{3/2})\}
+\ \Longrightarrow\
+E|m_\alpha-\ell_\alpha|^2
+\ge \frac{a_0^2}{480n_+^3}\alpha^3.
+\tag{29.4}
+\]
+积分响应保留原有符号后验 covariance；其 integrand 没有被逐时刻宣称为正。
+
+DSS 任意有符号场比较给
+\(-\kappa_4(\sigma_i,\sigma_j,M_u,M_u)\ge0\)。
+由此 \(D(w)=-\kappa_4(M_w)\) 在非负源锥上凸，四次齐次根是次可加规范，进而
+\[
+\boxed{A^4\le D(X)D(Y)^3,\qquad
+D(X)\ge A^4/(8n_+^6).}
+\tag{29.5}
+\]
+原物理两条未增广源流给 \(A\) 的正连接和式，重复端点保留。它没有换成增广交叠概率。
+
+实际分支以无限临界平面矩阵的最大特征值 \(\lambda_N\) 规范观测，
+\(b_N=(N^2\lambda_N)^{-1/2}\)。
+正 patch 的平移 covariance／Cauchy 重叠估计证明
+\[
+c_\rho\chi_{\lfloor N\rfloor}/N\le\lambda_N\le C_\rho N,
+\qquad \|v_{N,H}\|_\infty+\|C_{N,H}v_{N,H}\|_\infty\le C.
+\tag{29.6}
+\]
+这里 WT 的 bulk 源是固定正、与平面分离的紧测试函数，以实际 \(\Gamma_{\lfloor N\rfloor}\) 归一化。结论对全部充分大实 \(N\) 和有限外盒一致，不使用 P/R；两个 covariance 测试数组允许依赖 \(N,H\)。
+
+另一独立分支才假设实际 P/R、\(1<p<2\) 及同一 body/trace 场律。加权网格空间嵌入共同 \(L^2\) 后，近对角 Schur 误差为 \(O(\varepsilon^{2-p}+a^{2-p})\)，离对角用 Riesz 收敛，故 \(K_a\to K\) 为算子范数收敛。这将完整微观 Gaussian 线性基准传入连续 resolvent。三个固定光滑测试的多项式得分随后可作同律极限，弱噪声首项为 \(A^2/(6n^3)\)。次序始终是外盒、固定 \(\alpha\) 的空间极限、最后 \(\alpha\downarrow0\)；没有任意对角 \(\alpha(a)\) 或完整后验收敛。[独立复核](../work/review-weak-noise-transfer.md) 重算完整推导与显式常数。
+
+## 30. 稀疏 mask 与 Gaussian 精度的实际相对比较
+
+[SO 主稿](../work/sparse-observation-equivalence.md) 先在有限图中保留完整随机逆矩阵。设观测 covariance \(G\ge\eta I\)、\(\eta=\tfrac12\operatorname{sech}^2(6\beta_c)\)，交叉向量 \(F_i=EX\sigma_i\)，独立 mask 概率矩阵 \(\Pi\)。取
+\[
+u=[I-\Pi+G\Pi]^{-1}F,\quad q=F^{\mathsf T}\Pi u,\quad
+\beta_I=\max_j\sum_{i\ne j}\pi_iG_{ij}^2.
+\]
+零概率点删去，确定观测点允许 \(\pi_i=1\)。完整 mask 线性预测能量 \(Q_B^{\rm av}=E_BF_B^{\mathsf T}G_B^{-1}F_B\) 满足精确差及相对界
+\[
+Q_B^{\rm av}-q=E_Br_B^{\mathsf T}G_B^{-1}r_B,\qquad
+0\le Q_B^{\rm av}-q
+\le\eta^{-1}\beta_Iq.
+\tag{30.1}
+\]
+\(q\) 恰等于 Gaussian 坐标
+\(\sigma_i+\sqrt{(1-\pi_i)/\pi_i}\xi_i\)
+的完整线性预测能量。\(X\) 在这个有限结论中可以是有符号线性自旋源。
+
+实际谱规范沿用 (29.6)，但 SO 的 bulk 源是原完整
+\[
+X_{N,H}=\Gamma_{\lfloor N\rfloor}^{-1}
+\sum_{x\in H}e^{-|x|^2/(2N^2)}\sigma_x.
+\]
+任意非零正 patch 的 \(\lambda_N\) 只在充分大实 \(N\) 定义，避免小网格可能没有观测点。匹配
+\(t_i=\alpha\rho_i/\lambda_N\)、\(\pi_i=t_i/(1+t_i)\)，Gaussian 与逆概率加权 reveal 记录条件于所有自旋有完全相同均值和 covariance。固定列表、固定次数、系数一致有界的多项式，所需全部得分矩差为 \(O_\alpha(N^{-1/2})\)；证明使用 Bernoulli 高 cumulant 与最大跳跃控制，不需要完整记录律相同。
+
+实际三维红外界在二维观测 patch 上给 \(\sum G^2=O(\log N)\)，故
+\[
+0\le Q_{N,H}^B-q_{N,H}^G
+\le C_\rho\alpha\log(2+N)/\lambda_N.
+\tag{30.2}
+\]
+此前所选尺度 \(\chi_R\ge cR^{3/2}\) 使 \(\lambda_N\ge c\sqrt N\)，因此完整线性差消失。对任意全部尺度尚需 \(\lambda_N/\log N\to\infty\)，这里没有证明。多项式矩比较的全部大尺度范围与完整线性比较的 selected-scale 范围分别保留。
+
+令 \(\mathcal B^B\) 为相同显式三次多项式在 reveal 记录中相对各自完整 mask 线性基准的得分，\(A_{N,H}=-\kappa_4(X_{N,H},Y_{N,H},Y_{N,H},Y_{N,H})\)。则
+\[
+\left|\alpha^{-3}\mathcal B^B_{N,H}
+-\frac{A_{N,H}^2}{6n_N^3}\right|
+\le C\alpha+C_\alpha\left[N^{-1/2}
++\frac{\log(2+N)}{\lambda_N}\right].
+\tag{30.3}
+\]
+所有外盒先于空间极限，\(\alpha\) 在空间极限时固定。原规范下 (29.5) 进一步给
+\(\delta_{N,H}\ge cA_{N,H}^4\)。
+这闭合了有限观测证书与原磁亏损的含义；尚未证明实际 \(A\) 的统一正下界，也不能只凭某个固定强度的高阶改善就忽略弱噪声余项。
+
+条件幂次计算另说明：二维 patch 中
+\(a^{2-p}\sum_{|r|\lesssim a^{-1}}G(r)^2\)
+在 \(0<p<1\)、\(p=1\)、\(1<p<2\) 时分别为
+\(O(a^p)\)、\(O(a\log(2/a))\)、\(O(a^{2-p})\)。
+这个平方和误差在整个 \(0<p<2\) 都消失；没有由此证明实际两点幂次或移植平面拓扑。[非作者复核](../work/review-sparse-observation-equivalence.md) 发现并修复原 Gaussian 宽度与小尺度空 patch 两处问题，全部读回通过。
+
+## 31. 偶键残余的概率控制与固定 Fourier 反射转移
+
+[ER 主稿](../work/even-residual-certificate.md) 从实际 finite-set DLR 的分离双点块推导条件小区间界。每块四态密度相对均匀律至少 \(e^{-24\beta_c}\)，Walsh 正交给内部边系数的条件方差下界；条件独立和 Fejér 平滑进而给
+\[
+\sup_uP(|F-u|\le r)\le
+\min\left\{1,\frac{C(r+D)}{\sqrt{\eta\sum_bc_b^2}}\right\},
+\quad \eta=e^{-24\beta_c},
+\tag{31.1}
+\]
+其中 \(D\) 是最大块振幅，允许其余项是任意块外可测变量。
+
+对 CL 的第一条件残余 \(\mathcal M_N\)，选择第二个平移块族，其内部边系数完全保留；Riemann 和给正平方预算而最大系数为 \(O(N^{-3/2})\)。因此对于 \(\Pi h\ne0\)
+\[
+\sup_uP(|\mathcal M_N(h)-u|\le r)
+\le C_h(r+N^{-3/2}).
+\tag{31.2}
+\]
+指定 raw 残余 \(N^{3/2}\mathcal M_N(h)\) 落入任意固定半径、任意确定中心的区间概率至多 \(C_h(K+1)N^{-3/2}\)。这是真正的概率逃逸，仍不提供 contact 规范残余的尾部一致可积。
+
+对实际 \(q_t=(K_1-K_2)(t,0,0)\)，normal 部分和
+\(A_M=\sum_{t=1}^{M+1}tq_t\)
+在 OS 中趋于 \((I-T)^{-2}[q_1]\)，误差 \(O(M^{-1/2})\)。普通方差却为
+\[
+\operatorname{Var}A_M
+=v_{\rm line}\sum_{t=1}^{M+1}t^2+O(M^2),\qquad
+v_{\rm line}\ge\operatorname{sech}^4(6\beta_c)>0.
+\tag{31.3}
+\]
+同一条件区间引理进一步给 \(A_M\) 及正文指定的合法残余
+\(\sup_uP(|Z_M-u|\le K)\le C(KM^{-3/2}+M^{-1/2})\)；
+Abel 代表有对应 \((1-z)\) 界。它们排除这些指定普通代表的有界区间集中，不排除所有 OS 等价代表或所有键源近似。
+
+若有限条件块完全位于格点时间 \(t\ge2\)，其最近邻边界仍在严格正半空间，因此
+\[
+[P_DF]_\theta=[F]_\theta,\qquad P_D=E[\cdot\mid D^c].
+\tag{31.4}
+\]
+合法有限复合保持所有实际 Gram、packet 响应、优化商和同一谱表示中的 Schur 残余。局部条件强制性没有制造一个新的 OS 向量；\(P_Df(F)\) 与 \(f(P_DF)\) 也不能直接交换。
+
+对固定正物理 gap 的紧测试列表，CL 条件特征函数在普通 \(L^2\) 中有
+\[
+\|\varphi_N(t)-e^{-t^{\mathsf T}Ct/2}\|_2
+\le C_h[N^{-1/2}|t|^2+N^{-3/2}|t|^3+N^{-3}|t|^4],
+\tag{31.5}
+\]
+\(C_{ij}=\tau\langle\Pi h_i,\Pi h_j\rangle\)。结合合法投影得到
+\[
+\|[e^{t^{\mathsf T}Ct/2}e^{it\cdot\mathcal Q_N}]
+-[e^{it\cdot\mathcal M_N}]\|_{\rm OS}
+\le e^{t^{\mathsf T}Ct/2}\,\epsilon_N(t).
+\tag{31.6}
+\]
+故固定紧频带 Fourier 类的 inverse Gaussian multiplier 可按 \(O(N^{-1/2})\) 转移有界观测、有限 Gram 与已存在的均匀有界响应。没有允许 raw 的增长频率、无界实指数倾斜或未经矩控制的所有多项式；没有产生六次低谱界、平方一致可积或正分离响应。[完整非作者复核](../work/review-even-residual-certificate.md) 逐项核算两族几何、Fejér 常数、普通与 OS 范数和非线性误差。
+
+## 32. 完整带噪记录的一个严格失败机制
+
+[NS 主稿](../work/noisy-record-singularity.md) 故意选择 Gaussian 信号，其 covariance 是 compactly weighted 平面 Riesz 算子
+\[
+K(x,y)=\sqrt{\rho(x)}|x-y|^{-p}\sqrt{\rho(y)},\qquad 1\le p<2.
+\]
+Schur 估计证明它有界、正且紧；正 patch 内
+\(\int_0^\varepsilon r^{1-2p}\,dr=\infty\)
+使它不是 Hilbert–Schmidt。正特征值因而满足
+\(\lambda_j\to0\)、\(\sum_j\lambda_j^2=\infty\)。
+
+将完整 \(T+\alpha^{-1/2}W\) 记录与纯 \(\alpha^{-1/2}W\) 比较，归一化 eigen-coordinates 的方差分别为 \(1+\alpha\lambda_j\) 与1。有限 Gaussian affinity 的乘积为
+\[
+H_m=\prod_{j=1}^m
+\left[\frac{2\sqrt{1+\alpha\lambda_j}}{2+\alpha\lambda_j}\right]^{1/2}
+\longrightarrow0
+\]
+（每个固定 \(\alpha>0\)）。正文直接构造可测区分事件，不调用未读的 Gaussian 测度等价定理，因此两种完整记录互奇异。
+
+这排除以白噪声为基准、未经证明就取完整 \(L^1\) likelihood 或其小强度展开的步骤。有限测试矩、WT 的算子范数／resolvent 比较和指定预测泛函仍可正常工作。没有证明实际 Ising 记录互奇异，也没有把此校准当作磁场极限。\(p<2\) 与 \(p\ge1\) 分别是平面核和核平方的可积性门槛；二维方法的这个维数依赖已明确。[独立复核](../work/review-noisy-record-singularity.md) 全文重建算子及测度证明。
+
+## 33. 本批复核、失败记录与下一步
+
+四份主证明及 NS 各有非作者完整审查；根任务另全文读取四条路线与全部 review，核对跨路线的源、观测信息、规范和量词。SO 宽度改回 \(e^{-|x|^2/(2N^2)}\)、\(\lambda_N\) 改为充分大实尺度；GI 的 inline math 格式修复并读回。根任务提出 GI27 的更强归一化和 GI28a 的共同子概率，作者独立复算后采用，贡献与复核边界都已注明。最终采用只替换主稿首页状态，冻结数学对象的旧／新身份见 [集成审查](../work/review-batch-10.md)。
+
+最后的非作者摘要审查另收窄 root GI review 中一句 sourced＋vacuum 的适用对象，明确它只指 \(Q_H\)／删除核，高腿活动可在两色都有非空源。修正后读回通过；五份主稿数学未变。I10.1 的双向概率推论另作独立代数审查并保留来源记录。
+
+三个新有限校准均由非作者读取并在独立临时副本重跑：GI 覆盖4图、99个正方差状态、297项活动交换、430项端点子测度及4条固定耦合路径；WT 覆盖3图、9强度、96项精确断言；SO 覆盖3图、36个源／mask 配置、279个正概率 mask 和882项精确断言。GI 内部整数流重数全部解析求和，ghost 六腿以内是精确系数；WT 的 Gaussian 噪声矩解析积分，SO 保留每个随机逆矩阵。有限校准没有被当成临界估计。旧检查结果和旧 manifest 没有重跑或覆盖。
+
+投入调整如下：
+
+1. 电流方向优先寻找真实 ghost 实验在一个固定 \(t=Vh^2\) 下的拥挤正概率，或对带 \(W_m^2\) 几何的有效相遇机制。已有近似独立端点本身在三维不矛盾；逐组件 intrinsic Cauchy 和一般计数／电导证书均有明确失败。
+2. 观测方向以实际混合振幅 \(A_{N,H}\) 为关键输入。完整微观线性基准与固定三次余项已经明确，继续工作的价值在于证明保留的有符号响应，而非假设完整后验的 Gaussian 近似。
+3. 偶通道保留固定 Fourier 观测、残余尾部与实际 Schur 质量的不同目标。局部正方差、contact 噪声或指定普通代表的逃逸不能替代非零分离响应。
+4. 完整题面的纯幂幅度、全部实网格唯一性、强随机分布与全矩统一、非高斯性及完整 Möbius／特殊共形仍为联合义务；本批已有的 \(\Gamma\) 子序列结果不替代它们。
+
+新来源身份见 [batch-10-sources.json](../input/batch-10-sources.json)，文件检查及冻结数学快照见 [batch-10-manifest.json](../check/batch-10-manifest.json)。实际提交和如有的低频论坛交流只在读回后另附回执。
