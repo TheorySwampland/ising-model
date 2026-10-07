@@ -1047,3 +1047,146 @@ E\ell_\infty-q_R(\infty)
  -\left[q_R(\infty)-f_0^{\mathsf T}(K_0+\eta I)^{-1}f_0\right].
 \]
 Equation (57) controls the middle term. It does not control the difference between the integrated random ridge drift and the final deterministic bracketed term, uniformly in the selected radius. In particular, the backward ridge estimate grows with \(T\), and no estimate here permits \(T\to\infty\) uniformly. The supplement does not bound the full leakage (47), prove cumulative-loss saturation or full-plane recovery, or establish non-Gaussianity.
+
+## Plane-source tail and vanishing ridge, 2026-10-08
+
+This supplement preserves equations (1)--(65) at commit \(220b5e1\). It proves decay for a fixed plane-linear statistic under the actual clearing law, a stronger plane-profile and tested-noise tail, and a contact lower-tail bound under the original plane-source current law. These estimates also permit a ridge tending to zero over the entire time axis with small total innovation. They do not control the remaining bulk Schur leakage.
+
+First work in any finite clock experiment. For a fixed deterministic real plane vector \(b\), write
+\(y_b(t)=E[b^{\mathsf T}K_tb]\) and \(c_b=\|b\|_2^2\). Equation (5), matrix positivity, and Cauchy--Schwarz give
+\[
+y_b'(t)=-E\|K_tb\|_2^2\le-y_b(t)^2/c_b.
+\]
+For \(b=0\) everything is zero. Otherwise integration, followed by the eventual removal of every plane vertex, gives the exact finite-graph bounds
+\[
+\boxed{
+y_b(T)\le\frac{c_b y_b(0)}{c_b+T y_b(0)}\le\frac{c_b}{T},
+\qquad
+E\int_T^\infty\|K_tb\|_2^2\,dt=y_b(T)\le\frac{c_b}{T}
+\quad(T>0).
+}
+\tag{66}
+\]
+No pathwise covariance order or sign condition on \(b\) is needed. The complete-plane reconstruction cost in [plane erasure, (33)--(37)](plane-erasure-prediction.md#complete-plane-linear-recovery-2026-10-08) supplies finite regression approximants whose normalized coefficients have \(c_b\le C\). Thus (66) applies uniformly to each such fixed approximant in a finite experiment whose queried plane patch contains its support. It does not assert a complete-plane clock limit, uniform localization of those supports, or a coefficient bound for regression on a random remainder.
+
+For the observing source \(p=\mathbf1_{\Pi_R}\), put
+\[
+h_p=p/\sqrt{aV_p},\qquad
+c_p=\|h_p\|_2^2=|\Pi_R|/(aV_p),\qquad
+y_p(t)=E[V_p(A_t)]/V_p=E[h_p^{\mathsf T}K_th_p].
+\]
+Here \(y_p(0)=1\), \(c_p\asymp1\) on the selected scales, and \(K_th_p=f_t^p\). The profile \(f_t^p\) decreases coordinatewise. Its expected squared norm \(d_p(t)\) is therefore decreasing, and
+\[
+d_p(t)\le\frac2t\int_{t/2}^t d_p(s)\,ds
+=\frac2t\bigl(y_p(t/2)-y_p(t)\bigr)
+\le\frac{4c_p}{t^2}.
+\]
+Combine this with its bounded initial norm. The coordinatewise squared-jump tail inequality from (31) then proves
+\[
+\boxed{
+y_p(t)\le\frac{c_p}{c_p+t}\le\frac C{1+t},\qquad
+E\|f_t^p\|_2^2
++E\sum_{s>t}\|\Delta f_s^p\|_2^2
+\le\frac C{(1+t)^2}.
+}
+\tag{67}
+\]
+The same pathwise domination (56) applies to every predictable vector process \(b_t\) satisfying \(\|b_t\|_\infty\le B/R\). Isometry and Doob consequently give the tested matrix-noise tail
+\[
+\boxed{
+E\sup_{t\ge T}\left\|\int_T^t d\mathsf M_s\,b_s\right\|_2^2
+\le\frac{CB^2}{(1+T)^2}.
+}
+\tag{68}
+\]
+This is a bound for the stated tested stochastic integral, not the full matrix bracket.
+
+The variance bound has an exact current-contact interpretation. More generally, let \(g\ge0\) be any nonzero source supported on the finite queried set \(\Pi\), and let \(V_g=C_H(g,g)>0\). Define its original current law by
+\[
+Q_g=\sum_{x,y\in\Pi}\frac{g_xg_yG_H(x,y)}{V_g}\,P_H^{xy,0},
+\qquad
+M_\Pi=|C_x\cap\Pi|,
+\qquad
+c_g=\frac{\sum_xg_x^2}{aV_g}.
+\]
+Zero-weight pairs are omitted. When \(x=y\), the parity source set is empty, both currents are sourceless, and \(x\) remains the marked root whose component is counted. Thus \(M_\Pi\ge1\) under this law. The [clearing identity, (1)--(3)](plane-vacuum-clearing.md#finite-clearing-identity), including the diagonal component-avoidance identity, and (66) yield
+\[
+\boxed{
+\begin{aligned}
+E_{Q_g}e^{-taM_\Pi}
+&=\frac{E[V_g(A_t)]}{V_g}
+\le\frac{c_g}{c_g+t},\\
+Q_g(aM_\Pi\le\varepsilon)
+&\le\frac{e c_g\varepsilon}{1+c_g\varepsilon},\\
+E_{Q_g}(aM_\Pi)^{-r}
+&\le\Gamma(1-r)c_g^r\qquad(0<r<1).
+\end{aligned}}
+\tag{69}
+\]
+The second line uses \(t=\varepsilon^{-1}\). For the third, integrate the first against \(t^{r-1}/\Gamma(r)\) on \((0,\infty)\); Tonelli and the beta integral apply to these nonnegative integrands. For \(g=p\) on the selected plane patch, \(c_g\asymp1\), so the lower-tail bound is \(C\varepsilon\), uniformly in the selected radius, and every displayed fractional reciprocal moment is uniformly bounded. No small-defect assumption is needed. The endpoint \(r=1\) is not included. This is the plane-source ordered-pair law, not a single-root vacuum law, a bulk-source law, or a law biased by bulk contacts.
+
+For the moving ridge, a time-weighted bracket observation is useful. Let \(Q\) be a nonnegative jump sum with total expectation \(A\), no jump at zero, and
+\(E Q_{(t,\infty)}\le\min\{A,B(1+t)^{-\nu}\}\), where \(B\ge A\). For \(0<\rho<\nu\), Tonelli and splitting at \(1+t=(B/A)^{1/\nu}\) give
+\[
+\boxed{
+E\sum_{t>0}(1+t)^\rho\Delta Q_t
+=A+\rho\int_0^\infty(1+s)^{\rho-1}E Q_{(s,\infty)}\,ds
+\le\frac{\nu}{\nu-\rho}B^{\rho/\nu}A^{1-\rho/\nu}.
+}
+\tag{70}
+\]
+The zero-total case is immediate. For the bulk profile, (31) supplies \(\nu=1\); its bounded initial norm covers small times. Equation (67) supplies \(\nu=2\) for the plane profile. Their total expectations satisfy
+\(A_f=E Q_\infty^f\le C\delta_R^{1/6}\) and
+\(A_p=E Q_\infty^{f^p}\le C\delta_R^{1/42}\), by (32), (33), and (53).
+
+Choose \(0<\eta_0\le1\), \(0<\alpha<2/7\), and
+\(\eta(t)=\eta_0(1+t)^{-\alpha}\). The ridge innovation \(J_{\eta(t),t}\) is exactly (51), with its coefficient chosen before the query. Equations (55)--(56) give at each jump
+\[
+J_{\eta(t),t}
+\le C\left[\eta(t)^{-1}\|\Delta f_t\|_2^2
+             +\eta(t)^{-7}\|\Delta f_t^p\|_2^2\right].
+\]
+Apply (70) with \((\rho,\nu)=(\alpha,1)\) and \((7\alpha,2)\) to obtain
+\[
+\boxed{
+E\sum_{t>0}J_{\eta(t),t}
+\le C_\alpha\left[
+\eta_0^{-1}A_f^{1-\alpha}
++\eta_0^{-7}A_p^{1-7\alpha/2}
+\right].
+}
+\tag{71}
+\]
+In particular, on the vanishing-defect branch,
+\[
+\boxed{
+\eta(t)=\delta_R^{1/1176}(1+t)^{-1/7},\qquad
+\eta(t)\longrightarrow0\quad(t\to\infty),\qquad
+E\sum_{t>0}J_{\eta(t),t}\le C\delta_R^{1/168}.
+}
+\tag{72}
+\]
+The bulk contribution has exponent \(1/7-1/1176=167/1176\); the plane contribution has exponent \(1/84-7/1176=1/168\).
+
+The ridge can therefore vanish over the whole finite experiment without a large total innovation. Its drift still matters. Taking expectations in (52), and then using eventual removal of the finite plane, gives
+\[
+\boxed{
+E\ell_\infty-f_0^{\mathsf T}(K_0+\eta_0I)^{-1}f_0
+=E\int_0^\infty
+ \bigl(\eta(t)^2-\eta'(t)\bigr)\|\beta_{\eta(t),t}\|_2^2\,dt
+ +E\sum_{t>0}J_{\eta(t),t}.
+}
+\tag{73}
+\]
+Both terms on the right are nonnegative for this decreasing ridge. Finite-time identities and monotone convergence justify the expectation identity; no claim of a global \(L^2\) bound for its scalar martingale is needed. Equation (72) controls only the second term. Subtracting the original regularization bias \(q_R(\infty)-f_0^{\mathsf T}(K_0+\eta_0I)^{-1}f_0\) leaves the unregularized leakage (47), and no bound here controls the resulting drift difference.
+
+The clearing process throughout uses the same original double-vacuum record and clocks; (69) relates it to the explicitly stated sourced current law. The selected-scale bounds retain the ordered free-box passage at fixed radius, with \(a=a_R\) fixed.
+
+For clarity, that passage in (69) covers plane endpoints and diagonal roots. The [free-graph current screen, (7)--(10)](../../critical-3d-ising-conformal-limit/work/white-source-occupation.md#a-free-graph-current-screen) explicitly permits arbitrary marked \(x,y\) in the localization cube, including \(x=y\). For its six external-face reflections \(\theta_j\), it gives
+\[
+G_H(x,y)P_H^{xy,0}(C_x\not\subset\Lambda_L)
+\le2\sum_{j=1}^6G(x-\theta_jy).
+\]
+At fixed \(R,x,y\), the denominator converges to \(G(x-y)>0\), or equals one for the diagonal pair. The image correlations tend to zero as \(L\to\infty\), by the retained infrared bound. The finite current-count convergence in [plane clearing, (33)](plane-vacuum-clearing.md#whole-plane-contact-localization) applies also to the empty source set. Local current convergence and this uniform escape bound therefore pass complete closed records, and hence the finite contact law, for every pair used in \(Q_g\). This argument needs no opposite-block endpoint estimate or escape rate uniform in \(R\). At fixed radius, \(1\le M_\Pi\le|\Pi|\), so its negative moments also pass without an additional uniform-integrability assumption.
+
+No infinite-plane clock process or uniform localization of complete-plane regression coefficients is asserted. In particular, (67)--(69) concern a plane observing source. Their transfer to the original bulk source would require an additional argument. They do not supply a bulk positive-contact lower tail, an integrable bulk-profile tail, full boundary recovery, or non-Gaussianity.
