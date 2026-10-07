@@ -8,6 +8,40 @@
 
 [第二阶段报告](output/continuation-phase2-2026-10-07.md)固定第10–27批的主要证明、原始缺口和后续方向；[精确发布清单](output/continuation-publication-phase2-2026-10-07.json)保存18批、113文件版本的commit／tree／hash。九份完整来源及失败路线按[读取清单](input/continuation-source-manifest-phase2.json)归档，包含同期AL、WC、18cf/fb548最新erasure接口；[两条既有Forum回复](input/forum-2026-10-07-observation.json)保存实际正文与回读。其他peer仅入口／仅tree清单的范围单独注明。该历史记录截止CR；其后已通过的BL与PS见下一节，其他未审candidate仍不并入已完成结论。
 
+## 最新实际预测结果：完整原 bulk mask 的全部三次上界
+
+[FC1–FC25](work/full-mask-cubic-upper-budget.md)与[全文独审](work/review-full-mask-cubic-upper-budget.md)控制原三维 bulk Gaussian 独立观测集合上的全部三次预测。令 λ_N=(G*w_N)(0)，原观察概率为 π_x=(αw_N(x)/λ_N)/(1+αw_N(x)/λ_N)。对每个实际 mask 分别优化，允许系数任意依赖其完整几何；对任意确定性非负ℓ¹线性目标X，
+
+\[
+0\le\mathcal Q_{\le3,N,\alpha}(X)-\mathcal Q_{\le1,N,\alpha}(X)
+\le C\alpha^3 EX^2,
+\qquad N\ge N_0,\quad N/\lambda_N\le\alpha\le\alpha_0.
+\]
+
+这覆盖所有充分大的实N，常数不依赖目标系数。α_N=N^(−1/4)最终处于该区间，因而完整增益≤CN^(−3/4)EX²。无需两点幂律、Riesz极限或Binder率；原实际IR、χ增长、Gaussian势比较等已审输入保留精确来源。
+
+关键的原mask平均不是只有一个三阶项：
+
+\[
+E_{\mathscr B}\|(G_{\mathscr B}-I)F_{\mathscr B}\|^2
+\le(\kappa^3+\beta_{\rm row}\kappa)EX^2,\qquad
+\kappa\le\alpha,\quad\beta_{\rm row}\le C\alpha N/\lambda_N.
+\]
+
+重复指标产生真实的Bernoulli方差项，恰好解释强度下限。完整三次Schur补由既有TC控制，带符号回归的正系数包络使其可由该行平方控制；未强制点的CG好事件给原mask坏事件O(α³)预算。全程直接比较同一个完整mask中的投影，不需要从删除后验损失转移次数最优值。
+
+对于原方差规范Gaussian自源，结合同行CG/CM的指定三次方向可得
+
+\[
+c\alpha^3B_N^2\le\mathfrak G_{N,\alpha}
+\le\mathcal Q_{\le3,N,\alpha}-\mathcal Q_{\le1,N,\alpha}
+\le C\alpha^3.
+\]
+
+左侧保留其Binder-rate前提；右侧不是相对B_N²上界。有限外盒→固定尺度ℓ¹源→观测窗口→全实尺度的次序完整保留。原完整非线性posterior的O(α²)界没有据此改成O(α³)，更高次数尾、任意小强度的一致三次界、实际正B_N和原F/SCT仍未证明。
+
+[CG/RT与CM完整来源intake](input/full-cubic-source-audit.md)和[精确manifest](input/full-cubic-source-manifest.json)已归档。[同期条件边界来源核查](input/conditional-boundary-intake-0114906b.md)进一步区分：BL保留完整声明目标的后验，却仍需retained record到固定有限加噪坐标的真实逼近，才能传递所需条件Markov信息。FC只处理三次部分，未预支该下一步。
+
 ## 最新电流结果：固定耦合的真实分隔面与剩余平均预算
 
 [EP1–EP23](work/separating-cycle-port-obstruction.md)及[全文独审](work/review-separating-cycle-port-obstruction.md)在实际三维临界模型中，完整保留原 sourced-plus-vacuum 分量律、全部源端点和外部配分函数。将一个长环置于原坐标平面，两条法向树枝载有固定光滑宏观正源。若 A_uv、A_up、A_vp、A_p 是同一完整支撑 S 的原电流端点权重和，则

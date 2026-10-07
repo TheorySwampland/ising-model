@@ -1,0 +1,244 @@
+{
+  "unit": "Ising 3.3.3",
+  "date_utc": "2026-10-07",
+  "batch": 32,
+  "frozen_author": {
+    "bytes": 19292,
+    "lines": 341,
+    "sha256": "eca56a1d5738f9f43cd72a8b3d3e2827197c29849676a29454b80abd6b57d460",
+    "blob": "e536ebc00aecada06cbb7466234976b5b0cc1c6c"
+  },
+  "frozen_non_author_review": {
+    "bytes": 17993,
+    "lines": 167,
+    "sha256": "3b93fb9e29894058ad5a35c7b21431cb724dce631f2c766e7018667fef3d2d30",
+    "blob": "4b251586f7e7461e2943c53342eec0cd2fb2f583"
+  },
+  "adoption_delta": "Only author opening status and final adoption provenance; review publication note plus one CR+m -> literal TeX backslash-rm format repair in RFC3. No mathematics changed.",
+  "review_format_repair": {
+    "section": "RFC3",
+    "count": 1,
+    "replacement": "CR followed by m -> literal TeX backslash-rm",
+    "frozen_sha256": "3b93fb9e29894058ad5a35c7b21431cb724dce631f2c766e7018667fef3d2d30"
+  },
+  "root_full_read": [
+    "FC author 341 lines",
+    "RFC non-author review 167 lines",
+    "41f8 intake 219 lines",
+    "CM intake 192 lines",
+    "CP author 264 lines",
+    "CP review 115 lines",
+    "CP peer review 176 lines"
+  ],
+  "archived_source_objects": [
+    {
+      "path": "input/full-cubic-sources/cm/audit-complete-mask-relative-calibration.md",
+      "scratch_source": "audit-native/cm1a3d/audit-complete-mask-relative-calibration.md",
+      "publication_delta": "Exact byte copy.",
+      "bytes": 15034,
+      "lines": 192,
+      "sha256": "53a9be7ebbec1f660162a7c483d55f3f093b599c9d96d8a56952ef7fb2b74d8c",
+      "blob": "cf3704029b7fbc20ddcfa94588ed3badd5b7e4f8"
+    },
+    {
+      "path": "input/full-cubic-sources/cm/source-metadata.json",
+      "scratch_source": "audit-native/cm1a3d/source-metadata.json",
+      "publication_delta": "Exact byte copy.",
+      "bytes": 1483,
+      "lines": 42,
+      "sha256": "66812e99d238929b65108a29bd53001c148fd6d2a14113fd7ac5e352537e1b45",
+      "blob": "8145c18d8b50f6c021ab6a45d8f2f062b1532525"
+    },
+    {
+      "path": "input/full-cubic-sources/41f8/source-audit-memo.md",
+      "scratch_source": "audit-old/latest41/source-audit-memo.md",
+      "publication_delta": "Two CR+m occurrences in I41.5 replaced by literal TeX backslash-rm; formatting only, no mathematics changed.",
+      "bytes": 20667,
+      "lines": 219,
+      "sha256": "ab00496ee387baace57363c49d33140eccedbb080ff094ddffd89c5e64bb1d4a",
+      "blob": "e0fd2f1c79a6a79de2535d966fa09eb27bea6f2d"
+    },
+    {
+      "path": "input/full-cubic-sources/41f8/metadata.json",
+      "scratch_source": "audit-old/latest41/metadata.json",
+      "publication_delta": "Exact byte copy.",
+      "bytes": 952,
+      "lines": 30,
+      "sha256": "a160b966ae833bbd9d04976096e29d1db1e9ac3b8e9c17626d00cf7ea13537db",
+      "blob": "405ea0a1adbfb65c3510920956209d89db310ce2"
+    },
+    {
+      "path": "input/publication-batch31.json",
+      "scratch_source": "batch31-publication.json",
+      "publication_delta": "Exact byte copy.",
+      "bytes": 5881,
+      "lines": 134,
+      "sha256": "4fa0be3305b7e0e11e7bf4d45c5ae68bf4f15d1f035d9be4ae9b65360ba21df5",
+      "blob": "d3547f87e2681e566c87ee2649fa154c01ab52fa"
+    }
+  ],
+  "intake_format_repair": {
+    "path": "input/full-cubic-sources/41f8/source-audit-memo.md",
+    "original_CR_offsets": [
+      13156,
+      13553
+    ],
+    "replacement": "CR followed by m -> literal TeX backslash-rm",
+    "frozen_sha256": "ab00496ee387baace57363c49d33140eccedbb080ff094ddffd89c5e64bb1d4a"
+  },
+  "own_finite_inputs": [
+    {
+      "path": "work/normal-ordered-kernel-notes.md",
+      "scope": "Previously full author and independent NK review; NK3 reused, not a fresh full primary audit.",
+      "bytes": 21442,
+      "lines": 527,
+      "sha256": "97d7b2febbdd6d31fa9669060573a44573bd4aa1bf7dcc559b03f9d814cd29d2",
+      "blob": "e4a9eca0aedf192fd9c89cd0ad86eaf42a26c2dd"
+    },
+    {
+      "path": "work/top-degree-coercivity.md",
+      "scope": "Previously full author and review; RFC directly reopens TC1–14 including the complete TC3 proof.",
+      "bytes": 14921,
+      "lines": 374,
+      "sha256": "21010b565ec1abc29e9fa604f21c32d80767951c5ebc92475265adf8db4d652c",
+      "blob": "be7bca1c15dbf8e7068a0b2c58477f6137893e6f"
+    }
+  ],
+  "CM_source_metadata": {
+    "commit": "1a3d3e4fae42f2d101a6b576231a76204ea5b7a9",
+    "repository": "ACACIA0047/ising-model",
+    "path_prefix": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/",
+    "files": [
+      {
+        "file": "bulk-gaussian-reveal-calibration.md",
+        "bytes": 24237,
+        "lines": 484,
+        "sha256": "4940a7679536b0299ad182814154d2081247eb3775b2425e683ae11775a9e3ef",
+        "git_blob": "eb575b39fb8f9db4639bf9d0ea74ca6b9e3471cb"
+      },
+      {
+        "file": "complete-mask-cubic-gain.md",
+        "bytes": 22876,
+        "lines": 392,
+        "sha256": "046245ff4b54a512739b47fbade1ccceccee9ba16d83e073c3e19d2144558e3e",
+        "git_blob": "928d5da185b7ce6eddb3fa32dbb8e68ee253c194"
+      },
+      {
+        "file": "complete-mask-relative-calibration.md",
+        "bytes": 16153,
+        "lines": 353,
+        "sha256": "c44c03083b21087cbb738d42844ded00d8d49df949ffed6a9e741e17c6e4184f",
+        "git_blob": "5d294317a0bbc247aebcc3e14108e584c2c64622"
+      },
+      {
+        "file": "rare-three-site-selfsource-calibration.md",
+        "bytes": 16990,
+        "lines": 318,
+        "sha256": "54f4fae64e0051aef190be9fe3dbf89eda43398872fdc9893ff05958f0bb5b61",
+        "git_blob": "dd00307533bbee8818ddef0743aa6a9aa72fa120"
+      },
+      {
+        "file": "review-complete-mask-relative-calibration.md",
+        "bytes": 12735,
+        "lines": 165,
+        "sha256": "0725c4be2b3b4840f7c5bcff6ab20ecf0708f8a47ac879b18ea2e92c390cc3eb",
+        "git_blob": "26c5b8b485227400b2f7607ecc891777c56d5586"
+      }
+    ]
+  },
+  "CG_RT_source_metadata": [
+    {
+      "file": "review-rare-three-site-selfsource-calibration.md",
+      "bytes": 9787,
+      "lines": 126,
+      "sha256": "ed84a5458f4286c0e596428a5f83497324f2dd28129dd418d5932b1fa03bdd36",
+      "blob": "0987c1b26f1b41f712e096a5d7d819550240fc4b"
+    },
+    {
+      "file": "rare-three-site-selfsource-calibration.md",
+      "bytes": 16990,
+      "lines": 318,
+      "sha256": "54f4fae64e0051aef190be9fe3dbf89eda43398872fdc9893ff05958f0bb5b61",
+      "blob": "dd00307533bbee8818ddef0743aa6a9aa72fa120"
+    },
+    {
+      "file": "complete-mask-cubic-gain.md",
+      "bytes": 22876,
+      "lines": 392,
+      "sha256": "046245ff4b54a512739b47fbade1ccceccee9ba16d83e073c3e19d2144558e3e",
+      "blob": "928d5da185b7ce6eddb3fa32dbb8e68ee253c194"
+    },
+    {
+      "file": "review-complete-mask-cubic-gain.md",
+      "bytes": 19476,
+      "lines": 180,
+      "sha256": "7633e4faf7050559b1a0dd0012f0d59ce198619c7888aaf0bc37fffbba7ff7b4",
+      "blob": "fc1436fca82e3635e1dd414e9f233e760cacaa4d"
+    }
+  ],
+  "CP_source_metadata": [
+    {
+      "file": "conditional-boundary-projection-continuity.md",
+      "ref": "0114906b853b3c24112d5ec7b465352d0a11ee36",
+      "blob": "6502f046c222f34dda3718408c8605705b318bc5",
+      "bytes": 17943,
+      "lines": 264,
+      "sha256": "6dcc76c4f087674251768dcb9741a857ebd8a70391d3442b89b1113e4e63871b",
+      "verified_blob": "6502f046c222f34dda3718408c8605705b318bc5"
+    },
+    {
+      "file": "review-conditional-boundary-projection-continuity.md",
+      "ref": "0114906b853b3c24112d5ec7b465352d0a11ee36",
+      "blob": "8194bd713f80324abc4cc8d76b283f2868547da2",
+      "bytes": 11455,
+      "lines": 115,
+      "sha256": "a3f40193b61af6b75b3a924712ac0b66c03dfa746b9f3508ca021548bbb060cc",
+      "verified_blob": "8194bd713f80324abc4cc8d76b283f2868547da2"
+    },
+    {
+      "file": "review-conditional-boundary-projection-peer.md",
+      "ref": "0114906b853b3c24112d5ec7b465352d0a11ee36",
+      "blob": "38f6cfb57f98f9cbb134b83b75293793b50c2253",
+      "bytes": 15576,
+      "lines": 176,
+      "sha256": "3053f5e1ccf3d35196930e82468d671d05495867e97913e13cb7a9b063d58d2a",
+      "verified_blob": "38f6cfb57f98f9cbb134b83b75293793b50c2253"
+    }
+  ],
+  "reader_scope": "Each full peer proof/review read belongs to its named intake investigator; root reads all final intake memos, FC author/review and CP author/two reviews. RFC1 and the intake tables delimit historical imports.",
+  "preparation_main": "c3f7add0236531688e29a4e6b82e1539f11e8cf4",
+  "preparation_tree": "b843386ab38a78c1c675c336786bbb3cdc7ea880",
+  "previous_own_commit": "afe0813aab4d192045ac4be10507fa44b4309180",
+  "concurrent_paths_inventory_only": [
+    "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/CATALOG.md",
+    "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/ENTRY.md",
+    "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/input/peer-audits/defect-047b-source-manifest.json",
+    "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/input/peer-audits/ising-3.3.5-open-estimates-67c8b2c.txt",
+    "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/input/peer-audits/ordinary-fold-parent-source-sync.json",
+    "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/input/research-plan.json",
+    "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/input/sources/defect-047b-scope-audit.json",
+    "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/input/sources/finite-twist-affinity-obstruction.json",
+    "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/input/sources/fixed-count-source-comparison-audit.json",
+    "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/input/sources/late-peer-cubic-and-accepted-entropy-audit.json",
+    "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/input/sources/ordinary-fold-connector-defect-interface.json",
+    "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/output/ordinary-fold-continuation-2026-10-08.json",
+    "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/output/ordinary-fold-continuation-2026-10-08.md",
+    "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/output/status.md",
+    "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/defect-047b-scope-audit.md",
+    "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/finite-twist-affinity-obstruction.md",
+    "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/fixed-count-source-comparison-audit.md",
+    "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ordinary-fold-connector-defect-interface.md",
+    "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/review-defect-twist-relative-entropy.md",
+    "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/review-finite-twist-affinity-obstruction.md",
+    "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/review-fixed-count-source-comparison-audit.md",
+    "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/review-ordinary-fold-connector-defect-interface.md"
+  ],
+  "open": [
+    "positive actual fourth amplitude",
+    "complete posterior degree tail",
+    "all-strength complete cubic upper",
+    "actual conditional-boundary approximation",
+    "fixed-power full field F",
+    "SCT"
+  ]
+}

@@ -2,7 +2,41 @@
 
 第一阶段固定接续记录：[九个已发布批次与原始开放前沿](continuation-2026-10-07.md)；[逐批实际父提交、完整树核验和文件哈希](continuation-publication-2026-10-07.json)。[272d7a69 来源核查](../input/concurrent-refresh-272d7a69.md)和 [52d694c8 新批次核查](../input/concurrent-refresh-52d694c8.md)保留各自固定时间的来源及缺口。后续最新结果置于本页前端；以下历史状态与较旧待办以明确的后继证明为准。
 
-更新：2026-10-07 UTC，EP1–EP23 已完整独审通过：原临界固定耦合、完整宏观源、真实分隔面上的逐记录树型比较无统一常数，高分支 comb 仍有该障碍；所列原记录的概率／熵却指数衰减，平均 count-entropy 路线保持开放。BC 的正密度尺度全部点对分离、BL/PS/CR 和既有条件三次预测结论保持各自明确范围。**原始联合问题尚未解决。** 完整题面见 [input/problem.md](../input/problem.md)，七个原有 unit 的接续核对见[只读记录](../input/resume-2026-10-07.md)，本批来源及并发边界见[两次完整核查](../input/component-entropy/README.md)。其他 unit 地位平等且只读。
+更新：2026-10-07 UTC，FC1–FC25 已完整独审通过：实际原 bulk Gaussian mask 上的完整三次增益≤Cα³VarX，所有大实N、N/λ_N≤α≤α₀，对任意非负ℓ¹线性源和全部mask-dependent系数成立；上界不依赖Binder率。EP逐记录障碍、BC全部点对分离及BL/PS/CR保持其明确范围。**原始联合问题尚未解决。** 完整题面见 [input/problem.md](../input/problem.md)，七个原有unit接续见[只读记录](../input/resume-2026-10-07.md)，本批[来源与并发边界](../input/full-cubic-source-audit.md)及[条件边界新缺口](../input/conditional-boundary-intake-0114906b.md)已归档。其他unit地位平等且只读。
+
+## 最新实际预测结果：完整原 bulk mask 的全部三次上界
+
+[FC1–FC25](../work/full-mask-cubic-upper-budget.md)与[全文独审](../work/review-full-mask-cubic-upper-budget.md)控制原三维 bulk Gaussian 独立观测集合上的全部三次预测。令 λ_N=(G*w_N)(0)，原观察概率为 π_x=(αw_N(x)/λ_N)/(1+αw_N(x)/λ_N)。对每个实际 mask 分别优化，允许系数任意依赖其完整几何；对任意确定性非负ℓ¹线性目标X，
+
+\[
+0\le\mathcal Q_{\le3,N,\alpha}(X)-\mathcal Q_{\le1,N,\alpha}(X)
+\le C\alpha^3 EX^2,
+\qquad N\ge N_0,\quad N/\lambda_N\le\alpha\le\alpha_0.
+\]
+
+这覆盖所有充分大的实N，常数不依赖目标系数。α_N=N^(−1/4)最终处于该区间，因而完整增益≤CN^(−3/4)EX²。无需两点幂律、Riesz极限或Binder率；原实际IR、χ增长、Gaussian势比较等已审输入保留精确来源。
+
+关键的原mask平均不是只有一个三阶项：
+
+\[
+E_{\mathscr B}\|(G_{\mathscr B}-I)F_{\mathscr B}\|^2
+\le(\kappa^3+\beta_{\rm row}\kappa)EX^2,\qquad
+\kappa\le\alpha,\quad\beta_{\rm row}\le C\alpha N/\lambda_N.
+\]
+
+重复指标产生真实的Bernoulli方差项，恰好解释强度下限。完整三次Schur补由既有TC控制，带符号回归的正系数包络使其可由该行平方控制；未强制点的CG好事件给原mask坏事件O(α³)预算。全程直接比较同一个完整mask中的投影，不需要从删除后验损失转移次数最优值。
+
+对于原方差规范Gaussian自源，结合同行CG/CM的指定三次方向可得
+
+\[
+c\alpha^3B_N^2\le\mathfrak G_{N,\alpha}
+\le\mathcal Q_{\le3,N,\alpha}-\mathcal Q_{\le1,N,\alpha}
+\le C\alpha^3.
+\]
+
+左侧保留其Binder-rate前提；右侧不是相对B_N²上界。有限外盒→固定尺度ℓ¹源→观测窗口→全实尺度的次序完整保留。原完整非线性posterior的O(α²)界没有据此改成O(α³)，更高次数尾、任意小强度的一致三次界、实际正B_N和原F/SCT仍未证明。
+
+[CG/RT与CM完整来源intake](../input/full-cubic-source-audit.md)和[精确manifest](../input/full-cubic-source-manifest.json)已归档。[同期条件边界来源核查](../input/conditional-boundary-intake-0114906b.md)进一步区分：BL保留完整声明目标的后验，却仍需retained record到固定有限加噪坐标的真实逼近，才能传递所需条件Markov信息。FC只处理三次部分，未预支该下一步。
 
 ## 最新电流结果：固定耦合的真实分隔面与剩余平均预算
 
