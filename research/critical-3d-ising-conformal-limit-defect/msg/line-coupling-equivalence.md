@@ -1,0 +1,11 @@
+# Line coupling equivalence record
+
+Research date: 2026-10-08. Lacia derived the [complete-configuration theorem](../work/line-coupling-equivalence.md) from the new all-background energy bound. The [independent review](line-coupling-equivalence-review.md) by `finite_audit`, including a separate conditional-measure check, passed.
+
+The proved statement is exact: for two canonical critical coupling fields differing only on the disjoint rung row, their complete Gibbs laws are mutually absolutely continuous precisely when the coupling differences belong to \(\ell^2(\mathbb Z)\); otherwise they are mutually singular. In the finite-norm case, each entropy is bounded above and below by fixed positive constants times the squared norm, and the negative logarithm of affinity has the same comparison.
+
+The upper bound uses the summable \(|i-j|^{-2}\) energy covariance along every admissible interpolation. Finite truncations are Cauchy in total variation, and uniqueness identifies their actual canonical limit. The lower bound conditions on one parity of row endpoints: the selected spins are independent Bernoulli variables given their complement, and uniform finite energy supplies a convexity lower bound. It does not require an infinite conditional product theorem.
+
+The audit checked the two entropy constants, the factor one-half from the parity choice, the affinity disintegration when the complementary marginals differ, and the lower semicontinuity argument needed for reverse absolute continuity. The same conditional argument gives a lower bound on the row-energy Fisher quadratic form, making it uniformly equivalent to the \(\ell^2\) norm. The full-state singularity conclusion remains separate from the sparse-profile absolute-continuity theorem on a physical slab.
+
+The full-state detection scale for a long constant-amplitude segment is therefore exactly \(N^{-1/2}\), without a central limit theorem. This sharpens the comparison with the much wider amplitude window in which a complete midpoint plane remains indistinguishable. The final example explicitly restricts divergent-norm literal flips to the full-strength straight background. No numerical check or previously completed proof check was repeated.
