@@ -1,0 +1,59 @@
+{
+  "status": "PASS",
+  "harnack_comparisons": 24010,
+  "normalized_comparisons": 22834,
+  "source_star_lower_comparisons": 24010,
+  "chain": [
+    {
+      "gap": 1,
+      "physical": "1/4",
+      "augmented_collision": "7/16",
+      "ratio": "7/4"
+    },
+    {
+      "gap": 2,
+      "physical": "1/16",
+      "augmented_collision": "5/32",
+      "ratio": "5/2"
+    },
+    {
+      "gap": 3,
+      "physical": "1/64",
+      "augmented_collision": "13/256",
+      "ratio": "13/4"
+    },
+    {
+      "gap": 4,
+      "physical": "1/256",
+      "augmented_collision": "1/64",
+      "ratio": "4"
+    },
+    {
+      "gap": 5,
+      "physical": "1/1024",
+      "augmented_collision": "19/4096",
+      "ratio": "19/4"
+    },
+    {
+      "gap": 6,
+      "physical": "1/4096",
+      "augmented_collision": "11/8192",
+      "ratio": "11/2"
+    }
+  ],
+  "normalized_monotonicity_counterexample": {
+    "spoke_tanh": "1/4",
+    "added_pair_tanh": "3/4",
+    "old_q": "1/128",
+    "new_q": "1229312/20151121",
+    "old_p": "1",
+    "new_p": "38416/758641"
+  },
+  "unproved_stronger_g_candidate_failure": null,
+  "independent_fusion_review": {
+    "seed": 71043,
+    "finite_graph_count": 48,
+    "rectangle_count": 3
+  },
+  "scope": "Exact finite checks only; no critical estimate or scaling-limit theorem."
+}
