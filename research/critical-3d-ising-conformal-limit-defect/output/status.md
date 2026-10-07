@@ -272,7 +272,7 @@ For the finite segment source \(\mathcal B_N=2\beta_c\sum_{k=-N}^N\alpha_{q_k}\)
 +16K_{\rm IR}^2\log(2N)\right].
 \]
 
-The proof uses positive transfer on finite symmetric strips, then passes through finite observed spin sets before exhausting the physical plane. It requires no unproved infinite-slice Markov property. This controls the quadratic entropy and affinity response; the finite-amplitude remainder depends on \(N\). An exact entropy decomposition retains a nonnegative conditional-orientation residual, shown nonzero in a literal cube. No uniform finite-amplitude full-spin or Perron overlap is proved.
+The proof uses positive transfer on finite symmetric strips, then passes through finite observed spin sets before exhausting the physical plane. It requires no unproved infinite-slice Markov property. This controls the quadratic entropy and affinity response; its Taylor remainder depends on \(N\). An exact entropy decomposition retains a nonnegative conditional-orientation residual, shown nonzero in a literal cube. Unit-strength full-spin or Perron overlap remains unproved.
 
 The subsequent [growing-segment amplitude theorem](../work/finite-segment-amplitude.md) controls that remainder in an explicit shrinking amplitude window. Allocation association puts a centered one-row energy sum below the corresponding two-row vector sum in convex order, so the vector's all-order moment bounds transfer to the segment score. With an explicit \(L_N\asymp\sqrt N\), and \(|\theta|L_N\le1/4\), the complete physical slice laws satisfy
 
@@ -282,6 +282,29 @@ J(P_{\theta,N},P_0)
 \]
 
 Both entropy directions and affinity have explicit bounds. At \(\theta_N=t/L_N\), \(|t|\le1/4\), this gives \(\limsup J\le15t^4\) and \(\liminf\mathcal A\ge(1+4t^4)^{-1/2}>0\). For \(\theta_N=N^{-3/4}\), symmetric entropy is \(O(N^{-1})\) and total variation is \(O(N^{-1/2})\). These bounds observe the full physical plane, not an allocation projection. The window does not include a unit-strength change on an arbitrarily long segment and does not settle the entire-line overlap or second inverse-gap endpoint.
+
+The [conditional reflection-positive theorem](../work/segment-slice-decoupling.md) improves the fixed-normalized-amplitude remainder to zero. For a positive half-space insertion \(F\), reflection positivity on the shared physical plane gives
+
+\[
+\mathbb E[F(F\circ\vartheta)\mid\mathscr P]
+\ge \mathbb E[F\mid\mathscr P]^2,
+\qquad
+\mathcal A(Q_F,P_0)
+\ge\frac{\mathbb EF}{\sqrt{\mathbb E[F(F\circ\vartheta)]}}.
+\]
+
+Here \(Q_F\) is the plane marginal of the normalized paired insertion. This inequality retains the complete physical orientations and assumes no conditional independence of the infinite half-spaces. Allocation association makes the two half-segment scores' Hoeffding covariance kernel nonnegative. Hölder interpolation in that kernel transfers their covariance \(O(\log N/N)\) to an exponential-covariance estimate, proving that plane total variation and both entropy directions vanish at every fixed sufficiently small \(t=\theta L_N\).
+
+The subsequent [Gaussian-determinant estimate](../work/segment-moderate-amplitude.md) extends this result to every fixed \(t\) and to a growing interval. Put \(\overline r_N=\log(2N)/[16(\pi^2/3-1)(2N+1)]\). For every \(c<1/2\), uniformly over
+
+\[
+|t_N|\le c\sqrt{\log(1/\overline r_N)},
+\qquad \theta_N=t_N/L_N,
+\]
+
+the complete physical-plane total variation and symmetric entropy tend to zero, and affinity tends to one. Thus the allowed lattice amplitude reaches a specified interval of order \(\sqrt{\log N/N}\). The determinant keeps a finite matrix's operator norm, which is \(O(\log N/\sqrt N)\), instead of imposing the earlier trace-based exponential radius. No Gaussian assumption about the Ising state is used.
+
+The full Gibbs configuration retains a different response. The associated energy-row central limit theorem gives variance \(\sigma_A^2=\chi_A/b_E^2>0\) for \(B_N/L_N\). At fixed \(t\), full-state total variation tends to \(2\Phi(|t|\sigma_A/2)-1\), and affinity to \(e^{-t^2\sigma_A^2/8}\). If \(|t_N|\to\infty\) inside the displayed interval, full-state total variation tends to one and affinity to zero, while the complete midpoint plane still converges back in both entropy directions. These are finite-source perturbation statements in the original lattice state. The lattice coupling change still vanishes, so unit-strength line displacement, entire-line overlap, and the vector's second inverse-gap endpoint remain open.
 
 ### Smooth bulk response
 
@@ -399,6 +422,8 @@ The finite deformation formula in the bridge note does recover a true lattice \(
 | Boundary-step plane response, transport, and entropy | [Independent written review](../msg/boundary-step-response.md), including the entropy and affinity addendum |
 | Endpoint energy and full physical-slice Fisher response | Independent transfer, conditional-expectation, and orientation audit in [physical-slice report](../msg/physical-slice-response.md) |
 | Controlled amplitude on a growing segment | Convex-order, exponential remainder, and two-direction entropy audit in [amplitude report](../msg/finite-segment-amplitude.md) |
+| Complete physical-plane decoupling | Independent [covariance and conditional-RP audit](../msg/segment-rp-covariance-review.md) and [written-theorem review](../msg/segment-slice-decoupling-review.md) |
+| Growing normalized amplitude and full-state response | Independent [determinant, uniform-rate, entropy, and likelihood review](../msg/segment-moderate-amplitude-review.md) |
 | Four-smooth-leg deletion and dilution response | Primary-source and one-bond audit in [literature report](../msg/bulk-nongaussian-literature.md); separate [window proof review](../msg/smooth-bulk-response-review.md) |
 | Four-smooth-leg allocation certificate | Independent six-partition, conditional reveal, pivot, and FK audit in [allocation bridge report](../msg/smooth-bulk-allocation.md) |
 | Source-window lower bound and growing allocation block | [Local-star review](../msg/star-response-lower.md), [window and scaling review](../msg/collective-response-transfer-review.md), and [block audit](../msg/allocation-collective-lower.md) |
@@ -421,6 +446,6 @@ The growing partition-ratio loss has been bypassed for the actual straight vecto
 
 The planar free energy is now controlled between a perimeter lower bound and a perimeter-times-logarithm upper bound; arbitrary closed loops have an upper bound of order length times its squared logarithm. The extra logarithm is removed for loops on dilates of fixed coordinate surface complexes, but remains in the general oblique geometry. Exact composition makes these bounds usable for finite changes in arbitrary critical signed backgrounds. The planar prism estimate and translated allocation transport both encounter a one-dimensional restriction of the bulk propagator. Proving summability of that restriction, or improving the geometric comparison without it, is a concrete common frontier; its finiteness is not inferred from the current infrared bound. The necessity of the extra logarithm in the unrestricted nonplanar construction is not established.
 
-The four-smooth-leg bridges now supply actual normalized comparisons and polynomial collective lower bounds. What remains missing is a lower bound that stays positive at the critical normalization. The positive-packet ceiling excludes refinements of the existing single-hub or local-star response seeds, even with zero dilution error. The localized current theorem permits a collective occupation sum, but the stronger seed now proves a susceptibility-scale denominator in source-containing windows; their exact-divisor product certificate also vanishes. Thin or source-excluding windows, genuinely stronger separated fourth-deficit seeds, and sharper critical control of the gluing error retain their own unresolved scope. A stronger actual response estimate is another possible route. The original moment convergence, full law, and conformal requirements remain additional obligations. The local classification rules out every fixed finite-range ordinary random-field interpretation of the displacement probe, so future shape matching must specify the permitted renormalized object. The physical-slice response is now controlled through amplitudes of order \(N^{-1/2}\), while unit-strength shifts, orientation transport over the entire line, and the second inverse-gap endpoint remain open.
+The four-smooth-leg bridges now supply actual normalized comparisons and polynomial collective lower bounds. What remains missing is a lower bound that stays positive at the critical normalization. The positive-packet ceiling excludes refinements of the existing single-hub or local-star response seeds, even with zero dilution error. The localized current theorem permits a collective occupation sum, but the stronger seed now proves a susceptibility-scale denominator in source-containing windows; their exact-divisor product certificate also vanishes. Thin or source-excluding windows, genuinely stronger separated fourth-deficit seeds, and sharper critical control of the gluing error retain their own unresolved scope. A stronger actual response estimate is another possible route. The original moment convergence, full law, and conformal requirements remain additional obligations. The local classification rules out every fixed finite-range ordinary random-field interpretation of the displacement probe, so future shape matching must specify the permitted renormalized object. The complete physical slice now decouples from sources in an amplitude interval of order \(\sqrt{\log N/N}\), while unit-strength shifts, orientation transport over the entire line, and the second inverse-gap endpoint remain open.
 
 Neighboring units were consulted read-only. The source-star lower estimate was adopted with explicit credit and an independent current derivation; other deletion-clock and sparse-bond interfaces were audited within their stated scope rather than imported as non-Gaussianity results. External inputs are identified in the individual notes. The [coordination record](../msg/research-direction.md) preserves assignments, decisions, and the next research step. The active research goal remains open.

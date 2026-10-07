@@ -175,6 +175,8 @@ The slice density is \(\mathbb E[e^{\theta\mathcal B_N}\mid\mathscr P]/\mathbb E
 
 The subsequent [finite-amplitude theorem](finite-segment-amplitude.md) gives an explicit remainder through the scale \(|\theta|\le cN^{-1/2}\), using convex-order moment bounds for the energy score. It controls both physical-slice entropy directions and affinity in that window. It does not extend the estimate to a unit-strength shift of an arbitrarily long segment.
 
+The later [conditional reflection-positive argument](segment-slice-decoupling.md) proves that the entire physical-plane law converges back in total variation and both entropy directions at fixed normalized amplitude. Keeping the Gaussian comparison's finite matrix norm then gives [uniform decoupling](segment-moderate-amplitude.md) through an explicit interval of order \(\sqrt{\log N/N}\). Neither argument requires the infinite-slice Markov property or a tilted-state energy covariance bound.
+
 ## What complete allocation retains
 
 On a finite folded graph \(H=(W,E)\), write \(\alpha=\sigma\tau\) and retain \(s=\sigma\), so \(\tau_a=\alpha_as_a\). The full law has the exact decomposition
@@ -367,7 +369,7 @@ Therefore data processing bounds full observed spin entropy by the entropy of th
 
 The annealed probability that two sites lie in one color-FK cluster is \(S(a,b)+T(a,b)=L_h(a,b)\), the normalized original intralayer spin correlation. For the critical fold it is bounded by \(G_c\). This fact does not yet bound the change of the trace partition between coupled allocation domains. In particular, a two-contact event need not consist of independent arms, and comparison through hybrid color domains must retain its normalization. The present work obtains no such entropy estimate.
 
-The controlled result is consequently the actual energy susceptibility (4), the logarithmic full physical-slice Fisher response (7), and the conditional-color bounds (14)–(21). The finite-amplitude physical overlap and the vector's second inverse-gap endpoint still require information beyond allocation affinity. No continuum Ward generator or non-Gaussian bulk conclusion is inferred.
+The controlled result of this note is the actual energy susceptibility (4), the logarithmic full physical-slice Fisher response (7), and the conditional-color bounds (14)–(21). The subsequent decoupling theorems cover the shrinking amplitude interval specified above. Unit-strength physical overlap and the vector's second inverse-gap endpoint still require further information. No continuum Ward generator or non-Gaussian bulk conclusion is inferred.
 
 ## Review
 

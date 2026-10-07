@@ -4,6 +4,8 @@ Research date: 2026-10-08. This note upgrades the logarithmic Fisher estimate of
 
 The proof has two steps. Allocation association places a centered energy sum below a vector sum in convex order, transferring the existing all-order moments. An explicit conditional exponential-tilt estimate then controls the remainder beyond the slice's linear score. No Taylor remainder with an unspecified dependence on \(N\) is used in the final bound.
 
+The later [physical-slice decoupling theorem](segment-slice-decoupling.md) improves the nonzero limiting remainder here to convergence in total variation and both entropies. Its [determinant extension](segment-moderate-amplitude.md) reaches a specified amplitude interval of order \(\sqrt{\log N/N}\). The convex-order bounds below remain inputs to those proofs.
+
 ## Convex order for the energy source
 
 Use the allocation variables \(\alpha=2I-1\), the adjacent rows \(p_k,q_k\), and
