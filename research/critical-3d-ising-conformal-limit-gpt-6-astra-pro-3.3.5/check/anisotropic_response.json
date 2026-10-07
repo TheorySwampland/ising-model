@@ -1,0 +1,48 @@
+{
+  "status": "exact finite-volume algebra; no critical-limit claim",
+  "graph": {
+    "boundary": "free",
+    "side": 2,
+    "vertex": 8,
+    "edge": 12
+  },
+  "base_beta": "log(2)/2 (not beta_c)",
+  "weight": "2**number_of_agreeing_edges",
+  "configuration_count": 256,
+  "integer_partition_sum": 36450,
+  "mean_energy": "76/15",
+  "energy_variance": "4352/225",
+  "axis_energy_covariance": [
+    [
+      "2816/675",
+      "256/225",
+      "256/225"
+    ],
+    [
+      "256/225",
+      "2816/675",
+      "256/225"
+    ],
+    [
+      "256/225",
+      "256/225",
+      "2816/675"
+    ]
+  ],
+  "observable": {
+    "E": {
+      "linear_path_second_derivative": "-16384/1125",
+      "bent_path_second_derivative": "1792/375",
+      "thermal_contact_difference": "4352/225",
+      "fixed_expectation_surface_curvature": "32/85"
+    },
+    "M2": {
+      "linear_path_second_derivative": "-57245696/455625",
+      "bent_path_second_derivative": "-13308416/455625",
+      "thermal_contact_difference": "976384/10125",
+      "fixed_expectation_surface_curvature": "55904/85815"
+    }
+  },
+  "distinct_finite_volume_curvature": true,
+  "assertion_status": "all exact assertions passed"
+}

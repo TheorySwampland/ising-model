@@ -1,0 +1,44 @@
+{
+  "status": "all exact matrix, Wick, and normalized-response assertions passed",
+  "graph": "three-vertex path, J12=J23=1, auxiliary b=4",
+  "physical_m": "tanh(1)",
+  "covariance_C": [
+    [
+      "15/56",
+      "-1/14",
+      "1/56"
+    ],
+    [
+      "-1/14",
+      "2/7",
+      "-1/14"
+    ],
+    [
+      "1/56",
+      "-1/14",
+      "15/56"
+    ]
+  ],
+  "noncommuting_direction_matrix": true,
+  "conditional_affine_or_curved_check_count": 16,
+  "spin_third_cumulant_coefficient_by_m_power": {
+    "0": "1",
+    "2": "-2",
+    "4": "1"
+  },
+  "omitted_contact_error_coefficient_by_m_power": {
+    "0": "2/7",
+    "1": "-1/7",
+    "3": "1/7",
+    "4": "-2/7"
+  },
+  "omitted_contact_error_factored": "(1-m^2)*(2*m^2-m+2)/7 > 0 for |m|<1",
+  "null_b_score_third_cumulant_coefficient_by_m_power": {
+    "0": "31/56",
+    "1": "-1/14",
+    "2": "-31/56",
+    "3": "1/14"
+  },
+  "null_b_score_third_cumulant_factored": "(1-m^2)*(31-4*m)/56 > 0 for |m|<1",
+  "null_b_score_with_contact": "zero exactly"
+}
