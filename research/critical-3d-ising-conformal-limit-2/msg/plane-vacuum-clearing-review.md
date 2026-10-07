@@ -139,3 +139,35 @@ The complete preceding review was read and its 22,291 bytes are retained verbati
 * **Strength, threshold, and scope.** Since \(M_{R,L}\le M_{R,\infty}\), both differences in (36) have the displayed sign. Each integrand or event indicator agrees off the escape event and is bounded by one, proving the bounds simultaneously for every strength and threshold, including zero. The zero-contact bound uses \(M_{R,\infty}\ge1\). Uniformity in endpoints passes to every deterministic endpoint mixture. The normalization stays \(a_R=(R+1)/\chi_R\), with no factor depending on patch size.
 
 The resulting patch error remains valid before a strength or threshold limit, and hence permits \(L\to\infty\) after the source-scale limit. It does not establish a lower tail away from zero for \(a_RM_{R,\infty}\), vanishing of its limiting Laplace transform at increasing strength, or interchange of those two limits. All claims in (31)–(36) pass with these restrictions.
+
+## Adjacent-plane comparison supplement, 2026-10-08
+
+Reviewer: Lacia. Verdict: **PASS for equations (37)–(42), including the conditional support law, adaptive exploration, exponential bound, original-law passage, and iteration limit.** The complete updated [main proof](plane-vacuum-clearing.md), including all preceding text and equations (1)–(42), was read at SHA-256 `8d80f7cf3aca270092181ac4cd76d2e8f17105500ac48ffd18a300f51e3ee19e`, Git blob `f82e86916031952d559b9c0ed3f1ef12d5e70412`. The new argument was independently checked from the finite current weights before reviewing the saved proof. No mathematical correction is required.
+
+The complete preceding review was read and its 26,984 bytes are retained verbatim, including every historical manuscript hash. This supplement freshly audits the adjacent-plane lemma and its deductions. Its infinite-state passage uses the already reviewed full-count convergence and localization in (32)–(35), which were reread in the complete manuscript. No new external theorem, numerical checker, or simulation was used.
+
+* **Parity-conditioned support, (38).** Once both complete parity fields are fixed, the remaining current weights factor independently over edges and current colors. The normalizers are exactly \(\cosh\beta\) for even counts and \(\sinh\beta\) for odd counts. An odd count forces its edge open. When both counts are even, their probability of both being zero is \(\cosh^{-2}\beta\), so the union-support bit is Bernoulli with parameter \(q=\tanh^2\beta\). These bits are independent on all nonforced edges. Revealing every nonmatching support bit therefore leaves the nonforced matching bits independent with the same parameter. This retains every positive even occupation and the original source constraints.
+
+* **Complete exploration and matching count, (39).** Closing the discovered set under all known open edges, then testing a fresh matching edge leaving that set, reveals exactly the marked component when exploration ends. An untested edge with both endpoints already discovered cannot add a vertex. The rectangular-box hypothesis supplies a distinct lower mate for every upper slice vertex and conversely.
+
+    If a reached upper vertex has no lower mate in the final component, its matching edge cannot be forced open or previously tested from a reached lower endpoint. It must have generated one counted upper-initiated test, necessarily a failure. Every remaining reached upper vertex injects into the final lower contact set. Hence \(M_{j+1}^H\le N+M_j^H\). Each counted success reaches a distinct lower mate, proving \(S\le M_j^H\). The proof does not assume that the final contact set was chosen independently of the tests.
+
+* **Adaptive martingale and exponent, (37), (40).** The next edge and its initiating side are selected before its outcome is exposed. In the full exploration filtration, a counted test multiplies \(Z\) by \(2^{-X}/(1-q/2)\), whose conditional expectation is one. Other tests leave \(Z\) unchanged. There are at most \(|\mathcal E_j|\) tests, and keeping the martingale constant afterward handles the random terminal count.
+
+    On the stated bad event, the two matching inequalities imply
+    \[
+    N\ge(1-\alpha)n,\qquad
+    S\le\frac{\alpha}{1-\alpha}N=\frac q2N.
+    \]
+    Therefore \(Z_{\rm final}\ge e^{c_q(1-\alpha)n}\). The nonnegative-martingale maximal inequality proves the advertised bound. The sign is strict because
+    \[
+    c_q=-\log(1-q/2)-(q/2)\log2
+    >(q/2)(1-\log2)>0.
+    \]
+    The constants are uniform over the conditioned parity fields and revealed nonmatching support, so averaging gives the original \(P_H^{xy,0}\) inequality. Exchanging the two slices gives the reverse bound without changing the source pair or introducing another current.
+
+* **Original infinite law, (41).** Fix the selected radius, endpoints, adjacent heights, and a localization cube containing them. On the event that the complete component stays in that cube, the two contact counts are determined by finitely many edge counts, including the closed component boundary. Equation (33) passes these count laws in total variation. The finite screen and (34) bound the escape error uniformly on an eventual tail of outer boxes; the original infinite law has the same \(O(1/L)\) localization bound. First exhausting the outer box and then increasing the localization cube consequently gives total-variation convergence of the pair of full-plane contact counts. It passes (37) exactly. The constants remain uniform in the original endpoints, so deterministic endpoint mixtures inherit the same result. No current law on a newly sampled localization box is substituted.
+
+* **Iteration and scope, (42).** If every adjacent comparison along \(d\) layers succeeds, the terminal count exceeds \(\alpha^d\) times the starting count. The event in (42) therefore has a first failed comparison. After \(k\) preceding successes its upper count is at least \(\alpha^k n\); the unconditional bound (41), with the ceiling of that threshold, bounds this failure. No independence or conditional restart between layers is needed. Summing over the \(d\) possible first failures gives the first bound in (42), and its largest term gives the second.
+
+The supplement proves an exponential microscopic contact comparison under the actual full sourced-plus-vacuum law. Its factor \(\alpha^d\) deteriorates with distance, so the stated iteration does not give a source-scale normalized lower tail, reciprocal-contact uniform integrability, or an unbiased restart. The normalization \(a_R\) remains unchanged. All claims in (37)–(42) pass within this scope.

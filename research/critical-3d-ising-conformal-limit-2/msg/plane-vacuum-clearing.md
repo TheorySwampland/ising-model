@@ -497,3 +497,110 @@ For the actual spin predictor, the inherited decomposition is \(P_{xy}(B)=H_{xy}
 ## Source and review record
 
 The source pin is c8122636e77087a92b4aa7dbf967804f406776ad. The square-root contact main text has blob 77a199ed444beac95363118679e9e1748b455c94; its companion boundary-gluing main text has blob 499fd5cf5f0b9a1518b6e23476145b1e9da40543. The two main texts and all three accompanying peer reviews were read completely for this batch. The inherited clearing identity was checked directly in current-hit-prediction.md, blob 3c3876178ed92e47961d7ee0aaa6c2ab057ca9da, including its conditional rank-one proof. The native-capacity, decoration and plane-prediction comparisons above use only their relevant stated identities and scope. No old finite checker or current simulation was rerun.
+
+## Adjacent-plane contact comparison
+
+Date: 2026-10-08. This supplement preserves the preceding text and equations (1)--(36) at commit 63e6734131e91ff0ab0048a83d0136f4b908d415. It proves an exponential comparison between contact counts on adjacent planes under the original full sourced-plus-vacuum law. The proof conditions on both exact parity fields and then averages them back; it does not restart the currents on a contracted or punctured graph.
+
+Let \(H=I_1\times I_2\times I_3\subset\mathbb Z^3\) be a finite rectangular box, with nearest-neighbor edges, free boundary, and the same finite coupling \(\beta>0\) on every edge. Let \(j,j+1\in I_1\), and put
+\[
+\Pi_j^H=\{j\}\times I_2\times I_3,\qquad
+\mathcal E_j=\{\{(j,u),(j+1,u)\}:u\in I_2\times I_3\}.
+\]
+Thus \(\mathcal E_j\) is a complete matching between the two entire box slices. This requirement excludes unmatched lateral boundary vertices. For distinct \(x,y\in H\), sample the original pair \(P_H^{xy,0}\), let \(C_x\) be its complete positive-support component, and set \(M_i^H=|C_x\cap\Pi_i^H|\).
+
+**Finite comparison.** Define
+\[
+q=\tanh^2\beta,\qquad
+\alpha=\frac{q}{2+q},\qquad
+c_q=-\frac q2\log2-\log(1-q/2)>0.
+\]
+For every integer \(n\ge1\),
+\[
+\boxed{
+\begin{aligned}
+P_H^{xy,0}(M_{j+1}^H\ge n,\ M_j^H\le\alpha M_{j+1}^H)
+&\le e^{-c_q(1-\alpha)n},\\
+P_H^{xy,0}(M_j^H\ge n,\ M_{j+1}^H\le\alpha M_j^H)
+&\le e^{-c_q(1-\alpha)n}.
+\end{aligned}}
+\tag{37}
+\]
+The constants do not depend on the box, its aspect ratio, the source positions, or the height \(j\). The planes need not separate the two sources.
+
+Write \(\eta_i(e)=n_i(e)\bmod2\), for \(i=1,2\), and condition on both complete parity fields. The admissible fields still satisfy \(\partial\eta_1=\{x,y\}\) and \(\partial\eta_2=\varnothing\). Conditional on these fields, the edge occupations are independent over edges and over the two currents, with
+\[
+P(n_i(e)=k\mid\eta_i)=
+\frac{\mathbf1_{\{k\bmod2=\eta_i(e)\}}\beta^k/k!}
+     {Z_{\eta_i(e)}(\beta)},\qquad
+Z_0(\beta)=\cosh\beta,\quad Z_1(\beta)=\sinh\beta.
+\]
+Consequently the total support edge is forced open if either parity is odd. If both parities are even, it is independently open with probability
+\[
+\boxed{
+P(n_1(e)+n_2(e)>0\mid\eta_1(e)=\eta_2(e)=0)
+=1-\cosh^{-2}\beta=q.
+}
+\tag{38}
+\]
+These statements follow from the full integer current weights; no even occupation is discarded.
+
+Now also reveal the support of every edge outside \(\mathcal E_j\). Regard the forced matching edges as already known open. The only remaining uncertainty consists of independent Bernoulli-\(q\) matching edges. Explore the component of \(x\), closing each discovered vertex set under all known open edges. At each step, choose in a deterministic order an unrevealed matching edge with exactly one discovered endpoint, test it, and add the newly reached known-open component if the test succeeds. An edge whose endpoints are both already discovered need not be tested. Stop when there is no unrevealed matching edge leaving the discovered set. The resulting set is exactly \(C_x\).
+
+Call a test upper initiated when its discovered endpoint lies in \(\Pi_{j+1}^H\) and its lower mate is not yet discovered. Let \(N\) be the number of these tests and \(S\) the number of their successes. Every reached upper vertex whose lower mate is absent from the final component must have initiated one such failed test. Every other reached upper vertex has a distinct mate among the lower contacts. Moreover each successful upper-initiated test discovers a different lower vertex. These two injections prove
+\[
+\boxed{M_{j+1}^H\le N+M_j^H,\qquad S\le M_j^H.}
+\tag{39}
+\]
+Forced matching edges cause no exception: both endpoints of such an edge belong to the component together. Lower-initiated tests may occur between the counted tests and are retained in the exploration history.
+
+Index all exploration tests by \(k\), and let \(N_k,S_k\) count the upper-initiated tests and successes so far. Conditional on the entire preceding exploration, every counted fresh edge still has success probability \(q\). Thus
+\[
+\boxed{Z_k=2^{-S_k}(1-q/2)^{-N_k}}
+\tag{40}
+\]
+is a nonnegative martingale starting at one. At an upper-initiated test its conditional multiplicative mean is
+\((1-q+q/2)/(1-q/2)=1\); at a lower-initiated test it stays unchanged. After exploration ends, keep it constant. The history has at most \(|\mathcal E_j|\) tests.
+
+On the first event in (37), equation (39) gives
+\[
+N\ge(1-\alpha)M_{j+1}^H\ge(1-\alpha)n,\qquad
+S\le\alpha M_{j+1}^H
+\le\frac{\alpha}{1-\alpha}N=\frac q2N.
+\]
+Therefore the terminal \(Z_k\) is at least
+\(\exp(c_qN)\ge\exp(c_q(1-\alpha)n)\).
+The maximal inequality for a nonnegative martingale proves the first bound in (37), still conditional on both parity fields and all revealed nonmatching support. Here \(c_q>0\) follows from
+\(-\log(1-q/2)>q/2>(q/2)\log2\).
+Averaging those original conditional laws proves the stated full-current bound. Interchanging upper and lower in the same exploration proves the second bound. No additional source pair or independent current has been introduced.
+
+For the actual critical infinite-volume statement, return to a selected radius \(R\), \(x\in A_R^+\), \(y\in A_R^-\), and \(P^{xy,0}\). For any integer height \(i\), write
+\[
+\Pi_i^\infty=\{z\in\mathbb Z^3:z_1=i\},\qquad
+M_i=|C_x\cap\Pi_i^\infty|.
+\]
+These counts are finite almost surely by (35). Exhaust by free rectangular boxes containing both sources and both relevant heights. At fixed \(R\) and a fixed localization cube \(\Lambda_{LR}\), the current count convergence (33) passes the complete component whenever it remains inside that cube. The finite screen (32), followed by (34)--(35), makes the escape error \(O(1/L)\), uniformly on an eventual tail of outer boxes. Thus the joint law of \((M_j^H,M_{j+1}^H)\) converges in total variation to that of \((M_j,M_{j+1})\), by first exhausting the outer box and then sending \(L\) to infinity. The cube can be chosen large enough to contain both fixed heights. This is a comparison of observables of the original full current law, not a newly sampled law on the localization cube.
+
+Passing (37) through that joint convergence proves, with \(q=\tanh^2\beta_c\),
+\[
+\boxed{
+P^{xy,0}(M_{j+1}\ge n,\ M_j\le\alpha M_{j+1})
+\le e^{-c_q(1-\alpha)n},
+}
+\tag{41}
+\]
+and the reverse inequality with the two heights exchanged. Uniformity in the original endpoints also passes to their deterministic mixtures, including (4). The original normalization \(a_R=(R+1)/\chi_R\) is unchanged.
+
+For completeness, iteration has a precise limitation. Put \(\gamma_q=c_q(1-\alpha)\). For an integer distance \(d\ge1\), locate the first adjacent comparison that fails while descending from height \(j+d\) to \(j\). On all preceding successful comparisons the contact count loses at most a factor \(\alpha\) per layer. Each possible first failure is therefore contained in the corresponding unconditional event in (41), with threshold \(\alpha^k n\). A union bound gives
+\[
+\boxed{
+\begin{aligned}
+P^{xy,0}(M_{j+d}\ge n,\ M_j\le\alpha^d M_{j+d})
+&\le\sum_{k=0}^{d-1}e^{-\gamma_q\alpha^k n}\\
+&\le d\,e^{-\gamma_q\alpha^{d-1}n}.
+\end{aligned}}
+\tag{42}
+\]
+The same statement holds in the reverse direction, and in a finite box when all intervening slices have the stated complete matchings. A noninteger threshold \(\alpha^k n\) is replaced by its ceiling in (41), which only strengthens the exponential bound.
+
+This is an actual microscopic contact comparison with exponential error, obtained while retaining all induced parity information. Its multiplicative factor deteriorates as \(\alpha^d\). At distances proportional to the source scale, (42) therefore supplies no useful lower bound at the normalization \(a_R\). In particular, it does not establish uniform integrability of reciprocal contacts, an unbiased source-current restart, or the small-positive whole-plane occupation lower tail. No power-law assumption, Gaussian-branch premise, numerical experiment, or simulation enters the comparison.
