@@ -331,3 +331,28 @@
 - [even-local-mixing.md](../work/even-local-mixing.md) 对每个奇—奇因子使用 L24 的振荡比较，再以有限 even Walsh 展开得到固定 cylinder 的 r⁻² 上界。实际局部接触系数恰是固定偶函数，故可把既有条件协方差的 L² 自平均率加强到 N⁻¹。没有得到随支撑增长一致的常数。
 
 第十批核验日期：2026-10-07。正响应分支另直接读取 ADC arXiv:1912.07973v4 的 §3.2、附录 A 两目标范围，以及 Duminil-Copin–Panis arXiv:2404.05700v2 的 Theorem 1.8 与 (1.35)–(1.41)，只用于核对物理／增强方向和实际三维泡图发散。固定根 IIC 构造的历史输入明确保留，不由这些核验重新证明。完整源和范围见 [positive-response-source.json](positive-response-source.json)；本批没有得到原 heat 根律下的严格交叠或相互作用小量。
+
+
+## L39：双副本分配与经典偶矩比较
+
+**Joel L. Lebowitz**, *GHS and other Inequalities*, Communications in Mathematical Physics **35** (1974), 87–92。
+
+- [作者原文](https://sites.math.rutgers.edu/~lebowitz/PUBLIST/jll.pub_101.pdf)；[另一作者存档](https://cmsr.rutgers.edu/images/people/lebowitz_joel/publications-archived/jll.pub_101.pdf)。root、EM 作者与独审分别直接读取 §2 的双副本、分配 FKG、分区配分函数引理及所需证明。
+- 本批只用有限零场铁磁图特例。诱导子图配分函数的孤立点因子精确抵消；重复标签保留所有触及点的分配条件。条件两色图中的 2β 不作为无限体积红外温度。
+- defect unit 的 line-moment 与 replica-localization 来源已在 [even-moment-source.json](even-moment-source.json) 固定归属。新的三维 bulk 全 Lp 及两个 chaos 空间率在 [EM](../work/even-moment-response.md) 自含证明；经典机制不计作新发现。
+
+## L40：Gaussian homogeneous chaos 的超收缩常数
+
+**Paolo Da Pelo, Alberto Lanconelli, Aurel I. Stan**, [arXiv:1101.2947v1](https://arxiv.org/pdf/1101.2947)，2011。EM 作者和独审直接读取 (1.8) 与 (2.4)，核对二阶输入到 p 阶输出的 homogeneous degree k 常数 (p−1)^(k/2)。root 重建该常数在当前有限 Gaussian 多项式的使用，未宣称全文独审来源论文。
+
+此一般 Gaussian 不等式只施于同一个比较多项式，不是 Ising 测度的 hypercontractivity。共同比较对象与固定有限 chaos 分解给 p 独立常数，才允许 FC 取 p≈log N。退化有限 Gaussian covariance 通过其像空间处理。
+
+## L41：临界耦合的严格上界与分支收缩
+
+**Jürg Fröhlich, Barry Simon, Thomas Spencer**, *Infrared Bounds, Phase Transitions and Continuous Symmetry Breaking*, Communications in Mathematical Physics **50** (1976)，79–95，DOI [10.1007/BF01608557](https://doi.org/10.1007/BF01608557)。
+
+- [原文 PDF](https://math.caltech.edu/SimonPapers/65.pdf)。AI 作者与 root 直接核对 Section 2 无序边 Hamiltonian、Theorem 3.1 (3.1)–(3.3) 及 Ising 非零场说明，得到本模型 β_c≤I(3)/2=W/6。没有用周期极限代替指定临界自由态。
+- 3.3.1 同行 IP11–IP15 的随机游走解析尾和 N=1024 精确有理返回和给 W<39/25，故 β_c<13/50。主稿和完整独审均重新阅读；本批未再次运行该 1024 阶求和，也未采用论文小数或模拟临界温度。新有限图生成函数常数另作有理核对。
+- L19 的 Duminil-Copin–Panis v2 (1.1)–(1.7) 再次直接读取，实际三维 Simon 下界给 χ_L≥cL；没有假定 η 存在。它将原 Gaussian 源 ||w_N||²/V_N 转为 O(N⁻¹)。
+
+第十一批核验日期：2026-10-08（Asia/Shanghai）。上述 primary 与 peer 的准确阅读角色分列于各来源和独审，不把读取文献标题或摘要作为批准全链。原模型非 Gaussian 共形全极限仍未证明。

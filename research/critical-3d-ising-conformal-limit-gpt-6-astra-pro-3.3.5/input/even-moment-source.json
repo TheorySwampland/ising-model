@@ -1,0 +1,149 @@
+{
+  "schema_version": 1,
+  "batch": 11,
+  "repository": "ACACIA0047/ising-model",
+  "fixed_ref": "41f8ddf40f30c53f0d0038459e74b143c112a009",
+  "unit": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5",
+  "manuscript": {
+    "path": "work/even-moment-response.md",
+    "bytes": 31329,
+    "lines": 520,
+    "git_blob": "15b12eeb88d2fcd67d4b3a36eda922ee6b9a7141",
+    "sha256": "7f9d6b1ffad6644a2fc1d43e0ce7ef540d4a0c63c0c9f0f31f64666d87e929cb",
+    "equation_tags": 39,
+    "format_check": "passed",
+    "status_at_handoff": "complete candidate; independent review pending",
+    "local_path": "/workspace/scratch/1b6c58997101/ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/even-moment-response.md"
+  },
+  "author_scope": "The delegated even-moment branch derived and checked the finite two-color/Eulerian bound. The root independently reconstructed the Gaussian polynomial route and proposed the quadratic-versus-higher-chaos refinement; the branch independently checked and integrated that refinement. Classical Percus-Lebowitz and defect-unit line ingredients retain their attribution.",
+  "adopted_peer_sources": [
+    {
+      "path": "research/critical-3d-ising-conformal-limit-defect/work/line-moment-bound.md",
+      "git_blob": "19c18fb0d69e2135d7e29d1b9690fcf26fe77fbc",
+      "read_scope": "Complete main proof, with independent reconstruction of allocation/mixed-color/Wick ingredients used here. No adoption of defect geometry, signed-state construction, or line CLT.",
+      "content_lines": 326
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-defect/work/replica-localization.md",
+      "git_blob": "617875d7af62c2547d47078407154839f23bb933",
+      "read_scope": "Complete finite two-layer theorem, allocation FKG and its correlation proof through equation (9); subsequent spatial fold outside adopted scope.",
+      "content_lines": 336
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-defect/msg/line-moment-bound.md",
+      "git_blob": "3ac5f2fd4a6b6d9c4193c5e7b83b776c5159a31a",
+      "read_scope": "Complete source report. This is not recorded as a separate independent peer audit."
+    }
+  ],
+  "local_inputs": [
+    {
+      "path": "ENTRY.md",
+      "git_blob": "a8306ef1bd22bfb53c3f527d33689c1a1fe5aa53",
+      "read_scope": "Complete"
+    },
+    {
+      "path": "input/problem.md",
+      "git_blob": "a7f72f81c2525372171d0ae3b6470d77a32bf8c6",
+      "read_scope": "Complete original full target"
+    },
+    {
+      "path": "work/nonlinear-contact-response.md",
+      "git_blob": "d4138bc32479214632f4f02bba952ba580b17fae",
+      "read_scope": "Complete main proof, with initially truncated conditional-product paragraph subsequently read separately; exact two-site contact geometry and fourth-response interface used"
+    },
+    {
+      "path": "work/review-nonlinear-contact-response.md",
+      "git_blob": "899e1d54fb5d463d7b68c3b1f1b9468596c4ed39",
+      "read_scope": "Complete independent review"
+    },
+    {
+      "path": "work/even-local-mixing.md",
+      "git_blob": "5ee7447e324562e6ad079860b3a785d79717f777",
+      "read_scope": "Complete proof; new result improves high moments of the same fixed local average"
+    },
+    {
+      "path": "work/review-even-local-mixing.md",
+      "git_blob": "1bd118ad95a651d3a552a23cbc2637c2ce32a408",
+      "read_scope": "Complete review, with previously truncated tail read separately"
+    },
+    {
+      "path": "work/contact-law-response.md",
+      "git_blob": "ff79a636fa5fb57c1a63c753815257caec1d3ca5",
+      "read_scope": "Sections 1-3 and complete sections 8-9; residual square-UI limitation retained"
+    },
+    {
+      "path": "work/symmetric-contact.md",
+      "git_blob": "a9b34f065952dd8a0e3788cee346935586a7cc1f",
+      "read_scope": "Complete sections 1-2; finite-energy lower bound and consequence/failure sections read during route screening. Only established ordinary covariance input is used"
+    },
+    {
+      "path": "work/fusion-response.md",
+      "git_blob": "24de705a292cb854bf4708986390237def84a63d",
+      "read_scope": "Section 1 through 1.3; actual 3D critical infrared scope"
+    }
+  ],
+  "primary_source": [
+    {
+      "title": "GHS and other Inequalities",
+      "author": "Joel L. Lebowitz",
+      "year": 1974,
+      "url": "https://cmsr.rutgers.edu/images/people/lebowitz_joel/publications-archived/jll.pub_101.pdf",
+      "read_scope": "Complete section 2, printed pp.89-91: Theorem (2.5a), allocation formula (2.8), FKG lattice condition (2.13), induced vertex partition lemma (2.15) and proofs. The whole six-page primary text was retrieved.",
+      "use": "Classical duplication, allocation FKG and mixed-color monomial inequality, independently reproduced for finite zero-field free graphs",
+      "failed_url": "https://cmsr.rutgers.edu/images/people/lebowitz_joel/publications/jll.pub_101.pdf returned 404"
+    },
+    {
+      "title": "Correlation inequalities on some partially ordered sets",
+      "author": "Fortuin, Kasteleyn and Ginibre",
+      "year": 1971,
+      "url": "https://math.bme.hu/~balint/oktatas/perkolacio/percolation_papers/fortuin_kasteleyn_ginibre.pdf",
+      "read_scope": "Finite FKG lattice-condition statement, Proposition 1; also stated in the directly read Lebowitz primary text",
+      "use": "Association of the finite allocation law only"
+    },
+    {
+      "title": "Marginal triviality of the scaling limits of critical 4D Ising and phi4^4 models",
+      "author": "Aizenman and Duminil-Copin",
+      "version": "arXiv:1912.07973v4",
+      "url": "https://arxiv.org/html/1912.07973v4",
+      "read_scope": "Section 6.3 equation (6.44), plus introductory IR statement. Finite Wick upper inequality independently proved by switching in main EM8",
+      "use": "Dimension-independent finite zero-field Wick upper inequality, not the 4D Gaussian theorem"
+    },
+    {
+      "title": "Random currents expansion of the Ising model",
+      "author": "Hugo Duminil-Copin",
+      "url": "https://www.ihes.fr/~duminil/publi/2016EMSproceedings.pdf",
+      "read_scope": "Finite-current definitions and source formula in section 2; switching/GKS statements in section 3",
+      "use": "Finite nonnegative current proof of Wick comparison and GKS domain monotonicity"
+    },
+    {
+      "title": "A Holder-Young-Lieb inequality for norms of Gaussian Wick products",
+      "author": "Paolo Da Pelo, Alberto Lanconelli and Aurel I. Stan",
+      "version": "arXiv:1101.2947v1",
+      "url": "https://arxiv.org/pdf/1101.2947",
+      "read_scope": "Equation (1.8), Gaussian chaos definition and second quantization (2.4)",
+      "use": "Primary proof source for Nelson hypercontractivity; its precise statement and chaos action read, not a claim to have audited all subsequent proofs"
+    }
+  ],
+  "theorem_scope": {
+    "actual_state": "Nearest-neighbor unit-coupling zero-field critical infinite free Ising state on Z^3",
+    "scale": "All real N>=1",
+    "fixed_local_average": "EM11: coefficients O(N^-3) with a fixed Schwartz envelope; finitely many fixed even cylinders of Walsh degree <=d. Lp <= C[p/N+p^(d/2)/N^(3/2)]",
+    "proof_core": [
+      "Finite Percus-Lebowitz allocation FKG",
+      "Opposite-color inequality with repeated-site occupancy",
+      "Two marginal Wick inequalities",
+      "Positive Gaussian polynomial comparison valid for every even moment",
+      "Separately odd colors exclude chaos degrees 0 and 1 and all odd total degrees",
+      "Quadratic chaos uses r^-2; degree>=4 covariance is summable in Z^3",
+      "Nelson inequality on Gaussian comparison only"
+    ],
+    "contact": "EM24: exact two-site conditional variance minus its mean, a fixed even ten-exterior-spin function average, d<=10",
+    "fourth_response": "EM27-EM29: original residual requires only ordinary bounded L2 and deterministic O(N^(3/2)) sup norm; error O(log N/N). Root supplies separate full cumulant application",
+    "separate_coarse_proof": "EM15-EM21: no-isolated-vertex Eulerian pairing graph; cycles and reverse-order chain integration; gives C p^(d/2)/N without Gaussian hypercontractivity"
+  },
+  "original_target_status": "Unsolved. No raw anisotropic square UI, no raw uniform fourth moment, no full Gaussian Q law, no elimination of dynamic zero spectral atom, no fifth-response closure, no fixed stress norm or nonzero response, no original full conformal spin limit.",
+  "finite_check": {
+    "status": "Exact finite calculation passed at orders 2,4,6; retained scratch script and output supplied to root for batch integration",
+    "scope": "4-cycle tanh(beta)=1/3, sixteen configurations/two hundred fifty-six replica configurations, signed degree-2/degree-4 observable; all 256 allocation lattice conditions; centered <= symmetrized <= positive Gaussian comparison. No scaling or critical inference."
+  }
+}

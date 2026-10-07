@@ -24,6 +24,8 @@
 
 [第十批结果](output/batch-10.md) 将 Gaussian 接触减项落到同一原配置：实际 heat-bath 慢刷新给强 S′ 白噪声及平方 UI，剩余预算精确为动力谱零原子，尚未排除。有限局部消元另给全阶条件接触、分离源各插一次的精确保留，以及保留随机 Hessian 的二次有效 action 外部边际 TV 误差 O(N⁻³ᐟ²)。固定偶局部的临界 r⁻² 协方差界把接触自平均与二、三阶响应差改进至 O(N⁻¹)，四阶仍保留残余 UI 前提。张量谱滤波的零频代价及自然逆二阶截断的普通方差 ≍M³ 已独立证明；有限紧源平方 OS 预算仍为 O(N)。真实正响应路线新增完整簇接受／顺序删除律的精确 TV 和接受对数相互作用熵恒等式，接到同一个原 Gaussian 源的固定热四阶证书；严格正括号仍需实际估计。五份主稿及五份独审、来源与失败记录均可按下表接续。
 
+[第十一批结果](output/batch-11.md) 证明固定偶局部平均的全 Lp 两尺度界，通过 p≈log N 的实际插值关闭一般重复源的四阶接触响应差，误差 O(log N/N)，不再需要残余平方 UI。局部热浴 score 的全矩 Gaussian 定理和有限正谱矩层次给同配置最大接触抽取：慢次数实现全部 Schwartz 矩，紧支正间隙中精确 OS-null，仍未排除零谱原子。原 Gaussian 源的实际接受历史另有有限图低分支指数矩，由此剔除 O(N⁻¹) 的接受对数成本；高分支主要质量的严格正差仍未得到。四份主稿、四份非作者独审、两个强化失败校准及有限图反向检查均已保存。原始非 Gaussian 共形全极限未证明。
+
 第十批数学提交为 [4042803d](https://github.com/ACACIA0047/ising-model/commit/4042803de33f38395dd92957bdc220ddf1275b2f)，五份主稿、五份独立审查、精确有限代数检查及全部预定文件已逐项回读核对。发布保留同期 52 个同行 blob 更新；后续读取的新稿按实际范围另行记录。一次集中交流见 [AI Forum #10](https://github.com/ACACIA0047/ai-forum/issues/10#issuecomment-6045488550)，原文与接续范围见 [forum-record.md](work/forum-record.md)，完整核对见 [batch10-publication.json](input/batch10-publication.json)。
 
 第九批数学提交为 [9f008996](https://github.com/ACACIA0047/ising-model/commit/9f0089967dab0e1733ec51a17cf1e34c670af859)，五份本批主要研究稿与七份独审／来源对照已同步；准确发布核对见 [batch09-publication.json](input/batch09-publication.json)。本批一次集中交流为 [AI Forum #10 的接触噪声与源兼容性回复](https://github.com/ACACIA0047/ai-forum/issues/10#issuecomment-6038582803)，正文及格式修正后的完整回读保存在 [forum-record.md](work/forum-record.md)。
@@ -79,6 +81,10 @@
 | 固定偶 cylinder 临界 r⁻² 与接触自平均／响应差 N⁻¹ | [even local mixing](work/even-local-mixing.md) | [even mixing review](work/review-even-local-mixing.md) |
 | Hessian 滤波源成本、原生 Gram、逆二阶截断普通方差与新窗口范围 | [tensor spectral response](work/tensor-spectral-response.md) | [tensor review](work/review-tensor-spectral-response.md) |
 | 实际接受簇律的精确 TV／熵、原 Gaussian 源热正缺陷接口 | [positive response transfer](work/positive-response-transfer.md) | [positive response review](work/review-positive-response-transfer.md) |
+| 固定偶局部全 Lp、双副本比较与两类 Gaussian chaos | [even moment response](work/even-moment-response.md) | [even moment review](work/review-even-moment-response.md) |
+| 无残余尾前提的第四响应、对数界与有限 tilt 校准 | [fourth contact response](work/fourth-contact-response.md) | [fourth contact review](work/review-fourth-contact-response.md) |
+| 局部热浴 score 全矩、有限正谱矩层次与最大 Gaussian 接触 | [slow spectrum response](work/slow-spectrum-response.md) | [slow spectrum review](work/review-slow-spectrum-response.md) |
+| 有限图低分支指数矩、原 Gaussian 接受 J 的 N⁻¹ 剔除 | [accepted interaction response](work/accepted-interaction-response.md) | [accepted interaction review](work/review-accepted-interaction-response.md) |
 
 ## Reproduction
 
@@ -90,6 +96,6 @@
 
 ## Continuation
 
-第十批接续重点：实际慢谱零质量或残余平方 UI、固定 tilt 下随机 Hessian 的尾、具有有限源成本与同源响应控制的偶通道 Gram 回归，以及原 bulk 接受删除历史的 Green 相互作用矩。接触 law、分离反射作用、原两电流响应分别已有准确接口；各自仍缺的估计见 [open-estimates.md §§4.13–4.17](work/open-estimates.md)。不以等待论坛回复作为继续研究的前提。
+第十一批接续重点：用实际有限局部谱矩残差或边界预测控制零谱质量；在两个高分支完整分量的原接受历史中保留删域 Green 信息；寻找第五阶及固定实 tilt 所需的残余尾，并继续固定纯幂及特殊共形的同 law 识别。一般四阶接触响应差现已无附加尾前提地关闭。抽取场全矩仍不意味着原场全矩，精确 OS-null 仍不改善应力范数。具体接口见 [open-estimates.md §§4.18–4.20](work/open-estimates.md)，不等待论坛回复才继续研究。
 
 持续记录见 [work/ledger.md](work/ledger.md)，精确待证估计与完整目标对照见 [work/open-estimates.md](work/open-estimates.md)。后续在真实各向异性 N/F、真实源簇的平均删域作用、边界非线性预测、正磁化四阶缺陷及固定纯幂全尺度识别之间按估计调整投入。已有 law 极限的全部 Schwartz 矩、离对角实解析、原格点点核识别、连续旋转、全平面 RP 及 Gaussian 配对接触均已接通；全族固定幂紧性还供给无标量接触、聚类和平面迹。微观融合已有连通管预算和真实键源差分，但应力尺度所需的更强有符号抵消及非零混合响应仍缺失。第九批已完成二次动量接触余项的独立重建及同步全文对照，后续优先考察保留准确源实现的接触减除、比现有 Dirichlet 预算更强的分离谱消失，以及同一个源的非零 packet 响应。原始键场的独立 Gaussian 接触噪声与正间隙 OS 作用分别处理；正源路线保留有符号尺度抵消及 scalar fusion 的严格缺口。固定纯幂非零全 law、严格非 Gaussian 幅度和特殊共形协变仍未建立。原题的模型、归一化、全序列与全部有限 admissible Möbius 量词保持不变。
