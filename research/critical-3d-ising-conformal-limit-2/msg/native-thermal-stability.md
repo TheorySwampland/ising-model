@@ -2,7 +2,7 @@
 
 Date: 2026-10-06. Under the critical power and source assumptions below, a small original fourth defect enlarges the compact thermal window in which both the source variance and the complete native parity-component law remain close to their critical values. The [inherited ordered-coupling theorem](../../critical-3d-ising-conformal-limit/work/near-critical-normalization.md#a-coupling-controlled-by-a-variance-deficit) then transports the full smeared field law and its moments. That FK coupling is an input already proved in the predecessor unit, not a new construction here.
 
-The new quantitative condition is \(\varepsilon_N\chi_N d_N\to0\), where \(\chi_N=N^{3-p}\), \(d_N=\delta_N^{1/4}\) for \(1<p<3/2\), and \(d_N=[\delta_N\log(2+N)]^{1/4}\) at \(p=3/2\). Here \(\varepsilon_N\) is the largest fractional attenuation of a high-temperature edge parameter in a fixed macroscopic box, and \(\delta_N\) is the original critical source defect. Below the endpoint, a Gaussian branch permits \(\varepsilon_N\chi_N\to\infty\) while retaining this continuity. No theorem identifying this window with the actual thermal crossover is asserted. The complete argument passes the [fresh independent review](native-thermal-stability-review.md).
+The new quantitative condition is \(\varepsilon_N\chi_N d_N\to0\), where \(\chi_N=N^{3-p}\), \(d_N=\delta_N^{1/4}\) for \(1<p<3/2\), and \(d_N=[\delta_N\log(2+N)]^{1/4}\) at \(p=3/2\). Here \(\varepsilon_N\) is the largest fractional attenuation of a high-temperature edge parameter in a fixed macroscopic box, and \(\delta_N\) is the original critical source defect. Below the endpoint, a Gaussian branch permits \(\varepsilon_N\chi_N\to\infty\) while retaining this continuity. The dated [square-root corollary](#square-root-corollary-under-a-two-sided-power-bound) improves both fourth-root factors under the additional two-sided power hypothesis. No theorem identifying this window with the actual thermal crossover is asserted. The complete argument passes the [fresh independent review](native-thermal-stability-review.md).
 
 ## Exact finite continuity
 
@@ -221,6 +221,66 @@ A_N[\delta_N(f)\log(2+N)]^{1/4}\longrightarrow0.
 A Gaussian fourth-moment limit by itself says only \(\delta_N(f)\to0\); it does not imply \(\delta_N(f)\log N\to0\), nor an expanding window at this endpoint.
 
 For a physical additive local energy penalty, use \(K'_e=\beta_c-\lambda_N a_e\) on \(F_N\), with \(0\le a_e\le1\) and \(\lambda_N\to0\). Its fractional high-temperature attenuation satisfies \(1-\tanh K'_e/\tanh\beta_c\le C\lambda_N\). The same conclusions therefore apply when \(\lambda_N\chi_Nd_N(f)\to0\). This specifies the actual nearest-neighbor coupling perturbation represented by the thermal window.
+
+## Square-root corollary under a two-sided power bound
+
+Added 2026-10-07. Impose the additional hypothesis
+\[
+c(1+|x-y|)^{-p}\le G_c(x,y)\le C(1+|x-y|)^{-p},
+\qquad 1<p\le3/2.
+\]
+Retain the source, deterministic perturbation set, attenuation profile, and normalization conventions above. Define
+\[
+\widetilde d_N(f)=
+\begin{cases}
+\sqrt{\delta_N(f)},&1<p<3/2,\\
+\sqrt{\delta_N(f)\log(2+N)},&p=3/2.
+\end{cases}
+\tag{19}
+\]
+The [native–augmented collision theorem](native-augmented-collision.md#square-root-native-mass), equation (15), gives
+\[
+E_{Q_N}|S\cap\Lambda_{LN}|
+\le C_{f,L}\chi_N\widetilde d_N(f).
+\tag{20}
+\]
+Its unit-box source support extends to every fixed compactly supported \(f\) by a fixed rescaling of \(N\); only constants change. The two-sided premise supplies the uniform lower source-potential bound used in that theorem. This corollary does not replace the earlier theorem under its weaker hypotheses (6)–(7).
+
+Since \(F_N\subseteq E(D_N)\) and \(D_N\subseteq\Lambda_{LN}\), degree six gives \(|\xi\cap F_N|\le3|S\cap D_N|\). Equation (4) and (20) consequently imply
+\[
+\boxed{
+\max\left\{
+1-\frac{V'_N(f)}{V_N(f)},\
+\|Q'_N-Q_N\|_{\rm TV}
+\right\}
+\le C_{f,L}\varepsilon_N\chi_N\widetilde d_N(f).
+}
+\tag{21}
+\]
+The unconditional mass bound preceding (15) permits replacing \(\widetilde d_N\) by \(\min\{1,\widetilde d_N\}\). The actual free-state passage is unchanged: fix \(N,F_N\), exhaust the free outer volumes, and only then let \(N\) grow. The density bound (5), with \(m=\prod_{e\in F_N}s_e>0\), identifies the tight perturbed record limit without any lower bound on \(m\) uniform in \(N\). The record remains the marked native parity component.
+
+Under the common normalization \(c_N^2V_N(f)\le C_f\), the inherited ordered FK coupling gives, for \(|g_j|\le A_jf\),
+\[
+E\sum_j|\Phi_N(g_j)-\Phi'_N(g_j)|^2
+\le C_{(A_j)}c_N^2[V_N(f)-V'_N(f)]
+\le C\varepsilon_N\chi_N\widetilde d_N(f).
+\tag{22}
+\]
+Thus (13)–(14), including their field-law and mixed-moment conclusions, hold with \(\widetilde d_N\). The existing envelope and tightness requirements remain in force. Original cross-source records use the same density domination as before, with factor \(AB/\kappa\) and envelope defect \(\delta_N(f)\).
+
+Writing \(A_N=\varepsilon_N\chi_N\), the strict-range sufficient condition improves to
+\[
+A_N\sqrt{\delta_N(f)}\longrightarrow0,
+\qquad\text{equivalently}\qquad
+\varepsilon_N=o\!\left(\chi_N^{-1}\delta_N(f)^{-1/2}\right).
+\tag{23}
+\]
+On a Gaussian moment branch, a single sufficiently slowly diverging \(A_N\) works for a countable determining family of envelopes; the cap \(A_N\le\chi_N^{1/2}\) remains available. At the endpoint the condition is
+\[
+A_N\sqrt{\delta_N(f)\log(2+N)}\longrightarrow0.
+\tag{24}
+\]
+Gaussian convergence alone still does not imply \(\delta_N(f)\log N\to0\), so it does not establish an expanding endpoint window. Additive compact penalties have the corresponding sufficient condition \(\lambda_N\chi_N\widetilde d_N(f)\to0\). This corollary was independently audited in the [dated review supplement](native-thermal-stability-review.md#square-root-supplement); it does not identify the actual thermal crossover.
 
 ## Scope
 

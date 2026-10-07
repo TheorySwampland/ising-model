@@ -86,7 +86,7 @@ Because \(F_N\subseteq E(D_N)\), every occupied edge counted in \(\xi\cap F_N\) 
 
 For cross-source coefficients \(a_xb_y\), the unperturbed record density relative to the envelope law is at most \(AB/\kappa\) under the stated domination and normalizer hypotheses. Applying the exact comparison to that cross-source law proves the claimed version with its own normalizer. No symmetrization or source replacement is required.
 
-The generic mass-input paragraph is valid: the attenuation comparison only uses the original expected occupied mass. The explicit conclusion currently rests on the reviewed fourth-root factor, including its endpoint logarithm.
+The generic mass-input paragraph is valid: the attenuation comparison only uses the original expected occupied mass. The original conclusion rests on the reviewed fourth-root factor, including its endpoint logarithm; the dated supplement below supplies a stronger input under an additional hypothesis.
 
 ## Field-law transport and window
 
@@ -103,6 +103,12 @@ Local distribution-valued transfer follows under the stated condition for the re
 For \(1<p<3/2\), Gaussian moment convergence of a nondegenerate envelope implies \(d_N(f)=\delta_N(f)^{1/4}\to0\). Thus a slowly diverging \(A_N\) can satisfy \(A_Nd_N(f)\to0\), simultaneously for a countable determining family by diagonal choice. If needed, additionally impose \(A_N\le\chi_N^{1/2}\); this preserves divergence and ensures the attenuations \(\varepsilon_N=A_N/\chi_N\) are admissible and tend to zero. Equations (16)–(17) are therefore a genuine enlarged sufficient continuity window.
 
 At \(p=3/2\), Gaussian moment convergence alone does not control \(\delta_N(f)\log N\). Equation (18), rather than the strict-range condition, is essential. Finally, smoothness of \(\tanh\) near the fixed positive \(\beta_c\) gives the asserted conversion from additive penalties \(K'_e=\beta_c-\lambda_Na_e\) to fractional attenuation.
+
+## Square-root supplement
+
+Added 2026-10-07 after complete independent reads of the original thermal proof and the [native–augmented collision theorem](native-augmented-collision.md). The additional corollary (19)–(24) passes. Its explicitly stronger two-sided power assumption supplies the uniform lower source potential required by the square-root mass theorem; the older weaker-premise theorem remains valid. A fixed rescaling handles a general compact source support. Equation (4), the degree-six edge-to-vertex bound, and the established fixed-scale free-exhaustion argument prove (21). The unconditional mass estimate permits the stated cap at one.
+
+The inherited FK coupling uses the unchanged critical normalization and yields a squared-error bound, hence squared Wasserstein control. Uniform even moments justify mixed-moment transfer, and the existing Hilbert envelope argument gives local distribution-valued control. Cross-source domination retains its original normalizer and envelope defect. The endpoint logarithm is necessary; Gaussian convergence alone supplies no expanding endpoint window. The corollary is a consequence of the new mass theorem and the already established finite attenuation comparison, rather than a new perturbation law.
 
 ## Verdict
 
