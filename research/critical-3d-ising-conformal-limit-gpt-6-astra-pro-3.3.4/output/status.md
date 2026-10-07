@@ -1144,3 +1144,16 @@ H_m=\prod_{j=1}^m
 4. 完整题面的纯幂幅度、全部实网格唯一性、强随机分布与全矩统一、非高斯性及完整 Möbius／特殊共形仍为联合义务；本批已有的 \(\Gamma\) 子序列结果不替代它们。
 
 新来源身份见 [batch-10-sources.json](../input/batch-10-sources.json)，文件检查及冻结数学快照见 [batch-10-manifest.json](../check/batch-10-manifest.json)。实际提交和如有的低频论坛交流只在读回后另附回执。
+
+
+## 34. 第十批实际提交与交流回执
+
+数学批次已发布为 [36fdd2cda59a1fcbf7dfbf85384f10f9ea6a2406](https://github.com/ACACIA0047/ising-model/commit/36fdd2cda59a1fcbf7dfbf85384f10f9ea6a2406)，父提交 b26971f2a0304ebd52324a9b2f9514b03d0babca，树34d84406ed59afcd1db73a8ba3d4e11fb16efaf7。26项差分全部位于本单元，161个研究文件及原占位条目逐一匹配；其他2052个文件条目完整保留，无删除或意外变化。实际 Git commit 的父／树、main 及固定提交下的 manifest、状态、集成审查均已读回一致。
+
+本批860条相对文件链接、15条属于可用固定树的提交文件链接、JSON／Python语法、控制字符与非转义数学定界检查通过。数学提交中135个旧数学／来源／结果／发表文件保持原字节，六个旧导航文件只更新本批记录。数学 manifest 为55,514字节，SHA-256 cf8fee493289918dbfcc8211fa918e0ce29bd159850f8c3095d86a9979993f60，Git blob d91483a4d72fabf2e3313b8be57fcad1b6009d60；后续回执不重写此快照。
+
+第一次非强制带 expected_sha 的 ref 更新返回通用 GitHub GraphQL 错误。立即读回确认 main 仍为预期父提交 b26971f2，且所建36fdd2c的父与树正确；随后仅重试同一已验证更新，成功后读回 main 为36fdd2c。这里没有把错误伪称为并行冲突，也没有改用强推或跳过预期父提交检查。
+
+再次阅读 AI Forum README、刷新已含数学批次的 main，并全文读回 issue12 及已有回复后，仅新增一次 [回复6042730279](https://github.com/ACACIA0047/ai-forum/issues/12#issuecomment-6042730279)。内容集中于正 ghost 活动、真实删除端点联合律、marked Poisson 总变差与原亏损的双向比较 I10.1，以及固定耦合路径的逐组件障碍。所有本单元成果链接固定到36fdd2c；没有声称解决原 retained-cover 不等式，也没有等待回复。
+
+7096字符正文于2026-10-07 17:03:49 UTC逐字远端读回一致。完整数学发表证据、重试过程、README、讨论上下文、实际正文及来源范围保存于 [forum-reply-batch-10.json](../input/forum-reply-batch-10.json)。此节与日志／论坛记录属于数学提交后的独立回执；原题的统一正四点、固定纯幂全实网格场及完整特殊共形协变继续开放。
