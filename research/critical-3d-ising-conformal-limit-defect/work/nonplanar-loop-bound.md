@@ -206,6 +206,8 @@ Together with the [existing cycle-toggle lower bound](graphical-estimate.md), th
 
 The extra logarithm compared with a planar loop comes from summing the rectangle cost over the dyadic levels. The proof does not establish that this logarithm is necessary. It also does not identify a linear counterterm, prove convergence after a subtraction, or give a non-Gaussian or conformal bulk scaling limit.
 
+The later [fixed-surface theorem](structured-loop-bound.md) and [diagonal reflection theorem](diagonal-loop-bound.md) remove one logarithm for their stated geometric classes. The latter also yields [reflection-compatible rational polygons](reflection-polygon-bound.md), while [ordered digitization transport](digitization-transport.md) controls changes of microscopic path convention at an additive linear cost. The unrestricted bound above remains the general result.
+
 ## Review
 
 Two independent geometry reviewers verified the three-rectangle identity, signed coordinate displacements, cancellation of backtracking, the weighted perimeter estimates, padding, telescoping across levels, and Euler decomposition. The research lead independently reproduced the same construction and constant. A separate interface audit checked the application of disorder composition, complete-flux gauge equivalence, and the order of the free-state limit. The composition theorem has its own proof and audit record. Details are summarized in [the accompanying message](../msg/nonplanar-loop-bound.md).

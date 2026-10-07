@@ -246,6 +246,8 @@ By the background comparison in [disorder-composition.md](disorder-composition.m
 
 The theorem does not cover a generic smooth space curve with oblique tangents. It removes the second logarithm by controlling the number of macroscopic surface pieces or by cancelling closures on a simple common skeleton. It does not remove a logarithm for unrestricted cubic loops, determine a line counterterm, or establish a renormalized continuum limit.
 
+The later [diagonal reflection theorem](diagonal-loop-bound.md) covers staircase sheets whose coordinate-face count grows with dilation. Its [polygon consequence](reflection-polygon-bound.md) allows noncoplanar sides with two equal absolute coordinate components. The [digitization transport theorem](digitization-transport.md) supplies a controlled filling for synchronized bounded-distance walks, preserving the distinction above between ordered transport and mere Hausdorff proximity.
+
 ## Review
 
 The three-plane and connector-plane constructions received independent checks of their closure chains, treatment of original skeleton edges, planar isoperimetry, and constants. A separate reviewer checked the finite-complex construction, the square-boundary route estimate, full-edge parity, and the macroscopic dyadic depth. The review record is in [the accompanying message](../msg/structured-loop-bound.md). The analytic inputs remain the proved planar estimate and disorder composition.
