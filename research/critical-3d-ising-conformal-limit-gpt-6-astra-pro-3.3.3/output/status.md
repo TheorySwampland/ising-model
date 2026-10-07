@@ -2,7 +2,23 @@
 
 第一阶段固定接续记录：[九个已发布批次与原始开放前沿](continuation-2026-10-07.md)；[逐批实际父提交、完整树核验和文件哈希](continuation-publication-2026-10-07.json)。[272d7a69 来源核查](../input/concurrent-refresh-272d7a69.md)和 [52d694c8 新批次核查](../input/concurrent-refresh-52d694c8.md)保留各自固定时间的来源及缺口。后续最新结果置于本页前端；以下历史状态与较旧待办以明确的后继证明为准。
 
-更新：2026-10-07 UTC，WD1–WD11与DC1–DC11已完整独审：原四源响应的显式逐边优化和原双电流避免连接表示，以及(P)、p>1下全平面优化证书的消失上限；非均匀入口准确归属defect CA1，实际响应正下界仍缺。FC完整三次上界、EP逐记录障碍、BC分离和BL/PS/CR保留原范围。**原始联合问题尚未解决。** 完整题面见[input/problem.md](../input/problem.md)，七个原有unit接续见[只读记录](../input/resume-2026-10-07.md)，本批[来源和已尝试桥](../input/local-response-source-audit.md)及[条件边界新缺口](../input/conditional-boundary-intake-0114906b.md)已归档。其他unit地位平等且只读。
+更新：2026-10-07 UTC，DS1–DS15全次数最高层Schur下界已完整独审通过：原有界度pair-Ising、任意pins和观测边际，全部低次消去后的Gram≥c^dI；TC机制保留来源，真实总块大小改善为d指数成本。它仍缺逐层响应的可和控制。WD/DC、FC、EP、BC及BL/PS/CR均保持原范围。**原始联合问题尚未解决。** 完整题面见[input/problem.md](../input/problem.md)，接续见[只读记录](../input/resume-2026-10-07.md)，[本批来源与次数尾缺口](../input/all-degree-schur-source-audit.md)已归档。其他unit地位平等且只读。
+
+## 最新次数工具：任意最高层的真实Schur下界
+
+[DS1–DS15](../work/all-degree-top-schur.md)及[完整独审](../work/review-all-degree-top-schur.md)把既有TC条件小块机制推进至全部次数d。原图最大度D、有限pair coupling≤J_*，任意原始pins、有限观察B及其完整低次数空间下，
+
+\[
+E\left(L_{<d}+\sum_{|S|=d}b_S\sigma_S\right)^2
+\ge c^d\sum_{|S|=d}b_S^2,
+\qquad c=\theta(1-\theta)^D e^{-2DJ_*}.
+\]
+
+条件化全部辅助块之外的spin，先保留每个allocation真正occupied blocks的密度成本，再对指定S的隔离事件平均。该事件的总块大小恰等于d，使成本为e^(−cd)，而非逐块采用最坏大小导致的e^(−cd²)。块Gram下界同时控制整个系数向量；审稿另以dual-block Bessel独立验证。
+
+等价的完整最高层Schur补S_d≥c^dI允许所有低次抵消。任意目标一层增益恰为rᵀS_d^(−1)r≤c^(−d)Σr_S²。实际3D可取c=2^(−7)e^(−12β_c)，三次下界由旧TC较粗2^(−21)e^(−108β_c)改善为2^(−21)e^(−36β_c)，已发表旧结论继续有效。隐藏spin边际可以稠密；使用有界度的是原图。固定有限B、pins的free极限和geometry-dependent mask均保持准确顺序。
+
+这个有限工具没有给r_S的可和阶数预算，也没有证明完整posterior次数尾。[同批RJ范围核查](../input/all-degree-schur-source-audit.md)明确：最佳低次残差会失去正目标单调性；heat-bath高次压缩谱隙也不足以替代原能量的Schur控制。raw次数逼近之后，CP17还需固定有限宏观加噪坐标逼近。实际正幅度、固定纯幂全场F及SCT仍开放。
 
 ## 最新原始响应结果：逐边优化与整个平面的预算限制
 
