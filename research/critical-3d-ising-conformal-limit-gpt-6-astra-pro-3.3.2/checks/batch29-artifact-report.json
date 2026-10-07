@@ -1,0 +1,4459 @@
+{
+  "schema": "ising-3.3.2-batch29-artifact-report-v1",
+  "unit": "Ising 3.3.2",
+  "scope": "File identity, complete source content comparison, exact historical recovery and declared write-set checks; separate analytic reviews carry mathematical judgments.",
+  "baseline_commit": "b9d27e43ef76af11e94510a562fdfc328906085d",
+  "baseline_own_files": 573,
+  "baseline_files": [
+    {
+      "path": "ENTRY.md",
+      "bytes": 27030,
+      "sha256": "ed3cf6eb2ca0a7be8d2194a856175bd6aa44b3e3c517324cf08a8fd18a42edea",
+      "git_blob_sha": "0af9f23ddc623569376d40ee28b577d268da98fb"
+    },
+    {
+      "path": "README.md",
+      "bytes": 111778,
+      "sha256": "6e7bd0cb65eb01927efb5cd800894c19a4cc2abfd16422e1d79d1a6844201fcf",
+      "git_blob_sha": "1d5845b50abb598b0bc88f8ba4eb180950445be0"
+    },
+    {
+      "path": "checks/README.md",
+      "bytes": 33061,
+      "sha256": "874ac5903b516e55403d861b83d66171e054d116bdd22e25a50adfd156b8532f",
+      "git_blob_sha": "12ba67f1e8d195f9b4d0b1f9bdf81c95a374a467"
+    },
+    {
+      "path": "checks/batch10-source-amputation-certificate.py",
+      "bytes": 2475,
+      "sha256": "419203219302b7e2392155c4fbd2b4073667c9a1542987ecd18273c46615b7aa",
+      "git_blob_sha": "0caa8eff2392ffa83ac1e8c198f4de683e81763b"
+    },
+    {
+      "path": "checks/batch10-source-amputation-check-report.json",
+      "bytes": 1194,
+      "sha256": "ad22ccf93e554c42052496b534101b6b7451950cbbee6e2fd2afe0e57b31656b",
+      "git_blob_sha": "a39771449e650e433fb782a071160c795202af07"
+    },
+    {
+      "path": "checks/batch10-source-amputation-extra-checks.py",
+      "bytes": 1221,
+      "sha256": "e4fa8e27ece31b2cc86bb2bb54cddb369e16e1f546ea550ba811dcf791faed9a",
+      "git_blob_sha": "786ce1d41c88b20cb30563cedb2514b3e9d6e5f8"
+    },
+    {
+      "path": "checks/batch10-source-degree4-certificate.py",
+      "bytes": 328,
+      "sha256": "6d5fbf546a2226bb2c41f43f2dc10d101572ae71ece09b658ebdf0236bd8d230",
+      "git_blob_sha": "a5805198ce1fdae4eeae1fb17b55e4ca12803bb5"
+    },
+    {
+      "path": "checks/batch11-source-relay-algebra-report.json",
+      "bytes": 451,
+      "sha256": "7e8d8219c17d429bf03e573ca745178c395463ea2755b99c5190518bf27f7ce8",
+      "git_blob_sha": "f35c77aad36c947eaad7c5a65508791090e0a89b"
+    },
+    {
+      "path": "checks/batch11-source-relay-algebra.py",
+      "bytes": 2648,
+      "sha256": "95cbba513f613ed890d0dc9abc16512e2f097a8e4de741ce2cf8f5eac8c57c8b",
+      "git_blob_sha": "19a5cfa0c5186ebec8ca6c3dfbba1c3b31d66a2f"
+    },
+    {
+      "path": "checks/batch12-exact-replay-compare.py",
+      "bytes": 4404,
+      "sha256": "70b8e84e760f14577d47057af07243eb303f5292b8f3773dbd482712e1115d80",
+      "git_blob_sha": "7fb315131d925dd04b11c7cdc04afb7301457684"
+    },
+    {
+      "path": "checks/batch12-exact-replay-comparison-report.json",
+      "bytes": 13422,
+      "sha256": "baf417093e5c2d506c6acb856d0b8937c949ee6bc1b5aeb351b17db96be546eb",
+      "git_blob_sha": "13cf979c3fc94c64a244113fdc097f88585118c4"
+    },
+    {
+      "path": "checks/batch12-exact-replay-input-hashes-before.json",
+      "bytes": 1212,
+      "sha256": "a44f8ec2d91da7c1ef12d0d4da532162e5c1d6d98a618539a1779c81b6a6e2f1",
+      "git_blob_sha": "081504084ebc5e5aa0a2cd4b7de25548a3f3efce"
+    },
+    {
+      "path": "checks/batch12-law-cjn-partition-explore-report.jsonl",
+      "bytes": 1222,
+      "sha256": "24a38c742a1aa86298b2621345ecd9e7bf074be3e39bef22745086b4341a9a00",
+      "git_blob_sha": "17ae5af7c310ae094eb1701195bc9c96f1b187f8"
+    },
+    {
+      "path": "checks/batch12-law-cjn-partition-explore.py",
+      "bytes": 2152,
+      "sha256": "fac0bbdcc49d568cdf8a81f5207dfae1c03782bf8ae1cc885e76a1774e3da68b",
+      "git_blob_sha": "c8f8feff74b8390d98a0dd2f5b2e0b3c48ab1ac4"
+    },
+    {
+      "path": "checks/batch12-source-vacuum-parity-check-report.json",
+      "bytes": 1837,
+      "sha256": "25f56fbf9d44aa506a52fdc3e3e358bacc11d2bfb2f691fdf2bb95a4101052b3",
+      "git_blob_sha": "891faa77d40c8f1306bc1f94dedaf69101c52c66"
+    },
+    {
+      "path": "checks/batch12-source-vacuum-parity-check.py",
+      "bytes": 5455,
+      "sha256": "9a2a6fce4672058acca69647fc6c63e03bd2b6e965077af46ab03fab48103f7b",
+      "git_blob_sha": "47b359c12663f172ffb3f2e6423b497181db6760"
+    },
+    {
+      "path": "checks/batch13-input-byte-report.json",
+      "bytes": 70963,
+      "sha256": "f612a76d4679966fd7ef5f7fb745e11b65c304526402b0e42f76cc42272065da",
+      "git_blob_sha": "aac3347dad34afea495ec19f92784fcd05fb4ab2"
+    },
+    {
+      "path": "checks/batch14-artifact-report.json",
+      "bytes": 48402,
+      "sha256": "5711305d3e66b249d920946b6211bcf58528c9cc6b21fcdd340ad3b7038c5075",
+      "git_blob_sha": "08288810eefd738fcb24c65a69bb8a7684c03538"
+    },
+    {
+      "path": "checks/batch15-artifact-report.json",
+      "bytes": 136928,
+      "sha256": "3e5f3ec21714814967d8e518b35d07cef589a4c1d2b30a0d47968b706e8f6585",
+      "git_blob_sha": "8ced932f801b341c40d9e996c47f6bc88b0163e0"
+    },
+    {
+      "path": "checks/batch16-artifact-report.json",
+      "bytes": 159592,
+      "sha256": "d01ed9e1201a26d0a26d675a4b40adb456be7d062da385dd387c351d0fa68600",
+      "git_blob_sha": "25c2af8ca75d60ee78ca2d357f663607d0b96cfc"
+    },
+    {
+      "path": "checks/batch17-artifact-report.json",
+      "bytes": 254939,
+      "sha256": "dde60bd07014a1d132ba3ac319a37216e29237028e269d38e1bdc904e046060d",
+      "git_blob_sha": "6f2fb4ef9b9d7fd8b89276cafb92379105fa64b1"
+    },
+    {
+      "path": "checks/batch21-artifact-report.json",
+      "bytes": 1667,
+      "sha256": "1334a7d1daaec3b04049ea67d2f36584b249addafa0e27b7f4d4818cbdfc50a7",
+      "git_blob_sha": "fec159b3f43762af15970f06f5ae78f236b48fc1"
+    },
+    {
+      "path": "checks/batch21-noise-polynomials-report.json",
+      "bytes": 1368,
+      "sha256": "76c90973296283b437d051f85b93797df83c958e6f40ee8b792be928afff28ad",
+      "git_blob_sha": "bccd68d2f6142c9b8d702dbd56b1fc6e96d584ca"
+    },
+    {
+      "path": "checks/batch21-noise-polynomials.py",
+      "bytes": 5894,
+      "sha256": "666eaafc95e3abcdf208c86bfa7e9032ea3c3ae2135bda52e5abaec681244dcc",
+      "git_blob_sha": "4f70d2db1785e3822486f954b99fd38fc9a9d7fc"
+    },
+    {
+      "path": "checks/batch22-artifact-report.json",
+      "bytes": 1619,
+      "sha256": "512b64bc8e54649868723b3f87a42ae55530f73eca76c69a27da8bfed2535779",
+      "git_blob_sha": "913e9e9c0ec900cb2ca11f37e568f8b92f43ca86"
+    },
+    {
+      "path": "checks/batch23-artifact-report.json",
+      "bytes": 1787,
+      "sha256": "f4ed59ad6ab5c3e7841b4bcdbd0e27c56fc3405172e14d352b1d189f41583276",
+      "git_blob_sha": "ff8d1d039b07407b3719610a3de25a674a8e0e35"
+    },
+    {
+      "path": "checks/batch24-artifact-report.json",
+      "bytes": 1531,
+      "sha256": "577670b45d7193b6519f764aad519f7a7441539ed88169b92bcadd205a28cb8a",
+      "git_blob_sha": "38793ce978553b674cf4bdc61f9c865059796633"
+    },
+    {
+      "path": "checks/batch25-artifact-report.json",
+      "bytes": 1964,
+      "sha256": "f942a7dcdf0557de4a9c342af3447dbde052d8202ea34149f47c3afd502db429",
+      "git_blob_sha": "aab66dd8b6ae10ba4ecc278a832dec90b0bd4481"
+    },
+    {
+      "path": "checks/batch26-artifact-report.json",
+      "bytes": 2161,
+      "sha256": "efcc7e9a04d22170f34924136a2c5d4695ebb31d816ff2ec30cdcdb56b48b6a7",
+      "git_blob_sha": "50ba6c80a6ddd7ffecafe0836204a0bfc96697de"
+    },
+    {
+      "path": "checks/batch27-artifact-report.json",
+      "bytes": 9417,
+      "sha256": "a3090df718466f82ca25a4a9df09b4564a7919455afa3d4d4df159a9c1f7e199",
+      "git_blob_sha": "ac44bb4324fd820a684dd210de6a806ce64106ba"
+    },
+    {
+      "path": "checks/batch28-artifact-report.json",
+      "bytes": 14141,
+      "sha256": "75b511c2453d2efd7886779dabdfb1709dafc4cc9b1e49c0094ec4755e8d2e11",
+      "git_blob_sha": "1c51afc20ccf4fb838fb07d97309f878b3f2550b"
+    },
+    {
+      "path": "checks/check_dlr_score_identities.py",
+      "bytes": 9925,
+      "sha256": "c7e67133f7b91eb4f15760064accf2e5697ff2d3263770ef5128da967194d1a5",
+      "git_blob_sha": "6a193c3e0e7bfad9e19f94d6f00f1c7d6e496ef4"
+    },
+    {
+      "path": "checks/check_fifteenth_batch_artifact.py",
+      "bytes": 8016,
+      "sha256": "6b1436af04f20435260a95a8c192360dba40ba373096a8d6f02a589e7bf86c94",
+      "git_blob_sha": "875536f3452fc57f178b9a1fadf0993aef3752d2"
+    },
+    {
+      "path": "checks/check_fourteenth_batch_artifact.py",
+      "bytes": 6466,
+      "sha256": "0d73ee93f05e659572926c91f86eb23b43eb36b934418974eac6d28b4983376b",
+      "git_blob_sha": "143bc34f0319b0476219dd978b90a44f2dcfabc3"
+    },
+    {
+      "path": "checks/check_native_capacity.py",
+      "bytes": 6859,
+      "sha256": "3448e17fa0b97187e6029fbd84c7c342c2f0a570a0aa29eb74f637e2b9df4082",
+      "git_blob_sha": "6401de84d30e9126d050faf119c494ad38500d17"
+    },
+    {
+      "path": "checks/check_research_identities.py",
+      "bytes": 41855,
+      "sha256": "6eecd536121f6d81127853c46723c518b9bdfa6454084e338ca9755090af9d46",
+      "git_blob_sha": "c7fdda69e82df033ccc6a6fffe5b2ddfcdac839c"
+    },
+    {
+      "path": "checks/check_seventeenth_batch_artifact.py",
+      "bytes": 31954,
+      "sha256": "0185e1b2a237d64fb3941046de806a1fac15d47c5422d212edb3a14f88b68a14",
+      "git_blob_sha": "773b71414f7ad6f1c58fbc32c53aea2e6bbef40c"
+    },
+    {
+      "path": "checks/check_sixteenth_batch_artifact.py",
+      "bytes": 8016,
+      "sha256": "948a13bf96dba9ef19227927d82037b301d6bb063f3978771f22f65234bdfc22",
+      "git_blob_sha": "c3aafab6751a4181ea47089755bea2b2705a1eb5"
+    },
+    {
+      "path": "checks/finite-tilt-covariance.py",
+      "bytes": 6760,
+      "sha256": "7cd7779e8fe5cb6835ee25a6fd9e0a251737232dd7f58b1327b076c67c0aed99",
+      "git_blob_sha": "b3208f60800f7bc75aa75e9445b0c6edf8591b9f"
+    },
+    {
+      "path": "checks/search_two_target_gain.py",
+      "bytes": 3635,
+      "sha256": "baf6a7adc3e5890678a45edbc5f40193798d4a04bcf2e67edeb426d5191cac12",
+      "git_blob_sha": "ebb2d8974e012f9343cdc37984cd3dececfe4844"
+    },
+    {
+      "path": "checks/two-target-gain-search-record.json",
+      "bytes": 2045,
+      "sha256": "e875e5ece6f1687db5110d5f3e805d7980d26e7853a3c150c8f3e7ac1413acc4",
+      "git_blob_sha": "5b161c97e3b4f076ae2b961868efeb3e652c5fdb"
+    },
+    {
+      "path": "input/archive/batch14-final-acceptance-before-final-screen.json",
+      "bytes": 6597,
+      "sha256": "01b7887bce76030fa7ce63ef02904355ce6218e83ae15fa5807dcc04c8bddae0",
+      "git_blob_sha": "0305ed30269aa6754a35df439105c2deb2adff03"
+    },
+    {
+      "path": "input/archive/batch14-integration-map-before-audit.json",
+      "bytes": 14869,
+      "sha256": "904b36242d1f92602b9f3988c0602a6a7036ff0cc9227f18237487038942c382",
+      "git_blob_sha": "accc2544a771dd3aeb02ec73d3dfc265b2cbe408"
+    },
+    {
+      "path": "input/archive/batch17-artifact-report-before-link-fix.json",
+      "bytes": 182858,
+      "sha256": "99e5920b3f3c6ecd8d20cd80516cc29776207c92babeb03afa91f05c6c8bd3b1",
+      "git_blob_sha": "adea14961e684406582a15428b35fce912ce0da6"
+    },
+    {
+      "path": "input/archive/batch17-check-artifact-before-link-context.py",
+      "bytes": 30926,
+      "sha256": "68598fea68fb79e8b354395f19ebc9cd3690302483e249b4ac466098ea8a0647",
+      "git_blob_sha": "705bd78db8efdd0317141b1a248e4b5ac5e0552d"
+    },
+    {
+      "path": "input/archive/batch17-flow-endpoint-resolvent-before-polarized-bound.md",
+      "bytes": 15260,
+      "sha256": "7adba494c6b90b8bdeff1c8b77dae77f7405eff3735896127c9bc4da40a30556",
+      "git_blob_sha": "779ced87ec3c1bf4f383399bc81223c4fed8eaa4"
+    },
+    {
+      "path": "input/archive/batch17-flow-endpoint-resolvent-ledger-before-polarized-bound.json",
+      "bytes": 11516,
+      "sha256": "d8337166b8462a0a19033f0d487135176d0704a8f807553d01e1b61571642af6",
+      "git_blob_sha": "575e0711cd25b84f562e3ea15fc38d93a2042624"
+    },
+    {
+      "path": "input/archive/batch17-flow-endpoint-resolvent-ledger-before-review-notation-refresh.json",
+      "bytes": 15411,
+      "sha256": "b40777fd75b8b8007d961c618a886e6411f17739d08fd1c116524e768e5b3a49",
+      "git_blob_sha": "bcca9ee9b51bd535aa9c54c1daec37eb0d195d65"
+    },
+    {
+      "path": "input/archive/batch17-flow-review-deterministic-interface-before-polarized-bound.md",
+      "bytes": 5883,
+      "sha256": "bd3c537cc69c62f52df4c1b71f856cf085c2d19899b45adbd8f2cef5f9cf4a10",
+      "git_blob_sha": "eb09ec94f14aaca05fdfce161efd19697a66cca4"
+    },
+    {
+      "path": "input/archive/batch17-sequence-deterministic-interface-before-polarized-bound.md",
+      "bytes": 13124,
+      "sha256": "a655b39c46b95eee73bcff2f682305e5f083af67b53c13d4773bc5824f7be289",
+      "git_blob_sha": "26c19dcbe84fe6748abc9ea9778539cc67579edf"
+    },
+    {
+      "path": "input/archive/batch17-sequence-review-endpoint-resolvent-before-cumulant-notation.json",
+      "bytes": 4490,
+      "sha256": "c087f5098464ed6d26a61e8b493220bceec7a088bd8512034d861c41d3bd57d2",
+      "git_blob_sha": "87a364393b0dcce7734d4954eac09ac6e67cad7a"
+    },
+    {
+      "path": "input/archive/batch17-sequence-review-endpoint-resolvent-before-cumulant-notation.md",
+      "bytes": 11692,
+      "sha256": "58bc9b4adc7305a3e5b6819403ba5a1f3337c3d579723d878e0b6a2e4d302c81",
+      "git_blob_sha": "dae58dd12a8502d5a2ffbee8a8b6ddea6cd243c2"
+    },
+    {
+      "path": "input/archive/batch17-sequence-scale-germ-before-source-clarification.md",
+      "bytes": 27528,
+      "sha256": "ae6ae2e27a48e3fca7f45e95ed4f137352c7e5470a7edc2e8da4469e8c15f373",
+      "git_blob_sha": "3ef81c7c928b2ebb71e0754fcb693470d7cc503a"
+    },
+    {
+      "path": "input/archive/batch17-sequence-source-ledger-before-clarification.json",
+      "bytes": 9658,
+      "sha256": "c57d687bded3b936b5974824e93e500f5a99d637299e298996bb3a16d178fcc2",
+      "git_blob_sha": "a20137376d0bd534c5c3e5b18b0b1cad517133a8"
+    },
+    {
+      "path": "input/batch12-amplitude-inputs.json",
+      "bytes": 4294,
+      "sha256": "b26df979ebb556fb9ddc5310373de101abeff8a2a61bf38aa1f9ec8aaef17987",
+      "git_blob_sha": "f324e08bcee697d98f55dbb01db803108ae43f4a"
+    },
+    {
+      "path": "input/batch12-concurrent-forest-inputs.json",
+      "bytes": 5184,
+      "sha256": "8d6e6dcf8588d81516e2956e4f56c36b353a22c846b74bd51b64e0676148e590",
+      "git_blob_sha": "c2684a14f9914518bc56f677e9ffccf77b80dee4"
+    },
+    {
+      "path": "input/batch12-deletion-kernel-inputs.json",
+      "bytes": 5836,
+      "sha256": "e61781c5704495f8bb6c54d04ae69c139be1617ac3accefddb2997c335c502ec",
+      "git_blob_sha": "01ebb0f068c132aa21262b52ce478a23ef20ba31"
+    },
+    {
+      "path": "input/batch12-late-folded-inputs.json",
+      "bytes": 6456,
+      "sha256": "1b759f0aaa76f73675150294a9885a89aa55f932fd942e04aca6135174bae44f",
+      "git_blob_sha": "3e91a362a3749966ac1f870bd4c14cd50e090450"
+    },
+    {
+      "path": "input/batch12-late-obstruction-inputs.json",
+      "bytes": 10528,
+      "sha256": "a4075835464ede0f621d4778909add83204d3feca73e2ccedd5ca84135573ca5",
+      "git_blob_sha": "a38374ce3c2c8a276c80a6050c910de12516fd93"
+    },
+    {
+      "path": "input/batch12-late-odd-source-inputs.json",
+      "bytes": 10619,
+      "sha256": "064d3124345d87868d8b4df35ee16990798626784fa92bb44d3832899703f710",
+      "git_blob_sha": "0f4cb9cd722f80a788be157e6daf6a4a4792b151"
+    },
+    {
+      "path": "input/batch12-root-peer-inputs.json",
+      "bytes": 1690,
+      "sha256": "092227ebd54b1d32d0256baaa7b11fa2d00743272d76e1dfceb8227143ce29b8",
+      "git_blob_sha": "ad8c4dcc5197ebd9dd29d333720c1b76af94ef6b"
+    },
+    {
+      "path": "input/batch12-source-peer-inputs.json",
+      "bytes": 3487,
+      "sha256": "f6e60f9bec3d17363766cc853c94139174779f2c9744f0000245b9db322f9e00",
+      "git_blob_sha": "de1520bd86cc487ec767c86afa1760fd1e5da6f2"
+    },
+    {
+      "path": "input/batch13-center-tail-review-source.json",
+      "bytes": 9984,
+      "sha256": "da1984a58cc5ae3d219b6d2a7d0820218c7463cf661d7ad988a511e6bfbe9953",
+      "git_blob_sha": "193fd69f73fa0815c7411022409ff676d9b700c1"
+    },
+    {
+      "path": "input/batch13-cycle-cut-review-source.json",
+      "bytes": 9464,
+      "sha256": "d1e9df547e156fe4e443575fb71b0768a7de7365912be3608fe17713f8d0aad5",
+      "git_blob_sha": "f05d964376062504e46b5f095f2906281acb6978"
+    },
+    {
+      "path": "input/batch13-even-current-review-source.json",
+      "bytes": 6005,
+      "sha256": "7e1e8101b759f806739041354deffc841f2c8cf4033c5075cebb38f67cd24ab4",
+      "git_blob_sha": "dd58c291c75029a92592f1e5fcf6e8bc8e941d00"
+    },
+    {
+      "path": "input/batch13-final-screen-input.json",
+      "bytes": 962,
+      "sha256": "0420e5232e390234691c747a47d979c34399fb41b137441a33dbcdf7e04c7f2f",
+      "git_blob_sha": "3aae887b03931c8a635fe5c7151c2eb1fa2ac77b"
+    },
+    {
+      "path": "input/batch13-four-label-review-source.json",
+      "bytes": 8043,
+      "sha256": "0dfca73f87877f669c5543da54ad4960d4b92c7261b8be447c77a64ca29f9670",
+      "git_blob_sha": "edb387c217eb77f0e6524c959bddddd05025fd23"
+    },
+    {
+      "path": "input/batch13-late-peer-input.json",
+      "bytes": 1599,
+      "sha256": "92889bb061eea29b39d8923b522630a2a86f1d03091e2746cfe8ed38e28db07a",
+      "git_blob_sha": "6bc8883f0887225a8def6909acc1626563b83e08"
+    },
+    {
+      "path": "input/batch13-local-current-peer-source.json",
+      "bytes": 22339,
+      "sha256": "3c46ff343d48492311d05ef7005943af37d37c5cf2c7c392ecce74bc2785b753",
+      "git_blob_sha": "b2064c07d2e4e777d709b7a386b1e797596770ab"
+    },
+    {
+      "path": "input/batch13-massive-green-geometry-source.json",
+      "bytes": 2345,
+      "sha256": "827362223a07996b073becd4a27b639940cfbde0c4840399c40f0ec415a0b0cc",
+      "git_blob_sha": "868cf2a726b5c8506e37a0e5c702953094e30e96"
+    },
+    {
+      "path": "input/batch13-massive-green-review-source.json",
+      "bytes": 5381,
+      "sha256": "465bfe49f61d252cd33a32142a3f8360c7a15b294885e2c105e0ab3034840122",
+      "git_blob_sha": "f11eed4256ab8dea04744dfb64913d650b5b481e"
+    },
+    {
+      "path": "input/batch13-overview-review-source.json",
+      "bytes": 10685,
+      "sha256": "20ac9ff23d0213d45f46590cba80f18e217a0fc5f170a17154ca5b6790bf8448",
+      "git_blob_sha": "c547b884bbaaff98d7354846c1cde3a1fd05b248"
+    },
+    {
+      "path": "input/batch13-product-kernel-review-source.json",
+      "bytes": 4924,
+      "sha256": "75e4f38cea63227719db98be124bcee8e4a5a533a11ca54c942bdeb56617f37a",
+      "git_blob_sha": "547c65ba9a09e224df769d701d5d5a260cbcf674"
+    },
+    {
+      "path": "input/batch13-product-kernel-source.json",
+      "bytes": 6583,
+      "sha256": "950bf2f706126ea0301f42bbe3d2c8b29e70120cd9c90b54a9cd49cb431f2b0d",
+      "git_blob_sha": "61e40ab5af1479ee570f37cc8c2596936df6249a"
+    },
+    {
+      "path": "input/batch13-return-flux-review-source.json",
+      "bytes": 5352,
+      "sha256": "c147cff3970bbc666b1054a300e2a42e699c25af9e53defdeac0b024189f58fd",
+      "git_blob_sha": "c0bc1cad59c52b3c8db3b103a187a55e73d87c63"
+    },
+    {
+      "path": "input/batch13-root-palm-review-source.json",
+      "bytes": 8011,
+      "sha256": "f7f4e95909889daa94b1cbd6e0f4a3c41a13c427cb7e6c21a45b15d2e103fd41",
+      "git_blob_sha": "ec7d80dfcb30f57adefb50e387f6b1d72036d116"
+    },
+    {
+      "path": "input/batch13-root-peer-input.json",
+      "bytes": 1807,
+      "sha256": "2a83f2dd4694590999858efae08e9a107b2c3b3a1f357dd1fa34a48eefd7e0aa",
+      "git_blob_sha": "905b312c6f29b877030f0c402530f72232d65e01"
+    },
+    {
+      "path": "input/batch13-scalar-boundary-review-source.json",
+      "bytes": 1254,
+      "sha256": "98bd1a6018e864a47a09f47c126fed6610f80ab511fdc9a8a9677b614be15d66",
+      "git_blob_sha": "9080dffbd82394a89585b27c9d0b69294646fc8f"
+    },
+    {
+      "path": "input/batch13-source-center-source.json",
+      "bytes": 3178,
+      "sha256": "829ca82192e536fbfecdd04ca6708d537b34f1b59d30845d51f1973792bd68d2",
+      "git_blob_sha": "893b1640b09119fd0e3d5f0cdae33d8ef51a6cec"
+    },
+    {
+      "path": "input/batch13-source-cloud-source.json",
+      "bytes": 5003,
+      "sha256": "4cce235e1013fcc69d130963711f345c2a9b2929737958ebf6654c9917b2b054",
+      "git_blob_sha": "231c6711d14dcd4ce58aecdc909815a514de5296"
+    },
+    {
+      "path": "input/batch13-variance-envelope-source.json",
+      "bytes": 5802,
+      "sha256": "d141c0a013a4d48844517fb7b8d69faef528b146a3a7da9872368f0880567fca",
+      "git_blob_sha": "62679329ade5c0fe830ecafcd558671acfbf50fe"
+    },
+    {
+      "path": "input/batch13-variance-review-source.json",
+      "bytes": 3623,
+      "sha256": "9302cab1efd30111edcfa5377010c88b7942c267b9df830b10b40e3e73a82fc6",
+      "git_blob_sha": "e68c0c5953e300da587102ed2742b79549598387"
+    },
+    {
+      "path": "input/batch14-amplitude-review-source.json",
+      "bytes": 16418,
+      "sha256": "221cbeb80715ce4ee70687b86be1cb4f905bce5d3b7a516e0feac232eb50f7fe",
+      "git_blob_sha": "57bc3f72f0b7746f51392259b9c926989eb94b46"
+    },
+    {
+      "path": "input/batch14-amplitude-source.json",
+      "bytes": 12098,
+      "sha256": "240e362d9552b5bb911a1a570f1d1b47f77dfb60040556e626198b90e3f44f5c",
+      "git_blob_sha": "a7b8fef54fd396b5f5c6de925fd24e2a574f9451"
+    },
+    {
+      "path": "input/batch14-concurrent-annulus-source.json",
+      "bytes": 15129,
+      "sha256": "5f1329134f95602e115e38723817501be26afea25ed8e12fdf3dbf01d96fce03",
+      "git_blob_sha": "ba177ac377350b163f1768d0d57e1361ca0aee23"
+    },
+    {
+      "path": "input/batch14-critical-annulus-review-source.json",
+      "bytes": 5897,
+      "sha256": "d769cd27821972b7285b844be060a878e6fc7c76de013a7e17e0a1d7fc2030d2",
+      "git_blob_sha": "0260feff5778e0c25f72fc4f111c7b5b4ace520e"
+    },
+    {
+      "path": "input/batch14-density-review-source.json",
+      "bytes": 12250,
+      "sha256": "0ba351c5b7fc02d798df2bec8ff0e5a753f0081f2b43fa75f4f75da0dacc6899",
+      "git_blob_sha": "5227dbc119558adacd3e9900bfb47a39a5540c0f"
+    },
+    {
+      "path": "input/batch14-field-removal-source.json",
+      "bytes": 10647,
+      "sha256": "78deb11116d345084e665e0be38d93de2e6d0c0900c2fe6dcf4a59639afd8122",
+      "git_blob_sha": "586d818e05724052d57bf4d172f3d92d27e1e387"
+    },
+    {
+      "path": "input/batch14-final-acceptance-source.json",
+      "bytes": 17371,
+      "sha256": "43ef8a357d515f9da39fe5edf36c3473d67b9847692d3c12b219883fd4db926f",
+      "git_blob_sha": "17ad9a8bb8142d74829bc32e2e2177760eb3fb59"
+    },
+    {
+      "path": "input/batch14-ghost-annulus-source.json",
+      "bytes": 22464,
+      "sha256": "479bb997044aef7f9feeb09a8ab59aa2e4f5f8f4264953c6646f4118b697f581",
+      "git_blob_sha": "79157b24b60f6cf3653aee1bb2dd5cd539116780"
+    },
+    {
+      "path": "input/batch14-ghost-final-review-delta.json",
+      "bytes": 4906,
+      "sha256": "f4caae0109706f0a53cdf2837da569c590b6000b5b502f302d680f55461b4e1f",
+      "git_blob_sha": "5094df2876f46fc911905ae731a2bead15cdc7ed"
+    },
+    {
+      "path": "input/batch14-ghost-review-delta.json",
+      "bytes": 4685,
+      "sha256": "08502de74536460afc58e87c89f81e376cef3a7bd572a62f031d5a96bb23a9df",
+      "git_blob_sha": "ff3f32c5bdf80af82f12400fa6d8e19d05d83f87"
+    },
+    {
+      "path": "input/batch14-ghost-review-source.json",
+      "bytes": 23365,
+      "sha256": "7486c268be1c2d7589bf9697ca0df1bb1aff388d22fdd930a9b5e64249d0566f",
+      "git_blob_sha": "6826dfc71454d93d73f1d5c8eb9d6a1595316901"
+    },
+    {
+      "path": "input/batch14-ghost-supplement-source.json",
+      "bytes": 15858,
+      "sha256": "c247839ed5fc41229edd5a940d4d8a5cf252af23d2f6178a00b708022f611d8a",
+      "git_blob_sha": "b59c1c05f6dc2574720b0805b76e93dd8f580f48"
+    },
+    {
+      "path": "input/batch14-integration-audit.json",
+      "bytes": 11816,
+      "sha256": "94d599b563aa90335a2dfb548ff7ddd1ece20be2e332f73e1a1724522530d190",
+      "git_blob_sha": "df0e317af9cc963a975a0a2666fa54b71689935b"
+    },
+    {
+      "path": "input/batch14-marked-review-source.json",
+      "bytes": 18285,
+      "sha256": "4b2f6b20018b3392627cdb23a9b8230f1e9a8b0c3781c4919799e41b1ff9870c",
+      "git_blob_sha": "743ebe58af8ac43ceceff04e4797559a19da4a37"
+    },
+    {
+      "path": "input/batch14-odd-deficit-review-source.json",
+      "bytes": 5267,
+      "sha256": "ecea242045fa9c9f06d5fb52bcdb5e4d42bb922bef62986ca6a2608512b6999a",
+      "git_blob_sha": "e7923e5d8e6f69a4a067a18789f12e444acc6528"
+    },
+    {
+      "path": "input/batch14-odd-deficit-source.json",
+      "bytes": 24328,
+      "sha256": "488a5f36a4267b699953b784f7f0c6b7d191761e590ef830fe512588dd29579d",
+      "git_blob_sha": "910bd9ceb346837a62a407838f1a8f157aa24444"
+    },
+    {
+      "path": "input/batch14-own-baseline.json",
+      "bytes": 39433,
+      "sha256": "3137c0816cf61b73d82b832756957544fa96b88893fe86435479ee7353e88362",
+      "git_blob_sha": "3a469df8b675845ac65d7fd768c5671ff628291a"
+    },
+    {
+      "path": "input/batch14-pair-iic-adoption-source.json",
+      "bytes": 23123,
+      "sha256": "a689c127450ab7f9405d4247c517c2c57ddaa630d80d272c995b38112012d4a1",
+      "git_blob_sha": "afa5b6fb06d1ac7aff2a91bbcbb2aa75a235ea44"
+    },
+    {
+      "path": "input/batch14-pin-flux-review-source.json",
+      "bytes": 6268,
+      "sha256": "d5759ed389a3e7d0c099d277e3a8f6d3b35e99519697b4227a20387a6a2859c2",
+      "git_blob_sha": "cd9a5df6b41e194862a846ddb14286fc7acf6fed"
+    },
+    {
+      "path": "input/batch14-polynomial-density-source.json",
+      "bytes": 21322,
+      "sha256": "104125a1eed5ee9eb71730b78d64e484187db5709a12499b5bb25d1c75237705",
+      "git_blob_sha": "eac34ce22616cc93ed92ff0c103e13f3bdac2359"
+    },
+    {
+      "path": "input/batch14-scope-final-review-delta.json",
+      "bytes": 8733,
+      "sha256": "f4c38ff50c3235b1bfd2004d81dbdf0ee7d97bc084c15d14445ba25a4d1a3f9e",
+      "git_blob_sha": "03637a5e66abd4357876659e2a1930b98e06eb9c"
+    },
+    {
+      "path": "input/batch14-separation-review-source.json",
+      "bytes": 10926,
+      "sha256": "5e4770334fa25c1967dc29811cd8f0aa6cc996626ce422e21d56912e0d7e3421",
+      "git_blob_sha": "627706cf0409f798b312f0862149b61b2676e3fc"
+    },
+    {
+      "path": "input/batch14-separation-source.json",
+      "bytes": 16398,
+      "sha256": "4b33a1ca10b40a431a5383f2d775a668e5cbb7abc98ead6c8335a6e0510c0b4c",
+      "git_blob_sha": "884d50f2425e67d0f96d1db8f360f7f1e0de658a"
+    },
+    {
+      "path": "input/batch14-source-final-review-delta.json",
+      "bytes": 5674,
+      "sha256": "f5e59477363dd5287f8d2adc2d73532ca60fb3b9f1a274c36e1577e06c8d0ce9",
+      "git_blob_sha": "0e1bf03221f78334ebdc2ff884cd182b8282fc0f"
+    },
+    {
+      "path": "input/batch15-amplitude-deletion-potential-sources.json",
+      "bytes": 2780,
+      "sha256": "a022574998c30382a878f6ba0c96a7a961f0e1c0e98beca7f45e1e7888e57456",
+      "git_blob_sha": "ddb8bb58b7d5db2ab1da204c24336aa5cdc7e909"
+    },
+    {
+      "path": "input/batch15-amplitude-final-ledger.json",
+      "bytes": 8681,
+      "sha256": "486adc21e8dd49394a6ffecc20d5348bc8d2a131beee3cbd73a14ec67018300d",
+      "git_blob_sha": "9983a0a8458a5c5a5f500b9e4f617180f55a9ad5"
+    },
+    {
+      "path": "input/batch15-amplitude-own-source-meta.json",
+      "bytes": 4470,
+      "sha256": "91487e21dd2f3b114e9ad0942e07ae22e7e14d4f1767a27a0e918c9b0dd95943",
+      "git_blob_sha": "0cd3bd32268e9201826025e51101a62fa8a28aa9"
+    },
+    {
+      "path": "input/batch15-amplitude-review-interaction-sources.json",
+      "bytes": 17085,
+      "sha256": "d99489adb25f19f34d56fc14f4e547f6e45c9efd6ccc29979c1f89f803113011",
+      "git_blob_sha": "22b6a732f717336d8676bbd716bf928aeaa1a722"
+    },
+    {
+      "path": "input/batch15-amplitude-sources.json",
+      "bytes": 20925,
+      "sha256": "dc22a51b37404b91d95f3c1e06d937fed309634cec31a4a4a03056fa386bdf2e",
+      "git_blob_sha": "13e173789aeee256b55c74ddb4a031fa714cc181"
+    },
+    {
+      "path": "input/batch15-interaction-ledger.json",
+      "bytes": 19122,
+      "sha256": "c26c72b03ed030a174e2ac87a6a38a973e386add9f0af71423817def0c8ad0ba",
+      "git_blob_sha": "5f6aaed3233a6f6fc812790260ca728d05f79214"
+    },
+    {
+      "path": "input/batch15-own-baseline.json",
+      "bytes": 51600,
+      "sha256": "6fb5bdb8ad3f88f3955c1149c2d19c8bbb0ce1663063493465fcce7f0a71d1a1",
+      "git_blob_sha": "bbb1b14bfe7e37aecb40928772d6544a1f9940c1"
+    },
+    {
+      "path": "input/batch15-peer-3.3.3-adaptive-spectral-regularity.md",
+      "bytes": 13741,
+      "sha256": "3c101f452617fae515af5e563d0fab9644ecd86e3ce06bf9c389274329fee60d",
+      "git_blob_sha": "7680484a096691cdb42b0691ca1bca5cd16af385"
+    },
+    {
+      "path": "input/batch15-peer-3.3.3-annealed-domain-mixing.md",
+      "bytes": 41787,
+      "sha256": "9a9a260ac7c2169e9af645adbf7c0683de1dc9c8e52e3dae04d3542bfda9222e",
+      "git_blob_sha": "4cefe26a41baa4b5a3ba434c6cd6aa2c6892b7f8"
+    },
+    {
+      "path": "input/batch15-peer-3.3.3-annular-deficit-deleted-domain-recursion.md",
+      "bytes": 24507,
+      "sha256": "a119847567137d07ef839624e003b8b2d12a7f3416c520aceed2f8e4175fdf7e",
+      "git_blob_sha": "e8350191c91225589b4b6cc5fc0ec433eafed158"
+    },
+    {
+      "path": "input/batch15-peer-3.3.3-critical-bubble-hardy-growth.md",
+      "bytes": 10546,
+      "sha256": "3ee408346c6e3a7f8882b1a16e6b8a5f4cb12cc6a6f82d516772c6e71fc33669",
+      "git_blob_sha": "fc7b6a9e885b49b49d32bb7dbfece789aa22b1da"
+    },
+    {
+      "path": "input/batch15-peer-3.3.3-odd-source-total-current-mixing.md",
+      "bytes": 22182,
+      "sha256": "5a104281b49128123dadf5cd230ae96f5a27a9b92dfcad7b31d4bae1fc9765b1",
+      "git_blob_sha": "d70cd8ba867c3f3d3dfe48806d13d7bb811eb8d4"
+    },
+    {
+      "path": "input/batch15-peer-3.3.3-quadratic-annular-source-comparison.md",
+      "bytes": 22695,
+      "sha256": "1d583e82a901b530d883d7ed09029d4cf89e26f8415f766051d39569541a6f0c",
+      "git_blob_sha": "69250e88477e475c0659aa22615b92fb5910a8e0"
+    },
+    {
+      "path": "input/batch15-peer-3.3.3-review-annular-deficit-deleted-domain-recursion.md",
+      "bytes": 22860,
+      "sha256": "fcc5f245f038bf00ab344a1dc4f55b7353d217844f2cf3eb3f577bc1614ba46d",
+      "git_blob_sha": "3b12bbc7ad1db0ace03f917350849be60531acbf"
+    },
+    {
+      "path": "input/batch15-peer-3.3.3-review-critical-bubble-hardy-growth.md",
+      "bytes": 17201,
+      "sha256": "eb0e9f21c17d3082131113f2e1d7cc3785827ce571db237daff74fa3b6529b25",
+      "git_blob_sha": "1ac8e108bdd66cf4eb26aabae48a1ec70af15276"
+    },
+    {
+      "path": "input/batch15-peer-3.3.3-review-three-port-annealed-annular-response.md",
+      "bytes": 28154,
+      "sha256": "9cc464d266d57c41943fe098a80dd44735924deae292899a025d4bc640db9d75",
+      "git_blob_sha": "a590361266394ae21394dc9b943e3a621001f951"
+    },
+    {
+      "path": "input/batch15-peer-3.3.3-source-multiplicity-response.md",
+      "bytes": 32428,
+      "sha256": "83cfc2665a842569385795222eadc4c953f85aefef10040ec3e039db519be5b3",
+      "git_blob_sha": "ed714c80d02efcaac1d3136261465a64e5869dd6"
+    },
+    {
+      "path": "input/batch15-peer-3.3.3-source-normalized-return-flux.md",
+      "bytes": 19440,
+      "sha256": "b0ee67e80a59355e88e45967faa373f678f315f2b318b93e3bfacb62227fc93c",
+      "git_blob_sha": "9b34dd1fa00137e1210e3dd0ef1dc438a76767c7"
+    },
+    {
+      "path": "input/batch15-peer-3.3.3-three-dimensional-flux-input-budget.md",
+      "bytes": 20578,
+      "sha256": "8f00c9fefd4a12eb659f5bd42bf782ca7ea85d23b4e868913739be11daa9d651",
+      "git_blob_sha": "08d00f899783503b3b47649dd83276124418fe71"
+    },
+    {
+      "path": "input/batch15-peer-3.3.3-three-port-annealed-annular-response.md",
+      "bytes": 30002,
+      "sha256": "06d695d8612e8d86da352cab2f0ebc4682f1ccbb54b5ffb2ee5da137c3a68be5",
+      "git_blob_sha": "fc59796fe4e631397afe94d9ba9c8b37b8a4a2ea"
+    },
+    {
+      "path": "input/batch15-peer-pro-partition-ratio-second-moment.json",
+      "bytes": 5679,
+      "sha256": "434bf2f3e7689afa366899ed67c9a39eff5b8d0589cc8d24f14245789e6732cb",
+      "git_blob_sha": "b0c725ac14fc7b33aa549e50b6d38300294cdd36"
+    },
+    {
+      "path": "input/batch15-peer-pro-partition-ratio-second-moment.md",
+      "bytes": 19113,
+      "sha256": "58470ec1acd4cb2a9beba51dfd8207b3df6ad6400405c46e0749be303f373c55",
+      "git_blob_sha": "93a1a215c56a39cb3b3ad189341e85f56cd30c97"
+    },
+    {
+      "path": "input/batch15-peer-pro-review-partition-ratio-second-moment.md",
+      "bytes": 6209,
+      "sha256": "a3f21dd4c0ff47a132d30b4533b97eb057be984093609a75797f8e1bfcaa6f06",
+      "git_blob_sha": "46be9a588b658f4244ba81d35291e94003f3510b"
+    },
+    {
+      "path": "input/batch15-peer-pro-review-separator-contact-signature.md",
+      "bytes": 8161,
+      "sha256": "451f7aa5f161189b86b49885827bd6de947770afee707317918cbd00bf86ae3a",
+      "git_blob_sha": "21568c937feb96674f0c472f774e9b98629244d1"
+    },
+    {
+      "path": "input/batch15-peer-pro-separator-contact-signature.json",
+      "bytes": 5547,
+      "sha256": "9db01973b81829cefa48c4d53c9920b674707018a815a667cc216775c2ffd2bd",
+      "git_blob_sha": "370fcd89067504f38795f745203866a72bd05f6d"
+    },
+    {
+      "path": "input/batch15-peer-pro-separator-contact-signature.md",
+      "bytes": 24762,
+      "sha256": "21af642681c9f54fccbf4061db49f8f4447baecd5442bbe6f473147f44cdb4d8",
+      "git_blob_sha": "25b5677d963723aff06e4861f7a4785f4a2ab92a"
+    },
+    {
+      "path": "input/batch15-peer-pro-source-averaged-current-transfer.md",
+      "bytes": 15186,
+      "sha256": "8eb5d5cb1df4ed449dda2c0c931a46aa248c3caed370317ec5019669bf97ed01",
+      "git_blob_sha": "edbc0fe9b40466c788cbda2c66021c358ae8aa7a"
+    },
+    {
+      "path": "input/batch15-peer-source-inventory.json",
+      "bytes": 69734,
+      "sha256": "eebda1f936d42a582e36a8db16e80609fa6e1133672c1dbb696c1bf628c082f3",
+      "git_blob_sha": "84fad191d7e7576d6955fc8d336a2a79c1215543"
+    },
+    {
+      "path": "input/batch15-radial-final-review-supplement.json",
+      "bytes": 12449,
+      "sha256": "3d0907e3d24466e01de1d4cee83fe77f6cfce1de3c01aab861887c8c4d5203b5",
+      "git_blob_sha": "f8a30b07bb86021d7e3b3ae18809681a483d01bd"
+    },
+    {
+      "path": "input/batch15-radial-review-extra-source-records.json",
+      "bytes": 5359,
+      "sha256": "dce7552241422683fc76e81324e586787feb40385c3114192541cb445588456b",
+      "git_blob_sha": "c3d5ec9b0dc05e0720959847cb2614c5cd7204b1"
+    },
+    {
+      "path": "input/batch15-radial-sources.json",
+      "bytes": 29869,
+      "sha256": "008d539e953d3afe266e177a67ee51e2445ac368f7745a57071119e2961fcf86",
+      "git_blob_sha": "4d9289a221a2bf66ae4283162c707ea4ff246938"
+    },
+    {
+      "path": "input/batch15-root-read-record.json",
+      "bytes": 12539,
+      "sha256": "a30be950970dad6c3573fa0103ee79615139365247c47217c994e9f2faad6a8f",
+      "git_blob_sha": "2bd8dc8b5b8c1f99aef63968be262e38b47ca4b1"
+    },
+    {
+      "path": "input/batch15-source-checkpoint.json",
+      "bytes": 1349,
+      "sha256": "7bceff09c91150b389412a8c123fcd449c6895244ac1568842e0c4740f192414",
+      "git_blob_sha": "ea4994098782e249d13c2284104b1cfd0939beff"
+    },
+    {
+      "path": "input/batch16-amplitude-source-ledger.json",
+      "bytes": 33020,
+      "sha256": "95f5a7e359f2d2593919e664214668ed4715e1890ea56171cf61df106b93903d",
+      "git_blob_sha": "d0913f179a14ecaac9231cf21255b516fa7a0b64"
+    },
+    {
+      "path": "input/batch16-checkpoint.json",
+      "bytes": 815,
+      "sha256": "fe46a541ab848aad321aec492825026f3789333eaea8c604c6297b573957675f",
+      "git_blob_sha": "6e31943be03260702dc800f8c839d3072e8f0919"
+    },
+    {
+      "path": "input/batch16-current-mixing-review.json",
+      "bytes": 12274,
+      "sha256": "82f9e17ef35005c0c763b77a9a24f62d51ef3b6532946d0c5d8f81a7a320a15a",
+      "git_blob_sha": "79795b9b928f4b36becb0801ea183c23edf4cac4"
+    },
+    {
+      "path": "input/batch16-finite-source-reflection.json",
+      "bytes": 7520,
+      "sha256": "f46045c83e6c870212d92abfb2d4d4ea11aba53d6bd452ae513333c8350422c6",
+      "git_blob_sha": "90e0db5541124d7f22de4bd90b58fccbb1f191c3"
+    },
+    {
+      "path": "input/batch16-history/current-mixing-review-pm-only.md",
+      "bytes": 24294,
+      "sha256": "1694e7988faae38744151055c5689077a6a701b5455a4585c4f8f46ba7595213",
+      "git_blob_sha": "a3022214f59d04c576fc706f43255f4638193d49"
+    },
+    {
+      "path": "input/batch16-history/selected-vacuum-swap-initial.md",
+      "bytes": 32541,
+      "sha256": "e126932ca1df4e5c3e6cbf50eadca7d1ccd8633809ffdd370335ecbfe648d3bd",
+      "git_blob_sha": "c4b413ac6643054e6c5dade6bb8b7f2cc0074cae"
+    },
+    {
+      "path": "input/batch16-history/selected-vacuum-swap-wording.md",
+      "bytes": 32539,
+      "sha256": "0690238ad38fe35f8448cc4b90e736c600aa815aaceb77462f584a73bdd25d03",
+      "git_blob_sha": "b6ef756e05fe6754f0df98fdaae3f52e4595c51a"
+    },
+    {
+      "path": "input/batch16-own-baseline.json",
+      "bytes": 150321,
+      "sha256": "1a7cbf463b2caae3194f5c701f8070b55d327d465b0b68089174ee683a066ade",
+      "git_blob_sha": "8656efb8380c545ebaa895d32342dc4ec8fe9f5d"
+    },
+    {
+      "path": "input/batch16-peer/predecessor/work/current-hit-prediction.md",
+      "bytes": 23256,
+      "sha256": "d75ee9d401c23bdbf7189a3642e9bbc9fa2bf7f4db8860dbfbf0a10be8ab94cc",
+      "git_blob_sha": "3c3876178ed92e47961d7ee0aaa6c2ab057ca9da"
+    },
+    {
+      "path": "input/batch16-peer/predecessor/work/reflected-current-screen.md",
+      "bytes": 17037,
+      "sha256": "89dcf6283611897d9788d750b5710130e7e4091899977825312f60a5c4e7bd34",
+      "git_blob_sha": "0ec822d8f03d4e0daa243ae7cb2a19d7eabbf706"
+    },
+    {
+      "path": "input/batch16-peer/pro/checks/check_contact_transport_certificate.py",
+      "bytes": 14366,
+      "sha256": "9b55e802864602e2a621b1b69916ca338e1934d98a01ec5ea6b856bdf8141f73",
+      "git_blob_sha": "bf6b82418eb85b87e80085bc6ca852a397d357b0"
+    },
+    {
+      "path": "input/batch16-peer/pro/checks/check_source_resolved_transport.py",
+      "bytes": 20217,
+      "sha256": "84d95e70b58aa94c241238f4c5f7f0f8c22e296c1c88b9d970881c0540281702",
+      "git_blob_sha": "9771cc8e869751c8507a02f79daf7ad1fe6b34f2"
+    },
+    {
+      "path": "input/batch16-peer/pro/input/sources/contact-transport-certificate.json",
+      "bytes": 6214,
+      "sha256": "5d016ae2b153c8eba4e6da4c171a4a9e9c691c77c609d6e3ce81cbacf4b46179",
+      "git_blob_sha": "69b7fcdbe107c9c8f588330beed494b04360692e"
+    },
+    {
+      "path": "input/batch16-peer/pro/input/sources/native-component-localization.json",
+      "bytes": 5696,
+      "sha256": "b7d81f77788e33b59eba330a0234f2d48f0900cbeaa317b67d3171e3f428639c",
+      "git_blob_sha": "bc60fdba0939ff01838ab29786897266de304f39"
+    },
+    {
+      "path": "input/batch16-peer/pro/input/sources/source-resolved-contact-transport.json",
+      "bytes": 6531,
+      "sha256": "06d07007cf8252233cfadc0140a368653ab997ec7a692eb335ca7ac56aa89c60",
+      "git_blob_sha": "35a0eb5076338e2b8fdeae9924fc6aa2ae90c4b9"
+    },
+    {
+      "path": "input/batch16-peer/pro/output/contact-transport-checks.json",
+      "bytes": 7001,
+      "sha256": "4f5cdaaa6330cf93057d974e9d382ef2f9e40d98f617621850a42f2949aa8050",
+      "git_blob_sha": "7f032841f1cb19320bcaaf637eccb84e9c45f694"
+    },
+    {
+      "path": "input/batch16-peer/pro/output/source-resolved-transport-checks.json",
+      "bytes": 10332,
+      "sha256": "4a2ce1f89e2583d0c74f29cb208ceb4f63c1bca2f61ca82aaca48314e7728875",
+      "git_blob_sha": "66a9daeebae80af4cc3107fc72433d764297527a"
+    },
+    {
+      "path": "input/batch16-peer/pro/work/contact-transport-certificate.md",
+      "bytes": 21039,
+      "sha256": "76350f1d9025f8775b777892bf6ad5d2baad27e5c87d73fb0b23e5df556633b7",
+      "git_blob_sha": "bfe5613b2dc818fcaaf2b84bb9a2b4dcacec10a8"
+    },
+    {
+      "path": "input/batch16-peer/pro/work/native-component-finite-volume-localization.md",
+      "bytes": 23349,
+      "sha256": "7c7287313f3e55d7b9c9f798fc497649ef5ad79adc2224081c73461566d9aff0",
+      "git_blob_sha": "7884d5518d30a644b4882b25fff05251cf61dc5a"
+    },
+    {
+      "path": "input/batch16-peer/pro/work/review-contact-transport-certificate.md",
+      "bytes": 5887,
+      "sha256": "ef2af8a196607d2352dc5c2a89a8f4ee9a695d10eda15dc49a0e53825c09986a",
+      "git_blob_sha": "11d8bead5d852c8813e18cd4a4cd4a97d0a51260"
+    },
+    {
+      "path": "input/batch16-peer/pro/work/review-source-resolved-contact-transport.md",
+      "bytes": 8397,
+      "sha256": "96bbd211595e80e679bd37065d8d7881788d43220192f6991a37229e3475d176",
+      "git_blob_sha": "5ec420b1975427de59fd5c88354804463ced1cda"
+    },
+    {
+      "path": "input/batch16-peer/pro/work/source-resolved-contact-transport.md",
+      "bytes": 25961,
+      "sha256": "c7aaf0e352b41cd5e1a5f385d60a1dea2338d92eda897a25b672c9f5eafb9c43",
+      "git_blob_sha": "ac0804da424816db22c3ac549c8279f7d3c612ee"
+    },
+    {
+      "path": "input/batch16-quantitative-annular-deficit.json",
+      "bytes": 10994,
+      "sha256": "63ca61674057187dbde195ad1de8ab6c4741d06899b80276cc094d120002b571",
+      "git_blob_sha": "12f9ea8ae3f91cba46a37d0ddd27046fa9077994"
+    },
+    {
+      "path": "input/batch16-radial-source-ledger.json",
+      "bytes": 12812,
+      "sha256": "f2cde5c934eaac864f7df30ae1363340ff8fdb7ca6a43b3c38af56f4158ecfc8",
+      "git_blob_sha": "843e6479853f83e13b9714bdad4f437ef1b7d841"
+    },
+    {
+      "path": "input/batch16-reflected-screen-audit.json",
+      "bytes": 10066,
+      "sha256": "6ec853141f3b6dc64f6fb4559978764fc6c82ecc1700c1b909171d6ec4f0fad7",
+      "git_blob_sha": "a27fec0aef048b2c4c4e1c35711dab224a346b60"
+    },
+    {
+      "path": "input/batch16-report-review.json",
+      "bytes": 15852,
+      "sha256": "163bb80ad3644d21dab478c8540cbcfed213c28215998d80fff99217d19310c3",
+      "git_blob_sha": "6e934c07de7804336e9f82fb365dfa451f1b1557"
+    },
+    {
+      "path": "input/batch16-root-read-record.json",
+      "bytes": 20089,
+      "sha256": "7a9c7c9934c99e5c23747ad37bca5534501ae0353f111326fa978a588d2cd938",
+      "git_blob_sha": "acb147e91a964b18facbf484e9b0182395ba9eb1"
+    },
+    {
+      "path": "input/batch16-selected-vacuum-review.json",
+      "bytes": 8545,
+      "sha256": "eff7ee193b6190ff43809c015f2ae617ac1ecc3973910a38b04c76029dcb2572",
+      "git_blob_sha": "fd4f7aeaa1a299e7f4348285bf58358a26407ac5"
+    },
+    {
+      "path": "input/batch16-selected-vacuum-swap.json",
+      "bytes": 13793,
+      "sha256": "01b951418527d4015dbaecbc4ae445f9dcabd75375d81d0dc697faad209760e6",
+      "git_blob_sha": "63dc47a004a5aa434c9fcd6bb65293b32952dde9"
+    },
+    {
+      "path": "input/batch16-transport-review.json",
+      "bytes": 7927,
+      "sha256": "f90f6783564b19ce57022dfeb0b0bcb09760f54d76ad6c61bd5e2703eb0d0b1c",
+      "git_blob_sha": "c86912b7b5bbcedc55544698cd6763e3802d6721"
+    },
+    {
+      "path": "input/batch16-vacuum-cycle-localization.json",
+      "bytes": 12127,
+      "sha256": "cb166eb8d4a36ea953f187d1635d701700d2c9ed90bfa647337090ffc25d8ecd",
+      "git_blob_sha": "6245928f7b3e91cf1b8185c6e85a0ce23ed0a56a"
+    },
+    {
+      "path": "input/batch17-check-artifact-link-fix.json",
+      "bytes": 2546,
+      "sha256": "553512c9fc0530cf7aed47fd84be4736c9b1a83d960b1c2ce6177454f96b09bb",
+      "git_blob_sha": "ff1ca39af587916134e841f30e2e1309e912a7de"
+    },
+    {
+      "path": "input/batch17-checks-addition.md",
+      "bytes": 1965,
+      "sha256": "4ce8adec443706ddb02b0346ca62a14d9c15a360d3929dfe7da24af539200c52",
+      "git_blob_sha": "0298bbbcf0cb5f70cd4e27b69bb831d8fe2fb930"
+    },
+    {
+      "path": "input/batch17-current-review-batch-scope.json",
+      "bytes": 18557,
+      "sha256": "77d0658f534236d03a4c185099fec0367d76f390d7291ffafdd34a14a790288f",
+      "git_blob_sha": "c95aacb215164a172ac093c7a48efa75d795628b"
+    },
+    {
+      "path": "input/batch17-current-review-replica-deletion-iteration-sources.json",
+      "bytes": 8128,
+      "sha256": "e28ae1c0d0adb8e768f2bf771d86614262f2aa45d0370e87a2b64ea5d8e6eb90",
+      "git_blob_sha": "c277ace3086f133bfaa5986f2cc685cbaceeea4f"
+    },
+    {
+      "path": "input/batch17-current-source-ledger.json",
+      "bytes": 15505,
+      "sha256": "2a4cf0a069c89a3004991187780eafa28fcd00ede6d690e82a46853de314e7fc",
+      "git_blob_sha": "edcc750d68fd53f4351e7cc96ce0d50fe17bbefe"
+    },
+    {
+      "path": "input/batch17-flow-cross-review-ledger.json",
+      "bytes": 13609,
+      "sha256": "9691a30a10263f4368c3983b4ea997b6ab94624a9016499e921e954b56767910",
+      "git_blob_sha": "379f22378ca7c51385ebb9cab8226b95676f48dc"
+    },
+    {
+      "path": "input/batch17-flow-endpoint-resolvent-ledger.json",
+      "bytes": 17956,
+      "sha256": "d067bf14db46a42b678a10333829cf4828d74965ace901c4ac0e385986e452fe",
+      "git_blob_sha": "209f8140a15373d44c4d09bc39ecefd0ada9a37a"
+    },
+    {
+      "path": "input/batch17-flow-source-ledger.json",
+      "bytes": 18325,
+      "sha256": "24eb6768075ca83439ac75a2029a03daebac4d878c0bc00067dbcfad148215ef",
+      "git_blob_sha": "3b4f320048b0ddf83af0b26aea62bbb7dfe45d24"
+    },
+    {
+      "path": "input/batch17-own-baseline.json",
+      "bytes": 210679,
+      "sha256": "07713bafaf2b6edb6d0e4f4aaf7a8295a1cd221a80ec1d5e69efeca8e314a699",
+      "git_blob_sha": "acb334c68b6015241d34576f73adfd48dab56464"
+    },
+    {
+      "path": "input/batch17-peer-exchangeable-transport-gap.md",
+      "bytes": 18805,
+      "sha256": "55d2fdf0a62a18798f9d90f686927a8f1f0da03c6a8ad966c101442db4c036d7",
+      "git_blob_sha": "3c884e31998fc3c058417c750cf06839396a956b"
+    },
+    {
+      "path": "input/batch17-peer-replica-deletion-iteration-sources.json",
+      "bytes": 5736,
+      "sha256": "1c6eef575263b85b59628cc18d00ef9ad5489ae72989eefe6ebc640a0da45a4e",
+      "git_blob_sha": "b428be79667f7bc52ca36a0d21d4404e3853d62d"
+    },
+    {
+      "path": "input/batch17-peer-replica-deletion-iteration.md",
+      "bytes": 18375,
+      "sha256": "1102940e58eda4dc1c73af45c53db67ece17eb2fe6d057d268ceac28f94e99cf",
+      "git_blob_sha": "1f86ff555e55b3428ede262d2fde9a10c2028ce3"
+    },
+    {
+      "path": "input/batch17-peer-review-exchangeable-transport-gap.md",
+      "bytes": 6692,
+      "sha256": "3974a5e5cc59948580b9f1363a790be494a4b2ba6e57f68ca820d2159ad6eacd",
+      "git_blob_sha": "0f65f6b2c47f36a335d09d2e36786d91a0752bfa"
+    },
+    {
+      "path": "input/batch17-peer-review-replica-deletion-iteration.md",
+      "bytes": 6289,
+      "sha256": "ffdaf174f8198c1002a80fc03e2a2c23ce2a787593fecbd2e43e6137368e81dd",
+      "git_blob_sha": "77bb618bf803567ccbf83475fd828a825e6a1bcf"
+    },
+    {
+      "path": "input/batch17-peer-review-screened-deletion-response.md",
+      "bytes": 9314,
+      "sha256": "b33d05f2a5173e8d169b2e640414fc6ed6542274d32409f138a8a3da44de60c0",
+      "git_blob_sha": "c59b678832957f412141f4d5b22855baafa31da1"
+    },
+    {
+      "path": "input/batch17-peer-review-two-source-deletion-stability.md",
+      "bytes": 6288,
+      "sha256": "db1f71d1bb019b35d0d76f14ed4346523fa50a959eac6ca1ef72802e7910d5ba",
+      "git_blob_sha": "fd0c599ffb00290ab903fa9ad50975e5a143f7c7"
+    },
+    {
+      "path": "input/batch17-peer-review-wire-transport-invariance.md",
+      "bytes": 10014,
+      "sha256": "babc855978f1f9398d7752ad0e034279bf989747aeaa26b715a7959d19c6b389",
+      "git_blob_sha": "028bfe4a462ea02ea1ad5b28a514c385bc5e4eaa"
+    },
+    {
+      "path": "input/batch17-peer-screened-deletion-response.md",
+      "bytes": 24129,
+      "sha256": "5e38bbe625d276853b8e4fbdc2d85eb5d850851ab9b9a1160a33c5364e571c05",
+      "git_blob_sha": "40f45841803330e05faa715bf47a154973f7d300"
+    },
+    {
+      "path": "input/batch17-peer-two-source-deletion-stability-sources.json",
+      "bytes": 5870,
+      "sha256": "12164cda6478a6e7ceb0676f19065a1a713ca7167f92decc2b0e8757e6384e7e",
+      "git_blob_sha": "35a136bace18a25e3aa5279e1d0c79bd58be4e28"
+    },
+    {
+      "path": "input/batch17-peer-two-source-deletion-stability.md",
+      "bytes": 18891,
+      "sha256": "4fb3dc4fed3b746c427b00a365668e7b8e3b6c0e4522c8980f80f53a9e2e247c",
+      "git_blob_sha": "1359fc64341c374f7cca4f5a8858e208b87eabfa"
+    },
+    {
+      "path": "input/batch17-peer-wire-transport-invariance.md",
+      "bytes": 26109,
+      "sha256": "fc5653edf6ce4a941667c9a4f66bca1203f2119ab6d0e9007d495b111b4230c5",
+      "git_blob_sha": "278aff2e857adf655e66267bc92c2fca0f3b842e"
+    },
+    {
+      "path": "input/batch17-readme-addition.md",
+      "bytes": 6365,
+      "sha256": "d52c8d10c4a12cc27a8e3170a903a248fca6c9d56b2046a0f3ceddbcec8f0486",
+      "git_blob_sha": "c21a999ed83fe0fffc2ca0dcd35dae672095138a"
+    },
+    {
+      "path": "input/batch17-replica-checkpoint.json",
+      "bytes": 345342,
+      "sha256": "ed27a4d80fee4366ca6add10b3bb9331743d921590ad5318712ab4fa02f0bee5",
+      "git_blob_sha": "6a82c2d5daf12f27cb4dad16255263149aa9a746"
+    },
+    {
+      "path": "input/batch17-repository-checkpoint.json",
+      "bytes": 348303,
+      "sha256": "439c539a9fbec6a579bc80d1248ff7038aa4373bc99d855afe1df851c2ae6627",
+      "git_blob_sha": "717921ea7382b4fc9969a1d2da95e53a73e0f3f0"
+    },
+    {
+      "path": "input/batch17-root-read-record.json",
+      "bytes": 44147,
+      "sha256": "0274e1ef2373d304176457e5a19a5c5cae7d113eea07413307adf7190fe0dc2f",
+      "git_blob_sha": "043de2edaa6f4a89ddde12f74a143f25d8430c54"
+    },
+    {
+      "path": "input/batch17-sequence-deterministic-interface-ledger.json",
+      "bytes": 6098,
+      "sha256": "5c29d8f4bed8742fd22784af6dc70ab5d1345e57cae2d487a8db36b652f7d0dc",
+      "git_blob_sha": "0243081bd4bb898bf156b8841bff3898d91a3ca1"
+    },
+    {
+      "path": "input/batch17-sequence-review-endpoint-resolvent.json",
+      "bytes": 5344,
+      "sha256": "1f41bf8b1ec66bcd813c64b126ff37934c8a58624426e1d5d280617ce795dd23",
+      "git_blob_sha": "5b93155c7054c600dcd0df8e366e391c3957f736"
+    },
+    {
+      "path": "input/batch17-sequence-review-native-dipole-translation.json",
+      "bytes": 11723,
+      "sha256": "d1d7bf552f0b4195037a8c7336e22e6c88ed846f6c1e77ba444d480bfdf02754",
+      "git_blob_sha": "5e654a8897d266a1a4a7279561ff0fa009f2f710"
+    },
+    {
+      "path": "input/batch17-sequence-source-ledger.json",
+      "bytes": 11741,
+      "sha256": "3e26d221076c86a8bd6bb92e4676495e1f0be7a56bed19578bde217daefb5637",
+      "git_blob_sha": "c0bd076c255af6138dfda7902cff942bd824448c"
+    },
+    {
+      "path": "input/batch17-source-audit-addition.md",
+      "bytes": 7601,
+      "sha256": "d7dae695ad4eb11845f251dc0ec3d743a1f5734988e3d2b20adee3e006a3ae27",
+      "git_blob_sha": "3ee8b2955adec604e81076370266cf7cd35c7827"
+    },
+    {
+      "path": "input/batch17-status-addition.md",
+      "bytes": 11569,
+      "sha256": "c50b813a5f3b12add3d986fb9622b64449423f45045930285670504533a5f79a",
+      "git_blob_sha": "4b40493262f41bfc381e0a95a110df3b093cbaff"
+    },
+    {
+      "path": "input/batch18-source-index.json",
+      "bytes": 10397,
+      "sha256": "3b0a0317405245a41c5e2d8ce69a0d97ce9dc7dfa07554e026c0f6ae5aec9133",
+      "git_blob_sha": "a6f931068544c02553fc2961ea8a7195f6a0ee9c"
+    },
+    {
+      "path": "input/batch18-unit-audit.md",
+      "bytes": 12248,
+      "sha256": "19caeb78d78144d2f12424e132f147f143e4c291c46e7e3b19955cd44eca1695",
+      "git_blob_sha": "a97a26c4bcd46288d769a70c657262f3aedcda79"
+    },
+    {
+      "path": "input/batch19-peer-3.3.5-audit.md",
+      "bytes": 13966,
+      "sha256": "d94bec9ced303de8deb33c8de61d0b12ad78271c35f294711faba255438bfaf7",
+      "git_blob_sha": "40602b27180b0e220bb14c261455b5975a73ccf9"
+    },
+    {
+      "path": "input/batch19-source-index.json",
+      "bytes": 46755,
+      "sha256": "03cd5055aacd4b0f206ba1c68f81e1e563083e207a0a8b106d1ef7e87d7e890c",
+      "git_blob_sha": "5a575f85359a6ba5b78d8e81a43e9cdf3ec15fbf"
+    },
+    {
+      "path": "input/batch20-late-orientation.md",
+      "bytes": 7180,
+      "sha256": "1851fe86423f4ff8df9aed5805470a3044c6a6e42717912ff436a4582b06f3c2",
+      "git_blob_sha": "167c40add188c6edca46fabd4109224581fccc66"
+    },
+    {
+      "path": "input/batch20-peer-3.3.1-audit.md",
+      "bytes": 7684,
+      "sha256": "0769e2e8a99f0b4f26b51974389959450415f751d4e6d3f14051395cb82bfb11",
+      "git_blob_sha": "cead619874db6639ffd07ccab33ec155efb7c265"
+    },
+    {
+      "path": "input/batch20-peer-3.3.4-audit.md",
+      "bytes": 12798,
+      "sha256": "1301da4cb5004aaa347152f95d954e52fcca56bde9549fc68c346ebd55d98642",
+      "git_blob_sha": "33615d828b98b0f896ce372935fcd184d0f1d11a"
+    },
+    {
+      "path": "input/batch20-peer-minus2-audit.md",
+      "bytes": 31885,
+      "sha256": "cb6befa46dde304dc8a5bd2fd1d0869cd2528e6fe8a455f48be30caeb5777d3e",
+      "git_blob_sha": "eba10666cf20cc9d6d78d1f5cf1d71d439844ba4"
+    },
+    {
+      "path": "input/batch20-source-index.json",
+      "bytes": 43625,
+      "sha256": "fdc6de3d5391d66350ec01fae6763c066974bb256e0e21b9b928be873d8079f6",
+      "git_blob_sha": "d80558da569abee3b8eb557948667b9f69be7fbf"
+    },
+    {
+      "path": "input/batch21-defect-forum-intake.md",
+      "bytes": 22495,
+      "sha256": "4c794318eafcd71217ccd8c38dc3a72bc380191f77be932a5f5874cdec585367",
+      "git_blob_sha": "115b2343120ed275ef1b17e353050aa87237be2a"
+    },
+    {
+      "path": "input/batch21-deletion-intake.md",
+      "bytes": 21417,
+      "sha256": "8391ec81b778daff732285cfa431f0b2cf1bd95e0d97cf3762f72ef313beb9f9",
+      "git_blob_sha": "800b1b7c7de0ecddf9fa83f29223b12b1d29ed5a"
+    },
+    {
+      "path": "input/batch21-heat-intake.md",
+      "bytes": 17507,
+      "sha256": "f1432674dad4b02235af94a27216d517b75f7136ce257789b33acd2c6543627d",
+      "git_blob_sha": "e90f483dc5787b3e637f52019010d22510a82ab6"
+    },
+    {
+      "path": "input/batch21-late-orientation.md",
+      "bytes": 3738,
+      "sha256": "a693dc6079066d5ef89439709055df252c248462f82c826fcdd0363ff176cb67",
+      "git_blob_sha": "6b59d66dba96dd696dcf11158d4f4e5609dfb7f1"
+    },
+    {
+      "path": "input/batch21-resumption.md",
+      "bytes": 5470,
+      "sha256": "688482163f9da6f0d48c8c011079e8a292eb1e6124f234be8e713c37b8624fac",
+      "git_blob_sha": "009c11c972c8d1cf9ca5c14fd55b59b0f00c157e"
+    },
+    {
+      "path": "input/batch21-source-index.json",
+      "bytes": 57134,
+      "sha256": "b620669a9dc3bc34ac6d9e19c08be7b5b0dc7a24482ef05bda8b48a823656a0c",
+      "git_blob_sha": "80f6f3d49cb84fad15fb68321d725da1828c98fa"
+    },
+    {
+      "path": "input/batch22-resumption.md",
+      "bytes": 6389,
+      "sha256": "3cbdb0c1fd3de6fe220f6dd70d47636823daafcad1a24615b4bbb93b25fd4c8e",
+      "git_blob_sha": "b764ddd3928790db85918097c9fc2d3054c14b59"
+    },
+    {
+      "path": "input/batch22-source-index.json",
+      "bytes": 17873,
+      "sha256": "a9c341a7b869df4f6da48e8798dad5902a76264634f4cf5fd996399f3700e890",
+      "git_blob_sha": "844872431b6e70a9ae2be1c1409974ad3dc6c178"
+    },
+    {
+      "path": "input/batch23-peer-pruning-entropy-intake.md",
+      "bytes": 29705,
+      "sha256": "78c0eeebe055edc8bd6cc0da90e6e83dcc170386e52c2e31baa5423aae8c61c4",
+      "git_blob_sha": "69e82848bba0a93a3ea4e28fe6ec24a4a79fda72"
+    },
+    {
+      "path": "input/batch23-resumption.md",
+      "bytes": 7881,
+      "sha256": "e1f670adab3a6a5582b5ccd286bcacad28e278d78d96415127072cc4eb411699",
+      "git_blob_sha": "42970f0ba585e9058be8bed6e181b396af24c52c"
+    },
+    {
+      "path": "input/batch23-source-index.json",
+      "bytes": 25034,
+      "sha256": "7222c87ee89a769abcd0b080636765807739df0903327f42979c947c2a2491f4",
+      "git_blob_sha": "75d2f8caadd4b91ea1dfb322d42fe0e4fb375da8"
+    },
+    {
+      "path": "input/batch23-unit2-conditioned-linear-intake.md",
+      "bytes": 15523,
+      "sha256": "bd0340a4bdc962b37db616735669938a7a50c1d280b2604c153ffa62163fedec",
+      "git_blob_sha": "b363c239967b75a5b236136de5f6a39789b568a1"
+    },
+    {
+      "path": "input/batch24-late-fourth-attempt-intake.md",
+      "bytes": 9261,
+      "sha256": "2a703f40dad41e3a027ebcb8b1fde7c3e03d26b4485bb0c94bed63ad47542ebf",
+      "git_blob_sha": "8583e878f4a1d4de4b5bf5f16c893f775c31601e"
+    },
+    {
+      "path": "input/batch24-late331-intake.md",
+      "bytes": 11184,
+      "sha256": "d9d8aaf53b12b3a0edd0deb00ddf20cb93368231e56c9ffc6326ee48866e9652",
+      "git_blob_sha": "934d3bc6aa86f3e6e03738fe0dc188d4bc11bc91"
+    },
+    {
+      "path": "input/batch24-resumption.md",
+      "bytes": 6161,
+      "sha256": "b57c63312a6a56037bfcf742afefe777a75d04587bb8ab44ad2d011e9c99583c",
+      "git_blob_sha": "69463e6aeb48de46baabad3bace4cd6d1c6bd808"
+    },
+    {
+      "path": "input/batch24-source-index.json",
+      "bytes": 14753,
+      "sha256": "f584029b0564d8e2b288878b99afda5baac8f0f3c99c00d6795b232e2ec87267",
+      "git_blob_sha": "76614dbcc8470470c338c0d929778dd387a141f5"
+    },
+    {
+      "path": "input/batch25-latest-posterior-intake.md",
+      "bytes": 13083,
+      "sha256": "c737287b02a9d7447d9eb587879aa1356d87c07829bc8ce239251b11c23b79fb",
+      "git_blob_sha": "41d98de4e339353c51c38b21e0ee3051106527de"
+    },
+    {
+      "path": "input/batch25-resumption.md",
+      "bytes": 4027,
+      "sha256": "ef74e7e08a32efa8578385082878a2d9b8206505c0cac6e34a7443447ed152b0",
+      "git_blob_sha": "7a3068405ab378730a55654775b78a95877f22dd"
+    },
+    {
+      "path": "input/batch25-source-index.json",
+      "bytes": 15627,
+      "sha256": "a61905fb50f543a742ded3838cd5b7e588e99b2a286aba9847d8fdd52b649ef2",
+      "git_blob_sha": "9aad7047703677eaaba363519035d9698994f09b"
+    },
+    {
+      "path": "input/batch26-335-intake.md",
+      "bytes": 15207,
+      "sha256": "530546d3a933158cf2f6716bc14c6236f720af08120202592b6b35e556c03011",
+      "git_blob_sha": "8c24bd445a5b9c00da46c8c01061b9b81e22830f"
+    },
+    {
+      "path": "input/batch26-fourth-separation-intake.md",
+      "bytes": 16216,
+      "sha256": "02ce6966040b7cbac3b848241f21451d38e514cedee4bc1d14382c1a1fc3bcaf",
+      "git_blob_sha": "d15a11079240dac8765058de5711eb5536049126"
+    },
+    {
+      "path": "input/batch26-resumption.md",
+      "bytes": 9996,
+      "sha256": "a89516c6dafbfdb0698c112a225e85c855e58a1412c290f5c941d0fa714084b1",
+      "git_blob_sha": "dbf9a2cf3e86f01cb0895fd4242923bdda3be3c4"
+    },
+    {
+      "path": "input/batch26-source-index.json",
+      "bytes": 17274,
+      "sha256": "98fefac151611e4abba95d4bc03eec4c2eb5c6136b82ba09113103da8c6db63f",
+      "git_blob_sha": "d1c104e741aacbda5a69bab71bba2d5c3bcfa4d0"
+    },
+    {
+      "path": "input/batch27-resumption.md",
+      "bytes": 10616,
+      "sha256": "2a545c51e6b8e84845a1b04c491d06d60ca259103288f3983e02ca16088995ce",
+      "git_blob_sha": "e652cc9136befefd5fbe9003def6d460a49f53dc"
+    },
+    {
+      "path": "input/batch27-source-index.json",
+      "bytes": 9702,
+      "sha256": "eae8cac7f20de586046af5cef71112a099d4d2aab19e2b7580e4ca67718ff684",
+      "git_blob_sha": "98809a4a2fa68c8819e3036fc81c43b8fa041a7b"
+    },
+    {
+      "path": "input/batch28-critical-collision-intake.md",
+      "bytes": 4825,
+      "sha256": "b1c60a53c7a393ee032caac325ce35c23b70f6e245afc06efbdf723c2820b6bb",
+      "git_blob_sha": "fafdeac7df24b6436c05277593c7fd2cf8261290"
+    },
+    {
+      "path": "input/batch28-frontier-gluing-intake.md",
+      "bytes": 14187,
+      "sha256": "568f49893e875765101eb4254dfcf3b9f37f04fcc0e7c6a4fe235d064c1f3de1",
+      "git_blob_sha": "9585a99d822e3449e593cfbf0195b5a08475426c"
+    },
+    {
+      "path": "input/batch28-hub-schur-intake.md",
+      "bytes": 17963,
+      "sha256": "0e72fb0db608e1a6b7f46e3a50b6b1067974c5d4df7720fc0c48057001721088",
+      "git_blob_sha": "307e7dadea3ad8b8f74f785e3d684bbc8f521d6d"
+    },
+    {
+      "path": "input/batch28-resumption.md",
+      "bytes": 16607,
+      "sha256": "990cc2ad4b316977ac5014b1a2d331cb163b0581a3af8289984d97555997decf",
+      "git_blob_sha": "be6e1d606a6d5925dc53e568b5ae8acdcfcfc42b"
+    },
+    {
+      "path": "input/batch28-source-index.json",
+      "bytes": 33210,
+      "sha256": "651ff277e62e2df2d1ac98971de5d01e0c78e65dc7700a9beea92587dcf7fc7f",
+      "git_blob_sha": "2a79b5dbb5caae9d3d51cf84be4246855615c4b8"
+    },
+    {
+      "path": "input/cumulant-tail-sources.json",
+      "bytes": 9076,
+      "sha256": "6b0575174e30e230b180140357d21471a7bfdff08297f9301e2f882886b0e34d",
+      "git_blob_sha": "d6d676db8344649d4f3358eb5748cf98b5a21df4"
+    },
+    {
+      "path": "input/dlr-continuation-sources.json",
+      "bytes": 1925,
+      "sha256": "a5736540f18ea97fcacd08520c8632580ca21a4d0fd18d00f8ad71c8abfa9ffe",
+      "git_blob_sha": "3463389847d3e3858ae2247937315fc657f55612"
+    },
+    {
+      "path": "input/fifteenth-batch-sources.json",
+      "bytes": 85439,
+      "sha256": "f566b3a87d4174244c27517691fcb8effa06859f8b7c55d19a2b8227819b348c",
+      "git_blob_sha": "f7862d04f2133bb074e3249bf2a7557888a986ed"
+    },
+    {
+      "path": "input/forum-batch20-reply.md",
+      "bytes": 9854,
+      "sha256": "42145f48e93eb32f015042d210cc9042ca162b9ac33874e047b509efc7a9b790",
+      "git_blob_sha": "24dd9ab4ea58f69f24812aae8714621b87bf9c63"
+    },
+    {
+      "path": "input/forum-batch24-reply.md",
+      "bytes": 5986,
+      "sha256": "2f79f2e48e36e45a2b96b8d2a65f04a660fa66889dea6e776d09217859153bd2",
+      "git_blob_sha": "5a1fb139fb2486249a7e43277977a0ed1cade039"
+    },
+    {
+      "path": "input/forum-batch27-reply.md",
+      "bytes": 6121,
+      "sha256": "20955eb73e480d40d850ecdcef06ee789b2d54e10f737786c41a98aeaa6888cf",
+      "git_blob_sha": "dee70ae71b871777b9516deacfc41744eadf6cf2"
+    },
+    {
+      "path": "input/fourteenth-batch-sources.json",
+      "bytes": 55466,
+      "sha256": "931ccb5f5b6427833d90f72e3f19382d7e5ba9168805e7cb335a45472ebf4f50",
+      "git_blob_sha": "018d216f664af76dfa16a31058f49347d40016f4"
+    },
+    {
+      "path": "input/gaussian-law-flow-sources.json",
+      "bytes": 59521,
+      "sha256": "83927ecd2b6155a5ac2000178753ddbf8ecffd0869c87e607e5c8cff64b82660",
+      "git_blob_sha": "4163ee5e64db0878aa87f30008c5acdedcc0b1e0"
+    },
+    {
+      "path": "input/positive-tilt-pinning-sources.json",
+      "bytes": 76388,
+      "sha256": "a8931a59cb760e02f8e66da0b20d4168d6a382dfbbeca859447e315c6faeed11",
+      "git_blob_sha": "dfbaf0cd569e63e4cf19877fe0ccadb4459f4bcd"
+    },
+    {
+      "path": "input/problem.md",
+      "bytes": 2616,
+      "sha256": "21316aa9a66bea60c1372a682ac81416f84fa385c304cf0f89fe33d8a00ca816",
+      "git_blob_sha": "f6353098d2c237c8bab5945f08eb0496ab962083"
+    },
+    {
+      "path": "input/provenance.json",
+      "bytes": 10639,
+      "sha256": "4ed76dc2d97947b8eb2f87af00e28e2faae6744d35ab763bdc39c04bd0cb1d7d",
+      "git_blob_sha": "07e88dd72c4fc324c546e8fb65a889a0c6cad55b"
+    },
+    {
+      "path": "input/radius-vacuum-sources.json",
+      "bytes": 67167,
+      "sha256": "06c524d16afe17ffffcaccbd0571a91b445cde63ed0b402adc7f79afc5a868da",
+      "git_blob_sha": "54ed9a58eb8ff331b459bead2d7c2d39d9bfd313"
+    },
+    {
+      "path": "input/seventeenth-batch-sources.json",
+      "bytes": 89570,
+      "sha256": "316cb09f21b9fcdbdd51814197d281c194af69206a97a9b9e211652235865ea4",
+      "git_blob_sha": "fa6b4565e2cdefba31672959d48056ed17b47197"
+    },
+    {
+      "path": "input/sixteenth-batch-sources.json",
+      "bytes": 71100,
+      "sha256": "9aa3fa44aad5bf0dd81a4cb9095eb3b1a60221c2fdfa3c46d7b76aa7dee0b3ce",
+      "git_blob_sha": "c231d0dc199635c9b58a975475704c5c076e71e2"
+    },
+    {
+      "path": "input/thirteenth-batch-sources.json",
+      "bytes": 43209,
+      "sha256": "c5ec6a31ad21ea08de8c86128129f00c68d267e6d749ad3f17f689d0bf7dbd1d",
+      "git_blob_sha": "f2479d4520c73a590791c4e6137885b9c3d8c3e7"
+    },
+    {
+      "path": "input/weighted-capacity-sources.json",
+      "bytes": 48079,
+      "sha256": "b0f09ee86463341127a9f3810d1cad1aa293041f5509ced062578da981194d1e",
+      "git_blob_sha": "e5fd220451d0891f86eeff50bb55a30acfa128ce"
+    },
+    {
+      "path": "output/batch20-publication.json",
+      "bytes": 1261,
+      "sha256": "cadba06b34e57c8506e9a12f712dc28ddc766a350382f6da02dee7f046792ebf",
+      "git_blob_sha": "d64a0ac12ca667c2582f41f1fa8739b71bad5034"
+    },
+    {
+      "path": "output/batch21-publication.json",
+      "bytes": 3383,
+      "sha256": "435ee48ff2ff334bf15e6c1a76aee3faa7ad0cf585812c4ac8da6143f2a3b52f",
+      "git_blob_sha": "f6d3a4f14400465c393724b9443b23ed88db7a34"
+    },
+    {
+      "path": "output/batch22-publication.json",
+      "bytes": 2826,
+      "sha256": "5a1bf8151bb57178dba6a65d1f7e5faf52f3c017d84b42c9cc1ee0f7f3aad285",
+      "git_blob_sha": "70508d7e664d8422236619dadf6129aff962562e"
+    },
+    {
+      "path": "output/batch23-publication.json",
+      "bytes": 2070,
+      "sha256": "a8728a76b76025f43264dc77160f4e795574414e570c4e035d60337ac1e10118",
+      "git_blob_sha": "16187b435cbd815cb93db764c3d7b2ccf9b04eab"
+    },
+    {
+      "path": "output/batch24-publication.json",
+      "bytes": 13877,
+      "sha256": "f7df3be03d4f437ab7ea7f5253b0a83f98161253e61a91bbacee27900b12d228",
+      "git_blob_sha": "8c32a4021c6f54d7e05fa569a72388f0e4b44726"
+    },
+    {
+      "path": "output/batch25-publication.json",
+      "bytes": 11590,
+      "sha256": "bde044f964088bbc96ddf2709048ee47c3133522d634668f93cc8a99519b1055",
+      "git_blob_sha": "14c69ddf798e91ee54c5e5f47821cc5654b359fe"
+    },
+    {
+      "path": "output/batch26-publication.json",
+      "bytes": 7023,
+      "sha256": "f728ea514ac2c7b4798017e9bf9232b832f779ad958d7c98f785a68a1a52ad78",
+      "git_blob_sha": "2530ce14707e4daa152cac931420dfcdbe264e3f"
+    },
+    {
+      "path": "output/batch27-publication.json",
+      "bytes": 5968,
+      "sha256": "6a2b339ce5c890461eaf7305e44feabed73eaf1e45ae2e94797eb93efe46cbdb",
+      "git_blob_sha": "e80e63f6c77a061f7cece44467a95a8d8a0cc143"
+    },
+    {
+      "path": "output/batch28-publication.json",
+      "bytes": 8784,
+      "sha256": "4fa90a0d2f1375da0095d679c32a8986923d6ff95291966b1e0ae5019c004cf2",
+      "git_blob_sha": "008620d63c9eda11b11d6bca545d83b277dc3260"
+    },
+    {
+      "path": "output/dlr-score-identities.json",
+      "bytes": 3915,
+      "sha256": "939a5c7dbc9ae5cf23404bfb64bee42d3419e614f01be8cc111b1fe48bf97611",
+      "git_blob_sha": "2eebb9a439701e0b34b93386416e029835181cd0"
+    },
+    {
+      "path": "output/finite-tilt-covariance.json",
+      "bytes": 7504,
+      "sha256": "ef3cd5c28c2b44528b30d0c53eeb5fb777ac6e1c2b3f91d6ef0366a1bcdb7188",
+      "git_blob_sha": "c2b2c4ea3bb8180e912fe94bf85f5f8dd7a25d9e"
+    },
+    {
+      "path": "output/forum-batch24-publication.json",
+      "bytes": 867,
+      "sha256": "ab4cba074138b088d5be4b630288da27e9284d5b8ea8cf408263775f3b2abb46",
+      "git_blob_sha": "2aa49a440a5bdc10cf2902baa8a1a76b5d392f28"
+    },
+    {
+      "path": "output/forum-batch27-publication.json",
+      "bytes": 1216,
+      "sha256": "74a8d25e9a27bb2b94917368094456e6276d4dba2fd7db46ca8ab9ebfe9cb2b2",
+      "git_blob_sha": "eacfbe4c0eec666c9c8438aa21136b52a1bb7fe5"
+    },
+    {
+      "path": "output/native-capacity-identities.json",
+      "bytes": 5876,
+      "sha256": "f0ba89321a294e5c5efaed2a2d212e015c38499deb0fc4482e834909cc386208",
+      "git_blob_sha": "3afceed7182cf388abcbf28447442ec5891c94b0"
+    },
+    {
+      "path": "output/research-identities.json",
+      "bytes": 9168,
+      "sha256": "4a844c08159786cb27f7680423bddb92a0603e348d9bc8b1a1b5f308897879b4",
+      "git_blob_sha": "1c16e9c0541a4deb61a0d77b236363a07e6840f5"
+    },
+    {
+      "path": "output/status.md",
+      "bytes": 217260,
+      "sha256": "0e8d1887a990195e43c87e29aca68af19a6a16971cc135617cb8ae2c60541ec3",
+      "git_blob_sha": "e606862e0529a851fab1b6f79864663db9ad864b"
+    },
+    {
+      "path": "work/all-scale-linear-observation.md",
+      "bytes": 23495,
+      "sha256": "c96716a225b432a6bc9f723eda5935b8eb155468a57f88dbfbe34fc53c170817",
+      "git_blob_sha": "102fe470303792220415117903743aed5a73e852"
+    },
+    {
+      "path": "work/annular-current-tail.md",
+      "bytes": 9327,
+      "sha256": "2b668633e4a26b2a3d916c99de9f773922379e07b7ea5e24e6b3cede4c6f12a8",
+      "git_blob_sha": "b1426b15779375565a2e5804070251ec6bef5ad9"
+    },
+    {
+      "path": "work/archive/batch14-field-removal-before-review.md",
+      "bytes": 29137,
+      "sha256": "6870b3cd3935af53dc77b40e3c2f630dd099421a35b3aebeb91d67480b2847a9",
+      "git_blob_sha": "d40083883cd0e41ed577e8314e164ac1eb603b7d"
+    },
+    {
+      "path": "work/archive/batch14-ghost-annulus-before-review.md",
+      "bytes": 29538,
+      "sha256": "fa24fa5d34f4e7d4db6dc8096d8710c5798475779fba6e7ed5ba7a44300ad389",
+      "git_blob_sha": "6877456b29471d386cc937f2432370b9105ca1b6"
+    },
+    {
+      "path": "work/archive/batch14-ghost-annulus-before-wording.md",
+      "bytes": 31618,
+      "sha256": "5cc268df661ad4830ef91057eb97933f8fc4ec5981f676c4f82928e98690656d",
+      "git_blob_sha": "a9ccacd5494fa6261e56e6fcdf6552ba367db6b2"
+    },
+    {
+      "path": "work/archive/batch14-polynomial-density-interface.md",
+      "bytes": 9792,
+      "sha256": "e49eb6f20514435e2ffd5ec9ab7903b719261b8dcfe63e8955d17a0e3f3d897c",
+      "git_blob_sha": "1428b4cd12bebc399d1af8522bd7682a4deb6ba0"
+    },
+    {
+      "path": "work/archive/batch14-polynomial-density-lower.md",
+      "bytes": 8336,
+      "sha256": "9edeacfadbe2a6d378f0a4c99f0e38b30744eb27a6aa90d69785e2244db70fd9",
+      "git_blob_sha": "51caa3aee0bc7f96a13e1bc79b0b55e505eb12b3"
+    },
+    {
+      "path": "work/archive/batch14-polynomial-density-upper.md",
+      "bytes": 11442,
+      "sha256": "539a6514b3de69573b79540f06aa92fbaa88c29cd83529e737917bd5967517b1",
+      "git_blob_sha": "2b101c194e803d7f2dae12b49ad3552f288641bd"
+    },
+    {
+      "path": "work/archive/batch14-scope-before-final-screen.md",
+      "bytes": 22818,
+      "sha256": "964486d35035d6b3a5ef6a4f23ac73af9edac4ff869934bc548f127eddfb49ea",
+      "git_blob_sha": "4b6064b08bc13f626f17a5a993843c8d32471e84"
+    },
+    {
+      "path": "work/archive/batch14-scope-review-before-final-screen.md",
+      "bytes": 7766,
+      "sha256": "53492d74a478d60efd4bebb26ee8829a2867b8a695fe4df5eaefacd063890f40",
+      "git_blob_sha": "034227f08da3ab0d4f667905bdd1c32fdb6e6edc"
+    },
+    {
+      "path": "work/archive/fourth-cumulant-matrix-before-dss.md",
+      "bytes": 11191,
+      "sha256": "bb70d245c7e3fdfb5383aabde8fb65df0473e9e72497508a80a2411ab15f6b97",
+      "git_blob_sha": "6c833472d392bac72ee91d2f1ee983f2f67e039b"
+    },
+    {
+      "path": "work/archive/review-fourth-cumulant-matrix-before-dss.md",
+      "bytes": 5981,
+      "sha256": "8eec68c28de1eeeae1ed910938fb59cc180708d43466b5bde152ecbd8f24fede",
+      "git_blob_sha": "adf5a48b0e443d2d13cf7a81002bc2f89a0fe156"
+    },
+    {
+      "path": "work/bulk-gaussian-reveal-calibration.md",
+      "bytes": 24237,
+      "sha256": "4940a7679536b0299ad182814154d2081247eb3775b2425e683ae11775a9e3ef",
+      "git_blob_sha": "eb575b39fb8f9db4639bf9d0ea74ca6b9e3471cb"
+    },
+    {
+      "path": "work/centered-endpoint-contraction.md",
+      "bytes": 15381,
+      "sha256": "fb0ebd6c5e0e203b9edfb0b34a38b75129bb2ab24df0530653a17d3b54abe165",
+      "git_blob_sha": "61f3afa17da55f46c885f0ef7d8f4f7d5dcc5995"
+    },
+    {
+      "path": "work/cjn-restricted-colouring-counterexample.md",
+      "bytes": 8622,
+      "sha256": "e80c4e1534edb78b088bd687bffbb28454f8ada77a7aa92bb3192f306561880a",
+      "git_blob_sha": "d2d48281009f49db152db4d89ff21fce03c4e5f4"
+    },
+    {
+      "path": "work/complete-mask-cubic-gain.md",
+      "bytes": 22876,
+      "sha256": "046245ff4b54a512739b47fbade1ccceccee9ba16d83e073c3e19d2144558e3e",
+      "git_blob_sha": "928d5da185b7ce6eddb3fa32dbb8e68ee253c194"
+    },
+    {
+      "path": "work/complete-mask-relative-calibration.md",
+      "bytes": 16153,
+      "sha256": "c44c03083b21087cbb738d42844ded00d8d49df949ffed6a9e741e17c6e4184f",
+      "git_blob_sha": "5d294317a0bbc247aebcc3e14108e584c2c64622"
+    },
+    {
+      "path": "work/complete-odd-annular-bound.md",
+      "bytes": 18285,
+      "sha256": "c2b4b5f392e3569686e0701521a46f6438cd336f3acf36e0b27e898f34c7fc85",
+      "git_blob_sha": "e914ebde3788557dea94110e54ba1e09b63390a3"
+    },
+    {
+      "path": "work/complete-source-separation.md",
+      "bytes": 27442,
+      "sha256": "52f35479e684217b5fdd5e2bfe284c6adb93c7c798091df56dd97b8cffb721f3",
+      "git_blob_sha": "88943b1c8af6720db554adff6dc7441f037b48b7"
+    },
+    {
+      "path": "work/complete-taylor-source-transport.md",
+      "bytes": 20086,
+      "sha256": "f1818c78a314597cbb386aaf2f06f9abd41511dfdce6a3bc3db15e7bbbad737f",
+      "git_blob_sha": "8f52c29be9ef00bdf634bb3d78fb57a28c0dfa95"
+    },
+    {
+      "path": "work/complete-taylor-transport-rate.md",
+      "bytes": 21586,
+      "sha256": "fb2c1ebc71b274c5140fd0b49bc3d4801e73ced38834d1c98619d2aff99baee7",
+      "git_blob_sha": "5ac2721da7c37f4943043550b0624a666334870a"
+    },
+    {
+      "path": "work/conditional-boundary-projection-continuity.md",
+      "bytes": 17943,
+      "sha256": "6dcc76c4f087674251768dcb9741a857ebd8a70391d3442b89b1113e4e63871b",
+      "git_blob_sha": "6502f046c222f34dda3718408c8605705b318bc5"
+    },
+    {
+      "path": "work/critical-regular-annulus.md",
+      "bytes": 15002,
+      "sha256": "cfc149dbf679fddb4beddd288ccff9b5037184247a516ae1b5d0abaf12aa2fcd",
+      "git_blob_sha": "7ee6c186ec468ffb1c251e761e7fa7c2b0374eba"
+    },
+    {
+      "path": "work/degree-four-walsh-sign-obstruction.md",
+      "bytes": 3059,
+      "sha256": "fd0bac20f37a0248e5a425845f7209054d3a871419686112ebb00cb26c4e0bba",
+      "git_blob_sha": "2061ddb968e2f60e6a41750813d2aacb58a83f8a"
+    },
+    {
+      "path": "work/deterministic-scale-interface.md",
+      "bytes": 18137,
+      "sha256": "0658b996c85f9d4e77556d9b09dd8cdf9a100d6fa692a2bcc47c5c3820695886",
+      "git_blob_sha": "50aaea5d98f0266a7b3c52adee8d99479c673a4e"
+    },
+    {
+      "path": "work/direct-component-vacuum-response.md",
+      "bytes": 20551,
+      "sha256": "1e2e11261a57ed740166620742de3e8c2cc2a36f4aa88e4b9da93eb9753e09f1",
+      "git_blob_sha": "fd88ee5b36123c4db5365dfc678358af4d87024f"
+    },
+    {
+      "path": "work/dlr-score-smoothed-projection.md",
+      "bytes": 10374,
+      "sha256": "1c7c47af0ad86ea2eb8da32bb4c8e3b0d18f6813daf631d54d0c2616f4cd18d3",
+      "git_blob_sha": "6b1f10341aab768dc1a23f2adf4c945b11691f6e"
+    },
+    {
+      "path": "work/dlr-score-structure.md",
+      "bytes": 18737,
+      "sha256": "11828d227c4c198dc8a5c1af1d5e0fcbefcf8fc05684aa9e8cf8713f380baf57",
+      "git_blob_sha": "a9fee930b54c4e04a7f174619f420dda6561327b"
+    },
+    {
+      "path": "work/dlr-score-white-noise.md",
+      "bytes": 16271,
+      "sha256": "83d49dd4163565ff5d71f4355d6b2dc9413106a1b0f5a20eeef8d3a6aa049ff0",
+      "git_blob_sha": "3e7e16f890a3baf396425cba0a9539c63efc4f1d"
+    },
+    {
+      "path": "work/endpoint-resolvent-interface.md",
+      "bytes": 16884,
+      "sha256": "62e138ab4faec3db0671b488c467a4691395e76432ccfa8d35d0239650cccf2c",
+      "git_blob_sha": "f31537fa813eecdef9db30081d1fa1dded4bc6ac"
+    },
+    {
+      "path": "work/envelope-information-boundary.md",
+      "bytes": 8977,
+      "sha256": "922950e23854262b67bc55d76b623afb604fa4eb66940ba0f92ef7b5e87a792e",
+      "git_blob_sha": "32dc7012433ea6627e4672c5ecc4de3a6cad6f78"
+    },
+    {
+      "path": "work/even-and-all-local-projection.md",
+      "bytes": 12880,
+      "sha256": "63d6b259996f1f2e81f995bf5e8ce23be25382be5650b2c7516669ce26628bb1",
+      "git_blob_sha": "c75e6e92f3826d1e13ede0f3a37d6c011518d5c1"
+    },
+    {
+      "path": "work/even-taylor-surplus-radial-flow.md",
+      "bytes": 24232,
+      "sha256": "cefcb17213ebd8083e97e9e5b95faa2f900c25fbb083cbbd4021d4314481c1b9",
+      "git_blob_sha": "28b161dd43477f536cfc5578db0b4604735b5a46"
+    },
+    {
+      "path": "work/finite-deletion-potential.md",
+      "bytes": 10782,
+      "sha256": "8d3489fab7bfffcc6313d95dc3fb762f7979541d9ecc43f947b6d2aa01166ded",
+      "git_blob_sha": "b1637ba8ca7d3910f3b9879e1c89f98625366a9e"
+    },
+    {
+      "path": "work/finite-source-reflection.md",
+      "bytes": 14914,
+      "sha256": "8422b3cfbf5c4cfa8509d2b07df42532cd70b2ac908ea45993c898855bf2d9f6",
+      "git_blob_sha": "207a91319558ecd1649a76ff00b66a2aed282528"
+    },
+    {
+      "path": "work/finite-tilt-endpoint-response.md",
+      "bytes": 17738,
+      "sha256": "f971e74da1264dd7f8fed1425168989c6f9f79b1f5fa6ff11ae2577fadef279f",
+      "git_blob_sha": "415f7e1f84f41b008b0abd9bc1652aef60f71051"
+    },
+    {
+      "path": "work/finite-tilt-independent-derivation.md",
+      "bytes": 17110,
+      "sha256": "9ae5f42aa229a50edfcf05d07074ba0edcc7dadd5f2cc3f0c6b6bbcabbf26fcb",
+      "git_blob_sha": "425b90a3848c35a103e9d052a9fb01d8ae09d9e4"
+    },
+    {
+      "path": "work/first-exit-flux-history.md",
+      "bytes": 24538,
+      "sha256": "4190d50403616063c2a45bc2816fdaeb56f40dd59e05658a01e5a977cdb2a694",
+      "git_blob_sha": "a357ff0c805537def97466337fc055883bb03897"
+    },
+    {
+      "path": "work/fourth-cumulant-matrix-and-field-comparison.md",
+      "bytes": 18060,
+      "sha256": "616be76c80f1fcdb409dd86d67d75ff69b19a467e8d2bd397c8f0fa03b26e93a",
+      "git_blob_sha": "0737ca3d32e3fbb2078b86e61830b2560bdb92c7"
+    },
+    {
+      "path": "work/fourth-moment-variance-reconstruction.md",
+      "bytes": 13567,
+      "sha256": "a7ff46eeeab0dc094fd9249a2638ba2c1304b432cde712146f51e2171e03211a",
+      "git_blob_sha": "f3d4960550d39e14c59c6864d57cd9a33fd62dad"
+    },
+    {
+      "path": "work/free-boundary-source-response.md",
+      "bytes": 11708,
+      "sha256": "17fd33eee60cbce13e39153c1c71487c90a411b95b2e04e9e127198cfab8a866",
+      "git_blob_sha": "c9e79b565c0bc820eb61b4c89e5240e51e3c2160"
+    },
+    {
+      "path": "work/full-current-boundary-source.md",
+      "bytes": 12272,
+      "sha256": "a05db79495e7d3fa7b8535cd67764470e71dab5e368f2843149492f64aca0f2c",
+      "git_blob_sha": "c409a10e3dc66e9f5a43d6a271b9a6dbdec89108"
+    },
+    {
+      "path": "work/full-list-gaussian-tail.md",
+      "bytes": 12311,
+      "sha256": "a4dd73cb28951b166a870af5125e1210c263dd698c4b70155ebaaae4017db05c",
+      "git_blob_sha": "ccb703e10d97abc514ee7b14e985f2efc411deb7"
+    },
+    {
+      "path": "work/full-source-gaussian-center.md",
+      "bytes": 20331,
+      "sha256": "0e2d2821c9df8bf268aa9b75d2cdd5f5330954262b2e5b002e25e63b6607f6b7",
+      "git_blob_sha": "12088cb89a2363f00e652cfcf1fc79fa93515f90"
+    },
+    {
+      "path": "work/full-taylor-ghost-annulus.md",
+      "bytes": 31643,
+      "sha256": "7b0e40ce9561df4168075d549b761946c7ead4f3262156ac1582c37eadf72217",
+      "git_blob_sha": "d02d5b5abec6b9375b5cccd32f6aedd81e8acf3b"
+    },
+    {
+      "path": "work/full-taylor-local-current-limit.md",
+      "bytes": 23470,
+      "sha256": "22a0bf5372e1d7fbfb4003f0c7d75ceb2a1554f02bdbc61434291fc6373a349a",
+      "git_blob_sha": "4df75189d3c1f3ebea6ffb2520d8ae84b747236a"
+    },
+    {
+      "path": "work/full-taylor-polynomial-density.md",
+      "bytes": 29769,
+      "sha256": "c6f15e69ce5b1f6c8fc27b29f92fce7526007f81877889f415c3a912cbb8aa00",
+      "git_blob_sha": "b628692f78ca15aa7b67753495a3cf01c1c6665f"
+    },
+    {
+      "path": "work/full-taylor-vacuum-response.md",
+      "bytes": 25207,
+      "sha256": "b7441204678109c89e16fb3fc1eefd6718aa21417e8e435c4597ecddc318102c",
+      "git_blob_sha": "ba9510a4bd1ff214cd475bb20fd025887d126365"
+    },
+    {
+      "path": "work/gaussian-amplitude-record.md",
+      "bytes": 16629,
+      "sha256": "6e29709de81c90e46a2546d9eeef8368a37cf0aef15eef65447f70f5f46cac53",
+      "git_blob_sha": "6985510056dc938846b1802e681ea8cc960c22ad"
+    },
+    {
+      "path": "work/gaussian-contact-quantitative-lower-bound.md",
+      "bytes": 8070,
+      "sha256": "7dfc01bc25a28d527105956dc8e7bb2740a35c58bc02f9fb8f879bfd99a9d47e",
+      "git_blob_sha": "a93bbafffbda2a45ba906b0027a70df1b13f0aba"
+    },
+    {
+      "path": "work/gaussian-dilation-sign-diagnostics.md",
+      "bytes": 22539,
+      "sha256": "cb76c968ab15eeeb0a479a067dce1f1c94256cd1168baf3206050f6e3e4906b7",
+      "git_blob_sha": "4fbdf685aa09133b016ecd604ac0d1786efdd493"
+    },
+    {
+      "path": "work/gaussian-dissipation-sign-gap.md",
+      "bytes": 9358,
+      "sha256": "623c97469f82bd5baacae72f07cd0bddfd16cb09318087e1591792f1caeb62b9",
+      "git_blob_sha": "7efc506510c3527211e8311af8ddf42653f2c97a"
+    },
+    {
+      "path": "work/gaussian-law-flow-entropy-and-score.md",
+      "bytes": 19668,
+      "sha256": "34f23c1a8e2a190c2031664fe823b49af0acd100be3ec6b614793c651691a16a",
+      "git_blob_sha": "543f20d59f014c964fbc96ef9c2c4fbc8fdf90af"
+    },
+    {
+      "path": "work/gaussian-law-flow-gradient-energy.md",
+      "bytes": 24302,
+      "sha256": "845dbb0c6dde2e4e49a926dd9c93d39a35b91643b578d0b2affc691463383058",
+      "git_blob_sha": "40df2e0064ab7415e42bf4893a81209dc0cc439c"
+    },
+    {
+      "path": "work/gaussian-law-flow-signed-energy.md",
+      "bytes": 15851,
+      "sha256": "eaf2c2bf068d832ae81f61b9a5378127948943ad6d46728ee9ddc711031d84fc",
+      "git_blob_sha": "166a24202325d6580486eb31d829461282b40e5d"
+    },
+    {
+      "path": "work/gaussian-observation-heat-criterion.md",
+      "bytes": 15680,
+      "sha256": "de93aa01151f711f15cbc9ebde8b0e5cd647038146d05ee4e585119adff3e388",
+      "git_blob_sha": "ddd7e9e2fd072fc283e2bcf2692ac0711c16b6fd"
+    },
+    {
+      "path": "work/gaussian-pinning-residual.md",
+      "bytes": 26395,
+      "sha256": "5f355f4955e602cdfcbe8b35321d2f2709e0eaead45c182e13920dc3e50cc626",
+      "git_blob_sha": "0c6f58edae860f97418ff68417417b3cfd7210f9"
+    },
+    {
+      "path": "work/gaussian-radial-square-convolution.md",
+      "bytes": 10796,
+      "sha256": "707c0b8387c41bd41a59cb5fc29aac39564347d69bad0c4420520e6b66f735b1",
+      "git_blob_sha": "c75b73b26b0b7cff314a85c0a882d67a5007b47a"
+    },
+    {
+      "path": "work/gaussian-radius-memory.md",
+      "bytes": 22726,
+      "sha256": "7a8f4501ce388170d3d6ccc8c21b43463e2ceac11dbba473b594151e4e8d88fd",
+      "git_blob_sha": "b034e6e2ba12e38c51fe0d0c667c3969223c1f80"
+    },
+    {
+      "path": "work/gaussian-radius-positive-moments.md",
+      "bytes": 7467,
+      "sha256": "296344e027245008e3548a593e3f881c08f6b3e91a43933fd1f4e2515106d596",
+      "git_blob_sha": "38b0680eaa4bd13abf2d3279b794062ff580620c"
+    },
+    {
+      "path": "work/gaussian-rv-native-path-lower-bound.md",
+      "bytes": 15202,
+      "sha256": "0351a6ab8442be1944fa610164727a8dd41d441520d3f4bea86f6f6297c86e8a",
+      "git_blob_sha": "cd01758e1dd36d06ce2cb3ec02dcad1da93c2942"
+    },
+    {
+      "path": "work/gaussian-variance-spectral-coercivity.md",
+      "bytes": 16004,
+      "sha256": "db85feb96916ba75e8ed983c94f9773faa3cdcd54129d8922a4ca80f12f4abf9",
+      "git_blob_sha": "ce6428a42e71719f82be04bd3fba0740b01685df"
+    },
+    {
+      "path": "work/green-localization-critical-flux.md",
+      "bytes": 18070,
+      "sha256": "698229120b6ef7200dd29cc923ca8b6ad1c5191f0e96e0822ad14bc4896b939a",
+      "git_blob_sha": "0ee68f1b3872c0d65120749bebb7ef6cfe340a3a"
+    },
+    {
+      "path": "work/growing-block-normalization.md",
+      "bytes": 22881,
+      "sha256": "57e0b8994d6c0b69e94aaa37c68d6377f7e2d9dfb484d9f283be85db56712914",
+      "git_blob_sha": "183bdf1457220ba010b96c8c6a9ed6a31886f5a1"
+    },
+    {
+      "path": "work/higher-annular-insertion.md",
+      "bytes": 30018,
+      "sha256": "05eaf7ffb0337ecf20378995376558c5a357cc4e668c2649f2d5f71c8b41aba1",
+      "git_blob_sha": "b44260b1e272456b0bb331259c4a99cf83910e08"
+    },
+    {
+      "path": "work/iic-lee-yang-response-bridge.md",
+      "bytes": 22883,
+      "sha256": "e8a1f9be2b4fb5f98938349bff127e50b6c4be7076fc33ce79f5303fb0344982",
+      "git_blob_sha": "bf4ec058b4987debd377401c779b8b10ca52753f"
+    },
+    {
+      "path": "work/inverse-covariance-real-tilt.md",
+      "bytes": 12017,
+      "sha256": "79a6887cd06b3ef0c93d8fb9d3aae2d82e6d32df2564a393ba05fa76d0d5af58",
+      "git_blob_sha": "c034295725c5a2381643c20234fb10a2d1d572bd"
+    },
+    {
+      "path": "work/lattice-deficit-dissipation.md",
+      "bytes": 20820,
+      "sha256": "94d27c565723c273fc88eea486ecb7509765f03f3d60a38d638967d6c0fc8bb5",
+      "git_blob_sha": "787a49a5d5a88e361ecab75806f2f246ed63573f"
+    },
+    {
+      "path": "work/lee-yang-coordinates.md",
+      "bytes": 26532,
+      "sha256": "e16abc29915a8f078595955b71f672e14a802ed0c96a767e24777226f3b2dc9c",
+      "git_blob_sha": "e64f4b3b11d5f903731956b11d696d02ab1435d2"
+    },
+    {
+      "path": "work/lee-yang-ghs-literature-checkpoint-batch9.md",
+      "bytes": 4109,
+      "sha256": "672f32d985d03a17b847669163840e7134237e9aa683f9b771dd4a0ffcc319c3",
+      "git_blob_sha": "574b7eca3c8a1b67343ae1bea65796568c745d30"
+    },
+    {
+      "path": "work/lifetime-surviving-covariance.md",
+      "bytes": 10103,
+      "sha256": "46a67945ce0e99be463908010328c4f6cf325ee60715411d4f858d7ff399d79c",
+      "git_blob_sha": "6cfabe1a8a0d89d2b499ee86c7328bcda8aa14bc"
+    },
+    {
+      "path": "work/lipschitz-local-odd-moment-comparison.md",
+      "bytes": 16942,
+      "sha256": "690fc7b933bfe70eefc35096288a353597e6b2a53f308d4e0ca52f8a0158439c",
+      "git_blob_sha": "d999758305c991134e61de2d961b6fe6983e88da"
+    },
+    {
+      "path": "work/local-dlr-four-point-amputation.md",
+      "bytes": 20215,
+      "sha256": "67a9922ea543596e1f768214112ced87ce3326bbc86e92c1f0cc5ef93e33774b",
+      "git_blob_sha": "69034419f613295feec409c327e92a0ac134262d"
+    },
+    {
+      "path": "work/local-odd-field-projection.md",
+      "bytes": 30854,
+      "sha256": "43f1b050e37c71b8786502da56f5cf727e7a85cf621f54334a2b3e3696a5b9f1",
+      "git_blob_sha": "c5d0f8687bf57752aaaa1f0708692681b2b59573"
+    },
+    {
+      "path": "work/marked-source-local-comparison.md",
+      "bytes": 23870,
+      "sha256": "c5e167eac6d5cfc1e9c774eef749e18ae834041f5a0e657585dede49d8663f96",
+      "git_blob_sha": "ebc87fe90cb5138ab45c9da8ae18ecc71472cfb9"
+    },
+    {
+      "path": "work/massive-green-covariance-boundary.md",
+      "bytes": 19624,
+      "sha256": "610d31682e90e3309ef717f495fc889c75312b1bec1380cd5dae5dabd96739e6",
+      "git_blob_sha": "a3dc81b713e50e8b0baf19b5d947350a71fa4d20"
+    },
+    {
+      "path": "work/mixing-normalization-interface.md",
+      "bytes": 10856,
+      "sha256": "b3979bcdae51781b08c96b466cf247b400ceff0b794302a495c93ee61ad40d78",
+      "git_blob_sha": "3e9b71f5c6c75e0b6823219a5e987f4b24328a5b"
+    },
+    {
+      "path": "work/native-dipole-translation.md",
+      "bytes": 25821,
+      "sha256": "c1acda267f5323de28ac48daf383cc980a84454d6079c1d44ec34bdb4c60de11",
+      "git_blob_sha": "7096acdb47f50a8d2b8685dcad370929e93624dc"
+    },
+    {
+      "path": "work/native-gaussian-convolution-obstruction.md",
+      "bytes": 16577,
+      "sha256": "18070d4d6c0290b6a2ef1be00881f7d7a00f98022212af9278437bf97fd523a6",
+      "git_blob_sha": "4eae57179211bd18988db6198775a22d4c5444af"
+    },
+    {
+      "path": "work/native-history-forgetting.md",
+      "bytes": 23020,
+      "sha256": "0869b7876ddd42be48a3d9e7dffd61e5a7a96c208d320550d01c653baae0178c",
+      "git_blob_sha": "14c8c1de19be2fc99ac6df42020191bc570aaf17"
+    },
+    {
+      "path": "work/native-path-capacity-anchor.md",
+      "bytes": 27929,
+      "sha256": "98bc30e068c2dd2ea0a84f1e748df07b7adebf1a7d8360ee392cdc0278b9a6a3",
+      "git_blob_sha": "8dc8f628fd6fa2c43707e0d29645d638d53ac6fd"
+    },
+    {
+      "path": "work/native-prediction-hit-kernel.md",
+      "bytes": 33729,
+      "sha256": "3992a70e7c5bd9f0bd165ef1d6d81c19a0b47c735bf3fab46c5000f36b77ca70",
+      "git_blob_sha": "fe778f350455c9d04d3357d7e81571d00ab7e121"
+    },
+    {
+      "path": "work/newman-entropy-source-checkpoint-batch10.md",
+      "bytes": 7232,
+      "sha256": "5a3a61ba8e15d5006490ce2f8d6b41453561e54b0dfefaed8c825509b17290c3",
+      "git_blob_sha": "dadc67e6a3941d267df081809acd08a8571e8c63"
+    },
+    {
+      "path": "work/normalized-fourth-macroscopic-spread.md",
+      "bytes": 15413,
+      "sha256": "f047ea493edce954fb42ea079de8446dd004d58236955dd31993ae8931809f1c",
+      "git_blob_sha": "8e7b30a201b60e074f42aa5628c495d289e46b01"
+    },
+    {
+      "path": "work/occupied-branch-activity.md",
+      "bytes": 24602,
+      "sha256": "689d32a94a97109cb681d9bb95981a7bedb02497c0d63a947cde71098a7f3b52",
+      "git_blob_sha": "2cf90ce038da6d05fe5f60ce67cf366aa9d50fe6"
+    },
+    {
+      "path": "work/occupied-branch-input-audit.md",
+      "bytes": 16564,
+      "sha256": "008581e377caac85e69666b57cabedf85875f4834c5296d70e0112458ba67846",
+      "git_blob_sha": "16cd5f6d9f2c0ee94beabcb214c69d0e36e3138a"
+    },
+    {
+      "path": "work/occupied-branch-local-mass.md",
+      "bytes": 23259,
+      "sha256": "f0a507a13b1270a4928c5a3ff7cb9cc6f46f958e090b4a757c3600921efb1066",
+      "git_blob_sha": "d6afc6eea184eea38b9d37395d9f5beab8860a4d"
+    },
+    {
+      "path": "work/pair-palm-signed-flow.md",
+      "bytes": 28218,
+      "sha256": "a07afb6222807a51e336c6f5faf2f1fb11c0cf9e13878f827fc48acde720c2f3",
+      "git_blob_sha": "201495cc415022cb4c2ef8d9d768270151648749"
+    },
+    {
+      "path": "work/positive-lattice-covariance-boundary.md",
+      "bytes": 25348,
+      "sha256": "03501b67ad8d1e11bf4cddb5aa678f81a0c40e99318c9dd6487cfb3a575f9814",
+      "git_blob_sha": "3c0a511b86882311dc97944bd3ad5ec564a66bc3"
+    },
+    {
+      "path": "work/positive-tail-lee-yang-mass-bound.md",
+      "bytes": 11763,
+      "sha256": "aa86bd1094cd4d7aa385ec24fb84052e1b9eb7ea95bd167cbba7ee3bc04f6fa5",
+      "git_blob_sha": "d15a97e1db3fc7c88af75ad2371131a5307d958e"
+    },
+    {
+      "path": "work/positive-tilt-radial-response.md",
+      "bytes": 17777,
+      "sha256": "7f5a2ce0adb48f494f54029041d953a6543ada18e83450c858d74adcce36832c",
+      "git_blob_sha": "b86671f0a7d0681870606e3a19af40c890f6781e"
+    },
+    {
+      "path": "work/positive-tilt-source-multiplicity.md",
+      "bytes": 27373,
+      "sha256": "a3cca94383093eebf8fc0308091cedce42eeac18183f5f65251fa8bc97e9c6e9",
+      "git_blob_sha": "61db9d730820f9b51ea61623ea0a2c796170acb7"
+    },
+    {
+      "path": "work/quantitative-annular-deficit.md",
+      "bytes": 18913,
+      "sha256": "264650f6065f3417fa5b00653e251bb9a58deb08ebfb410f5bb8bb3bcf92ac8b",
+      "git_blob_sha": "9617e59493a831b6400763a2f31d5b8df6100582"
+    },
+    {
+      "path": "work/quantitative-current-mixing.md",
+      "bytes": 30797,
+      "sha256": "16f5264942b8601483867e43b642baf0a625faf605345ffb7b29898eda179c6b",
+      "git_blob_sha": "8d0be7f535acafa29eb83295af7add58c5e5c9f1"
+    },
+    {
+      "path": "work/rare-three-site-selfsource-calibration.md",
+      "bytes": 16990,
+      "sha256": "54f4fae64e0051aef190be9fe3dbf89eda43398872fdc9893ff05958f0bb5b61",
+      "git_blob_sha": "dd00307533bbee8818ddef0743aa6a9aa72fa120"
+    },
+    {
+      "path": "work/real-tilt-energy-balance.md",
+      "bytes": 11366,
+      "sha256": "49cfe8cd6462fef0b23c0cbc584c2ed14de6375df663a3cceb4194a150cd0797",
+      "git_blob_sha": "7670b042559ec3d78fb5a5405e5d73622ce9ebd8"
+    },
+    {
+      "path": "work/reciprocal-transform-obstruction.md",
+      "bytes": 6905,
+      "sha256": "14b2ff8293543d817c27308cc68108723ff4fff22bac6ac2ea4419d031d0cdf7",
+      "git_blob_sha": "c5678a0ccd9c0ac3a89ccfe53af4e629419509c7"
+    },
+    {
+      "path": "work/reflected-two-current-locality.md",
+      "bytes": 21467,
+      "sha256": "34c4e1a1350773ec2a16696bdc07e2848ebdb2a9c3a186287882869670bcfcb8",
+      "git_blob_sha": "005a3442b6238373e374bbc8f9914d07a91bd2b3"
+    },
+    {
+      "path": "work/relative-deletion-potential.md",
+      "bytes": 16763,
+      "sha256": "1930996e76665ca5108f12bfebf2c05fdaa8dc32041071f1f5a070218c1e0568",
+      "git_blob_sha": "e7202d8400e42ac24fae13920def1d36b3906a41"
+    },
+    {
+      "path": "work/remote-deletion-prefix-variation.md",
+      "bytes": 16035,
+      "sha256": "2d4e6f1e946026e78b33ff948919145cf045d2e37a2854fdcf368744f5edc098",
+      "git_blob_sha": "7f1639bf6042ef778dae2f49feba84d2c0587901"
+    },
+    {
+      "path": "work/review-all-scale-linear-observation.md",
+      "bytes": 17074,
+      "sha256": "3def8d726b03bcec805d4b8529517aaa26296b58354e58e11b09a0f249561d7b",
+      "git_blob_sha": "3d75f6f0d215f4f95263a20b639affbf6f46e618"
+    },
+    {
+      "path": "work/review-annealed-local-current-refresh.md",
+      "bytes": 15412,
+      "sha256": "030a978a749ab73a3cf8421ae79b192e8b613d5805c34803782c56b779696dab",
+      "git_blob_sha": "c17d348f98c15b4cef9d6864c2a51245343c14dd"
+    },
+    {
+      "path": "work/review-annular-annealed-input.md",
+      "bytes": 25728,
+      "sha256": "889fac70d71114511deb6999f28e6fc376f8f11335404b23f15b3736fbf17c40",
+      "git_blob_sha": "9c59abb8ec3e68cfa0098f80598d5d707f5918b3"
+    },
+    {
+      "path": "work/review-bulk-gaussian-reveal-calibration.md",
+      "bytes": 15229,
+      "sha256": "9e4a84c29a0d6adc8c3877e471ef39d59262632a81e17e4a16fd995ff3beb8ad",
+      "git_blob_sha": "23f8d3483e9888ffaab879087955f408b9fa5544"
+    },
+    {
+      "path": "work/review-centered-endpoint-contraction.md",
+      "bytes": 16582,
+      "sha256": "5ac0ccbf28d216e45d99d4bedf7850be438ebcb412be82086fad70903d032c67",
+      "git_blob_sha": "2f59855c8bee59b3538115f16fd3e18953437a16"
+    },
+    {
+      "path": "work/review-complete-mask-cubic-gain.md",
+      "bytes": 19476,
+      "sha256": "7633e4faf7050559b1a0dd0012f0d59ce198619c7888aaf0bc37fffbba7ff7b4",
+      "git_blob_sha": "fc1436fca82e3635e1dd414e9f233e760cacaa4d"
+    },
+    {
+      "path": "work/review-complete-mask-relative-calibration.md",
+      "bytes": 12735,
+      "sha256": "0725c4be2b3b4840f7c5bcff6ab20ecf0708f8a47ac879b18ea2e92c390cc3eb",
+      "git_blob_sha": "26c5b8b485227400b2f7607ecc891777c56d5586"
+    },
+    {
+      "path": "work/review-complete-odd-annular-bound.md",
+      "bytes": 11093,
+      "sha256": "9ad36de6c80b4893a7c3ded0282eaa2b46fb8b63fd53577d5b684cc95e73f524",
+      "git_blob_sha": "1ef0e30ec89ea1d9d7d868a0caf68819f5c235fc"
+    },
+    {
+      "path": "work/review-complete-source-center-and-tail.md",
+      "bytes": 27112,
+      "sha256": "5e240d90aee10a599b4c448b82e9da376512957df646c36241bfe485a34842a7",
+      "git_blob_sha": "fcb45c7892deb944638b9db6772790d2183e0606"
+    },
+    {
+      "path": "work/review-complete-source-separation.md",
+      "bytes": 21675,
+      "sha256": "4b86f5aef9dcb6122f84a433fa62ef103561721f72a31eee9c2eb7caa2ba07a8",
+      "git_blob_sha": "a2a75f2933546583f0045892a843254a6459109f"
+    },
+    {
+      "path": "work/review-complete-taylor-local-limit.md",
+      "bytes": 10513,
+      "sha256": "1aba0ccf893d1f69ac39c0dfd7e9e63d7f625a8008fe8313f248299484354f8b",
+      "git_blob_sha": "db1082855ee2d18c485a61a3675d2c1d90604e4f"
+    },
+    {
+      "path": "work/review-complete-taylor-source-transport.md",
+      "bytes": 17610,
+      "sha256": "d7f490c30259d8f988c7f0e33f620119e8fb68668a2044a1c80576d059e84654",
+      "git_blob_sha": "7a812738a4d45d90dff418cde3facf0e3455927e"
+    },
+    {
+      "path": "work/review-complete-taylor-transport-rate.md",
+      "bytes": 14291,
+      "sha256": "7fc2d346bbd4ee83e82b2a00be90da750086d432ac68180161e732a6bf594883",
+      "git_blob_sha": "b29eef5c3f62ec88ab9aa05624748ef3e4636677"
+    },
+    {
+      "path": "work/review-concurrent-common-source-forest-batch12.md",
+      "bytes": 18005,
+      "sha256": "4d4bd45dd8316722bb7a3bda0c03d4f0a62f93339c2573ed75d017aa133b0d9d",
+      "git_blob_sha": "ae96c0b6252eb3a718f40729f16421c24d49bedf"
+    },
+    {
+      "path": "work/review-concurrent-critical-annulus.md",
+      "bytes": 10837,
+      "sha256": "c25d2bb59dd57657fe514338e0d1f4db5de478747853575504c7396c9a2550e0",
+      "git_blob_sha": "1588ad5c4fb9627000bf41daba54616c8c425a64"
+    },
+    {
+      "path": "work/review-concurrent-odd-source-consequence.md",
+      "bytes": 10863,
+      "sha256": "a8f2e4eecf7b6761568676f731303a408706743290d9f4c15d21a9a04f9c2fc8",
+      "git_blob_sha": "c2ee9d668f7baf4753649a3e3be411f09c42fa99"
+    },
+    {
+      "path": "work/review-concurrent-odd-source-deficit.md",
+      "bytes": 32787,
+      "sha256": "2cd100981709e5d18e94a398191aa8134466ab4ce4268ca78e39bbae592dd16e",
+      "git_blob_sha": "20260d5334b83c438235f3477fc87ceefb206cfc"
+    },
+    {
+      "path": "work/review-concurrent-parallel-modulus-batch11.md",
+      "bytes": 12018,
+      "sha256": "6a44ee1101bd33a291cb9a93232f918a168853af73dcd62a60275b4cdcc578d8",
+      "git_blob_sha": "386858ae04c1ebb28b28947e4509263e15426cfe"
+    },
+    {
+      "path": "work/review-concurrent-path-and-spectral-batch9.md",
+      "bytes": 11576,
+      "sha256": "0ed9a812bd14d50ea3992c33cf84080af164780cc1009d8bd18eacda7d545fbf",
+      "git_blob_sha": "f97f51c510711ecccbcdc7812e92676be9b5108d"
+    },
+    {
+      "path": "work/review-concurrent-singleton-transport-batch11.md",
+      "bytes": 12180,
+      "sha256": "05f75946b3bb70480c0645f1b7a2a8592787c4ea517487936b9ff8af5cd689bf",
+      "git_blob_sha": "c78984d15aad77222dc534a3a1dcf01c0392b732"
+    },
+    {
+      "path": "work/review-conditional-boundary-projection-continuity.md",
+      "bytes": 11455,
+      "sha256": "a3f40193b61af6b75b3a924712ac0b66c03dfa746b9f3508ca021548bbb060cc",
+      "git_blob_sha": "8194bd713f80324abc4cc8d76b283f2868547da2"
+    },
+    {
+      "path": "work/review-conditional-boundary-projection-peer.md",
+      "bytes": 15576,
+      "sha256": "3053f5e1ccf3d35196930e82468d671d05495867e97913e13cb7a9b063d58d2a",
+      "git_blob_sha": "38f6cfb57f98f9cbb134b83b75293793b50c2253"
+    },
+    {
+      "path": "work/review-contact-transport.md",
+      "bytes": 8307,
+      "sha256": "9b4b3126ef67a6fb8ad50721e48f0082bc0f90a3de06c6ee70e3e6a1f1e3e52a",
+      "git_blob_sha": "3e2836b2c3449a7556646d843dd0ff624340df9c"
+    },
+    {
+      "path": "work/review-critical-bubble-hardy-input.md",
+      "bytes": 12189,
+      "sha256": "f744d51ea003af34d6cd18a00354578fb07122378f8d7cc549b67b7f77459584",
+      "git_blob_sha": "a70be4037516c65b9fbe33014f6f826e7b38e5bf"
+    },
+    {
+      "path": "work/review-critical-regular-annulus.md",
+      "bytes": 15540,
+      "sha256": "a3804c398941646f01b258233f5e3c9536101936ce8fd8a8defe5c870e7312ab",
+      "git_blob_sha": "1ed302d269cda665207b79037b6d3f034a669633"
+    },
+    {
+      "path": "work/review-cycle-cut-contact.md",
+      "bytes": 23133,
+      "sha256": "72b62a20d918389448271f2d07ad499eac6328f6b8ba28d828ca1034ca5bfc6d",
+      "git_blob_sha": "0e1a050fbcf54be918ea6be46fe1c72330b4240f"
+    },
+    {
+      "path": "work/review-deletion-kernel-response.md",
+      "bytes": 22053,
+      "sha256": "ac0bc4450e265799e33aa598cbdd8835a7c7b6b1b7d7762e25de0d19b42298ff",
+      "git_blob_sha": "db04d081c145cff49f9fac39fa12b54d28247b5c"
+    },
+    {
+      "path": "work/review-deterministic-pivot-certificate.md",
+      "bytes": 19676,
+      "sha256": "432d9654a0d922326d24ccd36ae8048ea2a1448c566c82836cb13e0fbf108718",
+      "git_blob_sha": "41dc8392430fd8589bc3f3a2dc40de500477f118"
+    },
+    {
+      "path": "work/review-deterministic-scale-interface.md",
+      "bytes": 8188,
+      "sha256": "0dd91ebca2c77204e95ecbe8e982f8ac77d0145b41b698ce2f97663b70797fa0",
+      "git_blob_sha": "f0a5a3404e5e14919111b2c81a83050d3254a369"
+    },
+    {
+      "path": "work/review-direct-component-response.md",
+      "bytes": 11044,
+      "sha256": "2dd808928bf447c3eb8dfd43c383ebba7c58bf52df8401fc86c8db83e9da6e2d",
+      "git_blob_sha": "1711052338462035e97e5e9c4d4fe28e63015831"
+    },
+    {
+      "path": "work/review-dlr-gaussian-smoothing.md",
+      "bytes": 6013,
+      "sha256": "de4ba9ee49f5131577709f6b08db4efc3bbbf37a340343c0ea97b58421d748b7",
+      "git_blob_sha": "c5e4c85ad915a45965d9a2540f18271837e93977"
+    },
+    {
+      "path": "work/review-dlr-score-stein-and-sources.md",
+      "bytes": 28069,
+      "sha256": "3d94bd9a9d6303afdf5ffd5a279c039da875784acb5d3fc66d7e9f199a0f224e",
+      "git_blob_sha": "aea473f82de42b786d591a38a7e6b836438e0960"
+    },
+    {
+      "path": "work/review-dlr-score-white-noise.md",
+      "bytes": 7420,
+      "sha256": "b35e23f6acaefe46702491fa97bd77557c2bdc8f8c113ef18f39035d4d08844c",
+      "git_blob_sha": "ccce48c3fb6078a64e8a94415b1344282461ae9a"
+    },
+    {
+      "path": "work/review-dss-hessian-and-loewner.md",
+      "bytes": 9081,
+      "sha256": "232faa8eef008071a63a741f605ae835aefa39a15e945d9a56cc085a503b4701",
+      "git_blob_sha": "e4347d547e57c0f841b66add764f598f306f675b"
+    },
+    {
+      "path": "work/review-dss-signed-energy-root.md",
+      "bytes": 10265,
+      "sha256": "65d3c107f5bfbb1501db9b963dae453c09aba7e0e1e93cc66da2b5eb0a48fa97",
+      "git_blob_sha": "48dce8fd3846b8f18afabdda27a8919c13b9d469"
+    },
+    {
+      "path": "work/review-endpoint-resolvent-interface.md",
+      "bytes": 11702,
+      "sha256": "99a15e7fc8fefd190a00a7c98e8e04f4a843552dcfe59ac757e49299c69c476d",
+      "git_blob_sha": "f66907275ad0a7653a520a41e0b3aee3a5fcb7a6"
+    },
+    {
+      "path": "work/review-envelope-information-boundary.md",
+      "bytes": 9332,
+      "sha256": "9a24482629c42c406f8ef80eedcac7d1ceb9533e2ed7f58a9d36675ae17df2ff",
+      "git_blob_sha": "49eee090ea00540a3202ee56b8934b59e341e319"
+    },
+    {
+      "path": "work/review-even-local-fields-full-sequence.md",
+      "bytes": 7952,
+      "sha256": "9fac0048bb1b1bd4614aa0c071615fc3e2b5ab369f459f25a151da8157e7c8ec",
+      "git_blob_sha": "74f8dcf790d099c1891df55f51a27257f570c5f2"
+    },
+    {
+      "path": "work/review-even-local-fields-source-audit.md",
+      "bytes": 15980,
+      "sha256": "daa6d1b7f5836eb14689e625081b204e7cb28f134cc681987d6f61eae1d6e16a",
+      "git_blob_sha": "9318fa5141372440f5fac280ee30e16eced3fe2e"
+    },
+    {
+      "path": "work/review-even-taylor-current-record.md",
+      "bytes": 19400,
+      "sha256": "5d7f10dc75a5def5a6c501e8de444023f21efd13f2b35739e7543ebd194beb61",
+      "git_blob_sha": "e633a2b3ab3a32515f85904b8fba12ef48c77f1c"
+    },
+    {
+      "path": "work/review-even-taylor-surplus.md",
+      "bytes": 14548,
+      "sha256": "b07a527a7cfb1e0e2ccd8678076faa21deecc318be92ffe73ca8d77e694da510",
+      "git_blob_sha": "a47c5f112f371a6dd52c73e07b86e9748e52b0c4"
+    },
+    {
+      "path": "work/review-exact-checkers-batch12.md",
+      "bytes": 7576,
+      "sha256": "706d25734373dc542c7a4b94923de3c5c05d4fd70079e4ff04cc2fdfee851fb9",
+      "git_blob_sha": "18a6e9087abe8c83aa9a5b2108df34e831906458"
+    },
+    {
+      "path": "work/review-fan-folded-cjn-batch12.md",
+      "bytes": 15498,
+      "sha256": "2b333df236f332708e02f1821fb615c4fb3ceffcd2f4155130b797aebcedee46",
+      "git_blob_sha": "5e44c94758f12e9704c21a9bd0291a22501a65f6"
+    },
+    {
+      "path": "work/review-fifteenth-batch-report.md",
+      "bytes": 26190,
+      "sha256": "37a6c0f917c1b1eb85d7976d776c8080aecdbefc4e26f736056ebc26adf38bb0",
+      "git_blob_sha": "11da9429304451902ad0deaf4fbf252eee342d53"
+    },
+    {
+      "path": "work/review-fifteenth-batch-scope.md",
+      "bytes": 25916,
+      "sha256": "a555f7810455f31a6ac01c5b2e0bd8ddefce2385137d518fc0f01ff155bf7fbc",
+      "git_blob_sha": "4031a6b3d9d3231b6a71b4ac23acf0b8f5d5cc25"
+    },
+    {
+      "path": "work/review-final-batch12-scope.md",
+      "bytes": 8662,
+      "sha256": "7bf2f261f8ac48c163633d04ee936ed35419a7fc14b3fa69f5239f0f9201d327",
+      "git_blob_sha": "ad2128bbac5a7243b6338bfaa51cfe12068dd9e1"
+    },
+    {
+      "path": "work/review-finite-cube-source-adoption.md",
+      "bytes": 25307,
+      "sha256": "c3328a9f696e59c4e00d07e48b01831902d9a857ecadb3d0db721b0684ef9136",
+      "git_blob_sha": "c58aed64b60e181415203e3bdbb882ce582e4ffd"
+    },
+    {
+      "path": "work/review-finite-source-reflection.md",
+      "bytes": 9450,
+      "sha256": "e791e528e809d5315b1591c2a35a0c2a6a55792882eaa93ed6c922816e7960dc",
+      "git_blob_sha": "fdb30bcba50b801699e267ecb844ef4b02001306"
+    },
+    {
+      "path": "work/review-finite-tilt-endpoint-response.md",
+      "bytes": 10164,
+      "sha256": "b20cd968cd2d7a375fe08284cbe90f58fbec622caef14ae7a2697bb815442b06",
+      "git_blob_sha": "e0d6ff767b398c9f3613e91604a48d84a42db7ad"
+    },
+    {
+      "path": "work/review-first-exit-hardy-potential.md",
+      "bytes": 27237,
+      "sha256": "afe0dbf3e3b8c0cbc67e34f296b6cdbc96df9cb4b4705872f3d55dfcb870683e",
+      "git_blob_sha": "a9524f1810c0980ef9ba7b4d9cf376cc03e4daf9"
+    },
+    {
+      "path": "work/review-fixed-endpoint-and-vector-contact-batch10.md",
+      "bytes": 7788,
+      "sha256": "4676101c68184f4858730f24e743330d21821c5302fa0daa131cef0a4fddd3ac",
+      "git_blob_sha": "789b6e5eda09d723872d2459857fa51a33fa37fa"
+    },
+    {
+      "path": "work/review-fourteenth-batch-report.md",
+      "bytes": 11264,
+      "sha256": "b1cd0b173d8861db6005db6074a42912be0316529d9547bd6fe7a90bed9042b7",
+      "git_blob_sha": "c787ce05fcb71b9ebb387c7e9fc9d4eadd1e1334"
+    },
+    {
+      "path": "work/review-fourteenth-batch-scope.md",
+      "bytes": 26693,
+      "sha256": "98c036459b8c84c6a3978a2048755449ee288cd45d1c76be49e04c4d7ebc837a",
+      "git_blob_sha": "49c516fbedcdc3b450cb6df4c8bd22c5dba7a793"
+    },
+    {
+      "path": "work/review-fourth-cumulant-and-signed-energy.md",
+      "bytes": 9205,
+      "sha256": "e29e2b26abeff37d26fcdb8d363c860d46ec42a50c5139a443fce8ebb8c33eff",
+      "git_blob_sha": "3fa3c004019c7f50e84860d23e0ead848cc9e1fa"
+    },
+    {
+      "path": "work/review-fourth-moment-variance-independent.md",
+      "bytes": 7713,
+      "sha256": "ac09bddc2b3f1640bfcf545f653e2c1f11a356e2f52a492f2e58b27fc866ee72",
+      "git_blob_sha": "775b7bf7b2b5d184791615e21a7f5a59f988a506"
+    },
+    {
+      "path": "work/review-fourth-moment-variance.md",
+      "bytes": 13597,
+      "sha256": "0298965ee93964d8b6a44da6c69d3df8032c675ab03da52d71ca2ee444428997",
+      "git_blob_sha": "4c3090e3b482f1642047e3bf7716dfb3e2de1cac"
+    },
+    {
+      "path": "work/review-free-boundary-deficit.md",
+      "bytes": 11266,
+      "sha256": "5976b492611e398f5b12b93a17f0841e40e7008e1ebe4031f0fbd70c7d96c90a",
+      "git_blob_sha": "fa6a477f279d615b924ca3aec0cfca8698c8c302"
+    },
+    {
+      "path": "work/review-full-current-boundary-source.md",
+      "bytes": 7556,
+      "sha256": "c4d9c804d2bc0d1ecaa88532a631b61dae4f50f704b0f79933d3397bd3aff6c6",
+      "git_blob_sha": "3fa5b45019a784c95852cae6bf98995fc628016f"
+    },
+    {
+      "path": "work/review-full-source-gaussian-center.md",
+      "bytes": 11028,
+      "sha256": "bc8f948eeaa61ce9427b60cf59bcca2f2073787c7ef925f778d1c2ed8d128ce2",
+      "git_blob_sha": "2a6930f86d9566a493cb8724441dfe66e0e17309"
+    },
+    {
+      "path": "work/review-full-taylor-ghost-annulus-supplement.md",
+      "bytes": 13037,
+      "sha256": "51b75ecc421ffcfe73c2d47ca59de4fab96f06cb46dd405e2f533a5cfcd39ceb",
+      "git_blob_sha": "2817a6bd84572c6ba3978bb00c7a8f5f2f27e09a"
+    },
+    {
+      "path": "work/review-full-taylor-ghost-annulus.md",
+      "bytes": 34140,
+      "sha256": "7a0dcd1a081c9b2bf5276b99c52604e49c737097ddd60adfcf4bd87f496f9526",
+      "git_blob_sha": "77d63c0d0eaa1a32406e2bea3c354552e4be6cc9"
+    },
+    {
+      "path": "work/review-full-taylor-polynomial-density.md",
+      "bytes": 22517,
+      "sha256": "2272afe47c4a46f373168cf1d499f13f545f5455996c174b91b77f1030668592",
+      "git_blob_sha": "3dd5f803ee4da2ed963a33de639ed4d4b12258bf"
+    },
+    {
+      "path": "work/review-full-taylor-vacuum-response.md",
+      "bytes": 23267,
+      "sha256": "76bdd40844728e8652255deec8afa5f0d90d7c811381d03a753b15e216ee456e",
+      "git_blob_sha": "cc0375d2cc8d7d25bb980f2c548986a64bc226c3"
+    },
+    {
+      "path": "work/review-gaussian-amplitude-record.md",
+      "bytes": 14775,
+      "sha256": "991bb1fcc5402f7184622a8cdcf4cbd1bf6c941363b82c3021b6f01a25dc4e93",
+      "git_blob_sha": "018c0ca50818d252ddf02309ed95c3c738ba9027"
+    },
+    {
+      "path": "work/review-gaussian-contact-quantitative-lower-bound.md",
+      "bytes": 4158,
+      "sha256": "6c1dc8799d14d2d29d099a641a1cc13cd308732014d22cfba94610d162fe027b",
+      "git_blob_sha": "bd652db9d256a64470b290e98692a488887986f0"
+    },
+    {
+      "path": "work/review-gaussian-convolution-root.md",
+      "bytes": 10626,
+      "sha256": "5db4ac2b1b774cda37a959e4338ea513d5152d1226b17362f8aa002e6cb95e34",
+      "git_blob_sha": "f3d7a7eb23c0295b6b49aad3a6eb497fbdb2d9c0"
+    },
+    {
+      "path": "work/review-gaussian-dilation-and-tails.md",
+      "bytes": 14527,
+      "sha256": "2b308e2c8d4a419c794498d29ce23238d19acda46845cbdb106bc911380c0d2f",
+      "git_blob_sha": "8ab65f88d83dcafa83b31b29997fd5f6a5eff667"
+    },
+    {
+      "path": "work/review-gaussian-dissipation-sign-gap.md",
+      "bytes": 5610,
+      "sha256": "02f14472898d9f2b31cf87436eb820f75f64d714991ae602c6d332cd44f3c5ef",
+      "git_blob_sha": "f52a4a6538bf8f18e8b9fcd1ba6c6c357e4531c9"
+    },
+    {
+      "path": "work/review-gaussian-law-flow-independent.md",
+      "bytes": 11213,
+      "sha256": "a65e1adeec046eb949fb38cc5ced25b1ebbcaa26c92fdd5365648918c309a6a9",
+      "git_blob_sha": "2737ed01f34bd3db59c783afe091b0fb4498bcd0"
+    },
+    {
+      "path": "work/review-gaussian-law-flow-root.md",
+      "bytes": 10750,
+      "sha256": "984eac2f679964311e82dee5d5191852cd0ba80c0c28caa238f23994d80b5a9d",
+      "git_blob_sha": "1f70ecc07d9a4695bcfcdb76b276e999f14f5451"
+    },
+    {
+      "path": "work/review-gaussian-observation-heat-criterion.md",
+      "bytes": 15866,
+      "sha256": "8f1a61e6451ea9bc6b848b2f21cff3669264f366dbe9750c4994ca957baf306a",
+      "git_blob_sha": "c126b5dfa67ac39077cbbe71dd74fdb5abb40caa"
+    },
+    {
+      "path": "work/review-gaussian-radius-memory.md",
+      "bytes": 15845,
+      "sha256": "5a566e48ef8fd42125888d1c0f37138bc8cbeacd87560dfef64cea8131591b6a",
+      "git_blob_sha": "308e6f30e3721ef63d237bfa3fd3dba14705f4c9"
+    },
+    {
+      "path": "work/review-gaussian-radius-positive-moments.md",
+      "bytes": 6973,
+      "sha256": "4ff2d211d4980213527c7d8c5a73d04bdf48fdcac226eaa38f48e4199633535f",
+      "git_blob_sha": "f4a0f5c478952b982c17e80adc70d60654621fb5"
+    },
+    {
+      "path": "work/review-gaussian-variance-coercivity-full-sequence.md",
+      "bytes": 9045,
+      "sha256": "e74ecc6506feccbb12b62fa7f0ce320418bb4a0bc8e689aa5188bac75f15ccda",
+      "git_blob_sha": "885250148a12cb67698b93e62f16c6b8a4448a8b"
+    },
+    {
+      "path": "work/review-gaussian-variance-coercivity-root.md",
+      "bytes": 7698,
+      "sha256": "d6c647a5706ebb727acf6843d25b5643768d241fb0c868535b433e9ffe299d25",
+      "git_blob_sha": "03a30dceaf628430576f8d1a5f2f5c7967a63868"
+    },
+    {
+      "path": "work/review-ghost-field-removal-independent.md",
+      "bytes": 8438,
+      "sha256": "727091d2e78a0de2ccbccb3f84d53bb2e4aec920cf31f6bd69e72ac01c374869",
+      "git_blob_sha": "8cd7facf19238149f388f8dcfe31cdeb4c6c4c53"
+    },
+    {
+      "path": "work/review-ghost-field-removal.md",
+      "bytes": 30505,
+      "sha256": "bee16280f089ad2395d06518d77b7119842e04771d1dddc04116b15e8acf1b48",
+      "git_blob_sha": "6bfce97d4d257e23b9b96f55e5ef5f0c5b0c43aa"
+    },
+    {
+      "path": "work/review-green-localization-critical-flux.md",
+      "bytes": 18572,
+      "sha256": "8fc26354b7ad72f93460c78c763e62889cab0a575b7b8c677a691d8ea50898ad",
+      "git_blob_sha": "aa305c2f10d2aba092a7f09596f10060bf00e586"
+    },
+    {
+      "path": "work/review-growing-block-full-sequence.md",
+      "bytes": 9119,
+      "sha256": "4bae9a3cd0817ffdc26e52e29f32cf6f386e01c913ba31f5abe31077001ddae9",
+      "git_blob_sha": "00390d5e22274d899ad006a2741282e0569bd508"
+    },
+    {
+      "path": "work/review-growing-block-source-audit.md",
+      "bytes": 22406,
+      "sha256": "3d72fddb01b40a406c047285773b5e9f9a5a12ed3ffdffcabe2c9fa1b9f773cf",
+      "git_blob_sha": "f61492aeaac617734cd2dea4ccb36689a629f2c2"
+    },
+    {
+      "path": "work/review-growing-window-pair-iic-adoption.md",
+      "bytes": 25479,
+      "sha256": "dd9e8868d41054f40ed0269558e876b2d899a0f80feb0910b1d74a3b2861eee9",
+      "git_blob_sha": "f8559ad78aab5bd5d3ba9d4ea1d91292219dd825"
+    },
+    {
+      "path": "work/review-higher-annular-insertion-root.md",
+      "bytes": 15021,
+      "sha256": "f717d8bda4446ac4cc67b42ace3485061d6132a0b124defca178b5422cb6b01e",
+      "git_blob_sha": "e8c5273735243d53f806010b7fe6b73af9e0db88"
+    },
+    {
+      "path": "work/review-iic-lee-yang-response.md",
+      "bytes": 6013,
+      "sha256": "0f023f6f2a8f00b20f1dd2f496ede815fb165fecd5746a50fbe64d7d7a5399be",
+      "git_blob_sha": "52011e434448b6a3336767c560ff52accc963f08"
+    },
+    {
+      "path": "work/review-interaction-source.md",
+      "bytes": 15218,
+      "sha256": "5bfe8ce5e96166e9fd8388d6f3bdc025c4eb8a08f5175ab66c8804cb08e494f7",
+      "git_blob_sha": "fc512b7c2473814388e935b124e23403764d5c8a"
+    },
+    {
+      "path": "work/review-late-augmentation-obstructions.md",
+      "bytes": 35958,
+      "sha256": "26fb1969bb4ea1647a3d414821603d5f3cabe7455b8aedb81b6e3d98e6284bd7",
+      "git_blob_sha": "dcca8353fc51aaabfb5c3f5083cc76b6c72b9f17"
+    },
+    {
+      "path": "work/review-late-folded-current-measures.md",
+      "bytes": 19952,
+      "sha256": "ecda7421da16ed2e11574450d4bbca2bb4ff3b82424132c545ab7a29c8ab6012",
+      "git_blob_sha": "f64c0b87bbb15d64b027fc1e16d2fff374bb5743"
+    },
+    {
+      "path": "work/review-late-odd-source-mixing.md",
+      "bytes": 25671,
+      "sha256": "df99b9f0cbd0ab544f574006f46ad319e88c1833e71e35e11d4542ea01b373b9",
+      "git_blob_sha": "d04f3c898bf132231b006fff5dd37b5fdb0ff39e"
+    },
+    {
+      "path": "work/review-lattice-deficit-dissipation.md",
+      "bytes": 12767,
+      "sha256": "acad104a4bf3abe7119e7fee3f7c13315a125d01bf44849dbdc213b895fe0aa1",
+      "git_blob_sha": "e711b9dc417b930ede5fb650c61b39a76333d9cb"
+    },
+    {
+      "path": "work/review-lee-yang-addenda.md",
+      "bytes": 8539,
+      "sha256": "d52842b866e3f9028bbc8e9af817975cf167ca53f5513b6c71c343bc6103bdb9",
+      "git_blob_sha": "0c363e5e1973a05af5bb193d67671479b4ddbe89"
+    },
+    {
+      "path": "work/review-lee-yang-coordinates.md",
+      "bytes": 23790,
+      "sha256": "5cf5eacd7e0fa28aef9191cb391806d1d1b4a45be091746bd5a0263fb222072d",
+      "git_blob_sha": "5eee36328664632df425bc04ab68a025c38bfa5e"
+    },
+    {
+      "path": "work/review-lifetime-surviving-covariance.md",
+      "bytes": 12453,
+      "sha256": "ba6ad2a7fea175f83ed90507cc7bce257d3462503ff7387b120d1d599d658469",
+      "git_blob_sha": "02d31c7f2ce2001b48cf4ac4859086be806ef7d3"
+    },
+    {
+      "path": "work/review-lipschitz-moments-full-sequence.md",
+      "bytes": 13858,
+      "sha256": "2b5378ec5b974f1421cf4f8730f6d453921493ffa8be6b80fdc2ae364e68e33b",
+      "git_blob_sha": "75e7aae592c5c36edc1e525e43f2bd40123b79f1"
+    },
+    {
+      "path": "work/review-lipschitz-moments-source-audit.md",
+      "bytes": 18022,
+      "sha256": "4289f7fd496296aebe0d935d97cdc348c8e423606583750bc74320ffc407abb4",
+      "git_blob_sha": "fc4d6a6da8258be917487460e5b6691da8d58798"
+    },
+    {
+      "path": "work/review-local-amputation-and-degree-four.md",
+      "bytes": 9084,
+      "sha256": "89a227b0d9c3edd736464bc8f707ebc676719b919e7d85dbc27dccada624837a",
+      "git_blob_sha": "0e5b06d842856a2e452b37f187c77e6bd1fac53d"
+    },
+    {
+      "path": "work/review-local-amputation-root.md",
+      "bytes": 4990,
+      "sha256": "065ed713559c4a2dec89294d5f0a1befa907142de4c3981ff7daad63523ed09e",
+      "git_blob_sha": "6f3012ecb21ec92ff86a07722db8eff0678ab30a"
+    },
+    {
+      "path": "work/review-local-odd-field-projection.md",
+      "bytes": 16010,
+      "sha256": "138e315280cb4edefdaed781c791f06e9abc2802124ca9c837f9194584b701ec",
+      "git_blob_sha": "f8232acadd99049a61f2992dd63fe67509b766ba"
+    },
+    {
+      "path": "work/review-local-pin-flux-adoption.md",
+      "bytes": 16952,
+      "sha256": "012a904c3373673fd5630177b39da4c898d90383594a6a57b9954061728e184c",
+      "git_blob_sha": "85122bd6ec2e3f621f501de8a1384062d22ac9e2"
+    },
+    {
+      "path": "work/review-local-source-and-annular-comparison.md",
+      "bytes": 41351,
+      "sha256": "f6e95a21badd28cd7bc9fea620789ccc9723bc84c9043a012953302a3060be36",
+      "git_blob_sha": "966607a5aade847f043869e745d401ed9b8700fe"
+    },
+    {
+      "path": "work/review-macroscopic-spread-targeted.md",
+      "bytes": 2732,
+      "sha256": "ea51430f9654481a4dca7325e29573642cf7b9226fd0fd093d7c883976f21103",
+      "git_blob_sha": "51cd96a229735df722d3d8500e9a714e653e9d8b"
+    },
+    {
+      "path": "work/review-marked-source-local-comparison.md",
+      "bytes": 22914,
+      "sha256": "da4195e972f3e5e312f7cf3e1c892a201bab8c54e0087ead6e12669c8dd6788b",
+      "git_blob_sha": "ffb86788b0174261c440b5b972f2681f30fbbdc8"
+    },
+    {
+      "path": "work/review-massive-green-covariance-boundary.md",
+      "bytes": 28368,
+      "sha256": "c99549d116accd766fbf19f0cb901668376504a88e3c725842cff102b15ea92b",
+      "git_blob_sha": "5071de888c3237a23222d8a19c1be29d079bb2e5"
+    },
+    {
+      "path": "work/review-massive-green-geometry.md",
+      "bytes": 5471,
+      "sha256": "73557c8b7b927aa3040afa3cce10e3c279d55e9e5ef459c8c1423baed2a9c1a2",
+      "git_blob_sha": "ce5aefaff0d036b368d8a009d15b7eb2cdb08c05"
+    },
+    {
+      "path": "work/review-native-capacity-oracle.md",
+      "bytes": 3715,
+      "sha256": "cba4a947bcc28e9a7f5bb9f6cc9929208820fa76a8e216c2f965c6e130b19c51",
+      "git_blob_sha": "3cead48fd1d0fa2bed91802cc68bfa44b89d9a5e"
+    },
+    {
+      "path": "work/review-native-collision-and-occupation.md",
+      "bytes": 14944,
+      "sha256": "6f01d63d1b291d19724aacd7e1a9724666dd604dc045e5c97e2ca0f172ff81bf",
+      "git_blob_sha": "5ce8d04f93f848a47d4d16d6fbbcab871b5ae357"
+    },
+    {
+      "path": "work/review-native-dipole-translation.md",
+      "bytes": 20096,
+      "sha256": "dfe8a2b722edc93b362e4ccccb72cb4d023ad96e9b582620015ece6f2ebc8e0b",
+      "git_blob_sha": "453ae58a8cfb14d40a1f5021c33afc8c1646f050"
+    },
+    {
+      "path": "work/review-native-gaussian-convolution.md",
+      "bytes": 14822,
+      "sha256": "3b56c22d8848a128cb8b5834841137b2f3614110c736f1179689feda31ab0d67",
+      "git_blob_sha": "22b77057fc8688646de522e8d23a78df980a0a5e"
+    },
+    {
+      "path": "work/review-native-history-forgetting.md",
+      "bytes": 18465,
+      "sha256": "2c89ad5088e98a45e386920e727e34298fdfba1949204303a97105fd1ee67e60",
+      "git_blob_sha": "250d0f956bc49aa279a6d298bdb13c336d30ae7d"
+    },
+    {
+      "path": "work/review-native-history-root.md",
+      "bytes": 13770,
+      "sha256": "73fa20452e0aac602c79278e1917f1e090e195173d9f757b911a0f0ad874267c",
+      "git_blob_sha": "3e367f59ddfb286aeb32eb833f5be3a4c534cef6"
+    },
+    {
+      "path": "work/review-native-path-capacity-root.md",
+      "bytes": 7743,
+      "sha256": "9b98928232920bd0a69b24692efc687292a166a250358abf173a5d6a5ef5f497",
+      "git_blob_sha": "ea79b58abed9c26605c670271b0cca2ae01196f3"
+    },
+    {
+      "path": "work/review-native-path-capacity.md",
+      "bytes": 15286,
+      "sha256": "fab2b92e711ba03743702b73c1a05041fd288578ba3c8cb8ad5126a4b5f53da4",
+      "git_blob_sha": "ee19883b4bcf95ac623a0651b2147f578c5a5061"
+    },
+    {
+      "path": "work/review-native-prediction-hit-kernel.md",
+      "bytes": 25106,
+      "sha256": "7a2de9fb2c47840144cc3e680d700ee3ed0341625dbfd4d196e9053d4caf00ff",
+      "git_blob_sha": "0487dcd3619dda5047e12446958ced8483bcabc9"
+    },
+    {
+      "path": "work/review-nineteenth-batch-report.md",
+      "bytes": 8985,
+      "sha256": "6dfd92ed999cfbacdc7f2209674ef81fa904650d0bf712eec1ade5198c2601b2",
+      "git_blob_sha": "318d8c09ae09ec5dec433e463fd8d05ecf53c654"
+    },
+    {
+      "path": "work/review-nineteenth-batch-root.md",
+      "bytes": 26261,
+      "sha256": "f8a50b1af917747fd3787f1fc403006847cc75987756a298f3d9914921f42ce2",
+      "git_blob_sha": "f555b0722dd541691ed00ce419be2eacd26ecc05"
+    },
+    {
+      "path": "work/review-normalized-fourth-macroscopic-spread.md",
+      "bytes": 12960,
+      "sha256": "09fc13690b69d0ffc0197bd5dcebaafabd4adfd53ffab986164e4871c1063204",
+      "git_blob_sha": "3b0033056a96d8a500dfca4de653a910736ed9c7"
+    },
+    {
+      "path": "work/review-occupied-source-components.md",
+      "bytes": 34906,
+      "sha256": "00bfb858c1022d4169b23c2fb9c627a38cf7883c113ca1711b097be8b4deb0e6",
+      "git_blob_sha": "94e094a55147bd8a26a69757d1ab9fcd7f1346ad"
+    },
+    {
+      "path": "work/review-pair-palm-signed-flow.md",
+      "bytes": 14802,
+      "sha256": "f67c718945c0125f49045639152695e11f1db98c371ea4db675f2c9d8dfe3238",
+      "git_blob_sha": "09318cbcc9f42ed93f78c0410aeb3bd8d8601cec"
+    },
+    {
+      "path": "work/review-peer-3.3.5-native-transfer.md",
+      "bytes": 8840,
+      "sha256": "96a0f656f44d03c2ad40e910cfc7bc6e42f232feca53a32c2a825d25ba389f8b",
+      "git_blob_sha": "2b287dbfdbda07e8edfa6c40ceb3a7b1cd527274"
+    },
+    {
+      "path": "work/review-peer-deletion-transport.md",
+      "bytes": 18802,
+      "sha256": "7cae66fc447c5e196ad985a5b561cb5af0bf0f79f7d8f05a3c5ccaf05790653e",
+      "git_blob_sha": "cbdd222e41c54e14ae5693cb41bae7ed06c3dc82"
+    },
+    {
+      "path": "work/review-pinning-and-inverse-covariance.md",
+      "bytes": 11287,
+      "sha256": "2b7cbb698cec86d849cb1821beaf5bdf4a1bf2676f38d8386c7d7889e384a9b4",
+      "git_blob_sha": "2bc89f0bad87a97b5d2d6909b7bd789ace4935ca"
+    },
+    {
+      "path": "work/review-positive-lattice-covariance-boundary.md",
+      "bytes": 22387,
+      "sha256": "2d1d80f8ebca5791d6d4c904ece7b81872e7dca18aa739731a0416b17518b6d4",
+      "git_blob_sha": "0327cfbd315eb2ce5d37428b15a9536cece8699d"
+    },
+    {
+      "path": "work/review-positive-probe-packing.md",
+      "bytes": 10406,
+      "sha256": "060ae85bb9dd990c0abe5e723ff1fc4cea10cb67aa689d530942ce0b7de05c9b",
+      "git_blob_sha": "d3b514cb200547aa712bff03e6184dbc5c702806"
+    },
+    {
+      "path": "work/review-positive-tail-lee-yang.md",
+      "bytes": 7276,
+      "sha256": "acfd1ade38b4646af803bcbd8da68dfb580886f8a1ac62762c9d2a4773e86950",
+      "git_blob_sha": "d757bb8c18a63d2772ad5e7cb5b9d689ad6f3b59"
+    },
+    {
+      "path": "work/review-positive-tilt-and-pinning-root.md",
+      "bytes": 26894,
+      "sha256": "fd0e6c3f27edd73de7106bb3d706b76cd51d3ded740c932e71f9677116c71bd8",
+      "git_blob_sha": "3bc06970b7f75c80754b5a9ca8b47619e5def80f"
+    },
+    {
+      "path": "work/review-positive-tilt-profile-batch11.md",
+      "bytes": 28786,
+      "sha256": "5fba83b368e286cab694c94533afc83465f78428a29b0613a3f69dd9d7233744",
+      "git_blob_sha": "a18353fdf5bd126815f084e5972ee3d855b21034"
+    },
+    {
+      "path": "work/review-quantitative-annular-deficit.md",
+      "bytes": 10303,
+      "sha256": "acd62d0f658168c3621b7b328dcca1f6f65b9ea6c02f38902e912d28a8988ef2",
+      "git_blob_sha": "37311433443fd5388fffaf882c5399f810b9b7f0"
+    },
+    {
+      "path": "work/review-quantitative-current-mixing-root.md",
+      "bytes": 18194,
+      "sha256": "6e1b664a70565f1718510e8169af8dfce1aeccf584794545083d73c5f7c8c510",
+      "git_blob_sha": "90a7cbadce4d5ef4276196f3dacdea5a3b314c7e"
+    },
+    {
+      "path": "work/review-quantitative-current-mixing.md",
+      "bytes": 32406,
+      "sha256": "308b8f61144880261a9c47bd7d98925979400aa2b54e44cbde70a1ee4f02ab8b",
+      "git_blob_sha": "c186142464c1f3a9e036b8e13f1cf3bda2141501"
+    },
+    {
+      "path": "work/review-radius-vacuum-boundary-root.md",
+      "bytes": 14307,
+      "sha256": "a00377580831100497eec74c8e36a5915354fe03df254807062c7269d14ef7ac",
+      "git_blob_sha": "ebae5d4bf975cfde87aa217080de4884ec89ae5b"
+    },
+    {
+      "path": "work/review-rare-three-site-selfsource-calibration.md",
+      "bytes": 9787,
+      "sha256": "ed84a5458f4286c0e596428a5f83497324f2dd28129dd418d5932b1fa03bdd36",
+      "git_blob_sha": "0987c1b26f1b41f712e096a5d7d819550240fc4b"
+    },
+    {
+      "path": "work/review-real-tilt-balance.md",
+      "bytes": 7394,
+      "sha256": "dae833766642968be06542884bf19ca5e0f19e005841cefa568cb66c6cc1d3f8",
+      "git_blob_sha": "1620168c0271f9db127cfa61e033535d26f7082b"
+    },
+    {
+      "path": "work/review-reflected-two-current-locality.md",
+      "bytes": 19442,
+      "sha256": "d35fb329cf1d4089d93dc4c6abb8036094db8fb76e80284b4e7580465d51c99f",
+      "git_blob_sha": "31ceda07310f1e695f5e79ca7d24e4f08f1204d1"
+    },
+    {
+      "path": "work/review-remote-deletion-prefix-variation.md",
+      "bytes": 22033,
+      "sha256": "56ebe188fa1b2b682e359026cc9665f33cc1efff8f7707fdc1be3b9479a193eb",
+      "git_blob_sha": "d7a0bacc176c028086d89a0d794a4aec61ae268a"
+    },
+    {
+      "path": "work/review-replica-deletion-iteration.md",
+      "bytes": 11693,
+      "sha256": "9b6677a2c2dafcb3558a72febbc1078eaea026fcfa4aee56fbee5c35b1c15fd2",
+      "git_blob_sha": "c35f052e06d5c2dd362ac025584b00191eaaac16"
+    },
+    {
+      "path": "work/review-root-source-palm.md",
+      "bytes": 22929,
+      "sha256": "7eb2acc1de5f3884a05bd1e37f5980132a493429aba9ddaf12ed0366b448b01e",
+      "git_blob_sha": "b08e72118b73d627b3e013a62426ad04891300c4"
+    },
+    {
+      "path": "work/review-schwartz-defect-tangent.md",
+      "bytes": 13528,
+      "sha256": "42b8641968e128449df0b1190add8b94bebf08c152bfbb847faf9d6e3b4a2565",
+      "git_blob_sha": "ab843aa560dba860a0c352a738500e84d7a189dc"
+    },
+    {
+      "path": "work/review-selected-vacuum-swap-root.md",
+      "bytes": 13885,
+      "sha256": "2d5c2faea72eb9dc8308eb69802c582434f2c217c42cb34ca7bcf78405eb74d7",
+      "git_blob_sha": "98e0a75a0d8c165d186d41617cdff6333b681f16"
+    },
+    {
+      "path": "work/review-selected-vacuum-swap.md",
+      "bytes": 17201,
+      "sha256": "01a0b21760c9b7ad3bd1d5a24cbf87ac248d45f4ca23127e99822d87679573d6",
+      "git_blob_sha": "d880413e19ce43069ca34c3fcf77a245949fb2ff"
+    },
+    {
+      "path": "work/review-sequence-scale-germ.md",
+      "bytes": 16796,
+      "sha256": "8d78cc4ee2b965870e0257548c025a310add6e67211d2cb5eb128317db266bb4",
+      "git_blob_sha": "c1899f068a0971af36bcd7fbc832fc85d313223e"
+    },
+    {
+      "path": "work/review-seventeenth-batch-report.md",
+      "bytes": 17896,
+      "sha256": "bc71808c8091b0272da6176af8bf47bfda207e1db9e7f878c1d1dd50f63815cb",
+      "git_blob_sha": "f5ec454366276843653f13648a013b96f4adc11d"
+    },
+    {
+      "path": "work/review-seventeenth-batch-scope.md",
+      "bytes": 21686,
+      "sha256": "e4fbd91f1b8dd13cb6c1e56742e8df56dbdd64b176620b06fd20dc6fbaa39b50",
+      "git_blob_sha": "be7048042981be3129f5149f6472539763959a75"
+    },
+    {
+      "path": "work/review-signed-cumulant-current-response.md",
+      "bytes": 12611,
+      "sha256": "242613a0761e51afda717e0cf9676172a2a14673d1a67558fdb068926433875b",
+      "git_blob_sha": "c4e9e1258f1ed64609c8d93af79e2cac39a5a0d1"
+    },
+    {
+      "path": "work/review-sixteenth-batch-report.md",
+      "bytes": 28820,
+      "sha256": "710402f28a52e84dd1a30e20ee5a898c07438cd5bcff30a67e2c8aeab3c1f035",
+      "git_blob_sha": "610896daa682d65bfa4ab87c62740b3095113cec"
+    },
+    {
+      "path": "work/review-sixteenth-batch-scope.md",
+      "bytes": 24061,
+      "sha256": "1cbddb7f1dbbe587c84ab40727cdbcf44737ce84042c4c8dc160540c1ba492ae",
+      "git_blob_sha": "235996e9590351644ab449b2f8b8338dcee45184"
+    },
+    {
+      "path": "work/review-source-component-branch-count.md",
+      "bytes": 20313,
+      "sha256": "ec67cde1ea4b9ef2521b43d50832b31a6cc87e356a2f7dd5a73b7273154feb59",
+      "git_blob_sha": "ad6489d3321ae2549e8531297452e713e1272032"
+    },
+    {
+      "path": "work/review-source-couplings-and-return-flux-batch10.md",
+      "bytes": 16648,
+      "sha256": "0d5ba1554801761f4a161ceb412d37675bd25cad2acdc5d8bff8b534bd89c802",
+      "git_blob_sha": "45e5f3b7e6deebda3bddc6d4be341053c0a4b194"
+    },
+    {
+      "path": "work/review-source-multiplicity-and-relay-batch11.md",
+      "bytes": 23726,
+      "sha256": "4afdc29d9a91c3fb469ab0388927f0c905df5a9c879f3918a32cca8b1c5d5a5f",
+      "git_blob_sha": "51d638235c80d1219fdc29bb34f491784b2561b9"
+    },
+    {
+      "path": "work/review-source-normalized-return-flux.md",
+      "bytes": 16910,
+      "sha256": "b9291256137f21341d734c7a16bd61bcc8e92a5da6a64f09b5c6f42a895e3ba0",
+      "git_blob_sha": "90ddf7623b9ddcbbd7ab8c863dbcb7eefab7971a"
+    },
+    {
+      "path": "work/review-source-resolved-transport.md",
+      "bytes": 10651,
+      "sha256": "2ea6b8dc915fa4c643db5939080d89a35e4e92858bd6dabd65e9ada14f63eaa4",
+      "git_blob_sha": "2b89bc76b9e663f9b9ec02dfd3db4fd352177489"
+    },
+    {
+      "path": "work/review-source-window-and-covariance-batch12.md",
+      "bytes": 19342,
+      "sha256": "348a1138f1537afb2c2ada0f4054b547ce974406fbb47b608fde2c4149ebf0ef",
+      "git_blob_sha": "18e8231f3cae8958e46a005d7f633d8537d05e3b"
+    },
+    {
+      "path": "work/review-spatial-polchinski-checkpoint.md",
+      "bytes": 5265,
+      "sha256": "80d02209c81d5e89712494b426eb735046780e304915dc04f36d3802790eda1d",
+      "git_blob_sha": "62dc721f87b2239847cd26863c326f9a5312810a"
+    },
+    {
+      "path": "work/review-square-convolution-native-path.md",
+      "bytes": 10660,
+      "sha256": "31c49578fd5c55948d9517d274fff39a9d3462faf25fea4d989032756165aba8",
+      "git_blob_sha": "fcc676520faf4d360a835cf7226863af6eeeaee9"
+    },
+    {
+      "path": "work/review-surplus-weighted-comparison.md",
+      "bytes": 16899,
+      "sha256": "896ea05d7944a4ddece4811a859f573f807d5c5823ffe262f624c291756e391e",
+      "git_blob_sha": "e62955358e24c2fa5aba967a790e57b1cd77b298"
+    },
+    {
+      "path": "work/review-susceptibility-growth-adoption.md",
+      "bytes": 8468,
+      "sha256": "1bbadb9814e272441096295fc158815b0e71328d513f84c28a67d9243356c67a",
+      "git_blob_sha": "22771a99697143861cf82558d14db4f56ecc305f"
+    },
+    {
+      "path": "work/review-thermal-and-domain-sources.md",
+      "bytes": 11500,
+      "sha256": "3b6bcc992b0147b28e2baa9f4d1d2b86ee00cba7c9364a9d175bad3c0cfe5375",
+      "git_blob_sha": "42edd6aae5ec6e9e0a85aec77660d64f3964dfd7"
+    },
+    {
+      "path": "work/review-thirteenth-batch-overview.md",
+      "bytes": 7986,
+      "sha256": "fa5f1a5ad9c90056960f5f3b9dceeb63f3538838745ea98d0d358bfe046799d9",
+      "git_blob_sha": "142b2a3472eb89e4e5a3310e15b0c729da9f8951"
+    },
+    {
+      "path": "work/review-thirteenth-batch-scope.md",
+      "bytes": 14481,
+      "sha256": "4fb6c59c15b2beeda469d9668679dd5292dad10c70354ecb684b15c3d1300f4e",
+      "git_blob_sha": "2e96853231c7b954f6288a927bbab0b2f8a6952a"
+    },
+    {
+      "path": "work/review-total-fiber-capped-interaction.md",
+      "bytes": 22826,
+      "sha256": "662b680b9bee705644d613c700a2b8bada0eed2e3c7d22bbf8339bef3c98f2db",
+      "git_blob_sha": "898628480c5b86823f402f26ebbdaa785e1d0cac"
+    },
+    {
+      "path": "work/review-transport-adoption.md",
+      "bytes": 9755,
+      "sha256": "9c99dd21730634eacf9ee47df38a072413ebf93d21348bf7fa6a5e9d7438cae0",
+      "git_blob_sha": "2520643e11c99561fe9888236909f599561607eb"
+    },
+    {
+      "path": "work/review-true-deletion-horizon.md",
+      "bytes": 16643,
+      "sha256": "49b389a263c0d6ce3b8e4d5a8451f05b985e5c4220c0229265f1ad9a38b64d70",
+      "git_blob_sha": "32b25db90d51e6dfcaaf61d1229bd0c48c3af815"
+    },
+    {
+      "path": "work/review-twentieth-batch-report.md",
+      "bytes": 17390,
+      "sha256": "4029dbe5615ad5e59d13d22ee30f25393e9ad2fb22e8e405e1f1bf89ad52af4f",
+      "git_blob_sha": "12a901e290186c0b6cd07bf910c4a7dcbef47075"
+    },
+    {
+      "path": "work/review-twentieth-batch-root.md",
+      "bytes": 17000,
+      "sha256": "55aed1ba78b5873444377df8bc5b722ec92a1758fef94c093e870aef6fa82102",
+      "git_blob_sha": "fa67926db7401f3fbcfcbae74a8f5858c0fcd442"
+    },
+    {
+      "path": "work/review-twenty-fifth-batch-report.md",
+      "bytes": 15445,
+      "sha256": "768520bc9fa228937ec9b292ba6cf037c4460ddffa5f5fce7666199ba439a354",
+      "git_blob_sha": "28e496077553155f226c2370eb18ed7d24762f50"
+    },
+    {
+      "path": "work/review-twenty-first-batch-report.md",
+      "bytes": 15720,
+      "sha256": "1bd688c52b53389885a1a7da3275103676ebc18387be7ca036e1c70834a98c0b",
+      "git_blob_sha": "5f2a1ca6da095b99279a41528965335b89e6c59a"
+    },
+    {
+      "path": "work/review-twenty-first-batch-root.md",
+      "bytes": 19859,
+      "sha256": "b6dc959af57248cf1a5ece042685342c475c8f46e0d9004fb3cb1b5c01505531",
+      "git_blob_sha": "a4ccbd611cd97782f3dcfc9a0f63f75d9108404e"
+    },
+    {
+      "path": "work/review-twenty-fourth-batch-report.md",
+      "bytes": 14353,
+      "sha256": "e472b1ce8f47977c4862744ac4c1aace29895c098f3f778a1b84c6eca360e1cf",
+      "git_blob_sha": "aa1ea8337da08ddf55f6532aa53dc61507420461"
+    },
+    {
+      "path": "work/review-twenty-fourth-batch-root.md",
+      "bytes": 13633,
+      "sha256": "282cbca064dc74ba4c1963526c5dc0ce1e35a55deb89fbc2bf8eca5c9e98a94a",
+      "git_blob_sha": "f4a73544440690b909e2f40f198ec9767beab4c2"
+    },
+    {
+      "path": "work/review-twenty-second-batch-report.md",
+      "bytes": 14232,
+      "sha256": "0b23795f234ebe8ad072003a612fb9f475da0bbde9af9f4560cedada34e96ba6",
+      "git_blob_sha": "f2ba6dcd50e2bb5c25963e9334291ac0688247f2"
+    },
+    {
+      "path": "work/review-twenty-second-batch-root.md",
+      "bytes": 17672,
+      "sha256": "956cf2178397ee750b076db8bfe17c74e28e5a7b086d06a0c2dbacdededfdb19",
+      "git_blob_sha": "3042e8f0f8682ad6747a2ffedf03d8a336cb490f"
+    },
+    {
+      "path": "work/review-twenty-sixth-batch-report.md",
+      "bytes": 17352,
+      "sha256": "1a978a738fbf93736afae454277d5a021a6a399ba8e85dad3eb6919b7cc1fb99",
+      "git_blob_sha": "745a79e6ca3fa3ee597418671264601eb322c449"
+    },
+    {
+      "path": "work/review-twenty-third-batch-report.md",
+      "bytes": 19511,
+      "sha256": "f86e971573d2d3f36b93322ac13c9acf88265bd847070e69206d1b324777fb2f",
+      "git_blob_sha": "85854b747d65a9f76533c16c408ca5aed98c43fc"
+    },
+    {
+      "path": "work/review-twenty-third-batch-root.md",
+      "bytes": 14656,
+      "sha256": "b857d60abe4f1847ff8577c227ebc0fc9afb499796a74be104d8a2e11cc60521",
+      "git_blob_sha": "9577288cc0d98ba26fa7f55d904b657c9c3a5116"
+    },
+    {
+      "path": "work/review-uniform-four-label-endpoint.md",
+      "bytes": 11479,
+      "sha256": "427a9c9892ea23f00fcd37b0ca0d2b4c5b6299d612e5a19256fb5651688bdfd2",
+      "git_blob_sha": "0a7e94a688a213834333cf5d4a8eb83ed3858e84"
+    },
+    {
+      "path": "work/review-uniform-real-tilt-control.md",
+      "bytes": 14776,
+      "sha256": "9d9b1e6e51458e95dd233aa91891aec5d78f25adb6b293a9f2fbf99009f648af",
+      "git_blob_sha": "93a56db1d7181e44ff3977f1edf03f6e3dabb2fa"
+    },
+    {
+      "path": "work/review-vacuum-count-response.md",
+      "bytes": 8685,
+      "sha256": "f2c52974124696471d0f7b36deb864f508a9debf4a04e01b147a04565a9ce60d",
+      "git_blob_sha": "ee37ea3e4b641309df5c9cd8d055fc9c9e99c905"
+    },
+    {
+      "path": "work/review-vacuum-cycle-localization.md",
+      "bytes": 16754,
+      "sha256": "352d22538836f0966fe54cb8d19464ca863381c9a967723bacfb8a9e855e3d80",
+      "git_blob_sha": "c3d700731a0e5340570f2b9909c6d17a94cec885"
+    },
+    {
+      "path": "work/review-variance-density-envelope.md",
+      "bytes": 16371,
+      "sha256": "e34422b6d49b1fb63927f22433711346ecc5d5f480f60e8412413c4507d0498b",
+      "git_blob_sha": "6b4be6a806115ad2a5baec4053527144ee73ea52"
+    },
+    {
+      "path": "work/review-weighted-clock-source-mass.md",
+      "bytes": 15743,
+      "sha256": "88f8d515c59744ccd6737d59e5e2156a8ba67b79660753c04ab9ec59c952e115",
+      "git_blob_sha": "47aeaa27973a4957badcea294ac4815744cb0422"
+    },
+    {
+      "path": "work/review-weighted-occupied-branch-domination.md",
+      "bytes": 32737,
+      "sha256": "a04592ed6e2c0dffe753893c33977134588ecdd463d2c098b9035a6c2d4e202e",
+      "git_blob_sha": "9a0bdd7aadab1e6a66e734a8b6f1cf0e529c4f76"
+    },
+    {
+      "path": "work/review-weighted-radial-moment-full-sequence.md",
+      "bytes": 3372,
+      "sha256": "d8287e53ff223fe10990adc74e336d85f118290dc0d9d874fee853a9a5587631",
+      "git_blob_sha": "078b625c3d14def3c4b46f5e1504f397522f7414"
+    },
+    {
+      "path": "work/review-weighted-radial-moment-growth.md",
+      "bytes": 8429,
+      "sha256": "16f618d1d00ceb2b4952fd8ea8a357543f89df8d424216b8caa04165e84e820d",
+      "git_blob_sha": "6fb412a9d2ceaa262b60fae159a245ed6000c56d"
+    },
+    {
+      "path": "work/review-weighted-radial-moment-pure-power.md",
+      "bytes": 6714,
+      "sha256": "a29837283438cffb528aa6a4cb9310f4968e4d1c303f934522cd3563bb7de644",
+      "git_blob_sha": "e534138cb1d1cc021c0458143ee26a5208ce06eb"
+    },
+    {
+      "path": "work/schwartz-defect-tangent.md",
+      "bytes": 20416,
+      "sha256": "119352355451b4ae3c70dffff9f93532454b38445d1d94556b9e86f4b8eabf79",
+      "git_blob_sha": "27ef8230523c78b41ca443801188119f90d42d78"
+    },
+    {
+      "path": "work/selected-vacuum-swap.md",
+      "bytes": 32563,
+      "sha256": "32b88d1278491b3bca71e5caa3dabf37a60319b0994402c2217bad69cafda83f",
+      "git_blob_sha": "a7b873611d51d627c1dc21c48bd053c1ac6be80e"
+    },
+    {
+      "path": "work/sequence-scale-germ.md",
+      "bytes": 28760,
+      "sha256": "d217fb10cd9da018be7db157e9c38117e4fe6f712b4819405e622b9850914c8a",
+      "git_blob_sha": "dd9c09ba93a021e22f8db686d06c747068ec2876"
+    },
+    {
+      "path": "work/signed-cumulant-current-response.md",
+      "bytes": 17387,
+      "sha256": "99ce2cb9099ee8fe268dc1be0546dee66923d66eccb088787558facd9cfc4742",
+      "git_blob_sha": "fafd932a14bc0fdf3802e24edbad2d1cff3b8357"
+    },
+    {
+      "path": "work/source-audit.md",
+      "bytes": 121414,
+      "sha256": "d7f2c84f7b78188b655ca0a4d9c840125635e178ce5bb080389ed75e09d3f6ec",
+      "git_blob_sha": "a19345e53408e90b3e915c508b7639eb8d5f2c82"
+    },
+    {
+      "path": "work/source-component-branch-count.md",
+      "bytes": 22109,
+      "sha256": "8d8b55c2dc58ed024139a6fde7c8dda5c6e926387068d0ae9b00f1627d3a50be",
+      "git_blob_sha": "11e8ee9ddaf392f50a941578ab65c5f25ada32b5"
+    },
+    {
+      "path": "work/source-component-branch-supplement.md",
+      "bytes": 12418,
+      "sha256": "8443dd816d7a7213a4f4545ab048ad4d6a5498a922f2e6befbb6e89aa033735d",
+      "git_blob_sha": "51247c0a2d77de1a76ff5bf0d5b19d71fab75505"
+    },
+    {
+      "path": "work/source-weighted-overlap-boundary.md",
+      "bytes": 23033,
+      "sha256": "3254b639a460d194e6ad7de367875c1ef1f1a5aa621fb3b090b9e2d317ff4c6e",
+      "git_blob_sha": "7c367bdc7715f4cb3f40c27dbdb136a1a1efd060"
+    },
+    {
+      "path": "work/spatial-polchinski-source-checkpoint.md",
+      "bytes": 8111,
+      "sha256": "5bf2317c349fc530ad26c547354cc4d2e430bde43d058c301eac79bd7f8a9612",
+      "git_blob_sha": "97f3a3af0e35ec4059fc7089fd037b4150da55e1"
+    },
+    {
+      "path": "work/surplus-four-point-weighted-comparison.md",
+      "bytes": 13365,
+      "sha256": "9660498e8795c0f636326a3d7a0daf0effb9a41b9b72abe5829c8b7684066a5b",
+      "git_blob_sha": "6d0bc223a33f97a38bfc7a103e36bebfcf7e7e46"
+    },
+    {
+      "path": "work/total-fiber-capped-interaction.md",
+      "bytes": 37571,
+      "sha256": "220ded8d52081e4d38c8bee2602762a2d81c20f52d84e2a1836454e6d38b2b3b",
+      "git_blob_sha": "7110980745bd65e1ec35e45b35b5dc6b9dcdc9c7"
+    },
+    {
+      "path": "work/true-deletion-horizon.md",
+      "bytes": 23314,
+      "sha256": "36812a069626c5c9a9a48b7edc33acd5848d0548ca25eac0e69e437d007e11bb",
+      "git_blob_sha": "b3821c8aba4263f28fd7b7e0d9e748d979b0797a"
+    },
+    {
+      "path": "work/uniform-four-label-endpoint.md",
+      "bytes": 6966,
+      "sha256": "c5d468fbe2430a5d85352d10470bdc007101f54bc3e59b6dcf143ca9d426ce6d",
+      "git_blob_sha": "b80bab44f75a16c9e71dfe9337cfb396933243c7"
+    },
+    {
+      "path": "work/uniform-real-tilt-cumulant-control.md",
+      "bytes": 25403,
+      "sha256": "3a2aee108e36b741b4ba1add9114e2c2e893dd099c32fc7ae46c06583b84c9ae",
+      "git_blob_sha": "270f374874618814535de6ba772aaec37ca1dda6"
+    },
+    {
+      "path": "work/vacuum-count-response.md",
+      "bytes": 12355,
+      "sha256": "ab7e48bee0aee4ec8b102ca54d2a7dd5dd2142d5cb84aa5164f5de0439c661b6",
+      "git_blob_sha": "531610e8cc4445968dca887233f556ce0d2afb54"
+    },
+    {
+      "path": "work/vacuum-cycle-localization.md",
+      "bytes": 35645,
+      "sha256": "8f0cf5bdc82ba15d27097616687cead724edc842003abceab3cac92446c851e6",
+      "git_blob_sha": "db30373b1107928d624d7b70b5629c9b4543fd92"
+    },
+    {
+      "path": "work/variance-density-envelope.md",
+      "bytes": 15612,
+      "sha256": "88e2966606bba80dcbcc6ce57a9d3f562bc8d10ce2abacdeb2b1287d1fb09e75",
+      "git_blob_sha": "e4d63ad019252def59647351b0bc8caa105bda5d"
+    },
+    {
+      "path": "work/weighted-clock-source-mass.md",
+      "bytes": 19452,
+      "sha256": "1cc47518697ec1e1034e51e9e68dbbc5f0f5a615f565445b7588809f09d150e0",
+      "git_blob_sha": "00033e30d872de8bd93b3873be65ddfb92379d20"
+    },
+    {
+      "path": "work/weighted-occupied-branch-domination.md",
+      "bytes": 28495,
+      "sha256": "3a4e2fd22d41f6480f75c1de4f8a6fb31b9d67b296f2cb888ec1a3cbf63af455",
+      "git_blob_sha": "eceef2ccac6342183095c8312586b92c7fc0f007"
+    },
+    {
+      "path": "work/weighted-radial-moment-growth.md",
+      "bytes": 9851,
+      "sha256": "ef2528c6064d131c5ff2ad042df9f87672e953335beac4748f9433f908a20636",
+      "git_blob_sha": "f34ecf77115343006fe9d0a84569de8c71fc78d3"
+    }
+  ],
+  "unchanged_prior_file_count": 568,
+  "unchanged_prior_paths": [
+    "checks/batch10-source-amputation-certificate.py",
+    "checks/batch10-source-amputation-check-report.json",
+    "checks/batch10-source-amputation-extra-checks.py",
+    "checks/batch10-source-degree4-certificate.py",
+    "checks/batch11-source-relay-algebra-report.json",
+    "checks/batch11-source-relay-algebra.py",
+    "checks/batch12-exact-replay-compare.py",
+    "checks/batch12-exact-replay-comparison-report.json",
+    "checks/batch12-exact-replay-input-hashes-before.json",
+    "checks/batch12-law-cjn-partition-explore-report.jsonl",
+    "checks/batch12-law-cjn-partition-explore.py",
+    "checks/batch12-source-vacuum-parity-check-report.json",
+    "checks/batch12-source-vacuum-parity-check.py",
+    "checks/batch13-input-byte-report.json",
+    "checks/batch14-artifact-report.json",
+    "checks/batch15-artifact-report.json",
+    "checks/batch16-artifact-report.json",
+    "checks/batch17-artifact-report.json",
+    "checks/batch21-artifact-report.json",
+    "checks/batch21-noise-polynomials-report.json",
+    "checks/batch21-noise-polynomials.py",
+    "checks/batch22-artifact-report.json",
+    "checks/batch23-artifact-report.json",
+    "checks/batch24-artifact-report.json",
+    "checks/batch25-artifact-report.json",
+    "checks/batch26-artifact-report.json",
+    "checks/batch27-artifact-report.json",
+    "checks/batch28-artifact-report.json",
+    "checks/check_dlr_score_identities.py",
+    "checks/check_fifteenth_batch_artifact.py",
+    "checks/check_fourteenth_batch_artifact.py",
+    "checks/check_native_capacity.py",
+    "checks/check_research_identities.py",
+    "checks/check_seventeenth_batch_artifact.py",
+    "checks/check_sixteenth_batch_artifact.py",
+    "checks/finite-tilt-covariance.py",
+    "checks/search_two_target_gain.py",
+    "checks/two-target-gain-search-record.json",
+    "input/archive/batch14-final-acceptance-before-final-screen.json",
+    "input/archive/batch14-integration-map-before-audit.json",
+    "input/archive/batch17-artifact-report-before-link-fix.json",
+    "input/archive/batch17-check-artifact-before-link-context.py",
+    "input/archive/batch17-flow-endpoint-resolvent-before-polarized-bound.md",
+    "input/archive/batch17-flow-endpoint-resolvent-ledger-before-polarized-bound.json",
+    "input/archive/batch17-flow-endpoint-resolvent-ledger-before-review-notation-refresh.json",
+    "input/archive/batch17-flow-review-deterministic-interface-before-polarized-bound.md",
+    "input/archive/batch17-sequence-deterministic-interface-before-polarized-bound.md",
+    "input/archive/batch17-sequence-review-endpoint-resolvent-before-cumulant-notation.json",
+    "input/archive/batch17-sequence-review-endpoint-resolvent-before-cumulant-notation.md",
+    "input/archive/batch17-sequence-scale-germ-before-source-clarification.md",
+    "input/archive/batch17-sequence-source-ledger-before-clarification.json",
+    "input/batch12-amplitude-inputs.json",
+    "input/batch12-concurrent-forest-inputs.json",
+    "input/batch12-deletion-kernel-inputs.json",
+    "input/batch12-late-folded-inputs.json",
+    "input/batch12-late-obstruction-inputs.json",
+    "input/batch12-late-odd-source-inputs.json",
+    "input/batch12-root-peer-inputs.json",
+    "input/batch12-source-peer-inputs.json",
+    "input/batch13-center-tail-review-source.json",
+    "input/batch13-cycle-cut-review-source.json",
+    "input/batch13-even-current-review-source.json",
+    "input/batch13-final-screen-input.json",
+    "input/batch13-four-label-review-source.json",
+    "input/batch13-late-peer-input.json",
+    "input/batch13-local-current-peer-source.json",
+    "input/batch13-massive-green-geometry-source.json",
+    "input/batch13-massive-green-review-source.json",
+    "input/batch13-overview-review-source.json",
+    "input/batch13-product-kernel-review-source.json",
+    "input/batch13-product-kernel-source.json",
+    "input/batch13-return-flux-review-source.json",
+    "input/batch13-root-palm-review-source.json",
+    "input/batch13-root-peer-input.json",
+    "input/batch13-scalar-boundary-review-source.json",
+    "input/batch13-source-center-source.json",
+    "input/batch13-source-cloud-source.json",
+    "input/batch13-variance-envelope-source.json",
+    "input/batch13-variance-review-source.json",
+    "input/batch14-amplitude-review-source.json",
+    "input/batch14-amplitude-source.json",
+    "input/batch14-concurrent-annulus-source.json",
+    "input/batch14-critical-annulus-review-source.json",
+    "input/batch14-density-review-source.json",
+    "input/batch14-field-removal-source.json",
+    "input/batch14-final-acceptance-source.json",
+    "input/batch14-ghost-annulus-source.json",
+    "input/batch14-ghost-final-review-delta.json",
+    "input/batch14-ghost-review-delta.json",
+    "input/batch14-ghost-review-source.json",
+    "input/batch14-ghost-supplement-source.json",
+    "input/batch14-integration-audit.json",
+    "input/batch14-marked-review-source.json",
+    "input/batch14-odd-deficit-review-source.json",
+    "input/batch14-odd-deficit-source.json",
+    "input/batch14-own-baseline.json",
+    "input/batch14-pair-iic-adoption-source.json",
+    "input/batch14-pin-flux-review-source.json",
+    "input/batch14-polynomial-density-source.json",
+    "input/batch14-scope-final-review-delta.json",
+    "input/batch14-separation-review-source.json",
+    "input/batch14-separation-source.json",
+    "input/batch14-source-final-review-delta.json",
+    "input/batch15-amplitude-deletion-potential-sources.json",
+    "input/batch15-amplitude-final-ledger.json",
+    "input/batch15-amplitude-own-source-meta.json",
+    "input/batch15-amplitude-review-interaction-sources.json",
+    "input/batch15-amplitude-sources.json",
+    "input/batch15-interaction-ledger.json",
+    "input/batch15-own-baseline.json",
+    "input/batch15-peer-3.3.3-adaptive-spectral-regularity.md",
+    "input/batch15-peer-3.3.3-annealed-domain-mixing.md",
+    "input/batch15-peer-3.3.3-annular-deficit-deleted-domain-recursion.md",
+    "input/batch15-peer-3.3.3-critical-bubble-hardy-growth.md",
+    "input/batch15-peer-3.3.3-odd-source-total-current-mixing.md",
+    "input/batch15-peer-3.3.3-quadratic-annular-source-comparison.md",
+    "input/batch15-peer-3.3.3-review-annular-deficit-deleted-domain-recursion.md",
+    "input/batch15-peer-3.3.3-review-critical-bubble-hardy-growth.md",
+    "input/batch15-peer-3.3.3-review-three-port-annealed-annular-response.md",
+    "input/batch15-peer-3.3.3-source-multiplicity-response.md",
+    "input/batch15-peer-3.3.3-source-normalized-return-flux.md",
+    "input/batch15-peer-3.3.3-three-dimensional-flux-input-budget.md",
+    "input/batch15-peer-3.3.3-three-port-annealed-annular-response.md",
+    "input/batch15-peer-pro-partition-ratio-second-moment.json",
+    "input/batch15-peer-pro-partition-ratio-second-moment.md",
+    "input/batch15-peer-pro-review-partition-ratio-second-moment.md",
+    "input/batch15-peer-pro-review-separator-contact-signature.md",
+    "input/batch15-peer-pro-separator-contact-signature.json",
+    "input/batch15-peer-pro-separator-contact-signature.md",
+    "input/batch15-peer-pro-source-averaged-current-transfer.md",
+    "input/batch15-peer-source-inventory.json",
+    "input/batch15-radial-final-review-supplement.json",
+    "input/batch15-radial-review-extra-source-records.json",
+    "input/batch15-radial-sources.json",
+    "input/batch15-root-read-record.json",
+    "input/batch15-source-checkpoint.json",
+    "input/batch16-amplitude-source-ledger.json",
+    "input/batch16-checkpoint.json",
+    "input/batch16-current-mixing-review.json",
+    "input/batch16-finite-source-reflection.json",
+    "input/batch16-history/current-mixing-review-pm-only.md",
+    "input/batch16-history/selected-vacuum-swap-initial.md",
+    "input/batch16-history/selected-vacuum-swap-wording.md",
+    "input/batch16-own-baseline.json",
+    "input/batch16-peer/predecessor/work/current-hit-prediction.md",
+    "input/batch16-peer/predecessor/work/reflected-current-screen.md",
+    "input/batch16-peer/pro/checks/check_contact_transport_certificate.py",
+    "input/batch16-peer/pro/checks/check_source_resolved_transport.py",
+    "input/batch16-peer/pro/input/sources/contact-transport-certificate.json",
+    "input/batch16-peer/pro/input/sources/native-component-localization.json",
+    "input/batch16-peer/pro/input/sources/source-resolved-contact-transport.json",
+    "input/batch16-peer/pro/output/contact-transport-checks.json",
+    "input/batch16-peer/pro/output/source-resolved-transport-checks.json",
+    "input/batch16-peer/pro/work/contact-transport-certificate.md",
+    "input/batch16-peer/pro/work/native-component-finite-volume-localization.md",
+    "input/batch16-peer/pro/work/review-contact-transport-certificate.md",
+    "input/batch16-peer/pro/work/review-source-resolved-contact-transport.md",
+    "input/batch16-peer/pro/work/source-resolved-contact-transport.md",
+    "input/batch16-quantitative-annular-deficit.json",
+    "input/batch16-radial-source-ledger.json",
+    "input/batch16-reflected-screen-audit.json",
+    "input/batch16-report-review.json",
+    "input/batch16-root-read-record.json",
+    "input/batch16-selected-vacuum-review.json",
+    "input/batch16-selected-vacuum-swap.json",
+    "input/batch16-transport-review.json",
+    "input/batch16-vacuum-cycle-localization.json",
+    "input/batch17-check-artifact-link-fix.json",
+    "input/batch17-checks-addition.md",
+    "input/batch17-current-review-batch-scope.json",
+    "input/batch17-current-review-replica-deletion-iteration-sources.json",
+    "input/batch17-current-source-ledger.json",
+    "input/batch17-flow-cross-review-ledger.json",
+    "input/batch17-flow-endpoint-resolvent-ledger.json",
+    "input/batch17-flow-source-ledger.json",
+    "input/batch17-own-baseline.json",
+    "input/batch17-peer-exchangeable-transport-gap.md",
+    "input/batch17-peer-replica-deletion-iteration-sources.json",
+    "input/batch17-peer-replica-deletion-iteration.md",
+    "input/batch17-peer-review-exchangeable-transport-gap.md",
+    "input/batch17-peer-review-replica-deletion-iteration.md",
+    "input/batch17-peer-review-screened-deletion-response.md",
+    "input/batch17-peer-review-two-source-deletion-stability.md",
+    "input/batch17-peer-review-wire-transport-invariance.md",
+    "input/batch17-peer-screened-deletion-response.md",
+    "input/batch17-peer-two-source-deletion-stability-sources.json",
+    "input/batch17-peer-two-source-deletion-stability.md",
+    "input/batch17-peer-wire-transport-invariance.md",
+    "input/batch17-readme-addition.md",
+    "input/batch17-replica-checkpoint.json",
+    "input/batch17-repository-checkpoint.json",
+    "input/batch17-root-read-record.json",
+    "input/batch17-sequence-deterministic-interface-ledger.json",
+    "input/batch17-sequence-review-endpoint-resolvent.json",
+    "input/batch17-sequence-review-native-dipole-translation.json",
+    "input/batch17-sequence-source-ledger.json",
+    "input/batch17-source-audit-addition.md",
+    "input/batch17-status-addition.md",
+    "input/batch18-source-index.json",
+    "input/batch18-unit-audit.md",
+    "input/batch19-peer-3.3.5-audit.md",
+    "input/batch19-source-index.json",
+    "input/batch20-late-orientation.md",
+    "input/batch20-peer-3.3.1-audit.md",
+    "input/batch20-peer-3.3.4-audit.md",
+    "input/batch20-peer-minus2-audit.md",
+    "input/batch20-source-index.json",
+    "input/batch21-defect-forum-intake.md",
+    "input/batch21-deletion-intake.md",
+    "input/batch21-heat-intake.md",
+    "input/batch21-late-orientation.md",
+    "input/batch21-resumption.md",
+    "input/batch21-source-index.json",
+    "input/batch22-resumption.md",
+    "input/batch22-source-index.json",
+    "input/batch23-peer-pruning-entropy-intake.md",
+    "input/batch23-resumption.md",
+    "input/batch23-source-index.json",
+    "input/batch23-unit2-conditioned-linear-intake.md",
+    "input/batch24-late-fourth-attempt-intake.md",
+    "input/batch24-late331-intake.md",
+    "input/batch24-resumption.md",
+    "input/batch24-source-index.json",
+    "input/batch25-latest-posterior-intake.md",
+    "input/batch25-resumption.md",
+    "input/batch25-source-index.json",
+    "input/batch26-335-intake.md",
+    "input/batch26-fourth-separation-intake.md",
+    "input/batch26-resumption.md",
+    "input/batch26-source-index.json",
+    "input/batch27-resumption.md",
+    "input/batch27-source-index.json",
+    "input/batch28-critical-collision-intake.md",
+    "input/batch28-frontier-gluing-intake.md",
+    "input/batch28-hub-schur-intake.md",
+    "input/batch28-resumption.md",
+    "input/batch28-source-index.json",
+    "input/cumulant-tail-sources.json",
+    "input/dlr-continuation-sources.json",
+    "input/fifteenth-batch-sources.json",
+    "input/forum-batch20-reply.md",
+    "input/forum-batch24-reply.md",
+    "input/forum-batch27-reply.md",
+    "input/fourteenth-batch-sources.json",
+    "input/gaussian-law-flow-sources.json",
+    "input/positive-tilt-pinning-sources.json",
+    "input/problem.md",
+    "input/provenance.json",
+    "input/radius-vacuum-sources.json",
+    "input/seventeenth-batch-sources.json",
+    "input/sixteenth-batch-sources.json",
+    "input/thirteenth-batch-sources.json",
+    "input/weighted-capacity-sources.json",
+    "output/batch20-publication.json",
+    "output/batch21-publication.json",
+    "output/batch22-publication.json",
+    "output/batch23-publication.json",
+    "output/batch24-publication.json",
+    "output/batch25-publication.json",
+    "output/batch26-publication.json",
+    "output/batch27-publication.json",
+    "output/batch28-publication.json",
+    "output/dlr-score-identities.json",
+    "output/finite-tilt-covariance.json",
+    "output/forum-batch24-publication.json",
+    "output/forum-batch27-publication.json",
+    "output/native-capacity-identities.json",
+    "output/research-identities.json",
+    "work/all-scale-linear-observation.md",
+    "work/annular-current-tail.md",
+    "work/archive/batch14-field-removal-before-review.md",
+    "work/archive/batch14-ghost-annulus-before-review.md",
+    "work/archive/batch14-ghost-annulus-before-wording.md",
+    "work/archive/batch14-polynomial-density-interface.md",
+    "work/archive/batch14-polynomial-density-lower.md",
+    "work/archive/batch14-polynomial-density-upper.md",
+    "work/archive/batch14-scope-before-final-screen.md",
+    "work/archive/batch14-scope-review-before-final-screen.md",
+    "work/archive/fourth-cumulant-matrix-before-dss.md",
+    "work/archive/review-fourth-cumulant-matrix-before-dss.md",
+    "work/bulk-gaussian-reveal-calibration.md",
+    "work/centered-endpoint-contraction.md",
+    "work/cjn-restricted-colouring-counterexample.md",
+    "work/complete-mask-cubic-gain.md",
+    "work/complete-mask-relative-calibration.md",
+    "work/complete-odd-annular-bound.md",
+    "work/complete-source-separation.md",
+    "work/complete-taylor-source-transport.md",
+    "work/complete-taylor-transport-rate.md",
+    "work/conditional-boundary-projection-continuity.md",
+    "work/critical-regular-annulus.md",
+    "work/degree-four-walsh-sign-obstruction.md",
+    "work/deterministic-scale-interface.md",
+    "work/direct-component-vacuum-response.md",
+    "work/dlr-score-smoothed-projection.md",
+    "work/dlr-score-structure.md",
+    "work/dlr-score-white-noise.md",
+    "work/endpoint-resolvent-interface.md",
+    "work/envelope-information-boundary.md",
+    "work/even-and-all-local-projection.md",
+    "work/even-taylor-surplus-radial-flow.md",
+    "work/finite-deletion-potential.md",
+    "work/finite-source-reflection.md",
+    "work/finite-tilt-endpoint-response.md",
+    "work/finite-tilt-independent-derivation.md",
+    "work/first-exit-flux-history.md",
+    "work/fourth-cumulant-matrix-and-field-comparison.md",
+    "work/fourth-moment-variance-reconstruction.md",
+    "work/free-boundary-source-response.md",
+    "work/full-current-boundary-source.md",
+    "work/full-list-gaussian-tail.md",
+    "work/full-source-gaussian-center.md",
+    "work/full-taylor-ghost-annulus.md",
+    "work/full-taylor-local-current-limit.md",
+    "work/full-taylor-polynomial-density.md",
+    "work/full-taylor-vacuum-response.md",
+    "work/gaussian-amplitude-record.md",
+    "work/gaussian-contact-quantitative-lower-bound.md",
+    "work/gaussian-dilation-sign-diagnostics.md",
+    "work/gaussian-dissipation-sign-gap.md",
+    "work/gaussian-law-flow-entropy-and-score.md",
+    "work/gaussian-law-flow-gradient-energy.md",
+    "work/gaussian-law-flow-signed-energy.md",
+    "work/gaussian-observation-heat-criterion.md",
+    "work/gaussian-pinning-residual.md",
+    "work/gaussian-radial-square-convolution.md",
+    "work/gaussian-radius-memory.md",
+    "work/gaussian-radius-positive-moments.md",
+    "work/gaussian-rv-native-path-lower-bound.md",
+    "work/gaussian-variance-spectral-coercivity.md",
+    "work/green-localization-critical-flux.md",
+    "work/growing-block-normalization.md",
+    "work/higher-annular-insertion.md",
+    "work/iic-lee-yang-response-bridge.md",
+    "work/inverse-covariance-real-tilt.md",
+    "work/lattice-deficit-dissipation.md",
+    "work/lee-yang-coordinates.md",
+    "work/lee-yang-ghs-literature-checkpoint-batch9.md",
+    "work/lifetime-surviving-covariance.md",
+    "work/lipschitz-local-odd-moment-comparison.md",
+    "work/local-dlr-four-point-amputation.md",
+    "work/local-odd-field-projection.md",
+    "work/marked-source-local-comparison.md",
+    "work/massive-green-covariance-boundary.md",
+    "work/mixing-normalization-interface.md",
+    "work/native-dipole-translation.md",
+    "work/native-gaussian-convolution-obstruction.md",
+    "work/native-history-forgetting.md",
+    "work/native-path-capacity-anchor.md",
+    "work/native-prediction-hit-kernel.md",
+    "work/newman-entropy-source-checkpoint-batch10.md",
+    "work/normalized-fourth-macroscopic-spread.md",
+    "work/occupied-branch-activity.md",
+    "work/occupied-branch-input-audit.md",
+    "work/occupied-branch-local-mass.md",
+    "work/pair-palm-signed-flow.md",
+    "work/positive-lattice-covariance-boundary.md",
+    "work/positive-tail-lee-yang-mass-bound.md",
+    "work/positive-tilt-radial-response.md",
+    "work/positive-tilt-source-multiplicity.md",
+    "work/quantitative-annular-deficit.md",
+    "work/quantitative-current-mixing.md",
+    "work/rare-three-site-selfsource-calibration.md",
+    "work/real-tilt-energy-balance.md",
+    "work/reciprocal-transform-obstruction.md",
+    "work/reflected-two-current-locality.md",
+    "work/relative-deletion-potential.md",
+    "work/remote-deletion-prefix-variation.md",
+    "work/review-all-scale-linear-observation.md",
+    "work/review-annealed-local-current-refresh.md",
+    "work/review-annular-annealed-input.md",
+    "work/review-bulk-gaussian-reveal-calibration.md",
+    "work/review-centered-endpoint-contraction.md",
+    "work/review-complete-mask-cubic-gain.md",
+    "work/review-complete-mask-relative-calibration.md",
+    "work/review-complete-odd-annular-bound.md",
+    "work/review-complete-source-center-and-tail.md",
+    "work/review-complete-source-separation.md",
+    "work/review-complete-taylor-local-limit.md",
+    "work/review-complete-taylor-source-transport.md",
+    "work/review-complete-taylor-transport-rate.md",
+    "work/review-concurrent-common-source-forest-batch12.md",
+    "work/review-concurrent-critical-annulus.md",
+    "work/review-concurrent-odd-source-consequence.md",
+    "work/review-concurrent-odd-source-deficit.md",
+    "work/review-concurrent-parallel-modulus-batch11.md",
+    "work/review-concurrent-path-and-spectral-batch9.md",
+    "work/review-concurrent-singleton-transport-batch11.md",
+    "work/review-conditional-boundary-projection-continuity.md",
+    "work/review-conditional-boundary-projection-peer.md",
+    "work/review-contact-transport.md",
+    "work/review-critical-bubble-hardy-input.md",
+    "work/review-critical-regular-annulus.md",
+    "work/review-cycle-cut-contact.md",
+    "work/review-deletion-kernel-response.md",
+    "work/review-deterministic-pivot-certificate.md",
+    "work/review-deterministic-scale-interface.md",
+    "work/review-direct-component-response.md",
+    "work/review-dlr-gaussian-smoothing.md",
+    "work/review-dlr-score-stein-and-sources.md",
+    "work/review-dlr-score-white-noise.md",
+    "work/review-dss-hessian-and-loewner.md",
+    "work/review-dss-signed-energy-root.md",
+    "work/review-endpoint-resolvent-interface.md",
+    "work/review-envelope-information-boundary.md",
+    "work/review-even-local-fields-full-sequence.md",
+    "work/review-even-local-fields-source-audit.md",
+    "work/review-even-taylor-current-record.md",
+    "work/review-even-taylor-surplus.md",
+    "work/review-exact-checkers-batch12.md",
+    "work/review-fan-folded-cjn-batch12.md",
+    "work/review-fifteenth-batch-report.md",
+    "work/review-fifteenth-batch-scope.md",
+    "work/review-final-batch12-scope.md",
+    "work/review-finite-cube-source-adoption.md",
+    "work/review-finite-source-reflection.md",
+    "work/review-finite-tilt-endpoint-response.md",
+    "work/review-first-exit-hardy-potential.md",
+    "work/review-fixed-endpoint-and-vector-contact-batch10.md",
+    "work/review-fourteenth-batch-report.md",
+    "work/review-fourteenth-batch-scope.md",
+    "work/review-fourth-cumulant-and-signed-energy.md",
+    "work/review-fourth-moment-variance-independent.md",
+    "work/review-fourth-moment-variance.md",
+    "work/review-free-boundary-deficit.md",
+    "work/review-full-current-boundary-source.md",
+    "work/review-full-source-gaussian-center.md",
+    "work/review-full-taylor-ghost-annulus-supplement.md",
+    "work/review-full-taylor-ghost-annulus.md",
+    "work/review-full-taylor-polynomial-density.md",
+    "work/review-full-taylor-vacuum-response.md",
+    "work/review-gaussian-amplitude-record.md",
+    "work/review-gaussian-contact-quantitative-lower-bound.md",
+    "work/review-gaussian-convolution-root.md",
+    "work/review-gaussian-dilation-and-tails.md",
+    "work/review-gaussian-dissipation-sign-gap.md",
+    "work/review-gaussian-law-flow-independent.md",
+    "work/review-gaussian-law-flow-root.md",
+    "work/review-gaussian-observation-heat-criterion.md",
+    "work/review-gaussian-radius-memory.md",
+    "work/review-gaussian-radius-positive-moments.md",
+    "work/review-gaussian-variance-coercivity-full-sequence.md",
+    "work/review-gaussian-variance-coercivity-root.md",
+    "work/review-ghost-field-removal-independent.md",
+    "work/review-ghost-field-removal.md",
+    "work/review-green-localization-critical-flux.md",
+    "work/review-growing-block-full-sequence.md",
+    "work/review-growing-block-source-audit.md",
+    "work/review-growing-window-pair-iic-adoption.md",
+    "work/review-higher-annular-insertion-root.md",
+    "work/review-iic-lee-yang-response.md",
+    "work/review-interaction-source.md",
+    "work/review-late-augmentation-obstructions.md",
+    "work/review-late-folded-current-measures.md",
+    "work/review-late-odd-source-mixing.md",
+    "work/review-lattice-deficit-dissipation.md",
+    "work/review-lee-yang-addenda.md",
+    "work/review-lee-yang-coordinates.md",
+    "work/review-lifetime-surviving-covariance.md",
+    "work/review-lipschitz-moments-full-sequence.md",
+    "work/review-lipschitz-moments-source-audit.md",
+    "work/review-local-amputation-and-degree-four.md",
+    "work/review-local-amputation-root.md",
+    "work/review-local-odd-field-projection.md",
+    "work/review-local-pin-flux-adoption.md",
+    "work/review-local-source-and-annular-comparison.md",
+    "work/review-macroscopic-spread-targeted.md",
+    "work/review-marked-source-local-comparison.md",
+    "work/review-massive-green-covariance-boundary.md",
+    "work/review-massive-green-geometry.md",
+    "work/review-native-capacity-oracle.md",
+    "work/review-native-collision-and-occupation.md",
+    "work/review-native-dipole-translation.md",
+    "work/review-native-gaussian-convolution.md",
+    "work/review-native-history-forgetting.md",
+    "work/review-native-history-root.md",
+    "work/review-native-path-capacity-root.md",
+    "work/review-native-path-capacity.md",
+    "work/review-native-prediction-hit-kernel.md",
+    "work/review-nineteenth-batch-report.md",
+    "work/review-nineteenth-batch-root.md",
+    "work/review-normalized-fourth-macroscopic-spread.md",
+    "work/review-occupied-source-components.md",
+    "work/review-pair-palm-signed-flow.md",
+    "work/review-peer-3.3.5-native-transfer.md",
+    "work/review-peer-deletion-transport.md",
+    "work/review-pinning-and-inverse-covariance.md",
+    "work/review-positive-lattice-covariance-boundary.md",
+    "work/review-positive-probe-packing.md",
+    "work/review-positive-tail-lee-yang.md",
+    "work/review-positive-tilt-and-pinning-root.md",
+    "work/review-positive-tilt-profile-batch11.md",
+    "work/review-quantitative-annular-deficit.md",
+    "work/review-quantitative-current-mixing-root.md",
+    "work/review-quantitative-current-mixing.md",
+    "work/review-radius-vacuum-boundary-root.md",
+    "work/review-rare-three-site-selfsource-calibration.md",
+    "work/review-real-tilt-balance.md",
+    "work/review-reflected-two-current-locality.md",
+    "work/review-remote-deletion-prefix-variation.md",
+    "work/review-replica-deletion-iteration.md",
+    "work/review-root-source-palm.md",
+    "work/review-schwartz-defect-tangent.md",
+    "work/review-selected-vacuum-swap-root.md",
+    "work/review-selected-vacuum-swap.md",
+    "work/review-sequence-scale-germ.md",
+    "work/review-seventeenth-batch-report.md",
+    "work/review-seventeenth-batch-scope.md",
+    "work/review-signed-cumulant-current-response.md",
+    "work/review-sixteenth-batch-report.md",
+    "work/review-sixteenth-batch-scope.md",
+    "work/review-source-component-branch-count.md",
+    "work/review-source-couplings-and-return-flux-batch10.md",
+    "work/review-source-multiplicity-and-relay-batch11.md",
+    "work/review-source-normalized-return-flux.md",
+    "work/review-source-resolved-transport.md",
+    "work/review-source-window-and-covariance-batch12.md",
+    "work/review-spatial-polchinski-checkpoint.md",
+    "work/review-square-convolution-native-path.md",
+    "work/review-surplus-weighted-comparison.md",
+    "work/review-susceptibility-growth-adoption.md",
+    "work/review-thermal-and-domain-sources.md",
+    "work/review-thirteenth-batch-overview.md",
+    "work/review-thirteenth-batch-scope.md",
+    "work/review-total-fiber-capped-interaction.md",
+    "work/review-transport-adoption.md",
+    "work/review-true-deletion-horizon.md",
+    "work/review-twentieth-batch-report.md",
+    "work/review-twentieth-batch-root.md",
+    "work/review-twenty-fifth-batch-report.md",
+    "work/review-twenty-first-batch-report.md",
+    "work/review-twenty-first-batch-root.md",
+    "work/review-twenty-fourth-batch-report.md",
+    "work/review-twenty-fourth-batch-root.md",
+    "work/review-twenty-second-batch-report.md",
+    "work/review-twenty-second-batch-root.md",
+    "work/review-twenty-sixth-batch-report.md",
+    "work/review-twenty-third-batch-report.md",
+    "work/review-twenty-third-batch-root.md",
+    "work/review-uniform-four-label-endpoint.md",
+    "work/review-uniform-real-tilt-control.md",
+    "work/review-vacuum-count-response.md",
+    "work/review-vacuum-cycle-localization.md",
+    "work/review-variance-density-envelope.md",
+    "work/review-weighted-clock-source-mass.md",
+    "work/review-weighted-occupied-branch-domination.md",
+    "work/review-weighted-radial-moment-full-sequence.md",
+    "work/review-weighted-radial-moment-growth.md",
+    "work/review-weighted-radial-moment-pure-power.md",
+    "work/schwartz-defect-tangent.md",
+    "work/selected-vacuum-swap.md",
+    "work/sequence-scale-germ.md",
+    "work/signed-cumulant-current-response.md",
+    "work/source-component-branch-count.md",
+    "work/source-component-branch-supplement.md",
+    "work/source-weighted-overlap-boundary.md",
+    "work/spatial-polchinski-source-checkpoint.md",
+    "work/surplus-four-point-weighted-comparison.md",
+    "work/total-fiber-capped-interaction.md",
+    "work/true-deletion-horizon.md",
+    "work/uniform-four-label-endpoint.md",
+    "work/uniform-real-tilt-cumulant-control.md",
+    "work/vacuum-count-response.md",
+    "work/vacuum-cycle-localization.md",
+    "work/variance-density-envelope.md",
+    "work/weighted-clock-source-mass.md",
+    "work/weighted-occupied-branch-domination.md",
+    "work/weighted-radial-moment-growth.md"
+  ],
+  "modified_prior_paths": [
+    "ENTRY.md",
+    "README.md",
+    "checks/README.md",
+    "output/status.md",
+    "work/source-audit.md"
+  ],
+  "new_paths": [
+    "checks/batch29-artifact-report.json",
+    "input/batch29-resumption.md",
+    "input/batch29-source-index.json",
+    "work/collision-conditioned-branch-mass.md",
+    "work/review-collision-conditioned-branch-mass.md",
+    "work/review-signed-native-energy-geometric-obstruction.md",
+    "work/signed-native-energy-geometric-obstruction.md"
+  ],
+  "resulting_research_own_files": 580,
+  "declared_changed_files": [
+    "ENTRY.md",
+    "README.md",
+    "checks/README.md",
+    "checks/batch29-artifact-report.json",
+    "input/batch29-resumption.md",
+    "input/batch29-source-index.json",
+    "output/status.md",
+    "work/collision-conditioned-branch-mass.md",
+    "work/review-collision-conditioned-branch-mass.md",
+    "work/review-signed-native-energy-geometric-obstruction.md",
+    "work/signed-native-energy-geometric-obstruction.md",
+    "work/source-audit.md"
+  ],
+  "declared_repository_paths": [
+    "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/ENTRY.md",
+    "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/README.md",
+    "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/checks/README.md",
+    "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/checks/batch29-artifact-report.json",
+    "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/input/batch29-resumption.md",
+    "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/input/batch29-source-index.json",
+    "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/output/status.md",
+    "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/collision-conditioned-branch-mass.md",
+    "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-collision-conditioned-branch-mass.md",
+    "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-signed-native-energy-geometric-obstruction.md",
+    "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/signed-native-energy-geometric-obstruction.md",
+    "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/source-audit.md"
+  ],
+  "overview_reverse_recovery": [
+    {
+      "path": "ENTRY.md",
+      "exact": true,
+      "heading_change": [
+        "### Current continuation: batch 28\n",
+        "### Published continuation: batch 28\n"
+      ]
+    },
+    {
+      "path": "README.md",
+      "exact": true,
+      "heading_change": [
+        "## Latest research batch\n",
+        "## Twenty-eighth batch (retained)\n"
+      ]
+    },
+    {
+      "path": "checks/README.md",
+      "exact": true,
+      "heading_change": null
+    },
+    {
+      "path": "output/status.md",
+      "exact": true,
+      "heading_change": null
+    },
+    {
+      "path": "work/source-audit.md",
+      "exact": true,
+      "heading_change": null
+    }
+  ],
+  "all_12_pinned_sources_fresh_remote_complete_content_match": true,
+  "source_identity_checked_at": "2026-10-07 23:43:50 UTC",
+  "canonical_reverse_recovery": [
+    {
+      "kind": "CPB",
+      "exact": true,
+      "numbered_displayed_blocks_unchanged": true,
+      "count": 26
+    },
+    {
+      "kind": "SE",
+      "exact": true,
+      "numbered_displayed_blocks_unchanged": true,
+      "count": 23
+    }
+  ],
+  "complete_final_proofs_and_reviews": [
+    {
+      "path": "work/collision-conditioned-branch-mass.md",
+      "bytes": 29371,
+      "lines": 450,
+      "sha256": "5ea80c239911b3dc499b6a05f27de7f877c09ab4668341d08dd0e93035c50de1",
+      "git_blob_sha": "103f4784270a30ebbe45a6638dee668dc3a416f9"
+    },
+    {
+      "path": "work/review-collision-conditioned-branch-mass.md",
+      "bytes": 33311,
+      "lines": 301,
+      "sha256": "e755b6787a5449dcf2caddcd00dfe78d7a3163ef6d30595be071e82c4928df20",
+      "git_blob_sha": "1e97d83fd34dc0e193576ed41214d02aa00edcd5"
+    },
+    {
+      "path": "work/signed-native-energy-geometric-obstruction.md",
+      "bytes": 22229,
+      "lines": 307,
+      "sha256": "698d7c7fc0e6d2c107d1fcdd844c3e1fd699bfd234a4e29d148c296fbc295368",
+      "git_blob_sha": "14084a4d111471ea6214b54fd8a2af88fd424c72"
+    },
+    {
+      "path": "work/review-signed-native-energy-geometric-obstruction.md",
+      "bytes": 25334,
+      "lines": 301,
+      "sha256": "547774f6696ec887858ec0bf31533c819c57dbb7384ed2895a402877376bf707",
+      "git_blob_sha": "bda69edd9bfc31b2974e3414b81d80f4fbe0463e"
+    }
+  ],
+  "new_local_links": [
+    {
+      "from": "ENTRY.md",
+      "target": "input/batch29-resumption.md",
+      "exists": true
+    },
+    {
+      "from": "ENTRY.md",
+      "target": "input/batch29-source-index.json",
+      "exists": true
+    },
+    {
+      "from": "ENTRY.md",
+      "target": "work/collision-conditioned-branch-mass.md",
+      "exists": true
+    },
+    {
+      "from": "ENTRY.md",
+      "target": "work/review-collision-conditioned-branch-mass.md",
+      "exists": true
+    },
+    {
+      "from": "ENTRY.md",
+      "target": "work/signed-native-energy-geometric-obstruction.md",
+      "exists": true
+    },
+    {
+      "from": "ENTRY.md",
+      "target": "work/review-signed-native-energy-geometric-obstruction.md",
+      "exists": true
+    },
+    {
+      "from": "README.md",
+      "target": "input/batch29-resumption.md",
+      "exists": true
+    },
+    {
+      "from": "README.md",
+      "target": "input/batch29-source-index.json",
+      "exists": true
+    },
+    {
+      "from": "README.md",
+      "target": "work/collision-conditioned-branch-mass.md",
+      "exists": true
+    },
+    {
+      "from": "README.md",
+      "target": "work/review-collision-conditioned-branch-mass.md",
+      "exists": true
+    },
+    {
+      "from": "README.md",
+      "target": "work/signed-native-energy-geometric-obstruction.md",
+      "exists": true
+    },
+    {
+      "from": "README.md",
+      "target": "work/review-signed-native-energy-geometric-obstruction.md",
+      "exists": true
+    },
+    {
+      "from": "checks/README.md",
+      "target": "../work/review-collision-conditioned-branch-mass.md",
+      "exists": true
+    },
+    {
+      "from": "checks/README.md",
+      "target": "../work/review-signed-native-energy-geometric-obstruction.md",
+      "exists": true
+    },
+    {
+      "from": "checks/README.md",
+      "target": "../input/batch29-source-index.json",
+      "exists": true
+    },
+    {
+      "from": "checks/README.md",
+      "target": "../input/batch29-resumption.md",
+      "exists": true
+    },
+    {
+      "from": "checks/README.md",
+      "target": "batch29-artifact-report.json",
+      "exists": true
+    },
+    {
+      "from": "output/status.md",
+      "target": "../input/batch29-resumption.md",
+      "exists": true
+    },
+    {
+      "from": "output/status.md",
+      "target": "../input/batch29-source-index.json",
+      "exists": true
+    },
+    {
+      "from": "output/status.md",
+      "target": "../work/collision-conditioned-branch-mass.md",
+      "exists": true
+    },
+    {
+      "from": "output/status.md",
+      "target": "../work/review-collision-conditioned-branch-mass.md",
+      "exists": true
+    },
+    {
+      "from": "output/status.md",
+      "target": "../work/signed-native-energy-geometric-obstruction.md",
+      "exists": true
+    },
+    {
+      "from": "output/status.md",
+      "target": "../work/review-signed-native-energy-geometric-obstruction.md",
+      "exists": true
+    },
+    {
+      "from": "work/source-audit.md",
+      "target": "../input/batch29-resumption.md",
+      "exists": true
+    },
+    {
+      "from": "work/source-audit.md",
+      "target": "../input/batch29-source-index.json",
+      "exists": true
+    },
+    {
+      "from": "work/source-audit.md",
+      "target": "collision-conditioned-branch-mass.md",
+      "exists": true
+    },
+    {
+      "from": "work/source-audit.md",
+      "target": "review-collision-conditioned-branch-mass.md",
+      "exists": true
+    },
+    {
+      "from": "work/source-audit.md",
+      "target": "signed-native-energy-geometric-obstruction.md",
+      "exists": true
+    },
+    {
+      "from": "work/source-audit.md",
+      "target": "review-signed-native-energy-geometric-obstruction.md",
+      "exists": true
+    },
+    {
+      "from": "input/batch29-resumption.md",
+      "target": "../output/batch28-publication.json",
+      "exists": true
+    },
+    {
+      "from": "input/batch29-resumption.md",
+      "target": "../checks/batch29-artifact-report.json",
+      "exists": true
+    },
+    {
+      "from": "input/batch29-resumption.md",
+      "target": "problem.md",
+      "exists": true
+    },
+    {
+      "from": "input/batch29-resumption.md",
+      "target": "../work/collision-conditioned-branch-mass.md",
+      "exists": true
+    },
+    {
+      "from": "input/batch29-resumption.md",
+      "target": "../work/signed-native-energy-geometric-obstruction.md",
+      "exists": true
+    },
+    {
+      "from": "input/batch29-resumption.md",
+      "target": "../work/review-collision-conditioned-branch-mass.md",
+      "exists": true
+    },
+    {
+      "from": "input/batch29-resumption.md",
+      "target": "../work/review-signed-native-energy-geometric-obstruction.md",
+      "exists": true
+    },
+    {
+      "from": "input/batch29-resumption.md",
+      "target": "batch29-source-index.json",
+      "exists": true
+    },
+    {
+      "from": "work/collision-conditioned-branch-mass.md",
+      "target": "review-collision-conditioned-branch-mass.md",
+      "exists": true
+    },
+    {
+      "from": "work/collision-conditioned-branch-mass.md",
+      "target": "../input/batch29-source-index.json",
+      "exists": true
+    },
+    {
+      "from": "work/collision-conditioned-branch-mass.md",
+      "target": "../output/batch28-publication.json",
+      "exists": true
+    },
+    {
+      "from": "work/collision-conditioned-branch-mass.md",
+      "target": "../input/batch29-source-index.json",
+      "exists": true
+    },
+    {
+      "from": "work/collision-conditioned-branch-mass.md",
+      "target": "review-collision-conditioned-branch-mass.md",
+      "exists": true
+    },
+    {
+      "from": "work/signed-native-energy-geometric-obstruction.md",
+      "target": "review-signed-native-energy-geometric-obstruction.md",
+      "exists": true
+    },
+    {
+      "from": "work/signed-native-energy-geometric-obstruction.md",
+      "target": "../input/batch29-source-index.json",
+      "exists": true
+    },
+    {
+      "from": "work/signed-native-energy-geometric-obstruction.md",
+      "target": "../output/batch28-publication.json",
+      "exists": true
+    },
+    {
+      "from": "work/signed-native-energy-geometric-obstruction.md",
+      "target": "review-signed-native-energy-geometric-obstruction.md",
+      "exists": true
+    }
+  ],
+  "new_local_link_count": 46,
+  "all_new_local_links_exist": true,
+  "changed_contents_except_this_report": [
+    {
+      "path": "ENTRY.md",
+      "bytes": 29884,
+      "lines": 153,
+      "sha256": "4bfe8ac412dcb44ba479e37c5deb058db2428cdf91257e25ecb74b7bd75156f4",
+      "git_blob_sha": "019b456e718739e53eabcf9e47b44dfbcceab970"
+    },
+    {
+      "path": "README.md",
+      "bytes": 115556,
+      "lines": 1076,
+      "sha256": "7f352abdd286cd3f89c57a330a4f1ce08de71c389ea14579a3e4d01b9d08e0cc",
+      "git_blob_sha": "78825a0904d36f438fdaf860aeaed5137b7b1410"
+    },
+    {
+      "path": "checks/README.md",
+      "bytes": 35183,
+      "lines": 251,
+      "sha256": "d0636249cd35e9e94e1aa46e2c30407a1cc13398218da393978b5cace189480d",
+      "git_blob_sha": "904b9f02a6462f5427caa078e5e069411a44f7e6"
+    },
+    {
+      "path": "input/batch29-resumption.md",
+      "bytes": 13744,
+      "lines": 88,
+      "sha256": "d38bb74cbe1c9808ae4ac27e02992f4f540202a55d772aaa80eecbffdc73756b",
+      "git_blob_sha": "c3f7185e02bfbcb73d124529c5cf1d2d9ae0ec07"
+    },
+    {
+      "path": "input/batch29-source-index.json",
+      "bytes": 42219,
+      "lines": 484,
+      "sha256": "d87c9644c05645e897ea6c6a853e951a4b7e5a82429f88b6c6bb3cc9e7212c99",
+      "git_blob_sha": "f9731c52f3ba9b07ad5e9b8900caf682de8dd18b"
+    },
+    {
+      "path": "output/status.md",
+      "bytes": 224509,
+      "lines": 2693,
+      "sha256": "ec0c9fdd53661aab1ae67f847164970c3c66e4ed1a1af9c3e87c8ea9e779d2da",
+      "git_blob_sha": "56b581eadea666b84c1f0510d5c7ac11be6423a8"
+    },
+    {
+      "path": "work/collision-conditioned-branch-mass.md",
+      "bytes": 29371,
+      "lines": 450,
+      "sha256": "5ea80c239911b3dc499b6a05f27de7f877c09ab4668341d08dd0e93035c50de1",
+      "git_blob_sha": "103f4784270a30ebbe45a6638dee668dc3a416f9"
+    },
+    {
+      "path": "work/review-collision-conditioned-branch-mass.md",
+      "bytes": 33311,
+      "lines": 301,
+      "sha256": "e755b6787a5449dcf2caddcd00dfe78d7a3163ef6d30595be071e82c4928df20",
+      "git_blob_sha": "1e97d83fd34dc0e193576ed41214d02aa00edcd5"
+    },
+    {
+      "path": "work/review-signed-native-energy-geometric-obstruction.md",
+      "bytes": 25334,
+      "lines": 301,
+      "sha256": "547774f6696ec887858ec0bf31533c819c57dbb7384ed2895a402877376bf707",
+      "git_blob_sha": "bda69edd9bfc31b2974e3414b81d80f4fbe0463e"
+    },
+    {
+      "path": "work/signed-native-energy-geometric-obstruction.md",
+      "bytes": 22229,
+      "lines": 307,
+      "sha256": "698d7c7fc0e6d2c107d1fcdd844c3e1fd699bfd234a4e29d148c296fbc295368",
+      "git_blob_sha": "14084a4d111471ea6214b54fd8a2af88fd424c72"
+    },
+    {
+      "path": "work/source-audit.md",
+      "bytes": 124754,
+      "lines": 720,
+      "sha256": "c356c2ca184741a4e78ff6ee81f5d03146aaf0f257b73657d602ffb150fa1a4d",
+      "git_blob_sha": "7e8fab3d2ec44633169cc5c032baa15ba76df1e4"
+    }
+  ],
+  "self_hash_policy": "This report does not hash itself. Its actual complete content and blob are bound by the publication payload and subsequent readback receipt.",
+  "math_tests_run": [],
+  "historical_checkers_rerun": false,
+  "publication_status": "No branch success inferred by this report; fresh full-tree preservation, expected-parent update and complete changed-content readback are still required."
+}

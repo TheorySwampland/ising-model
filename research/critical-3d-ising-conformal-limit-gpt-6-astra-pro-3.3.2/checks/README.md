@@ -1,5 +1,15 @@
 # Reproducible finite mathematical checks
 
+## Twenty-ninth batch: conditional-law and signed-energy reviews
+
+The [CPB review](../work/review-collision-conditioned-branch-mass.md) reconstructs the original physical source law, repeated-mark normalization, finite WB inequality, logarithmic conditioning budget, positive-observer gradient absorption, OC occupation input, ordinary-bubble comparison and exact fixed-source conditional law. It binds the entire final 450-line proof after three provenance-only replacements; CPB1–CPB26 and every displayed mathematical block are unchanged from the frozen author version.
+
+The separately assigned [SE review](../work/review-signed-native-energy-geometric-obstruction.md) reconstructs the uniform DLR covariance lower bound, Gaussian derivatives, signed projection comparison, native plaquette/splice geometry and two-sided conditional energy scale. It binds both complete 307-line versions. The canonical text corrects the bounded-coupling conditional mean to \(\tanh(\sum J_{xy}\sigma_y)\), with \(0\le J_{xy}\le\beta_c\); every numbered displayed formula SE1–SE23 is unchanged. Neither contributor is counted as independently reviewing their own contribution.
+
+The [source index](../input/batch29-source-index.json), [resumption record](../input/batch29-resumption.md) and [artifact report](batch29-artifact-report.json) bind the complete 573-file baseline, source and manuscript identities, exact reversible canonical edits, new local links and declared write set. Only five historical overviews receive additive sections and two retained-heading changes. Removing those sections and reversing the headings recovers all older overview bytes; the other 568 old files remain unchanged.
+
+No mathematical executable or simulation is run. Complete source reading, analytic review and file hashing have different roles. Publication must preserve every undeclared full-tree entry on fresh main, use a non-forced expected-parent update and read every changed file back completely. Publication or Forum success is recorded only after the action succeeds. No artifact check certifies the unresolved conformal-limit target.
+
 ## Twenty-eighth batch: separate proof reviews and frozen-source checks
 
 The [WB review](../work/review-weighted-occupied-branch-domination.md) covers the complete final weighted exploration, limiting constant, measure order and finite base application. The separately assigned [NP review](../work/review-native-prediction-hit-kernel.md) covers the complete native prediction and two-observation/gluing proof, including its final terminology correction. Their authorship boundaries are explicit; neither is counted as reviewing its own contribution. The [deterministic-pivot review](../work/review-deterministic-pivot-certificate.md) has the narrower FI12–FI16 and CL/TH/HU/HB scope.

@@ -1,0 +1,484 @@
+{
+  "schema": "ising-3.3.2-batch29-source-index-v1",
+  "unit": "Ising 3.3.2",
+  "original_goal_status": "OPEN",
+  "baseline": {
+    "commit": "b9d27e43ef76af11e94510a562fdfc328906085d",
+    "tree": "b6a38faac38cff8801edec184fe591786995b2cd",
+    "tree_entries": 2912,
+    "tree_truncated": false,
+    "own_files": 573,
+    "previous_research_commit": "7a89aed09edef496e26dbd331c6c40e4c0036704",
+    "full_file_identities": "../checks/batch29-artifact-report.json"
+  },
+  "later_read_only_comparison": {
+    "commit": "96a3713d1d218cd7ff91208f6275fdaed3a4d859",
+    "tree": "6739937bb274ddb70bbe6e2e8c5ede171957d1d3",
+    "tree_entries": 2971,
+    "ahead_by": 8,
+    "behind_by": 0,
+    "changed_paths": [
+      "research/critical-3d-ising-conformal-limit-defect/msg/admissible-slab-path-review.md",
+      "research/critical-3d-ising-conformal-limit-defect/msg/cjn-source-qualification.md",
+      "research/critical-3d-ising-conformal-limit-defect/msg/clock-comparison-review.md",
+      "research/critical-3d-ising-conformal-limit-defect/msg/collision-clearing-review.md",
+      "research/critical-3d-ising-conformal-limit-defect/msg/collision-component-escape-review.md",
+      "research/critical-3d-ising-conformal-limit-defect/msg/collision-component-escape.md",
+      "research/critical-3d-ising-conformal-limit-defect/msg/current-phase-conditioning.md",
+      "research/critical-3d-ising-conformal-limit-defect/msg/energy-four-replica-interface-review.md",
+      "research/critical-3d-ising-conformal-limit-defect/msg/energy-four-replica-interface.md",
+      "research/critical-3d-ising-conformal-limit-defect/msg/energy-positive-class-review.md",
+      "research/critical-3d-ising-conformal-limit-defect/msg/finite-strength-entropy-review.md",
+      "research/critical-3d-ising-conformal-limit-defect/msg/generic-oblique-obstruction.md",
+      "research/critical-3d-ising-conformal-limit-defect/msg/hadamard-four-spin-screening.md",
+      "research/critical-3d-ising-conformal-limit-defect/msg/hidden-terminal-interface-review.md",
+      "research/critical-3d-ising-conformal-limit-defect/msg/hidden-terminal-interface.md",
+      "research/critical-3d-ising-conformal-limit-defect/msg/joint-source-geometry-review.md",
+      "research/critical-3d-ising-conformal-limit-defect/msg/joint-source-geometry.md",
+      "research/critical-3d-ising-conformal-limit-defect/msg/planar-patch-obstruction.md",
+      "research/critical-3d-ising-conformal-limit-defect/msg/separated-profile-response.md",
+      "research/critical-3d-ising-conformal-limit-defect/msg/signed-energy-product-review.md",
+      "research/critical-3d-ising-conformal-limit-defect/msg/signed-ursell-literature-scope.md",
+      "research/critical-3d-ising-conformal-limit-defect/msg/sparse-shape-localization-review.md",
+      "research/critical-3d-ising-conformal-limit-defect/msg/thermal-response-budget.md",
+      "research/critical-3d-ising-conformal-limit-defect/msg/unit-normalized-covariance-review.md",
+      "research/critical-3d-ising-conformal-limit-defect/msg/unit-normalized-covariance.md",
+      "research/critical-3d-ising-conformal-limit-defect/msg/unit-transfer-localization.md",
+      "research/critical-3d-ising-conformal-limit-defect/work/collision-component-escape.md",
+      "research/critical-3d-ising-conformal-limit-defect/work/critical-modulus.md",
+      "research/critical-3d-ising-conformal-limit-defect/work/current-separator-clearing.md",
+      "research/critical-3d-ising-conformal-limit-defect/work/diagonal-loop-bound.md",
+      "research/critical-3d-ising-conformal-limit-defect/work/endpoint-diffusion.md",
+      "research/critical-3d-ising-conformal-limit-defect/work/finite-amplitude-slab-response.md",
+      "research/critical-3d-ising-conformal-limit-defect/work/joint-endpoint-geometry.md",
+      "research/critical-3d-ising-conformal-limit-defect/work/patch-composition-obstruction.md",
+      "research/critical-3d-ising-conformal-limit-defect/work/replica-localization.md",
+      "research/critical-3d-ising-conformal-limit-defect/work/segment-moderate-amplitude.md",
+      "research/critical-3d-ising-conformal-limit-defect/work/shifted-current-seed.md",
+      "research/critical-3d-ising-conformal-limit-defect/work/signed-energy-product.md",
+      "research/critical-3d-ising-conformal-limit-defect/work/signed-replica-response.md",
+      "research/critical-3d-ising-conformal-limit-defect/work/slab-shape-response.md",
+      "research/critical-3d-ising-conformal-limit-defect/work/sparse-shape-localization.md",
+      "research/critical-3d-ising-conformal-limit-defect/work/unit-shift-localization.md",
+      "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/ENTRY.md",
+      "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/README.md",
+      "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/publication-batch38.json",
+      "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/raw-degree-operator-source-audit.md",
+      "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/raw-degree-operator-source-manifest.json",
+      "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/raw-degree/README.md",
+      "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/raw-degree/check_drop_frame.py",
+      "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/raw-degree/check_mixed_commutator.py",
+      "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/raw-degree/check_mixed_commutator_pins.py",
+      "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/raw-degree/check_reordering_reciprocal.py",
+      "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/raw-degree/down-up-source-and-drop-frame.md",
+      "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/raw-degree/drop-frame-calibration.json",
+      "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/raw-degree/mixed-commutator-calibration.json",
+      "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/raw-degree/mixed-commutator-pins-calibration.json",
+      "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/raw-degree/reordering-reciprocal-calibration.json",
+      "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/output/status.md",
+      "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/down-up-flag-reduction.md",
+      "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/raising-reordering-reduction.md",
+      "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-down-up-flag-reduction.md",
+      "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-raising-reordering-reduction.md",
+      "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-raw-degree-operator-chain.md",
+      "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-schur-field-hessian.md",
+      "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-single-coordinate-raising-certificate.md",
+      "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/schur-field-hessian.md",
+      "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/single-coordinate-raising-certificate.md",
+      "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/CATALOG.md",
+      "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/ENTRY.md",
+      "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/input/peer-audits/73ca709-strength-uniform-cubic-intake.json",
+      "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/input/peer-audits/73ca709-strength-uniform-cubic-intake.md",
+      "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/input/peer-audits/all-strength-original-target-cubic-review-bindings.json",
+      "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/input/peer-audits/binder-cubic-995-source.txt",
+      "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/input/peer-audits/review-ninth-degree-publication.json",
+      "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/input/peer-audits/review-ninth-degree-publication.md",
+      "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/input/research-plan.json",
+      "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/input/sources/all-strength-original-target-cubic-budget.json",
+      "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/output/status.md",
+      "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/output/uniform-original-target-cubic-2026-10-08.json",
+      "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/output/uniform-original-target-cubic-2026-10-08.md",
+      "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/all-strength-original-target-cubic-budget.md",
+      "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/review-all-strength-original-target-cubic-budget.md"
+    ],
+    "all_573_own_files_match": true,
+    "scope": "Path/identity comparison, not blanket mathematical adoption; publication uses a new fresh parent."
+  },
+  "source_identity_check": {
+    "checked_at": "2026-10-07 23:43:50 UTC",
+    "count": 12,
+    "method": "Every complete local source content and Git blob compared to its immutable-pinned GitHub connector fetch. Hashing does not imply full reading."
+  },
+  "sources": [
+    {
+      "id": "OC",
+      "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/critical-collision-occupation-budget.md",
+      "commit": "995e3259167d8cbda3e8b6b28ae0d73178d0737a",
+      "bytes": 12855,
+      "lines": 382,
+      "sha256": "7c41d07541d86e864e59c92872ba75f2538e3f90132b910a8f10ebecf20f87d9",
+      "git_blob_sha": "c63824888ac55f4063728e43da1e10a592d3295f",
+      "local_file": "/workspace/scratch/5f8c6965435a/batch29-collision-branch-inputs/oc.md",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/995e3259167d8cbda3e8b6b28ae0d73178d0737a/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/critical-collision-occupation-budget.md",
+      "fresh_remote_complete_content_match": true,
+      "fresh_remote_blob_match": true,
+      "reader_specific_scope": {
+        "CPB_contributor": "Complete fresh read and reconstruction; OC1–OC15, actual law, sharper seed and fixed-R passage.",
+        "CPB_reviewer": "Complete fresh read and reconstruction.",
+        "root": "Complete main read and reconstruction in batch28; retained here, with complete CPB reconstruction."
+      }
+    },
+    {
+      "id": "PC",
+      "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/positive-source-clock-and-defect-adoption.md",
+      "commit": "2031bf161d8620f4025ae10eba535b5b85d5a195",
+      "bytes": 12381,
+      "lines": 293,
+      "sha256": "f7c44e4cdaa8b8fe6e3a6ad11da616aa42fbce76fe639607e67eda2a3e3dc0aa",
+      "git_blob_sha": "3571a9631fc76917a80bf74ad92fb48e89237c91",
+      "local_file": "/workspace/scratch/5f8c6965435a/batch29-collision-branch-inputs/pc.md",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/2031bf161d8620f4025ae10eba535b5b85d5a195/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/positive-source-clock-and-defect-adoption.md",
+      "fresh_remote_complete_content_match": true,
+      "fresh_remote_blob_match": true,
+      "reader_specific_scope": {
+        "CPB_contributor": "Complete fresh read; PC1–PC2 and positive-source comparison used; other results not adopted as premises.",
+        "CPB_reviewer": "Complete fresh read; positive-cone fourth-root argument reconstructed.",
+        "root": "Complete fresh read; PC1–PC2 reconstructed; DSS input retains its credited prior scope."
+      }
+    },
+    {
+      "id": "MS",
+      "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ordinary-fold-mesoscopic-source-separation.md",
+      "commit": "2031bf161d8620f4025ae10eba535b5b85d5a195",
+      "bytes": 13754,
+      "lines": 314,
+      "sha256": "8dfb8091e30cbc05bdde1a392386517c14d1dee7418305b2feeb40c2d5ba1414",
+      "git_blob_sha": "7561d5417e1bf8fe1140139ada40ab6290694c3d",
+      "local_file": "/workspace/scratch/5f8c6965435a/batch29-collision-branch-inputs/ms.md",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/2031bf161d8620f4025ae10eba535b5b85d5a195/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ordinary-fold-mesoscopic-source-separation.md",
+      "fresh_remote_complete_content_match": true,
+      "fresh_remote_blob_match": true,
+      "reader_specific_scope": {
+        "CPB_contributor": "Complete fresh read; MS6–MS8 and scalar bounds used.",
+        "CPB_reviewer": "Complete fresh read; MS6–MS8 reconstructed.",
+        "root": "Complete fresh read; fixed-dilation, compact variance and source-scale comparisons reconstructed."
+      }
+    },
+    {
+      "id": "CL",
+      "repository_path": "research/critical-3d-ising-conformal-limit-defect/work/current-localization.md",
+      "commit": "124453281b0ab0f722675717893e5a2ae3d5ed6f",
+      "bytes": 12496,
+      "lines": 311,
+      "sha256": "1be17bb95e4c65308afcbf2a59c63c1dbc598c7de6693fc2405253719c7bb243",
+      "git_blob_sha": "6474e76899df1989d1ba200a30d3453a69f452e6",
+      "local_file": "/workspace/scratch/5f8c6965435a/batch29-collision-branch-inputs/cl.md",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/124453281b0ab0f722675717893e5a2ae3d5ed6f/research/critical-3d-ising-conformal-limit-defect/work/current-localization.md",
+      "fresh_remote_complete_content_match": true,
+      "fresh_remote_blob_match": true,
+      "reader_specific_scope": {
+        "CPB_contributor": "Complete fresh read; repeated-label source monotonicity and sharper seed reconstructed.",
+        "CPB_reviewer": "Complete fresh read; required first-source inclusion checked.",
+        "root": "Prior complete pinned reading and reconstruction retained; no new primary DLQ/GHS reopening."
+      }
+    },
+    {
+      "id": "WB",
+      "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/weighted-occupied-branch-domination.md",
+      "commit": "7a89aed09edef496e26dbd331c6c40e4c0036704",
+      "bytes": 28495,
+      "lines": 546,
+      "sha256": "3a4e2fd22d41f6480f75c1de4f8a6fb31b9d67b296f2cb888ec1a3cbf63af455",
+      "git_blob_sha": "eceef2ccac6342183095c8312586b92c7fc0f007",
+      "local_file": "/workspace/scratch/5f8c6965435a/batch29-collision-branch-inputs/wb.md",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/7a89aed09edef496e26dbd331c6c40e4c0036704/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/weighted-occupied-branch-domination.md",
+      "fresh_remote_complete_content_match": true,
+      "fresh_remote_blob_match": true,
+      "reader_specific_scope": {
+        "CPB_contributor": "Prior complete batch28 non-author review and present finite theorem reconstruction; now a CPB author.",
+        "CPB_reviewer": "Complete fresh reading and finite exploration reconstruction.",
+        "root": "Prior complete authored/integrated proof retained; original-two-source product law and conditional exponential use reconstructed."
+      }
+    },
+    {
+      "id": "NP",
+      "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/native-prediction-hit-kernel.md",
+      "commit": "7a89aed09edef496e26dbd331c6c40e4c0036704",
+      "bytes": 33729,
+      "lines": 532,
+      "sha256": "3992a70e7c5bd9f0bd165ef1d6d81c19a0b47c735bf3fab46c5000f36b77ca70",
+      "git_blob_sha": "fe778f350455c9d04d3357d7e81571d00ab7e121",
+      "local_file": "/workspace/scratch/5f8c6965435a/batch29-collision-branch-inputs/np.md",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/7a89aed09edef496e26dbd331c6c40e4c0036704/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/native-prediction-hit-kernel.md",
+      "fresh_remote_complete_content_match": true,
+      "fresh_remote_blob_match": true,
+      "reader_specific_scope": {
+        "CPB_contributor": "Section 1 and complete Section 7; needed twofold SV argument reconstructed; no complete new projection/gluing review.",
+        "CPB_reviewer": "Complete Section 7 fresh; reviewer authored NP previously, so not a new independent review of own NP.",
+        "SE_author": "Prior complete NP author contribution retained.",
+        "SE_reviewer": "Prior complete non-author NP review retained; exact bytes and published pin rechecked.",
+        "root": "Prior full reading/reconstruction and fixed-source Section 7 retained; complete actual published content rechecked."
+      }
+    },
+    {
+      "id": "SV",
+      "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/selected-vacuum-swap.md",
+      "commit": "7a89aed09edef496e26dbd331c6c40e4c0036704",
+      "bytes": 32563,
+      "lines": 448,
+      "sha256": "32b88d1278491b3bca71e5caa3dabf37a60319b0994402c2217bad69cafda83f",
+      "git_blob_sha": "a7b873611d51d627c1dc21c48bd053c1ac6be80e",
+      "local_file": "/workspace/scratch/5f8c6965435a/batch29-collision-branch-inputs/sv.md",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/7a89aed09edef496e26dbd331c6c40e4c0036704/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/selected-vacuum-swap.md",
+      "fresh_remote_complete_content_match": true,
+      "fresh_remote_blob_match": true,
+      "reader_specific_scope": {
+        "CPB_contributor": "Current definitions, screen and complete Section 9/SV34; unused surplus estimates not freshly audited.",
+        "CPB_reviewer": "Current definitions, complete screen statement and complete Section 9; finite transformation reconstructed.",
+        "root": "Previously complete proof and later Section 9 reconstruction retained; fixed-source input is not presented as new."
+      }
+    },
+    {
+      "id": "SG",
+      "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-susceptibility-growth-adoption.md",
+      "commit": "7a89aed09edef496e26dbd331c6c40e4c0036704",
+      "bytes": 8468,
+      "lines": 164,
+      "sha256": "1bbadb9814e272441096295fc158815b0e71328d513f84c28a67d9243356c67a",
+      "git_blob_sha": "22771a99697143861cf82558d14db4f56ecc305f",
+      "local_file": "/workspace/scratch/5f8c6965435a/batch29-collision-branch-inputs/sg.md",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/7a89aed09edef496e26dbd331c6c40e4c0036704/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-susceptibility-growth-adoption.md",
+      "fresh_remote_complete_content_match": true,
+      "fresh_remote_blob_match": true,
+      "reader_specific_scope": {
+        "CPB_contributor": "Complete fresh read; only non-strict all-real-scale susceptibility lower bound used.",
+        "CPB_reviewer": "Complete fresh read; non-strict retained derivation checked.",
+        "root": "Prior complete susceptibility adoption retained; no new primary proof audit."
+      }
+    },
+    {
+      "id": "NC",
+      "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/native-path-capacity-anchor.md",
+      "commit": "140d7bffe8643d9d196b846f1ed2aa037e2b5c74",
+      "bytes": 27929,
+      "lines": 477,
+      "sha256": "98bc30e068c2dd2ea0a84f1e748df07b7adebf1a7d8360ee392cdc0278b9a6a3",
+      "git_blob_sha": "8dc8f628fd6fa2c43707e0d29645d638d53ac6fd",
+      "local_file": "/workspace/scratch/5f8c6965435a/ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/native-path-capacity-anchor.md",
+      "author_read_scope": "Complete 477-line read; original nonnegative capacity and Section 7 geometry credited.",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/140d7bffe8643d9d196b846f1ed2aa037e2b5c74/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/native-path-capacity-anchor.md",
+      "fresh_remote_complete_content_match": true,
+      "fresh_remote_blob_match": true,
+      "reader_specific_scope": {
+        "SE_author": "Complete 477-line source read; nonnegative capacity and old Section 7 construction credited.",
+        "SE_reviewer": "Complete fresh 477-line read; MMS/sliding displayed inputs and old geometry reconstructed.",
+        "root": "Prior own source retained; complete new SE derivation reconstructed."
+      }
+    },
+    {
+      "id": "HP",
+      "repository_path": "research/critical-3d-ising-conformal-limit/work/current-hit-prediction.md",
+      "commit": "140d7bffe8643d9d196b846f1ed2aa037e2b5c74",
+      "bytes": 23256,
+      "lines": 474,
+      "sha256": "d75ee9d401c23bdbf7189a3642e9bbc9fa2bf7f4db8860dbfbf0a10be8ab94cc",
+      "git_blob_sha": "3c3876178ed92e47961d7ee0aaa6c2ab057ca9da",
+      "local_file": "/workspace/scratch/5f8c6965435a/batch28-frontier/current-hit-prediction.md",
+      "author_read_scope": "Complete 474-line read retained from batch28; only finite matrices and projection interpretation used.",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/140d7bffe8643d9d196b846f1ed2aa037e2b5c74/research/critical-3d-ising-conformal-limit/work/current-hit-prediction.md",
+      "fresh_remote_complete_content_match": true,
+      "fresh_remote_blob_match": true,
+      "reader_specific_scope": {
+        "SE_author": "Complete prior batch28 reading retained; finite interpretation only needed by SE.",
+        "SE_reviewer": "Complete prior batch28 non-author reconstruction retained, not a new full reread.",
+        "root": "Prior complete main reading/reconstruction retained; SE projection proof independently reconstructed."
+      }
+    },
+    {
+      "id": "NDC",
+      "repository_path": "research/critical-3d-ising-conformal-limit-2/msg/native-decoration-capacity.md",
+      "commit": "140d7bffe8643d9d196b846f1ed2aa037e2b5c74",
+      "bytes": 17333,
+      "lines": 327,
+      "sha256": "a043541a1d8bd60eb89c6bdedf16379297824788a29531fc8d445ed0dcadda8a",
+      "git_blob_sha": "2186d695c361b01366f7b1431bf7e6ab36b7c829",
+      "local_file": "/workspace/scratch/5f8c6965435a/batch29-native-energy/native-decoration-capacity.md",
+      "author_read_scope": "Complete 327-line read for duplication and law scope; no new adoption of its global localization proof.",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/140d7bffe8643d9d196b846f1ed2aa037e2b5c74/research/critical-3d-ising-conformal-limit-2/msg/native-decoration-capacity.md",
+      "fresh_remote_complete_content_match": true,
+      "fresh_remote_blob_match": true,
+      "reader_specific_scope": {
+        "SE_author": "Complete fresh 327-line read for duplication and native/decorated law scope; global localization chain not newly adopted.",
+        "SE_reviewer": "Complete fresh 327-line read for stated law/decoration scope; no new full localization audit.",
+        "root": "No fresh complete main read claimed; complete SE author/review text read; remote full content identity checked."
+      }
+    },
+    {
+      "id": "N2C",
+      "repository_path": "research/critical-3d-ising-conformal-limit-2/msg/native-capacity.md",
+      "commit": "140d7bffe8643d9d196b846f1ed2aa037e2b5c74",
+      "bytes": 19889,
+      "lines": 325,
+      "sha256": "85b57b14a51564b253b1217eab85bc5d6cecf014f7450f01299d13c7d9e4d15b",
+      "git_blob_sha": "32998b974c7a06e130d0c59549b2e682b873f3c8",
+      "local_file": "/workspace/scratch/5f8c6965435a/batch29-native-energy/native-capacity.md",
+      "author_read_scope": "Complete 325-line read for vacancy, native second moment, nonnegative sparse G^2-capacity and duplication scope.",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/140d7bffe8643d9d196b846f1ed2aa037e2b5c74/research/critical-3d-ising-conformal-limit-2/msg/native-capacity.md",
+      "fresh_remote_complete_content_match": true,
+      "fresh_remote_blob_match": true,
+      "reader_specific_scope": {
+        "SE_author": "Complete fresh 325-line read for vacancy, native second moments, nonnegative capacity and bounded comparison.",
+        "SE_reviewer": "Complete fresh 325-line read; no full new primary/dependency audit.",
+        "root": "No fresh complete main read claimed; complete SE author/review text read; remote full content identity checked."
+      }
+    }
+  ],
+  "proof_bindings": [
+    {
+      "kind": "CPB",
+      "raw_path": "/workspace/scratch/5f8c6965435a/batch29-collision-conditional-branch-research.md",
+      "raw": {
+        "bytes": 28815,
+        "lines": 450,
+        "sha256": "e529c0a974e64f15c779c6f36d2cb07f7cbc41055ce059cd6e7639bb90774658",
+        "git_blob_sha": "8bf5f0cf915912748f7c65153bd331e7cefe19ed"
+      },
+      "canonical_path": "work/collision-conditioned-branch-mass.md",
+      "canonical": {
+        "bytes": 29371,
+        "lines": 450,
+        "sha256": "5ea80c239911b3dc499b6a05f27de7f877c09ab4668341d08dd0e93035c50de1",
+        "git_blob_sha": "103f4784270a30ebbe45a6638dee668dc3a416f9"
+      },
+      "replacements": [
+        {
+          "label": "CPB author roles and review/source links",
+          "old": "Research candidate following batch 28, **Ising 3.3.2**, 2026-10-07 UTC. This is a new contribution, not a non-author review. The owner proposed the conditional-exponential route combining WB with the new OC occupation theorem; the present investigator reconstructed the chain and supplied this complete statement, its finite bounds and its fixed-source limiting formulation. No repository unit, remote ref or Forum content was changed. This scratch manuscript requires separate non-author review before adoption.",
+          "new": "Batch 29 research contribution, **Ising 3.3.2**, 2026-10-07 UTC. The coordinating investigator proposed the conditional-exponential route combining WB with the new OC occupation theorem; occupied_proof_review reconstructed the chain and supplied the complete statement, finite bounds and fixed-source limiting formulation. These are author contributions. The separate [complete non-author review](review-collision-conditioned-branch-mass.md) is by frontier_intake. The frozen author manuscript and the editorial canonicalization are bound in the [batch source index](../input/batch29-source-index.json); no human-authored mathematical contribution is implied by the scratch manuscript's word “owner”."
+        },
+        {
+          "label": "CPB actual upstream publication pin",
+          "old": "WB was previously read completely and independently reconstructed by this investigator in the separate batch-28 non-author review.",
+          "new": "WB and NP are the actual published canonical files at **7a89aed09edef496e26dbd331c6c40e4c0036704**, with complete changed-content readback recorded in the [batch-28 publication receipt](../output/batch28-publication.json). WB was previously read completely and independently reconstructed by this investigator in the separate batch-28 non-author review."
+        },
+        {
+          "label": "CPB canonical source ledger and assessment status",
+          "old": "Exact scratch copies and full-byte bindings are recorded in batch29-collision-branch-input-bindings.json. The new contribution is the conditional exponential budget, its self-absorbing positive observer and its combination with the actual OC occupation theorem; the fixed-source record identification supplies the explicit law needed for the Palm wording. No code experiment or numerical test is used as proof. This manuscript has not reviewed itself and is to be frozen for a separate complete non-author assessment.",
+          "new": "The [batch source index](../input/batch29-source-index.json) records the exact source pins, full-byte bindings, original scratch ledger and actual reading scopes. The new contribution is the conditional exponential budget, its self-absorbing positive observer and its combination with the actual OC occupation theorem; the fixed-source record identification supplies the explicit law needed for the Palm wording. No code experiment or numerical test is used as proof. The separate [non-author assessment](review-collision-conditioned-branch-mass.md) states its decision and exact final manuscript binding; author reconstruction is not counted as that review."
+        }
+      ],
+      "all_numbered_displayed_blocks_unchanged": true,
+      "numbered_displayed_blocks_checked": 26,
+      "reverse_recovery_exact": true,
+      "independent_review": {
+        "path": "work/review-collision-conditioned-branch-mass.md",
+        "bytes": 33311,
+        "lines": 301,
+        "sha256": "e755b6787a5449dcf2caddcd00dfe78d7a3163ef6d30595be071e82c4928df20",
+        "git_blob_sha": "1e97d83fd34dc0e193576ed41214d02aa00edcd5"
+      },
+      "author_roles": [
+        "root: proposed conditional-exponential combination",
+        "occupied_proof_review: complete CPB contribution"
+      ],
+      "non_author_reviewer": "frontier_intake",
+      "root_read_scope": "Complete author manuscript, full canonical mathematical reconstruction and complete final non-author review."
+    },
+    {
+      "kind": "SE",
+      "raw_path": "/workspace/scratch/5f8c6965435a/batch29-native-energy/signed-native-energy-clump-obstruction.md",
+      "raw": {
+        "bytes": 21652,
+        "lines": 307,
+        "sha256": "68f4910c40511e2b5601e56bae62a1856b6e0b3b3e9846c21d45259ea92c0d00",
+        "git_blob_sha": "b0150439f67fbaebdc87d79e7ee921ee56eb93a7"
+      },
+      "canonical_path": "work/signed-native-energy-geometric-obstruction.md",
+      "canonical": {
+        "bytes": 22229,
+        "lines": 307,
+        "sha256": "698d7c7fc0e6d2c107d1fcdd844c3e1fd699bfd234a4e29d148c296fbc295368",
+        "git_blob_sha": "14084a4d111471ea6214b54fd8a2af88fd424c72"
+      },
+      "replacements": [
+        {
+          "label": "SE author and review roles",
+          "old": "Unit: Ising 3.3.2. Batch 29 author contribution, scratch only, prepared separately from the frozen batch-28 publication. Independent review is pending.",
+          "new": "Unit: **Ising 3.3.2**. Batch 29 research contribution by frontier_intake, prepared separately from the frozen batch-28 publication. The separate [complete non-author review](review-signed-native-energy-geometric-obstruction.md) is by branch_energy_audit. The [batch source index](../input/batch29-source-index.json) binds the frozen author text, the canonical correction to the bounded-coupling conditional mean, and the final manuscript."
+        },
+        {
+          "label": "SE actual upstream publication pin",
+          "old": "It is distinct from the 140d source checkpoint; its eventual publication pin is to be supplied by the coordinator. The present upper bound itself is self-contained after defining (SE1), so it does not rely on an unverified publication status.",
+          "new": "It is distinct from the 140d source checkpoint and was published at **7a89aed09edef496e26dbd331c6c40e4c0036704**; the [batch-28 publication receipt](../output/batch28-publication.json) records its complete changed-content readback. The present upper bound itself is self-contained after defining (SE1), subject to the explicit correlation inputs below."
+        },
+        {
+          "label": "SE bounded nonnegative coupling scope",
+          "old": "Let \\(\\mu\\) first be a finite free cubic-lattice Ising measure with nearest-neighbor couplings at most the fixed \\(\\beta_c\\), or the prescribed infinite Gibbs state at that coupling.",
+          "new": "Let \\(\\mu\\) first be a finite free cubic-lattice Ising measure with nonnegative nearest-neighbor couplings \\(0\\le J_{xy}\\le\\beta_c\\), or the prescribed infinite Gibbs state at the common coupling \\(\\beta_c\\)."
+        },
+        {
+          "label": "SE correct conditional mean at bounded couplings",
+          "old": "\\(\\tanh(\\beta_c\\sum_{y\\sim x}\\sigma_y)\\), with any missing finite-boundary couplings omitted, so each conditional variance is at least \\(\\operatorname{sech}^2(6\\beta_c)\\).",
+          "new": "\\(\\tanh(\\sum_{y\\sim x}J_{xy}\\sigma_y)\\), where \\(0\\le J_{xy}\\le\\beta_c\\) and missing finite-boundary couplings are omitted, so each conditional variance is at least \\(\\operatorname{sech}^2(6\\beta_c)\\)."
+        },
+        {
+          "label": "SE canonical assessment status",
+          "old": "This draft awaits its designated non-author review; it must not be merged into the already frozen batch-28 work.",
+          "new": "The separate [non-author review](review-signed-native-energy-geometric-obstruction.md) records the bounded-coupling correction and the final full-text decision. The contribution belongs to batch 29; no frozen batch-28 proof is modified."
+        }
+      ],
+      "all_numbered_displayed_blocks_unchanged": true,
+      "numbered_displayed_blocks_checked": 23,
+      "reverse_recovery_exact": true,
+      "independent_review": {
+        "path": "work/review-signed-native-energy-geometric-obstruction.md",
+        "bytes": 25334,
+        "lines": 301,
+        "sha256": "547774f6696ec887858ec0bf31533c819c57dbb7384ed2895a402877376bf707",
+        "git_blob_sha": "bda69edd9bfc31b2974e3414b81d80f4fbe0463e"
+      },
+      "author_roles": [
+        "frontier_intake: complete SE contribution",
+        "root: canonical DLR wording correction"
+      ],
+      "non_author_reviewer": "branch_energy_audit",
+      "root_read_scope": "Complete author manuscript, full canonical mathematical reconstruction and complete final non-author review."
+    }
+  ],
+  "raw_CPB_review": {
+    "path": "/workspace/scratch/5f8c6965435a/batch29-collision-conditional-branch-review.md",
+    "bytes": 28950,
+    "lines": 274,
+    "sha256": "d7570f27cd29fe758260c5e146e857289dea0d0f877b52275fa646fc43c765f2",
+    "git_blob_sha": "4b6c7f475b667a187c906da31ed34e85f5f4f653",
+    "preserved_exactly_as_prefix_of": "work/review-collision-conditioned-branch-mass.md",
+    "final_binding_section": 12
+  },
+  "report_scope_review": {
+    "reviewer": "branch_energy_audit",
+    "role": "Report consistency check only; not another CPB proof review or a prior metadata certification.",
+    "path": "/workspace/scratch/5f8c6965435a/batch29-report-scope-review.md",
+    "bytes": 6945,
+    "lines": 56,
+    "sha256": "fe1256240ae48c735f4366d64e162a596db71b56422e2eece7f35bff3a618154",
+    "git_blob_sha": "baec6ab013337c93e99735d8492aadd1087e0f18",
+    "complete_text": "# Batch 29 report scope and consistency check\n\nChecker: **branch_energy_audit**, Ising **3.3.2**. This is a report-consistency check, not an additional independent mathematical review of CPB, SE or WB. No repository or frozen proof/review file was edited by this checker.\n\n## 1. Objects read and final decision\n\n**Scope decision: pass after the report-only presentation corrections described below.** The checker read all five new overview sections specified in batch29-overview-sections.json and the complete input/batch29-resumption.md, then reread the revised README section and complete revised resumption. The final section strings each occur exactly once in their corresponding canonical overview.\n\n| Final checked object | Bytes / lines | SHA-256 |\n|---|---:|---|\n| batch29-overview-sections.json, containing the exact five new sections | 20655 / 38 | 86a513113876aba8e9c4136d21ac189fc4c5e8d3da0fd6343ca0bc1831f38422 |\n| input/batch29-resumption.md | 13744 / 88 | d38bb74cbe1c9808ae4ac27e02992f4f540202a55d772aaa80eecbffdc73756b |\n\nFor comparison, the checker read the complete 301-line canonical CPB review, its source-reading and final-binding sections, and CPB Section 10. SE is compared with this checker's already completed full mathematical review. This report check does not newly audit CPB's source proofs or add another mathematical-review identity.\n\nThe coordinating investigator corrected resumption's inline math delimiters, including the unmatched final D_R delimiter; made the finite coupling range explicitly \\(0\\le J_{xy}\\le\\beta_c\\); and changed the ambiguous phrase about odd-degree-four vertices to degree-four vertices in the native odd-edge graph in README and resumption. The revised text was directly reread. These changes preserve every reported theorem and its scope.\n\n## 2. CPB normalization, observable and limit order\n\nThe reports preserve the original experiment: a fixed nonzero nonnegative compact smooth self-source, four independently summed ordered marks with the two-pair correlation density, and two original sourced currents. There is no added vacuum color. Repeated physical marks remain present, and\n\\[\n\\delta_R=Q_R(E_4)=D_R/(2V_R^2)\n\\]\nis the physical collision probability, not the full normalized fourth deficit \\(D_R/V_R^2\\).\n\nThe all-equal-mark contribution is used only to obtain the polynomial bound \\(\\delta_{n,R}\\ge c_fR^{-7}\\), hence a logarithmic conditioning cost. The report does not promote it to a positive limiting Binder amplitude. The WB exponential estimate is averaged before conditioning, followed by Jensen; independent padding under collision conditioning is not asserted.\n\nThe conclusion is the mean of the full positive observer \\(h_R(z)=\\exp(-\\|z-Rz_0\\|_1/R)\\), restricted to vertices of occupied union degree at least three. It is not a hard-window branch theorem, a susceptibility-scale conditional lower tail, a Palm scaling-limit measure theorem, or a native odd-edge statement. The bubble comparison is for this specified statistic and fixed \\(A>0\\), as in CPB. Unconditioning retains \\(\\delta_R\\), and multiplying by \\(2V_R^2\\) retains \\(D_R\\).\n\nThe reports retain the actual fixed-scale conditional law, complete binary occupied-support records, fixed positive conditioning probability and deterministic summability of the observer. The free outer-box limit precedes growth of the real source scale. No uniform source-arm estimate or interchange of those limits is claimed.\n\n## 3. SE conditions and the boundary of the obstruction\n\nThe clustered-set upper bound is stated for the actual critical spin state and does not use a power hypothesis. Its covariance lower bound uses the stated bounded nonnegative coupling range; the auxiliary source is only a comparison vector in the same spin Hilbert space.\n\nThe \\(N^{1-p}\\) construction explicitly assumes the two-sided envelope with fixed \\(1<p\\le3/2\\). Positive finite-record weight, mass and genuine native degree-four abundance are distinguished from a probability quantile or an average under the actual native law. The reports do not infer that the average energy vanishes, reverse the NP lower-bound interface, or claim a full nonlinear posterior upper bound from SE.\n\nReferences to full nonlinear prediction being outside this proof describe the frozen SE theorem's scope. They are not literature-absence claims and do not assess or incorporate the separate next-batch separator candidate.\n\n## 4. Roles and reading depth\n\nThe coordinating investigator and occupied_proof_review have author roles in CPB; frontier_intake supplies its separate non-author review. The historical word owner is expressly resolved as the coordinating research agent, not a human-authored mathematical contribution. Frontier_intake authors SE, while branch_energy_audit supplies its separate non-author review.\n\nThe reports do not count these roles as independent reviews of the investigators' own earlier WB or NP contributions. CPB's relevant NP/SV fact is the credited fixed-source transformation and its two-current application, not NP's projection or two-hub theorem.\n\nThe complete OC/PC/MS/CL/WB/SG readings in the CPB review, the bounded NP/SV fresh readings, and root's separate retained/new-reading scopes agree with the recorded review and contribution source sections. The non-strict susceptibility lower bound suffices. No new primary DSS, DLQ, GHS, MMS, infrared or Duminil-Copin--Panis audit is claimed. SE's full capacity/decoration source readings and retained HP/NP work are accurately separated from unperformed fresh localization and primary audits.\n\n## 5. Counts, preservation check and verification limits\n\nThe declared counts are coherent: **573** baseline files minus **5** edited historical overviews leaves **568** unchanged old files; **7** new research files would yield **580** own files and **12** changed paths. Those seven are two mains, two reviews, the resumption, the source index and the artifact report. This scope note is to be embedded in the source index, not added as an eighth repository file.\n\nFor each of ENTRY, README, checks/README, output/status and work/source-audit, the checker directly removed the exact new section and reversed the declared heading change, if any. All five recovered byte strings exactly equal their supplied baseline-batch29 counterparts. There are precisely two such heading changes.\n\nThe complete remote baseline match, preservation of all other files, new-link checks, publication actions and the final source-index/artifact-report contents remain the responsibility of the corresponding metadata and publication verification. They are not pre-certified by this report check. New peer path metadata does not constitute fresh proof adoption. No new Forum success is asserted.\n\nNo further report-scope correction was found. The original fixed-model non-Gaussian conformal-limit problem remains open, and no next-batch candidate is included in this batch's claims.\n"
+  },
+  "no_fresh_primary_audit": [
+    "DLQ",
+    "GHS",
+    "DSS",
+    "MMS",
+    "infrared",
+    "Duminil-Copin–Panis"
+  ],
+  "verification_limits": [
+    "No mathematical executable or critical simulation run.",
+    "No literature-wide novelty claim.",
+    "No claimed full review of every later peer update.",
+    "Only declared own paths writable.",
+    "No original Binder amplitude or full conformal-limit closure."
+  ],
+  "publication_status": "Prepared research contents; the later publication receipt records actual successful remote actions.",
+  "forum_status": "No new Forum action in this research batch; batch27 verified post retained."
+}

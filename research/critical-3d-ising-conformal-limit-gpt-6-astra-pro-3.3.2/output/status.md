@@ -12,6 +12,82 @@ Updated: 2026-10-07. Initial source snapshot: `f0b3f4bdf6165b10c6b543626709258e0
 | Required OS properties of the final field | Open as a conjunction | The fixed-power final field is not constructed. Several inherited tangent-field packages retain their own hypotheses and review status. |
 | Smooth separated correlations and all allowed Möbius maps | Open | Covariance identification or scale invariance alone does not establish the higher conformal hierarchy. |
 
+## Twenty-ninth batch: actual collision branches and native geometric obstruction
+
+The prior research commit **7a89aed09edef496e26dbd331c6c40e4c0036704** and handoff **b9d27e43ef76af11e94510a562fdfc328906085d** are completely read back. All **573** own files matched that actual starting main before new edits. The [resumption](../input/batch29-resumption.md), [source index](../input/batch29-source-index.json) and two separate complete non-author reviews describe this batch's exact scope.
+
+### 1. Conditional occupied branches under the original four-mark law
+
+The [CPB proof](../work/collision-conditioned-branch-mass.md) fixes a nonzero nonnegative compact smooth profile f. Its ordered mark density is \(f_R(a)f_R(b)f_R(c)f_R(d)G_n(a,b)G_n(c,d)/V_{n,R}^2\), with the two original source boundaries \(a\triangle b\) and \(c\triangle d\). The complete root union component K retains every attached occupied edge and all repeated physical marks. For the actual event \(E_4=\{a,b,c,d\subseteq K\}\),
+\[
+\delta_{n,R}=Q_{n,R}(E_4)=D_{n,R}/(2V_{n,R}^2),\qquad
+\delta_{n,R}\ge\sum_x f_R(x)^4/V_{n,R}^2\ge c_fR^{-7}.
+\tag{B29.1}
+\]
+The latter is only a logarithmic budget, not a scale-uniform Binder bound. Its uniform finite-box upper variance uses the original critical spin state and infrared estimate.
+
+Let \(M_h=\sum_{z\in K}h_z\), and let \(L_h\) restrict the sum to vertices of actual occupied degree at least three. In the finite WB inequality, set \(h_R(z)=\exp(-\|z-Rz_0\|_1/R)\), \(\kappa=(1-e^{-1})\tanh^4\beta_c\), \(\alpha=\kappa/2\). Averaging the unconditioned exponential inequality before conditioning and then applying Jensen gives
+\[
+E[L_h\mid E_4]\ge
+\alpha E[M_h\mid E_4]-\frac\kappa8E[\mathsf D_{H,h}+\mathsf G_{H,h}\mid E_4]
+-\frac{5\kappa}{4}-\log(1/\delta_{n,R}).
+\tag{B29.2}
+\]
+No conditioned padding product law is asserted. Neighboring observer values differ by a relative \(O(R^{-1})\), so \(\mathsf G_{H,h}\le6(e^{1/R}-1)M_h\). The missing-degree term tends to zero deterministically in the outer box at fixed R. The complete positive-core occupation theorem OC gives \(\liminf_n E[|K\cap\Omega_R|\mid E_4]\ge c_f\chi_R\). Its sharper CL seed, PC positive-source fourth-root comparison and MS scalar estimates were checked in the specified source scopes.
+
+Since h is bounded below on \(\Omega_R\), and the retained non-strict bound is \(\chi_R\ge cR^{4/3}\), the logarithmic loss is negligible. Thus
+\[
+E_{\widehat Q_R}L_{h_R}\ge c_f\chi_R,
+\qquad
+\frac{E_{\widehat Q_R}L_{h_R}}{\mathcal B_{AR}}
+\ge c_{f,A}\sqrt{\chi_R}\longrightarrow\infty.
+\tag{B29.3}
+\]
+The bubble bound follows by splitting at a radius M in the infrared estimate: \(\mathcal B_{AR}\le C_A(M+\chi_R/M)\), then \(M\asymp\sqrt{\chi_R}\). This excludes a uniform ordinary-bubble upper bound for the specified conditional, full-weight occupied statistic.
+
+The actual infinite-current law is explicitly identified. The already credited SV34/NP §7.2 construction uses two bounded finite-source parity tilts and finite count changes to transfer the double-vacuum finite-component screen. For each fixed source tuple, complete finite component/support records form a countable space; local cylinder convergence and total limit mass one give total variation. The finite mark mixture at fixed R and conditioning by the positive limiting \(\delta_R\) preserve this convergence. The observer is bounded by the deterministic summable \(\sum_z h_R(z)\). Therefore the conditional means converge to the actual \(\widehat Q_R\) means before R grows.
+
+The [complete non-author review](../work/review-collision-conditioned-branch-mass.md) binds both source and final proof contents. CPB gives a conditional mean, not a hard-window branch lower bound, susceptibility-scale Palm lower tail, native odd-edge capacity, or positive original amplitude. In particular,
+\[
+E_{Q_R}[1_{E_4}L_{h_R}]\ge c_f\delta_R\chi_R,
+\tag{B29.4}
+\]
+and multiplication by \(2V_R^2\) retains \(D_R\). The conditioning normalization never supplies its own missing amplitude.
+
+### 2. Signed native prediction can stay small despite native branches
+
+The [SE proof](../work/signed-native-energy-geometric-obstruction.md) considers the optimal linear energy \(\mathcal L_N(S)=F_{N,S}^{\mathsf T}G_S^{-1}F_{N,S}\) for the original full Gaussian source. Every observed set and inverse are finite; optimization coefficients may be signed. Checkerboard conditioning gives uniformly
+\[
+G_T\succeq\eta I,\qquad \eta=\tfrac12\operatorname{sech}^2(6\beta_c)>0.
+\tag{B29.5}
+\]
+At bounded nonnegative edge couplings the correct conditional mean is \(\tanh(\sum_{y\sim x}J_{xy}\sigma_y)\). This precise canonical correction changes no lower-bound constant. The proof uses no inverse-sign assertion or infinite covariance inverse.
+
+For absolutely summable sources u,v, Hilbert projection and B29.5 imply
+\[
+\mathcal L_v(T)\le2V_u+2\eta^{-1}\sum_{x\in T}|F_v(x)-F_u(x)|^2.
+\tag{B29.6}
+\]
+The retained MMS and sliding estimates give \(F_R(0)\asymp\chi_R\), \(\sup F_R\le C\chi_R\), \(V_R\asymp R^3\chi_R\). Differentiating the smooth Gaussian source, with even G, yields \(|F_R(x)-F_R(0)|\le C\chi_R|x|^2/R^2\) for \(|x|\le R\). Match u to \(F_N(0)\) using a narrower Gaussian at width R. For \(S\subseteq\Lambda_r\cup P\), \(|P|\le m\), \(1\le r\le R/(4\sqrt3)\), \(R\le N\), this gives
+\[
+\frac{\mathcal L_N(S)}{V_N}\le
+C\frac{\chi_N}{N^3}\left(m+\frac{R^3}{\chi_R}+\frac{r^7}{R^4}\right).
+\tag{B29.7}
+\]
+This is an actual-state deterministic-set bound with no power premise. The auxiliary source is a comparison vector; it never changes the original native current law or endpoint source.
+
+Only the next consequence assumes a two-sided envelope \(G(x)\asymp(1+\|x\|_\infty)^{-p}\), \(1<p\le3/2\). Choose \(r\asymp N^{p/3}\), \(R=N^{1/p}\), and a straight attached path of order N vertices. A connected Eulerian clump can be formed from checkerboard plaquette cycles in successive layers, joining layers by degree-preserving cycle splices. It has order \(r^3\) vertices of degree four; adding the path leaves precisely its two endpoints odd. This is a legal native odd graph of positive weight in each containing finite box, not a typical-record claim. The construction satisfies
+\[
+|S_N|\asymp N^p,\quad |a_N-b_N|_\infty\asymp N,\quad
+\#\{z:\deg_{\rm odd}(z)=4\}\ge cN^p,
+\quad
+\frac{\mathcal L_N(S_N)}{V_N}\asymp N^{1-p}\to0.
+\tag{B29.8}
+\]
+The upper bound uses \(r^7/R^4\le CN\); the matching lower bound is the nonnegative straight-path trial and the summability of \(\sum_{j\ge1}j^{-p}\). The [independent review](../work/review-signed-native-energy-geometric-obstruction.md) checks all scale inequalities and the graph construction. Any linear predictor based on subsets of this set has no more energy than the complete linear span.
+
+This does not upper-bound full nonlinear posterior prediction or the energy averaged over the actual native sampling law. It refutes only the proposed inference from those deterministic native counts and diameter, under the stated power assumption. A successful energy route needs additional spatial or probabilistic information. Original non-Gaussian amplitude, fixed-power normalization, full-field uniqueness and the specified conformal/OS conjunction remain open.
+
 ## Twenty-eighth batch: weighted measure domination and native prediction
 
 The complete batch27 research publication and its action handoff are recorded in the existing receipts. This batch's verified baseline is **561** own files at main **995e3259167d8cbda3e8b6b28ae0d73178d0737a**. See the [resumption record](../input/batch28-resumption.md), [source index](../input/batch28-source-index.json), two complete new proofs and their separate non-author reviews.
