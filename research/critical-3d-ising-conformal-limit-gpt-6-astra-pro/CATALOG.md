@@ -1,15 +1,16 @@
 # Artifact catalogue
 
-Generated from the actual unit tree: 827 files. Inclusion indicates availability, not proof certification.
+Generated from the actual unit tree: 838 files. Inclusion indicates availability, not proof certification.
 
 [Research entry](ENTRY.md) | [Current status](output/status.md) | [Research registry](input/research-plan.json)
 
 Pending bundle members are described in the [recovery guide](input/recovery/README.md); they are not installed proof bodies.
 
-## Derivation and working note (191)
+## Derivation and working note (192)
 
 * [work/adaptive-overlap-defect-certificates.md](work/adaptive-overlap-defect-certificates.md)
 * [work/all-strength-gaussian-posterior.md](work/all-strength-gaussian-posterior.md)
+* [work/all-strength-original-target-cubic-budget.md](work/all-strength-original-target-cubic-budget.md)
 * [work/annealed-current-charge-trace.md](work/annealed-current-charge-trace.md)
 * [work/annealed-deletion-response-operator.md](work/annealed-deletion-response-operator.md)
 * [work/articulation-current-transfer.md](work/articulation-current-transfer.md)
@@ -342,7 +343,7 @@ Pending bundle members are described in the [recovery guide](input/recovery/READ
 * [checks/check_wired_source_brackets.py](checks/check_wired_source_brackets.py)
 * [checks/restore_handoff_sources.py](checks/restore_handoff_sources.py)
 
-## Input and decision registry (39)
+## Input and decision registry (45)
 
 * [input/certificate/cube-star-margin-recipe.json](input/certificate/cube-star-margin-recipe.json)
 * [input/certificates/overlapping-square-separator.json](input/certificates/overlapping-square-separator.json)
@@ -350,9 +351,13 @@ Pending bundle members are described in the [recovery guide](input/recovery/READ
 * [input/forum-ising-3-3-1-2026-10-07.md](input/forum-ising-3-3-1-2026-10-07.md)
 * [input/peer-audits/13d0-posterior-scope-audit.md](input/peer-audits/13d0-posterior-scope-audit.md)
 * [input/peer-audits/13d0-posterior-source/manifest.json](input/peer-audits/13d0-posterior-source/manifest.json)
+* [input/peer-audits/73ca709-strength-uniform-cubic-intake.json](input/peer-audits/73ca709-strength-uniform-cubic-intake.json)
+* [input/peer-audits/73ca709-strength-uniform-cubic-intake.md](input/peer-audits/73ca709-strength-uniform-cubic-intake.md)
 * [input/peer-audits/a351-defect-and-conditioned-prediction-audit.md](input/peer-audits/a351-defect-and-conditioned-prediction-audit.md)
 * [input/peer-audits/a351-source-survey-pins.json](input/peer-audits/a351-source-survey-pins.json)
 * [input/peer-audits/all-degree-schur-review-bindings.json](input/peer-audits/all-degree-schur-review-bindings.json)
+* [input/peer-audits/all-strength-original-target-cubic-review-bindings.json](input/peer-audits/all-strength-original-target-cubic-review-bindings.json)
+* [input/peer-audits/binder-cubic-995-source.txt](input/peer-audits/binder-cubic-995-source.txt)
 * [input/peer-audits/covariance-row-pruning-audit.md](input/peer-audits/covariance-row-pruning-audit.md)
 * [input/peer-audits/critical-collision-occupation-review-bindings.json](input/peer-audits/critical-collision-occupation-review-bindings.json)
 * [input/peer-audits/current-localization-173-source.txt](input/peer-audits/current-localization-173-source.txt)
@@ -375,6 +380,8 @@ Pending bundle members are described in the [recovery guide](input/recovery/READ
 * [input/peer-audits/review-eighth-occupation-publication.md](input/peer-audits/review-eighth-occupation-publication.md)
 * [input/peer-audits/review-fifth-ordinary-fold-publication.json](input/peer-audits/review-fifth-ordinary-fold-publication.json)
 * [input/peer-audits/review-fifth-ordinary-fold-publication.md](input/peer-audits/review-fifth-ordinary-fold-publication.md)
+* [input/peer-audits/review-ninth-degree-publication.json](input/peer-audits/review-ninth-degree-publication.json)
+* [input/peer-audits/review-ninth-degree-publication.md](input/peer-audits/review-ninth-degree-publication.md)
 * [input/peer-audits/review-seventh-ordinary-fold-publication.json](input/peer-audits/review-seventh-ordinary-fold-publication.json)
 * [input/peer-audits/review-seventh-ordinary-fold-publication.md](input/peer-audits/review-seventh-ordinary-fold-publication.md)
 * [input/peer-audits/review-sixth-ordinary-fold-publication.json](input/peer-audits/review-sixth-ordinary-fold-publication.json)
@@ -407,9 +414,10 @@ Pending bundle members are described in the [recovery guide](input/recovery/READ
 * [input/recovery/payload-17.b64](input/recovery/payload-17.b64)
 * [input/recovery/unavailable-rooted-contact.json](input/recovery/unavailable-rooted-contact.json)
 
-## Proof review (103)
+## Proof review (104)
 
 * [work/review-all-degree-schur-intake-and-budget.md](work/review-all-degree-schur-intake-and-budget.md)
+* [work/review-all-strength-original-target-cubic-budget.md](work/review-all-strength-original-target-cubic-budget.md)
 * [work/review-annealed-charge-trace.md](work/review-annealed-charge-trace.md)
 * [work/review-annealed-deletion-response.md](work/review-annealed-deletion-response.md)
 * [work/review-augmentation-relay-log-modulus.md](work/review-augmentation-relay-log-modulus.md)
@@ -553,7 +561,7 @@ Pending bundle members are described in the [recovery guide](input/recovery/READ
 * [work/thermal-window-ledger.md](work/thermal-window-ledger.md)
 * [work/transitive-thermal-ledger.md](work/transitive-thermal-ledger.md)
 
-## Result and check report (158)
+## Result and check report (160)
 
 * [output/adaptive-overlap-defect-checks.json](output/adaptive-overlap-defect-checks.json)
 * [output/all-strength-gaussian-checks.json](output/all-strength-gaussian-checks.json)
@@ -707,6 +715,8 @@ Pending bundle members are described in the [recovery guide](input/recovery/READ
 * [output/two-port-contact-closure-checks.json](output/two-port-contact-closure-checks.json)
 * [output/two-source-deletion-stability-checks.json](output/two-source-deletion-stability-checks.json)
 * [output/two-terminal-four-phase-checks.json](output/two-terminal-four-phase-checks.json)
+* [output/uniform-original-target-cubic-2026-10-08.json](output/uniform-original-target-cubic-2026-10-08.json)
+* [output/uniform-original-target-cubic-2026-10-08.md](output/uniform-original-target-cubic-2026-10-08.md)
 * [output/ursell-resolvent-checks.json](output/ursell-resolvent-checks.json)
 * [output/vacuum-clearing-resolvent-checks.json](output/vacuum-clearing-resolvent-checks.json)
 * [output/weak-thermal-tilt-checks.json](output/weak-thermal-tilt-checks.json)
@@ -714,10 +724,11 @@ Pending bundle members are described in the [recovery guide](input/recovery/READ
 * [output/wire-transport-invariance-checks.json](output/wire-transport-invariance-checks.json)
 * [output/wired-source-bracket-checks.json](output/wired-source-bracket-checks.json)
 
-## Source record (143)
+## Source record (144)
 
 * [input/sources/adaptive-overlap-defect-certificates.json](input/sources/adaptive-overlap-defect-certificates.json)
 * [input/sources/all-strength-gaussian-posterior.json](input/sources/all-strength-gaussian-posterior.json)
+* [input/sources/all-strength-original-target-cubic-budget.json](input/sources/all-strength-original-target-cubic-budget.json)
 * [input/sources/annealed-charge-trace.json](input/sources/annealed-charge-trace.json)
 * [input/sources/annealed-deletion-response.json](input/sources/annealed-deletion-response.json)
 * [input/sources/articulation-current-transfer.json](input/sources/articulation-current-transfer.json)
