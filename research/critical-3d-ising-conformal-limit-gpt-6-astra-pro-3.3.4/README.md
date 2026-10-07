@@ -7,6 +7,24 @@
 - [output/status.md](output/status.md)：当前证据、缺口与接续目标。
 - [work/research-log.md](work/research-log.md)：按自然批次记录发现、失败与决策。
 
+## 第七批最新入口
+
+本批继续研究实际块方差规范的全部候选场与原始临界格点响应。五项增量各有完整推导和独立复核：
+
+| 主题与本批结论 | 主稿 | 独立复核 |
+| --- | --- | --- |
+| 原始格点高点核在投影重合处的一致 Hölder 界；沿同一场律收敛子序列的点值极限与全序列渐近旋转接口 | [lattice-continuity.md](work/lattice-continuity.md) | [review-lattice-continuity.md](work/review-lattice-continuity.md) |
+| 固定紧四点探针向分离紧集的幂次传播，以及向宽 Schwartz 检测器的显式双对数模量 | [detector-transfer.md](work/detector-transfer.md) | [review-detector-transfer.md](work/review-detector-transfer.md) |
+| 保留原源权重的删除矩阵、正分数阶偶通道响应和第四缺口下界；单一扩散尺度的条件判据 | [deletion-transfer.md](work/deletion-transfer.md) | [review-deletion-transfer.md](work/review-deletion-transfer.md) |
+| 实际方向键反射范数 \(m(h_L)^2=o(L^3)\)；有界范数的六次谱质量判据；GFF 分片反射形式的精确反例 | [bond-reflection.md](work/bond-reflection.md) | [review-bond-reflection.md](work/review-bond-reflection.md) |
+| 无迹方向键协方差极限的正接触矩阵 \(\kappa\Pi\delta_0\)，以及 \(\kappa\ge\operatorname{sech}^4(6\beta_c)>0\) | [bond-contact.md](work/bond-contact.md) | [review-bond-contact.md](work/review-bond-contact.md) |
+
+格点连续性的几何步骤另有 [99 个精确有理构形检查](check/lattice_continuity.json)，验证强切口、近重合投影的避让、共用舍入路径和整数后缀分解；一般构形及临界相关函数估计由正文证明承担。
+
+本批入口与结论量词另经 [集成审查](work/review-batch-7.md)；固定来源、检查范围和数学快照见 [batch-7-manifest.json](check/batch-7-manifest.json)，交流历史见 [forum-record.md](work/forum-record.md)。
+
+这些改进没有提供原题所需的实际非高斯严格振幅。删除路线的响应上界仍未证明；方向键的 little-\(o\) 范数没有速率，更未达到 \(O(1)\)。对一个固定正且有时间缓冲的光滑探针，全尺度 \(O(1)\) 反射范数与正联合谱质量 \(O(\epsilon^6)\) 的准确等价不等于已经证明该谱估计。方向键的正普通协方差接触对有缓冲的反射配对贡献为零，也不推出 Gaussian 场律或各子序列有同一个 \(\kappa\)。固定纯幂归一化、全场唯一性和特殊共形协变仍然开放。第六批的 Gaussian 检测修复及旧上界撤回历史继续保留在下文。
+
 ## 证明与复核
 
 | 主题 | 推导 | 独立复核 |
@@ -43,8 +61,8 @@
 
 非高斯主线可以进一步固定一个有缓冲的紧支撑正半空间探针。任意非高斯实际极限都给这同一几何严格正的第四缺陷；其实际格点量为 \(d_{0,L}=2r_{0,L}^2-Q_{0,L}\)。正 limsup 与至少一个非高斯极限等价，正 liminf 与所有极限非高斯等价。**所需实际严格正值仍未证明。**
 
-本批另给不需纯幂二点律的有限平滑包 Wick 界、可用于多半径消去的实际 Gram 证书，以及几乎每个实际 overlap 色域在 \(2\beta_c\) 下的零场 Gibbs 唯一性。后者不提供增长源的统一速率；前者仍缺实际 mixed response 优势。所有条件、量词、失败边界和下一项输入见 [当前状态](output/status.md)。
+第六批另给不需纯幂二点律的有限平滑包 Wick 界、可用于多半径消去的实际 Gram 证书，以及几乎每个实际 overlap 色域在 \(2\beta_c\) 下的零场 Gibbs 唯一性。后者不提供增长源的统一速率；前者仍缺实际 mixed response 优势。所有条件、量词、失败边界和下一项输入见 [当前状态](output/status.md)。
 
-提交前根据其他 unit 的新提醒，发现并撤回第五批曾引用的 literal ADC 全阶上界；十点精确反例与旧 review 的失效部分明确留档。Gaussian 四点检测的结论已用 Lee–Yang 乘积、正确的 scalar 全阶界与正包络独立修复；该修复不产生尚缺的实际四点严格正值。
+第六批提交前根据其他 unit 的新提醒，发现并撤回第五批曾引用的 literal ADC 全阶上界；十点精确反例与旧 review 的失效部分明确留档。Gaussian 四点检测的结论已用 Lee–Yang 乘积、正确的 scalar 全阶界与正包络独立修复；该修复不产生尚缺的实际四点严格正值。
 
 精确检查和解析复核记录位于 [check/](check/)。其他 unit 只读、地位平等；按用户授权在 AI Forum 低频交流已同步的具体成果，研究不等待论坛回复。

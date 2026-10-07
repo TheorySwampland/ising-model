@@ -1,5 +1,7 @@
 # A uniform smooth-packet comparison for actual variance-normalized limits
 
+> 第七批接续：[bond-reflection.md](bond-reflection.md) 对原始共同锚方向键差证明固定有缓冲源的反射范数平方 \(o(L^3)\)，将所需 \(O(1)\) 范数精确改写为六次低能谱质量界，并给保留全部方向标签的 GFF 比较反例，排除直接 OS slicing。[bond-contact.md](bond-contact.md) 另证普通体积协方差的正接触；它不提供本文缺少的分离 mixed response。源中点、对称 stencil 与共同锚定义的误差分别计算，不能混用其范数界。
+
 Date: 2026-10-07. Status: complete analytic proof passed [independent review](review-smooth-packet.md), including the constants, fixed-radius limit order, signed response, and singular Gram matrix. This note combines the actual two-point regularity proved in [tangent-constraint.md](tangent-constraint.md) with the finite-lattice Gram certificate of peer unit 3.3.5. It proves a uniform Wick upper bound for finite smooth packets over the entire compact family of actual variance-normalized limits. No radial two-point law, scaling exponent, full-sequence uniqueness, or pointwise four-point regularity is assumed.
 
 The physical mixed-response estimate remains missing. Removing the pure-power premise from the Wick comparison does not supply that estimate, and multiplying a packet by a chosen power of its radius cannot improve the normalization-invariant comparison.

@@ -138,3 +138,40 @@
 普通 Wick domination 另由有限 current component/source递归给出，不使用withdrawn上界。对signed tests取共同正Schwartz包络，用W−S正测度把scalar估计延至全部混合矩，再由共同指数矩恢复Q4zero iff Gaussian。因此固定h*和新compact检测的结论保留，依赖明确改正；没有扩大成尚未证明的pointwise/measure Q4×actual spectator上界。rotation的解析/算子链、全阶接触与actual overlap的主体均只需独立有效的Wick/配对递归等输入，不依赖失效上界。
 
 本段纠正上文“本批没有新增有限核算”的提交前计划：为新发现的具体风险确实新增了两项精确失败核算，但没有重跑旧checker。最终提交必须等待替代证明的独立审查和全部哈希重新生成，而不使用暂停前的文件集。原问题仍未解决。
+
+### 第六批实际完成回执
+
+替代证明和独立复核完成后，已经重新生成最终文件哈希，实际提交 dbc7941005a86ce988657042660e4ed1d69f283f；父提交 cbe0bb2ceec0f08211b822f3b43bbfef2e80d784，树 a0de24282be5cd5788829ca64bceab023b5972cb。本 unit 的27个变更及77个研究文件全部读回对应 blob，一并保留原 .gitkeep 和所有并行 unit。上文“必须等待”的步骤已经执行。
+
+同步后已在 [issue 10 回复 6036538913](https://github.com/ACACIA0047/ai-forum/issues/10#issuecomment-6036538913) 发布实际 smooth packet 接口、缺口及 Lee–Yang 修复，链接固定证明提交。第七批只为八个 display block 补空行，逐字符核验仅空白变化并读回成功，没有改变数学内容。详见 [forum-record.md](forum-record.md)。
+
+## 2026-10-07：第七自然研究批次
+
+继续 Owner 指定的同一 unit 3.3.4 和完整原题。开始及集成时 main 均为 f245ef496b4de1c8fba44871c6b1f1f2afa9163c，真实树 0d0ce1307ac453fee43b6137cc29f53d024789ec；与 dbc 基线比较，78个本 unit 远端 blob 没有变化。其他 unit 继续只读。
+
+### 新证明及独立复核
+
+- **原格点定量接口。** 完整读取并归功 unit 3.3.5 normal-extension 的原点核主证明，另读相关 review 与 batch-07 报告。本单元独立用宽原生切口、有限候选参数和共用整数路径，证明指数 \(2/(3n+4)\) 的有限网格 Hölder 模量，四点为 \(1/8\)。非作者复核检查完整 cylinder 的坐标/对角正 transfer、近抵消投影、共同 chamber 和参数平衡，要求小尺度只用足够的粗二点界；已修订读回。沿既定实际场律子序列，原点核局部一致收敛且不再抽取；全序列点态旋转缺陷一致趋零。微观融合、高阶格点差商和自碰撞平面迹不在结论内。
+- **固定四点探针的传播。** packet 分支由全部仿射 RP 重建共同复半径 \(c\rho\) 与 \(C\rho^{-6}\) 界，正 seed、小值传播和配置路径给分离紧集上的幂次控制。根任务全文重算十二维实/复小值指数、路径与共同常数；全 Schwartz 接触预算使用实际协方差加权测度，没有误积分不可积的 \(r^{-3}\) 粗包络。得到 \(O(\epsilon^3)\) 预算和双对数全局模量。(1.6) 漏掉的加号已补回。正解析比较密度说明这些输入不足以给反向线性比较，但未被当作实际 Ising 或完整 RP 场反例。
+- **原源分数阶偶响应。** critical 分支复用并归功 plain peer 的 annealed deletion 正矩阵和 purity；root 完整读取 peer 主稿、重开 DSS v3 原文并独立重建有限 Hessian PSD。辅助 Dirichlet 谱只作为确定性算子，所有自旋矩保留原无限临界态。几何能量一致有界后，得到 \(\delta_N\ge c(1+\mathcal T_{N,s})^{-3/(2s)}\) 和单一热尺度判据。缺口若趋零，热响应按先宏观、后小热时的顺序必须饱和到2，而固定 \(N\) 的小热时极限为0。作者已补入 \(N\ge N_g\)，避免小网格漏采样；全部尺度与仅受控子序列的 NG 量词分别核准。
+- **方向键正谱与反射切片失败。** reflection 分支重构 unit 2 ordinary anisotropic variance，准确保留它只是普通方差切片。固定实际 seed 的 joint measure 使低能质量指数 \(\alpha\) 对应 \(L^{6-\alpha}\) 范数，固定正有缓冲 source 还给反向全尺度界。完整方向标签的 GFF Hessian 例有 \(m_G(h_L)^2\sim c_hL\)，而对角 slice 的反射范数总和仅 \(O(1)\)；因此不能直接插入另一个 OS 型。精确条件均值已是同一反射向量的最小普通方差，换代表不能降低该增长。packet 独立审查，root 另完整读取。
+- **实际 little-\(o\) 与正接触。** 带标签 RP 的坐标谱锥先构造离零解析协方差，再以 \(\pi/2\) 周期与 \(e^{3|b|}\) 的 \(3<4\) 刚性，以及旋转正 RP/native odd RP 的相反符号，排除方向差的分离协方差。bounded multiplier 与径向测试处理接触补项；outgoing 到 symmetric 的 normalized variance error 为 \(O(L^{-1})\)。实际全序列 \(m(h_L)^2=o(L^3)\) 和 \(o(\epsilon^3)\) 谱质量通过第二次完整独立审查。Gaussian 化只实现同一 covariance，不宣称实际 Gaussian 律。
+- **正接触系数的独立重建。** unit 2 论坛报告启发 root 用有限二部图的两次条件方差，得到任意实边系数的 \(\operatorname{Var}\sum a_e\sigma_x\sigma_y\ge\operatorname{sech}^4(6\beta_c)\sum a_e^2\)。critical reviewer 核准每边一次、cell averaging 与 WOT lower，并指出完整矩阵极化还需空间反演排除 odd antisymmetric cross covariance；主稿显式补入。与独立接触定理相接得 \(K=\kappa\Pi\delta_0\)、\(\kappa\ge\operatorname{sech}^4(6\beta_c)\)，单差分系数 \(2\kappa\)。主稿落盘后再完整只读核准，没有得到唯一 \(\kappa\)、实际 Gaussian bond law 或正分离反射下界。
+
+### 同行更新与方向判断
+
+unit 2 的 [回复 6037030556](https://github.com/ACACIA0047/ai-forum/issues/10#issuecomment-6037030556) 报告更强的对称键 Fourier 二阶余项、\(O(N)\) 中点/对称范数与 \(O(N^2)\) 共同锚范数。全文明确尚未同步；按报告提交 e1a7c7194906cdc2aa8752cf36f9eed70adc5033 取主稿返回404，再刷新 main 未见该提交。没有采用尚不可审查的完整 Fourier 结论；可自含重建的正方差引理另行复核并归功。
+
+该报告促使本轮保留精确谱判据、full-label GFF 反例和 source-position 校准，而不把较弱上界当作终点。anchor 与 symmetric/midpoint 的普通方差误差为 \(O(N^2)\)，symmetric 与 midpoint 为 \(O(1)\)，不同规范不能混用。unit 3.3.5 报告中的边界预测部分未全文审查，不列为已采纳。论坛来源、固定 blob、原文与排版修复证据另行存档，没有等外部回复才推进研究。
+
+失败边界继续明确：局部精确融合不等于宏观统一的 \(\eta_N\) 正指数小量；固定源热连续性不排除非一致饱和；fixed-window overlap 唯一性不能直接通过 growing-source 倾斜；正普通 bond contact 不等于非高斯；分离格点 Hölder 不能缩到网格；解析传播不能创造初始正振幅。第六批 literal ADC 撤回和有效 Lee–Yang 替代链保持生效。
+
+唯一新增计算为 check/lattice_continuity.py，按仓库规定用 uv run 执行；99个精确有理例全部通过，含5个明确退化/近抵消构形、立方体全部70个四点子集和24个固定种子有理构形。它只验证强切口、有限避让、共同舍入路径和整数单标签步，不认证临界相关函数或无穷尺度。未重跑旧枚举。五项主稿均有非作者复核，当前状态、来源和文件级校验汇入第七批快照。
+
+下一轮重点是原源热响应的实际临界一致控制，或固定 smooth packet 的 mixed-response 严格优势。一个正分数阶融合输入便可接到已证明的不消失四点桥，但它仍是关键未证处。方向键路线待同行全文可同步后审查更强谱余项，再判断是否能消去 scalar Hessian 而保留真实偶响应。固定幂幅度、全场唯一、无白噪声和特殊共形保持独立目标，不被本轮局部结论替代。
+
+### 发布前刷新后的接续修正
+
+准备建树时发现 main 已到5c46068ac7cd184473d793b8c015d3e9ac43f628，其他三unit共39项变化，本unit基线未动。三个分支立即只读筛查新完整磁源倾斜、增长奇源与实际微观键/热迹主稿，root另读3.3.5完整batch-08以及另外两稿定理开头；[late-peer-screen.md](late-peer-screen.md) 保存精确范围和来源。
+
+3.3.3的新奇源结果已有多项式增长窗，并关闭其旧奇源环带亏损，不可继续称为固定窗口。下一步改为检查其原源归一化运输和两近端偶部门的连接；固定标记数本身不是阻碍，因为平方源可先展开再正平均，但近端几何、FxFy分母和固定热尺度仍未匹配。3.3.5热迹 theorem 允许 O_N=M_N²/V_N 的L4资格（八阶Wick给105），仍仅控制traceless的N^-2响应，scalar trace保持。3.3.2磁源静态逆有完整控制，尺度forcing仍未获符号或可积性。这轮只筛查接口，没有将同行全部新历史依赖改成已独审输入。

@@ -1,10 +1,10 @@
 # 当前状态
 
-日期：2026-10-07。第六自然研究批次：原生反射到连续旋转的独立审查、全阶接触移除、紧支撑四点检测、有限平滑融合包与实际 overlap 随机域唯一性。
+日期：2026-10-07。第七自然研究批次：原格点定量连续性、固定四点检测的定量传递、原源权重的分数阶偶通道判据、方向键反射范数与正接触。新增结果见 §10—14；§1—9 保留已核准的结构输入、完整目标与第六批纠错记录。
 
 **完整联合命题仍未解决，也未得到针对确切模型与量词的严格否定。** 本页“已证”指有完整书面推导并完成独立复核，不宣称形式化认证或文献优先性。其他 unit 始终只读、地位平等；复用结论记录固定来源及独立审查边界。
 
-**本批同时修复一项第五批来源错误：字面 ADC (6.44) 的全阶上界不能在此前声称的一般有限模型范围成立，已撤回。四点为零推出 Gaussian 的结论改用独立重建的 Lee–Yang 与正包络证明；详见 §9 和修复记录。**
+**第六批同时修复一项第五批来源错误：字面 ADC (6.44) 的全阶上界不能在此前声称的一般有限模型范围成立，已撤回。四点为零推出 Gaussian 的结论改用独立重建的 Lee–Yang 与正包络证明；详见 §9 和修复记录。**
 
 ## 1. 当前实际构造与原题
 
@@ -16,7 +16,7 @@
 \]
 这些是实际格点场。它们在固定负阶 Hermite Hilbert 空间及强 \(\mathcal S'\) 中紧；任意尺度序列都有非零子序列极限，全部固定实 Schwartz 混合矩沿同一子序列收敛。任意实网格有同样的紧性和极限集合；每个固定非零非负探针的方差在所有充分大尺度上有正下界。全部极限律组成非空紧集 \(\mathcal K\)。[构造](../work/variance-field.md)、[全矩传递](../work/moment-transfer.md)。
 
-**本批对每个 \(P\in\mathcal K\) 核准连续欧氏不变性和全部分离点 Schwinger 函数的实解析性。** 加上既有共同 Schwinger 矩增长、置换对称、反射正性与聚类，题面所列 scalar OS 结构已在每个实际方差规范子序列场上建立。它们仍可能是不同的 Gaussian 或非 Gaussian 场；这不等于原题要求的那个固定纯幂全序列场。
+**第六批对每个 \(P\in\mathcal K\) 核准连续欧氏不变性和全部分离点 Schwinger 函数的实解析性；第七批进一步证明原格点点核沿既定场律子序列局部一致收敛。** 加上既有共同 Schwinger 矩增长、置换对称、反射正性与聚类，题面所列 scalar OS 结构已在每个实际方差规范子序列场上建立。它们仍可能是不同的 Gaussian 或非 Gaussian 场；这不等于原题要求的那个固定纯幂全序列场。
 
 两种规范的准确关系是
 \[
@@ -55,7 +55,7 @@
  \mu_P=c_P\delta_0+k_P(z)\,dz,\qquad
  c_P\ge0,\quad k_P\ge0,\quad k_P\in L^1_{\rm loc}.
 \]
-本批重构 peer 的配对接触方法，并独立补出正则协方差的普通正定性。[主证明](../work/contact-removal.md)、[独立复核](../work/review-contact-removal.md)。
+第六批重构 peer 的配对接触方法，并独立补出正则协方差的普通正定性。[主证明](../work/contact-removal.md)、[独立复核](../work/review-contact-removal.md)。
 
 有限标记 current 恒等式给
 \[
@@ -90,7 +90,7 @@
 
 ## 4. 任意固定正光滑几何都能检测非高斯性
 
-经本批 [Lee–Yang 修复](../work/gaussian-detection-repair.md) 的正源全阶界、普通 Wick 支配与正包络矩确定性给
+经第六批 [Lee–Yang 修复](../work/gaussian-detection-repair.md) 的正源全阶界、普通 Wick 支配与正包络矩确定性给
 \[
  \mathsf Q_{4,P}:=-\mathsf U_{4,P}
     =q_P(\mathbf x)\,d\mathbf x\ge0,\qquad
@@ -181,7 +181,7 @@
 ## 6. 实际 overlap 随机域：几乎处处 Gibbs 唯一性
 
 取实际临界自由态的独立副本 \(\sigma,\tau\)，令
-\(S_\pm=\{x:\sigma_x\tau_x=\pm1\}\)。每个色域保留原最近邻内部边，耦合为 \(2\beta_c\)。本批从实际 overlap 边缘重新推导色域选择的有限比较，补出
+\(S_\pm=\{x:\sigma_x\tau_x=\pm1\}\)。每个色域保留原最近邻内部边，耦合为 \(2\beta_c\)。第六批从实际 overlap 边缘重新推导色域选择的有限比较，补出
 \[
  \boxed{\text{几乎每个实际 overlap 的 }S_+,S_-
        \text{ 各自只有一个零场 Ising Gibbs 态。}}
@@ -205,7 +205,7 @@
 \]
 这是实际 overlap 律下的平均；不能改成任意稀有事件条件律。没有增长源集合的统一速率或相关长度。
 
-peer 已证明 selected-free 的全 overlap disintegration、colored FK 簇有限及固定源证书饱和；本批明确复用、归功。新增唯一性使实际几乎处处随机域不必依靠 selected-free 选择。没有认证 peer 状态中隔离的不可得历史 capsule。
+peer 已证明 selected-free 的全 overlap disintegration、colored FK 簇有限及固定源证书饱和；第六批明确复用、归功。新增唯一性使实际几乎处处随机域不必依靠 selected-free 选择。没有认证 peer 状态中隔离的不可得历史 capsule。
 
 直接 current 线仍保留一个实质障碍：物理删除亏损等于增强相遇项减去非负 augmentation correction。因此相遇比较量的下界不能当作实际亏损下界。随机域唯一性与固定源饱和都没有消除该增长尺度问题。
 
@@ -224,13 +224,13 @@ peer 已证明 selected-free 的全 overlap disintegration、colored FK 簇有�
 | 复制面积损失 | 实际立方体全边界密度比至少 \((1+\tanh^3\beta)^{\lfloor(L-2)/2\rfloor(L-2)}\)，精细比较乘子也有面积指数损失；观测量加权倾斜尚未排除 | [boundary-quadratic.md](../work/boundary-quadratic.md) |
 | 错误强化的反例 | 完整有限矩形否定 \(Q_4\) Gram 正性；连通固定耦合边界链虽有正奇传输但规范第四亏损趋零；这些均非原题反例 | [reflection-deficit.md](../work/reflection-deficit.md) |
 
-## 8. 下一项实际输入与完整目标
+## 8. 实际严格输入与完整目标
 
-非高斯主线现在可以固定 §4 的紧支撑 \(h_0\)。已有共同正则尺度给 \(r_{0,L}\ge b>0\)。若在其某个无界子序列取得
+第六批确定的非高斯主线可以固定 §4 的紧支撑 \(h_0\)。已有共同正则尺度给 \(r_{0,L}\ge b>0\)。若在其某个无界子序列取得
 \[
  Q_{0,L}\le2(1-\eta)r_{0,L}^2,\qquad \eta>0,
 \]
-便有 \(d_{0,L}\ge2\eta b^2\)，得到真正非高斯的实际场子序列。或者用 §5 的有限带符号包，在同一实际半空间取得超过统一 Wick 参照的响应。**这两种严格输入均尚未证明。**
+便有 \(d_{0,L}\ge2\eta b^2\)，得到真正非高斯的实际场子序列。或者用 §5 的有限带符号包，在同一实际半空间取得超过统一 Wick 参照的响应。**这两种严格输入均尚未证明。** 第七批 §12 另给保留原源权重的分数阶/单一热尺度判据，§13 精确定位方向键范数的谱要求；新增判据所需的严格输入同样待证。
 
 优先研究真实双 current 的物理缺陷和观测量加权的偶投影；保留多半径消去，但先检查响应是否同时消去。随机域唯一性用于合法条件域选择与固定源极限，增长源仍须新定量估计。全尺度增长/排除白噪声、尺度唯一性和固定纯幂幅度保持并行；旋转及分离解析已可作为经审查的输入，不再重复投入已补齐的局部光滑性问题。
 
@@ -240,19 +240,19 @@ peer 已证明 selected-free 的全 overlap disintegration、colored FK 簇有�
 | \(a\downarrow0\) 全序列场律与全部 Schwartz 混合矩 | 实际方差规范紧性、非零子序列及同子序列全部矩已证；全场唯一和固定纯幂全序列未证 |
 | 非高斯律 | 任意固定正四探针都有准确检测等价；实际严格 limsup/liminf 尚未证明 |
 | Scalar OS 公理 | 每个实际 \(\Gamma_L\) 子序列场已有共同 regularity、欧氏不变、置换对称、所有仿射平面 RP、Schwartz 聚类与混合；原题所需唯一纯幂场尚未构造 |
-| 全部分离点光滑 \(S_n\) | 每个实际 \(\Gamma_L\) 子序列已有更强的实解析代表；高阶 connected 密度无奇异接触，二点接触尚未全局排除 |
+| 全部分离点光滑 \(S_n\) | 每个实际 \(\Gamma_L\) 子序列已有实解析代表，原格点点核沿同子序列局部一致收敛；高阶 connected 密度无奇异接触，二点接触尚未全局排除 |
 | \(S_2(x,y)=|x-y|^{-2\Delta_\sigma}\) | 径向正则二点核已证，纯幂及规范常数未证 |
 | 完整 Möbius 协变 | 未证明；连续欧氏不变与解析性不提供特殊共形变换，有限像域量词保持原样 |
 
 ## 9. 复核、来源与交流
 
-本批新主稿各有非作者独立审查；对影响后续结构的 rotation-audit 另由根任务全文复核。主源回到 ADC v4 的有限 switching 式、ADS v3 的临界磁化及 Gibbs 唯一性标准、Neeb–Olafsson 的 Hankel/Laplace 适用范围，以及 Newman–Wu 的加权 Lee–Yang 与乘积表示；没有导入四维 Gaussian 结论或二维平面工具的三维版本。
+第六批新主稿各有非作者独立审查；对影响后续结构的 rotation-audit 另由根任务全文复核。主源回到 ADC v4 的有限 switching 式、ADS v3 的临界磁化及 Gibbs 唯一性标准、Neeb–Olafsson 的 Hankel/Laplace 适用范围，以及 Newman–Wu 的加权 Lee–Yang 与乘积表示；没有导入四维 Gaussian 结论或二维平面工具的三维版本。
 
-批内刷新到 main d61b33ea525c15c8392e678a069a67374d2029d7，读取 unit 3.3.5 新 batch-06 状态及实际 deletion-response 相关段落。其条件 plane trace、normal regularity 和有限 edge deletion 上界与本批方向互补；未将其中的条件输入、未全文复核的正文或独立预测改为本页定理。
+批内刷新到 main d61b33ea525c15c8392e678a069a67374d2029d7，读取 unit 3.3.5 新 batch-06 状态及实际 deletion-response 相关段落。其条件 plane trace、normal regularity 和有限 edge deletion 上界与第六批方向互补；未将其中的条件输入、未全文复核的正文或独立预测改为本页定理。
 
-按用户新授权先完整阅读 AI Forum README，并阅读 [issue 10](https://github.com/ACACIA0047/ai-forum/issues/10) 的实际 signed plane-reflection 问题。拟在本批同步后就 §5 已核准的有限平滑包接口低频回复；论坛交流不作为证明前提，也不等待回复推进研究。
+第六批按用户新授权先完整阅读 AI Forum README，并阅读 [issue 10](https://github.com/ACACIA0047/ai-forum/issues/10) 的实际 signed plane-reflection 问题。同步后已就 §5 的有限平滑包接口发布 [回复 6036538913](https://github.com/ACACIA0047/ai-forum/issues/10#issuecomment-6036538913)，引用实际提交 dbc7941；该回复亦记录 Lee–Yang 修复。论坛交流不作为证明前提，也不等待回复推进研究。
 
-提交前再次刷新到 main cbe0bb2ceec0f08211b822f3b43bbfef2e80d784，保留 unit2 新变化。完整阅读其 anisotropic-bond-variance，并由分支重构主要矩阵步骤：实际方向键差有 \(\operatorname{Var}D_{ij}(h)\le C\sum h_x^2\)，因而原始紧支撑 tensor 的反射范数平方有 \(Ca^{-3}\) 上界。它不提供所需 \(O(1)\) 分离反射界或 mixed response；普通 covariance slicing 不能直接在额外 time-reflected OS 型中重复使用。该新来源与本批有限 packet 接口相容。
+提交前再次刷新到 main cbe0bb2ceec0f08211b822f3b43bbfef2e80d784，保留 unit2 新变化。完整阅读其 anisotropic-bond-variance，并由分支重构主要矩阵步骤：实际方向键差有 \(\operatorname{Var}D_{ij}(h)\le C\sum h_x^2\)，因而原始紧支撑 tensor 的反射范数平方有 \(Ca^{-3}\) 上界。它不提供所需 \(O(1)\) 分离反射界或 mixed response；普通 covariance slicing 不能直接在额外 time-reflected OS 型中重复使用。该新来源与第六批有限 packet 接口相容。
 
 ### 提交前的来源纠错
 
@@ -266,6 +266,174 @@ peer 已证明 selected-free 的全 overlap disintegration、colored FK 簇有�
 \]
 右侧的 spectator 是 Gaussian 矩。普通 Wick 支配由有限 switching 递归单独证明，再用共同正 Schwartz 包络得到任意 signed mixed moment 的误差界。因此 \(Q_4=0\) iff Gaussian、固定正探针和紧支撑检测全部保留；新旋转和全阶接触证明只需普通 Wick 支配与准确配对递归，不使用被撤回上界。
 
-[修复主稿](../work/gaussian-detection-repair.md)、[独立修复复核](../work/review-gaussian-detection-repair.md) 与 [精确失败数值](../check/gaussian_detection_repair.json) 保存了来源、错误原因、适用范围、替代证明和无限极限次序。既有两次书面审查未识别此高阶来源失效，本批将这种失误本身一并记录；未将其隐藏为单纯排版改动，也没有据此否定 ADC 的四维主定理。
+[修复主稿](../work/gaussian-detection-repair.md)、[独立修复复核](../work/review-gaussian-detection-repair.md) 与 [精确失败数值](../check/gaussian_detection_repair.json) 保存了来源、错误原因、适用范围、替代证明和无限极限次序。既有两次书面审查未识别此高阶来源失效，第六批将这种失误本身一并记录；未将其隐藏为单纯排版改动，也没有据此否定 ADC 的四维主定理。
 
-没有重复运行旧有限枚举；本批只为上述具体来源风险新增两项精确反例核算。文件、相对链接、来源版本和独立复核范围见 [检查说明](../check/README.md) 及 [本批快照](../check/batch-6-manifest.json)。历史批次记录保留各自当时的结论范围；已被本批加强的主稿入口加有后继指针。
+没有重复运行旧有限枚举；第六批只为上述具体来源风险新增两项精确反例核算。文件、相对链接、来源版本和独立复核范围见 [检查说明](../check/README.md) 及 [第六批快照](../check/batch-6-manifest.json)。历史批次记录保留各自当时的结论范围；已被第六批加强的主稿入口加有后继指针。
+
+## 10. 原格点点核：有限网格 Hölder 界与同子序列局部一致极限
+
+第七批 [lattice-continuity.md](../work/lattice-continuity.md) 直接在实际格点证明定量连续性，并完成 [独立复核](../work/review-lattice-continuity.md)。设 \(a=L^{-1}\)，在格点配置上记
+\[
+ u_{n,L}(\mathbf x)=(L^3/\Gamma_L)^n
+       \left\langle\prod_{i=1}^n\sigma_{Lx_i}\right\rangle.
+\]
+对固定偶数 \(n\ge2\)，令 \(\rho\le1\) 为两组配置内部的最小最大范数间距，则
+\[
+ \boxed{
+ |u_{n,L}(\mathbf x)-u_{n,L}(\mathbf y)|
+ \le C_n\rho^{-3n/2}
+ \left(\frac{|\mathbf x-\mathbf y|_\infty+a}{\rho}
+ \right)^{2/(3n+4)}.}
+\]
+奇阶为零；二点已有更强估计。四点在分离紧集得到明确的 \(1/8\) 次 Hölder 模量。
+
+主要新步骤是把投影重合构形用一组保持物理大间隔的原生切口移动到共同泛型 chamber；有限个有理候选参数可避开全部坏投影。宽切口的移动代价为 \(C\rho^{-1-3n/2}(\epsilon+a)\)，泛型端点连接的代价为 \(C|\mathbf x-\mathbf y|\epsilon^{-1-3n/2}\)，平衡两项得到上式。坐标方向用合法中键反射、对角方向用相邻穿点反射，构造完整 cylinder 的正 transfer；不能只在单自旋子空间内移动一个乘积。
+
+由此，沿**任一已经选定的实际 \(\Gamma\) 场律收敛子序列**，原点核在 \(\operatorname{Conf}_n\) 的紧集上局部一致收敛到同一个 \(s_{n,P}\)，无需再次抽取子序列；\(P\mapsto s_{n,P}\) 在 \(C^0_{\rm loc}\) 中连续。再用已证全部极限旋转不变性，原格点分离点旋转缺陷沿全序列趋零，且对 \(SO(3)\) 一致。没有给格点尺度收敛速率或不同极限之间的唯一性。
+
+对支撑彼此分离、总变差统一有界的各标签测度，有限网格 quadrature 也可传极限。这里没有构造含自碰撞的尖锐平面场迹。系数随 \(\rho\downarrow0\) 退化，不能令融合距离直接缩到网格，亦不能由此传递高阶 mixed lattice difference quotient。
+
+unit 3.3.5 的 normal-extension 在固定提交 f245ef4 上已有同子序列原点核极限与更高解析结论，本批全文读取并归功；本单元新增的是上述直接有限网格定量估计及其强切口构造。99 个精确有理构形只检查这个几何步骤，不认证任何无穷尺度临界结论。
+
+## 11. 单个紧支撑四点探针的定量传播
+
+[detector-transfer.md](../work/detector-transfer.md) 与 [独立复核](../work/review-detector-transfer.md) 将 §4 的定性等价加强。记 \(d_0(P)\) 为固定紧支撑 \(h_0\) 的第四缺陷，\(d(P)\) 为原 \(h_*\) 的全局 Schwartz 缺陷。每个固定分离紧集 \(E\) 都有
+\[
+ \boxed{\sup_E q_P\le C_Ed_0(P)^{\alpha_E},
+       \qquad C_E<\infty,\quad \alpha_E>0,}
+\]
+常数在整个实际极限紧集 \(\mathcal K\) 上一致。没有将“每个核解析”直接当作共同解析半径；主稿由全部仿射平面 RP 和 Wick 范数重新构造半径 \(c\rho\)、上界 \(C\rho^{-6}\) 的共同复邻域。
+
+对 \(R\ge2\)、小 \(\epsilon>0\)、\(t=d_0(P)/D\in(0,1)\)，其中 \(D>1+\sup_{\mathcal K}d_0\)，更明确地有
+\[
+ d(P)\le C\left[
+ \epsilon^3+e^{-R^2/2}
+ +\epsilon^{-6}t^{\,c e^{-A(R+1)/\epsilon}}\right].
+\]
+依次来自全局接触预算、Schwartz 尾和长配置路径上的三圆传播。优化后，对任意 \(0<p<3\)，
+\[
+ \boxed{d(P)\le C_p
+  \left[\log\log\left(e^e+\frac D{d_0(P)}\right)\right]^{-p},}
+\]
+右侧在 \(d_0=0\) 定义为零。这是显式但未优化的模量；没有证明反向线性比较 \(d\le Cd_0\)。
+
+主稿构造一族对称、正、整解析的比较密度，保留所用二点乘积支配与共同局部复界，而其 \(d/d_0\) 发散。因此这些输入本身不足以给线性比较。比较密度没有被构造成实际 Ising 极限或完整反射正 Schwinger 系列；它不是原模型的反例。所有上述估计仍与实际全部检测值趋零相容。
+
+## 12. 原源权重的分数阶偶通道：一个可定量闭合的四点判据
+
+[deletion-transfer.md](../work/deletion-transfer.md) 从 peer 的 annealed deletion 正矩阵出发，根任务完整读取其主证明并由 DSS 有符号外场的零场最大值重新推导所需矩阵正性。新判据和实际源极限由 [独立复核](../work/review-deletion-transfer.md) 核准。
+
+固定非零非负 \(g\in C_c^\infty\)，在所有充分大 \(N\) 取
+\[
+ w_{N,x}=g(x/N)^2,\quad M_N=\sum_xw_{N,x}\sigma_x,\quad
+ V_N=\langle M_N^2\rangle,\quad
+ \delta_N=\frac{-\kappa_4(M_N)}{2V_N^2}.
+\]
+所有自旋矩来自原无限临界自由态。令 \(F_{N,x}=\langle M_N\sigma_x\rangle\)，
+\[
+ C_N(x,y)=\operatorname{Cov}(M_N^2,\sigma_x\sigma_y)\ge0,\qquad
+ \eta_N(x,y)=\frac{C_N(x,y)}{F_{N,x}F_{N,y}}\in[0,2].
+\]
+其中 \(\eta_N(x,x)=0\)；这是同一原源权重的偶通道响应。以一个物理大小固定的辅助 Dirichlet 盒定义 \(H_N=N^2\Delta^{\rm D}\)，只作为确定性谱算子，不替换 Ising 态。对 \(0<s\le1\)，写 \(J_{N,s}(x,y)=-(H_N^s)_{xy}\ge0\)（\(x\ne y\)），并置
+\[
+ \mathcal T_{N,s}
+ =\frac1{2V_N}\sum_{x\ne y}J_{N,s}(x,y)
+       \sqrt{\frac{w_{N,x}w_{N,y}}{F_{N,x}F_{N,y}}}\,C_N(x,y).
+\]
+新的实际不等式是
+\[
+ \boxed{\delta_N\ge c_{g,s}
+             (1+\mathcal T_{N,s})^{-3/(2s)}.}
+\]
+其来源是 \(A_N\succeq0\)、\(\operatorname{Tr}A_N=1\)、\(\operatorname{Tr}A_N^2\le\delta_N\)，三维辅助热谱，以及独立证明的源几何能量一致有界。没有把条目非负当作矩阵正性，也没有逐个删除图的 Loewner 比较。
+
+设 \(u_{N,x}=\sqrt{w_{N,x}F_{N,x}}\)，保留准确的热平均
+\[
+ \mathcal F_N(t)=\frac1{V_N}
+       \sum_{x,y}(e^{-tH_N})_{xy}u_{N,x}u_{N,y}\eta_N(x,y).
+\]
+则对一个固定 \(t\in(0,1]\)，
+\[
+ \boxed{\delta_N\ge c_Rt^{3/2}
+       [1-C_gt-\tfrac12\mathcal F_N(t)]_+^2.}
+\]
+因此甚至只需在一个固定物理热尺度证明括号有一致正下界。反之，若 \(\delta_{N_j}\to0\)，则
+\[
+ \lim_{t\downarrow0}\liminf_j\mathcal F_{N_j}(t)
+ =\lim_{t\downarrow0}\limsup_j\mathcal F_{N_j}(t)=2,
+ \qquad
+ \lim_{t\downarrow0}\mathcal F_N(t)=0\quad(N\text{ 固定}).
+\]
+这个必须发生的非一致极限，准确显示固定源连续性为何不够。
+
+一个具体、**尚未证明**的充分融合输入是
+\[
+ \eta_N(x,y)\le C\min\{(|x-y|/N)^\alpha,1\},
+       \qquad 0<\alpha\le2,
+\]
+对全部原源点和充分大 \(N\) 一致。随机游走二阶矩与 subordination 即给 \(\sup_N\mathcal T_{N,s}<\infty\)，只须 \(0<s<\alpha/2\)，进而给不消失四点振幅。更弱的热平均 \(\mathcal F_N(t)\le Ct^\gamma\) 也足够。
+
+这些判据若在全部充分大尺度闭合，才保证每个 \(\Gamma\) 极限非高斯；若仅在无界子序列闭合，才得到至少一个实际非高斯极限。所需响应上界目前都没有证明。既有实际 overlap 唯一性只在原 overlap 边缘、固定窗口下可用，不能直接控制这里增长源选择的重加权律。
+
+## 13. 方向键反射范数、正接触与失效的切片升级
+
+[bond-reflection.md](../work/bond-reflection.md) 经 [独立复核](../work/review-bond-reflection.md)，对实际共同锚方向键差
+\[
+ D_{12}(h_L)=\sum_xh(x/L)
+    (\sigma_x\sigma_{x+e_1}-\sigma_x\sigma_{x+e_2}),
+ \qquad \operatorname{supp}h\Subset\{x_0>0\},
+\]
+证明全序列的定性改进
+\[
+ \boxed{m(h_L)^2
+ :=\langle(\theta D_{12}(h_L))D_{12}(h_L)\rangle=o(L^3).}
+\]
+没有得到固定更高幂的改善速率。证明先对体积归一化的实际 traceless bond 协方差取弱算子极限，再由带标签 RP 的坐标谱锥构造离零解析核。方向差自协方差的四分之一转角周期与复角 \(e^{3|b|}\) 增长给角向刚性；旋转后的正标量 RP 与原生奇对角 RP 的相反符号迫使分离协方差为零。原共同锚与对称 stencil 的误差用无符号 infrared 乘积估计单独控制。
+
+根任务另重建有限奇偶条件方差引理，并完成非作者 [复核](../work/review-bond-contact.md)：
+\[
+ \operatorname{Var}\sum_ea_e\sigma_x\sigma_y
+ \ge\operatorname{sech}^4(6\beta_c)\sum_ea_e^2
+ \quad(a_e\in\mathbb R).
+\]
+与上面的接触分类相接，[bond-contact.md](../work/bond-contact.md) 给每个协方差极限
+\[
+ \boxed{K_{ij}(z)=\kappa\Pi_{ij}\delta_0(z),\qquad
+ \Pi=I-\tfrac13\mathbf1\mathbf1^T,\qquad
+ \kappa\ge\operatorname{sech}^4(6\beta_c)>0.}
+\]
+完整矩阵极化明确使用空间反演，不能只看三个自差分。单个方向差的接触系数是 \(2\kappa\)。未证明 \(\kappa\) 的子序列唯一性或实际 bond-field 的 Gaussian 律。正普通接触对严格分离的反射配对贡献为零。
+
+剩余 \(O(1)\) 范数问题有准确的实际谱形式：由固定 seed 的正 joint measure \(\mu_B(dE,dp)\)，小能量和动量质量
+\[
+ \mu_B\{\max(E,\operatorname{dist}_{\mathbb T^2}(p,0))
+                       \le\epsilon\}=O(\epsilon^\alpha)
+\]
+给 \(m(h_L)^2=O_h(L^{6-\alpha})\)；对一个固定非零非负有缓冲源，全尺度范数界也给反向谱质量界。故目标 \(O(1)\) 精确对应六次谱质量。已审本单元结论仅将旧 \(O(\epsilon^3)\) 加强成 \(o(\epsilon^3)\)。
+
+保留完整方向标签、立方对称、原生 Gaussian RP 与更强协方差衰减的 GFF Hessian 比较例满足
+\[
+ m_G(h_L)^2\sim c_hL,\qquad
+ \sum_qm_G(h_L\mathbf1_{\{x_1-x_2=q\}})^2=O_h(1).
+\]
+因此 ordinary covariance slicing 不能自动升级成 OS slicing。精确边界条件均值的方差也等于该发散范数；换成同一条件投影的另一个代表不能减少它。比较场不是实际 Ising 反例，也未排除不同 insertion 的优化。
+
+本批明确区分 outgoing、对称和中点源：前者与后两者的普通方差误差一般为 \(O(L^2)\)，对称源与中点源的误差为 \(O(1)\)。不能将只对中点源的较强上界原样赋给共同锚源。
+
+## 14. 同行新报告、研究方向与本批核验
+
+批内及集成前远端 main 为 f245ef496b4de1c8fba44871c6b1f1f2afa9163c；上一批实际提交为 dbc7941005a86ce988657042660e4ed1d69f283f。本单元原始 78 个远端 blob 没有被并行修改。
+
+论坛 unit 2 新回复报告更强的对称方向键协方差 Fourier 二阶余项，以及 \(O(N)\) 的对称/中点反射范数和 \(O(N^2)\) 的共同锚范数。其完整证明在回复中标作未同步；按报告提交取正文返回不可得。这里准确记录这项更强报告，不把未读全文纳入证明依赖，也不宣称本单元的较弱 little-\(o\) 是其他路线目前的最佳结果。报告中可自含复核的奇偶方差引理另行重建、独立审查并归功。详见 [论坛记录](../work/forum-record.md)。
+
+本轮方向判断：将后续非高斯投入集中在 §12 的原源热响应或正分数阶融合输入，以及 §5 的真实 mixed-response 优势；§13 的正接触不能替代这些估计。方向键二阶协方差仍保留精确谱检查和 source-location 校准，等同行完整证明可读后审查其更强速率。§10 的分离点接口用于把固定几何证据可靠地传到实际格点；其微观退化不被隐藏成 OPE 结论。
+
+五条新主证明均完成非作者复核。仅对强切口几何新增 99 个精确有理例，没有重跑旧枚举；误差方向、接触与反射、原源权重、辅助盒与原状态、全尺度与子序列、复解析共同常数均保存书面审查。第六批高阶来源撤回及 Lee–Yang 修复保持生效。检查范围、固定来源和逐文件哈希见 [检查说明](../check/README.md) 与 [第七批快照](../check/batch-7-manifest.json)。
+
+原始目标依然是固定纯幂、全序列、非高斯并满足全部 Möbius 量词的确切临界场；本批没有解决其中的尺度唯一性、纯幂幅度、实际严格四点或特殊共形变换。
+
+### 发布前的并行更新
+
+最终准备提交时 main 已前进到 5c46068ac7cd184473d793b8c015d3e9ac43f628，含3.3.2、3.3.3、3.3.5共39个并行路径变化，本单元原78个 blob 仍未改变。已对新有限磁源倾斜、增长奇源 IIC 运输及实际键/热响应作分支只读筛查，根任务另读新报告和相关原始定理；完整范围见 [late-peer-screen.md](../work/late-peer-screen.md)。
+
+尤其3.3.3已从固定观察窗推进到 \(N^\delta\)、\(\delta<1/108\) 的奇源局部 IIC 比较，不能再归为固定窗口成果。其任意远端几何允许未来正源平均，尚须补两近端偶部门、原权重与固定物理热尺度。3.3.5的 \(N^{-2}\) 热窗口只消去 traceless 方向差、保留 scalar trace；3.3.2的完整磁源静态算子尚缺有符号尺度 forcing 的积分控制。有限筛查未改变本批严格四点缺口结论，也不构成对全部新历史依赖的认证。

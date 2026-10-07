@@ -1,5 +1,7 @@
 # Critical overlap domains and the remaining fourth-defect gap
 
+> 第七批接续：[deletion-transfer.md](deletion-transfer.md) 复核原源权重的 annealed deletion 正矩阵，并建立分数阶偶响应与实际第四缺口的定量桥及热响应饱和判据。本文几乎处处 overlap 唯一性继续有效，但其固定窗口边缘估计不能直接改成该增长源重加权律下的一致速率。
+
 Research date: 2026-10-07. This note concerns the specified infinite-volume free, zero-field, nearest-neighbor Ising state on \(\mathbb Z^3\) at \(\beta_c\). Its additional structural conclusion is almost-sure **uniqueness of the zero-field Gibbs state on each of the two overlap-induced graphs at coupling \(2\beta_c\)**. It follows from an exterior-uniform finite comparison and the established vanishing of the original-temperature critical plus magnetization.
 
 The finite comparison is reconstructed from the peer unit's committed proof, with precise attribution below. The peer already proved selected-free full-overlap disintegration, finiteness of the colored FK clusters, and fixed-source saturation of the overlap certificate. Those conclusions are not new results of this note. The extra step here controls the *extremal plus state on the random induced graph itself*, then uses the standard extremal-state squeeze. A peer status warning quarantines a stronger random-domain uniqueness assertion in a recovered historical capsule; that capsule is not available at the pinned tree and is not a premise of this proof.

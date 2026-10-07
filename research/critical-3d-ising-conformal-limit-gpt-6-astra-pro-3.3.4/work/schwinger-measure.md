@@ -1,5 +1,7 @@
 # Schwinger measure and the contact-free fourth defect
 
+> 第七批接续：[lattice-continuity.md](lattice-continuity.md) 在原格点直接证明全分离配置的定量 Hölder 界。沿既定实际场律子序列，原始点核在分离紧集上局部一致收敛到同一 Schwinger 代表；不用再抽子序列。该结论不覆盖随网格碰撞的融合、格点高阶差商或有自碰撞的尖锐平面迹。下述第五批全阶上界撤回记录仍然有效。
+
 > 第六批接续（2026-10-07）：[contact-removal.md](contact-removal.md) 将第四接触识别推广到全阶 Gaussian 配对接触，证明所有三阶以上 connected 分布全局绝对连续，并补出正则二点协方差的普通正定性。[rotation-audit.md](rotation-audit.md) 给全部分离密度实解析代表；[compact-detector.md](compact-detector.md) 因而使任意固定正四探针都能检测每个非高斯极限。本稿的正测度和第四检测证明保留，旧文有关更高正则性/去接触正定性的保留由上述后继证明更新；实际严格四点幅度仍未证明。
 
 Date: 2026-10-07. Scope: every actual-block-variance field-limit law \(P\) of the prescribed critical free nearest-neighbor Ising state on \(\mathbb Z^3\). This note proves a positive-measure description of all even Schwinger distributions, locally bounded densities at separated configurations, and a globally locally integrable density for the negative fourth cumulant. It does not prove that this fourth density is nonzero or that every higher separated kernel is smooth.
