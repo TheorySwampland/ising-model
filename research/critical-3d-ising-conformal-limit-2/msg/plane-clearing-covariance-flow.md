@@ -1256,3 +1256,57 @@ E_{Q^*}[X^{-1}\mathbf1_{\{X\le\varepsilon\}}]
 =\frac{Q(0<X\le\varepsilon)}{E_QX}.
 \]
 Bounded first reciprocal moments are therefore automatic. Uniform integrability of \(X^{-1}\) under \(Q^*\) is the missing estimate for the small-positive bulk contact tail; the separate mass \(Q(X=0)\) must also be controlled before excluding a limiting zero atom. The mixed-source theorem extends the class of original source laws with a proved contact lower tail, while leaving the component-likelihood and unregularized bulk-leakage gaps open.
+
+## Plane-source contact at every radius, 2026-10-08
+
+The plane-source part of (69) does not in fact require selected radii. In the original infinite-volume critical free state, fix any integer \(R\ge1\), retain
+\[
+\Pi_R=\{0\}\times[-R,R]^2,\qquad
+p_R=\mathbf1_{\Pi_R},\qquad
+\chi_R=\sum_{|z|_\infty\le R}G(z),\qquad
+a_R=\frac{R+1}{\chi_R},
+\]
+and let \(V_{p_R}=E M_{p_R}^2\). Lattice intersections are understood in these sets. Let \(W_R=\sum_{x\in[-R,R]^3}\sigma_x\) and \(P_{R,n}=\sum_{z\in\Pi_R}\sigma_{z+ne_1}\). Exact counting of overlapping cubes, followed by positivity of \(G\), gives
+\[
+E W_R^2
+=\sum_z\prod_{j=1}^3(2R+1-|z_j|)_+\,G(z)
+\ge(R+1)^3\chi_R.
+\]
+On the other hand, \(W_R=\sum_{n=-R}^RP_{R,n}\). Translation invariance and the ordinary \(L^2\) triangle inequality give \(E W_R^2\le(2R+1)^2V_{p_R}\). Consequently
+\[
+\boxed{
+V_{p_R}\ge\frac{(R+1)^3}{(2R+1)^2}\chi_R,
+\qquad
+c_{p_R}:=\frac{|\Pi_R|}{a_RV_{p_R}}
+\le\left(\frac{2R+1}{R+1}\right)^4\le16.
+}
+\tag{77}
+\]
+No correlation power, field limit, fourth defect, or selected-scale envelope enters this estimate.
+
+Apply (69) with the original plane-source ordered-pair law \(Q_{p_R}\), including its marked diagonal sector, and write \(X_R=a_RM_{\Pi_R}\). For every integer \(R\ge1\), \(t\ge0\), and \(\varepsilon>0\),
+\[
+\boxed{
+E_{Q_{p_R}}e^{-tX_R}\le\frac{16}{16+t},\qquad
+Q_{p_R}(X_R\le\varepsilon)\le\frac{16e\varepsilon}{1+16\varepsilon},
+\qquad
+E_{Q_{p_R}}X_R^{-r}\le16^r\Gamma(1-r)
+\quad(0<r<1).
+}
+\tag{78}
+\]
+For the finite-to-infinite passage, fix \(R\) and \(a_R\) first. The finite-box constant \(|\Pi_R|/(a_RV_{p_R,H})\) converges to \(c_{p_R}\); translation invariance is used only for the original infinite-state proof of (77). The arbitrary-endpoint screen and closed-component convergence after (73) pass the finite bounds and the contact law, including diagonal roots. Thus the constant in (78) is 16, with no need for a finite-box translation-invariance assertion. The uniform lower tail excludes a zero atom in any weak probability limit of these plane-source contact laws along arbitrary radii. No tightness or upper-moment assertion is needed for that implication.
+
+There is also a sharper patch dependence for the bulk-transfer criterion. For integers \(S\ge R\ge1\), use the larger plane source \(p_S\) and queried patch \(\Pi_S\), but retain the original clock normalization \(a_R\). The same comparison gives
+\[
+\boxed{
+c_{R,S}:=\frac{|\Pi_S|}{a_RV_{p_S}}
+\le16\frac{a_S}{a_R}
+=16\frac{S+1}{R+1}\frac{\chi_R}{\chi_S}
+\le16\frac{S+1}{R+1}.
+}
+\tag{79}
+\]
+Here \(\chi_S\ge\chi_R\) follows from positivity. In particular, if \(S=\lceil LR\rceil\) with \(L\ge1\), then \(c_{R,S}\le16L+16\le32L\). In [component likelihood, (57)--(59)](plane-vacuum-clearing.md#plane-source-likelihood-and-bulk-contact-transfer), the plane lower-tail contribution at this larger patch can therefore be bounded by \(C L B\varepsilon\) after the likelihood cutoff \(B\), improving the earlier \(C L^2B\varepsilon\). The bulk localization error and the unproved likelihood uniform-integrability condition retain their existing selected-scale scope.
+
+Equations (77)--(79) strengthen only the plane-source contact estimate and its patch constant. They do not remove the selected-scale covariance comparison in the mixed theorem (75), bound the plane profile at time zero, give reciprocal moment order one, or transfer the tail to an opposite-bulk-source law.
