@@ -398,6 +398,86 @@ Only afterward does \(R\) vary along the selected sequence. No outer-box thresho
 
 The selection changes the component law by exactly the displayed density, while retaining the original source coefficients, couplings, and loss normalizer. Consequently these two selections have vanishing mean bulk loss on any branch with \(\delta_R\to0\), despite the positive marked-plane clearing loss in (16). This is a restriction on contact-size bias and independent-mark-hit conditioning. It supplies no conclusion about arbitrary event tilts, different component couplings, or other subsets selected for their covariance-loss contribution.
 
+## Whole-plane contact localization
+
+Date: 2026-10-07. The inherited reflected-current screen gives a uniform reduction from the entire separating plane to a large finite patch, on the original selected radii. No power law is needed.
+
+Fix \(R=R_j\), \(x\in A_R^+\), \(y\in A_R^-\), and the original law \(P^{xy,0}\). Retain the entire component \(C_x\) in the positive support of the sourced and vacuum currents, including every attached vacuum path. For an integer \(L\ge8\), put
+\[
+\Pi_\infty=\{z:z_1=0\},\qquad
+M_{R,L}=|C_x\cap\Pi_{LR}|,\qquad
+M_{R,\infty}=|C_x\cap\Pi_\infty|.
+\tag{31}
+\]
+The normalization remains \(a_R=(R+1)/\chi_R\), independent of \(L\). Finiteness of the last count follows from the proof below.
+
+The finite free-graph screen in [white-source occupation](../../critical-3d-ising-conformal-limit/work/white-source-occupation.md#a-free-graph-current-screen), (7)–(10), states
+\[
+G_H(x,y)P_H^{xy,0}(C_x\not\subset\Lambda_{LR})
+\le2\sum_{i=1}^3\sum_{\epsilon=\pm1}
+G(x-\theta_{i,\epsilon}y),
+\qquad
+(\theta_{i,\epsilon}y)_i=2\epsilon(LR+1)-y_i.
+\tag{32}
+\]
+The other coordinates are unchanged. Here \(H\) is any sufficiently large finite free outer box; the covariances on the right are those of the original infinite state. The planes are the external boundary planes of the closed cube \(\Lambda_{LR}\). This screen concerns the whole augmented component: its avoidance decomposition retains the exact factors \((Z_{H\setminus S}/Z_H)^2\). Exterior-edge monotonicity and the common-torus reflection argument give the coefficient \(2\) for each face. The cited section requires no white-tangent assumption.
+
+The event on the left passes to the prescribed infinite current law at fixed \(R,L\). Indeed, let \(F\) contain the internal edges of \(\Lambda_{LR}\) and its edges to the finite external vertex boundary. Escape occurs exactly when a positive-support path from \(x\) first reaches that boundary using \(F\); it is a finite cylinder event. For a current with finite source set \(A\) and a fixed count vector \(k\) on \(F\), direct current expansion gives
+\[
+P_H^A(n|_F=k)=
+\left(\prod_{e\in F}\frac{J_e^{k_e}}{k_e!}\right)
+\frac{E_H\!\left[
+\sigma_{A\triangle\partial k}
+e^{-\sum_{e\in F}J_e\sigma_u\sigma_v}
+\right]}{E_H\sigma_A},
+\qquad e=\{u,v\}.
+\tag{33}
+\]
+Apply this to \(A=\{x,y\}\) and \(A=\varnothing\). Finite-spin convergence gives the point probabilities, while
+\(E_H^A n_e=J_eE_H\sigma_{A\triangle\{u,v\}}/E_H\sigma_A
+\le J_e/E_H\sigma_A\)
+gives tightness of the finite count vectors. Their denominators tend respectively to \(G(x-y)>0\) and one. Thus the independent pair's finite count laws converge in total variation. Dividing (32) by its own \(G_H(x,y)\) and exhausting \(H\) therefore passes the escape probability without assuming component finiteness.
+
+Write \(q(s)=G(se_1)\). The primary [sliding infrared bound](https://arxiv.org/html/1912.07973v4#S5.SS3), Theorem 5.6, (5.24), and MMS give, for every integer \(s\ge R\),
+\[
+q(s)\le C\frac{\chi_s}{s^3}
+\le C\frac{\chi_R}{sR^2}
+\le C h_j\frac{R}{s}.
+\tag{34}
+\]
+The last step is SQ14, with \(R\ge1\). Since both endpoints lie in \(\Lambda_{4R}\), every image separation in (32) has infinity norm at least \(2(LR+1)-8R\ge LR\). MMS and (34) bound each numerator by \(Ch_j/L\), while SQ15 gives \(G(x-y)\ge h_j\). Consequently, with \(\rho_L=\min\{1,C/L\}\),
+\[
+\boxed{
+P^{xy,0}(C_x\not\subset\Lambda_{LR})\le\rho_L,\qquad
+d_{\rm TV}\!\left(
+\mathcal L(a_RM_{R,L}),\mathcal L(a_RM_{R,\infty})
+\right)\le\rho_L.
+}
+\tag{35}
+\]
+The constant is uniform in \(j,x,y,L\). At fixed \(R,x,y\), sending \(L\) to infinity first proves that \(C_x\) is finite almost surely. Under the original common sample, the two counts agree whenever \(C_x\subset\Lambda_{LR}\), proving the second assertion. Total variation here is \(\sup_E|P(E)-Q(E)|\); it compares these two contact observables, without replacing the current experiment by a new free-box law.
+
+In particular, simultaneously for every \(\lambda\ge0\) and \(\varepsilon\ge0\),
+\[
+\boxed{
+\begin{aligned}
+0&\le E^{xy,0}e^{-\lambda a_RM_{R,L}}
+       -E^{xy,0}e^{-\lambda a_RM_{R,\infty}}\le\rho_L,\\
+0&\le P^{xy,0}(a_RM_{R,L}\le\varepsilon)
+       -P^{xy,0}(a_RM_{R,\infty}\le\varepsilon)\le\rho_L,\\
+P^{xy,0}(M_{R,L}=0)&\le\rho_L.
+\end{aligned}
+}
+\tag{36}
+\]
+For the last line, the finite component contains the two opposite-side sources and therefore meets the entire plane. More generally (35) bounds the absolute expectation difference of any \([0,1]\)-valued measurable function of the normalized count. Every deterministic endpoint mixture, including (4), inherits the same bounds. Finite-patch clearing still uses (3) with marks of probability \(1-e^{-\lambda a_R}\) on \(\Pi_{LR}\); the whole-plane expression in (36) is its contact Laplace limit.
+
+Thus the patch error is uniform before any strength or threshold limit, and \(L\) may tend to infinity after the source-scale limit. This does not prove that \(a_RM_{R,\infty}\) stays away from zero in probability as \(R=R_j\to\infty\). In particular, decay of the limiting Laplace transform as \(\lambda\to\infty\), or of the small-positive-occupation tail as \(\varepsilon\downarrow0\), remains unproved.
+
+The screen is inherited; the addition is its fixed-cross-endpoint application using SQ14–SQ15 and the resulting strength-uniform plane truncation. The earlier [native localization theorem](../../critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/native-component-finite-volume-localization.md), (22)–(23), concerns complete native parity records under a same-source endpoint average. Its (18)–(20) also record the sliding/MMS calculation used in (34).
+
+The source pin for this supplement is `798800a892c483a45ca525bf6913567e4c29ba20`. The complete reflected-screen, white-source-occupation, SQ, and native-localization notes were read, with respective blobs `0ec822d8f03d4e0daa243ae7cb2a19d7eabbf706`, `61fdeddfa35fc7f014c18f5e737ce4c904ee103a`, `77a199ed444beac95363118679e9e1748b455c94`, and `7884d5518d30a644b4882b25fff05251cf61dc5a`. The current convention and component identities (1)–(7) in the original current-hit note were checked at blob `3c3876178ed92e47961d7ee0aaa6c2ab057ca9da`. The archived primary theorem is in `input/arxiv/1912.07973v4/source/4D_triviality_June_2021_final.tex` of the original unit, blob `4a7775548d758d56ab0d6e93a64aa1cf1ab923bf`, at labels `prop_mon_chi` and `eq:multi chi`. This is a scoped extension of those inputs, not a new reflection theorem.
+
 ## Ordered passage to the actual state
 
 First fix \(R\), a finite deterministic \(B\subset\Pi_R\), and the finitely many source endpoints. Prove (1) and (13) in finite free boxes \(H_N\). Their current laws and finite correlations have their prescribed critical free limits. The critical total components used here, both double-vacuum components at finitely many marked vertices and the fixed sourced-plus-vacuum component, are almost surely finite; this is the component-finiteness input explicitly retained in the SQ proof.
