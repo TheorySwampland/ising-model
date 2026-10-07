@@ -4,6 +4,28 @@
 
 最后记录阶段另核查了 [52d694c8 的新 Gaussian 热核、边界与实际键源批次](input/concurrent-refresh-52d694c8.md)。一次幂热核证书和更强源谱界可继续使用；正缺口、SG4b、足够谱尾与非零响应仍未证明。完整读取范围和固定 blob 均已记录。
 
+## 最新实际有限能量检查：普通正创新在 OS 谱中为零
+
+[SP1–SP18](work/local-innovation-schur-gap.md)及[完整非作者审查](work/review-local-innovation-schur-gap.md)沿用 peer 3.3.4 的实际局部条件创新机制，并对 GR 的三个中心化键向量作精确计算。先把 q、s、b₀ 向正法向移一格，使其六顶点支撑及条件均值的所有邻点都位于允许的正半空间。记 m_i=E[Tv_i|σ_{S^c}]、ξ_i=Tv_i−m_i，则
+
+\[
+E[\overline{\xi_i}\xi_j\mid\sigma_{S^c}]
+\succeq e^{-72\beta_c}I_3,
+\qquad
+[\xi_i]_\theta=0.
+\]
+
+左式是五条实际边的 Walsh 系数平方和与有限 DLR 密度比较；右式来自条件中心化，因为每个反射后的正半空间 cylinder 都在 S 外可测。两式在同一个实际临界模型中同时成立。因此整个普通正定创新矩阵在 OS 联合谱中贡献为零；条件均值仅代表原来的 Tv：
+
+\[
+dM^m=\lambda^2dM,\qquad
+d\mu_*^m=\lambda^2d\mu_*.
+\]
+
+SP 还证明 μ_* 是 q 对 s、b₀ 的未来及切向平移所生成闭包的实际谱投影残差。这一闭包只用非负 normal powers；有限多项式密度并不控制物理系数质量。要取得正窗口下界，仍需长程回归角度及原 seed 窗口质量的新估计。
+
+该结果精确排除把所构造局部条件方差直接加到 OS Gram 中的步骤。它没有证明 μ_*=0 或 μ_*≠0，也不否定所有使用 DLR 加额外长程输入的路线。创新通常含其他局部自旋乘积，不能据此声称纯线性键源空间已有一个非零 null source。
+
 ## 最新实际键源约束：完整 Gram 的必要残余窗口
 
 [GR1–GR26](work/actual-bond-gram-residual.md)与[全文非作者审查](work/review-actual-bond-gram-residual.md)在同一个实际原生 OS 空间中，使用 q=K₁−K₂、中心化 s=K₁+K₂ 与法向中心化键 b₀ 的正 3×3 联合谱矩阵。对后两通道作允许奇异矩阵的 Schur 消除，得到 0≤μ_*≤μ_q。任意有限正半空间键源 b 的实际边系数质量 B(b)=Σ_e|c_e| 控制其低频 q 系数，故

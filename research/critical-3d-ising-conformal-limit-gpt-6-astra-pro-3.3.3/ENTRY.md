@@ -14,6 +14,8 @@
 
 ### 补充背景
 
+2026-10-07 [实际局部创新与谱余量 SP1–SP18](work/local-innovation-schur-gap.md)及[全文非作者审查](work/review-local-innovation-schur-gap.md)进一步检查 GR 的有限能量入口。覆盖三个实际键 seed 的六顶点条件创新满足逐外部配置 Γ^ξ≥e^{−72β_c}I₃，但同一创新在原生 OS 及全部联合谱中严格为零；条件均值的矩阵谱与 Schur 余量仅为原量乘 λ²。普通正定创新不能直接提供实际谱下界。另已准确识别 μ_* 为 q 到 s、b₀ 全部未来／切向平移闭包的带限投影距离；尚无所需长程角度、正谱质量或有限源预算。
+
 2026-10-07 新的实际键源结果是[三通道反射 Gram 残余 GR1–GR26](work/actual-bond-gram-residual.md)及[全文非作者复核](work/review-actual-bond-gram-residual.md)。对真实 q、中心化切向和 s、法向键 b₀ 的同一 native 联合谱，构造正 Schur 残余 μ_*。若有限物理键源以成本 CR²/χ_R 达到 R⁻¹ 逼近，其残余原函数在 ε_R=c√χ_R/R 窗口必须 ≤CR⁻²；SQ 选定窗口进一步要求八次／十二次幂上界。交换对称的 scalar-bond 滤波与目标严格正交，不能帮助逼近。这里没有证明 μ_* 非零，也没有否定一般各向异性键源方案；GP 的 Dirichlet 上方法障碍保持其单独范围。
 
 2026-10-07 最新推进是[完整稀疏微观线性预测 SM1–SM31](work/sparse-mask-complete-linear.md)及[全文非作者复核](work/review-sparse-mask-complete-linear.md)。在 (P)、同序列 (R)、1<p<2 下，每个随机 mask 分别优化、允许系数依赖其全部几何的真实线性能量，严格趋于连续 noisy-trace resolvent 值 Q_α。有限能量使所有观察子矩阵一致正定；独立 mask 的随机离散求和误差经原格点平面 ΣG²<∞ 消失。它补上 WN 原先保留的线性识别缺口，使三测试立方证书在条件 A>0 时严格超过完整微观线性基准；仍未识别全部非线性 posterior、消去隐藏能量或证明实际 A>0。
