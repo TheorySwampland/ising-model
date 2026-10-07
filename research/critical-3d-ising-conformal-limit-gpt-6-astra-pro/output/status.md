@@ -33,18 +33,25 @@ Current obligations, source qualifications, claim dependencies and route decisio
 * The low-branch-density class has vanishing original likelihood entropy and vanishing bulk probability. Its high-density complement carries asymptotically full bulk mass, but the needed count entropy is unproved. The relaxed all-tree divergence is a failure of that upper-majorant method only.
 * Peer complete cubic assembly is no longer pending under its explicit P, R and fixed actual-law hypotheses. These hypotheses and a nonzero mixed fourth amplitude remain unproved. The accepted-history entropy and the own count entropy remain different measures.
 * All-scale positive Schwartz defect comparability changes scalar normalizers only. Weighted-clock lower tails concern source occupation, not central-plane counts; their direct soft-plane removal and stopping-horizon combination do not close the original gain.
+* CG/RT prove actual-law full-mask trial calibration without P/R assumptions; the older BG additive error is no longer a current obstruction for that construction. Their trial upper bounds do not upper-bound full cubic or posterior optima. BL preserves declared target conditional laws at small fixed strength; PS remains too weak at the growing plane horizon.
 
 ## Current route
 
 **Active:** Original bulk-source count transfer and the physical non-Gaussian fourth-defect gap
 
-**Next:** At each fixed L, target H_dense=sum mu_dense(k) log_+(mu_dense(k)/q_k)=o(log(1/delta_R)) on selected delta_R->0 branches. Here q is the unchanged original plane count law and mu_dense the original positive-contact bulk submeasure on B(S)>epsilon_*(|S|-1). C and LB prove its equivalence to the full count rate and exclude the complementary family. Keep the original a_R, profiles, variance, diagonals and outer-volume-before-R-before-L order. By adopted SD3-SD8, the logarithm can equivalently use the complete Gaussian-source B_R, without changing any current law. A positive physical or nonlinear/Schur gap remains necessary to turn conditional recovery into non-Gaussianity.
+**Next:** At each fixed L, target H_dense=sum mu_dense(k) log_+(mu_dense(k)/q_k)=o(log(1/delta_R)) on selected delta_R->0 branches. Here q is the unchanged original plane count law and mu_dense the original positive-contact bulk submeasure on B(S)>epsilon_*(|S|-1). C and LB prove its equivalence to the full count rate and exclude the complementary family. Keep the original a_R, profiles, variance, diagonals and outer-volume-before-R-before-L order. By adopted SD3-SD8, the logarithm can equivalently use the complete Gaussian-source B_R, without changing any current law. A positive physical or nonlinear/Schur gap remains necessary to turn conditional recovery into non-Gaussianity. The full-bulk observation coordinate may now use CG/RT without the older relative baseline error; its calibrated gain is still proportional to B_R^2. F5 gives the compatible complete-posterior sandwich, not a positive lower amplitude independent of B_R.
 
 **Challenger:** Global same-positive-source independent full-augmented/full-augmented meeting A_w<=2delta_w. The accepted-history identity mu=1_disjoint W^2P gives h-r<=2J with J=int log W dmu; J<=h/4 would suffice, but is unproved. The two-component accepted J and one-component plane/bulk count entropy have no established common change-of-law channel. Fixed-root IIC overlap still needs the original growing-root/partner transfer or a positive fixed-heat-scale bracket.
 
 **Parked:** After these auxiliary batches, stop further fixed-topology enumeration and relaxed all-tree decoration: LB27 shows that its exact backbone factor 5t^(2-q) is >=1 at q=1 and >1 at q>1. The soft-plane weighted-clock removal is also explicitly vacuous. Further work must control actual high branch-density geometry/plane contacts/exterior compensation or obtain a physical positive response. Bare source-mass tails, total clearing loss, linear recovery and defect-normalized first corrections do not supply that amplitude. O1/O2/O4/O5 retain their independent gaps.
 
 ## Current proof map
+
+### Current actual-law peer interfaces and the same-bulk posterior sandwich
+
+CG/RT remove the old relative self-source trial calibration gap; F5 combines compatible complete-bulk scores. BL has a stronger declared-target conditional-law scope, while its useful small intensity does not cover the growing plane horizon. All positive original amplitude and count-entropy gaps remain.
+
+[Proof](../work/current-main-physical-gap-audit.md) | [Source record](../input/sources/current-main-physical-gap-audit.json). published written derivation; the new F5/F6 interfaces have a separate independent review, with exact peer snapshots and bounded inherited-input scope
 
 ### A fixed positive branch-density budget and the exact all-tree method boundary
 

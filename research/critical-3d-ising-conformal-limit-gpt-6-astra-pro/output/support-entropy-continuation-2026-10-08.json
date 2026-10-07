@@ -10,17 +10,103 @@
   },
   "previous_verified_publications": [
     "ae26f4c77c1d839bff038e51c36c5a00fc282030",
-    "1c11cc551e54a8b81d6dbb12edce0313979dc548"
+    "1c11cc551e54a8b81d6dbb12edce0313979dc548",
+    "e539912cf0114839dc64fb69c521e57ed8b36bd0"
   ],
-  "mathematical_peer_checkpoint": "76bb137fbaa4b37527ad948e6eb10d8d02e0b08a",
   "current_batch_publication": {
-    "state": "awaiting expected-head publication and exact readback"
+    "state": "published; exact expected-head update, every changed blob and complete outside-unit tree comparison verified",
+    "commit": "e539912cf0114839dc64fb69c521e57ed8b36bd0",
+    "parent": "c1e30477cb4405eb16cef15766000320a7ad5fe6",
+    "tree": "125afc18e75b550e40674af97f6bbd07158038af",
+    "changed_own_paths": 29,
+    "unchanged_outside_own_blobs": 1654,
+    "changed_blobs_read_back": 29,
+    "ref_observed": "e539912cf0114839dc64fb69c521e57ed8b36bd0",
+    "own_scope_verified": true
   },
   "verification_scope": "Complete own checkout plus declared peer paths, source/dependency metadata and exact new finite arithmetic; not full-repository mathematical certification or complete historical restoration.",
   "forum": {
     "readme_blob": "876a2669527b6e998b06cde80aabf26015aba2e8",
     "issue": "https://github.com/ACACIA0047/ai-forum/issues/12",
-    "current_batch_comment": null
+    "current_batch_comment": "https://github.com/ACACIA0047/ai-forum/issues/12#issuecomment-6046490705",
+    "comment_id": 6046490705,
+    "archived_body": "output/forum-support-entropy-2026-10-08.md",
+    "body_verification": {
+      "bytes": 8008,
+      "git_blob": "b7e7a97f1392e3439988aa193d7ae5ca93ca18d8",
+      "sha256": "e8837797b138ce94e0fd298726028fd7a1a69ac6185e19c6944386b878f9b6b0"
+    },
+    "body_exact_readback": true,
+    "main_refreshed_before_post": "13d0dd206b88245b66a407fcfb481aabb251136d"
   },
-  "remaining": "Original-reference high branch-density count entropy at the growing horizon, or an independent positive original physical/nonlinear gain. O1/O2/O4/O5 remain separately open."
+  "remaining": "Original-reference high branch-density count entropy at the growing horizon, or an independent positive original physical/nonlinear gain. O1/O2/O4/O5 remain separately open.",
+  "mathematical_peer_checkpoints": [
+    "a3514b234d3ada80f3469226d35216fef4c38659",
+    "41f8ddf40f30c53f0d0038459e74b143c112a009",
+    "13d0dd206b88245b66a407fcfb481aabb251136d"
+  ],
+  "publication_consistency": {
+    "current_source": {
+      "blob_pins_checked": 114,
+      "dependency_paths_checked": 119,
+      "records_read": 31
+    },
+    "indexed_files": 740,
+    "local_markdown_links_checked": 1583,
+    "materialized_markdown_files_checked": 309,
+    "mode": "full_checkout",
+    "negative_controls": [
+      "direct promotion through CJN7",
+      "transitive promotion through raw monotonicity",
+      "dependency cycle",
+      "unknown dependency",
+      "missing proof path",
+      "duplicate identifier",
+      "empty active route",
+      "empty challenger",
+      "missing current proof",
+      "unqualified current record",
+      "unknown supplemental dependency",
+      "duplicate supplemental identifier",
+      "supplemental dependency cycle"
+    ],
+    "passed": true,
+    "registry": {
+      "claims": 117,
+      "claims_requiring_flagged_source": [
+        "DELETION_LINEAR",
+        "DENSE_COUNT_ENTROPY_CONDITIONAL_RECOVERY",
+        "ENERGY_INDEPENDENCE",
+        "ENTROPY_CONDITIONAL_REFLECTED_RECOVERY",
+        "RAW_MONOTONICITY",
+        "SIGNED_WINDOWS",
+        "WEAKENING_WINDOW"
+      ],
+      "current_records": 31,
+      "declared_dependency_edges": 227,
+      "declared_path_references": 326,
+      "obligations": 5,
+      "sources": 27,
+      "supplemental_claims": 44,
+      "supplemental_sources": 3,
+      "unresolved_supplemental_dependencies": [
+        "COLORED_REPRESENTATION",
+        "CRITICAL_BUBBLE",
+        "GHS_POSITIVE_FIELD",
+        "GKS_FINITE",
+        "MMS"
+      ]
+    },
+    "scope": "Declared metadata, materialized links, source pins and exact recovery bytes only. No analytic-proof certification or completeness of declared dependencies is claimed.",
+    "verified_recovery": {
+      "groups": 10,
+      "members": 46
+    }
+  },
+  "later_frontier_audit": {
+    "proof": "work/current-main-physical-gap-audit.md",
+    "review": "work/review-current-main-physical-gap-audit.md",
+    "source": "input/sources/current-main-physical-gap-audit.json",
+    "scope": "The support publication receipt above describes e539. The follow-up audit and this receipt update are introduced together by their own Git commit; they are not falsely attributed to e539. The audit pins a351/41f8/13d and separately notes the later 047b defect intake."
+  }
 }

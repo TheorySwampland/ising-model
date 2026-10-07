@@ -1,12 +1,12 @@
 # Artifact catalogue
 
-Generated from the actual unit tree: 740 files. Inclusion indicates availability, not proof certification.
+Generated from the actual unit tree: 751 files. Inclusion indicates availability, not proof certification.
 
 [Research entry](ENTRY.md) | [Current status](output/status.md) | [Research registry](input/research-plan.json)
 
 Pending bundle members are described in the [recovery guide](input/recovery/README.md); they are not installed proof bodies.
 
-## Derivation and working note (176)
+## Derivation and working note (177)
 
 * [work/adaptive-overlap-defect-certificates.md](work/adaptive-overlap-defect-certificates.md)
 * [work/all-strength-gaussian-posterior.md](work/all-strength-gaussian-posterior.md)
@@ -52,6 +52,7 @@ Pending bundle members are described in the [recovery guide](input/recovery/READ
 * [work/cubic-nonlinear-excess.md](work/cubic-nonlinear-excess.md)
 * [work/cubic-spatial-threshold.md](work/cubic-spatial-threshold.md)
 * [work/current-colored-variance-capture.md](work/current-colored-variance-capture.md)
+* [work/current-main-physical-gap-audit.md](work/current-main-physical-gap-audit.md)
 * [work/cycle-budget-variance-capture.md](work/cycle-budget-variance-capture.md)
 * [work/cycle-cover-common-source.md](work/cycle-cover-common-source.md)
 * [work/cycle-cut-contact-stability.md](work/cycle-cut-contact-stability.md)
@@ -327,12 +328,19 @@ Pending bundle members are described in the [recovery guide](input/recovery/READ
 * [checks/check_wired_source_brackets.py](checks/check_wired_source_brackets.py)
 * [checks/restore_handoff_sources.py](checks/restore_handoff_sources.py)
 
-## Input and decision registry (7)
+## Input and decision registry (14)
 
 * [input/certificate/cube-star-margin-recipe.json](input/certificate/cube-star-margin-recipe.json)
 * [input/certificates/overlapping-square-separator.json](input/certificates/overlapping-square-separator.json)
 * [input/dss-binary-bochner-source.json](input/dss-binary-bochner-source.json)
 * [input/forum-ising-3-3-1-2026-10-07.md](input/forum-ising-3-3-1-2026-10-07.md)
+* [input/peer-audits/13d0-posterior-scope-audit.md](input/peer-audits/13d0-posterior-scope-audit.md)
+* [input/peer-audits/13d0-posterior-source/manifest.json](input/peer-audits/13d0-posterior-source/manifest.json)
+* [input/peer-audits/a351-defect-and-conditioned-prediction-audit.md](input/peer-audits/a351-defect-and-conditioned-prediction-audit.md)
+* [input/peer-audits/a351-source-survey-pins.json](input/peer-audits/a351-source-survey-pins.json)
+* [input/peer-audits/covariance-row-pruning-audit.md](input/peer-audits/covariance-row-pruning-audit.md)
+* [input/peer-audits/new-batch22-a351-independent-audit.md](input/peer-audits/new-batch22-a351-independent-audit.md)
+* [input/peer-audits/new-batch23-41f8-independent-audit.md](input/peer-audits/new-batch23-41f8-independent-audit.md)
 * [input/problem.md](input/problem.md)
 * [input/provenance.json](input/provenance.json)
 * [input/research-plan.json](input/research-plan.json)
@@ -360,7 +368,7 @@ Pending bundle members are described in the [recovery guide](input/recovery/READ
 * [input/recovery/payload-17.b64](input/recovery/payload-17.b64)
 * [input/recovery/unavailable-rooted-contact.json](input/recovery/unavailable-rooted-contact.json)
 
-## Proof review (89)
+## Proof review (90)
 
 * [work/review-annealed-charge-trace.md](work/review-annealed-charge-trace.md)
 * [work/review-annealed-deletion-response.md](work/review-annealed-deletion-response.md)
@@ -382,6 +390,7 @@ Pending bundle members are described in the [recovery guide](input/recovery/READ
 * [work/review-covariance-inflation.md](work/review-covariance-inflation.md)
 * [work/review-cube-star-margin-and-block-tree.md](work/review-cube-star-margin-and-block-tree.md)
 * [work/review-current-colored-capture.md](work/review-current-colored-capture.md)
+* [work/review-current-main-physical-gap-audit.md](work/review-current-main-physical-gap-audit.md)
 * [work/review-cycle-cover-common-source.md](work/review-cycle-cover-common-source.md)
 * [work/review-cycle-cut-contact-stability.md](work/review-cycle-cut-contact-stability.md)
 * [work/review-cycle-syndrome-information.md](work/review-cycle-syndrome-information.md)
@@ -492,7 +501,7 @@ Pending bundle members are described in the [recovery guide](input/recovery/READ
 * [work/thermal-window-ledger.md](work/thermal-window-ledger.md)
 * [work/transitive-thermal-ledger.md](work/transitive-thermal-ledger.md)
 
-## Result and check report (147)
+## Result and check report (148)
 
 * [output/adaptive-overlap-defect-checks.json](output/adaptive-overlap-defect-checks.json)
 * [output/all-strength-gaussian-checks.json](output/all-strength-gaussian-checks.json)
@@ -555,6 +564,7 @@ Pending bundle members are described in the [recovery guide](input/recovery/READ
 * [output/fk-deletion-transport-checks.json](output/fk-deletion-transport-checks.json)
 * [output/fk-fragment-variance-checks.json](output/fk-fragment-variance-checks.json)
 * [output/fk-parity-cut-transfer-checks.json](output/fk-parity-cut-transfer-checks.json)
+* [output/forum-support-entropy-2026-10-08.md](output/forum-support-entropy-2026-10-08.md)
 * [output/fragment-field-transport-checks.json](output/fragment-field-transport-checks.json)
 * [output/gaussian-completion-checks.json](output/gaussian-completion-checks.json)
 * [output/gaussian-observation-transport-checks.json](output/gaussian-observation-transport-checks.json)
@@ -642,7 +652,7 @@ Pending bundle members are described in the [recovery guide](input/recovery/READ
 * [output/wire-transport-invariance-checks.json](output/wire-transport-invariance-checks.json)
 * [output/wired-source-bracket-checks.json](output/wired-source-bracket-checks.json)
 
-## Source record (128)
+## Source record (129)
 
 * [input/sources/adaptive-overlap-defect-certificates.json](input/sources/adaptive-overlap-defect-certificates.json)
 * [input/sources/all-strength-gaussian-posterior.json](input/sources/all-strength-gaussian-posterior.json)
@@ -679,6 +689,7 @@ Pending bundle members are described in the [recovery guide](input/recovery/READ
 * [input/sources/cubic-nonlinear-excess.json](input/sources/cubic-nonlinear-excess.json)
 * [input/sources/cubic-spatial-threshold.json](input/sources/cubic-spatial-threshold.json)
 * [input/sources/current-colored-variance-capture.json](input/sources/current-colored-variance-capture.json)
+* [input/sources/current-main-physical-gap-audit.json](input/sources/current-main-physical-gap-audit.json)
 * [input/sources/cycle-budget-variance-capture.json](input/sources/cycle-budget-variance-capture.json)
 * [input/sources/cycle-cover-common-source.json](input/sources/cycle-cover-common-source.json)
 * [input/sources/cycle-cut-contact-stability.json](input/sources/cycle-cut-contact-stability.json)
