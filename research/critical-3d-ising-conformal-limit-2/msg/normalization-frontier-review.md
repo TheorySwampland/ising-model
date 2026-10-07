@@ -41,7 +41,7 @@ h(u)=m(u)-\delta,\qquad
 m(u)=-\frac{E[\sigma_u(X^3-3X)]}{2(Gf)_u},
 \qquad \delta=\tfrac12(-\kappa_4(X)).
 \]
-The corrector \(v=(I+W_0)^{-1}h\) has energy at most \(\delta(1-\delta)\). It is not identified with the Gaussian radial velocity.
+The corrector \(v=(I+W_0)^{-1}h\) has energy at most \(\delta(1-\delta)\). It is not identified with the Gaussian radial velocity. The later [two-sided Schur supplement](endpoint-schur-corrector.md) improves this energy bound to \(\delta(1-\delta)/(2(1+\delta))\), proves a source-shape comparison, and retains the signed terms in the derivative of its compensated scalar.
 
 For the actual Gaussian scale path, with \(D\) denoting the negative fourth-cumulant form, ER31 correctly gives
 \[
