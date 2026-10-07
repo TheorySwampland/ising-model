@@ -1,0 +1,55 @@
+{
+  "unit": "Ising 3.3.1",
+  "date": "2026-10-08",
+  "research_checkpoint": "18cfbfb38e5737cf6ed73278376a59634ab1a7a2",
+  "obligations": [
+    "O3"
+  ],
+  "original_problem_status": "O1-O5 remain open for the prescribed final field; no positive critical fourth defect is proved.",
+  "scope": "Finite genuine positive-source plane erasure and its full Gaussian covariance resolvent, with uniform rate; the selected critical limit is used only for the explicitly quantified discretization consequence.",
+  "result": [
+    "Exact fixed-linear precision f(exp(aT)-1) versus Gaussian precision f(aT), with concavity discretization bound B1.",
+    "Both the older baseline derivative and the newer all-baseline derivative are pointwise bounded by the actual Gaussian-resolvent derivative.",
+    "The complete finite-increment lower bound in the peer (30) is bounded by the corresponding Gaussian increment, with no small-rate limit.",
+    "The same complete-plane finite-coefficient approximation supplies the Gaussian precision trial lower bound Phi-B_w^2/tau."
+  ],
+  "internal_inputs": [
+    {
+      "path": "work/vacuum-clearing-resolvent.md",
+      "git_blob": "e02e8a7c014afab2e583b50e19cfcc91d3acfbdc",
+      "used": "Actual fixed-linear experiment and full covariance resolvent; coefficients may depend on the observed mask only in the separate L_mask experiment.",
+      "role": "proof input",
+      "publication": "Same research batch; exact introducing commit is available from git log --diff-filter=A -- this path."
+    },
+    {
+      "path": "../critical-3d-ising-conformal-limit-2/msg/plane-erasure-prediction.md",
+      "git_blob": "f1d64efc81635b1bbcf4de6238ceeb42e96d0bcd",
+      "used": "Older (21) and the complete new (26)-(38) read directly; exact Gaussian upper comparisons proved as B1-B10. The earlier c3d274 file is an unchanged prefix.",
+      "role": "proof input",
+      "commit": "18cfbfb38e5737cf6ed73278376a59634ab1a7a2",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/18cfbfb38e5737cf6ed73278376a59634ab1a7a2/research/critical-3d-ising-conformal-limit-2/msg/plane-erasure-prediction.md"
+    },
+    {
+      "path": "../critical-3d-ising-conformal-limit-2/msg/plane-erasure-prediction-review.md",
+      "git_blob": "38a516be6f5fa0c711ca88c4bb2248173a656c8a",
+      "used": "Review of the all-baseline and complete-plane extensions read directly; proof is checked rather than adopted from its PASS label.",
+      "role": "proof input",
+      "commit": "18cfbfb38e5737cf6ed73278376a59634ab1a7a2",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/18cfbfb38e5737cf6ed73278376a59634ab1a7a2/research/critical-3d-ising-conformal-limit-2/msg/plane-erasure-prediction-review.md"
+    }
+  ],
+  "verification": {
+    "kind": "Separate author derivation and coordinator algebra/limit review; no numerical calculation is needed for these explicit scalar spectral inequalities.",
+    "proof": "work/plane-baseline-resolvent-comparison.md",
+    "scope": "B1-B10; zero rate/strength, empty patch, F=0, repeated labels, full masks, and original free-state limit order.",
+    "files": {
+      "work/plane-baseline-resolvent-comparison.md": {
+        "bytes": 9655,
+        "git_blob": "78a36ca773225950927bb5d96386a9f32d84e4bb",
+        "sha256": "0021406ec81a3f420f06fc86d1087e4f911aedc7020934222fa35b2444055d38"
+      }
+    }
+  },
+  "remaining": "These comparisons bound what the existing LOWER bounds guarantee. They do not establish an upper bound P<=L_G, equality of the actual posterior, or absence of a positive nonlinear gap.",
+  "attribution": "Gaussian spectral calculus is elementary. The input prediction lower bounds and complete-plane approximation are peer results. This note audits whether their stated guarantees already force a nonlinear excess."
+}

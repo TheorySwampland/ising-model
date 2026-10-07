@@ -1,6 +1,6 @@
 # Current research status
 
-Generated from [research-plan.json](../input/research-plan.json); reviewed 2026-10-07.
+Generated from [research-plan.json](../input/research-plan.json); reviewed 2026-10-08.
 
 Current obligations, source qualifications, claim dependencies and route decisions. Historical research evidence remains in its proof, source and check files; Git records superseded administrative state.
 
@@ -12,7 +12,7 @@ Current obligations, source qualifications, claim dependencies and route decisio
 |---|---|---|---|
 | O1 | A fixed pure power and one normalization constant, with 1/2 < Delta_sigma < 1 | open | Selected scales and chi_N normalization do not prove regular variation, remove slow factors, or establish the strict exponent. |
 | O2 | Full S′(R^3) convergence without subsequences and all Schwartz mixed moments | open | Tightness, nonzero normalized tangents and along-subsequence Schwartz moment convergence are rechecked; a unique full limit at the prescribed normalization remains unproved. |
-| O3 | Non-Gaussianity of the specified limiting field | open | The actual source-averaged physical fourth-defect lower amplitude remains unproved. Lifetime jump certificates, fixed-root augmented IIC infinite overlap and exact killed-potential identities do not supply a uniform growing-source gain; no vacua-removal lower comparison is known here. |
+| O3 | Non-Gaussianity of the specified limiting field | open | The actual source-averaged physical fourth-defect lower amplitude remains unproved. Quantitative plane-posterior linearization, every-radius plane contact tails and selected mixed-source tails leave the original bulk support-likelihood integrability, all-strength Schur drift or an independent positive nonlinear excess open. Fixed-root augmented IIC overlap and lifetime jump criteria retain their separate source-law and scale gaps. |
 | O4 | All required OS axioms, Euclidean invariance and clustering for the final field | open | Every susceptibility/fixed-smear normalized tangent now has a separate direct Euclidean-symmetry and all-plane reflection-positivity proof. The specified fixed-power full limiting field and the full target conjunction are still missing. |
 | O5 | Smooth separated n-point functions, normalized S2 and covariance under every permitted Moebius map | open | Separated analytic moment representatives are rechecked for normalized tangents. No special conformal covariance or full hierarchy for the prescribed fixed-power final field has been established. |
 
@@ -24,19 +24,47 @@ Current obligations, source qualifications, claim dependencies and route decisio
 * A positive response for a modified model or a local auxiliary graph does not complete the fixed-lattice CFT proposition.
 * The inspected peer annealed theorem proves average D contraction and a linear m delta variance budget without CJN7; it does not repair deterministic fourth-cumulant monotonicity. The general same-source augmented/augmented A<=2delta conjecture is distinct from the valid source-averaged direct odd/odd pairing comparison.
 * Fixed-root augmented IIC infinite overlap concerns four currents and an observation radius taken after the roots are fixed. The finite physical-current comparison points the opposite way for lower bounds. The retained local cover condition has a new exact counterexample; the global same-source A<=2delta remains open.
-* The peer plane-vacuum clearing loss is an actual-model positive result in expectation under independently presampled plane marks and two vacuum currents, at selected radii and fixed positive marking strength. Its cumulative rank-one loss does not by itself establish an original-source Q_w one-step loss or a macroscopic jump in the Q_w lifetime. No homogeneous estimate is silently iterated on a random remainder.
+* Concurrent peer flow already proves the mixed rooted identity, backward ridge, actual posterior sandwich and a stronger physical selected-scale rate. The own general-rate/S_alpha manuscripts are reconstructed formulations, not priority claims for those mechanisms.
+* The known baseline derivative and complete finite-increment prediction LOWER bounds are each covered by the full Gaussian-resolvent increment. This does not prove an upper bound for the actual posterior.
+* The every-radius reciprocal contact bound concerns a plane-pair law; the mixed square-root tail has an actual plane endpoint. Contact-size bias and bulk connected-support likelihood retain different laws. Uniform bulk likelihood integrability and integrated all-strength bulk drift are unproved.
+* Realized covariance drops can fail PSD order and positive observing sources can have signed resolvent coefficients. The valid absolute envelopes must be retained.
+* The new defect unit has equal status. Its current status was read, but no new signed-state or spectral theorem is a premise of this batch without its full source-specific proof audit.
 
 ## Current route
 
-**Active:** Whole-lifetime critical original-variance jump probability / non-Gaussian defect
+**Active:** Original bulk-source contact transfer / all-strength nonlinear prediction and non-Gaussian defect
 
-**Next:** Obtain a positive actual critical original-source average sum_(x,y)nu_N(x)nu_N(y)R_N^*(x,y), equivalently a positive expected original variance loss. The physical interface gives R=1-E_Qx F_y^remaining/F_y and a sufficient near-source-scale pair gain; neither is proved. Alternatively prove a positive limsup, then liminf, for a macroscopic ORIGINAL-variance jump somewhere in the genuine complete deletion lifetime, which yields delta >=(27/200)epsilon^4 p^2. Keep finite source, outer free exhaustion and source-scale limits in order. Fixed-root four-current infinite overlap alone is not that estimate. The newly inspected peer marked-plane double-vacuum clearing theorem gives a positive cumulative expected original bulk variance loss on selected radii at fixed positive strength under independently presampled marks. A transfer to this fixed bulk-source endpoint law or to a macroscopic individual lifetime jump remains to be proved; its query budget alone is not that transfer.
+**Next:** Use the peer growing-strength estimate C[T^2 delta^(1/3)+T^4(1+T)^4 delta^(1/21)] on its actual selected radii. Prove uniform integrability of the exact connected-support density L=(V_p/C_uv) A_uv(S)/A_p(S) at each fixed enlarged plane patch, or control the integrated bulk ridge drift after subtracting original regularization bias, or obtain an independent positive complete nonlinear excess. The every-radius plane-source and selected mixed-source contact tails are proved; original opposite-bulk-source lower-tail transfer is not. Keep full currents, ordered/diagonal marks, original variance and outer-free-box-before-scale limits.
 
-**Challenger:** Global same-positive-source independent full-augmented/full-augmented meeting A_w<=2delta_w. The peer odd-pairing law differs. Conditional pointwise, stripped intrinsic and now even ratio-retaining per-union cover bounds all have exact Ising counterexamples; a viable global proof must permit compensation across union sets or change its argument.
+**Challenger:** Global same-positive-source independent full-augmented/full-augmented meeting A_w<=2delta_w. The peer full-spin-overlap prediction obstruction is a different observable; the Jensen barrier at six is not an actual A_w/delta_w lower bound. Conditional pointwise, stripped intrinsic and retained local-cover shortcuts remain refuted.
 
-**Parked:** After two IIC auxiliary batches, further fixed-root geometry, radius constants and end-structure variants are parked unless they supply the original common-scale response. Also park clock constants, bare count horizons, local decoration and extra finite fixtures without an actual critical gain. The refuted local cover estimate is not retried; fixed-dilation full-sequence boundary-ratio smallness also stays rejected. O1/O2/O4/O5 keep their separate missing conclusions.
+**Parked:** Further fixed-root IIC/end-structure variants, bare count horizons, bounded-strength rate optimization and generic local decoration are parked unless they control the named original bulk gap. Positive total prediction, positive vacuum-clearing loss and complete-plane linear recovery alone are already compatible with the Gaussian benchmark. O1/O2/O4/O5 retain their separate missing conclusions.
 
 ## Current proof map
+
+### General-rate vacuum-clearing resolvent and actual posterior sandwich
+
+Independent finite reconstruction of the peer mixed-root/backward mechanism, extended to arbitrary nonnegative rates and any valid absolute signed envelope. Exact current/spin calibration does not establish critical non-Gaussianity.
+
+[Proof](../work/vacuum-clearing-resolvent.md) | [Source record](../input/sources/vacuum-clearing-resolvent.json). published written derivation; complete independent analytic review and exact rational replay, with concurrent priority attributed
+
+### Original-defect plane prediction on selected critical scales
+
+Actual critical S_alpha implication, unconditional sequences for 1<alpha<3/2, bounded nonuniform rate profile, fixed-T original-defect modulus. The stronger applicable peer rate is adopted for continuation; no positive excess is supplied.
+
+[Proof](../work/selected-plane-nonlinearity-bound.md) | [Source record](../input/sources/selected-plane-nonlinearity-bound.json). published written derivation; complete independent proof review with fixed-source free-box limits before scale limits
+
+### Exact comparison of existing plane lower bounds with Gaussian prediction
+
+Existing baseline and full finite-increment guarantees are covered by the complete Gaussian resolvent. This is not an upper bound on the true posterior.
+
+[Proof](../work/plane-baseline-resolvent-comparison.md) | [Source record](../input/sources/plane-baseline-resolvent-comparison.json). published written derivation; separate author derivation and coordinator spectral-algebra review
+
+### Concurrent stronger plane-flow and contact-tail adoption
+
+Credits already published mixed identities, sharper growing-strength rate, every-radius plane tails, selected mixed-source tails and exact bulk likelihood. Retains full vs targeted source-reading limits and the open integrated bulk drift/UI.
+
+[Proof](../work/plane-flow-current-main-adoption.md) | [Source record](../input/sources/plane-flow-current-main-adoption.json). published written derivation; a source/adoption audit of identified peer theorems, not a new proof claim or blanket historical certification
 
 ### Complete-lifetime variance clock and original-defect certificate
 

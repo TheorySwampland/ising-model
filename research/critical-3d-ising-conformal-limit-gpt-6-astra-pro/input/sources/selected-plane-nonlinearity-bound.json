@@ -1,0 +1,141 @@
+{
+  "unit": "Ising 3.3.1",
+  "date": "2026-10-08",
+  "research_checkpoint": "18cfbfb38e5737cf6ed73278376a59634ab1a7a2",
+  "obligations": [
+    "O3"
+  ],
+  "original_problem_status": "O1-O5 remain open for the prescribed final field; no positive critical fourth defect is proved.",
+  "scope": "Actual critical nearest-neighbor zero-field infinite free state of Z^3. Fixed positive compact smooth bulk source and bounded nonnegative plane rate profile. All spatial averaging is in the original state, after free outer exhaustion at fixed scale.",
+  "result": [
+    "For every admissible S_alpha sequence, 1<alpha<2, let gamma=(alpha-1)/2. On every fixed bounded strength interval, the original-normalized clearing and posterior excesses are at most C_T [delta_N^(gamma^2/(4+gamma))+N^(-gamma^2)].",
+    "Such a sequence exists unconditionally for each fixed 1<alpha<3/2, by critical bubble divergence, MMS and the two-power maximizer.",
+    "At alpha=7/5 the explicit conservative rate is C_T [delta_N^(1/105)+N^(-1/25)].",
+    "The result covers nonuniform bounded positive rate profiles. Unit 2 has a stronger actual selected-scale rate and a growing-strength window, which becomes the active original-model bound."
+  ],
+  "hypotheses": [
+    "S_alpha means all inner susceptibility comparisons chi_r/chi_N<=K0(r/N)^alpha and the stated fixed-factor outer comparisons; these quantifiers must be retained.",
+    "For separately supplied alpha>=3/2 sequences the theorem is conditional on S_alpha; only alpha<3/2 existence is established here.",
+    "T is fixed; constants can depend on T. No all-strength bulk recovery conclusion follows.",
+    "The exact posterior uses finite queried patches and their full masks; the current outer limit is a limsup, without asserting a unique infinite random-domain clock."
+  ],
+  "primary": [
+    {
+      "authors": "Hugo Duminil-Copin; Romain Panis",
+      "identifier": "arXiv:2404.05700v2",
+      "url": "https://arxiv.org/html/2404.05700v2",
+      "locations": [
+        "free-state convention",
+        "MMS footnote 1",
+        "infrared (1.6)",
+        "Theorem 1.8 and (1.37)-(1.41)"
+      ],
+      "used": "Critical bubble divergence, MMS and the original covariance upper bound. The strict alpha<3/2 selector is proved directly, without assuming a critical exponent."
+    },
+    {
+      "authors": "Michael Aizenman; Hugo Duminil-Copin",
+      "identifier": "arXiv:1912.07973v4",
+      "url": "https://arxiv.org/html/1912.07973v4",
+      "locations": [
+        "Section 5.2",
+        "Proposition 5.3"
+      ],
+      "used": "Positive subcritical transverse spectral representation behind the inherited additive gradient. The critical free-state passage is read in the own proof; no dimension-four conclusion."
+    },
+    {
+      "authors": "Jian Ding; Jian Song; Rongfeng Sun",
+      "identifier": "arXiv:2107.09243v3",
+      "url": "https://arxiv.org/html/2107.09243v3",
+      "locations": [
+        "Corollary 1.3 (1.4)"
+      ],
+      "used": "Arbitrary signed-field connected covariance maximum. Its Hessian/norm deduction is independently written in own input proofs; entrywise covariance domination is not confused with PSD matrix order."
+    },
+    {
+      "authors": "Charles M. Newman; Wei Wu",
+      "identifier": "arXiv:1708.08820v3",
+      "url": "https://arxiv.org/html/1708.08820v3",
+      "locations": [
+        "Proposition 13 and proof"
+      ],
+      "used": "Ordinary positive-source paired Lee-Yang product. Coefficientwise sixth-moment bound for the two positive slab sources only; no all-order defect hierarchy or disputed spectator inequality."
+    }
+  ],
+  "internal_inputs": [
+    {
+      "path": "work/vacuum-clearing-resolvent.md",
+      "git_blob": "e02e8a7c014afab2e583b50e19cfcc91d3acfbdc",
+      "used": "The finite exact remainder, fixed envelope bound and actual posterior sandwich.",
+      "role": "proof input",
+      "publication": "Same research batch; exact introducing commit is available from git log --diff-filter=A -- this path."
+    },
+    {
+      "path": "work/selected-bubble-source-scales.md",
+      "git_blob": "52a3cd27eddcf7fa424140b96cbca0f200cf78a4",
+      "used": "Section 4 two-power maximizer only; its algebra is reproduced for alpha<rho_chi. Its older alpha>3/2 squared-kernel application is not imported.",
+      "role": "proof input",
+      "commit": "18cfbfb38e5737cf6ed73278376a59634ab1a7a2",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/18cfbfb38e5737cf6ed73278376a59634ab1a7a2/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/selected-bubble-source-scales.md"
+    },
+    {
+      "path": "work/defect-norm-spatial-converse.md",
+      "git_blob": "89bc6c8a1a0dd6f2861d02f077dff9ab9f1bd7bf",
+      "used": "Sections 1-3: positive fourth-defect norm, integer-translation cover and additive gradient/free-state limit. No Hilbert-Schmidt compactness or old Gaussian posterior theorem.",
+      "role": "proof input",
+      "commit": "18cfbfb38e5737cf6ed73278376a59634ab1a7a2",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/18cfbfb38e5737cf6ed73278376a59634ab1a7a2/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/defect-norm-spatial-converse.md"
+    },
+    {
+      "path": "work/field-curvature-and-pinning-budget.md",
+      "git_blob": "1a6895ed4bce411138b7625a74f3c589c77fe08c",
+      "used": "Zero-field Hessian consequence of DSS Corollary 1.3, yielding the positive fixed-pair fourth-cumulant slices behind the norm.",
+      "role": "proof input",
+      "commit": "18cfbfb38e5737cf6ed73278376a59634ab1a7a2",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/18cfbfb38e5737cf6ed73278376a59634ab1a7a2/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/field-curvature-and-pinning-budget.md"
+    },
+    {
+      "path": "../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/plane-trace.md",
+      "git_blob": "85c4847484ba2473271f08ded4e16c8fd7ce9fbd",
+      "used": "Plane normal-shift comparison template; SP20 is proved again with selected susceptibility bounds instead of that manuscript's global power premise.",
+      "role": "proof template with changed stated premises",
+      "commit": "18cfbfb38e5737cf6ed73278376a59634ab1a7a2",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/18cfbfb38e5737cf6ed73278376a59634ab1a7a2/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/plane-trace.md"
+    },
+    {
+      "path": "../critical-3d-ising-conformal-limit-2/msg/source-filtering-anchor.md",
+      "git_blob": "a0e19d99f0ff22b6d9e41073203c9b1215c277f8",
+      "used": "Existing conditional Gaussian plane-posterior theorem. Its pure-power Gaussian branch and likelihood exponent are not inputs.",
+      "role": "attribution only",
+      "commit": "18cfbfb38e5737cf6ed73278376a59634ab1a7a2",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/18cfbfb38e5737cf6ed73278376a59634ab1a7a2/research/critical-3d-ising-conformal-limit-2/msg/source-filtering-anchor.md"
+    },
+    {
+      "path": "../critical-3d-ising-conformal-limit-2/msg/plane-clearing-covariance-flow.md",
+      "git_blob": "b3a403900caa68a4424fabf44e63fd845711e4ca",
+      "used": "Already stronger original-model selected-scale estimate (59) and growing window; exact common-method and scope comparison in Section 9.",
+      "role": "concurrent stronger theorem",
+      "commit": "18cfbfb38e5737cf6ed73278376a59634ab1a7a2",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/18cfbfb38e5737cf6ed73278376a59634ab1a7a2/research/critical-3d-ising-conformal-limit-2/msg/plane-clearing-covariance-flow.md"
+    }
+  ],
+  "attribution": "General S_alpha / nonuniform-rate reconstruction. The mixed identity, discrete slab mechanism and posterior conclusion already occur in the concurrently merged peer proof. Its sharper angle and compact-source estimate give a better physical rate.",
+  "verification": {
+    "kind": "Complete analytic proof, independently reviewed. The finite identity checker applies to its finite input, not to the selected critical asymptotics.",
+    "proof": "work/selected-plane-nonlinearity-bound.md",
+    "independent_review": "work/review-selected-plane-nonlinearity-bound.md",
+    "scope": "SP1-SP45, including the selector, singular all-state signed envelope, discrete slab, original source cover, cutoff optimization and fixed-scale outer-limit order.",
+    "files": {
+      "work/selected-plane-nonlinearity-bound.md": {
+        "bytes": 28869,
+        "git_blob": "cb1d739a16bfcca1f99afbc62146a6c9842333df",
+        "sha256": "c6e7d19a10a71efc4ead0ddd3a8bf91b6b0c57af17092baf346e32d07ccb4c9d"
+      },
+      "work/review-selected-plane-nonlinearity-bound.md": {
+        "bytes": 15833,
+        "git_blob": "bba69e95a7da430e68a39a2ffbe9bb044c2b60d1",
+        "sha256": "661c4892487b0b601c253d6e8613d69fb17b55d97a55947a2b831eee972c9197"
+      }
+    }
+  },
+  "remaining": "Positive nonlinear excess or bulk all-strength transfer. No strict positive delta_N is proved."
+}

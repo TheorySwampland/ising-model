@@ -19,7 +19,7 @@
       "id": "O3",
       "goal": "Non-Gaussianity of the specified limiting field",
       "status": "open",
-      "gap": "The actual source-averaged physical fourth-defect lower amplitude remains unproved. Lifetime jump certificates, fixed-root augmented IIC infinite overlap and exact killed-potential identities do not supply a uniform growing-source gain; no vacua-removal lower comparison is known here."
+      "gap": "The actual source-averaged physical fourth-defect lower amplitude remains unproved. Quantitative plane-posterior linearization, every-radius plane contact tails and selected mixed-source tails leave the original bulk support-likelihood integrability, all-strength Schur drift or an independent positive nonlinear excess open. Fixed-root augmented IIC overlap and lifetime jump criteria retain their separate source-law and scale gaps."
     },
     {
       "id": "O4",
@@ -1485,11 +1485,124 @@
         "work/review-retained-cover-fusion-obstruction.md"
       ],
       "note": "Exact three-vertex path, central source one and tanh K=1/2: retained Lambda=49/144>2B4=32/144. Strict gap persists for small positive leaf sources. Global A=delta=1 in the base fixture, so A<=2delta remains open."
+    },
+    {
+      "id": "VACUUM_ROOT_MIXED_SECOND_LOSS",
+      "title": "Exact rooted mixed second-loss identity for full vacuum clearing",
+      "status": "rechecked",
+      "requires": [
+        "CURRENT"
+      ],
+      "proofs": [
+        "work/vacuum-clearing-resolvent.md",
+        "work/review-vacuum-clearing-resolvent.md"
+      ],
+      "note": "VR6-VR10: coefficient one with the coordinate-deletion term, including ordered repeated roots, missing coordinates and extinct observing sources. Reconstructed independently; already present as peer flow (3). The equality allows signed observers; the dropped-term upper bound needs positivity."
+    },
+    {
+      "id": "PEER_MIXED_ANNEALED_CLEARING_CONTRACTION",
+      "title": "Coefficientwise mixed fourth-response contraction under actual rooted deletion",
+      "status": "rechecked",
+      "requires": [
+        "CURRENT"
+      ],
+      "proofs": [
+        "work/vacuum-clearing-resolvent.md",
+        "work/review-vacuum-clearing-resolvent.md"
+      ],
+      "note": "Direct positive B4 complete-component exchange, peer (8a), reconstructed in VR Section 6. This is not extracted by comparing coefficients of a diagonal inequality and is not deterministic domain monotonicity."
+    },
+    {
+      "id": "FINITE_BACKWARD_CLEARING_RESOLVENT",
+      "title": "Exact backward-resolvent excess and general-rate signed-envelope bound",
+      "status": "rechecked",
+      "requires": [
+        "VACUUM_ROOT_MIXED_SECOND_LOSS",
+        "PEER_MIXED_ANNEALED_CLEARING_CONTRACTION"
+      ],
+      "proofs": [
+        "work/vacuum-clearing-resolvent.md",
+        "work/review-vacuum-clearing-resolvent.md"
+      ],
+      "note": "VR11-VR15: singular PSD covariances, arbitrary nonnegative diagonal rates, post-query inverse and predictable coefficients. Gives T^2/2 original mixed budget for any valid fixed absolute envelope. Shared backward mechanism already published by unit 2; no original critical positive gain follows."
+    },
+    {
+      "id": "FINITE_CLEARING_POSTERIOR_SANDWICH",
+      "title": "Actual complete-mask posterior between full Gaussian prediction and vacuum clearing",
+      "status": "rechecked",
+      "requires": [
+        "FINITE_BACKWARD_CLEARING_RESOLVENT",
+        "CURRENT"
+      ],
+      "proofs": [
+        "work/vacuum-clearing-resolvent.md",
+        "work/review-vacuum-clearing-resolvent.md",
+        "../critical-3d-ising-conformal-limit/work/current-hit-prediction.md"
+      ],
+      "note": "VR16-VR19: L_G<=L_fixed<=L_mask<=P<=H_clear for nonnegative observers. Precision exp(TA)-I and TA are distinguished. Composes inherited current-hit/clearing and existing regression identities; no identification of current and spin records."
+    },
+    {
+      "id": "SELECTED_PLANE_ORIGINAL_DEFECT_CONTROL",
+      "title": "Original-source plane nonlinearity modulus under all-inner susceptibility envelopes",
+      "status": "rechecked",
+      "requires": [
+        "FINITE_CLEARING_POSTERIOR_SANDWICH",
+        "FOURTH_DEFECT_SOURCE_NORM",
+        "ADC_BASIC_LATTICE",
+        "DCP_BUBBLE_DIVERGENCE",
+        "CRITICAL_IR_ENVELOPE",
+        "LY_BOUNDED_SOURCE"
+      ],
+      "proofs": [
+        "work/selected-plane-nonlinearity-bound.md",
+        "work/review-selected-plane-nonlinearity-bound.md"
+      ],
+      "note": "For gamma=(alpha-1)/2 and separately supplied S_alpha, 1<alpha<2, fixed-T excess/V<=C_T[delta^(gamma^2/(4+gamma))+N^(-gamma^2)]. Such sequences exist for each 1<alpha<3/2. No Gaussian tangent, strong HS premise or deterministic random-domain cumulant monotonicity. Peer actual selected-radius/growing-T rate is stronger and used next."
+    },
+    {
+      "id": "PLANE_BASELINE_GAUSSIAN_COMPATIBILITY",
+      "title": "The published plane-prediction lower guarantees are covered by the full Gaussian benchmark",
+      "status": "rechecked",
+      "requires": [
+        "FINITE_CLEARING_POSTERIOR_SANDWICH"
+      ],
+      "proofs": [
+        "work/plane-baseline-resolvent-comparison.md"
+      ],
+      "note": "B1-B10: exact precision discretization, both baseline derivative comparisons, full finite-increment comparison and the same complete-plane Gaussian trial. This bounds the guarantees supplied by the stated LOWER bounds; it does not prove actual P<=L_G or exclude a positive nonlinear excess."
     }
   ],
-  "coverage": "The main claim graph retains its inherited proof qualifications and adds only the specifically reconstructed current-deletion inputs and new lifetime/failed-fusion results. Recovered publications are now indexed. All-unit survey links describe exact scope, not wholesale certification; supplemental source identifiers and unavailable history remain separately qualified. The fixed-target IIC batch adds only its specifically checked local IIC/FK/regular-annulus inputs, adopted reflected screen and ordered-limit consequences. The next batch independently proves fixed-root augmented infinite overlap, reconstructs the physical two-current source-potential interface, and refutes the ratio-retaining local cover bound. Its finite, local-limit and growing-source statements remain separate.",
-  "review_date": "2026-10-07",
+  "coverage": "The main claim graph retains its inherited proof qualifications and adds only the specifically reconstructed current-deletion inputs and new lifetime/failed-fusion results. Recovered publications are now indexed. All-unit survey links describe exact scope, not wholesale certification; supplemental source identifiers and unavailable history remain separately qualified. The fixed-target IIC batch adds only its specifically checked local IIC/FK/regular-annulus inputs, adopted reflected screen and ordered-limit consequences. The next batch independently proves fixed-root augmented infinite overlap, reconstructs the physical two-current source-potential interface, and refutes the ratio-retaining local cover bound. Its finite, local-limit and growing-source statements remain separate. The 2026-10-08 batch adds independently reviewed rooted mixed clearing, general-rate backward resolvent, actual posterior sandwich, an original-critical S_alpha modulus and exact Gaussian-baseline comparisons. A separate source audit credits the concurrent stronger peer result and every-radius/mixed-source contact tails; it does not re-certify all historical upstream proofs.",
+  "review_date": "2026-10-08",
   "records": [
+    {
+      "title": "General-rate vacuum-clearing resolvent and actual posterior sandwich",
+      "proof": "work/vacuum-clearing-resolvent.md",
+      "source": "input/sources/vacuum-clearing-resolvent.json",
+      "scope": "Independent finite reconstruction of the peer mixed-root/backward mechanism, extended to arbitrary nonnegative rates and any valid absolute signed envelope. Exact current/spin calibration does not establish critical non-Gaussianity.",
+      "evidence_status": "published written derivation; complete independent analytic review and exact rational replay, with concurrent priority attributed"
+    },
+    {
+      "title": "Original-defect plane prediction on selected critical scales",
+      "proof": "work/selected-plane-nonlinearity-bound.md",
+      "source": "input/sources/selected-plane-nonlinearity-bound.json",
+      "scope": "Actual critical S_alpha implication, unconditional sequences for 1<alpha<3/2, bounded nonuniform rate profile, fixed-T original-defect modulus. The stronger applicable peer rate is adopted for continuation; no positive excess is supplied.",
+      "evidence_status": "published written derivation; complete independent proof review with fixed-source free-box limits before scale limits"
+    },
+    {
+      "title": "Exact comparison of existing plane lower bounds with Gaussian prediction",
+      "proof": "work/plane-baseline-resolvent-comparison.md",
+      "source": "input/sources/plane-baseline-resolvent-comparison.json",
+      "scope": "Existing baseline and full finite-increment guarantees are covered by the complete Gaussian resolvent. This is not an upper bound on the true posterior.",
+      "evidence_status": "published written derivation; separate author derivation and coordinator spectral-algebra review"
+    },
+    {
+      "title": "Concurrent stronger plane-flow and contact-tail adoption",
+      "proof": "work/plane-flow-current-main-adoption.md",
+      "source": "input/sources/plane-flow-current-main-adoption.json",
+      "scope": "Credits already published mixed identities, sharper growing-strength rate, every-radius plane tails, selected mixed-source tails and exact bulk likelihood. Retains full vs targeted source-reading limits and the open integrated bulk drift/UI.",
+      "evidence_status": "published written derivation; a source/adoption audit of identified peer theorems, not a new proof claim or blanket historical certification"
+    },
     {
       "title": "Complete-lifetime variance clock and original-defect certificate",
       "proof": "work/deletion-variance-clock.md",
@@ -1625,10 +1738,10 @@
     }
   ],
   "current_route": {
-    "active": "Whole-lifetime critical original-variance jump probability / non-Gaussian defect",
-    "next": "Obtain a positive actual critical original-source average sum_(x,y)nu_N(x)nu_N(y)R_N^*(x,y), equivalently a positive expected original variance loss. The physical interface gives R=1-E_Qx F_y^remaining/F_y and a sufficient near-source-scale pair gain; neither is proved. Alternatively prove a positive limsup, then liminf, for a macroscopic ORIGINAL-variance jump somewhere in the genuine complete deletion lifetime, which yields delta >=(27/200)epsilon^4 p^2. Keep finite source, outer free exhaustion and source-scale limits in order. Fixed-root four-current infinite overlap alone is not that estimate. The newly inspected peer marked-plane double-vacuum clearing theorem gives a positive cumulative expected original bulk variance loss on selected radii at fixed positive strength under independently presampled marks. A transfer to this fixed bulk-source endpoint law or to a macroscopic individual lifetime jump remains to be proved; its query budget alone is not that transfer.",
-    "challenger": "Global same-positive-source independent full-augmented/full-augmented meeting A_w<=2delta_w. The peer odd-pairing law differs. Conditional pointwise, stripped intrinsic and now even ratio-retaining per-union cover bounds all have exact Ising counterexamples; a viable global proof must permit compensation across union sets or change its argument.",
-    "parked": "After two IIC auxiliary batches, further fixed-root geometry, radius constants and end-structure variants are parked unless they supply the original common-scale response. Also park clock constants, bare count horizons, local decoration and extra finite fixtures without an actual critical gain. The refuted local cover estimate is not retried; fixed-dilation full-sequence boundary-ratio smallness also stays rejected. O1/O2/O4/O5 keep their separate missing conclusions."
+    "active": "Original bulk-source contact transfer / all-strength nonlinear prediction and non-Gaussian defect",
+    "next": "Use the peer growing-strength estimate C[T^2 delta^(1/3)+T^4(1+T)^4 delta^(1/21)] on its actual selected radii. Prove uniform integrability of the exact connected-support density L=(V_p/C_uv) A_uv(S)/A_p(S) at each fixed enlarged plane patch, or control the integrated bulk ridge drift after subtracting original regularization bias, or obtain an independent positive complete nonlinear excess. The every-radius plane-source and selected mixed-source contact tails are proved; original opposite-bulk-source lower-tail transfer is not. Keep full currents, ordered/diagonal marks, original variance and outer-free-box-before-scale limits.",
+    "challenger": "Global same-positive-source independent full-augmented/full-augmented meeting A_w<=2delta_w. The peer full-spin-overlap prediction obstruction is a different observable; the Jensen barrier at six is not an actual A_w/delta_w lower bound. Conditional pointwise, stripped intrinsic and retained local-cover shortcuts remain refuted.",
+    "parked": "Further fixed-root IIC/end-structure variants, bare count horizons, bounded-strength rate optimization and generic local decoration are parked unless they control the named original bulk gap. Positive total prediction, positive vacuum-clearing loss and complete-plane linear recovery alone are already compatible with the Gaussian benchmark. O1/O2/O4/O5 retain their separate missing conclusions."
   },
   "warnings": [
     "CJN auxiliary inequality (43) has a checked counterexample; the main coupling-monotonicity assertion (7) is not refuted but has an unresolved proof gap. All imports remain conditional. Alternating Ursell signs are a separate input.",
@@ -1637,7 +1750,11 @@
     "A positive response for a modified model or a local auxiliary graph does not complete the fixed-lattice CFT proposition.",
     "The inspected peer annealed theorem proves average D contraction and a linear m delta variance budget without CJN7; it does not repair deterministic fourth-cumulant monotonicity. The general same-source augmented/augmented A<=2delta conjecture is distinct from the valid source-averaged direct odd/odd pairing comparison.",
     "Fixed-root augmented IIC infinite overlap concerns four currents and an observation radius taken after the roots are fixed. The finite physical-current comparison points the opposite way for lower bounds. The retained local cover condition has a new exact counterexample; the global same-source A<=2delta remains open.",
-    "The peer plane-vacuum clearing loss is an actual-model positive result in expectation under independently presampled plane marks and two vacuum currents, at selected radii and fixed positive marking strength. Its cumulative rank-one loss does not by itself establish an original-source Q_w one-step loss or a macroscopic jump in the Q_w lifetime. No homogeneous estimate is silently iterated on a random remainder."
+    "Concurrent peer flow already proves the mixed rooted identity, backward ridge, actual posterior sandwich and a stronger physical selected-scale rate. The own general-rate/S_alpha manuscripts are reconstructed formulations, not priority claims for those mechanisms.",
+    "The known baseline derivative and complete finite-increment prediction LOWER bounds are each covered by the full Gaussian-resolvent increment. This does not prove an upper bound for the actual posterior.",
+    "The every-radius reciprocal contact bound concerns a plane-pair law; the mixed square-root tail has an actual plane endpoint. Contact-size bias and bulk connected-support likelihood retain different laws. Uniform bulk likelihood integrability and integrated all-strength bulk drift are unproved.",
+    "Realized covariance drops can fail PSD order and positive observing sources can have signed resolvent coefficients. The valid absolute envelopes must be retained.",
+    "The new defect unit has equal status. Its current status was read, but no new signed-state or spectral theorem is a premise of this batch without its full source-specific proof audit."
   ],
   "recovery_manifest": "input/recovery/manifest.json",
   "schema_version": 3,
@@ -2288,8 +2405,8 @@
       "MMS"
     ]
   },
-  "continuation_report": "work/continuation-frontier-2026-10-07.md",
-  "continuation_sources": "input/sources/continuation-frontier-2026-10-07.json",
+  "continuation_report": "work/continuation-frontier-2026-10-08.md",
+  "continuation_sources": "input/sources/continuation-frontier-2026-10-08.json",
   "continuation_publication": "output/continuation-publication-2026-10-07.md",
   "continuation_publication_record": "output/continuation-publication-2026-10-07.json"
 }

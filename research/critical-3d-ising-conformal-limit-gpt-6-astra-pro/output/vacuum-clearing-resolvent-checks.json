@@ -1,0 +1,4465 @@
+{
+  "assertion_counts": {
+    "Gaussian residual nonnegative": 336,
+    "actual source-Q normalizer": 63,
+    "actual zero-extended covariance principal minors": 1596,
+    "actual zero-extended covariance symmetry": 84,
+    "analytic time derivative via matrix inverse": 336,
+    "backward generator cancellation": 336,
+    "entrywise covariance domain comparison": 1860,
+    "exact signed Bregman remainder": 1860,
+    "full local error budget chain": 336,
+    "independent sourced-current normalizer": 158,
+    "mixed quartic annealed contraction": 3256,
+    "non-PSD covariance-drop adversary present": 1,
+    "nonnegative Bregman quadratic": 1860,
+    "positive envelope mixed quartic tensor": 84,
+    "resolvent inverse contraction principal minors": 6384,
+    "resolvent inverse contraction symmetry": 336,
+    "resolvent inverse upper bound": 1860,
+    "resolvent rate kernel principal minors": 6384,
+    "resolvent rate kernel symmetry": 336,
+    "root current kernel normalizer": 172,
+    "root mixed potential square identity": 736,
+    "root original-source second loss bound": 172,
+    "root rank-one covariance decrement": 3256,
+    "signed drop controlled entrywise by positive envelope": 1860,
+    "signed resolvent-vector adversary present": 1,
+    "small-time deterministic signed envelope": 336,
+    "spin versus full-current vacuum partition": 84,
+    "two-hit square-deficit identity": 646
+  },
+  "exact_arithmetic": "fractions.Fraction; no floating point comparisons",
+  "fixtures": [
+    {
+      "Fmax": "13/5",
+      "edges": [
+        [
+          0,
+          1,
+          "2"
+        ]
+      ],
+      "envelope": [
+        "21/8",
+        "29/8"
+      ],
+      "five_class_assignments": 8,
+      "horizon": "5/16",
+      "integrated_budget": "20561/5120",
+      "n": 2,
+      "name": "edge_unequal_source",
+      "non_psd_covariance_drop": {
+        "active": 3,
+        "covariance_drop": [
+          [
+            "1",
+            "3/5"
+          ],
+          [
+            "3/5",
+            "0"
+          ]
+        ],
+        "indices": [
+          0,
+          1
+        ],
+        "principal_determinant": "-9/25",
+        "remainder": 2,
+        "root": 0
+      },
+      "original_budget": "20561/250",
+      "rates": [
+        "1",
+        "1/2"
+      ],
+      "row_sum_K": "8/5",
+      "signed_h_witness": null,
+      "state_count": 4,
+      "states": [
+        {
+          "V": "0",
+          "active": 0,
+          "time_values": [
+            {
+              "backward_derivative": "0",
+              "envelope_bound": "0",
+              "generator": "0",
+              "inverse_bound": "0",
+              "mixed_budget": "0",
+              "q": "0",
+              "remainder": "0",
+              "s": "0"
+            },
+            {
+              "backward_derivative": "0",
+              "envelope_bound": "0",
+              "generator": "0",
+              "inverse_bound": "0",
+              "mixed_budget": "0",
+              "q": "0",
+              "remainder": "0",
+              "s": "5/48"
+            },
+            {
+              "backward_derivative": "0",
+              "envelope_bound": "0",
+              "generator": "0",
+              "inverse_bound": "0",
+              "mixed_budget": "0",
+              "q": "0",
+              "remainder": "0",
+              "s": "5/32"
+            },
+            {
+              "backward_derivative": "0",
+              "envelope_bound": "0",
+              "generator": "0",
+              "inverse_bound": "0",
+              "mixed_budget": "0",
+              "q": "0",
+              "remainder": "0",
+              "s": "5/16"
+            }
+          ]
+        },
+        {
+          "V": "1",
+          "active": 1,
+          "time_values": [
+            {
+              "backward_derivative": "1",
+              "envelope_bound": "441/64",
+              "generator": "-1",
+              "inverse_bound": "1",
+              "mixed_budget": "441/32",
+              "q": "1",
+              "remainder": "1",
+              "s": "0"
+            },
+            {
+              "backward_derivative": "2304/2809",
+              "envelope_bound": "441/64",
+              "generator": "-48/53",
+              "inverse_bound": "2304/2809",
+              "mixed_budget": "441/32",
+              "q": "48/53",
+              "remainder": "2304/2809",
+              "s": "5/48"
+            },
+            {
+              "backward_derivative": "1024/1369",
+              "envelope_bound": "441/64",
+              "generator": "-32/37",
+              "inverse_bound": "1024/1369",
+              "mixed_budget": "441/32",
+              "q": "32/37",
+              "remainder": "1024/1369",
+              "s": "5/32"
+            },
+            {
+              "backward_derivative": "256/441",
+              "envelope_bound": "441/64",
+              "generator": "-16/21",
+              "inverse_bound": "256/441",
+              "mixed_budget": "441/32",
+              "q": "16/21",
+              "remainder": "256/441",
+              "s": "5/16"
+            }
+          ]
+        },
+        {
+          "V": "4",
+          "active": 2,
+          "time_values": [
+            {
+              "backward_derivative": "2",
+              "envelope_bound": "841/256",
+              "generator": "-2",
+              "inverse_bound": "1",
+              "mixed_budget": "841/128",
+              "q": "4",
+              "remainder": "1",
+              "s": "0"
+            },
+            {
+              "backward_derivative": "18432/10201",
+              "envelope_bound": "841/256",
+              "generator": "-192/101",
+              "inverse_bound": "9216/10201",
+              "mixed_budget": "841/128",
+              "q": "384/101",
+              "remainder": "9216/10201",
+              "s": "5/48"
+            },
+            {
+              "backward_derivative": "8192/4761",
+              "envelope_bound": "841/256",
+              "generator": "-128/69",
+              "inverse_bound": "4096/4761",
+              "mixed_budget": "841/128",
+              "q": "256/69",
+              "remainder": "4096/4761",
+              "s": "5/32"
+            },
+            {
+              "backward_derivative": "2048/1369",
+              "envelope_bound": "841/256",
+              "generator": "-64/37",
+              "inverse_bound": "1024/1369",
+              "mixed_budget": "841/128",
+              "q": "128/37",
+              "remainder": "1024/1369",
+              "s": "5/16"
+            }
+          ]
+        },
+        {
+          "V": "37/5",
+          "active": 3,
+          "time_values": [
+            {
+              "backward_derivative": "411/50",
+              "envelope_bound": "20561/500",
+              "generator": "-411/50",
+              "inverse_bound": "4597/500",
+              "mixed_budget": "20561/250",
+              "q": "37/5",
+              "remainder": "4597/500",
+              "s": "0"
+            },
+            {
+              "backward_derivative": "4522176/697225",
+              "envelope_bound": "20561/500",
+              "generator": "-161720268/22348775",
+              "inverse_bound": "25254324/3486125",
+              "mixed_budget": "20561/250",
+              "q": "5544/835",
+              "remainder": "134403678144/18661227125",
+              "s": "5/48"
+            },
+            {
+              "backward_derivative": "3679232/632025",
+              "envelope_bound": "20561/500",
+              "generator": "-23097232/3382725",
+              "inverse_bound": "4107328/632025",
+              "mixed_budget": "20561/250",
+              "q": "5024/795",
+              "remainder": "17325870592/2689266375",
+              "s": "5/32"
+            },
+            {
+              "backward_derivative": "979/225",
+              "envelope_bound": "20561/500",
+              "generator": "-226967/38850",
+              "inverse_bound": "17473/3600",
+              "mixed_budget": "20561/250",
+              "q": "83/15",
+              "remainder": "1390232/291375",
+              "s": "5/16"
+            }
+          ]
+        }
+      ],
+      "strict_bregman_cases": 18,
+      "strict_mixed_cases": 6,
+      "w": [
+        "1",
+        "2"
+      ]
+    },
+    {
+      "Fmax": "64/65",
+      "edges": [
+        [
+          0,
+          1,
+          "2"
+        ],
+        [
+          1,
+          2,
+          "3/2"
+        ]
+      ],
+      "envelope": [
+        "1",
+        "64/65",
+        "1"
+      ],
+      "five_class_assignments": 40,
+      "horizon": "1/2",
+      "integrated_budget": "4096/4225",
+      "n": 3,
+      "name": "path3_source_free_middle",
+      "non_psd_covariance_drop": {
+        "active": 3,
+        "covariance_drop": [
+          [
+            "1",
+            "3/5",
+            "0"
+          ],
+          [
+            "3/5",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0"
+          ]
+        ],
+        "indices": [
+          0,
+          1
+        ],
+        "principal_determinant": "-9/25",
+        "remainder": 2,
+        "root": 0
+      },
+      "original_budget": "32768/4225",
+      "rates": [
+        "0",
+        "1",
+        "0"
+      ],
+      "row_sum_K": "1",
+      "signed_h_witness": {
+        "active": 3,
+        "error_if_abs_h_substituted": "6/25",
+        "exact_bregman": "-54/1225",
+        "h": [
+          "1",
+          "-3/35",
+          "1"
+        ],
+        "q": "166/175",
+        "q_after": "1",
+        "remainder": 1,
+        "root": 1,
+        "s": "1/6"
+      },
+      "state_count": 8,
+      "states": [
+        {
+          "V": "0",
+          "active": 0,
+          "time_values": [
+            {
+              "backward_derivative": "0",
+              "envelope_bound": "0",
+              "generator": "0",
+              "inverse_bound": "0",
+              "mixed_budget": "0",
+              "q": "0",
+              "remainder": "0",
+              "s": "0"
+            },
+            {
+              "backward_derivative": "0",
+              "envelope_bound": "0",
+              "generator": "0",
+              "inverse_bound": "0",
+              "mixed_budget": "0",
+              "q": "0",
+              "remainder": "0",
+              "s": "1/6"
+            },
+            {
+              "backward_derivative": "0",
+              "envelope_bound": "0",
+              "generator": "0",
+              "inverse_bound": "0",
+              "mixed_budget": "0",
+              "q": "0",
+              "remainder": "0",
+              "s": "1/4"
+            },
+            {
+              "backward_derivative": "0",
+              "envelope_bound": "0",
+              "generator": "0",
+              "inverse_bound": "0",
+              "mixed_budget": "0",
+              "q": "0",
+              "remainder": "0",
+              "s": "1/2"
+            }
+          ]
+        },
+        {
+          "V": "1",
+          "active": 1,
+          "time_values": [
+            {
+              "backward_derivative": "0",
+              "envelope_bound": "0",
+              "generator": "0",
+              "inverse_bound": "0",
+              "mixed_budget": "0",
+              "q": "1",
+              "remainder": "0",
+              "s": "0"
+            },
+            {
+              "backward_derivative": "0",
+              "envelope_bound": "0",
+              "generator": "0",
+              "inverse_bound": "0",
+              "mixed_budget": "0",
+              "q": "1",
+              "remainder": "0",
+              "s": "1/6"
+            },
+            {
+              "backward_derivative": "0",
+              "envelope_bound": "0",
+              "generator": "0",
+              "inverse_bound": "0",
+              "mixed_budget": "0",
+              "q": "1",
+              "remainder": "0",
+              "s": "1/4"
+            },
+            {
+              "backward_derivative": "0",
+              "envelope_bound": "0",
+              "generator": "0",
+              "inverse_bound": "0",
+              "mixed_budget": "0",
+              "q": "1",
+              "remainder": "0",
+              "s": "1/2"
+            }
+          ]
+        },
+        {
+          "V": "0",
+          "active": 2,
+          "time_values": [
+            {
+              "backward_derivative": "0",
+              "envelope_bound": "4096/4225",
+              "generator": "0",
+              "inverse_bound": "0",
+              "mixed_budget": "8192/4225",
+              "q": "0",
+              "remainder": "0",
+              "s": "0"
+            },
+            {
+              "backward_derivative": "0",
+              "envelope_bound": "4096/4225",
+              "generator": "0",
+              "inverse_bound": "0",
+              "mixed_budget": "8192/4225",
+              "q": "0",
+              "remainder": "0",
+              "s": "1/6"
+            },
+            {
+              "backward_derivative": "0",
+              "envelope_bound": "4096/4225",
+              "generator": "0",
+              "inverse_bound": "0",
+              "mixed_budget": "8192/4225",
+              "q": "0",
+              "remainder": "0",
+              "s": "1/4"
+            },
+            {
+              "backward_derivative": "0",
+              "envelope_bound": "4096/4225",
+              "generator": "0",
+              "inverse_bound": "0",
+              "mixed_budget": "8192/4225",
+              "q": "0",
+              "remainder": "0",
+              "s": "1/2"
+            }
+          ]
+        },
+        {
+          "V": "1",
+          "active": 3,
+          "time_values": [
+            {
+              "backward_derivative": "9/25",
+              "envelope_bound": "10609/4225",
+              "generator": "-9/25",
+              "inverse_bound": "9/25",
+              "mixed_budget": "21218/4225",
+              "q": "1",
+              "remainder": "9/25",
+              "s": "0"
+            },
+            {
+              "backward_derivative": "324/1225",
+              "envelope_bound": "10609/4225",
+              "generator": "-54/175",
+              "inverse_bound": "324/1225",
+              "mixed_budget": "21218/4225",
+              "q": "166/175",
+              "remainder": "324/1225",
+              "s": "1/6"
+            },
+            {
+              "backward_derivative": "144/625",
+              "envelope_bound": "10609/4225",
+              "generator": "-36/125",
+              "inverse_bound": "144/625",
+              "mixed_budget": "21218/4225",
+              "q": "116/125",
+              "remainder": "144/625",
+              "s": "1/4"
+            },
+            {
+              "backward_derivative": "4/25",
+              "envelope_bound": "10609/4225",
+              "generator": "-6/25",
+              "inverse_bound": "4/25",
+              "mixed_budget": "21218/4225",
+              "q": "22/25",
+              "remainder": "4/25",
+              "s": "1/2"
+            }
+          ]
+        },
+        {
+          "V": "1",
+          "active": 4,
+          "time_values": [
+            {
+              "backward_derivative": "0",
+              "envelope_bound": "0",
+              "generator": "0",
+              "inverse_bound": "0",
+              "mixed_budget": "0",
+              "q": "1",
+              "remainder": "0",
+              "s": "0"
+            },
+            {
+              "backward_derivative": "0",
+              "envelope_bound": "0",
+              "generator": "0",
+              "inverse_bound": "0",
+              "mixed_budget": "0",
+              "q": "1",
+              "remainder": "0",
+              "s": "1/6"
+            },
+            {
+              "backward_derivative": "0",
+              "envelope_bound": "0",
+              "generator": "0",
+              "inverse_bound": "0",
+              "mixed_budget": "0",
+              "q": "1",
+              "remainder": "0",
+              "s": "1/4"
+            },
+            {
+              "backward_derivative": "0",
+              "envelope_bound": "0",
+              "generator": "0",
+              "inverse_bound": "0",
+              "mixed_budget": "0",
+              "q": "1",
+              "remainder": "0",
+              "s": "1/2"
+            }
+          ]
+        },
+        {
+          "V": "2",
+          "active": 5,
+          "time_values": [
+            {
+              "backward_derivative": "0",
+              "envelope_bound": "0",
+              "generator": "0",
+              "inverse_bound": "0",
+              "mixed_budget": "0",
+              "q": "2",
+              "remainder": "0",
+              "s": "0"
+            },
+            {
+              "backward_derivative": "0",
+              "envelope_bound": "0",
+              "generator": "0",
+              "inverse_bound": "0",
+              "mixed_budget": "0",
+              "q": "2",
+              "remainder": "0",
+              "s": "1/6"
+            },
+            {
+              "backward_derivative": "0",
+              "envelope_bound": "0",
+              "generator": "0",
+              "inverse_bound": "0",
+              "mixed_budget": "0",
+              "q": "2",
+              "remainder": "0",
+              "s": "1/4"
+            },
+            {
+              "backward_derivative": "0",
+              "envelope_bound": "0",
+              "generator": "0",
+              "inverse_bound": "0",
+              "mixed_budget": "0",
+              "q": "2",
+              "remainder": "0",
+              "s": "1/2"
+            }
+          ]
+        },
+        {
+          "V": "1",
+          "active": 6,
+          "time_values": [
+            {
+              "backward_derivative": "25/169",
+              "envelope_bound": "7921/4225",
+              "generator": "-25/169",
+              "inverse_bound": "25/169",
+              "mixed_budget": "15842/4225",
+              "q": "1",
+              "remainder": "25/169",
+              "s": "0"
+            },
+            {
+              "backward_derivative": "900/8281",
+              "envelope_bound": "7921/4225",
+              "generator": "-150/1183",
+              "inverse_bound": "900/8281",
+              "mixed_budget": "15842/4225",
+              "q": "1158/1183",
+              "remainder": "900/8281",
+              "s": "1/6"
+            },
+            {
+              "backward_derivative": "16/169",
+              "envelope_bound": "7921/4225",
+              "generator": "-20/169",
+              "inverse_bound": "16/169",
+              "mixed_budget": "15842/4225",
+              "q": "164/169",
+              "remainder": "16/169",
+              "s": "1/4"
+            },
+            {
+              "backward_derivative": "100/1521",
+              "envelope_bound": "7921/4225",
+              "generator": "-50/507",
+              "inverse_bound": "100/1521",
+              "mixed_budget": "15842/4225",
+              "q": "482/507",
+              "remainder": "100/1521",
+              "s": "1/2"
+            }
+          ]
+        },
+        {
+          "V": "32/13",
+          "active": 7,
+          "time_values": [
+            {
+              "backward_derivative": "4096/4225",
+              "envelope_bound": "16384/4225",
+              "generator": "-4096/4225",
+              "inverse_bound": "4096/4225",
+              "mixed_budget": "32768/4225",
+              "q": "32/13",
+              "remainder": "4096/4225",
+              "s": "0"
+            },
+            {
+              "backward_derivative": "147456/207025",
+              "envelope_bound": "16384/4225",
+              "generator": "-24576/29575",
+              "inverse_bound": "147456/207025",
+              "mixed_budget": "32768/4225",
+              "q": "68704/29575",
+              "remainder": "147456/207025",
+              "s": "1/6"
+            },
+            {
+              "backward_derivative": "65536/105625",
+              "envelope_bound": "16384/4225",
+              "generator": "-16384/21125",
+              "inverse_bound": "65536/105625",
+              "mixed_budget": "32768/4225",
+              "q": "47904/21125",
+              "remainder": "65536/105625",
+              "s": "1/4"
+            },
+            {
+              "backward_derivative": "16384/38025",
+              "envelope_bound": "16384/4225",
+              "generator": "-8192/12675",
+              "inverse_bound": "16384/38025",
+              "mixed_budget": "32768/4225",
+              "q": "27104/12675",
+              "remainder": "16384/38025",
+              "s": "1/2"
+            }
+          ]
+        }
+      ],
+      "strict_bregman_cases": 24,
+      "strict_mixed_cases": 21,
+      "w": [
+        "1",
+        "0",
+        "1"
+      ]
+    },
+    {
+      "Fmax": "129/49",
+      "edges": [
+        [
+          0,
+          1,
+          "3/2"
+        ],
+        [
+          1,
+          2,
+          "2"
+        ],
+        [
+          0,
+          2,
+          "5/3"
+        ]
+      ],
+      "envelope": [
+        "1",
+        "1075/696",
+        "2467/696"
+      ],
+      "five_class_assignments": 144,
+      "horizon": "1225/4176",
+      "integrated_budget": "52584718087/14160448512",
+      "n": 3,
+      "name": "triangle_unequal",
+      "non_psd_covariance_drop": {
+        "active": 3,
+        "covariance_drop": [
+          [
+            "1",
+            "5/13",
+            "0"
+          ],
+          [
+            "5/13",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0"
+          ]
+        ],
+        "indices": [
+          0,
+          1
+        ],
+        "principal_determinant": "-25/169",
+        "remainder": 2,
+        "root": 0
+      },
+      "original_budget": "52584718087/609253750",
+      "rates": [
+        "0",
+        "1",
+        "1/2"
+      ],
+      "row_sum_K": "2088/1225",
+      "signed_h_witness": {
+        "active": 3,
+        "error_if_abs_h_substituted": "30625/529308",
+        "exact_bregman": "-383670000/31965506521",
+        "h": [
+          "1",
+          "-6125/178789",
+          "2"
+        ],
+        "q": "2293632/2324257",
+        "q_after": "1",
+        "remainder": 1,
+        "root": 1,
+        "s": "1225/12528"
+      },
+      "state_count": 8,
+      "states": [
+        {
+          "V": "0",
+          "active": 0,
+          "time_values": [
+            {
+              "backward_derivative": "0",
+              "envelope_bound": "0",
+              "generator": "0",
+              "inverse_bound": "0",
+              "mixed_budget": "0",
+              "q": "0",
+              "remainder": "0",
+              "s": "0"
+            },
+            {
+              "backward_derivative": "0",
+              "envelope_bound": "0",
+              "generator": "0",
+              "inverse_bound": "0",
+              "mixed_budget": "0",
+              "q": "0",
+              "remainder": "0",
+              "s": "1225/12528"
+            },
+            {
+              "backward_derivative": "0",
+              "envelope_bound": "0",
+              "generator": "0",
+              "inverse_bound": "0",
+              "mixed_budget": "0",
+              "q": "0",
+              "remainder": "0",
+              "s": "1225/8352"
+            },
+            {
+              "backward_derivative": "0",
+              "envelope_bound": "0",
+              "generator": "0",
+              "inverse_bound": "0",
+              "mixed_budget": "0",
+              "q": "0",
+              "remainder": "0",
+              "s": "1225/4176"
+            }
+          ]
+        },
+        {
+          "V": "1",
+          "active": 1,
+          "time_values": [
+            {
+              "backward_derivative": "0",
+              "envelope_bound": "0",
+              "generator": "0",
+              "inverse_bound": "0",
+              "mixed_budget": "0",
+              "q": "1",
+              "remainder": "0",
+              "s": "0"
+            },
+            {
+              "backward_derivative": "0",
+              "envelope_bound": "0",
+              "generator": "0",
+              "inverse_bound": "0",
+              "mixed_budget": "0",
+              "q": "1",
+              "remainder": "0",
+              "s": "1225/12528"
+            },
+            {
+              "backward_derivative": "0",
+              "envelope_bound": "0",
+              "generator": "0",
+              "inverse_bound": "0",
+              "mixed_budget": "0",
+              "q": "1",
+              "remainder": "0",
+              "s": "1225/8352"
+            },
+            {
+              "backward_derivative": "0",
+              "envelope_bound": "0",
+              "generator": "0",
+              "inverse_bound": "0",
+              "mixed_budget": "0",
+              "q": "1",
+              "remainder": "0",
+              "s": "1225/4176"
+            }
+          ]
+        },
+        {
+          "V": "0",
+          "active": 2,
+          "time_values": [
+            {
+              "backward_derivative": "0",
+              "envelope_bound": "1155625/484416",
+              "generator": "0",
+              "inverse_bound": "0",
+              "mixed_budget": "1155625/242208",
+              "q": "0",
+              "remainder": "0",
+              "s": "0"
+            },
+            {
+              "backward_derivative": "0",
+              "envelope_bound": "1155625/484416",
+              "generator": "0",
+              "inverse_bound": "0",
+              "mixed_budget": "1155625/242208",
+              "q": "0",
+              "remainder": "0",
+              "s": "1225/12528"
+            },
+            {
+              "backward_derivative": "0",
+              "envelope_bound": "1155625/484416",
+              "generator": "0",
+              "inverse_bound": "0",
+              "mixed_budget": "1155625/242208",
+              "q": "0",
+              "remainder": "0",
+              "s": "1225/8352"
+            },
+            {
+              "backward_derivative": "0",
+              "envelope_bound": "1155625/484416",
+              "generator": "0",
+              "inverse_bound": "0",
+              "mixed_budget": "1155625/242208",
+              "q": "0",
+              "remainder": "0",
+              "s": "1225/4176"
+            }
+          ]
+        },
+        {
+          "V": "1",
+          "active": 3,
+          "time_values": [
+            {
+              "backward_derivative": "25/169",
+              "envelope_bound": "304677025/81866304",
+              "generator": "-25/169",
+              "inverse_bound": "25/169",
+              "mixed_budget": "304677025/40933152",
+              "q": "1",
+              "remainder": "25/169",
+              "s": "0"
+            },
+            {
+              "backward_derivative": "3923769600/31965506521",
+              "envelope_bound": "304677025/81866304",
+              "generator": "-313200/2324257",
+              "inverse_bound": "3923769600/31965506521",
+              "mixed_budget": "304677025/40933152",
+              "q": "2293632/2324257",
+              "remainder": "3923769600/31965506521",
+              "s": "1225/12528"
+            },
+            {
+              "backward_derivative": "1743897600/15500499001",
+              "envelope_bound": "304677025/81866304",
+              "generator": "-208800/1618513",
+              "inverse_bound": "1743897600/15500499001",
+              "mixed_budget": "304677025/40933152",
+              "q": "1587888/1618513",
+              "remainder": "1743897600/15500499001",
+              "s": "1225/8352"
+            },
+            {
+              "backward_derivative": "435974400/4929865369",
+              "envelope_bound": "304677025/81866304",
+              "generator": "-104400/912769",
+              "inverse_bound": "435974400/4929865369",
+              "mixed_budget": "304677025/40933152",
+              "q": "882144/912769",
+              "remainder": "435974400/4929865369",
+              "s": "1225/4176"
+            }
+          ]
+        },
+        {
+          "V": "4",
+          "active": 4,
+          "time_values": [
+            {
+              "backward_derivative": "2",
+              "envelope_bound": "6086089/1937664",
+              "generator": "-2",
+              "inverse_bound": "1",
+              "mixed_budget": "6086089/968832",
+              "q": "4",
+              "remainder": "1",
+              "s": "0"
+            },
+            {
+              "backward_derivative": "1255606272/690690961",
+              "envelope_bound": "6086089/1937664",
+              "generator": "-50112/26281",
+              "inverse_bound": "627803136/690690961",
+              "mixed_budget": "6086089/968832",
+              "q": "100224/26281",
+              "remainder": "627803136/690690961",
+              "s": "1225/12528"
+            },
+            {
+              "backward_derivative": "558047232/321449041",
+              "envelope_bound": "6086089/1937664",
+              "generator": "-33408/17929",
+              "inverse_bound": "279023616/321449041",
+              "mixed_budget": "6086089/968832",
+              "q": "66816/17929",
+              "remainder": "279023616/321449041",
+              "s": "1225/8352"
+            },
+            {
+              "backward_derivative": "139511808/91718929",
+              "envelope_bound": "6086089/1937664",
+              "generator": "-16704/9577",
+              "inverse_bound": "69755904/91718929",
+              "mixed_budget": "6086089/968832",
+              "q": "33408/9577",
+              "remainder": "69755904/91718929",
+              "s": "1225/4176"
+            }
+          ]
+        },
+        {
+          "V": "117/17",
+          "active": 5,
+          "time_values": [
+            {
+              "backward_derivative": "882/289",
+              "envelope_bound": "2256915049/559984896",
+              "generator": "-882/289",
+              "inverse_bound": "441/289",
+              "mixed_budget": "2256915049/279992448",
+              "q": "117/17",
+              "remainder": "441/289",
+              "s": "0"
+            },
+            {
+              "backward_derivative": "553722365952/199609687729",
+              "envelope_bound": "2256915049/559984896",
+              "generator": "-22099392/7595209",
+              "inverse_bound": "276861182976/199609687729",
+              "mixed_budget": "2256915049/279992448",
+              "q": "50112009/7595209",
+              "remainder": "276861182976/199609687729",
+              "s": "1225/12528"
+            },
+            {
+              "backward_derivative": "246098829312/92898772849",
+              "envelope_bound": "2256915049/559984896",
+              "generator": "-14732928/5181481",
+              "inverse_bound": "123049414656/92898772849",
+              "mixed_budget": "2256915049/279992448",
+              "q": "33499881/5181481",
+              "remainder": "123049414656/92898772849",
+              "s": "1225/8352"
+            },
+            {
+              "backward_derivative": "61524707328/26506770481",
+              "envelope_bound": "2256915049/559984896",
+              "generator": "-7366464/2767753",
+              "inverse_bound": "30762353664/26506770481",
+              "mixed_budget": "2256915049/279992448",
+              "q": "16887753/2767753",
+              "remainder": "30762353664/26506770481",
+              "s": "1225/4176"
+            }
+          ]
+        },
+        {
+          "V": "4",
+          "active": 6,
+          "time_values": [
+            {
+              "backward_derivative": "86/25",
+              "envelope_bound": "9924121/378450",
+              "generator": "-86/25",
+              "inverse_bound": "97/25",
+              "mixed_budget": "9924121/189225",
+              "q": "4",
+              "remainder": "97/25",
+              "s": "0"
+            },
+            {
+              "backward_derivative": "8896347746804736/3179944317090025",
+              "envelope_bound": "9924121/378450",
+              "generator": "-23004656861184/7410058697975",
+              "inverse_bound": "10099074827700288/3179944317090025",
+              "mixed_budget": "9924121/189225",
+              "q": "41693184/11278199",
+              "remainder": "262281942071526703104/83572116597442947025",
+              "s": "1225/12528"
+            },
+            {
+              "backward_derivative": "7285717894569984/2861106819169225",
+              "envelope_bound": "9924121/378450",
+              "generator": "-14214362643072/4795049643175",
+              "inverse_bound": "8299988619162624/2861106819169225",
+              "mixed_budget": "9924121/189225",
+              "q": "38151936/10697863",
+              "remainder": "29232229160003678208/10259356832177007005",
+              "s": "1225/8352"
+            },
+            {
+              "backward_derivative": "494378348076/249855021025",
+              "envelope_bound": "9924121/378450",
+              "generator": "-62793961812/23935556675",
+              "inverse_bound": "455760893781/199884016820",
+              "mixed_budget": "9924121/189225",
+              "q": "323640/99971",
+              "remainder": "5259761372480256/2392861536356425",
+              "s": "1225/4176"
+            }
+          ]
+        },
+        {
+          "V": "369/49",
+          "active": 7,
+          "time_values": [
+            {
+              "backward_derivative": "22533363/3001250",
+              "envelope_bound": "367804381489/8529552500",
+              "generator": "-22533363/3001250",
+              "inverse_bound": "2720857833/294122500",
+              "mixed_budget": "52584718087/609253750",
+              "q": "369/49",
+              "remainder": "2720857833/294122500",
+              "s": "0"
+            },
+            {
+              "backward_derivative": "16658562450038976/2798841151605625",
+              "envelope_bound": "367804381489/8529552500",
+              "generator": "-4529453333426370069516/679301449364666524375",
+              "inverse_bound": "733857648040374116724/99428831910789828125",
+              "mixed_budget": "52584718087/609253750",
+              "q": "10550962872/1534218175",
+              "remainder": "1814503238534322852498652608/247846998791703587279478125",
+              "s": "1225/12528"
+            },
+            {
+              "backward_derivative": "13465096217109504/2515050082575625",
+              "envelope_bound": "367804381489/8529552500",
+              "generator": "-1933052700539956308912/305909497100224889375",
+              "inverse_bound": "12148906532298014016/1823411309867328125",
+              "mixed_budget": "52584718087/609253750",
+              "q": "9600394896/1454357975",
+              "remainder": "696276581801072327185365504/105803071756468832855178125",
+              "s": "1225/8352"
+            },
+            {
+              "backward_derivative": "3517881568083/873617355625",
+              "envelope_bound": "367804381489/8529552500",
+              "generator": "-2687431610893600611/490716129986871250",
+              "inverse_bound": "2518159836914761653/496564104937250000",
+              "mixed_budget": "52584718087/609253750",
+              "q": "160475103/27105575",
+              "remainder": "273576579368900328754056/55355529164971589640625",
+              "s": "1225/4176"
+            }
+          ]
+        }
+      ],
+      "strict_bregman_cases": 51,
+      "strict_mixed_cases": 23,
+      "w": [
+        "1",
+        "0",
+        "2"
+      ]
+    },
+    {
+      "Fmax": "510/353",
+      "edges": [
+        [
+          0,
+          1,
+          "2"
+        ],
+        [
+          1,
+          3,
+          "2"
+        ],
+        [
+          0,
+          2,
+          "2"
+        ],
+        [
+          2,
+          3,
+          "2"
+        ]
+      ],
+      "envelope": [
+        "1",
+        "15/17",
+        "15/17",
+        "1"
+      ],
+      "five_class_assignments": 752,
+      "horizon": "353/1156",
+      "integrated_budget": "48883025/29482913",
+      "n": 4,
+      "name": "cycle4_opposite_sources",
+      "non_psd_covariance_drop": {
+        "active": 3,
+        "covariance_drop": [
+          [
+            "1",
+            "3/5",
+            "0",
+            "0"
+          ],
+          [
+            "3/5",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "0"
+          ]
+        ],
+        "indices": [
+          0,
+          1
+        ],
+        "principal_determinant": "-9/25",
+        "remainder": 2,
+        "root": 0
+      },
+      "original_budget": "1564256800/43986977",
+      "rates": [
+        "0",
+        "1",
+        "2/3",
+        "0"
+      ],
+      "row_sum_K": "578/353",
+      "signed_h_witness": {
+        "active": 3,
+        "error_if_abs_h_substituted": "1059/7225",
+        "exact_bregman": "-11017836/365001025",
+        "h": [
+          "1",
+          "-1059/19105",
+          "0",
+          "1"
+        ],
+        "q": "92348/95525",
+        "q_after": "1",
+        "remainder": 1,
+        "root": 1,
+        "s": "353/3468"
+      },
+      "state_count": 16,
+      "states": [
+        {
+          "V": "0",
+          "active": 0,
+          "time_values": [
+            {
+              "backward_derivative": "0",
+              "envelope_bound": "0",
+              "generator": "0",
+              "inverse_bound": "0",
+              "mixed_budget": "0",
+              "q": "0",
+              "remainder": "0",
+              "s": "0"
+            },
+            {
+              "backward_derivative": "0",
+              "envelope_bound": "0",
+              "generator": "0",
+              "inverse_bound": "0",
+              "mixed_budget": "0",
+              "q": "0",
+              "remainder": "0",
+              "s": "353/3468"
+            },
+            {
+              "backward_derivative": "0",
+              "envelope_bound": "0",
+              "generator": "0",
+              "inverse_bound": "0",
+              "mixed_budget": "0",
+              "q": "0",
+              "remainder": "0",
+              "s": "353/2312"
+            },
+            {
+              "backward_derivative": "0",
+              "envelope_bound": "0",
+              "generator": "0",
+              "inverse_bound": "0",
+              "mixed_budget": "0",
+              "q": "0",
+              "remainder": "0",
+              "s": "353/1156"
+            }
+          ]
+        },
+        {
+          "V": "1",
+          "active": 1,
+          "time_values": [
+            {
+              "backward_derivative": "0",
+              "envelope_bound": "0",
+              "generator": "0",
+              "inverse_bound": "0",
+              "mixed_budget": "0",
+              "q": "1",
+              "remainder": "0",
+              "s": "0"
+            },
+            {
+              "backward_derivative": "0",
+              "envelope_bound": "0",
+              "generator": "0",
+              "inverse_bound": "0",
+              "mixed_budget": "0",
+              "q": "1",
+              "remainder": "0",
+              "s": "353/3468"
+            },
+            {
+              "backward_derivative": "0",
+              "envelope_bound": "0",
+              "generator": "0",
+              "inverse_bound": "0",
+              "mixed_budget": "0",
+              "q": "1",
+              "remainder": "0",
+              "s": "353/2312"
+            },
+            {
+              "backward_derivative": "0",
+              "envelope_bound": "0",
+              "generator": "0",
+              "inverse_bound": "0",
+              "mixed_budget": "0",
+              "q": "1",
+              "remainder": "0",
+              "s": "353/1156"
+            }
+          ]
+        },
+        {
+          "V": "0",
+          "active": 2,
+          "time_values": [
+            {
+              "backward_derivative": "0",
+              "envelope_bound": "225/289",
+              "generator": "0",
+              "inverse_bound": "0",
+              "mixed_budget": "450/289",
+              "q": "0",
+              "remainder": "0",
+              "s": "0"
+            },
+            {
+              "backward_derivative": "0",
+              "envelope_bound": "225/289",
+              "generator": "0",
+              "inverse_bound": "0",
+              "mixed_budget": "450/289",
+              "q": "0",
+              "remainder": "0",
+              "s": "353/3468"
+            },
+            {
+              "backward_derivative": "0",
+              "envelope_bound": "225/289",
+              "generator": "0",
+              "inverse_bound": "0",
+              "mixed_budget": "450/289",
+              "q": "0",
+              "remainder": "0",
+              "s": "353/2312"
+            },
+            {
+              "backward_derivative": "0",
+              "envelope_bound": "225/289",
+              "generator": "0",
+              "inverse_bound": "0",
+              "mixed_budget": "450/289",
+              "q": "0",
+              "remainder": "0",
+              "s": "353/1156"
+            }
+          ]
+        },
+        {
+          "V": "1",
+          "active": 3,
+          "time_values": [
+            {
+              "backward_derivative": "9/25",
+              "envelope_bound": "15876/7225",
+              "generator": "-9/25",
+              "inverse_bound": "9/25",
+              "mixed_budget": "31752/7225",
+              "q": "1",
+              "remainder": "9/25",
+              "s": "0"
+            },
+            {
+              "backward_derivative": "108243216/365001025",
+              "envelope_bound": "15876/7225",
+              "generator": "-31212/95525",
+              "inverse_bound": "108243216/365001025",
+              "mixed_budget": "31752/7225",
+              "q": "92348/95525",
+              "remainder": "108243216/365001025",
+              "s": "353/3468"
+            },
+            {
+              "backward_derivative": "48108096/177555625",
+              "envelope_bound": "15876/7225",
+              "generator": "-20808/66625",
+              "inverse_bound": "48108096/177555625",
+              "mixed_budget": "31752/7225",
+              "q": "63448/66625",
+              "remainder": "48108096/177555625",
+              "s": "353/2312"
+            },
+            {
+              "backward_derivative": "1336336/6325225",
+              "envelope_bound": "15876/7225",
+              "generator": "-3468/12575",
+              "inverse_bound": "1336336/6325225",
+              "mixed_budget": "31752/7225",
+              "q": "11516/12575",
+              "remainder": "1336336/6325225",
+              "s": "353/1156"
+            }
+          ]
+        },
+        {
+          "V": "0",
+          "active": 4,
+          "time_values": [
+            {
+              "backward_derivative": "0",
+              "envelope_bound": "100/289",
+              "generator": "0",
+              "inverse_bound": "0",
+              "mixed_budget": "200/289",
+              "q": "0",
+              "remainder": "0",
+              "s": "0"
+            },
+            {
+              "backward_derivative": "0",
+              "envelope_bound": "100/289",
+              "generator": "0",
+              "inverse_bound": "0",
+              "mixed_budget": "200/289",
+              "q": "0",
+              "remainder": "0",
+              "s": "353/3468"
+            },
+            {
+              "backward_derivative": "0",
+              "envelope_bound": "100/289",
+              "generator": "0",
+              "inverse_bound": "0",
+              "mixed_budget": "200/289",
+              "q": "0",
+              "remainder": "0",
+              "s": "353/2312"
+            },
+            {
+              "backward_derivative": "0",
+              "envelope_bound": "100/289",
+              "generator": "0",
+              "inverse_bound": "0",
+              "mixed_budget": "200/289",
+              "q": "0",
+              "remainder": "0",
+              "s": "353/1156"
+            }
+          ]
+        },
+        {
+          "V": "1",
+          "active": 5,
+          "time_values": [
+            {
+              "backward_derivative": "6/25",
+              "envelope_bound": "7056/7225",
+              "generator": "-6/25",
+              "inverse_bound": "4/25",
+              "mixed_budget": "14112/7225",
+              "q": "1",
+              "remainder": "4/25",
+              "s": "0"
+            },
+            {
+              "backward_derivative": "162364824/771450625",
+              "envelope_bound": "7056/7225",
+              "generator": "-31212/138875",
+              "inverse_bound": "108243216/771450625",
+              "mixed_budget": "14112/7225",
+              "q": "135698/138875",
+              "remainder": "108243216/771450625",
+              "s": "353/3468"
+            },
+            {
+              "backward_derivative": "72162144/365001025",
+              "envelope_bound": "7056/7225",
+              "generator": "-20808/95525",
+              "inverse_bound": "48108096/365001025",
+              "mixed_budget": "14112/7225",
+              "q": "92348/95525",
+              "remainder": "48108096/365001025",
+              "s": "353/2312"
+            },
+            {
+              "backward_derivative": "18040536/108889225",
+              "envelope_bound": "7056/7225",
+              "generator": "-10404/52175",
+              "inverse_bound": "12027024/108889225",
+              "mixed_budget": "14112/7225",
+              "q": "48998/52175",
+              "remainder": "12027024/108889225",
+              "s": "353/1156"
+            }
+          ]
+        },
+        {
+          "V": "0",
+          "active": 6,
+          "time_values": [
+            {
+              "backward_derivative": "0",
+              "envelope_bound": "325/289",
+              "generator": "0",
+              "inverse_bound": "0",
+              "mixed_budget": "650/289",
+              "q": "0",
+              "remainder": "0",
+              "s": "0"
+            },
+            {
+              "backward_derivative": "0",
+              "envelope_bound": "325/289",
+              "generator": "0",
+              "inverse_bound": "0",
+              "mixed_budget": "650/289",
+              "q": "0",
+              "remainder": "0",
+              "s": "353/3468"
+            },
+            {
+              "backward_derivative": "0",
+              "envelope_bound": "325/289",
+              "generator": "0",
+              "inverse_bound": "0",
+              "mixed_budget": "650/289",
+              "q": "0",
+              "remainder": "0",
+              "s": "353/2312"
+            },
+            {
+              "backward_derivative": "0",
+              "envelope_bound": "325/289",
+              "generator": "0",
+              "inverse_bound": "0",
+              "mixed_budget": "650/289",
+              "q": "0",
+              "remainder": "0",
+              "s": "353/1156"
+            }
+          ]
+        },
+        {
+          "V": "1",
+          "active": 7,
+          "time_values": [
+            {
+              "backward_derivative": "3/5",
+              "envelope_bound": "59337/10625",
+              "generator": "-3/5",
+              "inverse_bound": "433/625",
+              "mixed_budget": "118674/10625",
+              "q": "1",
+              "remainder": "433/625",
+              "s": "0"
+            },
+            {
+              "backward_derivative": "73050539411574000/152006897071823161",
+              "envelope_bound": "59337/10625",
+              "generator": "-47281784641449292476/87926884794604728125",
+              "inverse_bound": "920285064523007041104/1615073281388121085625",
+              "mixed_budget": "118674/10625",
+              "q": "6265719452/6627970523",
+              "remainder": "1132520751192024135932377392/2016528721791892897747159375",
+              "s": "353/3468"
+            },
+            {
+              "backward_derivative": "3788779464216000/8731967464330009",
+              "envelope_bound": "59337/10625",
+              "generator": "-5174456468103385272/10110188297433615625",
+              "inverse_bound": "48414222858076747776/92777154308506345625",
+              "mixed_budget": "118674/10625",
+              "q": "1464823976/1588564949",
+              "remainder": "28357291401765551203785408/55573324419007018810428125",
+              "s": "353/2312"
+            },
+            {
+              "backward_derivative": "17303464042000/52652560960447",
+              "envelope_bound": "59337/10625",
+              "generator": "-96143103791053068/214130308485156875",
+              "inverse_bound": "1620756344276213456/3916034221433245625",
+              "mixed_budget": "118674/10625",
+              "q": "282130484/326368091",
+              "remainder": "1945146416069402088016/4935054021999982425625",
+              "s": "353/1156"
+            }
+          ]
+        },
+        {
+          "V": "1",
+          "active": 8,
+          "time_values": [
+            {
+              "backward_derivative": "0",
+              "envelope_bound": "0",
+              "generator": "0",
+              "inverse_bound": "0",
+              "mixed_budget": "0",
+              "q": "1",
+              "remainder": "0",
+              "s": "0"
+            },
+            {
+              "backward_derivative": "0",
+              "envelope_bound": "0",
+              "generator": "0",
+              "inverse_bound": "0",
+              "mixed_budget": "0",
+              "q": "1",
+              "remainder": "0",
+              "s": "353/3468"
+            },
+            {
+              "backward_derivative": "0",
+              "envelope_bound": "0",
+              "generator": "0",
+              "inverse_bound": "0",
+              "mixed_budget": "0",
+              "q": "1",
+              "remainder": "0",
+              "s": "353/2312"
+            },
+            {
+              "backward_derivative": "0",
+              "envelope_bound": "0",
+              "generator": "0",
+              "inverse_bound": "0",
+              "mixed_budget": "0",
+              "q": "1",
+              "remainder": "0",
+              "s": "353/1156"
+            }
+          ]
+        },
+        {
+          "V": "2",
+          "active": 9,
+          "time_values": [
+            {
+              "backward_derivative": "0",
+              "envelope_bound": "0",
+              "generator": "0",
+              "inverse_bound": "0",
+              "mixed_budget": "0",
+              "q": "2",
+              "remainder": "0",
+              "s": "0"
+            },
+            {
+              "backward_derivative": "0",
+              "envelope_bound": "0",
+              "generator": "0",
+              "inverse_bound": "0",
+              "mixed_budget": "0",
+              "q": "2",
+              "remainder": "0",
+              "s": "353/3468"
+            },
+            {
+              "backward_derivative": "0",
+              "envelope_bound": "0",
+              "generator": "0",
+              "inverse_bound": "0",
+              "mixed_budget": "0",
+              "q": "2",
+              "remainder": "0",
+              "s": "353/2312"
+            },
+            {
+              "backward_derivative": "0",
+              "envelope_bound": "0",
+              "generator": "0",
+              "inverse_bound": "0",
+              "mixed_budget": "0",
+              "q": "2",
+              "remainder": "0",
+              "s": "353/1156"
+            }
+          ]
+        },
+        {
+          "V": "1",
+          "active": 10,
+          "time_values": [
+            {
+              "backward_derivative": "9/25",
+              "envelope_bound": "15876/7225",
+              "generator": "-9/25",
+              "inverse_bound": "9/25",
+              "mixed_budget": "31752/7225",
+              "q": "1",
+              "remainder": "9/25",
+              "s": "0"
+            },
+            {
+              "backward_derivative": "108243216/365001025",
+              "envelope_bound": "15876/7225",
+              "generator": "-31212/95525",
+              "inverse_bound": "108243216/365001025",
+              "mixed_budget": "31752/7225",
+              "q": "92348/95525",
+              "remainder": "108243216/365001025",
+              "s": "353/3468"
+            },
+            {
+              "backward_derivative": "48108096/177555625",
+              "envelope_bound": "15876/7225",
+              "generator": "-20808/66625",
+              "inverse_bound": "48108096/177555625",
+              "mixed_budget": "31752/7225",
+              "q": "63448/66625",
+              "remainder": "48108096/177555625",
+              "s": "353/2312"
+            },
+            {
+              "backward_derivative": "1336336/6325225",
+              "envelope_bound": "15876/7225",
+              "generator": "-3468/12575",
+              "inverse_bound": "1336336/6325225",
+              "mixed_budget": "31752/7225",
+              "q": "11516/12575",
+              "remainder": "1336336/6325225",
+              "s": "353/1156"
+            }
+          ]
+        },
+        {
+          "V": "68/25",
+          "active": 11,
+          "time_values": [
+            {
+              "backward_derivative": "36/25",
+              "envelope_bound": "31329/7225",
+              "generator": "-36/25",
+              "inverse_bound": "36/25",
+              "mixed_budget": "62658/7225",
+              "q": "68/25",
+              "remainder": "36/25",
+              "s": "0"
+            },
+            {
+              "backward_derivative": "432972864/365001025",
+              "envelope_bound": "31329/7225",
+              "generator": "-124848/95525",
+              "inverse_bound": "432972864/365001025",
+              "mixed_budget": "62658/7225",
+              "q": "49424/19105",
+              "remainder": "432972864/365001025",
+              "s": "353/3468"
+            },
+            {
+              "backward_derivative": "192432384/177555625",
+              "envelope_bound": "31329/7225",
+              "generator": "-83232/66625",
+              "inverse_bound": "192432384/177555625",
+              "mixed_budget": "62658/7225",
+              "q": "168512/66625",
+              "remainder": "192432384/177555625",
+              "s": "353/2312"
+            },
+            {
+              "backward_derivative": "5345344/6325225",
+              "envelope_bound": "31329/7225",
+              "generator": "-13872/12575",
+              "inverse_bound": "5345344/6325225",
+              "mixed_budget": "62658/7225",
+              "q": "29968/12575",
+              "remainder": "5345344/6325225",
+              "s": "353/1156"
+            }
+          ]
+        },
+        {
+          "V": "1",
+          "active": 12,
+          "time_values": [
+            {
+              "backward_derivative": "6/25",
+              "envelope_bound": "7056/7225",
+              "generator": "-6/25",
+              "inverse_bound": "4/25",
+              "mixed_budget": "14112/7225",
+              "q": "1",
+              "remainder": "4/25",
+              "s": "0"
+            },
+            {
+              "backward_derivative": "162364824/771450625",
+              "envelope_bound": "7056/7225",
+              "generator": "-31212/138875",
+              "inverse_bound": "108243216/771450625",
+              "mixed_budget": "14112/7225",
+              "q": "135698/138875",
+              "remainder": "108243216/771450625",
+              "s": "353/3468"
+            },
+            {
+              "backward_derivative": "72162144/365001025",
+              "envelope_bound": "7056/7225",
+              "generator": "-20808/95525",
+              "inverse_bound": "48108096/365001025",
+              "mixed_budget": "14112/7225",
+              "q": "92348/95525",
+              "remainder": "48108096/365001025",
+              "s": "353/2312"
+            },
+            {
+              "backward_derivative": "18040536/108889225",
+              "envelope_bound": "7056/7225",
+              "generator": "-10404/52175",
+              "inverse_bound": "12027024/108889225",
+              "mixed_budget": "14112/7225",
+              "q": "48998/52175",
+              "remainder": "12027024/108889225",
+              "s": "353/1156"
+            }
+          ]
+        },
+        {
+          "V": "68/25",
+          "active": 13,
+          "time_values": [
+            {
+              "backward_derivative": "24/25",
+              "envelope_bound": "13924/7225",
+              "generator": "-24/25",
+              "inverse_bound": "16/25",
+              "mixed_budget": "27848/7225",
+              "q": "68/25",
+              "remainder": "16/25",
+              "s": "0"
+            },
+            {
+              "backward_derivative": "649459296/771450625",
+              "envelope_bound": "13924/7225",
+              "generator": "-124848/138875",
+              "inverse_bound": "432972864/771450625",
+              "mixed_budget": "27848/7225",
+              "q": "365032/138875",
+              "remainder": "432972864/771450625",
+              "s": "353/3468"
+            },
+            {
+              "backward_derivative": "288648576/365001025",
+              "envelope_bound": "13924/7225",
+              "generator": "-83232/95525",
+              "inverse_bound": "192432384/365001025",
+              "mixed_budget": "27848/7225",
+              "q": "49424/19105",
+              "remainder": "192432384/365001025",
+              "s": "353/2312"
+            },
+            {
+              "backward_derivative": "72162144/108889225",
+              "envelope_bound": "13924/7225",
+              "generator": "-41616/52175",
+              "inverse_bound": "48108096/108889225",
+              "mixed_budget": "27848/7225",
+              "q": "129208/52175",
+              "remainder": "48108096/108889225",
+              "s": "353/1156"
+            }
+          ]
+        },
+        {
+          "V": "1",
+          "active": 14,
+          "time_values": [
+            {
+              "backward_derivative": "3/5",
+              "envelope_bound": "59337/10625",
+              "generator": "-3/5",
+              "inverse_bound": "433/625",
+              "mixed_budget": "118674/10625",
+              "q": "1",
+              "remainder": "433/625",
+              "s": "0"
+            },
+            {
+              "backward_derivative": "73050539411574000/152006897071823161",
+              "envelope_bound": "59337/10625",
+              "generator": "-47281784641449292476/87926884794604728125",
+              "inverse_bound": "920285064523007041104/1615073281388121085625",
+              "mixed_budget": "118674/10625",
+              "q": "6265719452/6627970523",
+              "remainder": "1132520751192024135932377392/2016528721791892897747159375",
+              "s": "353/3468"
+            },
+            {
+              "backward_derivative": "3788779464216000/8731967464330009",
+              "envelope_bound": "59337/10625",
+              "generator": "-5174456468103385272/10110188297433615625",
+              "inverse_bound": "48414222858076747776/92777154308506345625",
+              "mixed_budget": "118674/10625",
+              "q": "1464823976/1588564949",
+              "remainder": "28357291401765551203785408/55573324419007018810428125",
+              "s": "353/2312"
+            },
+            {
+              "backward_derivative": "17303464042000/52652560960447",
+              "envelope_bound": "59337/10625",
+              "generator": "-96143103791053068/214130308485156875",
+              "inverse_bound": "1620756344276213456/3916034221433245625",
+              "mixed_budget": "118674/10625",
+              "q": "282130484/326368091",
+              "remainder": "1945146416069402088016/4935054021999982425625",
+              "s": "353/1156"
+            }
+          ]
+        },
+        {
+          "V": "1156/353",
+          "active": 15,
+          "time_values": [
+            {
+              "backward_derivative": "433500/124609",
+              "envelope_bound": "778368272/43986977",
+              "generator": "-433500/124609",
+              "inverse_bound": "198251972/43986977",
+              "mixed_budget": "1564256800/43986977",
+              "q": "1156/353",
+              "remainder": "198251972/43986977",
+              "s": "0"
+            },
+            {
+              "backward_derivative": "61956218304/23147492449",
+              "envelope_bound": "778368272/43986977",
+              "generator": "-58708901536687728/19379238306818665",
+              "inverse_bound": "8243264838196800/2361437737169633",
+              "mixed_budget": "1564256800/43986977",
+              "q": "7666672/2586431",
+              "remainder": "601288818897282328512/173436203159665420535",
+              "s": "353/3468"
+            },
+            {
+              "backward_derivative": "909793011456/382924578481",
+              "envelope_bound": "778368272/43986977",
+              "generator": "-6330252017756448/2224362567205805",
+              "inverse_bound": "420405615772416/135172376203793",
+              "mixed_budget": "1564256800/43986977",
+              "q": "1754848/618809",
+              "remainder": "4236835703450526574848/1376455575850056986245",
+              "s": "353/2312"
+            },
+            {
+              "backward_derivative": "686667236800/397922517721",
+              "envelope_bound": "778368272/43986977",
+              "generator": "-563213270361072/233756877518363",
+              "inverse_bound": "321318798728768/140466648755513",
+              "mixed_budget": "1564256800/43986977",
+              "q": "1593872/630811",
+              "remainder": "330183227083344478784/147456409664236082393",
+              "s": "353/1156"
+            }
+          ]
+        }
+      ],
+      "strict_bregman_cases": 126,
+      "strict_mixed_cases": 72,
+      "w": [
+        "1",
+        "0",
+        "0",
+        "1"
+      ]
+    },
+    {
+      "Fmax": "3/5",
+      "edges": [
+        [
+          0,
+          1,
+          "2"
+        ],
+        [
+          2,
+          3,
+          "3/2"
+        ]
+      ],
+      "envelope": [
+        "1",
+        "3/5",
+        "3/5",
+        "0"
+      ],
+      "five_class_assignments": 64,
+      "horizon": "1/2",
+      "integrated_budget": "9/20",
+      "n": 4,
+      "name": "disconnected_source_extinction",
+      "non_psd_covariance_drop": {
+        "active": 3,
+        "covariance_drop": [
+          [
+            "1",
+            "3/5",
+            "0",
+            "0"
+          ],
+          [
+            "3/5",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "0"
+          ]
+        ],
+        "indices": [
+          0,
+          1
+        ],
+        "principal_determinant": "-9/25",
+        "remainder": 2,
+        "root": 0
+      },
+      "original_budget": "18/5",
+      "rates": [
+        "0",
+        "1",
+        "1",
+        "0"
+      ],
+      "row_sum_K": "1",
+      "signed_h_witness": {
+        "active": 3,
+        "error_if_abs_h_substituted": "6/25",
+        "exact_bregman": "-54/1225",
+        "h": [
+          "1",
+          "-3/35",
+          "0",
+          "0"
+        ],
+        "q": "166/175",
+        "q_after": "1",
+        "remainder": 1,
+        "root": 1,
+        "s": "1/6"
+      },
+      "state_count": 16,
+      "states": [
+        {
+          "V": "0",
+          "active": 0,
+          "time_values": [
+            {
+              "backward_derivative": "0",
+              "envelope_bound": "0",
+              "generator": "0",
+              "inverse_bound": "0",
+              "mixed_budget": "0",
+              "q": "0",
+              "remainder": "0",
+              "s": "0"
+            },
+            {
+              "backward_derivative": "0",
+              "envelope_bound": "0",
+              "generator": "0",
+              "inverse_bound": "0",
+              "mixed_budget": "0",
+              "q": "0",
+              "remainder": "0",
+              "s": "1/6"
+            },
+            {
+              "backward_derivative": "0",
+              "envelope_bound": "0",
+              "generator": "0",
+              "inverse_bound": "0",
+              "mixed_budget": "0",
+              "q": "0",
+              "remainder": "0",
+              "s": "1/4"
+            },
+            {
+              "backward_derivative": "0",
+              "envelope_bound": "0",
+              "generator": "0",
+              "inverse_bound": "0",
+              "mixed_budget": "0",
+              "q": "0",
+              "remainder": "0",
+              "s": "1/2"
+            }
+          ]
+        },
+        {
+          "V": "1",
+          "active": 1,
+          "time_values": [
+            {
+              "backward_derivative": "0",
+              "envelope_bound": "0",
+              "generator": "0",
+              "inverse_bound": "0",
+              "mixed_budget": "0",
+              "q": "1",
+              "remainder": "0",
+              "s": "0"
+            },
+            {
+              "backward_derivative": "0",
+              "envelope_bound": "0",
+              "generator": "0",
+              "inverse_bound": "0",
+              "mixed_budget": "0",
+              "q": "1",
+              "remainder": "0",
+              "s": "1/6"
+            },
+            {
+              "backward_derivative": "0",
+              "envelope_bound": "0",
+              "generator": "0",
+              "inverse_bound": "0",
+              "mixed_budget": "0",
+              "q": "1",
+              "remainder": "0",
+              "s": "1/4"
+            },
+            {
+              "backward_derivative": "0",
+              "envelope_bound": "0",
+              "generator": "0",
+              "inverse_bound": "0",
+              "mixed_budget": "0",
+              "q": "1",
+              "remainder": "0",
+              "s": "1/2"
+            }
+          ]
+        },
+        {
+          "V": "0",
+          "active": 2,
+          "time_values": [
+            {
+              "backward_derivative": "0",
+              "envelope_bound": "9/25",
+              "generator": "0",
+              "inverse_bound": "0",
+              "mixed_budget": "18/25",
+              "q": "0",
+              "remainder": "0",
+              "s": "0"
+            },
+            {
+              "backward_derivative": "0",
+              "envelope_bound": "9/25",
+              "generator": "0",
+              "inverse_bound": "0",
+              "mixed_budget": "18/25",
+              "q": "0",
+              "remainder": "0",
+              "s": "1/6"
+            },
+            {
+              "backward_derivative": "0",
+              "envelope_bound": "9/25",
+              "generator": "0",
+              "inverse_bound": "0",
+              "mixed_budget": "18/25",
+              "q": "0",
+              "remainder": "0",
+              "s": "1/4"
+            },
+            {
+              "backward_derivative": "0",
+              "envelope_bound": "9/25",
+              "generator": "0",
+              "inverse_bound": "0",
+              "mixed_budget": "18/25",
+              "q": "0",
+              "remainder": "0",
+              "s": "1/2"
+            }
+          ]
+        },
+        {
+          "V": "1",
+          "active": 3,
+          "time_values": [
+            {
+              "backward_derivative": "9/25",
+              "envelope_bound": "36/25",
+              "generator": "-9/25",
+              "inverse_bound": "9/25",
+              "mixed_budget": "72/25",
+              "q": "1",
+              "remainder": "9/25",
+              "s": "0"
+            },
+            {
+              "backward_derivative": "324/1225",
+              "envelope_bound": "36/25",
+              "generator": "-54/175",
+              "inverse_bound": "324/1225",
+              "mixed_budget": "72/25",
+              "q": "166/175",
+              "remainder": "324/1225",
+              "s": "1/6"
+            },
+            {
+              "backward_derivative": "144/625",
+              "envelope_bound": "36/25",
+              "generator": "-36/125",
+              "inverse_bound": "144/625",
+              "mixed_budget": "72/25",
+              "q": "116/125",
+              "remainder": "144/625",
+              "s": "1/4"
+            },
+            {
+              "backward_derivative": "4/25",
+              "envelope_bound": "36/25",
+              "generator": "-6/25",
+              "inverse_bound": "4/25",
+              "mixed_budget": "72/25",
+              "q": "22/25",
+              "remainder": "4/25",
+              "s": "1/2"
+            }
+          ]
+        },
+        {
+          "V": "0",
+          "active": 4,
+          "time_values": [
+            {
+              "backward_derivative": "0",
+              "envelope_bound": "9/25",
+              "generator": "0",
+              "inverse_bound": "0",
+              "mixed_budget": "18/25",
+              "q": "0",
+              "remainder": "0",
+              "s": "0"
+            },
+            {
+              "backward_derivative": "0",
+              "envelope_bound": "9/25",
+              "generator": "0",
+              "inverse_bound": "0",
+              "mixed_budget": "18/25",
+              "q": "0",
+              "remainder": "0",
+              "s": "1/6"
+            },
+            {
+              "backward_derivative": "0",
+              "envelope_bound": "9/25",
+              "generator": "0",
+              "inverse_bound": "0",
+              "mixed_budget": "18/25",
+              "q": "0",
+              "remainder": "0",
+              "s": "1/4"
+            },
+            {
+              "backward_derivative": "0",
+              "envelope_bound": "9/25",
+              "generator": "0",
+              "inverse_bound": "0",
+              "mixed_budget": "18/25",
+              "q": "0",
+              "remainder": "0",
+              "s": "1/2"
+            }
+          ]
+        },
+        {
+          "V": "1",
+          "active": 5,
+          "time_values": [
+            {
+              "backward_derivative": "0",
+              "envelope_bound": "9/25",
+              "generator": "0",
+              "inverse_bound": "0",
+              "mixed_budget": "18/25",
+              "q": "1",
+              "remainder": "0",
+              "s": "0"
+            },
+            {
+              "backward_derivative": "0",
+              "envelope_bound": "9/25",
+              "generator": "0",
+              "inverse_bound": "0",
+              "mixed_budget": "18/25",
+              "q": "1",
+              "remainder": "0",
+              "s": "1/6"
+            },
+            {
+              "backward_derivative": "0",
+              "envelope_bound": "9/25",
+              "generator": "0",
+              "inverse_bound": "0",
+              "mixed_budget": "18/25",
+              "q": "1",
+              "remainder": "0",
+              "s": "1/4"
+            },
+            {
+              "backward_derivative": "0",
+              "envelope_bound": "9/25",
+              "generator": "0",
+              "inverse_bound": "0",
+              "mixed_budget": "18/25",
+              "q": "1",
+              "remainder": "0",
+              "s": "1/2"
+            }
+          ]
+        },
+        {
+          "V": "0",
+          "active": 6,
+          "time_values": [
+            {
+              "backward_derivative": "0",
+              "envelope_bound": "18/25",
+              "generator": "0",
+              "inverse_bound": "0",
+              "mixed_budget": "36/25",
+              "q": "0",
+              "remainder": "0",
+              "s": "0"
+            },
+            {
+              "backward_derivative": "0",
+              "envelope_bound": "18/25",
+              "generator": "0",
+              "inverse_bound": "0",
+              "mixed_budget": "36/25",
+              "q": "0",
+              "remainder": "0",
+              "s": "1/6"
+            },
+            {
+              "backward_derivative": "0",
+              "envelope_bound": "18/25",
+              "generator": "0",
+              "inverse_bound": "0",
+              "mixed_budget": "36/25",
+              "q": "0",
+              "remainder": "0",
+              "s": "1/4"
+            },
+            {
+              "backward_derivative": "0",
+              "envelope_bound": "18/25",
+              "generator": "0",
+              "inverse_bound": "0",
+              "mixed_budget": "36/25",
+              "q": "0",
+              "remainder": "0",
+              "s": "1/2"
+            }
+          ]
+        },
+        {
+          "V": "1",
+          "active": 7,
+          "time_values": [
+            {
+              "backward_derivative": "9/25",
+              "envelope_bound": "9/5",
+              "generator": "-9/25",
+              "inverse_bound": "9/25",
+              "mixed_budget": "18/5",
+              "q": "1",
+              "remainder": "9/25",
+              "s": "0"
+            },
+            {
+              "backward_derivative": "324/1225",
+              "envelope_bound": "9/5",
+              "generator": "-54/175",
+              "inverse_bound": "324/1225",
+              "mixed_budget": "18/5",
+              "q": "166/175",
+              "remainder": "324/1225",
+              "s": "1/6"
+            },
+            {
+              "backward_derivative": "144/625",
+              "envelope_bound": "9/5",
+              "generator": "-36/125",
+              "inverse_bound": "144/625",
+              "mixed_budget": "18/5",
+              "q": "116/125",
+              "remainder": "144/625",
+              "s": "1/4"
+            },
+            {
+              "backward_derivative": "4/25",
+              "envelope_bound": "9/5",
+              "generator": "-6/25",
+              "inverse_bound": "4/25",
+              "mixed_budget": "18/5",
+              "q": "22/25",
+              "remainder": "4/25",
+              "s": "1/2"
+            }
+          ]
+        },
+        {
+          "V": "0",
+          "active": 8,
+          "time_values": [
+            {
+              "backward_derivative": "0",
+              "envelope_bound": "0",
+              "generator": "0",
+              "inverse_bound": "0",
+              "mixed_budget": "0",
+              "q": "0",
+              "remainder": "0",
+              "s": "0"
+            },
+            {
+              "backward_derivative": "0",
+              "envelope_bound": "0",
+              "generator": "0",
+              "inverse_bound": "0",
+              "mixed_budget": "0",
+              "q": "0",
+              "remainder": "0",
+              "s": "1/6"
+            },
+            {
+              "backward_derivative": "0",
+              "envelope_bound": "0",
+              "generator": "0",
+              "inverse_bound": "0",
+              "mixed_budget": "0",
+              "q": "0",
+              "remainder": "0",
+              "s": "1/4"
+            },
+            {
+              "backward_derivative": "0",
+              "envelope_bound": "0",
+              "generator": "0",
+              "inverse_bound": "0",
+              "mixed_budget": "0",
+              "q": "0",
+              "remainder": "0",
+              "s": "1/2"
+            }
+          ]
+        },
+        {
+          "V": "1",
+          "active": 9,
+          "time_values": [
+            {
+              "backward_derivative": "0",
+              "envelope_bound": "0",
+              "generator": "0",
+              "inverse_bound": "0",
+              "mixed_budget": "0",
+              "q": "1",
+              "remainder": "0",
+              "s": "0"
+            },
+            {
+              "backward_derivative": "0",
+              "envelope_bound": "0",
+              "generator": "0",
+              "inverse_bound": "0",
+              "mixed_budget": "0",
+              "q": "1",
+              "remainder": "0",
+              "s": "1/6"
+            },
+            {
+              "backward_derivative": "0",
+              "envelope_bound": "0",
+              "generator": "0",
+              "inverse_bound": "0",
+              "mixed_budget": "0",
+              "q": "1",
+              "remainder": "0",
+              "s": "1/4"
+            },
+            {
+              "backward_derivative": "0",
+              "envelope_bound": "0",
+              "generator": "0",
+              "inverse_bound": "0",
+              "mixed_budget": "0",
+              "q": "1",
+              "remainder": "0",
+              "s": "1/2"
+            }
+          ]
+        },
+        {
+          "V": "0",
+          "active": 10,
+          "time_values": [
+            {
+              "backward_derivative": "0",
+              "envelope_bound": "9/25",
+              "generator": "0",
+              "inverse_bound": "0",
+              "mixed_budget": "18/25",
+              "q": "0",
+              "remainder": "0",
+              "s": "0"
+            },
+            {
+              "backward_derivative": "0",
+              "envelope_bound": "9/25",
+              "generator": "0",
+              "inverse_bound": "0",
+              "mixed_budget": "18/25",
+              "q": "0",
+              "remainder": "0",
+              "s": "1/6"
+            },
+            {
+              "backward_derivative": "0",
+              "envelope_bound": "9/25",
+              "generator": "0",
+              "inverse_bound": "0",
+              "mixed_budget": "18/25",
+              "q": "0",
+              "remainder": "0",
+              "s": "1/4"
+            },
+            {
+              "backward_derivative": "0",
+              "envelope_bound": "9/25",
+              "generator": "0",
+              "inverse_bound": "0",
+              "mixed_budget": "18/25",
+              "q": "0",
+              "remainder": "0",
+              "s": "1/2"
+            }
+          ]
+        },
+        {
+          "V": "1",
+          "active": 11,
+          "time_values": [
+            {
+              "backward_derivative": "9/25",
+              "envelope_bound": "36/25",
+              "generator": "-9/25",
+              "inverse_bound": "9/25",
+              "mixed_budget": "72/25",
+              "q": "1",
+              "remainder": "9/25",
+              "s": "0"
+            },
+            {
+              "backward_derivative": "324/1225",
+              "envelope_bound": "36/25",
+              "generator": "-54/175",
+              "inverse_bound": "324/1225",
+              "mixed_budget": "72/25",
+              "q": "166/175",
+              "remainder": "324/1225",
+              "s": "1/6"
+            },
+            {
+              "backward_derivative": "144/625",
+              "envelope_bound": "36/25",
+              "generator": "-36/125",
+              "inverse_bound": "144/625",
+              "mixed_budget": "72/25",
+              "q": "116/125",
+              "remainder": "144/625",
+              "s": "1/4"
+            },
+            {
+              "backward_derivative": "4/25",
+              "envelope_bound": "36/25",
+              "generator": "-6/25",
+              "inverse_bound": "4/25",
+              "mixed_budget": "72/25",
+              "q": "22/25",
+              "remainder": "4/25",
+              "s": "1/2"
+            }
+          ]
+        },
+        {
+          "V": "0",
+          "active": 12,
+          "time_values": [
+            {
+              "backward_derivative": "0",
+              "envelope_bound": "9/25",
+              "generator": "0",
+              "inverse_bound": "0",
+              "mixed_budget": "18/25",
+              "q": "0",
+              "remainder": "0",
+              "s": "0"
+            },
+            {
+              "backward_derivative": "0",
+              "envelope_bound": "9/25",
+              "generator": "0",
+              "inverse_bound": "0",
+              "mixed_budget": "18/25",
+              "q": "0",
+              "remainder": "0",
+              "s": "1/6"
+            },
+            {
+              "backward_derivative": "0",
+              "envelope_bound": "9/25",
+              "generator": "0",
+              "inverse_bound": "0",
+              "mixed_budget": "18/25",
+              "q": "0",
+              "remainder": "0",
+              "s": "1/4"
+            },
+            {
+              "backward_derivative": "0",
+              "envelope_bound": "9/25",
+              "generator": "0",
+              "inverse_bound": "0",
+              "mixed_budget": "18/25",
+              "q": "0",
+              "remainder": "0",
+              "s": "1/2"
+            }
+          ]
+        },
+        {
+          "V": "1",
+          "active": 13,
+          "time_values": [
+            {
+              "backward_derivative": "0",
+              "envelope_bound": "9/25",
+              "generator": "0",
+              "inverse_bound": "0",
+              "mixed_budget": "18/25",
+              "q": "1",
+              "remainder": "0",
+              "s": "0"
+            },
+            {
+              "backward_derivative": "0",
+              "envelope_bound": "9/25",
+              "generator": "0",
+              "inverse_bound": "0",
+              "mixed_budget": "18/25",
+              "q": "1",
+              "remainder": "0",
+              "s": "1/6"
+            },
+            {
+              "backward_derivative": "0",
+              "envelope_bound": "9/25",
+              "generator": "0",
+              "inverse_bound": "0",
+              "mixed_budget": "18/25",
+              "q": "1",
+              "remainder": "0",
+              "s": "1/4"
+            },
+            {
+              "backward_derivative": "0",
+              "envelope_bound": "9/25",
+              "generator": "0",
+              "inverse_bound": "0",
+              "mixed_budget": "18/25",
+              "q": "1",
+              "remainder": "0",
+              "s": "1/2"
+            }
+          ]
+        },
+        {
+          "V": "0",
+          "active": 14,
+          "time_values": [
+            {
+              "backward_derivative": "0",
+              "envelope_bound": "18/25",
+              "generator": "0",
+              "inverse_bound": "0",
+              "mixed_budget": "36/25",
+              "q": "0",
+              "remainder": "0",
+              "s": "0"
+            },
+            {
+              "backward_derivative": "0",
+              "envelope_bound": "18/25",
+              "generator": "0",
+              "inverse_bound": "0",
+              "mixed_budget": "36/25",
+              "q": "0",
+              "remainder": "0",
+              "s": "1/6"
+            },
+            {
+              "backward_derivative": "0",
+              "envelope_bound": "18/25",
+              "generator": "0",
+              "inverse_bound": "0",
+              "mixed_budget": "36/25",
+              "q": "0",
+              "remainder": "0",
+              "s": "1/4"
+            },
+            {
+              "backward_derivative": "0",
+              "envelope_bound": "18/25",
+              "generator": "0",
+              "inverse_bound": "0",
+              "mixed_budget": "36/25",
+              "q": "0",
+              "remainder": "0",
+              "s": "1/2"
+            }
+          ]
+        },
+        {
+          "V": "1",
+          "active": 15,
+          "time_values": [
+            {
+              "backward_derivative": "9/25",
+              "envelope_bound": "9/5",
+              "generator": "-9/25",
+              "inverse_bound": "9/25",
+              "mixed_budget": "18/5",
+              "q": "1",
+              "remainder": "9/25",
+              "s": "0"
+            },
+            {
+              "backward_derivative": "324/1225",
+              "envelope_bound": "9/5",
+              "generator": "-54/175",
+              "inverse_bound": "324/1225",
+              "mixed_budget": "18/5",
+              "q": "166/175",
+              "remainder": "324/1225",
+              "s": "1/6"
+            },
+            {
+              "backward_derivative": "144/625",
+              "envelope_bound": "9/5",
+              "generator": "-36/125",
+              "inverse_bound": "144/625",
+              "mixed_budget": "18/5",
+              "q": "116/125",
+              "remainder": "144/625",
+              "s": "1/4"
+            },
+            {
+              "backward_derivative": "4/25",
+              "envelope_bound": "9/5",
+              "generator": "-6/25",
+              "inverse_bound": "4/25",
+              "mixed_budget": "18/5",
+              "q": "22/25",
+              "remainder": "4/25",
+              "s": "1/2"
+            }
+          ]
+        }
+      ],
+      "strict_bregman_cases": 24,
+      "strict_mixed_cases": 20,
+      "w": [
+        "1",
+        "0",
+        "0",
+        "0"
+      ]
+    },
+    {
+      "Fmax": "272718/142325",
+      "edges": [
+        [
+          0,
+          1,
+          "3/2"
+        ],
+        [
+          1,
+          2,
+          "2"
+        ],
+        [
+          2,
+          3,
+          "4/3"
+        ],
+        [
+          0,
+          3,
+          "5/3"
+        ],
+        [
+          3,
+          4,
+          "2"
+        ]
+      ],
+      "envelope": [
+        "1",
+        "15151/10585",
+        "2",
+        "15151/10585",
+        "1"
+      ],
+      "five_class_assignments": 4352,
+      "horizon": "28465/76212",
+      "integrated_budget": "709717197692003957/243061554801640500",
+      "n": 5,
+      "name": "cycle_with_tail",
+      "non_psd_covariance_drop": {
+        "active": 3,
+        "covariance_drop": [
+          [
+            "1",
+            "5/13",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "5/13",
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "0",
+            "0"
+          ]
+        ],
+        "indices": [
+          0,
+          1
+        ],
+        "principal_determinant": "-25/169",
+        "remainder": 2,
+        "root": 0
+      },
+      "original_budget": "51099638233824284904/1220659206806778125",
+      "rates": [
+        "0",
+        "1",
+        "0",
+        "1/2",
+        "0"
+      ],
+      "row_sum_K": "38106/28465",
+      "signed_h_witness": {
+        "active": 3,
+        "error_if_abs_h_substituted": "711625/9659871",
+        "exact_bregman": "-162703093500/11171056189969",
+        "h": [
+          "1",
+          "-142325/3342313",
+          "2",
+          "0",
+          "1"
+        ],
+        "q": "42738444/43450069",
+        "q_after": "1",
+        "remainder": 1,
+        "root": 1,
+        "s": "28465/228636"
+      },
+      "state_count": 32,
+      "states": [
+        {
+          "V": "0",
+          "active": 0,
+          "time_values": [
+            {
+              "backward_derivative": "0",
+              "envelope_bound": "0",
+              "generator": "0",
+              "inverse_bound": "0",
+              "mixed_budget": "0",
+              "q": "0",
+              "remainder": "0",
+              "s": "0"
+            },
+            {
+              "backward_derivative": "0",
+              "envelope_bound": "0",
+              "generator": "0",
+              "inverse_bound": "0",
+              "mixed_budget": "0",
+              "q": "0",
+              "remainder": "0",
+              "s": "28465/228636"
+            },
+            {
+              "backward_derivative": "0",
+              "envelope_bound": "0",
+              "generator": "0",
+              "inverse_bound": "0",
+              "mixed_budget": "0",
+              "q": "0",
+              "remainder": "0",
+              "s": "28465/152424"
+            },
+            {
+              "backward_derivative": "0",
+              "envelope_bound": "0",
+              "generator": "0",
+              "inverse_bound": "0",
+              "mixed_budget": "0",
+              "q": "0",
+              "remainder": "0",
+              "s": "28465/76212"
+            }
+          ]
+        },
+        {
+          "V": "1",
+          "active": 1,
+          "time_values": [
+            {
+              "backward_derivative": "0",
+              "envelope_bound": "0",
+              "generator": "0",
+              "inverse_bound": "0",
+              "mixed_budget": "0",
+              "q": "1",
+              "remainder": "0",
+              "s": "0"
+            },
+            {
+              "backward_derivative": "0",
+              "envelope_bound": "0",
+              "generator": "0",
+              "inverse_bound": "0",
+              "mixed_budget": "0",
+              "q": "1",
+              "remainder": "0",
+              "s": "28465/228636"
+            },
+            {
+              "backward_derivative": "0",
+              "envelope_bound": "0",
+              "generator": "0",
+              "inverse_bound": "0",
+              "mixed_budget": "0",
+              "q": "1",
+              "remainder": "0",
+              "s": "28465/152424"
+            },
+            {
+              "backward_derivative": "0",
+              "envelope_bound": "0",
+              "generator": "0",
+              "inverse_bound": "0",
+              "mixed_budget": "0",
+              "q": "1",
+              "remainder": "0",
+              "s": "28465/76212"
+            }
+          ]
+        },
+        {
+          "V": "0",
+          "active": 2,
+          "time_values": [
+            {
+              "backward_derivative": "0",
+              "envelope_bound": "229552801/112042225",
+              "generator": "0",
+              "inverse_bound": "0",
+              "mixed_budget": "459105602/112042225",
+              "q": "0",
+              "remainder": "0",
+              "s": "0"
+            },
+            {
+              "backward_derivative": "0",
+              "envelope_bound": "229552801/112042225",
+              "generator": "0",
+              "inverse_bound": "0",
+              "mixed_budget": "459105602/112042225",
+              "q": "0",
+              "remainder": "0",
+              "s": "28465/228636"
+            },
+            {
+              "backward_derivative": "0",
+              "envelope_bound": "229552801/112042225",
+              "generator": "0",
+              "inverse_bound": "0",
+              "mixed_budget": "459105602/112042225",
+              "q": "0",
+              "remainder": "0",
+              "s": "28465/152424"
+            },
+            {
+              "backward_derivative": "0",
+              "envelope_bound": "229552801/112042225",
+              "generator": "0",
+              "inverse_bound": "0",
+              "mixed_budget": "459105602/112042225",
+              "q": "0",
+              "remainder": "0",
+              "s": "28465/76212"
+            }
+          ]
+        },
+        {
+          "V": "1",
+          "active": 3,
+          "time_values": [
+            {
+              "backward_derivative": "25/169",
+              "envelope_bound": "62444012544/18935136025",
+              "generator": "-25/169",
+              "inverse_bound": "25/169",
+              "mixed_budget": "124888025088/18935136025",
+              "q": "1",
+              "remainder": "25/169",
+              "s": "0"
+            },
+            {
+              "backward_derivative": "1306860512400/11171056189969",
+              "envelope_bound": "62444012544/18935136025",
+              "generator": "-5715900/43450069",
+              "inverse_bound": "1306860512400/11171056189969",
+              "mixed_budget": "124888025088/18935136025",
+              "q": "42738444/43450069",
+              "remainder": "1306860512400/11171056189969",
+              "s": "28465/228636"
+            },
+            {
+              "backward_derivative": "580826894400/5529820324249",
+              "envelope_bound": "62444012544/18935136025",
+              "generator": "-3810600/30570241",
+              "inverse_bound": "580826894400/5529820324249",
+              "mixed_budget": "124888025088/18935136025",
+              "q": "29858616/30570241",
+              "remainder": "580826894400/5529820324249",
+              "s": "28465/152424"
+            },
+            {
+              "backward_derivative": "145206723600/1851779361601",
+              "envelope_bound": "62444012544/18935136025",
+              "generator": "-1905300/17690413",
+              "inverse_bound": "145206723600/1851779361601",
+              "mixed_budget": "124888025088/18935136025",
+              "q": "16978788/17690413",
+              "remainder": "145206723600/1851779361601",
+              "s": "28465/76212"
+            }
+          ]
+        },
+        {
+          "V": "4",
+          "active": 4,
+          "time_values": [
+            {
+              "backward_derivative": "0",
+              "envelope_bound": "0",
+              "generator": "0",
+              "inverse_bound": "0",
+              "mixed_budget": "0",
+              "q": "4",
+              "remainder": "0",
+              "s": "0"
+            },
+            {
+              "backward_derivative": "0",
+              "envelope_bound": "0",
+              "generator": "0",
+              "inverse_bound": "0",
+              "mixed_budget": "0",
+              "q": "4",
+              "remainder": "0",
+              "s": "28465/228636"
+            },
+            {
+              "backward_derivative": "0",
+              "envelope_bound": "0",
+              "generator": "0",
+              "inverse_bound": "0",
+              "mixed_budget": "0",
+              "q": "4",
+              "remainder": "0",
+              "s": "28465/152424"
+            },
+            {
+              "backward_derivative": "0",
+              "envelope_bound": "0",
+              "generator": "0",
+              "inverse_bound": "0",
+              "mixed_budget": "0",
+              "q": "4",
+              "remainder": "0",
+              "s": "28465/76212"
+            }
+          ]
+        },
+        {
+          "V": "5",
+          "active": 5,
+          "time_values": [
+            {
+              "backward_derivative": "0",
+              "envelope_bound": "0",
+              "generator": "0",
+              "inverse_bound": "0",
+              "mixed_budget": "0",
+              "q": "5",
+              "remainder": "0",
+              "s": "0"
+            },
+            {
+              "backward_derivative": "0",
+              "envelope_bound": "0",
+              "generator": "0",
+              "inverse_bound": "0",
+              "mixed_budget": "0",
+              "q": "5",
+              "remainder": "0",
+              "s": "28465/228636"
+            },
+            {
+              "backward_derivative": "0",
+              "envelope_bound": "0",
+              "generator": "0",
+              "inverse_bound": "0",
+              "mixed_budget": "0",
+              "q": "5",
+              "remainder": "0",
+              "s": "28465/152424"
+            },
+            {
+              "backward_derivative": "0",
+              "envelope_bound": "0",
+              "generator": "0",
+              "inverse_bound": "0",
+              "mixed_budget": "0",
+              "q": "5",
+              "remainder": "0",
+              "s": "28465/76212"
+            }
+          ]
+        },
+        {
+          "V": "4",
+          "active": 6,
+          "time_values": [
+            {
+              "backward_derivative": "36/25",
+              "envelope_bound": "775789609/112042225",
+              "generator": "-36/25",
+              "inverse_bound": "36/25",
+              "mixed_budget": "1551579218/112042225",
+              "q": "4",
+              "remainder": "36/25",
+              "s": "0"
+            },
+            {
+              "backward_derivative": "1881879137856/1652523105025",
+              "envelope_bound": "775789609/112042225",
+              "generator": "-8230896/6427525",
+              "inverse_bound": "1881879137856/1652523105025",
+              "mixed_budget": "1551579218/112042225",
+              "q": "4937072/1285505",
+              "remainder": "1881879137856/1652523105025",
+              "s": "28465/228636"
+            },
+            {
+              "backward_derivative": "836390727936/818020758025",
+              "envelope_bound": "775789609/112042225",
+              "generator": "-5487264/4522225",
+              "inverse_bound": "836390727936/818020758025",
+              "mixed_budget": "1551579218/112042225",
+              "q": "3412832/904445",
+              "remainder": "836390727936/818020758025",
+              "s": "28465/152424"
+            },
+            {
+              "backward_derivative": "209097681984/273931858225",
+              "envelope_bound": "775789609/112042225",
+              "generator": "-2743632/2616925",
+              "inverse_bound": "209097681984/273931858225",
+              "mixed_budget": "1551579218/112042225",
+              "q": "1888592/523385",
+              "remainder": "209097681984/273931858225",
+              "s": "28465/76212"
+            }
+          ]
+        },
+        {
+          "V": "77/13",
+          "active": 7,
+          "time_values": [
+            {
+              "backward_derivative": "10609/4225",
+              "envelope_bound": "172236620196/18935136025",
+              "generator": "-10609/4225",
+              "inverse_bound": "10609/4225",
+              "mixed_budget": "344473240392/18935136025",
+              "q": "77/13",
+              "remainder": "10609/4225",
+              "s": "0"
+            },
+            {
+              "backward_derivative": "554579327042064/279276404749225",
+              "envelope_bound": "172236620196/18935136025",
+              "generator": "-2425599324/1086251725",
+              "inverse_bound": "554579327042064/279276404749225",
+              "mixed_budget": "344473240392/18935136025",
+              "q": "1226393468/217250345",
+              "remainder": "554579327042064/279276404749225",
+              "s": "28465/228636"
+            },
+            {
+              "backward_derivative": "246479700907584/138245508106225",
+              "envelope_bound": "172236620196/18935136025",
+              "generator": "-1617066216/764256025",
+              "inverse_bound": "246479700907584/138245508106225",
+              "mixed_budget": "344473240392/18935136025",
+              "q": "844952408/152851205",
+              "remainder": "246479700907584/138245508106225",
+              "s": "28465/152424"
+            },
+            {
+              "backward_derivative": "61619925226896/46294484040025",
+              "envelope_bound": "172236620196/18935136025",
+              "generator": "-808533108/442260325",
+              "inverse_bound": "61619925226896/46294484040025",
+              "mixed_budget": "344473240392/18935136025",
+              "q": "463511348/88452065",
+              "remainder": "61619925226896/46294484040025",
+              "s": "28465/76212"
+            }
+          ]
+        },
+        {
+          "V": "0",
+          "active": 8,
+          "time_values": [
+            {
+              "backward_derivative": "0",
+              "envelope_bound": "229552801/448168900",
+              "generator": "0",
+              "inverse_bound": "0",
+              "mixed_budget": "229552801/224084450",
+              "q": "0",
+              "remainder": "0",
+              "s": "0"
+            },
+            {
+              "backward_derivative": "0",
+              "envelope_bound": "229552801/448168900",
+              "generator": "0",
+              "inverse_bound": "0",
+              "mixed_budget": "229552801/224084450",
+              "q": "0",
+              "remainder": "0",
+              "s": "28465/228636"
+            },
+            {
+              "backward_derivative": "0",
+              "envelope_bound": "229552801/448168900",
+              "generator": "0",
+              "inverse_bound": "0",
+              "mixed_budget": "229552801/224084450",
+              "q": "0",
+              "remainder": "0",
+              "s": "28465/152424"
+            },
+            {
+              "backward_derivative": "0",
+              "envelope_bound": "229552801/448168900",
+              "generator": "0",
+              "inverse_bound": "0",
+              "mixed_budget": "229552801/224084450",
+              "q": "0",
+              "remainder": "0",
+              "s": "28465/76212"
+            }
+          ]
+        },
+        {
+          "V": "1",
+          "active": 9,
+          "time_values": [
+            {
+              "backward_derivative": "32/289",
+              "envelope_bound": "117133009009/129520812100",
+              "generator": "-32/289",
+              "inverse_bound": "16/289",
+              "mixed_budget": "117133009009/64760406050",
+              "q": "1",
+              "remainder": "16/289",
+              "s": "0"
+            },
+            {
+              "backward_derivative": "6691125823488/68186785185841",
+              "envelope_bound": "117133009009/129520812100",
+              "generator": "-14632704/140377993",
+              "inverse_bound": "3345562911744/68186785185841",
+              "mixed_budget": "117133009009/64760406050",
+              "q": "138556233/140377993",
+              "remainder": "3345562911744/68186785185841",
+              "s": "28465/228636"
+            },
+            {
+              "backward_derivative": "2973833699328/32107193675041",
+              "envelope_bound": "117133009009/129520812100",
+              "generator": "-9755136/96327457",
+              "inverse_bound": "1486916849664/32107193675041",
+              "mixed_budget": "117133009009/64760406050",
+              "q": "94505697/96327457",
+              "remainder": "1486916849664/32107193675041",
+              "s": "28465/152424"
+            },
+            {
+              "backward_derivative": "743458424832/9456319962769",
+              "envelope_bound": "117133009009/129520812100",
+              "generator": "-4877568/52276921",
+              "inverse_bound": "371729212416/9456319962769",
+              "mixed_budget": "117133009009/64760406050",
+              "q": "50455161/52276921",
+              "remainder": "371729212416/9456319962769",
+              "s": "28465/76212"
+            }
+          ]
+        },
+        {
+          "V": "0",
+          "active": 10,
+          "time_values": [
+            {
+              "backward_derivative": "0",
+              "envelope_bound": "229552801/89633780",
+              "generator": "0",
+              "inverse_bound": "0",
+              "mixed_budget": "229552801/44816890",
+              "q": "0",
+              "remainder": "0",
+              "s": "0"
+            },
+            {
+              "backward_derivative": "0",
+              "envelope_bound": "229552801/89633780",
+              "generator": "0",
+              "inverse_bound": "0",
+              "mixed_budget": "229552801/44816890",
+              "q": "0",
+              "remainder": "0",
+              "s": "28465/228636"
+            },
+            {
+              "backward_derivative": "0",
+              "envelope_bound": "229552801/89633780",
+              "generator": "0",
+              "inverse_bound": "0",
+              "mixed_budget": "229552801/44816890",
+              "q": "0",
+              "remainder": "0",
+              "s": "28465/152424"
+            },
+            {
+              "backward_derivative": "0",
+              "envelope_bound": "229552801/89633780",
+              "generator": "0",
+              "inverse_bound": "0",
+              "mixed_budget": "229552801/44816890",
+              "q": "0",
+              "remainder": "0",
+              "s": "28465/76212"
+            }
+          ]
+        },
+        {
+          "V": "1",
+          "active": 11,
+          "time_values": [
+            {
+              "backward_derivative": "12633/48841",
+              "envelope_bound": "191658534747093/33361881456020",
+              "generator": "-12633/48841",
+              "inverse_bound": "11529/48841",
+              "mixed_budget": "191658534747093/16680940728010",
+              "q": "1",
+              "remainder": "11529/48841",
+              "s": "0"
+            },
+            {
+              "backward_derivative": "114093063059133115355079312/545900320731541620169364209",
+              "envelope_bound": "191658534747093/33361881456020",
+              "generator": "-961636183402979697259333114188/4132797937132321757670263177921",
+              "inverse_bound": "148817608298208848803473429733584/773207209380627503850065602621301",
+              "mixed_budget": "191658534747093/16680940728010",
+              "q": "657964200546828/677570785774613",
+              "remainder": "633425921158265944195348100056022816246352/3329682694067118799872888402252987168875053",
+              "s": "28465/228636"
+            },
+            {
+              "backward_derivative": "24117635349453792611714112/127184569880390693588954089",
+              "envelope_bound": "191658534747093/33361881456020",
+              "generator": "-213650026059072633099966580968/963084001334245941581491779641",
+              "inverse_bound": "1091128105363612045012001925696/6211821577528161865578106660849",
+              "mixed_budget": "191658534747093/16680940728010",
+              "q": "313534368503928/327050796160793",
+              "remainder": "64602390185086987152242437829893568119872/374527216891899361570194759909344175933193",
+              "s": "28465/152424"
+            },
+            {
+              "backward_derivative": "1826329858461910682310672/12519773302485367282885249",
+              "envelope_bound": "191658534747093/33361881456020",
+              "generator": "-18547169211698114310130835748/94895190756598458655824569681",
+              "inverse_bound": "2450086484956848425155881217104/17732869188133946880438554945861",
+              "mixed_budget": "191658534747093/16680940728010",
+              "q": "95185275791652/102611545877597",
+              "remainder": "1536756072211661282644953754153412674128/11578290392252106432474815534962237839877",
+              "s": "28465/76212"
+            }
+          ]
+        },
+        {
+          "V": "4",
+          "active": 12,
+          "time_values": [
+            {
+              "backward_derivative": "98/625",
+              "envelope_bound": "11107684449/11204222500",
+              "generator": "-98/625",
+              "inverse_bound": "49/625",
+              "mixed_budget": "11107684449/5602111250",
+              "q": "4",
+              "remainder": "49/625",
+              "s": "0"
+            },
+            {
+              "backward_derivative": "418195363968/3009444300625",
+              "envelope_bound": "11107684449/11204222500",
+              "generator": "-914544/6195625",
+              "inverse_bound": "209097681984/3009444300625",
+              "mixed_budget": "11107684449/5602111250",
+              "q": "4933728/1239125",
+              "remainder": "209097681984/3009444300625",
+              "s": "28465/228636"
+            },
+            {
+              "backward_derivative": "9107365704192/69435972480625",
+              "envelope_bound": "11107684449/11204222500",
+              "generator": "-29875104/208320625",
+              "inverse_bound": "4553682852096/69435972480625",
+              "mixed_budget": "11107684449/5602111250",
+              "q": "165540672/41664125",
+              "remainder": "4553682852096/69435972480625",
+              "s": "28465/152424"
+            },
+            {
+              "backward_derivative": "2276841426048/20450518950625",
+              "envelope_bound": "11107684449/11204222500",
+              "generator": "-14937552/113055625",
+              "inverse_bound": "1138420713024/20450518950625",
+              "mixed_budget": "11107684449/5602111250",
+              "q": "89328672/22611125",
+              "remainder": "1138420713024/20450518950625",
+              "s": "28465/76212"
+            }
+          ]
+        },
+        {
+          "V": "2349/425",
+          "active": 13,
+          "time_values": [
+            {
+              "backward_derivative": "95922/180625",
+              "envelope_bound": "4906583836561/3238020302500",
+              "generator": "-95922/180625",
+              "inverse_bound": "47961/180625",
+              "mixed_budget": "4906583836561/1619010151250",
+              "q": "2349/425",
+              "remainder": "47961/180625",
+              "s": "0"
+            },
+            {
+              "backward_derivative": "20057067851269248/42616740741150625",
+              "envelope_bound": "4906583836561/3238020302500",
+              "generator": "-43862444784/87736245625",
+              "inverse_bound": "10028533925634624/42616740741150625",
+              "mixed_budget": "4906583836561/1619010151250",
+              "q": "95892510213/17547249125",
+              "remainder": "10028533925634624/42616740741150625",
+              "s": "28465/228636"
+            },
+            {
+              "backward_derivative": "8914252378341888/20066996046900625",
+              "envelope_bound": "4906583836561/3238020302500",
+              "generator": "-29241629856/60204660625",
+              "inverse_bound": "4457126189170944/20066996046900625",
+              "mixed_budget": "4906583836561/1619010151250",
+              "q": "65458772253/12040932125",
+              "remainder": "4457126189170944/20066996046900625",
+              "s": "28465/152424"
+            },
+            {
+              "backward_derivative": "2228563094585472/5910199976730625",
+              "envelope_bound": "4906583836561/3238020302500",
+              "generator": "-14620814928/32673075625",
+              "inverse_bound": "1114281547292736/5910199976730625",
+              "mixed_budget": "4906583836561/1619010151250",
+              "q": "35025034293/6534615125",
+              "remainder": "1114281547292736/5910199976730625",
+              "s": "28465/76212"
+            }
+          ]
+        },
+        {
+          "V": "4",
+          "active": 14,
+          "time_values": [
+            {
+              "backward_derivative": "998/625",
+              "envelope_bound": "29625974301764/2997705078125",
+              "generator": "-998/625",
+              "inverse_bound": "25489/15625",
+              "mixed_budget": "59251948603528/2997705078125",
+              "q": "4",
+              "remainder": "25489/15625",
+              "s": "0"
+            },
+            {
+              "backward_derivative": "37390331655028596096/29747673431901271729",
+              "envelope_bound": "29625974301764/2997705078125",
+              "generator": "-4494905075593253941694064/3171087724234252879915625",
+              "inverse_bound": "43986096791834398619176512/33930940008262388065890625",
+              "mixed_budget": "59251948603528/2997705078125",
+              "q": "1522385647776/398152422721",
+              "remainder": "1527642783380201298702585862001472/1184627753860658780889264004328125",
+              "s": "28465/228636"
+            },
+            {
+              "backward_derivative": "4686207273070933906944/4160386205635817110801",
+              "envelope_bound": "29625974301764/2997705078125",
+              "generator": "-1191189771581222924821117728/887164420166209414744028125",
+              "inverse_bound": "5542070233807409340006851328/4745440515803353892007390625",
+              "mixed_budget": "59251948603528/2997705078125",
+              "q": "17655078209472/4708577076977",
+              "remainder": "4539713042252146634522455868456401152/3919386425505916118016038502044640625",
+              "s": "28465/152424"
+            },
+            {
+              "backward_derivative": "1371873749623016770944/1638594561066042926329",
+              "envelope_bound": "29625974301764/2997705078125",
+              "generator": "-203028197416967399053940208/174852586757772187152771875",
+              "inverse_bound": "1651651392032580472560885312/1869021921215955212844015625",
+              "mixed_budget": "59251948603528/2997705078125",
+              "q": "10544088456864/2955007684579",
+              "remainder": "420432222921479111521098695111729472/484791459502470545590802278931828125",
+              "s": "28465/76212"
+            }
+          ]
+        },
+        {
+          "V": "36477/5693",
+          "active": 15,
+          "time_values": [
+            {
+              "backward_derivative": "6069305187/1620512450",
+              "envelope_bound": "86941052089139349549/4882636827227112500",
+              "generator": "-6069305187/1620512450",
+              "inverse_bound": "70513787923749/18451154755700",
+              "mixed_budget": "87338222715753621549/2441318413613556250",
+              "q": "36477/5693",
+              "remainder": "70513787923749/18451154755700",
+              "s": "0"
+            },
+            {
+              "backward_derivative": "6310655764363589369184/2172395249694327492025",
+              "envelope_bound": "86941052089139349549/4882636827227112500",
+              "generator": "-1148144127739049500258113965412/350757059377648598980547749325",
+              "inverse_bound": "389282250630613556210927635296/130909417566656300872060770125",
+              "mixed_budget": "87338222715753621549/2441318413613556250",
+              "q": "591701505811848/98671170532265",
+              "remainder": "4570250274279037609721600834222577072/1544489571732789371146261385078068025",
+              "s": "28465/228636"
+            },
+            {
+              "backward_derivative": "327017271012863930496/126387584389796191225",
+              "envelope_bound": "86941052089139349549/4882636827227112500",
+              "generator": "-125777967641501844633223423536/40845918197337613662942694225",
+              "inverse_bound": "20212907320236027071968748496/7616167022300796350675946125",
+              "mixed_budget": "87338222715753621549/2441318413613556250",
+              "q": "138658508809776/23799786694345",
+              "remainder": "114271845727069281894332823880292736/43382043708579513021055125048363725",
+              "s": "28465/152424"
+            },
+            {
+              "backward_derivative": "93859195524792114528/49525426845967072225",
+              "envelope_bound": "86941052089139349549/4882636827227112500",
+              "generator": "-20999377104615497880022778676/8029889799155377114061792975",
+              "inverse_bound": "5845071415447576880156963808/2984422279535848388942751125",
+              "mixed_budget": "87338222715753621549/2441318413613556250",
+              "q": "80637099577416/14898240188555",
+              "remainder": "51455894276150844174644531669180208/26693335239335990653421533335710125",
+              "s": "28465/76212"
+            }
+          ]
+        },
+        {
+          "V": "1",
+          "active": 16,
+          "time_values": [
+            {
+              "backward_derivative": "0",
+              "envelope_bound": "0",
+              "generator": "0",
+              "inverse_bound": "0",
+              "mixed_budget": "0",
+              "q": "1",
+              "remainder": "0",
+              "s": "0"
+            },
+            {
+              "backward_derivative": "0",
+              "envelope_bound": "0",
+              "generator": "0",
+              "inverse_bound": "0",
+              "mixed_budget": "0",
+              "q": "1",
+              "remainder": "0",
+              "s": "28465/228636"
+            },
+            {
+              "backward_derivative": "0",
+              "envelope_bound": "0",
+              "generator": "0",
+              "inverse_bound": "0",
+              "mixed_budget": "0",
+              "q": "1",
+              "remainder": "0",
+              "s": "28465/152424"
+            },
+            {
+              "backward_derivative": "0",
+              "envelope_bound": "0",
+              "generator": "0",
+              "inverse_bound": "0",
+              "mixed_budget": "0",
+              "q": "1",
+              "remainder": "0",
+              "s": "28465/76212"
+            }
+          ]
+        },
+        {
+          "V": "2",
+          "active": 17,
+          "time_values": [
+            {
+              "backward_derivative": "0",
+              "envelope_bound": "0",
+              "generator": "0",
+              "inverse_bound": "0",
+              "mixed_budget": "0",
+              "q": "2",
+              "remainder": "0",
+              "s": "0"
+            },
+            {
+              "backward_derivative": "0",
+              "envelope_bound": "0",
+              "generator": "0",
+              "inverse_bound": "0",
+              "mixed_budget": "0",
+              "q": "2",
+              "remainder": "0",
+              "s": "28465/228636"
+            },
+            {
+              "backward_derivative": "0",
+              "envelope_bound": "0",
+              "generator": "0",
+              "inverse_bound": "0",
+              "mixed_budget": "0",
+              "q": "2",
+              "remainder": "0",
+              "s": "28465/152424"
+            },
+            {
+              "backward_derivative": "0",
+              "envelope_bound": "0",
+              "generator": "0",
+              "inverse_bound": "0",
+              "mixed_budget": "0",
+              "q": "2",
+              "remainder": "0",
+              "s": "28465/76212"
+            }
+          ]
+        },
+        {
+          "V": "1",
+          "active": 18,
+          "time_values": [
+            {
+              "backward_derivative": "0",
+              "envelope_bound": "229552801/112042225",
+              "generator": "0",
+              "inverse_bound": "0",
+              "mixed_budget": "459105602/112042225",
+              "q": "1",
+              "remainder": "0",
+              "s": "0"
+            },
+            {
+              "backward_derivative": "0",
+              "envelope_bound": "229552801/112042225",
+              "generator": "0",
+              "inverse_bound": "0",
+              "mixed_budget": "459105602/112042225",
+              "q": "1",
+              "remainder": "0",
+              "s": "28465/228636"
+            },
+            {
+              "backward_derivative": "0",
+              "envelope_bound": "229552801/112042225",
+              "generator": "0",
+              "inverse_bound": "0",
+              "mixed_budget": "459105602/112042225",
+              "q": "1",
+              "remainder": "0",
+              "s": "28465/152424"
+            },
+            {
+              "backward_derivative": "0",
+              "envelope_bound": "229552801/112042225",
+              "generator": "0",
+              "inverse_bound": "0",
+              "mixed_budget": "459105602/112042225",
+              "q": "1",
+              "remainder": "0",
+              "s": "28465/76212"
+            }
+          ]
+        },
+        {
+          "V": "2",
+          "active": 19,
+          "time_values": [
+            {
+              "backward_derivative": "25/169",
+              "envelope_bound": "62444012544/18935136025",
+              "generator": "-25/169",
+              "inverse_bound": "25/169",
+              "mixed_budget": "124888025088/18935136025",
+              "q": "2",
+              "remainder": "25/169",
+              "s": "0"
+            },
+            {
+              "backward_derivative": "1306860512400/11171056189969",
+              "envelope_bound": "62444012544/18935136025",
+              "generator": "-5715900/43450069",
+              "inverse_bound": "1306860512400/11171056189969",
+              "mixed_budget": "124888025088/18935136025",
+              "q": "86188513/43450069",
+              "remainder": "1306860512400/11171056189969",
+              "s": "28465/228636"
+            },
+            {
+              "backward_derivative": "580826894400/5529820324249",
+              "envelope_bound": "62444012544/18935136025",
+              "generator": "-3810600/30570241",
+              "inverse_bound": "580826894400/5529820324249",
+              "mixed_budget": "124888025088/18935136025",
+              "q": "60428857/30570241",
+              "remainder": "580826894400/5529820324249",
+              "s": "28465/152424"
+            },
+            {
+              "backward_derivative": "145206723600/1851779361601",
+              "envelope_bound": "62444012544/18935136025",
+              "generator": "-1905300/17690413",
+              "inverse_bound": "145206723600/1851779361601",
+              "mixed_budget": "124888025088/18935136025",
+              "q": "34669201/17690413",
+              "remainder": "145206723600/1851779361601",
+              "s": "28465/76212"
+            }
+          ]
+        },
+        {
+          "V": "5",
+          "active": 20,
+          "time_values": [
+            {
+              "backward_derivative": "0",
+              "envelope_bound": "0",
+              "generator": "0",
+              "inverse_bound": "0",
+              "mixed_budget": "0",
+              "q": "5",
+              "remainder": "0",
+              "s": "0"
+            },
+            {
+              "backward_derivative": "0",
+              "envelope_bound": "0",
+              "generator": "0",
+              "inverse_bound": "0",
+              "mixed_budget": "0",
+              "q": "5",
+              "remainder": "0",
+              "s": "28465/228636"
+            },
+            {
+              "backward_derivative": "0",
+              "envelope_bound": "0",
+              "generator": "0",
+              "inverse_bound": "0",
+              "mixed_budget": "0",
+              "q": "5",
+              "remainder": "0",
+              "s": "28465/152424"
+            },
+            {
+              "backward_derivative": "0",
+              "envelope_bound": "0",
+              "generator": "0",
+              "inverse_bound": "0",
+              "mixed_budget": "0",
+              "q": "5",
+              "remainder": "0",
+              "s": "28465/76212"
+            }
+          ]
+        },
+        {
+          "V": "6",
+          "active": 21,
+          "time_values": [
+            {
+              "backward_derivative": "0",
+              "envelope_bound": "0",
+              "generator": "0",
+              "inverse_bound": "0",
+              "mixed_budget": "0",
+              "q": "6",
+              "remainder": "0",
+              "s": "0"
+            },
+            {
+              "backward_derivative": "0",
+              "envelope_bound": "0",
+              "generator": "0",
+              "inverse_bound": "0",
+              "mixed_budget": "0",
+              "q": "6",
+              "remainder": "0",
+              "s": "28465/228636"
+            },
+            {
+              "backward_derivative": "0",
+              "envelope_bound": "0",
+              "generator": "0",
+              "inverse_bound": "0",
+              "mixed_budget": "0",
+              "q": "6",
+              "remainder": "0",
+              "s": "28465/152424"
+            },
+            {
+              "backward_derivative": "0",
+              "envelope_bound": "0",
+              "generator": "0",
+              "inverse_bound": "0",
+              "mixed_budget": "0",
+              "q": "6",
+              "remainder": "0",
+              "s": "28465/76212"
+            }
+          ]
+        },
+        {
+          "V": "5",
+          "active": 22,
+          "time_values": [
+            {
+              "backward_derivative": "36/25",
+              "envelope_bound": "775789609/112042225",
+              "generator": "-36/25",
+              "inverse_bound": "36/25",
+              "mixed_budget": "1551579218/112042225",
+              "q": "5",
+              "remainder": "36/25",
+              "s": "0"
+            },
+            {
+              "backward_derivative": "1881879137856/1652523105025",
+              "envelope_bound": "775789609/112042225",
+              "generator": "-8230896/6427525",
+              "inverse_bound": "1881879137856/1652523105025",
+              "mixed_budget": "1551579218/112042225",
+              "q": "6222577/1285505",
+              "remainder": "1881879137856/1652523105025",
+              "s": "28465/228636"
+            },
+            {
+              "backward_derivative": "836390727936/818020758025",
+              "envelope_bound": "775789609/112042225",
+              "generator": "-5487264/4522225",
+              "inverse_bound": "836390727936/818020758025",
+              "mixed_budget": "1551579218/112042225",
+              "q": "4317277/904445",
+              "remainder": "836390727936/818020758025",
+              "s": "28465/152424"
+            },
+            {
+              "backward_derivative": "209097681984/273931858225",
+              "envelope_bound": "775789609/112042225",
+              "generator": "-2743632/2616925",
+              "inverse_bound": "209097681984/273931858225",
+              "mixed_budget": "1551579218/112042225",
+              "q": "2411977/523385",
+              "remainder": "209097681984/273931858225",
+              "s": "28465/76212"
+            }
+          ]
+        },
+        {
+          "V": "90/13",
+          "active": 23,
+          "time_values": [
+            {
+              "backward_derivative": "10609/4225",
+              "envelope_bound": "172236620196/18935136025",
+              "generator": "-10609/4225",
+              "inverse_bound": "10609/4225",
+              "mixed_budget": "344473240392/18935136025",
+              "q": "90/13",
+              "remainder": "10609/4225",
+              "s": "0"
+            },
+            {
+              "backward_derivative": "554579327042064/279276404749225",
+              "envelope_bound": "172236620196/18935136025",
+              "generator": "-2425599324/1086251725",
+              "inverse_bound": "554579327042064/279276404749225",
+              "mixed_budget": "344473240392/18935136025",
+              "q": "1443643813/217250345",
+              "remainder": "554579327042064/279276404749225",
+              "s": "28465/228636"
+            },
+            {
+              "backward_derivative": "246479700907584/138245508106225",
+              "envelope_bound": "172236620196/18935136025",
+              "generator": "-1617066216/764256025",
+              "inverse_bound": "246479700907584/138245508106225",
+              "mixed_budget": "344473240392/18935136025",
+              "q": "997803613/152851205",
+              "remainder": "246479700907584/138245508106225",
+              "s": "28465/152424"
+            },
+            {
+              "backward_derivative": "61619925226896/46294484040025",
+              "envelope_bound": "172236620196/18935136025",
+              "generator": "-808533108/442260325",
+              "inverse_bound": "61619925226896/46294484040025",
+              "mixed_budget": "344473240392/18935136025",
+              "q": "551963413/88452065",
+              "remainder": "61619925226896/46294484040025",
+              "s": "28465/76212"
+            }
+          ]
+        },
+        {
+          "V": "1",
+          "active": 24,
+          "time_values": [
+            {
+              "backward_derivative": "9/50",
+              "envelope_bound": "115584001/112042225",
+              "generator": "-9/50",
+              "inverse_bound": "9/100",
+              "mixed_budget": "231168002/112042225",
+              "q": "1",
+              "remainder": "9/100",
+              "s": "0"
+            },
+            {
+              "backward_derivative": "940939568928/5898510829225",
+              "envelope_bound": "115584001/112042225",
+              "generator": "-2057724/12143425",
+              "inverse_bound": "470469784464/5898510829225",
+              "mixed_budget": "231168002/112042225",
+              "q": "2377448/2428685",
+              "remainder": "470469784464/5898510829225",
+              "s": "28465/228636"
+            },
+            {
+              "backward_derivative": "418195363968/2777438899225",
+              "envelope_bound": "115584001/112042225",
+              "generator": "-1371816/8332825",
+              "inverse_bound": "209097681984/2777438899225",
+              "mixed_budget": "231168002/112042225",
+              "q": "1615328/1666565",
+              "remainder": "209097681984/2777438899225",
+              "s": "28465/152424"
+            },
+            {
+              "backward_derivative": "104548840992/818020758025",
+              "envelope_bound": "115584001/112042225",
+              "generator": "-685908/4522225",
+              "inverse_bound": "52274420496/818020758025",
+              "mixed_budget": "231168002/112042225",
+              "q": "853208/904445",
+              "remainder": "52274420496/818020758025",
+              "s": "28465/76212"
+            }
+          ]
+        },
+        {
+          "V": "218/85",
+          "active": 25,
+          "time_values": [
+            {
+              "backward_derivative": "8281/14450",
+              "envelope_bound": "50673161449/32380203025",
+              "generator": "-8281/14450",
+              "inverse_bound": "8281/28900",
+              "mixed_budget": "101346322898/32380203025",
+              "q": "218/85",
+              "remainder": "8281/28900",
+              "s": "0"
+            },
+            {
+              "backward_derivative": "17668754127648/34789176115225",
+              "envelope_bound": "50673161449/32380203025",
+              "generator": "-38639484/71621425",
+              "inverse_bound": "8834377063824/34789176115225",
+              "mixed_budget": "101346322898/32380203025",
+              "q": "35775461/14324285",
+              "remainder": "8834377063824/34789176115225",
+              "s": "28465/228636"
+            },
+            {
+              "backward_derivative": "384786201002112/802679841876025",
+              "envelope_bound": "50673161449/32380203025",
+              "generator": "-1262223144/2408186425",
+              "inverse_bound": "192393100501056/802679841876025",
+              "mixed_budget": "101346322898/32380203025",
+              "q": "237622849/96327457",
+              "remainder": "192393100501056/802679841876025",
+              "s": "28465/152424"
+            },
+            {
+              "backward_derivative": "96196550250528/236407999069225",
+              "envelope_bound": "50673161449/32380203025",
+              "generator": "-631111572/1306923025",
+              "inverse_bound": "48098275125264/236407999069225",
+              "mixed_budget": "101346322898/32380203025",
+              "q": "623230901/261384605",
+              "remainder": "48098275125264/236407999069225",
+              "s": "28465/76212"
+            }
+          ]
+        },
+        {
+          "V": "1",
+          "active": 26,
+          "time_values": [
+            {
+              "backward_derivative": "9/50",
+              "envelope_bound": "345136802/112042225",
+              "generator": "-9/50",
+              "inverse_bound": "9/100",
+              "mixed_budget": "690273604/112042225",
+              "q": "1",
+              "remainder": "9/100",
+              "s": "0"
+            },
+            {
+              "backward_derivative": "940939568928/5898510829225",
+              "envelope_bound": "345136802/112042225",
+              "generator": "-2057724/12143425",
+              "inverse_bound": "470469784464/5898510829225",
+              "mixed_budget": "690273604/112042225",
+              "q": "2377448/2428685",
+              "remainder": "470469784464/5898510829225",
+              "s": "28465/228636"
+            },
+            {
+              "backward_derivative": "418195363968/2777438899225",
+              "envelope_bound": "345136802/112042225",
+              "generator": "-1371816/8332825",
+              "inverse_bound": "209097681984/2777438899225",
+              "mixed_budget": "690273604/112042225",
+              "q": "1615328/1666565",
+              "remainder": "209097681984/2777438899225",
+              "s": "28465/152424"
+            },
+            {
+              "backward_derivative": "104548840992/818020758025",
+              "envelope_bound": "345136802/112042225",
+              "generator": "-685908/4522225",
+              "inverse_bound": "52274420496/818020758025",
+              "mixed_budget": "690273604/112042225",
+              "q": "853208/904445",
+              "remainder": "52274420496/818020758025",
+              "s": "28465/76212"
+            }
+          ]
+        },
+        {
+          "V": "218/85",
+          "active": 27,
+          "time_values": [
+            {
+              "backward_derivative": "117267/143650",
+              "envelope_bound": "293683483609353/41702351820025",
+              "generator": "-117267/143650",
+              "inverse_bound": "49224213/83029700",
+              "mixed_budget": "587366967218706/41702351820025",
+              "q": "218/85",
+              "remainder": "49224213/83029700",
+              "s": "0"
+            },
+            {
+              "backward_derivative": "9313827244587736402164806448/13647508018288540504234105225",
+              "envelope_bound": "293683483609353/41702351820025",
+              "generator": "-76772518923959412031385474892552/103319948428308043941756579448025",
+              "inverse_bound": "9477644566458299143733599552328736/19330180234515687596251640065532525",
+              "mixed_budget": "587366967218706/41702351820025",
+              "q": "8374188783237124/3387853928873065",
+              "remainder": "40517985821462274162337285882896022201528608/83242067351677969996822210056324679221876325",
+              "s": "28465/228636"
+            },
+            {
+              "backward_derivative": "1999214865908614221563475648/3179614247009767339723852225",
+              "envelope_bound": "293683483609353/41702351820025",
+              "generator": "-17139654057627176227572062982672/24077100033356148539537294491025",
+              "inverse_bound": "69873989648767334365860533856384/155295539438204046639452666521225",
+              "mixed_budget": "587366967218706/41702351820025",
+              "q": "795078112206296/327050796160793",
+              "remainder": "4166714197314484032020165104231824169154688/9363180422297484039254868997733604398329825",
+              "s": "28465/152424"
+            },
+            {
+              "backward_derivative": "157615295595122942069907888/312994332562134182072131225",
+              "envelope_bound": "293683483609353/41702351820025",
+              "generator": "-115736131434617042734638024984/182490751454997035876585710925",
+              "inverse_bound": "158605369379563867470094808694816/443321729703348672010963873646525",
+              "mixed_budget": "587366967218706/41702351820025",
+              "q": "1193392407889132/513057729387985",
+              "remainder": "7787487956749767594482242354155375717024/22265943062023281600913106798004303538225",
+              "s": "28465/76212"
+            }
+          ]
+        },
+        {
+          "V": "709/125",
+          "active": 28,
+          "time_values": [
+            {
+              "backward_derivative": "841/1250",
+              "envelope_bound": "4702393476/2801055625",
+              "generator": "-841/1250",
+              "inverse_bound": "841/2500",
+              "mixed_budget": "9404786952/2801055625",
+              "q": "709/125",
+              "remainder": "841/2500",
+              "s": "0"
+            },
+            {
+              "backward_derivative": "87925575274272/147462770730625",
+              "envelope_bound": "4702393476/2801055625",
+              "generator": "-192282876/303585625",
+              "inverse_bound": "43962787637136/147462770730625",
+              "mixed_budget": "9404786952/2801055625",
+              "q": "67919944/12143425",
+              "remainder": "43962787637136/147462770730625",
+              "s": "28465/228636"
+            },
+            {
+              "backward_derivative": "39078033455232/69435972480625",
+              "envelope_bound": "4702393476/2801055625",
+              "generator": "-128188584/208320625",
+              "inverse_bound": "19539016727616/69435972480625",
+              "mixed_budget": "9404786952/2801055625",
+              "q": "231531104/41664125",
+              "remainder": "19539016727616/69435972480625",
+              "s": "28465/152424"
+            },
+            {
+              "backward_derivative": "9769508363808/20450518950625",
+              "envelope_bound": "4702393476/2801055625",
+              "generator": "-64094292/113055625",
+              "inverse_bound": "4884754181904/20450518950625",
+              "mixed_budget": "9404786952/2801055625",
+              "q": "123462488/22611125",
+              "remainder": "4884754181904/20450518950625",
+              "s": "28465/76212"
+            }
+          ]
+        },
+        {
+          "V": "16498/2125",
+          "active": 29,
+          "time_values": [
+            {
+              "backward_derivative": "480249/361250",
+              "envelope_bound": "1897390541764/809505075625",
+              "generator": "-480249/361250",
+              "inverse_bound": "480249/722500",
+              "mixed_budget": "3794781083528/809505075625",
+              "q": "16498/2125",
+              "remainder": "480249/722500",
+              "s": "0"
+            },
+            {
+              "backward_derivative": "1024683190562592/869729402880625",
+              "envelope_bound": "1897390541764/809505075625",
+              "generator": "-2240861436/1790535625",
+              "inverse_bound": "512341595281296/869729402880625",
+              "mixed_budget": "3794781083528/809505075625",
+              "q": "544892473/71621425",
+              "remainder": "512341595281296/869729402880625",
+              "s": "28465/228636"
+            },
+            {
+              "backward_derivative": "22315322816696448/20066996046900625",
+              "envelope_bound": "1897390541764/809505075625",
+              "generator": "-73201473576/60204660625",
+              "inverse_bound": "11157661408348224/20066996046900625",
+              "mixed_budget": "3794781083528/809505075625",
+              "q": "90748906301/12040932125",
+              "remainder": "11157661408348224/20066996046900625",
+              "s": "28465/152424"
+            },
+            {
+              "backward_derivative": "5578830704174112/5910199976730625",
+              "envelope_bound": "1897390541764/809505075625",
+              "generator": "-36600736788/32673075625",
+              "inverse_bound": "2789415352087056/5910199976730625",
+              "mixed_budget": "3794781083528/809505075625",
+              "q": "47999156717/6534615125",
+              "remainder": "2789415352087056/5910199976730625",
+              "s": "28465/76212"
+            }
+          ]
+        },
+        {
+          "V": "709/125",
+          "active": 30,
+          "time_values": [
+            {
+              "backward_derivative": "1847563/781250",
+              "envelope_bound": "135703805799437/11990820312500",
+              "generator": "-1847563/781250",
+              "inverse_bound": "16957061/7812500",
+              "mixed_budget": "135703805799437/5995410156250",
+              "q": "709/125",
+              "remainder": "16957061/7812500",
+              "s": "0"
+            },
+            {
+              "backward_derivative": "84239617137705708772910688/44640102443746845888330625",
+              "envelope_bound": "135703805799437/11990820312500",
+              "generator": "-40814993346551500152666294828/19422912310934798889483203125",
+              "inverse_bound": "140868977782270845244995045072/81468186959837993746203390625",
+              "mixed_budget": "135703805799437/5995410156250",
+              "q": "13190956060552664/2438683589166125",
+              "remainder": "611983262021704408606872929425682752656/355536404627430216614390359298978515625",
+              "s": "28465/228636"
+            },
+            {
+              "backward_derivative": "4425887666707706903605632/2600241378522385694250625",
+              "envelope_bound": "135703805799437/11990820312500",
+              "generator": "-220823653764004535258327369736/110895552520776176843003515625",
+              "inverse_bound": "7400171412326154034800056448/4745440515803353892007390625",
+              "mixed_budget": "135703805799437/5995410156250",
+              "q": "3117953924156608/588572134622125",
+              "remainder": "758617430935461897286001183735150581824/489923303188239514752004812755580078125",
+              "s": "28465/152424"
+            },
+            {
+              "backward_derivative": "1319358319513007794945632/1024121600666276828955625",
+              "envelope_bound": "135703805799437/11990820312500",
+              "generator": "-37662881025517015227988983948/21856573344721523394096484375",
+              "inverse_bound": "2210719027439497678840968912/1869021921215955212844015625",
+              "mixed_budget": "135703805799437/5995410156250",
+              "q": "1854648811883768/369375960572375",
+              "remainder": "70561356896726053606096850102655823632/60598932437808818198850284866478515625",
+              "s": "28465/76212"
+            }
+          ]
+        },
+        {
+          "V": "254356/28465",
+          "active": 31,
+          "time_values": [
+            {
+              "backward_derivative": "109931551974/20256405625",
+              "envelope_bound": "25450526460258574452/1220659206806778125",
+              "generator": "-109931551974/20256405625",
+              "inverse_bound": "605183627735109/115319717223125",
+              "mixed_budget": "51099638233824284904/1220659206806778125",
+              "q": "254356/28465",
+              "remainder": "605183627735109/115319717223125",
+              "s": "0"
+            },
+            {
+              "backward_derivative": "230108174023538346062976/54309881242358187300625",
+              "envelope_bound": "25450526460258574452/1220659206806778125",
+              "generator": "-41591736440338268153058652429128/8768926484441214974513693733125",
+              "inverse_bound": "13372817549192213640279752226384/3272735439166407521801519253125",
+              "mixed_budget": "51099638233824284904/1220659206806778125",
+              "q": "20570077652063312/2466779263306625",
+              "remainder": "156972415505472250044644099253347696736/38612239293319734278656534626951700625",
+              "s": "28465/228636"
+            },
+            {
+              "backward_derivative": "11962350134105104929024/3159689609744904780625",
+              "envelope_bound": "25450526460258574452/1220659206806778125",
+              "generator": "-4556312493799899111034102355304/1021147954933440341573567355625",
+              "inverse_bound": "694584493639188149318961680784/190404175557519908766898653125",
+              "mixed_budget": "51099638233824284904/1220659206806778125",
+              "q": "4813228894750864/594994667358625",
+              "remainder": "3926045677676038529633718168464076096/1084551092714487825526378126209093125",
+              "s": "28465/152424"
+            },
+            {
+              "backward_derivative": "3465221531076397948032/1238135671149176805625",
+              "envelope_bound": "25450526460258574452/1220659206806778125",
+              "generator": "-760682618808224607237399981624/200747244978884427851544824375",
+              "inverse_bound": "201016199664701753932585643472/74610556988396209723568778125",
+              "mixed_budget": "51099638233824284904/1220659206806778125",
+              "q": "2786638081162544/372456004713875",
+              "remainder": "1769765519336901547446964724886054432/667333380983399766335538333392753125",
+              "s": "28465/76212"
+            }
+          ]
+        }
+      ],
+      "strict_bregman_cases": 342,
+      "strict_mixed_cases": 200,
+      "w": [
+        "1",
+        "0",
+        "2",
+        "0",
+        "1"
+      ]
+    }
+  ],
+  "graph_count": 6,
+  "induced_state_count": 84,
+  "scope": "Finite identities and local generator/budget checks; no exact finite-time exponential expectation, critical-limit proof or non-Gaussian conclusion.",
+  "script_sha256": "3111af77a4e83d55b46c431c8ec7dabd092fba4b8fd4e02e664392d591b67692",
+  "source_ref": "c43ae475f14f17af9cc6b4c0423f2657e66ce0ae",
+  "status": "PASS",
+  "total_assertions": 34729
+}

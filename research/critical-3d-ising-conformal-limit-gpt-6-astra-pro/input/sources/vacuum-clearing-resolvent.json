@@ -1,0 +1,125 @@
+{
+  "unit": "Ising 3.3.1",
+  "date": "2026-10-08",
+  "research_checkpoint": "18cfbfb38e5737cf6ed73278376a59634ab1a7a2",
+  "obligations": [
+    "O3"
+  ],
+  "original_problem_status": "O1-O5 remain open for the prescribed final field; no positive critical fourth defect is proved.",
+  "scope": "Finite zero-field pair ferromagnets with finite nonnegative couplings, arbitrary fixed nonnegative source, observation set and site rates; singular zero-extended covariance matrices are allowed.",
+  "result": [
+    "Exact rooted mixed second-loss identity with coefficient one, VR9, including the positive coordinate-deletion term.",
+    "Exact PSD Bregman remainder without Loewner order between realized domain covariances, VR11.",
+    "Backward generator cancellation and nonnegative expected clearing excess, VR13.",
+    "VR5 with any valid fixed absolute signed-source envelope W; explicit W at T r_* K<=1/2.",
+    "Actual erasure posterior chain L_G<=L_fix<=L_mask<=P<=H_clear, retaining mask identities and original normalization."
+  ],
+  "hypotheses": [
+    "Positive observing source is required for the upper budget and current-hit posterior comparison. The exact mixed identity and lower Gaussian comparison allow signed observing sources.",
+    "One pair of original full sourceless currents and independent first-arrival exponential clocks. This is not the Q_w source-deletion lifetime.",
+    "A fixed absolute envelope must hold for all actual remainders and all remaining strengths s in [0,T]."
+  ],
+  "primary": [
+    {
+      "authors": "Michael Aizenman; Hugo Duminil-Copin",
+      "identifier": "arXiv:1912.07973v4",
+      "url": "https://arxiv.org/html/1912.07973v4",
+      "locations": [
+        "Section 3 finite switching and (3.11)",
+        "Appendix A complete-component factorization"
+      ],
+      "used": "Finite full-current weights, marked repetitions, switching and complete-component factorization. No dimension-four limit, actual-spectator higher-moment estimate or cumulant monotonicity."
+    }
+  ],
+  "internal_inputs": [
+    {
+      "path": "../critical-3d-ising-conformal-limit-2/msg/annealed-defect-deletion.md",
+      "git_blob": "be85bd3cfddb178eba4159f32a548f4b1445fdb7",
+      "used": "Corollary 2 / (8a) and its intrinsic B2/B4 activity proof: coefficientwise positive mixed fourth-response contraction. This is stronger than merely knowing contraction of the diagonal D_w; VR6-10 and Section 6 reconstruct the needed use.",
+      "role": "proof input",
+      "commit": "18cfbfb38e5737cf6ed73278376a59634ab1a7a2",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/18cfbfb38e5737cf6ed73278376a59634ab1a7a2/research/critical-3d-ising-conformal-limit-2/msg/annealed-defect-deletion.md"
+    },
+    {
+      "path": "../critical-3d-ising-conformal-limit-2/msg/plane-clearing-variation.md",
+      "git_blob": "35959933d88594eedba15bcfaa181e128930151d",
+      "used": "Complete file read for the rooted multivariate replica identity, the same double-vacuum record with independent marks and the conditional remainder law.",
+      "role": "proof input",
+      "commit": "18cfbfb38e5737cf6ed73278376a59634ab1a7a2",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/18cfbfb38e5737cf6ed73278376a59634ab1a7a2/research/critical-3d-ising-conformal-limit-2/msg/plane-clearing-variation.md"
+    },
+    {
+      "path": "../critical-3d-ising-conformal-limit/work/current-hit-prediction.md",
+      "git_blob": "3c3876178ed92e47961d7ee0aaa6c2ab057ca9da",
+      "used": "Needed finite current-hit proof (6)-(15), and same-record clearing factorization (15b)-(15c), read directly. Gives actual positive-source posterior <= expected clearing loss; no new full historical audit claimed.",
+      "role": "proof input",
+      "commit": "18cfbfb38e5737cf6ed73278376a59634ab1a7a2",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/18cfbfb38e5737cf6ed73278376a59634ab1a7a2/research/critical-3d-ising-conformal-limit/work/current-hit-prediction.md"
+    },
+    {
+      "path": "../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/sparse-observation-equivalence.md",
+      "git_blob": "ce911f807040958e116d17113ce1d529c4325006",
+      "used": "Existing fixed-mask regression/precision conversion SO9; the finite proof rederives the elementary calculation and precision ordering.",
+      "role": "attribution and reconstructed input",
+      "commit": "18cfbfb38e5737cf6ed73278376a59634ab1a7a2",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/18cfbfb38e5737cf6ed73278376a59634ab1a7a2/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/sparse-observation-equivalence.md"
+    },
+    {
+      "path": "work/replica-deletion-iteration.md",
+      "git_blob": "1f86ff555e55b3428ede262d2fde9a10c2028ce3",
+      "used": "Original full replica identity, now re-expanded at a marked diagonal root. No historical iteration horizon is needed.",
+      "role": "proof input",
+      "commit": "18cfbfb38e5737cf6ed73278376a59634ab1a7a2",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/18cfbfb38e5737cf6ed73278376a59634ab1a7a2/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/replica-deletion-iteration.md"
+    },
+    {
+      "path": "../critical-3d-ising-conformal-limit-2/msg/plane-clearing-covariance-flow.md",
+      "git_blob": "b3a403900caa68a4424fabf44e63fd845711e4ca",
+      "used": "Shared identity (3), backward ridge (51)-(59), posterior (24)-(28) already published at 713d2ff. Current blob retains that complete prefix and adds (74)-(79); read to correct novelty and adopt stronger frontier.",
+      "role": "concurrent priority and stronger-result comparison",
+      "commit": "18cfbfb38e5737cf6ed73278376a59634ab1a7a2",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/18cfbfb38e5737cf6ed73278376a59634ab1a7a2/research/critical-3d-ising-conformal-limit-2/msg/plane-clearing-covariance-flow.md"
+    }
+  ],
+  "attribution": "Independent general-rate reconstruction of the already published unit-2 mixed-root/backward-ridge mechanism. No first-discovery claim for that mechanism, the Gaussian benchmark or the mask precision conversion.",
+  "verification": {
+    "kind": "Complete written proof with separate independent analytic review and exact rational current/spin generator calibration.",
+    "proof": "work/vacuum-clearing-resolvent.md",
+    "independent_review": "work/review-vacuum-clearing-resolvent.md",
+    "checker": "checks/check_vacuum_clearing_resolvent.py",
+    "report": "output/vacuum-clearing-resolvent-checks.json",
+    "command": "uv run --offline python checks/check_vacuum_clearing_resolvent.py --output /tmp/resolvent-check-replay.json",
+    "executed": "Root replay passed and reproduced the retained JSON bytes exactly: six graphs, 84 induced states and 34,729 rational assertions.",
+    "limits": "Finite identities and local predictable-generator budgets only. No exact finite-time exponential expectation, analytic critical-scale verification or non-Gaussianity is established by this checker.",
+    "files": {
+      "work/vacuum-clearing-resolvent.md": {
+        "bytes": 17648,
+        "git_blob": "e02e8a7c014afab2e583b50e19cfcc91d3acfbdc",
+        "sha256": "0840b77eb7ae316ed9f4a6c63f34000d725df047adafdd79a66016501e28871b"
+      },
+      "work/review-vacuum-clearing-resolvent.md": {
+        "bytes": 11759,
+        "git_blob": "1af5402bd67eb75486005b3b40ca5023a96b1fba",
+        "sha256": "dfdffd232acce037c1e6bbbec75643ccfb590fa2cea34da0a3f6566f29f5f52f"
+      },
+      "checks/check_vacuum_clearing_resolvent.py": {
+        "bytes": 20772,
+        "git_blob": "21bc618b15be370afaca0cc5241524c0d0eb8f44",
+        "sha256": "3111af77a4e83d55b46c431c8ec7dabd092fba4b8fd4e02e664392d591b67692"
+      },
+      "output/vacuum-clearing-resolvent-checks.json": {
+        "bytes": 143590,
+        "git_blob": "0aa84f27670e0a36ff8cccfd2075b2e8ba8c1fc0",
+        "sha256": "1ff98e52839b9a6db9bcfc4e3ec7b335a07bddc5edaf18d3fc8018700634c14b"
+      }
+    }
+  },
+  "remaining": "Control the original bulk all-strength nonlinear excess or prove an independent positive excess over the complete Gaussian benchmark. A positive total clearing loss does not suffice.",
+  "excluded_inputs": [
+    "CJN7 deterministic fourth-cumulant monotonicity",
+    "current-support FKG",
+    "PSD order for each realized covariance drop",
+    "nonnegative signed resolvent coefficients",
+    "missing historical material"
+  ]
+}
