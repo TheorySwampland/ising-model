@@ -4,6 +4,29 @@
 
 最后记录阶段另核查了 [52d694c8 的新 Gaussian 热核、边界与实际键源批次](input/concurrent-refresh-52d694c8.md)。一次幂热核证书和更强源谱界可继续使用；正缺口、SG4b、足够谱尾与非零响应仍未证明。完整读取范围和固定 blob 均已记录。
 
+## 当前键源路线：实际尺度改善与 Dirichlet 方法的成本障碍
+
+[GP1–GP31](work/green-source-budget.md)及[全文非作者复核](work/review-green-source-budget.md)在实际临界 free state 中将 MMS 的远点界 G≤Cχ_R/R³ 代入已审 native 反射及 Dirichlet point-test 机制。对固定差分总阶数 m，得到
+
+\[
+|\nabla^m\operatorname{Cov}(\bar B_i(x),\bar B_j(y))|
+\le C_m\chi_R^2R^{-6-m},\qquad
+|\nabla^m\operatorname{Cov}(Q_i(x),\bar B_j(y))|
+\le C_m\chi_RR^{-11/2-m}.
+\]
+
+这里 R=|x−y|_∞，全部 primitive spins 的共同分离几何保持不变。不假定 χ_R/R² 趋零；这两个界分别将已有上界乘以其平方和一次幂。已有 normal 逆向量对任意一条正半空间键的混合反射乘积也改进为 Cχ_RR^{−7/2}，有限源仍须乘其真实系数总质量。
+
+辅助随机游走的平面首达概率 Π 定义正切向卷积 A；它与真实正 transfer T 对易。新向量 a_P=(I−TA)^{−2}q 在同一个真实 OS 空间中绝对收敛，Abel 近似的平方误差≤Cε、实际边系数质量恰 2ε^{−2}。其正半空间 Green profile h 有精确 Fourier 模长 |ĥ(k)|=1/[α(p)W(k)]，因此低频是 |k|^{−2}。
+
+对任意有限、允许有符号的 trace-free symmetric profile g，记实际边系数质量为 B(g)，严格有
+
+\[
+\mathcal E(vh-g)\ge c(1+B(g))^{-1/2},\qquad v=(0,1,-1).
+\]
+
+故若仅通过已知上界 ||a_P−Q(g)||²_θ≤C_H𝓔(vh−g) 证明 R^{−1} 的范数误差，必须付出至少 cR⁴ 的系数质量；它与目标 CR²/χ_R≤CR² 不相容。这排除了该 Dirichlet 上界方法中的所有上述有限有符号 profile，不只是一个截断选择。该上界并非实际 OS 误差的下界，ES30 允许的任意键源范围也更广；实际六次谱界与正分离响应仍须额外证明。
+
 ## 最新实际键场结果：偶扇区与有限源谱证书
 
 [ES1–ES40](work/even-sector-spectral-certificate.md)及[完整非作者审查](work/review-even-sector-spectral-certificate.md)全程使用实际临界 Ising 的同一个 native OS 空间。真实切向对称键差 q=(K₁−K₂)(1,0,0) 属于偶自旋扇区，严格正交于实际奇磁扇区。已有五次幂谱质量使两个逆二阶向量良定义：一个为联合频率的逆算子，另一个有明确的真实键级数

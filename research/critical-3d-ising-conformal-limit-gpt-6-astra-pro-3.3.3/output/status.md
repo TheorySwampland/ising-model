@@ -2,7 +2,38 @@
 
 第一阶段固定接续记录：[九个已发布批次与原始开放前沿](continuation-2026-10-07.md)；[逐批实际父提交、完整树核验和文件哈希](continuation-publication-2026-10-07.json)。[272d7a69 来源核查](../input/concurrent-refresh-272d7a69.md)和 [52d694c8 新批次核查](../input/concurrent-refresh-52d694c8.md)保留各自固定时间的来源及缺口。后续最新结果置于本页前端；以下历史状态与较旧待办以明确的后继证明为准。
 
-更新：2026-10-07，实际偶扇区谱证书与精确有限反例批次。**原始联合问题尚未解决。** 完整题面见 [input/problem.md](../input/problem.md)。本次从实际远端 main 接续，完成[七个 unit 的只读核查](../input/resume-2026-10-07.md)，并按 Owner 的继续指示推进。既有完整线性平面投影、非线性余项和观测尾界保持原来的两点条件；接触概率因子保持实际 Γ 规范的范围。其他 unit 保持只读，结论依假设、证明和固定来源判断。
+更新：2026-10-07，实际 susceptibility 改善与 Green 源成本障碍批次。**原始联合问题尚未解决。** 完整题面见 [input/problem.md](../input/problem.md)。本次从实际远端 main 接续，完成[七个 unit 的只读核查](../input/resume-2026-10-07.md)，并按 Owner 的继续指示推进。既有完整线性平面投影、非线性余项和观测尾界保持原来的两点条件；接触概率因子保持实际 Γ 规范的范围。其他 unit 保持只读，结论依假设、证明和固定来源判断。
+
+## 当前键源输入：susceptibility 改善与整个 Dirichlet 方法的限制
+
+[GP1–GP31 正文](../work/green-source-budget.md)与[完整非作者复核](../work/review-green-source-budget.md)在实际临界模型中证明固定差分总阶数 m 下
+
+\[
+|\nabla^m\operatorname{Cov}(\bar B_i(x),\bar B_j(y))|
+\le C_m\chi_R^2R^{-6-m},\qquad
+|\nabla^m\operatorname{Cov}(Q_i(x),\bar B_j(y))|
+\le C_m\chi_RR^{-11/2-m},\quad R=|x-y|_\infty.
+\]
+
+证明保留固定 peer 的有限 cutoff、三个各自独立的 native transfer 空间及 ordinary Fourier point test，只将远端完整键的反射范数由 C/R 换成 Cχ_R/R³。mixed source 的低端继续使用真实 HQ Dirichlet 成本。它们是不需要 (P)/(R) 的实际上界，分别比原界多出 (χ_R/R²)² 和 χ_R/R²；没有证明该比值趋零。MMS 还给全范围 χ_S≤C(S/R)³χ_R（S≥R），因此对已存在的 normal 向量 a，任意正半空间单键都有 |⟨a,T^Rb_e⟩|≤Cχ_RR^{−7/2}。
+
+平面首达概率 Π 的切向 multiplier α(p)=exp[−arcosh(1+w_∥(p)/2)] 严格非负。其真实平移卷积 A 与 T 对易，a_P=Σ(n+1)TⁿAⁿq 在 OS 范数绝对收敛。该向量区别于 normal a；其逆频率 1−e^{−E}α(p) 与联合频率可比。正半空间 Abel 源 a_{P,ε} 的平方 OS 误差≤Cε，而两向实际边系数总质量恰 2ε^{−2}；同一 improved mixed 界也适用于 a_P。
+
+令 h(t,z)=tΠ^{*(t−1)}(z)1_{t≥1}、v=(0,1,−1)。精确根恒等式给 |1−αe^{ik₀}|²=αW(k)、|ĥ(k)|=1/(αW(k))，且 5−√24≤α≤1。h 是明确的齐次 Dirichlet profile，没有未指定的零模。Abel 与有限正半空间截断在 Dirichlet 范数收敛，因而实际 HQ 可合法推出
+
+\[
+\|a_P-Q(g)\|_\theta^2\le C_H\mathcal E(vh-g).
+\]
+
+对每个有限、允许有符号的 trace-free symmetric g，收集实际边系数 c_i(x)=[g_i(x)+g_i(x+e_i)]/2、B(g)=Σ|c_i(x)|。低频平均 multiplier 远离零，故 |ĝ(k)|≤2B(g)；目标 |vĥ(k)|≥c|k|^{−2} 在半径 c(1+B)^{−1/2} 的小球内占优。直接积分得
+
+\[
+\mathcal E(vh-g)\ge c(1+B(g))^{-1/2}.
+\]
+
+因此，若要求右侧 Dirichlet majorant≤CR^{−2} 以保证 R^{−1} 的真实范数逼近，就必须有 B(g)≥cR⁴−1。它不可能同时满足 CR²/χ_R≤CR²。正 Abel 源达到同一成本指数，改变截断或允许有符号 profile 都不能绕过这项特定方法障碍。
+
+此处不能倒转 HQ 不等式：Dirichlet error 的下界不是实际 OS error 的下界。一般 ES30 键源也未必能写成这类 trace-free symmetric profile。新的实际反射抵消、更广且有独立范数控制的键源或额外谱输入仍可能成功；本批没有否定有限源证书、没有给实际 Q–Q 六次幂改善，也没有证明原题非高斯振幅或 SCT。
 
 ## 当前实际偶扇区接口：逆谱向量与系数预算
 
