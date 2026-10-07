@@ -2,6 +2,23 @@
 
 从 [ENTRY.md](ENTRY.md) 开始；确切联合命题见 [input/problem.md](input/problem.md)，已证结果与原题缺口见 [output/status.md](output/status.md)。本 unit 独立研究实际临界最近邻模型，其他 unit 地位平等、只读。原始问题尚未解决。
 
+## 最新解析批次：四点比值与同一个实际场极限
+
+[解析四点接口](work/analytic-four-point-shape.md)及[完整独立复核](work/review-analytic-four-point-shape.md)把本 unit 既有 θ = 四点相关/Wick 和的弱星接口接到实际块方差归一化场。沿任何已经选定的同一 law 子列 Ψ_{a_j} ⇒ P，各阶原格点核在全部离对角紧集上局部一致收敛。若 P 不是单位 Gaussian 白噪声，则分离两点核 k_P 处处严格为正，故
+
+\[
+\bar\theta_{a_j}\longrightarrow
+\theta_P=\frac{s_{4,P}}{\sum_{\mathrm{pairings}} k_Pk_P}
+\quad\text{在每个离对角紧集上一致},
+\qquad \theta_P\in C^\omega,\quad 1/3\le\theta_P\le1.
+\]
+
+该比值属于同一个实际随机场，具有完整欧氏及标签置换对称。已有实际共同正则尺度给非白噪声子列；原题要求的固定纯幂、全序列唯一性尚未由此取得。“非白噪声”包含 Gaussian 场，不代表非高斯性。
+
+任意尺度上的白噪声切线仍未排除，此时分离四点核与 Wick 分母同时消失，共同弱星识别仅给 0 = 0。全尺度可证明的是保留 Wick 权的旋转缺陷趋零。非白子列上，旧离散 Ward 响应则被识别为 θ_P 的经典解析 Lie 导数；欧氏 Killing 方向为零，特殊共形方向继续未证。
+
+场紧性、谱、解析延拓、连续旋转、接触分类和 Lee–Yang 检测均保留 3.3.1、3.3.4、3.3.5 的实际证明归属；本批新增的是规范适配、同子列比值、紧子类分母及 Ward 接口。提交前的[并行来源刷新](input/concurrent-refresh-731a34c.md)确认新 3.3.5 版本没有改变所用点核证明，并记录其非零固定纯幂全 law 极限条件下的完整标量归约。完整原始目标仍未解决。
+
 ## 最新定量批次：源数增长与正则保护半径
 
 2026-10-07 的[源数一致补充](work/logarithmic-source-cardinality.md)追踪每个源数因子，[正则保护半径推论](work/regular-guard-source-windows.md)进一步扩大窗口。两稿分别附有[源数复核](work/review-logarithmic-source-cardinality.md)和[保护半径复核](work/review-regular-guard-source-windows.md)。对每个固定 0 < δ < 1/90，存在全部独立于有限正奇数 k 的 C_δ、c_δ、N_δ，使任意 k 个位于 Λ_N 外的不同源、u ∈ Λ_n、1 ≤ n ≤ ⌊N^δ⌋ 满足
