@@ -1,0 +1,110 @@
+{
+  "assumption": [
+    "Finite free zero-field ferromagnetic pair interactions with finite nonnegative couplings.",
+    "Wire interiors have degree two, no source, no field, and no additional edge; all path interiors are disjoint.",
+    "Both endpoint marginals are fixed conditional on both source pairs. Ordered source weights, repeated marks and each graph's own variance are retained.",
+    "Strong blocks are trees, source sits at one representative per block, and original external interactions are unchanged.",
+    "The auxiliary lattice sequence has many source-free sites, varying nonuniform couplings and missing ambient edges; it is not a fixed smooth-source critical cubic model."
+  ],
+  "baseline": "4aee7e7c22c3f93252381de6cf5e0e8a3b7bca15",
+  "date": "2026-10-07",
+  "inspected_prior": [
+    {
+      "bytes": 25961,
+      "git_blob": "ac0804da424816db22c3ac549c8279f7d3c612ee",
+      "path": "work/source-resolved-contact-transport.md",
+      "sha256": "c7aaf0e352b41cd5e1a5f385d60a1dea2338d92eda897a25b672c9f5eafb9c43",
+      "used": "Fixed-source definitions, Hall lower certificate, joint-law stability and all-coupling K4 gap. Stability is rederived in the new proof."
+    },
+    {
+      "bytes": 18805,
+      "git_blob": "3c884e31998fc3c058417c750cf06839396a956b",
+      "path": "work/exchangeable-transport-gap.md",
+      "sha256": "55d2fdf0a62a18798f9d90f686927a8f1f0da03c6a8ad966c101442db4c036d7",
+      "used": "Sections 1--5: complete-graph transport asymptotics, repeated-label contraction and canonical quartic law with all moments. No inference from finite numerical fixtures."
+    }
+  ],
+  "maintenance": "Five new own-unit files. Ordinary Git failed DNS; complete-checkout consistency and generated views unrun. Peers and old verifiers unchanged. Separate blocked material is not retried.",
+  "obligation": "O3",
+  "primary": [
+    {
+      "authors": "Aizenman; Duminil-Copin",
+      "id": "arXiv:1912.07973v4",
+      "location": "Section 3 and Appendix A",
+      "url": "https://arxiv.org/html/1912.07973v4",
+      "used": "Finite current definitions, source switching, GKS and component laws. No four-dimensional limit."
+    },
+    {
+      "authors": "Chatterjee; Shao",
+      "id": "arXiv:0907.4450v3",
+      "location": "Section 2, Theorem 2.1",
+      "url": "https://arxiv.org/html/0907.4450v3",
+      "used": "Classical K_n=1/n Curie-Weiss quartic limit attribution to Ellis-Newman. The preceding own-unit manuscript supplies the full moment/window proof."
+    }
+  ],
+  "remaining_gap": "No new positive original critical fourth defect, no source-preserving homogeneous-lattice contact estimate, and no O1--O5 completion.",
+  "result": [
+    "Every fixed-source transport cost is exactly invariant under internally disjoint, source-free series paths with matching product tangent. The two source contractions and unlabelled deficiency are unchanged; independent enhanced contact need not be.",
+    "For a b-edge strong-tree expansion with representative sources, joint marked component TV and physical-defect errors are at most min(1,1-tanh(J)^(2b)+b sech(J)). Source-certificate errors are at most 4 and 12 times that value.",
+    "Explicit degree-three routing realizes any strong-tree expanded graph as a nearest-neighbor cubic subgraph using series paths. The construction omits ambient edges and changes the couplings.",
+    "The critical Curie-Weiss gap transfers to connected maximum-degree-three nearest-neighbor subgraphs: the representative source has a quartic limit and positive physical defect, while both refined transport certificates are asymptotic to 2 v0/sqrt(n).",
+    "An equal-length K4 routing gives a finite homogeneous-coupling cubic-subgraph strict gap, separately from the nonhomogeneous asymptotic example."
+  ],
+  "scope": "Finite series invariance, uniform strong-tree expansion and a non-Gaussian auxiliary lattice-subgraph sequence. Not the original homogeneous critical cubic state.",
+  "unit": "Ising 3.3.1",
+  "verification": {
+    "coverage": {
+      "conditional_cut_wire_laws": 131,
+      "embedding_fixtures": 5,
+      "external_count_class_identities": 2592,
+      "largest_routed_vertices": 65020,
+      "ordered_channel_pairs": 245,
+      "series_fixtures": 4,
+      "single_current_law_replays": 40,
+      "strong_tree_fixtures": 4
+    },
+    "dependency": {
+      "checks/check_separator_contact_signature.py": {
+        "bytes": 19125,
+        "git_blob": "9ab3874619ff610ade05e265ad67327175dabafe",
+        "sha256": "b5a6410041d5229b25a50eff1a87e9673f855a732871e58c455963b5e0362bcc"
+      },
+      "checks/check_source_resolved_transport.py": {
+        "bytes": 20217,
+        "git_blob": "9771cc8e869751c8507a02f79daf7ad1fe6b34f2",
+        "sha256": "84d95e70b58aa94c241238f4c5f7f0f8c22e296c1c88b9d970881c0540281702"
+      }
+    },
+    "file": {
+      "checks/check_wire_transport_invariance.py": {
+        "bytes": 17047,
+        "git_blob": "98298e5dbb44e462b97054687f07106c5be82169",
+        "sha256": "425c99ec04b7f1ffa8dcc6b9dc3f6647469b45a73db0236d068fedc623542c68"
+      },
+      "output/wire-transport-invariance-checks.json": {
+        "bytes": 5503,
+        "git_blob": "1577fd208261ce2fe253959e01b9e2d9384bd084",
+        "sha256": "ac78daa0f5f7d67e9c8b1588459721cefe332162ca91a52eed7e978c6c091f52"
+      },
+      "work/review-wire-transport-invariance.md": {
+        "bytes": 10014,
+        "git_blob": "028bfe4a462ea02ea1ad5b28a514c385bc5e4eaa",
+        "sha256": "babc855978f1f9398d7752ad0e034279bf989747aeaa26b715a7959d19c6b389"
+      },
+      "work/wire-transport-invariance.md": {
+        "bytes": 26109,
+        "git_blob": "278aff2e857adf655e66267bc92c2fca0f3b842e",
+        "sha256": "fc5653edf6ce4a941667c9a4f66bca1203f2119ab6d0e9007d495b111b4230c5"
+      }
+    },
+    "geometry_boundary": "Routing counts are not spin/current enumeration. General auxiliary limits are analytic.",
+    "kind": "Complete derivation, self-review and separately implemented exact finite calculation. No independent-agent, referee or proof-assistant certification.",
+    "negative_control": [
+      "Independent enhanced contact changes under series replacement.",
+      "A trace law is not a full integer-current record law.",
+      "Boundary wires are conditionally nonspanning, not unconditioned Bernoulli.",
+      "The local-model auxiliary sequence is not the target homogeneous critical state."
+    ],
+    "prior_replay": "The unchanged exchangeable-gap checker reproduced its retained report byte-for-byte."
+  }
+}

@@ -1,0 +1,165 @@
+{
+  "baseline": "4aee7e7c22c3f93252381de6cf5e0e8a3b7bca15",
+  "checker_sha256": "425c99ec04b7f1ffa8dcc6b9dc3f6647469b45a73db0236d068fedc623542c68",
+  "embedding": [
+    {
+      "branch_vertices": 4,
+      "edges": 6,
+      "equal_lengths": false,
+      "lattice_vertices": 574,
+      "longest_wire": 142,
+      "scope": "geometry only; omitted ambient edges are not interactions"
+    },
+    {
+      "branch_vertices": 4,
+      "edges": 6,
+      "equal_lengths": true,
+      "lattice_vertices": 850,
+      "longest_wire": 142,
+      "scope": "geometry only; omitted ambient edges are not interactions"
+    },
+    {
+      "branch_vertices": 12,
+      "edges": 14,
+      "equal_lengths": false,
+      "lattice_vertices": 2574,
+      "longest_wire": 322,
+      "scope": "geometry only; omitted ambient edges are not interactions"
+    },
+    {
+      "branch_vertices": 30,
+      "edges": 39,
+      "equal_lengths": false,
+      "lattice_vertices": 17753,
+      "longest_wire": 862,
+      "scope": "geometry only; omitted ambient edges are not interactions"
+    },
+    {
+      "branch_vertices": 56,
+      "edges": 76,
+      "equal_lengths": false,
+      "lattice_vertices": 65020,
+      "longest_wire": 1662,
+      "scope": "geometry only; omitted ambient edges are not interactions"
+    }
+  ],
+  "negative_control": [
+    "Independent augmented contact is not subdivision invariant.",
+    "The local realization changes geometry, source and couplings; it is not the prescribed critical model."
+  ],
+  "prior_sha256": "84d95e70b58aa94c241238f4c5f7f0f8c22e296c1c88b9d970881c0540281702",
+  "scope": "Exact finite model checks and routing. Infinite-sequence limits are analytic, not enumerated.",
+  "series": [
+    {
+      "core_vertices": 2,
+      "cut_wire_conditionals": 1,
+      "delta": "418121/537289",
+      "expanded_edges": 3,
+      "expanded_vertices": 4,
+      "fixed_channels": 9,
+      "name": "three-edge-wire",
+      "resolved": "418121/537289",
+      "symmetric": "418121/537289",
+      "theta_core": "6620014097/8395140625",
+      "theta_expanded": "10732961/13432225",
+      "total_current_classes": 30
+    },
+    {
+      "core_vertices": 3,
+      "cut_wire_conditionals": 12,
+      "delta": "401021/470596",
+      "expanded_edges": 5,
+      "expanded_vertices": 5,
+      "fixed_channels": 36,
+      "name": "unequal-triangle",
+      "resolved": "401021/470596",
+      "symmetric": "401021/470596",
+      "theta_core": "1255553219/1397787769",
+      "theta_expanded": "31491495464/34944694225",
+      "total_current_classes": 270
+    },
+    {
+      "core_vertices": 4,
+      "cut_wire_conditionals": 40,
+      "delta": "592890238801/885001155025",
+      "expanded_edges": 8,
+      "expanded_vertices": 8,
+      "fixed_channels": 100,
+      "name": "all-square-edges",
+      "resolved": "117413773057886993/175755034379879825",
+      "symmetric": "592890238801/885001155025",
+      "theta_core": "5976325339147047121/8261235394699047121",
+      "theta_expanded": "1036900214084138963449/1396148781704138963449",
+      "total_current_classes": 6642
+    },
+    {
+      "core_vertices": 4,
+      "cut_wire_conditionals": 78,
+      "delta": "813551/852992",
+      "expanded_edges": 8,
+      "expanded_vertices": 6,
+      "fixed_channels": 100,
+      "name": "two-K4-wires",
+      "resolved": "394583425/414432256",
+      "symmetric": "2763582151/2901025792",
+      "theta_core": "5018994153049/5060475437500",
+      "theta_expanded": "40635720931379503/40949367240250000",
+      "total_current_classes": 7290
+    }
+  ],
+  "strong_tree": [
+    {
+      "C_change": "71416202821676864/4750777530318213405",
+      "Csym_change": "14146839707536960/950155506063642681",
+      "bound": "1",
+      "delta_change": "6706766347328/447553229422347",
+      "exp_J": "2",
+      "external_class_checks": 648,
+      "fixed_pairs": 10,
+      "internal_edges": 1,
+      "joint_TV": "47007300344/216087909675",
+      "raw_law_replays": 10,
+      "spin_TV": "741/10615"
+    },
+    {
+      "C_change": "3285169663788596800/3263634180201926577321",
+      "Csym_change": "3253558920125953600/3263634180201926577321",
+      "bound": "1296/4225",
+      "delta_change": "104961792968768/104727856117893867",
+      "exp_J": "8",
+      "external_class_checks": 648,
+      "fixed_pairs": 10,
+      "internal_edges": 1,
+      "joint_TV": "2225266543912/145562581013025",
+      "raw_law_replays": 10,
+      "spin_TV": "741/155815"
+    },
+    {
+      "C_change": "333953687113522320675904/21134172219450052749675645825",
+      "Csym_change": "13229530512123261335104/845366888778002109987025833",
+      "bound": "540800/16785409",
+      "delta_change": "6707699581929536/426382095879709595883",
+      "exp_J": "64",
+      "external_class_checks": 648,
+      "fixed_pairs": 10,
+      "internal_edges": 1,
+      "joint_TV": "142286506545448/590915163715464225",
+      "raw_law_replays": 10,
+      "spin_TV": "741/9913255"
+    },
+    {
+      "C_change": "311888479174493502948003748338496/11621338562584129975664483348884048725",
+      "Csym_change": "12274146384911442745151924618560/464853542503365199026579333955361949",
+      "bound": "18154829938944/281749955297281",
+      "delta_change": "7601132712269333917760/286179788230728486118221987",
+      "exp_J": "64",
+      "external_class_checks": 648,
+      "fixed_pairs": 10,
+      "internal_edges": 2,
+      "joint_TV": "5164897712742976815064/9915532809931963320830625",
+      "raw_law_replays": 10,
+      "spin_TV": "172536/1624340927"
+    }
+  ],
+  "unit": "Ising 3.3.1"
+}
