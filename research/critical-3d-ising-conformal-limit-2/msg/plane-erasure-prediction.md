@@ -347,3 +347,109 @@ The baseline may therefore have any nonzero strength in this fixed small interva
 All finite statements precede the free-box passage. At fixed \(R\), the source supports and patch are finite, and the exact posterior sums (16) converge. Their finite mask averages are polynomials in \(p\), so both the union comparison and the integrated cross increment pass at this fixed scale. Covariance domination and fixed-source convergence supply the bounds in (24) with uniform constants on the sufficiently large outer-box tail. Only then vary the selected radius; no exhaustion rate uniform in radius or observation strength is asserted. This finite-patch result has no omitted outside-plane tail because it concerns its own prediction increment, rather than recovery of the complete plane conditional mean.
 
 The new input is the retained original influence (18) and its cross version (22), not just the elementary conditional projection bound (20). It provides a local strength interval of actual residual-prediction growth. When the baseline overlap becomes large, these lower bounds can become zero. The result does not prove an all-strength residual coercivity estimate, full boundary saturation, a Gaussian contradiction, or positive loss under the separate fixed-source current-query law. A full-separator response argument still returns the older unproved half-space sensitivity criterion; that argument is not duplicated here. This investigation adds only this dated supplement and its independent review.
+
+## Resolvent baseline supplement, 2026-10-07
+
+This supplement extends scalar influence retention to every finite independent erasure baseline. Reflection then gives a critical cross-prediction increment at every finite baseline for matched positive sources. Its lower bound decays with the baseline strength and supplies no coercivity in the remaining covariance. The original proof through (25) and the corresponding historical review are unchanged. The [dated independent review](plane-erasure-prediction-review.md#resolvent-baseline-supplement-review-2026-10-07) passes the complete new section, including (26)–(31).
+
+Keep the finite graph and notation of (17), including \(G_\Pi\), \(K=1+\kappa_\Pi\ge1\), \(F\ge0\), and \(A_U=\|F\|_2^2\). For \(A_U>0\), introduce a deterministic nonnegative plane source before any observation:
+
+\[
+r=\left(I-\frac{G_\Pi}{2K}\right)^{-1}F,
+\qquad L_r=\sum_{z\in\Pi}r_z\sigma_z,
+\qquad
+r\ge F,\quad \|r\|_2\le2\sqrt{A_U},\quad
+G_\Pi r=2K(r-F)\le2Kr.
+\tag{26}
+\]
+
+The Neumann series proves nonnegativity and \(r\ge F\); the symmetric row-sum bound \(\|G_\Pi\|_{2\to2}\le K\) proves the norm estimate. All vector inequalities are coordinatewise. The case \(A_U=0\) will have zero right-hand sides and requires no division.
+
+The necessary bound is on the native binary slope, including its conditional variance denominator. Given an actual erasure record \(Y\), remove the pinned vertices and retain their induced signed fields on the remaining graph \(D\). For an unpinned \(z\), put \(c_z^{L_r}=\operatorname{Cov}(L_r,\sigma_z\mid Y)\) and retain \(v_z\) from (17). Then
+
+\[
+0\le d_z(L_r):=
+\frac12\left(\mathbb E[L_r\mid Y,\sigma_z=+1]
+             -\mathbb E[L_r\mid Y,\sigma_z=-1]\right)
+=\frac{c_z^{L_r}}{v_z}
+\le (G_\Pi r)_z.
+\tag{27}
+\]
+
+Here finite energy makes \(v_z>0\). To justify the last inequality, hold all other fields fixed and retune only the field at \(z\). If \(Z_+\) and \(Z_-\) are the two conditional partition sums excluding the factor \(e^{h_z\sigma_z}\), choose \(h_z^*=\frac12\log(Z_-/Z_+)\). The retuned law has \(\mathbb E_*(\sigma_z)=0\) and \(\operatorname{Var}_*(\sigma_z)=1\). Neither conditional law given \(\sigma_z=\pm1\) changes, so the binary slope is unchanged and equals \(\operatorname{Cov}_*(L_r,\sigma_z)\). Apply the native signed-field covariance comparison used in [product-record-stability.md, (6)](product-record-stability.md) to this retuned law. Since \(r\ge0\), the result is at most \(\sum_{v\in\Pi\cap D}r_vG_D^0(v,z)\), where \(G_D^0\) is the zero-field correlation on the remaining graph. Zero-field domain comparison bounds this by \((G_\Pi r)_z\). Pinned summands of \(L_r\) are constants. FKG supplies the nonnegative slope. This argument applies covariance domination after retuning; dividing the covariance bound in the original conditional law by \(v_z\) would not prove (27).
+
+Use the exponential reveal clocks with rate \(a>0\), write \(Y_\lambda\) for their complete record at strength \(\lambda\), and set \(p_\lambda=1-e^{-a\lambda}\). Define
+
+\[
+\begin{aligned}
+B_r(\lambda)
+&=\mathbb E\operatorname{Cov}(U,L_r\mid Y_\lambda)
+ =\mathbb E\sum_zr_zc_z(Y_\lambda),\\
+-B_r'(\lambda)
+&=a\,\mathbb E\sum_{z:v_z>0}
+       c_z(Y_\lambda)\frac{c_z^{L_r}(Y_\lambda)}{v_z(Y_\lambda)}
+ \le2aK B_r(\lambda),\\
+B_r(\lambda)&\ge(F^{\mathsf T}r)e^{-2aK\lambda}
+ \ge A_Ue^{-2aK\lambda}.
+\end{aligned}
+\tag{28}
+\]
+
+The equality for the derivative is the exact generator (23), applied to the two nonnegative sources \(U,L_r\), followed by total covariance. Formula (27) and (26) prove its upper bound. Conditional FKG gives \(c_z\ge0\), and pinned coordinates are zero. Thus Gronwall applies starting from \(B_r(0)=F^{\mathsf T}r\). This keeps the actual posterior at every baseline.
+
+The known survival probability of each mask coordinate improves the next Cauchy–Schwarz estimate. On the joint space of the random record and the site index, use \(c_z=0\) at pinned sites to obtain
+
+\[
+\begin{aligned}
+B_r(\lambda)^2
+&\le\left(\mathbb E\sum_zr_z^2\mathbf1_{\{z\text{ unpinned at }\lambda\}}\right)
+       \left(\mathbb E\sum_zc_z(Y_\lambda)^2\right)
+ =e^{-a\lambda}\|r\|_2^2\,
+       \mathbb E\sum_zc_z(Y_\lambda)^2,\\
+\boxed{\quad
+\mathbb E\sum_zc_z(Y_\lambda)^2
+\ge\frac{A_U}{4}e^{-a(4K-1)\lambda}
+\qquad(0\le\lambda<\infty).
+\quad}
+\end{aligned}
+\tag{29}
+\]
+
+No independence between \(c_z\) and its survival flag is used. Only the marginal survival probability \(e^{-a\lambda}\) enters the first factor. The survival factor therefore strengthens, rather than duplicates, the pin convention in the generator.
+
+For a further strength \(t\ge0\), let \(q_t=1-e^{-at}\). Apply the conditional projection (20) after \(Y_\lambda\) and average (29). The ancillary flags and union identity from (19) identify the terminal posterior with the strength-\(\lambda+t\) record, including overlap. Consequently
+
+\[
+\boxed{
+\begin{aligned}
+\mathcal P_U(p_{\lambda+t})-\mathcal P_U(p_\lambda)
+&\ge\frac{A_U}{4}e^{-a(4K-1)\lambda}
+       \frac{q_t}{1+q_t\kappa_\Pi}\\
+&\ge\frac{aA_U}{4}e^{-a(4K-1)\lambda}
+       \frac{t}{1+aKt}
+\qquad(0\le\lambda,t<\infty).
+\end{aligned}
+}
+\tag{30}
+\]
+
+Indeed, \(q_t/(1+q_t\kappa_\Pi)=(e^{at}-1)/(1+K(e^{at}-1))\ge at/(1+aKt)\). The function \(s/(1+Ks)\) is increasing for \(s\ge0\), and \(e^{at}-1\ge at\). When \(t=0\) or \(A_U=0\), (29)–(30) are immediate. In particular, no smallness condition on \(p_\lambda K\) remains.
+
+For the cross consequence, suppose the finite graph and couplings are invariant under a reflection \(\theta\) fixing every vertex of \(\Pi\), and take \(U^-=\theta U^+\) with nonnegative coefficients. Every realized plane record is fixed by \(\theta\). Hence its two actual conditional means agree, and \(\mathcal P_{+-}(p)=\mathcal P_{U^+}(p)\) at every \(p\). No conditional independence across the plane is required. In the critical setting, use symmetric outer free boxes, \(\Pi_R\) of (7), and either the matched block sources or \(f^-=f^+\circ\theta\) for a fixed nonzero nonnegative smooth profile in the stated opposite cubes. With \(A_+=\sum_{z\in\Pi_R}(F_z^+)^2\) and \(V_R=\operatorname{Var}(U_R^++U_R^-)\), (24) gives \(a_RK\le C\) and \(a_RA_+\ge c_fV_R\), because \(F^+=F^-\) and \(J=A_+\). Thus (30) yields constants \(c_f,C_f>0\) such that
+
+\[
+\boxed{
+\frac{\mathcal P_{+-}(p_{\lambda+t})-\mathcal P_{+-}(p_\lambda)}{V_R}
+\ge c_f e^{-C_f\lambda}\frac{t}{1+C_ft}
+\qquad(0\le\lambda,t<\infty)
+}
+\tag{31}
+\]
+
+on every sufficiently large selected radius. The constants depend on the fixed source profile but are independent of \(R,\lambda,t\). In particular, the increment is uniformly positive on every compact baseline interval when \(t>0\) is fixed. By total covariance, the actual averaged conditional cross covariance decreases by the same amount.
+
+A limited unmatched extension follows if the two coefficient arrays dominate a common reflected positive subsource: \(w^+\ge\alpha u\) and \(w^-\ge\beta\theta u\), with \(\alpha,\beta>0\) and \(u\ge0\). Conditional FKG then bounds the two residual influences below by \(\alpha c_z^{U_u}\) and \(\beta c_z^{\theta U_u}=\beta c_z^{U_u}\). Integrating the exact generator (23) gives a cross increment at least \(\alpha\beta\) times the scalar increment for \(U_u\). A fixed nonzero smooth subprofile in the overlap of the reflected profiles therefore gives a version of (31), with constants depending on that subprofile and the original normalization. Arbitrary unmatched profiles need not have such an overlap, and separate lower bounds on their squared influence norms do not control their cross inner product.
+
+All slope, generator, and projection arguments are first finite-volume arguments with the actual signed fields. At fixed \(R,\lambda,t\), take the symmetric free-box exhaustion. The exact finite posterior sums (16), including their positive atom denominators, pass with the finite spin marginals and mask averages. The deterministic matrix \(G_\Pi\), its row bound \(K\), the source potentials, and the resolvent in (26) converge, since the resolvent's Neumann-series ratio is at most \(1/2\). The scalar increment and its reflected cross version therefore pass at this fixed scale. Then apply the selected-radius bounds used in (24); no joint limit in radius, strength, or outer-box size is taken. The observation remains the same finite plane patch throughout.
+
+The new retention estimate is positive at every finite baseline, but its strength dependence is integrable. It refers to the original influence mass \(A_U\), not a function of the remaining conditional cross covariance. Neither the fresh increment nor its reflected critical consequence proves residual coercivity or convergence of that remaining covariance to zero as \(\lambda\to\infty\). There is still no boundary-saturation theorem, Gaussian contradiction, or bridge to the separate fixed-source current-query history. The dependency snapshot for this dated extension is 4ed9ab75e9af1c18a3b1684746be01d52e81bcf6; the previous proof and review hashes retain their historical meaning.
