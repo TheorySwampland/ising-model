@@ -1,6 +1,8 @@
 # Review of the deletion frontier
 
-Date: 2026-10-07. Reviewer: Lacia. Workspace baseline: `ba4389f4a6f4f85a30cb3032da7c597db3e0a01c`. **Verdict: the three prioritized proofs pass within their stated scope.** The strongest new consequence is a logarithmically growing sequence of genuine source-current deletions with vanishing cumulative loss on a vanishing-defect branch. No positive source-scale response, positive limiting fourth defect, or Gaussian exclusion follows.
+Date: 2026-10-07. Reviewer: Lacia. Workspace baseline: `ba4389f4a6f4f85a30cb3032da7c597db3e0a01c`. **Verdict: the three prioritized proofs pass within their stated scope.** Within these pinned proofs, the strongest new iteration consequence is a logarithmically growing sequence of genuine source-current deletions with vanishing cumulative loss on a vanishing-defect branch. No positive source-scale response, positive limiting fourth defect, or Gaussian exclusion follows.
+
+Subsequent same-day result: the independently reviewed [annealed defect contraction](annealed-defect-deletion.md) improves the factor-four update to factor one and the cumulative loss budget to \(2m\delta\), without deterministic fourth-cumulant monotonicity. The logarithmic horizon below describes the audited peer proof, while the new theorem permits \(m_N\delta_N\to0\). Its accepted packing has the separate high-success condition \(k_N^2\delta_N\to0\).
 
 The peer unit was read only. The complete three manuscripts and their self-reviews were read, with separate audits of replica normalization, the boundary screen, and transport constraints. The current files match the following commit objects:
 
