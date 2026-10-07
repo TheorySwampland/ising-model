@@ -1,6 +1,6 @@
 # Artifact catalogue
 
-Generated from the actual unit tree: 692 files. Inclusion indicates availability, not proof certification.
+Generated from the actual unit tree: 695 files. Inclusion indicates availability, not proof certification.
 
 [Research entry](ENTRY.md) | [Current status](output/status.md) | [Research registry](input/research-plan.json)
 
@@ -310,11 +310,12 @@ Pending bundle members are described in the [recovery guide](input/recovery/READ
 * [checks/check_wired_source_brackets.py](checks/check_wired_source_brackets.py)
 * [checks/restore_handoff_sources.py](checks/restore_handoff_sources.py)
 
-## Input and decision registry (6)
+## Input and decision registry (7)
 
 * [input/certificate/cube-star-margin-recipe.json](input/certificate/cube-star-margin-recipe.json)
 * [input/certificates/overlapping-square-separator.json](input/certificates/overlapping-square-separator.json)
 * [input/dss-binary-bochner-source.json](input/dss-binary-bochner-source.json)
+* [input/forum-ising-3-3-1-2026-10-07.md](input/forum-ising-3-3-1-2026-10-07.md)
 * [input/problem.md](input/problem.md)
 * [input/provenance.json](input/provenance.json)
 * [input/research-plan.json](input/research-plan.json)
@@ -466,7 +467,7 @@ Pending bundle members are described in the [recovery guide](input/recovery/READ
 * [work/thermal-window-ledger.md](work/thermal-window-ledger.md)
 * [work/transitive-thermal-ledger.md](work/transitive-thermal-ledger.md)
 
-## Result and check report (138)
+## Result and check report (140)
 
 * [output/adaptive-overlap-defect-checks.json](output/adaptive-overlap-defect-checks.json)
 * [output/all-strength-gaussian-checks.json](output/all-strength-gaussian-checks.json)
@@ -493,6 +494,8 @@ Pending bundle members are described in the [recovery guide](input/recovery/READ
 * [output/common-source-forest-checks.json](output/common-source-forest-checks.json)
 * [output/compensation-localization-checks.json](output/compensation-localization-checks.json)
 * [output/contact-transport-checks.json](output/contact-transport-checks.json)
+* [output/continuation-publication-2026-10-07.json](output/continuation-publication-2026-10-07.json)
+* [output/continuation-publication-2026-10-07.md](output/continuation-publication-2026-10-07.md)
 * [output/covariance-inflation-checks.json](output/covariance-inflation-checks.json)
 * [output/covariance-matched-reference-checks.json](output/covariance-matched-reference-checks.json)
 * [output/critical-binary-scale-checks.json](output/critical-binary-scale-checks.json)
