@@ -2,6 +2,8 @@
 
 Date: 2026-10-07. This note constructs nonzero subsequential distributional limits with a normalization defined by the actual lattice block variance. It does not prove the fixed pure-power normalization, uniqueness, non-Gaussianity, or conformal covariance required by the [complete problem](../input/problem.md).
 
+Later in the same day's fourth research batch, [clustering.md](clustering.md) proves mixing of every such limit and full Schwartz Schwinger clustering; [two-point-kernel.md](two-point-kernel.md) identifies its locally Lipschitz separated two-point kernel and possible contact; [scale-orbit.md](scale-orbit.md) identifies the exact relation between all fixed-ratio dilations along each chosen field subsequence. Each has a separate independent review. Statements below describe what follows from this original compactness argument alone.
+
 The setting is the target zero-field free critical state on \(\mathbb Z^3\). The compactness, moment, and normalization arguments also apply to any translation-invariant, spin-flip-symmetric free-volume limit of finite ferromagnetic Ising measures. The additional lattice symmetry and reflection statements in §4 use the target's cubic nearest-neighbor structure; they are not asserted for arbitrary anisotropic or long-range couplings. The argument uses positivity of the two-point function, Lebowitz/GHS estimates as proved and sourced in [block-amplitude.md](block-amplitude.md) and [moment-transfer.md](moment-transfer.md), and elementary Hilbert-space compactness. No critical exponent is assumed.
 
 ## 1. Normalization and a uniform Schwartz bound

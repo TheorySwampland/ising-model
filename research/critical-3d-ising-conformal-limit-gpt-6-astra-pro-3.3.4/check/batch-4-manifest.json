@@ -1,0 +1,185 @@
+{
+  "batch": 4,
+  "date": "2026-10-07",
+  "previous_research_commit": "2e03ca7e7f7ab749a17666d82161699d30f65c93",
+  "source_snapshot_commit": "9a6f54e80dde7256554c160575daefc5797b2065",
+  "remote_snapshot_checked_during_integration": "fcd0230c4280a114a17ab28e31ee5c4035d12b09",
+  "write_scope": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/",
+  "scope": "Common actual critical scales with positive macroscopic cross-block covariance; all-Schwartz and L2 field clustering; exact scale orbits; locally Lipschitz separated two-point kernels and a retained contact budget; actual-boundary odd-to-even response, uniform half-space kernels and reflection bounds. The prescribed pure-power non-Gaussian conformal full limit remains unproved.",
+  "verification": {
+    "method": "Complete analytic proofs with independent reviews. One new finite rational checker was run by its author, then its code and result were read by the root; explicit finite examples were also independently derived from edge variables.",
+    "independent_reviews": [
+      "work/review-block-correlation.md",
+      "work/review-clustering.md",
+      "work/review-scale-orbit.md",
+      "work/review-two-point-kernel.md",
+      "work/review-even-response.md"
+    ],
+    "finite_check": {
+      "script": "check/even_response.py",
+      "result": "check/even_response_result.json",
+      "general_models": 144,
+      "reflection_models": 36,
+      "explicit_models": 6,
+      "total_models": 186,
+      "status": "all proved finite assertions passed exactly",
+      "unproved_candidate_observations": "recorded separately; no universal or scaling claim"
+    },
+    "old_checks_rerun": false,
+    "markdown_local_links": "all current unit Markdown links checked; no missing target",
+    "control_characters": "all current UTF-8 research files checked; no unexpected control character",
+    "remaining_unproved": [
+      "strict macroscopic normalized fourth deficit",
+      "uniqueness of the covariance or full field limit",
+      "strict exponent endpoints and fixed positive pure-power amplitude",
+      "unconditional exclusion of covariance contact for every tangent",
+      "continuous rotation invariance",
+      "smooth separated Schwinger functions at all orders",
+      "full Mobius covariance"
+    ]
+  },
+  "primary_source_audit": [
+    {
+      "url": "https://arxiv.org/html/1912.07973v4",
+      "used": "MMS Proposition 5.1, positive quadratic transfer Proposition 5.3, d>2 sliding-scale Theorem 5.6, transverse comparison (5.50), and regular scales Definition 5.11 / Theorem 5.12; no import of the four-dimensional Gaussianity main theorem"
+    },
+    {
+      "url": "https://arxiv.org/html/2107.09243v3",
+      "used": "DSS Theorem 1.1 (arbitrary mixed background with nonnegative perturbation) and Corollary 1.3 (arbitrary-field covariance bound)"
+    },
+    {
+      "url": "https://www.unige.ch/~duminil/publi/Ising3d.pdf",
+      "used": "ADS Corollaries 1.4-1.5 and nearest-neighbor example: critical plus magnetization vanishes in dimension three; no exponent is supplied"
+    },
+    {
+      "url": "https://doi.org/10.1007/BF01651330",
+      "used": "FKG for finite ferromagnetic Ising with arbitrary fields; extra coordinate-oscillation comparison is fully derived and separately acknowledged as overlapping prior unit work"
+    },
+    {
+      "url": "https://arxiv.org/html/2404.05700v2",
+      "used": "Scope audit: the bound on the anomalous exponent retains its existence assumption; no unconditional pointwise critical power is inferred"
+    }
+  ],
+  "read_only_peer_source": {
+    "commit": "9a6f54e80dde7256554c160575daefc5797b2065",
+    "unit": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/",
+    "records": [
+      {
+        "path": "work/fourth-moment-variance-reconstruction.md",
+        "git_blob": "f3d4960550d39e14c59c6864d57cd9a33fd62dad",
+        "audited_section": "2"
+      },
+      {
+        "path": "work/lipschitz-local-odd-moment-comparison.md",
+        "git_blob": "d999758305c991134e61de2d961b6fe6983e88da",
+        "audited_section": "3"
+      }
+    ],
+    "treatment": "equal and read-only; relevant proofs checked directly; no priority claimed for overlapping inequalities"
+  },
+  "files": [
+    {
+      "path": "README.md",
+      "sha256": "53458c229a46defacded3d48d1a167224bbe429ad80120ef7cda837bc4a6e7ed",
+      "git_blob": "6e73e176aa2871f62040fba61f1a126daf6526fe",
+      "bytes": 3727
+    },
+    {
+      "path": "check/README.md",
+      "sha256": "9edf0236a4e4d352ecb5ca17aa871a0bb8c2af8f6aa0ba6f8df57266cdd47be7",
+      "git_blob": "bd9bc529f83efa73e7f74a7090d80691254c5040",
+      "bytes": 3428
+    },
+    {
+      "path": "check/even_response.py",
+      "sha256": "5fdb66288a24fe5f61ccf0f202f3a09d2acc0f0f87518d17498c8e6653b59144",
+      "git_blob": "4a3d5081dacc9b65224067a320490d2f3920c418",
+      "bytes": 10108
+    },
+    {
+      "path": "check/even_response_result.json",
+      "sha256": "06922b7aa8554281eba0fbd868ecd7d8a2efbd6308f9ede42819f935e95c4c40",
+      "git_blob": "150499dcf9929229c9c7486ef89732bfe5e8d51c",
+      "bytes": 1851
+    },
+    {
+      "path": "output/status.md",
+      "sha256": "09de590fe28368af24597bc3ba9560c261f958124f02d41ae8aed37a2d8a1474",
+      "git_blob": "371007c025b073bbe9a0d33a94a41064720c4576",
+      "bytes": 22528
+    },
+    {
+      "path": "work/block-correlation.md",
+      "sha256": "ce22ed9b38550428fde1a6d6e4a6a490ca6a6e28cce7ab7810ea9b8233fd4db2",
+      "git_blob": "0aff8dd2a4216dc1fa680f06af0f90812c961860",
+      "bytes": 16691
+    },
+    {
+      "path": "work/clustering.md",
+      "sha256": "b2eb7c1468a7ea0b8c7a8e746f5f108d21264a5c0f3086dc77efa02f2024a91d",
+      "git_blob": "a2b5382a63e012f14af4f48374c78f40376f3377",
+      "bytes": 17162
+    },
+    {
+      "path": "work/even-response.md",
+      "sha256": "4ae2c59a5a9a0d8a0aa7f39cb8d80f036e615c805891140705681d6a74185294",
+      "git_blob": "0e0c5303950b847330c310bd8cc899750a50c54d",
+      "bytes": 20701
+    },
+    {
+      "path": "work/research-log.md",
+      "sha256": "d3b8436368c7441865d47372030b1905b6a2ed278072c6ff31b9d8b2c0db18f1",
+      "git_blob": "bf37e2df1c13a4f28fd56f72fc33de63ca9d0085",
+      "bytes": 11471
+    },
+    {
+      "path": "work/review-block-correlation.md",
+      "sha256": "f26689c8d2ac6ee0a3913ee246684754e46f1f505335e31faa3def0c2509e7bd",
+      "git_blob": "6b98ef9b814d48daea6ed2db74e1818defaa2321",
+      "bytes": 6554
+    },
+    {
+      "path": "work/review-clustering.md",
+      "sha256": "71d5ca27bb9936efd688d53bc9817d73d2c4d0da53ca43d5071b2ec82366dbc8",
+      "git_blob": "4b31e92fa7f36bfb02dfd131ef6367eed6743845",
+      "bytes": 14235
+    },
+    {
+      "path": "work/review-even-response.md",
+      "sha256": "0e36826966ade7d31086f4d20d9c9b16829d0f280ef08b690de779c409f239e8",
+      "git_blob": "883a856a25954896db14a5e6015f8f1c7d44a8e9",
+      "bytes": 15507
+    },
+    {
+      "path": "work/review-scale-orbit.md",
+      "sha256": "dbc06b4f7a8b26ea1da3b0c045b320ac134a0e357fe2c5385fc9fea98d100720",
+      "git_blob": "f4f18b6c8736248a743b5ff00a7e5c1296ad53f4",
+      "bytes": 8682
+    },
+    {
+      "path": "work/review-two-point-kernel.md",
+      "sha256": "363a216a8ca342a8bde095798eedd457fac247c0f9f36990f3cac6dd08ca8671",
+      "git_blob": "7feaea087b34f3f52153e4e33deea8ffb4e88954",
+      "bytes": 17497
+    },
+    {
+      "path": "work/scale-orbit.md",
+      "sha256": "d1c9c6fe804d856777b1f911f9dee6a9ff2fe7ec12643972c29c1c5dd5f1c50a",
+      "git_blob": "896e4b945195ece73cc64934b319101a26dce4ca",
+      "bytes": 20878
+    },
+    {
+      "path": "work/two-point-kernel.md",
+      "sha256": "b7e9081c21885ef67d161fe086090cfde44448c4677b6379218f5faf5eafcd0d",
+      "git_blob": "fe421d352b8dfbcaa818ee554bea811955c09d0f",
+      "bytes": 22700
+    },
+    {
+      "path": "work/variance-field.md",
+      "sha256": "21631678c1ea4b46503df3ca5a8f7db103daa69f255872b11f55d9d1e4d8695c",
+      "git_blob": "2390ce7c41b30611eae0bbe5835820b6316b07d2",
+      "bytes": 14967
+    }
+  ],
+  "manifest_note": "Snapshot hashes exclude this manifest itself. Later status edits may change those files. Git commit creation and branch lease verification occur after this snapshot."
+}

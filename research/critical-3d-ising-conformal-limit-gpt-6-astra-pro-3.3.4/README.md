@@ -21,5 +21,12 @@
 | 分布收敛自动传递全部 Schwartz 混合矩 | [moment-transfer.md](work/moment-transfer.md) | [review-block-moment.md](work/review-block-moment.md) |
 | 块方差归一化的非零子序列场 | [variance-field.md](work/variance-field.md) | [review-variance-field.md](work/review-variance-field.md) |
 | 极限的共同矩增长界与温和 Schwinger 分布 | [regularity-transfer.md](work/regularity-transfer.md) | [review-regularity-transfer.md](work/review-regularity-transfer.md) |
+| 同一临界尺度子序列上的宏观跨块相关下界 | [block-correlation.md](work/block-correlation.md) | [review-block-correlation.md](work/review-block-correlation.md) |
+| 全 Schwartz 聚类与每个极限律的混合性 | [clustering.md](work/clustering.md) | [review-clustering.md](work/review-clustering.md) |
+| 已选场子序列决定的精确尺度轨道 | [scale-orbit.md](work/scale-orbit.md) | [review-scale-orbit.md](work/review-scale-orbit.md) |
+| 分离二点核、接触预算与白噪声尺度端点 | [two-point-kernel.md](work/two-point-kernel.md) | [review-two-point-kernel.md](work/review-two-point-kernel.md) |
+| 真实边界的奇到偶响应与反射半空间 | [even-response.md](work/even-response.md) | [review-even-response.md](work/review-even-response.md) |
 
-精确检查位于 [check/](check/)。现已用实际块方差得到非零子序列随机分布；该归一化尚未识别为题面的固定纯幂，子序列唯一性也未证明。宏观非高斯性仍需要固定几何上的四点亏损。其他 unit 只读，所有进展与原题各项量词的关系逐项保存在状态文档。
+精确检查位于 [check/](check/)。实际块方差归一化已得到非零子序列随机分布；每个极限均混合，Schwinger 分布满足聚类，其两点函数离对角局部 Lipschitz，并有精确的固定比例尺度轨道。固定有限组正测试函数的跨块 Wick 分母在同一组实际临界尺度上有正下界；真实反射半空间的偶投影已有二次上界。
+
+仍缺的是在同一组实际尺度和固定几何中取得 Wick 阈值以下的严格偶响应收益，或其他宏观四点下界机制，以及全场唯一性、固定纯幂幅度、完整旋转与共形性。反射 Gram 比较的方向、可能接触项和慢变化幅度分别保存在证明与失败记录中，未被省略。其他 unit 只读，所有进展与原题各项量词的关系逐项保存在状态文档。

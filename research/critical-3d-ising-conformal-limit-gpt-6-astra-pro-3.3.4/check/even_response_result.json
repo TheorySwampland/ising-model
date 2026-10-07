@@ -1,0 +1,79 @@
+{
+  "status": "all proved finite assertions passed exactly",
+  "method": "Fraction enumeration of original zero-field high-temperature spin law",
+  "seed": 2026100704,
+  "general_models": 144,
+  "reflected_models": 36,
+  "theorem_checks": [
+    "arbitrary-boundary DSS/FKG covariance interval",
+    "GKS increment, exact total-covariance and centered-response identities",
+    "variance loss budget and exact squared triangle bound",
+    "conditional Jensen plus weighted Lebowitz budget",
+    "reflection two-point and four-point projection identities and quadratic bound"
+  ],
+  "mixed_sign_counterexample": {
+    "c0": "1/2",
+    "probability": "15/64",
+    "m1": "2/5",
+    "m2": "0",
+    "covariance": "2/5",
+    "d": "1/10",
+    "u": "-1/10",
+    "y": "0"
+  },
+  "disjoint_edges_equality": {
+    "V1": "1",
+    "V2": "1",
+    "C": "0",
+    "c0": "0",
+    "r1": "1/4",
+    "r2": "1/9",
+    "R": "0",
+    "Q": "1/36",
+    "delta": "0",
+    "Delta": "0",
+    "var_y": "1/36",
+    "var_d": "0",
+    "covariance_y_d": "0"
+  },
+  "gaussian_threshold_examples": [
+    {
+      "N": 1,
+      "Q": "0",
+      "Q_over_2r_squared": "0"
+    },
+    {
+      "N": 2,
+      "Q": "1/4",
+      "Q_over_2r_squared": "1/2"
+    },
+    {
+      "N": 3,
+      "Q": "3/4",
+      "Q_over_2r_squared": "2/3"
+    },
+    {
+      "N": 4,
+      "Q": "3/2",
+      "Q_over_2r_squared": "3/4"
+    }
+  ],
+  "unproved_candidates": {
+    "scope": "finite observations only; these are not universal assertions or scaling evidence",
+    "results": {
+      "Q <= r1*r2+R^2": {
+        "tested": 186,
+        "violations": []
+      },
+      "Q <= Var(m1*m2)": {
+        "tested": 186,
+        "violations": []
+      }
+    }
+  },
+  "not_tested": [
+    "infinite-volume limits",
+    "critical uniform-in-scale estimates",
+    "the analytic exponential-tail integration in Theorem 2"
+  ]
+}
