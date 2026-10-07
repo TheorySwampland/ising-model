@@ -604,3 +604,200 @@ P^{xy,0}(M_{j+d}\ge n,\ M_j\le\alpha^d M_{j+d})
 The same statement holds in the reverse direction, and in a finite box when all intervening slices have the stated complete matchings. A noninteger threshold \(\alpha^k n\) is replaced by its ceiling in (41), which only strengthens the exponential bound.
 
 This is an actual microscopic contact comparison with exponential error, obtained while retaining all induced parity information. Its multiplicative factor deteriorates as \(\alpha^d\). At distances proportional to the source scale, (42) therefore supplies no useful lower bound at the normalization \(a_R\). In particular, it does not establish uniform integrability of reciprocal contacts, an unbiased source-current restart, or the small-positive whole-plane occupation lower tail. No power-law assumption, Gaussian-branch premise, numerical experiment, or simulation enters the comparison.
+
+## Two-hit identity and translated-plane contact modulus
+
+Date: 2026-10-08. This supplement preserves the preceding text through (42) at commit d0b5edf84505528d7f834175029911a9065673c9. An exact two-hit formula supplies the lower comparison missing from the earlier two-hit upper bound. After averaging the original source endpoints with fixed positive smooth weights, its quartic remainder is small on a vanishing-defect branch. This gives a mean-square modulus for translated finite plane patches and a probability modulus for whole-plane contacts.
+
+### Exact finite identity
+
+Work first in a finite free zero-field Ising graph \(H\). For an alive vertex \(z\), let \(P_{z,H}\) delete its complete component \(K_z\) in two independent sourceless full currents. Put \(G'=G_{H\setminus K_z}\), extended by zero at deleted vertices, and \(\Delta G_{ab}=G_H(a,b)-G'(a,b)\). For distinct \(x,y\) with \(G_H(x,y)>0\), the original sourced-plus-vacuum component obeys
+\[
+\boxed{
+G_H(x,y)P_H^{xy,0}(z,z'\in C_x)
+=G_H(z,z')\bigl[G_H(x,z)G_H(y,z')
+                 +G_H(x,z')G_H(y,z)\bigr]
+-E_{z,H}[\Delta G_{xz'}\Delta G_{yz'}].
+}
+\tag{43}
+\]
+The observation labels \(z,z'\) may coincide or equal source labels.
+
+To prove this, let \(T_z\) denote expectation after the rooted double-vacuum deletion, with an absent root skipped. The singleton identity, including repeated observing labels by the [rooted quadratic formula, flow (1)](plane-clearing-covariance-flow.md#finite-rooted-coefficient), gives \(T_zG_{ab}=G_{ab}-G_{az}G_{bz}\). Clearing the two deterministic marks \(z,z'\) from one original double-vacuum record is equivalently performed by these two successive rooted deletions, by complete-component factorization. Inclusion--exclusion in (1) therefore gives
+\[
+G_{xy}P_H^{xy,0}(z,z'\in C_x)
+=G_{xy}-T_zG_{xy}-T_{z'}G_{xy}+T_zT_{z'}G_{xy}
+=G_{xz'}G_{yz'}-E_{z,H}[G'_{xz'}G'_{yz'}].
+\]
+Expand the final product and use \(E_{z,H}\Delta G_{ab}=G_{az}G_{bz}\). This proves (43), including repeated observation labels.
+
+For nonnegative observing sources \(u,v\), let \(C_H(u,v)=E_H[M_uM_v]\), \(F_u(z)=E_H[M_u\sigma_z]\), and
+\(\mathcal D_H(u,v,e_z,e_{z'})=-\kappa_{4,H}(M_u,M_v,\sigma_z,\sigma_{z'})\).
+The coefficients remain fixed and are zeroed on deleted vertices. Polarizing the [rooted profile identity, (3)](plane-clearing-covariance-flow.md#finite-rooted-coefficient), gives
+\[
+\boxed{
+\begin{aligned}
+E_{z,H}[\Delta F_u(z')\Delta F_v(z')]
+&+E_{z,H}\!\left[
+  \Delta C_H(u,v)\mathbf1_{\{z'\in K_z\}}\right]\\
+&=G_H(z,z')\mathcal D_H(u,v,e_{z'},e_z).
+\end{aligned}}
+\tag{44}
+\]
+Here \(\Delta C_H(u,v)=C_H(u,v)-C_{H\setminus K_z}(u,v)\). All decrements in (44) are nonnegative by GKS. Thus the first expectation is between zero and the right side.
+
+Suppose \(u,v\) have disjoint supports and \(C_H=C_H(u,v)>0\), and retain exactly the endpoint mixture \(Q_H\) in (4). Summing (43) with weights \(u_xv_y\) proves
+\[
+\boxed{
+\begin{aligned}
+C_H Q_H(z,z'\in C_x)
+&=G_H(z,z')\bigl[F_u(z)F_v(z')+F_u(z')F_v(z)\bigr]
+  -\mathcal R_H(z,z'),\\
+\mathcal R_H(z,z')
+&=E_{z,H}[\Delta F_u(z')\Delta F_v(z')],\\
+0\le\mathcal R_H(z,z')
+&\le G_H(z,z')\mathcal D_H(u,v,e_z,e_{z'}).
+\end{aligned}}
+\tag{45}
+\]
+This is an identity for the original fixed-weight source mixture. The auxiliary rooted deletion expresses its two-hit probability; it does not replace that mixture by a rooted or contact-size-biased law.
+
+### Uniform quartic remainder
+
+Choose fixed nonzero nonnegative \(u,v\in C_c^\infty(\mathbb R^3)\) supported respectively in \(3e_1+(-1,1)^3\) and \(-3e_1+(-1,1)^3\). On a selected radius \(R\), let \(u_R(x)=u(x/R)\), \(v_R(x)=v(x/R)\), and \(w_R=u_R+v_R\). All quantities in the rest of the supplement use the original critical state. Write
+\[
+C_R=E[M_{u_R}M_{v_R}],\quad
+V_R=E M_{w_R}^2,\quad
+D_R=-\kappa_4(M_{w_R}),\quad
+\delta_R=D_R/(2V_R^2),
+\]
+and let \(Q_R\) be (4) with these unchanged source coefficients. Put \(h=h_R\) from (6). The selected-scale and compact-source estimates give
+\[
+\boxed{
+C_R\asymp V_R\asymp R^6h,\qquad
+a_R\asymp(R^2h)^{-1},\qquad
+\sup F_{w_R}\le CR^3h,\qquad
+\sup_z\mathcal D(w_R,w_R,w_R,e_z)\le CD_R/R^3.
+}
+\tag{46}
+\]
+The suprema may range over any fixed \(O(R)\) observation box, with its own constant. These are the smooth-source comparison following (16) and the [profile bounds (8)](plane-clearing-covariance-flow.md#full-profile-on-the-selected-scale).
+
+Fix constants \(A,L\ge1\). For integer heights \(|s|,|t|\le AR\), use matched lateral coordinates
+\[
+B_{R,L}=[-\lfloor LR\rfloor,\lfloor LR\rfloor]^2\cap\mathbb Z^2,\qquad
+\Pi_s^L=\{s\}\times B_{R,L},\qquad
+M_s^L=|C_x\cap\Pi_s^L|.
+\]
+Set \(\mathcal P=\Pi_s^L\cup\Pi_t^L\). Constants below may depend on \(A,L,u,v\), but not on the heights or selected radius. The remainder in (45) satisfies
+\[
+\boxed{
+\frac{a_R^2}{C_R}\sum_{z,z'\in\mathcal P}\mathcal R(z,z')
+\le
+\frac{a_R^2}{C_R}\sum_{z,z'\in\mathcal P}
+G(z,z')\mathcal D(w_R,w_R,e_z,e_{z'})
+\le C_{A,L}\delta_R^{1/3}.
+}
+\tag{47}
+\]
+The first inequality uses fourth-tensor positivity and \(u_R,v_R\le w_R\). The limiting remainder \(\mathcal R\) and the ordered passage from (45) are justified below.
+
+Here are the uniform geometric details of (47). The positive-form estimates [flow (4)](plane-clearing-covariance-flow.md#positive-form-estimate) give, with \(F=F_{w_R}\) and \(U_3(z)=\mathcal D(w_R,w_R,w_R,e_z)\),
+\[
+\mathcal D(w_R,w_R,e_z,e_{z'})\le2F(z)F(z'),\qquad
+\mathcal D(w_R,w_R,e_z,e_{z'})^2
+\le2U_3(z)F(z')G(z,z').
+\]
+For \(R^{-1}\le\rho\le1\), the selected envelope and dyadic two-dimensional counting on either plane imply
+\[
+\sum_{\substack{z'\in\mathcal P\\|z-z'|_\infty\le\rho R}}
+G(z,z')\le C_{A,L}hR^2\rho^{1/2},\qquad
+\sum_{\substack{z'\in\mathcal P\\|z-z'|_\infty>\rho R}}
+G(z,z')^{3/2}\le C_{A,L}h^{3/2}R^2\rho^{-1/4}.
+\]
+An offset plane can first meet a max-norm shell in \(O(r^2)\) points; an \(O(r)\) shell count there would be incorrect. Dyadic annuli have \(O(r^2)\) points uniformly in the normal offset, which gives exactly the displayed far sum. The onsite term is included using \(hR^{3/2}\ge c\). These are the same near/far estimates as flow (9), now for a union of two translated planes.
+
+Using (46), the normalized near contribution is at most \(C_{A,L}\rho^{1/2}\), and the far contribution at most \(C_{A,L}\sqrt{\delta_R}\rho^{-1/4}\). Equation (20) implies \(\delta_R\ge ch\ge cR^{-3/2}\). Taking \(\rho=\max\{R^{-1},\delta_R^{2/3}\}\), with a constant adjustment at one, proves (47). No plane-source defect is substituted for the original bulk defect.
+
+### Translation of the leading kernel
+
+Let \(d=|s-t|\), with \(1\le d\le R\). The selected native additive-gradient bound used in [flow (13)](plane-clearing-covariance-flow.md#quantitative-plane-trace) is
+\[
+|\nabla G(x)|\le C hR^{3/2}(1+|x|_\infty)^{-5/2}
+\]
+on each needed fixed \(O(R)\) range, away from finitely many nearest sites. Its underlying input is [the native gradient estimate, (13)](../../critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/defect-norm-spatial-converse.md#3-a-native-spatial-condition-that-supplies-strong-hilbert--schmidt-compactness). The selected envelope handles the remaining sites. Splitting lateral separations at \(2d\) gives
+\[
+\boxed{
+\sum_{r,r'\in B_{R,L}}
+|G((0,r-r'))-G((d,r-r'))|
+\le C_L R^4h(d/R)^{1/2}.
+}
+\tag{48}
+\]
+For separations at most \(2d\), sum the two correlations using the selected envelope: each row contributes \(O(hR^{3/2}d^{1/2})\). Outside that range, telescope the normal gradient over \(d\) steps and sum \(d\,hR^{3/2}(1+|r-r'|)^{-5/2}\), obtaining the same bound. There are \(O_L(R^2)\) rows. This proves an absolute-difference bound, without requiring every summand to have the same sign.
+
+For \(\xi=u_R\) or \(v_R\), define the original spin variable
+\[
+A_\xi=\sum_{r\in B_{R,L}}F_\xi(s,r)\sigma_{(s,r)}
+       -\sum_{r\in B_{R,L}}F_\xi(t,r)\sigma_{(t,r)}.
+\]
+The unchanged smooth observing source gives
+\[
+|F_\xi(s,r)-F_\xi(t,r)|\le C_{A,L}(d/R)R^3h.
+\]
+Indeed, translation invariance moves the displacement onto its deterministic coefficients; their difference is \(O(d/R)\), supported in a fixed \(O(R)\) box, and the sum of correlations there is \(O(R^3h)\). This algebra does not translate the sampling weights in \(Q_R\).
+
+Decompose \(A_\xi\) into the fixed weights \(F_\xi(s,r)\) multiplying \(\sigma_{(s,r)}-\sigma_{(t,r)}\), plus the coefficient difference on plane \(t\). The first variance is bounded by (48) times \(C R^6h^2\). The second is at most \(C R^6h^2(d/R)^2\) times the plane covariance sum \(O_L(R^4h)\). Therefore
+\[
+\boxed{
+E A_\xi^2
+\le C_{A,L}R^{10}h^3\bigl[(d/R)^{1/2}+(d/R)^2\bigr]
+\le C_{A,L}R^{10}h^3(d/R)^{1/2}.
+}
+\tag{49}
+\]
+
+Multiply (45) by
+\((\mathbf1_{\Pi_s^L}-\mathbf1_{\Pi_t^L})(z)
+ (\mathbf1_{\Pi_s^L}-\mathbf1_{\Pi_t^L})(z')\)
+and sum. The leading kernel is exactly \(2E[A_{u_R}A_{v_R}]\). Its absolute value is bounded by (49) and Cauchy--Schwarz. The signed remainder is bounded in absolute value by the positive union sum in (47). Since \(a_R^2/C_R\asymp R^{-10}h^{-3}\), this proves
+\[
+\boxed{
+E_{Q_R}\!\left[(a_RM_s^L-a_RM_t^L)^2\right]
+\le C_{A,L}\left[(|s-t|/R)^{1/2}+\delta_R^{1/3}\right].
+}
+\tag{50}
+\]
+When \(s=t\), the difference is exactly zero. The estimate is for the fixed cross-source mixture \(Q_R\); it is not uniform over individual endpoint pairs.
+
+### Whole-plane probability modulus and passage
+
+Every finite identity above is proved in the original free box with its own \(G_H,C_H,F_H,\mathcal D_H\) and the same fixed source coefficients. At fixed \(R,A,L,s,t\), the source support and both patches are finite. Equations (32)--(35) pass the full source component by finite-count convergence and localization, so the bounded patch counts and their products converge under the finite endpoint mixture. The original spin moments and mixture normalizers also converge. Consequently the finite \(\mathcal R_H(z,z')\) converge by (45), defining \(\mathcal R(z,z')\), and their nonnegative quartic bounds pass to the original state. The spatial, translation, and gradient estimates (46)--(49) are applied only after this fixed-radius exhaustion. No translation invariance or native gradient bound is assigned to a finite or punctured graph.
+
+Now let \(M_s^\infty=|C_x\cap\Pi_s^\infty|\), and take \(L\ge\max\{8,A\}\), still with \(|s-t|\le R\). On the single event \(C_x\subset\Lambda_{LR}\), both whole-plane counts equal their respective finite-patch counts. The source-mixture version of (35), followed by (50) and Chebyshev, gives for every \(\varepsilon>0\)
+\[
+\boxed{
+Q_R\!\left(|a_RM_s^\infty-a_RM_t^\infty|>\varepsilon\right)
+\le \frac C L+
+\frac{C_{A,L}}{\varepsilon^2}
+\left[(|s-t|/R)^{1/2}+\delta_R^{1/3}\right].
+}
+\tag{51}
+\]
+The same right side with \(\varepsilon\) replaced by \(b-\varepsilon\) bounds the transport event
+\(\{a_RM_s^\infty\le\varepsilon,\ a_RM_t^\infty\ge b\}\)
+whenever \(0\le\varepsilon<b\). Thus shifts of \(o(R)\) transport susceptibility-scale contact values on a vanishing-defect branch without a factor \(\alpha\) for every lattice layer.
+
+More precisely, on any selected branch with \(\delta_R\to0\), for every fixed \(A\) and every \(\varepsilon>0\),
+\[
+\boxed{
+\lim_{\eta\downarrow0}\limsup_{R\to\infty}
+\ \sup_{\substack{s,t\in\mathbb Z,\ |s|,|t|\le AR\\
+                   |s-t|\le\eta R}}
+Q_R\!\left(|a_RM_s^\infty-a_RM_t^\infty|>\varepsilon\right)=0.
+}
+\tag{52}
+\]
+To see the order of limits, first fix \(L\), take the branch limit and then \(\eta\downarrow0\) in (51), and finally let \(L\to\infty\). This is a supremum of pairwise probabilities. It is not a probability estimate for a supremum over all heights, and localization alone supplies no whole-plane \(L^2\) bound.
+
+The exact two-hit remainder and (50) are the new inputs beyond the one-hit formula and two-hit upper bound. The conclusion is continuity in probability under the original source-averaged full-current law. Such a modulus is compatible with a zero atom of normalized contact occupation, including limits whose occupation is generated by paths with jumps. It does not exclude that atom, prove reciprocal-contact uniform integrability, or establish the small-positive whole-plane lower tail or non-Gaussianity.
