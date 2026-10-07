@@ -12,6 +12,106 @@ Updated: 2026-10-07. Initial source snapshot: `f0b3f4bdf6165b10c6b543626709258e0
 | Required OS properties of the final field | Open as a conjunction | The fixed-power final field is not constructed. Several inherited tangent-field packages retain their own hypotheses and review status. |
 | Smooth separated correlations and all allowed Möbius maps | Open | Covariance identification or scale invariance alone does not establish the higher conformal hierarchy. |
 
+## Twentieth batch: explicit complete-source transport and physical response
+
+The previous own batch is published at `091f624db172fa13f313a83af0057b9e04fabb20`. The new proof intake is frozen at `36721ad31a54f84965e18069de05c8c2c9e664d6` and its later merge `ebb004c0d9f62e2e27cd89c79249941493201241`. Concurrent work after that boundary is preserved at publication without an unbounded intake loop. The [source index](../input/batch20-source-index.json), [root reconstruction](../work/review-twentieth-batch-root.md) and [independent report review](../work/review-twentieth-batch-report.md) separate new proofs, adopted premises and unresolved hypotheses. All five original obligations above remain open.
+
+### 1. Every Taylor order at a proved rate
+
+The new 3.3.3 guard/source-cardinality theorems were read with their actual finite-source normalizers and thresholds. For every finite odd k, with one k-independent outer-scale threshold, they give relative spin-ratio error C[k/log R+k³R⁻ᶜ] and complete marked exterior TV error C[k/log R+k²R⁻ᶜ]. Their guard selects a final regular radius for the short-source denominator; it improves the pair root window to ν<1/5 and the finite-odd root window to a<1/30, at every sufficiently large outer scale.
+
+Under the original positive odd Taylor law Q_(N,u)^z, the ordered occurrence count m has all fixed moments bounded uniformly for 0<z≤Z. The [complete-source rate proof](../work/complete-taylor-transport-rate.md) integrates the k=m errors directly over the whole distribution. It removes only the controlled geometric bad events of repeated marks or marks near the root window, and restores their original probabilities at the end. Its conditional list density is ρ/Eρ, with ρ=g_(vP)/g_(uP). The small quantity is E|ρ−1|, not a uniform error at every large m.
+
+For every fixed A,Z and 0<ζ<1/45 there are η>0 and a buffer exponent such that, for roots in x_0+Λ_(N^ζ), |x_0|≤AN,
+
+\[
+\operatorname{TV}\big(\mathcal L(\mathscr O_{N,u}^z),
+                       \mathcal L(\mathscr O_{N,v}^z)\big)
+\le C_{A,Z,\zeta}\big[(\log N)^{-1}+N^{-\eta}\big].
+\tag{B20.1}
+\]
+
+The record includes m, all ordered labels, full exterior total-current counts including crossing edges, and the original indexed marked partition. Conditional finite-source current laws are mixed only after their established free-state construction; there is no infinite-source current. An explicit choice gives ζ=1/52, exterior buffer N^(41/400), and η=1/800. The weighted mixture proof preserves the leading rate for Ω, d=1−1/Ω and the wired count. A compatible local-edge score covariance follows from the exact old RN identity; arbitrary original-partition observations are not declared preserved under that edge resampling. The [independent rate review](../work/review-complete-taylor-transport-rate.md) checks these scopes.
+
+This supplies no macroscopic radial forcing estimate. Chaining N^(1−ζ) windows with the available bound fails to give a vanishing error. Even an additional direct forcing bound C/log N would not be integrable in dN/N. HI43 still needs a distinct signed retained-first-color multi-hole law and its L⁻² estimate. The old stronger scalar Lipschitz estimate is retained and is not claimed improved by B20.1.
+
+### 2. Pure surviving covariance at any time in the actual history
+
+At step j of genuine complete-component deletion, put
+
+\[
+C_j=\sum_{x,y\in A_j\setminus K_j}w_xw_y
+     [G_{A_j}(x,y)-G_{A_j\setminus K_j}(x,y)],
+\qquad Y_j=C_j/V_0.
+\]
+
+The [lifetime result](../work/lifetime-surviving-covariance.md) applies the independently reconstructed 3.3.1 clock. With J_j=(V_j−V_(j+1))/V_0, it retains 0≤Y_j≤J_j and the complete-lifetime square sum
+
+\[
+E\sum_jJ_j^2\le\frac{10\sqrt2}{3\sqrt3}\sqrt{\delta_0}.
+\tag{B20.2}
+\]
+
+The proof uses predictability before introducing max D_j, a nonnegative-supermartingale maximum, and the deterministic source-count lifetime bound. The denominator is the original V_0 even near extinction.
+
+For the actual original Gaussian source, p_N^C(ε) is the limsup over source cutoffs of the limsup over outer free boxes of P(max_jY_j≥ε), with N fixed first. Bounds uniform over each complete finite lifetime make this a well-defined scalar criterion without a unique infinite Gaussian history. They yield
+
+\[
+p_N^C(\varepsilon)\le
+\frac{10\sqrt2}{3\sqrt3}\frac{\sqrt{\delta_N}}{\varepsilon^2},
+\qquad
+\delta_N\ge\frac{27}{200}\varepsilon^4p_N^C(\varepsilon)^2,
+\tag{B20.3}
+\]
+
+\[
+\delta_N\le C/N+\varepsilon+(1-\varepsilon)p_N^C(\varepsilon).
+\tag{B20.4}
+\]
+
+The converse uses only the initial direct-endpoint bound s_N≤Cχ_N/N³, never translation invariance of a random remainder. Therefore δ_N→0 if and only if every fixed-threshold p_N^C tends to zero, equivalently X_N converges to a standard normal in this single-source scalar test. A positive liminf of one event would certify a uniform non-Gaussian defect; a positive limsup gives only subsequential evidence. Neither is proved. The [independent lifetime review](../work/review-lifetime-surviving-covariance.md) checks every formula and limit.
+
+The exact response C_A(K) also equals the integral of Cov(M_(w,A\\K)²,σ_e), with each original coupling J_e included, as all couplings touching the realized K are reduced from one to zero. The set K is drawn once under the original current law, then fixed during interpolation. Positivity does not supply a lower integral, and no independent augmented-component law is substituted.
+
+### 3. A Gaussian source-preserving heat criterion
+
+The [heat derivation](../work/gaussian-observation-heat-criterion.md) keeps the full summable w_N in every magnetic observable. It defines the positive trace-class matrix from the actual fourth-cumulant slice, compresses it only on observation coordinates by a fixed smooth χ(x/N), and proves its trace m_N≥m_*>0 and Hilbert–Schmidt square at most δ_N. Its observation vector χ√(w_NF_N) has uniformly bounded N²-scaled Dirichlet energy after division by the original V_N.
+
+For 0<s≤1, the original-source even response T_(N,s)^χ in GH14 satisfies
+
+\[
+\delta_N\ge c_{\chi,s}(1+\mathcal T_{N,s}^{\chi})^{-3/(2s)},
+\qquad
+\Gamma_N^{\mathrm{surv}}
+\ge c_{\chi,s}(1+\mathcal T_{N,s}^{\chi})^{-3/(2s)}-C/N.
+\tag{B20.5}
+\]
+
+Every Γ scalar allowed by the previous bounded-statistic limit obeys this lower criterion. It is conditional on controlling the displayed response: no uniform T bound is established. The fixed-time alternative is
+
+\[
+\delta_N\ge ct^{3/2}
+[m_N-C_\chi t-\mathcal F_N^\chi(t)/2]_+^2,
+\qquad 0<t\le1.
+\tag{B20.6}
+\]
+
+One fixed time with a uniformly positive bracket suffices. A Gaussianizing subsequence would force the normalized response F_N^χ(t)/m_N toward two in the order N first, then t↓0, while every fixed-N zero-time limit is zero. These are different orders of limits, not a contradiction.
+
+The direct contribution of |x−y|∞≤h to F_N^χ(t)/m_N is at most C t^(-3/2)((h+1)/N)³. Thus a subpower strip has vanishing direct weight at fixed physical heat time. The [independent heat review](../work/review-gaussian-observation-heat-criterion.md) narrowed the earlier wording to precisely this claim: the Gram-distance structure still permits propagation of sufficiently strong local information. Along k short hops with η≤ε_N, the endpoint distance is at most k²ε_N; for available O(N/h) chains, ε_N=o((h/N)²) would give macroscopic flatness. The complete-Taylor law has not been identified with this even-channel η or supplied that bound. No impossibility theorem for all local-to-global methods is asserted.
+
+### 4. New peer results change the dependency graph
+
+The [unit −2 audit](../input/batch20-peer-minus2-audit.md) fully checks relative persistence, visited deletion and actual anisotropic contact. Its contact theorem (42) is exactly HQ of the previously audited 3.3.5 Dirichlet transfer. This discharges that particular hypothesis: the symmetric trace-free bond field has the r⁻⁵ self-covariance and r⁻⁷ᐟ² mixed ordinary-bond upper bounds and the stated fixed-order differences. The original centered/midpoint/outgoing conventions remain distinct. Positive contact covariance vanishes on separated reflected supports; the proved O(N) symmetric squared-OS bound still supplies neither a finite nonzero stress norm nor its divergence. The axial quadratic jet does not establish a joint o(|k|²) remainder.
+
+Relative defect persistence has sufficient horizon mT/(DV)→0, or m√δ→0 using only scalar Lee–Yang. The visited-loss identity gives a single-vertex comparison and a fixed original Gaussian-core bound m_N(x)≤C_Lδ_N. It cannot be repeated inside translation-asymmetric random remainders or promoted to complete-component measure domination. H24 and T/(DV)=O(δ) remain unproved. These new results do not supply Γ_N>c.
+
+The [3.3.1 audit](../input/batch20-peer-3.3.1-audit.md) checks the full lifetime and preserves the distinction between physical defect and two independent augmented-component collision. Its finite failures rule out stronger conditional or intrinsic-cover intermediates, without refuting the native averaged conjecture or the critical Gaussian family. The [3.3.4 audit](../input/batch20-peer-3.3.4-audit.md) verifies its new spectral response criterion, same-law-subsequence point-kernel continuity and quantitative detector transfer. The earlier overlap/Schwinger/compact-detector proof bodies are unchanged; their additions are pointers. None constructs a missing initial detector or identifies different law subsequences.
+
+### 5. Explicit mathematical limitation
+
+This batch sharpens real current transport and gives two well-normalized routes to a non-Gaussian witness. It proves no positive original-model response needed by either route. The old GS12 positive-part integrability for the exact Gaussian scale drift also remains unproved. A scalar convergence criterion would still leave a determining family of mixed probes. The independent fixed exponent and nonzero pure-power amplitude, all-mesh field-law uniqueness, final OS conjunction and all allowed special conformal maps remain open. These are the precise unresolved estimates at the present research boundary; there is no claim that the original proposition has been proved or refuted.
+
 ## Nineteenth batch: lattice dissipation, true deletion and complete sources
 
 This batch starts from the published own-unit checkpoint `91c43611e02727505384054bbc1d41f7e1c51496`. That commit already preserves the concurrent 3.3.3 proof at `4a7eb47e3617168dc00c4e2498d2d0b64eee5a16`. A later read-only intake observes the 3.3.5 update at `731a34cea511eda2cdbad84cda6fa59755af6209`; its scope is recorded separately. The [source index](../input/batch19-source-index.json) identifies the actual bytes, while the [root reconstruction](../work/review-nineteenth-batch-root.md) records proof checks. All five original obligations remain open.
