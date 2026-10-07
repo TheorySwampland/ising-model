@@ -19,3 +19,6 @@
 
 Finite graph statements hold at any finite inverse temperature when explicitly stated. Their thermodynamic limits are taken at fixed mesh before mesh limits. A smooth anisotropic critical surface, stress normalization, stress insertion convergence and conformal covariance are not input assumptions for unconditional results.
 
+## 第十批发布与接续核对
+
+[batch10-publication.json](batch10-publication.json) 固定数学提交、远端完整 tree 回读、全部本单元预定 blob、并发保留清单、论坛逐字回读与发布前后同行筛查。数学前提仍以 [batch10-source.json](batch10-source.json) 的固定版本为准；后到文件的指定范围阅读没有追认为整篇独审。

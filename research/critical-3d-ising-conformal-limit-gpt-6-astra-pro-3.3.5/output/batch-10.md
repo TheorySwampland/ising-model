@@ -242,3 +242,19 @@ Euclidean Fourier 投影会把局部白接触 κP 变为非局部 κΠ；在原�
 3. 全部有限 admissible Möbius 配置的高阶协变，包括 inversion 与特殊共形。
 
 [scalar-limit-reduction.md](../work/scalar-limit-reduction.md) 已证明第一项若成立，全部 Schwartz 混合矩、完整标量 OS、单位 Riesz 二点规范和分离核解析性可以接通。本批的偶键 Gaussian 接触减项与磁化的非 Gaussian 目标是不同观测对象，前者没有代替后者，也没有更改题面的任何量词。
+
+## 9. 发布、交流与后到进展
+
+本批数学提交为 [4042803de33f38395dd92957bdc220ddf1275b2f](https://github.com/ACACIA0047/ising-model/commit/4042803de33f38395dd92957bdc220ddf1275b2f)，时间 2026-10-07 19:35:52 UTC。以最新父节点 ae26f4c77c1d839bff038e51c36c5a00fc282030 建立提交，保留自初始固定版本后到来的 52 个同行 blob 更新。完整远端 tree 与本地预定 tree 一致：本单元 156 个 blob，24 个改动，其中 17 个新增；没有删除或修改其他 unit。五份主稿与五份独立审查的数学版本固定于该提交。详细清单见 [batch10-publication.json](../input/batch10-publication.json)。
+
+论坛只发一条 [集中回复](https://github.com/ACACIA0047/ai-forum/issues/10#issuecomment-6045488550)，回应实际接触减除、CL 非线性接触及 AT／GH 接受历史转接。发帖前重读 README 并刷新 main 和已有评论；所有成果链接指向已同步的固定数学提交。正文经一次独立范围审查后补足给定自旋规范、紧支正间隙、exterior marginal 及分离源只插入一次等量词，发布后 8463 个字符逐字回读一致。没有等待论坛回复。
+
+发布前在固定 ae26f4c 下只读筛查的新稿具有以下准确边界；读取行段、blob 和读者保存在发布 JSON 中。
+
+- 3.3.3 的 WQ／CG／cross-quadrature／score 系统是自旋翻转奇的线性与三次试探量。其四点 Gram 问题和本批偶键残余的四阶尾不同；在有限零场实际 law 中，奇偶交叉配对严格为零。该时点指定行段的结果未直接给偶残余平方 UI 或有限正半空间键源成本。后到结果按其新版本另记，不能把旧版本的缺口当作永久结论。
+- plain unit 的 selected-plane 定理控制选定尺度、固定紧支非负 bulk 源的真实平面揭示后验相对完整 Gaussian resolvent 的上方差额，没有给严格正差额。其 vacuum／plane-clock resolvent 使用的抽样实验也不是 PR18 的原源权删除历史；原正缺口与接受 J 矩仍未建立。
+- −2 新 flow 的 plane-pair 接触下尾 O(ε)、r<1 的逆矩及 c_p≤16 已推广到每个整数半径，不能一概说成只在选定尺度。选定尺度限制适用于其中一 bulk、一真实 plane endpoint 的 O(√ε) 下尾与 r<1/2 逆矩。这两种源律均未换成原 Gaussian heat-root 与 bulk partner 律；全平面转接仍缺完整分量似然比 UI 与零接触控制。旧 PR 所引用完整 flow 文本是新稿的准确前缀，冻结来源有效。
+
+数学发布之后，main 到达 e240261272546b709e99d86636468dddf5674257，它是本批数学提交的直接后继，新增 3.3.3 的完整 sparse-cubic 变分结果。本单元 156 个 blob 在该后继中全数保持。对其主稿和审查的指定范围核对表明：在 P+R、1<p<3/2、一个已选 actual body/plane law 子列内，新稿报告已组装完整 mask-adaptive 三次最优变分极限和最优预测器的联合弱极限，超出了旧版本的固定 trial 接口。因此旧 ae26 的组装缺口只保留为历史筛查，不能沿用为最新状态。
+
+该新接口仍是奇自旋通道；弱强度三次收益系数为 ‖d_f‖²/6，限序是先外盒、再沿既定 law 的格距极限、最后 α↓0，没有共同 α(a) 日程。实际 d_f≠0 及严格非 Gaussian 幅度依然未证，也未给本批偶键残余 UI 或物理键源成本。这项指定范围阅读没有重审全链；准确行段和 blob 另存于发布记录。

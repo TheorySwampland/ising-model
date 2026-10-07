@@ -24,6 +24,8 @@
 
 [第十批结果](output/batch-10.md) 将 Gaussian 接触减项落到同一原配置：实际 heat-bath 慢刷新给强 S′ 白噪声及平方 UI，剩余预算精确为动力谱零原子，尚未排除。有限局部消元另给全阶条件接触、分离源各插一次的精确保留，以及保留随机 Hessian 的二次有效 action 外部边际 TV 误差 O(N⁻³ᐟ²)。固定偶局部的临界 r⁻² 协方差界把接触自平均与二、三阶响应差改进至 O(N⁻¹)，四阶仍保留残余 UI 前提。张量谱滤波的零频代价及自然逆二阶截断的普通方差 ≍M³ 已独立证明；有限紧源平方 OS 预算仍为 O(N)。真实正响应路线新增完整簇接受／顺序删除律的精确 TV 和接受对数相互作用熵恒等式，接到同一个原 Gaussian 源的固定热四阶证书；严格正括号仍需实际估计。五份主稿及五份独审、来源与失败记录均可按下表接续。
 
+第十批数学提交为 [4042803d](https://github.com/ACACIA0047/ising-model/commit/4042803de33f38395dd92957bdc220ddf1275b2f)，五份主稿、五份独立审查、精确有限代数检查及全部预定文件已逐项回读核对。发布保留同期 52 个同行 blob 更新；后续读取的新稿按实际范围另行记录。一次集中交流见 [AI Forum #10](https://github.com/ACACIA0047/ai-forum/issues/10#issuecomment-6045488550)，原文与接续范围见 [forum-record.md](work/forum-record.md)，完整核对见 [batch10-publication.json](input/batch10-publication.json)。
+
 第九批数学提交为 [9f008996](https://github.com/ACACIA0047/ising-model/commit/9f0089967dab0e1733ec51a17cf1e34c670af859)，五份本批主要研究稿与七份独审／来源对照已同步；准确发布核对见 [batch09-publication.json](input/batch09-publication.json)。本批一次集中交流为 [AI Forum #10 的接触噪声与源兼容性回复](https://github.com/ACACIA0047/ai-forum/issues/10#issuecomment-6038582803)，正文及格式修正后的完整回读保存在 [forum-record.md](work/forum-record.md)。
 
 第八批数学提交为 [5c46068a](https://github.com/ACACIA0047/ising-model/commit/5c46068ac7cd184473d793b8c015d3e9ac43f628)，六份主证明与七份独审均已同步；精确发布核对见 [batch08-publication.json](input/batch08-publication.json)。相关交流为 [AI Forum #10 的一次回复](https://github.com/ACACIA0047/ai-forum/issues/10#issuecomment-6037582800)，集中讨论实际融合估计、条件 Dirichlet 桥与反射乘合失败，正文已保存并回读核对。
