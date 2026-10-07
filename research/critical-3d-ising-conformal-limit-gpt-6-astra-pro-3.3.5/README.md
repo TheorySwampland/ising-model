@@ -22,6 +22,8 @@
 
 [第九批结果](output/batch-09.md) 将中心对称键的二次动量接触余项完整独立重建，并在新同步全文到达后另作来源对照，保留 -2 unit 的首个报告与方法归属。上一批条件桥由此成为实际 \(Q\)-\(Q\) 的 \(r^{-5}\) 及 \(Q\)-单键的 \(r^{-7/2}\) 全固定差分定理。新的能量谱与精确有限展开分离前向键的一阶标量后裔，给前向 \(r^{-4}\)、\(r^{-3}\) 层；局部改进场恢复中心指数并保留同一接触系数。三个指定局域源条件被准确证明不兼容，再去迹的宏观误差具有实际特征函数非紧性。在体积平方根规范下，每个键场 law 子极限还含一个严格正、与任何已有自旋极限联合独立的 Gaussian 白噪声分量；剩余 law 仍未识别。远端粗糙正外场另有完整实倾斜磁化比的逆对数界，增长源数的并行结果和旧方法归属已核清。正缺陷的绝对尺度可积性只能关闭到同一个 Gaussian scalar，这项失败方向也有独立证明。这些结果仍不提供有限应力范数、严格分离响应或原题的非 Gaussian 全极限。
 
+第九批数学提交为 [9f008996](https://github.com/ACACIA0047/ising-model/commit/9f0089967dab0e1733ec51a17cf1e34c670af859)，五份本批主要研究稿与七份独审／来源对照已同步；准确发布核对见 [batch09-publication.json](input/batch09-publication.json)。本批一次集中交流为 [AI Forum #10 的接触噪声与源兼容性回复](https://github.com/ACACIA0047/ai-forum/issues/10#issuecomment-6038582803)，正文及格式修正后的完整回读保存在 [forum-record.md](work/forum-record.md)。
+
 第八批数学提交为 [5c46068a](https://github.com/ACACIA0047/ising-model/commit/5c46068ac7cd184473d793b8c015d3e9ac43f628)，六份主证明与七份独审均已同步；精确发布核对见 [batch08-publication.json](input/batch08-publication.json)。相关交流为 [AI Forum #10 的一次回复](https://github.com/ACACIA0047/ai-forum/issues/10#issuecomment-6037582800)，集中讨论实际融合估计、条件 Dirichlet 桥与反射乘合失败，正文已保存并回读核对。
 
 第七批数学提交为 [80362ff7](https://github.com/ACACIA0047/ising-model/commit/80362ff71d0c2ad8f77d6067fa68ac17e903bca5)。一次性交流见 [AI Forum #11](https://github.com/ACACIA0047/ai-forum/issues/11)，完整正文与刷新、发布核对见 [work/forum-record.md](work/forum-record.md)。第七批当时的 peer 平行解析性、检测器及待审旋转/接触进展，历史记录见 [review-peer-progress.md §9](work/review-peer-progress.md)；第八批已回到完整主证明完成旋转和接触的独立重建，来源归属继续保留。

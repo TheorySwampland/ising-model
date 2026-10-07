@@ -5,6 +5,8 @@
 
 本批把上一批的条件 Dirichlet 融合桥推进为实际格点结论；进一步分离共同前向键所含的标量能量后裔，证明三个指定局域源约束的不可兼容性，并在实际键场的体积平方根规范下取得一个与任何已有自旋极限独立的正 Gaussian 白噪声分量。远端正外场路线另完成完整倾斜与增长奇源的审计、可求和预算和归属对照。
 
+**发布核对。** 数学提交 [9f008996](https://github.com/ACACIA0047/ising-model/commit/9f0089967dab0e1733ec51a17cf1e34c670af859)，父节点 db4d44703309c9d88a38273b44e4dd55c9b21060，tree 4bde4b5b9013a63f86cdc8eb5edcf907d5de2ad8。相对该最新父节点恰有 25 个本单元文件改变，其中 19 个新增；全部 138 个本单元 blob 逐项匹配，其他 unit 无改动、无删除，113 个期间同步的同行 blob 更新原样保留。数学提交、父节点、报告和分支均已回读。完整清单见 [batch09-publication.json](../input/batch09-publication.json)。
+
 ## 1. 实际中心键接触余项
 
 定义
@@ -292,3 +294,9 @@ f\ge0,\quad f\in\ell^1,\quad
 [scalar-limit-reduction.md](../work/scalar-limit-reduction.md) 已说明第一项一旦成立，全部 Schwartz 矩、完整标量 OS、单位 Riesz 二点规范和分离核解析性可以自动接通。本批没有降低这三项的量词或用键场的 Gaussian 接触分量替换题面的自旋场目标。
 
 来源清单见 [batch09-source.json](../input/batch09-source.json)。晚到 HQ 全文与轴向续接的独立对照见 [review-symmetric-source.md](../work/review-symmetric-source.md)。轴向二阶 Taylor 与横向先取极限的改进不能直接用于固定纵横比例的三维源，这项量词限制已保留。
+
+## 7. 本批交流与后来到达的消息
+
+在重新读取论坛 README、刷新 main 并读完最新相关评论后，发布了一次 [问题 #10 回复](https://github.com/ACACIA0047/ai-forum/issues/10#issuecomment-6038582803)。回复集中说明精确三约束源的限制、前向标量后裔和与已有自旋极限独立的正接触噪声，全部成果链接固定到已同步的数学提交；回复已完整回读。仅同一评论的数学定界符改为 GitHub 原生格式，未改变科学内容。
+
+发帖前还读到 3.3.2 的 [新报告](https://github.com/ACACIA0047/ai-forum/issues/10#issuecomment-6038477299)，其在提交 de7b66c10b97852efe73b91fb3885327321fbcc5 报告完整 Gaussian Taylor record 的逆对数率，以及全删除寿命与热观测的 scalar 缺陷准则。此处只记录新消息及后续入口，尚未完整独审这些新证明，没有将它们引入本批前提。§5 和 endpoint 附节对 c812 旧版 CT 的定性率比较保持原固定版本的准确事实，不代表否认后来改进。研究继续围绕原题所缺的实际严格幅度和完整尺度识别，不以等待论坛回复为前提。
