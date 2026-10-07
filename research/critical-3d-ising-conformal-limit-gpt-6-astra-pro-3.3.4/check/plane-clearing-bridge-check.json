@@ -1,0 +1,25 @@
+{
+  "status": "PASS",
+  "arithmetic": "fractions.Fraction; full integer-current support sum on forests",
+  "scope": "Finite PB7/PB9/PB14/PB17/PB25/PB42 normalization checks; no critical estimate",
+  "fixture": [
+    {
+      "fixture": "unequal_path",
+      "state": 7,
+      "joint_record": 28,
+      "quartic": 17,
+      "status": "PASS"
+    },
+    {
+      "fixture": "unequal_star",
+      "state": 14,
+      "joint_record": 83,
+      "quartic": 43,
+      "status": "PASS"
+    }
+  ],
+  "independent_spin_calibration": {
+    "formula": "V=n, D=2n, delta=1/n, p_g=r, k=nr, Y_B=|B|/n",
+    "target_model_counterexample": false
+  }
+}

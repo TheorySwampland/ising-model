@@ -1,0 +1,122 @@
+{
+  "status": "PASS",
+  "method": "Fraction spin enumeration and exact Gaussian polynomial integration",
+  "scope": "WT finite identities and bounds only; no critical scaling estimate or posterior convergence test",
+  "graphs": 3,
+  "strength_records": 9,
+  "checks": 96,
+  "script_sha256": "7e24fc3f25b6f9969c1a61f24af485edea8bc990137b3f8f33bfe9bcae9107db",
+  "results": [
+    {
+      "graph": "path4",
+      "spin_states": 16,
+      "observed_sites": 2,
+      "checks": 32,
+      "mixed_defect": "69/4900",
+      "pure_defect": "1237/1600",
+      "strengths": [
+        {
+          "alpha": "1",
+          "alpha_float": 1.0,
+          "complete_linear_score": 0.015151492842559174,
+          "cubic_score_gain": 2.2650724008077576e-05,
+          "gain_over_alpha_cubed": 2.2650724008077576e-05,
+          "certificate_condition": false,
+          "exact_residuals": "0"
+        },
+        {
+          "alpha": "1/10",
+          "alpha_float": 0.1,
+          "complete_linear_score": 0.0016522842632803356,
+          "cubic_score_gain": 4.0363881493049185e-08,
+          "gain_over_alpha_cubed": 4.036388149304919e-05,
+          "certificate_condition": false,
+          "exact_residuals": "0"
+        },
+        {
+          "alpha": "1863/20706323",
+          "alpha_float": 8.997251709055249e-05,
+          "complete_linear_score": 1.5017596163271455e-06,
+          "cubic_score_gain": 3.124828288511641e-17,
+          "gain_over_alpha_cubed": 4.2903877688235105e-05,
+          "certificate_condition": true,
+          "exact_residuals": "0"
+        }
+      ]
+    },
+    {
+      "graph": "cycle4",
+      "spin_states": 16,
+      "observed_sites": 2,
+      "checks": 32,
+      "mixed_defect": "244863/15641486",
+      "pure_defect": "679611/2918528",
+      "strengths": [
+        {
+          "alpha": "1",
+          "alpha_float": 1.0,
+          "complete_linear_score": 0.005733957123115016,
+          "cubic_score_gain": 2.4921157045296222e-05,
+          "gain_over_alpha_cubed": 2.4921157045296222e-05,
+          "certificate_condition": false,
+          "exact_residuals": "0"
+        },
+        {
+          "alpha": "1/10",
+          "alpha_float": 0.1,
+          "complete_linear_score": 0.0006439746110452412,
+          "cubic_score_gain": 4.9189363863479314e-08,
+          "gain_over_alpha_cubed": 4.918936386347931e-05,
+          "certificate_condition": false,
+          "exact_residuals": "0"
+        },
+        {
+          "alpha": "6611301/58157409223",
+          "alpha_float": 0.00011367942775183618,
+          "complete_linear_score": 7.422565482467122e-07,
+          "cubic_score_gain": 7.789561738222839e-17,
+          "gain_over_alpha_cubed": 5.3023377433136676e-05,
+          "certificate_condition": true,
+          "exact_residuals": "0"
+        }
+      ]
+    },
+    {
+      "graph": "diamond5",
+      "spin_states": 32,
+      "observed_sites": 3,
+      "checks": 32,
+      "mixed_defect": "10579666/245689185",
+      "pure_defect": "35289234/507375625",
+      "strengths": [
+        {
+          "alpha": "1",
+          "alpha_float": 1.0,
+          "complete_linear_score": 0.006483643499290303,
+          "cubic_score_gain": 8.602182834946407e-06,
+          "gain_over_alpha_cubed": 8.602182834946407e-06,
+          "certificate_condition": false,
+          "exact_residuals": "0"
+        },
+        {
+          "alpha": "1/10",
+          "alpha_float": 0.1,
+          "complete_linear_score": 0.0007310161314018797,
+          "cubic_score_gain": 2.3140102777031077e-08,
+          "gain_over_alpha_cubed": 2.314010277703108e-05,
+          "certificate_condition": false,
+          "exact_residuals": "0"
+        },
+        {
+          "alpha": "2570858838/51482867466767",
+          "alpha_float": 4.9936201390871045e-05,
+          "complete_linear_score": 3.70307961448407e-07,
+          "cubic_score_gain": 3.1399430655616424e-18,
+          "gain_over_alpha_cubed": 2.5215945951026086e-05,
+          "certificate_condition": true,
+          "exact_residuals": "0"
+        }
+      ]
+    }
+  ]
+}

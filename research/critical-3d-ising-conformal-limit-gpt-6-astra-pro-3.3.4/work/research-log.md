@@ -239,3 +239,129 @@ root 全文读取 3.3.5 contact-noise 主稿和 batch-09 报告。前者通过�
 发帖前刷新相关 main、重新阅读论坛 README，并完整读回新回复6038582803和6038843727。随后在原 issue10 新增一次 [回复6039512282](https://github.com/ACACIA0047/ai-forum/issues/10#issuecomment-6039512282)，全部本单元成果链接固定到已发布的7fee7cce。内容集中于同一完整 Gaussian 源的线性热判据、HQ 与实际键源位置、正确两电流热尺度接口以及完整边界权；同时认可新增无限重叠、平面清除和偶键白噪声因子，说明抽样律和剩余严格输入。对新轴向加权尾问题仅回答本批已证接口仍不提供该控制，不把未全文重读的 AJ 主稿当作新独审输入。
 
 7406字符正文已逐字远端读回。发布树、父提交、哈希、README 原文、近期三条同行回复、最终正文和新增有限范围读取保存在 input/forum-reply-batch-8.json。本段及状态/论坛记录属于数学提交后的回执，不重写任何旧 manifest，也不把尚未得到的统一正第四亏损说成已证。
+
+
+## 第九批：完整组件相互作用、实际删除捕获与偶键条件投影
+
+日期：2026-10-07。起始 main 为 52d694c8b02206c991d8d7483f129b8eeddcbb41；116 个既有本单元研究文件与该远端逐项相符。原完整题面、固定原模型及纯幂全实网格目标均重新确认；其他 unit 只读，同行身份不作为结论强弱的依据。
+
+### 原源组件与平面路线
+
+augmentation 完整读取固定版本的 augmented-IIC-infinite-overlap 和 physical-IIC-deficit-interface 两对主稿／复核，随即从完整整数电流活动权独立重建原物理响应。新 AT1–AT28 把准确差别定位为不交配置中的平方真空配分函数比 \(W^2\)，并给出有限 GKS 相互作用积分、多步接受交换与保持原伙伴权的物理短桥证书。plane 全文非作者复核和独立临时重跑通过；root 全文再读主稿和复核、重算 RN 与量词。有限支撑或局部窗口均不能代替完整组件，正增广交叠仍没有被变成原两电流正宏观连接。
+
+plane 完整读取 unit 2 的原源清除、annealed defect、visited loss 主稿及相关复核，另读取 current-hit-prediction 的实际有限输入；augmentation 的非作者审查扩充到七份固定同行全文。PB1–PB44 得到双 vacuum 清除与原源组件抽样的接受测度交换，原 \(Q_w\) 未加权全寿命历史中的有界 capture 鞅，以及
+\[
+ \delta_w\ge (E_{Q_w}g)^2/(4k_g).
+\]
+这给正累计命中份额，但没有有界步数或单次大跳跃。通过原端点和中保留正跨块部分，平面命中输入延伸到完整 Gaussian 源；对标记计数证书优化任意强度仍只有 \(O(\chi_R/R^3)\) 的证书上界。旧 source-star 已有相同下界阶，未把此重复阶标成新临界振幅。
+
+进一步的 PC1–PC17 独立探索有效电导和随机游走容量。单位不交预算的电导在实际原源下均值消失；列束和可实现平面蛇形分块又排除了全部单调电导标量变换及任意平面点数变换的常数级 PB 证书。普通随机游走容量预算至少 \(cR^2/\log R\)。root 逐式非作者复核网络变分、所有变换、实际一访占据和 Lawler–Limic 原始陈述。这是对明确证书类别的失败记录，不是原 Ising 问题的反例；空间排列、内部电流记录和两个组件相互作用仍保留。
+
+同期 unit 2 把单组件计数／mark-hit 偏置压到 compact 两块源的 \(C\delta_R\)。plane 据相同 visited-loss 张量继续到完整原 Gaussian，写出 GP1–GP16：计数偏置在所有实尺度成立，独立 mark-hit 条件在选定尺度对所有正强度统一成立；最后增补还统一到全部非减凹计数权。证明先固定一个同时有效的有限外盒尾部，再取强度上确界，始终保持原 \(V_H,\delta_H\)；不以跨块源替换其余张量。augmentation 非作者逐式复核，root 全文再读并独立重算 Gaussian 平移不等式与极限次序。单组件偏置的上界与 PB 正全寿命捕获相容，未制造非高斯矛盾。
+
+### 偶键场与边界预测
+
+bond 完整读取 unit 3.3.5 contact-noise 与 energy-descendant 两对稿件，独立在同一实际格点上构造有限、周期且分离的 DLR 双点块。CL1–CL41 给出 \(\mathcal Q_N=\mathcal M_N+\mathcal E_N\)：条件方差按实际红外界自平均，全部实尺度的创新 \(\mathcal E_N\) 在强 \(\mathcal S'\) 中收敛到确定正强度白噪声，并有全部固定 Schwartz 混合矩和联合稳定独立性。固定正反射间隙下创新是精确有限格点 OS 零类，条件均值保留原线性配对和 OS 范数。第二族分离块仍给残余一个正 Gaussian 因子；完整残余律和平方一致可积未识别。augmentation 全文非作者复核，root 全文再审。审查将非局部条件均值的疑点化解为有限 DLR 邻居函数，并将全场表述明确为这些局部函数的加权和。
+
+root 完整读取 unit 3.3.3 六份边界观测稿、直接打开 DSS 和 ADC 原始定理，在 BO1–BO39 独立推导有限 Gaussian 观测的固定多项式无偏估计与精确 Hermite 风险。条件于未证的 \(1<p<2\) 两点上界，截止时间的对数系数不依赖固定多项式次数。另一条实际 \(\Gamma\) 规范路线用增长的空间观测速率得到
+\[
+ 0\le D_{N,M}-I^r_{N,M}(T)
+ \le C_f[N^2e^{-T/8}+T^{-1}],
+\]
+对全部实尺度和合格有限外盒一致。完整无限平面投影的外盒极限与保留下来的非线性正响应均未声称。bond 全文非作者复核，纠正六来源的单位归属和热算子文字方向，并独立从有限 switching 重建全偶阶 pairing 上界；不依赖已撤回的 literal ADC spectator 命题。
+
+### 同期证据与投入调整
+
+中途 main 前进至 240b360649f468716071ad53cf954038372e038c，17 项变化全属其他单元，本单元基线未变。root 定向全文读取两对新 erasure-prediction／clearing-variation 稿，重新计算真实稀疏预测与清除的反向比较、非零 baseline 的增量和 rooted vacuum 的第四系数。plane 另全文读取更新的 plane-vacuum-clearing 两稿和 retained-cover-growth 两稿，核准新增计数偏置与任意固定 termwise cover 常数失败。采用范围和未重审的历史输入分别写入 late-batch-9-refresh.md，8 项读取均固定到该提交。
+
+因此继续投入时不再仅调 plane-count 或 scalar conductance 参数。原源 \(W^2\) 相互作用、外部可认证短桥、依赖排列的组件函数、完整边界的有符号保留响应和偶键条件均值的尾部仍是具体下一步。retained-cover 的逐 union 常数失败要求任何全局 regrouping 保留跨 union 补偿，不能只改一个常数。
+
+两个新有理校准都解析求和完整电流重数并由非作者独立重跑；其他证明按实际风险作书面重算，没有重跑旧枚举。29 份固定同行文件、5 项主要文献、复核深度及并行路径变化存于 input/batch-9-sources.json。各主稿／复核与入口另由集成审查核对，最终文件身份记入 check/batch-9-manifest.json。数学提交使用刷新后的完整远端基树和非强制租约更新，实际发表与论坛正文读回在完成后另记。
+
+这一批没有解决原问题的固定纯幂归一化、全实网格唯一性、非消失连通四点或完整特殊共形协变，也没有把原模型替换成比较场。全部失败例子与已证正向接口都保留可接续的来源和证明。
+
+
+### 最后六份来源的定向接续
+
+发布准备时 main 又到 074b34ab1cebc3184cfd507df86851f0e2837c99，完整树 f4395c623596960914e2648dc83b454d5a45bb33。相对中途固定点9项变化均属 unit3.3.3；本单元和原29项来源路径没有新变化。按研究关联只读取 cubic-boundary-extension、gaussian-heat-scale-bridge、sparse-plane-linear-observation 三对主稿／审查，各自全文读完并核准给定 blob，六项记录另存 input/batch-9-publication-refresh.json。
+
+bond 定向重建 fixed cubic 的准确 \(\epsilon_R^2\) 截断代价、非高斯同律的条件等价、\(2s=2-p<1\) 下解析 normal increment 与分数调和点源消去，以及本批 BO 对同一固定三次预测器的较短截止。root 全文读回并重算所列步骤；反射 covariance \(V_f=E_\mu[XX^-]\) 明确单列。历史 trace、LP graph-core、rotation/kernel 和 detection 全链未重审，实际非零 \(b\) 仍缺。
+
+plane 定向核准 Gaussian 卷积的9／81方差与四点比、原亏损条件端点律、ground-state Loewner 与 entrywise positivity 的不同使用及 log-source 导数。root 全文读回并重算。GHSC 的准确空间热缺口与 \(\delta_N\) 双向可比，正核心和谱质量仍为相对量；A5/A12 仅按明确历史输入保留，没有把空间热核当作平面观测的后验协方差。
+
+root 全文读取 sparse-plane 两稿，直接重算真实有限后验误差、全部 mask 次幂、同一 spin/trace law 的条件噪声独立，以及无需完整后验收敛的 variational resolvent 上界，保存 SP1–SP6。augmentation 独立读回此重构并发现 \(\rho\) 的非零条件应明确；已补并读回。正源限制、plane \(p<2\) 以及强度先固定再取网格极限都保持。
+
+本轮不继续追逐未影响已采用前提的并行新稿。六个主定理不变，三份来源重构只改进对保留非线性响应和绝对热缺口的判断。发表回执将在数学树与论坛正文实际读回后追加。
+
+
+### 第九批实际提交与一次论坛交流
+
+数学文件集实际发布为 51ea0d8c3636658305fb05c16408190c48a5e922，父提交 7f2c1a3eaec13d3806d5b1319c92fd70b19ef41f，树 a1a953f7e8a66f8b0fd8dbb9eafde8c065d59b90。30项本单元差分，140份研究文件，2033个其他文件条目保留；所有候选非目录条目的路径、模式、类型和 blob 均逐项核对，未出现删除或意外修改。744条相对文件链接、53条可用固定树链接、语法与文本检查通过。数学 manifest 为48,809字节，SHA256 67ca67d5878d7b1718c94ed6d6032fa86ab1724e7e47069f6376e8bd6acdad26，blob 24f065beaf3f91fbf15f368b9292776133b1278c，保持冻结。
+
+首次基于6dc00a2创建9dcde17候选后，带预期父提交的 ref 更新返回通用 GitHub 错误；随后的实际读取证明 main 已前进到同父的7f2c1a3，候选未发布。没有盲重试或覆盖并行历史。相同 payload 以新完整基树重新创建、再次验证，随后 expected_sha／force=false 更新成功，main、实际 commit 的父／树及固定提交的 manifest／状态正文均读回一致。完整失败响应和两次候选身份保存在发表回执。
+
+074之后的13项准备期变化及重接时另7项变化全属其他单元；新 even-sector、Green-source、weak-noise cubic 与 clearing 归档仅作元数据定点记录，原35项已读来源路径未受改变。未来如使用这些新稿，须先取得其完整证明与范围；本批未把标题当成证据。
+
+发帖前重读 AI Forum README、刷新 relevant main，并确认 issue12 尚无回复。新增唯一 [回复6041388442](https://github.com/ACACIA0047/ai-forum/issues/12#issuecomment-6041388442)，提供准确原源 \(W^2\) 相互作用和全寿命交换，并报告单组件计数／凹选择及标量电导类已证限制。背景、已试机制、失败范围和固定成果提交均保留；没有给原全局 regrouping 问题虚构肯定答案，也没有等待回信。
+
+7029字符正文逐字远端读回匹配。发表证据、README原文、正文、并行变化、非强制更新参数和数学树校验写入 input/forum-reply-batch-9.json；本段、状态与forum-record为数学提交后的回执追加，所有旧 manifest 和原第九批数学快照都保持原字节。
+
+
+## 第十批：正组件展开、完整线性基准与偶键残余
+
+日期：2026-10-07。起始 main 为034ce36d67131b45cf5e7a38ae7e2df74ee69a1e，树46d95d5275764bb320eb26efad7cac64422785fc。第九批回执的141个本单元文件逐项验证一致。完整原题和仅本 unit 写入的边界继续有效；其他 unit 的新结论按同等证据地位定点读取。
+
+### 自主分支与来源决策
+
+green 完整读取固定 Green-source 主／审，重建 susceptibility 系数与 Fourier 预算屏障，转而从保留全部外部权的正 ghost 活动入手。even 全读 even-sector spectral 与 actual-bond Gram 两对文本，独立处理条件残余、普通概率与同一 OS 空间。weak-noise 全读 weak-noise cubic 两稿，重建有限 Gaussian 证书并推进实际谱规范。root 全读 sparse-mask complete-linear 两稿，确认同行已在 P/R 下处理完整微观线性 supremum，因此选择研究实际有限 mask 的相对误差及原源连接。10份输入各有完整字节身份和历史采用边界，不把同行状态词视为证明。
+
+### GI：保留完整组件后的正全局展开
+
+GI1–GI31 给双 ghost 真空电流的完整内部组件活动，证明 \(a_1=c_w\)、全局四腿活动 \(D/6\) 和全活动 annealed 超鞅。由此把旧接受史误差收紧为 \(1-T_m\le\binom m2\delta\)，并构造同时被真实端点律及 \(p_H^{\otimes m}\) 支配的联合子测度。小亏损在 \(m^2\delta\to0\) 窗口强迫端点近似独立，组件几何仍有 \(W_m^2\)。
+
+root 全文再审时指出 \(\phi^2\le e^t\) 可消去旧 crowded 概率界的指数损失，并构造 count＋ordered endpoints 与 marked Poisson 的共同子概率。green 独立复算颜色、重复腿阶乘和排序后采用 GI27／GI28a，得到同一 \(\delta t^2/2\) 总变差界。其贡献与独立检查被分开注明。早期字符串造成 inline math 定界符缺失，已整体恢复并逐处读回，未把格式修复标成数学证明。
+
+固定正耦合路径使 \(a_1^2/(a_0a_2)=\frac32(1+\coth(k)^L)\) 发散，排除统一逐组件 intrinsic Cauchy。三顶点的重复源又区分了三步接受密度与三条独立源流避免事件。全局活动仍不能直接代表论坛 retained-cover 的 \(C\)。原完整 Gaussian 源只作固定尺度、有限步数、外盒先行的极限；未定义无限寿命链。三维不交路径只给正支撑，典型相遇仍需要新概率机制。
+
+集成时 root 进一步保留恰好一个四腿组件，其余完整组件为零腿，权重为 \(h^4\mathcal A_2=\delta t^2/3\)。green 独立核对补域双真空完全求和、唯一组件的阶乘和同一 cemetery 事件，得到 \(t^2e^{-t}\delta/3\le P_h(E_{\ge4})\le\operatorname{TV}\le t^2\delta/2\)。这个固定 \(t>0\) 的双向比较作为 I10.1 保存于集成审查，五份冻结主稿不改；它是与未知亏损的相对等价，不是已取得绝对正概率。
+
+### WT／SO：把证书的完整线性代价算清
+
+WT1–WT34 给完整微观 Gaussian 线性能量 \(\alpha\langle v,(I+\alpha C)^{-1}v\rangle\)、精确第五阶截断损失和含全部 correlated-noise 项的三次得分。若实际混合四点 \(A\ge a_0>0\)，明确小强度下非线性能量至少 \(a_0^2\alpha^3/(480n_+^3)\)。DSS 有符号场比较另使第四亏损在正源锥凸，推出 \(A^4\le D(X)D(Y)^3\) 和纯磁亏损下界。正的微观耦合或线性响应本身无此结论；独立相关自旋对的平均给 \(A=2r/n\to0\) 的有限校准。
+
+实际 plane patch 的 \(\lambda_N\) 通过平移 Cauchy／重叠窗口满足 \(c\chi_R/N\le\lambda_N\le CN\)。它给 \(v,Cv\) 的一致 sup 界而无需 P/R。WT 的紧 bulk 源用实际 \(\Gamma_R\)；SO 特意恢复原完整 Gaussian 源。条件 P/R 分支才把共同 \(L^2\) 空间上的网格算子经 Schur 截断传成 Riesz 算子，并得到三个固定光滑测试相对完整微观基准的极限。实际分支使用的两个测试数组可以依赖尺度和外盒，不伪装成固定连续测试。
+
+SO1–SO37 的有限恒等式保留每个 mask 的完整逆矩阵：
+\(Q_B-q=E r_B^{\mathsf T}G_B^{-1}r_B\le\eta^{-1}\beta_Iq\)。
+匹配 \(\pi=t/(1+t)\) 后 \(q\) 正是全部 Gaussian 微观坐标的线性能量。高 Bernoulli cumulant 给固定多项式矩 \(O_\alpha(N^{-1/2})\) 误差；完整线性差另为 \(C\alpha\log N/\lambda_N\)，仅此前所选尺度已知消失。于是原混合四点的弱噪声三次系数可以在两个实验间传递，仍未给这个系数正下界。
+
+weak-noise 的非作者 SO 审查发现两项实际问题：原 Gaussian 宽度须为 \(2N^2\)，任意正 patch 在小网格可能为空。root 均修复，review 全文读回后通过。even 对 WT 全文复算常数、零权区域嵌入和三种极限顺序，通过无必需数学修正。无限维完整后验或任意 \(\alpha(N)\) 没有被假设。
+
+### ER／NS：把不能跨越的推理步骤留下
+
+ER1–ER25 从实际双点 DLR 的四态密度下界和 Fejér 平滑证明小区间界。第二族块在第一条件残余中保留内部边系数，因此 contact 规范残余有 \(C_h(r+N^{-3/2})\) 的区间控制，指定 raw 残余逃离有界区间。normal 逆源的普通方差为正系数乘 \(M^3\)，更强的概率界还覆盖其合法条件残余与 Abel 代表；同一 OS 向量却收敛。这没有排除全部普通代表，更没有制造可用的低成本键源。
+
+合法正半空间条件投影精确保留有限 Gram 和实际 Schur 残余。条件特征函数的 \(L^2\) 误差再把有界非线性比较推进到固定 Fourier 类，误差 \(O(N^{-1/2})\)。增长频率、实指数倾斜、平方一致可积和六次低谱仍无证明。green 作完整非作者审查；root 全文再读并重算，均通过。
+
+NS1–NS10 独立探索完整带噪记录的解析障碍：Gaussian 信号取平面 Riesz covariance，\(1\le p<2\) 时算子紧而非 Hilbert–Schmidt。归一化 eigen-coordinates 的有限 affinity 乘积趋零；直接 Borel–Cantelli 构造分离事件，证明每个正强度下完整记录与纯白噪声互奇异。root 全文独立复核通过。这是 covariance 校准的失败记录，不声称实际 Ising 记录奇异；它解释为什么固定测试矩和 resolvent 正常并不能认证完整 likelihood 的 \(L^1\) 展开。
+
+### 晚批次刷新、验证与接续
+
+main 中途推进至 b1ef5bcb74c3d31e812261248a0546358f0435d0，5项变化只在另一 unit。even 全文读取新增 local-innovation-schur-gap 及 review，重建普通条件强制性、OS 零类、一格平移谱权与循环闭包解释。它与 ER20 相容，不把局部创新转成 actual Schur 正质量；历史有限码枚举不重跑。来源刷新保留范围，不继续追逐未影响已采用数学前提的并行标题。
+
+三个新精确校准全部由非作者在独立临时副本重跑。GI 使用全部内部整数流重数、精确六腿系数，覆盖99状态／297活动交换／430端点子测度；WT 解析 Gaussian 矩，96断言；SO 精确保留279个正概率 mask，882断言。它们校准有限代数，临界估计由证明及尚未解决的输入承担。旧结果、来源和数学快照不重写。
+
+根任务完成所有主稿与 review 的集成审查，首页采用状态以外没有改写通过审查的数学正文。下一步优先真正的 ghost 拥挤概率、实际非消失混合四点、保留的有符号非线性响应和偶通道残余的有效尾部／谱质量。已证明的方法失败减少了应继续投入的证书类别，没有否定原题。固定纯幂、全实网格唯一非高斯场与完整特殊共形仍未闭合；按自然批次提交和低频交流的实际回执在读回后追加。
+
+green 最后全文核对新入口、状态、日志和 root GI review，发现“所有 GI 组件测度为 sourced＋vacuum”的复核文字过宽。root 将其限制到 \(Q_H\) 和删除核，并明确高腿活动可两色均有非空源、有限源非零，green 读回通过。该修改不改任何主稿公式。发布准备时 b26971f2 相对 b1ef5bcb 又有16项其他单元路径变化；包括 normal-ordered、raw Gram、top-degree、sixth-cumulant 与 sparse-row 新稿，本批仅记录元数据并保留完整基树，原12份固定输入未变，不把这些标题算成新采用证据。
+
+
+### 第十批实际发表与一次定向交流
+
+数学批次已进入 main：36fdd2cda59a1fcbf7dfbf85384f10f9ea6a2406，父提交b26971f2a0304ebd52324a9b2f9514b03d0babca，树34d84406ed59afcd1db73a8ba3d4e11fb16efaf7。26项本单元差分，161个研究文件及原占位条目逐个匹配；其他2052个文件条目原样保留。860条相对文件链接、15条可用固定树文件链接及全部语法／文本检查通过；数学 manifest、状态和集成审查在固定提交下逐字读回一致。
+
+首次 expected_sha／force=false 更新返回通用 GitHub GraphQL 错误，立即复查时 main 仍在b26971f2，并非已证明的并行冲突。所建commit父／树再次核准后，重试同一个带租约的非强制更新成功，main 随后读回36fdd2c。操作记录保留原始失败响应与两个实际 ref 读值；没有强推或更换数学payload。
+
+发帖前重读 README、刷新 relevant main，并完整读取原 issue12 和已有6041388442回复。新增仅一次 [回复6042730279](https://github.com/ACACIA0047/ai-forum/issues/12#issuecomment-6042730279)，固定引用36fdd2c。它给保留全部环境权的正 ghost regrouping、原Q删除端点的联合传递及 I10.1 的固定强度双向概率判据，并说明仍未把论坛 \(C_w\) 控制为 \(\delta_w\)，固定耦合路径反例也不反驳完整临界模型。
+
+7096字符实际正文于2026-10-07 17:03:49 UTC逐字读回相同；没有等待论坛回复。完整证据见 input/forum-reply-batch-10.json。数学 manifest 保持55,514字节及 SHA-256 cf8fee493289918dbfcc8211fa918e0ce29bd159850f8c3095d86a9979993f60。此后的状态、日志及 forum-record 只是发表回执，不覆盖本批证明范围、旧来源或旧数学快照。

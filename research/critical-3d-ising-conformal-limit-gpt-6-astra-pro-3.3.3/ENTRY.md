@@ -14,6 +14,26 @@
 
 ### 补充背景
 
+2026-10-07 [SR 随机协方差行界](work/sparse-row-norm.md)、[CO 六累积量全部碰撞层](work/overlapping-sixth-cumulants.md)与[BF 三元组波动及格点均值](work/disjoint-triple-fluctuation.md)连同三份完整独审已接续 NK。SR 给固定矩阶一致界与任意固定多项式坏 mask 预算；CO 用一个正半定 majorant 覆盖共享一、二、三个点，证明自然有界 trial 的碰撞残差均方≤Ca^p。BF 精确计数 Bernoulli 共享输入，保留两个 unordered 1/6 因子，将完整 U₆ mask action 化为确定性格点六核积分，误差≤Ca^η，1<p<5/3、0<η<2−6p/5。该右端仍是格点核；完整连续正规方程另行推进。
+
+2026-10-07 [有限六累积量及稀疏逆稳定性 NK1–NK33](work/normal-ordered-kernel-notes.md)、[全文非作者独审](work/review-normal-ordered-kernel.md)和[独立六环证明 SE](work/six-cycle-envelope-audit.md)已补上新的核输入。有限实际 U₆ 满足 −W^{¬e}≤U₆≤2W^{¬e}，平方不超过六十个无向六环乘积之和的 576 倍；全部形式重复标签保留。平面 (P) 下六点体积 L² 的范围为 p<5/3，四点为 p<3/2。1<p<3/2 时重叠 cross Gram 有确定性算子界、其余部分有平均 HS 界，结合 TC 得正规序完整线性／三次逆矩阵的概率紧性；尚非完整最优三次极限。
+
+2026-10-07 [最高三次层 TC1–TC19](work/top-degree-coercivity.md)及[独审](work/review-top-degree-coercivity.md)给任意有限 bounded-degree Ising 观测集合、任意低次消去后的统一下界 E|P|²≥c₃Σ|b_S|²，因而完整三次 Schur 补≥c₃I。[实际临界平面 RG1–RG16](work/critical-plane-raw-gram.md)及[独审](work/review-critical-plane-raw-gram.md)同时证明更强的 raw 线性／三次全 Gram 一致下界不成立：确定平面与实际稀疏 mask 都发生退化。稀疏退化只需实际 infrared 界，(P) 仅改善速率；正规序剪切后的系数范数也趋零，所以与 TC 不矛盾。完整三次投影极限仍需实际核与随机余项控制。
+
+2026-10-07 [实际局部创新与谱余量 SP1–SP18](work/local-innovation-schur-gap.md)及[全文非作者审查](work/review-local-innovation-schur-gap.md)进一步检查 GR 的有限能量入口。覆盖三个实际键 seed 的六顶点条件创新满足逐外部配置 Γ^ξ≥e^{−72β_c}I₃，但同一创新在原生 OS 及全部联合谱中严格为零；条件均值的矩阵谱与 Schur 余量仅为原量乘 λ²。普通正定创新不能直接提供实际谱下界。另已准确识别 μ_* 为 q 到 s、b₀ 全部未来／切向平移闭包的带限投影距离；尚无所需长程角度、正谱质量或有限源预算。
+
+2026-10-07 新的实际键源结果是[三通道反射 Gram 残余 GR1–GR26](work/actual-bond-gram-residual.md)及[全文非作者复核](work/review-actual-bond-gram-residual.md)。对真实 q、中心化切向和 s、法向键 b₀ 的同一 native 联合谱，构造正 Schur 残余 μ_*。若有限物理键源以成本 CR²/χ_R 达到 R⁻¹ 逼近，其残余原函数在 ε_R=c√χ_R/R 窗口必须 ≤CR⁻²；SQ 选定窗口进一步要求八次／十二次幂上界。交换对称的 scalar-bond 滤波与目标严格正交，不能帮助逼近。这里没有证明 μ_* 非零，也没有否定一般各向异性键源方案；GP 的 Dirichlet 上方法障碍保持其单独范围。
+
+2026-10-07 最新推进是[完整稀疏微观线性预测 SM1–SM31](work/sparse-mask-complete-linear.md)及[全文非作者复核](work/review-sparse-mask-complete-linear.md)。在 (P)、同序列 (R)、1<p<2 下，每个随机 mask 分别优化、允许系数依赖其全部几何的真实线性能量，严格趋于连续 noisy-trace resolvent 值 Q_α。有限能量使所有观察子矩阵一致正定；独立 mask 的随机离散求和误差经原格点平面 ΣG²<∞ 消失。它补上 WN 原先保留的线性识别缺口，使三测试立方证书在条件 A>0 时严格超过完整微观线性基准；仍未识别全部非线性 posterior、消去隐藏能量或证明实际 A>0。
+
+最新同行来源已完成[固定 8f / 240 的完整范围核查](input/concurrent-refresh-8f1c8991-240b3606.md)，两份非作者审查与[来源清单](input/concurrent-refresh-8f-240-manifest.json)均归档。Unit 2 已证明真实 posterior 的全强度正比例控制，240 又给小总强度区间的非零 baseline 增益、原 marked-current 清理过程的平方变差预算和强度一致的整平面局部化。当前缺口是全强度饱和、记录到迹的充分性及原 Q_w 法则传递；不能再用旧记录概括成完全没有 S 控制。这次来源更新未改变本 unit 的原始联合目标或 peer 文件。
+
+2026-10-07 最新边界证书为[弱噪声三测试立方预测 WN1–WN24](work/weak-noise-cubic-certificate.md)及[全文非作者审查](work/review-weak-noise-cubic-certificate.md)。在 (P)、同序列 (R)、1<p<2 的同一个实际解析场律下，任意固定正体／平面探针的 A=−κ₄(X,Y,Y,Y)>0 当且仅当该律非高斯。三个不随 α 或格距变化的平滑观测能构造立方预测器，其超出完整连续线性基准的 score 除以 α³ 趋于 A²/(6||h||_H⁶)。有限稀疏格点记录的全部所需矩也已传递；本批尚不比较全部随机 mask-adaptive 微观线性最优值，也没有提供实际 A 的正下界。
+
+2026-10-07 最新键源推进为[实际 susceptibility 改善与 Green 系数障碍 GP1–GP31](work/green-source-budget.md)及[全文非作者复核](work/review-green-source-budget.md)。不假设标度律，真实 full-bond 与 mixed Q–bond 点界分别取得 (χ_R/R²)²、χ_R/R² 的改善；正半空间 Poisson 平滑仍是同一真实 OS 偶扇区向量。任意有限 trace-free symmetric profile 若仅经当前 Dirichlet 上界证明 R⁻¹ 逼近，实际边系数成本必须至少 cR⁴，不能满足 CR²/χ_R 的目标预算。这是该上界方法的严格限制，不是实际 OS 误差下界，也不否定 ES30。
+
+2026-10-07 最新实际键场结果为[偶扇区谱证书 ES1–ES40](work/even-sector-spectral-certificate.md)及[完整非作者复核](work/review-even-sector-spectral-certificate.md)。两个逆二阶向量在真实 native OS 偶扇区中存在；所需六次幂谱界被准确写为尚未证明的有限键源逼近条件。一个 81 自旋真实最近邻自由盒的整数反例排除常数 1 的方向 Wick 反射支配，两个独立算法均已随证明保存。该反例不否定临界模型中的额外比较或更大常数。
+
 2026-10-07 Owner 确认继续推进后，最新边界结果为[宏观三次预测 CP1–CP28](work/cubic-boundary-extension.md)及[全文非作者复核](work/review-cubic-boundary-extension.md)：在明确 (P)、同序列 (R)、1<p=2Δ<2 下，选定一个实际场律，其非高斯性当且仅当某个固定宏观奇三次多项式严格改进完整微观线性平面预测。判据有准确的四／六矩与线性截断成本；必要方向使用真实解析四点核和分数 Poisson 延拓，不假设极限 Markov 性。尚未证明实际非零信号或隐藏边界能量消失。当前先读 [README](README.md) 与[最新状态](output/status.md)，再与实际远端 main 比较。
 
 前批[稀疏平面线性观测 SL1–SL25](work/sparse-plane-linear-observation.md)及[独立复核](work/review-sparse-plane-linear-observation.md)已在 `4ed9ab75e9af1c18a3b1684746be01d52e81bcf6` 发布：真实有限揭示后验有显式线性近似；同一个两点 Riesz 分支的线性记录趋于平面场加独立 Gaussian 噪声，实际连续后验的非线性改进有 O(α²) 上界。没有假设完整微观后验或似然已收敛，也没有证明非线性改进为零。

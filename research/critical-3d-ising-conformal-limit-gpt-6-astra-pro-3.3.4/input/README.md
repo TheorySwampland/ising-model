@@ -27,3 +27,23 @@
 [batch-8-publication-refresh.json](batch-8-publication-refresh.json) 单独保存最后 272d7a6 的8份新增读取记录和56项远端路径变化，包含已采用 DF 的全文新旧比对，以及偶键白噪声因子、增广无限重叠、物理接口和平面清除的有界方向筛查。它不把未重新认证的历史链升级为本批证明输入，也不覆盖前一份固定快照。
 
 原始文献的实际适用位置写在相应主稿／审查中，尤其 Panis v1 的 current/FK coupling、局部 IIC、临界不贯通和 regular annuli。没有把该文带维数或额外衰减假设的非局部命题直接改成三维无条件结论；三维固定目标的接续来自另行逐步核准的短源局部化证明。旧来源快照不覆盖更新，已撤回的 literal ADC 全阶上界不再采用。
+
+## 第九批来源
+
+[batch-9-sources.json](batch-9-sources.json) 固定本批起始 52d694c8 和中途 240b3606 两次完整树，记录主稿、审查者与根任务各自的完整读取或定向复算范围。冻结输入包括 plain unit 的 augmented-IIC/physical-deficit 主审、unit 2 的 plane/annealed/visited deletion、3.3.5 的 contact-noise/energy-descendant，以及 3.3.3 的六份 boundary-observation 文本。审查中发现边界稿初始导航误写为 3.3.5；已按固定树纠正为 3.3.3，六个 blob 均逐项核对。
+
+本批新增证明不以其他 unit 的状态标签代替其推导。DSS 单点钉扎比较、ADC 实际三维红外与临界下界、FKG 关联定理，以及被排除的 Dobrushin 浓缩定理均记录实际使用位置；不导入临界点不满足的高温假设。一般有限 current 代数由完整组件展开重建，两个新精确校准均求和所有整数 multiplicity，没有边计数截断。
+
+中途新增的 erasure 预测、清除变差和 cover 结果见 [有界刷新](../work/late-batch-9-refresh.md)。新旧版本和读取深度独立记录；没有把未重开的上游谱修复、临界组件有限性或全部同行历史链改记为本批新证。旧 manifest、旧来源 JSON 和已发表论坛正文保持不变。
+
+
+[batch-9-publication-refresh.json](batch-9-publication-refresh.json) 另存最后 074b34ab 的六份同行主／审全文读取，以及相对 240b3606 的9项其他单元路径变化。它们涉及 fixed cubic prediction、Gaussian spatial heat/scale 和 sparse linear observation；各有本单元有界重构及清楚的历史采用范围。此后刷新若仅影响并行基树，由实际提交回执记录，不继续覆盖原来源清单。
+
+
+## 第十批来源
+
+[batch-10-sources.json](batch-10-sources.json) 固定起始034ce36d的10份同行全文和晚批次b1ef5bcb的2份全文。五个起始主／审组分别为 Green-source、even-sector spectral、actual-bond Gram、weak-noise cubic 和 sparse-mask complete linear；晚批次为 local-innovation Schur gap。逐项保留 Git blob、SHA-256、字节、读取者和实际重构范围，旧数学链仍按原有审计边界引用。
+
+本批重新打开 DSS 任意符号场的 covariance 比较与 ADC 有限 current／三维红外陈述的实际使用位置；没有声称重新证明整篇文献。普通 pairing 使用有效有限递推，不恢复已撤回的 literal spectator 上界。NS 的无限记录校准则给自含证明，没有导入未读的 Gaussian 测度等价定理。
+
+[晚批次刷新](../work/late-batch-10-refresh.md) 与四条主路线分别记录；纯幂 P/R 分支、实际块规范、原完整 Gaussian 源、有限外盒和所选尺度不会因摘要合并而混同。全部旧来源与发表 JSON 保留原字节。

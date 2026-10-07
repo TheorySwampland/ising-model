@@ -2,7 +2,302 @@
 
 第一阶段固定接续记录：[九个已发布批次与原始开放前沿](continuation-2026-10-07.md)；[逐批实际父提交、完整树核验和文件哈希](continuation-publication-2026-10-07.json)。[272d7a69 来源核查](../input/concurrent-refresh-272d7a69.md)和 [52d694c8 新批次核查](../input/concurrent-refresh-52d694c8.md)保留各自固定时间的来源及缺口。后续最新结果置于本页前端；以下历史状态与较旧待办以明确的后继证明为准。
 
-更新：2026-10-07，宏观三次预测与同 law 四点延拓批次。**原始联合问题尚未解决。** 完整题面见 [input/problem.md](../input/problem.md)。本次从实际远端 main 接续，完成[七个 unit 的只读核查](../input/resume-2026-10-07.md)，并按 Owner 的继续指示推进。既有完整线性平面投影、非线性余项和观测尾界保持原来的两点条件；接触概率因子保持实际 Γ 规范的范围。其他 unit 保持只读，结论依假设、证明和固定来源判断。
+更新：2026-10-07，SR 行尾、CO 全部共享标签与 BF 格点六核均值归约已完成；完整稀疏三次正规方程仍在推进。**原始联合问题尚未解决。** 完整题面见 [input/problem.md](../input/problem.md)。本次从实际远端 main 接续，完成[七个 unit 的只读核查](../input/resume-2026-10-07.md)，并按 Owner 的继续指示推进。既有完整线性平面投影、非线性余项和观测尾界保持原来的两点条件；接触概率因子保持实际 Γ 规范的范围。其他 unit 保持只读，结论依假设、证明和固定来源判断。
+
+## 当前闭合的随机六核接口：SR、CO、BF
+
+三份正文 [SR](../work/sparse-row-norm.md)、[CO](../work/overlapping-sixth-cumulants.md)、[BF](../work/disjoint-triple-fluctuation.md)均经过全文非作者审查：[SR review](../work/review-sparse-row-norm.md)、[CO review](../work/review-overlapping-sixth-cumulants.md)、[BF review](../work/review-disjoint-triple-fluctuation.md)。Root 已完整读核所有正文与审查。
+
+SR 的 log(1/a) Bernoulli tilt 使用平面 ΣG²<∞，对整个 potential-row maximum 给 P(Y>M₀+R)≤Ca^{θR−2}，0<θ<2−p；θ、R 与强度固定。其独审明确推导所有固定正矩一致界及 E[Y^q1_{Y>M₀+R}]≤C_{q,R}a^{θR−2}。它不让参数或矩阶随 mesh 增长。
+
+CO 从 σ_x²=1 的 log-mgf 递推得到
+
+\[
+U_6(x,x,a_1,a_2,a_3,a_4)
+=-2\sum_{j=1}^4G_{xa_j}U_4(x,a_1,\ldots,\widehat a_j,\ldots,a_4).
+\]
+
+每个形式位置保留其 multiplicity。同一个 M_B=4Σ_xR_x^*L_x^*G_{B\setminus x}L_xR_x 为正半定且逐项非负，覆盖 U₆ 的全部 overlap，并满足 ||M_B||≤24s₂||G_B||。完整五／四／三点 mask 计数给 E[|t|ᵀM_B|t|]≤Ca^p，SR 固定高矩和坏事件给 E||U₆^ovt||²≤Ca^p。前提仅为 (P)、1<p<2 和 |t_{B,S}|≤Ca^{3p/2}；后者没有外推至最优系数。
+
+BF 对 arbitrary finite Bernoulli array 证明确定性三元组 trial 的精确 variance bound L²(1+3λ+3λ²/2)Q，其中 Q 按 disjoint S,T 的 π_Sπ_T|K_ST|² 加权。交集 r=1,2,3 分别贡献 3λ²/2、3λ、1。对 K=U₆，NK 给 Q≤C，故 off-overlap 波动≤Ca^p；再与 CO 相加，整个实际 U₆_B action 已接到 deterministic disjoint mean。
+
+π_Sb_a⁶=α³a⁶ρ_a^{⊗3}，π_TU₆=α³a⁶ρ_a^{⊗3}u₆,a，分别确定输出与输入的 unordered 因子 1/6。去掉积分中的重复 cell 并以固定 smooth ρ,h 替代其离散采样后，BF24 给全 action 对同一格点核积分的 squared residual≤Ca^η，1<p<5/3、0<η<2−6p/5。它没有先假定连续六核、Gaussian 性或另选场律。
+
+三项均先固定 a 做自由外盒极限，随后处理所有实 mesh。后续完整三次正规方程还需其他 Gram 块的 action、同一实际 law 的强核识别及对 dense trials 统一处理坏 mask。原始 F、实际 A>0、SG4b 与 SCT 没有因此闭合。
+
+## 当前已证核预算与尚需处理的随机标签
+
+[NK](../work/normal-ordered-kernel-notes.md)、[独审](../work/review-normal-ordered-kernel.md)及[SE 六环证明](../work/six-cycle-envelope-audit.md)均已完整读核。有限实际六累积量有 −W^{¬e}≤U₆≤2W^{¬e}；不假设 U₆ 符号。平方后的六环常数为 576，六十个无向环各出现一次。该有限不等式涵盖重复形式标签、零耦合和自由外盒。
+
+额外平面 (P) 与 p<5/3 给六变量体积 L² 上界及 C(ε+a)^η₆ 小对角预算，0<η₆<2−6p/5；四变量相应要求 p<3/2，0<η₄<2−4p/3。独立 SE 另证明正 majorant 的 p=5/3 阈值确为临界：endpoint 出现 logarithm。这是该 envelope 的限制，不是实际 U₆ 发散的定理。若另有同一律的原分离点核收敛，可用共同平方 majorant 得强 L²；裸弱矩收敛不提供该推论。
+
+真实 π≤Ca^{2−p} mask 的 linear/cubic K_B(i,S)=U₄(i,S) 分两类。i∈S 时精确为 −2G_{ij}G_{ik}，row Cauchy 后每组三元组出现三次，得 ||K_B^ov||²_op≤6s₂²。四点全部不同时才有独立 π⁴ 权重和平均 HS 界。故 1<p<3/2 下 K_B 范数紧，连同 G_B≥ηI 与 TC 的 S_B≥c₃I，得 Γ_B^{−1} 在正规序坐标中的概率紧性。
+
+完整 K_B 的 HS 下界 ca^{4−3p} 只针对实际固定正强度、非零光滑 profile 的实验；任意仅有 π 上界的 mask 不能使用该下界。采用后的结果保持这一范围。
+
+最优三次投影在每个坏 mask 上的能量≤EX²，但试探分数的坏 mask 贡献需要另外的一致可积性。两组三元组共享标签时只有一个 π，不能用六个独立 volume weights 丢弃。完整 kernel action、dense trial 的正规方程残差以及其极限仍需接续证明；这些结果尚未关闭完整三次投影、完整后验、SG4b、F 或 SCT。
+
+## 当前三次空间的正确稳定性：TC 与 RG
+
+[TC 正文](../work/top-degree-coercivity.md)与[独审](../work/review-top-degree-coercivity.md)已证明任意低次消去后的最高三次层一致下界。对原始 block Gram [[G,K],[Kᵀ,H]]，有
+
+\[
+S=H-K^{\mathsf T}G^{-1}K\succeq c_3I,\qquad
+Q_{\le3}=F^{\mathsf T}G^{-1}F+
+(A-K^{\mathsf T}G^{-1}F)^{\mathsf T}
+S^{-1}(A-K^{\mathsf T}G^{-1}F).
+\]
+
+给定三次系数 t 并同时取其最优完整线性补偿，分数差准确等于 (d−St)ᵀS^{−1}(d−St)，不超过 c₃^{−1}||d−St||²。有限能量证明确实允许相邻三元组及任意低次 cancellation；固定 mesh 先取自由外盒极限。
+
+[RG 正文](../work/critical-plane-raw-gram.md)与[独审](../work/review-critical-plane-raw-gram.md)在同一个实际 β_c 最近邻三维模型中排除了控制所有 raw 系数的更强下界。实际 bond covariance 的平面 row sum≤C log(e+L)，每条边均值≥tanh β_c，故 σ_o(Y−EY) 的 raw coefficient 范数至少为固定正常数，而方差≤C log(e+L)/m。此等式完全不需 root 与边的自旋独立。
+
+确定 R×R 平面短边给 λ_min≤C log(e+R)/R²。对原独立稀疏 mask，选 1<s<2 为采样指数、固定 α,c>0 和非零光滑 ρ；从两个正小区域选择 root 与 disjoint-edge matching。完整观测边数的均值为 a^{2−2s}，Chernoff 与 root 空集概率控制给同一个高概率事件，在其上所有包含外盒的
+
+\[
+\lambda_{\min}(\mathsf G^{\rm raw}_{a,N,B})
+\le Ca^{2s-2}\log(e+a^{-1}).
+\]
+
+这项实际退化不假设 (P) 或 Riesz 场律。另有 p>1 的 (P) 时去掉 logarithm，在 SL/SM 的 s=p 实验中即 Ca^{2p−2}。正规序后的同一多项式恰为平均 ζ_{oxy} 加 root-to-endpoint 的小线性项，其系数平方和≤(1+Ca²)/m→0，故不与 TC 冲突。
+
+后续需要正规序四／六核、共享 mask 标签以及完整 linear Schur 校正的真实残差估计；TC 并未自动提供它们。两份正文、两份完整非作者审查均已读回。原始 F、严格四阶信号、完整后验和 SCT 仍开放。
+
+## 当前实际谱入口核查：局部有限能量与长程 Schur 距离
+
+[SP 正文](../work/local-innovation-schur-gap.md)与[完整非作者复核](../work/review-local-innovation-schur-gap.md)使用同一实际 free critical state、完整 cylinder native OS 空间及 GR 三通道。seed 移至时间二，六点 S 覆盖五条实际边，最近外部邻居时间仍≥1；因此 m_i=E[Tv_i|σ_{S^c}]、ξ_i=Tv_i−m_i 都是允许的有界、中心化、偶 cylinder。
+
+任意复线性组合 a q'+b s'+c b₀' 的物理边系数平方和准确等于 |a|²+|b|²+|c|²。六点 DLR 密度相对均匀律≥e^{−72β_c}，给整个条件 covariance 矩阵 Γ^ξ≥e^{−72β_c}I₃。与此同时，对每个正半空间 A，反射后的 θA 都在 S 外可测，故 E[(θA)ξ_i]=0。创新在普通 L² 中非零，在实际 OS null quotient 中严格为零。
+
+所有未来／切向平移与谱配对继承该恒等式，因而
+
+\[
+dM^m=\lambda^2dM,\qquad
+d\mu_*^m=\lambda^2d\mu_*.
+\]
+
+λ 接近一时原谱与条件均值谱可比，但均没有新正下界。所提取普通正定项全在 OS 核中，不得加入 GR 所需的谱矩阵。该精确不传递事实不等于 μ_* 为零，也不否定依靠额外长程估计使用 DLR。
+
+SP15–18 另明确 μ_* 的闭包含义。令 S_aux 为 s、b₀ 的所有 T^nU_z（n≥0）平移生成的闭子空间。它共同 reducing，且
+
+\[
+\mu_*(A)=\|\mathsf E(A)(I-\Pi_{\rm aux})q\|_\theta^2.
+\]
+
+允许奇异 D 的正则化回归与有限测度多项式逼近证明了等号；没有使用 T^{-1}，也没有控制逼近的物理系数质量。在 d>0 处设 a_spec=c^*D^\dagger c/d，则 dμ_*=(1−a_spec)dμ_q。实际正窗口需要回归比例严格小于一及 μ_q 窗口本身非零；原有上界与局部创新均未提供这些输入。
+
+条件均值／创新一般不是纯线性最近邻键源。本结果不改善 raw OS 范数，不识别有限 tilt 或高阶响应，不关闭 F、实际 A>0、隐藏边界充分性或 SCT。它将普通空间中有效的有限能量工具与需要新估计的反射谱问题严格分开。
+
+## 当前实际源约束：Schur 残余、物理成本与各向异性
+
+[GR 正文](../work/actual-bond-gram-residual.md)及[完整非作者复核](../work/review-actual-bond-gram-residual.md)使用实际临界 free state，不加入幂律场律、OPE、张量转动或辅助 Gaussian 模型。三个中心化偶向量 q、s、b₀ 在同一个完整 cylinder native OS 空间中，其正联合谱矩阵写成
+
+\[
+dM/d\tau=
+\begin{pmatrix}d&c^*\\c&D\end{pmatrix},\qquad
+d\mu_*=(d-c^*D^\dagger c)\,d\tau,\qquad
+0\le\mu_*\le\mu_q.
+\]
+
+D 可以奇异；正性给 c∈Ran D，完成平方提供真正的实际 Gram 下界。对任意有限正半空间物理键源，先合并相同边，B=Σ|c_e|。其 normal powers 全部非负；只在 |p_i|≤π/2 反解对称键平均因子，从而 |H_q|≤2B，没有在整环面除以有零点的因子。
+
+以 η=1−λα(p)、ρ²=(1−λ)²+w(p) 表示两个可比的 joint 频率，令 Φ_X(t)=∫_{0<h_X≤t}h_X⁻⁴dμ_*。GR17–18 证明实际误差至少是相应 Φ 在 t_B=min(t₀,[8(1+B)]^{−1/2}) 的四分之一。normal primitive 保留其 (1−λ)⁻⁴ integrand，结论更强，未被写成 joint 目标的等价命题。
+
+因此若误差≤C/R 且成本≤CR²/χ_R，必有
+
+\[
+\Phi_X(c\sqrt{\chi_R}/R)\le CR^{-2},\qquad
+\mu_*\{h_X\le c\sqrt{\chi_R}/R\}\le C\chi_R^2R^{-6}.
+\]
+
+在 SQ 选定尺度上，χ_R≥cR^{3/2}，故 r_j=dR_j^{−1/4} 处分别需要 r_j⁸、r_j¹² 上界。没有控制选定半径之间的比值，不能补成全频率上界。只用 q 的有限平移时，必要条件涉及整个 μ_q；一般键源的条件涉及允许任意谱回归后的 μ_*，后者可能为零，且抽象回归本身没有有限物理系数预算。
+
+切向交换使 q 和三个 primitive 为负扇区、s 与 b₀ 为正扇区。对称滤波不能改善误差；任何候选都可先取交换反对称部分而不增成本。真正有用的 companion 滤波必须各向异性。谱交叉项在 p₁=p₂ 上为零，但 μ_q 的切向边缘已有连续密度，该直线零质量；不能由此推出邻域质量幂次。GP 改善后的 mixed bound 仍等于两个 norm 上界的乘积，也没有相对 Schur 对齐信息。
+
+当前没有 μ_* 非零性、任何正质量下界或对一般 ES25/ES30 的否定。GR 给出了实际必要条件与一个确切无效源族；它不同于 GP 仅针对 Dirichlet 上界证书的障碍。原始 F、A>0、隐藏边界充分性及完整 SCT 均未关闭。
+
+## 当前完成的接口：全部 mask-adaptive 微观线性预测
+
+[SM1–SM31](../work/sparse-mask-complete-linear.md)和[完整非作者复核](../work/review-sparse-mask-complete-linear.md)在实际两点条件 (P)、同序列 (R)、1<p<2 下证明每个固定 α>0 的完整线性能量极限。主定理不需非高斯前提、四点信息或反射重建。每个 mask B 分别计算
+
+\[
+L_{a,N,B}=F_{a,N,B}^{\mathsf T}G_{N,B}^{-1}\sigma_B,
+\qquad \mathcal Q_{a,N}=E_B[F_{a,N,B}^{\mathsf T}G_{N,B}^{-1}F_{a,N,B}],
+\]
+
+全部系数可依赖完整 mask，但不能另外依赖其自旋值。mask-only affine 项因原零场 spin-flip 无益。checkerboard 条件独立和 |h_i|≤6β_c 给所有有限子矩阵 G_{N,B}≥ηI，η=sech²(6β_c)/2，与 B,N 及系数符号无关。
+
+对每个固定光滑 g，试探系数 u_z=a^Δg(az)/c、试探预测器 αZ_a(g)。逐 mask 完成平方有
+
+\[
+\mathcal Q_{a,N}-\mathcal J_{a,N}(u_B^T\sigma_B)
+=E|L_{a,N,B}-u_B^T\sigma_B|^2
+=E_B[r_B^TG_{N,B}^{-1}r_B]
+\le\eta^{-1}E_B\|r_B\|_2^2.
+\]
+
+固定 a 的源与可能观察支持有限，故外盒 N 先行时有限多 mask 的矩阵与逆可逐个通过。随后在无限 free state 中，给定 B_z=1 保留 diagonal G(0)=1，并对其他独立 mask 求均值／方差。原格点平面 ΣG²<∞ 及 π≤Ca^{2−p} 使随机方差贡献消失；连续 Riesz 核的平方不需局部可积。p<2 的小对角截断和同序列 R 给 uniform mean quadrature，最终
+
+\[
+E_B\|r_B\|_2^2\longrightarrow
+\alpha\|v-(I+\alpha C)g\|_H^2,
+\qquad H=L^2(\rho dz).
+\]
+
+C 是有界正 Riesz 算子。每个固定光滑 g 先取格距极限，再用 g_j→g_α=(I+αC)^{−1}v 在 H 中逼近，得
+
+\[
+\lim_a\lim_N\mathcal Q_{a,N}
+=Q_\alpha=\alpha\langle v,(I+\alpha C)^{-1}v\rangle_H.
+\]
+
+没有对随机矩阵作 operator-norm 收敛假设，没有交换微观最优化与格距极限。对固定 g 更有精确误差极限
+
+\[
+\lim_a\lim_N E|L_{a,N,B}-\alpha Z_{a,N}(g)|^2
+=\alpha\langle g-g_\alpha,(I+\alpha C)(g-g_\alpha)\rangle_H.
+\]
+
+所以最优 L 与 (Φ_a,τ_a,Z_a) 同时趋于同一个已选 law 的 ℓ_α=Z_α(αg_α)。这里是联合弱收敛与所列二阶矩；未声称自适应向量全部高阶矩或不同 Gibbs 空间间字面 L² 收敛。
+
+SM28–31 继续使用 WN 的同律解析／无 contact 条件与其三个固定测试。固定 α 的多项式 score 极限及上述完整线性极限相减，借有限真实 posterior 恒等式得到
+
+\[
+\lim_{\alpha\downarrow0}\alpha^{-3}\lim_a\lim_N
+[E|M_{a,N}-L_{a,N,B}|^2-E|M_{a,N}-P_{a,N,\alpha}|^2]
+=\frac{A^2}{6n^3},\qquad n=\|h\|_H^2.
+\]
+
+在 A>0 时，三测试立方在每个充分小的固定 α 下严格改进完整微观线性预测的退火误差。这是 WN 原先留空的线性识别缺口的正式后继，旧 WN 文本不回写。次序仍为 N、同律 a、最后 α；没有每个 mask 的统一结论或 α(a) 结论。正的任意微观非线性残差仍不能反推宏观非高斯性，因为隐藏信息可能保留；主定理也没有证明实际 A>0、SG4b、F 或 SCT。
+
+## 当前同行来源：后验修正已有控制，饱和仍未证明
+
+[固定 8f / 240 接续核查](../input/concurrent-refresh-8f1c8991-240b3606.md)归档了两份全文非作者源审和精确 blob/哈希清单。Unit 2 在 8f 已有真实 erasure 结论
+
+\[
+\frac{pA_U}{1+p\kappa_\Pi}\le\overline P_U\le\overline H_U\le pA_U,
+\qquad
+0\le\overline S_U\le\frac{p^2\kappa_\Pi A_U}{1+p\kappa_\Pi},
+\qquad
+\overline P_{+-}(\lambda)\ge\eta_f\overline H_{+-}(\lambda)
+\quad(\lambda\ge0).
+\]
+
+因此旧记录中“尚无 S 控制”只能按其固定历史和来源范围理解，不能覆盖现状。240 的新 baseline 定理保留旧 signed pinning 和真正 posterior 分母，给 EΣc_z²≥(1−pK)_+²ΣF_z²；双正源的精确 generator 为 a_REΣ_{v_z>0}c_z^+c_z^-/v_z，外面没有多余 survival factor。由此对 SQ 选定尺度上的两块指标源或固定正 smooth 源形状，在固定小总强度区间 0≤λ₁≤λ₂≤λ_f* 上，解释协方差增益≥c_f(λ₂−λ₁)V_R。它不能在任意大基线后重新套用原影响量。
+
+240 的另两项新结果为：同一个静态双 vacuum 样本的清理历史满足 E𝓜_λ²=EΣ(Δloss)²≤Cλδ_R，𝓜=loss−Λ 而 Λ 仍为随机 compensator；完整 sourced-plus-vacuum 组件的逃逸概率≤C/L，因而固定 a_R 归一化的有限 patch/整平面接触分布 TV 差≤C/L，对全部强度和阈值一致。前者没有把历史增量之和变成选中并集重新删除的损失；后者没有证明 a_RM_{R,∞} 在尺度极限中远离零。
+
+8f 另已排除 retained independent marks 下的 vanishing-loss Q_w 全覆盖方案，以及 contact-size/hit tilt 制造原源宏观 loss 的方案。retained-cover 任意逐项常数也被有限树族反驳；该族仍服从同源森林的全局补偿，不能当成原三维模型的反例。当前仍需原 Q_w 法则/损失的有效传递、全强度残余控制与 SG4b 的固定平滑迹充分性。此次来源更新没有关闭 F、原第四振幅或完整 SCT；ES/GP 的实际六次谱质量及正响应也没有增加新输入。
+
+## 当前有限矩证书：弱噪声三测试与 α³ 增益
+
+[WN1–WN24 正文](../work/weak-noise-cubic-certificate.md)及[完整独立审查](../work/review-weak-noise-cubic-certificate.md)在 (P)、同序列 (R)、1<p<2 下使用 CP 已选定的同一实际体场律 μ 和平面迹。对每个固定非零非负 f、ρ、h，体源离平面有正距离且 ρh≠0，令 X=Φ(f)、Y=τ(ρh)。正文证明 μ 非高斯当且仅当 A=−κ₄(X,Y,Y,Y)>0。证明依赖实际解析 U₄≤0 的非零集、非退化四面体的 Euclidean 移动、连通的三平面点配置域及 p<2 的无 contact 迹传递；没有从有限格点严格性推断宏观振幅。
+
+在 H=L²(ρdz) 上，T(g)=τ(ρg)、C 为有界正 Riesz 算子、v=Cov(X,τ(·))。连续记录 Z_α(g)=T(g)+α^{−1/2}W(g) 的完整线性投影为 ℓ_α=Z_α[k_α]、k_α=α(I+αC)^{−1}v，score 为 Q_α=α⟨v,(I+αC)^{−1}v⟩。选取固定紧支平滑 h₀、h₁，在 suppρ 上分别等于 v、Cv；Cv 的平滑性由局部可积 Riesz 核对紧支测试卷积、转移导数得到。
+
+两项近似 L̃_α=αZ_α(h₀)−α²Z_α(h₁) 的精确平方成本是
+
+\[
+\epsilon_\alpha^2
+=\alpha^5\langle C^2v,(I+\alpha C)^{-1}C^2v\rangle_H
+\le\alpha^5\|C^2v\|_H^2.
+\]
+
+这使用所有 α>0 有效的代数 resolvent 恒等式，不需要 α||C||<1。若只保留第一项，成本本可与立方增益同为 α³，故第二项不可省。
+
+写 n=||h||_H²、ν=EY²、r=n/α，立方 C_α=Z_α(h)³−3(ν+r)Z_α(h) 的全部方差为
+
+\[
+S_\alpha=6r^3+18\nu r^2+9(EY^4-\nu^2)r
++(EY^6-6\nu EY^4+9\nu^3).
+\]
+
+条件 Gaussian Hermite 四个不同次数给该式，不把真实 Y 假设为 Gaussian。所有独立 Gaussian 四阶累积量消失，故残差信号
+
+\[
+\widetilde b_\alpha
+=\kappa_4(X,Y,Y,Y)
+-\alpha\kappa_4(T(h_0),Y,Y,Y)
++\alpha^2\kappa_4(T(h_1),Y,Y,Y)
+=-A+O(\alpha).
+\]
+
+取 P_α=L̃_α+(b̃_α/S_α)C_α，score 𝒥_α(P)=2E(XP)−EP² 精确满足
+
+\[
+\mathcal J_\alpha(P_\alpha)-Q_\alpha
+=\widetilde b_\alpha^2/S_\alpha-\epsilon_\alpha^2,
+\qquad
+\lim_{\alpha\downarrow0}\alpha^{-3}
+[\mathcal J_\alpha(P_\alpha)-Q_\alpha]
+=\frac{A^2}{6n^3}.
+\]
+
+Gaussian 正规序不保证 C_α 对真实线性空间正交；该式仍保留其交叉项和全部方差。于是非高斯时，每个充分小的固定 α 都有严格增益，且 liminf α^{−3}E|m_α−ℓ_α|²≥A²/(6n³)。没有宣称完整非线性能量具有 O(α³) 上界；SL 原有 O(α²) 上界仍有效。
+
+有限格点记录继续用 π_{a,z}=1−exp[−αc²a^{2−p}ρ(az)]、Z_a(g)=a^Δ/(αc)Σ_{z∈B}σ_zg(az)。固定 α 时，条件居中的 Bernoulli 噪声的第 j 阶累积量总绝对值≤C_{j,α}a^{(j−2)Δ}，无 singleton 的矩分拆给每个固定偶阶统一界；条件均值的正系数 Wick 包络与 Hölder 处理 body/record 混合矩。因此全部需要的六阶与四阶矩极限严格成立。
+
+真实有限 posterior M_{a,N} 只用恒等式 E M²−E|M−P|²=2E(XP)−EP²；并未假定左侧两项分别收敛。总次序为 N→∞、原同律 a 序列→0、最后 α↓0，未交换增长系数的最优值与格距极限。本批线性基准是完整连续记录；全部随机 mask-adaptive 微观线性投影的极限仍属额外待证接口。实际正 A、原问题 F、SG4b 及高偶阶 SCT 继续开放。
+
+## 当前键源输入：susceptibility 改善与整个 Dirichlet 方法的限制
+
+[GP1–GP31 正文](../work/green-source-budget.md)与[完整非作者复核](../work/review-green-source-budget.md)在实际临界模型中证明固定差分总阶数 m 下
+
+\[
+|\nabla^m\operatorname{Cov}(\bar B_i(x),\bar B_j(y))|
+\le C_m\chi_R^2R^{-6-m},\qquad
+|\nabla^m\operatorname{Cov}(Q_i(x),\bar B_j(y))|
+\le C_m\chi_RR^{-11/2-m},\quad R=|x-y|_\infty.
+\]
+
+证明保留固定 peer 的有限 cutoff、三个各自独立的 native transfer 空间及 ordinary Fourier point test，只将远端完整键的反射范数由 C/R 换成 Cχ_R/R³。mixed source 的低端继续使用真实 HQ Dirichlet 成本。它们是不需要 (P)/(R) 的实际上界，分别比原界多出 (χ_R/R²)² 和 χ_R/R²；没有证明该比值趋零。MMS 还给全范围 χ_S≤C(S/R)³χ_R（S≥R），因此对已存在的 normal 向量 a，任意正半空间单键都有 |⟨a,T^Rb_e⟩|≤Cχ_RR^{−7/2}。
+
+平面首达概率 Π 的切向 multiplier α(p)=exp[−arcosh(1+w_∥(p)/2)] 严格非负。其真实平移卷积 A 与 T 对易，a_P=Σ(n+1)TⁿAⁿq 在 OS 范数绝对收敛。该向量区别于 normal a；其逆频率 1−e^{−E}α(p) 与联合频率可比。正半空间 Abel 源 a_{P,ε} 的平方 OS 误差≤Cε，而两向实际边系数总质量恰 2ε^{−2}；同一 improved mixed 界也适用于 a_P。
+
+令 h(t,z)=tΠ^{*(t−1)}(z)1_{t≥1}、v=(0,1,−1)。精确根恒等式给 |1−αe^{ik₀}|²=αW(k)、|ĥ(k)|=1/(αW(k))，且 5−√24≤α≤1。h 是明确的齐次 Dirichlet profile，没有未指定的零模。Abel 与有限正半空间截断在 Dirichlet 范数收敛，因而实际 HQ 可合法推出
+
+\[
+\|a_P-Q(g)\|_\theta^2\le C_H\mathcal E(vh-g).
+\]
+
+对每个有限、允许有符号的 trace-free symmetric g，收集实际边系数 c_i(x)=[g_i(x)+g_i(x+e_i)]/2、B(g)=Σ|c_i(x)|。低频平均 multiplier 远离零，故 |ĝ(k)|≤2B(g)；目标 |vĥ(k)|≥c|k|^{−2} 在半径 c(1+B)^{−1/2} 的小球内占优。直接积分得
+
+\[
+\mathcal E(vh-g)\ge c(1+B(g))^{-1/2}.
+\]
+
+因此，若要求右侧 Dirichlet majorant≤CR^{−2} 以保证 R^{−1} 的真实范数逼近，就必须有 B(g)≥cR⁴−1。它不可能同时满足 CR²/χ_R≤CR²。正 Abel 源达到同一成本指数，改变截断或允许有符号 profile 都不能绕过这项特定方法障碍。
+
+此处不能倒转 HQ 不等式：Dirichlet error 的下界不是实际 OS error 的下界。一般 ES30 键源也未必能写成这类 trace-free symmetric profile。新的实际反射抵消、更广且有独立范数控制的键源或额外谱输入仍可能成功；本批没有否定有限源证书、没有给实际 Q–Q 六次幂改善，也没有证明原题非高斯振幅或 SCT。
+
+## 当前实际偶扇区接口：逆谱向量与系数预算
+
+[ES1–ES40 正文](../work/even-sector-spectral-certificate.md)和[全文非作者审查](../work/review-even-sector-spectral-certificate.md)在同一实际临界 free-state native OS 空间中构造全局 spin-flip 对合。它与 T、两切向平移及联合谱投影对易，真实 q=(K₁−K₂)(1,0,0) 在偶扇区，和实际奇磁扇区严格正交。概率接触分解 BN 没有把下述 raw OS 逆向量识别为接触 Gaussian 随机变量。
+
+定义 𝒟²=(I−T)²+L_∥、ρ²=(1−e^{−E})²+4sin²(p₁/2)+4sin²(p₂/2)。固定 peer 的五次幂估计 μ_q{ρ≤ε}≤Cε⁵ 严格给
+
+\[
+a_{\rm joint}=\mathcal D^{-2}q\in\mathcal H_\theta^{\rm even},
+\quad\mu_{a_{\rm joint}}\{\rho\le\varepsilon\}\le C\varepsilon,
+\quad
+\mu_q\{\rho\le\varepsilon\}=O(\varepsilon^6)
+\iff\mu_{a_{\rm joint}}\{\rho\le\varepsilon\}=O(\varepsilon^2).
+\]
+
+另由已审实际 Q–Q 点界，normal 向量 a=(I−T)^{−2}q=Σ(n+1)Tⁿq 在 OS 范数绝对收敛，尾≤CM^{−1/2}，||T^Ra||≤CR^{−1/2}；实际混合界给每条正半空间键 |⟨a,T^Rb_e⟩|≤CR^{−3/2}。对增长键源须乘真实系数 ℓ¹ 成本，不能凭有限源稠密性删除。
+
+尚未证明的具体输入为：每个充分大的整数 R 有有限正半空间真实键源 b_R，满足
+
+\[
+\|a-b_R\|_\theta\le C/R,\qquad
+\sum_e|c_{R,e}|\le CR^2/\chi_R.
+\]
+
+其推出 ||T^Rb_R||≤C(χ_R/R³)Σ|c_{R,e}|≤C/R，故 ||T^Ra||≤C/R、normal 六次幂质量和所有实尺度固定平滑 raw packet 的 O(1) 平方 RP 范数。将 a 换成有限 a_{⌈R²⌉}，即可把前提写成有限实际反射四自旋 Gram 二次型。直接截断的真实边系数总质量恰 (M+1)(M+2)，当前尾界所需 M≈R² 给 O(R⁴)，未满足预算。这只是所列构造的不足，不是全部逼近的否定。normal 六次幂比 joint 条件更强，两个逆向量不同。
+
+精确有限反例另证明一般结构不足以给常数 1 的 signed Wick 反射比较。在统一 e^{2β}=5 的 81 自旋、180 边自由盒，令 A_t 是中心四个切向邻居的两向差，X_t=σ_{(t,0,0)}A_t=2(K₁−K₂)。全部 primitive spins 距 t=4 的 native site 面四层。对比同一个真实二点矩阵的 Gaussian Wick 值，严格有 E(X₀X₈)>E(σ₀σ₈)E(A₀A₈)>0。证明依赖整数 N_XZ−N_SN_A>0。
+
+[八步 tensor transfer](../checks/even-sector/exact_wick_reflection.py)、[其完整整数／有理数证书](../checks/even-sector/wick_reflection_certificate.json)、[独立四步 Hamming 半空间拼接](../checks/even-sector/independent_half_transfer.py)及[独立证书](../checks/even-sector/independent_half_transfer_certificate.json)均已保存。非作者算法重建了全部八项精确数值；移植为仓库相对路径后再次执行通过，算法未改。这不反驳临界模型中的更大常数比较、额外谱改善或有限源前提，也未提供正分离响应。F、非高斯性、SG4b 和 SCT 的原题缺口保持开放。
 
 ## 当前非高斯接口：有限三次证书与检测完备性
 

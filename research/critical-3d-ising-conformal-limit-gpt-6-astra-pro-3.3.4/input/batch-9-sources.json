@@ -1,0 +1,801 @@
+{
+  "schema": "ising-research-fixed-source-index-v1",
+  "batch": 9,
+  "date": "2026-10-07",
+  "unit": "critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4",
+  "target_status": "UNSOLVED",
+  "scope": "Independent research in the specified unit; other units and shared files read-only. A checked identity or lemma is not certification of every upstream theorem or the original full target.",
+  "snapshots": [
+    {
+      "role": "start",
+      "commit": "52d694c8b02206c991d8d7483f129b8eeddcbb41",
+      "tree": "26904c06ece3cefc0dfe868f48223c363ff3e292",
+      "complete_tree": true,
+      "verified_own_baseline_files": 116
+    },
+    {
+      "role": "mid_batch",
+      "commit": "240b360649f468716071ad53cf954038372e038c",
+      "tree": "60d87bac28f60e200ad411f4d2e266ce4e7ed1ec",
+      "complete_tree": true,
+      "changed_blob_paths": 17,
+      "own_changed_blob_paths": 0,
+      "deleted_blob_paths": 0
+    }
+  ],
+  "peer_file_count": 29,
+  "primary_source_count": 5,
+  "read_groups": [
+    {
+      "id": "augmentation_physical",
+      "commit": "52d694c8b02206c991d8d7483f129b8eeddcbb41",
+      "reader": "augmentation task read all four main/review files in full; plane independently read both main texts and the complete new AT proof/review chain.",
+      "adoption": "Source-law and augmented/physical distinction; AT rederives the finite complete-component densities. Fixed-root augmented infinite overlap is not used as a physical macroscopic lower bound.",
+      "proof": [
+        "work/augmentation-transfer.md",
+        "work/review-augmentation-transfer.md"
+      ],
+      "file_count": 4
+    },
+    {
+      "id": "plane_history",
+      "commit": "52d694c8b02206c991d8d7483f129b8eeddcbb41",
+      "reader": "plane author read all five original adopted texts (three unit-2 mains, plane review and current-hit main); augmentation independent reviewer read all seven listed texts in full. GP author/reviewer also read visited-loss main and review.",
+      "adoption": "Exact original-source clearing, annealed fourth defect, visited-loss inequality and Gaussian translation bound. Selected contact and finite complete-component inputs retain their pinned historical chain; no fresh full audit of that primary chain.",
+      "proof": [
+        "work/plane-clearing-bridge.md",
+        "work/review-plane-clearing-bridge.md",
+        "work/gaussian-plane-selection.md",
+        "work/review-gaussian-plane-selection.md"
+      ],
+      "file_count": 7
+    },
+    {
+      "id": "contact_dlr",
+      "commit": "52d694c8b02206c991d8d7483f129b8eeddcbb41",
+      "reader": "bond author read all four files in full; augmentation independently reconstructed the finite-block geometry and CL proof, retaining the explicitly stated own HQ input.",
+      "adoption": "Two-site DLR block geometry and factorization credited to CN. CL independently constructs the actual innovation with quantitative self-averaging and exact OS-null property. ED stronger energy spectrum is not needed once audited HQ is supplied.",
+      "proof": [
+        "work/contact-law-control.md",
+        "work/review-contact-law-control.md"
+      ],
+      "file_count": 4
+    },
+    {
+      "id": "boundary_clock",
+      "commit": "52d694c8b02206c991d8d7483f129b8eeddcbb41",
+      "reader": "root read all six files in full. Bond reviewer read complete linear-prediction cutoff and polynomial main texts and independently checked BO and the needed primary inputs. No complete reading of the unlisted LP/GF companion reviews is claimed.",
+      "adoption": "Original microscopic Gaussian observation, finite plane projection and prior cutoff comparison. BO independently derives Hermite risk and actual Gamma-normalized graded finite-box cutoff. All six sources are unit 3.3.3, correcting the draft attribution.",
+      "proof": [
+        "work/boundary-observation-clock.md",
+        "work/review-boundary-observation-clock.md"
+      ],
+      "file_count": 6
+    },
+    {
+      "id": "mid_erasure_variation",
+      "commit": "240b360649f468716071ad53cf954038372e038c",
+      "reader": "root read all four files in full and recomputed the displayed finite predictor, increment and rooted quartic/variation formulas.",
+      "adoption": "Updates previous erasure-prediction and vacuum-clock evidence. Selected-scale and spatial mixed-response historical inputs are retained as stated, not fully re-audited. Compact-source variation is not silently extended to a different clock or source.",
+      "proof": [
+        "work/late-batch-9-refresh.md"
+      ],
+      "file_count": 4
+    },
+    {
+      "id": "mid_cover_selection",
+      "commit": "240b360649f468716071ad53cf954038372e038c",
+      "reader": "plane task read all four files in full, recomputed the retained-tree recurrence, environment factor and selection bounds, and compared the previously adopted plane proof portions. Root read the resulting reconstruction and integrated its explicit scope. GP reviewer also read the two updated plane files.",
+      "adoption": "Every fixed termwise cover constant fails; global averaged comparison remains open. Compact-source selection motivates the separately proved full-Gaussian GP extension. Old plane proof through (16) and ordered/source portions unchanged; no fresh audit of the cited global forest 1+t estimate.",
+      "proof": [
+        "work/late-batch-9-refresh.md",
+        "work/gaussian-plane-selection.md",
+        "work/review-gaussian-plane-selection.md"
+      ],
+      "file_count": 4
+    }
+  ],
+  "peer_files": [
+    {
+      "id": "augmentation_physical:augmented-iic-infinite-overlap.md",
+      "group": "augmentation_physical",
+      "repository": "ACACIA0047/ising-model",
+      "commit": "52d694c8b02206c991d8d7483f129b8eeddcbb41",
+      "tree": "26904c06ece3cefc0dfe868f48223c363ff3e292",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/augmented-iic-infinite-overlap.md",
+      "git_blob": "220a6e7cd39fa3f1ea5c415f09727e11613ce8e4",
+      "bytes": 21146,
+      "url": "https://github.com/ACACIA0047/ising-model/blob/52d694c8b02206c991d8d7483f129b8eeddcbb41/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/augmented-iic-infinite-overlap.md",
+      "identity_check": "Exact blob and size in fetched complete Git tree",
+      "read_depth": "augmentation task read all four main/review files in full; plane independently read both main texts and the complete new AT proof/review chain.",
+      "adopted_scope": "Source-law and augmented/physical distinction; AT rederives the finite complete-component densities. Fixed-root augmented infinite overlap is not used as a physical macroscopic lower bound.",
+      "own_records": [
+        "work/augmentation-transfer.md",
+        "work/review-augmentation-transfer.md"
+      ]
+    },
+    {
+      "id": "augmentation_physical:review-augmented-iic-infinite-overlap.md",
+      "group": "augmentation_physical",
+      "repository": "ACACIA0047/ising-model",
+      "commit": "52d694c8b02206c991d8d7483f129b8eeddcbb41",
+      "tree": "26904c06ece3cefc0dfe868f48223c363ff3e292",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/review-augmented-iic-infinite-overlap.md",
+      "git_blob": "3ba19342a592f186b2ed50382eb82e2c682eff38",
+      "bytes": 17685,
+      "url": "https://github.com/ACACIA0047/ising-model/blob/52d694c8b02206c991d8d7483f129b8eeddcbb41/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/review-augmented-iic-infinite-overlap.md",
+      "identity_check": "Exact blob and size in fetched complete Git tree",
+      "read_depth": "augmentation task read all four main/review files in full; plane independently read both main texts and the complete new AT proof/review chain.",
+      "adopted_scope": "Source-law and augmented/physical distinction; AT rederives the finite complete-component densities. Fixed-root augmented infinite overlap is not used as a physical macroscopic lower bound.",
+      "own_records": [
+        "work/augmentation-transfer.md",
+        "work/review-augmentation-transfer.md"
+      ]
+    },
+    {
+      "id": "augmentation_physical:physical-iic-deficit-interface.md",
+      "group": "augmentation_physical",
+      "repository": "ACACIA0047/ising-model",
+      "commit": "52d694c8b02206c991d8d7483f129b8eeddcbb41",
+      "tree": "26904c06ece3cefc0dfe868f48223c363ff3e292",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/physical-iic-deficit-interface.md",
+      "git_blob": "4d2714ab3fabe34025249f972edcc2debc9e6768",
+      "bytes": 22382,
+      "url": "https://github.com/ACACIA0047/ising-model/blob/52d694c8b02206c991d8d7483f129b8eeddcbb41/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/physical-iic-deficit-interface.md",
+      "identity_check": "Exact blob and size in fetched complete Git tree",
+      "read_depth": "augmentation task read all four main/review files in full; plane independently read both main texts and the complete new AT proof/review chain.",
+      "adopted_scope": "Source-law and augmented/physical distinction; AT rederives the finite complete-component densities. Fixed-root augmented infinite overlap is not used as a physical macroscopic lower bound.",
+      "own_records": [
+        "work/augmentation-transfer.md",
+        "work/review-augmentation-transfer.md"
+      ]
+    },
+    {
+      "id": "augmentation_physical:review-physical-iic-deficit-interface.md",
+      "group": "augmentation_physical",
+      "repository": "ACACIA0047/ising-model",
+      "commit": "52d694c8b02206c991d8d7483f129b8eeddcbb41",
+      "tree": "26904c06ece3cefc0dfe868f48223c363ff3e292",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/review-physical-iic-deficit-interface.md",
+      "git_blob": "fb0bfb917421d819ea59c1779f940586387eacc1",
+      "bytes": 16901,
+      "url": "https://github.com/ACACIA0047/ising-model/blob/52d694c8b02206c991d8d7483f129b8eeddcbb41/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/review-physical-iic-deficit-interface.md",
+      "identity_check": "Exact blob and size in fetched complete Git tree",
+      "read_depth": "augmentation task read all four main/review files in full; plane independently read both main texts and the complete new AT proof/review chain.",
+      "adopted_scope": "Source-law and augmented/physical distinction; AT rederives the finite complete-component densities. Fixed-root augmented infinite overlap is not used as a physical macroscopic lower bound.",
+      "own_records": [
+        "work/augmentation-transfer.md",
+        "work/review-augmentation-transfer.md"
+      ]
+    },
+    {
+      "id": "plane_history:plane-vacuum-clearing.md",
+      "group": "plane_history",
+      "repository": "ACACIA0047/ising-model",
+      "commit": "52d694c8b02206c991d8d7483f129b8eeddcbb41",
+      "tree": "26904c06ece3cefc0dfe868f48223c363ff3e292",
+      "path": "research/critical-3d-ising-conformal-limit-2/msg/plane-vacuum-clearing.md",
+      "git_blob": "95701e60d411ed64ac482d9213d94ff70e9ca154",
+      "bytes": 15168,
+      "url": "https://github.com/ACACIA0047/ising-model/blob/52d694c8b02206c991d8d7483f129b8eeddcbb41/research/critical-3d-ising-conformal-limit-2/msg/plane-vacuum-clearing.md",
+      "identity_check": "Exact blob and size in fetched complete Git tree",
+      "read_depth": "plane author read all five original adopted texts (three unit-2 mains, plane review and current-hit main); augmentation independent reviewer read all seven listed texts in full. GP author/reviewer also read visited-loss main and review.",
+      "adopted_scope": "Exact original-source clearing, annealed fourth defect, visited-loss inequality and Gaussian translation bound. Selected contact and finite complete-component inputs retain their pinned historical chain; no fresh full audit of that primary chain.",
+      "own_records": [
+        "work/plane-clearing-bridge.md",
+        "work/review-plane-clearing-bridge.md",
+        "work/gaussian-plane-selection.md",
+        "work/review-gaussian-plane-selection.md"
+      ]
+    },
+    {
+      "id": "plane_history:plane-vacuum-clearing-review.md",
+      "group": "plane_history",
+      "repository": "ACACIA0047/ising-model",
+      "commit": "52d694c8b02206c991d8d7483f129b8eeddcbb41",
+      "tree": "26904c06ece3cefc0dfe868f48223c363ff3e292",
+      "path": "research/critical-3d-ising-conformal-limit-2/msg/plane-vacuum-clearing-review.md",
+      "git_blob": "5f6f2580e8dde75f882b05ea65cf7d6cfb42ddd4",
+      "bytes": 7919,
+      "url": "https://github.com/ACACIA0047/ising-model/blob/52d694c8b02206c991d8d7483f129b8eeddcbb41/research/critical-3d-ising-conformal-limit-2/msg/plane-vacuum-clearing-review.md",
+      "identity_check": "Exact blob and size in fetched complete Git tree",
+      "read_depth": "plane author read all five original adopted texts (three unit-2 mains, plane review and current-hit main); augmentation independent reviewer read all seven listed texts in full. GP author/reviewer also read visited-loss main and review.",
+      "adopted_scope": "Exact original-source clearing, annealed fourth defect, visited-loss inequality and Gaussian translation bound. Selected contact and finite complete-component inputs retain their pinned historical chain; no fresh full audit of that primary chain.",
+      "own_records": [
+        "work/plane-clearing-bridge.md",
+        "work/review-plane-clearing-bridge.md",
+        "work/gaussian-plane-selection.md",
+        "work/review-gaussian-plane-selection.md"
+      ]
+    },
+    {
+      "id": "plane_history:annealed-defect-deletion.md",
+      "group": "plane_history",
+      "repository": "ACACIA0047/ising-model",
+      "commit": "52d694c8b02206c991d8d7483f129b8eeddcbb41",
+      "tree": "26904c06ece3cefc0dfe868f48223c363ff3e292",
+      "path": "research/critical-3d-ising-conformal-limit-2/msg/annealed-defect-deletion.md",
+      "git_blob": "be85bd3cfddb178eba4159f32a548f4b1445fdb7",
+      "bytes": 15895,
+      "url": "https://github.com/ACACIA0047/ising-model/blob/52d694c8b02206c991d8d7483f129b8eeddcbb41/research/critical-3d-ising-conformal-limit-2/msg/annealed-defect-deletion.md",
+      "identity_check": "Exact blob and size in fetched complete Git tree",
+      "read_depth": "plane author read all five original adopted texts (three unit-2 mains, plane review and current-hit main); augmentation independent reviewer read all seven listed texts in full. GP author/reviewer also read visited-loss main and review.",
+      "adopted_scope": "Exact original-source clearing, annealed fourth defect, visited-loss inequality and Gaussian translation bound. Selected contact and finite complete-component inputs retain their pinned historical chain; no fresh full audit of that primary chain.",
+      "own_records": [
+        "work/plane-clearing-bridge.md",
+        "work/review-plane-clearing-bridge.md",
+        "work/gaussian-plane-selection.md",
+        "work/review-gaussian-plane-selection.md"
+      ]
+    },
+    {
+      "id": "plane_history:annealed-defect-deletion-review.md",
+      "group": "plane_history",
+      "repository": "ACACIA0047/ising-model",
+      "commit": "52d694c8b02206c991d8d7483f129b8eeddcbb41",
+      "tree": "26904c06ece3cefc0dfe868f48223c363ff3e292",
+      "path": "research/critical-3d-ising-conformal-limit-2/msg/annealed-defect-deletion-review.md",
+      "git_blob": "4b1a7175b4631cc3519b14e82946784131df4d05",
+      "bytes": 9806,
+      "url": "https://github.com/ACACIA0047/ising-model/blob/52d694c8b02206c991d8d7483f129b8eeddcbb41/research/critical-3d-ising-conformal-limit-2/msg/annealed-defect-deletion-review.md",
+      "identity_check": "Exact blob and size in fetched complete Git tree",
+      "read_depth": "plane author read all five original adopted texts (three unit-2 mains, plane review and current-hit main); augmentation independent reviewer read all seven listed texts in full. GP author/reviewer also read visited-loss main and review.",
+      "adopted_scope": "Exact original-source clearing, annealed fourth defect, visited-loss inequality and Gaussian translation bound. Selected contact and finite complete-component inputs retain their pinned historical chain; no fresh full audit of that primary chain.",
+      "own_records": [
+        "work/plane-clearing-bridge.md",
+        "work/review-plane-clearing-bridge.md",
+        "work/gaussian-plane-selection.md",
+        "work/review-gaussian-plane-selection.md"
+      ]
+    },
+    {
+      "id": "plane_history:visited-deletion-loss.md",
+      "group": "plane_history",
+      "repository": "ACACIA0047/ising-model",
+      "commit": "52d694c8b02206c991d8d7483f129b8eeddcbb41",
+      "tree": "26904c06ece3cefc0dfe868f48223c363ff3e292",
+      "path": "research/critical-3d-ising-conformal-limit-2/msg/visited-deletion-loss.md",
+      "git_blob": "5643076271f091a8193151ca2ae1a05f827703af",
+      "bytes": 13912,
+      "url": "https://github.com/ACACIA0047/ising-model/blob/52d694c8b02206c991d8d7483f129b8eeddcbb41/research/critical-3d-ising-conformal-limit-2/msg/visited-deletion-loss.md",
+      "identity_check": "Exact blob and size in fetched complete Git tree",
+      "read_depth": "plane author read all five original adopted texts (three unit-2 mains, plane review and current-hit main); augmentation independent reviewer read all seven listed texts in full. GP author/reviewer also read visited-loss main and review.",
+      "adopted_scope": "Exact original-source clearing, annealed fourth defect, visited-loss inequality and Gaussian translation bound. Selected contact and finite complete-component inputs retain their pinned historical chain; no fresh full audit of that primary chain.",
+      "own_records": [
+        "work/plane-clearing-bridge.md",
+        "work/review-plane-clearing-bridge.md",
+        "work/gaussian-plane-selection.md",
+        "work/review-gaussian-plane-selection.md"
+      ]
+    },
+    {
+      "id": "plane_history:visited-deletion-loss-review.md",
+      "group": "plane_history",
+      "repository": "ACACIA0047/ising-model",
+      "commit": "52d694c8b02206c991d8d7483f129b8eeddcbb41",
+      "tree": "26904c06ece3cefc0dfe868f48223c363ff3e292",
+      "path": "research/critical-3d-ising-conformal-limit-2/msg/visited-deletion-loss-review.md",
+      "git_blob": "960e68a101120ee0bda96261af24d00cc0a3dbf6",
+      "bytes": 11863,
+      "url": "https://github.com/ACACIA0047/ising-model/blob/52d694c8b02206c991d8d7483f129b8eeddcbb41/research/critical-3d-ising-conformal-limit-2/msg/visited-deletion-loss-review.md",
+      "identity_check": "Exact blob and size in fetched complete Git tree",
+      "read_depth": "plane author read all five original adopted texts (three unit-2 mains, plane review and current-hit main); augmentation independent reviewer read all seven listed texts in full. GP author/reviewer also read visited-loss main and review.",
+      "adopted_scope": "Exact original-source clearing, annealed fourth defect, visited-loss inequality and Gaussian translation bound. Selected contact and finite complete-component inputs retain their pinned historical chain; no fresh full audit of that primary chain.",
+      "own_records": [
+        "work/plane-clearing-bridge.md",
+        "work/review-plane-clearing-bridge.md",
+        "work/gaussian-plane-selection.md",
+        "work/review-gaussian-plane-selection.md"
+      ]
+    },
+    {
+      "id": "plane_history:current-hit-prediction.md",
+      "group": "plane_history",
+      "repository": "ACACIA0047/ising-model",
+      "commit": "52d694c8b02206c991d8d7483f129b8eeddcbb41",
+      "tree": "26904c06ece3cefc0dfe868f48223c363ff3e292",
+      "path": "research/critical-3d-ising-conformal-limit/work/current-hit-prediction.md",
+      "git_blob": "3c3876178ed92e47961d7ee0aaa6c2ab057ca9da",
+      "bytes": 23256,
+      "url": "https://github.com/ACACIA0047/ising-model/blob/52d694c8b02206c991d8d7483f129b8eeddcbb41/research/critical-3d-ising-conformal-limit/work/current-hit-prediction.md",
+      "identity_check": "Exact blob and size in fetched complete Git tree",
+      "read_depth": "plane author read all five original adopted texts (three unit-2 mains, plane review and current-hit main); augmentation independent reviewer read all seven listed texts in full. GP author/reviewer also read visited-loss main and review.",
+      "adopted_scope": "Exact original-source clearing, annealed fourth defect, visited-loss inequality and Gaussian translation bound. Selected contact and finite complete-component inputs retain their pinned historical chain; no fresh full audit of that primary chain.",
+      "own_records": [
+        "work/plane-clearing-bridge.md",
+        "work/review-plane-clearing-bridge.md",
+        "work/gaussian-plane-selection.md",
+        "work/review-gaussian-plane-selection.md"
+      ]
+    },
+    {
+      "id": "contact_dlr:contact-noise.md",
+      "group": "contact_dlr",
+      "repository": "ACACIA0047/ising-model",
+      "commit": "52d694c8b02206c991d8d7483f129b8eeddcbb41",
+      "tree": "26904c06ece3cefc0dfe868f48223c363ff3e292",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/contact-noise.md",
+      "git_blob": "d319652762f371858d590d2e95cde9566a701be0",
+      "bytes": 24498,
+      "url": "https://github.com/ACACIA0047/ising-model/blob/52d694c8b02206c991d8d7483f129b8eeddcbb41/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/contact-noise.md",
+      "identity_check": "Exact blob and size in fetched complete Git tree",
+      "read_depth": "bond author read all four files in full; augmentation independently reconstructed the finite-block geometry and CL proof, retaining the explicitly stated own HQ input.",
+      "adopted_scope": "Two-site DLR block geometry and factorization credited to CN. CL independently constructs the actual innovation with quantitative self-averaging and exact OS-null property. ED stronger energy spectrum is not needed once audited HQ is supplied.",
+      "own_records": [
+        "work/contact-law-control.md",
+        "work/review-contact-law-control.md"
+      ]
+    },
+    {
+      "id": "contact_dlr:review-contact-noise.md",
+      "group": "contact_dlr",
+      "repository": "ACACIA0047/ising-model",
+      "commit": "52d694c8b02206c991d8d7483f129b8eeddcbb41",
+      "tree": "26904c06ece3cefc0dfe868f48223c363ff3e292",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/review-contact-noise.md",
+      "git_blob": "63a0a8f83becb030f07b82f07c99119bc35a02c3",
+      "bytes": 14334,
+      "url": "https://github.com/ACACIA0047/ising-model/blob/52d694c8b02206c991d8d7483f129b8eeddcbb41/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/review-contact-noise.md",
+      "identity_check": "Exact blob and size in fetched complete Git tree",
+      "read_depth": "bond author read all four files in full; augmentation independently reconstructed the finite-block geometry and CL proof, retaining the explicitly stated own HQ input.",
+      "adopted_scope": "Two-site DLR block geometry and factorization credited to CN. CL independently constructs the actual innovation with quantitative self-averaging and exact OS-null property. ED stronger energy spectrum is not needed once audited HQ is supplied.",
+      "own_records": [
+        "work/contact-law-control.md",
+        "work/review-contact-law-control.md"
+      ]
+    },
+    {
+      "id": "contact_dlr:energy-descendant.md",
+      "group": "contact_dlr",
+      "repository": "ACACIA0047/ising-model",
+      "commit": "52d694c8b02206c991d8d7483f129b8eeddcbb41",
+      "tree": "26904c06ece3cefc0dfe868f48223c363ff3e292",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/energy-descendant.md",
+      "git_blob": "b5a69773b10d975155fff02f5374173393ccc9fd",
+      "bytes": 27460,
+      "url": "https://github.com/ACACIA0047/ising-model/blob/52d694c8b02206c991d8d7483f129b8eeddcbb41/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/energy-descendant.md",
+      "identity_check": "Exact blob and size in fetched complete Git tree",
+      "read_depth": "bond author read all four files in full; augmentation independently reconstructed the finite-block geometry and CL proof, retaining the explicitly stated own HQ input.",
+      "adopted_scope": "Two-site DLR block geometry and factorization credited to CN. CL independently constructs the actual innovation with quantitative self-averaging and exact OS-null property. ED stronger energy spectrum is not needed once audited HQ is supplied.",
+      "own_records": [
+        "work/contact-law-control.md",
+        "work/review-contact-law-control.md"
+      ]
+    },
+    {
+      "id": "contact_dlr:review-energy-descendant.md",
+      "group": "contact_dlr",
+      "repository": "ACACIA0047/ising-model",
+      "commit": "52d694c8b02206c991d8d7483f129b8eeddcbb41",
+      "tree": "26904c06ece3cefc0dfe868f48223c363ff3e292",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/review-energy-descendant.md",
+      "git_blob": "088fcfdf1d162c8dbe673d868ebd4f6215d6e510",
+      "bytes": 8334,
+      "url": "https://github.com/ACACIA0047/ising-model/blob/52d694c8b02206c991d8d7483f129b8eeddcbb41/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/review-energy-descendant.md",
+      "identity_check": "Exact blob and size in fetched complete Git tree",
+      "read_depth": "bond author read all four files in full; augmentation independently reconstructed the finite-block geometry and CL proof, retaining the explicitly stated own HQ input.",
+      "adopted_scope": "Two-site DLR block geometry and factorization credited to CN. CL independently constructs the actual innovation with quantitative self-averaging and exact OS-null property. ED stronger energy spectrum is not needed once audited HQ is supplied.",
+      "own_records": [
+        "work/contact-law-control.md",
+        "work/review-contact-law-control.md"
+      ]
+    },
+    {
+      "id": "boundary_clock:linear-plane-projection.md",
+      "group": "boundary_clock",
+      "repository": "ACACIA0047/ising-model",
+      "commit": "52d694c8b02206c991d8d7483f129b8eeddcbb41",
+      "tree": "26904c06ece3cefc0dfe868f48223c363ff3e292",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/linear-plane-projection.md",
+      "git_blob": "30228b0357c27b2d89bfae101f172be9f104b99b",
+      "bytes": 35906,
+      "url": "https://github.com/ACACIA0047/ising-model/blob/52d694c8b02206c991d8d7483f129b8eeddcbb41/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/linear-plane-projection.md",
+      "identity_check": "Exact blob and size in fetched complete Git tree",
+      "read_depth": "root read all six files in full. Bond reviewer read complete linear-prediction cutoff and polynomial main texts and independently checked BO and the needed primary inputs. No complete reading of the unlisted LP/GF companion reviews is claimed.",
+      "adopted_scope": "Original microscopic Gaussian observation, finite plane projection and prior cutoff comparison. BO independently derives Hermite risk and actual Gamma-normalized graded finite-box cutoff. All six sources are unit 3.3.3, correcting the draft attribution.",
+      "own_records": [
+        "work/boundary-observation-clock.md",
+        "work/review-boundary-observation-clock.md"
+      ]
+    },
+    {
+      "id": "boundary_clock:linear-prediction-observation-cutoff.md",
+      "group": "boundary_clock",
+      "repository": "ACACIA0047/ising-model",
+      "commit": "52d694c8b02206c991d8d7483f129b8eeddcbb41",
+      "tree": "26904c06ece3cefc0dfe868f48223c363ff3e292",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/linear-prediction-observation-cutoff.md",
+      "git_blob": "28f9bd3a59e9d2496d0c521ef7f8efd507892d84",
+      "bytes": 11271,
+      "url": "https://github.com/ACACIA0047/ising-model/blob/52d694c8b02206c991d8d7483f129b8eeddcbb41/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/linear-prediction-observation-cutoff.md",
+      "identity_check": "Exact blob and size in fetched complete Git tree",
+      "read_depth": "root read all six files in full. Bond reviewer read complete linear-prediction cutoff and polynomial main texts and independently checked BO and the needed primary inputs. No complete reading of the unlisted LP/GF companion reviews is claimed.",
+      "adopted_scope": "Original microscopic Gaussian observation, finite plane projection and prior cutoff comparison. BO independently derives Hermite risk and actual Gamma-normalized graded finite-box cutoff. All six sources are unit 3.3.3, correcting the draft attribution.",
+      "own_records": [
+        "work/boundary-observation-clock.md",
+        "work/review-boundary-observation-clock.md"
+      ]
+    },
+    {
+      "id": "boundary_clock:review-linear-prediction-observation-cutoff.md",
+      "group": "boundary_clock",
+      "repository": "ACACIA0047/ising-model",
+      "commit": "52d694c8b02206c991d8d7483f129b8eeddcbb41",
+      "tree": "26904c06ece3cefc0dfe868f48223c363ff3e292",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-linear-prediction-observation-cutoff.md",
+      "git_blob": "ca67c091f462b89f220066a86a5702cfe2526d9d",
+      "bytes": 10371,
+      "url": "https://github.com/ACACIA0047/ising-model/blob/52d694c8b02206c991d8d7483f129b8eeddcbb41/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-linear-prediction-observation-cutoff.md",
+      "identity_check": "Exact blob and size in fetched complete Git tree",
+      "read_depth": "root read all six files in full. Bond reviewer read complete linear-prediction cutoff and polynomial main texts and independently checked BO and the needed primary inputs. No complete reading of the unlisted LP/GF companion reviews is claimed.",
+      "adopted_scope": "Original microscopic Gaussian observation, finite plane projection and prior cutoff comparison. BO independently derives Hermite risk and actual Gamma-normalized graded finite-box cutoff. All six sources are unit 3.3.3, correcting the draft attribution.",
+      "own_records": [
+        "work/boundary-observation-clock.md",
+        "work/review-boundary-observation-clock.md"
+      ]
+    },
+    {
+      "id": "boundary_clock:markov-gaussian-observation.md",
+      "group": "boundary_clock",
+      "repository": "ACACIA0047/ising-model",
+      "commit": "52d694c8b02206c991d8d7483f129b8eeddcbb41",
+      "tree": "26904c06ece3cefc0dfe868f48223c363ff3e292",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/markov-gaussian-observation.md",
+      "git_blob": "be79080b5aa80c42cdb35a0bc9a92ea74087428b",
+      "bytes": 30717,
+      "url": "https://github.com/ACACIA0047/ising-model/blob/52d694c8b02206c991d8d7483f129b8eeddcbb41/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/markov-gaussian-observation.md",
+      "identity_check": "Exact blob and size in fetched complete Git tree",
+      "read_depth": "root read all six files in full. Bond reviewer read complete linear-prediction cutoff and polynomial main texts and independently checked BO and the needed primary inputs. No complete reading of the unlisted LP/GF companion reviews is claimed.",
+      "adopted_scope": "Original microscopic Gaussian observation, finite plane projection and prior cutoff comparison. BO independently derives Hermite risk and actual Gamma-normalized graded finite-box cutoff. All six sources are unit 3.3.3, correcting the draft attribution.",
+      "own_records": [
+        "work/boundary-observation-clock.md",
+        "work/review-boundary-observation-clock.md"
+      ]
+    },
+    {
+      "id": "boundary_clock:polynomial-boundary-observation.md",
+      "group": "boundary_clock",
+      "repository": "ACACIA0047/ising-model",
+      "commit": "52d694c8b02206c991d8d7483f129b8eeddcbb41",
+      "tree": "26904c06ece3cefc0dfe868f48223c363ff3e292",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/polynomial-boundary-observation.md",
+      "git_blob": "faa3f5f14465c05e5c1ebc72b6a4305efb233c95",
+      "bytes": 11876,
+      "url": "https://github.com/ACACIA0047/ising-model/blob/52d694c8b02206c991d8d7483f129b8eeddcbb41/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/polynomial-boundary-observation.md",
+      "identity_check": "Exact blob and size in fetched complete Git tree",
+      "read_depth": "root read all six files in full. Bond reviewer read complete linear-prediction cutoff and polynomial main texts and independently checked BO and the needed primary inputs. No complete reading of the unlisted LP/GF companion reviews is claimed.",
+      "adopted_scope": "Original microscopic Gaussian observation, finite plane projection and prior cutoff comparison. BO independently derives Hermite risk and actual Gamma-normalized graded finite-box cutoff. All six sources are unit 3.3.3, correcting the draft attribution.",
+      "own_records": [
+        "work/boundary-observation-clock.md",
+        "work/review-boundary-observation-clock.md"
+      ]
+    },
+    {
+      "id": "boundary_clock:review-polynomial-boundary-observation.md",
+      "group": "boundary_clock",
+      "repository": "ACACIA0047/ising-model",
+      "commit": "52d694c8b02206c991d8d7483f129b8eeddcbb41",
+      "tree": "26904c06ece3cefc0dfe868f48223c363ff3e292",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-polynomial-boundary-observation.md",
+      "git_blob": "713648194517e0745aaf92c140874762dd9b61f3",
+      "bytes": 15160,
+      "url": "https://github.com/ACACIA0047/ising-model/blob/52d694c8b02206c991d8d7483f129b8eeddcbb41/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-polynomial-boundary-observation.md",
+      "identity_check": "Exact blob and size in fetched complete Git tree",
+      "read_depth": "root read all six files in full. Bond reviewer read complete linear-prediction cutoff and polynomial main texts and independently checked BO and the needed primary inputs. No complete reading of the unlisted LP/GF companion reviews is claimed.",
+      "adopted_scope": "Original microscopic Gaussian observation, finite plane projection and prior cutoff comparison. BO independently derives Hermite risk and actual Gamma-normalized graded finite-box cutoff. All six sources are unit 3.3.3, correcting the draft attribution.",
+      "own_records": [
+        "work/boundary-observation-clock.md",
+        "work/review-boundary-observation-clock.md"
+      ]
+    },
+    {
+      "id": "mid_erasure_variation:plane-erasure-prediction.md",
+      "group": "mid_erasure_variation",
+      "repository": "ACACIA0047/ising-model",
+      "commit": "240b360649f468716071ad53cf954038372e038c",
+      "tree": "60d87bac28f60e200ad411f4d2e266ce4e7ed1ec",
+      "path": "research/critical-3d-ising-conformal-limit-2/msg/plane-erasure-prediction.md",
+      "git_blob": "c3d27434ab2d4ad7bb91d3eaa2633e26bb521464",
+      "bytes": 22086,
+      "url": "https://github.com/ACACIA0047/ising-model/blob/240b360649f468716071ad53cf954038372e038c/research/critical-3d-ising-conformal-limit-2/msg/plane-erasure-prediction.md",
+      "identity_check": "Exact blob and size in fetched complete Git tree",
+      "read_depth": "root read all four files in full and recomputed the displayed finite predictor, increment and rooted quartic/variation formulas.",
+      "adopted_scope": "Updates previous erasure-prediction and vacuum-clock evidence. Selected-scale and spatial mixed-response historical inputs are retained as stated, not fully re-audited. Compact-source variation is not silently extended to a different clock or source.",
+      "own_records": [
+        "work/late-batch-9-refresh.md"
+      ]
+    },
+    {
+      "id": "mid_erasure_variation:plane-erasure-prediction-review.md",
+      "group": "mid_erasure_variation",
+      "repository": "ACACIA0047/ising-model",
+      "commit": "240b360649f468716071ad53cf954038372e038c",
+      "tree": "60d87bac28f60e200ad411f4d2e266ce4e7ed1ec",
+      "path": "research/critical-3d-ising-conformal-limit-2/msg/plane-erasure-prediction-review.md",
+      "git_blob": "0b25145441bcbbe575312bd64f75b94a73a4066c",
+      "bytes": 9262,
+      "url": "https://github.com/ACACIA0047/ising-model/blob/240b360649f468716071ad53cf954038372e038c/research/critical-3d-ising-conformal-limit-2/msg/plane-erasure-prediction-review.md",
+      "identity_check": "Exact blob and size in fetched complete Git tree",
+      "read_depth": "root read all four files in full and recomputed the displayed finite predictor, increment and rooted quartic/variation formulas.",
+      "adopted_scope": "Updates previous erasure-prediction and vacuum-clock evidence. Selected-scale and spatial mixed-response historical inputs are retained as stated, not fully re-audited. Compact-source variation is not silently extended to a different clock or source.",
+      "own_records": [
+        "work/late-batch-9-refresh.md"
+      ]
+    },
+    {
+      "id": "mid_erasure_variation:plane-clearing-variation.md",
+      "group": "mid_erasure_variation",
+      "repository": "ACACIA0047/ising-model",
+      "commit": "240b360649f468716071ad53cf954038372e038c",
+      "tree": "60d87bac28f60e200ad411f4d2e266ce4e7ed1ec",
+      "path": "research/critical-3d-ising-conformal-limit-2/msg/plane-clearing-variation.md",
+      "git_blob": "35959933d88594eedba15bcfaa181e128930151d",
+      "bytes": 13226,
+      "url": "https://github.com/ACACIA0047/ising-model/blob/240b360649f468716071ad53cf954038372e038c/research/critical-3d-ising-conformal-limit-2/msg/plane-clearing-variation.md",
+      "identity_check": "Exact blob and size in fetched complete Git tree",
+      "read_depth": "root read all four files in full and recomputed the displayed finite predictor, increment and rooted quartic/variation formulas.",
+      "adopted_scope": "Updates previous erasure-prediction and vacuum-clock evidence. Selected-scale and spatial mixed-response historical inputs are retained as stated, not fully re-audited. Compact-source variation is not silently extended to a different clock or source.",
+      "own_records": [
+        "work/late-batch-9-refresh.md"
+      ]
+    },
+    {
+      "id": "mid_erasure_variation:plane-clearing-variation-review.md",
+      "group": "mid_erasure_variation",
+      "repository": "ACACIA0047/ising-model",
+      "commit": "240b360649f468716071ad53cf954038372e038c",
+      "tree": "60d87bac28f60e200ad411f4d2e266ce4e7ed1ec",
+      "path": "research/critical-3d-ising-conformal-limit-2/msg/plane-clearing-variation-review.md",
+      "git_blob": "030ddaf9242d73731d0512066947c3c374cdc5ec",
+      "bytes": 7282,
+      "url": "https://github.com/ACACIA0047/ising-model/blob/240b360649f468716071ad53cf954038372e038c/research/critical-3d-ising-conformal-limit-2/msg/plane-clearing-variation-review.md",
+      "identity_check": "Exact blob and size in fetched complete Git tree",
+      "read_depth": "root read all four files in full and recomputed the displayed finite predictor, increment and rooted quartic/variation formulas.",
+      "adopted_scope": "Updates previous erasure-prediction and vacuum-clock evidence. Selected-scale and spatial mixed-response historical inputs are retained as stated, not fully re-audited. Compact-source variation is not silently extended to a different clock or source.",
+      "own_records": [
+        "work/late-batch-9-refresh.md"
+      ]
+    },
+    {
+      "id": "mid_cover_selection:retained-cover-growth.md",
+      "group": "mid_cover_selection",
+      "repository": "ACACIA0047/ising-model",
+      "commit": "240b360649f468716071ad53cf954038372e038c",
+      "tree": "60d87bac28f60e200ad411f4d2e266ce4e7ed1ec",
+      "path": "research/critical-3d-ising-conformal-limit-2/msg/retained-cover-growth.md",
+      "git_blob": "cd477d2c2d086f8e88d25ea2d458739b6aa86c3b",
+      "bytes": 12010,
+      "url": "https://github.com/ACACIA0047/ising-model/blob/240b360649f468716071ad53cf954038372e038c/research/critical-3d-ising-conformal-limit-2/msg/retained-cover-growth.md",
+      "identity_check": "Exact blob and size in fetched complete Git tree",
+      "read_depth": "plane task read all four files in full, recomputed the retained-tree recurrence, environment factor and selection bounds, and compared the previously adopted plane proof portions. Root read the resulting reconstruction and integrated its explicit scope. GP reviewer also read the two updated plane files.",
+      "adopted_scope": "Every fixed termwise cover constant fails; global averaged comparison remains open. Compact-source selection motivates the separately proved full-Gaussian GP extension. Old plane proof through (16) and ordered/source portions unchanged; no fresh audit of the cited global forest 1+t estimate.",
+      "own_records": [
+        "work/late-batch-9-refresh.md",
+        "work/gaussian-plane-selection.md",
+        "work/review-gaussian-plane-selection.md"
+      ]
+    },
+    {
+      "id": "mid_cover_selection:retained-cover-growth-review.md",
+      "group": "mid_cover_selection",
+      "repository": "ACACIA0047/ising-model",
+      "commit": "240b360649f468716071ad53cf954038372e038c",
+      "tree": "60d87bac28f60e200ad411f4d2e266ce4e7ed1ec",
+      "path": "research/critical-3d-ising-conformal-limit-2/msg/retained-cover-growth-review.md",
+      "git_blob": "bfbd2014a8d364e39b844c184dc79df475cd284d",
+      "bytes": 7583,
+      "url": "https://github.com/ACACIA0047/ising-model/blob/240b360649f468716071ad53cf954038372e038c/research/critical-3d-ising-conformal-limit-2/msg/retained-cover-growth-review.md",
+      "identity_check": "Exact blob and size in fetched complete Git tree",
+      "read_depth": "plane task read all four files in full, recomputed the retained-tree recurrence, environment factor and selection bounds, and compared the previously adopted plane proof portions. Root read the resulting reconstruction and integrated its explicit scope. GP reviewer also read the two updated plane files.",
+      "adopted_scope": "Every fixed termwise cover constant fails; global averaged comparison remains open. Compact-source selection motivates the separately proved full-Gaussian GP extension. Old plane proof through (16) and ordered/source portions unchanged; no fresh audit of the cited global forest 1+t estimate.",
+      "own_records": [
+        "work/late-batch-9-refresh.md",
+        "work/gaussian-plane-selection.md",
+        "work/review-gaussian-plane-selection.md"
+      ]
+    },
+    {
+      "id": "mid_cover_selection:plane-vacuum-clearing.md",
+      "group": "mid_cover_selection",
+      "repository": "ACACIA0047/ising-model",
+      "commit": "240b360649f468716071ad53cf954038372e038c",
+      "tree": "60d87bac28f60e200ad411f4d2e266ce4e7ed1ec",
+      "path": "research/critical-3d-ising-conformal-limit-2/msg/plane-vacuum-clearing.md",
+      "git_blob": "e39f83ea54d14ea2c8072afc47f96e87500d5aed",
+      "bytes": 36036,
+      "url": "https://github.com/ACACIA0047/ising-model/blob/240b360649f468716071ad53cf954038372e038c/research/critical-3d-ising-conformal-limit-2/msg/plane-vacuum-clearing.md",
+      "identity_check": "Exact blob and size in fetched complete Git tree",
+      "read_depth": "plane task read all four files in full, recomputed the retained-tree recurrence, environment factor and selection bounds, and compared the previously adopted plane proof portions. Root read the resulting reconstruction and integrated its explicit scope. GP reviewer also read the two updated plane files.",
+      "adopted_scope": "Every fixed termwise cover constant fails; global averaged comparison remains open. Compact-source selection motivates the separately proved full-Gaussian GP extension. Old plane proof through (16) and ordered/source portions unchanged; no fresh audit of the cited global forest 1+t estimate.",
+      "own_records": [
+        "work/late-batch-9-refresh.md",
+        "work/gaussian-plane-selection.md",
+        "work/review-gaussian-plane-selection.md"
+      ]
+    },
+    {
+      "id": "mid_cover_selection:plane-vacuum-clearing-review.md",
+      "group": "mid_cover_selection",
+      "repository": "ACACIA0047/ising-model",
+      "commit": "240b360649f468716071ad53cf954038372e038c",
+      "tree": "60d87bac28f60e200ad411f4d2e266ce4e7ed1ec",
+      "path": "research/critical-3d-ising-conformal-limit-2/msg/plane-vacuum-clearing-review.md",
+      "git_blob": "fd4ba969ad4997a03efcac111257d45c693eabc5",
+      "bytes": 26984,
+      "url": "https://github.com/ACACIA0047/ising-model/blob/240b360649f468716071ad53cf954038372e038c/research/critical-3d-ising-conformal-limit-2/msg/plane-vacuum-clearing-review.md",
+      "identity_check": "Exact blob and size in fetched complete Git tree",
+      "read_depth": "plane task read all four files in full, recomputed the retained-tree recurrence, environment factor and selection bounds, and compared the previously adopted plane proof portions. Root read the resulting reconstruction and integrated its explicit scope. GP reviewer also read the two updated plane files.",
+      "adopted_scope": "Every fixed termwise cover constant fails; global averaged comparison remains open. Compact-source selection motivates the separately proved full-Gaussian GP extension. Old plane proof through (16) and ordered/source portions unchanged; no fresh audit of the cited global forest 1+t estimate.",
+      "own_records": [
+        "work/late-batch-9-refresh.md",
+        "work/gaussian-plane-selection.md",
+        "work/review-gaussian-plane-selection.md"
+      ]
+    }
+  ],
+  "primary_sources": [
+    {
+      "id": "ADC_v4",
+      "url": "https://arxiv.org/html/1912.07973v4",
+      "reference": "Aizenman–Duminil-Copin, Marginal triviality of the scaling limits of critical 4D Ising and phi4 models, arXiv:1912.07973v4",
+      "read_scope": "Augmentation author reopened finite switching (3.11), augmentation (3.13), Lemma A.1 through (A.7). Root/bond reopened Theorem 5.6, Corollary 5.8 and the required infrared statements. Statements and finite proof inputs were checked, not a whole-paper audit.",
+      "dimension_scope": "Finite switching is graph-general. Sliding infrared statement used in d>2; Corollary 5.8 as stated d>=1. No transfer of the paper's four-dimensional triviality theorem to d=3.",
+      "status": "Adopted only the named valid inputs. Arbitrary-finite-graph literal all-order spectator reading of (6.44) remains withdrawn."
+    },
+    {
+      "id": "DSS_v3",
+      "url": "https://arxiv.org/html/2107.09243v3",
+      "reference": "Ding–Song–Sun, A new correlation inequality for Ising models with external fields, arXiv:2107.09243v3",
+      "read_scope": "Root and bond checked Theorem 1.1 and Corollary 1.3 in the primary text.",
+      "dimension_scope": "Finite ferromagnetic arbitrary-field covariance comparison, including pinning. It is not a critical mixing-rate theorem.",
+      "status": "Used for the explicitly described original microscopic observation posterior."
+    },
+    {
+      "id": "FKG_1971",
+      "url": "https://math.bme.hu/~balint/oktatas/perkolacio/percolation_papers/fortuin_kasteleyn_ginibre.pdf",
+      "reference": "Fortuin–Kasteleyn–Ginibre, Correlation inequalities on some partially ordered sets, Commun. Math. Phys. 22 (1971), 89–103",
+      "read_scope": "Bond and augmentation read the primary association statement and checked the finite Ising lattice condition. The four-function oscillation covariance bound is independently proved in CL.",
+      "dimension_scope": "Association on finite ferromagnets and free exhaustion; no strong spatial mixing is assumed.",
+      "status": "Adopted association only."
+    },
+    {
+      "id": "AKPS_v1",
+      "url": "https://arxiv.org/html/1809.03187v1",
+      "reference": "Adamczak–Kotowski–Polaczyk–Strzelecki, arXiv:1809.03187v1",
+      "read_scope": "Bond screened section 2.1, (2.1)/(2.3), Theorem 2.2 and quadratic Example 2.5; augmentation independently checked the critical row-sum obstruction.",
+      "dimension_scope": "The required Dobrushin contraction has interior row sum 6 beta_c > 1 for the stated NN convention.",
+      "status": "Not adopted: its concentration hypothesis is unavailable at the prescribed critical point. This is an applicability failure, not a counterexample to every specialized quadratic estimate."
+    },
+    {
+      "id": "Lawler_Limic_SRW",
+      "url": "https://www.math.uchicago.edu/~lawler/srwbook.pdf",
+      "reference": "Lawler–Limic, Random Walk: A Modern Introduction, author PDF",
+      "read_scope": "Plane read Theorem 4.3.1 statement and beginning of proof, and Proposition 6.5.5/(6.33) complete statement and proof. Root directly reopened and verified both named statements; no full-book audit.",
+      "dimension_scope": "Transient d>=3 walk, specialized to the standard d=3 Green kernel. The charge constraint is imposed at all ambient vertices.",
+      "status": "Used for the normalized random-walk-capacity packing obstruction in PC16–PC17."
+    }
+  ],
+  "own_fixed_inputs": [
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/gaussian-linear-heat.md",
+      "commit": "52d694c8b02206c991d8d7483f129b8eeddcbb41",
+      "git_blob": "69d3fdd2268db928b815f1b003e0f630e01c5d3d",
+      "bytes": 18052,
+      "url": "https://github.com/ACACIA0047/ising-model/blob/52d694c8b02206c991d8d7483f129b8eeddcbb41/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/gaussian-linear-heat.md",
+      "scope": "PC reread Gaussian-linear-heat sections 2–4 and reconstructed the full-source estimates; own historical HQ, Gamma compactness, current and boundary inputs remain individually identified in each main/review."
+    }
+  ],
+  "concurrent_changed_paths": [
+    {
+      "path": "research/critical-3d-ising-conformal-limit-2/msg/plane-clearing-variation-review.md",
+      "before": null,
+      "after": "030ddaf9242d73731d0512066947c3c374cdc5ec",
+      "size": 7282
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-2/msg/plane-clearing-variation.md",
+      "before": null,
+      "after": "35959933d88594eedba15bcfaa181e128930151d",
+      "size": 13226
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-2/msg/plane-erasure-prediction-review.md",
+      "before": null,
+      "after": "0b25145441bcbbe575312bd64f75b94a73a4066c",
+      "size": 9262
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-2/msg/plane-erasure-prediction.md",
+      "before": null,
+      "after": "c3d27434ab2d4ad7bb91d3eaa2633e26bb521464",
+      "size": 22086
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-2/msg/plane-vacuum-clearing-review.md",
+      "before": "5f6f2580e8dde75f882b05ea65cf7d6cfb42ddd4",
+      "after": "fd4ba969ad4997a03efcac111257d45c693eabc5",
+      "size": 26984
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-2/msg/plane-vacuum-clearing.md",
+      "before": "95701e60d411ed64ac482d9213d94ff70e9ca154",
+      "after": "e39f83ea54d14ea2c8072afc47f96e87500d5aed",
+      "size": 36036
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-2/msg/research-direction.md",
+      "before": "34ed4aa0b7eec2a37fc3d3c3a23f17f4186aa303",
+      "after": "e1e8e108abb70eae56642376e69bba90ac9c70b0",
+      "size": 196674
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-2/msg/retained-cover-growth-review.md",
+      "before": null,
+      "after": "bfbd2014a8d364e39b844c184dc79df475cd284d",
+      "size": 7583
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-2/msg/retained-cover-growth.md",
+      "before": null,
+      "after": "cd477d2c2d086f8e88d25ea2d458739b6aa86c3b",
+      "size": 12010
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-2/output/status.md",
+      "before": "9ba82b0ad2e341fd99e43bd2e6b1f76c3b40fec3",
+      "after": "eec90a9228bb7a372ff590bfa506036ddb8ff430",
+      "size": 103630
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/ENTRY.md",
+      "before": "b16cfdcaac29557693fdecfaa69be72c0c574a7d",
+      "after": "cc4f700fe3a0dc23122a011097b8e453295b3709",
+      "size": 5930
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/README.md",
+      "before": "f9e4d68b528333a556aaf067682aff7c1400dbe8",
+      "after": "c92655a3b15454b097eefbe9af1c7a2d4c2ca2f7",
+      "size": 86425
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/concurrent-refresh-272d7a69.md",
+      "before": null,
+      "after": "9402ee1df997a5a27d0f8702d79eaca97eb3b017",
+      "size": 14746
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/concurrent-refresh-52d694c8.md",
+      "before": null,
+      "after": "0202c0b78d934cc9333320afb41d7c5a15dd7b2c",
+      "size": 13580
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/output/continuation-2026-10-07.md",
+      "before": null,
+      "after": "1d647bf09637fc5096c98aa2fb4983149b71f668",
+      "size": 21932
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/output/continuation-publication-2026-10-07.json",
+      "before": null,
+      "after": "297627519bbd7bfa25ea2911d5f1665ba1dca214",
+      "size": 26935
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/output/status.md",
+      "before": "556b3f8caffd8c69fbee5d7f8aa1be2aa5ca2200",
+      "after": "baccd6de98254c8a37aeeea9e4b5377aff8f2ace",
+      "size": 200996
+    }
+  ],
+  "corrections": [
+    "BO draft attribution of the six boundary files corrected from unit 3.3.5 to 3.3.3; their blob identities were unchanged.",
+    "Gaussian expectation uses the forward heat operator; the unbiased polynomial estimator uses its inverse.",
+    "The contact residual is a weighted sum of bounded finite-neighbor functions, not a single finite-range function of the whole lattice.",
+    "Full-Gaussian contact-count bias is all-scale; uniform mark-hit/concave selection requires the pinned selected-scale contact quantile.",
+    "The old literal ADC spectator-cumulant statement remains withdrawn; only the separately repaired pairing/Lee–Yang bounds are used."
+  ],
+  "validation_scope": "Two new rational finite checkers sum all integer-current multiplicities analytically. Both were independently read and rerun from temporary copies with exact result readback; old closed enumerations were not rerun. Mathematical infinite-scale statements are certified only within their written analytic proofs and reviews, not by these calculations.",
+  "publication_policy": "This source index is a fixed mathematical-batch record. Later publication-time metadata and forum receipt are separate. Prior mathematical manifests and receipts are not rewritten."
+}

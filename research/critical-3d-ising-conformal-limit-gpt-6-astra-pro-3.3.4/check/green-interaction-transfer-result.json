@@ -1,0 +1,191 @@
+{
+  "status": "PASS",
+  "arithmetic": "exact rational",
+  "internal_current": "all multiplicities summed into zero, positive even, odd",
+  "ghost_coefficients": "exact through six legs; factorial Taylor coefficients",
+  "model": [
+    {
+      "graph": "path",
+      "vertices": 4,
+      "exp_coupling": [
+        [
+          0,
+          1,
+          "2"
+        ],
+        [
+          1,
+          2,
+          "3/2"
+        ],
+        [
+          2,
+          3,
+          "5/4"
+        ]
+      ],
+      "source": [
+        "1",
+        "2",
+        "1",
+        "3"
+      ],
+      "positive_variance_states": 15,
+      "activity_contractions": 45,
+      "endpoint_submeasure_records": 196,
+      "delta": "144081413/265242757",
+      "history": [
+        {
+          "m": 2,
+          "T_m": "121161344/265242757",
+          "endpoint_TV": "1640886427587/3157715022085",
+          "common_mass_defect": "144081413/265242757"
+        },
+        {
+          "m": 3,
+          "T_m": "796603576320/15575319933797",
+          "endpoint_TV": "1113623971019/1198101533369",
+          "common_mass_defect": "14778716357477/15575319933797"
+        }
+      ]
+    },
+    {
+      "graph": "triangle",
+      "vertices": 3,
+      "exp_coupling": [
+        [
+          0,
+          1,
+          "2"
+        ],
+        [
+          1,
+          2,
+          "3/2"
+        ],
+        [
+          2,
+          0,
+          "5/4"
+        ]
+      ],
+      "source": [
+        "1",
+        "2",
+        "1"
+      ],
+      "positive_variance_states": 7,
+      "activity_contractions": 21,
+      "endpoint_submeasure_records": 60,
+      "delta": "341/400",
+      "history": [
+        {
+          "m": 2,
+          "T_m": "59/400",
+          "endpoint_TV": "35730893/47600000",
+          "common_mass_defect": "341/400"
+        },
+        {
+          "m": 3,
+          "T_m": "189/25000",
+          "endpoint_TV": "62971/64000",
+          "common_mass_defect": "24811/25000"
+        }
+      ]
+    },
+    {
+      "graph": "disconnected_zero_source",
+      "vertices": 4,
+      "exp_coupling": [
+        [
+          0,
+          1,
+          "2"
+        ],
+        [
+          2,
+          3,
+          "3/2"
+        ]
+      ],
+      "source": [
+        "1",
+        "0",
+        "2",
+        "1"
+      ],
+      "positive_variance_states": 14,
+      "activity_contractions": 42,
+      "endpoint_submeasure_records": 24,
+      "delta": "3121/4802",
+      "history": [
+        {
+          "m": 2,
+          "T_m": "1681/4802",
+          "endpoint_TV": "3021/4802",
+          "common_mass_defect": "3121/4802"
+        },
+        {
+          "m": 3,
+          "T_m": "5616/117649",
+          "endpoint_TV": "111058/117649",
+          "common_mass_defect": "112033/117649"
+        }
+      ]
+    },
+    {
+      "graph": "six_independent_spins",
+      "vertices": 6,
+      "exp_coupling": [],
+      "source": [
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1"
+      ],
+      "positive_variance_states": 63,
+      "activity_contractions": 189,
+      "endpoint_submeasure_records": 150,
+      "delta": "1/6",
+      "history": [
+        {
+          "m": 2,
+          "T_m": "5/6",
+          "endpoint_TV": "1/6",
+          "common_mass_defect": "1/6"
+        },
+        {
+          "m": 3,
+          "T_m": "5/9",
+          "endpoint_TV": "4/9",
+          "common_mass_defect": "4/9"
+        }
+      ]
+    }
+  ],
+  "fixed_coupling_path_obstruction": [
+    {
+      "length": 1,
+      "activity_ratio": "4"
+    },
+    {
+      "length": 2,
+      "activity_ratio": "17/3"
+    },
+    {
+      "length": 3,
+      "activity_ratio": "76/9"
+    },
+    {
+      "length": 4,
+      "activity_ratio": "353/27"
+    }
+  ],
+  "three_pair_law_distinction": {
+    "accepted_density": "256/625",
+    "three_current_avoidance": "4096/15625"
+  },
+  "scope": "Finite graph calibration only; no critical probability estimate."
+}
