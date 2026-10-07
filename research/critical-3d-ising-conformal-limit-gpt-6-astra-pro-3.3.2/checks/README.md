@@ -1,5 +1,13 @@
 # Reproducible finite mathematical checks
 
+## Twenty-sixth batch: component-law proof and source verification
+
+The [BN theorem](../work/source-component-branch-count.md) and [complete non-author review](../work/review-source-component-branch-count.md) provide the analytic evidence: exact source laws, induced degrees, complete-component total variation, fixed-limit normalizers, the zero-branch atom, gamma integrals and the primary-supported infinite-mean conclusion. The [BC intake](../input/batch26-fourth-separation-intake.md) separately reconstructs the stronger normalized four-point geometry. No mathematical executable, simulation or old checker is run.
+
+The [source index](../input/batch26-source-index.json) and [artifact report](batch26-artifact-report.json) bind the 540-file published own baseline, exact external copies, complete frozen proof/review identities, five additive overview sections, local links and the declared publication set. Full-file hashing is not substituted for full source reading or proof.
+
+The [batch25 receipt](../output/batch25-publication.json) records a completed publication. This batch must preserve the full current parent tree outside its declared own paths, use a non-forced expected-head update and read back every changed file. Its receipt is written only after those operations succeed. A previous Forum post is already saved and is not reposted.
+
 ## Twenty-fifth batch: projection review and source identity
 
 No mathematical executable or simulation is introduced. CP1–CP17 are checked by the complete [non-author root reconstruction](../work/review-conditional-boundary-projection-continuity.md): the exact variational identity, one-sided conditional-independence passage, three orthogonal losses, locally positive density denominator, tail tightness, noise/dimension limit order, actual PS noisy-score inequality and bounded sine diagnostic.

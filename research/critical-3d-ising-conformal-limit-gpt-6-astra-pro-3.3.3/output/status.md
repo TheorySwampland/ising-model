@@ -2,7 +2,91 @@
 
 第一阶段固定接续记录：[九个已发布批次与原始开放前沿](continuation-2026-10-07.md)；[逐批实际父提交、完整树核验和文件哈希](continuation-publication-2026-10-07.json)。[272d7a69 来源核查](../input/concurrent-refresh-272d7a69.md)和 [52d694c8 新批次核查](../input/concurrent-refresh-52d694c8.md)保留各自固定时间的来源及缺口。后续最新结果置于本页前端；以下历史状态与较旧待办以明确的后继证明为准。
 
-更新：2026-10-07 UTC，BC1–BC31 已完整独审通过：实际 Gaussian 四点缺陷在正对数密度的运行纪录尺度上满足全部点对近碰撞上界，并有无任何 pair-diagonal 质量的非零 normalized tempered 四核。BL/PS、CR 及既有条件三次预测结论保持其明确范围。**原始联合问题尚未解决。** 完整题面见 [input/problem.md](../input/problem.md)，七个原有 unit 的接续核对见[只读记录](../input/resume-2026-10-07.md)，新来源和并发 main 边界见[本批来源核查](../input/fourth-separation-source-audit.md)。其他 unit 地位平等且只读，结论依假设、证明与固定来源判断。
+更新：2026-10-07 UTC，WD1–WD11与DC1–DC11已完整独审：原四源响应的显式逐边优化和原双电流避免连接表示，以及(P)、p>1下全平面优化证书的消失上限；非均匀入口准确归属defect CA1，实际响应正下界仍缺。FC完整三次上界、EP逐记录障碍、BC分离和BL/PS/CR保留原范围。**原始联合问题尚未解决。** 完整题面见[input/problem.md](../input/problem.md)，七个原有unit接续见[只读记录](../input/resume-2026-10-07.md)，本批[来源和已尝试桥](../input/local-response-source-audit.md)及[条件边界新缺口](../input/conditional-boundary-intake-0114906b.md)已归档。其他unit地位平等且只读。
+
+## 最新原始响应结果：逐边优化与整个平面的预算限制
+
+[WD1–WD11](../work/weighted-dilution-local-budget.md)及[全文独审](../work/review-weighted-dilution-local-budget.md)保持同一原图、四个固定非负分离源和所有原方差。其非均匀稀释入口已由defect unit的CA1更强覆盖，准确归属后继续推出
+
+\[
+D=-\kappa(M_1,M_2,M_3,M_4)\ge\sum_e\Psi(a_e,r_e),\qquad
+\Psi(a,r)=\max_{0\le t\le1}(2at-2rt^2).
+\]
+
+这里a_e为实际能量响应系数，r_e为对称非负误差行和。最高值是a²/(2r)或2a−2r，r=0取2a；优化无需误差矩阵半正定，并支配最优均匀稀释证书。四张量正性给原支配源δ_w≥12ΣΨ/V_w²。需要的新格点输入仍是该和的正确尺度正下界。
+
+WD另将原能量响应精确写成两项分别带源的原双电流不连接概率，连接判断保留所有分量。微观键的两个端点融合时，这个源平均目前没有所需正下界；既有增广电流交叉或除以B_N后的分离不能直接代替它。
+
+[DC1–DC11](../work/dilution-window-dimension-budget.md)与[全文独审](../work/review-dilution-window-dimension-budget.md)假设(P)：G≤C(1+r)^(−p)、1<p<2，以固定b_a=c a^(3−p/2)和四个固定紧源给
+
+\[
+\sup_{E\text{ finite planar}}W_a(E)\le Ca^{2p-2},\qquad
+\sup_{E\text{ finite bulk}}W_a(E)\le Ca^{2p-3}.
+\]
+
+即使平面位置随a变化、有限窗口任意增长和独立概率逐边优化，平面证书也因p>1趋零。更强CA1允许的幅度／端点最大值只增加固定常数。bulk在p>3/2时由此迫零，其他范围未迫零。规范化证书的结论另需相同序列liminf V_a>0；(P)本身不提供该条件。所有式子仅上界下界证书，实际D、Binder及其他平面方法未被上界或否定。
+
+[完整来源与桥接记录](../input/local-response-source-audit.md)保留f374七份peer全文intake及每位读者的真实范围。两个直接桥已明确不足：BC精确重复点质量只回推出较弱Binder幂下界；DSS fixed-pair PSD给的真实局部ratio-gradient响应下界在(P/R)下总量也趋零。原始正幅度、完整后验高次数尾、固定纯幂场F和SCT均仍待新输入。
+
+## 最新实际预测结果：完整原 bulk mask 的全部三次上界
+
+[FC1–FC25](../work/full-mask-cubic-upper-budget.md)与[全文独审](../work/review-full-mask-cubic-upper-budget.md)控制原三维 bulk Gaussian 独立观测集合上的全部三次预测。令 λ_N=(G*w_N)(0)，原观察概率为 π_x=(αw_N(x)/λ_N)/(1+αw_N(x)/λ_N)。对每个实际 mask 分别优化，允许系数任意依赖其完整几何；对任意确定性非负ℓ¹线性目标X，
+
+\[
+0\le\mathcal Q_{\le3,N,\alpha}(X)-\mathcal Q_{\le1,N,\alpha}(X)
+\le C\alpha^3 EX^2,
+\qquad N\ge N_0,\quad N/\lambda_N\le\alpha\le\alpha_0.
+\]
+
+这覆盖所有充分大的实N，常数不依赖目标系数。α_N=N^(−1/4)最终处于该区间，因而完整增益≤CN^(−3/4)EX²。无需两点幂律、Riesz极限或Binder率；原实际IR、χ增长、Gaussian势比较等已审输入保留精确来源。
+
+关键的原mask平均不是只有一个三阶项：
+
+\[
+E_{\mathscr B}\|(G_{\mathscr B}-I)F_{\mathscr B}\|^2
+\le(\kappa^3+\beta_{\rm row}\kappa)EX^2,\qquad
+\kappa\le\alpha,\quad\beta_{\rm row}\le C\alpha N/\lambda_N.
+\]
+
+重复指标产生真实的Bernoulli方差项，恰好解释强度下限。完整三次Schur补由既有TC控制，带符号回归的正系数包络使其可由该行平方控制；未强制点的CG好事件给原mask坏事件O(α³)预算。全程直接比较同一个完整mask中的投影，不需要从删除后验损失转移次数最优值。
+
+对于原方差规范Gaussian自源，结合同行CG/CM的指定三次方向可得
+
+\[
+c\alpha^3B_N^2\le\mathfrak G_{N,\alpha}
+\le\mathcal Q_{\le3,N,\alpha}-\mathcal Q_{\le1,N,\alpha}
+\le C\alpha^3.
+\]
+
+左侧保留其Binder-rate前提；右侧不是相对B_N²上界。有限外盒→固定尺度ℓ¹源→观测窗口→全实尺度的次序完整保留。原完整非线性posterior的O(α²)界没有据此改成O(α³)，更高次数尾、任意小强度的一致三次界、实际正B_N和原F/SCT仍未证明。
+
+[CG/RT与CM完整来源intake](../input/full-cubic-source-audit.md)和[精确manifest](../input/full-cubic-source-manifest.json)已归档。[同期条件边界来源核查](../input/conditional-boundary-intake-0114906b.md)进一步区分：BL保留完整声明目标的后验，却仍需retained record到固定有限加噪坐标的真实逼近，才能传递所需条件Markov信息。FC只处理三次部分，未预支该下一步。
+
+## 最新电流结果：固定耦合的真实分隔面与剩余平均预算
+
+[EP1–EP23](../work/separating-cycle-port-obstruction.md)及[全文独审](../work/review-separating-cycle-port-obstruction.md)在实际三维临界模型中，完整保留原 sourced-plus-vacuum 分量律、全部源端点和外部配分函数。将一个长环置于原坐标平面，两条法向树枝载有固定光滑宏观正源。若 A_uv、A_up、A_vp、A_p 是同一完整支撑 S 的原电流端点权重和，则
+
+\[
+\frac{A_{uv}A_p}{A_{up}A_{vp}}=\frac{n}{R_n},
+\qquad
+1\le R_n\longrightarrow\frac{(1+t)^2}{t(1-t)},
+\quad t=\tanh\beta_c.
+\]
+
+因此没有适用于全部原始分量的固定常数树型 port 比较。这里的查询集是真正分隔面，耦合固定，源形状固定；共同 current 着色和一般环公式保留同期 CS 的已发表归属。
+
+实际诱导图可取环长 n_R=4⌊R^(1/4)⌋、法向树枝长度4R。沿既有 SQ 选定半径，原清理参数满足 T_R a_R n_R=O(R^(−55/224))。每隔三个轴点加一个叶片后，仍有同一无界比值，诱导分支密度趋于1/4，因而属于 LB 的高分支剩余类。然而这仅描述一组指定记录：若 e_R 为该 unicyclic 支撑边数，则
+
+\[
+Q_{uv}(C=S_R)\le C R^{-9/2}\kappa^{e_R},\qquad
+E_{Q_p}[L_{uv}\log_+L_{uv};C=S_R]
+\le C_L R^{-7/2}\kappa^{e_R},
+\quad \kappa=t(1-t^2)^4<1.
+\]
+
+精确外部 collar、原 normalizers 和有限盒→固定半径自由态顺序支撑这些界；所列低矩也趋零。高分支成员身份不能升级为该记录的宏观概率，逐记录比较的失败也不能否定原平均熵充分条件。
+
+[76bb/e539 两次完整 intake 与来源边界](../input/component-entropy/README.md)明确区分：既有 HE 充分 entropy 条件、LM straight-family、CS 共同公式、LB 低分支原预算和 CC 接触计数投影。剩余任务仍是原高分支 count subdensity 的平均率，或另一条保留原源的响应预算。独立检查覆盖570个精确环核元素及6个实际诱导图，脚本和输出均保存；它们补充一般证明。此批没有取得实际正 B_N、原完整场 F 或 SCT。
 
 ## 最新实际四点结果：正密度尺度上的全部点对分离
 

@@ -1,0 +1,185 @@
+{
+  "unit": "Ising 3.3.3",
+  "date_utc": "2026-10-07",
+  "batch": 33,
+  "preparation_main": "84cedfb2533e6e1cd77379dfbbae4afabcc02dd3",
+  "frozen_objects": {
+    "WD": {
+      "path": "audit-mixing/entropy-probe/weighted-dilution-local-budget.md",
+      "bytes": 10513,
+      "lines": 227,
+      "sha256": "506c7f46099cc6b20e0426a1472b385dc735b7638ffd875cc845601425675f88",
+      "blob": "c34a0443a643569176a2f25ee40d757c8db63fb9"
+    },
+    "RWD": {
+      "path": "audit-old/latest41/review-weighted-dilution-local-budget.md",
+      "bytes": 11739,
+      "lines": 96,
+      "sha256": "0f768f248c0aa8b3dac62e0ef6cea15042c0026bff1351a0972ffeab0d69f215",
+      "blob": "09c8ce4d93a4fc8a90e7c2e60e3884bc7a54d3cc"
+    },
+    "DC": {
+      "path": "audit-mixing/entropy-probe/dilution-window-dimension-budget.md",
+      "bytes": 7809,
+      "lines": 181,
+      "sha256": "6ec9fd45cd03b6e87bef454473b37db58216ee40ccac7ee3ecc355cfb44fc4eb",
+      "blob": "fddddca3f76900fb29d9112141b864e085db56f7"
+    },
+    "RDC": {
+      "path": "audit-old/latest41/review-dilution-window-dimension-budget.md",
+      "bytes": 12052,
+      "lines": 111,
+      "sha256": "b33e9bed3d9ced10cd7650e92df1727b62d2698d9fc0d815d3cfd0f7762a84fa",
+      "blob": "f8458b3fec7c0a487ada54c8e65a99bfd6522498"
+    },
+    "F374": {
+      "path": "audit-mixing/entropy-probe/source-audit-f374-response.md",
+      "bytes": 10027,
+      "lines": 183,
+      "sha256": "6176d13c1ea2a7a462febd310a179b07baef74f33b507473507f8239b41acfd1",
+      "blob": "23f2188d28c72fbd287c301894c2947ae855888c"
+    },
+    "BR": {
+      "path": "audit-mixing/entropy-probe/block-separation-response-checkpoint.md",
+      "bytes": 7001,
+      "lines": 164,
+      "sha256": "342aec45f6ec04a1f4150fd5364d2fcba29adf188b623583152245dc225c4e18",
+      "blob": "c64b02589ecf8c3049f25fe9f1006e65592c9a3c"
+    }
+  },
+  "adoption_delta": {
+    "WD": "Opening publication status and defect/CA1 attribution replaced; adoption provenance appended. WD1-WD11 unchanged.",
+    "RWD": "Publication note adds later CA1 attribution correction and frozen identity. Original review unchanged.",
+    "DC": "Opening publication status and defect/CA1 attribution replaced; reviewed RDC6 CA1 ceiling consequence plus adoption provenance appended. DC1-DC11 unchanged.",
+    "RDC": "Publication note and two CR+m -> literal TeX backslash-rm repairs; original mathematics and source audit unchanged."
+  },
+  "RDC_format_repairs": {
+    "original_CR_byte_offsets": [
+      5576,
+      6061
+    ],
+    "original_sha256": "b33e9bed3d9ced10cd7650e92df1727b62d2698d9fc0d815d3cfd0f7762a84fa",
+    "count": 2,
+    "replacement": "CR followed by m -> literal TeX backslash-rm"
+  },
+  "root_complete_reads": [
+    "WD author 227 lines",
+    "RWD independent review 96 lines",
+    "DC author 181 lines",
+    "RDC independent review 111 lines",
+    "f374 intake 183 lines and exact metadata",
+    "BR scope checkpoint 164 lines"
+  ],
+  "root_direct_CA_scope": "Exact f374 CA source lines 1-85: opening, sources and complete dilution refinement CA1-CA2 including deterministic rounding and source-site cancellation. Other six peer proofs not fully reread by root.",
+  "source_investigator_scope": "audit_current_mixing fully read all seven f374 files in the archived intake; audit_old_unit directly checked complete CA dilution refinement in RDC6. RWD1 retains primary LPS and 311-line smooth-bulk source scopes.",
+  "f374_exact_sources": {
+    "ref": "f374f14f1588dfbe447269fb54a6a61a99896505",
+    "sources": [
+      {
+        "path": "work/collective-response-transfer.md",
+        "bytes": 15352,
+        "lines": 273,
+        "sha256": "c69259b6e67e37fa0d172a2240b5000074786eb00557cb3b4de57a8d374e5d8f",
+        "blob": "f6de60cf919603ecba5d9536c538a88cbf82f4fc"
+      },
+      {
+        "path": "work/packet-amplification-budget.md",
+        "bytes": 20188,
+        "lines": 391,
+        "sha256": "f804bd4ac0e5d9378d292959ac946884bf098de9043d249352746a1edc8919be",
+        "blob": "26ec1d30f2ff4909b7597374ba3ad48a12b0ace0"
+      },
+      {
+        "path": "work/allocation-row-budget.md",
+        "bytes": 11075,
+        "lines": 207,
+        "sha256": "81eec5ee81f8781c6971f6964d4cdce66895aa8632d17bbea21db6cd0cd70de9",
+        "blob": "15cd15dc270f2827bc3f274d70307d407eebeab6"
+      },
+      {
+        "path": "work/allocation-dense-model.md",
+        "bytes": 10792,
+        "lines": 310,
+        "sha256": "8156155aca268549caed05f5fc8b3d64790f111cc1128e786358c35426a0bd62",
+        "blob": "f89eb1bd74e53c4f78d57738061fde2b0c41ebfa"
+      },
+      {
+        "path": "work/finite-segment-amplitude.md",
+        "bytes": 10700,
+        "lines": 321,
+        "sha256": "f8308efd83624961db88eba697eda153b5402b81fabf3733b52ef606231631b4",
+        "blob": "96ab849cacf6c328c743b242e0f5af486471f8e0"
+      },
+      {
+        "path": "msg/thermal-response-budget.md",
+        "bytes": 17744,
+        "lines": 326,
+        "sha256": "464e628f34f49999b0dd0ec9b68f58bf44e60becd79f954be44c1641551e2d8d",
+        "blob": "598b137ddc1a00e985b20a1a8b5b84adab17cd7f"
+      },
+      {
+        "path": "msg/collective-route-audit.md",
+        "exact_local_path": "msg/collective-route-audit-exact.md",
+        "bytes": 15773,
+        "lines": 273,
+        "sha256": "f654d8f6f0665fbda2a71e017433ce2c9eceffff715922f4b37eeb7e446f721d",
+        "blob": "0eb2e1f6bbcadf72f2684dada547b680290fa3f1",
+        "raw_cache_note": "Earlier fetch-to-patch cache has one extra terminal LF; retained unchanged."
+      }
+    ]
+  },
+  "smooth_bulk_source": {
+    "ref": "545da60a15bcc9aa5bd01447194c144b2afbd353",
+    "path": "research/critical-3d-ising-conformal-limit-defect/work/smooth-bulk-response.md",
+    "bytes": 18743,
+    "lines": 311,
+    "sha256": "da474c22abd23964c105b8b4dabc876a40de8a7b6fd15e759f5497f76a53090c",
+    "blob": "4572aada6509f7402ae488ee53060e42696040f6"
+  },
+  "archives": [
+    {
+      "path": "input/local-response/source-audit-f374-response.md",
+      "scratch_source": "audit-mixing/entropy-probe/source-audit-f374-response.md",
+      "delta": "Exact byte copy.",
+      "bytes": 10027,
+      "lines": 183,
+      "sha256": "6176d13c1ea2a7a462febd310a179b07baef74f33b507473507f8239b41acfd1",
+      "blob": "23f2188d28c72fbd287c301894c2947ae855888c"
+    },
+    {
+      "path": "input/local-response/refresh-f374/source-metadata.json",
+      "scratch_source": "audit-mixing/entropy-probe/refresh-f374/source-metadata.json",
+      "delta": "Exact byte copy.",
+      "bytes": 1962,
+      "lines": 56,
+      "sha256": "765c012d31b8413d30b4f68f474b35431c6c5a4787cd15c963ef1325e07e0e7c",
+      "blob": "d1ed7909881208a41f59692018fdd24ab92e5ab5"
+    },
+    {
+      "path": "input/local-response/block-separation-response-checkpoint.md",
+      "scratch_source": "audit-mixing/entropy-probe/block-separation-response-checkpoint.md",
+      "delta": "Exact byte copy.",
+      "bytes": 7001,
+      "lines": 164,
+      "sha256": "342aec45f6ec04a1f4150fd5364d2fcba29adf188b623583152245dc225c4e18",
+      "blob": "c64b02589ecf8c3049f25fe9f1006e65592c9a3c"
+    },
+    {
+      "path": "input/publication-batch32.json",
+      "scratch_source": "batch32-publication.json",
+      "delta": "Exact byte copy.",
+      "bytes": 4523,
+      "lines": 106,
+      "sha256": "5976e3d2f9b85e9f39af14bd7e44d80afc9905e89348f4cc1b50769dd579145e",
+      "blob": "bc78aa9617155e844847ffe5624b1b3745cedbe0"
+    }
+  ],
+  "BR_review_status": "Full independent root check of BR1-BR7, archived as limited/failed route checkpoint; no additional non-author manuscript claimed.",
+  "open": [
+    "actual positive source-averaged fused-terminal avoidance response",
+    "actual Binder positive amplitude",
+    "complete posterior degree tail and conditional-boundary information approximation",
+    "fixed-power full field F",
+    "SCT"
+  ]
+}

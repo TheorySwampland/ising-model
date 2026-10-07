@@ -19,7 +19,7 @@
       "id": "O3",
       "goal": "Non-Gaussianity of the specified limiting field",
       "status": "open",
-      "gap": "The original source-averaged positive fourth-defect amplitude remains unproved. The fixed enlarged-plane growing window is proved. A strictly weaker sufficient transfer premise now asks for o(log(1/delta_R)) count entropy only on supports above a fixed positive branch-density threshold, relative to the unchanged plane reference. The complementary all-space family has a proved vanishing q-moment/entropy budget. Even the resulting conditional complete-plane linear cross recovery is not itself non-Gaussianity; an independent positive physical/nonlinear or reflected gap is still required. Scalar positive-source defect branches now compare on all scales, but actual source laws and fixed-root/growing-root interfaces remain distinct."
+      "gap": "The original source-averaged positive fourth-defect amplitude remains unproved. The active ordinary-fold interface proves delta_R>=4 b_beta Gamma_R under the original variance on all sufficiently large real scales, with finite deterministic-order optimization before the outer limsup. Positive liminf Gamma_R is an explicit sufficient but unproved geometric estimate; the finite-energy macroscopic witness decays exponentially. The distinct original-reference dense count-entropy challenger retains its proved low-density reduction but still lacks the sublogarithmic entropy rate and an independent appropriate physical/nonlinear or reflected gap. Neither the finite-tree projected-source obstruction nor full-spin twist separation closes either original amplitude question."
     },
     {
       "id": "O4",
@@ -316,6 +316,49 @@
         "input/peer-audits/13d0-posterior-scope-audit.md"
       ],
       "note": "PS1-PS15 at 13d credits earlier SL/CR/SO. Entire author/review and finite algebra reconstructed; no equality of nonlinear posteriors or signed positive-source sandwich is asserted."
+    },
+    {
+      "id": "PEER_ORDINARY_FOLD_CONNECTOR",
+      "status": "established_input",
+      "statement": "Finite ordinary-bulk spatial allocation, its connected fourth identity, and the common-past two-color FK connector lower certificate at 047b.",
+      "evidence": [
+        "input/sources/ordinary-fold-connector-defect-interface.json",
+        "work/ordinary-fold-connector-defect-interface.md",
+        "work/review-ordinary-fold-connector-defect-interface.md"
+      ],
+      "note": "Actual positive-rung fold, not a signed twist or independent full-copy law. Finite allocation FKG, star insertion and all source factors were checked; normalized collective positivity is not supplied."
+    },
+    {
+      "id": "PEER_CRITICAL_PLANAR_PRISM",
+      "status": "established_input",
+      "statement": "The original critical finite planar twist free energy satisfies F(S)<=beta_c K_IR P[3+log(1+2A/P)] for nonempty S.",
+      "evidence": [
+        "input/sources/defect-047b-scope-audit.json",
+        "input/sources/finite-twist-affinity-obstruction.json",
+        "work/review-defect-twist-relative-entropy.md"
+      ],
+      "note": "Full 047b prism author and report read; normalized coupled-positive comparison and finite-prism endpoint limit reconstructed. It is a free-energy upper bound, not a source-count entropy estimate."
+    },
+    {
+      "id": "ORDINARY_FOLD_COLLECTIVE_POSITIVITY",
+      "status": "proof_gap",
+      "statement": "The original-variance normalized optimized conditional connector certificate Gamma_R has positive liminf on all sufficiently large real scales.",
+      "evidence": [
+        "work/ordinary-fold-connector-defect-interface.md",
+        "input/sources/ordinary-fold-connector-defect-interface.json"
+      ],
+      "note": "OF17 is an unproved sufficient estimate. The explicit finite-energy macroscopic path bound tends to zero; neither Gamma>=c delta nor a positive original amplitude is proved."
+    },
+    {
+      "id": "FIXED_COUNT_SOURCE_PRODUCT_SHORTCUT",
+      "status": "refuted_auxiliary",
+      "statement": "A finite graph-uniform constant makes K_k(u,v)K_k(p,p)<=c K_k(u,p)K_k(v,p) after summing all complete supports at fixed plane count.",
+      "evidence": [
+        "work/fixed-count-source-comparison-audit.md",
+        "work/review-fixed-count-source-comparison-audit.md",
+        "input/sources/fixed-count-source-comparison-audit.json"
+      ],
+      "note": "FC10 refutes this at fixed uniform positive coupling on induced finite trees. It does not refute the full critical cubic model entropy or an averaged theorem with additional genuine three-dimensional hypotheses."
     }
   ],
   "claims": [
@@ -1924,11 +1967,124 @@
         "work/review-current-main-physical-gap-audit.md"
       ],
       "note": "F5: c alpha^3 B_N^2<=P_N-Q_N<=P_N-q_G,N<=alpha^2/(1+alpha), N>=N0 and 0<alpha<=alpha0. Same normalized Gaussian bulk source, rational independent mask, full original linear baseline and fixed-scale limiting order. Compatible with B_N->0; not an independent positive critical amplitude."
+    },
+    {
+      "id": "ORIGINAL_FOLD_CONNECTOR_DEFECT_DOMINATION",
+      "title": "Original-variance ordinary-fold connector domination with optimized finite orders",
+      "status": "rechecked",
+      "targets": [
+        "O3"
+      ],
+      "requires": [
+        "PEER_ORDINARY_FOLD_CONNECTOR",
+        "CURRENT"
+      ],
+      "proofs": [
+        "work/ordinary-fold-connector-defect-interface.md",
+        "work/review-ordinary-fold-connector-defect-interface.md"
+      ],
+      "note": "OF1-OF16: delta_R>=4 b_beta Gamma_R on every sufficiently large real scale. Fixed source, finite maximum, outer limsup; no infinite allocation law or pure-power hypothesis. The explicit positive finite-scale witness does not have a positive normalized limiting lower bound."
+    },
+    {
+      "id": "ORIGINAL_FOLD_CONNECTOR_PREDICTION_DOMINATION",
+      "title": "Compatible full-bulk prediction lower bound from the original-fold scalar certificate",
+      "status": "rechecked",
+      "targets": [
+        "O3"
+      ],
+      "requires": [
+        "ORIGINAL_FOLD_CONNECTOR_DEFECT_DOMINATION",
+        "PEER_POSITIVE_SCHWARTZ_DEFECT_COMPARISON",
+        "COMPATIBLE_BULK_POSTERIOR_GAIN_SANDWICH"
+      ],
+      "proofs": [
+        "work/ordinary-fold-connector-defect-interface.md",
+        "work/review-ordinary-fold-connector-defect-interface.md"
+      ],
+      "note": "OF18-OF19: B_R>=c_w Gamma_R and P_R-Q_R>=c alpha^3 Gamma_R^2. Only scalar inequalities are composed; the original full Gaussian-source experiment is retained."
+    },
+    {
+      "id": "ORDINARY_FOLD_POSITIVITY_CONDITIONAL_AMPLITUDE",
+      "title": "Positive original fourth-defect liminf conditional on the explicit collective connector premise",
+      "status": "conditional",
+      "targets": [
+        "O3"
+      ],
+      "requires": [
+        "ORDINARY_FOLD_COLLECTIVE_POSITIVITY",
+        "ORIGINAL_FOLD_CONNECTOR_DEFECT_DOMINATION"
+      ],
+      "proofs": [
+        "work/ordinary-fold-connector-defect-interface.md",
+        "work/review-ordinary-fold-connector-defect-interface.md"
+      ],
+      "note": "OF17 plus OF14 yields positive liminf delta_R. The geometric premise is unproved; field-law convergence, pure-power normalization, OS and conformal obligations are not inferred."
+    },
+    {
+      "id": "FIXED_COUNT_SOURCE_COVARIANCE_OBSTRUCTION",
+      "title": "Complete fixed-count support summation retains an uncontrolled conditional source covariance",
+      "status": "rechecked",
+      "targets": [
+        "O3"
+      ],
+      "requires": [
+        "CURRENT"
+      ],
+      "proofs": [
+        "work/fixed-count-source-comparison-audit.md",
+        "work/review-fixed-count-source-comparison-audit.md"
+      ],
+      "note": "FC1-FC16: exact exterior factors and source normalizers, unbounded graph-uniform product ratio and explicit missing conditional covariance. The count-one density stays bounded; the actual dense count-entropy rate remains open."
+    },
+    {
+      "id": "FINITE_TWIST_AFFINITY_SEPARATION",
+      "title": "Actual finite planar twists have area-order full-spin information cost and vanishing affinity",
+      "status": "rechecked",
+      "targets": [
+        "O3"
+      ],
+      "requires": [
+        "PEER_CRITICAL_PLANAR_PRISM",
+        "CURRENT"
+      ],
+      "proofs": [
+        "work/finite-twist-affinity-obstruction.md",
+        "work/review-finite-twist-affinity-obstruction.md"
+      ],
+      "note": "TA1-TA11: affinity exp(-F0+F/2), extensive deletion cost, square affinity exponentially small in area and TV->1. The same-channel KL limit is credited to K1-K2. No current-count marginal entropy lower bound follows."
     }
   ],
-  "coverage": "The main claim graph retains its inherited proof qualifications and adds only the specifically reconstructed current-deletion inputs and new lifetime/failed-fusion results. Recovered publications are now indexed. All-unit survey links describe exact scope, not wholesale certification; supplemental source identifiers and unavailable history remain separately qualified. The fixed-target IIC batch adds only its specifically checked local IIC/FK/regular-annulus inputs, adopted reflected screen and ordered-limit consequences. The next batch independently proves fixed-root augmented infinite overlap, reconstructs the physical two-current source-potential interface, and refutes the ratio-retaining local cover bound. Its finite, local-limit and growing-source statements remain separate. The 2026-10-08 batch adds independently reviewed rooted mixed clearing, general-rate backward resolvent, actual posterior sandwich, an original-critical S_alpha modulus and exact Gaussian-baseline comparisons. A separate source audit credits the concurrent stronger peer result and every-radius/mixed-source contact tails; it does not re-certify all historical upstream proofs. The support/count batch additionally gives exact FSS-based critical-coupling arithmetic, all-space induced-path and low-branch-density budgets, a uniform-critical microscopic cyclic separator obstruction, and a finite-count entropy reduction with the actual unproved rate retained. Fresh peer reads at e240/67c8/76bb update the completed conditional cubic passage, acceptance-weighted entropy, all-scale positive-source defect comparison and weighted-clock scope without wholesale historical re-certification. The current-main continuation independently combines same-bulk CG and PS in F5, archives complete bounded a351/41f8/13d peer audits, and corrects the old relative-trial comparison frontier. It does not re-certify every inherited input or adopt the newer defect batch without its separate read.",
+  "coverage": "The main claim graph retains its inherited proof qualifications and adds only the specifically reconstructed current-deletion inputs and new lifetime/failed-fusion results. Recovered publications are now indexed. All-unit survey links describe exact scope, not wholesale certification; supplemental source identifiers and unavailable history remain separately qualified. The fixed-target IIC batch adds only its specifically checked local IIC/FK/regular-annulus inputs, adopted reflected screen and ordered-limit consequences. The next batch independently proves fixed-root augmented infinite overlap, reconstructs the physical two-current source-potential interface, and refutes the ratio-retaining local cover bound. Its finite, local-limit and growing-source statements remain separate. The 2026-10-08 batch adds independently reviewed rooted mixed clearing, general-rate backward resolvent, actual posterior sandwich, an original-critical S_alpha modulus and exact Gaussian-baseline comparisons. A separate source audit credits the concurrent stronger peer result and every-radius/mixed-source contact tails; it does not re-certify all historical upstream proofs. The support/count batch additionally gives exact FSS-based critical-coupling arithmetic, all-space induced-path and low-branch-density budgets, a uniform-critical microscopic cyclic separator obstruction, and a finite-count entropy reduction with the actual unproved rate retained. Fresh peer reads at e240/67c8/76bb update the completed conditional cubic passage, acceptance-weighted entropy, all-scale positive-source defect comparison and weighted-clock scope without wholesale historical re-certification. The current-main continuation independently combines same-bulk CG and PS in F5, archives complete bounded a351/41f8/13d peer audits, and corrects the old relative-trial comparison frontier. It does not re-certify every inherited input or adopt the newer defect batch without its separate read. The ordinary-fold continuation adds an original-variance optimized connector interface, a compatible scalar prediction bound, an exact fixed-count conditional-covariance obstruction and actual twist affinity separation. It changes the active route to the direct ordinary-model connector lower amplitude, retaining count entropy as the distinct challenger and all original obligations as open.",
   "review_date": "2026-10-08",
   "records": [
+    {
+      "title": "Ordinary-fold geometry under the original variance",
+      "proof": "work/ordinary-fold-connector-defect-interface.md",
+      "source": "input/sources/ordinary-fold-connector-defect-interface.json",
+      "scope": "All real scales: delta>=4b Gamma and the compatible full-bulk prediction coordinate. The positive collective conditional-connector lower bound is unproved; no infinite allocation law is postulated.",
+      "evidence_status": "published written derivation; exact source and separate bounded independent-review scopes are recorded; no original positive limiting amplitude is claimed"
+    },
+    {
+      "title": "Full-spin twist affinity and the actual entropy-law boundary",
+      "proof": "work/finite-twist-affinity-obstruction.md",
+      "source": "input/sources/finite-twist-affinity-obstruction.json",
+      "scope": "A near-perimeter twist free energy coexists with area-order KL, exponentially small full-spin affinity and TV tending to one. No source-current count lower bound follows.",
+      "evidence_status": "published written derivation; exact source and separate bounded independent-review scopes are recorded; no original positive limiting amplitude is claimed"
+    },
+    {
+      "title": "Fixed-count product closure: the exact missing covariance",
+      "proof": "work/fixed-count-source-comparison-audit.md",
+      "source": "input/sources/fixed-count-source-comparison-audit.json",
+      "scope": "All supports and exterior factors are summed. A finite-tree source-mixing counterexample rules out graph-uniform product closure, while its count-one entropy remains bounded and full-lattice entropy stays open.",
+      "evidence_status": "published written derivation; exact source and separate bounded independent-review scopes are recorded; no original positive limiting amplitude is claimed"
+    },
+    {
+      "title": "New defect interfaces and exact source-law intake",
+      "proof": "work/defect-047b-scope-audit.md",
+      "source": "input/sources/defect-047b-scope-audit.json",
+      "scope": "The actual ordinary-bulk four-source connector, diluted response, prism free energy and translated allocation-slice entropy are independently distinguished. Source-specific original and retained proof scopes are explicit.",
+      "evidence_status": "published written derivation; exact source and separate bounded independent-review scopes are recorded; no original positive limiting amplitude is claimed"
+    },
     {
       "title": "Current actual-law peer interfaces and the same-bulk posterior sandwich",
       "proof": "work/current-main-physical-gap-audit.md",
@@ -2155,10 +2311,10 @@
     }
   ],
   "current_route": {
-    "active": "Original bulk-source count transfer and the physical non-Gaussian fourth-defect gap",
-    "next": "At each fixed L, target H_dense=sum mu_dense(k) log_+(mu_dense(k)/q_k)=o(log(1/delta_R)) on selected delta_R->0 branches. Here q is the unchanged original plane count law and mu_dense the original positive-contact bulk submeasure on B(S)>epsilon_*(|S|-1). C and LB prove its equivalence to the full count rate and exclude the complementary family. Keep the original a_R, profiles, variance, diagonals and outer-volume-before-R-before-L order. By adopted SD3-SD8, the logarithm can equivalently use the complete Gaussian-source B_R, without changing any current law. A positive physical or nonlinear/Schur gap remains necessary to turn conditional recovery into non-Gaussianity. The full-bulk observation coordinate may now use CG/RT without the older relative baseline error; its calibrated gain is still proportional to B_R^2. F5 gives the compatible complete-posterior sandwich, not a positive lower amplitude independent of B_R.",
-    "challenger": "Global same-positive-source independent full-augmented/full-augmented meeting A_w<=2delta_w. The accepted-history identity mu=1_disjoint W^2P gives h-r<=2J with J=int log W dmu; J<=h/4 would suffice, but is unproved. The two-component accepted J and one-component plane/bulk count entropy have no established common change-of-law channel. Fixed-root IIC overlap still needs the original growing-root/partner transfer or a positive fixed-heat-scale bracket.",
-    "parked": "After these auxiliary batches, stop further fixed-topology enumeration and relaxed all-tree decoration: LB27 shows that its exact backbone factor 5t^(2-q) is >=1 at q=1 and >1 at q>1. The soft-plane weighted-clock removal is also explicitly vacuous. Further work must control actual high branch-density geometry/plane contacts/exterior compensation or obtain a physical positive response. Bare source-mass tails, total clearing loss, linear recovery and defect-normalized first corrections do not supply that amplitude. O1/O2/O4/O5 retain their independent gaps."
+    "active": "Ordinary-bulk spatial allocation: a positive normalized collective conditional two-color connector certificate",
+    "next": "Target liminf_R Gamma_R>0 in OF13-OF17, where Gamma uses the original V_R^2 and the outer limsup of the maximum over deterministic finite reveal orders. Retain the common reveal past and the actual complementary induced-domain FK laws. OF14 then directly gives an original fourth-defect lower bound, and OF19 gives its compatible full-Gaussian-source prediction coordinate. The current explicit macroscopic-path witness is exponentially small and is not enough. A useful next estimate must control collective critical connections, rather than replace the conditional product by unconditional means or free domains at doubled coupling.",
+    "challenger": "Original-plane high-branch-density count entropy at the unchanged growing horizon: H_dense=sum mu_dense(k) log_+(mu_dense(k)/q_k)=o(log(1/delta_R)) for each fixed L. Keep the original unconditioned q reference and outer-volume-before-R-before-L order. C/LB prove the reduction; FC shows that a graph-uniform product of projected mixed-source means cannot close the remaining comparison. Even the entropy premise gives only clearing/reflected linear recovery and still needs an independent appropriate physical/nonlinear or reflected gap.",
+    "parked": "The global same-source A_w<=2delta_w and accepted-history h-r<=2J, J<=h/4 candidate remain open and retained, but are not an additional active route. Fixed-topology enumeration, relaxed all-tree decorations, direct soft-plane clock removal and the old BG relative trial error are not current targets. Twist near-perimeter free energy and translated allocation-slice entropy do not supply the original source-count change of law. All original O1/O2/O4/O5 and the actual positive amplitude retain their separate obligations."
   },
   "warnings": [
     "CJN auxiliary inequality (43) has a checked counterexample; the main coupling-monotonicity assertion (7) is not refuted but has an unresolved proof gap. All imports remain conditional. Alternating Ursell signs are a separate input.",
@@ -2176,7 +2332,10 @@
     "The low-branch-density class has vanishing original likelihood entropy and vanishing bulk probability. Its high-density complement carries asymptotically full bulk mass, but the needed count entropy is unproved. The relaxed all-tree divergence is a failure of that upper-majorant method only.",
     "Peer complete cubic assembly is no longer pending under its explicit P, R and fixed actual-law hypotheses. These hypotheses and a nonzero mixed fourth amplitude remain unproved. The accepted-history entropy and the own count entropy remain different measures.",
     "All-scale positive Schwartz defect comparability changes scalar normalizers only. Weighted-clock lower tails concern source occupation, not central-plane counts; their direct soft-plane removal and stopping-horizon combination do not close the original gain.",
-    "CG/RT prove actual-law full-mask trial calibration without P/R assumptions; the older BG additive error is no longer a current obstruction for that construction. Their trial upper bounds do not upper-bound full cubic or posterior optima. BL preserves declared target conditional laws at small fixed strength; PS remains too weak at the growing plane horizon."
+    "CG/RT prove actual-law full-mask trial calibration without P/R assumptions; the older BG additive error is no longer a current obstruction for that construction. Their trial upper bounds do not upper-bound full cubic or posterior optima. BL preserves declared target conditional laws at small fixed strength; PS remains too weak at the growing plane horizon.",
+    "The ordinary-fold certificate is in the original undefected model. Its auxiliary reflected u need not equal the original v; fixed-R finite-volume maximization needs no limiting allocation conditional law. Gamma positivity is unproved and no reverse Gamma>=c delta is known.",
+    "The finite-tree fixed-count product obstruction retains all exterior factors but not the original three-dimensional normalizer scaling. It is not a full critical-model entropy counterexample.",
+    "For original versus finite-patch twisted full-spin laws, KL is area order and affinity is exponentially small in area. These lower/separation bounds do not pass in the same direction to arbitrary marginals; no current-source count-law identification is established."
   ],
   "recovery_manifest": "input/recovery/manifest.json",
   "schema_version": 3,
@@ -2827,8 +2986,8 @@
       "MMS"
     ]
   },
-  "continuation_report": "output/support-entropy-continuation-2026-10-08.md",
-  "continuation_sources": "input/sources/current-main-physical-gap-audit.json",
-  "continuation_publication": "output/support-entropy-continuation-2026-10-08.md",
-  "continuation_publication_record": "output/support-entropy-continuation-2026-10-08.json"
+  "continuation_report": "output/ordinary-fold-continuation-2026-10-08.md",
+  "continuation_sources": "input/sources/ordinary-fold-connector-defect-interface.json",
+  "continuation_publication": "output/ordinary-fold-continuation-2026-10-08.md",
+  "continuation_publication_record": "output/ordinary-fold-continuation-2026-10-08.json"
 }

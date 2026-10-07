@@ -2,6 +2,24 @@
 
 Audit date: 2026-10-06. Repository snapshot: **f0b3f4bdf6165b10c6b543626709258e0f2dc13d**. Existing research units were read only. This report is an input audit, not a certification of every inherited proof or a solution of the original problem.
 
+## Twenty-sixth-batch continuation
+
+The [source record](../input/batch26-resumption.md) and [source index](../input/batch26-source-index.json) continue the completely read-back batch25 at 0114906b853b3c24112d5ec7b465352d0a11ee36. All 540 own files were matched to fresh main before edits; concurrent other-unit changes are preserved.
+
+Root and the early source auditor completely read and reconstructed 3.3.5 AI1–AI39 at 1ceed41df13de010e0050c2f52e16c7a84474de0. The finite actual-degree recursion, root/source averaging, diagonal endpoints and accepted-subprobability distinctions are explicit. The [adopted intake](../input/batch26-335-intake.md) also records the auditor's full FC and open-estimates reads. Root read that complete intake and the full AI proof; root did not newly read the complete EM or slow-spectrum main proofs, their reviews or every upstream primary. The EM all-order contact estimate used by FC remains an attributed input.
+
+The [new BN proof](source-component-branch-count.md) combines that credited activity result with the previously proved WC source-mass law. Root authored the general-source Laplace, singleton and moment argument. The source auditor supplied the initial at-most-one-source union bound and later logarithmic/bubble consequences. The separate [non-author full review](review-source-component-branch-count.md) independently checks the complete final argument; the source auditor's contributions are not relabelled as a second wholly independent author-free certification.
+
+The finite-to-infinite bridge reopens WC §4 and only the unconditional original free-graph screen (7)–(11) from white-source-occupation. Root read that source through its screen and the prior adoption remains credited. Complete component tightness plus finite-atom convergence gives total variation; the Gaussian source cutoff then uses the exact conditional endpoint mixture. The main proof passes capped exponential functions and re-derives the actual-law tail. This avoids a moving-threshold or unbounded-observable claim based only on local convergence.
+
+For the added infinite-mean conclusion, root, source auditor and non-author reviewer independently opened the primary Duminil-Copin–Panis arXiv:2404.05700v2 model definitions, Theorem 1.3 and Theorem 1.8 with its full proof (1.35)–(1.41). It is unconditional critical bubble divergence in the prescribed state. The inference to infinite expected complete branch count uses the actual one-point occupation identity and AI's finite low-class first moment. The deeper primary reflection proof remains a credited input, not a newly re-proved theorem.
+
+Root and the BC reviewer completely read and reconstructed the 3.3.3 fourth-block collision proof. Its [intake](../input/batch26-fourth-separation-intake.md) checks repeated labels, the two PSD contractions, exact center factor, record-set density, all six pair diagonals, open-set Portmanteau and the separated smooth witness. Existing SD/MS and the individual-covariance DSS input retain their earlier adoption scopes. The normalized \(B_N\) denominator and the failure of an arbitrary-sequence intersection implication remain explicit.
+
+A later full main-text reading of the 3.3.1 ordinary-fold connector interface at c3f7add0236531688e29a4e6b82e1539f11e8cf4 checks its stated coefficient, fixed-scale limsup and original-source scalar comparisons at the declared allocation/FK inputs. Root did not freshly read those underlying allocation proofs or the main text's separate review. It is recorded as a sufficient route with unproved positive certificate, and supplies no premise for BN.
+
+The [final report review](review-twenty-sixth-batch-report.md) checks summaries and reading-depth disclosures against frozen proofs. No numerical critical experiment, finite current enumeration, old mathematical checker or new mathematical executable was run. The artifact report concerns file identities and write scope only. All original target obligations remain open.
+
 ## Twenty-fifth-batch continuation
 
 The actual own baseline is **1a3d3e4fae42f2d101a6b576231a76204ea5b7a9**, with529 files and the complete [batch24 readback receipt](../output/batch24-publication.json). The [source record](../input/batch25-resumption.md) and [six-copy intake](../input/batch25-latest-posterior-intake.md) separate the subsequent047b2744/545da60a readings from the already frozen CM proof.
