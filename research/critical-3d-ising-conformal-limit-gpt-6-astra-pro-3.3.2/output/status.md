@@ -12,6 +12,108 @@ Updated: 2026-10-07. Initial source snapshot: `f0b3f4bdf6165b10c6b543626709258e0
 | Required OS properties of the final field | Open as a conjunction | The fixed-power final field is not constructed. Several inherited tangent-field packages retain their own hypotheses and review status. |
 | Smooth separated correlations and all allowed Möbius maps | Open | Covariance identification or scale invariance alone does not establish the higher conformal hierarchy. |
 
+## Twenty-eighth batch: weighted measure domination and native prediction
+
+The complete batch27 research publication and its action handoff are recorded in the existing receipts. This batch's verified baseline is **561** own files at main **995e3259167d8cbda3e8b6b28ae0d73178d0737a**. See the [resumption record](../input/batch28-resumption.md), [source index](../input/batch28-source-index.json), two complete new proofs and their separate non-author reviews.
+
+### 1. Weighted occupied-branch domination
+
+The [WB theorem](../work/weighted-occupied-branch-domination.md) fixes both current parity fields. The union then consists of forced-open edges and independent double-even padding of probability \(p=\tanh^2\beta\). Explore the complete root component by processing every incident edge once. A nonroot vertex has an already occupied parent edge; if it has at least two fresh edges, their conditional simultaneous success probability is at least \(q=p^2\). The edge count includes closed component-boundary edges. For a deterministic observer \(0\le f\le m\), it gives
+\[
+T_f\ge\tfrac12M_f-\tfrac18(D_{H,f}+\mathcal G_{H,f})-\tfrac54f_a.
+\]
+The predictable trials yield, with \(\kappa=(1-e^{-1})q\), \(\alpha=\kappa/2\),
+\[
+E\exp\!\left\{\frac{\alpha M_f-L_f
+-\kappa(D_{H,f}+\mathcal G_{H,f})/8-5\kappa f_a/4}{m}\right\}\le1.
+\tag{B28.1}
+\]
+This finite result holds at every fixed \(\beta>0\); the critical limiting application uses the prescribed free state and retained OL/WC inputs. It does not use the older AI induced-branch activity enumeration.
+
+At fixed real N, complete support records and summable observer tails pass the free outer-volume limit before removal of the endpoint-source cutoff. For \(f=w_Ng(\cdot/N)\), the gradient is bounded by \(C_gN^{-1}M_{w_{2N}}\). The wider Gaussian is only an observer under the unchanged \(Q_N\), and its mean is \(O(\chi_N)\). Hence
+\[
+\chi_N^{-1}E(\alpha M_f-L_f)_+
+\le C_g(N^{-1}+\chi_N^{-1}).
+\tag{B28.2}
+\]
+Using the old WC lower tail gives, for each fixed \(0<\eta<\alpha\),
+\[
+Q_N\{L_{w_N}<(\alpha-\eta)M_{w_N}\}
+\le C_\eta(N^{-1}+\chi_N^{-1})^{1/2}=O_\eta(N^{-1/2}).
+\tag{B28.3}
+\]
+
+The old OL measures are jointly tight in the topology of finite measures weak against bounded continuous functions. On any one joint subsequential limit, a countable smooth test family and a countable fixed-parameter limit give
+\[
+\alpha_*\mu\le\ell\le\mu\quad\text{almost surely},
+\qquad\alpha_*=\tfrac12\tanh^4\beta_c.
+\tag{B28.4}
+\]
+Thus their null sets and supports agree samplewise, and \(\ell(\mathbb R^3)>0\) almost surely. For a retained \(c_S\le\liminf S_N/\chi_N\),
+\[
+E e^{-t\ell(\mathbb R^3)}\le(1+\alpha_*c_St)^{-1},\qquad
+E[\ell(\mathbb R^3)^{-r}]\le(\alpha_*c_S)^{-r}\Gamma(1-r),\quad0<r<1.
+\tag{B28.5}
+\]
+These are limit-variable statements; every finite N still has a singleton atom and infinite unregularized negative moments. No ratio convergence, optimal branch density, diffuse or unique limit, or fixed-window almost-sure positivity is asserted. The [WB review](../work/review-weighted-occupied-branch-domination.md) also checks WB37: before revealing the base padding in the original two-source GG split, the same finite theorem holds with \(p_0=\tanh^2\beta/2\), with both sides evaluated on the base. It supplies no susceptibility-scale base mass or short-bridge probability.
+
+### 2. Original-native prediction energy
+
+The credited HP hitting matrix obeys \(0\preceq H(T)\preceq G\) and has the full G rows on the deterministic observed set T. The [NP proof](../work/native-prediction-hit-kernel.md) takes its finite Schur complement. For nonnegative source v,
+\[
+\mathcal L_v(T):=F_T^{\mathsf T}G_T^{-1}F_T
+\le\mathcal P_v(T):=\operatorname{Var}_{\mu}(E_\mu[M_v\mid\sigma_T])
+\le v^{\mathsf T}H(T)v\le V_v.
+\tag{B28.6}
+\]
+The middle upper bound uses HP's entrywise nonnegative remainder and nonnegative v; it is not a general matrix ordering between H and the nonlinear predictor matrix. Signed auxiliary coefficients are allowed in the variational formula for \(\mathcal L\).
+
+Sample the original native set S under \(Q_w\), separately from the original spin experiment. The independent full-domain augmented hit probability is \(E\mathcal H_v(S)/V_v\). Using the credited unit-2 comparison gives
+\[
+\mathfrak L_{w,v}:=E\mathcal L_v(S)/V_v
+\le\mathfrak P_{w,v}:=E\mathcal P_v(S)/V_v
+\le\theta^{\rm na}_{w,v}\le2\delta_{w,v}-\delta_{w,v}^2.
+\tag{B28.7}
+\]
+For equal sources,
+\[
+B_w=2\delta_{w,w}\ge2(1-\sqrt{1-\mathfrak P_{w,w}})
+\ge\mathfrak P_{w,w}\ge\mathfrak L_{w,w}.
+\tag{B28.8}
+\]
+The full nonnegative summable-source passage uses finite-alphabet parity/support records, the retained fixed-source SV34 localization, bounded finite-set prediction energies and endpoint-mixture total variation. No infinite inverse or source-uniform arm estimate is needed. A positive limiting mean or fixed positive-probability quantile of the normalized native prediction energy remains unproved.
+
+### 3. The exact two-observation remainder and gluing
+
+For distinct z,x with \(g=G_{zx}<1\), every spin-flip-odd function of the two observed spins is linear. The resulting exact two-visit upper kernel is
+\[
+\mathscr B_{ab}(z,x)=
+\frac{g(G_{az}G_{bx}+G_{ax}G_{bz})
+-g^2(G_{az}G_{bz}+G_{ax}G_{bx})}{1-g^2}.
+\tag{B28.9}
+\]
+The actual mass is \(\mathcal K_{ab}=\mathscr B_{ab}-S_{ab}(\{z,x\})\), with an entrywise nonnegative remainder which is also positive semidefinite for this particular observed set. Neither \(\mathcal K\) nor \(\mathscr B\) is claimed positive semidefinite. The exact difference from GL's one-sided kernel is
+\[
+L^z_{ab}-\mathscr B_{ab}
+=\frac{g^2}{1-g^2}(G_{ax}-gG_{az})(G_{bx}-gG_{bz})\ge0.
+\tag{B28.10}
+\]
+For repeated hubs use the singleton value directly. Source labels may coincide; zero-correlation pairs retain their unnormalized meanings.
+
+Replacing the two source-path factors by \(\mathscr B\) improves each term of the capped six-assignment gluing cost \(\mathcal C^{\rm pred}\). The resulting exact-law bound is
+\[
+2T_{zw}\le g^2Q_C+g\partial_{J_{zw}}Q_C
+-(\sum XX-\sum FF)+2\mathcal C^{\rm pred}_{zw}-2D_{zw}.
+\tag{B28.11}
+\]
+The complete response, actual disconnected partition and nonnegative subtraction remain. The [NP review](../work/review-native-prediction-hit-kernel.md) reconstructs both different gluing ratios, the factor two and the finite-to-full-source order. The sharper kernel has no proved macroscopic gain beyond the existing fixed-source summable envelope.
+
+### 4. Certificate boundary and original obligations
+
+The [hub/Schur intake](../input/batch28-hub-schur-intake.md) and [FI12–FI16 review](../work/review-deterministic-pivot-certificate.md) prove a ceiling for a particular family of deterministic weighted-pivot certificates built from the existing product seed and scalar two-hub majorant. At \(a_R=\chi_R/R^3\), the positive quadratic certificate root is at most \(C a_R^2\le CR^{-2}\), uniformly over the allowed fixed nonnegative pivot weights. This is an upper bound on that certificate, not on the actual Binder deficit. Random/adaptive weights, improved seeds and retained cancellations are outside it. The newer [actual self-source conditional budget](../input/batch28-critical-collision-intake.md) is a different result with a different scope and normalization.
+
+The two new proofs strengthen useful interfaces. Occupied branches can still be generated entirely by even padding, leaving the native set unchanged. No normalized native energy lower bound, positive dense accepted response, uniform original Binder amplitude, complete boundary recovery, fixed pure-power amplitude, unique full-mesh spin field or final conformal/OS conjunction is proved. The earlier batch sections are preserved as dated research history.
+
 ## Twenty-seventh batch: actual occupied branching and localized source mass
 
 The starting own checkpoint is the published batch26 plus its handoff at **a00addecb1759c7468f0951746131ae2d949f92a**. At actual main **124453281b0ab0f722675717893e5a2ae3d5ed6f**, all 551 own files matched. See the [resumption record](../input/batch27-resumption.md), the two complete proofs and their [non-author review](../work/review-occupied-source-components.md).

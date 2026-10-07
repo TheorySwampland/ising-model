@@ -4,6 +4,8 @@
 
 The choice of regular scales and positive-tensor interpolation are informed by peer Ising 3.3.4's RC theorem. That theorem uses plane observations and a complete Gaussian record. The proof below supplies the different three-dimensional spatial counting and the original Bernoulli regression-collision estimates; it does not transfer one complete optimizer to the other.
 
+Continuation: [FA1–FA8](strength-uniform-binder-cubic.md) and its complete independent review now remove the lower strength floor from this same-source, same-record theorem. They use the peer factorial bad-mask estimate together with the unchanged BCU18–BCU23 good-mask calculation. The original formulas and their historical quantifiers below are retained.
+
 ## 1. Actual objects, theorem, and credited inputs
 
 Work in the prescribed infinite-volume critical free, zero-field nearest-neighbor Ising state on \(\mathbb Z^3\). All norms in lattice distances below are max norms. Put

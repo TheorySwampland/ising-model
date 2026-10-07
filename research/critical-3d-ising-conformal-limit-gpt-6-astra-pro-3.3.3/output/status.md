@@ -2,7 +2,39 @@
 
 第一阶段固定接续记录：[九个已发布批次与原始开放前沿](continuation-2026-10-07.md)；[逐批实际父提交、完整树核验和文件哈希](continuation-publication-2026-10-07.json)。[272d7a69 来源核查](../input/concurrent-refresh-272d7a69.md)和 [52d694c8 新批次核查](../input/concurrent-refresh-52d694c8.md)保留各自固定时间的来源及缺口。后续最新结果置于本页前端；以下历史状态与较旧待办以明确的后继证明为准。
 
-更新：2026-10-07 UTC，FE1–FE18固定源两current显式逃逸尾及完整整数分量记录TV已全文独审通过。既有ADC／Unit2分量有限性与事件穷尽保留归属；固定2031定位／双hub接口的同law极限识别完成，宏观条件占据量及竞争分区预算仍缺。BCU、SH/FH、DS、WD/DC、FC及此前结果保持各自范围。**原始联合问题尚未解决。** 完整题面见[input/problem.md](../input/problem.md)，接续见[只读记录](../input/resume-2026-10-07.md)，[本批来源／极限范围](../input/fixed-source-exhaustion-source-audit.md)已归档。其他unit地位平等且只读。
+更新：2026-10-07 UTC，DU／RA／RY／HF及完整复核通过：条件完整形式归纳、单坐标raising、一般pins重排、完整倒数flag／热浴对偶及外场Hessian已证明，旧paired-defect的未pin前两层应用已建立。实际全层／全允许pins混合预算仍未证明，不能据此宣称次数尾或CP17。FA、FE、BCU及此前结果保持范围。**原始联合问题尚未解决。** 完整题面见[input/problem.md](../input/problem.md)，[本批来源与缺口](../input/raw-degree-operator-source-audit.md)已保存；其他unit地位平等且只读。
+
+## 最新次数空间结果：完整形式归纳与明确的全层缺口
+
+[DU](../work/down-up-flag-reduction.md)、[RA](../work/single-coordinate-raising-certificate.md)、[RY](../work/raising-reordering-reduction.md)、[HF](../work/schur-field-hessian.md)及[完整整链复核](../work/review-raw-degree-operator-chain.md)建立了从单坐标raw raising到完整Dirichlet形式的准确接口。每个主稿另附完整审查；未证明的统一frame假设始终显式保留。
+
+对所有允许pins统一的gap g₀、条件方差c₀和第r层非对角混合块上界L_r若成立，则
+
+\[
+\sum_vP_{D_{v,i}}\preceq d_iI,
+\quad d_i=c_0^{-1}\sum_{r<i}(1+L_r),\qquad
+\mathcal E(f)\ge g_0\sum_i\left(\sum_{j\le i}d_j^{-1}\right)\|P_if\|^2.
+\]
+
+所以Σ_i1/d_i发散足够推出消失次数尾；L_r=O(log(r+2))已足够。RA证明单坐标AA*≥c₀P_D，RY一般pins重排不损失n倍均值平方，DU通过准确restriction交叉项消去得到全f的形式。实际共同g₀、c₀已有CR输入，所需全层L_r仍缺；DS最高系数Schur下界不等于真实Dirichlet Schur界。
+
+实际原未pin零场下，旧paired-defect contraction给||K_uv|E₁||≤G_uv，因此N₂≤2(1+q)。完整倒数测度对偶已证明，但不保铁磁性，不能将此第一层估计迭代。HF证明最低能量的外场Hessian保留低次系数响应：一般场是K_uv+B_uB_v，正规化还含均值和connected covariance；普通DSS不能直接删去这些项。
+
+[来源与范围](../input/raw-degree-operator-source-audit.md)、[精确manifest](../input/raw-degree-operator-source-manifest.json)、[原校准档案](../input/raw-degree/README.md)及[第38批发布回读](../input/publication-batch38.json)已保存。固定有限观察／pin后先过外盒；没有全次数统一估计、完整posterior识别、CP17或正振幅，原固定纯幂全场F及SCT仍开放。
+
+## 最新同源三次结果：全部正采样强度
+
+[FA1–FA8](../work/strength-uniform-binder-cubic.md)与[完整独立复核](../work/review-strength-uniform-binder-cubic.md)去掉已发表BCU的强度下限：同一原Gaussian bulk source、同一原rational独立完整mask及同一χ_n/n^(4/3)严格record集合ℛ上，存在不依赖α的C、N₀，使
+
+\[
+0\le\Delta_{N,\alpha}/(\alpha^3V)
+\le C(\delta_N^{8/13}+N^{-1/2}),
+\qquad N\in\mathcal R,\ N\ge N_0,\ 0<\alpha\le\alpha_0.
+\]
+
+Δ仍允许所有mask依赖三次系数并减去完整线性最优值。同行Ising 3.3.1的factorial余项把far row成本保留为α²，再乘原选中root给α³；结合BCU已经细分的outside同指标和inside重号预算，所有误差都不含负次α。任意快趋零的正α_N因此允许。同行旧FC一般target仍有不同good-mask限制，不能只靠factorial引理删除它。
+
+[完整来源审计](../input/strength-uniform-cubic-source-audit.md)、[精确manifest](../input/strength-uniform-cubic-source-manifest.json)与[第37批发布回读](../input/publication-batch37.json)已归档。该结果仍限原BCU记录序列，不保证与任意给定序列相交；没有正三次增益下界、正四阶幅度、全部非线性posterior、固定纯幂全场F或SCT。
 
 ## 最新完整电流接口：固定源完整记录的TV穷尽
 

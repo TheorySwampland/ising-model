@@ -1,5 +1,13 @@
 # Reproducible finite mathematical checks
 
+## Twenty-eighth batch: separate proof reviews and frozen-source checks
+
+The [WB review](../work/review-weighted-occupied-branch-domination.md) covers the complete final weighted exploration, limiting constant, measure order and finite base application. The separately assigned [NP review](../work/review-native-prediction-hit-kernel.md) covers the complete native prediction and two-observation/gluing proof, including its final terminology correction. Their authorship boundaries are explicit; neither is counted as reviewing its own contribution. The [deterministic-pivot review](../work/review-deterministic-pivot-certificate.md) has the narrower FI12–FI16 and CL/TH/HU/HB scope.
+
+The [source index](../input/batch28-source-index.json), [resumption record](../input/batch28-resumption.md) and [artifact report](batch28-artifact-report.json) bind the complete 561-file baseline, source pins, actual frozen proof/review bytes and new links. Five older overviews receive additive sections and two declared historical heading changes; reversing those changes recovers every old overview byte. All other 556 prior files remain unchanged. Preserved raw intake links are interpreted in their recorded original scratch/source context, with a canonical crosswalk in the resumption record; they are not misreported as newly valid relative links.
+
+No mathematical checker or simulation is run. Before publication the full current remote tree must preserve all undeclared paths, including concurrent peer work; a non-forced expected-parent update and complete changed-content readback are required. Publication receipts record only completed actions. The original non-Gaussian conformal field target remains open.
+
 ## Twenty-seventh batch: occupied-support proofs and record verification
 
 The [activity proof](../work/occupied-branch-activity.md), [localized mass proof](../work/occupied-branch-local-mass.md) and [complete non-author review](../work/review-occupied-source-components.md) provide the mathematical validation. They check actual integer-current parity conditioning, complete binary support records, two-color concentration, the constant-rate clock identity, original-source observation normalization and accepted internal-record symmetry. No mathematical executable, simulation or unchanged checker is run.

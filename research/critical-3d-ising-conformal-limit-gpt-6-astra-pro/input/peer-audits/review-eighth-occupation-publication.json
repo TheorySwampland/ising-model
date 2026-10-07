@@ -1,0 +1,598 @@
+{
+  "unit": "Ising 3.3.1",
+  "date": "2026-10-08",
+  "reviewer": "survey_stress",
+  "verdict": "PASS within bounded editorial, provenance and declared-scope review",
+  "role": "Reviewer previously authored the separate targeted OC stress review, not OC. This is not a new full analytic review of OC, FB or all upstream sources.",
+  "execution_boundary": {
+    "repository_writes": false,
+    "peer_writes": false,
+    "assembly_executed": false,
+    "full_gate_replayed": false,
+    "mathematical_tests_run": false,
+    "remote_mutation": false,
+    "outputs": "Only this scratch MD/JSON pair"
+  },
+  "read_scope": {
+    "complete": [
+      "ENTRY.md",
+      "output/occupation-and-prediction-budgets-2026-10-08.md",
+      "output/occupation-and-prediction-budgets-2026-10-08.json",
+      "input/sources/critical-collision-occupation-budget.json",
+      "input/sources/full-mask-far-row-factorial-budget.json",
+      "input/sources/current-localization-and-cubic-budget-intake.json",
+      "work/current-localization-and-cubic-budget-intake.md",
+      "input/peer-audits/defect-94-shifted-seed-intake.md",
+      "input/peer-audits/review-seventh-ordinary-fold-publication.md"
+    ],
+    "structural_and_targeted": [
+      "input/research-plan.json complete staged change and decoded registry",
+      "output/status.md staged changes",
+      "seventh review JSON decoded roles, receipt and all15 bindings",
+      "source binding files checked by identity; existing proof reviews not recertified"
+    ],
+    "primary_sources_reopened_this_publication_review": false
+  },
+  "snapshot": {
+    "initial_parent": "140d7bffe8643d9d196b846f1ed2aa037e2b5c74",
+    "review_parent": "1390f3780e1951d48d5eea10a045d9bc9bbfdaeb",
+    "subsequent_parent": "68bc250c0f68e1fead3c6aecbf5ddc6b4ca52fc2",
+    "head_at_binding": "68bc250c0f68e1fead3c6aecbf5ddc6b4ca52fc2",
+    "own_diff_between_parents_empty": true,
+    "staged_own_paths": 22,
+    "working_equals_staged": true,
+    "publication_not_asserted": true
+  },
+  "bindings": {
+    "CATALOG.md": {
+      "bytes": 74678,
+      "sha256": "48230e2c162b25136a7db98baf01a6c148d81211e0e9fb4187cb51ed55a6d61e",
+      "git_blob": "d4e73d5a3c2b998155b6d493cbf8dca14074e006"
+    },
+    "ENTRY.md": {
+      "bytes": 15752,
+      "sha256": "301e498b0f643762a0cf203a1c876c9c2657bad4430fed775f4f8b683c80d2f3",
+      "git_blob": "2c7ed8ec63384c091728bc47d5cd5572ac61fa93"
+    },
+    "input/peer-audits/critical-collision-occupation-review-bindings.json": {
+      "bytes": 7034,
+      "sha256": "34179fd0811046f69e22ea2c9968b13477654a062fa6b7c787edcc619cd87cd4",
+      "git_blob": "db3f7ee68aa7f44f0511628aecac6158611898d1"
+    },
+    "input/peer-audits/current-localization-173-source.txt": {
+      "bytes": 12496,
+      "sha256": "1be17bb95e4c65308afcbf2a59c63c1dbc598c7de6693fc2405253719c7bb243",
+      "git_blob": "6474e76899df1989d1ba200a30d3453a69f452e6"
+    },
+    "input/peer-audits/defect-94-shifted-seed-intake.json": {
+      "bytes": 9466,
+      "sha256": "945de873656b979aa6d03bb1a3c1ca6f8422b22e5696b70e1e6d4e43b7c6780c",
+      "git_blob": "a7f0aac0a5c8e4c1a120d21f265a3298cb0ef1d2"
+    },
+    "input/peer-audits/defect-94-shifted-seed-intake.md": {
+      "bytes": 16452,
+      "sha256": "fcfeabe60285f31e56b8fa488647ac359bf534d0a8ebad9860fbacd23ef936b7",
+      "git_blob": "2fd35433daaa8fb388932e969cd233d6525081d3"
+    },
+    "input/peer-audits/full-mask-far-row-factorial-review-bindings.json": {
+      "bytes": 4884,
+      "sha256": "302e6e87467678a4a21f11eb119e4686c7272c73f3cc59450151d5655b92b848",
+      "git_blob": "1894805dbbf9609c750c0ff83cf106e6bffca0b2"
+    },
+    "input/peer-audits/review-seventh-ordinary-fold-publication.json": {
+      "bytes": 24678,
+      "sha256": "2f5824575bee8e2d5f315ba9c99d12a0c3b9826dfa94f78cc67733d18cc27acd",
+      "git_blob": "4deb1dd52c64fbbf172650cae256ccd61facba2d"
+    },
+    "input/peer-audits/review-seventh-ordinary-fold-publication.md": {
+      "bytes": 11591,
+      "sha256": "959142cc177a8b46ab54aa57f91ebc1febeea8e0c031508318c33bb57b3be940",
+      "git_blob": "933bd83cfe465ffb3edc0e516eb70668f6cb21c9"
+    },
+    "input/research-plan.json": {
+      "bytes": 189781,
+      "sha256": "8b7599dcf93496bac4e46230ff06225594c3c2a249d5e0917958a723b59d8659",
+      "git_blob": "f70a283324bb9ace5c44d4543ed6eefe11f45777"
+    },
+    "input/sources/critical-collision-occupation-budget.json": {
+      "bytes": 7229,
+      "sha256": "106e6a67e6907d22ce396ca31f18dcee0bb3a4f4e69d5f4a44ab8c1ebd68e46a",
+      "git_blob": "73c534c0dd52e275abe19ac62abe8e7e4f351e47"
+    },
+    "input/sources/current-localization-and-cubic-budget-intake.json": {
+      "bytes": 9450,
+      "sha256": "a77275d97761f4510c353b4ecdb11c3595d89d805c31fefc2775dd314cea961d",
+      "git_blob": "96f681529fb9cdb4569acd0ec02663cdfc07469e"
+    },
+    "input/sources/full-mask-far-row-factorial-budget.json": {
+      "bytes": 5461,
+      "sha256": "ccc820c7e20cfc9be2dfaf652118f6fd0fb975e5c1df1f6cbf9e8307ff49d7ac",
+      "git_blob": "30226a4c2a16d9be35b5b06d02e5ab39dd69e6fd"
+    },
+    "output/occupation-and-prediction-budgets-2026-10-08.json": {
+      "bytes": 9653,
+      "sha256": "72590f489ecb95c3ffc1b75d7e1ea9a7616cf5cfb5eab1bbacf5d1345af45185",
+      "git_blob": "be39c6955ddc3ee3128d024a668539efd50f40ba"
+    },
+    "output/occupation-and-prediction-budgets-2026-10-08.md": {
+      "bytes": 10259,
+      "sha256": "b1049a007a75cb19e6d79969b5408c093fdd3c7dd5adc5cb64dce591c77258c7",
+      "git_blob": "b5c0828be81ddf2dd82971eca4b01216c37420de"
+    },
+    "output/status.md": {
+      "bytes": 35620,
+      "sha256": "8f1ffcaa6e97e43e1ba32cd4669ad24dee1d2923707b893ad26e1b64c79cff9c",
+      "git_blob": "9ce37af7eb6fc5f12b21ee714422783398af9a77"
+    },
+    "work/critical-collision-occupation-budget.md": {
+      "bytes": 12855,
+      "sha256": "7c41d07541d86e864e59c92872ba75f2538e3f90132b910a8f10ebecf20f87d9",
+      "git_blob": "c63824888ac55f4063728e43da1e10a592d3295f"
+    },
+    "work/current-localization-and-cubic-budget-intake.md": {
+      "bytes": 12988,
+      "sha256": "6f98945cca77bdde3b12dd960a8d056fa617fc1b45a1bddcffd6b73c0c2c45d3",
+      "git_blob": "ef70c12f618268a862df5ccce49f34c2f8bd8c33"
+    },
+    "work/full-mask-far-row-factorial-budget.md": {
+      "bytes": 9790,
+      "sha256": "f89e8d1899603dacf1f209f5ca1abf093f7c26bb6f2f57134346609193c4e196",
+      "git_blob": "9697bc826cd3bc51b40f279da1c8e077bfb47168"
+    },
+    "work/review-critical-collision-occupation-budget.md": {
+      "bytes": 16132,
+      "sha256": "d73bda32fa154b0fcf36a93a675d871e59374cf3ee79a04e2092059266d1813f",
+      "git_blob": "ca12d43445d50f0feb436b27764ddfc3c6705807"
+    },
+    "work/review-critical-collision-occupation-stress-check.md": {
+      "bytes": 8999,
+      "sha256": "e3f8c544ce4aec6a8938c752ea53acbc8fb230ae5f6318ce0dda0210f313fa5e",
+      "git_blob": "4b8c3574b9d051b8ff9269c58898837c5eea40f5"
+    },
+    "work/review-full-mask-far-row-factorial-budget.md": {
+      "bytes": 12654,
+      "sha256": "40ba346801fa18ba77a5e0161c9a5aa67a2f708294cfa856ce5dadaf9cdbc09e",
+      "git_blob": "598be03f9ad443d352e9c6f6755f73c36b0c23da"
+    }
+  },
+  "source_identity_checks": [
+    {
+      "record": "input/sources/critical-collision-occupation-budget.json",
+      "path": "input/peer-audits/current-localization-173-source.txt",
+      "identity": {
+        "bytes": 12496,
+        "sha256": "1be17bb95e4c65308afcbf2a59c63c1dbc598c7de6693fc2405253719c7bb243",
+        "git_blob": "6474e76899df1989d1ba200a30d3453a69f452e6"
+      }
+    },
+    {
+      "record": "input/sources/critical-collision-occupation-budget.json",
+      "path": "../critical-3d-ising-conformal-limit-defect/msg/current-localization-proof-review.md",
+      "identity": {
+        "bytes": 5188,
+        "sha256": "429fc7104ce47f35abfd9616556785011f39f8a0ebe4bcfa06167d39f1a989bb",
+        "git_blob": "7fbc47473928875929506fb7e84d22666efff111"
+      }
+    },
+    {
+      "record": "input/sources/critical-collision-occupation-budget.json",
+      "path": "work/ordinary-fold-mesoscopic-source-separation.md",
+      "identity": {
+        "bytes": 13754,
+        "sha256": "8dfb8091e30cbc05bdde1a392386517c14d1dee7418305b2feeb40c2d5ba1414",
+        "git_blob": "7561d5417e1bf8fe1140139ada40ab6290694c3d"
+      }
+    },
+    {
+      "record": "input/sources/critical-collision-occupation-budget.json",
+      "path": "work/positive-source-clock-and-defect-adoption.md",
+      "identity": {
+        "bytes": 12381,
+        "sha256": "f7c44e4cdaa8b8fe6e3a6ad11da616aa42fbce76fe639607e67eda2a3e3dc0aa",
+        "git_blob": "3571a9631fc76917a80bf74ad92fb48e89237c91"
+      }
+    },
+    {
+      "record": "input/sources/critical-collision-occupation-budget.json",
+      "path": "work/critical-collision-occupation-budget.md",
+      "identity": {
+        "bytes": 12855,
+        "sha256": "7c41d07541d86e864e59c92872ba75f2538e3f90132b910a8f10ebecf20f87d9",
+        "git_blob": "c63824888ac55f4063728e43da1e10a592d3295f"
+      }
+    },
+    {
+      "record": "input/sources/critical-collision-occupation-budget.json",
+      "path": "work/review-critical-collision-occupation-budget.md",
+      "identity": {
+        "bytes": 16132,
+        "sha256": "d73bda32fa154b0fcf36a93a675d871e59374cf3ee79a04e2092059266d1813f",
+        "git_blob": "ca12d43445d50f0feb436b27764ddfc3c6705807"
+      }
+    },
+    {
+      "record": "input/sources/critical-collision-occupation-budget.json",
+      "path": "work/review-critical-collision-occupation-stress-check.md",
+      "identity": {
+        "bytes": 8999,
+        "sha256": "e3f8c544ce4aec6a8938c752ea53acbc8fb230ae5f6318ce0dda0210f313fa5e",
+        "git_blob": "4b8c3574b9d051b8ff9269c58898837c5eea40f5"
+      }
+    },
+    {
+      "record": "input/sources/critical-collision-occupation-budget.json",
+      "path": "input/peer-audits/critical-collision-occupation-review-bindings.json",
+      "identity": {
+        "bytes": 7034,
+        "sha256": "34179fd0811046f69e22ea2c9968b13477654a062fa6b7c787edcc619cd87cd4",
+        "git_blob": "db3f7ee68aa7f44f0511628aecac6158611898d1"
+      }
+    },
+    {
+      "record": "input/sources/full-mask-far-row-factorial-budget.json",
+      "path": "../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/full-mask-cubic-upper-budget.md",
+      "identity": {
+        "bytes": 20201,
+        "sha256": "ac60d8c3aede45556cffbdf9bb8220de03368ec48bc4d7c3fb6b1077e912d4bd",
+        "git_blob": "870dc3eb7f17766d8f3598a15075a69361208fdd"
+      }
+    },
+    {
+      "record": "input/sources/full-mask-far-row-factorial-budget.json",
+      "path": "../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-full-mask-cubic-upper-budget.md",
+      "identity": {
+        "bytes": 18523,
+        "sha256": "ecf2810e1ab2cf1823027480e26864372a8470c3680f18155165e7e820797cda",
+        "git_blob": "3c181e85e2ed3bc8946b05532dbde0df1dcf44e4"
+      }
+    },
+    {
+      "record": "input/sources/full-mask-far-row-factorial-budget.json",
+      "path": "../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/complete-mask-cubic-gain.md",
+      "identity": {
+        "bytes": 22876,
+        "sha256": "046245ff4b54a512739b47fbade1ccceccee9ba16d83e073c3e19d2144558e3e",
+        "git_blob": "928d5da185b7ce6eddb3fa32dbb8e68ee253c194"
+      }
+    },
+    {
+      "record": "input/sources/full-mask-far-row-factorial-budget.json",
+      "path": "../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/bulk-gaussian-reveal-calibration.md",
+      "identity": {
+        "bytes": 24237,
+        "sha256": "4940a7679536b0299ad182814154d2081247eb3775b2425e683ae11775a9e3ef",
+        "git_blob": "eb575b39fb8f9db4639bf9d0ea74ca6b9e3471cb"
+      }
+    },
+    {
+      "record": "input/sources/full-mask-far-row-factorial-budget.json",
+      "path": "work/full-mask-far-row-factorial-budget.md",
+      "identity": {
+        "bytes": 9790,
+        "sha256": "f89e8d1899603dacf1f209f5ca1abf093f7c26bb6f2f57134346609193c4e196",
+        "git_blob": "9697bc826cd3bc51b40f279da1c8e077bfb47168"
+      }
+    },
+    {
+      "record": "input/sources/full-mask-far-row-factorial-budget.json",
+      "path": "work/review-full-mask-far-row-factorial-budget.md",
+      "identity": {
+        "bytes": 12654,
+        "sha256": "40ba346801fa18ba77a5e0161c9a5aa67a2f708294cfa856ce5dadaf9cdbc09e",
+        "git_blob": "598be03f9ad443d352e9c6f6755f73c36b0c23da"
+      }
+    },
+    {
+      "record": "input/sources/full-mask-far-row-factorial-budget.json",
+      "path": "input/peer-audits/full-mask-far-row-factorial-review-bindings.json",
+      "identity": {
+        "bytes": 4884,
+        "sha256": "302e6e87467678a4a21f11eb119e4686c7272c73f3cc59450151d5655b92b848",
+        "git_blob": "1894805dbbf9609c750c0ff83cf106e6bffca0b2"
+      }
+    },
+    {
+      "record": "input/sources/current-localization-and-cubic-budget-intake.json",
+      "path": "input/peer-audits/current-localization-173-source.txt",
+      "identity": {
+        "bytes": 12496,
+        "sha256": "1be17bb95e4c65308afcbf2a59c63c1dbc598c7de6693fc2405253719c7bb243",
+        "git_blob": "6474e76899df1989d1ba200a30d3453a69f452e6"
+      }
+    },
+    {
+      "record": "input/sources/current-localization-and-cubic-budget-intake.json",
+      "path": "../critical-3d-ising-conformal-limit-defect/work/current-localization.md",
+      "identity": {
+        "bytes": 12983,
+        "sha256": "19aa5096781e333b5ff58e4ca61f56ed84c5313f9d31577d1d69856af02c0b0f",
+        "git_blob": "8325683397a180d64dfc0e0d6c33a454be8061a3"
+      }
+    },
+    {
+      "record": "input/sources/current-localization-and-cubic-budget-intake.json",
+      "path": "../critical-3d-ising-conformal-limit-defect/work/shifted-current-seed.md",
+      "identity": {
+        "bytes": 13388,
+        "sha256": "a2d79626e4a014b45c6777dcf95876c6b486d3f2e9a4c96ae04037a6fcaa4880",
+        "git_blob": "99f092ba431e42c7726615c4162b3839af04f743"
+      }
+    },
+    {
+      "record": "input/sources/current-localization-and-cubic-budget-intake.json",
+      "path": "../critical-3d-ising-conformal-limit-defect/msg/shifted-seed-operator.md",
+      "identity": {
+        "bytes": 13532,
+        "sha256": "122f18f88f9d7cfc721fe449b4e0ac280e3edcbcba6956745449b0d39d141bb8",
+        "git_blob": "54fcebf6909fb7103f92ea87e1f2266d495b8cb8"
+      }
+    },
+    {
+      "record": "input/sources/current-localization-and-cubic-budget-intake.json",
+      "path": "../critical-3d-ising-conformal-limit-defect/msg/shifted-seed-operator-review.md",
+      "identity": {
+        "bytes": 5293,
+        "sha256": "7c0c7dde42b6fd5e0b9ca67053eee97a01b0ec0c93aef5e3a2cd5198cd746e2c",
+        "git_blob": "7c96f232a70fb79478de7cb42df61c8baa0eacdb"
+      }
+    },
+    {
+      "record": "input/sources/current-localization-and-cubic-budget-intake.json",
+      "path": "../critical-3d-ising-conformal-limit-defect/msg/shifted-source-transport.md",
+      "identity": {
+        "bytes": 10586,
+        "sha256": "bfdbd65b4cb69631feda3343e5f43bccc991de3c6a7667b127c5df750149a9c0",
+        "git_blob": "c084a6c0e1f32687042929d65038734e79c36cab"
+      }
+    },
+    {
+      "record": "input/sources/current-localization-and-cubic-budget-intake.json",
+      "path": "../critical-3d-ising-conformal-limit-defect/msg/shifted-source-transport-review.md",
+      "identity": {
+        "bytes": 5369,
+        "sha256": "abf5a378345e037fd4d7871b08b8bf46e17a2cd4f5799d7cc9b787f60f4e07a7",
+        "git_blob": "0b82bcb93b92c613667026fc1f7d9a3f12f10e9b"
+      }
+    },
+    {
+      "record": "input/sources/current-localization-and-cubic-budget-intake.json",
+      "path": "../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/full-mask-cubic-upper-budget.md",
+      "identity": {
+        "bytes": 20201,
+        "sha256": "ac60d8c3aede45556cffbdf9bb8220de03368ec48bc4d7c3fb6b1077e912d4bd",
+        "git_blob": "870dc3eb7f17766d8f3598a15075a69361208fdd"
+      }
+    },
+    {
+      "record": "input/sources/current-localization-and-cubic-budget-intake.json",
+      "path": "../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-full-mask-cubic-upper-budget.md",
+      "identity": {
+        "bytes": 18523,
+        "sha256": "ecf2810e1ab2cf1823027480e26864372a8470c3680f18155165e7e820797cda",
+        "git_blob": "3c181e85e2ed3bc8946b05532dbde0df1dcf44e4"
+      }
+    },
+    {
+      "record": "input/sources/current-localization-and-cubic-budget-intake.json",
+      "path": "work/current-localization-and-cubic-budget-intake.md",
+      "identity": {
+        "bytes": 12988,
+        "sha256": "6f98945cca77bdde3b12dd960a8d056fa617fc1b45a1bddcffd6b73c0c2c45d3",
+        "git_blob": "ef70c12f618268a862df5ccce49f34c2f8bd8c33"
+      }
+    },
+    {
+      "record": "input/sources/current-localization-and-cubic-budget-intake.json",
+      "path": "input/peer-audits/defect-94-shifted-seed-intake.md",
+      "identity": {
+        "bytes": 16452,
+        "sha256": "fcfeabe60285f31e56b8fa488647ac359bf534d0a8ebad9860fbacd23ef936b7",
+        "git_blob": "2fd35433daaa8fb388932e969cd233d6525081d3"
+      }
+    },
+    {
+      "record": "input/sources/current-localization-and-cubic-budget-intake.json",
+      "path": "input/peer-audits/defect-94-shifted-seed-intake.json",
+      "identity": {
+        "bytes": 9466,
+        "sha256": "945de873656b979aa6d03bb1a3c1ca6f8422b22e5696b70e1e6d4e43b7c6780c",
+        "git_blob": "a7f0aac0a5c8e4c1a120d21f265a3298cb0ef1d2"
+      }
+    }
+  ],
+  "source_identity_declarations": 27,
+  "source_identity_unique_paths": 24,
+  "pinned_input_checks": [
+    {
+      "record": "input/sources/critical-collision-occupation-budget.json",
+      "commit": "1739c5b956c9a7c87cc5c6dfc84eecf7c0145c9a",
+      "path": "research/critical-3d-ising-conformal-limit-defect/work/current-localization.md",
+      "git_blob": "6474e76899df1989d1ba200a30d3453a69f452e6",
+      "verification": "local immutable Git object complete bytes compared"
+    },
+    {
+      "record": "input/sources/critical-collision-occupation-budget.json",
+      "commit": "1739c5b956c9a7c87cc5c6dfc84eecf7c0145c9a",
+      "path": "research/critical-3d-ising-conformal-limit-defect/msg/current-localization-proof-review.md",
+      "git_blob": "7fbc47473928875929506fb7e84d22666efff111",
+      "verification": "local immutable Git object complete bytes compared"
+    },
+    {
+      "record": "input/sources/critical-collision-occupation-budget.json",
+      "commit": "2031bf161d8620f4025ae10eba535b5b85d5a195",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ordinary-fold-mesoscopic-source-separation.md",
+      "git_blob": "7561d5417e1bf8fe1140139ada40ab6290694c3d",
+      "verification": "local immutable Git object complete bytes compared"
+    },
+    {
+      "record": "input/sources/critical-collision-occupation-budget.json",
+      "commit": "2031bf161d8620f4025ae10eba535b5b85d5a195",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/positive-source-clock-and-defect-adoption.md",
+      "git_blob": "3571a9631fc76917a80bf74ad92fb48e89237c91",
+      "verification": "local immutable Git object complete bytes compared"
+    },
+    {
+      "record": "input/sources/full-mask-far-row-factorial-budget.json",
+      "commit": "84cedfb2533e6e1cd77379dfbbae4afabcc02dd3",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/full-mask-cubic-upper-budget.md",
+      "git_blob": "870dc3eb7f17766d8f3598a15075a69361208fdd",
+      "verification": "local immutable Git object complete bytes compared"
+    },
+    {
+      "record": "input/sources/full-mask-far-row-factorial-budget.json",
+      "commit": "84cedfb2533e6e1cd77379dfbbae4afabcc02dd3",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-full-mask-cubic-upper-budget.md",
+      "git_blob": "3c181e85e2ed3bc8946b05532dbde0df1dcf44e4",
+      "verification": "local immutable Git object complete bytes compared"
+    },
+    {
+      "record": "input/sources/full-mask-far-row-factorial-budget.json",
+      "commit": "1a3d3e4fae42f2d101a6b576231a76204ea5b7a9",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/complete-mask-cubic-gain.md",
+      "git_blob": "928d5da185b7ce6eddb3fa32dbb8e68ee253c194",
+      "verification": "GitHub exact-ref complete bytes compared"
+    },
+    {
+      "record": "input/sources/full-mask-far-row-factorial-budget.json",
+      "commit": "1a3d3e4fae42f2d101a6b576231a76204ea5b7a9",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/bulk-gaussian-reveal-calibration.md",
+      "git_blob": "eb575b39fb8f9db4639bf9d0ea74ca6b9e3471cb",
+      "verification": "GitHub exact-ref complete bytes compared"
+    },
+    {
+      "record": "input/sources/current-localization-and-cubic-budget-intake.json",
+      "commit": "1739c5b956c9a7c87cc5c6dfc84eecf7c0145c9a",
+      "path": "research/critical-3d-ising-conformal-limit-defect/work/current-localization.md",
+      "git_blob": "6474e76899df1989d1ba200a30d3453a69f452e6",
+      "verification": "local immutable Git object complete bytes compared"
+    },
+    {
+      "record": "input/sources/current-localization-and-cubic-budget-intake.json",
+      "commit": "94a540d06918e404f2da7994f41fe1ea3ed5329a",
+      "path": "research/critical-3d-ising-conformal-limit-defect/work/current-localization.md",
+      "git_blob": "8325683397a180d64dfc0e0d6c33a454be8061a3",
+      "verification": "local immutable Git object complete bytes compared"
+    },
+    {
+      "record": "input/sources/current-localization-and-cubic-budget-intake.json",
+      "commit": "94a540d06918e404f2da7994f41fe1ea3ed5329a",
+      "path": "research/critical-3d-ising-conformal-limit-defect/work/shifted-current-seed.md",
+      "git_blob": "99f092ba431e42c7726615c4162b3839af04f743",
+      "verification": "local immutable Git object complete bytes compared"
+    },
+    {
+      "record": "input/sources/current-localization-and-cubic-budget-intake.json",
+      "commit": "94a540d06918e404f2da7994f41fe1ea3ed5329a",
+      "path": "research/critical-3d-ising-conformal-limit-defect/msg/shifted-seed-operator.md",
+      "git_blob": "54fcebf6909fb7103f92ea87e1f2266d495b8cb8",
+      "verification": "local immutable Git object complete bytes compared"
+    },
+    {
+      "record": "input/sources/current-localization-and-cubic-budget-intake.json",
+      "commit": "94a540d06918e404f2da7994f41fe1ea3ed5329a",
+      "path": "research/critical-3d-ising-conformal-limit-defect/msg/shifted-seed-operator-review.md",
+      "git_blob": "7c96f232a70fb79478de7cb42df61c8baa0eacdb",
+      "verification": "local immutable Git object complete bytes compared"
+    },
+    {
+      "record": "input/sources/current-localization-and-cubic-budget-intake.json",
+      "commit": "94a540d06918e404f2da7994f41fe1ea3ed5329a",
+      "path": "research/critical-3d-ising-conformal-limit-defect/msg/shifted-source-transport.md",
+      "git_blob": "c084a6c0e1f32687042929d65038734e79c36cab",
+      "verification": "local immutable Git object complete bytes compared"
+    },
+    {
+      "record": "input/sources/current-localization-and-cubic-budget-intake.json",
+      "commit": "94a540d06918e404f2da7994f41fe1ea3ed5329a",
+      "path": "research/critical-3d-ising-conformal-limit-defect/msg/shifted-source-transport-review.md",
+      "git_blob": "0b82bcb93b92c613667026fc1f7d9a3f12f10e9b",
+      "verification": "local immutable Git object complete bytes compared"
+    },
+    {
+      "record": "input/sources/current-localization-and-cubic-budget-intake.json",
+      "commit": "84cedfb2533e6e1cd77379dfbbae4afabcc02dd3",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/full-mask-cubic-upper-budget.md",
+      "git_blob": "870dc3eb7f17766d8f3598a15075a69361208fdd",
+      "verification": "local immutable Git object complete bytes compared"
+    },
+    {
+      "record": "input/sources/current-localization-and-cubic-budget-intake.json",
+      "commit": "84cedfb2533e6e1cd77379dfbbae4afabcc02dd3",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-full-mask-cubic-upper-budget.md",
+      "git_blob": "3c181e85e2ed3bc8946b05532dbde0df1dcf44e4",
+      "verification": "local immutable Git object complete bytes compared"
+    }
+  ],
+  "handoff_frozen_bindings_checked": 7,
+  "localization_archive": {
+    "old_commit": "1739c5b956c9a7c87cc5c6dfc84eecf7c0145c9a",
+    "old_blob": "6474e76899df1989d1ba200a30d3453a69f452e6",
+    "old_bytes": 12496,
+    "new_commit": "94a540d06918e404f2da7994f41fe1ea3ed5329a",
+    "new_blob": "8325683397a180d64dfc0e0d6c33a454be8061a3",
+    "new_bytes": 12983,
+    "delta": "One added shifted-seed navigation paragraph plus separating blank line; no finite theorem, proof or normalization change. Old archive remains exact."
+  },
+  "historical_receipt_local_git_verified": {
+    "commit": "140d7bffe8643d9d196b846f1ed2aa037e2b5c74",
+    "parent": "94a540d06918e404f2da7994f41fe1ea3ed5329a",
+    "tree": "c84f89799992cd056aa092f4d48ae5235f96fe65",
+    "changed_own_paths": 15,
+    "all_listed_blob_and_length_identities_match": true,
+    "outside_blob_mode_entries_preserved": 1904,
+    "remote_readbacks_not_replayed": true,
+    "seventh_review_all15_bindings_match_this_snapshot": true,
+    "seventh_review_parent_refresh": "3e1d41d133a29671ffd0bee4f83d9fba6f1b2b0c to94a540d peer-only; own diff checked empty",
+    "race_object_0850217_is_not_published_receipt": true
+  },
+  "registry": {
+    "claims": 130,
+    "sources": 36,
+    "records": 44,
+    "new_ids": {
+      "claims": [
+        "CRITICAL_COLLISION_OCCUPATION_BUDGET",
+        "FULL_MASK_FAR_ROW_FACTORIAL_BUDGET"
+      ],
+      "sources": [
+        "PEER_SHARP_CURRENT_LOCALIZATION",
+        "PEER_COMPLETE_CUBIC_UPPER_BUDGET"
+      ]
+    },
+    "O1-O5": "all open",
+    "active_route": "Original-variance ordinary-fold collective/common-order positive amplitude remains unproved",
+    "challenger": "Original-reference dense count entropy and further physical/reflected gap remain open",
+    "new_record_proofs": [
+      "work/critical-collision-occupation-budget.md",
+      "work/full-mask-far-row-factorial-budget.md",
+      "work/current-localization-and-cubic-budget-intake.md"
+    ]
+  },
+  "scope_findings": {
+    "peer_credit": "Actual radial occupation, bubble-divisor obstruction and product-certificate ceiling at94 already published and credited. Self-source alone is not new mechanism.",
+    "OC": "Nonradial compact same-profile positive-core window; scalar comparison not current-law identification. Original two-current conditioned union occupation. FixedR outer limit precedes scale limit. Product-certificate ceiling is not a defect or Gamma upper bound.",
+    "FB": "All-strength factorial bad-mask probability retains original unpruned rational Gaussian bulk mask and root factor. Complete cubic response still contains alpha^2 N/lambda; O(alpha^3) needs N/lambda<=alpha. No full-posterior or higher-degree tail conclusion.",
+    "audit_scope": "Canonical arbitrary-label localization separate from older distinct-label review; historical and newly read sources distinguished. No whole-unit or whole-literature certification."
+  },
+  "coordinator_reported_gate": {
+    "files": 813,
+    "claims": 130,
+    "sources": 36,
+    "records": 44,
+    "dependency_paths": 196,
+    "pins": 191,
+    "links": 1814,
+    "markdown_files": 350,
+    "negative_controls": 13,
+    "recovery_groups": 10,
+    "recovery_members": 46,
+    "diff_check": "PASS reported",
+    "replayed_by_reviewer": false
+  },
+  "blockers": [],
+  "review_markdown_identity": {
+    "bytes": 9902,
+    "sha256": "a1756c276983849fc4f6952dc4bdf5bd5ad0896026f772c017c993f58ec871ed",
+    "git_blob": "df70d64a5b0d76c034d107574cd09157f4cec5b3"
+  }
+}
