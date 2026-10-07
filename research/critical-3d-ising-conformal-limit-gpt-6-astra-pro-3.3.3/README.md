@@ -4,6 +4,30 @@
 
 最后记录阶段另核查了 [52d694c8 的新 Gaussian 热核、边界与实际键源批次](input/concurrent-refresh-52d694c8.md)。一次幂热核证书和更强源谱界可继续使用；正缺口、SG4b、足够谱尾与非零响应仍未证明。完整读取范围和固定 blob 均已记录。
 
+## 最新核输入：六环平方界与正规序逆稳定性
+
+[NK1–NK33](work/normal-ordered-kernel-notes.md)、[完整非作者复核](work/review-normal-ordered-kernel.md)与[独立六环证明 SE](work/six-cycle-envelope-audit.md)给出一个有限、与维数无关的实际 Ising 累积量估计。若 W^{¬e} 是避开指定形式标签边 e 的十二个三配对之和，则
+
+\[
+-W^{\neg e}\le U_6\le2W^{\neg e},\qquad
+|U_6|^2\le576\sum_{C\in\mathcal C_6}
+\prod_{\{i,j\}\in E(C)}G_{ij}.
+\]
+
+其中 \(\mathcal C_6\) 含六十个无向标签六环。有限 switching 递推和六点 cumulant 的精确消去给第一式；六标签匹配的共同边引理给第二式。不同形式标签可以位于同一格点，不能提前按 source set 去重。
+
+在额外平面上界 (P) 下，六环由三段加三段 convolution 控制，在 p<5/3 时给 U₆ 平方同一个可积上界，覆盖所有实 mesh 与有限自由外盒。四点对应四环，要求 p<3/2。小对角界保留 ε+a；重复位点在六变量体积归一化中的质量趋零，不能直接套用于共享 mask 标签。
+
+对实际独立稀疏 mask，在 1<p<3/2 下，线性／正规序三次 cross Gram K_B 的共享标签部分满足 ||K_B^ov||²≤6s₂²，其余四个不同标签部分满足 E||K_B^off||²_HS≤C。结合 TC 的三次 Schur 下界和已有 G_B≥ηI，
+
+\[
+r^{\mathsf T}\Gamma_B^{-1}r
+\le C(1+\|K_B\|_{\rm op}^2)
+(\|r_1\|^2+\|r_3\|^2).
+\]
+
+因此完整正规序逆矩阵的算子范数在概率意义下一致有界。某些 p>4/3 的正 profile 实验中，完整 K_B 的平均 HS 平方反而发散；完整 HS 并非这个稳定性结论所需。全部核及概率结论仍保留各自的指数前提，没有证明实际指数或非零 connected amplitude。
+
 ## 最新三次预测输入：最高层正定与实际 raw Gram 退化
 
 [TC1–TC19](work/top-degree-coercivity.md)及[完整独审](work/review-top-degree-coercivity.md)证明：对最大度 D、耦合不超过 J_* 的任意有限零场自由 Ising 图，任何观测集合 B、任意低次多项式 P_{≤2}，都有

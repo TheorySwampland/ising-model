@@ -14,6 +14,8 @@
 
 ### 补充背景
 
+2026-10-07 [有限六累积量及稀疏逆稳定性 NK1–NK33](work/normal-ordered-kernel-notes.md)、[全文非作者独审](work/review-normal-ordered-kernel.md)和[独立六环证明 SE](work/six-cycle-envelope-audit.md)已补上新的核输入。有限实际 U₆ 满足 −W^{¬e}≤U₆≤2W^{¬e}，平方不超过六十个无向六环乘积之和的 576 倍；全部形式重复标签保留。平面 (P) 下六点体积 L² 的范围为 p<5/3，四点为 p<3/2。1<p<3/2 时重叠 cross Gram 有确定性算子界、其余部分有平均 HS 界，结合 TC 得正规序完整线性／三次逆矩阵的概率紧性；尚非完整最优三次极限。
+
 2026-10-07 [最高三次层 TC1–TC19](work/top-degree-coercivity.md)及[独审](work/review-top-degree-coercivity.md)给任意有限 bounded-degree Ising 观测集合、任意低次消去后的统一下界 E|P|²≥c₃Σ|b_S|²，因而完整三次 Schur 补≥c₃I。[实际临界平面 RG1–RG16](work/critical-plane-raw-gram.md)及[独审](work/review-critical-plane-raw-gram.md)同时证明更强的 raw 线性／三次全 Gram 一致下界不成立：确定平面与实际稀疏 mask 都发生退化。稀疏退化只需实际 infrared 界，(P) 仅改善速率；正规序剪切后的系数范数也趋零，所以与 TC 不矛盾。完整三次投影极限仍需实际核与随机余项控制。
 
 2026-10-07 [实际局部创新与谱余量 SP1–SP18](work/local-innovation-schur-gap.md)及[全文非作者审查](work/review-local-innovation-schur-gap.md)进一步检查 GR 的有限能量入口。覆盖三个实际键 seed 的六顶点条件创新满足逐外部配置 Γ^ξ≥e^{−72β_c}I₃，但同一创新在原生 OS 及全部联合谱中严格为零；条件均值的矩阵谱与 Schur 余量仅为原量乘 λ²。普通正定创新不能直接提供实际谱下界。另已准确识别 μ_* 为 q 到 s、b₀ 全部未来／切向平移闭包的带限投影距离；尚无所需长程角度、正谱质量或有限源预算。
