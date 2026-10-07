@@ -1,8 +1,55 @@
 # 当前状态
 
-更新：2026-10-07，固定奇数远源定量批次。**原始联合问题尚未解决。** 完整题面见 [input/problem.md](../input/problem.md)。本次从实际远端 main 接续，完成[七个 unit 的只读核查](../input/resume-2026-10-07.md)，随后关闭了旧状态中的增长外部模和固定奇源环带亏损。完整证明与适用范围见 [growing-odd-source-factorization.md](../work/growing-odd-source-factorization.md)，独立逐项核查见 [review-growing-odd-source-factorization.md](../work/review-growing-odd-source-factorization.md)。
+更新：2026-10-07，源数一致与正则保护半径批次。**原始联合问题尚未解决。** 完整题面见 [input/problem.md](../input/problem.md)。本次从实际远端 main 接续，完成[七个 unit 的只读核查](../input/resume-2026-10-07.md)。首批已经关闭增长外部模和固定奇源环带亏损；本批进一步允许 k_N = o(log N)，并把完整局部窗口扩大到任意 δ < 1/90。其他 unit 保持只读，全部来源按实际证明和固定提交记录。
 
-## 最新定理：源几何任意的完整计数增长窗
+## 最新结果：任意远源几何、增长源数、扩大局部窗口
+
+[源数补充稿](../work/logarithmic-source-cardinality.md)与[独立复核](../work/review-logarithmic-source-cardinality.md)保留全部源数因子和独立于 k 的起始阈值。[保护半径稿](../work/regular-guard-source-windows.md)与[独立复核](../work/review-regular-guard-source-windows.md)重新选择最大半径，得到最新范围：对每个固定 0 < δ < 1/90、每个 N ≥ N_δ、整数 1 ≤ n ≤ ⌊N^δ⌋、u ∈ Λ_n 及任意有限正奇数源集 P ⊂ Λ_N^c、k = |P|，
+
+\[
+\boxed{\operatorname{TV}\!\left(
+\mu_{\{u\}\cup P}|_{E(\Lambda_n)},\mu_{u\infty}|_{E(\Lambda_n)}
+\right)\le
+\min\!\left\{1,C_\delta\left[
+\sqrt{\frac{k}{\log N}}+k^2N^{-c_\delta}\right]\right\}.}
+\tag{NW1}
+\]
+
+C_δ、c_δ 和 N_δ 均不依赖 k 或源几何。目标也可替换成 P 中任意 p₀ 的 μ_{up₀}。故 k_N = o(log N) 时仍有一致局部 IIC 收敛；当 k_N ≤ (log N)^θ、0 ≤ θ < 1 时，速率为 O((log N)^{−(1−θ)/2})。这是完整整数计数边缘律；每个 N 下先固定有限源再取自由体积极限，不定义无限源电流，也不对任意已揭示边界扇区声称一致性。
+
+本批的尺度改进来自一个实际正则保护半径 R_*：用固定倍率 Q ≥ 32 及全部二次比较分离常数选出 J ≍ log S 个正则半径，取最大者 R_*，只删除它作为标记，令 H = R_*/8。P3、P1 和原始 unit 已证 χ_R ≥ cR^{4/3} 给
+
+\[
+g_*(H)\ge q(R_*)\ge cH^{-5/3},\qquad
+\frac{\rho_H(S)}{g_*(H)}\le\frac{C}{Sg_*(H)^2}
+\le C\frac{H^{10/3}}S.
+\tag{NW2}
+\]
+
+这个较强分母只在所选保护半径上使用。每个充分大外尺度都能重新作此选择，剩余 J−1 个半径仍为正比例的对数个数；原来的 p 相关 admissible 标记集合保持不变。因此全尺度、完整跨界外部电流模满足
+
+\[
+\mathfrak m_h(S)\le C_\nu/\log S,
+\qquad h\le S^\nu,\quad 0<\nu<1/5.
+\tag{NW3}
+\]
+
+对每个固定 a < 1/30，存在较大缓冲指数 b 及独立于 k 的常数，使根在 Λ_{⌊N^a⌋} 中移动时，
+
+\[
+\left|\frac{f_v}{f_u}-1\right|
++\left|\frac{\Omega_v}{\Omega_u}-1\right|
+\le C_a\left[k/\log N+k^3N^{-c_a}\right],
+\tag{NW4}
+\]
+
+而 Λ_{⌊N^b⌋} 外完整总流及完整根标记端口划分的联合 TV 不超过 min{1,C_a[k/log N + k²N^{−c_a}]}。这些相对量和外部 TV 在 k_N = o(log N) 下也一致趋零。固定 k 时绝对均值差 |Ω_v−Ω_u| 仍为 O_{k,a}(1/log N)，增长 k 时未将相对控制改称同一绝对控制。
+
+局部尺度参数现在可以选择 ν < 1/5、κ < 1/3、γ > 3/2，并满足 2δ < α、γα < a < νb、b < κ/2。严格下端逼近 3δ、上端逼近 1/30，得到 δ < 1/90；原二击余项因 a < κ/10 仍衰减。正文给出 δ = 1/100 的准确有理数实例。所有指数端点继续排除。
+
+原始固定纯幂、全序列唯一随机场、实际非高斯缺陷及完整共形协变仍未解决。(NW1)–(NW4) 保留零阶对数速率，没有给径向尾区间趋零或网格除法后的特殊共形消失。解析四点接口另作批次。以下首批与旧批次正文保留其原有充分范围，较新窗口和源数量以上方结论为准。
+
+## 首批定理：固定源数的完整计数增长窗
 
 在题面同一临界无限自由态中，令 P 为 Λ_N 外任意 k 个不同端口，k 固定且为正奇数。对所有固定 0 < δ < 1/108、全部充分大实数 N、1 ≤ n ≤ ⌊N^δ⌋ 及 u ∈ Λ_n，
 

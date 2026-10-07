@@ -2,7 +2,25 @@
 
 从 [ENTRY.md](ENTRY.md) 开始；确切联合命题见 [input/problem.md](input/problem.md)，已证结果与原题缺口见 [output/status.md](output/status.md)。本 unit 独立研究实际临界最近邻模型，其他 unit 地位平等、只读。原始问题尚未解决。
 
-## 最新批次：固定奇数远源的定量增长窗
+## 最新定量批次：源数增长与正则保护半径
+
+2026-10-07 的[源数一致补充](work/logarithmic-source-cardinality.md)追踪每个源数因子，[正则保护半径推论](work/regular-guard-source-windows.md)进一步扩大窗口。两稿分别附有[源数复核](work/review-logarithmic-source-cardinality.md)和[保护半径复核](work/review-regular-guard-source-windows.md)。对每个固定 0 < δ < 1/90，存在全部独立于有限正奇数 k 的 C_δ、c_δ、N_δ，使任意 k 个位于 Λ_N 外的不同源、u ∈ Λ_n、1 ≤ n ≤ ⌊N^δ⌋ 满足
+
+\[
+\boxed{\operatorname{TV}\!\left(
+\mu_{\{u\}\cup P}|_{E(\Lambda_n)},\mu_{u\infty}|_{E(\Lambda_n)}
+\right)\le
+\min\!\left\{1,C_\delta\left[
+\sqrt{\frac{k}{\log N}}+k^2N^{-c_\delta}\right]\right\}.}
+\]
+
+因此 k_N = o(log N) 时仍有一致的完整局部计数 IIC 极限。端口几何继续任意，每个源集在自由体积极限前保持有限。相比首批，新证明直接比较相对根重数，以一次 k 控制对数误差；非根组件误差的三次源数在开方后显式处理。
+
+保护半径从每次选出的正则半径中保留最后一个 R_*，令 H = R_*/8，其余半径用于原二次比较。P1、P3 和实际磁化率下界给 \(g_*(H)\ge cH^{-5/3}\)，因而带两次源分母的尾项为 \(CH^{10/3}/S\)。只删去一个标记半径仍保留正比例的对数个数；由此近根窗口 h ≤ S^ν 的外部 TV 允许任意 ν < 1/5。
+
+对根半径 N^a、任意固定 a < 1/30，相关比及相对根重数误差为 \(C_a[k/\log N+k^3N^{-c_a}]\)，较大缓冲区外的完整总流与根标记划分 TV 为 \(\min\{1,C_a[k/\log N+k^2N^{-c_a}]\}\)。这两项也允许 k_N = o(log N)。固定 k 时保留绝对重数均值的 O(1/log N) 稳定。局部与外部两个记录之间的独立性、原始非高斯共形联合目标均未在此证明。
+
+## 首批：固定奇数远源的定量增长窗
 
 2026-10-07 从远端 main f245ef496b4de1c8fba44871c6b1f1f2afa9163c 接续；[七个 unit 的只读核查](input/resume-2026-10-07.md)保留原始目标、实际来源及未发布内容的边界。本批的[完整证明](work/growing-odd-source-factorization.md)和[独立复核](work/review-growing-odd-source-factorization.md)关闭了前批准确保留的奇源环带亏损。
 
