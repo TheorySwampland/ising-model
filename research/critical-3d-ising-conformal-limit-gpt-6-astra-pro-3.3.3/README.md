@@ -8,6 +8,30 @@
 
 [第二阶段报告](output/continuation-phase2-2026-10-07.md)固定第10–27批的主要证明、原始缺口和后续方向；[精确发布清单](output/continuation-publication-phase2-2026-10-07.json)保存18批、113文件版本的commit／tree／hash。九份完整来源及失败路线按[读取清单](input/continuation-source-manifest-phase2.json)归档，包含同期AL、WC、18cf/fb548最新erasure接口；[两条既有Forum回复](input/forum-2026-10-07-observation.json)保存实际正文与回读。其他peer仅入口／仅tree清单的范围单独注明。该历史记录截止CR；其后已通过的BL与PS见下一节，其他未审candidate仍不并入已完成结论。
 
+## 最新原始响应结果：逐边优化与整个平面的预算限制
+
+[WD1–WD11](work/weighted-dilution-local-budget.md)及[全文独审](work/review-weighted-dilution-local-budget.md)保持同一原图、四个固定非负分离源和所有原方差。其非均匀稀释入口已由defect unit的CA1更强覆盖，准确归属后继续推出
+
+\[
+D=-\kappa(M_1,M_2,M_3,M_4)\ge\sum_e\Psi(a_e,r_e),\qquad
+\Psi(a,r)=\max_{0\le t\le1}(2at-2rt^2).
+\]
+
+这里a_e为实际能量响应系数，r_e为对称非负误差行和。最高值是a²/(2r)或2a−2r，r=0取2a；优化无需误差矩阵半正定，并支配最优均匀稀释证书。四张量正性给原支配源δ_w≥12ΣΨ/V_w²。需要的新格点输入仍是该和的正确尺度正下界。
+
+WD另将原能量响应精确写成两项分别带源的原双电流不连接概率，连接判断保留所有分量。微观键的两个端点融合时，这个源平均目前没有所需正下界；既有增广电流交叉或除以B_N后的分离不能直接代替它。
+
+[DC1–DC11](work/dilution-window-dimension-budget.md)与[全文独审](work/review-dilution-window-dimension-budget.md)假设(P)：G≤C(1+r)^(−p)、1<p<2，以固定b_a=c a^(3−p/2)和四个固定紧源给
+
+\[
+\sup_{E\text{ finite planar}}W_a(E)\le Ca^{2p-2},\qquad
+\sup_{E\text{ finite bulk}}W_a(E)\le Ca^{2p-3}.
+\]
+
+即使平面位置随a变化、有限窗口任意增长和独立概率逐边优化，平面证书也因p>1趋零。更强CA1允许的幅度／端点最大值只增加固定常数。bulk在p>3/2时由此迫零，其他范围未迫零。规范化证书的结论另需相同序列liminf V_a>0；(P)本身不提供该条件。所有式子仅上界下界证书，实际D、Binder及其他平面方法未被上界或否定。
+
+[完整来源与桥接记录](input/local-response-source-audit.md)保留f374七份peer全文intake及每位读者的真实范围。两个直接桥已明确不足：BC精确重复点质量只回推出较弱Binder幂下界；DSS fixed-pair PSD给的真实局部ratio-gradient响应下界在(P/R)下总量也趋零。原始正幅度、完整后验高次数尾、固定纯幂场F和SCT均仍待新输入。
+
 ## 最新实际预测结果：完整原 bulk mask 的全部三次上界
 
 [FC1–FC25](work/full-mask-cubic-upper-budget.md)与[全文独审](work/review-full-mask-cubic-upper-budget.md)控制原三维 bulk Gaussian 独立观测集合上的全部三次预测。令 λ_N=(G*w_N)(0)，原观察概率为 π_x=(αw_N(x)/λ_N)/(1+αw_N(x)/λ_N)。对每个实际 mask 分别优化，允许系数任意依赖其完整几何；对任意确定性非负ℓ¹线性目标X，

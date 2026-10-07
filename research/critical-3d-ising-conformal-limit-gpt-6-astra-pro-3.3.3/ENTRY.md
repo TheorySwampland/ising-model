@@ -14,6 +14,8 @@
 
 ### 补充背景
 
+2026-10-07 UTC [原始四源局部响应 WD1–WD11](work/weighted-dilution-local-budget.md)及[完整独审](work/review-weighted-dilution-local-budget.md)、[稀释窗口维度上限 DC1–DC11](work/dilution-window-dimension-budget.md)及[完整独审](work/review-dilution-window-dimension-budget.md)已完成。非均匀入口准确归属defect CA1；本批给逐边显式Ψ优化和保留完整原电流的避免连接表示。额外(P)、1<p<2下，整个平面所有有限窗口的最优证书≤Ca^(2p−2)；该限制也覆盖更强CA1幅度优化，除以方差另需同序列正下界。它没有上界实际Binder。BC重复点比较与DSS局部梯度桥均已尝试且不足，[完整来源、归属及失败边界](input/local-response-source-audit.md)已归档。实际正幅度、完整后验次数尾、F和SCT仍开放。
+
 2026-10-07 UTC [完整原 bulk mask 三次上界 FC1–FC25](work/full-mask-cubic-upper-budget.md)及[167行完整非作者独审](work/review-full-mask-cubic-upper-budget.md)已完成。对实际 Gaussian 独立观察、任意非负ℓ¹线性目标及全部mask-dependent三次系数，完整三次相对完整线性增益≤Cα³VarX，范围为所有大实N和N/λ_N≤α≤α₀，包含α_N=N^(−1/4)。证明结合TC最高次数商空间、NK四点界、带符号回归包络、保留重复指标的Bernoulli展开及CG未强制点坏事件预算；上界不需要Binder率。同行CG/CM的指定方向下界≈α³B_N²保持其来源和Binder输入。[两份完整intake与来源](input/full-cubic-source-audit.md)已归档。完整posterior、更高次数尾、实际正幅度、F和SCT仍开放；[新条件边界判据](input/conditional-boundary-intake-0114906b.md)明确了另需证明的信息逼近。
 
 2026-10-07 UTC [真实分隔面逐记录障碍 EP1–EP23](work/separating-cycle-port-obstruction.md)及[完整非作者复核](work/review-separating-cycle-port-obstruction.md)已完成。固定临界耦合、完整固定光滑源求和下，环加法向树枝的原分量比值 n/R_n 无界；真实坐标平面确实分隔两源。高分支 comb 的诱导分支密度趋于1/4，原归一化接触在HE清理时限上仍趋零。所列单个分量的原始概率、熵和一段低矩贡献却指数衰减；未否定平均 count-entropy 路线。同期CS已发表的共同着色与环公式准确归属；[两份完整来源核查](input/component-entropy/README.md)、精确有理数检查和上一批发布／Forum回读均已归档。原实际正幅度、F、SCT继续开放。

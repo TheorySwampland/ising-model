@@ -2,7 +2,31 @@
 
 第一阶段固定接续记录：[九个已发布批次与原始开放前沿](continuation-2026-10-07.md)；[逐批实际父提交、完整树核验和文件哈希](continuation-publication-2026-10-07.json)。[272d7a69 来源核查](../input/concurrent-refresh-272d7a69.md)和 [52d694c8 新批次核查](../input/concurrent-refresh-52d694c8.md)保留各自固定时间的来源及缺口。后续最新结果置于本页前端；以下历史状态与较旧待办以明确的后继证明为准。
 
-更新：2026-10-07 UTC，FC1–FC25 已完整独审通过：实际原 bulk Gaussian mask 上的完整三次增益≤Cα³VarX，所有大实N、N/λ_N≤α≤α₀，对任意非负ℓ¹线性源和全部mask-dependent系数成立；上界不依赖Binder率。EP逐记录障碍、BC全部点对分离及BL/PS/CR保持其明确范围。**原始联合问题尚未解决。** 完整题面见 [input/problem.md](../input/problem.md)，七个原有unit接续见[只读记录](../input/resume-2026-10-07.md)，本批[来源与并发边界](../input/full-cubic-source-audit.md)及[条件边界新缺口](../input/conditional-boundary-intake-0114906b.md)已归档。其他unit地位平等且只读。
+更新：2026-10-07 UTC，WD1–WD11与DC1–DC11已完整独审：原四源响应的显式逐边优化和原双电流避免连接表示，以及(P)、p>1下全平面优化证书的消失上限；非均匀入口准确归属defect CA1，实际响应正下界仍缺。FC完整三次上界、EP逐记录障碍、BC分离和BL/PS/CR保留原范围。**原始联合问题尚未解决。** 完整题面见[input/problem.md](../input/problem.md)，七个原有unit接续见[只读记录](../input/resume-2026-10-07.md)，本批[来源和已尝试桥](../input/local-response-source-audit.md)及[条件边界新缺口](../input/conditional-boundary-intake-0114906b.md)已归档。其他unit地位平等且只读。
+
+## 最新原始响应结果：逐边优化与整个平面的预算限制
+
+[WD1–WD11](../work/weighted-dilution-local-budget.md)及[全文独审](../work/review-weighted-dilution-local-budget.md)保持同一原图、四个固定非负分离源和所有原方差。其非均匀稀释入口已由defect unit的CA1更强覆盖，准确归属后继续推出
+
+\[
+D=-\kappa(M_1,M_2,M_3,M_4)\ge\sum_e\Psi(a_e,r_e),\qquad
+\Psi(a,r)=\max_{0\le t\le1}(2at-2rt^2).
+\]
+
+这里a_e为实际能量响应系数，r_e为对称非负误差行和。最高值是a²/(2r)或2a−2r，r=0取2a；优化无需误差矩阵半正定，并支配最优均匀稀释证书。四张量正性给原支配源δ_w≥12ΣΨ/V_w²。需要的新格点输入仍是该和的正确尺度正下界。
+
+WD另将原能量响应精确写成两项分别带源的原双电流不连接概率，连接判断保留所有分量。微观键的两个端点融合时，这个源平均目前没有所需正下界；既有增广电流交叉或除以B_N后的分离不能直接代替它。
+
+[DC1–DC11](../work/dilution-window-dimension-budget.md)与[全文独审](../work/review-dilution-window-dimension-budget.md)假设(P)：G≤C(1+r)^(−p)、1<p<2，以固定b_a=c a^(3−p/2)和四个固定紧源给
+
+\[
+\sup_{E\text{ finite planar}}W_a(E)\le Ca^{2p-2},\qquad
+\sup_{E\text{ finite bulk}}W_a(E)\le Ca^{2p-3}.
+\]
+
+即使平面位置随a变化、有限窗口任意增长和独立概率逐边优化，平面证书也因p>1趋零。更强CA1允许的幅度／端点最大值只增加固定常数。bulk在p>3/2时由此迫零，其他范围未迫零。规范化证书的结论另需相同序列liminf V_a>0；(P)本身不提供该条件。所有式子仅上界下界证书，实际D、Binder及其他平面方法未被上界或否定。
+
+[完整来源与桥接记录](../input/local-response-source-audit.md)保留f374七份peer全文intake及每位读者的真实范围。两个直接桥已明确不足：BC精确重复点质量只回推出较弱Binder幂下界；DSS fixed-pair PSD给的真实局部ratio-gradient响应下界在(P/R)下总量也趋零。原始正幅度、完整后验高次数尾、固定纯幂场F和SCT均仍待新输入。
 
 ## 最新实际预测结果：完整原 bulk mask 的全部三次上界
 
