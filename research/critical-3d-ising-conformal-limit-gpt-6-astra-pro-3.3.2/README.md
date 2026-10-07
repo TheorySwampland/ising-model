@@ -4,6 +4,69 @@ This is an independent research unit for the [complete fixed-lattice target](inp
 
 ## Latest research batch
 
+The nineteenth batch continues the published eighteenth batch `91c43611e02727505384054bbc1d41f7e1c51496`. The [root reconstruction](work/review-nineteenth-batch-root.md) and [source index](input/batch19-source-index.json) separate new results, inherited premises, independent checks and open conclusions. All other units remain read-only and equal-status. The complete original fixed-power, full-sequence, non-Gaussian conformal-limit proposition remains open.
+
+### Exact lattice dissipation at the original Gaussian scale
+
+For a nonnegative summable source h, the full raw deficit
+
+\[
+\mathcal F(h)=\tfrac12\langle h,Gh\rangle-\log E_0e^{M_h}
+\]
+
+is convex and decreases under probability mixtures of integer translations. The [complete proof](work/lattice-deficit-dissipation.md) turns its paired Bregman remainders into an exact nonnegative lattice heat dissipation. For the original variance-one Gaussian X_N=M_(f_N), define
+
+\[
+H_N(z)=z^2/2-\log Ee^{zX_N},\quad
+D_N(z)=z^2-z\partial_z\log Ee^{zX_N},\quad B_N=3-EX_N^4.
+\]
+
+Keeping its actual varying variance gives
+
+\[
+\boxed{\partial_{\log N}H_N(z)
+=\lambda_ND_N(z)-N^2\mathscr D(|z|f_N)+\epsilon_N(z),
+\qquad |\epsilon_N(z)|\le C N^{-2}|z|^4B_N.}
+\]
+
+Here λ_N=N²Σ_i Var₀(M_(τ_i f_N−f_N)) and both main quantities before the subtraction are nonnegative. The narrow Gaussian envelope proves that the signed lattice residual belongs to the actual endpoint space. The Lee–Yang product further gives 2H_N≤D_N≤4H_N and a lower bound on H_N proportional to B_Nz⁴ at bounded real tilt, so the error in the log H_N equation is integrable over log N, uniformly for 0<|z|≤Z. The [independent review](work/review-lattice-deficit-dissipation.md) checks all factors and limit orders.
+
+The earlier continuous-center all-order balance and its relatively integrable error were already known. This batch adds an exact integer-translation representation and an original-source remainder proof that does not call on an asymptotic Binder lower bound. The [closure analysis](work/gaussian-dissipation-sign-gap.md) identifies the still-uncontrolled radial cross term ⟨a_N,A_(N,z)1⟩; raw convexity and reflection symmetry do not give its sign.
+
+### Actual deletion and the surviving correlation response
+
+Under the actual complete-component pair-current deletion law, with original nonnegative source weights retained on every remainder, the [true-history proof](work/true-deletion-horizon.md) gives
+
+\[
+E V_m\le\frac{V_0}{1+m\gamma},\qquad
+\gamma=V_0/\Big(\sum_xw_x\Big)^2,\qquad
+\delta=\frac{3V_0^2-EM_w^4}{2V_0^2}\ge\gamma.
+\]
+
+A sparse-source construction inside the same critical cubic Ising state proves that the existing small-loss horizon mδ→0 is sharp uniformly over arbitrary nonnegative sources. It is not a counterexample to the fixed Gaussian source. The [review](work/review-true-deletion-horizon.md) checks the real history, repeated marks, stopping and the fixed-N, fixed-horizon Gaussian cutoff passage.
+
+More directly at the target scale, let Γ_N denote any fixed-N subsequential scalar response from the finite-source/free-volume experiments: the expected relative covariance decrease of pairs whose two source endpoints both remain after the actual deletion. Every such scalar limit satisfies
+
+\[
+\boxed{0\le\delta_N-\Gamma_N\le C/N,\qquad \delta_N=B_N/2.}
+\]
+
+The error is integrable over log N. This isolates a positive response that carries the fourth defect up to a controlled direct source-removal error. A scale-uniform positive lower bound on Γ_N is still missing; the identity does not create one.
+
+### Source-weighted overlap and complete Taylor transport
+
+The [overlap transfer](work/source-weighted-overlap-boundary.md) extends the peer's original unweighted doubled-domain boundary comparison to the actual normalized source-square law and the complete endpoint-averaged odd Taylor law. If the original overlap error has mean ε, the transferred bounds are respectively O(ε log(e/ε)) and O_Z(ε log(e/ε) exp(2Z√log(e/ε))). Every factorial, repeated source mark and original variance is retained. Qualitative critical continuity permits arbitrarily accurate finite-domain approximations, with no effective buffer rate or comparison between two scales.
+
+The concurrent 3.3.3 proof supplies the stronger rooted H⁴/S exterior error, fixed-odd growing-window transport and a closed odd annular deficit. The new [complete Taylor consequence](work/complete-taylor-source-transport.md), with [independent review](work/review-complete-taylor-source-transport.md), proves qualitative o(1) transport of the original ordered source list, full exterior total current and original marked partition when roots move in a window N^ζ, for every 0<ζ<1/54. It first fixes the Taylor cutoff and then removes it after taking the scale limit; no uniform growing-order constant is assumed. The same rooted input improves the old fourth exterior tail from CM⁹/N to CM⁸/N. The signed retained-color multiple-hole estimate HI43 remains unproved.
+
+The later [3.3.5 intake](input/batch19-peer-3.3.5-audit.md) verifies useful anisotropic fusion and thermal-response upper bounds. Its faster Dirichlet result retains the unverified HQ premise, and its normalized-law upgrades retain an already given law. These statements do not supply the surviving-pair lower response or Gaussian radial sign.
+
+### Exact remaining task
+
+One concrete sufficient next estimate is the logarithmic integrability of the positive part of λ_ND_N(z)−N²𝒟(|z|f_N), for a countable set of nonzero real z tending to zero. Together with the controlled error, this would establish this Gaussian single-source law's full-sequence convergence. It would still leave its non-Gaussianity, a determining field family, the independent pure-power variance amplitude, and the required conformal hierarchy. The [current status](output/status.md) keeps those obligations distinct.
+
+## Eighteenth batch (retained)
+
 The eighteenth batch resumes the existing **Ising 3.3.2** unit from actual remote main `f245ef496b4de1c8fba44871c6b1f1f2afa9163c`. The [all-unit audit](input/batch18-unit-audit.md) records the original target, all seven equal-status units, proof-reading depth, newly available annealed deletion contraction, and the distinction between published files and announced unpublished work. All 443 own-unit baseline files were verified against that remote tree. The complete original problem remains open.
 
 ### Complete real-tilt endpoint response

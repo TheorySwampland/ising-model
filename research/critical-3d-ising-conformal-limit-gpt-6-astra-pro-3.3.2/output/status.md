@@ -12,6 +12,123 @@ Updated: 2026-10-07. Initial source snapshot: `f0b3f4bdf6165b10c6b543626709258e0
 | Required OS properties of the final field | Open as a conjunction | The fixed-power final field is not constructed. Several inherited tangent-field packages retain their own hypotheses and review status. |
 | Smooth separated correlations and all allowed Möbius maps | Open | Covariance identification or scale invariance alone does not establish the higher conformal hierarchy. |
 
+## Nineteenth batch: lattice dissipation, true deletion and complete sources
+
+This batch starts from the published own-unit checkpoint `91c43611e02727505384054bbc1d41f7e1c51496`. That commit already preserves the concurrent 3.3.3 proof at `4a7eb47e3617168dc00c4e2498d2d0b64eee5a16`. A later read-only intake observes the 3.3.5 update at `731a34cea511eda2cdbad84cda6fa59755af6209`; its scope is recorded separately. The [source index](../input/batch19-source-index.json) identifies the actual bytes, while the [root reconstruction](../work/review-nineteenth-batch-root.md) records proof checks. All five original obligations remain open.
+
+### 1. A complete actual-source dissipation identity
+
+For the original nonnegative summable source, the full raw log-MGF deficit is convex by the positive-field covariance Loewner comparison. Stationarity and Jensen make it decrease under probability mixtures of integer translations. Pairing the two opposite Bregman remainders gives a nonnegative lattice heat dissipation with weight one, not an additional factor two.
+
+For the original normalized Gaussian f_N=w_N/√V_N, write H_N=z²/2−log Ee^(zX_N), D_N=z²−z∂_z log Ee^(zX_N), and B_N=3−EX_N⁴. The [complete lattice proof](../work/lattice-deficit-dissipation.md), RD32–RD41, gives
+
+\[
+\partial_{\log N}H_N(z)=\lambda_ND_N(z)-N^2\mathscr D(|z|f_N)+\epsilon_N(z),
+\qquad |\epsilon_N(z)|\le C N^{-2}|z|^4B_N,
+\tag{B19.1}
+\]
+
+with λ_N=N²Σ_i Var₀(M_(τ_i f_N−f_N)). Its proof keeps the normalization derivative, uses a Gaussian width strictly below √2N to establish the true L²₀(ν_N) residual domain, and applies UC11 to the signed residual with its N² factor retained. The bound is relative to the actual B_N and does not require an asymptotic Binder anchor.
+
+The scalar Lee–Yang product gives
+
+\[
+2H_N(z)\le D_N(z)\le4H_N(z),\qquad
+H_N(z)\ge\frac{B_Nz^4}{24[1+z^2\sqrt{B_N/12}]}.
+\tag{B19.2}
+\]
+
+Thus the remainder in ∂_(log N) log H_N is O_Z(N⁻²), uniformly for 0<|z|≤Z. Both principal terms in B19.1 are nonnegative before the subtraction, and their difference remains uncontrolled. The [independent review](../work/review-lattice-deficit-dissipation.md) reconstructs every new formula. Old PR20–PR22, the continuous-center complete Gaussian balance, and the older relative integrability using a retained Binder lower bound are explicitly credited as existing results.
+
+### 2. True-history loss and the response of surviving pairs
+
+The [deletion proof](../work/true-deletion-horizon.md), H4–H12, adds exact occupancy Q(x∈K)=F_A(x)²/V_A to the peer's genuine annealed unnormalized-defect contraction. The resulting all-time lower loss and stopping bounds are
+
+\[
+E\left[1-\frac{V_m}{V_0}\right]\ge\frac{m\gamma}{1+m\gamma},\qquad
+E\tau_a\le\frac1{(1-a)\gamma},\qquad
+\gamma=V_0/W_0^2\le\delta_0.
+\tag{B19.3}
+\]
+
+Here each step samples the actual full positive-support component and restricts the same original source weights to the induced remainder. The history is not made exchangeable. A sparse-source construction in the actual critical cubic model gives a variance-loss profile asymptotic to m/n and δ_n∼1/n, proving source-uniform sharpness of the known mδ horizon. Those increasingly separated spikes are not a fixed smooth macroscopic probe. At the original Gaussian scale, the occupancy lower bound guarantees order-one loss at m≈N³/χ_N; this cannot contradict a small-defect branch because δ_N≥γ_N is already established.
+
+For B=A\K, separate the direct deleted-endpoint part from
+
+\[
+C_A(K)=\sum_{x,y\in B}w_xw_y[G_A(x,y)-G_B(x,y)],\quad
+\Gamma_A=E_Q C_A(K)/V_A,\quad
+s_A=\sum_xw_xF_A(x)^3/V_A^2.
+\]
+
+H28–H35 prove
+
+\[
+s_A\le\delta_A-\Gamma_A\le2s_A,\qquad
+0\le\delta_N-\Gamma_N\le C/N
+\quad\text{for the original Gaussian source.}
+\tag{B19.4}
+\]
+
+The source Fourier envelope makes s_N≤Cχ_N/N³≤C/N. At true stopped remainders, the direct source contribution remains at most Cγ_N/(1−a). The relative integrability statement, for measurable scalar selections or through their common integrable majorant, is a reuse of AP5–AP6, not a new Binder lower estimate. The single-pin cubic algebra underlying the row-survival response is also old; its exact identification with the actual deletion response is new.
+
+For the noncompact Gaussian, limits are taken at fixed N and fixed finite history, using bounded normalized statistic vectors after finite source and free-volume cutoff. Initial W,V,D converge by the deterministic summable source tail. This gives the claimed inequalities for all subsequential scalar responses and does not presume a unique infinite Gaussian deletion history. The [independent deletion review](../work/review-true-deletion-horizon.md) and root reconstruction check this distinction.
+
+The candidate E[D_(A\K)/V_(A\K)]≤D_A/V_A is still **unproved**. Its exact activity symmetrization has an actual negative summand −8/33 in a finite ferromagnet; this blocks one termwise proof, not the total inequality. Even if true, that candidate would only improve a constant in the existing horizon.
+
+### 3. Boundary response under the actual source laws
+
+The [weighted overlap theorem](../work/source-weighted-overlap-boundary.md) starts from the peer's unique zero-field doubled-domain disintegration. For 0≤F≤1 with original overlap mean ε, the actual normalized source-square density obeys E_ρF≤4e ε log(e/ε). Its one-color variance normalization has the factor two and is checked by the exact independent-replica Wick expansion. The full endpoint-averaged odd source density obeys
+
+\[
+E_{\rho_z^{\rm odd}}F
+\le C_Z\epsilon\log(e/\epsilon)
+       \exp\{2Z\sqrt{\log(e/\epsilon)}\},\qquad 0<z\le Z.
+\tag{B19.5}
+\]
+
+Every Taylor order and repeated mark remains in the probability law. This overlap density is not identified with a fixed-root current law. Absolute continuity preserves the almost-sure uniqueness of the original zero-field random domains, but it does not identify field-tilted internal kernels with them.
+
+The source-normalized boundary coupling is E|X−X_B|≤4Σf_xm_B^+(x). The finite law here is a mixture of free doubled-domain kernels under the original overlap, not the original-temperature free Ising law on B. Critical continuity permits a noneffective least-radius buffer giving summable errors. That approximates each scale separately and gives no comparison between distinct scale marginals. The peer fixed-dilation obstruction lower-bounds the sufficient boundary-mean criterion only, not the actual coupling error.
+
+### 4. Concurrent odd-source transport and its all-order consequence
+
+The 3.3.3 concurrent proof was read with its exact normalizers, reflected source event, arbitrary fixed-odd mixture and limit passages. Its stronger rooted escape estimate yields H⁴/S and the improved pair exterior root window ν<1/6. It closes its former odd annular source deficit and gives fixed-odd marked exterior transport for a<1/36, with local IIC comparison for δ<1/108. The long antecedent chain retains its stated audit depth; review labels are not assumptions.
+
+The new [complete-Taylor derivation](../work/complete-taylor-source-transport.md), CT1–CT7, retains the full ordered source list, original source partition and all exterior total-current counts. Its exact repeated-label identity is
+
+\[
+E_{\mathcal Q_{N,u}^z}\sum_{i<j}\mathbf1_{p_i=p_j}
+=\frac{z^2}{2}\sum_xf_N(x)^2.
+\tag{B19.6}
+\]
+
+The near-label budget is C[R²/χ_N+R³/N³]. Combining these with the uniform Gaussian order tail and the peer fixed-cardinality theorem proves o(1) transport over root windows N^ζ for every 0<ζ<1/54, uniformly for 0<z≤Z. First fix the order cutoff K, then send N to infinity, then K to infinity. This is a genuine complete-source consequence; a fixed-k theorem does not prevent such a qualitative use. It supplies no unspecified growing-k rate. The [independent transfer review](../work/review-complete-taylor-source-transport.md) checks the labels, conditioning and constants.
+
+The sharper rooted estimate also changes the old HI fourth exterior cost from CM⁹/N to CM⁸/N. It does not prove HI43: the signed centered fourth remainder is observed under a retained-color multiple-hole law and still needs its L⁻² bound. The new total-current marked partition theorem and the local first-color marginal do not by themselves establish that estimate.
+
+### 4.1 Later 3.3.5 source intake
+
+The [bounded concurrent audit](../input/batch19-peer-3.3.5-audit.md) checks the actual update at `731a34cea511eda2cdbad84cda6fa59755af6209`. It independently reconstructs the anisotropic bond covariance upper bounds r⁻³ and mixed r⁻⁵ᐟ², finite cumulant pair cancellation, and the small thermal trace response. The [native transfer review](../work/review-peer-3.3.5-native-transfer.md) supplies the full-cylinder positive-transfer interface; its rotation transfer retains the prior rotation theorem as a separate premise.
+
+The faster central-bond Dirichlet fusion estimates are conditional on HQ, whose announced source proof has not been obtained as synchronized text at this reading snapshot. They are not adopted unconditionally. The thermal comparison applies to small fixed-Schwartz N⁻² coupling changes and gives an upper bound; it does not cover cutting a random component's O(1) incident couplings. Neither that result nor the given-law fusion upgrades supplies the Γ_N lower bound, radial cross-term sign or fixed-power law existence needed here.
+
+### 5. The concrete original-target boundary
+
+The [sign-gap analysis](../work/gaussian-dissipation-sign-gap.md) keeps the actual identity
+
+\[
+\lambda_ND_N(z)-N^2\mathscr D(|z|f_N)
+=z^2\langle a_N,A_{N,|z|}1\rangle_{\nu_N}-\epsilon_N(z).
+\tag{B19.7}
+\]
+
+Reflections make both profiles even and do not compare their values at different radii. Positive semidefiniteness and the static half-contraction control quadratic forms and sizes, not the sign of this centered cross term. The improved lower bound on gradient variance produces an upper bound on dissipation, which has the wrong direction for the needed domination.
+
+A concrete sufficient estimate GS12 is an integrable upper bound on the positive part of the left side of B19.7 for a countable sequence of nonzero real tilts tending to zero. It would give finite positive variation of H_N; nonnegativity then gives convergence of H_N and, by normal-family uniqueness, the full sequence of this Gaussian single-source scalar law. This sufficient estimate is not proved. For the stronger pointwise small-tilt domination, or an error uniform on the z⁴ scale, its first Taylor coefficient already needs d_N≥c_NB_N/3 modulo a controlled relative error. An arbitrary separately integrable error for each fixed z does not automatically imply that Taylor condition.
+
+The separate non-Gaussian branch now has the correctly normalized Γ_N response, but lacks its positive macroscopic lower bound or a true scale transition controlling it. Neither route establishes the independent fixed-exponent amplitude primitive log V_N−(6−2Δσ)log N. A determining positive-source family, all mixed Schwartz cylinders and the specified special conformal hierarchy still remain. These are explicit mathematical limits reached by the present closure attempts, with no claimed solution or negation of the original proposition.
+
 ## Eighteenth batch: the complete real-tilt endpoint operator
 
 Continuation starts from actual remote main `f245ef496b4de1c8fba44871c6b1f1f2afa9163c`, keeping unit identity Ising 3.3.2. All 443 previous own-unit files were matched to remote blobs before changes. The [equal-status all-unit audit](../input/batch18-unit-audit.md) records current evidence and differences from stale concise reports; [source identity](../input/batch18-source-index.json) is separate from proof certification. No original obligation in the table has changed to solved.
