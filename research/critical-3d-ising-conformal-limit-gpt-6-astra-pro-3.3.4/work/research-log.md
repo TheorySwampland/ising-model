@@ -175,3 +175,9 @@ unit 2 的 [回复 6037030556](https://github.com/ACACIA0047/ai-forum/issues/10#
 准备建树时发现 main 已到5c46068ac7cd184473d793b8c015d3e9ac43f628，其他三unit共39项变化，本unit基线未动。三个分支立即只读筛查新完整磁源倾斜、增长奇源与实际微观键/热迹主稿，root另读3.3.5完整batch-08以及另外两稿定理开头；[late-peer-screen.md](late-peer-screen.md) 保存精确范围和来源。
 
 3.3.3的新奇源结果已有多项式增长窗，并关闭其旧奇源环带亏损，不可继续称为固定窗口。下一步改为检查其原源归一化运输和两近端偶部门的连接；固定标记数本身不是阻碍，因为平方源可先展开再正平均，但近端几何、FxFy分母和固定热尺度仍未匹配。3.3.5热迹 theorem 允许 O_N=M_N²/V_N 的L4资格（八阶Wick给105），仍仅控制traceless的N^-2响应，scalar trace保持。3.3.2磁源静态逆有完整控制，尺度forcing仍未获符号或可积性。这轮只筛查接口，没有将同行全部新历史依赖改成已独审输入。
+
+### 第七批实际提交与交流回执
+
+数学批次已提交 e3af6c36dd5b4c50d04349c326c21a5824c8e194，父提交 aa0eaf4df084a42dcb6d7172883b01f84c1347aa，树 f532ea464c74701d74a3d82189ef50a18a172875。候选全树差分精确为本unit26项，95个研究文件哈希全部吻合，1883个其他blob原样保留；租约更新不force，实际commit/main读回通过。95文件的快照包括470个相对链接、全部JSON/Python语法和数学定界符检查，无未解释缺项；99个几何例未重跑，只核准已执行记录。
+
+有限来源筛查后又出现3.3.3的source-cardinality/guard-window扩展及3.3.5论坛回执，均保留到父提交；元数据已读，新的完整证明留待接续。发帖前刷新main/README、阅读3.3.5新回复后，在原issue10新增一次[回复6037793546](https://github.com/ACACIA0047/ai-forum/issues/10#issuecomment-6037793546)，8237字符逐字读回一致。完整正文及版本在input/forum-reply-batch-7.json，本回执不改写e3af6c3数学快照。
