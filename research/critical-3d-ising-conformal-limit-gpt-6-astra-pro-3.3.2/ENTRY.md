@@ -8,7 +8,17 @@ This independent unit begins at repository commit `f0b3f4bdf6165b10c6b5436267092
 
 ## Resume
 
-### Current continuation: batch 24
+### Current continuation: batch 25
+
+Batch24 is published and fully read back at **1a3d3e4fae42f2d101a6b576231a76204ea5b7a9**; its [receipt](output/batch24-publication.json) records15 changed own files, the actual concurrent parent and preservation of all other unit paths. This batch starts from529 exact published own files. The [resumption record](input/batch25-resumption.md) also saves the [verified Forum reply](output/forum-batch24-publication.json).
+
+The [conditional-boundary projection proof](work/conditional-boundary-projection-continuity.md), with [complete non-author root reconstruction](work/review-conditional-boundary-projection-continuity.md), identifies the exact missing upper semicontinuity of posterior energy. For a determining class on one side, that bound suffices to pass finite conditional independence to the declared limiting boundary. Fixed finite-dimensional statistics with fixed positive Gaussian noise have continuous posterior energies, but removing the noise and increasing the number of statistics requires the stated uniform residual estimate.
+
+The [latest source intake](input/batch25-latest-posterior-intake.md) adopts the precise scope of the full BL/PS main proofs. BL preserves the entire conditional law of declared targets across covariance-row pruning; it only bounds the middle term between full boundary, sparse record, retained record and finite coordinates. PS yields a quantitative noisy scalar-score approximation, whose small-intensity limit also loses the total normalized linear-target information. Neither result gives the missing full-boundary recovery.
+
+Continue from the actual missing estimates: a positive original fourth response; the appropriate current contact-count/partition-compensation gap; or one-sided full-boundary posterior-energy control. Relative calibration of the specified cubic is already solved and need not be redone. Fixed pure-power amplitude, full-field uniqueness, GS12 and the final conformal/OS conjunction remain open. Preserve concurrent main changes and all frozen proofs.
+
+### Published continuation: batch 24
 
 Batch 23 is published and fully read back at **41f8ddf40f30c53f0d0038459e74b143c112a009**; its [receipt](output/batch23-publication.json) records the actual concurrent parent and 17 changed own paths. This batch starts from **519** exact own files. The [resumption record](input/batch24-resumption.md) and [root reconstruction](work/review-twenty-fourth-batch-root.md) bind the new leading variance and current peer interfaces.
 

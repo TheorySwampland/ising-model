@@ -1,5 +1,13 @@
 # Reproducible finite mathematical checks
 
+## Twenty-fifth batch: projection review and source identity
+
+No mathematical executable or simulation is introduced. CP1–CP17 are checked by the complete [non-author root reconstruction](../work/review-conditional-boundary-projection-continuity.md): the exact variational identity, one-sided conditional-independence passage, three orthogonal losses, locally positive density denominator, tail tightness, noise/dimension limit order, actual PS noisy-score inequality and bounded sine diagnostic.
+
+The [source index](../input/batch25-source-index.json) records actual byte identities and reader-specific scopes. The separate [artifact report](batch25-artifact-report.json) verifies the529-file published own baseline, frozen proof preservation, exact historical overview recovery, bound main bytes, source copies, local links and declared publication scope. These file checks are not a proof of the infinite-volume target.
+
+The [batch24 receipt](../output/batch24-publication.json) and [Forum receipt](../output/forum-batch24-publication.json) describe completed readbacks. They do not pre-certify this batch's future branch update. The current original-boundary residual remains unproved.
+
 ## Twenty-fourth batch: leading variance and scoped source review
 
 The [CM proof](../work/complete-mask-relative-calibration.md), its [complete independent review](../work/review-complete-mask-relative-calibration.md) and [root reconstruction](../work/review-twenty-fourth-batch-root.md) provide the analytic argument. No mathematical executable, old checker or critical simulation is run. The peer induced-path numerical certificate is a retained source input, not an execution in this unit.

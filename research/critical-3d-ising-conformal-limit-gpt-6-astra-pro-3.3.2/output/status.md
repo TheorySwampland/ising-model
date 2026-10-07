@@ -12,6 +12,34 @@ Updated: 2026-10-07. Initial source snapshot: `f0b3f4bdf6165b10c6b543626709258e0
 | Required OS properties of the final field | Open as a conjunction | The fixed-power final field is not constructed. Several inherited tangent-field packages retain their own hypotheses and review status. |
 | Smooth separated correlations and all allowed Möbius maps | Open | Covariance identification or scale invariance alone does not establish the higher conformal hierarchy. |
 
+## Twenty-fifth batch: conditional posterior continuity and the remaining boundary information
+
+Batch24 is now verified at **1a3d3e4fae42f2d101a6b576231a76204ea5b7a9**. Its [receipt](batch24-publication.json) records15 complete changed-file readbacks and preservation of nine concurrent commits. The [Forum reply receipt](forum-batch24-publication.json) records the one contextual post under issue11; no reply is awaited.
+
+The new [CP1–CP17 proof](../work/conditional-boundary-projection-continuity.md), independently reconstructed in [the root review](../work/review-conditional-boundary-projection-continuity.md), gives
+
+\[
+\inf_{h\in C_b}\limsup_n
+\|E[f(A_n)\mid\mathcal F_n]-h(Z_n)\|_2^2
+=\limsup_n\|E[f(A_n)\mid\mathcal F_n]\|_2^2
+-\|E[f(A)\mid Z]\|_2^2\ge0.
+\]
+
+This assumes joint weak convergence and measurability of the declared coordinates in the conditioning record. The missing upper energy inequality makes the excess zero. On a determining class for one side it suffices to transfer finite conditional independence. It is not asserted necessary for conditional independence itself.
+
+Posterior energy is continuous for fixed finite coordinates with fixed nonzero independent Gaussian noise. Removing that noise and increasing dimension requires the explicit uniform residual condition CP14, equivalent to the energy criterion under the stated construction. Neither BL nor PS proves this residual for the complete microscopic separating boundary.
+
+BL's actual conditional-law preservation controls only the sparse-to-pruned term in a three-term exact orthogonal decomposition. The full boundary-to-sparse term and retained-record-to-finite-noisy-coordinate term remain unproved. PS's actual positive-target score yields
+
+\[
+\|M_B-E[X\mid T_u+\epsilon\eta]\|_2^2
+\le\alpha^2\operatorname{Var}(X)/(1+\alpha)+\epsilon^2.
+\]
+
+At fixed \(\alpha\) the first term persists; when \(\alpha\to0\), the total target posterior energy is at most \(\alpha\operatorname{Var}(X)\). The sine Gaussian diagnostic has a precise positive missing energy even when the original and retained records coincide. It is an abstract comparison, not an Ising counterexample.
+
+The [latest intake](../input/batch25-latest-posterior-intake.md) credits the compatible actual full-bulk CG/PS sandwich and the additional independent CG/RT audit. No new original positive Binder amplitude follows. The native count entropy, physical response and averaged partition-compensation interfaces keep their source-law and selected-scale boundaries. Fixed power, all-real-mesh uniqueness, GS12, full OS and special conformal covariance remain open.
+
 ## Twenty-fourth batch: exact full-strength variance and current amplitude boundary
 
 The starting publication is **41f8ddf40f30c53f0d0038459e74b143c112a009**, with **519** exact own files; see the [source record](../input/batch24-resumption.md), [root reconstruction](../work/review-twenty-fourth-batch-root.md), [source index](../input/batch24-source-index.json) and [preceding receipt](batch23-publication.json).

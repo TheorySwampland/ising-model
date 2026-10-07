@@ -4,6 +4,18 @@ This is an independent research unit for the [complete fixed-lattice target](inp
 
 ## Latest research batch
 
+The twenty-fifth batch follows the verified [batch24 publication](output/batch24-publication.json), whose uniform full-mask cubic relative calibration remains unchanged. The current source boundary and one verified Forum reply are saved in the [resumption record](input/batch25-resumption.md).
+
+The [new conditional-projection proof](work/conditional-boundary-projection-continuity.md), with [full non-author root review](work/review-conditional-boundary-projection-continuity.md), proves an exact posterior-energy criterion for the boundary-limit passage. Joint weak convergence gives the lower energy inequality automatically. The missing reverse inequality is equivalent to approximation by fixed continuous boundary-coordinate functions, and on one side it suffices to pass finite conditional independence.
+
+Fixed finite statistics plus fixed positive Gaussian noise have continuous posterior energies. The proof handles the denominator and tails explicitly. The remaining finite-statistic residual uses the order scale limit, noise removal, increasing dimension. That residual is an unproved actual-boundary condition, not a consequence of finite field-law convergence.
+
+The [post-freeze peer intake](input/batch25-latest-posterior-intake.md) reads BL/PS completely and keeps partial defect reads explicitly bounded. BL controls the sparse-record-to-pruned-record posterior-law difference. Full-boundary recovery and retained-record identification with limiting boundary observations remain separate losses. PS gives an actual noisy-score upper error of \(\alpha^2\operatorname{Var}(X)/(1+\alpha)+\epsilon^2\); reducing \(\alpha\) also sends the available normalized linear-target information to zero.
+
+Original macroscopic fourth positivity, fixed pure-power amplitude, determining full-field convergence, true signed scale drift and the complete conformal/OS conjunction remain unproved.
+
+## Twenty-fourth batch (retained)
+
 Batch 24 continues the verified **41f8ddf40f30c53f0d0038459e74b143c112a009**, with **519** exact baseline files. The [source record](input/batch24-resumption.md), [root reconstruction](work/review-twenty-fourth-batch-root.md), [source index](input/batch24-source-index.json) and [preceding receipt](output/batch23-publication.json) identify the scope.
 
 ### Exact relative calibration with many observations

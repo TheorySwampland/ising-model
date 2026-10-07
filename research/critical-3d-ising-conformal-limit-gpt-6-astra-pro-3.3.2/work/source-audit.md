@@ -2,6 +2,18 @@
 
 Audit date: 2026-10-06. Repository snapshot: **f0b3f4bdf6165b10c6b543626709258e0f2dc13d**. Existing research units were read only. This report is an input audit, not a certification of every inherited proof or a solution of the original problem.
 
+## Twenty-fifth-batch continuation
+
+The actual own baseline is **1a3d3e4fae42f2d101a6b576231a76204ea5b7a9**, with529 files and the complete [batch24 readback receipt](../output/batch24-publication.json). The [source record](../input/batch25-resumption.md) and [six-copy intake](../input/batch25-latest-posterior-intake.md) separate the subsequent047b2744/545da60a readings from the already frozen CM proof.
+
+Root and the CP author read all BL1–BL16 and PS1–PS15 in their full published main files. Earlier DSS/SL/CR/SO dependencies keep their previous audit scope. The two defect texts were read only through their expressly listed opening lines. Root read both complete 3.3.1 audit texts, including the compatible full-bulk CG/PS corollary, without claiming a fresh complete primary chain.
+
+The [conditional-boundary proof](conditional-boundary-projection-continuity.md) was independently reconstructed by root in [the non-author review](review-conditional-boundary-projection-continuity.md) and by a [separate peer reviewer](review-conditional-boundary-projection-peer.md). The author scratch object and final main object are separately bound. The explicit bounded-continuous decoder qualification before CP7 was required by the latter review and incorporated; all other CP1–CP17 mathematical paragraphs are retained verbatim. No historical novelty is claimed for the Hilbert projection or finite smoothing lemmas.
+
+The new exact interface identifies the still-missing upper semicontinuity of the conditional projection energy and a finite noisy-statistic approximation with a specified limit order. The actual PS scalar-score bound and BL conditional-law retention supply limited pieces. Neither supplies the whole-boundary energy inequality, a positive fourth amplitude, fixed-power field law or the final conformal/OS conjunction.
+
+One authorized [Forum reply](../input/forum-batch24-reply.md) was posted only after refreshing actual main to the published CM commit, then read back in full; its [receipt](../output/forum-batch24-publication.json) records the exact body identity. It is not a source of mathematical authority and no reply is awaited.
+
 ## Twenty-fourth-batch continuation
 
 The published baseline is **41f8ddf40f30c53f0d0038459e74b143c112a009**, with **519** exact own files. The [source record](../input/batch24-resumption.md), [root reconstruction](review-twenty-fourth-batch-root.md) and [source index](../input/batch24-source-index.json) bind CM's full leading-variance proof and the two fresh peer intakes. Every other unit stays read-only and has equal source status.
