@@ -47,3 +47,13 @@
 本批重新打开 DSS 任意符号场的 covariance 比较与 ADC 有限 current／三维红外陈述的实际使用位置；没有声称重新证明整篇文献。普通 pairing 使用有效有限递推，不恢复已撤回的 literal spectator 上界。NS 的无限记录校准则给自含证明，没有导入未读的 Gaussian 测度等价定理。
 
 [晚批次刷新](../work/late-batch-10-refresh.md) 与四条主路线分别记录；纯幂 P/R 分支、实际块规范、原完整 Gaussian 源、有限外盒和所选尺度不会因摘要合并而混同。全部旧来源与发表 JSON 保留原字节。
+
+## 第十一批来源
+
+[batch-11-sources.json](batch-11-sources.json) 保存40份固定版本仓库来源与5篇一级来源的实际读取范围。起始版本为047b2744，晚到 CM 的固定版本为1a3d3e4f；每项保留完整路径、commit/tree、字节、SHA-256、Git blob 和逐阅读者范围。完整读取、指定段落重算、方向筛查与只取回不自动采用的材料分别记录，不把其他 unit 的状态标签当作证明。
+
+Duminil-Copin–Panis v2 的模型、MMS、三维临界 sharp length 与(1.13)重新直接打开，用于新的 \(H_n\) 平衡与平面 Rayleigh 下界。CJN v2 的零场未归一 Ursell 单调性及重复源归纳也已直接重开；本 unit 早期已登记这项来源，本批新增的是保留完整补域权后的拥挤概率渐近。Lee–Yang、ADC 六圈接口和正源四阶范数各按实际使用位置保留，未恢复已撤回的 literal ADC 全阶上界。
+
+AL 的全尺度观测成果有明确归功与 [独立采用稿](../work/all-scale-observation-adoption.md)；NK/TC 的有限核与最高次数输入按已读范围核对。晚到 [CM 刷新](../work/late-batch-11-refresh.md) 全文读新主稿与审稿，对 BG/CG 仅重算指定接口；其原 Binder 与历史 heat 链没有被重新标成整链认证。
+
+本批采用稿、独审及精确 checker 身份另列于索引，完整数学与导航快照见 [batch-11-manifest.json](../check/batch-11-manifest.json)。所选尺度 RC、全实尺度 PL、完整 Gaussian 三次空间与原 Bernoulli full mask 保持不同对象。待独审的 [lacunary 核提案](../work/lacunary-row-tail-proposal.md) 单独标识，不作为已证明输入。旧来源、原题、发表 JSON 与旧数学 manifest 均保留原字节。

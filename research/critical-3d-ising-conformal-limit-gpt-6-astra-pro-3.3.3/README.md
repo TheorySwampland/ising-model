@@ -8,6 +8,38 @@
 
 [第二阶段报告](output/continuation-phase2-2026-10-07.md)固定第10–27批的主要证明、原始缺口和后续方向；[精确发布清单](output/continuation-publication-phase2-2026-10-07.json)保存18批、113文件版本的commit／tree／hash。九份完整来源及失败路线按[读取清单](input/continuation-source-manifest-phase2.json)归档，包含同期AL、WC、18cf/fb548最新erasure接口；[两条既有Forum回复](input/forum-2026-10-07-observation.json)保存实际正文与回读。其他peer仅入口／仅tree清单的范围单独注明。该历史记录截止CR；其后已通过的BL与PS见下一节，其他未审candidate仍不并入已完成结论。
 
+## 最新完整分量结果：单接触的自由半空间响应界
+
+[SH1–SH22](work/single-contact-halfspace-bound.md)及[完整独审](work/review-single-contact-halfspace-bound.md)在原始source-plus-vacuum完整电流分量上证明
+
+\[
+Q_{u,v}(|C\cap P|=1)
+\le\min\left(1,\frac{\tanh^2\beta_c}{C(u,v)}
+\sum_{z\in P}F_u^+(z)F_v^-(z)\right).
+\]
+
+外部partition比值的GKS单调性先给原分量留在删图内的非归一质量上界；只保留一个平面点后cutvertex因子化和两侧叶边各给tanhβ_c。所有真空附件、分支和圈都保留。F^±是严格自由半空间的普通spin响应，C(u,v)始终是原全空间端点cross covariance。
+
+固定pair、孔位置和有限完整顶点集族先过外盒。无条件反射screen证明分量有限后再穷尽顶点集、求端点和及全平面和，避免偷换无限事件。选定SQ半径的有限patch另需C/L逃逸误差。原模型所缺的新增预算是ΣF^+F^−/C→0；额外边界x_1>1假设仅被明确列为充分条件。即使单接触消失，也仍需控制所有归一小接触和likelihood entropy。
+
+[同批FH检查点](input/halfspace-contact/finite-hole-parity-checkpoint.md)给精确有限孔奇偶端口商；两非相邻孔的二阶删图差分严格负，而原始恰好二接触质量严格正，故点态删图上界不能Möbius提取。合法Bernoulli孔平均保留partition商；归一contact Laplace的固定强度对应保留率q→1。[固定10173同行BN完整只读核查](input/halfspace-contact/peer-10173/intake.md)给全局诱导分支数量信息，但不定位平面分支或证明两源相交正幅度。完整来源、修正与读取范围见[本批audit](input/halfspace-contact-source-audit.md)。原始正非Gaussian幅度、完整posterior次数尾、F和SCT仍开放。
+
+## 最新次数工具：任意最高层的真实Schur下界
+
+[DS1–DS15](work/all-degree-top-schur.md)及[完整独审](work/review-all-degree-top-schur.md)把既有TC条件小块机制推进至全部次数d。原图最大度D、有限pair coupling≤J_*，任意原始pins、有限观察B及其完整低次数空间下，
+
+\[
+E\left(L_{<d}+\sum_{|S|=d}b_S\sigma_S\right)^2
+\ge c^d\sum_{|S|=d}b_S^2,
+\qquad c=\theta(1-\theta)^D e^{-2DJ_*}.
+\]
+
+条件化全部辅助块之外的spin，先保留每个allocation真正occupied blocks的密度成本，再对指定S的隔离事件平均。该事件的总块大小恰等于d，使成本为e^(−cd)，而非逐块采用最坏大小导致的e^(−cd²)。块Gram下界同时控制整个系数向量；审稿另以dual-block Bessel独立验证。
+
+等价的完整最高层Schur补S_d≥c^dI允许所有低次抵消。任意目标一层增益恰为rᵀS_d^(−1)r≤c^(−d)Σr_S²。实际3D可取c=2^(−7)e^(−12β_c)，三次下界由旧TC较粗2^(−21)e^(−108β_c)改善为2^(−21)e^(−36β_c)，已发表旧结论继续有效。隐藏spin边际可以稠密；使用有界度的是原图。固定有限B、pins的free极限和geometry-dependent mask均保持准确顺序。
+
+这个有限工具没有给r_S的可和阶数预算，也没有证明完整posterior次数尾。[同批RJ范围核查](input/all-degree-schur-source-audit.md)明确：最佳低次残差会失去正目标单调性；heat-bath高次压缩谱隙也不足以替代原能量的Schur控制。raw次数逼近之后，CP17还需固定有限宏观加噪坐标逼近。实际正幅度、固定纯幂全场F及SCT仍开放。
+
 ## 最新原始响应结果：逐边优化与整个平面的预算限制
 
 [WD1–WD11](work/weighted-dilution-local-budget.md)及[全文独审](work/review-weighted-dilution-local-budget.md)保持同一原图、四个固定非负分离源和所有原方差。其非均匀稀释入口已由defect unit的CA1更强覆盖，准确归属后继续推出

@@ -12,7 +12,7 @@ Current obligations, source qualifications, claim dependencies and route decisio
 |---|---|---|---|
 | O1 | A fixed pure power and one normalization constant, with 1/2 < Delta_sigma < 1 | open | Selected scales and chi_N normalization do not prove regular variation, remove slow factors, or establish the strict exponent. |
 | O2 | Full S′(R^3) convergence without subsequences and all Schwartz mixed moments | open | Tightness, nonzero normalized tangents and along-subsequence Schwartz moment convergence are rechecked; a unique full limit at the prescribed normalization remains unproved. |
-| O3 | Non-Gaussianity of the specified limiting field | open | The original source-averaged positive fourth-defect amplitude remains unproved. The active ordinary-fold interface proves delta_R>=4 b_beta Gamma_R under the original variance on all sufficiently large real scales, with finite deterministic-order optimization before the outer limsup. Positive liminf Gamma_R is an explicit sufficient but unproved geometric estimate; the finite-energy macroscopic witness decays exponentially. The distinct original-reference dense count-entropy challenger retains its proved low-density reduction but still lacks the sublogarithmic entropy rate and an independent appropriate physical/nonlinear or reflected gap. Neither the finite-tree projected-source obstruction nor full-spin twist separation closes either original amplitude question. |
+| O3 | Non-Gaussianity of the specified limiting field | open | The original positive fourth-defect amplitude is still unproved. The active original-fold criterion delta_R>=4b Gamma_R now permits all-scale diverging source separation with additive o(1) loss, and fixed macroscopic separation on a positive-density record set with loss O(delta_R epsilon^(gamma/3)). Neither statement proves positive Gamma, Gamma>=c delta or an arbitrarybranch intersection. A finite actual fold refutes only a paired direct-insertion reverse shortcut. The original-reference dense count-entropy challenger and its independent physical/nonlinear or reflected gap remain separate open estimates. |
 | O4 | All required OS axioms, Euclidean invariance and clustering for the final field | open | Every susceptibility/fixed-smear normalized tangent now has a separate direct Euclidean-symmetry and all-plane reflection-positivity proof. The specified fixed-power full limiting field and the full target conjunction are still missing. |
 | O5 | Smooth separated n-point functions, normalized S2 and covariance under every permitted Moebius map | open | Separated analytic moment representatives are rechecked for normalized tangents. No special conformal covariance or full hierarchy for the prescribed fixed-power final field has been established. |
 
@@ -37,18 +37,38 @@ Current obligations, source qualifications, claim dependencies and route decisio
 * The ordinary-fold certificate is in the original undefected model. Its auxiliary reflected u need not equal the original v; fixed-R finite-volume maximization needs no limiting allocation conditional law. Gamma positivity is unproved and no reverse Gamma>=c delta is known.
 * The finite-tree fixed-count product obstruction retains all exterior factors but not the original three-dimensional normalizer scaling. It is not a full critical-model entropy counterexample.
 * For original versus finite-patch twisted full-spin laws, KL is area order and affinity is exponentially small in area. These lower/separation bounds do not pass in the same direction to arbitrary marginals; no current-source count-law identification is established.
+* The new mesoscopic connector restriction is additive and holds on the full real tail. The macroscopic restriction is relative to delta_R on a specific positive-density record set; it is not a relative Gamma estimate or an arbitrarybranch selection theorem.
+* The paired direct-insertion obstruction uses an actual finite induced line at uniform positive coupling. It does not refute the same-profile sum over all source quadruples or the prescribed full critical cubic model.
 
 ## Current route
 
-**Active:** Ordinary-bulk spatial allocation: a positive normalized collective conditional two-color connector certificate
+**Active:** Ordinary-bulk spatial allocation: positive normalized collective conditional connectors with separated source points
 
-**Next:** Target liminf_R Gamma_R>0 in OF13-OF17, where Gamma uses the original V_R^2 and the outer limsup of the maximum over deterministic finite reveal orders. Retain the common reveal past and the actual complementary induced-domain FK laws. OF14 then directly gives an original fourth-defect lower bound, and OF19 gives its compatible full-Gaussian-source prediction coordinate. The current explicit macroscopic-path witness is exponentially small and is not enough. A useful next estimate must control collective critical connections, rather than replace the conditional product by unconditional means or free domains at doubled coupling.
+**Next:** Prove liminf_R Gamma_R^sep>0 under the unchanged original variance and common reveal past; MS17 makes this equivalent to the previous all-tail Gamma premise. The all-scale cutoff r_R=floor(sqrt(chi_R)/log(2+chi_R)) removes close sources at additive o(1) cost. On the explicit BC record set, FCB6 additionally removes a fixed macroscopic epsilon R at cost C delta_R epsilon^(gamma/3); gamma2 gives density at least5/12 and exponent2/3. This selected result does not cover an arbitrary prescribed branch. The next estimate must control collective original color-domain connections or actual compensation across source pairings and conditional transport. DI rules out a graph-uniform paired direct-insertion reverse shortcut; it does not refute the all-source or full-cubic route.
 
 **Challenger:** Original-plane high-branch-density count entropy at the unchanged growing horizon: H_dense=sum mu_dense(k) log_+(mu_dense(k)/q_k)=o(log(1/delta_R)) for each fixed L. Keep the original unconditioned q reference and outer-volume-before-R-before-L order. C/LB prove the reduction; FC shows that a graph-uniform product of projected mixed-source means cannot close the remaining comparison. Even the entropy premise gives only clearing/reflected linear recovery and still needs an independent appropriate physical/nonlinear or reflected gap.
 
 **Parked:** The global same-source A_w<=2delta_w and accepted-history h-r<=2J, J<=h/4 candidate remain open and retained, but are not an additional active route. Fixed-topology enumeration, relaxed all-tree decorations, direct soft-plane clock removal and the old BG relative trial error are not current targets. Twist near-perimeter free energy and translated allocation-slice entropy do not supply the original source-count change of law. All original O1/O2/O4/O5 and the actual positive amplitude retain their separate obligations.
 
 ## Current proof map
+
+### All-scale removal of near source quadruples
+
+The original-variance connector certificate loses at most O(log^-2 chi_R) under a deterministic diverging sublinear source-separation cutoff, uniformly over all finite orders and outer boxes.
+
+[Proof](../work/ordinary-fold-mesoscopic-source-separation.md) | [Source record](../input/sources/ordinary-fold-mesoscopic-source-separation.json). published written derivation; complete separate non-author review and exact source scopes are recorded; no original positive limiting amplitude is claimed
+
+### Record-scale macroscopic connector separation
+
+A complete bounded BC intake yields the original-variance connector collision loss O(delta_R epsilon^(gamma/3)) on its positive-density record set. This is relative to delta_R, with no positive amplitude or source-law identification.
+
+[Proof](../work/ordinary-fold-record-source-separation.md) | [Source record](../input/sources/ordinary-fold-record-source-separation.json). published written derivation; complete separate non-author review and exact source scopes are recorded; no original positive limiting amplitude is claimed
+
+### Why paired direct insertion misses conditional transport
+
+A genuine finite uniform spatial-fold example rules out a paired graph-uniform reverse comparison, even after maximizing every deterministic reveal order. Same-profile all-pair compensation and the full cubic model remain open.
+
+[Proof](../work/ordinary-fold-direct-insertion-obstruction.md) | [Source record](../input/sources/ordinary-fold-direct-insertion-obstruction.json). published written derivation; complete separate non-author review and exact source scopes are recorded; no original positive limiting amplitude is claimed
 
 ### Ordinary-fold geometry under the original variance
 

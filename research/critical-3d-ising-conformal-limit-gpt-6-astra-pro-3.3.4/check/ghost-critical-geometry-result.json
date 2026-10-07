@@ -1,0 +1,144 @@
+{
+  "status": "PASS",
+  "arithmetic": "exact rational",
+  "palm_and_sixth_split": [
+    {
+      "graph": "path",
+      "vertices": 4,
+      "exp_couplings": [
+        [
+          0,
+          1,
+          "2"
+        ],
+        [
+          1,
+          2,
+          "3/2"
+        ],
+        [
+          2,
+          3,
+          "5/4"
+        ]
+      ],
+      "source": [
+        "1",
+        "2",
+        "1",
+        "3"
+      ],
+      "positive_variance_states": 15,
+      "exact_field_Palm_records": 45,
+      "V": "4517/205",
+      "D": "288162826/546325",
+      "kappa6": "1264728825424/22399325"
+    },
+    {
+      "graph": "triangle",
+      "vertices": 3,
+      "exp_couplings": [
+        [
+          0,
+          1,
+          "2"
+        ],
+        [
+          1,
+          2,
+          "3/2"
+        ],
+        [
+          2,
+          0,
+          "5/4"
+        ]
+      ],
+      "source": [
+        "1",
+        "2",
+        "1"
+      ],
+      "positive_variance_states": 7,
+      "exact_field_Palm_records": 21,
+      "V": "80/7",
+      "D": "10912/49",
+      "kappa6": "6323840/343"
+    },
+    {
+      "graph": "disconnected_zero_source",
+      "vertices": 4,
+      "exp_couplings": [
+        [
+          0,
+          1,
+          "2"
+        ],
+        [
+          2,
+          3,
+          "3/2"
+        ]
+      ],
+      "source": [
+        "1",
+        "0",
+        "2",
+        "1"
+      ],
+      "positive_variance_states": 14,
+      "exact_field_Palm_records": 42,
+      "V": "98/13",
+      "D": "12484/169",
+      "kappa6": "7418912/2197"
+    },
+    {
+      "graph": "six_independent_spins",
+      "vertices": 6,
+      "exp_couplings": [],
+      "source": [
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1"
+      ],
+      "positive_variance_states": 63,
+      "exact_field_Palm_records": 189,
+      "V": "6",
+      "D": "12",
+      "kappa6": "96"
+    }
+  ],
+  "parity_and_reserved_padding": [
+    {
+      "graph": "path3",
+      "source_parity_pair_laws": 16,
+      "marked_pair_records": 36,
+      "conditional_adaptive_geodesic_checks": 77,
+      "strict_geodesic_bounds": 10,
+      "reserve_lower_probability": "25/313",
+      "scope": "Exact original union support; no temperature or source-parity change."
+    },
+    {
+      "graph": "triangle3",
+      "source_parity_pair_laws": 16,
+      "marked_pair_records": 36,
+      "conditional_adaptive_geodesic_checks": 201,
+      "strict_geodesic_bounds": 24,
+      "reserve_lower_probability": "81/3281",
+      "scope": "Exact original union support; no temperature or source-parity change."
+    },
+    {
+      "graph": "cycle4",
+      "source_parity_pair_laws": 49,
+      "marked_pair_records": 100,
+      "conditional_adaptive_geodesic_checks": 884,
+      "strict_geodesic_bounds": 152,
+      "reserve_lower_probability": "81/3281",
+      "scope": "Exact original union support; no temperature or source-parity change."
+    }
+  ],
+  "scope": "Finite identity and source-law calibration only. No critical geometry input."
+}

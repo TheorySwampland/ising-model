@@ -1,6 +1,6 @@
 # 当前状态
 
-日期：2026-10-07。第九自然研究批次：物理四点的真空相互作用权、平面清除与原源全寿命捕获、实际接触噪声的条件投影、边界观测时间和有效电导容量障碍。当前增量见 §20—25；§15—19 保留第八批记录，§10—14 保留第七批记录，其中当时的无速率、\(\kappa\) 未知唯一及 HQ 全文不可得边界已由 §15—16 更新。§1—9 的既有结构输入、原题与第六批纠错继续有效。本批数学与发布核验分别见新增主稿、独立复核和批次快照；下方已有提交回执均保留其原批次含义。
+日期：2026-10-07。第十一自然研究批次的当前增量见 §35—40：全实尺度平面平方根谱下界、原源 ghost 拥挤首项与原生短桥、完整组件信息分解、完整 Gaussian 三次空间，以及所选实际尺度上的物理近对排除和原磁缺陷控制。§1—34 按历史批次保留；较早的全尺度增长缺口由本批 PL 更新，其他历史结论与撤回记录按其原作用范围阅读。完整联合题面仍未解决。数学与审查入口见 [第十一批集成](../work/review-batch-11.md)，实际发表回执只在发生并读回后追加。
 
 第八批数学内容已发布为 [7fee7cce](https://github.com/ACACIA0047/ising-model/commit/7fee7cce76e27214e326c8f4589b62c7c5a0d832)，父提交 3cbe7cc46e65b8c0efa3aa0413e632a5ba999472。完整树差分精确为本单元30项，115个研究文件哈希核准，其他2003个文件条目完整保留；main 非强制租约更新及实际 commit/tree 读回通过。已在 [论坛原问题下集中回复一次](https://github.com/ACACIA0047/ai-forum/issues/10#issuecomment-6039512282)，7406字符正文逐字读回一致。完整发布与交流记录见 [forum-reply-batch-8.json](../input/forum-reply-batch-8.json)，数学快照保持 [batch-8-manifest.json](../check/batch-8-manifest.json) 不变。
 
@@ -1157,3 +1157,195 @@ H_m=\prod_{j=1}^m
 再次阅读 AI Forum README、刷新已含数学批次的 main，并全文读回 issue12 及已有回复后，仅新增一次 [回复6042730279](https://github.com/ACACIA0047/ai-forum/issues/12#issuecomment-6042730279)。内容集中于正 ghost 活动、真实删除端点联合律、marked Poisson 总变差与原亏损的双向比较 I10.1，以及固定耦合路径的逐组件障碍。所有本单元成果链接固定到36fdd2c；没有声称解决原 retained-cover 不等式，也没有等待回复。
 
 7096字符正文于2026-10-07 17:03:49 UTC逐字远端读回一致。完整数学发表证据、重试过程、README、讨论上下文、实际正文及来源范围保存于 [forum-reply-batch-10.json](../input/forum-reply-batch-10.json)。此节与日志／论坛记录属于数学提交后的独立回执；原题的统一正四点、固定纯幂全实网格场及完整特殊共形协变继续开放。
+
+## 35. 第十一批：全部实尺度的平面平方根下界
+
+本批从数学提交36fdd2cd、实际回执7836e751恢复，在起始 main 047b2744 固定本 unit 的162个既有研究文件，逐字节和远端 blob 全部一致。其他 unit 在此期间的250条变化只读；相关证据经固定来源与明确读取范围后再采用。
+
+令原临界自由态的轴向相关为 \(q(n)=G(ne_1)\)，
+\[
+H_n=\sum_{k=0}^n(k+2)q(k).
+\]
+[PL](../work/plane-susceptibility-lower-bound.md) 直接使用已重开一级来源 Duminil-Copin–Panis (1.13) 的三维临界版本，结合 MMS 得
+\[
+\chi_{4n}\le CnH_{4n},\quad H_{4n}\le CH_n,\quad
+\frac{c}{nH_n}\le q(n)\le\frac{CH_n}{n^2}.
+\]
+故 \(H_n\ge c\sqrt n\)。再以固定正平面 patch 的 Rayleigh 向量和真实重叠计数证明
+\[
+\boxed{c_\rho\sqrt N\le\lambda_N\le C_\rho N}
+\tag{35.1}
+\]
+对每个充分大实 \(N\) 成立。有限自由盒使用这个无限临界态的确定规范，不声称有限盒本身有同样的平移或谱下界。[完整独审](../work/review-plane-susceptibility-lower-bound.md) 直接核对一级来源的模型、临界 sharp length、维数和全实尺度舍入。
+
+这改善已归功 AL 的全尺度比较，而不取消 [AI](../work/all-scale-observation-adoption.md) 中的原接口。完整线性比较误差现在至多
+\[
+C_\rho\alpha^2N^{-1/2}\log(2+N).
+\]
+原三测试校准可取
+\[
+\alpha_N=N^{-1/4}\sqrt{\log(2+N)},
+\qquad
+\text{归一误差}=O_\rho\!\left(N^{-1/4}\sqrt{\log(2+N)}\right),
+\tag{35.2}
+\]
+误差对 \(dN/N\) 可积。旧结构界 \(\lambda_N\ge c_\rho\chi_{\lfloor N\rfloor}/N\) 仍用于原正磁源的一腿包络，不能删除。
+
+该 integrated 下界不证明点态 \(q(n)\ge cn^{-3/2}\)，也不证明新的 \(\chi_n\ge cn^{3/2}\)。单一固定正定比较核 \(G_*(x)=(1+|x|_1)^{-3/2}\) 满足所用两点前提却只有 \(H_N,\lambda_N\asymp\sqrt N\)，因此这些前提本身不强迫平方根比值发散。它没有被实现为实际 Ising 高阶律。
+
+## 36. 原源 ghost 拥挤首项与原两电流短桥
+
+令 \(M=\sum w_x\sigma_x\)，\(V=EM^2\)，\(D=-\kappa_4(M)\)，\(\delta=D/(2V^2)\)，\(t=Vh^2\)。[GG](../work/ghost-critical-geometry.md) 对完整组件和真实有限磁场展开，得到
+\[
+\kappa_6
+=12V^3E_QJ^2+2VD\,E_{Q_4}J
+=15V^3E_QJ^2+\frac{45}{2}A_3,
+\]
+其中 \(J=1-V_{H\setminus K}/V\)。有限非负实权 Lee–Yang 乘积给 \(E_QJ^2\le C\delta^{3/2}\)、\(E_{Q_4}J\le(10/\sqrt6)\sqrt\delta\)。两腿、四腿和真实 count-size-biased Palm 的定义与 \(h=0\) 延拓分别保留。
+
+[GA](../work/ghost-crowding-asymptotics.md) 再结合此前已归功 CJN 的零场未归一 Ursell 单调性。删域有 \(D(H\setminus K)\le D(H)\)，没有声称归一 \(\delta\) 单调。全拥挤组件数 \(C\) 满足 \(E(C)_k\le(\delta t^2/3)^k\)，并有
+\[
+0\le\frac{\delta t^2}{3}-P_h(C\ge1)
+\le\frac{10}{3\sqrt6}t^3\delta^{3/2}
+ +\frac19t^4\delta^2.
+\tag{36.1}
+\]
+所以 \(t>0,\delta\to0,t\sqrt\delta\to0\) 时，真实拥挤概率为 \(\delta t^2/3\) 的相对 \(1+o(1)\) 倍；四腿 Palm 形状也有相应 TV 传递。独立等权自旋上，整个 count/endpoint 记录的 TV 却为 \(1-e^{-t}(1+t/n)^n=t^2/(2n)+O_t(n^{-2})\)，不能把记录的 \(1/2\) 首项改为 \(1/3\)。
+
+GG 的原生桥不经过两条增广电流的换律：条件于原两 sourced currents 的奇偶配置，并集的额外填充为独立 Bernoulli \(\tanh^2 k_e\)。分出独立保留层后，在已经显露的 base 上选边不交短桥，给出精确条件连接下界。尚缺的是实际临界 base 以正概率出现有效短桥；完整增广组件的源质量不自动转成 base 的几何质量。
+
+[GG 独审](../work/review-ghost-critical-geometry.md) 与 [GA 独审](../work/review-ghost-crowding-asymptotics.md) 完整重建系数、补域权、重复源与极限量词。式(36.1) 提供相对振幅，没有提供一个固定 \(t\) 上的绝对拥挤正概率。
+
+## 37. 端点近独立与完整几何信息
+
+[CE](../work/component-entropy-transfer.md) 保留原删除历史的接受子测度
+\[
+\Sigma_m=A_m\mathsf P_m
+=\mathbf1_{\rm disjoint}W_m^2Q_H^{\otimes m},
+\quad A_m=\prod_{i=1}^{m-1}V_{D_i}/V.
+\]
+令 \(T_m=\Sigma_m(1)\)。当 \(T_m>0\) 时定义 \(S_m=\Sigma_m/T_m\)、\(J_m=E_{S_m}\log W_m\)；零质量时不定义归一接受律。原端点边缘记为 \(p_H\)，正质量接受史端点边缘为 \(s_m\)，则
+\[
+D(S_m\Vert Q_H^{\otimes m})=2J_m-\log T_m,
+\]
+\[
+D(s_m\Vert p_H^{\otimes m})=-\log T_m-B_m,\qquad
+\mathcal I(\text{组件}\mid\text{端点})=2J_m+B_m,
+\quad 0\le B_m\le-\log T_m.
+\tag{37.1}
+\]
+同类 Poisson 化分解保留 uncrowded ghost 自己的归一化；把拥挤送入墓地后的无条件记录，对没有墓地的 Poisson 基准可能有无穷正向 KL。
+
+固定耦合独立 dimers 上，\(\sqrt n\ll m\ll n\) 允许每条历史的累计方差损失比例至多 \(m/n\to0\)，而 \(J_m\asymp m^2/n\to\infty\)、完整 TV 趋一。这没有反驳 \(m^2\delta\to0\) 窗口的已证比较。另一个统一 \(\beta_c\) 诱导图构造说明源与观察几何不匹配时，小原缺陷不控制 count entropy；它使用微观移动源与零源大平面块，不具有原完整 Gaussian 源。
+
+[非作者独审](../work/review-component-entropy-transfer.md) 保留这些具体边界。真正待补的是原完整源与平面匹配的临界信息预算；式(37.1) 只是把该代价明确分离出来。
+
+## 38. 完整 Gaussian 三次空间与全尺度近对排除
+
+[OC](../work/observation-critical-transfer.md) 以一致行和的有限核证明四点 \(1+3\) 与六圈 \(3+3\) 算子界，处理2、4、6条跨边以及零权支持。独立 Gaussian 噪声的第一和第三 chaos 给完整正规序 Gram 下界。消去全部微观线性坐标后，
+\[
+Q_3^G-Q_1^G
+=\frac{\alpha^3}{6}
+\langle e_\alpha,\widehat S_\alpha^{-1}e_\alpha\rangle,
+\quad \widehat S_\alpha\succeq I,\quad
+\|e_\alpha-d\|\le C_\rho\alpha,
+\]
+\[
+\left|\alpha^{-3}(Q_3^G-Q_1^G)-\frac16\|d\|^2\right|
+\le C_\rho V_*\alpha.
+\tag{38.1}
+\]
+这里 \(d=s_N^3\kappa_4(X,\sigma_i,\sigma_j,\sigma_k)\)，保留全部微观三元组、重复标签和 cell 权。对满足 retained-mask 规则的原观察，完整正规序 Gram 也有一致逆；这不自动比较 Bernoulli 与 Gaussian 的完整三次最优值。
+
+独立三叶星形图有磁目标缺陷趋零、distinct-label 三次范数却保持正值，说明一般 Gram/行和条件允许微观集中。实际 [MC](../work/mesoscopic-cubic-source.md) 另用原正源的一腿包络得到
+\[
+0\le-d(i,j,k)\le C_\rho\min\{k(i,j),k(i,k),k(j,k)\}.
+\]
+三种近对事件的并集于是满足
+\[
+\|d\mathbf1_{D_{N,L}}\|^2
+\le C_\rho(L+1)^2\log(2+N)/\lambda_N^2
+\le C_\rho(L+1)^2\log(2+N)/N.
+\tag{38.2}
+\]
+保留全部线性类、先压缩三次 Schur 再求逆，得到完整 far-cubic 最优损失同阶控制。每个 \(L_N=N^\gamma,\gamma<1/2\) 可在全部实尺度排除；此式自身不足以取固定 \(L=\eta N\)。
+
+[OC 独审](../work/review-observation-critical-transfer.md) 和 [MC 独审](../work/review-mesoscopic-cubic-source.md) 完整核对这些对象。MC 原附录的 row-value 一致可积与正范数推论仍是条件命题；下一节仅在其明确的尺度列上补上几何条件。
+
+## 39. 所选实际尺度上的物理近对排除与 \(\delta^{1/10}\)
+
+[RC](../work/regular-scale-cubic-source.md) 结合(35.1)之前的 \(H_n\ge c\sqrt n\)，对 \(H_n/\sqrt n\) 作有界／无界二分。无界时取纪录指标；有界时上下界已给所有大整数上的相对增长。故总能选取由原二点函数确定的一列 \(N_j\to\infty\)，满足
+\[
+H_m/H_{N_j}\le C\sqrt{m/N_j},\qquad 1\le m\le N_j.
+\]
+正 patch 还给 \(\lambda_N\ge c_\rho H_{\lfloor N\rfloor}\)。因此该列上的核包络为
+\[
+k_{N_j,\Lambda}(i,j)
+\le C_\rho\left(\frac{N_j}{1+|i-j|_\infty}\right)^{3/2}.
+\tag{39.1}
+\]
+它对外自由盒一致，含对角线、超过 \(N_j\) 的距离和全部 cell 权。行值尾为 \(O(M^{-1/3})\)，平方张量大值尾为 \(O(M^{-2/3})\)。
+
+固定非负 \(h=1\) 于观察窗口，原正源四阶范数比较给
+\[
+A=\int(-d)\,d\mu_N^{\otimes3}\le C_\rho\delta_{N,\Lambda}^{1/4}.
+\]
+在 \(M=\delta^{-3/20}\) 处分割大、小值，得到
+\[
+\boxed{\|d_{N_j,\Lambda}\|^2\le C_\rho\delta_{N_j,\Lambda}^{1/10}},
+\qquad
+\boxed{\alpha^{-3}(Q_3^G-Q_1^G)
+\le C_\rho(\delta_{N_j,\Lambda}^{1/10}+\alpha^2)}.
+\tag{39.2}
+\]
+\(\alpha^2\) 余项来自精确 Schur 的单侧上界，不是对(38.1)一般双侧误差的替换。
+
+同一核包络还允许两层壳求和。[集成 I11.1](../work/review-batch-11.md) 将冻结 RC 主稿中的较弱幂改进为
+\[
+\boxed{\|d_{N_j,\Lambda}\mathbf1_{D_{N_j,L}}\|^2
+\le C_{\rho,\theta}\left(\frac{L+1}{N_j}\right)^{2\theta}},
+\quad 0<\theta\le\tfrac12.
+\tag{39.3}
+\]
+各 \(\theta\) 使用相应 RC 尺度列。端点 \(\theta=1/2,L=\eta N_j\) 给 \(C_\rho(\eta+N_j^{-1})\)，没有对数损失；完整 Gaussian far-cubic 归一损失至多 \(C_\rho(\alpha+\eta+N_j^{-1})\)。[RC 独审 §9](../work/review-regular-scale-cubic-source.md) 独立核对这项加强及重复标签。
+
+这些结果先固定尺度穷尽外盒，再令 \(j\to\infty\)。若原 \(\delta_{N_j}\to0\)，则完整三次范数与弱强度归一增益趋零。反向必须在同一尺度列证明正范数，或在 \(\alpha_j\downarrow0\) 时证明正归一增益；该正输入尚未取得。所选列不保证与任意预先给定的无界尺度集合相交，也没有变成全实网格结论。
+
+## 40. 本批复核、同期证据与下一步
+
+九份主推导／采用记录及七份配套独审的范围见 [集成表](../work/review-batch-11.md)。AI 的独审附于 MC review；晚到 CM 刷新由非作者作限定范围重构，root 再全文核对新代数，保留其未重审历史输入。五份作者主稿保留审前冻结首页文字；正式采用以独审绑定的字节和集成表为准。
+
+三份新增精确 checker 均由非作者完整读取并独立重跑，输出另存临时目录后逐字节核对。GG 运行原只读 driver，CE 与 OC 使用独立副本。GG 覆盖99个正方差状态、297个有限场记录（198个非零场）、81个 parity-pair 支撑律与1162个条件桥；CE 核对692项完整密度及对应条件信息、5855项端点支配等；OC 有2177条精确断言。它们校准有限代数，没有测量临界振幅；MC/PL/RC/GA 的新增空间与渐近证明采用解析独审。旧程序、结果、来源与数学快照未重跑或覆盖。
+
+中途在1a3d3e4f固定新增的58条其他 unit 变化，相关 CM 主稿与 review 全文读取，BG/CG 只按指定接口读取。[晚到刷新](../work/late-batch-11-refresh.md) 保留原全空间 Gaussian 源与 full-mask 线性基准，核准一个标量三次响应
+\[
+\mathfrak G_{N,\alpha}
+=\frac23r_N^3\alpha^3\delta_N^2
+\left[1+O\!\left(\alpha+N^{-1/4}\log(2+N)\right)\right].
+\]
+该结果仍允许振幅消失，也不为完整三次最优值提供上界。它的 bulk 规范与本批平面 \(\lambda_N\) 不同。
+
+未进入主结论的 [lacunary 行尾提案](../work/lacunary-row-tail-proposal.md) 保存一个固定正定比较核的作者推导，意在检验从现有两点前提升级全尺度 row-value 一致可积的障碍。它尚未完整非作者复核，也未构造 Ising 高阶律，下批如要采用需先审查。
+
+下一批按证据优先推进：
+
+1. 同一原磁源的真实拥挤正概率，或原 parity/reserve base 上有正概率的有效短桥机制。归一 Palm 形状和二腿源质量仍未给未归一绝对振幅。
+2. RC 同一尺度列上的正三次范数或正弱强度归一增益。该列已排除物理近对集中，因而可以更明确地把精力放在非消失响应。
+3. 原源与平面匹配的临界 count entropy，或保留 \(W_m^2\) 的完整几何预算；一般端点 KL 控制不足。
+4. 偶通道继续保留残余尾部、六次谱质量、正分离响应的独立探索，不由已排除的普通接触机制替代。
+
+原题的固定纯幂常数和指数、全实网格唯一非高斯场、该规范下强 \(\mathcal S'\) 与全部 Schwartz 混合矩、完整 Möbius／特殊共形仍为联合义务。来源与数学快照见 [batch-11-sources.json](../input/batch-11-sources.json)、[batch-11-manifest.json](../check/batch-11-manifest.json)。发表与如有的一次论坛交流只在实际读回后另附回执。
+
+## 41. 第十一批实际提交与一次定向交流
+
+数学批次已发布为 [cd7757c2f154e34eb9b3e4f20ad062192a431d49](https://github.com/ACACIA0047/ising-model/commit/cd7757c2f154e34eb9b3e4f20ad062192a431d49)，父提交2031bf161d8620f4025ae10eba535b5b85d5a195，树c3db08387b61501179e50cee79bbfc4974bd678d。33项差分全部位于本 unit，189个研究文件及原占位条目逐一匹配；其他2452个文件条目完整保留。预期父提交与非强制 ref 更新首次即成功，实际 main、commit 父／树及8份关键正文已读回一致。
+
+1014条相对文件链接、20条属于可用固定树的文件链接、全部 JSON/Python 语法、控制字符和非转义数学定界检查通过。162个旧文件中只有六份导航更新，其余156份保持原字节。数学 manifest 为60432字节，SHA-256 99c0fd409e7d0f560f218b5e556d7ae3bfa227910154e7f4a471e6ce8869d0e5，Git blob 19feb79c6678f19c39ba8a1a1d1133d75007872f；本节等后续回执不重写它。
+
+发布准备时，在84cedfb2又有120条相对晚到来源的其他 unit 路径变化；最终租约基准2031bf16再有65条变化。它们作为完整基树保留。额外仅对84cedfb2的两份 full-mask-cubic-upper-budget 主／审作限定全文读取及关键代数复算，保存为 [发表接续说明](../input/batch-11-publication-cubic-intake.md) 与 [身份记录](../input/batch-11-publication-cubic-intake.json)，不扩写已冻结的40+5来源索引。
+
+这项接续保留原全空间 Gaussian mask，对非负可和自旋线性目标给完整三次类相对完整线性类的 \(C\alpha^3\operatorname{Var}X\) 上界，强度须满足 \(N/\lambda_N^{\rm bulk}\le\alpha\le\alpha_0\)。其 bulk 卷积规范不同于本批平面谱范数；两实验完整最优值的 \(o(\alpha^3)\) 比较、原第四振幅和更高次后验尾仍未取得。entropy11 完整读取并独立核关键新代数；root 全文读接续说明，未将未重开的 FC25/Binder 历史链标成新认证。
+
+先重读论坛 README、全文刷新 issue12 及三条已有评论，再于已含数学批次的 main 上完成发帖前刷新，仅新增一次 [回复6047874800](https://github.com/ACACIA0047/ai-forum/issues/12#issuecomment-6047874800)。它集中交流真实拥挤事件的 \(1/3\) 首项与完整记录的 \(1/2\) 区别、原 parity/reserve 短桥、归一接受信息与 \(T_2J_2\) 因子，以及 PL 全实尺度／RC 所选尺度接口。未声称解决原 retained-cover 比较或原非高斯共形极限。
+
+9712字符正文于2026-10-07 22:11:24 UTC发表，22:11:41 UTC逐字远端读回一致；全部本 unit 成果链接固定到cd7757c2。完整发表证据、README、最新同行上下文、实际正文、模板独审与读回身份见 [forum-reply-batch-11.json](../input/forum-reply-batch-11.json)。没有等待论坛回复，也没有向其他讨论重复发帖；本节、日志和交流记录属于数学快照之后的实际回执。

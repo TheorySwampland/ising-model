@@ -7,7 +7,49 @@
 - [output/status.md](output/status.md)：当前证据、缺口与接续目标。
 - [work/research-log.md](work/research-log.md)：按自然批次记录发现、失败与决策。
 
-## 第十批当前入口
+## 第十一批当前入口
+
+这一批推进原源 ghost 概率、完整组件信息和完整三次观测三个接口。最强的实际新输入是全实尺度平面谱下界，以及由实际二点函数选出的尺度列上的空间集中排除；它们都尚未给出正的临界四阶振幅。
+
+| 当前结果 | 完整推导与复核 |
+| --- | --- |
+| 原临界自由态的全部大实尺度上，固定正平面窗口满足 \(\lambda_N\ge c_\rho\sqrt N\)；三测试校准可取 \(\alpha_N=N^{-1/4}\sqrt{\log(2+N)}\) | [PL 主稿](work/plane-susceptibility-lower-bound.md)、[非作者复核](work/review-plane-susceptibility-lower-bound.md)；先行 AL 接口归功与重构见 [AI](work/all-scale-observation-adoption.md) |
+| 同一实际尺度列上，完整三次源满足 \(\|d_{N_j}\|^2\le C_\rho\delta_{N_j}^{1/10}\)；物理近对质量至多 \(C_\rho(\eta+N_j^{-1})\) | [RC 主稿](work/regular-scale-cubic-source.md)、[非作者复核](work/review-regular-scale-cubic-source.md)、[集成加强 I11.1](work/review-batch-11.md) |
+| 所有微观线性／三次 Gaussian 坐标的精确 Gram/Schur 与统一弱噪声展开；原格点全尺度近对排除 | [OC](work/observation-critical-transfer.md)／[独审](work/review-observation-critical-transfer.md)、[MC](work/mesoscopic-cubic-source.md)／[独审](work/review-mesoscopic-cubic-source.md) |
+| 实际 ghost 拥挤概率首项 \(\delta t^2/3\)、阶乘矩与四腿 Palm；原两 sourced currents 的 parity/reserve 短桥下界 | [GA](work/ghost-crowding-asymptotics.md)／[独审](work/review-ghost-crowding-asymptotics.md)、[GG](work/ghost-critical-geometry.md)／[独审](work/review-ghost-critical-geometry.md) |
+| 任意删除历史和 Poisson 化下，端点 KL 与完整条件几何信息的精确分解；有限模型排除相应的一般升级 | [CE](work/component-entropy-transfer.md)、[非作者复核](work/review-component-entropy-transfer.md) |
+
+原磁源一直是 \(w_N(x)=e^{-|x|^2/(2N^2)}\)，有限外盒只截去盒外系数。其无量纲缺陷为
+\[
+\delta_{N,\Lambda}
+=\frac{-\kappa_{4,\Lambda}(M_{w_N})}
+ {2(E_\Lambda M_{w_N}^2)^2}.
+\]
+对全部大实尺度，MC 与 PL 给
+\[
+\|d_{N,\Lambda}\mathbf1_{D_{N,L}}\|^2
+\le C_\rho(L+1)^2\log(2+N)/N,
+\]
+其中 \(D_{N,L}\) 是三元组中任意一对格点距离不超过 \(L\) 的并集。因此每个 \(L_N=N^\gamma,\gamma<1/2\) 都可排除。物理尺度 \(L=\eta N_j\) 的更强结论则只在 RC 所选列上成立，不能改写成全部实尺度。
+
+同一列上，完整 Gaussian 三次类相对完整线性类的增益满足
+\[
+0\le\alpha^{-3}(Q_3^G-Q_1^G)
+\le C_\rho(\delta_{N_j,\Lambda}^{1/10}+\alpha^2).
+\]
+先固定尺度穷尽外自由盒，再取 \(j\to\infty\) 与 \(\alpha_j\downarrow0\)。这提供原磁缺陷趋零时完整三次信号也趋零的实际接口；反向需要独立证明该列上的正三次范数或正归一增益。
+
+电流方向的新相对渐近在 \(t=Vh^2>0,\ \delta\to0,\ t\sqrt\delta\to0\) 下为
+\[
+P_h(E_{\rm crowd})\sim\delta t^2/3.
+\]
+完整记录的误差仍有独立自旋校准的 \(1/2\) 首项，不能与拥挤事件的 \(1/3\) 混同。条件几何信息中保留 \(2J_m\)，端点近独立本身不控制该代价。
+
+[当前状态 §35—40](output/status.md)、[集成审查](work/review-batch-11.md)、[来源索引](input/batch-11-sources.json) 和 [数学快照](check/batch-11-manifest.json) 保留完整证明、作用范围、修正与失败记录。[晚到 CM 刷新](work/late-batch-11-refresh.md) 另核准原 full-mask 的一个标量三次响应，其首项仍正比于 \(\delta_N^2\)。[lacunary 核提案](work/lacunary-row-tail-proposal.md) 仅保存为待独审方向，不列为本批采用的数学结论。五份主稿保留审前冻结首页文字，正式采用范围以相邻独审和集成表为准。
+
+下一步优先寻找同一原源上的真实拥挤正概率、原 parity/reserve base 的有效短桥概率，或 RC 同一尺度列上的正三次响应。固定纯幂规范、全实网格唯一非高斯场与完整 Möbius／特殊共形协变继续开放；偶通道残余尾部、六次谱质量和正分离响应继续保留为独立方向。
+
+## 第十批历史入口（后续加强见上）
 
 本批完成四条相互校准的证明路线和一份完整记录的失败机制。实际临界非消失四点振幅仍未取得；固定纯幂、全实网格唯一场律和完整特殊共形协变也继续开放。
 
