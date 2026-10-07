@@ -1,8 +1,8 @@
-# Signed replica response and the missing product comparison
+# Signed replica response and its normalization loss
 
-Research date: 2026-10-08. Status: the replica identity and the partition-ratio-dependent comparison below are proved. The proposed comparison with a uniform product of two critical bulk propagators remains unproved and is not refuted by this note. The independently established [squared boundary-modulus theorem](even-response-bound.md) does not depend on the unresolved comparison.
+Research date: 2026-10-08. The replica identity and the partition-ratio-dependent comparison below are proved. The former target (1) is now proved, with coefficient one on every finite graph and in every canonical critical signed background, by the separate [clock comparison](signed-energy-product.md). This note retains the earlier representation and its genuine normalization loss; the stronger absolute random-domain average in (10) is not asserted by the clock theorem.
 
-The subsequent [spatial-folding theorem](replica-localization.md) bypasses this loss for the actual straight vector and the normal channel of planar closed defects. It uses different spatial layers with ferromagnetic interiors. The unrestricted signed-background question below remains open, but is no longer a prerequisite for that vector's summability.
+The [spatial-folding theorem](replica-localization.md) first bypassed this loss for the actual straight vector and the normal channel of planar closed defects. Its allocation identities and positivity remain useful independently of the later general product theorem.
 
 ## Target
 
@@ -208,4 +208,4 @@ the strict reverse of the required FKG lattice condition. The calculation works 
 
 The reviewer `graphical_estimate/even_fk_audit` independently derived (2)–(5), checked the factor four, the doubled couplings, the signed agreement-set normalization, the single-cycle equality, and the finite-negative-support scope. The same reviewer independently checked the four-partition-function calculation (12), including the strict difference \(256c^4t^4>0\) and its weakened-cubic critical embedding. No numerical search is being used as evidence for or against (1).
 
-The strongest established statement from this route is (5), including the volume-uniform finite-sign-support consequence (7). The remaining frontier is removal of the sign-geometry dependence in the averaged comparison. For arbitrary critical signed backgrounds, the [squared boundary-modulus estimate](even-response-bound.md) and the separate [inverse-distance estimate](critical-modulus.md) are uniformly valid. Neither supplies the desired inverse-square bound uniformly for the infinite straight defect.
+The strongest statement obtained by this particular absolute-domain argument is (5), including its finite-sign-support consequence (7). The later [clock theorem](signed-energy-product.md) proves the original covariance target without that loss, using a different positivity cone and the exact mixed normalization. It does not retroactively justify the false overlap-FKG step or the stronger random-domain average proposed in (10).

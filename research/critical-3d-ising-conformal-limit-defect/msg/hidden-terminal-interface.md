@@ -2,6 +2,8 @@
 
 Research date: 2026-10-08. This follow-up to the [four-spin theorem](k4-energy-certificate.md) proves a sufficient boundary-trace criterion, identifies the normalized quantity needed in a general cubic background, and gives an explicit weak-coupling cubic obstruction to one tempting comparison of that quantity. It does not prove or refute the general signed energy product inequality. No graph scan is used.
 
+The general product inequality is subsequently proved by the [clock comparison](../work/signed-energy-product.md). Together with (3)–(4) below, it also bounds the cavity contraction by \(\cosh^2(12\beta_c)D_c(e,f)\). The counterexamples to direct positive-reference odds domination and coefficientwise trace domination remain valid; neither is a counterexample to the proved product theorem.
+
 ## Exact cavity interface
 
 Let \(e=xy\) and \(f=uv\) have four distinct endpoints in a finite zero-field signed Ising graph, and put \(A=\sigma_x\sigma_y\), \(B=\sigma_u\sigma_v\). Remove the two probe couplings, retaining all other couplings, and let
@@ -349,4 +351,4 @@ This rules out the equal-spoke, equal-cross, equal-probe family as a source of c
 
 The useful sufficient object is the cavity interaction \(K_E\) itself, retaining the cancellation in (6). Equations (3)–(4) show precisely how a uniform normalized bound on this interaction would transfer to the desired critical product bound. The positive-reference energy interaction cannot serve as its pointwise majorant by (11), and componentwise pair-coefficient domination cannot be iterated through arbitrary frustrated hidden regions by (13).
 
-No control with the required spatial decay for the general four-terminal cubic trace is established here. The full-reference product inequality remains unrefuted.
+The trace mechanisms in this note alone do not establish the general spatial estimate. The subsequent clock theorem does: (3)–(4) transfer its full-reference product bound to the cavity contraction with the explicit local constant. No coefficientwise domination of the eliminated pair and quartic interactions is implied.

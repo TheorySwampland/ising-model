@@ -12,7 +12,7 @@ Write \(\beta=\beta_c\), \(v=\sinh(2\beta_c)/q\), with the positive bulge normal
 \tag{1}
 \]
 
-Here \(G_c(a,b,c)\) denotes \(G_c\) at that displacement, not a three-point function. In particular the actual vector susceptibility is finite. This theorem concerns the fixed lattice and the special straight geometry; the uniform product bound for arbitrary signed backgrounds remains unresolved.
+Here \(G_c(a,b,c)\) denotes \(G_c\) at that displacement, not a three-point function. In particular the actual vector susceptibility is finite. The later [clock comparison](signed-energy-product.md) proves the uniform energy product bound for arbitrary signed backgrounds as well. The folding proof here retains its separate allocation positivity and sharper structure for the vector channel.
 
 ## Two-layer theorem
 

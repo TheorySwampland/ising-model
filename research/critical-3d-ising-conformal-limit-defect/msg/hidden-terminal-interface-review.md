@@ -40,6 +40,8 @@ The source implements these six shifted polynomials with exact integer arithmeti
 
 The reviewed results establish the stated structural interface, restricted trace theorem, failed comparison mechanisms, and symmetric-family inequality. They neither prove nor refute the general full-reference signed energy product inequality, whose required spatial control remains unresolved.
 
+The subsequently proved [general clock theorem](../work/signed-energy-product.md) resolves the full-reference product inequality. This review remains evidence for the earlier trace argument, cavity equivalence, counterexamples to different comparisons, and exact symmetric-family certificate.
+
 ## Execution record
 
 The checker author executed the retained script from `/Users/Reiko/Project/Research/ising-model` with:

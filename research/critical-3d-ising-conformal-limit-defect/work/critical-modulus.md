@@ -2,7 +2,7 @@
 
 Research date: 2026-10-08.
 
-This note retains the general signed-background inverse-distance estimate. The later [spatial-folding theorem](replica-localization.md) strengthens it to inverse-square decay for the specific straight vector and planar normal channel; it does not extend that stronger rate to every local probe in an arbitrary signed background.
+This note retains the general signed-background inverse-distance estimate for arbitrary finite spin observables. The later [clock theorem](signed-energy-product.md) supplies inverse-square decay for every bond-energy covariance in every critical dominated signed background. Its improved finite shape-response consequence is recorded in (8a) below. No inverse-square theorem for arbitrary higher-degree local observables is asserted here.
 
 ## Result
 
@@ -139,6 +139,18 @@ Every intermediate coupling obeys \(|\kappa_e(s,t)|\le\beta_c\), including the z
 \]
 
 This holds both in finite free volumes and in the canonical infinite-volume signed state. In the latter case the integral identity follows by dominated passage from the finite free formula, as in the local-response note. At unit magnitude it reads \(16K_{\rm IR}\beta_c^2|D_1||D_2|/R\). It improves the qualitative modulus for fixed-size moves, while still allowing divergence when a macroscopic deformation contains an increasing number of edges.
+
+The subsequent [signed energy product theorem](signed-energy-product.md) improves the same admissible interpolation without a graph restriction. For each source-edge pair it gives two products of critical propagators, each at most \(K_{\rm IR}^2/R^2\). Multiplying the two source coefficients and summing therefore gives
+
+\[
+\boxed{\quad
+|\mathcal M_\eta(D_1,D_2)|
+\le\frac{8K_{\rm IR}^2\mathcal K_1\mathcal K_2}{R^2}.
+\quad}
+\tag{8a}
+\]
+
+The finite-free and canonical-state passages are the same as for (8). This controls literal full-strength changes as well as fractional changes whose entire two-parameter path remains in \(|\kappa_e|\le\beta_c\). The [unit-segment theorem](unit-shift-localization.md) uses (8a) on reflected sources before projecting onto the complete physical slab.
 
 ## Line spectral consequence
 
