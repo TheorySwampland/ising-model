@@ -134,7 +134,7 @@ One scalar vector component is an increasing function of the allocation field: \
 Y_a(f)=\sqrt a\sum_kf(ak)V_i(k)
 \]
 
-converges for every finite family of real Schwartz tests to Gaussian contact fluctuations with covariance \(\chi_V\int fg\). The [all-order folded-moment bound](../work/line-moment-bound.md) supplies a uniform small exponential moment and upgrades this to convergence of every mixed Schwartz moment for that fixed component. No joint law combining both components or a distribution-space topology is asserted by these statements.
+converges for every finite family of real Schwartz tests to Gaussian contact fluctuations with covariance \(\chi_V\int fg\). The [all-order folded-moment bound](../work/line-moment-bound.md) supplies a uniform small exponential moment and upgrades this to convergence of every mixed Schwartz moment for that fixed component. The [Hermite-space proof](../work/line-distribution-limit.md) now establishes full scalar convergence in \(\mathcal S'(\mathbb R)\), with all-order Hilbert norm bounds. It also proves joint two-component tightness and mixed-moment uniform integrability, but does not identify the joint law. The required infinite-slice Markov interface for one attempted joint-limit proof remains unproved and is not assumed.
 
 The [contact subtraction](../work/vector-contact-response.md) identifies the local quadratic term explicitly. With \(h_a(k)=h(ak)\),
 
@@ -146,7 +146,18 @@ The [contact subtraction](../work/vector-contact-response.md) identifies the loc
 
 It is uniformly bounded for each smooth macroscopic source, with an explicit \(L^2/H^1\) bound and a Fourier multiplier bounded by a constant times \(|\theta|\). This subtracts the leading contact covariance, not all higher source terms.
 
-At the proposed elementary displacement normalization, \(a^{-1}\sum h(ak)V_i(k)=a^{-3/2}Y_a(h)\), the scalar CLT proves non-tightness even after arbitrary deterministic centering for every nonzero test. Its variance has leading term \(\chi_Va^{-3}\|h\|_2^2\). This is a rigorous obstruction to a purely multiplicative random-field limit of that elementary probe. It does not exclude a contact-renormalized Schwinger functional, suitable operator mixing, a shape Ward limit, or the original bulk spin-field target.
+At the proposed elementary displacement normalization, \(a^{-1}\sum h(ak)V_i(k)=a^{-3/2}Y_a(h)\), the scalar CLT proves non-tightness even after arbitrary deterministic centering for every nonzero test. Its variance has leading term \(\chi_Va^{-3}\|h\|_2^2\).
+
+The stronger [finite-energy obstruction](../work/local-noise-obstruction.md) covers every nonconstant fixed observable \(F_k\) supported on finitely many transverse spins in one longitudinal slice, including nonlinear and transverse mixing. In any Gibbs state with uniformly bounded nearest-neighbor couplings,
+
+\[
+\sup_c\mathbb P\left(\left|a^{1-\Delta}\sum_kh(ak)F_k-c\right|\le M\right)
+\le C\big(\sqrt a+Ma^{\Delta-1/2}\big).
+\]
+
+For \(\Delta>1/2\), and in particular displacement dimension \(2\), this proves non-tightness under any deterministic centering. The proof conditions on finitely many separated slice regions and extracts independent fair coins; it requires no CLT or global Markov property. A separate [filter theorem](../work/longitudinal-filter-obstruction.md) covers fixed finite longitudinal linear filters, including mixing both vector components. If their first nonzero coefficient moment has order \(m\), displacement-normalized smears are non-tight for \(m\le1\) and vanish in every finite \(L^p\) for \(m\ge2\).
+
+These results constrain ordinary random-field constructions. They do not exclude contact-renormalized Schwinger functionals, more general multiple-slice operators, mesh-dependent renormalization or support, or a properly defined shape Ward limit. The original bulk field is smeared in three dimensions with exponent below its independent local-noise threshold, so these obstructions do not negate that target.
 
 ### Shifted segment
 
@@ -195,8 +206,9 @@ The finite deformation formula in the bridge note does recover a true lattice \(
 | Exact vector variance and inverse-transfer control | Independent written-proof review recorded in [local energy report](../msg/vector-energy-bound.md) |
 | Signed replica formula and normalization loss | Independent exact-algebra review recorded in [replica report](../msg/signed-replica-response.md), including the overlap lattice-condition obstruction |
 | Spatial folding, product bound, planar normal response | Independent finite-geometry and allocation-FKG review recorded in [folding report](../msg/replica-localization.md) |
-| Scalar contact law and all mixed moments | Source and block-limit audit in [line-limit report](../msg/line-average-limit.md); separate all-order and Gaussian-comparison audit in [moment report](../msg/line-moment-bound.md) |
+| Scalar contact law, all mixed moments, and distribution-space convergence | Source and block-limit audit in [line-limit report](../msg/line-average-limit.md); separate all-order audit in [moment report](../msg/line-moment-bound.md); Hermite tightness and topology review in [joint-limit interface](../msg/vector-joint-limit.md) |
 | Quadratic contact subtraction and normalization obstruction | [Independent contact review](../msg/vector-contact-review.md), including the non-tightness addendum |
+| General fixed local noise and longitudinal mixing obstruction | Independent [finite-energy proof review](../msg/local-noise-review.md), [adversarial scope review](../msg/local-noise-skeptic.md), and [scalar/matrix filter audit](../msg/longitudinal-filter-review.md) |
 | Endpoint measure and transfer fidelity interface | Independent algebra review in [endpoint report](../msg/segment-vector-bridge.md) and [coboundary report](../msg/vector-coboundary.md) |
 | Transverse positivity and dipole obstruction | [Actual-state check](../msg/transverse-rp-check.md) and [comparison check](../msg/gradient-comparison-check.md) |
 

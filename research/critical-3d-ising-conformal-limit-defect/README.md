@@ -2,14 +2,15 @@
 
 This unit studies the [complete critical three-dimensional Ising bulk problem](input/problem.md) through the lattice twist line, under [ENTRY.md](ENTRY.md). The bulk proposition remains unresolved.
 
-The current results include canonical critical signed Gibbs states, an exact vector shape probe with \(C(n)=O(n^{-2})\), a uniform product bound for planar normal responses, subarea planar-loop free energy, and controlled shifted-segment responses. Each scalar line component also has a Gaussian contact limit with every mixed Schwartz moment. These are defect results; the complete bulk problem remains open.
+The current results include canonical critical signed Gibbs states, an exact vector shape probe with \(C(n)=O(n^{-2})\), a uniform product bound for planar normal responses, subarea planar-loop free energy, and controlled shifted-segment responses. Each scalar line component has a Gaussian contact limit in \(\mathcal S'\) with every mixed Schwartz moment. A finite-energy theorem rules out an ordinary displacement random-field limit for every fixed nonconstant single-slice local probe. These are defect results; the complete bulk problem remains open.
 
 * [Current status](output/status.md) separates proved statements, source corollaries, counterexamples, and the original obligations.
 * [Research direction](msg/research-direction.md) records the team assignment and the next missing estimate.
 * [Vector response](work/vector-response.md) defines the concrete straight-line observable and its exact relation to shape changes.
 * [Spectral argument](work/line-spectral.md) identifies the positivity that survives in that geometry.
 * [Spatial folding](work/replica-localization.md) proves the summable vector bound without a growing partition-ratio loss.
-* [Line limit](work/line-average-limit.md), [moment bound](work/line-moment-bound.md), and [contact response](work/vector-contact-response.md) separate the leading local noise from the stronger displacement normalization.
+* [Line limit](work/line-average-limit.md), [moment bound](work/line-moment-bound.md), and [distribution limit](work/line-distribution-limit.md) establish the scalar Gaussian contact field; [contact response](work/vector-contact-response.md) identifies its quadratic subtraction.
+* [Local-noise obstruction](work/local-noise-obstruction.md) and [longitudinal filter](work/longitudinal-filter-obstruction.md) constrain ordinary displacement random-field constructions and retain the scope of possible operator mixing.
 * [Critical rate](work/critical-modulus.md), [local energy bound](work/vector-energy-bound.md), and [segment shift](work/line-shift.md) state the quantitative controls and distinguish their spectral measures.
 * Detailed derivation and computation live in `work/` and `script/`; review and communication live in `msg/`.
 

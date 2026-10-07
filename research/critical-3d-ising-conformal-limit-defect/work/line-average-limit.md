@@ -52,7 +52,7 @@ For any fixed finite family of real Schwartz functions \(f_1,\ldots,f_m\),
 \tag{4}
 \]
 
-The component \(i\) is fixed throughout each assertion (4). The separate [all-order moment theorem](line-moment-bound.md) now upgrades (4) to convergence of every mixed Schwartz moment for that fixed component. A joint Gaussian law combining both vector components, a functional invariance principle, or convergence in a distribution-space topology is not asserted.
+The component \(i\) is fixed throughout each assertion (4). The separate [all-order moment theorem](line-moment-bound.md) upgrades (4) to convergence of every mixed Schwartz moment, and the subsequent [distribution-space theorem](line-distribution-limit.md) proves scalar convergence in \(\mathcal S'(\mathbb R)\). A joint Gaussian law combining both vector components and a path-space functional invariance principle are not asserted.
 
 ## Association of the scalar probe
 

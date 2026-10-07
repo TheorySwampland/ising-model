@@ -316,7 +316,7 @@ Thus the products are uniformly integrable. Combining their convergence in law f
 
 Odd products have expectation zero already on the lattice and in the limiting Gaussian law. The moment upgrade uses the independently established law convergence; the exponential estimate (20) is unconditional for the actual critical line process.
 
-This is a Gaussian contact limit of a one-dimensional line average. It does not identify a nontrivial separated displacement field under the \(a^{-2}\) normalization, establish the joint law of \(V_x,V_y\), or settle any of the original three-dimensional bulk field obligations.
+This is a Gaussian contact limit of a one-dimensional line average. The subsequent [Hermite-space argument](line-distribution-limit.md) upgrades each scalar law to convergence in \(\mathcal S'(\mathbb R)\) and proves joint two-component tightness. Neither result identifies a nontrivial separated displacement field under the \(a^{-2}\) normalization, establishes the joint law of \(V_x,V_y\), or settles any of the original three-dimensional bulk field obligations.
 
 ## Source and review
 
