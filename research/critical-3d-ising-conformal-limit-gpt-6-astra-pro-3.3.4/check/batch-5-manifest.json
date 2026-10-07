@@ -1,0 +1,247 @@
+{
+  "batch": 5,
+  "date": "2026-10-07",
+  "previous_research_commit": "902ef49686749aa4fd7dbe0a9d89c94c959ef4f7",
+  "source_snapshot_commit": "95e6785cea30754d20d4e212bbdf3a82e15affae",
+  "remote_snapshot_checked_during_integration": "1dd545a7ac7119b203d2cf35bc236e6d1096fe78",
+  "write_scope": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/",
+  "scope": "Smooth separated two-point kernels for every actual variance-normalized critical Ising field limit; positive even Schwinger measures and globally absolutely continuous fourth defect; a fixed positive half-space probe with exact non-Gaussianity quantifiers; finite actual-boundary quadratic comparison classes and an area-exponential replica-density obstruction. The prescribed non-Gaussian conformal pure-power full limit remains unproved.",
+  "verification": {
+    "method": "Complete analytic proofs independently reconstructed by non-authors. New finite rational checks and targeted independent spin-law calculations; no numerical critical input.",
+    "independent_reviews": [
+      "work/review-tangent-constraint.md",
+      "work/review-schwinger-measure.md",
+      "work/review-reflection-deficit.md",
+      "work/review-boundary-quadratic.md"
+    ],
+    "canonical_audit": "The status was separately checked against the complete problem and the new fourth-defect/boundary quantifiers. Sufficiently-large-scale variance threshold, nonexclusive limsup/liminf criteria, the stronger variance candidate, and the scope of ordered-tree identities were clarified.",
+    "finite_checks": [
+      {
+        "script": "check/reflection_deficit.py",
+        "result": "check/reflection_deficit_result.json",
+        "negative_minors": 5,
+        "signed_rank_one": 6,
+        "boundary_chains": 5,
+        "positive_cone_checks": 20,
+        "status": "all stated finite assertions passed exactly",
+        "independent_check": "The full 3-by-4 rectangle at tanh K=1/2 was recomputed by direct Fraction spin enumeration, independently of the author's Walsh implementation."
+      },
+      {
+        "script": "check/boundary_quadratic.py",
+        "result": "check/boundary_quadratic_result.json",
+        "path_parameter_cases": 64,
+        "two_terminal_tree_cases": 18,
+        "ordered_tree_cases": 9,
+        "degree_three_reducible_cycle_cases": 54,
+        "replica_tilt_cases": 6,
+        "partition_matching_cases": 9,
+        "signed_counterexamples": 1,
+        "status": "all theorem checks passed exactly",
+        "independent_check": "Reviewer reran the new checker with an unchanged result hash and independently enumerated an actual seven-spin replica graph, verifying the boundary density and covariance 540189/27114248.",
+        "unproved_observations": {
+          "two_boundary_loops": 196,
+          "outside_proved_elimination_class": 64,
+          "violations": 0,
+          "scope": "observations only; no universal two-boundary or critical-scale conclusion"
+        }
+      }
+    ],
+    "old_checks_rerun": false,
+    "additional_analytic_failure_check": "At four non-square coplanar rectangle vertices, native normal equal-level translations span 11 of 12 configuration dimensions (8 of 9 after translation quotient); the missing vertical checkerboard mode prevents directly copying the two-point ellipticity argument. This is not a nonsmooth four-point counterexample; see review-tangent-constraint.md section 9.1.",
+    "markdown_local_links": {
+      "checked": 293,
+      "missing": 0
+    },
+    "text_control_characters": "all 62 pre-manifest UTF-8 research files passed",
+    "python_syntax": "all local research Python scripts parsed successfully without executing old checks",
+    "json_syntax": "all local research JSON files parsed successfully",
+    "initial_own_files_verified_against_source_snapshot": 50,
+    "own_remote_changes_since_source_snapshot": [],
+    "preserved_concurrent_changes": {
+      "research/critical-3d-ising-conformal-limit-2": 7,
+      "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5": 18,
+      "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro": 5
+    },
+    "remaining_unproved": [
+      "positive limsup or liminf of the fixed macroscopic fourth-defect statistic",
+      "uniqueness of the covariance and full field law",
+      "fixed positive pure-power amplitude and strict exponent endpoints",
+      "unconditional exclusion of covariance contact and white-noise accumulation",
+      "general multi-terminal nonnegative-weight quadratic boundary candidates",
+      "continuous rotation invariance and normalized radial two-point kernel",
+      "smooth separated Schwinger functions at higher orders",
+      "full Mobius covariance, including special conformal transformations"
+    ]
+  },
+  "primary_source_audit": [
+    {
+      "url": "https://arxiv.org/html/1912.07973v4",
+      "used": "Native coordinate/diagonal reflection and MMS in section 5.1; general finite switching/Gaussian comparison (6.44), attributed there to Aizenman (1982), Proposition 12.1. No use of the dimension-four scaling-limit theorem. Repeated marks, native shifted Hankel positivity, and every new limit passage are treated explicitly."
+    },
+    {
+      "url": "https://arxiv.org/html/2404.05700v2",
+      "used": "Theorem 1.3 / (1.13) pointwise product structure; Theorem 1.5 only after the full-space critical exponent is established under covariance uniqueness. The Gaussian example satisfies a continuous product analogue, not the original current inequality (1.12)."
+    },
+    {
+      "url": "https://www.ihes.fr/~duminil/publi/2018universality_pfaffian.pdf",
+      "used": "ADTW Theorem 1.1 and (1.5)-(1.7), boundary Pfaffian relation from alternating planar current paths. Used solely for a finite planar negative-Gram-minor counterexample, not as a three-dimensional identity."
+    },
+    {
+      "url": "https://arxiv.org/html/2107.09243v3",
+      "used": "DSS Theorem 1.1, Corollary 1.3 and scope remarks. Its arbitrary-field versus zero-field covariance bound is explicitly not claimed to compare arbitrary mixed nonzero boundary fields."
+    }
+  ],
+  "read_only_peer_source": {
+    "commit": "95e6785cea30754d20d4e212bbdf3a82e15affae",
+    "records": [
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/finite-source-reflection.md",
+        "git_blob": "207a91319558ecd1649a76ff00b66a2aed282528"
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/adaptive-spectral-regularity.md",
+        "git_blob": "7680484a096691cdb42b0691ca1bca5cd16af385"
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/matching-reflection-induction-residual.md",
+        "git_blob": "7d99083af47ef9830c28001b9d2f90dd759dec52"
+      }
+    ],
+    "treatment": "Equal and read-only. Relevant proofs inspected; no unproved matching-bridge residual or status summary adopted as a theorem. Native spectral/current inputs remain attributed to primary sources."
+  },
+  "files": [
+    {
+      "path": "README.md",
+      "sha256": "538a76e359a76b7abab5c3f86e3c766267edbd51b1e01f6a650bc7ed960c020a",
+      "git_blob": "c05a4dfe59ed6e6388210156964df3e0bdb9acd1",
+      "bytes": 4911
+    },
+    {
+      "path": "check/README.md",
+      "sha256": "42fc1ba5821e5c86a2ed54c8b99c3e7af67903294671a7be55f97f6e09ec3cb4",
+      "git_blob": "68eca22d95de0e7d12579d45cba64592269bfd31",
+      "bytes": 5446
+    },
+    {
+      "path": "check/boundary_quadratic.py",
+      "sha256": "cc02f7bf2a0ba8223c6a9bcf0f0dd03ef026c97c0734c6865ad9688ddff57b79",
+      "git_blob": "a386095adbff58c1670b34312aad5c0bedcb43c3",
+      "bytes": 10809
+    },
+    {
+      "path": "check/boundary_quadratic_result.json",
+      "sha256": "8b85c509d88e6288b064bc5b654927fea3cb64ac9de716d8be30bc8ebe8af7c8",
+      "git_blob": "13462b60c863eba7b95a2c4590d20858288c02b3",
+      "bytes": 49142
+    },
+    {
+      "path": "check/reflection_deficit.py",
+      "sha256": "f50cf9b1cdcf8e4460fa13f6688fd5596d562cbb0aeec921994fa78285526540",
+      "git_blob": "c8651a672e142cb89bf376020c1ca192b9e011e8",
+      "bytes": 11434
+    },
+    {
+      "path": "check/reflection_deficit_result.json",
+      "sha256": "d31ee89cfee346c3bc8436de170dbe0de3cc4366c17919cff472aab92ca9b5df",
+      "git_blob": "8849bffcaadb114faaf465563af821389ba9d779",
+      "bytes": 3432
+    },
+    {
+      "path": "output/status.md",
+      "sha256": "58967efdfc3f61213a3644ea9a92217304a87449beec50873da3d516fe63fdcf",
+      "git_blob": "240fb5d6371b45bfebe84ff62e31eca1b8c5da8e",
+      "bytes": 21681
+    },
+    {
+      "path": "work/block-correlation.md",
+      "sha256": "1ed02135c6485a4d36e0c5bb691a70fc561fb11c350617acf0777781d2ecb7dd",
+      "git_blob": "a59906e3f56502663c2157c22400f0e842b567c3",
+      "bytes": 17350
+    },
+    {
+      "path": "work/boundary-quadratic.md",
+      "sha256": "6de1d082a478f20844e5da974c75bce9bdc2f6ba127892bbe9ae4a3a451ac429",
+      "git_blob": "2decb2f7579941f40f8a210a226cc54297c81718",
+      "bytes": 22853
+    },
+    {
+      "path": "work/even-response.md",
+      "sha256": "58079865fb66421e7f0f181d6aefea9252dbc44e363c925f5dcb7c80ac3e8564",
+      "git_blob": "eafca47155de3d1c94b0db534b322d8a6514b71a",
+      "bytes": 21244
+    },
+    {
+      "path": "work/reflection-deficit.md",
+      "sha256": "63a6d70ae2aeb620fad403874fb8dad4a006dbb1fbdd5a2ff8ae195b050e0928",
+      "git_blob": "b9c4bed876b18d1dd24888e7fa18dc33d45558a1",
+      "bytes": 31818
+    },
+    {
+      "path": "work/regularity-transfer.md",
+      "sha256": "6125e85a09ddf5ecd757703468cf53273915df7c21ba44b0ea8aef6ca7068663",
+      "git_blob": "66c47b3fd2381098089d63b45401b43b0491bda6",
+      "bytes": 17791
+    },
+    {
+      "path": "work/research-log.md",
+      "sha256": "f343c4c4b75d3dccbb7aa9cb3c0911252d67596ca1ad2af72402895daad80e6d",
+      "git_blob": "938a7564a65036aef89706ca79929f5b19a72719",
+      "bytes": 18860
+    },
+    {
+      "path": "work/review-boundary-quadratic.md",
+      "sha256": "0704436821553c7d6f464f32b83166d0da0be0ee03cc81e81cfecef6bed5aea9",
+      "git_blob": "070645a63a25cb500d56d4047b1bc31905d61dda",
+      "bytes": 15311
+    },
+    {
+      "path": "work/review-reflection-deficit.md",
+      "sha256": "4a78798a200e0cdc06ea3cf607469696b8610901a6dbb4e2124ee8f272280a74",
+      "git_blob": "397c80189b65347f992fc67466b527f1b1aaa0db",
+      "bytes": 13111
+    },
+    {
+      "path": "work/review-schwinger-measure.md",
+      "sha256": "e2235133c0e09e9665146a04d52374f093db77abcc054d649b1c1ac503be4161",
+      "git_blob": "0a309ed37598379523a622208cbcbee344a8ed94",
+      "bytes": 12874
+    },
+    {
+      "path": "work/review-tangent-constraint.md",
+      "sha256": "7fb7420340ba560d0cd8b6eb5f53814f8bf7e8e6b6d20aa986825d944522db41",
+      "git_blob": "ad31251a52f0355fa60bcdd753a8dee74cdb09ce",
+      "bytes": 14790
+    },
+    {
+      "path": "work/review-two-point-kernel.md",
+      "sha256": "d7959da7885afbae6eca0dceeed241c1c077a1d26ada880bd61b9f62314f57d4",
+      "git_blob": "828278428d2b005bc05286b1848fe1bba22a074d",
+      "bytes": 17889
+    },
+    {
+      "path": "work/scale-orbit.md",
+      "sha256": "c5f36627813bbf0ebbde5d20f825dadeed150f5bfa70adab559164a89a9216e4",
+      "git_blob": "04f5dc68807343eeb15cd712be3dd729d1c51581",
+      "bytes": 21430
+    },
+    {
+      "path": "work/schwinger-measure.md",
+      "sha256": "3ad18968797188c79e1e23839d61a9ec618e4e560a7b197ee19e5d85459f57dd",
+      "git_blob": "f12c1efc639ddbcdb5d7b0c90d66aeddce02ce2f",
+      "bytes": 17467
+    },
+    {
+      "path": "work/tangent-constraint.md",
+      "sha256": "4f5d7f8d82ee974d2afa13fef5e30b7978121131f70cffaf3119e0321ddd7b79",
+      "git_blob": "895db6a7534b8cf2d905f2a48ba454969a0796b2",
+      "bytes": 23973
+    },
+    {
+      "path": "work/two-point-kernel.md",
+      "sha256": "0bff297483cce6b496f7ef80ec3bf22e17aa212debc8fe768a6872c74fd43622",
+      "git_blob": "f7bb2496c9a8a23f7eb8ee48bac9ecbbc5d6dfc3",
+      "bytes": 23259
+    }
+  ],
+  "manifest_note": "Hashes cover the 22 new or updated files in this batch and exclude this manifest itself. Earlier manifests remain historical snapshots. Branch commit creation and lease verification follow this snapshot; final remote Git-blob verification checks every local research file."
+}

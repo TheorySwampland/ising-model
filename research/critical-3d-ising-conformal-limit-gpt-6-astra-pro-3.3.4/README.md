@@ -26,7 +26,15 @@
 | 已选场子序列决定的精确尺度轨道 | [scale-orbit.md](work/scale-orbit.md) | [review-scale-orbit.md](work/review-scale-orbit.md) |
 | 分离二点核、接触预算与白噪声尺度端点 | [two-point-kernel.md](work/two-point-kernel.md) | [review-two-point-kernel.md](work/review-two-point-kernel.md) |
 | 真实边界的奇到偶响应与反射半空间 | [even-response.md](work/even-response.md) | [review-even-response.md](work/review-even-response.md) |
+| 原生反射谱、光滑二点核与白噪声判据 | [tangent-constraint.md](work/tangent-constraint.md) | [review-tangent-constraint.md](work/review-tangent-constraint.md) |
+| 偶阶 Schwinger 测度、无奇异接触的第四缺陷 | [schwinger-measure.md](work/schwinger-measure.md) | [review-schwinger-measure.md](work/review-schwinger-measure.md) |
+| 固定正反射见证与亏损核的精确反例 | [reflection-deficit.md](work/reflection-deficit.md) | [review-reflection-deficit.md](work/review-reflection-deficit.md) |
+| 实际边界二次比较、双端消元与面积代价 | [boundary-quadratic.md](work/boundary-quadratic.md) | [review-boundary-quadratic.md](work/review-boundary-quadratic.md) |
 
-精确检查位于 [check/](check/)。实际块方差归一化已得到非零子序列随机分布；每个极限均混合，Schwinger 分布满足聚类，其两点函数离对角局部 Lipschitz，并有精确的固定比例尺度轨道。固定有限组正测试函数的跨块 Wick 分母在同一组实际临界尺度上有正下界；真实反射半空间的偶投影已有二次上界。
+精确检查位于 [check/](check/)。实际块方差归一化已得到非零子序列随机分布，每个极限均混合并有精确尺度轨道。本批进一步证明每个二点核离对角属于 \(C^\infty\)；全部偶阶 Schwinger 分布是正测度并有局部有界的分离密度；负第四连通函数在全配置空间有局部可积密度，没有奇异接触。
 
-仍缺的是在同一组实际尺度和固定几何中取得 Wick 阈值以下的严格偶响应收益，或其他宏观四点下界机制，以及全场唯一性、固定纯幂幅度、完整旋转与共形性。反射 Gram 比较的方向、可能接触项和慢变化幅度分别保存在证明与失败记录中，未被省略。其他 unit 只读，所有进展与原题各项量词的关系逐项保存在状态文档。
+一个固定的显式正半空间 Schwartz 探针 \(h_*\) 现已足以检测本类的全部非高斯可能：其规范反射第四缺陷 \(d_L\) 的正 limsup 等价于存在非高斯极限，正 liminf 等价于所有极限非高斯。严格匹配几何使 Wick Gram 比值等于一；目前仍未证明实际模型中所需的严格正值。
+
+两边界的实际二次比较已在双端树及可三度消元的有环类别中闭合。一般立方体的全边界密度复制比较具有表面积指数代价；负第四反射核也有完整有限矩形的非正定反例。证明与失败记录共同限定后续投入，未将这些有限模型当作原题反例。
+
+原题的固定纯幂幅度、全场唯一性、宏观非高斯性、完整旋转、高阶分离点光滑性与 Möbius 协变仍各自开放。其他 unit 只读、地位平等；各结论的条件与量词见 [当前状态](output/status.md)。

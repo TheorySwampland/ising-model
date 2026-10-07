@@ -1,5 +1,7 @@
 # 二点核、接触预算与白噪声结论的独立复核
 
+**第五批接续，2026-10-07。** 以下保留第四批审查的证明与当时范围。离零二点 \(C^\infty\) 现已由 [tangent-constraint.md](tangent-constraint.md) 证明并经 [新的独立复核](review-tangent-constraint.md) 核准；旧审查末节的光滑性缺口是当时状态。接触原子未全局排除，宏观第四严格正值和高阶分离光滑性仍未证明。
+
 日期：2026-10-07。复核对象：[two-point-kernel.md](two-point-kernel.md)。同时完整读取其有限 FKG 比较依据 [clustering.md](clustering.md)，并使用本单元已独立复核的 [contact-normalization.md](contact-normalization.md)、[variance-field.md](variance-field.md) 和 [moment-transfer.md](moment-transfer.md)。本记录只新写审查文件，不改其他 unit。
 
 **结论。** 主稿的绝对梯度界、离对角局部 Lipschitz 核、正位移测度及可能的接触原子、同一场子序列上的唯一协方差识别、四阶接触预算，以及“纯接触协方差在此 Ising 极限类中蕴涵 Gaussian 白噪声”均通过。没有发现需要撤回的数学结论。主稿已吸收正谱准确因子二与自由态临界左连续性的审查澄清；新增 §6 (6.1)–(6.4) 也已实际读回，与本审查 §8 一致。指数区间的交叉引用已核准为 [scale-orbit.md](scale-orbit.md) §5.2；本审查记录现冻结。

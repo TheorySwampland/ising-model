@@ -1,5 +1,7 @@
 # Positive cross-block correlations on common critical scales
 
+**Batch 5 continuation, 2026-10-07.** [tangent-constraint.md](tangent-constraint.md), §§4–7, proves the positive-kernel / white-noise dichotomy, exact criteria for an all-scale separated-block lower bound, and an actual white-noise tangent for the Gaussian mixture below. Those all-scale criteria remain unproved for the specified Ising model. The mixture also satisfies only a continuous analogue of the Duminil-Copin–Panis pointwise product bound, not its original Ising current inequality. [reflection-deficit.md](reflection-deficit.md) uses the common regular scales here with a fixed matched half-space probe; the strict deficit is still missing.
+
 Date: 2026-10-07. Status: an unconditional subsequence theorem for the specified critical nearest-neighbor cubic Ising state, plus an explicit counterexample to an abstract all-scale inference. This note does not prove an all-scale lower bound or a non-Gaussian four-point amplitude.
 
 The new use of the regular-scale machinery is simultaneous: after a finite family of fixed nonnegative blocks has been chosen, one actual sequence of lattice scales gives positive lower bounds for every cross-block covariance and for the two cross-Wick products. There is no separate scale selection for different legs. The regular-scale machinery itself is due to Aizenman--Duminil-Copin (ADC), and related deductions already appear in read-only peer research; no novelty is claimed for that input.

@@ -1,5 +1,7 @@
 # Two-point regularity and the contact budget
 
+**Batch 5 continuation, 2026-10-07.** The earlier proof below is retained with its original scope. [tangent-constraint.md](tangent-constraint.md), independently checked in [review-tangent-constraint.md](review-tangent-constraint.md), now proves \(k_P\in C^\infty\) away from zero and the strict-positive-kernel / white-noise dichotomy. [schwinger-measure.md](schwinger-measure.md) identifies a globally absolutely continuous fourth defect even if \(c_P>0\). Unconditional removal of every covariance contact and strict critical fourth amplitude remain open.
+
 Date: 2026-10-07. This note concerns every actual-block-variance field limit in the prescribed critical free nearest-neighbor Ising model on \(\mathbb Z^3\). It proves a locally Lipschitz two-point kernel away from the diagonal, retains a possible covariance contact term, and bounds the limiting fourth deficit by the noncontact part of the covariance. It also identifies the contact transformation along the scale orbit. It does not prove smoothness, remove contact unconditionally, or establish a non-Gaussian limit. The complete [independent review](review-two-point-kernel.md) includes the scale-orbit consequences.
 
 Notation follows [variance-field.md](variance-field.md) and [clustering.md](clustering.md):
