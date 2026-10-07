@@ -33,3 +33,23 @@ The useful response channel is narrower than generic signed bond covariance. Lac
 The next concrete estimate concerns the measure `rho` in `C(n)=integral lambda^n d rho(lambda)`: quantify its weight near `lambda=1`. The present proof gives positive total mass and no atom at 1, but no endpoint tail, power, or gap. A scale-sensitive response estimate must improve this precise missing input. A finite microscopic response, another positivity identity, or another Gaussian-null definition without a lower bound would not close the gap.
 
 The separate bulk bridge keeps four smooth legs. The independent-dimer calculation shows why summing an energy response with two fused legs is insufficient even after Wick subtraction. No claim from the ongoing neighboring unit has been incorporated without adoption review, and its concurrent files remain outside this unit's commits.
+
+## Quantitative continuation
+
+The next research pass produced actual estimates beyond the initial qualitative spectral construction. The rate and planar-area batch is committed at `8c40632`.
+
+* [Critical modulus](../work/critical-modulus.md): Newman's fixed-probe covariance inequality and the homogeneous infrared/MMS estimate give an inverse-distance bound in every deterministic background with \(|\kappa_e|\le\beta_c\). For the vector this yields \(C(n)=O(n^{-1})\), cumulative endpoint mass \(O(\varepsilon)\), and finite fractional inverse-gap moments below order one. The checked primary literature still leaves a polynomial upper bound for the three-dimensional wired one-arm probability open; it was not assumed to obtain the fixed-probe rate.
+* [Even response](../work/even-response-bound.md): a spin-flip quotient and two separated conditional regions give the additional squared boundary modulus. The two-contact event at one bond is comparable to one boundary connection and cannot be counted as two independent arms.
+* [Planar area](../work/planar-area-bound.md): pairing opposite interpolation parameters by a half-space gauge change gives \(F_N\le4\beta_cN^2m_c(r)+8\beta_cNr\), hence \(F_N=o(N^2)\). The perimeter lower bound remains; no perimeter upper bound follows.
+* [Local energy](../work/vector-energy-bound.md): exact four-axis algebra fixes \(C(0)=\sinh^2(2\beta_c)/(2q^2)\). A local inverse-transfer estimate excludes a zero-eigenvalue contact atom and makes every \(C(n)\) strictly positive, with a uniform exponential lower envelope. A separate local Ising calibration shows that the available \(1/n\) upper control still permits logarithmic susceptibility divergence.
+* [Line shift](../work/line-shift.md): translating a segment by one lattice step has zero exponential cost per length, and its endpoint extensions satisfy \(\sum_N\mathcal E_N=-\log q\). This positive summable sequence belongs to a changed background, not the original vector kernel. The real-coupling seam interpolation has a finite parameter-integrated susceptibility and a strictly negative pressure bounded by \(-2\beta_c^2\operatorname{sech}^2(6\beta_c)t(1-t)\). It is therefore not a cost-free family of geometric translations.
+
+The finite proofs, literature interfaces, and new limit passages received targeted independent reviews. No old enumeration was rerun. The status document links the relevant review for each claim.
+
+## Current mechanism
+
+The remaining vector target is sharper than \(1/n\): first obtain a summable kernel, then investigate the displacement-scale \(n^{-4}\) behavior and operator matching. The [signed replica note](../work/signed-replica-response.md) gives an exact formula with two propagators on complementary agreement domains at doubled couplings. The proved comparison loses \((Z_{|\kappa|}/Z_\kappa)^2\); this factor grows exponentially for long defects. Removing it, while retaining the actual signed agreement law, is a concrete next estimate.
+
+The ferromagnetic agreement-set FKG lattice condition fails on an explicitly embedded frustrated square, even within \(|\kappa|\le\beta_c\). That excludes one proof step, not the desired uniform two-propagator inequality. Useful further work must address the averaged random-domain law or retain its cancellations; dropping the domain restriction leaves a model at twice the critical coupling and cannot yield the required decay.
+
+A distinct possible bridge is the relation between the shifted-segment endpoint measure and the centered vector measure. Their equality, low-energy domination, and width-uniform endpoint overlap are not proved. Neither the endpoint sum rule nor the softened-seam susceptibility may be substituted for a bound on the original vector. The bulk target still additionally needs four smooth legs and a nonvanishing interaction witness.

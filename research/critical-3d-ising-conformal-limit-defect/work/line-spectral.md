@@ -39,6 +39,8 @@ Here \(\lambda^0=1\), including at \(\lambda=0\). Its total mass is \(\operatorn
 
 The state is reflection positive with respect to the two longitudinal reflections. For a standard two-component real vector of slice observables transforming covariantly under the transverse gauge-compensated \(D_4\) action, the matrix spectral measure is proportional to the identity, as made precise below.
 
+The subsequent [local inverse-transfer estimate](vector-energy-bound.md) additionally proves \(\rho_F(\{0\})=0\) for these fixed finite-support slice observables. The compactness proof below alone permits such an atom; its exclusion uses that extra local estimate. The separate [critical covariance comparison](critical-modulus.md) supplies \(C_F(n)=O(n^{-1})\) and quantitative small-energy upper bounds.
+
 The positivity is in this particular longitudinal channel. No corresponding conclusion for an arbitrarily bent line, a tilted reflection plane, or a general signed background follows from this argument. A general observable occupying several \(z\)-slices is also outside the direct statement (3), because overlapping translates need not have this moment representation starting at \(n=0\).
 
 ## Transfer operator on a transverse strip
@@ -169,7 +171,7 @@ The centering in (14) must use \(m_{W_j}\), rather than the infinite-volume mean
 
 The masses of \(\rho_{F,W_j}\) equal \(\operatorname{Var}_{\mu_{W_j}}F\le\|F\|_\infty^2\). Positive measures with uniformly bounded mass on the compact interval \([0,1]\) have weakly convergent subsequences. Every such limit has the moments (17). If two finite measures on \([0,1]\) have all the same moments, they agree on every polynomial and hence every continuous function by uniform polynomial approximation; they are equal. Thus the spectral limit is unique, the entire sequence \(\rho_{F,W_j}\) converges weakly, and (3) follows.
 
-An atom at \(0\) is allowed after taking this limit. Strict positivity of every finite transfer matrix does not imply a uniform positive lower spectral bound.
+The compactness argument alone allows an atom at \(0\) after taking this limit. Strict positivity of every finite transfer matrix does not imply a uniform positive lower spectral bound. For the local observables considered here, the later inverse-transfer estimate cited after the theorem excludes that atom by a separate argument.
 
 ## Reflection positivity
 
@@ -261,7 +263,7 @@ C_F(n)=\rho_F(\{0\})\mathbf1_{\{n=0\}}
 \tag{26}
 \]
 
-The possible spectral atom at \(\lambda=0\) is a zero-separation contact contribution. Neither the density of \(\nu_F\) near \(E=0\) nor a power law follows from this representation.
+In this general representation a spectral atom at \(\lambda=0\) would be a zero-separation contact contribution; the later local inverse estimate makes this term zero for the present finite-support observables. Neither the density of \(\nu_F\) near \(E=0\) nor a power law follows from the representation alone.
 
 ## Vector channel
 

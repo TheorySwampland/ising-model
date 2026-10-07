@@ -1,0 +1,11 @@
+# Signed replica handoff
+
+Full proof and assessment: [work/signed-replica-response.md](../work/signed-replica-response.md). The desired uniform product-of-critical-propagators bound is still unresolved; no counterexample to that actual bound is claimed.
+
+* The exact Percus replica identity has factor four: \(\operatorname{Cov}_\kappa(\sigma_x\sigma_y,\sigma_u\sigma_v)=4\mathbb E[s_xs_ud_yd_v+s_xs_vd_yd_u]\). Conditional on the agreement set \(S\), the two colors are independent signed free Ising systems on \(S,S^c\) at **doubled** couplings, with weight \(Z_{S,2\kappa}Z_{S^c,2\kappa}/Z_\kappa^2\).
+* There is a rigorous finite-volume theorem: \(|\operatorname{Cov}_\kappa(\sigma_e,\sigma_f)|\le (Z_{|\kappa|}/Z_\kappa)^2\operatorname{Cov}_{|\kappa|}(\sigma_e,\sigma_f)\le (Z_{|\kappa|}/Z_\kappa)^2\sum_{\mathrm{cross}}GG\). The first inequality follows from partition and raw-moment domination in each random domain; the second is ferromagnetic Lebowitz. The first inequality is saturated on a single frustrated cycle.
+* A fixed finite negative-edge set \(D\) therefore gives a proved volume-uniform bulk-product comparison with constant \(e^{4\sum_D|\kappa_e|}\). It passes to the thermodynamic limit. The constant is not uniform for a growing twist line or an infinite sheet.
+* The existing cycle estimate shows that the displayed ratio prefactor grows at least exponentially with closed-loop lattice length. This is a limitation of the proof, not a lower bound on the covariance.
+* The missing comparison is the explicitly defined nonnegative average (9) of two doubled-coupling propagators over the signed agreement-set law. Dropping the domains changes the comparison temperature to \(2\beta_c\). Assuming the agreement law has the ferromagnetic FKG lattice property is also invalid: an isolated frustrated elementary square embedded with all other cubic couplings zero reverses that lattice inequality at every \(\beta>0\), including \(\beta_c\).
+
+The reviewer `graphical_estimate/even_fk_audit` independently checked the replica algebra, constants, partition-ratio comparison, finite-support consequence, and the four-partition-function overlap lattice-condition counterexample. The work note links the original Lebowitz source and precisely separates its ferromagnetic inequality from the signed identities. No commits were made.

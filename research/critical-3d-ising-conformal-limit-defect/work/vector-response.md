@@ -31,7 +31,7 @@ Q_d(k)=\exp[-2\beta_c\eta_{e_d(k)}\sigma_{\partial e_d(k)}],
 \tag{2}
 \]
 
-The notation \(\sigma_{\partial e}=\sigma_u\sigma_v\) is used for an edge \(e=uv\). The value \(q\) is independent of \(k,d\), by translation along the line and the transverse symmetries proved next. It satisfies \(e^{-2\beta_c}\le q\le e^{2\beta_c}\). Define
+The notation \(\sigma_{\partial e}=\sigma_u\sigma_v\) is used for an edge \(e=uv\). The value \(q\) is independent of \(k,d\), by translation along the line and the transverse symmetries proved next. The elementary bound is \(e^{-2\beta_c}\le q\le e^{2\beta_c}\); the subsequent [segment-shift theorem](line-shift.md) improves it to an explicit strict \(q<1\). Define
 
 \[
 V_i(k)=\frac{Q_{+i}(k)-Q_{-i}(k)}{2q},\qquad i=x,y.
@@ -120,16 +120,15 @@ C(n)=\int_{[0,1]}\lambda^n\,d\rho(\lambda),\qquad n\ge0,
 
 In particular this vector covariance is nonnegative and log-convex along the straight line, even though arbitrary signed energy covariances need not be positive. The special geometry retains positive couplings crossing a plane perpendicular to the line.
 
-The spectral mass is nonzero. To see this without assuming the desired limit, the four vertices of one plaquette have 20 incident lattice edges, each of magnitude \(\beta_c\). Given all outside spins, the largest and smallest weights among the 16 assignments differ by at most \(e^{40\beta_c}\). Each assignment therefore has conditional probability at least \(e^{-40\beta_c}/16\). Eight assignments have four-spin product \(+1\). Using (6),
+The subsequent [local energy calculation](vector-energy-bound.md) determines the total spectral mass exactly. If \(P_4\) is the product of the four plaquette spins, (6) gives \(V_x^2=(s^2/(2q^2))(1+P_4)\) and \(V_y^2=(s^2/(2q^2))(1-P_4)\). Square symmetry equates their expectations, so
 
 \[
-C(0)=\frac{s^2}{q^2}\,
-\mu_\eta(\sigma_{\partial e_{+x}}\sigma_{\partial e_{-x}}=1)
-\ge\frac{s^2}{2}e^{-44\beta_c}>0.
+C(0)=\frac{s^2}{2q^2}>0,
+\qquad \mu_\eta(P_4)=0.
 \tag{11}
 \]
 
-This is a deliberately crude local bound. It locates positive total spectral mass, not mass near \(\lambda=1\). In particular (10)–(11) allow exponential decay and do not force a nonzero macroscopic limit.
+This exact identity supersedes the earlier crude finite-energy lower bound. The same local-energy note proves a uniform inverse-transfer estimate \(\int\lambda^{-1}d\rho\le K_4C(0)\), \(K_4=e^{32\beta_c}\coth^4\beta_c\). It excludes an atom at zero and gives \(C(n)\ge C(0)K_4^{-n}>0\). These are local nondegeneracy statements, not positive mass near \(\lambda=1\); they still allow exponential decay. The independent [critical-rate estimate](critical-modulus.md) also gives \(C(n)\le4K_{\rm IR}(s/q)^2/n\) and \(\rho([1-\varepsilon,1])=O(\varepsilon)\). Neither side identifies a macroscopic displacement limit.
 
 ## Missing estimate
 
@@ -142,6 +141,6 @@ For a conformal line defect with a correctly normalized displacement field, the 
 \tag{12}
 \]
 
-Even a sharp two-sided estimate would be a useful intermediate goal. Neither the exponent nor a positive limit is a premise of the work above. A first upper estimate of the appropriate strength would control the spectral tail near 1, for example \(\rho([1-\varepsilon,1])\lesssim\varepsilon^4\); a matching lower tail or regular-variation statement would address nonvanishing. Establishing such a tail for the actual critical twisted model is the central missing estimate, and the current boundary-magnetization modulus does not imply it.
+Even a sharp two-sided estimate would be a useful intermediate goal. Neither the exponent nor a positive limit is a premise of the work above. An upper estimate of the appropriate strength would improve the now proved \(O(\varepsilon)\) spectral tail to, for example, \(\rho([1-\varepsilon,1])\lesssim\varepsilon^4\); a matching lower tail or regular-variation statement would address nonvanishing. Establishing this stronger tail for the actual critical twisted model is the central missing estimate. The available critical comparison gives finite inverse-gap moments only below order one, and the boundary-magnetization modulus does not close that gap.
 
 At mesh \(a\), an elementary bulge has normal displacement and line length both of order \(a\), so identifying (3) with displacement would require a factor of order \(a^{-2}\), with its normalization fixed by a proved shape Ward identity. The covariance would then require \(a^{-4}C(\lfloor z/a\rfloor)\) control. Equation (9) alone cannot bound this rescaling. Moreover, the Gaussian obstruction in [the bridge note](bulk-bridge.md) applies even if a nonzero displacement limit is obtained: a separate interaction-sensitive comparison to four smooth bulk legs remains necessary.
