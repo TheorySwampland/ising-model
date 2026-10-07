@@ -1,0 +1,484 @@
+# Contact covariance of the anisotropic bond field
+
+Date: 2026-10-07. In the actual infinite-volume free critical nearest-neighbor Ising state on \(\mathbb Z^3\), the symmetric trace-free directional bond field has a strictly positive constant covariance multiplier plus an \(O(|k|^2)\) remainder at zero momentum. The corresponding exact covariance estimate subtracts the contact term and bounds the remainder by the product of the two coefficient arrays' discrete gradient norms. For a fixed smooth source at a positive physical reflection gap, the unnormalized squared OS norm is \(O(N)\) for the symmetric or midpoint convention and \(O(N^2)\) for the common-anchor outgoing convention. The proof also identifies the covariance limit at normalization \(N^{-3/2}\) as a nonzero contact distribution.
+
+This is a statement about actual covariances. It does not assert Gaussian convergence, convergence of higher moments, or identification of second moments of an arbitrary subsequential field law without uniform integrability.
+
+The [completed independent review](anisotropic-contact-covariance-review.md) reconstructs the full proof, equations (1)–(46), including the representative and alias passages and the source-convention estimates.
+
+## Statement
+
+All expectations below are in the same critical free state \(\mu_c\). Write
+\[
+ B_i(x)=\sigma_x\sigma_{x+e_i},\qquad
+ K_i(x)=\tfrac12[B_i(x)+B_i(x-e_i)],\qquad
+ Q_i(x)=K_i(x)-\tfrac13\sum_{j=0}^2K_j(x),
+ \tag{1}
+\]
+and let \(P=I-\mathbf1\mathbf1^{\mathsf T}/3\). Thus \(Q=PK\), \(\sum_iQ_i=0\), and \(E Q_i=0\). Set \(S_{ij}=K_i-K_j\).
+
+There is a bounded matrix Fourier multiplier \(\mathsf F(k)\), \(k\in[-\pi,\pi]^3\), for the covariance of \(Q\), and a constant \(\kappa\) such that
+\[
+ 0<\operatorname{sech}^4(6\beta_c)\le\kappa<\infty,
+ \qquad
+ \underset{|k|_\infty<\delta}{\operatorname{ess\,sup}}
+ \|\mathsf F(k)-\kappa P\|\longrightarrow0
+ \quad(\delta\downarrow0).
+ \tag{2}
+\]
+For fixed real Schwartz vector profiles \(h,g\), define actual spin observables
+\[
+ Z_N(h)=N^{-3/2}\sum_x h(x/N)^{\mathsf T}Q(x).
+ \tag{3}
+\]
+Their series converge absolutely at each fixed \(N\), and
+\[
+ \boxed{
+ \operatorname{Cov}(Z_N(h),Z_N(g))
+ \longrightarrow\kappa\int_{\mathbb R^3}h(y)^{\mathsf T}Pg(y)\,dy.
+ }
+ \tag{4}
+\]
+The same conclusion holds with cell-average coefficients. In particular, the scalar difference \(S_{ij}\) has contact coefficient \(2\kappa\), since \(|e_i-e_j|^2=2\).
+
+For \(f\in C_c^1(\{y_0>0\})\), all three centered sources
+\[
+ \begin{aligned}
+ D_N^{\rm sym}(f)&=\sum_x f(x/N)S_{12}(x),\\
+ D_N^{\rm out}(f)&=\sum_x f(x/N)[B_1(x)-B_2(x)],\\
+ D_N^{\rm mid}(f)&=\sum_x\big[
+ f((x+e_1/2)/N)(B_1(x)-E B_1(x))\\
+ &\hspace{39mm}
+ -f((x+e_2/2)/N)(B_2(x)-E B_2(x))\big]
+ \end{aligned}
+ \tag{5}
+\]
+satisfy, for the unchanged site reflection \(\theta(y_0,y_1,y_2)=(-y_0,y_1,y_2)\),
+\[
+ \boxed{
+ 0\le E[(\theta D_N^\bullet(f))D_N^\bullet(f)]
+ =o(N^3),\qquad
+ \bullet\in\{\mathrm{sym},\mathrm{out},\mathrm{mid}\}.
+ }
+ \tag{6}
+\]
+The first two sources are already mean zero by cubic symmetry. The explicit midpoint centering in (5) is part of the statement. Every endpoint remains in the positive half-space for all sufficiently large \(N\), since the compact physical support has a positive gap from the plane. The quantitative part below strengthens (6) to the gradient estimate (43), and to \(O(N)\) for symmetric \(C_c^1\) or midpoint \(C_c^2\) profiles and \(O(N^2)\) for outgoing \(C_c^1\) profiles.
+
+## Bounded lattice covariance
+
+The [anisotropic variance theorem](anisotropic-bond-variance.md), proved at commit `e5e97186074353518184aeba25dcbd3ef11e53d9`, applies to \(S_{ij}\) by the same argument. Indeed, the diagonal reflection exchanging coordinates \(i,j\) sends \(S_{ij}(x)\) to \(-S_{ij}(\vartheta x)\); its support still has only the three normal levels \(q(x)-1,q(x),q(x)+1\), where \(q=x_i-x_j\). Thus its lag matrices have the identical negative sign for lags at least two, and the matrix slicing inequality retains the same factor \(12\). The identity \(S_{12}=S_{10}-S_{20}\) permits the second slicing. Finally, its finitely many bond terms have a summable covariance bound on each body-diagonal line by the actual infrared estimate and Lebowitz inequality. No new decay assumption is introduced.
+
+It follows that, for arbitrary finite real vector coefficient arrays \(h\),
+\[
+ \operatorname{Var}\Big(\sum_xh_x^{\mathsf T}Q(x)\Big)
+ \le C\sum_x|Ph_x|^2.
+ \tag{7}
+\]
+To see the passage from differences to (7), replace \(h\) by \(Ph\), write its contraction with \(K\) as \((Ph)_1S_{10}+(Ph)_2S_{20}\), and use variance subadditivity. The estimate extends to complex arrays by their real and imaginary parts, and to \(\ell^2\) arrays by completion.
+
+Translation invariance and (7) give a bounded positive convolution operator on \(\ell^2(\mathbb Z^3;\mathbb C^3)\). Its Fourier representation is a measurable multiplier satisfying
+\[
+ 0\preceq\mathsf F(k)\preceq CP
+ \quad\hbox{almost everywhere}.
+ \tag{8}
+\]
+Every \(K_i\), and hence every \(Q_i\), is a scalar under each axial coordinate reflection: reversing the axis of its bond exchanges its two summands in (1). Therefore \(\mathsf F\) is even in each momentum coordinate and is real symmetric. Coordinate permutations act simultaneously on momentum and on the three components of \(Q\).
+
+It suffices initially to fix a real polarization \(a\perp\mathbf1\), put \(X_a(x)=a^{\mathsf T}K(x)\), and study the scalar multiplier
+\[
+ f_a(k)=a^{\mathsf T}\mathsf F(k)a,
+ \qquad 0\le f_a\le C_a:=C|a|^2.
+ \tag{9}
+\]
+The field \(X_a\) is even under every axial reflection and has support in normal layers \(-1,0,1\) along every axis.
+
+## Positive transfer in the actual state
+
+The critical-state construction needed here is the site- and bond-reflection argument in [the peer normal-regularity proof, Section 2](../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/normal-regularity.md), at commit `d61b33ea525c15c8392e678a069a67374d2029d7`. Section 2 was read and independently reconstructed for this use. Its construction is reproduced below; none of its later regularity results is used.
+
+Fix an axis \(e_j\). On cylinders supported in the closed half-space \(x_j\ge0\), site-plane reflection gives the positive form \((F,G)_\theta=E[(\Theta F)G]\), with \(\Theta\) antilinear. This remains valid when the observable uses plane spins: condition on those spins in a symmetric finite free box, then exhaust while keeping the cylinder fixed. Bond-plane positivity follows by expanding each crossing factor as \(\cosh\beta[1+\tanh\beta\,\sigma_-\sigma_+]\), a sum of nonnegative reflected squares. Both limits are the same critical free state.
+
+Let \(U\) translate a cylinder by \(+e_j\), and take the Hilbert quotient of the site form. Translation invariance gives
+\[
+ (UF,G)_\theta=(F,UG)_\theta,
+ \qquad \|U^nF\|_\theta^2=(F,U^{2n}F)_\theta,
+ \qquad \|U^nF\|_\theta^2\le E|F|^2.
+ \tag{10}
+\]
+Reflection Cauchy–Schwarz, iterated at times \(1,2,4,\ldots\), yields
+\[
+ \|UF\|_\theta\le
+ \|F\|_\theta^{1-2^{-m}}
+ (E|F|^2)^{2^{-m}/2}.
+ \tag{11}
+\]
+A zero-norm cylinder stays null under \(U\); otherwise let \(m\to\infty\). Thus translation induces a bounded self-adjoint contraction \(T\). Bond-plane positivity gives \((F,TF)_\theta\ge0\), hence
+\[
+ 0\le T\le I.
+ \tag{12}
+\]
+This operator is defined directly on the actual critical reflection quotient; no auxiliary or unweighted transfer matrix is substituted.
+
+For finite complex coefficients \(b_z\) on the tangential plane \(z_j=0\), take
+\[
+ F_b=\sum_z b_zX_a(z+e_j).
+\]
+Its normal support lies in \([0,2]\), so it is a legitimate closed-half observable. Axial evenness of \(X_a\) gives
+\[
+ c_{n+2}[b]:=\sum_{z,w}\overline b_zb_w
+ E[X_a(z)X_a(w+(n+2)e_j)]
+ =(F_b,T^nF_b)_\theta
+ \qquad(n\ge0).
+ \tag{13}
+\]
+In particular, every Hausdorff difference is nonnegative:
+\[
+ \sum_{q=0}^m(-1)^q\binom mq c_{n+2+q}[b]
+ =(F_b,T^n(I-T)^mF_b)_\theta\ge0
+ \quad(n,m\ge0).
+ \tag{14}
+\]
+All observables used to establish (13)–(14) are finite cylinders.
+
+## Tangential fiber and Poisson decomposition
+
+Separate the chosen momentum coordinate as \(\omega=k_j\), and denote the other two by \(k'\). For almost every \(k'\), let
+\[
+ c_n(k')=\frac1{2\pi}\int_{-\pi}^{\pi}
+ e^{in\omega}f_a(\omega,k')\,d\omega.
+ \tag{15}
+\]
+These are real because \(f_a\) is even in \(\omega\), and \(|c_n(k')|\le C_a\). Expressing (14) through the tangential Fourier transform of \(b\), and testing every trigonometric polynomial, shows that its corresponding bounded fiber function is nonnegative almost everywhere. There are only countably many pairs \((n,m)\), so one full-measure set of tangential momenta satisfies all the Hausdorff inequalities simultaneously.
+
+The Hausdorff moment theorem therefore gives, for each such fiber, a finite positive measure \(\mu_{k'}\) on \([0,1]\) with
+\[
+ c_n(k')=\int_{[0,1]}\lambda^{n-2}\,d\mu_{k'}(\lambda)
+ \quad(n\ge2),\qquad
+ \mu_{k'}([0,1])=c_2(k')\le C_a.
+ \tag{16}
+\]
+Moment uniqueness makes this a measurable kernel: polynomial integrals are measurable, and uniform polynomial approximation determines every continuous integral. The Riemann–Lebesgue lemma applied to the bounded function in (15) gives \(c_n(k')\to0\), so \(\mu_{k'}\) has no atom at \(1\). This argument needs neither infinite-plane conditional independence nor a uniform estimate on finite cylinders of different widths.
+
+For \(0\le\lambda<1\), write
+\[
+ P_\lambda(\omega)
+ =\frac{1-\lambda^2}{1-2\lambda\cos\omega+\lambda^2}
+ =1+2\sum_{n\ge1}\lambda^n\cos(n\omega).
+ \tag{17}
+\]
+Split \(\mu_{k'}\) at \(\lambda=1/2\). The high part gives
+\[
+ g_j(\omega,k')=
+ \int_{[1/2,1)}\lambda^{-2}P_\lambda(\omega)
+ \,d\mu_{k'}(\lambda).
+ \tag{18}
+\]
+This is integrable in \(\omega\), is nonnegative, and is nonincreasing for \(0<\omega<\pi\). Its normalized integral is at most \(4C_a\).
+
+Define \(\ell_n(k')=\int_{[0,1/2)}\lambda^{n-2}d\mu_{k'}\) for \(n\ge2\). Matching Fourier coefficients gives the \(L^1\) identity
+\[
+ \begin{aligned}
+ f_a(\omega,k')&=g_j(\omega,k')+R_j(\omega,k'),\\
+ R_j&=c_0+2c_1\cos\omega
+ -\int_{[1/2,1)}\lambda^{-2}
+       [1+2\lambda\cos\omega]d\mu_{k'}\\
+ &\hspace{6mm}+2\sum_{n\ge2}\ell_n\cos(n\omega).
+ \end{aligned}
+ \tag{19}
+\]
+All terms on the second and third lines define an even periodic \(C^2\) function, uniformly in the tangential fiber. Indeed,
+\[
+ |\ell_n|\le C_a2^{-(n-2)},\qquad
+ \sum_{n\ge2}n^2 2^{-(n-2)}=22.
+\]
+Using \(|\sin(n\omega)|\le n\sin\omega\) on \([0,\pi]\), its derivative obeys
+\[
+ |\partial_\omega R_j(\omega,k')|
+ \le(2+4+44)C_a\sin\omega
+ =50C_a\sin\omega.
+ \tag{20}
+\]
+The three contributions are the \(c_1\) term, the finite high-part correction, and the low-part series. Thus one constant works for every fiber and every coordinate axis.
+
+## Essential limit at zero momentum
+
+Set \(A_a=50C_a\) and, on the positive momentum octant, define
+\[
+ \widetilde f_a(k)
+ =f_a(k)-A_a\sum_{j=0}^2(1-\cos k_j).
+ \tag{21}
+\]
+Equations (18)–(20) imply that \(\widetilde f_a\) is nonincreasing in each positive coordinate for almost every fixed choice of the other coordinates. Equivalently, all three of its distributional coordinate derivatives are nonpositive. The sign of the correction in (21) matters: the bounded remainder may increase, so its maximal increase is subtracted.
+
+Here is a direct resolution of the representative issue. Positive mollification preserves these distributional inequalities on every interior box. Hence, at any two Lebesgue points \(x,y\) with \(x_j<y_j\) for every \(j\), passing the same mollifier to zero gives \(\widetilde f_a(x)\ge\widetilde f_a(y)\). Let \(L_a\) be its essential supremum in \((0,\pi)^3\). Given \(\epsilon>0\), choose a Lebesgue point \(y\) with \(\widetilde f_a(y)>L_a-\epsilon\). Every Lebesgue point in a sufficiently small positive cube lies coordinatewise below \(y\), and therefore has value in \([L_a-\epsilon,L_a]\).
+
+The correction in (21) tends uniformly to zero in that cube. Axial evenness extends the conclusion to all octants. We have proved an essential uniform limit, not a value chosen on a measure-zero diagonal:
+\[
+ \underset{|k|_\infty<\delta}{\operatorname{ess\,sup}}
+ |f_a(k)-L_a|\longrightarrow0.
+ \tag{22}
+\]
+In particular \(L_a\ge0\).
+
+Apply this argument to a basis of the two-dimensional trace-free space and to the sums needed for polarization. The resulting entry limits give a real symmetric matrix \(\Sigma\), with \(\mathsf F(k)\to\Sigma\) in the same essential uniform sense. It annihilates \(\mathbf1\). Permutation covariance of the lattice field makes \(\Sigma\) commute with all coordinate permutations. Its diagonal entries are therefore equal, as are its off-diagonal entries, and \(\Sigma\mathbf1=0\) yields
+\[
+ \Sigma=\kappa P,\qquad \kappa\ge0.
+ \tag{23}
+\]
+This proves existence and uniqueness of the zero-momentum covariance limit for the fixed critical lattice law. No continuum rotational or dilation invariance was assumed.
+
+## Covariance scaling
+
+For \(h_N(x)=h(x/N)\), lattice Parseval gives
+\[
+ N^{-3}\sum_x|h_N(x)|^2\longrightarrow\int|h|^2,
+ \qquad
+ N^{-3}\sum_x|h_N(x+e_j)-h_N(x)|^2\longrightarrow0.
+ \tag{24}
+\]
+These hold for fixed smooth compact or Schwartz profiles, and also for fixed \(C_c^1\) profiles. Thus the proof of (4) extends to that last class, as needed in (28). The second statement makes the normalized Fourier \(L^2\) mass outside every fixed neighborhood of the origin tend to zero, since \(\sum_j|e^{ik_j}-1|^2\) is bounded below there.
+
+The covariance in (4) has the exact representation
+\[
+ \operatorname{Cov}(Z_N(h),Z_N(g))
+ =\frac{N^{-3}}{(2\pi)^3}\int_{[-\pi,\pi]^3}
+ \widehat h_N(k)^*\mathsf F(k)\widehat g_N(k)\,dk.
+ \tag{25}
+\]
+Inside a sufficiently small momentum cube, replace \(\mathsf F\) by \(\kappa P\) with an arbitrarily small uniform essential error using (22)–(23). Outside that cube, (8), (24), and Cauchy–Schwarz make the contribution vanish. Parseval for the constant matrix then gives (4).
+
+For cell coefficients \(h_N(x)=N^3\int_{x/N+[0,1/N)^3}h\), the same argument applies. Jensen bounds their squared sum by \(N^3\|h\|_2^2\); their cell interpolants converge to \(h\) in \(L^2\), and translated-cell differences are bounded by the corresponding \(L^2\) translation differences of \(h\). Thus the limit does not depend on these two source conventions.
+
+## Positive contact coefficient
+
+A simple conditional-variance bound holds for every finite real nearest-neighbor bond polynomial
+\[
+ F=\sum_{e=\{x,y\}}c_e\sigma_x\sigma_y:
+ \qquad
+ \operatorname{Var}F\ge
+ s_\beta^2\sum_ec_e^2,
+ \qquad s_\beta=\operatorname{sech}^2(6\beta_c).
+ \tag{26}
+\]
+To prove it, let \(I\) be the finite set of even-parity endpoints of its nonzero bonds. Conditional on all spins outside \(I\), the spins in \(I\) are independent, and each has conditional variance at least \(s_\beta\). Writing
+\[
+ F=\sum_{x\in I}\sigma_x A_x,\qquad
+ A_x=\sum_{y\sim x}c_{\{x,y\}}\sigma_y,
+\]
+gives \(\operatorname{Var}F\ge s_\beta\sum_{x\in I}E A_x^2\). For each fixed \(x\), its six neighbors are odd and have no nearest-neighbor edges among themselves. Condition instead on the complement of that finite neighbor set. Their conditional independence and the same variance lower bound imply
+\[
+ E A_x^2\ge E\operatorname{Var}(A_x\mid\hbox{outside those neighbors})
+ \ge s_\beta\sum_{y\sim x}c_{\{x,y\}}^2.
+\]
+Every nonzero edge has exactly one even endpoint, proving (26). Both conditional laws are finite-set DLR laws in the actual state.
+
+Choose a nonzero smooth compact scalar \(f\) and a nonzero \(a\perp\mathbf1\). The observable \(\sum_x f(x/N)X_a(x)\) has physical bond coefficient
+\[
+ c_{\{x,x+e_i\}}=
+ \tfrac12a_i[f(x/N)+f((x+e_i)/N)].
+ \tag{27}
+\]
+Its squared coefficient sum divided by \(N^3\) tends to \(|a|^2\int f^2\). Combining (26) with (4) therefore gives \(\kappa\ge s_\beta^2>0\), completing (2).
+
+## Positive-gap reflected source
+
+For the symmetric source in (5), axial evenness gives \(\theta D_N^{\rm sym}(f)=D_N^{\rm sym}(f\circ\theta)\). Since the two compact supports are disjoint, (4) gives
+\[
+ N^{-3}E[(\theta D_N^{\rm sym}(f))D_N^{\rm sym}(f)]
+ \longrightarrow2\kappa\int(f\circ\theta)f=0.
+ \tag{28}
+\]
+The reflection form is nonnegative by actual site-plane positivity.
+
+The coefficient of \(B_i(x)\) in the corresponding symmetric source, apart from the sign \(+\) for \(i=1\) and \(-\) for \(i=2\), is
+\[
+ \tfrac12[f(x/N)+f((x+e_i)/N)].
+\]
+Its difference from either the outgoing coefficient \(f(x/N)\) or the midpoint coefficient \(f((x+e_i/2)/N)\) is \(O(N^{-1})\) for fixed \(f\in C_c^1\). The centered remainder has \(O(N^3)\) coefficients in a fixed enlarged physical compact set. The actual infrared and Lebowitz bounds therefore give
+\[
+ \operatorname{Var}R_N
+ \le CN^{-2}\sum_{x,y\in Q_{CN}}(1+|x-y|)^{-2}
+ \le CN^2.
+ \tag{29}
+\]
+This estimate concerns centered remainders; it does not assert a small uncentered midpoint mean. All original and comparison observables remain in the same positive-half algebra for large \(N\). Consequently \(\|R_N\|_\theta^2\le\operatorname{Var}R_N\), and the triangle inequality in that Hilbert quotient transfers (28) to the other two sources. This proves (6) with the original coefficients and normalization.
+
+## Quantitative diagonal reflection
+
+The same lattice structures give a rate for the multiplier, and hence a stronger separated bound:
+\[
+ \boxed{
+ \|\mathsf F(k)-\kappa P\|
+ \le C\sum_{j=0}^2(1-\cos k_j)
+ \quad\hbox{almost everywhere on }[-\pi,\pi]^3.
+ }
+ \tag{30}
+\]
+The argument must keep the index-two diagonal sublattice and its high-momentum alias.
+
+Fix distinct \(i,j,l\), and write
+\[
+ u_{ij}=e_i-e_j,\qquad
+ f_{ij}(k)=u_{ij}^{\mathsf T}\mathsf F(k)u_{ij},\qquad
+ v=e_i-e_j,\quad w=e_i+e_j.
+\]
+In \(u_{ij}\), the vectors index field components; in \(v,w\), they index spatial translations. The sublattice
+\[
+ \Lambda_{ij}=\mathbb Zv+\mathbb Zw+\mathbb Ze_l
+ =\{x:x_i-x_j\hbox{ is even}\}
+\]
+has index two. The multiplier for the restriction of \(S_{ij}\) to it is
+\[
+ \begin{aligned}
+ H_{ij}(\alpha,\eta,\zeta)
+ =\tfrac12\big[&f_{ij}(k_i,k_j,\zeta)\\
+ &+f_{ij}(k_i+\pi,k_j+\pi,\zeta)\big],\\
+ k_i&=(\eta+\alpha)/2,\qquad
+ k_j=(\eta-\alpha)/2.
+ \end{aligned}
+ \tag{31}
+\]
+All momenta are read modulo \(2\pi\). Formula (31) follows from the two preimages of normalized Haar measure under \((k_i,k_j)\mapsto(k_i-k_j,k_i+k_j)\); in particular the factor \(1/2\) is required. Here \(\alpha\) is conjugate to translation by \(v\), and \(\eta\) is conjugate to translation by \(w\).
+
+The diagonal reflections \(\vartheta_cx=\rho_{ij}x+cv\), with fixed plane \(x_i-x_j=c\), are site-plane positive. Translation by \(v\) induces a positive contraction on the diagonal reflection quotient: the dyadic argument (10)–(12) applies unchanged, and positivity of its one-step quadratic form uses the site reflection at \(c=1\). No half-lattice translation is used.
+
+For finite tangential coefficients on \(\mathbb Zw+\mathbb Ze_l\), shift \(S_{ij}\) by \(v\). Its support has diagonal normal levels \(1,2,3\), so it is in the positive-half algebra for the plane \(c=0\). Since \(S_{ij}\) is odd under this reflection, its diagonal covariance coefficients satisfy
+\[
+ -c_{n+2}[b]=(F_b,T_v^nF_b)_{\vartheta_0}\ge0,
+ \qquad n\ge0.
+ \tag{32}
+\]
+The complete Hausdorff inequalities hold with the same minus sign. Apply the fiber construction used in (15)–(19) to the bounded multiplier \(H_{ij}\). Its large-lag part now has the opposite sign. Thus, for almost every tangential fiber,
+\[
+ H_{ij}(\alpha,\eta,\zeta)
+ =-g_{ij}(\alpha,\eta,\zeta)
+   +R_{ij}(\alpha,\eta,\zeta),
+\]
+where \(g_{ij}\) is nonnegative and nonincreasing on \(0<\alpha<\pi\), and \(|\partial_\alpha R_{ij}|\le C\sin\alpha\). The normal limit at zero exists after the bounded monotone correction. Consequently
+\[
+ H_{ij}(\alpha,\eta,\zeta)
+ \ge H_{ij}(0,\eta,\zeta)-C(1-\cos\alpha)
+ \quad(0\le\alpha\le\pi).
+ \tag{33}
+\]
+The value at zero denotes this fiber limit, not an unproved choice of value on a null set.
+
+## Removal of the alias
+
+The axial decomposition (18)–(20) gives more than monotonicity. On any fixed region \(\delta\le|k_r|\le\pi\), its first two derivatives in \(k_r\) are uniformly bounded, independently of the other momenta: the Poisson denominator stays away from zero and the measure mass is uniformly bounded. In particular the bound is uniform near \(k_r=\pi\). Even periodicity makes the first derivative vanish at \(\pi\).
+
+For almost every fixed \(\zeta\), the multiplier has a jointly continuous representative in \((k_i,k_j)\) wherever neither coordinate is zero. Indeed, the separate first-derivative bounds give bounded weak derivatives on each rectangle away from those axes, and hence a locally Lipschitz representative there. Near the alias corner, apply the one-coordinate second-derivative bound successively in the two coordinates. This gives
+\[
+ \left|f_{ij}(\pi+s,\pi+t,\zeta)
+       -f_{ij}(\pi,\pi,\zeta)\right|
+ \le C(s^2+t^2)
+ \tag{34}
+\]
+for small \(s,t\), uniformly in the good \(\zeta\) fibers. No mixed derivative is needed.
+
+Let \(L_{ij}(\zeta)\) be the essential limit of \(f_{ij}(s,t,\zeta)\) as \((s,t)\downarrow(0,0)\). It exists by the two-coordinate version of the monotone-corner argument following (21). To use (33), first fix a good \(\zeta\), then choose good nonzero fibers \(\eta\to0\). For such \(\eta\), the point \(\alpha=0\) corresponds to \((k_i,k_j)=(\eta/2,\eta/2)\), away from the two coordinate axes. Local continuity therefore identifies the fiber value in (33) with the actual continuous representative of (31). Similarly, for a fixed small positive \(t\), the point \(\alpha=2t\) stays away from those axes when \(|\eta|<t\).
+
+Apply (33) at \(\alpha=2t\) and then let these good \(\eta\) tend to zero. Local continuity handles its left side; the pair-corner limit handles the low-momentum part on its right side. Equation (34) controls the difference of the alias terms. This proves
+\[
+ f_{ij}(t,-t,\zeta)\ge L_{ij}(\zeta)-Ct^2.
+ \tag{35}
+\]
+One can first perform this passage for rational \(t\), then extend by local continuity. Thus no representation was specialized directly to the possibly exceptional fiber \(\eta=0\).
+
+Axial evenness gives \(f_{ij}(t,-t,\zeta)=f_{ij}(t,t,\zeta)\). The axial monotone correction gives the reverse bound by \(L_{ij}(\zeta)+Ct^2\). Finally, for arbitrary small \(k_i,k_j\), sandwich the corrected function between its pair-corner value and its value at \((r,r)\), where \(r=\max(|k_i|,|k_j|)\). We obtain the uniform pair estimate
+\[
+ \left|f_{ij}(k_i,k_j,\zeta)-L_{ij}(\zeta)\right|
+ \le C(k_i^2+k_j^2).
+ \tag{36}
+\]
+
+## Third coordinate and matrix order
+
+The axial correction is valid in matrix order. Specifically, one constant \(A\), independent of the polarization, makes
+\[
+ \mathsf M(k)=\mathsf F(k)
+ -A\sum_r(1-\cos k_r)P
+ \tag{37}
+\]
+nonincreasing in each positive coordinate in Loewner order. This follows by applying (20) to a countable dense set of polarizations, with its bound proportional to \(|a|^2\), and then using continuity of quadratic forms.
+
+Here is the boundary convention used in this step. On the open positive octant, the axial derivative bounds give a locally Lipschitz representative of \(\mathsf F\), so the monotonicity of \(\mathsf M\) holds pointwise there. At a point on the closed octant define its right limit by \(\lim_{\epsilon\downarrow0}\mathsf M(k+\epsilon\mathbf1)\). This limit exists by bounded Loewner monotonicity. The interior derivative bounds remain uniform when a specified positive coordinate is kept away from zero, so right limits commute with fixing those positive coordinates. Uniform inequalities such as (36) therefore pass to this convention, including a zero remaining coordinate. At the origin the right limit is \(\Sigma=\kappa P\), by (22)–(23).
+
+In particular, on this representative,
+\[
+ \mathsf A(k)=\Sigma-\mathsf F(k)
+ +A\sum_r(1-\cos k_r)P\succeq0
+ \tag{38}
+\]
+near the closed positive corner. Fix \(k=t e_l\). Estimate (36) for the differences \(u_{il}\) and \(u_{jl}\), whose controlled pairs both include the \(l\)-th coordinate, gives
+\[
+ u_{il}^{\mathsf T}\mathsf A(t e_l)u_{il}
+ +u_{jl}^{\mathsf T}\mathsf A(t e_l)u_{jl}
+ \le Ct^2.
+ \tag{39}
+\]
+Their pair-corner values at the zero remaining coordinate are their entries of \(\Sigma\). Since \(u_{ij}=u_{il}-u_{jl}\), positivity in (38) gives
+\[
+ u_{ij}^{\mathsf T}\mathsf A(t e_l)u_{ij}
+ \le2u_{il}^{\mathsf T}\mathsf A(t e_l)u_{il}
+   +2u_{jl}^{\mathsf T}\mathsf A(t e_l)u_{jl}
+ \le Ct^2.
+ \tag{40}
+\]
+Equations (38) and (40) control the previously missing coordinate of \(L_{ij}\). Together with (36), they yield
+\[
+ |f_{ij}(k)-u_{ij}^{\mathsf T}\Sigma u_{ij}|
+ \le C|k|^2
+ \tag{41}
+\]
+near the origin. The three difference quadratic forms determine the full symmetric matrix on the two-dimensional trace-free space, so the same estimate holds for \(\|\mathsf F(k)-\Sigma\|\). Away from the origin, boundedness of the multiplier and a positive lower bound on \(\sum_r(1-\cos k_r)\) extend it to (30).
+
+## Gradient bound and physical source
+
+For a finite vector array \(h\), put
+\[
+ \mathcal D(h)=\sum_{x,r}|h_{x+e_r}-h_x|^2,
+ \qquad Q(h)=\sum_xh_x^{\mathsf T}Q(x).
+\]
+Equation (30), Fourier Cauchy–Schwarz, and Parseval give the exact lattice estimate
+\[
+ \boxed{
+ \left|\operatorname{Cov}(Q(h),Q(g))
+       -\kappa\sum_x h_x^{\mathsf T}Pg_x\right|
+ \le C\sqrt{\mathcal D(Ph)\mathcal D(Pg)}.
+ }
+ \tag{42}
+\]
+The identity \(\int\sum_r(1-\cos k_r)|\widehat h|^2\,dk/(2\pi)^3=\mathcal D(h)/2\) fixes the gradient normalization; its constant is absorbed in \(C\).
+
+Suppose every anchor with \(Ph_x\ne0\), together with all endpoints of the local bonds used at that anchor, lies strictly on the positive side of the unchanged time plane. The reflected projected coefficient array has the same \(\mathcal D\), and its anchor support is disjoint from that of \(Ph\). Thus the contact term in (42) is exactly zero and
+\[
+ 0\le\|Q(h)\|_\theta^2\le C\mathcal D(Ph).
+ \tag{43}
+\]
+For \(h_x=(e_1-e_2)f(x/N)\), with fixed \(f\in C_c^1(\{y_0>0\})\), the right side is \(O(N)\). Therefore
+\[
+ \|D_N^{\rm sym}(f)\|_\theta^2\le C_fN.
+ \tag{44}
+\]
+
+For a fixed \(f\in C_c^2(\{y_0>0\})\), the midpoint convention retains this order. The coefficient difference between \(\tfrac12[f(x/N)+f((x+e_i)/N)]\) and \(f((x+e_i/2)/N)\) is now \(O(N^{-2})\). The centered remainder estimate used in (29) improves to \(\operatorname{Var}R_N\le CN^{-4}N^4\le C\). Combining it with (44) in the positive reflection quotient gives
+\[
+ \boxed{\|D_N^{\rm mid}(f)\|_\theta^2\le C_fN.}
+ \tag{45}
+\]
+For the common-anchor outgoing convention, the coefficient error is only \(O(N^{-1})\). Its proved conclusion from (29) and (44) is
+\[
+ \|D_N^{\rm out}(f)\|_\theta^2\le C_fN^2
+ \qquad(f\in C_c^1(\{y_0>0\})).
+ \tag{46}
+\]
+The source convention, baseline centering, and positive physical support gap are retained in each statement. No replacement of the original forward source by a midpoint source is implicit.
+
+## Scope
+
+The contact-subtracted gradient estimate (42) holds for every finite vector coefficient array. It improves the previous volume-order reflected bound to \(O(N)\) for the stated symmetric or midpoint smooth source, with its original positive physical gap. The outgoing convention has the distinct proved bound \(O(N^2)\). In mesh notation these are \(O(a^{-1})\) and \(O(a^{-2})\), respectively.
+
+These upper bounds still diverge and prove neither divergence nor uniform boundedness of the actual separated norm. No nonzero mixed response to the scalar packet or positive lower bound on the normalization-invariant certificate ratio has been obtained. The N/F target remains open.
+
+The multiplier and covariance statements are unconditional for the specified critical model. They do not use a stronger two-point power upper bound, a Gaussian scaling premise, or a different lattice law. The positive ordinary contact coefficient does not give a positive separated OS norm: disjoint reflected supports annihilate precisely this contribution.
