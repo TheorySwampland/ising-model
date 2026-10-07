@@ -2,7 +2,36 @@
 
 第一阶段固定接续记录：[九个已发布批次与原始开放前沿](continuation-2026-10-07.md)；[逐批实际父提交、完整树核验和文件哈希](continuation-publication-2026-10-07.json)。[272d7a69 来源核查](../input/concurrent-refresh-272d7a69.md)和 [52d694c8 新批次核查](../input/concurrent-refresh-52d694c8.md)保留各自固定时间的来源及缺口。后续最新结果置于本页前端；以下历史状态与较旧待办以明确的后继证明为准。
 
-更新：2026-10-07，宏观三次预测与同 law 四点延拓批次。**原始联合问题尚未解决。** 完整题面见 [input/problem.md](../input/problem.md)。本次从实际远端 main 接续，完成[七个 unit 的只读核查](../input/resume-2026-10-07.md)，并按 Owner 的继续指示推进。既有完整线性平面投影、非线性余项和观测尾界保持原来的两点条件；接触概率因子保持实际 Γ 规范的范围。其他 unit 保持只读，结论依假设、证明和固定来源判断。
+更新：2026-10-07，实际偶扇区谱证书与精确有限反例批次。**原始联合问题尚未解决。** 完整题面见 [input/problem.md](../input/problem.md)。本次从实际远端 main 接续，完成[七个 unit 的只读核查](../input/resume-2026-10-07.md)，并按 Owner 的继续指示推进。既有完整线性平面投影、非线性余项和观测尾界保持原来的两点条件；接触概率因子保持实际 Γ 规范的范围。其他 unit 保持只读，结论依假设、证明和固定来源判断。
+
+## 当前实际偶扇区接口：逆谱向量与系数预算
+
+[ES1–ES40 正文](../work/even-sector-spectral-certificate.md)和[全文非作者审查](../work/review-even-sector-spectral-certificate.md)在同一实际临界 free-state native OS 空间中构造全局 spin-flip 对合。它与 T、两切向平移及联合谱投影对易，真实 q=(K₁−K₂)(1,0,0) 在偶扇区，和实际奇磁扇区严格正交。概率接触分解 BN 没有把下述 raw OS 逆向量识别为接触 Gaussian 随机变量。
+
+定义 𝒟²=(I−T)²+L_∥、ρ²=(1−e^{−E})²+4sin²(p₁/2)+4sin²(p₂/2)。固定 peer 的五次幂估计 μ_q{ρ≤ε}≤Cε⁵ 严格给
+
+\[
+a_{\rm joint}=\mathcal D^{-2}q\in\mathcal H_\theta^{\rm even},
+\quad\mu_{a_{\rm joint}}\{\rho\le\varepsilon\}\le C\varepsilon,
+\quad
+\mu_q\{\rho\le\varepsilon\}=O(\varepsilon^6)
+\iff\mu_{a_{\rm joint}}\{\rho\le\varepsilon\}=O(\varepsilon^2).
+\]
+
+另由已审实际 Q–Q 点界，normal 向量 a=(I−T)^{−2}q=Σ(n+1)Tⁿq 在 OS 范数绝对收敛，尾≤CM^{−1/2}，||T^Ra||≤CR^{−1/2}；实际混合界给每条正半空间键 |⟨a,T^Rb_e⟩|≤CR^{−3/2}。对增长键源须乘真实系数 ℓ¹ 成本，不能凭有限源稠密性删除。
+
+尚未证明的具体输入为：每个充分大的整数 R 有有限正半空间真实键源 b_R，满足
+
+\[
+\|a-b_R\|_\theta\le C/R,\qquad
+\sum_e|c_{R,e}|\le CR^2/\chi_R.
+\]
+
+其推出 ||T^Rb_R||≤C(χ_R/R³)Σ|c_{R,e}|≤C/R，故 ||T^Ra||≤C/R、normal 六次幂质量和所有实尺度固定平滑 raw packet 的 O(1) 平方 RP 范数。将 a 换成有限 a_{⌈R²⌉}，即可把前提写成有限实际反射四自旋 Gram 二次型。直接截断的真实边系数总质量恰 (M+1)(M+2)，当前尾界所需 M≈R² 给 O(R⁴)，未满足预算。这只是所列构造的不足，不是全部逼近的否定。normal 六次幂比 joint 条件更强，两个逆向量不同。
+
+精确有限反例另证明一般结构不足以给常数 1 的 signed Wick 反射比较。在统一 e^{2β}=5 的 81 自旋、180 边自由盒，令 A_t 是中心四个切向邻居的两向差，X_t=σ_{(t,0,0)}A_t=2(K₁−K₂)。全部 primitive spins 距 t=4 的 native site 面四层。对比同一个真实二点矩阵的 Gaussian Wick 值，严格有 E(X₀X₈)>E(σ₀σ₈)E(A₀A₈)>0。证明依赖整数 N_XZ−N_SN_A>0。
+
+[八步 tensor transfer](../checks/even-sector/exact_wick_reflection.py)、[其完整整数／有理数证书](../checks/even-sector/wick_reflection_certificate.json)、[独立四步 Hamming 半空间拼接](../checks/even-sector/independent_half_transfer.py)及[独立证书](../checks/even-sector/independent_half_transfer_certificate.json)均已保存。非作者算法重建了全部八项精确数值；移植为仓库相对路径后再次执行通过，算法未改。这不反驳临界模型中的更大常数比较、额外谱改善或有限源前提，也未提供正分离响应。F、非高斯性、SG4b 和 SCT 的原题缺口保持开放。
 
 ## 当前非高斯接口：有限三次证书与检测完备性
 

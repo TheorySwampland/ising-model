@@ -4,7 +4,33 @@
 
 最后记录阶段另核查了 [52d694c8 的新 Gaussian 热核、边界与实际键源批次](input/concurrent-refresh-52d694c8.md)。一次幂热核证书和更强源谱界可继续使用；正缺口、SG4b、足够谱尾与非零响应仍未证明。完整读取范围和固定 blob 均已记录。
 
-## 最新判据：非高斯性与严格三次预测改进等价
+## 最新实际键场结果：偶扇区与有限源谱证书
+
+[ES1–ES40](work/even-sector-spectral-certificate.md)及[完整非作者审查](work/review-even-sector-spectral-certificate.md)全程使用实际临界 Ising 的同一个 native OS 空间。真实切向对称键差 q=(K₁−K₂)(1,0,0) 属于偶自旋扇区，严格正交于实际奇磁扇区。已有五次幂谱质量使两个逆二阶向量良定义：一个为联合频率的逆算子，另一个有明确的真实键级数
+
+\[
+a=(I-T)^{-2}q=\sum_{n\ge0}(n+1)T^nq,
+\qquad \|a-a_M\|_\theta\le CM^{-1/2}.
+\]
+
+若对每个大 R，存在有限真实正半空间键源 b_R=Σ_ec_{R,e}\bar B_e，使
+
+\[
+\|a-b_R\|_\theta\le C/R,
+\qquad\sum_e|c_{R,e}|\le CR^2/\chi_R,
+\]
+
+则实际 MMS 与 Lebowitz 估计给 ||T^Ra||_θ≤C/R，继而给 normal 六次幂谱界和所有固定平滑正时间宏观 raw 源的 O(1) 平方反射范数。该输入可写成有限实际四自旋 Gram 不等式，**其一致存在性尚未证明**。直接截断的现有误差界需要 M≈R²，系数成本 O(R⁴)，没有满足预算。normal 条件比 joint 条件强，正文保持两者的区别。
+
+另一项严格结果是有限模型反例：在 9×3×3 自由最近邻盒、e^{2β}=5 下，真实切向源 X_t=σ_{(t,0,0)}A_t 有
+
+\[
+E[X_0X_8]>E[\sigma_{(0,0,0)}\sigma_{(8,0,0)}]E[A_0A_8]>0.
+\]
+
+右侧正是同一个自旋二点矩阵的 Gaussian Wick 基准。全部源自旋距中间 native 反射面四层。[原整数 transfer](checks/even-sector/exact_wick_reflection.py)与[独立半空间拼接](checks/even-sector/independent_half_transfer.py)给相同正整数证书，排除常数为 1 的 signed Wick 支配；不排除更大常数、临界额外输入或上述有限源证书。即使源上界成立，非零分离响应与完整 SCT 接口仍需另证。
+
+## 非高斯判据：严格三次预测改进等价
 
 [CP1–CP28 完整证明](work/cubic-boundary-extension.md)和[全文非作者复核](work/review-cubic-boundary-extension.md)在已有 (P)、同序列 (R)、1<p=2Δ<2 的条件分支中，选定同一个实际体场律 μ 及其平面迹，证明
 

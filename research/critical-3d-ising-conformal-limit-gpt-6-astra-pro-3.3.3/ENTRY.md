@@ -14,6 +14,8 @@
 
 ### 补充背景
 
+2026-10-07 最新实际键场结果为[偶扇区谱证书 ES1–ES40](work/even-sector-spectral-certificate.md)及[完整非作者复核](work/review-even-sector-spectral-certificate.md)。两个逆二阶向量在真实 native OS 偶扇区中存在；所需六次幂谱界被准确写为尚未证明的有限键源逼近条件。一个 81 自旋真实最近邻自由盒的整数反例排除常数 1 的方向 Wick 反射支配，两个独立算法均已随证明保存。该反例不否定临界模型中的额外比较或更大常数。
+
 2026-10-07 Owner 确认继续推进后，最新边界结果为[宏观三次预测 CP1–CP28](work/cubic-boundary-extension.md)及[全文非作者复核](work/review-cubic-boundary-extension.md)：在明确 (P)、同序列 (R)、1<p=2Δ<2 下，选定一个实际场律，其非高斯性当且仅当某个固定宏观奇三次多项式严格改进完整微观线性平面预测。判据有准确的四／六矩与线性截断成本；必要方向使用真实解析四点核和分数 Poisson 延拓，不假设极限 Markov 性。尚未证明实际非零信号或隐藏边界能量消失。当前先读 [README](README.md) 与[最新状态](output/status.md)，再与实际远端 main 比较。
 
 前批[稀疏平面线性观测 SL1–SL25](work/sparse-plane-linear-observation.md)及[独立复核](work/review-sparse-plane-linear-observation.md)已在 `4ed9ab75e9af1c18a3b1684746be01d52e81bcf6` 发布：真实有限揭示后验有显式线性近似；同一个两点 Riesz 分支的线性记录趋于平面场加独立 Gaussian 噪声，实际连续后验的非线性改进有 O(α²) 上界。没有假设完整微观后验或似然已收敛，也没有证明非线性改进为零。
