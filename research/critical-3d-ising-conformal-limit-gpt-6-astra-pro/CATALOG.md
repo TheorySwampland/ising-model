@@ -1,12 +1,12 @@
 # Artifact catalogue
 
-Generated from the actual unit tree: 677 files. Inclusion indicates availability, not proof certification.
+Generated from the actual unit tree: 683 files. Inclusion indicates availability, not proof certification.
 
 [Research entry](ENTRY.md) | [Current status](output/status.md) | [Research registry](input/research-plan.json)
 
 Pending bundle members are described in the [recovery guide](input/recovery/README.md); they are not installed proof bodies.
 
-## Derivation and working note (157)
+## Derivation and working note (159)
 
 * [work/adaptive-overlap-defect-certificates.md](work/adaptive-overlap-defect-certificates.md)
 * [work/all-strength-gaussian-posterior.md](work/all-strength-gaussian-posterior.md)
@@ -33,6 +33,7 @@ Pending bundle members are described in the [recovery guide](input/recovery/READ
 * [work/collective-loop-compensation.md](work/collective-loop-compensation.md)
 * [work/common-posterior-bochner.md](work/common-posterior-bochner.md)
 * [work/common-source-forest-comparison.md](work/common-source-forest-comparison.md)
+* [work/concurrent-deletion-frontier-review.md](work/concurrent-deletion-frontier-review.md)
 * [work/contact-transport-certificate.md](work/contact-transport-certificate.md)
 * [work/continuation-frontier-2026-10-07.md](work/continuation-frontier-2026-10-07.md)
 * [work/covariance-matched-observation-reference.md](work/covariance-matched-observation-reference.md)
@@ -77,6 +78,7 @@ Pending bundle members are described in the [recovery guide](input/recovery/READ
 * [work/gaussian-readout-admissibility.md](work/gaussian-readout-admissibility.md)
 * [work/harmonic-cut-expansion.md](work/harmonic-cut-expansion.md)
 * [work/harmonic-cut-finite-order-audit.md](work/harmonic-cut-finite-order-audit.md)
+* [work/iic-fixed-target-localization.md](work/iic-fixed-target-localization.md)
 * [work/lee-yang-fourth-defect-repair.md](work/lee-yang-fourth-defect-repair.md)
 * [work/likelihood-strip-obstruction.md](work/likelihood-strip-obstruction.md)
 * [work/logarithmic-chain-insertions.md](work/logarithmic-chain-insertions.md)
@@ -166,7 +168,7 @@ Pending bundle members are described in the [recovery guide](input/recovery/READ
 * [work/wire-transport-invariance.md](work/wire-transport-invariance.md)
 * [work/wired-source-brackets.md](work/wired-source-brackets.md)
 
-## Executable check (135)
+## Executable check (136)
 
 * [checks/check_adaptive_overlap_defect.py](checks/check_adaptive_overlap_defect.py)
 * [checks/check_all_strength_gaussian.py](checks/check_all_strength_gaussian.py)
@@ -227,6 +229,7 @@ Pending bundle members are described in the [recovery guide](input/recovery/READ
 * [checks/check_gaussian_completion.py](checks/check_gaussian_completion.py)
 * [checks/check_gaussian_observation_transport.py](checks/check_gaussian_observation_transport.py)
 * [checks/check_gaussian_readout.py](checks/check_gaussian_readout.py)
+* [checks/check_iic_fixed_target_localization.py](checks/check_iic_fixed_target_localization.py)
 * [checks/check_likelihood_strip_obstruction.py](checks/check_likelihood_strip_obstruction.py)
 * [checks/check_logarithmic_chain_insertions.py](checks/check_logarithmic_chain_insertions.py)
 * [checks/check_loop_gap_comparison.py](checks/check_loop_gap_comparison.py)
@@ -336,7 +339,7 @@ Pending bundle members are described in the [recovery guide](input/recovery/READ
 * [input/recovery/payload-17.b64](input/recovery/payload-17.b64)
 * [input/recovery/unavailable-rooted-contact.json](input/recovery/unavailable-rooted-contact.json)
 
-## Proof review (77)
+## Proof review (78)
 
 * [work/review-annealed-charge-trace.md](work/review-annealed-charge-trace.md)
 * [work/review-annealed-deletion-response.md](work/review-annealed-deletion-response.md)
@@ -370,6 +373,7 @@ Pending bundle members are described in the [recovery guide](input/recovery/READ
 * [work/review-fixed-endpoint-path-defect.md](work/review-fixed-endpoint-path-defect.md)
 * [work/review-fk-deletion-transport.md](work/review-fk-deletion-transport.md)
 * [work/review-gaussian-readout.md](work/review-gaussian-readout.md)
+* [work/review-iic-fixed-target-localization.md](work/review-iic-fixed-target-localization.md)
 * [work/review-likelihood-strip-obstruction.md](work/review-likelihood-strip-obstruction.md)
 * [work/review-magnetic-resolvent-defect-persistence.md](work/review-magnetic-resolvent-defect-persistence.md)
 * [work/review-mixed-buffer-neutrality.md](work/review-mixed-buffer-neutrality.md)
@@ -456,7 +460,7 @@ Pending bundle members are described in the [recovery guide](input/recovery/READ
 * [work/thermal-window-ledger.md](work/thermal-window-ledger.md)
 * [work/transitive-thermal-ledger.md](work/transitive-thermal-ledger.md)
 
-## Result and check report (137)
+## Result and check report (138)
 
 * [output/adaptive-overlap-defect-checks.json](output/adaptive-overlap-defect-checks.json)
 * [output/all-strength-gaussian-checks.json](output/all-strength-gaussian-checks.json)
@@ -520,6 +524,7 @@ Pending bundle members are described in the [recovery guide](input/recovery/READ
 * [output/gaussian-observation-transport-checks.json](output/gaussian-observation-transport-checks.json)
 * [output/gaussian-readout-checks.json](output/gaussian-readout-checks.json)
 * [output/handoff-math-replay-2026-10-06.json](output/handoff-math-replay-2026-10-06.json)
+* [output/iic-fixed-target-localization-checks.json](output/iic-fixed-target-localization-checks.json)
 * [output/likelihood-strip-obstruction-checks.json](output/likelihood-strip-obstruction-checks.json)
 * [output/logarithmic-chain-insertion-checks.json](output/logarithmic-chain-insertion-checks.json)
 * [output/loop-gap-checks.json](output/loop-gap-checks.json)
@@ -596,7 +601,7 @@ Pending bundle members are described in the [recovery guide](input/recovery/READ
 * [output/wire-transport-invariance-checks.json](output/wire-transport-invariance-checks.json)
 * [output/wired-source-bracket-checks.json](output/wired-source-bracket-checks.json)
 
-## Source record (111)
+## Source record (112)
 
 * [input/sources/adaptive-overlap-defect-certificates.json](input/sources/adaptive-overlap-defect-certificates.json)
 * [input/sources/all-strength-gaussian-posterior.json](input/sources/all-strength-gaussian-posterior.json)
@@ -649,6 +654,7 @@ Pending bundle members are described in the [recovery guide](input/recovery/READ
 * [input/sources/fk-parity-cut-transfer.json](input/sources/fk-parity-cut-transfer.json)
 * [input/sources/fragment-field-transport.json](input/sources/fragment-field-transport.json)
 * [input/sources/gaussian-observation-transport.json](input/sources/gaussian-observation-transport.json)
+* [input/sources/iic-fixed-target-localization.json](input/sources/iic-fixed-target-localization.json)
 * [input/sources/ising-infrared-bound.json](input/sources/ising-infrared-bound.json)
 * [input/sources/likelihood-strip-obstruction.json](input/sources/likelihood-strip-obstruction.json)
 * [input/sources/magnetic-resolvent-defect-persistence.json](input/sources/magnetic-resolvent-defect-persistence.json)

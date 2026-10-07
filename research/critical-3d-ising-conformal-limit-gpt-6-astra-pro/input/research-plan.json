@@ -233,6 +233,15 @@
         "input/sources/all-strength-gaussian-posterior.json"
       ],
       "note": "Carbonaro--Dragicevic arXiv:1609.03226v1 Propositions 5 and 41; the symmetric angle is arccos(abs(1-2/p)). Only bounded analyticity is imported. The anchored Sobolev continuation argument is separately proved, not an assertion that backward heat flow is bounded on all Lp."
+    },
+    {
+      "id": "PANIS_CURRENT_IIC_INPUTS",
+      "status": "established_input",
+      "statement": "Critical d>=3 local current IIC, fixed-source local current limits, finite source-current/FK coupling, critical FK nonpercolation and unbounded regular annuli with P2.",
+      "evidence": [
+        "input/sources/iic-fixed-target-localization.json"
+      ],
+      "note": "Panis v1 Lemma 2.3, Proposition 2.5, Theorems 3.1, 5.1, 5.3 and Definition 5.2 P2. Only one regular remote subsequence is used; no all-direction ratio or one-endedness assumption."
     }
   ],
   "claims": [
@@ -1338,9 +1347,51 @@
         "work/native-fusion-obstruction.md"
       ],
       "note": "One-edge conditional hitting/loss ratio can diverge; four-vertex path has intrinsic sum3433/54>2B4=560/9. The retained-ratio interface and general A<=2delta remain open and are not refuted."
+    },
+    {
+      "id": "NATIVE_REFLECTED_AUGMENTED_SCREEN",
+      "title": "Inherited finite reflected full-current hit screen at exact source normalization",
+      "status": "rechecked",
+      "requires": [
+        "CURRENT"
+      ],
+      "proofs": [
+        "work/native-component-finite-volume-localization.md",
+        "work/review-iic-fixed-target-localization.md"
+      ],
+      "note": "Navigation and adoption of the published Section 2, (14), G_L(x,y)Q_L^(xy,0)(C_x hits B)<=2G_L(x,theta y), in a reflection-symmetric free graph with sources strictly on one side. Its needed finite boundary-partition derivation was re-inspected. Not a new screen theorem or a current-FKG assertion."
+    },
+    {
+      "id": "IIC_AUGMENTED_FIXED_TARGET_LOCALIZATION",
+      "title": "Unconditional critical cubic fixed-target connection identity for one current IIC plus a vacuum",
+      "status": "rechecked",
+      "requires": [
+        "CURRENT",
+        "PANIS_CURRENT_IIC_INPUTS"
+      ],
+      "proofs": [
+        "work/iic-fixed-target-localization.md",
+        "work/review-iic-fixed-target-localization.md"
+      ],
+      "note": "IF3-IF13: fixed short-source escape controls localization uniformly in every finite remote partner; Q^(x infinity,0)(x connected y)=G(x,y), and every fixed finite global-membership vector converges in TV along every escaping partner. No assumed two-point power law, whole-current TV or two-IIC conclusion."
+    },
+    {
+      "id": "IIC_AUGMENTED_FIXED_TARGET_RATE",
+      "title": "Inverse-radius localization for the fixed-target IIC-plus-vacuum connection",
+      "status": "rechecked",
+      "requires": [
+        "IIC_AUGMENTED_FIXED_TARGET_LOCALIZATION",
+        "NATIVE_REFLECTED_AUGMENTED_SCREEN",
+        "CRITICAL_IR_ENVELOPE"
+      ],
+      "proofs": [
+        "work/iic-fixed-target-localization.md",
+        "work/review-iic-fixed-target-localization.md"
+      ],
+      "note": "IF14-IF17: for x,y in Lambda_H and R>=4H+4, G(x,y)e_xy(R)<=C/R and the IIC global-but-not-local probability has the same bound. Each face uses a separate symmetric free exhaustion of a fixed cylinder. This optional quantitative input is unnecessary for qualitative IF3-IF13."
     }
   ],
-  "coverage": "The main claim graph retains its inherited proof qualifications and adds only the specifically reconstructed current-deletion inputs and new lifetime/failed-fusion results. Recovered publications are now indexed. All-unit survey links describe exact scope, not wholesale certification; supplemental source identifiers and unavailable history remain separately qualified.",
+  "coverage": "The main claim graph retains its inherited proof qualifications and adds only the specifically reconstructed current-deletion inputs and new lifetime/failed-fusion results. Recovered publications are now indexed. All-unit survey links describe exact scope, not wholesale certification; supplemental source identifiers and unavailable history remain separately qualified. The fixed-target IIC batch adds only its specifically checked local IIC/FK/regular-annulus inputs, adopted reflected screen and ordered-limit consequences.",
   "review_date": "2026-10-07",
   "records": [
     {
@@ -1356,6 +1407,13 @@
       "source": "input/sources/native-fusion-obstruction.json",
       "scope": "Actual Ising one-edge and four-vertex-path counterexamples reject only the stated conditional and stripped-intrinsic shortcuts. The same-source A<=2delta conjecture and retained-ratio local interface remain open.",
       "evidence_status": "published written derivation; exact finite source/current calculations and proof inspection, not a critical-lattice counterexample"
+    },
+    {
+      "title": "Fixed-target IIC-plus-vacuum localization",
+      "proof": "work/iic-fixed-target-localization.md",
+      "source": "input/sources/iic-fixed-target-localization.json",
+      "scope": "Actual critical cubic free-state fixed-target identity and finite-list convergence with no assumed power law. The optional reflected C/R bound is inherited and localized. No history-adaptive growing-source lower amplitude or original CFT completion.",
+      "evidence_status": "published written derivation; independently reviewed fixed-target theorem, with explicit primary and repository inputs"
     },
     {
       "title": "Published magnetic-resolvent persistence",
@@ -1451,9 +1509,9 @@
   ],
   "current_route": {
     "active": "Whole-lifetime critical original-variance jump probability / non-Gaussian defect",
-    "next": "Use the actual sourced-plus-vacuum deletion history at unchanged critical coupling to prove a positive limsup, then if possible liminf, for a jump >=epsilon times the ORIGINAL source variance somewhere before extinction. The new theorem gives delta >=(27/200)epsilon^4 p^2 with no deletion-count loss. Keep fixed finite source, outer free exhaustion, then source-scale limits in that order.",
+    "next": "Use the actual sourced-plus-vacuum deletion history at unchanged critical coupling to prove a positive limsup, then if possible liminf, for a jump >=epsilon times the ORIGINAL source variance somewhere before extinction. The new theorem gives delta >=(27/200)epsilon^4 p^2 with no deletion-count loss. Keep fixed finite source, outer free exhaustion, then source-scale limits in that order. The new one-IIC-plus-vacuum fixed-target localization is available as a geometric input; a prescribed growing-source or random-remainder transfer still requires a new estimate.",
     "challenger": "Same-positive-source independent augmented/augmented meeting A_w versus physical delta_w, retaining ambient partition ratios. The peer native-odd/augmented bound concerns another law. Pointwise hitting/loss and the stripped intrinsic cover-fusion shortcuts have exact Ising counterexamples; the retained local interface and A_w<=2delta_w remain open.",
-    "parked": "Further clock constants, raw count horizons, local tree/cube decoration and extra small-graph tests without a native critical lower estimate. Ordered large-window capture may provide geometric input, but fixed-dilation full-sequence boundary-ratio smallness is disproved and not retried. O1/O2/O4/O5 retain their separate missing conclusions."
+    "parked": "Further clock constants, raw count horizons, local tree/cube decoration and extra small-graph tests without a native critical lower estimate. Ordered large-window capture may provide geometric input, but fixed-dilation full-sequence boundary-ratio smallness is disproved and not retried. O1/O2/O4/O5 retain their separate missing conclusions. Further fixed-target IIC variants are parked unless they supply a growing-source geometric interface for this lower estimate."
   },
   "warnings": [
     "CJN auxiliary inequality (43) has a checked counterexample; the main coupling-monotonicity assertion (7) is not refuted but has an unresolved proof gap. All imports remain conditional. Alternating Ursell signs are a separate input.",
