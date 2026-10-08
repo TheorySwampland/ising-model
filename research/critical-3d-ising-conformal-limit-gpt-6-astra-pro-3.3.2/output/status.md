@@ -12,6 +12,19 @@ Updated: 2026-10-07. Initial source snapshot: `f0b3f4bdf6165b10c6b543626709258e0
 | Required OS properties of the final field | Open as a conjunction | The fixed-power final field is not constructed. Several inherited tangent-field packages retain their own hypotheses and review status. |
 | Smooth separated correlations and all allowed Möbius maps | Open | Covariance identification or scale invariance alone does not establish the higher conformal hierarchy. |
 
+## Thirty-eighth batch: a finite process and the unchanged moment gate
+
+For a nonzero nonnegative source f, the [DS theorem](../work/deletion-semigroup-marked-laplace.md) constructs the original finite double-vacuum deletion Markov process and proves
+\[
+ P_t^fD(H)=D(H)E_{\widehat Q_f}e^{-tM_f(K)},\qquad
+ (-L_f)^kD(H)=D(H)E_{\widehat Q_f}M_f(K)^k.
+\]
+This is an exact representation in the original collision-conditioned law. The process retains the true remainder current law even when conditioned on its full observed deletion history.
+
+The representation does not upper-bound the second moment. In particular the common-domain product F_z q_z keeps a remaining partition factor, and -L_f is not an order-preserving operator. Neither complete monotonicity nor the separate first-moment bound closes the previously stated critical negative-part budget.
+
+WX's matching conditional total-odd means remain available at every large real scale. A new smooth-weight comparison is being reviewed separately; it is not a DS premise. The original native-energy, positive Binder amplitude and complete conformal-limit obligations remain open.
+
 ## Thirty-seventh batch: the total-odd mean has no logarithmic loss
 
 Research update: 2026-10-08 UTC. The [WX theorem](../work/self-source-weighted-odd-exploration.md) proves, under the original same-profile four-source collision-conditioned law,

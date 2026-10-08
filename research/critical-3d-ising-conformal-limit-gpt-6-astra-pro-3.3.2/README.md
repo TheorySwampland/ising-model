@@ -2,7 +2,53 @@
 
 This is an independent research unit for the [complete fixed-lattice target](input/problem.md), initialized on 2026-10-06. The original problem remains unresolved.
 
-## Latest research batch: matching total-odd means at the susceptibility scale
+## Latest research batch: the exact finite deletion semigroup
+
+Batch 38 supplies an exact process behind the averaged-loss identities. The [DS manuscript](work/deletion-semigroup-marked-laplace.md) and [complete reconstruction review](work/review-deletion-semigroup-marked-laplace.md) treat a finite loopless free zero-field ferromagnetic graph, inherited induced-domain couplings, and fixed nonnegative vertex rates g.
+
+Let K_z remove the full z-component of two original independent sourceless currents, with K_z the identity when z is absent. Complete-component factorization proves
+\[
+ K_z^2=K_z,\qquad K_zK_w=K_wK_z,\qquad
+ L_g=\sum_zg_z(K_z-I).
+\]
+There is a genuine Markov realization: pre-sample the original double-vacuum partition and independent exponential clocks at the vertices; remove a component at its first clock. Its rate is g(C). Conditional on the full deletion history, surviving components contribute the common factor exp(-t g(A)), which does not depend on their internal partition. The remaining currents therefore retain their original free law, and
+\[
+ P_t^g=e^{tL_g}
+ =\prod_z[e^{-tg_z}I+(1-e^{-tg_z})K_z].
+\]
+
+A marked-current clearing lemma identifies the observables for which this process has a positive Laplace representation. Keep fixed nonnegative coefficients on ordered physical marks, two parity sources supported on those marks, and an event depending only on their complete marked-component records. Let h be the corresponding original numerator divided by Z_0(H)^2, and let U be the union of components carrying the physical marks. Then
+\[
+ \left(\prod_{z\in S}K_z\right)h(H)
+ =h(H)\nu_h(U\cap S=\varnothing),\qquad
+ P_t^g h(H)=h(H)E_{\nu_h}e^{-t g(U)}.
+\]
+Inclusion-exclusion gives
+\[
+ \prod_{z\in S}(I-K_z)h(H)=h(H)\nu_h(S\subset U),\qquad
+ (-L_g)^k h(H)=h(H)E_{\nu_h}g(U)^k.
+\]
+Repeated physical marks and repeated query vertices are retained. Zero numerators are handled before division.
+
+Fix a nonzero nonnegative source f. For g=f, V is represented by the original pair-source-plus-vacuum component; D by the original same-f four-mark experiment conditioned on physical joining:
+\[
+ P_t^fV=V E_{Q_f^{\rm pair+vac}}e^{-tM_f(K)},\qquad
+ P_t^fD=D E_{\widehat Q_f^{\rm four}}e^{-tM_f(K)}.
+\]
+The latter still has original joining probability D/(2V^2). Applying P_t to V squared uses the union of all marked components in the unconditioned four-mark law; it is not the square of P_t V.
+
+For the original squared-loss observable Psi, the old identities become
+\[
+ L_f(V^2)-2V L_fV=\Psi,\quad
+ -L_fD=4\Phi-6\Psi,\quad
+ \mathfrak B_f=-L_f\Psi,\quad
+ D E_{\widehat Q_f}M_f^2=4(-L_f)\Phi-6\mathfrak B_f.
+\]
+Here Phi=sum_z f_z F_z q_z. The remaining product is substantive: F_z and q_z have separate positive marked-current representations, but one common deletion leaves a genuine remaining-domain partition normalizer in their product. Their two Laplace formulas cannot be multiplied to compute P_t(F_z q_z).
+
+The positive kernels P_t do not make -L_g an order-preserving operator. Complete monotonicity of P_tD gives a positive spectral measure and logarithmic convexity, not an upper bound on its second derivative at zero. Thus this finite construction retains the collision second-moment and B^- gaps. No infinite deletion-clock process, positive Binder amplitude or native-energy lower theorem is asserted.
+
+## Research batch 37: matching total-odd means at the susceptibility scale
 
 Batch 37 improves the actual critical result in batch35. The [WX manuscript](work/self-source-weighted-odd-exploration.md) and its [complete non-author review](work/review-self-source-weighted-odd-exploration.md) prove matching conditional means for total-current odd occupation, with no multiplicative logarithmic loss.
 

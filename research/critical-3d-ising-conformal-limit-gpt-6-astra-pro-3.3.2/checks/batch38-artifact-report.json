@@ -1,0 +1,305 @@
+{
+  "schema": "batch38-artifact-report-v1",
+  "unit": "Ising 3.3.2",
+  "baseline": "ee23e61089e68b4c16357afed83ebfe19d0f3e92",
+  "baseline_tree": "0f291a2017fd1f82ad9cd6aa4da8d3252c47eba2",
+  "baseline_own_blobs": 644,
+  "repository_guide_blob": "a25aef365903faa0f4faed1f8b6255385620b25d",
+  "prepared_other_files": [
+    {
+      "path": "ENTRY.md",
+      "kind": "modified",
+      "bytes": 55550,
+      "lines": 311,
+      "sha256": "186d84dad56838c5658015ee185bf4d79523627cd7b104305ef7efb0b110fcc9",
+      "git_blob_sha": "a5b54c4d9da57542cdd5fed24deb2d5c1541884e"
+    },
+    {
+      "path": "README.md",
+      "kind": "modified",
+      "bytes": 143880,
+      "lines": 1359,
+      "sha256": "dc6c598eb9cbae6234681940b3c68839fa853502b1f60d65326604ec7e1ce5c5",
+      "git_blob_sha": "a4e413a73fa07857d78ebac7f93c1e952a825853"
+    },
+    {
+      "path": "checks/README.md",
+      "kind": "modified",
+      "bytes": 53182,
+      "lines": 346,
+      "sha256": "6e4887dbd71a133846e60760f8011387c3ece27ec81fc2e3bc605730b7b7b22e",
+      "git_blob_sha": "f14014f1ad1d951b84d94041990ca19cf07322d3"
+    },
+    {
+      "path": "output/status.md",
+      "kind": "modified",
+      "bytes": 239627,
+      "lines": 2844,
+      "sha256": "30978e7599b39d6dab593f6b987bb912c4de9c68947e74f6dd49fcac0d57e0c2",
+      "git_blob_sha": "4ade5996778be5a6419b34a1f69e4d737669f60c"
+    },
+    {
+      "path": "work/source-audit.md",
+      "kind": "modified",
+      "bytes": 151255,
+      "lines": 836,
+      "sha256": "09dd421baf2ca66f355e926ea932228383964db0504580b656193956bddd1140",
+      "git_blob_sha": "35bf6824fcf45bd6c26079e57e6feb84e36d016b"
+    },
+    {
+      "path": "work/deletion-semigroup-marked-laplace.md",
+      "kind": "new",
+      "bytes": 16882,
+      "lines": 224,
+      "sha256": "b6c5cf10a7515a1ff9e4123d78072e1807ff7f881ecddd81510896fd65acd9d9",
+      "git_blob_sha": "03b4ffb22d40dee49adbe1887dd4b42f6bd1462d"
+    },
+    {
+      "path": "work/review-deletion-semigroup-marked-laplace.md",
+      "kind": "new",
+      "bytes": 22448,
+      "lines": 121,
+      "sha256": "71fae82ac2b0eda2cb5bf98b192e73c2262f50df4309acd46a888b3083272127",
+      "git_blob_sha": "a4d1619520fedcfb0cf7a5f1462a714f42212575"
+    },
+    {
+      "path": "input/batch38-resumption.md",
+      "kind": "new",
+      "bytes": 2317,
+      "lines": 13,
+      "sha256": "95816183e5cb4ed59bb438d75f751fb769f65cf69c12be66d863f433285135d7",
+      "git_blob_sha": "63be9d463995448989be325b5b7f6065a48e7a58"
+    },
+    {
+      "path": "input/batch38-source-index.json",
+      "kind": "new",
+      "bytes": 64402,
+      "lines": 498,
+      "sha256": "9afd526899ba9a09d50396a9645b827f628d7dbbb4ed01e2e34e7098aeb9afa2",
+      "git_blob_sha": "22f598efadaf939ab5bb429cb7629c93bd228ce4"
+    }
+  ],
+  "prepared_file_count_excluding_this_report": 9,
+  "new_files_including_this_report": 5,
+  "modified_overviews": 5,
+  "expected_own_blobs_after_research": 649,
+  "canonical_binding": {
+    "bytes": 3593,
+    "lines": 35,
+    "sha256": "6c0d5b17b3ea19c86794b86bae88a9b6659c9ebc5392968ca0b769b7e47274ef",
+    "git_blob_sha": "f3d02dfb655b49846e5615de7e63881ca109ff33",
+    "record": {
+      "schema": "ds-canonical-binding-v1",
+      "path": "work/deletion-semigroup-marked-laplace.md",
+      "raw": {
+        "bytes": 16187,
+        "lines": 224,
+        "sha256": "064e5ba2aefcc79711bfca8bec4ac0701acd6068347be08e2fb0db0b84a80e8f",
+        "git_blob_sha": "209bf1578c823a0e84f25ac033cae95dd10375bd"
+      },
+      "canonical": {
+        "bytes": 16882,
+        "lines": 224,
+        "sha256": "b6c5cf10a7515a1ff9e4123d78072e1807ff7f881ecddd81510896fd65acd9d9",
+        "git_blob_sha": "03b4ffb22d40dee49adbe1887dd4b42f6bd1462d"
+      },
+      "replacements": [
+        {
+          "kind": "contributor-roles-and-navigation",
+          "from": "Research contribution prepared in memory by branch_energy_audit, 2026-10-08 UTC, unit Ising 3.3.2. This is a new finite-law derivation, not an independent review of itself. No frozen manuscript, repository path, remote object or Forum entry is changed. The finite identities retained in HP/SM/SB are credited below; no historical novelty is asserted for the semigroup construction. All conclusions here are finite-volume unless explicitly called a possible later passage.",
+          "to": "Research batch 38, 2026-10-08 UTC, unit Ising 3.3.2. Author: branch_energy_audit. Root suggested the deletion-semigroup direction; occupied_proof_review had earlier supplied a finite commuting/idempotent-kernel observation. The complete marked-law and Markov derivation below is this new contribution, not an independent review of itself. The [complete reconstruction review](review-deletion-semigroup-marked-laplace.md) by occupied_proof_review discloses that earlier input and its other roles. The [source index](../input/batch38-source-index.json) binds the exact raw manuscript and editorial map. The finite identities retained in HP/SM/SB are credited below; no historical novelty is asserted for the semigroup construction. All conclusions here are finite-volume unless explicitly called a possible later passage."
+        },
+        {
+          "kind": "actual-preservation-history-and-navigation",
+          "from": "All formulas here are for finite H and fixed rates/source. DS11 can be a starting point for a separately justified fixed-source outer-volume passage using the already retained complete-record law, but no infinite graphical construction or simultaneous large-scale limit is asserted in this note. No numerical test, external new theorem, remote write or file modification was used. A separate non-author review would be required before adopting this contributed manuscript as a new reviewed result.",
+          "to": "All formulas here are for finite H and fixed rates/source. DS11 can be a starting point for a separately justified fixed-source outer-volume passage using the already retained complete-record law, but no infinite graphical construction or simultaneous large-scale limit is asserted in this note. At its author-draft freeze no numerical test, external new theorem, remote write or file modification had been used. The complete frozen text was subsequently saved exactly as Git blob 209bf1578c823a0e84f25ac033cae95dd10375bd under limited preservation authority and fetched back in full. The [complete reconstruction review](review-deletion-semigroup-marked-laplace.md) and [source index](../input/batch38-source-index.json) record the separate review, its input overlap and the later canonical binding. The original critical problem remains open."
+        }
+      ],
+      "full_forward": true,
+      "full_inverse": true,
+      "displays": 25,
+      "displays_unchanged": true,
+      "tags": 17,
+      "tags_unchanged": true,
+      "scope": "Two provenance/navigation paragraphs only; all finite mathematics remains unchanged."
+    }
+  },
+  "proof_review": {
+    "bytes": 22448,
+    "lines": 121,
+    "sha256": "71fae82ac2b0eda2cb5bf98b192e73c2262f50df4309acd46a888b3083272127",
+    "git_blob_sha": "a4d1619520fedcfb0cf7a5f1462a714f42212575",
+    "root_full_author_text": {
+      "git_blob_sha": "209bf1578c823a0e84f25ac033cae95dd10375bd",
+      "full": true,
+      "read_ranges": [
+        [
+          1,
+          112
+        ],
+        [
+          113,
+          224
+        ]
+      ],
+      "scope": "Complete root review of contributed finite proof; root suggested semigroup direction and must disclose role."
+    },
+    "root_full_final_review": {
+      "full": true,
+      "lines": 121,
+      "git_blob_sha": "a4d1619520fedcfb0cf7a5f1462a714f42212575",
+      "raw_prefix": {
+        "bytes": 19831,
+        "lines": 109,
+        "sha256": "48f7fbcb5a74972407ddaa3f75eaa29210ec74ddf24d22f8a888efc89c497182",
+        "git_blob_sha": "c1005aa99506ec785d39e834901e9b34b35395e1"
+      },
+      "scope": "Entire final review read and checked by root, including all proofs and role disclosures. Root suggested the direction; this is not an additional non-author review."
+    },
+    "scope": "Complete reconstruction by occupied_proof_review, with earlier commuting/idempotent kernel hint and earlier roles disclosed. Root suggested the semigroup direction. No extra independent review count is claimed."
+  },
+  "analytic_checks": [
+    "Finite loopless ferromagnetic graph and fixed finite nonnegative rates; no infinite clock process asserted.",
+    "Complete original double-vacuum component factorization, including physical marked source multiplicities.",
+    "Original partition plus exponential clocks gives the Markov deletion process, including conditional full history and residual memorylessness.",
+    "Idempotent commuting deletion kernels do not imply positive difference operators.",
+    "Marked event depends only on ordered physical marks and the complete union of their carrying components; original Xi denominators cancel exactly.",
+    "V, D, F and q use their stated original laws and factors; collision conditioning retains D/(2V^2).",
+    "The Laplace transform of V squared uses the original two-sourced current union, not a product of transforms.",
+    "Positive observable products generally have two denominators and do not share the single-partition cancellation.",
+    "The exact product loss retains the cross term and the existing B negative-part moment gate; no derivative bound follows from Laplace log-convexity."
+  ],
+  "overview_exact_inverse": [
+    {
+      "path": "ENTRY.md",
+      "old": {
+        "bytes": 53760,
+        "lines": 293,
+        "sha256": "55ef83e7d86b3adaf55b5c89a14bb4007c93676eb7938ac21078edbedec5b48d",
+        "git_blob_sha": "7a1b1cf6d30cb255c617dcef243eb5117593f547"
+      },
+      "new": {
+        "bytes": 55550,
+        "lines": 311,
+        "sha256": "186d84dad56838c5658015ee185bf4d79523627cd7b104305ef7efb0b110fcc9",
+        "git_blob_sha": "a5b54c4d9da57542cdd5fed24deb2d5c1541884e"
+      },
+      "exact_inverse": true
+    },
+    {
+      "path": "README.md",
+      "old": {
+        "bytes": 140533,
+        "lines": 1313,
+        "sha256": "831d9592257a4e2485a5961769b81b27f5545d17cdf653f459885e95e5d1ca96",
+        "git_blob_sha": "5b15fa124641ac228a649629454f61d7584bdabd"
+      },
+      "new": {
+        "bytes": 143880,
+        "lines": 1359,
+        "sha256": "dc6c598eb9cbae6234681940b3c68839fa853502b1f60d65326604ec7e1ce5c5",
+        "git_blob_sha": "a4e413a73fa07857d78ebac7f93c1e952a825853"
+      },
+      "exact_inverse": true
+    },
+    {
+      "path": "checks/README.md",
+      "old": {
+        "bytes": 51553,
+        "lines": 336,
+        "sha256": "b2839a60507b720bae57a4b922de44a5cc9d7eb6a66d90a10c7299f8f86ea74f",
+        "git_blob_sha": "887e470f5ba51960eb0d2200b743f247c83032f7"
+      },
+      "new": {
+        "bytes": 53182,
+        "lines": 346,
+        "sha256": "6e4887dbd71a133846e60760f8011387c3ece27ec81fc2e3bc605730b7b7b22e",
+        "git_blob_sha": "f14014f1ad1d951b84d94041990ca19cf07322d3"
+      },
+      "exact_inverse": true
+    },
+    {
+      "path": "output/status.md",
+      "old": {
+        "bytes": 238491,
+        "lines": 2831,
+        "sha256": "b4cdac2b9886ad9cef1eecf5f495a913549b981164940e403a0720b97af077b1",
+        "git_blob_sha": "c53e3dcdebbdb2456c89331f7a857d056742e9e0"
+      },
+      "new": {
+        "bytes": 239627,
+        "lines": 2844,
+        "sha256": "30978e7599b39d6dab593f6b987bb912c4de9c68947e74f6dd49fcac0d57e0c2",
+        "git_blob_sha": "4ade5996778be5a6419b34a1f69e4d737669f60c"
+      },
+      "exact_inverse": true
+    },
+    {
+      "path": "work/source-audit.md",
+      "old": {
+        "bytes": 148882,
+        "lines": 824,
+        "sha256": "73ed84aa398a2716a720e4ee401597d6079dc6cba9bf707e747f5f9aacaf700c",
+        "git_blob_sha": "93854865c71b98e2caa97635fe1e1cff479e4192"
+      },
+      "new": {
+        "bytes": 151255,
+        "lines": 836,
+        "sha256": "09dd421baf2ca66f355e926ea932228383964db0504580b656193956bddd1140",
+        "git_blob_sha": "35bf6824fcf45bd6c26079e57e6feb84e36d016b"
+      },
+      "exact_inverse": true
+    }
+  ],
+  "final_overview_bundle": {
+    "bytes": 12994,
+    "lines": 12,
+    "sha256": "b0c8136bc517f808bedcc06e8a19991f987f157af6bbcc7ee3496b7c789ebeb5",
+    "git_blob_sha": "9f204cbb5ea26976ff412ab0c33cc744852675b5"
+  },
+  "overview_scope": "Root drafted and checked the new report sections against the adopted finite proof/review. Explicit nonzero nonnegative source qualifications were added to three summaries. This is an author-side report check, not an additional proof review.",
+  "relative_links_in_prepared_markdown": {
+    "files": [
+      {
+        "path": "ENTRY.md",
+        "local_targets_checked": 130
+      },
+      {
+        "path": "README.md",
+        "local_targets_checked": 374
+      },
+      {
+        "path": "checks/README.md",
+        "local_targets_checked": 128
+      },
+      {
+        "path": "output/status.md",
+        "local_targets_checked": 327
+      },
+      {
+        "path": "work/source-audit.md",
+        "local_targets_checked": 265
+      },
+      {
+        "path": "work/deletion-semigroup-marked-laplace.md",
+        "local_targets_checked": 4
+      },
+      {
+        "path": "work/review-deletion-semigroup-marked-laplace.md",
+        "local_targets_checked": 0
+      },
+      {
+        "path": "input/batch38-resumption.md",
+        "local_targets_checked": 3
+      }
+    ],
+    "bad": [],
+    "all_resolved": true,
+    "scope": "Inline Markdown local path targets outside code and TeX math; anchors not separately validated."
+  },
+  "verification_boundary": "No numerical simulation or new finite graph test. Complete analytic reconstruction is distinguished from identity and navigation checks. Publication and complete commit readback remain to be performed.",
+  "forum": {
+    "new_post_in_this_batch": false
+  },
+  "original_target": "Open"
+}
