@@ -1,0 +1,476 @@
+{
+  "schema": "ising333-pc-independent-exact-check-v1",
+  "reviewer": "new_unit_intake",
+  "scope": "Seven finite tree graphs; three exact padding laws each. Four graphs use full spin-state / all connected-set / all source-pair / all off-path-support enumeration. Three larger graphs compare independent graph paths with a finite branch sum. No author code or frozen PL helper is executed. Limits are proved analytically in the review, not inferred from these values.",
+  "total_graph_fixtures": 7,
+  "full_spin_graph_fixtures": 4,
+  "current_law_graph_fixtures": 21,
+  "total_connected_observed_sets": 91,
+  "total_conditional_spin_groups": 1344,
+  "total_ordered_source_pair_checks": 1365,
+  "total_off_path_support_patterns": 2154,
+  "all_passed": true,
+  "graphs": [
+    {
+      "branching": 2,
+      "depth": 1,
+      "vertices": 3,
+      "leaves": 2,
+      "full_spin_enumeration": {
+        "spin_states": 8,
+        "connected_observed_sets": 6,
+        "conditional_spin_groups": 22,
+        "all_full_nonlinear_projections_and_PC5_match": true
+      },
+      "current_laws": {
+        "odd_boundary_q0": {
+          "ordered_source_pairs": 4,
+          "conditional_vertex_paths": 12,
+          "off_path_support_patterns": 10,
+          "mean_normalized_prediction_equals_capacity": {
+            "constant": "5/6",
+            "sqrt_coefficient": "0",
+            "radicand": "1/2",
+            "decimal_for_display_only": 0.8333333333333334
+          },
+          "chi_squared_times_mean": {
+            "constant": "15/8",
+            "sqrt_coefficient": "0",
+            "radicand": "1/2",
+            "decimal_for_display_only": 1.875
+          },
+          "passed": true
+        },
+        "single_positive": {
+          "ordered_source_pairs": 4,
+          "conditional_vertex_paths": 12,
+          "off_path_support_patterns": 10,
+          "mean_normalized_prediction_equals_capacity": {
+            "constant": "19/18",
+            "sqrt_coefficient": "-5/18",
+            "radicand": "1/2",
+            "decimal_for_display_only": 0.859137005225959
+          },
+          "chi_squared_times_mean": {
+            "constant": "19/8",
+            "sqrt_coefficient": "-5/8",
+            "radicand": "1/2",
+            "decimal_for_display_only": 1.9330582617584078
+          },
+          "passed": true
+        },
+        "augmented_r_equals_1": {
+          "ordered_source_pairs": 4,
+          "conditional_vertex_paths": 12,
+          "off_path_support_patterns": 10,
+          "mean_normalized_prediction_equals_capacity": {
+            "constant": "8/9",
+            "sqrt_coefficient": "0",
+            "radicand": "1/2",
+            "decimal_for_display_only": 0.8888888888888888
+          },
+          "chi_squared_times_mean": {
+            "constant": "2",
+            "sqrt_coefficient": "0",
+            "radicand": "1/2",
+            "decimal_for_display_only": 2.0
+          },
+          "passed": true
+        }
+      }
+    },
+    {
+      "branching": 2,
+      "depth": 2,
+      "vertices": 7,
+      "leaves": 4,
+      "full_spin_enumeration": {
+        "spin_states": 128,
+        "connected_observed_sets": 37,
+        "conditional_spin_groups": 766,
+        "all_full_nonlinear_projections_and_PC5_match": true
+      },
+      "current_laws": {
+        "odd_boundary_q0": {
+          "ordered_source_pairs": 16,
+          "conditional_vertex_paths": 112,
+          "off_path_support_patterns": 352,
+          "mean_normalized_prediction_equals_capacity": {
+            "constant": "41/64",
+            "sqrt_coefficient": "0",
+            "radicand": "1/2",
+            "decimal_for_display_only": 0.640625
+          },
+          "chi_squared_times_mean": {
+            "constant": "41/16",
+            "sqrt_coefficient": "0",
+            "radicand": "1/2",
+            "decimal_for_display_only": 2.5625
+          },
+          "passed": true
+        },
+        "single_positive": {
+          "ordered_source_pairs": 16,
+          "conditional_vertex_paths": 112,
+          "off_path_support_patterns": 352,
+          "mean_normalized_prediction_equals_capacity": {
+            "constant": "89/64",
+            "sqrt_coefficient": "-1",
+            "radicand": "1/2",
+            "decimal_for_display_only": 0.6835182188134524
+          },
+          "chi_squared_times_mean": {
+            "constant": "89/16",
+            "sqrt_coefficient": "-4",
+            "radicand": "1/2",
+            "decimal_for_display_only": 2.7340728752538097
+          },
+          "passed": true
+        },
+        "augmented_r_equals_1": {
+          "ordered_source_pairs": 16,
+          "conditional_vertex_paths": 112,
+          "off_path_support_patterns": 352,
+          "mean_normalized_prediction_equals_capacity": {
+            "constant": "47/64",
+            "sqrt_coefficient": "0",
+            "radicand": "1/2",
+            "decimal_for_display_only": 0.734375
+          },
+          "chi_squared_times_mean": {
+            "constant": "47/16",
+            "sqrt_coefficient": "0",
+            "radicand": "1/2",
+            "decimal_for_display_only": 2.9375
+          },
+          "passed": true
+        }
+      }
+    },
+    {
+      "branching": 3,
+      "depth": 1,
+      "vertices": 4,
+      "leaves": 3,
+      "full_spin_enumeration": {
+        "spin_states": 16,
+        "connected_observed_sets": 11,
+        "conditional_spin_groups": 60,
+        "all_full_nonlinear_projections_and_PC5_match": true
+      },
+      "current_laws": {
+        "odd_boundary_q0": {
+          "ordered_source_pairs": 9,
+          "conditional_vertex_paths": 36,
+          "off_path_support_patterns": 36,
+          "mean_normalized_prediction_equals_capacity": {
+            "constant": "17/25",
+            "sqrt_coefficient": "0",
+            "radicand": "2/3",
+            "decimal_for_display_only": 0.68
+          },
+          "chi_squared_times_mean": {
+            "constant": "17/9",
+            "sqrt_coefficient": "0",
+            "radicand": "2/3",
+            "decimal_for_display_only": 1.8888888888888888
+          },
+          "passed": true
+        },
+        "single_positive": {
+          "ordered_source_pairs": 9,
+          "conditional_vertex_paths": 36,
+          "off_path_support_patterns": 36,
+          "mean_normalized_prediction_equals_capacity": {
+            "constant": "83/75",
+            "sqrt_coefficient": "-12/25",
+            "radicand": "2/3",
+            "decimal_for_display_only": 0.7147483078213582
+          },
+          "chi_squared_times_mean": {
+            "constant": "83/27",
+            "sqrt_coefficient": "-4/3",
+            "radicand": "2/3",
+            "decimal_for_display_only": 1.9854119661704392
+          },
+          "passed": true
+        },
+        "augmented_r_equals_1": {
+          "ordered_source_pairs": 9,
+          "conditional_vertex_paths": 36,
+          "off_path_support_patterns": 36,
+          "mean_normalized_prediction_equals_capacity": {
+            "constant": "169/225",
+            "sqrt_coefficient": "0",
+            "radicand": "2/3",
+            "decimal_for_display_only": 0.7511111111111111
+          },
+          "chi_squared_times_mean": {
+            "constant": "169/81",
+            "sqrt_coefficient": "0",
+            "radicand": "2/3",
+            "decimal_for_display_only": 2.0864197530864197
+          },
+          "passed": true
+        }
+      }
+    },
+    {
+      "branching": 5,
+      "depth": 1,
+      "vertices": 6,
+      "leaves": 5,
+      "full_spin_enumeration": {
+        "spin_states": 64,
+        "connected_observed_sets": 37,
+        "conditional_spin_groups": 496,
+        "all_full_nonlinear_projections_and_PC5_match": true
+      },
+      "current_laws": {
+        "odd_boundary_q0": {
+          "ordered_source_pairs": 25,
+          "conditional_vertex_paths": 150,
+          "off_path_support_patterns": 320,
+          "mean_normalized_prediction_equals_capacity": {
+            "constant": "71/135",
+            "sqrt_coefficient": "0",
+            "radicand": "4/5",
+            "decimal_for_display_only": 0.5259259259259259
+          },
+          "chi_squared_times_mean": {
+            "constant": "213/125",
+            "sqrt_coefficient": "0",
+            "radicand": "4/5",
+            "decimal_for_display_only": 1.704
+          },
+          "passed": true
+        },
+        "single_positive": {
+          "ordered_source_pairs": 25,
+          "conditional_vertex_paths": 150,
+          "off_path_support_patterns": 320,
+          "mean_normalized_prediction_equals_capacity": {
+            "constant": "469/405",
+            "sqrt_coefficient": "-272/405",
+            "radicand": "4/5",
+            "decimal_for_display_only": 0.5573229729580813
+          },
+          "chi_squared_times_mean": {
+            "constant": "469/125",
+            "sqrt_coefficient": "-272/125",
+            "radicand": "4/5",
+            "decimal_for_display_only": 1.8057264323841828
+          },
+          "passed": true
+        },
+        "augmented_r_equals_1": {
+          "ordered_source_pairs": 25,
+          "conditional_vertex_paths": 150,
+          "off_path_support_patterns": 320,
+          "mean_normalized_prediction_equals_capacity": {
+            "constant": "1193/2025",
+            "sqrt_coefficient": "0",
+            "radicand": "4/5",
+            "decimal_for_display_only": 0.5891358024691358
+          },
+          "chi_squared_times_mean": {
+            "constant": "1193/625",
+            "sqrt_coefficient": "0",
+            "radicand": "4/5",
+            "decimal_for_display_only": 1.9088
+          },
+          "passed": true
+        }
+      }
+    },
+    {
+      "branching": 2,
+      "depth": 3,
+      "vertices": 15,
+      "leaves": 8,
+      "full_spin_enumeration": null,
+      "current_laws": {
+        "odd_boundary_q0": {
+          "ordered_source_pairs": 64,
+          "conditional_vertex_paths": 960,
+          "off_path_support_patterns": 0,
+          "mean_normalized_prediction_equals_capacity": {
+            "constant": "97/200",
+            "sqrt_coefficient": "0",
+            "radicand": "1/2",
+            "decimal_for_display_only": 0.485
+          },
+          "chi_squared_times_mean": {
+            "constant": "97/32",
+            "sqrt_coefficient": "0",
+            "radicand": "1/2",
+            "decimal_for_display_only": 3.03125
+          },
+          "passed": true
+        },
+        "single_positive": {
+          "ordered_source_pairs": 64,
+          "conditional_vertex_paths": 960,
+          "off_path_support_patterns": 0,
+          "mean_normalized_prediction_equals_capacity": {
+            "constant": "469/200",
+            "sqrt_coefficient": "-513/200",
+            "radicand": "1/2",
+            "decimal_for_display_only": 0.5312711062565056
+          },
+          "chi_squared_times_mean": {
+            "constant": "469/32",
+            "sqrt_coefficient": "-513/32",
+            "radicand": "1/2",
+            "decimal_for_display_only": 3.320444414103159
+          },
+          "passed": true
+        },
+        "augmented_r_equals_1": {
+          "ordered_source_pairs": 64,
+          "conditional_vertex_paths": 960,
+          "off_path_support_patterns": 0,
+          "mean_normalized_prediction_equals_capacity": {
+            "constant": "59/100",
+            "sqrt_coefficient": "0",
+            "radicand": "1/2",
+            "decimal_for_display_only": 0.59
+          },
+          "chi_squared_times_mean": {
+            "constant": "59/16",
+            "sqrt_coefficient": "0",
+            "radicand": "1/2",
+            "decimal_for_display_only": 3.6875
+          },
+          "passed": true
+        }
+      }
+    },
+    {
+      "branching": 3,
+      "depth": 2,
+      "vertices": 13,
+      "leaves": 9,
+      "full_spin_enumeration": null,
+      "current_laws": {
+        "odd_boundary_q0": {
+          "ordered_source_pairs": 81,
+          "conditional_vertex_paths": 1053,
+          "off_path_support_patterns": 0,
+          "mean_normalized_prediction_equals_capacity": {
+            "constant": "193/441",
+            "sqrt_coefficient": "0",
+            "radicand": "2/3",
+            "decimal_for_display_only": 0.4376417233560091
+          },
+          "chi_squared_times_mean": {
+            "constant": "193/81",
+            "sqrt_coefficient": "0",
+            "radicand": "2/3",
+            "decimal_for_display_only": 2.382716049382716
+          },
+          "passed": true
+        },
+        "single_positive": {
+          "ordered_source_pairs": 81,
+          "conditional_vertex_paths": 1053,
+          "off_path_support_patterns": 0,
+          "mean_normalized_prediction_equals_capacity": {
+            "constant": "769/441",
+            "sqrt_coefficient": "-76/49",
+            "radicand": "2/3",
+            "decimal_for_display_only": 0.47736131212116883
+          },
+          "chi_squared_times_mean": {
+            "constant": "769/81",
+            "sqrt_coefficient": "-76/9",
+            "radicand": "2/3",
+            "decimal_for_display_only": 2.5989671437708077
+          },
+          "passed": true
+        },
+        "augmented_r_equals_1": {
+          "ordered_source_pairs": 81,
+          "conditional_vertex_paths": 1053,
+          "off_path_support_patterns": 0,
+          "mean_normalized_prediction_equals_capacity": {
+            "constant": "691/1323",
+            "sqrt_coefficient": "0",
+            "radicand": "2/3",
+            "decimal_for_display_only": 0.5222978080120937
+          },
+          "chi_squared_times_mean": {
+            "constant": "691/243",
+            "sqrt_coefficient": "0",
+            "radicand": "2/3",
+            "decimal_for_display_only": 2.843621399176955
+          },
+          "passed": true
+        }
+      }
+    },
+    {
+      "branching": 4,
+      "depth": 2,
+      "vertices": 21,
+      "leaves": 16,
+      "full_spin_enumeration": null,
+      "current_laws": {
+        "odd_boundary_q0": {
+          "ordered_source_pairs": 256,
+          "conditional_vertex_paths": 5376,
+          "off_path_support_patterns": 0,
+          "mean_normalized_prediction_equals_capacity": {
+            "constant": "547/1600",
+            "sqrt_coefficient": "0",
+            "radicand": "3/4",
+            "decimal_for_display_only": 0.341875
+          },
+          "chi_squared_times_mean": {
+            "constant": "547/256",
+            "sqrt_coefficient": "0",
+            "radicand": "3/4",
+            "decimal_for_display_only": 2.13671875
+          },
+          "passed": true
+        },
+        "single_positive": {
+          "ordered_source_pairs": 256,
+          "conditional_vertex_paths": 5376,
+          "off_path_support_patterns": 0,
+          "mean_normalized_prediction_equals_capacity": {
+            "constant": "3139/1600",
+            "sqrt_coefficient": "-1467/800",
+            "radicand": "3/4",
+            "decimal_for_display_only": 0.37380091581028574
+          },
+          "chi_squared_times_mean": {
+            "constant": "3139/256",
+            "sqrt_coefficient": "-1467/128",
+            "radicand": "3/4",
+            "decimal_for_display_only": 2.3362557238142863
+          },
+          "passed": true
+        },
+        "augmented_r_equals_1": {
+          "ordered_source_pairs": 256,
+          "conditional_vertex_paths": 5376,
+          "off_path_support_patterns": 0,
+          "mean_normalized_prediction_equals_capacity": {
+            "constant": "131/320",
+            "sqrt_coefficient": "0",
+            "radicand": "3/4",
+            "decimal_for_display_only": 0.409375
+          },
+          "chi_squared_times_mean": {
+            "constant": "655/256",
+            "sqrt_coefficient": "0",
+            "radicand": "3/4",
+            "decimal_for_display_only": 2.55859375
+          },
+          "passed": true
+        }
+      }
+    }
+  ]
+}

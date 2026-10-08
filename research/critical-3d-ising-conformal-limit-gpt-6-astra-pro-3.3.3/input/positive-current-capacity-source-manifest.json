@@ -1,0 +1,1077 @@
+{
+  "unit": "Ising 3.3.3",
+  "batch": "CAP",
+  "prepared_utc": "2026-10-08T20:43:03.303735+00:00",
+  "original_problem_status": "Open: fixed pure-power normalization, all-real-mesh full limit, all Schwartz moments, non-Gaussian OS and full Mobius covariance have not been proved.",
+  "publication_status": "Prepared, not yet a published commit or successful readback. Actual immutable publication receipt is recorded only after completion.",
+  "read_only_remote_baselines": {
+    "source_navigation_ref": "78f6b73a64659dce9db4ea8d816ecd09305727e4",
+    "own_batch90_commit": "74cbd4b46942c393345d1d760e64bcfbc5b38af8",
+    "fresh_base_commit": "8d28306791611d3bb327ae53512d990663e1110c",
+    "fresh_base_tree": "2d9c2b92aa3f9a8917805da0b611c355b7137514",
+    "fresh_base_tree_entries": 5375,
+    "remote_tree_truncated": false
+  },
+  "adoptions": [
+    {
+      "label": "PL and CI",
+      "author": "foundation_audit",
+      "reviewer": "new_unit_intake",
+      "proofs": [
+        "work/positive-leaf-mass-on-the-old-tree-family.md",
+        "work/single-positive-capacity-interface.md"
+      ],
+      "adopted_versions": "original frozen v1",
+      "review": "work/review-positive-leaf-mass-and-capacity-interface.md",
+      "review_scope": "one complete independent review act of two manuscripts"
+    },
+    {
+      "label": "PC",
+      "author": "foundation_audit",
+      "reviewer": "new_unit_intake",
+      "proofs": [
+        "work/positive-tree-full-prediction.md"
+      ],
+      "adopted_versions": "v2",
+      "review": "work/review-positive-tree-full-prediction.md",
+      "correction": "only line 340 clarifies normalized full prediction; PC1-PC20 unchanged"
+    },
+    {
+      "label": "PF",
+      "author": "foundation_audit",
+      "reviewer": "transport_review",
+      "proofs": [
+        "work/forest-shared-current-fee-calibration.md"
+      ],
+      "adopted_versions": "v2",
+      "review": "work/review-forest-shared-current-fee-calibration.md",
+      "correction": "only line 181 separates local cavity source term from isolated repeated-mark sector; PF1-PF17 displays byte-identical"
+    },
+    {
+      "label": "TH",
+      "author": "foundation_audit",
+      "reviewer": "current coordinating root, nonauthor of TH",
+      "proofs": [
+        "work/thermal-capacity-attempt.md"
+      ],
+      "adopted_versions": "original frozen v1",
+      "review": "work/review-thermal-capacity-attempt.md",
+      "scope": "finite variational certificate and exact failure of one absolute-Harnack critical input; no positive critical capacity claim"
+    }
+  ],
+  "review_counts": {
+    "complete_manuscripts": 5,
+    "complete_review_acts": 4,
+    "distinct_reviewers": 3,
+    "extra_votes_from_intake_or_identity_checks": 0
+  },
+  "executed_mathematical_checks": {
+    "PL_CI": {
+      "tree_fixtures": 13,
+      "ordered_source_pairs": 7201,
+      "leaf_paths": 339941,
+      "fixed_total_allocation_fixtures": 6,
+      "executor": "independent reviewer, exact quadratic-field graph-derived calculation"
+    },
+    "PC": {
+      "trees": 7,
+      "law_graph_fixtures": 21,
+      "full_spin_enumerated_trees": 4,
+      "connected_observation_sets": 91,
+      "conditional_spin_groups": 1344,
+      "ordered_source_pairs": 1365,
+      "off_path_support_patterns": 2154,
+      "executor": "independent reviewer, separately implemented exact graph and conditional-spin calculation"
+    },
+    "PF_new_numeric_or_symbolic_tests": 0,
+    "TH_new_numeric_or_symbolic_tests": 0,
+    "root_new_mathematical_replays_for_packet_migration": 0,
+    "identity_checks_are_mathematical_tests": false
+  },
+  "source_boundaries": {
+    "own90": "Four proof/review bodies and source audit fully read; remaining own90 metadata tree-preserved. Adoption intake adds no independent review.",
+    "peer332": "Transport complete bounded intake and manifest, with exact source bodies and narrower semantic ranges; root full intake and manifest, not a new full review of all sources.",
+    "five_new_units": "Complete fixed ENTRY and README navigation reads, no blanket adoption of linked proofs.",
+    "historical_packets": "Original absolute paths, source strings, versions, freezes and reading ledgers retained unchanged. New repository paths are bound below.",
+    "author_manifest_correction": "Original commit/tree mislabel retained; separate source-manifest-correction.json gives exact corrected tree map."
+  },
+  "same_unit_concurrency": "Only this unit receives new files. Three navigation files use exact fresh own90 bytes plus independently invertible insertions. Other units, old own batches and unpublished external work are not edited or claimed stopped.",
+  "navigation_insertions": [
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/ENTRY.md",
+      "baseline_ref": "78f6b73a64659dce9db4ea8d816ecd09305727e4",
+      "baseline_blob": "397c942295e3621ea23308800c3c72ddef8074b4",
+      "insertion_character_offset": 344,
+      "insertion": "CAP 接续批采用[正边质量 PL](work/positive-leaf-mass-on-the-old-tree-family.md)、[实际容量接口 CI](work/single-positive-capacity-interface.md)、[完整预测 PC v2](work/positive-tree-full-prediction.md)、[森林费用 PF v2](work/forest-shared-current-fee-calibration.md)和[热响应路线诊断 TH](work/thermal-capacity-attempt.md)，五稿由四项完整非作者审查覆盖。在旧 NT/TB 原树族上，正边叶质量比例趋零而实际容量比例有正极限；有限森林费用保留平方项。CI 保留原单流条件分配和实际两访能量，TH 定位现有绝对 Harnack 代入的失效处。本批不新增临界固定正容量。同期第90批的 SMC/ZA 完整保留，其可衰减容量与费用预算按[接入说明](input/concurrent-batch90-capacity-intake.md)更新历史前沿。[CAP 报告](output/continuation-capacity-2026-10-08.md)、[采用与来源](input/positive-current-capacity-source-audit.md)、[完整数据包](input/capacity-calibration/README.md)明确版本、原法则和审查范围；[CP 实际回读](input/continuation-cp-publication-readback.json)已经归档。原始联合目标仍开放。\n\n",
+      "inverse_exactly_recovers_baseline": true,
+      "prepared_blob": "7a757122504f62605684ce1b68896e35d4e53bb1"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/README.md",
+      "baseline_ref": "78f6b73a64659dce9db4ea8d816ecd09305727e4",
+      "baseline_blob": "65fcc7bc9a4ed526634a943b42fcaf696f1bc789",
+      "insertion_character_offset": 855,
+      "insertion": "## CAP 接续：正边质量、实际容量与共同流费用\n\n[本批报告](output/continuation-capacity-2026-10-08.md)与[采用审计](input/positive-current-capacity-source-audit.md)采用五稿及四项完整非作者审查。PL/CI 合并一项，PC、PF、TH 各一项；前两项由同一审查者分别完成，共三位审查者。全部冻结版本、来源身份、代码和实际执行报告见[数据包](input/capacity-calibration/README.md)。\n\n在旧 NT/TB 树族的原有序源法则下，[PL](work/positive-leaf-mass-on-the-old-tree-family.md)给正边组件 \\(T\\) 的平均叶质量趋于 \\(2+2\\sqrt{1-1/b}\\)，增广 \\(C\\) 的对应均值为 \\(\\chi=1+(1-1/b)L\\)。[PC v2](work/positive-tree-full-prediction.md)计算实际 covariance 容量：令 \\(x=1/b\\)，则 \\(\\chi^2E\\operatorname{Cap}(T)\\to1+3x+3x^2+3x\\sqrt{1-x}\\)，\\(\\chi^2E\\operatorname{Cap}(C)\\to1+7x+3x^2\\)。二叉树容量比例趋于 \\((13+3\\sqrt2)/21>0\\)。叶质量比例趋零不能直接用来否定这个平均容量比较。\n\n[PF v2](work/forest-shared-current-fee-calibration.md)在均匀森林上证明 \\(\\mathcal D_C=(1-\\operatorname{sech}J)\\varepsilon_C\\)，并由旧 cavity 公式校准 \\(\\delta\\)、\\(A-\\delta\\) 和费用常数。[CI](work/single-positive-capacity-interface.md)保留原实际单流两访能量与完整 total-record 的二色分配；[TH](work/thermal-capacity-attempt.md)证明所尝试的两次绝对源 Harnack 局部热响应下界在原临界 Gaussian 尺度上最终只能返回零。PL、PC、PF 的树族校准没有替代三维立方临界态。\n\n第90批已经发表的 SMC 定量质量／容量结果按[同期接入](input/concurrent-batch90-capacity-intake.md)完整归属；其固定放大窗与 CI 原核心窗分别保留。ZA 与 SC/CP 的总费用满足 \\(A-\\delta=\\varepsilon_{\\rm ZA}+(\\theta_T-\\delta)\\)，其中 \\(0\\le\\theta_T-\\delta\\le\\delta-\\delta^2\\)，但实际平均费用仍未支付。[CMG／自然平面接入](input/peer332-resolvent-intake/positive-potential-resolvents-and-markov-boundary-intake.md)及[新 unit 入口刷新](input/new-unit-current-navigation-2026-10-08.md)保留各自读取深度。[CP 的17件实际回读](input/continuation-cp-publication-readback.json)随批归档。**固定正非高斯幅度及完整非高斯共形标度极限仍开放。**\n\n",
+      "inverse_exactly_recovers_baseline": true,
+      "prepared_blob": "573e6b5b534660bdb399b5f676d2d6b7c0fad707"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/output/status.md",
+      "baseline_ref": "78f6b73a64659dce9db4ea8d816ecd09305727e4",
+      "baseline_blob": "04d646a0e8899a4c81f242496b568736556739e1",
+      "insertion_character_offset": 294,
+      "insertion": "## CAP 接续：正边质量、实际容量与共同流费用\n\n[本批报告](../output/continuation-capacity-2026-10-08.md)与[采用审计](../input/positive-current-capacity-source-audit.md)采用五稿及四项完整非作者审查。PL/CI 合并一项，PC、PF、TH 各一项；前两项由同一审查者分别完成，共三位审查者。全部冻结版本、来源身份、代码和实际执行报告见[数据包](../input/capacity-calibration/README.md)。\n\n在旧 NT/TB 树族的原有序源法则下，[PL](../work/positive-leaf-mass-on-the-old-tree-family.md)给正边组件 \\(T\\) 的平均叶质量趋于 \\(2+2\\sqrt{1-1/b}\\)，增广 \\(C\\) 的对应均值为 \\(\\chi=1+(1-1/b)L\\)。[PC v2](../work/positive-tree-full-prediction.md)计算实际 covariance 容量：令 \\(x=1/b\\)，则 \\(\\chi^2E\\operatorname{Cap}(T)\\to1+3x+3x^2+3x\\sqrt{1-x}\\)，\\(\\chi^2E\\operatorname{Cap}(C)\\to1+7x+3x^2\\)。二叉树容量比例趋于 \\((13+3\\sqrt2)/21>0\\)。叶质量比例趋零不能直接用来否定这个平均容量比较。\n\n[PF v2](../work/forest-shared-current-fee-calibration.md)在均匀森林上证明 \\(\\mathcal D_C=(1-\\operatorname{sech}J)\\varepsilon_C\\)，并由旧 cavity 公式校准 \\(\\delta\\)、\\(A-\\delta\\) 和费用常数。[CI](../work/single-positive-capacity-interface.md)保留原实际单流两访能量与完整 total-record 的二色分配；[TH](../work/thermal-capacity-attempt.md)证明所尝试的两次绝对源 Harnack 局部热响应下界在原临界 Gaussian 尺度上最终只能返回零。PL、PC、PF 的树族校准没有替代三维立方临界态。\n\n第90批已经发表的 SMC 定量质量／容量结果按[同期接入](../input/concurrent-batch90-capacity-intake.md)完整归属；其固定放大窗与 CI 原核心窗分别保留。ZA 与 SC/CP 的总费用满足 \\(A-\\delta=\\varepsilon_{\\rm ZA}+(\\theta_T-\\delta)\\)，其中 \\(0\\le\\theta_T-\\delta\\le\\delta-\\delta^2\\)，但实际平均费用仍未支付。[CMG／自然平面接入](../input/peer332-resolvent-intake/positive-potential-resolvents-and-markov-boundary-intake.md)及[新 unit 入口刷新](../input/new-unit-current-navigation-2026-10-08.md)保留各自读取深度。[CP 的17件实际回读](../input/continuation-cp-publication-readback.json)随批归档。**固定正非高斯幅度及完整非高斯共形标度极限仍开放。**\n\n",
+      "inverse_exactly_recovers_baseline": true,
+      "prepared_blob": "5675507408db8db91798b4872c41c73a6c43cee7"
+    }
+  ],
+  "files_excluding_this_self_referential_manifest": [
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/capacity-calibration/pl-ci-review/check_positive_tree_independent.py",
+      "source": "/workspace/scratch/028fc82c1e64/positive-tree-review/check_positive_tree_independent.py",
+      "role": "unchanged frozen reviewer object",
+      "baseline_blob": null,
+      "bytes": 10138,
+      "LF": 258,
+      "CR": 0,
+      "sha256": "6f292fc1bb7fdb797586bf95ee1ba2a49dd25f6555cf2de3e7ca0456bbaa1223",
+      "git_blob": "0cd5fe3dfd097e6bcd288ceb151bcbd73c95049f"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/capacity-calibration/pl-ci-review/identity-verification.json",
+      "source": "/workspace/scratch/028fc82c1e64/positive-tree-review/identity-verification.json",
+      "role": "unchanged frozen reviewer object",
+      "baseline_blob": null,
+      "bytes": 8204,
+      "LF": 270,
+      "CR": 0,
+      "sha256": "b6fc572ba29daab88bdf7e2dd8716f39d4b8c3b6c864c2b3ae63edf406e6dd05",
+      "git_blob": "a93b5834138b9db72d093d690650f33533470e25"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/capacity-calibration/pl-ci-review/positive-tree-exact-report.json",
+      "source": "/workspace/scratch/028fc82c1e64/positive-tree-review/positive-tree-exact-report.json",
+      "role": "unchanged frozen reviewer object",
+      "baseline_blob": null,
+      "bytes": 9344,
+      "LF": 333,
+      "CR": 0,
+      "sha256": "207f917c11b655ba67f62bda3fd78b546433796ff4171283ce38cab5aef6a157",
+      "git_blob": "1bfa9ca799e54276e782b25a68b8eac22a4fbdf4"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/capacity-calibration/pl-ci-review/remote-source-pins.json",
+      "source": "/workspace/scratch/028fc82c1e64/positive-tree-review/remote-source-pins.json",
+      "role": "unchanged frozen reviewer object",
+      "baseline_blob": null,
+      "bytes": 7511,
+      "LF": 149,
+      "CR": 0,
+      "sha256": "ce8aab11f7173af5e651bf921e4caf1543d12eb8772f59811255101e58453024",
+      "git_blob": "5abe675f10dd6a161fd0704083be5a4f8e3bbc6f"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/capacity-calibration/pl-ci-review/review-positive-leaf-mass-and-capacity-interface.md",
+      "source": "/workspace/scratch/028fc82c1e64/positive-tree-review/review-positive-leaf-mass-and-capacity-interface.md",
+      "role": "unchanged frozen reviewer object",
+      "baseline_blob": null,
+      "bytes": 29937,
+      "LF": 376,
+      "CR": 0,
+      "sha256": "f3b851feba839d7fa1d02faa3fbe78e0e87108ca3d4fa664324354733d932154",
+      "git_blob": "e1eee509fb3cc99b7882cdc7b17dc696244af21a"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/capacity-calibration/pl-ci-review/source-read-scope.json",
+      "source": "/workspace/scratch/028fc82c1e64/positive-tree-review/source-read-scope.json",
+      "role": "unchanged frozen reviewer object",
+      "baseline_blob": null,
+      "bytes": 22544,
+      "LF": 457,
+      "CR": 0,
+      "sha256": "c5f7a81e929380ac327e95f0469885b56cb9a415d93a5d0a6806a995933e3978",
+      "git_blob": "35a8dad2d51b673f34c7e57f655d1fb198a401cf"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/capacity-calibration/pl-ci-review/source-strings.json",
+      "source": "/workspace/scratch/028fc82c1e64/positive-tree-review/source-strings.json",
+      "role": "unchanged frozen reviewer object",
+      "baseline_blob": null,
+      "bytes": 344785,
+      "LF": 468,
+      "CR": 0,
+      "sha256": "ec925717b83e11ee337f5ec7462bc5138bef1eebc1bbbb9f43cdc9d1f9f2769a",
+      "git_blob": "53f82651754e96055d38054664b1944d4807e27d"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/capacity-calibration/pl-ci-review/verify_review_identities.py",
+      "source": "/workspace/scratch/028fc82c1e64/positive-tree-review/verify_review_identities.py",
+      "role": "unchanged frozen reviewer object",
+      "baseline_blob": null,
+      "bytes": 3505,
+      "LF": 89,
+      "CR": 0,
+      "sha256": "2440c9f97bf245e11cb78fd34174ea93af4d009d54211ec9da0f713f77c8dcc7",
+      "git_blob": "6c75d125a2b7613612d0ea4ed95987234fbfcb90"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/capacity-calibration/pl-ci-review/freeze.json",
+      "source": "/workspace/scratch/028fc82c1e64/positive-tree-review/freeze.json",
+      "role": "unchanged reviewer freeze",
+      "baseline_blob": null,
+      "bytes": 4356,
+      "LF": 94,
+      "CR": 0,
+      "sha256": "5a2397e544c5b1be4a7a8ded0527dcf7959f6b77a4e1d383f721983785f9ef48",
+      "git_blob": "d89a2c6a178a2d683f82d7f39cbebaddd65df44d"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/capacity-calibration/pc-review/author-v1-v2.diff",
+      "source": "/workspace/scratch/028fc82c1e64/positive-prediction-review/author-v1-v2.diff",
+      "role": "unchanged frozen reviewer object",
+      "baseline_blob": null,
+      "bytes": 1676,
+      "LF": 11,
+      "CR": 0,
+      "sha256": "8e755c532c6c129415aa792bf20faad46d42651cd05034df56f3dc61c665de11",
+      "git_blob": "d5d84204971c8658338e46c94a054e093755e5c0"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/capacity-calibration/pc-review/check_positive_prediction_independent.py",
+      "source": "/workspace/scratch/028fc82c1e64/positive-prediction-review/check_positive_prediction_independent.py",
+      "role": "unchanged frozen reviewer object",
+      "baseline_blob": null,
+      "bytes": 15686,
+      "LF": 364,
+      "CR": 0,
+      "sha256": "58cb1dc543a6caf8655fac22976ec98e6ed4d124c892e3917491c48a5ea57fac",
+      "git_blob": "295bcb7588ba7ddc03a3185f46677c0628ccc674"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/capacity-calibration/pc-review/identity-verification.json",
+      "source": "/workspace/scratch/028fc82c1e64/positive-prediction-review/identity-verification.json",
+      "role": "unchanged frozen reviewer object",
+      "baseline_blob": null,
+      "bytes": 7048,
+      "LF": 228,
+      "CR": 0,
+      "sha256": "f665d513de76664110e6abdd9423b15e144cca1f8e141fd01436b5088bc4bbc3",
+      "git_blob": "9c194408eed0c1afd6e2cd5f96a0678e37cdbd35"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/capacity-calibration/pc-review/positive-prediction-exact-report.json",
+      "source": "/workspace/scratch/028fc82c1e64/positive-prediction-review/positive-prediction-exact-report.json",
+      "role": "unchanged frozen reviewer object",
+      "baseline_blob": null,
+      "bytes": 15780,
+      "LF": 476,
+      "CR": 0,
+      "sha256": "1d62688ff7a94f21ac250bbd18a8ba43e86f84b813cbdfc9c8622f3b88a7d243",
+      "git_blob": "01a44967f505331947549035d35a4956b040ca75"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/capacity-calibration/pc-review/review-positive-tree-full-prediction.md",
+      "source": "/workspace/scratch/028fc82c1e64/positive-prediction-review/review-positive-tree-full-prediction.md",
+      "role": "unchanged frozen reviewer object",
+      "baseline_blob": null,
+      "bytes": 17924,
+      "LF": 265,
+      "CR": 0,
+      "sha256": "7e2127e0d914191c0a0c909e8846794b917bdba1f4b31bb0ae5071ad6790aea5",
+      "git_blob": "2e4a8bc42c375a84ca5afc6816702590eb0ccc43"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/capacity-calibration/pc-review/source-read-scope.json",
+      "source": "/workspace/scratch/028fc82c1e64/positive-prediction-review/source-read-scope.json",
+      "role": "unchanged frozen reviewer object",
+      "baseline_blob": null,
+      "bytes": 13276,
+      "LF": 277,
+      "CR": 0,
+      "sha256": "0a59a94f68a954b7a08ee72c1bd8c24e4149d1059866aebbe9928768fb1edfa9",
+      "git_blob": "a80b08376a09463dc2a752e25ae9d069c9eb7b88"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/capacity-calibration/pc-review/source-strings.json",
+      "source": "/workspace/scratch/028fc82c1e64/positive-prediction-review/source-strings.json",
+      "role": "unchanged frozen reviewer object",
+      "baseline_blob": null,
+      "bytes": 199117,
+      "LF": 288,
+      "CR": 0,
+      "sha256": "99d505af270c026731beedb777d4f3d8b4f458a85aaad68178c7207d652428da",
+      "git_blob": "b88a7fbf028ab5e0c20b340e62e50a1c925288f4"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/capacity-calibration/pc-review/verify_prediction_review_identities.py",
+      "source": "/workspace/scratch/028fc82c1e64/positive-prediction-review/verify_prediction_review_identities.py",
+      "role": "unchanged frozen reviewer object",
+      "baseline_blob": null,
+      "bytes": 4181,
+      "LF": 91,
+      "CR": 0,
+      "sha256": "02b4b932c425166ceebe84ae21ab4e3db85f0d523fcb26f103d3cfc4c7b9b024",
+      "git_blob": "f676736eca136402e55d3d0ed72766e13f896a12"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/capacity-calibration/pc-review/freeze.json",
+      "source": "/workspace/scratch/028fc82c1e64/positive-prediction-review/freeze.json",
+      "role": "unchanged reviewer freeze",
+      "baseline_blob": null,
+      "bytes": 4877,
+      "LF": 104,
+      "CR": 0,
+      "sha256": "06c42e869a832e3bf705c5625d61e931b2d49bf10b6bec3c427b4dc925e09e5c",
+      "git_blob": "254867f5723f9136d96d4facd9647df301d353e8"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/capacity-calibration/th-review/review-thermal-capacity-attempt.md",
+      "source": "/workspace/scratch/028fc82c1e64/thermal-capacity-review/review-thermal-capacity-attempt.md",
+      "role": "unchanged frozen reviewer object",
+      "baseline_blob": null,
+      "bytes": 12379,
+      "LF": 156,
+      "CR": 0,
+      "sha256": "adfde42e942552ca3cda95c2c0dee1e75220e8c42e73a4ad51fe163a55498c42",
+      "git_blob": "b0dd5367804549059b3159598013165e6193259e"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/capacity-calibration/th-review/identity-verification.json",
+      "source": "/workspace/scratch/028fc82c1e64/thermal-capacity-review/identity-verification.json",
+      "role": "unchanged frozen reviewer object",
+      "baseline_blob": null,
+      "bytes": 5661,
+      "LF": 113,
+      "CR": 0,
+      "sha256": "76ef5690d48b7b660d00bb509900c5047a806a92674a3b6e25127574e7caaa5b",
+      "git_blob": "74bd232874408e5679f7e435fe8824faf0486d6d"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/capacity-calibration/th-review/freeze.json",
+      "source": "/workspace/scratch/028fc82c1e64/thermal-capacity-review/freeze.json",
+      "role": "unchanged reviewer freeze",
+      "baseline_blob": null,
+      "bytes": 1251,
+      "LF": 32,
+      "CR": 0,
+      "sha256": "a5e3990551d6b48d1606a2cf356fceb13cac3e3d81f5a740ab09898b963cfc85",
+      "git_blob": "85a1f8295918a0eec0c58e94cefbb28302f02351"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/positive-leaf-mass-on-the-old-tree-family.md",
+      "source": "/workspace/scratch/028fc82c1e64/averaged-transport-application/single-current-positive/positive-leaf-mass-on-the-old-tree-family.md",
+      "role": "canonical proof equal to exact independently reviewed author version",
+      "baseline_blob": null,
+      "bytes": 12207,
+      "LF": 245,
+      "CR": 0,
+      "sha256": "df9828a7e7552a725ce2b62bd329ff0e310a9324c9608bccd33e659b77896f1b",
+      "git_blob": "2edbd76aeb19b4a72295a1ef05d3c1131c9520ed"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/single-positive-capacity-interface.md",
+      "source": "/workspace/scratch/028fc82c1e64/averaged-transport-application/single-current-positive/single-positive-capacity-interface.md",
+      "role": "canonical proof equal to exact independently reviewed author version",
+      "baseline_blob": null,
+      "bytes": 19609,
+      "LF": 374,
+      "CR": 0,
+      "sha256": "0308337490158792997ade6a370f2bbe16a2ee291ac60417c228a12c8819bf36",
+      "git_blob": "9221cece5018a28e9baff77197da7824d6d7b967"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/positive-tree-full-prediction.md",
+      "source": "/workspace/scratch/028fc82c1e64/averaged-transport-application/single-current-positive/positive-tree-full-prediction.v2.md",
+      "role": "canonical proof equal to exact independently reviewed author version",
+      "baseline_blob": null,
+      "bytes": 13697,
+      "LF": 345,
+      "CR": 0,
+      "sha256": "a05e9e05ccf883e5600038d6b421a38c416e6f5afb92ea09cb144574d84a0d92",
+      "git_blob": "9a643e31e96cb9f5e1ea64836bf22223a6c0f35b"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/thermal-capacity-attempt.md",
+      "source": "/workspace/scratch/028fc82c1e64/averaged-transport-application/single-current-positive/thermal-capacity-attempt.md",
+      "role": "canonical proof equal to exact independently reviewed author version",
+      "baseline_blob": null,
+      "bytes": 9788,
+      "LF": 200,
+      "CR": 0,
+      "sha256": "d1581e3cf6f92e0457364ae13ab21ff4f06f12fcdd9a289322541a90c1741056",
+      "git_blob": "484a761a044afd7e9fb0a1764993be9e9a323f24"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-positive-leaf-mass-and-capacity-interface.md",
+      "source": "/workspace/scratch/028fc82c1e64/positive-tree-review/review-positive-leaf-mass-and-capacity-interface.md",
+      "role": "canonical independent review equal to original frozen review",
+      "baseline_blob": null,
+      "bytes": 29937,
+      "LF": 376,
+      "CR": 0,
+      "sha256": "f3b851feba839d7fa1d02faa3fbe78e0e87108ca3d4fa664324354733d932154",
+      "git_blob": "e1eee509fb3cc99b7882cdc7b17dc696244af21a"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-positive-tree-full-prediction.md",
+      "source": "/workspace/scratch/028fc82c1e64/positive-prediction-review/review-positive-tree-full-prediction.md",
+      "role": "canonical independent review equal to original frozen review",
+      "baseline_blob": null,
+      "bytes": 17924,
+      "LF": 265,
+      "CR": 0,
+      "sha256": "7e2127e0d914191c0a0c909e8846794b917bdba1f4b31bb0ae5071ad6790aea5",
+      "git_blob": "2e4a8bc42c375a84ca5afc6816702590eb0ccc43"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-thermal-capacity-attempt.md",
+      "source": "/workspace/scratch/028fc82c1e64/thermal-capacity-review/review-thermal-capacity-attempt.md",
+      "role": "canonical independent review equal to original frozen review",
+      "baseline_blob": null,
+      "bytes": 12379,
+      "LF": 156,
+      "CR": 0,
+      "sha256": "adfde42e942552ca3cda95c2c0dee1e75220e8c42e73a4ad51fe163a55498c42",
+      "git_blob": "b0dd5367804549059b3159598013165e6193259e"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/capacity-calibration/author/source-manifest.json",
+      "source": "/workspace/scratch/028fc82c1e64/averaged-transport-application/single-current-positive/source-manifest.json",
+      "role": "unchanged author identity or source record; historical status retained",
+      "baseline_blob": null,
+      "bytes": 5883,
+      "LF": 93,
+      "CR": 0,
+      "sha256": "3951c6ef9c895e6277124b755eac11d11b2c09dd76bc9b0cc959726e03280c01",
+      "git_blob": "2681a5a65c804558081347076acc151e86010ad2"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/capacity-calibration/author/source-manifest-correction.json",
+      "source": "/workspace/scratch/028fc82c1e64/averaged-transport-application/single-current-positive/source-manifest-correction.json",
+      "role": "unchanged author identity or source record; historical status retained",
+      "baseline_blob": null,
+      "bytes": 946,
+      "LF": 11,
+      "CR": 0,
+      "sha256": "fddb21a958d9f79ecca142340467f9372153428ed45a0032360d8ac7bc3248e8",
+      "git_blob": "4b18991a9dfd1a35c09b7dcc4a9cf072902aa63e"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/capacity-calibration/author/concurrent-pt88-manifest.json",
+      "source": "/workspace/scratch/028fc82c1e64/averaged-transport-application/single-current-positive/concurrent-pt88-manifest.json",
+      "role": "unchanged author identity or source record; historical status retained",
+      "baseline_blob": null,
+      "bytes": 2105,
+      "LF": 32,
+      "CR": 0,
+      "sha256": "13d8c4c64f4c26759533c5bfe24f55ef647f244e4268def2e839f900128c04be",
+      "git_blob": "ec8fa8da730bb00a42c41ce6f8739aae46507301"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/capacity-calibration/author/positive-tree-capacity.freeze.json",
+      "source": "/workspace/scratch/028fc82c1e64/averaged-transport-application/single-current-positive/positive-tree-capacity.freeze.json",
+      "role": "unchanged author identity or source record; historical status retained",
+      "baseline_blob": null,
+      "bytes": 1293,
+      "LF": 23,
+      "CR": 0,
+      "sha256": "cd1e890d3446c5e996112bb3d88bbbad4c3e3b331efc436a937c49b89ca2f989",
+      "git_blob": "0b86cee21e63bea359c8d7702415535c6dba3359"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/capacity-calibration/author/positive-tree-full-prediction.md",
+      "source": "/workspace/scratch/028fc82c1e64/averaged-transport-application/single-current-positive/positive-tree-full-prediction.md",
+      "role": "unchanged author identity or source record; historical status retained",
+      "baseline_blob": null,
+      "bytes": 13673,
+      "LF": 345,
+      "CR": 0,
+      "sha256": "2e11acc3427a74d851651eb71c274e8445f412516c407f04390f09f53d59efe7",
+      "git_blob": "f3b549b529a5d0be0a6374e1e379decc2d0690f1"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/capacity-calibration/author/positive-tree-full-prediction.freeze.json",
+      "source": "/workspace/scratch/028fc82c1e64/averaged-transport-application/single-current-positive/positive-tree-full-prediction.freeze.json",
+      "role": "unchanged author identity or source record; historical status retained",
+      "baseline_blob": null,
+      "bytes": 670,
+      "LF": 12,
+      "CR": 0,
+      "sha256": "ad5ec9f55a515715956a7e3b564b4be28373621d5dc232de19d9bee862a7bba5",
+      "git_blob": "8fdb6c4232eeddc3298912c58fa58638f5734938"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/capacity-calibration/author/positive-tree-full-prediction.v2.md",
+      "source": "/workspace/scratch/028fc82c1e64/averaged-transport-application/single-current-positive/positive-tree-full-prediction.v2.md",
+      "role": "unchanged author identity or source record; historical status retained",
+      "baseline_blob": null,
+      "bytes": 13697,
+      "LF": 345,
+      "CR": 0,
+      "sha256": "a05e9e05ccf883e5600038d6b421a38c416e6f5afb92ea09cb144574d84a0d92",
+      "git_blob": "9a643e31e96cb9f5e1ea64836bf22223a6c0f35b"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/capacity-calibration/author/positive-tree-full-prediction.v2.freeze.json",
+      "source": "/workspace/scratch/028fc82c1e64/averaged-transport-application/single-current-positive/positive-tree-full-prediction.v2.freeze.json",
+      "role": "unchanged author identity or source record; historical status retained",
+      "baseline_blob": null,
+      "bytes": 892,
+      "LF": 12,
+      "CR": 0,
+      "sha256": "384783f4ba1c6925f404ad943ab4de6478e76c222d7ecf12b0181727667750d7",
+      "git_blob": "a01ae7bcf86fa7cdd43f31ad54fa76ecdedfc39b"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/capacity-calibration/author/positive-tree-full-prediction.v2.diff",
+      "source": "/workspace/scratch/028fc82c1e64/averaged-transport-application/single-current-positive/positive-tree-full-prediction.v2.diff",
+      "role": "unchanged author identity or source record; historical status retained",
+      "baseline_blob": null,
+      "bytes": 1670,
+      "LF": 11,
+      "CR": 0,
+      "sha256": "51df90f2175331866f27563ca3d8421914337bc12efe04834236746672eab3fa",
+      "git_blob": "0e555151fa6a892dd3e2941b4adec1792cc57a95"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/capacity-calibration/author/thermal-capacity-attempt.freeze.json",
+      "source": "/workspace/scratch/028fc82c1e64/averaged-transport-application/single-current-positive/thermal-capacity-attempt.freeze.json",
+      "role": "unchanged author identity or source record; historical status retained",
+      "baseline_blob": null,
+      "bytes": 507,
+      "LF": 10,
+      "CR": 0,
+      "sha256": "cb2a56225433e2a2f67cf22e5d9bb7524851ba915f14d37ef3c238ef6f86b9ad",
+      "git_blob": "8f398507f3038614b2de102c6946f51ebb844340"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/capacity-calibration/author/thermal-capacity-attempt.sources.json",
+      "source": "/workspace/scratch/028fc82c1e64/averaged-transport-application/single-current-positive/thermal-capacity-attempt.sources.json",
+      "role": "unchanged author identity or source record; historical status retained",
+      "baseline_blob": null,
+      "bytes": 4300,
+      "LF": 69,
+      "CR": 0,
+      "sha256": "3791ce96337811dda868d49d49285b3d40bc243b1b4e2c84787a8711effbb2ba",
+      "git_blob": "688a9a3539a9780d725f7f345f6ece3c62c96bbe"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/capacity-calibration/author/intake/new-peer-splus-dedup.md",
+      "source": "/workspace/scratch/028fc82c1e64/averaged-transport-application/single-current-positive/intake/new-peer-splus-dedup.md",
+      "role": "unchanged bounded author deduplication intake; not a new review",
+      "baseline_blob": null,
+      "bytes": 6121,
+      "LF": 38,
+      "CR": 0,
+      "sha256": "ad34424a1b78843dc95e7073d5ed943601f14aef4867fe90e9773e3563df16bf",
+      "git_blob": "dc020047da4e97914e3a474d819691392bbbe7cd"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/capacity-calibration/author/intake/new-peer-splus-dedup-manifest.json",
+      "source": "/workspace/scratch/028fc82c1e64/averaged-transport-application/single-current-positive/intake/new-peer-splus-dedup-manifest.json",
+      "role": "unchanged bounded author deduplication intake; not a new review",
+      "baseline_blob": null,
+      "bytes": 7356,
+      "LF": 140,
+      "CR": 0,
+      "sha256": "a4bf27ff02190e0de8186c468e2996feb3d79d75fc77adde0b341aff6235b2b6",
+      "git_blob": "c3e7e45a9f413468d1ba1bb3e38d91e074d8e6c9"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/capacity-calibration/author/intake/targeted-pattern-screen.json",
+      "source": "/workspace/scratch/028fc82c1e64/averaged-transport-application/single-current-positive/intake/targeted-pattern-screen.json",
+      "role": "unchanged bounded author deduplication intake; not a new review",
+      "baseline_blob": null,
+      "bytes": 2871,
+      "LF": 78,
+      "CR": 0,
+      "sha256": "bf7b71137e4a9b680ceb2a08bc5ea4d28bd10de098f02462e64c2fbbb30bfbd5",
+      "git_blob": "a60a82a5f822fa21942caf716a7bc0e35c5d4bea"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/peer332-resolvent-intake/sources/positive-potential-resolvents-and-markov-boundary.md",
+      "source": "/workspace/scratch/028fc82c1e64/peer332-resolvent-intake/sources/positive-potential-resolvents-and-markov-boundary.md",
+      "role": "historical peer source copy; relative links use original repository path in manifest",
+      "baseline_blob": null,
+      "bytes": 28241,
+      "LF": 270,
+      "CR": 0,
+      "sha256": "89833a76cf0624811b21baf93df3865e49f9baee3410797d3724f652fc1a596d",
+      "git_blob": "f76aaa45a78d21e7945bff08bfd359a4f76eae20"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/peer332-resolvent-intake/sources/review-positive-potential-resolvents-and-markov-boundary.md",
+      "source": "/workspace/scratch/028fc82c1e64/peer332-resolvent-intake/sources/review-positive-potential-resolvents-and-markov-boundary.md",
+      "role": "historical peer source copy; relative links use original repository path in manifest",
+      "baseline_blob": null,
+      "bytes": 45425,
+      "LF": 270,
+      "CR": 0,
+      "sha256": "634baacf81b44d894c4e24ec7b1872e9326fa7cd74754c59f04670883c091416",
+      "git_blob": "b7be4195784198a618d191fe4cfea0d24500658c"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/peer332-resolvent-intake/sources/bounded-precision-occupation-spectral-mixtures.md",
+      "source": "/workspace/scratch/028fc82c1e64/peer332-resolvent-intake/sources/bounded-precision-occupation-spectral-mixtures.md",
+      "role": "historical peer source copy; relative links use original repository path in manifest",
+      "baseline_blob": null,
+      "bytes": 34951,
+      "LF": 313,
+      "CR": 0,
+      "sha256": "c68926d8281fa4637ccd724d2102a17cd93337c51c586846069017acf705a971",
+      "git_blob": "ee24cb9e12350e440852fe6e045462b85e7a5ab5"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/peer332-resolvent-intake/sources/natural-plane-occupation-measures.md",
+      "source": "/workspace/scratch/028fc82c1e64/peer332-resolvent-intake/sources/natural-plane-occupation-measures.md",
+      "role": "historical peer source copy; relative links use original repository path in manifest",
+      "baseline_blob": null,
+      "bytes": 31057,
+      "LF": 275,
+      "CR": 0,
+      "sha256": "67ddb8b467fd0076288a76622805cd14742ba9494510cff122f04cd301e97e12",
+      "git_blob": "2b249ccc73fcafde0c29a4ff00b9e5a721e856c4"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/peer332-resolvent-intake/sources/prediction-boundary-collective-loop-cost.md",
+      "source": "/workspace/scratch/028fc82c1e64/peer332-resolvent-intake/sources/prediction-boundary-collective-loop-cost.md",
+      "role": "historical peer source copy; relative links use original repository path in manifest",
+      "baseline_blob": null,
+      "bytes": 22517,
+      "LF": 290,
+      "CR": 0,
+      "sha256": "ce151e3859523a91815a3ee22dfc0b795c11902458e5c572e7a050737f7f7905",
+      "git_blob": "b3441f980238beaf1e1d6c2eb121acb93831e04e"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/peer332-resolvent-intake/positive-potential-resolvents-and-markov-boundary-intake.md",
+      "source": "/workspace/scratch/028fc82c1e64/peer332-resolvent-intake/positive-potential-resolvents-and-markov-boundary-intake.md",
+      "role": "complete bounded read-only intake, no additional review vote",
+      "baseline_blob": null,
+      "bytes": 28577,
+      "LF": 277,
+      "CR": 0,
+      "sha256": "c00ef009867cdb348986899aa0ab26494e4f45a901d7f117016e853c6b053cde",
+      "git_blob": "9ed63001bf211f8fca1e3739a0e7d16f1c8bbe5c"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/peer332-resolvent-intake/source-manifest.json",
+      "source": "/workspace/scratch/028fc82c1e64/peer332-resolvent-intake/source-manifest.json",
+      "role": "unchanged peer intake reading-scope and identity manifest",
+      "baseline_blob": null,
+      "bytes": 6249,
+      "LF": 140,
+      "CR": 0,
+      "sha256": "1dedbfb7b33ca4f74c8477de5b4c351c950c2e67b9da0b1eaac6e799bd21afdb",
+      "git_blob": "ea6280e0426e9e1958bcca83212826cce3094464"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/continuation-cp-publication-readback.json",
+      "source": "/workspace/scratch/028fc82c1e64/cp-publication-receipt.json",
+      "role": "actual previously completed CP readback",
+      "baseline_blob": null,
+      "bytes": 10563,
+      "LF": 229,
+      "CR": 0,
+      "sha256": "435ba4f3ea16b5bff3c190f714509c5dc107803edb47339e433e07fa5beae382",
+      "git_blob": "ce6e86c50d67d6ee8bbecfb0e13afd2c68b133e3"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/new-unit-current-navigation-2026-10-08.md",
+      "source": "/workspace/scratch/028fc82c1e64/ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/new-unit-current-navigation-2026-10-08.md",
+      "role": "bounded root current-navigation read; no linked-proof adoption",
+      "baseline_blob": null,
+      "bytes": 6576,
+      "LF": 33,
+      "CR": 0,
+      "sha256": "60ff85b0dadb5741eba7d96e7e8b8ee468f2181e5e943220dcceec33afedeb6f",
+      "git_blob": "3232a6784240f5d9364c4b2f948d8acea94c60f5"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/new-unit-current-navigation-2026-10-08.json",
+      "source": "/workspace/scratch/028fc82c1e64/ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/new-unit-current-navigation-2026-10-08.json",
+      "role": "bounded root current-navigation read; no linked-proof adoption",
+      "baseline_blob": null,
+      "bytes": 7775,
+      "LF": 186,
+      "CR": 0,
+      "sha256": "a35ed362abafcb2d83dd674027500af907a2250551aa10e9268dd96a06ca8453",
+      "git_blob": "6de780d0618ca5a354bd2630b8e29bf750086a62"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/capacity-calibration/pf-review/review-forest-shared-current-fee-calibration.md",
+      "source": "/workspace/scratch/028fc82c1e64/forest-fee-review/review-forest-shared-current-fee-calibration.md",
+      "role": "unchanged complete PF v2 nonauthor review object",
+      "baseline_blob": null,
+      "bytes": 20813,
+      "LF": 285,
+      "CR": 0,
+      "sha256": "9d60c395c4c90eb07826416ca12f6e7c77261d2a8a38ed9693a6a303abf0e780",
+      "git_blob": "d3c2fe93ac6b30782d6ddb21bc3306005283c6f2"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/capacity-calibration/pf-review/forest-fee-review-evidence.json",
+      "source": "/workspace/scratch/028fc82c1e64/forest-fee-review/forest-fee-review-evidence.json",
+      "role": "unchanged complete PF v2 nonauthor review object",
+      "baseline_blob": null,
+      "bytes": 12008,
+      "LF": 223,
+      "CR": 0,
+      "sha256": "f85fab75524f0b68e35c77e1233d8e142fd7547db977ef315f59581628239afd",
+      "git_blob": "9182f4ebf687195cde9f2eea98e130427376cdee"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/capacity-calibration/pf-review/forest-fee-independent-v1-v2.diff",
+      "source": "/workspace/scratch/028fc82c1e64/forest-fee-review/forest-fee-independent-v1-v2.diff",
+      "role": "unchanged complete PF v2 nonauthor review object",
+      "baseline_blob": null,
+      "bytes": 641,
+      "LF": 11,
+      "CR": 0,
+      "sha256": "73ec1490adbbcbb9df385e49d9e4b5a43dc2e2175b4222342d48139457c41c95",
+      "git_blob": "f316c76c66e8d1ccd1c8d310434b6f754f7237e2"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/capacity-calibration/pf-review/review-forest-shared-current-fee-calibration.freeze.json",
+      "source": "/workspace/scratch/028fc82c1e64/forest-fee-review/review-forest-shared-current-fee-calibration.freeze.json",
+      "role": "unchanged final PF reviewer freeze",
+      "baseline_blob": null,
+      "bytes": 2221,
+      "LF": 51,
+      "CR": 0,
+      "sha256": "bfa90cd3c917b83f8340273ac3e2c7eeed74135ec56c61bfb6634ec1677ed13b",
+      "git_blob": "f2a06d1d5c16c401f2ada493dcc6e6e966d00db2"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/capacity-calibration/pf-review/sources/forest-shared-current-fee-calibration.v1.md",
+      "source": "/workspace/scratch/028fc82c1e64/forest-fee-review/sources/forest-shared-current-fee-calibration.v1.md",
+      "role": "unchanged historical PF review source; semantic reading scope retained in evidence",
+      "baseline_blob": null,
+      "bytes": 12939,
+      "LF": 255,
+      "CR": 0,
+      "sha256": "7b4500fbd7c3bd94c1c77d384bf9cbb2a486043f1a30d234697e9978c044d29b",
+      "git_blob": "2cbd398349f31e10382fe926bbf6c5c90b94af9c"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/capacity-calibration/pf-review/sources/forest-shared-current-fee-calibration.v1.freeze.json",
+      "source": "/workspace/scratch/028fc82c1e64/forest-fee-review/sources/forest-shared-current-fee-calibration.v1.freeze.json",
+      "role": "unchanged historical PF review source; semantic reading scope retained in evidence",
+      "baseline_blob": null,
+      "bytes": 736,
+      "LF": 12,
+      "CR": 0,
+      "sha256": "a9a18d92f6e10877a0b0a8bbc22239ae5cd59dd54e81ef47c61f73dce514675a",
+      "git_blob": "c9cf76e3b4ee8b3a13fe0bdae56c6c04faf84d7a"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/capacity-calibration/pf-review/sources/forest-shared-current-fee-calibration.v2.md",
+      "source": "/workspace/scratch/028fc82c1e64/forest-fee-review/sources/forest-shared-current-fee-calibration.v2.md",
+      "role": "unchanged historical PF review source; semantic reading scope retained in evidence",
+      "baseline_blob": null,
+      "bytes": 13072,
+      "LF": 255,
+      "CR": 0,
+      "sha256": "b87a65c6c320b8602178ae52a989252d8056e294949246ecc0bb2fe6454d87f8",
+      "git_blob": "d6d8126c7251c601663872f1b6f3963d10ee1783"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/capacity-calibration/pf-review/sources/forest-shared-current-fee-calibration.v2.freeze.json",
+      "source": "/workspace/scratch/028fc82c1e64/forest-fee-review/sources/forest-shared-current-fee-calibration.v2.freeze.json",
+      "role": "unchanged historical PF review source; semantic reading scope retained in evidence",
+      "baseline_blob": null,
+      "bytes": 653,
+      "LF": 11,
+      "CR": 0,
+      "sha256": "40a634be2967a47be618f9087d8f8b31dbfaebbc44f5fad1c14f831f8c775112",
+      "git_blob": "18a9e69c1c5f2d72972b2e675e6e05bbcb00b3e8"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/capacity-calibration/pf-review/sources/forest-shared-current-fee-calibration.author-v2.diff",
+      "source": "/workspace/scratch/028fc82c1e64/forest-fee-review/sources/forest-shared-current-fee-calibration.author-v2.diff",
+      "role": "unchanged historical PF review source; semantic reading scope retained in evidence",
+      "baseline_blob": null,
+      "bytes": 641,
+      "LF": 11,
+      "CR": 0,
+      "sha256": "73ec1490adbbcbb9df385e49d9e4b5a43dc2e2175b4222342d48139457c41c95",
+      "git_blob": "f316c76c66e8d1ccd1c8d310434b6f754f7237e2"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/capacity-calibration/pf-review/sources/shared-current-avoidance-affinity.published.md",
+      "source": "/workspace/scratch/028fc82c1e64/forest-fee-review/sources/shared-current-avoidance-affinity.published.md",
+      "role": "unchanged historical PF review source; semantic reading scope retained in evidence",
+      "baseline_blob": null,
+      "bytes": 21614,
+      "LF": 362,
+      "CR": 0,
+      "sha256": "0dce98dc5bc7e6174e3ba8b22f69d5aba3c743c474be4af007871c2b437b1e2f",
+      "git_blob": "f5c8ac9e0049df5933a22a5f29b71f324e213ddf"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/capacity-calibration/pf-review/sources/source-averaged-current-transfer.md",
+      "source": "/workspace/scratch/028fc82c1e64/forest-fee-review/sources/source-averaged-current-transfer.md",
+      "role": "unchanged historical PF review source; semantic reading scope retained in evidence",
+      "baseline_blob": null,
+      "bytes": 15186,
+      "LF": 217,
+      "CR": 0,
+      "sha256": "8eb5d5cb1df4ed449dda2c0c931a46aa248c3caed370317ec5019669bf97ed01",
+      "git_blob": "edbc0fe9b40466c788cbda2c66021c358ae8aa7a"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/capacity-calibration/pf-review/sources/native-thermal-response-and-even-remainder.md",
+      "source": "/workspace/scratch/028fc82c1e64/forest-fee-review/sources/native-thermal-response-and-even-remainder.md",
+      "role": "unchanged historical PF review source; semantic reading scope retained in evidence",
+      "baseline_blob": null,
+      "bytes": 26488,
+      "LF": 255,
+      "CR": 0,
+      "sha256": "36e8995c65b361241a4d6db18e98ffc9e1712a75f4f1ed8cd8a80b8421e8210e",
+      "git_blob": "4ecd4d23b52fc9326c8d4e9a282d04e1aca5e241"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/capacity-calibration/pf-review/sources/native-tree-potential-information-calibration.md",
+      "source": "/workspace/scratch/028fc82c1e64/forest-fee-review/sources/native-tree-potential-information-calibration.md",
+      "role": "unchanged historical PF review source; semantic reading scope retained in evidence",
+      "baseline_blob": null,
+      "bytes": 21218,
+      "LF": 220,
+      "CR": 0,
+      "sha256": "5caf253349c1dfb707baa153b26f5ffa84b89b4e1ab542ffdb2540f0c35c53eb",
+      "git_blob": "8a52acf6efb56a6af44759c9657bb9befb4802f7"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/capacity-calibration/pf-review/sources/positive-tree-full-prediction.v2.md",
+      "source": "/workspace/scratch/028fc82c1e64/forest-fee-review/sources/positive-tree-full-prediction.v2.md",
+      "role": "unchanged historical PF review source; semantic reading scope retained in evidence",
+      "baseline_blob": null,
+      "bytes": 13697,
+      "LF": 345,
+      "CR": 0,
+      "sha256": "a05e9e05ccf883e5600038d6b421a38c416e6f5afb92ea09cb144574d84a0d92",
+      "git_blob": "9a643e31e96cb9f5e1ea64836bf22223a6c0f35b"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/capacity-calibration/pf-review/sources/positive-tree-full-prediction.v2.freeze.json",
+      "source": "/workspace/scratch/028fc82c1e64/forest-fee-review/sources/positive-tree-full-prediction.v2.freeze.json",
+      "role": "unchanged historical PF review source; semantic reading scope retained in evidence",
+      "baseline_blob": null,
+      "bytes": 892,
+      "LF": 12,
+      "CR": 0,
+      "sha256": "384783f4ba1c6925f404ad943ab4de6478e76c222d7ecf12b0181727667750d7",
+      "git_blob": "a01ae7bcf86fa7cdd43f31ad54fa76ecdedfc39b"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/capacity-calibration/pf-review/sources/review-positive-tree-full-prediction.md",
+      "source": "/workspace/scratch/028fc82c1e64/forest-fee-review/sources/review-positive-tree-full-prediction.md",
+      "role": "unchanged historical PF review source; semantic reading scope retained in evidence",
+      "baseline_blob": null,
+      "bytes": 17924,
+      "LF": 265,
+      "CR": 0,
+      "sha256": "7e2127e0d914191c0a0c909e8846794b917bdba1f4b31bb0ae5071ad6790aea5",
+      "git_blob": "2e4a8bc42c375a84ca5afc6816702590eb0ccc43"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/capacity-calibration/pf-review/sources/current-hit-prediction.md",
+      "source": "/workspace/scratch/028fc82c1e64/forest-fee-review/sources/current-hit-prediction.md",
+      "role": "unchanged historical PF review source; semantic reading scope retained in evidence",
+      "baseline_blob": null,
+      "bytes": 23256,
+      "LF": 474,
+      "CR": 0,
+      "sha256": "d75ee9d401c23bdbf7189a3642e9bbc9fa2bf7f4db8860dbfbf0a10be8ab94cc",
+      "git_blob": "3c3876178ed92e47961d7ee0aaa6c2ab057ca9da"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/capacity-calibration/pf-review/sources/capacity-route-memo.md",
+      "source": "/workspace/scratch/028fc82c1e64/forest-fee-review/sources/capacity-route-memo.md",
+      "role": "unchanged historical PF review source; semantic reading scope retained in evidence",
+      "baseline_blob": null,
+      "bytes": 19203,
+      "LF": 297,
+      "CR": 0,
+      "sha256": "73a0c5edc8f2c357c8b89f2c09f562559989ededd08f5727c17fdcc24897caba",
+      "git_blob": "175f70f29ccc11d021430576a5a66307a9259903"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/forest-shared-current-fee-calibration.md",
+      "source": "/workspace/scratch/028fc82c1e64/averaged-transport-application/single-current-positive/forest-shared-current-fee-calibration.v2.md",
+      "role": "canonical PF proof equals exact independently reviewed v2",
+      "baseline_blob": null,
+      "bytes": 13072,
+      "LF": 255,
+      "CR": 0,
+      "sha256": "b87a65c6c320b8602178ae52a989252d8056e294949246ecc0bb2fe6454d87f8",
+      "git_blob": "d6d8126c7251c601663872f1b6f3963d10ee1783"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-forest-shared-current-fee-calibration.md",
+      "source": "/workspace/scratch/028fc82c1e64/forest-fee-review/review-forest-shared-current-fee-calibration.md",
+      "role": "canonical PF nonauthor review equals original frozen review",
+      "baseline_blob": null,
+      "bytes": 20813,
+      "LF": 285,
+      "CR": 0,
+      "sha256": "9d60c395c4c90eb07826416ca12f6e7c77261d2a8a38ed9693a6a303abf0e780",
+      "git_blob": "d3c2fe93ac6b30782d6ddb21bc3306005283c6f2"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/capacity-calibration/author/forest-shared-current-fee-calibration.md",
+      "source": "/workspace/scratch/028fc82c1e64/averaged-transport-application/single-current-positive/forest-shared-current-fee-calibration.md",
+      "role": "unchanged PF author version, freeze or complete one-sentence diff",
+      "baseline_blob": null,
+      "bytes": 12939,
+      "LF": 255,
+      "CR": 0,
+      "sha256": "7b4500fbd7c3bd94c1c77d384bf9cbb2a486043f1a30d234697e9978c044d29b",
+      "git_blob": "2cbd398349f31e10382fe926bbf6c5c90b94af9c"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/capacity-calibration/author/forest-shared-current-fee-calibration.freeze.json",
+      "source": "/workspace/scratch/028fc82c1e64/averaged-transport-application/single-current-positive/forest-shared-current-fee-calibration.freeze.json",
+      "role": "unchanged PF author version, freeze or complete one-sentence diff",
+      "baseline_blob": null,
+      "bytes": 736,
+      "LF": 12,
+      "CR": 0,
+      "sha256": "a9a18d92f6e10877a0b0a8bbc22239ae5cd59dd54e81ef47c61f73dce514675a",
+      "git_blob": "c9cf76e3b4ee8b3a13fe0bdae56c6c04faf84d7a"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/capacity-calibration/author/forest-shared-current-fee-calibration.v2.md",
+      "source": "/workspace/scratch/028fc82c1e64/averaged-transport-application/single-current-positive/forest-shared-current-fee-calibration.v2.md",
+      "role": "unchanged PF author version, freeze or complete one-sentence diff",
+      "baseline_blob": null,
+      "bytes": 13072,
+      "LF": 255,
+      "CR": 0,
+      "sha256": "b87a65c6c320b8602178ae52a989252d8056e294949246ecc0bb2fe6454d87f8",
+      "git_blob": "d6d8126c7251c601663872f1b6f3963d10ee1783"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/capacity-calibration/author/forest-shared-current-fee-calibration.v2.freeze.json",
+      "source": "/workspace/scratch/028fc82c1e64/averaged-transport-application/single-current-positive/forest-shared-current-fee-calibration.v2.freeze.json",
+      "role": "unchanged PF author version, freeze or complete one-sentence diff",
+      "baseline_blob": null,
+      "bytes": 653,
+      "LF": 11,
+      "CR": 0,
+      "sha256": "40a634be2967a47be618f9087d8f8b31dbfaebbc44f5fad1c14f831f8c775112",
+      "git_blob": "18a9e69c1c5f2d72972b2e675e6e05bbcb00b3e8"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/capacity-calibration/author/forest-shared-current-fee-calibration.v2.diff",
+      "source": "/workspace/scratch/028fc82c1e64/averaged-transport-application/single-current-positive/forest-shared-current-fee-calibration.v2.diff",
+      "role": "unchanged PF author version, freeze or complete one-sentence diff",
+      "baseline_blob": null,
+      "bytes": 641,
+      "LF": 11,
+      "CR": 0,
+      "sha256": "73ec1490adbbcbb9df385e49d9e4b5a43dc2e2175b4222342d48139457c41c95",
+      "git_blob": "f316c76c66e8d1ccd1c8d310434b6f754f7237e2"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/concurrent-batch90-capacity-intake.md",
+      "source": "/workspace/scratch/028fc82c1e64/ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/concurrent-batch90-capacity-intake.md",
+      "role": "root adoption, reading-scope or packet navigation; no new independent review vote",
+      "baseline_blob": null,
+      "bytes": 8425,
+      "LF": 111,
+      "CR": 0,
+      "sha256": "a387565d8a11cf332aad8ea9bba4fbc0358c09055f478b24d838a4c1cf23bd7e",
+      "git_blob": "5772d73beaa72eecc4e3abe095453cf18454a921"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/concurrent-batch90-capacity-intake.json",
+      "source": "/workspace/scratch/028fc82c1e64/ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/concurrent-batch90-capacity-intake.json",
+      "role": "root adoption, reading-scope or packet navigation; no new independent review vote",
+      "baseline_blob": null,
+      "bytes": 19005,
+      "LF": 421,
+      "CR": 0,
+      "sha256": "fe6acafce633d1ebeed7b68fb29d18f295906e2929ba3920f82833e002b7b4dc",
+      "git_blob": "e245ddbc8dee55985b77385c60f87316bef47d46"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/capacity-calibration/README.md",
+      "source": "/workspace/scratch/028fc82c1e64/ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/capacity-calibration/README.md",
+      "role": "root adoption, reading-scope or packet navigation; no new independent review vote",
+      "baseline_blob": null,
+      "bytes": 5370,
+      "LF": 40,
+      "CR": 0,
+      "sha256": "757e86aea9881677462e560542eabac566ebbcdf330fef040a466a0fbf832b7e",
+      "git_blob": "8ec115837c23fdf66a50e5350c08bd62791af8db"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/peer332-resolvent-intake/README.md",
+      "source": "/workspace/scratch/028fc82c1e64/ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/peer332-resolvent-intake/README.md",
+      "role": "root adoption, reading-scope or packet navigation; no new independent review vote",
+      "baseline_blob": null,
+      "bytes": 1044,
+      "LF": 7,
+      "CR": 0,
+      "sha256": "12c9c6b4ed0ae63a42749eee954306f44bf170ad6ec663228f292ef7d7533441",
+      "git_blob": "a729890b64b609984d03ebe6f3877c27b6f84659"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/positive-current-capacity-source-audit.md",
+      "source": "/workspace/scratch/028fc82c1e64/ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/positive-current-capacity-source-audit.md",
+      "role": "root adoption, reading-scope or packet navigation; no new independent review vote",
+      "baseline_blob": null,
+      "bytes": 10862,
+      "LF": 117,
+      "CR": 0,
+      "sha256": "696b92151f2a9250ae949af9f226b78f0285e93d4e814764f43fa24c150a03b1",
+      "git_blob": "1fe53dc327a0d6f55a6fc638ea38e07d601311d2"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/output/continuation-capacity-2026-10-08.md",
+      "source": "/workspace/scratch/028fc82c1e64/ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/output/continuation-capacity-2026-10-08.md",
+      "role": "root adoption, reading-scope or packet navigation; no new independent review vote",
+      "baseline_blob": null,
+      "bytes": 8142,
+      "LF": 122,
+      "CR": 0,
+      "sha256": "6c92038559f2134a68850d1c8fe7b632c3398fbde135ca5bd101a57c14e5f688",
+      "git_blob": "653fa68b13447a39cdab3c04aa1611502f30bfd5"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/ENTRY.md",
+      "source": "exact remote baseline 78f6b73a64659dce9db4ea8d816ecd09305727e4 plus one reversible insertion",
+      "role": "append-only in content via a single reversible insertion into current same-unit navigation",
+      "baseline_blob": "397c942295e3621ea23308800c3c72ddef8074b4",
+      "bytes": 77127,
+      "LF": 234,
+      "CR": 0,
+      "sha256": "2f3eb044e4650f1e16e0ed6e89a9b369799ab3cf0044acabf861fed28c299d27",
+      "git_blob": "7a757122504f62605684ce1b68896e35d4e53bb1"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/README.md",
+      "source": "exact remote baseline 78f6b73a64659dce9db4ea8d816ecd09305727e4 plus one reversible insertion",
+      "role": "append-only in content via a single reversible insertion into current same-unit navigation",
+      "baseline_blob": "65fcc7bc9a4ed526634a943b42fcaf696f1bc789",
+      "bytes": 266734,
+      "LF": 2666,
+      "CR": 0,
+      "sha256": "b3ea0d8c7783e2a6da5d19457777c4f5e4d7970ce934e26e9741b999d0504271",
+      "git_blob": "573e6b5b534660bdb399b5f676d2d6b7c0fad707"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/output/status.md",
+      "source": "exact remote baseline 78f6b73a64659dce9db4ea8d816ecd09305727e4 plus one reversible insertion",
+      "role": "append-only in content via a single reversible insertion into current same-unit navigation",
+      "baseline_blob": "04d646a0e8899a4c81f242496b568736556739e1",
+      "bytes": 402076,
+      "LF": 5322,
+      "CR": 0,
+      "sha256": "3c68bbf203634473d40ee5bd1daa7c7b7c23de8c742d79bc40a2c77074c83511",
+      "git_blob": "5675507408db8db91798b4872c41c73a6c43cee7"
+    }
+  ],
+  "manifest_identity": "Bound outside this JSON by the full final publication manifest and actual immutable Git blob readback."
+}

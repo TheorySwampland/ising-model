@@ -2,6 +2,16 @@
 
 第一阶段固定接续记录：[九个已发布批次与原始开放前沿](continuation-2026-10-07.md)；[逐批实际父提交、完整树核验和文件哈希](continuation-publication-2026-10-07.json)。[272d7a69 来源核查](../input/concurrent-refresh-272d7a69.md)和 [52d694c8 新批次核查](../input/concurrent-refresh-52d694c8.md)保留各自固定时间的来源及缺口。后续最新结果置于本页前端；以下历史状态与较旧待办以明确的后继证明为准。
 
+## CAP 接续：正边质量、实际容量与共同流费用
+
+[本批报告](../output/continuation-capacity-2026-10-08.md)与[采用审计](../input/positive-current-capacity-source-audit.md)采用五稿及四项完整非作者审查。PL/CI 合并一项，PC、PF、TH 各一项；前两项由同一审查者分别完成，共三位审查者。全部冻结版本、来源身份、代码和实际执行报告见[数据包](../input/capacity-calibration/README.md)。
+
+在旧 NT/TB 树族的原有序源法则下，[PL](../work/positive-leaf-mass-on-the-old-tree-family.md)给正边组件 \(T\) 的平均叶质量趋于 \(2+2\sqrt{1-1/b}\)，增广 \(C\) 的对应均值为 \(\chi=1+(1-1/b)L\)。[PC v2](../work/positive-tree-full-prediction.md)计算实际 covariance 容量：令 \(x=1/b\)，则 \(\chi^2E\operatorname{Cap}(T)\to1+3x+3x^2+3x\sqrt{1-x}\)，\(\chi^2E\operatorname{Cap}(C)\to1+7x+3x^2\)。二叉树容量比例趋于 \((13+3\sqrt2)/21>0\)。叶质量比例趋零不能直接用来否定这个平均容量比较。
+
+[PF v2](../work/forest-shared-current-fee-calibration.md)在均匀森林上证明 \(\mathcal D_C=(1-\operatorname{sech}J)\varepsilon_C\)，并由旧 cavity 公式校准 \(\delta\)、\(A-\delta\) 和费用常数。[CI](../work/single-positive-capacity-interface.md)保留原实际单流两访能量与完整 total-record 的二色分配；[TH](../work/thermal-capacity-attempt.md)证明所尝试的两次绝对源 Harnack 局部热响应下界在原临界 Gaussian 尺度上最终只能返回零。PL、PC、PF 的树族校准没有替代三维立方临界态。
+
+第90批已经发表的 SMC 定量质量／容量结果按[同期接入](../input/concurrent-batch90-capacity-intake.md)完整归属；其固定放大窗与 CI 原核心窗分别保留。ZA 与 SC/CP 的总费用满足 \(A-\delta=\varepsilon_{\rm ZA}+(\theta_T-\delta)\)，其中 \(0\le\theta_T-\delta\le\delta-\delta^2\)，但实际平均费用仍未支付。[CMG／自然平面接入](../input/peer332-resolvent-intake/positive-potential-resolvents-and-markov-boundary-intake.md)及[新 unit 入口刷新](../input/new-unit-current-navigation-2026-10-08.md)保留各自读取深度。[CP 的17件实际回读](../input/continuation-cp-publication-readback.json)随批归档。**固定正非高斯幅度及完整非高斯共形标度极限仍开放。**
+
 更新：2026-10-08 UTC，第90批采用原单电流 SMC 质量／容量下界和 ZA 真空接触预算，两稿均完整非作者审查；并入已正式独审的 CP 临界完整源传递后继。正概率质量已得，容量门槛与 Binder 下界仍可衰减；ZA 的核心平均消失未证。**原始联合问题尚未解决。** [来源](../input/single-current-mass-and-attachment-source-audit.md)、[第89批实际回执](../input/publication-batch89.json)。
 
 ## 最新目标推进：原单电流质量与真空接触预算

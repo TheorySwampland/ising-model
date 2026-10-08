@@ -1,0 +1,104 @@
+{
+  "schema": "ising333-pc-independent-review-freeze-v1",
+  "frozen_at_utc": "2026-10-08T20:13:16.370025+00:00",
+  "reviewer": "new_unit_intake",
+  "verdict": "PASS for PC v2 finite-tree theorem and stated scope, after one required normalized-prediction wording correction in v1.",
+  "independence": "One complete nonauthor PC v2 review. No pre-freeze PC derivation by reviewer. Prior PL/CI review remains separate and all its frozen reviewer files have unchanged byte hashes. No author helper or frozen PL checker executed.",
+  "version_correction": "Only body line 340 changed; all PC1-PC20 formulas unchanged. Raw E P(T) grows like K_b b^L/chi; normalized E[P(T)/V] vanishes like K_b/chi^2. Original v1 and its freeze retained.",
+  "reviewed_author_objects": [
+    {
+      "path": "/workspace/scratch/028fc82c1e64/averaged-transport-application/single-current-positive/positive-tree-full-prediction.md",
+      "bytes": 13673,
+      "raw_LF": 345,
+      "raw_CR": 0,
+      "sha256": "2e11acc3427a74d851651eb71c274e8445f412516c407f04390f09f53d59efe7",
+      "git_blob": "f3b549b529a5d0be0a6374e1e379decc2d0690f1"
+    },
+    {
+      "path": "/workspace/scratch/028fc82c1e64/averaged-transport-application/single-current-positive/positive-tree-full-prediction.v2.md",
+      "bytes": 13697,
+      "raw_LF": 345,
+      "raw_CR": 0,
+      "sha256": "a05e9e05ccf883e5600038d6b421a38c416e6f5afb92ea09cb144574d84a0d92",
+      "git_blob": "9a643e31e96cb9f5e1ea64836bf22223a6c0f35b"
+    }
+  ],
+  "mathematical_evidence": {
+    "total_graph_fixtures": 7,
+    "full_spin_graph_fixtures": 4,
+    "current_law_graph_fixtures": 21,
+    "total_connected_observed_sets": 91,
+    "total_conditional_spin_groups": 1344,
+    "total_ordered_source_pair_checks": 1365,
+    "total_off_path_support_patterns": 2154,
+    "all_passed": true
+  },
+  "identity_evidence_scope": "Separate 14-object source replay and 5 adopted remote file matches, plus preceding PL/CI frozen-object preservation; zero additional mathematical fixtures.",
+  "provenance": "Old NT/TB family, source law and TB12 connected-set Markov mechanism retained. New T/C weighted positive-support expectation and capacity coefficients checked. No whole-repository or literature priority claim.",
+  "reviewer_objects": [
+    {
+      "path": "/workspace/scratch/028fc82c1e64/positive-prediction-review/author-v1-v2.diff",
+      "bytes": 1676,
+      "raw_LF": 11,
+      "raw_CR": 0,
+      "sha256": "8e755c532c6c129415aa792bf20faad46d42651cd05034df56f3dc61c665de11",
+      "git_blob": "d5d84204971c8658338e46c94a054e093755e5c0"
+    },
+    {
+      "path": "/workspace/scratch/028fc82c1e64/positive-prediction-review/check_positive_prediction_independent.py",
+      "bytes": 15686,
+      "raw_LF": 364,
+      "raw_CR": 0,
+      "sha256": "58cb1dc543a6caf8655fac22976ec98e6ed4d124c892e3917491c48a5ea57fac",
+      "git_blob": "295bcb7588ba7ddc03a3185f46677c0628ccc674"
+    },
+    {
+      "path": "/workspace/scratch/028fc82c1e64/positive-prediction-review/identity-verification.json",
+      "bytes": 7048,
+      "raw_LF": 228,
+      "raw_CR": 0,
+      "sha256": "f665d513de76664110e6abdd9423b15e144cca1f8e141fd01436b5088bc4bbc3",
+      "git_blob": "9c194408eed0c1afd6e2cd5f96a0678e37cdbd35"
+    },
+    {
+      "path": "/workspace/scratch/028fc82c1e64/positive-prediction-review/positive-prediction-exact-report.json",
+      "bytes": 15780,
+      "raw_LF": 476,
+      "raw_CR": 0,
+      "sha256": "1d62688ff7a94f21ac250bbd18a8ba43e86f84b813cbdfc9c8622f3b88a7d243",
+      "git_blob": "01a44967f505331947549035d35a4956b040ca75"
+    },
+    {
+      "path": "/workspace/scratch/028fc82c1e64/positive-prediction-review/review-positive-tree-full-prediction.md",
+      "bytes": 17924,
+      "raw_LF": 265,
+      "raw_CR": 0,
+      "sha256": "7e2127e0d914191c0a0c909e8846794b917bdba1f4b31bb0ae5071ad6790aea5",
+      "git_blob": "2e4a8bc42c375a84ca5afc6816702590eb0ccc43"
+    },
+    {
+      "path": "/workspace/scratch/028fc82c1e64/positive-prediction-review/source-read-scope.json",
+      "bytes": 13276,
+      "raw_LF": 277,
+      "raw_CR": 0,
+      "sha256": "0a59a94f68a954b7a08ee72c1bd8c24e4149d1059866aebbe9928768fb1edfa9",
+      "git_blob": "a80b08376a09463dc2a752e25ae9d069c9eb7b88"
+    },
+    {
+      "path": "/workspace/scratch/028fc82c1e64/positive-prediction-review/source-strings.json",
+      "bytes": 199117,
+      "raw_LF": 288,
+      "raw_CR": 0,
+      "sha256": "99d505af270c026731beedb777d4f3d8b4f458a85aaad68178c7207d652428da",
+      "git_blob": "b88a7fbf028ab5e0c20b340e62e50a1c925288f4"
+    },
+    {
+      "path": "/workspace/scratch/028fc82c1e64/positive-prediction-review/verify_prediction_review_identities.py",
+      "bytes": 4181,
+      "raw_LF": 91,
+      "raw_CR": 0,
+      "sha256": "02b4b932c425166ceebe84ae21ab4e3db85f0d523fcb26f103d3cfc4c7b9b024",
+      "git_blob": "f676736eca136402e55d3d0ed72766e13f896a12"
+    }
+  ]
+}

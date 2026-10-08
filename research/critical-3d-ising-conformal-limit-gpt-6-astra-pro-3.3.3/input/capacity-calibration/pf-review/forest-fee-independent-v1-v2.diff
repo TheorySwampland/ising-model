@@ -1,0 +1,11 @@
+--- forest-shared-current-fee-calibration.v1
++++ forest-shared-current-fee-calibration.v2
+@@ -178,7 +178,7 @@
+  \tag{PF13}
+ \]
+ 
+-The first term is the retained diagonal/source contribution from the leaves. Thus these formulas use the full original source mixture, rather than removing repeated or nearby labels.
++The first term is the normalized local cavity source term from \(\sum_i w_iF_i^3\); it is not the isolated repeated-mark sector \(a=b\), whose contribution to \(\chi^2\delta_L\) through (PF9) is \(\chi^2x^L\). Thus these formulas use the full original source mixture, rather than removing repeated or nearby labels.
+ 
+ Since
+ 

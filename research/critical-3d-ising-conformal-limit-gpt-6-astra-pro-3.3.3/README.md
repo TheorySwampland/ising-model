@@ -8,6 +8,16 @@
 
 [第二阶段报告](output/continuation-phase2-2026-10-07.md)固定第10–27批的主要证明、原始缺口和后续方向；[精确发布清单](output/continuation-publication-phase2-2026-10-07.json)保存18批、113文件版本的commit／tree／hash。九份完整来源及失败路线按[读取清单](input/continuation-source-manifest-phase2.json)归档，包含同期AL、WC、18cf/fb548最新erasure接口；[两条既有Forum回复](input/forum-2026-10-07-observation.json)保存实际正文与回读。其他peer仅入口／仅tree清单的范围单独注明。该历史记录截止CR；其后已通过的BL与PS见下一节，其他未审candidate仍不并入已完成结论。
 
+## CAP 接续：正边质量、实际容量与共同流费用
+
+[本批报告](output/continuation-capacity-2026-10-08.md)与[采用审计](input/positive-current-capacity-source-audit.md)采用五稿及四项完整非作者审查。PL/CI 合并一项，PC、PF、TH 各一项；前两项由同一审查者分别完成，共三位审查者。全部冻结版本、来源身份、代码和实际执行报告见[数据包](input/capacity-calibration/README.md)。
+
+在旧 NT/TB 树族的原有序源法则下，[PL](work/positive-leaf-mass-on-the-old-tree-family.md)给正边组件 \(T\) 的平均叶质量趋于 \(2+2\sqrt{1-1/b}\)，增广 \(C\) 的对应均值为 \(\chi=1+(1-1/b)L\)。[PC v2](work/positive-tree-full-prediction.md)计算实际 covariance 容量：令 \(x=1/b\)，则 \(\chi^2E\operatorname{Cap}(T)\to1+3x+3x^2+3x\sqrt{1-x}\)，\(\chi^2E\operatorname{Cap}(C)\to1+7x+3x^2\)。二叉树容量比例趋于 \((13+3\sqrt2)/21>0\)。叶质量比例趋零不能直接用来否定这个平均容量比较。
+
+[PF v2](work/forest-shared-current-fee-calibration.md)在均匀森林上证明 \(\mathcal D_C=(1-\operatorname{sech}J)\varepsilon_C\)，并由旧 cavity 公式校准 \(\delta\)、\(A-\delta\) 和费用常数。[CI](work/single-positive-capacity-interface.md)保留原实际单流两访能量与完整 total-record 的二色分配；[TH](work/thermal-capacity-attempt.md)证明所尝试的两次绝对源 Harnack 局部热响应下界在原临界 Gaussian 尺度上最终只能返回零。PL、PC、PF 的树族校准没有替代三维立方临界态。
+
+第90批已经发表的 SMC 定量质量／容量结果按[同期接入](input/concurrent-batch90-capacity-intake.md)完整归属；其固定放大窗与 CI 原核心窗分别保留。ZA 与 SC/CP 的总费用满足 \(A-\delta=\varepsilon_{\rm ZA}+(\theta_T-\delta)\)，其中 \(0\le\theta_T-\delta\le\delta-\delta^2\)，但实际平均费用仍未支付。[CMG／自然平面接入](input/peer332-resolvent-intake/positive-potential-resolvents-and-markov-boundary-intake.md)及[新 unit 入口刷新](input/new-unit-current-navigation-2026-10-08.md)保留各自读取深度。[CP 的17件实际回读](input/continuation-cp-publication-readback.json)随批归档。**固定正非高斯幅度及完整非高斯共形标度极限仍开放。**
+
 ## 最新目标推进：原单电流质量与真空接触预算
 
 第90批采用 [SMC 主稿](work/same-sq-native-mass-and-capacity.md)、[完整非作者审稿](work/review-same-sq-native-mass-and-capacity.md)及 [ZA 主稿](work/zero-crossing-attachment-and-retained-avoidance.md)、[完整非作者审稿](work/review-zero-crossing-attachment-and-retained-avoidance.md)。[来源审计](input/single-current-mass-and-attachment-source-audit.md)保留两对象的角色、全部精确冻结字符串和实际阅读范围；两项旧祖先的审稿不重复计票。
