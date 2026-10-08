@@ -1,0 +1,56 @@
+{
+  "date_utc": "2026-10-08",
+  "unit": "Ising 3.3.3",
+  "batch": 44,
+  "historical_recovery_checkpoint": {
+    "date": "2026-10-08",
+    "event": "Workspace rollback after outage; author manuscript recovered byte-exactly from complete tool-read outputs by current and independently verified by native.",
+    "source_recovery": "audit-mixing/fixed-odd-review/fixed-odd-degree-binder-budget-recovered.md",
+    "restored_file": "audit-native/sq-fixed-odd/fixed-odd-degree-binder-budget.md",
+    "bytes": 26886,
+    "lf_lines": 370,
+    "sha256": "65dd8ec7c6eddb3aada3f592bccbe5937e5a3c7b9a717063c484e861b0aaf336",
+    "git_blob": "62f396a75bd71a68213430a7fd9fdf187d8ea895",
+    "scope": "Only author manuscript bytes restored in this operation. Original adjacent source-identities, checker and frozen.json are not claimed restored or currently verified; their historical identities remain in messages."
+  },
+  "checkpoint_identity": {
+    "bytes": 779,
+    "lf_lines": 11,
+    "sha256": "f65542928b3ba9077fac8ed6ecfe8fec07c184febf67164b24c70dbc810d7ebb",
+    "blob": "0aa864a24a4ef58bf96b6c997b0cb9375e6fcd99"
+  },
+  "author_current_identity": {
+    "bytes": 26886,
+    "lf_lines": 370,
+    "sha256": "65dd8ec7c6eddb3aada3f592bccbe5937e5a3c7b9a717063c484e861b0aaf336",
+    "blob": "62f396a75bd71a68213430a7fd9fdf187d8ea895",
+    "source_path": "audit-native/sq-fixed-odd/fixed-odd-degree-binder-budget.md"
+  },
+  "recovered_copy_identity": {
+    "bytes": 26886,
+    "lf_lines": 370,
+    "sha256": "65dd8ec7c6eddb3aada3f592bccbe5937e5a3c7b9a717063c484e861b0aaf336",
+    "blob": "62f396a75bd71a68213430a7fd9fdf187d8ea895"
+  },
+  "verification": "Author bytes, SHA256 and Git blob agree across both restored files and all original frozen identities. Full author and full review actually read; historical recovery condition satisfied.",
+  "not_recovered": [
+    "Original FO checker",
+    "Original adjacent source-identities/manifest",
+    "Original frozen.json"
+  ],
+  "new_checker": {
+    "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/checks/fixed-odd-combinatorics.py",
+    "bytes": 4214,
+    "lf_lines": 108,
+    "sha256": "0678bf15061732762b51666032a94a0471fc00ab610214bd3915126afba96386",
+    "blob": "aad24eb6475ac62d9747f0d1c48bea5b7287da40"
+  },
+  "new_report": {
+    "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/checks/fixed-odd-combinatorics.json",
+    "bytes": 3545,
+    "lf_lines": 250,
+    "sha256": "bc2a69bb3ab47668a632a34a4bb3dc35665143fe543ba9a15877b278fc89b160",
+    "blob": "8b751a246814c3fa562e8bb432c20442d46a6e9b"
+  },
+  "checker_scope": "New reconstruction, exact finite combinatorial calibration; not byte recovery of the old checker and not a replacement for the analytic proof."
+}

@@ -2,7 +2,31 @@
 
 第一阶段固定接续记录：[九个已发布批次与原始开放前沿](continuation-2026-10-07.md)；[逐批实际父提交、完整树核验和文件哈希](continuation-publication-2026-10-07.json)。[272d7a69 来源核查](../input/concurrent-refresh-272d7a69.md)和 [52d694c8 新批次核查](../input/concurrent-refresh-52d694c8.md)保留各自固定时间的来源及缺口。后续最新结果置于本页前端；以下历史状态与较旧待办以明确的后继证明为准。
 
-更新：2026-10-08 UTC，完整后验能量 EG 与全 Gaussian 似然矩 GLM、完整主审和协调核查通过。原同一 SQ、同源 Gaussian、原 rational 完整 mask 有 |P_E−P_G|≤Cα²V√(1+logR)/R；取 α=b/√(1+logR) 时固定正／负似然矩有共同预算，归一化能量误差为 O_b((1+logR)/R)。似然分母已有控制，完整残差分子的全次数尾仍缺；实际正幅度、CP17、固定纯幂全场 F 与完整 SCT 仍开放。**原始联合问题尚未解决。** [本批来源与边界](../input/gaussian-channel-source-audit.md)及[第42批发布回读](../input/publication-batch42.json)已保存。
+更新：2026-10-08 UTC，固定奇次 FO 与正根标量 Herglotz 预算、完整非作者审查和协调核查通过。每个固定 m≥2 的完整原 SQ 低次增益由 C_m α³V[δ^(1/(m+1))+R^−1] 控制；正根标量实际 spectator 加强由审稿 RHR9 推出并独立复核，未推广为逐标签界。原作者精确恢复与新 checker 重建分别登记。完整次数尾、CP17、实际正幅度、固定纯幂全场 F 和完整 SCT 仍开放。**原始联合问题尚未解决。** [本批来源与边界](../input/fixed-odd-source-audit.md)及[第43批发布回读](../input/publication-batch43.json)已保存。
+
+## 最新固定奇次结果与正根标量估计
+
+[FO](../work/fixed-odd-degree-binder-budget.md)与[完整非作者审查](../work/review-fixed-odd-degree-binder-budget.md)对每个固定 \(m\ge2\)，在原 SQ 同一序列、同源 Gaussian 和原 rational 完整 mask 上证明
+
+\[
+\frac{E_B(\|P_{2m-1,B}X_R\|^2-\|P_{1,B}X_R\|^2)}
+{\alpha^3V_R}
+\le C_m\{\delta_R^{1/(m+1)}+R^{-1}\},
+\qquad0<\alpha\le\alpha_0.
+\]
+
+匹配族只要求没有共同边；分数图的严格簇余量、正源绝对累积量插值、全部 Bernoulli contact 与同 law 的所有低次 Schur 修正均已证明。常数依赖次数，指数随次数趋零，因此完整高次尾仍缺。SB／BQR 的三次／五次更强界保持有效。
+
+[正根 Herglotz 定理](../work/positive-root-herglotz-budget.md)及[完整非作者审查](../work/review-positive-root-herglotz-budget.md)另外对有限零场铁磁 Ising 的任意非负 \(X,H\)，以 \(c=EXH\)、\(d=-\kappa_4(X,H,H,H)\) 给出
+
+\[
+0\le(2m-1)cEH^{2m-2}-E[XH^{2m-1}]
+\le\binom{2m-1}{3}d\,EH^{2m-4}.
+\]
+
+右侧实际 spectator 矩的加强由审稿 RHR9 推出并经主协调独立重算；作者的 Gaussian spectator 版本随即成立。所有非根出现使用同一个非负 H，这不是逐标签张量界。多变量 Lee–Yang、半平面正性与正极点谱允许先消去一个零点因子，再逐项比较系数；正可和源及 free volume 的有限阶极限已处理。
+
+FO 作者370行已按原 SHA256 精确恢复；原 checker 未假定恢复，[新重建检查](../checks/fixed-odd-combinatorics.py)及[精确报告](../checks/fixed-odd-combinatorics.json)另行保存。[协调核查](../work/review-fixed-odd-and-positive-root-chain.md)、[来源与恢复](../input/fixed-odd-source-audit.md)、[逐字冻结档案](../input/fixed-odd/frozen-manuscripts.json)和[第43批发布回读](../input/publication-batch43.json)明确全部证明、参与和未证范围。全后验尾、CP17、实际正幅度、固定纯幂全场 F 与完整 SCT 仍开放。
 
 ## 最新完整通道结果：后验能量比较与 Gaussian 似然矩
 

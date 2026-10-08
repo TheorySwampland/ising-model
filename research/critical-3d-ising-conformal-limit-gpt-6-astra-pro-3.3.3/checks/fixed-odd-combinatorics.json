@@ -1,0 +1,250 @@
+{
+  "date_utc": "2026-10-08",
+  "unit": "Ising 3.3.3",
+  "status": "New exact checker reconstruction; historical checker bytes unavailable.",
+  "scope": "Finite combinatorial calibration only; general theorem is proved in FO4-FO31.",
+  "partition_checks": [
+    {
+      "m": 2,
+      "formal_labels": 4,
+      "even_partition_count": 4,
+      "safe_constant": 4,
+      "pure_pair_groups": 1,
+      "all_group_coefficients_zero": true
+    },
+    {
+      "m": 3,
+      "formal_labels": 6,
+      "even_partition_count": 31,
+      "safe_constant": 46,
+      "pure_pair_groups": 4,
+      "all_group_coefficients_zero": true
+    },
+    {
+      "m": 4,
+      "formal_labels": 8,
+      "even_partition_count": 379,
+      "safe_constant": 1114,
+      "pure_pair_groups": 31,
+      "all_group_coefficients_zero": true
+    },
+    {
+      "m": 5,
+      "formal_labels": 10,
+      "even_partition_count": 6556,
+      "safe_constant": 46246,
+      "pure_pair_groups": 379,
+      "all_group_coefficients_zero": true
+    }
+  ],
+  "petersen": {
+    "vertices": 10,
+    "edges": 15,
+    "perfect_matchings": 6,
+    "pairwise_intersecting": true,
+    "common_edge_intersection_empty": true,
+    "fractional_edge_weight": "2/3",
+    "weighted_vertex_degree": "2",
+    "integrability_power": "11/10",
+    "nontrivial_vertex_subsets": 1013,
+    "minimum_cluster_margin": "19/10",
+    "minimizing_subsets": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        4
+      ],
+      [
+        0,
+        5
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        1,
+        6
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        2,
+        7
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        3,
+        8
+      ],
+      [
+        4,
+        9
+      ],
+      [
+        5,
+        7
+      ],
+      [
+        5,
+        8
+      ],
+      [
+        6,
+        8
+      ],
+      [
+        6,
+        9
+      ],
+      [
+        7,
+        9
+      ]
+    ],
+    "matching_edge_sets": [
+      [
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          4,
+          9
+        ],
+        [
+          5,
+          7
+        ],
+        [
+          6,
+          8
+        ]
+      ],
+      [
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          7
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          5,
+          8
+        ],
+        [
+          6,
+          9
+        ]
+      ],
+      [
+        [
+          0,
+          4
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          3,
+          8
+        ],
+        [
+          5,
+          7
+        ],
+        [
+          6,
+          9
+        ]
+      ],
+      [
+        [
+          0,
+          4
+        ],
+        [
+          1,
+          6
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          5,
+          8
+        ],
+        [
+          7,
+          9
+        ]
+      ],
+      [
+        [
+          0,
+          5
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          6,
+          8
+        ],
+        [
+          7,
+          9
+        ]
+      ],
+      [
+        [
+          0,
+          5
+        ],
+        [
+          1,
+          6
+        ],
+        [
+          2,
+          7
+        ],
+        [
+          3,
+          8
+        ],
+        [
+          4,
+          9
+        ]
+      ]
+    ]
+  },
+  "proof_dependence": false,
+  "not_an_ising_counterexample": true
+}

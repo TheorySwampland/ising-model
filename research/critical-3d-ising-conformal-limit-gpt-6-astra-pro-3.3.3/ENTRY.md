@@ -14,6 +14,8 @@
 
 ### 补充背景
 
+2026-10-08 UTC [固定奇次 FO](work/fixed-odd-degree-binder-budget.md)与[正根标量 Herglotz 估计](work/positive-root-herglotz-budget.md)及完整非作者审查通过。原 SQ 同一列表、同源 Gaussian、原 rational 完整 mask 对每个固定 m≥2、全部 0<α≤α0 有完整 ≤2m−1 次增益／(α³V)≤C_m[δ^(1/(m+1))+R^−1]；m 不随尺度增长。正根标量审稿另证明 J_m≤binom(2m−1,3)d EH^(2m−4)，经协调独立重算，所有非根出现仍为同一非负 H。[完整来源、恢复与边界](input/fixed-odd-source-audit.md)明确 FO 作者370行精确恢复、旧 checker 未假定恢复、新检查另存；[第43批实际发布回读](input/publication-batch43.json)已归档。完整次数尾、CP17、实际正幅度、F与SCT仍开放。
+
 2026-10-08 UTC [完整后验能量 EG](work/complete-posterior-energy-comparison.md)与[全 Gaussian 似然矩 GLM](work/gaussian-likelihood-moment-budget.md)及完整审查通过：同一原始 spin prior、全部 erasure／Gaussian 微观记录，正 spin-linear target 的能量差有限双侧受原 covariance-square 预算控制。原SQ、原Gaussian、原rational mask进一步有 |P_E−P_G|≤Cα²V√(1+logR)/R；α=b/√(1+logR)同时给固定正／负似然矩一致控制及 α³V 归一误差 O_b((1+logR)/R)。[审查与来源](input/gaussian-channel-source-audit.md)保留作者参与边界、准确primary读取及所有有限→无限极限；[第42批发布回读](input/publication-batch42.json)已归档。完整残差分子的次数尾、CP17、实际正幅度、F和SCT仍开放。
 
 2026-10-08 UTC [同一 SQ 完整五次 BQR](work/square-root-scale-binder-quintic.md)与[新的完整非作者审稿](work/review-square-root-scale-binder-quintic.md)通过：原同源 Gaussian、原完整 rational mask 的≤5相对≤1增益／(α³V)≤C[δ^(2/3)+α²δ^(2/3)(1+log(1/δ))+R⁻¹]，同一SQ、全部0<α≤α₀；完整三次消去和全部Bernoulli重复指标保留。peer BR的先公开三次结果与SQ假设蕴含明确记录。[来源及恢复](input/sq-quintic-source-audit.md)区分公开40/41批的30文件精确恢复和旧未发布BQ的新重建／新审查；[第41批发布回读](input/publication-batch41.json)已归档。全posterior尾、CP17、正幅度、F与SCT仍开放。

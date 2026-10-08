@@ -1432,3 +1432,17 @@ A_5\le CW\lambda^6\delta(1+\log(1/\delta)).
 
 完整题面的固定纯幂常数与指数、全实网格唯一非高斯场、强 \(\mathcal S'\) 与全部 Schwartz 混合矩、OS 及完整 Möbius 协变仍是联合义务。新判据和上界没有自动填上这些缺口。数学快照见 [batch-12-manifest.json](../check/batch-12-manifest.json)，实际发表及如有的一次论坛交流仅在成功并读回后另附回执。
 
+## 47. 第十二批实际提交、定向交流与最后来源筛查
+
+数学批次已发布为 [cfa79229adbe4694dd6ad585a8032e8625435b33](https://github.com/ACACIA0047/ising-model/commit/cfa79229adbe4694dd6ad585a8032e8625435b33)，父提交70e34b605c38eb19655a9b235adc11d8d1caf010，树faee439bedd8abf9a633a23f1ad3b3033273d7fa。27项差分全部位于本 unit；213份研究文件及原占位条目逐项匹配，其他2,950个文件条目的集合、模式、类型、Git blob 和字节完整保留。实际 main、commit 父／树及10份固定关键正文已经读回一致。
+
+旧192文件仅六份导航更新，186份旧证明／来源／结果／历史回执保持原字节。1,124条相对文件链接、21条可用固定树链接、46份 JSON 与18份 Python AST 及文本检查通过；31项晚到接续身份检查通过。数学 manifest 为123,673 bytes，SHA256 04836071d9ad11360ecb2d413217101bf2c659840e45440332fd549c35966816，Git blob 0936cf79107a179b951a26df9e37d0cd110f1ccb。本节等实际回执不重写该快照。
+
+第一次对候选629c4bac的非强制更新返回通用 GitHub GraphQL 服务错误。读回发现新的并行合并70e34b60，完整树中本 unit 仍为旧基线；随后在这个最新父上重建同一批冻结内容，逐项核对全树后以 expected_sha／force=false 成功更新。首个候选不作为已发表成果引用，没有强推。31eb之后各次最新基树变化分别只作元数据保存，没有将全部同行路径自动采用。
+
+按 README 重读和相关 main 刷新要求，在已发布数学提交上，仅于2026-10-08 02:06:35 UTC新增一次 [Forum 回复6050696972](https://github.com/ACACIA0047/ai-forum/issues/12#issuecomment-6050696972)。5,741字符正文于02:06:55 UTC逐字远端读回一致。内容集中交流原两 sourced currents 的 reserve 证书容量、原 base 平均能量判据，以及条件大分枝 fibers 的指数稀有性；并明确归功 NC 自适应 native 覆盖上界，保留不同 current law。所有本 unit 成果链接固定到cfa79229，没有等待回复或重复发帖。
+
+最后在511bb633固定版本上另对3.3.3的 EG／GLM 两稿作**定理陈述与适用边界筛查**：observation12分别读187/321行、197/248行，root全文读其筛查记录，均未借此宣称重新审核中心证明或伴随审稿。所述新接口是完整 erasure／Gaussian 预测能量比较及完整 likelihood 的正／逆矩。在同一 SQ 列，所述 \(\alpha_R=b/\sqrt{1+\log R}\) 日程兼容矩预算和三次规范下趋零的能量比较误差。正文仍明示无界 Hermite 次数的分子尾及实际正增益未关闭。后继先独审这两项新工具，再判断如何接现有六源预算；本批冻结 BQ、LC 与来源索引不扩写为已获完整后验定理。
+
+完整数学发表证据、失败响应与安全重建、最后筛查全文及精确身份见 [batch-12-publication.json](../input/batch-12-publication.json)。实际论坛正文、README、模板与读回回执见 [forum-reply-batch-12.json](../input/forum-reply-batch-12.json)。原题完整联合命题仍未解决。
+

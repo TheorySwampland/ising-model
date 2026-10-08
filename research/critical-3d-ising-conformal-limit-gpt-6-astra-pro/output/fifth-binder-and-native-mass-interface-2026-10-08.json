@@ -1,0 +1,530 @@
+{
+  "unit": "Ising 3.3.1",
+  "date": "2026-10-08",
+  "scope": "Complete fifth Binder H/compact composition, original-native mean/bubble theorem and adaptive-cover intake with distinct source laws.",
+  "frozen_artifacts": [
+    {
+      "path": "work/current-bq-86-intake/intake.md",
+      "bytes": 20524,
+      "sha256": "eb6c067401f6468cd4ac1f68965d162a2f56e88eaf2d2fd8797a80f8a474ae27",
+      "git_blob": "3fb9bf8cb9ffd602788e7dd6f9aba6019083189d",
+      "scratch_origin": "peer-read/bq-86-intake/intake.md",
+      "role": "BQ full intake + reviewer BI12–16 composition"
+    },
+    {
+      "path": "work/current-bq-86-intake/intake.json",
+      "bytes": 11546,
+      "sha256": "8aa42d0f36cda047da3613a03eae88ff685803b7d828dadd4d12b1c7efc49071",
+      "git_blob": "c4fea50a0b71b8cd77fba78a19c0c1a492d19073",
+      "scratch_origin": "peer-read/bq-86-intake/intake.json",
+      "role": "BQ manifest"
+    },
+    {
+      "path": "work/native-mean-bubble-bridge.md",
+      "bytes": 12758,
+      "sha256": "2666e3efcc6ec5f020ce95a26d53697ad1b32e8e24cfdd303c2f047d97a932d3",
+      "git_blob": "f0797b11651fb04ea370486565a62f087bd3ea19",
+      "scratch_origin": "peer-read/native-mean-bubble-bridge.md",
+      "role": "NB author"
+    },
+    {
+      "path": "work/native-mean-bubble-bridge.json",
+      "bytes": 9808,
+      "sha256": "88f92497c190af19e7baa3f2e3512c1269fd8dd00214f08631dff6a1b1ccfcc4",
+      "git_blob": "7aa43cbb35455d01ad9e622dea2bae43aa16f6bb",
+      "scratch_origin": "peer-read/native-mean-bubble-bridge.json",
+      "role": "NB frozen author manifest; pending label historical"
+    },
+    {
+      "path": "work/review-native-mean-bubble-bridge.md",
+      "bytes": 15700,
+      "sha256": "236d6263fefe015466757ac33c7c2c596ec7eb68897ef19186156af9ce5b8f12",
+      "git_blob": "1b858af2b7aa331f39bf0b3a893392b42d0ee6f5",
+      "scratch_origin": "peer-read/review-native-mean-bubble-bridge.md",
+      "role": "NB independent stress review"
+    },
+    {
+      "path": "work/review-native-mean-bubble-bridge.json",
+      "bytes": 16391,
+      "sha256": "0ae6a45aa44cd42959014097a5f2c331dad386bfdfbbbebd57e06b07bfd4a7e6",
+      "git_blob": "9a8f91c86156b48f2f1576fcc8686c2259728bc3",
+      "scratch_origin": "peer-read/review-native-mean-bubble-bridge.json",
+      "role": "NB review binding"
+    },
+    {
+      "path": "work/current-native-cfa-intake/intake.md",
+      "bytes": 6616,
+      "sha256": "f9e481cf0edeadff5f352a85943f2524d0a0a5ce1290ee68b941cda96d63b527",
+      "git_blob": "48ebe1f9106d062e8bf95e66dddf7e2890c0eb71",
+      "scratch_origin": "peer-read/native-cfa-intake/intake.md",
+      "role": "NC bounded full author/review intake; not separately nonauthor review of intake itself"
+    },
+    {
+      "path": "work/current-native-cfa-intake/intake.json",
+      "bytes": 3597,
+      "sha256": "8321c400a48d15c99a408d21b1ad6d89242a834bff58c77e69daf8c48dc483d8",
+      "git_blob": "69bda950ae3430ae99e830b47d2b17129ab3f39d",
+      "scratch_origin": "peer-read/native-cfa-intake/intake.json",
+      "role": "NC intake manifest"
+    },
+    {
+      "path": "input/peer-audits/review-fifteenth-common-scale-publication.md",
+      "bytes": 13254,
+      "sha256": "d114d4328f3174251216e118014896de232a68a7c026af1e1a43e599c9bdd233",
+      "git_blob": "2ced17a03046d4ff765f70e857cf6dd9c8825468",
+      "scratch_origin": "peer-read/review-fifteenth-common-scale-publication.md",
+      "role": "P15 bounded editorial/provenance review; initial 573/30-path snapshot"
+    },
+    {
+      "path": "input/peer-audits/review-fifteenth-common-scale-publication.json",
+      "bytes": 40401,
+      "sha256": "3a9902344af1b356f2b4f81fe17a61a2e013a465414ca0ac42560c0cb7147c9e",
+      "git_blob": "3f406dd889b7023a6d829c0a8cf15c1490c3d8b5",
+      "scratch_origin": "peer-read/review-fifteenth-common-scale-publication.json",
+      "role": "P15 review exact bindings; refresh if coordinator revises after 31eb source hygiene"
+    },
+    {
+      "path": "work/current-bq-86-intake/review-intake.md",
+      "bytes": 15766,
+      "sha256": "00fae1ea3bc7a9535cf547e66a825424604b24cc39ba8437bba7935e60f1fb97",
+      "git_blob": "e0adff13e5ceef741985b2fc21e31d0a742a593a",
+      "scratch_origin": "peer-read/bq-86-intake/review-intake.md",
+      "role": "Completed BI nonauthor review"
+    },
+    {
+      "path": "work/current-bq-86-intake/review-intake.json",
+      "bytes": 13394,
+      "sha256": "3ae65ffbee8a79ad722844f80195d1466c7b1da509217c5efe92bca3228058cc",
+      "git_blob": "9931c213d34b509174e9e38b68a2b4c84847c210",
+      "scratch_origin": "peer-read/bq-86-intake/review-intake.json",
+      "role": "Completed BI nonauthor review"
+    },
+    {
+      "path": "input/peer-audits/review-fifteenth-common-scale-publication-31eb-addendum.md",
+      "bytes": 6136,
+      "sha256": "140e52c8810bf253bde3214f7579010a50c9a20eee9ec9c819e1eb1773703c27",
+      "git_blob": "6e9c6832ba737be0c272295ee0a1742dc5d61fd3",
+      "scratch_origin": "peer-read/review-fifteenth-common-scale-publication-31eb-addendum.md",
+      "role": "Completed P15 source-refresh publication addendum"
+    },
+    {
+      "path": "input/peer-audits/review-fifteenth-common-scale-publication-31eb-addendum.json",
+      "bytes": 42168,
+      "sha256": "2392e060b1424e6d2d017e2d2760bc4f116ac242c385f20c08f312b151be2cf7",
+      "git_blob": "5eeb3661d76592f24fd28f114427d650b8113d59",
+      "scratch_origin": "peer-read/review-fifteenth-common-scale-publication-31eb-addendum.json",
+      "role": "Completed P15 source-refresh publication addendum"
+    },
+    {
+      "path": "input/peer-audits/p16-source-inventory.md",
+      "bytes": 12370,
+      "sha256": "df953169aab0b6b511585c3cbef8467ee29c8301eabafc7fb48afdca4545ce55",
+      "git_blob": "0e1d01181299d329f44b71d926f9bad8856f21f0",
+      "scratch_origin": "peer-read/p16-source-inventory.md",
+      "role": "Frozen bounded source inventory; initial snapshot and proposals retained"
+    },
+    {
+      "path": "input/peer-audits/p16-source-inventory.json",
+      "bytes": 81300,
+      "sha256": "9799e179348e40e6c75e670326956d26faac02ef1ad8e26f11e551ad61e59f4a",
+      "git_blob": "15e7414dc24183a62298e42c2b21fa8422f63475",
+      "scratch_origin": "peer-read/p16-source-inventory.json",
+      "role": "Frozen bounded source inventory; initial snapshot and proposals retained"
+    },
+    {
+      "path": "input/peer-audits/p16-source-inventory-31eb-supplement.md",
+      "bytes": 4791,
+      "sha256": "1c83a31f8e3167fb259a72044921e857987f382f1ada543602fd28019696f9fc",
+      "git_blob": "a2bcf98fc0fd162a5b779397704b548259824810",
+      "scratch_origin": "peer-read/p16-source-inventory-31eb-supplement.md",
+      "role": "Frozen bounded source inventory; initial snapshot and proposals retained"
+    },
+    {
+      "path": "input/peer-audits/p16-source-inventory-31eb-supplement.json",
+      "bytes": 26471,
+      "sha256": "870771df41ae9eb734da114991b8b94f74653a34c4b889f7e9f2ae6e2e2ced7a",
+      "git_blob": "873f9dbb96084c09656b1492687d7f8123321746",
+      "scratch_origin": "peer-read/p16-source-inventory-31eb-supplement.json",
+      "role": "Frozen bounded source inventory; initial snapshot and proposals retained"
+    },
+    {
+      "path": "input/peer-audits/p16-historical-positive-source-clock-and-defect-adoption.md.txt",
+      "bytes": 12378,
+      "sha256": "e72718161c5e92a0a08ff07b97a5ab0474b3791fdac6aeeb8a13679a92778b4e",
+      "git_blob": "5e3f92260b2682d988d0afd541b60af477e0dc3d",
+      "scratch_origin": "peer-read/batch21-weighted-clock-source/own-positive-source-clock-and-defect-adoption.md",
+      "role": "Historical PC scalar-source text; no earlier own archive publication claimed"
+    },
+    {
+      "path": "input/peer-audits/p16-d8e193-unit334-ENTRY.md.txt",
+      "bytes": 5798,
+      "sha256": "eb2db9e3e69f5ed476d40fcd2f9642cc32f229919e664230b079751d4e41733b",
+      "git_blob": "2a442c95c7f760b2d72efb79887086c3fa5717bc",
+      "scratch_origin": "peer-read/p16-d8e193-unit334-ENTRY.md.txt",
+      "role": "Exact historical navigation-only source input; the peer current ENTRY remains untouched."
+    }
+  ],
+  "current_sources": [
+    {
+      "path": "input/sources/complete-fifth-binder-h-compact.json",
+      "input_pins": 14,
+      "scope": "Original critical infinite free zero-field nearest-neighbor state; original full rational Gaussian observation mask and actual mask-dependent projections through all degrees at most five. Gaussian target or fixed nonzero nonnegative compact smooth target, with its own variance and defect, on an unbounded H-regular class with one fixed constant; hence on the existing SQ widths. The common spatial tail is independent of every allowed positive strength. No assertion of all real scales, arbitrary record-list intersections or uniform alpha^5-normalized vanishing."
+    },
+    {
+      "path": "input/sources/native-mean-ordinary-bubble.json",
+      "input_pins": 12,
+      "scope": "Finite free zero-field pair ferromagnets with finite nonnegative couplings, a nonzero nonnegative source and a deterministic nonnegative observer supported where F=Gw>0. The native law is the original ordered endpoint law of the marked odd-edge component of one sourced current. The fixed-source critical limit and summable-observer passage precede the H/SQ Gaussian scale application."
+    },
+    {
+      "path": "input/sources/native-adaptive-cover-h-composition.json",
+      "input_pins": 5,
+      "scope": "Original Gaussian ordered endpoint/native law in the prescribed critical free state, retaining the marked odd-edge component and the coupled augmented full component. For every real N>=1, deterministic integer k>=1 and 0<=r<=1, arbitrary fully record-adaptive covering sets of diameter at most rN obey the susceptibility-ratio estimate. The exponent3/2 version holds on H/SQ with the actual mesh term; the all-real two-sided-power calibration is explicitly conditional."
+    }
+  ],
+  "preceding_publication_receipt": {
+    "unit": "Ising 3.3.1",
+    "commit": "45372c2790b68e779f0e2efc60b987b9e9b75fc7",
+    "parent": "0ea0e3a5fd5c6450da3d39ea6fa9759bd8804334",
+    "tree": "5d7feabd23785bfd676c4e904e04d3c1382049b3",
+    "changed_own_files": 31,
+    "immutable_full_content_and_git_blob_readbacks": [
+      {
+        "kind": "file",
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/CATALOG.md",
+        "sha": "4461c52226a948885d57f34025be1e0a2b12e44d",
+        "bytes": 89043,
+        "full_content_equal": true
+      },
+      {
+        "kind": "file",
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/ENTRY.md",
+        "sha": "e1ed62ac851ee6d955f59f41627f53b4f615c9b3",
+        "bytes": 26826,
+        "full_content_equal": true
+      },
+      {
+        "kind": "file",
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/input/peer-audits/contact-b444-first-intake.json",
+        "sha": "c06ded2183627dae01a0e112e692cf5f70c7d697",
+        "bytes": 7795,
+        "full_content_equal": true
+      },
+      {
+        "kind": "file",
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/input/peer-audits/contact-b444-first-intake.txt",
+        "sha": "79b1865a1cb82326ce1b71a437fee093c2a89473",
+        "bytes": 15796,
+        "full_content_equal": true
+      },
+      {
+        "kind": "file",
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/input/peer-audits/p15-3fe5fbdc-current-separator-clearing.md.txt",
+        "sha": "aa8d9f4caf4349f450b03bfb9bfb9c35d4ba8be3",
+        "bytes": 12150,
+        "full_content_equal": true
+      },
+      {
+        "kind": "file",
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/input/peer-audits/p15-AS-context.txt",
+        "sha": "2904dbb0958ea03b9b4d99a35e94cec1f24a8ecf",
+        "bytes": 11166,
+        "full_content_equal": true
+      },
+      {
+        "kind": "file",
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/input/peer-audits/p15-b444-fourth-monotone-response.md.txt",
+        "sha": "d715a0670b031678c8984c19cf26a380f169b272",
+        "bytes": 13990,
+        "full_content_equal": true
+      },
+      {
+        "kind": "file",
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/input/peer-audits/p15-source-inventory.json",
+        "sha": "29a1013441412d8320c130e269bf6a2ed52f5617",
+        "bytes": 127983,
+        "full_content_equal": true
+      },
+      {
+        "kind": "file",
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/input/peer-audits/p15-source-inventory.md",
+        "sha": "6366cd0ea078234941e09f836e4345b955c63e93",
+        "bytes": 7391,
+        "full_content_equal": true
+      },
+      {
+        "kind": "file",
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/input/peer-audits/review-fourteenth-appell-publication.json",
+        "sha": "891504604518977e4bcf7f3985cc46e737f9e025",
+        "bytes": 45542,
+        "full_content_equal": true
+      },
+      {
+        "kind": "file",
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/input/peer-audits/review-fourteenth-appell-publication.md",
+        "sha": "8ae7b54463df8612aa50455ac32460ca57dfc5e7",
+        "bytes": 13456,
+        "full_content_equal": true
+      },
+      {
+        "kind": "file",
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/input/research-plan.json",
+        "sha": "bc5a40a4aebb9e4afcdcc27cea82b9c8a9c584c6",
+        "bytes": 237552,
+        "full_content_equal": true
+      },
+      {
+        "kind": "file",
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/input/sources/collision-branch-and-native-calibration.json",
+        "sha": "33330e3ab3116ec2afa68d4e7a2977d25ba99ce6",
+        "bytes": 17066,
+        "full_content_equal": true
+      },
+      {
+        "kind": "file",
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/input/sources/native-prediction-and-occupied-domination.json",
+        "sha": "77f2af99ad14cd3faff8887511e5f7ffa6f7bce7",
+        "bytes": 10251,
+        "full_content_equal": true
+      },
+      {
+        "kind": "file",
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/input/sources/original-four-source-contact-and-response.json",
+        "sha": "4b96c9d45ab12cdffaa1ebcef0f0066440375049",
+        "bytes": 23719,
+        "full_content_equal": true
+      },
+      {
+        "kind": "file",
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/input/sources/sq-h-common-scale-geometry.json",
+        "sha": "404995406e237856fc0a69e9724511df654e7116",
+        "bytes": 25106,
+        "full_content_equal": true
+      },
+      {
+        "kind": "file",
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/output/common-scale-native-and-four-source-contact-2026-10-08.json",
+        "sha": "ef0d4b6a8977f2e614e18ab1fd317e1db1fb4399",
+        "bytes": 27524,
+        "full_content_equal": true
+      },
+      {
+        "kind": "file",
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/output/common-scale-native-and-four-source-contact-2026-10-08.md",
+        "sha": "a8f008999385eb466fb3dfda7dd818db776368c9",
+        "bytes": 15368,
+        "full_content_equal": true
+      },
+      {
+        "kind": "file",
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/output/status.md",
+        "sha": "9cd471b69795b940bff5fc46f778ab4af088151f",
+        "bytes": 54244,
+        "full_content_equal": true
+      },
+      {
+        "kind": "file",
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/current-contact-b444-intake/intake-revised.json",
+        "sha": "e75ab16c9ff256367865e954e9d89ea75dba9161",
+        "bytes": 8507,
+        "full_content_equal": true
+      },
+      {
+        "kind": "file",
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/current-contact-b444-intake/intake-revised.md",
+        "sha": "aee3e91854d26260b7ac2df382debf17875692c6",
+        "bytes": 16192,
+        "full_content_equal": true
+      },
+      {
+        "kind": "file",
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/current-contact-b444-intake/review-intake-revised.json",
+        "sha": "2f3badf8aaad9e580b59100fa482916918c74a62",
+        "bytes": 15655,
+        "full_content_equal": true
+      },
+      {
+        "kind": "file",
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/current-contact-b444-intake/review-intake-revised.md",
+        "sha": "79e56c6fa93a13356239a3a64363c9c7e5896dca",
+        "bytes": 18774,
+        "full_content_equal": true
+      },
+      {
+        "kind": "file",
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/current-native-3697-intake/intake.json",
+        "sha": "6d2031eef62633b5f4ee950f711dbcbf4df56df0",
+        "bytes": 16016,
+        "full_content_equal": true
+      },
+      {
+        "kind": "file",
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/current-native-3697-intake/intake.md",
+        "sha": "d1672c8e31cfac817243fea93eb86a9083e5885e",
+        "bytes": 22236,
+        "full_content_equal": true
+      },
+      {
+        "kind": "file",
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/current-native-7a89-intake/intake.json",
+        "sha": "1a0a941c96de918db7e9fd8c486111d85b444fc1",
+        "bytes": 7068,
+        "full_content_equal": true
+      },
+      {
+        "kind": "file",
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/current-native-7a89-intake/intake.md",
+        "sha": "eacea0780d69a53206046a47d94ee4712cb025d1",
+        "bytes": 21301,
+        "full_content_equal": true
+      },
+      {
+        "kind": "file",
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/current-sq-8811-intake/intake.json",
+        "sha": "18317fd615a9cf7221b9716b7f09724daf462544",
+        "bytes": 13561,
+        "full_content_equal": true
+      },
+      {
+        "kind": "file",
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/current-sq-8811-intake/intake.md",
+        "sha": "82df4270508055e892a5ca1b22ca518aa67af849",
+        "bytes": 19539,
+        "full_content_equal": true
+      },
+      {
+        "kind": "file",
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/review-current-sq-8811-intake.json",
+        "sha": "b3cc1d2a9879c6b6ef827c8642cab8afc8f3645f",
+        "bytes": 14728,
+        "full_content_equal": true
+      },
+      {
+        "kind": "file",
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/review-current-sq-8811-intake.md",
+        "sha": "605ceaf7627699299ae96440305f9b0536234a86",
+        "bytes": 20391,
+        "full_content_equal": true
+      }
+    ],
+    "outside_unit_blobs_and_modes_preserved": 2195,
+    "remote_main_at_final_readback": "45372c2790b68e779f0e2efc60b987b9e9b75fc7",
+    "scope": "Only the authorized Ising 3.3.1 subtree changed. Every changed file was read back in full at the immutable introducing commit. All outside-unit blob/mode entries equal the actual parent. This is not a complete peer checkout or proof certification.",
+    "reviewed_parent": "31eb71b570de40bba5075e7e5a4a7da15c9e0397",
+    "final_parent_refresh": {
+      "from": "31eb71b570de40bba5075e7e5a4a7da15c9e0397",
+      "to": "0ea0e3a5fd5c6450da3d39ea6fa9759bd8804334",
+      "own_payload_byte_identical_sha256": "d38fca32026a1121e351728d92d69ec7f39ea714152734e17b798829ccbf0e43",
+      "all_374_source_pins_remained_exact": true,
+      "scope": "Peer-only tree refresh after the archive/provenance addendum; no reviewed own bytes changed."
+    },
+    "all_original_obligations_open": true
+  },
+  "preceding_gate": {
+    "current_source": {
+      "blob_pins_checked": 374,
+      "dependency_paths_checked": 379,
+      "records_read": 61
+    },
+    "indexed_files": 939,
+    "local_markdown_links_checked": 2118,
+    "materialized_markdown_files_checked": 397,
+    "mode": "full_checkout",
+    "negative_controls": [
+      "direct promotion through CJN7",
+      "transitive promotion through raw monotonicity",
+      "dependency cycle",
+      "unknown dependency",
+      "missing proof path",
+      "duplicate identifier",
+      "empty active route",
+      "empty challenger",
+      "missing current proof",
+      "unqualified current record",
+      "unknown supplemental dependency",
+      "duplicate supplemental identifier",
+      "supplemental dependency cycle"
+    ],
+    "passed": true,
+    "registry": {
+      "claims": 143,
+      "claims_requiring_flagged_source": [
+        "DENSE_COUNT_ENTROPY_CONDITIONAL_RECOVERY",
+        "ENTROPY_CONDITIONAL_REFLECTED_RECOVERY",
+        "ORDINARY_FOLD_POSITIVITY_CONDITIONAL_AMPLITUDE"
+      ],
+      "current_records": 61,
+      "declared_dependency_edges": 315,
+      "declared_path_references": 512,
+      "obligations": 5,
+      "sources": 50,
+      "supplemental_claims": 44,
+      "supplemental_sources": 3,
+      "unresolved_supplemental_dependencies": [
+        "COLORED_REPRESENTATION",
+        "CRITICAL_BUBBLE",
+        "GHS_POSITIVE_FIELD",
+        "GKS_FINITE",
+        "MMS"
+      ]
+    },
+    "scope": "Declared metadata, materialized links, source pins and exact recovery bytes only. No analytic-proof certification or completeness of declared dependencies is claimed.",
+    "verified_recovery": {
+      "groups": 10,
+      "members": 46
+    }
+  },
+  "source_registration": {
+    "unique_inventory_source_identities": 24,
+    "current_same_blob_prior_locators": 23,
+    "new_exact_PC_archive": "input/peer-audits/p16-historical-positive-source-clock-and-defect-adoption.md.txt",
+    "selected_verified_peer_materializations": 8,
+    "inventory": "input/peer-audits/p16-source-inventory.json",
+    "supplement": "input/peer-audits/p16-source-inventory-31eb-supplement.json",
+    "verified_publication_parent": "45372c2790b68e779f0e2efc60b987b9e9b75fc7",
+    "proposal_to_adopted_path_mapping": {
+      "work/bq-86-intake/": "work/current-bq-86-intake/",
+      "work/native-cfa-intake/": "work/current-native-cfa-intake/"
+    },
+    "boundary": "Original inventory573/31eb snapshots and historical read dates stay unchanged. The current source locators were checked against the actual P15 publication; this is not a full peer checkout."
+  },
+  "current_publication": "The introducing commit and subsequent full immutable readbacks remain separate operations; no present-publication success is preclaimed.",
+  "original_obligations": {
+    "O1": "open",
+    "O2": "open",
+    "O3": "open",
+    "O4": "open",
+    "O5": "open"
+  },
+  "remaining": {
+    "active": "Original ordinary-fold amplitude through collective conditional resampling and one source-compatible deterministic reveal order",
+    "next": "Target liminf_R Gamma_R^sep>0 at the original variance with one actual common allocation past and an admissible source-compatible deterministic reveal order. CR19 conditional reveal loss and the complete critical-box transport remainder remain unresolved. The reviewed BQR/BI all-strength complete-fifth upper bound removes the older CQ schedule restriction for alpha^3-normalized vanishing on H/SQ, but a positive same-law gain is missing. Use the exact NB original-native mean/bubble interface and the NC adaptive-cover upper bound without assigning augmented one-hit mass to the native set. Rigorously examine existing native decoration/path inequalities on the common H geometry for actual lower information, retaining original endpoint weights, observer cutoffs and the free outer limit; unreviewed candidate rates are not adopted here. Read the latest charged-skeleton localization, actual native nonlinear witness/accepted-domain formulas and complete Gaussian-channel likelihood results before choosing a further route. The four-source charged skeleton, two-source native odd component and ordinary allocation past are different laws. Existing own full-channel/likelihood theorems retain their true hypotheses; new titles do not supply missing complete numerator tails. All O1–O5, including the original non-Gaussian conformal limit, remain open.",
+    "challenger": "Original-plane high-branch-density count entropy at the unchanged growing horizon: H_dense=sum mu_dense(k) log_+(mu_dense(k)/q_k)=o(log(1/delta_R)) for each fixed L. Keep the original unconditioned q reference and outer-volume-before-R-before-L order. C/LB prove the reduction; FC shows that a graph-uniform product of projected mixed-source means cannot close the remaining comparison. Even the entropy premise gives only clearing/reflected linear recovery and still needs an independent appropriate physical/nonlinear or reflected gap.",
+    "parked": "The global same-source A_w<=2delta_w and accepted-history h-r<=2J, J<=h/4 candidate remain open and retained, but are not an additional active route. Fixed-topology enumeration, relaxed all-tree decorations, direct soft-plane clock removal and the old BG relative trial error are not current targets. Twist near-perimeter free energy and translated allocation-slice entropy do not supply the original source-count change of law. All original O1/O2/O4/O5 and the actual positive amplitude retain their separate obligations."
+  },
+  "followup_reading_not_adopted": [
+    "31eb charged-skeleton localization and actual nonlinear/accepted-domain work",
+    "5dad complete Gaussian-channel and likelihood work",
+    "511 collision-mass vacuum-square remainder",
+    "Unreviewed native decoration/path common-scale candidate"
+  ],
+  "all_peer_units_equal": true,
+  "authored_peer_changes": 0,
+  "checker_changes": 0,
+  "numerical_reruns": 0,
+  "parent_refresh": {
+    "original_reviewed_parent": "45372c2790b68e779f0e2efc60b987b9e9b75fc7",
+    "integrated_parent": "d2bd23240ec04888b362a0f5e8dab482dba5eea8",
+    "changed_peer_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/ENTRY.md",
+    "old_blob": "2a442c95c7f760b2d72efb79887086c3fa5717bc",
+    "new_peer_blob": "27b4c3839a31035eb3ae84ac9b48a1a6144aab8d",
+    "archive": "input/peer-audits/p16-d8e193-unit334-ENTRY.md.txt",
+    "scope": "Only the peer ENTRY navigation/status input changed among the 405 active source pins. Its two revised results paragraphs announce batch 12. The original d8e193 scope reading remains exact; neither those announcements nor their later proofs are adopted by this historical plane-source record.",
+    "preserved_frozen_artifacts": 19,
+    "new_exact_historical_archive": 1,
+    "old_source_record_changes": [
+      "input/sources/plane-regular-scale-source-intake.json"
+    ],
+    "new_mathematical_source_records_unchanged": true,
+    "publication_boundary": "The original bounded review retains its exact 45372/28-path scope. A separate narrow addendum reviews this archive and source relocation before publication; a later peer-only parent may be preserved after exact-byte verification."
+  }
+}
