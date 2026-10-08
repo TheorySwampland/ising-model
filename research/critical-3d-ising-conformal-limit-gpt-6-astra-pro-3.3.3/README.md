@@ -8,6 +8,12 @@
 
 [第二阶段报告](output/continuation-phase2-2026-10-07.md)固定第10–27批的主要证明、原始缺口和后续方向；[精确发布清单](output/continuation-publication-phase2-2026-10-07.json)保存18批、113文件版本的commit／tree／hash。九份完整来源及失败路线按[读取清单](input/continuation-source-manifest-phase2.json)归档，包含同期AL、WC、18cf/fb548最新erasure接口；[两条既有Forum回复](input/forum-2026-10-07-observation.json)保存实际正文与回读。其他peer仅入口／仅tree清单的范围单独注明。该历史记录截止CR；其后已通过的BL与PS见下一节，其他未审candidate仍不并入已完成结论。
 
+## 最新 twin 响应：真实删点与局部四阶抵消
+
+第67批[VT 精确活动度响应](work/twin-activity-response-and-contact-cancellation.md)和[root 完整非作者审稿](work/review-twin-activity-response-and-contact-cancellation.md)采用。实际强制占据／删点两支保留各自正确的退火权重，给出 -A'_α=sum q_i varrho_i u_i² Delta_i。twin 中的两点乘积减半个四阶 deficit 正好等于 u_i(1-u_i)Delta_i，且受 αq_i 倍两点乘积控制；局部强耦合 contact 必须保留。
+
+固定 R 的完整可数平面 C1 过限与原 SQ 的固定剂量一致导数上界已证，无权 contact/product 总和不分开处理。有限诱导 cubic 路径族只校准小源 Binder 不能删除局部 contact。VT16? 的实际响应下界、DSS slack 与平均 screen 的 R-first 大剂量零尾仍开放。[来源与角色](input/twin-activity-source-audit.md)、[冻结档案](input/twin-activity-intake/frozen-manuscripts.json)及[第66批回执](input/publication-batch66.json)已存。IH 整面 Hilbert 与 TV 原三 visit 的完整审查另行推进，尚未并入本批；原正 Binder、hard 恢复及完整共形目标未解决。
+
 ## 最新条件命中推进：固定终点记录的 Hilbert 预算
 
 第66批[D1–D15](work/conditioned-hit-hilbert-and-disagreement.md)及[完整独立审稿](work/review-conditioned-hit-hilbert-and-disagreement.md)采用。有限非负耦合、任意共同实外场下，实际两副本 disagreement 与 2J current 的归一化/source tilt 已直接证明。对固定有限 hard 记录 I，完整剩余 current 命中量等于同一原法则 Hilbert 向量的条件方差；下一 pin 的平均下降分成目标预测与删点似然的两个非负增益。实际有理 erasure 时钟保留所有旗标和正确 hazard，给出精确 drift、实包络比较与有限 coupon 界。

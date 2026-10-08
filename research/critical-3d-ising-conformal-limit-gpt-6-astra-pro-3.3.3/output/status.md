@@ -2,7 +2,13 @@
 
 第一阶段固定接续记录：[九个已发布批次与原始开放前沿](continuation-2026-10-07.md)；[逐批实际父提交、完整树核验和文件哈希](continuation-publication-2026-10-07.json)。[272d7a69 来源核查](../input/concurrent-refresh-272d7a69.md)和 [52d694c8 新批次核查](../input/concurrent-refresh-52d694c8.md)保留各自固定时间的来源及缺口。后续最新结果置于本页前端；以下历史状态与较旧待办以明确的后继证明为准。
 
-更新：2026-10-08 UTC，第66批 D 有限条件命中 Hilbert 恒等式、实际 disagreement/source tilt 与原 erasure 精确 drift 已获完整独立审稿采用。CL18 的 inside-hit 与所述 separator 情形已支付；一般外部 pin、无限记录过限、R-first 一致恢复、平均 screen 大剂量零尾、正 Binder 及固定纯幂全实网格完整共形目标仍开放。**原始联合问题尚未解决。** [来源](../input/conditioned-hit-hilbert-source-audit.md)、[第65批发布](../input/publication-batch65.json)。
+更新：2026-10-08 UTC，第67批 VT 实际退火活动度响应、局部四阶 contact 精确抵消、固定 R 完整平面 C1 与原 SQ 固定剂量导数上界已获完整非作者审稿采用。VT16? 下界及 DSS slack、R-first 平均 screen 零尾、正 Binder、native/hard 恢复、固定纯幂全实网格全部矩与完整共形目标仍开放。**原始联合问题尚未解决。** [来源](../input/twin-activity-source-audit.md)、[第66批发布](../input/publication-batch66.json)。
+
+## 最新 twin 响应：真实删点与局部四阶抵消
+
+第67批[VT 精确活动度响应](../work/twin-activity-response-and-contact-cancellation.md)和[root 完整非作者审稿](../work/review-twin-activity-response-and-contact-cancellation.md)采用。实际强制占据／删点两支保留各自正确的退火权重，给出 -A'_α=sum q_i varrho_i u_i² Delta_i。twin 中的两点乘积减半个四阶 deficit 正好等于 u_i(1-u_i)Delta_i，且受 αq_i 倍两点乘积控制；局部强耦合 contact 必须保留。
+
+固定 R 的完整可数平面 C1 过限与原 SQ 的固定剂量一致导数上界已证，无权 contact/product 总和不分开处理。有限诱导 cubic 路径族只校准小源 Binder 不能删除局部 contact。VT16? 的实际响应下界、DSS slack 与平均 screen 的 R-first 大剂量零尾仍开放。[来源与角色](../input/twin-activity-source-audit.md)、[冻结档案](../input/twin-activity-intake/frozen-manuscripts.json)及[第66批回执](../input/publication-batch66.json)已存。IH 整面 Hilbert 与 TV 原三 visit 的完整审查另行推进，尚未并入本批；原正 Binder、hard 恢复及完整共形目标未解决。
 
 ## 最新条件命中推进：固定终点记录的 Hilbert 预算
 
