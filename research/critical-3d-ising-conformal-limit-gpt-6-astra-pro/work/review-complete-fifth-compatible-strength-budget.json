@@ -1,0 +1,176 @@
+{
+  "kind": "complete_non_author_mathematical_and_dependency_review",
+  "unit": "Ising 3.3.1",
+  "date": "2026-10-08",
+  "reviewer": "survey_geometry",
+  "author": "survey_early",
+  "verdict": "PASS",
+  "revisions_requested": [],
+  "author_manuscript": {
+    "file": "peer-read/complete-fifth-compatible-strength-budget.md",
+    "bytes": 13361,
+    "lines": 204,
+    "sha256": "ba61fe6e85378db9adb44b16769513a0859b561b76db8f2d8d09baf9e71ce3ee",
+    "git_blob": "9d75038cf13af7e1e45264b25ef4907a2d776b79"
+  },
+  "author_manifest": {
+    "file": "peer-read/complete-fifth-compatible-strength-budget.json",
+    "bytes": 7453,
+    "lines": 111,
+    "sha256": "aa620074a44ef3cecd394d16eba78a8c2e33a34af9d2b865bfdf526328a0c608",
+    "git_blob": "f083703acb20626b8fe38a61dd96f16495ab2c25"
+  },
+  "review": {
+    "file": "peer-read/review-complete-fifth-compatible-strength-budget.md",
+    "bytes": 11927,
+    "lines": 134,
+    "sha256": "4a4773905017505082eea8f72979ed697fe8535b3864e9235e324412c6a07c1b",
+    "git_blob": "a2697a3c5d96bdc730ccfc85c4324f26ee8fe1b7"
+  },
+  "preceding_appell_review": {
+    "markdown": {
+      "file": "peer-read/review-appell-synthesis-and-fifth-correction-current.md",
+      "bytes": 13802,
+      "lines": 151,
+      "sha256": "5dcdb79bbf1d8eb6b5a2103ae055c2136e146e9849b60f8663592b72d13aefd6",
+      "git_blob": "6eafe1e1ce1f04d053397d08d8bfc9350cb0bac3"
+    },
+    "json": {
+      "file": "peer-read/review-appell-synthesis-and-fifth-correction-current.json",
+      "bytes": 11249,
+      "lines": 225,
+      "sha256": "7a5ef33ef67305c07111758d3253de3e46c7b47690e664b7906469311f5262e5",
+      "git_blob": "22f78172f1c8d2cc8f768714637b7e089eef6790"
+    }
+  },
+  "claims_checked": [
+    {
+      "claims": "CQ1-CQ4",
+      "result": "Same original bulk rational mask, fixed positive profile, actual variance/defect and separate H scale set."
+    },
+    {
+      "claims": "CQ5-CQ6",
+      "result": "True full degree-five Schur after all lower degrees, exact t5-h5 response, factor2c^-5 and once-only bad total increment."
+    },
+    {
+      "claims": "CQ7-CQ9",
+      "result": "All five FS sampling powers, BR good cubic and bad rescaling, AS correction tilt and strength cap; no dropped collision."
+    },
+    {
+      "claims": "CQ10",
+      "result": "Directly normalized algebra verified; 1/(a lambda) retained."
+    },
+    {
+      "claims": "CQ11-CQ12",
+      "result": "Conditional compatible schedule epsilon^1/4 yields O(a^5 V), with each nonconstant error tending to zero; not o(a^5 V)."
+    },
+    {
+      "claims": "CQ13",
+      "result": "Fixed strength before spatial limsup, then strength limit; not uniform interchange."
+    },
+    {
+      "claims": "sections5-6",
+      "result": "Tilt sharpens isolated correction but is unnecessary for coarse total schedule; ordered finite-volume/source/mask limits and all nonclaims correct."
+    }
+  ],
+  "source_identities": [
+    {
+      "local_cache": "peer-read/appell-synthesis-and-fifth-correction-current.md",
+      "repository_path": null,
+      "commit": null,
+      "bytes": 22528,
+      "lines": 302,
+      "sha256": "e5ac58c061f5b95afdf5e4fa8a4138e541d138bf86cebf6fb92fdac84a2debca",
+      "git_blob": "aa6de87d1a0b82d5889abd0a06f7f2f9e0da3a59",
+      "reviewer_read_scope": "Complete current AS author and manifest read and independently reviewed immediately before CQ; exact frozen review separately bound below.",
+      "identity_recomputed_matches": true
+    },
+    {
+      "local_cache": "peer-read/fifth-residual-six-point-budget.md",
+      "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/fifth-residual-six-point-budget.md",
+      "commit": "8da58aa6c594e7e3999ab5d0dd57234a5d518b85",
+      "bytes": 20617,
+      "lines": 347,
+      "sha256": "61e62357c2bef4891d7bd362a3dcf627abe66fd0b9e11c85540f4cb12c6450c0",
+      "git_blob": "b62514f71c2db74982970636fdd9c6e978971597",
+      "reviewer_read_scope": "Complete FS author freshly read in this CQ review; FS1-FS6, FS9-FS19 and limit scope reconstructed. Prior full non-author review retained.",
+      "identity_recomputed_matches": true,
+      "immutable_published_git_bytes_match": true
+    },
+    {
+      "local_cache": "peer-read/bulk-cubic-budget-on-plane-records.md",
+      "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/bulk-cubic-budget-on-plane-records.md",
+      "commit": "8da58aa6c594e7e3999ab5d0dd57234a5d518b85",
+      "bytes": 20349,
+      "lines": 337,
+      "sha256": "200a6003b19aadd0e289e9249bb4d76562a4dc86ca2aeb4f573fdaa9e70306af",
+      "git_blob": "fd02042a9b9a10c937295baa60cac8e0521b967d",
+      "reviewer_read_scope": "Complete BR author freshly read; BR2/7/8, BR17/18 and limits independently recomputed. Prior complete source review retained.",
+      "identity_recomputed_matches": true,
+      "immutable_published_git_bytes_match": true
+    },
+    {
+      "local_cache": "peer-read/d8e193-all-degree-top-schur.md",
+      "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/all-degree-top-schur.md",
+      "commit": "d8e193435e166080505cf25d84a2390e8a26f89d",
+      "bytes": 12242,
+      "lines": 226,
+      "sha256": "99cf107f00ed37c00b406a1d0ad5c31f60ebd1d6461809271d5636a1a8e66d05",
+      "git_blob": "e22e910d7f158c69dfa4bef3f0b7822006c440e9",
+      "reviewer_read_scope": "Complete exact DS proof read in immediately preceding AS review; complete fifth quotient lower bound applied here.",
+      "identity_recomputed_matches": true
+    },
+    {
+      "local_cache": "peer-read/full-mask-far-row-factorial-budget.md",
+      "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/full-mask-far-row-factorial-budget.md",
+      "commit": "23d8f4eb6433e3a8f78d2b8a796b7cb9e176c735",
+      "bytes": 9790,
+      "lines": 277,
+      "sha256": "f89e8d1899603dacf1f209f5ca1abf093f7c26bb6f2f57134346609193c4e196",
+      "git_blob": "9697bc826cd3bc51b40f279da1c8e077bfb47168",
+      "reviewer_read_scope": "Fresh FB11 raw probability and scope/limit paragraphs at lines145-260; not a fresh complete FB proof audit.",
+      "identity_recomputed_matches": true
+    },
+    {
+      "local_cache": "peer-read/current-appell-c70-intake/peer-fifth-response-and-appell-interface.md",
+      "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/peer-fifth-response-and-appell-interface.md",
+      "commit": "c70adc7864f29793bc1c3332f1f6aed7d625c2b2",
+      "bytes": 10957,
+      "lines": 97,
+      "sha256": "e6eca4773595f39c901773ecf71639bb288fb65414e5403bbd653a9ab58f59de",
+      "git_blob": "c3215ce9f9248a1ea40c507067cfa01c97b932e7",
+      "reviewer_read_scope": "Complete FI1-FI5 read in immediately preceding AS review; actual H35 identity/credit retained.",
+      "identity_recomputed_matches": true
+    },
+    {
+      "local_cache": "peer-read/c70-appell-quintic-intake/work/full-mask-quintic-budget.md",
+      "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/full-mask-quintic-budget.md",
+      "commit": "c70adc7864f29793bc1c3332f1f6aed7d625c2b2",
+      "bytes": 28840,
+      "lines": 408,
+      "sha256": "e070c5cc12f0d69ef53183910ae53efaf72d813ee41da28812f84aa1df198e47",
+      "git_blob": "d4e250af3923263c178a0e95be082bd9a2d4b8be",
+      "reviewer_read_scope": "Fresh QF lines1-105 and245-370, including setup/theorem, QF22-30 and beginning geometry. Not a complete QF author/review or primary-chain audit.",
+      "identity_recomputed_matches": true
+    }
+  ],
+  "not_claimed": [
+    "Full fresh QF author/review audit",
+    "Fresh whole primary-source chain audit",
+    "Unconditional existence of a defect-vanishing sequence in H",
+    "Uniform O(a^5 V) at all N and arbitrarily small strengths",
+    "o(a^5 V) leading coefficient",
+    "Full nonlinear posterior",
+    "Positive Gamma or original O1-O5 closure"
+  ],
+  "execution": {
+    "repository_edits": false,
+    "peer_edits": false,
+    "frozen_author_edits": false,
+    "remote_mutations": false,
+    "numerical_tests": false,
+    "gate_or_checker_execution": false,
+    "assembly": false,
+    "writes": "Only this scratch review MD and JSON"
+  }
+}
