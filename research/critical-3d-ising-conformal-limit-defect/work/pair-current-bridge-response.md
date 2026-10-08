@@ -1,6 +1,8 @@
 # Ordinary-leg current bridge count and cooling transport
 
-Research date: 2026-10-08. This note retains the complete current-bridge identity and the complete finite cubic test of cooling transport. The original critical ordinary-leg sum is an expected support-bridge count under actual infinite-current laws, with critical outer-box approximation error \(CR^5/L\). The finite example shows that coefficient-one transport from integrated loss to the initial response cannot follow from a cubic embedding, uniform critical initial couplings, and a complete source-excluding cut alone. The original critical endpoint lower bound remains open.
+Research date: 2026-10-08. This note retains the complete current-bridge identity and the complete finite cubic test of cooling transport. The original critical ordinary-leg sum is an expected support-bridge count under actual infinite-current laws, with critical outer-box approximation error \(CR^5/L\). The finite example shows that coefficient-one transport from integrated loss to the initial response cannot follow from a cubic embedding, uniform critical initial couplings, and a complete source-excluding cut alone. This note alone did not supply a polynomial critical-endpoint lower bound.
+
+The subsequent [polynomial critical support-bridge floor](pair-critical-bridge-floor.md) proves that every original pair's actual critical support-bridge expectation, and the unchanged weighted ordinary-leg sum, are at least \(cR^{-8}\). The charged-leg inequality then gives \(\delta_R(0;W_R)\ge cR^{-27}\) in the same collar. The finite cooling test below retains its stated scope; the later endpoint floor does not establish a nonzero continuum fourth amplitude.
 
 Equation namespace CB belongs to the current component; namespace CU belongs to the finite-cube component. Each component retains its own local notation. Explicitly attributed unprefixed equation numbers refer to the cited external document.
 
