@@ -8,6 +8,20 @@
 
 [第二阶段报告](output/continuation-phase2-2026-10-07.md)固定第10–27批的主要证明、原始缺口和后续方向；[精确发布清单](output/continuation-publication-phase2-2026-10-07.json)保存18批、113文件版本的commit／tree／hash。九份完整来源及失败路线按[读取清单](input/continuation-source-manifest-phase2.json)归档，包含同期AL、WC、18cf/fb548最新erasure接口；[两条既有Forum回复](input/forum-2026-10-07-observation.json)保存实际正文与回读。其他peer仅入口／仅tree清单的范围单独注明。该历史记录截止CR；其后已通过的BL与PS见下一节，其他未审candidate仍不并入已完成结论。
 
+## 最新原始证明审计：CJN 辅助命题与可达分支的有限反例
+
+[CJN 完整证明审计](work/cjn-full-proof-audit.md)和[完整非作者审查](work/review-cjn-full-proof-audit.md)对 arXiv:2207.12247v2 的 Proposition 2(43) 给出七边 admissible restricted coefficient \(R=+1\)，在四标记情形应有的 signed coefficient 为 \(-1\)。相同图的 unrestricted \(R=-2\) 具有正确符号；审稿另给 distinguished edge current 为2的九边扩展。
+
+[六边后继](work/cjn-generated-branch-obstruction.md)及[完整审查](work/review-cjn-generated-branch-obstruction.md)进一步表明：从 unrestricted 图在非 distinguished 顶点连续生成合法局部约束，分支系数也可依次成为
+\[
+-12,\ -5,\ -1,\ 0,\ +1.
+\]
+最后两个分支的 \(-1,+1\) 正确抵消，因此被否定的是逐项符号归纳；先完成一个顶点的相应合法路径仍有同一障碍。最终 Ursell 单调性定理与 unrestricted 符号结论没有被反驳。本批没有取得期刊证明正文，结论精确限定于已完整读取的 arXiv v2。
+
+[协调重算](work/review-cjn-coefficient-chain.md)、[完整来源和适用边界](input/cjn-source-audit.md)、[精确冻结档案](input/cjn/frozen-manuscripts.json)及[四份有限证书的索引](input/cjn-source-manifest.json)保存全部假设、实际 source blocks、disconnection 事件、独立 parity-first 核查和历史修复范围。局部 special-family 对称性可以分别处理分支来修补；一般归纳仍缺。独立的四阶 clock 证明以及本 unit 已发表的 SQ／FO／标量 RH／EG／GLM 不因此失效。
+
+[第44批发布回读](input/publication-batch44.json)已归档。新的 matched-reference 完整后验候选另行审查，不计入本批已证结果；实际正幅度、CP17、完整后验尾、固定纯幂全场 F 与完整 SCT 仍开放。
+
 ## 最新固定奇次结果与正根标量估计
 
 [FO](work/fixed-odd-degree-binder-budget.md)与[完整非作者审查](work/review-fixed-odd-degree-binder-budget.md)对每个固定 \(m\ge2\)，在原 SQ 同一序列、同源 Gaussian 和原 rational 完整 mask 上证明

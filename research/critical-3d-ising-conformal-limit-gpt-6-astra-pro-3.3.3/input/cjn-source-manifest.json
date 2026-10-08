@@ -1,0 +1,360 @@
+{
+  "batch": 45,
+  "unit": "Ising 3.3.3",
+  "date_utc": "2026-10-08",
+  "preparation_head": "33f097f5ef7352f2e0bbcc09f4285fcc7e42d25a",
+  "preparation_tree": "58f92521ef5b15b5daf8f9a077c30fb656a89b07",
+  "accepted": "Exact counterexample to arXiv v2 Proposition2(43); exact wrong-sign reachable local restriction branch; seven-edge unrestricted coefficient remains negative, six-edge unrestricted coefficient remains negative; limited H-family repair and repeated-label bookkeeping only within stated conditional scope.",
+  "not_accepted": [
+    "A counterexample to final Theorem1",
+    "A counterexample to unrestricted Proposition2(42) or Proposition1",
+    "A repaired proof of unrestricted all-order sign",
+    "General JD domain Wick-deficit comparison",
+    "Labelled rooted Hermite upper inequality",
+    "Positive original critical amplitude",
+    "Any new candidate Gaussian complete-tail implication"
+  ],
+  "frozen_objects": {
+    "CA_author": {
+      "bytes": 17971,
+      "lf_lines": 181,
+      "sha256": "00749ac2d3d9250c504c40b74326cc101ceb0ca0017bfe773f22805d9d30af0c",
+      "blob": "de46ae08b1a114a8aa5fce9de122e88fb9c709f3",
+      "source_path": "audit-native/cjn-full-proof/full-proof-audit.md"
+    },
+    "CA_review": {
+      "bytes": 18268,
+      "lf_lines": 163,
+      "sha256": "ce6e813a82ca99cbbdf6cdfd60cb1bfc80b2a1a235f52c1b472862c506ee8e47",
+      "blob": "b879531055a8f557dbceac2f29ef890963a8d5f2",
+      "source_path": "audit-old/cjn-full-proof-review/review-full-proof-audit.md"
+    },
+    "CB_author": {
+      "bytes": 6409,
+      "lf_lines": 71,
+      "sha256": "b996723700a8ebaeb0d6b8f0113cbabbce9ec0c78bc22e33e76073deecaa9127",
+      "blob": "b2037dfd0f7e2bc8186107d9786d3cefdc93a15a",
+      "source_path": "audit-native/cjn-repair-probe/generated-branch-obstruction.md"
+    },
+    "CB_review": {
+      "bytes": 11373,
+      "lf_lines": 106,
+      "sha256": "599cf8f06b3bd630ad7599c5db9f14e4e9adcef9b0ecc0cbff9a08cb9af0ad32",
+      "blob": "3a8f0b832489c4fc66c7004c25fae6359d7baf09",
+      "source_path": "audit-old/cjn-generated-branch-review/review-generated-branch-obstruction.md"
+    },
+    "CA_checker": {
+      "bytes": 2679,
+      "lf_lines": 65,
+      "sha256": "f42d654862ba45b9f45ec036928af96045abfd7438452cc16f661f6ebe7db13b",
+      "blob": "76cb3fbb729629c08b2609c613b5f2b87e1ba807",
+      "source_path": "audit-native/cjn-full-proof/check_special_graph.py"
+    },
+    "CA_direct_checker": {
+      "bytes": 2737,
+      "lf_lines": 65,
+      "sha256": "46bee56e67209f6fe0b1e03295c70f6a702fbff407e0f3e6565687af1098e1ab",
+      "blob": "d5ea751e9bc8a539c8ed002cd9dba1914c2dc9cb",
+      "source_path": "audit-old/cjn-full-proof-review/check_direct_color_model.py"
+    },
+    "CB_checker": {
+      "bytes": 1825,
+      "lf_lines": 48,
+      "sha256": "a769293a478c7df4108df01ab21420412cd2d64399a27c9bb4cd8dce53b4e1e1",
+      "blob": "c8f450793498d5733dd323d4913d07f7d4474e09",
+      "source_path": "audit-native/cjn-repair-probe/check_reachable_certificate.py"
+    },
+    "CB_direct_checker": {
+      "bytes": 1480,
+      "lf_lines": 29,
+      "sha256": "06b323b13e2eec2e119c2e3f7e8411c548d394d5a9b1e914c8e22fc39f7ec37b",
+      "blob": "d0bef99bb07fec20b6c31b6cd760d353778e0d74",
+      "source_path": "audit-old/cjn-generated-branch-review/check_generated_direct.py"
+    },
+    "coordinating_audit": {
+      "bytes": 11992,
+      "lf_lines": 93,
+      "sha256": "d6250480cca5b57c08d827459fbd7fe2d2a1dd77269cd11293c789f6b4cd9b0a",
+      "blob": "9a7af71c9bf3f11b49bf777604067cf32f55306d",
+      "source_path": "root-cjn-review/review-cjn-coefficient-chain.md"
+    }
+  },
+  "frozen_archive": "cjn/frozen-manuscripts.json",
+  "primary_identity_record": "cjn/primary-identities.json",
+  "review_identity_record": "cjn/review-identities.json",
+  "review_roles": {
+    "CA_author": "native/reflection",
+    "CA_complete_nonauthor_review": "old-unit/audit, no participation in new certificate; reviewer nine-edge extension separately attributed",
+    "CB_author": "native/reflection",
+    "CB_complete_nonauthor_review": "old-unit/audit, no participation in new certificate; independent parity-first enumeration and smoothed checks",
+    "root": "Full author/review reads and coordinating reconstruction; root discussion is disclosed, not a substitute for the complete independent reviews"
+  },
+  "root_complete_reads": [
+    "CA author181LF",
+    "CA review163LF",
+    "CB author71LF",
+    "CB review106LF",
+    "Four complete short checker scripts65/65/48/29LF",
+    "Root coordinating audit/source audit/index insertion/final adoption diff",
+    "CA special-graph report and seven/nine-edge direct report; complete parsed partition collections compared"
+  ],
+  "root_report_scope": "Long six-edge JSON partition outputs are checked by complete parsed exact equality; they were fully read by the independent reviewer. No invented root line-by-line reading claim.",
+  "primary_reading": {
+    "native": "Complete primary Sections1–4,22pages,equations1–110 and relevant figures2/9/10. Official history and publisher preview; search scope retained in author.",
+    "old_unit": "Complete primary Sections1–4 in CA full independent review, primary page8 visual and relevant definitions; reused disclosed for CB review.",
+    "root": "Initial primary Sections1–2 HTML plus complete remaining layout extraction through Sections3–4 and references; direct publisher landing page. No fresh visual inspection of Figures2/9/10 claimed."
+  },
+  "primary_version_limit": "Published journal proof body; attempted official PDF endpoint returned subscription preview. Do not identify journal proof with arXiv v2.",
+  "search_limit": "Native targeted search found no official correction in retrieved scope; neither exhaustive absence nor root repetition of that search is claimed.",
+  "adoption_changes": {
+    "CA_author": {
+      "type": "adoption_navigation_and_historical_scope_banner_only",
+      "text": "Adopted in Ising 3.3.3, batch 45, after the [complete nonauthor review](review-cjn-full-proof-audit.md) and [coordinating reconstruction](review-cjn-coefficient-chain.md). The historical scratch-status text below is preserved. The possible narrower repair discussed in Sections 2 and 8 is now tested by the separately proved [reachable six-edge obstruction](cjn-generated-branch-obstruction.md); it does not affect this seven-edge proof. The primary claim is pinned to [arXiv v2](https://arxiv.org/pdf/2207.12247v2), not to an unseen journal proof. [Exact original and source scope](../input/cjn-source-manifest.json)."
+    },
+    "CA_review": {
+      "type": "adoption_navigation_and_historical_scope_banner_only",
+      "text": "Adopted in Ising 3.3.3, batch 45. Root read this full 163-LF review and the full 181-LF author, independently reconstructed the seven-edge proof and the reviewer nine-edge extension, and preserved the [exact original review](../input/cjn/frozen-manuscripts.json). The later [six-edge result and independent review](review-cjn-generated-branch-obstruction.md) further limit the possible repair; they are not retroactively attributed to this earlier review."
+    },
+    "CB_author": {
+      "type": "adoption_navigation_and_historical_scope_banner_only",
+      "text": "Adopted in Ising 3.3.3, batch 45, after the [complete nonauthor review](review-cjn-generated-branch-obstruction.md). That review clarifies only a source equation number: the first unrestricted split is (50), and the later splits with restrictions are (55). The mathematical body and historical author text below remain unchanged. See [coordinating reconstruction](review-cjn-coefficient-chain.md) and [exact original archive](../input/cjn/frozen-manuscripts.json); the final theorem is not disproved."
+    },
+    "CB_review": {
+      "type": "adoption_navigation_and_historical_scope_banner_only",
+      "text": "Adopted in Ising 3.3.3, batch 45. Root read this full 106-LF review and full 71-LF author, reconstructed all branch hypotheses and both smoothing steps, and compared the complete exact prefix partition collections from the two implementations. The unchanged historical review below retains the first-split equation-number clarification. [Source identities and portable checkers](../input/cjn-source-manifest.json)."
+    }
+  },
+  "portable_checker_changes": {
+    "CA_checker": {
+      "destination": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/checks/cjn-special-graph.py",
+      "replacements": [
+        {
+          "old": "Path('audit-native/cjn-full-proof/special-graph-results.json')",
+          "new": "Path(__file__).with_name('cjn-special-graph-results.json')"
+        }
+      ],
+      "math_changes": 0
+    },
+    "CA_direct_checker": {
+      "destination": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/checks/cjn-direct-color.py",
+      "replacements": [
+        {
+          "old": "with_name(\"direct-color-results.json\")",
+          "new": "with_name(\"cjn-direct-color-results.json\")"
+        }
+      ],
+      "math_changes": 0
+    },
+    "CB_checker": {
+      "destination": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/checks/cjn-reachable-branch.py",
+      "replacements": [
+        {
+          "old": "with_name('reachable-certificate-results.json')",
+          "new": "with_name('cjn-reachable-branch-results.json')"
+        }
+      ],
+      "math_changes": 0
+    },
+    "CB_direct_checker": {
+      "destination": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/checks/cjn-generated-direct.py",
+      "replacements": [
+        {
+          "old": "Path(__file__).parent.parent / \"cjn-full-proof-review/check_direct_color_model.py\"",
+          "new": "Path(__file__).with_name(\"cjn-direct-color.py\")"
+        },
+        {
+          "old": "46bee56e67209f6fe0b1e03295c70f6a702fbff407e0f3e6565687af1098e1ab",
+          "new": "07c1f339eb424f4ca2a9a9f6c1a447c3ffdb2b72b65ab9cfb56a265acf4c5c81"
+        },
+        {
+          "old": "with_name(\"direct-generated-results.json\")",
+          "new": "with_name(\"cjn-generated-direct-results.json\")"
+        }
+      ],
+      "math_changes": 0
+    }
+  },
+  "mathematical_body_changes": 0,
+  "checker_identities": {
+    "CA_checker": {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/checks/cjn-special-graph.py",
+      "bytes": 2675,
+      "lf_lines": 65,
+      "sha256": "6b7dc245687425f40aa4091dc23fa023fc445210370357e86981dd3df9203a65",
+      "blob": "f3d35cfbad40b2e06d7392033a9481af45553e23"
+    },
+    "CA_direct_checker": {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/checks/cjn-direct-color.py",
+      "bytes": 2741,
+      "lf_lines": 65,
+      "sha256": "07c1f339eb424f4ca2a9a9f6c1a447c3ffdb2b72b65ab9cfb56a265acf4c5c81",
+      "blob": "d81e8c504a97d9ba1b960468a99defe7923f5d4d"
+    },
+    "CB_checker": {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/checks/cjn-reachable-branch.py",
+      "bytes": 1824,
+      "lf_lines": 48,
+      "sha256": "2a53810ad010ee6691a0476bd4f6d34c3813955345c2364f4c5d941c6dce3451",
+      "blob": "be5601364e2b63fbfe3a3bf6ebf2e4e1118d84f1"
+    },
+    "CB_direct_checker": {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/checks/cjn-generated-direct.py",
+      "bytes": 1449,
+      "lf_lines": 29,
+      "sha256": "7c88c6212bed6587738394c48ee53239d5e0dad649638949e80849a2e0dec3b1",
+      "blob": "35f01b1b80e9ab627dbeb4c8445c795979203943"
+    }
+  },
+  "reports": [
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/checks/cjn-special-graph-results.json",
+      "source_path": "audit-native/cjn-full-proof/special-graph-results.json",
+      "bytes": 5051,
+      "lf_lines": 392,
+      "sha256": "74ab3ffdd9289b5f68dcb732112449ae31eb7136d93475bc0abb1331a035dc6c",
+      "blob": "91739067dba582f96ddcc7782695938a3feeca55",
+      "byte_exact_report_reproduction": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/checks/cjn-direct-color-results.json",
+      "source_path": "audit-old/cjn-full-proof-review/direct-color-results.json",
+      "bytes": 2204,
+      "lf_lines": 166,
+      "sha256": "3d7eb45a7659338fe6c2a3c2aff1b01540cc950204509b624b411dbd0158130b",
+      "blob": "f03e5ff4ae10acf0e7a7503d7c99b3443cc7ccc2",
+      "byte_exact_report_reproduction": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/checks/cjn-reachable-branch-results.json",
+      "source_path": "audit-native/cjn-repair-probe/reachable-certificate-results.json",
+      "bytes": 8965,
+      "lf_lines": 617,
+      "sha256": "5cacd49004ac5105ad948d4a47def11ba13e81d80ab3bbcc7a4709dfa350f921",
+      "blob": "64becfba45e83c78aa4ef382e51910e2df26247f",
+      "byte_exact_report_reproduction": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/checks/cjn-generated-direct-results.json",
+      "source_path": "audit-old/cjn-generated-branch-review/direct-generated-results.json",
+      "bytes": 9717,
+      "lf_lines": 653,
+      "sha256": "06ee392454daa77daa26b858b19a4afcc1c7bf32ef1bad90d763f9bf68b8b909",
+      "blob": "25adf2dc617a95b5c238b4aa4f5907cf5833c0cd",
+      "byte_exact_report_reproduction": true
+    }
+  ],
+  "verification": {
+    "runs": [
+      {
+        "checker": "cjn-special-graph.py",
+        "exit_code": 0,
+        "stdout": "base_unrestricted -2 2 4\nbase_remark3 1 -1 1\nsubdivision_unrestricted -2 2 4\nsubdivision_admissible_restrictions 1 -1 1\nH2_asymmetric_restriction -2 2 2\nEq90 {'j2_in_Q_j3_out': 0, 'j3_in_Q_j2_out': -1}\ncjn-special-graph.py 2675 65 6b7dc245687425f40aa4091dc23fa023fc445210370357e86981dd3df9203a65 f3d35cfbad40b2e06d7392033a9481af45553e23\ncjn-special-graph-results.json 5051 392 74ab3ffdd9289b5f68dcb732112449ae31eb7136d93475bc0abb1331a035dc6c 91739067dba582f96ddcc7782695938a3feeca55\n",
+        "stderr": ""
+      },
+      {
+        "checker": "cjn-direct-color.py",
+        "exit_code": 0,
+        "stdout": "{\"seven_unrestricted\": {\"R\": -2, \"count\": 4}, \"seven_restricted\": {\"R\": 1, \"count\": 1}, \"nine_positive_distinguished_current\": {\"R\": 1, \"count\": 1}, \"H2_asymmetry\": {\"R\": -2, \"count\": 2}, \"Eq90\": {\"j2_in\": 0, \"j3_in\": -1}}\n",
+        "stderr": ""
+      },
+      {
+        "checker": "cjn-reachable-branch.py",
+        "exit_code": 0,
+        "stdout": "[(-12, 18), (-5, 9), (-1, 3), (0, 2), (1, 1)]\ncjn-reachable-branch.py 1824 48 2a53810ad010ee6691a0476bd4f6d34c3813955345c2364f4c5d941c6dce3451\ncjn-reachable-branch-results.json 8965 617 5cacd49004ac5105ad948d4a47def11ba13e81d80ab3bbcc7a4709dfa350f921\n",
+        "stderr": ""
+      },
+      {
+        "checker": "cjn-generated-direct.py",
+        "exit_code": 0,
+        "stdout": "[(-12, 18), (-5, 9), (-1, 3), (0, 2), (1, 1)]\nsmoothed -1 1\n",
+        "stderr": ""
+      }
+    ],
+    "complete_partition_sets_equal": true,
+    "seven_unrestricted": -2,
+    "seven_restricted": 1,
+    "nine_current_two_restricted": 1,
+    "Eq90_branches": [
+      0,
+      -1
+    ],
+    "six_prefix_R": [
+      -12,
+      -5,
+      -1,
+      0,
+      1
+    ],
+    "six_prefix_counts": [
+      18,
+      9,
+      3,
+      2,
+      1
+    ],
+    "smoothed_values": [
+      -1,
+      1
+    ],
+    "scope": "Exact finite integer certificates, not floating point correlations and not a proof of original critical amplitude."
+  },
+  "peer_refresh": {
+    "from": "0521c6ce300193d6b20476b7a6943584afec9411",
+    "preparation_head": "33f097f5ef7352f2e0bbcc09f4285fcc7e42d25a",
+    "concurrent_commits": 5,
+    "peer_changed_leaf_paths": 53,
+    "own_changed_leaf_paths": 0,
+    "reading_scope": "Full commit/tree inventory only for newly refreshed peer paths; their new mathematics is not adopted by this batch."
+  },
+  "previous_publication_receipt": {
+    "path": "publication-batch44.json",
+    "bytes": 19063,
+    "lf_lines": 263,
+    "sha256": "cb22c2331bd97ae8daa1c82633a78cbc5c74626f27a3e38b9d9b2990a02c246a",
+    "blob": "c7175838e2ae0f5dd81fe6673ace192eda15cd21"
+  },
+  "new_document_identities": [
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/cjn-full-proof-audit.md",
+      "bytes": 18591,
+      "lf_lines": 183,
+      "sha256": "98a1caf28fb061608dadb6b13012884b9448a3ba7bc560c3ac39c84a4720907d",
+      "blob": "6d5e1171a32f2c7b097702631bd4d928ca1b68d0"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-cjn-full-proof-audit.md",
+      "bytes": 18725,
+      "lf_lines": 165,
+      "sha256": "b9ae4b6634a526562b3fc0c168528253d8b2ed4e9b21380b41b74a24e32efbf9",
+      "blob": "c1991ab88b60ba435e2ca12d2e70eec5027435a1"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/cjn-generated-branch-obstruction.md",
+      "bytes": 6911,
+      "lf_lines": 73,
+      "sha256": "8240d6db604445409fa86347393e9568e985c2f197bd3e4e9a9d098880924770",
+      "blob": "c8233daf317c2797476092c2fd9b0d123da495f8"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-cjn-generated-branch-obstruction.md",
+      "bytes": 11789,
+      "lf_lines": 108,
+      "sha256": "fbb8b8519cc8c6d5d2c3238f4a4aef0a95475db8f806009f07b7e274c69c353c",
+      "blob": "8a43ba64122c14ed96de533f1e780e9daa95dded"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-cjn-coefficient-chain.md",
+      "bytes": 11992,
+      "lf_lines": 93,
+      "sha256": "d6250480cca5b57c08d827459fbd7fe2d2a1dd77269cd11293c789f6b4cd9b0a",
+      "blob": "9a7af71c9bf3f11b49bf777604067cf32f55306d"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/cjn-source-audit.md",
+      "bytes": 7594,
+      "lf_lines": 59,
+      "sha256": "62c09c675fb6e5e82b7cd0f24eab0a147d61820cb0410609fcd41dfd8c8625df",
+      "blob": "33bf12fa1046dbee6049129f798606c7e4b494be"
+    }
+  ]
+}

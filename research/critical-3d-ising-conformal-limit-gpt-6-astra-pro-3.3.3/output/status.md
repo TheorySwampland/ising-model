@@ -2,7 +2,21 @@
 
 第一阶段固定接续记录：[九个已发布批次与原始开放前沿](continuation-2026-10-07.md)；[逐批实际父提交、完整树核验和文件哈希](continuation-publication-2026-10-07.json)。[272d7a69 来源核查](../input/concurrent-refresh-272d7a69.md)和 [52d694c8 新批次核查](../input/concurrent-refresh-52d694c8.md)保留各自固定时间的来源及缺口。后续最新结果置于本页前端；以下历史状态与较旧待办以明确的后继证明为准。
 
-更新：2026-10-08 UTC，固定奇次 FO 与正根标量 Herglotz 预算、完整非作者审查和协调核查通过。每个固定 m≥2 的完整原 SQ 低次增益由 C_m α³V[δ^(1/(m+1))+R^−1] 控制；正根标量实际 spectator 加强由审稿 RHR9 推出并独立复核，未推广为逐标签界。原作者精确恢复与新 checker 重建分别登记。完整次数尾、CP17、实际正幅度、固定纯幂全场 F 和完整 SCT 仍开放。**原始联合问题尚未解决。** [本批来源与边界](../input/fixed-odd-source-audit.md)及[第43批发布回读](../input/publication-batch43.json)已保存。
+更新：2026-10-08 UTC，第45批完整核查 CJN arXiv v2：七边 admissible restricted coefficient 与六边实际生成局部分支有精确错号证书及完整非作者审查；相同图的 unrestricted 符号正确，最终单调性定理没有被反驳，未取得期刊证明正文。既有 SQ／FO／标量 RH／EG／GLM 不依赖该辅助命题。新的 matched-reference 后验候选另行独审，完整后验尾、CP17、实际正幅度、固定纯幂全场 F 与完整 SCT 仍开放。**原始联合问题尚未解决。** [本批来源与范围](../input/cjn-source-audit.md)及[第44批发布回读](../input/publication-batch44.json)已保存。
+
+## 最新原始证明审计：CJN 辅助命题与可达分支的有限反例
+
+[CJN 完整证明审计](../work/cjn-full-proof-audit.md)和[完整非作者审查](../work/review-cjn-full-proof-audit.md)对 arXiv:2207.12247v2 的 Proposition 2(43) 给出七边 admissible restricted coefficient \(R=+1\)，在四标记情形应有的 signed coefficient 为 \(-1\)。相同图的 unrestricted \(R=-2\) 具有正确符号；审稿另给 distinguished edge current 为2的九边扩展。
+
+[六边后继](../work/cjn-generated-branch-obstruction.md)及[完整审查](../work/review-cjn-generated-branch-obstruction.md)进一步表明：从 unrestricted 图在非 distinguished 顶点连续生成合法局部约束，分支系数也可依次成为
+\[
+-12,\ -5,\ -1,\ 0,\ +1.
+\]
+最后两个分支的 \(-1,+1\) 正确抵消，因此被否定的是逐项符号归纳；先完成一个顶点的相应合法路径仍有同一障碍。最终 Ursell 单调性定理与 unrestricted 符号结论没有被反驳。本批没有取得期刊证明正文，结论精确限定于已完整读取的 arXiv v2。
+
+[协调重算](../work/review-cjn-coefficient-chain.md)、[完整来源和适用边界](../input/cjn-source-audit.md)、[精确冻结档案](../input/cjn/frozen-manuscripts.json)及[四份有限证书的索引](../input/cjn-source-manifest.json)保存全部假设、实际 source blocks、disconnection 事件、独立 parity-first 核查和历史修复范围。局部 special-family 对称性可以分别处理分支来修补；一般归纳仍缺。独立的四阶 clock 证明以及本 unit 已发表的 SQ／FO／标量 RH／EG／GLM 不因此失效。
+
+[第44批发布回读](../input/publication-batch44.json)已归档。新的 matched-reference 完整后验候选另行审查，不计入本批已证结果；实际正幅度、CP17、完整后验尾、固定纯幂全场 F 与完整 SCT 仍开放。
 
 ## 最新固定奇次结果与正根标量估计
 
