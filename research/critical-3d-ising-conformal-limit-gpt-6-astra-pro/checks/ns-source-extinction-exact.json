@@ -1,0 +1,181 @@
+{
+  "status": "passed",
+  "scope": "exact finite diagnostics; no critical or all-size proof",
+  "spin_oracle": "independent exact rational spin sums",
+  "current_scope": "odd parity sufficient for unpadded source-extinction identity",
+  "padding_scope": "not a new test of full integer-current completion or SP padding",
+  "fixtures": [
+    {
+      "name": "square_with_two_edge_tail",
+      "vertices": 6,
+      "edges": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          4,
+          5
+        ]
+      ],
+      "t": "1/2",
+      "weights": [
+        "1",
+        "2",
+        "1",
+        "3",
+        "2",
+        "1"
+      ],
+      "components": 1,
+      "variance": "1807/34",
+      "delta": "4819235/6530498",
+      "missing_initial_mass_over_V": "0",
+      "totals": {
+        "mass": "1",
+        "first": "2499856/3265249",
+        "second": "60661/251173",
+        "ell": "60661/251173",
+        "nonbridge_loss": "2391777/26121992",
+        "bridge_excess": "2391777/26121992",
+        "unmatched": "129696/251173"
+      },
+      "counts": {
+        "parity_trajectories": 144,
+        "one_colour_prefix_edges": 112,
+        "zero_original_branches": 95,
+        "positive_extinct_branches": 95,
+        "distinct_original_stopped_records": 120,
+        "distinct_live_prefix_states": 108,
+        "distinct_bridge_prefix_states": 94
+      }
+    },
+    {
+      "name": "square_with_diagonal",
+      "vertices": 4,
+      "edges": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "t": "3/5",
+      "weights": [
+        "1",
+        "2",
+        "3",
+        "1"
+      ],
+      "components": 1,
+      "variance": "13233/305",
+      "delta": "18530969/19456921",
+      "missing_initial_mass_over_V": "0",
+      "totals": {
+        "mass": "1",
+        "first": "515485175/1245242944",
+        "second": "396963319/1245242944",
+        "ell": "396963319/1245242944",
+        "nonbridge_loss": "78406104/486423025",
+        "bridge_excess": "78406104/486423025",
+        "unmatched": "963569215/5603593248"
+      },
+      "counts": {
+        "parity_trajectories": 256,
+        "one_colour_prefix_edges": 55,
+        "zero_original_branches": 33,
+        "positive_extinct_branches": 33,
+        "distinct_original_stopped_records": 178,
+        "distinct_live_prefix_states": 77,
+        "distinct_bridge_prefix_states": 57
+      }
+    },
+    {
+      "name": "two_disconnected_edges",
+      "vertices": 4,
+      "edges": [
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "t": "1/2",
+      "weights": [
+        "1",
+        "2",
+        "1",
+        "3"
+      ],
+      "components": 2,
+      "variance": "20",
+      "delta": "397/800",
+      "missing_initial_mass_over_V": "91/100",
+      "totals": {
+        "mass": "1",
+        "first": "13/100",
+        "second": "13/400",
+        "ell": "13/400",
+        "nonbridge_loss": "0",
+        "bridge_excess": "0",
+        "unmatched": "0"
+      },
+      "counts": {
+        "parity_trajectories": 8,
+        "zero_original_branches": 4,
+        "positive_extinct_branches": 4,
+        "one_colour_prefix_edges": 4,
+        "zero_initial_pairs": 8,
+        "distinct_original_stopped_records": 8,
+        "distinct_live_prefix_states": 2,
+        "distinct_bridge_prefix_states": 2
+      }
+    }
+  ],
+  "counts": {
+    "sum_counts": {
+      "distinct_bridge_prefix_states": 153,
+      "distinct_live_prefix_states": 187,
+      "distinct_original_stopped_records": 306,
+      "one_colour_prefix_edges": 171,
+      "parity_trajectories": 408,
+      "positive_extinct_branches": 132,
+      "zero_initial_pairs": 8,
+      "zero_original_branches": 132
+    }
+  }
+}

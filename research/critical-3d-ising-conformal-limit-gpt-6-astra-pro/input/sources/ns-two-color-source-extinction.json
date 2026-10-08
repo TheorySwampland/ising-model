@@ -1,0 +1,114 @@
+{
+  "unit": "Ising 3.3.1",
+  "batch": "P22",
+  "date": "2026-10-08",
+  "obligations": [
+    "O3"
+  ],
+  "remaining": "No scale-uniform positive actual stopped-pool capture, no original positive fourth amplitude, and no completion of O1-O5. Fixed-scale critical response identities are not uniform growing-scale lower bounds.",
+  "publication_boundary": "Only this existing unit is writable. Frozen author-stage and review-stage provenance is kept verbatim; the final review and actual publication receipt qualify those historical labels. Preparation is not a claim that main moved or that a remote readback occurred.",
+  "scope": "Original one ordered G-weighted source pair, sourced-plus-vacuum currents, and synchronous NS parity queries. Finite connected free zero-field loopless graphs, uniform J>0, nonzero nonnegative source weights and all repetitions; disconnected initial graphs require SE19-20. SE1-24 are finite and independent of KS; SE25 and Section9 use only the separately proved KS fixed-source passage, hence no circular critical proof.",
+  "results": [
+    "SE3-7: source-response ratios are nonnegative supermartingales; shifted mass on an original-infeasible branch is retained. E X1/V=2-2delta+E ell and E X2/V=E ell<=delta in the original law.",
+    "SE9-15: extinction is supported on bridges of the actual remaining graph and equals 2t^(1-2r) times the two source-normalized side potentials. Nonbridge ordinary variance loss equals mean bridge excess of the initially vacuum colour.",
+    "SE16-20: equal anchored residual source sets give L1<=t^(-2)L2; unequal ones carry weighted mass at least 2-(1+t^(-2))delta. This is not an event-probability or geometry lower bound. The disconnected initial correction is 2(V^2-sum_C V_C^2)/V.",
+    "SE21-24: on an all-size Gaussian-weighted path family, actual q<=C_t/(N+1) recordwise and delta<=C_t_prime/(N+1), while E X1/V tends to2; one legal bridge ratio grows at least e^(-1/2)t^(-N-1). This is a graph-uniform inference obstruction, not a three-dimensional critical counterexample."
+  ],
+  "internal_inputs": [
+    {
+      "path": "../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/native-two-parity-stopping-batch14.md",
+      "bytes": 29286,
+      "LF": 266,
+      "sha256": "495a0d14addd90e8fd753ba8fb365230f3d58aa8a41bf61710e55561298c3911",
+      "git_blob": "752eb35dc455cb9465d91a05a6bc9d17e31bbd73",
+      "reading_scopes": [
+        "Complete current NS manuscript read by the nonauthor reviewer in P22; retention inherits its full P21 read and freshly reads opening through116. Root retains the previously read full algorithm. Prefix source cylinders, both colour reveals and deletion of every queried edge are the adopted scope."
+      ],
+      "role": "adopted proof input",
+      "commit": "42a93351bbfe71597aa3662f395f7f532351c130",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/42a93351bbfe71597aa3662f395f7f532351c130/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/native-two-parity-stopping-batch14.md"
+    },
+    {
+      "path": "work/single-stop-prediction-budget.md",
+      "bytes": 19713,
+      "LF": 278,
+      "sha256": "b9022b9495f303ae29723f05b786a289a2e71f83c9c8601c136f0eef0bc9c0d9",
+      "git_blob": "53f06f1a5b5438ac2f6aaa1c2048e9e0642ecbb5",
+      "reading_scopes": [
+        "Root, energy and nonauthor reviewer freshly read the complete P21 SP note; retention retains its full P21 author read and the stated P22 bounded rereads. Adopt actual single law, D, full component deletion and E ell<=delta; no positive capture premise."
+      ],
+      "role": "adopted proof input",
+      "commit": "42a93351bbfe71597aa3662f395f7f532351c130",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/42a93351bbfe71597aa3662f395f7f532351c130/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/single-stop-prediction-budget.md"
+    },
+    {
+      "path": "work/killed-source-critical-passage.md",
+      "bytes": 17637,
+      "LF": 146,
+      "sha256": "02442e4616a29df4418a4bb0e3f8c465c247ae44a659abf51932d4240da0e6eb",
+      "git_blob": "4a6364627a0be2342d4c55373f211c8c0470926e",
+      "reading_scopes": [
+        "Complete final KS proof read by root, retention and nonauthor reviewer. Used only for the critical Section9 extension of the independently finite SE1-24."
+      ],
+      "role": "new own critical passage",
+      "publication_boundary": "New own P22 bytes; the actual containing commit is recorded only after successful content publication. No historical commit is invented."
+    }
+  ],
+  "verification": {
+    "proof": "work/ns-two-color-source-extinction.md",
+    "independent_review": "work/review-p22-source-extinction.md",
+    "review_identity": "input/peer-audits/p22-math-review-identities.json",
+    "files": {
+      "work/ns-two-color-source-extinction.md": {
+        "bytes": 25476,
+        "LF": 475,
+        "sha256": "00037fab80f2b801e7df54305e346d9c0df03be53f3786bdf8050684da154c1a",
+        "git_blob": "856a4607086825f041d1aa055ded9d78caf8a3f5"
+      },
+      "work/review-p22-source-extinction.md": {
+        "bytes": 19953,
+        "LF": 188,
+        "sha256": "3469d6ada996e035f8d9f26a7b22cd2776caab9f5f2a985d54b0bad0248a1aa2",
+        "git_blob": "23795c8355781932c98aec06ca78db2b1530dc34"
+      },
+      "input/peer-audits/p22-math-review-identities.json": {
+        "bytes": 15724,
+        "LF": 315,
+        "sha256": "1e3d4b4beca15623b3dd7a5967f23ebed4dd985e83fb56ce5a2d0ec7a321ab11",
+        "git_blob": "cfa454d0b5e914845d1ee590fab8f48006fd524a"
+      },
+      "work/killed-source-critical-passage.md": {
+        "bytes": 17637,
+        "LF": 146,
+        "sha256": "02442e4616a29df4418a4bb0e3f8c465c247ae44a659abf51932d4240da0e6eb",
+        "git_blob": "4a6364627a0be2342d4c55373f211c8c0470926e"
+      },
+      "checks/check_ns_source_extinction.py": {
+        "bytes": 9816,
+        "LF": 238,
+        "sha256": "dc137e403f1bd310e7dc5b02344739b59a45a307fddfdba840a1d552d7b1d048",
+        "git_blob": "d70d7dd1d3d7e3339f89680507305edcc03b8b4d"
+      },
+      "checks/ns-source-extinction-exact.json": {
+        "bytes": 4070,
+        "LF": 181,
+        "sha256": "65711e783ef804073f8ec870a45df799a8adb924cc5b9b8685098d57b5d38af7",
+        "git_blob": "7957f6882a7f0833eb505adf9487454603154c39"
+      }
+    },
+    "roles": "Retention derives finite SE and the all-size path calibration; root independently contributes the two-colour budget and bridge reconstruction, and derives KS. Retention also independently identifies the killed-source interpretation. Energy contributes the source-potential comparison check and authors the operational EP memo. The peer-intake reviewer does not contribute to these derivations and independently reads the complete final SE, KS and EP manuscripts and the exact finite diagnostic. Root reads all final mathematical texts and the full final review. The separate frontier review is explicitly by the SE author and is a contributor scope review, not the independent mathematical review.",
+    "boundary": "Analytic proof, nonauthor proof review, exact finite diagnostics and byte/registry consistency are distinct evidence. No formal-proof or literature-wide novelty certification is claimed.",
+    "finite_testing": {
+      "code": "checks/check_ns_source_extinction.py",
+      "output": "checks/ns-source-extinction-exact.json",
+      "result": "PASS",
+      "fixtures": 3,
+      "parity_trajectories": 408,
+      "distinct_stopped_records": 306,
+      "distinct_live_prefix_states": 187,
+      "distinct_bridge_prefix_states": 153,
+      "positive_extinct_branches_in_cached_one_colour_transitions": 132,
+      "scope": "Root runs exact rational parity enumeration and an independent direct spin-moment oracle. The nonauthor reviewer reads the complete code and results without claiming a separate run. Graphs are square-plus-tail, square-plus-diagonal and disconnected two-edge graph; t=1/2 or3/5. No old diagnostic is imported or rerun, no full integer-padding check or critical/all-size proof is claimed."
+    }
+  }
+}

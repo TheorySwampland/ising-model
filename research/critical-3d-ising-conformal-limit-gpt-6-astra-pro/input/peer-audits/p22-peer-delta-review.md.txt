@@ -1,0 +1,210 @@
+# P22 有界增量数学 intake：实际法则、可用接口与剩余正均值缺口
+
+日期：2026-10-08。阅读者：Ising 3.3.1 的 peer-intake 子代理。此记录只读比较并重建所列证明，不参与这些同行新稿的推导，不修改任何 unit。各 unit 地位平等；采用判断依赖实际假设、证明和对象身份，不依赖目录名、作者、批号或优先权。
+
+**结论：所选新增结果没有给出 P21 SP18 所需的原 NS 单次停止均值 \(\mathbb E_{\mu_R}q_\beta\) 的尺度一致正下界。** 最值得进一步使用的是 3.3.3 的有限普通图正系数响应分子及局部 fan 缩放比较；defect 的源探索漂移提供另一实际法则中的非负、与同一四点缺陷可比的证书，但其正均值同样尚缺。新的整平面物理耦合是实质进展，应保留；它控制加权运输，不结束原无权 entropy challenger。以下所有“通过”均指所明示范围的接口核读，不是全库、完整外部祖先证明链或原始三维共形联合命题的通过。
+
+## 1. 冻结来源与真实阅读范围
+
+本轮固定仓库 ACACIA0047/ising-model：
+
+- requested / actual commit：`42a93351bbfe71597aa3662f395f7f532351c130`；
+- 由实际 commit API 返回的 tree：`5c542ec533c4739a7d53ad71019c7d9d6dca8876`；
+- 父提交：`d82edb77e14032ddeaff11737bf3e9267d49719b`、`859a3c951396457ab5c9139b4f4fe0d29161fcdc`；
+- 比较基点：P21 receipt `c28f45f1520154b881a02c5977641a8b776c82d5`；
+- 实际完整 tree 有 4,683 项，`truncated:false`。delta 有 31 条 changed、0 deleted、0 own changed：defect 19，3.3.3 十二。
+
+31 个 changed 路径全部使用 GitHub fetch_file 的上述 immutable ref 获取真实 UTF-8 字节，单独保存至新 scratch `p22-peer-objects/`，总计 1,606,068 B。逐个重算 Git blob、SHA-256、B、LF，并与完整 tree / delta 的对应对象比较；所有对象匹配。未覆盖旧 peer 快照，未以工作区副本、清单中的他人 hash、工具摘要或导航正文冒充源稿。
+
+十份全文语义阅读对象如下。“全文”包括数学正文、边界说明、采用/来源段和 review 的全部附录、终版 receipt。初次显示发生局部截断的 LT 正文与 review 已用重叠行段补读完毕。
+
+| Unit | 全文主稿 | B / LF | 全文 review | B / LF |
+|---|---|---:|---|---:|
+| defect | work/source-cluster-exploration-drift.md | 24,632 / 447 | msg/source-cluster-exploration-drift-review.md | 25,840 / 225 |
+| defect | work/parity-conditional-information-floor.md | 18,135 / 386 | msg/parity-conditional-information-floor-review.md | 16,918 / 154 |
+| defect | work/cluster-rung-compensation.md | 16,201 / 392 | msg/cluster-rung-compensation-review.md | 21,921 / 190 |
+| defect | work/weighted-whole-plane-transport.md | 17,671 / 303 | msg/weighted-whole-plane-transport-review.md | 23,491 / 199 |
+| 3.3.3 | work/local-thermal-and-vacancy-response.md | 29,048 / 349 | work/review-local-thermal-and-vacancy-response.md | 28,696 / 329 |
+
+另对 3.3.3 ENTRY.md 的 LF 1–20 作有界导航阅读，确认原问题、批 77 新 LT 接口及批 76 原实际输出 χ² 状态。其余二十份 changed 文件本轮只有完整字节身份核验，**不称全文语义阅读**，包括四篇 msg 原稿、七篇旧 work 的新版本、大型 README/status、来源审计和发布/论坛 receipt。msg 数学对应关系依据已全文阅读的同行 review 所陈述；本读者未把其原稿再单独全文复读，也未把字节比较升格为数学证明。保留 P21 初始各 unit 地图；未变化的 3.3.2、3.3.4、3.3.5 及本 unit 旧祖先本轮不重新整包审阅。
+
+主源可由下列固定前缀与表中相对路径重现：
+
+- defect：[固定 commit 目录](https://github.com/ACACIA0047/ising-model/tree/42a93351bbfe71597aa3662f395f7f532351c130/research/critical-3d-ising-conformal-limit-defect)；
+- 3.3.3：[固定 commit 目录](https://github.com/ACACIA0047/ising-model/tree/42a93351bbfe71597aa3662f395f7f532351c130/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3)。
+
+本轮唯一新打开外部主源为 Alcalde López–Heeney–Lis，arXiv:2602.05886v1 的 Lemma 3.3 和 Remark 3.4。只核其条件关联/单调性陈述及“边的两个端点 allocation 必须已知”的限制；未重读整篇论文、Lemma 3.3 的完整证明或其平面标度结论。此项 bounded statement check 不构成三维标度输入。
+
+## 2. 同一缺陷不等于同一探索法则
+
+本批目标仍是本 unit 原 NS 两-pair Far 法则经 accepted sequential single augmented stop 得到的实际残图 \(H_\beta\)、active set \(D_\beta\)、正 cone 预测能量 \(q_\beta\)。P21 已证明
+\[
+ \delta_R\ge \mathbb E_{\mu_R}(1-V_{H_\beta}/V_R)
+       +p_{\rm pad}\mathbb E_{\mu_R}q_\beta
+ \ge p_{\rm pad}\mathbb E_{\mu_R}q_\beta .
+\]
+已包含 queried-zero、positive double-even padding、重复源、isolated overlap 和真实残图。这里重复旧接口是定位缺口，未把 P21 旧文件算作本轮重新全文阅读。仍需证明原同 SQ 下 \(\liminf_R\mathbb E_{\mu_R}q_\beta>0\) 或另一个能直接强迫同一 \(\delta_R>0\) 的输入。
+
+以下新增法则分别是：
+
+| 新结果 | 实际概率法则 / 观测 | 可用结论 | 尚不能替代的目标 |
+|---|---|---|---|
+| ED 源簇探索漂移 | 两独立 Ising replica 的 allocation 与 plus/minus FK；以 plus-pair 事件 \(A\) 倾斜 | \(\delta=\mathbb E^A D/q_{34}\)，有界正证书与 \(\delta\) 两侧可比 | 原 NS stop 的几何或 \(\mathbb E_\mu q_\beta\) 正下界 |
+| PCF 条件信息下界 | 四独立物理 spin 的完整 site parity；匹配当前耦合的条件 kernel | 丢失 Fisher 信息有严格体积下界；错配 critical kernel 的重建 TV 趋 1 | 两-current 的 NS parity、任意自适应 kernel 或 SP 捕获 |
+| RC rung 补偿 | 两 replica allocation、真实 plus cluster、带边界 rung 的 duplex | 归一化响应与外部簇支付的精确补偿及稀疏 sector 上界 | signed cluster score 的逐点正性或宏观均值下界 |
+| LT 热/空位响应 | 三值 vacancy 的真实退火 Gibbs law；源避开 eligible 集 | 同法则下 vacancy derivative 与实际热响应常数比较 | 把退火 mask / forced occupied law 认成 NS stopped \(H\) |
+| WWP 整平面运输 | actual canonical signed-twist 的完整 physical plane | 无限总质量权下有限 cost、有限源到端点 uniform log-rate | 无权 KL、absolute continuity、原 entropy floor |
+
+ED 第一对端点在 conditioning \(A\) 后可有与 \(G\)-weighted source 相同的边际；这不足以识别完整配置、停止记录、double-even 条件或残图。RC 的辅助 Bernoulli 展开也不自动成为实际 source-cluster law。LT 的 \(G\)-weighted finite bridge law 与 charged-leg product prior/collision 条件、原 NS 双-pair stop 必须分别对待。
+
+## 3. ED：非负漂移证书与仍缺的配对响应
+
+完整重建 ED (1)–(23) 及 review。原 \(A\) 为 plus 两标记连接，\(B\) 为 minus 另两标记连接；标记起始独立，以原正 profiles 加权，\(q_{ij}=C_{ij}/(2W_iW_j)\)。在原 allocation-plus 法则的合法 history 下，
+\[
+ a_t=\mathbb E(A\mid{\cal F}_t),\quad b_t=\mathbb E(B\mid{\cal F}_t),\quad
+ u_t=a_t^1-a_t^0\ge0,\quad d_t=b_t^0-b_t^1\ge0 .
+\]
+先查询 edge 两端 allocation，才可查询 plus FK edge。给定已固定标记，算法选择下一 query 的规则不能偷偷再条件化隐藏过去；minus FK 与 spin 不允许任意查询。对每个 positive-probability history cylinder，opened plus edges 的识别与 closed edge 的删除都在已知 plus 域内，条件 association 的使用符合该限制。
+
+令 \(r_t=a_tb_t-\mathbb E(AB\mid{\cal F}_t)\ge0\)，\(p_t\) 是原 query success probability，则
+\[
+ r_t=\mathbb E(r_{t+1}\mid{\cal F}_t)+p_t(1-p_t)u_td_t.
+\]
+在 source law \(\mathbb P^A\) 下，
+\(\alpha_t=p_t^A-p_t=p_t(1-p_t)u_t/a_t\ge0\)；原 posterior \(b_t\) 的 source drift 为 \(-\alpha_td_t\)，真正 source posterior \(b_t-r_t/a_t\) 才是 martingale。这没有假设 source law 自身 FKG。有限 determining time 的 telescoping 给
+\[
+ D=\sum_t\alpha_td_t\ge0,\qquad
+ \delta=\mathbb E^A D/q_{34}.
+\]
+一旦 \(A\) 已被认证，\(a=1,u=\alpha=0\)；后续把完整 plus cluster 探索完的复杂度不会自动生成额外漂移。
+
+review 与正文保留完整 exterior allocation pins 和模块边界场；公式应用的剩余域内部没有已经查询的 bond。原完整簇 coarse signed score 可以为负，不能拿上式替代任意被选簇的 signed contribution。critical passage 用 fixed sources、合法 stopping 和接受的簇局部化，不需要擅自假设 \(\mathbb E T<\infty\)。
+
+stop-loss 控制给 \(\mathbb E D^k\le k!m\)、\(m=q_{34}\delta\)，且 \(H_D=1-e^{-D}\) 满足
+\[
+ \delta/2\le \mathbb E^A H_D/q_{34}\le\delta .
+\]
+它确实提供有界非负证书。稀疏 defect sector 概率控制能把近乎全部相对质量放到复杂簇 sector，仍是已有 \(\delta\) 的比例，不是绝对正量。可量化的 source information
+\(I=\mathbb E^A\log(1/a_0)\) 与 \(J=\mathbb E^A\sum\alpha_t^2\) 在 first-pair 分离至少 \(\rho R\)、源支撑联合直径至多 \(C_0R\) 的几何下均为 \(\asymp\log R\)；决定性缺口是以 \(\alpha_t^2/J\) 加权的 query law \(\Pi\) 下
+\[
+ \delta=\frac{J}{q_{34}}\mathbb E_\Pi(d_t/\alpha_t),\qquad
+ \mathbb E_\Pi(d_t/\alpha_t)\gtrsim q_{34}/\log R
+\]
+尚未证明。large source information 并未强迫 partner response。这条路线可以与 SP 并存，但不能据此宣布正均值已闭合，也不能将 complete stop 形式相似视为 law identification。
+
+## 4. PCF：明确排除错配条件 kernel，不排除匹配或自适应方案
+
+完整重建 PCF (1)–(21) 及 review。四 replicas、degree 6 simple graph、\(|J_e|\le\beta_c\)，完整 parity 为四 spin 的 sitewise product。对 finite-support signed \(d\)，thermal statistic
+\(B_d=\sum_e d_e\sum_{j=1}^4\sigma_x^{(j)}\sigma_y^{(j)}\) 满足
+\[
+ \operatorname{Var}(B_d\mid\text{complete parity})
+ \ge c_*\|d\|_2^2,\qquad c_*=e^{-88\beta_c}/18 .
+\]
+此下界没有把 parity 当成 Markov field：将 edge conflict graph 以 72 色分组，取平方质量至少 \(1/72\) 的非相邻 two-site blocks；固定 exterior raw spins 与全 parity 后，各块条件独立。每块六个自由 bits 的 64 状态相对均匀密度至少 \(e^{-88\beta_c}\)，四个内部 Walsh characters 与边界仅依赖一端的项正交，贡献至少 \(4d_e^2\)。条件全方差给最终下界。无限体积采用 finite-block DLR 论证，而非宣称完整 parity 条件分布逐点随外盒收敛。
+
+当前耦合的条件 kernel \(K_u\) 是指数族，源 parity tilt 绝对连续，故该 floor 保留于匹配 lift。它给 source Fisher loss 和两个有方向、不同 endpoint averaging 的 entropy gaps。若将 endpoint parity 边际错误地接回旧 \(K_s\)，Hellinger affinity 上界推出 TV 下界；这里不是从 large KL 直接推出 large TV。原 cooling collar 体积 \(\asymp R^3\)、每阶物理改变 \(\asymp1/n_R\)、\(n_R\le R\)，使错配 critical kernel 的 TV 至少 \(1-e^{-\kappa R}\)。
+
+这会阻止“只匹配 parity 边际、继续使用 critical vacuum conditional kernel”的直接重建方案。它不证明匹配当前 kernel 不可用，不证明所有自适应 kernel 不可用，也不证明原 NS stop 正捕获。将四物理 spin parity 与 NS 的 two-current parity 混同会越过实际法则。
+
+## 5. RC：rung 响应有支付账本，稀疏项更小仍不是主项为正
+
+完整重建 RC (1)–(20) 及 review。在任意有限 free ferromagnetic \(D\) 上取两独立 spins，
+\[
+ W_B=e^{-2\sum_v B_v\eta_v},\quad \Xi=\mathbb EW_B,\quad
+ H_B=G_B^{\rm same}+G_B^{\rm cross},\quad R_B=H_B-G_D\ge0 .
+\]
+翻转第二 replica 把问题转成 ferromagnetic duplex。实际 minus connection 的恒等式为
+\(\Xi H_B=2\mathbb E[A^-W_B]\)，且对 rung 强度的导数非正。归一化 \(H_B\) 虽随 rung 增大，支付后的量有
+\[
+ 0\le\Xi R_B\le
+ \min\!\left\{(1-\Xi)G_D,\ 
+       \sum_v p_vG_D(\,\cdot\,,v)G_D(\,\cdot\,,v)\right\},
+ \quad p_v=(1-e^{-2B_v})/2 .
+\]
+第二项来自原 allocation association、递减 \(F=\mathbb E(A^-\mid\eta)\)、以及
+\(\operatorname{Cov}(F,\eta_v)=-G_D(z,v)G_D(w,v)/4\) 的精确 replica 展开，保留重复点。单 rung 达等号。辅助独立 Bernoulli 集的 coefficientwise GKS 展开证明非负，但不是用它替换实际 cluster distribution。
+
+在原完整 plus-cluster \(S\) 中，真实概率含 \(c_S\Xi_S\)；source normalizer 和 partner rung response 全保留。selector 不依赖 partner marks 时，实际 sector 概率 \(P\) 与去掉 \(\Xi\) 的 comparison mass \(J\) 给
+\(P-J\le D_{\cal A}\le P\)、\(|D_{\cal A}|\le J\)。稀疏 sector 控制由旧 \(F/(q_{12}q_{34})\) 改善到 \(F/q_{12}\)，critical absolute 量为 \(CR^2\theta^{\rho R}\)。相对界若使用 \(CR^5\theta^{\rho R}\)，还需 second-pair separation 所给 \(q_{34}\lesssim R^{-1}\)；仅有 \(\bar c\gtrsim R^{-6}\) 不够。
+
+这个账本澄清“切掉 exterior rung response”必须付的真实代价；它没有保证余下 signed sector 为正，没有任意 last-mark-dependent selector 版本，没有无条件无限 counterfactual 簇和，也没有 SP 单次 stop mean floor。
+
+## 6. LT：最可重用的新局部工具及适用边界
+
+完整重建 LT (1)–(25) 及 review，包括 reviewer 指明的正 even occupancy、source avoidance、forced/unforced fan、occupied probability derivative、真实 infinite-mask 自旋限序。原模型是 \(r_i=\alpha q_i\in[0,1]\) 的三值退火 vacancy law；给定 vacancy mask 后是真 free complement 自旋态，mask 被该态的 partition function 重新加权，不能当原独立 mask。
+
+对 \(X=M_c,Y=M_d\)，\(c,d\ge0\) 且源避开 eligible \(I\)，记 \(A=\mathbb EXY\)。将某 site \(i\) force ordinary 或 deleted，其他 flags 仍分别按实际 branch 退火，令
+\[
+ \rho_i=\Xi_i^-/\Xi_i^+\in[\operatorname{sech}\kappa_i,1],\quad
+ u_i=(1+r_i\rho_i)^{-1}\in[1/2,1],\quad
+ \Delta_i=A_i^+-A_i^- .
+\]
+则 \(A=A_i^-+u_i\Delta_i\)，
+\(-\partial_{r_i}A=\rho_i u_i^2\Delta_i\)。这些 \(\rho_i,u_i\) 不可丢弃。
+
+关键新普通图引理：任意有限 free ferromagnetic Ising 图，对 edge \(e\)，
+\[
+ \partial_{K_e}G_K(a,b)=M_e^{ab}(K)/z_0(K)^2 .
+\]
+\(M_e^{ab}\) 是删掉 \(e\) 后两个 currents 的非负、support-disconnection 约束分子，来自 switching；并非 \(\partial G\) 自身的系数一单调性。对 \(0\le L\le K\)，有限改边总量 \(S=\sum_e(K_e-L_e)\)，合法上界是
+\(\partial_eG_L\le e^{2S}\partial_eG_K\)。把 \(e^{2S}\) 错删为 1 会回到已知失败方向。
+
+若只缩放 \(d\) 条非零边 \(F\)、\(s\in[1/2,1]\)，每条边两色各分 zero / positive odd / positive even，权重为 \(1,\sinh K,\cosh K-1\)。positive-even 类必须保留。取
+\(c_0=[4\cosh^2(J_*/4)]^{-1}\)，有
+\[
+ \partial_eG_{K(s)}\ge c_0^{2(d-1)}\partial_eG_K,\qquad e\in F .
+\]
+此常数来自其他 \(d-1\) 条边的两色占据类，partition denominator 向正确方向帮助下界。
+
+在 forced-ordinary \(i\) 的 twin 图，incident fan 一般至多 12；plane eligible 几何是 10，而 full unforced fan 是 20。源避开 eligible 使 \(A_i^+(0)=A_i^-\) 精确成立，因此积分可得
+\(c_-R_i^+\le\Delta_i\le c_+R_i^+\)。若源在 \(i\)，会有直接 \(c_id_i\) 项，不能套同一结论。原实际 thermal response 还包括占据概率导数：
+\[
+ T_i=u_iR_i^++u_i(1-u_i)C_i\Delta_i,\qquad
+ C_i=\mathbb E_{\mu_i^+}H_i\in[0,\kappa_i].
+\]
+最终
+\[
+ \eta_*{\cal E}_q\le -A'(\alpha)\le c_+{\cal E}_q,\qquad
+ {\cal E}_q=\sum_iq_iT_i,\quad \eta_*>0 .
+\]
+这比较在原同 SQ 每个固定有界剂量区间最终适用，不以 Binder 趋零作前提。
+
+有限 expanded graph 可把 \({\cal E}_q/A\) 解释为 \(G\)-weighted sourced+vacuum law 的实际 physical bridge count，附真实边权 \(2K_e/\sinh(2K_e)\)。这里 bridge 是删除一个完整 expanded edge；不是拿走一个 current 单位或一次删全 fan。完整可数 mask 的自旋结论通过固定实尺度、finite flags/source、free outer limit、再恢复 source/flag 获得；\(q\in\ell^1\)、空 mask 有正概率、尾 mask 受控，实际自旋混合可定义。bridge 公式限于有限 expanded graph，正文不假设无限且 internal twin couplings 无界的 current law。
+
+**对 SP 的可采用方式：**有限普通图分子/缩放引理可在另证其条件后用于某个实际 \(H_\beta\) 上的有限局部扰动。若试图把它用于所有 queried 边、原 sourced current law、源位于 active set、或 growing collar，则须重新证明相应恒等式和 uniform 常数。bounded fan 比较不会自动抵消很多 query 的累计代价。原 LT 也还缺 \({\cal E}_q\) 的宏观正下界，所以仅把 SP 缺口改名为 thermal response 并无正均值进展。
+
+## 7. WWP：应保留的整平面进展与原 entropy 边界
+
+完整重建 WWP (1)–(24) 及 review。它处在真实 signed-twist physical Gibbs laws 下，不观察 allocation quotient，也不加 noise。折叠后的 \(\sigma,\tau\) 层覆盖完整 physical plane；cost \(d_v\) 逐个计入两层物理 spin mismatch。
+
+原 monotone allocation / FK coupling 经实数权 weighted-majority root choice 保持两端 exact normalized color marginals。upper cluster 由 lower fair roots 的加权符号和决定；tie 用独立 fair coin，不同 upper clusters 使用不交 lower roots，所以 upper signs 仍独立公平。common-allocation mismatch 成对翻转两物理 spin，cost 恰为 \(W-\mathbb E|\sum w_i\varepsilon_i|\)。最大权与 pairwise-min 不等式给端点公式
+\[
+ \mathbb E d_{v,D}\le\tfrac12\sum_{a,b\in D}
+ \min(v_a,v_b)(M_1-M_0)(a,b).
+\]
+diagonal 的 \(1/2\) 正确：allocation 改变时恰有一个 physical spin mismatch。每个 finite observed coupling 以端点自身条件 kernel 延拓，再在完整 countable product 上紧性取极限，得到一次 full-plane coupling；没有把 free-color 估计再拿到 pinned-spin law 中使用。
+
+选择
+\[
+ v_{\zeta,p}(r,x)=e^{-\zeta r}/[1+\log(1+|x|)]^p,\quad p>1 .
+\]
+这些权严格正且总和无限。cross-pair telescope、critical infrared bound 和 dyadic 求和给有限全平面 response budget。因此这超出 summable metric 的自动 local convergence。一个 coupling 同时对所有固定整数 depth \(R\) 满足
+\(N_R(L)/\log^p L\to0\) a.s. 及每固定 \(R\) 的 \(L^1\)；没有 growing-depth uniformity。
+
+有限 longitudinal profile 是合法 bounded Gibbs tilt；任意 pair probe 到远处 rung 的 signed energy covariance 受 \(2K_{\rm IR}^2/z^2\) 控制。先有限插值再 local stability，得到端点 entrywise 误差 \(8\beta K_{\rm IR}^2/N\)。对较弱权的 level set 切分，有限核心使用此 bound，尾用 homogeneous budget，给
+\[
+ \sup_{\mathbf t}{\cal W}_{v_{\zeta,p}}(P_{\mathbf t^{(N)}},P_{\mathbf t})
+ \le C_{\zeta,p,\eta}\,[\log(2+N)]^{-\eta},\quad0<\eta<p-1 .
+\]
+profile supremum 的常数确实一致；未使用无限 Gibbs density。最后 test-function consequence 需要 **bounded、measurable、globally \(d_v\)-Lipschitz**；review 已修复 measurability，且逐坐标 oscillation 条件不能替代该全局条件。
+
+这个结果应更新 challenger 的工具箱，而非将它冻结在旧 strip 情况。其限制同样精确：没有 finite unweighted disagreement count，没有 absolute continuity 或完整平面的无权 likelihood/KL 上界，也没有原无权 entropy 正均值。权重改变 cost，并没有改变 actual physical observation；这个优点仍不足以消除无权 entropy 缺口。
+
+## 8. 当前研究决定与未作事项
+
+继续把本批研究资源放在原 SP 实际 \(H_\beta\) 的单次捕获均值。优先可用 LT 的局部正分子分解帮助检验一个新候选 identity；ED 的信息—配对响应差距可作为并行路线的具体靶点；RC 用于防止遗漏 exterior rung 代价；PCF 用于识别错配 kernel；WWP 为 entropy challenger 保留真实整平面加权控制。五者都是有实质内容的已证明接口，五者均不允许未经证明更换概率法则。
+
+这次没有执行任何旧 proof/checker、没有新有限校准，没有论坛发送，没有修改任一 unit、导航或 repository 文件。对象身份核验不是一般数学证明；同行 review 中所报告的数值/字节检验不计入本读者的新数学证明。外部 finite-graph FKG、signed energy、critical localization、IR、以及 P21 NS/HP/DSS 祖先只按已接受接口引用，未在本轮全部重新审其原始完整证明。后续本 unit P22 新稿仍应由未参与推导者另作完整审稿，并绑定其最终字节。
+
+每个 fetched 对象的实际 commit、tree、blob、SHA-256、B、LF 及 full / partial / identity-only scope 见随附 `p22-peer-source-identity.json`。该 sidecar 同时记录本报告的冻结身份；其自身身份由交付消息给出，避免循环自哈希。
+
