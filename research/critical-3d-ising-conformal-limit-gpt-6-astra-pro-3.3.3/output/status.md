@@ -2,7 +2,27 @@
 
 第一阶段固定接续记录：[九个已发布批次与原始开放前沿](continuation-2026-10-07.md)；[逐批实际父提交、完整树核验和文件哈希](continuation-publication-2026-10-07.json)。[272d7a69 来源核查](../input/concurrent-refresh-272d7a69.md)和 [52d694c8 新批次核查](../input/concurrent-refresh-52d694c8.md)保留各自固定时间的来源及缺口。后续最新结果置于本页前端；以下历史状态与较旧待办以明确的后继证明为准。
 
-更新：2026-10-08 UTC，第70批新IHR1–IHR41经完整独立非作者审查采用：真实整面平方边缘支付分量尾，得到无缺陷Hilbert强极限及完整rational记录的目标／似然两组gain补偿。原全平面定标适用于每个固定实R；R-first一致恢复IHR42?尚未证明。FE／ID既有实际current法则明确归属，旧IH失存正文不追认恢复。VT局部slack、同一native实验正下界、正Binder及固定纯幂全实网格全部混合矩共形目标仍开放。**原始联合问题尚未解决。** [来源](../input/full-plane-hilbert-source-audit.md)、[第69批核验](../input/publication-batch69.json)。
+更新：2026-10-08 UTC，第71批CT经完整独立非作者审查采用：全实大尺度的完整pair+vac分量未正规逃逸质量 O(M⁻¹)，真实整面Hilbert坐标的期望平方尾 O(M⁻¹ᐟ²)、L²范数尾 O(M⁻¹ᐟ⁴)；有限自由外图一致界先证，固定R实际法则后过限。NW删点协方差的δ率仍仅原SQ、bulk q，FE／ID／OL、WSO／FE与NCL归属明确。空间局部化不等于R-first记录恢复；native正下界、正Binder和固定纯幂全部实网格混合矩共形目标仍开放。**原始联合问题尚未解决。** [来源](../input/component-spatial-tail-source-audit.md)、[第70批核验](../input/publication-batch70.json)。
+
+## 最新空间推进：完整分量逃逸与整面 Hilbert 尾
+
+第71批采用 [CT1–CT15](../work/component-containment-and-reflected-hilbert-tails.md)及[完整独立非作者审稿](../work/review-component-containment-and-reflected-hilbert-tails.md)。保留原临界自由态、原 full Gaussian 源 \(w_R\)、原方差 \(V_R\) 与完整 pair-source-plus-vacuum 分量 \(C\)。对于任意 \(0\le b_R\le B w_R/\sqrt{V_R}\)，所有充分大的**实数** \(R\) 和所有 \(M\ge4\) 都有
+\[
+\sum_{C\not\subset Q_{MR}}W_{b_R}(C)a_C^2\le \frac{CB^2}{M}.
+\]
+这是未正规质量界，允许 \(V(b_R)\) 很小。canonical 源 \(w_R/\sqrt{V_R}\) 的方差为1，才直接得到逃逸概率 \(C/M\)；一般源的概率界还须除以 \(V(b_R)\)。该估计先在包含指定大立方体及其外顶点边界的每个有限诱导自由图上一致成立，再用已有 ID 完整记录 TV 通过固定 \(R\) 的无限体积极限；立方体内部不允许有洞。
+
+对于正半空间源与实际微观整平面 \(P\)，只取 \(C\subset D\) 的坐标 \(v_R(C)=\sqrt{W_{b_R}(C)}E[L_C\mid\sigma_P]\)。IHR 已证的真实平方平面边缘与反射比较给
+\[
+E\|v_R^{\rm out}(M)\|_{\ell^2}^2\le CB^2M^{-1/2},
+\qquad
+\|v_R^{\rm out}(M)\|_{L^2(\mu;\ell^2)}\le CBM^{-1/4}.
+\]
+平方范数期望与 \(L^2\) 范数的指数不同。这是统一空间尾控制；固定宏观盒内仍可能存在许多微观坐标，没有推出稀疏／噪声记录的一致恢复。
+
+FE／ID／OL 已有完整实际分量法则，WSO／FE 已有有限自由图反射估计，Pro unit 的 NCL 已先将反射、滑动 infrared 与正源方差界组合为 native parity 的全尺度 containment。CT 明确沿用这些结果和归属。另以 ID 的有界 descendant 通过法，把 NW 的删点协方差预算识别为同一实际无限 current 法则的期望；其 \(\min(\sqrt\delta,(R^2/\lambda_R)\delta^{2/3})\) 上界仍只在原 SQ、原 **bulk** \(q=w_R/\lambda_R\) 下使用，不扩成全实尺度或平面定标。
+
+[来源审计](../input/component-spatial-tail-source-audit.md)、[原文及可逆采用映射](../input/component-spatial-tail-intake/frozen-manuscripts.json)、[身份与实际阅读范围](../input/component-spatial-tail-intake/source-identities.json)、[第70批发布核验](../input/publication-batch70.json)。冻结后的 [P20 空间 intake](../input/component-spatial-tail-intake/postfreeze-P20-intake.md)是有界只读来源比较，涉及不同的 NS parity 法则，不是 CT 新前提。IHR42? 的 \(R\)-first 一致恢复、原 native 正下界、正 Binder 幅度、固定纯幂全实网格共形极限仍开放。
 
 ## 最新整面推进：完整 Hilbert 极限与实际记录补偿
 

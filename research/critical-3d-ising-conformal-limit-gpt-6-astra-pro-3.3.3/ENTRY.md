@@ -14,6 +14,8 @@
 
 ### 补充背景
 
+2026-10-08 UTC，第71批[CT完整分量空间尾](work/component-containment-and-reflected-hilbert-tails.md)及[完整独立非作者审稿](work/review-component-containment-and-reflected-hilbert-tails.md)采用。全实大尺度的Gaussian包络源给未正规逃逸质量 CB²/M，并先统一于包含大盒及外边界的有限自由图；实际整面平方Hilbert坐标的期望平方尾为 CB²M⁻¹ᐟ²、L²范数尾为 CBM⁻¹ᐟ⁴。FE／ID／OL、WSO／FE及NCL已有法则和全尺度containment明确归属。ID将NW原SQ bulk删点协方差预算识别为真实无限法则期望；该δ率未扩成全尺度。空间局部化尚未支付R-first记录恢复，native正下界、正Binder及完整共形目标仍开放。[来源](input/component-spatial-tail-source-audit.md)、[精确原文](input/component-spatial-tail-intake/frozen-manuscripts.json)、[第70批核验](input/publication-batch70.json)。
+
 2026-10-08 UTC，第70批[新IHR整面Hilbert重构](work/full-plane-hilbert-reconstruction.md)及[完整独立非作者审稿](work/review-full-plane-hilbert-reconstruction.md)采用。实际平方平面边缘的尾比较排除条件分量质量丢失，证明任意有限平面穷尽的强Hilbert收敛及完整rational记录的两组真实gain补偿；目标与似然增益不混同。固定每个实R、原q=w/λpl的hard-minus-Gaussian误差受同profile残留控制并终端趋零。IHR42?的R-first一致恢复仍开放，未得native正下界、正Binder或完整共形目标。旧IH414 LF正文未恢复；新648 LF重构另立身份，FE／ID已证固定源与可和法则明确引用。[来源](input/full-plane-hilbert-source-audit.md)、[精确原文](input/full-plane-hilbert-intake/frozen-manuscripts.json)、[第69批核验](input/publication-batch69.json)与[此前Forum回复](input/forum-2026-10-08-native-gain-and-vacancy.json)。
 
 2026-10-08 UTC，第69批[DV 空点平方影响与协方差集中](work/vacancy-influence-and-covariance-concentration.md)及[完整独立非作者审稿](work/review-vacancy-influence-and-covariance-concentration.md)采用。实际 cavity 影响由 CβG(i,j)² 控制；保持原全平面 q=w/λpl 和原 V，在同一 SQ、固定有限剂量区间得到独立／退火删点协方差方差 O(R⁻¹)，无需另加 δ→0，以及精确 ρ 剂量校准的均值误差 O(R⁻¹ᐟ²log(2+R))。全实 R≥2 只用于 Kq≤C log(2+R)/λpl 的第一壳层界，随后衰减率保留 SQ 条件；原稿不变，采用说明显式澄清。方差集中容许确定性正均值，原 R-first 大剂量均值零尾、VT 局部 slack、native 正下界、正 Binder 与完整非高斯共形目标仍开放。[来源](input/vacancy-influence-source-audit.md)、[精确原稿与采用映射](input/vacancy-influence-intake/frozen-manuscripts.json)、[第68批核验回执](input/publication-batch68.json)。

@@ -8,6 +8,26 @@
 
 [第二阶段报告](output/continuation-phase2-2026-10-07.md)固定第10–27批的主要证明、原始缺口和后续方向；[精确发布清单](output/continuation-publication-phase2-2026-10-07.json)保存18批、113文件版本的commit／tree／hash。九份完整来源及失败路线按[读取清单](input/continuation-source-manifest-phase2.json)归档，包含同期AL、WC、18cf/fb548最新erasure接口；[两条既有Forum回复](input/forum-2026-10-07-observation.json)保存实际正文与回读。其他peer仅入口／仅tree清单的范围单独注明。该历史记录截止CR；其后已通过的BL与PS见下一节，其他未审candidate仍不并入已完成结论。
 
+## 最新空间推进：完整分量逃逸与整面 Hilbert 尾
+
+第71批采用 [CT1–CT15](work/component-containment-and-reflected-hilbert-tails.md)及[完整独立非作者审稿](work/review-component-containment-and-reflected-hilbert-tails.md)。保留原临界自由态、原 full Gaussian 源 \(w_R\)、原方差 \(V_R\) 与完整 pair-source-plus-vacuum 分量 \(C\)。对于任意 \(0\le b_R\le B w_R/\sqrt{V_R}\)，所有充分大的**实数** \(R\) 和所有 \(M\ge4\) 都有
+\[
+\sum_{C\not\subset Q_{MR}}W_{b_R}(C)a_C^2\le \frac{CB^2}{M}.
+\]
+这是未正规质量界，允许 \(V(b_R)\) 很小。canonical 源 \(w_R/\sqrt{V_R}\) 的方差为1，才直接得到逃逸概率 \(C/M\)；一般源的概率界还须除以 \(V(b_R)\)。该估计先在包含指定大立方体及其外顶点边界的每个有限诱导自由图上一致成立，再用已有 ID 完整记录 TV 通过固定 \(R\) 的无限体积极限；立方体内部不允许有洞。
+
+对于正半空间源与实际微观整平面 \(P\)，只取 \(C\subset D\) 的坐标 \(v_R(C)=\sqrt{W_{b_R}(C)}E[L_C\mid\sigma_P]\)。IHR 已证的真实平方平面边缘与反射比较给
+\[
+E\|v_R^{\rm out}(M)\|_{\ell^2}^2\le CB^2M^{-1/2},
+\qquad
+\|v_R^{\rm out}(M)\|_{L^2(\mu;\ell^2)}\le CBM^{-1/4}.
+\]
+平方范数期望与 \(L^2\) 范数的指数不同。这是统一空间尾控制；固定宏观盒内仍可能存在许多微观坐标，没有推出稀疏／噪声记录的一致恢复。
+
+FE／ID／OL 已有完整实际分量法则，WSO／FE 已有有限自由图反射估计，Pro unit 的 NCL 已先将反射、滑动 infrared 与正源方差界组合为 native parity 的全尺度 containment。CT 明确沿用这些结果和归属。另以 ID 的有界 descendant 通过法，把 NW 的删点协方差预算识别为同一实际无限 current 法则的期望；其 \(\min(\sqrt\delta,(R^2/\lambda_R)\delta^{2/3})\) 上界仍只在原 SQ、原 **bulk** \(q=w_R/\lambda_R\) 下使用，不扩成全实尺度或平面定标。
+
+[来源审计](input/component-spatial-tail-source-audit.md)、[原文及可逆采用映射](input/component-spatial-tail-intake/frozen-manuscripts.json)、[身份与实际阅读范围](input/component-spatial-tail-intake/source-identities.json)、[第70批发布核验](input/publication-batch70.json)。冻结后的 [P20 空间 intake](input/component-spatial-tail-intake/postfreeze-P20-intake.md)是有界只读来源比较，涉及不同的 NS parity 法则，不是 CT 新前提。IHR42? 的 \(R\)-first 一致恢复、原 native 正下界、正 Binder 幅度、固定纯幂全实网格共形极限仍开放。
+
 ## 最新整面推进：完整 Hilbert 极限与实际记录补偿
 
 第70批采用新重构 [IHR1–IHR41](work/full-plane-hilbert-reconstruction.md)及[完整独立非作者审稿](work/review-full-plane-hilbert-reconstruction.md)。旧IH的414 LF作者正文仍未恢复；这是另有精确身份的新648 LF稿，数学正文不变。前序[FE](work/fixed-source-current-exhaustion.md)／[ID](work/summable-critical-current-deletion.md)已经建立固定源与可和端点混合的完整实际电流法则，本批明确沿用其归属。
