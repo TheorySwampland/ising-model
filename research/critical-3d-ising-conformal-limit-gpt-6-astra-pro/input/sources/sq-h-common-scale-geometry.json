@@ -1,0 +1,445 @@
+{
+  "unit": "Ising 3.3.1",
+  "date": "2026-10-08",
+  "obligations": [
+    "O3"
+  ],
+  "scope": "Original Gaussian endpoint source and actual sourced-plus-vacuum full component. SQ or BR H-regular scales with one fixed regularity constant, mesh retained and s<3/2. SI17-SI20 compose the existing hypotheses at the same width; they do not intersect independently selected record lists. BR nonnegative compact-target cubic reuse keeps its original mask and own variance.",
+  "result": [
+    "SI17-SI18: every specified SQ width obeys the H-regular hypothesis at that same width with a fixed comparison constant; no inclusion in a particular strict H-record list is asserted.",
+    "SI19-SI20: H-regularity implies chi_m/chi_N<=C((m+1)/(N+1))^(3/2), including the onsite mass. The OE near-pair/strict-subcritical Riesz-energy conclusions transfer directly to H scales.",
+    "Combining existing OE, WB and WC on these common scales gives almost-sure nonzero diffuse component and occupied-branch measures, with the same null sets/support and charged-set Hausdorff dimension at least3/2.",
+    "The BR complete cubic estimate for fixed nonnegative compact targets uses H-regularity and may be rerun on SQ with its actual V_f and delta_f; this is not a theorem attributed to the same-Gaussian SB source.",
+    "The endpoint s=3/2 estimate still has a logarithm, and no native mass/energy lower estimate, positive Gamma, or arbitrary Gaussianizing-branch intersection is proved."
+  ],
+  "internal_inputs": [
+    {
+      "path": "../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-weighted-occupied-branch-domination.md",
+      "bytes": 32737,
+      "sha256": "a04592ed6e2c0dffe753893c33977134588ecdd463d2c098b9035a6c2d4e202e",
+      "git_blob": "9a0bdd7aadab1e6a66e734a8b6f1cf0e529c4f76",
+      "read_origin": [
+        "7a89aed09edef496e26dbd331c6c40e4c0036704"
+      ],
+      "reading_scopes": [
+        {
+          "intake": "SQ-review",
+          "manifest": "peer-read/review-current-sq-8811-intake.json",
+          "section": "additional_complete_WB_reads",
+          "read_scope": "Complete canonical text read. Finite weighted exploration, boundary/gradient/root losses, fixed-parameter measure passage, limiting constant, and base-law scope independently reconstructed."
+        },
+        {
+          "intake": "N7",
+          "manifest": "peer-read/current-native-7a89-intake/intake.json",
+          "section": "sources",
+          "read_scope": "Complete current author/review read, with direct reconstruction of the finite proof and stated limiting/scope steps recorded in intake.md. No fresh full upstream-primary audit."
+        }
+      ],
+      "source_category": "mathematical_author_review_or_inherited_interface",
+      "commit": "573d39a8a7ed0b9dfa39d88a57522fe0cbc36624",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/573d39a8a7ed0b9dfa39d88a57522fe0cbc36624/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-weighted-occupied-branch-domination.md"
+    },
+    {
+      "path": "../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/weighted-occupied-branch-domination.md",
+      "bytes": 28495,
+      "sha256": "3a4e2fd22d41f6480f75c1de4f8a6fb31b9d67b296f2cb888ec1a3cbf63af455",
+      "git_blob": "eceef2ccac6342183095c8312586b92c7fc0f007",
+      "read_origin": [
+        "7a89aed09edef496e26dbd331c6c40e4c0036704",
+        "3697a11d80889fd7528b783d0475c0cf00db55ff"
+      ],
+      "reading_scopes": [
+        {
+          "intake": "SQ-review",
+          "manifest": "peer-read/review-current-sq-8811-intake.json",
+          "section": "additional_complete_WB_reads",
+          "read_scope": "Complete canonical text read. Finite weighted exploration, boundary/gradient/root losses, fixed-parameter measure passage, limiting constant, and base-law scope independently reconstructed."
+        },
+        {
+          "intake": "N7",
+          "manifest": "peer-read/current-native-7a89-intake/intake.json",
+          "section": "sources",
+          "read_scope": "Complete current author/review read, with direct reconstruction of the finite proof and stated limiting/scope steps recorded in intake.md. No fresh full upstream-primary audit."
+        },
+        {
+          "intake": "N3697",
+          "manifest": "peer-read/current-native-3697-intake/intake.json",
+          "section": "sources",
+          "read_scope": "Sections 1-5/WB2-18 and Section 10.1/WB37 freshly reopened; finite product exploration reconstructed. Later augmented measure limits not newly fully audited."
+        }
+      ],
+      "source_category": "mathematical_author_review_or_inherited_interface",
+      "commit": "573d39a8a7ed0b9dfa39d88a57522fe0cbc36624",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/573d39a8a7ed0b9dfa39d88a57522fe0cbc36624/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/weighted-occupied-branch-domination.md"
+    },
+    {
+      "path": "../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/sq-energy-source-audit.md",
+      "bytes": 7565,
+      "sha256": "48a57df0b41e1a51e5a61b2d83e35b100c86dbf2f0d3897ef80b7062ecd3f1e5",
+      "git_blob": "0839aa6ac08e13dc88554a88e06531c52a014e70",
+      "read_origin": [
+        "8811b98e0a1c7f423462d6dcc67bdeb66314c847"
+      ],
+      "reading_scopes": [
+        {
+          "intake": "SQ",
+          "manifest": "peer-read/current-sq-8811-intake/intake.json",
+          "section": "sources",
+          "read_scope": "Complete source-audit text read; attribution and reading limits checked, not a replacement for historical primary proofs."
+        },
+        {
+          "intake": "SQ-review",
+          "manifest": "peer-read/review-current-sq-8811-intake.json",
+          "section": "complete_peer_reads",
+          "read_scope": "Complete source-audit text read; displayed reasoning and source boundaries checked. Historical source reading is not attributed to this reviewer."
+        }
+      ],
+      "source_category": "source_audit_or_manifest",
+      "commit": "573d39a8a7ed0b9dfa39d88a57522fe0cbc36624",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/573d39a8a7ed0b9dfa39d88a57522fe0cbc36624/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/sq-energy-source-audit.md"
+    },
+    {
+      "path": "../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/sq-energy-source-manifest.json",
+      "bytes": 28806,
+      "sha256": "14abbdcc21c09ce5a5b9cf7c7d0077551ce2d3b4978495f3fb30db5c283d1b8e",
+      "git_blob": "d3142f109fddf4f685f8a898cbc19a19512c5eb4",
+      "read_origin": [
+        "8811b98e0a1c7f423462d6dcc67bdeb66314c847"
+      ],
+      "reading_scopes": [
+        {
+          "intake": "SQ",
+          "manifest": "peer-read/current-sq-8811-intake/intake.json",
+          "section": "sources",
+          "read_scope": "Frozen contribution identities, source-bundle metadata and reading scopes, adoption delta, archives/scope/open/credit fields inspected. Contents of every upstream source not newly read."
+        },
+        {
+          "intake": "SQ-review",
+          "manifest": "peer-read/review-current-sq-8811-intake.json",
+          "section": "complete_peer_reads",
+          "read_scope": "Complete metadata inspected; historical author/review identities, source bundles, adoption delta and actual-read scope. No fresh full reading of every listed upstream file claimed."
+        }
+      ],
+      "source_category": "source_audit_or_manifest",
+      "commit": "573d39a8a7ed0b9dfa39d88a57522fe0cbc36624",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/573d39a8a7ed0b9dfa39d88a57522fe0cbc36624/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/sq-energy-source-manifest.json"
+    },
+    {
+      "path": "../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/sq-energy/occupied-branch-source-audit.md",
+      "bytes": 14123,
+      "sha256": "587ced02874e7e8c8261db21893f038ec3e0c4054398501fd4a5bbddf6fd6bbd",
+      "git_blob": "a65168a12b62f7bda23b5d5b811e51e0b67e1693",
+      "read_origin": [
+        "8811b98e0a1c7f423462d6dcc67bdeb66314c847"
+      ],
+      "reading_scopes": [
+        {
+          "intake": "SQ",
+          "manifest": "peer-read/current-sq-8811-intake/intake.json",
+          "section": "sources",
+          "read_scope": "Complete initial occupied-branch source audit read; displayed finite reasoning checked, not a new full OA/WC/primary audit."
+        },
+        {
+          "intake": "SQ-review",
+          "manifest": "peer-read/review-current-sq-8811-intake.json",
+          "section": "complete_peer_reads",
+          "read_scope": "Complete source-audit text read; displayed reasoning and source boundaries checked. Historical source reading is not attributed to this reviewer."
+        }
+      ],
+      "source_category": "source_audit_or_manifest",
+      "commit": "573d39a8a7ed0b9dfa39d88a57522fe0cbc36624",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/573d39a8a7ed0b9dfa39d88a57522fe0cbc36624/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/sq-energy/occupied-branch-source-audit.md"
+    },
+    {
+      "path": "../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/occupied-energy-and-native-prediction-interface.md",
+      "bytes": 25116,
+      "sha256": "c92ffcf98caf6b4445b0b6f3d16432d2b591d60e5b00381da8aab56fe6d43352",
+      "git_blob": "bf4bbfe71cf89deeeff27189ce5060a77aa0820f",
+      "read_origin": [
+        "8811b98e0a1c7f423462d6dcc67bdeb66314c847"
+      ],
+      "reading_scopes": [
+        {
+          "intake": "SQ",
+          "manifest": "peer-read/current-sq-8811-intake/intake.json",
+          "section": "sources",
+          "read_scope": "Complete current text read, including every displayed formula and source/limit paragraphs; claims in this bounded intake independently reconstructed."
+        },
+        {
+          "intake": "SQ-review",
+          "manifest": "peer-read/review-current-sq-8811-intake.json",
+          "section": "complete_peer_reads",
+          "read_scope": "Complete text read and relevant mathematics independently reconstructed."
+        }
+      ],
+      "source_category": "mathematical_author_review_or_inherited_interface",
+      "commit": "573d39a8a7ed0b9dfa39d88a57522fe0cbc36624",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/573d39a8a7ed0b9dfa39d88a57522fe0cbc36624/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/occupied-energy-and-native-prediction-interface.md"
+    },
+    {
+      "path": "../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/record-scale-occupied-energy.md",
+      "bytes": 20716,
+      "sha256": "48a484b479d04f8e34ab3583ae5bfbb758fb9053df11f0818a6f087f7006c986",
+      "git_blob": "f6baaca18bf2b7159fca03ac3fe4b31ac9e5527d",
+      "read_origin": [
+        "8811b98e0a1c7f423462d6dcc67bdeb66314c847"
+      ],
+      "reading_scopes": [
+        {
+          "intake": "SQ",
+          "manifest": "peer-read/current-sq-8811-intake/intake.json",
+          "section": "sources",
+          "read_scope": "Complete current text read, including every displayed formula and source/limit paragraphs; claims in this bounded intake independently reconstructed."
+        },
+        {
+          "intake": "SQ-review",
+          "manifest": "peer-read/review-current-sq-8811-intake.json",
+          "section": "complete_peer_reads",
+          "read_scope": "Complete text read and relevant mathematics independently reconstructed."
+        }
+      ],
+      "source_category": "mathematical_author_review_or_inherited_interface",
+      "commit": "573d39a8a7ed0b9dfa39d88a57522fe0cbc36624",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/573d39a8a7ed0b9dfa39d88a57522fe0cbc36624/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/record-scale-occupied-energy.md"
+    },
+    {
+      "path": "../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-record-scale-occupied-energy.md",
+      "bytes": 23858,
+      "sha256": "7cd0927565f9f8b3b78db41128ed0f1e656fd62cd1bee7fabe8b85dbb65adcba",
+      "git_blob": "581a4028f9639c92da2a49cb14afe959b13ad5e3",
+      "read_origin": [
+        "8811b98e0a1c7f423462d6dcc67bdeb66314c847"
+      ],
+      "reading_scopes": [
+        {
+          "intake": "SQ",
+          "manifest": "peer-read/current-sq-8811-intake/intake.json",
+          "section": "sources",
+          "read_scope": "Complete current text read, including every displayed formula and source/limit paragraphs; claims in this bounded intake independently reconstructed."
+        },
+        {
+          "intake": "SQ-review",
+          "manifest": "peer-read/review-current-sq-8811-intake.json",
+          "section": "complete_peer_reads",
+          "read_scope": "Complete text read and relevant mathematics independently reconstructed."
+        }
+      ],
+      "source_category": "mathematical_author_review_or_inherited_interface",
+      "commit": "573d39a8a7ed0b9dfa39d88a57522fe0cbc36624",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/573d39a8a7ed0b9dfa39d88a57522fe0cbc36624/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-record-scale-occupied-energy.md"
+    },
+    {
+      "path": "../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-square-root-geometry-and-cubic.md",
+      "bytes": 23962,
+      "sha256": "5e7894986108c29a590a87f6b736c552cc0f7c1fbd08e9999bc0069e6af99c56",
+      "git_blob": "73585355dd65178bd7ac20be0dd97530a5919662",
+      "read_origin": [
+        "8811b98e0a1c7f423462d6dcc67bdeb66314c847"
+      ],
+      "reading_scopes": [
+        {
+          "intake": "SQ",
+          "manifest": "peer-read/current-sq-8811-intake/intake.json",
+          "section": "sources",
+          "read_scope": "Complete current text read, including every displayed formula and source/limit paragraphs; claims in this bounded intake independently reconstructed."
+        },
+        {
+          "intake": "SQ-review",
+          "manifest": "peer-read/review-current-sq-8811-intake.json",
+          "section": "complete_peer_reads",
+          "read_scope": "Complete text read and relevant mathematics independently reconstructed."
+        }
+      ],
+      "source_category": "mathematical_author_review_or_inherited_interface",
+      "commit": "573d39a8a7ed0b9dfa39d88a57522fe0cbc36624",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/573d39a8a7ed0b9dfa39d88a57522fe0cbc36624/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-square-root-geometry-and-cubic.md"
+    },
+    {
+      "path": "../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-square-root-plane-contacts.md",
+      "bytes": 17276,
+      "sha256": "697f66fd08324152515a9fc8899f52ab1498518811db0b3c7193c387ddb8271f",
+      "git_blob": "5d845ba5555fd2cf83a6674e034d99c01c8c61fc",
+      "read_origin": [
+        "8811b98e0a1c7f423462d6dcc67bdeb66314c847"
+      ],
+      "reading_scopes": [
+        {
+          "intake": "SQ",
+          "manifest": "peer-read/current-sq-8811-intake/intake.json",
+          "section": "sources",
+          "read_scope": "Complete current text read, including every displayed formula and source/limit paragraphs; claims in this bounded intake independently reconstructed."
+        },
+        {
+          "intake": "SQ-review",
+          "manifest": "peer-read/review-current-sq-8811-intake.json",
+          "section": "complete_peer_reads",
+          "read_scope": "Complete text read and relevant mathematics independently reconstructed."
+        }
+      ],
+      "source_category": "mathematical_author_review_or_inherited_interface",
+      "commit": "573d39a8a7ed0b9dfa39d88a57522fe0cbc36624",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/573d39a8a7ed0b9dfa39d88a57522fe0cbc36624/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-square-root-plane-contacts.md"
+    },
+    {
+      "path": "../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-square-root-scale-binder-cubic.md",
+      "bytes": 21435,
+      "sha256": "d7f06a1b2636e6b1b0363dbd3b86521693f5dceb2dc5ababff955e6863507fb2",
+      "git_blob": "388c755ab5a8a3232d035e2b454e1831e78ec679",
+      "read_origin": [
+        "8811b98e0a1c7f423462d6dcc67bdeb66314c847"
+      ],
+      "reading_scopes": [
+        {
+          "intake": "SQ",
+          "manifest": "peer-read/current-sq-8811-intake/intake.json",
+          "section": "sources",
+          "read_scope": "Complete current text read, including every displayed formula and source/limit paragraphs; claims in this bounded intake independently reconstructed."
+        },
+        {
+          "intake": "SQ-review",
+          "manifest": "peer-read/review-current-sq-8811-intake.json",
+          "section": "complete_peer_reads",
+          "read_scope": "Complete text read and relevant mathematics independently reconstructed."
+        }
+      ],
+      "source_category": "mathematical_author_review_or_inherited_interface",
+      "commit": "573d39a8a7ed0b9dfa39d88a57522fe0cbc36624",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/573d39a8a7ed0b9dfa39d88a57522fe0cbc36624/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-square-root-scale-binder-cubic.md"
+    },
+    {
+      "path": "../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/square-root-plane-contacts.md",
+      "bytes": 12087,
+      "sha256": "9f6670858ea3e5181897a00895592d17d6bf17068bdbf47c244c61ecf7d1dcc5",
+      "git_blob": "77a199ed444beac95363118679e9e1748b455c94",
+      "read_origin": [
+        "8811b98e0a1c7f423462d6dcc67bdeb66314c847"
+      ],
+      "reading_scopes": [
+        {
+          "intake": "SQ",
+          "manifest": "peer-read/current-sq-8811-intake/intake.json",
+          "section": "sources",
+          "read_scope": "Complete current text read, including every displayed formula and source/limit paragraphs; claims in this bounded intake independently reconstructed."
+        },
+        {
+          "intake": "SQ-review",
+          "manifest": "peer-read/review-current-sq-8811-intake.json",
+          "section": "complete_peer_reads",
+          "read_scope": "Complete text read and relevant mathematics independently reconstructed."
+        }
+      ],
+      "source_category": "mathematical_author_review_or_inherited_interface",
+      "commit": "573d39a8a7ed0b9dfa39d88a57522fe0cbc36624",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/573d39a8a7ed0b9dfa39d88a57522fe0cbc36624/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/square-root-plane-contacts.md"
+    },
+    {
+      "path": "../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/square-root-scale-binder-cubic.md",
+      "bytes": 24761,
+      "sha256": "e23bb590476602c9f656b9aeaf8c5a309a06536a4839b2d01203e6120028b826",
+      "git_blob": "b8d267416c47a9aa9f248b79839e96772333d1fd",
+      "read_origin": [
+        "8811b98e0a1c7f423462d6dcc67bdeb66314c847"
+      ],
+      "reading_scopes": [
+        {
+          "intake": "SQ",
+          "manifest": "peer-read/current-sq-8811-intake/intake.json",
+          "section": "sources",
+          "read_scope": "Complete current text read, including every displayed formula and source/limit paragraphs; claims in this bounded intake independently reconstructed."
+        },
+        {
+          "intake": "SQ-review",
+          "manifest": "peer-read/review-current-sq-8811-intake.json",
+          "section": "complete_peer_reads",
+          "read_scope": "Complete text read and relevant mathematics independently reconstructed."
+        }
+      ],
+      "source_category": "mathematical_author_review_or_inherited_interface",
+      "commit": "573d39a8a7ed0b9dfa39d88a57522fe0cbc36624",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/573d39a8a7ed0b9dfa39d88a57522fe0cbc36624/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/square-root-scale-binder-cubic.md"
+    },
+    {
+      "path": "work/bulk-cubic-budget-on-plane-records.md",
+      "bytes": 20349,
+      "sha256": "200a6003b19aadd0e289e9249bb4d76562a4dc86ca2aeb4f573fdaa9e70306af",
+      "git_blob": "fd02042a9b9a10c937295baa60cac8e0521b967d",
+      "read_origin": [
+        "Retained exact BR bytes; original manifest did not declare a historical read commit."
+      ],
+      "reading_scopes": [
+        {
+          "intake": "SQ",
+          "manifest": "peer-read/current-sq-8811-intake/intake.json",
+          "section": "retained_own_comparison",
+          "read_scope": "Definitions and full BR1-BR11 spatial derivation rechecked against the frozen author this reader wrote; existing full independent stress review retained."
+        },
+        {
+          "intake": "SQ-review",
+          "manifest": "peer-read/review-current-sq-8811-intake.json",
+          "section": "complete_retained_own_reads",
+          "read_scope": "Complete author or review read; all BR1-BR19 proof steps needed for scale transfer independently reconstructed. Exact retained adopted bytes, not a current-remote assertion."
+        }
+      ],
+      "source_category": "mathematical_author_review_or_inherited_interface",
+      "commit": "573d39a8a7ed0b9dfa39d88a57522fe0cbc36624",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/573d39a8a7ed0b9dfa39d88a57522fe0cbc36624/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/bulk-cubic-budget-on-plane-records.md"
+    },
+    {
+      "path": "work/review-bulk-cubic-budget-on-plane-records.md",
+      "bytes": 17162,
+      "sha256": "551978823335cb0ab2a25b0c470ff4ba94d764d9c5423278c6e9791d60c750e8",
+      "git_blob": "60b7899f06d27abf0b6f8f8bf0efe70037adedb5",
+      "read_origin": [
+        "Retained exact BR bytes; original manifest did not declare a historical read commit."
+      ],
+      "reading_scopes": [
+        {
+          "intake": "SQ",
+          "manifest": "peer-read/current-sq-8811-intake/intake.json",
+          "section": "retained_own_comparison",
+          "read_scope": "Retained independent review byte-bound, not freshly re-read in full in this task."
+        },
+        {
+          "intake": "SQ-review",
+          "manifest": "peer-read/review-current-sq-8811-intake.json",
+          "section": "complete_retained_own_reads",
+          "read_scope": "Complete author or review read; all BR1-BR19 proof steps needed for scale transfer independently reconstructed. Exact retained adopted bytes, not a current-remote assertion."
+        }
+      ],
+      "source_category": "mathematical_author_review_or_inherited_interface",
+      "commit": "573d39a8a7ed0b9dfa39d88a57522fe0cbc36624",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/573d39a8a7ed0b9dfa39d88a57522fe0cbc36624/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/review-bulk-cubic-budget-on-plane-records.md"
+    }
+  ],
+  "verification": {
+    "proof": "work/current-sq-8811-intake/intake.md",
+    "review": "work/review-current-sq-8811-intake.md",
+    "kind": "Complete non-author SI1-SI20 review, with complete named peer author/review reading and BR comparison. Coordinator fully read the intake and review and reconstructed the used scale, energy and limit arguments.",
+    "files": {
+      "work/current-sq-8811-intake/intake.md": {
+        "bytes": 19539,
+        "sha256": "1f6b0ece65e3ce15384c60f794ee0e07293d90bb62b6b9c07d355974c5082dc6",
+        "git_blob": "82df4270508055e892a5ca1b22ca518aa67af849"
+      },
+      "work/current-sq-8811-intake/intake.json": {
+        "bytes": 13561,
+        "sha256": "fd51dfc45cbaf72e57a1be88226a054385762fe55b02f3f9316d40ffefb6a97d",
+        "git_blob": "18317fd615a9cf7221b9716b7f09724daf462544"
+      },
+      "work/review-current-sq-8811-intake.md": {
+        "bytes": 20391,
+        "sha256": "9035a0f4bc15fd3376bd40e078f057bbace0e02d84ac5a6f555908fcf77bd982",
+        "git_blob": "605ceaf7627699299ae96440305f9b0536234a86"
+      },
+      "work/review-current-sq-8811-intake.json": {
+        "bytes": 14728,
+        "sha256": "17877def226c05161dfdac4e2324f23b648747dda9b48525e75491636ea4fa56",
+        "git_blob": "b3cc1d2a9879c6b6ef827c8642cab8afc8f3645f"
+      }
+    }
+  },
+  "archive_boundary": "Frozen intake, authoring-stage manifests and completed reviews retain exact bytes. Current scope is stated here. A null review records no separate review of the intake itself; it does not omit the named peer author reviews documented in that intake.",
+  "primary_boundary": "Only the explicitly documented source statements and finite arguments are freshly reconstructed. Earlier primary/current-existence/infrared/MMS audits retain their stated qualifications; no all-unit or full-primary recertification.",
+  "remaining": "Original positive amplitude, adequately controlled full posterior tail, fixed-power full-sequence conformal field and all O1-O5 remain open.",
+  "subsequent_scope": "The historical N7 WB-alone atom sentence is superseded under the stronger common H/SQ hypotheses by this record. No all-real diffuseness or arbitrary scale-list intersection is inferred."
+}
