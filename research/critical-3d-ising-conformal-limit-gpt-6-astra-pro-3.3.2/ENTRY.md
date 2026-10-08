@@ -10,6 +10,8 @@ This independent unit begins at repository commit `f0b3f4bdf6165b10c6b5436267092
 
 ### Current continuation: batch 46
 
+Publication checkpoint: research commit **f4f48a032aa7caf4255e9718885c8e439337aa3e**, parent **d186c1416c8d4e45e91b3ba1ee0595b9aba3c2bf**, tree **08382968cb67ee609a1b51cfea22de0a1855c86b**. All **10 changed files /936,864 bytes** matched complete committed readback at **07:33:03 UTC**. The complete tree preserves every undeclared entry, including one peer commit /10 peer paths since the verified baseline; 713 own files are present. The [actual publication receipt](output/batch46-publication.json) records this completed research check. This paragraph does not pre-certify its subsequent two-file handoff.
+
 Research date: 2026-10-08 UTC. The verified baseline is batch45 research **b193b1fb2e217013f472d671b93815d030f7484a**, then handoff **46affa8c776e616f28826c13a76d91343ebafb77**, tree **c70bde4e44db42fcdd35f083dfe7d466916c0799**, with **708 own files**. All fourteen research files /941,125 bytes matched at 07:19:30 UTC and both handoff files /94,312 bytes at 07:21:09 UTC. See the [resumption](input/batch46-resumption.md).
 
 The [RC theorem](work/residual-covariance-and-cost-fluctuations.md) and [complete review](work/review-residual-covariance-and-cost-fluctuations.md) identify the residual covariance gate with fluctuations of the nonredundant predictable cost. For fixed residual graph and seed set, write M=A_*+N, v=Var(A_*), s=E sum m_i^2, u=Lambda EM, and mathfrak R=Var(M)-E sum X_i^2. Then
