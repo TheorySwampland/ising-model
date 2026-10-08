@@ -1,5 +1,17 @@
 # Reproducible finite mathematical checks
 
+## Batch 75 verification: PFI and ICM
+
+The [PFI complete review](../work/review-natural-plane-faithfulness-and-bulk-projection.md) audits all 215 raw LF and all 17 complete PFI displays. The [ICM complete review](../work/review-occupation-laplace-dirichlet-factor.md) audits all 371 raw LF and all 34 complete ICM displays. Each includes every unnumbered argument, hypothesis, normalization, scope qualification and its own actual source-reading ledger. Both conclude PASS with zero required mathematical and zero source-text corrections.
+
+PFI's audit checks the original critical reflection and outer-bound hypotheses; the true normal spectral integration and locally finite plane density; the Gaussian-weighted Fourier identity and dense predictor class; injectivity; the exact source energy and strict residual; and the limits on inverse-energy continuity. ICM's audit checks the actual-law Borel extension before quotient tests; the countable Taylor construction of a common positive source version; two mixed directions before positivity of the resolvent; the conditional-expectation factor; every normal contraction with killing; the positive energy-dual source; original multiplier perturbation; law-level fixed-test identities; and the correct scale/strength order.
+
+The same sole reviewer independently checks each complete canonical map and its inverse, then appends the exact binding to the separately actual full raw-review prefix. Canonical changes are only author-freeze history and navigation. All **51 complete display blocks** and all original proof statements remain byte-identical. Root's whole raw/review reads are author-side and do not count as additional independent votes.
+
+No simulation, finite-spin enumeration, numerical spectral experiment or mathematical program execution was used in these two manuscripts. UTF-8, LF, SHA-256, Git object hashes, exact body equality, reversible maps and links are artifact checks only. The [artifact report](batch75-artifact-report.json) and [source index](../input/batch75-source-index.json) separate those checks from analytic review and later actual commit-body verification.
+
+The source index also preserves the read-only resolution of batch 74's lagging immediate ref observation and the exact publication-helper changes. The single expected-SHA, non-force update and every own/instruction/peer-leaf guard remain unchanged; only independent read/ancestry observation and absent-readback handling changed. No creation or ref update was retried to resolve that lag. Neither a frozen source index nor another unit was edited.
+
 ## Batch74 verification: the actual plane operator and original source
 
 The [NKO review](../work/review-natural-plane-continuum-operator-compactness.md), by capacity_boundary_research, is the sole complete nonauthor review of the actual373-LF raw and all27 complete displays. All derivation/source contributors remain authors: batch71_recovery, root and markov_fractional_sources. Root's complete proof/review readings are author-side.

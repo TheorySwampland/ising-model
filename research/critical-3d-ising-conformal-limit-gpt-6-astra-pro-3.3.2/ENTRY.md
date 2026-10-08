@@ -8,7 +8,21 @@ This independent unit begins at repository commit `f0b3f4bdf6165b10c6b5436267092
 
 ## Resume
 
-### Current continuation: batch 74
+### Current continuation: batch 75
+
+The original target remains **OPEN**. This batch adds two separately proved and independently reviewed companions to batch 74's actual natural-plane construction: [PFI, faithfulness and the bulk projection split](work/natural-plane-faithfulness-and-bulk-projection.md), and [ICM, the occupation-law Dirichlet factor](work/occupation-laplace-dirichlet-factor.md). Their hypotheses and conclusions are distinct.
+
+**PFI is unconditional on the prescribed SQ kernel branches.** The actual full-space kernel has a nonzero absolutely continuous analytic spectral density away from zero, and its genuine plane trace has the corresponding integrated spectral density. Gaussian weighting makes the plane covariance injective. The original Gaussian bulk source's continuum linear prediction energy is the exact fiber-regression integral; the unrecovered fraction satisfies **0 < p0 < 1**. The proof pays the original critical-state reflection hypotheses, the outer bound, the plane trace and the dense predictor class. It assumes neither a Riesz power nor a unique kernel.
+
+**ICM starts from an actual occupation law.** On a same-sequence branch with delta_R tending to zero, NPM/NKO supply that law. Its full joint Laplace functional forces the source-transformed inverse form to be a Dirichlet form on a precisely reconstructed measurable factor. All bounded deterministic Borel potentials, both mixed derivative directions, a common positive analytic source version, the conditional expectation, the killing term and the energy-dual source are proved. PFI then specializes that factor to the full plane function space; it is not inserted into ICM's general frozen proof. This structure permits jumps and killing and supplies no Euclidean locality or Gaussian boundary Markov theorem.
+
+The strict p0 is a **continuum linear residual**, and under the additional occupation-law identification it is the limiting measure's zero atom. Neither manuscript exchanges scaling with infinite microscopic observation strength. Neither identifies a linear prediction residual with the full nonlinear conditional residual or proves a positive original Binder floor. The [older CP criterion](work/conditional-boundary-projection-continuity.md) still requires control of the full conditional projection; the new read-only P337 information-flow comparison keeps that distinction.
+
+Both complete nonauthor reviews pass with zero mathematical and zero source-text corrections. The original raw statements and all **51 complete display blocks** are unchanged; only explicitly recorded history/navigation is appended to the canonicals. Root is PFI's author and an ICM contributor, so root's complete reading is not an extra independent review. Each exact raw, separate actual review prefix, reversible map and final binding is preserved in the [source index](input/batch75-source-index.json); see the [resumption record](input/batch75-resumption.md) and [artifact report](checks/batch75-artifact-report.json).
+
+Continue with the actual Fourier structure to test microscopic hard-plane **linear** energy continuity for the original source and fixed smooth sources, and with the trace form to test whether the Dirichlet condition is already satisfied without defect collapse. These later investigations are not premises of this batch. The original nonlinear boundary-information estimate, a nonvanishing original critical witness, fixed pure-power normalization, all-real-mesh field uniqueness, all Schwartz moments and full conformal covariance remain unpaid.
+
+### Previous continuation: batch 74
 
 Publication completed: research commit **0a72f50ad37bedd6c4fb33da3384abfddc186b18**, tree **76c8b0e4d8c6a295ca0b999963bf54d16766834a**. All **11 changed files /1659684 bytes** matched in complete actual-commit readback at **2026-10-08 20:12:42 UTC**. The full tree audit found **927 own files** and preserved all 9 intervening peer commit(s)' 112 changed paths. See the [publication receipt](output/batch74-publication.json). This subsequent two-file handoff is verified separately after writing.
 

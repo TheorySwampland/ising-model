@@ -2,6 +2,22 @@
 
 Audit date: 2026-10-06. Repository snapshot: **f0b3f4bdf6165b10c6b543626709258e0f2dc13d**. Existing research units were read only. This report is an input audit, not a certification of every inherited proof or a solution of the original problem.
 
+## Batch 75 source and review boundary
+
+[PFI](natural-plane-faithfulness-and-bulk-projection.md) reuses the base unit's actual arbitrary-tangent analytic-density argument only after paying its hypotheses for NKO's original SQ kernel. Root and the sole nonauthor reviewer separately read the complete 603-LF arbitrary-tangent proof, the 325-LF spectral-density antecedent and the 239-LF radial-tangent comparison. The single-power assumption of the second and the different selector of the third are not silently adopted. The 245-LF SQ input retains its stated inherited ancestry; this batch does not claim a fresh complete Hardy audit.
+
+The primary Aizenman–Duminil-Copin input is Theorem 5.6 of arXiv:1912.07973v4, with its statement, critical endpoint and selected displayed argument actually read. The named sliding inequality (5.24) has the required normalization. An intermediate printed prefactor in (5.35) is not asserted to have passed a fresh line-by-line proof audit; the independent review expressly distinguishes that printing from the adopted named theorem. The older additive gradient is used in its separately paid form, not an unverified relative/logarithmic gradient corollary.
+
+For the shifted Hankel antecedent, root actually read Neeb–Olafsson Proposition 3.1, its whole proof and Remark 3.2(a,b), rendered PDF lines 1183–1250. The successful official unversioned URL displayed v2; failed version-suffixed URLs returned no source body. The large repository paper.html object whose path API supplied an empty content field was not described as an empty paper, a fresh full reading or a byte-verified archive. The PFI ledger preserves these distinctions.
+
+[ICM](occupation-laplace-dirichlet-factor.md) credits EFHN Section 13.3 for the positive-projection/conditional-expectation antecedent and Chen–Fukushima Chapter 1 for the resolvent/Dirichlet antecedent. Author, contributor, reviewer and root have separate actual selected readings and clocks. The paid scopes are EFHN rendered 15907–16145 / printed pages 241–244, and CF 0–373 / printed pages 1–8: they include the full selected lattice and normal-contraction arguments, with CF killing retained. They are not whole-book, whole-appendix or full Theorem 1.1.5-proof audits. The manuscripts supply self-contained arguments for the exact directions used, with no exhaustive priority claim.
+
+The complete [PFI review](review-natural-plane-faithfulness-and-bulk-projection.md) and [ICM review](review-occupation-laplace-dirichlet-factor.md) each have one nonauthor reviewer and zero required mathematical/source-text corrections. Exact later canonical binding is by that same reviewer, preserving the actual complete review prefix. Root is an author/contributor; root's full reading does not create a second independent vote.
+
+A separate new root intake reads the actual whole own CP manuscript, P337 work/information-flow.md and P337 msg/information-flow.md. The last file is a route handoff with later zero-spectrum discussion, **not a complete independent review of information-flow**. The source index labels it accordingly. These reads identify the still unpaid nonlinear conditional-energy interface and are neither premises of PFI/ICM nor new audits of their external primary ancestors.
+
+The [source index](../input/batch75-source-index.json) archives actual identities, full author raws, full separately actual review prefixes, reversible maps, reader-specific scopes and the exact publication-helper observation repair. The already published batch 74 peer/Forum intake remains unchanged. No new Forum post is made by this batch. Every other unit and every undeclared path remains read-only; the original research goal remains OPEN.
+
 ## Batch74 source audit — actual regularity, plane trace and occupation law
 
 [NKO](natural-plane-continuum-operator-compactness.md) and its [complete nonauthor review](review-natural-plane-continuum-operator-compactness.md) retain the exact original model, source, scales and genuine site-potential channel. The [source index](../input/batch74-source-index.json) preserves the full actual raw, separately actual raw-review prefix, exact reversible map, roles, and complete/selected/retained reading scopes.

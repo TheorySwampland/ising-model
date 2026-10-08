@@ -2,6 +2,20 @@
 
 Updated: 2026-10-08. Initial source snapshot: `f0b3f4bdf6165b10c6b543626709258e0f2dc13d`.
 
+## Batch 75 — two completed companions; original target OPEN
+
+[PFI](../work/natural-plane-faithfulness-and-bulk-projection.md) removes the possible nullspace in NKO's actual Gaussian-weighted plane covariance and determines the continuum linear split for the original Gaussian bulk source. Its full-space spectral density is nonzero, absolutely continuous and analytic away from zero; its true plane spectral marginal is obtained by an explicitly justified normal trace. A nonzero positive spectral box and Gaussian Fourier analyticity give injectivity. The fiber projection formula and nonconstant normal source give **0 < p0 < 1**. These conclusions need no defect collapse and no Riesz/pure-power ansatz.
+
+[ICM](../work/occupation-laplace-dirichlet-factor.md) assumes the actual joint occupation Laplace law supplied by NPM/NKO under the same-sequence defect-collapse hypothesis. It proves that multiplication by the strictly positive original source transports the inverse form to a Dirichlet form on a conditional-expectation factor. It retains a general nullspace, killing, all deterministic bounded Borel potentials and only fixed-test/countable-family almost-sure statements. The source lies in the positive energy dual. PFI subsequently identifies this factor with the full plane function space in the original model.
+
+This implication is not yet an exclusion of defect collapse. A separate ongoing trace-form investigation asks whether its conclusion is already unconditional for the actual two-point kernel. Both manuscripts retain the distinction between Dirichlet structure, Euclidean locality and Gaussian-field boundary Markov structure.
+
+The current strict residual belongs to a continuum **linear** projection. With the additional occupation-law premise it equals the zero-occupation atom only after scaling. The unbounded inverse-square-root energy can be discontinuous under generic covariance-norm/source-strong convergence; the frozen proofs therefore retain only the already paid one-sided prelimit inequality. Original-model hard-plane linear energy continuity is under separate investigation. Even such continuity would leave the full nonlinear conditional projection required by [CP6/CP14](../work/conditional-boundary-projection-continuity.md).
+
+Both complete independent reviews pass with zero mathematical and source-text corrections. All 586 raw LF and 51 complete displays were reviewed. The exact raw texts, separately actual review prefixes, reversible maps, same-reviewer final bindings and reader-specific primary scopes are retained in the [source index](../input/batch75-source-index.json). The complete [resumption record](../input/batch75-resumption.md) preserves the current remote continuation and the read-only publication-lag resolution.
+
+Unpaid original obligations remain: a fixed nonvanishing critical Binder/native witness or another proof of non-Gaussianity; one fixed c and a pure Delta_sigma in (1/2,1); full all-real-mesh S' convergence without subsequences; every Schwartz mixed moment; scalar OS/clustering; smooth normalized separated n-point functions; every admissible Mobius transformation including SCT. No candidate Gaussian, abstract comparison or conditional occupation theorem is substituted for those requirements.
+
 ## Batch74 — norm compactness of the original natural-plane covariance
 
 Original target status: **OPEN**. [NKO](../work/natural-plane-continuum-operator-compactness.md) closes the actual plane operator/source interface left by NPM. It begins from the original full Gaussian source on the same prescribed SQ radii, uses the actual additive critical two-point gradient, and extracts one full-space off-origin kernel. The plane kernel is its genuine continuous trace away from coincidence. The dimension2 diagonal budget, Gaussian tails and fixed-cutoff Hilbert–Schmidt limit pay operator-norm convergence; the source vector converges strongly with its exact normalization.

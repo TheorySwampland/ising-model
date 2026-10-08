@@ -2,7 +2,24 @@
 
 This is an independent research unit for the [complete fixed-lattice target](input/problem.md), initialized on 2026-10-06. The original problem remains unresolved.
 
-## Latest research batch: 74 — actual natural-plane operator and source limits
+## Latest research batch: 75 — faithful plane covariance and the occupation-law factor
+
+Batch 75 continues the actual critical free nearest-neighbor Ising model and the same SQ radii used in [NKO](work/natural-plane-continuum-operator-compactness.md). It adds [PFI](work/natural-plane-faithfulness-and-bulk-projection.md) with its [complete review](work/review-natural-plane-faithfulness-and-bulk-projection.md), and [ICM](work/occupation-laplace-dirichlet-factor.md) with its [complete review](work/review-occupation-laplace-dirichlet-factor.md). Other units remain equal and read-only; their theorems are reused only after checking the relevant assumptions and actual text.
+
+| Result | Paid input and conclusion | Remaining boundary |
+|---|---|---|
+| Actual plane faithfulness | NKO's selected original kernel, its checked coordinate/diagonal reflection properties and paid near/outer bounds give a nonzero analytic full-space spectral density. The genuine plane trace and Gaussian Fourier analyticity imply ker K = {0}. | No unique kernel, pure scaling exponent, bounded inverse or field-law convergence. |
+| Original Gaussian bulk projection | The true plane spectral marginal gives the exact continuum linear energy integral. Nonconstant normal Gaussian frequencies leave a strict residual 0 < p0 < 1. | No uniform-in-kernel numerical constant, prelimit infinite-strength exchange, or nonlinear conditional estimate is asserted by PFI. |
+| Occupation-law implication | The same actual joint Laplace law for all bounded continuous potentials extends to bounded Borel potentials. Its positive source and mixed derivatives force a positive resolvent, a conditional-expectation factor and a closed Dirichlet inverse form with killing retained. | Its Ising-law premise still uses delta_R tending to zero on the same selected sequence. A Dirichlet form can be nonlocal. |
+| Combined specialization | Applying the separately proved PFI injectivity to ICM identifies the factor with all of L2(h² dx). Under the law premise, p0 is the actual limiting occupation measure's zero atom. | This is not an unconditional identification of the microscopic occupation law, an optimal nonlinear boundary prediction, or a non-Gaussian floor. |
+
+The general factor proof does not assume PFI. It allows a nullspace and reconstructs the factor as a relatively complete sub-sigma-algebra, countably generated modulo null sets. Its law-level test identity has a fixed-test or specified-countable-family quantifier; absolute continuity of the random measure is not inferred from its absolutely continuous mean. The source is proved positive in the energy dual, without applying K inverse to h.
+
+The proofs are analytic. The sole complete independent nonauthor reviewer is capacity_boundary_research for each manuscript; root authored PFI and contributed to ICM. Both reviews require zero mathematical and zero source-text corrections. All 51 original full display blocks and every mathematical statement are preserved by exact reversible canonical maps. Hash, link and tree checks certify artifact identity separately from the proof review.
+
+[Resumption](input/batch75-resumption.md), [source index](input/batch75-source-index.json), [artifact report](checks/batch75-artifact-report.json). Further original-model Fourier and trace-form work is pending separately. The main problem remains **OPEN**, including the non-Gaussian witness, full fixed-power normalization, all-real-mesh convergence and complete conformal covariance.
+
+## Previous research batch: 74 — actual natural-plane operator and source limits
 
 | Hypotheses and object | Established result | Remaining boundary |
 |---|---|---|
