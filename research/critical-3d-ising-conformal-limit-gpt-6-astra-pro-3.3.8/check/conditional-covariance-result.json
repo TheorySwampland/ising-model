@@ -1,0 +1,86 @@
+{
+  "status": "PASS",
+  "exact_assertions": 186,
+  "scope": "finite ferromagnetic conditional cumulants and exact scope-example algebra; not a critical-model simulation",
+  "star": [
+    {
+      "w": 0,
+      "variance": "1",
+      "kappa4": "-2",
+      "p2": "19/28",
+      "d": "19/28",
+      "hermite4": "-2959/2744",
+      "pt3": "-765/2744",
+      "t4": "531/2744"
+    },
+    {
+      "w": 1,
+      "variance": "3",
+      "kappa4": "-5/3",
+      "p2": "25/28",
+      "d": "25/28",
+      "hermite4": "-13045/8232",
+      "pt3": "-71/2744",
+      "t4": "59/2744"
+    },
+    {
+      "w": 2,
+      "variance": "7",
+      "kappa4": "-86/49",
+      "p2": "187/196",
+      "d": "187/196",
+      "hermite4": "-234463/134456",
+      "pt3": "-513/134456",
+      "t4": "531/134456"
+    },
+    {
+      "w": 5,
+      "variance": "31",
+      "kappa4": "-1847/961",
+      "p2": "859/868",
+      "d": "859/868",
+      "hermite4": "-163489/85064",
+      "pt3": "-135/2636984",
+      "t4": "531/2636984"
+    },
+    {
+      "w": 6,
+      "variance": "43",
+      "kappa4": "-3590/1849",
+      "p2": "1195/1204",
+      "d": "1195/1204",
+      "hermite4": "-9851455/5073656",
+      "pt3": "-9/5073656",
+      "t4": "531/5073656"
+    },
+    {
+      "w": 10,
+      "variance": "111",
+      "kappa4": "-8114/4107",
+      "p2": "1033/1036",
+      "d": "1033/1036",
+      "hermite4": "-22265653/11269608",
+      "pt3": "55/3756536",
+      "t4": "59/3756536"
+    }
+  ],
+  "scope_examples": [
+    {
+      "example": "marginal_only",
+      "p2": "1/2",
+      "hermite4": "2",
+      "boundary_p2": "1/2"
+    },
+    {
+      "example": "fourth_budget_insufficient",
+      "p2": "3/4",
+      "hermite4": "-59/48",
+      "boundary_p2": "1/16"
+    }
+  ],
+  "gaussian_random_split": {
+    "var_Q": "1/16",
+    "cov_P2_Q": "-1/16"
+  },
+  "adaptive_gaussian_covariance": "(b-a)*(u-b*p+(b-a)*p^2) > 0 when c^2>b"
+}

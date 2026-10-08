@@ -1,0 +1,36 @@
+{
+  "scope": "finite conditional Ising/reset identities; no critical scaling inference",
+  "cell_model": "four-site path, tanh(J)=1/3, fixed endpoint spins",
+  "conditional_cells": 2,
+  "joint_boundary_patterns": 16,
+  "states_per_joint_boundary": 16,
+  "arithmetic": "fractions.Fraction throughout; no time discretization",
+  "assertions": {
+    "Cauchy_Schwarz_cubic_bound": 4,
+    "Dirichlet_form_identity": 16,
+    "SR19_static_fourth_moment_bound": 16,
+    "bracket_error_centering": 16,
+    "cell_variance_tensorization": 16,
+    "centered_square_sum_generator_eigenfunction": 256,
+    "linear_source_generator": 256,
+    "mean_bracket_rate": 16,
+    "one_tilt_SR7_squared": 4,
+    "one_tilt_fourth_moment_bound": 4,
+    "one_tilt_variance_proxy": 4,
+    "predictable_squared_jump_rate": 256,
+    "square_function_variance_tensorization": 16,
+    "stationary_centering": 16,
+    "third_log_derivative_centering": 4
+  },
+  "total_exact_assertions": 900,
+  "all_passed": true,
+  "conditional_skewness_at_source_log_3_over_2": 4,
+  "largest_checked_third_squared_over_proxy_cubed": "20669394071441431728/398175760489467051125",
+  "analytic_semigroup_consequence": "Cov(R(t),R(0)|grid)=exp(-t)*Var(R(0)|grid), since L R=-R",
+  "analytic_bracket_factor": "2*(T-1+exp(-T))",
+  "not_tested": [
+    "arbitrary-real-field DSS inequality as a theorem",
+    "uniform continuum-source or infinite-lattice estimates by enumeration",
+    "critical susceptibility decay, pure-power amplitude, uniqueness, conformality"
+  ]
+}

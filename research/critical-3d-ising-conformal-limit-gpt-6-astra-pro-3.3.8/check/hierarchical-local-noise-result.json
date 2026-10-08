@@ -1,0 +1,71 @@
+{
+  "status": "passed",
+  "scope": "Exact finite free nine-spin path; no critical cubic numerics or asymptotic test.",
+  "coupling": "tanh(J)=1/3",
+  "states": 512,
+  "nested_grid_radii": [
+    1,
+    2,
+    4,
+    8
+  ],
+  "coarse_boundary_patterns": 4,
+  "exact_assertions": 5079,
+  "conditional_kernel_checks": [
+    {
+      "coarse_boundary": [
+        -1,
+        -1
+      ],
+      "increment_total_row_masses": [
+        "10496/3281",
+        "16384/3281",
+        "40960000/10764961"
+      ],
+      "total_conditional_mass": "129153280/10764961",
+      "signed_probe_whitening_charge": "828832768/290653947"
+    },
+    {
+      "coarse_boundary": [
+        -1,
+        1
+      ],
+      "increment_total_row_masses": [
+        "3281/1025",
+        "209984/42025",
+        "6400/1681"
+      ],
+      "total_conditional_mass": "2461/205",
+      "signed_probe_whitening_charge": "3237628/1134675"
+    },
+    {
+      "coarse_boundary": [
+        1,
+        -1
+      ],
+      "increment_total_row_masses": [
+        "3281/1025",
+        "209984/42025",
+        "6400/1681"
+      ],
+      "total_conditional_mass": "2461/205",
+      "signed_probe_whitening_charge": "3237628/1134675"
+    },
+    {
+      "coarse_boundary": [
+        1,
+        1
+      ],
+      "increment_total_row_masses": [
+        "10496/3281",
+        "16384/3281",
+        "40960000/10764961"
+      ],
+      "total_conditional_mass": "129153280/10764961",
+      "signed_probe_whitening_charge": "828832768/290653947"
+    }
+  ],
+  "negative_realized_covariance_difference": "-225/1681",
+  "proof_status": "Analytic native-model theorem is in the accompanying manuscript; this is a bookkeeping check.",
+  "script_sha256": "5451c7da5446d3e7fa63b780ce5c7bbc88d46d6876359187f5a32809e42d9cce"
+}

@@ -1,6 +1,19 @@
 # Reproducible checks and their scope
 
-These checks accompany Ising 3.3.8 batches 01 and 02. The universal results are proved in the manuscripts and their independent reviews. Finite enumeration verifies algebra and calibrates failure examples; it is not a simulation or proof of the critical three-dimensional scaling limit.
+These checks accompany Ising 3.3.8 batches 01–03. The universal results are proved in the manuscripts and their independent reviews. Finite enumeration verifies algebra and calibrates failure examples; it is not a simulation or proof of the critical three-dimensional scaling limit.
+
+## Batch 03
+
+| Program | Recorded evidence | Scope |
+| --- | --- | --- |
+| [check_hierarchical_local_noise.py](check_hierarchical_local_noise.py) | [hierarchical-local-noise-result.json](hierarchical-local-noise-result.json): 5,079 exact assertions | Nine-spin free path, all 512 configurations and four coarse boundary patterns, chain 1 divides 2 divides 4 divides 8. Checks conditional innovation support/signs, orthogonality, telescoping, all two-level probe covariances, whitening charges and deletion of intermediate levels. The realized covariance difference is negative in a specified boundary configuration. |
+| [check_contact_mass_fk.py](check_contact_mass_fk.py) | [contact-mass-fk-result.json](contact-mass-fk-result.json): 338 exact assertions | Independent spin weights and joint FK/color enumeration on a path and cycle; checks the internal-color plus boundary-geometry covariance split, signed sources, distinct free-cell variance and exact root-cluster placement counts. |
+| [source_response_reset.py](source_response_reset.py) | [source-response-reset-result.json](source-response-reset-result.json): 900 exact assertions | One signed real source tilt and two conditional cells; generator, squared-jump rate, centered-square eigenfunction, Dirichlet convention and tensorization. The time covariance follows analytically from the eigenfunction; no time discretization or dynamic critical exponent is tested. |
+| [check_conditional_covariance.py](check_conditional_covariance.py) | [conditional-covariance-result.json](conditional-covariance-result.json): 186 exact assertions | The new normalized conditional fourth-cumulant identity, its mixed third term, and exact algebra of the joint-budget limitation examples. Reuses a specified finite star only to check this new identity, not to repeat the earlier fourth-change sign claim. |
+
+These four new checks total 6,503 exact rational assertions. They use only the Python standard library and are run with the repository convention, for example “uv run python check/check_hierarchical_local_noise.py” from the unit directory. Each writes the linked companion JSON file. The whole-hierarchy bound, all-real pressure inequality and mass-weighted critical escape question are analytic statements; no finite checker settles their infinite-model asymptotics.
+
+The full proofs were separately reconstructed by nonauthor reviewers. Already successful checks were not repeated without a new discrepancy. No old batch-01 or batch-02 scan was rerun during this batch.
 
 ## Batch 02
 
