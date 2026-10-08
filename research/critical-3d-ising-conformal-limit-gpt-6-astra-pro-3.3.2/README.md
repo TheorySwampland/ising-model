@@ -2,7 +2,33 @@
 
 This is an independent research unit for the [complete fixed-lattice target](input/problem.md), initialized on 2026-10-06. The original problem remains unresolved.
 
-## Latest research batch: pair-source total-odd mass away from zero
+## Latest research batch: two soft ports and trees of three-terminal cells
+
+Batch54 publishes [ST: soft two-port prediction](work/soft-two-port-prediction-cell-trees.md) and its [complete non-author review](work/review-soft-two-port-prediction-cell-trees.md). It concerns the original finite free zero-field double-vacuum law and the best LINEAR spin predictor on the same graph.
+
+For a finite cell with entry \(x\) and exit ports \(u,v\), put \(a=G(x,u)\), \(b=G(x,v)\), \(c=G(u,v)\), and \(d=P^{00}(x,u,v\text{ joined})\). Exposing the TRUE complete vacuum component of \(x\) leaves \(Y=G_{H\setminus C_x}(u,v)\) with
+\[
+ EY=c-ab,\qquad EY^2=c^2-d,\qquad0\le Y\le c.
+\]
+Thus \(d\ge abc\). For descendant prediction strengths \(s,t\), the exact noisy Gram energy is
+\[
+ Q(s,t)=\frac{a^2s+b^2t-2abc\,st}{1-c^2st}.
+\]
+Clamping \(s,t\) at \(1/2\), using the negative three-site inclusion-exclusion term and Gram monotonicity proves
+\[
+ H(\min(1,2s),\min(1,2t))\le2Q(s,t).
+\]
+Here \(H(r_u,r_v)=a^2r_u+b^2r_v-d r_ur_v\) uses two independent descendant hit flags; cell connections themselves are not assumed independent.
+
+A singly attached descendant's complete observed linear span can be compressed to its optimal junction predictor: all other directions have zero conditional mean at the junction and are orthogonal to the parent cell and other descendants. This retains every linear observation direction that can affect the parent. The corresponding Gram matrix has the actual cell correlations and diagonal noise \((1-q)/q\); zero-strength ports are omitted.
+
+Exact original-current factorization on the cell/junction incidence forest supplies independent descendant hit flags. The new soft certificate and the credited RT junction recursion give \(q\le p\le2q\) for arbitrary finite cells with at most three designated junctions, provided the root and observations are junctions. RT's finite-tree family already proves sharpness of2; it is not a new three-dimensional critical example.
+
+Keeping the original cells after every deterministic deletion preserves the theorem even when a cell splits internally. FH's true failed-component continuation then satisfies \(h/2\le EC_H\le h\); its existing upper-moment bounds remain credited to FH. A cell with more than two exits after entry requires another certificate. General BT blocks and general cubic remainders are not thereby covered.
+
+The original-source consequence compares the same first-hit cost with an \(h\)-weighted set of qualifying NS records. No lower bound for that set, the cost, or \(\delta_R\) follows. All prior collision/pair-law windows retain their separate laws and the full original target remains open.
+
+## Previous research batch: pair-source total-odd mass away from zero
 
 Batch53 publishes [PQ: pair-source-plus-vacuum total-odd lower tails](work/pair-source-vacuum-total-odd-lower-tail.md) and its [complete non-author review](work/review-pair-source-vacuum-total-odd-lower-tail.md).
 

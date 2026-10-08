@@ -8,7 +8,35 @@ This independent unit begins at repository commit `f0b3f4bdf6165b10c6b5436267092
 
 ## Resume
 
-### Current continuation: batch 53
+### Current continuation: batch 54
+
+Research date: 2026-10-08 UTC. Resume actual batch53 research **21dfbde27a959462a91b2f15c9fc328b396e76f4** and verified handoff **c553504985be857c390ae838b77df12beacf0d40**, tree **ee1a1eb71c63c0cc6ef92a4239f0a5a4b40a4a43**, with **757 own files**. All ten research bodies /1,042,043 bytes matched at09:34:32 UTC and both handoff bodies /109,454 bytes at09:36:28 UTC. See the [resumption](input/batch54-resumption.md).
+
+The [ST proof](work/soft-two-port-prediction-cell-trees.md), with [complete non-author review](work/review-soft-two-port-prediction-cell-trees.md), extends the sharp finite reverse prediction bound from trees of two-terminal cells to trees of cells with at most THREE designated junctions. The root and every observed vertex must be junctions. The pre-existing arbitrary-graph two-HARD-target theorem remains credited to peer RT18.
+
+For a finite cell with entry \(x\) and exit ports \(u,v\), put \(a=G(x,u)\), \(b=G(x,v)\), \(c=G(u,v)\), and \(d=P^{00}(x,u,v\text{ joined})\). Exposing the TRUE complete vacuum component of \(x\) leaves \(Y=G_{H\setminus C_x}(u,v)\) with
+\[
+ EY=c-ab,\qquad EY^2=c^2-d,\qquad0\le Y\le c.
+\]
+Thus \(d\ge abc\). For descendant prediction strengths \(s,t\), the exact noisy Gram energy is
+\[
+ Q(s,t)=\frac{a^2s+b^2t-2abc\,st}{1-c^2st}.
+\]
+Clamping \(s,t\) at \(1/2\), using the negative three-site inclusion-exclusion term and Gram monotonicity proves
+\[
+ H(\min(1,2s),\min(1,2t))\le2Q(s,t).
+\]
+Here \(H(r_u,r_v)=a^2r_u+b^2r_v-d r_ur_v\) uses two independent descendant hit flags; cell connections themselves are not assumed independent.
+
+The complete linear observation span of each descendant compresses exactly to its junction predictor and an orthogonal residual. Single-attachment spin Markov factorization and oddness justify this covariance calculation; no Gaussian law is imposed. Original vacuum currents independently factor over the original cells. Alternating this two-exit certificate with RT's junction OR/odds recursion preserves the same factor2 throughout the incidence forest:
+\[
+ q_H(x,B)\le P_H^{00}(C_x\cap B\ne\varnothing)\le2q_H(x,B).
+\]
+Arbitrary deterministic edge/vertex deletions preserve the stated architecture when the ORIGINAL cells and surviving junctions are retained. True failed-component FH histories therefore give \(h/2\le E C_H\le h\) in this class.
+
+An original NS remainder is covered only when its actual ports are junctions in such a representation. A graph whose original blocks are edges or triangles automatically qualifies for every finite NS record; larger private cell interiors do not automatically qualify. No positive critical probability or \(h\)-weighted lower mass for the required good records is proved. The original \(\delta_R\) floor, native gain, unrestricted cubic comparison and full field target remain **OPEN**.
+
+### Previous continuation: batch 53
 
 Publication completed: research commit **21dfbde27a959462a91b2f15c9fc328b396e76f4**, tree **605a3c918e06903e011f48921f748e05c7c22c94**. All **10 changed files /1,042,043 bytes** matched in complete actual-commit readback at **2026-10-08 09:34:32 UTC**. The full tree audit found **756 own files** and preserved all 1 intervening peer commit(s)' 14 changed paths. See the [publication receipt](output/batch53-publication.json). This subsequent two-file handoff is verified separately after writing.
 

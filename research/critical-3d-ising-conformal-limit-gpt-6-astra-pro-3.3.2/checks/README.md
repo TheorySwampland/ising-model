@@ -1,5 +1,17 @@
 # Reproducible finite mathematical checks
 
+## Batch54: complete observed-span compression and soft-port closure
+
+The [ST proof](../work/soft-two-port-prediction-cell-trees.md) and [complete non-author review](../work/review-soft-two-port-prediction-cell-trees.md) retain all16 mathematical blocks/ST1--ST16. Two exact whole-paragraph history/navigation replacements at raw lines3,235 give complete forward/inverse equality. No post-freeze virtual-star observation is inserted.
+
+Actual raw 2375710019027b88b817115bae81eb43b17f545e:28003B/235LF; canonical c7da28e9ea40c8ed6a71159061b5991c31205242:28621B/235LF; map 4b761dc2d4d8f7636678562fd103e3f88611775f:3883B/54LF; final review 81642314eb879b4777163f2a60dd40cb3482ee29:35834B/199LF. The source index preserves complete original raw/map and the exact29908B/174LF review prefix; the latter was not separately saved as an actual object.
+
+The complete review covers the two moments of the same TRUE deleted covariance, \(d\ge abc\), the one-half clamp, noisy Gram monotonicity, and full observed-span compression. It checks original cell current/spin factorization, independent subtree flags, the alternating OR/odds recursion without an accumulating constant, every actual surviving cell after edge/vertex deletion, and the first-hit history which deletes only failed complete components.
+
+RT18's hard-two-target result is retained as prior work; no new hard-target claim is made. The root/observed-junction restriction and actual NS port condition are explicit, including larger cell interiors and an isolated-spin example with vanishing deficit. No numerical replay, simulation, general-current FKG or new external-primary audit was used.
+
+Both author and reviewer freshly read complete RT182/RT-review144, FH309/FH-review86 and HP474 at their exact source refs. Root's complete ST raw/final-review reading is contributor-side and does not silently claim another complete reading of those five source bodies. Actual publication and subsequent handoff are checked after writing.
+
 ## Batch53: pair-law exploration, mixed observer and limiting negative moments
 
 The [PQ proof](../work/pair-source-vacuum-total-odd-lower-tail.md) and [complete non-author review](../work/review-pair-source-vacuum-total-odd-lower-tail.md) retain the original \(V_f\) normalizer and an additional original vacuum. Two declared prose/history replacements at raw lines3 and279 leave all18 full mathematical displays/PQ1--PQ18 byte-identical, with exact full forward and inverse strings.

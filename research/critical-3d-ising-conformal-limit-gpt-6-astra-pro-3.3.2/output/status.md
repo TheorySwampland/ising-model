@@ -2,6 +2,37 @@
 
 Updated: 2026-10-08. Initial source snapshot: `f0b3f4bdf6165b10c6b543626709258e0f2dc13d`.
 
+## Batch54 status: a larger finite reverse-prediction class
+
+The [ST theorem](../work/soft-two-port-prediction-cell-trees.md) and [complete non-author review](../work/review-soft-two-port-prediction-cell-trees.md) prove \(q_H(x,B)\le p_H(x,B)\le2q_H(x,B)\) when the graph has a cell/junction incidence forest, every cell has at most three designated junctions, and root/observations are junctions. Cells may have arbitrary internal cycles. The new part is the two-SOFT-port certificate and complete linear-span compression; the arbitrary-graph two-hard-target case was already peer RT18.
+
+For a finite cell with entry \(x\) and exit ports \(u,v\), put \(a=G(x,u)\), \(b=G(x,v)\), \(c=G(u,v)\), and \(d=P^{00}(x,u,v\text{ joined})\). Exposing the TRUE complete vacuum component of \(x\) leaves \(Y=G_{H\setminus C_x}(u,v)\) with
+\[
+ EY=c-ab,\qquad EY^2=c^2-d,\qquad0\le Y\le c.
+\]
+Thus \(d\ge abc\). For descendant prediction strengths \(s,t\), the exact noisy Gram energy is
+\[
+ Q(s,t)=\frac{a^2s+b^2t-2abc\,st}{1-c^2st}.
+\]
+Clamping \(s,t\) at \(1/2\), using the negative three-site inclusion-exclusion term and Gram monotonicity proves
+\[
+ H(\min(1,2s),\min(1,2t))\le2Q(s,t).
+\]
+Here \(H(r_u,r_v)=a^2r_u+b^2r_v-d r_ur_v\) uses two independent descendant hit flags; cell connections themselves are not assumed independent.
+
+The cell family remains fixed while actual edges or vertices are deleted. Its restrictions, possibly disconnected, retain the required incidence forest. Hence actual FH failed-component histories preserve \(h/2\le EC_H\le h\). Upper cost moments are the existing FH result and do not imply a positive cost mean.
+
+| Application | Precise boundary |
+| --- | --- |
+| Root and observations at junctions, at most3 junctions per original cell | Finite \(q\le p\le2q\), constant independent of depth and degree. |
+| Original blocks are edges or triangles | Every vertex may be a junction; all finite NS queried-edge remainders qualify. |
+| Arbitrary complex3-terminal cells | NS may introduce private interior ports; those records require a valid qualifying representation. |
+| Larger BT blocks or general cubic remainder | The two-exit soft certificate does not establish their reverse comparison. |
+| Original source bridge | \(EC\ge\tfrac12 E[h{\bf1}_{Good}]\) and \(EC\le\delta_R\); no positive \(h\)-weighted Good budget is proved. |
+| Original field target | Native gain, Binder floor, fixed-power full-mesh/non-Gaussian/OS/Möbius conjunction remains open. |
+
+No larger graph is simplified by erasing couplings while keeping its original prediction problem. Other units and their earlier results remain unchanged.
+
 ## Batch53 status: an unconditioned pair-law total-odd lower tail
 
 The [PQ proof](../work/pair-source-vacuum-total-odd-lower-tail.md) and [complete non-author review](../work/review-pair-source-vacuum-total-odd-lower-tail.md) are complete.

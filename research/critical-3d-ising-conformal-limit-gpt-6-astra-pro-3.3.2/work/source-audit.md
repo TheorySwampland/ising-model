@@ -2,6 +2,20 @@
 
 Audit date: 2026-10-06. Repository snapshot: **f0b3f4bdf6165b10c6b543626709258e0f2dc13d**. Existing research units were read only. This report is an input audit, not a certification of every inherited proof or a solution of the original problem.
 
+## Batch54 source audit: soft targets beyond the inherited hard-two-target case
+
+The [ST manuscript](soft-two-port-prediction-cell-trees.md) has a [complete non-author review](review-soft-two-port-prediction-cell-trees.md). Occupied_proof_review and root are the author/contributor side; frontier_intake supplied the complete ST non-author review. Its earlier BT/HP/NP-related roles are retained explicitly and are not extra independent votes.
+
+Actual raw 2375710019027b88b817115bae81eb43b17f545e:28003B/235LF, SHA-256 29c5ef53e90745b7efde45726828e0c47107c34eabed22a2f920f56aa6222138. Actual canonical c7da28e9ea40c8ed6a71159061b5991c31205242:28621B/235LF, SHA-256 a379d8aa4a36b39255a9888eb88f302c292124e6dacee7ac69a8eb0853ce627d. Actual map 4b761dc2d4d8f7636678562fd103e3f88611775f:3883B/54LF, SHA-256 66ab7e8e5407eea7de80f15590a1698083b57009acbdeb1d26598cd72647d0a8. All16 displays remain unchanged after only the declared prose/history replacements at lines3,235.
+
+Actual final review 81642314eb879b4777163f2a60dd40cb3482ee29:35834B/199LF, SHA-256 cccc8499b9b383451e3cd9882da0e6d15b4c51f18df916a5e28ddc06596b14b5, saved and fully read back at09:31:11 UTC. The unchanged raw-review prefix is29908B/174LF, SHA-256 0572a95f07f9604ecc672cb728c50d1115674ecb9143a7f3107fe66b5649bf2b, computed Git f0577fdd7cc9cc3fc7a500cd9229130b21313a32; no separate remote prefix object is claimed. Root read the complete raw at09:21:28 UTC and complete final review at09:40:36 UTC as contributor.
+
+The author's and reviewer's exact fresh source set is peer334 RT182, its review144, FH309 and its review86 at9ef3511d45c2f1bf62955e80a83684c4ecdfa8df, plus original-unit HP474 at7375f3d992300d152cd9d1520b876c5309cb0c78. The source table and full proof reconstructions are preserved in the [source index](../input/batch54-source-index.json). RT18 already proves the hard-two-target/observed-separator result on arbitrary finite graphs. RT's OR/odds lemma and tree sharpness and FH's stopped-cost upper moments are expressly credited.
+
+ST adopts FH's specified finite original NS interface; it does not claim a new full NS or external primary-paper audit. The separate RT correction about ACTUAL terminal disconnection is respected even when another cell fragment is disconnected. The postfreeze virtual-star explanation is excluded from both raw and canonical proofs. No numerical exercise was added.
+
+The newly read peer optional-seed/occupation and normalizer audits are handled in their own source-intake batch, not inserted as premises of this finite theorem. The prescribed original non-Gaussian conformal-limit goal is still open.
+
 ## Batch53 source audit: exact pair-plus-vacuum law and new total-odd consequence
 
 The [PQ manuscript](pair-source-vacuum-total-odd-lower-tail.md) has a [complete non-author review](review-pair-source-vacuum-total-odd-lower-tail.md). Occupied_proof_review and root supplied the new route and composition. Branch_energy_audit supplied the independent PQ review; that reviewer also authored DS and earlier finite-current inputs, and those earlier roles are fully disclosed rather than counted as a new independent certification of their own inputs.
