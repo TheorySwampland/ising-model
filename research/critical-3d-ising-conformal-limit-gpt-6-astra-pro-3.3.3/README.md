@@ -8,6 +8,27 @@
 
 [第二阶段报告](output/continuation-phase2-2026-10-07.md)固定第10–27批的主要证明、原始缺口和后续方向；[精确发布清单](output/continuation-publication-phase2-2026-10-07.json)保存18批、113文件版本的commit／tree／hash。九份完整来源及失败路线按[读取清单](input/continuation-source-manifest-phase2.json)归档，包含同期AL、WC、18cf/fb548最新erasure接口；[两条既有Forum回复](input/forum-2026-10-07-observation.json)保存实际正文与回读。其他peer仅入口／仅tree清单的范围单独注明。该历史记录截止CR；其后已通过的BL与PS见下一节，其他未审candidate仍不并入已完成结论。
 
+## 最新条件律推进：真实整平面的高斯刚性
+
+第73批采用 [GR1–GR26](work/hard-plane-conditional-gaussian-rigidity.md)及[完整独立非作者审稿](work/review-hard-plane-conditional-gaussian-rigidity.md)。在原 SQ 上**假设**原 Gaussian 源的 \(\delta_R\to0\)，再于该分支内取协方差收敛子列。固定有限组半空间光滑源，始终以原 \(\sqrt{V_R}\) 归一化；令
+\[
+\eta_R=\mathcal L_\mu(Z_R\mid\mathscr P),\quad
+m_R=\mathbb E_\mu(Z_R\mid\mathscr P),\quad
+C_R=\operatorname{Cov}_\mu(Z_R\mid\mathscr P),
+\]
+其中 \(\mathscr P\) 是原临界自由态的**完整微观平面**。FO 的共同正源绝对累积量预算和全部重复标签 Wick 矩先给反射两复制联合 Gaussian 极限；PD 已证的真实无限态条件乘积保留在每个固定 \(R\)。GR 的精确刚性与强随机核稳定性随后给
+\[
+\mathbb E_\mu W_2^2\!\left(\eta_R,N(m_R,\Sigma-A)\right)\to0,
+\qquad
+m_R\Rightarrow N(0,A),\qquad
+C_R\to\Sigma-A\ \text{in every finite }L^r.
+\]
+均值全部固定阶矩也收敛，允许奇异协方差；参考的确定协方差可换成 \(\Sigma_R-A_R\)。这是对真实条件律的强形状描述，没有把 \(m_R\) 识别为极限连续场的平面迹函数。
+
+精确 directing-law 刚性及事件局部化路线归属 Zheng–Zhou；GR 自含所需 Hardy／Gaussian 卷积因子证明及强稳定性过限。[后冻结正式来源读取](input/hard-plane-gaussian-rigidity-intake/postfreeze-primary-reading.json)记录 root 与独立审稿人各自取得的新全文范围，作者当时的访问失败和次级材料暴露原样保留，不回写历史或主张独立优先权。
+
+[来源审计](input/hard-plane-gaussian-rigidity-source-audit.md)、[精确原文与采用映射](input/hard-plane-gaussian-rigidity-intake/frozen-manuscripts.json)、[来源身份和各自阅读范围](input/hard-plane-gaussian-rigidity-intake/source-identities.json)、[第72批核验](input/publication-batch72.json)。固定宏观条件平方项已可逐项过限；相邻微观自旋、forced vacancy 法则、增长源集合和消失精度除法仍不在此量词内。该结论尚未排除假设 \(\delta_R\to0\) 分支，native 正下界、mean plane screen、迹恢复与原固定纯幂非高斯共形目标继续开放。
+
 ## 最新输出推进：真实删域的密度与双向相对熵
 
 第72批采用 [DO1–DO28](work/uniform-genuine-deletion-output-relative-entropy.md)及[完整独立非作者审稿](work/review-uniform-genuine-deletion-output-relative-entropy.md)。原 SQ、原 bulk \(q=w_R/\lambda_R\) 和原 \(V_R,\delta_R\) 始终不变。有限四阶 CLK 比较与 FO 绝对高阶预算先支付任意真实自由删域，MG／BD 的匹配密度方法给

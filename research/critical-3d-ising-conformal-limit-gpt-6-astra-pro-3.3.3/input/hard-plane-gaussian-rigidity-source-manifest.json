@@ -1,0 +1,179 @@
+{
+  "batch": 73,
+  "unit": "Ising 3.3.3",
+  "baseline": "5758093a835ab5020583ea99371d5d2352730013",
+  "status": "GR1–GR26 adopted after one complete independent nonauthor review; actual publication identity is reported in the later external receipt.",
+  "author": "retained_profile_continuation",
+  "reviewer": "review_native_initial_cost",
+  "complete_independent_nonauthor_reviews": 1,
+  "root_role": "Coordinator and prior PD/TI author-side contributor; not an independent GR reviewer or new GR analytic coauthor.",
+  "author_freeze_at": "2026-10-08 12:24:02 UTC",
+  "review_freeze_at": "2026-10-08 12:57:37 UTC",
+  "new_frozen_math": [
+    {
+      "key": "root_GR_main",
+      "name": "hard-plane-conditional-gaussian-rigidity.md",
+      "bytes": 25579,
+      "LF": 322,
+      "sha256": "25076e8502c2755b4118bd32b87fbd54555f9890f3a82121df7499cb18ccb0b2",
+      "blob": "a5dfc8eb52ab7eb8c76c6322f668d92d8d53a47d"
+    },
+    {
+      "key": "root_GRR_main",
+      "name": "review-hard-plane-conditional-gaussian-rigidity.md",
+      "bytes": 29794,
+      "LF": 282,
+      "sha256": "698b46ef0c38e98c980dc0c2f2671a8454bb2ef416b2111664a7ba8ea8de82c5",
+      "blob": "324c58b3fb7ea0bb6d73bc6c738734b0a2486624"
+    }
+  ],
+  "accepted": {
+    "rigidity": "Given random conditional iid pair jointly Gaussian implies directing law Gaussian with random Gaussian mean and deterministic residual covariance; singular cases included.",
+    "stability": "Pair-law weak convergence plus barycenter p>2 moment UI gives averaged W2² convergence of directing-law shape; all fixed moments give mean-moment and covariance finite-Lr convergence.",
+    "ising": "Actual original critical free state conditioned on its entire microscopic plane; PD uniform boundary/DLR product first at fixed R.",
+    "source": "Same original positive Gaussian w_R,V_R,delta_R; all formal repeated labels; fixed finite signed smooth half-space vector with common source envelope.",
+    "hypothesis": "Assumed original same-SQ delta_R→0 branch, further covariance-convergent sublist.",
+    "square_terms": "Only fixed macroscopic source pairs; GR25 exact decomposition and GR26 separately justified moment limits; no microscopic response lower bound."
+  },
+  "proof_attribution": "Exact rigidity/event-localization strategy Zheng–Zhou2606.25976v1. Self-contained needed Hardy/Cramer special-case proofs, strong stability and Ising application supplied in GR; no independent-priority claim.",
+  "source_roles": {
+    "FO": "Existing absolute common-source cumulant bound with every repeated physical label.",
+    "AT": "Only fully proved labelled Wick bound and fixed-source tails; not full-tangent or normalizer hypotheses.",
+    "PD": "Previously established actual whole-plane conditional iid kernel, with critical continuity as established input.",
+    "TI_VT_NG": "Boundary comparisons, not GR proof inputs.",
+    "dedup": "Prior reflection rigidity, exchangeable transport, spatial posterior profile and soft-channel results distinguished at bounded recorded scope; no repository-wide novelty certification."
+  },
+  "root_read_scope": {
+    "recorded_at": "2026-10-08 12:29:49 UTC",
+    "main": "complete 322 LF",
+    "ledger": "complete parsed503, all16sources and5external entries",
+    "protocol": "complete44 including code source read, not executed",
+    "freeze": "completeparsed233",
+    "primary_capture": "exact236662bytes verified only, declared scopes read in ledger; raw returned record not a paper hash",
+    "role": "root coordination/upstream PD/TI contributor; not counted as independent GR review",
+    "decision": "Ready for batch73 exact adoption after complete nonauthor review",
+    "fresh_primary": {
+      "recorded_at": "2026-10-08 12:30:11 UTC",
+      "url": "https://arxiv.org/html/2606.25976v1",
+      "primary_title": "Gaussian rigidity for infinite exchangeable sequences",
+      "authors": [
+        "Yushu Zheng",
+        "Qi Zhou"
+      ],
+      "version": "v1",
+      "submission_date": "2026-06-24",
+      "renderer_total_lines": 421,
+      "read_intervals": [
+        [
+          0,
+          127
+        ],
+        [
+          69,
+          263
+        ],
+        [
+          222,
+          389
+        ],
+        [
+          339,
+          420
+        ]
+      ],
+      "complete_displayed_mathematical_body_and_references": true,
+      "source_refs": [
+        "turn626view0",
+        "turn626view1",
+        "turn627view0",
+        "turn627view1"
+      ],
+      "source_access_change": "Official HTML became fully available after GR author freeze 2026-10-08 12:24:02 UTC. Historical author's failure record remains true at its time and unmodified.",
+      "pdf_status": "versioned PDF open still Internal Error at turn625view1; no PDF hash or visual-read claim",
+      "mathematical_scope": "Theorem1.1; Hardy Theorem2.1 and measure Corollary2.3; de Finetti identities; Proposition3.3; complete event-localization Lemma3.4 proof; vector Theorem4.1 and singular-support discussion. Root read and checked all displayed arguments; external Hardy/Cramér/de Finetti ancestral papers not thereby fully read.",
+      "comparison_with_GR": "GR1–13 follows attributed theorem and event-localization argument. GR3–11 supplies Hardy/Cramér special-form proofs. GR14–18 adds explicit moment-UI stability proof; GR19–26 applies established actual Ising halfspace product. No independent-priority claim.",
+      "other_primary": {
+        "url": "https://web.math.ucsb.edu/~ponce/co-es-ke-po-ve.pdf",
+        "refs": [
+          "turn624view0",
+          "turn625view2"
+        ],
+        "root_read_scope": "Fourier convention and classical statement0–33; Theorem2 statement208–224; entire displayed Theorem2 proof1097–1188. Surrounding returned material not represented as complete article reading.",
+        "not_claimed": "No whole 15page read, previous PDE proof or Hardy1933/Cramer1936 original full proof audit."
+      }
+    },
+    "fresh_source_identity_checks": "All16 declared sources re-fetched at exact paths/ref or immutable blob and full byte/LF/SHA256/blob checked",
+    "fresh_semantic_sources": {
+      "FO": "1–246, including needed198–230 actual common-source absolute cumulant theorem; later odd-feature regression not freshly needed",
+      "FA": "complete238, a dedup source not a GR premise",
+      "others": "exact identity check separate from old retained root full reads and current reviewer fresh scopes"
+    },
+    "review_intake": {
+      "completed_at_utc": "2026-10-08 13:16:37 UTC",
+      "main": "All282 LF; ranges1–142 and143–282, entire substantive text read",
+      "ledger": "All978 LF fields read via complete parsed object; all eight direct sources and eight metadata-only entries inspected",
+      "freeze": "All266 LF fields read",
+      "identity_checks": "All5 author objects,3 reviewer objects,16 exact source texts rehashed against retained full GitHub retrievals; all author and direct-source references in reviewer ledger cross-matched",
+      "primary_access": "Root fresh full official paper read separately; reviewer fresh source readings recorded as reviewer scope, not transferred as root reading",
+      "verdict": "Adopt GR1–GR26 with exact branch/fixed-vector hypotheses; one complete independent nonauthor review, no mandatory math revision",
+      "independent_review_count": 1
+    }
+  },
+  "source_object_counts": {
+    "author": 5,
+    "reviewer": 3,
+    "existing_exact_sources": 16,
+    "reused_integrity_protocol_from_batch70": 1
+  },
+  "independent_review_read_scope": {
+    "author_main": "All 322 LF mathematically read, reconstructed GR1–GR26; not based on an abstract or another reviewer conclusion.",
+    "author_ledger": "All 503 LF actually read.",
+    "author_protocol": "All 44 LF metadata read, not executed.",
+    "author_receipt": "All 233 LF actually read.",
+    "author_capture": "Full 236662B/192LF fetched and hashed; all 10 nested identities checked; complete failed official-open record index2 and metadata read. Not a full semantic read of every search/secondary body.",
+    "direct_sources": "FO370/FOR101 prior complete DO reading precisely reused with fresh identity; AT155,PD236,PDR287 newly read whole; TI221–263,VT1–42/219–267,NG224–268 only for scope. Eight remaining author dedup entries metadata-only.",
+    "new_primary": "ZZ official v1 renderer0–417 including complete paper body/proofs31–405 newly read. Reported421 total; trailing418–420 not claimed. Hardy PDF0–646 and1021–1286 includes full Theorem2 statement and printed proof; full Theorem1/PDE proof and whole15-page article not claimed.",
+    "prior_primary": "DSS25–80/111–296 and ADS0–246/260–323/339–569 reused from exact prior IHR review. Critical continuity remains a prior established premise, not a new full-paper proof audit.",
+    "screenshot_boundary": "Hardy screenshots returned text placeholders only; pixels not inspected.",
+    "record_hash_boundary": "Web-return identities are exact serializations, not source HTML/PDF file hashes. New captures remain in functions memory only; no claim they were uploaded as independent source blobs."
+  },
+  "primary_access_record": "input/hard-plane-gaussian-rigidity-intake/postfreeze-primary-reading.json",
+  "primary_archival_scope": "Full historical external capture has identity only here; original metadata text preserved, new exact web-return identities and actual reading ranges recorded, no full primary mirror or original PDF/HTML byte hash.",
+  "mathematical_body_changes": 0,
+  "canonical_banner_insertions": 2,
+  "canonical_navigation_changes": 0,
+  "previous_publication_receipt": "input/publication-batch72.json",
+  "new_document_identities": [
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/hard-plane-conditional-gaussian-rigidity.md",
+      "bytes": 26165,
+      "LF": 324,
+      "sha256": "94fe0e408ed77c8614d3337c391ca280fd96d0a7afdfb5377cb85e58fa5cb15a"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-hard-plane-conditional-gaussian-rigidity.md",
+      "bytes": 30226,
+      "LF": 284,
+      "sha256": "8816f127f5bbc7a538c7e81aca3bfb6a0a992e311ef65c00f322378759fa419e"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/hard-plane-gaussian-rigidity-source-audit.md",
+      "bytes": 11655,
+      "LF": 118,
+      "sha256": "814c0bdd04c675b3658a5ba1f72aa01d921f2d5b2692f7c066de22bca26cddc2"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/hard-plane-gaussian-rigidity-intake/postfreeze-primary-reading.json",
+      "bytes": 12861,
+      "LF": 360,
+      "sha256": "7187a655ea8d7b3935cf81565cfe5402d4897770580a84e5627a025a61e461fa"
+    }
+  ],
+  "expected_publication_files": 11,
+  "outside_unit_targets": 0,
+  "removed_targets": 0,
+  "numerical_mathematical_runs": 0,
+  "forum_messages": 0,
+  "new_unresolved_GR_server_objects": [],
+  "original_goal": "Open; no branch existence/exclusion, microscopic ordinary-site/forced-vacancy response, trace sufficiency, R-first strong recovery, native lower floor, positive Binder or fixed-power full conformal joint limit."
+}

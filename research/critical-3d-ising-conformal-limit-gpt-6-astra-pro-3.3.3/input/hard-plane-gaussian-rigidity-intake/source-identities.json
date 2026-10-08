@@ -1,0 +1,823 @@
+{
+  "unit": "Ising 3.3.3",
+  "batch": 73,
+  "records": [
+    {
+      "identity": {
+        "key": "root_GR_ledger",
+        "name": "source-identities.json",
+        "bytes": 23869,
+        "LF": 503,
+        "sha256": "91a7e0ee93fffe2a1a4bc16071b999c00c8cd2b84934598b34a6c7e571573b4c",
+        "blob": "57a18a5ac42a251646e48b2d76be5d5e7c31fa82"
+      },
+      "text": "{\n  \"schema_version\": 1,\n  \"unit\": \"Ising 3.3.3\",\n  \"manuscript\": \"hard-plane-conditional-gaussian-rigidity.md\",\n  \"status\": \"Author v1 complete derivation; awaiting independent review\",\n  \"author\": \"retained_profile_continuation\",\n  \"main_identity\": {\n    \"bytes\": 25579,\n    \"LF\": 322,\n    \"sha256\": \"25076e8502c2755b4118bd32b87fbd54555f9890f3a82121df7499cb18ccb0b2\",\n    \"git_blob\": \"a5dfc8eb52ab7eb8c76c6322f668d92d8d53a47d\"\n  },\n  \"source_pin\": {\n    \"repository\": \"ACACIA0047/ising-model\",\n    \"commit\": \"efeb51bbb2bec68335758c0cc140759982ebdf80\",\n    \"tree\": \"b4c4c2be0b1a8f0f0b7708651a2adb9ae84fefb6\",\n    \"entries\": 4377,\n    \"truncated\": false,\n    \"claim\": \"Previously fetched complete metadata tree; listed exact source bodies read at specified scopes. No full-repository mathematical read or novelty claim.\"\n  },\n  \"proof_roles\": {\n    \"probability_theorem\": \"Attributed to Zheng and Zhou, arXiv:2606.25976v1. Original full paper unavailable; full substantive proof reconstructed here. Secondary summary exposure disclosed.\",\n    \"new_derivation\": \"retained_profile_continuation: GR3-18 complete Hardy, factor, directing-law and W2 stability proof and GR19-26 original-plane application.\",\n    \"root\": \"Coordination, source pointers, explicit provenance instruction; upstream PD coauthor and TI10 diagnostic contribution. No new GR3-18 analytic step supplied.\",\n    \"prior_authorship\": \"Present author previously authored PD, HG/CS, D/CL and old IH. Reuse is credited, not an independent audit of own inputs.\",\n    \"new_independent_review\": false,\n    \"unfrozen_peer_manuscripts_read_or_influenced\": false\n  },\n  \"mathematical_coverage\": {\n    \"GR1_13\": \"Exact random directing law from jointly Gaussian iid-conditional pair; singular cases; entire Fourier and MGF proofs supplied.\",\n    \"GR14_18\": \"W2 tightness and average squared discrepancy, using explicit p>2 moment UI; all finite Lr conditional covariance only with all required higher moments.\",\n    \"GR19_24\": \"Same original SQ delta-vanishing branch, further finite covariance sublist, fixed finite smooth half-space sources. Infinite critical full-plane product is PD's established input.\",\n    \"GR25_26\": \"Actual conditional macro square terms identified. Does not replace a microscopic adjacent spin or a forced-minus annealed activity law.\",\n    \"no_conclusions\": [\n      \"No original delta-vanishing branch existence\",\n      \"No Gaussian full-field existence or uniqueness\",\n      \"No conditional microspin Gaussianity\",\n      \"No original plane q-rate or VT16 lower\",\n      \"No trace recovery or R-first hard-tail\",\n      \"No NG17 independent native+Gaussian positive floor\",\n      \"No retained CP17 or conformal-limit solution\"\n    ]\n  },\n  \"sources\": [\n    {\n      \"name\": \"FO\",\n      \"memory_key\": \"rigidity_direction_source_FO\",\n      \"repository\": \"ACACIA0047/ising-model\",\n      \"repository_path\": \"research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/fixed-odd-degree-binder-budget.md\",\n      \"immutable_commit\": \"efeb51bbb2bec68335758c0cc140759982ebdf80\",\n      \"tree_path_size_blob_verified\": true,\n      \"identity\": {\n        \"bytes\": 27308,\n        \"LF\": 370,\n        \"sha256\": \"62e15d5c89d40906138edc6dde384d68bd8e0428c2895c3309a79917cafde9e7\",\n        \"git_blob\": \"86757448b5cd6219ddf1c062a62f7247c12813b3\"\n      },\n      \"actual_read_scope\": \"Complete 370 LF, fresh.\",\n      \"mathematical_use\": \"GR20: positive common-source absolute high-cumulant mass FO20; ordinary Wick recursion.\",\n      \"role\": \"premise\",\n      \"full_raw_available_in_memory\": true,\n      \"source_rehash_unchanged\": true,\n      \"blob_storage_identity\": \"86757448b5cd6219ddf1c062a62f7247c12813b3\"\n    },\n    {\n      \"name\": \"FO independent review\",\n      \"memory_key\": \"rigidity_direction_source_FO review\",\n      \"repository\": \"ACACIA0047/ising-model\",\n      \"repository_path\": \"research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-fixed-odd-degree-binder-budget.md\",\n      \"immutable_commit\": \"efeb51bbb2bec68335758c0cc140759982ebdf80\",\n      \"tree_path_size_blob_verified\": true,\n      \"identity\": {\n        \"bytes\": 21416,\n        \"LF\": 101,\n        \"sha256\": \"ecc7866ddbe8e13530937d9176eccc0efb5b0100c182e178efcff13aeba40ed7\",\n        \"git_blob\": \"d8b9b2f9264335980178b025f36380746bc3f8f8\"\n      },\n      \"actual_read_scope\": \"Complete 101 LF, fresh.\",\n      \"mathematical_use\": \"Complete independent proof audit read; not a substitute for displayed GR20 expansion.\",\n      \"role\": \"premise audit\",\n      \"full_raw_available_in_memory\": true,\n      \"source_rehash_unchanged\": true,\n      \"blob_storage_identity\": \"d8b9b2f9264335980178b025f36380746bc3f8f8\"\n    },\n    {\n      \"name\": \"Automatic moments\",\n      \"memory_key\": \"rigidity_direction_source_AT\",\n      \"repository\": \"ACACIA0047/ising-model\",\n      \"repository_path\": \"research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/automatic-spin-tangent-moments.md\",\n      \"immutable_commit\": \"efeb51bbb2bec68335758c0cc140759982ebdf80\",\n      \"tree_path_size_blob_verified\": true,\n      \"identity\": {\n        \"bytes\": 10831,\n        \"LF\": 155,\n        \"sha256\": \"f0788cffaabdd1bb95112420ed00d0dbeb0a6f08106dd8843878197dee64ff03\",\n        \"git_blob\": \"1900de329bb5833bfcfddb89f9ff8a91e4415cb6\"\n      },\n      \"actual_read_scope\": \"Complete 155 LF, fresh.\",\n      \"mathematical_use\": \"Labelled pairing bound only; not the tangent-existence or normalizer theorem.\",\n      \"role\": \"premise\",\n      \"full_raw_available_in_memory\": true,\n      \"source_rehash_unchanged\": true,\n      \"blob_storage_identity\": \"1900de329bb5833bfcfddb89f9ff8a91e4415cb6\"\n    },\n    {\n      \"name\": \"PD\",\n      \"memory_key\": \"rigidity_direction_source_PD\",\n      \"repository\": \"ACACIA0047/ising-model\",\n      \"repository_path\": \"research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/reflection-plane-erasure-deletion-bound.md\",\n      \"immutable_commit\": \"efeb51bbb2bec68335758c0cc140759982ebdf80\",\n      \"tree_path_size_blob_verified\": true,\n      \"identity\": {\n        \"bytes\": 21356,\n        \"LF\": 236,\n        \"sha256\": \"bb6e2ed85a22854bfa168c49f9dc91d23867b2cf25c89fc089952d64b68abfc0\",\n        \"git_blob\": \"3498b8ee86eee79952b88f864f65129b56d11132\"\n      },\n      \"actual_read_scope\": \"Complete 236 LF, fresh in two ranges.\",\n      \"mathematical_use\": \"PD10: original infinite critical complete-plane conditional product.\",\n      \"role\": \"premise; present author previously coauthored PD with root\",\n      \"full_raw_available_in_memory\": true,\n      \"source_rehash_unchanged\": true,\n      \"blob_storage_identity\": \"3498b8ee86eee79952b88f864f65129b56d11132\"\n    },\n    {\n      \"name\": \"PD independent review\",\n      \"memory_key\": \"rigidity_direction_source_PD review\",\n      \"repository\": \"ACACIA0047/ising-model\",\n      \"repository_path\": \"research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-reflection-plane-erasure-deletion-bound.md\",\n      \"immutable_commit\": \"efeb51bbb2bec68335758c0cc140759982ebdf80\",\n      \"tree_path_size_blob_verified\": true,\n      \"identity\": {\n        \"bytes\": 23088,\n        \"LF\": 287,\n        \"sha256\": \"e2f36c1d16d41f898bcc33001073c1c0547d7add84d9fd23adf1f96a12acd667\",\n        \"git_blob\": \"e3c2df7a5bcb2a85921de3e7b64a75c371650333\"\n      },\n      \"actual_read_scope\": \"Complete 287 LF, fresh in two ranges.\",\n      \"mathematical_use\": \"Actual uniform half-space passage and complete microscopic plane scope.\",\n      \"role\": \"premise audit\",\n      \"full_raw_available_in_memory\": true,\n      \"source_rehash_unchanged\": true,\n      \"blob_storage_identity\": \"e3c2df7a5bcb2a85921de3e7b64a75c371650333\"\n    },\n    {\n      \"name\": \"SA\",\n      \"memory_key\": \"rigidity_direction_source_SA\",\n      \"repository\": \"ACACIA0047/ising-model\",\n      \"repository_path\": \"research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/finite-strength-smooth-record-sufficiency.md\",\n      \"immutable_commit\": \"efeb51bbb2bec68335758c0cc140759982ebdf80\",\n      \"tree_path_size_blob_verified\": true,\n      \"identity\": {\n        \"bytes\": 24776,\n        \"LF\": 332,\n        \"sha256\": \"e37230c5017e8904bbf9075f265f41836691343b8bcdee4c1569f5d36c4eae10\",\n        \"git_blob\": \"11ef91cc03e96dbd2ab52a8961313234e3887f7e\"\n      },\n      \"actual_read_scope\": \"Complete 332 LF, fresh; clipped combined-return tail repaired by LF280-332.\",\n      \"mathematical_use\": \"Older soft-channel sufficiency comparison only; not needed for GR20.\",\n      \"role\": \"dedup\",\n      \"full_raw_available_in_memory\": true,\n      \"source_rehash_unchanged\": true,\n      \"blob_storage_identity\": \"11ef91cc03e96dbd2ab52a8961313234e3887f7e\"\n    },\n    {\n      \"name\": \"FA\",\n      \"memory_key\": \"rigidity_direction_source_FA\",\n      \"repository\": \"ACACIA0047/ising-model\",\n      \"repository_path\": \"research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/fisher-moment-complete-density.md\",\n      \"immutable_commit\": \"efeb51bbb2bec68335758c0cc140759982ebdf80\",\n      \"tree_path_size_blob_verified\": true,\n      \"identity\": {\n        \"bytes\": 15113,\n        \"LF\": 238,\n        \"sha256\": \"a94204471e79c40a4e1110c9a5a033481a9c3ebcd8081e77a9203ed446582ca8\",\n        \"git_blob\": \"87ba71c7b059c1c4c2c20c2bdde3f3e1c1ef7ae6\"\n      },\n      \"actual_read_scope\": \"Full raw fetched and hashed; 0 LF freshly read here.\",\n      \"mathematical_use\": \"Unused route-selection retrieval, not a premise.\",\n      \"role\": \"retrieved only\",\n      \"full_raw_available_in_memory\": true,\n      \"source_rehash_unchanged\": true,\n      \"blob_storage_identity\": \"87ba71c7b059c1c4c2c20c2bdde3f3e1c1ef7ae6\"\n    },\n    {\n      \"name\": \"LC\",\n      \"memory_key\": \"rigidity_direction_source_LC\",\n      \"repository\": \"ACACIA0047/ising-model\",\n      \"repository_path\": \"research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/smooth-common-linear-record-compactness.md\",\n      \"immutable_commit\": \"efeb51bbb2bec68335758c0cc140759982ebdf80\",\n      \"tree_path_size_blob_verified\": true,\n      \"identity\": {\n        \"bytes\": 18749,\n        \"LF\": 298,\n        \"sha256\": \"dd04fe1f0d78f3aabbfe0788edb1250de33c4739a6a953910816b742e7f60bb5\",\n        \"git_blob\": \"278d41f0bb06018573aeb520a0e88455384b4a42\"\n      },\n      \"actual_read_scope\": \"Full raw fetched and hashed; 0 LF freshly read here.\",\n      \"mathematical_use\": \"Unused route-selection retrieval, not a premise.\",\n      \"role\": \"retrieved only\",\n      \"full_raw_available_in_memory\": true,\n      \"source_rehash_unchanged\": true,\n      \"blob_storage_identity\": \"278d41f0bb06018573aeb520a0e88455384b4a42\"\n    },\n    {\n      \"name\": \"Old reflection rigidity\",\n      \"memory_key\": \"rigidity_direction_source_research/critical-3d-ising-conformal-limit/work/reflection-rigidity.md\",\n      \"repository\": \"ACACIA0047/ising-model\",\n      \"repository_path\": \"research/critical-3d-ising-conformal-limit/work/reflection-rigidity.md\",\n      \"immutable_commit\": \"efeb51bbb2bec68335758c0cc140759982ebdf80\",\n      \"tree_path_size_blob_verified\": true,\n      \"identity\": {\n        \"bytes\": 15251,\n        \"LF\": 241,\n        \"sha256\": \"398fa5c2f99b7057999c8014afdc740de14c3ec51cf14d41fda0ac21e9f77048\",\n        \"git_blob\": \"7bf853c43968d8009ffca7cdd2da9eb3a130a1fe\"\n      },\n      \"actual_read_scope\": \"Complete 241 LF, fresh.\",\n      \"mathematical_use\": \"Spectral/angular homogeneous classification; bounded dedup.\",\n      \"role\": \"dedup\",\n      \"full_raw_available_in_memory\": true,\n      \"source_rehash_unchanged\": true,\n      \"blob_storage_identity\": \"7bf853c43968d8009ffca7cdd2da9eb3a130a1fe\"\n    },\n    {\n      \"name\": \"Exchangeable transport gap\",\n      \"memory_key\": \"rigidity_direction_source_research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/exchangeable-transport-gap.md\",\n      \"repository\": \"ACACIA0047/ising-model\",\n      \"repository_path\": \"research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/exchangeable-transport-gap.md\",\n      \"immutable_commit\": \"efeb51bbb2bec68335758c0cc140759982ebdf80\",\n      \"tree_path_size_blob_verified\": true,\n      \"identity\": {\n        \"bytes\": 18805,\n        \"LF\": 242,\n        \"sha256\": \"55d2fdf0a62a18798f9d90f686927a8f1f0da03c6a8ad966c101442db4c036d7\",\n        \"git_blob\": \"3c884e31998fc3c058417c750cf06839396a956b\"\n      },\n      \"actual_read_scope\": \"Complete 242 LF, fresh.\",\n      \"mathematical_use\": \"Different current-marginal transport obstruction.\",\n      \"role\": \"dedup\",\n      \"full_raw_available_in_memory\": true,\n      \"source_rehash_unchanged\": true,\n      \"blob_storage_identity\": \"3c884e31998fc3c058417c750cf06839396a956b\"\n    },\n    {\n      \"name\": \"Exchangeable transport self-review\",\n      \"memory_key\": \"rigidity_direction_source_research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/review-exchangeable-transport-gap.md\",\n      \"repository\": \"ACACIA0047/ising-model\",\n      \"repository_path\": \"research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/review-exchangeable-transport-gap.md\",\n      \"immutable_commit\": \"efeb51bbb2bec68335758c0cc140759982ebdf80\",\n      \"tree_path_size_blob_verified\": true,\n      \"identity\": {\n        \"bytes\": 6692,\n        \"LF\": 35,\n        \"sha256\": \"3974a5e5cc59948580b9f1363a790be494a4b2ba6e57f68ca820d2159ad6eacd\",\n        \"git_blob\": \"0f65f6b2c47f36a335d09d2e36786d91a0752bfa\"\n      },\n      \"actual_read_scope\": \"Complete 35 LF, fresh.\",\n      \"mathematical_use\": \"Author self-review, not mislabelled as independent.\",\n      \"role\": \"dedup\",\n      \"full_raw_available_in_memory\": true,\n      \"source_rehash_unchanged\": true,\n      \"blob_storage_identity\": \"0f65f6b2c47f36a335d09d2e36786d91a0752bfa\"\n    },\n    {\n      \"name\": \"Posterior kernel compactness\",\n      \"memory_key\": \"rigidity_direction_source_peer posterior\",\n      \"repository\": \"ACACIA0047/ising-model\",\n      \"repository_path\": \"research/critical-3d-ising-conformal-limit-2/msg/posterior-kernel-compactness.md\",\n      \"immutable_commit\": \"efeb51bbb2bec68335758c0cc140759982ebdf80\",\n      \"tree_path_size_blob_verified\": true,\n      \"identity\": {\n        \"bytes\": 11589,\n        \"LF\": 240,\n        \"sha256\": \"87556496628520cea269757475630bd3ef45dcec760c754385cc126d564edeac\",\n        \"git_blob\": \"b68b776a4f3315f126ae913b8fe0723c72c8bcd8\"\n      },\n      \"actual_read_scope\": \"Complete 240 LF, fresh; initial clipped header repaired LF1-45.\",\n      \"mathematical_use\": \"Spatial-profile escaping-tail counterexample in a distinct auxiliary record.\",\n      \"role\": \"dedup\",\n      \"full_raw_available_in_memory\": true,\n      \"source_rehash_unchanged\": true,\n      \"blob_storage_identity\": \"b68b776a4f3315f126ae913b8fe0723c72c8bcd8\"\n    },\n    {\n      \"name\": \"Posterior kernel independent review\",\n      \"memory_key\": \"rigidity_direction_source_peer posterior review\",\n      \"repository\": \"ACACIA0047/ising-model\",\n      \"repository_path\": \"research/critical-3d-ising-conformal-limit-2/msg/posterior-kernel-review.md\",\n      \"immutable_commit\": \"efeb51bbb2bec68335758c0cc140759982ebdf80\",\n      \"tree_path_size_blob_verified\": true,\n      \"identity\": {\n        \"bytes\": 9037,\n        \"LF\": 157,\n        \"sha256\": \"7ff9772e4067d0a62e13017e6c5690dd1fd8193c24713aeb8c8b3705d95bea72\",\n        \"git_blob\": \"88f7f6a7f75aff9a502eada1e992e49f45488fe5\"\n      },\n      \"actual_read_scope\": \"Complete 157 LF, fresh.\",\n      \"mathematical_use\": \"Complete scope comparison, not an Ising counterexample.\",\n      \"role\": \"dedup\",\n      \"full_raw_available_in_memory\": true,\n      \"source_rehash_unchanged\": true,\n      \"blob_storage_identity\": \"88f7f6a7f75aff9a502eada1e992e49f45488fe5\"\n    },\n    {\n      \"name\": \"TI frozen intake\",\n      \"memory_key\": \"thermal_direction_intake_main_v1\",\n      \"repository\": \"ACACIA0047/ising-model\",\n      \"repository_path\": null,\n      \"immutable_commit\": null,\n      \"tree_path_size_blob_verified\": false,\n      \"identity\": {\n        \"bytes\": 24912,\n        \"LF\": 263,\n        \"sha256\": \"3ea0f2db385cca87f187b081fc294cd06feabfeed762ad6a2b9dbccbe5b94432\",\n        \"git_blob\": \"5e1a6812754abbf361970df444ff03b9fd8c4a84\"\n      },\n      \"actual_read_scope\": \"Complete 263 LF authored and frozen earlier; no new independent audit.\",\n      \"mathematical_use\": \"Earlier TI10 microscopic square diagnostic and remaining ordinary-site response gap.\",\n      \"role\": \"scope reference\",\n      \"full_raw_available_in_memory\": true,\n      \"source_rehash_unchanged\": true,\n      \"blob_storage_identity\": \"5e1a6812754abbf361970df444ff03b9fd8c4a84\"\n    },\n    {\n      \"name\": \"VT\",\n      \"memory_key\": \"thermal_direction_target_VT\",\n      \"repository\": \"ACACIA0047/ising-model\",\n      \"repository_path\": \"research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/twin-activity-response-and-contact-cancellation.md\",\n      \"immutable_commit\": \"efeb51bbb2bec68335758c0cc140759982ebdf80\",\n      \"tree_path_size_blob_verified\": true,\n      \"identity\": {\n        \"bytes\": 19985,\n        \"LF\": 287,\n        \"sha256\": \"6279d81e00562b1fe15922202c2bbfe363bb7db5b8141f513ae1418b8ca8677f\",\n        \"git_blob\": \"69689b91f6ca6edea78936a78d5e3c002e483b3e\"\n      },\n      \"actual_read_scope\": \"Complete 287 LF read during prior TI task; exact bytes reused and rehashed.\",\n      \"mathematical_use\": \"VT16 mean-screen lower remains open; no new rates derived.\",\n      \"role\": \"scope reference\",\n      \"full_raw_available_in_memory\": true,\n      \"source_rehash_unchanged\": true,\n      \"blob_storage_identity\": \"69689b91f6ca6edea78936a78d5e3c002e483b3e\"\n    },\n    {\n      \"name\": \"NG author\",\n      \"memory_key\": \"NG_review_author_v1_main\",\n      \"repository\": \"ACACIA0047/ising-model\",\n      \"repository_path\": null,\n      \"immutable_commit\": null,\n      \"tree_path_size_blob_verified\": false,\n      \"identity\": {\n        \"bytes\": 20036,\n        \"LF\": 268,\n        \"sha256\": \"4f3f206bfac626ddbdccb2cb0375c5034a86f59e55cce0becfd6b3c4aee3c8a9\",\n        \"git_blob\": \"4f30d7cfb21b7916906dc2f17c0061d7995c12a8\"\n      },\n      \"actual_read_scope\": \"Complete 268 LF read and independently reviewed in the completed NG task; exact bytes reused and rehashed.\",\n      \"mathematical_use\": \"NG17 same original native plus independent Gaussian floor remains open.\",\n      \"role\": \"scope reference\",\n      \"full_raw_available_in_memory\": true,\n      \"source_rehash_unchanged\": true,\n      \"blob_storage_identity\": \"4f30d7cfb21b7916906dc2f17c0061d7995c12a8\"\n    }\n  ],\n  \"external_sources\": [\n    {\n      \"title\": \"Gaussian rigidity for infinite exchangeable sequences\",\n      \"authors\": [\n        \"Yushu Zheng\",\n        \"Qi Zhou\"\n      ],\n      \"arxiv\": \"2606.25976\",\n      \"version\": \"v1\",\n      \"metadata_date\": \"2026-06-24 15:47:15 UTC; v1 indexed metadata also listed June25\",\n      \"official_url\": \"https://arxiv.org/abs/2606.25976v1\",\n      \"official_full_text_retrieved\": false,\n      \"actual_read_scope\": \"Official indexed abstract returned by search, plus metadata. All attempted official abs/html/pdf opens including versioned alternatives failed. No original proof read.\",\n      \"official_abstract_refs\": [\n        \"turn607academia10\",\n        \"turn609academia18\",\n        \"turn610academia23\",\n        \"turn614academia18\"\n      ],\n      \"proof_use\": \"Attribution and Hardy hint. GR3-18 provides every substantive lemma used instead of relying on an unread theorem.\",\n      \"secondary_exposure\": \"Search2 and access4 also exposed generated Moonlight summaries, including deterministic difference-law reduction and event localization. No isolation from those summaries, independent priority, primary-proof status, or certification of the inaccessible paper is claimed.\"\n    },\n    {\n      \"title\": \"Rigidity of infinite exchangeable sequences with Gaussian marginals\",\n      \"author\": \"Maximillian Newman\",\n      \"arxiv\": \"2606.18654\",\n      \"official_url\": \"https://arxiv.org/abs/2606.18654\",\n      \"actual_read_scope\": \"Discovery abstracts/metadata and failed official opens. Original full paper not retrieved or read.\",\n      \"use\": \"Antecedent-conjecture attribution only; no theorem imported.\"\n    },\n    {\n      \"title\": \"The Hardy uncertainty principle revisited\",\n      \"authors\": [\n        \"M. Cowling\",\n        \"L. Escauriaza\",\n        \"C. E. Kenig\",\n        \"G. Ponce\",\n        \"L. Vega\"\n      ],\n      \"primary_author_pdf\": \"https://web.math.ucsb.edu/~ponce/co-es-ke-po-ve.pdf\",\n      \"parsed_total_lines\": 1612,\n      \"pages\": 15,\n      \"actual_ranges\": {\n        \"first_open\": [\n          0,\n          542\n        ],\n        \"find_theorem_2\": [\n          [\n            167,\n            221\n          ],\n          [\n            344,\n            366\n          ],\n          [\n            387,\n            560\n          ],\n          [\n            589,\n            608\n          ],\n          [\n            691,\n            721\n          ],\n          [\n            1092,\n            1106\n          ],\n          [\n            1170,\n            1187\n          ],\n          [\n            1267,\n            1286\n          ]\n        ],\n        \"find_section_3\": [\n          1107,\n          1347\n        ]\n      },\n      \"full_required_theorem_2_proof_read\": \"LF1097-1188 via the two overlapping returns; reconstructed GR3 proof uses complex maximum modulus rather than importing the paper's unread preceding PDE proof.\",\n      \"not_read\": [\n        \"Complete 15 pages\",\n        \"Complete Theorem1/PDE proof\",\n        \"Pixel screenshots\"\n      ],\n      \"parsed_typography_caution\": \"The returned (3.1) line uses L2 while the Theorem2 statement and section are L-infinity; no independent pixel verification is claimed and no step of GR3-7 relies on that line.\",\n      \"normalization\": \"Theorem2 LF208-220: e^(-x²/beta²), e^(-4xi²/alpha²), equality alpha*beta=4; GR7 uses beta²=2a and alpha²=8/a. Fourier normalizing constants do not affect this equality.\",\n      \"use\": \"Primary Hardy equality statement and proof-scope calibration; full needed argument independently displayed in GR3-7.\"\n    },\n    {\n      \"title\": \"A Theorem Concerning Fourier Transforms\",\n      \"author\": \"G. H. Hardy\",\n      \"year\": 1933,\n      \"doi\": \"10.1112/jlms/s1-8.3.227\",\n      \"actual_read_scope\": \"Official Wiley metadata landing page only; original article not read.\",\n      \"use\": \"Historical attribution only.\"\n    },\n    {\n      \"title\": \"A theorem concerning Fourier transforms: A survey\",\n      \"authors\": [\n        \"Aingeru Fernandez-Bertolin\",\n        \"Luis Vega\"\n      ],\n      \"year\": 2026,\n      \"doi\": \"10.1112/jlms.70390\",\n      \"actual_read_scope\": \"Search snippets and official landing metadata; attempted deeper open failed. No full survey proof read.\",\n      \"use\": \"Background only, not an input.\"\n    }\n  ],\n  \"retrieval_capture\": {\n    \"name\": \"gaussian-rigidity-primary-retrieval-records.json\",\n    \"identity\": {\n      \"bytes\": 236662,\n      \"LF\": 192,\n      \"sha256\": \"519712c78c24bcba72ae9c81cb41c9ad7d64b20af4fc4a8aa104bcd842b742d4\",\n      \"git_blob\": \"7c2fb4f2605471697f6f7a81891484a60a5a4f4a\"\n    },\n    \"full_create_and_fetch_equal\": true,\n    \"warning\": \"Exact tool-return-record bytes, not primary PDF/HTML bytes. Full capture includes unrelated returned search metadata and is not a claim that every such paper was read.\"\n  },\n  \"reading_repairs\": [\n    \"SA combined output clipped its tail; LF280-332 separately fully read.\",\n    \"Posterior source combined output clipped initial heading; LF1-45 separately fully read.\",\n    \"Final Hardy source return reprinted selected entire theorem2 excerpts; unrelated long search output clipping creates no claim of additional complete paper reading.\"\n  ],\n  \"publication_boundary\": {\n    \"mutations\": \"Only own new Git blobs; no trees/commits/refs, peer paths, Forum or repository file mutations by author.\",\n    \"storage\": \"Exact memory strings before create_blob; matching Git SHA required; full fetch equality for each frozen artifact. No offline filesystem dependency.\",\n    \"frozen_history\": \"TI and all old freezes unchanged. No inaccessible old IH text reconstructed as original bytes.\"\n  }\n}\n"
+    },
+    {
+      "identity": {
+        "key": "root_GR_protocol",
+        "name": "identity-protocol.json",
+        "bytes": 5415,
+        "LF": 44,
+        "sha256": "42fb608955542da1f148c5f999f5404177a58c383fd2e6f42f36e534bdefced3",
+        "blob": "45bca9fa00f6c9e83c61fd90c9053e20f3049e35"
+      },
+      "text": "{\n  \"schema_version\": 1,\n  \"unit\": \"Ising 3.3.3\",\n  \"purpose\": \"Exact metadata identity only; no mathematical numerical experiment.\",\n  \"encoding\": \"UTF-8; bytes count encoded bytes; LF counts literal U+000A; SHA256 hashes exact bytes; git_blob is SHA1 of UTF8('blob '+byteLength+'\\\\0') followed by exact bytes.\",\n  \"executable_source\": \"(() => {\\nfunction utf8(text) {const a=[];for(const ch of text){const c=ch.codePointAt(0);if(c>=0xd800&&c<=0xdfff)throw Error(\\\"unpaired surrogate\\\");if(c<128)a.push(c);else if(c<2048)a.push(192|(c>>6),128|(c&63));else if(c<65536)a.push(224|(c>>12),128|((c>>6)&63),128|(c&63));else a.push(240|(c>>18),128|((c>>12)&63),128|((c>>6)&63),128|(c&63));}return a;}\\nfunction padded(a){const b=a.slice(),n=a.length*8;b.push(128);while(b.length%64!==56)b.push(0);const hi=Math.floor(n/4294967296),lo=n>>>0;for(const w of [hi,lo])for(let i=3;i>=0;i--)b.push((w>>>(8*i))&255);return b;}\\nfunction hex(words){return words.map(x=>(x>>>0).toString(16).padStart(8,\\\"0\\\")).join(\\\"\\\");}\\nconst rol=(x,n)=>(x<<n)|(x>>>(32-n));\\nconst ror=(x,n)=>(x>>>n)|(x<<(32-n));\\nfunction sha1(a){const b=padded(a),h=[0x67452301,0xefcdab89,0x98badcfe,0x10325476,0xc3d2e1f0];for(let p=0;p<b.length;p+=64){const w=new Uint32Array(80);for(let i=0;i<16;i++)w[i]=(b[p+4*i]<<24)|(b[p+4*i+1]<<16)|(b[p+4*i+2]<<8)|b[p+4*i+3];for(let i=16;i<80;i++)w[i]=rol(w[i-3]^w[i-8]^w[i-14]^w[i-16],1);let [a0,b0,c0,d0,e0]=h;for(let i=0;i<80;i++){let f,k;if(i<20){f=(b0&c0)|(~b0&d0);k=0x5a827999;}else if(i<40){f=b0^c0^d0;k=0x6ed9eba1;}else if(i<60){f=(b0&c0)|(b0&d0)|(c0&d0);k=0x8f1bbcdc;}else{f=b0^c0^d0;k=0xca62c1d6;}const t=(rol(a0,5)+f+e0+k+w[i])>>>0;e0=d0;d0=c0;c0=rol(b0,30);b0=a0;a0=t;}[a0,b0,c0,d0,e0].forEach((v,i)=>h[i]=(h[i]+v)>>>0);}return hex(h);}\\nconst K=[0x428a2f98,0x71374491,0xb5c0fbcf,0xe9b5dba5,0x3956c25b,0x59f111f1,0x923f82a4,0xab1c5ed5,0xd807aa98,0x12835b01,0x243185be,0x550c7dc3,0x72be5d74,0x80deb1fe,0x9bdc06a7,0xc19bf174,0xe49b69c1,0xefbe4786,0x0fc19dc6,0x240ca1cc,0x2de92c6f,0x4a7484aa,0x5cb0a9dc,0x76f988da,0x983e5152,0xa831c66d,0xb00327c8,0xbf597fc7,0xc6e00bf3,0xd5a79147,0x06ca6351,0x14292967,0x27b70a85,0x2e1b2138,0x4d2c6dfc,0x53380d13,0x650a7354,0x766a0abb,0x81c2c92e,0x92722c85,0xa2bfe8a1,0xa81a664b,0xc24b8b70,0xc76c51a3,0xd192e819,0xd6990624,0xf40e3585,0x106aa070,0x19a4c116,0x1e376c08,0x2748774c,0x34b0bcb5,0x391c0cb3,0x4ed8aa4a,0x5b9cca4f,0x682e6ff3,0x748f82ee,0x78a5636f,0x84c87814,0x8cc70208,0x90befffa,0xa4506ceb,0xbef9a3f7,0xc67178f2];\\nfunction sha256(a){const b=padded(a),h=[0x6a09e667,0xbb67ae85,0x3c6ef372,0xa54ff53a,0x510e527f,0x9b05688c,0x1f83d9ab,0x5be0cd19];for(let p=0;p<b.length;p+=64){const w=new Uint32Array(64);for(let i=0;i<16;i++)w[i]=(b[p+4*i]<<24)|(b[p+4*i+1]<<16)|(b[p+4*i+2]<<8)|b[p+4*i+3];for(let i=16;i<64;i++){const x=w[i-15],y=w[i-2];w[i]=(w[i-16]+(ror(x,7)^ror(x,18)^(x>>>3))+w[i-7]+(ror(y,17)^ror(y,19)^(y>>>10)))>>>0;}let [a0,b0,c0,d0,e0,f0,g0,h0]=h;for(let i=0;i<64;i++){const t1=(h0+(ror(e0,6)^ror(e0,11)^ror(e0,25))+((e0&f0)^(~e0&g0))+K[i]+w[i])>>>0,t2=((ror(a0,2)^ror(a0,13)^ror(a0,22))+((a0&b0)^(a0&c0)^(b0&c0)))>>>0;h0=g0;g0=f0;f0=e0;e0=(d0+t1)>>>0;d0=c0;c0=b0;b0=a0;a0=(t1+t2)>>>0;}[a0,b0,c0,d0,e0,f0,g0,h0].forEach((v,i)=>h[i]=(h[i]+v)>>>0);}return hex(h);}\\nfunction identity(text){const a=utf8(text);return {bytes:a.length,LF:(text.match(/\\\\n/g)||[]).length,sha256:sha256(a),git_blob:sha1(utf8(\\\"blob \\\"+a.length+\\\"\\\\0\\\").concat(a))};}\\nfunction b64bytes(s){const chars=\\\"ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789+/\\\";let buf=0,bits=0,out=[];for(const c of s){if(c===\\\"=\\\")break;const v=chars.indexOf(c);if(v<0)continue;buf=(buf<<6)|v;bits+=6;if(bits>=8){bits-=8;out.push((buf>>bits)&255);}}return out;}\\nfunction decodeUtf8(a){let out=\\\"\\\";for(let i=0;i<a.length;){let x=a[i++],p;if(x<128)p=x;else if(x<224)p=((x&31)<<6)|(a[i++]&63);else if(x<240)p=((x&15)<<12)|((a[i++]&63)<<6)|(a[i++]&63);else p=((x&7)<<18)|((a[i++]&63)<<12)|((a[i++]&63)<<6)|(a[i++]&63);out+=String.fromCodePoint(p);}return out;}\\nreturn {utf8,sha1,sha256,identity,b64bytes,decodeUtf8};\\n})()\",\n  \"standard_vectors\": [\n    {\n      \"input\": \"\",\n      \"identity\": {\n        \"bytes\": 0,\n        \"LF\": 0,\n        \"sha256\": \"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855\",\n        \"git_blob\": \"e69de29bb2d1d6434b8b29ae775ad8c2e48c5391\"\n      }\n    },\n    {\n      \"input\": \"abc\",\n      \"identity\": {\n        \"bytes\": 3,\n        \"LF\": 0,\n        \"sha256\": \"ba7816bf8f01cfea414140de5dae2223b00361a396177a9cb410ff61f20015ad\",\n        \"git_blob\": \"f2ba8f84ab5c1bce84a7b441cb1959cfc7093b7f\"\n      }\n    }\n  ],\n  \"non_ascii_calibration\": {\n    \"identity\": {\n      \"bytes\": 23088,\n      \"LF\": 287,\n      \"sha256\": \"e2f36c1d16d41f898bcc33001073c1c0547d7add84d9fd23adf1f96a12acd667\",\n      \"git_blob\": \"e3c2df7a5bcb2a85921de3e7b64a75c371650333\"\n    },\n    \"claim\": \"Complete Chinese-containing source raw independently hashed to GitHub's immutable blob identity.\"\n  },\n  \"roundtrip_protocol\": [\n    \"Store exact full raw string before create.\",\n    \"Require returned Git SHA matches independently computed git_blob.\",\n    \"Fetch that blob and compare full raw string and all identity fields.\",\n    \"Freeze only after complete mathematical body and ledger/protocol readback; no refs or tree mutations.\"\n  ],\n  \"source_rehash_count\": 16,\n  \"math_check\": \"Analytic proof reconstruction, no simulation, graph search, or symbolic numerical theorem checker.\"\n}\n"
+    },
+    {
+      "identity": {
+        "key": "root_GR_freeze",
+        "name": "author-v1-frozen.json",
+        "bytes": 8338,
+        "LF": 233,
+        "sha256": "9d4a09127587a4c7d48c6c4dbe042d17e43ec9ed97d6cfccc9bd5e45a95dcc82",
+        "blob": "ab8eb2b9f082b0fa30df9081193db71a3bd60713"
+      },
+      "text": "{\n  \"schema_version\": 1,\n  \"unit\": \"Ising 3.3.3\",\n  \"logical_directory\": \"hard-plane-gaussian-rigidity\",\n  \"freeze_version\": \"author-v1\",\n  \"freeze_time_utc\": \"2026-10-08 12:24:02 UTC\",\n  \"status\": \"Complete author manuscript frozen; independent review still required.\",\n  \"author\": \"retained_profile_continuation\",\n  \"mathematical_tags\": \"GR1-GR26, each exactly once; no numerical theorem checker\",\n  \"complete_author_readback\": {\n    \"main_LF\": 322,\n    \"source_ledger_LF\": 503,\n    \"identity_protocol_LF\": 44,\n    \"scope\": \"All mathematical manuscript lines and ledger/protocol lines actually read, with explicit clipped-output repairs. Retrieval capture is exact full stored return; only declared paper excerpts were read.\"\n  },\n  \"artifacts\": [\n    {\n      \"name\": \"hard-plane-conditional-gaussian-rigidity.md\",\n      \"memory_key\": \"GR_author_v1_main\",\n      \"identity\": {\n        \"bytes\": 25579,\n        \"LF\": 322,\n        \"sha256\": \"25076e8502c2755b4118bd32b87fbd54555f9890f3a82121df7499cb18ccb0b2\",\n        \"git_blob\": \"a5dfc8eb52ab7eb8c76c6322f668d92d8d53a47d\"\n      },\n      \"created_blob\": \"a5dfc8eb52ab7eb8c76c6322f668d92d8d53a47d\",\n      \"full_fetch_string_equal\": true\n    },\n    {\n      \"name\": \"gaussian-rigidity-source-identities.json\",\n      \"memory_key\": \"GR_author_v1_source_identities\",\n      \"identity\": {\n        \"bytes\": 23869,\n        \"LF\": 503,\n        \"sha256\": \"91a7e0ee93fffe2a1a4bc16071b999c00c8cd2b84934598b34a6c7e571573b4c\",\n        \"git_blob\": \"57a18a5ac42a251646e48b2d76be5d5e7c31fa82\"\n      },\n      \"created_blob\": \"57a18a5ac42a251646e48b2d76be5d5e7c31fa82\",\n      \"full_fetch_string_equal\": true\n    },\n    {\n      \"name\": \"gaussian-rigidity-identity-protocol.json\",\n      \"memory_key\": \"GR_author_v1_identity_protocol\",\n      \"identity\": {\n        \"bytes\": 5415,\n        \"LF\": 44,\n        \"sha256\": \"42fb608955542da1f148c5f999f5404177a58c383fd2e6f42f36e534bdefced3\",\n        \"git_blob\": \"45bca9fa00f6c9e83c61fd90c9053e20f3049e35\"\n      },\n      \"created_blob\": \"45bca9fa00f6c9e83c61fd90c9053e20f3049e35\",\n      \"full_fetch_string_equal\": true\n    },\n    {\n      \"name\": \"gaussian-rigidity-primary-retrieval-records.json\",\n      \"memory_key\": \"GR_author_v1_retrieval_records\",\n      \"identity\": {\n        \"bytes\": 236662,\n        \"LF\": 192,\n        \"sha256\": \"519712c78c24bcba72ae9c81cb41c9ad7d64b20af4fc4a8aa104bcd842b742d4\",\n        \"git_blob\": \"7c2fb4f2605471697f6f7a81891484a60a5a4f4a\"\n      },\n      \"created_blob\": \"7c2fb4f2605471697f6f7a81891484a60a5a4f4a\",\n      \"full_fetch_string_equal\": true\n    }\n  ],\n  \"source_rechecks\": [\n    {\n      \"name\": \"FO\",\n      \"identity\": {\n        \"bytes\": 27308,\n        \"LF\": 370,\n        \"sha256\": \"62e15d5c89d40906138edc6dde384d68bd8e0428c2895c3309a79917cafde9e7\",\n        \"git_blob\": \"86757448b5cd6219ddf1c062a62f7247c12813b3\"\n      },\n      \"unchanged\": true\n    },\n    {\n      \"name\": \"FO independent review\",\n      \"identity\": {\n        \"bytes\": 21416,\n        \"LF\": 101,\n        \"sha256\": \"ecc7866ddbe8e13530937d9176eccc0efb5b0100c182e178efcff13aeba40ed7\",\n        \"git_blob\": \"d8b9b2f9264335980178b025f36380746bc3f8f8\"\n      },\n      \"unchanged\": true\n    },\n    {\n      \"name\": \"Automatic moments\",\n      \"identity\": {\n        \"bytes\": 10831,\n        \"LF\": 155,\n        \"sha256\": \"f0788cffaabdd1bb95112420ed00d0dbeb0a6f08106dd8843878197dee64ff03\",\n        \"git_blob\": \"1900de329bb5833bfcfddb89f9ff8a91e4415cb6\"\n      },\n      \"unchanged\": true\n    },\n    {\n      \"name\": \"PD\",\n      \"identity\": {\n        \"bytes\": 21356,\n        \"LF\": 236,\n        \"sha256\": \"bb6e2ed85a22854bfa168c49f9dc91d23867b2cf25c89fc089952d64b68abfc0\",\n        \"git_blob\": \"3498b8ee86eee79952b88f864f65129b56d11132\"\n      },\n      \"unchanged\": true\n    },\n    {\n      \"name\": \"PD independent review\",\n      \"identity\": {\n        \"bytes\": 23088,\n        \"LF\": 287,\n        \"sha256\": \"e2f36c1d16d41f898bcc33001073c1c0547d7add84d9fd23adf1f96a12acd667\",\n        \"git_blob\": \"e3c2df7a5bcb2a85921de3e7b64a75c371650333\"\n      },\n      \"unchanged\": true\n    },\n    {\n      \"name\": \"SA\",\n      \"identity\": {\n        \"bytes\": 24776,\n        \"LF\": 332,\n        \"sha256\": \"e37230c5017e8904bbf9075f265f41836691343b8bcdee4c1569f5d36c4eae10\",\n        \"git_blob\": \"11ef91cc03e96dbd2ab52a8961313234e3887f7e\"\n      },\n      \"unchanged\": true\n    },\n    {\n      \"name\": \"FA\",\n      \"identity\": {\n        \"bytes\": 15113,\n        \"LF\": 238,\n        \"sha256\": \"a94204471e79c40a4e1110c9a5a033481a9c3ebcd8081e77a9203ed446582ca8\",\n        \"git_blob\": \"87ba71c7b059c1c4c2c20c2bdde3f3e1c1ef7ae6\"\n      },\n      \"unchanged\": true\n    },\n    {\n      \"name\": \"LC\",\n      \"identity\": {\n        \"bytes\": 18749,\n        \"LF\": 298,\n        \"sha256\": \"dd04fe1f0d78f3aabbfe0788edb1250de33c4739a6a953910816b742e7f60bb5\",\n        \"git_blob\": \"278d41f0bb06018573aeb520a0e88455384b4a42\"\n      },\n      \"unchanged\": true\n    },\n    {\n      \"name\": \"Old reflection rigidity\",\n      \"identity\": {\n        \"bytes\": 15251,\n        \"LF\": 241,\n        \"sha256\": \"398fa5c2f99b7057999c8014afdc740de14c3ec51cf14d41fda0ac21e9f77048\",\n        \"git_blob\": \"7bf853c43968d8009ffca7cdd2da9eb3a130a1fe\"\n      },\n      \"unchanged\": true\n    },\n    {\n      \"name\": \"Exchangeable transport gap\",\n      \"identity\": {\n        \"bytes\": 18805,\n        \"LF\": 242,\n        \"sha256\": \"55d2fdf0a62a18798f9d90f686927a8f1f0da03c6a8ad966c101442db4c036d7\",\n        \"git_blob\": \"3c884e31998fc3c058417c750cf06839396a956b\"\n      },\n      \"unchanged\": true\n    },\n    {\n      \"name\": \"Exchangeable transport self-review\",\n      \"identity\": {\n        \"bytes\": 6692,\n        \"LF\": 35,\n        \"sha256\": \"3974a5e5cc59948580b9f1363a790be494a4b2ba6e57f68ca820d2159ad6eacd\",\n        \"git_blob\": \"0f65f6b2c47f36a335d09d2e36786d91a0752bfa\"\n      },\n      \"unchanged\": true\n    },\n    {\n      \"name\": \"Posterior kernel compactness\",\n      \"identity\": {\n        \"bytes\": 11589,\n        \"LF\": 240,\n        \"sha256\": \"87556496628520cea269757475630bd3ef45dcec760c754385cc126d564edeac\",\n        \"git_blob\": \"b68b776a4f3315f126ae913b8fe0723c72c8bcd8\"\n      },\n      \"unchanged\": true\n    },\n    {\n      \"name\": \"Posterior kernel independent review\",\n      \"identity\": {\n        \"bytes\": 9037,\n        \"LF\": 157,\n        \"sha256\": \"7ff9772e4067d0a62e13017e6c5690dd1fd8193c24713aeb8c8b3705d95bea72\",\n        \"git_blob\": \"88f7f6a7f75aff9a502eada1e992e49f45488fe5\"\n      },\n      \"unchanged\": true\n    },\n    {\n      \"name\": \"TI frozen intake\",\n      \"identity\": {\n        \"bytes\": 24912,\n        \"LF\": 263,\n        \"sha256\": \"3ea0f2db385cca87f187b081fc294cd06feabfeed762ad6a2b9dbccbe5b94432\",\n        \"git_blob\": \"5e1a6812754abbf361970df444ff03b9fd8c4a84\"\n      },\n      \"unchanged\": true\n    },\n    {\n      \"name\": \"VT\",\n      \"identity\": {\n        \"bytes\": 19985,\n        \"LF\": 287,\n        \"sha256\": \"6279d81e00562b1fe15922202c2bbfe363bb7db5b8141f513ae1418b8ca8677f\",\n        \"git_blob\": \"69689b91f6ca6edea78936a78d5e3c002e483b3e\"\n      },\n      \"unchanged\": true\n    },\n    {\n      \"name\": \"NG author\",\n      \"identity\": {\n        \"bytes\": 20036,\n        \"LF\": 268,\n        \"sha256\": \"4f3f206bfac626ddbdccb2cb0375c5034a86f59e55cce0becfd6b3c4aee3c8a9\",\n        \"git_blob\": \"4f30d7cfb21b7916906dc2f17c0061d7995c12a8\"\n      },\n      \"unchanged\": true\n    }\n  ],\n  \"independence_boundary\": \"Zheng-Zhou theorem and Hardy strategy attributed; official full new paper unavailable. Secondary exposure disclosed. Full substantive proofs given. Root coordinates and supplied FO source pointer, with older PD/TI contributions retained. No independent review of this new manuscript yet.\",\n  \"limits\": \"Same original delta-vanishing SQ branch, finite covariance sublist, fixed finite smooth half-space vector; complete microscopic hard-plane law. No q-rate, forced-vacancy input, trace sufficiency, erasure tail, native-Gaussian positive floor or conformal limit.\",\n  \"storage\": \"All four preceding artifacts fixed in memory before GitHub create_blob, SHA matched, fetched full exact raw and identities matched. This receipt is likewise stored before create and will be read back. Blob-only, no refs/commits/trees changed.\",\n  \"freeze_self_identity\": \"Not embedded to avoid self-reference; reported in the independent create/fetch handoff.\",\n  \"old_objects\": \"All previous frozen manuscripts, including TI and inaccessible old IH identities, preserved without modification.\"\n}\n"
+    },
+    {
+      "identity": {
+        "key": "root_GRR_ledger",
+        "name": "source-identities.json",
+        "bytes": 45294,
+        "LF": 978,
+        "sha256": "797edfad2ad8a01f23b31494d17d218b2bbb165a2c0550ce2c20ba3ba294f304",
+        "blob": "f7ef59bbbdf0496562eb0f7d8e5d11646ede0e28"
+      },
+      "text": "{\n  \"schema_version\": 1,\n  \"unit\": \"Ising 3.3.3\",\n  \"logical_directory\": \"review-hard-plane-gaussian-rigidity\",\n  \"version\": \"independent-review-v1\",\n  \"reviewer\": \"review_native_initial_cost\",\n  \"GR_author\": \"retained_profile_continuation\",\n  \"review_started_at_utc\": \"2026-10-08 12:37:30 UTC\",\n  \"ledger_created_at_utc\": \"2026-10-08 12:54:12 UTC\",\n  \"author_freeze_at_utc\": \"2026-10-08 12:24:02 UTC\",\n  \"verdict\": \"PASS; complete GR1–GR26 theorem-level reconstruction, no mandatory mathematical revision\",\n  \"review\": {\n    \"logical_name\": \"review-hard-plane-conditional-gaussian-rigidity.md\",\n    \"identity\": {\"bytes\":29794,\"lf\":282,\"sha256\":\"698b46ef0c38e98c980dc0c2f2671a8454bb2ef416b2111664a7ba8ea8de82c5\",\"git_blob\":\"324c58b3fb7ea0bb6d73bc6c738734b0a2486624\"},\n    \"complete_actual_readback\": {\n      \"ranges\": [\n        [\n          1,\n          96\n        ],\n        [\n          97,\n          192\n        ],\n        [\n          193,\n          282\n        ]\n      ],\n      \"identity\": {\"bytes\":29794,\"lf\":282,\"sha256\":\"698b46ef0c38e98c980dc0c2f2671a8454bb2ef416b2111664a7ba8ea8de82c5\",\"git_blob\":\"324c58b3fb7ea0bb6d73bc6c738734b0a2486624\"},\n      \"all_text_actually_read\": true,\n      \"mathematical_tags\": \"RGR1–RGR19\",\n      \"timestamp\": \"2026-10-08 12:52:24 UTC\"\n    }\n  },\n  \"independence\": {\n    \"GR_prefreeze_proof_participation\": false,\n    \"GR_prefreeze_new_proof_read\": false,\n    \"root_role\": \"Coordinator, later primary availability pointer, prior PD/TI author contributions; not the independent GR reviewer.\",\n    \"retained_role\": \"GR author and prior PD coauthor; disclosed secondary-summary exposure retained as historical author record.\",\n    \"reviewer_prior_role\": \"Earlier NG and DO author; neither is a GR proof input. NG only a scoped unresolved-native-floor comparator.\",\n    \"primary_new_access\": \"Reviewer independently reopened and read the official complete ZZ paper body after the author freeze; author historical failure record unchanged.\",\n    \"no_new_premise_from_DO\": true\n  },\n  \"author_objects\": [\n    {\n      \"label\": \"main\",\n      \"logical_name\": \"hard-plane-conditional-gaussian-rigidity.md\",\n      \"identity\": {\"bytes\":25579,\"lf\":322,\"sha256\":\"25076e8502c2755b4118bd32b87fbd54555f9890f3a82121df7499cb18ccb0b2\",\"git_blob\":\"a5dfc8eb52ab7eb8c76c6322f668d92d8d53a47d\"},\n      \"full_fetch_content_equal\": true,\n      \"actual_read\": {\n        \"whole_text\": true,\n        \"LF_ranges\": [\n          [\n            1,\n            322\n          ]\n        ],\n        \"detail\": \"All 322 LF read in 1–110,111–222,223–322; later full mathematical reread retained exact text.\"\n      },\n      \"changed\": false,\n      \"received_expected_identity_equal\": true\n    },\n    {\n      \"label\": \"ledger\",\n      \"logical_name\": \"gaussian-rigidity-source-identities.json\",\n      \"identity\": {\"bytes\":23869,\"lf\":503,\"sha256\":\"91a7e0ee93fffe2a1a4bc16071b999c00c8cd2b84934598b34a6c7e571573b4c\",\"git_blob\":\"57a18a5ac42a251646e48b2d76be5d5e7c31fa82\"},\n      \"full_fetch_content_equal\": true,\n      \"actual_read\": {\n        \"whole_text\": true,\n        \"LF_ranges\": [\n          [\n            1,\n            503\n          ]\n        ],\n        \"detail\": \"All 503 LF read in 1–185,186–370,371–503.\"\n      },\n      \"changed\": false,\n      \"received_expected_identity_equal\": true\n    },\n    {\n      \"label\": \"protocol\",\n      \"logical_name\": \"gaussian-rigidity-identity-protocol.json\",\n      \"identity\": {\"bytes\":5415,\"lf\":44,\"sha256\":\"42fb608955542da1f148c5f999f5404177a58c383fd2e6f42f36e534bdefced3\",\"git_blob\":\"45bca9fa00f6c9e83c61fd90c9053e20f3049e35\"},\n      \"full_fetch_content_equal\": true,\n      \"actual_read\": {\n        \"whole_text\": true,\n        \"LF_ranges\": [\n          [\n            1,\n            44\n          ]\n        ],\n        \"detail\": \"All metadata/protocol text read; author code not executed.\"\n      },\n      \"changed\": false,\n      \"received_expected_identity_equal\": true\n    },\n    {\n      \"label\": \"primary_return\",\n      \"logical_name\": \"gaussian-rigidity-primary-retrieval-records.json\",\n      \"identity\": {\"bytes\":236662,\"lf\":192,\"sha256\":\"519712c78c24bcba72ae9c81cb41c9ad7d64b20af4fc4a8aa104bcd842b742d4\",\"git_blob\":\"7c2fb4f2605471697f6f7a81891484a60a5a4f4a\"},\n      \"full_fetch_content_equal\": true,\n      \"actual_read\": {\n        \"whole_text\": false,\n        \"LF_ranges\": null,\n        \"detail\": \"Full object fetched/hashed; structure, metadata and ten nested identities inspected; exact complete record index2 official-open DisabledError read. Not all search bodies/secondary synopses semantically read.\"\n      },\n      \"changed\": false,\n      \"received_expected_identity_equal\": true\n    },\n    {\n      \"label\": \"freeze\",\n      \"logical_name\": \"frozen.json\",\n      \"identity\": {\"bytes\":8338,\"lf\":233,\"sha256\":\"9d4a09127587a4c7d48c6c4dbe042d17e43ec9ed97d6cfccc9bd5e45a95dcc82\",\"git_blob\":\"ab8eb2b9f082b0fa30df9081193db71a3bd60713\"},\n      \"full_fetch_content_equal\": true,\n      \"actual_read\": {\n        \"whole_text\": true,\n        \"LF_ranges\": [\n          [\n            1,\n            233\n          ]\n        ],\n        \"detail\": \"All 233 LF read in 1–132,133–233.\"\n      },\n      \"changed\": false,\n      \"received_expected_identity_equal\": true\n    }\n  ],\n  \"author_nested_capture_audit\": {\n    \"serialized_result_formula\": \"JSON.stringify(record.result)+LF\",\n    \"checks\": [\n      {\n        \"i\": 0,\n        \"key\": \"thermal_direction_gaussian_mixture_search1\",\n        \"bytes\": 35291,\n        \"lf\": 1,\n        \"sha256\": \"78cffe7808e1dbb235a1ce7ccaba7963a261779db51071a2061679181cf1c833\",\n        \"git_blob\": \"73e647f7a9bb713c6f712477b1a8cadad4506211\",\n        \"expected_equal\": true\n      },\n      {\n        \"i\": 1,\n        \"key\": \"thermal_direction_gaussian_mixture_primary_open\",\n        \"bytes\": 34415,\n        \"lf\": 1,\n        \"sha256\": \"78f6ed4c1b3e667300d98f1db360b617dcf87e6d25b068cf085bf61501f9583a\",\n        \"git_blob\": \"01b16175b84a2ef39394cd875369b645a2c3ed73\",\n        \"expected_equal\": true\n      },\n      {\n        \"i\": 2,\n        \"key\": \"thermal_direction_gaussian_rigidity_primary_open\",\n        \"bytes\": 891,\n        \"lf\": 1,\n        \"sha256\": \"66a63515de30dc01fcb59c37cbdd7166551b2067c3207cc1c54159d477116898\",\n        \"git_blob\": \"18c1f9698939634b40c3c6c9f7b718407b523791\",\n        \"expected_equal\": true\n      },\n      {\n        \"i\": 3,\n        \"key\": \"thermal_direction_gaussian_rigidity_search2\",\n        \"bytes\": 29873,\n        \"lf\": 1,\n        \"sha256\": \"5c6c562fbc5706abf6ff9feac6b05d690cb017c917ec2de9fe602fadecb412e8\",\n        \"git_blob\": \"8e61f8931a024bfedb6e000636a942cf88a54559\",\n        \"expected_equal\": true\n      },\n      {\n        \"i\": 4,\n        \"key\": \"thermal_direction_gaussian_rigidity_primary_alternatives\",\n        \"bytes\": 30498,\n        \"lf\": 1,\n        \"sha256\": \"8b348286c7bd902bed395448c1c81e24967a01d6d85ae8d839926273751143d5\",\n        \"git_blob\": \"ccd551208a121e248f8791784e8ee8115b994322\",\n        \"expected_equal\": true\n      },\n      {\n        \"i\": 5,\n        \"key\": \"thermal_direction_gaussian_rigidity_access4\",\n        \"bytes\": 33340,\n        \"lf\": 1,\n        \"sha256\": \"0c548dbda0ffd2bf392dca4d9e9ca3156ea786885c35da0aaf8eee7b66c8b82d\",\n        \"git_blob\": \"70e8d1eeb4a00f1470ccd696b589462eb47187ac\",\n        \"expected_equal\": true\n      },\n      {\n        \"i\": 6,\n        \"key\": \"rigidity_direction_hardy_primary_search\",\n        \"bytes\": 31028,\n        \"lf\": 1,\n        \"sha256\": \"ad6135c22edd86de94dfc3bbe42a1d4988821589ef2e2331473a6a178f32d253\",\n        \"git_blob\": \"98ac7e2fb9cc9809812b38586e70402bdfcfa40f\",\n        \"expected_equal\": true\n      },\n      {\n        \"i\": 7,\n        \"key\": \"rigidity_direction_hardy_primary_open\",\n        \"bytes\": 18838,\n        \"lf\": 1,\n        \"sha256\": \"fef441f229f9f2456a29eede7bf7cb7ef2b0f2c12b5f361e9f0c7cc1c2f1de29\",\n        \"git_blob\": \"9d6f9059861f3f9c66ccb93e79eab88d433ee806\",\n        \"expected_equal\": true\n      },\n      {\n        \"i\": 8,\n        \"key\": \"rigidity_direction_hardy_primary_scope2\",\n        \"bytes\": 17673,\n        \"lf\": 1,\n        \"sha256\": \"eaac2c125eb4f718a1d5494b6d6fdc13a6d8413440a2d9caa97acf6d449c1017\",\n        \"git_blob\": \"53fb9b3fe127655ba701917bd8071fc084b2530f\",\n        \"expected_equal\": true\n      },\n      {\n        \"i\": 9,\n        \"key\": \"rigidity_direction_repo_id_search\",\n        \"bytes\": 108,\n        \"lf\": 1,\n        \"sha256\": \"ec86849f44ae4718acbb228a7196eca5814f87d53db50d8d55a91d3ef720b573\",\n        \"git_blob\": \"2db7e2bc3f983e07851aa3befa30d419a5055ba7\",\n        \"expected_equal\": true\n      }\n    ],\n    \"scope\": \"All ten result identities recomputed and compared; no blanket semantic reading claim. Complete index2 failure result was actually read.\"\n  },\n  \"independently_fetched_sources\": [\n    {\n      \"label\": \"FO\",\n      \"repository\": \"ACACIA0047/ising-model\",\n      \"commit\": \"efeb51bbb2bec68335758c0cc140759982ebdf80\",\n      \"path\": \"research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/fixed-odd-degree-binder-budget.md\",\n      \"url\": \"https://github.com/ACACIA0047/ising-model/blob/efeb51bbb2bec68335758c0cc140759982ebdf80/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/fixed-odd-degree-binder-budget.md\",\n      \"identity\": {\"bytes\":27308,\"lf\":370,\"sha256\":\"62e15d5c89d40906138edc6dde384d68bd8e0428c2895c3309a79917cafde9e7\",\"git_blob\":\"86757448b5cd6219ddf1c062a62f7247c12813b3\"},\n      \"fetch_method\": \"github_fetch_file utf-8 at immutable ref\",\n      \"full_exact_retrieval\": true,\n      \"provider_hash_and_recomputed_identity_equal\": true,\n      \"content_equal_to_retained\": true,\n      \"actual_review_scope\": {\n        \"role\": \"direct GR20 premise\",\n        \"fresh_whole_file_read\": false,\n        \"reused_prior_whole_file_read\": true,\n        \"prior_task\": \"DO\",\n        \"prior_full_LF\": [\n          [\n            1,\n            370\n          ]\n        ],\n        \"fresh_LF\": [\n          [\n            120,\n            136\n          ],\n          [\n            198,\n            230\n          ]\n        ],\n        \"detail\": \"Fresh GitHub retrieval/hash at GR author pin equals preceding complete DO source. Reconstructed FO19–21 all-label positive common-source induction; no fresh whole-file read claimed.\",\n        \"prior_retrieval\": {\n          \"commit\": \"902d8891c7e8411fe958134120487b5b4893949b\",\n          \"path\": \"research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/fixed-odd-degree-binder-budget.md\",\n          \"identity\": {\"bytes\":27308,\"lf\":370,\"sha256\":\"62e15d5c89d40906138edc6dde384d68bd8e0428c2895c3309a79917cafde9e7\",\"git_blob\":\"86757448b5cd6219ddf1c062a62f7247c12813b3\"},\n          \"actual_read\": {\n            \"whole_file\": true,\n            \"LF_ranges\": [\n              [\n                1,\n                370\n              ]\n            ],\n            \"all_displayed_text_actually_read\": true\n          },\n          \"receipt\": \"DO ledger abb4f03b2e3119aabd059affd0fe847b6e89cab7\"\n        }\n      },\n      \"proof_use\": \"GR20 common-source absolute cumulant budget including repeats\",\n      \"changed\": false\n    },\n    {\n      \"label\": \"FOR\",\n      \"repository\": \"ACACIA0047/ising-model\",\n      \"commit\": \"efeb51bbb2bec68335758c0cc140759982ebdf80\",\n      \"path\": \"research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-fixed-odd-degree-binder-budget.md\",\n      \"url\": \"https://github.com/ACACIA0047/ising-model/blob/efeb51bbb2bec68335758c0cc140759982ebdf80/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-fixed-odd-degree-binder-budget.md\",\n      \"identity\": {\"bytes\":21416,\"lf\":101,\"sha256\":\"ecc7866ddbe8e13530937d9176eccc0efb5b0100c182e178efcff13aeba40ed7\",\"git_blob\":\"d8b9b2f9264335980178b025f36380746bc3f8f8\"},\n      \"fetch_method\": \"github_fetch_file utf-8 at immutable ref\",\n      \"full_exact_retrieval\": true,\n      \"provider_hash_and_recomputed_identity_equal\": true,\n      \"content_equal_to_retained\": true,\n      \"actual_review_scope\": {\n        \"role\": \"complete independent review of a direct source\",\n        \"fresh_whole_file_read\": false,\n        \"reused_prior_whole_file_read\": true,\n        \"prior_task\": \"DO\",\n        \"prior_full_LF\": [\n          [\n            1,\n            101\n          ]\n        ],\n        \"fresh_LF\": [],\n        \"detail\": \"Same exact complete long-line review read during DO; freshly refetched/hashed here, not rebranded as a fresh complete reading.\",\n        \"prior_retrieval\": {\n          \"commit\": \"0521c6ce300193d6b20476b7a6943584afec9411\",\n          \"path\": \"research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-fixed-odd-degree-binder-budget.md\",\n          \"identity\": {\"bytes\":21416,\"lf\":101,\"sha256\":\"ecc7866ddbe8e13530937d9176eccc0efb5b0100c182e178efcff13aeba40ed7\",\"git_blob\":\"d8b9b2f9264335980178b025f36380746bc3f8f8\"},\n          \"actual_read\": {\n            \"whole_file\": true,\n            \"LF_ranges\": [\n              [\n                1,\n                101\n              ]\n            ],\n            \"all_displayed_text_actually_read\": true\n          },\n          \"receipt\": \"DO ledger abb4f03b2e3119aabd059affd0fe847b6e89cab7\"\n        }\n      },\n      \"proof_use\": \"Already completed substantive audit scope of FO\",\n      \"changed\": false\n    },\n    {\n      \"label\": \"AT\",\n      \"repository\": \"ACACIA0047/ising-model\",\n      \"commit\": \"efeb51bbb2bec68335758c0cc140759982ebdf80\",\n      \"path\": \"research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/automatic-spin-tangent-moments.md\",\n      \"url\": \"https://github.com/ACACIA0047/ising-model/blob/efeb51bbb2bec68335758c0cc140759982ebdf80/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/automatic-spin-tangent-moments.md\",\n      \"identity\": {\"bytes\":10831,\"lf\":155,\"sha256\":\"f0788cffaabdd1bb95112420ed00d0dbeb0a6f08106dd8843878197dee64ff03\",\"git_blob\":\"1900de329bb5833bfcfddb89f9ff8a91e4415cb6\"},\n      \"fetch_method\": \"github_fetch_file utf-8 at immutable ref\",\n      \"full_exact_retrieval\": true,\n      \"provider_hash_and_recomputed_identity_equal\": true,\n      \"content_equal_to_retained\": true,\n      \"actual_review_scope\": {\n        \"role\": \"direct labelled Wick proof; no tangent-existence premise\",\n        \"fresh_whole_file_read\": true,\n        \"fresh_LF\": [\n          [\n            1,\n            155\n          ]\n        ],\n        \"detail\": \"Complete 155 LF freshly read; used only §1 repeated-label pairing bound and its fixed-source passage. Full-tangent/normalizer theorem hypotheses not imported.\"\n      },\n      \"proof_use\": \"GR20 even labelled Wick bound and deterministic source tails\",\n      \"changed\": false\n    },\n    {\n      \"label\": \"PD\",\n      \"repository\": \"ACACIA0047/ising-model\",\n      \"commit\": \"efeb51bbb2bec68335758c0cc140759982ebdf80\",\n      \"path\": \"research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/reflection-plane-erasure-deletion-bound.md\",\n      \"url\": \"https://github.com/ACACIA0047/ising-model/blob/efeb51bbb2bec68335758c0cc140759982ebdf80/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/reflection-plane-erasure-deletion-bound.md\",\n      \"identity\": {\"bytes\":21356,\"lf\":236,\"sha256\":\"bb6e2ed85a22854bfa168c49f9dc91d23867b2cf25c89fc089952d64b68abfc0\",\"git_blob\":\"3498b8ee86eee79952b88f864f65129b56d11132\"},\n      \"fetch_method\": \"github_fetch_file utf-8 at immutable ref\",\n      \"full_exact_retrieval\": true,\n      \"provider_hash_and_recomputed_identity_equal\": true,\n      \"content_equal_to_retained\": true,\n      \"actual_review_scope\": {\n        \"role\": \"direct actual complete-plane conditional product\",\n        \"fresh_whole_file_read\": true,\n        \"fresh_LF\": [\n          [\n            1,\n            236\n          ]\n        ],\n        \"detail\": \"Complete 236 LF freshly read in 1–130,131–236. Reconstructed arbitrary plane field/outer pattern uniform TV, fixed-R critical half-space limit, DLR product and reflection; no erasure-screen closure.\"\n      },\n      \"proof_use\": \"GR22 actual full microscopic plane conditional iid product\",\n      \"changed\": false\n    },\n    {\n      \"label\": \"PDR\",\n      \"repository\": \"ACACIA0047/ising-model\",\n      \"commit\": \"efeb51bbb2bec68335758c0cc140759982ebdf80\",\n      \"path\": \"research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-reflection-plane-erasure-deletion-bound.md\",\n      \"url\": \"https://github.com/ACACIA0047/ising-model/blob/efeb51bbb2bec68335758c0cc140759982ebdf80/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-reflection-plane-erasure-deletion-bound.md\",\n      \"identity\": {\"bytes\":23088,\"lf\":287,\"sha256\":\"e2f36c1d16d41f898bcc33001073c1c0547d7add84d9fd23adf1f96a12acd667\",\"git_blob\":\"e3c2df7a5bcb2a85921de3e7b64a75c371650333\"},\n      \"fetch_method\": \"github_fetch_file utf-8 at immutable ref\",\n      \"full_exact_retrieval\": true,\n      \"provider_hash_and_recomputed_identity_equal\": true,\n      \"content_equal_to_retained\": true,\n      \"actual_review_scope\": {\n        \"role\": \"complete independent review of PD\",\n        \"fresh_whole_file_read\": true,\n        \"fresh_LF\": [\n          [\n            1,\n            287\n          ]\n        ],\n        \"detail\": \"Complete 287 LF freshly read in 1–150,151–287. Not a substitute for own PD product reconstruction.\"\n      },\n      \"proof_use\": \"Full prior independent PD proof and limit-order review\",\n      \"changed\": false\n    },\n    {\n      \"label\": \"TI\",\n      \"repository\": \"ACACIA0047/ising-model\",\n      \"commit\": null,\n      \"path\": null,\n      \"url\": null,\n      \"identity\": {\"bytes\":24912,\"lf\":263,\"sha256\":\"3ea0f2db385cca87f187b081fc294cd06feabfeed762ad6a2b9dbccbe5b94432\",\"git_blob\":\"5e1a6812754abbf361970df444ff03b9fd8c4a84\"},\n      \"fetch_method\": \"github_fetch_blob by exact frozen hash\",\n      \"full_exact_retrieval\": true,\n      \"provider_hash_and_recomputed_identity_equal\": \"requested blob address equals recomputed Git hash; fetch_blob returned content only\",\n      \"content_equal_to_retained\": true,\n      \"actual_review_scope\": {\n        \"role\": \"microscopic square scope only\",\n        \"fresh_whole_file_read\": false,\n        \"fresh_LF\": [\n          [\n            221,\n            263\n          ]\n        ],\n        \"detail\": \"Full exact raw blob fetched/hashed, only final 43 LF freshly read; TI10 microscopic square diagnostic is not a GR premise.\"\n      },\n      \"proof_use\": \"Non-premise boundary comparison\",\n      \"changed\": false\n    },\n    {\n      \"label\": \"VT\",\n      \"repository\": \"ACACIA0047/ising-model\",\n      \"commit\": \"efeb51bbb2bec68335758c0cc140759982ebdf80\",\n      \"path\": \"research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/twin-activity-response-and-contact-cancellation.md\",\n      \"url\": \"https://github.com/ACACIA0047/ising-model/blob/efeb51bbb2bec68335758c0cc140759982ebdf80/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/twin-activity-response-and-contact-cancellation.md\",\n      \"identity\": {\"bytes\":19985,\"lf\":287,\"sha256\":\"6279d81e00562b1fe15922202c2bbfe363bb7db5b8141f513ae1418b8ca8677f\",\"git_blob\":\"69689b91f6ca6edea78936a78d5e3c002e483b3e\"},\n      \"fetch_method\": \"github_fetch_file utf-8 at immutable ref\",\n      \"full_exact_retrieval\": true,\n      \"provider_hash_and_recomputed_identity_equal\": true,\n      \"content_equal_to_retained\": true,\n      \"actual_review_scope\": {\n        \"role\": \"remaining ordinary-site mean-screen scope only\",\n        \"fresh_whole_file_read\": false,\n        \"fresh_LF\": [\n          [\n            1,\n            42\n          ],\n          [\n            219,\n            267\n          ]\n        ],\n        \"detail\": \"Full exact pinned file fetched/hashed; actual fresh reading is only these displayed ranges. VT16? is not declared closed by GR.\"\n      },\n      \"proof_use\": \"Non-premise boundary comparison\",\n      \"changed\": false\n    },\n    {\n      \"label\": \"NG\",\n      \"repository\": \"ACACIA0047/ising-model\",\n      \"commit\": null,\n      \"path\": null,\n      \"url\": null,\n      \"identity\": {\"bytes\":20036,\"lf\":268,\"sha256\":\"4f3f206bfac626ddbdccb2cb0375c5034a86f59e55cce0becfd6b3c4aee3c8a9\",\"git_blob\":\"4f30d7cfb21b7916906dc2f17c0061d7995c12a8\"},\n      \"fetch_method\": \"github_fetch_blob by exact frozen hash\",\n      \"full_exact_retrieval\": true,\n      \"provider_hash_and_recomputed_identity_equal\": \"requested blob address equals recomputed Git hash; fetch_blob returned content only\",\n      \"content_equal_to_retained\": true,\n      \"actual_review_scope\": {\n        \"role\": \"native-floor scope only\",\n        \"fresh_whole_file_read\": false,\n        \"fresh_LF\": [\n          [\n            224,\n            268\n          ]\n        ],\n        \"detail\": \"Full exact blob fetched/hashed. Reviewer was an author of this earlier complete NG text; here only final 45 LF scope reread, not a new independent NG audit. NG is not a GR proof premise.\"\n      },\n      \"proof_use\": \"Non-premise boundary comparison\",\n      \"changed\": false\n    }\n  ],\n  \"author_dedup_metadata_only\": [\n    {\n      \"name\": \"SA\",\n      \"path\": \"research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/finite-strength-smooth-record-sufficiency.md\",\n      \"commit\": \"efeb51bbb2bec68335758c0cc140759982ebdf80\",\n      \"author_recorded_identity\": {\"bytes\":24776,\"LF\":332,\"sha256\":\"e37230c5017e8904bbf9075f265f41836691343b8bcdee4c1569f5d36c4eae10\",\"git_blob\":\"11ef91cc03e96dbd2ab52a8961313234e3887f7e\"},\n      \"author_declared_role\": \"dedup\",\n      \"reviewer_scope\": \"Metadata in author ledger only; not freshly fetched or semantically re-read for this GR review. No independent identity or whole-file proof audit claimed here.\",\n      \"GR_premise\": false\n    },\n    {\n      \"name\": \"FA\",\n      \"path\": \"research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/fisher-moment-complete-density.md\",\n      \"commit\": \"efeb51bbb2bec68335758c0cc140759982ebdf80\",\n      \"author_recorded_identity\": {\"bytes\":15113,\"LF\":238,\"sha256\":\"a94204471e79c40a4e1110c9a5a033481a9c3ebcd8081e77a9203ed446582ca8\",\"git_blob\":\"87ba71c7b059c1c4c2c20c2bdde3f3e1c1ef7ae6\"},\n      \"author_declared_role\": \"retrieved only\",\n      \"reviewer_scope\": \"Metadata in author ledger only; not freshly fetched or semantically re-read for this GR review. No independent identity or whole-file proof audit claimed here.\",\n      \"GR_premise\": false\n    },\n    {\n      \"name\": \"LC\",\n      \"path\": \"research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/smooth-common-linear-record-compactness.md\",\n      \"commit\": \"efeb51bbb2bec68335758c0cc140759982ebdf80\",\n      \"author_recorded_identity\": {\"bytes\":18749,\"LF\":298,\"sha256\":\"dd04fe1f0d78f3aabbfe0788edb1250de33c4739a6a953910816b742e7f60bb5\",\"git_blob\":\"278d41f0bb06018573aeb520a0e88455384b4a42\"},\n      \"author_declared_role\": \"retrieved only\",\n      \"reviewer_scope\": \"Metadata in author ledger only; not freshly fetched or semantically re-read for this GR review. No independent identity or whole-file proof audit claimed here.\",\n      \"GR_premise\": false\n    },\n    {\n      \"name\": \"Old reflection rigidity\",\n      \"path\": \"research/critical-3d-ising-conformal-limit/work/reflection-rigidity.md\",\n      \"commit\": \"efeb51bbb2bec68335758c0cc140759982ebdf80\",\n      \"author_recorded_identity\": {\"bytes\":15251,\"LF\":241,\"sha256\":\"398fa5c2f99b7057999c8014afdc740de14c3ec51cf14d41fda0ac21e9f77048\",\"git_blob\":\"7bf853c43968d8009ffca7cdd2da9eb3a130a1fe\"},\n      \"author_declared_role\": \"dedup\",\n      \"reviewer_scope\": \"Metadata in author ledger only; not freshly fetched or semantically re-read for this GR review. No independent identity or whole-file proof audit claimed here.\",\n      \"GR_premise\": false\n    },\n    {\n      \"name\": \"Exchangeable transport gap\",\n      \"path\": \"research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/exchangeable-transport-gap.md\",\n      \"commit\": \"efeb51bbb2bec68335758c0cc140759982ebdf80\",\n      \"author_recorded_identity\": {\"bytes\":18805,\"LF\":242,\"sha256\":\"55d2fdf0a62a18798f9d90f686927a8f1f0da03c6a8ad966c101442db4c036d7\",\"git_blob\":\"3c884e31998fc3c058417c750cf06839396a956b\"},\n      \"author_declared_role\": \"dedup\",\n      \"reviewer_scope\": \"Metadata in author ledger only; not freshly fetched or semantically re-read for this GR review. No independent identity or whole-file proof audit claimed here.\",\n      \"GR_premise\": false\n    },\n    {\n      \"name\": \"Exchangeable transport self-review\",\n      \"path\": \"research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/review-exchangeable-transport-gap.md\",\n      \"commit\": \"efeb51bbb2bec68335758c0cc140759982ebdf80\",\n      \"author_recorded_identity\": {\"bytes\":6692,\"LF\":35,\"sha256\":\"3974a5e5cc59948580b9f1363a790be494a4b2ba6e57f68ca820d2159ad6eacd\",\"git_blob\":\"0f65f6b2c47f36a335d09d2e36786d91a0752bfa\"},\n      \"author_declared_role\": \"dedup\",\n      \"reviewer_scope\": \"Metadata in author ledger only; not freshly fetched or semantically re-read for this GR review. No independent identity or whole-file proof audit claimed here.\",\n      \"GR_premise\": false\n    },\n    {\n      \"name\": \"Posterior kernel compactness\",\n      \"path\": \"research/critical-3d-ising-conformal-limit-2/msg/posterior-kernel-compactness.md\",\n      \"commit\": \"efeb51bbb2bec68335758c0cc140759982ebdf80\",\n      \"author_recorded_identity\": {\"bytes\":11589,\"LF\":240,\"sha256\":\"87556496628520cea269757475630bd3ef45dcec760c754385cc126d564edeac\",\"git_blob\":\"b68b776a4f3315f126ae913b8fe0723c72c8bcd8\"},\n      \"author_declared_role\": \"dedup\",\n      \"reviewer_scope\": \"Metadata in author ledger only; not freshly fetched or semantically re-read for this GR review. No independent identity or whole-file proof audit claimed here.\",\n      \"GR_premise\": false\n    },\n    {\n      \"name\": \"Posterior kernel independent review\",\n      \"path\": \"research/critical-3d-ising-conformal-limit-2/msg/posterior-kernel-review.md\",\n      \"commit\": \"efeb51bbb2bec68335758c0cc140759982ebdf80\",\n      \"author_recorded_identity\": {\"bytes\":9037,\"LF\":157,\"sha256\":\"7ff9772e4067d0a62e13017e6c5690dd1fd8193c24713aeb8c8b3705d95bea72\",\"git_blob\":\"88f7f6a7f75aff9a502eada1e992e49f45488fe5\"},\n      \"author_declared_role\": \"dedup\",\n      \"reviewer_scope\": \"Metadata in author ledger only; not freshly fetched or semantically re-read for this GR review. No independent identity or whole-file proof audit claimed here.\",\n      \"GR_premise\": false\n    }\n  ],\n  \"prior_complete_read_receipts\": {\n    \"DO_ledger\": {\n      \"identity\": {\"bytes\":28194,\"lf\":499,\"sha256\":\"60ad5616c742af4a106cd1da4977d34a7379cb27b7de02e8c003a5bd51408579\",\"git_blob\":\"abb4f03b2e3119aabd059affd0fe847b6e89cab7\"},\n      \"role\": \"Pins the preceding genuine whole-file FO/FOR reads; author ledger, not an independent review of DO.\"\n    },\n    \"IHR_review_ledger\": {\n      \"identity\": {\"bytes\":32733,\"lf\":656,\"sha256\":\"bc3d64c7b8347f4bc1c53d821b82dfbc2e15bf489fa2837a15fa941bb00a18b1\",\"git_blob\":\"66defc1bfc298980d24a2b0a4f4c771279442e8f\"},\n      \"role\": \"Pins the preceding actual DSS/ADS primary reading and independent metadata protocol verification.\"\n    }\n  },\n  \"primary\": {\n    \"fresh\": [\n      {\n        \"label\": \"ZZ\",\n        \"url\": \"https://arxiv.org/html/2606.25976v1\",\n        \"title\": \"Gaussian rigidity for infinite exchangeable sequences\",\n        \"authors\": [\n          \"Yushu Zheng\",\n          \"Qi Zhou\"\n        ],\n        \"version\": \"v1, 2026-06-24\",\n        \"renderer_total_lines\": 421,\n        \"actual_renderer_line_union\": [\n          [\n            0,\n            417\n          ]\n        ],\n        \"complete_paper_body_and_proofs\": [\n          [\n            31,\n            405\n          ]\n        ],\n        \"full_actual_paper_body_read\": true,\n        \"not_claimed\": \"Trailing renderer lines418–420 not returned; no original HTML/PDF byte identity; no new reading of original Hardy/Cramer/Newman papers.\",\n        \"proof_use\": \"Directly verifies exact directing-law attribution, scalar event localization and vector extension. GR strong stability audited from its own complete proof, not attributed to a nonexistent stability theorem here.\",\n        \"history\": \"New reviewer full-primary access after author freeze; original five author objects unchanged.\"\n      },\n      {\n        \"label\": \"Hardy author PDF\",\n        \"url\": \"https://web.math.ucsb.edu/~ponce/co-es-ke-po-ve.pdf\",\n        \"title\": \"The Hardy uncertainty principle revisited\",\n        \"authors\": [\n          \"M. Cowling\",\n          \"L. Escauriaza\",\n          \"C. E. Kenig\",\n          \"G. Ponce\",\n          \"L. Vega\"\n        ],\n        \"renderer_total_lines\": 1612,\n        \"pages\": 15,\n        \"actual_renderer_line_union\": [\n          [\n            0,\n            646\n          ],\n          [\n            1021,\n            1286\n          ]\n        ],\n        \"full_required_statement\": [\n          [\n            208,\n            220\n          ]\n        ],\n        \"complete_printed_Theorem2_proof\": [\n          [\n            1097,\n            1188\n          ]\n        ],\n        \"full_paper_read\": false,\n        \"complete_preceding_Theorem1_proof_read\": false,\n        \"pixels_actually_inspected\": false,\n        \"normalization\": \"beta²=2a, alpha²=8/a, alpha*beta=4; Fourier prefactor/sign changes constants, not equality scale.\",\n        \"parsed_typography\": \"Returned (3.1) has L2 while statement/context have Linfinity; screenshot requests produced only text placeholders in this session. No visual correction claimed. GR3–7 has a complete independent complex proof.\",\n        \"proof_use\": \"Checks Hardy equality statement and full printed Theorem2 proof scope. Its invocation of preceding Theorem1 is not treated as a completely re-audited PDE proof; GR sector proof independently supplies the needed argument.\"\n      }\n    ],\n    \"fresh_tool_return_identities\": [\n      {\n        \"memory_key\": \"gr_review_primary_zz_full_serialized_text\",\n        \"serialization\": \"JSON.stringify(response,null,2)+LF\",\n        \"identity\": {\"bytes\":24040,\"lf\":9,\"sha256\":\"065f1bda5714b02b46db906e3a6481c570ba87d7964d921a23088bcd47eeac98\",\"git_blob\":\"8e93c28531f1b2c0921616e69a4458070a3ebade\"},\n        \"actual_read\": \"All displayed text in this response actually read; screenshot placeholders are not pixel inspection.\",\n        \"web_refs\": [\n          \"turn629view0\",\n          \"turn629view1\",\n          \"turn629view2\",\n          \"turn629view3\"\n        ],\n        \"coverage\": [\n          {\n            \"source\": \"ZZ\",\n            \"ref\": \"turn629view0\",\n            \"ranges\": [\n              [\n                0,\n                63\n              ]\n            ]\n          },\n          {\n            \"source\": \"ZZ\",\n            \"ref\": \"turn629view1\",\n            \"ranges\": [\n              [\n                94,\n                198\n              ]\n            ]\n          },\n          {\n            \"source\": \"ZZ\",\n            \"ref\": \"turn629view2\",\n            \"ranges\": [\n              [\n                250,\n                326\n              ]\n            ]\n          },\n          {\n            \"source\": \"ZZ\",\n            \"ref\": \"turn629view3\",\n            \"ranges\": [\n              [\n                364,\n                417\n              ]\n            ]\n          }\n        ],\n        \"durability\": \"Exact serialized tool return retained in functions memory; computed Git hash is an identity, not a claim that this web capture was uploaded as a new blob.\",\n        \"original_HTML_or_PDF_bytes_hash\": false\n      },\n      {\n        \"memory_key\": \"gr_review_primary_zz_gapfill_serialized_text\",\n        \"serialization\": \"JSON.stringify(response,null,2)+LF\",\n        \"identity\": {\"bytes\":23210,\"lf\":9,\"sha256\":\"4e15618d9d94127e3938491b13e72d7220be33a32a4e4badd36c878ce7731694\",\"git_blob\":\"65123190590d9b3db27a506807e9d9fa0392bd8d\"},\n        \"actual_read\": \"All displayed text in this response actually read; screenshot placeholders are not pixel inspection.\",\n        \"web_refs\": [\n          \"turn630view0\",\n          \"turn630view1\",\n          \"turn630view2\"\n        ],\n        \"coverage\": [\n          {\n            \"source\": \"ZZ\",\n            \"ref\": \"turn630view0\",\n            \"ranges\": [\n              [\n                68,\n                158\n              ]\n            ]\n          },\n          {\n            \"source\": \"ZZ\",\n            \"ref\": \"turn630view1\",\n            \"ranges\": [\n              [\n                175,\n                272\n              ]\n            ]\n          },\n          {\n            \"source\": \"ZZ\",\n            \"ref\": \"turn630view2\",\n            \"ranges\": [\n              [\n                313,\n                394\n              ]\n            ]\n          }\n        ],\n        \"durability\": \"Exact serialized tool return retained in functions memory; computed Git hash is an identity, not a claim that this web capture was uploaded as a new blob.\",\n        \"original_HTML_or_PDF_bytes_hash\": false\n      },\n      {\n        \"memory_key\": \"gr_review_primary_hardy_and_zz_completion_serialized_text\",\n        \"serialization\": \"JSON.stringify(response,null,2)+LF\",\n        \"identity\": {\"bytes\":18534,\"lf\":9,\"sha256\":\"ff26def2bd487f445e1283b2ee34274faf767757c52d0bf234782092ef19a471\",\"git_blob\":\"52baefef7e12d570f1f6f152c86641f08dd4e12b\"},\n        \"actual_read\": \"All displayed text in this response actually read; screenshot placeholders are not pixel inspection.\",\n        \"web_refs\": [\n          \"turn635view0\",\n          \"turn635view1\",\n          \"turn635view2\",\n          \"turn635view3\"\n        ],\n        \"coverage\": [\n          {\n            \"source\": \"ZZ\",\n            \"ref\": \"turn635view0\",\n            \"ranges\": [\n              [\n                45,\n                72\n              ]\n            ]\n          },\n          {\n            \"source\": \"Hardy\",\n            \"ref\": \"turn635view1\",\n            \"ranges\": [\n              [\n                0,\n                83\n              ]\n            ]\n          },\n          {\n            \"source\": \"Hardy\",\n            \"ref\": \"turn635view2\",\n            \"ranges\": [\n              [\n                1021,\n                1209\n              ]\n            ]\n          },\n          {\n            \"source\": \"Hardy\",\n            \"ref\": \"turn635view3\",\n            \"ranges\": [\n              [\n                1107,\n                1286\n              ]\n            ]\n          }\n        ],\n        \"durability\": \"Exact serialized tool return retained in functions memory; computed Git hash is an identity, not a claim that this web capture was uploaded as a new blob.\",\n        \"original_HTML_or_PDF_bytes_hash\": false\n      },\n      {\n        \"memory_key\": \"gr_review_primary_hardy_statement_pixels_serialized_text\",\n        \"serialization\": \"JSON.stringify(response)+LF\",\n        \"identity\": {\"bytes\":17738,\"lf\":1,\"sha256\":\"697ea0b8703c2425e4edbb8c611d07269d46f79ee529eb22e98b42a59e8169aa\",\"git_blob\":\"00541f81a7a99621fd8ee14277d5bf0f550fb9e9\"},\n        \"actual_read\": \"All displayed text in this response actually read; screenshot placeholders are not pixel inspection.\",\n        \"web_refs\": [\n          \"turn637view0\",\n          \"turn637view1\",\n          \"turn637view2\"\n        ],\n        \"coverage\": [\n          {\n            \"source\": \"Hardy\",\n            \"ref\": \"turn637view0\",\n            \"ranges\": [\n              [\n                84,\n                646\n              ]\n            ]\n          },\n          {\n            \"source\": \"Hardy screenshot request\",\n            \"ref\": \"turn637view1\",\n            \"page\": 9,\n            \"pixels_actually_inspected\": false\n          },\n          {\n            \"source\": \"Hardy screenshot request\",\n            \"ref\": \"turn637view2\",\n            \"page\": 1,\n            \"pixels_actually_inspected\": false\n          }\n        ],\n        \"durability\": \"Exact serialized tool return retained in functions memory; computed Git hash is an identity, not a claim that this web capture was uploaded as a new blob.\",\n        \"original_HTML_or_PDF_bytes_hash\": false\n      }\n    ],\n    \"reused_primary\": {\n      \"source_receipt\": \"66defc1bfc298980d24a2b0a4f4c771279442e8f\",\n      \"fresh_in_GR\": false,\n      \"coverage\": {\n        \"ADS\": [\n          [\n            0,\n            246\n          ],\n          [\n            260,\n            323\n          ],\n          [\n            339,\n            569\n          ]\n        ],\n        \"DSS\": [\n          [\n            25,\n            80\n          ],\n          [\n            111,\n            296\n          ]\n        ],\n        \"response_keys\": [\n          \"ihr_review_primary_initial_response\",\n          \"ihr_review_primary_core_response\",\n          \"ihr_review_primary_proof_ranges_response\",\n          \"ihr_review_primary_proof_completion_response\",\n          \"ihr_review_primary_gapfill_response\",\n          \"ihr_review_primary_dss_final_gap_response\"\n        ],\n        \"scope\": \"All displayed text in these responses actually read; union coverage computed from renderer line labels, not complete paper or original byte capture.\"\n      },\n      \"sources\": [\n        {\n          \"label\": \"ADS\",\n          \"url\": \"https://arxiv.org/html/1311.1937v3\",\n          \"version\": \"v3, 2014-06-29\",\n          \"title\": \"Random Currents and Continuity of Ising Model’s Spontaneous Magnetization\",\n          \"actual_scope\": \"Fresh displayed LF0–246,260–323,339–569, including complete LF352–559: §§2.2,2.3,3.1. All text in displayed returned ranges actually read, including setup and nearest-neighbor continuity interface.\",\n          \"proof_use\": \"R1 full finite parity distribution/count kernels and mixed free/plus limits; uniqueness-of-infinite-cluster proof and original no-percolation interface. IHR specializes actual free/free law and reconstructs fixed-path probability passage.\",\n          \"established_inputs_not_fully_reaudited\": \"Critical continuity is an established theorem input; not a new audit of complete paper, full critical-continuity/infrared chain or Appendix A mixing proof. No infinitely pinned-domain theorem inferred.\",\n          \"GR_use\": \"Prior original critical continuity/finite DLR/current setup scope; complete critical continuity paper and full foundational chain not newly audited.\"\n        },\n        {\n          \"label\": \"DSS\",\n          \"url\": \"https://arxiv.org/html/2107.09243v3\",\n          \"version\": \"v3, 2022-03-28\",\n          \"title\": \"A new correlation inequality for Ising models with external fields\",\n          \"actual_scope\": \"Fresh displayed LF25–80 and111–296, including finite setup and every LF115–286 of complete Theorem1.1 induction, Lemma2.1 proof and both Corollary1.3 proofs. Initially missing192–194 were filled by final open and actually read.\",\n          \"proof_use\": \"Finite arbitrary signed background g with nonnegative perturbation h in IHR22; finite covariance envelope within antecedent PD.\",\n          \"limits\": \"No high-temperature-only exponential mixing, signed-field-ray monotonicity, full-paper/PDF audit, or template-date-as-version claim.\",\n          \"GR_use\": \"Prior complete finite arbitrary-signed-background theorem/proof and covariance envelope; reconstructed PD implementation freshly read.\"\n        }\n      ],\n      \"prior_tool_return_identities\": [\n        {\n          \"memory_key\": \"ihr_review_primary_initial_response_serialized_text\",\n          \"identity\": {\"bytes\":26602,\"lf\":9,\"sha256\":\"a7fedbec5d42376c41c13cfa3992e2d5a05d7ce5dd10ee4bdeac508a950e005e\",\"git_blob\":\"84a8e7f1d4af2a05e8c6c0652a408d2979cb7895\"},\n          \"unchanged_from_IHR_receipt\": true,\n          \"scope\": \"Prior IHR complete displayed returned text read; GR reuses that recorded range, not a new full-source reading.\",\n          \"durability\": \"Exact serialization in functions memory; computed blob hash is not an uploaded-capture claim.\"\n        },\n        {\n          \"memory_key\": \"ihr_review_primary_core_response_serialized_text\",\n          \"identity\": {\"bytes\":26043,\"lf\":9,\"sha256\":\"9e252cb111df422df6c84c83e51d8949052921a12f9a0d62f3cfd1071a2e7b02\",\"git_blob\":\"331ca8aaedd5d0938ad21865821d9034d54b33a4\"},\n          \"unchanged_from_IHR_receipt\": true,\n          \"scope\": \"Prior IHR complete displayed returned text read; GR reuses that recorded range, not a new full-source reading.\",\n          \"durability\": \"Exact serialization in functions memory; computed blob hash is not an uploaded-capture claim.\"\n        },\n        {\n          \"memory_key\": \"ihr_review_primary_proof_ranges_response_serialized_text\",\n          \"identity\": {\"bytes\":23733,\"lf\":9,\"sha256\":\"52f4e557adb8e6baba2ae2e612db44c068c23bab5878d42e3f8a959749a7e3c7\",\"git_blob\":\"c5ccc01f33bd86313c12bd9c5a79d7de8327716c\"},\n          \"unchanged_from_IHR_receipt\": true,\n          \"scope\": \"Prior IHR complete displayed returned text read; GR reuses that recorded range, not a new full-source reading.\",\n          \"durability\": \"Exact serialization in functions memory; computed blob hash is not an uploaded-capture claim.\"\n        },\n        {\n          \"memory_key\": \"ihr_review_primary_proof_completion_response_serialized_text\",\n          \"identity\": {\"bytes\":22319,\"lf\":9,\"sha256\":\"b422826099013136165b96ddaa27d9bd9eed2188d717f8043d3a8f331bdaf1d5\",\"git_blob\":\"24378f2d387c9c3e2ecd5b4e6da5462b87411e19\"},\n          \"unchanged_from_IHR_receipt\": true,\n          \"scope\": \"Prior IHR complete displayed returned text read; GR reuses that recorded range, not a new full-source reading.\",\n          \"durability\": \"Exact serialization in functions memory; computed blob hash is not an uploaded-capture claim.\"\n        },\n        {\n          \"memory_key\": \"ihr_review_primary_gapfill_response_serialized_text\",\n          \"identity\": {\"bytes\":22562,\"lf\":9,\"sha256\":\"e04f3313c19c5e9bf1fa9b7db9ffa2e59b8d6bb93f4e9a55155429e1433ba1f2\",\"git_blob\":\"39133ac132c875921c0151c562571532209f7d61\"},\n          \"unchanged_from_IHR_receipt\": true,\n          \"scope\": \"Prior IHR complete displayed returned text read; GR reuses that recorded range, not a new full-source reading.\",\n          \"durability\": \"Exact serialization in functions memory; computed blob hash is not an uploaded-capture claim.\"\n        },\n        {\n          \"memory_key\": \"ihr_review_primary_dss_final_gap_response_serialized_text\",\n          \"identity\": {\"bytes\":20871,\"lf\":9,\"sha256\":\"347016c6b99b9082e6130c477c4acf4f766819e28e356e9fc0c434b984f3dfc4\",\"git_blob\":\"759a9cf141944155e1796a65dd1a8519856a82a1\"},\n          \"unchanged_from_IHR_receipt\": true,\n          \"scope\": \"Prior IHR complete displayed returned text read; GR reuses that recorded range, not a new full-source reading.\",\n          \"durability\": \"Exact serialization in functions memory; computed blob hash is not an uploaded-capture claim.\"\n        }\n      ]\n    },\n    \"foundational_scope\": \"Standard Fourier uniqueness, maximum modulus, Liouville, weak/Wasserstein compactness, regular conditional distributions, finite GKS/FKG and moment–cumulant algebra used as standard results at displayed scope. No full foundational literature audit claimed.\",\n    \"no_secondary_proof_substitution\": true,\n    \"hash_boundary\": \"Every web-return hash is exact tool-return serialization only. Original PDF/HTML bytes were not captured or hashed.\"\n  },\n  \"proof_scope\": {\n    \"covered\": \"GR1–GR26 all, independently reconstructed; reviewer RGR1–RGR19 all.\",\n    \"hypotheses\": \"Original critical free Ising state; fixed finite smooth half-space source vector; original Gaussian w_R and V_R; assumed same-SQ delta_R→0 branch; further covariance-convergent sublist.\",\n    \"repeated_labels\": \"All physical repeats included in FO absolute cumulant and labelled Wick steps.\",\n    \"singular_cases\": \"Zero scalar variance and singular PSD covariance matrices included.\",\n    \"limits\": \"At each fixed R construct the actual infinite-state full-plane conditional law first, then take R along declared branch/sublist. No R-uniform rate.\",\n    \"bounded_multiplier\": \"Fixed bounded conditioning-measurable variable or uniformly bounded family; no growth-dependent rate.\",\n    \"not_proved\": [\n      \"Existence of vanishing original Binder branch\",\n      \"Unique covariance or full-field scaling limit\",\n      \"Microscopic adjacent-spin or forced-annealed Gaussianity\",\n      \"VT16/TI10 response lower bound\",\n      \"Trace recovery or limiting-plane sufficiency\",\n      \"R-first strong erasure/Gaussian hard recovery\",\n      \"Native NG17 positive gain floor\",\n      \"Original non-Gaussian conformal-limit theorem\"\n    ]\n  },\n  \"verification_protocol\": {\n    \"identity\": {\"bytes\":3649,\"lf\":13,\"sha256\":\"2dfe7d5198068e34b53f4c6560714ffa589f29e98b88c405e640e144cb0e11ef\",\"git_blob\":\"ab411dbd45804af85f0ecb50657cea7ca2b03329\"},\n    \"scope\": \"Reviewer-owned pre-existing helper; freshly re-evaluated empty/abc SHA1/SHA256 vectors and exact GR/source identities. Prior IHR fresh fetch/full metadata read is recorded separately; GR author protocol not run.\",\n    \"known_vectors_pass\": true,\n    \"formula\": \"Git SHA1(UTF8('blob '+byte_length+'\\\\0') concatenated with exact UTF8 text); LF counts actual LF characters.\",\n    \"new_text_policy\": \"Store exact complete text in functions memory, create only a new detached UTF-8 Git blob, fetch it in full and compare exact text plus independent identity; no original source mutation.\",\n    \"numerical_tests\": false\n  },\n  \"status_at_ledger_creation\": \"Review complete and fully read; final immutable reviewer receipt and remote exact readback are recorded separately after blob creation.\",\n  \"no_modifications\": {\n    \"author_objects\": true,\n    \"peer_files\": true,\n    \"repository_paths\": true,\n    \"trees\": true,\n    \"commits\": true,\n    \"refs\": true,\n    \"old_frozen_reviews\": true\n  }\n}\n"
+    },
+    {
+      "identity": {
+        "key": "root_GRR_freeze",
+        "name": "frozen.json",
+        "bytes": 10912,
+        "LF": 266,
+        "sha256": "bd893551140345e89195bd31c3c1757e4b6b9c1af4a0f20bb4c1ded124662193",
+        "blob": "3a2bb194a75b966300cbc18a88de9f13925c6a4c"
+      },
+      "text": "{\n  \"schema_version\": 1,\n  \"unit\": \"Ising 3.3.3\",\n  \"logical_directory\": \"review-hard-plane-gaussian-rigidity\",\n  \"freeze_version\": \"independent-review-v1\",\n  \"freeze_time_utc\": \"2026-10-08 12:57:37 UTC\",\n  \"reviewer\": \"review_native_initial_cost\",\n  \"reviewed_author\": \"retained_profile_continuation\",\n  \"verdict\": \"PASS: complete independent nonauthor GR1–GR26 review; no mandatory mathematical revision\",\n  \"status\": \"Main review and source ledger fully read and exact remotely verified; this receipt is fixed now and its own identity/readback will be reported externally.\",\n  \"artifacts\": [\n    {\n      \"logical_name\": \"review-hard-plane-conditional-gaussian-rigidity.md\",\n      \"identity\": {\n        \"bytes\": 29794,\n        \"lf\": 282,\n        \"sha256\": \"698b46ef0c38e98c980dc0c2f2671a8454bb2ef416b2111664a7ba8ea8de82c5\",\n        \"git_blob\": \"324c58b3fb7ea0bb6d73bc6c738734b0a2486624\"\n      },\n      \"created_blob\": \"324c58b3fb7ea0bb6d73bc6c738734b0a2486624\",\n      \"full_remote_text_and_independent_hash_equal\": true,\n      \"complete_actual_readback\": {\n        \"ranges\": [\n          [\n            1,\n            96\n          ],\n          [\n            97,\n            192\n          ],\n          [\n            193,\n            282\n          ]\n        ],\n        \"identity\": {\n          \"bytes\": 29794,\n          \"lf\": 282,\n          \"sha256\": \"698b46ef0c38e98c980dc0c2f2671a8454bb2ef416b2111664a7ba8ea8de82c5\",\n          \"git_blob\": \"324c58b3fb7ea0bb6d73bc6c738734b0a2486624\"\n        },\n        \"all_text_actually_read\": true,\n        \"mathematical_tags\": \"RGR1–RGR19\",\n        \"timestamp\": \"2026-10-08 12:52:24 UTC\"\n      }\n    },\n    {\n      \"logical_name\": \"source-identities.json\",\n      \"identity\": {\n        \"bytes\": 45294,\n        \"lf\": 978,\n        \"sha256\": \"797edfad2ad8a01f23b31494d17d218b2bbb165a2c0550ce2c20ba3ba294f304\",\n        \"git_blob\": \"f7ef59bbbdf0496562eb0f7d8e5d11646ede0e28\"\n      },\n      \"created_blob\": \"f7ef59bbbdf0496562eb0f7d8e5d11646ede0e28\",\n      \"full_remote_text_and_independent_hash_equal\": true,\n      \"complete_actual_readback\": {\n        \"identity\": {\n          \"bytes\": 45294,\n          \"lf\": 978,\n          \"sha256\": \"797edfad2ad8a01f23b31494d17d218b2bbb165a2c0550ce2c20ba3ba294f304\",\n          \"git_blob\": \"f7ef59bbbdf0496562eb0f7d8e5d11646ede0e28\"\n        },\n        \"ranges\": [\n          [\n            1,\n            220\n          ],\n          [\n            221,\n            480\n          ],\n          [\n            481,\n            730\n          ],\n          [\n            731,\n            978\n          ]\n        ],\n        \"all_text_actually_read\": true,\n        \"finished_at_utc\": \"2026-10-08 12:56:43 UTC\"\n      }\n    }\n  ],\n  \"author_freeze\": \"2026-10-08 12:24:02 UTC\",\n  \"author_objects_preserved\": [\n    {\n      \"label\": \"main\",\n      \"identity\": {\n        \"bytes\": 25579,\n        \"lf\": 322,\n        \"sha256\": \"25076e8502c2755b4118bd32b87fbd54555f9890f3a82121df7499cb18ccb0b2\",\n        \"git_blob\": \"a5dfc8eb52ab7eb8c76c6322f668d92d8d53a47d\"\n      },\n      \"unchanged\": true\n    },\n    {\n      \"label\": \"ledger\",\n      \"identity\": {\n        \"bytes\": 23869,\n        \"lf\": 503,\n        \"sha256\": \"91a7e0ee93fffe2a1a4bc16071b999c00c8cd2b84934598b34a6c7e571573b4c\",\n        \"git_blob\": \"57a18a5ac42a251646e48b2d76be5d5e7c31fa82\"\n      },\n      \"unchanged\": true\n    },\n    {\n      \"label\": \"protocol\",\n      \"identity\": {\n        \"bytes\": 5415,\n        \"lf\": 44,\n        \"sha256\": \"42fb608955542da1f148c5f999f5404177a58c383fd2e6f42f36e534bdefced3\",\n        \"git_blob\": \"45bca9fa00f6c9e83c61fd90c9053e20f3049e35\"\n      },\n      \"unchanged\": true\n    },\n    {\n      \"label\": \"primary_return\",\n      \"identity\": {\n        \"bytes\": 236662,\n        \"lf\": 192,\n        \"sha256\": \"519712c78c24bcba72ae9c81cb41c9ad7d64b20af4fc4a8aa104bcd842b742d4\",\n        \"git_blob\": \"7c2fb4f2605471697f6f7a81891484a60a5a4f4a\"\n      },\n      \"unchanged\": true\n    },\n    {\n      \"label\": \"freeze\",\n      \"identity\": {\n        \"bytes\": 8338,\n        \"lf\": 233,\n        \"sha256\": \"9d4a09127587a4c7d48c6c4dbe042d17e43ec9ed97d6cfccc9bd5e45a95dcc82\",\n        \"git_blob\": \"ab8eb2b9f082b0fa30df9081193db71a3bd60713\"\n      },\n      \"unchanged\": true\n    }\n  ],\n  \"exact_sources_reverified\": [\n    {\n      \"label\": \"FO\",\n      \"git_blob\": \"86757448b5cd6219ddf1c062a62f7247c12813b3\",\n      \"sha256\": \"62e15d5c89d40906138edc6dde384d68bd8e0428c2895c3309a79917cafde9e7\",\n      \"bytes\": 27308,\n      \"lf\": 370,\n      \"unchanged\": true\n    },\n    {\n      \"label\": \"FOR\",\n      \"git_blob\": \"d8b9b2f9264335980178b025f36380746bc3f8f8\",\n      \"sha256\": \"ecc7866ddbe8e13530937d9176eccc0efb5b0100c182e178efcff13aeba40ed7\",\n      \"bytes\": 21416,\n      \"lf\": 101,\n      \"unchanged\": true\n    },\n    {\n      \"label\": \"AT\",\n      \"git_blob\": \"1900de329bb5833bfcfddb89f9ff8a91e4415cb6\",\n      \"sha256\": \"f0788cffaabdd1bb95112420ed00d0dbeb0a6f08106dd8843878197dee64ff03\",\n      \"bytes\": 10831,\n      \"lf\": 155,\n      \"unchanged\": true\n    },\n    {\n      \"label\": \"PD\",\n      \"git_blob\": \"3498b8ee86eee79952b88f864f65129b56d11132\",\n      \"sha256\": \"bb6e2ed85a22854bfa168c49f9dc91d23867b2cf25c89fc089952d64b68abfc0\",\n      \"bytes\": 21356,\n      \"lf\": 236,\n      \"unchanged\": true\n    },\n    {\n      \"label\": \"PDR\",\n      \"git_blob\": \"e3c2df7a5bcb2a85921de3e7b64a75c371650333\",\n      \"sha256\": \"e2f36c1d16d41f898bcc33001073c1c0547d7add84d9fd23adf1f96a12acd667\",\n      \"bytes\": 23088,\n      \"lf\": 287,\n      \"unchanged\": true\n    },\n    {\n      \"label\": \"TI\",\n      \"git_blob\": \"5e1a6812754abbf361970df444ff03b9fd8c4a84\",\n      \"sha256\": \"3ea0f2db385cca87f187b081fc294cd06feabfeed762ad6a2b9dbccbe5b94432\",\n      \"bytes\": 24912,\n      \"lf\": 263,\n      \"unchanged\": true\n    },\n    {\n      \"label\": \"VT\",\n      \"git_blob\": \"69689b91f6ca6edea78936a78d5e3c002e483b3e\",\n      \"sha256\": \"6279d81e00562b1fe15922202c2bbfe363bb7db5b8141f513ae1418b8ca8677f\",\n      \"bytes\": 19985,\n      \"lf\": 287,\n      \"unchanged\": true\n    },\n    {\n      \"label\": \"NG\",\n      \"git_blob\": \"4f30d7cfb21b7916906dc2f17c0061d7995c12a8\",\n      \"sha256\": \"4f3f206bfac626ddbdccb2cb0375c5034a86f59e55cce0becfd6b3c4aee3c8a9\",\n      \"bytes\": 20036,\n      \"lf\": 268,\n      \"unchanged\": true\n    }\n  ],\n  \"reading_boundary\": {\n    \"author_main\": \"All 322 LF mathematically read, reconstructed GR1–GR26; not based on an abstract or another reviewer conclusion.\",\n    \"author_ledger\": \"All 503 LF actually read.\",\n    \"author_protocol\": \"All 44 LF metadata read, not executed.\",\n    \"author_receipt\": \"All 233 LF actually read.\",\n    \"author_capture\": \"Full 236662B/192LF fetched and hashed; all 10 nested identities checked; complete failed official-open record index2 and metadata read. Not a full semantic read of every search/secondary body.\",\n    \"direct_sources\": \"FO370/FOR101 prior complete DO reading precisely reused with fresh identity; AT155,PD236,PDR287 newly read whole; TI221–263,VT1–42/219–267,NG224–268 only for scope. Eight remaining author dedup entries metadata-only.\",\n    \"new_primary\": \"ZZ official v1 renderer0–417 including complete paper body/proofs31–405 newly read. Reported421 total; trailing418–420 not claimed. Hardy PDF0–646 and1021–1286 includes full Theorem2 statement and printed proof; full Theorem1/PDE proof and whole15-page article not claimed.\",\n    \"prior_primary\": \"DSS25–80/111–296 and ADS0–246/260–323/339–569 reused from exact prior IHR review. Critical continuity remains a prior established premise, not a new full-paper proof audit.\",\n    \"screenshot_boundary\": \"Hardy screenshots returned text placeholders only; pixels not inspected.\",\n    \"record_hash_boundary\": \"Web-return identities are exact serializations, not source HTML/PDF file hashes. New captures remain in functions memory only; no claim they were uploaded as independent source blobs.\"\n  },\n  \"theorem_scope\": {\n    \"original_law\": \"Actual original critical free Ising state conditioned on its complete microscopic plane; actual reflected conditional iid pair identified by uniform finite DSS/DLR passage.\",\n    \"source\": \"Same Gaussian positive source and original V_R/delta_R; all formal physical repeated labels retained; signed fixed test coefficients only after absolute expansion.\",\n    \"hypothesis\": \"Assumed original SQ branch delta_R→0, and a further covariance-convergent sublist, for one fixed finite smooth half-space source vector.\",\n    \"conclusion\": \"Average conditional W2² convergence to Gaussian with actual conditional mean and deterministic residual covariance; mean Gaussian limit with all fixed moments and covariance convergence in every finite Lr; justified fixed-macro square terms.\",\n    \"singular_cases\": \"Zero scalar variance and singular covariance matrices covered without inversion.\",\n    \"no_new_closure\": \"No branch existence, full-field limit, microscopic vacancy-response lower bound, limiting trace recovery, R-first rate, native positive gain floor, or original non-Gaussian conformal-limit solution.\",\n    \"bounded_multiplier_scope\": \"Fixed bounded or uniformly bounded conditioning-measurable family; no growing multiplier rate.\"\n  },\n  \"independence\": {\n    \"reviewer_before_GR_freeze\": \"No GR proof participation or new-proof reading.\",\n    \"root\": \"Coordination, new-primary availability pointer and prior PD/TI author roles; not independent GR reviewer.\",\n    \"GR_author\": \"retained_profile_continuation, prior PD coauthor; author historical source-failure and secondary exposure record unchanged.\",\n    \"reviewer_prior_authorship\": \"NG and DO; neither a new GR proof premise. NG scope reference is explicitly not independently re-audited.\"\n  },\n  \"metadata\": {\n    \"protocol_identity\": {\n      \"bytes\": 3649,\n      \"lf\": 13,\n      \"sha256\": \"2dfe7d5198068e34b53f4c6560714ffa589f29e98b88c405e640e144cb0e11ef\",\n      \"git_blob\": \"ab411dbd45804af85f0ecb50657cea7ca2b03329\"\n    },\n    \"SHA1_empty_abc_and_SHA256_empty_abc_vectors_pass\": true,\n    \"author_GR_tags_1_through_26_exactly_once\": true,\n    \"review_RGR_tags_1_through_19_exactly_once\": true,\n    \"main_control_characters_except_LF_TAB\": 0,\n    \"last_prereceipt_check_utc\": \"2026-10-08 12:57:05 UTC\",\n    \"all_exact_checks_pass\": true\n  },\n  \"operations\": {\n    \"new_objects_only\": [\n      \"review-hard-plane-conditional-gaussian-rigidity.md\",\n      \"source-identities.json\",\n      \"frozen.json\"\n    ],\n    \"method\": \"Exact functions-memory UTF-8 text then GitHub create_blob; independently computed Git identities and complete fetch_blob equality.\",\n    \"repository\": \"ACACIA0047/ising-model\",\n    \"filesystem_used\": false,\n    \"author_or_peer_modified\": false,\n    \"old_freeze_modified\": false,\n    \"repository_paths_changed\": 0,\n    \"trees_created\": 0,\n    \"commits_created\": 0,\n    \"refs_updated\": 0,\n    \"numerical_tests\": 0\n  },\n  \"self_identity_rule\": \"No recursive self-hash is embedded. Exact bytes/LF/SHA256/Git blob of this receipt and its full remote readback are reported in the handoff.\"\n}\n"
+    }
+  ],
+  "reused_integrity_protocols": [
+    {
+      "identity": {
+        "key": "root_IHR_reviewer_protocol",
+        "blob": "ab411dbd45804af85f0ecb50657cea7ca2b03329",
+        "bytes": 3649,
+        "LF": 13,
+        "sha256": "2dfe7d5198068e34b53f4c6560714ffa589f29e98b88c405e640e144cb0e11ef",
+        "scope": "Exact previously used integrity protocol freshly fetched and identity checked; root runs only its own calibrated SHA256 utility."
+      },
+      "scope": "Exact full source previously retrieved and read in batch70; root reuses that identity and executes only its own calibrated SHA256 helper. Reviewer used its independently controlled helper. No fresh source-code execution or independent proof vote is added."
+    }
+  ],
+  "existing_source_identities": [
+    {
+      "group": "GR",
+      "label": "FO",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/fixed-odd-degree-binder-budget.md",
+      "ref": "efeb51bbb2bec68335758c0cc140759982ebdf80",
+      "identity": {
+        "bytes": 27308,
+        "LF": 370,
+        "sha256": "62e15d5c89d40906138edc6dde384d68bd8e0428c2895c3309a79917cafde9e7",
+        "blob": "86757448b5cd6219ddf1c062a62f7247c12813b3"
+      },
+      "key": "root_GR_source_0"
+    },
+    {
+      "group": "GR",
+      "label": "FO independent review",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-fixed-odd-degree-binder-budget.md",
+      "ref": "efeb51bbb2bec68335758c0cc140759982ebdf80",
+      "identity": {
+        "bytes": 21416,
+        "LF": 101,
+        "sha256": "ecc7866ddbe8e13530937d9176eccc0efb5b0100c182e178efcff13aeba40ed7",
+        "blob": "d8b9b2f9264335980178b025f36380746bc3f8f8"
+      },
+      "key": "root_GR_source_1"
+    },
+    {
+      "group": "GR",
+      "label": "Automatic moments",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/automatic-spin-tangent-moments.md",
+      "ref": "efeb51bbb2bec68335758c0cc140759982ebdf80",
+      "identity": {
+        "bytes": 10831,
+        "LF": 155,
+        "sha256": "f0788cffaabdd1bb95112420ed00d0dbeb0a6f08106dd8843878197dee64ff03",
+        "blob": "1900de329bb5833bfcfddb89f9ff8a91e4415cb6"
+      },
+      "key": "root_GR_source_2"
+    },
+    {
+      "group": "GR",
+      "label": "PD",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/reflection-plane-erasure-deletion-bound.md",
+      "ref": "efeb51bbb2bec68335758c0cc140759982ebdf80",
+      "identity": {
+        "bytes": 21356,
+        "LF": 236,
+        "sha256": "bb6e2ed85a22854bfa168c49f9dc91d23867b2cf25c89fc089952d64b68abfc0",
+        "blob": "3498b8ee86eee79952b88f864f65129b56d11132"
+      },
+      "key": "root_GR_source_3"
+    },
+    {
+      "group": "GR",
+      "label": "PD independent review",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-reflection-plane-erasure-deletion-bound.md",
+      "ref": "efeb51bbb2bec68335758c0cc140759982ebdf80",
+      "identity": {
+        "bytes": 23088,
+        "LF": 287,
+        "sha256": "e2f36c1d16d41f898bcc33001073c1c0547d7add84d9fd23adf1f96a12acd667",
+        "blob": "e3c2df7a5bcb2a85921de3e7b64a75c371650333"
+      },
+      "key": "root_GR_source_4"
+    },
+    {
+      "group": "GR",
+      "label": "SA",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/finite-strength-smooth-record-sufficiency.md",
+      "ref": "efeb51bbb2bec68335758c0cc140759982ebdf80",
+      "identity": {
+        "bytes": 24776,
+        "LF": 332,
+        "sha256": "e37230c5017e8904bbf9075f265f41836691343b8bcdee4c1569f5d36c4eae10",
+        "blob": "11ef91cc03e96dbd2ab52a8961313234e3887f7e"
+      },
+      "key": "root_GR_source_5"
+    },
+    {
+      "group": "GR",
+      "label": "FA",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/fisher-moment-complete-density.md",
+      "ref": "efeb51bbb2bec68335758c0cc140759982ebdf80",
+      "identity": {
+        "bytes": 15113,
+        "LF": 238,
+        "sha256": "a94204471e79c40a4e1110c9a5a033481a9c3ebcd8081e77a9203ed446582ca8",
+        "blob": "87ba71c7b059c1c4c2c20c2bdde3f3e1c1ef7ae6"
+      },
+      "key": "root_GR_source_6"
+    },
+    {
+      "group": "GR",
+      "label": "LC",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/smooth-common-linear-record-compactness.md",
+      "ref": "efeb51bbb2bec68335758c0cc140759982ebdf80",
+      "identity": {
+        "bytes": 18749,
+        "LF": 298,
+        "sha256": "dd04fe1f0d78f3aabbfe0788edb1250de33c4739a6a953910816b742e7f60bb5",
+        "blob": "278d41f0bb06018573aeb520a0e88455384b4a42"
+      },
+      "key": "root_GR_source_7"
+    },
+    {
+      "group": "GR",
+      "label": "Old reflection rigidity",
+      "path": "research/critical-3d-ising-conformal-limit/work/reflection-rigidity.md",
+      "ref": "efeb51bbb2bec68335758c0cc140759982ebdf80",
+      "identity": {
+        "bytes": 15251,
+        "LF": 241,
+        "sha256": "398fa5c2f99b7057999c8014afdc740de14c3ec51cf14d41fda0ac21e9f77048",
+        "blob": "7bf853c43968d8009ffca7cdd2da9eb3a130a1fe"
+      },
+      "key": "root_GR_source_8"
+    },
+    {
+      "group": "GR",
+      "label": "Exchangeable transport gap",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/exchangeable-transport-gap.md",
+      "ref": "efeb51bbb2bec68335758c0cc140759982ebdf80",
+      "identity": {
+        "bytes": 18805,
+        "LF": 242,
+        "sha256": "55d2fdf0a62a18798f9d90f686927a8f1f0da03c6a8ad966c101442db4c036d7",
+        "blob": "3c884e31998fc3c058417c750cf06839396a956b"
+      },
+      "key": "root_GR_source_9"
+    },
+    {
+      "group": "GR",
+      "label": "Exchangeable transport self-review",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/review-exchangeable-transport-gap.md",
+      "ref": "efeb51bbb2bec68335758c0cc140759982ebdf80",
+      "identity": {
+        "bytes": 6692,
+        "LF": 35,
+        "sha256": "3974a5e5cc59948580b9f1363a790be494a4b2ba6e57f68ca820d2159ad6eacd",
+        "blob": "0f65f6b2c47f36a335d09d2e36786d91a0752bfa"
+      },
+      "key": "root_GR_source_10"
+    },
+    {
+      "group": "GR",
+      "label": "Posterior kernel compactness",
+      "path": "research/critical-3d-ising-conformal-limit-2/msg/posterior-kernel-compactness.md",
+      "ref": "efeb51bbb2bec68335758c0cc140759982ebdf80",
+      "identity": {
+        "bytes": 11589,
+        "LF": 240,
+        "sha256": "87556496628520cea269757475630bd3ef45dcec760c754385cc126d564edeac",
+        "blob": "b68b776a4f3315f126ae913b8fe0723c72c8bcd8"
+      },
+      "key": "root_GR_source_11"
+    },
+    {
+      "group": "GR",
+      "label": "Posterior kernel independent review",
+      "path": "research/critical-3d-ising-conformal-limit-2/msg/posterior-kernel-review.md",
+      "ref": "efeb51bbb2bec68335758c0cc140759982ebdf80",
+      "identity": {
+        "bytes": 9037,
+        "LF": 157,
+        "sha256": "7ff9772e4067d0a62e13017e6c5690dd1fd8193c24713aeb8c8b3705d95bea72",
+        "blob": "88f7f6a7f75aff9a502eada1e992e49f45488fe5"
+      },
+      "key": "root_GR_source_12"
+    },
+    {
+      "group": "GR",
+      "label": "TI frozen intake",
+      "path": null,
+      "ref": null,
+      "identity": {
+        "bytes": 24912,
+        "LF": 263,
+        "sha256": "3ea0f2db385cca87f187b081fc294cd06feabfeed762ad6a2b9dbccbe5b94432",
+        "blob": "5e1a6812754abbf361970df444ff03b9fd8c4a84"
+      },
+      "key": "root_GR_source_13"
+    },
+    {
+      "group": "GR",
+      "label": "VT",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/twin-activity-response-and-contact-cancellation.md",
+      "ref": "efeb51bbb2bec68335758c0cc140759982ebdf80",
+      "identity": {
+        "bytes": 19985,
+        "LF": 287,
+        "sha256": "6279d81e00562b1fe15922202c2bbfe363bb7db5b8141f513ae1418b8ca8677f",
+        "blob": "69689b91f6ca6edea78936a78d5e3c002e483b3e"
+      },
+      "key": "root_GR_source_14"
+    },
+    {
+      "group": "GR",
+      "label": "NG author",
+      "path": null,
+      "ref": null,
+      "identity": {
+        "bytes": 20036,
+        "LF": 268,
+        "sha256": "4f3f206bfac626ddbdccb2cb0375c5034a86f59e55cce0becfd6b3c4aee3c8a9",
+        "blob": "4f30d7cfb21b7916906dc2f17c0061d7995c12a8"
+      },
+      "key": "root_GR_source_15"
+    }
+  ],
+  "root_read_scope": {
+    "recorded_at": "2026-10-08 12:29:49 UTC",
+    "main": "complete 322 LF",
+    "ledger": "complete parsed503, all16sources and5external entries",
+    "protocol": "complete44 including code source read, not executed",
+    "freeze": "completeparsed233",
+    "primary_capture": "exact236662bytes verified only, declared scopes read in ledger; raw returned record not a paper hash",
+    "role": "root coordination/upstream PD/TI contributor; not counted as independent GR review",
+    "decision": "Ready for batch73 exact adoption after complete nonauthor review",
+    "fresh_primary": {
+      "recorded_at": "2026-10-08 12:30:11 UTC",
+      "url": "https://arxiv.org/html/2606.25976v1",
+      "primary_title": "Gaussian rigidity for infinite exchangeable sequences",
+      "authors": [
+        "Yushu Zheng",
+        "Qi Zhou"
+      ],
+      "version": "v1",
+      "submission_date": "2026-06-24",
+      "renderer_total_lines": 421,
+      "read_intervals": [
+        [
+          0,
+          127
+        ],
+        [
+          69,
+          263
+        ],
+        [
+          222,
+          389
+        ],
+        [
+          339,
+          420
+        ]
+      ],
+      "complete_displayed_mathematical_body_and_references": true,
+      "source_refs": [
+        "turn626view0",
+        "turn626view1",
+        "turn627view0",
+        "turn627view1"
+      ],
+      "source_access_change": "Official HTML became fully available after GR author freeze 2026-10-08 12:24:02 UTC. Historical author's failure record remains true at its time and unmodified.",
+      "pdf_status": "versioned PDF open still Internal Error at turn625view1; no PDF hash or visual-read claim",
+      "mathematical_scope": "Theorem1.1; Hardy Theorem2.1 and measure Corollary2.3; de Finetti identities; Proposition3.3; complete event-localization Lemma3.4 proof; vector Theorem4.1 and singular-support discussion. Root read and checked all displayed arguments; external Hardy/Cramér/de Finetti ancestral papers not thereby fully read.",
+      "comparison_with_GR": "GR1–13 follows attributed theorem and event-localization argument. GR3–11 supplies Hardy/Cramér special-form proofs. GR14–18 adds explicit moment-UI stability proof; GR19–26 applies established actual Ising halfspace product. No independent-priority claim.",
+      "other_primary": {
+        "url": "https://web.math.ucsb.edu/~ponce/co-es-ke-po-ve.pdf",
+        "refs": [
+          "turn624view0",
+          "turn625view2"
+        ],
+        "root_read_scope": "Fourier convention and classical statement0–33; Theorem2 statement208–224; entire displayed Theorem2 proof1097–1188. Surrounding returned material not represented as complete article reading.",
+        "not_claimed": "No whole 15page read, previous PDE proof or Hardy1933/Cramer1936 original full proof audit."
+      }
+    },
+    "fresh_source_identity_checks": "All16 declared sources re-fetched at exact paths/ref or immutable blob and full byte/LF/SHA256/blob checked",
+    "fresh_semantic_sources": {
+      "FO": "1–246, including needed198–230 actual common-source absolute cumulant theorem; later odd-feature regression not freshly needed",
+      "FA": "complete238, a dedup source not a GR premise",
+      "others": "exact identity check separate from old retained root full reads and current reviewer fresh scopes"
+    },
+    "review_intake": {
+      "completed_at_utc": "2026-10-08 13:16:37 UTC",
+      "main": "All282 LF; ranges1–142 and143–282, entire substantive text read",
+      "ledger": "All978 LF fields read via complete parsed object; all eight direct sources and eight metadata-only entries inspected",
+      "freeze": "All266 LF fields read",
+      "identity_checks": "All5 author objects,3 reviewer objects,16 exact source texts rehashed against retained full GitHub retrievals; all author and direct-source references in reviewer ledger cross-matched",
+      "primary_access": "Root fresh full official paper read separately; reviewer fresh source readings recorded as reviewer scope, not transferred as root reading",
+      "verdict": "Adopt GR1–GR26 with exact branch/fixed-vector hypotheses; one complete independent nonauthor review, no mandatory math revision",
+      "independent_review_count": 1
+    }
+  },
+  "independent_reviewer_source_scope": {
+    "direct": [
+      {
+        "label": "FO",
+        "repository": "ACACIA0047/ising-model",
+        "commit": "efeb51bbb2bec68335758c0cc140759982ebdf80",
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/fixed-odd-degree-binder-budget.md",
+        "url": "https://github.com/ACACIA0047/ising-model/blob/efeb51bbb2bec68335758c0cc140759982ebdf80/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/fixed-odd-degree-binder-budget.md",
+        "identity": {
+          "bytes": 27308,
+          "lf": 370,
+          "sha256": "62e15d5c89d40906138edc6dde384d68bd8e0428c2895c3309a79917cafde9e7",
+          "git_blob": "86757448b5cd6219ddf1c062a62f7247c12813b3"
+        },
+        "fetch_method": "github_fetch_file utf-8 at immutable ref",
+        "full_exact_retrieval": true,
+        "provider_hash_and_recomputed_identity_equal": true,
+        "content_equal_to_retained": true,
+        "actual_review_scope": {
+          "role": "direct GR20 premise",
+          "fresh_whole_file_read": false,
+          "reused_prior_whole_file_read": true,
+          "prior_task": "DO",
+          "prior_full_LF": [
+            [
+              1,
+              370
+            ]
+          ],
+          "fresh_LF": [
+            [
+              120,
+              136
+            ],
+            [
+              198,
+              230
+            ]
+          ],
+          "detail": "Fresh GitHub retrieval/hash at GR author pin equals preceding complete DO source. Reconstructed FO19–21 all-label positive common-source induction; no fresh whole-file read claimed.",
+          "prior_retrieval": {
+            "commit": "902d8891c7e8411fe958134120487b5b4893949b",
+            "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/fixed-odd-degree-binder-budget.md",
+            "identity": {
+              "bytes": 27308,
+              "lf": 370,
+              "sha256": "62e15d5c89d40906138edc6dde384d68bd8e0428c2895c3309a79917cafde9e7",
+              "git_blob": "86757448b5cd6219ddf1c062a62f7247c12813b3"
+            },
+            "actual_read": {
+              "whole_file": true,
+              "LF_ranges": [
+                [
+                  1,
+                  370
+                ]
+              ],
+              "all_displayed_text_actually_read": true
+            },
+            "receipt": "DO ledger abb4f03b2e3119aabd059affd0fe847b6e89cab7"
+          }
+        },
+        "proof_use": "GR20 common-source absolute cumulant budget including repeats",
+        "changed": false
+      },
+      {
+        "label": "FOR",
+        "repository": "ACACIA0047/ising-model",
+        "commit": "efeb51bbb2bec68335758c0cc140759982ebdf80",
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-fixed-odd-degree-binder-budget.md",
+        "url": "https://github.com/ACACIA0047/ising-model/blob/efeb51bbb2bec68335758c0cc140759982ebdf80/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-fixed-odd-degree-binder-budget.md",
+        "identity": {
+          "bytes": 21416,
+          "lf": 101,
+          "sha256": "ecc7866ddbe8e13530937d9176eccc0efb5b0100c182e178efcff13aeba40ed7",
+          "git_blob": "d8b9b2f9264335980178b025f36380746bc3f8f8"
+        },
+        "fetch_method": "github_fetch_file utf-8 at immutable ref",
+        "full_exact_retrieval": true,
+        "provider_hash_and_recomputed_identity_equal": true,
+        "content_equal_to_retained": true,
+        "actual_review_scope": {
+          "role": "complete independent review of a direct source",
+          "fresh_whole_file_read": false,
+          "reused_prior_whole_file_read": true,
+          "prior_task": "DO",
+          "prior_full_LF": [
+            [
+              1,
+              101
+            ]
+          ],
+          "fresh_LF": [],
+          "detail": "Same exact complete long-line review read during DO; freshly refetched/hashed here, not rebranded as a fresh complete reading.",
+          "prior_retrieval": {
+            "commit": "0521c6ce300193d6b20476b7a6943584afec9411",
+            "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-fixed-odd-degree-binder-budget.md",
+            "identity": {
+              "bytes": 21416,
+              "lf": 101,
+              "sha256": "ecc7866ddbe8e13530937d9176eccc0efb5b0100c182e178efcff13aeba40ed7",
+              "git_blob": "d8b9b2f9264335980178b025f36380746bc3f8f8"
+            },
+            "actual_read": {
+              "whole_file": true,
+              "LF_ranges": [
+                [
+                  1,
+                  101
+                ]
+              ],
+              "all_displayed_text_actually_read": true
+            },
+            "receipt": "DO ledger abb4f03b2e3119aabd059affd0fe847b6e89cab7"
+          }
+        },
+        "proof_use": "Already completed substantive audit scope of FO",
+        "changed": false
+      },
+      {
+        "label": "AT",
+        "repository": "ACACIA0047/ising-model",
+        "commit": "efeb51bbb2bec68335758c0cc140759982ebdf80",
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/automatic-spin-tangent-moments.md",
+        "url": "https://github.com/ACACIA0047/ising-model/blob/efeb51bbb2bec68335758c0cc140759982ebdf80/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/automatic-spin-tangent-moments.md",
+        "identity": {
+          "bytes": 10831,
+          "lf": 155,
+          "sha256": "f0788cffaabdd1bb95112420ed00d0dbeb0a6f08106dd8843878197dee64ff03",
+          "git_blob": "1900de329bb5833bfcfddb89f9ff8a91e4415cb6"
+        },
+        "fetch_method": "github_fetch_file utf-8 at immutable ref",
+        "full_exact_retrieval": true,
+        "provider_hash_and_recomputed_identity_equal": true,
+        "content_equal_to_retained": true,
+        "actual_review_scope": {
+          "role": "direct labelled Wick proof; no tangent-existence premise",
+          "fresh_whole_file_read": true,
+          "fresh_LF": [
+            [
+              1,
+              155
+            ]
+          ],
+          "detail": "Complete 155 LF freshly read; used only §1 repeated-label pairing bound and its fixed-source passage. Full-tangent/normalizer theorem hypotheses not imported."
+        },
+        "proof_use": "GR20 even labelled Wick bound and deterministic source tails",
+        "changed": false
+      },
+      {
+        "label": "PD",
+        "repository": "ACACIA0047/ising-model",
+        "commit": "efeb51bbb2bec68335758c0cc140759982ebdf80",
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/reflection-plane-erasure-deletion-bound.md",
+        "url": "https://github.com/ACACIA0047/ising-model/blob/efeb51bbb2bec68335758c0cc140759982ebdf80/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/reflection-plane-erasure-deletion-bound.md",
+        "identity": {
+          "bytes": 21356,
+          "lf": 236,
+          "sha256": "bb6e2ed85a22854bfa168c49f9dc91d23867b2cf25c89fc089952d64b68abfc0",
+          "git_blob": "3498b8ee86eee79952b88f864f65129b56d11132"
+        },
+        "fetch_method": "github_fetch_file utf-8 at immutable ref",
+        "full_exact_retrieval": true,
+        "provider_hash_and_recomputed_identity_equal": true,
+        "content_equal_to_retained": true,
+        "actual_review_scope": {
+          "role": "direct actual complete-plane conditional product",
+          "fresh_whole_file_read": true,
+          "fresh_LF": [
+            [
+              1,
+              236
+            ]
+          ],
+          "detail": "Complete 236 LF freshly read in 1–130,131–236. Reconstructed arbitrary plane field/outer pattern uniform TV, fixed-R critical half-space limit, DLR product and reflection; no erasure-screen closure."
+        },
+        "proof_use": "GR22 actual full microscopic plane conditional iid product",
+        "changed": false
+      },
+      {
+        "label": "PDR",
+        "repository": "ACACIA0047/ising-model",
+        "commit": "efeb51bbb2bec68335758c0cc140759982ebdf80",
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-reflection-plane-erasure-deletion-bound.md",
+        "url": "https://github.com/ACACIA0047/ising-model/blob/efeb51bbb2bec68335758c0cc140759982ebdf80/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-reflection-plane-erasure-deletion-bound.md",
+        "identity": {
+          "bytes": 23088,
+          "lf": 287,
+          "sha256": "e2f36c1d16d41f898bcc33001073c1c0547d7add84d9fd23adf1f96a12acd667",
+          "git_blob": "e3c2df7a5bcb2a85921de3e7b64a75c371650333"
+        },
+        "fetch_method": "github_fetch_file utf-8 at immutable ref",
+        "full_exact_retrieval": true,
+        "provider_hash_and_recomputed_identity_equal": true,
+        "content_equal_to_retained": true,
+        "actual_review_scope": {
+          "role": "complete independent review of PD",
+          "fresh_whole_file_read": true,
+          "fresh_LF": [
+            [
+              1,
+              287
+            ]
+          ],
+          "detail": "Complete 287 LF freshly read in 1–150,151–287. Not a substitute for own PD product reconstruction."
+        },
+        "proof_use": "Full prior independent PD proof and limit-order review",
+        "changed": false
+      },
+      {
+        "label": "TI",
+        "repository": "ACACIA0047/ising-model",
+        "commit": null,
+        "path": null,
+        "url": null,
+        "identity": {
+          "bytes": 24912,
+          "lf": 263,
+          "sha256": "3ea0f2db385cca87f187b081fc294cd06feabfeed762ad6a2b9dbccbe5b94432",
+          "git_blob": "5e1a6812754abbf361970df444ff03b9fd8c4a84"
+        },
+        "fetch_method": "github_fetch_blob by exact frozen hash",
+        "full_exact_retrieval": true,
+        "provider_hash_and_recomputed_identity_equal": "requested blob address equals recomputed Git hash; fetch_blob returned content only",
+        "content_equal_to_retained": true,
+        "actual_review_scope": {
+          "role": "microscopic square scope only",
+          "fresh_whole_file_read": false,
+          "fresh_LF": [
+            [
+              221,
+              263
+            ]
+          ],
+          "detail": "Full exact raw blob fetched/hashed, only final 43 LF freshly read; TI10 microscopic square diagnostic is not a GR premise."
+        },
+        "proof_use": "Non-premise boundary comparison",
+        "changed": false
+      },
+      {
+        "label": "VT",
+        "repository": "ACACIA0047/ising-model",
+        "commit": "efeb51bbb2bec68335758c0cc140759982ebdf80",
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/twin-activity-response-and-contact-cancellation.md",
+        "url": "https://github.com/ACACIA0047/ising-model/blob/efeb51bbb2bec68335758c0cc140759982ebdf80/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/twin-activity-response-and-contact-cancellation.md",
+        "identity": {
+          "bytes": 19985,
+          "lf": 287,
+          "sha256": "6279d81e00562b1fe15922202c2bbfe363bb7db5b8141f513ae1418b8ca8677f",
+          "git_blob": "69689b91f6ca6edea78936a78d5e3c002e483b3e"
+        },
+        "fetch_method": "github_fetch_file utf-8 at immutable ref",
+        "full_exact_retrieval": true,
+        "provider_hash_and_recomputed_identity_equal": true,
+        "content_equal_to_retained": true,
+        "actual_review_scope": {
+          "role": "remaining ordinary-site mean-screen scope only",
+          "fresh_whole_file_read": false,
+          "fresh_LF": [
+            [
+              1,
+              42
+            ],
+            [
+              219,
+              267
+            ]
+          ],
+          "detail": "Full exact pinned file fetched/hashed; actual fresh reading is only these displayed ranges. VT16? is not declared closed by GR."
+        },
+        "proof_use": "Non-premise boundary comparison",
+        "changed": false
+      },
+      {
+        "label": "NG",
+        "repository": "ACACIA0047/ising-model",
+        "commit": null,
+        "path": null,
+        "url": null,
+        "identity": {
+          "bytes": 20036,
+          "lf": 268,
+          "sha256": "4f3f206bfac626ddbdccb2cb0375c5034a86f59e55cce0becfd6b3c4aee3c8a9",
+          "git_blob": "4f30d7cfb21b7916906dc2f17c0061d7995c12a8"
+        },
+        "fetch_method": "github_fetch_blob by exact frozen hash",
+        "full_exact_retrieval": true,
+        "provider_hash_and_recomputed_identity_equal": "requested blob address equals recomputed Git hash; fetch_blob returned content only",
+        "content_equal_to_retained": true,
+        "actual_review_scope": {
+          "role": "native-floor scope only",
+          "fresh_whole_file_read": false,
+          "fresh_LF": [
+            [
+              224,
+              268
+            ]
+          ],
+          "detail": "Full exact blob fetched/hashed. Reviewer was an author of this earlier complete NG text; here only final 45 LF scope reread, not a new independent NG audit. NG is not a GR proof premise."
+        },
+        "proof_use": "Non-premise boundary comparison",
+        "changed": false
+      }
+    ],
+    "dedup_metadata_only": [
+      {
+        "name": "SA",
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/finite-strength-smooth-record-sufficiency.md",
+        "commit": "efeb51bbb2bec68335758c0cc140759982ebdf80",
+        "author_recorded_identity": {
+          "bytes": 24776,
+          "LF": 332,
+          "sha256": "e37230c5017e8904bbf9075f265f41836691343b8bcdee4c1569f5d36c4eae10",
+          "git_blob": "11ef91cc03e96dbd2ab52a8961313234e3887f7e"
+        },
+        "author_declared_role": "dedup",
+        "reviewer_scope": "Metadata in author ledger only; not freshly fetched or semantically re-read for this GR review. No independent identity or whole-file proof audit claimed here.",
+        "GR_premise": false
+      },
+      {
+        "name": "FA",
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/fisher-moment-complete-density.md",
+        "commit": "efeb51bbb2bec68335758c0cc140759982ebdf80",
+        "author_recorded_identity": {
+          "bytes": 15113,
+          "LF": 238,
+          "sha256": "a94204471e79c40a4e1110c9a5a033481a9c3ebcd8081e77a9203ed446582ca8",
+          "git_blob": "87ba71c7b059c1c4c2c20c2bdde3f3e1c1ef7ae6"
+        },
+        "author_declared_role": "retrieved only",
+        "reviewer_scope": "Metadata in author ledger only; not freshly fetched or semantically re-read for this GR review. No independent identity or whole-file proof audit claimed here.",
+        "GR_premise": false
+      },
+      {
+        "name": "LC",
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/smooth-common-linear-record-compactness.md",
+        "commit": "efeb51bbb2bec68335758c0cc140759982ebdf80",
+        "author_recorded_identity": {
+          "bytes": 18749,
+          "LF": 298,
+          "sha256": "dd04fe1f0d78f3aabbfe0788edb1250de33c4739a6a953910816b742e7f60bb5",
+          "git_blob": "278d41f0bb06018573aeb520a0e88455384b4a42"
+        },
+        "author_declared_role": "retrieved only",
+        "reviewer_scope": "Metadata in author ledger only; not freshly fetched or semantically re-read for this GR review. No independent identity or whole-file proof audit claimed here.",
+        "GR_premise": false
+      },
+      {
+        "name": "Old reflection rigidity",
+        "path": "research/critical-3d-ising-conformal-limit/work/reflection-rigidity.md",
+        "commit": "efeb51bbb2bec68335758c0cc140759982ebdf80",
+        "author_recorded_identity": {
+          "bytes": 15251,
+          "LF": 241,
+          "sha256": "398fa5c2f99b7057999c8014afdc740de14c3ec51cf14d41fda0ac21e9f77048",
+          "git_blob": "7bf853c43968d8009ffca7cdd2da9eb3a130a1fe"
+        },
+        "author_declared_role": "dedup",
+        "reviewer_scope": "Metadata in author ledger only; not freshly fetched or semantically re-read for this GR review. No independent identity or whole-file proof audit claimed here.",
+        "GR_premise": false
+      },
+      {
+        "name": "Exchangeable transport gap",
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/exchangeable-transport-gap.md",
+        "commit": "efeb51bbb2bec68335758c0cc140759982ebdf80",
+        "author_recorded_identity": {
+          "bytes": 18805,
+          "LF": 242,
+          "sha256": "55d2fdf0a62a18798f9d90f686927a8f1f0da03c6a8ad966c101442db4c036d7",
+          "git_blob": "3c884e31998fc3c058417c750cf06839396a956b"
+        },
+        "author_declared_role": "dedup",
+        "reviewer_scope": "Metadata in author ledger only; not freshly fetched or semantically re-read for this GR review. No independent identity or whole-file proof audit claimed here.",
+        "GR_premise": false
+      },
+      {
+        "name": "Exchangeable transport self-review",
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/review-exchangeable-transport-gap.md",
+        "commit": "efeb51bbb2bec68335758c0cc140759982ebdf80",
+        "author_recorded_identity": {
+          "bytes": 6692,
+          "LF": 35,
+          "sha256": "3974a5e5cc59948580b9f1363a790be494a4b2ba6e57f68ca820d2159ad6eacd",
+          "git_blob": "0f65f6b2c47f36a335d09d2e36786d91a0752bfa"
+        },
+        "author_declared_role": "dedup",
+        "reviewer_scope": "Metadata in author ledger only; not freshly fetched or semantically re-read for this GR review. No independent identity or whole-file proof audit claimed here.",
+        "GR_premise": false
+      },
+      {
+        "name": "Posterior kernel compactness",
+        "path": "research/critical-3d-ising-conformal-limit-2/msg/posterior-kernel-compactness.md",
+        "commit": "efeb51bbb2bec68335758c0cc140759982ebdf80",
+        "author_recorded_identity": {
+          "bytes": 11589,
+          "LF": 240,
+          "sha256": "87556496628520cea269757475630bd3ef45dcec760c754385cc126d564edeac",
+          "git_blob": "b68b776a4f3315f126ae913b8fe0723c72c8bcd8"
+        },
+        "author_declared_role": "dedup",
+        "reviewer_scope": "Metadata in author ledger only; not freshly fetched or semantically re-read for this GR review. No independent identity or whole-file proof audit claimed here.",
+        "GR_premise": false
+      },
+      {
+        "name": "Posterior kernel independent review",
+        "path": "research/critical-3d-ising-conformal-limit-2/msg/posterior-kernel-review.md",
+        "commit": "efeb51bbb2bec68335758c0cc140759982ebdf80",
+        "author_recorded_identity": {
+          "bytes": 9037,
+          "LF": 157,
+          "sha256": "7ff9772e4067d0a62e13017e6c5690dd1fd8193c24713aeb8c8b3705d95bea72",
+          "git_blob": "88f7f6a7f75aff9a502eada1e992e49f45488fe5"
+        },
+        "author_declared_role": "dedup",
+        "reviewer_scope": "Metadata in author ledger only; not freshly fetched or semantically re-read for this GR review. No independent identity or whole-file proof audit claimed here.",
+        "GR_premise": false
+      }
+    ],
+    "prior_reads": {
+      "DO_ledger": {
+        "identity": {
+          "bytes": 28194,
+          "lf": 499,
+          "sha256": "60ad5616c742af4a106cd1da4977d34a7379cb27b7de02e8c003a5bd51408579",
+          "git_blob": "abb4f03b2e3119aabd059affd0fe847b6e89cab7"
+        },
+        "role": "Pins the preceding genuine whole-file FO/FOR reads; author ledger, not an independent review of DO."
+      },
+      "IHR_review_ledger": {
+        "identity": {
+          "bytes": 32733,
+          "lf": 656,
+          "sha256": "bc3d64c7b8347f4bc1c53d821b82dfbc2e15bf489fa2837a15fa941bb00a18b1",
+          "git_blob": "66defc1bfc298980d24a2b0a4f4c771279442e8f"
+        },
+        "role": "Pins the preceding actual DSS/ADS primary reading and independent metadata protocol verification."
+      }
+    }
+  },
+  "primary_captures": {
+    "historical_author_identity": {
+      "key": "root_GR_primary_capture",
+      "name": "primary-retrieval-records.json",
+      "bytes": 236662,
+      "LF": 192,
+      "sha256": "519712c78c24bcba72ae9c81cb41c9ad7d64b20af4fc4a8aa104bcd842b742d4",
+      "blob": "7c2fb4f2605471697f6f7a81891484a60a5a4f4a"
+    },
+    "full_external_capture_mirrored": false,
+    "later_record": "postfreeze-primary-reading.json",
+    "actual_scope": "This compact record stores source links, actual renderer reading intervals and tool-return identities. It does not mirror any whole external paper or capture, and no original PDF/HTML file hash is claimed. Reviewer computed web-record blob hashes are identities, not assertions that those captures were uploaded."
+  },
+  "root_object_counts": {
+    "author": 5,
+    "reviewer": 3,
+    "existing_sources": 16,
+    "reused_protocol_from70": 1,
+    "total_current_exact_objects": 24,
+    "new_independent_reviewers": 1
+  },
+  "numerical_mathematical_runs": 0,
+  "new_unresolved_server_objects": [],
+  "original_goal": "Open; exact hypotheses and limit orders retained."
+}

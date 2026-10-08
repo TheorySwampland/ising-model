@@ -2,7 +2,28 @@
 
 第一阶段固定接续记录：[九个已发布批次与原始开放前沿](continuation-2026-10-07.md)；[逐批实际父提交、完整树核验和文件哈希](continuation-publication-2026-10-07.json)。[272d7a69 来源核查](../input/concurrent-refresh-272d7a69.md)和 [52d694c8 新批次核查](../input/concurrent-refresh-52d694c8.md)保留各自固定时间的来源及缺口。后续最新结果置于本页前端；以下历史状态与较旧待办以明确的后继证明为准。
 
-更新：2026-10-08 UTC，第72批DO经完整独立非作者审稿采用：原SQ、原bulk q下真实自由删域匹配χ²预算统一；在同一假设δ_R→0分支，完整原pair+vac平均的实际fresh输出双向KL/α²在固定小强度区间一致趋零。两端物理Fisher、非交换平方根、全部C删先验及完整记录限序已付出。实际Xi、native正下界、plane均值screen、大强度R-first恢复及固定纯幂共形目标仍开放。**原始联合问题尚未解决。** [来源](../input/genuine-deletion-output-source-audit.md)、[第71批核验](../input/publication-batch71.json)。
+更新：2026-10-08 UTC，第73批GR经完整独立非作者审稿采用：原SQ假设δ_R→0并取同分支协方差子列，对固定有限宏观源的真实微观整平面条件律，已证平均W₂²高斯形状收敛、条件均值全部固定阶矩及协方差每个有限Lʳ收敛。零方差／奇异情形、全部重复标签和固定R实际条件乘积均保留。相邻微观响应、forced vacancy、极限迹恢复、native正下界及原固定纯幂共形目标未由此付出。**原始联合问题尚未解决。** [来源](../input/hard-plane-gaussian-rigidity-source-audit.md)、[第72批核验](../input/publication-batch72.json)。
+
+## 最新条件律推进：真实整平面的高斯刚性
+
+第73批采用 [GR1–GR26](../work/hard-plane-conditional-gaussian-rigidity.md)及[完整独立非作者审稿](../work/review-hard-plane-conditional-gaussian-rigidity.md)。在原 SQ 上**假设**原 Gaussian 源的 \(\delta_R\to0\)，再于该分支内取协方差收敛子列。固定有限组半空间光滑源，始终以原 \(\sqrt{V_R}\) 归一化；令
+\[
+\eta_R=\mathcal L_\mu(Z_R\mid\mathscr P),\quad
+m_R=\mathbb E_\mu(Z_R\mid\mathscr P),\quad
+C_R=\operatorname{Cov}_\mu(Z_R\mid\mathscr P),
+\]
+其中 \(\mathscr P\) 是原临界自由态的**完整微观平面**。FO 的共同正源绝对累积量预算和全部重复标签 Wick 矩先给反射两复制联合 Gaussian 极限；PD 已证的真实无限态条件乘积保留在每个固定 \(R\)。GR 的精确刚性与强随机核稳定性随后给
+\[
+\mathbb E_\mu W_2^2\!\left(\eta_R,N(m_R,\Sigma-A)\right)\to0,
+\qquad
+m_R\Rightarrow N(0,A),\qquad
+C_R\to\Sigma-A\ \text{in every finite }L^r.
+\]
+均值全部固定阶矩也收敛，允许奇异协方差；参考的确定协方差可换成 \(\Sigma_R-A_R\)。这是对真实条件律的强形状描述，没有把 \(m_R\) 识别为极限连续场的平面迹函数。
+
+精确 directing-law 刚性及事件局部化路线归属 Zheng–Zhou；GR 自含所需 Hardy／Gaussian 卷积因子证明及强稳定性过限。[后冻结正式来源读取](../input/hard-plane-gaussian-rigidity-intake/postfreeze-primary-reading.json)记录 root 与独立审稿人各自取得的新全文范围，作者当时的访问失败和次级材料暴露原样保留，不回写历史或主张独立优先权。
+
+[来源审计](../input/hard-plane-gaussian-rigidity-source-audit.md)、[精确原文与采用映射](../input/hard-plane-gaussian-rigidity-intake/frozen-manuscripts.json)、[来源身份和各自阅读范围](../input/hard-plane-gaussian-rigidity-intake/source-identities.json)、[第72批核验](../input/publication-batch72.json)。固定宏观条件平方项已可逐项过限；相邻微观自旋、forced vacancy 法则、增长源集合和消失精度除法仍不在此量词内。该结论尚未排除假设 \(\delta_R\to0\) 分支，native 正下界、mean plane screen、迹恢复与原固定纯幂非高斯共形目标继续开放。
 
 ## 最新输出推进：真实删域的密度与双向相对熵
 
