@@ -1,6 +1,6 @@
 # Artifact catalogue
 
-Generated from the actual unit tree: 1052 files. Inclusion indicates availability, not proof certification.
+Generated from the actual unit tree: 1055 files. Inclusion indicates availability, not proof certification.
 
 [Research entry](ENTRY.md) | [Current status](output/status.md) | [Research registry](input/research-plan.json)
 
@@ -400,7 +400,7 @@ Pending bundle members are described in the [recovery guide](input/recovery/READ
 * [checks/restore_handoff_sources.py](checks/restore_handoff_sources.py)
 * [checks/single-stop-prediction-budget-exact.json](checks/single-stop-prediction-budget-exact.json)
 
-## Input and decision registry (126)
+## Input and decision registry (129)
 
 * [input/certificate/cube-star-margin-recipe.json](input/certificate/cube-star-margin-recipe.json)
 * [input/certificates/overlapping-square-separator.json](input/certificates/overlapping-square-separator.json)
@@ -486,10 +486,13 @@ Pending bundle members are described in the [recovery guide](input/recovery/READ
 * [input/peer-audits/p20-smooth-bulk-allocation-historical.md.txt](input/peer-audits/p20-smooth-bulk-allocation-historical.md.txt)
 * [input/peer-audits/p20-thermal-cross-review.md.txt](input/peer-audits/p20-thermal-cross-review.md.txt)
 * [input/peer-audits/p21-boundary-step-historical.md.txt](input/peer-audits/p21-boundary-step-historical.md.txt)
+* [input/peer-audits/p21-content-manifest.json](input/peer-audits/p21-content-manifest.json)
 * [input/peer-audits/p21-contributor-sp-crosscheck.md.txt](input/peer-audits/p21-contributor-sp-crosscheck.md.txt)
 * [input/peer-audits/p21-energy-source-observed.json](input/peer-audits/p21-energy-source-observed.json)
 * [input/peer-audits/p21-frontier-scope-review.md.txt](input/peer-audits/p21-frontier-scope-review.md.txt)
 * [input/peer-audits/p21-hp-read-identity.json](input/peer-audits/p21-hp-read-identity.json)
+* [input/peer-audits/p21-integration-byte-observed.json](input/peer-audits/p21-integration-byte-observed.json)
+* [input/peer-audits/p21-integration-scope-review.md.txt](input/peer-audits/p21-integration-scope-review.md.txt)
 * [input/peer-audits/p21-math-review-identities.json](input/peer-audits/p21-math-review-identities.json)
 * [input/peer-audits/p21-peer-delta-review.md.txt](input/peer-audits/p21-peer-delta-review.md.txt)
 * [input/peer-audits/p21-peer-source-identity.json](input/peer-audits/p21-peer-source-identity.json)
