@@ -1,0 +1,84 @@
+{
+  "scope": "Finite free 3 x 2 x 2 NN Ising, exact lag-one RP check only",
+  "normalization": "Gibbs weight q^(number of agreeing NN edges), q=exp(2 beta); the configuration-independent factor cancels in expectations",
+  "plaquette_characters": {
+    "configurations": 16,
+    "characters": [
+      -1,
+      -1,
+      1
+    ]
+  },
+  "lag_one_checks": [
+    {
+      "q_exp_2beta": 2,
+      "vertices": 12,
+      "edges": 20,
+      "configurations": 4096,
+      "partition_integer": 16394562,
+      "covariance_numerators": [
+        [
+          -352512,
+          165888
+        ],
+        [
+          165888,
+          -352512
+        ]
+      ],
+      "covariance_eigenvalues": [
+        "-1152/101201",
+        "-3200/101201"
+      ],
+      "negative_semidefinite": true,
+      "plane": "x1 = 1; Q(1,0,z) includes plane spins"
+    },
+    {
+      "q_exp_2beta": 3,
+      "vertices": 12,
+      "edges": 20,
+      "configurations": 4096,
+      "partition_integer": 12266504192,
+      "covariance_numerators": [
+        [
+          -435290112,
+          95551488
+        ],
+        [
+          95551488,
+          -435290112
+        ]
+      ],
+      "covariance_eigenvalues": [
+        "-1296/46793",
+        "-2025/46793"
+      ],
+      "negative_semidefinite": true,
+      "plane": "x1 = 1; Q(1,0,z) includes plane spins"
+    },
+    {
+      "q_exp_2beta": 5,
+      "vertices": 12,
+      "edges": 20,
+      "configurations": 4096,
+      "partition_integer": 209538632650752,
+      "covariance_numerators": [
+        [
+          -2076917760000,
+          165888000000
+        ],
+        [
+          165888000000,
+          -2076917760000
+        ]
+      ],
+      "covariance_eigenvalues": [
+        "-5760000/631566577",
+        "-6760000/631566577"
+      ],
+      "negative_semidefinite": true,
+      "plane": "x1 = 1; Q(1,0,z) includes plane spins"
+    }
+  ],
+  "infinite_volume_claim_verified_by": "Analytic proof in work/shear-spectral-estimate.md, not enumeration"
+}

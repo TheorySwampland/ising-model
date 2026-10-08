@@ -4,7 +4,30 @@
 
 完整目标以 [ENTRY](ENTRY.md)、[题面](input/problem.md) 和 [输入说明](input/README.md) 为准。本 unit 研究指定三维临界最近邻 Ising 自旋场的固定纯幂、全网格、全部 Schwartz 混合矩、非高斯 OS 共形标度极限。**完整联合命题尚未证明，也没有得到针对该确切模型的严格反例。**
 
-## 当前接续：第二批
+## 当前接续：第三批
+
+第三批从真实有向 plaquette 的能量响应构造出明确双线性张量 \(Q^0\)，并对它的全部逐点无迹、有符号源证明原临界自由态的统一方差界。离散应变到连续应变的整体误差因此无条件为 \(O(\sqrt a)\)。原先需要 bubble 小量的这一步已经闭合；固定归一化场乘积的混合常数仍需原场统一矩。
+
+真实环流与该候选之间剩下完整、显式的非线性 RN 余项。其局部外壳投影严格非零且必含至少四次自旋成分，不能未经估计线性化或视为纯 core 接触；宏观混合消失或正确应力重整化仍待证。
+
+| 第三批结果 | 已闭合部分 | 尚缺的连接 |
+|---|---|---|
+| 实际环流及明确 \(Q^0\) | 真实铁磁插值、精确应变恒等式、完整无迹方差及 \(O(\sqrt a)\) 一致性 | 显式非线性余项的混合消失或幅度/算符重整化 |
+| 实际 plaquette 剪切 | 有符号普通体源界；二维谱余项；两个指定法向的真实 OS Dirichlet 界 | raw 体源 \(O(1)\) 范数、非零响应和第三法向 |
+| 密集微观重排 | 场差 \(O(a^{5/2-\Delta})\) 且 \(L^2\) 阶匹配；真实图路径 KL/Fisher 体积下界 | 有限物理形变及变化核心律上的可迭代比较 |
+| 保留子格的真实 metric 响应 | 任意原 NN 耦合方向的 Fisher/KL 保留比例；半径三精确 bond 检测 | 平滑场响应及同一应力的散度/迹匹配 |
+
+### 第三批阅读入口
+
+1. [第三批完整报告](output/batch-03.md) 与 [最新实际估计](work/open-estimate.md)。
+2. 实际候选：[环流与非线性作用](work/loop-action-response.md)、[非对角剪切](work/shear-spectral-estimate.md)、[对角补充与完整张量预算](work/diagonal-shear-variance.md)。
+3. 形变比较：[密集微观重排](work/dense-remeshing.md)、[原耦合的保留记录](work/metric-source-projection.md)。
+4. 独审：[环流](work/review-loop-action-response.md)、[谱/alias](work/review-shear-spectral-estimate.md)、[实际谱输入与外态](work/review-shear-source-foundation.md)、[对角及应变](work/review-diagonal-shear-variance.md)、[重排](work/review-dense-remeshing.md)、[保留记录](work/review-metric-source-projection.md)。
+5. [第三批固定来源](input/batch03-source.json) 与 [综合范围审查](msg/review-batch03-scope.md)。新核验保存在 check/，原题输入及前两批主稿保留。
+
+当前主缺口更具体地集中在已给公式的 \(\mathcal N_a(h)\) 与同一张量的 Ward 归一化、迹/Weyl 及 SCT 连接区域。完整题面的固定纯幂、全网格非零非高斯场仍未构造。局部信息下界也不能充当宏观共形性的反例。
+
+## 第二批结果
 
 第二批取得原模型中的实际键细分估计：删除原键、插入新 Ising 自旋并校准正耦合与场幅度，原临界自由态保持为精确边缘。对新自旋的实际位置场，
 

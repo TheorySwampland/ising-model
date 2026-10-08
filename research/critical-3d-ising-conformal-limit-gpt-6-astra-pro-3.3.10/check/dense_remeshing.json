@@ -1,0 +1,55 @@
+{
+  "unit": "Ising 3.3.10",
+  "proof": "work/dense-remeshing.md",
+  "status": "pass",
+  "exact_arithmetic": "integer geometry and Fraction",
+  "critical_parameter_used": false,
+  "geometry": {
+    "core_sites": 4,
+    "distinct_shell_sites": 16,
+    "tested_neighbor_anchors": 26,
+    "preserved_internal_edges": 4,
+    "rewired_boundary_edges": 16,
+    "new_boundary_squared_length_counts": {
+      "2": 12,
+      "4": 4
+    },
+    "incident_degrees_preserved": true
+  },
+  "conditional_core_checks": {
+    "q_equals_exp_2beta": "2",
+    "exterior_field_patterns": 625,
+    "interpolation_parameters": [
+      "0",
+      "1/2",
+      "1"
+    ],
+    "probability_domination_and_variance_checks": 1875,
+    "strict_witness": [
+      {
+        "s": "0",
+        "var_D_over_beta": "7424768/485809",
+        "uniform_domination_lower_bound": "1/32768"
+      },
+      {
+        "s": "1/2",
+        "var_D_over_beta": "1664/145",
+        "uniform_domination_lower_bound": "1/32768"
+      },
+      {
+        "s": "1",
+        "var_D_over_beta": "7424768/485809",
+        "uniform_domination_lower_bound": "1/32768"
+      }
+    ]
+  },
+  "block_charge_checks": {
+    "sharp_linear_test_meshes": 3,
+    "nonlinear_eight_vertex_cycle_checks": 3
+  },
+  "limits": [
+    "Finite checks do not prove a scaling limit.",
+    "Critical signed-source domination is imported with its audited proof.",
+    "Uniformity in arbitrary beta and N is proved analytically in DR6."
+  ]
+}

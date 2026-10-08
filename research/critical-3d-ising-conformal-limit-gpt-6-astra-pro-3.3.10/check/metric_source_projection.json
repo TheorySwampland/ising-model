@@ -1,0 +1,35 @@
+{
+  "status": "all checks passed",
+  "parameter": "exp(2 beta)=2, not beta_c",
+  "exact_checks": {
+    "six_spin_tanh_expansion": 64,
+    "high_degree_jacobian_entries": 96,
+    "gram_entries": 36,
+    "star_intersection_displacements": 364,
+    "block_residue_classes": 108,
+    "original_graph_vertices": 12,
+    "original_graph_edges": 12,
+    "original_graph_configurations": 4096,
+    "retained_records": 1024,
+    "retained_Fisher_LDL_positive_pivots": 12,
+    "local_detector_conditional_centering": 192,
+    "local_detector_bond_duality_matrix": 144,
+    "full_variance_towers": 13
+  },
+  "gamma": "-27/680",
+  "high_degree_perpendicular_eigenvalue": "729/115600",
+  "high_degree_parallel_eigenvalue": "306909/19536400",
+  "isotropic_Fisher_lower_constant": "27/544901484765625",
+  "nonlinear_entropy_checks": {
+    "precision": 80,
+    "interval_certified": false,
+    "full_KL_K_to_L": "6.991972033661875633665866228933055205687910926416812959161123682852919625054304E-7",
+    "retained_KL_K_to_L": "2.467804429658529847732159635728345543258008444322478838563241512453559503280192E-7",
+    "conditional_KL": "4.5241676040033457859337065932047096624299024820943341205978821703993601217680226E-7",
+    "retained_affinity": "0.99999993830510395298616331922753190299674191852651827709181086200995669914513595",
+    "retained_TV": "0.00027184341787936317684380269828047691895958923138511490745772560838480042706483179",
+    "coupling_square_sum": "0.0000016252443915849404396467895279528028015923462738621231379282372815936301004166979",
+    "chain_rule_absolute_error": "6.0894E-82"
+  },
+  "scope": "finite algebra and endpoint identities only; no critical exponent, continuum stress, or limiting-field claim"
+}

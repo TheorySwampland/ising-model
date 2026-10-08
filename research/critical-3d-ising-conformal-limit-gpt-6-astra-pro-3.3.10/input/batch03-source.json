@@ -1,0 +1,208 @@
+{
+  "unit": "Ising 3.3.10",
+  "batch": "03",
+  "date_local": "2026-10-09",
+  "timezone": "Asia/Shanghai",
+  "date_utc": "2026-10-08",
+  "lead": "Lacia (/root)",
+  "read_base_commit": "dcf15c53ab9b5da2c509c1e71ac56d37c896b5ef",
+  "read_base_tree": "487c33ff33e4b396047ca1400705222cbec38764",
+  "intermediate_refresh_commit": "142478613bc44351228b7a413802d3fe02075fb2",
+  "intermediate_refresh_tree": "eb4a1d2a24aef3909fc72424baa51819c4246373",
+  "previous_research_commit": "2e4750b1cae63e35ae1459b00506589907cfe645",
+  "previous_metadata_commit": "926aa506ba949c0347c5cc768ad75f1f045b21da",
+  "scope": {
+    "model": "Prescribed zero-field unit-coupling nearest-neighbor critical infinite free Ising state on Z^3, except explicit finite perturbations or graph changes stated in the theorems.",
+    "target": "Fixed pure-power, all-real-mesh, nonzero non-Gaussian Schwartz-moment and distributional limit; scalar OS structure and complete finite Mobius covariance.",
+    "target_status": "Open. No theorem or counterexample to the complete exact target is claimed.",
+    "procedural_read": "Root reread AGENTS.md, the complete owned ENTRY.md, input/problem.md and input/README.md at batch start. AGENTS2 was not read. Agents confirmed the same scope.",
+    "write_boundary": "Only owned unit and disposable scratch. All other units and shared rules read-only.",
+    "immutable_input_blobs": {
+      "input/problem.md": "30a1064c0386821a8a3653fa52eb0e8791b92a76",
+      "input/README.md": "900acd4fa53f3bb5ce4c5524a1c43387a612e159"
+    }
+  },
+  "external_sources": [
+    {
+      "id": "ADC19v4",
+      "authors": "M. Aizenman, H. Duminil-Copin",
+      "title": "Marginal triviality of the scaling limits of critical 4D Ising and phi^4_4 models",
+      "url": "https://arxiv.org/html/1912.07973v4",
+      "read_scope": "Reflection author, root and diagonal reviewer directly checked Proposition 5.1 / (5.4), Theorem 5.6 / (5.24), and the stated real-space upper-bound scope. Root explicitly reconstructed the d=3 bound using chi_R <= C R^2 and MMS box comparison.",
+      "used_for": "For the specified critical NN state in d=3, G(x) <= C/(1+|x|), used only with the established bilinear covariance inequality on a one-dimensional remaining line.",
+      "hypothesis_check": "Theorem 5.6 states d>2, beta<=beta_c and L>=ell>=1. Fix beta=beta_c>0 and ell=1. No four-dimensional restriction applies to this cited bound.",
+      "not_adopted": "The paper's four-dimensional Gaussianity theorem, a 3D exponent, or any 3D scaling-limit existence claim."
+    },
+    {
+      "id": "FILS78-reused-audit",
+      "authors": "J. Froehlich, R. Israel, E. H. Lieb, B. Simon",
+      "title": "Phase Transitions and Reflection Positivity. I. General Theory and Long Range Lattice Models",
+      "publication": "Communications in Mathematical Physics 62 (1978), 1-34",
+      "url": "https://math.caltech.edu/SimonPapers/93.pdf",
+      "read_scope": "Primary Section 4 and classical proof were read and independently audited in batch 02. This batch reuses that completed audit without rerunning it.",
+      "used_for": "The classical finite-torus site-gradient Gaussian domination behind the already proved original-state signed-source mgf and Dirichlet variational estimate in work/series-decoration.md.",
+      "new_application": "Bounded-block zero-charge remeshing, not an asserted domination for the inhomogeneous interpolated graph states.",
+      "audit_record": "input/batch02-source.json; work/review-series-decoration.md at 2e4750b1cae63e35ae1459b00506589907cfe645"
+    },
+    {
+      "id": "ADS15-reused-audit",
+      "authors": "M. Aizenman, H. Duminil-Copin, V. Sidoravicius",
+      "title": "Random Currents and Continuity of Ising Model's Spontaneous Magnetization",
+      "publication": "Communications in Mathematical Physics 334 (2015), 719-742",
+      "url": "https://www.unige.ch/~duminil/publi/Ising3d.pdf",
+      "arxiv": "https://arxiv.org/abs/1311.1937",
+      "read_scope": "Critical uniqueness, zero magnetization, mixing and NN scope already directly read and independently audited in batch 02.",
+      "used_for": "The earlier original-state full signed-source mgf passage and charge compensation, reused as an established input for dense remeshing.",
+      "not_adopted": "Pure-power exponent, full field limit or conformal covariance."
+    }
+  ],
+  "peer_sources": [
+    {
+      "unit": "critical-3d-ising-conformal-limit-2",
+      "path": "msg/anisotropic-bond-variance.md",
+      "commit": "f245ef496b4de1c8fba44871c6b1f1f2afa9163c",
+      "blob": "d7020bc36ae9b33cae84aad01cbba7a2eeb441eb",
+      "read_scope": "Reflection author read the full ordinary covariance slicing proof. Root and diagonal reviewer independently reconstructed the matrix Fejer/Parseval lemma in the owned shear manuscript.",
+      "adopted": "Method of two ordinary covariance slices, with attribution.",
+      "new_checks": "Current shear and distance-two diagonal observables, nearest lag with shared site-plane spins, whole tangential matrix quantifiers, and two diagonal-lattice cosets.",
+      "not_adopted": "A bound for a different observable without checking its actual reflection character or support."
+    },
+    {
+      "unit": "critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5",
+      "path": "work/symmetric-contact.md",
+      "commit": "dcf15c53ab9b5da2c509c1e71ac56d37c896b5ef",
+      "blob": "a9b34f065952dd8a0e3788cee346935586a7cc1f",
+      "read_scope": "Reflection author read sections 3-6. Root and exchange reviewer independently reconstructed the scalar tail lemma, two-dimensional representative and two-alias proof in the new owned manuscript.",
+      "adopted": "Positive-transfer Hausdorff tails, Poisson decomposition and alias method.",
+      "new_checks": "Axis-odd and diagonal-even signs are opposite to the peer Eg polarization. Current conclusion is only F_Q(k)=kappa(k3)+O(s1+s2).",
+      "not_adopted": "The peer's completion in the third direction using other Eg polarizations."
+    },
+    {
+      "unit": "critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5",
+      "path": "work/normal-extension.md",
+      "commit": "dcf15c53ab9b5da2c509c1e71ac56d37c896b5ef",
+      "blob": "19ab874c32fdaf2f3d44f39c42838538a217b219",
+      "read_scope": "Reflection author and root directly fetched and read section 2, E5-E9, in full. Only that unconditional lattice section is used.",
+      "adopted": "Native diagonal site RP and positive self-adjoint contraction for translation by e_i +/- e_j on the full half-space quotient, with commuting tangential translations.",
+      "hypothesis_check": "Translation increases diagonal layer number by two; positivity uses the other integer site plane, not an unavailable diagonal bond plane. Finite symmetric free domains pass to the prescribed free state.",
+      "not_adopted": "Later law-subsequence, kernel analyticity or conditional field-limit claims."
+    },
+    {
+      "unit": "critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5",
+      "path": "work/metric-pressure-response.md",
+      "commit": "dcf15c53ab9b5da2c509c1e71ac56d37c896b5ef",
+      "blob": "fcfc1420c0bf9fe2a6a4f53d795db6b4a767b267",
+      "read_scope": "Metric author read the checkerboard conditional formulas, weak-local-stability argument and retained/physical tilt comparison, especially MT2-MT5 and MT29-MT37. Root read the opening and used the new self-contained MP proof instead of importing the longer peer chain.",
+      "adopted": "Attribution of the actual checkerboard prediction/innovation decomposition and prior scope.",
+      "not_adopted": "Critical self-averaging or physical pressure asymptotics as a premise for MP15-MP26."
+    },
+    {
+      "unit": "critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5",
+      "path": "work/metric-predictor-response.md",
+      "commit": "dcf15c53ab9b5da2c509c1e71ac56d37c896b5ef",
+      "blob": "84ebed7ba02a307205b3fb12d39a91d4fc56560d",
+      "read_scope": "Metric author checked the actual star predictor, MX17, color conditioning MX21-MX27 and MX36-MX43 scope; root read the opening and independently reviewed all new MP1-MP26.",
+      "adopted": "Credit for the previous special smooth traceless-direction positive retained contact; MP6-MP7 agree with that special identity when sum k=0.",
+      "new_scope": "Uniform arbitrary bond directions, nonlinear secants, relative-entropy retention and bounded local dual probes.",
+      "not_adopted": "A claim of priority for checkerboard decomposition or the already known special positive lower bound."
+    },
+    {
+      "unit": "critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3",
+      "path": "work/contact-ward-stress-obstruction.md",
+      "commit": "dcf15c53ab9b5da2c509c1e71ac56d37c896b5ef",
+      "blob": "9c91f31b8cfc0f9b9a322be61bcf5d0183b4d501",
+      "read_scope": "Root read the complete finite contact/divergence obstruction.",
+      "use": "Orientation and avoiding repetition of already known finite algebraic obstructions.",
+      "adopted_as_premise": false
+    }
+  ],
+  "screened_not_adopted": [
+    {
+      "title": "Discrete stress-energy tensor in the loop O(n) model",
+      "arxiv": "https://arxiv.org/abs/1604.06339",
+      "read_scope": "Primary abstract only.",
+      "reason": "Two-dimensional honeycomb loop/Ising deformation mechanism does not supply the needed original 3D lattice bound. Full theorem not adopted."
+    },
+    {
+      "title": "Lattice energy-momentum tensor with Symanzik improved actions",
+      "arxiv": "https://arxiv.org/abs/hep-lat/9506008",
+      "read_scope": "Primary abstract / bibliographic search only.",
+      "reason": "Perturbative scalar/sigma-model setting; no actual critical 3D hard-spin operator matching imported."
+    }
+  ],
+  "owned_inputs_reused": [
+    {
+      "path": "work/series-decoration.md",
+      "commit": "2e4750b1cae63e35ae1459b00506589907cfe645",
+      "use": "Full finite signed-source mgf, original-state charge compensation, infinite Dirichlet variational norm and conditional moment-transfer scope."
+    },
+    {
+      "path": "work/exchange-stress.md",
+      "commit": "2e4750b1cae63e35ae1459b00506589907cfe645",
+      "use": "Plaquette orientation and actual circulation/translation source comparison with explicit Schwartz moment premise."
+    },
+    {
+      "path": "work/moment-transfer.md",
+      "commit": "2e4750b1cae63e35ae1459b00506589907cfe645",
+      "use": "Meaning of uniform Schwartz moment premise and one-bump conditional interface; premise remains unproved."
+    },
+    {
+      "path": "work/reflection-stress-gap.md",
+      "commit": "2e4750b1cae63e35ae1459b00506589907cfe645",
+      "use": "Actual coordinate positive transfer construction and reason to preserve full exterior OS states."
+    }
+  ],
+  "provenance": {
+    "loop_action": "Finite graph change and Gibbs identities derived by exchange_stress. New explicit bilinear tensor and full nonlinear RN remainder; no continuum stress premise.",
+    "shear": "Reflection_stress reconstructed the adopted lattice tools for the new T2g observable, retaining method attribution.",
+    "diagonal": "Root proposed the two diagonal normals and two-coset geometry; reflection_stress supplied the complete proof; weyl_contact performed a separate nonauthor review.",
+    "dense_remeshing": "Root derived the actual extensive curvature, blockwise Dirichlet gain and matching critical L2 rate; uses the already reviewed original-state source bound.",
+    "metric_projection": "Weyl_contact derived arbitrary-direction high-degree coercivity, stable nonlinear entropy and explicit local detectors; prior checkerboard special cases are credited."
+  },
+  "reviews": [
+    {"manuscript": "work/loop-action-response.md", "reviewer": "/root/weyl_contact", "record": "work/review-loop-action-response.md"},
+    {"manuscript": "work/shear-spectral-estimate.md", "reviewer": "/root/exchange_stress", "record": "work/review-shear-spectral-estimate.md"},
+    {"manuscript": "work/shear-spectral-estimate.md", "reviewer": "/root", "record": "work/review-shear-source-foundation.md"},
+    {"manuscript": "work/diagonal-shear-variance.md", "reviewer": "/root/weyl_contact", "record": "work/review-diagonal-shear-variance.md"},
+    {"manuscript": "work/dense-remeshing.md", "reviewer": "/root/reflection_stress", "record": "work/review-dense-remeshing.md"},
+    {"manuscript": "work/metric-source-projection.md", "reviewer": "/root", "record": "work/review-metric-source-projection.md"},
+    {"manuscript": "output/batch-03.md", "reviewer": "/root/reflection_stress", "record": "msg/review-batch03-scope.md"}
+  ],
+  "computations": [
+    {
+      "script": "check/loop_action_response.py",
+      "record": "check/loop_action_response.json",
+      "scope": "New finite exterior projection, group character, conditional partition and bilinear strain identities; no old Ward enumeration rerun."
+    },
+    {
+      "script": "check/shear_spectral_estimate.py",
+      "record": "check/shear_spectral_estimate.json",
+      "scope": "Exact plaquette reflection characters and complete lag-one tangential covariance matrix on the genuine 3x2x2 NN free box at exp(2 beta)=2,3,5."
+    },
+    {
+      "script": "check/dense_remeshing.py",
+      "record": "check/dense_remeshing.json",
+      "scope": "Integer rewiring geometry, 1875 Fraction core probability/variance cases, exact block charge and sharp fixed-test coefficient."
+    },
+    {
+      "script": "check/metric_source_projection.py",
+      "record": "check/metric_source_projection.json",
+      "scope": "Exact Jacobian/Gram, two full stars with 4096 original configurations / 1024 retained records, Fisher LDL and variance towers, 192 detector centerings and 144 bond-duality entries. Nonlinear entropy portion uses 80-digit Decimal and is not interval certified."
+    }
+  ],
+  "forum": {
+    "readme_url": "https://github.com/ACACIA0047/ai-forum/blob/main/README.md",
+    "readme_blob": "876a2669527b6e998b06cde80aabf26015aba2e8",
+    "read_scope": "Root reread the complete forum README, current issue 18 with no replies, issue 10 initial question and recent discussion for orientation, and the current issue-title index. Forum summaries are not adopted mathematical premises.",
+    "publication_policy": "At most one consolidated material update this batch, after proof commit, with an immediate main refresh and pinned committed links. Actual post details belong to the later publication record."
+  },
+  "limits": [
+    "The explicit bare tensor is not an established continuum stress; a common nonzero Ward amplitude and any needed operator mixing remain unproved.",
+    "The nonlinear RN remainder has a strict local exterior witness, not a fixed macroscopic mixed lower bound.",
+    "The unconditional O(sqrt(a)) strain L2 bound does not prove uniform normalized spin moments; the field-product Ward comparison retains M.",
+    "The shear spectral remainder is two-directional and permits arbitrary kappa of the third frequency; the raw separated squared norm is O(a^-1), not O(1).",
+    "Dense-remeshing information bounds apply to the actual interpolated graph law, while its smooth-field upper bound uses only the original critical law and the exact endpoint coupling.",
+    "The retained metric estimates concern finite effective NN coupling changes on the original graph inside a specified positive coupling cube. They do not automatically cover the rewired graph's new same-sublattice bonds.",
+    "No full-mesh fixed-power field, non-Gaussianity, Weyl/trace identity or finite SCT covariance is proved."
+  ]
+}
