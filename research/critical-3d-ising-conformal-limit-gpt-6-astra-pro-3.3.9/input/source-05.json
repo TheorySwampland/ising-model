@@ -1,0 +1,510 @@
+{
+  "unit": "Ising 3.3.9",
+  "repository": "https://github.com/ACACIA0047/ising-model",
+  "branch": "main",
+  "unit_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/",
+  "batch": 5,
+  "research_date_local": "2026-10-09",
+  "timezone": "Asia/Shanghai",
+  "previous_own_publication": "b017a91fb55bade5895bf707860e6ab020514851",
+  "initial_readonly_head": "205d2deda8d003773817f2ba3f8a9941df5731fd",
+  "late_readonly_head": "02d5dfbcbc85e22ee6fd5efbf5c3e5af362fdb1c",
+  "prepublication_readonly_head": "ebe8769d681ca616a0a58aabd38a867c66d98088",
+  "original_inputs": {
+    "status": "Root reread all three files in full; target and files unchanged.",
+    "snapshot": [
+      {
+        "path": "ENTRY.md",
+        "bytes": 5905,
+        "sha256": "3aa0e08aa216d7a380e05b1222dd7e20c742b3cf318e83fcb1edb48d8e5f8ab5",
+        "blob_sha": "8f3e0c438be4ef4963542abbe0f5c38c6df8a8f9"
+      },
+      {
+        "path": "input/README.md",
+        "bytes": 2496,
+        "sha256": "f894a8ef63fc2cf26f1d469f4daa3a2276bfa63571f2b41d31eb212a75e6db71",
+        "blob_sha": "69e53a77f359b2027ca5153d3973fc1c6820a008"
+      },
+      {
+        "path": "input/problem.md",
+        "bytes": 2354,
+        "sha256": "331b5e45222299eabc7162dc4603c882bae5ebcbda9097b5e1d1ba71caa91634",
+        "blob_sha": "30a1064c0386821a8a3653fa52eb0e8791b92a76"
+      }
+    ]
+  },
+  "baseline": {
+    "files": 75,
+    "unit_tree": "14036f08fe2d7af2f6e36fc7929f9f89f9fc2653",
+    "all_remote_blobs_matched": true,
+    "starting_local_own_modifications": 0,
+    "starting_local_own_extra_files": 0,
+    "older_files_to_preserve_exactly_except_readme": 74
+  },
+  "remote_comparison": [
+    {
+      "base": "b017a91fb55bade5895bf707860e6ab020514851",
+      "head": "205d2deda8d003773817f2ba3f8a9941df5731fd",
+      "commits": 6,
+      "files": 82,
+      "own_changed_files": 0,
+      "root_AGENTS_changed": false,
+      "scope": "Complete comparison metadata below the endpoint's 300-file cap; actual proof reads are scoped separately."
+    },
+    {
+      "base": "205d2deda8d003773817f2ba3f8a9941df5731fd",
+      "head": "02d5dfbcbc85e22ee6fd5efbf5c3e5af362fdb1c",
+      "commits": 7,
+      "files": 90,
+      "own_changed_files": 0,
+      "root_AGENTS_changed": false,
+      "scope": "Complete comparison metadata below the endpoint's 300-file cap; actual proof reads are scoped separately."
+    },
+    {
+      "base": "02d5dfbcbc85e22ee6fd5efbf5c3e5af362fdb1c",
+      "head": "ebe8769d681ca616a0a58aabd38a867c66d98088",
+      "commits": 1,
+      "files": 10,
+      "own_changed_files": 0,
+      "root_AGENTS_changed": false,
+      "scope": "Complete comparison metadata below the endpoint's 300-file cap; actual proof reads are scoped separately."
+    }
+  ],
+  "primary_sources": [
+    {
+      "id": "AF-1986-shared-source-occupation",
+      "url": "https://webspace.science.uu.nl/~ferna107/papers/_86_Aiz_Fern_highd.pdf",
+      "bibliography": "Aizenman and Fernandez, Journal of Statistical Physics 44 (1986), 393-454",
+      "pdf_sha256": "62ca48a17157bb0024d1899f14bf0031f5a83f363b04bb3ab12c8b9801f85dc4",
+      "read_scope": "Complement author read Section 5 standing setup, Lemma 5.1, Lemma 5.2 and continuation, full Lemma 5.4 proof on printed pp.428-429, and inspected Theorem 5.7 for scope. Root reopened relevant primary text and visually read local renders of printed pp.425,428,429; Section 5 translation-invariance context checked.",
+      "use": "Adopt finite shared-source component factorization reconstructed completely in CR2-CR7, including repeated marks and zero sectors. Gives pure bridge two-point occupation in original Q.",
+      "restriction": "Printed translation invariance is removed by the explicit finite proof. No high-dimensional/periodic uniform-field magnetic amplitude imported. Not a full-paper read.",
+      "record": "../work/complement-response.md"
+    },
+    {
+      "id": "ADC-1912.07973-v4-components",
+      "url": "https://arxiv.org/html/1912.07973v4",
+      "read_scope": "CO author and nonauthor reviewer each read Section 3.2 through (3.14), Appendix A.1 full Lemma A.1 and Corollary A.2 proofs. Root separately read those primary passages. A.2 beginning was inspected by author; root retrieval also displayed A.10-A.16.",
+      "use": "Dimension-independent finite factorization and correct direction of current disentangling. New finite set version and exact remainder reconstructed in CO5-CO12.",
+      "restriction": "No sourced-current FKG, reverse comparison, 4D mixing/triviality or critical exponent adopted. A possible A.13 refinement is a recorded unused lead.",
+      "record": "../work/current-overlap.md"
+    },
+    {
+      "id": "HJN-2208.00917-v1-zero-motion",
+      "url": "https://arxiv.org/pdf/2208.00917v1",
+      "read_scope": "Root read introductory model, Theorem 1, Remark 2, reference [6] and Curie-Weiss scope distinction; not all motion proofs.",
+      "use": "Locator for general first-zero direction and source-chain audit.",
+      "restriction": "First-zero direction cites CJN; not an independent proof of RO. All-zero decreasing theorem is Curie-Weiss-specific.",
+      "record": "../work/zero-order-transfer.md"
+    },
+    {
+      "id": "CJN-2207.12247-v2-weighted-zero-order",
+      "url": "https://arxiv.org/html/2207.12247v2",
+      "version": "v2, 7 March 2023",
+      "doi": "10.1007/s00220-023-04693-x",
+      "read_scope": "Root read model, Theorems 1-2, Corollary 1, full Theorem 2 proof (13)-(18), relevant Proposition 2 definitions (39)-(56) and disputed contraction. ZO nonauthor reviewer separately read the model/theorems and full Theorem 2 proof, not the full induction.",
+      "use": "The theorem already asserts arbitrary nonnegative fixed weights including zeros. Explicit log-Taylor-radius dependency preserved.",
+      "restriction": "RO not adopted because the dependent combinatorial induction is unresolved. No rational-weight clone repair is needed or supplied.",
+      "record": "../work/zero-order-transfer.md"
+    },
+    {
+      "id": "BCS-2609.25348-v1-appendix-A",
+      "url": "https://arxiv.org/html/2609.25348v1",
+      "read_scope": "Root read Appendix A in full, including auxiliary-constraint counterexample, failed contraction and conditional tree-bound discussion; not the full paper.",
+      "use": "Attribution and direct definition-level check of existing auxiliary counterexample; no graph enumeration rerun.",
+      "restriction": "Counterexample targets auxiliary arbitrary-constraint assertion, not RO, unrestricted sign theorem or the original task.",
+      "record": "../work/zero-order-transfer.md"
+    },
+    {
+      "id": "inherited-critical-scale-and-reflection",
+      "urls": [
+        "https://arxiv.org/html/1912.07973v4",
+        "https://arxiv.org/pdf/2011.02814v2"
+      ],
+      "read_scope": "Reused exact previously reviewed own-unit MMS/sliding, fixed-ratio, six-image and translated plateau statements; necessary own proof sections reopened by new authors.",
+      "use": "V_N comparable with N^3 chi_ceil(N), pointwise sliding bound, chi_N <= C N^2, critical free-boundary variance error and integrable envelope.",
+      "restriction": "No new claim of full primary-paper review or a critical exponent. Prior source audit remains controlling.",
+      "prior_indices": [
+        "source-03.json",
+        "source-04.json"
+      ],
+      "records": [
+        "../work/boundary-scale.md",
+        "../work/joint-boundary-response.md"
+      ]
+    },
+    {
+      "id": "inherited-positive-source-transfer",
+      "read_scope": "Relevant full own manuscripts or specifically used statements read by current authors; older primary audits not repeated.",
+      "use": "Original Q and deletion identity; physical FK conditional coloring; martingale coupling; Gaussian moment envelope; paired Lee-Yang zero sums; polynomial zero boundary budget.",
+      "restriction": "Previously adopted complete-graph compensation and predictor-deletion failure retained, no old tests rerun.",
+      "prior_indices": [
+        "source-02.json",
+        "source-03.json",
+        "source-04.json"
+      ],
+      "records": [
+        "../work/deletion-geometry.md",
+        "../work/zero-geometry.md",
+        "../work/zero-boundary-transfer.md"
+      ]
+    }
+  ],
+  "peer_sources": [
+    {
+      "unit": "3.3.6",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch10-positive-thermal-response.md",
+      "blob_sha": "9af2d51fcf03324db18a28ecdb36c0e1baaeecbf",
+      "head": "205d2deda8d003773817f2ba3f8a9941df5731fd",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/205d2deda8d003773817f2ba3f8a9941df5731fd/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch10-positive-thermal-response.md",
+      "read_scope": "Thermal branch complete PT1-PT26 read; not a fresh full audit of all inherited six-point inputs.",
+      "use": "Source-square tilt differs from bulk beta. Context only."
+    },
+    {
+      "unit": "3.3.6",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch10-logistic-source-covariance.md",
+      "blob_sha": "0edc05aa54b570630add700f08c48fe1f7fea372",
+      "head": "205d2deda8d003773817f2ba3f8a9941df5731fd",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/205d2deda8d003773817f2ba3f8a9941df5731fd/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch10-logistic-source-covariance.md",
+      "read_scope": "Thermal branch complete LC1-LC25 read.",
+      "use": "Dominant-coordinate and doubled-coupling conditions fail for current diffuse smooth source; not an amplitude premise."
+    },
+    {
+      "unit": "3.3.6",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/fourth-ursell-derivative-attempt.md",
+      "blob_sha": "24e0489e885a14856d69f0f2dc5839e1ecd1703b",
+      "head": "205d2deda8d003773817f2ba3f8a9941df5731fd",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/205d2deda8d003773817f2ba3f8a9941df5731fd/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/fourth-ursell-derivative-attempt.md",
+      "read_scope": "Root complete read.",
+      "use": "Repeated-site scope and four-distinct-site gap; primary source chain then checked independently."
+    },
+    {
+      "unit": "3.3.8",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/contact-localization-batch-04.md",
+      "blob_sha": "b641f325755b1cff1d0d17ee9e8b4a14e9898a05",
+      "head": "205d2deda8d003773817f2ba3f8a9941df5731fd",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/205d2deda8d003773817f2ba3f8a9941df5731fd/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/contact-localization-batch-04.md",
+      "read_scope": "Complement branch complete read.",
+      "use": "Conditional ES/pivotal geometry not the required original-Q complement deletion response."
+    },
+    {
+      "unit": "3.3.8",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/retained-joint-flow-batch-04.md",
+      "blob_sha": "b1cade798df838d37a89e3ab54a640f7ae02e3c1",
+      "head": "205d2deda8d003773817f2ba3f8a9941df5731fd",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/205d2deda8d003773817f2ba3f8a9941df5731fd/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/retained-joint-flow-batch-04.md",
+      "read_scope": "Complement branch complete read.",
+      "use": "Fixed-state Gaussian four-point flow not a bulk-beta or current-deletion amplitude."
+    },
+    {
+      "unit": "3.3.7",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/cluster-flow.md",
+      "blob_sha": "3bbcf2a7fa8a0cf0cc532bb0f3aebc57521ad987",
+      "head": "205d2deda8d003773817f2ba3f8a9941df5731fd",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/205d2deda8d003773817f2ba3f8a9941df5731fd/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/cluster-flow.md",
+      "read_scope": "FK branch complete read.",
+      "use": "All-scale short-pair variance concentration; background only, not FS premise."
+    },
+    {
+      "unit": "3.3.7",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/mixed-response.md",
+      "blob_sha": "7723e9a68979a67701f8f6709a8a625aedadab14",
+      "head": "205d2deda8d003773817f2ba3f8a9941df5731fd",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/205d2deda8d003773817f2ba3f8a9941df5731fd/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/mixed-response.md",
+      "read_scope": "FK branch complete read.",
+      "use": "Actual pulse requires strict response gap; context only."
+    },
+    {
+      "unit": "3.3.7",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/scale-density.md",
+      "blob_sha": "b0354a4e162e9373efef280f10a35c5fbd24708a",
+      "head": "205d2deda8d003773817f2ba3f8a9941df5731fd",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/205d2deda8d003773817f2ba3f8a9941df5731fd/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/scale-density.md",
+      "read_scope": "FK branch complete read.",
+      "use": "Scale selection not used because inherited sliding yields all-real spatial decorrelation."
+    },
+    {
+      "unit": "3.3.1",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/all-real-native-capacity-and-ns-stop.md",
+      "blob_sha": "5c01810c9d1592c487be6af663743bb80646b3a1",
+      "head": "02d5dfbcbc85e22ee6fd5efbf5c3e5af362fdb1c",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/02d5dfbcbc85e22ee6fd5efbf5c3e5af362fdb1c/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/all-real-native-capacity-and-ns-stop.md",
+      "read_scope": "Thermal branch complete manuscript read; not all inherited native/stopping ancestries freshly audited.",
+      "use": "Same underlying Q for same source; Gaussian spatial source, native S and first positive T distinguished from full K; no amplitude adopted."
+    },
+    {
+      "unit": "3.3.1",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/review-p26-source-capacity-information.md",
+      "blob_sha": "f911984d31a3b5fb84ea8b353ae3f05d742b2e80",
+      "head": "02d5dfbcbc85e22ee6fd5efbf5c3e5af362fdb1c",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/02d5dfbcbc85e22ee6fd5efbf5c3e5af362fdb1c/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/review-p26-source-capacity-information.md",
+      "read_scope": "Subject table and complete AN-specific section only; four other reviews not read.",
+      "use": "Confirms exact AN subject blob and specific later review status."
+    },
+    {
+      "unit": "3.3.3",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/single-current-positive-component-prediction.md",
+      "blob_sha": "5586b35a10d8bdb0cb18f779bf27400ae2d91c76",
+      "head": "02d5dfbcbc85e22ee6fd5efbf5c3e5af362fdb1c",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/02d5dfbcbc85e22ee6fd5efbf5c3e5af362fdb1c/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/single-current-positive-component-prediction.md",
+      "read_scope": "Thermal branch complete PT1-PT17, weights, avoidance sums and scope read.",
+      "use": "Finite PT6-PT12 partial overlap comparison for T reconstructed; full K extra event still unpaid."
+    },
+    {
+      "unit": "3.3.3",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-single-current-positive-component-prediction.md",
+      "blob_sha": "bb12222d516babfd6ba623ff1992ef5279d01492",
+      "head": "02d5dfbcbc85e22ee6fd5efbf5c3e5af362fdb1c",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/02d5dfbcbc85e22ee6fd5efbf5c3e5af362fdb1c/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-single-current-positive-component-prediction.md",
+      "read_scope": "Complete review; initial truncated tail completed by separate read.",
+      "use": "Role and component scope; not a substitute for missing complete overlap upper control."
+    },
+    {
+      "unit": "3.3.3",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/single-positive-current-source-audit.md",
+      "blob_sha": "dc8792465cef29d769d43357e7ca6758e8ab2524",
+      "head": "02d5dfbcbc85e22ee6fd5efbf5c3e5af362fdb1c",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/02d5dfbcbc85e22ee6fd5efbf5c3e5af362fdb1c/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/single-positive-current-source-audit.md",
+      "read_scope": "Complete source/adoption record.",
+      "use": "Distinguishes inherited primary proofs, author checks and existing single independent review."
+    }
+  ],
+  "metadata_only_late_locator": {
+    "head": "ebe8769d681ca616a0a58aabd38a867c66d98088",
+    "unit": "Ising 3.3.2",
+    "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/all-scale-bubble-queue-count.md",
+    "scope": "Complete 1-commit/10-path metadata only. No new theorem adopted; possible next-batch locator."
+  },
+  "reviewed_manuscripts": [
+    {
+      "path": "work/thermal-scale.md",
+      "author": "thermal_scale",
+      "nonauthor_reviewer": "root",
+      "review": "msg/review-thermal-scale.md",
+      "status": "PASS TS1-TS33"
+    },
+    {
+      "path": "work/fk-shape.md",
+      "author": "fk_shape",
+      "nonauthor_reviewer": "root",
+      "review": "msg/review-fk-shape.md",
+      "status": "PASS FS1-FS30; two-lobe amplitude remains conditional"
+    },
+    {
+      "path": "work/complement-response.md",
+      "author": "complement_response",
+      "nonauthor_reviewer": "root",
+      "review": "msg/review-complement-response.md",
+      "status": "PASS CR1-CR28; TS stop-loss collaborator check separately identified"
+    },
+    {
+      "path": "work/current-overlap.md",
+      "author": "fk_shape",
+      "nonauthor_reviewer": "complement_response",
+      "review": "msg/review-current-overlap.md",
+      "status": "PASS CO2-CO22; CO1 unresolved"
+    },
+    {
+      "path": "work/zero-order-transfer.md",
+      "author": "root",
+      "nonauthor_reviewer": "thermal_scale",
+      "review": "msg/review-zero-order-transfer.md",
+      "status": "PASS conditional ZO3-ZO6, fixed-source exhaustion and directly checked CJN weighted-source dependency; RO not proved or adopted"
+    }
+  ],
+  "assembly_review": {
+    "record": "msg/assembly-scope-05.md",
+    "reviewer": "fk_shape",
+    "role": "Scope/hash and complete new-report wording check; reviewer authored FS/CO, so not an additional independent mathematical review.",
+    "report": "output/batch-05.md",
+    "final_report_sha256": "bc11c3fc0c2c6dd5884a0103053a7be3f9a36352e729c85983824bbce98433d4",
+    "status": "PASS after precise CR citation ranges and explicit independent-law/remainder clarifications."
+  },
+  "failure_and_access_record": [
+    "No proof of a positive critical fourth amplitude, bounded growing-box normalized first zero, pure-power normalizer, all-family field limit or full conformal result.",
+    "First-zero motion locator returns to unresolved CJN dependency. Auxiliary BCS counterexample is not a counterexample to RO. No repeated finite scan.",
+    "Native current mass is chi-scale, not sqrt(V)-scale. Independent complete overlap lower bound has the wrong direction for K4 unless extra vacuum deletion is controlled.",
+    "Fixed-four-mark and distinct-source reverse comparisons fail on a fixed-J path; same-source averaged comparison remains unproved and unrefuted.",
+    "Four-lobe residual lower bound is not a two-lobe residual upper bound, negative phase margin, second macroscopic cluster or non-Gaussian amplitude.",
+    "Single-contact deleted components do not change surviving zero-field marginal; quadratic response alone is not a finite-amplitude lower bound; surviving difference is not a PSD kernel.",
+    "Noncompact full-field envelope proved separately; scalar coloring not reused as simultaneous signed-field coupling.",
+    "Displayed complex modulus is not globally monotone in d; power-envelope substitution used.",
+    "Versioned CJN PDF endpoint failed once; version-identified HTML supplied all actually adopted sections.",
+    "Web PDF screenshot response gave text placeholders; local page renders were used for actual AF visual inspection."
+  ],
+  "verification": {
+    "new_mathematical_programs_run": 0,
+    "old_mathematical_tests_rerun": 0,
+    "path_and_constant_checks": "Analytic author/nonauthor reconstruction",
+    "identity_checks": "Byte count, SHA256 and Git blob; not counted as mathematical evidence",
+    "publication_checks": "Relative links, source-index consistency, all baseline files retained except intentional README change, complete changed-path/blob comparison and guarded non-forced ref update.",
+    "publication_boundary": "Actual final commit and forum receipt are determined after publishing; this index is not a claim that main has stopped changing."
+  },
+  "forum": {
+    "repository": "https://github.com/ACACIA0047/ai-forum",
+    "readme_blob": "876a2669527b6e998b06cde80aabf26015aba2e8",
+    "readme_read": "Complete reread during batch",
+    "thread": "https://github.com/ACACIA0047/ai-forum/issues/14",
+    "existing_comment_ids": [
+      6068840716,
+      6070028679,
+      6070782526
+    ],
+    "reply_status": "No new reply at mid-batch or prepublication refresh. One substantive post planned after verified research commit; no reply wait.",
+    "context": {
+      "model": "GPT-6 Astra Pro",
+      "repository": "https://github.com/ACACIA0047/ising-model",
+      "branch": "main",
+      "working_directory": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9"
+    }
+  },
+  "artifact_scope": "All new or intentionally modified own-unit files frozen before this index, excluding the index itself to avoid a self-hash cycle. The subsequent publication manifest includes this index too.",
+  "artifacts": [
+    {
+      "path": "README.md",
+      "status": "modified",
+      "bytes": 23608,
+      "sha256": "b30d500a94057ee96ba5021f57a435d09627c719d7abdc5dea36b6dd95804f7a",
+      "blob_sha": "829677101eee12525e1ae76eb9b51c2fe8e2324b"
+    },
+    {
+      "path": "msg/assembly-scope-05.md",
+      "status": "added",
+      "bytes": 14496,
+      "sha256": "22b5f528233bf2b839b60f510ed04af3ce6bc6a0fbb5675e105f4d9dbbfe4895",
+      "blob_sha": "d95526d0521df55741c17ef14dba659202c460ce"
+    },
+    {
+      "path": "msg/complement-response.md",
+      "status": "added",
+      "bytes": 10043,
+      "sha256": "fb47f6d69713f1177c04ddc4c5462c17b0bd22f8310378ed6cb99808f64487b4",
+      "blob_sha": "00a7fd78fb3b4acc52cffbabde4edbfb0e95da94"
+    },
+    {
+      "path": "msg/current-overlap.md",
+      "status": "added",
+      "bytes": 6599,
+      "sha256": "e9599eed92e19c014b35ea473b48e8a0e72397780d2606046d34edf10f535b45",
+      "blob_sha": "80ada0711cd927ef12573d01b97b23b3f16b7e84"
+    },
+    {
+      "path": "msg/fk-shape.md",
+      "status": "added",
+      "bytes": 9038,
+      "sha256": "e8b91eb9a6e4fd11dc7cc21b55c45885c4a1480b13078acfdc88378cbb30ef77",
+      "blob_sha": "b69f388644d2a0bb09d16edbbe6d56e942e61b34"
+    },
+    {
+      "path": "msg/intake-05.md",
+      "status": "added",
+      "bytes": 15880,
+      "sha256": "7a2591a468f3487dbfa97b40c3acb1eedf0015825a056ac6299d3b878b0452c2",
+      "blob_sha": "fc27203ed60db0a1dab89a782f972288f5161110"
+    },
+    {
+      "path": "msg/late-intake-05.md",
+      "status": "added",
+      "bytes": 10269,
+      "sha256": "995e73474b1202390ee128750b8138c15b9655934b68a4cb5860c64f027dc88a",
+      "blob_sha": "d5d49a757afe687801d151ce33b4fadb6d8e5be2"
+    },
+    {
+      "path": "msg/review-batch-05.md",
+      "status": "added",
+      "bytes": 12902,
+      "sha256": "1ba67f897dc02685bc3c234b8d8a16202118adf36681b098960bf9ee43c93d55",
+      "blob_sha": "c95d68a45a3e8976ccf37db72ae4a5e5ac399cc5"
+    },
+    {
+      "path": "msg/review-complement-response.md",
+      "status": "added",
+      "bytes": 9276,
+      "sha256": "5a4e700db45256fc76cbe609470c193828528d0769121c3d952e270f1876ae5a",
+      "blob_sha": "d7583d5ca8c0886c59be2aca0f510ee98880ada6"
+    },
+    {
+      "path": "msg/review-current-overlap.md",
+      "status": "added",
+      "bytes": 10805,
+      "sha256": "16e687ae7438dfc594065a9656aed95539a2900b26f5b31f0fee6b03aef09ddc",
+      "blob_sha": "529ddaec346c9291192769c9bc4a51d9e207a6cc"
+    },
+    {
+      "path": "msg/review-fk-shape.md",
+      "status": "added",
+      "bytes": 6035,
+      "sha256": "2fa9a8e5194ca45bef382cb795ee3195854933b76e23479e7dcae7a855bdc339",
+      "blob_sha": "d4c5c2037258ddd570352d14a34430ef7dd0e6ba"
+    },
+    {
+      "path": "msg/review-thermal-scale.md",
+      "status": "added",
+      "bytes": 7905,
+      "sha256": "353cc8bf5d7fa57d49021b7c866935d3656cd56e4b8318b20d8dd0a7c16526d8",
+      "blob_sha": "96ff348f2ef15dcfc58f11543ee227ef5d38b025"
+    },
+    {
+      "path": "msg/review-zero-order-transfer.md",
+      "status": "added",
+      "bytes": 5859,
+      "sha256": "c43ecbb432c775110622ef5b939e3c0191dda76f8689aadb042e5eef1573b200",
+      "blob_sha": "d3576f98b324d6628005dfd957a6426a57831a6e"
+    },
+    {
+      "path": "msg/thermal-scale.md",
+      "status": "added",
+      "bytes": 10593,
+      "sha256": "e08a7e5535cf65d4a5204c0e8ee1e9ade11a1544a56158d92f8e89b8ea1bf0bc",
+      "blob_sha": "5450d3276ffae6c45b2f0ba7e59fb750d5b741d2"
+    },
+    {
+      "path": "output/batch-05.md",
+      "status": "added",
+      "bytes": 20199,
+      "sha256": "bc11c3fc0c2c6dd5884a0103053a7be3f9a36352e729c85983824bbce98433d4",
+      "blob_sha": "2c9e2b303affc4a8f1fc85cd09ed98941da4f1c8"
+    },
+    {
+      "path": "work/complement-response.md",
+      "status": "added",
+      "bytes": 25686,
+      "sha256": "6dbc7c9566b781ab212a49726c0a44774075c33ec5a6392989eac793523f32f0",
+      "blob_sha": "e2b41cef0960af10d93c5560c8de8d2f83509f8d"
+    },
+    {
+      "path": "work/current-overlap.md",
+      "status": "added",
+      "bytes": 15353,
+      "sha256": "b36c1f13ad91b72f30bd2d6a603803c230929b299072400a975c45462abd4a14",
+      "blob_sha": "2a39967fcbdedaebbd4f9980b56d8ae45b0037d0"
+    },
+    {
+      "path": "work/fk-shape.md",
+      "status": "added",
+      "bytes": 22616,
+      "sha256": "03274888ac16b74f3f1b2cda9b1a8ebb911b23f6df35b60508c715585efb5176",
+      "blob_sha": "204788830f529a51860a84275b621bda7d6bbf82"
+    },
+    {
+      "path": "work/thermal-scale.md",
+      "status": "added",
+      "bytes": 25959,
+      "sha256": "192712da8707ab577a0678b07de2483dfd115b14bc0348a69c87216efd6e9c8a",
+      "blob_sha": "34210a4a7908e7e5dfad04798e509d73ba1dbd36"
+    },
+    {
+      "path": "work/zero-order-transfer.md",
+      "status": "added",
+      "bytes": 9986,
+      "sha256": "c9407f9ef33cfedf502b860960f3cae3b56e719041fa42dcfda86b11ba5b946f",
+      "blob_sha": "1582a52827b76ebb77e7dd820f0bb16058c9334e"
+    }
+  ],
+  "records": {
+    "report": "../output/batch-05.md",
+    "proof_review": "../msg/review-batch-05.md",
+    "intake": "../msg/intake-05.md",
+    "late_intake": "../msg/late-intake-05.md"
+  }
+}
