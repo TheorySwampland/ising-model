@@ -1,0 +1,1850 @@
+{
+  "records": {
+    "annealed-plane-vacancy/source-identities.json": {
+      "bytes": 18768,
+      "LF": 366,
+      "sha256": "6ead22dd0343a83ae0ac21063c6e77db751fcaaca2e573f2b4c0bd48bc2edee7",
+      "git_blob": "d48eddb53d0f91c6e5d738499d294ed5161b2442",
+      "record": {
+        "unit": "Ising 3.3.3",
+        "candidate": "Annealed vacancy comparison and variance collapse (AV1–AV23?)",
+        "author": "/root/review_native_initial_cost",
+        "created_utc": "2026-10-08T09:24:42.971067+00:00",
+        "status": "Author final-body self-read complete. Pending complete nonauthor review. No original-goal or large-dose screen closure.",
+        "main_file": {
+          "path": "annealed-vacancy-comparison-and-variance-collapse.md",
+          "bytes": 19521,
+          "LF": 284,
+          "sha256": "cc4ae3857d85f2f73899bb1c0d3f52fcae1d228cc047e4160638e199e77ac213",
+          "git_blob": "31cb47edfdf4ea05de4e0b85e5af24fa2b186188",
+          "actual_read_scope": "Complete final manuscript body read back in this continuation; AV1–AV23? individually reconstructed. Two final prose edits (explicit negative fourth-cumulant operation and wording/spacing) were reread. No numerical or finite-graph test."
+        },
+        "author_roles": {
+          "new_derivation": "This author independently supplied normalized annealed-mask comparison, the two-spin site-vacancy representation and the fourth-moment variance identity before root requested the complete manuscript. AV mathematical derivation is author work, not an independent review.",
+          "root": "Root requested PS9? continuation and, after receiving the derivation, specified finite/infinite, normalization, coupling, zero-activity and source-scope checks. Root reports independently checking the same direction but supplied no new AV proof step before this freeze. Root is not the designated independent reviewer.",
+          "antecedents": "PS5b remains root's mathematical contribution to the frozen PS antecedent; PD roles and peer CLK/QT attribution remain unchanged. This does not make root an AV proof contributor by implication.",
+          "future_independent_review": "Current-six-degree continuation may review only after this author freeze; no pre-freeze mathematical intervention from that reviewer."
+        },
+        "sources": [
+          {
+            "label": "CLK",
+            "original_path": "review-collision-mass-laplace-quantile/sources/CLK.md",
+            "saved_path": "sources/CLK.md",
+            "bytes": 11241,
+            "LF": 303,
+            "sha256": "2a3c6eef0db2f492692cfa6b7361482433ebbaad7b013b422488c223f8add4f5",
+            "git_blob": "4b31d0e121b4678328a042b8ca4518afc62bb4b0",
+            "role": "Substantive finite theorem/proof input for AV13–15 and positive coefficient bounds.",
+            "actual_read_scope": "Fresh complete LF1–303 read in this continuation, including finite-group covering identity, normalized mixed-clock comparison, replica algebra and CLK16 for repeated physical labels. AV uses only the self-contained finite fourth-order comparison. The published upstream qualifications remain in force.",
+            "fresh_read_ranges_LF_inclusive": [
+              [
+                1,
+                303
+              ]
+            ],
+            "retained_prior_read_ranges_LF_inclusive": [
+              [
+                1,
+                303
+              ]
+            ],
+            "immutable_binding": {
+              "repository": "ACACIA0047/ising-model",
+              "commit": "29b0c25b8764898bb24a2923ecec48dee1841edc",
+              "repository_path": "research/critical-3d-ising-conformal-limit-defect/work/signed-energy-product.md",
+              "url": "https://github.com/ACACIA0047/ising-model/blob/29b0c25b8764898bb24a2923ecec48dee1841edc/research/critical-3d-ising-conformal-limit-defect/work/signed-energy-product.md",
+              "binding_scope": "Exact existing cached source and retained provenance ledger verified locally. No new remote fetch or publication-tree verification in this continuation."
+            }
+          },
+          {
+            "label": "CLKR",
+            "original_path": "review-collision-mass-laplace-quantile/sources/CLKR.md",
+            "saved_path": "sources/CLKR.md",
+            "bytes": 9803,
+            "LF": 163,
+            "sha256": "05986342cb7a4136782fc46922cd8bb50e5c240f15c409275679bab60f04f6b6",
+            "git_blob": "ea7d2b39e8d9b95ac7eef359b0dc595babf773ef",
+            "role": "Complete nonauthor review of the CLK input; not a substitute for reading its proof.",
+            "actual_read_scope": "Fresh complete LF1–163 review read in this continuation. Finite normalization, coincidences, arbitrary nonnegative comparison couplings and direct fourth-Ursell monotonicity checked against CLK.",
+            "fresh_read_ranges_LF_inclusive": [
+              [
+                1,
+                163
+              ]
+            ],
+            "retained_prior_read_ranges_LF_inclusive": [
+              [
+                1,
+                163
+              ]
+            ],
+            "immutable_binding": {
+              "repository": "ACACIA0047/ising-model",
+              "commit": "29b0c25b8764898bb24a2923ecec48dee1841edc",
+              "repository_path": "research/critical-3d-ising-conformal-limit-defect/msg/signed-energy-product-review.md",
+              "url": "https://github.com/ACACIA0047/ising-model/blob/29b0c25b8764898bb24a2923ecec48dee1841edc/research/critical-3d-ising-conformal-limit-defect/msg/signed-energy-product-review.md",
+              "binding_scope": "Exact existing cached source and retained provenance ledger verified locally. No new remote fetch or publication-tree verification in this continuation."
+            }
+          },
+          {
+            "label": "PD",
+            "original_path": "plane-deletion-screen/reflection-plane-erasure-deletion-bound.md",
+            "saved_path": "sources/PD-author-v1.md",
+            "bytes": 21075,
+            "LF": 234,
+            "sha256": "21009f2eaedaeb0dfb1f776bfa6b8f773dbf5118d13d4128b0e51cb32be8136a",
+            "git_blob": "da63455f3854053f7fbf344552f9f33e4a5aaa62",
+            "role": "Original independent plane flags, actual free-deletion screen, target geometry and same-SQ plane normalization interface.",
+            "actual_read_scope": "Retains the complete LF1–234 read in this same reader's immediately preceding PS continuation. No fresh complete reread is claimed here. Frozen author status and source attribution are preserved.",
+            "fresh_read_ranges_LF_inclusive": [],
+            "retained_prior_read_ranges_LF_inclusive": [
+              [
+                1,
+                234
+              ]
+            ]
+          },
+          {
+            "label": "PD-ledger",
+            "original_path": "plane-deletion-screen/source-identities.json",
+            "saved_path": "sources/PD-source-identities.json",
+            "bytes": 12951,
+            "LF": 192,
+            "sha256": "ab53d334cbdbf69881ec239f817dfe976bdc59ba53928e0e598b952db4d2c90d",
+            "git_blob": "3bdbb2430578fa9682560daefcd424b104a89a18",
+            "role": "Exact prior author/source identity record; metadata, not independent mathematical proof.",
+            "actual_read_scope": "Complete LF1–192 retained from preceding PS. In this continuation JSON was parsed for the exact QT binding; other authors' reading claims are not this reader's claims.",
+            "retained_prior_read_ranges_LF_inclusive": [
+              [
+                1,
+                192
+              ]
+            ]
+          },
+          {
+            "label": "PD-freeze",
+            "original_path": "plane-deletion-screen/frozen.json",
+            "saved_path": "sources/PD-frozen.json",
+            "bytes": 6426,
+            "LF": 161,
+            "sha256": "a17f106df704bbc601bbc54e7c2524030d2821cd7ee93f43a8c17320120e811e",
+            "git_blob": "ebe9690886492679ccf3741fd218ff1f9d669539",
+            "role": "Original frozen author receipt, kept unchanged.",
+            "actual_read_scope": "Complete LF1–161 retained from preceding PS; fresh byte rehash only.",
+            "fresh_read_ranges_LF_inclusive": [],
+            "retained_prior_read_ranges_LF_inclusive": [
+              [
+                1,
+                161
+              ]
+            ]
+          },
+          {
+            "label": "PS",
+            "original_path": "plane-screen-continuation/deletion-response-checkpoint.md",
+            "saved_path": "sources/PS-author-v1.md",
+            "bytes": 15408,
+            "LF": 162,
+            "sha256": "092cacdb76d4c894fab72ec895e36c65811a81a8d81b43c820782b78b7de6ccd",
+            "git_blob": "4fb1a166167e86ae5b460e264c0ca0a6001e8090",
+            "role": "Preceding cavity/deletion-response context and precise PS9? open budget. PS5b remains credited to root; AV does not use PS5b.",
+            "actual_read_scope": "Complete LF1–162 earlier author self-read by this same investigator, all actual-domain formulas reconstructed. This is retained authorship, not independent review. No fresh complete reread is claimed.",
+            "fresh_read_ranges_LF_inclusive": [],
+            "retained_prior_read_ranges_LF_inclusive": [
+              [
+                1,
+                162
+              ]
+            ]
+          },
+          {
+            "label": "PS-ledger",
+            "original_path": "plane-screen-continuation/source-identities.json",
+            "saved_path": "sources/PS-source-identities.json",
+            "bytes": 8868,
+            "LF": 149,
+            "sha256": "73bf31f5ccef574e47c7a3405662584da526a14b4474881c8ec0b12e77775011",
+            "git_blob": "442adb5c1ae8a1b992725dd78ebca9aedd10315c",
+            "role": "Prior exact identities and authorship/source scope record.",
+            "actual_read_scope": "Complete LF1–149 earlier self-read; fresh complete LF1–149 reread while preparing this ledger. Historical pending-review status remains unchanged.",
+            "fresh_read_ranges_LF_inclusive": [
+              [
+                1,
+                149
+              ]
+            ],
+            "retained_prior_read_ranges_LF_inclusive": [
+              [
+                1,
+                149
+              ]
+            ]
+          },
+          {
+            "label": "PS-freeze",
+            "original_path": "plane-screen-continuation/frozen.json",
+            "saved_path": "sources/PS-frozen.json",
+            "bytes": 3962,
+            "LF": 111,
+            "sha256": "5b81123e734a8cf552fffbd3cda92d77dc5bc6155ec37a25bd5a21188806bfad",
+            "git_blob": "66037f2ced5efc8deccb75bc664f2f5c99045a65",
+            "role": "Original PS freeze, kept unchanged.",
+            "actual_read_scope": "Complete LF1–111 earlier self-read; fresh byte rehash only.",
+            "fresh_read_ranges_LF_inclusive": [],
+            "retained_prior_read_ranges_LF_inclusive": [
+              [
+                1,
+                111
+              ]
+            ]
+          },
+          {
+            "label": "QT",
+            "original_path": "plane-deletion-screen/sources/sq-plane-trace-and-profile-height.md",
+            "saved_path": "sources/QT.md",
+            "bytes": 24214,
+            "LF": 374,
+            "sha256": "79a987113f69385d415e1429f2cf3e8f1be4fb0be5badd9f907be342e1a8e088",
+            "git_blob": "edeec517af62002f83b4e71ca8fd41cb6abe7e49",
+            "role": "Supporting same-SQ plane-trace/calibration context, with explicit partial scope.",
+            "actual_read_scope": "Fresh LF1–158 read during this AV continuation; LF230–374 actually read in preceding PS. LF159–229 and the complete QT review are not claimed as read here. PD's stated calibration interface is the direct AV premise; no whole QT/upstream proof audit is represented.",
+            "fresh_read_ranges_LF_inclusive": [
+              [
+                1,
+                158
+              ]
+            ],
+            "retained_prior_read_ranges_LF_inclusive": [
+              [
+                230,
+                374
+              ]
+            ],
+            "immutable_binding": {
+              "repository": "ACACIA0047/ising-model",
+              "commit": "d186c1416c8d4e45e91b3ba1ee0595b9aba3c2bf",
+              "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/sq-plane-trace-and-profile-height.md",
+              "url": "https://github.com/ACACIA0047/ising-model/blob/d186c1416c8d4e45e91b3ba1ee0595b9aba3c2bf/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/sq-plane-trace-and-profile-height.md",
+              "binding_scope": "Exact existing cached source and retained provenance ledger verified locally. No new remote fetch or publication-tree verification in this continuation."
+            }
+          },
+          {
+            "label": "UE",
+            "original_path": "root-unbounded-strength/all-strength-smooth-record-energy.md",
+            "saved_path": "sources/UE-author-v1.md",
+            "bytes": 15682,
+            "LF": 219,
+            "sha256": "2d1fa70cd5220fe5ad6510d72bb63d90a6f2fb78c6c25b89008951bea0c1b6b1",
+            "git_blob": "233c692a36eb826af8f9566d99e980b79a6a3951",
+            "role": "Original normalization only. No high-strength recovery theorem is used as an AV premise.",
+            "actual_read_scope": "Fresh LF1–38 read here, specifically the original Gaussian source, SQ list and delta=D/(2V^2). Retains the complete LF1–219 independent UE review by this same reader; no fresh whole-author reading is claimed.",
+            "fresh_read_ranges_LF_inclusive": [
+              [
+                1,
+                38
+              ]
+            ],
+            "retained_prior_read_ranges_LF_inclusive": [
+              [
+                1,
+                219
+              ]
+            ]
+          },
+          {
+            "label": "UE-ledger",
+            "original_path": "root-unbounded-strength/ue-source-identities.json",
+            "saved_path": "sources/UE-source-identities.json",
+            "bytes": 3007,
+            "LF": 57,
+            "sha256": "5bba1963c4cf2975079dc69e4cde2ec5f0a3a0482414f30a0e88759e93048db1",
+            "git_blob": "805cbaa9e050117a59cfdc5a3d4c0526c2ad3584",
+            "role": "Original UE source identity and contributor record.",
+            "actual_read_scope": "Complete LF1–57 retained from this reader's independent UE review; fresh parsing/byte verification only.",
+            "retained_prior_read_ranges_LF_inclusive": [
+              [
+                1,
+                57
+              ]
+            ]
+          },
+          {
+            "label": "UE-freeze",
+            "original_path": "root-unbounded-strength/ue-frozen-v1.json",
+            "saved_path": "sources/UE-frozen-v1.json",
+            "bytes": 710,
+            "LF": 18,
+            "sha256": "4394e06c2e46e4a476d1bfe27b9c38eef2c2af6ca8441d8d21c044feed6d2d92",
+            "git_blob": "5ab8fdbf2c239de6dca1ede12669e1c19ba2c6eb",
+            "role": "Exact original UE freeze and original-body normalization binding.",
+            "actual_read_scope": "Fresh complete LF1–18 read; previous complete independent-review read retained.",
+            "fresh_read_ranges_LF_inclusive": [
+              [
+                1,
+                18
+              ]
+            ],
+            "retained_prior_read_ranges_LF_inclusive": [
+              [
+                1,
+                18
+              ]
+            ]
+          },
+          {
+            "label": "UE-prior-review",
+            "original_path": "review-all-strength-energy-2/review-all-strength-smooth-record-energy.md",
+            "saved_path": "history/UE-review.md",
+            "bytes": 25190,
+            "LF": 254,
+            "sha256": "11ade916915bafb984a88054a568371eebc5443327bd0ff6f1dd16932db760d8",
+            "git_blob": "a828932e7c7b540cf5fef0470e794a6b748ad8d8",
+            "role": "Receipt for the actual prior complete UE reading and independent role; UE recovery is not a current proof input.",
+            "actual_read_scope": "Retained complete original LF1–254 independent review, written and read back by this reader before AV existed. No fresh full reread claimed.",
+            "fresh_read_ranges_LF_inclusive": [],
+            "retained_prior_read_ranges_LF_inclusive": [
+              [
+                1,
+                254
+              ]
+            ]
+          },
+          {
+            "label": "UE-prior-review-ledger",
+            "original_path": "review-all-strength-energy-2/source-identities.json",
+            "saved_path": "history/UE-review-source-identities.json",
+            "bytes": 10264,
+            "LF": 168,
+            "sha256": "6c9843bda594971c5509d201690f6fdbf4819651285b471ed400ab443f148084",
+            "git_blob": "5bfb01641606b9f44b7c7557f6ff05d69069d07c",
+            "role": "Exact earlier actual-reading record; not a new whole-chain audit.",
+            "actual_read_scope": "Retained complete LF1–168 ledger from the original independent UE review; fresh LF1–90 read here to check prior actual author/freezes/source scope.",
+            "fresh_read_ranges_LF_inclusive": [
+              [
+                1,
+                90
+              ]
+            ],
+            "retained_prior_read_ranges_LF_inclusive": [
+              [
+                1,
+                168
+              ]
+            ]
+          },
+          {
+            "label": "CLK-binding-ledger",
+            "original_path": "review-collision-mass-laplace-quantile/source-identities.json",
+            "saved_path": "history/LQ-source-identities.json",
+            "bytes": 43417,
+            "LF": 692,
+            "sha256": "2e9431dc4139ba3cb2ac00d260facb1071522f5c43b4928c0fadcea36755eda9",
+            "git_blob": "5bc89dbfcfe55f771a67f30b061f9f5b771e4e2d",
+            "role": "Existing immutable CLK/CLKR source binding. No LQ mass estimate is needed by AV.",
+            "actual_read_scope": "Retained complete original LF1–692 LQ source ledger created/read by this reader. Fresh JSON parsing of CLK/CLKR entries only. No fresh whole ledger or whole primary paper claim.",
+            "retained_prior_read_ranges_LF_inclusive": [
+              [
+                1,
+                692
+              ]
+            ]
+          }
+        ],
+        "source_scope_boundary": {
+          "fourth_order": "CLK16 is used as its self-contained finite all-physical-label theorem for arbitrary finite nonnegative pair couplings. No general-order cumulant sign/monotonicity premise, Shlosman full-proof claim, original Ginibre full-text inspection or signed-coupling differentiation is imported.",
+          "standard_input": "Standard finite GKS and its canonical free-exhaustion consequence are used at the stated interface, as in PD. No new complete original GKS/FKG paper audit is claimed.",
+          "primary_retrieval": "No new primary HTML/PDF or GitHub fetch in this continuation; no original-paper byte identities are fabricated. Exact cached canonical sources are supplied.",
+          "unused_context": "Earlier LQ plane-observer exploration failed to improve the proven constant 5*a0*F_f^*: no plane occupation positive quantile follows. LQ/OI current estimates, peer defect/slab fluctuation theorems and the separate N manuscript are not AV premises."
+        },
+        "normalization_and_limits": {
+          "partitions": "Zbar_U=2^(-|U|) sum exp H_U; spin0 reference and internal pair normalization retained.",
+          "distinct_mask_laws": "Independent Pi_alpha is not annealed hatPi_alpha; comparison uses the exact density R(B) and constant dose bracket alpha/K_L, alpha.",
+          "range": "AV2–AV8 and screen sandwich hold at all finite activities. Fourth-ferromagnetic statements require alpha*q_star<=1. At each fixed dose this holds on the eventual original SQ tail.",
+          "order": "Finite volume, finite observation window and finite source first; fixed R free/source limit; complete countable mask via summable q; then R along the original SQ list; only finally dose M to infinity.",
+          "original_delta": "delta_R=D_original(w_R)/(2*V_R^2). v_B uses original V_R, d_B uses original 2*V_R^2. Result Var_hat(v_B)<=2*delta_R/3.",
+          "not_resolved": "No control of the annealed mean tail, no independent-mask variance bound, no averaged loss contraction, no Gaussian Schur deletion, no native-law replacement, no proof of a Binder-vanishing subsequence or original conformal limit."
+        },
+        "publication_context": {
+          "PS_batch62_commit_reported_by_root": "371e58e61043b9df778fefb4162462d678b6e744",
+          "reported_time_utc": "2026-10-08 09:10:47 UTC",
+          "scope": "Root reports publication and full tree/main verification. This reader did not repeat that remote verification; AV uses exact earlier frozen PS bytes, preserving its historical status."
+        },
+        "preservation": "Only annealed-plane-vacancy/ written. All earlier freezes, other agents' manuscripts, repository files and peer units remain read-only. Source originals were rehashed and copies exactly matched."
+      }
+    },
+    "annealed-plane-vacancy/frozen.json": {
+      "bytes": 6194,
+      "LF": 162,
+      "sha256": "c5a755d6d40aedd9b014a034579cc010ac4efd0f2fee0ddac1c2944cc7488945",
+      "git_blob": "5cb043dbb4b5f17e18cf53103982984695c2bb1a",
+      "record": {
+        "unit": "Ising 3.3.3",
+        "candidate": "AV author v1",
+        "author": "/root/review_native_initial_cost",
+        "frozen_utc": "2026-10-08T09:25:19.976625+00:00",
+        "status": "Complete author manuscript and source ledger read back; AV1–AV23? analytically reconstructed by author; pending complete nonauthor review.",
+        "main": {
+          "path": "annealed-vacancy-comparison-and-variance-collapse.md",
+          "bytes": 19521,
+          "LF": 284,
+          "sha256": "cc4ae3857d85f2f73899bb1c0d3f52fcae1d228cc047e4160638e199e77ac213",
+          "git_blob": "31cb47edfdf4ea05de4e0b85e5af24fa2b186188"
+        },
+        "source_ledger": {
+          "path": "source-identities.json",
+          "bytes": 18768,
+          "LF": 366,
+          "sha256": "6ead22dd0343a83ae0ac21063c6e77db751fcaaca2e573f2b4c0bd48bc2edee7",
+          "git_blob": "d48eddb53d0f91c6e5d738499d294ed5161b2442"
+        },
+        "source_count": 15,
+        "canonical_artifact_count_excluding_this_receipt": 17,
+        "artifacts": [
+          {
+            "path": "annealed-vacancy-comparison-and-variance-collapse.md",
+            "bytes": 19521,
+            "LF": 284,
+            "sha256": "cc4ae3857d85f2f73899bb1c0d3f52fcae1d228cc047e4160638e199e77ac213",
+            "git_blob": "31cb47edfdf4ea05de4e0b85e5af24fa2b186188"
+          },
+          {
+            "path": "history/LQ-source-identities.json",
+            "bytes": 43417,
+            "LF": 692,
+            "sha256": "2e9431dc4139ba3cb2ac00d260facb1071522f5c43b4928c0fadcea36755eda9",
+            "git_blob": "5bc89dbfcfe55f771a67f30b061f9f5b771e4e2d"
+          },
+          {
+            "path": "history/UE-review-source-identities.json",
+            "bytes": 10264,
+            "LF": 168,
+            "sha256": "6c9843bda594971c5509d201690f6fdbf4819651285b471ed400ab443f148084",
+            "git_blob": "5bfb01641606b9f44b7c7557f6ff05d69069d07c"
+          },
+          {
+            "path": "history/UE-review.md",
+            "bytes": 25190,
+            "LF": 254,
+            "sha256": "11ade916915bafb984a88054a568371eebc5443327bd0ff6f1dd16932db760d8",
+            "git_blob": "a828932e7c7b540cf5fef0470e794a6b748ad8d8"
+          },
+          {
+            "path": "source-identities.json",
+            "bytes": 18768,
+            "LF": 366,
+            "sha256": "6ead22dd0343a83ae0ac21063c6e77db751fcaaca2e573f2b4c0bd48bc2edee7",
+            "git_blob": "d48eddb53d0f91c6e5d738499d294ed5161b2442"
+          },
+          {
+            "path": "sources/CLK.md",
+            "bytes": 11241,
+            "LF": 303,
+            "sha256": "2a3c6eef0db2f492692cfa6b7361482433ebbaad7b013b422488c223f8add4f5",
+            "git_blob": "4b31d0e121b4678328a042b8ca4518afc62bb4b0"
+          },
+          {
+            "path": "sources/CLKR.md",
+            "bytes": 9803,
+            "LF": 163,
+            "sha256": "05986342cb7a4136782fc46922cd8bb50e5c240f15c409275679bab60f04f6b6",
+            "git_blob": "ea7d2b39e8d9b95ac7eef359b0dc595babf773ef"
+          },
+          {
+            "path": "sources/PD-author-v1.md",
+            "bytes": 21075,
+            "LF": 234,
+            "sha256": "21009f2eaedaeb0dfb1f776bfa6b8f773dbf5118d13d4128b0e51cb32be8136a",
+            "git_blob": "da63455f3854053f7fbf344552f9f33e4a5aaa62"
+          },
+          {
+            "path": "sources/PD-frozen.json",
+            "bytes": 6426,
+            "LF": 161,
+            "sha256": "a17f106df704bbc601bbc54e7c2524030d2821cd7ee93f43a8c17320120e811e",
+            "git_blob": "ebe9690886492679ccf3741fd218ff1f9d669539"
+          },
+          {
+            "path": "sources/PD-source-identities.json",
+            "bytes": 12951,
+            "LF": 192,
+            "sha256": "ab53d334cbdbf69881ec239f817dfe976bdc59ba53928e0e598b952db4d2c90d",
+            "git_blob": "3bdbb2430578fa9682560daefcd424b104a89a18"
+          },
+          {
+            "path": "sources/PS-author-v1.md",
+            "bytes": 15408,
+            "LF": 162,
+            "sha256": "092cacdb76d4c894fab72ec895e36c65811a81a8d81b43c820782b78b7de6ccd",
+            "git_blob": "4fb1a166167e86ae5b460e264c0ca0a6001e8090"
+          },
+          {
+            "path": "sources/PS-frozen.json",
+            "bytes": 3962,
+            "LF": 111,
+            "sha256": "5b81123e734a8cf552fffbd3cda92d77dc5bc6155ec37a25bd5a21188806bfad",
+            "git_blob": "66037f2ced5efc8deccb75bc664f2f5c99045a65"
+          },
+          {
+            "path": "sources/PS-source-identities.json",
+            "bytes": 8868,
+            "LF": 149,
+            "sha256": "73bf31f5ccef574e47c7a3405662584da526a14b4474881c8ec0b12e77775011",
+            "git_blob": "442adb5c1ae8a1b992725dd78ebca9aedd10315c"
+          },
+          {
+            "path": "sources/QT.md",
+            "bytes": 24214,
+            "LF": 374,
+            "sha256": "79a987113f69385d415e1429f2cf3e8f1be4fb0be5badd9f907be342e1a8e088",
+            "git_blob": "edeec517af62002f83b4e71ca8fd41cb6abe7e49"
+          },
+          {
+            "path": "sources/UE-author-v1.md",
+            "bytes": 15682,
+            "LF": 219,
+            "sha256": "2d1fa70cd5220fe5ad6510d72bb63d90a6f2fb78c6c25b89008951bea0c1b6b1",
+            "git_blob": "233c692a36eb826af8f9566d99e980b79a6a3951"
+          },
+          {
+            "path": "sources/UE-frozen-v1.json",
+            "bytes": 710,
+            "LF": 18,
+            "sha256": "4394e06c2e46e4a476d1bfe27b9c38eef2c2af6ca8441d8d21c044feed6d2d92",
+            "git_blob": "5ab8fdbf2c239de6dca1ede12669e1c19ba2c6eb"
+          },
+          {
+            "path": "sources/UE-source-identities.json",
+            "bytes": 3007,
+            "LF": 57,
+            "sha256": "5bba1963c4cf2975079dc69e4cde2ec5f0a3a0482414f30a0e88759e93048db1",
+            "git_blob": "805cbaa9e050117a59cfdc5a3d4c0526c2ad3584"
+          }
+        ],
+        "checks": {
+          "all_source_originals_and_copies_match": true,
+          "all_AV_labels_once_in_order": true,
+          "control_bytes": 0,
+          "main_body_self_read_LF": [
+            1,
+            284
+          ],
+          "ledger_self_read_LF": [
+            1,
+            366
+          ],
+          "numerical_tests_performed": false
+        },
+        "roles": "AV proof is author work. Root supplied required-check scope after the author's derivation and is not the designated independent reviewer. Current continuation has not intervened before freeze. Previous PD/PS/source credits stay intact.",
+        "scope": "Exact independent/annealed constant-dose sandwich; pair-ferromagnetic representation for alpha*q_star<=1; annealed variance collapse conditional on original delta_R→0, using delta_R=D/(2V_R²). Mean-tail recovery and original conformal-limit goal remain open.",
+        "preservation": "No modification of earlier freezes, peer units, repository, or any original source; only this new author directory was written.",
+        "receipt_rule": "This top-level receipt excludes its own byte identity. Every listed artifact, including copied earlier freeze JSON files, is frozen. Future substantive change requires a new version, never rewriting v1."
+      }
+    },
+    "review-annealed-plane-vacancy/source-identities.json": {
+      "bytes": 22612,
+      "LF": 476,
+      "sha256": "d1fd3100c92d7befdd1f6c6a5ec06e705768571f95e11b93e98483fbf7eb23f9",
+      "git_blob": "169ab202d09f3f9da135dd2b1b6ed2019cbfff0e",
+      "record": {
+        "unit": "Ising 3.3.3",
+        "reviewer": "/root/current_six_degree_continuation",
+        "date_utc": "2026-10-08",
+        "status": "Complete independent nonauthor PASS, AV1-AV23?, no required mathematical revision.",
+        "independence": "This reviewer did not read or participate in the AV derivation before author freeze 2026-10-08T09:25:19.976625+00:00. Earlier independent PD/PS reviews do not create AV authorship. Author ledger credits new AV proof solely to review_native_initial_cost, with root supplying later requested-check scope.",
+        "review": {
+          "path": "review-annealed-plane-vacancy/review-annealed-vacancy-comparison-and-variance-collapse.md",
+          "bytes": 16736,
+          "LF": 148,
+          "sha256": "550df1092d96740f5888693a5fd16684d841d06a62bf555c7f558c369aaae445",
+          "git_blob": "d2ac112405273821b288c588bef7ae70102a2c5c"
+        },
+        "reviewed_author_objects": [
+          {
+            "path": "annealed-plane-vacancy/annealed-vacancy-comparison-and-variance-collapse.md",
+            "bytes": 19521,
+            "LF": 284,
+            "sha256": "cc4ae3857d85f2f73899bb1c0d3f52fcae1d228cc047e4160638e199e77ac213",
+            "git_blob": "31cb47edfdf4ea05de4e0b85e5af24fa2b186188",
+            "reviewer_read_scope": "Complete LF1-284 read; every AV1-23? formula independently reconstructed."
+          },
+          {
+            "path": "annealed-plane-vacancy/source-identities.json",
+            "bytes": 18768,
+            "LF": 366,
+            "sha256": "6ead22dd0343a83ae0ac21063c6e77db751fcaaca2e573f2b4c0bd48bc2edee7",
+            "git_blob": "d48eddb53d0f91c6e5d738499d294ed5161b2442",
+            "reviewer_read_scope": "Complete LF1-366 read, including author roles and actual source qualifications."
+          },
+          {
+            "path": "annealed-plane-vacancy/frozen.json",
+            "bytes": 6194,
+            "LF": 162,
+            "sha256": "c5a755d6d40aedd9b014a034579cc010ac4efd0f2fee0ddac1c2944cc7488945",
+            "git_blob": "5cb043dbb4b5f17e18cf53103982984695c2bb1a",
+            "reviewer_read_scope": "Complete LF1-162 read. All 17 bound author artifacts and all 15 source originals/copies reverified."
+          }
+        ],
+        "sources": [
+          {
+            "label": "CLK",
+            "copy": {
+              "path": "annealed-plane-vacancy/sources/CLK.md",
+              "bytes": 11241,
+              "LF": 303,
+              "sha256": "2a3c6eef0db2f492692cfa6b7361482433ebbaad7b013b422488c223f8add4f5",
+              "git_blob": "4b31d0e121b4678328a042b8ca4518afc62bb4b0"
+            },
+            "declared_original": {
+              "path": "review-collision-mass-laplace-quantile/sources/CLK.md",
+              "bytes": 11241,
+              "LF": 303,
+              "sha256": "2a3c6eef0db2f492692cfa6b7361482433ebbaad7b013b422488c223f8add4f5",
+              "git_blob": "4b31d0e121b4678328a042b8ca4518afc62bb4b0"
+            },
+            "copy_original_equality_verified": true,
+            "reviewer_read_scope": "Fresh full body read and finite normalized clock comparison through CLK16 independently reconstructed; later phase/signed thermodynamic sources are not AV premises.",
+            "fresh_read_ranges_LF_inclusive": [
+              [
+                1,
+                303
+              ]
+            ],
+            "retained_prior_complete_ranges_LF_inclusive": [],
+            "cached_immutable_binding": {
+              "repository": "ACACIA0047/ising-model",
+              "commit": "29b0c25b8764898bb24a2923ecec48dee1841edc",
+              "repository_path": "research/critical-3d-ising-conformal-limit-defect/work/signed-energy-product.md",
+              "url": "https://github.com/ACACIA0047/ising-model/blob/29b0c25b8764898bb24a2923ecec48dee1841edc/research/critical-3d-ising-conformal-limit-defect/work/signed-energy-product.md",
+              "binding_scope": "Exact existing cached source and retained provenance ledger verified locally. No new remote fetch or publication-tree verification in this continuation."
+            }
+          },
+          {
+            "label": "CLKR",
+            "copy": {
+              "path": "annealed-plane-vacancy/sources/CLKR.md",
+              "bytes": 9803,
+              "LF": 163,
+              "sha256": "05986342cb7a4136782fc46922cd8bb50e5c240f15c409275679bab60f04f6b6",
+              "git_blob": "ea7d2b39e8d9b95ac7eef359b0dc595babf773ef"
+            },
+            "declared_original": {
+              "path": "review-collision-mass-laplace-quantile/sources/CLKR.md",
+              "bytes": 9803,
+              "LF": 163,
+              "sha256": "05986342cb7a4136782fc46922cd8bb50e5c240f15c409275679bab60f04f6b6",
+              "git_blob": "ea7d2b39e8d9b95ac7eef359b0dc595babf773ef"
+            },
+            "copy_original_equality_verified": true,
+            "reviewer_read_scope": "Fresh complete existing nonauthor review read; direct CLK proof reconstructed separately.",
+            "fresh_read_ranges_LF_inclusive": [
+              [
+                1,
+                163
+              ]
+            ],
+            "retained_prior_complete_ranges_LF_inclusive": [],
+            "cached_immutable_binding": {
+              "repository": "ACACIA0047/ising-model",
+              "commit": "29b0c25b8764898bb24a2923ecec48dee1841edc",
+              "repository_path": "research/critical-3d-ising-conformal-limit-defect/msg/signed-energy-product-review.md",
+              "url": "https://github.com/ACACIA0047/ising-model/blob/29b0c25b8764898bb24a2923ecec48dee1841edc/research/critical-3d-ising-conformal-limit-defect/msg/signed-energy-product-review.md",
+              "binding_scope": "Exact existing cached source and retained provenance ledger verified locally. No new remote fetch or publication-tree verification in this continuation."
+            }
+          },
+          {
+            "label": "PD",
+            "copy": {
+              "path": "annealed-plane-vacancy/sources/PD-author-v1.md",
+              "bytes": 21075,
+              "LF": 234,
+              "sha256": "21009f2eaedaeb0dfb1f776bfa6b8f773dbf5118d13d4128b0e51cb32be8136a",
+              "git_blob": "da63455f3854053f7fbf344552f9f33e4a5aaa62"
+            },
+            "declared_original": {
+              "path": "plane-deletion-screen/reflection-plane-erasure-deletion-bound.md",
+              "bytes": 21075,
+              "LF": 234,
+              "sha256": "21009f2eaedaeb0dfb1f776bfa6b8f773dbf5118d13d4128b0e51cb32be8136a",
+              "git_blob": "da63455f3854053f7fbf344552f9f33e4a5aaa62"
+            },
+            "copy_original_equality_verified": true,
+            "reviewer_read_scope": "Fresh complete body reread, in addition to prior complete independent review by this reviewer. Combined tool truncation repaired by a separate LF216-234 read. Direct AV use is PD16-17 plane calibration and the exact independent mask/screen.",
+            "fresh_read_ranges_LF_inclusive": [
+              [
+                1,
+                234
+              ]
+            ],
+            "retained_prior_complete_ranges_LF_inclusive": [
+              [
+                1,
+                234
+              ]
+            ]
+          },
+          {
+            "label": "PD-ledger",
+            "copy": {
+              "path": "annealed-plane-vacancy/sources/PD-source-identities.json",
+              "bytes": 12951,
+              "LF": 192,
+              "sha256": "ab53d334cbdbf69881ec239f817dfe976bdc59ba53928e0e598b952db4d2c90d",
+              "git_blob": "3bdbb2430578fa9682560daefcd424b104a89a18"
+            },
+            "declared_original": {
+              "path": "plane-deletion-screen/source-identities.json",
+              "bytes": 12951,
+              "LF": 192,
+              "sha256": "ab53d334cbdbf69881ec239f817dfe976bdc59ba53928e0e598b952db4d2c90d",
+              "git_blob": "3bdbb2430578fa9682560daefcd424b104a89a18"
+            },
+            "copy_original_equality_verified": true,
+            "reviewer_read_scope": "Exact prior provenance rehashed and copied-source identity matched; not freshly read as a complete ledger in this AV review.",
+            "fresh_read_ranges_LF_inclusive": [],
+            "retained_prior_complete_ranges_LF_inclusive": []
+          },
+          {
+            "label": "PD-freeze",
+            "copy": {
+              "path": "annealed-plane-vacancy/sources/PD-frozen.json",
+              "bytes": 6426,
+              "LF": 161,
+              "sha256": "a17f106df704bbc601bbc54e7c2524030d2821cd7ee93f43a8c17320120e811e",
+              "git_blob": "ebe9690886492679ccf3741fd218ff1f9d669539"
+            },
+            "declared_original": {
+              "path": "plane-deletion-screen/frozen.json",
+              "bytes": 6426,
+              "LF": 161,
+              "sha256": "a17f106df704bbc601bbc54e7c2524030d2821cd7ee93f43a8c17320120e811e",
+              "git_blob": "ebe9690886492679ccf3741fd218ff1f9d669539"
+            },
+            "copy_original_equality_verified": true,
+            "reviewer_read_scope": "Exact prior freeze rehashed and copied-source identity matched; no fresh full-body reading claim in this AV review.",
+            "fresh_read_ranges_LF_inclusive": [],
+            "retained_prior_complete_ranges_LF_inclusive": []
+          },
+          {
+            "label": "PS",
+            "copy": {
+              "path": "annealed-plane-vacancy/sources/PS-author-v1.md",
+              "bytes": 15408,
+              "LF": 162,
+              "sha256": "092cacdb76d4c894fab72ec895e36c65811a81a8d81b43c820782b78b7de6ccd",
+              "git_blob": "4fb1a166167e86ae5b460e264c0ca0a6001e8090"
+            },
+            "declared_original": {
+              "path": "plane-screen-continuation/deletion-response-checkpoint.md",
+              "bytes": 15408,
+              "LF": 162,
+              "sha256": "092cacdb76d4c894fab72ec895e36c65811a81a8d81b43c820782b78b7de6ccd",
+              "git_blob": "4fb1a166167e86ae5b460e264c0ca0a6001e8090"
+            },
+            "copy_original_equality_verified": true,
+            "reviewer_read_scope": "This reviewer previously completely independently audited PS. Here retained context only; no fresh full reread, and PS5b is not an AV premise.",
+            "fresh_read_ranges_LF_inclusive": [],
+            "retained_prior_complete_ranges_LF_inclusive": [
+              [
+                1,
+                162
+              ]
+            ]
+          },
+          {
+            "label": "PS-ledger",
+            "copy": {
+              "path": "annealed-plane-vacancy/sources/PS-source-identities.json",
+              "bytes": 8868,
+              "LF": 149,
+              "sha256": "73bf31f5ccef574e47c7a3405662584da526a14b4474881c8ec0b12e77775011",
+              "git_blob": "442adb5c1ae8a1b992725dd78ebca9aedd10315c"
+            },
+            "declared_original": {
+              "path": "plane-screen-continuation/source-identities.json",
+              "bytes": 8868,
+              "LF": 149,
+              "sha256": "73bf31f5ccef574e47c7a3405662584da526a14b4474881c8ec0b12e77775011",
+              "git_blob": "442adb5c1ae8a1b992725dd78ebca9aedd10315c"
+            },
+            "copy_original_equality_verified": true,
+            "reviewer_read_scope": "Fresh identity/equality check only in this review; no new complete ledger read claimed.",
+            "fresh_read_ranges_LF_inclusive": [],
+            "retained_prior_complete_ranges_LF_inclusive": []
+          },
+          {
+            "label": "PS-freeze",
+            "copy": {
+              "path": "annealed-plane-vacancy/sources/PS-frozen.json",
+              "bytes": 3962,
+              "LF": 111,
+              "sha256": "5b81123e734a8cf552fffbd3cda92d77dc5bc6155ec37a25bd5a21188806bfad",
+              "git_blob": "66037f2ced5efc8deccb75bc664f2f5c99045a65"
+            },
+            "declared_original": {
+              "path": "plane-screen-continuation/frozen.json",
+              "bytes": 3962,
+              "LF": 111,
+              "sha256": "5b81123e734a8cf552fffbd3cda92d77dc5bc6155ec37a25bd5a21188806bfad",
+              "git_blob": "66037f2ced5efc8deccb75bc664f2f5c99045a65"
+            },
+            "copy_original_equality_verified": true,
+            "reviewer_read_scope": "Fresh identity/equality check only in this review; no new complete freeze read claimed.",
+            "fresh_read_ranges_LF_inclusive": [],
+            "retained_prior_complete_ranges_LF_inclusive": []
+          },
+          {
+            "label": "QT",
+            "copy": {
+              "path": "annealed-plane-vacancy/sources/QT.md",
+              "bytes": 24214,
+              "LF": 374,
+              "sha256": "79a987113f69385d415e1429f2cf3e8f1be4fb0be5badd9f907be342e1a8e088",
+              "git_blob": "edeec517af62002f83b4e71ca8fd41cb6abe7e49"
+            },
+            "declared_original": {
+              "path": "plane-deletion-screen/sources/sq-plane-trace-and-profile-height.md",
+              "bytes": 24214,
+              "LF": 374,
+              "sha256": "79a987113f69385d415e1429f2cf3e8f1be4fb0be5badd9f907be342e1a8e088",
+              "git_blob": "edeec517af62002f83b4e71ca8fd41cb6abe7e49"
+            },
+            "copy_original_equality_verified": true,
+            "reviewer_read_scope": "Fresh LF1-158 and LF230-374 read. LF159-229, complete QT review and upstream primary chain are not claimed freshly read. AV calibration uses PD, and trace passage is not a new AV premise.",
+            "fresh_read_ranges_LF_inclusive": [
+              [
+                1,
+                158
+              ],
+              [
+                230,
+                374
+              ]
+            ],
+            "retained_prior_complete_ranges_LF_inclusive": [],
+            "cached_immutable_binding": {
+              "repository": "ACACIA0047/ising-model",
+              "commit": "d186c1416c8d4e45e91b3ba1ee0595b9aba3c2bf",
+              "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/sq-plane-trace-and-profile-height.md",
+              "url": "https://github.com/ACACIA0047/ising-model/blob/d186c1416c8d4e45e91b3ba1ee0595b9aba3c2bf/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/sq-plane-trace-and-profile-height.md",
+              "binding_scope": "Exact existing cached source and retained provenance ledger verified locally. No new remote fetch or publication-tree verification in this continuation."
+            }
+          },
+          {
+            "label": "UE",
+            "copy": {
+              "path": "annealed-plane-vacancy/sources/UE-author-v1.md",
+              "bytes": 15682,
+              "LF": 219,
+              "sha256": "2d1fa70cd5220fe5ad6510d72bb63d90a6f2fb78c6c25b89008951bea0c1b6b1",
+              "git_blob": "233c692a36eb826af8f9566d99e980b79a6a3951"
+            },
+            "declared_original": {
+              "path": "root-unbounded-strength/all-strength-smooth-record-energy.md",
+              "bytes": 15682,
+              "LF": 219,
+              "sha256": "2d1fa70cd5220fe5ad6510d72bb63d90a6f2fb78c6c25b89008951bea0c1b6b1",
+              "git_blob": "233c692a36eb826af8f9566d99e980b79a6a3951"
+            },
+            "copy_original_equality_verified": true,
+            "reviewer_read_scope": "Fresh LF1-38 read, with beginning repaired in separate output; only source/SQ/delta normalization is used. No full UE review or high-strength recovery input is claimed here.",
+            "fresh_read_ranges_LF_inclusive": [
+              [
+                1,
+                38
+              ]
+            ],
+            "retained_prior_complete_ranges_LF_inclusive": []
+          },
+          {
+            "label": "UE-ledger",
+            "copy": {
+              "path": "annealed-plane-vacancy/sources/UE-source-identities.json",
+              "bytes": 3007,
+              "LF": 57,
+              "sha256": "5bba1963c4cf2975079dc69e4cde2ec5f0a3a0482414f30a0e88759e93048db1",
+              "git_blob": "805cbaa9e050117a59cfdc5a3d4c0526c2ad3584"
+            },
+            "declared_original": {
+              "path": "root-unbounded-strength/ue-source-identities.json",
+              "bytes": 3007,
+              "LF": 57,
+              "sha256": "5bba1963c4cf2975079dc69e4cde2ec5f0a3a0482414f30a0e88759e93048db1",
+              "git_blob": "805cbaa9e050117a59cfdc5a3d4c0526c2ad3584"
+            },
+            "copy_original_equality_verified": true,
+            "reviewer_read_scope": "Identity/equality only; author investigator historical-reading claims are not attributed to this reviewer.",
+            "fresh_read_ranges_LF_inclusive": [],
+            "retained_prior_complete_ranges_LF_inclusive": []
+          },
+          {
+            "label": "UE-freeze",
+            "copy": {
+              "path": "annealed-plane-vacancy/sources/UE-frozen-v1.json",
+              "bytes": 710,
+              "LF": 18,
+              "sha256": "4394e06c2e46e4a476d1bfe27b9c38eef2c2af6ca8441d8d21c044feed6d2d92",
+              "git_blob": "5ab8fdbf2c239de6dca1ede12669e1c19ba2c6eb"
+            },
+            "declared_original": {
+              "path": "root-unbounded-strength/ue-frozen-v1.json",
+              "bytes": 710,
+              "LF": 18,
+              "sha256": "4394e06c2e46e4a476d1bfe27b9c38eef2c2af6ca8441d8d21c044feed6d2d92",
+              "git_blob": "5ab8fdbf2c239de6dca1ede12669e1c19ba2c6eb"
+            },
+            "copy_original_equality_verified": true,
+            "reviewer_read_scope": "Identity/equality only; no new complete reading claim.",
+            "fresh_read_ranges_LF_inclusive": [],
+            "retained_prior_complete_ranges_LF_inclusive": []
+          },
+          {
+            "label": "UE-prior-review",
+            "copy": {
+              "path": "annealed-plane-vacancy/history/UE-review.md",
+              "bytes": 25190,
+              "LF": 254,
+              "sha256": "11ade916915bafb984a88054a568371eebc5443327bd0ff6f1dd16932db760d8",
+              "git_blob": "a828932e7c7b540cf5fef0470e794a6b748ad8d8"
+            },
+            "declared_original": {
+              "path": "review-all-strength-energy-2/review-all-strength-smooth-record-energy.md",
+              "bytes": 25190,
+              "LF": 254,
+              "sha256": "11ade916915bafb984a88054a568371eebc5443327bd0ff6f1dd16932db760d8",
+              "git_blob": "a828932e7c7b540cf5fef0470e794a6b748ad8d8"
+            },
+            "copy_original_equality_verified": true,
+            "reviewer_read_scope": "This is the AV author investigator previous UE review, not this reviewer own prior review. Byte/equality verification only; no fresh full reading or new independent vote.",
+            "fresh_read_ranges_LF_inclusive": [],
+            "retained_prior_complete_ranges_LF_inclusive": []
+          },
+          {
+            "label": "UE-prior-review-ledger",
+            "copy": {
+              "path": "annealed-plane-vacancy/history/UE-review-source-identities.json",
+              "bytes": 10264,
+              "LF": 168,
+              "sha256": "6c9843bda594971c5509d201690f6fdbf4819651285b471ed400ab443f148084",
+              "git_blob": "5bfb01641606b9f44b7c7557f6ff05d69069d07c"
+            },
+            "declared_original": {
+              "path": "review-all-strength-energy-2/source-identities.json",
+              "bytes": 10264,
+              "LF": 168,
+              "sha256": "6c9843bda594971c5509d201690f6fdbf4819651285b471ed400ab443f148084",
+              "git_blob": "5bfb01641606b9f44b7c7557f6ff05d69069d07c"
+            },
+            "copy_original_equality_verified": true,
+            "reviewer_read_scope": "AV author investigator historical ledger, byte/equality verification only; no fresh full reading.",
+            "fresh_read_ranges_LF_inclusive": [],
+            "retained_prior_complete_ranges_LF_inclusive": []
+          },
+          {
+            "label": "CLK-binding-ledger",
+            "copy": {
+              "path": "annealed-plane-vacancy/history/LQ-source-identities.json",
+              "bytes": 43417,
+              "LF": 692,
+              "sha256": "2e9431dc4139ba3cb2ac00d260facb1071522f5c43b4928c0fadcea36755eda9",
+              "git_blob": "5bc89dbfcfe55f771a67f30b061f9f5b771e4e2d"
+            },
+            "declared_original": {
+              "path": "review-collision-mass-laplace-quantile/source-identities.json",
+              "bytes": 43417,
+              "LF": 692,
+              "sha256": "2e9431dc4139ba3cb2ac00d260facb1071522f5c43b4928c0fadcea36755eda9",
+              "git_blob": "5bc89dbfcfe55f771a67f30b061f9f5b771e4e2d"
+            },
+            "copy_original_equality_verified": true,
+            "reviewer_read_scope": "Parsed and fully read the two exact CLK/CLKR source entries only; whole 692-LF ledger is not freshly read or treated as this reviewer own work.",
+            "fresh_read_ranges_LF_inclusive": [],
+            "retained_prior_complete_ranges_LF_inclusive": [],
+            "fresh_json_entries_read": [
+              "sources entry label CLK",
+              "sources entry label CLKR"
+            ]
+          }
+        ],
+        "prior_reviewer_receipts": [
+          {
+            "path": "review-reflection-plane-deletion/review-reflection-plane-erasure-deletion-bound.md",
+            "bytes": 22734,
+            "LF": 285,
+            "sha256": "2a2d61c36d93495fd0b07a37b68e93c7762abc94a34bf9549d00f03c07810b28",
+            "git_blob": "ac2fc2c20dc3c3a53e7b473828ca4fe122d62f36",
+            "scope": "Own complete prior independent PD review, retained; rehash only here, not an additional review vote."
+          },
+          {
+            "path": "review-plane-deletion-response/review-deletion-response-checkpoint.md",
+            "bytes": 10203,
+            "LF": 139,
+            "sha256": "e1ad1179dc4932cab6b51b837b93b9aeb12418dc87f43405605116adf2158c54",
+            "git_blob": "d0380235ec7e6f9d40f9c2d6fc60680e92c447ca",
+            "scope": "Own complete prior independent PS review, retained; rehash only here, not an AV proof prerequisite or additional vote."
+          }
+        ],
+        "verification": {
+          "author_frozen_artifacts_reverified": 17,
+          "author_source_original_copy_pairs_reverified": 15,
+          "author_top_level_freeze_reverified_separately": true,
+          "numerical_tests": false,
+          "original_author_or_source_mutations": false,
+          "review_body_complete_readback": true
+        },
+        "substantive_audit": [
+          "AV1-6: normalized one-site cavity factor, all-other flag odds, sequential common-uniform stochastic sandwich, exact direction of free covariance comparison for nonnegative coefficients.",
+          "AV7-11: exact three-valued reference and annealed conditional free-domain law; internal minus-log-r over 2, four J/4 or two J/2 physical edges, source f/2 at pairs, r=0 and r=1 endpoints.",
+          "AV12-15: self-contained normalized clock comparison for arbitrary finite comparison couplings and physical repeated labels; positive-source fourth deficit bound and finite internal-coupling alignment limit; exact mixed fourth-moment variance identity.",
+          "AV16-17: fixed R canonical free-hole passage, ell1 source tails, eventual stabilization of independent finite vacancy sets, positive annealed normalizer, TV of full masks and mixtures with common deleted-free-state kernels; no full-spin finite-volume TV claim.",
+          "AV18-21: original delta=D/(2V^2), correct 2/3 variance constant; all alpha<=A eventual SQ ferromagnetic range; reflected strict-halfspace disjoint sources and correct 3 C^4 delta/2 cross-covariance variance.",
+          "AV22-23?: exact all-dose independent/annealed sandwich and scale-first zero-tail equivalence. No high-dose annealed mean estimate, independent-mask concentration or conformal conclusion."
+        ],
+        "read_scope_boundary": {
+          "fresh_full_bodies": [
+            "AV author 284 LF",
+            "AV source ledger 366 LF",
+            "AV freeze 162 LF",
+            "CLK 303 LF",
+            "CLKR 163 LF",
+            "PD 234 LF"
+          ],
+          "partial_fresh_bodies": [
+            "QT LF1-158 and 230-374",
+            "UE LF1-38",
+            "LQ source ledger exact CLK and CLKR entries"
+          ],
+          "repaired_tool_elision": "Combined output elided end of PD and beginning of UE; separately read PD216-234 and UE1-38 in full.",
+          "standard_input": "Standard zero-field finite GKS and canonical free exhaustion at the existing interface. No new original GKS paper audit.",
+          "primary_scope": "No fresh original primary paper or remote GitHub retrieval during this AV review. Cached CLK/CLKR immutable identities are reverified through exact retained provenance; no original Ginibre, all-order monotonicity, full DSS/critical-continuity, signed infinite-state or new publication-tree audit is claimed.",
+          "unused": "Peer15 FH/PC intake, Forum summaries, LQ mass bounds, N normalizer audit and recent peer slab fluctuation theorems are not AV proof inputs."
+        },
+        "preservation": "Only the new review-annealed-plane-vacancy directory written. Author AV v1 and all original/frozen source objects, peers and repository remain unchanged. No publication or external message.",
+        "receipt_rule": "Review body and full ledger are to be read before a separate freeze. Future changes after freeze require a new version."
+      }
+    },
+    "review-annealed-plane-vacancy/frozen.json": {
+      "bytes": 11229,
+      "LF": 274,
+      "sha256": "224879335c4e16d0378c4d0a83e187af5cab3448b433b2d8e10bb6174604e443",
+      "git_blob": "dae12ce3fc14c910aec327145b80d8be5f5dfddb",
+      "record": {
+        "unit": "Ising 3.3.3",
+        "reviewer": "/root/current_six_degree_continuation",
+        "review_status": "Complete independent nonauthor PASS for AV1-AV23?, no required mathematical revision.",
+        "frozen_at_utc": "2026-10-08 09:36:53 UTC",
+        "review_body_readback": "Entire final 148-LF review body reread after pre-freeze inline-math display correction; no author/source file changed.",
+        "ledger_readback": "Entire 476-LF source ledger read back.",
+        "final_integrity": "All 37 bound objects freshly byte-rehashed; author 17-artifact freeze plus top-level receipt unchanged, all 15 original/copy source pairs match.",
+        "independence": "No reading or mathematical participation in AV before author v1 freeze. Earlier PD/PS independent reviews and earlier LQ authorship do not constitute AV authorship.",
+        "mathematical_scope": "Exact independent/annealed constant-dose sandwich; finite pair-ferromagnetic representation only for alpha*q_star<=1; original delta=D/(2V^2), annealed Var(v_B)<=2delta/3 and reflected Var(C_B)<=3C^4delta/2; fixed-R countable mask passage; mean-tail vanishing remains open.",
+        "numerical_tests": false,
+        "artifacts": [
+          {
+            "path": "annealed-plane-vacancy/annealed-vacancy-comparison-and-variance-collapse.md",
+            "bytes": 19521,
+            "LF": 284,
+            "sha256": "cc4ae3857d85f2f73899bb1c0d3f52fcae1d228cc047e4160638e199e77ac213",
+            "git_blob": "31cb47edfdf4ea05de4e0b85e5af24fa2b186188"
+          },
+          {
+            "path": "annealed-plane-vacancy/source-identities.json",
+            "bytes": 18768,
+            "LF": 366,
+            "sha256": "6ead22dd0343a83ae0ac21063c6e77db751fcaaca2e573f2b4c0bd48bc2edee7",
+            "git_blob": "d48eddb53d0f91c6e5d738499d294ed5161b2442"
+          },
+          {
+            "path": "annealed-plane-vacancy/frozen.json",
+            "bytes": 6194,
+            "LF": 162,
+            "sha256": "c5a755d6d40aedd9b014a034579cc010ac4efd0f2fee0ddac1c2944cc7488945",
+            "git_blob": "5cb043dbb4b5f17e18cf53103982984695c2bb1a"
+          },
+          {
+            "path": "review-reflection-plane-deletion/review-reflection-plane-erasure-deletion-bound.md",
+            "bytes": 22734,
+            "LF": 285,
+            "sha256": "2a2d61c36d93495fd0b07a37b68e93c7762abc94a34bf9549d00f03c07810b28",
+            "git_blob": "ac2fc2c20dc3c3a53e7b473828ca4fe122d62f36"
+          },
+          {
+            "path": "review-plane-deletion-response/review-deletion-response-checkpoint.md",
+            "bytes": 10203,
+            "LF": 139,
+            "sha256": "e1ad1179dc4932cab6b51b837b93b9aeb12418dc87f43405605116adf2158c54",
+            "git_blob": "d0380235ec7e6f9d40f9c2d6fc60680e92c447ca"
+          },
+          {
+            "path": "review-annealed-plane-vacancy/review-annealed-vacancy-comparison-and-variance-collapse.md",
+            "bytes": 16736,
+            "LF": 148,
+            "sha256": "550df1092d96740f5888693a5fd16684d841d06a62bf555c7f558c369aaae445",
+            "git_blob": "d2ac112405273821b288c588bef7ae70102a2c5c"
+          },
+          {
+            "path": "annealed-plane-vacancy/sources/CLK.md",
+            "bytes": 11241,
+            "LF": 303,
+            "sha256": "2a3c6eef0db2f492692cfa6b7361482433ebbaad7b013b422488c223f8add4f5",
+            "git_blob": "4b31d0e121b4678328a042b8ca4518afc62bb4b0"
+          },
+          {
+            "path": "review-collision-mass-laplace-quantile/sources/CLK.md",
+            "bytes": 11241,
+            "LF": 303,
+            "sha256": "2a3c6eef0db2f492692cfa6b7361482433ebbaad7b013b422488c223f8add4f5",
+            "git_blob": "4b31d0e121b4678328a042b8ca4518afc62bb4b0"
+          },
+          {
+            "path": "annealed-plane-vacancy/sources/CLKR.md",
+            "bytes": 9803,
+            "LF": 163,
+            "sha256": "05986342cb7a4136782fc46922cd8bb50e5c240f15c409275679bab60f04f6b6",
+            "git_blob": "ea7d2b39e8d9b95ac7eef359b0dc595babf773ef"
+          },
+          {
+            "path": "review-collision-mass-laplace-quantile/sources/CLKR.md",
+            "bytes": 9803,
+            "LF": 163,
+            "sha256": "05986342cb7a4136782fc46922cd8bb50e5c240f15c409275679bab60f04f6b6",
+            "git_blob": "ea7d2b39e8d9b95ac7eef359b0dc595babf773ef"
+          },
+          {
+            "path": "annealed-plane-vacancy/sources/PD-author-v1.md",
+            "bytes": 21075,
+            "LF": 234,
+            "sha256": "21009f2eaedaeb0dfb1f776bfa6b8f773dbf5118d13d4128b0e51cb32be8136a",
+            "git_blob": "da63455f3854053f7fbf344552f9f33e4a5aaa62"
+          },
+          {
+            "path": "plane-deletion-screen/reflection-plane-erasure-deletion-bound.md",
+            "bytes": 21075,
+            "LF": 234,
+            "sha256": "21009f2eaedaeb0dfb1f776bfa6b8f773dbf5118d13d4128b0e51cb32be8136a",
+            "git_blob": "da63455f3854053f7fbf344552f9f33e4a5aaa62"
+          },
+          {
+            "path": "annealed-plane-vacancy/sources/PD-source-identities.json",
+            "bytes": 12951,
+            "LF": 192,
+            "sha256": "ab53d334cbdbf69881ec239f817dfe976bdc59ba53928e0e598b952db4d2c90d",
+            "git_blob": "3bdbb2430578fa9682560daefcd424b104a89a18"
+          },
+          {
+            "path": "plane-deletion-screen/source-identities.json",
+            "bytes": 12951,
+            "LF": 192,
+            "sha256": "ab53d334cbdbf69881ec239f817dfe976bdc59ba53928e0e598b952db4d2c90d",
+            "git_blob": "3bdbb2430578fa9682560daefcd424b104a89a18"
+          },
+          {
+            "path": "annealed-plane-vacancy/sources/PD-frozen.json",
+            "bytes": 6426,
+            "LF": 161,
+            "sha256": "a17f106df704bbc601bbc54e7c2524030d2821cd7ee93f43a8c17320120e811e",
+            "git_blob": "ebe9690886492679ccf3741fd218ff1f9d669539"
+          },
+          {
+            "path": "plane-deletion-screen/frozen.json",
+            "bytes": 6426,
+            "LF": 161,
+            "sha256": "a17f106df704bbc601bbc54e7c2524030d2821cd7ee93f43a8c17320120e811e",
+            "git_blob": "ebe9690886492679ccf3741fd218ff1f9d669539"
+          },
+          {
+            "path": "annealed-plane-vacancy/sources/PS-author-v1.md",
+            "bytes": 15408,
+            "LF": 162,
+            "sha256": "092cacdb76d4c894fab72ec895e36c65811a81a8d81b43c820782b78b7de6ccd",
+            "git_blob": "4fb1a166167e86ae5b460e264c0ca0a6001e8090"
+          },
+          {
+            "path": "plane-screen-continuation/deletion-response-checkpoint.md",
+            "bytes": 15408,
+            "LF": 162,
+            "sha256": "092cacdb76d4c894fab72ec895e36c65811a81a8d81b43c820782b78b7de6ccd",
+            "git_blob": "4fb1a166167e86ae5b460e264c0ca0a6001e8090"
+          },
+          {
+            "path": "annealed-plane-vacancy/sources/PS-source-identities.json",
+            "bytes": 8868,
+            "LF": 149,
+            "sha256": "73bf31f5ccef574e47c7a3405662584da526a14b4474881c8ec0b12e77775011",
+            "git_blob": "442adb5c1ae8a1b992725dd78ebca9aedd10315c"
+          },
+          {
+            "path": "plane-screen-continuation/source-identities.json",
+            "bytes": 8868,
+            "LF": 149,
+            "sha256": "73bf31f5ccef574e47c7a3405662584da526a14b4474881c8ec0b12e77775011",
+            "git_blob": "442adb5c1ae8a1b992725dd78ebca9aedd10315c"
+          },
+          {
+            "path": "annealed-plane-vacancy/sources/PS-frozen.json",
+            "bytes": 3962,
+            "LF": 111,
+            "sha256": "5b81123e734a8cf552fffbd3cda92d77dc5bc6155ec37a25bd5a21188806bfad",
+            "git_blob": "66037f2ced5efc8deccb75bc664f2f5c99045a65"
+          },
+          {
+            "path": "plane-screen-continuation/frozen.json",
+            "bytes": 3962,
+            "LF": 111,
+            "sha256": "5b81123e734a8cf552fffbd3cda92d77dc5bc6155ec37a25bd5a21188806bfad",
+            "git_blob": "66037f2ced5efc8deccb75bc664f2f5c99045a65"
+          },
+          {
+            "path": "annealed-plane-vacancy/sources/QT.md",
+            "bytes": 24214,
+            "LF": 374,
+            "sha256": "79a987113f69385d415e1429f2cf3e8f1be4fb0be5badd9f907be342e1a8e088",
+            "git_blob": "edeec517af62002f83b4e71ca8fd41cb6abe7e49"
+          },
+          {
+            "path": "plane-deletion-screen/sources/sq-plane-trace-and-profile-height.md",
+            "bytes": 24214,
+            "LF": 374,
+            "sha256": "79a987113f69385d415e1429f2cf3e8f1be4fb0be5badd9f907be342e1a8e088",
+            "git_blob": "edeec517af62002f83b4e71ca8fd41cb6abe7e49"
+          },
+          {
+            "path": "annealed-plane-vacancy/sources/UE-author-v1.md",
+            "bytes": 15682,
+            "LF": 219,
+            "sha256": "2d1fa70cd5220fe5ad6510d72bb63d90a6f2fb78c6c25b89008951bea0c1b6b1",
+            "git_blob": "233c692a36eb826af8f9566d99e980b79a6a3951"
+          },
+          {
+            "path": "root-unbounded-strength/all-strength-smooth-record-energy.md",
+            "bytes": 15682,
+            "LF": 219,
+            "sha256": "2d1fa70cd5220fe5ad6510d72bb63d90a6f2fb78c6c25b89008951bea0c1b6b1",
+            "git_blob": "233c692a36eb826af8f9566d99e980b79a6a3951"
+          },
+          {
+            "path": "annealed-plane-vacancy/sources/UE-source-identities.json",
+            "bytes": 3007,
+            "LF": 57,
+            "sha256": "5bba1963c4cf2975079dc69e4cde2ec5f0a3a0482414f30a0e88759e93048db1",
+            "git_blob": "805cbaa9e050117a59cfdc5a3d4c0526c2ad3584"
+          },
+          {
+            "path": "root-unbounded-strength/ue-source-identities.json",
+            "bytes": 3007,
+            "LF": 57,
+            "sha256": "5bba1963c4cf2975079dc69e4cde2ec5f0a3a0482414f30a0e88759e93048db1",
+            "git_blob": "805cbaa9e050117a59cfdc5a3d4c0526c2ad3584"
+          },
+          {
+            "path": "annealed-plane-vacancy/sources/UE-frozen-v1.json",
+            "bytes": 710,
+            "LF": 18,
+            "sha256": "4394e06c2e46e4a476d1bfe27b9c38eef2c2af6ca8441d8d21c044feed6d2d92",
+            "git_blob": "5ab8fdbf2c239de6dca1ede12669e1c19ba2c6eb"
+          },
+          {
+            "path": "root-unbounded-strength/ue-frozen-v1.json",
+            "bytes": 710,
+            "LF": 18,
+            "sha256": "4394e06c2e46e4a476d1bfe27b9c38eef2c2af6ca8441d8d21c044feed6d2d92",
+            "git_blob": "5ab8fdbf2c239de6dca1ede12669e1c19ba2c6eb"
+          },
+          {
+            "path": "annealed-plane-vacancy/history/UE-review.md",
+            "bytes": 25190,
+            "LF": 254,
+            "sha256": "11ade916915bafb984a88054a568371eebc5443327bd0ff6f1dd16932db760d8",
+            "git_blob": "a828932e7c7b540cf5fef0470e794a6b748ad8d8"
+          },
+          {
+            "path": "review-all-strength-energy-2/review-all-strength-smooth-record-energy.md",
+            "bytes": 25190,
+            "LF": 254,
+            "sha256": "11ade916915bafb984a88054a568371eebc5443327bd0ff6f1dd16932db760d8",
+            "git_blob": "a828932e7c7b540cf5fef0470e794a6b748ad8d8"
+          },
+          {
+            "path": "annealed-plane-vacancy/history/UE-review-source-identities.json",
+            "bytes": 10264,
+            "LF": 168,
+            "sha256": "6c9843bda594971c5509d201690f6fdbf4819651285b471ed400ab443f148084",
+            "git_blob": "5bfb01641606b9f44b7c7557f6ff05d69069d07c"
+          },
+          {
+            "path": "review-all-strength-energy-2/source-identities.json",
+            "bytes": 10264,
+            "LF": 168,
+            "sha256": "6c9843bda594971c5509d201690f6fdbf4819651285b471ed400ab443f148084",
+            "git_blob": "5bfb01641606b9f44b7c7557f6ff05d69069d07c"
+          },
+          {
+            "path": "annealed-plane-vacancy/history/LQ-source-identities.json",
+            "bytes": 43417,
+            "LF": 692,
+            "sha256": "2e9431dc4139ba3cb2ac00d260facb1071522f5c43b4928c0fadcea36755eda9",
+            "git_blob": "5bc89dbfcfe55f771a67f30b061f9f5b771e4e2d"
+          },
+          {
+            "path": "review-collision-mass-laplace-quantile/source-identities.json",
+            "bytes": 43417,
+            "LF": 692,
+            "sha256": "2e9431dc4139ba3cb2ac00d260facb1071522f5c43b4928c0fadcea36755eda9",
+            "git_blob": "5bc89dbfcfe55f771a67f30b061f9f5b771e4e2d"
+          },
+          {
+            "path": "review-annealed-plane-vacancy/source-identities.json",
+            "bytes": 22612,
+            "LF": 476,
+            "sha256": "d1fd3100c92d7befdd1f6c6a5ec06e705768571f95e11b93e98483fbf7eb23f9",
+            "git_blob": "169ab202d09f3f9da135dd2b1b6ed2019cbfff0e"
+          }
+        ],
+        "freeze_rule": "This receipt excludes itself. All objects are frozen; substantive or display changes require a separately identified version. No peer/repository/publication mutation."
+      }
+    },
+    "root-annealed-adoption/verified-inputs.json": {
+      "bytes": 10525,
+      "LF": 276,
+      "sha256": "ccffd3d9418ae2a80ef55b5a2f94b2fa78aaeee5a5234fca8a8970ae4e467a3f",
+      "git_blob": "4bcf23155ab7faf4f48190dffd43e8f2cdd85a12",
+      "record": {
+        "unit": "Ising 3.3.3",
+        "batch": 64,
+        "author_frozen_artifacts": 17,
+        "review_bound_objects": 37,
+        "source_copy_original_pairs": 15,
+        "objects": [
+          {
+            "path": "annealed-plane-vacancy/annealed-vacancy-comparison-and-variance-collapse.md",
+            "bytes": 19521,
+            "LF": 284,
+            "sha256": "cc4ae3857d85f2f73899bb1c0d3f52fcae1d228cc047e4160638e199e77ac213",
+            "git_blob": "31cb47edfdf4ea05de4e0b85e5af24fa2b186188"
+          },
+          {
+            "path": "annealed-plane-vacancy/history/LQ-source-identities.json",
+            "bytes": 43417,
+            "LF": 692,
+            "sha256": "2e9431dc4139ba3cb2ac00d260facb1071522f5c43b4928c0fadcea36755eda9",
+            "git_blob": "5bc89dbfcfe55f771a67f30b061f9f5b771e4e2d"
+          },
+          {
+            "path": "annealed-plane-vacancy/history/UE-review-source-identities.json",
+            "bytes": 10264,
+            "LF": 168,
+            "sha256": "6c9843bda594971c5509d201690f6fdbf4819651285b471ed400ab443f148084",
+            "git_blob": "5bfb01641606b9f44b7c7557f6ff05d69069d07c"
+          },
+          {
+            "path": "annealed-plane-vacancy/history/UE-review.md",
+            "bytes": 25190,
+            "LF": 254,
+            "sha256": "11ade916915bafb984a88054a568371eebc5443327bd0ff6f1dd16932db760d8",
+            "git_blob": "a828932e7c7b540cf5fef0470e794a6b748ad8d8"
+          },
+          {
+            "path": "annealed-plane-vacancy/source-identities.json",
+            "bytes": 18768,
+            "LF": 366,
+            "sha256": "6ead22dd0343a83ae0ac21063c6e77db751fcaaca2e573f2b4c0bd48bc2edee7",
+            "git_blob": "d48eddb53d0f91c6e5d738499d294ed5161b2442"
+          },
+          {
+            "path": "annealed-plane-vacancy/sources/CLK.md",
+            "bytes": 11241,
+            "LF": 303,
+            "sha256": "2a3c6eef0db2f492692cfa6b7361482433ebbaad7b013b422488c223f8add4f5",
+            "git_blob": "4b31d0e121b4678328a042b8ca4518afc62bb4b0"
+          },
+          {
+            "path": "annealed-plane-vacancy/sources/CLKR.md",
+            "bytes": 9803,
+            "LF": 163,
+            "sha256": "05986342cb7a4136782fc46922cd8bb50e5c240f15c409275679bab60f04f6b6",
+            "git_blob": "ea7d2b39e8d9b95ac7eef359b0dc595babf773ef"
+          },
+          {
+            "path": "annealed-plane-vacancy/sources/PD-author-v1.md",
+            "bytes": 21075,
+            "LF": 234,
+            "sha256": "21009f2eaedaeb0dfb1f776bfa6b8f773dbf5118d13d4128b0e51cb32be8136a",
+            "git_blob": "da63455f3854053f7fbf344552f9f33e4a5aaa62"
+          },
+          {
+            "path": "annealed-plane-vacancy/sources/PD-frozen.json",
+            "bytes": 6426,
+            "LF": 161,
+            "sha256": "a17f106df704bbc601bbc54e7c2524030d2821cd7ee93f43a8c17320120e811e",
+            "git_blob": "ebe9690886492679ccf3741fd218ff1f9d669539"
+          },
+          {
+            "path": "annealed-plane-vacancy/sources/PD-source-identities.json",
+            "bytes": 12951,
+            "LF": 192,
+            "sha256": "ab53d334cbdbf69881ec239f817dfe976bdc59ba53928e0e598b952db4d2c90d",
+            "git_blob": "3bdbb2430578fa9682560daefcd424b104a89a18"
+          },
+          {
+            "path": "annealed-plane-vacancy/sources/PS-author-v1.md",
+            "bytes": 15408,
+            "LF": 162,
+            "sha256": "092cacdb76d4c894fab72ec895e36c65811a81a8d81b43c820782b78b7de6ccd",
+            "git_blob": "4fb1a166167e86ae5b460e264c0ca0a6001e8090"
+          },
+          {
+            "path": "annealed-plane-vacancy/sources/PS-frozen.json",
+            "bytes": 3962,
+            "LF": 111,
+            "sha256": "5b81123e734a8cf552fffbd3cda92d77dc5bc6155ec37a25bd5a21188806bfad",
+            "git_blob": "66037f2ced5efc8deccb75bc664f2f5c99045a65"
+          },
+          {
+            "path": "annealed-plane-vacancy/sources/PS-source-identities.json",
+            "bytes": 8868,
+            "LF": 149,
+            "sha256": "73bf31f5ccef574e47c7a3405662584da526a14b4474881c8ec0b12e77775011",
+            "git_blob": "442adb5c1ae8a1b992725dd78ebca9aedd10315c"
+          },
+          {
+            "path": "annealed-plane-vacancy/sources/QT.md",
+            "bytes": 24214,
+            "LF": 374,
+            "sha256": "79a987113f69385d415e1429f2cf3e8f1be4fb0be5badd9f907be342e1a8e088",
+            "git_blob": "edeec517af62002f83b4e71ca8fd41cb6abe7e49"
+          },
+          {
+            "path": "annealed-plane-vacancy/sources/UE-author-v1.md",
+            "bytes": 15682,
+            "LF": 219,
+            "sha256": "2d1fa70cd5220fe5ad6510d72bb63d90a6f2fb78c6c25b89008951bea0c1b6b1",
+            "git_blob": "233c692a36eb826af8f9566d99e980b79a6a3951"
+          },
+          {
+            "path": "annealed-plane-vacancy/sources/UE-frozen-v1.json",
+            "bytes": 710,
+            "LF": 18,
+            "sha256": "4394e06c2e46e4a476d1bfe27b9c38eef2c2af6ca8441d8d21c044feed6d2d92",
+            "git_blob": "5ab8fdbf2c239de6dca1ede12669e1c19ba2c6eb"
+          },
+          {
+            "path": "annealed-plane-vacancy/sources/UE-source-identities.json",
+            "bytes": 3007,
+            "LF": 57,
+            "sha256": "5bba1963c4cf2975079dc69e4cde2ec5f0a3a0482414f30a0e88759e93048db1",
+            "git_blob": "805cbaa9e050117a59cfdc5a3d4c0526c2ad3584"
+          },
+          {
+            "path": "review-collision-mass-laplace-quantile/sources/CLK.md",
+            "bytes": 11241,
+            "LF": 303,
+            "sha256": "2a3c6eef0db2f492692cfa6b7361482433ebbaad7b013b422488c223f8add4f5",
+            "git_blob": "4b31d0e121b4678328a042b8ca4518afc62bb4b0"
+          },
+          {
+            "path": "review-collision-mass-laplace-quantile/sources/CLKR.md",
+            "bytes": 9803,
+            "LF": 163,
+            "sha256": "05986342cb7a4136782fc46922cd8bb50e5c240f15c409275679bab60f04f6b6",
+            "git_blob": "ea7d2b39e8d9b95ac7eef359b0dc595babf773ef"
+          },
+          {
+            "path": "plane-deletion-screen/reflection-plane-erasure-deletion-bound.md",
+            "bytes": 21075,
+            "LF": 234,
+            "sha256": "21009f2eaedaeb0dfb1f776bfa6b8f773dbf5118d13d4128b0e51cb32be8136a",
+            "git_blob": "da63455f3854053f7fbf344552f9f33e4a5aaa62"
+          },
+          {
+            "path": "plane-deletion-screen/source-identities.json",
+            "bytes": 12951,
+            "LF": 192,
+            "sha256": "ab53d334cbdbf69881ec239f817dfe976bdc59ba53928e0e598b952db4d2c90d",
+            "git_blob": "3bdbb2430578fa9682560daefcd424b104a89a18"
+          },
+          {
+            "path": "plane-deletion-screen/frozen.json",
+            "bytes": 6426,
+            "LF": 161,
+            "sha256": "a17f106df704bbc601bbc54e7c2524030d2821cd7ee93f43a8c17320120e811e",
+            "git_blob": "ebe9690886492679ccf3741fd218ff1f9d669539"
+          },
+          {
+            "path": "plane-screen-continuation/deletion-response-checkpoint.md",
+            "bytes": 15408,
+            "LF": 162,
+            "sha256": "092cacdb76d4c894fab72ec895e36c65811a81a8d81b43c820782b78b7de6ccd",
+            "git_blob": "4fb1a166167e86ae5b460e264c0ca0a6001e8090"
+          },
+          {
+            "path": "plane-screen-continuation/source-identities.json",
+            "bytes": 8868,
+            "LF": 149,
+            "sha256": "73bf31f5ccef574e47c7a3405662584da526a14b4474881c8ec0b12e77775011",
+            "git_blob": "442adb5c1ae8a1b992725dd78ebca9aedd10315c"
+          },
+          {
+            "path": "plane-screen-continuation/frozen.json",
+            "bytes": 3962,
+            "LF": 111,
+            "sha256": "5b81123e734a8cf552fffbd3cda92d77dc5bc6155ec37a25bd5a21188806bfad",
+            "git_blob": "66037f2ced5efc8deccb75bc664f2f5c99045a65"
+          },
+          {
+            "path": "plane-deletion-screen/sources/sq-plane-trace-and-profile-height.md",
+            "bytes": 24214,
+            "LF": 374,
+            "sha256": "79a987113f69385d415e1429f2cf3e8f1be4fb0be5badd9f907be342e1a8e088",
+            "git_blob": "edeec517af62002f83b4e71ca8fd41cb6abe7e49"
+          },
+          {
+            "path": "root-unbounded-strength/all-strength-smooth-record-energy.md",
+            "bytes": 15682,
+            "LF": 219,
+            "sha256": "2d1fa70cd5220fe5ad6510d72bb63d90a6f2fb78c6c25b89008951bea0c1b6b1",
+            "git_blob": "233c692a36eb826af8f9566d99e980b79a6a3951"
+          },
+          {
+            "path": "root-unbounded-strength/ue-source-identities.json",
+            "bytes": 3007,
+            "LF": 57,
+            "sha256": "5bba1963c4cf2975079dc69e4cde2ec5f0a3a0482414f30a0e88759e93048db1",
+            "git_blob": "805cbaa9e050117a59cfdc5a3d4c0526c2ad3584"
+          },
+          {
+            "path": "root-unbounded-strength/ue-frozen-v1.json",
+            "bytes": 710,
+            "LF": 18,
+            "sha256": "4394e06c2e46e4a476d1bfe27b9c38eef2c2af6ca8441d8d21c044feed6d2d92",
+            "git_blob": "5ab8fdbf2c239de6dca1ede12669e1c19ba2c6eb"
+          },
+          {
+            "path": "review-all-strength-energy-2/review-all-strength-smooth-record-energy.md",
+            "bytes": 25190,
+            "LF": 254,
+            "sha256": "11ade916915bafb984a88054a568371eebc5443327bd0ff6f1dd16932db760d8",
+            "git_blob": "a828932e7c7b540cf5fef0470e794a6b748ad8d8"
+          },
+          {
+            "path": "review-all-strength-energy-2/source-identities.json",
+            "bytes": 10264,
+            "LF": 168,
+            "sha256": "6c9843bda594971c5509d201690f6fdbf4819651285b471ed400ab443f148084",
+            "git_blob": "5bfb01641606b9f44b7c7557f6ff05d69069d07c"
+          },
+          {
+            "path": "review-collision-mass-laplace-quantile/source-identities.json",
+            "bytes": 43417,
+            "LF": 692,
+            "sha256": "2e9431dc4139ba3cb2ac00d260facb1071522f5c43b4928c0fadcea36755eda9",
+            "git_blob": "5bc89dbfcfe55f771a67f30b061f9f5b771e4e2d"
+          },
+          {
+            "path": "annealed-plane-vacancy/frozen.json",
+            "bytes": 6194,
+            "LF": 162,
+            "sha256": "c5a755d6d40aedd9b014a034579cc010ac4efd0f2fee0ddac1c2944cc7488945",
+            "git_blob": "5cb043dbb4b5f17e18cf53103982984695c2bb1a"
+          },
+          {
+            "path": "review-reflection-plane-deletion/review-reflection-plane-erasure-deletion-bound.md",
+            "bytes": 22734,
+            "LF": 285,
+            "sha256": "2a2d61c36d93495fd0b07a37b68e93c7762abc94a34bf9549d00f03c07810b28",
+            "git_blob": "ac2fc2c20dc3c3a53e7b473828ca4fe122d62f36"
+          },
+          {
+            "path": "review-plane-deletion-response/review-deletion-response-checkpoint.md",
+            "bytes": 10203,
+            "LF": 139,
+            "sha256": "e1ad1179dc4932cab6b51b837b93b9aeb12418dc87f43405605116adf2158c54",
+            "git_blob": "d0380235ec7e6f9d40f9c2d6fc60680e92c447ca"
+          },
+          {
+            "path": "review-annealed-plane-vacancy/review-annealed-vacancy-comparison-and-variance-collapse.md",
+            "bytes": 16736,
+            "LF": 148,
+            "sha256": "550df1092d96740f5888693a5fd16684d841d06a62bf555c7f558c369aaae445",
+            "git_blob": "d2ac112405273821b288c588bef7ae70102a2c5c"
+          },
+          {
+            "path": "review-annealed-plane-vacancy/source-identities.json",
+            "bytes": 22612,
+            "LF": 476,
+            "sha256": "d1fd3100c92d7befdd1f6c6a5ec06e705768571f95e11b93e98483fbf7eb23f9",
+            "git_blob": "169ab202d09f3f9da135dd2b1b6ed2019cbfff0e"
+          },
+          {
+            "path": "review-annealed-plane-vacancy/frozen.json",
+            "bytes": 11229,
+            "LF": 274,
+            "sha256": "224879335c4e16d0378c4d0a83e187af5cab3448b433b2d8e10bb6174604e443",
+            "git_blob": "dae12ce3fc14c910aec327145b80d8be5f5dfddb"
+          }
+        ],
+        "scope": "All frozen author/reviewer objects and fifteen copy/original pairs verified. Root full actual reads separately recorded. No simulation, primary-source network fetch, or additional independent-review vote."
+      }
+    },
+    "root-annealed-adoption/root-roles.json": {
+      "bytes": 1346,
+      "LF": 24,
+      "sha256": "d78f5867477e587bae7014ea4618e69bf8cdb7c713e48c2aadc8c4e8becf3d38",
+      "git_blob": "b3b310ffa0d21ad1dca9eb15248bbc378a26e0eb",
+      "record": {
+        "unit": "Ising 3.3.3",
+        "batch": 64,
+        "mathematical_author": "review_native_initial_cost",
+        "independent_reviewer": "current_six_degree_continuation",
+        "root_role": "Requested complete checks after author independently supplied AV derivation; no new AV proof step. Root adoption readback not another independent-review vote.",
+        "root_complete_reads": {
+          "author": 284,
+          "author_ledger": 366,
+          "author_freeze": 162,
+          "review": 148,
+          "review_ledger": 476,
+          "review_freeze": 274,
+          "CLK": 303,
+          "CLK_review": 163
+        },
+        "retained_scope": "Prior PD234/review285 and all records, PS162/review139 and all records, LQ265/review357 and QT374/QTR300 actual reads preserved. No new full upstream primary-paper review.",
+        "new_reconstruction": "Correct partition normalization and conditionals, exact twin graph/source factors, finite arbitrary positive internal-coupling limit, full physical-label fourth-clock comparison, exact mixture variance, fixed-R free/source/full-mask passage, original delta factor2 and disjoint-half reflection constant.",
+        "outside_this_adoption": "Root CA348 independent-mask transfer is separately frozen and under NI nonauthor review; it is not an AV premise or an adopted result of batch64.",
+        "math_edits": 0,
+        "navigation_replacements": 0,
+        "banners": 2,
+        "numerical_executions": 0
+      }
+    }
+  },
+  "actual_reverified_sources": {
+    "annealed-plane-vacancy/annealed-vacancy-comparison-and-variance-collapse.md": {
+      "bytes": 19521,
+      "LF": 284,
+      "sha256": "cc4ae3857d85f2f73899bb1c0d3f52fcae1d228cc047e4160638e199e77ac213",
+      "git_blob": "31cb47edfdf4ea05de4e0b85e5af24fa2b186188"
+    },
+    "annealed-plane-vacancy/source-identities.json": {
+      "bytes": 18768,
+      "LF": 366,
+      "sha256": "6ead22dd0343a83ae0ac21063c6e77db751fcaaca2e573f2b4c0bd48bc2edee7",
+      "git_blob": "d48eddb53d0f91c6e5d738499d294ed5161b2442"
+    },
+    "annealed-plane-vacancy/history/LQ-source-identities.json": {
+      "bytes": 43417,
+      "LF": 692,
+      "sha256": "2e9431dc4139ba3cb2ac00d260facb1071522f5c43b4928c0fadcea36755eda9",
+      "git_blob": "5bc89dbfcfe55f771a67f30b061f9f5b771e4e2d"
+    },
+    "annealed-plane-vacancy/history/UE-review-source-identities.json": {
+      "bytes": 10264,
+      "LF": 168,
+      "sha256": "6c9843bda594971c5509d201690f6fdbf4819651285b471ed400ab443f148084",
+      "git_blob": "5bfb01641606b9f44b7c7557f6ff05d69069d07c"
+    },
+    "annealed-plane-vacancy/history/UE-review.md": {
+      "bytes": 25190,
+      "LF": 254,
+      "sha256": "11ade916915bafb984a88054a568371eebc5443327bd0ff6f1dd16932db760d8",
+      "git_blob": "a828932e7c7b540cf5fef0470e794a6b748ad8d8"
+    },
+    "annealed-plane-vacancy/sources/CLK.md": {
+      "bytes": 11241,
+      "LF": 303,
+      "sha256": "2a3c6eef0db2f492692cfa6b7361482433ebbaad7b013b422488c223f8add4f5",
+      "git_blob": "4b31d0e121b4678328a042b8ca4518afc62bb4b0"
+    },
+    "annealed-plane-vacancy/sources/CLKR.md": {
+      "bytes": 9803,
+      "LF": 163,
+      "sha256": "05986342cb7a4136782fc46922cd8bb50e5c240f15c409275679bab60f04f6b6",
+      "git_blob": "ea7d2b39e8d9b95ac7eef359b0dc595babf773ef"
+    },
+    "annealed-plane-vacancy/sources/PD-author-v1.md": {
+      "bytes": 21075,
+      "LF": 234,
+      "sha256": "21009f2eaedaeb0dfb1f776bfa6b8f773dbf5118d13d4128b0e51cb32be8136a",
+      "git_blob": "da63455f3854053f7fbf344552f9f33e4a5aaa62"
+    },
+    "annealed-plane-vacancy/sources/PD-frozen.json": {
+      "bytes": 6426,
+      "LF": 161,
+      "sha256": "a17f106df704bbc601bbc54e7c2524030d2821cd7ee93f43a8c17320120e811e",
+      "git_blob": "ebe9690886492679ccf3741fd218ff1f9d669539"
+    },
+    "annealed-plane-vacancy/sources/PD-source-identities.json": {
+      "bytes": 12951,
+      "LF": 192,
+      "sha256": "ab53d334cbdbf69881ec239f817dfe976bdc59ba53928e0e598b952db4d2c90d",
+      "git_blob": "3bdbb2430578fa9682560daefcd424b104a89a18"
+    },
+    "annealed-plane-vacancy/sources/PS-author-v1.md": {
+      "bytes": 15408,
+      "LF": 162,
+      "sha256": "092cacdb76d4c894fab72ec895e36c65811a81a8d81b43c820782b78b7de6ccd",
+      "git_blob": "4fb1a166167e86ae5b460e264c0ca0a6001e8090"
+    },
+    "annealed-plane-vacancy/sources/PS-frozen.json": {
+      "bytes": 3962,
+      "LF": 111,
+      "sha256": "5b81123e734a8cf552fffbd3cda92d77dc5bc6155ec37a25bd5a21188806bfad",
+      "git_blob": "66037f2ced5efc8deccb75bc664f2f5c99045a65"
+    },
+    "annealed-plane-vacancy/sources/PS-source-identities.json": {
+      "bytes": 8868,
+      "LF": 149,
+      "sha256": "73bf31f5ccef574e47c7a3405662584da526a14b4474881c8ec0b12e77775011",
+      "git_blob": "442adb5c1ae8a1b992725dd78ebca9aedd10315c"
+    },
+    "annealed-plane-vacancy/sources/QT.md": {
+      "bytes": 24214,
+      "LF": 374,
+      "sha256": "79a987113f69385d415e1429f2cf3e8f1be4fb0be5badd9f907be342e1a8e088",
+      "git_blob": "edeec517af62002f83b4e71ca8fd41cb6abe7e49"
+    },
+    "annealed-plane-vacancy/sources/UE-author-v1.md": {
+      "bytes": 15682,
+      "LF": 219,
+      "sha256": "2d1fa70cd5220fe5ad6510d72bb63d90a6f2fb78c6c25b89008951bea0c1b6b1",
+      "git_blob": "233c692a36eb826af8f9566d99e980b79a6a3951"
+    },
+    "annealed-plane-vacancy/sources/UE-frozen-v1.json": {
+      "bytes": 710,
+      "LF": 18,
+      "sha256": "4394e06c2e46e4a476d1bfe27b9c38eef2c2af6ca8441d8d21c044feed6d2d92",
+      "git_blob": "5ab8fdbf2c239de6dca1ede12669e1c19ba2c6eb"
+    },
+    "annealed-plane-vacancy/sources/UE-source-identities.json": {
+      "bytes": 3007,
+      "LF": 57,
+      "sha256": "5bba1963c4cf2975079dc69e4cde2ec5f0a3a0482414f30a0e88759e93048db1",
+      "git_blob": "805cbaa9e050117a59cfdc5a3d4c0526c2ad3584"
+    },
+    "review-annealed-plane-vacancy/review-annealed-vacancy-comparison-and-variance-collapse.md": {
+      "bytes": 16736,
+      "LF": 148,
+      "sha256": "550df1092d96740f5888693a5fd16684d841d06a62bf555c7f558c369aaae445",
+      "git_blob": "d2ac112405273821b288c588bef7ae70102a2c5c"
+    },
+    "annealed-plane-vacancy/frozen.json": {
+      "bytes": 6194,
+      "LF": 162,
+      "sha256": "c5a755d6d40aedd9b014a034579cc010ac4efd0f2fee0ddac1c2944cc7488945",
+      "git_blob": "5cb043dbb4b5f17e18cf53103982984695c2bb1a"
+    },
+    "review-collision-mass-laplace-quantile/sources/CLK.md": {
+      "bytes": 11241,
+      "LF": 303,
+      "sha256": "2a3c6eef0db2f492692cfa6b7361482433ebbaad7b013b422488c223f8add4f5",
+      "git_blob": "4b31d0e121b4678328a042b8ca4518afc62bb4b0"
+    },
+    "review-collision-mass-laplace-quantile/sources/CLKR.md": {
+      "bytes": 9803,
+      "LF": 163,
+      "sha256": "05986342cb7a4136782fc46922cd8bb50e5c240f15c409275679bab60f04f6b6",
+      "git_blob": "ea7d2b39e8d9b95ac7eef359b0dc595babf773ef"
+    },
+    "plane-deletion-screen/reflection-plane-erasure-deletion-bound.md": {
+      "bytes": 21075,
+      "LF": 234,
+      "sha256": "21009f2eaedaeb0dfb1f776bfa6b8f773dbf5118d13d4128b0e51cb32be8136a",
+      "git_blob": "da63455f3854053f7fbf344552f9f33e4a5aaa62"
+    },
+    "plane-deletion-screen/source-identities.json": {
+      "bytes": 12951,
+      "LF": 192,
+      "sha256": "ab53d334cbdbf69881ec239f817dfe976bdc59ba53928e0e598b952db4d2c90d",
+      "git_blob": "3bdbb2430578fa9682560daefcd424b104a89a18"
+    },
+    "plane-deletion-screen/frozen.json": {
+      "bytes": 6426,
+      "LF": 161,
+      "sha256": "a17f106df704bbc601bbc54e7c2524030d2821cd7ee93f43a8c17320120e811e",
+      "git_blob": "ebe9690886492679ccf3741fd218ff1f9d669539"
+    },
+    "plane-screen-continuation/deletion-response-checkpoint.md": {
+      "bytes": 15408,
+      "LF": 162,
+      "sha256": "092cacdb76d4c894fab72ec895e36c65811a81a8d81b43c820782b78b7de6ccd",
+      "git_blob": "4fb1a166167e86ae5b460e264c0ca0a6001e8090"
+    },
+    "plane-screen-continuation/source-identities.json": {
+      "bytes": 8868,
+      "LF": 149,
+      "sha256": "73bf31f5ccef574e47c7a3405662584da526a14b4474881c8ec0b12e77775011",
+      "git_blob": "442adb5c1ae8a1b992725dd78ebca9aedd10315c"
+    },
+    "plane-screen-continuation/frozen.json": {
+      "bytes": 3962,
+      "LF": 111,
+      "sha256": "5b81123e734a8cf552fffbd3cda92d77dc5bc6155ec37a25bd5a21188806bfad",
+      "git_blob": "66037f2ced5efc8deccb75bc664f2f5c99045a65"
+    },
+    "plane-deletion-screen/sources/sq-plane-trace-and-profile-height.md": {
+      "bytes": 24214,
+      "LF": 374,
+      "sha256": "79a987113f69385d415e1429f2cf3e8f1be4fb0be5badd9f907be342e1a8e088",
+      "git_blob": "edeec517af62002f83b4e71ca8fd41cb6abe7e49"
+    },
+    "root-unbounded-strength/all-strength-smooth-record-energy.md": {
+      "bytes": 15682,
+      "LF": 219,
+      "sha256": "2d1fa70cd5220fe5ad6510d72bb63d90a6f2fb78c6c25b89008951bea0c1b6b1",
+      "git_blob": "233c692a36eb826af8f9566d99e980b79a6a3951"
+    },
+    "root-unbounded-strength/ue-source-identities.json": {
+      "bytes": 3007,
+      "LF": 57,
+      "sha256": "5bba1963c4cf2975079dc69e4cde2ec5f0a3a0482414f30a0e88759e93048db1",
+      "git_blob": "805cbaa9e050117a59cfdc5a3d4c0526c2ad3584"
+    },
+    "root-unbounded-strength/ue-frozen-v1.json": {
+      "bytes": 710,
+      "LF": 18,
+      "sha256": "4394e06c2e46e4a476d1bfe27b9c38eef2c2af6ca8441d8d21c044feed6d2d92",
+      "git_blob": "5ab8fdbf2c239de6dca1ede12669e1c19ba2c6eb"
+    },
+    "review-all-strength-energy-2/review-all-strength-smooth-record-energy.md": {
+      "bytes": 25190,
+      "LF": 254,
+      "sha256": "11ade916915bafb984a88054a568371eebc5443327bd0ff6f1dd16932db760d8",
+      "git_blob": "a828932e7c7b540cf5fef0470e794a6b748ad8d8"
+    },
+    "review-all-strength-energy-2/source-identities.json": {
+      "bytes": 10264,
+      "LF": 168,
+      "sha256": "6c9843bda594971c5509d201690f6fdbf4819651285b471ed400ab443f148084",
+      "git_blob": "5bfb01641606b9f44b7c7557f6ff05d69069d07c"
+    },
+    "review-collision-mass-laplace-quantile/source-identities.json": {
+      "bytes": 43417,
+      "LF": 692,
+      "sha256": "2e9431dc4139ba3cb2ac00d260facb1071522f5c43b4928c0fadcea36755eda9",
+      "git_blob": "5bc89dbfcfe55f771a67f30b061f9f5b771e4e2d"
+    },
+    "review-reflection-plane-deletion/review-reflection-plane-erasure-deletion-bound.md": {
+      "bytes": 22734,
+      "LF": 285,
+      "sha256": "2a2d61c36d93495fd0b07a37b68e93c7762abc94a34bf9549d00f03c07810b28",
+      "git_blob": "ac2fc2c20dc3c3a53e7b473828ca4fe122d62f36"
+    },
+    "review-plane-deletion-response/review-deletion-response-checkpoint.md": {
+      "bytes": 10203,
+      "LF": 139,
+      "sha256": "e1ad1179dc4932cab6b51b837b93b9aeb12418dc87f43405605116adf2158c54",
+      "git_blob": "d0380235ec7e6f9d40f9c2d6fc60680e92c447ca"
+    },
+    "review-annealed-plane-vacancy/source-identities.json": {
+      "bytes": 22612,
+      "LF": 476,
+      "sha256": "d1fd3100c92d7befdd1f6c6a5ec06e705768571f95e11b93e98483fbf7eb23f9",
+      "git_blob": "169ab202d09f3f9da135dd2b1b6ed2019cbfff0e"
+    },
+    "review-annealed-plane-vacancy/frozen.json": {
+      "bytes": 11229,
+      "LF": 274,
+      "sha256": "224879335c4e16d0378c4d0a83e187af5cab3448b433b2d8e10bb6174604e443",
+      "git_blob": "dae12ce3fc14c910aec327145b80d8be5f5dfddb"
+    }
+  },
+  "unresolved_declared_paths": [],
+  "root_readback": "Complete author284/ledger366/freeze162, independent review148/ledger476/freeze274; fresh complete CLK303/review163. Every adopted proof step reconstructed. All17 author artifacts,37 reviewer bound objects plus reviewer top-level freeze,15 source-copy/original pairs verified. Root coordination/readback not extra independent vote; historical reader-specific QT/UE/PD/PS and original-primary scopes retained."
+}

@@ -2,7 +2,25 @@
 
 第一阶段固定接续记录：[九个已发布批次与原始开放前沿](continuation-2026-10-07.md)；[逐批实际父提交、完整树核验和文件哈希](continuation-publication-2026-10-07.json)。[272d7a69 来源核查](../input/concurrent-refresh-272d7a69.md)和 [52d694c8 新批次核查](../input/concurrent-refresh-52d694c8.md)保留各自固定时间的来源及缺口。后续最新结果置于本页前端；以下历史状态与较旧待办以明确的后继证明为准。
 
-更新：2026-10-08 UTC，第63批单自旋 current 归一化校准及完整非作者审稿已采用：正确 mixed normalizer 和原 v3 三个辅助等式的精确失败已核实，原 DSS 定理及此前 PD/CL 证明不受否定。CL8/CL18、PS9?/PD19?、完整二阶/native/hard恢复、正Binder幅度及固定纯幂全网格全部矩的完整共形目标仍开放。**原始联合问题尚未解决。** [来源](../input/normalizer-source-audit.md)、[第62批发布](../input/publication-batch62.json)。
+更新：2026-10-08 UTC，第64批AV退火删点表示及完整非作者审稿已采用：精确 mask 比较、有限铁磁双自旋及四阶混合恒等式成立，原规范的退火方差≤2δ_R/3。原 SQ 固定剂量区间与完整mask传递已支付；平均 screen 的 R-first 大剂量零值仍未证明，独立mask传递属另行待审CA。完整二阶/native/hard恢复、正Binder幅度及固定纯幂全网格全部矩的完整共形目标仍开放。**原始联合问题尚未解决。** [来源](../input/annealed-vacancy-source-audit.md)、[第63批发布](../input/publication-batch63.json)。
+
+## 最新退火表示：原删点比较与方差集中
+
+第64批采用 [AV 退火删点模型](../work/annealed-vacancy-comparison-and-variance-collapse.md) 及 [完整非作者审稿](../work/review-annealed-vacancy-comparison-and-variance-collapse.md)。原独立 mask 乘实际自由配分函数比并归一化后，得到明确不同的退火 mask；真实条件赔率给出
+\[
+\mathcal D_R(\alpha)\le\mathcal A_R(\alpha)
+\le\mathcal D_R(\alpha/\cosh(6\beta_c)).
+\]
+
+当 \(\alpha q_R^*\le1\) 时，三值空位模型精确表示成铁磁双自旋图。有限第四 clock 比较和真实混合恒等式给
+\[
+D_{\rm ann}=E_{\widehat\Pi}D_B-3\operatorname{Var}_{\widehat\Pi}(V_B),
+\qquad
+\operatorname{Var}_{\widehat\Pi}(V_B(w_R)/V_R)\le2\delta_R/3 .
+\]
+严格半空间正反射源另有 \(\operatorname{Var}_{\widehat\Pi}(C_B)\le3C^4\delta_R/2\)。原 SQ、原 \(V_R\) 和全部实际重复标签保留；每个固定剂量区间在充分大 \(R\) 尾部满足表示范围。
+
+**平均 screen 的大剂量零尾仍开放。** 两种零尾命题等价，而方差集中并不使均值归零；本批也未把方差界换成原独立 mask 的方差界。后者属于另行待审的 CA 候选。[来源及量词](../input/annealed-vacancy-source-audit.md)、[冻结档案](../input/annealed-vacancy-intake/frozen-manuscripts.json)、[第63批回执](../input/publication-batch63.json) 可核对。原完整二阶/native/hard 恢复、正 Binder 幅度和完整非高斯共形目标未解决。
 
 ## 最新来源校准：单自旋 current 归一化
 

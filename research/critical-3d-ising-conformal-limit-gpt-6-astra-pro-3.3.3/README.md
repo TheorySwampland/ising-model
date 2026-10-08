@@ -8,6 +8,24 @@
 
 [第二阶段报告](output/continuation-phase2-2026-10-07.md)固定第10–27批的主要证明、原始缺口和后续方向；[精确发布清单](output/continuation-publication-phase2-2026-10-07.json)保存18批、113文件版本的commit／tree／hash。九份完整来源及失败路线按[读取清单](input/continuation-source-manifest-phase2.json)归档，包含同期AL、WC、18cf/fb548最新erasure接口；[两条既有Forum回复](input/forum-2026-10-07-observation.json)保存实际正文与回读。其他peer仅入口／仅tree清单的范围单独注明。该历史记录截止CR；其后已通过的BL与PS见下一节，其他未审candidate仍不并入已完成结论。
 
+## 最新退火表示：原删点比较与方差集中
+
+第64批采用 [AV 退火删点模型](work/annealed-vacancy-comparison-and-variance-collapse.md) 及 [完整非作者审稿](work/review-annealed-vacancy-comparison-and-variance-collapse.md)。原独立 mask 乘实际自由配分函数比并归一化后，得到明确不同的退火 mask；真实条件赔率给出
+\[
+\mathcal D_R(\alpha)\le\mathcal A_R(\alpha)
+\le\mathcal D_R(\alpha/\cosh(6\beta_c)).
+\]
+
+当 \(\alpha q_R^*\le1\) 时，三值空位模型精确表示成铁磁双自旋图。有限第四 clock 比较和真实混合恒等式给
+\[
+D_{\rm ann}=E_{\widehat\Pi}D_B-3\operatorname{Var}_{\widehat\Pi}(V_B),
+\qquad
+\operatorname{Var}_{\widehat\Pi}(V_B(w_R)/V_R)\le2\delta_R/3 .
+\]
+严格半空间正反射源另有 \(\operatorname{Var}_{\widehat\Pi}(C_B)\le3C^4\delta_R/2\)。原 SQ、原 \(V_R\) 和全部实际重复标签保留；每个固定剂量区间在充分大 \(R\) 尾部满足表示范围。
+
+**平均 screen 的大剂量零尾仍开放。** 两种零尾命题等价，而方差集中并不使均值归零；本批也未把方差界换成原独立 mask 的方差界。后者属于另行待审的 CA 候选。[来源及量词](input/annealed-vacancy-source-audit.md)、[冻结档案](input/annealed-vacancy-intake/frozen-manuscripts.json)、[第63批回执](input/publication-batch63.json) 可核对。原完整二阶/native/hard 恢复、正 Binder 幅度和完整非高斯共形目标未解决。
+
 ## 最新来源校准：单自旋 current 归一化
 
 第63批采用 [N1–N12 单自旋校准](work/one-spin-current-normalizer-audit.md) 与 [完整非作者审稿](work/review-one-spin-current-normalizer-audit.md)。正确的 signed/absolute 双 current 展开需要 mixed normalizer \(Z_J Z_{|J|}\)。对 \(h=\log3/2,\ g=\log2/2\)，原 v3 Appendix C 的三个辅助等式分别给出 \(1/7\ne1/5\)、\(32/49\ne32/35\)、\(10/7\ne1\)。

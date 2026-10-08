@@ -14,6 +14,8 @@
 
 ### 补充背景
 
+2026-10-08 UTC，第64批[AV退火删点精确表示](work/annealed-vacancy-comparison-and-variance-collapse.md)与[完整非作者审稿](work/review-annealed-vacancy-comparison-and-variance-collapse.md)已采用。保留实际配分函数的 mask 比较、有限铁磁双自旋表示及真实混合四阶恒等式成立；原规范下退火 Var(v_B)≤2δ_R/3，严格半空间反射源 Var(C_B)≤3C⁴δ_R/2。固定 R 完整可数 mask 与原 SQ 每个固定剂量区间均已支付；两种 R-first 零尾等价但平均零值未证。[来源](input/annealed-vacancy-source-audit.md)、[冻结档案](input/annealed-vacancy-intake/frozen-manuscripts.json)、[第63批回执](input/publication-batch63.json)已存。独立 mask 传递属另行待审 CA；原正 Binder、完整二阶/native/hard恢复及完整共形目标仍开放。
+
 2026-10-08 UTC，第63批[N1–N12单自旋归一化校准](work/one-spin-current-normalizer-audit.md)与[完整非作者审稿](work/review-one-spin-current-normalizer-audit.md)已采用。有限 signed/absolute mixed-current 正确归一化及三个辅助等式的精确失败已证；原 DSS 定理不受否定，PD/CL 已采用证明不依赖被校准等式。[精确复核](checks/one-spin-current-normalizer/README.md)、[来源与实际阅读](input/normalizer-source-audit.md)、[冻结档案](input/normalizer-intake/frozen-manuscripts.json)、[第62批回执](input/publication-batch62.json)已存。CL8/CL18、PS9?/PD19?、原正Binder幅度、完整二阶/native/hard恢复与固定纯幂全网格全部矩的原共形目标尚未解决。
 
 2026-10-08 UTC，第62批[PS局部删点响应](work/plane-deletion-local-response.md)及[完整非作者审稿](work/review-plane-deletion-local-response.md)已采用。原完整mask的精确强度导数、同一删点自由态的cosh局部响应、保留实际平面密度的单点比较成立。零剂量弱反射下项有C/R上界；它未上界真实响应，PS9?／PD19?仍缺同一随机洞法则下的有效退火下界。[来源与域](input/plane-response-source-audit.md)、[冻结档案](input/plane-response-intake/frozen-manuscripts.json)、[第61批回执](input/publication-batch61.json)已存。原正Binder幅度、完整二阶/native/hard恢复与固定纯幂全网格全部矩的非高斯共形目标尚未解决。
