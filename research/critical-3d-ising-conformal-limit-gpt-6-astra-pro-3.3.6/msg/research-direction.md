@@ -31,7 +31,15 @@ The [one-source/three-source test](../work/odd-cut-energy.md) is now complete on
 
 The [free-chain calculation](../work/physical-even-mode-calibration.md) replaces an abstract calibration by an exact physical source. It proves that its common even mode is of the same order as \(\delta\), with a source-variance/deficit ratio approaching \(7/3\) after the ordered long-chain and strong-coupling limits. Thus constants one or two cannot hold uniformly over all finite free graphs and all positive couplings.
 
-This does not prove an upper comparison with constant \(7/3\). A newly derived tree-path representation motivates a targeted branching calculation with the exact original leaf source; this is new structural evidence for a bounded experiment, not a restart of the earlier generic finite-graph sweep. Any conclusion must retain the distinction between an abstract bounded-degree tree and an induced subgraph of the cubic lattice, and between a boundary leaf source and the original smooth bulk smearing.
+The [exact tree-path calculation](../work/query-even-mode.md) now proves that \(7/3\) is not an upper comparison constant: a depth-six binary tree with its original leaf source supplies a finite rational certificate. Its fixed-coupling limiting ratio can exceed four. The [complete threshold analysis](../work/tree-threshold-appendix.md) identifies the greatest fixed-parameter long-binary-tree ratio as
+\[
+\frac{32\sqrt2-33}{3}=4.0849446653\ldots .
+\]
+It also proves this same finite limit for every depth-dependent approach to the binary moment threshold. At the analogous threshold for a regular \(b\)-ary tree, the ratio strictly decreases with \(b\). Both manuscripts have separate nonparticipant reviews.
+
+These facts justify ending this particular divergence search. The apparent singular growth of the separate fourth-order quantities cancels in their physical ratio, uniformly in the critical window. The calculations raise a necessary constant; they do not disprove the existence of every finite constant. No broader sweep is currently justified. Abstract regular trees and boundary leaf weights remain distinct from induced cubic graphs and the original smooth bulk source.
+
+The next structural question is whether the original sourced-plus-vacuum current law admits a common experiment with the bounded allocation likelihood. A completed manuscript reconstructing an external current-color coupling and its same-source information consequences is under separate review. It must retain the exact current multiplicities, original pair weights, complete support components, and ordered finite-source free-box passage. A source-only current cannot be silently replaced by a sourced-plus-vacuum union.
 
 ## Retained open branch
 
