@@ -2,6 +2,24 @@
 
 Updated: 2026-10-08. Initial source snapshot: `f0b3f4bdf6165b10c6b543626709258e0f2dc13d`.
 
+## Batch 77 status — common occupation compatibility; exact mass-variance rigidity
+
+**Original goal: OPEN.** The new complete results are [TDC](../work/unconditional-plane-dirichlet-compatibility.md), [OCL](../work/natural-plane-common-occupation-law.md) and [SMR](../work/spectral-mass-plane-prediction-rigidity.md). They continue the exact original critical free model and the actual prescribed SQ covariance branches. They establish neither one fixed pure-power normalization nor full-mesh field convergence.
+
+TDC proves that the true source-transformed inverse covariance is a Dirichlet form on the complete weighted physical plane, without defect collapse. It pays the genuine finite-energy trace and original-source excessivity, including the needed extended-space and inverse-operator domains. The plane inverse is nonlocal even in the Coulomb equality family.
+
+OCL constructs one actual auxiliary finite positive Radon occupation law for the whole fixed-plane resolvent functional. It proves the positive integrable density j, kappa_P*j=b_P, full-domain energy identity, finite killing measure and finite-lifetime Hunt representation. The law has mean h squared times area and a zero-measure atom of mass p0 in (0,1). The interpretation as the actual Ising occupation limit remains conditional on NKO's original defect-zero premise. This is a compatibility result and no original-current pathwise coupling is supplied.
+
+SMR writes the exact nonlinear-minus-linear reflected-energy defect as an integral of variances over the actual spectral mass. A positive-height point defect vanishes if and only if that mass is a single atom. Otherwise every positive height gives a strictly positive defect, which transfers to one fixed nonnegative smooth source by a proved separated-source approximation. The equality family is exactly Coulomb/Yukawa. No theorem here rules those kernels out for the original critical branches; no uniform lower bound over all nonsingleton measures is claimed.
+
+HPS identifies the original microscopic energy limits, but [CP6/CP14](../work/conditional-boundary-projection-continuity.md) still requires approximation of the full nonlinear posterior by the declared limiting observations. A spectral variance formula, a nonlocal auxiliary process or a positive microscopic gain does not pay that condition or supply a non-Gaussian field law.
+
+The [peer intake](../input/batch77-peer-frontier-intake.json) updates the native routes. P333 gives anti-small-mass information for a Gaussian average of many sections of the same augmented component. P334 gives rigorous observation-only nonlinear and linear marked-sign recovery ceilings. P335 gives a new quantitative original first-component capacity/fourth-defect lower bound that can still vanish. P339 supplies exact boundary tilt, finite-moment/complex-zero transfer and screening obstructions. All are judged by their stated hypotheses and exact source readings; none is promoted into the missing uniform native floor.
+
+The next concrete interface is a source-pair law with marks on opposite sides of a fixed plane. At each lattice scale its nearest-neighbor component meets that plane, but the natural weight of one intersection vertex tends to zero. The required small-section probability estimate must therefore be uniform before exchanging scale and observation-strength limits. Current source-polarization and thin-section work is in progress, not presumed complete or saved by this status paragraph.
+
+See the [resumption](../input/batch77-resumption.md), [source index](../input/batch77-source-index.json) and [artifact report](../checks/batch77-artifact-report.json) for exact independent reviews, source scopes, the one map-history clarification and the publication boundary.
+
 ## Batch 76 — microscopic linear-continuity gap closed; nonlinear boundary gap still open
 
 [HPC](../work/hard-plane-linear-energy-continuity.md) proves continuity of the optimal prediction energy over the entire microscopic plane's closed **linear** spin span for the original Gaussian and every fixed real Schwartz source. The original SQ calibration, selected kernel and critical free nearest-neighbor model are preserved. The missing upper bound uses original-model momentum monotonicity, good-box convergence and a source truncation with a smaller normal denominator; the matching lower bound uses the true plane marginal. This is stronger than convergence of a chosen continuum decoder class.

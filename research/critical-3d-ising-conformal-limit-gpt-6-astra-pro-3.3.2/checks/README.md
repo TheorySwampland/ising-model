@@ -1,5 +1,17 @@
 # Reproducible finite mathematical checks
 
+## Batch 77 — complete form, occupation and rigidity audits
+
+The [artifact report](batch77-artifact-report.json) and [source index](../input/batch77-source-index.json) distinguish analytical reviews from object identity checks. The exact TDC/OCL/SMR author manuscripts have **276/347/293 literal LF**, respectively, and **24/28/21 complete display blocks**. Each entire manuscript, its unnumbered proof and its source/scope ledger has one complete nonauthor mathematical review. The same reviewer then binds the exact canonical and reversible map while retaining the separately actual complete raw-review prefix.
+
+TDC's review checks the actual radial Stieltjes input, finite-energy weighted-plane trace, quasi-support versus topological support, closed-generator inverse, extended-space Gaussian source and excessivity. OCL's review checks the full-domain Fourier pairing, positive integrable source density, ordinary convolution before form-domain extension, finite killing measure, actual physical-plane Hunt process, finite positive lifetime and one common Laplace law for all bounded nonnegative Borel profiles. SMR's review checks exact Fourier phases/constants, signed Fubini, complete plane-Hilbert density, mass variance, one-mass rigidity and fixed-source microscopic normalization.
+
+There are **zero required mathematical or author-source-text corrections**. One TDC map metadata sentence copied a pending-review state without a historical qualifier. The reviewer requested clarification; a new immutable map changes only roles.scope, and the full old map, exact scalar inverse and final review retain that history. Neither the author raw nor canonical proof changes. This is recorded separately from mathematical/source corrections.
+
+Root contributed to TDC/OCL and authored SMR. The SMR reviewer had contributed to the already credited TDC/HPS/OCL dependencies but supplied none of SMR's new theorem before its freeze; its review discloses that distinction and does not re-review those dependencies independently. Source intake from other units is explicitly not an additional complete-review vote.
+
+No new mathematical program, numerical experiment, spin enumeration or Monte Carlo test was run. Executed artifact checks verify whole actual UTF-8 bodies, bytes/LF/SHA-256/Git identities, complete raw-prefix equality, reversible maps, every full display block, local links, the current own-prefix/instruction leaves and every undeclared tree leaf. Publication and postcommit whole-body verification are later recorded separately; neither this planned filename nor a computed object hash pre-certifies them.
+
 ## Batch 76 verification: complete microscopic linear energy and separated sources
 
 The [HPC review](../work/review-hard-plane-linear-energy-continuity.md) covers all **422 raw LF /40 complete displays**, including the critical-state Fourier passage, original normalization, independent plane marginal, good-box convergence, source budgets, quotient at a zero denominator, complete linear-span variational bounds and fixed Schwartz extension. The [HPS review](../work/review-separated-source-plane-prediction.md) covers all **344 raw LF /29 complete displays**, including the signed-measure quantifiers, reflection-positive error estimate, fixed-smoothing order of limits, continuum functional, point and folding cases, separately imported infinite-plane theorem and conditional Riesz calculation.

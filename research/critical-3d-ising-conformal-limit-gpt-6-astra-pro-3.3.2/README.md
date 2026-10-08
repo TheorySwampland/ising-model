@@ -2,7 +2,21 @@
 
 This is an independent research unit for the [complete fixed-lattice target](input/problem.md), initialized on 2026-10-06. The original problem remains unresolved.
 
-## Latest research batch: 76 — complete microscopic plane prediction, from smooth to point sources
+## Latest research batch: 77 — plane occupation compatibility and spectral prediction rigidity
+
+The [TDC theorem](work/unconditional-plane-dirichlet-compatibility.md) proves that every actual NKO/PFI SQ covariance kernel supplies the full source-transformed plane Dirichlet form, independently of any fourth-defect-collapse assumption. The original-kernel radial Stieltjes representation, true plane trace, closed-generator inverse and positive-source excessivity are paid explicitly. This answers the compatibility question left by [ICM](work/occupation-laplace-dirichlet-factor.md); it does not assume its joint-Laplace premise.
+
+The [OCL theorem](work/natural-plane-common-occupation-law.md) goes further: the exact full-plane resolvent functional is the Laplace functional of one finite positive random Radon measure, simultaneously for every bounded nonnegative Borel profile. The proof first constructs an actual nonnegative integrable density j, establishes the ordinary convolution and full-domain form identities, and then uses the finite killing measure of the regular h-transformed Hunt process. The resulting law has mean h squared times plane area and zero-measure atom p0. Every needed lifetime and exceptional-set statement is checked. This is an auxiliary representation. It becomes an identified original-current occupation limit only under the already stated NKO defect-zero hypothesis.
+
+The [SMR theorem](work/spectral-mass-plane-prediction-rigidity.md) computes the exact spectral-mass variance behind the nonlinear-minus-linear reflected-energy defect. For each separated source, it uses the complete plane Hilbert space, with all Fourier phases and constants fixed. The defect at one positive-height point vanishes exactly for a single spectral mass. The resulting equality kernels are Coulomb or Yukawa; all other actual mass measures give a strictly positive point defect and a positive fixed smooth witness. [HPS](work/separated-source-plane-prediction.md) supplies the matching original microscopic energy convergence. The new strictness criterion does not require a Riesz hypothesis, but it does require the actual mass measure not to be a singleton, which is not proved universally.
+
+These conclusions change the route assessment: fixed-plane positivity and common Laplace compatibility are insufficient by themselves for a contradiction. Native source-current geometry and genuine observation-only nonlinear recovery remain promising interfaces. The [fixed-ref peer intake](input/batch77-peer-frontier-intake.json) distinguishes the original first sourced component, augmented component, hidden marked color, and auxiliary occupation law, and preserves the exact reader/source scopes. In particular the new quantitative native lower bounds can still vanish, and the recovery ceilings still need an actual observer exceeding them.
+
+The exact raw proofs, separate complete independent reviews and their final bindings are archived through the [source index](input/batch77-source-index.json). TDC/OCL/SMR contain 24/28/21 unchanged display blocks. The only postreview metadata clarification concerns a historical pending-review sentence in the TDC map; no author proof or source statement is rewritten. See the [resumption record](input/batch77-resumption.md) for the current original-model gaps and the next crossed-plane small-mass interface.
+
+The original full all-real-mesh, fixed-power, non-Gaussian conformal scaling-limit target remains open. None of these auxiliary process laws or energy formulas supplies nonlinear CP continuity, a scale-independent native Binder floor, field uniqueness, all Schwartz mixed moments or special conformal covariance.
+
+## Previous research batch: 76 — complete microscopic plane prediction, from smooth to point sources
 
 Batch 76 adds [HPC](work/hard-plane-linear-energy-continuity.md) and its [complete independent review](work/review-hard-plane-linear-energy-continuity.md), followed by [HPS](work/separated-source-plane-prediction.md) and its [complete independent review](work/review-separated-source-plane-prediction.md). The original non-Gaussian conformal-limit target remains **OPEN**.
 
