@@ -1,0 +1,181 @@
+{
+  "title": "Independent review of finite real heat-bath score response",
+  "batch": 13,
+  "date_UTC": "2026-10-08",
+  "reviewer": "nonlinear_frontier",
+  "author_under_review": "root / Lacia",
+  "repository": "ACACIA0047/ising-model",
+  "fixed_ref": "70e34b605c38eb19655a9b235adc11d8d1caf010",
+  "fixed_tree": "1ac54f428e271dc0d8d4832f4012c1b37a14ef80",
+  "unit": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5",
+  "status": "PASS; no mathematical revision requested by this reviewer",
+  "reviewed_main": {
+    "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/score-tilt-response.md",
+    "bytes": 22729,
+    "lines": 544,
+    "git_blob": "57888ae0a9c792e57982d8983eabcd3d5b8451e6",
+    "sha256": "060af52d3d9a62818fe382d9e99381e4a46a0fa66e5478e2deabdf2945148a19",
+    "read_scope": "All ST1-ST40: initial full reads 1-280 and 281-end; final frozen body collectively reread 1-80, 78-94, 90-460 and 460-544.",
+    "adoption_scope": "Entire new mathematical manuscript, its assumptions, inherited inputs and limitations."
+  },
+  "reviewed_author_source": {
+    "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/input/score-tilt-source.json",
+    "bytes": 17720,
+    "lines": 251,
+    "git_blob": "3a408e10e22a603f153ca8ed2f2d259b5560ee2b",
+    "sha256": "61f4b98815e407b467888c41f72a786ec848f83b9ab3876a17eccc481e71568c",
+    "read_scope": "All 251 lines of author source record.",
+    "adoption_scope": "Author provenance and source-scope declarations; not automatic adoption of its peer screen."
+  },
+  "review": {
+    "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/score-tilt-review.md",
+    "bytes": 22045,
+    "lines": 275,
+    "git_blob": "aee1348df5d54c31ad50347ca71a977dc07e0cdd",
+    "sha256": "e30e9cc1bf47fa7c6d3dd69200b13b5616b1869cee5b56e35dcacde96a7ed2e6",
+    "read_scope": "Complete independent proof reconstruction and source/quantifier review.",
+    "adoption_scope": "Review verdict PASS within the stated scope."
+  },
+  "guidance": {
+    "path": "AGENTS.md",
+    "local_copy": "/workspace/scratch/1b6c58997101/batch12-nonlinear-source/root-AGENTS.md",
+    "bytes": 997,
+    "lines": 30,
+    "git_blob": "a25aef365903faa0f4faed1f8b6255385620b25d",
+    "sha256": "afe333ebbc3f829b825e8687cf14fe4281a03f577c9cb0444e46990ce3ec6a92",
+    "ref": "70e34b605c38eb19655a9b235adc11d8d1caf010",
+    "read_scope": "Previously read complete exact GitHub bytes; checked unchanged at this batch tree. AGENTS2 not read."
+  },
+  "read_sources": [
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/slow-spectrum-response.md",
+      "bytes": 32691,
+      "lines": 810,
+      "git_blob": "4d52eee2ad9e8e595c8a98e7dc64acbcfe6a2854",
+      "sha256": "ce9c6728219e0cfef7ab75e48a7beab877cd48cc4ec919636ece6d4230fc190e",
+      "read_scope": "Complete 810-line body in this batch, read in ranges 1-310, 311-630, and 630-end; SS1-SS60.",
+      "adoption_scope": "Exact H/Gamma convention, fixed-layer contact/mgf bounds, common seminorm, Gram identities, actual spectral hierarchy and all-real slow-degree construction. Upstream HQ/DR/EL/CL foundations retain earlier audit scope.",
+      "ref": "70e34b605c38eb19655a9b235adc11d8d1caf010",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/70e34b605c38eb19655a9b235adc11d8d1caf010/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/slow-spectrum-response.md",
+      "fixed_tree_verified": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/even-moment-response.md",
+      "bytes": 31329,
+      "lines": 520,
+      "git_blob": "15b12eeb88d2fcd67d4b3a36eda922ee6b9a7141",
+      "sha256": "7f9d6b1ffad6644a2fc1d43e0ce7ef540d4a0c63c0c9f0f31f64666d87e929cb",
+      "read_scope": "Current lines 1-55 and 75-175, including all of subsection 2.3 and the repeated-label argument EM8. Earlier batch-12 selected reads are not represented as a current complete read.",
+      "adoption_scope": "Only ordinary-spin Wick upper bound and stated original infrared input; no new adoption of its all-Lp theorem or its complete external dependency chain.",
+      "ref": "70e34b605c38eb19655a9b235adc11d8d1caf010",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/70e34b605c38eb19655a9b235adc11d8d1caf010/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/even-moment-response.md",
+      "fixed_tree_verified": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/dominated-contact-response.md",
+      "bytes": 25722,
+      "lines": 440,
+      "git_blob": "922ed4e4e72cc6e740ca3abbbe4c992112e67706",
+      "sha256": "2488a913bd2975b40c428a5ca26fe40c7aec22c910dd837020fc1b2c5184d1d6",
+      "read_scope": "Full independent review performed by this reviewer in batch 12; inherited here, not newly reread in full.",
+      "adoption_scope": "Prior actual pair-tilt weakening cone and pure trace-free source limitation; no new premise for ST complex Stein proof.",
+      "ref": "70e34b605c38eb19655a9b235adc11d8d1caf010",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/70e34b605c38eb19655a9b235adc11d8d1caf010/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/dominated-contact-response.md",
+      "fixed_tree_verified": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/review-dominated-contact-response.md",
+      "bytes": 22715,
+      "lines": 211,
+      "git_blob": "d852dc30ad4337207833f994b648d46007dde12e",
+      "sha256": "d536b4fe400c484032a3e8cace807d5cd5f43f8b03c505508ee9c6a532ea8611",
+      "read_scope": "Reviewer-authored complete batch-12 audit, inherited historical result.",
+      "adoption_scope": "Scope and provenance of previous DC verification, not an independent second review of my own audit.",
+      "ref": "70e34b605c38eb19655a9b235adc11d8d1caf010",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/70e34b605c38eb19655a9b235adc11d8d1caf010/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/review-dominated-contact-response.md",
+      "fixed_tree_verified": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/ENTRY.md",
+      "bytes": 4655,
+      "lines": 58,
+      "git_blob": "a8306ef1bd22bfb53c3f527d33689c1a1fe5aa53",
+      "sha256": "b40e7909c805639e17a2e0f9ffa95fda86f9eda1f4a1e99f20829ca25fca92ca",
+      "read_scope": "Full at this batch start.",
+      "adoption_scope": "Original problem and unit scope.",
+      "ref": "70e34b605c38eb19655a9b235adc11d8d1caf010",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/70e34b605c38eb19655a9b235adc11d8d1caf010/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/ENTRY.md",
+      "fixed_tree_verified": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/input/problem.md",
+      "bytes": 2304,
+      "lines": 19,
+      "git_blob": "a7f72f81c2525372171d0ae3b6470d77a32bf8c6",
+      "sha256": "31ea07693014d989d8c1ad32ee69fce36a0a9407e9978ec1e393ff2d59848a4b",
+      "read_scope": "Full at this batch start.",
+      "adoption_scope": "Fixed-power all-real field/moment/conformal target remains unproved.",
+      "ref": "70e34b605c38eb19655a9b235adc11d8d1caf010",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/70e34b605c38eb19655a9b235adc11d8d1caf010/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/input/problem.md",
+      "fixed_tree_verified": true
+    }
+  ],
+  "independently_reconstructed": [
+    "ST8-ST10: odd Walsh cross-group Wick pairing, weighted covariance double sum, actual magnetic Gamma parity and lambda*N scale.",
+    "ST12-ST17: exact flip identity, all deterministic remainder orders, L2-contact/exponential-score Cauchy-Schwarz, complex ODE, bilinear multi-source covariance, local analytic logarithm and fixed score derivatives.",
+    "ST18-ST25: actual local-score law, finite-dimensional C2 and BL bounds, all real likelihood powers, both entropy signs, Gaussian total variation integral and measurable original-field decoder.",
+    "ST26-ST33: smooth odd cutoff, positive denominators, bounded product-test derivatives, precise Holder exponents, N^(-eta/(2S+eta)) balance and conditional genuine pair-source identity.",
+    "ST34-ST37: all-real uniform fixed-layer thresholds, finite initial d=0 inherited from SS51, profile and normalization quantifiers, score exponential UI and conditional joint-law change of measure.",
+    "ST38-ST39: exact trace-free edge coefficient sum, weighted Schur upper bound, block Rayleigh lower bound and Hilbert-Schmidt estimates for the IR envelope only.",
+    "ST40: independent-bond heat-bath factor two, centered standardized score and third/fourth cumulants."
+  ],
+  "scope_limits": [
+    "No residual exponential tail is proved; ST29 is essential to untruncated genuine nearest-neighbor finite tilt.",
+    "The finite score tilt is generally a finite-range multispin tilt, not a pure pair-coupling perturbation.",
+    "Fixed macroscopic tests do not imply full-field TV convergence or complete-record L1 conditional Gaussianity; ST25 gives an actual decoder obstruction.",
+    "Growing-layer results have qualitative convergence under chosen thresholds, not arbitrary degree growth or unchanged fixed-layer rates.",
+    "Magnetic tightness and an existing joint-law subsequence are not produced by score response.",
+    "The IR envelope lower bound is not an actual critical Ising covariance lower bound.",
+    "Zero spectral atom, nonzero stress amplitude, nonlinear Ward identities and the original non-Gaussian conformal full limit remain open."
+  ],
+  "reading_boundaries": [
+    "Complete SS body read, but its external primary and older own-unit dependency chains were not all newly audited.",
+    "EM read only the listed input and finite ordinary-Wick sections, not its whole moment proof in this review.",
+    "Author-source peer screen read as provenance only; peer weighted-row documents were not separately reopened by this reviewer and are not proof premises.",
+    "No new primary-source theorem was adopted during this review; finite deductions are self-contained on the explicit audited inputs."
+  ],
+  "revision_history": [
+    {
+      "stage": "initial author object",
+      "identity_scope": "Author reported prefix 8c985cc2 and 22693 bytes; no full initial fingerprint is fabricated.",
+      "status": "Superseded; not final reviewed object."
+    },
+    {
+      "stage": "author corrections during review",
+      "changes": [
+        "ST39 lower asymptotic restricted to sufficiently large real N.",
+        "Input label SS5 changed to ST5.",
+        "Header now links independent review."
+      ],
+      "reviewer_action": "Rechecked final text; no mathematical revision requested by this reviewer."
+    },
+    {
+      "stage": "review freeze",
+      "main_git_blob": "57888ae0a9c792e57982d8983eabcd3d5b8451e6",
+      "author_source_git_blob": "3a408e10e22a603f153ca8ed2f2d259b5560ee2b",
+      "review_git_blob": "aee1348df5d54c31ad50347ca71a977dc07e0cdd"
+    }
+  ],
+  "verification": {
+    "method": "Independent analytic proof reconstruction; no new critical simulation or author-enumeration replay.",
+    "finite_calibration": "ST40 checked algebraically by explicit two-endpoint heat-bath action and product partition differentiation.",
+    "structural_checks": [
+      "All 40 ST tags in order.",
+      "STR1-STR3 in order.",
+      "Balanced display and inline math delimiters.",
+      "All non-source relative manuscript links resolve.",
+      "Final main and author-source fingerprints match root frozen objects.",
+      "Every inherited fixed-ref local file has exact git blob match in the full checkpoint tree."
+    ]
+  }
+}

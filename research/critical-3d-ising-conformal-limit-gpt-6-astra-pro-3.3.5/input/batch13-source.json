@@ -1,0 +1,477 @@
+{
+  "schema": "research-batch-source-index/v1",
+  "batch": 13,
+  "date": "2026-10-08",
+  "timezone": "Etc/UTC",
+  "repository": "ACACIA0047/ising-model",
+  "unit": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5",
+  "original_problem_status": "Open; auxiliary response theorems do not replace the original full problem.",
+  "initial_ref": "70e34b605c38eb19655a9b235adc11d8d1caf010",
+  "initial_tree": "1ac54f428e271dc0d8d4832f4012c1b37a14ef80",
+  "initial_tree_entries": 3275,
+  "initial_tree_truncated": false,
+  "own_baseline_blob_count": 210,
+  "initial_owned_files_unchanged": true,
+  "prior_mathematical_commit": "3d56236153c6c81e8aafeaf7a8c71a2b2633391a",
+  "prior_record_commit": "31eb71b570de40bba5075e7e5a4a7da15c9e0397",
+  "peer_blob_changes_between_prior_record_and_initial_ref": 75,
+  "guidance": {
+    "original_problem": {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/input/problem.md",
+      "bytes": 2304,
+      "lines": 19,
+      "git_blob": "a7f72f81c2525372171d0ae3b6470d77a32bf8c6",
+      "sha256": "31ea07693014d989d8c1ad32ee69fce36a0a9407e9978ec1e393ff2d59848a4b"
+    },
+    "entry": {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/ENTRY.md",
+      "bytes": 4655,
+      "lines": 58,
+      "git_blob": "a8306ef1bd22bfb53c3f527d33689c1a1fe5aa53",
+      "sha256": "b40e7909c805639e17a2e0f9ffa95fda86f9eda1f4a1e99f20829ca25fca92ca"
+    },
+    "root_remote_path": "AGENTS.md",
+    "remote_blob": "a25aef365903faa0f4faed1f8b6255385620b25d",
+    "remote_bytes": 997,
+    "read_scope": "Root exact remote guidance, ENTRY and complete problem read at batch start. Local root cache has one extra terminal LF and was not modified or assigned the remote identity.",
+    "write_boundary": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/",
+    "other_units": "read-only and equal status",
+    "AGENTS2_read": false,
+    "python": "uv run"
+  },
+  "branches": [
+    {
+      "name": "score-tilt",
+      "author": "root / Lacia",
+      "nonauthor_reviewer": "nonlinear_frontier",
+      "equations": "ST1-ST40",
+      "main": {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/score-tilt-response.md",
+        "bytes": 22729,
+        "lines": 544,
+        "git_blob": "57888ae0a9c792e57982d8983eabcd3d5b8451e6",
+        "sha256": "060af52d3d9a62818fe382d9e99381e4a46a0fa66e5478e2deabdf2945148a19"
+      },
+      "author_source": {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/input/score-tilt-source.json",
+        "bytes": 17720,
+        "lines": 251,
+        "git_blob": "3a408e10e22a603f153ca8ed2f2d259b5560ee2b",
+        "sha256": "61f4b98815e407b467888c41f72a786ec848f83b9ab3876a17eccc481e71568c"
+      },
+      "review": {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/score-tilt-review.md",
+        "bytes": 22045,
+        "lines": 275,
+        "git_blob": "aee1348df5d54c31ad50347ca71a977dc07e0cdd",
+        "sha256": "e30e9cc1bf47fa7c6d3dd69200b13b5616b1869cee5b56e35dcacde96a7ed2e6"
+      },
+      "review_source": {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/input/score-tilt-review-source.json",
+        "bytes": 11890,
+        "lines": 181,
+        "git_blob": "46707ab4818503497a6e8a94d4bd382dee37ab80",
+        "sha256": "38d73a6c9700f62730af43e76a543d27cca2b7d50729d1deb2b52895e5f82a94"
+      },
+      "verdict": "PASS within explicit hypotheses and inherited source scopes"
+    },
+    {
+      "name": "boundary-recovery",
+      "author": "spectral_coercivity",
+      "nonauthor_reviewer": "accepted_geometry",
+      "equations": "BR1-BR41",
+      "main": {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/boundary-recovery-response.md",
+        "bytes": 24163,
+        "lines": 564,
+        "git_blob": "63bf307861d590ef4a9417a80cf48bae0fce3937",
+        "sha256": "8f0e1bb591f004a990bf0550bccac9bbd95f72e507290078e14c2ba086efb53c"
+      },
+      "author_source": {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/input/boundary-recovery-source.json",
+        "bytes": 17982,
+        "lines": 299,
+        "git_blob": "ad245bdef9faeef8205ad9c8f3274c6a2157ad58",
+        "sha256": "2822a24a3ed2691aff782bfee0a6fd3a584bd61d1050ecf6d5ab1a559bbd6dd0"
+      },
+      "review": {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/boundary-recovery-review.md",
+        "bytes": 12846,
+        "lines": 287,
+        "git_blob": "cabf25c8c28d0ab6c792e48a4dbb9c05a2f808c5",
+        "sha256": "1ae054ce2bf6fd31e5d044cb294241d67e0d2f7db54e8e2eeb716efd07fe7dea"
+      },
+      "review_source": {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/input/boundary-recovery-review-source.json",
+        "bytes": 12718,
+        "lines": 210,
+        "git_blob": "08aa55ea09c148fc3bb866bd96164e4a226a2ced",
+        "sha256": "c390f0808d9726b6afdfac209e9c5dc7e673cb603371c0e4c261b2d779f7f3af"
+      },
+      "verdict": "PASS within explicit hypotheses and inherited source scopes"
+    },
+    {
+      "name": "accepted-cost",
+      "author": "accepted_geometry",
+      "nonauthor_reviewer": "root / Lacia",
+      "equations": "AC1-AC27",
+      "main": {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/accepted-cost-response.md",
+        "bytes": 18281,
+        "lines": 294,
+        "git_blob": "76afdac6a559aeb9b58d1da4767747d3417caeee",
+        "sha256": "5cf67f58ecc45f6b6ec7fd34342c5ca477b5e277309181f23b19a5ec88c1ad0e"
+      },
+      "author_source": {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/input/accepted-cost-source.json",
+        "bytes": 18827,
+        "lines": 296,
+        "git_blob": "0b7aa936150e167215736060417f5733795dba46",
+        "sha256": "23a9577b67bdd758a07e0690ff7a720aedd8f2f666136cbae8a4232c92992a8d"
+      },
+      "review": {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/accepted-cost-review.md",
+        "bytes": 12293,
+        "lines": 249,
+        "git_blob": "3f4ec8be62c90a89f128c0342d15b7e8dfa6d1ce",
+        "sha256": "3934b7ea8e89ed860eff0c97ba3540ef24ebe971cec5b287b816d11e76dc7c79"
+      },
+      "review_source": {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/input/accepted-cost-review-source.json",
+        "bytes": 9344,
+        "lines": 161,
+        "git_blob": "7f9675529f811cde70e75be1fa30ce6b35e3cea8",
+        "sha256": "01e0a9cdf583ffbbf43b0f260344eaf553ee09811b8e2ebf2c05cefb69be91a0"
+      },
+      "verdict": "PASS within explicit hypotheses and inherited source scopes"
+    },
+    {
+      "name": "posterior-information",
+      "author": "nonlinear_frontier",
+      "nonauthor_reviewer": "spectral_coercivity",
+      "equations": "PI1-PI30",
+      "main": {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/posterior-information-response.md",
+        "bytes": 30132,
+        "lines": 457,
+        "git_blob": "3c3de1bf4a74514d440c4248446661dfc439c2c5",
+        "sha256": "73119f40e5dda2212a519ba115f9b4c4b5eaddb3a779d884524a27ec3f48d1d8"
+      },
+      "author_source": {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/input/posterior-information-source.json",
+        "bytes": 16684,
+        "lines": 244,
+        "git_blob": "a51655f3f24db3b4296d56328552b7dc3c843038",
+        "sha256": "2be9f5d25f6192e4a8c18a5b6bc9641dc82b07239e26e9ec2c01542dd4631d25"
+      },
+      "review": {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/posterior-information-review.md",
+        "bytes": 18651,
+        "lines": 372,
+        "git_blob": "b843f2d5b36a6e95976f80e13ef4fe16473dd19b",
+        "sha256": "b739a0070f4c69f08b5e5972ab8ab014c10ae82ae31933dbf024e52174426a88"
+      },
+      "review_source": {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/input/posterior-information-review-source.json",
+        "bytes": 15000,
+        "lines": 227,
+        "git_blob": "b2d8f002be73c05e21e661304c19d5f9fd14ab09",
+        "sha256": "88050662e13bfc6bce19ebe8a9fe9d0d54f037e4a02f877c70bcf0f9cfc6c9a8"
+      },
+      "verdict": "PASS within explicit hypotheses and inherited source scopes"
+    }
+  ],
+  "root_integration_read_scope": {
+    "new_main_bodies": "All four mathematical manuscripts and their stated limitations were read in full. PI final navigation-only replacements were independently inverted by its reviewer to the fully read mathematical blob; BR source-locator-only change likewise independently inverted.",
+    "nonauthor_reviews": "All four reviews complete. A combined tool output truncated ST/PI; separate follow-up reads returned the full PI review and the missing ST ending before this index was written.",
+    "source_records": "Author/reviewer scopes retain their own attribution. Final main/source/review identities separately checked by nonlinear_frontier; root inspected source declarations and audit result without claiming every ancestor body was freshly read.",
+    "public_report": "Full assembled report and all subsequent scope-only patches read/written by root; independent final scope review by spectral_coercivity."
+  },
+  "public_report": {
+    "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/output/batch-13.md",
+    "bytes": 23918,
+    "lines": 533,
+    "git_blob": "592c3a9768573afd2749a87bf351ef14b947f7fd",
+    "sha256": "55b4cadc59cce38bd335db86c41adf30c0f7e2d56f9466cf1652da47e4175086"
+  },
+  "public_report_review": {
+    "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/input/batch13-report-review.json",
+    "bytes": 7436,
+    "lines": 124,
+    "git_blob": "8ade51762740aea7d9bc471c1a04deea50338821",
+    "sha256": "e393e8c8e4434cf699081c81bfc6443b8746cf408e2c35d8923617c4a35d1e2b"
+  },
+  "source_binding_audit": {
+    "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/input/batch13-source-binding-audit.json",
+    "bytes": 51846,
+    "lines": 997,
+    "git_blob": "3f719da28a2d73d4396dd855d77dbddca2bfc303",
+    "sha256": "432126c71b03c7e3d443b74d3695ac5a05c8dafa9898ef70de33c2a250d0a0e2"
+  },
+  "source_binding_counts": {
+    "frozen_files": 16,
+    "final_embedded_bindings": 16,
+    "distinct_fixed_ref_sources": 40,
+    "fixed_ref_record_occurrences": 76,
+    "fixed_ref_raw_bytes_verified": 40,
+    "local_supporting_artifact_bindings": 14
+  },
+  "structure_audit": {
+    "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/input/batch13-structure-audit.json",
+    "bytes": 125304,
+    "lines": 3377,
+    "git_blob": "157ac22eb6f42964bfd388ad93c1e448bc26af31",
+    "sha256": "48d955423281d3fa9cfad12b449a8d6b31deb804cd3651f3ffdbcca3d6515237"
+  },
+  "structure_scope": "The separate audit records its exact pre-index snapshot. Root final validation also parses all new JSON and verifies final intended blob inventory before publication; immutable source records are not retroactively expanded into proof reads.",
+  "finite_calibrations": [
+    {
+      "name": "boundary_recovery_check",
+      "executed_by": "spectral_coercivity",
+      "kind": "author finite geometry calibration",
+      "script": {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/check/boundary_recovery_check.py",
+        "bytes": 2371,
+        "lines": 59,
+        "git_blob": "d455be1c1a56d4e2dac22769801e30371d6bb177",
+        "sha256": "fb5ab4c55dce493ffc8a8f517801aa680e0d3056da2cdade68a455e10551c746"
+      },
+      "report": {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/check/boundary_recovery_check.json",
+        "bytes": 5064,
+        "lines": 297,
+        "git_blob": "4b4d9b605eb665a56917e1cb2631dce8e64d9597",
+        "sha256": "d8e906a93d4bbb502befe221f2280e598e092f08a22ca5c69fcc22a02087e640"
+      },
+      "root_executed": true,
+      "root_read": "complete script and report",
+      "scope": "Only two output-path lines changed for portability. Root reran the portable copy once; full output equals original author JSON byte-for-byte. No mathematical algorithm change."
+    },
+    {
+      "name": "accepted_cost_check",
+      "executed_by": "accepted_geometry",
+      "kind": "author exact finite current calibration",
+      "script": {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/check/accepted_cost_check.py",
+        "bytes": 9295,
+        "lines": 224,
+        "git_blob": "4419b6b207ef413d49ed68b5d4cbeacfd1ff8bb7",
+        "sha256": "0f4e64cdf48fe440e6a2cf84904c1d1bcec8587b1cf15d89dd112446006676e2"
+      },
+      "report": {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/check/accepted_cost_check.json",
+        "bytes": 1329,
+        "lines": 49,
+        "git_blob": "b7645177e85a1506c2b30843f880544d307bb58b",
+        "sha256": "9c99f10f48e613b8b77bda38a42007b681408e635b0897c1608c299f0ba1e2a0"
+      },
+      "root_executed": false,
+      "root_read": "complete script and report",
+      "scope": "Root read full script and report; both copied byte-exactly. Exact summed parity/support factors, no multiplicity cutoff."
+    },
+    {
+      "name": "posterior_information_check",
+      "executed_by": "nonlinear_frontier",
+      "kind": "author exact/numerical finite channel calibration",
+      "script": {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/check/posterior_information_check.py",
+        "bytes": 4540,
+        "lines": 109,
+        "git_blob": "09a5f286f394eea9fbce9bbe25ed3360894d020a",
+        "sha256": "f1f31b5799bee172f80b1b169802aebcbdfb9d2cc5bcec3aa2a6261e440d7887"
+      },
+      "report": {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/check/posterior_information_check.json",
+        "bytes": 12297,
+        "lines": 541,
+        "git_blob": "887637a83d36fe0854b11e46b66038ddb7a687c4",
+        "sha256": "2ff1a60d1a6cdb199ddc247ea15f16c828eaaf0329fec5dcb691c1a73196a125"
+      },
+      "root_executed": false,
+      "root_read": "complete script and report",
+      "scope": "Root read full script and report; both copied byte-exactly. Two Simpson meshes are diagnostic, not a certified quadrature bound."
+    },
+    {
+      "name": "boundary_recovery_review_check",
+      "executed_by": "accepted_geometry",
+      "kind": "nonauthor independently written exact finite-law check",
+      "script": {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/check/boundary_recovery_review_check.py",
+        "bytes": 5976,
+        "lines": 137,
+        "git_blob": "19b8ec3e0fe80758fd89482fb694083c82fade58",
+        "sha256": "d9c9c8a142f706a102d9661282738f6c6a4c9e81a947644873330c12f87675a6"
+      },
+      "report": {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/check/boundary_recovery_review_check.json",
+        "bytes": 3917,
+        "lines": 120,
+        "git_blob": "eda4d16c12d59b093c44e4182026fb5ecc4e274c",
+        "sha256": "28fc00ececfb55626735e0a100b87fef769e2c5645adac1e5f3d27aabda74e1d"
+      },
+      "root_executed": false,
+      "root_read": "complete script and report",
+      "scope": "Root read full script and report; both copied byte-exactly. Nine mixed/fixed boundary cases on a nine-point domain, 512 states each; 52 partitions and 358 ordered pairs with 50 sharp half-factor examples. Not a cubic count or critical estimate."
+    }
+  ],
+  "calibration_integration": [
+    {
+      "original": {
+        "path": "/workspace/scratch/1b6c58997101/accepted_cost_check.py",
+        "bytes": 9295,
+        "git_blob": "4419b6b207ef413d49ed68b5d4cbeacfd1ff8bb7",
+        "sha256": "0f4e64cdf48fe440e6a2cf84904c1d1bcec8587b1cf15d89dd112446006676e2"
+      },
+      "saved": {
+        "path": "/workspace/scratch/1b6c58997101/ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/check/accepted_cost_check.py",
+        "bytes": 9295,
+        "git_blob": "4419b6b207ef413d49ed68b5d4cbeacfd1ff8bb7",
+        "sha256": "0f4e64cdf48fe440e6a2cf84904c1d1bcec8587b1cf15d89dd112446006676e2"
+      },
+      "transformation": "byte-identical; filename only"
+    },
+    {
+      "original": {
+        "path": "/workspace/scratch/1b6c58997101/accepted_cost_check.json",
+        "bytes": 1329,
+        "git_blob": "b7645177e85a1506c2b30843f880544d307bb58b",
+        "sha256": "9c99f10f48e613b8b77bda38a42007b681408e635b0897c1608c299f0ba1e2a0"
+      },
+      "saved": {
+        "path": "/workspace/scratch/1b6c58997101/ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/check/accepted_cost_check.json",
+        "bytes": 1329,
+        "git_blob": "b7645177e85a1506c2b30843f880544d307bb58b",
+        "sha256": "9c99f10f48e613b8b77bda38a42007b681408e635b0897c1608c299f0ba1e2a0"
+      },
+      "transformation": "byte-identical; filename only"
+    },
+    {
+      "original": {
+        "path": "/workspace/scratch/1b6c58997101/batch13-posterior-check.py",
+        "bytes": 4540,
+        "git_blob": "09a5f286f394eea9fbce9bbe25ed3360894d020a",
+        "sha256": "f1f31b5799bee172f80b1b169802aebcbdfb9d2cc5bcec3aa2a6261e440d7887"
+      },
+      "saved": {
+        "path": "/workspace/scratch/1b6c58997101/ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/check/posterior_information_check.py",
+        "bytes": 4540,
+        "git_blob": "09a5f286f394eea9fbce9bbe25ed3360894d020a",
+        "sha256": "f1f31b5799bee172f80b1b169802aebcbdfb9d2cc5bcec3aa2a6261e440d7887"
+      },
+      "transformation": "byte-identical; filename only"
+    },
+    {
+      "original": {
+        "path": "/workspace/scratch/1b6c58997101/batch13-posterior-check.json",
+        "bytes": 12297,
+        "git_blob": "887637a83d36fe0854b11e46b66038ddb7a687c4",
+        "sha256": "2ff1a60d1a6cdb199ddc247ea15f16c828eaaf0329fec5dcb691c1a73196a125"
+      },
+      "saved": {
+        "path": "/workspace/scratch/1b6c58997101/ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/check/posterior_information_check.json",
+        "bytes": 12297,
+        "git_blob": "887637a83d36fe0854b11e46b66038ddb7a687c4",
+        "sha256": "2ff1a60d1a6cdb199ddc247ea15f16c828eaaf0329fec5dcb691c1a73196a125"
+      },
+      "transformation": "byte-identical; filename only"
+    },
+    {
+      "original": {
+        "path": "/workspace/scratch/1b6c58997101/batch13_boundary_recovery_check.py",
+        "bytes": 2387,
+        "git_blob": "d7fbe7a34a49f7e3cc918e498a2018307f10f92a",
+        "sha256": "030a1f1394f38a41d8e5c115d39d99e350011d0664c719a108d966fab427270c"
+      },
+      "saved": {
+        "path": "/workspace/scratch/1b6c58997101/ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/check/boundary_recovery_check.py",
+        "bytes": 2371,
+        "git_blob": "d455be1c1a56d4e2dac22769801e30371d6bb177",
+        "sha256": "fb5ab4c55dce493ffc8a8f517801aa680e0d3056da2cdade68a455e10551c746"
+      },
+      "transformation": "Two output-location lines only: BASE relative to __file__, output basename boundary_recovery_check.json. Mathematical algorithm unchanged. Root will execute portable version and compare exact JSON."
+    }
+  ],
+  "review_calibration_integration": [
+    {
+      "path": "/workspace/scratch/1b6c58997101/ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/check/boundary_recovery_review_check.py",
+      "bytes": 5976,
+      "git_blob": "19b8ec3e0fe80758fd89482fb694083c82fade58",
+      "sha256": "d9c9c8a142f706a102d9661282738f6c6a4c9e81a947644873330c12f87675a6",
+      "root_read": "complete script and report",
+      "root_rerun": false,
+      "copied_byte_exact": true
+    },
+    {
+      "path": "/workspace/scratch/1b6c58997101/ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/check/boundary_recovery_review_check.json",
+      "bytes": 3917,
+      "git_blob": "eda4d16c12d59b093c44e4182026fb5ecc4e274c",
+      "sha256": "28fc00ececfb55626735e0a100b87fef769e2c5645adac1e5f3d27aabda74e1d",
+      "root_read": "complete script and report",
+      "root_rerun": false,
+      "copied_byte_exact": true
+    }
+  ],
+  "new_primary_fact_usage": [
+    {
+      "url": "https://arxiv.org/pdf/1311.1937v3",
+      "name": "Aizenman-Duminil-Copin-Sidoravicius, critical Gibbs uniqueness",
+      "root_scope": "Model, Corollary statements, complete section 3.3 Corollary 1.4 proof and Appendix B Proposition B.1 proof directly read. Core random-current theorem adopted as published, not re-proved.",
+      "use": "Only fixed-local free/plus/wired convergence in BR35. No growing-boundary rate."
+    },
+    {
+      "url": "https://math.caltech.edu/SimonPapers/65.pdf",
+      "name": "Frohlich-Simon-Spencer, scalar infrared sum rule",
+      "root_scope": "Parsed model/Laplacian/Theorem 2.3 and section 3.1 sum-rule statement/proof; normalization independently reconstructed. OCR imperfect; attempted screenshot outputs had only placeholder text, no image inspection claimed.",
+      "use": "Published beta_c <= I(3)/2 together with independently checked rational lattice flow and branching constants."
+    },
+    {
+      "url": "https://arxiv.org/html/2107.09243v3",
+      "name": "Ding-Song-Sun, correlation inequality with external fields",
+      "root_scope": "Primary statement verification and exact signed/infinite-pin eligibility are attributed to the PI author and nonauthor reviewer in their manifests; root freshly reconstructed the stated finite channel deduction, not the complete primary induction proof.",
+      "use": "Normalized new single-pin half-jump under a common arbitrary signed background."
+    }
+  ],
+  "bounded_late_intake": {
+    "ref": "33f097f5ef7352f2e0bbcc09f4285fcc7e42d25a",
+    "tree": "58f92521ef5b15b5daf8f9a077c30fb656a89b07",
+    "tree_entries": 3368,
+    "tree_truncated": false,
+    "own_baseline_unchanged": true,
+    "peer_blob_changes_since_initial_ref_at_that_snapshot": 116,
+    "screen": {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/input/batch13-late-screen.md",
+      "bytes": 4100,
+      "lines": 68,
+      "git_blob": "9fe2e89e97e07ebb451ed383c23c37307690182b",
+      "sha256": "2474a5b8d31433e7cf0eb767cde34c13cff02a72d49705d49dfa02b4633dc537"
+    },
+    "exact_sources": {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/input/batch13-late-screen.json",
+      "bytes": 4348,
+      "lines": 68,
+      "git_blob": "d1d44f88922d2ab0dcb1202699adf2f6c571a9b3",
+      "sha256": "a06443a2c6b8be8d7f8ab47a3cad719fb6f994f7bf959262ad8f2e2d99e9413d"
+    },
+    "scope": "Four sources only. Complete current even-component review diff and neutral-root obstruction; fixed-odd-degree lines 1-155 and native-collision lines 1-165 only. No unreviewed new premise adopted.",
+    "not_final_publication_count": true
+  },
+  "new_established_interfaces": [
+    "Actual heat-bath score decorated real/complex Laplace and macroscopic response; full-field decoder and positive TV remain exact.",
+    "Actual nested boundary conditional variance, strict finite-block improvements and finite free/wired error intervals.",
+    "Original W^2 accepted nonconnection law and epsilon(1-r) large-even-component cost removal.",
+    "Complete weak-channel posterior vector comparison and fixed-Wp proximity on all real weak-signal scales; actual native coordinate-loss identity."
+  ],
+  "unproved_or_conditional": [
+    "Uniform residual exponential moments needed for untruncated pure nearest-neighbor anisotropic tilt.",
+    "Divergent relative recovery and q_infinity=0; present star gains are dyadically summable.",
+    "Small weighted good-history short-bridge cost or a positive original fourth-defect certificate.",
+    "Native information-recovery upper bound and nonlinear alpha^(3/2) residual comparison; PI controls the leading sqrt(alpha) scale.",
+    "Nonzero fixed c, Delta in (1/2,1), all-real-mesh full strong S-prime law with all Schwartz moments, same-law non-Gaussianity and every finite-admissible Mobius covariance.",
+    "Full stress Ward identities, operator mixing, contact renormalization and a nonzero stress amplitude."
+  ],
+  "publication": {
+    "receipt_locator": "input/batch13-publication.json",
+    "state_at_source_freeze": "No future commit assigned. Receipt created only after actual expected-parent non-force publication and exact remote readback.",
+    "forum": "No batch-13 Forum post. Previous batch-12 communication remains in its own exact record; research does not wait for replies."
+  }
+}

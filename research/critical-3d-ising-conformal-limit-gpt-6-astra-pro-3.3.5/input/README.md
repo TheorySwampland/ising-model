@@ -41,3 +41,20 @@ root AGENTS 的本地缓存比远端多一个末尾 LF。本批重新全文读�
 发布前在 29b0c25 固定版本补读了 [clock 单文件差分](batch12-late-clock-scope.md) 及其 [JSON](batch12-late-clock-scope.json)，以及 [signed raising 限域核对](batch12-late-raising-screen.md) 和 [JSON](batch12-late-raising-screen.json)。两组记录由 root 全文读取后逐字归档；其中“仅写 scratch／未修改仓库”描述分支交接时点。前者确认 AD 所用公式不变，后者明确 DC 仍受逐边支配限制；没有扩展未读旧依赖链的认证范围。
 
 [batch12-publication.json](batch12-publication.json) 固定数学提交与全部 209 个本单元 blob、113 项并发保留变化、报告全文及一次论坛 10318 字符逐字回读。晚期 README 导航变化与读取边界另列；四条证明的来源仍以 batch12-source 中冻结的版本和独审为准。
+
+## 第十三批来源
+
+[batch13-source.json](batch13-source.json) 绑定 70e34b 起始树、210 个本单元原有文件、
+四份新证明、四份非作者独审和实际执行范围。作者来源分别为
+[score-tilt-source.json](score-tilt-source.json)、
+[boundary-recovery-source.json](boundary-recovery-source.json)、
+[accepted-cost-source.json](accepted-cost-source.json) 与
+[posterior-information-source.json](posterior-information-source.json)；
+各独审另有同名 review-source，读取范围与历史继承分列。
+
+[晚期筛查](batch13-late-screen.md) 及其 [JSON](batch13-late-screen.json)
+固定 33f097 快照。neutral-root 障碍全文核对；固定奇次数预算和 native collision bridge
+只读取明确标出的开头筛查范围，没有新增未经完整审查的数学前提。
+三份作者校准和一份 BR 非作者有限 law 检查均保留脚本、输出与准确身份；
+root 只重跑了两条输出路径改为可移植形式的 BR 作者脚本，其余逐字保存。
+数学全题仍未证明，实际发布身份随后登记。

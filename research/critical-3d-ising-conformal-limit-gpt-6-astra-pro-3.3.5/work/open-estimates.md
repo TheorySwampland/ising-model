@@ -600,6 +600,88 @@ q_\infty=\inf_R[\kappa-v_R/(R+1)^3]
 
 新的上界与低分支 O(N⁻¹) 剔除兼容，高分支接受平均仍未控制。条件互信息零而 W>1、域增加可使删域差增大或减小、相邻高分支立方体可有面积级逐记录成本，均已有有限反例。它们不决定原临界接受平均的尺度。
 
+### 4.25 有限实得分响应与原键源的残余尾
+
+[ST1–ST40](score-tilt-response.md) 已证明固定局部 Gram score 的 decorated 实/复 Laplace，
+原题规范下有限个固定 residual/spin 测试的 C² 误差 O(N⁻¹)、BL O(N⁻³ᐟ⁴)；
+充分慢局部层数保留全部快速谱的实响应，但不保留任意增长层的固定速率。
+完整配置 TV 的 Gaussian 平移极限一般为正，完整格点场可解码全部自旋。
+
+原键源 \(F_N=D_N+R_N\) 的明确待证输入为
+\[
+ \sup_N E\exp\{(S+\eta)|R_N(g)|\}<\infty
+ \quad(S>0,\eta>0).
+\]
+若成立，ST31 给有限实压力 Gaussian 接触分离与粗测试比较，
+固定层速率 \(N^{-\eta/(2S+\eta)}\)；当前无条件结论仅允许
+\(M_N=o(\log N)\) 的增长 residual 截断。
+二阶有界、所有 score 矩及弱独立均不证明上述指数尾。
+三维绝对 IR 包络的算符范数增长如 N¹ᐟ²，故一维加权行机制不能未经补强直接移植。
+
+### 4.26 真实相对边界恢复
+
+[BR1–BR41](boundary-recovery-response.md) 给无 shell 误差的
+\(v_{mL-w}=m^3v_{L-w}+\bar g_{L,m}^{(w)}\)。
+完整 star 的隔层得分严格改进每个旧固定块证书；
+一层尾项为
+\(\operatorname{sech}^4(6\beta_c)[L^{-2}-11/(7L^3)]\)，L≥2。
+三层隔网另有面积级增益，但分母不同，两式可取最大不能相加。
+
+固定块的实际边界平均现有 free/wired 有限区间；
+published critical uniqueness 只给固定 R 后外盒极限，不供同步增长速率。
+写 \(r_L=\kappa-v_{L-w}/L^3\)、\(\theta_L=(r_L-r_{2L})/r_L\)，
+除有限步归零外，
+\[
+ q_\infty=0\quad\Longleftrightarrow\quad
+       \sum_{j\ge0}\theta_{2^jL}=\infty.
+\]
+新绝对增益沿倍增可和，尚未满足该相对判据。
+下一步需要实际隔层预测中超出局部完整 star 的可观察方向及其可控制 Gram 代价，
+或有限证书中尺度稳定的比例恢复；局部唯一性加协方差算子有界仍不足以控制集体预测。
+
+### 4.27 原接受好历史中的奇图和短桥成本
+
+[AC1–AC27](accepted-cost-response.md) 将扩充内部记录的原 W² 接受律
+准确提升为两 sourced currents 不连接实验。
+合法总奇偶图下的正偶支撑受原边 Bernoulli 3/16 支配；
+固定点偶分量尾不损失逆接受概率。
+对 \(0\le f\le C(K)\)，保留真实原源、partner 和接受因子，已有
+\[
+ \int f\,1_{G_\varepsilon^c}\,d\mu\le\varepsilon(1-r).
+\]
+\(G_\varepsilon\) 的阈值依赖 \(\log(1+C(K))\) 和位置；
+未证明统一 O(log N)，也未依赖 E|K| 有界。
+
+因此只需继续估计 \(J_{\rm good}=\int\log W\,1_{G_\varepsilon}d\mu\)，
+使 \(h-2J_{\rm good}-2\varepsilon\) 有正余量。
+ladder 精确反例说明偶分量全是单点仍能有线性 log W：
+奇路径几何和潜在短桥总数必须在原接受平均中控制。
+不能通过更好的单簇偶尾、固定根占据单调性、忽略 W² 或改变部分域实现来跳过。
+晚到原 reserve 容量接口值得独立全文研究，但当前未合并为新的原四阶定理。
+
+### 4.28 完整后验主信号与原 native 恢复
+
+[PI1–PI30](posterior-information-response.md) 对完整 erasure 与全坐标匹配 Gaussian
+记录给 C4 hybrid 及完整后验值的概率尾。
+实际 Gaussian 自旋目标在所有实 N、
+\(\alpha_N\to0,\alpha_NN\to\infty\) 上，有限 Lipschitz 后验向量经
+\(\sqrt{\alpha_N}\) 归一后在任意固定 Wp 距离接近。
+它没有给全统计实验 TV，也没有给 raw/Hermite 次数尾。
+
+完整 Gaussian 通道有 \(q_{N,G}\ge c\alpha\)，原 native 坐标删除的真损失满足
+\[
+ \mathcal L_N\ge q_{N,G}-(2\delta_N-\delta_N^2).
+\]
+尚缺对 \(\mathcal L_N\) 的实际上恢复估计，或原 native 可测的集体非线性正见证。
+完整 product 实验之间的比较本身不生成 Binder 正性。
+零耦合稀疏例在所有 likelihood 矩趋一时仍有
+compound-Poisson/Gaussian 的信号归一后验分歧，准确定位相对小跳条件。
+
+本批仅控制 \(\sqrt\alpha\) 主阶；
+对扣除完整最佳线性 score 后的 \(\alpha^{3/2}\) residual 需要另行估计。
+晚到每个固定奇次数的 SQ Binder 预算常数依赖次数，
+不能与 PI 自动交换次数、全实尺度和信号归一极限。
+
 ## 5. 与完整原题逐项对照
 
 | 原题要求 | 本单元已经提供 | 尚未提供 |
@@ -636,3 +718,5 @@ q_\infty=\inf_R[\kappa-v_R/(R+1)^3]
 第十一批新增：全 Lp 接触矩仍不能删除固定倾斜的随机 Hessian；只用现有残余 L²/确定预算不能普遍去掉四阶 log 误差；有限正谱矩、指数谱尾和任意有限 score 层次仍允许零原子。图边界不能假装完整 collar，诱导分支不能换成所选树分支，根不能套用非根收缩。高分支主要质量仍须真实接受权下的模型估计。
 
 第十二批新增：纯无迹物理形变不能进入临界逐边弱化锥；带符号中心矩不能直接被正 Ising 中心矩支配；固定块 Poincaré 不可与增长块极限交换；真实 spin 子记录的 Lipschitz 收缩不能替换为最优线性 score 的一般条件恢复；实际删域差没有通用的背景单调性，同域四阶平均转移到部分域必须保留额外 W²。上述失败及其准确模型范围随本批主稿和独审保存。
+
+第十三批新增：宏观固定测试对实 score 倾斜不变不意味着完整配置或完整格点场 TV 趋零；原 residual 二阶预算不能删除实指数截断；绝对隔层正增益可和，不能替代相对恢复累计发散；偶电流分量小不控制奇路径间大量短桥的总成本；完整输出 likelihood 良好不推出信号归一后验 law 比较，固定奇次数预算也不能自动相加成完整非线性 residual。具体实际或有限模型区分见 ST、BR、AC、PI 及四份独审。

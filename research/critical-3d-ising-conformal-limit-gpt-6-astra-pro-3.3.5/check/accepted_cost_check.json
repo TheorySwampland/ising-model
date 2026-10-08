@@ -1,0 +1,49 @@
+{
+  "graphs": 64,
+  "marked_channels": 16384,
+  "nonzero_separation_channels": 3072,
+  "fixed_parity_separation_laws": 3648,
+  "conditional_edge_cases": 22656,
+  "accepted_record_equalities": 11136,
+  "diagonal_partner_channels": 2688,
+  "status": "PASS",
+  "arithmetic": "exact fractions; all counts analytically integrated",
+  "tanh_beta": "1/5",
+  "source_weights": [
+    1,
+    2,
+    3,
+    4
+  ],
+  "ladder": [
+    {
+      "length": 2,
+      "even_component_size": 1,
+      "fk_separation_probability": "288/313",
+      "W_squared": "97969/90000"
+    },
+    {
+      "length": 3,
+      "even_component_size": 1,
+      "fk_separation_probability": "3456/3925",
+      "W_squared": "15358561/13500000"
+    },
+    {
+      "length": 4,
+      "even_component_size": 1,
+      "fk_separation_probability": "41472/49297",
+      "W_squared": "2407766761/2025000000"
+    },
+    {
+      "length": 5,
+      "even_component_size": 1,
+      "fk_separation_probability": "497664/620125",
+      "W_squared": "377466470689/303750000000"
+    }
+  ],
+  "branch_q": "10460353203/10485760000",
+  "flow_polynomial_integer_checks": 1000,
+  "elapsed_seconds": 1.661,
+  "limitations": "Finite law and normalization calibration; no critical asymptotic estimate.",
+  "script_sha256": "0f4e64cdf48fe440e6a2cf84904c1d1bcec8587b1cf15d89dd112446006676e2"
+}

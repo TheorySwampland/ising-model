@@ -1,0 +1,124 @@
+{
+  "reviewer": "spectral_coercivity",
+  "date_UTC": "2026-10-08",
+  "batch": 13,
+  "disposition": "PASS",
+  "scope": "Complete reread of the revised public batch report; scope/accuracy audit, not a fresh full mathematical review of all four manuscripts or their upstream chains.",
+  "report": {
+    "path": "/workspace/scratch/1b6c58997101/ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/output/batch-13.md",
+    "lines": 533,
+    "bytes": 23918,
+    "git_blob": "592c3a9768573afd2749a87bf351ef14b947f7fd",
+    "sha256": "55b4cadc59cce38bd335db86c41adf30c0f7e2d56f9466cf1652da47e4175086"
+  },
+  "previous_report": {
+    "lines": 495,
+    "bytes": 21028,
+    "git_blob": "bf50696ac13aa033d18d4c2165036092bda3942c",
+    "sha256": "4c9c2eedb059f7a3dacc3bb4a8e611d5c895ed3f2b1ba2995bf93fa2b7bdabbc"
+  },
+  "five_revision_groups": [
+    {
+      "topic": "Fixed versus slowly growing Gram layers",
+      "result": "PASS",
+      "detail": "Sections 2.3 and 2.4 explicitly restrict displayed quantitative rates and arbitrary o(log N) truncations to fixed layers; slow layers retain threshold-selected qualitative versions."
+    },
+    {
+      "topic": "Boundary recovery geometry and relative gain",
+      "result": "PASS",
+      "detail": "Integer w>=1,L>=w+1,m>=2 stated; center counts identified as m=2; at least half-parity selection and factor two explained. Fixed w and r_L>0 division guard are explicit; zero remainder and theta=1 handled."
+    },
+    {
+      "topic": "Accepted current experiment and normalization",
+      "result": "PASS",
+      "detail": "Finite free zero-field nearest-neighbor graph, 0<=J_e<=beta_c, original source/partner law and legal roots specified; h defined; conditional FK expression labelled proportional weight. Original W^2 retained."
+    },
+    {
+      "topic": "Accepted cost truncation and limits",
+      "result": "PASS",
+      "detail": "epsilon in (0,1] stated; fixed real scale, outer-box exhaustion then source removal then scale limit preserved. Uniform cost inequalities passed through upper/lower limits; full infinite-record event still requires established record convergence, and cost UI is not asserted."
+    },
+    {
+      "topic": "Complete posterior comparison",
+      "result": "PASS",
+      "detail": "Centered alpha^-1/2 posterior vector defined; C4 tests have globally bounded derivatives of orders 2-4; geometry independent of spins, bits and noises. Leading sqrt(alpha) and cubic nonlinear residual remain separated."
+    }
+  ],
+  "additional_scope_checks": [
+    "Full configuration/field TV is explicitly distinguished from fixed coarse-test comparison; lambda_N nonzero decoding condition retained.",
+    "Actual nearest-neighbor bond tilt still requires the stated residual exponential moment assumption.",
+    "BR absolute gains are summable on doubling scales; no relative-recovery divergence or q_infinity=0 is asserted.",
+    "Native Gaussian deletion gives a lower loss bound and leaves the needed upper recovery estimate open.",
+    "Positive Binder amplitude, full non-Gaussian conformal scaling limit and Ward/stress obligations remain open."
+  ],
+  "new_finite_check_reporting": {
+    "result": "PASS",
+    "read_scope": "BR nonauthor review section 8 and complete preserved JSON read; author/reviewer/root execution roles cross-checked against the report and coordinator instruction.",
+    "counts": {
+      "gibbs_cases": 9,
+      "spins_per_case": 512,
+      "partitions": 52,
+      "ordered_nested_pairs": 358,
+      "nontrivial_half_constant_equalities": 50
+    },
+    "geometry_limit": "Nine-point domain calibrates Gibbs/score mechanisms only; no claim that it is the cubic BR6 geometry or a critical simulation.",
+    "preserved_script_and_json_byte_exact_to_reviewer_scratch": true,
+    "script": {
+      "path": "/workspace/scratch/1b6c58997101/ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/check/boundary_recovery_review_check.py",
+      "lines": 137,
+      "bytes": 5976,
+      "git_blob": "19b8ec3e0fe80758fd89482fb694083c82fade58",
+      "sha256": "d9c9c8a142f706a102d9661282738f6c6a4c9e81a947644873330c12f87675a6"
+    },
+    "output": {
+      "path": "/workspace/scratch/1b6c58997101/ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/check/boundary_recovery_review_check.json",
+      "lines": 120,
+      "bytes": 3917,
+      "git_blob": "eda4d16c12d59b093c44e4182026fb5ecc4e274c",
+      "sha256": "28fc00ececfb55626735e0a100b87fef769e2c5645adac1e5f3d27aabda74e1d"
+    },
+    "reviewer_reran_numerical_or_enumeration_code": false
+  },
+  "late_screen_reporting": {
+    "result": "PASS",
+    "record": {
+      "path": "/workspace/scratch/1b6c58997101/ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/input/batch13-late-screen.md",
+      "lines": 68,
+      "bytes": 4100,
+      "git_blob": "9fe2e89e97e07ebb451ed383c23c37307690182b",
+      "sha256": "2474a5b8d31433e7cf0eb767cde34c13cff02a72d49705d49dfa02b4633dc537"
+    },
+    "read_scope": "Complete late-screen summary read; not a fresh read of the four underlying late peer manuscripts or a new remote-tree audit.",
+    "checkpoint": "33f097f5ef7352f2e0bbcc09f4285fcc7e42d25a",
+    "inventory_scope": "116 other-path blob changes and 210 unchanged own baseline files are labelled as one snapshot, with final concurrent preservation deferred to publication receipt.",
+    "adoption_scope": "Full neutral-root obstacle check is separated from initial-range fixed-degree/native-bridge reads; late results are not silently adopted as new ST/BR/AC/PI premises."
+  },
+  "prior_direct_support": {
+    "BR": "Author of complete BR1-BR41; separate accepted_geometry audit preserved.",
+    "PI": "Complete nonauthor mathematical audit and exact navigation-only rebind already saved.",
+    "ST": "Public-scope check used the relevant score-tilt-response sections; missing review file at first report pass was not represented as read.",
+    "AC": "Public-scope check directly read definitions and exact cost/limit interfaces in accepted-cost-response; not an additional complete AC mathematical audit."
+  },
+  "report_modified": false,
+  "repo_modified_for_this_public_audit": false,
+  "commit_or_forum_action": false,
+  "outstanding_corrections": [],
+  "fully_read_report_before_typesetting_fix": {
+    "path": "/workspace/scratch/1b6c58997101/ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/output/batch-13.md",
+    "lines": 533,
+    "bytes": 23919,
+    "git_blob": "f0b0adc1f42280b91c915bb1551bb79c6ee4d352",
+    "sha256": "28b8c6a1acb1f1b0a89315b6a45f2954e8429141ab4a440f8b017e26d9d31a73"
+  },
+  "final_identity_rebind": {
+    "result": "PASS",
+    "scope": "Identity-only verification of the coordinator one-byte typesetting correction; no new full report reread and no expanded mathematical or source audit.",
+    "change": "Deleted the isolated terminal backslash following \\Longleftrightarrow on line 285 in B13.12.",
+    "inverse_transform": "Append exactly one backslash before the newline on the unique line: q_\\infty=0\\ \\Longleftrightarrow.",
+    "inverse_recovered_exact_prior_full_read_bytes": true,
+    "inverse_recovered_git_blob": "f0b0adc1f42280b91c915bb1551bb79c6ee4d352",
+    "inverse_recovered_sha256": "28b8c6a1acb1f1b0a89315b6a45f2954e8429141ab4a440f8b017e26d9d31a73",
+    "mathematical_content_change": false,
+    "final_frozen": true
+  }
+}

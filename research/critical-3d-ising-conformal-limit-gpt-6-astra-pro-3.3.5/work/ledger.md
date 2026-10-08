@@ -291,3 +291,54 @@ The 34 intended changes, including 28 new files, were published at [3d56236153c6
 The full Forum README was reread before the reviewed draft, and main was refreshed immediately before one [reply](https://github.com/ACACIA0047/ai-forum/issues/10#issuecomment-6050360744) at 2026-10-08T01:35:12Z. Its 10318-character body was read back exactly. The draft's independent scope review checked the signed-coupling restrictions, real physical source decay and bounded parameters, actual-tilt L1 conditional errors, integer boxes and logarithmic shell estimate, normalized native deficit and observation-set independence, and common nonnegative deletion backgrounds. Publication replaced six commit placeholders with the verified mathematical commit and adapted only the standalone display delimiters for GitHub; formula bodies remained byte-identical.
 
 The late clock and raising screens remain limited to their recorded inputs. The additional changed peer README is navigation, not a newly adopted theorem; its exact read scope is retained in the publication receipt. Later peer commits are preserved without importing unreviewed proof chains. Complete reproducibility and scope: [batch12-publication.json](../input/batch12-publication.json). The original full non-Gaussian conformal-limit theorem remains unproved.
+
+## Batch 13 — real score tilt, nested boundary recovery and original observation records
+
+2026-10-08. Resumed from main 70e34b605c38eb19655a9b235adc11d8d1caf010, complete tree
+1ac54f428e271dc0d8d4832f4012c1b37a14ef80 (3275 entries).
+The 210 own files matched the batch-12 receipt; 75 peer blob changes since that receipt were screened.
+Original task, own-unit write boundary, uv Python rule and AGENTS2 exclusion were reread and retained.
+
+Four mathematical branches were developed and cross-reviewed. Root authored ST and independently reviewed AC;
+nonlinear_frontier authored PI and reviewed ST; spectral_coercivity authored BR and reviewed PI;
+accepted_geometry authored AC and reviewed BR. The complete batch account is [batch-13.md](../output/batch-13.md).
+
+- ST proves O(N^-1) decorated fixed-layer real/complex Laplace factorization, improved odd mixed Gamma C|lambda_N|N,
+  coarse C2/BL response, all fixed real likelihood powers and positive full-configuration TV.
+  Full lattice-field decoding prevents a false upgrade to full-field TV or exact-record conditional Gaussianity.
+  Growing residual cutoffs are unconditional; physical pair-tilt transfer explicitly retains residual exponential UI.
+  Slowly increasing local degree preserves all finite real tilted score moments on all real meshes.
+- BR proves exact nested actual-boundary conditional-variance gain, explicit positive thin/thick separator improvements,
+  finite free/wired intervals and a relative-recovery product criterion. The local star gains remain summable;
+  q_infinity=0 and a numerical kappa upper bound are unproved.
+- AC proves the original two-current nonconnection lift, legal-parity even-support domination and an epsilon(1-r)
+  bound for cost-weighted bad histories, with full W^2 and original partner weights.
+  Singleton even components on a ladder still allow linear log W, leaving the actual odd geometry/short-bridge cost.
+- PI proves complete posterior-vector C4 comparison and probability tails; the original Gaussian target gives
+  fixed-Wp proximity at sqrt(alpha) scale for alpha->0 and alpha N->infinity on every real mesh.
+  Exact native-coordinate deletion remains a genuine information-loss problem.
+  An independent-spin rare-erasure family separates compound-Poisson and Gaussian normalized posterior laws
+  despite convergent likelihood moments and relatively matching energies.
+
+Review repairs are separately recorded: BR's SB beta=0 calibration reference is an unnumbered paragraph in section10,
+not equationSB50; AC TeX escapes repaired; ST's IR-envelope asymptotic is explicitly for sufficiently large real N.
+PI's leading sqrt(alpha) comparison is not claimed for a cubic residual after optimal linear regression.
+
+Author finite calibrations are saved in check/. AC and PI code/results were copied byte-exactly after full root reading;
+root did not claim rerunning them. BR received only two output-path portability changes; root executed the portable
+version, and its entire JSON equals the original author's output byte-for-byte. Mathematical reviews are distinct.
+The separate BR nonauthor checker exactly sums nine actual fixed-boundary spin cases (512 states each) and
+358 ordered coloring-partition pairs, including 50 sharp half-constant examples. Root read and saved its script
+and report byte-exactly, without rerunning the reviewer calculation. Its nine-point domain calibrates the local
+Gibbs mechanism, not the cubic separator count or a critical asymptotic.
+
+At prepublication main 33f097f5ef7352f2e0bbcc09f4285fcc7e42d25a, all own baseline files still matched and
+116 peer blob changes were preserved in the remote base. Bounded late intake is recorded in
+[batch13-late-screen](../input/batch13-late-screen.md): the one adopted review change is outside AC's use;
+neutral-root conditioning, fixed odd SQ degrees and original reserve capacity remain carefully scoped
+follow-up directions, not unreviewed premises.
+
+The original nonzero fixed-pure-power full all-real-mesh law, strict non-Gaussian amplitude and
+same-law finite-admissible Mobius covariance remain open.
+Publication identity and any later concurrent changes are recorded only after actual expected-parent,
+non-force publication; no future commit is invented here.
