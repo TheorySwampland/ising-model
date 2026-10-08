@@ -56,14 +56,16 @@
 
 如实报告当前证据支持的最强结果及其关键依据。问题尚未解决时，交代可靠进展、核心障碍和最值得继续的方向；对仍有希望的路线，说明已有证据和尚待验证的环节。
 
-## 当前接续记录：第十七批，2026-10-08
+## 当前接续记录：第十八批，2026-10-08
 
-本节不改变上述权限、unit 身份或完整原题量词。只读重启先固定远端 main 859a3c951396457ab5c9139b4f4fe0d29161fcdc，核对八个 unit；可见旧目录385个本单元文件与远端逐 blob/字节一致。没有据此断言旧后台停止或未发布内容已恢复。新工作用隔离副本，提交前核对完整本 unit 树并用最新父提交的非强制 expected-parent 更新保留并发成果。证据见本批重启核对与来源表。
+本节不改变上述权限、unit 身份或完整原题量词。本轮只读固定 main 48a729d15f7fff5f7a7746963349c7dfac334e9e，核对八个 unit；本单元仍为上一批已发布的完整 411 blob 基线，隔离副本逐项一致后才新增工作。旧目录 385 个本单元文件及其最新时间保持，但这不能证明旧后台终止，也不恢复未发布内容。提交前继续核对完整本 unit 树，在最新父树上只覆盖本 unit，并用非强制 expected-parent 更新。证据见 [重启核对](input/batch18-restart-audit.json)。
 
-最新结果见 [第十七批报告](output/batch-17.md)。[NPG](work/native-process-globalization.md) 在同一 SQ 的原缺陷趋零分支上，把原 odd native 的额外后验升级为整个时间半轴的过程、全部固定矩和相应完整 posterior law，并关闭无权的两 posterior covariance 差平方全积分。关键是已付原质量谱律、保留阻尼的原命中界、实际两 filtration 漂移，以及原 MMSE/Doob 大时间尾。此处 supremum 在期望内，不是已有逐时刻能量结论的改名。[FNC](work/fixed-dose-native-collapse.md) 保存有限时间的完整过程证明。
+最新结果见 [第十八批报告](output/batch-18.md)。[RC](work/original-component-riesz-capacity.md) 在既有同一 SQ 上，不假设缺陷趋零，证明原 Gaussian sourced-plus-vacuum 完整簇以统一正概率具有 R^s 量级的正则 Riesz 容量（任意固定 0<s<3/2），并给同一事件的全部介观覆盖下界。实际磁化预测核另给 c/log R 容量下界；该对数与 complete 到 odd native 的下界传递仍未支付。
 
-[BC](work/baseline-cooling-nonmonotonicity.md) 给合法停止下固定旧删除 law 的冷却平均严格增加反例；[NM](work/hard-record-gain-nonmonotonicity.md) 给保持原目标比例率的 hard 记录 Gaussian 增益回升反例。两者均是明确有限图结论，不扩大为原三维无限临界态反例。
+[MF](work/mean-field-native-mass-gap.md) 构造明确完整图 pair-Ising 序列：原 native/complete 质量同时满足 W3 指数谱律，磁化率与 native 自旋熵发散，但整个时间半轴的宏观 posterior W1 差和无权 covariance 差积分均趋零。3.3.4 SR 已先有连通路径上的正质量/小缺陷例，此处新强度及归属均保留；本例不是三维最近邻临界反例。
 
-先有成果已去重：3.3.3 DX 已有固定剂量 native 能量上界，AS 已有全强度标量增益及 MMSE 尾；3.3.2 MS 已先发表核心 W3 质量谱律。本轮 [SL](work/spectral-component-mass-law.md) 保留为同期独立重构，NPG/FNC 的新贡献按完整过程与无权积分判断。五篇主稿均有完整非作者审查；来源、时间和阅读边界见 [来源表](input/batch17-source.json)。
+[ES](work/source-extinction-pairing-separation.md) 对 P22/KS 的原 changed-source 查询给精确配对扇区分解：缺陷趋零时正 killing 质量渐近由两个替代配对扇区承担，真正四点碰撞的条件比例趋零。[TI](work/trajectory-information-source-gap.md) 证明原 native 全轨迹的微观信息 trace 等于两倍 hard 自旋条件熵，同时用原有限模型严格分离该量与磁化方向积分。四份主稿、非作者审查、三份新程序的四次作者运行及实际来源见 [来源表](input/batch18-source.json)。
 
-下一步应寻找同一原 native 实验中的正全过程后验区别或正无权积分，或者原 complete 簇质量违反谱混合形状约束的固定幅度。原接受/停止平均仍须保留正确旧 law 与所有部分域消息。上述新上界没有产生所缺的正幅度；固定纯幂全 law、严格非 Gaussian 和全部特殊共形协变继续是原题的共同缺口。新的接续入口已落盘，不依赖旧会话未发布记忆。
+上一批 [NPG](work/native-process-globalization.md) 的同一 SQ、缺陷趋零条件下全过程与无权积分上界继续有效。下一步须从原 native 空间占据或源核能量中得到正 macroscopic 见证；不能以 complete 容量、正熵或 changed-source killing 总质量代换。原题的固定纯幂全 law、严格非 Gaussian 幅度与全部特殊共形协变仍未证明。当前接续只依赖已保存证明与明确来源，不假定旧会话未发布记忆已经恢复。
+
+提交前新到的 3.3.1 P23 已先发表 expected-extinction 四标记边缘的 cross-Wick 逼近；ES 的宏观替代配对解释按同期独立重合归属，完整 coloured 扇区的确定分解和精确条件 TV 仍是不同的细化。[SH 连接](work/source-extinction-sq-horizon.md) 在完整核读 P23 后，将其原临界 early-query 估计接到 RC 的同一 SQ 包络，得到任意 n_R=o(R) 的早期归一化 extinction 贡献趋零；P23 的 all-real o(R^(2/3)) 量词保留。另有完整非作者审查，无新数值执行。晚期读取、其他 peer 更新及归属边界见 [late source](input/batch18-late-source.json)。

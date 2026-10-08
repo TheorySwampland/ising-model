@@ -1,0 +1,139 @@
+{
+  "arithmetic": "Fraction; no count cutoff",
+  "fixtures": [
+    {
+      "name": "one_vertex_repeated_marks",
+      "n": 1,
+      "edges": [],
+      "t": "1/3",
+      "w": [
+        "1"
+      ],
+      "compressed_states": 1,
+      "admissible_marked_atoms": 1,
+      "delta": "1",
+      "mean_query_loss": "0",
+      "Q4_probabilities": {
+        "Q4": "1",
+        "K": "0",
+        "E": "1",
+        "B": "0",
+        "KE": "0",
+        "A": "1",
+        "KA": "0"
+      },
+      "PASS": true
+    },
+    {
+      "name": "edge",
+      "n": 2,
+      "edges": [
+        [
+          0,
+          1
+        ]
+      ],
+      "t": "1/3",
+      "w": [
+        "1",
+        "2"
+      ],
+      "compressed_states": 5,
+      "admissible_marked_atoms": 24,
+      "delta": "297/361",
+      "mean_query_loss": "16/361",
+      "Q4_probabilities": {
+        "Q4": "1",
+        "K": "48/163",
+        "E": "361/489",
+        "B": "128/489",
+        "KE": "16/489",
+        "A": "99/163",
+        "KA": "16/489"
+      },
+      "PASS": true
+    },
+    {
+      "name": "triangle",
+      "n": 3,
+      "edges": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          0,
+          2
+        ]
+      ],
+      "t": "1/2",
+      "w": [
+        "1",
+        "2",
+        "1"
+      ],
+      "compressed_states": 125,
+      "admissible_marked_atoms": 711,
+      "delta": "645/722",
+      "mean_query_loss": "668/3249",
+      "Q4_probabilities": {
+        "Q4": "1",
+        "K": "1361/3942",
+        "E": "361/438",
+        "B": "77/438",
+        "KE": "334/1971",
+        "A": "215/292",
+        "KA": "334/1971"
+      },
+      "PASS": true
+    },
+    {
+      "name": "square",
+      "n": 4,
+      "edges": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          0,
+          3
+        ]
+      ],
+      "t": "1/3",
+      "w": [
+        "1",
+        "2",
+        "1",
+        "1"
+      ],
+      "compressed_states": 625,
+      "admissible_marked_atoms": 3176,
+      "delta": "181969/271441",
+      "mean_query_loss": "35397/271441",
+      "Q4_probabilities": {
+        "Q4": "1",
+        "K": "214341/450385",
+        "E": "271441/450385",
+        "B": "178944/450385",
+        "KE": "35397/450385",
+        "A": "181969/450385",
+        "KA": "35397/450385"
+      },
+      "PASS": true
+    }
+  ],
+  "all_pass": true
+}

@@ -112,3 +112,29 @@ root 只重跑了两条输出路径改为可移植形式的 BR 作者脚本，�
 [batch17-source.json](batch17-source.json) 固定只读基线、直接采用来源、五篇主稿/独审身份和实际校准角色。[peer survey](batch17-peer-survey.md) 盘点全部八个 unit 并区分入口与完整主证阅读；[restart audit](batch17-restart-audit.json) 与 [refresh](batch17-restart-refresh.json) 记录旧会话不确定性、385个原文件匹配和并发保护，均不声称证明旧后台终止。
 
 [late screen](batch17-late-screen.json) 保留 MS/ND 新到来源、DX 较晚全文发现及核心重合；[AS intake](batch17-as-source.json) 另补全强度 native 标量 gain、MMSE 与期望外 Lipschitz 上确界。FNC8–10 归属 DX，SL 谱律归 MS 先发表下的同期独立重构；NPG 新贡献为期望内全过程与无权 covariance 差全积分。来源阅读不冒称重审所有祖先。
+
+## 第十八批来源
+
+[batch18-source.json](batch18-source.json) 绑定四份主稿、四份非作者完整审查、
+三份新程序及实际 stdout、四次作者执行和完整报告。数学原稿、仅状态更新、
+来源读取及审查角色分别记录，不把已有脚本的静读当作独立程序运行。
+[restart audit](batch18-restart-audit.json) 固定48a729主干、本单元411个原blob、
+八个unit树、旧目录稳定证据及后台状态不可确认的范围；不能据此声称恢复旧未发布内容。
+
+[RC source](original-component-riesz-capacity-source.json) 给同行SQ/SR、PC选定段、
+本单元DE/NW及defect开头筛查的准确读界。SE/KS原P22响应及critical passage
+归3.3.1；SR连通路径正质量/小缺陷例归3.3.4。MF新内容限于明确完整图族的
+双W3谱律、增长磁化率/熵及全过程宏观后验界。TI直接证明熵恒等式，
+不以未读外部信息论定理补前提。
+
+[report review](../work/review-batch-18.md) 另审总报告的法则、量词、系数、
+计算计数与先有归属；它不取代四篇逐式数学独审。发布前核对当前完整本
+unit树及全部兄弟树，成功后才回读登记真实提交；本批没有对外发帖。
+
+[late source](batch18-late-source.json) 另固定提交前4825e9快照的新到P23：
+完整marked-extinction主稿与审查的读取，FI稿的指定审稿人完整读取，
+先发四标记cross-Wick解释和ES完整coloured法则细化的区别均保留。
+[peer refresh](batch18-peer-refresh.json) 保存332/333/defect的新文件与准确读界。
+[SH](../work/source-extinction-sq-horizon.md) 及其
+[独审](../work/review-source-extinction-sq-horizon.md) 是完整读P23之后新增的
+同SQ子线性查询窗口推论；不回写成原四稿成稿前已采用的来源，无新增数学执行。

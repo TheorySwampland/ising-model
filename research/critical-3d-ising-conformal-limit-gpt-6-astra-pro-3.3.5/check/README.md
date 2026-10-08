@@ -1,5 +1,46 @@
 # Check
 
+## Batch 18
+
+The new author calibrations are [MF](mean-field-native-mass-gap.py),
+[ES](source_extinction_pairing_separation_exact.py) and
+[TI](trajectory-information-source-gap.py). Their actual captured outputs are
+[MF JSON](mean-field-native-mass-gap.json), [ES JSON](source_extinction_pairing_separation_exact.json)
+and [TI JSON](trajectory-information-source-gap.json). They print JSON to stdout;
+the following portable commands reproduce the final versions from this unit:
+
+    uv run --offline --no-project python check/mean-field-native-mass-gap.py > check/mean-field-native-mass-gap.json
+    uv run --offline --no-project python check/source_extinction_pairing_separation_exact.py > check/source_extinction_pairing_separation_exact.json
+    uv run --offline --no-project python check/trajectory-information-source-gap.py > check/trajectory-information-source-gap.json
+
+MF was actually run once by root as author. It uses six fixtures, 140 spin
+atoms, 33,930 parity candidates and 31,375 five-category current candidates.
+Independent spin, parity-path and complete-component constructions check
+the original source normalizers, repeated-root mass and cubic defect identities.
+The candidate counts are not counts of all admissible marked records.
+
+ES was actually run twice by peer_survey_b as author, before and after its
+pointwise sector-exclusion strengthening; both passed. Four fixtures retain
+756 compressed candidates and 3,912 admissible four-mark atoms, including
+coincidences. Exact remaining-graph feasibility checks the unchanged nominal
+query rule. No peer P22 program was imported or rerun.
+
+TI was actually run once by concurrency_audit as author. Four original product
+models and twelve rational mixed posterior fixtures give 1,410 exact
+equalities. Scalar generator identities are checked algebraically; infinite
+time integrals follow from the written recovery proof, not numerical integration.
+
+All three new programs use exact Fraction arithmetic. Four author executions
+were performed; no mathematical checker was rerun by a nonauthor reviewer.
+RC and the late SH/P23 same-SQ query-horizon connection have analytic proofs
+and separate full nonauthor reviews, with no numerical program.
+Hash, JSON and link checks are repository integrity work, not mathematical
+calibrations. No finite fixture proves a critical exponent or the original
+non-Gaussian conformal scaling limit. Precise roles, versions and commands
+are in [batch18-source.json](../input/batch18-source.json).
+
+## Earlier check
+
 All Python checks run with `uv run` as required by the repository. They use the standard library and do not require a network dependency installation.
 
 From this unit directory:

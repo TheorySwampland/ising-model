@@ -1,6 +1,6 @@
 # 接续所需的具体估计与原题缺口
 
-更新：2026-10-07，第九批。完整目标仍是 [原题](../input/problem.md)。本文件记录可以继续攻击的命题及其逻辑位置；没有把这些命题写成已经得到的 Ising 性质。
+更新：2026-10-08，第十八批；各历史段保留其当时假设。完整目标仍是 [原题](../input/problem.md)。本文件记录可以继续攻击的命题及其逻辑位置；没有把这些命题写成已经得到的 Ising 性质。
 
 ## 1. 当前最短的应力—非高斯接口
 
@@ -928,6 +928,70 @@ peer332 MS 先发表原 complete sourced-plus-vacuum 质量到 covariance-spectr
 [BC](baseline-cooling-nonmonotonicity.md) 在合法原四源停止下给 \(\overline D'(u)>0\) 的有限 induced-cubic 反例，保持 \(\zeta_0\) 并冷却无源窗口；改采 \(\zeta_u\) 属于另一量。[NM](hard-record-gain-nonmonotonicity.md) 在有限三点 pair-ferromagnet、原比例率下给 hard gain 的明确有限时间回升。两者各有完整非作者审查。
 
 这些反例不否定原无限三维模型的特殊几何估计、所有平方损失或更弱相对导数界。后续应直接估计原接受/停止平均及全部部分域消息，不能用已失败的通用单调性删除该预算。
+
+### 4.45 原 complete 空间容量已有正事件，native 传递与源核对数仍待付
+
+[RC](original-component-riesz-capacity.md) 在既有同一 SQ 上、不假设缺陷趋零，给
+\[
+ P_Q\{\operatorname{Cap}_s(C\cap B_R)\ge c_sR^s\}\ge p>0,
+ \qquad 0<s<3/2.
+\]
+核明确为 (1+|i-j|∞)^(-s)，包含有限对角。端点为 R^(3/2)/log R，
+同一事件有所有介观尺度的覆盖数下界。完整原 source 未被截断。
+
+实际磁化核 K_R^F(i,j)=VG(i-j)/(F_iF_j) 下，同一个原占据试测度的平均能量
+恰留下 2λ^(-2)Σ_{B_R×B_R}w_iw_jG(i-j)^2≤C log R，因而当前下界为 c/log R。
+需改进原试测度或取得新的几何/源估计；这不是最优容量的 log 上界。
+此外 S⊂C 的容量单调方向向上，不能把 C 的正事件反用给原 odd native S。
+也未支付任意坏尺度的同一 SQ 提取。完整定理、正质量/能量共事件及限序见 RC 和独审。
+
+### 4.46 正质量谱律及增长熵仍不够
+
+[MF](mean-field-native-mass-gap.md) 的明确完整图 pair-Ising 序列取
+tanh K_n=(1−ε_n)/n、ε_n→0、nε_n³→∞，可取 ε_n=n^(-1/4)。
+原 q(S_n)、q(C_n) 都在 W3 中趋于其精确 Exp(1) source 谱参照，
+χ_n∼ε_n^(-1) 且 H(σ_{S_n}|U_n)∼χ_n 发散；但同一原 native 实验满足
+E sup_{t≥0} W1²≤8/(nε_n³)，源 covariance 无权全积分也趋零。
+3.3.4 SR 已有连通路径的正质量/小缺陷反例，MF 的新增强度和归属均明确。
+本例没有三维最近邻 SQ 空间输入，不能否定该原模型的特殊空间机制；
+它排除了只补正质量、谱形状或微观熵就取得原宏观见证的通用推断。
+
+### 4.47 P22 正 extinction 必须保留其替代配对法则
+
+[ES](source-extinction-pairing-separation.md) 沿用 SE/KS 原 nominal 查询。
+在四标记 changed-source law Q4 中，K 为首次不可行 killing，B 为指定
+ab|xy 配对不成立，A 为四标记在完整正支撑同分量，l=Eℓ≤δ。精确有
+K=B不交并(K∩A)、Q4(K∩A)=l/(3−2δ)，以及 δ<1 时
+TV(Q4|K,Q4|B)=Q4(A|K)=l/(2−2δ+l)。
+所以 δ→0 时正 killing 概率趋于2/3，条件 law 却趋向两个替代配对扇区。
+不可把这份正总质量当成原 native collision；损失加权两色放大比趋于无穷
+也只在该明确加权 law 成立。无须 SQ 的 fixed-R critical passage 由 KS 按准确顺序支付。
+
+### 4.48 微观全轨迹 trace 与原 source 积分不同
+
+[TI](trajectory-information-source-gap.md) 在实际原 native 实验中证明
+∫_0^∞EΣ_iq_i(m_i^+−m_i)^2dt=2H(σ_S|U)≥2log2，允许无穷。
+这不是 NPG 的 ∫EΣq_i(Cov_K(F,σ_i)−Cov_G(F,σ_i))²dt。
+固定 geometry 的 source-tilt Fisher 差是 J_F(t)，两边全轨迹恢复F后其差为0；
+正确两 filtration 端点保留 −J_F(0) 和 drift cross term。
+原 n 独立自旋 endpoint/current law 给前者2log2、后者1/n。
+该有限例缺少质量谱律；MF另给满足质量谱律的强基准。新的正下界必须支付
+原模型的 microscopic-to-source 传递，不能丢漂移、改 geometry tilt 或用免费终时边界项。
+
+### 4.49 新到P23的源边缘归属与同SQ线性查询尺度
+
+3.3.1 P23在4825e9提交先发表expected-extinction四标记边缘的cross-Wick
+逼近及真实无限临界early-query界。ES一般替代配对解释有此同期重合，
+其不同增量是同coloured完整记录的确定扇区分解和精确条件TV。
+[晚期源记录](../input/batch18-late-source.json) 保留发现次序与实际读界。
+
+完整读P23后新增 [SH](source-extinction-sq-horizon.md)：ME28加RC同SQ
+局部包络给χ_{2n}/λ_R≤C((n+1)/R)^(3/2)（n≤R），所以任意n_R=o(R)
+的原E X1^{≤n_R}/V_R→0。若另δ_R→0，则原归一化late响应趋2，
+且按实际L1损失选中query j的j/R在先limsup_R、再u↓0意义下无近0质量。
+这是同SQ范围内的强化，不替代P23全实尺度o(R^(2/3))窗口。
+不许将selected-loss law去权成为原停止query count下界，不预设j/R有极限。
+P23 whole-component/cut岛质量预算仍未提供正native容量或宏观source对齐。
 
 ## 5. 与完整原题逐项对照
 

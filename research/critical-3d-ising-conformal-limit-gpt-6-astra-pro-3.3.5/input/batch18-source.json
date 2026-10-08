@@ -1,0 +1,742 @@
+{
+  "schema": "ising-3.3.5/batch-source/v3",
+  "unit": "Ising 3.3.5",
+  "batch": 18,
+  "date_utc": "2026-10-08",
+  "status": "Four main results plus one late mathematical connection and their full nonauthor reviews complete; original problem unsolved; publication not preclaimed.",
+  "baseline": {
+    "main": "48a729d15f7fff5f7a7746963349c7dfac334e9e",
+    "root": "bfb2b6dc5e7d913914e02b91ab9865ffa50d16b9",
+    "research": "90606d2c120d0fe0e0a23391d8d7778a4260a3de",
+    "owned": "217541ed94453d6ec7f0a4130c2099e4ea4ae653",
+    "owned_blobs": 411,
+    "owned_directories": 6,
+    "truncated": false,
+    "latest_prior_publication": "94740374c4b4ee059eca63870c9984e9148b2c2d"
+  },
+  "original_goal": {
+    "problem": "input/problem.md",
+    "unchanged": true,
+    "remaining": [
+      "Nonzero fixed pure-power full law and all-real-mesh uniqueness",
+      "Strict non-Gaussian amplitude in the specified critical model",
+      "Higher special-conformal covariance/Ward control"
+    ],
+    "unit_identity_unchanged": true,
+    "peer_units_equal_and_read_only": true
+  },
+  "scope": [
+    {
+      "label": "RC",
+      "author": "peer_survey_a",
+      "reviewer": "peer_survey_b",
+      "main": {
+        "path": "work/original-component-riesz-capacity.md",
+        "bytes": 16021,
+        "lf": 251,
+        "sha256": "14d38bba92010b8840d4bf2ddeedd5c7ce51a0b39abd4e94099b25118a88772f",
+        "git_blob": "f69e616b5f9132d285a33df8bd3cc67958c647dd",
+        "mode": "100644",
+        "type": "blob"
+      },
+      "review": {
+        "path": "work/review-original-component-riesz-capacity.md",
+        "bytes": 9339,
+        "lf": 168,
+        "sha256": "0b97be727e8a83e3a28889f3173bde16d9cc65cae7e169c25ba78d55b08ee090",
+        "git_blob": "0e5e9bbbb8181a5274ac16a090f65953da14a21d",
+        "mode": "100644",
+        "type": "blob"
+      },
+      "verdict": "PASS; final status-only revision separately bound by exact inverse substitution.",
+      "result": "Original complete C, original Gaussian Q, positive-probability regularized Riesz capacity c_s R^s for fixed s<3/2 on the existing same SQ without delta->0. Target covariance kernel gives c/log R under the same probability budget.",
+      "limits": [
+        "Not original odd native S lower bound",
+        "Not arbitrary bad-scale extraction",
+        "Not positive Binder floor"
+      ],
+      "reading_record": "input/original-component-riesz-capacity-source.json"
+    },
+    {
+      "label": "MF",
+      "author": "root",
+      "reviewer": "concurrency_audit",
+      "main": {
+        "path": "work/mean-field-native-mass-gap.md",
+        "bytes": 22162,
+        "lf": 305,
+        "sha256": "040679c3fbb5cd93313e2ab46d016a845315ffe6cadcbe0b517fe854f07fb88a",
+        "git_blob": "256e5d1b548e9b562d443330f314ee0646072369",
+        "mode": "100644",
+        "type": "blob"
+      },
+      "review": {
+        "path": "work/review-mean-field-native-mass-gap.md",
+        "bytes": 21025,
+        "lf": 176,
+        "sha256": "9b3c08b9a60d9e9963d95bfb0725b6b17202fad572a55bfcadab56b669ade70b",
+        "git_blob": "cf8f9d415fbb8b21393008803672a7a035b5310f",
+        "mode": "100644",
+        "type": "blob"
+      },
+      "verdict": "PASS; no mathematical repair.",
+      "result": "Explicit finite complete-graph original-current family: native and complete W3 exponential spectral law, Gaussian magnetization all moments, diverging susceptibility and microscopic entropy, but vanishing E sup_all_t W1 posterior difference squared and unweighted source covariance integral.",
+      "limits": [
+        "Changing interaction graph, not critical nearest-neighbour Z3/SQ counterexample",
+        "Prior SR connected-path positive-mass obstruction credited",
+        "Finite checker does not establish the asymptotic theorem"
+      ]
+    },
+    {
+      "label": "ES",
+      "author": "peer_survey_b",
+      "reviewer": "root",
+      "main": {
+        "path": "work/source-extinction-pairing-separation.md",
+        "bytes": 15443,
+        "lf": 304,
+        "sha256": "747423b7d7a5b0bb23a84773360f56cbf6713eab0f66fecd58ee05bbc25e0cb8",
+        "git_blob": "4a1be4ba84f75a622f75e97221bc2bc19768674a",
+        "mode": "100644",
+        "type": "blob"
+      },
+      "review": {
+        "path": "work/review-source-extinction-pairing-separation.md",
+        "bytes": 14830,
+        "lf": 276,
+        "sha256": "2091c62eb8e3f12a4d78df14fb04aa330ad54aeb7a23f37ff691b6b2759dbb93",
+        "git_blob": "f3edd54aff8e86269e75e93bced2f06ad5a65f1f",
+        "mode": "100644",
+        "type": "blob"
+      },
+      "verdict": "PASS; only initial ES5 typesetting comma corrected before final author freeze, and later attribution appended to review.",
+      "result": "Exact same-coloured-record K=B disjoint-union(K intersect A), killed collision l/(3-2delta), exact conditional TV l/(2-2delta+l), loss-weighted bridge response-ratio escape.",
+      "limits": [
+        "P23 published first on related four-mark marginal cross-Wick interpretation; late overlap explicitly recorded",
+        "Not a switched coloured-law domination",
+        "Not unweighted original bridge law or original native posterior lower bound"
+      ]
+    },
+    {
+      "label": "TI",
+      "author": "concurrency_audit",
+      "reviewer": "peer_survey_a",
+      "main": {
+        "path": "work/trajectory-information-source-gap.md",
+        "bytes": 16850,
+        "lf": 256,
+        "sha256": "1aad7c6c22bd7e43002181ee8cf00ea44dd5d0e00bd77b54af6e8db2ad0b3875",
+        "git_blob": "69ead5d5c282a4921c32fe321ce575aa2533852d",
+        "mode": "100644",
+        "type": "blob"
+      },
+      "review": {
+        "path": "work/review-trajectory-information-source-gap.md",
+        "bytes": 12961,
+        "lf": 140,
+        "sha256": "01ba552cbd18ae48a266b32338bf763cb103257f42214449ab49d2f71ff1d025",
+        "git_blob": "4bd838b3efdbf514abe27375653fd4dc762ccbcf",
+        "mode": "100644",
+        "type": "blob"
+      },
+      "verdict": "PASS; no mathematical repair.",
+      "result": "Actual native microscopic full-trajectory trace equals 2 H(sigma_S|U)>=2log2; exact two-filtration/source-tilt distinction and edgeless original-current benchmark with source covariance integral 1/n.",
+      "limits": [
+        "Microscopic trace differs from normalized-source covariance integral",
+        "Source tilt keeps geometry law fixed",
+        "Finite benchmark does not meet the critical SQ mass packet"
+      ]
+    },
+    {
+      "label": "SH",
+      "author": "root",
+      "reviewer": "concurrency_audit",
+      "main": {
+        "path": "work/source-extinction-sq-horizon.md",
+        "bytes": 7890,
+        "lf": 190,
+        "sha256": "744e28f9d211bec222ee56ec4d2cf1dbb1a5d580a4f526ac21f29cc64b1b42e2",
+        "git_blob": "d8f6cd6fddcdf01bb5c5e33ff2ecb196f3147a2a",
+        "mode": "100644",
+        "type": "blob"
+      },
+      "review": {
+        "path": "work/review-source-extinction-sq-horizon.md",
+        "bytes": 13078,
+        "lf": 111,
+        "sha256": "20973d299c9503f02e2d9a888dc50e4e982c6fa05889921e7111eb06fddd7b0d",
+        "git_blob": "d5cc1fa4c6cafd18691cf1c91b0fc32392b33c0e",
+        "mode": "100644",
+        "type": "blob"
+      },
+      "verdict": "PASS; no mathematical repair.",
+      "result": "Late after P23 reading: ME28 + RC8 gives early normalized source-extinction response bounded by C[((n+1)/R)^(3/2)+((n+1)/R)^3] for n<=R on the same SQ, hence all n_R=o(R).",
+      "limits": [
+        "Not all-real-scale upgrade",
+        "Weighted selected-loss query j=k+1, not unweighted stop count",
+        "delta->0 only needed for weighted probability/late mass consequences",
+        "No new numerical execution"
+      ]
+    }
+  ],
+  "nonauthor_review_boundary": "All five proof reviews are independent in authorship but nonblind. Authors/root supplied questions or outlines; SH's complete candidate deduction was disclosed before review. A report-scope review is additional and is not another independent proof vote. None is external peer review.",
+  "report": {
+    "file": {
+      "path": "output/batch-18.md",
+      "bytes": 27562,
+      "lf": 594,
+      "sha256": "4fff0fb047a3bf353676eb976d635c5846a40d0bab4b7d49f8496d1811a0674c",
+      "git_blob": "69e9f6850f4e7cbb6691a0adae53eafc9f7f4ce4",
+      "mode": "100644",
+      "type": "blob"
+    },
+    "review": {
+      "path": "work/review-batch-18.md",
+      "bytes": 10313,
+      "lf": 168,
+      "sha256": "764e40383285ecb5ec7d2d607f6dec4984836c7cdfaeb2d27df07a48e3c20f0c",
+      "git_blob": "2a38d50ef5b0dfd543dff072624e947ebc9d2254",
+      "mode": "100644",
+      "type": "blob"
+    },
+    "author": "root",
+    "reviewer": "peer_survey_b",
+    "verdict": "PASS",
+    "revision_scope": [
+      "Empty-set capacity convention",
+      "Nonzero Rayleigh trial vector",
+      "Fixed-R bounded spin target independent of metadata",
+      "Avoided claiming unique universal lower bound",
+      "Late P23 source attribution plus separately proved SH connection",
+      "Explicit selected query j=k+1 and iterated small-u/large-R quantifier"
+    ]
+  },
+  "direct_peer_inputs": [
+    {
+      "label": "331 SE",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-two-color-source-extinction.md",
+      "ref": "48a729d15f7fff5f7a7746963349c7dfac334e9e",
+      "bytes": 25476,
+      "git_blob": "856a4607086825f041d1aa055ded9d78caf8a3f5",
+      "sha256": "00037fab80f2b801e7df54305e346d9c0df03be53f3786bdf8050684da154c1a",
+      "reading": "Complete main by ES author and root reviewer; exact P22 source response adopted, not a fresh full audit of all ancestors."
+    },
+    {
+      "label": "331 KS",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/killed-source-critical-passage.md",
+      "ref": "48a729d15f7fff5f7a7746963349c7dfac334e9e",
+      "bytes": 17637,
+      "git_blob": "4a6364627a0be2342d4c55373f211c8c0470926e",
+      "sha256": "02442e4616a29df4418a4bb0e3f8c465c247ae44a659abf51932d4240da0e6eb",
+      "reading": "Complete main by ES author and root reviewer; critical fixed-tuple then fixed-R source restoration, killed response tails and exact normalization retained."
+    },
+    {
+      "label": "334 SR",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/shared-root-source-splitting-batch17.md",
+      "ref": "48a729d15f7fff5f7a7746963349c7dfac334e9e",
+      "bytes": 29883,
+      "git_blob": "4ea05ef25c6de8851f465e191bbe4da0d314fa91",
+      "sha256": "db9a07e1f6e3d3ab315bde2100a121cdaacab01d67bc2aca8e9fd01481ab246d",
+      "reading": "Complete main by root, A and B. Root read it after an early MF draft and revised the frozen attribution before publication. C's MF review only read the attribution, not a fresh full SR main. SR separate review not freshly read in this batch.",
+      "priority": "SR27-31 already provides a connected fixed-coupling path with positive normalized native mass and vanishing defect."
+    },
+    {
+      "label": "333 SQ and review",
+      "paths": [
+        "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/square-root-plane-contacts.md",
+        "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-square-root-plane-contacts.md"
+      ],
+      "ref": "48a729d15f7fff5f7a7746963349c7dfac334e9e",
+      "git_blobs": [
+        "77a199ed444beac95363118679e9e1748b455c94",
+        "5d845ba5555fd2cf83a6674e034d99c01c8c61fc"
+      ],
+      "reading": "Both complete by RC author A and reviewer B. Root reads RC's reconstructed required envelope; not credited with a new full SQ main/review reading. Primary logarithmic-bubble and MMS ancestry retained."
+    },
+    {
+      "label": "Other baseline peer capacity input",
+      "record": "input/original-component-riesz-capacity-source.json",
+      "reading": "334 PC only specified sections; 332 capacity intake is a source map; defect opening screens not adopted."
+    }
+  ],
+  "owned_inputs": [
+    {
+      "path": "work/deletion-energy-response.md",
+      "git_blob": "17865c6a8961b1b8f948e45893af0626473bb3e1",
+      "bytes": 28592,
+      "ref": "48a729d15f7fff5f7a7746963349c7dfac334e9e",
+      "scope": "Root/MF reviewer C freshly read finite sections 1-5; A read full main for RC; B rechecked original law/two-visit/positive-profile/fixed-R portions. No fresh whole current-construction ancestry certification."
+    },
+    {
+      "path": "work/native-witness-response.md",
+      "git_blob": "97a40fe3eafd90e7bdf95ca4692b9f19eacfc132",
+      "bytes": 21437,
+      "ref": "48a729d15f7fff5f7a7746963349c7dfac334e9e",
+      "scope": "Original law, NW20-21 and fixed-scale complete-record passage at explicitly selected ranges for RC; historical full sources retained."
+    },
+    {
+      "path": "work/spectral-component-mass-law.md",
+      "git_blob": "3a8fa049793897350c4c9f2b9411784ffc50a7d3",
+      "bytes": 18319,
+      "ref": "48a729d15f7fff5f7a7746963349c7dfac334e9e",
+      "scope": "Finite exact source Laplace and spectral normalization used for MF. Peer332 MS earlier publication remains credited; SL is the previously recorded independent reconstruction."
+    },
+    {
+      "path": "work/fixed-dose-native-collapse.md",
+      "git_blob": "96f28d21accfb9f80c24ec058c0ff93ef988c4ec",
+      "bytes": 37544,
+      "ref": "48a729d15f7fff5f7a7746963349c7dfac334e9e",
+      "scope": "Two-filtration, covariance tower and fixed-R passage selected rereads, with historical complete reading retained; not another full ancestry review."
+    },
+    {
+      "path": "work/native-gain-response.md",
+      "git_blob": "ac90a252703381f36e13c6a0771c3b250991ff28",
+      "bytes": 26158,
+      "ref": "48a729d15f7fff5f7a7746963349c7dfac334e9e",
+      "scope": "GN9 arbitrary-field DSS covariance input and normalized positive-source application used by MF/FNC; FKG alone is not presented as proving that upper bound."
+    },
+    {
+      "path": "work/native-process-globalization.md",
+      "git_blob": "f48833843e8214fbd0ee6ada910561519654b737",
+      "bytes": 17228,
+      "ref": "48a729d15f7fff5f7a7746963349c7dfac334e9e",
+      "scope": "Full new reading by TI author C; relevant all-time/covariance sections reread by root and TI reviewer A, retaining their earlier full proof/review work. Original same-SQ delta->0 scope unchanged."
+    }
+  ],
+  "late_inputs": {
+    "record": {
+      "path": "input/batch18-late-source.json",
+      "bytes": 8020,
+      "lf": 147,
+      "sha256": "13b472d0f0d983c857708870ba86bcdf9bb7ba103aacbf6c115bc6b02dbc8e3f",
+      "git_blob": "c7a2e748f07949d0b4b379c744b15345fbf73cf6",
+      "mode": "100644",
+      "type": "blob"
+    },
+    "peer_refresh": {
+      "path": "input/batch18-peer-refresh.json",
+      "bytes": 28241,
+      "lf": 621,
+      "sha256": "958df1d374fc3e8dd43b5494416349dc50b6ae824d659a1b4eb4a9489ddf720f",
+      "git_blob": "daadb60da91ae5c51e19f64cd1e74efb75c85648",
+      "mode": "100644",
+      "type": "blob"
+    },
+    "fixed_ref": "4825e9fab40d862f52de04ed085cb2b318fd624c",
+    "newly_adopted_only_for_SH": "P23 ME28 with explicitly inherited fixed-scale critical construction. FI and other peer refresh results do not become new premises of the frozen four main proofs."
+  },
+  "execution": [
+    {
+      "label": "MF",
+      "script": {
+        "path": "check/mean-field-native-mass-gap.py",
+        "bytes": 9310,
+        "lf": 258,
+        "sha256": "83911e7df6bc9267370cd56f5492f0408deebba3352072cbd0f738dec20750fb",
+        "git_blob": "0935a003f37cb76d7108c59bd2c17d850f4f4b45",
+        "mode": "100644",
+        "type": "blob"
+      },
+      "stdout": {
+        "path": "check/mean-field-native-mass-gap.json",
+        "bytes": 11617,
+        "lf": 500,
+        "sha256": "1b39f6b9cd162fb4251dcf23f758b64b7dfe0b13ceb5222d5e1cef28c28e1a55",
+        "git_blob": "fb57372ef4001f1e697c6dc548f0d6d8e511bb9b",
+        "mode": "100644",
+        "type": "blob"
+      },
+      "actor": "root (author)",
+      "actual_runs": 1,
+      "reported_command": "uv run --no-project python check/mean-field-native-mass-gap.py > check/mean-field-native-mass-gap.json",
+      "exit_code": 0,
+      "result": "PASS",
+      "coverage": {
+        "fixtures": 6,
+        "spin_atoms": 140,
+        "parity_candidates": 33930,
+        "five_class_candidates": 31375
+      },
+      "limit": "Exact finite spin/parity/full-current calibration, no numerical large-n or Brownian inference."
+    },
+    {
+      "label": "ES",
+      "script": {
+        "path": "check/source_extinction_pairing_separation_exact.py",
+        "bytes": 6342,
+        "lf": 162,
+        "sha256": "984a89be02fa25acf1ca8873f3e8edecc537c7a6e7c91db1f85c477e34165185",
+        "git_blob": "018d2d5901811fd6be2fd54d5808bd9f06e528d5",
+        "mode": "100644",
+        "type": "blob"
+      },
+      "stdout": {
+        "path": "check/source_extinction_pairing_separation_exact.json",
+        "bytes": 2457,
+        "lf": 139,
+        "sha256": "ccd1c63f8984f06107343792aacad1055d09a7b3d41c59cc21258a567b49a813",
+        "git_blob": "120b4020d71226d008c66c2ca7d826969bd14dd1",
+        "mode": "100644",
+        "type": "blob"
+      },
+      "actor": "peer_survey_b (author)",
+      "actual_runs": 2,
+      "reported_launcher": "uv run --offline python",
+      "run_history": "First weaker collision bound, then added pointwise K-sector exclusion and exact collision equality; both passed with the same final displayed values.",
+      "result": "PASS",
+      "coverage": {
+        "fixtures": 4,
+        "compressed_candidates": 756,
+        "admissible_four_mark_atoms": 3912
+      },
+      "limit": "No current-count cutoff or peer P22 code import/replay; critical passage proved analytically."
+    },
+    {
+      "label": "TI",
+      "script": {
+        "path": "check/trajectory-information-source-gap.py",
+        "bytes": 7235,
+        "lf": 178,
+        "sha256": "f0f2dae83ef3d1b87b6bb1cf1cd108803b240f8b5a6d960e329ac7622ae1f642",
+        "git_blob": "d7ae81865771d20dfc406b7fc6a9eead22717598",
+        "mode": "100644",
+        "type": "blob"
+      },
+      "stdout": {
+        "path": "check/trajectory-information-source-gap.json",
+        "bytes": 6007,
+        "lf": 227,
+        "sha256": "b2e7a2ed17aa3241c27392c8a7182806b3cf6200c864f38358db19b358dde639",
+        "git_blob": "9a9b87752e57535f41e1e573f3d38bb3c2c94824",
+        "mode": "100644",
+        "type": "blob"
+      },
+      "actor": "concurrency_audit (author)",
+      "actual_runs": 1,
+      "reported_command": "uv run --offline --no-project --no-cache python check/trajectory-information-source-gap.py > check/trajectory-information-source-gap.json",
+      "exit_code": 0,
+      "result": "PASS",
+      "coverage": {
+        "original_models": 4,
+        "posterior_fixtures": 12,
+        "exact_equalities": 1410
+      },
+      "limit": "No floating point, Gaussian quadrature or numerical infinite-time integral."
+    },
+    {
+      "label": "RC and SH",
+      "actual_runs": 0,
+      "result": "Analytic proof and separate full nonauthor reviews, no mathematical checker required."
+    }
+  ],
+  "execution_totals": {
+    "new_programs": 3,
+    "author_mathematical_runs": 4,
+    "independent_nonauthor_mathematical_runs": 0,
+    "peer_checkers_replayed": 0,
+    "hash_or_link_checks_counted_as_mathematics": false
+  },
+  "provenance_corrections": {
+    "RC": {
+      "old_math_bytes": 15926,
+      "old_math_sha256": "09bcb2303dba0381be8492eecca11c0558d9b7aef329fbf8526c7cc0e3ae82b9",
+      "final": {
+        "path": "work/original-component-riesz-capacity.md",
+        "bytes": 16021,
+        "lf": 251,
+        "sha256": "14d38bba92010b8840d4bf2ddeedd5c7ce51a0b39abd4e94099b25118a88772f",
+        "git_blob": "f69e616b5f9132d285a33df8bd3cc67958c647dd",
+        "mode": "100644",
+        "type": "blob"
+      },
+      "change": "Only opening review status and review link; author and reviewer both verified exact inverse replacement recovers the old math hash."
+    },
+    "ES_review": {
+      "initial_bytes": 12401,
+      "initial_sha256": "32f242479689debd39092188788c7c691c363489d14f7980540ed476a9b61a5b",
+      "final": {
+        "path": "work/review-source-extinction-pairing-separation.md",
+        "bytes": 14830,
+        "lf": 276,
+        "sha256": "2091c62eb8e3f12a4d78df14fb04aa330ad54aeb7a23f37ff691b6b2759dbb93",
+        "git_blob": "f3edd54aff8e86269e75e93bced2f06ad5a65f1f",
+        "mode": "100644",
+        "type": "blob"
+      },
+      "change": "Only appended late P23 attribution section; author proof unchanged."
+    },
+    "MF": {
+      "change": "Before frozen full review, root added SR prior connected-path attribution and clarified notation. No post-review mathematical change."
+    }
+  },
+  "integrity": {
+    "artifacts": [
+      {
+        "path": "work/original-component-riesz-capacity.md",
+        "bytes": 16021,
+        "lf": 251,
+        "sha256": "14d38bba92010b8840d4bf2ddeedd5c7ce51a0b39abd4e94099b25118a88772f",
+        "git_blob": "f69e616b5f9132d285a33df8bd3cc67958c647dd",
+        "mode": "100644",
+        "type": "blob"
+      },
+      {
+        "path": "work/mean-field-native-mass-gap.md",
+        "bytes": 22162,
+        "lf": 305,
+        "sha256": "040679c3fbb5cd93313e2ab46d016a845315ffe6cadcbe0b517fe854f07fb88a",
+        "git_blob": "256e5d1b548e9b562d443330f314ee0646072369",
+        "mode": "100644",
+        "type": "blob"
+      },
+      {
+        "path": "work/source-extinction-pairing-separation.md",
+        "bytes": 15443,
+        "lf": 304,
+        "sha256": "747423b7d7a5b0bb23a84773360f56cbf6713eab0f66fecd58ee05bbc25e0cb8",
+        "git_blob": "4a1be4ba84f75a622f75e97221bc2bc19768674a",
+        "mode": "100644",
+        "type": "blob"
+      },
+      {
+        "path": "work/trajectory-information-source-gap.md",
+        "bytes": 16850,
+        "lf": 256,
+        "sha256": "1aad7c6c22bd7e43002181ee8cf00ea44dd5d0e00bd77b54af6e8db2ad0b3875",
+        "git_blob": "69ead5d5c282a4921c32fe321ce575aa2533852d",
+        "mode": "100644",
+        "type": "blob"
+      },
+      {
+        "path": "work/source-extinction-sq-horizon.md",
+        "bytes": 7890,
+        "lf": 190,
+        "sha256": "744e28f9d211bec222ee56ec4d2cf1dbb1a5d580a4f526ac21f29cc64b1b42e2",
+        "git_blob": "d8f6cd6fddcdf01bb5c5e33ff2ecb196f3147a2a",
+        "mode": "100644",
+        "type": "blob"
+      },
+      {
+        "path": "work/review-original-component-riesz-capacity.md",
+        "bytes": 9339,
+        "lf": 168,
+        "sha256": "0b97be727e8a83e3a28889f3173bde16d9cc65cae7e169c25ba78d55b08ee090",
+        "git_blob": "0e5e9bbbb8181a5274ac16a090f65953da14a21d",
+        "mode": "100644",
+        "type": "blob"
+      },
+      {
+        "path": "work/review-mean-field-native-mass-gap.md",
+        "bytes": 21025,
+        "lf": 176,
+        "sha256": "9b3c08b9a60d9e9963d95bfb0725b6b17202fad572a55bfcadab56b669ade70b",
+        "git_blob": "cf8f9d415fbb8b21393008803672a7a035b5310f",
+        "mode": "100644",
+        "type": "blob"
+      },
+      {
+        "path": "work/review-source-extinction-pairing-separation.md",
+        "bytes": 14830,
+        "lf": 276,
+        "sha256": "2091c62eb8e3f12a4d78df14fb04aa330ad54aeb7a23f37ff691b6b2759dbb93",
+        "git_blob": "f3edd54aff8e86269e75e93bced2f06ad5a65f1f",
+        "mode": "100644",
+        "type": "blob"
+      },
+      {
+        "path": "work/review-trajectory-information-source-gap.md",
+        "bytes": 12961,
+        "lf": 140,
+        "sha256": "01ba552cbd18ae48a266b32338bf763cb103257f42214449ab49d2f71ff1d025",
+        "git_blob": "4bd838b3efdbf514abe27375653fd4dc762ccbcf",
+        "mode": "100644",
+        "type": "blob"
+      },
+      {
+        "path": "work/review-source-extinction-sq-horizon.md",
+        "bytes": 13078,
+        "lf": 111,
+        "sha256": "20973d299c9503f02e2d9a888dc50e4e982c6fa05889921e7111eb06fddd7b0d",
+        "git_blob": "d5cc1fa4c6cafd18691cf1c91b0fc32392b33c0e",
+        "mode": "100644",
+        "type": "blob"
+      },
+      {
+        "path": "work/review-batch-18.md",
+        "bytes": 10313,
+        "lf": 168,
+        "sha256": "764e40383285ecb5ec7d2d607f6dec4984836c7cdfaeb2d27df07a48e3c20f0c",
+        "git_blob": "2a38d50ef5b0dfd543dff072624e947ebc9d2254",
+        "mode": "100644",
+        "type": "blob"
+      },
+      {
+        "path": "check/mean-field-native-mass-gap.py",
+        "bytes": 9310,
+        "lf": 258,
+        "sha256": "83911e7df6bc9267370cd56f5492f0408deebba3352072cbd0f738dec20750fb",
+        "git_blob": "0935a003f37cb76d7108c59bd2c17d850f4f4b45",
+        "mode": "100644",
+        "type": "blob"
+      },
+      {
+        "path": "check/mean-field-native-mass-gap.json",
+        "bytes": 11617,
+        "lf": 500,
+        "sha256": "1b39f6b9cd162fb4251dcf23f758b64b7dfe0b13ceb5222d5e1cef28c28e1a55",
+        "git_blob": "fb57372ef4001f1e697c6dc548f0d6d8e511bb9b",
+        "mode": "100644",
+        "type": "blob"
+      },
+      {
+        "path": "check/source_extinction_pairing_separation_exact.py",
+        "bytes": 6342,
+        "lf": 162,
+        "sha256": "984a89be02fa25acf1ca8873f3e8edecc537c7a6e7c91db1f85c477e34165185",
+        "git_blob": "018d2d5901811fd6be2fd54d5808bd9f06e528d5",
+        "mode": "100644",
+        "type": "blob"
+      },
+      {
+        "path": "check/source_extinction_pairing_separation_exact.json",
+        "bytes": 2457,
+        "lf": 139,
+        "sha256": "ccd1c63f8984f06107343792aacad1055d09a7b3d41c59cc21258a567b49a813",
+        "git_blob": "120b4020d71226d008c66c2ca7d826969bd14dd1",
+        "mode": "100644",
+        "type": "blob"
+      },
+      {
+        "path": "check/trajectory-information-source-gap.py",
+        "bytes": 7235,
+        "lf": 178,
+        "sha256": "f0f2dae83ef3d1b87b6bb1cf1cd108803b240f8b5a6d960e329ac7622ae1f642",
+        "git_blob": "d7ae81865771d20dfc406b7fc6a9eead22717598",
+        "mode": "100644",
+        "type": "blob"
+      },
+      {
+        "path": "check/trajectory-information-source-gap.json",
+        "bytes": 6007,
+        "lf": 227,
+        "sha256": "b2e7a2ed17aa3241c27392c8a7182806b3cf6200c864f38358db19b358dde639",
+        "git_blob": "9a9b87752e57535f41e1e573f3d38bb3c2c94824",
+        "mode": "100644",
+        "type": "blob"
+      },
+      {
+        "path": "input/original-component-riesz-capacity-source.json",
+        "bytes": 7438,
+        "lf": 102,
+        "sha256": "b0823ec0d5404f5bf70da40aaa630c6a10e9f15d814c8182022aa09141c4f6d6",
+        "git_blob": "ad95935f2b3dcafdbc1cf84826aa29a9f12ada06",
+        "mode": "100644",
+        "type": "blob"
+      },
+      {
+        "path": "input/batch18-restart-audit.json",
+        "bytes": 5563,
+        "lf": 119,
+        "sha256": "75ff01fe42c0cb9dfd69970da76b7e24dae832ed1d66cd4a34b527392eebc084",
+        "git_blob": "3f91f2e700130233dfd360ce3f216cd81a9d0c5d",
+        "mode": "100644",
+        "type": "blob"
+      },
+      {
+        "path": "input/batch18-late-source.json",
+        "bytes": 8020,
+        "lf": 147,
+        "sha256": "13b472d0f0d983c857708870ba86bcdf9bb7ba103aacbf6c115bc6b02dbc8e3f",
+        "git_blob": "c7a2e748f07949d0b4b379c744b15345fbf73cf6",
+        "mode": "100644",
+        "type": "blob"
+      },
+      {
+        "path": "input/batch18-peer-refresh.json",
+        "bytes": 28241,
+        "lf": 621,
+        "sha256": "958df1d374fc3e8dd43b5494416349dc50b6ae824d659a1b4eb4a9489ddf720f",
+        "git_blob": "daadb60da91ae5c51e19f64cd1e74efb75c85648",
+        "mode": "100644",
+        "type": "blob"
+      },
+      {
+        "path": "output/batch-18.md",
+        "bytes": 27562,
+        "lf": 594,
+        "sha256": "4fff0fb047a3bf353676eb976d635c5846a40d0bab4b7d49f8496d1811a0674c",
+        "git_blob": "69e9f6850f4e7cbb6691a0adae53eafc9f7f4ce4",
+        "mode": "100644",
+        "type": "blob"
+      },
+      {
+        "path": "ENTRY.md",
+        "bytes": 7853,
+        "lf": 71,
+        "sha256": "27d52b029c05d358c552e684b3b973b2f8522c0881987c07c60188350e846513",
+        "git_blob": "f7ec9101659700925b2725e41b3ac5c0600d9d8e",
+        "mode": "100644",
+        "type": "blob"
+      },
+      {
+        "path": "README.md",
+        "bytes": 38887,
+        "lf": 178,
+        "sha256": "0a009e6e310ec2ed426d175e54edc0f8b8a31288c93f07720ac9ee9c094a07e9",
+        "git_blob": "9d04d125450c593db4cac1351dd899108c07216e",
+        "mode": "100644",
+        "type": "blob"
+      },
+      {
+        "path": "input/README.md",
+        "bytes": 16528,
+        "lf": 140,
+        "sha256": "4c134bbf0eedbb213d4d0dc0162110722c371fc252f43bd94683b6a30fca4f3a",
+        "git_blob": "5ae6c899951e888e49f33e6424fcd92d56e2e3b2",
+        "mode": "100644",
+        "type": "blob"
+      },
+      {
+        "path": "check/README.md",
+        "bytes": 29689,
+        "lf": 272,
+        "sha256": "4e8cf73a469c389f9cdb87ab96e767782014cbb222322a0d1999443d9cb29c48",
+        "git_blob": "8ea49fe4ce8da35d635ca5599a3dd83ad81b63bd",
+        "mode": "100644",
+        "type": "blob"
+      },
+      {
+        "path": "work/ledger.md",
+        "bytes": 108546,
+        "lf": 612,
+        "sha256": "fa7ac6dc60d5eefc3c355eb4a61f7e5c6029cb2212383b59730eb8385da2dc67",
+        "git_blob": "19ee4ebd6ecd5928b481fcc3139dcdc2f79a5978",
+        "mode": "100644",
+        "type": "blob"
+      },
+      {
+        "path": "work/open-estimates.md",
+        "bytes": 81253,
+        "lf": 1039,
+        "sha256": "7c901c9b4042ec73dc207450d81f1937ecee6458380ff9bf2ecbc874e52223c4",
+        "git_blob": "7376cd6ae0e0766a2a5810c1f24a77a8567cad5e",
+        "mode": "100644",
+        "type": "blob"
+      }
+    ],
+    "excludes_self_and_later_integrity_receipt": true,
+    "allowed_existing_changes": [
+      "ENTRY.md",
+      "README.md",
+      "check/README.md",
+      "input/README.md",
+      "work/ledger.md",
+      "work/open-estimates.md"
+    ],
+    "expected_preserved_original_blobs": 405,
+    "original_proof_or_checker_deleted": 0,
+    "unit_only_publication": true,
+    "publication_gate_record": "input/batch18-restart-audit.json"
+  },
+  "source_scope_limit": "Fresh full reading, selected rereading, inherited mathematical input and metadata verification are different claims. No new external primary-paper theorem is used to fill a missing proof, and no whole-repository or literature-wide priority conclusion is claimed."
+}

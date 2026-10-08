@@ -1,0 +1,637 @@
+{
+  "schema": "ising-3.3.5/batch18-source-binding-audit/v1",
+  "unit": "Ising 3.3.5",
+  "batch": 18,
+  "reviewer": "peer_survey_a",
+  "date_utc": "2026-10-08",
+  "audit_window_utc": "2026-10-08 17:14:56 UTC through final write in this audit turn",
+  "verdict": "PASS; no blocking discrepancy",
+  "task_boundary": "Read-only byte/source/scope/link/JSON audit, with only this owned-unit audit newly written. No new mathematical or peer theorem search, no mathematical checker rerun, no frozen manuscript/review/navigation edit, no remote mutation.",
+  "source_manifest": {
+    "path": "input/batch18-source.json",
+    "bytes": 30190,
+    "lf": 742,
+    "sha256": "b47f894cb8eaf2b4f89f1430d694fb1ddd14aed8a66690c10f8bccd8519add10",
+    "git_blob": "06348163d2b6086839fe999fa41363f39c427587",
+    "mode": "100644",
+    "type": "blob"
+  },
+  "baseline_record": {
+    "path": "/workspace/scratch/98b049140eaa/batch18-baseline.json",
+    "bytes": 144672,
+    "lf": 3589,
+    "sha256": "2dabf977aea372019cc53adf57ff1d8e9a34d3dddfbcf1cc8109d5abd038a658",
+    "git_blob": "75be0b5fe5295f9f6096eb37de343b2d05cf1f23",
+    "mode": "100644",
+    "type": "blob"
+  },
+  "baseline_owned_tree": "217541ed94453d6ec7f0a4130c2099e4ea4ae653",
+  "baseline_tree_truncated": false,
+  "integrity_artifacts": {
+    "expected_count": 28,
+    "actual_count": 28,
+    "unique_paths": 28,
+    "fields_checked": [
+      "bytes",
+      "lf",
+      "sha256",
+      "git_blob",
+      "mode",
+      "type"
+    ],
+    "method": "Raw UTF-8 file bytes; literal LF count; SHA256; SHA1 of b\"blob \"+decimal_length+b\"\\0\"+bytes; regular-file lstat and executable-bit Git mode. Exact equality to all 28 source integrity records.",
+    "results": [
+      {
+        "path": "work/original-component-riesz-capacity.md",
+        "bytes": 16021,
+        "lf": 251,
+        "sha256": "14d38bba92010b8840d4bf2ddeedd5c7ce51a0b39abd4e94099b25118a88772f",
+        "git_blob": "f69e616b5f9132d285a33df8bd3cc67958c647dd",
+        "mode": "100644",
+        "type": "blob",
+        "status": "PASS"
+      },
+      {
+        "path": "work/mean-field-native-mass-gap.md",
+        "bytes": 22162,
+        "lf": 305,
+        "sha256": "040679c3fbb5cd93313e2ab46d016a845315ffe6cadcbe0b517fe854f07fb88a",
+        "git_blob": "256e5d1b548e9b562d443330f314ee0646072369",
+        "mode": "100644",
+        "type": "blob",
+        "status": "PASS"
+      },
+      {
+        "path": "work/source-extinction-pairing-separation.md",
+        "bytes": 15443,
+        "lf": 304,
+        "sha256": "747423b7d7a5b0bb23a84773360f56cbf6713eab0f66fecd58ee05bbc25e0cb8",
+        "git_blob": "4a1be4ba84f75a622f75e97221bc2bc19768674a",
+        "mode": "100644",
+        "type": "blob",
+        "status": "PASS"
+      },
+      {
+        "path": "work/trajectory-information-source-gap.md",
+        "bytes": 16850,
+        "lf": 256,
+        "sha256": "1aad7c6c22bd7e43002181ee8cf00ea44dd5d0e00bd77b54af6e8db2ad0b3875",
+        "git_blob": "69ead5d5c282a4921c32fe321ce575aa2533852d",
+        "mode": "100644",
+        "type": "blob",
+        "status": "PASS"
+      },
+      {
+        "path": "work/source-extinction-sq-horizon.md",
+        "bytes": 7890,
+        "lf": 190,
+        "sha256": "744e28f9d211bec222ee56ec4d2cf1dbb1a5d580a4f526ac21f29cc64b1b42e2",
+        "git_blob": "d8f6cd6fddcdf01bb5c5e33ff2ecb196f3147a2a",
+        "mode": "100644",
+        "type": "blob",
+        "status": "PASS"
+      },
+      {
+        "path": "work/review-original-component-riesz-capacity.md",
+        "bytes": 9339,
+        "lf": 168,
+        "sha256": "0b97be727e8a83e3a28889f3173bde16d9cc65cae7e169c25ba78d55b08ee090",
+        "git_blob": "0e5e9bbbb8181a5274ac16a090f65953da14a21d",
+        "mode": "100644",
+        "type": "blob",
+        "status": "PASS"
+      },
+      {
+        "path": "work/review-mean-field-native-mass-gap.md",
+        "bytes": 21025,
+        "lf": 176,
+        "sha256": "9b3c08b9a60d9e9963d95bfb0725b6b17202fad572a55bfcadab56b669ade70b",
+        "git_blob": "cf8f9d415fbb8b21393008803672a7a035b5310f",
+        "mode": "100644",
+        "type": "blob",
+        "status": "PASS"
+      },
+      {
+        "path": "work/review-source-extinction-pairing-separation.md",
+        "bytes": 14830,
+        "lf": 276,
+        "sha256": "2091c62eb8e3f12a4d78df14fb04aa330ad54aeb7a23f37ff691b6b2759dbb93",
+        "git_blob": "f3edd54aff8e86269e75e93bced2f06ad5a65f1f",
+        "mode": "100644",
+        "type": "blob",
+        "status": "PASS"
+      },
+      {
+        "path": "work/review-trajectory-information-source-gap.md",
+        "bytes": 12961,
+        "lf": 140,
+        "sha256": "01ba552cbd18ae48a266b32338bf763cb103257f42214449ab49d2f71ff1d025",
+        "git_blob": "4bd838b3efdbf514abe27375653fd4dc762ccbcf",
+        "mode": "100644",
+        "type": "blob",
+        "status": "PASS"
+      },
+      {
+        "path": "work/review-source-extinction-sq-horizon.md",
+        "bytes": 13078,
+        "lf": 111,
+        "sha256": "20973d299c9503f02e2d9a888dc50e4e982c6fa05889921e7111eb06fddd7b0d",
+        "git_blob": "d5cc1fa4c6cafd18691cf1c91b0fc32392b33c0e",
+        "mode": "100644",
+        "type": "blob",
+        "status": "PASS"
+      },
+      {
+        "path": "work/review-batch-18.md",
+        "bytes": 10313,
+        "lf": 168,
+        "sha256": "764e40383285ecb5ec7d2d607f6dec4984836c7cdfaeb2d27df07a48e3c20f0c",
+        "git_blob": "2a38d50ef5b0dfd543dff072624e947ebc9d2254",
+        "mode": "100644",
+        "type": "blob",
+        "status": "PASS"
+      },
+      {
+        "path": "check/mean-field-native-mass-gap.py",
+        "bytes": 9310,
+        "lf": 258,
+        "sha256": "83911e7df6bc9267370cd56f5492f0408deebba3352072cbd0f738dec20750fb",
+        "git_blob": "0935a003f37cb76d7108c59bd2c17d850f4f4b45",
+        "mode": "100644",
+        "type": "blob",
+        "status": "PASS"
+      },
+      {
+        "path": "check/mean-field-native-mass-gap.json",
+        "bytes": 11617,
+        "lf": 500,
+        "sha256": "1b39f6b9cd162fb4251dcf23f758b64b7dfe0b13ceb5222d5e1cef28c28e1a55",
+        "git_blob": "fb57372ef4001f1e697c6dc548f0d6d8e511bb9b",
+        "mode": "100644",
+        "type": "blob",
+        "status": "PASS"
+      },
+      {
+        "path": "check/source_extinction_pairing_separation_exact.py",
+        "bytes": 6342,
+        "lf": 162,
+        "sha256": "984a89be02fa25acf1ca8873f3e8edecc537c7a6e7c91db1f85c477e34165185",
+        "git_blob": "018d2d5901811fd6be2fd54d5808bd9f06e528d5",
+        "mode": "100644",
+        "type": "blob",
+        "status": "PASS"
+      },
+      {
+        "path": "check/source_extinction_pairing_separation_exact.json",
+        "bytes": 2457,
+        "lf": 139,
+        "sha256": "ccd1c63f8984f06107343792aacad1055d09a7b3d41c59cc21258a567b49a813",
+        "git_blob": "120b4020d71226d008c66c2ca7d826969bd14dd1",
+        "mode": "100644",
+        "type": "blob",
+        "status": "PASS"
+      },
+      {
+        "path": "check/trajectory-information-source-gap.py",
+        "bytes": 7235,
+        "lf": 178,
+        "sha256": "f0f2dae83ef3d1b87b6bb1cf1cd108803b240f8b5a6d960e329ac7622ae1f642",
+        "git_blob": "d7ae81865771d20dfc406b7fc6a9eead22717598",
+        "mode": "100644",
+        "type": "blob",
+        "status": "PASS"
+      },
+      {
+        "path": "check/trajectory-information-source-gap.json",
+        "bytes": 6007,
+        "lf": 227,
+        "sha256": "b2e7a2ed17aa3241c27392c8a7182806b3cf6200c864f38358db19b358dde639",
+        "git_blob": "9a9b87752e57535f41e1e573f3d38bb3c2c94824",
+        "mode": "100644",
+        "type": "blob",
+        "status": "PASS"
+      },
+      {
+        "path": "input/original-component-riesz-capacity-source.json",
+        "bytes": 7438,
+        "lf": 102,
+        "sha256": "b0823ec0d5404f5bf70da40aaa630c6a10e9f15d814c8182022aa09141c4f6d6",
+        "git_blob": "ad95935f2b3dcafdbc1cf84826aa29a9f12ada06",
+        "mode": "100644",
+        "type": "blob",
+        "status": "PASS"
+      },
+      {
+        "path": "input/batch18-restart-audit.json",
+        "bytes": 5563,
+        "lf": 119,
+        "sha256": "75ff01fe42c0cb9dfd69970da76b7e24dae832ed1d66cd4a34b527392eebc084",
+        "git_blob": "3f91f2e700130233dfd360ce3f216cd81a9d0c5d",
+        "mode": "100644",
+        "type": "blob",
+        "status": "PASS"
+      },
+      {
+        "path": "input/batch18-late-source.json",
+        "bytes": 8020,
+        "lf": 147,
+        "sha256": "13b472d0f0d983c857708870ba86bcdf9bb7ba103aacbf6c115bc6b02dbc8e3f",
+        "git_blob": "c7a2e748f07949d0b4b379c744b15345fbf73cf6",
+        "mode": "100644",
+        "type": "blob",
+        "status": "PASS"
+      },
+      {
+        "path": "input/batch18-peer-refresh.json",
+        "bytes": 28241,
+        "lf": 621,
+        "sha256": "958df1d374fc3e8dd43b5494416349dc50b6ae824d659a1b4eb4a9489ddf720f",
+        "git_blob": "daadb60da91ae5c51e19f64cd1e74efb75c85648",
+        "mode": "100644",
+        "type": "blob",
+        "status": "PASS"
+      },
+      {
+        "path": "output/batch-18.md",
+        "bytes": 27562,
+        "lf": 594,
+        "sha256": "4fff0fb047a3bf353676eb976d635c5846a40d0bab4b7d49f8496d1811a0674c",
+        "git_blob": "69e9f6850f4e7cbb6691a0adae53eafc9f7f4ce4",
+        "mode": "100644",
+        "type": "blob",
+        "status": "PASS"
+      },
+      {
+        "path": "ENTRY.md",
+        "bytes": 7853,
+        "lf": 71,
+        "sha256": "27d52b029c05d358c552e684b3b973b2f8522c0881987c07c60188350e846513",
+        "git_blob": "f7ec9101659700925b2725e41b3ac5c0600d9d8e",
+        "mode": "100644",
+        "type": "blob",
+        "status": "PASS"
+      },
+      {
+        "path": "README.md",
+        "bytes": 38887,
+        "lf": 178,
+        "sha256": "0a009e6e310ec2ed426d175e54edc0f8b8a31288c93f07720ac9ee9c094a07e9",
+        "git_blob": "9d04d125450c593db4cac1351dd899108c07216e",
+        "mode": "100644",
+        "type": "blob",
+        "status": "PASS"
+      },
+      {
+        "path": "input/README.md",
+        "bytes": 16528,
+        "lf": 140,
+        "sha256": "4c134bbf0eedbb213d4d0dc0162110722c371fc252f43bd94683b6a30fca4f3a",
+        "git_blob": "5ae6c899951e888e49f33e6424fcd92d56e2e3b2",
+        "mode": "100644",
+        "type": "blob",
+        "status": "PASS"
+      },
+      {
+        "path": "check/README.md",
+        "bytes": 29689,
+        "lf": 272,
+        "sha256": "4e8cf73a469c389f9cdb87ab96e767782014cbb222322a0d1999443d9cb29c48",
+        "git_blob": "8ea49fe4ce8da35d635ca5599a3dd83ad81b63bd",
+        "mode": "100644",
+        "type": "blob",
+        "status": "PASS"
+      },
+      {
+        "path": "work/ledger.md",
+        "bytes": 108546,
+        "lf": 612,
+        "sha256": "fa7ac6dc60d5eefc3c355eb4a61f7e5c6029cb2212383b59730eb8385da2dc67",
+        "git_blob": "19ee4ebd6ecd5928b481fcc3139dcdc2f79a5978",
+        "mode": "100644",
+        "type": "blob",
+        "status": "PASS"
+      },
+      {
+        "path": "work/open-estimates.md",
+        "bytes": 81253,
+        "lf": 1039,
+        "sha256": "7c901c9b4042ec73dc207450d81f1937ecee6458380ff9bf2ecbc874e52223c4",
+        "git_blob": "7376cd6ae0e0766a2a5810c1f24a77a8567cad5e",
+        "mode": "100644",
+        "type": "blob",
+        "status": "PASS"
+      }
+    ]
+  },
+  "all_nested_owned_bindings": {
+    "count": 56,
+    "scope": "Every nested object in batch18-source.json that declares an existing owned relative path and one or more identity fields. Historical hashes without a current path are not treated as current bindings. Peer inputs are not mislabeled locally verified artifacts.",
+    "status": "PASS"
+  },
+  "submission_scope": {
+    "before_audit_files": 434,
+    "baseline_blob_files": 411,
+    "unchanged_old_blob_mode_type_count": 405,
+    "deleted_paths": [],
+    "unauthorized_existing_changes": [],
+    "after_audit_files": 435,
+    "new_paths_after_audit_count": 24,
+    "total_changes_after_audit": 30,
+    "all_preexisting_files_rehashed_before_audit_write": true,
+    "source_integrity_coverage": "The 28 rows cover all 29 pre-audit changed/new files except the source manifest itself. This audit binds that manifest separately. This audit deliberately has no self-hash.",
+    "changed_paths": [
+      {
+        "path": "ENTRY.md",
+        "change": "modified",
+        "baseline_git_blob": "f04f2578e0be112f659c7252048512bef512ec4a",
+        "current_git_blob": "f7ec9101659700925b2725e41b3ac5c0600d9d8e",
+        "mode": "100644"
+      },
+      {
+        "path": "README.md",
+        "change": "modified",
+        "baseline_git_blob": "562f1c52affb051f67b8f5936ca0eed550d88e27",
+        "current_git_blob": "9d04d125450c593db4cac1351dd899108c07216e",
+        "mode": "100644"
+      },
+      {
+        "path": "check/README.md",
+        "change": "modified",
+        "baseline_git_blob": "14804fd5b6597d3bc09f74e25219cf2bc216f95f",
+        "current_git_blob": "8ea49fe4ce8da35d635ca5599a3dd83ad81b63bd",
+        "mode": "100644"
+      },
+      {
+        "path": "input/README.md",
+        "change": "modified",
+        "baseline_git_blob": "29f6e68e8cf5454ce74660b759c93a41f7fe4e1c",
+        "current_git_blob": "5ae6c899951e888e49f33e6424fcd92d56e2e3b2",
+        "mode": "100644"
+      },
+      {
+        "path": "work/ledger.md",
+        "change": "modified",
+        "baseline_git_blob": "d2daa61160288073c91369916b081b52e1e4a94e",
+        "current_git_blob": "19ee4ebd6ecd5928b481fcc3139dcdc2f79a5978",
+        "mode": "100644"
+      },
+      {
+        "path": "work/open-estimates.md",
+        "change": "modified",
+        "baseline_git_blob": "59844cbc7b0d9bcce8af1396a77c415ffcd267e6",
+        "current_git_blob": "7376cd6ae0e0766a2a5810c1f24a77a8567cad5e",
+        "mode": "100644"
+      },
+      {
+        "path": "check/mean-field-native-mass-gap.json",
+        "change": "added"
+      },
+      {
+        "path": "check/mean-field-native-mass-gap.py",
+        "change": "added"
+      },
+      {
+        "path": "check/source_extinction_pairing_separation_exact.json",
+        "change": "added"
+      },
+      {
+        "path": "check/source_extinction_pairing_separation_exact.py",
+        "change": "added"
+      },
+      {
+        "path": "check/trajectory-information-source-gap.json",
+        "change": "added"
+      },
+      {
+        "path": "check/trajectory-information-source-gap.py",
+        "change": "added"
+      },
+      {
+        "path": "input/batch18-late-source.json",
+        "change": "added"
+      },
+      {
+        "path": "input/batch18-peer-refresh.json",
+        "change": "added"
+      },
+      {
+        "path": "input/batch18-restart-audit.json",
+        "change": "added"
+      },
+      {
+        "path": "input/batch18-source.json",
+        "change": "added"
+      },
+      {
+        "path": "input/original-component-riesz-capacity-source.json",
+        "change": "added"
+      },
+      {
+        "path": "output/batch-18.md",
+        "change": "added"
+      },
+      {
+        "path": "work/mean-field-native-mass-gap.md",
+        "change": "added"
+      },
+      {
+        "path": "work/original-component-riesz-capacity.md",
+        "change": "added"
+      },
+      {
+        "path": "work/review-batch-18.md",
+        "change": "added"
+      },
+      {
+        "path": "work/review-mean-field-native-mass-gap.md",
+        "change": "added"
+      },
+      {
+        "path": "work/review-original-component-riesz-capacity.md",
+        "change": "added"
+      },
+      {
+        "path": "work/review-source-extinction-pairing-separation.md",
+        "change": "added"
+      },
+      {
+        "path": "work/review-source-extinction-sq-horizon.md",
+        "change": "added"
+      },
+      {
+        "path": "work/review-trajectory-information-source-gap.md",
+        "change": "added"
+      },
+      {
+        "path": "work/source-extinction-pairing-separation.md",
+        "change": "added"
+      },
+      {
+        "path": "work/source-extinction-sq-horizon.md",
+        "change": "added"
+      },
+      {
+        "path": "work/trajectory-information-source-gap.md",
+        "change": "added"
+      },
+      {
+        "path": "input/batch18-source-binding-audit.json",
+        "change": "added"
+      }
+    ],
+    "existing_change_authorization": "Exactly ENTRY.md, README.md, check/README.md, input/README.md, work/ledger.md, and work/open-estimates.md."
+  },
+  "markdown_relative_links": {
+    "status": "PASS",
+    "documents_checked": 18,
+    "relative_link_instances": 575,
+    "locally_resolved_instances": 572,
+    "remote_validated_instances": 3,
+    "fragment_instances": 0,
+    "unresolved_instances": [],
+    "method": "All new/modified Markdown bodies: skip fenced/inline code, parse inline and reference-definition destinations with balanced parentheses or angle destinations, skip absolute URL schemes, percent-decode path and resolve relative to document. Every relative destination exists locally except the two P23 files explicitly validated by their fixed remote tree. No relative destination in this set has a fragment. External HTTP page availability is outside this local-link check.",
+    "remote_fixed_ref": "4825e9fab40d862f52de04ed085cb2b318fd624c",
+    "remote_unit_tree": "da5b333cf796fe1099a2b47976faa8c7597dc3b5",
+    "remote_tree_truncated": false,
+    "remote_entries": [
+      {
+        "path": "work/ns-marked-extinction-localization.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "f11045beddaf1d943b3d9d513d5c3c92d28e0863",
+        "size": 24179,
+        "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/blobs/f11045beddaf1d943b3d9d513d5c3c92d28e0863"
+      },
+      {
+        "path": "work/review-p23-marked-island.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "e7fb7e01ec6e2609a7018e42b88c36af1bd2b7c0",
+        "size": 34747,
+        "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/blobs/e7fb7e01ec6e2609a7018e42b88c36af1bd2b7c0"
+      }
+    ],
+    "remote_correspondence_to_late_source_manifest": "Both remote path/mode/type/blob/byte identities match the fixed P23 source records already fully read by root/B/C. This auditor fetched tree metadata only; no P23 proof body was reread."
+  },
+  "new_json_parse_checks": {
+    "status": "PASS",
+    "count_including_audit": 9,
+    "files": [
+      {
+        "path": "check/mean-field-native-mass-gap.json",
+        "status": "PASS"
+      },
+      {
+        "path": "check/source_extinction_pairing_separation_exact.json",
+        "status": "PASS"
+      },
+      {
+        "path": "check/trajectory-information-source-gap.json",
+        "status": "PASS"
+      },
+      {
+        "path": "input/batch18-late-source.json",
+        "status": "PASS"
+      },
+      {
+        "path": "input/batch18-peer-refresh.json",
+        "status": "PASS"
+      },
+      {
+        "path": "input/batch18-restart-audit.json",
+        "status": "PASS"
+      },
+      {
+        "path": "input/batch18-source.json",
+        "status": "PASS"
+      },
+      {
+        "path": "input/original-component-riesz-capacity-source.json",
+        "status": "PASS"
+      },
+      {
+        "path": "input/batch18-source-binding-audit.json",
+        "status": "PASS",
+        "note": "Its serialized JSON is round-trip parsed before write; it contains no self-hash."
+      }
+    ],
+    "method": "UTF-8 decode then json.loads; audit JSON is serialised and round-trip parsed without a self-hash."
+  },
+  "report_and_proof_review_bindings": {
+    "report": {
+      "file": "output/batch-18.md",
+      "review": "work/review-batch-18.md",
+      "author": "root",
+      "reviewer": "peer_survey_b",
+      "verdict": "PASS",
+      "revision_scope": [
+        "Empty-set capacity convention",
+        "Nonzero Rayleigh trial vector",
+        "Fixed-R bounded spin target independent of metadata",
+        "Avoided claiming unique universal lower bound",
+        "Late P23 source attribution plus separately proved SH connection",
+        "Explicit selected query j=k+1 and iterated small-u/large-R quantifier"
+      ]
+    },
+    "pairs": [
+      {
+        "label": "RC",
+        "author": "peer_survey_a",
+        "reviewer": "peer_survey_b",
+        "main": "work/original-component-riesz-capacity.md",
+        "review": "work/review-original-component-riesz-capacity.md",
+        "verdict": "PASS; final status-only revision separately bound by exact inverse substitution."
+      },
+      {
+        "label": "MF",
+        "author": "root",
+        "reviewer": "concurrency_audit",
+        "main": "work/mean-field-native-mass-gap.md",
+        "review": "work/review-mean-field-native-mass-gap.md",
+        "verdict": "PASS; no mathematical repair."
+      },
+      {
+        "label": "ES",
+        "author": "peer_survey_b",
+        "reviewer": "root",
+        "main": "work/source-extinction-pairing-separation.md",
+        "review": "work/review-source-extinction-pairing-separation.md",
+        "verdict": "PASS; only initial ES5 typesetting comma corrected before final author freeze, and later attribution appended to review."
+      },
+      {
+        "label": "TI",
+        "author": "concurrency_audit",
+        "reviewer": "peer_survey_a",
+        "main": "work/trajectory-information-source-gap.md",
+        "review": "work/review-trajectory-information-source-gap.md",
+        "verdict": "PASS; no mathematical repair."
+      },
+      {
+        "label": "SH",
+        "author": "root",
+        "reviewer": "concurrency_audit",
+        "main": "work/source-extinction-sq-horizon.md",
+        "review": "work/review-source-extinction-sq-horizon.md",
+        "verdict": "PASS; no mathematical repair."
+      }
+    ],
+    "meaning": "Identity binding and stated review roles only. This structural audit is not an additional independent mathematical review.",
+    "identity_lookup": "Exact current identities for these paths are recorded once in integrity_artifacts.results; verdicts and roles are source-bound, not a new mathematical review."
+  },
+  "final_remote_gate_as_reported_by_root": {
+    "observed_window_utc": "2026-10-08 17:14:54–17:15 UTC",
+    "main": "3adb982ecb10570ee97f56512b92574e885ef91e",
+    "root_tree": "ce2cb17b04d3ea7709b661fdf46d995b71cd7bc6",
+    "research_tree": "b9db6e02b7161509d71ee3dcbbd5aa57886ec766",
+    "owned_tree": "217541ed94453d6ec7f0a4130c2099e4ea4ae653",
+    "owned_entries_including_trees": 417,
+    "status": "Root reports full unchanged own-tree match to baseline; outside-unit concurrency preservation only. This is not the auditor claiming a new independent remote gate or expanding the late mathematical cutoff."
+  },
+  "execution": {
+    "mathematical_program_runs": 0,
+    "peer_program_runs": 0,
+    "structural_hash_json_link_audit_only": true
+  },
+  "self_binding_policy": "No checksum, byte count, Git blob or LF count of this audit is embedded within itself. Root receives its post-write identity externally.",
+  "record_format": "Concise freeze following root request: 28 artifact identities, 30 changed paths and bounded audit summaries; no complete old/current tree manifest or full link-instance list is duplicated."
+}

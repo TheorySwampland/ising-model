@@ -6,6 +6,50 @@ The complete proposition in [input/problem.md](../input/problem.md) remains the 
 
 ## Initialization
 
+Current continuation: [batch 18](../output/batch-18.md), 2026-10-08 UTC.
+The original question is still open. At the read-only baseline main
+48a729d15f7fff5f7a7746963349c7dfac334e9e, the owned tree remained the
+published batch-17 tree 217541ed94453d6ec7f0a4130c2099e4ea4ae653.
+The isolated 411-file inventory matched before writing; the old 385-file
+directory was unchanged and was not edited. No unseen old draft or backend
+termination is presumed. The exact audit and current publication gate are
+in [batch18-restart-audit.json](../input/batch18-restart-audit.json).
+
+Batch 18 adds RC's positive-probability regularized Riesz capacity for the
+original complete critical cluster on the existing SQ sequence, without a
+zero-defect premise. Its original target kernel has an explicit squared
+bubble budget and a c/log R floor, still for C rather than native S.
+MF constructs a connected complete-graph original-current benchmark with
+both native and complete W3 exponential laws, diverging susceptibility and
+hard entropy, yet vanishing all-time macroscopic posterior discrepancy.
+The earlier connected-path mass obstruction is credited to 3.3.4 SR.
+ES identifies the actual alternative-pairing sector carrying P22's positive
+extinction response; TI proves the positive microscopic entropy trace and
+the failure of an automatic transfer to the normalized source integral.
+All four full nonauthor reviews and three new finite checkers are indexed
+in the report. Four author mathematical executions, zero independent
+checker reruns, and the inherited source boundaries are recorded in
+[batch18-source.json](../input/batch18-source.json).
+
+The next positive route must retain original native geometry and source
+alignment. Complete-cluster capacity, changed-source extinction mass and
+microscopic entropy cannot simply be inserted into NPG's source lower bound.
+The fixed-power full-law, strict non-Gaussian amplitude and special-conformal
+parts of the original proposition remain unresolved. Publication evidence
+is checked only after the actual expected-parent update; this entry is not
+a claim that a pending write already succeeded.
+
+The later read-only refresh found P23 at 4825e9fab40d862f52de04ed085cb2b318fd624c.
+Its expected-extinction four-mark cross-Wick interpretation was published
+before this batch and is explicitly credited; ES retains its different
+complete-coloured-record sector and exact conditional-TV refinement.
+The separately authored [SH](source-extinction-sq-horizon.md) combines
+P23 ME28 with RC's same-SQ shell bound and extends the vanishing early
+response window to every n_R=o(R) on that sequence. It has its own
+complete nonauthor review and no numerical execution. Its original-law,
+selected-loss query index and bad-scale limitations, plus the bounded
+refresh of other units, are in [late source](../input/batch18-late-source.json).
+
 - Date: 2026-10-07.
 - Starting repository ref: `ba4389f4a6f4f85a30cb3032da7c597db3e0a01c`.
 - Starting unit: placeholder only.

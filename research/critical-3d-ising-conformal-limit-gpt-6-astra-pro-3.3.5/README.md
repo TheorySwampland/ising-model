@@ -4,9 +4,21 @@
 
 ## Result
 
+[第十八批结果](output/batch-18.md) 给原三维 sourced-plus-vacuum 完整簇的空间正事件：同一既有 SQ 上，每个固定 0<s<3/2 有统一正概率的 R^s 正则 Riesz 容量，端点与实际磁化核分别保留对数。该结果不假设缺陷趋零，但 complete 到原 odd native 的下界传递仍待证明。明确完整图 pair-Ising 基准同时满足两种原质量的 W3 指数谱律、增长磁化率与增长簇熵，而全过程宏观 posterior 差仍消失。P22 正 extinction 的替代配对来源及原 native 微观熵与源信息之差另有精确证明。四份主稿及四份完整非作者审查、三份程序的四次作者执行和只读并发核对均归档；原非 Gaussian 共形全标度极限尚未证明。
+
+| 第十八批入口 | 内容 |
+| --- | --- |
+| [原簇容量](work/original-component-riesz-capacity.md) / [独审](work/review-original-component-riesz-capacity.md) | 原 complete law、同一 SQ、s<3/2 正容量；实际源核留下平方 bubble 对数 |
+| [完整图谱律基准](work/mean-field-native-mass-gap.md) / [独审](work/review-mean-field-native-mass-gap.md) | native/complete 双 W3、增长磁化率与熵、全时间 posterior W1 消失 |
+| [extinction 扇区](work/source-extinction-pairing-separation.md) / [独审](work/review-source-extinction-pairing-separation.md) | 原 changed-source 条件法则的精确 TV、真实碰撞余量与损失加权放大比 |
+| [轨迹信息差别](work/trajectory-information-source-gap.md) / [独审](work/review-trajectory-information-source-gap.md) | 微观 trace=2H、真实 source-tilt/Fisher 端点及 1/n 源积分基准 |
+| [晚期 SQ 查询连接](work/source-extinction-sq-horizon.md) / [独审](work/review-source-extinction-sq-horizon.md) | 采用新到 P23 原估计，同一 SQ 上全部 n_R=o(R) 早期 extinction 预算趋零 |
+
+提交前新到 P23 已先发表 expected-extinction 四标记边缘的 cross-Wick 解释；本批ES保留同期独立重合与其不同的完整coloured法则细化。新SH连接在读取P23后另作并独审，不是倒填的既有前提。最新peer容量/有限树/观测族边界及真实阅读范围见 [晚期来源](input/batch18-late-source.json)。
+
 [第十七批结果](output/batch-17.md) 完成原 native 的全时间后验过程与无权 covariance 差积分定理：在同一 SQ 的原四阶缺陷趋零分支上，额外 hard 记录对 Gaussian 背景的完整 posterior law、每个固定矩和允许 Gaussian envelope 的联合探针，在整个时间半轴趋于无额外信息。证明保留实际两 filtration 漂移，并用原 MMSE/Doob 尾把有限时间过程升级到半轴；正 native 见证仍未找到。两个精确有限反例分别排除固定旧停止律的冷却收缩与一般 hard 增益全时间非增。DX、AS 的先有能量接口与 MS 先发表的质量谱律已明确归属；本轮 SL 是同期独立重构。五篇主稿及各自完整非作者复核、四个有理校准程序和只读重启证据一并保存，原始非 Gaussian 共形全标度极限仍未证明。
 
-| 本批入口 | 内容 |
+| 第十七批入口 | 内容 |
 | --- | --- |
 | [全时间过程](work/native-process-globalization.md) / [独审](work/review-native-process-globalization.md) | 期望内时间 supremum、固定矩与完整 posterior law、无权 covariance 差全积分 |
 | [有限时间过程](work/fixed-dose-native-collapse.md) / [独审](work/review-fixed-dose-native-collapse.md) | 真实两 filtration 漂移、FKG 平均平方比较、固定尺度过程 passage |
