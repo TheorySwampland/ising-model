@@ -10,6 +10,8 @@ This independent unit begins at repository commit `f0b3f4bdf6165b10c6b5436267092
 
 ### Current continuation: batch 47
 
+Publication completed: research commit **5d9df708b7c00ec420297941b2053067803d212a**, tree **4aaea574ee44f89f8d708205bf2dc3039ae81297**. All **10 changed files /968,132 bytes** were read back in full from that actual commit at **07:53:10 UTC**, with matching UTF-8 bytes, literal LF, SHA-256 and Git identities; the complete tree audit found **719 own files** and preserved every undeclared path. See the [publication receipt](output/batch47-publication.json). This later ENTRY/receipt handoff is verified after its own write, separately from the research record.
+
 Research date: 2026-10-08 UTC. The verified baseline is batch46 research **f4f48a032aa7caf4255e9718885c8e439337aa3e**, then handoff **7c9cbaa5446c2215635b2e9232bd321aba9fe911**, tree **cf230447c7aaea89b8c8f44cfb338dbb1bceb8d1**, with **714 own files**. All ten research files /936,864 bytes matched at 07:33:03 UTC; both handoff files /88,807 bytes at 07:35:06 UTC. See the [resumption](input/batch47-resumption.md).
 
 The [TR finite theorem](work/two-terminal-current-trace-and-clearing.md) and [complete review](work/review-two-terminal-current-trace-and-clearing.md) prove exact elimination of a zero-source, zero-query decoration attached to the retained graph only through two distinct ports u,v. Replacing it by an edge with tanh(L)=G_D(u,v) preserves both colored outside integer records and their total-positive component trace, as well as every reachable fresh-complement kernel and finite clearing history. It therefore preserves V, Gamma, Psi and B for retained sources.
