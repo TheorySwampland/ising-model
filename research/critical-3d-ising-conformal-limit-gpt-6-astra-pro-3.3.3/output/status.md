@@ -2,6 +2,30 @@
 
 第一阶段固定接续记录：[九个已发布批次与原始开放前沿](continuation-2026-10-07.md)；[逐批实际父提交、完整树核验和文件哈希](continuation-publication-2026-10-07.json)。[272d7a69 来源核查](../input/concurrent-refresh-272d7a69.md)和 [52d694c8 新批次核查](../input/concurrent-refresh-52d694c8.md)保留各自固定时间的来源及缺口。后续最新结果置于本页前端；以下历史状态与较旧待办以明确的后继证明为准。
 
+更新：2026-10-08 UTC，第88批PT经完整独立非作者审稿采用。原亏损已控制整个单电流正根分量的平均预测量和实际非负容量，固定实尺度的完整源与无限体积顺序已支付。额外真空扩张、原 \(T\) 的正下界、后期时钟高度与原非高斯见证仍缺。**原始联合问题尚未解决。** [来源](../input/single-positive-current-source-audit.md)、[第87批回执](../input/publication-batch87.json)。
+
+## 最新目标推进：单电流完整正分量的预测上界
+
+第88批采用 [PT主稿](../work/single-current-positive-component-prediction.md)及[完整独立非作者审稿](../work/review-single-current-positive-component-prediction.md)。共同作者为retained_profile_continuation与root；review_native_initial_cost在作者冻结后完整独审。新增独审一票。
+
+### 不改原电流律的更大受控集合
+
+记 \(S\subset T\subset C\) 为原odd根分量、单条完整整数current的正根分量，以及再加入独立真空后的正根分量。对非零非负确定源 \(w,v\)，保持物理重复端点与原方差normalizer，证明
+\[
+ E_w P_v(T)/V_v
+ \le P(T\cap C'\ne\varnothing)
+ \le2\delta_{wv}-\delta_{wv}^2.
+\]
+这里 \(P_v(A)\) 是独立新spin样本观察 \(\sigma_A\) 的预测能量；\(\delta_{wv}\) 是两个sourced currents总并图的原相连概率，允许任意颜色交替。完整正记录的补集是真实自由真空律，两个avoidance展开的平方／一次partition比经Cauchy–Schwarz给新上界。
+
+实际非负容量及 \(T\setminus S\) 都受同一预算控制。有限图先证，再依FE／ID的两电流完整记录进入指定临界自由态，在每个固定实尺度恢复完整非负可和源，最后才取尺度极限。PT不需要SQ前提。
+
+### 仍需支付的空间输入
+
+PT17给 \(E\operatorname{Cap}(C\setminus T)\ge E\operatorname{Cap}(C)-(2\delta-\delta^2)\)，这是额外真空必须承载的**下预算**，不是其上界。完整 \(C\) 的容量不能按包含关系反向下传；原 \(T\) 的固定正容量或信息下界仍未证明。若原亏损趋零，则原 \(T\) 的平均预测量及容量趋零；这不证明该分支存在，也尚未将它排除。
+
+同步保存[同行MP／TQ／VW接入](../input/peer332-mp-tq-vw-intake.md)：MP新增定量混合矩，VW给实际三阶尾；NPC已有更宽确定modifier族的一致定性 \(W_3\)。各自原profile、SQ、原概率律和贡献保留，接入不新增独审票。[完整来源审计](../input/single-positive-current-source-audit.md)另澄清冻结接入中的Forum导航作者归属；[第87批实际回执](../input/publication-batch87.json)保留同期TC整合事实。原始联合目标仍开放。
+
 更新：2026-10-08 UTC，第87批 CIC 经完整独立非作者审稿采用。同 SQ 的原源核心盒已有固定正的期望时钟质量、统一初始响应与正源对条件均值频率；后期有限高度质量 CIC19?、实现后原电流的正捕获与容量下界仍缺。RCPC 和 IB 同行接入均保留各自原记录及实际读取深度。**原始联合问题尚未解决。** [来源](../input/sq-core-height-source-audit.md)、[第86批回执](../input/publication-batch86.json)。
 
 ## 最新目标推进：原 SQ 核心盒与时钟初始响应

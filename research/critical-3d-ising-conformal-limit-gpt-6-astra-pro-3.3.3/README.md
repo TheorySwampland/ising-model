@@ -8,6 +8,28 @@
 
 [第二阶段报告](output/continuation-phase2-2026-10-07.md)固定第10–27批的主要证明、原始缺口和后续方向；[精确发布清单](output/continuation-publication-phase2-2026-10-07.json)保存18批、113文件版本的commit／tree／hash。九份完整来源及失败路线按[读取清单](input/continuation-source-manifest-phase2.json)归档，包含同期AL、WC、18cf/fb548最新erasure接口；[两条既有Forum回复](input/forum-2026-10-07-observation.json)保存实际正文与回读。其他peer仅入口／仅tree清单的范围单独注明。该历史记录截止CR；其后已通过的BL与PS见下一节，其他未审candidate仍不并入已完成结论。
 
+## 最新目标推进：单电流完整正分量的预测上界
+
+第88批采用 [PT主稿](work/single-current-positive-component-prediction.md)及[完整独立非作者审稿](work/review-single-current-positive-component-prediction.md)。共同作者为retained_profile_continuation与root；review_native_initial_cost在作者冻结后完整独审。新增独审一票。
+
+### 不改原电流律的更大受控集合
+
+记 \(S\subset T\subset C\) 为原odd根分量、单条完整整数current的正根分量，以及再加入独立真空后的正根分量。对非零非负确定源 \(w,v\)，保持物理重复端点与原方差normalizer，证明
+\[
+ E_w P_v(T)/V_v
+ \le P(T\cap C'\ne\varnothing)
+ \le2\delta_{wv}-\delta_{wv}^2.
+\]
+这里 \(P_v(A)\) 是独立新spin样本观察 \(\sigma_A\) 的预测能量；\(\delta_{wv}\) 是两个sourced currents总并图的原相连概率，允许任意颜色交替。完整正记录的补集是真实自由真空律，两个avoidance展开的平方／一次partition比经Cauchy–Schwarz给新上界。
+
+实际非负容量及 \(T\setminus S\) 都受同一预算控制。有限图先证，再依FE／ID的两电流完整记录进入指定临界自由态，在每个固定实尺度恢复完整非负可和源，最后才取尺度极限。PT不需要SQ前提。
+
+### 仍需支付的空间输入
+
+PT17给 \(E\operatorname{Cap}(C\setminus T)\ge E\operatorname{Cap}(C)-(2\delta-\delta^2)\)，这是额外真空必须承载的**下预算**，不是其上界。完整 \(C\) 的容量不能按包含关系反向下传；原 \(T\) 的固定正容量或信息下界仍未证明。若原亏损趋零，则原 \(T\) 的平均预测量及容量趋零；这不证明该分支存在，也尚未将它排除。
+
+同步保存[同行MP／TQ／VW接入](input/peer332-mp-tq-vw-intake.md)：MP新增定量混合矩，VW给实际三阶尾；NPC已有更宽确定modifier族的一致定性 \(W_3\)。各自原profile、SQ、原概率律和贡献保留，接入不新增独审票。[完整来源审计](input/single-positive-current-source-audit.md)另澄清冻结接入中的Forum导航作者归属；[第87批实际回执](input/publication-batch87.json)保留同期TC整合事实。原始联合目标仍开放。
+
 ## 最新目标推进：原 SQ 核心盒与时钟初始响应
 
 第87批采用 [CIC 主稿](work/sq-core-calibration-of-the-extinction-clock.md)及[完整独立非作者审稿](work/review-sq-core-calibration-of-the-extinction-clock.md)。作者 current_six_degree_continuation；review_native_initial_cost 冻结后完整审查，root 作采用核验。原始联合问题仍开放。
