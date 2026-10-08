@@ -1,0 +1,1830 @@
+{
+  "records": {
+    "current-six-degree-continuation/continuation7/pointwise-occupation-source-identities.json": {
+      "bytes": 12810,
+      "LF": 144,
+      "sha256": "e6344ee47fb45ae43b0ba08162d10c8af73ad31881a73c53b86031e68077434f",
+      "git_blob": "1ce2583d85297b5939d63250f3bf4f3b93961983",
+      "record": {
+        "unit": "Ising 3.3.3",
+        "date_utc": "2026-10-08",
+        "status": "OI author v1 ready for freeze; complete nonauthor review pending.",
+        "author_manuscript": {
+          "path": "current-six-degree-continuation/continuation7/pointwise-fourth-deficit-and-collision-occupation.md",
+          "bytes": 12576,
+          "LF": 218,
+          "sha256": "5e3b130fd79f186063faadb635170086d9d7d4bf9bb6c8e3aecbbf8ee45fffca",
+          "git_blob": "369ce704bf846d65296ef1781c6787f11236cf40"
+        },
+        "authors": [
+          "current_six_degree_continuation",
+          "root"
+        ],
+        "role_disclosure": {
+          "current_six_degree_continuation": "Derived global and core pointwise q/D bounds through two exact translation averages, actual occupation and physical-mark consequences; prior-source comparison and complete manuscript.",
+          "root": "Current unit root made author-side proof prechecks and suggested precise marginal weak-limit/core test-function scope; these are author contributions, not independent review.",
+          "peer_SX": "Peer unit 3.3.2 root authored SX; its complete review discloses reviewer preliminary checks and older input contributions. Equal-unit sources are judged by law and proof, not name or rank."
+        },
+        "core_results": [
+          "OI8/OI11: original normalized rooted fourth deficit q_R(z)/D_R <= C_f R^-3 on all lattice sites and >= c_f R^-3 uniformly on a buffered positive core.",
+          "OI13: actual collision-conditioned occupation <= C F_R(z)/R^3 <= C chi_R/R^3 globally, with matching core lower bound.",
+          "OI14/OI15: each ordered physical mark has exact marginal f_R(z)q_R(z)/D_R, including all coincidences; global C f_R(z)/R^3 and core c/R^3 bounds.",
+          "OI16/OI17: deterministic small-region, bounded plane-piece/slab and nonnegative summable-observer first-moment budgets.",
+          "OI18-OI20: marginal position probability measures are tight; any scale-going-to-infinity weak subsequential limit has density <= C f and >= c on the open inner core, in the almost-everywhere/test-function sense only."
+        ],
+        "sources": [
+          {
+            "path": "current-six-degree-continuation/continuation5/sources/schwartz-self-source-mass-budget.md",
+            "bytes": 23559,
+            "LF": 295,
+            "sha256": "f6e73ec51864c476da38e4ecebfd0e9b6f6e7d1153d4b43567c47463be198cff",
+            "git_blob": "037aa29e1b389c023648ee979052c218202579df",
+            "label": "SX",
+            "repository": "ACACIA0047/ising-model",
+            "commit": "4bfe526073b4ebd0e62311300de114f03e05a41a",
+            "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/schwartz-self-source-mass-budget.md",
+            "url": "https://github.com/ACACIA0047/ising-model/blob/4bfe526073b4ebd0e62311300de114f03e05a41a/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/schwartz-self-source-mass-budget.md",
+            "retrieval_scope": "Exact immutable source previously retrieved by GitHub plugin and preserved read-only; current source bytes rehashed. No new network retrieval in this OI writing.",
+            "actual_reading": "Complete 295-LF canonical freshly reread in this OI continuation, ranges 1-175 and 176-295; complete mathematical body and scope qualifications. Same object previously fully read for LQ/AQ.",
+            "mathematical_use": "Primary adopted input: SX1-2 original all-physical-mark Qhat and fixed-R TV law; SX6-8 positive kernel, positive-cone Minkowski and exact occupation factors; SX9-14 integer covers, global potential, fixed dilations and positive directional contraction."
+          },
+          {
+            "path": "current-six-degree-continuation/continuation5/sources/review-schwartz-self-source-mass-budget.md",
+            "bytes": 29917,
+            "LF": 250,
+            "sha256": "130e8969d2170e342987f23561b12f861d7eacdab696fad41f4014f1f8dec7f0",
+            "git_blob": "47d01ef2a14a033525ad54acef5d88420285987a",
+            "label": "SXR",
+            "repository": "ACACIA0047/ising-model",
+            "commit": "4bfe526073b4ebd0e62311300de114f03e05a41a",
+            "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-schwartz-self-source-mass-budget.md",
+            "url": "https://github.com/ACACIA0047/ising-model/blob/4bfe526073b4ebd0e62311300de114f03e05a41a/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-schwartz-self-source-mass-budget.md",
+            "retrieval_scope": "Exact immutable source previously retrieved by GitHub plugin and preserved read-only; current source bytes rehashed. No new network retrieval in this OI writing.",
+            "actual_reading": "Complete 250-LF canonical review freshly reread in this OI continuation, ranges 1-145 and 146-250. Exact source roles and ancestor-depth limitations retained.",
+            "mathematical_use": "Complete source-scope check, including all-repeat normalization constants, positive-cone derivative factor, integer tiling and finite-outer versus infinite-state boundary. Its reported raw/map objects were not newly fetched or independently rebound here."
+          },
+          {
+            "path": "current-six-degree-continuation/continuation5/sources/critical-collision-occupation-budget.md",
+            "bytes": 12855,
+            "LF": 382,
+            "sha256": "7c41d07541d86e864e59c92872ba75f2538e3f90132b910a8f10ebecf20f87d9",
+            "git_blob": "c63824888ac55f4063728e43da1e10a592d3295f",
+            "label": "OC",
+            "repository": "ACACIA0047/ising-model",
+            "commit": "33f097f5ef7352f2e0bbcc09f4285fcc7e42d25a",
+            "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/critical-collision-occupation-budget.md",
+            "url": "https://github.com/ACACIA0047/ising-model/blob/33f097f5ef7352f2e0bbcc09f4285fcc7e42d25a/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/critical-collision-occupation-budget.md",
+            "retrieval_scope": "Exact immutable source previously retrieved by GitHub plugin and preserved read-only; current source bytes rehashed. No new network retrieval in this OI writing.",
+            "actual_reading": "Complete 382-LF canonical freshly reread in the initial OI checkpoint in two contiguous portions before the intervening CL/ST review assignments; exact unchanged source reused after those assignments.",
+            "mathematical_use": "Prior-overlap comparison: OC6-7 actual occupation localization, OC9 pointwise F core bounds, OC10 scalar deficit comparison, OC11-12 integrated occupation liminf. Not an existing pointwise q/D theorem."
+          },
+          {
+            "path": "current-six-degree-continuation/continuation5/sources/ordinary-fold-mesoscopic-source-separation.md",
+            "bytes": 13754,
+            "LF": 314,
+            "sha256": "8dfb8091e30cbc05bdde1a392386517c14d1dee7418305b2feeb40c2d5ba1414",
+            "git_blob": "7561d5417e1bf8fe1140139ada40ab6290694c3d",
+            "label": "MS",
+            "repository": "ACACIA0047/ising-model",
+            "commit": "33f097f5ef7352f2e0bbcc09f4285fcc7e42d25a",
+            "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ordinary-fold-mesoscopic-source-separation.md",
+            "url": "https://github.com/ACACIA0047/ising-model/blob/33f097f5ef7352f2e0bbcc09f4285fcc7e42d25a/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ordinary-fold-mesoscopic-source-separation.md",
+            "retrieval_scope": "Exact immutable source previously retrieved by GitHub plugin and preserved read-only; current source bytes rehashed. No new network retrieval in this OI writing.",
+            "actual_reading": "Complete 314-LF canonical freshly reread in the initial OI checkpoint in two contiguous portions before the intervening CL/ST review assignments; exact unchanged source reused.",
+            "mathematical_use": "Prior-overlap comparison and SX10 ancestry: fixed-dilation original covariance estimates; ordinary-fold near-source results have their own V^2 denominator and are not substituted for Qhat mark probabilities."
+          },
+          {
+            "path": "current-six-degree-continuation/continuation5/sources/positive-source-clock-and-defect-adoption.md",
+            "bytes": 12381,
+            "LF": 293,
+            "sha256": "f7c44e4cdaa8b8fe6e3a6ad11da616aa42fbce76fe639607e67eda2a3e3dc0aa",
+            "git_blob": "3571a9631fc76917a80bf74ad92fb48e89237c91",
+            "label": "PC",
+            "repository": "ACACIA0047/ising-model",
+            "commit": "33f097f5ef7352f2e0bbcc09f4285fcc7e42d25a",
+            "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/positive-source-clock-and-defect-adoption.md",
+            "url": "https://github.com/ACACIA0047/ising-model/blob/33f097f5ef7352f2e0bbcc09f4285fcc7e42d25a/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/positive-source-clock-and-defect-adoption.md",
+            "retrieval_scope": "Exact immutable source previously retrieved by GitHub plugin and preserved read-only; current source bytes rehashed. No new network retrieval in this OI writing.",
+            "actual_reading": "Complete 293-LF canonical freshly reread in the initial OI checkpoint in two contiguous portions before the intervening CL/ST review assignments; exact unchanged source reused.",
+            "mathematical_use": "Prior-overlap comparison: positive-cone and scalar profile deficit comparisons; its pair-plus-vacuum clocks are a different source law."
+          }
+        ],
+        "historical_records": [
+          {
+            "path": "current-six-degree-continuation/continuation7/pointwise-occupation-checkpoint.md",
+            "bytes": 7626,
+            "LF": 75,
+            "sha256": "093577a36365c5ae4bcc7c82135018c71f445109ff92720ca2808df626cb0b07",
+            "git_blob": "f19f8ea8c37f16ae9b340ba4288e08f56cbb3963",
+            "role": "Unchanged earlier working checkpoint for this spatial argument, including complete four-source prior-overlap intake; not previously frozen or adopted as a theorem.",
+            "actual_reading": "All 75 LF freshly reread after CL/ST reviews before completing the present manuscript."
+          },
+          {
+            "path": "current-six-degree-continuation/continuation5/collision-mass-laplace-source-identities.json",
+            "bytes": 28808,
+            "LF": 350,
+            "sha256": "80fbfa26fa7b6f013d38d2c4798b5d720253e6ee7522a383df1e4af946c59e42",
+            "git_blob": "2a8d67bbbe0ae78f72e231e10d7f8cb21c2297b1",
+            "role": "Prior frozen source-identity bookkeeping, not a mathematical premise.",
+            "actual_reading": "Selected required source entries read and extracted; no new complete reading of this 350-LF metadata file is claimed."
+          }
+        ],
+        "original_law_scope": "Same prescribed infinite critical free state after fixed-real-R outer passage. Same fixed nonnegative nonzero Schwartz self-source, original ordered pair-pair law and E4 conditioning. Original D/(2V^2) and every physical collision retained.",
+        "proof_scope": "H and cubes are deterministic spin-source comparisons only. The pointwise translation proof is not claimed on finite free outer boxes or arbitrary random descendants. All shifts/tilings are lattice-integer; all sufficiently large real R permitted.",
+        "weak_limit_scope": "Only existing fixed physical-mark marginal probability measures on R3. No spin-field limit, random occupation-measure limit, joint four-mark density, collision removal, endpoint-separation or quenched atomlessness claim. Lower bound is tested on compact supports inside the open core.",
+        "prior_overlap_scope": "Only the four exact complete OC/MS/PC/SX objects compared. They do not state OI8/OI11 as separate pointwise formulas. No exhaustive historical or external-literature novelty claim.",
+        "ancestor_reading_boundary": "This author retains the earlier primary/source audit depth. Full SX/review reading does not constitute a fresh whole-paper proof audit of DSS, FM, SC, current finiteness or their other linked ancestors; the relevant adopted finite/actual-law implications are explicitly reconstructed in the sources.",
+        "remaining_open": [
+          "Positive scale-uniform original Binder amplitude; unconditioning still retains delta_R.",
+          "General true-current, total-odd or predictable-cost second-moment upper budget.",
+          "Native first-current odd mass/capacity, macroscopic span and random-mark separation.",
+          "Original spin-field mixed-moment convergence and complete non-Gaussian conformal scaling limit."
+        ],
+        "validation": {
+          "mathematics": "Exact analytic derivations; no new numerical tests or current simulations.",
+          "source_integrity": "Five immutable sources rehashed against prior canonical identities; earlier checkpoint remains exact unchanged.",
+          "author_readback": "Complete 218-LF final mathematical body read back in two contiguous ranges; all OI1-OI20 inspected.",
+          "text_checks": "Twenty ordered formula tags and display pairs, 127 inline pairs, no unexpected control characters.",
+          "runtime": "All Python used uv run --no-project python -B.",
+          "mutation_scope": "Only new OI manuscript/metadata in continuation7; checkpoint, peer sources, repository and every earlier frozen manuscript/review unchanged."
+        }
+      }
+    },
+    "current-six-degree-continuation/continuation7/pointwise-occupation-author-v1-freeze.json": {
+      "bytes": 4101,
+      "LF": 82,
+      "sha256": "0c41a7e4b81fa7c96b2eb9a08adfdfe18b21d03dffdcd8e837d5d6dcb5ca5dab",
+      "git_blob": "22c2e816316b3f02d4009cd0d8ee348a4b8c98b1",
+      "record": {
+        "unit": "Ising 3.3.3",
+        "frozen_at_utc": "2026-10-08T07:57:56.938792+00:00",
+        "status": "OI author v1 frozen after complete proof/source/readback checks; complete nonauthor review pending.",
+        "authors": [
+          "current_six_degree_continuation",
+          "root"
+        ],
+        "role_boundary": "Current-unit root prechecked the two translation arguments and suggested exact marginal weak-limit/core scope; author-side contribution, not independent review.",
+        "files": [
+          {
+            "path": "current-six-degree-continuation/continuation7/pointwise-fourth-deficit-and-collision-occupation.md",
+            "bytes": 12576,
+            "LF": 218,
+            "sha256": "5e3b130fd79f186063faadb635170086d9d7d4bf9bb6c8e3aecbbf8ee45fffca",
+            "git_blob": "369ce704bf846d65296ef1781c6787f11236cf40"
+          },
+          {
+            "path": "current-six-degree-continuation/continuation7/pointwise-occupation-source-identities.json",
+            "bytes": 12810,
+            "LF": 144,
+            "sha256": "e6344ee47fb45ae43b0ba08162d10c8af73ad31881a73c53b86031e68077434f",
+            "git_blob": "1ce2583d85297b5939d63250f3bf4f3b93961983"
+          }
+        ],
+        "verified_unchanged_inputs": [
+          {
+            "path": "current-six-degree-continuation/continuation5/sources/schwartz-self-source-mass-budget.md",
+            "bytes": 23559,
+            "LF": 295,
+            "sha256": "f6e73ec51864c476da38e4ecebfd0e9b6f6e7d1153d4b43567c47463be198cff",
+            "git_blob": "037aa29e1b389c023648ee979052c218202579df"
+          },
+          {
+            "path": "current-six-degree-continuation/continuation5/sources/review-schwartz-self-source-mass-budget.md",
+            "bytes": 29917,
+            "LF": 250,
+            "sha256": "130e8969d2170e342987f23561b12f861d7eacdab696fad41f4014f1f8dec7f0",
+            "git_blob": "47d01ef2a14a033525ad54acef5d88420285987a"
+          },
+          {
+            "path": "current-six-degree-continuation/continuation5/sources/critical-collision-occupation-budget.md",
+            "bytes": 12855,
+            "LF": 382,
+            "sha256": "7c41d07541d86e864e59c92872ba75f2538e3f90132b910a8f10ebecf20f87d9",
+            "git_blob": "c63824888ac55f4063728e43da1e10a592d3295f"
+          },
+          {
+            "path": "current-six-degree-continuation/continuation5/sources/ordinary-fold-mesoscopic-source-separation.md",
+            "bytes": 13754,
+            "LF": 314,
+            "sha256": "8dfb8091e30cbc05bdde1a392386517c14d1dee7418305b2feeb40c2d5ba1414",
+            "git_blob": "7561d5417e1bf8fe1140139ada40ab6290694c3d"
+          },
+          {
+            "path": "current-six-degree-continuation/continuation5/sources/positive-source-clock-and-defect-adoption.md",
+            "bytes": 12381,
+            "LF": 293,
+            "sha256": "f7c44e4cdaa8b8fe6e3a6ad11da616aa42fbce76fe639607e67eda2a3e3dc0aa",
+            "git_blob": "3571a9631fc76917a80bf74ad92fb48e89237c91"
+          },
+          {
+            "path": "current-six-degree-continuation/continuation7/pointwise-occupation-checkpoint.md",
+            "bytes": 7626,
+            "LF": 75,
+            "sha256": "093577a36365c5ae4bcc7c82135018c71f445109ff92720ca2808df626cb0b07",
+            "git_blob": "f19f8ea8c37f16ae9b340ba4288e08f56cbb3963"
+          },
+          {
+            "path": "current-six-degree-continuation/continuation5/collision-mass-laplace-source-identities.json",
+            "bytes": 28808,
+            "LF": 350,
+            "sha256": "80fbfa26fa7b6f013d38d2c4798b5d720253e6ee7522a383df1e4af946c59e42",
+            "git_blob": "2a8d67bbbe0ae78f72e231e10d7f8cb21c2297b1"
+          }
+        ],
+        "read_scope_ledger": "current-six-degree-continuation/continuation7/pointwise-occupation-source-identities.json",
+        "mathematical_scope": "OI1-OI20: original collision-conditioned q/D and occupation density; exact physical-mark marginal and only its weak subsequential probability-law limits.",
+        "nonclaims": "No random occupation-measure or spin-field scaling limit, joint mark density/separation, native event, second-moment budget, Binder lower amplitude or conformal-limit solution.",
+        "validation": "Exact analytic proof and complete final 218-LF author/144-LF ledger readback; seven input identities rechecked unchanged. No numerical mathematical tests.",
+        "mutation_scope": "Only the new OI author/ledger/freeze in continuation7. Earlier checkpoint and all previous frozen/source/repository/Forum objects unchanged."
+      }
+    },
+    "review-pointwise-collision-occupation/source-identities.json": {
+      "bytes": 45666,
+      "LF": 743,
+      "sha256": "8f7480d07ef25ea3c074b4ad69c2de95d5ac494fa4f940606a61b35ae0f9f2f8",
+      "git_blob": "980324659abca43f80b2b101a34a4a352f7267d8",
+      "record": {
+        "unit": "Ising 3.3.3",
+        "reviewer": "review_native_initial_cost",
+        "created_at_utc": "2026-10-08T08:25:10.215745+00:00",
+        "status": "PASS for the complete frozen OI1–OI20, all original-law/repeat/source/rounding/limit qualifications and the limited prior-source intersection. No mandatory mathematical correction.",
+        "roles": {
+          "current_six_degree_continuation": "Author of the pointwise translation argument and manuscript; not an independent reviewer.",
+          "root": "Author-side prechecks of the translation averages and contribution to exact marginal weak-limit/core-test scope; not an independent reviewer.",
+          "review_native_initial_cost": "Complete nonauthor independent OI review; no participation before author freeze. Previously completed exact LQ/AQ reviews and source readings are reused without inflating the count of reviewers or fresh reads.",
+          "peer_units": "Equal-status sources assessed by their actual assumptions, proofs and laws; all author/reviewer/upstream roles stay as recorded."
+        },
+        "review": {
+          "local_copy": "review-pointwise-fourth-deficit-and-collision-occupation.md",
+          "bytes": 26891,
+          "LF": 308,
+          "sha256": "b357a975b38126c891f88b1d900811ab3157a0c84a19171e3ff66178b0940f1e",
+          "git_blob": "f0f387d2389b4c337718cb6902324253f14f28da",
+          "readback_scope": "Entire 308-LF written review read back in successive ranges 1–154 and 155–308; the subsequent one-line Qhat wording clarification was separately reread. Every OI1–OI20 proof independently reconstructed."
+        },
+        "reviewed_author_objects": [
+          {
+            "local_copy": "author-v1/pointwise-fourth-deficit-and-collision-occupation.md",
+            "original_local_path": "/workspace/scratch/321656ef29d0/current-six-degree-continuation/continuation7/pointwise-fourth-deficit-and-collision-occupation.md",
+            "bytes": 12576,
+            "LF": 218,
+            "sha256": "5e3b130fd79f186063faadb635170086d9d7d4bf9bb6c8e3aecbbf8ee45fffca",
+            "git_blob": "369ce704bf846d65296ef1781c6787f11236cf40",
+            "fresh_read_ranges_inclusive_current_OI": [
+              [
+                1,
+                218
+              ]
+            ],
+            "complete_file_freshly_read_current_OI": true,
+            "verification": "Complete exact object read; all four byte identities and original/copy byte equality independently checked."
+          },
+          {
+            "local_copy": "author-v1/pointwise-occupation-source-identities.json",
+            "original_local_path": "/workspace/scratch/321656ef29d0/current-six-degree-continuation/continuation7/pointwise-occupation-source-identities.json",
+            "bytes": 12810,
+            "LF": 144,
+            "sha256": "e6344ee47fb45ae43b0ba08162d10c8af73ad31881a73c53b86031e68077434f",
+            "git_blob": "1ce2583d85297b5939d63250f3bf4f3b93961983",
+            "fresh_read_ranges_inclusive_current_OI": [
+              [
+                1,
+                144
+              ]
+            ],
+            "complete_file_freshly_read_current_OI": true,
+            "verification": "Complete exact object read; all four byte identities and original/copy byte equality independently checked."
+          },
+          {
+            "local_copy": "author-v1/pointwise-occupation-author-v1-freeze.json",
+            "original_local_path": "/workspace/scratch/321656ef29d0/current-six-degree-continuation/continuation7/pointwise-occupation-author-v1-freeze.json",
+            "bytes": 4101,
+            "LF": 82,
+            "sha256": "0c41a7e4b81fa7c96b2eb9a08adfdfe18b21d03dffdcd8e837d5d6dcb5ca5dab",
+            "git_blob": "22c2e816316b3f02d4009cd0d8ee348a4b8c98b1",
+            "fresh_read_ranges_inclusive_current_OI": [
+              [
+                1,
+                82
+              ]
+            ],
+            "complete_file_freshly_read_current_OI": true,
+            "verification": "Complete exact object read; all four byte identities and original/copy byte equality independently checked."
+          }
+        ],
+        "original_author_freeze_time": "2026-10-08T07:57:56.938792+00:00",
+        "source_count_policy": "The seven author-freeze unchanged inputs are five direct mathematical/source-review files plus two historical records. Eleven additional exact prior-reviewed proof sources are retained separately; history is not counted as new mathematical premises.",
+        "direct_mathematical_and_review_sources": 5,
+        "additional_retained_proof_sources": 11,
+        "sources": [
+          {
+            "label": "CL",
+            "direct_OI_author_source": false,
+            "local_copy": "sources/CL.md",
+            "identity_checked_against_exact_local_path": "/workspace/scratch/321656ef29d0/review-collision-mass-laplace-quantile/sources/CL.md",
+            "repository": "ACACIA0047/ising-model",
+            "commit": "1739c5b956c9a7c87cc5c6dfc84eecf7c0145c9a",
+            "repository_path": "research/critical-3d-ising-conformal-limit-defect/work/current-localization.md",
+            "url": "https://github.com/ACACIA0047/ising-model/blob/1739c5b956c9a7c87cc5c6dfc84eecf7c0145c9a/research/critical-3d-ising-conformal-limit-defect/work/current-localization.md",
+            "bytes": 12496,
+            "LF": 311,
+            "sha256": "1be17bb95e4c65308afcbf2a59c63c1dbc598c7de6693fc2405253719c7bb243",
+            "git_blob": "6474e76899df1989d1ba200a30d3453a69f452e6",
+            "fresh_read_ranges_inclusive_current_OI": [],
+            "complete_body_freshly_read_current_OI": false,
+            "retained_prior_complete_read": {
+              "task": "Earlier complete independent LQ review",
+              "exact_record": "retained/LQ_review_sources.json",
+              "record_source_label": "CL",
+              "actual_ranges_inclusive": [
+                [
+                  1,
+                  311
+                ]
+              ],
+              "complete_body_read_in_that_task": true,
+              "actual_scope": "Finite source-to-target localization before the separate GHS weakening. Repeated-label extension independently reconstructed in the LQ review.",
+              "qualification": "This is my actual completed prior reading, not the OI author's source reading history and not a fresh full reread in OI."
+            },
+            "mathematical_use": "Previously fully read legitimate finite source-to-target localization; all-physical-repeat extension reconstructed in the earlier independent LQ review.",
+            "identity_binding_scope": "Exact actual bytes rehashed and compared with the identified local canonical and prior frozen reviewer ledger. No fresh GitHub retrieval or new raw/canonical-map replay in OI."
+          },
+          {
+            "label": "CLK",
+            "direct_OI_author_source": false,
+            "local_copy": "sources/CLK.md",
+            "identity_checked_against_exact_local_path": "/workspace/scratch/321656ef29d0/review-collision-mass-laplace-quantile/sources/CLK.md",
+            "repository": "ACACIA0047/ising-model",
+            "commit": "29b0c25b8764898bb24a2923ecec48dee1841edc",
+            "repository_path": "research/critical-3d-ising-conformal-limit-defect/work/signed-energy-product.md",
+            "url": "https://github.com/ACACIA0047/ising-model/blob/29b0c25b8764898bb24a2923ecec48dee1841edc/research/critical-3d-ising-conformal-limit-defect/work/signed-energy-product.md",
+            "bytes": 11241,
+            "LF": 303,
+            "sha256": "2a3c6eef0db2f492692cfa6b7361482433ebbaad7b013b422488c223f8add4f5",
+            "git_blob": "4b31d0e121b4678328a042b8ca4518afc62bb4b0",
+            "fresh_read_ranges_inclusive_current_OI": [],
+            "complete_body_freshly_read_current_OI": false,
+            "retained_prior_complete_read": {
+              "task": "Earlier complete independent LQ review",
+              "exact_record": "retained/LQ_review_sources.json",
+              "record_source_label": "CLK",
+              "actual_ranges_inclusive": [
+                [
+                  1,
+                  303
+                ]
+              ],
+              "complete_body_read_in_that_task": true,
+              "actual_scope": "Normalized finite four-clock doubled-group positivity and two-Ising-replica deduction, arbitrary physical repeated labels; reconstructed independently.",
+              "qualification": "This is my actual completed prior reading, not the OI author's source reading history and not a fresh full reread in OI."
+            },
+            "mathematical_use": "Previously fully read normalized four-clock domain comparison required by the actual finite deficit loss/occupation upper bound.",
+            "identity_binding_scope": "Exact actual bytes rehashed and compared with the identified local canonical and prior frozen reviewer ledger. No fresh GitHub retrieval or new raw/canonical-map replay in OI."
+          },
+          {
+            "label": "CLKR",
+            "direct_OI_author_source": false,
+            "local_copy": "sources/CLKR.md",
+            "identity_checked_against_exact_local_path": "/workspace/scratch/321656ef29d0/review-collision-mass-laplace-quantile/sources/CLKR.md",
+            "repository": "ACACIA0047/ising-model",
+            "commit": "29b0c25b8764898bb24a2923ecec48dee1841edc",
+            "repository_path": "research/critical-3d-ising-conformal-limit-defect/msg/signed-energy-product-review.md",
+            "url": "https://github.com/ACACIA0047/ising-model/blob/29b0c25b8764898bb24a2923ecec48dee1841edc/research/critical-3d-ising-conformal-limit-defect/msg/signed-energy-product-review.md",
+            "bytes": 9803,
+            "LF": 163,
+            "sha256": "05986342cb7a4136782fc46922cd8bb50e5c240f15c409275679bab60f04f6b6",
+            "git_blob": "ea7d2b39e8d9b95ac7eef359b0dc595babf773ef",
+            "fresh_read_ranges_inclusive_current_OI": [],
+            "complete_body_freshly_read_current_OI": false,
+            "retained_prior_complete_read": {
+              "task": "Earlier complete independent LQ review",
+              "exact_record": "retained/LQ_review_sources.json",
+              "record_source_label": "CLKR",
+              "actual_ranges_inclusive": [
+                [
+                  1,
+                  163
+                ]
+              ],
+              "complete_body_read_in_that_task": true,
+              "actual_scope": "Complete proof review of CLK. No general-order signed cumulant assertion is imported.",
+              "qualification": "This is my actual completed prior reading, not the OI author's source reading history and not a fresh full reread in OI."
+            },
+            "mathematical_use": "Complete previously read four-clock proof review and its normalized-domain/physical-repeat qualifications.",
+            "identity_binding_scope": "Exact actual bytes rehashed and compared with the identified local canonical and prior frozen reviewer ledger. No fresh GitHub retrieval or new raw/canonical-map replay in OI."
+          },
+          {
+            "label": "CLR",
+            "direct_OI_author_source": false,
+            "local_copy": "sources/CLR.md",
+            "identity_checked_against_exact_local_path": "/workspace/scratch/321656ef29d0/review-collision-mass-laplace-quantile/sources/CLR.md",
+            "repository": "ACACIA0047/ising-model",
+            "commit": "1739c5b956c9a7c87cc5c6dfc84eecf7c0145c9a",
+            "repository_path": "research/critical-3d-ising-conformal-limit-defect/msg/current-localization-proof-review.md",
+            "url": "https://github.com/ACACIA0047/ising-model/blob/1739c5b956c9a7c87cc5c6dfc84eecf7c0145c9a/research/critical-3d-ising-conformal-limit-defect/msg/current-localization-proof-review.md",
+            "bytes": 5188,
+            "LF": 89,
+            "sha256": "429fc7104ce47f35abfd9616556785011f39f8a0ebe4bcfa06167d39f1a989bb",
+            "git_blob": "7fbc47473928875929506fb7e84d22666efff111",
+            "fresh_read_ranges_inclusive_current_OI": [],
+            "complete_body_freshly_read_current_OI": false,
+            "retained_prior_complete_read": {
+              "task": "Earlier complete independent LQ review",
+              "exact_record": "retained/LQ_review_sources.json",
+              "record_source_label": "CLR",
+              "actual_ranges_inclusive": [
+                [
+                  1,
+                  89
+                ]
+              ],
+              "complete_body_read_in_that_task": true,
+              "actual_scope": "Complete older distinct-label review. Its scope is not retroactively expanded to all physical repeats.",
+              "qualification": "This is my actual completed prior reading, not the OI author's source reading history and not a fresh full reread in OI."
+            },
+            "mathematical_use": "Complete older distinct-label localization review retained with that scope; not retroactively expanded into an all-repeat review.",
+            "identity_binding_scope": "Exact actual bytes rehashed and compared with the identified local canonical and prior frozen reviewer ledger. No fresh GitHub retrieval or new raw/canonical-map replay in OI."
+          },
+          {
+            "label": "FE",
+            "direct_OI_author_source": false,
+            "local_copy": "sources/FE.md",
+            "identity_checked_against_exact_local_path": "/workspace/scratch/321656ef29d0/review-collision-mass-laplace-quantile/sources/FE.md",
+            "repository": "ACACIA0047/ising-model",
+            "commit": "561dbe52d6dd327cafa08ad3bc5c60cc03de6fd6",
+            "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/fixed-source-current-exhaustion.md",
+            "url": "https://github.com/ACACIA0047/ising-model/blob/561dbe52d6dd327cafa08ad3bc5c60cc03de6fd6/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/fixed-source-current-exhaustion.md",
+            "bytes": 17033,
+            "LF": 215,
+            "sha256": "58dd809a96a399b0f42c1581ae5a33bbbb29ddf428dbc32ada47bc0e35c550c3",
+            "git_blob": "ad7106aa37f4f4c93936551281544bfd02c55d45",
+            "fresh_read_ranges_inclusive_current_OI": [],
+            "complete_body_freshly_read_current_OI": false,
+            "retained_prior_complete_read": {
+              "task": "Earlier complete independent LQ review",
+              "exact_record": "retained/LQ_review_sources.json",
+              "record_source_label": "FE",
+              "actual_ranges_inclusive": [
+                [
+                  1,
+                  215
+                ]
+              ],
+              "complete_body_read_in_that_task": true,
+              "actual_scope": "Fixed finite source pairs, all physical repeated marks, countable complete colored-integer-record TV and true induced remainders.",
+              "qualification": "This is my actual completed prior reading, not the OI author's source reading history and not a fresh full reread in OI."
+            },
+            "mathematical_use": "Previously fully read original finite physical-source complete-current records, positive-event conditioning and fixed-R TV passage.",
+            "identity_binding_scope": "Exact actual bytes rehashed and compared with the identified local canonical and prior frozen reviewer ledger. No fresh GitHub retrieval or new raw/canonical-map replay in OI."
+          },
+          {
+            "label": "FER",
+            "direct_OI_author_source": false,
+            "local_copy": "sources/FER.md",
+            "identity_checked_against_exact_local_path": "/workspace/scratch/321656ef29d0/review-collision-mass-laplace-quantile/sources/FER.md",
+            "repository": "ACACIA0047/ising-model",
+            "commit": "561dbe52d6dd327cafa08ad3bc5c60cc03de6fd6",
+            "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-fixed-source-current-exhaustion.md",
+            "url": "https://github.com/ACACIA0047/ising-model/blob/561dbe52d6dd327cafa08ad3bc5c60cc03de6fd6/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-fixed-source-current-exhaustion.md",
+            "bytes": 16874,
+            "LF": 139,
+            "sha256": "c578f6ea7ba6eb49937ee5b1c35568532aa22ca370e9cfe1dd2ca9a7d45c4cd8",
+            "git_blob": "785fc45babbcec0e1648d93e2621050436a40b68",
+            "fresh_read_ranges_inclusive_current_OI": [],
+            "complete_body_freshly_read_current_OI": false,
+            "retained_prior_complete_read": {
+              "task": "Earlier complete independent LQ review",
+              "exact_record": "retained/LQ_review_sources.json",
+              "record_source_label": "FER",
+              "actual_ranges_inclusive": [
+                [
+                  1,
+                  139
+                ]
+              ],
+              "complete_body_read_in_that_task": true,
+              "actual_scope": "Complete review of FE; critical external theorem scopes are retained rather than promoted to a fresh whole-primary audit.",
+              "qualification": "This is my actual completed prior reading, not the OI author's source reading history and not a fresh full reread in OI."
+            },
+            "mathematical_use": "Complete previously read FE review and its exact critical-screen and historical primary-scope limits.",
+            "identity_binding_scope": "Exact actual bytes rehashed and compared with the identified local canonical and prior frozen reviewer ledger. No fresh GitHub retrieval or new raw/canonical-map replay in OI."
+          },
+          {
+            "label": "FM",
+            "direct_OI_author_source": false,
+            "local_copy": "sources/FM.md",
+            "identity_checked_against_exact_local_path": "/workspace/scratch/321656ef29d0/review-collision-mass-laplace-quantile/sources/FM.md",
+            "repository": "ACACIA0047/ising-model",
+            "commit": "4bfe526073b4ebd0e62311300de114f03e05a41a",
+            "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/fourth-cumulant-matrix-and-field-comparison.md",
+            "url": "https://github.com/ACACIA0047/ising-model/blob/4bfe526073b4ebd0e62311300de114f03e05a41a/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/fourth-cumulant-matrix-and-field-comparison.md",
+            "bytes": 18060,
+            "LF": 307,
+            "sha256": "616be76c80f1fcdb409dd86d67d75ff69b19a467e8d2bd397c8f0fa03b26e93a",
+            "git_blob": "0737ca3d32e3fbb2078b86e61830b2560bdb92c7",
+            "fresh_read_ranges_inclusive_current_OI": [
+              [
+                1,
+                184
+              ],
+              [
+                236,
+                307
+              ]
+            ],
+            "complete_body_freshly_read_current_OI": false,
+            "retained_prior_complete_read": {
+              "task": "Earlier complete independent LQ review",
+              "exact_record": "retained/LQ_review_sources.json",
+              "record_source_label": "FM",
+              "actual_ranges_inclusive": [
+                [
+                  1,
+                  307
+                ]
+              ],
+              "complete_body_read_in_that_task": true,
+              "actual_scope": "Complete 1–307 body; finite DSS-to-Hessian and positive-cone fourth-root Minkowski deduction independently reconstructed. Other sections read, not all adopted.",
+              "qualification": "This is my actual completed prior reading, not the OI author's source reading history and not a fresh full reread in OI."
+            },
+            "mathematical_use": "Finite scalar arbitrary-real-field covariance maximum, signed-field Hessian and complete positive-cone fourth-root argument, independently reconstructed for OI3–OI4.",
+            "identity_binding_scope": "Exact actual bytes rehashed and compared with the identified local canonical and prior frozen reviewer ledger. No fresh GitHub retrieval or new raw/canonical-map replay in OI.",
+            "fresh_read_from_exact_local_path": "review-adaptive-bubble-quantiles/sources/FM.md",
+            "fresh_scope_detail": "Complete finite field-Hessian argument within 1–184 and complete positive-cone Section 7 within 236–307. Lines 185–235 are not newly read in OI; the old full 307-LF read is retained."
+          },
+          {
+            "label": "MQ",
+            "direct_OI_author_source": false,
+            "local_copy": "sources/MQ.md",
+            "identity_checked_against_exact_local_path": "/workspace/scratch/321656ef29d0/review-collision-mass-laplace-quantile/sources/MQ.md",
+            "repository": "ACACIA0047/ising-model",
+            "commit": "5bcc919e1ec963df695324c98217a31b0fcb93d6",
+            "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/mixed-schwartz-odd-moment-comparison.md",
+            "url": "https://github.com/ACACIA0047/ising-model/blob/5bcc919e1ec963df695324c98217a31b0fcb93d6/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/mixed-schwartz-odd-moment-comparison.md",
+            "bytes": 23540,
+            "LF": 259,
+            "sha256": "d639a8e15dfa2e53b32eb2897c47356ae5d7819be010acf5fbf8aba3e34eebb1",
+            "git_blob": "8e5fd69b9242b64db58ab03184c484844b20202c",
+            "fresh_read_ranges_inclusive_current_OI": [],
+            "complete_body_freshly_read_current_OI": false,
+            "retained_prior_complete_read": {
+              "task": "Earlier complete independent LQ review",
+              "exact_record": "retained/LQ_review_sources.json",
+              "record_source_label": "MQ",
+              "actual_ranges_inclusive": [
+                [
+                  1,
+                  259
+                ]
+              ],
+              "complete_body_read_in_that_task": true,
+              "actual_scope": "Complete 1–259 body, read in ranges 1–150 and 151–259. Original source allocation, full observer kernel, finite exploration and countable fixed-R marked law reconstructed. Mixed-source joining floor read but not a new LQ premise.",
+              "qualification": "This is my actual completed prior reading, not the OI author's source reading history and not a fresh full reread in OI."
+            },
+            "mathematical_use": "Previously fully read actual countable noncompact physical-tuple mixture and complete marked-category passage; no infinite parity source set.",
+            "identity_binding_scope": "Exact actual bytes rehashed and compared with the identified local canonical and prior frozen reviewer ledger. No fresh GitHub retrieval or new raw/canonical-map replay in OI."
+          },
+          {
+            "label": "MS",
+            "direct_OI_author_source": true,
+            "local_copy": "sources/MS.md",
+            "identity_checked_against_exact_local_path": "current-six-degree-continuation/continuation5/sources/ordinary-fold-mesoscopic-source-separation.md",
+            "repository": "ACACIA0047/ising-model",
+            "commit": "33f097f5ef7352f2e0bbcc09f4285fcc7e42d25a",
+            "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ordinary-fold-mesoscopic-source-separation.md",
+            "url": "https://github.com/ACACIA0047/ising-model/blob/33f097f5ef7352f2e0bbcc09f4285fcc7e42d25a/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ordinary-fold-mesoscopic-source-separation.md",
+            "bytes": 13754,
+            "LF": 314,
+            "sha256": "8dfb8091e30cbc05bdde1a392386517c14d1dee7418305b2feeb40c2d5ba1414",
+            "git_blob": "7561d5417e1bf8fe1140139ada40ab6290694c3d",
+            "fresh_read_ranges_inclusive_current_OI": [
+              [
+                1,
+                314
+              ]
+            ],
+            "complete_body_freshly_read_current_OI": true,
+            "retained_prior_complete_read": {
+              "task": "Earlier complete independent LQ review",
+              "exact_record": "retained/LQ_review_sources.json",
+              "record_source_label": "MS",
+              "actual_ranges_inclusive": [
+                [
+                  1,
+                  314
+                ]
+              ],
+              "complete_body_read_in_that_task": true,
+              "actual_scope": "Fixed-dilation and cube-variance geometry in the same original critical state; all 314 lines read.",
+              "qualification": "This is my actual completed prior reading, not the OI author's source reading history and not a fresh full reread in OI."
+            },
+            "mathematical_use": "Complete fixed-dilation covariance proof and bounded comparison with the different ordinary-fold near-label certificate normalized by V^2.",
+            "identity_binding_scope": "Exact actual bytes rehashed and compared with the identified local canonical and prior frozen reviewer ledger. No fresh GitHub retrieval or new raw/canonical-map replay in OI."
+          },
+          {
+            "label": "OC",
+            "direct_OI_author_source": true,
+            "local_copy": "sources/OC.md",
+            "identity_checked_against_exact_local_path": "current-six-degree-continuation/continuation5/sources/critical-collision-occupation-budget.md",
+            "repository": "ACACIA0047/ising-model",
+            "commit": "33f097f5ef7352f2e0bbcc09f4285fcc7e42d25a",
+            "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/critical-collision-occupation-budget.md",
+            "url": "https://github.com/ACACIA0047/ising-model/blob/33f097f5ef7352f2e0bbcc09f4285fcc7e42d25a/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/critical-collision-occupation-budget.md",
+            "bytes": 12855,
+            "LF": 382,
+            "sha256": "7c41d07541d86e864e59c92872ba75f2538e3f90132b910a8f10ebecf20f87d9",
+            "git_blob": "c63824888ac55f4063728e43da1e10a592d3295f",
+            "fresh_read_ranges_inclusive_current_OI": [
+              [
+                1,
+                382
+              ]
+            ],
+            "complete_body_freshly_read_current_OI": true,
+            "retained_prior_complete_read": {
+              "task": "Earlier complete independent LQ review",
+              "exact_record": "retained/LQ_review_sources.json",
+              "record_source_label": "OC",
+              "actual_ranges_inclusive": [
+                [
+                  1,
+                  382
+                ]
+              ],
+              "complete_body_read_in_that_task": true,
+              "actual_scope": "Earlier compact self-source/core and total-odd mechanism; complete body read for credit and scope comparison.",
+              "qualification": "This is my actual completed prior reading, not the OI author's source reading history and not a fresh full reread in OI."
+            },
+            "mathematical_use": "Bounded prior-intersection comparison: compact-source core F bounds, scalar deficit comparison and integrated occupation outer liminf. Its compact-source Gaussian domination is not applied to a general Schwartz f.",
+            "identity_binding_scope": "Exact actual bytes rehashed and compared with the identified local canonical and prior frozen reviewer ledger. No fresh GitHub retrieval or new raw/canonical-map replay in OI."
+          },
+          {
+            "label": "PC",
+            "direct_OI_author_source": true,
+            "local_copy": "sources/PC.md",
+            "identity_checked_against_exact_local_path": "current-six-degree-continuation/continuation5/sources/positive-source-clock-and-defect-adoption.md",
+            "repository": "ACACIA0047/ising-model",
+            "commit": "33f097f5ef7352f2e0bbcc09f4285fcc7e42d25a",
+            "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/positive-source-clock-and-defect-adoption.md",
+            "url": "https://github.com/ACACIA0047/ising-model/blob/33f097f5ef7352f2e0bbcc09f4285fcc7e42d25a/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/positive-source-clock-and-defect-adoption.md",
+            "bytes": 12381,
+            "LF": 293,
+            "sha256": "f7c44e4cdaa8b8fe6e3a6ad11da616aa42fbce76fe639607e67eda2a3e3dc0aa",
+            "git_blob": "3571a9631fc76917a80bf74ad92fb48e89237c91",
+            "fresh_read_ranges_inclusive_current_OI": [
+              [
+                1,
+                293
+              ]
+            ],
+            "complete_body_freshly_read_current_OI": true,
+            "retained_prior_complete_read": {
+              "task": "Earlier complete independent LQ review",
+              "exact_record": "retained/LQ_review_sources.json",
+              "record_source_label": "PC",
+              "actual_ranges_inclusive": [
+                [
+                  1,
+                  293
+                ]
+              ],
+              "complete_body_read_in_that_task": true,
+              "actual_scope": "Positive-cone fourth-root comparison and its source restrictions. All 293 lines read; only the needed positive-cone input is adopted.",
+              "qualification": "This is my actual completed prior reading, not the OI author's source reading history and not a fresh full reread in OI."
+            },
+            "mathematical_use": "Complete bounded comparison: positive-cone scalar profile equivalence and separate pair-plus-vacuum clocks, not the original four-mark conditional law or a pointwise q/D formula.",
+            "identity_binding_scope": "Exact actual bytes rehashed and compared with the identified local canonical and prior frozen reviewer ledger. No fresh GitHub retrieval or new raw/canonical-map replay in OI."
+          },
+          {
+            "label": "SB",
+            "direct_OI_author_source": false,
+            "local_copy": "sources/SB.md",
+            "identity_checked_against_exact_local_path": "/workspace/scratch/321656ef29d0/review-collision-mass-laplace-quantile/sources/SB.md",
+            "repository": "ACACIA0047/ising-model",
+            "commit": "511bb633b9fea4a6377ec56cbca23174b99c7188",
+            "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/collision-mass-vacuum-square-remainder.md",
+            "url": "https://github.com/ACACIA0047/ising-model/blob/511bb633b9fea4a6377ec56cbca23174b99c7188/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/collision-mass-vacuum-square-remainder.md",
+            "bytes": 19282,
+            "LF": 258,
+            "sha256": "a5c07848a409b68c72ddd7ee82c1ba417df84c640c688fe0e987f818b2d65a09",
+            "git_blob": "858e202d49151814556553d45359d31920710184",
+            "fresh_read_ranges_inclusive_current_OI": [],
+            "complete_body_freshly_read_current_OI": false,
+            "retained_prior_complete_read": {
+              "task": "Earlier complete independent LQ review",
+              "exact_record": "retained/LQ_review_sources.json",
+              "record_source_label": "SB",
+              "actual_ranges_inclusive": [
+                [
+                  1,
+                  258
+                ]
+              ],
+              "complete_body_read_in_that_task": true,
+              "actual_scope": "SB3–10 fourth-clock domain comparison, raw rooted contraction, product loss and old coarser bound; complete body read.",
+              "qualification": "This is my actual completed prior reading, not the OI author's source reading history and not a fresh full reread in OI."
+            },
+            "mathematical_use": "Previously fully read finite rooted contraction and product-loss comparison underlying the occupation upper constant.",
+            "identity_binding_scope": "Exact actual bytes rehashed and compared with the identified local canonical and prior frozen reviewer ledger. No fresh GitHub retrieval or new raw/canonical-map replay in OI."
+          },
+          {
+            "label": "SBR",
+            "direct_OI_author_source": false,
+            "local_copy": "sources/SBR.md",
+            "identity_checked_against_exact_local_path": "/workspace/scratch/321656ef29d0/review-collision-mass-laplace-quantile/sources/SBR.md",
+            "repository": "ACACIA0047/ising-model",
+            "commit": "511bb633b9fea4a6377ec56cbca23174b99c7188",
+            "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-collision-mass-vacuum-square-remainder.md",
+            "url": "https://github.com/ACACIA0047/ising-model/blob/511bb633b9fea4a6377ec56cbca23174b99c7188/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-collision-mass-vacuum-square-remainder.md",
+            "bytes": 24348,
+            "LF": 226,
+            "sha256": "99f2aa77412324deb6aeb3099766131dd9c900b685b1f671422019a6cf460ed7",
+            "git_blob": "94b5ec6ebf0498b58647b274c211ce4c5e6fada4",
+            "fresh_read_ranges_inclusive_current_OI": [],
+            "complete_body_freshly_read_current_OI": false,
+            "retained_prior_complete_read": {
+              "task": "Earlier complete independent LQ review",
+              "exact_record": "retained/LQ_review_sources.json",
+              "record_source_label": "SBR",
+              "actual_ranges_inclusive": [
+                [
+                  1,
+                  226
+                ]
+              ],
+              "complete_body_read_in_that_task": true,
+              "actual_scope": "Complete written review of SB, including source/normalization and finite scope.",
+              "qualification": "This is my actual completed prior reading, not the OI author's source reading history and not a fresh full reread in OI."
+            },
+            "mathematical_use": "Complete previously read independent review of the finite rooted product-loss/source-normalizer scope.",
+            "identity_binding_scope": "Exact actual bytes rehashed and compared with the identified local canonical and prior frozen reviewer ledger. No fresh GitHub retrieval or new raw/canonical-map replay in OI."
+          },
+          {
+            "label": "SC",
+            "direct_OI_author_source": false,
+            "local_copy": "sources/SC.md",
+            "identity_checked_against_exact_local_path": "/workspace/scratch/321656ef29d0/review-collision-mass-laplace-quantile/sources/SC.md",
+            "repository": "ACACIA0047/ising-model",
+            "commit": "29b0c25b8764898bb24a2923ecec48dee1841edc",
+            "repository_path": "research/critical-3d-ising-conformal-limit-defect/work/current-separator-clearing.md",
+            "url": "https://github.com/ACACIA0047/ising-model/blob/29b0c25b8764898bb24a2923ecec48dee1841edc/research/critical-3d-ising-conformal-limit-defect/work/current-separator-clearing.md",
+            "bytes": 13361,
+            "LF": 268,
+            "sha256": "ae85992fb50fd14ac09e8fe4b1958af2cd7fe5d5e7f5dab17cbbbe81d1cfd28b",
+            "git_blob": "440d8d44244fcecfae0be17ece6f5d2b2bf9a54b",
+            "fresh_read_ranges_inclusive_current_OI": [],
+            "complete_body_freshly_read_current_OI": false,
+            "retained_prior_complete_read": {
+              "task": "Earlier complete independent LQ review",
+              "exact_record": "retained/LQ_review_sources.json",
+              "record_source_label": "SC",
+              "actual_ranges_inclusive": [
+                [
+                  1,
+                  268
+                ]
+              ],
+              "complete_body_read_in_that_task": true,
+              "actual_scope": "Complete clearing and scalar fourth-moment loss, including square inside expectation; later thermal/outlook material is context only.",
+              "qualification": "This is my actual completed prior reading, not the OI author's source reading history and not a fresh full reread in OI."
+            },
+            "mathematical_use": "Previously fully read exact finite clearing/occupation identity and sandwich for arbitrary physical repeats; underlying constants for OI12.",
+            "identity_binding_scope": "Exact actual bytes rehashed and compared with the identified local canonical and prior frozen reviewer ledger. No fresh GitHub retrieval or new raw/canonical-map replay in OI."
+          },
+          {
+            "label": "SX",
+            "direct_OI_author_source": true,
+            "local_copy": "sources/SX.md",
+            "identity_checked_against_exact_local_path": "current-six-degree-continuation/continuation5/sources/schwartz-self-source-mass-budget.md",
+            "repository": "ACACIA0047/ising-model",
+            "commit": "4bfe526073b4ebd0e62311300de114f03e05a41a",
+            "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/schwartz-self-source-mass-budget.md",
+            "url": "https://github.com/ACACIA0047/ising-model/blob/4bfe526073b4ebd0e62311300de114f03e05a41a/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/schwartz-self-source-mass-budget.md",
+            "bytes": 23559,
+            "LF": 295,
+            "sha256": "f6e73ec51864c476da38e4ecebfd0e9b6f6e7d1153d4b43567c47463be198cff",
+            "git_blob": "037aa29e1b389c023648ee979052c218202579df",
+            "fresh_read_ranges_inclusive_current_OI": [
+              [
+                1,
+                175
+              ],
+              [
+                176,
+                295
+              ]
+            ],
+            "complete_body_freshly_read_current_OI": true,
+            "retained_prior_complete_read": {
+              "task": "Earlier complete independent LQ review",
+              "exact_record": "retained/LQ_review_sources.json",
+              "record_source_label": "SX",
+              "actual_ranges_inclusive": [
+                [
+                  1,
+                  295
+                ]
+              ],
+              "complete_body_read_in_that_task": true,
+              "actual_scope": "Full Schwartz self-source/core, global potential, full-kernel polynomial remainder and original-law total-odd error. Sections on predictable cost and negative part read but not premises of LQ24–27.",
+              "qualification": "This is my actual completed prior reading, not the OI author's source reading history and not a fresh full reread in OI."
+            },
+            "mathematical_use": "Direct original noncompact self-source law, nonnegative four kernel, positive-cone Minkowski and directional contraction, exact occupation factors 1 and 4, full-space potential, integer covers and fixed dilations.",
+            "identity_binding_scope": "Exact actual bytes rehashed and compared with the identified local canonical and prior frozen reviewer ledger. No fresh GitHub retrieval or new raw/canonical-map replay in OI."
+          },
+          {
+            "label": "SXR",
+            "direct_OI_author_source": true,
+            "local_copy": "sources/SXR.md",
+            "identity_checked_against_exact_local_path": "current-six-degree-continuation/continuation5/sources/review-schwartz-self-source-mass-budget.md",
+            "repository": "ACACIA0047/ising-model",
+            "commit": "4bfe526073b4ebd0e62311300de114f03e05a41a",
+            "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-schwartz-self-source-mass-budget.md",
+            "url": "https://github.com/ACACIA0047/ising-model/blob/4bfe526073b4ebd0e62311300de114f03e05a41a/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-schwartz-self-source-mass-budget.md",
+            "bytes": 29917,
+            "LF": 250,
+            "sha256": "130e8969d2170e342987f23561b12f861d7eacdab696fad41f4014f1f8dec7f0",
+            "git_blob": "47d01ef2a14a033525ad54acef5d88420285987a",
+            "fresh_read_ranges_inclusive_current_OI": [],
+            "complete_body_freshly_read_current_OI": false,
+            "retained_prior_complete_read": {
+              "task": "Earlier complete independent LQ review",
+              "exact_record": "retained/LQ_review_sources.json",
+              "record_source_label": "SXR",
+              "actual_ranges_inclusive": [
+                [
+                  1,
+                  250
+                ]
+              ],
+              "complete_body_read_in_that_task": true,
+              "actual_scope": "Complete SX review including its role, canonical binding and retained-primary limitations.",
+              "qualification": "This is my actual completed prior reading, not the OI author's source reading history and not a fresh full reread in OI."
+            },
+            "mathematical_use": "Retained complete independent SX proof/source review, including all-repeat constants, original-law/outer-limit scope and exact canonical binding. Its prior verdict does not replace the OI reconstruction.",
+            "identity_binding_scope": "Exact actual bytes rehashed and compared with the identified local canonical and prior frozen reviewer ledger. No fresh GitHub retrieval or new raw/canonical-map replay in OI.",
+            "fresh_scope_detail": "No fresh full SXR reread in OI. Its complete 250-LF prior LQ read is retained at this exact identity."
+          }
+        ],
+        "historical_input_records": [
+          {
+            "label": "OI_checkpoint",
+            "local_copy": "history/OI_checkpoint.md",
+            "original_local_path": "current-six-degree-continuation/continuation7/pointwise-occupation-checkpoint.md",
+            "bytes": 7626,
+            "LF": 75,
+            "sha256": "093577a36365c5ae4bcc7c82135018c71f445109ff92720ca2808df626cb0b07",
+            "git_blob": "f19f8ea8c37f16ae9b340ba4288e08f56cbb3963",
+            "role": "Historical record; not an additional mathematical premise.",
+            "identity_verification": "Matches the original, author source ledger and author freeze's unchanged-input identity.",
+            "fresh_read_ranges_inclusive_current_OI": [
+              [
+                1,
+                75
+              ]
+            ],
+            "complete_file_freshly_read_current_OI": true,
+            "actual_read_scope": "All 75 LF freshly read in OI, including bounded prior-source comparison, proof checkpoint and nonclaims. This earlier draft is not adopted as a second theorem."
+          },
+          {
+            "label": "LQ_author_sources",
+            "local_copy": "history/LQ_author_sources.json",
+            "original_local_path": "current-six-degree-continuation/continuation5/collision-mass-laplace-source-identities.json",
+            "bytes": 28808,
+            "LF": 350,
+            "sha256": "80fbfa26fa7b6f013d38d2c4798b5d720253e6ee7522a383df1e4af946c59e42",
+            "git_blob": "2a8d67bbbe0ae78f72e231e10d7f8cb21c2297b1",
+            "role": "Historical record; not an additional mathematical premise.",
+            "identity_verification": "Matches the original, author source ledger and author freeze's unchanged-input identity.",
+            "fresh_read_ranges_inclusive_current_OI": [],
+            "complete_file_freshly_read_current_OI": false,
+            "retained_prior_read": {
+              "exact_record": "retained/LQ_review_sources.json",
+              "section": "reviewed_author_objects",
+              "actual_read_ranges_inclusive": [
+                [
+                  1,
+                  350
+                ]
+              ],
+              "complete_file_previously_read": true,
+              "scope": "Entire exact LQ author source ledger was read in the completed independent LQ review. The OI author's selected-entry reading is not adopted as my reading history."
+            }
+          }
+        ],
+        "retained_reviewer_artifacts": [
+          {
+            "local_copy": "retained/LQ_review.md",
+            "bytes": 36508,
+            "LF": 357,
+            "sha256": "fba9031bc70b22ab99313327b7752165c237e1c036d55a5c8bc95948358b1851",
+            "git_blob": "6fac0d32c624fe02415d0d5ab15446680752a635",
+            "exact_prior_frozen_path": "/workspace/scratch/321656ef29d0/review-collision-mass-laplace-quantile/review-collision-mass-laplace-quantile.md",
+            "role": "Preserve my completed source/primary proof reading and independent mathematical reconstruction. The later LQ positive-quantile theorem is not itself an OI premise."
+          },
+          {
+            "local_copy": "retained/LQ_review_sources.json",
+            "bytes": 43417,
+            "LF": 692,
+            "sha256": "2e9431dc4139ba3cb2ac00d260facb1071522f5c43b4928c0fadcea36755eda9",
+            "git_blob": "5bc89dbfcfe55f771a67f30b061f9f5b771e4e2d",
+            "exact_prior_frozen_path": "/workspace/scratch/321656ef29d0/review-collision-mass-laplace-quantile/source-identities.json",
+            "role": "Preserve my completed source/primary proof reading and independent mathematical reconstruction. The later LQ positive-quantile theorem is not itself an OI premise."
+          },
+          {
+            "local_copy": "retained/LQ_review_freeze.json",
+            "bytes": 9561,
+            "LF": 268,
+            "sha256": "8d532b9de844e4aae8ee747990c2b3a28cfb8e18ff0b0b41b520a7559df92625",
+            "git_blob": "955478c9c6692aa47993ccabb92b4b4bc59539e7",
+            "exact_prior_frozen_path": "/workspace/scratch/321656ef29d0/review-collision-mass-laplace-quantile/frozen.json",
+            "role": "Preserve my completed source/primary proof reading and independent mathematical reconstruction. The later LQ positive-quantile theorem is not itself an OI premise."
+          },
+          {
+            "local_copy": "retained/LQ_primary_scope.json",
+            "bytes": 3644,
+            "LF": 71,
+            "sha256": "828e581de3ab39a04cc6330b4580e5438726a07f1617d4ee380cc17fb6ffb25b",
+            "git_blob": "17730102aa6d48c57d17f2a3c1774ad7ebd2b6e9",
+            "exact_prior_frozen_path": "/workspace/scratch/321656ef29d0/review-adaptive-bubble-quantiles/retained/LQ-primary-reading-scope.json",
+            "role": "Preserve my completed source/primary proof reading and independent mathematical reconstruction. The later LQ positive-quantile theorem is not itself an OI premise."
+          }
+        ],
+        "actual_reading_scope_record": {
+          "local_copy": "source-reading-scope.json",
+          "bytes": 14506,
+          "LF": 371,
+          "sha256": "3365dd32ab120237d36bd1f28e2ba18ae06a451a05a1083a99f33d6977eb2c0d",
+          "git_blob": "4955dbaa65392b3f7ac26d88a6ac8c69062a30e1"
+        },
+        "identity_policy": "Byte count, LF count, SHA-256 and Git blob-header SHA-1 are computed from actual files. Complete source body, prior plugin binding, fresh read, historical full read and current read scope are distinguished. No new network operation was performed for this OI review.",
+        "primary_scope": {
+          "retained_exact_scope_record": {
+            "local_copy": "retained/LQ_primary_scope.json",
+            "bytes": 3644,
+            "LF": 71,
+            "sha256": "828e581de3ab39a04cc6330b4580e5438726a07f1617d4ee380cc17fb6ffb25b",
+            "git_blob": "17730102aa6d48c57d17f2a3c1774ad7ebd2b6e9"
+          },
+          "new_external_primary_audit": false,
+          "DSS_retained_scope": "Specified v3 rendered HTML lines 35–81 and 115–267; finite hypotheses, complete Theorem 1.1/Lemma 2.1 and first Corollary 1.3 proof. Not the entire paper, appendix or all later corollaries.",
+          "DLQ_retained_scope": "Official-author PDF rendered lines 1090–1266, including required source-addition lemma statement and complete proof. Not the entire 53-page article or planar theorems.",
+          "raw_primary_bytes_identity": null,
+          "limitation": "The retained reviewer-scope JSON is hash-identified; raw original primary HTML/PDF bytes were not obtained or hashed. No such identity is inferred from a URL.",
+          "other_ancestry": "Critical component screen and local integer-current convergence retain FE/MQ/SX's exact prior theorem depth. Finite source/localization/four-clock steps are retained from the fully reconstructed LQ review, not inferred solely from a peer PASS label.",
+          "no_upgrades": "No arbitrary current-event association, unrestricted multihit deletion monotonicity, general signed-source norm or coupling-derivative substitute is imported."
+        },
+        "scope_boundaries": [
+          "Same fixed nonzero nonnegative Schwartz source in the same original pair-pair E4-conditioned law; helper envelopes/cubes are deterministic spin-functional comparisons only.",
+          "All physical repeats remain, including the four-coincident singleton branch. Symmetry of the conditioned tuple marginal does not assert arbitrary relabeling symmetry of the colored-current law.",
+          "Every scale is a sufficiently large real R. Free outer/source passage is finished before infinite-state integer translations; no finite boundary or random descendant is treated as translation invariant.",
+          "The deterministic-region estimate cannot be inserted into a set selected from sampled currents or physical marks.",
+          "Tightness and densities concern only fixed physical-occurrence marginal probability laws. No field or random occupation-measure limit, joint density, mark separation or quenched atomlessness follows.",
+          "The source comparison is restricted to the exact complete OC/MS/PC/SX objects checked; not an exhaustive novelty/priority survey.",
+          "LQ mass quantiles, AQ adaptive quantiles, SV, new peer batch46/NS/QT and numerical calibration are not OI premises.",
+          "Original collision amplitude, full second-moment and native/hard-recovery budgets and the non-Gaussian conformal field limit remain open."
+        ],
+        "preservation": "Only review-pointwise-collision-occupation written. All original OI author/metadata/checkpoint files, peer sources, earlier freezes and repository files remain unchanged. No author freeze script, publication or Forum action."
+      }
+    },
+    "review-pointwise-collision-occupation/frozen.json": {
+      "bytes": 10003,
+      "LF": 266,
+      "sha256": "dffd0063ae9296235b8cc18f92049c60b15a5591756fcb373593d6c9eac08001",
+      "git_blob": "c7ee5169cbdb0f9277ef61bbeea46cabadbf70bd",
+      "record": {
+        "unit": "Ising 3.3.3",
+        "reviewer": "review_native_initial_cost",
+        "version": "Complete-independent-OI-review-v1",
+        "frozen_at_utc": "2026-10-08T08:25:10.225246+00:00",
+        "status": "PASS for the complete frozen OI1–OI20, all original-law/repeat/source/rounding/limit qualifications and the limited prior-source intersection. No mandatory mathematical correction.",
+        "artifact_count": 29,
+        "artifacts": [
+          {
+            "path": "author-v1/pointwise-fourth-deficit-and-collision-occupation.md",
+            "bytes": 12576,
+            "LF": 218,
+            "sha256": "5e3b130fd79f186063faadb635170086d9d7d4bf9bb6c8e3aecbbf8ee45fffca",
+            "git_blob": "369ce704bf846d65296ef1781c6787f11236cf40"
+          },
+          {
+            "path": "author-v1/pointwise-occupation-author-v1-freeze.json",
+            "bytes": 4101,
+            "LF": 82,
+            "sha256": "0c41a7e4b81fa7c96b2eb9a08adfdfe18b21d03dffdcd8e837d5d6dcb5ca5dab",
+            "git_blob": "22c2e816316b3f02d4009cd0d8ee348a4b8c98b1"
+          },
+          {
+            "path": "author-v1/pointwise-occupation-source-identities.json",
+            "bytes": 12810,
+            "LF": 144,
+            "sha256": "e6344ee47fb45ae43b0ba08162d10c8af73ad31881a73c53b86031e68077434f",
+            "git_blob": "1ce2583d85297b5939d63250f3bf4f3b93961983"
+          },
+          {
+            "path": "build_review_ledger.py",
+            "bytes": 18841,
+            "LF": 280,
+            "sha256": "f13df362716e262e3e382cfaaf89aeff93bf5dfc2b53fb5e4a9800a03fbf4a5b",
+            "git_blob": "e0d29e5c1c6ecbc492958df1c2166b62cd4f4ad7"
+          },
+          {
+            "path": "history/LQ_author_sources.json",
+            "bytes": 28808,
+            "LF": 350,
+            "sha256": "80fbfa26fa7b6f013d38d2c4798b5d720253e6ee7522a383df1e4af946c59e42",
+            "git_blob": "2a8d67bbbe0ae78f72e231e10d7f8cb21c2297b1"
+          },
+          {
+            "path": "history/OI_checkpoint.md",
+            "bytes": 7626,
+            "LF": 75,
+            "sha256": "093577a36365c5ae4bcc7c82135018c71f445109ff92720ca2808df626cb0b07",
+            "git_blob": "f19f8ea8c37f16ae9b340ba4288e08f56cbb3963"
+          },
+          {
+            "path": "retained/LQ_primary_scope.json",
+            "bytes": 3644,
+            "LF": 71,
+            "sha256": "828e581de3ab39a04cc6330b4580e5438726a07f1617d4ee380cc17fb6ffb25b",
+            "git_blob": "17730102aa6d48c57d17f2a3c1774ad7ebd2b6e9"
+          },
+          {
+            "path": "retained/LQ_review.md",
+            "bytes": 36508,
+            "LF": 357,
+            "sha256": "fba9031bc70b22ab99313327b7752165c237e1c036d55a5c8bc95948358b1851",
+            "git_blob": "6fac0d32c624fe02415d0d5ab15446680752a635"
+          },
+          {
+            "path": "retained/LQ_review_freeze.json",
+            "bytes": 9561,
+            "LF": 268,
+            "sha256": "8d532b9de844e4aae8ee747990c2b3a28cfb8e18ff0b0b41b520a7559df92625",
+            "git_blob": "955478c9c6692aa47993ccabb92b4b4bc59539e7"
+          },
+          {
+            "path": "retained/LQ_review_sources.json",
+            "bytes": 43417,
+            "LF": 692,
+            "sha256": "2e9431dc4139ba3cb2ac00d260facb1071522f5c43b4928c0fadcea36755eda9",
+            "git_blob": "5bc89dbfcfe55f771a67f30b061f9f5b771e4e2d"
+          },
+          {
+            "path": "review-pointwise-fourth-deficit-and-collision-occupation.md",
+            "bytes": 26891,
+            "LF": 308,
+            "sha256": "b357a975b38126c891f88b1d900811ab3157a0c84a19171e3ff66178b0940f1e",
+            "git_blob": "f0f387d2389b4c337718cb6902324253f14f28da"
+          },
+          {
+            "path": "source-identities.json",
+            "bytes": 45666,
+            "LF": 743,
+            "sha256": "8f7480d07ef25ea3c074b4ad69c2de95d5ac494fa4f940606a61b35ae0f9f2f8",
+            "git_blob": "980324659abca43f80b2b101a34a4a352f7267d8"
+          },
+          {
+            "path": "source-reading-scope.json",
+            "bytes": 14506,
+            "LF": 371,
+            "sha256": "3365dd32ab120237d36bd1f28e2ba18ae06a451a05a1083a99f33d6977eb2c0d",
+            "git_blob": "4955dbaa65392b3f7ac26d88a6ac8c69062a30e1"
+          },
+          {
+            "path": "sources/CL.md",
+            "bytes": 12496,
+            "LF": 311,
+            "sha256": "1be17bb95e4c65308afcbf2a59c63c1dbc598c7de6693fc2405253719c7bb243",
+            "git_blob": "6474e76899df1989d1ba200a30d3453a69f452e6"
+          },
+          {
+            "path": "sources/CLK.md",
+            "bytes": 11241,
+            "LF": 303,
+            "sha256": "2a3c6eef0db2f492692cfa6b7361482433ebbaad7b013b422488c223f8add4f5",
+            "git_blob": "4b31d0e121b4678328a042b8ca4518afc62bb4b0"
+          },
+          {
+            "path": "sources/CLKR.md",
+            "bytes": 9803,
+            "LF": 163,
+            "sha256": "05986342cb7a4136782fc46922cd8bb50e5c240f15c409275679bab60f04f6b6",
+            "git_blob": "ea7d2b39e8d9b95ac7eef359b0dc595babf773ef"
+          },
+          {
+            "path": "sources/CLR.md",
+            "bytes": 5188,
+            "LF": 89,
+            "sha256": "429fc7104ce47f35abfd9616556785011f39f8a0ebe4bcfa06167d39f1a989bb",
+            "git_blob": "7fbc47473928875929506fb7e84d22666efff111"
+          },
+          {
+            "path": "sources/FE.md",
+            "bytes": 17033,
+            "LF": 215,
+            "sha256": "58dd809a96a399b0f42c1581ae5a33bbbb29ddf428dbc32ada47bc0e35c550c3",
+            "git_blob": "ad7106aa37f4f4c93936551281544bfd02c55d45"
+          },
+          {
+            "path": "sources/FER.md",
+            "bytes": 16874,
+            "LF": 139,
+            "sha256": "c578f6ea7ba6eb49937ee5b1c35568532aa22ca370e9cfe1dd2ca9a7d45c4cd8",
+            "git_blob": "785fc45babbcec0e1648d93e2621050436a40b68"
+          },
+          {
+            "path": "sources/FM.md",
+            "bytes": 18060,
+            "LF": 307,
+            "sha256": "616be76c80f1fcdb409dd86d67d75ff69b19a467e8d2bd397c8f0fa03b26e93a",
+            "git_blob": "0737ca3d32e3fbb2078b86e61830b2560bdb92c7"
+          },
+          {
+            "path": "sources/MQ.md",
+            "bytes": 23540,
+            "LF": 259,
+            "sha256": "d639a8e15dfa2e53b32eb2897c47356ae5d7819be010acf5fbf8aba3e34eebb1",
+            "git_blob": "8e5fd69b9242b64db58ab03184c484844b20202c"
+          },
+          {
+            "path": "sources/MS.md",
+            "bytes": 13754,
+            "LF": 314,
+            "sha256": "8dfb8091e30cbc05bdde1a392386517c14d1dee7418305b2feeb40c2d5ba1414",
+            "git_blob": "7561d5417e1bf8fe1140139ada40ab6290694c3d"
+          },
+          {
+            "path": "sources/OC.md",
+            "bytes": 12855,
+            "LF": 382,
+            "sha256": "7c41d07541d86e864e59c92872ba75f2538e3f90132b910a8f10ebecf20f87d9",
+            "git_blob": "c63824888ac55f4063728e43da1e10a592d3295f"
+          },
+          {
+            "path": "sources/PC.md",
+            "bytes": 12381,
+            "LF": 293,
+            "sha256": "f7c44e4cdaa8b8fe6e3a6ad11da616aa42fbce76fe639607e67eda2a3e3dc0aa",
+            "git_blob": "3571a9631fc76917a80bf74ad92fb48e89237c91"
+          },
+          {
+            "path": "sources/SB.md",
+            "bytes": 19282,
+            "LF": 258,
+            "sha256": "a5c07848a409b68c72ddd7ee82c1ba417df84c640c688fe0e987f818b2d65a09",
+            "git_blob": "858e202d49151814556553d45359d31920710184"
+          },
+          {
+            "path": "sources/SBR.md",
+            "bytes": 24348,
+            "LF": 226,
+            "sha256": "99f2aa77412324deb6aeb3099766131dd9c900b685b1f671422019a6cf460ed7",
+            "git_blob": "94b5ec6ebf0498b58647b274c211ce4c5e6fada4"
+          },
+          {
+            "path": "sources/SC.md",
+            "bytes": 13361,
+            "LF": 268,
+            "sha256": "ae85992fb50fd14ac09e8fe4b1958af2cd7fe5d5e7f5dab17cbbbe81d1cfd28b",
+            "git_blob": "440d8d44244fcecfae0be17ece6f5d2b2bf9a54b"
+          },
+          {
+            "path": "sources/SX.md",
+            "bytes": 23559,
+            "LF": 295,
+            "sha256": "f6e73ec51864c476da38e4ecebfd0e9b6f6e7d1153d4b43567c47463be198cff",
+            "git_blob": "037aa29e1b389c023648ee979052c218202579df"
+          },
+          {
+            "path": "sources/SXR.md",
+            "bytes": 29917,
+            "LF": 250,
+            "sha256": "130e8969d2170e342987f23561b12f861d7eacdab696fad41f4014f1f8dec7f0",
+            "git_blob": "47d01ef2a14a033525ad54acef5d88420285987a"
+          }
+        ],
+        "reviewed_author_objects": [
+          {
+            "local_copy": "author-v1/pointwise-fourth-deficit-and-collision-occupation.md",
+            "original_local_path": "/workspace/scratch/321656ef29d0/current-six-degree-continuation/continuation7/pointwise-fourth-deficit-and-collision-occupation.md",
+            "bytes": 12576,
+            "LF": 218,
+            "sha256": "5e3b130fd79f186063faadb635170086d9d7d4bf9bb6c8e3aecbbf8ee45fffca",
+            "git_blob": "369ce704bf846d65296ef1781c6787f11236cf40",
+            "fresh_read_ranges_inclusive_current_OI": [
+              [
+                1,
+                218
+              ]
+            ],
+            "complete_file_freshly_read_current_OI": true,
+            "verification": "Complete exact object read; all four byte identities and original/copy byte equality independently checked."
+          },
+          {
+            "local_copy": "author-v1/pointwise-occupation-source-identities.json",
+            "original_local_path": "/workspace/scratch/321656ef29d0/current-six-degree-continuation/continuation7/pointwise-occupation-source-identities.json",
+            "bytes": 12810,
+            "LF": 144,
+            "sha256": "e6344ee47fb45ae43b0ba08162d10c8af73ad31881a73c53b86031e68077434f",
+            "git_blob": "1ce2583d85297b5939d63250f3bf4f3b93961983",
+            "fresh_read_ranges_inclusive_current_OI": [
+              [
+                1,
+                144
+              ]
+            ],
+            "complete_file_freshly_read_current_OI": true,
+            "verification": "Complete exact object read; all four byte identities and original/copy byte equality independently checked."
+          },
+          {
+            "local_copy": "author-v1/pointwise-occupation-author-v1-freeze.json",
+            "original_local_path": "/workspace/scratch/321656ef29d0/current-six-degree-continuation/continuation7/pointwise-occupation-author-v1-freeze.json",
+            "bytes": 4101,
+            "LF": 82,
+            "sha256": "0c41a7e4b81fa7c96b2eb9a08adfdfe18b21d03dffdcd8e837d5d6dcb5ca5dab",
+            "git_blob": "22c2e816316b3f02d4009cd0d8ee348a4b8c98b1",
+            "fresh_read_ranges_inclusive_current_OI": [
+              [
+                1,
+                82
+              ]
+            ],
+            "complete_file_freshly_read_current_OI": true,
+            "verification": "Complete exact object read; all four byte identities and original/copy byte equality independently checked."
+          }
+        ],
+        "self_reference_policy": "Every regular file in this review directory except this top-level manifest is listed. This manifest's own exact identity is reported separately after writing.",
+        "mathematical_boundary": "Pointwise normalized deficit and original occupation/one-mark marginal estimates only; no full original scaling-limit solution.",
+        "mutability": "Frozen independent review. Any change requires a separately identified new version, never silent overwrite."
+      }
+    },
+    "root-pointwise-occupation-adoption/verified-inputs.json": {
+      "bytes": 11795,
+      "LF": 290,
+      "sha256": "8e2d580baeab072168e52ce678c08f0cfbfb3eb3b9cbc48a0e528650512668d8",
+      "git_blob": "5c94a9ecb4737b9f64e5e0d8496078ff20b021e8",
+      "record": {
+        "unit": "Ising 3.3.3",
+        "batch": 60,
+        "mathematical_and_review_direct_inputs": 5,
+        "historical_input_records": 2,
+        "review_artifacts": 29,
+        "objects": [
+          {
+            "path": "current-six-degree-continuation/continuation7/pointwise-fourth-deficit-and-collision-occupation.md",
+            "bytes": 12576,
+            "LF": 218,
+            "sha256": "5e3b130fd79f186063faadb635170086d9d7d4bf9bb6c8e3aecbbf8ee45fffca",
+            "git_blob": "369ce704bf846d65296ef1781c6787f11236cf40"
+          },
+          {
+            "path": "current-six-degree-continuation/continuation7/pointwise-occupation-source-identities.json",
+            "bytes": 12810,
+            "LF": 144,
+            "sha256": "e6344ee47fb45ae43b0ba08162d10c8af73ad31881a73c53b86031e68077434f",
+            "git_blob": "1ce2583d85297b5939d63250f3bf4f3b93961983"
+          },
+          {
+            "path": "current-six-degree-continuation/continuation5/sources/schwartz-self-source-mass-budget.md",
+            "bytes": 23559,
+            "LF": 295,
+            "sha256": "f6e73ec51864c476da38e4ecebfd0e9b6f6e7d1153d4b43567c47463be198cff",
+            "git_blob": "037aa29e1b389c023648ee979052c218202579df"
+          },
+          {
+            "path": "current-six-degree-continuation/continuation5/sources/review-schwartz-self-source-mass-budget.md",
+            "bytes": 29917,
+            "LF": 250,
+            "sha256": "130e8969d2170e342987f23561b12f861d7eacdab696fad41f4014f1f8dec7f0",
+            "git_blob": "47d01ef2a14a033525ad54acef5d88420285987a"
+          },
+          {
+            "path": "current-six-degree-continuation/continuation5/sources/critical-collision-occupation-budget.md",
+            "bytes": 12855,
+            "LF": 382,
+            "sha256": "7c41d07541d86e864e59c92872ba75f2538e3f90132b910a8f10ebecf20f87d9",
+            "git_blob": "c63824888ac55f4063728e43da1e10a592d3295f"
+          },
+          {
+            "path": "current-six-degree-continuation/continuation5/sources/ordinary-fold-mesoscopic-source-separation.md",
+            "bytes": 13754,
+            "LF": 314,
+            "sha256": "8dfb8091e30cbc05bdde1a392386517c14d1dee7418305b2feeb40c2d5ba1414",
+            "git_blob": "7561d5417e1bf8fe1140139ada40ab6290694c3d"
+          },
+          {
+            "path": "current-six-degree-continuation/continuation5/sources/positive-source-clock-and-defect-adoption.md",
+            "bytes": 12381,
+            "LF": 293,
+            "sha256": "f7c44e4cdaa8b8fe6e3a6ad11da616aa42fbce76fe639607e67eda2a3e3dc0aa",
+            "git_blob": "3571a9631fc76917a80bf74ad92fb48e89237c91"
+          },
+          {
+            "path": "current-six-degree-continuation/continuation7/pointwise-occupation-checkpoint.md",
+            "bytes": 7626,
+            "LF": 75,
+            "sha256": "093577a36365c5ae4bcc7c82135018c71f445109ff92720ca2808df626cb0b07",
+            "git_blob": "f19f8ea8c37f16ae9b340ba4288e08f56cbb3963"
+          },
+          {
+            "path": "current-six-degree-continuation/continuation5/collision-mass-laplace-source-identities.json",
+            "bytes": 28808,
+            "LF": 350,
+            "sha256": "80fbfa26fa7b6f013d38d2c4798b5d720253e6ee7522a383df1e4af946c59e42",
+            "git_blob": "2a8d67bbbe0ae78f72e231e10d7f8cb21c2297b1"
+          },
+          {
+            "path": "review-pointwise-collision-occupation/author-v1/pointwise-fourth-deficit-and-collision-occupation.md",
+            "bytes": 12576,
+            "LF": 218,
+            "sha256": "5e3b130fd79f186063faadb635170086d9d7d4bf9bb6c8e3aecbbf8ee45fffca",
+            "git_blob": "369ce704bf846d65296ef1781c6787f11236cf40"
+          },
+          {
+            "path": "review-pointwise-collision-occupation/author-v1/pointwise-occupation-author-v1-freeze.json",
+            "bytes": 4101,
+            "LF": 82,
+            "sha256": "0c41a7e4b81fa7c96b2eb9a08adfdfe18b21d03dffdcd8e837d5d6dcb5ca5dab",
+            "git_blob": "22c2e816316b3f02d4009cd0d8ee348a4b8c98b1"
+          },
+          {
+            "path": "review-pointwise-collision-occupation/author-v1/pointwise-occupation-source-identities.json",
+            "bytes": 12810,
+            "LF": 144,
+            "sha256": "e6344ee47fb45ae43b0ba08162d10c8af73ad31881a73c53b86031e68077434f",
+            "git_blob": "1ce2583d85297b5939d63250f3bf4f3b93961983"
+          },
+          {
+            "path": "review-pointwise-collision-occupation/build_review_ledger.py",
+            "bytes": 18841,
+            "LF": 280,
+            "sha256": "f13df362716e262e3e382cfaaf89aeff93bf5dfc2b53fb5e4a9800a03fbf4a5b",
+            "git_blob": "e0d29e5c1c6ecbc492958df1c2166b62cd4f4ad7"
+          },
+          {
+            "path": "review-pointwise-collision-occupation/history/LQ_author_sources.json",
+            "bytes": 28808,
+            "LF": 350,
+            "sha256": "80fbfa26fa7b6f013d38d2c4798b5d720253e6ee7522a383df1e4af946c59e42",
+            "git_blob": "2a8d67bbbe0ae78f72e231e10d7f8cb21c2297b1"
+          },
+          {
+            "path": "review-pointwise-collision-occupation/history/OI_checkpoint.md",
+            "bytes": 7626,
+            "LF": 75,
+            "sha256": "093577a36365c5ae4bcc7c82135018c71f445109ff92720ca2808df626cb0b07",
+            "git_blob": "f19f8ea8c37f16ae9b340ba4288e08f56cbb3963"
+          },
+          {
+            "path": "review-pointwise-collision-occupation/retained/LQ_primary_scope.json",
+            "bytes": 3644,
+            "LF": 71,
+            "sha256": "828e581de3ab39a04cc6330b4580e5438726a07f1617d4ee380cc17fb6ffb25b",
+            "git_blob": "17730102aa6d48c57d17f2a3c1774ad7ebd2b6e9"
+          },
+          {
+            "path": "review-pointwise-collision-occupation/retained/LQ_review.md",
+            "bytes": 36508,
+            "LF": 357,
+            "sha256": "fba9031bc70b22ab99313327b7752165c237e1c036d55a5c8bc95948358b1851",
+            "git_blob": "6fac0d32c624fe02415d0d5ab15446680752a635"
+          },
+          {
+            "path": "review-pointwise-collision-occupation/retained/LQ_review_freeze.json",
+            "bytes": 9561,
+            "LF": 268,
+            "sha256": "8d532b9de844e4aae8ee747990c2b3a28cfb8e18ff0b0b41b520a7559df92625",
+            "git_blob": "955478c9c6692aa47993ccabb92b4b4bc59539e7"
+          },
+          {
+            "path": "review-pointwise-collision-occupation/retained/LQ_review_sources.json",
+            "bytes": 43417,
+            "LF": 692,
+            "sha256": "2e9431dc4139ba3cb2ac00d260facb1071522f5c43b4928c0fadcea36755eda9",
+            "git_blob": "5bc89dbfcfe55f771a67f30b061f9f5b771e4e2d"
+          },
+          {
+            "path": "review-pointwise-collision-occupation/review-pointwise-fourth-deficit-and-collision-occupation.md",
+            "bytes": 26891,
+            "LF": 308,
+            "sha256": "b357a975b38126c891f88b1d900811ab3157a0c84a19171e3ff66178b0940f1e",
+            "git_blob": "f0f387d2389b4c337718cb6902324253f14f28da"
+          },
+          {
+            "path": "review-pointwise-collision-occupation/source-identities.json",
+            "bytes": 45666,
+            "LF": 743,
+            "sha256": "8f7480d07ef25ea3c074b4ad69c2de95d5ac494fa4f940606a61b35ae0f9f2f8",
+            "git_blob": "980324659abca43f80b2b101a34a4a352f7267d8"
+          },
+          {
+            "path": "review-pointwise-collision-occupation/source-reading-scope.json",
+            "bytes": 14506,
+            "LF": 371,
+            "sha256": "3365dd32ab120237d36bd1f28e2ba18ae06a451a05a1083a99f33d6977eb2c0d",
+            "git_blob": "4955dbaa65392b3f7ac26d88a6ac8c69062a30e1"
+          },
+          {
+            "path": "review-pointwise-collision-occupation/sources/CL.md",
+            "bytes": 12496,
+            "LF": 311,
+            "sha256": "1be17bb95e4c65308afcbf2a59c63c1dbc598c7de6693fc2405253719c7bb243",
+            "git_blob": "6474e76899df1989d1ba200a30d3453a69f452e6"
+          },
+          {
+            "path": "review-pointwise-collision-occupation/sources/CLK.md",
+            "bytes": 11241,
+            "LF": 303,
+            "sha256": "2a3c6eef0db2f492692cfa6b7361482433ebbaad7b013b422488c223f8add4f5",
+            "git_blob": "4b31d0e121b4678328a042b8ca4518afc62bb4b0"
+          },
+          {
+            "path": "review-pointwise-collision-occupation/sources/CLKR.md",
+            "bytes": 9803,
+            "LF": 163,
+            "sha256": "05986342cb7a4136782fc46922cd8bb50e5c240f15c409275679bab60f04f6b6",
+            "git_blob": "ea7d2b39e8d9b95ac7eef359b0dc595babf773ef"
+          },
+          {
+            "path": "review-pointwise-collision-occupation/sources/CLR.md",
+            "bytes": 5188,
+            "LF": 89,
+            "sha256": "429fc7104ce47f35abfd9616556785011f39f8a0ebe4bcfa06167d39f1a989bb",
+            "git_blob": "7fbc47473928875929506fb7e84d22666efff111"
+          },
+          {
+            "path": "review-pointwise-collision-occupation/sources/FE.md",
+            "bytes": 17033,
+            "LF": 215,
+            "sha256": "58dd809a96a399b0f42c1581ae5a33bbbb29ddf428dbc32ada47bc0e35c550c3",
+            "git_blob": "ad7106aa37f4f4c93936551281544bfd02c55d45"
+          },
+          {
+            "path": "review-pointwise-collision-occupation/sources/FER.md",
+            "bytes": 16874,
+            "LF": 139,
+            "sha256": "c578f6ea7ba6eb49937ee5b1c35568532aa22ca370e9cfe1dd2ca9a7d45c4cd8",
+            "git_blob": "785fc45babbcec0e1648d93e2621050436a40b68"
+          },
+          {
+            "path": "review-pointwise-collision-occupation/sources/FM.md",
+            "bytes": 18060,
+            "LF": 307,
+            "sha256": "616be76c80f1fcdb409dd86d67d75ff69b19a467e8d2bd397c8f0fa03b26e93a",
+            "git_blob": "0737ca3d32e3fbb2078b86e61830b2560bdb92c7"
+          },
+          {
+            "path": "review-pointwise-collision-occupation/sources/MQ.md",
+            "bytes": 23540,
+            "LF": 259,
+            "sha256": "d639a8e15dfa2e53b32eb2897c47356ae5d7819be010acf5fbf8aba3e34eebb1",
+            "git_blob": "8e5fd69b9242b64db58ab03184c484844b20202c"
+          },
+          {
+            "path": "review-pointwise-collision-occupation/sources/MS.md",
+            "bytes": 13754,
+            "LF": 314,
+            "sha256": "8dfb8091e30cbc05bdde1a392386517c14d1dee7418305b2feeb40c2d5ba1414",
+            "git_blob": "7561d5417e1bf8fe1140139ada40ab6290694c3d"
+          },
+          {
+            "path": "review-pointwise-collision-occupation/sources/OC.md",
+            "bytes": 12855,
+            "LF": 382,
+            "sha256": "7c41d07541d86e864e59c92872ba75f2538e3f90132b910a8f10ebecf20f87d9",
+            "git_blob": "c63824888ac55f4063728e43da1e10a592d3295f"
+          },
+          {
+            "path": "review-pointwise-collision-occupation/sources/PC.md",
+            "bytes": 12381,
+            "LF": 293,
+            "sha256": "f7c44e4cdaa8b8fe6e3a6ad11da616aa42fbce76fe639607e67eda2a3e3dc0aa",
+            "git_blob": "3571a9631fc76917a80bf74ad92fb48e89237c91"
+          },
+          {
+            "path": "review-pointwise-collision-occupation/sources/SB.md",
+            "bytes": 19282,
+            "LF": 258,
+            "sha256": "a5c07848a409b68c72ddd7ee82c1ba417df84c640c688fe0e987f818b2d65a09",
+            "git_blob": "858e202d49151814556553d45359d31920710184"
+          },
+          {
+            "path": "review-pointwise-collision-occupation/sources/SBR.md",
+            "bytes": 24348,
+            "LF": 226,
+            "sha256": "99f2aa77412324deb6aeb3099766131dd9c900b685b1f671422019a6cf460ed7",
+            "git_blob": "94b5ec6ebf0498b58647b274c211ce4c5e6fada4"
+          },
+          {
+            "path": "review-pointwise-collision-occupation/sources/SC.md",
+            "bytes": 13361,
+            "LF": 268,
+            "sha256": "ae85992fb50fd14ac09e8fe4b1958af2cd7fe5d5e7f5dab17cbbbe81d1cfd28b",
+            "git_blob": "440d8d44244fcecfae0be17ece6f5d2b2bf9a54b"
+          },
+          {
+            "path": "review-pointwise-collision-occupation/sources/SX.md",
+            "bytes": 23559,
+            "LF": 295,
+            "sha256": "f6e73ec51864c476da38e4ecebfd0e9b6f6e7d1153d4b43567c47463be198cff",
+            "git_blob": "037aa29e1b389c023648ee979052c218202579df"
+          },
+          {
+            "path": "review-pointwise-collision-occupation/sources/SXR.md",
+            "bytes": 29917,
+            "LF": 250,
+            "sha256": "130e8969d2170e342987f23561b12f861d7eacdab696fad41f4014f1f8dec7f0",
+            "git_blob": "47d01ef2a14a033525ad54acef5d88420285987a"
+          },
+          {
+            "path": "current-six-degree-continuation/continuation7/pointwise-occupation-author-v1-freeze.json",
+            "bytes": 4101,
+            "LF": 82,
+            "sha256": "0c41a7e4b81fa7c96b2eb9a08adfdfe18b21d03dffdcd8e837d5d6dcb5ca5dab",
+            "git_blob": "22c2e816316b3f02d4009cd0d8ee348a4b8c98b1"
+          },
+          {
+            "path": "review-pointwise-collision-occupation/frozen.json",
+            "bytes": 10003,
+            "LF": 266,
+            "sha256": "dffd0063ae9296235b8cc18f92049c60b15a5591756fcb373593d6c9eac08001",
+            "git_blob": "c7ee5169cbdb0f9277ef61bbeea46cabadbf70bd"
+          }
+        ],
+        "scope": "Exact seven unchanged author inputs, all29 review artifacts and author original/copy equality checked. Historical checkpoint is preserved but not adopted as a separate theorem. Hash checking does not enlarge any full-text reading claim. No numerical test or frozen-object change."
+      }
+    },
+    "root-pointwise-occupation-adoption/root-roles.json": {
+      "bytes": 756,
+      "LF": 21,
+      "sha256": "8eabbee2955623ec86b9b7a306b235e1eebe4fb31f680e41722447f081ae1f3c",
+      "git_blob": "09b37e0f9ef8ede52851a904b296fc671762b974",
+      "record": {
+        "unit": "Ising 3.3.3",
+        "batch": 60,
+        "authors": [
+          "current_six_degree_continuation",
+          "root"
+        ],
+        "independent_reviewer": "review_native_initial_cost; no prefreeze OI contribution.",
+        "root_readback": {
+          "author": 218,
+          "author_ledger": 144,
+          "author_freeze": 82,
+          "independent_review": 308,
+          "review_ledger": 743,
+          "review_freeze": 266,
+          "historical_checkpoint": 75
+        },
+        "root_source_scope": "SX295/SXR250 exact full previous reading retained. OC235–290/MS1–140 remain partial; author and reviewer full OC/MS/PC reads are not root's. No new full ancestral primary-paper or helper-script review.",
+        "math_changes": 0,
+        "checkpoint_scope": "Original exact working history only; no separate theorem adoption."
+      }
+    }
+  },
+  "actual_reverified_sources": {
+    "current-six-degree-continuation/continuation7/pointwise-fourth-deficit-and-collision-occupation.md": {
+      "bytes": 12576,
+      "LF": 218,
+      "sha256": "5e3b130fd79f186063faadb635170086d9d7d4bf9bb6c8e3aecbbf8ee45fffca",
+      "git_blob": "369ce704bf846d65296ef1781c6787f11236cf40"
+    },
+    "current-six-degree-continuation/continuation5/sources/schwartz-self-source-mass-budget.md": {
+      "bytes": 23559,
+      "LF": 295,
+      "sha256": "f6e73ec51864c476da38e4ecebfd0e9b6f6e7d1153d4b43567c47463be198cff",
+      "git_blob": "037aa29e1b389c023648ee979052c218202579df"
+    },
+    "current-six-degree-continuation/continuation5/sources/review-schwartz-self-source-mass-budget.md": {
+      "bytes": 29917,
+      "LF": 250,
+      "sha256": "130e8969d2170e342987f23561b12f861d7eacdab696fad41f4014f1f8dec7f0",
+      "git_blob": "47d01ef2a14a033525ad54acef5d88420285987a"
+    },
+    "current-six-degree-continuation/continuation5/sources/critical-collision-occupation-budget.md": {
+      "bytes": 12855,
+      "LF": 382,
+      "sha256": "7c41d07541d86e864e59c92872ba75f2538e3f90132b910a8f10ebecf20f87d9",
+      "git_blob": "c63824888ac55f4063728e43da1e10a592d3295f"
+    },
+    "current-six-degree-continuation/continuation5/sources/ordinary-fold-mesoscopic-source-separation.md": {
+      "bytes": 13754,
+      "LF": 314,
+      "sha256": "8dfb8091e30cbc05bdde1a392386517c14d1dee7418305b2feeb40c2d5ba1414",
+      "git_blob": "7561d5417e1bf8fe1140139ada40ab6290694c3d"
+    },
+    "current-six-degree-continuation/continuation5/sources/positive-source-clock-and-defect-adoption.md": {
+      "bytes": 12381,
+      "LF": 293,
+      "sha256": "f7c44e4cdaa8b8fe6e3a6ad11da616aa42fbce76fe639607e67eda2a3e3dc0aa",
+      "git_blob": "3571a9631fc76917a80bf74ad92fb48e89237c91"
+    },
+    "current-six-degree-continuation/continuation7/pointwise-occupation-checkpoint.md": {
+      "bytes": 7626,
+      "LF": 75,
+      "sha256": "093577a36365c5ae4bcc7c82135018c71f445109ff92720ca2808df626cb0b07",
+      "git_blob": "f19f8ea8c37f16ae9b340ba4288e08f56cbb3963"
+    },
+    "current-six-degree-continuation/continuation5/collision-mass-laplace-source-identities.json": {
+      "bytes": 28808,
+      "LF": 350,
+      "sha256": "80fbfa26fa7b6f013d38d2c4798b5d720253e6ee7522a383df1e4af946c59e42",
+      "git_blob": "2a8d67bbbe0ae78f72e231e10d7f8cb21c2297b1"
+    },
+    "current-six-degree-continuation/continuation7/pointwise-occupation-source-identities.json": {
+      "bytes": 12810,
+      "LF": 144,
+      "sha256": "e6344ee47fb45ae43b0ba08162d10c8af73ad31881a73c53b86031e68077434f",
+      "git_blob": "1ce2583d85297b5939d63250f3bf4f3b93961983"
+    },
+    "review-pointwise-collision-occupation/author-v1/pointwise-fourth-deficit-and-collision-occupation.md": {
+      "bytes": 12576,
+      "LF": 218,
+      "sha256": "5e3b130fd79f186063faadb635170086d9d7d4bf9bb6c8e3aecbbf8ee45fffca",
+      "git_blob": "369ce704bf846d65296ef1781c6787f11236cf40"
+    },
+    "review-pointwise-collision-occupation/author-v1/pointwise-occupation-author-v1-freeze.json": {
+      "bytes": 4101,
+      "LF": 82,
+      "sha256": "0c41a7e4b81fa7c96b2eb9a08adfdfe18b21d03dffdcd8e837d5d6dcb5ca5dab",
+      "git_blob": "22c2e816316b3f02d4009cd0d8ee348a4b8c98b1"
+    },
+    "review-pointwise-collision-occupation/author-v1/pointwise-occupation-source-identities.json": {
+      "bytes": 12810,
+      "LF": 144,
+      "sha256": "e6344ee47fb45ae43b0ba08162d10c8af73ad31881a73c53b86031e68077434f",
+      "git_blob": "1ce2583d85297b5939d63250f3bf4f3b93961983"
+    },
+    "review-pointwise-collision-occupation/build_review_ledger.py": {
+      "bytes": 18841,
+      "LF": 280,
+      "sha256": "f13df362716e262e3e382cfaaf89aeff93bf5dfc2b53fb5e4a9800a03fbf4a5b",
+      "git_blob": "e0d29e5c1c6ecbc492958df1c2166b62cd4f4ad7"
+    },
+    "review-pointwise-collision-occupation/history/LQ_author_sources.json": {
+      "bytes": 28808,
+      "LF": 350,
+      "sha256": "80fbfa26fa7b6f013d38d2c4798b5d720253e6ee7522a383df1e4af946c59e42",
+      "git_blob": "2a8d67bbbe0ae78f72e231e10d7f8cb21c2297b1"
+    },
+    "review-pointwise-collision-occupation/history/OI_checkpoint.md": {
+      "bytes": 7626,
+      "LF": 75,
+      "sha256": "093577a36365c5ae4bcc7c82135018c71f445109ff92720ca2808df626cb0b07",
+      "git_blob": "f19f8ea8c37f16ae9b340ba4288e08f56cbb3963"
+    },
+    "review-pointwise-collision-occupation/retained/LQ_primary_scope.json": {
+      "bytes": 3644,
+      "LF": 71,
+      "sha256": "828e581de3ab39a04cc6330b4580e5438726a07f1617d4ee380cc17fb6ffb25b",
+      "git_blob": "17730102aa6d48c57d17f2a3c1774ad7ebd2b6e9"
+    },
+    "review-pointwise-collision-occupation/retained/LQ_review.md": {
+      "bytes": 36508,
+      "LF": 357,
+      "sha256": "fba9031bc70b22ab99313327b7752165c237e1c036d55a5c8bc95948358b1851",
+      "git_blob": "6fac0d32c624fe02415d0d5ab15446680752a635"
+    },
+    "review-pointwise-collision-occupation/retained/LQ_review_freeze.json": {
+      "bytes": 9561,
+      "LF": 268,
+      "sha256": "8d532b9de844e4aae8ee747990c2b3a28cfb8e18ff0b0b41b520a7559df92625",
+      "git_blob": "955478c9c6692aa47993ccabb92b4b4bc59539e7"
+    },
+    "review-pointwise-collision-occupation/retained/LQ_review_sources.json": {
+      "bytes": 43417,
+      "LF": 692,
+      "sha256": "2e9431dc4139ba3cb2ac00d260facb1071522f5c43b4928c0fadcea36755eda9",
+      "git_blob": "5bc89dbfcfe55f771a67f30b061f9f5b771e4e2d"
+    },
+    "review-pointwise-collision-occupation/review-pointwise-fourth-deficit-and-collision-occupation.md": {
+      "bytes": 26891,
+      "LF": 308,
+      "sha256": "b357a975b38126c891f88b1d900811ab3157a0c84a19171e3ff66178b0940f1e",
+      "git_blob": "f0f387d2389b4c337718cb6902324253f14f28da"
+    },
+    "review-pointwise-collision-occupation/source-identities.json": {
+      "bytes": 45666,
+      "LF": 743,
+      "sha256": "8f7480d07ef25ea3c074b4ad69c2de95d5ac494fa4f940606a61b35ae0f9f2f8",
+      "git_blob": "980324659abca43f80b2b101a34a4a352f7267d8"
+    },
+    "review-pointwise-collision-occupation/source-reading-scope.json": {
+      "bytes": 14506,
+      "LF": 371,
+      "sha256": "3365dd32ab120237d36bd1f28e2ba18ae06a451a05a1083a99f33d6977eb2c0d",
+      "git_blob": "4955dbaa65392b3f7ac26d88a6ac8c69062a30e1"
+    },
+    "review-pointwise-collision-occupation/sources/CL.md": {
+      "bytes": 12496,
+      "LF": 311,
+      "sha256": "1be17bb95e4c65308afcbf2a59c63c1dbc598c7de6693fc2405253719c7bb243",
+      "git_blob": "6474e76899df1989d1ba200a30d3453a69f452e6"
+    },
+    "review-pointwise-collision-occupation/sources/CLK.md": {
+      "bytes": 11241,
+      "LF": 303,
+      "sha256": "2a3c6eef0db2f492692cfa6b7361482433ebbaad7b013b422488c223f8add4f5",
+      "git_blob": "4b31d0e121b4678328a042b8ca4518afc62bb4b0"
+    },
+    "review-pointwise-collision-occupation/sources/CLKR.md": {
+      "bytes": 9803,
+      "LF": 163,
+      "sha256": "05986342cb7a4136782fc46922cd8bb50e5c240f15c409275679bab60f04f6b6",
+      "git_blob": "ea7d2b39e8d9b95ac7eef359b0dc595babf773ef"
+    },
+    "review-pointwise-collision-occupation/sources/CLR.md": {
+      "bytes": 5188,
+      "LF": 89,
+      "sha256": "429fc7104ce47f35abfd9616556785011f39f8a0ebe4bcfa06167d39f1a989bb",
+      "git_blob": "7fbc47473928875929506fb7e84d22666efff111"
+    },
+    "review-pointwise-collision-occupation/sources/FE.md": {
+      "bytes": 17033,
+      "LF": 215,
+      "sha256": "58dd809a96a399b0f42c1581ae5a33bbbb29ddf428dbc32ada47bc0e35c550c3",
+      "git_blob": "ad7106aa37f4f4c93936551281544bfd02c55d45"
+    },
+    "review-pointwise-collision-occupation/sources/FER.md": {
+      "bytes": 16874,
+      "LF": 139,
+      "sha256": "c578f6ea7ba6eb49937ee5b1c35568532aa22ca370e9cfe1dd2ca9a7d45c4cd8",
+      "git_blob": "785fc45babbcec0e1648d93e2621050436a40b68"
+    },
+    "review-pointwise-collision-occupation/sources/FM.md": {
+      "bytes": 18060,
+      "LF": 307,
+      "sha256": "616be76c80f1fcdb409dd86d67d75ff69b19a467e8d2bd397c8f0fa03b26e93a",
+      "git_blob": "0737ca3d32e3fbb2078b86e61830b2560bdb92c7"
+    },
+    "review-pointwise-collision-occupation/sources/MQ.md": {
+      "bytes": 23540,
+      "LF": 259,
+      "sha256": "d639a8e15dfa2e53b32eb2897c47356ae5d7819be010acf5fbf8aba3e34eebb1",
+      "git_blob": "8e5fd69b9242b64db58ab03184c484844b20202c"
+    },
+    "review-pointwise-collision-occupation/sources/MS.md": {
+      "bytes": 13754,
+      "LF": 314,
+      "sha256": "8dfb8091e30cbc05bdde1a392386517c14d1dee7418305b2feeb40c2d5ba1414",
+      "git_blob": "7561d5417e1bf8fe1140139ada40ab6290694c3d"
+    },
+    "review-pointwise-collision-occupation/sources/OC.md": {
+      "bytes": 12855,
+      "LF": 382,
+      "sha256": "7c41d07541d86e864e59c92872ba75f2538e3f90132b910a8f10ebecf20f87d9",
+      "git_blob": "c63824888ac55f4063728e43da1e10a592d3295f"
+    },
+    "review-pointwise-collision-occupation/sources/PC.md": {
+      "bytes": 12381,
+      "LF": 293,
+      "sha256": "f7c44e4cdaa8b8fe6e3a6ad11da616aa42fbce76fe639607e67eda2a3e3dc0aa",
+      "git_blob": "3571a9631fc76917a80bf74ad92fb48e89237c91"
+    },
+    "review-pointwise-collision-occupation/sources/SB.md": {
+      "bytes": 19282,
+      "LF": 258,
+      "sha256": "a5c07848a409b68c72ddd7ee82c1ba417df84c640c688fe0e987f818b2d65a09",
+      "git_blob": "858e202d49151814556553d45359d31920710184"
+    },
+    "review-pointwise-collision-occupation/sources/SBR.md": {
+      "bytes": 24348,
+      "LF": 226,
+      "sha256": "99f2aa77412324deb6aeb3099766131dd9c900b685b1f671422019a6cf460ed7",
+      "git_blob": "94b5ec6ebf0498b58647b274c211ce4c5e6fada4"
+    },
+    "review-pointwise-collision-occupation/sources/SC.md": {
+      "bytes": 13361,
+      "LF": 268,
+      "sha256": "ae85992fb50fd14ac09e8fe4b1958af2cd7fe5d5e7f5dab17cbbbe81d1cfd28b",
+      "git_blob": "440d8d44244fcecfae0be17ece6f5d2b2bf9a54b"
+    },
+    "review-pointwise-collision-occupation/sources/SX.md": {
+      "bytes": 23559,
+      "LF": 295,
+      "sha256": "f6e73ec51864c476da38e4ecebfd0e9b6f6e7d1153d4b43567c47463be198cff",
+      "git_blob": "037aa29e1b389c023648ee979052c218202579df"
+    },
+    "review-pointwise-collision-occupation/sources/SXR.md": {
+      "bytes": 29917,
+      "LF": 250,
+      "sha256": "130e8969d2170e342987f23561b12f861d7eacdab696fad41f4014f1f8dec7f0",
+      "git_blob": "47d01ef2a14a033525ad54acef5d88420285987a"
+    },
+    "current-six-degree-continuation/continuation7/pointwise-occupation-author-v1-freeze.json": {
+      "bytes": 4101,
+      "LF": 82,
+      "sha256": "0c41a7e4b81fa7c96b2eb9a08adfdfe18b21d03dffdcd8e837d5d6dcb5ca5dab",
+      "git_blob": "22c2e816316b3f02d4009cd0d8ee348a4b8c98b1"
+    },
+    "review-pointwise-collision-occupation/frozen.json": {
+      "bytes": 10003,
+      "LF": 266,
+      "sha256": "dffd0063ae9296235b8cc18f92049c60b15a5591756fcb373593d6c9eac08001",
+      "git_blob": "c7ee5169cbdb0f9277ef61bbeea46cabadbf70bd"
+    }
+  },
+  "unresolved_declared_paths": [],
+  "root_readback": "Complete author218/ledger144/freeze82; independent review308/ledger743/freeze266 and original checkpoint75, with truncated aggregate freeze/checkpoint reopened in full. Root coauthor. All seven actual author inputs and29 review artifacts rehashed; historical checkpoint preserved without separate theorem adoption. Actual source ranges and roles remain distinct, no numerical or new whole-primary audit."
+}

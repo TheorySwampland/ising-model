@@ -1,0 +1,313 @@
+{
+  "arithmetic": "Exact rational high-temperature expansion and complete original integer-current component recurrence; no count cutoff.",
+  "models": [
+    {
+      "name": "five_source_triangle_chain",
+      "n": 6,
+      "edges": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          5,
+          2
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          4
+        ]
+      ],
+      "cells": [
+        [
+          0,
+          1,
+          [
+            0,
+            1
+          ]
+        ],
+        [
+          1,
+          2,
+          [
+            1,
+            2,
+            5
+          ]
+        ],
+        [
+          2,
+          3,
+          [
+            2,
+            3
+          ]
+        ],
+        [
+          3,
+          4,
+          [
+            3,
+            4
+          ]
+        ]
+      ],
+      "tangent": "1/3",
+      "source": [
+        "1/1",
+        "2/1",
+        "1/1",
+        "3/1",
+        "2/1",
+        "0/1"
+      ],
+      "checks": {
+        "domains": 64,
+        "positive_source_locations": 5,
+        "kernel_identities": 864,
+        "root_partition_equalities": 160,
+        "complement_variance_equalities": 539,
+        "gamma_equalities": 160,
+        "covariance_equalities": 480,
+        "psi_equalities": 64,
+        "B_equalities": 64,
+        "stronger_B_bounds": 64,
+        "full_domain_gamma_comparisons": 160
+      },
+      "full": {
+        "V": "281/9",
+        "Psi": "61506385/35721",
+        "B": "6973749421/750141"
+      },
+      "status": "PASS"
+    },
+    {
+      "name": "five_source_triangle_chain_stronger",
+      "n": 6,
+      "edges": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          5,
+          2
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          4
+        ]
+      ],
+      "cells": [
+        [
+          0,
+          1,
+          [
+            0,
+            1
+          ]
+        ],
+        [
+          1,
+          2,
+          [
+            1,
+            2,
+            5
+          ]
+        ],
+        [
+          2,
+          3,
+          [
+            2,
+            3
+          ]
+        ],
+        [
+          3,
+          4,
+          [
+            3,
+            4
+          ]
+        ]
+      ],
+      "tangent": "2/3",
+      "source": [
+        "1/1",
+        "2/1",
+        "1/1",
+        "3/1",
+        "2/1",
+        "0/1"
+      ],
+      "checks": {
+        "domains": 64,
+        "positive_source_locations": 5,
+        "kernel_identities": 864,
+        "root_partition_equalities": 160,
+        "complement_variance_equalities": 539,
+        "gamma_equalities": 160,
+        "covariance_equalities": 480,
+        "psi_equalities": 64,
+        "B_equalities": 64,
+        "stronger_B_bounds": 64,
+        "full_domain_gamma_comparisons": 160
+      },
+      "full": {
+        "V": "479/9",
+        "Psi": "455634997/35721",
+        "B": "73797964727/750141"
+      },
+      "status": "PASS"
+    },
+    {
+      "name": "five_source_K2_3_cell_chain",
+      "n": 8,
+      "edges": [
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          1,
+          6
+        ],
+        [
+          1,
+          7
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          2,
+          6
+        ],
+        [
+          2,
+          7
+        ]
+      ],
+      "cells": [
+        [
+          0,
+          1,
+          [
+            0,
+            1
+          ]
+        ],
+        [
+          1,
+          2,
+          [
+            1,
+            2,
+            5,
+            6,
+            7
+          ]
+        ],
+        [
+          2,
+          3,
+          [
+            2,
+            3
+          ]
+        ],
+        [
+          3,
+          4,
+          [
+            3,
+            4
+          ]
+        ]
+      ],
+      "tangent": "1/2",
+      "source": [
+        "1/1",
+        "2/1",
+        "1/1",
+        "3/1",
+        "2/1",
+        "0/1",
+        "0/1",
+        "0/1"
+      ],
+      "checks": {
+        "domains": 256,
+        "positive_source_locations": 5,
+        "kernel_identities": 5632,
+        "root_partition_equalities": 640,
+        "complement_variance_equalities": 3723,
+        "gamma_equalities": 640,
+        "covariance_equalities": 1920,
+        "psi_equalities": 256,
+        "B_equalities": 256,
+        "stronger_B_bounds": 256,
+        "full_domain_gamma_comparisons": 640
+      },
+      "full": {
+        "V": "3091/76",
+        "Psi": "32632026399/7023616",
+        "B": "217266604983/7023616"
+      },
+      "status": "PASS"
+    }
+  ],
+  "cycle_bypass": {
+    "full_loss": "1577/2448",
+    "path_loss": "97/144",
+    "difference": "-1/34",
+    "full_record_probability": "144/289",
+    "path_record_probability": "9/16",
+    "full_B": "317097048593/14670139392",
+    "path_B": "29514103/2985984",
+    "scope": "Pathwise loss failure only; no averaged sign counterexample.",
+    "status": "PASS"
+  },
+  "scope": "Finite calibration only. No critical or infinite-volume inference.",
+  "status": "PASS"
+}

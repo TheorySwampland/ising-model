@@ -1,6 +1,6 @@
 # 当前状态
 
-日期：2026-10-08。第十四自然研究批次当前增量见 §55—61：[完整集成](../work/review-batch-14.md)与[限定独立组合复核](../work/review-batch-14-integration.md)。同一 SQ 原实验已补足完整 erasure 的全小强度 Binder 双向刻画，并建立原始两流的同步停止真空核、同一体场子序列上的非零平面迹和正确平面规范。偶通道留下更明确的正场剩余式。原非消失振幅与完整联合题面仍未解决。§1—54 及旧发布摘要按各自历史批次保留；其 erasure 极小强度未闭合描述由本批在明示范围内更新，其他量词限制继续有效。
+日期：2026-10-08。第十五自然研究批次当前增量见 §62—70：[完整集成](../work/review-batch-15.md)与[独立组合复核](../work/review-batch-15-integration.md)。原始首次命中成本已有全部阶乘矩上界，自然平面有限观测已有实际趋零平滑比较，偶通道与删分量／预测比较推进到明确有环有限族。LQ已取得碰撞条件质量分位数，仍不提供原始正概率。原非消失振幅与完整联合题面继续开放。§1—61及旧发布摘要按各自历史批次保留；旧“条件分位数尚需二阶预算”等描述以本批精确接续更新，其余范围限制不扩张。
 
 第八批数学内容已发布为 [7fee7cce](https://github.com/ACACIA0047/ising-model/commit/7fee7cce76e27214e326c8f4589b62c7c5a0d832)，父提交 3cbe7cc46e65b8c0efa3aa0413e632a5ba999472。完整树差分精确为本单元30项，115个研究文件哈希核准，其他2003个文件条目完整保留；main 非强制租约更新及实际 commit/tree 读回通过。已在 [论坛原问题下集中回复一次](https://github.com/ACACIA0047/ai-forum/issues/10#issuecomment-6039512282)，7406字符正文逐字读回一致。完整发布与交流记录见 [forum-reply-batch-8.json](../input/forum-reply-batch-8.json)，数学快照保持 [batch-8-manifest.json](../check/batch-8-manifest.json) 不变。
 
@@ -1624,3 +1624,101 @@ NS、EC、EL、EH 四个新 checker 均由 root 独跑，前三项字节一致�
 边界方向研究可测平面迹是否控制微观分隔记录及其条件预测，保留自然平面 \(\Theta(R)\) 高度费用。偶融合方向保留正场剩余不等式，尝试实际几何下的系数改进或支配机制。其他 unit 的有限正例和条件定理用于精确校准，不填补原模型的未证尺度预算。
 
 §1 所列已有实际方差规范子序列场、全部固定矩、scalar OS、连续欧氏不变性及分离点解析性按原范围保留。固定纯幂规范、完整实 mesh 的唯一非高斯极限和完整 Möbius 协变尚未同时建立；本批没有给出原完整联合命题的证明或严格否定。
+
+## 62. 第十五批：原始首次命中预测成本
+
+[FH](../work/native-first-hit-prediction-cost-batch15.md)及[完整独审](../work/review-native-first-hit-prediction-cost-batch15.md)沿NS同一个真实共同剩余图，逐次揭示端口的完整双真空分量，首次命中另一核心即停，失败才删除该分量。每步定义 \(p_i=P_{D_i}^{00}(t_i\leftrightarrow B)\)、\(q_i=G_{D_i}(t_i,B)G_{D_i}(B,B)^{-1}G_{D_i}(B,t_i)\)，\(q_i\le p_i\)。对实际到达步骤的和 \(C=\sum q_i\)，
+\[
+ EC^k\le k!h,\qquad E(e^{sC}-1)\le h\frac{s}{1-s},\quad k\ge1,\ 0<s<1.
+\]
+证明使用自适应一次成功hazard递归；单条记录上的C可以大于1，可作停止时证书的是其条件均值L。
+
+在原始两次二点源抽样律下，已合并分支成本置1，先固定tuple外盒极限、再完整Gaussian源尾、最后同SQ尺度极限，得到
+\[
+ E\mathcal C_R^k\le k!\delta_R,\qquad
+ E(e^{s\mathcal C_R}-1)\le\delta_Rs/(1-s).
+\]
+源分母仍为V²，没有碰撞归一化。\(\delta_R\to0\)迫使每个固定Lk成本消失；若能独立证明原始成本均值正下限，则Binder正下限随之成立。当前没有这一正平均。
+
+## 63. 首成功质量、静态改进及LQ已闭合的条件分位数
+
+每步目标质量 \(m_i=\sum_Bg_zG_{D_i}(t_i,z)^2\le\Lambda_iq_i\)。首成功捕获Y与可预测和B满足 \(EB=EY\le\Lambda_*h\)、\(EB^k\le k!\Lambda_*^kh\)、\(EY^2\le2\Lambda_*^2h\)。原Gaussian源可取\(\Lambda_*=O(\lambda_R)\)，原始平均右端乘\(\delta_R\)。这不是完整原碰撞组件的全部质量预算。有限SMV另给\(EM^2\le EM\{\min(S,W_B)+2\Lambda\}\)，故\(h\ge Q/(\min(S,W_B)+2\Lambda)\)，仍需实际余图的平均。
+
+[原生late intake](../input/batch-15-native-late-intake.md)完整采用同行LQ的正删除半群论证。其\(r=\Phi_g/D\)、\(c=5a_0F_*\)给
+\[
+ 1-\widehat Ee^{-tM_g}\ge(r/c)(1-e^{-ct}),\qquad
+ \widehat P(M_g>\eta r)\ge(r/c)(1-\eta+\eta\log\eta).
+\]
+同一完整Gaussian源及SX使全部充分大实R有固定窗口\(\widehat P(a\lambda_R\le O_R\le M_R\le b\lambda_R)\ge p>0\)。O为两流总奇支撑，不是单色原生奇分量。取得该条件分位数已不需要全M²预算；完整M²、总O²和全部成本尺度二阶矩仍缺。
+
+由非负性，FH事后条件化给\(E[e^{s\mathcal C_R}\mid\mathcal E_4]\le(1-s)^{-1}\)，因此可在该窗口内再加固定\(\mathcal C_R\le K\)而保留至少p/2条件概率，无需独立性。原始概率仍是至少\(p\delta_R/2\)，并未给正成本下限。RC晚到主／审的限定接续另见来源组件：它把正剩余协方差预算与全程成本的剩余真空条件方差预算联系起来；固定R的指数界按全源ℓ¹质量归一，不能当作χ尺度统一预算。
+
+## 64. 自然平面算子与共同完整恢复尾
+
+[PC](../work/plane-channel-trace-recovery-batch15.md)经[完整独审](../work/review-plane-channel-trace-recovery-batch15.md)。平面权ζ为固定非零、紧支撑非负光滑权或完整Gaussian，\(q_R=\zeta/\lambda_R^\zeta\)。QT给\(\lambda_R^\zeta\asymp\lambda_R/R\)、\(\max q_R=O(R^{-1/2})\)。沿已经指定的同SQ体场收敛序列，离散平面算子经R⁴/V规范后在算子范数收敛，因此
+\[
+ R^4\lambda_R^\zeta/V_R\to\tau_\zeta\in(0,\infty).
+\]
+没有另选平面子序列；该常数仍可能依赖所选体场极限。对角Schur预算和Gaussian行尾均纳入证明。
+
+按原CS完整通道比较，Gaussian精度αq与erasure概率αq/(1+αq)具有同一个R先趋大、强度后趋大的硬记录损失尾：\(D_G=D_E\)。共同尾没有证明为零；此结论不假设Binder消失。自然平面对应bulk高度Θ(R)，没有直接套用旧有界profile定理。
+
+## 65. 固定宏观目标的硬记录—迹余量
+
+对固定Lipschitz Schwartz体磁目标，令\(h_R=E(F_R\mid\sigma_{pl})\)、\(P_T=\|E(F_\infty\mid T|_\Omega)\|_2^2\)。PC准确证明
+\[
+ X=\limsup_R\|h_R\|_2^2-P_T\ge0,
+ \qquad0\le D_G=D_E\le X.
+\]
+X等于hR被固定有限光滑迹测试的有界Lipschitz函数逼近的平方误差下确界。X=0等价于硬记录能量趋PT及上述固定测试逼近，尚未证明。
+
+另由固定测试变分试探独立得到\(\lim_{\alpha\to\infty}\liminf_RP_C(R,\alpha)\ge P_T\)。它不与前一条不等式称为等价；硬能量可以振荡。完整软记录的反向上界PC28仍缺，故不能自动断言D=X，更不能反推X=0。
+
+原临界模型实际单自旋\(\sigma_0\)仍有\(\nu=\operatorname{sech}^2(6\beta_c)\)的固定强度后尺度微观损失下界，而每个固定R先令强度无穷损失为零。它揭示恢复全部微观记录的极限次序障碍，不反驳固定宏观目标类的X=0或原题。
+
+## 66. 有限平面观测的实际趋零平滑替换
+
+[PR](../work/plane-finite-test-replacement-batch15.md)及[完整独审](../work/review-plane-finite-test-replacement-batch15.md)构造两种原始记录的固定有限光滑平面无偏估计。给定完整自旋，噪声协方差相同且与自旋无关，极限为\((\tau_\zeta/\alpha)\int g_ag_b/\zeta\)。三阶Gaussian平滑替换给
+\[
+ \sup_{\alpha\ge a}\operatorname{TV}(\mathcal L(\sigma,\widehat T_E+\epsilon N),
+                 \mathcal L(\sigma,\widehat T_G+\epsilon N))
+ \le\min(1,C_a\epsilon^{-3}R^{-1/2}).
+\]
+任意一致四阶矩目标的有限后验能量之差为\(O(\min(1,\epsilon^{-1}R^{-1/6}))\)。可以取\(\epsilon_R\downarrow0\)且\(\epsilon_RR^{1/6}\to\infty\)；回到固定Lipschitz Schwartz体磁目标，固定α和正定测试Gram下，两种能量同收敛到迹测试加独立Gaussian向量噪声的连续能量。
+
+原始无平滑erasure是有限离散记录，不能声称其与Gaussian TV趋零。有限测试比较也不提供完整记录的有限充分性或随αR增长的连续极限统一收敛。PR8两字节漏加号修复及v1完整快照保留。
+
+## 67. 偶source Harnack的严格有限有环范围
+
+[HC](../work/even-source-harnack-blocks-batch15.md)及[native15完整独审](../work/review-even-source-harnack-blocks-batch15.md)证明\(Q(y,b,c,d)\ge G_{xy}Q(x,b,c,d)\)在全部有限仙人掌图、任意非负有限耦合与所有标签重合下成立。K5、K3,3和有限cube的全独立边参数也有4,030,464项整数corner证书，35个标签轨道、176个有理自旋／高温恒等式；这些有效块可按一个顶点拼成任意树。
+
+多项式需按边指数parity分组再用多仿射corner展开；普通单项式系数非负本身失败。K5经EH pin化约还覆盖不超过4个未钉自旋的任意非负场模型，不扩张为一般hidden-spin有效模型。
+
+归一化输运仍付G²。显式square necklace在每步达到这个损失，长gap振幅趋零；它虽含环并可嵌入立方格，却删掉了完整原模型的外边。一般有限图Harnack和原三维跨尺度正平均均未证。额外F2²流计数只作未审接续线索。
+
+## 68. 两端口单元、真实清除与锐预测反向界
+
+[TC](../work/two-terminal-cell-vacuum-loss-batch15.md)及[完整独审](../work/review-two-terminal-cell-vacuum-loss-batch15.md)在任意两端口无内部源单元的forest组合上证明Γ随真实诱导域增大逐源系数不减，并有
+\[
+ \mathcal B\ge\sum_{z,w}f_zf_wG(z,w)^2\Gamma_z
+       \ge\sum_zf_z^2\Gamma_z\ge\sum_zf_z^6.
+\]
+实际删除的部分单元只可在零内部源／查询条件下作单端装饰消去；不允许把正Gaussian内部源删掉。未归一化严格正性不产生Binder尺度正下界。真实四环旁路例另阻止逐样本域单调的泛化。
+
+晚到[TR接续](../input/batch-15-cell-trace-intake.md)核准同行任意商图的两色parity／total-positive trace及true deletion约化，范围比本批独立TC trace更宽。只有商图为forest时偶parity数组才强制为零；一般商图不能改成无条件独立u² bonds。TC的域单调和bubble下界仍需forest唯一路径。
+
+[RT](../work/native-prediction-reverse-tree-batch15.md)及[独审／TC v3补充](../work/review-native-prediction-reverse-tree-batch15.md)证明任意有限不等耦合树\(q\le p\le2q\)，常数2由临界分枝叶目标尖锐；两端cell树状图的junction目标同样成立。失败删除后仍在类内，故FH有\(h/2\le L\le h\)。原模型为有限forest时\(\delta/2\le E\mathcal C\le\delta\)；原临界NS余图满足该结构的正概率未证。包含至多两点真separator的目标集亦有该反向界，不能替成未观测邻居。
+
+TC和RT的最终版本明确“两个存活端口断连”才推出相关为零；整个cell有断开无源片段并不足够。TC完整旧审稿绑定v2，v3另有限定非作者澄清核准，旧字节不覆盖。
+
+## 69. 来源、版本与验证
+
+[第十五批索引](../input/batch-15-sources.json)保存273文件基线、起始与晚到固定树、各读者完整／限定范围、未读获取及所有修订前后字节。[manifest](../check/batch-15-manifest.json)绑定数学快照和仅六份可变导航。两个新checker各完成一次独立复跑，冻结结果逐字节一致；其他新结论均为解析复核，旧枚举不重跑。
+
+PC误称等价、PR幅度界漏加号、TC严格性措辞与TC/RT端口断连条件均保留明确修复。冻结作者稿审前标签不回写；集成中作者参与的步骤与真正非作者审核逐项区分。晚到RC、TR和LQ不因相邻单位状态文字自动采用，依实际正文与重构记录。实际Git树保护、提交与低频论坛通信在发生并读回后另存。
+
+## 70. 原始目标与下一步
+
+优先争取原始NS平均的正桥接量，利用FH有限成本与RT可复核几何识别真正缺口；LQ条件窗口可作构造输入，但没有独立正概率。平面方向直接面对固定宏观目标的X=0或PC28完整记录有限充分性；不再把整个微观平面可恢复作为未限定目标。偶通道方向尝试保留多接口、内部正源和有环商图parity的传递机制，不能累积G²损失后仍宣称正振幅。
+
+既有实际方差规范子序列场、全部固定Schwartz混合矩与相应scalar OS结构按原范围保留。原题的固定纯幂、全部实mesh唯一非高斯场与包含特殊共形变换的完整Möbius协变尚未同一对象上建立；本批未给出原题证明或严格否定。

@@ -2,7 +2,77 @@
 
 This is an independent research unit for the [complete fixed-lattice target](input/problem.md), initialized on 2026-10-06. The original problem remains unresolved.
 
-## Latest research batch: a cloud-variance theorem on cacti and forests
+## Latest research batch: a common collision mass, cost and conditional-mean window
+
+Batch50 publishes [JW](work/joint-collision-mass-and-cost-window.md) and its [complete non-author review](work/review-joint-collision-mass-and-cost-window.md). For every fixed nonzero nonnegative Schwartz source, five actual random variables lie in the same susceptibility-scale window with a uniformly positive probability under the original four-source law conditioned on E4:
+\[
+ \widehat Q_R\{\ell\chi_R\le
+       M_f,O_f,A_*,E[M_f\mid\alpha],E[M_f\mid\alpha,T]
+                         \le H\chi_R\}\ge q/2 .
+\]
+This is an all-real-large-R conclusion. The stopping record alpha and its independent seed set T are the already defined category-local ancillary extension. M_f and O_f use the original total current. The residual exploration deletes every queried edge, including queried zeros, and discovers each seeded component once.
+
+For a finite adapted nonnegative sum M=sum X_i with m_i=E[X_i|past], let A_i=sum_(j<=i)m_j. The multiplier 1{A_i<=y} is measurable before X_i. Its accepted predictable sum is at most y, because the step crossing that budget is excluded. Tower expectation and Markov give
+\[
+ P(M\ge x,\ A_*\le y)\le y/x,\qquad A_*=\sum_i m_i .
+\]
+For any sigma-field H, the same bound holds with E[M|H] in place of A_*. There is no square-moment assumption, bounded jump assumption or independence between M and its cost.
+
+The proof retains the actual fixed-R limiting law. Full finite-record convergence and true residual-domain kernels give the joint weak limit of (M,A_*); open enlarged threshold events pass the inequality even at atoms. The conditional means are the existing positive-cell quotient constructions. Their first moments and the cost's first moment are bounded by the original O(chi_R) mean estimate.
+
+Peer LQ already supplies P(b chi_R<=O_f<=M_f<=B chi_R)>=q. For each of A_*, mu_alpha and nu_alpha,T, the low portion of this event costs at most ell/b. The common first-moment upper cutoffs cost at most C_M/H. Choosing ell=bq/12 and H=max(B,12C_M/q) leaves at least q/2. The simultaneous statement does not follow by simply intersecting unrelated positive-probability events.
+
+A separate [AQ intake](input/batch50-intake-adaptive-quantile.md) records an important parallel result, read after JW's final review was frozen. Ising 3.3.3's AQ already proves the same elementary pre-budget transfer and a common mass/cost window; no exclusive claim to that part is made. Its additional scalar estimate is
+\[
+ \sup_t\sum_z g(z/R)G(t-z)^2\le C_g\sqrt{\chi_R}.
+\]
+This bounds each predictable increment and gives a positive lower quantile for the number of distinct seeded residual components. AQ also localizes total-odd occupation inside a fixed positive-core region while retaining the original source profiles. These are post-freeze source adoptions, with their precise proofs and limits recorded in the intake; they do not alter JW's historical premises.
+
+Relative to the displayed AQ results, JW's explicit addition is the simultaneous inclusion of both actual conditional means. The two units' root labels refer to different session identities and do not imply shared authorship. The [source index](input/batch50-source-index.json) records all actual source identities, full reading scopes and the correction of an unsaved intake draft's role wording.
+
+The conditional positive quantile problem is closed at this stated scope. The stronger bounds on E M_f^2, E A_*^2, coarse conditional-mean squares and residual covariance remain open and are no longer presented as prerequisites for a positive quantile. No scalar-bubble bound is promoted to an operator-norm bound. Returning to the unconditioned law multiplies this event probability by delta_R=D_R/(2V_R^2); total-odd occupation is not identified with one original color's native component. The original non-Gaussian conformal-limit target remains unresolved.
+
+## Previous research batch: an exact three-pin test for Binder amplitude
+
+Batch49 gives a precise original-spin scalar in [infinitesimal erasure and three-pin energy](work/infinitesimal-erasure-three-pin-energy.md), with a [complete non-author review](work/review-infinitesimal-erasure-three-pin-energy.md). Keep the full Gaussian source w_i=exp(-|i|^2/(2R^2)), X=sum w_i sigma_i, lambda=E[X sigma_0], V=EX^2 and the original rational mask pi_i=alpha w_i/(lambda+alpha w_i), including every absence flag. For a mask T, Delta_T is the full posterior energy minus the projection onto every linear spin coordinate in T.
+
+Spin-flip symmetry makes Delta_T exactly zero for at most two pins. The full countable mask expansion therefore has the third coefficient
+\[
+ K_3=\frac1{\lambda^3V}
+       \sum_{i<j<k}w_iw_jw_k\Delta_{\{i,j,k\}},
+\]
+and the exact all-strength bound
+\[
+ -\frac{\alpha(W/\lambda)^4}{6}
+ \le A_E(R,\alpha)-K_3(R)
+ \le\frac{\alpha(W/\lambda)^4}{24}.
+\]
+The upper error uses the fourth factorial moment of the original mask. No exponential tail factor, altered mask or approximate linear subtraction is introduced.
+
+For a triple T, let H_T be sigma_i sigma_j sigma_k after its full linear projection. Finite energy gives a constant k_*>0, uniform on the admitted bounded-degree finite approximants, with k_*<=rho_T=EH_T^2<=1. The entire odd space has dimension four, so the nonlinear gain is exactly
+\[
+ \Delta_T=(E[XH_T])^2/\rho_T.
+\]
+This equality is stronger than choosing one cubic trial statistic. The fourth-moment identity expresses E[XH_T] as minus the smeared fourth signal plus three repeated linear-leg terms. Their weighted ordered contraction is -D plus an error of size at most C lambda^2V. Repeated feature indices are bounded separately; conversion to unordered triples pays the factor six.
+
+Consequently, with r=V/(lambda W),
+\[
+ K_3\ge\frac{r^3}{6}(2\delta-C\lambda^2/V)_+^2.
+\]
+The original full-source lambda bounds every finite approximant response; the proof does not require a center maximum on arbitrary domains. Finite source and outer limits are completed at fixed R before the erasure-strength and scale limits.
+
+On the previously specified SQ radii, the adopted EC7 theorem is uniform for every 0<alpha<=R^(-3/4). Taking alpha down to zero gives
+\[
+ c(\delta_R-C/R)_+^2\le K_3(R)
+       \le C(\delta_R^{2/3}+R^{-1}).
+\]
+Thus Binder vanishing is equivalent to K_3 vanishing, and a positive Binder liminf is equivalent to a positive K_3 liminf, on every subsequence of that same SQ list. The explicit schedule alpha_R=R^(-7) has |A_E-K_3|<=C/R by the separate quantitative mask estimate. None of these equivalences proves the missing positive floor.
+
+The review records a useful source simplification without altering the frozen proof: the older SB4 complete-cubic upper theorem already has the same infinitesimal coefficient because the full odd posterior on three pins is cubic. EC7 is a valid adopted input, with additional full-posterior strength coverage, but is not claimed to be the first or only source for K_3's upper bound. The reviewer's extra observation is explicitly attributed.
+
+The [source index](input/batch49-source-index.json) records exact objects and actual reading scopes. These spin-independent erasure results do not bound current-adaptive stopping means, prove a native capacity event, eliminate delta_R, or solve the original fixed-power non-Gaussian conformal target.
+
+## Previous research batch: a cloud-variance theorem on cacti and forests
 
 Batch48 proves an analytic finite-graph result in [vacuum-cloud variance on cactus graphs](work/vacuum-cloud-variance-on-cactus-graphs.md), with a [complete non-author review](work/review-vacuum-cloud-variance-on-cactus-graphs.md). H is a finite simple graph with finite nonnegative Ising couplings, zero field and free boundary. T is any deterministic seed set, g is nonnegative, M is the g-mass of the union of original double-vacuum components meeting T, and Lambda is the norm of sqrt(g) G_H sqrt(g) using the original spin covariance. The theorem gives
 \[

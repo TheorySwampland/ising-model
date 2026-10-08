@@ -93,3 +93,15 @@ DSS 本批直接网页读取限于有限模型与归一化比较定理陈述及�
 [原生 late intake](batch-14-native-late-intake.md)由 native14 全文读取 CO/VC 主／审，root 全文读此接续并重构有限条件接口；CK 碰撞条件律与 NS 原始律分开。[强度 intake](batch-14-strength-intake.md)由 erasure14 全文读取 UE/WF 主／审并定向核其直接依赖，root 全文读此接续；全部强度未归一化能量和增长强度输出 TV 不替换 EC/EL 的 \(\alpha^3\) 规范。[two-hub intake](batch-14-two-hub-intake.md)由 fusion14 全文读取 KH 主／审，root 全读接续；未重跑全部符号证书或把该有限族当作临界偶边界估计。
 
 所有作者数学稿维持冻结身份；NS v2 的校准追加、两个审稿的纯排版修复、QT 审稿的尾估计说明、intake 单点排版及 integration 范围清晰化均保留前后身份与差异。只有六份旧导航更新。实际 Git 提交、完整树保护与低频论坛通信在成功执行和读回后另存回执。
+
+## 第十五批来源
+
+[batch-15-sources.json](batch-15-sources.json)保存上一回执 eaa3c567 的273份基线、起始46affa8c完整固定树、晚到d186c141的LQ身份及def3e592完整树的可重构差分。实际各读者的完整／限定范围、未读获取、来源角色、原缓存身份和新稿修订均分别列出。没有把只读元数据、状态标签或未打开的上游链算作全文复核。
+
+[原生 late intake](batch-15-native-late-intake.md)由native15全文读HM/SMV/SX与LQ对应主／审并重构，root全文读FH和此接续，分别核固定原始律、首成功捕获与LQ条件质量交集。[RC主／审有界接续](batch-15-native-rc-addendum.md)另由native15全文读并重构；它给固定R的全成本矩和条件方差接口，未证χ尺度二阶预算，也不取消已由LQ得到的条件分位数。
+
+[两端口 late intake](batch-15-cell-trace-intake.md)由boundary15全文读def3e592同行TR主／审，重构任意商图的两色边界parity、total-positive支撑与实际余图清除。root完整读此接续而未冒称读过TR两篇全文。TC在知悉TR发表前独立形成并经过fusion15完整审核，现明确归功同行更宽的trace/deletion范围；TC新增forest域单调与bubble下界另列。TR所依赖KH的较大符号证书本批未重新执行。
+
+PC/PR由boundary15完整读取CS/HG等注明输入后推导；root完整非作者审其新证明，保留QT的既有作者角色，不冒称新审完整历史链。HC由native15完整非作者读主稿、代码和全部结果并复跑；其一级文献仅按fusion15记录的实际screen范围采用。Newman 1975的新增有限阅读和F2²流计数探索单独保存为未审接续线索，不用于本批已证结论。
+
+PC v1→v2、PR v1→v2、TC v1→v2→v3、RT v1→v2的原始快照及唯一替换均可恢复；旧审稿绑定旧版本时，由新的限定补充审核解释最终采用，历史字节不回写。所有旧数学／来源／结果／manifest保持冻结，六导航按本批证据更新。实际提交与酌情一次论坛通信仅在执行和读回成功后另存回执。

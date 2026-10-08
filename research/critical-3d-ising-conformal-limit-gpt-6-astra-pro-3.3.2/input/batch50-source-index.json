@@ -1,0 +1,535 @@
+{
+  "schema": "ising-3.3.2/batch50-source-index/v1",
+  "prepared_utc": "2026-10-08 08:34:33 UTC",
+  "unit": "Ising 3.3.2",
+  "writable_prefix": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/",
+  "baseline": {
+    "commit": "f1288b7074daa2fd3b37327331bd361ba6e1f221",
+    "tree": "f8b63b61c17e2a26f687dd50b479e621a574af85",
+    "tree_entries": 3981,
+    "own_files": 732,
+    "initial_main": "f1288b7074daa2fd3b37327331bd361ba6e1f221",
+    "prior_research_readback": {
+      "commit": "472fd74f18c1200ea51e901e61199aec39289567",
+      "completed_utc": "2026-10-08 08:12:15 UTC",
+      "files": [
+        {
+          "path": "ENTRY.md",
+          "kind": "modified",
+          "bytes": 85371,
+          "lines": 524,
+          "sha256": "88958a4f42a7ab5006ec641752c88bf81a950a47817c71cd03f2fff110e1f088",
+          "git_blob_sha": "d48ba5c552c0b91a7838178657f38fc8dc0aa891",
+          "server_sha": "d48ba5c552c0b91a7838178657f38fc8dc0aa891",
+          "whole_text_equal": true,
+          "literal_lf_count": true,
+          "verified": true
+        },
+        {
+          "path": "README.md",
+          "kind": "modified",
+          "bytes": 196476,
+          "lines": 1947,
+          "sha256": "38b46fb83f865fbbd6e2e26c62e4516823cabe06ba3d1065e3bec653f16d463e",
+          "git_blob_sha": "bb4bcd055fc88878704b1fb13fa5ec3b1b403b58",
+          "server_sha": "bb4bcd055fc88878704b1fb13fa5ec3b1b403b58",
+          "whole_text_equal": true,
+          "literal_lf_count": true,
+          "verified": true
+        },
+        {
+          "path": "checks/README.md",
+          "kind": "modified",
+          "bytes": 80733,
+          "lines": 482,
+          "sha256": "98d8933d4a40569bafe7fb8019dc7c721006051705f09a17e7f387171c819ed8",
+          "git_blob_sha": "457d2aadcdeeb66808cb0a472fa9896191c38d3d",
+          "server_sha": "457d2aadcdeeb66808cb0a472fa9896191c38d3d",
+          "whole_text_equal": true,
+          "literal_lf_count": true,
+          "verified": true
+        },
+        {
+          "path": "output/status.md",
+          "kind": "modified",
+          "bytes": 257526,
+          "lines": 2980,
+          "sha256": "0949459c4d7e74386429ce0d2a405d6a8d6d78cec921464ba8bf3770b42296ac",
+          "git_blob_sha": "a5c9dcb8eb949300fd06a97adf273218faf343b3",
+          "server_sha": "a5c9dcb8eb949300fd06a97adf273218faf343b3",
+          "whole_text_equal": true,
+          "literal_lf_count": true,
+          "verified": true
+        },
+        {
+          "path": "work/source-audit.md",
+          "kind": "modified",
+          "bytes": 192669,
+          "lines": 1014,
+          "sha256": "cdd611c51f1d89d7a351034c099a2344b44ea315876ef32b9f23cf1c79fe166d",
+          "git_blob_sha": "3606eda3d23532a2e2c0ad4832b6cc1809fc0139",
+          "server_sha": "3606eda3d23532a2e2c0ad4832b6cc1809fc0139",
+          "whole_text_equal": true,
+          "literal_lf_count": true,
+          "verified": true
+        },
+        {
+          "path": "work/infinitesimal-erasure-three-pin-energy.md",
+          "kind": "new",
+          "bytes": 25863,
+          "lines": 298,
+          "sha256": "32a82ff4455fc747a2a297c9cc7eebcfe8dbca2884a82a0d2285bdfa9fddc0c3",
+          "git_blob_sha": "7588d8783e524ea625f9cd1c32bd5ffd6fe0da64",
+          "server_sha": "7588d8783e524ea625f9cd1c32bd5ffd6fe0da64",
+          "whole_text_equal": true,
+          "literal_lf_count": true,
+          "verified": true
+        },
+        {
+          "path": "work/review-infinitesimal-erasure-three-pin-energy.md",
+          "kind": "new",
+          "bytes": 37092,
+          "lines": 184,
+          "sha256": "34f5a7059c941ef91394193acda9550bb0334086345a783eb8be53434ef3e0c2",
+          "git_blob_sha": "b9248e781d5392aaa84f11b5655bbb213878ff46",
+          "server_sha": "b9248e781d5392aaa84f11b5655bbb213878ff46",
+          "whole_text_equal": true,
+          "literal_lf_count": true,
+          "verified": true
+        },
+        {
+          "path": "input/batch49-resumption.md",
+          "kind": "new",
+          "bytes": 2239,
+          "lines": 13,
+          "sha256": "03a5ab9216510742231cc78a338fe7e2ffc3a8cce51ce09c5a0c6989b25e334f",
+          "git_blob_sha": "dcb033f655560e328f8f87bb08b825df33803c63",
+          "server_sha": "dcb033f655560e328f8f87bb08b825df33803c63",
+          "whole_text_equal": true,
+          "literal_lf_count": true,
+          "verified": true
+        },
+        {
+          "path": "input/batch49-source-index.json",
+          "kind": "new",
+          "bytes": 79228,
+          "lines": 381,
+          "sha256": "9bf6c44a946b2bb100e95f5632124fb2a1d2f8deb670bca3815ad1f94616c8b3",
+          "git_blob_sha": "704d63b3d982c7e550287a49bc06a800a2d813e7",
+          "server_sha": "704d63b3d982c7e550287a49bc06a800a2d813e7",
+          "whole_text_equal": true,
+          "literal_lf_count": true,
+          "verified": true
+        },
+        {
+          "path": "checks/batch49-artifact-report.json",
+          "kind": "new",
+          "bytes": 3396,
+          "lines": 93,
+          "sha256": "32932042f95af5b9d12606094a6e999a954f429eee556f82da8c44ff410044b8",
+          "git_blob_sha": "68f59c580fc25d0e1be71361f82e0af551a17b13",
+          "server_sha": "68f59c580fc25d0e1be71361f82e0af551a17b13",
+          "whole_text_equal": true,
+          "literal_lf_count": true,
+          "verified": true
+        }
+      ],
+      "file_count": 10,
+      "total_bytes": 960593,
+      "own_files": 731,
+      "all_pass": true
+    },
+    "prior_handoff_readback": {
+      "commit": "f1288b7074daa2fd3b37327331bd361ba6e1f221",
+      "completed_utc": "2026-10-08 08:20:14 UTC",
+      "files": [
+        {
+          "path": "ENTRY.md",
+          "kind": "modified",
+          "bytes": 85875,
+          "lines": 526,
+          "sha256": "1963e8450e08a2f6afbd94957477bcfdf899a43ac9e27e0346dbb29a7e24c8cc",
+          "git_blob_sha": "99441fc34d6173a698fcada5be5f44ea15338f88",
+          "whole_text_equal": true,
+          "verified": true
+        },
+        {
+          "path": "output/batch49-publication.json",
+          "kind": "new",
+          "bytes": 10948,
+          "lines": 281,
+          "sha256": "dba1ce6c2cffde6f498024e33f6cadbfe7888d9d91563e5e19d34cdab2b3a2d7",
+          "git_blob_sha": "03722369032d7de30b6710dbc281851177f60bc4",
+          "whole_text_equal": true,
+          "verified": true
+        }
+      ],
+      "total_bytes": 96823,
+      "own_files": 732,
+      "all_pass": true
+    },
+    "overview_bodies": [
+      {
+        "path": "ENTRY.md",
+        "bytes": 85875,
+        "lines": 526,
+        "sha256": "1963e8450e08a2f6afbd94957477bcfdf899a43ac9e27e0346dbb29a7e24c8cc",
+        "git_blob_sha": "99441fc34d6173a698fcada5be5f44ea15338f88"
+      },
+      {
+        "path": "README.md",
+        "bytes": 196476,
+        "lines": 1947,
+        "sha256": "38b46fb83f865fbbd6e2e26c62e4516823cabe06ba3d1065e3bec653f16d463e",
+        "git_blob_sha": "bb4bcd055fc88878704b1fb13fa5ec3b1b403b58"
+      },
+      {
+        "path": "checks/README.md",
+        "bytes": 80733,
+        "lines": 482,
+        "sha256": "98d8933d4a40569bafe7fb8019dc7c721006051705f09a17e7f387171c819ed8",
+        "git_blob_sha": "457d2aadcdeeb66808cb0a472fa9896191c38d3d"
+      },
+      {
+        "path": "output/status.md",
+        "bytes": 257526,
+        "lines": 2980,
+        "sha256": "0949459c4d7e74386429ce0d2a405d6a8d6d78cec921464ba8bf3770b42296ac",
+        "git_blob_sha": "a5c9dcb8eb949300fd06a97adf273218faf343b3"
+      },
+      {
+        "path": "work/source-audit.md",
+        "bytes": 192669,
+        "lines": 1014,
+        "sha256": "cdd611c51f1d89d7a351034c099a2344b44ea315876ef32b9f23cf1c79fe166d",
+        "git_blob_sha": "3606eda3d23532a2e2c0ad4832b6cc1809fc0139"
+      }
+    ]
+  },
+  "research_subject": {
+    "raw": {
+      "bytes": 20897,
+      "lines": 242,
+      "sha256": "69eae802a4a764acfc2a943d44e93ae99988080ecc35d4bed1ba580b8e4cb0a8",
+      "git_blob_sha": "1172d42267ff2ec18c47650af29dcaa76bb91453",
+      "actual": true,
+      "actual_preservation_completed_utc": "2026-10-08 07:52:07 UTC",
+      "full_text": "# A joint collision-conditioned window for mass, seed means and predictable cost\n\nResearch date: 2026-10-08 UTC. Unit Ising 3.3.2. New contribution prepared by branch_energy_audit, with root's contribution to the predictable cutoff formulation, the boundary-safe fixed-scale passage and the joint-window bookkeeping. The actual lower quantile is credited to Ising 3.3.3's LQ theorem; this note transfers it to our existing seed means and sequential cost. Complete non-author review is pending. No second-moment budget, collision-amplitude lower bound or conformal-limit claim is assumed or proved.\n\n## 1. Original law and the new conclusion\n\nFix a nonzero nonnegative Schwartz function f on R3 in the prescribed critical free nearest-neighbor Ising state. For sufficiently large real R, set\n\\[\n f_R(z)=f(z/R),\\quad X_R=\\sum_z f_R(z)\\sigma_z,\\quad\n V_R=E X_R^2,\\quad D_R=3V_R^2-E X_R^4,\\quad\n \\chi_R=\\sum_{|z|_\\infty\\le R}G(z).\n \\tag{JW1}\n\\]\nThe original law chooses ordered physical marks (a,b,c,d) with mass\nf_R(a)f_R(b)f_R(c)f_R(d)G(a,b)G(c,d)/V_R^2 and then two independent integer currents of boundaries a symmetric-difference b and c symmetric-difference d. Let E4 mean that all four PHYSICAL occurrences join in the full positive union support. Repetitions and isolated marked roots are retained. Write\n\\[\n \\delta_R=Q_R(E4)=\\frac{D_R}{2V_R^2},\\qquad\n \\widehat Q_R=Q_R(\\,\\cdot\\mid E4),\\qquad\n M_R=\\sum_{z\\in K}f_R(z),\\qquad\n O_R=\\sum_{z\\in\\mathcal B_K}f_R(z).\n \\tag{JW2}\n\\]\nHere K is that joined component, and mathcal B_K consists of vertices incident to odd TOTAL-current edges in K. Thus 0<=O_R<=M_R. It is not the native odd component of either original color.\n\nAdopt CK's compatible residue extension of this same law and its charge-zero stopping record alpha, including all queried zero edges. Conditional on alpha, the edge-deleted residual graph H_alpha carries the proved fresh double-vacuum TOTAL-support representation, with mandatory core seeds and independently activated optional seeds. In the all-four-coincident case the mandatory physical root remains a singleton. We use T for the complete activated seed set, including the mandatory core.\n\nDefine the two actual conditional means and VC's sequential predictable cost:\n\\[\n \\mu_R=E_{\\widehat Q_R}[M_R\\mid\\alpha],\\qquad\n \\nu_R=E_{\\widehat Q_R}[M_R\\mid\\alpha,T],\\qquad\n \\mathcal A_R=\\sum_i m_i,\\quad\n m_i=E[X_i\\mid\\mathcal F_{i-1}].\n \\tag{JW3}\n\\]\nIn the last expression, X_i is the observer mass of the next previously unexposed complete residual component, or zero for a covered seed, in a fixed ambient seed order. The initial sigma-field contains alpha and T, not the complete unrevealed current or K. The cost and filtration are detailed below. All five quantities M_R,O_R,mathcal A_R,mu_R,nu_R live on ONE actual extension of the unchanged collision-conditioned experiment.\n\nThe new combined conclusion is that constants 0<ell_f<H_f<infinity and p_f>0 exist such that\n\\[\n \\boxed{\\quad\n \\widehat Q_R\\!\\left(\n \\ell_f\\chi_R\\le\n \\min\\{O_R,M_R,\\mathcal A_R,\\mu_R,\\nu_R\\}\n \\le\\max\\{O_R,M_R,\\mathcal A_R,\\mu_R,\\nu_R\\}\n \\le H_f\\chi_R\\right)\\ge p_f\n \\quad}\n \\tag{JW4}\n\\]\nfor every sufficiently large real R. This is one common positive-probability window, not five unrelated marginal statements. It is obtained without assuming any of the still-open normalized second moments. The scale limit follows the actual free outer limit at each fixed R.\n\n## 2. A finite predictable-budget lemma\n\nLet (mathcal F_i)_(i=0)^n be any finite filtration and X_i>=0 integrable and mathcal F_i-measurable. Put\n\\[\n m_i=E[X_i\\mid\\mathcal F_{i-1}],\\qquad\n A_i=\\sum_{j=1}^i m_j,\\qquad\n M=\\sum_{i=1}^n X_i,\\qquad A_*=A_n.\n \\tag{JW5}\n\\]\nEvery A_i is mathcal F_(i-1)-measurable: the current m_i and all previous m_j are known before X_i. For deterministic y>=0 define\n\\[\n I_i={\\bf1}_{\\{A_i\\le y\\}},\\qquad\n Y_y=\\sum_i I_iX_i,\\qquad Z_y=\\sum_i I_im_i.\n \\tag{JW6}\n\\]\nSince A_i is nondecreasing, the retained positive increments form a prefix whose final predictable sum does not exceed y. Hence 0<=Z_y<=y. Crucially, the increment whose predicted mean would first cross the budget is EXCLUDED. Stopping after including that increment would allow an overshoot and would not prove this bound.\n\nPredictability, the tower property and finite summation give E Y_y=E Z_y<=y. On {A_*<=y}, every I_i=1 and Y_y=M. Thus, for x>0,\n\\[\n \\boxed{\\quad\n P(M\\ge x,\\ A_*\\le y)\\le\\frac{y}{x},\\qquad\n P(A_*>y)\\ge P(M\\ge x)-\\frac{y}{x}.\n \\quad}\n \\tag{JW7}\n\\]\nThe probability may of course be capped at one. The proof also covers y=0: any included zero-mean nonnegative increment vanishes almost surely. It uses neither a bounded-increment assumption nor a variance estimate, and does not assume independence of X_i. It works conditional on an initial sigma-field whenever the finite conditional setup holds.\n\nFor comparison, any sub-sigma-field mathcal H and mu_H=E[M|mathcal H] satisfy\n\\[\n P(M\\ge x,\\ \\mu_H\\le y)\n \\le\\frac{E[M{\\bf1}_{\\{\\mu_H\\le y\\}}]}{x}\n =\\frac{E[\\mu_H{\\bf1}_{\\{\\mu_H\\le y\\}}]}{x}\n \\le\\frac{y}{x}.\n \\tag{JW8}\n\\]\nThis is ordinary conditional Markov. Neither JW7 nor JW8 is a universal upper moment estimate. The new use here is their joint application to the actual current cost and its two specified conditional means.\n\nAs a finite corollary, if P(M>=x)>=p>0 and mu_0,mu_1 are any two such conditional means, set y=px/6. A union bound over JW7 and the two copies of JW8 gives\n\\[\n P(M\\ge x,\\ \\min\\{A_*,\\mu_0,\\mu_1\\}>px/6)\\ge p/2.\n \\tag{JW9}\n\\]\nNo independence between the cost, either conditional mean and M is required.\n\n## 3. Matching the lemma to the actual current exploration\n\nFirst work in a finite free graph with any nonnegative source f and observer g. On a positive-probability CK stopping cell alpha, sample its actual optional seeds independently of the fresh residual double-vacuum representation, and include their complete realization in mathcal F_0. After a complete component is revealed, its crossing currents are zero in both vacuum colors. Product current weights leave two fresh original sourceless currents in the induced vertex complement. Repeating this factorization after each disjoint reveal gives the exact finite complete-component filtration of VC.\n\nIf seed t_i was already covered, set X_i=m_i=0. Otherwise let D_i be the current induced vertex complement of the INITIAL edge-deleted H_alpha, and reveal the entire residual component C_i of t_i. Singleton switching gives\n\\[\n X_i=\\sum_{z\\in C_i}g_z,\\qquad\n m_i=\\sum_{z\\in D_i}g_zG_{D_i}(t_i,z)^2,\\qquad\n \\sum_iX_i=M_g(K),\\qquad\n \\mathcal A_g=\\sum_i m_i .\n \\tag{JW10}\n\\]\nThe finite seed list can be padded with zero steps to the deterministic number of graph vertices. Thus JW5 applies on the full original conditioned law, with alpha and T included at time zero. In particular JW7 holds for (M_g,mathcal A_g). The equality E mathcal A_g=E M_g also follows immediately from this finite filtration.\n\nThe residual components in JW10 are obtained after deleting ALL queried edges, including queried zeros. They are not the one original collision component K viewed as a single block. K is their union after selecting those hit by activated seeds. Replacing the residual partition by K would change m_i and would not give the proved filtration. Likewise, fresh residual colors represent the conditional TOTAL-current/support law; they are not identified with restrictions of the two original sourced colors.\n\nAlthough the complete marked category record eventually determines the seeds, revealed components and cost, that complete record is not placed in mathcal F_0 when proving the conditional expectation in JW10. Its role in recovering a limiting record function must be separated from its role in the reveal filtration.\n\n## 4. What is adopted from the new LQ theorem\n\nFor precision, LQ's finite result uses a dominated observer 0<=g<=a_0 f and\n\\[\n F_z=E(X_f\\sigma_z),\\quad\n q_z=-\\kappa_4(X_f,X_f,X_f,\\sigma_z),\\quad\n D=-\\kappa_4(X_f),\\quad\n \\Phi_g=\\sum_zg_zF_zq_z,\\quad\n r_g=\\Phi_g/D,\\quad c_g=5a_0F_*,\n \\quad F_*=\\max_zF_z.\n \\tag{JW11}\n\\]\nThese are deterministic quantities on the initial graph, with the same original f in all four source slots. Its exact marked deletion-semigroup identity and evolving-potential estimate prove\n\\[\n \\begin{split}\n 1-E_{\\widehat Q_f}e^{-tM_g}\n   &\\ge\\frac{r_g}{c_g}(1-e^{-c_gt}),\\qquad t\\ge0,\\\\\n \\widehat Q_f(M_g>\\eta r_g)\n   &\\ge\\frac{r_g}{c_g}\n             (1-\\eta+\\eta\\log\\eta),\\qquad 0<\\eta<1,\\\\\n r_g&\\le E_{\\widehat Q_f}M_g\\le4r_g.\n \\end{split}\n \\tag{JW12}\n\\]\nA zero observer gives zero statements without division by r_g. For nonzero f, c_g>0. The denominator of this law remains D/(2V^2), not the auxiliary joined-source normalizer. Nothing in our cost construction changes g or f in this experiment.\n\nThe substantive extra estimate in LQ is obtained on every induced descendant U: if Q_g is minus the finite vacuum-deletion generator, then Phi_g(U)<=Q_gD(U)<=4Phi_g(U) and 0<=Q_gPhi_g(U)<=c_gPhi_g(U). The latter uses the proved finite fourth-clock deletion monotonicity and the exact clearing identities, not positivity of Q_g as an operator. The positive SEMIGROUP yields its lower exponential evolution. We adopt LQ's full proof with its stated finite source hypotheses; we do not infer it from its review's verdict.\n\nFor the prescribed infinite state and fixed Schwartz f, LQ proves its fixed-R passage and the positive-core lower bound r_(f,R)>=c_f chi_R, while SX bounds F_*<=C_f chi_R. Consequently the first two lines of JW12 give constants c,p>0 with Qhat_R(M_R>=c chi_R)>=p at every sufficiently large real R. The existing SX comparison is\n\\[\n E_{\\widehat Q_R}(M_R-121O_R)_+^2\n \\le C_f\\{(1+\\log R)^2+\\chi_R/R\\}\n =o(\\chi_R^2),\\qquad\n E_{\\widehat Q_R}M_R\\le C_M\\chi_R .\n \\tag{JW13}\n\\]\nOn the mass event, outside an exceptional event of vanishing probability, O_R>=c chi_R/242. An upper cutoff on M_R then costs only its first-moment Markov tail. This is precisely LQ27: for fixed b,B,q>0,\n\\[\n \\widehat Q_R(b\\chi_R\\le O_R\\le M_R\\le B\\chi_R)\\ge q\n \\tag{JW14}\n\\]\nat all sufficiently large real R. It is not a square-moment bound, and no SQ subsequence or hypothesized Binder collapse occurs in JW13--JW14.\n\n## 5. Fixed-R passage of the new finite inequality\n\nHere R is fixed FIRST. Write W_R=sum_z f_R(z)<infinity. SX and CK supply a common countable space of finite complete marked category records with compatible residue lift. The true finite-free-box conditioned laws P_n converge in total variation to the actual extended Qhat_R law. Source tuples remain a summable mixture of finite physical tuples; D_(R,n) tends to D_R>0 at this fixed R. No lower bound for delta_R uniform over R is being asserted.\n\nOn each fixed limiting record, the activated seeds and all reached residual components lie in the finite K. After deleting its recorded queried edges, their complete residual records are recovered inside K; zero original crossings prevent them leaving it. The number of seed steps on that record is finite. The drift in JW10 uses free covariances on a lattice with finitely many recorded edges and vertices deleted. Each covariance converges along the free outer boxes, and the observer tail of any bubble is bounded by sum_(z outside J) f_R(z), independently of the box or deleted graph. Therefore\n\\[\n (M_{R,n}(\\omega),\\mathcal A_{R,n}(\\omega))\n       \\longrightarrow(M_R(\\omega),\\mathcal A_R(\\omega))\n \\quad\\hbox{on every fixed admissible finite record }\\omega .\n \\tag{JW15}\n\\]\nTogether with record TV, finite-family truncation implies convergence in distribution of this pair. The argument uses bounded continuous test functions and requires no uniform integrability of mathcal A squared. SX separately proves the exact limiting first moment E mathcal A_R=E M_R by its fixed-R uniform bound E mathcal A_(R,n)^2<=6W_R^2; only first-power UI is used for that identity.\n\nTo pass JW7 without assuming continuity at a threshold, fix x>0,y>=0 and 0<epsilon<x. The open event {M>x-epsilon,mathcal A<y+epsilon} has limiting probability at most the liminf of its finite-box probabilities. Each is bounded by (y+epsilon)/(x-epsilon), by the finite inequality. The desired event {M>=x,mathcal A<=y} is contained in this open event. Let epsilon decrease to zero:\n\\[\n \\boxed{\\quad\n \\widehat Q_R(M_R\\ge x,\\mathcal A_R\\le y)\\le y/x .\n \\quad}\n \\tag{JW16}\n\\]\nEquivalently one can apply the open-set bound after finite-record truncation. This probability passage requires neither an infinite exterior vacuum sampler nor convergence of any stopped unbounded expectation.\n\nFor mu_R and nu_R, their definitions are actual bounded conditional expectations, 0<=mu_R,nu_R<=W_R, so JW8 applies directly to the limiting law. SMV constructs the same functions by positive-cell quotients at fixed R: the probabilities of alpha or (alpha,T) cells converge, and the numerators converge by M_(R,n)<=W_R and record TV. On a cell of positive limiting probability their ratios converge. Zero-probability cells require no chosen current kernel. Thus these means coincide with the intended existing SMV variables, rather than newly selected versions of a different experiment.\n\nIn particular,\n\\[\n E\\mathcal A_R=E\\mu_R=E\\nu_R=E M_R\\le C_M\\chi_R .\n \\tag{JW17}\n\\]\nThe critical construction and JW16 are established at each fixed R. Only afterward are the uniform-in-large-real-R inputs JW13--JW14 applied.\n\n## 6. A common lower and upper window\n\nUse the constants in JW14 and JW17, decreasing q to at most one if necessary. Define\n\\[\n \\ell_f=\\frac{bq}{12},\\qquad\n H_f=\\max\\{B,12C_M/q\\}.\n \\tag{JW18}\n\\]\nSince b<=B may be arranged, ell_f<H_f. On the base event in JW14, M_R>=b chi_R. For each of the three variables mathcal A_R,mu_R,nu_R, JW16 or JW8 bounds the probability of this base event together with that variable at most ell_f chi_R by ell_f/b=q/12. The union of all three lower failures has probability at most q/4.\n\nTheir upper failures are controlled without a square moment: by JW17, the union probability that one of these same three variables exceeds H_f chi_R is at most 3C_M/H_f<=q/4. Subtracting these two exceptional probabilities from the base event yields\n\\[\n \\begin{split}\n \\widehat Q_R\\bigl(&b\\chi_R\\le O_R\\le M_R\\le B\\chi_R,\\\\\n                 &\\ell_f\\chi_R<\\mathcal A_R,\\mu_R,\\nu_R\n                                      \\le H_f\\chi_R\\bigr)\n \\ge q/2 .\n \\end{split}\n \\tag{JW19}\n\\]\nThe three-variable interval notation means that EACH of the three lies in that interval. This proves JW4 with p_f=q/2. No conditional independence between these three variables, or between any of them and O_R, was used. The simultaneous upper cutoff only uses first moments. The result also implies a susceptibility-scale positive lower quantile for each of these actual budget representatives separately.\n\n## 7. What has changed, and what remains open\n\nLQ has now supplied the original self-source CONDITIONAL mass and total-odd lower quantiles without assuming a second moment. JW19 adds a common positive-probability window for both existing seed means and the deduplicated predictable cost in that very same experiment. Thus our historical second-moment criteria remain valid sufficient routes to those lower quantiles, but they are no longer prerequisites for obtaining the quantiles. Frozen earlier texts need not be retrospectively rewritten as if they had used LQ.\n\nThe normalized upper square moments of M_R and mathcal A_R remain open. The SMV budgets E mu_R^2 and E_(alpha,T)(mathcal R_(alpha,R)(T))^+ remain open as well. A positive-probability window and a first-moment upper bound leave room for a rare upper tail with a large second moment. JW19 supplies no sign or bound for this residual covariance positive part, no bound for the corresponding predictable-cost variance interface, and no critical estimate for the averaged sixth-degree clearing negative part.\n\nNor does JW19 establish that an adaptive residual H_alpha belongs to a finite cactus or other graph class on which a clearing sign has been proved. It gives no scale-uniform positive lower bound for an original spin three-pin prediction remainder. Those geometric and prediction interfaces need their own hypotheses; a conditional mass window does not provide them.\n\nFor any event E in the compatible extended record, returning to the unchanged unconditioned experiment means\n\\[\n Q_R(E4\\cap E)=\\delta_R\\,\\widehat Q_R(E),\n \\qquad \\delta_R=D_R/(2V_R^2).\n \\tag{JW20}\n\\]\nThe extension can be sampled after the original record, so this equation is simply conditioning, not a comparison of different source ensembles. JW19 therefore gives an unconditioned probability at least (q/2)delta_R, not a scale-uniform positive lower bound. The total-odd set still need not belong to one native odd component of either original color and supplies no native critical-energy estimate. The original non-Gaussian conformal field-limit target remains open.\n\n## 8. Exact sources and reading/contribution boundary\n\nAll five texts below were fetched in full as actual immutable Git blobs, hashed from their complete UTF-8 bytes, and matched to their exact paths in the complete untruncated 3,899-entry tree c08e65dfc3668ffc057cda102b152bb272739076 at the actual public commit d186c1416c8d4e45e91b3ba1ee0595b9aba3c2bf. Prefix P333 means research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3; P332 means research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2.\n\n| Source and exact relative path | Actual Git blob | UTF-8 bytes / literal LF | SHA-256 |\n|---|---|---:|---|\n| LQ, P333/work/collision-mass-laplace-quantile.md | 90b84607033aa38d92a7aed10fe3130232645c5f | 19739 / 267 | c4d0c3a670f17bfffa4f6e2510fb8722faae00c046cfd7a0300cea42836eda17 |\n| LQ complete review, P333/work/review-collision-mass-laplace-quantile.md | be7baf8942a0b6113d9387d9d46cff6cb630d3c7 | 36900 / 359 | 43c2d3b22161a1675a043ecd0bab198b9192c3342672f6103ade6542a7bf1967 |\n| VC, P332/work/predictable-vacuum-seed-cost.md | efe7657d54822b4c6b62abf35a541e13fc6df355 | 21238 / 240 | b25e9d59f8174442aa67a749ce837d54cc6cef7ea163aa6e17e8aea8a58e75cd |\n| SX, P332/work/schwartz-self-source-mass-budget.md | 037aa29e1b389c023648ee979052c218202579df | 23559 / 295 | f6e73ec51864c476da38e4ecebfd0e9b6f6e7d1153d4b43567c47463be198cff |\n| SMV, P332/work/seed-mean-variance-and-cloud-covariance.md | 9d80a942209825a94d220fdd08b539d8ab62752d | 26507 / 320 | af832b39fdc728d14af72ea154b7355084e924f6aa9278265feaf2077ccf50d3 |\n\nEach of the five complete texts was freshly read. LQ's full finite potential/semigroup/probability proof and its fixed-scale, source-domination and total-odd scopes were checked as written; its complete review was read as a separate reconstruction and scope record, not as a substitute for the main proof. Its earlier CL/clock/SC/HP/DS/FM/SG ancestry is adopted at LQ's recorded depth. No fresh complete audit of all those upstream primary manuscripts or external papers is claimed here. In particular the already credited finite fourth-clock theorem is not promoted to a general higher-order Ursell monotonicity statement.\n\nThe fresh whole VC/SX reads establish the exact finite exploration and Schwartz record-function passage used in Sections 3 and 5. The fresh whole SMV read identifies the actual two conditional means and their fixed-R quotient construction. CK's underlying category-local kernel is retained through these proved texts and the writer's earlier complete author construction and independent review history; it was not freshly re-read in full for this note. The prior RC, cactus and three-pin manuscripts are not proof inputs, and this work does not claim a fresh full audit of their proofs or reviews.\n\nThe new current application of predictable pre-budget truncation, its transfer to all three cost/mean variables and the simultaneous window are by branch_energy_audit. Root explicitly checked and contributed the A_i-predictability/excluded-crossing formulation, the epsilon threshold passage and the common-window bookkeeping; root is a mathematical contributor, not an independent reviewer. The generic tower/Markov stopping device itself is an elementary probabilistic argument, not a claim of a new general stopping principle. The actual critical mass/total-odd lower quantile is due to the cited peer LQ authors, and the original mean, exploration and conditional-kernel inputs retain their respective authors.\n\nbranch_energy_audit previously authored or coauthored VC, CK, SMV, DS and SB, so these rereads do not constitute additional non-author reviews of those works. At this new author freeze the complete manuscript exists in memory only. No new numerical test, finite-graph search, current-count truncation, local-file modification, remote write, publication, ref change or Forum action has been performed for it. Complete non-author review and any later immutable preservation are separate actions. All older frozen manuscripts and other units remain unchanged.\n"
+    },
+    "canonical": {
+      "bytes": 21549,
+      "lines": 242,
+      "sha256": "cb5beca3bf7fddca84cc9103e6ccc7f086e9408d7b880383f4d858808748dc20",
+      "git_blob_sha": "e4881fa71ed52272e9f5915725c0378c7983f735",
+      "actual": true,
+      "path": "work/joint-collision-mass-and-cost-window.md"
+    },
+    "binding": {
+      "bytes": 4778,
+      "lines": 69,
+      "sha256": "56c1808de25d6cdc18ed1003672bc37773e09fc3ea06917692eefc94a4c0c4aa",
+      "git_blob_sha": "f05b304acc16ba0355b26d596077d0e94742a4cc",
+      "actual": true,
+      "full_text": "{\n  \"schema\": \"ising-3.3.2/jw-canonical-binding/v1\",\n  \"raw\": {\n    \"actual_blob\": \"1172d42267ff2ec18c47650af29dcaa76bb91453\",\n    \"bytes\": 20897,\n    \"lines\": 242,\n    \"sha256\": \"69eae802a4a764acfc2a943d44e93ae99988080ecc35d4bed1ba580b8e4cb0a8\"\n  },\n  \"canonical\": {\n    \"computed_blob\": \"e4881fa71ed52272e9f5915725c0378c7983f735\",\n    \"bytes\": 21549,\n    \"lines\": 242,\n    \"sha256\": \"cb5beca3bf7fddca84cc9103e6ccc7f086e9408d7b880383f4d858808748dc20\"\n  },\n  \"scope\": \"Two exact prose replacements for review navigation and historical preservation; all mathematical steps and hypotheses unchanged.\",\n  \"replacements\": [\n    {\n      \"raw_line\": 3,\n      \"from\": \"Research date: 2026-10-08 UTC. Unit Ising 3.3.2. New contribution prepared by branch_energy_audit, with root's contribution to the predictable cutoff formulation, the boundary-safe fixed-scale passage and the joint-window bookkeeping. The actual lower quantile is credited to Ising 3.3.3's LQ theorem; this note transfers it to our existing seed means and sequential cost. Complete non-author review is pending. No second-moment budget, collision-amplitude lower bound or conformal-limit claim is assumed or proved.\",\n      \"to\": \"Research date: 2026-10-08 UTC. Unit Ising 3.3.2. New contribution prepared by branch_energy_audit, with root's contribution to the predictable cutoff formulation, the boundary-safe fixed-scale passage and the joint-window bookkeeping. The actual lower quantile is credited to Ising 3.3.3's LQ theorem; this note transfers it to our existing seed means and sequential cost. At author freeze complete non-author review was pending. Frontier_intake subsequently froze a complete independent raw review; see the [complete non-author review and canonical binding](review-joint-collision-mass-and-cost-window.md) and [batch50 source index](../input/batch50-source-index.json). No second-moment budget, collision-amplitude lower bound or conformal-limit claim is assumed or proved.\",\n      \"reason\": \"Preserve historical pending stage and distinct author/reviewer roles; add navigation.\"\n    },\n    {\n      \"raw_line\": 242,\n      \"from\": \"branch_energy_audit previously authored or coauthored VC, CK, SMV, DS and SB, so these rereads do not constitute additional non-author reviews of those works. At this new author freeze the complete manuscript exists in memory only. No new numerical test, finite-graph search, current-count truncation, local-file modification, remote write, publication, ref change or Forum action has been performed for it. Complete non-author review and any later immutable preservation are separate actions. All older frozen manuscripts and other units remain unchanged.\",\n      \"to\": \"branch_energy_audit previously authored or coauthored VC, CK, SMV, DS and SB, so these rereads do not constitute additional non-author reviews of those works. At this new author freeze the complete manuscript exists in memory only. No new numerical test, finite-graph search, current-count truncation, local-file modification, remote write, publication, ref change or Forum action has been performed for it. Complete non-author review and any later immutable preservation are separate actions. All older frozen manuscripts and other units remain unchanged. Subsequently the exact raw was saved as actual blob 1172d42267ff2ec18c47650af29dcaa76bb91453, 20897 UTF-8 bytes /242 LF, SHA-256 69eae802a4a764acfc2a943d44e93ae99988080ecc35d4bed1ba580b8e4cb0a8, with complete readback at 2026-10-08 07:52:07 UTC. Root then read all 242 lines as the disclosed contributor. These later preservation and reading actions do not change the original freeze history.\",\n      \"reason\": \"Append actual later preservation and contributor full-read record; retain original historical statement.\"\n    }\n  ],\n  \"verification\": {\n    \"forward_equal\": true,\n    \"inverse_equal\": true,\n    \"changed_lines\": [\n      3,\n      242\n    ],\n    \"display_blocks\": 20,\n    \"display_blocks_byte_identical\": true,\n    \"tags\": 20,\n    \"tag_sequence_byte_identical\": true,\n    \"terminal_lf\": true,\n    \"cr_count\": 0\n  },\n  \"root_full_raw_read\": {\n    \"actual_blob\": \"1172d42267ff2ec18c47650af29dcaa76bb91453\",\n    \"fresh_ranges\": [\n      [\n        1,\n        82\n      ],\n      [\n        83,\n        163\n      ],\n      [\n        164,\n        242\n      ]\n    ],\n    \"all_242_lines_read\": true,\n    \"completed_utc\": \"2026-10-08 08:00:21 UTC\",\n    \"role\": \"root is a substantive coauthor of pre-budget formulation, fixedR boundary passage and joint-window bookkeeping; this is contributor-side full reading\"\n  },\n  \"planned_paths\": {\n    \"main\": \"work/joint-collision-mass-and-cost-window.md\",\n    \"review\": \"work/review-joint-collision-mass-and-cost-window.md\",\n    \"source_index\": \"input/batch50-source-index.json\"\n  }\n}\n",
+      "actual_readback": {
+        "completed_utc": "2026-10-08 08:00:23 UTC",
+        "all_full_text_equal": true,
+        "canonical": "e4881fa71ed52272e9f5915725c0378c7983f735",
+        "map": "f05b304acc16ba0355b26d596077d0e94742a4cc"
+      }
+    },
+    "root_raw_read": {
+      "actual_blob": "1172d42267ff2ec18c47650af29dcaa76bb91453",
+      "fresh_ranges": [
+        [
+          1,
+          82
+        ],
+        [
+          83,
+          163
+        ],
+        [
+          164,
+          242
+        ]
+      ],
+      "all_242_lines_read": true,
+      "completed_utc": "2026-10-08 08:00:21 UTC",
+      "role": "root is a substantive coauthor of pre-budget formulation, fixedR boundary passage and joint-window bookkeeping; this is contributor-side full reading"
+    }
+  },
+  "independent_review": {
+    "final": {
+      "bytes": 30853,
+      "lines": 157,
+      "sha256": "25343ac4b6e3ebab8429ef6472df93823aa7b645de5d3de2146b8e6414c97523",
+      "git_blob_sha": "7e41a1ca56b3d8ad9320b6466dbb451edd14e9bc",
+      "actual": true,
+      "path": "work/review-joint-collision-mass-and-cost-window.md",
+      "actual_preservation_completed_utc": "2026-10-08 08:02:23 UTC"
+    },
+    "raw_prefix": {
+      "bytes": 26131,
+      "lines": 135,
+      "sha256": "517b240ef53008f31110a957f3b710e79e54aae85de4808f977e77e413590bb2",
+      "git_blob_sha": "be391203631e6b1d57fef9a5f8b0584d3b32ef28",
+      "actual": false,
+      "actual_separate_object": false,
+      "full_text": "# Complete non-author review of the joint collision-conditioned window\n\nResearch date: 2026-10-08 UTC. Unit Ising 3.3.2. Reviewer: frontier_intake. This is a complete mathematical review of the exact JW author manuscript identified below. The new JW authors are branch_energy_audit and root. Root contributed the predictable pre-budget formulation, threshold-safe fixed-scale passage and joint-window bookkeeping, so root's checks are author-side. I did not propose or develop the JW proof, did not precheck its candidate before the author freeze, and supplied no mathematical amendment during this review.\n\n**PASS for JW1--JW20 at the exact raw author object. No necessary mathematical or scope correction was found.** The theorem gives one common positive-probability susceptibility-scale window for total mass, total-odd mass, both specified conditional means and the deduplicated predictable cost, under the unchanged original self-source collision-conditioned law and its compatible residue extension. It does not prove a normalized second-moment upper budget, remove the collision probability, or close the original field-limit problem.\n\n## 1. Frozen object, source identities and actual reading\n\nThe actual JW raw object is 1172d42267ff2ec18c47650af29dcaa76bb91453: 20,897 UTF-8 bytes /242 literal LF, SHA-256 69eae802a4a764acfc2a943d44e93ae99988080ecc35d4bed1ba580b8e4cb0a8. I fetched the actual object only after the author confirmed successful preservation and full readback at 2026-10-08 07:52:07 UTC. I read every line in ranges 1--125 and 126--242. All 20 complete displayed blocks and tags JW1--JW20 were covered. The complete text, byte count, LF count, SHA-256 and independently computed Git-blob identity agree with the supplied freeze.\n\nThe following five exact upstream bodies were rebound by their full repository paths at public commit d186c1416c8d4e45e91b3ba1ee0595b9aba3c2bf. P333 means research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3 and P332 means research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2. The path-returned contents and identities were compared with the complete actual blobs or previously retained exact caches; every full string and recomputed digest matched. I did not independently fetch the author's complete 3,899-entry tree, and do not re-label its tree check as my own.\n\n| Source and exact path | Actual Git blob | UTF-8 bytes / LF | SHA-256 |\n|---|---|---:|---|\n| LQ, P333/work/collision-mass-laplace-quantile.md | 90b84607033aa38d92a7aed10fe3130232645c5f | 19739 / 267 | c4d0c3a670f17bfffa4f6e2510fb8722faae00c046cfd7a0300cea42836eda17 |\n| LQ review, P333/work/review-collision-mass-laplace-quantile.md | be7baf8942a0b6113d9387d9d46cff6cb630d3c7 | 36900 / 359 | 43c2d3b22161a1675a043ecd0bab198b9192c3342672f6103ade6542a7bf1967 |\n| VC, P332/work/predictable-vacuum-seed-cost.md | efe7657d54822b4c6b62abf35a541e13fc6df355 | 21238 / 240 | b25e9d59f8174442aa67a749ce837d54cc6cef7ea163aa6e17e8aea8a58e75cd |\n| SX, P332/work/schwartz-self-source-mass-budget.md | 037aa29e1b389c023648ee979052c218202579df | 23559 / 295 | f6e73ec51864c476da38e4ecebfd0e9b6f6e7d1153d4b43567c47463be198cff |\n| SMV, P332/work/seed-mean-variance-and-cloud-covariance.md | 9d80a942209825a94d220fdd08b539d8ab62752d | 26507 / 320 | af832b39fdc728d14af72ea154b7355084e924f6aa9278265feaf2077ccf50d3 |\n\nLQ's main 1--267 and complete review 1--359 were freshly read in full. The former was read as the proof, the latter as a separate reconstruction and source-scope record, not as a substitute for the proof. VC 1--240 and SX 1--295 were also freshly reread completely, using retained exact complete strings subsequently rebound to the above paths. SMV was freshly reread in the necessary range 132--288, including its original conditional law, definitions, positive-cell quotients, residual partition and fixed-scale bounds; my earlier complete SMV review remains retained. This is not a claim of a new full SMV reread.\n\nMy prior work includes the scalar/Gram input to CK, finite checks and later complete review of VC, earlier WX/WQ/SO authorship, the disclosed isolated proposal checks and subsequent full review of SX, the complete SMV review, and authorship of the later RC bridge. Those are not additional independent certifications of the upstream material. The new JW proof does not require my later RC bridge, the cactus theorem, a special clearing-family certificate, or a new sixth-degree sign. No proof here depends on rank or priority among units.\n\nThe earlier CL, fourth-clock, SC, HP, DS, FM, SG and full-current-exhaustion proof chains are retained at their recorded source depths. I reconstructed their precise interfaces as used inside the freshly read LQ and SX proofs; I did not freshly fetch every historical primary manuscript or external paper. In particular LQ's review's separate DLQ and Ding--Song--Sun primary readings are that reviewer's readings, not new primary readings by me. The fourth-clock input remains fourth order, and the two-visit scalar input is not promoted to an arbitrary multi-visit or event-association theorem.\n\n## 2. JW1--JW4: the unchanged original experiment\n\nFor a fixed sufficiently large real R, the nonnegative Schwartz lattice source has finite deterministic total weight W_R. A positive continuum core contains lattice points and supplies D_R>=2 sum f_R(z)^4>0. The ordered tuple weight sums to one because its two pair contractions are V_R^2. The two currents have the original paired parity sources. Source cancellation never deletes a physical marked occurrence from the event E4.\n\nConsequently the conditioning probability is exactly delta_R=D_R/(2V_R^2). All-four-coincident tuples retain their marked root, including when the root is isolated and both source sets are empty. The component K is the complete positive-union component containing the four physical marks, not an odd-only component. Its total-odd incident vertex set is contained in K, so 0<=O_R<=M_R<=W_R. No color is selected for O_R.\n\nThe residue lift is an extension sampled compatibly with the original total-current categories. Given the charge-zero stopping record alpha, including queried zero edges, CK supplies a deterministic edge-deleted graph, mandatory core and independent optional seed activations, independent of the residual double-vacuum total-support representation. The mandatory singleton remains in the all-coincident case. This is the exact conditional representation adopted through VC/SX/SMV, not a replacement of the original sourced colors by vacuum colors.\n\nThe two variables mu_R and nu_R are conditional expectations of the SAME original mass on the alpha and (alpha,T) sigma-fields. The sequential cost is computed from the residual support exploration on this same extension. Hence all five variables in JW4 can be intersected as events in one probability space. Equality in law of only five unrelated marginals would not suffice; the compatible record construction supplies the stronger joint setting actually needed.\n\n## 3. JW5--JW9: the predictable exclusion really avoids overshoot\n\nConsider the finite abstract filtration independently of current theory. Since m_i is measurable before X_i and the filtration is increasing, every m_j with j<=i is measurable in F_(i-1). Thus A_i, which INCLUDES the current predicted mean m_i, is F_(i-1)-measurable. Consequently I_i=1{A_i<=y} is a legitimate predictable multiplier.\n\nAll m_i are nonnegative. The indices whose positive means are retained form an initial segment. Before a first crossing, the cumulative retained mean is at most y; at and after that crossing no further positive mean is retained. Zero increments do not alter this argument. Therefore Z_y=sum I_i m_i<=y pathwise. This statement would fail for a rule which retained the increment first causing the predictable sum to exceed y. The manuscript uses exactly the correct excluded-crossing rule.\n\nFinite summation, integrability and conditional expectation give E Y_y=sum E[I_i E(X_i|F_(i-1))]=E Z_y<=y. On {A_n<=y}, every prefix A_i<=y, so Y_y=M. Thus x P(M>=x,A_n<=y)<=E Y_y<=y for x>0. Subtracting this event from {M>=x} proves the second inequality in JW7. No independence, bounded jump, optional-stopping theorem or square moment is hidden here.\n\nIf y=0, every retained m_i vanishes. The corresponding nonnegative increment satisfies E(I_i X_i)=0 and hence contributes zero almost surely. The same inequality follows. If n=0 or all increments vanish, the conclusion is also valid. The statement conditional on an initial sigma-field follows by the same finite tower argument; deterministic x,y are sufficient for every use in JW.\n\nFor any integrable nonnegative M and a sub-sigma-field H, E[M 1{E(M|H)<=y}]=E[E(M|H)1{E(M|H)<=y}]<=y. Markov then gives JW8, again including possible atoms at x or y. Combining this with JW7 for three lower failures gives JW9 with y=px/6: their union has probability at most 3p/6=p/2. Independence between the three costs or means is irrelevant.\n\nThis is an elementary probability device applied to an already proved current filtration. It is not being credited as a new general stopping principle. More importantly, it gives a joint lower-tail transfer only in the presence of the independently established lower mass quantile. It provides no upper second-moment control by itself.\n\n## 4. JW10: exact finite exploration on the actual residual graph\n\nFix a positive-probability finite alpha and sample its complete seed set before any residual reveal. Placing alpha and T in F_0 is legitimate because the residual vacuum kernel is independent of optional activations conditional on alpha. Placing the complete unrevealed K or all residual current data in F_0 would not be legitimate; the manuscript explicitly excludes that different filtration.\n\nIn the residual free graph H_alpha, exposing a full component includes zero counts on all crossing edges in both auxiliary vacuum colors. Product current weights then leave exactly a fresh independent vacuum pair on the induced vertex complement. Repeating after disjoint reveals proves the conditional factorization at every finite exploration step. Summing internal integer-count records leaves the same law for the complete support record used by the cost. No positive association or arbitrary domain stochastic comparison is needed.\n\nFor an uncovered seed t_i, singleton switching on the exact remaining graph D_i gives P(t_i connected to z)=G_Di(t_i,z)^2. Weighting by the unchanged nonnegative observer yields m_i=sum_z g_z G_Di(t_i,z)^2=E(X_i|F_(i-1)). A covered seed has X_i=m_i=0. Distinct residual components are counted only at their first encountered seed, so their masses sum to M_g(K). The seed list may be padded to the finite graph's deterministic vertex count.\n\nThe INITIAL H_alpha deletes queried edges while retaining its vertices. Later D_i are induced vertex complements of that initial graph. All queried edges, including those found to have zero current, must remain deleted. Restoring queried zero edges would change the free Ising covariance and hence m_i even though the observed support had no such edge. Conversely replacing the residual partition by the original single K would merge components whose separate revelation defines the cost. JW makes neither substitution.\n\nThe complete final record can determine the realized finite exploration without being available at time zero in its filtration. This distinction removes a potential conditioning error: reconstructability of A from a final sample does not imply that the final sample was conditioned on when computing its predictable increments. Repeated physical marks, an isolated mandatory seed, no optional seeds, zero observer weights, covered seeds and disconnected residual components all fit this same finite argument.\n\nIt follows on the full original conditioned extension, after averaging over alpha and T, that JW7 applies to (M_g,A_g) and E A_g=E M_g. No fresh assumption about a vacuum law outside an infinite random component is introduced at this stage.\n\n## 5. JW11--JW14: reconstructed LQ quantile input\n\nI reconstructed the LQ mechanism directly from its complete main text. For each induced present domain U, D and the rooted q_z use the same restricted nonnegative source in all four slots. Let Q_g be minus the true vacuum-deletion generator and Phi_g=sum_z g_z F_z q_z, with g<=a_0 f. The exact component-clearing identities are D-E_wD'=2T_w, q_z-E_wq'_z=2T_w^[z], E_w(F_z-F'_z)=F_w G(z,w), and sum_z f_z T_w^[z]=T_w. These are raw unnormalized contractions; no mixed-deficit denominator is inserted.\n\nThe retained localization gives F_z q_z<=2T_z<=4F_z q_z. The scalar identity behind the upper side is 2T_z=4F_zq_z-6 E_z(V-V')^2, with the square inside expectation. The lower side has its own source-to-target argument. For repeated physical b,c,d,z, the number of b,c,d occurrences in z's component is 1 or 3 by boundary parity, giving N=1+2 1{all four connected}. Adding the az source has target {a,z}, which contains that added source set; complete-component factorization and GKS compare each failure probability through G_az(U minus C)/G_az(U)<=1. Coincidences do not invalidate either step. Zero normalizers can be handled in raw form or by finite positive-coupling continuity.\n\nThe retained finite fourth-clock theorem gives q_z(U')<=q_z(U) on a genuine deleted domain, including repeated labels after source restriction; GKS gives the same for F_z. Deleted roots contribute zero. This is a fourth-order normalized clock result, not the previously qualified general-order cumulant assertion. Thus Delta F and Delta q are nonnegative.\n\nExpanding the product loss as F Delta q+q Delta F-Delta F Delta q and discarding only the nonnegative cross-loss yields two upper contributions. The first is at most 2a_0F_* sum_w g_w T_w =a_0F_* Q_gD<=4a_0F_*Phi_g. The second is at most a_0F_* sum_z g_z q_z F_z=a_0F_*Phi_g. Accordingly Phi_g<=Q_gD<=4Phi_g and 0<=Q_gPhi_g<=5a_0F_*Phi_g on every descendant, with one initial deterministic potential bound. The evolving Phi is retained.\n\nThe finite Markov semigroup P_t is positive. Applying IT to the last inequality gives (P_tPhi)' >=-c_g P_tPhi and hence P_tPhi>=e^(-c_gt)Phi. Integrating the lower generator action on D gives D-P_tD >=Phi(1-e^(-c_gt))/c_g. This does not apply the generally nonpositive operator Q_g to an arbitrary inequality.\n\nComplete-current deletion and the original marked partition cancellation identify P_tD/D with E_Qhat exp(-tM_g). Independent query clocks act only in this auxiliary proof; they do not change the original endpoint or current-pair law. Taking s=eta r_g and t=-log(eta)/c_g in 1-e^(-tM)<=ts+1{M>s} yields precisely the positive bracket 1-eta+eta log eta. Differentiation at t=0 also gives r_g<=E M_g<=4r_g. A zero r_g gives only the trivial zero lower bound; the proof never divides by it.\n\nFor the critical application, source and observer tails are summable at fixed R and all physical tuples retain finite parity sources. Complete-record TV and the positive limiting D_R pass the finite Laplace inequality. The constants may use the common global bound F_*<=C_f chi_R rather than convergence of finite-volume maximizing sites. The limiting probability inequality is derived from the limiting Laplace transform, so its original LQ passage avoids threshold atoms as claimed.\n\nI also reconstructed the SX/LQ initial-scale estimates. Exact lattice cubes of side 2 floor(rR/4)+1, centered at a nearest integer vector to Rz_0, tile Z3 and lie in a fixed positive core at their central cell for all sufficiently large real R. Their Schwartz envelope coefficients have a uniformly summable tail. Positive-cone fourth-root Minkowski and integer translation invariance compare D(f_R) and D(psi_R). The triangular overlap window of a cube dominates its indicator divided by 8; covariance Cauchy--Schwarz bounds every translated-box potential by its centered one. Fixed dilation then gives the global C_f chi_R bound, without translation invariance in a deleted random domain.\n\nFor z in the central cube, an oriented octant of displacements gives F_psi(z)>=chi_k/8>=c_f chi_R. Positivity of the fourth kernel gives F_f>=mF_psi and q_f>=m^3q_psi. Thus Phi_psi>=c_f chi_R D_R and Phi_f>=mPhi_psi. These estimates concern the original f-source experiment, not endpoints conditioned into the core. LQ therefore supplies a positive mass lower quantile uniformly over all sufficiently large real R.\n\nSX's full six-direction nonbacktracking kernel has total coefficient 121. Pairing reflected displacements cancels the linear Taylor term and gives the pointwise O(R^-2 H_R) envelope. Its original-law envelope mean and the before-E4 weighted exploration tail yield E(M-121O)_+^2<=C_f((1+log R)^2+chi_R/R)=o(chi_R^2), using the retained non-strict susceptibility lower bound. The auxiliary joining denominator in that exploration is not substituted for delta_R. These are exactly JW13's hypotheses at their proved Schwartz scope.\n\nOn a mass event M>=c chi_R, outside the vanishing square-error event, O>=c chi_R/242. An ordinary first-moment upper cutoff for M then gives LQ27 and JW14. This is a lower quantile plus a first-moment tail argument; no hidden bound on E M^2 is used. I adopt the independent LQ result with the source depths disclosed above, not merely its review's PASS label.\n\n## 6. JW15--JW16: fixed-R joint passage with all threshold atoms\n\nFix R before any outer exhaustion. The full marked category record, compatible residue lift and stopping data form a common countable union of finite records. The sampled tuple lies in a summable mixture of physical four-tuples. Source normalization and D_(R,n)->D_R>0 preserve conditional TV at this fixed R. This is compatible with delta_R tending to zero later; no R-uniform normalization lower bound is required here.\n\nOn a fixed finite record, alpha, T and the complete residual components meeting T are reconstructed from the support after removing every queried edge. All of those components remain inside the finite original K: every original crossing count is zero, and deleting edges cannot create a crossing. The number of seed steps is finite on that record, and the ambient seed order does not depend on the growing outer box.\n\nAt each active step the deleted edges and already removed vertex set are fixed finite sets. Free covariances on that fixed remaining graph converge along genuine increasing outer boxes. For a noncompact source, the drift's tail is bounded by sum_(z outside J) f_R(z), because 0<=G_D(t,z)^2<=1, uniformly in the box and in the deleted graph. Passing finite J and then its tail proves convergence of the full bubble. Thus A_(R,n)(omega)->A_R(omega) record by record. The mass converges there as well; a fixed finite K is eventually entirely present.\n\nRecord TV plus these pointwise coefficients implies joint weak convergence of (M_(R,n),A_(R,n)): test a bounded continuous function, restrict to a finite family of records, pass its finitely many values and probabilities, and make the complementary probability uniformly small. This proof does not require uniform integrability of A, A squared, or a stopped random sum. On impossible finite-box records one may define coefficient values arbitrarily until the fixed record and its neighborhood are present; that does not change the convergence or any law.\n\nFor the closed-threshold target E={M>=x,A<=y}, take 0<epsilon<x and the OPEN set G_epsilon={M>x-epsilon,A<y+epsilon}. Then E is contained in G_epsilon. Portmanteau has the needed direction P(G_epsilon)<=liminf_n P_n(G_epsilon). Each finite probability is bounded above by (y+epsilon)/(x-epsilon), since G_epsilon is contained in the corresponding weak-inequality event to which JW7 applies. Hence P(E)<=(y+epsilon)/(x-epsilon), and epsilon down to zero gives JW16.\n\nThis argument works even if either variable has an atom at the requested threshold, and for y=0. It does not assert direct convergence of the closed event, or incorrectly reverse the open-set inequality. Only a finite-dimensional weak law is passed; no infinite conditional exterior-current sampler or optional-stopping theorem is postulated.\n\n## 7. JW17: the actual limiting conditional means and first cost moment\n\nOn the limiting extended law, M is bounded by W_R, so mu=E(M|alpha) and nu=E(M|alpha,T) are ordinary bounded conditional expectations. Their JW8 bounds follow directly without any limit passage. To identify them with the previously defined SMV variables, take a positive-probability limiting cell: its finite-box probabilities converge by TV; its mass numerators converge by bounded mass and finite-record truncation; their ratio therefore converges. The alpha-only quotient sums the T coordinate. Cells of zero limiting probability do not need a chosen vacuum kernel or pointwise version.\n\nThe predictable cost's first moment requires a separate argument, since A need not be bounded by W_R. In every finite box the weighted covariance trace gives Lambda<=W_R and M<=W_R. The proved VC estimate gives E A_n^2<=2E M_n^2+4E(Lambda mu)<=6W_R^2. Countable-atom Fatou gives the same finite bound for the limit. On the complement of a finite record family, Cauchy--Schwarz bounds the first cost moment by sqrt(6)W_R times the square root of its probability. TV and pointwise cost convergence thus pass the first expectation.\n\nConsequently E A_R=E M_R, while the tower property gives E mu_R=E nu_R=E M_R. SX's global mean upper bound gives the common C_M chi_R bound in JW17. The 6W_R^2 estimate is used only for first-power UI here; the manuscript neither infers square UI from it nor needs the later stronger RC exponential argument. Holding R fixed is essential, since W_R grows with R and this estimate alone is not a susceptibility-scale second-moment budget.\n\nThe definitions of the two means and the cost use the same source, same tuple assignment, same stopping-record lift and same residual graph. No reweighting of alpha, no replacement by a pair-vacuum law and no source-excluding observation window is introduced when averaging.\n\n## 8. JW18--JW20: exact common-window bookkeeping\n\nLet E_0={b chi_R<=O_R<=M_R<=B chi_R}, with probability at least q and 0<q<=1. Its mass is at least b chi_R. With ell=bq/12, each lower failure {E_0 and Y<=ell chi_R}, for Y=A,mu,nu, has probability at most ell/b=q/12 by JW16 or JW8. Their union costs at most q/4. This use of the BASE event is important: it is contained in the required high-mass event, so the three probability bounds can all be subtracted from the same event.\n\nTake H=max(B,12C_M/q). Each of those same three variables has mean at most C_M chi_R. The union of their upper failures {Y>H chi_R} therefore has probability at most 3C_M/H<=q/4 by Markov, without a second moment or conditional independence. Subtracting both unions from E_0 leaves probability at least q/2.\n\nOn that retained event, O and M already lie between b chi_R and B chi_R, while A,mu,nu are strictly above ell chi_R and at most H chi_R. Since ell=bq/12<b<=B<=H, it is contained in JW4. Thus JW19 proves the displayed simultaneous conclusion with p_f=q/2. The use of strict lower bounds in the intermediate event only strengthens the final weak lower bounds. All constants depend on the fixed source and retained critical inputs, not on sufficiently large real R.\n\nNo independence of O, M, either conditional mean and A is invoked. In particular, one does not intersect five positive marginal quantiles without controlling their overlap; the failure estimates are explicitly charged against one initial event. This is the substantive bookkeeping behind the common window.\n\nThe compatible extension can be sampled after the original record. Extend its conditional kernel arbitrarily off E4 if necessary. Then Q_R(E4 intersect E)=delta_R Qhat_R(E) for every event of that extension, exactly as in JW20. The unconditioned lower probability supplied by this theorem is (q/2)delta_R, not a uniform positive amplitude. No auxiliary joined-source denominator appears in that identity.\n\n## 9. Scope, corrections and freeze\n\nThe new conclusion advances the conditional lower-quantile interface for these exact self-source quantities. It removes a second-moment premise that was one sufficient route to the lower quantile; it does not prove the stronger second-moment estimate. A positive-probability compact window and a controlled first moment permit rare large values with an uncontrolled square moment. The mass, predictable-cost, conditional-mean and residual-covariance budgets therefore remain open in the precise senses stated in JW.\n\nThe theorem does not make an actual residual graph cactus, prove a general clearing sign, supply a native single-color component or energy event, or control the original three-pin prediction remainder. Total-odd vertices may lie in cycles or pieces joined through even total-current support. Nor does a conditional current-mass event establish fixed-power spin-field normalization, mixed-moment convergence, non-Gaussianity, OS/clustering, or full conformal covariance.\n\nNo new numerical replay, graph enumeration, current-count cutoff, simulation, broad literature search, local-file modification, remote blob creation, tree/commit/ref change or Forum message was performed in this review. The proof was checked analytically at the exact source depths above. Existing frozen manuscripts and other units were not modified.\n\nAt this review freeze the complete report is held as one in-memory string. It has not been remotely saved. No final canonical is being presumed or pre-certified; a later actual canonical and complete reversible map must be read and bound separately. Any narrowly authorized preservation would require its own actual full readback. My disclosed earlier upstream contributions do not turn root's or branch's JW author-side checks into independent reviews.\n\n**PASS for all JW1--JW20 at actual raw 1172d42267ff2ec18c47650af29dcaa76bb91453, with the original law, all-real fixed-source scope, source-reading qualifications and remaining gaps stated above. No necessary correction identified.**\n"
+    },
+    "root_final_read": {
+      "actual_blob": "7e41a1ca56b3d8ad9320b6466dbb451edd14e9bc",
+      "fresh_ranges": [
+        [
+          1,
+          79
+        ],
+        [
+          80,
+          157
+        ]
+      ],
+      "all_157_lines_read": true,
+      "completed_utc": "2026-10-08 08:10:04 UTC",
+      "role": "Root is a substantive JW coauthor; this is contributor-side complete review reading, not another independent review. All root references checked as ownunit JW, not peer AQ/LQ authorship."
+    },
+    "roles": "JW authors branch_energy_audit and own-unit root. New-subject non-author reviewer frontier_intake; prior CK Gram contribution/RC authorship and VC/SX review scopes disclosed. Own root is not peer-unit AQ/LQ root."
+  },
+  "historical_jw_sources": [
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/collision-mass-laplace-quantile.md",
+      "bytes": 19739,
+      "lines": 267,
+      "sha256": "c4d0c3a670f17bfffa4f6e2510fb8722faae00c046cfd7a0300cea42836eda17",
+      "git_blob_sha": "90b84607033aa38d92a7aed10fe3130232645c5f",
+      "commit": "d186c1416c8d4e45e91b3ba1ee0595b9aba3c2bf",
+      "author_fresh_read": "Complete267 LF",
+      "reviewer_fresh_read": "Complete267 LF"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-collision-mass-laplace-quantile.md",
+      "bytes": 36900,
+      "lines": 359,
+      "sha256": "43c2d3b22161a1675a043ecd0bab198b9192c3342672f6103ade6542a7bf1967",
+      "git_blob_sha": "be7baf8942a0b6113d9387d9d46cff6cb630d3c7",
+      "commit": "d186c1416c8d4e45e91b3ba1ee0595b9aba3c2bf",
+      "author_fresh_read": "Complete359 LF",
+      "reviewer_fresh_read": "Complete359 LF"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/predictable-vacuum-seed-cost.md",
+      "git_blob_sha": "efe7657d54822b4c6b62abf35a541e13fc6df355",
+      "bytes": 21238,
+      "lines": 240,
+      "sha256": "b25e9d59f8174442aa67a749ce837d54cc6cef7ea163aa6e17e8aea8a58e75cd",
+      "author_fresh_read": "Complete240 LF",
+      "reviewer_fresh_read": "Complete240 LF",
+      "commit": "d186c1416c8d4e45e91b3ba1ee0595b9aba3c2bf"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/schwartz-self-source-mass-budget.md",
+      "git_blob_sha": "037aa29e1b389c023648ee979052c218202579df",
+      "bytes": 23559,
+      "lines": 295,
+      "sha256": "f6e73ec51864c476da38e4ecebfd0e9b6f6e7d1153d4b43567c47463be198cff",
+      "author_fresh_read": "Complete295 LF",
+      "reviewer_fresh_read": "Complete295 LF",
+      "commit": "d186c1416c8d4e45e91b3ba1ee0595b9aba3c2bf"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/seed-mean-variance-and-cloud-covariance.md",
+      "git_blob_sha": "9d80a942209825a94d220fdd08b539d8ab62752d",
+      "bytes": 26507,
+      "lines": 320,
+      "sha256": "af832b39fdc728d14af72ea154b7355084e924f6aa9278265feaf2077ccf50d3",
+      "author_fresh_read": "Complete320 LF",
+      "reviewer_fresh_read": "132--288 fresh; prior complete review retained, not a new complete reading",
+      "commit": "d186c1416c8d4e45e91b3ba1ee0595b9aba3c2bf"
+    }
+  ],
+  "root_lq_reading": {
+    "main": {
+      "actual_blob": "90b84607033aa38d92a7aed10fe3130232645c5f",
+      "fresh_ranges": [
+        [
+          1,
+          94
+        ],
+        [
+          95,
+          184
+        ],
+        [
+          185,
+          267
+        ]
+      ],
+      "completed_utc": "2026-10-08 07:54:20 UTC",
+      "all_267_lines_read": true,
+      "scope": "New peer LQ main complete, finite Laplace potential and all-real Schwartz/odd window; not every external ancestor reread"
+    },
+    "review": {
+      "actual_blob": "be7baf8942a0b6113d9387d9d46cff6cb630d3c7",
+      "fresh_ranges": [
+        [
+          1,
+          120
+        ],
+        [
+          121,
+          240
+        ],
+        [
+          241,
+          359
+        ]
+      ],
+      "completed_utc": "2026-10-08 07:55:57 UTC",
+      "all_359_lines_read": true,
+      "role": "root peer-proof/source-scope assessment; own SX coauthor disclosed, no authorship in peer LQ",
+      "scope": "Complete finite normalized fourth-clock, physical repeated-label localization, evolving product potential, original marked semigroup, fixedR and all-real Schwartz/total-odd window; earlier external primary proofs not all freshly read"
+    }
+  },
+  "post_freeze_aq_intake": {
+    "intake": {
+      "bytes": 11862,
+      "lines": 62,
+      "sha256": "d3d271f728f89eb8041fcc64f2f21ad54a3c769d194ba0351273fbb5c2f70941",
+      "git_blob_sha": "93769a1928e8b370ebc7f9884dce46c928da5a7c",
+      "actual": true,
+      "path": "input/batch50-intake-adaptive-quantile.md",
+      "actual_preservation_completed_utc": "2026-10-08 08:09:55 UTC"
+    },
+    "main": {
+      "bytes": 24063,
+      "lines": 235,
+      "sha256": "2a831961e21d78a60d7145313b41c90cf14284ca371c5574cd68d7391c67c603",
+      "git_blob_sha": "60132ef4354a7453d6f62e27ce63f871c7e51ea9",
+      "path_binding": {
+        "commit": "93994021add6ea450d79efb8bfeec0472d722618",
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/adaptive-bubble-quantiles-and-local-total-parity.md",
+        "whole_text_equal": true,
+        "git_blob_sha": "60132ef4354a7453d6f62e27ce63f871c7e51ea9"
+      }
+    },
+    "review": {
+      "bytes": 36567,
+      "lines": 305,
+      "sha256": "178db9d10ed97fa9c8c994110e7e3347324fcc55036ebf4955e95cfab6ab17bc",
+      "git_blob_sha": "1ac60eb18bd32caa2583a4f3a5144579eda5fe7a",
+      "path_binding": {
+        "commit": "93994021add6ea450d79efb8bfeec0472d722618",
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-adaptive-bubble-quantiles-and-local-total-parity.md",
+        "whole_text_equal": true,
+        "git_blob_sha": "1ac60eb18bd32caa2583a4f3a5144579eda5fe7a"
+      }
+    },
+    "root_reading": {
+      "main": {
+        "actual_blob": "60132ef4354a7453d6f62e27ce63f871c7e51ea9",
+        "fresh_ranges": [
+          [
+            1,
+            118
+          ],
+          [
+            119,
+            235
+          ]
+        ],
+        "all_235_lines_read": true,
+        "completed_utc": "2026-10-08 08:11:15 UTC",
+        "scope": "Peer AQ complete proof. Own root is not peer root and supplied no AQ input. Original scalar bubble/cost/local-total-odd limits, no operator/native upgrade."
+      },
+      "review": {
+        "actual_blob": "1ac60eb18bd32caa2583a4f3a5144579eda5fe7a",
+        "fresh_ranges": [
+          [
+            1,
+            102
+          ],
+          [
+            103,
+            204
+          ],
+          [
+            205,
+            305
+          ]
+        ],
+        "all_305_lines_read": true,
+        "completed_utc": "2026-10-08 08:20:14 UTC",
+        "scope": "Complete peer AQ proof reconstruction and source-reading boundary. Own root is distinct from peer author-root; no new all-ancestor primary audit."
+      },
+      "intake": {
+        "actual_blob": "93769a1928e8b370ebc7f9884dce46c928da5a7c",
+        "all_62_lines_read": true,
+        "completed_utc": "2026-10-08 08:21:08 UTC",
+        "scope": "Root full bounded AQ/JW comparison and four role-scope corrections read; different unit-local root identities kept separate."
+      }
+    },
+    "reader": "frontier_intake; complete main235/review305 freshly read, retained recent VC/SX/JW/LQ reads; no new whole CK/AB/OC/external-primary audit.",
+    "scope": "Parallel pre-budget/mass-cost theorem credited. AQ adds uniform-root O(sqrt chi) scalar bubble, distinct seeded residual-component count and localized total-odd occupation. JW adds both actual conditional means to a single window. No operator, native, p2, delta-floor or priority upgrade.",
+    "draft_role_correction": {
+      "schema": "ising-3.3.2/aq-intake-draft-role-correction/v1",
+      "previous_draft": {
+        "bytes": 11277,
+        "lines": 62,
+        "sha256": "c195accb0682c4c2e9958377baa9325b680672fddaa77777661139c3e12eeb74",
+        "git_blob_sha": "3532058514e525b54da5c0488d17dc30ecd9421b",
+        "actual_remote_object": false
+      },
+      "actual_intake": {
+        "bytes": 11862,
+        "lines": 62,
+        "sha256": "d3d271f728f89eb8041fcc64f2f21ad54a3c769d194ba0351273fbb5c2f70941",
+        "git_blob_sha": "93769a1928e8b370ebc7f9884dce46c928da5a7c",
+        "actual": true
+      },
+      "replacements": [
+        {
+          "from": "Root contributes to both developments, and their other named authors and separate reviewers retain their recorded roles.",
+          "to": "The label root is local to each unit's session: Ising 3.3.2's root contributes to JW, while Ising 3.3.3's different root contributes to AQ/LQ. Equal labels do not identify one author or merge their credits. Our Ising 3.3.2 root supplied no mathematical input to AQ's authors; each manuscript's other named authors and separate reviewers retain their recorded roles."
+        },
+        {
+          "from": "A neutral account is parallel development of the same elementary transfer, with root's substantive contribution disclosed in both manuscripts.",
+          "to": "A neutral account is parallel development of the same elementary transfer, with each unit's own root separately disclosed as an author-side contributor to its respective manuscript; these are different session identities."
+        },
+        {
+          "from": "Root is a disclosed substantive contributor to both developments; no priority is inferred.",
+          "to": "Each unit's own root is a separately disclosed author-side contributor to its respective development; the identical label does not merge their identities or credits. Ising 3.3.2's root supplied no mathematical input to AQ's authors. No priority is inferred."
+        },
+        {
+          "from": "In that paragraph, 'independently records' means a separate manuscript and proof record, not an assertion of authorship independence from the shared root contributor.",
+          "to": "In that paragraph, 'independently records' means a separate manuscript and proof record; it does not assert a shared root contributor. Each root label must be read within its own unit/session, and no cross-unit authorship link follows from the matching string."
+        }
+      ],
+      "raw_lines": [
+        3,
+        26,
+        56,
+        58
+      ],
+      "forward_inverse_equal": true,
+      "mathematical_changes": false,
+      "scope": "Four prose corrections before preservation of the actual intake: identical root labels in different unit sessions do not identify one contributor. Previous draft only reconstructed, never saved; no peer manuscript or frozen JW text changed."
+    },
+    "frozen_jw_proof_and_review_unchanged": true
+  },
+  "verification": {
+    "display_blocks": 20,
+    "tags": "JW1--JW20",
+    "changed_raw_lines": [
+      3,
+      242
+    ],
+    "full_forward_inverse_equal": true,
+    "all_math_blocks_equal": true,
+    "review_prefix_preserved": true,
+    "new_numerical_execution": false,
+    "scope": "Generic predictable and conditional-mean budget inequalities; actual finite/current limiting kernels; atom-safe thresholds; same-event five-variable window with explicit constants."
+  },
+  "original_goal": "OPEN. Original critical source law, all-real R and delta_R=D_R/(2V_R^2) retained. Conditional positive quantiles closed; stronger p2 budgets and unconditioned amplitude/native/full-field goal open.",
+  "publication_boundary": "Actual immutable object preservation differs from later tree/commit/ref publication. Full research and subsequent handoff readback will be separately recorded after actual writes."
+}

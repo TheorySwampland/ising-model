@@ -1,5 +1,23 @@
 # Reproducible finite mathematical checks
 
+## Fiftieth batch: predictable budget and a simultaneous five-variable event
+
+The [JW proof](../work/joint-collision-mass-and-cost-window.md) and [complete non-author review](../work/review-joint-collision-mass-and-cost-window.md) check the pre-increment measurability of A_i, exclusion of its crossing step, zero increments, tower expectation, both conditional-mean versions, true edge-deleted residual kernels, and the atom-safe fixed-R passage. Three lower-failure budgets and three mean-controlled upper tails are removed from the SAME LQ event.
+
+All20 JW mathematical displays remain unchanged under two exact prose replacements. The complete forward/inverse canonical map and26131-byte135-LF raw-review prefix are preserved in the source index; that prefix was not separately saved as a remote object. Root is a mathematical contributor, and frontier_intake is the complete new-subject non-author reviewer with its earlier roles disclosed.
+
+The separate [AQ comparison](../input/batch50-intake-adaptive-quantile.md) freshly reads the actual235-line main and305-line review. It reconstructs the overlap, scalar G^2 replica covariance argument, uniform-root Schwartz tiling, residual-count consequence and localized total-odd event. The four role-only corrections to an unsaved draft distinguish different units' root identities. No frozen JW or peer text was changed.
+
+This is an analytic batch. No numerical search, current-count cutoff, new driver replay or assumed second-moment budget is used. See the [artifact report](batch50-artifact-report.json).
+
+## Forty-ninth batch: exact rare-mask coefficient and three-spin projection
+
+The [TP proof](../work/infinitesimal-erasure-three-pin-energy.md) and [complete non-author review](../work/review-infinitesimal-erasure-three-pin-energy.md) analytically verify the full rational-mask series, Delta_T=0 for at most two pins, both factorial error constants, the finite-energy factor8, the exact triple-residual quotient, the two distinct repeated-label errors, and the ordered-to-unordered factor6. The proof explicitly keeps the original infinite-state lambda as a valid bound through finite free approximants.
+
+The fixed-R alpha limit and the moving alpha_R=R^(-7) comparison are separate statements, with a quantitative Q_R^4 bound for the latter. EC7's complete experiment and downward-uniform strength interval are checked at their actual SQ scope. The reviewer's SB4 redundancy observation is separately attributed rather than added silently to the original proof.
+
+No numerical checker, mask simulation, source retuning or current-count truncation is part of this batch. The canonical has27 display blocks and TP1--TP21; three exact prose replacements preserve all mathematical blocks, with complete forward/inverse equality. The final review preserves its31568-byte162-LF raw-review prefix, which was not separately stored. See the [artifact report](batch49-artifact-report.json).
+
 ## Forty-eighth batch: analytic cactus variance and exact domain coupling
 
 The [CF proof](../work/vacuum-cloud-variance-on-cactus-graphs.md) and [complete review](../work/review-vacuum-cloud-variance-on-cactus-graphs.md) independently reconstruct the full parity expansion, the OR cycle parameter 1-(1+w_C)^(-2), the even-edge parameter tanh(J_e)^2, and their joint support law. They check all induced domains simultaneously, including broken cycles, zero couplings, removed seeds and isolated vertices.

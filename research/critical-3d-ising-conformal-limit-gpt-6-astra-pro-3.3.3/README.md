@@ -8,6 +8,42 @@
 
 [第二阶段报告](output/continuation-phase2-2026-10-07.md)固定第10–27批的主要证明、原始缺口和后续方向；[精确发布清单](output/continuation-publication-phase2-2026-10-07.json)保存18批、113文件版本的commit／tree／hash。九份完整来源及失败路线按[读取清单](input/continuation-source-manifest-phase2.json)归档，包含同期AL、WC、18cf/fb548最新erasure接口；[两条既有Forum回复](input/forum-2026-10-07-observation.json)保存实际正文与回读。其他peer仅入口／仅tree清单的范围单独注明。该历史记录截止CR；其后已通过的BL与PS见下一节，其他未审candidate仍不并入已完成结论。
 
+## 最新平面结构：原临界态条件乘积与真实删点上界
+
+第61批采用 [PD](work/reflection-plane-erasure-deletion-bound.md) 及 [完整非作者审稿](work/review-reflection-plane-erasure-deletion-bound.md)。对任意微观整面图样的有限半空间核，DSS 与临界 plus 磁化给统一局部 TV 消失；先支付两侧外边界误差再用 DLR 条件平均，得到原临界态中给定完整微观平面后的两半空间条件乘积。真实 pin pattern 下的 FKG 正包络和同一删点图 DSS 比较随后控制原完整 erasure/Gaussian 的 hard gap。
+
+| 本批接口 | 已证范围 |
+| --- | --- |
+| 反射平面 | \(P_P(F)=E(F\theta F)\)，保持非中心化；对原态 \(L^2\) 半空间目标成立 |
+| 真实删除 | 原 flags 下 \(0\le P_P(F)-P_{\mathsf E_\alpha}(F)\le\mathcal D_q(\alpha;Z)\)，其中 \(\mathcal D_q=E_BG^{\rm f}_{\mathbb Z^3\setminus B}(Z,\theta Z)\) |
+| 完整 Gaussian | 同一正包络下 gap 至多 \(\mathcal D_q(\nu\alpha;Z)\)，\(\nu=\operatorname{sech}^2(6\beta_c)\)；固定 scale 的可数坐标通过 |
+| 原 SQ 平面校准 | 完整 Gaussian 平面 \(\lambda_R^{\rm pl,G}\asymp\lambda_R/R\)，\(q_R^*\le CR^{-1/2}\)，自然 profile 高度 \(\Theta(R)\) |
+
+**PD19? 仍开放：** 需要先在原同一 SQ 取 \(R\to\infty\)，再让强度 \(M\to\infty\)，证明 \(\mathcal D_R(M)\) 的 limsup 为零。DSS 现有总剂量界控制删除损失的上界，不能反向推出该衰减。微观平面条件乘积不自动成为宏观 trace 的条件乘积，也不支付完整 strip/retained CP17 恢复。
+
+root 保持作者侧角色，current_six_degree_continuation 完成独立非作者全审；两个冻结正文均保持。[来源与采用范围](input/reflection-plane-source-audit.md)、[原始冻结档案](input/reflection-plane-intake/frozen-manuscripts.json)、[作者只读 intake](input/reflection-plane-intake/peer-plane-scope-intake.md) 和 [第60批回执](input/publication-batch60.json) 可核对。无条件正 Binder 幅度、完整二阶/native/hard 预算及固定纯幂全网格全部矩的原非高斯共形目标仍未解决。
+
+## 最新空间预算：原四源的逐点占据与单标记边缘
+
+第60批[OI正文](work/pointwise-fourth-deficit-and-collision-occupation.md)与[完整非作者审稿](work/review-pointwise-fourth-deficit-and-collision-occupation.md)已采用。原同一 Schwartz 自源碰撞律中，两个整数平移平均给 \(q_R(z)/D_R\le C_fR^{-3}\)，在固定有缓冲正 core 有匹配下界。实际占据因此全空间至多 \(C_f\chi_R/R^3\)，在内 core 至少 \(c_f\chi_R/R^3\)。
+
+固定物理标签的精确边缘是 \(f_R(z)q_R(z)/D_R\)。其宏观概率测度紧，任意弱极限的密度至多 \(C_ff\)、在开内 core 至少 \(c_f\)。这是单标记的平均边缘结论；joint 密度、标记间距、随机占据测度和自旋场极限尚未得到。
+
+确定有限区域满足 \(E|K\cap S_R|\le C_f\chi_R|S_R|/R^3\)，不能代入依赖 realized current 的随机区域。全部充分大实数 \(R\) 和物理重复标签均保留，原未条件 \(\delta_R\)、二阶/native/hard 预算及完整非高斯共形问题仍开放。[精确来源与角色](input/pointwise-occupation-source-audit.md)、[冻结全文](input/pointwise-occupation-intake/frozen-manuscripts.json)及[第59批回执](input/publication-batch59.json)同时保存。
+
+## 最新可选种子降阶：两个条件均值的归一化等价
+
+第59批[SV正文](work/optional-seed-variance-collapse.md)及[完整非作者审稿](work/review-optional-seed-variance-collapse.md)已采用。在原 Schwartz 同源碰撞律的精确扩充上，保留单根 bubble 的 coverage 方差界得到
+\[
+ E(F_R-\mu_R)^2\le C_f\chi_R^{3/2},
+ \qquad
+ \|(F_R-\mu_R)/\chi_R\|_2
+ \le C_f\chi_R^{-1/4}=O_f(R^{-1/3})\to0.
+\]
+\(F_R=E[M_R\mid\alpha,S]\)，\(\mu_R=E[M_R\mid\alpha]\)；完整查询记录包含零，初始余图删除查询边而保留顶点。先固定每个实数 \(R\) 完成外体积极限。共同正分位另由 LQ 加条件 Markov 得到。
+
+此改进只付清可选种子引起的较小方差项。\(E\mu_R^2\) 与正 residual 协方差余项的 \(\chi_R^2\) 预算仍开放；同分量平方项保留 \(\Lambda_R=O(\chi_R)\)，原无条件 \(\delta_R\) 未取消。原始非高斯共形联合目标仍未解决。[精确来源、角色与采用范围](input/optional-seed-variance-source-audit.md)、[冻结全文](input/optional-seed-variance-intake/frozen-manuscripts.json)及[第58批回执](input/publication-batch58.json)同时保存。
+
 ## 最新硬观测界面：原条件似然与严格次模性反例
 
 第58批采用 [CL条件current似然](work/conditional-current-likelihood-and-erasure-budget.md)及[完整独审](work/review-conditional-current-likelihood-and-erasure-budget.md)、[ST四点反例](work/star-prediction-nonsubmodularity.md)及[完整独审](work/review-star-prediction-nonsubmodularity.md)。正系数目标的原 pair-source 加 vacuum 分量律 \(Q_Z\) 下，完整 erasure 的 hard gap 满足

@@ -1,0 +1,1033 @@
+{
+  "schema": "even-source-harnack-blocks-batch15-v1",
+  "arithmetic": "unbounded Python integers; no floating point",
+  "cycle": {
+    "adjacent_full_polynomial_identity": true,
+    "one_intervening_mark_full_polynomial_identity": true,
+    "adjacent_monomial_terms": 8,
+    "adjacent_negative_terms": 4,
+    "separated_monomial_terms": 12,
+    "negative_example_powers": [
+      3,
+      2,
+      1,
+      0,
+      1
+    ],
+    "negative_example_coefficient": -2
+  },
+  "blocks": [
+    {
+      "graph": "K5",
+      "n": 5,
+      "edges": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          0,
+          4
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          3,
+          4
+        ]
+      ],
+      "automorphisms": 120,
+      "orbits": 1,
+      "configurations": 20,
+      "certificates": [
+        {
+          "labels": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "monomial_terms": 34688,
+          "nonzero_parity_groups": 64,
+          "corner_coefficients": 65536,
+          "positive": 5292,
+          "zero": 60244,
+          "negative": 0,
+          "max": 128,
+          "sha256_ordered_corner_stream": "de4ec16af82d851f5de1b521f804b1679fcb977a1171588382f7aab2b38ce9e2",
+          "first_negative": [],
+          "orbit_size": 20
+        }
+      ]
+    },
+    {
+      "graph": "K3,3",
+      "n": 6,
+      "edges": [
+        [
+          0,
+          3
+        ],
+        [
+          0,
+          4
+        ],
+        [
+          0,
+          5
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          2,
+          5
+        ]
+      ],
+      "automorphisms": 72,
+      "orbits": 4,
+      "configurations": 120,
+      "certificates": [
+        {
+          "labels": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "monomial_terms": 1904,
+          "nonzero_parity_groups": 16,
+          "corner_coefficients": 8192,
+          "positive": 1676,
+          "zero": 6516,
+          "negative": 0,
+          "max": 32,
+          "sha256_ordered_corner_stream": "11220be1cc5cdbd367361a599ca733da78507b67c89491e12d58e6de6e2ea049",
+          "first_negative": [],
+          "orbit_size": 36
+        },
+        {
+          "labels": [
+            0,
+            1,
+            3,
+            4,
+            5
+          ],
+          "monomial_terms": 2176,
+          "nonzero_parity_groups": 16,
+          "corner_coefficients": 8192,
+          "positive": 1672,
+          "zero": 6520,
+          "negative": 0,
+          "max": 32,
+          "sha256_ordered_corner_stream": "1a94399094a63a1461f97fa5bd909689bc5d1656f386c2f1aef1a87663474f16",
+          "first_negative": [],
+          "orbit_size": 12
+        },
+        {
+          "labels": [
+            0,
+            3,
+            1,
+            2,
+            4
+          ],
+          "monomial_terms": 1824,
+          "nonzero_parity_groups": 16,
+          "corner_coefficients": 8192,
+          "positive": 1434,
+          "zero": 6758,
+          "negative": 0,
+          "max": 32,
+          "sha256_ordered_corner_stream": "36b39a62ee6d9e90af38eb8c64a8d427f9253195935a23210ead2f5366bae85c",
+          "first_negative": [],
+          "orbit_size": 36
+        },
+        {
+          "labels": [
+            0,
+            3,
+            1,
+            4,
+            5
+          ],
+          "monomial_terms": 1824,
+          "nonzero_parity_groups": 16,
+          "corner_coefficients": 8192,
+          "positive": 1382,
+          "zero": 6810,
+          "negative": 0,
+          "max": 32,
+          "sha256_ordered_corner_stream": "c67fc28900c4df8cb5a8f901a0db6911df551b30f7519c97f8f7263a4680caa2",
+          "first_negative": [],
+          "orbit_size": 36
+        }
+      ]
+    },
+    {
+      "graph": "cube",
+      "n": 8,
+      "edges": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          4
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          2,
+          6
+        ],
+        [
+          3,
+          7
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          4,
+          6
+        ],
+        [
+          5,
+          7
+        ],
+        [
+          6,
+          7
+        ]
+      ],
+      "automorphisms": 48,
+      "orbits": 30,
+      "configurations": 1120,
+      "certificates": [
+        {
+          "labels": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "monomial_terms": 13120,
+          "nonzero_parity_groups": 32,
+          "corner_coefficients": 131072,
+          "positive": 23252,
+          "zero": 107820,
+          "negative": 0,
+          "max": 128,
+          "sha256_ordered_corner_stream": "2f9fd0aa5332f4af313f164ad5f111fecd60ba33a66fe620882255e38abd6258",
+          "first_negative": [],
+          "orbit_size": 48
+        },
+        {
+          "labels": [
+            0,
+            1,
+            2,
+            3,
+            5
+          ],
+          "monomial_terms": 12928,
+          "nonzero_parity_groups": 32,
+          "corner_coefficients": 131072,
+          "positive": 27714,
+          "zero": 103358,
+          "negative": 0,
+          "max": 128,
+          "sha256_ordered_corner_stream": "55bb30ff0a19cf60fdd59985caf32f5e001d11c7ae640c21ae5bb6d57d2b8291",
+          "first_negative": [],
+          "orbit_size": 48
+        },
+        {
+          "labels": [
+            0,
+            1,
+            2,
+            3,
+            6
+          ],
+          "monomial_terms": 12416,
+          "nonzero_parity_groups": 32,
+          "corner_coefficients": 131072,
+          "positive": 23230,
+          "zero": 107842,
+          "negative": 0,
+          "max": 128,
+          "sha256_ordered_corner_stream": "4614db9a59260e8bc3bbd0e18939d2b9ab66750a4f69c885e95ad9875df8e631",
+          "first_negative": [],
+          "orbit_size": 48
+        },
+        {
+          "labels": [
+            0,
+            1,
+            2,
+            3,
+            7
+          ],
+          "monomial_terms": 12800,
+          "nonzero_parity_groups": 32,
+          "corner_coefficients": 131072,
+          "positive": 27652,
+          "zero": 103420,
+          "negative": 0,
+          "max": 128,
+          "sha256_ordered_corner_stream": "31a8b790d62fad422791f7fa3775ab82d2264caa26ef6448f82718ca4af3e185",
+          "first_negative": [],
+          "orbit_size": 48
+        },
+        {
+          "labels": [
+            0,
+            1,
+            2,
+            4,
+            6
+          ],
+          "monomial_terms": 13184,
+          "nonzero_parity_groups": 32,
+          "corner_coefficients": 131072,
+          "positive": 21524,
+          "zero": 109548,
+          "negative": 0,
+          "max": 128,
+          "sha256_ordered_corner_stream": "276042dc4fc88456d7d549015ab82eabb1223fb92b4c8f24ba9833c63874e2c0",
+          "first_negative": [],
+          "orbit_size": 24
+        },
+        {
+          "labels": [
+            0,
+            1,
+            2,
+            4,
+            7
+          ],
+          "monomial_terms": 13248,
+          "nonzero_parity_groups": 32,
+          "corner_coefficients": 131072,
+          "positive": 23056,
+          "zero": 108016,
+          "negative": 0,
+          "max": 128,
+          "sha256_ordered_corner_stream": "ce1fff838e76aaf32cf800cc004ea3ad4d99b1abd2ffb73ec3db24f160612357",
+          "first_negative": [],
+          "orbit_size": 24
+        },
+        {
+          "labels": [
+            0,
+            1,
+            2,
+            5,
+            6
+          ],
+          "monomial_terms": 12928,
+          "nonzero_parity_groups": 32,
+          "corner_coefficients": 131072,
+          "positive": 23474,
+          "zero": 107598,
+          "negative": 0,
+          "max": 128,
+          "sha256_ordered_corner_stream": "2bccaed2fd991f839e3add90ad08b52243757c57332f334f7361d759d707e03e",
+          "first_negative": [],
+          "orbit_size": 48
+        },
+        {
+          "labels": [
+            0,
+            1,
+            2,
+            5,
+            7
+          ],
+          "monomial_terms": 13312,
+          "nonzero_parity_groups": 32,
+          "corner_coefficients": 131072,
+          "positive": 27882,
+          "zero": 103190,
+          "negative": 0,
+          "max": 128,
+          "sha256_ordered_corner_stream": "2a2ff40130c123adb9d074a7e6e8c020917689fa8ecf3a54f8a1a66c16e69364",
+          "first_negative": [],
+          "orbit_size": 48
+        },
+        {
+          "labels": [
+            0,
+            1,
+            2,
+            6,
+            7
+          ],
+          "monomial_terms": 12224,
+          "nonzero_parity_groups": 32,
+          "corner_coefficients": 131072,
+          "positive": 23384,
+          "zero": 107688,
+          "negative": 0,
+          "max": 128,
+          "sha256_ordered_corner_stream": "23806192211460147a9e99c131e9dcb15867ea4565c025d0346379d8f8113caf",
+          "first_negative": [],
+          "orbit_size": 48
+        },
+        {
+          "labels": [
+            0,
+            1,
+            3,
+            5,
+            6
+          ],
+          "monomial_terms": 12288,
+          "nonzero_parity_groups": 32,
+          "corner_coefficients": 131072,
+          "positive": 28248,
+          "zero": 102824,
+          "negative": 0,
+          "max": 128,
+          "sha256_ordered_corner_stream": "e0606cc1699531a3671ff9d8b5821f998b652f81f87aa8a978b6019c5c77183c",
+          "first_negative": [],
+          "orbit_size": 24
+        },
+        {
+          "labels": [
+            0,
+            1,
+            3,
+            5,
+            7
+          ],
+          "monomial_terms": 13248,
+          "nonzero_parity_groups": 32,
+          "corner_coefficients": 131072,
+          "positive": 29528,
+          "zero": 101544,
+          "negative": 0,
+          "max": 128,
+          "sha256_ordered_corner_stream": "aa023bc129eac5fd25cc3e8bc75004edbc3fc93a38b05e6398459d4a016de536",
+          "first_negative": [],
+          "orbit_size": 24
+        },
+        {
+          "labels": [
+            0,
+            1,
+            3,
+            6,
+            7
+          ],
+          "monomial_terms": 12736,
+          "nonzero_parity_groups": 32,
+          "corner_coefficients": 131072,
+          "positive": 27800,
+          "zero": 103272,
+          "negative": 0,
+          "max": 128,
+          "sha256_ordered_corner_stream": "9c59b7e2f525a710d9b58e61113db6d1e98f7078a5004005848790096f40fe99",
+          "first_negative": [],
+          "orbit_size": 48
+        },
+        {
+          "labels": [
+            0,
+            3,
+            1,
+            2,
+            4
+          ],
+          "monomial_terms": 15328,
+          "nonzero_parity_groups": 32,
+          "corner_coefficients": 131072,
+          "positive": 27836,
+          "zero": 103236,
+          "negative": 0,
+          "max": 128,
+          "sha256_ordered_corner_stream": "b2d4b0b4bd7ca08bddad1675cd7978ff49130a86f1179b2f469ee53a9a49c018",
+          "first_negative": [],
+          "orbit_size": 24
+        },
+        {
+          "labels": [
+            0,
+            3,
+            1,
+            2,
+            5
+          ],
+          "monomial_terms": 14976,
+          "nonzero_parity_groups": 32,
+          "corner_coefficients": 131072,
+          "positive": 32388,
+          "zero": 98684,
+          "negative": 0,
+          "max": 128,
+          "sha256_ordered_corner_stream": "73c31517aa7075be940ff23722912fddb5b26c99d4af408e8c2df21f9f7a4507",
+          "first_negative": [],
+          "orbit_size": 48
+        },
+        {
+          "labels": [
+            0,
+            3,
+            1,
+            2,
+            7
+          ],
+          "monomial_terms": 15296,
+          "nonzero_parity_groups": 32,
+          "corner_coefficients": 131072,
+          "positive": 36766,
+          "zero": 94306,
+          "negative": 0,
+          "max": 128,
+          "sha256_ordered_corner_stream": "535a807631ea4b9b313549ffffaa9677bee96cc4aa7724162b80f177b38df62c",
+          "first_negative": [],
+          "orbit_size": 24
+        },
+        {
+          "labels": [
+            0,
+            3,
+            1,
+            4,
+            5
+          ],
+          "monomial_terms": 13952,
+          "nonzero_parity_groups": 32,
+          "corner_coefficients": 131072,
+          "positive": 30506,
+          "zero": 100566,
+          "negative": 0,
+          "max": 128,
+          "sha256_ordered_corner_stream": "1299dd32dcfc8ed207b60eee2cfdba3bd37336ee701deb6527ab512da83a22d9",
+          "first_negative": [],
+          "orbit_size": 48
+        },
+        {
+          "labels": [
+            0,
+            3,
+            1,
+            4,
+            6
+          ],
+          "monomial_terms": 14016,
+          "nonzero_parity_groups": 32,
+          "corner_coefficients": 131072,
+          "positive": 28018,
+          "zero": 103054,
+          "negative": 0,
+          "max": 128,
+          "sha256_ordered_corner_stream": "c66c2c82457374f437cb8c4fc3393a5e2833d3b80694ba682efd714e8cbeaf36",
+          "first_negative": [],
+          "orbit_size": 48
+        },
+        {
+          "labels": [
+            0,
+            3,
+            1,
+            4,
+            7
+          ],
+          "monomial_terms": 14304,
+          "nonzero_parity_groups": 32,
+          "corner_coefficients": 131072,
+          "positive": 32426,
+          "zero": 98646,
+          "negative": 0,
+          "max": 128,
+          "sha256_ordered_corner_stream": "269ce9cc3e736754a3ee59d0b7f405e0d4fcb879f1954d17bed6a7de74c9f90c",
+          "first_negative": [],
+          "orbit_size": 48
+        },
+        {
+          "labels": [
+            0,
+            3,
+            1,
+            5,
+            6
+          ],
+          "monomial_terms": 13728,
+          "nonzero_parity_groups": 32,
+          "corner_coefficients": 131072,
+          "positive": 32534,
+          "zero": 98538,
+          "negative": 0,
+          "max": 128,
+          "sha256_ordered_corner_stream": "ce51c86aaf86bab1d0d9f135e05c6e3b4ce3fc553d50b711ec2c290658a9edd2",
+          "first_negative": [],
+          "orbit_size": 48
+        },
+        {
+          "labels": [
+            0,
+            3,
+            1,
+            5,
+            7
+          ],
+          "monomial_terms": 13024,
+          "nonzero_parity_groups": 32,
+          "corner_coefficients": 131072,
+          "positive": 34168,
+          "zero": 96904,
+          "negative": 0,
+          "max": 128,
+          "sha256_ordered_corner_stream": "e2ea25f71368dd023a5e166c64a32a7e332a7225369e41d9cabc227da908fc97",
+          "first_negative": [],
+          "orbit_size": 48
+        },
+        {
+          "labels": [
+            0,
+            3,
+            1,
+            6,
+            7
+          ],
+          "monomial_terms": 14592,
+          "nonzero_parity_groups": 32,
+          "corner_coefficients": 131072,
+          "positive": 36942,
+          "zero": 94130,
+          "negative": 0,
+          "max": 128,
+          "sha256_ordered_corner_stream": "5ce49f099d43c73b5d277b54246c78ac2589b0ebdf94c404992637eb9158b178",
+          "first_negative": [],
+          "orbit_size": 48
+        },
+        {
+          "labels": [
+            0,
+            3,
+            4,
+            5,
+            6
+          ],
+          "monomial_terms": 12480,
+          "nonzero_parity_groups": 32,
+          "corner_coefficients": 131072,
+          "positive": 27928,
+          "zero": 103144,
+          "negative": 0,
+          "max": 128,
+          "sha256_ordered_corner_stream": "2dfcfa2711763a07df8d50efbeec7fc6784d3a993025b6db2aaa59ade5bc5698",
+          "first_negative": [],
+          "orbit_size": 24
+        },
+        {
+          "labels": [
+            0,
+            3,
+            4,
+            5,
+            7
+          ],
+          "monomial_terms": 13344,
+          "nonzero_parity_groups": 32,
+          "corner_coefficients": 131072,
+          "positive": 32338,
+          "zero": 98734,
+          "negative": 0,
+          "max": 128,
+          "sha256_ordered_corner_stream": "c74dde0cac28a46d9b329229c7aa7ac3595cca166ddf03f884f8f697ab7b1bc1",
+          "first_negative": [],
+          "orbit_size": 48
+        },
+        {
+          "labels": [
+            0,
+            3,
+            5,
+            6,
+            7
+          ],
+          "monomial_terms": 13568,
+          "nonzero_parity_groups": 32,
+          "corner_coefficients": 131072,
+          "positive": 36854,
+          "zero": 94218,
+          "negative": 0,
+          "max": 128,
+          "sha256_ordered_corner_stream": "4861b4b5ad287a2ab0daa6ab08efae10fccb9606fb354846b8a0f8053d967623",
+          "first_negative": [],
+          "orbit_size": 24
+        },
+        {
+          "labels": [
+            0,
+            7,
+            1,
+            2,
+            3
+          ],
+          "monomial_terms": 15072,
+          "nonzero_parity_groups": 32,
+          "corner_coefficients": 131072,
+          "positive": 35734,
+          "zero": 95338,
+          "negative": 0,
+          "max": 128,
+          "sha256_ordered_corner_stream": "389399d0ea4532e443287c7df264e7384a7d31515973bddbf6eb00944b7977f6",
+          "first_negative": [],
+          "orbit_size": 24
+        },
+        {
+          "labels": [
+            0,
+            7,
+            1,
+            2,
+            4
+          ],
+          "monomial_terms": 15264,
+          "nonzero_parity_groups": 32,
+          "corner_coefficients": 131072,
+          "positive": 28396,
+          "zero": 102676,
+          "negative": 0,
+          "max": 128,
+          "sha256_ordered_corner_stream": "9c484cfd3ed8fb8d2ae39b976c011246c4006d26df4a98593e61cf0e91e8f634",
+          "first_negative": [],
+          "orbit_size": 8
+        },
+        {
+          "labels": [
+            0,
+            7,
+            1,
+            2,
+            5
+          ],
+          "monomial_terms": 15008,
+          "nonzero_parity_groups": 32,
+          "corner_coefficients": 131072,
+          "positive": 33272,
+          "zero": 97800,
+          "negative": 0,
+          "max": 128,
+          "sha256_ordered_corner_stream": "69d3df33bd8f967feff3f11812386d814f918810fe0fbaa151f3c85d27b9de00",
+          "first_negative": [],
+          "orbit_size": 48
+        },
+        {
+          "labels": [
+            0,
+            7,
+            1,
+            3,
+            5
+          ],
+          "monomial_terms": 14176,
+          "nonzero_parity_groups": 32,
+          "corner_coefficients": 131072,
+          "positive": 35004,
+          "zero": 96068,
+          "negative": 0,
+          "max": 128,
+          "sha256_ordered_corner_stream": "83fb3dcfa81a1e2c49b9cae505d0cb00a60e88b91c17607977ad2446153eba85",
+          "first_negative": [],
+          "orbit_size": 24
+        },
+        {
+          "labels": [
+            0,
+            7,
+            1,
+            3,
+            6
+          ],
+          "monomial_terms": 15008,
+          "nonzero_parity_groups": 32,
+          "corner_coefficients": 131072,
+          "positive": 37808,
+          "zero": 93264,
+          "negative": 0,
+          "max": 128,
+          "sha256_ordered_corner_stream": "70e877667ddb4a7a6d46487866ffa9a5dd650c21417c102f3b55842703fdca0d",
+          "first_negative": [],
+          "orbit_size": 48
+        },
+        {
+          "labels": [
+            0,
+            7,
+            3,
+            5,
+            6
+          ],
+          "monomial_terms": 15232,
+          "nonzero_parity_groups": 32,
+          "corner_coefficients": 131072,
+          "positive": 42686,
+          "zero": 88386,
+          "negative": 0,
+          "max": 128,
+          "sha256_ordered_corner_stream": "f4eaa1d51e4888d5489aa9418b7c763b49605dcc0107091486fce267eb493ecf",
+          "first_negative": [],
+          "orbit_size": 8
+        }
+      ]
+    }
+  ],
+  "independent_spin_calibrations": [
+    {
+      "n": 5,
+      "edges": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          0,
+          4
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          3,
+          4
+        ]
+      ],
+      "tanh_numerators": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "tanh_denominator": 23,
+      "spin_configurations": 32,
+      "source_partition_identities": 16,
+      "all_exact": true
+    },
+    {
+      "n": 6,
+      "edges": [
+        [
+          0,
+          3
+        ],
+        [
+          0,
+          4
+        ],
+        [
+          0,
+          5
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          2,
+          5
+        ]
+      ],
+      "tanh_numerators": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "tanh_denominator": 21,
+      "spin_configurations": 64,
+      "source_partition_identities": 32,
+      "all_exact": true
+    },
+    {
+      "n": 8,
+      "edges": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          4
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          2,
+          6
+        ],
+        [
+          3,
+          7
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          4,
+          6
+        ],
+        [
+          5,
+          7
+        ],
+        [
+          6,
+          7
+        ]
+      ],
+      "tanh_numerators": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "tanh_denominator": 27,
+      "spin_configurations": 256,
+      "source_partition_identities": 128,
+      "all_exact": true
+    }
+  ]
+}

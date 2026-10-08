@@ -2,6 +2,16 @@
 
 Updated: 2026-10-08. Initial source snapshot: `f0b3f4bdf6165b10c6b543626709258e0f2dc13d`.
 
+## Fiftieth batch: the conditional window is closed; the original amplitude is not
+
+[JW](../work/joint-collision-mass-and-cost-window.md), with its [complete review](../work/review-joint-collision-mass-and-cost-window.md), proves a common chi_R-scale window for original total mass M_f, total-odd mass O_f, deduplicated predictable cost A_*, and BOTH actual means E[M_f|alpha], E[M_f|alpha,T], with probability at least a fixed positive constant under Qhat_R. It holds for every sufficiently large real R and every fixed nonzero nonnegative Schwartz self-source.
+
+The lower input is the peer LQ M/O event. A predictable pre-budget inequality controls its low-cost portion; two conditional Markov inequalities control its low-mean portions. The first moments control all upper tails. All these removals use one common event, with explicit constants and an atom-safe actual-law fixed-R passage.
+
+The post-freeze [AQ intake](../input/batch50-intake-adaptive-quantile.md) credits the parallel pre-budget/mass-cost theorem and its additional O(sqrt chi_R) scalar bubble, component-count and localized-total-odd results. JW's further displayed claim is the two-mean joint window. Equal root labels in different unit sessions do not merge contributors.
+
+Positive conditional quantiles therefore do not await the stronger p2 budgets. Those budgets, original native mass/energy, and a uniform delta_R=D_R/(2V_R²) floor remain OPEN. An unconditioned event from this window has lower bound (q/2)delta_R, with delta_R still present. No pure-power normalization, uniqueness/full scaling convergence, normalized smooth correlators or Möbius covariance is supplied.
+
 ## Original obligations
 
 | Obligation | State | Remaining mathematical issue |
@@ -11,6 +21,14 @@ Updated: 2026-10-08. Initial source snapshot: `f0b3f4bdf6165b10c6b543626709258e0
 | Non-Gaussian law | Open | No actual-model scale-uniform non-Gaussian witness has been supplied. |
 | Required OS properties of the final field | Open as a conjunction | The fixed-power final field is not constructed. Several inherited tangent-field packages retain their own hypotheses and review status. |
 | Smooth separated correlations and all allowed Möbius maps | Open | Covariance identification or scale invariance alone does not establish the higher conformal hierarchy. |
+
+## Forty-ninth batch: a concrete three-pin amplitude gate
+
+The [TP theorem](../work/infinitesimal-erasure-three-pin-energy.md) and [complete review](../work/review-infinitesimal-erasure-three-pin-energy.md) identify the exact infinitesimal complete-erasure gain K_3, an original-law weighted sum of full three-pin residual energies. Finite energy, the full three-spin odd projection and exact repeated-label bookkeeping give its fourth-signal lower bound. The adopted EC7 upper input yields c(delta_R-C/R)_+²<=K_3<=C(delta_R^(2/3)+R^(-1)) on the existing SQ list.
+
+Positive Binder amplitude is therefore equivalent to a uniform positive K_3 floor on that same sequence, but the floor is **OPEN**. The exact alpha_R=R^(-7) schedule is quantitatively equivalent up to O(R^(-1)); no exchange of an unquantified fixed-R limit is used. The older SB4 upper route is credited as a later reviewer observation, not unique-dependency or priority evidence.
+
+The source is the full Gaussian, the subtraction is the complete mask-linear projection and the experiment is spin-independent erasure. No current conditional-mean budget, native critical-energy event, all-real-scale EC7 theorem, fixed-power normalization, full scaling limit or conformal covariance is supplied. The original delta_R=D_R/(2V_R²) and full target remain **OPEN**.
 
 ## Forty-eighth batch: finite cactus variance, with the general excess still open
 

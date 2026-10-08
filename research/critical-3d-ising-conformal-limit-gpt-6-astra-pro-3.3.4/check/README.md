@@ -240,3 +240,20 @@ Root 全文读取各程序后以 uv run 独跑；前三项输出与冻结 JSON �
 EC 完整 proof、NS 有限与固定源 infinite 传递、QT 全部格点求和／平面迹／profile 质量、EH 有限正场化约均有各自非作者解析复核。EL1–20 及 EL21–22 分开由合适的非参与者审核；新 integration 的 Gaussian/erasure 判据另有限定独审。所有角色按步骤登记，未用作者自检代替独审。
 
 [batch-14-manifest.json](batch-14-manifest.json)绑定本批发表前全部研究文件身份（自身和后续回执除外）、243 份旧基线、六份导航的允许变化及验证范围。UTF-8、控制字符、JSON、Python AST、相对链接、冻结作者／审稿身份和本地／远端完整 leaf 对应均在发表流程核准；不重跑没有具体新风险的旧枚举。
+
+## 第十五批：两个精确校准、解析复核与端口条件修订
+
+| 新程序与结果 | 范围和真正独立复跑 |
+| --- | --- |
+| [even_source_harnack_blocks_batch15.py](even_source_harnack_blocks_batch15.py)、[结果](even_source_harnack_blocks_batch15_result.json) | K5、K3,3和有限cube的35个标签轨道；4,030,464个全耦合整数角点系数，另176个非均匀有理自旋／高温恒等式。native15全文读作者稿、180LF代码和1033LF结果后以uv run独跑，结果字节一致。 |
+| [two_terminal_cell_vacuum_loss_batch15.py](two_terminal_cell_vacuum_loss_batch15.py)、[结果](two_terminal_cell_vacuum_loss_batch15_result.json) | 三张有五个正junction源的单元树图，384个诱导域、7360个kernel恒等式、960个根分区、4801个实际补域方差和对应Γ／Ψ／B。原整数流活动递推与独立quotient percolation分别实现；fusion15全文读取后独跑，字节一致。 |
+
+这两项没有电流计数截断、随机临界拟合或等耦合替代HC所有边变量。有限校准各只作一次作者运行和一次非作者复跑，未为无具体剩余风险的旧批次程序增加重跑。FH的自适应阶乘矩与固定源／完整Gaussian源极限、PC的同序列算子范数、PR的Gaussian平滑替换和RT的锐树递归均由完整解析独审承担。
+
+核心审查见[FH](../work/review-native-first-hit-prediction-cost-batch15.md)、[PC](../work/review-plane-channel-trace-recovery-batch15.md)、[PR](../work/review-plane-finite-test-replacement-batch15.md)、[HC](../work/review-even-source-harnack-blocks-batch15.md)、[TC](../work/review-two-terminal-cell-vacuum-loss-batch15.md)、[RT及TC v3限定补充](../work/review-native-prediction-reverse-tree-batch15.md)和[集成组合](../work/review-batch-15-integration.md)。作者参与的旧QT或自身HC步骤不计为对应新独立复核。
+
+PC不再将独立的迹能量下界称为等价；PR8恢复噪声幅度界所漏的加号；TC先修“严格下界”的措辞，再与RT一道明确“两个端口断连”而非“整个cell不连通”。断开的无源内部片段可以与仍然连通的端口共存。全部版本和纯替换记录入来源索引，最终公式与审核身份逐一绑定。
+
+额外64个五环corner表示核对与1024个六点square-free系数探索保存在来源组件中，明确没有非作者独审，亦非K6全耦合证明。它们不作为HC一般定理或临界振幅证据。
+
+[batch-15-manifest.json](batch-15-manifest.json)绑定新数学快照、273份旧基线与仅六导航的允许变化；校验UTF-8、控制字符、JSON/Python语法、相对链接和版本身份，实际Git完整leaf模式／类型／blob／size保护在发布时另核。自身不作自哈希；实际动作回执另存。
