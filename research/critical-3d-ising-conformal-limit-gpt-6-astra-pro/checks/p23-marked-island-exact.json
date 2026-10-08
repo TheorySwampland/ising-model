@@ -1,0 +1,202 @@
+{
+  "passed": true,
+  "arithmetic": "fractions.Fraction; direct rational spin oracle",
+  "scope": "Two finite connected cubic induced graphs. No old checker import or run; no integer-padding enumeration, infinite critical simulation, finite-box test of infinite-island topology, or asymptotic proof is claimed.",
+  "fixture": [
+    {
+      "name": "cubic_square_with_leaf",
+      "vertices": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          2,
+          1,
+          0
+        ]
+      ],
+      "edges": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          2,
+          4
+        ]
+      ],
+      "t": "3/5",
+      "weights": [
+        "1",
+        "2",
+        "1",
+        "3",
+        "2"
+      ],
+      "four_mark_tuples": 625,
+      "repeated_ab_or_xy_tuples": 225,
+      "strict_defect_half_lower_cases": 417,
+      "strict_defect_upper_cases": 376,
+      "original_parity_trajectories": 100,
+      "distinct_stopped_records": 85,
+      "full_array_query_experiments": 924,
+      "variance": "97021/1765",
+      "delta": "7827890569/9413074441",
+      "first_extinction_mass": "6165620565/9413074441",
+      "second_extinction_mass": "2995252821/9413074441",
+      "cross_wick_mass": "2",
+      "exact_missing_mass": "12660528317/9413074441",
+      "query_variance_loss": "2995252821/9413074441",
+      "original_component_mass_by_depth": {
+        "0": "1155957448968/3322815277673",
+        "1": "1726450060218/3322815277673",
+        "2": "88196/97021"
+      },
+      "checked": [
+        "direct full-parity killed measures against independent rational spin moments",
+        "coefficientwise half-defect sandwich and every repeated mark case",
+        "exact marked missing mass and original query variance loss",
+        "actual-H nonnegative component trial and original cut-mass inequality",
+        "finite entire-component mass bound at retained depths zero, one, two"
+      ],
+      "passed": true
+    },
+    {
+      "name": "cubic_two_by_three_ladder",
+      "vertices": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          2,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          0
+        ],
+        [
+          2,
+          1,
+          0
+        ]
+      ],
+      "edges": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          4,
+          5
+        ]
+      ],
+      "t": "2/5",
+      "weights": [
+        "1",
+        "2",
+        "3",
+        "2",
+        "1",
+        "2"
+      ],
+      "four_mark_tuples": 1296,
+      "repeated_ab_or_xy_tuples": 396,
+      "strict_defect_half_lower_cases": 1152,
+      "strict_defect_upper_cases": 900,
+      "original_parity_trajectories": 576,
+      "distinct_stopped_records": 444,
+      "full_array_query_experiments": 7936,
+      "variance": "4743227/82445",
+      "delta": "14749460946571/22498202373529",
+      "first_extinction_mass": "20352264805980/22498202373529",
+      "second_extinction_mass": "4854781952064/22498202373529",
+      "cross_wick_mass": "2",
+      "exact_missing_mass": "24644139941078/22498202373529",
+      "query_variance_loss": "4854781952064/22498202373529",
+      "original_component_mass_by_depth": {
+        "0": "75538853757381376/370972858937119681",
+        "1": "168055251306882976/370972858937119681",
+        "2": "3259217/4743227"
+      },
+      "checked": [
+        "direct full-parity killed measures against independent rational spin moments",
+        "coefficientwise half-defect sandwich and every repeated mark case",
+        "exact marked missing mass and original query variance loss",
+        "actual-H nonnegative component trial and original cut-mass inequality",
+        "finite entire-component mass bound at retained depths zero, one, two"
+      ],
+      "passed": true
+    }
+  ],
+  "totals": {
+    "four_mark_tuples": 1921,
+    "repeated_ab_or_xy_tuples": 621,
+    "original_parity_trajectories": 676,
+    "distinct_stopped_records": 529,
+    "full_array_query_experiments": 8860
+  }
+}

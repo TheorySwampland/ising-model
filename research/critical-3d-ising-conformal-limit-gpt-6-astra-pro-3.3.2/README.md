@@ -2,7 +2,24 @@
 
 This is an independent research unit for the [complete fixed-lattice target](input/problem.md), initialized on 2026-10-06. The original problem remains unresolved.
 
-## Latest research batch: native tree information and bounded occupation profiles
+## Latest research batch: exact forest Binder identity and natural-plane output constraints
+
+[FB](work/forest-native-projection-binder-identity.md) proves an exact finite-forest identity between original native hard-prediction energy and a mixed fourth cumulant. For the same nonnegative source in all slots, normalized full native information equals the Binder deficit exactly. The proof handles repeated marked singletons, signed targets and disconnected components; the original endpoint law is unchanged.
+
+On the old NT/TB leaf-source tree, FB evaluates the actual deficit and proves a scalar Gaussian limit with all fixed moments. The already known large accessible-boundary potential therefore coexists with Gaussianization and vanishing native information in one fixed finite-coupling, bounded-degree family. This supplies a precise diagnostic for a general potential-only argument, with the critical cubic geometry still a separate requirement.
+
+[PH](work/plane-heavy-source-and-hermite-obstruction.md) constructs the comparable auxiliary source \(w+R\zeta_R1_P\), proves the four-slot quantitative transfer \(\delta'_R\le C_\zeta\delta_R^{1/17}\), and retains the original critical source/current law in every original-law claim. It credits QT's plane calibration and NP's exact discrete-layer method. A bounded plane multiplier in the new coefficients is not by itself a proof of the old DO triangle hypotheses.
+
+Its finite fourth-Hermite lower bound, with the actual covariance-matched Gaussian denominator, is
+\[
+ \chi^2(P_\alpha\Vert Q_\alpha)\ge
+ \frac{\alpha^4}{6(1+\alpha)^4}\sum_iq_i^4.
+\]
+At natural plane precision this makes \(\lambda_R/R^{3/2}\to\infty\) necessary for fixed positive-strength matched-\(\chi^2\) convergence. It does not prove or disprove the original Binder-collapse branch. NP's already proved static deletion moments and Gaussian-reference KL compare different laws and remain compatible.
+
+Read the [FB review](work/review-forest-native-projection-binder-identity.md), [PH review](work/review-plane-heavy-source-and-hermite-obstruction.md), [resumption](input/batch69-resumption.md), [QT/NP intake](input/batch69-plane-source-intake.json) and [exact source index](input/batch69-source-index.json) for proof and source scope. All original goal requirements remain open. The next three-query and higher occupation-moment investigations are separate ongoing work.
+
+## Previous research batch: native tree information and bounded occupation profiles
 
 [TB](work/native-tree-potential-information-calibration.md) gives an exact calibration of the older native attachment potential and positive boundary capacities on the credited NT leaf-source tree. Its original-law attachment potential has a susceptibility-order mean and a fixed positive quantile, while the optimal positive-linear and full nonlinear original-spin prediction are identical and their averaged fraction of variance decays as
 \[

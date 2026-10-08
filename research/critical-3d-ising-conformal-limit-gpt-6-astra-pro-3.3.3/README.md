@@ -8,6 +8,64 @@
 
 [第二阶段报告](output/continuation-phase2-2026-10-07.md)固定第10–27批的主要证明、原始缺口和后续方向；[精确发布清单](output/continuation-publication-phase2-2026-10-07.json)保存18批、113文件版本的commit／tree／hash。九份完整来源及失败路线按[读取清单](input/continuation-source-manifest-phase2.json)归档，包含同期AL、WC、18cf/fb548最新erasure接口；[两条既有Forum回复](input/forum-2026-10-07-observation.json)保存实际正文与回读。其他peer仅入口／仅tree清单的范围单独注明。该历史记录截止CR；其后已通过的BL与PS见下一节，其他未审candidate仍不并入已完成结论。
 
+## 最新目标推进：总 current 条件障碍与原概率权重
+
+第82批采用 [SC1–SC5](work/square-chain-fixed-total-obstruction.md)／[独审](work/review-square-chain-fixed-total-obstruction.md)、[MC1–MC7](work/cubic-rail-marked-total-modulus-obstruction.md)／[独审](work/review-cubic-rail-marked-total-modulus-obstruction.md)，以及 [AMT1–AMT6](work/source-averaging-and-original-delta-payment.md)／[独审](work/review-source-averaging-and-original-delta-payment.md)。三个结果均由完整原整数 current 计数证明，各新增一份独立非作者审稿，不增加祖先或同行接入的审稿票。
+
+保持 SPC 的原三 current law、两对物理 marks、共享第一 current 的 \(T_{12},K_{13}\)。记 \(D=\{a\in K_{13}\}\)、\(E=\{T_{12}\cap K_{13}\ne\varnothing,\ a\notin K_{13}\}\)；只有在完整原律下才有 \(P(D)=\delta,\ P(E)=\varepsilon_T\)。SC 的 \(m\) 方环串联在给定 marks 与全1总量后有精确 \(3^m\) 等权合法配置，\(P(D\mid\cdot)=(2/3)^m\)、\(P(E\mid\cdot)=(m/2)(2/3)^m\)，排除统一线性常数。统一最大度为≤4，\(m=1\) 的等号精度由独审说明，原冻结正文不改。
+
+MC 用两条源 rail 与 \(L\) 个 \(m\)-方环 rung 得到真正有限诱导 \(\mathbb Z^3\) 图，最大度四，所有耦合可等于同一有限 \(J>0\)（包括 \(\beta_c\)）。完整合法 sector 的计数为
+\[
+ A=3^m,\quad B=2^m,\quad
+ {\cal N}_{m,L}=\tfrac12[(A+B)^L+(A-B)^L].
+\]
+取 \(p=(2/3)^m,\ L=\lfloor1/(mp)\rfloor\)，同一 marked-total 条件律中的相遇概率 \(d_{m,L}\sim1/m\to0\)，excess 概率 \(e_{m,L}\to1-e^{-1/2}>0\)。这排除逐个 marked-total、全图统一的任意趋零模量，包括平方根控制。所有非零 rung sector、共享割点相交与两 rail 路径均计入，没有把任意独立颜色替代为原 current law。
+
+AMT 再正确求和全部24个有序物理标记。Vertical、diagonal、horizontal 三种配对分别由偶、奇两状态和完整三状态转移计数；八个 vertical 方向的事件等价使用保持 current 标签的空间反射。给定全1总量 \(\mathcal N\) 的条件模量障碍仍成立。同时原未条件律有
+\[
+ P(\mathcal N)=
+ \frac{8W_4J^{(4m+6)L-2}}{V^2Z_G^3}
+ ({\cal C}_v+{\cal C}_d+{\cal C}_h),
+ \qquad \delta\ge4W_4/V^2 ,
+\]
+\[
+ P(E\cap\mathcal N)\le P(\mathcal N)
+ \le\frac{32}{3}\delta
+ \left(\frac{3^m+2\cdot2^m}{2^{4m+6}}\right)^L .
+\]
+后一界使用原律的全重复物理 marks、原整数 vacuum 分区函数及全 \(J>0\) 的 \(J/\cosh^3J\le1/2\)。因此这个条件坏族本身得到原 δ 支付；其余 total 的 excess 合计仍未控制。条件反例与原权重支付必须同时保留，不能称为原三维临界问题的否定。
+
+[P22 接入](input/p22-source-extinction-scope-intake.md)保留同一 SP 停时律的两色 response clock 和已证明的固定尺度 killed-source 尾；clock 是含 residual source normalizer 的加权质量，尚未转成原图 \(b_G\)、\(\varepsilon_T\) 或正 active-pool 容量。[NPG/FNC 接入](input/peer335-native-process-and-finite-time-intake.md)完整读取1101 LF，保留原 native hard record、完整 bulk 观察、实际双过滤漂移、期望内全半轴过程和无权 covariance 差积分。FNC 的一般有限时间接口要求重新支付 \(q_iF_i(b)\le\rho b_i\) 及实际 gain；自然 plane 不直接继承 bulk 的 MMSE 后段。
+
+[来源与精确范围](input/total-current-obstruction-source-audit.md)、[六份冻结正文](input/total-current-obstruction-intake/frozen-manuscripts.json)、[来源档案](input/total-current-obstruction-intake/source-identities.json)、[第81批核验](input/publication-batch81.json)。后续继续原未条件 excess／实际停时容量与自然 plane 实际观测研究。正 native／capture／thermal floor 及原始固定临界、纯幂、全实 mesh 非高斯共形联合目标仍开放。
+
+## 最新目标推进：停时核心容量与原始三 current 余项
+
+第81批采用 [SPC1–SPC16](work/stopped-core-capacity-and-odd-union-remainder.md)和[完整独立非作者审稿](work/review-stopped-core-capacity-and-odd-union-remainder.md)。有限零场铁磁图上，原有 sourced-plus-vacuum 律与 SP 实际查询、停止、padding 全部保留。令 \(A_\beta\) 为实际 exposed odd core，\(H_\beta\) 为实际删边图，\(D_\beta\) 为 active pool，\(p=\tanh^2J\)。DSS 的 signed-pin 协方差比较给出原图预测对坏势集合的正容量支付，并推出
+\[
+ b_G=E_\mu\mathscr P_G(A_\beta)/V,\qquad
+ \kappa_U=(h^2/V)E_\mu{\rm cap}_G(D_\beta\cap U),\qquad
+ \delta+p b_G\ge p\kappa_U/4 .
+\]
+其中 \(F_G\ge h\) 于确定有限窗口 \(U\)。这去掉旧 PC 的额外势比因子，但 \(b_G\) 仍未支付；已证 \(E\mathscr P_{H_\beta}(A_\beta)/V\le\delta\) 使用另一实际 spin 律。
+
+本批证明 \(A_\beta\subset T\)，这里 \(T\) 是前两 current 的完整 odd-edge union 根分量；同时给出真正诱导 cubic 例子，说明 \(A_\beta\subset S\) 不能使用。加上独立有源第三 current 后，\(K_{13}\) 与 \(T\) 共享第一条 current。原始全正规化下
+\[
+ E\rho_T=\delta+\varepsilon_T,\qquad
+ \varepsilon_T=P(K_{13}\cap T\ne\varnothing,\ a\notin K_{13}),
+\]
+\[
+ b_G\le2(\delta+\varepsilon_T)-(\delta+\varepsilon_T)^2,\qquad
+ (1+2p)\delta+2p\varepsilon_T\ge p\kappa_U/4 .
+\]
+完整 inside-record 求和给出的两项仍为 \(sEa^2\) 和 \(sEab\)；已条件的 vacuum 第二色积分为一，不提供第三个分区函数因子。没有将 \(\varepsilon_T\) 识别成原四阶缺陷，也没有证明其趋零。
+
+先固定 marks 与源支撑，联合局部化两个共享 current 的有限分量，再做 free outer limit，最后在固定实 \(R\) 恢复完整 Gaussian 源。该顺序保留实际事件、pin 能量、原 \(V\) 与有限窗口容量，不需要三色总 union 的有限性。原图势满足 \(F_G(z)\ge w_z\lambda_R\)，在 \(\|z\|_\infty\le aR\) 可取 \(h=e^{-3a^2/2}\lambda_R\)；这条 cosh 恒等式已由同行 SR20 先发表，采用记录保留准确归属。
+
+同行接入中，[3.3.4 NP/SR](input/peer334-natural-plane-and-shared-root-intake.md)已支付自然 plane 的协方差删去平方预算及低于 \(3/2\) 次矩，并保留共享根 source splitting 的真实正规化；其 Gaussian reference 比较尚不等于实际 Ising output 比较。[3.3.2 ND/MS](input/peer332-native-subdeletion-and-mass-spectral-intake.md)给出预先选择的 native 子删集两向真实 likelihood 比较，以及质量谱 \(W_3\) 结论。[defect 的 WT/rung](input/weighted-plane-and-cluster-rung-intake.md)保留加权 twist 与有限 duplex 簇配对恒等式；[BF/CL/CB](input/critical-endpoint-bridge-and-charged-response-intake.md)给出原有限桥与 response 的多项式小下界和严格外盒顺序。这四份均为既有成果接入，不增加独审票，不改变各自实际 law 或强度范围。
+
+[来源、角色、量词](input/stopped-core-capacity-source-audit.md)、[冻结正文](input/stopped-core-capacity-intake/frozen-manuscripts.json)、[来源档案](input/stopped-core-capacity-intake/source-identities.json)、[第80批核验](input/publication-batch80.json)。正停时容量、原图预测或额外相交余项的支付、实际自然 plane 观测比较和原始非高斯共形联合目标仍开放。
+
 ## 最新目标推进：保持原归一化的有界加权磁化比较
 
 第80批采用 [UT1–UT25](work/gaussian-enveloped-target-prediction.md)及[完整独立非作者审稿](work/review-gaussian-enveloped-target-prediction.md)。保留原同 SQ 的 \(\delta_R\to0\) 假设、\(q=w/\lambda\)、\(V_w\) 和真实完整输出。每个固定 \(B,M<\infty\)，确定目标 \(|b_R|\le Bw_R\) 与确定 \(0\le D_R\le MI\) 可以随尺度变化，允许零目标、方差趋零和零观察坐标，但不依赖已经抽样的几何、spin 或 output。已证

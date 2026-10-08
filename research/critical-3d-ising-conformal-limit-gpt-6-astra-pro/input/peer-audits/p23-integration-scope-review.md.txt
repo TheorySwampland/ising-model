@@ -1,0 +1,79 @@
+# P23 贡献者整合范围核查
+
+2026-10-08 UTC；Asia/Shanghai 2026-10-09。Unit：Ising 3.3.1。核查者：p23_island，FI 作者及本批贡献者。
+
+**结论：两处摘要范围措辞修正并实际回读后，本次贡献者结构／范围核查通过。** 本报告不是独立数学审核，也不代替 p23_peer 对 ME/FI 的最终完整非作者审阅。本次没有重新全文审阅 ME 数学稿，也没有重新审阅 peer 数学报告；其文件仅参与冻结字节／身份核对，数学通过的登记沿已提供的独立审稿证据。本次对 FI 的范围判断保留作者身份，不能算第二份独立审核。
+
+本次全部仓库操作只读。唯一新增文件是当前 scratch 核查报告。没有运行数学诊断、没有导入或重跑旧检查器、没有执行 Git 或远端动作。下述发布判断止于本地准备稿，不认证尚未发生的 commit、真实发布父树、分支更新或不可变远端全文回读。
+
+## 1. 实际发现与完成的修正
+
+第一处是 ME source 的 results[1] 原称 physical source-mark marginal 由 2ρ⊗ρ 支配，可能被理解为原物理 pair law π 的支配。已由 root 改为：该支配仅属于未归一化灭绝测度 ν₁ 的 (a,b) 边缘，并明确不声称原 π 满足该支配。本次实际回读了这个最终字段。新 claim、ENTRY 与输出原已保留四标记边缘与联合历史的区分。
+
+第二处是归一化 TV 摘要缺少非零质量条件。一般有限图的非零非负源允许单点支撑，此时原实验只有重复物理标记、τ=0、ν₁=0，不能直接形成归一化的 ν₁。Root 已在 ME source results[0]、首个新增 claim note 和输出 §1 同步写明 m₁=∥ν₁∥>0 的分支。本次逐项回读了三处最终修订。该修正限制摘要的定义域，未改动 ME/FI 数学稿或最终审稿字节。
+
+没有将这两项发现改写成新的数学证明错误记录。最终摘要保留 ME 原结果的适用对象与非零归一化分支；数学稿、作者身份与独立审稿的原冻结身份不变。
+
+## 2. 原登记对象保全
+
+以 scratch/p23-base-plan.json 为完整结构基准，对 input/research-plan.json 重新解析并比较，结果如下。
+
+| 对象 | 实际结果 |
+|---|---|
+| 原 175 个 claim | 每个原对象相等；过滤新增 claim 后，整个旧序列顺序也相等 |
+| 原 80 条 current record | 每个原对象相等；过滤新增 record 后，整个旧序列顺序也相等 |
+| 57 个 foundational source | 整个 sources 数组原对象相等，仍为57 |
+| claim_supplement | 整个对象相等，含44 supplemental claims、3 sources及既有未解依赖 |
+| active、challenger、parked | 三个值分别与基准完全相等；next 的 P23 细化不冒充原值保全 |
+| authoritative_problem | 对象与基准相等 |
+| O1–O5 | 五项状态全部 open；没有把局部 rechecked claim 解释为 O3 关闭 |
+| 新登记 | 六个具体 claim、三条 record；总数181 claims、83 records |
+
+这是对象比较，不是对全部旧 claim 的重新数学审查。原定义域、证明文稿及旧审阅记录不因新的摘要而获得扩大。
+
+## 3. 六个新增 claim 的范围
+
+前三个 ME claim 分别登记四标记边缘比较、真实无限三维格的早期 query 估计和旧路径族上的完整原源混合非一致可积性。当前 source/claim/输出一致区分：ν₁ 的四标记边缘与原随机停止历史；真实三维格几何与人工有限外盒；每个固定实 Gaussian 尺度的正确极限顺序与随 L 的早期 horizon；图一致 UI 阻碍与三维临界反例。继承的 4/3 susceptibility 输入被注明为旧插值，并没有宣布新临界指数。ν₁ 归一化现在带 m₁>0 的明确条件。
+
+后三个 FI claim 分别登记整个终端有限组件的 H-distance 支付、互不相交首次脱离岛的 ordinary cut／boundary mass、以及真实临界 singleton 响应放大与指定初始 prefix 家族的精确平均。这些摘要保留整个组件、查询产生孤立点、真实 padding、原源非负性、原 H／D 以及独立测试固定边缘 ρ_G 的限定。没有把随机岛的 ρ_G 质量改成同一记录的实际源 a 所在事件，没有将 retained distance 换成空间半径，也没有把初始 singleton 家族的求和推广到所有后来 singleton bridges。
+
+FI source 指向的 proof 身份正是作者最终三项修订后的362 LF版本。其 c_t=(1+t^-4)^-5 穿孔比较使用精确加边与 GKS 的说明已保留；摘要没有退回有界 signed-spin tilt 的不合法乘性论证。首次脱离岛之和保留正确有序对费用，没有多加单岛可用的因子2。
+
+本次对 ME 的检查范围是 source／claim／输出之间的声明契约及证据指针；没有新增一份 ME 的完整数学复核。FI 结论来自本核查者的作者知识以及最终登记范围。这两类作用均与非作者数学审阅分开。
+
+## 4. 作者历史、最终审稿与诊断
+
+三份 source 的 roles 明确解释：作者阶段的 candidate、pending 和 no-execution 字句原样保存为历史 provenance；最终非作者审稿及之后真实发布回执记录后发生的事件。不会通过改写历史作者记录伪造当时已完成审稿或执行诊断。FI 的实际 cubic 阅读范围140–194和既有源文件的部分／全文阅读差异也正确登记。
+
+输出及 source 一致登记 root 新成功运行一次的精确诊断：2个有限连通立方格诱导子图，1,921四标记元组，621个 ab 或 xy 重复元组，676条原 parity 轨迹，529个不同停止记录，8,860个缓存完整数组查询实验。该“运行一次”是 root 本批执行与产出记录的声明，本核查者没有执行它，也没有把缓存计数称为独立临界样本。
+
+测试范围被准确限定为总 first-kill 核、ME coefficientwise sandwich、重复项、标记归一化与深度0/1/2的实际整个组件质量。source/输出明确没有把它称为早期 finite-horizon 定理、锥最优值、全整数 padding、无限格拓扑、临界渐近或原场极限的直接数值验证。代码与结果只做字节和身份检查，本次不冒充已阅读全文或独立运行诊断。
+
+## 5. 清单、冻结拷贝与发布状态
+
+最终 content manifest 为22项变化，其中18项新增、4项修改，声明 own 总文件1,095；删除清单与 outside-prefix-change 清单为空。四个旧路径为 CATALOG.md、ENTRY.md、input/research-plan.json 与 output/status.md。全部22项当前内容的 bytes、SHA256、Git blob 与最终清单一致。
+
+13份冻结 scratch/target 拷贝逐一相等，且 bytes、LF、SHA256、Git blob 全部匹配冻结表。所有三份新 source 中 verification.files 的本地身份以及机器输出 proof_and_review_files 的身份也匹配当前文件。这里的字节比较不扩大这些文件的语义阅读范围。
+
+机器输出中的结构检查记录为通过，181 claims／83 records／57 foundational sources；其 scope 本身明确不认证分析证明或未声明依赖的完整性。本核查重新检查了上述对象与冻结身份，没有重跑数学诊断。Root 另报告282个 peer pins保全，本核查没有请求远端对象或复验这些 pins，故不将该报告转写为本核查独立取得的远端事实。
+
+三条新增 record 均仍明确 written derivation prepared for publication。机器输出 publication.status 仍是 prepared_not_published，Markdown §5 同样是准备稿，后续 commit、真实父树保全、non-forced expected-head 更新和不可变全文回读字段留待真实成功后填写。ENTRY 的本批段没有宣称 P23 已远端发布。旧 P22 publication 仅作为明确历史基准存在。
+
+## 6. 实际阅读与最终身份
+
+本次初始合并输出发生截断，未计作完整阅读；三份新 source 随后分别／完整重读修复。除下表明确标出的内容，其余冻结证明、审稿、诊断及同行对象仅做本地字节检查。相对文件路径均在既有 Ising 3.3.1 目录内；scratch 项在 /workspace/scratch/a42a54005e51。
+
+| 文件 | 阅读／处理范围 | B / LF | SHA256 | Git blob |
+|---|---|---:|---|---|
+| scratch/p23-base-plan.json | 完整 JSON 对象解析比较；不声称对全部旧证明重新语义审阅 | 309630 / 4607 | f187f661946aca00eed8b402e84bcb0743b4c3530fa8e463981d3c7a8740e15f | be4f316f1552866bf0b207c4692f9bec61b60b9a |
+| input/research-plan.json | 六个新增 claim、三条新增 record、current_route 与 obligations 全字段读取；175/80/57旧对象和 supplement 做完整结构比较；最终首 claim 修订回读 | 321314 / 4749 | c9fea39797e7c178e601d1592b650f97b42085b4582f36c5fd148bc7047c6ce6 | e7e9feba65a9a67b372b3f4a445c1e73167edb15 |
+| input/sources/ns-marked-extinction-localization.json | 188 LF 全文；两处最终 results 修订逐项回读 | 13336 / 188 | 513defdc4f844cd6b7fd45b7a4d98b910b9b971255e90ead5ef9d40c5144e243 | 9e302667f2e35970a48157dde6cf034b552c472e |
+| input/sources/ns-finite-island-retention.json | 157 LF 全文 | 11313 / 157 | aa8cb878bb98e784997f2fe7808921f0faa845ff80daf500c404eff5e62a2527 | 250cfc243313588499d7f8d1789d6c90660a485a |
+| input/sources/frontier-p23-incremental-intake.json | 139 LF 全文 | 9147 / 139 | 2cdc1b8b1192086c68925c3bb66ce412bdb6f4dbfbc0cfa8fcce9c5583c562e9 | b4ad02f6e94d8fd0965e1057327a581cec950dfb |
+| output/ns-marked-island-continuation-2026-10-08.md | 77 LF 全文；最终归一化句及 LF1–23 回读 | 6878 / 77 | a6b759eb62cd42407c247f7a095921c67ec69463bcc9a7273ffabf68773f78e3 | 457560d298cd2a567c5eb60bcdd977f058bf1e0e |
+| output/ns-marked-island-continuation-2026-10-08.json | 170 LF 全文，含 prepared publication 和诊断 scope | 6799 / 170 | fc5060c6ebca421e1318635a5723b09f5ca9eded1daea33689bb8c1dc6900876 | ef9216ade7042f418639d0441c295ddf177f5e6b |
+| ENTRY.md | 仅 LF5 与 P23 段 LF19–25；不称159 LF全文阅读 | 44802 / 159 | 26608b1b1b557fd81455ea7e64d7aa4798f752fe4bbc63b5ea1c477bd9f31eea | 449ef35141e7adad2f6e059aa319a44b312e8d75 |
+| scratch/p23-content-manifest.json | 208 LF 完整清单与全22项内容身份重算 | 8324 / 208 | 35532f3bb7c567d43d05454fb42f76f83395068b3d6f510d28e07674f3c0892f | af5f1a0545e5cec726646a110e09c45d51fc8466 |
+| scratch/p23-integration-frozen-inputs.json | 139 LF 全文；13份 scratch/target 字节及四项身份逐一重算 | 4632 / 139 | 565703a26dfb5175ae8ee8a920d4201a998571ab6ecd52ebb9df3e368a7fbcfa | 15ec773fd80edd3a5578283d92302f003754135d |
+
+最终结论仅为：修订后的登记与输出在本次贡献者检查范围内一致，旧对象完整保留，冻结内容身份一致，发布仍处于准备状态。原正捕获、晚期源响应向 ordinary island mass 的支付，以及原始 O1–O5 均未解决。本报告不包含独立数学审核、独立诊断执行或任何尚未发生的远端操作认证。

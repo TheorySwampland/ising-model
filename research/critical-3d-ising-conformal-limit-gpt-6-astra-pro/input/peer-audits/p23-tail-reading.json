@@ -1,0 +1,196 @@
+{
+  "task": "P23 marked extinction and early query horizon",
+  "agent": "/root/p23_tail",
+  "research_date_utc": "2026-10-08",
+  "unit": "Ising 3.3.1",
+  "workspace_boundary": "Only p23-tail-*.md/json in scratch written; repository and all peer units read-only.",
+  "source_reading": [
+    {
+      "repository_path": "AGENTS.md",
+      "bytes": 997,
+      "line_feeds": 30,
+      "sha256": "afe333ebbc3f829b825e8687cf14fe4281a03f577c9cb0444e46990ce3ec6a92",
+      "git_blob_sha1": "a25aef365903faa0f4faed1f8b6255385620b25d",
+      "actual_read": "full",
+      "actual_line_ranges": [
+        [
+          1,
+          30
+        ]
+      ],
+      "scope": "Repository exploration boundary and uv execution convention.",
+      "primary_links_followed_by_this_agent": false
+    },
+    {
+      "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-two-color-source-extinction.md",
+      "bytes": 25476,
+      "line_feeds": 475,
+      "sha256": "00037fab80f2b801e7df54305e346d9c0df03be53f3786bdf8050684da154c1a",
+      "git_blob_sha1": "856a4607086825f041d1aa055ded9d78caf8a3f5",
+      "actual_read": "full",
+      "actual_line_ranges": [
+        [
+          1,
+          250
+        ],
+        [
+          251,
+          475
+        ]
+      ],
+      "scope": "SE1-SE25, fixed original source law, per-target discarded branch, bridge rule, path calibration, critical dependency and contribution scope.",
+      "primary_links_followed_by_this_agent": false
+    },
+    {
+      "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/killed-source-critical-passage.md",
+      "bytes": 17637,
+      "line_feeds": 146,
+      "sha256": "02442e4616a29df4418a4bb0e3f8c465c247ae44a659abf51932d4240da0e6eb",
+      "git_blob_sha1": "4a6364627a0be2342d4c55373f211c8c0470926e",
+      "actual_read": "full",
+      "actual_line_ranges": [
+        [
+          1,
+          146
+        ]
+      ],
+      "scope": "KS1-KS11; exact killed source normalizers, fixed-mark no-loss tail, critical order and no growing-scale bound.",
+      "primary_links_followed_by_this_agent": false
+    },
+    {
+      "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/single-stop-prediction-budget.md",
+      "bytes": 19713,
+      "line_feeds": 278,
+      "sha256": "b9022b9495f303ae29723f05b786a289a2e71f83c9c8601c136f0eef0bc9c0d9",
+      "git_blob_sha1": "53f06f1a5b5438ac2f6aaa1c2048e9e0642ecbb5",
+      "actual_read": "full",
+      "actual_line_ranges": [
+        [
+          1,
+          165
+        ],
+        [
+          166,
+          278
+        ]
+      ],
+      "scope": "Full SP source density, actual graph, complete same-current K coupling and query deletion budget; aggregate truncated display repaired by these two reads.",
+      "primary_links_followed_by_this_agent": false
+    },
+    {
+      "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/retained-boundary-trial-memo.md",
+      "bytes": 14425,
+      "line_feeds": 234,
+      "sha256": "66e37e5456f62c424f54c405dd4b0dbd01e67db3b01063268c5e1942a5c585dd",
+      "git_blob_sha1": "3f613283827d2ca6fde54197caef8c2266edbd60",
+      "actual_read": "full",
+      "actual_line_ranges": [
+        [
+          1,
+          234
+        ]
+      ],
+      "scope": "Actual q and self-deletion boundary; EP12 discrete Gaussian potential and mark bounds.",
+      "primary_links_followed_by_this_agent": false
+    },
+    {
+      "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/two-source-deletion-stability.md",
+      "bytes": 18891,
+      "line_feeds": 226,
+      "sha256": "4fb3dc4fed3b746c427b00a365668e7b8e3b6c0e4522c8980f80f53a9e2e247c",
+      "git_blob_sha1": "1359fc64341c374f7cca4f5a8858e208b87eabfa",
+      "actual_read": "partial",
+      "actual_line_ranges": [
+        [
+          1,
+          210
+        ]
+      ],
+      "scope": "Complete finite setup, coefficientwise equation (7) with removed-coordinate zero extension, finite source convention; later critical section not newly read.",
+      "primary_links_followed_by_this_agent": false
+    },
+    {
+      "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/cubic-nonlinear-excess.md",
+      "bytes": 14974,
+      "line_feeds": 194,
+      "sha256": "da6be078ca824b9ce9244a7df6dce2cf66346083ac27508fe43c4f6e1abfa033",
+      "git_blob_sha1": "a12e46f111290a48c0cab4db46f31e41ca1ef341",
+      "actual_read": "partial",
+      "actual_line_ranges": [
+        [
+          130,
+          194
+        ]
+      ],
+      "scope": "Complete §4 actual-lattice application and optional inherited 4/3 susceptibility reconstruction; no whole manuscript or primary audit.",
+      "primary_links_followed_by_this_agent": false
+    },
+    {
+      "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/input/sources/cubic-nonlinear-excess.json",
+      "bytes": 3308,
+      "line_feeds": 50,
+      "sha256": "3536cde7a583ff8c855aee27fedb75dd33e62bd320fb4dd34bf3fd2509e3f561",
+      "git_blob_sha1": "1d655c97a27be0fb7f9af4be87861c7dffc5b260",
+      "actual_read": "full",
+      "actual_line_ranges": [
+        [
+          1,
+          50
+        ]
+      ],
+      "scope": "Complete primary input locator record; reading a locator is not reading its linked paper.",
+      "primary_links_followed_by_this_agent": false
+    },
+    {
+      "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/review-ns-source-domain-confinement.md",
+      "bytes": 39932,
+      "line_feeds": 399,
+      "sha256": "88d5ffa1596f182c6ce0e666b2d5c77dca1e959c02cf77f4cc4149243b6453bb",
+      "git_blob_sha1": "50ad13c8ba36d23dd49fc36ac4f6f73291710917",
+      "actual_read": "partial",
+      "actual_line_ranges": [
+        [
+          245,
+          278
+        ]
+      ],
+      "scope": "Complete displayed Gaussian autocorrelation/divergence passage through LF278; inherited DCP Theorem1.8 consequence and all-real scale convention.",
+      "primary_links_followed_by_this_agent": false
+    }
+  ],
+  "draft": {
+    "path": "/workspace/scratch/a42a54005e51/p23-tail-marked-extinction.md",
+    "bytes": 24179,
+    "line_feeds": 356,
+    "sha256": "d030bd204397f08a4d59e4a08c5986859a78fa5f49aaff20aa220757783ba53a",
+    "git_blob_sha1": "f11045beddaf1d943b3d9d513d5c3c92d28e0863",
+    "author_self_read": "Full 354-line candidate read; then only local links, math delimiter/spacing corrections, and explicit root attribution of ME12a were applied. Corrected lines inspected separately."
+  },
+  "contribution": {
+    "tail_agent": "ME4-ME16, coefficientwise complete-K use, cross-Wick sandwich, marginal domination and exact deficit mass; coordinate-slice diameter proof, normalized killed representation and assembled early-query bound; path UI obstruction.",
+    "root": "Convergent independent proposal of finite-island early-killing localization; paired-short plus independent-mark decomposition; inherited 4/3 susceptibility quantification; normalized marginal TV interpretation. Separate primary checks are not this agent reading.",
+    "nonauthor_review": "Pending; no author/contributor check labeled independent."
+  },
+  "not_read_or_not_done": [
+    "AGENTS2.md not read.",
+    "No primary paper freshly opened by this agent.",
+    "No other unit semantic read in this subtask.",
+    "No old diagnostic rerun and no new numeric test.",
+    "No Git mutation and no external message.",
+    "No original O1-O5 completion or positive capture conclusion."
+  ],
+  "navigation": [
+    {
+      "description": "Initial rg --files produced own and peer matching path names only.",
+      "semantic_adoption": "None from a filename."
+    },
+    {
+      "description": "Bounded own-file search for critical susceptibility divergence; displayed output was truncated.",
+      "semantic_adoption": "Only subsequently opened cited ranges used."
+    },
+    {
+      "description": "One attempted path work/source-domain-confinement.md did not exist; corrected navigation identified work/ns-source-domain-confinement.md.",
+      "semantic_adoption": "No content from missing path; actual adoption from independently opened review passage listed above."
+    }
+  ]
+}

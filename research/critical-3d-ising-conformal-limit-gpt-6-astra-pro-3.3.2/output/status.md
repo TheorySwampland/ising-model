@@ -2,6 +2,27 @@
 
 Updated: 2026-10-08. Initial source snapshot: `f0b3f4bdf6165b10c6b543626709258e0f2dc13d`.
 
+## Batch69 status: exact native/Binder calibration and the plane density boundary
+
+**Proved finite-forest step.** [FB](../work/forest-native-projection-binder-identity.md) identifies original endpoint-averaged full native hard-prediction energy with the mixed fourth cumulant, and with the actual Binder deficit for the same source. It keeps signed target coefficients separate from the nonnegative source law. Its exact physical meeting identity explicitly excludes revelation of exterior integer counts.
+
+The old NT/TB tree now has an exact deficit formula and a proved scalar Gaussian limit with all fixed moments. The large old attachment potential, vanishing normalized full native information and vanishing actual deficit hold in the same leaf-source family. This rules out the stated potential-only uniform finite-graph implication; it does not rule out a critical cubic geometric mechanism.
+
+**Proved conditional plane step.** [PH](../work/plane-heavy-source-and-hermite-obstruction.md) transfers small fourth deficit to a comparable auxiliary plane-heavy source at rate \(C_\zeta\delta_R^{1/17}\), using credited NP discrete layers. The natural plane has bounded multiplier only after this coefficient change. The original source-pair law is not replaced.
+
+**Proved actual-output constraint.** The finite ordered fourth-Hermite tensor gives
+\[
+ \chi^2(P_\alpha\Vert Q_\alpha)
+ \ge \frac{\alpha^4}{6(1+\alpha)^4}\sum_iq_i^4.
+\]
+For the naturally normalized plane at fixed \(\alpha>0\), actual-output convergence to its own matched Gaussian requires \(\lambda_R/R^{3/2}\to\infty\). This is only necessary; PH does not show that the hypothetical original \(\delta_R\to0\) branch violates it. The separate \(\operatorname{Tr}(K')^3\ge cR^5/\lambda_R^3\) is a limitation of an old proof anchor, not an output impossibility theorem.
+
+**Already paid peer input.** QT supplies same-SQ traces and natural calibration. NP supplies \(E_Q\Gamma^{\rm pl}\le C_\zeta\delta_R^{1/36}\), moments \(p<3/2\), and expected KL of genuine-covariance Gaussian references. [The intake](../input/batch69-plane-source-intake.json) keeps those laws distinct from PH's actual-to-own-reference comparison and from true deletion output likelihoods.
+
+**Still unpaid.** Fixed-positive-strength actual plane recovery, a suitable higher or mixed occupation/deletion moment, sufficient control of the original plane conditional mean, a positive original native information/capacity mechanism, and the original positive Binder amplitude remain unresolved. The original fixed-power, all-real-mesh non-Gaussian conformal Schwartz-field limit is OPEN. A later three-query response draft is being reviewed independently; it is not a theorem certified by this batch's source intake.
+
+The [FB](../work/review-forest-native-projection-binder-identity.md) and [PH](../work/review-plane-heavy-source-and-hermite-obstruction.md) full independent reviews, [resumption](../input/batch69-resumption.md) and [source index](../input/batch69-source-index.json) preserve exact author/reviewer roles and all proof boundaries. No external unit was edited.
+
 ## Batch68 status: a calibrated native obstruction and spatial profile extension
 
 **Finite-tree diagnostic.** [TB](../work/native-tree-potential-information-calibration.md) proves that a susceptibility-order attachment-potential mean and fixed positive quantile can coexist with vanishing full native-spin prediction on the same original leaf-source law of the old NT tree. Positive linear prediction already exhausts the nonlinear conditional mean. The exact normalized constants are \(1+5/b+1/b^2\) for the averaged original-spin projection and \(2+1/b\) for the deleted-boundary capacity. This does not establish a Binder identity or transfer the tree to critical \(\mathbb Z^3\).

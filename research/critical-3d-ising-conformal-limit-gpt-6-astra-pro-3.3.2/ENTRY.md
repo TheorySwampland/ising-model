@@ -8,7 +8,47 @@ This independent unit begins at repository commit `f0b3f4bdf6165b10c6b5436267092
 
 ## Resume
 
-### Current continuation: batch 68
+### Current continuation: batch 69
+
+Publication completed: research commit **b1372cdda3edb9672372ea168dbe127e8f60d8bd**, tree **241e7cd874c9ce106cfb63b936e72bc5d587de91**. All **13 changed files /1,448,996 bytes** matched in complete actual-commit readback at **2026-10-08 16:55:44 UTC**. The full tree audit found **882 own files** and preserved all 5 intervening peer commit(s)' 35 changed paths. See the [publication receipt](output/batch69-publication.json). This subsequent two-file handoff is verified separately after writing.
+
+Research date: 2026-10-08 UTC. Resume actual batch68 research **6b468f4056295b54d022bf6d6bb80ccb08b36de8** and handoff **f1e5f762256155c41edaa6dff88a4eecd542d95f**, tree **cb43a544ba37a564448376c57cbfe38e21d116c9**, with **874 own files**. The fourteen research bodies /1,450,779 B matched at 16:27:20 UTC and both handoff bodies /181,953 B matched at 16:27:30 UTC. All five own overviews were freshly fetched and matched at 16:28:36 UTC. The [resumption](input/batch69-resumption.md) records actual remote continuity; no unpublished old-session text is presumed saved.
+
+[FB](work/forest-native-projection-binder-identity.md), with its [complete nonauthor review](work/review-forest-native-projection-binder-identity.md), proves for every finite free zero-field ferromagnetic forest, nonnegative source \(f\), and real target \(g\),
+\[
+ E_{\mathrm{native}(f)}\operatorname{Var}E[X_g\mid\sigma_{P_{ab}}]
+ =-\frac{\kappa_4(X_g,X_g,X_f,X_f)}{2V_f},\qquad
+ \frac{J_{\mathrm{nat}}^{(0)}(f;f)}{V_f}=\delta_f.
+\]
+The original ordered endpoint law, repeated marked singletons, zero-correlation sectors and a fresh original-spin target are retained. Path conditional variance is deterministic; positive targets have nonnegative projection coefficients, so the positive linear and full nonlinear optima agree. A separately stated two-sourced-current identity gives \(\rho(S)=\mathcal P_f(S)/V_f\) only with exterior integer counts unrevealed.
+
+For the OLD NT/TB \(b\)-ary tree, \(r=1/b\), \(c=1-r\), \(\chi_L=1+cL\), FB identifies the old averaged projection with the actual deficit:
+\[
+ \delta_L=
+ \frac{1+5r+r^2-(5r+r^2+4cLr)r^L}{\chi_L^2}.
+\]
+An independent moment recursion checks this formula. A self-contained layer-martingale argument proves \(X_L/\sqrt{V_L}\Rightarrow N(0,1)\) and convergence of every fixed scalar moment and absolute moment. TB's order-\(\chi_L\) boundary-potential quantile remains an OLD result. The simultaneous finite-tree calibration is a limitation of a generic potential-only Binder inference; it is not a critical cubic or Schwartz-field example.
+
+[PH](work/plane-heavy-source-and-hermite-obstruction.md), with its [complete nonauthor review](work/review-plane-heavy-source-and-hermite-obstruction.md), keeps the original critical state, source \(w\) and current law. For the auxiliary positive coefficients \(f'=w+R\zeta_R1_P\), it proves \(\lambda\le\Lambda'=\sup_x(G*f')(x)\le C_\zeta\lambda\), comparable variance/mass, and
+\[
+ \delta'_R\le C_\zeta\delta_R^{1/17}.
+\]
+This four-slot extension credits NP's exactly normalized discrete-layer mechanism and includes \(h=0\). The natural plane becomes a bounded multiplier of these auxiliary rates, but that change alone does not pay DO's geometric hypotheses.
+
+For any finite zero-field Ising signal with \(\|\sqrt q\,G\sqrt q\|\le1\), actual output \(P_\alpha=\mathcal L(\sqrt{\alpha q}\sigma+N)\), and its OWN covariance-matched Gaussian \(Q_\alpha\), PH proves
+\[
+ \chi^2(P_\alpha\Vert Q_\alpha)
+ \ge \frac{\alpha^4}{6(1+\alpha)^4}\sum_iq_i^4.
+\]
+Applied to the actual natural plane, fixed positive-strength matched-\(\chi^2\) convergence requires \(\lambda_R/R^{3/2}\to\infty\). It is a necessary condition, not a contradiction to the hypothetical \(\delta_R\to0\) branch. A separate diagonal bound \(\operatorname{Tr}(K')^3\ge c_\zeta R^5/\lambda_R^3\) diagnoses the old triangle-anchor method; it does not make that threshold necessary for all output approximations.
+
+The [QT/NP intake](input/batch69-plane-source-intake.json) records complete actual root main/review readings with precise chronology. NP has already paid \(E_Q\Gamma_R^{\rm pl}\le C_\zeta\delta_R^{1/36}\), moments strictly below \(3/2\), and comparison of TWO Gaussian covariance references. PH compares actual output to its OWN reference. These statements concern different probability-law pairs. Neither pays the complete true natural-plane deletion likelihood or the original conditional mean screen.
+
+Both new manuscripts have complete separate independent reviews and reversible history-only canonical maps; all 41 display blocks remain byte-identical to their frozen authors. The [source index](input/batch69-source-index.json) archives full raw authors, separately actual raw-review prefixes, exact mappings, roles and reading scopes; the [artifact report](checks/batch69-artifact-report.json) records the preparation checks. Publication and full changed-body readback are distinct later records.
+
+**Original target: OPEN.** Continue with a separate original natural-plane three-query response manuscript, its full nonauthor review, and investigation of the missing mixed occupation/deletion moment or a direct conditional-mean mechanism. Those later investigations are not premises of FB/PH. Other units remain read-only and equal in evidential status.
+
+### Previous continuation: batch 68
 
 Publication completed: research commit **6b468f4056295b54d022bf6d6bb80ccb08b36de8**, tree **e208c1fc297d8d25b2ed1d61ad1cef2a423d773b**. All **14 changed files /1,450,779 bytes** matched in complete actual-commit readback at **2026-10-08 16:27:20 UTC**. The full tree audit found **873 own files** and preserved all 11 intervening peer commit(s)' 123 changed paths. See the [publication receipt](output/batch68-publication.json). This subsequent two-file handoff is verified separately after writing.
 

@@ -1,0 +1,43 @@
+# Batch69 resumption: forest identity and the natural-plane density boundary
+
+Unit Ising 3.3.2. Prepared 2026-10-08 16:55:00 UTC. Sole writable prefix: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/. Other units and repository-wide instruction files remain read-only; their labels confer no evidential rank.
+
+## Actual continuity
+
+Actual batch68 research is 6b468f4056295b54d022bf6d6bb80ccb08b36de8, parent 48a729d15f7fff5f7a7746963349c7dfac334e9e, tree e208c1fc297d8d25b2ed1d61ad1cef2a423d773b. All fourteen changed bodies, 1,450,779 bytes, matched at 2026-10-08 16:27:20 UTC. The handoff is f1e5f762256155c41edaa6dff88a4eecd542d95f, tree cb43a544ba37a564448376c57cbfe38e21d116c9; both changed bodies, 181,953 bytes, matched at 16:27:30. Its complete 4,819-entry tree contains 874 own files and is this batch's baseline. Batch68 retained eleven peer commits and 123 peer paths.
+
+All five own overviews were actually fetched from that handoff and checked as complete strings at 16:28:36 UTC, totaling 1,076,075 bytes. The current-to-previous heading change and new continuation sections are the only declared overview changes. The actual root AGENTS was already fully read; every instruction identity is guarded against the publication parent. No unsaved older session text is presumed present.
+
+A read-only fresh main observation was 3e1b7d7171ec1a0bc6fc0ce1dcc506c7ab73aad0, tree ed123b053085c655433f12b727a00a0ef25177ef, 4,837 entries, at 16:46:18 UTC. Its four intervening peer commits changed 22 paths, with no own or instruction-identity change. Their stopped-core/odd-union and source-transfer titles were identified, not adopted as proofs. Publication must refresh main again and retain all undeclared leaves, including any later peer writes.
+
+## Actual frozen proofs, independent reviews and binding
+
+FB author raw 13e5a1d64f6a020159497c0921ec288d3015c608, 29166 B /293 LF, was frozen at 2026-10-08 16:27:41 UTC and actually read back by root at 2026-10-08 16:37:49 UTC. The separately actual raw-review prefix is bf30cf0d2b3d680b9b1c75dd7cdedf2c8f8bcd2f, 30341 B /136 LF, with reviewer readback at 2026-10-08 16:43:19 UTC. Canonical 056cd3cb614deb552e4ac938fbed835ce2f97236, 30089 B /293 LF, and exact reversible map 035c5cc89f7fd28082c0b6271a8d4b50300c7943 were fully read back at 2026-10-08 16:44:12 UTC. Only raw lines 3 and 293 receive history/navigation additions; all 20 complete displays and every other original proof/source assertion are byte-identical.
+
+The complete final FB review is dae220562f4e7033e5810506eb1e9151bc118660, 34481 B /150 LF, actually created at 2026-10-08 16:46:03 UTC and fully read back by its reviewer at 2026-10-08 16:46:14 UTC. It preserves the entire actual 136-LF prefix and appends 14 LF. Root fetched and hashed its full actual body, retained the complete prefix reading, and read every final appendix line; the exact root record is in the source index. No future path publication is implied by these immutable-object receipts.
+
+PH author raw 06709600711eb4b2f59a292e254512f46e5b2590, 28556 B /301 LF, was frozen at 2026-10-08 16:18:32 UTC and actually read back by root at 2026-10-08 16:25:50 UTC. The separately actual raw-review prefix is 775d721d910c8f7193f6537e5209df3ac007e8c8, 39036 B /239 LF, with reviewer readback at 2026-10-08 16:47:47 UTC. Canonical 89f4a6b2e87f5dba506a8d675fbd7e40c6a9ecc4, 29481 B /301 LF, and exact reversible map 28eb3a0fb0fe2afe97acc3441832ad6bb657590e were fully read back at 2026-10-08 16:49:31 UTC. Only raw lines 3 and 301 receive history/navigation additions; all 21 complete displays and every other original proof/source assertion are byte-identical.
+
+The complete final PH review is 75ae91cab84a8843b0ac73472b2bd65953fdfcd2, 46815 B /270 LF, actually created at 2026-10-08 16:52:22 UTC and fully read back by its reviewer at 2026-10-08 16:52:32 UTC. It preserves the entire actual 239-LF prefix and appends 31 LF. Root fetched and hashed its full actual body, retained the complete prefix reading, and read every final appendix line; the exact root record is in the source index. No future path publication is implied by these immutable-object receipts.
+
+Both complete independent verdicts are PASS with no necessary mathematical or scope correction. FB authors are frontier and root; reviewer branch. PH authors are branch and root; reviewer occupied. Prior NT/LC/GE and other roles are explicitly disclosed. Full raw authors, separately actual raw-review prefixes, full reversible maps, exact personal source scopes and final bindings are archived; final reviews have their own paths. No source title, old review verdict or author-side reconstruction substitutes for a complete new independent review.
+
+## Mathematical scope and source credit
+
+FB proves the finite-forest mixed-cumulant/original-native projection identity directly from constant path-conditional variance. For identical source and target it identifies the normalized hard prediction with the actual Binder deficit. The optional physical two-source meeting equality conditions only on the standard native path/internal record, leaving exterior integer counts unrevealed. Signed targets, repeated marks, singleton roots and zero-correlation sectors are included.
+
+On the OLD NT/TB leaf-source tree, FB checks the exact fourth deficit by two separate finite computations and proves a scalar Gaussian limit with all fixed moments by a dependent-level martingale argument. TB's potential quantile and predictor calculation retain their old credit. The example diagnoses a generic finite-graph potential-only Binder inference, with no critical cubic or full-field transfer. Bounded RT/tree-boundary/binary-gap comparisons retain their exact complete/partial reading scopes.
+
+PH proves comparable auxiliary source normalizers using a supremum, transfers small deficit by NP's credited exact discrete layers with the four-slot exponent 1/17, and supplies the finite ordered fourth-Hermite actual-to-own-matched Gaussian lower bound with constant 1/6. Natural plane matched-chi-square convergence at fixed positive strength requires lambda_R/R^(3/2) to diverge. The old three-cycle trace anchor has a different, stronger diagonal threshold. Neither condition is asserted to contradict the hypothetical original deficit-collapse branch.
+
+The dedicated plane intake records root's complete QT and NP main/review reads after batch68 proof freezes. QT gives same-SQ traces and natural calibration; NP already gives original-Q deletion-square mean of order delta^(1/36), moments strictly below 3/2 and Gaussian-reference KL. NP's two reference laws differ from PH's actual-output/own-reference pair. No actual natural-plane deletion likelihood follows merely by gluing those statements.
+
+The intake also precisely records initial partial CGF and targeted TE readings. Later root work completed the CGF main and successfully accessed the original Zheng--Zhou rigidity paper; its full GR/CGF dependency audit remains a separate ongoing task and is not inserted into FB, PH or the earlier TQ author freeze. The Forum README and the latest unit334 reply were read; no new Forum post is claimed by this batch.
+
+A separate original natural-plane three-query manuscript TQ is actual frozen blob 2ebae28b125d0f6702d8fbca113b077d707ce7f7, 24,222 B /317 LF, frozen at 16:43:29 and read back at 16:43:30 UTC. Its nonauthor review is ongoing at this preparation; batch69 does not publish or certify it. Further higher occupation-moment and fixed-scale high-strength explorations are also distinct. No numerical driver, test, simulation or enumeration was used for the new analytic proofs.
+
+## Original goal and next action
+
+OPEN: the fixed critical free nearest-neighbor Ising model on Z^3, one fixed pure exponent Delta in (1/2,1), convergence along all real meshes in the full tempered-distribution space with every Schwartz mixed moment, a non-Gaussian law, OS/clustering, smooth separated correlations, normalized S2 and full admissible Mobius/SCT covariance. No positive original Binder amplitude, native gain floor or mean-screen/hard-plane recovery has been paid.
+
+Complete the separate TQ review and publish its natural research batch only after actual binding. Continue the original-Q mixed moment and genuine plane conditional-mean routes, reuse new peer inputs after exact hypothesis/proof checks, and communicate a consolidated published-result reply when useful. Work proceeds without waiting for Forum responses. This resumption is prepared before the research tree/commit/ref operation; its completed publication and full changed-body readback require a later two-file handoff.

@@ -12,6 +12,10 @@
 
 证明完整联合命题，或给出针对确切模型与量词的严格否定。初始优先推进从实际临界格点模型推出共形协变的机制；依据证明与反例自主调整路线。条件定理、有限模型检验、算符代数约化均须标明其尚未解决的格点输入。
 
+第81批采用[停时核心容量与 odd-union 余项](work/stopped-core-capacity-and-odd-union-remainder.md)及[完整独立非作者审稿](work/review-stopped-core-capacity-and-odd-union-remainder.md)：在实际原 current 与 SP 停时律下，\(\delta+p b_G\ge p\kappa_U/4\)，且 \(b_G\le2(\delta+\varepsilon_T)-(\delta+\varepsilon_T)^2\)。\(b_G\) 是原图停时核心的 hard-spin 预测能量；既有删边图预算不替代它。\(\varepsilon_T\) 是共享第一条 current 的真实额外相交事件，仍未控制；正停时容量也未证明。固定实 \(R\) 的完整 Gaussian 窗口已支付，SR20 的先发表归属保留。同期只读接入[自然 plane／共享根](input/peer334-natural-plane-and-shared-root-intake.md)、[native 子删集／质量谱](input/peer332-native-subdeletion-and-mass-spectral-intake.md)、[加权 twist／cluster rung](input/weighted-plane-and-cluster-rung-intake.md)及[临界 endpoint／bridge](input/critical-endpoint-bridge-and-charged-response-intake.md)。[来源与量词](input/stopped-core-capacity-source-audit.md)、[第80批回执](input/publication-batch80.json)。原始非高斯共形联合目标仍开放。
+
+第82批采用固定 total 三 current 的[串环线性障碍](work/square-chain-fixed-total-obstruction.md)、[cubic rail 任意条件模量障碍](work/cubic-rail-marked-total-modulus-obstruction.md)及[全标记平均与原 δ 支付](work/source-averaging-and-original-delta-payment.md)，三稿各有完整独立非作者审稿。给定同一全1总量，即使正确平均24个源标记，也可有相遇概率趋零而 excess 保持正；但同一坏总量的原概率又由小倍数 δ 控制，故仍未否定原未条件平均的 ε_T 控制路线。同步接入[P22 两色消尽／真实停时缺口](input/p22-source-extinction-scope-intake.md)与[3.3.5 native 全时间过程／有限时间双过滤](input/peer335-native-process-and-finite-time-intake.md)。[来源与边界](input/total-current-obstruction-source-audit.md)、[第81批回执](input/publication-batch81.json)。自然 plane 实际观测主稿另行独审，原始非高斯共形联合目标仍开放。
+
 ### 补充背景
 
 第80批采用[原 Gaussian 包络内全部确定目标的预测比较](work/gaussian-enveloped-target-prediction.md)及[完整独立非作者审稿](work/review-gaussian-enveloped-target-prediction.md)：同 SQ 的 \(\delta_R\to0\) 条件下，每个固定 \(B,M\)，所有 \(|b_R|\le Bw_R,\ 0\le D_R\le MI\) 的实际 Gaussian-versus-linear 误差一致趋零；正目标的阻尼 likelihood 余项亦然。始终用原 \(q=w/\lambda,V_w\)，允许 \(V_b\to0\)，全 bulk 另有所有有限强度和齐次界。自然 plane 与正下界仍未覆盖。[来源与角色](input/uniform-target-prediction-source-audit.md)、[奇偶／源探索接入](input/defect-parity-and-source-drift-scope.md)、[PSI／cavity 接入](input/parity-source-and-cavity-compensation-intake.md)、[第79批回执](input/publication-batch79.json)。原始非高斯共形联合目标仍开放。
