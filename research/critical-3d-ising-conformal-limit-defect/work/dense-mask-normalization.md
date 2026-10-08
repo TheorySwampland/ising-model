@@ -266,6 +266,8 @@ All central occupancy averages have this same exponential rate. Their finite pre
 
 The full single interval lies at the extreme occupancy \(m=n\), outside (14). Its self-cost \(c_n=-\log H_{\{1,\ldots,n\}}\) remains unresolved: this theorem proves neither finiteness nor divergence of its large-length limit. It proves a canonical annealed normalization for genuinely dense full-strength masks.
 
+The [extreme mask boundary theorem](extreme-mask-boundary.md) reaches occupancies near the full interval: a hole fugacity with \(z\log n\to0\) recovers its actual boundary normalization after the exact bulk pressure is removed. It also gives a quantitative rare-hole Poisson law and the uniform fixed-\(r\) deletion average \(q^r+O_r(\log n/n)\), retaining \(H_n\) itself in the denominator. Finiteness of the large-length self-cost remains open.
+
 ## Source and review
 
 The [complete source](../msg/dense-mask-normalization.md), equations (1)–(23), contains the exact physical annealing, the two-minus-exterior estimate, the uniform lattice local limit, and both density bounds. Its [completed independent review](../msg/dense-mask-normalization-review.md) and the research lead's full reconstruction passed all constants, parity factors, physical limits, and the distinction from the unresolved single-interval cost. This canonical consolidation adds no new claim.

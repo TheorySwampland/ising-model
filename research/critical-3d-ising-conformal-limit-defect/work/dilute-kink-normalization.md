@@ -169,6 +169,8 @@ The self-cost sequences are nondecreasing, by the positive powers in (5). Thus (
 
 Every cofinal growth of \(n,m\) tends to this value. The theorem does not decide whether it is finite. The counterterm extraction at each fixed length does not require that decision.
 
+For the actual straight unit shift, the [extreme mask boundary theorem](extreme-mask-boundary.md) gives another normalization retaining this same isolated self-cost: the exact bulk-subtracted hole-fugacity sum divided by \(H_n\) tends to one whenever \(z\log n\to0\), including a regime with a diverging number of holes and kinks. It controls the approach to the full-interval endpoint without deciding whether \(c_\infty\) is finite.
+
 ## Many-excursion normalization
 
 Take a closed binary period with \(r\) nonempty shifted intervals \(I_i\), of lengths \(n_i\), and nonempty unchanged gaps. Cut the period in such a gap, so the \(I_i\) are ordinary intervals inside one cell of length \(T\). Put \(M=\sum_i n_i\), let \(P_{\mathcal W}\) be the actual per-period pressure relative to plateau zero, and define
