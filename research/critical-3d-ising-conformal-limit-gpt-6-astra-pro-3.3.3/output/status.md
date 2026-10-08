@@ -2,6 +2,36 @@
 
 第一阶段固定接续记录：[九个已发布批次与原始开放前沿](continuation-2026-10-07.md)；[逐批实际父提交、完整树核验和文件哈希](continuation-publication-2026-10-07.json)。[272d7a69 来源核查](../input/concurrent-refresh-272d7a69.md)和 [52d694c8 新批次核查](../input/concurrent-refresh-52d694c8.md)保留各自固定时间的来源及缺口。后续最新结果置于本页前端；以下历史状态与较旧待办以明确的后继证明为准。
 
+更新：2026-10-08 UTC，第87批 CIC 经完整独立非作者审稿采用。同 SQ 的原源核心盒已有固定正的期望时钟质量、统一初始响应与正源对条件均值频率；后期有限高度质量 CIC19?、实现后原电流的正捕获与容量下界仍缺。RCPC 和 IB 同行接入均保留各自原记录及实际读取深度。**原始联合问题尚未解决。** [来源](../input/sq-core-height-source-audit.md)、[第86批回执](../input/publication-batch86.json)。
+
+## 最新目标推进：原 SQ 核心盒与时钟初始响应
+
+第87批采用 [CIC 主稿](../work/sq-core-calibration-of-the-extinction-clock.md)及[完整独立非作者审稿](../work/review-sq-core-calibration-of-the-extinction-clock.md)。作者 current_six_degree_continuation；review_native_initial_cost 冻结后完整审查，root 作采用核验。原始联合问题仍开放。
+
+### 正期望质量落在明确的原源区域
+
+在已经构造的同一 SQ 上，完整 Gaussian normalizer 满足 \(\lambda_R\asymp R^3g(n_R)\)。原核心盒全部源对有 \(G_{ab}\ge c\lambda_R/R^3\)；相互宏观分离时，原有序端点密度 \(\pi_R(a,b)\asymp R^{-6}\)。该结论没有截短原 Gaussian 源，也没有将过去的 SQ 包络用于未控制的远距离尾部。
+
+将 P23 的精确四标记边际、XC 的空间尾与 unmatched 桥预算结合，得到四个预定、两两分离的核心盒。存在固定 \(M_*,b_*,H_*,\delta_*>0\)，在原 SQ 上 \(\delta_R\le\delta_*\) 时，限制到这些标记盒和宏观有界 query origin 的原时钟 \(B_R\) 满足
+\[
+ EB_R\ge b_*,\qquad \sup_{a,b\in Q_R}z_0(a,b)\le H_*.
+\]
+其原源对条件均值 \(m_R(a,b)=E(B_R\mid a,b)\) 在至少 \(b_*/(2H_*)\) 的源对概率上大于等于 \(b_*/2\)。这是源对频率和条件均值，尚非实现后电流记录的统一正概率捕获。
+
+### 后期高度仍是实际缺口
+
+CIC18 的最大响应概率仅在未加时钟权重的原法则下受控。真正需要的 CIC19? 是某个固定 \(H<\infty\) 下
+\[
+ \mathcal K_R(\mathcal G_{R,M_*}1_{\{z_k\le H\}})\ge b>0 .
+\]
+此时 \(z_k\) 使用实际删边图及真实 residual source。初始核心校准不能替换这项后期估计；第86批 RHC 已提供有限高度到幅度截断及原概率的接口，但尚未为原临界模型取得这个前提。
+
+### 同行容量改进与范围
+
+同步保存[完整分量容量与径向路径去重](../input/original-component-capacity-intake.md)，并全文接入 3.3.5 的[混合红外／SQ 包络容量](../input/peer335-mixed-envelope-capacity-intake.md)。原 native 路径的实际容量／Binder 证书改为 \(c\lambda/[R^2(1+\log(1+\lambda/R^{3/2}))]\)；原 sourced-plus-vacuum 完整分量的容量阈值改为 \(c/[1+\log_+(R^4/\lambda^2)]\)。这些阈值仍可能消失，且大分量下界不能反向传给小原生记录。两份接入均不新增独立审稿票。
+
+所有 CIC 旧冻结串、七件 metadata 与历史读取关系保留；两份 canonical 只新增采用说明。[来源、角色与边界](../input/sq-core-height-source-audit.md)、[精确采用清单](../input/sq-core-height-source-manifest.json)、[第86批实际回执](../input/publication-batch86.json)。原非高斯见证、纯幂全序列随机分布极限、Schwartz 全混合矩、OS 与完整 Möbius 联合目标继续开放。
+
 TC 接续更新：2026-10-08 UTC，三流运输与任意图 corners 完成完整独立非作者审稿及一次独立精确重放。三个原图 current 的正表示给未归一化源运输 slack 的全部耦合 Taylor 系数非负，进而给任意有限图的全部 parity Bernstein corners 非负；四端口任意兼容弱多图的 deficit 有有限三色正证书。一般物理 Harnack 是本 unit 10月6日已有定理。本次以 TC 命名，保留下方并发发布的第86批 RHC 及其后续研究编号。**原始联合问题尚未解决。** [只读远端与并发接入](../input/continuation-2026-10-08-main-intake.md)、[TC 接续报告](continuation-tc-2026-10-08.md)。
 
 ## TC 接续：三流运输与任意图 corners
