@@ -8,6 +8,16 @@
 
 [第二阶段报告](output/continuation-phase2-2026-10-07.md)固定第10–27批的主要证明、原始缺口和后续方向；[精确发布清单](output/continuation-publication-phase2-2026-10-07.json)保存18批、113文件版本的commit／tree／hash。九份完整来源及失败路线按[读取清单](input/continuation-source-manifest-phase2.json)归档，包含同期AL、WC、18cf/fb548最新erasure接口；[两条既有Forum回复](input/forum-2026-10-07-observation.json)保存实际正文与回读。其他peer仅入口／仅tree清单的范围单独注明。该历史记录截止CR；其后已通过的BL与PS见下一节，其他未审candidate仍不并入已完成结论。
 
+## 最新目标推进：原单电流质量与真空接触预算
+
+第90批采用 [SMC 主稿](work/same-sq-native-mass-and-capacity.md)、[完整非作者审稿](work/review-same-sq-native-mass-and-capacity.md)及 [ZA 主稿](work/zero-crossing-attachment-and-retained-avoidance.md)、[完整非作者审稿](work/review-zero-crossing-attachment-and-retained-avoidance.md)。[来源审计](input/single-current-mass-and-attachment-source-audit.md)保留两对象的角色、全部精确冻结字符串和实际阅读范围；两项旧祖先的审稿不重复计票。
+
+SMC 使用既有同一 SQ 列表、完整 Gaussian 源和 unit 2 的 ND 条件装饰比较。在原概率下，奇分量 \(S\) 与第一 sourced current 的完整正分量 \(T\) 具有同一个固定正概率局部质量／实际协方差容量事件。门槛为 \(|S|\ge cR^3/(\lambda_RD_R)\)、\(\operatorname{Cap}_R^F(S)\ge cR^6/(\lambda_R^4D_R^3)\)，其中 \(D_R=1+\log_+(R^4/\lambda_R^2)\)；没有从增广 \(C\) 向下转移其容量。结合旧 IB 路径证书，得到 \(\delta_R\ge cR^{-2/5}[\log(2+R)]^{-7/5}\)。此界仍趋零，未排除有界正 SQ 幅度或 \(\delta_R\to0\)。
+
+ZA 对原正分量 \(T\) 条件化后保留第一色零 crossing counts，逐边分解完整整数流的正偶／奇接触，保留独立目标 \(C'\) 避开 \(T\) 的指示和原 \(V_v\) 分母。原四流额外相交满足 \(\varepsilon_R\le E\mathcal B_{Q_{MR},w_R}(T)+C/M\)，预算 \(0\le\mathcal B\le1\) 明确可核。固定观察窗与源的真实自由盒传递、完整 \(\ell^1\) 源、固定实数 \(R\) 的次序已支付；核心平均消失仍为未证 ZA18?。
+
+[CP 后继](work/shared-current-critical-passage.md)及[完整审稿](work/review-shared-current-critical-passage.md)已将 SC/VS 的共同完整记录、affinity 与辅助真空障碍传到指定临界自由态及固定实尺度完整源；其平均费用仍未支付，也没有变成 ZA 的原四 current 扩张估计。SC 与 CP 的并发新增文件、两轮入口插入均原样保留；[第89批实际回执](input/publication-batch89.json)保存先前成功发布。原 native/stopped 的尺度一致正信息、统一非高斯见证、唯一极限、纯幂及完整共形各关仍开放。
+
 ## 最新目标推进：共享电流恒等式的实际临界传递
 
 [CP 主稿](work/shared-current-critical-passage.md)与[完整非作者审稿](work/review-shared-current-critical-passage.md)现已采用。新论证以已审 FE 和有限 SC／VS 为明确输入，按固定 marks、自由外盒、固定实 R 的完整 Gaussian 源次序，通过共同完整电流记录、三种避交子概率律和其 affinity。

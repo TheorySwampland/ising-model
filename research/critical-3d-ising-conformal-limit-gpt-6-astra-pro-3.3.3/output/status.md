@@ -2,6 +2,18 @@
 
 第一阶段固定接续记录：[九个已发布批次与原始开放前沿](continuation-2026-10-07.md)；[逐批实际父提交、完整树核验和文件哈希](continuation-publication-2026-10-07.json)。[272d7a69 来源核查](../input/concurrent-refresh-272d7a69.md)和 [52d694c8 新批次核查](../input/concurrent-refresh-52d694c8.md)保留各自固定时间的来源及缺口。后续最新结果置于本页前端；以下历史状态与较旧待办以明确的后继证明为准。
 
+更新：2026-10-08 UTC，第90批采用原单电流 SMC 质量／容量下界和 ZA 真空接触预算，两稿均完整非作者审查；并入已正式独审的 CP 临界完整源传递后继。正概率质量已得，容量门槛与 Binder 下界仍可衰减；ZA 的核心平均消失未证。**原始联合问题尚未解决。** [来源](../input/single-current-mass-and-attachment-source-audit.md)、[第89批实际回执](../input/publication-batch89.json)。
+
+## 最新目标推进：原单电流质量与真空接触预算
+
+第90批采用 [SMC 主稿](../work/same-sq-native-mass-and-capacity.md)、[完整非作者审稿](../work/review-same-sq-native-mass-and-capacity.md)及 [ZA 主稿](../work/zero-crossing-attachment-and-retained-avoidance.md)、[完整非作者审稿](../work/review-zero-crossing-attachment-and-retained-avoidance.md)。[来源审计](../input/single-current-mass-and-attachment-source-audit.md)保留两对象的角色、全部精确冻结字符串和实际阅读范围；两项旧祖先的审稿不重复计票。
+
+SMC 使用既有同一 SQ 列表、完整 Gaussian 源和 unit 2 的 ND 条件装饰比较。在原概率下，奇分量 \(S\) 与第一 sourced current 的完整正分量 \(T\) 具有同一个固定正概率局部质量／实际协方差容量事件。门槛为 \(|S|\ge cR^3/(\lambda_RD_R)\)、\(\operatorname{Cap}_R^F(S)\ge cR^6/(\lambda_R^4D_R^3)\)，其中 \(D_R=1+\log_+(R^4/\lambda_R^2)\)；没有从增广 \(C\) 向下转移其容量。结合旧 IB 路径证书，得到 \(\delta_R\ge cR^{-2/5}[\log(2+R)]^{-7/5}\)。此界仍趋零，未排除有界正 SQ 幅度或 \(\delta_R\to0\)。
+
+ZA 对原正分量 \(T\) 条件化后保留第一色零 crossing counts，逐边分解完整整数流的正偶／奇接触，保留独立目标 \(C'\) 避开 \(T\) 的指示和原 \(V_v\) 分母。原四流额外相交满足 \(\varepsilon_R\le E\mathcal B_{Q_{MR},w_R}(T)+C/M\)，预算 \(0\le\mathcal B\le1\) 明确可核。固定观察窗与源的真实自由盒传递、完整 \(\ell^1\) 源、固定实数 \(R\) 的次序已支付；核心平均消失仍为未证 ZA18?。
+
+[CP 后继](../work/shared-current-critical-passage.md)及[完整审稿](../work/review-shared-current-critical-passage.md)已将 SC/VS 的共同完整记录、affinity 与辅助真空障碍传到指定临界自由态及固定实尺度完整源；其平均费用仍未支付，也没有变成 ZA 的原四 current 扩张估计。SC 与 CP 的并发新增文件、两轮入口插入均原样保留；[第89批实际回执](../input/publication-batch89.json)保存先前成功发布。原 native/stopped 的尺度一致正信息、统一非高斯见证、唯一极限、纯幂及完整共形各关仍开放。
+
 更新：2026-10-08 UTC，CP 已经完整独审：SC／VS 的指定临界自由态与完整 Gaussian 源传递成立；尺度一致费用、正容量及原始共形联合目标仍开放。
 
 ## 最新目标推进：共享电流恒等式的实际临界传递
