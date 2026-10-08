@@ -135,3 +135,32 @@ The [bounded observation](../work/low-dimensional-allocation-observation.md) is 
 A finite-pin product face in the actual critical allocation disproves generic posterior lattice-condition preservation for this channel. It does not disprove the special source-covariance sign. Thus useful new work must estimate that particular covariance or another controlled residual. An increasing scalar statistic by itself supplies no further justification. The one-coordinate alternative preserves FKG but retains the explicit \(\sum_i u_i^2\) sampling cost.
 
 Neither branch yet controls the actual positive-time averaged \(H_m\) square, and even such a bound would leave the nonvanishing Gaussian-source spatial ratio as a separate obligation. The current allocation weights, source normalizer and full prescribed target remain unchanged. The new evidence supports these focused quantitative questions, with the older generic scans and already settled posterior mechanisms held closed.
+
+## Decision after the source, spatial and trace batch
+
+The [tenth batch](../output/batch-10.md) completes four new proofs and their separate nonparticipant reviews. It changes the admissible next steps in three concrete ways.
+
+First, the [actual spatial theorem](../work/batch10-spatial-response-bridge.md) proves that every admissible diagonal strength choice on the original Gaussian-source ball has at most the order already attained by the uniform and source-adapted choices:
+\[
+\sup_{D_ucD_u\preceq I}A(u)
+\asymp\frac{\lambda_R^2}{R^3\mathcal B(2R)}
+\asymp\frac1{|I_R|\sum_x\nu_R(x)^2}.
+\]
+Positive-definite mass comparison, cubic boundary sectors and the Gram-matrix bound pay the optimization step without an exponent assumption. A new diagonal choice on the same ball cannot supply the missing nonvanishing coefficient. The necessary next spatial estimate is the actual reverse concentration bound \(\sum_x\nu_R(x)^2\le C/|I_R|\). Published infrared and lower-correlation estimates give only a vanishing bound here. The enlarged two-current collision lower bound \(A/4\) also cannot be transferred backward through the available \(\delta\le P(K\cap K'\ne\varnothing)\) comparison.
+
+Second, the [bounded-bit proof](../work/batch10-logistic-source-covariance.md) establishes the covariance sign for dominant sources and every source on at most two sites, but disproves the stronger arbitrary odd-bit claim on an actual connected path with the original uniform source. Its nonlinear sign-of-d observation and a sharp logistic of d are different from the fixed weak linear statistic. On that same path family the latter still has \(\limsup b^2/\delta\le4/27\), and for all models \(b_{1/3}\le\sqrt A/3\). Thus the surviving question is the specific weak linear covariance for diffuse original sources, or a direct useful bound such as \(\delta\ge A/9\). The latter is sufficient, not established. The near-dominance residual is explicit but has no proved smallness for the full growing Gaussian source. No further search for an all-odd-bit sign theorem is justified after the physical counterexample.
+
+Third, the [positive thermal estimate](../work/batch10-positive-thermal-response.md) now proves
+\[
+\|R_+\|_{\rm HS}\le
+[24+\sqrt{48\operatorname{Tr}M^2+96}]\sqrt A.
+\]
+The trace appears in an exact six-term norm identity. The particular intermediate upper cannot satisfy a uniform A budget: its norm diverges on connected induced paths where the actual positive response is exactly zero. Its retained negative term does not cancel the source-deficit times spectator-pair contributions. A new argument must keep more of the actual current connectedness or directly estimate the normalized score before taking positive parts and squared sums. Entrywise sixth-cumulant signs cannot be replaced by pair-flattening matrix positivity, which has a separate exact two-spin counterexample.
+
+The separately proved [trace compatibility](../work/batch10-trace-spatial-compatibility.md) excludes a convenient special-case closure on the intended ball:
+\[
+\operatorname{Tr}M^2\ge cRA^2.
+\]
+Bounded trace forces vanishing signal, while nonvanishing A forces at least linear trace growth. This conclusion is about the actual critical Gaussian source, but only rejects combining this trace-dependent sufficient bound with bounded trace on the original observation ball. It does not prove a lower bound on the actual thermal response, or rule out another observation scheme.
+
+Priority therefore remains a connected cancellation for the actual four-distinct positive thermal response, a direct normalized positive-time averaged source-Hessian bound, or the fixed weak linear covariance for diffuse sources. The spatial anti-concentration estimate is an independent requirement for those observation routes. Each further development should identify the exact unpaid estimate it changes. The completed path, dimer, posterior-face, tree-threshold and auxiliary-current tests remain recorded without new broad enumeration. The original full scaling-limit and conformal problem remains unresolved.
