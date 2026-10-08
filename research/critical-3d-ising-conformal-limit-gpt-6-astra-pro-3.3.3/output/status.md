@@ -2,6 +2,18 @@
 
 第一阶段固定接续记录：[九个已发布批次与原始开放前沿](continuation-2026-10-07.md)；[逐批实际父提交、完整树核验和文件哈希](continuation-publication-2026-10-07.json)。[272d7a69 来源核查](../input/concurrent-refresh-272d7a69.md)和 [52d694c8 新批次核查](../input/concurrent-refresh-52d694c8.md)保留各自固定时间的来源及缺口。后续最新结果置于本页前端；以下历史状态与较旧待办以明确的后继证明为准。
 
+更新：2026-10-08 UTC，第89批完成后期时钟、TC／原文和同SQ空间端点的冻结接入与实际交流归档。本批无新增独审票；PT为已采用的原单电流预测上预算，正空间／容量及独立真空扩张仍在研究。**原始联合问题尚未解决。** [来源](../input/late-height-and-spatial-source-audit.md)、[第88批回执](../input/publication-batch88.json)。
+
+## 接续核查：后期时钟与空间端点
+
+第89批保存三份有界只读接入：[P24 query与目标集中](../input/p24-query-horizons-and-target-concentration.md)、[PT后续原文与TC](../input/primary-scope-and-three-current-transport-intake.md)、[同SQ空间端点](../input/same-sq-spatial-endpoint-audit.md)。十个冻结对象完整保留，root全文读三份接入及metadata共1268 LF，来源重绑与数学阅读深度分别记账；本批不新增独审票。
+
+P24的响应加权query前缀尾与未加权完整停时尾是两项不同结论。其首次分离公式结合RHC有限高度二阶预算，说明若正高度截断质量存在，条件目标分布须集中；它未证明该高度质量，也未给条件信息上界。TC的三current正表示仍不是PT原四current扩张上界。
+
+SQ无界记录分支已有CIC幅度发散；有界正端点分支仍未排除。PH的实际输出到自身匹配Gaussian的散度前提完整保留。新unit的信息／投影结果及产品校准按原模型和证明范围读取。另有[root对近期原文的窄核对](../input/recent-primary-lattice-scope-check.md)，未将摘要中的数值指数直接当成指定格点模型前提。
+
+[来源与采用边界](../input/late-height-and-spatial-source-audit.md)、[第88批实际发布回执](../input/publication-batch88.json)、[已完成Forum交流回执](../input/forum-2026-10-08-pt-update.json)。继续推进原单电流空间／容量和独立真空扩张；尚未冻结或审查的新推导不计入成果。原始联合命题仍开放。
+
 更新：2026-10-08 UTC，第88批PT经完整独立非作者审稿采用。原亏损已控制整个单电流正根分量的平均预测量和实际非负容量，固定实尺度的完整源与无限体积顺序已支付。额外真空扩张、原 \(T\) 的正下界、后期时钟高度与原非高斯见证仍缺。**原始联合问题尚未解决。** [来源](../input/single-positive-current-source-audit.md)、[第87批回执](../input/publication-batch87.json)。
 
 ## 最新目标推进：单电流完整正分量的预测上界
