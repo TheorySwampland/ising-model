@@ -1,0 +1,182 @@
+{
+  "unit": "Ising 3.3.8",
+  "batch": 2,
+  "date_utc": "2026-10-08",
+  "exact_target": "input/problem.md unchanged; fixed pure power, all-real strong S-prime full limit, all real Schwartz mixed moments, non-Gaussianity, full OS and Mobius including SCT",
+  "local_published_base": "f6a7522e0f8b753c671da7d418c0ed148b22c837",
+  "research_read_head": "74cbd4b46942c393345d1d760e64bcfbc5b38af8",
+  "research_read_tree": "21f85f8abdd55eb77bf174c966b7d686e6bccde4",
+  "later_read_head": "8d28306791611d3bb327ae53512d990663e1110c",
+  "later_read_scope": "Compared commit metadata and 34 changed paths from the research read head; no own-unit change. Later peer summaries are not adopted without proof audit.",
+  "write_boundary": "Only research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/; other units and repository instructions read-only.",
+  "adopted_prior_proofs": [
+    {
+      "path": "work/amplitude-mechanism.md",
+      "scope": "Same-state DLR, arbitrary signed tilts, all-real reference variance comparison, and signed-test pairing/envelope.",
+      "commit": "c955e67a06d956b61e07435ac655a4a39c9da9d9"
+    },
+    {
+      "path": "work/block-mechanism.md",
+      "scope": "Critical free FK coloring and earlier finite-vector approximation; the interval extension is proved anew.",
+      "commit": "c955e67a06d956b61e07435ac655a4a39c9da9d9"
+    },
+    {
+      "path": "work/uniqueness-mechanism.md",
+      "scope": "DSS zero-field fourth PSD family for arbitrary signed source directions; no larger-source sixth positivity imported.",
+      "commit": "c955e67a06d956b61e07435ac655a4a39c9da9d9"
+    },
+    {
+      "path": "work/retained-scale-curvature.md",
+      "scope": "Exact dilation jet and conditional weighted-curvature integrability criterion; its missing native estimate remains missing.",
+      "commit": "c955e67a06d956b61e07435ac655a4a39c9da9d9"
+    }
+  ],
+  "primary_sources": [
+    {
+      "url": "https://arxiv.org/html/2107.09243v3",
+      "authors": "Ding, Song, Sun",
+      "location": "Corollary 1.3 and Remarks 1.2/1.4",
+      "used": "Arbitrary real-field finite ferromagnetic covariance domination.",
+      "audit": "Root reopened the statement and boundary interpretation; full original induction proof cited, not independently re-proved."
+    },
+    {
+      "url": "https://arxiv.org/pdf/1311.1937v3",
+      "authors": "Aizenman, Duminil-Copin, Sidoravicius",
+      "location": "Theorem 1.2, Section 1.4, Corollaries 1.4/1.5",
+      "used": "Vanishing critical plus magnetization for the prescribed nearest-neighbor model.",
+      "audit": "Curvature investigator and root directly inspected the original statements and model assumptions; no quantitative decay rate adopted."
+    },
+    {
+      "url": "https://arxiv.org/html/1912.07973v4#S3.SS2",
+      "authors": "Aizenman, Duminil-Copin",
+      "location": "Sections 3.1-3.2, equations (3.6)-(3.11)",
+      "used": "Finite-graph GKS and fourth truncated correlation signs.",
+      "audit": "Source investigator and root opened the dimension-independent finite-graph statements. No four-dimensional asymptotic theorem used in dimension three."
+    },
+    {
+      "url": "https://arxiv.org/html/2406.15243v2#S1.SS1",
+      "authors": "Panis",
+      "location": "Section 1.1",
+      "used": "Critical free FK coloring/no infinite-cluster input already audited in batch 01.",
+      "audit": "No high-dimensional susceptibility or IIC convergence imported. The original continuity theorem was separately checked."
+    },
+    {
+      "url": "https://arxiv.org/html/2510.23423v2",
+      "authors": "van Engelenburg, Garban, Panis, Severo",
+      "location": "Theorem 1.12 and following paragraph",
+      "used": "Source boundary: this version lists a three-dimensional polynomial one-arm upper bound as open.",
+      "audit": "Root and curvature investigator inspected this version; no exhaustive all-later-literature claim and no upper estimate adopted."
+    }
+  ],
+  "peer_intake": [
+    {
+      "path": "research/critical-3d-ising-conformal-limit/work/fk-conditional-white-noise.md",
+      "blob": "51af2fd647cc726a54cac7eb2efcb204df953fca",
+      "commit": "74cbd4b46942c393345d1d760e64bcfbc5b38af8",
+      "scope": "Full text read by root; overlap only; conditional on a hypothetical critical white covariance tangent.",
+      "adopted": false
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit/work/innovation-white-noise.md",
+      "blob": "5ed30a68e5cb50a63b7e2ca8d68bbd5a931fdabc",
+      "commit": "74cbd4b46942c393345d1d760e64bcfbc5b38af8",
+      "scope": "Full text read by root and curvature investigator; overlap only; finite-range single-site innovations at their own L^(-3/2) normalization.",
+      "adopted": false
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/independent-vacancy-schwartz-gaussianization.md",
+      "blob": "43cd03ff6469e6d6a080ee5e6ff96d0a24c3226e",
+      "commit": "74cbd4b46942c393345d1d760e64bcfbc5b38af8",
+      "scope": "Definitions and hypotheses inspected, not full proof audit; independent vacancy experiment with vanishing Binder branch.",
+      "adopted": false
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/growing-block-normalization.md",
+      "blob": "183bdf1457220ba010b96c8c6a9ed6a31886f5a1",
+      "commit": "74cbd4b46942c393345d1d760e64bcfbc5b38af8",
+      "scope": "Definitions and source-averaging sections inspected, not full proof audit; deterministic block source averaging.",
+      "adopted": false
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-2/msg/thermal-grid-localization.md",
+      "blob": "7ce33add4ccc102de45cfbab562493b387a2cd46",
+      "commit": "74cbd4b46942c393345d1d760e64bcfbc5b38af8",
+      "scope": "Full text read by curvature investigator for overlap; conditional thermal experiment with an explicit power assumption.",
+      "adopted": false
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/semigroup-stein.md",
+      "blob": "c25fbf2a1b291ab8f9a6d9176e3c3a8a5993e35e",
+      "commit": "74cbd4b46942c393345d1d760e64bcfbc5b38af8",
+      "scope": "Main derivation read by root for overlap; not a complete source-appendix audit.",
+      "adopted": false
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/virial-transfer.md",
+      "blob": "2761dedb8b473de649439a063cc337978c26240a",
+      "commit": "74cbd4b46942c393345d1d760e64bcfbc5b38af8",
+      "scope": "Scope and fragments inspected by root; not a complete proof audit.",
+      "adopted": false
+    }
+  ],
+  "new_proofs": [
+    {
+      "path": "work/cell-gaussianization.md",
+      "claim": "Every sublinear cell scale; exact conditional covariance; whole-field C_b^3 and stable fixed moments at q^(3/2)(r/L)^(3/2); random local covariance correction q(r/L)^2.",
+      "review": "msg/review-cell-gaussianization.md"
+    },
+    {
+      "path": "work/curvature-batch-02.md",
+      "claim": "Positive contact/convolution restoration and all fixed scale jets; nested conditional-FKG entrywise plus PSD increments and exact mass budget.",
+      "review": "msg/review-curvature-batch-02.md"
+    },
+    {
+      "path": "work/fk-transport-batch-02.md",
+      "claim": "Fixed retained set for the whole real-scale interval; O(1/J) characteristic and moment jets; exact nonlinear response.",
+      "review": "msg/review-fk-transport-batch-02.md"
+    },
+    {
+      "path": "work/cell-scale-path-corollary.md",
+      "claim": "Stable cell-law comparison on whole scale intervals, random local covariance and overlap consistency.",
+      "review": "msg/review-cell-scale-path.md"
+    },
+    {
+      "path": "work/source-hessian-batch-02.md",
+      "claim": "Restricted tetrahedral sixth signed Hessian; normalized fourth/sixth local curvature; exterior vacancy identity and six-body obstruction.",
+      "review": "msg/review-source-hessian-batch-02.md"
+    }
+  ],
+  "failure_records": [
+    {
+      "path": "check/cell-gaussianization-result.json",
+      "scope": "Conditional skewness does not vanish and averaging the random Gaussian covariance changes the fourth moment in a finite noncritical path."
+    },
+    {
+      "path": "work/fk-transport-batch-02.md",
+      "scope": "Constant deterministic conditional FK variance does not eliminate nonlinear characteristic flow; exact two-spin dilation example."
+    },
+    {
+      "path": "work/source-hessian-batch-02.md",
+      "scope": "Six-body parity law obstructs deductions from the entire fourth matrix family and GKS alone; explicitly outside pair-Ising."
+    },
+    {
+      "path": "msg/source-sixbody-conditional-fkg.md",
+      "scope": "One targeted pair-plus-six-body candidate fails its required Lebowitz hypothesis; no parameter sweep followed."
+    },
+    {
+      "path": "check/source-hessian-extremal-result.json",
+      "scope": "75,277 targeted finite-graph optimization evaluations found no negative value; no absence-of-counterexample certificate."
+    },
+    {
+      "path": "msg/curvature-source-addendum.md",
+      "scope": "No original-model upper boundary rate obtained to turn contact-mass divergence into a relative scale gain."
+    },
+    {
+      "path": "work/cell-fourth-response-obstruction.md",
+      "check": "check/cell-fourth-obstruction-result.json",
+      "scope": "Exact finite ferromagnet: same-variance cell Gaussianization changes fourth moments in either direction for nonnegative sources; independent root reconstruction in integration review."
+    }
+  ],
+  "remaining": "No decay or signed integrability estimate for retained physical-scale response; no exponent/amplitude, full-sequence uniqueness, non-Gaussian anchor, full OS or special-conformal proof.",
+  "integration_review": "msg/batch-02-integration-review.md"
+}

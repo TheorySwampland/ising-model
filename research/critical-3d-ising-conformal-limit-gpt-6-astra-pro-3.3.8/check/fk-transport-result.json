@@ -1,0 +1,72 @@
+{
+  "status": "passed",
+  "arithmetic": "exact fractions",
+  "assertion_count": 935,
+  "scope": "finite ES identity and fixed-head physical-source response coefficients; no critical-limit claim",
+  "graph": [
+    {
+      "vertex_count": 2,
+      "edge_count": 1,
+      "fk_state_count": 2,
+      "source_scenario_count": 4
+    },
+    {
+      "vertex_count": 3,
+      "edge_count": 2,
+      "fk_state_count": 4,
+      "source_scenario_count": 4
+    },
+    {
+      "vertex_count": 3,
+      "edge_count": 3,
+      "fk_state_count": 8,
+      "source_scenario_count": 4
+    },
+    {
+      "vertex_count": 4,
+      "edge_count": 4,
+      "fk_state_count": 16,
+      "source_scenario_count": 4
+    }
+  ],
+  "covariance_only_obstruction": [
+    {
+      "source_ratio": "1/5",
+      "fourth_response_wrt_ratio": "3000/2197"
+    },
+    {
+      "source_ratio": "1/2",
+      "fourth_response_wrt_ratio": "192/125"
+    },
+    {
+      "source_ratio": "2/3",
+      "fourth_response_wrt_ratio": "2160/2197"
+    },
+    {
+      "source_ratio": "1",
+      "fourth_response_wrt_ratio": "0"
+    }
+  ],
+  "derivative_order_calibration": [
+    {
+      "J": 1,
+      "fourth_response_error": "2"
+    },
+    {
+      "J": 2,
+      "fourth_response_error": "1"
+    },
+    {
+      "J": 3,
+      "fourth_response_error": "2/3"
+    },
+    {
+      "J": 8,
+      "fourth_response_error": "1/4"
+    },
+    {
+      "J": 31,
+      "fourth_response_error": "2/31"
+    }
+  ]
+}

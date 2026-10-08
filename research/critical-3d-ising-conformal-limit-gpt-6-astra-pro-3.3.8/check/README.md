@@ -1,6 +1,23 @@
 # Reproducible checks and their scope
 
-These checks accompany Ising 3.3.8 batch 01. The universal results are proved in the manuscripts and their independent reviews. Finite enumeration verifies algebra and calibrates failure examples; it is not a simulation or proof of the critical three-dimensional scaling limit.
+These checks accompany Ising 3.3.8 batches 01 and 02. The universal results are proved in the manuscripts and their independent reviews. Finite enumeration verifies algebra and calibrates failure examples; it is not a simulation or proof of the critical three-dimensional scaling limit.
+
+## Batch 02
+
+| Program | Recorded evidence | Scope |
+| --- | --- | --- |
+| [check_cell_gaussianization.py](check_cell_gaussianization.py) | [cell-gaussianization-result.json](cell-gaussianization-result.json): 991 exact assertions | Seven-site free path at rational high-temperature weight, all 128 configurations and eight revealed boundaries; conditional mean/covariance, polynomial replacement, nonzero stable third moment, random covariance and the row-mass Laplacian. |
+| [check_curvature_contact.py](check_curvature_contact.py) | [curvature-contact-result.json](curvature-contact-result.json): 1,763 exact assertions and 16 floating quadrature diagnostics | Contact/gradient coefficients, variance-mixture curvature, and the new positive nested innovation kernel on an eight-site periodic chain, with exact mass difference 2048/3281. |
+| [check_fk_transport.py](check_fk_transport.py) | [fk-transport-result.json](fk-transport-result.json): 935 exact rational assertions | Independent spin and FK enumeration on four finite graphs, fixed-head Gaussian replacement, and the physical-dilation covariance-only obstruction. |
+| [check_cell_fourth_obstruction.py](check_cell_fourth_obstruction.py) | [cell-fourth-obstruction-result.json](cell-fourth-obstruction-result.json): 45 exact rational assertions | Three-site unequal-coupling ferromagnet; exact same-variance cell Gaussianization changes fourth moments in either direction for different nonnegative sources. |
+| [source_hessian_tetrahedron.py](source_hessian_tetrahedron.py) | [source-hessian-tetrahedron-result.json](source-hessian-tetrahedron-result.json): PASS | 115 feasible quartet/source cases with all 203 sixth-label partitions, rational quotient-series derivatives, 24 tetrahedral symmetries, six-body obstruction, 36 fourth matrices and 4,096 GKS comparisons. |
+| [source_hessian_extremal.py](source_hessian_extremal.py) | [source-hessian-extremal-result.json](source-hessian-extremal-result.json) | One targeted four-/five-spin floating minimization, 75,277 evaluations; no negative value found. This is not a certificate for all graphs, couplings, or source coefficients. |
+
+The five finite calibration programs use exact rational arithmetic for their finite identities and the Python standard library; only the displayed contact quadrature diagnostics are floating. The targeted optimizer uses NumPy and SciPy and records its seed, bounds and actual evaluation counts. It should not be rerun merely because the larger conjecture remains open.
+
+Run a needed batch-02 calibration from this unit directory using, for example, the command “uv run python check/check_cell_gaussianization.py”. Each program's argument parser or final output statements specify its companion report destination. See the corresponding manuscript for the infinite-state proof and its independent review. The subsequent single-point six-body candidate failed a stated hypothesis and is recorded in [the failure note](../msg/source-sixbody-conditional-fkg.md); it did not trigger a parameter scan.
+
+## Batch 01
 
 Run the commands below from this unit directory, using the repository's `uv` convention. The first two programs write their companion JSON report. The independent review program writes JSON to standard output.
 
