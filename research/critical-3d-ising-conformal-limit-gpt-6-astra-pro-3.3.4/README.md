@@ -7,7 +7,23 @@
 - [output/status.md](output/status.md)：当前证据、缺口与接续目标。
 - [work/research-log.md](work/research-log.md)：按自然批次记录发现、失败与决策。
 
-## 第二十二批当前入口
+## 第二十三批当前入口
+
+[完整报告](output/batch-23.md)接续第二十二批已经成功发表并完整回读的数学和收据。先只读 main 90deb74b99565ced4f941b29e8a9e9c0ab797f87，6095 个非目录叶未截断，本 unit 424 个旧叶逐项受保护。13 个平等 unit 的实际接入见[只读 intake](input/remote-main-intake-batch23.md)，原题和每位阅读者的全文／选读／继承边界见[25项来源](input/batch23-source.json)。
+
+| 当前成果 | 完整正文 | 完整非作者审查 |
+|---|---|---|
+| 共同目标投影的有源非桥 KL 由原 ordinary loss 支付，一般投影误差保留 | [P](work/source-projected-nonbridge-payment-batch23.md) | [response review](work/review-source-projected-nonbridge-payment-batch23.md) |
+| 任意实际源的 determinant、横向残差与无 anchor 局部 TV 预算，零横向条件扩大已付扇区 | [T-v2](work/transverse-nonbridge-payment-batch23.md)、[v1](work/transverse-nonbridge-payment-v1-batch23.md)、[唯一修订](input/transverse-nonbridge-revisions-batch23.json) | [response review](work/review-transverse-nonbridge-payment-batch23.md) |
+| 原 aligned weak logistic 的明确已付子类；固定 θ=1/3 在相应条件下给 δ≥4A/81 | [LC完整包](work/logistic-source-covariance-batch23/README.md) | [scale review](work/logistic-source-covariance-batch23/review-special-covariance-stage1.md) |
+
+T 的 J 是 Q 平均逐步 TV 的和，不是整个历史 TV 的定义；横向平均可能无穷，尚未给 O(δ) 上界。KL 的统一 secant 系数仍需原 source odds 不极端。P/T 不改变 NS policy、不假设剩余源总是两点，Q 也不同于 peer331 的终端选择律 K/m。局部支付在每个实固定 Gaussian 宽度成立；同 H 的全 KL 下界不自动变成全尺度 floor。
+
+LC 采用必须带[保存范围说明](work/logistic-source-covariance-batch23/special-covariance-preservation-scope.md)与[peer336 先行归属](work/logistic-source-covariance-batch23/post-freeze-peer336-attribution.md)。一次作者运行的 4890 个设计都在解析已付区域，未计算 logistic expectation，独立重跑为零。精确冻结、修订和归档检查见[manifest](check/batch23-manifest.json)。旧数学、旧 reviews、旧报告与实际收据原字节保留，仍只更新六份旧导航。
+
+原题未完成：尚缺统一正非 Gaussian 幅度、固定纯幂及全实 mesh 唯一场律、完整 Möbius／SCT。已有方差规范非零子序列、全矩、OS／聚类和分离点结构仍按已证条件保留。
+
+## 第二十二批历史入口
 
 [本批完整报告](output/batch-22.md)接续第二十一批已发表数学及实际收据。启动 head 为 3a3508a4335e81173eb42b3517cce6b2e4fddad2；407 个本 unit 旧叶完全一致，同期 25 个其他变化路径仅在 3.3.6。13 个同级 unit 的继承、此次正文阅读和未读范围见[只读 intake](input/remote-main-intake-batch22.md)，精确版本和各阅读者范围见[33 项来源](input/batch22-source.json)。
 

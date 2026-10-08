@@ -1,0 +1,32 @@
+{
+  "scope": "T transverse nonbridge manuscript only; original P and every prior frozen input unchanged",
+  "status": "v2 is the final mathematical manuscript awaiting complete nonauthor review; v1 original bytes retained at original path",
+  "versions": [
+    {
+      "file": "next-batch-transverse-nonbridge-payment.md",
+      "bytes": 18645,
+      "git_blob": "c025971dcb82f5e2f23ef312e7626c5b0af48eaf",
+      "sha256": "41608eb360c437212244382e0d6f41f4e27ff9204e7a8803ee2154ea7dd6bd97",
+      "LF": 277,
+      "CR": 0
+    },
+    {
+      "file": "next-batch-transverse-nonbridge-payment-v2.md",
+      "bytes": 18649,
+      "git_blob": "de29179386c3c5e8e4a95217817c60acc0351d65",
+      "sha256": "febeabbadc229f49b2eaab2187938aa5cda7a05b83803d131682bc9bb87010e9",
+      "LF": 277,
+      "CR": 0
+    }
+  ],
+  "only_change": {
+    "location": "Section 4, sentence immediately after equation T19",
+    "old": "for a fixed finite L,",
+    "new": "for a fixed finite L≥0,",
+    "byte_delta": 4,
+    "machine_checked_exact_single_replacement": true
+  },
+  "reason": "Nonauthor reviewer audit_response noted that the global bound C_eta(t^-2+L)l/c requires L nonnegative; the earlier wording only said fixed finite L. Explicit L>=0 excludes negative-cost empty/zero-drop boundary cases. No formula or other text changed.",
+  "verification": "Byte identity and exact replacement/diff checks only. No mathematical program, model enumeration, or old checker was run.",
+  "preservation": "The v1 file was not edited or reconstructed; v2 is a new file. This record has no self-hash."
+}

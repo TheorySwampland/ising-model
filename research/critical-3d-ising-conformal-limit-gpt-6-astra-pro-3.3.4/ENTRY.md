@@ -1,6 +1,10 @@
 # 研究智能体团队
 
-**第二十二批当前入口：**Unit 仍为 Ising 3.3.4。先只读 main 3a3508a4335e81173eb42b3517cce6b2e4fddad2，确认本 unit 全部 407 个旧叶与上批实际回执一致；其他 unit 的并发变化原样保留。[完整报告](output/batch-22.md)给出原 NS 的首次分离前概率似然、非桥信息分解及 source-free strong-anchor 部分的 \(O(l)\le O(\delta)\) 实际支付；另有真实有限图的 Gaussian scalar／完整 q-only 恢复 \(\Theta\to1/2\) 构造，排除 unrestricted complete-recovery 的任意趋零模量。后者改变图、coupling 与 source，不反驳固定临界 cubic 目标。三份主稿及 A 补记均有完整非作者审查，本批没有数学 checker 执行。
+**第二十三批当前入口：**Unit 仍为 Ising 3.3.4。先只读 main 90deb74b99565ced4f941b29e8a9e9c0ab797f87，完整 tree 6095 叶、本 unit 424 个旧叶受保护。[完整报告](output/batch-23.md)接续原 NS 的实际 probability Q：P 支付具有共同目标投影的有源 nonbridge 部分；T-v2 进一步把任意实际源的局部变化拆为普通删边损失和横向残差，给不需要 anchor 的局部 TV 总预算。剩余横向占据平均仍未支付。LC 则证明原固定弱 channel 的两观测坐标、small even variance、逐物理分量 bounded trace 等子类，未外推为临界 cubic 的一般符号定理。
+
+**当前采用范围：**P/T 各有 response 完整独审，LC 有 scale 完整独审。T 保留 v1、仅将近似常数明确为 L≥0 的 v2 和真实版本记录；[LC 归属补记](work/logistic-source-covariance-batch23/post-freeze-peer336-attribution.md)归功 peer336 已有的同式上界。保留一次作者 gate screen，所有 fixtures 都在已付子类，0 gate-pass、0 logistic 计算、0 独立重跑，不能当作一般符号证据。原统一正幅度、固定纯幂全实 mesh 唯一性和完整共形协变仍开放。[25项来源](input/batch23-source.json)分别记录完整阅读、选读与继承范围，其他 unit 始终只读。
+
+**第二十二批历史入口：**Unit 仍为 Ising 3.3.4。先只读 main 3a3508a4335e81173eb42b3517cce6b2e4fddad2，确认本 unit 全部 407 个旧叶与上批实际回执一致；其他 unit 的并发变化原样保留。[完整报告](output/batch-22.md)给出原 NS 的首次分离前概率似然、非桥信息分解及 source-free strong-anchor 部分的 \(O(l)\le O(\delta)\) 实际支付；另有真实有限图的 Gaussian scalar／完整 q-only 恢复 \(\Theta\to1/2\) 构造，排除 unrestricted complete-recovery 的任意趋零模量。后者改变图、coupling 与 source，不反驳固定临界 cubic 目标。三份主稿及 A 补记均有完整非作者审查，本批没有数学 checker 执行。
 
 **追加来源纠正：**[ME／SL 补记](input/source-prior-attribution-supplement-batch21.md)明确 ME 已先证明 response 四标记、cross-Wick missing mass、first-kill 身份与基础 Gaussian 标记局部化，并将同 H 近碰界加强到 \(3/2\)；旧 SL／报告的相关“新”措辞按此收窄，原字节保留。[G 归属补记](input/curie-weiss-giant-attribution-batch22.md)归功 3.3.7 已发表的相同 Gaussian／ordinary-giant window，G 的扩展限于两副本恢复及结合 3.3.3 SF 的 physical q-only 实现。原统一正临界幅度、固定纯幂全实 mesh 唯一场与完整 Möbius 协变仍未取得。
 

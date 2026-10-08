@@ -1,6 +1,16 @@
 # 输入说明
 
-## 第二十二批远端接续
+## 第二十三批远端接续
+
+本批先核第22批实际研究 ddff1bddfbc1babea7fd687e0bc785e5f88a8f9a 和收据 commit 90deb74b99565ced4f941b29e8a9e9c0ab797f87；后者是本批 23:24:07 UTC 只读 main。完整 tree 7af30a915d9e24fd01d07d060c3f84969f78b39e 有 6095 叶、未截断，本 unit 424 旧叶一致。421 已物化文件核正文 blob，3 个旧未物化叶继续由远端 tree 保留，不推断旧会话持有未发表内容。
+
+[intake](remote-main-intake-batch23.md)记录全13 unit 的真实阅读深度；[25项来源](batch23-source.json)分别绑定 3a3508、2911734、90deb74 三个实际来源版本。IP 主稿完整读，其大 review 只读 IP 部分；3.3.2／3.3.3 的超长 ENTRY 只记实际完整选段；各被采用为导航的完整报告不自动变成全证明独审。截断显示的补读边界明确记录。
+
+LC 后读 peer336 B10 时发现同一 FKG upper bound 已先发表，原作者主稿不回写，以[追加归属](../work/logistic-source-covariance-batch23/post-freeze-peer336-attribution.md)收窄当前新颖性。T 的唯一作者修补和完整版本身份见[修订记录](transverse-nonbridge-revisions-batch23.json)。新稿与旧来源分开绑定，不发明未发表稿的 remote commit。
+
+本批没有新增外部文献定理输入。原 field／NS／allocation 祖先链仍按前批精确来源与实际完整 review 采用，没有全文献优先权或所有原始证明重新核完的宣称。
+
+## 第二十二批历史接续
 
 先只读 main 3a3508a4335e81173eb42b3517cce6b2e4fddad2，真实 tree 6eac18262bf57f0fddcd11dc8c8d52ff0ca294d4，5760 叶、未截断。上一批收据 ce8a234db67983e3407ae4cd3a47b76c571f28b7 的全部 407 个本 unit 旧叶不变，另 20 新增／5 修改路径均属 3.3.6；本地 3 个未物化旧叶继续继承远端 tree。
 

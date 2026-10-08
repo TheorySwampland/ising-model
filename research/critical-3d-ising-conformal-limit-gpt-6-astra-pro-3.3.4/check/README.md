@@ -2,7 +2,15 @@
 
 本目录保存与证明中具体代数风险对应的精确检查。所有脚本只使用 Python 标准库；使用仓库规定的 `uv run` 执行。
 
-## 第二十二批：解析证明与版本核验
+## 第二十三批：完整独审与一次被正确限定的作者筛查
+
+P、T-v2、LC各有完整非作者审查，原作者与review字节及T的唯一L≥0修补由[manifest](batch23-manifest.json)绑定。root的报告转述核对不再计作主稿独审票，历史未审状态由后出的独立review更新采用范围。
+
+本批P/T没有数学程序。LC原包保存一次作者运行、独立执行零次；17 fixtures/70sources/4890designs/1232atoms、0gatepass/0logistic evaluation。每分量≤6让解析A≤6δ已排除gate，故运行不提供一般符号证据。[保存范围](../work/logistic-source-covariance-batch23/special-covariance-preservation-scope.md)与[先行归属](../work/logistic-source-covariance-batch23/post-freeze-peer336-attribution.md)均须采用。
+
+原代码和结果不移改、不重跑、不把只读静态检查写作执行。17个冻结对象、25来源、六导航、相对链接和远端tree的核验属于版本完整性；出版后所有改变正文另逐一回读。它们都不是数学tests。
+
+## 第二十二批历史：解析证明与版本核验
 
 本批 N、R、G 与 A 均由完整解析证明及非作者审查认可，没有新增或执行数学 checker，没有重放 SF、GA、ME、MR／AR 或其他旧程序。文档原字节、hash、source tree、相对链接和提交树保护属于完整性核验，不能当作数学测试。
 

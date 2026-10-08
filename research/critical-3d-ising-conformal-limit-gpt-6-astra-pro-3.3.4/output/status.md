@@ -1,6 +1,8 @@
 # 当前状态
 
-日期：2026-10-08 UTC（北京时间 2026-10-09）。当前为第二十二自然研究批次：[完整报告](batch-22.md)、[只读接续](../input/remote-main-intake-batch22.md)。原 NS 已得一部分真实非桥信息支付；真实有限图完整 q-only 恢复有 \(\delta\to0,\Theta\to1/2\) 的严格构造。后者不反驳固定临界 cubic 原题。下方 §95—100 给结果和剩余量词。旧 SL 的基础 marked-response 新颖性按[A 追加纠正](../input/source-prior-attribution-supplement-batch21.md)收窄，G 采用必须带[先行窗口补记](../input/curie-weiss-giant-attribution-batch22.md)。
+日期：2026-10-08 UTC（北京时间 2026-10-09）。当前为第二十三自然研究批次：[完整报告](batch-23.md)、[只读接续](../input/remote-main-intake-batch23.md)。原 NS 有源支付扩大到零横向残差，任意源的局部 TV 可由 ordinary loss 加同 law 的横向占据平均控制；后者未付。原 weak logistic 在几个条件明确的子类中符号已付。下方 §101—107 记录新结果、来源纠正与原问题缺口。
+
+第二十二批历史入口（2026-10-08 UTC）：[完整报告](batch-22.md)、[只读接续](../input/remote-main-intake-batch22.md)。原 NS 已得一部分真实非桥信息支付；真实有限图完整 q-only 恢复有 \(\delta\to0,\Theta\to1/2\) 的严格构造。后者不反驳固定临界 cubic 原题。下方 §95—100 给结果和剩余量词。旧 SL 的基础 marked-response 新颖性按[A 追加纠正](../input/source-prior-attribution-supplement-batch21.md)收窄，G 采用必须带[先行窗口补记](../input/curie-weiss-giant-attribution-batch22.md)。
 
 第二十一批历史入口（2026-10-08 UTC）：[完整报告](batch-21.md)、[远端接续](../input/remote-main-intake-batch21.md)、[组合与导航核对](../work/review-batch21-integration.md)。启动 main dcf15c53ab9b5da2c509c1e71ac56d37c896b5ef 的 391 个本 unit 旧叶均与第二十批回执一致。下方 §91—94 给本批新结果及确切剩余量词；历史段落继续保留原批次的时间与采用范围。
 
@@ -2021,3 +2023,46 @@ N/A 作者 native、独审root；R/G作者scale、独审response。三主稿与A
 现有实际方差规范子序列场的非零性、全矩、OS/聚类及分离点解析结构保持已付。统一正临界第四幅度、固定纯幂全实mesh唯一非Gaussian场、完整允许Möbius/SCT协变仍未解决。本批没有给这一确切联合命题的严格否定。
 
 下一项投入是原 NS source-active/weak-anchor 信息支付或实际 critical linear/weak-observation 的专属预算。后继scratch推导与筛查另按自然批次冻结审查，不混入本批已认可结果。所有其他unit继续只读，提交依当时main完整tree和expected_sha，成功与回读另存真实收据。
+
+
+## 101. 第二十三批：有源端点投影需要目标证书
+
+[P](../work/source-projected-nonbridge-payment-batch23.md)与[完整独审](../work/review-source-projected-nonbridge-payment-batch23.md)保持 N 的原 probability Q。端点投影 a=A+Bγ、b=Aγ+B，A,B≥0；若目标插入也满足 axy=Ag+Bh、bxy=Ah+Bg，则有效 anchor ζ=min(b/a,a/b)=(γ+κ)/(1+κγ)≥γ。共同条件投影是此目标分解的充分条件，未证明反向等价。ζ≥η 时实际一步 Ixy≤2t⁻²log(1/η)Δxy，原 prior 抵消后由 l≤δ 支付。
+
+P 的真实长圈例说明源可改善弱 vacuum anchor，但没有临界正频率或全历史 capture 下界。一般源的目标投影误差仍另计，不把任意 endpoint regression 拟合误当成合法目标 factorization。
+
+## 102. 任意源的精确横向残差与扩大已付扇区
+
+[T-v2](../work/transverse-nonbridge-payment-batch23.md)和[独审](../work/review-transverse-nonbridge-payment-batch23.md)定义 E=axy−Ag−Bh、F=bxy−Ah−Bg、W=aF−bE。加权 Bernoulli TV 精确为 J=t|abxy−baxy|/(a+tb)²，canonical determinant=(A²−B²)(h−γg)，系数 Λ≤t⁻²。故 J≤t⁻²Δ+t|W|/(a+tb)²，完全无需 anchor。ζ≥η 时由两个凸 secants 再得 KL 同式乘 Cη，零 target mass 与 q 的端点均包含。
+
+W=0 严格扩大 E=F=0 的目标分解扇区；实际四圈加源叶例 E>0、F=γE 却 J=I=Δ=0。它仅证明代数扇区扩大。P 的 exact positive-excess 在例上本来也是0，冗余来自其一般 L1 upper bound。近似 W-sector 的常数显式 L≥0；[v1](../work/transverse-nonbridge-payment-v1-batch23.md)和[唯一修订](../input/transverse-nonbridge-revisions-batch23.json)保留，不能隐藏独审发现的负常数边界。
+
+## 103. 同一原 law 上真正未付的横向占据平均
+
+原 target prior w_xw_yG_G(x,y)/V 与 N 密度 r_H/(cG_G) 精确抵消。令 A⊥k=t/(a+tb)² Σquery-component w_xw_y|aF−bE|，则 Q 平均局部 TV 和满足 Jtotal≤l/(ct²)+(cV)⁻¹EμΣ A⊥k。固定 η 的 KL 部分满足同式乘 Cη并限制 ζ≥η。全源、原 nominal policy、任意剩余源基数，不换成终端 K/m 或不同政策。
+
+固定实 Gaussian 宽度的空间和有限、时间非负和由 Tonelli 解释，允许占据平均无穷；没有由有限单步推出有限期望总成本。全历史 TV 下界尚不属于本批，KL 的全H下界也不能直接外推至全实尺度。
+
+## 104. 原 weak logistic 的已付子类
+
+[LC完整包](../work/logistic-source-covariance-batch23/README.md)与[独审](../work/logistic-source-covariance-batch23/review-special-covariance-stage1.md)保持原 allocation μ、m/d 和 M=D_u(G∘G)D_u≤I。A>0 时 normalized T 给 Cov(f,g|Y)=bθ²−δ。两观测坐标的 tanh 是非负线性组合，任意 θ≥0 均付；θ=1/3 又由 Var m≤8δ，或更准确 v(δ+Var m)≤9δ，以及每物理分量 trace≤9 等条件分别支付。不同源坐标数与观测坐标数不能混用。
+
+同一符号条件与已有 LD lower bound 合用得 δ≥4A/81。逐分量还有直接 A≤τ*δ；减小 θ 不能去掉未受控 trace。未证明临界宽源满足这些条件，未给统一正A。三个观测的三次 Fourier 负系数不是实际 positive-covariance counterexample。
+
+## 105. 必须保留的 LC 归属与实际运行范围
+
+peer336 B10 LC 已先有同一 FKG tail 上界 0≤bθ≤θ√A，[后冻结补记](../work/logistic-source-covariance-batch23/post-freeze-peer336-attribution.md)明确独立再推导而不争相对于该文本的新颖性。Cauchy 的 bθ²≤θ²v(δ+Var m) 则是本LC相应推论。原 LD 单点与下界贡献保留。
+
+保存一次作者 screen：17 fixtures／70sources／4890 designs／1232 atoms，0 gatepass／0 logistic expectation；所有真实分量≤6，解析A≤6δ使筛查不能触及A>9δ。非作者完整静态读代码和70 records，未执行；root没有自称逐条重算。P/T无数学程序。身份、链接、tree和回读均不是数学tests。
+
+## 106. 角色、不可回写的版本与远端保护
+
+17个原作者／review／脚本／源副本／版本对象精确保存；P/T作者scale、完整独审response，LC作者response、完整独审scale。root的报告整合不增加同一结果的独审票。历史未审／scratch字样与旧身份清单保留，当前采用以最终review、必要补记和[manifest](../check/batch23-manifest.json)为准。
+
+本批先只读90deb74、6095非目录叶、424本unit旧叶。其他单位相同地位，阅读深度按[25项来源](../input/batch23-source.json)逐人记录。旧数学与旧review不改，仅六旧导航更新；发布需使用届时最新main，expected_sha和force=false，全变更正文完整回读后另记实际收据。
+
+## 107. 原目标尚未闭合
+
+直接剩余项是原NS横向占据平均，或原临界固定弱channel／linear gain的专属预算及非消失A。原c=G²的gain和marked B输出gain不同，四dimers分别1/5与4/21，不能互换校准。下一批树／历史TV候选必须完整冻结独审后才采用。
+
+已证方差规范非零子序列、全矩、OS/聚类与分离点结构保留；统一正临界第四幅度、固定纯幂全实mesh唯一非Gaussian场和完整允许Möbius/SCT仍开放。本批没有原确切模型与完整量词的严格否定。

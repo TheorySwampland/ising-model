@@ -609,3 +609,20 @@ G冻结后，root在完整读3.3.7 batch003报告时发现相同exact CW/window�
 33项来源身份由固定recursive trees与完整缓存bytes核准，各阅读者scope分别记录。文档装配脚本初次因PR缓存位置未指定而停止在写源索引之前，改用既有精确缓存后完成；此为源索引装配，不是数学checker或新结果失败。本批数学checker新增/执行均为零，祖先测试未重放；并行后继研究的实际筛查另属下一批。
 
 已冻结11个作者／review对象精确复制到本unit，新报告、intake和source索引加六旧导航组成自然批次。旧数学、旧审查和旧回执不改；另3个旧未物化文件由远端base tree保留。真实发布须用届时最新main、expected_sha与force=false，完整非目标叶检查通过后更新，成功后逐原字节回读并另记收据。原非Gaussian conformal-limit问题仍未解决，下一批集中实际原law未付量。
+
+
+## 第二十三自然研究批次（2026-10-08 UTC）
+
+第22批研究ddff1bddfbc1babea7fd687e0bc785e5f88a8f9a的22个改变正文722504B和其单独收据均成功完整回读后，继续只读main90deb74b99565ced4f941b29e8a9e9c0ab797f87。424个本unit旧叶受保护；peer331 P26和peer333两报告在此pin新读取，其他frontier先在2911734固定，未假定旧会话私有成果。全13unit按实际read scope映射，不按unit号或报告措辞授予证明地位。
+
+scale形成P，源endpoint正展开解释成增强coupling的真实vacuum/uv-source，得到共同目标证书上的原KL支付。response完整独审。root补读peer331 IP完整main及review的IP部分，区分终端K/m和N概率Q；未把IP未来条件kernel替换进P/N。相关firstkill祖先ME已先有的内容继续带A归属补记。
+
+scale进一步形成T，以exact determinant排除纯mass误差收费，双向secants给统一原p的KL界，无anchor的localTV支付留下唯一横向占据平均。response完整独审发现近似L只写finite不够明确，作者保留v1并另存只增L≥0的v2，附真实单次替换版本记录。root读完整v1/完整diff/完整review。native独立找到相同localTV接口并继续研究history lower；T显式归属并行发现，但未预采用尚未审完的history theorem。
+
+response形成LC原allocation子类，scale完整独审。root后读peer336 LC发现同式all-strength upper已有先行完整证明，作者追加补记而未回写原稿。保存一次finitegate作者运行及原代码/结果；全部fixtures分量≤6，已付A≤6δ使0gatepass没有一般符号证据。独审完整静态读代码/70records，无数学重跑。11个LC包原成员一并精确保存，避免换名破坏原manifest关系。
+
+报告整合核对再发现B23.9漏加号、共同条件投影被称作等价、两条upper混在同行归属句中；root在未冻结新报告逐项修复，另明确u≥0、固定η与target sector的求和限制。这些是报告转述修补，不改P/T/LC最终作者字节，也不新增独审票。旧数学、旧review、旧报告、旧收据继续原样。
+
+25项来源逐一匹配固定tree的完整raw body，阅读身份不由hash代替。17个数学/版本/代码/同行副本冻结对象精确copy，新增报告、intake、源索引、包README和六旧导航按manifest装配。归档脚本没有执行保存的gate程序。后继树/全historyTV/二源conditional候选另按自然批次验证与发表，本批不预报这些结果。
+
+完整远端保护、expected-head更新、全部改变正文回读和单独收据仍在实际执行后记载。原临界正非Gaussian幅度与完整conformal-limit量词尚未解决，继续原law的明确未付量。
