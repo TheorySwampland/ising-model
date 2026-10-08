@@ -2,7 +2,29 @@
 
 第一阶段固定接续记录：[九个已发布批次与原始开放前沿](continuation-2026-10-07.md)；[逐批实际父提交、完整树核验和文件哈希](continuation-publication-2026-10-07.json)。[272d7a69 来源核查](../input/concurrent-refresh-272d7a69.md)和 [52d694c8 新批次核查](../input/concurrent-refresh-52d694c8.md)保留各自固定时间的来源及缺口。后续最新结果置于本页前端；以下历史状态与较旧待办以明确的后继证明为准。
 
-更新：2026-10-08 UTC，第45批完整核查 CJN arXiv v2：七边 admissible restricted coefficient 与六边实际生成局部分支有精确错号证书及完整非作者审查；相同图的 unrestricted 符号正确，最终单调性定理没有被反驳，未取得期刊证明正文。既有 SQ／FO／标量 RH／EG／GLM 不依赖该辅助命题。新的 matched-reference 后验候选另行独审，完整后验尾、CP17、实际正幅度、固定纯幂全场 F 与完整 SCT 仍开放。**原始联合问题尚未解决。** [本批来源与范围](../input/cjn-source-audit.md)及[第44批发布回读](../input/publication-batch44.json)已保存。
+更新：2026-10-08 UTC，第46批MG／MP经完整非作者审查：匹配参考的Tr(A³)矩预算与强原通道平滑关闭原SQ正线性目标的完整后验次数尾；同SQ原Binder缺陷趋零时，每个固定小正强度的完整Gaussian／full-mask erasure增益除以α³V趋零。未给实际正增益、消失子列或任意强度对角极限。原retained分离边界／全部BL的CP17、实际正幅度、固定纯幂全场F与完整SCT仍开放。**原始联合问题尚未解决。** [来源与范围](../input/matched-reference-source-audit.md)、[第45批真实发布](../input/publication-batch45.json)及[Forum13实际发布](../input/forum-cjn-source-audit-2026-10-08.json)已保存。
+
+## 最新完整后验结果：匹配 Gaussian 参考与固定强度的全次数尾
+
+[MG 匹配似然定理](../work/matched-reference-moment-budget.md)及其[完整非作者审查](../work/review-matched-reference-moment-budget.md)证明：原 diagonal Gaussian 观测相对协方差匹配的 Gaussian 参考，其 Fisher 预算满足 \(J\le\operatorname{Tr}(A^3(I+A)^{-1})\)。统一 Hessian 与倾斜 Poincare 估计把这一预算传到正、逆似然矩；同一 SQ 尺度上的 \(\operatorname{Tr}A^3\le C\alpha^3\) 允许固定小正强度。原纯噪声参考的平方迹对数并未被误称为消失。
+
+[MP 完整后验定理](../work/matched-reference-complete-posterior.md)与[完整非作者审查](../work/review-matched-reference-complete-posterior.md)接续证明，在原 Gaussian 源 \(X\)、原 SQ 序列、完整 Gaussian 记录及匹配 erasure 记录下，共同确定性线性预测能量为 \(q\)。任意固定 \(m\ge2\)、\(0<\alpha\le\alpha_0\le1/64\) 满足
+
+\[
+\frac{P_G-q}{\alpha^3V}
+\le C_m\delta^{1/(m+1)}+C\alpha^{-2}(2/3)^{2m},
+\]
+\[
+\frac{P_E-q}{\alpha^3V}
+\le C_m\delta^{1/(m+1)}+C\alpha^{-2}(2/3)^{2m}
++C\frac{\sqrt{1+\log R}}{\alpha R}.
+\]
+
+因此，**若同一 SQ 子序列的原 Binder 缺陷 \(\delta\to0\)，每个固定小正 \(\alpha\) 的完整后验超出 \(q\) 的增益，除以 \(\alpha^3V\) 后趋零。** 先取尺度极限，再送固定次数上界趋于无穷。完整随机 mask 保留；\(q\) 不被混同为 mask 自适应线性最优值。关键是强原始通道的 Mehler 平滑、不可省略的目标梯度修正、匹配参考下二点配对精确消去，以及已发表 FO 的每一固定次绝对张量界；没有采用未证 labelled RH10。
+
+[协调重算](../work/review-matched-reference-chain.md)、[来源与适用范围](../input/matched-reference-source-audit.md)、[精确原稿和审稿](../input/matched-reference/frozen-manuscripts.json)以及[Gaussian 超收缩的完整自足证明](../input/matched-reference/hypercontractivity-source.md)均已归档。[第45批发布回读](../input/publication-batch45.json)和 [Forum #13 实际发布记录](../input/forum-cjn-source-audit-2026-10-08.json)随本批保存。
+
+本批关闭的是上述 bulk 正线性目标的完整次数尾。它没有证明 Binder 消失子列存在，也没有提供实际正增益。原 CP17 的 retained 分离边界／平面与全部 bounded-Lipschitz 目标、实际正幅度、固定纯幂全场 F 与完整 SCT 仍开放。后继密度与平滑记录结果另行审查、另批采用；以下旧批次的“完整尾尚开放”文字保留其历史时间范围。
 
 ## 最新原始证明审计：CJN 辅助命题与可达分支的有限反例
 

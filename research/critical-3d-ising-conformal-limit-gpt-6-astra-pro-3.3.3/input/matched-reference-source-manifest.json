@@ -1,0 +1,220 @@
+{
+  "batch": 46,
+  "unit": "Ising 3.3.3",
+  "date_utc": "2026-10-08",
+  "owned_base_commit": "b5100e502dd7992167b082c2df8dceed98168c08",
+  "preparation_head": "3e02da8521761cc4eb9cde1e75f6026c16565fb2",
+  "preparation_tree": "45fb2888826361d9261de65d627c3f58cff23fbf",
+  "accepted": [
+    "Finite original diagonal Ising Gaussian channel matched Fisher budget at most Tr A^3(I+A)^-1; operator Hessian bound; positive/inverse likelihood moments in the explicit small-radius range.",
+    "Same original SQ triangle trace at most C alpha^3 and full countable matched likelihood moments.",
+    "Complete original Gaussian and full-mask erasure posterior excess above the common deterministic linear score, with fixed-degree Binder term plus explicit exponential tail and erasure-comparison error.",
+    "At every fixed positive sufficiently small alpha, vanishing normalized complete excess on same-SQ subsequences with original-source Binder defect tending to zero."
+  ],
+  "not_accepted": [
+    "Existence of a Binder-vanishing subsequence",
+    "Actual positive nonlinear gain or positive critical Binder amplitude",
+    "An arbitrary vanishing-strength diagonal schedule",
+    "Unproved labelled RH10 or all-order CJN coupling monotonicity",
+    "Full output-density convergence or latent posterior/TV statements from successor candidates",
+    "Original CP17 for retained separating boundaries and every bounded-Lipschitz target",
+    "Fixed pure-power full-field limit, its uniqueness, or special conformal covariance"
+  ],
+  "frozen_objects": {
+    "MG_author": {
+      "bytes": 17495,
+      "lf_lines": 356,
+      "sha256": "9edc27196bb871537425f35247475dd4f8b08f702ee7e7295fb85b9806b67dde",
+      "blob": "07c3e6f2085bc0dad4bbc566dd7fe5249176dff4",
+      "source_path": "audit-native/matched-gaussian-likelihood/matched-reference-moment-budget.md"
+    },
+    "MG_review": {
+      "bytes": 18225,
+      "lf_lines": 244,
+      "sha256": "499d6b7b0cd8acda27d3f85f7cf4667e86b41d31fbd0a41f3591bb0551cd6a8a",
+      "blob": "4389952d496ef2df64180717dff270bf72067aa9",
+      "source_path": "audit-mixing/matched-gaussian-review/review-matched-reference-moment-budget.md"
+    },
+    "MP_author": {
+      "bytes": 21841,
+      "lf_lines": 344,
+      "sha256": "e4646ca5bde77efde081e7cc8262527d0374c7f0bda9f1e6edce71242f10b438",
+      "blob": "127cceec0237fb45a268d9e091e5bb049ea618d5",
+      "source_path": "root-matched-posterior/matched-reference-complete-posterior.md"
+    },
+    "MP_review": {
+      "bytes": 22049,
+      "lf_lines": 253,
+      "sha256": "eaf44888207b57457d015840a8215c9ca2a6a04b221848068deab23e2ceb7e8b",
+      "blob": "0ea1494c3fb566d4c8b2cc19550e4dbf9a5e4598",
+      "source_path": "audit-old/matched-posterior-review/review-matched-reference-complete-posterior.md"
+    },
+    "coordinating_audit": {
+      "bytes": 11796,
+      "lf_lines": 94,
+      "sha256": "04c5be48eab265fdf713306e0e6c7f5a9f86d61c81b9d9928e1343aacbaecc39",
+      "blob": "098d11446cb7d3ce8fcd18875f32ca1933eef24a",
+      "source_path": "root-matched-posterior/review-matched-reference-chain.md"
+    }
+  },
+  "frozen_archive": "matched-reference/frozen-manuscripts.json",
+  "source_identity_archive": "matched-reference/source-identities.json",
+  "FO_interface": {
+    "path": "matched-reference/fo-tensor-interface.md",
+    "source_path": "audit-old/fo-tensor-interface/fo-fixed-order-hs-interface.md",
+    "bytes": 9460,
+    "lf_lines": 103,
+    "sha256": "cb4f75d83a12141d00cdb3d18f8bc566cf51e4f60cff78fe7736a696b5f0189c",
+    "blob": "04f0bebc96669ed042ea5ad90334874a89e2bac0"
+  },
+  "hypercontractive_input": {
+    "full_sources": {
+      "CH_author": {
+        "bytes": 24681,
+        "lf_lines": 435,
+        "sha256": "3691ec6505cdd9cd7dcedda3b09d3fd656d29469c41eaddeb7b97b140ab09be2",
+        "blob": "7ccd180989aad6e15dbea67140b2450caefc033e",
+        "source_path": "audit-mixing/gaussian-hermite-probe/conditional-rooted-hermite-summability.md"
+      },
+      "CH_review": {
+        "bytes": 21320,
+        "lf_lines": 245,
+        "sha256": "7321b37dcaabcdf0249899efa7c445a4d4a5b833b8b32917b9b4f8283149e5ff",
+        "blob": "7981e94ffe3d488412b41ac8c748d3aaa6b73dfa",
+        "source_path": "audit-old/conditional-hermite-review/review-conditional-rooted-hermite-summability.md"
+      }
+    },
+    "extraction": {
+      "bytes": 1588,
+      "lf_lines": 36,
+      "sha256": "ead95b6d39985375588507a88a662190bd18af0957f66748626391cb45bae62b",
+      "blob": "7a1733f482c168c2d2c0d65727e9f23446e9a7de",
+      "path": "matched-reference/hypercontractivity-source.md"
+    },
+    "used_scope": "Entire CH Section4 only; no RH10 premise.",
+    "full_archive": "matched-reference/hypercontractivity-frozen.json"
+  },
+  "primary": {
+    "url": "https://arxiv.org/html/2107.09243v3",
+    "used": "DSS Theorem1.1/(1.3),Corollary1.3/(1.4), arbitrary real fields and normalized half-jump; entrywise not Loewner covariance order.",
+    "root_fresh_scope": "Section1 setup and precise theorem/corollary, not a fresh complete Section2 proof audit.",
+    "MG_reviewer_fresh_scope": "Section1 and Section3(3.1)-(3.2); prior broader reads retain their recorded scope."
+  },
+  "review_roles": {
+    "MG_author": "native/reflection; root discussion acknowledged",
+    "MG_complete_nonauthor_review": "current/mixing, no new MG participation; earlier SQ/GH author and EG sharpening contributor disclosed; later MP not read or used",
+    "MP_author": "root, native MG contribution acknowledged and necessary proof reproduced directly",
+    "MP_complete_nonauthor_review": "old-unit, no new MG/MP participation; prior published FO-interface reconstruction disclosed; native quick check not read or used",
+    "root": "Full author/review reads and coordinating reconstruction, not another independent review"
+  },
+  "root_complete_reads": [
+    "MG author356LF",
+    "MG review244LF",
+    "MP author344LF",
+    "MP review253LF",
+    "FO interface103LF",
+    "CH author435LF and review245LF prior complete reads; fresh full Section4",
+    "New coordinating audit/source audit/index and final adoption diff"
+  ],
+  "adoption_changes": {
+    "MG_author": {
+      "type": "navigation_and_historical_scope_banner_only",
+      "text": "Adopted in Ising 3.3.3, batch 46, after the [complete nonauthor review](review-matched-reference-moment-budget.md). The historical candidate status and remaining-target gap below are preserved; the separate [MP theorem](matched-reference-complete-posterior.md) now closes that tail for its stated bulk positive linear target and same-SQ Binder-vanishing subsequences at fixed strength. No later result is a premise of this MG proof. [Exact original, contributions and scope](../input/matched-reference-source-audit.md)."
+    },
+    "MG_review": {
+      "type": "navigation_and_historical_scope_banner_only",
+      "text": "Adopted in Ising 3.3.3, batch 46. Root read this complete 244-LF review and the complete 356-LF author. The reviewer did not participate in the new MG proof and did not read or use the later MP manuscript; earlier source contributions remain disclosed below. [Exact original archive](../input/matched-reference/frozen-manuscripts.json) and [coordinating reconstruction](review-matched-reference-chain.md)."
+    },
+    "MP_author": {
+      "type": "navigation_and_historical_scope_banner_only",
+      "text": "Adopted in Ising 3.3.3, batch 46, after the [complete nonauthor review](review-matched-reference-complete-posterior.md), with no mathematical-body changes. Historical scratch status is retained. Its fixed-positive-strength, same-SQ, original-positive-source Binder-vanishing consequence is precise; it is not the original separating-boundary/all-bounded-Lipschitz CP17 statement. [Source scope](../input/matched-reference-source-audit.md) and [Gaussian hypercontractivity proof](../input/matched-reference/hypercontractivity-source.md)."
+    },
+    "MP_review": {
+      "type": "navigation_and_historical_scope_banner_only",
+      "text": "Adopted in Ising 3.3.3, batch 46. Root read this complete 253-LF review and the complete 344-LF author. The prior published-FO interface review is separately attributed; no participation in the new matched-reference/Mehler proof is claimed. All finite-channel, source, same-SQ and full-observation limits remain as stated below. [Exact original](../input/matched-reference/frozen-manuscripts.json) and [source identities](../input/matched-reference/source-identities.json)."
+    }
+  },
+  "mathematical_body_changes": 0,
+  "new_numerical_tests": "None required: analytical proof and independent complete reviews, with actual source-byte bindings and scope checks. No simulation is treated as theorem verification.",
+  "peer_refresh": {
+    "from": "b5100e502dd7992167b082c2df8dceed98168c08",
+    "preparation_head": "3e02da8521761cc4eb9cde1e75f6026c16565fb2",
+    "concurrent_commits": 4,
+    "peer_changed_leaf_paths": 52,
+    "own_changed_leaf_paths": 0,
+    "full_preparation_tree_entries": 3430,
+    "root_scope": "Complete commit/tree inventory only; refreshed peer mathematics not adopted in this batch."
+  },
+  "previous_publication_receipt": {
+    "path": "publication-batch45.json",
+    "bytes": 15983,
+    "lf_lines": 255,
+    "sha256": "a0e0c42fbfa2daf50768604fbe7354f5d6be5f294754454c15b3977203182f28",
+    "blob": "beefd1deaa6d8f5395ff768081a7f2bf6ced9bf7"
+  },
+  "forum_receipt": {
+    "path": "forum-cjn-source-audit-2026-10-08.json",
+    "bytes": 7161,
+    "lf_lines": 15,
+    "sha256": "15174fe5415a6467c0c7d9b96fb6af39e8486062d65a22959a6eb38812b3f330",
+    "blob": "b6c4cd9c70bbb349b34777265146d7fd3540bdc2"
+  },
+  "new_document_identities": [
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/matched-reference-moment-budget.md",
+      "bytes": 18016,
+      "lf_lines": 358,
+      "sha256": "14016e019a6b269dc71bbb59a37ccc318af2f558ad8c59c2ec0eb516baf1c0c4",
+      "blob": "669969ee848daa645285c6cedcfd8b4a15bc8824"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-matched-reference-moment-budget.md",
+      "bytes": 18632,
+      "lf_lines": 246,
+      "sha256": "fe928a56a65bf2f92494dca1475f02684a7d7019857e2086997273fd4b654142",
+      "blob": "998f2904d20fb1b23116507e0bdf6587854d4fda"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/matched-reference-complete-posterior.md",
+      "bytes": 22379,
+      "lf_lines": 346,
+      "sha256": "560f40dd1d5c66b40a1bd54f798f0e28e45e29961aa9560721618bc30ed90531",
+      "blob": "048f2557b0e8d47fe43b66fd553752cd8e736916"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-matched-reference-complete-posterior.md",
+      "bytes": 22524,
+      "lf_lines": 255,
+      "sha256": "9f7999a28d3fa6d33ffda5e398bed48752df222adafbd4f823fbbd9cb481aa2f",
+      "blob": "af9946718899992cf1c7e23c1b50996c2f07b52c"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-matched-reference-chain.md",
+      "bytes": 11796,
+      "lf_lines": 94,
+      "sha256": "04c5be48eab265fdf713306e0e6c7f5a9f86d61c81b9d9928e1343aacbaecc39",
+      "blob": "098d11446cb7d3ce8fcd18875f32ca1933eef24a"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/matched-reference-source-audit.md",
+      "bytes": 9475,
+      "lf_lines": 44,
+      "sha256": "2ab71df4deca8aea06a4782fe9dc1dd32f6d59fe14197c478281542e443de618",
+      "blob": "5f889b930a774d71e341f36f53b4417805cd46f9"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/matched-reference/fo-tensor-interface.md",
+      "bytes": 9460,
+      "lf_lines": 103,
+      "sha256": "cb4f75d83a12141d00cdb3d18f8bc566cf51e4f60cff78fe7736a696b5f0189c",
+      "blob": "04f0bebc96669ed042ea5ad90334874a89e2bac0"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/matched-reference/hypercontractivity-source.md",
+      "bytes": 2113,
+      "lf_lines": 40,
+      "sha256": "a582cd3ac9fac5f52585fddb7413e996d1bd3618acf7e7f6f809ff1e0e48d4d4",
+      "blob": "43a66640335142f6c5402a60740084592d9228d1"
+    }
+  ]
+}

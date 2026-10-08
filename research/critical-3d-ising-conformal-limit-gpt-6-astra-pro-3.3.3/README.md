@@ -8,6 +8,28 @@
 
 [第二阶段报告](output/continuation-phase2-2026-10-07.md)固定第10–27批的主要证明、原始缺口和后续方向；[精确发布清单](output/continuation-publication-phase2-2026-10-07.json)保存18批、113文件版本的commit／tree／hash。九份完整来源及失败路线按[读取清单](input/continuation-source-manifest-phase2.json)归档，包含同期AL、WC、18cf/fb548最新erasure接口；[两条既有Forum回复](input/forum-2026-10-07-observation.json)保存实际正文与回读。其他peer仅入口／仅tree清单的范围单独注明。该历史记录截止CR；其后已通过的BL与PS见下一节，其他未审candidate仍不并入已完成结论。
 
+## 最新完整后验结果：匹配 Gaussian 参考与固定强度的全次数尾
+
+[MG 匹配似然定理](work/matched-reference-moment-budget.md)及其[完整非作者审查](work/review-matched-reference-moment-budget.md)证明：原 diagonal Gaussian 观测相对协方差匹配的 Gaussian 参考，其 Fisher 预算满足 \(J\le\operatorname{Tr}(A^3(I+A)^{-1})\)。统一 Hessian 与倾斜 Poincare 估计把这一预算传到正、逆似然矩；同一 SQ 尺度上的 \(\operatorname{Tr}A^3\le C\alpha^3\) 允许固定小正强度。原纯噪声参考的平方迹对数并未被误称为消失。
+
+[MP 完整后验定理](work/matched-reference-complete-posterior.md)与[完整非作者审查](work/review-matched-reference-complete-posterior.md)接续证明，在原 Gaussian 源 \(X\)、原 SQ 序列、完整 Gaussian 记录及匹配 erasure 记录下，共同确定性线性预测能量为 \(q\)。任意固定 \(m\ge2\)、\(0<\alpha\le\alpha_0\le1/64\) 满足
+
+\[
+\frac{P_G-q}{\alpha^3V}
+\le C_m\delta^{1/(m+1)}+C\alpha^{-2}(2/3)^{2m},
+\]
+\[
+\frac{P_E-q}{\alpha^3V}
+\le C_m\delta^{1/(m+1)}+C\alpha^{-2}(2/3)^{2m}
++C\frac{\sqrt{1+\log R}}{\alpha R}.
+\]
+
+因此，**若同一 SQ 子序列的原 Binder 缺陷 \(\delta\to0\)，每个固定小正 \(\alpha\) 的完整后验超出 \(q\) 的增益，除以 \(\alpha^3V\) 后趋零。** 先取尺度极限，再送固定次数上界趋于无穷。完整随机 mask 保留；\(q\) 不被混同为 mask 自适应线性最优值。关键是强原始通道的 Mehler 平滑、不可省略的目标梯度修正、匹配参考下二点配对精确消去，以及已发表 FO 的每一固定次绝对张量界；没有采用未证 labelled RH10。
+
+[协调重算](work/review-matched-reference-chain.md)、[来源与适用范围](input/matched-reference-source-audit.md)、[精确原稿和审稿](input/matched-reference/frozen-manuscripts.json)以及[Gaussian 超收缩的完整自足证明](input/matched-reference/hypercontractivity-source.md)均已归档。[第45批发布回读](input/publication-batch45.json)和 [Forum #13 实际发布记录](input/forum-cjn-source-audit-2026-10-08.json)随本批保存。
+
+本批关闭的是上述 bulk 正线性目标的完整次数尾。它没有证明 Binder 消失子列存在，也没有提供实际正增益。原 CP17 的 retained 分离边界／平面与全部 bounded-Lipschitz 目标、实际正幅度、固定纯幂全场 F 与完整 SCT 仍开放。后继密度与平滑记录结果另行审查、另批采用；以下旧批次的“完整尾尚开放”文字保留其历史时间范围。
+
 ## 最新原始证明审计：CJN 辅助命题与可达分支的有限反例
 
 [CJN 完整证明审计](work/cjn-full-proof-audit.md)和[完整非作者审查](work/review-cjn-full-proof-audit.md)对 arXiv:2207.12247v2 的 Proposition 2(43) 给出七边 admissible restricted coefficient \(R=+1\)，在四标记情形应有的 signed coefficient 为 \(-1\)。相同图的 unrestricted \(R=-2\) 具有正确符号；审稿另给 distinguished edge current 为2的九边扩展。
