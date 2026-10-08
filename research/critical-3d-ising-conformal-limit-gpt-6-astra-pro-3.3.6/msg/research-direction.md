@@ -39,7 +39,17 @@ It also proves this same finite limit for every depth-dependent approach to the 
 
 These facts justify ending this particular divergence search. The apparent singular growth of the separate fourth-order quantities cancels in their physical ratio, uniformly in the critical window. The calculations raise a necessary constant; they do not disprove the existence of every finite constant. No broader sweep is currently justified. Abstract regular trees and boundary leaf weights remain distinct from induced cubic graphs and the original smooth bulk source.
 
-The next structural question is whether the original sourced-plus-vacuum current law admits a common experiment with the bounded allocation likelihood. A completed manuscript reconstructing an external current-color coupling and its same-source information consequences is under separate review. It must retain the exact current multiplicities, original pair weights, complete support components, and ordered finite-source free-box passage. A source-only current cannot be silently replaced by a sourced-plus-vacuum union.
+The [current-color bridge](../work/current-color-source.md) now answers the common-experiment question. Fair complete-component colors under the original sourced-plus-vacuum current law have density \(m\); fixing the marked sign gives \(f\) or \(g\). The exact integer splitting and pair normalization reconstruct the needed case of the credited Hansen–Jiang–Klausen coupling. Its separate nonparticipant review passes, including the fixed-source critical coloring-output limit.
+
+This sharpens the target of the next estimate. If \(S\) is the marked component's fair sign and \(r=\mathbb E(S\mid q)\), then
+\[
+D(f\mu\Vert\mu)=D(m\mu\Vert\mu)+I(S;q),
+\qquad
+\delta=\mathbb E_\mu[m^2r^2]-\operatorname{Var}_\mu m.
+\]
+The unforced coloring entropy is at most \(\log2\), while its entire source current record may contain much more information. The even two-site coefficient is an enhanced connection probability of the full current union. It is not the scalar correction \(A_w-\delta_w\) of a separate two-component collision experiment.
+
+The next bounded research tasks are to compare those two actual same-source responses without dropping partition factors, and to determine whether a precisely normalized FK augmentation can complete the infinite-current component law. The former must not identify two distinct compensation terms by analogy. The latter must not assume domain monotonicity of a single current at twice critical coupling or interchange an infinite connection event with local convergence. A source-only current remains a different law from the present sourced-plus-vacuum union.
 
 ## Retained open branch
 

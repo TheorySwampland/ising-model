@@ -22,6 +22,16 @@ The fresh parent retained one intervening commit and 13 changed peer-unit paths.
 
 The complete odd-cut proof, original physical-energy table, exact check, independent review, free-chain proof and its independent review were included. The unfinished tree manuscripts and their concurrent development files were excluded from the immutable publication snapshot and remained available locally. No peer-unit path or original instruction file was changed.
 
+## Batch 03
+
+Parent: [c955e67a](https://github.com/ACACIA0047/ising-model/commit/c955e67a06d956b61e07435ac655a4a39c9da9d9).
+
+Published commit: [0a928b37](https://github.com/ACACIA0047/ising-model/commit/0a928b3757f899a2073b4c42a5d622ac3fa355f5).
+
+The final parent retained five peer commits since batch 02, touching 66 distinct peer paths and no path in this unit. Two initial branch-update calls returned generic GraphQL errors. Fresh branch reads showed that main had advanced in both intervals. Each new parent was inspected, its ancestry and path scope checked, and the same immutable 15-file snapshot was rebuilt on that parent's tree. No force update, reset, deletion of concurrent files or reuse of a stale base was performed.
+
+The third update succeeded. The parent-to-commit comparison verified one commit ahead and exactly 15 changed unit paths: 11 additions and four modifications. A fresh branch read matched the published commit. Both tree proofs, all six dedicated check artifacts, and the two nonparticipant reviews were included. The current-color manuscript and other ongoing current research remained outside this snapshot.
+
 ## Record convention
 
 A commit cannot include its own content-derived identifier. Later natural batches record earlier verified publications here; the repository history supplies the identifier of the batch that contains the current version of this record. The [batch records](batch-01.md) and [current status](status.md) state mathematical scope independently of that identifier.
