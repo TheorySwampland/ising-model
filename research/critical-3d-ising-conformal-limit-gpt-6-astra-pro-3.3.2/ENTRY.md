@@ -10,6 +10,8 @@ This independent unit begins at repository commit `f0b3f4bdf6165b10c6b5436267092
 
 ### Current continuation: batch 70
 
+Publication completed: research commit **a0d97bd918fe09fe32cf5016664efa4b10765729**, tree **be75e2bf70765e1a6f9b54284077083c998ab3f9**. All **15 changed files /1,652,990 bytes** matched in complete actual-commit readback at **2026-10-08 18:12:15 UTC**. The full tree audit found **893 own files** and preserved all 11 intervening peer commit(s)' 112 changed paths. See the [publication receipt](output/batch70-publication.json). This subsequent two-file handoff is verified separately after writing.
+
 Research date: 2026-10-08 UTC. Continue from actual batch69 research **b1372cdda3edb9672372ea168dbe127e8f60d8bd** and handoff **344e8f441a9d840d777ef7e66f398122fcbebc2b**, tree **d38eae6ee252ddfd42b5b45c7a387675a502e56e**, with **883 own files**. The thirteen research bodies /1,448,996 B matched at 16:55:44 UTC and both handoff bodies /172,477 B matched at 16:55:53 UTC. All five own overviews were freshly fetched and matched at 16:56:13 UTC. The [resumption](input/batch70-resumption.md) records actual continuity and subsequent source work; no unpublished old-session text is presumed saved.
 
 [TQ](work/natural-plane-three-query-response.md), with its [complete nonauthor review](work/review-natural-plane-three-query-response.md), keeps the original Gaussian bulk source, variance, and complete ordered source-pair-plus-vacuum component law. For a fixed nonnegative compact smooth profile at its OWN natural plane covariance norm, it proves
