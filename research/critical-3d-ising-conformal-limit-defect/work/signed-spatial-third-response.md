@@ -202,7 +202,7 @@ In particular, for \(H=2\beta\sum_{i\in I}E_i\) on any \(n\)-bond finite row blo
 
 This is uniform already in finite free boxes and strips. It does not require a homogeneous softened state, allocation association, or a preliminary transverse-volume limit.
 
-For the bounded-\(\ell^2\), vanishing-sup-norm score sequences in the [Gaussian likelihood theorem](line-response-continuity.md#gaussian-likelihood-limit), (13b) supplies uniform integrability of every fixed score moment. Their Gaussian weak limits therefore also hold in every polynomial moment. The same conclusion applies to their log likelihoods, which differ from the scores by convergent deterministic normalizers. Under the admissible alternative laws, center the scores in those laws and use the existing bounded \(\ell^2\) mean shift to obtain the analogous moment conclusion. This concerns scores and log likelihoods; it does not assert convergence of arbitrary powers of the likelihood ratio itself.
+For the bounded-\(\ell^2\), vanishing-sup-norm score sequences in the [Gaussian likelihood theorem](line-response-continuity.md#gaussian-likelihood-limit), (13b) supplies uniform integrability of every fixed score moment. Their Gaussian weak limits therefore also hold in every polynomial moment. The same conclusion applies to their log likelihoods, which differ from the scores by convergent deterministic normalizers. Under the admissible alternative laws, center the scores in those laws and use the existing bounded \(\ell^2\) mean shift to obtain the analogous moment conclusion. This argument controls scores and log likelihoods. The subsequent [weighted line-response theorem](weighted-line-response.md) supplies the stronger complete real Laplace and likelihood-power convergence, using a reference estimate sensitive to the spread of the coefficients.
 
 ## Complex covariance and differentiation
 
@@ -382,6 +382,67 @@ f_N'''(t)
 Its couplings remain critically dominated, so (5)–(6) hold uniformly in \(N,t\) and in the anchor \(i\). Truncate the offsets \(|j-i|,|k-i|\) at a fixed \(R\), with uniform error at most \(C_{\rm tail}R^{-1/10}\). At anchors whose distance from both segment endpoints tends to infinity, the shifted local laws converge to \(\mu_t\), uniformly in \(t\), by uniqueness and compactness of the parameter interval. For fixed offsets, average this local convergence over the interior anchors; the boundary fraction is controlled by (6). Let \(N\to\infty\), then remove the fixed local and boundary cutoffs. This proves uniform convergence of (23) to (21), and hence the second assertion in (22).
 
 In particular the second-order pressure Taylor remainder is uniformly \(O(|u|^3)\) for admissible increments. Continuity of \(p'''\) also gives the usual uniform third-order Taylor expansion with remainder \(o(|u|^3)\).
+
+## Hölder pressure response
+
+The subsequent [Hölder response derivation](../msg/signed-third-response-holder.md) strengthens this continuity using the existing local clock bound, without differentiating the full third-response sum a fourth time. Put
+
+\[
+\alpha=\frac1{11},\qquad
+c=\coth\beta,\qquad
+K_4=8B^2(c^2+2c+3),
+\]
+
+\[
+H_*=\max\{51K_4+2C_{\rm tail},\,2C_{\rm sum}\},
+\qquad H_p=8\beta^3H_*(2\beta)^\alpha.
+\tag{24}
+\]
+
+For any critically dominated signed background, symmetry of the fourth energy cumulant permits its farthest pair to be chosen as the two probes in the [all-order clock estimate](clock-response-comparison.md). Its two-insertion constant gives
+
+\[
+|\operatorname{cum}_\kappa(E_i,E_j,E_k,E_l)|
+\le\frac{K_4}{(1+\operatorname{diam}\{i,j,k,l\})^2}.
+\tag{25}
+\]
+
+For a fixed triple of diameter \(d\), summing this majorant over \(l\) gives at most \(3K_4/(1+d)\). Consequently two admissible profiles agreeing off the row, with row sup difference \(\delta\), satisfy
+\(|T_{\kappa'}(i,j,k)-T_\kappa(i,j,k)|\le3K_4\delta/(1+\operatorname{diam}\{i,j,k\})\).
+This follows first by finite-support interpolation, then by local uniqueness for an arbitrary row difference.
+
+For any row index set \(I\), write
+\(\Theta_\kappa^I(i)=\sum_{j,k\in I}T_\kappa(i,j,k)\).
+Inside the integer cutoff \(\max\{|j-i|,|k-i|\}\le R\), the reciprocal-diameter sum is at most \(8R+1\). Outside it use the two tails in (5). Choosing \(R=\lceil\delta^{-10/11}\rceil\) for \(0<\delta\le1\), and using (6) for \(\delta>1\), proves
+
+\[
+\sup_i|\Theta_{\kappa'}^I(i)-\Theta_\kappa^I(i)|
+\le H_*\delta^{1/11}.
+\tag{26}
+\]
+
+This includes clipped index sets and nonstationary segment backgrounds. Apply it to (21), its finite-width counterpart, and (23), whose row coupling change is at most \(2\beta|t-s|\). Uniformly for \(g\in\{p,p_r,f_N\}\),
+
+\[
+\boxed{
+|g'''(t)-g'''(s)|\le H_p|t-s|^{1/11},
+\qquad p\in C^{3,1/11}([0,1]).
+}
+\tag{27}
+\]
+
+All endpoint derivatives remain one-sided. Combined with (22), the common Hölder modulus gives
+\(p_r\to p\) and \(f_N\to p\) in \(C^{3,\gamma}([0,1])\) for every \(0<\gamma<1/11\); convergence in the endpoint Hölder norm is not asserted. The third-order Taylor estimate also improves uniformly to
+
+\[
+\left|g(t+u)-g(t)-g'(t)u-\frac{g''(t)}2u^2-\frac{g'''(t)}6u^3\right|
+\le\frac{H_p|u|^{3+\alpha}}
+{(1+\alpha)(2+\alpha)(3+\alpha)},
+\quad t,t+u\in[0,1].
+\tag{28}
+\]
+
+The [independent Hölder review](../msg/signed-third-response-holder-review.md) checks the constants, arbitrary-profile passage, clipped segment identity, Taylor remainder, and weaker Hölder-norm convergence in the full derivation. This addendum proves no fourth pressure derivative or failure of one.
 
 ## Scope and review
 
