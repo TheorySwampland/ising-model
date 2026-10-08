@@ -2,7 +2,215 @@
 
 This is an independent research unit for the [complete fixed-lattice target](input/problem.md), initialized on 2026-10-06. The original problem remains unresolved.
 
-## Latest research batch: seed variance and the remaining current covariance
+## Latest research batch: a cloud-variance theorem on cacti and forests
+
+Batch48 proves an analytic finite-graph result in [vacuum-cloud variance on cactus graphs](work/vacuum-cloud-variance-on-cactus-graphs.md), with a [complete non-author review](work/review-vacuum-cloud-variance-on-cactus-graphs.md). H is a finite simple graph with finite nonnegative Ising couplings, zero field and free boundary. T is any deterministic seed set, g is nonnegative, M is the g-mass of the union of original double-vacuum components meeting T, and Lambda is the norm of sqrt(g) G_H sqrt(g) using the original spin covariance. The theorem gives
+\[
+ \operatorname{Var}M\le2\Lambda EM,\qquad
+ \operatorname{Var}\mathcal A_*\le8\Lambda EM
+ \quad\text{on cacti}.
+\]
+On forests the respective constants are **1** and **4**. These are centered variances; the square of the mean is not dropped from an uncentered moment.
+
+The new graph argument is exact. A single vacuum current's odd subgraph on a cactus is a union of its edge-disjoint complete cycles. A cycle C is chosen with probability w_C/(1+w_C), where w_C is the product of tanh(J_e) around C. For the pair of currents, use the OR of the two independent cycle choices. All remaining occupied edges are independent noise of parameter tanh(J_e)^2. This represents the entire total-positive support, including isolated vertices, rather than just its edge marginals.
+
+The same edge noise and cycle switches couple every true free induced domain: a whole-cycle switch survives only if its entire original cycle survives. Broken fragments retain just their original even-edge noise. This yields monotonicity of the numerical seed-cloud mean under vertex deletion. After a complete component reveal, the actual current factorization gives the fresh true complement separately; no conditional restriction of the coupling is substituted for that law.
+
+Write S=E sum_{C hits T}g(C)^2. The exact ordered-pair split and the domain comparison give Var M<=S. Nonredundant VC discoveries give S<=2Lambda EM without a seed-count factor. On forests the three-vertex connection probability is exactly the product of the three pair correlations, removing the factor two. Martingale orthogonality and the centered L2 triangle inequality then give the predictable-cost constants.
+
+For arbitrary finite graphs, the same proof provides the identity
+\[
+ \mathfrak R=\operatorname{Var}M-S
+ =\sum_{C\cap T\ne\varnothing}g(C)\,
+ \frac{c_H(C)Z_0(H\setminus C)^2}{Z_0(H)^2}
+ [\mu_{H\setminus C}(T\setminus C)-\mu_H(T)].
+\]
+Replacing each bracket by its positive part gives a sufficient upper budget for mathfrak R^+. This bound is not asserted to be equivalent to the signed remainder or to be uniformly controlled in general. The independent-cycle representation itself stops when cycles overlap; this is not a counterexample to every possible wider comparison.
+
+Neither the actual cubic residual graph nor its conditional mean fluctuations are controlled by the cactus theorem. The original critical source law, delta_R=D_R/(2V_R^2), native event and full non-Gaussian conformal target remain **OPEN**. Exact identities, roles and source-reading depths are in the [source index](input/batch48-source-index.json); no numerical experiment or new primary-literature priority claim is involved.
+
+## Previous research batch: exact two-terminal current clearing
+
+Batch47 establishes an original-law finite reduction and a new application of the published uniform two-hub coefficient theorem. The [TR proof](work/two-terminal-current-trace-and-clearing.md) has a [complete separate review](work/review-two-terminal-current-trace-and-clearing.md). All graphs have zero field, free boundary and finite nonnegative couplings; parallel edges are kept separate where their individual counts matter.
+
+### Eliminating a passive two-terminal decoration
+
+Let a decoration D have interior vertices W and two distinct ports u,v in the retained graph. It has no other contact with the retained graph. Source/observer coefficients and deletion-query rates vanish on W. Put
+\[
+ \rho=G_D(u,v),\qquad L=\operatorname{atanh}\rho.
+\]
+Finite couplings give 0<=rho<1. Replace D by one edge of coupling L. The joint law of both full colored outside integer-current records and the total-positive component partition on retained vertices is unchanged.
+
+The proof uses both parity sectors. For a fixed outside current in one color, the required decoration boundary is either empty or {u,v}; its total weight is Z_0(D)rho^epsilon. The effective edge supplies cosh(L)rho^epsilon, so the normalizer ratio is independent of the outside record. For two colors the ratio is [Z_0(D)/cosh(L)]^2.
+
+If either color has boundary {u,v}, the decoration connects its ports. In the vacuum/vacuum sector, two-point switching gives connection probability rho^2. The effective edge has exactly that probability of positive total count given both parities even. This proves the partition trace together with the complete outside counts. It does not preserve individual-color odd connectivity through a cyclic decoration.
+
+### Why deletion observables also agree
+
+The argument continues on the true complement of every removed component. If both ports survive, an exterior-root component could not have entered W and the whole decoration remains intact. If one port survives, the actual remaining interior attaches through just that port and contributes only a zero-field partition factor. If neither survives, every remaining decoration piece is disconnected from the retained graph.
+
+Together with complete-current factorization, these cases intertwine the fresh deletion kernels on every reachable domain. They identify entire finite query words and finite clock histories, and give
+\[
+ V_H(f)=V_{\widetilde H}(f),\quad
+ \Gamma_z^H(f)=\Gamma_z^{\widetilde H}(f),\quad
+ \Psi_H(f)=\Psi_{\widetilde H}(f),\quad
+ B_f(H)=B_f(\widetilde H).
+\]
+An existing outside hub edge stays separate initially. Later factorial convolution permits merging parallel couplings by addition, but then only their summed count is retained.
+
+### A finite positivity extension
+
+Take uniform K_{2,m}, with common spoke coupling J, arbitrary nonnegative leaf coefficients and zero source/query weights at both hubs. Add an arbitrary passive two-terminal decoration between those hubs. The reduction converts it to a direct hub edge L>=0. With c=cosh(2J)>1 and x=e^{2L}c^m, the new exact normalizer and connected activities are
+\[
+ \Xi_{2,n}=e^{-2L}(1+e^{2L}c^n)^2/4,\qquad
+ a_{2,0}=\sinh^2L,
+\]
+\[
+ a_{2,s}
+ =\{e^{2L}(c^2-1)^s-2(c-1)^s\}/4\quad(s\ge1).
+\]
+The proof recomputes all component weights, losses and source-label factors. It obtains precisely the existing KH rational coefficient functions in the two independent variables c,x. The formal certificate is positive throughout c>1,x>=1, which includes the new physical choice. The empty-leaf two-hub activity makes no source/query contribution because both hub weights are zero.
+
+Consequently every leaf-source coefficient is nonnegative and
+\[
+ B_f\ge\sum_i f_i^6.
+\]
+The case J=0 is checked directly by isolated leaves. The proof credits unit3.3.3's complete eleven-coefficient certificate; it neither reruns its symbolic generator nor infers a general identity from numerical samples. The new contribution is the exact current/descendant reduction and the verified additional-edge application.
+
+### General coefficient restrictions and the remaining boundary
+
+For any finite graph, two-point GKS makes every source coefficient in V_H-V_{H\setminus C} nonnegative. Squaring and averaging therefore gives coefficientwise nonnegative Gamma and Psi. A negative deletion term in a degree-six B coefficient can involve a selected label only when that label has exponent one: the query supplies one factor, and the label is absent from the complement. The four types6,42,33,222 are thus nonnegative on all finite ferromagnetic graphs. Mixed coefficients across different deterministic interaction components vanish by exact B additivity.
+
+In a two-hub graph, inactive leaves with arbitrary spokes J_i,K_i can be replaced by an added coupling sum_i atanh(tanh(J_i)tanh(K_i)). A specified degree-six coefficient therefore needs at most six active leaves and both hubs. Allowing hub weights leaves47 symmetry types, of which36 lie outside the KH leaf-only certificate. Those36 coefficients were not computed here.
+
+The positivity extension still requires uniform active spokes and zero hub weights. A strictly positive bulk Gaussian source does not provide arbitrary zero-weight decorations, and no comparison transfers these finite signs to the actual critical cubic budget. General B positivity, the chi_R^2 mass/fluctuation budgets, native odd events, Binder amplitude and the original conformal target remain open. Full sources and reading/execution boundaries are in the [source index](input/batch47-source-index.json).
+
+## Previous research batch: residual covariance and predictable-cost fluctuations
+
+Batch 46 gives a quantitative interpretation of the second unknown in batch44's mass-square decomposition. The [RC proof](work/residual-covariance-and-cost-fluctuations.md) and [complete non-author review](work/review-residual-covariance-and-cost-fluctuations.md) retain the original double-vacuum law on each actual residual graph. They also prove every fixed finite positive cost-moment passage at each fixed source scale.
+
+### An exact finite identity
+
+Fix a finite free graph H, nonnegative observer g and deterministic ordered geometric seed set T. Discover every seeded positive-union component once, skipping seeds already covered. Let X_i be the newly discovered mass and m_i its conditional mean in the true induced complement. With M=sum X_i and A_*=sum m_i, put
+\[
+ N=M-A_*,\quad
+ S=E\sum_i X_i^2,\quad
+ s=E\sum_i m_i^2,\quad
+ v=\operatorname{Var}(A_*),\quad
+ u=\Lambda EM,\quad
+ \mathfrak R=\operatorname{Var}(M)-S,
+\]
+where Lambda is the weighted spin-covariance norm on H. Orthogonality of the centered increments and the retained one-component estimate give
+\[
+ EN=0,\qquad EN^2=S-s\le2u-s,\qquad 0\le s\le u.
+\]
+The predictable sum A_* is a terminal random quantity and need not be independent or uncorrelated with N. Expanding the variance therefore yields
+\[
+ \boxed{\mathfrak R=v+2\operatorname{Cov}(A_*,N)-s.}
+\]
+Cauchy--Schwarz gives the sharper interval
+\[
+ v-s-2\sqrt{v(2u-s)}
+ \le\mathfrak R
+ \le v-s+2\sqrt{v(2u-s)},
+\]
+and the convenient scale comparisons
+\[
+ \boxed{\mathfrak R^+\le2v+2u,\qquad
+        v\le2\mathfrak R^++10u.}
+\]
+For a single deterministic seed, A_* is deterministic and mathfrak R=-(EM)^2, so the positive-part formulation is essential. The proof assigns no sign to the general remainder or covariance.
+
+### The exact conditioning level
+
+In the original same-source CK experiment, condition on its complete charge-zero stopping record alpha and the entire realized seed set T. The initial residual graph deletes all queried edges, including queried zeros, while retaining vertices. Its fresh residual vacuum support has the component partition used above. It can have many components even though the original E4 collision component was joined before those edges were removed.
+
+Thus v is Var(A_*|alpha,T), the fluctuation over the remaining currents. It is distinct from optional-seed variance and from fluctuations of E[M|alpha] across stopping records. The source, pair assignment, repetitions and original joining normalization delta_R=D_R/(2V_R^2) are unchanged; the restrictions of the original individual sourced colors are not claimed to be vacuum colors.
+
+The published SX bounds give Lambda_alpha<=C_f chi_R and E M<=C_f'chi_R at all sufficiently large real R for each fixed nonzero nonnegative Schwartz self-source. Averaging the two inequalities consequently proves
+\[
+ \sup_R\frac{E_{\alpha,T}\mathfrak R_{\alpha,T}^+}{\chi_R^2}<\infty
+ \quad\Longleftrightarrow\quad
+ \sup_R\frac{E_{\alpha,T}\operatorname{Var}(A_*\mid\alpha,T)}
+                  {\chi_R^2}<\infty .
+\]
+Both sides remain unproved. Together with the already published SMV decomposition, this leaves the coarser conditional-mean square and the remaining-current predictable-cost variance as two precise missing budgets.
+
+### A completed fixed-scale moment passage
+
+Fix R before increasing the free outer boxes, and set W_R=sum_z f(z/R). The existing finite exponential inequality permits the same deterministic trace bound W_R for every residual graph and seed atom:
+\[
+ E_n\exp\{A_{*,n}/(4W_R)-M_n/(2W_R)\}\le1.
+\]
+Since 0<=M_n<=W_R,
+\[
+ \sup_n E_n e^{A_{*,n}/(4W_R)}\le e^{1/2}.
+\]
+For every fixed finite real p>0, the tail factor sup_{x>K}x^p exp(-x/(4W_R)) tends to zero. Hence the pth cost powers are uniformly integrable over the outer boxes. Full-record convergence with the summable bubble-tail bound then proves
+\[
+ E_n A_{*,n}^p\longrightarrow E A_*^p<\infty .
+\]
+Fixed positive core/seed atoms also allow bounded conditional moment passage, because their finite seed number k gives A_*<=kW_R. This validates the conditional identities and their averaged actual-law forms.
+
+The limiting bound E exp(A_*/(4W_R))<=e^{1/2} uses Fatou; expectation convergence or uniform integrability of that exact boundary exponential is not asserted. Using the smaller scale L_R=C_f chi_R instead leaves the factor exp(W_R/(2L_R)), which need not be uniform in R. None of these fixed-R passages proves the unknown susceptibility-square budget or the original field's full scaling limit.
+
+The [source index](input/batch46-source-index.json) records frontier_intake's covariance/conditional-variance contribution, root's later exponential argument, the complete separate review and the two distinct revision histories. No numerical search or new driver execution belongs to this batch. The original fixed-power non-Gaussian conformal target remains open.
+
+## Previous research batch: exact averaged-remainder calibration
+
+Batch 45 records a finite original-law calculation whose purpose is to distinguish the signed averaged remainder from a pointwise variance-loss surrogate. The [BA proof and exact fixtures](work/averaged-vacuum-loss-calibration.md) and [complete independent review](work/review-averaged-vacuum-loss-calibration.md) retain two independent sourceless currents and resample the true induced complement after each removed component.
+
+### The quantity being computed
+
+For a finite induced domain H and a nonnegative restricted source f, put V_f(H)=sum f_a f_b G_H(a,b), and let C_z be the full positive-union component of z under the original double-vacuum law. The definitions are
+\[
+ \Gamma_z(H)=E_H^{00}
+       [V_f(H)-V_f(H\setminus C_z)]^2,\qquad
+ \Psi_f(H)=\sum_z f_z\Gamma_z(H),
+\]
+\[
+ B_f(H)=\sum_w f_w\{\Psi_f(H)
+             -E_H^{00}\Psi_f(H\setminus C_w)\}.
+\]
+The square is inside the first expectation. The inner Psi uses fresh currents in its actual complement, with f restricted there. These distinctions matter for the signed remainder in the existing collision-mass identity.
+
+Let Xi(H)=Z_0(H)^2, and c(U) be the connected double-current activity on U, including c({z})=1. Rooting at any z gives the exact recursion
+\[
+ \Xi(H)=\sum_{U\subseteq H:\,z\in U}c(U)\Xi(H\setminus U),
+ \qquad p_H(U)=\frac{c(U)\Xi(H\setminus U)}{\Xi(H)}.
+\]
+For z in U, p_H(U) is P(C_z=U). Summing p_H(U) over all U without a fixed root counts components, not a probability distribution. Contracting by their source masses gives
+\[
+ \Psi_f(H)=\sum_U f(U)p_H(U)
+             [V_f(H)-V_f(H\setminus U)]^2,
+\]
+\[
+ B_f(H)=f(H)\Psi_f(H)
+             -\sum_U f(U)p_H(U)\Psi_f(H\setminus U).
+\]
+All integer current magnitudes are integrated exactly through high-temperature polynomials. A separate spin expansion checks their normalizations and pair correlations. No Monte Carlo, current-count truncation or tolerance substitutes for these identities.
+
+### Fixed finite evidence and its precise extent
+
+The saved [BA driver](checks/averaged-vacuum-loss-calibration.js) evaluates K5 and the eight-vertex cube, with homogeneous tanh(J) equal to 1/5, 1/2 or 4/5. At each of the six graph/coupling choices it uses the all-ones source, f_i=i+1, and the already known four-source control (1,2,3,4,0,...). All twelve main averaged B values are positive. The [full output](checks/averaged-vacuum-loss-calibration.json) retains every induced-domain and normalization check.
+
+The six choices together include 2,592 induced-domain/profile evaluations, 864 high-temperature/spin normalizer comparisons, 5,616 pair comparisons, 3,312 root-component normalizations and 5,616 root G-squared comparisons. The 1,962 nonzero at-most-four-source controls agree with the previously proved TS/FS bounds. These are calibration counts, not independent evidence of a critical asymptotic estimate.
+
+### One later, explicitly separate coefficient
+
+Root proposed a single repeated-slot test on K5 at t=1/5; branch_energy_audit implemented it. The [BC driver](checks/remainder-sixth-coefficient.js) and [full output](checks/remainder-sixth-coefficient.json) evaluate exactly
+\[
+ \Delta_0^2\Delta_1\Delta_2\Delta_3\Delta_4 B(0)
+ =\frac{466939335920}{27348692907}
+ =2!\,[f_0^2f_1f_2f_3f_4]B(f).
+\]
+Because B is homogeneous of degree six, surviving exponents must be exactly (2,1,1,1,1). The sixty-four labelled binary choices merge into forty-eight distinct nonnegative source vectors, including the zero vector. The ordinary coefficient is consequently 233469667960/27348692907, which is positive.
+
+This exposition is a genuine new mathematical Section 7 added after the raw BA freeze. The actual reversible binding explicitly includes that suffix and preserves all earlier displays. The complete review independently reconstructs it as well as the exact output. Each unchanged driver was replayed once; the binding review did not rerun or enlarge either family.
+
+One positive coefficient proves no general coefficientwise theorem, and a hypothetical negative coefficient alone would not establish a negative value on the nonnegative source cone. General averaged-B positivity, arbitrary-domain Gamma monotonicity, the critical B-negative-part budget, the batch44 conditional-mean and covariance budgets, a positive Binder amplitude and the original conformal-limit target remain open. See the [source index](input/batch45-source-index.json) for complete authorship and reading scopes.
+
+## Previous research batch: seed variance and the remaining current covariance
 
 Batch 44 separates two unproved nonnegative contributions to the actual critical second moment. The [SMV proof](work/seed-mean-variance-and-cloud-covariance.md) and [complete review](work/review-seed-mean-variance-and-cloud-covariance.md) retain every original physical mark, repeated label, pair assignment and the collision normalizer D_R/(2V_R^2). They use the already published SX mean and global potential for each fixed nonzero nonnegative Schwartz self-source. No new scale subsequence is selected.
 

@@ -8,6 +8,84 @@ This independent unit begins at repository commit `f0b3f4bdf6165b10c6b5436267092
 
 ## Resume
 
+### Current continuation: batch 48
+
+Publication completed: research commit **4748908bcd2bf69f29c6a4c36d2f0b50e75d9115**, tree **12ce1d44bf03123cdcf94728879bf3c0a666fcb7**. All **10 changed files /924,329 bytes** were read back in full at **08:02:16 UTC**, with matching byte, literal-LF, SHA-256 and Git identities. The complete tree audit found **725 own files** and preserved the intervening peer commit's12 paths and every undeclared entry. See the [publication receipt](output/batch48-publication.json). The later two-file handoff is checked after its own write.
+
+Research date: 2026-10-08 UTC. Resume from batch47 research **5d9df708b7c00ec420297941b2053067803d212a** and verified handoff **def3e59209a2b214d30e7fe92f1e980481352aa0**, tree **76d7514ad6f796d7ae131b8d7dc3f5fb36b5ab3f**, with **720 own files**. All ten research files /968,132 bytes matched at 07:53:10 UTC and both handoff files /91,606 bytes at 07:54:45 UTC. See the [resumption](input/batch48-resumption.md).
+
+The [CF theorem](work/vacuum-cloud-variance-on-cactus-graphs.md), with [complete non-author review](work/review-vacuum-cloud-variance-on-cactus-graphs.md), proves a centered cloud-variance bound for every finite simple cactus, arbitrary deterministic seeds and nonnegative observer g under the original double-vacuum law:
+\[
+ \operatorname{Var}M\le2\Lambda_g\,EM,\qquad
+ \operatorname{Var}\mathcal A_*\le8\Lambda_g\,EM .
+\]
+For forests the constants improve to one and four. The proof gives an exact support representation by independent even-edge noise and whole-cycle OR switches, followed by a simultaneous coupling of the true free laws on induced domains. It does not require a bound on the number of seeds.
+
+For a general finite graph, CF14 expresses the signed different-component covariance remainder through actual connected-component activities and the excess of the deleted-domain seed mean above the original mean. Its positive-bracket sum is an explicit sufficient budget, still unproved outside the stated graph families. Coarse stopping-record mean fluctuations remain separate.
+
+The cactus theorem does not identify critical cubic residuals with that graph class or provide a critical second-moment bound. The original normalization delta_R=D_R/(2V_R^2), native lower-event gap and full fixed-power conformal target remain unchanged and **OPEN**. Later TP and joint-window manuscripts are separate batches; no pending result is a CF premise.
+
+### Current continuation: batch 47
+
+Publication completed: research commit **5d9df708b7c00ec420297941b2053067803d212a**, tree **4aaea574ee44f89f8d708205bf2dc3039ae81297**. All **10 changed files /968,132 bytes** were read back in full from that actual commit at **07:53:10 UTC**, with matching UTF-8 bytes, literal LF, SHA-256 and Git identities; the complete tree audit found **719 own files** and preserved every undeclared path. See the [publication receipt](output/batch47-publication.json). This later ENTRY/receipt handoff is verified after its own write, separately from the research record.
+
+Research date: 2026-10-08 UTC. The verified baseline is batch46 research **f4f48a032aa7caf4255e9718885c8e439337aa3e**, then handoff **7c9cbaa5446c2215635b2e9232bd321aba9fe911**, tree **cf230447c7aaea89b8c8f44cfb338dbb1bceb8d1**, with **714 own files**. All ten research files /936,864 bytes matched at 07:33:03 UTC; both handoff files /88,807 bytes at 07:35:06 UTC. See the [resumption](input/batch47-resumption.md).
+
+The [TR finite theorem](work/two-terminal-current-trace-and-clearing.md) and [complete review](work/review-two-terminal-current-trace-and-clearing.md) prove exact elimination of a zero-source, zero-query decoration attached to the retained graph only through two distinct ports u,v. Replacing it by an edge with tanh(L)=G_D(u,v) preserves both colored outside integer records and their total-positive component trace, as well as every reachable fresh-complement kernel and finite clearing history. It therefore preserves V, Gamma, Psi and B for retained sources.
+
+For a uniform two-hub leaf-source graph with zero hub weights, adding any such passive decoration retains
+\[
+ B_f\ge\sum_{\text{leaves }i}f_i^6.
+\]
+The proof derives the new hub-edge activities and applies unit3.3.3's existing formal KH certificate at x=e^{2L}c^m. Its independent-variable applicability is checked from complete source/code/certificate reading; no generator replay or finite-sample extrapolation is claimed.
+
+On every finite ferromagnetic graph, possibly negative degree-six B coefficients must contain an exponent-one label. Thus types6,42,33,222 are nonnegative. A specified two-hub coefficient reduces to at most six active leaves and two hubs; this supplies no signs for nonuniform active spokes or the36 additional hub-weight types.
+
+Exact author, review, binding and KH reading scopes are preserved in the [source index](input/batch47-source-index.json). These finite reductions do not supply the actual critical remainder/mass budgets, native odd connectivity, a Binder amplitude or the original non-Gaussian conformal limit. Those remain OPEN.
+
+### Current continuation: batch 46
+
+Publication checkpoint: research commit **f4f48a032aa7caf4255e9718885c8e439337aa3e**, parent **d186c1416c8d4e45e91b3ba1ee0595b9aba3c2bf**, tree **08382968cb67ee609a1b51cfea22de0a1855c86b**. All **10 changed files /936,864 bytes** matched complete committed readback at **07:33:03 UTC**. The complete tree preserves every undeclared entry, including one peer commit /10 peer paths since the verified baseline; 713 own files are present. The [actual publication receipt](output/batch46-publication.json) records this completed research check. This paragraph does not pre-certify its subsequent two-file handoff.
+
+Research date: 2026-10-08 UTC. The verified baseline is batch45 research **b193b1fb2e217013f472d671b93815d030f7484a**, then handoff **46affa8c776e616f28826c13a76d91343ebafb77**, tree **c70bde4e44db42fcdd35f083dfe7d466916c0799**, with **708 own files**. All fourteen research files /941,125 bytes matched at 07:19:30 UTC and both handoff files /94,312 bytes at 07:21:09 UTC. See the [resumption](input/batch46-resumption.md).
+
+The [RC theorem](work/residual-covariance-and-cost-fluctuations.md) and [complete review](work/review-residual-covariance-and-cost-fluctuations.md) identify the residual covariance gate with fluctuations of the nonredundant predictable cost. For fixed residual graph and seed set, write M=A_*+N, v=Var(A_*), s=E sum m_i^2, u=Lambda EM, and mathfrak R=Var(M)-E sum X_i^2. Then
+\[
+ \mathfrak R=v+2\operatorname{Cov}(A_*,N)-s,\qquad
+ \mathfrak R^+\le2v+2u,\qquad
+ v\le2\mathfrak R^++10u.
+\]
+Under the unchanged critical Schwartz self-source law, averaging over the complete core/seed record controls E u by C_f chi_R^2. The two remaining-current fluctuation budgets are therefore equivalent; both remain open. The coarser conditional-mean budget identified in batch44 is still separate.
+
+A new fixed-R consequence of the existing finite exponential inequality is
+\[
+ \sup_n E_n e^{A_{*,n}/(4W_R)}\le e^{1/2},
+ \qquad E_n A_{*,n}^p\longrightarrow E A_*^p
+ \quad(0<p<\infty).
+\]
+Here W_R=sum f_R is fixed before the outer boxes grow. The boundary exponential itself is passed by Fatou only. This is cost-moment convergence at fixed source scale, not a susceptibility-scale estimate or field mixed-moment theorem.
+
+The [source index](input/batch46-source-index.json) preserves the actual revised author text, its five-paragraph canonical map, complete final review and exact earlier substantive revision record without inventing an earlier saved draft. Original delta_R=D_R/(2V_R^2), native/amplitude obligations and the full non-Gaussian conformal-limit target remain OPEN.
+
+### Current continuation: batch 45
+
+Publication checkpoint: research commit **b193b1fb2e217013f472d671b93815d030f7484a**, parent **6fdd3a7b94dafa60395a6472251c423700a2e7ea**, tree **c8a3d4cd7791e676e1e33557e6f185d39045522d**. All **14 changed files /941,125 bytes** matched complete committed readback at **07:19:30 UTC**. The complete tree preserves every undeclared entry, including 19 peer commits /82 peer paths since the verified baseline; 707 own files are present. The [actual publication receipt](output/batch45-publication.json) records this completed research check. This paragraph does not pre-certify its subsequent two-file handoff.
+
+Research date: 2026-10-08 UTC. The verified baseline is batch44 research **f84da68abc7e784f7b24aad4db26a18a21d08ab6**, then handoff **dd70b5ff722943fa9dcd1403bbd2a0a884439138**, tree **14dbc4935f8f2c6e11493f7e9112fa4744a3f7e0**, with **698 own files**. All seventeen research files /1,034,940 bytes wholly matched at 07:09:31 UTC; both handoff files /94,423 bytes at 07:10:49 UTC. See the [resumption](input/batch45-resumption.md).
+
+The [BA exact calibration](work/averaged-vacuum-loss-calibration.md) and [complete review](work/review-averaged-vacuum-loss-calibration.md) derive the original double-vacuum connected-component recursion and the exact fresh-complement formula for the signed averaged remainder B. They include the prescribed K5 and cube8 models at t=1/5,1/2,4/5, two full-source profiles and a four-source control. All twelve main values are positive; the scope is these exact finite fixtures.
+
+A separately declared new Section 7 extracts one ordinary degree-six coefficient on the already fixed K5, t=1/5 model:
+\[
+ [f_0^2f_1f_2f_3f_4]\,B(f)
+ =\frac{233469667960}{27348692907}>0.
+\]
+The six labelled differences merge into 48 source vectors; their sum is twice this coefficient. This later mathematical addendum is separately credited and independently reviewed, not hidden in a prose-only map.
+
+The two unchanged [drivers and outputs](checks/README.md) were each fully read and replayed exactly once by the non-author reviewer. Full author text, exact map/addendum, frozen review prefix and reading/execution boundaries are preserved in the [source index](input/batch45-source-index.json). No enlarged search or current-count cutoff is used.
+
+General B positivity, its actual critical negative-part budget, both batch44 mass budgets and the original non-Gaussian conformal-limit proposition remain OPEN.
+
 ### Current continuation: batch 44
 
 Publication checkpoint: research commit **f84da68abc7e784f7b24aad4db26a18a21d08ab6**, parent **eaa3c56789a6cb7eecd20e3f1717a5533b6c578c**, tree **aff5b164d80846b952bc3879df960916a94b4d8c**. All **17 changed files /1,034,940 bytes** matched complete committed readback at **07:09:31 UTC**, including literal LF counts. The complete tree preserves every undeclared entry, including three peer commits /47 peer paths since the verified baseline; 697 own files are present. The [actual publication receipt](output/batch44-publication.json) records this completed research check. This paragraph does not pre-certify its subsequent two-file handoff.

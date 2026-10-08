@@ -1,0 +1,190 @@
+{
+  "schema": "ising-3.3.2/batch45-artifact-report/v1",
+  "unit": "Ising 3.3.2",
+  "baseline": "dd70b5ff722943fa9dcd1403bbd2a0a884439138",
+  "baseline_tree": "14dbc4935f8f2c6e11493f7e9112fa4744a3f7e0",
+  "writable_prefix": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/",
+  "declared_files_excluding_this_report": [
+    {
+      "path": "ENTRY.md",
+      "kind": "modified",
+      "bytes": 74997,
+      "lines": 444,
+      "sha256": "9ad7f4c320dc014d499d0bf77f45e828398ee3dac31e55c4af89a1d126b7fbb1",
+      "git_blob_sha": "64ce6ea1c8b4873333afa47e6aec3cab776b84cf"
+    },
+    {
+      "path": "README.md",
+      "kind": "modified",
+      "bytes": 179176,
+      "lines": 1753,
+      "sha256": "0ed1b5a38afeaa9cfdf5ae2e24af5c73cc4ee8eb1d3bcfb8f220c8474512f72f",
+      "git_blob_sha": "a6810cfe9501a6d95aaec508b945ea85e205b5b7"
+    },
+    {
+      "path": "checks/README.md",
+      "kind": "modified",
+      "bytes": 73339,
+      "lines": 442,
+      "sha256": "d8620b0292bd2e1f1764b9ab7fca32ee77f10e4d18cb2375f3d78456bcab788b",
+      "git_blob_sha": "b316c66012bf3ee5c833d14ed381b308edc10ade"
+    },
+    {
+      "path": "output/status.md",
+      "kind": "modified",
+      "bytes": 252037,
+      "lines": 2946,
+      "sha256": "d682ee0db7f4e43b85a21c7b910db2245861300c03e5f14a317a95a4c1de7186",
+      "git_blob_sha": "f7aa0e0ec135ace07f493d6d8a2bc00275f2ea71"
+    },
+    {
+      "path": "work/source-audit.md",
+      "kind": "modified",
+      "bytes": 178737,
+      "lines": 950,
+      "sha256": "16a35f11a7efbb95647d18c2f8686452112e1da55c1d35d277574116dc5ed6f2",
+      "git_blob_sha": "abb502cb17d7d5ac79523e9ca5801ff7d11c0d8c"
+    },
+    {
+      "path": "work/averaged-vacuum-loss-calibration.md",
+      "kind": "new",
+      "bytes": 16344,
+      "lines": 227,
+      "sha256": "873c3481156890b097fd015c142f9ec837d9e330e5398322794512dcf63a18be",
+      "git_blob_sha": "ac64871f68be7175003e99e70d4bba62be89429d"
+    },
+    {
+      "path": "work/review-averaged-vacuum-loss-calibration.md",
+      "kind": "new",
+      "bytes": 28632,
+      "lines": 185,
+      "sha256": "99a294f5bf321dbf8788a99c9c38cc4cc4a5edd0edf86e70948b35af5c71a3cd",
+      "git_blob_sha": "06a26eab8b53fe4dd6cec7b395b190d57a4024ec"
+    },
+    {
+      "path": "checks/averaged-vacuum-loss-calibration.js",
+      "kind": "new",
+      "bytes": 7288,
+      "lines": 100,
+      "sha256": "6b3d1553dd22f11a32e88009d4c90bbaadfa9cb82314785521d42cdb34ca4fc1",
+      "git_blob_sha": "635ce5bb8c306603a85f983b0f823e3f77dc18e1"
+    },
+    {
+      "path": "checks/averaged-vacuum-loss-calibration.json",
+      "kind": "new",
+      "bytes": 26553,
+      "lines": 1018,
+      "sha256": "55f12232d2cf71b4291c6cedfc1bc09655fe8f9963948d032582354ef4dbf20f",
+      "git_blob_sha": "d3f07c386849a182b3f7848ebf84ab3c7edf51bb"
+    },
+    {
+      "path": "checks/remainder-sixth-coefficient.js",
+      "kind": "new",
+      "bytes": 7549,
+      "lines": 103,
+      "sha256": "5e55ef4874314fec85ee7a195b4a541445019ce07320936ba87fb45703e1ab42",
+      "git_blob_sha": "ed348520e88b524877859198c817cd6e9835457e"
+    },
+    {
+      "path": "checks/remainder-sixth-coefficient.json",
+      "kind": "new",
+      "bytes": 11412,
+      "lines": 698,
+      "sha256": "3abebf3df56d0827dc8e3ba4cb629a3a448cb6440012c946cea20b12f577ade5",
+      "git_blob_sha": "d4a0817a20bd45d51568c23893340840b8dc05a5"
+    },
+    {
+      "path": "input/batch45-resumption.md",
+      "kind": "new",
+      "bytes": 3102,
+      "lines": 19,
+      "sha256": "e28045452786b08563c296cb152e1c84301db68cbc08664c3f5f204d7f6aa5f1",
+      "git_blob_sha": "c673a7e65d4e15d4446f7b24586dfd8c113ccad2"
+    },
+    {
+      "path": "input/batch45-source-index.json",
+      "kind": "new",
+      "bytes": 75217,
+      "lines": 313,
+      "sha256": "4e9b97f5e8a76b5a381fb79113be83df02e2b33ebb7445e1e5ecc84bec64d8d3",
+      "git_blob_sha": "c4c461dda22ca41fe1658f0b72582ec765d09a8f"
+    }
+  ],
+  "canonical_check": {
+    "full_forward": true,
+    "full_inverse": true,
+    "review_prefix_equal": true,
+    "prose_replacements": 5,
+    "new_mathematical_suffix": true,
+    "raw_displays": 13,
+    "canonical_displays": 15,
+    "BA_tags": 10,
+    "BC_tags": 2
+  },
+  "full_final_review": {
+    "bytes": 28632,
+    "lines": 185,
+    "sha256": "99a294f5bf321dbf8788a99c9c38cc4cc4a5edd0edf86e70948b35af5c71a3cd",
+    "git_blob_sha": "06a26eab8b53fe4dd6cec7b395b190d57a4024ec"
+  },
+  "root_review_read": {
+    "actual_blob": "06a26eab8b53fe4dd6cec7b395b190d57a4024ec",
+    "full_ranges": [
+      [
+        1,
+        92
+      ],
+      [
+        93,
+        185
+      ]
+    ],
+    "completed_at": "2026-10-08 06:44:54 UTC",
+    "role": "Root proposed the recurrence and one-coefficient route and authored the separately added BC exposition. Complete review reading/reconstruction is author-side, not another independent review.",
+    "scope": "All exact current/HT/spin recursions, nested complement contractions, frozen driver accounting, six-difference coefficient factor, raw-prefix preservation and substantive canonical addendum reconstructed. No required correction; no general B sign or critical estimate."
+  },
+  "local_paths": {
+    "files": [
+      {
+        "path": "ENTRY.md",
+        "local_targets_checked": 172
+      },
+      {
+        "path": "README.md",
+        "local_targets_checked": 413
+      },
+      {
+        "path": "checks/README.md",
+        "local_targets_checked": 150
+      },
+      {
+        "path": "output/status.md",
+        "local_targets_checked": 353
+      },
+      {
+        "path": "work/source-audit.md",
+        "local_targets_checked": 267
+      },
+      {
+        "path": "work/averaged-vacuum-loss-calibration.md",
+        "local_targets_checked": 6
+      },
+      {
+        "path": "work/review-averaged-vacuum-loss-calibration.md",
+        "local_targets_checked": 0
+      },
+      {
+        "path": "input/batch45-resumption.md",
+        "local_targets_checked": 0
+      }
+    ],
+    "bad": [],
+    "all_resolved": true,
+    "scope": "Inline Markdown local path targets outside code and TeX math; anchors not separately validated."
+  },
+  "execution_scope": "Non-author reviewer freshly read both complete drivers and both complete outputs, replayed each unchanged function-body driver exactly once at 06:21:20 UTC and matched full serialized outputs. No second replay or expanded fixture family during binding/publication; root did not replay.",
+  "mathematical_scope": "Exact complete integer-current sums via rational HT/spin recursions, no count cutoff/Monte Carlo. Positive finite values or one coefficient do not prove general coefficient/value positivity or a critical budget.",
+  "actual_source_objects": true,
+  "future_publication_not_certified": true,
+  "original_target": "OPEN"
+}

@@ -1,0 +1,155 @@
+{
+  "created_at_utc": "2026-10-08T07:41:52.205397+00:00",
+  "meaning": "Reviewer-executed complete forward and inverse byte comparisons; not author claims or a fresh whole-repository publication audit.",
+  "bindings": [
+    {
+      "label": "AB",
+      "published": {
+        "local_copy": "sources/AB.md",
+        "bytes": 17631,
+        "LF": 190,
+        "sha256": "1e57a72ad99881038973ee954a50da68e2a96ab222b8816bdd2a150bcf1730a0",
+        "git_blob": "5064a1698a4e3740263a8551af4636c53aad7275",
+        "commit": "8f224bdb474b61cb67d1ef64da091dfe60484c4c"
+      },
+      "retained_frozen": {
+        "local_copy": "retained/AB-author-v1.md",
+        "bytes": 17215,
+        "LF": 188,
+        "sha256": "313dbe54bce756c393d612756d6a5f72c7b942afb7d2599dfe1969821e99369c",
+        "git_blob": "1b61196e3ce207f444103a46ed2bd1963af90eaa"
+      },
+      "exact_line_operations_zero_based": [
+        [
+          "insert",
+          1,
+          1,
+          1,
+          3
+        ]
+      ],
+      "inserted_after_title_exact_utf8": "\nAdopted in Ising 3.3.3, batch 54, after the [complete independent review](review-adaptive-bubble-sum-and-pathwise-obstruction.md). The frozen mathematical text is unchanged. [Subsequent peer42 intake](../input/adaptive-bubble-peer42/intake.md) records the substantive VC overlap without claiming priority; it is not retroactively a pre-freeze premise. [Sources and roles](../input/adaptive-bubble-source-audit.md).\n",
+      "forward_and_inverse_byte_comparison": "PASS",
+      "bookkeeping_correction": "An initial whole-file prefix assumption was false; the actual insertion is after the title. The complete diff has only the two banner lines, and the corrected forward/inverse checks pass."
+    },
+    {
+      "label": "ABR",
+      "published": {
+        "local_copy": "sources/ABR.md",
+        "bytes": 32930,
+        "LF": 259,
+        "sha256": "3fe18e20640b76dea97924ccb6c9b3e311935c9da854e5f784b669d8d0e0b555",
+        "git_blob": "2d43a968e3b31010a353da0f660b8d7b458863e6",
+        "commit": "8f224bdb474b61cb67d1ef64da091dfe60484c4c"
+      },
+      "retained_frozen": {
+        "local_copy": "retained/AB-independent-review.md",
+        "bytes": 32558,
+        "LF": 257,
+        "sha256": "898cbfcb8a67c2f806528adca09bdf433e95c324e37e839c550a4bd4cb82d683",
+        "git_blob": "6ee0d50a50225927454d703a08298b81c55a2512"
+      },
+      "exact_line_operations_zero_based": [
+        [
+          "insert",
+          1,
+          1,
+          1,
+          3
+        ]
+      ],
+      "inserted_after_title_exact_utf8": "\nAdopted in Ising 3.3.3, batch 54. Root read all 188 author LF and all 257 review LF and reconstructed the complete result; root's earlier directions are not this independent review. Local-directory/no-publication statements below describe the frozen review stage. [Exact original objects and reversible adoption](../input/adaptive-bubble-intake/frozen-manuscripts.json).\n",
+      "forward_and_inverse_byte_comparison": "PASS",
+      "bookkeeping_correction": "An initial whole-file prefix assumption was false; the actual insertion is after the title. The complete diff has only the two banner lines, and the corrected forward/inverse checks pass."
+    },
+    {
+      "label": "LQ_published",
+      "published": {
+        "local_copy": "adoption/LQ_published.md",
+        "bytes": 19739,
+        "LF": 267,
+        "sha256": "c4d0c3a670f17bfffa4f6e2510fb8722faae00c046cfd7a0300cea42836eda17",
+        "git_blob": "90b84607033aa38d92a7aed10fe3130232645c5f",
+        "repository": "ACACIA0047/ising-model",
+        "commit": "d186c1416c8d4e45e91b3ba1ee0595b9aba3c2bf",
+        "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/collision-mass-laplace-quantile.md",
+        "url": "https://github.com/ACACIA0047/ising-model/blob/d186c1416c8d4e45e91b3ba1ee0595b9aba3c2bf/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/collision-mass-laplace-quantile.md"
+      },
+      "retained_frozen": {
+        "local_copy": "sources/LQ.md",
+        "bytes": 19436,
+        "LF": 265,
+        "sha256": "417185f613857948ac1eca79f996b46e1dcb7389cf2d1cedced8a27a1311b07d",
+        "git_blob": "f93514bfb68d7d2dcdd05fa5422447de93945098"
+      },
+      "inserted_after_title_exact_utf8": "\n第56批经[完整非作者审稿](review-collision-mass-laplace-quantile.md)采用；下文待审陈述属于原冻结阶段。全部数学正文保持，root 的演化势函数指数改进计为作者贡献。[来源、角色与当前范围](../input/collision-mass-laplace-source-audit.md)。\n",
+      "additional_transformation": {
+        "unique_inline_old": "T_w^[z](U)",
+        "unique_inline_new": "\\(T_w^{[z]}(U)\\)",
+        "reason": "Wrap the mixed rooted notation in LaTeX to avoid Markdown link parsing; mathematical statements and display blocks unchanged."
+      },
+      "forward_and_inverse_byte_comparison": "PASS",
+      "remote_verification": "Fresh read-only GitHub connector fetch at the specified immutable commit. Complete decoded UTF-8 content and provided Git blob were independently checked. This is not a whole-tree/main-ref audit.",
+      "actual_reading": {
+        "fresh_ranges_inclusive_current_AQ": [
+          [
+            1,
+            267
+          ]
+        ],
+        "complete_body_freshly_read_current_AQ": true
+      }
+    },
+    {
+      "label": "LQ_published_review",
+      "published": {
+        "local_copy": "adoption/LQ_published_review.md",
+        "bytes": 36900,
+        "LF": 359,
+        "sha256": "43c2d3b22161a1675a043ecd0bab198b9192c3342672f6103ade6542a7bf1967",
+        "git_blob": "be7baf8942a0b6113d9387d9d46cff6cb630d3c7",
+        "repository": "ACACIA0047/ising-model",
+        "commit": "d186c1416c8d4e45e91b3ba1ee0595b9aba3c2bf",
+        "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-collision-mass-laplace-quantile.md",
+        "url": "https://github.com/ACACIA0047/ising-model/blob/d186c1416c8d4e45e91b3ba1ee0595b9aba3c2bf/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-collision-mass-laplace-quantile.md"
+      },
+      "retained_frozen": {
+        "local_copy": "retained/LQ-independent-review.md",
+        "bytes": 36508,
+        "LF": 357,
+        "sha256": "fba9031bc70b22ab99313327b7752165c237e1c036d55a5c8bc95948358b1851",
+        "git_blob": "6fac0d32c624fe02415d0d5ab15446680752a635"
+      },
+      "inserted_after_title_exact_utf8": "\nAdopted in Ising 3.3.3, batch 56. Root read the complete 265-LF author text, this complete 357-LF independent review and the complete ledgers/freezes. Root's evolving-potential contribution remains author-side. Historical no-publication statements below describe the frozen review stage. [Exact original objects and adoption](../input/collision-mass-laplace-intake/frozen-manuscripts.json).\n",
+      "additional_transformation": {
+        "mathematical_or_format_edit": "None beyond the two-line after-title adoption banner."
+      },
+      "forward_and_inverse_byte_comparison": "PASS",
+      "remote_verification": "Fresh read-only GitHub connector fetch at the specified immutable commit. Complete decoded UTF-8 content and provided Git blob were independently checked. This is not a whole-tree/main-ref audit.",
+      "actual_reading": {
+        "fresh_ranges_inclusive_current_AQ": [
+          [
+            1,
+            7
+          ]
+        ],
+        "complete_body_freshly_read_current_AQ": false,
+        "retained_complete_read_of_exact_unbannered_review": {
+          "local_copy": "retained/LQ-independent-review.md",
+          "bytes": 36508,
+          "LF": 357,
+          "sha256": "fba9031bc70b22ab99313327b7752165c237e1c036d55a5c8bc95948358b1851",
+          "git_blob": "6fac0d32c624fe02415d0d5ab15446680752a635"
+        },
+        "qualification": "The entire frozen 357-LF review was previously read; the newly inserted banner was read and the whole inverse comparison executed. No fresh full 359-LF reread is claimed."
+      }
+    }
+  ],
+  "LQ_later_publication": {
+    "commit": "d186c1416c8d4e45e91b3ba1ee0595b9aba3c2bf",
+    "publication_time_reported_by_root": "2026-10-08 07:26:28 UTC",
+    "reported_tree": "c08e65dfc3668ffc057cda102b152bb272739076",
+    "reviewer_scope": "Independently fetched and verified only the two exact LQ canonical files. Root's whole-tree/ref audit is not claimed as this reviewer's work.",
+    "AQ_historical_statement": "Original AQ v1 and its pending-at-freeze LQ wording are preserved unchanged. The later binding belongs to this new review only."
+  }
+}

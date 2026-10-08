@@ -1,5 +1,49 @@
 # Reproducible finite mathematical checks
 
+## Forty-eighth batch: analytic cactus variance and exact domain coupling
+
+The [CF proof](../work/vacuum-cloud-variance-on-cactus-graphs.md) and [complete review](../work/review-vacuum-cloud-variance-on-cactus-graphs.md) independently reconstruct the full parity expansion, the OR cycle parameter 1-(1+w_C)^(-2), the even-edge parameter tanh(J_e)^2, and their joint support law. They check all induced domains simultaneously, including broken cycles, zero couplings, removed seeds and isolated vertices.
+
+The square split is an ordered-observer identity with exact unrooted connected activity; there is no missing factor two or division by the number of roots. Nonredundant discovery gives S<=2Lambda mu; the forest path identity sharpens this to Lambda mu. Centering and the orthogonal martingale remainder give cost-variance constants eight and four. CF14's positive-bracket sum is marked as sufficient, not equal to or necessary for mathfrak R^+.
+
+No new code, graph enumeration, simulation, current cutoff or older checker replay is needed or performed. The canonical has 14 displays /CF1--CF14 and exactly six prose changes from the actual 194-LF raw; forward and inverse whole-string checks preserve every mathematical block. The complete final review preserves its 24,240-byte /148-LF unsaved raw-review prefix. The [artifact report](batch48-artifact-report.json) records exact identities without certifying a future commit.
+
+## Forty-seventh batch: exact current trace and formal-certificate adoption
+
+The [TR proof](../work/two-terminal-current-trace-and-clearing.md) and [complete non-author review](../work/review-two-terminal-current-trace-and-clearing.md) reconstruct the two-terminal current weights, their a_D^2 partition ratio, the full outside-count/total-positive trace and all three actual-complement cases. They prove complete finite-word/clock-history intertwining before deducing equality of V, Gamma, Psi and B.
+
+The new hub-edge calculation checks e^{-2L} in the partition square, the exceptional a_{2,0}=sinh^2L, every nonempty component activity, all descendant losses and each label factor in the formal coefficient formula. The existing KH eleven-row certificate is an explicitly adopted rational identity in independent c,x, not an interpolation through physical samples. Its whole sparse rational generator and complete sign tables were read. No symbolic generator, original-graph checker, supplemental checker or old BA/BC driver was executed in this batch.
+
+The author read KH main288/review283/driver176, all certificate arrays, companion README19 and source audit67. The reviewer independently read all four main/review/driver/certificate objects and matched their complete contents by path at pin8f224bdb474b61cb67d1ef64da091dfe60484c4c. The reviewer did not newly read the companion README/audit or earlier checkers/outputs. Root read all KH main288 and driver176, parsed the entire JSON and read every positive-factorization/shifted-factored-remainder and denominator record; root did not separately freshly read the raw full numerator arrays or the entire KH review. These scopes are distinct from whole-object hashing.
+
+The actual TR raw has30,963 bytes/298 LF; canonical31,790 bytes/298 LF. Its map changes only three prose paragraphs at3,294,298, leaving27 displays andTR1--23 byte-identical. The complete final review has36,134 bytes/195 LF and preserves its exact31,799-byte/172-LF raw prefix, not separately stored. Root read the full final review at07:33:03 UTC as a substantive coauthor.
+
+The [artifact report](batch47-artifact-report.json) and [source index](../input/batch47-source-index.json) bind complete texts, maps, source scopes and local paths. The47 symmetry types are an analytic count; no sign for the36 additional hub-weight types was calculated. Finite identities and review checks do not establish general or critical remainder bounds.
+
+## Forty-sixth batch: covariance identity and fixed-scale moment passage
+
+The [complete RC review](../work/review-residual-covariance-and-cost-fluctuations.md) freshly reads all 203 LF of the revised original-law main and all 240 LF of VC. Its fresh upstream scope is SX1--167 and 222--295, plus CK81--238, with earlier complete CK review history kept separate. It reconstructs all RC1--RC15 identities, the constants 2 and 10, zero/one-seed cases, conditional laws, fixed-atom limits, every finite positive-p cost-moment passage and the exact boundary-exponential Fatou limitation.
+
+No numerical graph test, coefficient search, current truncation, simulation or driver replay was performed for RC. Its checks are full mathematical reconstruction, exact source identity/binding and committed-file readback.
+
+The actual 19,202-byte /203-LF revised raw becomes the 20,327-byte /203-LF canonical through five prose replacements at lines 3,193,195,197,203. All fifteen displays and RC1--RC15 remain byte-identical. The complete 28,721-byte /168-LF final review preserves a 23,381-byte /147-LF frozen raw prefix; no separate prefix object is claimed. Root read all of the final review at 07:15:51 UTC as a substantive coauthor.
+
+The earlier 16,114-byte /180-LF author draft was substantively revised by adding the exponential argument. Its exact actual revision map d30ba35a955e1004f3d4fd9a7bee118a3f187fdb was saved and read back at 07:21:50 UTC. Root read the full map and verified its forward/inverse reconstruction, without inventing an earlier saved v1 object. That old text is a historical reconstruction, not a theorem premise; the non-author reviewer audited the actual revised 203-LF text as a whole and did not claim to have read the old draft or this later map. The [source index](../input/batch46-source-index.json) preserves both revision records with these distinct scopes.
+
+The [artifact report](batch46-artifact-report.json) checks declared files and navigation. Fixed-scale cost UI is not a susceptibility-scale moment estimate, and no open covariance/core-mean budget is certified by identity checks.
+
+## Forty-fifth batch: exact averaged loss and one sixth-degree coefficient
+
+The [BA main and explicit BC addendum](../work/averaged-vacuum-loss-calibration.md) have one [complete non-author review](../work/review-averaged-vacuum-loss-calibration.md). The frozen function-body drivers are [averaged-vacuum-loss-calibration.js](averaged-vacuum-loss-calibration.js) and [remainder-sixth-coefficient.js](remainder-sixth-coefficient.js); their complete outputs are [BA JSON](averaged-vacuum-loss-calibration.json) and [BC JSON](remainder-sixth-coefficient.json).
+
+The first driver uses exact rational high-temperature polynomials, an independently summed spin polynomial, and the connected-activity recursion for original double-vacuum components. It computes Gamma as an expectation of the squared variance loss and B with fresh complementary current laws. The six graph/coupling choices have twelve full-source profiles and six four-source controls; all induced subsets are those required by the recurrence, not extra ambient fixtures.
+
+The complete reviewer freshly read both entire drivers and both entire outputs, replayed each unchanged driver exactly once at 06:21:20 UTC, and matched every output byte. Exact accounting: 2,592 domain/profile evaluations; 864 normalizer, 5,616 spin-pair, 3,312 root normalization and 5,616 root G-squared identities; 1,962 nonzero at-most-four-source controls. The fixed main B values are positive. The separate BC sum has 64 labelled terms merged into 48 source vectors, giving 466939335920/27348692907, twice the ordinary coefficient. No numerical tolerance, current-count cutoff, new graph, new coupling or optional extra replay is used.
+
+Root completely read both drivers and the main proof, independently reconstructed the coefficient argument as a substantive contributor, and read the complete final review. Root's fresh output reading was the complete main's value/count summary plus BC coefficient/term-accounting metadata, not a separate full line-by-line read of both JSON outputs. The actual publication check subsequently compares every full file as bytes; that identity check is distinct from mathematical reading and execution.
+
+The raw BA main has thirteen displayed blocks and BA1--BA10. Its canonical has fifteen blocks after the separately authored/reviewed Section 7 adds BC1--BC2. The map is five prose replacements PLUS a new 3,551-byte /34-LF mathematical suffix. The exact 22,082-byte /162-LF raw review remains a prefix of the 28,632-byte /185-LF final review; no separately stored prefix object is claimed. The [batch report](batch45-artifact-report.json) and [source index](../input/batch45-source-index.json) preserve these distinctions. No general or critical sign theorem is certified by these finite checks.
+
 ## Forty-fourth batch: residual covariance, seed variance and exact finite law
 
 The complete [HM review](../work/review-vacuum-multihit-deletion.md) independently reconstructs both activity decompositions, root/target-incident GKS derivatives, the stronger seed-deletion identity, full-component factorization and the exact weighted covariance criterion. It does not certify arbitrary multihit domain monotonicity or assign a sign to the remaining covariance.

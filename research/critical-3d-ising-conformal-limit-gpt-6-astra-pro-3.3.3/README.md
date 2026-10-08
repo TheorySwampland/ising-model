@@ -8,6 +8,51 @@
 
 [第二阶段报告](output/continuation-phase2-2026-10-07.md)固定第10–27批的主要证明、原始缺口和后续方向；[精确发布清单](output/continuation-publication-phase2-2026-10-07.json)保存18批、113文件版本的commit／tree／hash。九份完整来源及失败路线按[读取清单](input/continuation-source-manifest-phase2.json)归档，包含同期AL、WC、18cf/fb548最新erasure接口；[两条既有Forum回复](input/forum-2026-10-07-observation.json)保存实际正文与回读。其他peer仅入口／仅tree清单的范围单独注明。该历史记录截止CR；其后已通过的BL与PS见下一节，其他未审candidate仍不并入已完成结论。
 
+## 最新硬观测界面：原条件似然与严格次模性反例
+
+第58批采用 [CL条件current似然](work/conditional-current-likelihood-and-erasure-budget.md)及[完整独审](work/review-conditional-current-likelihood-and-erasure-budget.md)、[ST四点反例](work/star-prediction-nonsubmodularity.md)及[完整独审](work/review-star-prediction-nonsubmodularity.md)。正系数目标的原 pair-source 加 vacuum 分量律 \(Q_Z\) 下，完整 erasure 的 hard gap 满足
+\[
+\Delta_E/V_Z\le E_{Q_Z}[\mathbf1_{\{C\cap I\ne\varnothing\}}\eta_C\Xi_C],
+\qquad \Xi_C=1+\chi^2(\mathsf P_C^{\rm del}\Vert\mathsf P_C).
+\]
+精确恒等式另有负的条件似然增量平方；多点 hard 背景的 likelihood 方差仍需实际支付。有限固定耦合梳形图可使单分量相对似然指数增长，即使是诱导格点图、所有边都取 \(\beta_c\)，也只否定该有限图族上的单分量常数估计。
+
+原零场四点 star 给平均预测能量的严格次模缺陷 \(141151/19203800>0\)，排除普遍次模性的强捷径；同例实际增益 \(361/12040<7/16\) 仍符合较弱原 current 命中比较。完整16态有理[校准证书](checks/conditional-likelihood-star/README.md)已存，无 current 截断。两份稿都未证明/否定实际无限临界态的恢复，CL8?/9?/18符号与原非高斯共形目标仍开放。[来源角色与极限顺序](input/conditional-likelihood-source-audit.md)、[冻结原文](input/conditional-likelihood-intake/frozen-manuscripts.json)、[第57批回执](input/publication-batch57.json)。
+
+## 最新实际探索分位：成本、残余分量数与局部总奇边
+
+第57批采用 [AQ](work/adaptive-bubble-quantiles-and-local-total-parity.md)及[完整非作者审稿](work/review-adaptive-bubble-quantiles-and-local-total-parity.md)。原四源碰撞条件律的 CK 扩充保留实体标记与整个总 current；在真实残余补域中逐一探索，得到
+\[
+P(M_g\ge m,\mathcal A_g\le a)\le a/m,\qquad
+B^*_{g,R}\le C_g\sqrt{\chi_R},\qquad
+\mathcal A_{g,R}\le C_g\sqrt{\chi_R}\,N_{\rm act}.
+\]
+结合已发布 LQ 同源质量正分位与 MQ 的独立局部观察者，任意固定非负非零 Schwartz 自源在全部充分大实数 \(R\) 上有一个概率一致为正的事件：正核心中的总奇边占据至少 \(c\chi_R\)，且 \(c\chi_R\le M_R,\mathcal A_R\le C\chi_R\)、\(N_{\rm act}\ge c\sqrt{\chi_R}\)。
+
+每个固定 \(R\) 先完成完整记录自由外框极限，成本第一矩等于质量第一矩；没有假定二阶预算，也没有把平方核行和当作协方差算子范数。残余分量数不自动给大直径、单色 native 或容量；原无条件碰撞幅度、统一二阶矩、完整 hard 恢复及原共形联合目标仍开放。[来源与角色](input/adaptive-bubble-quantile-source-audit.md)、[冻结正文](input/adaptive-bubble-quantile-intake/frozen-manuscripts.json)、[第56批回执](input/publication-batch56.json)和[此前论坛核验](input/forum-observation-batches54-56.json)一并保存。
+
+## 最新原 current 正分位：演化势函数的 Laplace 下界
+
+第56批采用[碰撞质量 Laplace 正分位 LQ](work/collision-mass-laplace-quantile.md)与[完整非作者审稿](work/review-collision-mass-laplace-quantile.md)。有限自由零场铁磁图、同一非负四源和 \(g\le a_0f\) 下，真实完整 vacuum 分量清除给
+\[
+\Phi_g\le Q_gD\le4\Phi_g,\qquad 0\le Q_g\Phi_g\le5a_0F_*\Phi_g.
+\]
+只对正删除半群应用后式，结合原碰撞条件律的标记Laplace恒等式，有
+\[
+1-\widehat{\mathbf E}e^{-tM_g}\ge {r_g\over5a_0F_*}(1-e^{-5a_0F_*t}),\qquad
+\widehat{\mathbf Q}(M_g>r_g/2)\ge{(1-\log2)r_g\over10a_0F_*},
+\quad r_g=\Phi_g/D.
+\]
+全部物理重复标记、零耦合、真实诱导补域和原 \(\delta=D/(2V^2)\) 均保留。
+
+每个固定实数 \(R\) 先过真实自由外框/完整记录TV及Schwartz尾，再用SX的正核心/正锥估计，得到原临界态中任意固定非零非负Schwartz自源的质量与正核心占据量的 \(\chi_R\) 正分位，对全部充分大实数 \(R\) 成立。全Gaussian源也包括。SX总奇边误差与一阶Markov进一步给同一事件
+\[
+\widehat{\mathbf Q}_R(a\chi_R\le O_R\le M_{f_R}\le b\chi_R)\ge q>0.
+\]
+无需先证明质量二阶矩；该更强预算仍开放。\(O_R\) 是两条current之和的总奇边质量，未换成单色native。取消碰撞条件仍须乘 \(\delta_R\)，实际无条件正幅度、native/完整hard恢复、固定纯幂全场/全部矩和完整非高斯共形极限仍未证。
+
+作者及root的指数改进贡献、独审357 LF的完整复核、实际原始文献读段与未复核的历史输入见[来源说明](input/collision-mass-laplace-source-audit.md)。两份冻结数学正文未改。第55批完整Gaussian/erasure大强度尾等价的[发布回执](input/publication-batch55.json)已保存，共同尾零仍开放。
+
 ## 最新完整观测比较：Gaussian 与原 erasure 的大强度尾等价
 
 2026-10-08 UTC，第55批采用 [CS：有限能量完整channel夹逼](work/finite-energy-channel-sandwich.md)与[完整非作者审稿](work/review-finite-energy-channel-sandwich.md)。每次排除正在替换的本点channel，原局部specification给条件方差下界\(\nu=\operatorname{sech}^2J_*>0\)。保留同一个实际随机目标半差，得到任意L²目标的完整预测能量夹逼
