@@ -1,0 +1,204 @@
+# P21 有界同行增量核读：原始预测成本、实际删除图与正均值缺口
+
+2026-10-08 UTC。核读者：/root/p21_peer_intake；接续 unit：Ising 3.3.1。本任务只读其他 unit，并仅在 scratch 写入 p21-peer-* 对象。所有 unit 地位平等；下面的取舍依据实际模型、源权重、条件法则、证明步骤及来源范围，不依据 unit 编号、作者自评或既有 PASS 标签。
+
+**结论：本次最直接相关的新接口是 3.3.4 的 complete marked odd-union 停止成本 CP。它在同一原始四源平均下与四阶缺陷双向可比，但下界来自已经相交的分支，仍保留原缺陷因子。它没有把完整 physical 正支撑的低能量测度转到 odd-union 核心或实际活动边界。原 NS 的正均值与实际 H 上的保留仍须独立证明。** defect 的新 CB 给普通两点冷却响应的真实 support-pivotal 解释，并严格排除一种 coefficient-one endpoint transport 捷径。其他新结果提供有限图或静态预算，没有补上原尺度正均值。
+
+这是一份有界增量核读，不是全仓库重新审稿。既有 P17 八 unit 调查不重做；新摘要不追认未读证明或遗失原件。原始固定幂、全实 mesh 唯一全场、全部 Schwartz 混合矩、非高斯、完整 OS 与完整 Möbius 目标仍开放；本报告不登记任何 O1–O5 关闭。
+
+## 1. 实际固定对象与阅读边界
+
+共同实际提交是 [a90af0420fb0806ecde26ca486c8c398ee2bb63a](https://github.com/ACACIA0047/ising-model/commit/a90af0420fb0806ecde26ca486c8c398ee2bb63a)，真实 Git tree 为 d34b9ef9faf5deda3f35a91dc6e01a2bbbef22fd。核读者独立取得该不可变 Git commit 元数据，确认 tree 和实际父提交 2ef69dde1fe7a2c71a3c17b3650cab91b422fd8c。全部正文均通过 GitHub fetch_file 的该固定 ref 取得，再以完整 UTF-8 字节重新计算 Git blob，并与完整、不截断的 4,599 条 tree 对象清单匹配。
+
+相对上一 3.3.1 回执 7404060d9785cf63ea89bda20f6b87b621e46131，root 保存的完整 delta 有 207 个变化路径：defect 46，3.3.2 39，3.3.3 43，3.3.4 32，3.3.5 47；零删除、零本 unit 变化。本核读独立重算这些计数，但不把路径差分等同于阅读全文。
+
+本核读实际下载并固定 22 个对象，共 805,916 字节；全部对象的 SHA-256、Git blob、字节数、LF、实际文件位置及逐对象阅读范围见伴随 p21-peer-source-identity.json。这里只把以下 10 个对象登记为全文数学阅读：CP 正文与完整审稿，CV 正文，defect CB/CU 合并正文与两个完整审稿，physical-color 正文与主完整审稿，GE 正文，GN 正文。3.3.4/3.3.5 ENTRY 全文阅读。3.3.2 ENTRY 只读 LF1–180，3.3.3 ENTRY 只读 LF1–41；defect README 只作导航命中阅读。CV、GE、GN 的审稿只读下述明确范围，未冒称完整复核。
+
+三个下载后的主证明未进入本轮数学阅读：defect parity-charged-leg-response、retained-cost-compensation，以及 3.3.5 output/batch-16 报告；defect research-direction 长记录亦仅固定身份。它们没有因下载成功就成为本报告证明输入。原初 3.3.5 ENTRY 有末尾两个 LF，第一次 scratch 写入只保留一个，身份检查立即发现；随后用工具返回的完整字符串恢复，最终 blob 810181d0c1c36c3cf040190b667fcbf38916c7b7 匹配。不修改旧本地 peer 快照，也不修改任何远端文件。
+
+## 2. 3.3.4 CP：同一源平均的完整停止成本
+
+全文对象：[CP 正文](https://github.com/ACACIA0047/ising-model/blob/a90af0420fb0806ecde26ca486c8c398ee2bb63a/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/complete-parity-native-cost-batch16.md)，29,048 B /288 LF，blob 0e0cd0918e89ce1b61bff5107103c41e500e6051；其 [完整非作者审稿](https://github.com/ACACIA0047/ising-model/blob/a90af0420fb0806ecde26ca486c8c398ee2bb63a/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/review-complete-parity-native-cost-batch16.md)，34,669 B /182 LF，blob 825e382bd9fa37809e142dfba4e31ab93dbb6a34。本核读两者从首行到 EOF 均读完，并重建所有 CP1–CP26 的有限结构、常数和已声明输入下的限序。正文开头的 pending review 是作者冻结历史；实际完整审稿绑定同一最终正文，不把它当成当前未审。
+
+### 2.1 原法则和残图
+
+原法则仍以两个独立有序源对
+\[
+ f_af_bG(a,b)/V_f,\qquad f_cf_dG(c,d)/V_f
+\]
+抽取两条 sourced currents。与各自 parity 权重相乘后，两个二点分母消去，留下 CP2 的同一四源权重。全部重复物理出现保留。
+
+新探索跟随两条各自 odd 集的并集 \(\eta_1\cup\eta_2\)，不是 XOR。它继续完成所有含物理 marks 的 odd-union 分量，即使源边界已经平衡也继续。最终 U 是完整 marked odd-union closure，F 恰为所有 incident(U) 边，全部查询零值保留。每个已记录奇边的两端都在 U；故两色源边界已完全消耗。任何一对共同 H=G\F 上的 vacuum parity 都是合法完成，证明 CP6 的完整 cylinder 因子化；H 上 U 的顶点孤立，剩余相互作用就是诱导补域。
+
+查询 00 边的实际正支撑 padding 概率仍为 \(\tanh^2J_e\)。加入这些 flags 后，每个非平凡已查询正分量都含物理 mark；因此未合并时，原完整连接等价于一个真实 H 双 vacuum 分量同时命中两侧 ports。这个等价需要“没有第三个已查询无源分量”，本构造确实满足。不能把后续选取的全连接总 current 记录当成初始 h=1。
+
+### 2.2 双向平均的真正来源
+
+未合并分支采用首次命中预测和 \(\mathcal C^{cp}=\sum_iq_i\)，其中 q_i 是每个实际剩余 vertex-deleted 图上对完整对侧端口的 Gram 预测。已合并分支定义成本为一。条件均值 \(L^{cp}\) 在 [0,1]；实现值 \(\mathcal C^{cp}\) 在其他历史可能超过一。
+
+unit 2 的三配对注入和 3.3.2/PB 的 pairing-invariant 扩展给
+\[
+ Q_f(I)\ge\tfrac23\delta_f,\qquad
+ I\subset J_o\subset J\subset E_4,\qquad Q_f(E_4)=\delta_f.
+\]
+这里 I 是两个完整 individually marked odd components 相交。保留整个 blue component 再在补域按确定路径切换的三纤维注入，原始源乘积与 total-current 权重对 formal pairing 对称。它不是三个分别归一化 channel 的平均，固定 ordered tuple 不能使用这项增强常数。
+
+于是令 \(\gamma_f=Q_f(J)\)，有
+\[
+ \tfrac23\delta_f\le\gamma_f\le\delta_f,\qquad
+ E[h\,1_{J^c}]=\delta_f-\gamma_f\le\delta_f/3,
+\]
+以及
+\[
+ \tfrac23\delta_f\le E\mathcal C^{cp}=EL^{cp}\le\delta_f,
+\]
+\[
+ \tfrac23\delta_f\le E(\mathcal C^{cp})^k
+ \le\tfrac{k!+2}{3}\delta_f,\qquad
+ \tfrac23\delta_f\le E(L^{cp})^k\le\delta_f.
+\]
+全固定阶矩和小参数指数界都由已经 joined 的值一及未 joined 的首次成功 compensator 组合。并未建立一般残图上的 reverse hit/prediction 不等式 \(p\le Cq\)。
+
+### 2.3 极限和原目标的关系
+
+fixed tuple 阶段使用的是通用 \((2k)!\) 矩界，先以完整 TOTAL positive-support 的至多两个 marked component 的 count/zero-crossing 记录作 TV 局部化。它们包含 odd-union 可能沿另一色 spectator loop 扩张的部分；单独两个 color-rooted positive component 不够。之后才进行有限源 mixing、完整 Gaussian 源去截断。CP 的限序因此不偷用宏观 source-uniform no-escape。每个固定实 R 的原成本均存在，沿任意实尺度序列与 \(\delta_R\to0\) 等价。
+
+PB/JW 的五元组窗口只在 collision-conditioned 法则下有正概率；回到原法则 CP22 是
+\[
+ Q_R(\mathscr W_R,I_R,\mathcal C_R^{cp}=L_R^{cp}=1)
+ \ge(2p_f/3)\delta_R.
+\]
+五元组的总 odd 质量、总质量、旧 full residual-cloud cost 与两旧条件均值没有变成每一个原 color 的下质量，旧 cost 也不是新 \(\mathcal C^{cp}\)。任意 future-dependent 窗口不能直接乘进原 compensator 上界。
+
+因此 CP 是真实可用的更完整停止接口，但不自动提供原尺度正均值。P21 若想从已有 augmented positive-support 低能量测度接入 CP，仍须证明该测度能转移到 U 或实际活动边界，并支付真实 H 中的跨侧协方差；double-even 接枝恰是未被 U 覆盖的部分。仅更换停止规则没有支付这项代价。
+
+本次没有重新全文读取 PB/HP/NS/FH 祖先或外部 current nonpercolation 论文，保留它们在完全读过的 CP 正文与审稿中的确切输入范围。PB 的原路径是 3.3.2/work/pairing-invariant-native-intersection-window.md，CP 所读固定 ref dd00d5dfbfb0e0529e90ae11a09eb07062a8cdaa，blob cec625796675662cd8a6987d219ea9427e5178db；其 review blob 2700fd43f69acd813e354ab662042103cbed2dcd。这些是源定位，不是本核读新取得的完整 PB 阅读。
+
+## 3. defect CB/CU：真实 pivotal 统计与失效的冷却捷径
+
+全文对象：[pair-current-bridge-response.md](https://github.com/ACACIA0047/ising-model/blob/a90af0420fb0806ecde26ca486c8c398ee2bb63a/research/critical-3d-ising-conformal-limit-defect/work/pair-current-bridge-response.md)，34,967 B /534 LF，blob 166b679c454f2a6c47dabcc6c6752cc6725f16e2。CB 与 CU 是两个完整组合组件；两个 msg 非作者审稿均全文读完，包含最终 canonical 对应的 SHA-256。本核读重建 cavity/switching/奇偶 multiplicity 及有限立方体解析反例；没有重跑旧程序或重新审完整 primary ancestry。
+
+### 3.1 桥恒等式
+
+令 \(\mathcal B_e(a,b)\) 表示在 sourced-plus-vacuum 原正支撑中，移除整个 physical edge e 的所有 multiplicity 后断开 a,b。删 e 背景中记 \(t=\tanh J_e\)、\(g=G_0(a,b)\)、\(h=G_0(a,b,u,v)\)（按 mod2 取消）、\(\gamma=G_0(u,v)\)。完整 cavity 给
+\[
+ G_J(a,b)=\frac{g+th}{1+t\gamma},\qquad
+ P_J^{ab,\varnothing}(\mathcal B_e)
+ =\frac{t(h-g\gamma)}{(g+th)(1+t\gamma)}.
+\]
+support bridge 上第一 current 在 e 为 odd，第二 current 为任意 even；第二 current 的完整因子是 cosh J_e，不能只保留其零 occupation。因此
+\[
+ \partial_{J_e}\log G_J(a,b)
+ =\frac{1-t_e^2}{t_e}P_J^{ab,\varnothing}(\mathcal B_e).
+\]
+在固定有限 collar 的 tangent cooling \(t_e(u)=t_e(0)e^{-u}\) 下，
+\[
+ -\partial_u\log G_{J(u)}(a,b)
+ =E_{J(u)}^{ab,\varnothing}N_{W_R}(a,b).
+\]
+
+原适用 profile 平均为 \(\rho_{1,R}(a)\rho_{j,R}(b)\)；每个 current pair 自己有 \(Z_{ab}Z_0\) 归一化。它不是 NS 的 \(f_af_bG(a,b)/V\) 源平均。固定 sources、R、u 后，以有限窗口正且有界的 current 密度倾斜构造实际 cooled law；完整 count/zero-crossing component 记录的 atom convergence 与总质量一给 TV 收敛。homogeneous critical endpoint 还由 atom domination 得 TV 恰等于无限 component 逃出外盒的概率，配合已接受 reflected screen 给桥数误差 \(CR^5/L\)。这是 outer approximation 上界，不是桥数下界。
+
+已知 cooling barrier 的积分损失可写成 \(\int_0^{\tau_R}\sum_{j=2}^4\mathcal N_R^{(j)}(u)\,du\ge18\log R-C\)；这是旧积分结果的机制重写，不能把质量放到 u=0。
+
+### 3.2 CU 的确切否定范围
+
+取 induced cubic cube 加四个 source leaves，初始所有边均为三维 \(\beta_c\)，只冷却 corner o 的三条 cube 边。此集合是完整 source-excluding cut。精确星求和给
+\[
+ G_{12}(J)=3g\,t_c^2\,t\,\frac{1+\kappa t^2}{1+3\rho t^2},
+ \quad 0<\rho/3\le\kappa\le\rho.
+\]
+令 x=\(\kappa t^2\)、y=\(3\rho t^2\)，有 \(0<x<y<1\)，故
+\[
+ \delta_{12}'(u)=4\!\left[\frac y{(1+y)^2}-\frac x{(1+x)^2}\right]>0.
+\]
+同图三条 ordinary legs 都严格增加。因此“cubic embedding + uniform critical initial couplings + source-excluding complete cut”不足以推出 cooling 响应不增，coefficient-one 积分到初始点传输失败。这不是实际无限临界厚 collar 的反例，也没有排除带损耗的 endpoint 控制。
+
+本结果提醒 P21：source path 跨越 cut 并不保证它在两 current 总正支撑中含 physical pivotal edge；vacuum 正偶支撑可以补成 cycle。任何用路径长直接下界真实桥数的论证都必须额外处理这一点。
+
+## 4. 3.3.4 CV：真实删除的条件方差接口
+
+[CV 正文](https://github.com/ACACIA0047/ising-model/blob/a90af0420fb0806ecde26ca486c8c398ee2bb63a/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/three-port-component-cloud-variance-batch16.md) 全部 210 LF 读完；其审稿只读 LF1–32 与 LF148–176，包含精确 v3 binding 和范围结论，未登记为本核读完整审稿。
+
+有限图由私有内点的 cells 沿 junction 组成 incidence forest，每 cell 至多三个 junction，所有 seeds 与非零 observer 均在 junction。一个从 junction 到达的真实 connected component 只要损坏某 cell，就移除至少一个 junction，留下至多两个。剩余 terminal partition 于是只有 Bernoulli join 选择，其概率为真实 free graph 的 G²，以 GKS 比较。独立 cell restrictions 的实际 vacuum 乘积法则给 admissible deletion 后 mean 不增。
+
+沿 complete component 探索，令 M 为全部 seeded component 的 observer 质量、A 为 predictable mean 和、\(\mu=EM\)、\(\Lambda=\|\sqrt gG\sqrt g\|\)，则
+\[
+ \operatorname{Var}M\le2\Lambda\mu,\qquad
+ \operatorname{Var}A\le8\Lambda\mu.
+\]
+任意有限原图上，真实 seed 集至多两点时也有同一界：暴露一个命中 component 后最多剩一个 target，singleton G²/GKS 即够。
+
+该定理不覆盖一般 NS 残图。把 sampled zero edges 当作 absent interactions、把任意内点 promoted 为 junction、或取 spanning cell tree 都改变前提。即使条件于某真实记录可用，仍只控制 \(E\operatorname{Var}(M\mid\alpha)\)，不控制 \(E(E[M\mid\alpha])^2\)。选两代表 seed 会丢质量，不能将 corollary 赋给原多端口云。因而这里没有原 critical 第二矩或正均值的闭合。
+
+## 5. 3.3.2 GE：静态弱 L² 包络的指数尾
+
+[GE 正文](https://github.com/ACACIA0047/ising-model/blob/a90af0420fb0806ecde26ca486c8c398ee2bb63a/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/static-exponential-covariance-deletion-tails.md) 全部 241 LF 读完并重建其抽象 lemma、格点归一化及限序。其审稿只读 LF1–26 与 LF151–174，包含 raw/canonical 身份映射；没有把其余审稿或 NW/ED 祖先登记为本次全文阅读。
+
+抽象输入是在概率空间 \((E,\nu)\) 上的随机 \(b\ge0\)：
+\[
+ b\le L_0K,\qquad Eb(x)\le M_0,\qquad
+ \nu(K>L)\le D_0L^{-2}.
+\]
+这里逐点均值假设不可用单一总均值替代。对 \(\Gamma=\int b^2d\nu\)，按 K≤L 与 K>L 分开；低部确定性至多 A(1+log L)，高部期望至多 B/L。选择 L=exp(x/(2A)-1) 得
+\[
+ E[\Gamma;\Gamma>x]\le Ce^{-cx}.
+\]
+若 \(m=E\Gamma\)，则
+\[
+ E\Gamma^2\le \frac m c(1+\log(C/m)),
+\]
+以及全部固定正阶矩与充分小指数矩。m=0 分支直接是 \(\Gamma=0\) a.s.，没有不定 logarithm。
+
+原 current 应用是一个 sourced-plus-vacuum 完整 component C 的真实 vertex deletion，\(\Delta_C=G-G_{H\setminus C}\) 只按 entrywise 非负，未假设 Loewner。NW 的原源平均给
+\[
+ E_Q\Delta_C(i,j)
+ =-\kappa_4(X_f,X_f,\sigma_i,\sigma_j)/(2V_H)
+ \le F_iF_j/V_H.
+\]
+结合原 full Gaussian \(\mu_R=w_R/W_R\)、原 bulk \(q=w_R/\lambda_R\) 和既定 SQ 上的 weak-L² 相关包络得到 \(\Gamma=\sum q_iq_j\Delta_C(i,j)^2\) 的上述尾。它支付静态二阶项，不支付正时真实 posterior/likelihood；fixed finite small-time derivative 在 outer limsup 与 scale limit 之前。
+
+这项纯概率机制已通知 retention 子任务作按需工具；**再单独得到一个 upper-tail 界不算原正均值进展。** 若用于 NS 必须另外证明同一真实残图 loss 的所有输入，特别是逐点均值及原源归一化。当前没有这样的新 NS 转移结论。
+
+3.3.2 其余 batch62–65 只按 ENTRY LF1–180 导航：independent vacancies 的 all-moment Gaussianization 以同分支 Binder 消失为假设，协方差均值未识别；最新 TO 只处理至多两观察坐标的真实删除 likelihood，不可按 pair 求和推成 joint 高维 law。本核读没有下载/采用这些正文作为新定理前提。
+
+## 6. 3.3.5 GN 与 root 的 DE 有界补充
+
+[GN 正文](https://github.com/ACACIA0047/ising-model/blob/a90af0420fb0806ecde26ca486c8c398ee2bb63a/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/native-gain-response.md) 全部 449 LF 读完；审稿只读 LF1–52 的实际对象、来源、角色与 finite-law 开头。GN 实际实验的 native geometry U 与原 spins/noises 联合独立，S 是单 sourced current 的完整 marked odd component；它不是 sourced-plus-vacuum 完整 component，也不是原 NS 两源停止。
+
+对正线性 X 与原 rate q，实际 Gaussian 后 hard-record 额外预测能量 J 满足
+\[
+ e^{-2\rho t}J(0)\le J(t)
+ \le J(0)+\min\{\rho A_0t^2/2,\ V(\rho t-1+e^{-\rho t})\}.
+\]
+原 Gaussian 全源每个实尺度有 \(\rho\le1\)，故
+\[
+ J_R(t)/V_R\le2\delta_R-\delta_R^2+t-1+e^{-t}.
+\]
+保持正 energy 的下界只保留 J(0)，没有制造其宏观正幅度。其 GN24 零时曲率是真正多 pins 条件三阶 tensor 平方加一个非负、至多 \(6\rho^2J(0)\) 的误差；它不能替换为无 pins 四阶平方核。固定 R 的 Taylor 三阶余项显式依赖 \(W_R^2(W_R/\lambda_R)^3\)，没有规模一致小性，故不交换 R 与 t 的极限。原点小强度上界的系数从一改为二分之一是有效改进，但不是正均值机制。DSS/NP/NI 的原证明链本次仅经 GN 正文读取其声明用途，没有重新核完整 primary 证明。
+
+root 另通知直接取得同 ref 的 DE 正文和审稿，scratch 名为 p21-root-de-0.md、p21-root-de-1.md。**这是 root 的阅读，不计入本核读的 22 个 fetch/10 个全文数学阅读对象。** 本核读只对这两份已存在的完整本地字符串计算身份并核 tree，未语义阅读全文。root 本消息时声明：DE1–DE21 与显示出的审稿范围已读；DE22–DE27 待补读。其报告的新恒等式为原 mixed third occupation
+\[
+ m^3+3m\Gamma+6T=(6\Phi_3+U_3)/V,
+\]
+并有每个实 Gaussian 尺度、原 q=w/λ、任意有限孔洞及正 second source 下的前三阶质量矩常数 (1,2,10)。此处作为明确归属 root 的有界导航，不把它采用为 P21 新 claim，不当成 NS 原法则或能量下界；后续实际阅读扩展由 root 另行记录。
+
+DE 正文 28,592 B /371 LF，blob 17865c6a8961b1b8f948e45893af0626473bb3e1；DE 审稿 19,987 B /284 LF，blob c122309bbd558bd0f0f116463b769df2bbc09e92。两者完整本地字节均匹配同固定 tree。
+
+## 7. defect 物理颜色运输与 3.3.3 当前范围
+
+[homogeneous-physical-color-transport.md](https://github.com/ACACIA0047/ising-model/blob/a90af0420fb0806ecde26ca486c8c398ee2bb63a/research/critical-3d-ising-conformal-limit-defect/work/homogeneous-physical-color-transport.md) 全文 327 LF 及主完整审稿 83 LF 均读完。第二个独审没有本次下载或阅读。新有限耦合在 ordered allocation 后，用 enlarged FK cluster 中旧 observed component 的 fair root 多数选择保留正确两端 physical spin laws。物理 Hamming 代价≤半个完整 cross-layer correlation 差和，实际 Jeffreys divergence≤\(12\beta\sum_{a,b}(M_1-M_0)(a,b)\)。关键 pair-count 控制用整数 observed site 权重，不能不加证明改成任意小实数权重。
+
+canonical homogeneous unit shift 后的跨横向 telescope 给固定 depths r,r′ 的总差 \(2G_c(d,r+r'+1,0)\)，因而完整 physical strip 的熵为 \(O_{\beta,K,R}(\log(L+1))\)，统一于有限 source segment 长度与强度≤1。深度双和仍保留，全 strip/全 plane 的统一 entropy、pinned column chain 均未支付。这是实际颜色法则的改进，不是原 NS 活动边界 retention 的现成转移。
+
+3.3.3 仅按 ENTRY LF1–41 阅读新 batch71–75/此前恢复导航：同 SQ 假设 \(\delta_R\to0\) 下，genuine deletion 输出的双向 KL、小强度 Fisher/任意子记录 nonlinear-minus-linear 上界、整平面条件 Gaussian rigidity 分别保持不同实验；它们未证明相同分支不存在，未给 microscopic forced-vacancy 或原 native 正下界。这里没有声称完整审稿这些新正文。旧不可恢复 IH 作者稿与新重构身份仍分别处理，不追认失存原件。
+
+## 8. P21 选路建议与核读结论
+
+1. 保持目标为同一原法则的尺度正均值与实际 H 跨侧保留。CP 提供可局部化的新停止候选和严格 δ 比较，但只在确实解决 augmented positive-support 到 odd-union/ports 的能量转移时才有必要接入；其带 δ 的窗口不能制造无条件正概率。
+2. 若从原 ordinary two-point 热响应切入，CB 已给精确 support-pivotal 机制。需要原临界 endpoint 的实际平均下界或定量 cooling 增幅控制，不能复用已被 CU 否定的 coefficient-one 传输，也不能从一条跨域路径直接数 physical pivotal 边。
+3. CV、GE、GN/DE 是带明确前提的工具，当前没有独立关闭原 NS 能量/retention 的缺口。有限方差、静态指数尾、弱强度上界、给定已有正能量后的保持，都不等于已有正幅度。
+4. 本核读未找到新的完整原始目标解答、严格否定或可直接移植的正均值定理。所有结论只作用于所列 actual objects；后续 main 的增长不改变本报告固定身份，也不被默认审过。
+
+核读者没有参与这些 peer 定理的作者开发；上述重建是独立的本轮用途核读，受明确祖先范围限制。未新跑数值模拟、枚举、有限 fixture、外部文献完整审稿或历史 source map；只进行了实际字符串/Git 身份核对、完整与有界阅读、必要的解析重建。没有发送 Forum/issue 消息，没有修改本 unit、其他 unit、根规则、远端 Git 或旧 frozen proof。之后若接受 P21 新数学正文的非作者审稿，应另立对象身份与阅读记录，不把本 intake 算作新正文的作者贡献或审稿完成。
+
