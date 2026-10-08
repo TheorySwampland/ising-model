@@ -14,6 +14,8 @@
 
 ### 补充背景
 
+2026-10-08 UTC，第55批[CS完整Gaussian/erasure夹逼](work/finite-energy-channel-sandwich.md)及[完整非作者审稿](work/review-finite-energy-channel-sandwich.md)已采用。有限能量的真实条件方差下界保留随机半差，得到任意L²目标两侧完整能量比较；确定q_*→0时，两家相对于同一hard记录的R-first大强度尾相等，但共同尾零尚未证。同SQ完整strip/外部目标可用，不需要Binder消失；RP原retained强度条件保留。CS17有限谱包络未给无限strip统一谱预算。[来源/角色](input/finite-energy-channel-source-audit.md)与[第54批回执](input/publication-batch54.json)已存。实际native/完整hard恢复、正Binder幅度、固定纯幂全场/全部矩与完整非高斯共形目标仍开放。
+
 2026-10-08 UTC，第54批[AB真实逐补域bubble预算](work/adaptive-bubble-sum-and-pathwise-obstruction.md)与[完整独立审稿](work/review-adaptive-bubble-sum-and-pathwise-obstruction.md)已采用。原完整current质量M与可预测和A精确等均值、L2差为O(χ)，故两个尚未证明的χ²预算等价；固定尺度原完整记录传递无需预设平均seed数。原临界Hamilton路径仅排除统一逐样本A≤Cχ，未否定平均预算。[peer42接入](input/adaptive-bubble-peer42/intake.md)明确VC的实质交集及CO变化图范围，不主张优先权。[来源/角色](input/adaptive-bubble-source-audit.md)和[第53批发布](input/publication-batch53.json)已存。原native/完整边界恢复、正Binder幅度、固定纯幂全场/全部矩与完整共形/OS目标仍开放；原始联合问题尚未解决。
 
 2026-10-08 UTC，第53批[HG原硬边界/Gaussian有限能量差](work/hard-versus-gaussian-exterior-energy.md)与[完整独立审稿](work/review-hard-versus-gaussian-exterior-energy.md)已采用。精确补揭式、同支持BL正包络及实际后验Riccati给有限恢复预算；完整有界硬域的高精度窗口成立，R先趋无穷的一致恢复未证，全strip确定K发散仅为包络障碍。[3.3.4第十三批接入](input/peer334-batch13/intake.md)保留全小Gaussian强度Binder判据和同SQ衰减native下界；[Shlosman来源审计](input/shlosman-pure-sign-source-scope.md)含两种条件重标签证明但保留原文访问缺口。[来源/角色](input/hard-boundary-and-peer-source-audit.md)与[第52批真实发布](input/publication-batch52.json)已存。实际二阶预算、原native/完整边界恢复、正Binder幅度、固定纯幂全场/全部矩和完整SCT仍开放；原始联合问题尚未解决。

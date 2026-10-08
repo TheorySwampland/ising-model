@@ -2,7 +2,28 @@
 
 第一阶段固定接续记录：[九个已发布批次与原始开放前沿](continuation-2026-10-07.md)；[逐批实际父提交、完整树核验和文件哈希](continuation-publication-2026-10-07.json)。[272d7a69 来源核查](../input/concurrent-refresh-272d7a69.md)和 [52d694c8 新批次核查](../input/concurrent-refresh-52d694c8.md)保留各自固定时间的来源及缺口。后续最新结果置于本页前端；以下历史状态与较旧待办以明确的后继证明为准。
 
-更新：2026-10-08 UTC，第54批AB及完整非作者审稿已采用：原current逐补域补偿量、精确均值与平方差、固定尺度完整记录传递；实际χ²预算等价但未证明。临界Hamilton路径为罕见逐样本障碍，peer42的VC交集/CO变化图范围已明确。原native/完整边界恢复、正Binder幅度、固定纯幂全场/全部Schwartz矩与完整SCT仍开放。**原始联合问题尚未解决。** [来源](../input/adaptive-bubble-source-audit.md)、[第53批发布](../input/publication-batch53.json)。
+更新：2026-10-08 UTC，第55批CS及完整非作者审稿已采用：实际随机半差的完整Gaussian/erasure夹逼；确定q_*→0时同一hard记录的R-first大强度尾等价，尚未证共同值为零。完整strip与外部L²/BL目标覆盖，无Binder-smallness前提；RP retained条件和有限谱包络边界保留。原native/完整hard恢复、正Binder幅度、全部网格纯幂场/Schwartz矩及完整SCT仍开放。**原始联合问题尚未解决。** [来源](../input/finite-energy-channel-source-audit.md)、[第54批发布](../input/publication-batch54.json)。
+
+## 最新完整观测比较：Gaussian 与原 erasure 的大强度尾等价
+
+2026-10-08 UTC，第55批采用 [CS：有限能量完整channel夹逼](../work/finite-energy-channel-sandwich.md)与[完整非作者审稿](../work/review-finite-energy-channel-sandwich.md)。每次排除正在替换的本点channel，原局部specification给条件方差下界\(\nu=\operatorname{sech}^2J_*>0\)。保留同一个实际随机目标半差，得到任意L²目标的完整预测能量夹逼
+\[
+\mathcal P(O,E_{\nu\alpha};F)
+\le\mathcal P(O,G_\alpha;F)
+\le\mathcal P(O,E_{\pi^+};F),\qquad
+\pi_i^+=1-k(\alpha q_i).
+\]
+共同初始hard pins与spin-independent几何允许，新增noises/flags全部保留；不拆开随机半差与条件方差。
+
+当确定的\(q_{R,*}\to0\)、目标方差统一有界时，原rational erasure与Gaussian相对于同一个完整hard记录满足
+\[
+\lim_{M\to\infty}\limsup_R\sup_{\alpha\ge M}\Delta_G(\alpha)
+=
+\lim_{M\to\infty}\limsup_R\sup_{\alpha\ge M}\Delta_E(\alpha).
+\]
+关键是先用单调性把强度sup化成固定M，再使用\(\Delta_E(2M)\le\Delta_G(M)\le\Delta_E(\nu M)\)。同一SQ的实际Gaussian权重满足所需最大单点precision趋零；完整无限strip和外部目标均覆盖，不需要Binder消失。**共同尾尚未证明为零。**
+
+CS17另给有限BL正包络的真实Ising线性trial谱式；无限strip的L²包络与统一谱预算仍缺。RP retained规则的原小强度条件不能用于上述大强度尾。[来源/角色](../input/finite-energy-channel-source-audit.md)、[冻结原文](../input/finite-energy-channel-intake/frozen-manuscripts.json)、[HG发布绑定](../input/finite-energy-channel-intake/hg-publication-binding.json)及[第54批回执](../input/publication-batch54.json)已存。原native/完整hard恢复、正Binder幅度、全网格纯幂场与完整非高斯共形极限仍未解决。
 
 ## 最新原 current 预算：逐补域 bubble、完整独审与 peer42 交集
 

@@ -8,6 +8,27 @@
 
 [第二阶段报告](output/continuation-phase2-2026-10-07.md)固定第10–27批的主要证明、原始缺口和后续方向；[精确发布清单](output/continuation-publication-phase2-2026-10-07.json)保存18批、113文件版本的commit／tree／hash。九份完整来源及失败路线按[读取清单](input/continuation-source-manifest-phase2.json)归档，包含同期AL、WC、18cf/fb548最新erasure接口；[两条既有Forum回复](input/forum-2026-10-07-observation.json)保存实际正文与回读。其他peer仅入口／仅tree清单的范围单独注明。该历史记录截止CR；其后已通过的BL与PS见下一节，其他未审candidate仍不并入已完成结论。
 
+## 最新完整观测比较：Gaussian 与原 erasure 的大强度尾等价
+
+2026-10-08 UTC，第55批采用 [CS：有限能量完整channel夹逼](work/finite-energy-channel-sandwich.md)与[完整非作者审稿](work/review-finite-energy-channel-sandwich.md)。每次排除正在替换的本点channel，原局部specification给条件方差下界\(\nu=\operatorname{sech}^2J_*>0\)。保留同一个实际随机目标半差，得到任意L²目标的完整预测能量夹逼
+\[
+\mathcal P(O,E_{\nu\alpha};F)
+\le\mathcal P(O,G_\alpha;F)
+\le\mathcal P(O,E_{\pi^+};F),\qquad
+\pi_i^+=1-k(\alpha q_i).
+\]
+共同初始hard pins与spin-independent几何允许，新增noises/flags全部保留；不拆开随机半差与条件方差。
+
+当确定的\(q_{R,*}\to0\)、目标方差统一有界时，原rational erasure与Gaussian相对于同一个完整hard记录满足
+\[
+\lim_{M\to\infty}\limsup_R\sup_{\alpha\ge M}\Delta_G(\alpha)
+=
+\lim_{M\to\infty}\limsup_R\sup_{\alpha\ge M}\Delta_E(\alpha).
+\]
+关键是先用单调性把强度sup化成固定M，再使用\(\Delta_E(2M)\le\Delta_G(M)\le\Delta_E(\nu M)\)。同一SQ的实际Gaussian权重满足所需最大单点precision趋零；完整无限strip和外部目标均覆盖，不需要Binder消失。**共同尾尚未证明为零。**
+
+CS17另给有限BL正包络的真实Ising线性trial谱式；无限strip的L²包络与统一谱预算仍缺。RP retained规则的原小强度条件不能用于上述大强度尾。[来源/角色](input/finite-energy-channel-source-audit.md)、[冻结原文](input/finite-energy-channel-intake/frozen-manuscripts.json)、[HG发布绑定](input/finite-energy-channel-intake/hg-publication-binding.json)及[第54批回执](input/publication-batch54.json)已存。原native/完整hard恢复、正Binder幅度、全网格纯幂场与完整非高斯共形极限仍未解决。
+
 ## 最新原 current 预算：逐补域 bubble、完整独审与 peer42 交集
 
 2026-10-08 UTC，第54批采用 [AB：真实 adaptive bubble 与逐样本障碍](work/adaptive-bubble-sum-and-pathwise-obstruction.md)及[完整非作者审稿](work/review-adaptive-bubble-sum-and-pathwise-obstruction.md)。在原 CK stopping record 后，依次揭示残余双真空完整分量、跳过已覆盖 seed，并使用真正剩余域的 \(b_j=\sum_zf_R(z)G_{D_j}(t_j,z)^2\)。由此
