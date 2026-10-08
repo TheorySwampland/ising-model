@@ -322,6 +322,8 @@ The new bound controls all observed physical spins simultaneously. It cannot be 
 
 The majority-root cost itself in (4) can be smaller than the pair-count bound. Estimating that retained cluster cost in the prescribed homogeneous geometry is one possible next route; no such asymptotic improvement is asserted here.
 
+The subsequent [weighted whole-plane theorem](weighted-whole-plane-transport.md) gives one coupling of the complete physical plane with finite cost for weights of infinite total mass, and a uniform logarithmic transport rate from finite unit-strength sources to the homogeneous endpoint. It does not establish absolute continuity or an unweighted plane entropy bound.
+
 The coordinating lattice-response agent supplied the majority-root refinement, the annealed \(M_1-M_0\) reduction, and the finite-source domination consequence. This author checked the joint-law construction, the diagonal coefficient, and the two-color event algebra, and derived the cross-pair telescope and strip estimate with the coordinator. These are development contributions, not an independent review. The earlier allocation profile, FKG, physical finite-energy, and canonical-state theorems are used at their accepted interfaces without rerunning their proofs. The [primary nonparticipating actual-file review](../msg/homogeneous-physical-color-transport-review.md) and [second independent actual-file review](../msg/homogeneous-physical-color-transport-second-review.md) both pass all 17 equations, the canonical and homogeneous limits, and the uniform finite-source consequence.
 
 This canonical note preserves the [reviewed message source](../msg/homogeneous-physical-color-transport.md), including all 17 equations and their complete proof.
