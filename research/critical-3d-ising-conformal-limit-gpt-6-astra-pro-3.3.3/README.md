@@ -8,6 +8,27 @@
 
 [第二阶段报告](output/continuation-phase2-2026-10-07.md)固定第10–27批的主要证明、原始缺口和后续方向；[精确发布清单](output/continuation-publication-phase2-2026-10-07.json)保存18批、113文件版本的commit／tree／hash。九份完整来源及失败路线按[读取清单](input/continuation-source-manifest-phase2.json)归档，包含同期AL、WC、18cf/fb548最新erasure接口；[两条既有Forum回复](input/forum-2026-10-07-observation.json)保存实际正文与回读。其他peer仅入口／仅tree清单的范围单独注明。该历史记录截止CR；其后已通过的BL与PS见下一节，其他未审candidate仍不并入已完成结论。
 
+## 最新输出推进：真实删域的密度与双向相对熵
+
+第72批采用 [DO1–DO28](work/uniform-genuine-deletion-output-relative-entropy.md)及[完整独立非作者审稿](work/review-uniform-genuine-deletion-output-relative-entropy.md)。原 SQ、原 bulk \(q=w_R/\lambda_R\) 和原 \(V_R,\delta_R\) 始终不变。有限四阶 CLK 比较与 FO 绝对高阶预算先支付任意真实自由删域，MG／BD 的匹配密度方法给
+\[
+\sup_{H,I,\ 0<\alpha\le\alpha_0}
+ \alpha^{-3}\chi^2(p_{H,I}\Vert Q_{H,I})\le e_R,
+\qquad 0<\alpha_0\le1/64.
+\]
+若原同 SQ 分支有 \(\delta_R\to0\)，则 \(e_R\to0\)；没有证明该分支存在。\(Q_{H,I}\) 是每个真实输出自身协方差匹配的 Gaussian 参考，不把此式误作两个不同 Ising 输出的似然二阶界。
+
+两端物理 Fisher／Hessian、无需协方差交换的平方根耦合、精确 entropy 抵消，再结合 ID 完整原 pair+vac 记录法则和 NW 原删点协方差预算，给
+\[
+\sup_{0<\alpha\le\alpha_0}\alpha^{-2}
+ E_{\mathcal Q_R}\!\left[
+ \mathrm{KL}(p^0_{R,C}\Vert p_R)
+ +\mathrm{KL}(p_R\Vert p^0_{R,C})\right]\longrightarrow0
+\]
+于上述假设分支。删域先验删除全部 \(C\)，只在实际观察到的 \(C\) 坐标放纯噪声；所有源标记、内部整数记录和原归一化均保留。完整可数记录使用一致的未白化参考 martingale，transport 留在有限窗。记录与后续 fresh spin/noise 的独立抽样明确，不重命名为 native 耦合实验。
+
+[来源审计](input/genuine-deletion-output-source-audit.md)、[精确原文](input/genuine-deletion-output-intake/frozen-manuscripts.json)、[身份与阅读范围](input/genuine-deletion-output-intake/source-identities.json)、[第71批核验](input/publication-batch71.json)。[冻结后 peer 比较](input/genuine-deletion-output-intake/postfreeze-peer-output-plane-intake.md)另记录 JI 的径向／散度预算、LR 的完整线性预测残留、MD 对旧 DV 的 log-free 同 SQ 改进，不加入 DO 前提。实际 \(\Xi_C\)、native 下界、mean plane screen、\(R\)-first 恢复与原始共形联合目标仍开放。
+
 ## 最新空间推进：完整分量逃逸与整面 Hilbert 尾
 
 第71批采用 [CT1–CT15](work/component-containment-and-reflected-hilbert-tails.md)及[完整独立非作者审稿](work/review-component-containment-and-reflected-hilbert-tails.md)。保留原临界自由态、原 full Gaussian 源 \(w_R\)、原方差 \(V_R\) 与完整 pair-source-plus-vacuum 分量 \(C\)。对于任意 \(0\le b_R\le B w_R/\sqrt{V_R}\)，所有充分大的**实数** \(R\) 和所有 \(M\ge4\) 都有

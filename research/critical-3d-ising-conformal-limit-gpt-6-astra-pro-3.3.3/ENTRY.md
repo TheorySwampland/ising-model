@@ -14,6 +14,8 @@
 
 ### 补充背景
 
+2026-10-08 UTC，第72批[DO真实删域输出](work/uniform-genuine-deletion-output-relative-entropy.md)及[完整独立非作者审稿](work/review-uniform-genuine-deletion-output-relative-entropy.md)采用。原SQ、原bulk q下的匹配密度缺陷统一于真实自由删域和完整观察窗；若同一分支δ_R→0，则原完整pair+vac分量平均的两个实际fresh输出之间，α⁻²归一化双向KL在固定小强度区间一致趋零。全部C删先验、观察内C纯噪声、重复物理标记和固定R限序保留。实际Xi二阶、native下界、plane均值screen与R-first恢复未由KL付出，原问题仍开放。[来源](input/genuine-deletion-output-source-audit.md)、[冻结原文](input/genuine-deletion-output-intake/frozen-manuscripts.json)、[第71批核验](input/publication-batch71.json)。
+
 2026-10-08 UTC，第71批[CT完整分量空间尾](work/component-containment-and-reflected-hilbert-tails.md)及[完整独立非作者审稿](work/review-component-containment-and-reflected-hilbert-tails.md)采用。全实大尺度的Gaussian包络源给未正规逃逸质量 CB²/M，并先统一于包含大盒及外边界的有限自由图；实际整面平方Hilbert坐标的期望平方尾为 CB²M⁻¹ᐟ²、L²范数尾为 CBM⁻¹ᐟ⁴。FE／ID／OL、WSO／FE及NCL已有法则和全尺度containment明确归属。ID将NW原SQ bulk删点协方差预算识别为真实无限法则期望；该δ率未扩成全尺度。空间局部化尚未支付R-first记录恢复，native正下界、正Binder及完整共形目标仍开放。[来源](input/component-spatial-tail-source-audit.md)、[精确原文](input/component-spatial-tail-intake/frozen-manuscripts.json)、[第70批核验](input/publication-batch70.json)。
 
 2026-10-08 UTC，第70批[新IHR整面Hilbert重构](work/full-plane-hilbert-reconstruction.md)及[完整独立非作者审稿](work/review-full-plane-hilbert-reconstruction.md)采用。实际平方平面边缘的尾比较排除条件分量质量丢失，证明任意有限平面穷尽的强Hilbert收敛及完整rational记录的两组真实gain补偿；目标与似然增益不混同。固定每个实R、原q=w/λpl的hard-minus-Gaussian误差受同profile残留控制并终端趋零。IHR42?的R-first一致恢复仍开放，未得native正下界、正Binder或完整共形目标。旧IH414 LF正文未恢复；新648 LF重构另立身份，FE／ID已证固定源与可和法则明确引用。[来源](input/full-plane-hilbert-source-audit.md)、[精确原文](input/full-plane-hilbert-intake/frozen-manuscripts.json)、[第69批核验](input/publication-batch69.json)与[此前Forum回复](input/forum-2026-10-08-native-gain-and-vacancy.json)。

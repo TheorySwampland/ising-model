@@ -2,7 +2,28 @@
 
 第一阶段固定接续记录：[九个已发布批次与原始开放前沿](continuation-2026-10-07.md)；[逐批实际父提交、完整树核验和文件哈希](continuation-publication-2026-10-07.json)。[272d7a69 来源核查](../input/concurrent-refresh-272d7a69.md)和 [52d694c8 新批次核查](../input/concurrent-refresh-52d694c8.md)保留各自固定时间的来源及缺口。后续最新结果置于本页前端；以下历史状态与较旧待办以明确的后继证明为准。
 
-更新：2026-10-08 UTC，第71批CT经完整独立非作者审查采用：全实大尺度的完整pair+vac分量未正规逃逸质量 O(M⁻¹)，真实整面Hilbert坐标的期望平方尾 O(M⁻¹ᐟ²)、L²范数尾 O(M⁻¹ᐟ⁴)；有限自由外图一致界先证，固定R实际法则后过限。NW删点协方差的δ率仍仅原SQ、bulk q，FE／ID／OL、WSO／FE与NCL归属明确。空间局部化不等于R-first记录恢复；native正下界、正Binder和固定纯幂全部实网格混合矩共形目标仍开放。**原始联合问题尚未解决。** [来源](../input/component-spatial-tail-source-audit.md)、[第70批核验](../input/publication-batch70.json)。
+更新：2026-10-08 UTC，第72批DO经完整独立非作者审稿采用：原SQ、原bulk q下真实自由删域匹配χ²预算统一；在同一假设δ_R→0分支，完整原pair+vac平均的实际fresh输出双向KL/α²在固定小强度区间一致趋零。两端物理Fisher、非交换平方根、全部C删先验及完整记录限序已付出。实际Xi、native正下界、plane均值screen、大强度R-first恢复及固定纯幂共形目标仍开放。**原始联合问题尚未解决。** [来源](../input/genuine-deletion-output-source-audit.md)、[第71批核验](../input/publication-batch71.json)。
+
+## 最新输出推进：真实删域的密度与双向相对熵
+
+第72批采用 [DO1–DO28](../work/uniform-genuine-deletion-output-relative-entropy.md)及[完整独立非作者审稿](../work/review-uniform-genuine-deletion-output-relative-entropy.md)。原 SQ、原 bulk \(q=w_R/\lambda_R\) 和原 \(V_R,\delta_R\) 始终不变。有限四阶 CLK 比较与 FO 绝对高阶预算先支付任意真实自由删域，MG／BD 的匹配密度方法给
+\[
+\sup_{H,I,\ 0<\alpha\le\alpha_0}
+ \alpha^{-3}\chi^2(p_{H,I}\Vert Q_{H,I})\le e_R,
+\qquad 0<\alpha_0\le1/64.
+\]
+若原同 SQ 分支有 \(\delta_R\to0\)，则 \(e_R\to0\)；没有证明该分支存在。\(Q_{H,I}\) 是每个真实输出自身协方差匹配的 Gaussian 参考，不把此式误作两个不同 Ising 输出的似然二阶界。
+
+两端物理 Fisher／Hessian、无需协方差交换的平方根耦合、精确 entropy 抵消，再结合 ID 完整原 pair+vac 记录法则和 NW 原删点协方差预算，给
+\[
+\sup_{0<\alpha\le\alpha_0}\alpha^{-2}
+ E_{\mathcal Q_R}\!\left[
+ \mathrm{KL}(p^0_{R,C}\Vert p_R)
+ +\mathrm{KL}(p_R\Vert p^0_{R,C})\right]\longrightarrow0
+\]
+于上述假设分支。删域先验删除全部 \(C\)，只在实际观察到的 \(C\) 坐标放纯噪声；所有源标记、内部整数记录和原归一化均保留。完整可数记录使用一致的未白化参考 martingale，transport 留在有限窗。记录与后续 fresh spin/noise 的独立抽样明确，不重命名为 native 耦合实验。
+
+[来源审计](../input/genuine-deletion-output-source-audit.md)、[精确原文](../input/genuine-deletion-output-intake/frozen-manuscripts.json)、[身份与阅读范围](../input/genuine-deletion-output-intake/source-identities.json)、[第71批核验](../input/publication-batch71.json)。[冻结后 peer 比较](../input/genuine-deletion-output-intake/postfreeze-peer-output-plane-intake.md)另记录 JI 的径向／散度预算、LR 的完整线性预测残留、MD 对旧 DV 的 log-free 同 SQ 改进，不加入 DO 前提。实际 \(\Xi_C\)、native 下界、mean plane screen、\(R\)-first 恢复与原始共形联合目标仍开放。
 
 ## 最新空间推进：完整分量逃逸与整面 Hilbert 尾
 
