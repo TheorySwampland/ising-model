@@ -1,0 +1,448 @@
+{
+  "repository": "ACACIA0047/ising-model",
+  "unit": "Ising 3.3.3",
+  "batch": "SC continuation, 2026-10-08",
+  "frozen_source_baseline": "544dd1b0ef02e31d46094f32e09abb2e2819636d",
+  "concurrent_own_batch87": "27f594bc58edea146ca5e5fe31786d3809807ef5",
+  "integration_snapshot": "0a928b3757f899a2073b4c42a5d622ac3fa355f5",
+  "old_sources": [
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/full-overlap-versus-augmented-meeting.md",
+      "ref": "544dd1b0ef02e31d46094f32e09abb2e2819636d",
+      "blob": "724e4e43977b4aa49bb749fc4feaabce8a5068b5",
+      "local": "/workspace/scratch/028fc82c1e64/averaged-transport-application/sources/full-overlap-versus-augmented-meeting.md",
+      "read_scope": "Complete text",
+      "local_verified": true,
+      "bytes": 3258,
+      "sha256": "0c0fc79d2f76875cac8d7d3251ae110282f76d26a14471f5a8520318cb447cba",
+      "git_blob": "724e4e43977b4aa49bb749fc4feaabce8a5068b5"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-2/msg/cyclic-augmentation.md",
+      "ref": "544dd1b0ef02e31d46094f32e09abb2e2819636d",
+      "blob": "a598280c5119f379e211bc7fbc05d1ff354c64ee",
+      "local": "/workspace/scratch/028fc82c1e64/averaged-transport-application/sources/cyclic-augmentation.md",
+      "read_scope": "Complete text",
+      "local_verified": true,
+      "bytes": 13301,
+      "sha256": "e9b8d43c1bac47d84c152067643ec3af9a4153792b5f4dda74e9e09b393da35c",
+      "git_blob": "a598280c5119f379e211bc7fbc05d1ff354c64ee"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-2/msg/four-current-switch.md",
+      "ref": "544dd1b0ef02e31d46094f32e09abb2e2819636d",
+      "blob": "2481c267ac3820755968a3e304c482826babfa70",
+      "local": "/workspace/scratch/028fc82c1e64/averaged-transport-application/sources/four-current-switch.md",
+      "read_scope": "Complete text",
+      "local_verified": true,
+      "bytes": 8898,
+      "sha256": "f5b52438309a74bea1cea82b5183b2de2987c5cd99d58dfcb26b4b23d7e32f5f",
+      "git_blob": "2481c267ac3820755968a3e304c482826babfa70"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-2/msg/four-current-switch-review.md",
+      "ref": "544dd1b0ef02e31d46094f32e09abb2e2819636d",
+      "blob": "330e780eae420155b1e47b54c87c0200f1c81495",
+      "local": "/workspace/scratch/028fc82c1e64/averaged-transport-application/sources/four-current-switch-review.md",
+      "read_scope": "Complete text",
+      "local_verified": true,
+      "bytes": 6975,
+      "sha256": "eddadf2f7daadaea83b68096f9db35b0c601ed7469a33ff7117cf50c45569752",
+      "git_blob": "330e780eae420155b1e47b54c87c0200f1c81495"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/source-averaged-current-transfer.md",
+      "ref": "544dd1b0ef02e31d46094f32e09abb2e2819636d",
+      "blob": "edbc0fe9b40466c788cbda2c66021c358ae8aa7a",
+      "local": "/workspace/scratch/028fc82c1e64/averaged-transport-application/sources/source-averaged-current-transfer.md",
+      "read_scope": "Complete text",
+      "local_verified": true,
+      "bytes": 15186,
+      "sha256": "8eb5d5cb1df4ed449dda2c0c931a46aa248c3caed370317ec5019669bf97ed01",
+      "git_blob": "edbc0fe9b40466c788cbda2c66021c358ae8aa7a"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-2/msg/native-augmented-collision.md",
+      "ref": "544dd1b0ef02e31d46094f32e09abb2e2819636d",
+      "blob": "2054dd3117b45bc616415c53e01df5fb7f92c416",
+      "local": "/workspace/scratch/028fc82c1e64/averaged-transport-application/sources/native-augmented-collision.md",
+      "read_scope": "Complete text",
+      "local_verified": true,
+      "bytes": 17077,
+      "sha256": "f85d153fc9622c73d73d17e35b404aa174f3ecf817cd85b04b685847df0818f6",
+      "git_blob": "2054dd3117b45bc616415c53e01df5fb7f92c416"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/source-cluster-collision.md",
+      "ref": "544dd1b0ef02e31d46094f32e09abb2e2819636d",
+      "blob": "c7a751dc3f1f1d6d0ebea038ee4ec78cb8d7648a",
+      "local": "/workspace/scratch/028fc82c1e64/averaged-transport-application/sources/source-cluster-collision.md",
+      "read_scope": "Complete text",
+      "local_verified": true,
+      "bytes": 13963,
+      "sha256": "fc82269109b330b5b5397cbc8716d38c8ce81160a3db650a066e125abeb6f628",
+      "git_blob": "c7a751dc3f1f1d6d0ebea038ee4ec78cb8d7648a"
+    }
+  ],
+  "concurrent_own_sources": [
+    {
+      "filename": "sq-core-calibration-of-the-extinction-clock.md",
+      "ref": "b8490728fd7e6368fde0f9ba0a750b19ee18b92c",
+      "semantic_read_scope": "Complete text, coordinating root",
+      "LF": 235,
+      "bytes": 16219,
+      "sha256": "ae53a23758f06897701d0c08be303437a7ddc591d61a9fd366339e162ecf7c96",
+      "git_blob": "c6ee9bc1eceb40dfe330f7fa7e90efeeac721cc9"
+    },
+    {
+      "filename": "review-sq-core-calibration-of-the-extinction-clock.md",
+      "ref": "b8490728fd7e6368fde0f9ba0a750b19ee18b92c",
+      "semantic_read_scope": "Complete text, coordinating root",
+      "LF": 250,
+      "bytes": 26602,
+      "sha256": "fd69812a90580554920229b4091a889cba4b329976db9205fe4e3ee6d9b3995a",
+      "git_blob": "b42b828b2100260124ceb3b054902a532df2b1f8"
+    },
+    {
+      "filename": "sq-core-height-source-audit.md",
+      "ref": "b8490728fd7e6368fde0f9ba0a750b19ee18b92c",
+      "semantic_read_scope": "Complete text, coordinating root",
+      "LF": 72,
+      "bytes": 10531,
+      "sha256": "a9dbcd726d0fde7844f942af21eb0575193bd551e5623e176586005515115642",
+      "git_blob": "99cbbcfe715970c1247ff4654da969f2a2ed9cad"
+    },
+    {
+      "filename": "single-current-positive-component-prediction.md",
+      "ref": "3af321246c5c24f3961748deda8c5d8b2675df69",
+      "publication_commit": "9b54ee5e66bb39ae42ef9fd6a7637e66072ed62d",
+      "semantic_read_scope": "Complete text, coordinating root and foundation_audit; intake and overlap check, not an additional independent mathematical review",
+      "bytes": 19428,
+      "LF": 241,
+      "sha256": "be5bb8983baa2acb4712899459051ad18fad4468134a089de82aede881531edf",
+      "git_blob": "5586b35a10d8bdb0cb18f779bf27400ae2d91c76"
+    },
+    {
+      "filename": "review-single-current-positive-component-prediction.md",
+      "ref": "3af321246c5c24f3961748deda8c5d8b2675df69",
+      "publication_commit": "9b54ee5e66bb39ae42ef9fd6a7637e66072ed62d",
+      "semantic_read_scope": "Complete text, coordinating root and foundation_audit; intake and overlap check, not an additional independent mathematical review",
+      "bytes": 27200,
+      "LF": 220,
+      "sha256": "478b5fa0bf6e57eb8ca94d794e3995a2d83917eb44a6f723e1c5dc654baf193c",
+      "git_blob": "bb12222d516babfd6ba623ff1992ef5279d01492"
+    },
+    {
+      "filename": "single-positive-current-source-audit.md",
+      "ref": "3af321246c5c24f3961748deda8c5d8b2675df69",
+      "publication_commit": "9b54ee5e66bb39ae42ef9fd6a7637e66072ed62d",
+      "semantic_read_scope": "Complete text, coordinating root and foundation_audit; intake and overlap check, not an additional independent mathematical review",
+      "bytes": 11427,
+      "LF": 107,
+      "sha256": "e5095eb64ba5071ea39d48a091b6dc74bcf3ee3d7deb9a3af03afff23d654f3d",
+      "git_blob": "dc8792465cef29d769d43357e7ca6758e8ab2524"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/late-height-and-spatial-source-audit.md",
+      "ref": "0a928b3757f899a2073b4c42a5d622ac3fa355f5",
+      "publication_commit": "242ab5783a1d78547a0263ae7a552d2628094e1c",
+      "semantic_read_scope": "Complete text, coordinating root; bounded intake only; not a fresh full review of the other intakes, peer proofs or external papers it cites",
+      "bytes": 8909,
+      "LF": 75,
+      "sha256": "d957288a18f2efe543edc807369a1031ce0279de705345bb10cecb61bf2ae3da",
+      "git_blob": "c5158e009fb4c4d4444909e9099ea442a6b66370"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/primary-scope-and-three-current-transport-intake.md",
+      "ref": "0a928b3757f899a2073b4c42a5d622ac3fa355f5",
+      "publication_commit": "242ab5783a1d78547a0263ae7a552d2628094e1c",
+      "semantic_read_scope": "Complete text, coordinating root; bounded intake only; not a fresh full review of the other intakes, peer proofs or external papers it cites",
+      "bytes": 7179,
+      "LF": 58,
+      "sha256": "08b3cdf068e3c5bf631b924e91c2ac5c7023a68b1c61b42c96cd6a6b4dd2ac3a",
+      "git_blob": "4a9819937df5e0f93b45d0f5b9a89f5aa75793aa"
+    }
+  ],
+  "proof_review_and_replay_files": [
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/shared-current-avoidance-affinity.md",
+      "source": "/workspace/scratch/028fc82c1e64/averaged-transport-application/shared-current-avoidance-affinity.md",
+      "bytes": 21614,
+      "sha256": "0dce98dc5bc7e6174e3ba8b22f69d5aba3c743c474be4af007871c2b437b1e2f",
+      "git_blob": "f5c8ac9e0049df5933a22a5f29b71f324e213ddf",
+      "original_freeze_source_identity": {
+        "bytes": 21613,
+        "LF": 362,
+        "sha256": "8b85a05b6cff24a4d761ff90407b378e1bcc5ad4ce1d3c40348785e6073fa5cd",
+        "git_blob": "bed1340885b5354cbc9d352d0eafa12940c9d95c"
+      },
+      "LF": 362
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-shared-current-avoidance-affinity.md",
+      "source": "/workspace/scratch/028fc82c1e64/shared-avoidance-review/review-shared-current-avoidance-affinity.md",
+      "bytes": 19560,
+      "sha256": "ef7f2f138b29c85fbd991a0c1df0997f1a054106df060e8175f6f22000ba6a17",
+      "git_blob": "3e47abd566fdffff24cbd87c568066b484203372"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/vacuum-domain-switch-and-avoidance-cost.md",
+      "source": "/workspace/scratch/028fc82c1e64/averaged-transport-application/vacuum-domain-switch-and-avoidance-cost.md",
+      "bytes": 13558,
+      "sha256": "5856bacec96a8a7cc83edba74e916d7d0bfdddb04149be2cfa12e5ce935d6a3b",
+      "git_blob": "a3368dfc29e154cab9a97eab16147ad9389d53ed",
+      "original_freeze_source_identity": {
+        "bytes": 13555,
+        "LF": 354,
+        "sha256": "4de5bda7931aa4f943e8812e5f7aaaad5ede873d1ea26444127e3cc7673d3ce8",
+        "git_blob": "c50b35e41943bee8d4f2a2dc6175dc308b01bc3b"
+      },
+      "LF": 354
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-vacuum-domain-switch-and-avoidance-cost.md",
+      "source": "/workspace/scratch/028fc82c1e64/shared-avoidance-review/review-vacuum-domain-switch-and-avoidance-cost.md",
+      "bytes": 16790,
+      "sha256": "e3e32ceb2b4aca03b07d032b7eced71fc92501295505871cc6aa76a75697c3a5",
+      "git_blob": "167820ab13ccff5e3cf2ed26c55d9ed3ea69b4c9"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/code/check_shared_current_avoidance.py",
+      "source": "/workspace/scratch/028fc82c1e64/averaged-transport-application/check_shared_current_avoidance.py",
+      "bytes": 9828,
+      "sha256": "ea135fd76d3a295869a7fdd05ef9312fdcfda930ad0e0c1cd0417bf345507699",
+      "git_blob": "63af49f4ac8de3832c7c761a7cf8b65b91dc4293"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/output/shared-current-avoidance-checks.json",
+      "source": "/workspace/scratch/028fc82c1e64/averaged-transport-application/shared-current-avoidance-checks.json",
+      "bytes": 13727,
+      "sha256": "16e8aa45097e82456cd99dab724a45a24886842f9da769486a70681894fd7262",
+      "git_blob": "dcb8ad0e8717c2c1715b0222ca65fb3c1ba46144"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/code/check_vacuum_domain_switch.py",
+      "source": "/workspace/scratch/028fc82c1e64/averaged-transport-application/check_vacuum_domain_switch.py",
+      "bytes": 8518,
+      "sha256": "d2dc7f5614ea39e5a85be939f2a35b6873f6fe66499bf18bef55862ec11c06fa",
+      "git_blob": "6cf1653eedda5791caaacbf4c3303b15abe98135"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/output/vacuum-domain-switch-checks.json",
+      "source": "/workspace/scratch/028fc82c1e64/averaged-transport-application/vacuum-domain-switch-checks.json",
+      "bytes": 16458,
+      "sha256": "f2c0f6144540e8fc2d1f587b2ceddb364dc44a4541bf3b008f1be1835efb63d7",
+      "git_blob": "0aa3063b384f39735606364e0b452ebbecb33dcb"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/code/check_conditional_record_boundary.py",
+      "source": "/workspace/scratch/028fc82c1e64/shared-avoidance-review/check_conditional_record_boundary.py",
+      "bytes": 2404,
+      "sha256": "0e69dfa63ec3456bb51aa0de13f6d5584a39d76df4a563c9d7c199a04c766bfc",
+      "git_blob": "7b87ba9b9ca829dd89a534753f98ddd43c239524"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/output/conditional-record-boundary.json",
+      "source": "/workspace/scratch/028fc82c1e64/shared-avoidance-review/conditional-record-boundary.json",
+      "bytes": 581,
+      "sha256": "32b90702be600cd08d191ad854d82e75db984599502292be25ae90fda49d8763",
+      "git_blob": "ef14cffed6d1cddf3a26e28100fdb1d278282324"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/peer-p24-2026-10-08-intake.md",
+      "source": "/workspace/scratch/028fc82c1e64/new-unit-intake/peer331-p24/memo.md",
+      "bytes": 16009,
+      "sha256": "7401e89913cf2d3cbd9377c014f6af003dffc654028ae4f0ab3eb01390844ba1",
+      "git_blob": "b523259df36b1568b043b3c1f55c6c2537fc072b"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/peer-p24-2026-10-08-manifest.json",
+      "source": "/workspace/scratch/028fc82c1e64/new-unit-intake/peer331-p24/manifest.json",
+      "bytes": 7379,
+      "sha256": "f46154d91b496c1984b409bed1d06daf4a72b37735d7de176e1ab728fb05a52b",
+      "git_blob": "e3136023510a4a362e614d55fc46daa2388786d8"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/continuation-tc-publication-readback.json",
+      "source": "/workspace/scratch/028fc82c1e64/tc-publication-receipt.json",
+      "bytes": 4501,
+      "sha256": "58fd0c2d49c188e36b5e22780ee36847b68af4268f930a67812c968774d532c5",
+      "git_blob": "73048da922adea34876dcbd69a2d771b6a552e5e"
+    }
+  ],
+  "sc_freeze_history": {
+    "version": 2,
+    "reason": "Replace scratch route memo label A18 by exact primary-repository source equation numbers; no mathematical change.",
+    "v1_sha256": "8f8c5d87814a12e525f643ec1b253e96686c2fc2098a4481a7fad33a5538de36",
+    "v2_bytes": 21613,
+    "v2_sha256": "8b85a05b6cff24a4d761ff90407b378e1bcc5ad4ce1d3c40348785e6073fa5cd",
+    "v2_blob": "bed1340885b5354cbc9d352d0eafa12940c9d95c"
+  },
+  "vs_author_freeze": {
+    "version": 1,
+    "files": [
+      {
+        "file": "vacuum-domain-switch-and-avoidance-cost.md",
+        "bytes": 13555,
+        "sha256": "4de5bda7931aa4f943e8812e5f7aaaad5ede873d1ea26444127e3cc7673d3ce8",
+        "git_blob": "c50b35e41943bee8d4f2a2dc6175dc308b01bc3b"
+      },
+      {
+        "file": "check_vacuum_domain_switch.py",
+        "bytes": 8518,
+        "sha256": "d2dc7f5614ea39e5a85be939f2a35b6873f6fe66499bf18bef55862ec11c06fa",
+        "git_blob": "6cf1653eedda5791caaacbf4c3303b15abe98135"
+      },
+      {
+        "file": "vacuum-domain-switch-checks.json",
+        "bytes": 16458,
+        "sha256": "f2c0f6144540e8fc2d1f587b2ceddb364dc44a4541bf3b008f1be1835efb63d7",
+        "git_blob": "0aa3063b384f39735606364e0b452ebbecb33dcb"
+      }
+    ]
+  },
+  "vs_independent_replay": {
+    "byte_identical_to_frozen_report": true,
+    "command": [
+      "uv",
+      "run",
+      "/workspace/scratch/028fc82c1e64/averaged-transport-application/check_vacuum_domain_switch.py",
+      "--output",
+      "/workspace/scratch/028fc82c1e64/shared-avoidance-review/vacuum-domain-switch-replay.json"
+    ],
+    "finished_utc": "2026-10-08T19:27:42.732069+00:00",
+    "frozen_files": [
+      {
+        "bytes": 13555,
+        "file": "vacuum-domain-switch-and-avoidance-cost.md",
+        "git_blob": "c50b35e41943bee8d4f2a2dc6175dc308b01bc3b",
+        "sha256": "4de5bda7931aa4f943e8812e5f7aaaad5ede873d1ea26444127e3cc7673d3ce8"
+      },
+      {
+        "bytes": 8518,
+        "file": "check_vacuum_domain_switch.py",
+        "git_blob": "6cf1653eedda5791caaacbf4c3303b15abe98135",
+        "sha256": "d2dc7f5614ea39e5a85be939f2a35b6873f6fe66499bf18bef55862ec11c06fa"
+      },
+      {
+        "bytes": 16458,
+        "file": "vacuum-domain-switch-checks.json",
+        "git_blob": "0aa3063b384f39735606364e0b452ebbecb33dcb",
+        "sha256": "f2c0f6144540e8fc2d1f587b2ceddb364dc44a4541bf3b008f1be1835efb63d7"
+      }
+    ],
+    "python_version": "3.12.14 (main, Aug 25 2026, 14:00:49) [Clang 22.1.3 ]",
+    "returncode": 0,
+    "started_utc": "2026-10-08T19:27:42.678948+00:00",
+    "stderr": "",
+    "stdout": "{\n  \"vacuum_fixtures\": 4,\n  \"coefficient_fixtures\": 3,\n  \"set_pairs\": 144,\n  \"coefficient_records\": 1836,\n  \"all_exact_checks_passed\": true\n}\n"
+  },
+  "roles": {
+    "SC_author": "foundation_audit",
+    "SC_application_and_checker": "coordinating root",
+    "VS_author_and_checker": "coordinating root",
+    "SC_and_VS_independent_nonauthor_reviewer": "transport_review",
+    "reviewer_count": 1,
+    "reviewer_conditional_record_counterexample": "transport_review",
+    "peer_P24_intake": "new_unit_intake",
+    "no_new_ancestor_review_votes": true
+  },
+  "scope": {
+    "SC": "finite SC1-SC29, with credited hypotheses for SC28-SC29",
+    "VS": "finite VS1-VS15, auxiliary law and unresolved comparison retained",
+    "critical_passage": "not included in this finite adoption",
+    "original_joint_goal": "open"
+  },
+  "remote_publication": "The actual publication commit is not preclaimed in this frozen input manifest.",
+  "previous_integration_snapshot": "b8490728fd7e6368fde0f9ba0a750b19ee18b92c",
+  "integration_tree": "c1e5e22add95b16defdc2f46eb1b771ea7e05276",
+  "concurrent_own_batch88": "9b54ee5e66bb39ae42ef9fd6a7637e66072ed62d",
+  "canonical_typography_mapping": {
+    "frozen_archive": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/shared-current-avoidance-frozen-manuscripts.json",
+    "archive_identity": {
+      "bytes": 38786,
+      "LF": 59,
+      "sha256": "9fc0e18293bb101f2d6f47e4a49c1f77e93f556a75e3140a92aaaabaed0f33d8",
+      "git_blob": "ec762544240699d879265fbe11b5106613ccfd92"
+    },
+    "manuscripts": [
+      {
+        "filename": "shared-current-avoidance-affinity.md",
+        "frozen_identity": {
+          "bytes": 21613,
+          "LF": 362,
+          "sha256": "8b85a05b6cff24a4d761ff90407b378e1bcc5ad4ce1d3c40348785e6073fa5cd",
+          "git_blob": "bed1340885b5354cbc9d352d0eafa12940c9d95c"
+        },
+        "canonical_identity": {
+          "bytes": 21614,
+          "LF": 362,
+          "sha256": "0dce98dc5bc7e6174e3ba8b22f69d5aba3c743c474be4af007871c2b437b1e2f",
+          "git_blob": "f5c8ac9e0049df5933a22a5f29b71f324e213ddf"
+        },
+        "mapping": {
+          "old_hex": "7b 0d 6d 20 6f 6e 7d",
+          "new_hex": "7b 5c 72 6d 20 6f 6e 7d",
+          "occurrences": 1,
+          "original_CR_byte_offsets": [
+            2268
+          ]
+        },
+        "scope": "Only the four malformed TeX rm tokens are repaired; no mathematical or prose content is changed."
+      },
+      {
+        "filename": "vacuum-domain-switch-and-avoidance-cost.md",
+        "frozen_identity": {
+          "bytes": 13555,
+          "LF": 354,
+          "sha256": "4de5bda7931aa4f943e8812e5f7aaaad5ede873d1ea26444127e3cc7673d3ce8",
+          "git_blob": "c50b35e41943bee8d4f2a2dc6175dc308b01bc3b"
+        },
+        "canonical_identity": {
+          "bytes": 13558,
+          "LF": 354,
+          "sha256": "5856bacec96a8a7cc83edba74e916d7d0bfdddb04149be2cfa12e5ce935d6a3b",
+          "git_blob": "a3368dfc29e154cab9a97eab16147ad9389d53ed"
+        },
+        "mapping": {
+          "old_hex": "7b 0d 6d 20 6f 6e 7d",
+          "new_hex": "7b 5c 72 6d 20 6f 6e 7d",
+          "occurrences": 3,
+          "original_CR_byte_offsets": [
+            2071,
+            4089,
+            4143
+          ]
+        },
+        "scope": "Only the four malformed TeX rm tokens are repaired; no mathematical or prose content is changed."
+      }
+    ],
+    "review": "work/review-shared-current-canonical-typography.md",
+    "mathematical_review_subjects": "Unchanged original frozen bytes, explicitly preserved in the archive; no extra mathematical reviewer vote",
+    "independent_binding_review": "PASS: original mathematical review objects unchanged, exactly four token repairs",
+    "review_and_machine_record": [
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-shared-current-canonical-typography.md",
+        "bytes": 6067,
+        "LF": 115,
+        "sha256": "15221c7044a2f6adcc83d6bc0dd425b56f7d642a89b76fb595675197c6d34b03",
+        "git_blob": "5e9c86774eeba010ce2c12d3277bf33e28df5036",
+        "baseline_blob": null
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/shared-current-canonical-typography-check.json",
+        "bytes": 4291,
+        "LF": 132,
+        "sha256": "6d27f0e8ba730ba03feb289e1a2b6850119bab87fc280cb8b3d1e3ad5b863150",
+        "git_blob": "8c7fb55d0b0509e32bc3d98fdc1741a849699c05",
+        "baseline_blob": null
+      }
+    ]
+  },
+  "integration_history": [
+    "b8490728fd7e6368fde0f9ba0a750b19ee18b92c",
+    "3af321246c5c24f3961748deda8c5d8b2675df69",
+    "0a928b3757f899a2073b4c42a5d622ac3fa355f5"
+  ],
+  "concurrent_own_batch89": "242ab5783a1d78547a0263ae7a552d2628094e1c"
+}

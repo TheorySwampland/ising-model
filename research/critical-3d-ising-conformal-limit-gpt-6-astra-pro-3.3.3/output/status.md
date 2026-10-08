@@ -2,6 +2,22 @@
 
 第一阶段固定接续记录：[九个已发布批次与原始开放前沿](continuation-2026-10-07.md)；[逐批实际父提交、完整树核验和文件哈希](continuation-publication-2026-10-07.json)。[272d7a69 来源核查](../input/concurrent-refresh-272d7a69.md)和 [52d694c8 新批次核查](../input/concurrent-refresh-52d694c8.md)保留各自固定时间的来源及缺口。后续最新结果置于本页前端；以下历史状态与较旧待办以明确的后继证明为准。
 
+更新：2026-10-08 UTC，SC 命名接续采用共享源避交与真空域开关的有限定理、完整非作者审稿及精确重放。所有旧批次和 TC 保留；平均费用、临界正幅度与原始联合问题仍开放。
+
+## 最新目标推进：共享源避交与有界真空费用
+
+SC 接续批采用[共享源三流主稿](../work/shared-current-avoidance-affinity.md)、[完整非作者审稿](../work/review-shared-current-avoidance-affinity.md)和[真空域开关主稿](../work/vacuum-domain-switch-and-avoidance-cost.md)、[完整非作者审稿](../work/review-vacuum-domain-switch-and-avoidance-cost.md)。两份审稿由同一位非作者完成，不按两位审稿人计数；[来源与精确冻结](../input/shared-current-avoidance-source-audit.md)保留旧结果归属和实际阅读范围。
+
+原两源物理避交、共享 sourced 色三流避交与两个独立增广组件避交，作为有序集合的真实子概率律满足 \(\nu_3=\sqrt{\nu_2\nu_4}\)。其真实额外相交事件 \(\epsilon_C=\rho-\delta\) 给出 \(A=\delta+2\epsilon_C-\mathcal D_C\) 和 \(\mathcal D_C\ge\epsilon_C^2/(1-\delta)\)（\(\delta<1\)）；原图预测量仍只得 \(\delta\le E\mathscr P_G(C)/V\le A\)。
+
+真空域双射把 \(Z_GZ_U-Z_{G\setminus S}Z_{G\setminus T}\) 写成两个明确域上真空 currents 的正事件和，给出全部逐耦合 Taylor 系数非负。费用 \(h=1-1/r\) 是新声明的 mixed-vacuum 事件概率；原 native 避交记录后增加两个条件独立辅助 pair，得到 \(\epsilon_C,\mathcal D_C,A-\delta\) 的事件质量。它不等同自然三流的逐记录条件额外命中，审稿三角形已严格区分这两种量。
+
+[SC 精确报告](shared-current-avoidance-checks.json)包含五个图的完整整数流与独立 spin 检查；[VS 精确报告](vacuum-domain-switch-checks.json)区分 144 个完整流集合对与 1836 个明确有界着色记录。两个 checker 均经非作者独立重放，报告逐字节一致。一般证明不依赖有限枚举。
+
+本批只采用有限 SC/VS。原临界共同律的 ordered passage 正另行审查；平均费用 \(A-\delta=O(\delta)\)、原 native/stopped 容量、统一非高斯幅度及完整共形目标仍未支付。[SC 接续报告](continuation-sc-2026-10-08.md)保留这些限制；第87批初始校准不被误读为后期高度估计，其他 unit 的结果按其各自假设和证明使用。
+
+同 unit 第88批 [PT 完整正分量预算](../work/single-current-positive-component-prediction.md)已经支付单个 sourced current 的正根分量 \(T\) 的预测上界与固定尺度临界完整源传递。本轮重合推导归回这项既有成果；原 \(T\) 的正容量下界与额外真空 \(C\setminus T\) 仍缺，不把 PT 的传递自动记作新 SC/VS 共同律传递。
+
 更新：2026-10-08 UTC，第89批完成后期时钟、TC／原文和同SQ空间端点的冻结接入与实际交流归档。本批无新增独审票；PT为已采用的原单电流预测上预算，正空间／容量及独立真空扩张仍在研究。**原始联合问题尚未解决。** [来源](../input/late-height-and-spatial-source-audit.md)、[第88批回执](../input/publication-batch88.json)。
 
 ## 接续核查：后期时钟与空间端点

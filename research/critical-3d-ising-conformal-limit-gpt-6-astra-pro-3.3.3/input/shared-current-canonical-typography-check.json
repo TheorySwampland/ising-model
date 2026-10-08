@@ -1,0 +1,132 @@
+{
+  "utc": "2026-10-08T19:46:23.183357+00:00",
+  "scope": "Full byte comparisons for the four explicit malformed TeX token replacements; no mathematical rereview or checker rerun.",
+  "archive": {
+    "bytes": 38786,
+    "LF": 59,
+    "CR": 0,
+    "sha256": "9fc0e18293bb101f2d6f47e4a49c1f77e93f556a75e3140a92aaaabaed0f33d8",
+    "git_blob": "ec762544240699d879265fbe11b5106613ccfd92"
+  },
+  "manuscripts": [
+    {
+      "file": "shared-current-avoidance-affinity.md",
+      "original": {
+        "bytes": 21613,
+        "LF": 362,
+        "CR": 1,
+        "sha256": "8b85a05b6cff24a4d761ff90407b378e1bcc5ad4ce1d3c40348785e6073fa5cd",
+        "git_blob": "bed1340885b5354cbc9d352d0eafa12940c9d95c"
+      },
+      "canonical": {
+        "bytes": 21614,
+        "LF": 362,
+        "CR": 0,
+        "sha256": "0dce98dc5bc7e6174e3ba8b22f69d5aba3c743c474be4af007871c2b437b1e2f",
+        "git_blob": "f5c8ac9e0049df5933a22a5f29b71f324e213ddf"
+      },
+      "archived_text_matches_original_bytes": true,
+      "all_archive_identity_fields_verified": true,
+      "exact_replacement_verified": true,
+      "mapping": {
+        "old_hex": "7b 0d 6d 20 6f 6e 7d",
+        "new_hex": "7b 5c 72 6d 20 6f 6e 7d",
+        "occurrences": 1,
+        "original_CR_byte_offsets": [
+          2268
+        ]
+      }
+    },
+    {
+      "file": "vacuum-domain-switch-and-avoidance-cost.md",
+      "original": {
+        "bytes": 13555,
+        "LF": 354,
+        "CR": 3,
+        "sha256": "4de5bda7931aa4f943e8812e5f7aaaad5ede873d1ea26444127e3cc7673d3ce8",
+        "git_blob": "c50b35e41943bee8d4f2a2dc6175dc308b01bc3b"
+      },
+      "canonical": {
+        "bytes": 13558,
+        "LF": 354,
+        "CR": 0,
+        "sha256": "5856bacec96a8a7cc83edba74e916d7d0bfdddb04149be2cfa12e5ce935d6a3b",
+        "git_blob": "a3368dfc29e154cab9a97eab16147ad9389d53ed"
+      },
+      "archived_text_matches_original_bytes": true,
+      "all_archive_identity_fields_verified": true,
+      "exact_replacement_verified": true,
+      "mapping": {
+        "old_hex": "7b 0d 6d 20 6f 6e 7d",
+        "new_hex": "7b 5c 72 6d 20 6f 6e 7d",
+        "occurrences": 3,
+        "original_CR_byte_offsets": [
+          2071,
+          4089,
+          4143
+        ]
+      }
+    }
+  ],
+  "prior_reviews": [
+    {
+      "file": "review-shared-current-avoidance-affinity.md",
+      "bytes": 19560,
+      "LF": 467,
+      "CR": 0,
+      "sha256": "ef7f2f138b29c85fbd991a0c1df0997f1a054106df060e8175f6f22000ba6a17",
+      "git_blob": "3e47abd566fdffff24cbd87c568066b484203372",
+      "unit_copy_equals_review_scratch": true,
+      "retains_original_proof_pin": true
+    },
+    {
+      "file": "review-vacuum-domain-switch-and-avoidance-cost.md",
+      "bytes": 16790,
+      "LF": 330,
+      "CR": 0,
+      "sha256": "e3e32ceb2b4aca03b07d032b7eced71fc92501295505871cc6aa76a75697c3a5",
+      "git_blob": "167820ab13ccff5e3cf2ed26c55d9ed3ea69b4c9",
+      "unit_copy_equals_review_scratch": true,
+      "retains_original_proof_pin": true
+    }
+  ],
+  "checker_artifacts": [
+    {
+      "file": "check_shared_current_avoidance.py",
+      "bytes": 9828,
+      "LF": 233,
+      "CR": 0,
+      "sha256": "ea135fd76d3a295869a7fdd05ef9312fdcfda930ad0e0c1cd0417bf345507699",
+      "git_blob": "63af49f4ac8de3832c7c761a7cf8b65b91dc4293",
+      "unit_copy_equals_frozen_scratch": true
+    },
+    {
+      "file": "shared-current-avoidance-checks.json",
+      "bytes": 13727,
+      "LF": 666,
+      "CR": 0,
+      "sha256": "16e8aa45097e82456cd99dab724a45a24886842f9da769486a70681894fd7262",
+      "git_blob": "dcb8ad0e8717c2c1715b0222ca65fb3c1ba46144",
+      "unit_copy_equals_frozen_scratch": true
+    },
+    {
+      "file": "check_vacuum_domain_switch.py",
+      "bytes": 8518,
+      "LF": 212,
+      "CR": 0,
+      "sha256": "d2dc7f5614ea39e5a85be939f2a35b6873f6fe66499bf18bef55862ec11c06fa",
+      "git_blob": "6cf1653eedda5791caaacbf4c3303b15abe98135",
+      "unit_copy_equals_frozen_scratch": true
+    },
+    {
+      "file": "vacuum-domain-switch-checks.json",
+      "bytes": 16458,
+      "LF": 747,
+      "CR": 0,
+      "sha256": "f2c0f6144540e8fc2d1f587b2ceddb364dc44a4541bf3b008f1be1835efb63d7",
+      "git_blob": "0aa3063b384f39735606364e0b452ebbecb33dcb",
+      "unit_copy_equals_frozen_scratch": true
+    }
+  ],
+  "all_checks_passed": true
+}

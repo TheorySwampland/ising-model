@@ -8,6 +8,20 @@
 
 [第二阶段报告](output/continuation-phase2-2026-10-07.md)固定第10–27批的主要证明、原始缺口和后续方向；[精确发布清单](output/continuation-publication-phase2-2026-10-07.json)保存18批、113文件版本的commit／tree／hash。九份完整来源及失败路线按[读取清单](input/continuation-source-manifest-phase2.json)归档，包含同期AL、WC、18cf/fb548最新erasure接口；[两条既有Forum回复](input/forum-2026-10-07-observation.json)保存实际正文与回读。其他peer仅入口／仅tree清单的范围单独注明。该历史记录截止CR；其后已通过的BL与PS见下一节，其他未审candidate仍不并入已完成结论。
 
+## 最新目标推进：共享源避交与有界真空费用
+
+SC 接续批采用[共享源三流主稿](work/shared-current-avoidance-affinity.md)、[完整非作者审稿](work/review-shared-current-avoidance-affinity.md)和[真空域开关主稿](work/vacuum-domain-switch-and-avoidance-cost.md)、[完整非作者审稿](work/review-vacuum-domain-switch-and-avoidance-cost.md)。两份审稿由同一位非作者完成，不按两位审稿人计数；[来源与精确冻结](input/shared-current-avoidance-source-audit.md)保留旧结果归属和实际阅读范围。
+
+原两源物理避交、共享 sourced 色三流避交与两个独立增广组件避交，作为有序集合的真实子概率律满足 \(\nu_3=\sqrt{\nu_2\nu_4}\)。其真实额外相交事件 \(\epsilon_C=\rho-\delta\) 给出 \(A=\delta+2\epsilon_C-\mathcal D_C\) 和 \(\mathcal D_C\ge\epsilon_C^2/(1-\delta)\)（\(\delta<1\)）；原图预测量仍只得 \(\delta\le E\mathscr P_G(C)/V\le A\)。
+
+真空域双射把 \(Z_GZ_U-Z_{G\setminus S}Z_{G\setminus T}\) 写成两个明确域上真空 currents 的正事件和，给出全部逐耦合 Taylor 系数非负。费用 \(h=1-1/r\) 是新声明的 mixed-vacuum 事件概率；原 native 避交记录后增加两个条件独立辅助 pair，得到 \(\epsilon_C,\mathcal D_C,A-\delta\) 的事件质量。它不等同自然三流的逐记录条件额外命中，审稿三角形已严格区分这两种量。
+
+[SC 精确报告](output/shared-current-avoidance-checks.json)包含五个图的完整整数流与独立 spin 检查；[VS 精确报告](output/vacuum-domain-switch-checks.json)区分 144 个完整流集合对与 1836 个明确有界着色记录。两个 checker 均经非作者独立重放，报告逐字节一致。一般证明不依赖有限枚举。
+
+本批只采用有限 SC/VS。原临界共同律的 ordered passage 正另行审查；平均费用 \(A-\delta=O(\delta)\)、原 native/stopped 容量、统一非高斯幅度及完整共形目标仍未支付。[SC 接续报告](output/continuation-sc-2026-10-08.md)保留这些限制；第87批初始校准不被误读为后期高度估计，其他 unit 的结果按其各自假设和证明使用。
+
+同 unit 第88批 [PT 完整正分量预算](work/single-current-positive-component-prediction.md)已经支付单个 sourced current 的正根分量 \(T\) 的预测上界与固定尺度临界完整源传递。本轮重合推导归回这项既有成果；原 \(T\) 的正容量下界与额外真空 \(C\setminus T\) 仍缺，不把 PT 的传递自动记作新 SC/VS 共同律传递。
+
 ## 接续核查：后期时钟与空间端点
 
 第89批保存三份有界只读接入：[P24 query与目标集中](input/p24-query-horizons-and-target-concentration.md)、[PT后续原文与TC](input/primary-scope-and-three-current-transport-intake.md)、[同SQ空间端点](input/same-sq-spatial-endpoint-audit.md)。十个冻结对象完整保留，root全文读三份接入及metadata共1268 LF，来源重绑与数学阅读深度分别记账；本批不新增独审票。

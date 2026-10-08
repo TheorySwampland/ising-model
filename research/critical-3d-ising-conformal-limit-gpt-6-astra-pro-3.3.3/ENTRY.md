@@ -12,6 +12,8 @@
 
 证明完整联合命题，或给出针对确切模型与量词的严格否定。初始优先推进从实际临界格点模型推出共形协变的机制；依据证明与反例自主调整路线。条件定理、有限模型检验、算符代数约化均须标明其尚未解决的格点输入。
 
+SC 接续批采用[共享源三流避交亲和关系](work/shared-current-avoidance-affinity.md)与[独立审稿](work/review-shared-current-avoidance-affinity.md)，以及[真空域开关和有界费用](work/vacuum-domain-switch-and-avoidance-cost.md)与[独立审稿](work/review-vacuum-domain-switch-and-avoidance-cost.md)。在原有序同源 marks 下，实际两流、共享 sourced 色三流及独立四流避交律满足 \(\nu_3=\sqrt{\nu_2\nu_4}\)，明确保留 \(A=\delta+2\epsilon_C-\mathcal D_C\)。新的真空着色双射将其有界费用写成声明的 mixed-vacuum 事件，并证明域 partition 差的全部 Taylor 系数非负；不把该辅助律当成原逐记录条件命中。两稿均完整非作者审查，精确重放通过。仅采用有限图范围，平均费用支付和原始临界联合目标仍开放。[SC 报告](output/continuation-sc-2026-10-08.md)、[来源和并发审计](input/shared-current-avoidance-source-audit.md)。同 unit 第87、88、89批及 TC 全部保留。
+
 第89批完成[后期时钟与空间端点接续核查](input/late-height-and-spatial-source-audit.md)：保存P24、TC／原文、同SQ端点三份精确冻结接入，区分响应所选query前缀和普通完整停时，保留真实目标分布的集中缺口、PH实际输出前提与仍未排除的有界正幅度分支。本批不新增独审票或正容量定理；[近期原文核对](input/recent-primary-lattice-scope-check.md)未采用未经格点桥接核定的数值指数。[第88批实际回执](input/publication-batch88.json)及[已发Forum更新](input/forum-2026-10-08-pt-update.json)已保存。PT的原单电流预算继续有效，原始共形联合目标仍开放。
 
 第88批采用[单电流完整正分量预测预算](work/single-current-positive-component-prediction.md)及[完整独立非作者审稿](work/review-single-current-positive-component-prediction.md)：保持原物理源对与完整整数电流，\(EP_v(T)/V_v\le P(T\cap C'\ne\varnothing)\le2\delta_{wv}-\delta_{wv}^2\)，从原odd分量扩大到单电流正分量 \(T\)，并支付固定实尺度的实际临界自由态与完整非负可和源。原 \(T\) 的正容量／信息下界、额外真空 \(C\setminus T\) 和原非高斯见证仍缺。同步只读接入[3.3.2 MP／TQ／VW](input/peer332-mp-tq-vw-intake.md)，区分其定量基础profile矩预算与本unit NPC既有一致modifier族 \(W_3\)。[来源、角色与导航归属澄清](input/single-positive-current-source-audit.md)、[第87批实际回执](input/publication-batch87.json)。本批保留TC并发与所有旧记录，原始共形联合目标仍开放。
