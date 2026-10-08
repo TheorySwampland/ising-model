@@ -2151,6 +2151,14 @@ D(\nu_1\Vert\mu_1^{\rm src}K_0),\ D(\mu_1^{\rm src}K_0\Vert\nu_1)\ge cR.
 
 The normalized Fisher loss is at least \(cR\), while physical-cooling Fisher loss is at least \(cR^3\). Vanishing reconstruction error through these physical baseline kernels requires the actual coupling difference to vanish in \(\ell^2\). The result excludes extending the fixed-kernel weak reconstruction theorem to this endpoint; it does not exclude other adaptive kernels or settle a thermal-response sign.
 
+### Physical energy record
+
+The [energy-record theorem](../work/parity-energy-record-reconstruction.md) augments complete parity by the unchanged collar energy \(E=\sum_{e\in W_R}\sum_{j=1}^4\sigma_{e_-}^j\sigma_{e_+}^j\). Given \((p,E)\), the physical cooling tilt is constant, so one critical vacuum conditional kernel reconstructs the original positive source lift exactly for every \(0\le u\le s_R\). Its additional conditional entropy is at most \(\log(2|W_R|+1)=3\log R+O(1)\). Quantization with energy width \(4\varepsilon/s_R\) gives uniform total variation at most \(\varepsilon\), both reconstruction divergences at most \(2\varepsilon^2\), and normalized-coordinate Fisher loss at most \(4\varepsilon^2\).
+
+Separated conditional blocks also give \(K_u(E\in I\mid p)\le C_\beta(|I|+1)/\sqrt{|W_R|}\). A likelihood-band argument then proves that any deterministic additional record whose critical conditional decoder has vanishing endpoint error retains at least \((1/2-o(1))\log R-O(1)\) nats given parity. Thus the necessary and attainable information order in this decoder class is \(\Theta(\log R)\).
+
+Acquiring that record has a different cost. For deterministic adaptive queries supported on at most a fixed number of physical vertices, an expected \(o(|W_R|)\) queries leaves reconstruction error tending to one, even after arbitrary deterministic compression. Vanishing compressed error requires all but \(o_{\mathbb P}(R^2)\) collar edges to meet the queried vertex set. Reading three replica bond products per edge computes the exact energy in \(3|W_R|\) queries; single-vertex raw-spin queries give at most \(6|W_R|\). The matching acquisition order is \(\Theta(R^3)\). These statements do not cover arbitrary reconstruction kernels or discarded policy randomness. The parity-measurable observed source score remains, so exact augmented reconstruction does not settle the leading thermal cancellation.
+
 ### Critical neutral-root comparison
 
 The [neutral-root theorem](../work/neutral-root-deletion.md) factors the original charged collision component from every disjoint vacuum root union. If \(B\) is a fixed finite root set, \(\mu_{c,B}\) is the actual uncolored two-vacuum-current root-component law, and \(F\) is the original complete record's finite queried edge set, it constructs the common submeasure
@@ -2276,6 +2284,58 @@ The high induced-defect sector satisfies
 
 This positive selected certificate differs from the signed coarse-cluster contribution controlled above. Its squared query-bias budget \(\mathcal J=\mathbb E^A\sum_t\alpha_t^2\) is of order \(\log R\) for the original separated sources. With query-time law \(\Pi\) weighted by \(\alpha_t^2/\mathcal J\), the identity \(\delta=(\mathcal J/q_{34})\mathbb E_\Pi(d_t/\alpha_t)\) isolates the remaining target: a lower bound of order \(q_{34}/\log R\) for that average. No such bound is proved, and all drift vanishes after source certification.
 
+### Legal-query arm response
+
+The [conditional arm theorem](../work/legal-query-arm-response.md) splits allocation-query response into nonnegative allocation transport, FK marginal change, and connection through an inserted star. Its full-star contact kernel \(\mathcal K_t\) gives \(d_t\ge a_\beta^6\mathcal K_t\), where \(a_\beta=(1+e^{-4\beta})/2\). At an eligible plus-edge query, the exact original closed-child likelihood is \((1+k)/(1+\bar k)\), so \(d_t=-\operatorname{Cov}(g,k)/(1+\bar k)\).
+
+One history-selected unobserved pivot and four distinct neighboring connectors give an actual isolated-minus four-arm event. Writing \(\theta_t\) for its original closed-child probability conditional on no alternate plus route, the source-bias comparison yields
+
+\[
+\alpha_td_t\ge \frac{c_\beta\alpha_t^2}{1-p_t}\theta_t,\qquad
+c_\beta=\frac14\left(\frac{\tanh^2(2\beta)}{1+\tanh^2(2\beta)}\right)^2.
+\]
+
+Consequently the original deficit is at least \((\mathcal J/q_{34})\min\{a_\beta^6,c_\beta\}\mathbb E_\Pi Z_t\), where \(Z_t\) uses the allocation contact kernel or chosen edge-arm probability. All marks, both pair normalizers, and the actual squared-bias law \(\Pi\) remain. A finite maximum over pivot choices is allowed; an unweighted sum is not proved. The missing estimate is a lower arm average of order \(q_{34}/\log R\).
+
+### Spatial source-query information
+
+The [spatial theorem](../work/source-query-spatial-spread.md) fixes one radial legal policy that exposes every allocation and internal plus edge in each ball before finishing the phase. Strong ordering of full legal histories compares its posterior with the all-plus/all-open history. That history has the ordinary original-coupling pinned magnetization; a current-pairing pinning bound and the critical infrared estimate give \(a_{N_r}\le Cr^2/R\).
+
+For the original support geometry with first-pair \(\ell^1\) separation at least \(\rho R\) and union diameter \(O(R)\), restarting the source-information identity after that complete phase gives, for \(1\le r\le\rho R/6\) and the same actual query measure at every radius,
+
+\[
+\Pi_R(\operatorname{rad}>r)
+\ge\frac{\varkappa_c[\log(R/(Cr^2))]_+}{\log R+C'},
+\qquad
+\liminf_{R\to\infty}\Pi_R(\operatorname{rad}>\lfloor R^a\rfloor)
+\ge\varkappa_c(1-2a),\quad 0<a<\tfrac12.
+\]
+
+The radius of a bond is the maximum of its endpoint distances from the first mark. No finite mean exploration time is needed. This is a statement for one policy under the original first-pair source law; it supplies neither partner response nor a positive fraction at radius proportional to \(R\).
+
+### Two-source exploration entropy
+
+The [coexistence theorem](../work/two-source-exploration-entropy.md) proves association under legal histories containing both colors, coded in the order \((\eta,\omega^+,1-\omega^-)\). At a common history let \(\alpha_t^A=p_t^A-p_t\ge0\), \(\alpha_t^B=p_t-p_t^B\ge0\), and
+\(z_t=1-\alpha_t^A\alpha_t^B/[p_t(1-p_t)]\). The normalized product predictor uses the two source predictions divided by the original prediction and by \(z_t\). Its explicit initial mark law is the product of the two original pair-source mark marginals.
+
+For the actual coexistence transcript law \(\mathbb P^\cap\), the shared prediction law \(\mathbb Q\), and the original \(\delta=1-q_\cap/(q_{12}q_{34})<1\), the following density formula holds on ordinary completed coexistence transcripts. Its derivative is zero on the cemetery and nonterminating outcomes. The total-variation bound is on the full transcript space.
+
+\[
+\frac{d\mathbb P^\cap}{d\mathbb Q}
+=\frac{\prod_{t<T}z_t}{1-\delta},\qquad
+\operatorname{TV}(\mathbb P^\cap,\mathbb Q)\le\delta,
+\]
+\[
+-\log(1-\delta)
+=D(\mathbb P^\cap\Vert\mathbb Q)
++\mathbb E^\cap\sum_{t<T}[-\log z_t]
+\ge4\mathbb E^\cap\sum_{t<T}\alpha_t^A\alpha_t^B.
+\]
+
+The comparison retains cemetery and nontermination mass and is explicitly on complete transcripts. It does not replace the colors by independent clusters. The exact mark/query entropy decomposition and a variational bound show \(J_A,J_B\asymp\log R\) under coexistence whenever \(\delta\le\delta_*<1\). Thus their normalized mutual response is at most \(C[-\log(1-\delta)]/\log R\).
+
+Under the same fixed bound \(\delta\le\delta_*<1\), with both original source pairs separated on scale \(R\), one observed fair choice of color-first radial order gives both exterior self-bias fractions at least \(\varkappa_c(1-2a)/12\) in the lower limit beyond \(R^a\), for each \(0<a<1/2\). At \(r_R=\lfloor\rho R/6\rfloor\), each unnormalized exterior budget is at least \(\frac12\varkappa_c[\log(1/m_c(r_R-1))+\log(1-\delta)]_+\to\infty\), using only critical plus-boundary magnetization \(m_c(r)\downarrow0\). No decay rate or positive normalized macroscopic fraction follows. A positive lower bound on simultaneous response at the same queries remains missing.
+
 ### Homogeneous physical-spin strip
 
 The [physical-color theorem](../work/homogeneous-physical-color-transport.md) lifts ordered allocations to the complete physical spins. A majority choice for each enlarged color cluster's sign preserves both exact spin marginals; its cost is paid by mergers of old observed components. In a finite folded model, if \(M_i(a,b)=\mathbb E_i\sigma_a\tau_b\) and \(D\) observes both spins, the resulting expected Hamming cost is at most \(\tfrac12\sum_{a,b\in D}(M_1-M_0)(a,b)\). Finite energy gives Jeffreys divergence at most \(12\beta_c\sum_{a,b\in D}(M_1-M_0)(a,b)\).
@@ -2311,6 +2371,59 @@ If \(\mathbf t^{(N)}\) truncates an arbitrary admissible profile to \(|z|\le N\)
 \]
 
 uniformly over those profiles. Signed nonedge energy comparison supplies a uniform \(O(N^{-1})\) correlation increment; splitting the weighted sum by a stronger weight's level sets gives the logarithmic rate. The theorem uses the actual normalized physical laws without a noise channel or allocation quotient. It does not prove a finite unweighted disagreement count, absolute continuity, complete-plane likelihood bounds, or unweighted relative entropy.
+
+### Root information and pair response
+
+The [root-information theorem](../work/majority-root-quadratic-information-obstruction.md) identifies the exact likelihood for nested fair-root partitions, its annealed posterior correction, and its entropy bound by lost roots. A normalized rare-merger construction has squared unordered-pair response budget two, uniform one-spin odds, FKG, and mutually singular complete laws. A physical embedding admits one equal-allocation coupling of finite cost for every logarithmic weight used above. Its interactions are artificial equality hyperedges; its conditional colors are not the actual independent free pair-Ising laws, and its positive fourth cumulant violates the pair-Ising sign.
+
+For actual finite zero-field ferromagnetic pair-Ising laws with ordered couplings and incident-coupling sum at most \(B\), the separate positive result is
+
+\[
+D(P\Vert Q)+D(Q\Vert P)
+\le\cosh^2B\sum_{\text{changed interaction edges }e}(\Delta G_e)^2.
+\]
+
+This is a full-graph estimate. Marginalization does not replace its edge sum by responses only among remote observed-plane labels. The counterexample rules out an inference from the listed weaker properties alone; complete-plane entropy and absolute continuity in the target model remain open.
+
+### All-order even correlation increment
+
+The [Wick-increment theorem](../work/wick-increment-comparison.md) proves that the pairing remainder \(D_J(A)=W_J(A)-G_J(A)\) is nonnegative and coupling-monotone for every even labeled list \(A\) in a zero-field ferromagnetic pair-Ising model. Here \(G_J\) is the actual spin moment and \(W_J\) its Gaussian pairing polynomial. For two ordered coupling fields,
+
+\[
+0\le\Delta G(A)\le\Delta W(A)
+\le\sum_{\{i,j\}\subset A}\Delta g(i,j)\,
+W_{J^1}(A\setminus\{i,j\}).
+\]
+
+A residue-class filter sums normalized two-replica clock characters over sign masks of cardinality \(m-2\) modulo four, where \(|A|=2m\). Its exact coefficient \(2^{m-1}-1\) and a labeled-matching count express \(D_J(A)\) as a positive combination of those monotone characters and lower-order remainders. This proves the induction with coefficient one, including repeated physical labels. It is not a higher-Ursell sign theorem.
+
+The bound applies to finite observed marginals and finite nested free color domains. For ordered fields \(0\le J^0\le J^1\le\beta_c\), it passes to the actual canonical states at each fixed observed list. Averaging random-domain versions still retains conditional products; the theorem does not insert annealed physical propagators into them or apply ordered ferromagnetic comparison directly to signed endpoints.
+
+Walsh expansion gives a finite total-variation estimate, but the actual relative likelihood retains its correlated reference density. In an explicit sequence of \(n\) independent ferromagnetic pairs with correlations \(t\) and \(t+1/n\), the squared pair increment budget is \(1/n\) and the actual Jeffreys divergence tends to zero, while the exact density-difference norm relative to independent fair spins grows exponentially. The theorem closes the higher-correlation increment step; controlling the correctly normalized plane likelihood remains open.
+
+### AS component and relative-strength boundary
+
+The [AS transfer boundary](../work/as-source-law-transfer-boundary.md) keeps the peer's actual pair-plus-vacuum law \(\mathcal Q_R\), Gaussian weights \(w\), operator \(K_R\), and mass \(M_R=q(C)\). Its Laplace transform is \(L_R\), and \(H_R\) is the corresponding linear-prediction resolvent. With \(A_i=\sup_x h_{i,R}(x)/w_x\), the conditioning cost \(\mathfrak B_R=2A_1A_2VC_{34}/D_h\) validly controls an augmented first-pair component and a deficit-loss-tilted pair component. Neither is the original collision component \(K\).
+
+Induced four-arm tree atoms \(T_R\) in the unchanged critical lattice, with tips in any four original positive profile patches, satisfy
+
+\[
+\frac{\rho_h(K=T_R)}
+{\mathfrak B_R\mathcal Q_R(C=T_R)}
+\ge cR^{-8}(\coth\beta_c)^{cR}\longrightarrow\infty.
+\]
+
+The same positive finite-hole partition factor cancels from both actual component probabilities. Thus even a fixed multiple of that cost fails as blanket law domination; a particular observable comparison is not excluded.
+
+At every fixed scale the mass has a finite inverse first moment, while sublattice conditional variance proves \(\ker K_R=\{0\}\). With the peer's calibration \(r_R=V/(\lambda W)\), this gives
+
+\[
+\lim_{t\to\infty}t[H_R(t)-L_R(t)]
+=\sup_{t>0}t[H_R(t)-L_R(t)]
+=1/r_R\ge1.
+\]
+
+The peer's exact identity \(H_R-L_R=\Delta_R+\mathcal E_R\) transfers this to its actual nonnegative prediction gap. It is consistent with the peer's Binder-zero conditional, uniform absolute all-strength theorem, and excludes an unrestricted vanishing \(t\)-relative strengthening. It neither lowers either summand separately nor supplies the original thermal stopping-entropy upper bound.
 
 ## Excluded shortcut
 
@@ -2498,6 +2611,13 @@ The finite deformation formula in the bridge note does recover a true lattice \(
 | Normalization-paid rung response and improved signed-sector bound | [Nonparticipating proof and canonical review](../msg/cluster-rung-compensation-review.md), preserving partner-independent selection, both normalizers, and the extra geometry for the relative power-five bound |
 | Positive source-cluster drift and bounded half-deficit capture | [Nonparticipating proof and canonical review](../msg/source-cluster-exploration-drift-review.md), including primary legal-history scope, predictable crossing, logarithmic query budget, and the open partner-response lower bound |
 | Weighted complete-plane coupling and uniform finite-source rate | [Nonparticipating proof and canonical review](../msg/weighted-whole-plane-transport-review.md), including exact physical marginals, infinite total weight, measurable observables, and the absence of an unweighted entropy conclusion |
+| Physical energy record, information order, and local acquisition | [Nonparticipating complete proof and canonical review](../msg/parity-energy-record-reconstruction-review.md), including anti-concentration, adaptive compression, untouched-edge coverage, and the specified decoder class |
+| Legal-query contact and four-arm response | [Nonparticipating complete proof and canonical review](../msg/legal-query-arm-response-review.md), including original child laws, source-bias cancellation, one-pivot scope, and actual query weighting |
+| Spatial source-query bias | [Nonparticipating complete proof and canonical review](../msg/source-query-spatial-spread-review.md), including the stronger primary history comparison, one radial policy, exact query indices, and fixed-exponent scope |
+| Two-source prediction and coexistence information | [Nonparticipating complete proof and canonical review](../msg/two-source-exploration-entropy-review.md), retaining original marks, shared histories, transcript comparison, and distinct self-budget and overlap conclusions |
+| Root-information obstruction and pair-Ising boundary | [Nonparticipating complete proof and canonical review](../msg/majority-root-quadratic-information-obstruction-review.md), including the artificial hyperedge scope and positive ordered full-graph comparison |
+| All-order actual even correlation increments | [Nonparticipating complete proof and canonical review](../msg/wick-increment-comparison-review.md), including arbitrary clock charges, residue coefficients, repeated labels, fixed-list limits, and the correlated-reference denominator |
+| Actual critical AS law-transfer and relative-strength boundary | [Nonparticipating complete proof and canonical review](../msg/as-source-law-transfer-boundary-review.md), including both actual component normalizers, arbitrary profile patches, and the fixed-scale relative supremum |
 
 The [exact enumeration](../script/exact_check.py) and its [result](../work/exact-check.json) check 32,768 full moment-comparison chains and 128 FK partition identities across all 32 gauge classes of the cube at four rational values of \(\tanh K\). They also check the frustrated-square formulas. Arithmetic is exact; displayed decimal temperatures are not asserted to equal \(\beta_c\). The closed-loop certificate separately verifies its integer polynomial identities and rational sign bounds. These computations verify finite algebra, not the continuum or thermodynamic theorem. Already passed checks were not rerun without a new concern.
 
@@ -2511,9 +2631,9 @@ The positive parity representation has full source support, an exact decompositi
 
 The exact isolated tree ensemble retains its exponential cap, but the full-kernel charged-leg certificate captures a polynomial amount and fraction of the integrated response on the original staircase. Its critical spatial sum is now exactly an actual sourced-current support-bridge expectation, with a quantitative outer-box approximation. A source path need not retain a bridge in the union support, and a finite critical-coupling cubic cut excludes coefficient-one cooling transport from those structural assumptions alone. The separate reflected theorem now gives an original critical bridge lower bound \(cR^{-8}\) and tangent response \(cR^{-27}\). Improving this vanishing floor to control a continuum amplitude remains open. Connected compulsory blocks still have an exponentially weak certificate. Initial-cooling deficit-ratio stability still requires \(u_RR^2\log R\to0\), while the prescribed \(\tau_R\ge c/R\) remains outside that regime; cooled entropy retains its \(O(R)\) fan cap.
 
-Implicit cluster aggregation now goes beyond the explicit transcript budget: all complete induced domains of branch-plus-cycle density at most \(1/4096\) contribute an exponentially vanishing fraction of the actual deficit. Critical nonpercolation identifies the full source-cluster law and removes outer-boundary escape. The actual cluster has density above that threshold with exponentially high probability. The normalization-paid rung estimate controls the sparse signed sector more sharply. The legal exploration gives a bounded positive certificate on the high-defect sector that captures at least one half of the actual deficit up to an exponentially small relative error. Its remaining quantitative target is a lower bound for the partner posterior drop relative to source-query bias, while that query still has source uncertainty. Source-only conditioning and inverse squared-overlap replacement retain their separate finite-graph obstructions.
+Implicit cluster aggregation now goes beyond the explicit transcript budget: all complete induced domains of branch-plus-cycle density at most \(1/4096\) contribute an exponentially vanishing fraction of the actual deficit. Critical nonpercolation identifies the full source-cluster law and removes outer-boundary escape. The actual cluster has density above that threshold with exponentially high probability. The normalization-paid rung estimate controls the sparse signed sector more sharply. The legal exploration gives a bounded positive certificate on the high-defect sector that captures at least one half of the actual deficit up to an exponentially small relative error. The new arm comparison specifies a sufficient contact-frequency target under the actual squared-bias law. The shared prediction process gives a second target through mutual source response under actual coexistence. Spatial self-bias is now spread over power scales and has unnormalized macroscopic exterior divergence, but neither statement bounds the required arm frequency or same-query overlap from below. Source-only conditioning and inverse squared-overlap replacement retain their separate finite-graph obstructions.
 
-The higher-replica remainder has every moment and actual positive-source transport of order \(R^{3/2}\log^2R\) on the critical window. Its exact compensation identifies the mean kernel with a negative pair-covariance term up to that smaller error. Tree positivity and the positive four-cycle calibration do not extend to all graphs: an off-diagonal conditional covariance is negative in the strongly coupled noncubic example even after separating all four marks. The original critical cubic sign remains open. The quantitative comparison between the leading full-source energy shift and pair-covariance term is still missing. Recovery from complete discrete parity covers the actual positive source lift on the weak initial interval \(\varepsilon R^{-2}\), with logarithmic source-ceiling cost. The conditional information floor now proves that the fixed critical kernel has reconstruction error tending to one at the original staircase endpoint, with both reconstruction KL divergences at least \(cR\). Other adaptive kernels remain outside this obstruction. The vacuum site's Gaussian contact limit does not determine the original spin-field limit.
+The higher-replica remainder has every moment and actual positive-source transport of order \(R^{3/2}\log^2R\) on the critical window. Its exact compensation identifies the mean kernel with a negative pair-covariance term up to that smaller error. Tree positivity and the positive four-cycle calibration do not extend to all graphs: an off-diagonal conditional covariance is negative in the strongly coupled noncubic example even after separating all four marks. The original critical cubic sign remains open. The quantitative comparison between the leading full-source energy shift and pair-covariance term is still missing. Parity-only recovery through the critical kernel succeeds on the weak initial interval and fails at the original staircase endpoint. Adding the physical energy record now gives exact recovery throughout that staircase, with optimal logarithmic retained information and volume-order deterministic local acquisition in the specified decoder class. The observed source score survives this reconstruction, so the leading thermal cancellation remains open. The vacuum site's Gaussian contact limit does not determine the original spin-field limit.
 
 The exact contact subtraction has a compact family of noncontact kernels. A full limit remains equivalent to the unproved existence of \(\lim_n n^2C(n)\), and that limit can be zero. The fused replica finite part retains the same criterion. The junction half-diagonal now has an absolute truncation bound \(O((L+k)^{-1})\), and the corresponding finite covariance approximates the native covariance within a distant profile deficit. Reaching little-o inverse-square error by this bound still requires \(L/k^2\to\infty\), leaving a growing junction covariance to control. The complete-plane longitudinal modulus and compact covariance-difference form supply no missing spectral sign or endpoint moment. Junction discrimination retains the exact affinity and its unknown boundary factor.
 
@@ -2523,8 +2643,8 @@ Relative geometric costs have canonical limits without positive individual overl
 
 The weighted exploration transfer removes the multiplicative logarithmic loss from the original mixed-profile odd contact estimate. In the unchanged source-excluding thermal shell enlarged by \(O(\log R)\), total-odd occupation exceeds \(c\log R/\tau_R\) with probability \(1-O(R^{-2})\). It can include attached vacuum odd components. The even-component cardinality estimate still controls every even bridge at logarithmic scale, but neither result controls the number or macroscopic organization of long odd chains, compares the new contact scale with \(R\), or proves source-scale tightness. Positive-packet ceilings retain their particular mechanism scope.
 
-For physical shape response, fixed-strength transport reaches reflected near-linear profiles in probability and polynomial profiles in each fixed moment under the stated thresholds, with both actual plane laws and entropy directions retained. A single subexponential profile supports every fixed moment, without a likelihood power-moment conclusion. The stronger earlier Rényi theorem retains its stronger spacing condition. The separate physical-color coupling now gives homogeneous fixed-strength entropy \(O_R(\log(L+1))\) for full observed spin strips, uniformly also for finite source profiles. A weighted coupling now covers the complete physical plane with positive weights of infinite total mass, and finite-source laws converge at a uniform logarithmic weighted-transport rate. Complete-plane absolute continuity, logarithmic unweighted reverse entropy, and positive complete-plane overlap still require further control.
+For physical shape response, fixed-strength transport reaches reflected near-linear profiles in probability and polynomial profiles in each fixed moment under the stated thresholds, with both actual plane laws and entropy directions retained. A single subexponential profile supports every fixed moment, without a likelihood power-moment conclusion. The stronger earlier Rényi theorem retains its stronger spacing condition. The separate physical-color coupling gives homogeneous fixed-strength entropy \(O_R(\log(L+1))\) for full observed spin strips, uniformly also for finite source profiles. A weighted coupling covers the complete physical plane with positive weights of infinite total mass, and finite-source laws converge at a uniform logarithmic weighted-transport rate. The root-information counterexample shows why squared pair increments and finite weighted coupling costs alone do not settle information; it explicitly lacks the actual pair-Ising color structure. Complete-plane absolute continuity, logarithmic unweighted reverse entropy, and positive complete-plane overlap still require further control.
 
-The peer weighted-exploration input retains its finite arbitrary-target conditional scope; no same-profile susceptibility theorem was transferred. The spatial prediction, thermal modulus, and local cooling estimate use the separately credited reflected spin screen in its unconditional critical one-spin scope. Accepted fixed-source current reconstruction is credited in the actual current and neutral-root upgrades. The full-plane interface audit keeps homogeneous reflection, paired observation, signed twists, and weighted vacancy laws distinct. Signed pinning uses GHS only in a positive reference. All original profiles, windows, and staircases remain unchanged. Individual notes distinguish nonparticipating proof reviews from contributor correspondence checks. Earlier integration reviews, including the [critical cluster and source review](../msg/critical-cluster-source-integration-review.md), retain their historical batch scope. The new [endpoint and positive exploration integration review](../msg/endpoint-positive-exploration-integration-review.md) audits this continuation's navigation and unchanged completion scope.
+The peer weighted-exploration input retains its finite arbitrary-target conditional scope; no same-profile susceptibility theorem was transferred. The AS audit credits the peer's actual component law and absolute all-strength conclusion, while excluding the proposed blanket collision-law transfer and unrestricted vanishing relative gap. It leaves a comparison for the specific original cost or a specified finite strength window open. The spatial prediction, thermal modulus, and local cooling estimate use the separately credited reflected spin screen in its unconditional critical one-spin scope. Accepted fixed-source current reconstruction is credited in the actual current and neutral-root upgrades. The full-plane interface audit keeps homogeneous reflection, paired observation, signed twists, and weighted vacancy laws distinct. Signed pinning uses GHS only in a positive reference. All original profiles, windows, and staircases remain unchanged. Individual notes distinguish nonparticipating proof reviews from contributor correspondence checks. The [query-information integration review](../msg/query-information-integration-review.md) audits this continuation's navigation and unchanged completion scope; the [endpoint and positive exploration review](../msg/endpoint-positive-exploration-integration-review.md) and earlier reviews retain their historical batch scope.
 
-Full-mesh bulk convergence, every Schwartz moment, the existential pure-power normalization, a positive non-Gaussian amplitude, and full Möbius covariance remain unchanged completion requirements. The active research goal remains open.
+Full-mesh bulk convergence, every Schwartz moment, the existential pure-power normalization, a positive non-Gaussian amplitude, and full Möbius covariance remain unchanged completion requirements. The full research goal remains unresolved. On 2026-10-09, Owner requested a pause after this batch is committed and all subagents have stopped.

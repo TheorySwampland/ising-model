@@ -2,7 +2,7 @@
 
 Date: 2026-10-08. Starting repository revision: `220b5e1`. The unit's `ENTRY.md`, `input/README.md`, and complete `input/problem.md` have been read. The full bulk proposition remains the target; starting the unit is not a substitute for solving that proposition.
 
-This record preserves successive research decisions. Statements of what remained open at an earlier stage are superseded by the later continuation sections and the current [status](../output/status.md). The latest results prove a polynomial critical bridge floor in the original collar, a conditional parity information floor excluding fixed-critical-kernel reconstruction at the prescribed staircase, and a bounded positive source-cluster exploration certificate. The exact boundary normalizer yields sharper sparse signed-sector control. On the defect side, a coupling of the complete physical plane has finite cost for weights of infinite total mass and a uniform finite-source rate. A nonvanishing normalized bulk amplitude, the needed query-response and compensation estimates, complete-plane absolute continuity and unweighted entropy, and the full original proposition remain unresolved.
+This record preserves successive research decisions. Statements of what remained open at an earlier stage are superseded by the later continuation sections and the current [status](../output/status.md). The latest continuation adds exact source reconstruction with a physical energy record, optimal information and deterministic local-acquisition orders within its decoder class, actual query-arm and spatial bounds, a shared two-source prediction law with exact entropy control, and all-order moment-increment comparison for ordered ferromagnetic pair-Ising laws. The root-information and AS boundary results identify limits of the proposed information and component-law transfers. A nonvanishing normalized bulk amplitude, the required arm-frequency or mutual-response lower bound, the thermal compensation estimate, complete-plane absolute continuity and unweighted entropy, and the full original proposition remain unresolved.
 
 ## First question
 
@@ -1356,12 +1356,65 @@ The [complete-plane theorem](../work/weighted-whole-plane-transport.md) extends 
 
 Truncating any admissible row profile to \(|z|\le N\), including the homogeneous unit-strength profile, gives weighted transport error at most \(C[\log(2+N)]^{-\eta}\) for every \(0<\eta<p-1\), uniformly in the profile. All physical spins and their exact normalized laws remain. This does not establish absolute continuity, a finite unweighted disagreement count, or complete-plane unweighted entropy. The [nonparticipating proof and transfer review](weighted-whole-plane-transport-review.md) passed after adding measurability to the test-function corollary; the batch is committed at `7bbb5bc`.
 
+## Physical energy record continuation
+
+The [energy-record theorem](../work/parity-energy-record-reconstruction.md), committed at 2041fbb, repairs reconstruction of the original source lift throughout its prescribed cooling interval. Given complete parity and total four-copy collar energy, the cooling tilt is constant on each fiber, so one critical conditional kernel is exact. Quantization gives uniform KL, total-variation, and normalized-coordinate Fisher bounds.
+
+Conditional energy anti-concentration proves that vanishing-error deterministic records require at least \((1/2-o(1))\log R-O(1)\) additional nats. Exact energy uses at most \(3\log R+O(1)\). Acquiring a sufficient record by deterministic adaptive queries with bounded physical support has order \(R^3\), even after compression; expected subvolume acquisition leaves error tending to one. The observed source score remains and the leading thermal cancellation is still unestimated. The [fresh complete and canonical review](parity-energy-record-reconstruction-review.md) includes the single-vertex acquisition clarification.
+
+## Query response and spatial continuation
+
+The [arm-response theorem](../work/legal-query-arm-response.md) and [spatial theorem](../work/source-query-spatial-spread.md), committed together at b13b82d, retain the actual squared-bias source law. An allocation-star kernel or one history-selected four-arm event lower-bounds partner response. At eligible edge queries, the no-alternate-route factor also bounds source bias and cancels to give \(\alpha_td_t\ge c_\beta\alpha_t^2\theta_t/(1-p_t)\). The required arm-frequency lower bound is not yet proved.
+
+For one radial policy, the maximal legal interior history reduces to ordinary pinned magnetization at the original coupling. The posterior bound \(a_{N_r}\le Cr^2/R\) and restarted entropy imply a positive limiting fraction of the same query measure beyond \(R^a\), for every fixed \(0<a<1/2\). This does not identify an arbitrary first exit with the final interior query or supply partner response. The separate [arm](legal-query-arm-response-review.md) and [spatial](source-query-spatial-spread-review.md) nonparticipant reviews passed the full proofs and exact canonical pointers.
+
+## Coexistence information continuation
+
+The [two-source theorem](../work/two-source-exploration-entropy.md) proves the necessary two-color legal-history association and constructs a shared product predictor from the original source posteriors. Its explicitly normalized transcript law \(\mathbb Q\) obeys
+
+\[
+\operatorname{TV}(\mathbb P^\cap,\mathbb Q)\le\delta,\qquad
+-\log(1-\delta)
+=D(\mathbb P^\cap\Vert\mathbb Q)
++\mathbb E^\cap\sum_t[-\log z_t]
+\ge4\mathbb E^\cap\sum_t\alpha_t^A\alpha_t^B.
+\]
+
+The initial mark law, cemetery outcome, and possible nontermination are retained. The prediction uses one shared history, not independently sampled source clusters. Both squared self-bias budgets remain of order \(\log R\) when \(\delta\le\delta_*<1\). A stopped variational bound transfers the pointwise spatial cap to coexistence: one observed fair color-order policy gives positive exterior fractions on every fixed power scale below \(R^{1/2}\). Critical boundary magnetization also gives divergence of both unnormalized budgets outside balls of radius proportional to \(R\), without a rate or positive normalized fraction there.
+
+The remaining geometric input is a lower bound for the simultaneous opposite-source response at the same queries. Two separate large budgets do not supply it. The [complete independent review](two-source-exploration-entropy-review.md) records the exact transcript and conditioning scope.
+
+## Root-information continuation
+
+The [root-information theorem](../work/majority-root-quadratic-information-obstruction.md), committed at b7bfc28, derives the exact quenched and annealed fair-root likelihoods. A rare coherent-merger example has finite squared pair increments, FKG, uniform finite energy, and finite costs for all the accepted logarithmic weights, yet singular complete laws. Its equality hyperedges lack the actual independent pair-Ising color structure and violate the ferromagnetic fourth-cumulant sign.
+
+For finite ordered ferromagnetic pair-Ising laws, the same note proves the full-graph quadratic entropy bound \(\operatorname{Jeffreys}\le\cosh^2B\sum_{\mathrm{changed}\ e}(\Delta G_e)^2\). The sum cannot be replaced by remote observed-plane pairs merely by marginalization. The [independent proof and canonical review](majority-root-quadratic-information-obstruction-review.md) retains this distinction; actual complete-plane entropy and absolute continuity remain open.
+
+## Even correlation increment continuation
+
+The [all-order Wick-increment theorem](../work/wick-increment-comparison.md) resolves the higher-correlation step for actual ordered ferromagnetic pair-Ising laws:
+
+\[
+0\le\Delta G(A)\le\Delta W(A)
+\le\sum_{\{i,j\}\subset A}\Delta g(i,j)W_1(A\setminus\{i,j\}).
+\]
+
+The normalized clock character filter and labeled-matching identity give a positive monotone recursion for \(W_J(A)-G_J(A)\), with exact coefficient \(2^{m-1}-1\). Repeated physical labels, finite observed marginals, finite nested free color domains, and fixed-list critically dominated limits are covered. No general higher-Ursell theorem is assumed.
+
+The remaining likelihood step retains the actual correlated reference density. Even for independent ferromagnetic pairs, its omission can turn vanishing true relative entropy into an exponentially growing uniform-reference norm. Conditional random-domain averages also retain their conditional propagator products. The [complete independent review](wick-increment-comparison-review.md) keeps these limits separate from the proved moment comparison.
+
+## AS transfer continuation
+
+The [source-law boundary](../work/as-source-law-transfer-boundary.md) credits the peer's all-strength theorem with its actual pair-plus-vacuum law and exact normalization. The valid conditioning cost \(\mathfrak B_R\) covers an augmented first-pair component and a deficit-loss tilt. It fails as blanket domination of the original collision component: actual critical induced-tree atoms in the four original profile patches give a ratio at least \(cR^{-8}(\coth\beta_c)^{cR}\).
+
+At every fixed \(R\), finite inverse mass and injectivity of the weighted covariance operator give \(\lim_{t\to\infty}t(H_R-L_R)=\sup_{t>0}t(H_R-L_R)=1/r_R\ge1\). This excludes an unrestricted vanishing relative strengthening of the peer's conditional absolute result. Specific-observable transfers and declared finite strength windows remain possible; no original stopping-entropy upper fraction follows. The [independent review](as-source-law-transfer-boundary-review.md) records the actual critical atom, normalizer, and spectral scopes.
+
 ## Next research input
 
-For the bulk, the polynomial bridge floor closes the previous polynomial endpoint question but still vanishes at large scale. The positive exploration identifies a more precise candidate for macroscopic control: partner response on queries that retain source uncertainty, averaged with the actual squared-bias law. High induced-defect geometry alone does not supply that bound. Separately, the cavity refinement leaves a clipped interaction term needing a useful upper fraction of actual entropy, and positive-time neutral-root comparison must keep the baseline record law honest. No profile, critical law, or prescribed staircase has been replaced.
+For the bulk, the polynomial bridge floor still vanishes at large scale. The new arm and shared-prediction certificates specify two geometric targets: a sufficient arm frequency under the actual squared-bias law, or a positive mutual-response budget before certification. Spatial self-information now extends to power scales and has unnormalized macroscopic divergence, but does not supply that overlap. Separately, the cavity refinement leaves a clipped interaction term needing a useful upper fraction of actual entropy. The AS boundary excludes the proposed blanket component-law and unrestricted relative-strength transfers while retaining more specific possible estimates. No profile, critical law, or prescribed staircase has been replaced.
 
-The parity route retains its global \(\ell^3\) response budget and actual-source \(\ell^2\) compensated-kernel budget. The leading energy shift and pair-covariance term still need quantitative comparison. Tree and cycle positivity do not settle the original critical source's remainder sign. Common-kernel recovery holds on the weak original initial interval, but the conditional information floor excludes the fixed critical physical kernel at the prescribed staircase. A useful adaptive reconstruction and extraction of the original spin fourth amplitude remain open.
+The parity route retains its global \(\ell^3\) response budget and actual-source \(\ell^2\) compensated-kernel budget. The leading energy shift and pair-covariance term still need quantitative comparison. Tree and cycle positivity do not settle the original critical source's remainder sign. Parity alone fails for the fixed critical decoder at the prescribed staircase; the additional physical energy record now gives exact recovery there with optimal logarithmic retained information and volume-order local acquisition. That reconstruction does not estimate the observed source score or extract the original spin fourth amplitude.
 
 For the defect, fixed-strength susceptibility transport reaches near-linear reflected profiles in probability and polynomial profiles in each fixed moment under their respective hypotheses. A single subexponential profile supports every fixed order. The new weighted physical-spin coupling covers the complete plane and quantifies finite-source convergence; absolute continuity and unweighted entropy need additional control. Longitudinal localization retains a growing junction covariance before the native inverse-square tail can be identified. Extreme hole fugacity recovers interval normalization without deciding its large-length cost. The native second inverse-gap endpoint, logarithmic complete-plane endpoint entropy and ribbon tension, shape Ward identification, fourth pressure differentiability, and a renormalized dense continuum theory remain open.
 
-The [endpoint and positive exploration integration review](endpoint-positive-exploration-integration-review.md) audits this continuation's navigation and scope. Earlier integration reviews, including the [critical cluster and source review](critical-cluster-source-integration-review.md), retain their historical batch scope. Promotion and navigation did not rerun old calculations or completed proofs. Full-mesh bulk convergence, every Schwartz moment, the existential pure-power normalization, non-Gaussianity, and full Möbius covariance remain the unchanged completion requirements. The complete research goal remains active.
+The [query-information integration review](query-information-integration-review.md) audits this continuation's navigation and scope. Earlier integration reviews, including the [endpoint and positive exploration review](endpoint-positive-exploration-integration-review.md) and [critical cluster and source review](critical-cluster-source-integration-review.md), retain their historical batch scope. Promotion and navigation did not rerun old calculations or completed proofs. Full-mesh bulk convergence, every Schwartz moment, the existential pure-power normalization, non-Gaussianity, and full Möbius covariance remain the unchanged completion requirements. The complete research goal remains unresolved. On 2026-10-09, Owner requested that this batch be committed, all subagents stopped, and the goal then paused.
