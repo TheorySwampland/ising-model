@@ -171,6 +171,8 @@ When both variances vanish, the quotient is interpreted as zero. This gives an e
 
 For bounded coefficients on an \(O(R^3)\)-edge window, the squared score error and Fisher loss are \(O(R^3)\), while the score error itself is \(O(R^{3/2})\). A relative information-loss conclusion requires \(V_d\gg\|d/m^3\|_2^2\); no such critical growth lower bound is assumed. The coefficients \(m_e\) in \(Z_d\) are the actual background means and may depend on the global background.
 
+The separate [conditional information floor](parity-conditional-information-floor.md#conditional-variance-theorem) proves \(\operatorname{Var}_{\mathbb V_J}(T_d\mid p)\ge c_*\|d\|_2^2\) almost surely, with \(c_*=e^{-88\beta_c}/18\), for each finitely supported real \(d\) and \(|J_e|\le\beta_c\). Its vacuum average therefore has the same \(\ell^2\) order as the upper bound in (8) in the positive-coupling regime used here. The pointwise lower bound also survives averaging under the unchanged original source parity law.
+
 ## A finite-cycle locality obstruction
 
 The finite representation (1) does not make the parity marginal nearest-neighbor Markov. Consider the free four-cycle \(1-2-3-4-1\) with all couplings \(J>0\), including \(J=\beta_c\). Put \(t=\tanh J\), \(D=1+t^4\), and

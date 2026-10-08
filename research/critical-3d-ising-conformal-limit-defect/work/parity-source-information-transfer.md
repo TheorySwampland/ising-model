@@ -383,6 +383,8 @@ The critical vacuum baseline is the same for every \(R\) and every choice of the
 
 The prescribed original staircase has physical endpoint at least \(c/R\), so it need not satisfy the small endpoint-kernel condition used here. No assertion of vanishing source information loss along that staircase, no improved full response order, and no lower bound for the continuum fourth amplitude follows from (25).
 
+The separate [conditional information floor](parity-conditional-information-floor.md#original-cooling-staircase) proves a complementary limitation for the unchanged original staircase: reconstruction of the original source lift through the fixed critical \(K_0\) has total-variation error at least \(1-e^{-\kappa R}\to1\), while both directed reconstruction KL divergences are at least \(cR\). More generally, vanishing total-variation error through such physical baseline kernels requires the actual coupling difference to vanish in \(\ell^2\). This does not rule out adaptive reconstruction kernels.
+
 ## Scope and provenance
 
 The new step is the quantitative composition for the actual original source family: its fixed-support Gram comparison makes both full and observed source scores legitimate, the parity-measurable source term cancels from their difference, and endpoint source ceilings combine with vacuum density transport at an optimized moment order. The proof gives both directed source information gaps and both directed reconstruction entropies without changing the source law.
