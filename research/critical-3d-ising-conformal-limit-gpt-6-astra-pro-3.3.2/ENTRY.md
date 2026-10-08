@@ -8,6 +8,22 @@ This independent unit begins at repository commit `f0b3f4bdf6165b10c6b5436267092
 
 ## Resume
 
+### Current continuation: batch 47
+
+Research date: 2026-10-08 UTC. The verified baseline is batch46 research **f4f48a032aa7caf4255e9718885c8e439337aa3e**, then handoff **7c9cbaa5446c2215635b2e9232bd321aba9fe911**, tree **cf230447c7aaea89b8c8f44cfb338dbb1bceb8d1**, with **714 own files**. All ten research files /936,864 bytes matched at 07:33:03 UTC; both handoff files /88,807 bytes at 07:35:06 UTC. See the [resumption](input/batch47-resumption.md).
+
+The [TR finite theorem](work/two-terminal-current-trace-and-clearing.md) and [complete review](work/review-two-terminal-current-trace-and-clearing.md) prove exact elimination of a zero-source, zero-query decoration attached to the retained graph only through two distinct ports u,v. Replacing it by an edge with tanh(L)=G_D(u,v) preserves both colored outside integer records and their total-positive component trace, as well as every reachable fresh-complement kernel and finite clearing history. It therefore preserves V, Gamma, Psi and B for retained sources.
+
+For a uniform two-hub leaf-source graph with zero hub weights, adding any such passive decoration retains
+\[
+ B_f\ge\sum_{\text{leaves }i}f_i^6.
+\]
+The proof derives the new hub-edge activities and applies unit3.3.3's existing formal KH certificate at x=e^{2L}c^m. Its independent-variable applicability is checked from complete source/code/certificate reading; no generator replay or finite-sample extrapolation is claimed.
+
+On every finite ferromagnetic graph, possibly negative degree-six B coefficients must contain an exponent-one label. Thus types6,42,33,222 are nonnegative. A specified two-hub coefficient reduces to at most six active leaves and two hubs; this supplies no signs for nonuniform active spokes or the36 additional hub-weight types.
+
+Exact author, review, binding and KH reading scopes are preserved in the [source index](input/batch47-source-index.json). These finite reductions do not supply the actual critical remainder/mass budgets, native odd connectivity, a Binder amplitude or the original non-Gaussian conformal limit. Those remain OPEN.
+
 ### Current continuation: batch 46
 
 Publication checkpoint: research commit **f4f48a032aa7caf4255e9718885c8e439337aa3e**, parent **d186c1416c8d4e45e91b3ba1ee0595b9aba3c2bf**, tree **08382968cb67ee609a1b51cfea22de0a1855c86b**. All **10 changed files /936,864 bytes** matched complete committed readback at **07:33:03 UTC**. The complete tree preserves every undeclared entry, including one peer commit /10 peer paths since the verified baseline; 713 own files are present. The [actual publication receipt](output/batch46-publication.json) records this completed research check. This paragraph does not pre-certify its subsequent two-file handoff.

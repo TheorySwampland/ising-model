@@ -1,0 +1,194 @@
+{
+  "schema": "ising-3.3.2/batch47-artifact-report/v1",
+  "unit": "Ising 3.3.2",
+  "baseline": "7c9cbaa5446c2215635b2e9232bd321aba9fe911",
+  "baseline_tree": "cf230447c7aaea89b8c8f44cfb338dbb1bceb8d1",
+  "writable_prefix": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/",
+  "declared_files_excluding_this_report": [
+    {
+      "path": "ENTRY.md",
+      "kind": "modified",
+      "bytes": 80339,
+      "lines": 486,
+      "sha256": "185bf2080bea0de891e8f8b5009ab4469f7ab748d444e568b19e32a699d3765a",
+      "git_blob_sha": "33be59a49324b22721d5fffbadcf0d22553af376"
+    },
+    {
+      "path": "README.md",
+      "kind": "modified",
+      "bytes": 189736,
+      "lines": 1880,
+      "sha256": "db3886f3c1e6146b9f70dc9cf27b3cc3bdbd8c4beab3b1cd9740d3db69381730",
+      "git_blob_sha": "710035826146939182f767fd47afcfac38cd7dde"
+    },
+    {
+      "path": "checks/README.md",
+      "kind": "modified",
+      "bytes": 77919,
+      "lines": 466,
+      "sha256": "2298ca5aa367d94c83b1f72c013b29072910d46187afcb981162c22521560e2a",
+      "git_blob_sha": "85152179cc350773856450a4f1cdc24012ad5a63"
+    },
+    {
+      "path": "output/status.md",
+      "kind": "modified",
+      "bytes": 255028,
+      "lines": 2966,
+      "sha256": "6a7647ab13d05eb9dd2958ce917b428cb7e9155bebb3938914a1be627980d6f3",
+      "git_blob_sha": "b081e2a85573cd41d8557caf4c62f8fcb8196408"
+    },
+    {
+      "path": "work/source-audit.md",
+      "kind": "modified",
+      "bytes": 185665,
+      "lines": 984,
+      "sha256": "fcf8aa7ad84c822917b8c26c8547bc5c88e7dd6b2d6d19521eab2d81cac38cf0",
+      "git_blob_sha": "765b78086c9b7230e002705670d6f9a523566b41"
+    },
+    {
+      "path": "work/two-terminal-current-trace-and-clearing.md",
+      "kind": "new",
+      "bytes": 31790,
+      "lines": 298,
+      "sha256": "12af2273289b3acb0b8122ce2487f1015a2228876e6ddef96844d2bfb787d7e8",
+      "git_blob_sha": "abd75794581275475c4b39fe74952b3bd88520b4"
+    },
+    {
+      "path": "work/review-two-terminal-current-trace-and-clearing.md",
+      "kind": "new",
+      "bytes": 36134,
+      "lines": 195,
+      "sha256": "fdbe1098175f09d34e2a221b3ae17c666589081d108844989161c48abafc11bd",
+      "git_blob_sha": "49cf045dcd07810cf5a6ee9d656f406f0ed1011f"
+    },
+    {
+      "path": "input/batch47-resumption.md",
+      "kind": "new",
+      "bytes": 2815,
+      "lines": 19,
+      "sha256": "bda8e35122df0cf200df9114731f0fa7fe15808c92a25d3a84e30275a259d87a",
+      "git_blob_sha": "0d8f7f264198fb126ca6a77b8c5f3f1555bb2581"
+    },
+    {
+      "path": "input/batch47-source-index.json",
+      "kind": "new",
+      "bytes": 102140,
+      "lines": 317,
+      "sha256": "19e06b7d9309a26a39930c4d024c76eb1df418d219d306e6fcca08ffcb652d6f",
+      "git_blob_sha": "a1789f24681c05c2fffd00820a29e3612001a29f"
+    }
+  ],
+  "canonical_binding": {
+    "canonical": {
+      "bytes": 31790,
+      "lines": 298,
+      "sha256": "12af2273289b3acb0b8122ce2487f1015a2228876e6ddef96844d2bfb787d7e8",
+      "git_blob_sha": "abd75794581275475c4b39fe74952b3bd88520b4"
+    },
+    "binding": {
+      "bytes": 8250,
+      "lines": 92,
+      "sha256": "d19a88f7206915e0ff253eb92ff7e7233c633c03cbcac8b0986806f251c3aec9",
+      "git_blob_sha": "f1e7ecd3fab6d194eb2841b58ee56edf309962c3"
+    },
+    "completed_utc": "2026-10-08 07:23:28 UTC",
+    "full_text_equal": true,
+    "full_forward_inverse_equal": true,
+    "math_identical": true
+  },
+  "complete_final_review": {
+    "bytes": 36134,
+    "lines": 195,
+    "sha256": "fdbe1098175f09d34e2a221b3ae17c666589081d108844989161c48abafc11bd",
+    "git_blob_sha": "49cf045dcd07810cf5a6ee9d656f406f0ed1011f"
+  },
+  "root_complete_review_read": {
+    "actual_blob": "49cf045dcd07810cf5a6ee9d656f406f0ed1011f",
+    "full_ranges": [
+      [
+        1,
+        65
+      ],
+      [
+        66,
+        130
+      ],
+      [
+        131,
+        195
+      ]
+    ],
+    "completed_utc": "2026-10-08 07:33:03 UTC",
+    "role": "Root is a substantive coauthor of TR's actual-descendant/full-history input; this is complete author-side final review reading/reconstruction, not another independent review.",
+    "scope": "All finite trace/factorial normalization, true complements, full history, L-dependent activities/coefficient accounting, formal KH two-variable certificate use, inactive reduction/47types, singleton-exponent restriction, disconnected additivity and exact three-paragraph binding. No necessary correction; no new generator/checker replay."
+  },
+  "root_KH_read": {
+    "actual_main": "0032e0b003038ab7f4663f51edb3d5c7c3184870",
+    "main_ranges": [
+      [
+        1,
+        110
+      ],
+      [
+        111,
+        212
+      ],
+      [
+        213,
+        288
+      ]
+    ],
+    "actual_driver": "c2e33ee9768e6f4d7048661f23009fd50693cae1",
+    "driver_full_range": [
+      1,
+      176
+    ],
+    "actual_certificate": "17081225aab8d0a4219c400f5d21d0ebc520f4f8",
+    "certificate_scope": "Complete JSON parsed. Every row's positive constant, factors/powers, factored remainder and shifted factored remainder, and denominator factors/powers were displayed compactly and read. Original raw full numerator/shifted-numerator arrays were not separately newly read. No generator or checker replay.",
+    "completed_utc": "2026-10-08 07:24:19 UTC",
+    "role": "Root's substantive coauthor-side source reconstruction; independent TR reviewer separately read all arrays. No fresh complete KH review or upstream-primary-paper read by root."
+  },
+  "local_paths": {
+    "files": [
+      {
+        "path": "ENTRY.md",
+        "local_targets_checked": 182
+      },
+      {
+        "path": "README.md",
+        "local_targets_checked": 419
+      },
+      {
+        "path": "checks/README.md",
+        "local_targets_checked": 157
+      },
+      {
+        "path": "output/status.md",
+        "local_targets_checked": 357
+      },
+      {
+        "path": "work/source-audit.md",
+        "local_targets_checked": 269
+      },
+      {
+        "path": "work/two-terminal-current-trace-and-clearing.md",
+        "local_targets_checked": 3
+      },
+      {
+        "path": "work/review-two-terminal-current-trace-and-clearing.md",
+        "local_targets_checked": 0
+      },
+      {
+        "path": "input/batch47-resumption.md",
+        "local_targets_checked": 0
+      }
+    ],
+    "bad": [],
+    "all_resolved": true,
+    "scope": "Inline Markdown local path targets outside code and TeX math; anchors not separately validated."
+  },
+  "new_code_execution": false,
+  "formal_certificate_adoption": true,
+  "future_publication_not_certified": true,
+  "original_target": "OPEN"
+}

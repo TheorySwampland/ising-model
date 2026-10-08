@@ -2,7 +2,63 @@
 
 This is an independent research unit for the [complete fixed-lattice target](input/problem.md), initialized on 2026-10-06. The original problem remains unresolved.
 
-## Latest research batch: residual covariance and predictable-cost fluctuations
+## Latest research batch: exact two-terminal current clearing
+
+Batch47 establishes an original-law finite reduction and a new application of the published uniform two-hub coefficient theorem. The [TR proof](work/two-terminal-current-trace-and-clearing.md) has a [complete separate review](work/review-two-terminal-current-trace-and-clearing.md). All graphs have zero field, free boundary and finite nonnegative couplings; parallel edges are kept separate where their individual counts matter.
+
+### Eliminating a passive two-terminal decoration
+
+Let a decoration D have interior vertices W and two distinct ports u,v in the retained graph. It has no other contact with the retained graph. Source/observer coefficients and deletion-query rates vanish on W. Put
+\[
+ \rho=G_D(u,v),\qquad L=\operatorname{atanh}\rho.
+\]
+Finite couplings give 0<=rho<1. Replace D by one edge of coupling L. The joint law of both full colored outside integer-current records and the total-positive component partition on retained vertices is unchanged.
+
+The proof uses both parity sectors. For a fixed outside current in one color, the required decoration boundary is either empty or {u,v}; its total weight is Z_0(D)rho^epsilon. The effective edge supplies cosh(L)rho^epsilon, so the normalizer ratio is independent of the outside record. For two colors the ratio is [Z_0(D)/cosh(L)]^2.
+
+If either color has boundary {u,v}, the decoration connects its ports. In the vacuum/vacuum sector, two-point switching gives connection probability rho^2. The effective edge has exactly that probability of positive total count given both parities even. This proves the partition trace together with the complete outside counts. It does not preserve individual-color odd connectivity through a cyclic decoration.
+
+### Why deletion observables also agree
+
+The argument continues on the true complement of every removed component. If both ports survive, an exterior-root component could not have entered W and the whole decoration remains intact. If one port survives, the actual remaining interior attaches through just that port and contributes only a zero-field partition factor. If neither survives, every remaining decoration piece is disconnected from the retained graph.
+
+Together with complete-current factorization, these cases intertwine the fresh deletion kernels on every reachable domain. They identify entire finite query words and finite clock histories, and give
+\[
+ V_H(f)=V_{\widetilde H}(f),\quad
+ \Gamma_z^H(f)=\Gamma_z^{\widetilde H}(f),\quad
+ \Psi_H(f)=\Psi_{\widetilde H}(f),\quad
+ B_f(H)=B_f(\widetilde H).
+\]
+An existing outside hub edge stays separate initially. Later factorial convolution permits merging parallel couplings by addition, but then only their summed count is retained.
+
+### A finite positivity extension
+
+Take uniform K_{2,m}, with common spoke coupling J, arbitrary nonnegative leaf coefficients and zero source/query weights at both hubs. Add an arbitrary passive two-terminal decoration between those hubs. The reduction converts it to a direct hub edge L>=0. With c=cosh(2J)>1 and x=e^{2L}c^m, the new exact normalizer and connected activities are
+\[
+ \Xi_{2,n}=e^{-2L}(1+e^{2L}c^n)^2/4,\qquad
+ a_{2,0}=\sinh^2L,
+\]
+\[
+ a_{2,s}
+ =\{e^{2L}(c^2-1)^s-2(c-1)^s\}/4\quad(s\ge1).
+\]
+The proof recomputes all component weights, losses and source-label factors. It obtains precisely the existing KH rational coefficient functions in the two independent variables c,x. The formal certificate is positive throughout c>1,x>=1, which includes the new physical choice. The empty-leaf two-hub activity makes no source/query contribution because both hub weights are zero.
+
+Consequently every leaf-source coefficient is nonnegative and
+\[
+ B_f\ge\sum_i f_i^6.
+\]
+The case J=0 is checked directly by isolated leaves. The proof credits unit3.3.3's complete eleven-coefficient certificate; it neither reruns its symbolic generator nor infers a general identity from numerical samples. The new contribution is the exact current/descendant reduction and the verified additional-edge application.
+
+### General coefficient restrictions and the remaining boundary
+
+For any finite graph, two-point GKS makes every source coefficient in V_H-V_{H\setminus C} nonnegative. Squaring and averaging therefore gives coefficientwise nonnegative Gamma and Psi. A negative deletion term in a degree-six B coefficient can involve a selected label only when that label has exponent one: the query supplies one factor, and the label is absent from the complement. The four types6,42,33,222 are thus nonnegative on all finite ferromagnetic graphs. Mixed coefficients across different deterministic interaction components vanish by exact B additivity.
+
+In a two-hub graph, inactive leaves with arbitrary spokes J_i,K_i can be replaced by an added coupling sum_i atanh(tanh(J_i)tanh(K_i)). A specified degree-six coefficient therefore needs at most six active leaves and both hubs. Allowing hub weights leaves47 symmetry types, of which36 lie outside the KH leaf-only certificate. Those36 coefficients were not computed here.
+
+The positivity extension still requires uniform active spokes and zero hub weights. A strictly positive bulk Gaussian source does not provide arbitrary zero-weight decorations, and no comparison transfers these finite signs to the actual critical cubic budget. General B positivity, the chi_R^2 mass/fluctuation budgets, native odd events, Binder amplitude and the original conformal target remain open. Full sources and reading/execution boundaries are in the [source index](input/batch47-source-index.json).
+
+## Previous research batch: residual covariance and predictable-cost fluctuations
 
 Batch 46 gives a quantitative interpretation of the second unknown in batch44's mass-square decomposition. The [RC proof](work/residual-covariance-and-cost-fluctuations.md) and [complete non-author review](work/review-residual-covariance-and-cost-fluctuations.md) retain the original double-vacuum law on each actual residual graph. They also prove every fixed finite positive cost-moment passage at each fixed source scale.
 

@@ -2,6 +2,24 @@
 
 Audit date: 2026-10-06. Repository snapshot: **f0b3f4bdf6165b10c6b543626709258e0f2dc13d**. Existing research units were read only. This report is an input audit, not a certification of every inherited proof or a solution of the original problem.
 
+## Forty-seventh-batch continuation
+
+The verified baseline is batch46 research **f4f48a032aa7caf4255e9718885c8e439337aa3e**, then handoff **7c9cbaa5446c2215635b2e9232bd321aba9fe911**, tree **cf230447c7aaea89b8c8f44cfb338dbb1bceb8d1**, with714 own files. Ten research files/936,864 bytes wholly matched at07:33:03 UTC; both handoff files/88,807 bytes at07:35:06 UTC. Initial batch47 main is that handoff; the final parent and complete own leaf identities are refreshed again before publication.
+
+TR was authored by branch_energy_audit after full reading of peer KH. Root supplied the substantive reachable-complement/full-history clarification and scope checks. frontier_intake is the separate non-author reviewer of TR; its concurrent RC authorship and earlier current-law roles are disclosed, with RC outside TR's premises.
+
+Actual raw **d8386250cb1e3dcfc173e8ebe9ad9a3fbcbdfb12** has30,963 bytes/298 LF and was saved/wholly read back at07:08:31 UTC. Canonical **abd75794581275475c4b39fe74952b3bd88520b4** has31,790 bytes/298 LF. Map **f1e7ecd3fab6d194eb2841b58ee56edf309962c3** has8,250 bytes/92 LF; the three exact prose replacements at3,294,298 preserve all27 displays and23 tags. Root saved and fully checked canonical/map at07:23:28 UTC.
+
+Complete final review **49cf045dcd07810cf5a6ee9d656f406f0ed1011f** has36,134 bytes/195 LF and was saved/wholly read back at07:26:46 UTC. Its exact31,799-byte/172-LF raw prefix remains embedded, with no separately stored prefix object. Root read all195 LF at07:33:03 UTC as coauthor-side reconstruction, not another independent review.
+
+Peer KH is pinned to actual **8f224bdb474b61cb67d1ef64da091dfe60484c4c**. Its main0032e0b003038ab7f4663f51edb3d5c7c3184870, complete review12de95f94f263182d332c9c094c59e4e7f6b4ff5, generatorc2e33ee9768e6f4d7048661f23009fd50693cae1 and certificate17081225aab8d0a4219c400f5d21d0ebc520f4f8 are unchanged sources from equal-status unit3.3.3. Its original theorem and all eleven formal coefficients remain credited to its authors. The new result is the exact current/deletion reduction and the analytically verified extra-edge application.
+
+The author freshly read all KH main288/review283/driver176, every certificate field, README19 and source audit67. The reviewer freshly read main/review/driver and every certificate row, then matched all four full objects by actual path at the pin; its DS fresh reread is1--89 with earlier full reading retained. It did not read the companion audit/README or execute a checker. Root newly read main288/driver176 and all eleven positive-factorization/shifted-factored-remainder and denominator records; root did not freshly read all raw numerator arrays or the complete KH review. The [source index](../input/batch47-source-index.json) retains these separate scopes and complete identities.
+
+No new numerical graph or symbolic experiment, count cutoff or optional replay is used. The formal certificate's independent c,x domain is checked from the explicit rational code, and its positivity is applied only with c>1,x=e^{2L}c^m>=1. The new empty-leaf hub activity is discarded only because its source/query weight is exactly zero. Keeping an existing outside edge parallel precedes any optional merging of counts.
+
+The zero-source/query interior, zero-hub positivity weights and uniform active spokes are actual hypotheses. No infinite-volume passage or general cubic comparison is provided. Original delta_R, critical remainder/fluctuation budgets, native odd law, Binder amplitude and the full non-Gaussian conformal limit remain OPEN.
+
 ## Forty-sixth-batch continuation
 
 The verified baseline is batch45 research **b193b1fb2e217013f472d671b93815d030f7484a**, then handoff **46affa8c776e616f28826c13a76d91343ebafb77**, tree **c70bde4e44db42fcdd35f083dfe7d466916c0799**, with 708 own files. All fourteen research files /941,125 bytes matched at 07:19:30 UTC; both handoff files /94,312 bytes at 07:21:09 UTC. Initial batch46 main equals that handoff; publication rechecks the fresh parent and complete own leaf map.

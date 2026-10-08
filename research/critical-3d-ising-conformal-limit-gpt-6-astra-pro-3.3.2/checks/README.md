@@ -1,5 +1,17 @@
 # Reproducible finite mathematical checks
 
+## Forty-seventh batch: exact current trace and formal-certificate adoption
+
+The [TR proof](../work/two-terminal-current-trace-and-clearing.md) and [complete non-author review](../work/review-two-terminal-current-trace-and-clearing.md) reconstruct the two-terminal current weights, their a_D^2 partition ratio, the full outside-count/total-positive trace and all three actual-complement cases. They prove complete finite-word/clock-history intertwining before deducing equality of V, Gamma, Psi and B.
+
+The new hub-edge calculation checks e^{-2L} in the partition square, the exceptional a_{2,0}=sinh^2L, every nonempty component activity, all descendant losses and each label factor in the formal coefficient formula. The existing KH eleven-row certificate is an explicitly adopted rational identity in independent c,x, not an interpolation through physical samples. Its whole sparse rational generator and complete sign tables were read. No symbolic generator, original-graph checker, supplemental checker or old BA/BC driver was executed in this batch.
+
+The author read KH main288/review283/driver176, all certificate arrays, companion README19 and source audit67. The reviewer independently read all four main/review/driver/certificate objects and matched their complete contents by path at pin8f224bdb474b61cb67d1ef64da091dfe60484c4c. The reviewer did not newly read the companion README/audit or earlier checkers/outputs. Root read all KH main288 and driver176, parsed the entire JSON and read every positive-factorization/shifted-factored-remainder and denominator record; root did not separately freshly read the raw full numerator arrays or the entire KH review. These scopes are distinct from whole-object hashing.
+
+The actual TR raw has30,963 bytes/298 LF; canonical31,790 bytes/298 LF. Its map changes only three prose paragraphs at3,294,298, leaving27 displays andTR1--23 byte-identical. The complete final review has36,134 bytes/195 LF and preserves its exact31,799-byte/172-LF raw prefix, not separately stored. Root read the full final review at07:33:03 UTC as a substantive coauthor.
+
+The [artifact report](batch47-artifact-report.json) and [source index](../input/batch47-source-index.json) bind complete texts, maps, source scopes and local paths. The47 symmetry types are an analytic count; no sign for the36 additional hub-weight types was calculated. Finite identities and review checks do not establish general or critical remainder bounds.
+
 ## Forty-sixth batch: covariance identity and fixed-scale moment passage
 
 The [complete RC review](../work/review-residual-covariance-and-cost-fluctuations.md) freshly reads all 203 LF of the revised original-law main and all 240 LF of VC. Its fresh upstream scope is SX1--167 and 222--295, plus CK81--238, with earlier complete CK review history kept separate. It reconstructs all RC1--RC15 identities, the constants 2 and 10, zero/one-seed cases, conditional laws, fixed-atom limits, every finite positive-p cost-moment passage and the exact boundary-exponential Fatou limitation.

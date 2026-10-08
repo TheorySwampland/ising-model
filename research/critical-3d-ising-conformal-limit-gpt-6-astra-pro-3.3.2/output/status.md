@@ -12,6 +12,16 @@ Updated: 2026-10-08. Initial source snapshot: `f0b3f4bdf6165b10c6b543626709258e0
 | Required OS properties of the final field | Open as a conjunction | The fixed-power final field is not constructed. Several inherited tangent-field packages retain their own hypotheses and review status. |
 | Smooth separated correlations and all allowed Möbius maps | Open | Covariance identification or scale invariance alone does not establish the higher conformal hierarchy. |
 
+## Forty-seventh batch: finite current-trace reduction and passive-decoration positivity
+
+The [TR theorem](../work/two-terminal-current-trace-and-clearing.md) eliminates any finite zero-source/zero-query two-terminal decoration by its exact effective edge, preserving colored outside integer records, the total-positive component trace, all reachable fresh-complement kernels and complete finite clearing histories. It preserves the corresponding V, Gamma, Psi and B.
+
+For uniform active spokes and zero hub source/query weights, the theorem extends unit3.3.3's KH positive-coefficient result to an arbitrary finite extra hub edge or passive two-terminal network. The new proof retains the e^{-2L} partition factor and sinh^2L empty-leaf activity, then applies the existing formal certificate in its valid independent-variable domain. It proves B_f>=sum_i f_i^6 in this finite family without a new numerical execution.
+
+On all finite ferromagnetic graphs, possibly negative sixth-degree B coefficients must contain an exponent-one label; types6,42,33,222 are nonnegative. Deterministic interaction components give exact B additivity. Passive leaves in a two-hub graph can be reduced, but neither nonuniform active-spoke signs nor positive-hub signs follow; the36 additional hub-weight types remain uncomputed.
+
+The [complete review](../work/review-two-terminal-current-trace-and-clearing.md) checks all formulas and the actual canonical binding. General B sign, critical negative-part/mass budgets, native individual-color odd connectivity, positive Binder amplitude and the full conformal-limit goal remain OPEN.
+
 ## Forty-sixth batch: a conditional fluctuation gate and actual cost moments
 
 The [RC theorem](../work/residual-covariance-and-cost-fluctuations.md) proves mathfrak R=Var(A_*)+2Cov(A_*,M-A_*)-E sum m_i^2 on each fixed residual double-vacuum graph and deterministic seed set. Its comparisons mathfrak R^+<=2Var(A_*)+2Lambda EM and Var(A_*)<=2mathfrak R^++10Lambda EM identify the averaged positive remainder budget with the remaining-current conditional variance budget.
