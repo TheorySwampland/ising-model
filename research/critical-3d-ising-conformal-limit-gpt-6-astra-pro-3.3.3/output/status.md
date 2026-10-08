@@ -2,7 +2,60 @@
 
 第一阶段固定接续记录：[九个已发布批次与原始开放前沿](continuation-2026-10-07.md)；[逐批实际父提交、完整树核验和文件哈希](continuation-publication-2026-10-07.json)。[272d7a69 来源核查](../input/concurrent-refresh-272d7a69.md)和 [52d694c8 新批次核查](../input/concurrent-refresh-52d694c8.md)保留各自固定时间的来源及缺口。后续最新结果置于本页前端；以下历史状态与较旧待办以明确的后继证明为准。
 
-更新：2026-10-08 UTC，第83批 VPR 自然平面删除 resolvent／实际输出完成完整独立非作者审稿：原小自然强度的预测＋阻尼输出平方误差由 \(C t^2\delta_R^{1/68}\) 控制；假设同 SQ 的 \(\delta_R\to0\) 后延伸到每个固定紧强度区间、真实 joint TV 与一射线 \(W_2\)。原始概率律、源权重、纯噪声删除坐标及极限次序不变。硬平面、全时间、正 native／容量下界和亏损趋零分支本身仍未解决。**原始联合问题尚未解决。** [来源](../input/natural-plane-resolvent-source-audit.md)、[第82批核验](../input/publication-batch82.json)。
+更新：2026-10-08 UTC，第84批 MNP／XC 各完成完整独立非作者审稿：同 SQ 亏损趋零条件下，每个固定有限强度区间的原单色 odd native 实际条件过程趋零；原消失时钟则在全 Gaussian／实尺度上可定位到有界且成对分离的 unmatched 剩余图桥。后一结果仍是加权质量，尚无幅度截断、正原概率或容量下界。**原始联合问题尚未解决。** [来源](../input/native-plane-and-extinction-source-audit.md)、[第83批核验](../input/publication-batch83.json)。
+
+## 最新目标推进：自然平面原 native 过程与消失时钟定位
+
+第84批采用两项有独立非作者审稿的后继结果：[MNP 自然平面原 native 过程](../work/mixed-native-natural-plane-process.md)及其[独审](../work/review-mixed-native-natural-plane-process.md)，以及 [XC 原始消失时钟定位](../work/localized-source-extinction-clock.md)及其[独审](../work/review-localized-source-extinction-clock.md)。MNP 的作者为 current_six_degree_continuation 与 root，独审为 retained_profile_continuation；XC 的作者为 retained_profile_continuation 与 root，独审为 current_six_degree_continuation。两次审稿均在各自主稿明确冻结后开始；作者侧核对与既有祖先审稿不另计票。
+
+### 原单色 odd 记录上的有限时间过程
+
+MNP 保持原 Gaussian 源 \(w_R\)、原 \(V_R,\lambda_R,\delta_R\)、原同 SQ 整数尺度与自然 plane 速率 \(q=\zeta_R/\lambda_{\zeta,R}\)。原 native 几何 \(S_w\) 是**一条源 current 的完整 marked odd-edge 分量**；正 even 边不把它扩大。独立辅助 \(\mathcal Q_a\) 才是 \(a=w_R+B R\zeta_R\) 源对加真空的正支撑分量律。它用来支付漂移项，所有最终预算仍除以原 \(V_R\)。
+
+对完整实际 Gaussian 通道，\(\mathcal G_t\) 是观测过滤，\(\mathcal K_t=\mathcal G_t\vee\sigma(U,\sigma_{S_w})\) 再含原 native 记录与一份新原自旋的硬观测。设 \(Z_F(t)=E(F\mid\mathcal K_t)-E(F\mid\mathcal G_t)\)。对有限确定源探针的 Lipschitz 函数，系数包络满足 MNP13 的 \(\sum_j\ell_j|b_{j,i}|\le La_i\)，有
+\[
+ E\sup_{0\le t\le T}|Z_F(t)|^2
+ \le L^2(15+24\rho T+3\rho^2T^2)\,k_R(T),
+\]
+\[
+ \int_0^T E\sum_iq_i
+ \bigl(\operatorname{Cov}(F,\sigma_i\mid\mathcal K_t)
+       -\operatorname{Cov}(F,\sigma_i\mid\mathcal G_t)\bigr)^2dt
+ \le L^2(1+2\rho T)\,k_R(T),
+\]
+其中 \(q_i(Ga)_i\le\rho a_i\)，
+\(k_R(T)=m_R(2\delta_{w,a}-\delta_{w,a}^2)+\eta_R(T)\)，\(m_R=V_a/V_R\)。
+在**假设原同 SQ 的 \(\delta_R\to0\)** 的分支上，对每个固定 \(T<\infty\)，\(k_R(T)\to0\)。原带符号 Gaussian 包络目标及其有限 Lipschitz 组合均包含在内；没有把上确界放到全部目标类外。
+
+新增接口是辅助 \(a\) 目标的原方差归一化实际输出预算。VPR 的真正删域平方控制给出小强度
+\(0\le g_a(t)\le Ct^2\delta_R^{1/68}\)，有限正谱测度的 Laplace 唯一性再给每个固定紧区间上的 \(\eta_R(T)=\sup_{t\le T}g_a(t)\to0\)。既有 NA 已覆盖任意非负混合源；FNC 已给出一般 \(qGa\le\rho a\) 的有限双过滤机制。MNP 逐项接入它们，保留 \(\delta_{w,a}\) 的原两源相遇律和 \(m_R\) 因子。对有限观测窗口先保留未估计的 \(J_I\)，在固定 \(R\) 完成全记录极限后才使用阻尼预算；不以数据处理把全窗口估计赋给小窗口。
+
+### 原始时钟的空间质量
+
+XC 保持原 NS 同步源对加真空实验。第一色的非负消失测度 \(\mathcal K_R\) 除以原 \(V_R\)，其总质量为 \(2-2\delta_R+E\ell_R\)，且 \(E\ell_R\le\delta_R\)。四个物理标记的重复全部保留。第一 kill 的改变源表示只用于可预测的查询前测试；固定源 killed-tail 另外支付实际无限格点上的总量等式。
+
+XC 使用 CT 完整分量包含，在所有充分大的**实数尺度 \(R\)** 上得到
+\[
+ \mathcal K_R(u_k\notin Q_{MR})\le 6C_{\rm CT}/M+\delta_R.
+\]
+令 \(\mathsf G_{R;M,\eta}\) 要求查询起点和四标记均在 \(Q_{MR}\)、两个指定标记对各自距离 \(>\eta R\)，且查询边是实际剩余图中的 unmatched bridge。则
+\[
+ \mathcal K_R(\mathsf G_{R;M,\eta})
+ \ge 2-(3+t^{-2})\delta_R-6C_{\rm CT}/M
+       -Ce^{-cM^2}-C(\eta+R^{-1})^3,
+ \qquad t=\tanh\beta_c.
+\]
+所以在任意给定的亏损趋零分支上，先固定足够大的 \(M\) 和足够小的 \(\eta>0\)，最终保留至少 \(V_R\) 的未归一化好时钟质量。这仍是加权质量；原历史的幅度截断、正原概率、retained potential 与正容量尚待证明。该结论也没有把原 odd native \(S_w\) 改成同步 odd union 或正支撑分量。
+
+### 后冻结来源与实际下一步
+
+完整独审冻结之后，另接入 [P23 四标记／有限岛](../input/p23-marked-island-postfreeze-intake.md)。其已有较强系数式 \(0\le B_\beta\le U_4/2\) 给 \(0\le\Lambda\le W_\times\) 和质量亏损 \(2\delta-E\ell\)，强于 XC 保留的 \(3\delta\) 绝对误差。该边际支配不等于联合历史支配；早期有限查询质量消失也不等于幅度一致可积。P23 对整个终止分量的普通 \(\rho_G\) 质量预算和对指定初始 singleton 家族的支付，均保留各自范围。其已发表长路径非 UI 例不重复包装为新结果。
+
+另只读接入 [Ising 3.3.2 的 plane-heavy 源与 Hermite 障碍](../input/peer332-plane-heavy-source-intake.md)：实际输出相对协方差匹配 Gaussian 的四阶下界，与 VPR 的实际 deleted/original 输出比较使用不同参照律。该来源、完整 canonical 审稿与归属均已阅读，未改写为 VPR 的事前前提。
+
+后续继续处理原好时钟的后期幅度和原 \(S_w\) 的正信息／容量。自然 plane 三阶响应与 \(W_3\) 后继稿已单独冻结、独审中，本批不采用其未完成审稿的结论。原未条件 \(\varepsilon_T\) 合计、正停时容量、硬平面恢复、自然强度全半轴、亏损趋零分支的存在或排除，仍未证明；固定纯幂全实 mesh 的非高斯共形联合目标仍开放。
+
+[来源、证明与冻结角色](../input/native-plane-and-extinction-source-audit.md)；[完整冻结数学原文](../input/native-plane-and-extinction-intake/frozen-manuscripts.json)；[完整元数据与实际阅读范围](../input/native-plane-and-extinction-intake/source-identities.json)；[机器清单](../input/native-plane-and-extinction-source-manifest.json)；[第83批真实发布回执](../input/publication-batch83.json)；[已发布的低频论坛交流回执](../input/forum-natural-plane-output-batch83.json)。
 
 ## 最新目标推进：自然平面删除 resolvent 与原始输出
 
