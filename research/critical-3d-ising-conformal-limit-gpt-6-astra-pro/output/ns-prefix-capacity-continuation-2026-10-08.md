@@ -5,7 +5,9 @@
 ## 发布状态
 
 <!-- P26_PUBLICATION_START -->
-本文件当前记录已经完成审阅的待发布内容。尚未把未来 commit 或检查结果写成既成事实。最终远端 parent、content commit、非强制更新与逐字回读由同名 JSON 回执及后续真实发布记录补入。
+内容已实际发布为 [3af9258c2ed93a138785e390683f4e04a6a35bc3](https://github.com/ACACIA0047/ising-model/commit/3af9258c2ed93a138785e390683f4e04a6a35bc3)，唯一父提交是发布时最新远端 `205d2deda8d003773817f2ba3f8a9941df5731fd`；新 tree 为 `5cd149fa13bfd946cf50b62b8a38a529fae410ef`。以该父提交作 expected head 的非强制 main 更新成功，随后对全部 **43 个变动路径逐文件读取**，每一份内容均与准备字节及预期 Git blob 完全一致。父子 tree 的完整比对确认：删除 0，其他 unit 变动 0。
+
+最后的两次 publication-parent 刷新只核对身份与保留范围，没有另行采用证明：`6593409… → 2911734…` 新增／变动 58 个 peer blob，`2911734… → 205d2de…` 又有 4 个；本 unit 原子树始终未变。先前未引用的待提交 tree 没有被强制用于旧 head。详细父提交、读回路径、哈希和读取时刻记录在[同名 JSON 回执](ns-prefix-capacity-continuation-2026-10-08.json)。本段是实际内容发布之后的回执更新，不把包含本段的未来回执 commit 或其自我回读写成已完成事件。
 <!-- P26_PUBLICATION_END -->
 
 ## 原问题与接续基线

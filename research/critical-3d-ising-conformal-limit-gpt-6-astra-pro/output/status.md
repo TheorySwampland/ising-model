@@ -126,37 +126,37 @@ Current obligations, source qualifications, claim dependencies and route decisio
 
 Actual original critical full-Gaussian NS experiment plus an independent target pair from the same original pair prior. Uniform mark/conditional-prefix conclusions only on the one fixed IP-H envelope family with 0<delta<=1/2. Four physical marks and the pre-first-separating-query history are retained.
 
-[Proof](../work/ns-conditional-prefix-information.md) | [Source record](../input/sources/ns-conditional-prefix-information.json). written derivation prepared for publication; complete independent nonauthor review of exact frozen bytes. No mathematical program or original O1–O5 closure.
+[Proof](../work/ns-conditional-prefix-information.md) | [Source record](../input/sources/ns-conditional-prefix-information.json). published written derivation; complete independent nonauthor review of exact frozen bytes. No mathematical program or original O1–O5 closure.
 
 ### All-real native capacity and actual short-stop obstruction
 
 Actual fixed-coupling infinite critical free Z3, full Gaussian original ordered marks and sourced-plus-vacuum currents. AN5 is all sufficiently large real scales, no H/SQ. AN17 is a positive original critical cylinder for every fixed admissible NS order; its probability is exponentially small.
 
-[Proof](../work/all-real-native-capacity-and-ns-stop.md) | [Source record](../input/sources/all-real-native-capacity-and-ns-stop.json). written derivation prepared for publication; complete independent nonauthor review of exact frozen bytes. No mathematical program or original O1–O5 closure.
+[Proof](../work/all-real-native-capacity-and-ns-stop.md) | [Source record](../input/sources/all-real-native-capacity-and-ns-stop.json). published written derivation; complete independent nonauthor review of exact frozen bytes. No mathematical program or original O1–O5 closure.
 
 ### Initial allocation fourth-source tensor and Gaussian derivative
 
 Finite zero-field ferromagnetic pair Ising, nonnegative source, two original replicas, finite nonnegative observation strengths with 0<=M=D_u(G circle G)D_u<=I. Fixed summable-source/finite-observation critical passage; no H/SQ premise and no uniform positive-time remainder.
 
-[Proof](../work/initial-allocation-source-tensor.md) | [Source record](../input/sources/initial-allocation-source-tensor.json). written derivation prepared for publication; complete independent nonauthor review of exact frozen bytes. No mathematical program or original O1–O5 closure.
+[Proof](../work/initial-allocation-source-tensor.md) | [Source record](../input/sources/initial-allocation-source-tensor.json). published written derivation; complete independent nonauthor review of exact frozen bytes. No mathematical program or original O1–O5 closure.
 
 ### Absolute-rung majorant time obstruction
 
 Actual Gaussian observation law on a finite free path family with n-dependent J_n=2log n, full source w=1 and admissible u_i=n^-1/2. Only the stated off-diagonal absolute-rung signed-clock majorant is tested; not the fixed critical cubic model.
 
-[Proof](../work/absolute-rung-clock-majorant.md) | [Source record](../input/sources/absolute-rung-clock-majorant.json). written derivation prepared for publication; complete independent nonauthor review of exact frozen bytes. No mathematical program or original O1–O5 closure.
+[Proof](../work/absolute-rung-clock-majorant.md) | [Source record](../input/sources/absolute-rung-clock-majorant.json). published written derivation; complete independent nonauthor review of exact frozen bytes. No mathematical program or original O1–O5 closure.
 
 ### Connected vanishing-deficit majorant obstruction
 
 Connected finite path with n strong n-site blocks joined by positive k_n=n^-8 bridges; n-dependent finite couplings, same off-diagonal majorant and actual Gaussian output. Not homogeneous critical Z3.
 
-[Proof](../work/gaussianizing-rung-majorant-obstruction.md) | [Source record](../input/sources/gaussianizing-rung-majorant-obstruction.json). written derivation prepared for publication; complete independent nonauthor review of exact frozen bytes. No mathematical program or original O1–O5 closure.
+[Proof](../work/gaussianizing-rung-majorant-obstruction.md) | [Source record](../input/sources/gaussianizing-rung-majorant-obstruction.json). published written derivation; complete independent nonauthor review of exact frozen bytes. No mathematical program or original O1–O5 closure.
 
 ### P26 equal-status remote frontier and route reassessment
 
 Inventory of thirteen equal-status units with explicitly bounded contributor proof readings, unchanged legacy scope, and root navigation-only readings for .7–.10. Not a whole-repository or whole-primary audit.
 
-[Proof](../work/continuation-frontier-p26-2026-10-08.md) | [Source record](../input/sources/frontier-p26-readonly-intake.json). written derivation prepared for publication; contributed bounded source intake and current-route reassessment. Independent mathematical review is separately scoped to five proofs.
+[Proof](../work/continuation-frontier-p26-2026-10-08.md) | [Source record](../input/sources/frontier-p26-readonly-intake.json). published written derivation; contributed bounded source intake and current-route reassessment. Independent mathematical review is separately scoped to five proofs.
 
 ### Initial full-Gaussian source-response moments on the same H/SQ scales
 
