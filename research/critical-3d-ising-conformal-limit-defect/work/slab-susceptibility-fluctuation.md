@@ -4,6 +4,8 @@ Research date: 2026-10-08. This note extends the [complete-plane fluctuation est
 
 The extension compares an actual boundary conditional variance with the same function under a shorter reflected physical source. Its density cost depends on slab thickness. All factorization is used at finite transverse width, before a finite-observation passage to the actual complete slab. No logarithmic uniform-endpoint entropy conclusion is drawn.
 
+The later [endpoint transport theorem](endpoint-susceptibility-transfer.md) averages each defining slab susceptibility under the actual opposite uniform endpoint. For \(h\le\gamma\log(2N+1)\) with fixed \(0\le\gamma<1/(8\beta)\), its normalized absolute error tends to zero when \(N|t-s|^4[\log(2N)]^2\to0\); a fixed interior margin for both defining amplitudes removes one logarithm from this amplitude condition. This strengthens the transported susceptibility statement while retaining the open fixed-strength and logarithmic endpoint-entropy targets.
+
 ## Statement and constant
 
 Use the actual finite source and physical slab notation of [tilted-slab-response.md](tilted-slab-response.md):

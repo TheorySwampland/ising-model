@@ -4,6 +4,8 @@ Research date: 2026-10-08. This derivation proves a subextensive matching-law fl
 
 The argument uses conditional independence only in reflection-symmetric finite free boxes. A conditional-variance comparison with finite observations passes the estimate to the canonical complete plane without asserting a canonical halfspace factorization. The resulting transport bound retains both the conditional-susceptibility law and the comparison law. It does not prove the requested logarithmic entropy between uniform endpoint plane laws.
 
+The later [higher-moment theorem](plane-susceptibility-higher-moment.md) extends the matching-law bound to \(L^p\) for every finite \(p\ge2\), and proves absolute moment convergence under the actual mixed law when \(8\beta^2K^2|t-s|^2<1\). The [endpoint transport theorem](endpoint-susceptibility-transfer.md) keeps the defining susceptibility \(U_{N,s}\) under the opposite actual endpoint \(P_t\): its normalized absolute error vanishes when \(N|t-s|^4[\log(2N)]^2\to0\), or under \(N|t-s|^4\log(2N)\to0\) when both defining amplitudes stay in a fixed interior interval. Fixed-strength endpoint transport and an absolute logarithmic susceptibility error remain unresolved.
+
 ## Statement
 
 Put \(\beta=\beta_c\), \(K=K_{\rm IR}\), and use raw row energies and their physical normalization
