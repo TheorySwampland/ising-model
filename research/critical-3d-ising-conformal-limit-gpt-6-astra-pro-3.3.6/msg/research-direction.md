@@ -25,7 +25,13 @@ The explicit lacunary spectral sequence in the same note rules out a relative-de
 
 The [energy bridge boundary](../work/energy-bridge.md) shows why exact decoding of a normalized positive source law cannot replace its amplitude score. The full source-law distance can vanish while a fixed pair-normalized fourth amplitude changes by an arbitrarily large power. Its tree has a two-source/two-source cut and exponentially small initial correlations, so the original one-source/three-source collar and logarithmic source entropy remain additional structure that could matter.
 
-A new branch is testing that specific one-source/three-source distinction, first at the exact physical-energy fibers of a minimal cubic loop. Any result there must preserve the actual clock insertion and energy weights and must keep finite critically bounded graphs distinct from the full infinite critical model.
+The [one-source/three-source test](../work/odd-cut-energy.md) is now complete on an induced cubic loop. A positive physical-energy layer, and also its absolute-energy fold, has negative insertion while the complete original Gram source kernel remains positive. The exact layer compensation and negative log curvature exclude a generic pointwise physical-energy repair. The result preserves all baseline couplings at \(\beta_c\) if desired, but does not assert an event of positive macroscopic probability in the full lattice.
+
+## Actual even-mode decision
+
+The [free-chain calculation](../work/physical-even-mode-calibration.md) replaces an abstract calibration by an exact physical source. It proves that its common even mode is of the same order as \(\delta\), with a source-variance/deficit ratio approaching \(7/3\) after the ordered long-chain and strong-coupling limits. Thus constants one or two cannot hold uniformly over all finite free graphs and all positive couplings.
+
+This does not prove an upper comparison with constant \(7/3\). A newly derived tree-path representation motivates a targeted branching calculation with the exact original leaf source; this is new structural evidence for a bounded experiment, not a restart of the earlier generic finite-graph sweep. Any conclusion must retain the distinction between an abstract bounded-degree tree and an induced subgraph of the cubic lattice, and between a boundary leaf source and the original smooth bulk smearing.
 
 ## Retained open branch
 
