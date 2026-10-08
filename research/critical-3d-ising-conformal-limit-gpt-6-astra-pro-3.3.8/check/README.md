@@ -1,6 +1,19 @@
 # Reproducible checks and their scope
 
-These checks accompany Ising 3.3.8 batches 01–03. The universal results are proved in the manuscripts and their independent reviews. Finite enumeration verifies algebra and calibrates failure examples; it is not a simulation or proof of the critical three-dimensional scaling limit.
+These checks accompany Ising 3.3.8 batches 01–04. The universal results are proved in the manuscripts and their independent reviews. Finite enumeration verifies algebra and calibrates failure examples; it is not a simulation or proof of the critical three-dimensional scaling limit.
+
+## Batch 04
+
+| Program | Recorded evidence | Scope |
+| --- | --- | --- |
+| [check_retained_joint_flow.py](check_retained_joint_flow.py) | [retained-joint-flow-result.json](retained-joint-flow-result.json): 301 exact rational assertions | A four-site equal-coupling chain checks the positive four-point transform, inverse-scale log-convexity and physical-derivative polynomials. Explicit finite examples calibrate the distinction between raw and normalized defects and the lack of general pathwise Loewner covariance order. |
+| [check_gaussian_defect_transfer.py](check_gaussian_defect_transfer.py) | [gaussian-defect-transfer-result.json](gaussian-defect-transfer-result.json): 504 exact rational assertions | Three homogeneous graphs, six signed sources and cumulant orders 4, 6, 8, 10. Checks Lagrange interpolation against direct cumulant recurrence, exact coefficient/factorial bounds, mixed polarization against formal-position partitions, and the new zero signed fourth cumulant but nonzero sixth cumulant example. |
+| [check_geometry_pivotal.py](check_geometry_pivotal.py) | [geometry-pivotal-result.json](geometry-pivotal-result.json): 5,824 exact rational assertions | Six-site path and two-by-three ladder at p=1/2, all four boundary sign patterns. Checks the three PSD and entrywise nonnegative kernels, coordinatewise spin monotonicity, first bond-chaos projection, pivotal factor and weighted boundary-trace estimate. |
+| [check_scale_source_information.py](check_scale_source_information.py) | [scale-source-information-result.json](scale-source-information-result.json): 249 exact assertions; three separately labeled floating bridge calibrations | Five-site path with a signed source increment. Rational probabilities and formal rational coefficients of prime logarithms check source change of baseline, conditional likelihood, entropy chain rule, final-law innovations and endpoint telescoping. |
+
+The new checks total **6,878 exact assertions**. The three information-bridge floating readouts are additional diagnostics and are not part of that exact count. Each checker uses the standard library and was run with the repository convention, for example “uv run python check/check_gaussian_defect_transfer.py” from the unit directory. Saved result files preserve their exact scope and arithmetic.
+
+All four mathematical manuscripts received complete nonauthor reviews. Reviewers read the associated complete checker and saved output, but did not rerun an already successful calculation without a concrete discrepancy. The single CL3 typesetting correction changes no identity or checker. No prior batch scan was repeated. None of these finite checks tests a critical exponent, a defect floor, a pure-power amplitude, or full-sequence convergence.
 
 ## Batch 03
 

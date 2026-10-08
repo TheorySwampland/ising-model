@@ -1,0 +1,88 @@
+{
+  "status": "PASS",
+  "scope": "finite five-site Ising path; no critical asymptotic inference",
+  "model": "tanh(J)=1/3; grids all sites, {0,2,4}, {0,4}",
+  "baseline_fields_in_log2_units": [
+    1,
+    0,
+    -1,
+    0,
+    1
+  ],
+  "target_fields_in_log2_units": [
+    1,
+    1,
+    0,
+    -1,
+    1
+  ],
+  "source_increment_in_log2_units": [
+    0,
+    1,
+    1,
+    -1,
+    0
+  ],
+  "exact_arithmetic": "Fraction plus formal rational linear combinations of prime logarithms",
+  "exact_assertions": {
+    "between_terminal_grid_entropy_loss": 3,
+    "cross_level_innovation_orthogonality": 1,
+    "endpoint_pressure_entropy_identity": 44,
+    "endpoint_variance_telescope": 1,
+    "exact_entropy_chain_rule": 3,
+    "final_conditional_source_likelihood": 96,
+    "final_law_innovation_variance_identity": 3,
+    "final_law_total_variance": 3,
+    "grid_likelihood_from_conditional_pressure": 44,
+    "innovation_centered_on_coarser_record": 16,
+    "innovation_nonnegativity": 3,
+    "same_space_final_source_likelihood": 32
+  },
+  "total_exact_assertions": 249,
+  "total_entropy_formal_log_coefficients": {
+    "5": "1",
+    "13": "1",
+    "167": "-1",
+    "2": "362/167"
+  },
+  "innovation_variances_in_log2_squared_units": {
+    "(0, 1)": "3410/2839",
+    "(1, 2)": "8062/9853",
+    "(0, 2)": "338244/167501"
+  },
+  "three_numerical_bridge_calibrations": [
+    {
+      "levels": [
+        0,
+        1
+      ],
+      "entropy_loss": 0.3321476012160627,
+      "half_final_innovation_variance": 0.28854258144788075,
+      "cubic_error_budget": 0.4440328693185726
+    },
+    {
+      "levels": [
+        1,
+        2
+      ],
+      "entropy_loss": 0.20311556624580893,
+      "half_final_innovation_variance": 0.1965600425357018,
+      "cubic_error_budget": 2.926252069420095
+    },
+    {
+      "levels": [
+        0,
+        2
+      ],
+      "entropy_loss": 0.5352631674618717,
+      "half_final_innovation_variance": 0.48510262398358245,
+      "cubic_error_budget": 2.4822192001015226
+    }
+  ],
+  "not_tested": [
+    "critical susceptibility estimates",
+    "physical dilation sign",
+    "infinite-source passage by enumeration",
+    "full-sequence convergence"
+  ]
+}

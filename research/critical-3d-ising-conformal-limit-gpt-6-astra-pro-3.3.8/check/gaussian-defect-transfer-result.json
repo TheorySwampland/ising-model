@@ -1,0 +1,95 @@
+{
+  "status": "passed",
+  "exact_assertions": 504,
+  "arithmetic": "fractions.Fraction; no floating-point assertion",
+  "finite_graphs": 3,
+  "signed_source_cases": 6,
+  "cumulant_orders": [
+    4,
+    6,
+    8,
+    10
+  ],
+  "scope": [
+    "New signed interpolation versus direct scalar moment recurrence",
+    "Exact Lagrange coefficient norm and rational B=12 upper bound",
+    "Positive-envelope scalar and signed cumulant budgets on finite examples",
+    "Mixed polarization versus formal-position partition definition",
+    "Zero signed fourth cumulant does not imply a Gaussian source law"
+  ],
+  "counterexample": {
+    "pair_correlation": "1/3",
+    "source": [
+      1,
+      -1
+    ],
+    "variance": "4/3",
+    "fourth_moment": "16/3",
+    "fourth_cumulant": "0",
+    "sixth_cumulant": "-128/9",
+    "positive_envelope_fourth_deficit": "32/3",
+    "model_scope": "finite two-spin homogeneous ferromagnet; not critical Z3"
+  },
+  "source_cases": [
+    {
+      "graph": "pair",
+      "source": [
+        1,
+        -1
+      ],
+      "envelope_deficit": "512/3"
+    },
+    {
+      "graph": "pair",
+      "source": [
+        2,
+        -1
+      ],
+      "envelope_deficit": "450"
+    },
+    {
+      "graph": "path3",
+      "source": [
+        1,
+        -2,
+        3
+      ],
+      "envelope_deficit": "65494/27"
+    },
+    {
+      "graph": "path3",
+      "source": [
+        1,
+        0,
+        -1
+      ],
+      "envelope_deficit": "5014/27"
+    },
+    {
+      "graph": "cycle4",
+      "source": [
+        1,
+        -1,
+        2,
+        -2
+      ],
+      "envelope_deficit": "129834500/66049"
+    },
+    {
+      "graph": "cycle4",
+      "source": [
+        -3,
+        2,
+        1,
+        0
+      ],
+      "envelope_deficit": "165513668/66049"
+    }
+  ],
+  "script_sha256": "cffe0b211395db4f258e63873a28bc70567cb9e5c772ab9c21cb6aa4795d123d",
+  "not_established_by_this_check": [
+    "An inequality for all finite graphs by enumeration",
+    "An infinite-volume or critical asymptotic rate",
+    "A positive non-Gaussian defect floor or a fixed pure-power amplitude"
+  ]
+}
