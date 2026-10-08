@@ -1,0 +1,933 @@
+{
+  "schema": "ising-3.3.2/batch62-source-index/v1",
+  "prepared_utc": "2026-10-08 12:28:59 UTC",
+  "unit": "Ising 3.3.2",
+  "writable_prefix": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/",
+  "baseline": {
+    "commit": "d7ce0b949db860c7a5d6458c148b97fc6431edb0",
+    "tree": "1062834541385ebb7c738796d3343805fbea5c05",
+    "tree_entries": 4394,
+    "own_files": 811,
+    "initial_main": "d7ce0b949db860c7a5d6458c148b97fc6431edb0",
+    "prior_research_readback": {
+      "commit": "4adf61fde8dcc94bd7e7745b34297bf7d633931b",
+      "tree": "fe0a42f9d84a2d0e7991281ad22a6173f3aecfa8",
+      "completed_utc": "2026-10-08 11:52:21 UTC",
+      "files": [
+        {
+          "path": "ENTRY.md",
+          "kind": "modified",
+          "bytes": 123522,
+          "lines": 823,
+          "sha256": "decb27a1cd22001c5bdb1727669da51460793cc585fbab14bb27eb062de08d41",
+          "git_blob_sha": "2bb4ac40c16828879e1619a999f4d8c00e417108",
+          "whole_text_equal": true,
+          "server_sha": "2bb4ac40c16828879e1619a999f4d8c00e417108"
+        },
+        {
+          "path": "README.md",
+          "kind": "modified",
+          "bytes": 227066,
+          "lines": 2201,
+          "sha256": "473ef53f9d1d501624602da5f0062951de73b0c89ea8e558f660ff7757fe999e",
+          "git_blob_sha": "2538f73e45b1fa0fd332e86eb418db8b9bf10159",
+          "whole_text_equal": true,
+          "server_sha": "2538f73e45b1fa0fd332e86eb418db8b9bf10159"
+        },
+        {
+          "path": "checks/README.md",
+          "kind": "modified",
+          "bytes": 103202,
+          "lines": 614,
+          "sha256": "63e167eea2056f74b7ec072a43a7f95a2f0df881a6abab7cfbcf637c3e72e712",
+          "git_blob_sha": "1949b2f5835aa882d452aacd22779d7f6d8c414a",
+          "whole_text_equal": true,
+          "server_sha": "1949b2f5835aa882d452aacd22779d7f6d8c414a"
+        },
+        {
+          "path": "output/status.md",
+          "kind": "modified",
+          "bytes": 286221,
+          "lines": 3259,
+          "sha256": "f7d6829ba4f47ce71a0c76362ad23603126d6b5177aaee41d59249d4d8cd5a1e",
+          "git_blob_sha": "90736df3e05f8bb5e45d25341520a0a799f4738c",
+          "whole_text_equal": true,
+          "server_sha": "90736df3e05f8bb5e45d25341520a0a799f4738c"
+        },
+        {
+          "path": "work/source-audit.md",
+          "kind": "modified",
+          "bytes": 228500,
+          "lines": 1180,
+          "sha256": "978fe70b94b4ce4800267dec211716816db022351267d46a5642e511b5665f06",
+          "git_blob_sha": "ae288567b7f86958fc833aae64c8fb3f80e6b83e",
+          "whole_text_equal": true,
+          "server_sha": "ae288567b7f86958fc833aae64c8fb3f80e6b83e"
+        },
+        {
+          "path": "work/posterior-covariance-deletion-drift.md",
+          "kind": "new",
+          "bytes": 17094,
+          "lines": 208,
+          "sha256": "0d75eff3ab8cfd7a4b22b3aa377781064a1c87750662423e5a603456501cde32",
+          "git_blob_sha": "713f393b2ff17612fb34fd4ea2d9e3160d1e7edf",
+          "whole_text_equal": true,
+          "server_sha": "713f393b2ff17612fb34fd4ea2d9e3160d1e7edf"
+        },
+        {
+          "path": "work/review-posterior-covariance-deletion-drift.md",
+          "kind": "new",
+          "bytes": 35016,
+          "lines": 162,
+          "sha256": "4b2d959f04cbe03018f2de91ff395f4b0a8dc0ff53a5f53d2d6a876deb780225",
+          "git_blob_sha": "46fb5be2abe88dadfcbf2aca38768db80de68831",
+          "whole_text_equal": true,
+          "server_sha": "46fb5be2abe88dadfcbf2aca38768db80de68831"
+        },
+        {
+          "path": "work/native-path-lower-bound-for-even-remainder.md",
+          "kind": "new",
+          "bytes": 19215,
+          "lines": 166,
+          "sha256": "5a6b6c0ba604f4a0e19102f00604ce27ab1baac26877d091345226c5eed8b2e4",
+          "git_blob_sha": "223c7cb0615c36d3bb1d5ed2920d436bee7b59d0",
+          "whole_text_equal": true,
+          "server_sha": "223c7cb0615c36d3bb1d5ed2920d436bee7b59d0"
+        },
+        {
+          "path": "work/review-native-path-lower-bound-for-even-remainder.md",
+          "kind": "new",
+          "bytes": 34230,
+          "lines": 153,
+          "sha256": "b21ae000084ea37e9b309977c9e11a0a7d50e0c5d2cbd4fd48021d65049e2b2a",
+          "git_blob_sha": "0167359e35a43b7cb19f7785a50fe6b1e58e0cad",
+          "whole_text_equal": true,
+          "server_sha": "0167359e35a43b7cb19f7785a50fe6b1e58e0cad"
+        },
+        {
+          "path": "input/batch61-resumption.md",
+          "kind": "new",
+          "bytes": 1879,
+          "lines": 11,
+          "sha256": "16a020171e21209ee065ad6e6d2a88b5d6a3376c5e208d0bbd9f47703bf3dc68",
+          "git_blob_sha": "0c579cdc25dfe20e7d720ee9b98ad121d17dae2f",
+          "whole_text_equal": true,
+          "server_sha": "0c579cdc25dfe20e7d720ee9b98ad121d17dae2f"
+        },
+        {
+          "path": "input/batch61-source-index.json",
+          "kind": "new",
+          "bytes": 129836,
+          "lines": 528,
+          "sha256": "034304bcc6cb2dc8f7ccdf71642613e0618bc8dcd59a9c3a72473c5ee1f33102",
+          "git_blob_sha": "b68b026c8d796a84ffa97b60c94153147197adc6",
+          "whole_text_equal": true,
+          "server_sha": "b68b026c8d796a84ffa97b60c94153147197adc6"
+        },
+        {
+          "path": "checks/batch61-artifact-report.json",
+          "kind": "new",
+          "bytes": 4640,
+          "lines": 136,
+          "sha256": "332b7e89bf50868f91d7ea8244c232047fbd924f1e4a2fc13212a2001e4ca3b0",
+          "git_blob_sha": "317c3ac976e580ffc6cf40a59515847162778018",
+          "whole_text_equal": true,
+          "server_sha": "317c3ac976e580ffc6cf40a59515847162778018"
+        }
+      ],
+      "file_count": 12,
+      "total_bytes": 1210421,
+      "own_files": 810,
+      "all_pass": true
+    },
+    "prior_handoff_readback": {
+      "commit": "d7ce0b949db860c7a5d6458c148b97fc6431edb0",
+      "tree": "1062834541385ebb7c738796d3343805fbea5c05",
+      "completed_utc": "2026-10-08 11:52:48 UTC",
+      "files": [
+        {
+          "path": "ENTRY.md",
+          "kind": "modified",
+          "bytes": 124021,
+          "lines": 825,
+          "sha256": "ee8ca240f4a9245ba9ad68bebed2b3d2dcc47baeee13485fdaebb467992a5d8e",
+          "git_blob_sha": "f155346098de7d1628e90a96df9eaa6c2a2f6e6d",
+          "whole_text_equal": true,
+          "server_sha": "f155346098de7d1628e90a96df9eaa6c2a2f6e6d"
+        },
+        {
+          "path": "output/batch61-publication.json",
+          "kind": "new",
+          "bytes": 14873,
+          "lines": 373,
+          "sha256": "3932beebc72f8fc4faa1b50bab2a496ff5632092ef122744ad4c3de14b2cf34c",
+          "git_blob_sha": "cd41dba19e54f3837398f5db0b5c408a97c63626",
+          "whole_text_equal": true,
+          "server_sha": "cd41dba19e54f3837398f5db0b5c408a97c63626"
+        }
+      ],
+      "file_count": 2,
+      "total_bytes": 138894,
+      "own_files": 811,
+      "all_pass": true
+    },
+    "fresh_overview_readback": {
+      "baseline": "d7ce0b949db860c7a5d6458c148b97fc6431edb0",
+      "completed_utc": "2026-10-08 11:53:21 UTC",
+      "files": [
+        {
+          "path": "ENTRY.md",
+          "bytes": 124021,
+          "lines": 825,
+          "sha256": "ee8ca240f4a9245ba9ad68bebed2b3d2dcc47baeee13485fdaebb467992a5d8e",
+          "git_blob_sha": "f155346098de7d1628e90a96df9eaa6c2a2f6e6d"
+        },
+        {
+          "path": "README.md",
+          "bytes": 227066,
+          "lines": 2201,
+          "sha256": "473ef53f9d1d501624602da5f0062951de73b0c89ea8e558f660ff7757fe999e",
+          "git_blob_sha": "2538f73e45b1fa0fd332e86eb418db8b9bf10159"
+        },
+        {
+          "path": "checks/README.md",
+          "bytes": 103202,
+          "lines": 614,
+          "sha256": "63e167eea2056f74b7ec072a43a7f95a2f0df881a6abab7cfbcf637c3e72e712",
+          "git_blob_sha": "1949b2f5835aa882d452aacd22779d7f6d8c414a"
+        },
+        {
+          "path": "output/status.md",
+          "bytes": 286221,
+          "lines": 3259,
+          "sha256": "f7d6829ba4f47ce71a0c76362ad23603126d6b5177aaee41d59249d4d8cd5a1e",
+          "git_blob_sha": "90736df3e05f8bb5e45d25341520a0a799f4738c"
+        },
+        {
+          "path": "work/source-audit.md",
+          "bytes": 228500,
+          "lines": 1180,
+          "sha256": "978fe70b94b4ce4800267dec211716816db022351267d46a5642e511b5665f06",
+          "git_blob_sha": "ae288567b7f86958fc833aae64c8fb3f80e6b83e"
+        }
+      ],
+      "all_full_text_identity_equal": true
+    }
+  },
+  "research_subjects": {
+    "JI": {
+      "path": "work/true-output-radial-and-divergence-identities.md",
+      "complete_actual_raw_author_text": {
+        "text": "# True-output radial and divergence identities for the covariance-deletion budget\n\nResearch date: 2026-10-08 UTC. Unit Ising 3.3.2. This is a new finite-model research note by branch_energy_audit in response to the coordinating investigator's question about the positive-time EH budget. It is not a second independent review of JD. The investigator specified the dimension-free integration-by-parts question and the restrictions on possible conclusions; the identities and proofs below were reconstructed here. The frozen EH, PG and JD texts are unchanged. No publication, independent acceptance or remote storage of this note is claimed.\n\nThe calculation does remove the explicit third tensor from one exact integrated formula. It replaces it by a precisely centered radial covariance under the actual output law, not by a proved multiple of the covariance-deletion budget. A second, Hessian-symmetric integration by parts identifies the score-weighted matrix norm which remains. An exact source-summed identity controls the score without the covariance-deletion weight, but does not control its correlation with that weight. The critical positive-time estimate remains open.\n\n## 1. Finite model, actual law and coordinates\n\nLet H be a finite zero-field free ferromagnetic Ising graph with finite nonnegative couplings. Let b>=0 be a nonzero source vector, X=sum b_x sigma_x and V=E_H X^2>0. Let q_i>0 on a finite observation set I of cardinality d and zero elsewhere, and write Q=diag(q), xi=sqrt(Q)sigma_I and q_tot=sum_I q_i. Coordinates of zero observation rate are omitted before defining d: it is the number of positive-rate observation coordinates, not |H| and not q_tot. The scalar q_tot is the sum of their rates and can differ arbitrarily from d. If I is empty all the budgets below are zero, and the positive-dimensional density formulas can be replaced by that trivial case.\n\nUse the original ordered source-pair-plus-vacuum law, with weights b_a b_b G_H(a,b)/V, including repeated physical endpoints. For each possible complete marked total-positive component C, let W_X(C)>=0 be its intrinsic current weight, A=H\\C, and\n\\[\n a_C=Z_A(0)/Z_H(0),\\qquad\n r_C(y)=Z_A(\\sqrt Q\\,y)/Z_H(\\sqrt Q\\,y),\\qquad\n \\rho_C(y)=W_X(C)r_C(y)^2 .\n \\tag{JI1}\n\\]\nDeleted spins have signal zero. The adopted component identity is sum_C rho_C(y)=Var_{H,sqrt Q y} X. Components with W_X(C)=0 have rho_C identically zero and make no contribution; no normalized escort or quotient is formed for them. If W_X(C)>0, finite real-field spin partitions are strictly positive, so rho_C(y)>0 for every y. In particular there is no isolated zero of rho_C at which an escort score would be used. Nothing below reweights the original current law as though it were a chosen independent mask law.\n\nThe time-consistent actual channel is\n\\[\n Y_t=t\\xi+\\sqrt t\\,Z,\\qquad\n p_t(y)=(2\\pi t)^{-d/2}\n \\exp[-|y|^2/(2t)-tq_{\\rm tot}/2]\\,\n \\frac{Z_H(\\sqrt Q\\,y)}{Z_H(0)},\\quad t>0 .\n \\tag{JI2}\n\\]\nHere Z is standard normal and independent of the original spin. In particular y is Y_t, not Y_t/sqrt(t), and not the unweighted magnetic field. The signal norm |xi|^2=q_tot is constant. This constant-norm fact is responsible for several cancellations below.\n\nAt field sqrt Q y define mu=E_H xi, nu=E_A xi_A, S=Cov_H(xi), T=Cov_A(xi_A), u=nu-mu, B=S-T, Gamma=Tr(B^2). The alternative posterior is evaluated at the same y but is not the original posterior conditioned on deletion. Let K_H,K_A be the third central-moment tensors and K=K_H-K_A. These are all functions of y alone, with no additional t dependence. Although their evaluation at the random Y_t changes with t, differentiating the integral against p_t holds the integration variable y fixed. In the standardized coordinate Y_t/sqrt(t), by contrast, these functions would have explicit t dependence; JI4--6 do not apply by holding that different coordinate fixed. Put\n\\[\n F(y)=\\sum_C\\rho_C(y)\\Gamma_C(y),\\qquad\n {\\cal J}(t)=V^{-1}E_{p_t}F(Y_t),\\qquad\n \\Lambda=\\|\\sqrt Q\\,G_H\\sqrt Q\\|_{\\rm op}.\n \\tag{JI3}\n\\]\nS,T are positive semidefinite. Their difference need not be. The adopted arbitrary-field covariance domination is entrywise, and the nonnegative-matrix argument gives separately ||S||,||T||<=Lambda. No Loewner deletion comparison is used.\n\nEvery proof in this note is finite dimensional. On the support of either finite prior, the signal and every centered moment have a finite bound. Ratios of its finite exponential partition sums, and the derivatives used here, grow at most exponentially in |y|; the same is true of rho_C and F. Multiplication by p_t supplies a Gaussian factor exp(-|y|^2/(2t)) times at most another exponential-linear factor. Thus polynomial factors from density differentiation are integrable. Cutoffs on balls, followed by integration by parts and removal of the cutoffs, have vanishing boundary errors for each fixed t>0; the same domination is uniform on any compact time interval contained in (0,infinity). This justifies differentiation under the integral and both integrations by parts below. The constants may depend on H,I,q and b. It proves neither a critical-scale uniform integrability statement nor a derivative-limit interchange.\n\n## 2. A complete scalar radial identity\n\nDirect differentiation of the actual density JI2, holding y fixed, gives\n\\[\n \\partial_t\\log p_t(y)\n =\\frac12\\left(\\frac{|y|^2}{t^2}-\\frac d t-q_{\\rm tot}\\right)\n =:R_t(y),\\qquad E_{p_t}R_t=0.\n \\tag{JI4}\n\\]\nIndeed E|Y_t|^2=td+t^2q_tot. Since F has no additional t dependence, the exact identity is\n\\[\n \\boxed{\\quad\n {\\cal J}'(t)\n =\\frac{1}{2t^2V}\\operatorname{Cov}_{p_t}(F(Y_t),|Y_t|^2),\n \\qquad t>0 .\n \\quad}\n \\tag{JI5}\n\\]\nThus the dimension terms must remain together as a centered radial observable. Estimating d/t, q_tot and |Y|^2/t^2 separately loses this cancellation.\n\nIf J(t)>0, define the actual energy-biased output probability Pi_t by dPi_t/dp_t=F/(V J(t)). Then\n\\[\n \\frac{{\\cal J}'(t)}{{\\cal J}(t)}\n =\\frac{E_{\\Pi_t}|Y_t|^2-td-t^2q_{\\rm tot}}{2t^2}.\n \\tag{JI6}\n\\]\nConsequently an integrable upper bound L(t) on this radial excess divided by 2t^2 is exactly the corresponding differential upper bound J'<=LJ. JI6 does not prove that radial bound. It identifies a concrete actual-output bias, rather than replacing the source law or the escort by a Gaussian reference. If J(t)=0 the covariance formula JI5 is still valid; no division is needed. At a positive finite time, p_t has positive density everywhere and F is continuous and nonnegative, so J(t)=0 forces F identically zero and hence all these budgets vanish.\n\nThe formula is compatible with JD's nonpositive initial slope. It is stated for t>0; passage to t=0 requires the fixed-finite Taylor argument in JD. The apparently singular centered radial term cannot simply be evaluated at t=0.\n\n## 3. Constant-norm derivatives and the escort score\n\nFix C with W_X(C)>0 and t>0. Normalize the positive density rho_C p_t:\n\\[\n m_{C,t}(dy)=\n \\frac{\\rho_C(y)p_t(y)\\,dy}{E_{p_t}\\rho_C},\\qquad\n \\nabla\\log m_{C,t}=2\\nu-\\mu-y/t,\\qquad\n \\nabla^2\\log m_{C,t}=2T-S-I/t.\n \\tag{JI7}\n\\]\nThis is exactly the EH escort: rho_C=W_X(C)a_C^2 exp[-tq(C)]D_C^2, so normalization removes the C-dependent constant. Here q(C)=sum_{i in C}q_i.\n\nAll gradients in the following identities are in y coordinates. For either prior, differentiation of its mean and covariance gives grad mu=S and grad S=K_H, and similarly for the alternative. Also Tr S=q_tot-|mu|^2 and Tr T=q_tot-q(C)-|nu|^2. Commuting partial derivatives of the log partition therefore gives\n\\[\n \\begin{split}\n \\nabla u&=-B,&\n \\operatorname{div}B&=-2S\\mu+2T\\nu=2Tu-2B\\mu,\\\\\n \\Delta B&=-2(S^2-T^2)-2K\\mathbin{\\cdot}\\mu\n                       +2K_A\\mathbin{\\cdot}u .\n \\end{split}\n \\tag{JI8}\n\\]\nFor example, div S=grad Tr S=-2S mu; applying a further derivative gives Delta S=-2S^2-2K_H dot mu. These formulas use constant signal norm, including the alternative's zero-embedded deleted coordinates.\n\nFor a matrix field B, define its weighted divergence componentwise by\n(div_m B)_j=sum_i[partial_i B_ij+(partial_i log m)B_ij]. The escort score in JI7 and JI8 give the exact lower-order expression\n\\[\n \\operatorname{div}_{m_{C,t}}B\n =2Su-B(\\mu+y/t).\n \\tag{JI9}\n\\]\nNeither term on the right is a third tensor. The y/t multiplier, however, is random and is not bounded by the covariance operator norm.\n\n## 4. Hessian-symmetric integration by parts\n\nThe matrix B is the Hessian in y of log Z_H(sqrt Q y)-log Z_A(sqrt Q y). Thus its first derivatives form the completely symmetric tensor K. For any smooth density m with the present Gaussian tails, this Hessian symmetry yields\n\\[\n E_m\\|\\nabla B\\|_{\\rm HS}^2\n =E_m|\\operatorname{div}_mB|^2\n   +E_m\\operatorname{Tr}[B^2\\nabla^2\\log m].\n \\tag{JI10}\n\\]\nHere is the index proof. In the sum over i,j,k, replace partial_k B_ij by partial_i B_kj. Integrate the latter derivative by parts against partial_k B_ij. When partial_k is moved onto div_m B, a derivative of the density score is produced. Integrating that first term once more gives sum_j (div_m B)_j^2; the score derivative gives sum_ijk B_kj B_ij partial_ik log m=Tr(B^2 Hess log m). This fixes the sign and uses no commutation of S and T.\n\nApplying JI10 to JI7 and substituting JI9 proves\n\\[\n \\boxed{\\quad\n E_{m_{C,t}}\\|K\\|_{\\rm HS}^2\n +E_{m_{C,t}}\\operatorname{Tr}[B^2(I/t+S-2T)]\n =E_{m_{C,t}}|2Su-B(\\mu+Y_t/t)|^2 .\n \\quad}\n \\tag{JI11}\n\\]\nIf 0<t<1/(2Lambda), the matrix I/t+S-2T is at least kappa_t I, where kappa_t=1/t-2Lambda>0. Hence the right side is at least E_m||K||^2+kappa_t E_m Gamma. This is a lower bound on the score-weighted divergence norm, not the upper bound on ||K||^2 by Gamma that a growth estimate would need.\n\nGlobal spin flip makes m even and u odd, so E_m u=0. The same strong log concavity and its Poincare inequality give\n\\[\n E_{m_{C,t}}|u|^2\n \\le \\frac{t}{1-2t\\Lambda}\\,E_{m_{C,t}}\\Gamma .\n \\tag{JI12}\n\\]\nThis is the finite EH estimate in the current Y_t coordinates. It controls 2Su in JI11, but does not control B(mu+Y_t/t) by the same energy. A Poincare upper bound on a function's variance cannot be reversed to bound its next derivative. No such reverse inequality is asserted here.\n\nOne can also apply an ordinary first integration by parts to ||K||^2 and substitute the Laplacian in JI8. In JD9, its trace term and the K_A dot u term then cancel, leaving\nE_m[(2nu-mu+Y/t) dot grad Gamma/2+(|u|^2-q(C))Gamma].\nA second integration by parts, together with Tr S=q_tot-|mu|^2 and Tr T=q_tot-q(C)-|nu|^2, reduces this exactly to E_m[Gamma R_t]. This independently checks JI5 and shows precisely where the explicit third-tensor expression has gone. It does not remove the centered radial bias.\n\n## 5. A source-summed score balance\n\nThe original component identity supplies another cancellation before Gamma is inserted. Let\nc(y)=Cov_{H,sqrt Q y}(X,xi), and write Z_X(y)=Var_{H,sqrt Q y}X=sum_C rho_C(y). Under the original output innovation, finite Bayes differentiation gives the posterior-variance drift\nd Z_X = stochastic part - |c|^2 dt.\nOn the other hand each rho_C has drift rho_C(|u_C|^2-q(C)), as in JD7. Equality of the deterministic drifts gives the pointwise finite-field identity\n\\[\n \\boxed{\\quad\n \\sum_C\\rho_C(y)\\,[q(C)-|u_C(y)|^2]\n =|c(y)|^2 .\n \\quad}\n \\tag{JI13}\n\\]\nFor a direct static verification, grad rho=2rho u, Delta rho=rho(4|u|^2-2Tr B), and Tr B=q(C)+2mu dot u+|u|^2. Thus the original-field generator (1/2)Delta+mu dot grad applied to rho is rho(|u|^2-q(C)). Applying the same generator to the genuine posterior variance gives -|c|^2. This calculation uses the actual alternative likelihood and the same source normalization V; it neither conditions original colors on C nor introduces a chosen mask.\n\nIn particular, define\n\\[\n \\begin{split}\n H(t)&=V^{-1}E_{p_t}\\sum_C\\rho_C|u_C|^2,\\\\\n Q_*(t)&=V^{-1}E_{p_t}\\sum_C\\rho_C q(C),\\\\\n P(t)&=V^{-1}E_{p_t}|c|^2 .\n \\end{split}\n \\qquad Q_*(t)=H(t)+P(t).\n \\tag{JI14}\n\\]\nAll three quantities are nonnegative. With b>=0, arbitrary-field covariance domination and FKG give componentwise\n0<=Cov_h(X,sigma_i)<=sum_a b_a G_H(a,i). Therefore\n|c|^2<=b^T G_H Q G_H b<=Lambda b^T G_H b=Lambda V.\nThe last inequality follows by factoring G_H^{1/2}; it does not require invertibility. Thus\n\\[\n 0\\le P(t)\\le\\Lambda,\\qquad\n 0\\le H(t)\\le\\frac{t}{1-2t\\Lambda}{\\cal J}(t),\\qquad\n Q_*(t)\\le\\Lambda+\\frac{t}{1-2t\\Lambda}{\\cal J}(t)\n \\quad(0<t<1/(2\\Lambda)).\n \\tag{JI15}\n\\]\nThe first bound holds at all finite times. Also, if v(t)=V^{-1}E Var(X|Y_t), then v'=-P, v(0)=1 and 0<=v<=1. These are dimension-free finite scalar statements.\n\nThe comparison JI15 goes in the displayed direction. It does not upper-bound J by a first moment of q(C), and it cannot close the positive-time budget by reversing an implication.\n\n## 6. Why multiplying the source balance by Gamma is not justified\n\nAt a field y with Z_X(y)>0 define pi_y(C)=rho_C(y)/Z_X(y), h_C=q(C)-|u_C|^2 and Gamma_bar=E_pi Gamma_C. This pi_y is a normalized finite set of field-dependent component weights. It is not renamed as the original zero-field current law or as the conditional law of an actually sampled current given the separate spin observation. Its normalizer is Z_X(y)=Var_h X, not the original V. In the present finite nonzero-source model it is positive; a hypothetical zero value could simply be assigned zero contribution without dividing. Since E_pi h_C=|c(y)|^2/Z_X(y), the definition of covariance yields exactly\n\\[\n \\sum_C\\rho_C h_C\\Gamma_C\n =|c|^2\\Gamma_{\\rm bar}\n   +Z_X\\,\\operatorname{Cov}_{\\pi_y}(h_C,\\Gamma_C).\n \\tag{JI16}\n\\]\nThe mean term is nonnegative, but the covariance has not been assigned a sign. In particular h_C is not automatically nonnegative: an unobserved deleted C has q(C)=0, while u_C can be nonzero because the deletion affects observed spins. This observation concerns the exact finite integrand and is not a claimed critical or averaged counterexample.\n\nThus JD9 may be written with a paid nonpositive contribution -|c|^2 Gamma_bar, together with the remaining signed source-component covariance in JI16, the third-tensor square and cross term, and its nonpositive matrix trace term. The unweighted cancellation JI13 cannot simply be inserted separately into each Gamma_C-weighted summand. This identifies a second precise failure of a naive closure.\n\nThe present calculations do not show that the true source-component covariance in JI16 is negative, or that J increases at some time, or that EH's sufficient budget is false. Nor does PG's large-field pointwise obstruction supply any such averaged counterexample.\n\n## 7. Critical scope, source record and status\n\nFor the Gaussian critical normalization in EH, Lambda<=1 survives finite observer cutoff and true finite outer boxes. Hence the finite constants in JI12 and JI15 are uniform at any fixed t<1/2. Nevertheless JI5 contains an unproved energy-biased radial excess, JI11 contains an unproved score-weighted matrix estimate, and JI16 contains an unproved signed source-component covariance. The individual quantities d and sum q can grow. These formulas do not establish a uniform bound by J(0), a scale-uniform derivative interval, or the same-SQ integrated positive-time budget. No infinite-volume differentiation or exchange with the critical scale is claimed. The original conformal-limit problem, unconditional Binder amplitude and positive native-energy event remain open.\n\nActual fresh reading for this note: the complete 208 literal lines of JD, \"Exact drift of the posterior-weighted covariance deletion budget\", actual ACACIA0047/ising-model blob f2ba4f6cdc6e80bafd2445076839bff9b352229c, 16,104 UTF-8 bytes /208 LF, SHA-256 4c68f101712f879784eb11cec87aa711e5c6f28a9b2ca860a063e214943ef9fc. JD is by frontier_intake and this unit's coordinating investigator. Its JD1--9 definitions and exact finite filtering calculation were reconstructed for the present author research; no new independent-review vote for JD is claimed.\n\nRetained, previously complete reading and mathematical reconstruction: EH raw 44c174bd8929cfd1cbf79052ae1723455d7835fb, 21,365 bytes /235 LF, SHA-256 4ff5defccb6e7cd97d3a43c195cc31c0ec41c4ea57ebbf191c1e284236881fc4; final canonical fcadb26f846610e5e80834f49844d4d065aa0119, 22,226 bytes /235 LF, SHA-256 852536c99a5553436a3adb48a046d96752bf670e28d82b39692aeb239f5b2d2e, planned path work/true-likelihood-escort-covariance-bridge.md. EH supplies the adopted source-component identity, real-field covariance domination and escort Poincare interface. The new calculations use their finite forms only. The full EH+PG non-author review was previously completed and actually saved as c6df040f3a58d7294509687a75ea98750ce2f2e0, 36,904 bytes /264 LF, SHA-256 9ce1c800bd50a64df5d147a0fddab5363a986875fb9137535c63ca42fa4729f9, with my complete readback at 2026-10-08 11:20:58 UTC. That prior reviewer role is not a claim of non-authorship of this new note.\n\nThe underlying arbitrary-field covariance input was previously read from Ding--Song--Sun, https://arxiv.org/html/2107.09243v3, parsed definition/Theorem 1.1/Corollary 1.3 lines 48--83 and corollary proof lines 263--286, not their complete induction proof. The adopted strong-convexity Poincare input was previously checked against Carlen--Cordero-Erausquin--Lieb, https://arxiv.org/pdf/1106.0709v2, parsed lines 0--154 and 246--459, including the p=2 proof, not the whole paper. No new web lookup or stronger external theorem is asserted in this note.\n\nThe peer finite current interface native-witness-response.md and its review at pin 25df46635032d00e6cc751fdb62e60e063d8937d were both fully read in the prior EH review; their actual blobs are 97a40fe3eafd90e7bdf95ca4692b9f19eacfc132 and ae47ff5ea0ce2ed752f1e1f478031f26c3db62ed under research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/. This is retained reading, not a new scan of all ancestor files. No numerical search, toy-model computation, repository mutation or forum message was used for this new derivation. This standalone author candidate has not undergone independent review.\n",
+        "bytes": 18004,
+        "lines": 203,
+        "sha256": "258e54503c8f7d60ed352bb1220e3607d6add6014a67e848b44f4f1acf0afc00",
+        "git_blob_sha": "f9b142df4cf39dcc28e157300cb19b8bf6b3d5cc",
+        "actual": true,
+        "freeze_utc": "2026-10-08 11:35:16 UTC",
+        "actual_single_object_readback_utc": "2026-10-08 11:39:49 UTC",
+        "create_utc": "2026-10-08 11:39:37 UTC"
+      },
+      "canonical": {
+        "bytes": 19018,
+        "lines": 203,
+        "sha256": "075f196c8c6f58486ecc677108d4ef336e1b9e7fade04c1f8322dedab862b559",
+        "git_blob_sha": "69cfe9b57160d972f7b4ae2d5189492f60fe564b"
+      },
+      "complete_actual_reversible_map": {
+        "text": "{\n  \"schema\": \"ising-3.3.2/ji-canonical-binding/v1\",\n  \"prepared_utc\": \"2026-10-08 11:53:52 UTC\",\n  \"raw\": {\n    \"bytes\": 18004,\n    \"lines\": 203,\n    \"sha256\": \"258e54503c8f7d60ed352bb1220e3607d6add6014a67e848b44f4f1acf0afc00\",\n    \"git_blob_sha\": \"f9b142df4cf39dcc28e157300cb19b8bf6b3d5cc\",\n    \"actual\": true,\n    \"freeze_utc\": \"2026-10-08 11:35:16 UTC\",\n    \"actual_single_object_readback_utc\": \"2026-10-08 11:39:49 UTC\",\n    \"create_utc\": \"2026-10-08 11:39:37 UTC\"\n  },\n  \"canonical\": {\n    \"bytes\": 19018,\n    \"lines\": 203,\n    \"sha256\": \"075f196c8c6f58486ecc677108d4ef336e1b9e7fade04c1f8322dedab862b559\",\n    \"git_blob_sha\": \"69cfe9b57160d972f7b4ae2d5189492f60fe564b\"\n  },\n  \"path\": \"work/true-output-radial-and-divergence-identities.md\",\n  \"review_path\": \"work/review-true-output-radial-and-divergence-identities.md\",\n  \"replacements\": [\n    {\n      \"raw_line\": 3,\n      \"from\": \"Research date: 2026-10-08 UTC. Unit Ising 3.3.2. This is a new finite-model research note by branch_energy_audit in response to the coordinating investigator's question about the positive-time EH budget. It is not a second independent review of JD. The investigator specified the dimension-free integration-by-parts question and the restrictions on possible conclusions; the identities and proofs below were reconstructed here. The frozen EH, PG and JD texts are unchanged. No publication, independent acceptance or remote storage of this note is claimed.\",\n      \"to\": \"Research date: 2026-10-08 UTC. Unit Ising 3.3.2. This is a new finite-model research note by branch_energy_audit in response to the coordinating investigator's question about the positive-time EH budget. It is not a second independent review of JD. The investigator specified the dimension-free integration-by-parts question and the restrictions on possible conclusions; the identities and proofs below were reconstructed here. The frozen EH, PG and JD texts are unchanged. No publication, independent acceptance or remote storage of this note is claimed. The no-storage/no-review and planned-path wording records the author-freeze stage. This canonical links the complete [nonauthor review](review-true-output-radial-and-divergence-identities.md), which found no required mathematical or scope correction. The unchanged [EH bridge](true-likelihood-escort-covariance-bridge.md) is published at d54f83ead008ad463246fe6610b0905291a4c153, and the [JD drift](posterior-covariance-deletion-drift.md) at 4adf61fde8dcc94bd7e7745b34297bf7d633931b.\"\n    },\n    {\n      \"raw_line\": 203,\n      \"from\": \"The peer finite current interface native-witness-response.md and its review at pin 25df46635032d00e6cc751fdb62e60e063d8937d were both fully read in the prior EH review; their actual blobs are 97a40fe3eafd90e7bdf95ca4692b9f19eacfc132 and ae47ff5ea0ce2ed752f1e1f478031f26c3db62ed under research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/. This is retained reading, not a new scan of all ancestor files. No numerical search, toy-model computation, repository mutation or forum message was used for this new derivation. This standalone author candidate has not undergone independent review.\",\n      \"to\": \"The peer finite current interface native-witness-response.md and its review at pin 25df46635032d00e6cc751fdb62e60e063d8937d were both fully read in the prior EH review; their actual blobs are 97a40fe3eafd90e7bdf95ca4692b9f19eacfc132 and ae47ff5ea0ce2ed752f1e1f478031f26c3db62ed under research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/. This is retained reading, not a new scan of all ancestor files. No numerical search, toy-model computation, repository mutation or forum message was used for this new derivation. This standalone author candidate has not undergone independent review. The final pending-review/no-write statements preserve preparation history. The raw manuscript was actually saved as f9b142df4cf39dcc28e157300cb19b8bf6b3d5cc and fully read back at 2026-10-08 11:39:49 UTC. The complete raw-review prefix was separately saved as fab97399bb17eb85c2a6e257cb61fcff0e6c1daa, 27027 B /151 LF, SHA-256 e593a117d25f669d751e4d15cd2101eb703e355f6ef85283bf12dcc15ba90fcf, and fully read back at 2026-10-08 11:50:14 UTC. Exact canonical binding and later path/tree/commit/ref publication are separate actions.\"\n    }\n  ],\n  \"verification\": {\n    \"full_forward_equal\": true,\n    \"full_inverse_equal\": true,\n    \"display_blocks\": 16,\n    \"all_math_blocks_equal\": true,\n    \"changed_raw_lines\": [\n      3,\n      203\n    ]\n  },\n  \"scope\": \"Only history/navigation additions, no required mathematical or scope repair. All JI1–JI16 and all other mathematical assertions are unchanged.\",\n  \"raw_review_prefix\": {\n    \"bytes\": 27027,\n    \"lines\": 151,\n    \"sha256\": \"e593a117d25f669d751e4d15cd2101eb703e355f6ef85283bf12dcc15ba90fcf\",\n    \"git_blob_sha\": \"fab97399bb17eb85c2a6e257cb61fcff0e6c1daa\",\n    \"actual\": true,\n    \"freeze_utc\": \"2026-10-08 11:49:00 UTC\",\n    \"actual_single_object_readback_utc\": \"2026-10-08 11:50:14 UTC\",\n    \"create_utc\": \"2026-10-08 11:50:05 UTC\"\n  },\n  \"root_raw_read\": {\n    \"completed_utc\": \"2026-10-08 11:43:13 UTC\",\n    \"actual_git_blob_sha\": \"f9b142df4cf39dcc28e157300cb19b8bf6b3d5cc\",\n    \"fresh_ranges\": [\n      [\n        1,\n        103\n      ],\n      [\n        104,\n        203\n      ]\n    ],\n    \"all_203_lines_read\": true,\n    \"scope\": \"Root author-direction reading of all JI1–JI16 and complete source/scope text; independent review has been assigned separately. Checked the fixed-y density derivative, Hessian-symmetric integration by parts and both source-summed identities.\"\n  },\n  \"root_review_prefix_read\": {\n    \"completed_utc\": \"2026-10-08 11:53:21 UTC\",\n    \"actual_git_blob_sha\": \"fab97399bb17eb85c2a6e257cb61fcff0e6c1daa\",\n    \"fresh_ranges\": [\n      [\n        1,\n        76\n      ],\n      [\n        77,\n        151\n      ]\n    ],\n    \"all_151_lines_read\": true,\n    \"scope\": \"Root complete reading of the nonauthor JI review, including all integration-by-parts details, source normalization and the finite three-vertex calibration. Root supplied the question direction and is not a second independent reviewer.\"\n  },\n  \"roles\": \"branch_energy_audit authored JI after root's question direction; occupied_proof_review supplied the separate full nonauthor review. Its retained complete JD/EH reading is disclosed. Root author-direction reading is not an additional independent vote.\",\n  \"source_boundary\": \"Finite EH/JD interfaces and precisely retained NW/DSS/CCL reading only. CG, dose-path research and later peer developments are not premises. Positive-time critical control remains OPEN.\",\n  \"publication_boundary\": \"Preparation identities only. Actual canonical/map preservation, full independent binding and path/tree/commit/ref publication are separate operations.\"\n}\n",
+        "bytes": 6818,
+        "lines": 90,
+        "sha256": "f6518dd0a7246c06abbf53bb953c2ddbf8efd7c3a205c1cad25464ac5117d802",
+        "git_blob_sha": "f586b7eb479db8cece3985ab396d45d72c9b2105"
+      },
+      "actual_canonical_map_readback": {
+        "completed_utc": "2026-10-08 11:53:53 UTC",
+        "all_equal": true,
+        "objects": [
+          {
+            "key": "ji.canonical",
+            "bytes": 19018,
+            "lines": 203,
+            "sha256": "075f196c8c6f58486ecc677108d4ef336e1b9e7fade04c1f8322dedab862b559",
+            "git_blob_sha": "69cfe9b57160d972f7b4ae2d5189492f60fe564b",
+            "whole_text_equal": true
+          },
+          {
+            "key": "ji.binding",
+            "bytes": 6818,
+            "lines": 90,
+            "sha256": "f6518dd0a7246c06abbf53bb953c2ddbf8efd7c3a205c1cad25464ac5117d802",
+            "git_blob_sha": "f586b7eb479db8cece3985ab396d45d72c9b2105",
+            "whole_text_equal": true
+          }
+        ]
+      },
+      "root_raw_or_author_read": {
+        "completed_utc": "2026-10-08 11:43:13 UTC",
+        "actual_git_blob_sha": "f9b142df4cf39dcc28e157300cb19b8bf6b3d5cc",
+        "fresh_ranges": [
+          [
+            1,
+            103
+          ],
+          [
+            104,
+            203
+          ]
+        ],
+        "all_203_lines_read": true,
+        "scope": "Root author-direction reading of all JI1–JI16 and complete source/scope text; independent review has been assigned separately. Checked the fixed-y density derivative, Hessian-symmetric integration by parts and both source-summed identities."
+      }
+    },
+    "CG": {
+      "path": "work/independent-vacancy-schwartz-gaussianization.md",
+      "complete_actual_raw_author_text": {
+        "text": "# All Schwartz moments of an independently punctured field on a Gaussianizing branch\n\nResearch date: 2026-10-08 UTC. Unit Ising 3.3.2. Author: this unit's coordinating investigator. This is a new composition of the separately attributed CA covariance concentration, SD Schwartz/Lee--Yang estimates and CLK finite fourth-kernel comparison. Those manuscripts and other units are unchanged. The present text is an author candidate; independent review, actual preservation and publication are separate later actions.\n\nThe result concerns the actual experiment that samples an independent plane mask and then samples a fresh free Ising model in its complement. On the same specified scale list, conditional on a branch where the original Gaussian-source Binder deficit tends to zero, every fixed Schwartz cylinder has an entire moment-generating function asymptotic to the Gaussian with its actual PRELIMIT averaged covariance. All mixed moments have the corresponding Wick asymptotics. The field laws are tight and every subsequential limit along that branch is Gaussian, possibly degenerate. Convergence or identification of the averaged covariance is not supplied. This neither proves the existence of that branch nor solves the original non-Gaussian conformal-limit problem.\n\n## 1. Original normalization and the actual deleted-field experiment\n\nUse the prescribed zero-field critical free nearest-neighbor Ising state on Z^3. For every real R>=1 put\n\\[\n g(u)=e^{-|u|^2/2},\\qquad w_R(x)=g(x/R),\\qquad\n V_R=E\\left(\\sum_xw_R(x)\\sigma_x\\right)^2,\\qquad\n B_R=-\\kappa_4\\left(V_R^{-1/2}\\sum_xw_R(x)\\sigma_x\\right)\n     =2\\delta_R .\n \\tag{CG1}\n\\]\nThus V_R is always the variance in the original full state. It is not replaced by a random deleted-domain variance, a compact-source variance or a fitted scaling power. The retained SD framework gives 0<B_R<=2.\n\nFor a finite deterministic set B of deleted vertices, sample the genuine zero-field free state on Z^3\\B, embed its field by zero at deleted coordinates, and define\n\\[\n \\Psi_R^B(f)=V_R^{-1/2}\\sum_{x\\notin B} f(x/R)\\sigma_x,\\qquad\n C_{R,B}(f,h)=E_B\\Psi_R^B(f)\\Psi_R^B(h).\n \\tag{CG2}\n\\]\nFor fixed R and Schwartz f the lattice source is summable, so this is a bounded random variable and all its moments and complex exponential moments exist. The spin field itself is a tempered lattice distribution. Its conditional mean is zero by spin flip. The notation E_B denotes the newly sampled induced free model, not original spins with their coefficients merely masked.\n\nThe domain statements below hold uniformly over all finite deterministic B. Consequently they may be integrated against any probability on such B at a fixed R. In the CA application B is finite almost surely because its independent inclusion probabilities have finite sum. No original-current posterior, collision conditioning or auxiliary vacuum is used as a replacement mask law.\n\n## 2. A fourth-defect and covariance envelope uniform over the deleted domain\n\nFix ell>3 and let p_ell(f)=sup_u(1+|u|)^ell |f(u)|. SD3--SD4 give a constant A_ell independent of the real scale and the test. Their construction dominates |f(./R)| by a positive summable combination of integer translates of w_R, with total coefficient at most A_ell p_ell(f). The original variance square root and the original positive-source fourth-defect fourth root are subadditive and translation invariant. The proof uses translation invariance only in the original full state.\n\nThe adopted CLK16 comparison says, on a common finite vertex set and for 0<=J'<=J, that the zero-field fourth truncated correlation satisfies 0<=-U_4^{J'}(x_1,x_2,x_3,x_4)<=-U_4^J(x_1,x_2,x_3,x_4), including repeated labels. To use it for deletion, set the incident couplings of B to zero and put source coefficient zero at B. The extra isolated spins then have no effect. Apply this inequality first at finite sources in a finite free graph, and sum against nonnegative coefficients. GKS gives the analogous variance comparison. Free exhaustion followed by the summable source cutoff at fixed R gives\n\\[\n \\begin{split}\n E_B|\\Psi_R^B(f)|^2\n &\\le E_B\\Psi_R^B(|f|)^2\n \\le A_\\ell^2p_\\ell(f)^2,\\\\\n 0\\le D_{4,R,B}(|f|)\n &:=-\\kappa_{4,B}\\bigl(\\Psi_R^B(|f|)\\bigr)\n \\le A_\\ell^4p_\\ell(f)^4B_R,\\\\\n |C_{R,B}(f,h)|\n &\\le A_\\ell^2p_\\ell(f)p_\\ell(h).\n \\end{split}\n \\tag{CG3}\n\\]\nThe first inequality for a complex f is understood as the absolute-square bound; the covariance in the last line is complex bilinear with no conjugation. Positive correlations bound absolute coefficient sums.\n\nThe finite comparison, followed by SD's ORIGINAL-state envelope, is the reason these bounds are uniform in B. No translated environment is equated to a punctured environment. No general monotonicity of higher Ursell functions is assumed. For a fixed R the error from truncating any source is bounded by its lattice l1 tail divided by sqrt(V_R), deterministically in every deleted model, which justifies the moment and exponential passages used here.\n\n## 3. Conditional all-order cumulants, including signed probes\n\nFor a nonnegative finite source a in any finite ferromagnetic model, the retained scalar Lee--Yang product and its paired-zero power sum give\n\\[\n E e^{zX_a}=e^{\\gamma_a z^2/2}\\prod_j(1+\\alpha_{j,a}z^2),\\qquad\n \\alpha_{j,a}\\ge0,\\qquad D_4(a)=12\\sum_j\\alpha_{j,a}^2,\n \\qquad\n |\\kappa_{2m}(X_a)|\\le\n \\frac{(2m)!}{m}12^{-m/2}D_4(a)^{m/2},\\quad m\\ge2.\n \\tag{CG4}\n\\]\nHere X_a=sum_x a_x sigma_x is the linear spin observable. Its generating function and its scalar cumulants are distinguished explicitly. A possible Gaussian entire factor contributes only to order two. The power-sum inequality is sum alpha^m<=(sum alpha^2)^{m/2}. The fixed-source finite-volume and summable-source passages are those of SD9/UC16. The external input is the positive-source product; a signed-source Lee--Yang zero theorem is not required.\n\nFor clarity, the positive polarization calculation is repeated. For n positive sources, the mixed cumulant equals (1/n!) sum_{S subset [n]}(-1)^{n-|S|} times the scalar cumulant of their subset sum. Normalize each source by its p_ell seminorm and by sqrt(V_R). For every subset, its deleted-domain fourth root is at most its original-state fourth root, which is at most n A_ell B_R^{1/4}. CG4, the 2^n subsets, and n^n<=e^n n! give the positive-slot bound. Expanding the positive and negative parts of each real source costs a further factor at most 2^n. Zero probes are immediate. Exactly the SD constant therefore works uniformly in every B:\n\\[\n \\left|\\kappa_{2m,B}\\bigl(\n \\Psi_R^B(f_1),\\ldots,\\Psi_R^B(f_{2m})\\bigr)\\right|\n \\le \\frac{(2m)!}{m}K_\\ell^{2m}B_R^{m/2}\n       \\prod_{j=1}^{2m}p_\\ell(f_j),\\qquad\n K_\\ell=4e A_\\ell12^{-1/4},\\quad m\\ge2 .\n \\tag{CG5}\n\\]\nOdd cumulants vanish. The f_j here are arbitrary fixed real Schwartz functions, with repetitions allowed; complex coefficient combinations follow by multilinearity. Positive/negative parts need not be smooth: the finite-source inequality and SD envelope require only summability and the seminorm bound. Smoothness is used for the later field space.\n\nThis is an all-order estimate for the conditional induced Ising law, before averaging the mask. The fourth-kernel comparison enters once, through CG3 and positive subset sums. It is not being extended without proof to a signed higher-order monotonicity statement.\n\n## 4. An entire-cylinder approximation uniform in the mask\n\nFix real Schwartz functions f_1,...,f_k. For z in C^k define\n\\[\n F_z=\\sum_{j=1}^k z_j f_j,\\qquad\n r(z)=\\sum_j|z_j|p_\\ell(f_j),\\qquad\n u_R(z)=K_\\ell^2 r(z)^2\\sqrt{B_R},\\qquad\n {\\cal M}_{R,B}(z)=E_B e^{\\Psi_R^B(F_z)} .\n \\tag{CG6}\n\\]\nAll covariance and cumulant forms below are complex multilinear. At each fixed R, the generating function is entire because the finitely many sampled l1 sources bound the exponent deterministically, uniformly in B.\n\nOn the balanced convex region u_R(z)<1, CG5 gives a normally convergent cumulant series, with\n\\[\n {\\cal M}_{R,B}(z)=\n \\exp\\left\\{\\tfrac12 C_{R,B}(F_z,F_z)+{\\cal R}_{R,B}(z)\\right\\},\n \\qquad\n |{\\cal R}_{R,B}(z)|\n \\le\\sum_{m\\ge2}\\frac{u_R(z)^m}{m}\n \\le \\frac{u_R(z)^2}{2(1-u_R(z))}.\n \\tag{CG7}\n\\]\nThis identity first holds near zero, where the actual generating function has its usual analytic logarithm. Both that generating function and the exponential of the normally convergent cumulant series are analytic on the whole connected region; the identity theorem extends their equality there. This constructs the required branch without assuming that an arbitrary signed source has Lee--Yang zeros on an axis.\n\nUsing CG3 in the quadratic term gives the explicit conditional estimate\n\\[\n \\left|{\\cal M}_{R,B}(z)\n       -e^{C_{R,B}(F_z,F_z)/2}\\right|\n \\le e^{A_\\ell^2r(z)^2/2}\n       \\left[\\exp\\!\\left\\{\\frac{u_R(z)^2}{2(1-u_R(z))}\\right\\}-1\\right].\n \\tag{CG8}\n\\]\nIt is uniform in B. On a branch B_R->0, each fixed compact set of z eventually has u_R<=1/2, and the right side is O(B_R), with a constant depending on that compact set and the fixed probes. This part of the argument uses no covariance concentration and applies to any law of finite masks: it approximates that law's mixture by the corresponding mixture of centered Gaussians with RANDOM conditional covariance.\n\n## 5. The CA input and the extension from Gaussian envelopes to all Schwartz probes\n\nNow specialize to the exact CA original independent rational plane mask. Keep the unchanged PD/AV/CA selected list of real scales, denoted S_Q, the plane P={x_1=0}, and its fixed Gaussian plane normalization lambda_R^{pl,G}. Explicitly the coefficients and inclusion probabilities are\n\\[\n q_{R,i}=w_R(i)/\\lambda_R^{\\rm pl,G},\\qquad\n \\Pi_{\\alpha,R}(i\\in B)=\n \\frac{\\alpha q_{R,i}}{1+\\alpha q_{R,i}},\\qquad i\\in P,\\quad \\alpha\\ge0.\n \\tag{CG9}\n\\]\nHere lambda_R^{pl,G} is precisely the unchanged quantity of CA11--CA12 and its referenced PD calibration, not a newly chosen normalization. The needed adopted facts are sum_i q_{R,i}<infinity at each R, q_R^*->0 on S_Q and the CA covariance-concentration statement below. The law in CG9 is a product law on site flags. After sampling it, sample the actual free spins in Z^3\\B as in CG2.\n\nFor any deterministic real arrays |c_{R,x}^{(j)}|<=C_j w_R(x)/sqrt(V_R), CA19 proves on every hypothesized SAME-LIST branch R_n in S_Q with delta_{R_n}->0 that\n\\[\n \\sup_{0\\le\\alpha\\le M}\n \\operatorname{Var}_{\\Pi_{\\alpha,R_n}}\n \\left(E_B\\left\\{\n    \\left[\\sum_xc_{R_n,x}^{(i)}\\sigma_x\\right]\n    \\left[\\sum_yc_{R_n,y}^{(j)}\\sigma_y\\right]\\right\\}\\right)\n \\longrightarrow0\n \\qquad(M<\\infty).\n \\tag{CG10}\n\\]\nDeleted coordinates in the sums are zero. This is an adopted theorem of CA, including its exact cavity-calibrated transfer from the annealed mask to the independent one. Its proof retains the actual original V_R and a finite single-vacancy ratio rho>0, and supplies no convergence rate for the finite-box boundary error. The supremum concerns separate variances at each dose, not a pathwise supremum of a jointly coupled process. Existence of the Binder-vanishing branch is not asserted.\n\nArbitrary Schwartz functions need not be bounded by a fixed multiple of the Gaussian. To pass beyond this hypothesis, choose a fixed smooth cutoff 0<=chi<=1, chi=1 on the unit ball, chi=0 outside the radius-two ball. Let f^{(L)}(u)=chi(u/L)f(u). For every fixed L this is compactly supported and is bounded by some finite constant times g(u), with that constant independent of R. Also p_ell(f-f^{(L)})->0 as L->infinity. CG3 implies, deterministically for every B and R,\n\\[\n \\begin{split}\n |C_{R,B}(f,h)-C_{R,B}(f^{(L)},h^{(L)})|\n &\\le \\varepsilon_L(f,h),\\\\\n \\varepsilon_L(f,h)\n &=A_\\ell^2\\{p_\\ell(f-f^{(L)})p_\\ell(h)\n       +p_\\ell(f^{(L)})p_\\ell(h-h^{(L)})\\}\n \\longrightarrow0 .\n \\end{split}\n \\tag{CG11}\n\\]\nFor real random variables, their standard-deviation difference is at most the L2 norm of their difference, since centering is an orthogonal projection. Apply CG10 at fixed L, followed by CG11, and let R_n grow BEFORE L. It follows that, for every fixed real Schwartz pair,\n\\[\n \\boxed{\\quad\n \\sup_{0\\le\\alpha\\le M}\\tau_{ij}(\\alpha,R_n)\\longrightarrow0,\\qquad\n \\tau_{ij}(\\alpha,R)=\n \\sqrt{\\operatorname{Var}_{\\Pi_{\\alpha,R}}\n        C_{R,B}(f_i,f_j)} .\n \\quad}\n \\tag{CG12}\n\\]\nThe truncation error is uniform in the dose because CG11 is uniform in B. No uniform Gaussian-envelope constant as L grows, no automatic power rate and no simultaneous source-cutoff/scale exchange is used. Entrywise concentration of each fixed finite Schwartz covariance matrix is the resulting extension of CA19.\n\n## 6. Averaging the actual generating functions around the prelimit mean covariance\n\nLet bar C_{alpha,R}(f,h)=E_{Pi_{alpha,R}} C_{R,B}(f,h), and let cal M_{alpha,R}(z) denote the generating function of the actual mask-then-free-spin mixture. This averaged covariance is deterministic and positive semidefinite on real tests; CG3 bounds it uniformly. Define the complex centered variable\n\\[\n W_B(z)=\\tfrac12\\{C_{R,B}(F_z,F_z)\n                      -\\bar C_{\\alpha,R}(F_z,F_z)\\}.\n \\quad\n E_\\Pi W_B=0,\\qquad\n |W_B|\\le A_\\ell^2r(z)^2,\\qquad\n E_\\Pi|W_B|^2\n \\le\\tfrac14\\left(\\sum_{i,j}|z_i z_j|\\tau_{ij}(\\alpha,R)\\right)^2 .\n \\tag{CG13}\n\\]\nThe final inequality is the L2 triangle inequality for centered REAL covariance entries with complex coefficients. It needs no order of complex numbers and no matrix-valued concentration theorem.\n\nThe elementary complex identity e^w-1-w=w^2 integral_0^1(1-v)e^{vw}dv gives\n\\[\n \\left|E_\\Pi e^{W_B}-1\\right|\n \\le \\tfrac12e^{A_\\ell^2r(z)^2}E_\\Pi|W_B|^2 .\n \\tag{CG14}\n\\]\nAverage CG8 first, then factor out exp(bar C(F_z,F_z)/2) and apply CG13--CG14. For any compact K in C^k, on the sufficiently large B_R->0 tail there is a finite C_{K,f} such that\n\\[\n \\begin{split}\n \\sup_{z\\in K}\n \\left|{\\cal M}_{\\alpha,R}(z)\n       -e^{\\bar C_{\\alpha,R}(F_z,F_z)/2}\\right|\n &\\le C_{K,f}\\left[\n       B_R+\\sum_{i,j}\\tau_{ij}(\\alpha,R)^2\\right],\\\\\n \\sup_{0\\le\\alpha\\le M}\\sup_{z\\in K}\n \\left|{\\cal M}_{\\alpha,R_n}(z)\n       -e^{\\bar C_{\\alpha,R_n}(F_z,F_z)/2}\\right|\n &\\longrightarrow0 .\n \\end{split}\n \\tag{CG15}\n\\]\nAll constants on this display depend only on the fixed family, compact K and chosen seminorm, once B_R is sufficiently small. The actual mean covariance is retained at EVERY prelimit scale and dose. An unproved limit for it is never inserted into an exponential. The conditional Ising remainder is O(B_R); the mixing error is paid by the variance of the conditional covariance.\n\nIf the fixed probes already have Gaussian envelopes, CA supplies its quantitative delta-plus-calibration-error bound for the second term. For arbitrary Schwartz probes this proof gives the displayed convergence by a cutoff argument, without claiming the same rate.\n\n## 7. All mixed moments and finite-dimensional limits\n\nFix n tests, allowing repetitions. Both functions in the difference in CG15 are entire. Cauchy's integral formula on a fixed polydisc for their relevant mixed derivative gives\n\\[\n \\sup_{0\\le\\alpha\\le M}\n \\left|\n E_{\\alpha,R_n}\\prod_{j=1}^n\\Psi_{R_n}^B(f_j)\n -\\sum_{\\pi\\in\\operatorname{Pair}(n)}\n     \\prod_{\\{a,b\\}\\in\\pi}\\bar C_{\\alpha,R_n}(f_a,f_b)\n \\right|\\longrightarrow0 .\n \\tag{CG16}\n\\]\nHere Pair(n) denotes all pairings of [n]. For odd n the pairing sum is zero and the mixture moment is exactly zero by conditional spin flip. For n=2 the identity is exact at every scale. For all even n>=4 this is the full Wick asymptotic, including signed noncompact probes and repeated slots. Taking mixed derivatives is justified by the locally uniform complex estimate, not by convergence of only the fourth moment or by a formal cumulant expansion after mask averaging.\n\nFor any deterministic doses alpha_n in [0,M], the finite covariance matrices are bounded. Whenever a subsequence of their ACTUAL means converges to a matrix C_*,\n\\[\n \\big(\\Psi_{R_n}^B(f_1),\\ldots,\\Psi_{R_n}^B(f_k)\\big)\n \\ \\Longrightarrow\\ {\\cal N}_k(0,C_*),\n \\qquad\n \\text{all its mixed moments converge to the same Gaussian moments}.\n \\tag{CG17}\n\\]\nThe limit matrix may be singular. For example convergence in distribution follows by putting z=i t in CG15 and using the continuous Gaussian characteristic function; the moment conclusion already follows from CG16. No convergence of the matrix on the whole scale list is claimed.\n\nThis Gaussian criterion and the positive-source Lee--Yang mechanism are classical and were already used for the unpunctured field in SD. The additional deduction here is their uniform deleted-domain form, the Schwartz-tail extension of CA and the exact original independent-mask mixture conclusion with its prelimit mean.\n\n## 8. Tightness as tempered distributions and identification of every limit\n\nFor completeness the second-moment envelope also gives field tightness; it is not inferred from finite-dimensional convergence alone. Let h_n, n in N^3, be the real normalized Hermite basis of L2(R^3), with harmonic-oscillator eigenvalue 2|n|+3. There are C_ell,a_ell<infinity such that\n\\[\n p_\\ell(h_n)\\le C_\\ell(1+|n|)^{a_\\ell}.\n \\tag{CG18}\n\\]\nOne direct justification is to dominate the weight (1+|u|)^ell by finitely many polynomial weights of an integer degree larger than ell, apply the ordinary H^2-to-L-infinity Sobolev bound in three dimensions to each polynomial times h_n, and then use the raising/lowering formulas. Each multiplication by u_j or derivative partial_j changes a Hermite index by one with coefficient bounded by a constant times sqrt(1+|n|). The resulting finite sum of L2 norms has polynomial growth. This only proves existence of a polynomial exponent; no sharp exponent is needed.\n\nDefine the negative Hermite Hilbert norm of a distribution phi by\n||phi||_{-p}^2=sum_n(1+|n|)^{-2p}|phi(h_n)|^2. Choose p with 2p>2a_ell+3, since there are O((1+m)^2) indices of total degree m. CG3 and Tonelli give, uniformly over R, every finite deterministic B, and every mixture of such masks,\n\\[\n E\\|\\Psi_R^B\\|_{-p}^2\n \\le A_\\ell^2\n       \\sum_{n\\in{\\mathbb N}^3}(1+|n|)^{-2p}p_\\ell(h_n)^2\n <\\infty .\n \\tag{CG19}\n\\]\nIn particular the field belongs almost surely to this Hilbert space. Balls in the -p space have compact closure in the -(p+1) space because the diagonal inclusion coefficients tend to zero. Markov's inequality gives uniform concentration on those compact sets. The larger negative Hermite Hilbert space embeds continuously into S': a Schwartz test has rapidly decreasing Hermite coefficients, as follows by applying powers of the harmonic oscillator, and the same estimates hold uniformly on bounded Schwartz sets. Thus these laws are tight in a common separable Hilbert space and hence as tempered distributions. The actual lattice distribution agrees with its Hermite expansion by the standard Schwartz Hermite convergence, which the same rapid-coefficient estimates yield.\n\nOn the hypothesized same-list B_R->0 branch, take ANY convergent subsequence of these field laws with deterministic bounded doses. Its finite test vectors are distributional limits of CG15. To identify them without silently assuming convergence of their mean matrices, first take a further subsequence of each bounded finite matrix. CG17 makes the already fixed finite-vector law Gaussian on that further subsequence. Therefore it is Gaussian in the original chosen field limit as well. The argument applies to every finite Schwartz family. Equivalently its characteristic functional is centered Gaussian with a continuous positive semidefinite covariance bounded by A_ell^2 p_ell(f)p_ell(h). A zero or degenerate covariance is allowed.\n\nAll fixed Schwartz mixed moments along a field-convergent subsequence also converge to the same Gaussian moments. One can see the needed uniform integrability directly from CG15 on compact real z-sets: exponential moments of each fixed linear combination are uniformly bounded on the branch; for finitely many probes, exp(c sum |Psi(f_j)|) is bounded by the sum over 2^k sign choices of exp(c sum +/-Psi(f_j)). These bounds control all polynomial tails. This is a statement about fixed cylinder moments, not an unproved uniform integrability theorem for every distribution-space norm.\n\n## 9. Quantifiers, remaining gates and relation to the original goal\n\nThe conditional estimates CG3--CG8 and field tightness hold for every real scale and every finite deleted set. The covariance concentration and Gaussianizing conclusion require the SAME previously specified CA list and a hypothesized subsequence on it with delta_R->0. Their dose uniformity is on each fixed [0,M]. It is not uniform in unbounded alpha at one R, a large-dose/scale interchange, or tightness of a path-valued dose process.\n\nThe paper does not identify the actual averaged covariance with a Schur complement, a Dirichlet Green function or any local elliptic operator. It does not prove that a plane-screened covariance mean vanishes when the dose is sent to infinity after the scale, nor that it converges without extraction. Covariance concentration, even when upgraded to all moments, does not supply that missing mean estimate.\n\nThe sampling convention is essential throughout: first independent plane flags with their original rational probabilities, then the newly induced zero-field free spin law, normalized by original V_R. There is no assertion of total-variation closeness of entire masks, no actual pin-history replacement, no signed-source stochastic monotonicity and no original-current witness theorem. The variances in CG12 are separate-dose variances.\n\nFor the original problem one still needs the fixed pure-power normalization, the full all-real-mesh non-Gaussian spin-field limit with all Schwartz mixed moments, and its stated reflection positivity, clustering and separated-point full conformal covariance. The Gaussianizing branch here is a conditional diagnostic of one alternative, not a proof that the desired original non-Gaussian branch exists or is unique. The original target remains OPEN.\n\n## 10. Exact source identities and actual scope\n\nAll six repository objects below were actually fetched by their named paths at commit 24d83b0cf1733542643f25404c0ed8aa1cc61afe, and their complete strings, bytes, literal LF, SHA-256 and returned server Git identities matched at 2026-10-08 11:39:23 UTC. This is a source-path identity check, distinct from the mathematical reading scopes. Own paths are in research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/; CA paths are in the corresponding 3.3.3 unit; CLK paths are in research/critical-3d-ising-conformal-limit-defect/.\n\n| Source | Actual Git blob; UTF-8 B / LF; SHA-256 | Root's fresh reading and adoption |\n| --- | --- | --- |\n| Own work/schwartz-defect-tangent.md, SD | 27ef8230523c78b41ca443801188119f90d42d78; 20416 /294; 119352355451b4ae3c70dffff9f93532454b38445d1d94556b9e86f4b8eabf79 | All 294 lines read in this continuation; SD3--4 and SD9--14 rechecked. Adopt original Schwartz envelope, positive-source scalar product and factorial signed polarization. |\n| Own work/review-schwartz-defect-tangent.md | ab843aa560dba860a0c352a738500e84d7a189dc; 13528 /108; 42b8641968e128449df0b1190add8b94bebf08c152bfbb847faf9d6e3b4a2565 | All 108 lines freshly read. Earlier review roles and source scopes remain those of that report; no second independent review of this new composition is claimed. |\n| CA work/cavity-calibrated-independent-vacancies.md | 88e1072bb9567e38c83d8a03d62909959c137afc; 20876 /350; 81218b5187f3ef1aa8c0463f3d4e3f63af4b58fd450a069dd5a0373539077316 | All 350 lines freshly read, initially at afd9d8302e086817aa26ab05be7eeca040e4d7e2. Reconstructed finite cavity, coupling and covariance transfer; adopt its CA11--19 fixed-list original-mask theorem. |\n| CA work/review-cavity-calibrated-independent-vacancies.md | 72c86ca8e530df64ecca86a024fdda6efe2957f1; 26130 /322; ebd17133214185272170377855be059fba38c6cebee79311c300971091cf6d75 | All 322 lines freshly read. CA reviewer's prior AV authorship is retained; AV has its own separate review. This is not a new full re-audit of every CA ancestor. |\n| Defect work/signed-energy-product.md, CLK | 4b31d0e121b4678328a042b8ca4518afc62bb4b0; 11241 /303; 2a3c6eef0db2f492692cfa6b7361482433ebbaad7b013b422488c223f8add4f5 | All 303 lines freshly read. Reconstructed the finite four-state clock comparison and CLK16, including repeated labels. Later signed-uniqueness claims are not inputs here. |\n| Defect msg/signed-energy-product-review.md | ea7d2b39e8d9b95ac7eef359b0dc595babf773ef; 9803 /163; 05986342cb7a4136782fc46922cd8bb50e5c240f15c409275679bab60f04f6b6 | All 163 lines freshly read. Adopt the finite comparison with its explicit normalizers; no claim of a new review of all Ginibre-history inputs. |\n\nCA's 53-line input/cavity-calibration-source-audit.md was also freshly read in full, actual 7ddd0867410f7f326d9ce074613028411e90777c. Only the CLK and CLK-review provenance entries of its 2356-line source ledger 44e621d27c598eb3ca0a5c1651da9d594ea7d146 were inspected; that is not described as a whole-ledger read. These readings keep each unit's assertions tied to its assumptions and proof, not to unit rank.\n\nThe positive-source primary check was Newman (1975), https://fig.if.usp.br/~marchett/rg/inequalities-ising-models-field-theories-which-obey-lee-yang-theorem_newman.pdf, actual parsed lines 0--147: setup, positive-source theorem, Proposition2 paired product and Theorem3/(2.4) power sum, with the nearby moment statements in that range. This is not a fresh full-paper audit or a fresh reading of Theorems8--10. SD's older independent matrix/root and UC proofs retain their own original source audits. The finite CLK proof was reconstructed from the actual peer manuscript, not attributed to a newly read original Ginibre paper.\n\nNo numerical experiment, current enumeration or new sampling computation supplies this proof. No other unit, earlier source file, path, tree, commit, ref or Forum was modified to derive it. This author candidate is frozen only after its internal checks and remains subject to a separate complete nonauthor review.\n",
+        "bytes": 25994,
+        "lines": 276,
+        "sha256": "496dc7bad4167409f35c4aefae86a5348c73160afca7da93db996263af1d8911",
+        "git_blob_sha": "0cfbcebbed2df8a679cd4f2e53f752dca66c8a51",
+        "freeze_utc": "2026-10-08 11:48:06 UTC",
+        "status": "frozen author manuscript, not yet independently reviewed",
+        "actual": true,
+        "actual_single_object_readback_utc": "2026-10-08 11:48:08 UTC"
+      },
+      "canonical": {
+        "bytes": 26726,
+        "lines": 276,
+        "sha256": "54b5fa33e40c582715bf4a7d7e9606b6fb4cf759513860bffaa804a1f715c484",
+        "git_blob_sha": "43cd03ff6469e6d6a080ee5e6ff96d0a24c3226e"
+      },
+      "complete_actual_reversible_map": {
+        "text": "{\n  \"schema\": \"ising-3.3.2/cg-canonical-binding/v1\",\n  \"prepared_utc\": \"2026-10-08 12:20:54 UTC\",\n  \"raw\": {\n    \"bytes\": 25994,\n    \"lines\": 276,\n    \"sha256\": \"496dc7bad4167409f35c4aefae86a5348c73160afca7da93db996263af1d8911\",\n    \"git_blob_sha\": \"0cfbcebbed2df8a679cd4f2e53f752dca66c8a51\",\n    \"freeze_utc\": \"2026-10-08 11:48:06 UTC\",\n    \"status\": \"frozen author manuscript, not yet independently reviewed\",\n    \"actual\": true,\n    \"actual_single_object_readback_utc\": \"2026-10-08 11:48:08 UTC\"\n  },\n  \"canonical\": {\n    \"bytes\": 26726,\n    \"lines\": 276,\n    \"sha256\": \"54b5fa33e40c582715bf4a7d7e9606b6fb4cf759513860bffaa804a1f715c484\",\n    \"git_blob_sha\": \"43cd03ff6469e6d6a080ee5e6ff96d0a24c3226e\"\n  },\n  \"path\": \"work/independent-vacancy-schwartz-gaussianization.md\",\n  \"review_path\": \"work/review-independent-vacancy-schwartz-gaussianization.md\",\n  \"replacements\": [\n    {\n      \"raw_line\": 3,\n      \"from\": \"Research date: 2026-10-08 UTC. Unit Ising 3.3.2. Author: this unit's coordinating investigator. This is a new composition of the separately attributed CA covariance concentration, SD Schwartz/Lee--Yang estimates and CLK finite fourth-kernel comparison. Those manuscripts and other units are unchanged. The present text is an author candidate; independent review, actual preservation and publication are separate later actions.\",\n      \"to\": \"Research date: 2026-10-08 UTC. Unit Ising 3.3.2. Author: this unit's coordinating investigator. This is a new composition of the separately attributed CA covariance concentration, SD Schwartz/Lee--Yang estimates and CLK finite fourth-kernel comparison. Those manuscripts and other units are unchanged. The present text is an author candidate; independent review, actual preservation and publication are separate later actions. The candidate-stage wording is preserved as history. This canonical links the complete [nonauthor review](review-independent-vacancy-schwartz-gaussianization.md). The review requires no mathematical or scope repair; later developments are not premises of this frozen proof.\"\n    },\n    {\n      \"raw_line\": 276,\n      \"from\": \"No numerical experiment, current enumeration or new sampling computation supplies this proof. No other unit, earlier source file, path, tree, commit, ref or Forum was modified to derive it. This author candidate is frozen only after its internal checks and remains subject to a separate complete nonauthor review.\",\n      \"to\": \"No numerical experiment, current enumeration or new sampling computation supplies this proof. No other unit, earlier source file, path, tree, commit, ref or Forum was modified to derive it. This author candidate is frozen only after its internal checks and remains subject to a separate complete nonauthor review. The raw candidate was subsequently saved as 0cfbcebbed2df8a679cd4f2e53f752dca66c8a51 and fully read back at 2026-10-08 11:48:08 UTC. The separate complete raw-review prefix was saved as 03a46042c67fa5873cfd8d291a62c845c9efb8a3, 28529 B /134 LF, SHA-256 748aef025db62b5f93550cf9e3c5a56bca8f161cee6fac379392ec76a0bd7827, and fully read back at 2026-10-08 12:07:25 UTC. Canonical binding and path/tree/commit/ref publication remain distinct subsequent actions.\"\n    }\n  ],\n  \"verification\": {\n    \"full_forward_equal\": true,\n    \"full_inverse_equal\": true,\n    \"display_blocks\": 19,\n    \"all_math_blocks_equal\": true,\n    \"changed_raw_lines\": [\n      3,\n      276\n    ]\n  },\n  \"scope\": \"Only author-freeze history and navigation additions; all CG1–CG19 and all other mathematical assertions are unchanged. No required mathematical or scope repair.\",\n  \"raw_review_prefix\": {\n    \"bytes\": 28529,\n    \"lines\": 134,\n    \"sha256\": \"748aef025db62b5f93550cf9e3c5a56bca8f161cee6fac379392ec76a0bd7827\",\n    \"git_blob_sha\": \"03a46042c67fa5873cfd8d291a62c845c9efb8a3\",\n    \"actual\": true,\n    \"freeze_utc\": \"2026-10-08 12:04:04 UTC\",\n    \"actual_single_object_readback_utc\": \"2026-10-08 12:07:25 UTC\"\n  },\n  \"root_author_self_check\": {\n    \"completed_utc\": \"2026-10-08 11:48:06 UTC\",\n    \"display_count\": 19,\n    \"tags\": [\n      \"CG1\",\n      \"CG2\",\n      \"CG3\",\n      \"CG4\",\n      \"CG5\",\n      \"CG6\",\n      \"CG7\",\n      \"CG8\",\n      \"CG9\",\n      \"CG10\",\n      \"CG11\",\n      \"CG12\",\n      \"CG13\",\n      \"CG14\",\n      \"CG15\",\n      \"CG16\",\n      \"CG17\",\n      \"CG18\",\n      \"CG19\"\n    ],\n    \"scope\": \"Checked conditional domain comparison, positive polarization constants, local analytic identity and entire generating functions, cutoff order, centered covariance mixing, all moments and negative Hermite tightness. Notation corrections were made before the first author freeze; the unfrozen draft was not saved remotely.\",\n    \"source_records\": {\n      \"recorded_utc\": \"2026-10-08 11:43:13 UTC\",\n      \"CA\": {\n        \"actual_blob\": \"88e1072bb9567e38c83d8a03d62909959c137afc\",\n        \"pin\": \"afd9d8302e086817aa26ab05be7eeca040e4d7e2\",\n        \"fresh_ranges\": [\n          [\n            1,\n            120\n          ],\n          [\n            121,\n            240\n          ],\n          [\n            241,\n            350\n          ]\n        ],\n        \"all_350_lines_read\": true,\n        \"completed_utc\": \"2026-10-08 10:50:32 UTC\",\n        \"scope\": \"Root independently reconstructed the main's finite cavity, sequential coupling, weighted deletion and variance transfer. Peer complete review still being read; external ancestors not re-audited in full.\"\n      },\n      \"CA_review\": {\n        \"actual_blob\": \"72c86ca8e530df64ecca86a024fdda6efe2957f1\",\n        \"fresh_ranges\": [\n          [\n            1,\n            110\n          ],\n          [\n            111,\n            220\n          ],\n          [\n            221,\n            322\n          ]\n        ],\n        \"all_322_lines_read\": true,\n        \"completed_utc\": \"2026-10-08 11:08:49 UTC\",\n        \"scope\": \"Complete CA peer review read; CA main previously read in full. This is not a fresh complete review of every CA/AV antecedent; peer reviewer prior AV authorship remains distinct.\"\n      },\n      \"SD\": {\n        \"actual_git_blob_sha\": \"27ef8230523c78b41ca443801188119f90d42d78\",\n        \"complete_lines\": 294,\n        \"complete_read_before_compaction\": true,\n        \"fresh_rechecks_this_continuation\": [\n          [\n            1,\n            113\n          ],\n          [\n            114,\n            177\n          ]\n        ],\n        \"scope\": \"Entire SD1–SD21 and prose read earlier in this active research; current rechecks cover envelope, scalar product and all-order polarization. This is author-side adoption of the older reviewed proof.\"\n      },\n      \"SD_review\": {\n        \"actual_git_blob_sha\": \"ab843aa560dba860a0c352a738500e84d7a189dc\",\n        \"complete_lines\": 108,\n        \"complete_read_before_compaction\": true\n      },\n      \"CLK\": {\n        \"actual_git_blob_sha\": \"4b31d0e121b4678328a042b8ca4518afc62bb4b0\",\n        \"complete_lines\": 303,\n        \"complete_read_before_compaction\": true,\n        \"scope\": \"Full finite clock proof and finite four-spin deletion comparison reconstructed. Later signed-uniqueness discussion is not an input of CG.\"\n      },\n      \"CLK_review\": {\n        \"actual_git_blob_sha\": \"ea7d2b39e8d9b95ac7eef359b0dc595babf773ef\",\n        \"complete_lines\": 163,\n        \"complete_read_before_compaction\": true\n      },\n      \"Newman\": {\n        \"url\": \"https://fig.if.usp.br/~marchett/rg/inequalities-ising-models-field-theories-which-obey-lee-yang-theorem_newman.pdf\",\n        \"web_ref\": \"turn128view0\",\n        \"fresh_parsed_range\": [\n          0,\n          147\n        ],\n        \"scope\": \"Setup, positive-source theorem, Proposition2 paired product, Theorem3/(2.4) power sum, nearby Theorems4–5 statements/proofs within this bounded range. Not a fresh complete paper or Theorems8–10 reading.\"\n      },\n      \"CA_source_audit\": {\n        \"actual_git_blob_sha\": \"7ddd0867410f7f326d9ce074613028411e90777c\",\n        \"complete_lines\": 53,\n        \"complete_read_before_compaction\": true\n      },\n      \"CA_source_index\": {\n        \"actual_git_blob_sha\": \"44e621d27c598eb3ca0a5c1651da9d594ea7d146\",\n        \"scope\": \"Only selected CLK/CLK-review provenance entries inspected; not a complete 2356-line source-ledger read.\"\n      },\n      \"exact_path_checks\": {\n        \"completed_utc\": \"2026-10-08 11:39:23 UTC\",\n        \"all_equal\": true,\n        \"sources\": [\n          {\n            \"label\": \"SD\",\n            \"path\": \"research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/schwartz-defect-tangent.md\",\n            \"pin\": \"24d83b0cf1733542643f25404c0ed8aa1cc61afe\",\n            \"bytes\": 20416,\n            \"lines\": 294,\n            \"sha256\": \"119352355451b4ae3c70dffff9f93532454b38445d1d94556b9e86f4b8eabf79\",\n            \"git_blob_sha\": \"27ef8230523c78b41ca443801188119f90d42d78\",\n            \"whole_text_equal\": true,\n            \"server_sha\": \"27ef8230523c78b41ca443801188119f90d42d78\"\n          },\n          {\n            \"label\": \"SD_review\",\n            \"path\": \"research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-schwartz-defect-tangent.md\",\n            \"pin\": \"24d83b0cf1733542643f25404c0ed8aa1cc61afe\",\n            \"bytes\": 13528,\n            \"lines\": 108,\n            \"sha256\": \"42b8641968e128449df0b1190add8b94bebf08c152bfbb847faf9d6e3b4a2565\",\n            \"git_blob_sha\": \"ab843aa560dba860a0c352a738500e84d7a189dc\",\n            \"whole_text_equal\": true,\n            \"server_sha\": \"ab843aa560dba860a0c352a738500e84d7a189dc\"\n          },\n          {\n            \"label\": \"CLK\",\n            \"path\": \"research/critical-3d-ising-conformal-limit-defect/work/signed-energy-product.md\",\n            \"pin\": \"24d83b0cf1733542643f25404c0ed8aa1cc61afe\",\n            \"bytes\": 11241,\n            \"lines\": 303,\n            \"sha256\": \"2a3c6eef0db2f492692cfa6b7361482433ebbaad7b013b422488c223f8add4f5\",\n            \"git_blob_sha\": \"4b31d0e121b4678328a042b8ca4518afc62bb4b0\",\n            \"whole_text_equal\": true,\n            \"server_sha\": \"4b31d0e121b4678328a042b8ca4518afc62bb4b0\"\n          },\n          {\n            \"label\": \"CLK_review\",\n            \"path\": \"research/critical-3d-ising-conformal-limit-defect/msg/signed-energy-product-review.md\",\n            \"pin\": \"24d83b0cf1733542643f25404c0ed8aa1cc61afe\",\n            \"bytes\": 9803,\n            \"lines\": 163,\n            \"sha256\": \"05986342cb7a4136782fc46922cd8bb50e5c240f15c409275679bab60f04f6b6\",\n            \"git_blob_sha\": \"ea7d2b39e8d9b95ac7eef359b0dc595babf773ef\",\n            \"whole_text_equal\": true,\n            \"server_sha\": \"ea7d2b39e8d9b95ac7eef359b0dc595babf773ef\"\n          },\n          {\n            \"label\": \"CA\",\n            \"path\": \"research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/cavity-calibrated-independent-vacancies.md\",\n            \"pin\": \"24d83b0cf1733542643f25404c0ed8aa1cc61afe\",\n            \"bytes\": 20876,\n            \"lines\": 350,\n            \"sha256\": \"81218b5187f3ef1aa8c0463f3d4e3f63af4b58fd450a069dd5a0373539077316\",\n            \"git_blob_sha\": \"88e1072bb9567e38c83d8a03d62909959c137afc\",\n            \"whole_text_equal\": true,\n            \"server_sha\": \"88e1072bb9567e38c83d8a03d62909959c137afc\"\n          },\n          {\n            \"label\": \"CA_review\",\n            \"path\": \"research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-cavity-calibrated-independent-vacancies.md\",\n            \"pin\": \"24d83b0cf1733542643f25404c0ed8aa1cc61afe\",\n            \"bytes\": 26130,\n            \"lines\": 322,\n            \"sha256\": \"ebd17133214185272170377855be059fba38c6cebee79311c300971091cf6d75\",\n            \"git_blob_sha\": \"72c86ca8e530df64ecca86a024fdda6efe2957f1\",\n            \"whole_text_equal\": true,\n            \"server_sha\": \"72c86ca8e530df64ecca86a024fdda6efe2957f1\"\n          }\n        ]\n      }\n    }\n  },\n  \"root_review_prefix_read\": {\n    \"actual_blob_sha\": \"03a46042c67fa5873cfd8d291a62c845c9efb8a3\",\n    \"complete\": true,\n    \"ranges\": [\n      [\n        1,\n        67\n      ],\n      [\n        68,\n        134\n      ]\n    ],\n    \"completed_utc\": \"2026-10-08 12:13:11 UTC\",\n    \"recorded_utc\": \"2026-10-08 12:20:27 UTC\",\n    \"scope\": \"Root read actual full 134 LF nonauthor prefix; no raw manuscript repair required; possible CA12/CG12 review citation typo to clarify append-only.\"\n  },\n  \"roles\": \"Root authored CG from separately attributed CA/SD/CLK results. branch_energy_audit provides the complete nonauthor review. Root reading is author-side, not another independent vote.\",\n  \"source_scope_clarification\": \"The retained complete SD source is 294 LF with SD1–SD23. The older root read record's phrase SD1–SD21 was a counting label error, not a shorter reading range; its complete 294-LF scope is unchanged. The raw review and raw manuscript are unchanged.\",\n  \"publication_boundary\": \"Preparation identities only. Actual canonical/map preservation, separate independent final binding and path/tree/commit/ref publication are later distinct operations.\"\n}\n",
+        "bytes": 12891,
+        "lines": 266,
+        "sha256": "1c4c681376defff8dbf7d3695a6f32dde62525420cd53dacb2a17e34f4a6de91",
+        "git_blob_sha": "3681ce6f30ef56b9c9421d23bc4dd13999c1fb1c"
+      },
+      "actual_canonical_map_readback": {
+        "completed_utc": "2026-10-08 12:20:56 UTC",
+        "all_equal": true,
+        "objects": [
+          {
+            "key": "cg.canonical",
+            "bytes": 26726,
+            "lines": 276,
+            "sha256": "54b5fa33e40c582715bf4a7d7e9606b6fb4cf759513860bffaa804a1f715c484",
+            "git_blob_sha": "43cd03ff6469e6d6a080ee5e6ff96d0a24c3226e",
+            "whole_text_equal": true
+          },
+          {
+            "key": "cg.binding",
+            "bytes": 12891,
+            "lines": 266,
+            "sha256": "1c4c681376defff8dbf7d3695a6f32dde62525420cd53dacb2a17e34f4a6de91",
+            "git_blob_sha": "3681ce6f30ef56b9c9421d23bc4dd13999c1fb1c",
+            "whole_text_equal": true
+          }
+        ]
+      },
+      "root_raw_or_author_read": {
+        "completed_utc": "2026-10-08 11:48:06 UTC",
+        "display_count": 19,
+        "tags": [
+          "CG1",
+          "CG2",
+          "CG3",
+          "CG4",
+          "CG5",
+          "CG6",
+          "CG7",
+          "CG8",
+          "CG9",
+          "CG10",
+          "CG11",
+          "CG12",
+          "CG13",
+          "CG14",
+          "CG15",
+          "CG16",
+          "CG17",
+          "CG18",
+          "CG19"
+        ],
+        "scope": "Checked conditional domain comparison, positive polarization constants, local analytic identity and entire generating functions, cutoff order, centered covariance mixing, all moments and negative Hermite tightness. Notation corrections were made before the first author freeze; the unfrozen draft was not saved remotely.",
+        "source_records": {
+          "recorded_utc": "2026-10-08 11:43:13 UTC",
+          "CA": {
+            "actual_blob": "88e1072bb9567e38c83d8a03d62909959c137afc",
+            "pin": "afd9d8302e086817aa26ab05be7eeca040e4d7e2",
+            "fresh_ranges": [
+              [
+                1,
+                120
+              ],
+              [
+                121,
+                240
+              ],
+              [
+                241,
+                350
+              ]
+            ],
+            "all_350_lines_read": true,
+            "completed_utc": "2026-10-08 10:50:32 UTC",
+            "scope": "Root independently reconstructed the main's finite cavity, sequential coupling, weighted deletion and variance transfer. Peer complete review still being read; external ancestors not re-audited in full."
+          },
+          "CA_review": {
+            "actual_blob": "72c86ca8e530df64ecca86a024fdda6efe2957f1",
+            "fresh_ranges": [
+              [
+                1,
+                110
+              ],
+              [
+                111,
+                220
+              ],
+              [
+                221,
+                322
+              ]
+            ],
+            "all_322_lines_read": true,
+            "completed_utc": "2026-10-08 11:08:49 UTC",
+            "scope": "Complete CA peer review read; CA main previously read in full. This is not a fresh complete review of every CA/AV antecedent; peer reviewer prior AV authorship remains distinct."
+          },
+          "SD": {
+            "actual_git_blob_sha": "27ef8230523c78b41ca443801188119f90d42d78",
+            "complete_lines": 294,
+            "complete_read_before_compaction": true,
+            "fresh_rechecks_this_continuation": [
+              [
+                1,
+                113
+              ],
+              [
+                114,
+                177
+              ]
+            ],
+            "scope": "Entire SD1–SD21 and prose read earlier in this active research; current rechecks cover envelope, scalar product and all-order polarization. This is author-side adoption of the older reviewed proof."
+          },
+          "SD_review": {
+            "actual_git_blob_sha": "ab843aa560dba860a0c352a738500e84d7a189dc",
+            "complete_lines": 108,
+            "complete_read_before_compaction": true
+          },
+          "CLK": {
+            "actual_git_blob_sha": "4b31d0e121b4678328a042b8ca4518afc62bb4b0",
+            "complete_lines": 303,
+            "complete_read_before_compaction": true,
+            "scope": "Full finite clock proof and finite four-spin deletion comparison reconstructed. Later signed-uniqueness discussion is not an input of CG."
+          },
+          "CLK_review": {
+            "actual_git_blob_sha": "ea7d2b39e8d9b95ac7eef359b0dc595babf773ef",
+            "complete_lines": 163,
+            "complete_read_before_compaction": true
+          },
+          "Newman": {
+            "url": "https://fig.if.usp.br/~marchett/rg/inequalities-ising-models-field-theories-which-obey-lee-yang-theorem_newman.pdf",
+            "web_ref": "turn128view0",
+            "fresh_parsed_range": [
+              0,
+              147
+            ],
+            "scope": "Setup, positive-source theorem, Proposition2 paired product, Theorem3/(2.4) power sum, nearby Theorems4–5 statements/proofs within this bounded range. Not a fresh complete paper or Theorems8–10 reading."
+          },
+          "CA_source_audit": {
+            "actual_git_blob_sha": "7ddd0867410f7f326d9ce074613028411e90777c",
+            "complete_lines": 53,
+            "complete_read_before_compaction": true
+          },
+          "CA_source_index": {
+            "actual_git_blob_sha": "44e621d27c598eb3ca0a5c1651da9d594ea7d146",
+            "scope": "Only selected CLK/CLK-review provenance entries inspected; not a complete 2356-line source-ledger read."
+          },
+          "exact_path_checks": {
+            "completed_utc": "2026-10-08 11:39:23 UTC",
+            "all_equal": true,
+            "sources": [
+              {
+                "label": "SD",
+                "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/schwartz-defect-tangent.md",
+                "pin": "24d83b0cf1733542643f25404c0ed8aa1cc61afe",
+                "bytes": 20416,
+                "lines": 294,
+                "sha256": "119352355451b4ae3c70dffff9f93532454b38445d1d94556b9e86f4b8eabf79",
+                "git_blob_sha": "27ef8230523c78b41ca443801188119f90d42d78",
+                "whole_text_equal": true,
+                "server_sha": "27ef8230523c78b41ca443801188119f90d42d78"
+              },
+              {
+                "label": "SD_review",
+                "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-schwartz-defect-tangent.md",
+                "pin": "24d83b0cf1733542643f25404c0ed8aa1cc61afe",
+                "bytes": 13528,
+                "lines": 108,
+                "sha256": "42b8641968e128449df0b1190add8b94bebf08c152bfbb847faf9d6e3b4a2565",
+                "git_blob_sha": "ab843aa560dba860a0c352a738500e84d7a189dc",
+                "whole_text_equal": true,
+                "server_sha": "ab843aa560dba860a0c352a738500e84d7a189dc"
+              },
+              {
+                "label": "CLK",
+                "path": "research/critical-3d-ising-conformal-limit-defect/work/signed-energy-product.md",
+                "pin": "24d83b0cf1733542643f25404c0ed8aa1cc61afe",
+                "bytes": 11241,
+                "lines": 303,
+                "sha256": "2a3c6eef0db2f492692cfa6b7361482433ebbaad7b013b422488c223f8add4f5",
+                "git_blob_sha": "4b31d0e121b4678328a042b8ca4518afc62bb4b0",
+                "whole_text_equal": true,
+                "server_sha": "4b31d0e121b4678328a042b8ca4518afc62bb4b0"
+              },
+              {
+                "label": "CLK_review",
+                "path": "research/critical-3d-ising-conformal-limit-defect/msg/signed-energy-product-review.md",
+                "pin": "24d83b0cf1733542643f25404c0ed8aa1cc61afe",
+                "bytes": 9803,
+                "lines": 163,
+                "sha256": "05986342cb7a4136782fc46922cd8bb50e5c240f15c409275679bab60f04f6b6",
+                "git_blob_sha": "ea7d2b39e8d9b95ac7eef359b0dc595babf773ef",
+                "whole_text_equal": true,
+                "server_sha": "ea7d2b39e8d9b95ac7eef359b0dc595babf773ef"
+              },
+              {
+                "label": "CA",
+                "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/cavity-calibrated-independent-vacancies.md",
+                "pin": "24d83b0cf1733542643f25404c0ed8aa1cc61afe",
+                "bytes": 20876,
+                "lines": 350,
+                "sha256": "81218b5187f3ef1aa8c0463f3d4e3f63af4b58fd450a069dd5a0373539077316",
+                "git_blob_sha": "88e1072bb9567e38c83d8a03d62909959c137afc",
+                "whole_text_equal": true,
+                "server_sha": "88e1072bb9567e38c83d8a03d62909959c137afc"
+              },
+              {
+                "label": "CA_review",
+                "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-cavity-calibrated-independent-vacancies.md",
+                "pin": "24d83b0cf1733542643f25404c0ed8aa1cc61afe",
+                "bytes": 26130,
+                "lines": 322,
+                "sha256": "ebd17133214185272170377855be059fba38c6cebee79311c300971091cf6d75",
+                "git_blob_sha": "72c86ca8e530df64ecca86a024fdda6efe2957f1",
+                "whole_text_equal": true,
+                "server_sha": "72c86ca8e530df64ecca86a024fdda6efe2957f1"
+              }
+            ]
+          }
+        }
+      }
+    }
+  },
+  "independent_reviews": {
+    "JI": {
+      "path": "work/review-true-output-radial-and-divergence-identities.md",
+      "final_actual_object": {
+        "bytes": 32961,
+        "lines": 177,
+        "sha256": "8c83a6ccc4a256ad91cfd1befb8494a07938c4e91fdc59f0a35377cf62a17d58",
+        "git_blob_sha": "c510f38b8312650997292efac764884079de3b2b",
+        "actual": true,
+        "freeze_utc": "2026-10-08 12:00:24 UTC",
+        "actual_single_object_readback_utc": "2026-10-08 12:07:18 UTC"
+      },
+      "complete_separately_actual_raw_review_prefix": {
+        "text": "# Independent review of the true-output radial and divergence identities\n\nReview date: 2026-10-08 UTC. Unit: Ising 3.3.2. Reviewer: occupied_proof_review. This is a complete non-author review of the actual frozen manuscript \"True-output radial and divergence identities for the covariance-deletion budget\" by branch_energy_audit. The coordinating investigator posed the integration-by-parts question and specified scope restrictions; I did not derive the manuscript's identities before receiving it. My previous independent review of JD and my separate older author roles do not make this a self-review of JI.\n\n**Verdict: PASS for JI1--JI16 and the accompanying finite-model and scope assertions. No necessary mathematical or scope correction was found.** The radial formula, the Hessian-symmetric weighted integration by parts, the pointwise source-summed score balance and its covariance decomposition are exact in the stated finite model. They do not prove a critical uniform upper bound for the posterior-weighted budget. The radial bias, the score-weighted matrix norm and the component covariance remain unpaid in precisely the ways stated in the manuscript.\n\n## 1. Actual object, complete reading and source boundaries\n\nI actually fetched the complete frozen JI manuscript from ACACIA0047/ising-model and read all 203 lines, including its author/history statement, all unnumbered arguments, all 16 numbered displays, the second-integration-by-parts check, the finite regularity paragraph and the source/status record. The byte and Git identities below were independently recomputed from the returned full string. All line counts mean literal LF characters.\n\n| Object | Actual Git blob | UTF-8 B / LF | SHA-256 |\n| --- | --- | --- | --- |\n| JI frozen author manuscript, the present target | f9b142df4cf39dcc28e157300cb19b8bf6b3d5cc | 18004 / 203 | 258e54503c8f7d60ed352bb1220e3607d6add6014a67e848b44f4f1acf0afc00 |\n| JD frozen raw, already completely reviewed by this reviewer | f2ba4f6cdc6e80bafd2445076839bff9b352229c | 16104 / 208 | 4c68f101712f879784eb11cec87aa711e5c6f28a9b2ca860a063e214943ef9fc |\n| JD final canonical, already completely read and bound by this reviewer | 713f393b2ff17612fb34fd4ea2d9e3160d1e7edf | 17094 / 208 | 0d75eff3ab8cfd7a4b22b3aa377781064a1c87750662423e5a603456501cde32 |\n| EH canonical, retained complete actual reading | fcadb26f846610e5e80834f49844d4d065aa0119 | 22226 / 235 | 852536c99a5553436a3adb48a046d96752bf670e28d82b39692aeb239f5b2d2e |\n| EH raw cited by JI, retained exact comparison with that canonical | 44c174bd8929cfd1cbf79052ae1723455d7835fb | 21365 / 235 | 4ff5defccb6e7cd97d3a43c195cc31c0ec41c4ea57ebbf191c1e284236881fc4 |\n| NW finite current interface, retained actual source reading | 97a40fe3eafd90e7bdf95ca4692b9f19eacfc132 | 21437 / 388 | 70db3638d6a06e1d295a67361f0f2c91f6188d0be76ea154b1253d7961681ee3 |\n\nThere are exactly 16 complete display blocks in JI, with tags JI1 through JI16 in order. The serialization JSON.stringify(the ordered array of complete backslash-bracket display strings) followed by one LF has 2434 UTF-8 bytes, one literal LF, SHA-256 9c676ae91f3f3f1ab51a435ee56eb1b25968acd7208face507dae9d9a7f3e5bd and computed Git 8eb329432c87425c05f9c9df65b8c4efec6b4603. This is a computed audit fingerprint, not a separately saved object. Neither that fingerprint nor the source table is being substituted for proof reconstruction.\n\nJD and EH were fully read and reconstructed in my immediately preceding JD review, and JD's final canonical was then fully read and independently bound. The two JD canonical edits are history/navigation additions only, with all mathematical text unchanged. The two EH raw/canonical differences are also provenance additions only. These are retained complete readings for JI, not newly claimed second full audits during this task. The actual completed JD final review is 46fb5be2abe88dadfcbf2aca38768db80de68831, 35016 bytes /162 LF, SHA-256 4b2d959f04cbe03018f2de91ff395f4b0a8dc0ff53a5f53d2d6a876deb780225, fully read back at 2026-10-08 11:42:15 UTC. Its verdict is not used in place of the explicit checks below.\n\nNW is research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/native-witness-response.md at commit 25df46635032d00e6cc751fdb62e60e063d8937d. I previously read its full 388 lines in the frontier-intake review; the preceding JD task freshly reread lines 1--155 and 273--374. That provides the complete-component law, likelihood direction and fixed same-SQ zero-field interface retained here. I did not newly read its sibling peer review, all its ancestors, or the complete critical SQ proofs for JI. The author's separately stated reading of those sources is its own provenance, not a claim about mine.\n\nThe bounded primary statement checks retained from the JD review are Ding--Song--Sun, https://arxiv.org/html/2107.09243v3, finite setup and Theorem 1.1/Corollary 1.3 in lines 48--83, and Carlen--Cordero-Erausquin--Lieb, https://arxiv.org/pdf/1106.0709, opening convex-density hypotheses and variance formula (1.3), with Theorem 1.1 context on printed pages 1--3. The former permits arbitrary signs of the external field; the latter supplies the scalar-curvature variance estimate. I do not claim the full induction or full functional-inequality paper was newly proved or read in this JI task. The new finite algebra below needs no stronger version of either input.\n\nI did not newly inspect PG as a proof input. It is contextual only, and JI correctly does not promote its pointwise obstruction to an averaged counterexample. I likewise did not fetch the author's earlier EH+PG review merely to rely on its PASS. The stated roles are consistent: branch_energy_audit previously reviewed EH+PG but is the author of the new JI note. My prior PQ/PM/NR author roles and AF/frontier/NTLC/JD review roles are distinct. None of those separate author manuscripts supplies a new unproved premise here, and I am not claiming to independently review my own older contributions by reviewing JI.\n\n## 2. Original component law, zero embedding and the choice of coordinates\n\nI checked that JI uses exactly the finite original source-pair-plus-vacuum law inherited by JD and EH. Ordered marks (a,b) have mass b_a b_b G_H(a,b)/V. The two integer currents have sources a symmetric-difference b and empty set. On fixing their complete positive union component C, every cross-boundary current is zero, the intrinsic component weight is W_X(C), and the exterior vacuum sums contribute Z_{H\\C}(0)^2. Thus Q_X(C)=W_X(C)a_C^2/V, with a_C=Z_A(0)/Z_H(0). Normalized spin partitions agree with zero-field current partitions, so there is no extra power of two in this ratio. Repeated physical endpoints and isolated marked singletons remain included.\n\nAt field h=sqrt(Q)y, the positive ratio r_C=Z_A(h)/Z_H(h) gives rho_C=W_X(C)r_C^2. The inherited finite algebraic identity sum_C rho_C=Var_h X is kept with those same weights. Its signed-field current extension is an absolutely convergent switching identity, not a signed-current probability. The proof of the new integration identities uses these explicit positive spin-partition ratios; it does not require the individual current colors to become independent vacuum currents after the separate Gaussian observation.\n\nDeleting a vertex means its signal coordinate is exactly zero. The alternative prior is the true induced Ising model on A=H\\C, with the unchanged surviving couplings. It is neither the original spin prior conditioned on a sampled component nor the prior obtained by adding fair spins on C. This is essential for the constant norm q_tot-q(C), the likelihood exponent and the diagonal covariance losses.\n\nThe observation coordinate y is the unstandardized time-consistent output Y_t=t xi+sqrt(t)Z. Here xi=sqrt(Q)sigma and its squared norm is the deterministic q_tot. The finite mixture density is therefore the Gaussian N(0,tI) density multiplied by exp(-t q_tot/2) times E_H exp(xi dot y), which is Z_H(sqrt(Q)y)/Z_H(0). This proves JI2 directly and confirms every t factor. The dimension d counts positive-rate coordinates, while q_tot is their rate sum. Neither can be substituted for the other.\n\nThe posterior spin measure at a fixed y is the Ising measure at sqrt(Q)y. Because the norm term is constant under either prior, the posterior quantities mu,nu,S,T,u,B,K and rho_C depend on y but have no further t dependence. This justifies differentiating only p_t when y is held fixed. It would fail if one held the standardized coordinate Y_t/sqrt(t) fixed and then omitted the resulting derivatives of the field-dependent function. JI explicitly distinguishes those operations.\n\nIf W_X(C)=0, rho_C and its contributions vanish identically. If W_X(C)>0, both real-field partitions are strictly positive for all finite y, so rho_C is everywhere positive and its logarithmic derivatives and normalized escort are well defined. There is no hidden division at an isolated zero. If the observation set is empty, the weighted matrices and J vanish; the positive-dimensional density calculations can be omitted. These are the appropriate degeneracy conventions.\n\n## 3. JI4--JI6: the exact centered radial derivative\n\nWith y fixed, the partition ratio in p_t has no explicit time dependence. Differentiating its remaining factors gives\npartial_t log p_t=-d/(2t)+|y|^2/(2t^2)-q_tot/2.\nSince E|Y_t|^2=td+t^2 q_tot, its expectation is zero. This verifies JI4, including the negative q_tot term. The equality of the second moment uses only the constant signal norm and the independent centered Gaussian noise.\n\nThe function F=sum_C rho_C Gamma_C is also independent of t in these coordinates. Differentiation under the finite mixture integral therefore gives J'=V^{-1}E_p[F R_t]. Centering the radial multiplier yields Cov_p(F,|Y_t|^2)/(2t^2V), precisely JI5. No Gaussian-reference distribution has replaced p_t; the covariance is under the actual Ising-output mixture. The three terms |Y|^2/t^2, d/t and q_tot must remain centered together. Bounding each separately by its magnitude would not establish a dimension-free relative estimate.\n\nWhen J(t)>0, division by V J(t)=E_p F defines the energy-biased probability Pi_t. Its expected squared radius gives J'/J=(E_Pi|Y|^2-td-t^2q_tot)/(2t^2), proving JI6. An upper bound L(t) for this expression is exactly the corresponding differential upper bound at such a time. The manuscript correctly makes no claim that this upper bound is integrable or uniform at critical scales.\n\nThe exceptional zero-energy case is also sound. At any positive time p_t is strictly positive on all of R^d. F is a continuous nonnegative function. If its integral is zero, F vanishes everywhere, and because it has no explicit time dependence all J budgets vanish at every positive time. There is thus no isolated positive-time zero at which the division silently loses a nontrivial derivative. JI5 remains valid without division. Its singular-looking t^{-2} representation is not used to evaluate the derivative at zero; the finite Taylor argument in JD is the correct separate route.\n\nI checked the finite regularity paragraph rather than assuming a critical domination theorem. A finite prior has bounded signal values and posterior centered moments. A ratio of finite exponential sums has at most exponential-linear growth and a positive denominator with a corresponding exponential lower bound. The same type of bound applies to its finitely many derivatives. Multiplication by p_t supplies Gaussian decay, which dominates every polynomial from differentiation or integration by parts on compact time intervals away from zero. Cutoff boundary errors vanish. The resulting constants may depend on the finite graph and rates; the argument does not grant uniform critical integrability.\n\n## 4. JI7--JI9: escort geometry and constant-norm contractions\n\nFor fixed C with positive W_X(C), log(rho_C p_t) is a constant plus 2 log Z_A(sqrt(Q)y)-log Z_H(sqrt(Q)y)-|y|^2/(2t). Its gradient is 2nu-mu-y/t and its Hessian is 2T-S-I/t, proving JI7. Normalizing rho_C p_t removes only a constant depending on C and t. From JD's likelihood formula rho_C=W_X a_C^2 exp(-tq(C))D_C^2, the resulting probability is exactly the square-likelihood escort from EH. This verifies the law and its normalization.\n\nDifferentiation of log partition functions gives grad mu=S, grad nu=T and grad S=K_H, grad T=K_A in the y variables, with one factor sqrt(q) on each tensor index. The constant signal norms imply Tr S=q_tot-|mu|^2 and Tr T=q_tot-q(C)-|nu|^2. Since S and T are Hessians, contracting a first derivative commutes with the trace: (div S)_j=partial_j Tr S=-2(Smu)_j. The alternative gives div T=-2Tnu. Subtraction yields div B=-2Smu+2Tnu=2Tu-2Bmu. Also grad u=T-S=-B.\n\nFor the second contraction, Delta S_ij=partial_ij Tr S. Differentiating -|mu|^2 twice gives -2(S^2)_ij-2 sum_k (K_H)_ijk mu_k. Applying the same identity to T and subtracting gives Delta B=-2(S^2-T^2)-2(K_H-K_A) dot mu+2K_A dot u. Thus every expression in JI8 has the stated coefficient and sign. This derivation uses constant norm, and the alternative's smaller constant norm changes only the constant trace term; it does not create an omitted field derivative.\n\nAdding the escort score to the ordinary divergence gives\ndiv_m B=2Tu-2Bmu+B(2nu-mu-y/t).\nSubstitute nu=mu+u and T+B=S. The result is 2Su-B(mu+y/t), exactly JI9. The cancellation is algebraic and does not assume that B is positive semidefinite, that S and T commute, or that the two priors have the same posterior law. The random multiplier y/t is genuinely present. A uniform covariance operator bound alone does not bound its correlation with B.\n\n## 5. JI10--JI12: the Hessian-symmetric weighted identity\n\nI independently reconstructed the weighted integration by parts with indices to verify its sign. Fix a column j and put v_i=B_ij. Because B is a Hessian, partial_k v_i=partial_i v_k. For score ell_i=partial_i log m, write div_m v=sum_i(partial_i v_i+ell_i v_i). Weighted integration by parts has partial_i^*=-partial_i-ell_i. Therefore\nE_m (div_m v)^2=-E_m sum_i v_i partial_i(div_m v).\nCommuting the derivatives in partial_i div_m v and using the gradient symmetry gives\npartial_i div_m v=sum_k[partial_k(partial_k v_i)+ell_k partial_k v_i+(partial_i ell_k)v_k].\nA further weighted integration by parts in k yields\nE_m (div_m v)^2=E_m sum_ik(partial_k v_i)^2-E_m sum_ik v_i v_k partial_ik log m.\nRearranging and summing j proves JI10 with the plus Hess(log m) term on its right. In the present notation sum_j div_m v_j squared is |div_m B|^2, while the final contraction is Tr[B^2 Hess log m], using symmetry of B. No matrix commutation is used.\n\nSince grad B is the full symmetric third tensor K, inserting the escort Hessian 2T-S-I/t and JI9 gives\nE_m||K||^2+E_m Tr[B^2(I/t+S-2T)]=E_m|2Su-B(mu+Y/t)|^2.\nThis is exactly JI11. The Hessian-curvature sign is especially important: it gives a positive coercive term on the left when t is small, not the upper derivative estimate needed to close J'.\n\nThe adopted entrywise arbitrary-field covariance comparison bounds each of S and T separately in operator norm by Lambda. To see this without a Loewner claim, compare a quadratic form with the form obtained by replacing its test vector by its absolute values, and then apply the zero-field nonnegative-matrix operator norm. Both S and T are positive semidefinite. Hence I/t+S-2T is at least (1/t-2Lambda)I. It follows that the right side of JI11 is at least E||K||^2+(1/t-2Lambda)E Gamma. This is the direction stated by the author. Nothing permits the right side itself to be bounded by the same energy merely from this identity.\n\nUnder a global flip, mu and nu are odd, covariances are even, and the escort density is even. Thus E_m u=0. Its potential has Hessian at least (1/t-2Lambda)I for 0<t<1/(2Lambda). The scalar-curvature variance inequality applied coordinatewise to u, with grad u=-B, gives E_m|u|^2<=(1/t-2Lambda)^{-1}E_m Gamma. This is JI12, exactly the EH inequality in unstandardized Y_t coordinates. There is no missing factor t or sqrt(t).\n\nThis controls E_m|2Su|^2 by 4Lambda^2 t/(1-2tLambda) times E_m Gamma. It does not control the full norm on the right of JI11 because B(mu+Y/t) is weighted by the same random field. An upper Poincare bound for a variance cannot be read backwards to estimate a derivative by the variance. The manuscript correctly identifies this limitation and does not claim a new reverse inequality.\n\n## 6. Verification of the unnumbered double-integration calculation\n\nThe short argument after JI12 contains nontrivial cancellations, so I checked it separately. Write s_m=2nu-mu-y/t for the escort score and suppress C. Ordinary integration by parts gives\nE_m||K||^2=-E_m<B,Delta B>-E_m<B,K dot s_m>.\nUsing JI8 and nu=mu+u, this becomes\nE_m[2Tr{B(S^2-T^2)}-2<B,K_A dot u>+<B,K dot(mu-2u+y/t)>].\nThis formula retains the alternative-prior correction rather than dropping it.\n\nIn JD9 the trace contribution is -2Tr[B^2(S+T)], which equals -2Tr[B(S^2-T^2)] by cyclicity. These terms cancel after integration. The JD tensor-score term is 2<B,(2K_H-K_A) dot u>=4<B,K dot u>+2<B,K_A dot u>. The K_A terms also cancel. The remaining tensor contraction is <B,K dot(mu+2u+y/t)>=<B,K dot(2nu-mu+y/t)>. Since grad Gamma has components 2<B,K_{..k}>, the result is exactly the first expression claimed in the manuscript:\nE_m[(2nu-mu+y/t) dot grad Gamma/2+(|u|^2-q(C))Gamma].\n\nFor the second integration by parts put v=2nu-mu+y/t and z=2nu-mu. The escort score is z-y/t, so v dot grad log m=|z|^2-|y|^2/t^2, and div v=2Tr T-Tr S+d/t. The constant-norm trace relations imply\n2Tr T-Tr S+|2nu-mu|^2=q_tot-2q(C)+2|u|^2.\nConsequently the integration of v dot grad Gamma/2 contributes\n-E_m Gamma[q_tot-2q(C)+2|u|^2+d/t-|y|^2/t^2]/2.\nAdding (|u|^2-q(C))Gamma cancels both the q(C) and score-square terms, leaving E_m Gamma R_t. Multiplication by E_p rho_C/V and summation C reproduces JI5. This confirms the coefficient one-half, the sign of y/t and the dependence on the original q_tot.\n\nThe cancellation therefore removes the explicit third tensor from this integrated formula, but it transfers the problem to the covariance with the actual squared radius. It does not estimate that covariance. The new formula and the JD positive-time formula are two exact representations of the same derivative, and their compatibility has been checked without supposing the score terms vanish away from time zero.\n\n## 7. JI13--JI15: the pointwise source balance and its scalar bounds\n\nThe source sum Z_X(y)=sum_C rho_C(y) equals the genuine posterior variance of X. I checked both the stochastic and the direct static route to its drift. For a finite prior with constant |xi|^2=q_tot, differentiation of a posterior expectation M_F(y)=E_y F gives grad M_F=Cov_y(F,xi) and Delta M_F=-2mu dot grad M_F. The latter follows by contracting the second derivative: Cov(F,|xi|^2)=0, leaving only the two mean terms. Thus the generator L_y=(1/2)Delta+mu dot grad annihilates M_F for every fixed signal function F.\n\nApply this to F=X and F=X^2. For m_X=E_y X, grad m_X=c(y). The diffusion product rule gives L_y(m_X^2)=|c|^2, whereas L_y E_y X^2=0. Therefore L_y Var_y X=-|c|^2 pointwise in y. This derives the posterior-variance drift without needing to infer pointwise equality solely from a stochastic equality along a path.\n\nFor each component, grad log rho=2u and Hess log rho=-2B. Thus grad rho=2rho u and Delta rho=rho(4|u|^2-2Tr B). The trace difference equals\nTr B=q(C)+|nu|^2-|mu|^2=q(C)+2mu dot u+|u|^2.\nIt follows that L_y rho=rho(|u|^2-q(C)). Sum over the finite family of components and use the variance identity. This gives exactly\nsum_C rho_C[q(C)-|u_C|^2]=|c(y)|^2,\nnamely JI13. The normalization V is not changed in this pointwise identity, and the deleted complement remains the actual induced graph. No conditioning of originally sampled current colors on the independent spin observation is being asserted.\n\nAveraging with the actual p_t and dividing by V proves Q_*(t)=H(t)+P(t), with all three nonnegative by definition. This is JI14. The positivity of their sum does not imply that each q(C)-|u_C|^2 is nonnegative. That distinction matters once Gamma_C is inserted.\n\nFor b>=0, FKG and the retained arbitrary-field covariance domination give 0<=Cov_h(X,sigma_i)<=sum_a b_a G_H(a,i). Multiplying by sqrt(q_i), squaring these coordinatewise nonnegative bounds, and summing gives |c|^2<=b^T G_H Q G_H b. The matrix inequality b^T G_H Q G_H b<=Lambda b^T G_H b follows as follows: write v=G_H^{1/2}b and use ||G_H^{1/2}QG_H^{1/2}||=||Q^{1/2}G_HQ^{1/2}||=Lambda. The equality of the nonzero spectra of these two Gram products and the inequality do not require an inverse of G_H. This proves P(t)<=Lambda at every finite time.\n\nTo bound H(t), multiply JI12 for each normalized escort by E_p rho_C/V and sum C. This yields H(t)<=t(1-2tLambda)^{-1}J(t), with the same actual posterior weights. Combine it with P<=Lambda and JI14 to obtain the last inequality of JI15. The direction is an upper bound on the unweighted score budget in terms of J, not a way to control J by Q_*.\n\nFinally the same posterior-variance drift gives v'(t)=-P(t) for v=V^{-1}E Var(X|Y_t). Since E X=0 at the base field, v(0)=1. Conditional variance is nonnegative and the law of total variance gives v<=1. These statements are finite and dimension-free in their displayed constants. They do not supply a small covariance-deletion budget or a positive original current amplitude.\n\n## 8. JI16 and the remaining correlation\n\nFor the finite nonzero source, Z_X(y)=Var_y X is strictly positive at every finite y: the Ising law gives positive probability to every spin configuration, and a nonzero linear spin function is not constant on that support. Thus pi_y(C)=rho_C/Z_X is a well-defined probability on the finite component index set. It is a field-dependent analytic normalization, not a relabeling of the original zero-field component law Q_X. Its denominator is Z_X(y), not V.\n\nPut h_C=q(C)-|u_C|^2. JI13 gives E_pi h_C=|c|^2/Z_X. The elementary covariance decomposition E_pi(h_C Gamma_C)=E_pi h_C E_pi Gamma_C+Cov_pi(h_C,Gamma_C), multiplied by Z_X, is exactly JI16. All coefficients and normalizers in that display are therefore correct. The paid mean term is nonnegative; no sign follows for the covariance term.\n\nI also checked the unnumbered observation that h_C can be negative even though q(C)>=0. This is not an arbitrary covariance-matrix witness. For instance, take a finite path with two observed end vertices and an unobserved middle vertex, with strictly positive couplings. Delete the middle vertex. At a field nonzero on just one observed end, the other end has a nonzero posterior magnetization in the full path and zero magnetization in the deleted graph, while q(C)=0. Choosing source at the middle allows its singleton component with positive original vacuum weight. Hence u_C is nonzero for that actual deletion and h_C=-|u_C|^2<0. This is a direct analytic check of the stated possible integrand sign, not a numerical fixture, a claim about the averaged covariance, or a critical-lattice counterexample.\n\nIn JD9 the combination (|u|^2-q(C))Gamma is minus h_C Gamma. Source summation using JI16 therefore pays a nonpositive -|c|^2 Gamma_bar but leaves -Z_X Cov_pi(h_C,Gamma_C), as well as the separate third-tensor square, tensor-score term and nonpositive matrix trace. The balance JI13 cannot be multiplied by a component-dependent Gamma and then treated as if that factor were constant across the sum. The manuscript identifies exactly this loss of cancellation and does not assign a sign to the remaining covariance.\n\nNothing in JI16 proves that the actual covariance is negative, that the complete averaged derivative becomes positive, or that EH's sufficient condition fails. Conversely, a nonnegative unweighted score balance does not prove that condition. The distinction between these two directions is preserved throughout the final two sections.\n\n## 9. Finite scope, critical interface and final verdict\n\nAll identities have been verified in the stated fixed finite model. Their derivations allow repeated physical source marks, zero source coefficients, arbitrary actual induced complements, deleted observation coordinates represented by zero, isolated vertices and positive rate vectors with zero-rate coordinates omitted. The empty observation set is separately trivial. Components of zero intrinsic weight do not require logarithms or normalized escorts. These qualifications suffice for every division, integration by parts and stochastic comparison used in the note.\n\nFor the retained Gaussian critical normalization, Lambda<=1 in finite free outer boxes and under finite observation restriction is the same weighted Schur/Perron consequence of the old global potential bound used in EH. Thus JI12 and JI15 have uniform displayed scalar factors at any fixed t<1/2. This statement concerns those constants only. It does not assert uniform integrability of the radial covariance, the energy-biased output radius, or the score-weighted matrix term. The individual dimension d and total rate q_tot may grow, and the finite Gaussian domination argument was not made uniform in those parameters.\n\nThe note does not exchange a derivative with the outer-volume or critical-scale limits. It does not replace the inherited same-SQ starting-budget statement by an all-real-scale estimate. The exact radial formula is a differential reformulation, and the weighted divergence identity is an equality with a still uncontrolled right side. The source balance controls the score before the covariance-deletion weight is inserted. None is being promoted to JD13 or the same-SQ positive-time integral bound. These are the proper limits of the result.\n\nNo additional numerical search, current-count truncation, arbitrary positive-semidefinite witness, larger finite-graph test or new asymptotic example was used in this review. The checks are finite algebra, Bayes differentiation and weighted integration by parts, with precisely the retained source inputs listed in Section 1. The simple path argument in Section 8 checks an explicit unnumbered possibility claim and supplies no averaged sign or critical conclusion.\n\nThe final raw-manuscript verdict is PASS with no required correction. JI1--JI16, the two-step integration-by-parts compatibility with JD9, the component-source normalization and every stated limitation have been reconstructed. The original non-Gaussian conformal scaling-limit target, the unconditional Binder amplitude and the positive native-energy event remain unresolved by these identities. At this review freeze, this new complete review is memory-only and no JI canonical or replacement map has been supplied or reviewed. I have written no remote object, repository path, tree, commit, ref, issue or Forum in the JI task. The earlier exact JD-final-review storage permission ended after its successful single-object save and does not authorize storage of this report.\n",
+        "bytes": 27027,
+        "lines": 151,
+        "sha256": "e593a117d25f669d751e4d15cd2101eb703e355f6ef85283bf12dcc15ba90fcf",
+        "git_blob_sha": "fab97399bb17eb85c2a6e257cb61fcff0e6c1daa",
+        "actual": true,
+        "freeze_utc": "2026-10-08 11:49:00 UTC",
+        "actual_single_object_readback_utc": "2026-10-08 11:50:14 UTC",
+        "create_utc": "2026-10-08 11:50:05 UTC"
+      },
+      "root_prefix_read": {
+        "completed_utc": "2026-10-08 11:53:21 UTC",
+        "actual_git_blob_sha": "fab97399bb17eb85c2a6e257cb61fcff0e6c1daa",
+        "fresh_ranges": [
+          [
+            1,
+            76
+          ],
+          [
+            77,
+            151
+          ]
+        ],
+        "all_151_lines_read": true,
+        "scope": "Root complete reading of the nonauthor JI review, including all integration-by-parts details, source normalization and the finite three-vertex calibration. Root supplied the question direction and is not a second independent reviewer."
+      },
+      "root_final_read": {
+        "actual_blob_sha": "c510f38b8312650997292efac764884079de3b2b",
+        "complete": true,
+        "prefix_read_record": "ji.rootPrefixRead",
+        "appendix_ranges": [
+          [
+            152,
+            177
+          ]
+        ],
+        "appendix_completed_utc": "2026-10-08 12:13:11 UTC",
+        "recorded_utc": "2026-10-08 12:20:27 UTC"
+      },
+      "roles": "branch_energy_audit authored after root's question direction; occupied_proof_review independently reviewed."
+    },
+    "CG": {
+      "path": "work/review-independent-vacancy-schwartz-gaussianization.md",
+      "final_actual_object": {
+        "bytes": 33157,
+        "lines": 150,
+        "sha256": "b2ded067475298f276206f40e9bf95ba033de063c905c290b1a8fc88082c0d28",
+        "git_blob_sha": "db765a109c814805b85802b61cf5f689fd3a797d",
+        "actual": true,
+        "root_actual_readback_utc": "2026-10-08 12:28:15 UTC",
+        "freeze_utc": "2026-10-08 12:26:49 UTC",
+        "create_utc": "2026-10-08 12:27:51 UTC",
+        "actual_single_object_readback_utc": "2026-10-08 12:28:00 UTC"
+      },
+      "complete_separately_actual_raw_review_prefix": {
+        "text": "# Complete non-author review of CG: all Schwartz moments of independently punctured fields\n\nReview date: 2026-10-08 UTC. Unit Ising 3.3.2. Reviewer: branch_energy_audit. **PASS at the stated input scope, with no required mathematical or scope correction.** This is a complete review of the frozen author text, including CG1--CG19, all unnumbered analytic and tightness arguments, the sampling law and limit order. It is not an assertion that the hypothesized Gaussianizing branch exists.\n\nThe actual reviewed author blob is **0cfbcebbed2df8a679cd4f2e53f752dca66c8a51**, titled *All Schwartz moments of an independently punctured field on a Gaussianizing branch*: **25,994 UTF-8 bytes /276 literal LF**, SHA-256 **496dc7bad4167409f35c4aefae86a5348c73160afca7da93db996263af1d8911**. All 276 lines were actually read. The 19 complete display blocks and numbered tags CG1--CG19 were checked. The author's reported freeze/readback times, 11:48:06/11:48:08 UTC, are author provenance; this review separately fetched and checked the actual object.\n\nCG is authored by this unit's coordinating investigator. I supplied no mathematical step, proposed correction or text before its freeze, and did not participate in the CG derivation. My earlier authorship of SB and its adoption of the finite clock comparison, other own current interfaces, and current authorship of the independent JI note are retained roles. The new CG review does not turn those earlier author checks into extra independent votes. In particular JI is unrelated author-side research, not an input to CG or a review of CG by its author. No numerical experiment or symbolic replay was used.\n\n## 1. What is and is not proved\n\nThe experiment is exactly: draw the original independent rational plane vacancy set at dose alpha, then draw fresh zero-field free spins in its complement, set the deleted spin coordinates to zero, and normalize every probe by the original full-state Gaussian variance V_R. It is not the law of original spins conditioned on an observation, an annealed mask substituted without calibration, a collision-conditioned current, or a Gaussian Schur deletion.\n\nUniformly over every finite deterministic deleted set, the proof bounds conditional cumulants of any fixed real Schwartz family using the original Gaussian fourth deficit B_R=2 delta_R. This gives a conditional complex-cylinder approximation by that deleted model's centered Gaussian covariance. The CA concentration theorem, extended by a Schwartz cutoff, then removes the random-covariance mixing at every fixed bounded dose range. The comparison retains the actual prelimit averaged covariance. Cauchy's formula gives every fixed mixed moment, and a separate Hermite estimate gives field tightness. On the specified same-list branch with delta_R tending to zero, all subsequential limits at deterministic bounded doses are centered Gaussian, possibly degenerate.\n\nThe source comparison, all-order scalar mechanism and general Gaussian criterion are explicitly credited old inputs. The reviewed composition adds the uniform punctured-domain application, the Schwartz-tail extension of CA and the actual independent-mask all-moment conclusion. This review makes no broad historical novelty assertion.\n\nThe hypotheses do not supply convergence of the averaged covariance on the full list, a Dirichlet or local-operator identification, disappearance of its mean at large dose, existence of a Binder-vanishing branch, a positive Binder floor, native recovery, a pure-power normalization, full-real-mesh uniqueness or the original non-Gaussian conformal limit. Those limits are not smuggled into the proof.\n\n## 2. Actual source reads, identities and limits of the audit\n\nAll six direct repository sources were freshly fetched by blob and completely read in this review. They were then independently fetched by their exact paths at **24d83b0cf1733542643f25404c0ed8aa1cc61afe**. Each complete returned string, UTF-8 count, literal LF count, SHA-256 and server/path Git SHA matched the separately fetched blob. The following table records the actual identities. The own prefix is research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/; the CA prefix is the same with 3.3.3; the CLK prefix is research/critical-3d-ising-conformal-limit-defect/.\n\n| Source and path | Actual Git blob | UTF-8 B / LF | SHA-256 |\n| --- | --- | --- | --- |\n| SD, own work/schwartz-defect-tangent.md | 27ef8230523c78b41ca443801188119f90d42d78 | 20416 /294 | 119352355451b4ae3c70dffff9f93532454b38445d1d94556b9e86f4b8eabf79 |\n| SD review, own work/review-schwartz-defect-tangent.md | ab843aa560dba860a0c352a738500e84d7a189dc | 13528 /108 | 42b8641968e128449df0b1190add8b94bebf08c152bfbb847faf9d6e3b4a2565 |\n| CA, 3.3.3 work/cavity-calibrated-independent-vacancies.md | 88e1072bb9567e38c83d8a03d62909959c137afc | 20876 /350 | 81218b5187f3ef1aa8c0463f3d4e3f63af4b58fd450a069dd5a0373539077316 |\n| CA review, 3.3.3 work/review-cavity-calibrated-independent-vacancies.md | 72c86ca8e530df64ecca86a024fdda6efe2957f1 | 26130 /322 | ebd17133214185272170377855be059fba38c6cebee79311c300971091cf6d75 |\n| CLK, defect work/signed-energy-product.md | 4b31d0e121b4678328a042b8ca4518afc62bb4b0 | 11241 /303 | 2a3c6eef0db2f492692cfa6b7361482433ebbaad7b013b422488c223f8add4f5 |\n| CLK review, defect msg/signed-energy-product-review.md | ea7d2b39e8d9b95ac7eef359b0dc595babf773ef | 9803 /163 | 05986342cb7a4136782fc46922cd8bb50e5c240f15c409275679bab60f04f6b6 |\n\nFor SD, all SD1--23 and the complete review were read; the new independent reconstruction below concerns SD3--4's required original-state envelope and SD9--16's scalar/polarization/analytic interfaces. SD's separate defect-normalized four-kernel extraction is not needed for CG. Its source-history assertions remain attributed to their original readers. I did not freshly reopen all SD ancestor files.\n\nFor CA, all CA1--20 and its complete review were read. I reconstructed its normalized cavity calculation, sequential mask coupling, weighted deletion comparison and transfer to CA19. The upstream AV annealed-variance theorem and PD/QT same-SQ plane calibration are explicit adopted antecedents, not newly established by this review. CA's reviewer authored AV, a role explicitly disclosed in that review; the separate AV review is described there. I neither treat that author's self-check as independent AV certification nor claim to have freshly read the separate AV/PD/QT proof and review files in this task. The needed theorem is CA19 with its stated inputs and limit order.\n\nFor CLK, the complete finite-group, mixed-normalizer and two-replica proof through CLK16 was independently rebuilt, including repeated marks. Its later signed infinite-state uniqueness and other historical applications are not CG inputs. This does not claim a new reading of the original Ginibre article.\n\nThe Newman primary was freshly opened at https://fig.if.usp.br/~marchett/rg/inequalities-ising-models-field-theories-which-obey-lee-yang-theorem_newman.pdf. The adopted scope actually read and checked is parsed lines 0--147: positive-source Theorem 1, Proposition 2 and its paired product, Theorem 3/(2.4), and the nearby scalar estimates. The tool returned a larger parsed document; no complete-paper proof audit, fresh Theorems 8--10 audit, or visual-PDF fulltext inspection is claimed. Its scalar input is used in the precise way explained below. The retained DSS arbitrary-real-field covariance corollary, previously read in the EH work, supports the positive-source fourth-root argument and CA's one-site comparison; no fresh audit of its entire induction proof is claimed here.\n\nCG's author's additional CA source-audit file and selected source-ledger entries were not reopened by this reviewer: they are source-history records, not extra mathematical premises for the composition. The six actual manuscript/review objects above, the primary scalar passage and the disclosed retained inputs are the scope of this review.\n\n## 3. CG1--3: source law, deletion and a genuinely uniform envelope\n\nAt every fixed real R, w_R and every sampled Schwartz source are lattice-summable. Hence their spin sums are bounded random variables in the original and every zero-extended deleted state. The original V_R is positive and finite. The normalized full Gaussian spin sum has variance one, and Jensen gives its fourth moment at least one, so B_R<=2. Strict positivity is also consistent with the all-label nonnegative fourth deficit: coincident labels contribute a strictly positive diagonal source sum. CG adopts the retained original-state 0<B_R<=2 normalization correctly.\n\nA fixed finite B is removed from the graph before a fresh free state is sampled. In a common finite vertex set, deleting its incident interactions means setting those couplings to zero; setting all source coefficients on B to zero is also essential. An isolated deleted spin would otherwise still contribute its own repeated-label fourth cumulant. CG explicitly performs both operations. The finite CLK comparison then applies to every retained four-label tuple, including coincidences, and GKS supplies the two-point comparison. Adding back the omitted original source terms is allowed because the original fourth deficit kernel and covariance are nonnegative.\n\nFor completeness, the finite clock proof used in this step is direct. The matched-parity half-angle map from (Z/8)^2 per vertex to two independent four-state angles has 32 domain points and two preimages for each of 16 targets. Conditional on the shared parity class, the cosine/sine product becomes a square. Odd numbers of sine factors vanish by inversion within that parity class. Expanding the duplicated interaction in coefficients J+kappa and J-kappa therefore gives the normalized character comparison while retaining the mixed partition product. Two Ising replicas biject to the clock states. The all-plus character is -U_4/2, with the factor fixed by the two-replica algebra. Thus, for 0<=J'<=J, 0<=-U_4^{J'}<=-U_4^J follows independently of any general-order Ursell-monotonicity assertion. Repeated labels simply alter a character's integer charges.\n\nThe SD envelope is used only in the original translation-invariant state. With L=floor R, one has 1/2<=L/R<=1. On each lattice cube Lk+{0,...,L-1}^3, the Gaussian translated by Lk is at least exp(-3/2), and 1+|x/R| is at least a fixed multiple of 1+|k|. Therefore coefficients proportional to p_ell(f)(1+|k|)^(-ell) provide the domination. Their sum is finite and bounded by A_ell p_ell(f) because ell>3.\n\nThe variance square root is monotone on positive sources and subadditive. The retained positive-source fourth root has the same properties. Its required finite argument can also be reconstructed from the fixed-positive-pair Hessian: DSS's covariance maximum, differentiated at zero field in an arbitrary real direction, makes -kappa_4(a,b,.,.) positive semidefinite for a,b>=0. Cauchy--Schwarz in that form, symmetry and the nonnegative four-kernel give the two-source mixed bounds and hence the fourth-root triangle inequality. For example, writing A=Q(a,a,a,a), D=Q(a,a,b,b), E=Q(b,b,b,b), repeated Cauchy--Schwarz gives D<=sqrt(AE) and Q(a,a,a,b)<=A^(3/4)E^(1/4); the zero cases follow by continuity. Expanding Q(a+b,a+b,a+b,a+b) in its four slots then gives q(a+b)<=q(a)+q(b). This is the retained SD mechanism, not a newly claimed signed-source norm.\n\nInteger translation invariance is invoked after the original free-state limit, not in a punctured graph. These facts prove the SD variance and fourth-deficit envelope for the original source |f|. Domain comparison first, followed by that envelope, proves CG3 uniformly in every finite B. For complex f, positive correlations imply the absolute-square inequality; the final covariance form remains bilinear without conjugation, bounded by absolute source coefficients.\n\nThe limit order is valid: finite graph and finite sources first; free exhaustion at a fixed finite source; summable source cutoff at fixed R. The error of a source cutoff is deterministically bounded by its lattice l1 tail divided by sqrt(V_R), uniformly in B and the spin configuration. At this fixed R all moments and bounded-parameter exponentials pass. No random-B-uniform local convergence rate, translated punctured-state estimate or simultaneous R/outer cutoff limit is presumed.\n\n## 4. CG4--5: positive product and signed polarization with the stated constant\n\nFor a nonnegative finite source in a finite zero-field ferromagnet, the positive-source scalar Lee--Yang input gives an even MGF with its paired imaginary-zero product. Its possible Gaussian entire factor contributes only to the second cumulant. Writing the nonnegative paired coefficients as alpha_j, log expansion gives D_4=12 sum alpha_j^2 and, for n=2m>=4, |kappa_n|=(n!/m)sum alpha_j^m. The l^m/l^2 inequality for a nonnegative sequence gives the CG4 bound. This is the exact primary scalar input adopted from the Newman passage, not a signed-source zero theorem. Finite-to-free limits and source cutoff preserve the cumulant inequalities directly by moment convergence; it is unnecessary to invent a new product for a random environment.\n\nFor n positive slots, the polarization coefficient 1/n! is correct: inclusion-exclusion cancels all ordered n-tuples missing a slot and leaves exactly n! copies using every slot once. This remains true for repeated source functions. Normalize each slot by its nonzero seminorm and sqrt(V_R). The fourth root of any subset sum in the deleted graph is at most n A_ell B_R^(1/4), by CG3 and the original-state fourth-root triangle inequality. Combining this with the scalar n-th bound and 2^n subsets gives\n2^n n^n A_ell^n 12^(-n/4) B_R^(n/4)/m.\nThe elementary n^n<=e^n n! then gives the positive-slot constant 2e A_ell 12^(-1/4). Expanding each real signed slot into its positive and negative parts multiplies the term count by at most 2^n. Hence K_ell=4e A_ell 12^(-1/4), and the factorial n!/m in CG5, are correct.\n\nPositive and negative parts need not be smooth; their sampled coefficients remain summable and satisfy the same absolute-source seminorm bound. Zero probes are separated before division. Odd cumulants vanish by conditional global spin flip. No alternating sign for mixed signed cumulants, no signed-source monotonicity and no general higher-order domain monotonicity has been used.\n\n## 5. CG6--8: the actual entire MGF and the complex cylinder estimate\n\nFor every fixed R, the absolute value of each source sum is bounded by its l1 coefficient norm divided by sqrt(V_R), independently of B. Thus the conditional MGF and also any finite-mask mixture MGF are entire in the finite complex vector z. Complex multilinearity and CG5 bound the order 2m cumulant divided by (2m)! by u_R(z)^m/m.\n\nThe set u_R(z)<1 is a connected balanced convex open set, possibly with irrelevant zero-probe directions. The sum of homogeneous cumulant polynomials converges normally there. Near zero it is the usual analytic logarithm of the actual MGF, whose value at zero is one. The several-variable identity theorem extends equality of the MGF and the exponential of this series to the whole region. This establishes the desired logarithm on that region; it does not assume a Lee--Yang theorem for arbitrary complex signed profiles.\n\nSumming m>=2 gives sum u^m/m<=u^2/[2(1-u)], exactly the CG7 remainder. The covariance envelope gives |C(F_z,F_z)|<=A_ell^2 r(z)^2. Therefore |exp(C/2+R)-exp(C/2)| is at most exp(A_ell^2 r^2/2)(exp(|R|)-1), proving CG8. If a fixed compact parameter set is chosen and B_R tends to zero, u_R is eventually at most 1/2 and the error is O(B_R), uniformly in every finite B. The constant depends on the fixed probes and compact set, as stated.\n\nThis is locally uniform entire-parameter asymptotics on each fixed compact set, not a bound uniform for all complex z at once. Without CA it gives only a mixture of conditional centered Gaussian covariances, which may remain random. CG correctly separates that intermediate conclusion.\n\n## 6. CG9--12: what is adopted from CA and how the Schwartz cutoff works\n\nCA's finite construction has the right normalizer and comparison directions. Summing the fair reference spin at i gives the insertion quotient Zbar_H/Zbar_{H-i}=E_{H-i}cosh(sum J_ij sigma_j). Expanding it into positive even spin products and using GKS proves monotonicity in incident and nonincident couplings. Consequently the finite single-hole reciprocal rho_L decreases to a fixed positive rho. A vacancy set with no other vacancy in the radius-L neighborhood has rho<=rho_i(A)<=rho_L; no decay rate is assumed.\n\nThe actual annealed odds at i are alpha q_i rho_i(A). Their full conditional probabilities are trapped between the deterministic product thresholds at doses rho alpha and alpha. Conditional expectation given earlier flags preserves that interval, so a sequential independent-uniform construction couples the complete masks in the right order. The local union bound and rational-probability difference give a weighted discrepancy bounded by alpha(epsilon_L+alpha n_L q^*) sum_i q_i ell_i. Neither complete-mask total variation nor an unweighted number of discrepant sites is asserted.\n\nFor the one-site covariance loss, conditioning the original zero-field model on sigma_i produces the induced graph H-i with its actual boundary fields. DSS on that graph gives 0<=G_H(x,y)-G_{H-i}(x,y)<=G_H(x,i)G_H(y,i), with equality at a removed source label and zero-extension covering repetitions. Positive sources, a finite deletion telescope and full-state endpoint bounds pay the weighted discrepancy. The prescribed same-SQ calibration gives a bounded original Gaussian weighted budget. Choosing integer L_R growing slowly with n_{L_R}q_R^* tending to zero makes the error eta_R(M/rho) vanish at every fixed M, without assigning a rate to epsilon_L.\n\nCA's adopted AV variance inequality applies once the single-site activity bound holds; the SQ tail ensures this uniformly over the corresponding bounded dose interval. A bounded coupled covariance difference pays its L2 norm by its first moment, transferring the variance to the original independent product mask at dose s=rho alpha. Positive-source polarization and then positive/negative source decomposition give CA19 for real Gaussian-enveloped coefficient arrays. The covariance means are not required to coincide, and the standard-deviation comparison accounts for that. These finite transfer steps were reconstructed from the complete CA manuscript, while the AV variance inequality and original plane calibration remain its stated antecedents.\n\nCG9 retains exactly that original product law and calibration. At fixed R and finite alpha, sum_i q_{R,i}<infinity implies the mask is finite almost surely. Its induced free spin law is therefore within CG3--8. CG10 is the precise CA19 statement on the same list, conditional on delta_R tending to zero; it is not imported on all scales or at all unbounded doses.\n\nFor the new Schwartz extension, fixed L makes chi(./L)f compactly supported and bounded by a finite multiple of the Gaussian. That multiple may depend badly on L, but CA is first applied with L fixed. Schwartz decay gives p_ell(f-f^(L)) tending to zero. Bilinearity and CG3 give exactly the two terms of epsilon_L(f,h) in CG11, uniformly over B,R and dose. Centering is an orthogonal projection in real L2, so the difference of standard deviations is bounded by the L2 norm of the variables' difference, at most epsilon_L here. Hence limsup along R_n of the bounded-dose supremum is at most epsilon_L. Letting L tend to infinity after that proves CG12. There is no hidden uniform Gaussian-envelope constant as L increases, no extra factor from centering, and no claimed power rate for general Schwartz tests.\n\n## 7. CG13--15: correct complex mixing error around the actual prelimit mean\n\nThe matrix C_{R,B} is real symmetric positive semidefinite on real tests. Its mean has the same properties. Their evaluation on complex F_z is bilinear, not Hermitian. Let W_B=(C_B(F_z,F_z)-bar C(F_z,F_z))/2. Its complex expectation vanishes, and the two covariance bounds give |W_B|<=A_ell^2 r(z)^2.\n\nWrite W_B as one half of the ordered sum z_i z_j times the centered real covariance entries. The L2 triangle inequality gives E|W_B|^2 <= (sum_ij |z_i z_j| tau_ij)^2/4. The ordered sum already includes off-diagonal multiplicity; no additional pairing factor is needed. This argument does not impose an order on complex values or require a matrix concentration theorem.\n\nThe exact identity exp(w)-1-w=w^2 integral_0^1(1-v)exp(vw)dv, together with E W_B=0, proves CG14 with the coefficient 1/2. The uniform bound on |W_B| controls the integral. Factoring out exp(bar C/2) costs at most exp(A_ell^2 r^2/2). Thus the total mixing error is bounded by a compact-set constant times (sum_ij |z_i z_j| tau_ij)^2, and hence by a compact-set constant times sum_ij tau_ij^2. Adding the conditional O(B_R) estimate proves both lines of CG15.\n\nEvery exponential is centered on the actual prelimit mean covariance at its own R and alpha. No limiting covariance, no rate of convergence of that mean, and no deleted variance substituted for V_R enter the calculation. The variance-order mixing error is stronger than merely bounding an uncentered first absolute difference; the canceled linear term is actually justified. CA12 supplies the bounded-dose convergence of the remaining variance term after the Schwartz cutoff.\n\n## 8. CG16--17: all mixed moments and every fixed cylinder\n\nCauchy's formula on a fixed polydisc bounds every fixed mixed derivative of the difference in CG15 by a fixed multiple of its compact supremum. Differentiating once in n formal slots produces the actual n-th mixed spin moment, including repeated probes. Differentiating the quadratic Gaussian exponential produces exactly the sum over pairings of those slots. Consequently CG16 has no missing factorial. Odd moments are zero already before the limit, and n=2 is exact by the definition of bar C.\n\nFor bounded deterministic doses, each fixed finite covariance matrix is uniformly bounded and positive semidefinite. On any subsequence where its actual mean converges to C_*, substituting z=i t in CG15 gives the Gaussian characteristic function with that covariance. The limit may be singular. The mixed moments separately converge by CG16, so they are not inferred merely from characteristic-function convergence. There is no assertion that a covariance matrix converges on the entire original list.\n\nUniformity in deterministic alpha_n within a fixed bounded interval is adequate for these conclusions even when the dose sequence itself does not converge. CG does not claim that arbitrary random mixing over substantially different doses has a single Gaussian covariance, nor that the dose-indexed process is tight. Such assertions would need additional control of the dose-dependent means.\n\n## 9. CG18--19: a complete tightness argument, not just finite-dimensional compactness\n\nThe Hermite seminorm bound is valid. Choose a polynomial weight of integer degree above ell to dominate (1+|u|)^ell. Apply the three-dimensional H^2 Sobolev bound to each polynomial times h_n. Multiplication by u_j and differentiation shift Hermite indices by one with coefficients growing at most like sqrt(1+|n|). A fixed finite collection of such operations has polynomially bounded L2 norm. This proves p_ell(h_n)<=C_ell(1+|n|)^(a_ell); no sharp exponent is required.\n\nThere are O((1+m)^2) three-dimensional Hermite indices with |n|=m. Therefore the series in CG19 converges precisely under the sufficient condition 2p>2a_ell+3. CG3 and Tonelli give one uniform second-moment bound for the negative Hermite norm over all real R, all finite deterministic B and all probability mixtures of such B. The conditional source law remains the actual induced free model throughout.\n\nAt each R, the sampled lattice field is already a tempered distribution: the absolute source sum is bounded by a finite multiple of a Schwartz seminorm. Its Hermite coefficients are measurable. A finite expected norm implies membership in the corresponding negative Hilbert space almost surely. Schwartz Hermite expansion identifies the coefficient-defined Hilbert element with that original distribution: coefficients of a Schwartz test decay faster than any polynomial by applying powers of the harmonic oscillator, while every required Hermite test seminorm has polynomial growth. Thus the expansion converges in the Schwartz topology, not just in L2.\n\nThe inclusion from the -p Hilbert space into the -(p+1) Hilbert space is compact: its diagonal coefficients (1+|n|)^(-1) tend to zero with finite multiplicities, and finite-rank truncations converge in operator norm. It need not be Hilbert--Schmidt, and the proof does not require that stronger property. Uniform Markov control of -p balls therefore gives tightness on their compact closures in one common separable -(p+1) Hilbert space.\n\nThat Hilbert space embeds continuously into S', including its strong dual topology: Cauchy--Schwarz bounds evaluation by the positive Hermite norm of the test, uniformly on bounded Schwartz sets. The compact Hilbert sets thus map to compact distribution sets. This proves field tightness independently of any finite-dimensional Gaussian identification and independently of delta_R tending to zero.\n\nFor a convergent subsequence of field laws on the hypothesized same-list Gaussianizing branch, every finite Schwartz vector has the already fixed limiting law. A further subsequence makes its bounded mean covariance matrix converge, and CG17 identifies that same limiting vector as Gaussian. This can be done separately for each fixed family; no unproved simultaneous mean convergence is needed to conclude that the already existing field limit is Gaussian. Its covariance is continuous and obeys the retained seminorm bound. A fully zero or partially degenerate covariance is allowed.\n\nThe final cylinder-moment statement has its required uniform integrability. CG15 bounds the MGF of every fixed real linear combination on fixed parameter compacts. For finitely many tests, exp(c sum_j |Psi(f_j)|) is bounded by the sum of the 2^k signed exponential combinations. These uniform bounds control every fixed polynomial tail. Consequently distributional field convergence along this branch also gives the stated convergence of every fixed mixed Schwartz moment. No uniform integrability of all Hilbert norms is inferred from this argument.\n\n## 10. Limit order, normalization and scope decision\n\nThe proof consistently keeps the following order. Each domain comparison and cumulant inequality starts in a finite free graph with finite sources. Free exhaustion is taken at fixed finite deleted B and fixed source, then the summable source cutoff at fixed R. Uniform deterministic bounds allow integration over the fixed-R law of finite masks. The original CA same-SQ large-scale limit is then used on a hypothesized delta_R->0 branch with dose in a fixed [0,M]. For arbitrary Schwartz probes, the compact profile cutoff is removed only after that scale limit.\n\nCG requires no convergence rate for local free-boundary calibration, does not exchange a growing dose with the scale, does not replace a supremum of individual variances by the expectation of a pathwise supremum, and does not identify the mean covariance by a Gaussian deletion formula. V_R is always the original full-state source variance. B_R and the finite set B are separate objects despite the similar letter; the formulas do not confuse their roles.\n\nThe uniform conditional estimates and second-moment field tightness apply at all real scales to arbitrary finite masks. The covariance concentration and Gaussianizing field conclusion are restricted to the specified CA list and its hypothesized Binder-vanishing subsequence. Those restrictions are necessary and clearly stated. The original fixed-normalization non-Gaussian conformal-limit objective remains open.\n\n**Final raw-review disposition: PASS for the full 276-line CG candidate at the disclosed direct-input scope. No necessary mathematical, normalization, limit-order or provenance correction was found.** This review is frozen as a memory-only non-author report; no new blob, path, tree, commit, ref, peer file or Forum was written to perform it. A later canonical rewrite, if any, still requires its actual full-text comparison and final binding; this report does not pre-certify that future object.\n",
+        "bytes": 28529,
+        "lines": 134,
+        "sha256": "748aef025db62b5f93550cf9e3c5a56bca8f161cee6fac379392ec76a0bd7827",
+        "git_blob_sha": "03a46042c67fa5873cfd8d291a62c845c9efb8a3",
+        "actual": true,
+        "freeze_utc": "2026-10-08 12:04:04 UTC",
+        "actual_single_object_readback_utc": "2026-10-08 12:07:25 UTC"
+      },
+      "root_prefix_read": {
+        "actual_blob_sha": "03a46042c67fa5873cfd8d291a62c845c9efb8a3",
+        "complete": true,
+        "ranges": [
+          [
+            1,
+            67
+          ],
+          [
+            68,
+            134
+          ]
+        ],
+        "completed_utc": "2026-10-08 12:13:11 UTC",
+        "recorded_utc": "2026-10-08 12:20:27 UTC",
+        "scope": "Root read actual full 134 LF nonauthor prefix; no raw manuscript repair required; possible CA12/CG12 review citation typo to clarify append-only."
+      },
+      "root_final_read": {
+        "actual_git_blob_sha": "db765a109c814805b85802b61cf5f689fd3a797d",
+        "complete": true,
+        "prefix_read_record": "cg.rootPrefixRead",
+        "appendix_fresh_ranges": [
+          [
+            135,
+            150
+          ]
+        ],
+        "completed_utc": "2026-10-08 12:28:59 UTC",
+        "scope": "Root read the complete actual append-only binding and cross-reference clarification after the prior complete 134-LF prefix. No manuscript mathematical or scope change."
+      },
+      "roles": "Root authored; branch_energy_audit independently reviewed; no role inferred from another manuscript."
+    }
+  },
+  "sources": {
+    "JI_source_section": "## 7. Critical scope, source record and status\n\nFor the Gaussian critical normalization in EH, Lambda<=1 survives finite observer cutoff and true finite outer boxes. Hence the finite constants in JI12 and JI15 are uniform at any fixed t<1/2. Nevertheless JI5 contains an unproved energy-biased radial excess, JI11 contains an unproved score-weighted matrix estimate, and JI16 contains an unproved signed source-component covariance. The individual quantities d and sum q can grow. These formulas do not establish a uniform bound by J(0), a scale-uniform derivative interval, or the same-SQ integrated positive-time budget. No infinite-volume differentiation or exchange with the critical scale is claimed. The original conformal-limit problem, unconditional Binder amplitude and positive native-energy event remain open.\n\nActual fresh reading for this note: the complete 208 literal lines of JD, \"Exact drift of the posterior-weighted covariance deletion budget\", actual ACACIA0047/ising-model blob f2ba4f6cdc6e80bafd2445076839bff9b352229c, 16,104 UTF-8 bytes /208 LF, SHA-256 4c68f101712f879784eb11cec87aa711e5c6f28a9b2ca860a063e214943ef9fc. JD is by frontier_intake and this unit's coordinating investigator. Its JD1--9 definitions and exact finite filtering calculation were reconstructed for the present author research; no new independent-review vote for JD is claimed.\n\nRetained, previously complete reading and mathematical reconstruction: EH raw 44c174bd8929cfd1cbf79052ae1723455d7835fb, 21,365 bytes /235 LF, SHA-256 4ff5defccb6e7cd97d3a43c195cc31c0ec41c4ea57ebbf191c1e284236881fc4; final canonical fcadb26f846610e5e80834f49844d4d065aa0119, 22,226 bytes /235 LF, SHA-256 852536c99a5553436a3adb48a046d96752bf670e28d82b39692aeb239f5b2d2e, planned path work/true-likelihood-escort-covariance-bridge.md. EH supplies the adopted source-component identity, real-field covariance domination and escort Poincare interface. The new calculations use their finite forms only. The full EH+PG non-author review was previously completed and actually saved as c6df040f3a58d7294509687a75ea98750ce2f2e0, 36,904 bytes /264 LF, SHA-256 9ce1c800bd50a64df5d147a0fddab5363a986875fb9137535c63ca42fa4729f9, with my complete readback at 2026-10-08 11:20:58 UTC. That prior reviewer role is not a claim of non-authorship of this new note.\n\nThe underlying arbitrary-field covariance input was previously read from Ding--Song--Sun, https://arxiv.org/html/2107.09243v3, parsed definition/Theorem 1.1/Corollary 1.3 lines 48--83 and corollary proof lines 263--286, not their complete induction proof. The adopted strong-convexity Poincare input was previously checked against Carlen--Cordero-Erausquin--Lieb, https://arxiv.org/pdf/1106.0709v2, parsed lines 0--154 and 246--459, including the p=2 proof, not the whole paper. No new web lookup or stronger external theorem is asserted in this note.\n\nThe peer finite current interface native-witness-response.md and its review at pin 25df46635032d00e6cc751fdb62e60e063d8937d were both fully read in the prior EH review; their actual blobs are 97a40fe3eafd90e7bdf95ca4692b9f19eacfc132 and ae47ff5ea0ce2ed752f1e1f478031f26c3db62ed under research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/. This is retained reading, not a new scan of all ancestor files. No numerical search, toy-model computation, repository mutation or forum message was used for this new derivation. This standalone author candidate has not undergone independent review.\n",
+    "JI_exact_published_antecedents": {
+      "EH": {
+        "commit": "d54f83ead008ad463246fe6610b0905291a4c153",
+        "canonical": "fcadb26f846610e5e80834f49844d4d065aa0119"
+      },
+      "JD": {
+        "commit": "4adf61fde8dcc94bd7e7745b34297bf7d633931b",
+        "canonical": "713f393b2ff17612fb34fd4ea2d9e3160d1e7edf"
+      }
+    },
+    "CG_complete_source_section": "## 10. Exact source identities and actual scope\n\nAll six repository objects below were actually fetched by their named paths at commit 24d83b0cf1733542643f25404c0ed8aa1cc61afe, and their complete strings, bytes, literal LF, SHA-256 and returned server Git identities matched at 2026-10-08 11:39:23 UTC. This is a source-path identity check, distinct from the mathematical reading scopes. Own paths are in research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/; CA paths are in the corresponding 3.3.3 unit; CLK paths are in research/critical-3d-ising-conformal-limit-defect/.\n\n| Source | Actual Git blob; UTF-8 B / LF; SHA-256 | Root's fresh reading and adoption |\n| --- | --- | --- |\n| Own work/schwartz-defect-tangent.md, SD | 27ef8230523c78b41ca443801188119f90d42d78; 20416 /294; 119352355451b4ae3c70dffff9f93532454b38445d1d94556b9e86f4b8eabf79 | All 294 lines read in this continuation; SD3--4 and SD9--14 rechecked. Adopt original Schwartz envelope, positive-source scalar product and factorial signed polarization. |\n| Own work/review-schwartz-defect-tangent.md | ab843aa560dba860a0c352a738500e84d7a189dc; 13528 /108; 42b8641968e128449df0b1190add8b94bebf08c152bfbb847faf9d6e3b4a2565 | All 108 lines freshly read. Earlier review roles and source scopes remain those of that report; no second independent review of this new composition is claimed. |\n| CA work/cavity-calibrated-independent-vacancies.md | 88e1072bb9567e38c83d8a03d62909959c137afc; 20876 /350; 81218b5187f3ef1aa8c0463f3d4e3f63af4b58fd450a069dd5a0373539077316 | All 350 lines freshly read, initially at afd9d8302e086817aa26ab05be7eeca040e4d7e2. Reconstructed finite cavity, coupling and covariance transfer; adopt its CA11--19 fixed-list original-mask theorem. |\n| CA work/review-cavity-calibrated-independent-vacancies.md | 72c86ca8e530df64ecca86a024fdda6efe2957f1; 26130 /322; ebd17133214185272170377855be059fba38c6cebee79311c300971091cf6d75 | All 322 lines freshly read. CA reviewer's prior AV authorship is retained; AV has its own separate review. This is not a new full re-audit of every CA ancestor. |\n| Defect work/signed-energy-product.md, CLK | 4b31d0e121b4678328a042b8ca4518afc62bb4b0; 11241 /303; 2a3c6eef0db2f492692cfa6b7361482433ebbaad7b013b422488c223f8add4f5 | All 303 lines freshly read. Reconstructed the finite four-state clock comparison and CLK16, including repeated labels. Later signed-uniqueness claims are not inputs here. |\n| Defect msg/signed-energy-product-review.md | ea7d2b39e8d9b95ac7eef359b0dc595babf773ef; 9803 /163; 05986342cb7a4136782fc46922cd8bb50e5c240f15c409275679bab60f04f6b6 | All 163 lines freshly read. Adopt the finite comparison with its explicit normalizers; no claim of a new review of all Ginibre-history inputs. |\n\nCA's 53-line input/cavity-calibration-source-audit.md was also freshly read in full, actual 7ddd0867410f7f326d9ce074613028411e90777c. Only the CLK and CLK-review provenance entries of its 2356-line source ledger 44e621d27c598eb3ca0a5c1651da9d594ea7d146 were inspected; that is not described as a whole-ledger read. These readings keep each unit's assertions tied to its assumptions and proof, not to unit rank.\n\nThe positive-source primary check was Newman (1975), https://fig.if.usp.br/~marchett/rg/inequalities-ising-models-field-theories-which-obey-lee-yang-theorem_newman.pdf, actual parsed lines 0--147: setup, positive-source theorem, Proposition2 paired product and Theorem3/(2.4) power sum, with the nearby moment statements in that range. This is not a fresh full-paper audit or a fresh reading of Theorems8--10. SD's older independent matrix/root and UC proofs retain their own original source audits. The finite CLK proof was reconstructed from the actual peer manuscript, not attributed to a newly read original Ginibre paper.\n\nNo numerical experiment, current enumeration or new sampling computation supplies this proof. No other unit, earlier source file, path, tree, commit, ref or Forum was modified to derive it. This author candidate is frozen only after its internal checks and remains subject to a separate complete nonauthor review.\n",
+    "CG_root_reading_records": {
+      "recorded_utc": "2026-10-08 11:43:13 UTC",
+      "CA": {
+        "actual_blob": "88e1072bb9567e38c83d8a03d62909959c137afc",
+        "pin": "afd9d8302e086817aa26ab05be7eeca040e4d7e2",
+        "fresh_ranges": [
+          [
+            1,
+            120
+          ],
+          [
+            121,
+            240
+          ],
+          [
+            241,
+            350
+          ]
+        ],
+        "all_350_lines_read": true,
+        "completed_utc": "2026-10-08 10:50:32 UTC",
+        "scope": "Root independently reconstructed the main's finite cavity, sequential coupling, weighted deletion and variance transfer. Peer complete review still being read; external ancestors not re-audited in full."
+      },
+      "CA_review": {
+        "actual_blob": "72c86ca8e530df64ecca86a024fdda6efe2957f1",
+        "fresh_ranges": [
+          [
+            1,
+            110
+          ],
+          [
+            111,
+            220
+          ],
+          [
+            221,
+            322
+          ]
+        ],
+        "all_322_lines_read": true,
+        "completed_utc": "2026-10-08 11:08:49 UTC",
+        "scope": "Complete CA peer review read; CA main previously read in full. This is not a fresh complete review of every CA/AV antecedent; peer reviewer prior AV authorship remains distinct."
+      },
+      "SD": {
+        "actual_git_blob_sha": "27ef8230523c78b41ca443801188119f90d42d78",
+        "complete_lines": 294,
+        "complete_read_before_compaction": true,
+        "fresh_rechecks_this_continuation": [
+          [
+            1,
+            113
+          ],
+          [
+            114,
+            177
+          ]
+        ],
+        "scope": "Entire SD1–SD21 and prose read earlier in this active research; current rechecks cover envelope, scalar product and all-order polarization. This is author-side adoption of the older reviewed proof."
+      },
+      "SD_review": {
+        "actual_git_blob_sha": "ab843aa560dba860a0c352a738500e84d7a189dc",
+        "complete_lines": 108,
+        "complete_read_before_compaction": true
+      },
+      "CLK": {
+        "actual_git_blob_sha": "4b31d0e121b4678328a042b8ca4518afc62bb4b0",
+        "complete_lines": 303,
+        "complete_read_before_compaction": true,
+        "scope": "Full finite clock proof and finite four-spin deletion comparison reconstructed. Later signed-uniqueness discussion is not an input of CG."
+      },
+      "CLK_review": {
+        "actual_git_blob_sha": "ea7d2b39e8d9b95ac7eef359b0dc595babf773ef",
+        "complete_lines": 163,
+        "complete_read_before_compaction": true
+      },
+      "Newman": {
+        "url": "https://fig.if.usp.br/~marchett/rg/inequalities-ising-models-field-theories-which-obey-lee-yang-theorem_newman.pdf",
+        "web_ref": "turn128view0",
+        "fresh_parsed_range": [
+          0,
+          147
+        ],
+        "scope": "Setup, positive-source theorem, Proposition2 paired product, Theorem3/(2.4) power sum, nearby Theorems4–5 statements/proofs within this bounded range. Not a fresh complete paper or Theorems8–10 reading."
+      },
+      "CA_source_audit": {
+        "actual_git_blob_sha": "7ddd0867410f7f326d9ce074613028411e90777c",
+        "complete_lines": 53,
+        "complete_read_before_compaction": true
+      },
+      "CA_source_index": {
+        "actual_git_blob_sha": "44e621d27c598eb3ca0a5c1651da9d594ea7d146",
+        "scope": "Only selected CLK/CLK-review provenance entries inspected; not a complete 2356-line source-ledger read."
+      },
+      "exact_path_checks": {
+        "completed_utc": "2026-10-08 11:39:23 UTC",
+        "all_equal": true,
+        "sources": [
+          {
+            "label": "SD",
+            "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/schwartz-defect-tangent.md",
+            "pin": "24d83b0cf1733542643f25404c0ed8aa1cc61afe",
+            "bytes": 20416,
+            "lines": 294,
+            "sha256": "119352355451b4ae3c70dffff9f93532454b38445d1d94556b9e86f4b8eabf79",
+            "git_blob_sha": "27ef8230523c78b41ca443801188119f90d42d78",
+            "whole_text_equal": true,
+            "server_sha": "27ef8230523c78b41ca443801188119f90d42d78"
+          },
+          {
+            "label": "SD_review",
+            "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-schwartz-defect-tangent.md",
+            "pin": "24d83b0cf1733542643f25404c0ed8aa1cc61afe",
+            "bytes": 13528,
+            "lines": 108,
+            "sha256": "42b8641968e128449df0b1190add8b94bebf08c152bfbb847faf9d6e3b4a2565",
+            "git_blob_sha": "ab843aa560dba860a0c352a738500e84d7a189dc",
+            "whole_text_equal": true,
+            "server_sha": "ab843aa560dba860a0c352a738500e84d7a189dc"
+          },
+          {
+            "label": "CLK",
+            "path": "research/critical-3d-ising-conformal-limit-defect/work/signed-energy-product.md",
+            "pin": "24d83b0cf1733542643f25404c0ed8aa1cc61afe",
+            "bytes": 11241,
+            "lines": 303,
+            "sha256": "2a3c6eef0db2f492692cfa6b7361482433ebbaad7b013b422488c223f8add4f5",
+            "git_blob_sha": "4b31d0e121b4678328a042b8ca4518afc62bb4b0",
+            "whole_text_equal": true,
+            "server_sha": "4b31d0e121b4678328a042b8ca4518afc62bb4b0"
+          },
+          {
+            "label": "CLK_review",
+            "path": "research/critical-3d-ising-conformal-limit-defect/msg/signed-energy-product-review.md",
+            "pin": "24d83b0cf1733542643f25404c0ed8aa1cc61afe",
+            "bytes": 9803,
+            "lines": 163,
+            "sha256": "05986342cb7a4136782fc46922cd8bb50e5c240f15c409275679bab60f04f6b6",
+            "git_blob_sha": "ea7d2b39e8d9b95ac7eef359b0dc595babf773ef",
+            "whole_text_equal": true,
+            "server_sha": "ea7d2b39e8d9b95ac7eef359b0dc595babf773ef"
+          },
+          {
+            "label": "CA",
+            "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/cavity-calibrated-independent-vacancies.md",
+            "pin": "24d83b0cf1733542643f25404c0ed8aa1cc61afe",
+            "bytes": 20876,
+            "lines": 350,
+            "sha256": "81218b5187f3ef1aa8c0463f3d4e3f63af4b58fd450a069dd5a0373539077316",
+            "git_blob_sha": "88e1072bb9567e38c83d8a03d62909959c137afc",
+            "whole_text_equal": true,
+            "server_sha": "88e1072bb9567e38c83d8a03d62909959c137afc"
+          },
+          {
+            "label": "CA_review",
+            "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-cavity-calibrated-independent-vacancies.md",
+            "pin": "24d83b0cf1733542643f25404c0ed8aa1cc61afe",
+            "bytes": 26130,
+            "lines": 322,
+            "sha256": "ebd17133214185272170377855be059fba38c6cebee79311c300971091cf6d75",
+            "git_blob_sha": "72c86ca8e530df64ecca86a024fdda6efe2957f1",
+            "whole_text_equal": true,
+            "server_sha": "72c86ca8e530df64ecca86a024fdda6efe2957f1"
+          }
+        ]
+      }
+    },
+    "CG_six_actual_exact_path_checks": {
+      "completed_utc": "2026-10-08 11:39:23 UTC",
+      "all_equal": true,
+      "sources": [
+        {
+          "label": "SD",
+          "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/schwartz-defect-tangent.md",
+          "pin": "24d83b0cf1733542643f25404c0ed8aa1cc61afe",
+          "bytes": 20416,
+          "lines": 294,
+          "sha256": "119352355451b4ae3c70dffff9f93532454b38445d1d94556b9e86f4b8eabf79",
+          "git_blob_sha": "27ef8230523c78b41ca443801188119f90d42d78",
+          "whole_text_equal": true,
+          "server_sha": "27ef8230523c78b41ca443801188119f90d42d78"
+        },
+        {
+          "label": "SD_review",
+          "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-schwartz-defect-tangent.md",
+          "pin": "24d83b0cf1733542643f25404c0ed8aa1cc61afe",
+          "bytes": 13528,
+          "lines": 108,
+          "sha256": "42b8641968e128449df0b1190add8b94bebf08c152bfbb847faf9d6e3b4a2565",
+          "git_blob_sha": "ab843aa560dba860a0c352a738500e84d7a189dc",
+          "whole_text_equal": true,
+          "server_sha": "ab843aa560dba860a0c352a738500e84d7a189dc"
+        },
+        {
+          "label": "CLK",
+          "path": "research/critical-3d-ising-conformal-limit-defect/work/signed-energy-product.md",
+          "pin": "24d83b0cf1733542643f25404c0ed8aa1cc61afe",
+          "bytes": 11241,
+          "lines": 303,
+          "sha256": "2a3c6eef0db2f492692cfa6b7361482433ebbaad7b013b422488c223f8add4f5",
+          "git_blob_sha": "4b31d0e121b4678328a042b8ca4518afc62bb4b0",
+          "whole_text_equal": true,
+          "server_sha": "4b31d0e121b4678328a042b8ca4518afc62bb4b0"
+        },
+        {
+          "label": "CLK_review",
+          "path": "research/critical-3d-ising-conformal-limit-defect/msg/signed-energy-product-review.md",
+          "pin": "24d83b0cf1733542643f25404c0ed8aa1cc61afe",
+          "bytes": 9803,
+          "lines": 163,
+          "sha256": "05986342cb7a4136782fc46922cd8bb50e5c240f15c409275679bab60f04f6b6",
+          "git_blob_sha": "ea7d2b39e8d9b95ac7eef359b0dc595babf773ef",
+          "whole_text_equal": true,
+          "server_sha": "ea7d2b39e8d9b95ac7eef359b0dc595babf773ef"
+        },
+        {
+          "label": "CA",
+          "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/cavity-calibrated-independent-vacancies.md",
+          "pin": "24d83b0cf1733542643f25404c0ed8aa1cc61afe",
+          "bytes": 20876,
+          "lines": 350,
+          "sha256": "81218b5187f3ef1aa8c0463f3d4e3f63af4b58fd450a069dd5a0373539077316",
+          "git_blob_sha": "88e1072bb9567e38c83d8a03d62909959c137afc",
+          "whole_text_equal": true,
+          "server_sha": "88e1072bb9567e38c83d8a03d62909959c137afc"
+        },
+        {
+          "label": "CA_review",
+          "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-cavity-calibrated-independent-vacancies.md",
+          "pin": "24d83b0cf1733542643f25404c0ed8aa1cc61afe",
+          "bytes": 26130,
+          "lines": 322,
+          "sha256": "ebd17133214185272170377855be059fba38c6cebee79311c300971091cf6d75",
+          "git_blob_sha": "72c86ca8e530df64ecca86a024fdda6efe2957f1",
+          "whole_text_equal": true,
+          "server_sha": "72c86ca8e530df64ecca86a024fdda6efe2957f1"
+        }
+      ]
+    },
+    "historical_scope_clarifications": "The retained complete SD source has 294 LF and SD1–SD23. An earlier root record's SD1–SD21 label was a counting error; original reading history is preserved, with no additional range claimed. The final CG nonauthor review append-only clarifies its prefix LF100 reference CA12 as CG12, without changing the proof or author text.",
+    "role_boundary": "Separate manuscript-specific author/nonauthor roles are not merged across units or inherited from PASS labels.",
+    "later_research_boundary": "DC, ED and the freshly read Forum/DV progress are outside the frozen JI/CG proofs and are not adopted by this batch."
+  },
+  "verification": {
+    "required_mathematical_or_scope_corrections": 0,
+    "history_navigation_changes_only": true,
+    "all_35_display_blocks_preserved": true,
+    "both_raw_reviews_separately_actual": true,
+    "both_final_review_prefixes_preserved": true,
+    "independent_final_bindings": {
+      "JI": {
+        "verdict": "PASS",
+        "reviewer": "occupied_proof_review",
+        "actual_final_review": "c510f38b8312650997292efac764884079de3b2b"
+      },
+      "CG": {
+        "verdict": "PASS",
+        "reviewer": "branch_energy_audit",
+        "actual_final_review": "db765a109c814805b85802b61cf5f689fd3a797d"
+      }
+    },
+    "no_new_numerical_execution": true,
+    "original_target": "OPEN",
+    "JI": {
+      "full_forward_equal": true,
+      "full_inverse_equal": true,
+      "display_blocks": 16,
+      "all_math_blocks_equal": true,
+      "changed_raw_lines": [
+        3,
+        203
+      ]
+    },
+    "CG": {
+      "full_forward_equal": true,
+      "full_inverse_equal": true,
+      "display_blocks": 19,
+      "all_math_blocks_equal": true,
+      "changed_raw_lines": [
+        3,
+        276
+      ]
+    }
+  },
+  "original_goal": "OPEN. No positive-time EH/JD closure, positive original native witness, mean-screen identification, positive Binder floor, fixed pure-power all-real-mesh non-Gaussian scaling field or full specified conformal covariance is proved.",
+  "publication_boundary": "Candidate preparation and actual immutable objects only. A future research tree/commit/ref update and complete actual changed-body readback remain separate. The later handoff will record completed research publication."
+}

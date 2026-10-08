@@ -1,5 +1,15 @@
 # Reproducible finite mathematical checks
 
+## Batch62: complete JI and CG nonauthor reviews
+
+The [JI review](../work/review-true-output-radial-and-divergence-identities.md) checks all JI1--JI16, the fixed-output density derivative, escort curvature, Hessian symmetry, both integrations by parts, exact original-source score balance and the unsigned covariance remaining under component-dependent energy. It keeps zero intrinsic weights, deleted signal coordinates and the empty observation set explicit. It does not treat a curvature lower bound as the missing upper estimate.
+
+The [CG review](../work/review-independent-vacancy-schwartz-gaussianization.md) checks all CG1--CG19 and freshly reads the full CA, SD and CLK manuscripts and their full reviews at the pinned paths. It reconstructs the nonnegative-source fourth comparison, signed polarization, analytic logarithm domain, mixture centering, every fixed mixed moment and compact negative-Hermite embedding. Its bounded Newman primary reading is separately recorded; no fresh complete audit of every upstream source is claimed.
+
+Both verdicts are PASS with no required mathematical or scope repair. The JI canonical changes only raw3/203; the CG canonical changes only raw3/276. Both are history/navigation additions, with all 35 display blocks and all mathematical assertions unchanged. The actual raw-review prefixes are preserved byte for byte before the independently checked final binding appendices. The CG appendix also clarifies its prefix's isolated CA12/CG12 cross-reference label; the proof and adopted CA calibration are unchanged.
+
+No simulation or numerical search supports these results. The [artifact report](batch62-artifact-report.json) records exact hashes, canonical equality and review binding, while the [source index](../input/batch62-source-index.json) preserves full raw texts and accurate fresh/retained reading scopes. Publication and actual-commit readback are later distinct operations.
+
 ## Batch61: two complete nonauthor reviews and exact canonical binding
 
 The [JD review](../work/review-posterior-covariance-deletion-drift.md) reconstructs all JD1--JD14: zero-embedded deleted observations, finite Bayes identities, likelihood drift, the covariance difference, the coefficient of the Itô cross term, cyclic trace reduction without commutation, initial contraction, repeated pins and the precise conditional EH interface.

@@ -247,11 +247,312 @@
       "file": "checks/check_research_consistency.py",
       "before_sha256": "9f4c7c1915cd74e4be67cb8da7d3c9cfc2ef7138753d35ffbcd83197860aaa4f",
       "after_sha256": "bc86684c38fd8e7d96616d23bcf611b00e0b80386c73e57a9be93e70a302df2b",
-      "scope": "Accept an explicitly qualified prepared-for-publication record as well as the historical published category. All source/proof states, dependency checks and the 13 existing rejection controls are unchanged. Three new records are currently prepared; actual publication is not claimed by their category."
-    }
+      "scope": "The content commit minimally accepted explicitly qualified prepared-for-publication records as well as the historical published category. All source/proof states, dependency checks and the 13 existing rejection controls were unchanged. The prepared content used that truthful category; this follow-up receipt changes only the three newly published record prefixes to published after the actual content commit and readbacks succeeded."
+    },
+    "receipt_consistency": {
+      "current_source": {
+        "blob_pins_checked": 480,
+        "dependency_paths_checked": 485,
+        "records_read": 73
+      },
+      "indexed_files": 1029,
+      "local_markdown_links_checked": 2411,
+      "materialized_markdown_files_checked": 428,
+      "mode": "full_checkout",
+      "negative_controls": [
+        "direct promotion through CJN7",
+        "transitive promotion through raw monotonicity",
+        "dependency cycle",
+        "unknown dependency",
+        "missing proof path",
+        "duplicate identifier",
+        "empty active route",
+        "empty challenger",
+        "missing current proof",
+        "unqualified current record",
+        "unknown supplemental dependency",
+        "duplicate supplemental identifier",
+        "supplemental dependency cycle"
+      ],
+      "passed": true,
+      "registry": {
+        "claims": 165,
+        "claims_requiring_flagged_source": [
+          "DENSE_COUNT_ENTROPY_CONDITIONAL_RECOVERY",
+          "ENTROPY_CONDITIONAL_REFLECTED_RECOVERY",
+          "ORDINARY_FOLD_POSITIVITY_CONDITIONAL_AMPLITUDE"
+        ],
+        "current_records": 73,
+        "declared_dependency_edges": 408,
+        "declared_path_references": 595,
+        "obligations": 5,
+        "sources": 57,
+        "supplemental_claims": 44,
+        "supplemental_sources": 3,
+        "unresolved_supplemental_dependencies": [
+          "COLORED_REPRESENTATION",
+          "CRITICAL_BUBBLE",
+          "GHS_POSITIVE_FIELD",
+          "GKS_FINITE",
+          "MMS"
+        ]
+      },
+      "scope": "Declared metadata, materialized links, source pins and exact recovery bytes only. No analytic-proof certification or completeness of declared dependencies is claimed.",
+      "verified_recovery": {
+        "groups": 10,
+        "members": 46
+      }
+    },
+    "receipt_consistency_scope": "Separate operational receipt check after adding four exact audit archives and updating the three new records from prepared to actually published. The earlier consistency object remains the actual twenty-five-file content check. Neither structural check certifies analytic proofs or claims that the original obligations are solved."
   },
   "publication": {
-    "status": "prepared_not_published",
-    "boundary": "This content payload does not claim that main moved. Actual commit, true parent tree preservation and immutable full-file readbacks are recorded only in the successful follow-up receipt."
+    "content_commit": "978cbb1e54b29f8294e2e13ff9cbb86f6d30f74c",
+    "parent_commit": "d7ce0b949db860c7a5d6458c148b97fc6431edb0",
+    "tree_sha": "19b2c0c3914526fb25d7a1800679666db9bdab04",
+    "content_manifest_sha256": "518bc94ccff14fc1a73d1596e95138dd276c96a3d5013505a31084c100b182c5",
+    "tree_scope": {
+      "passed": true,
+      "base_tree_sha": "1062834541385ebb7c738796d3343805fbea5c05",
+      "tree_sha": "19b2c0c3914526fb25d7a1800679666db9bdab04",
+      "changed_paths": 25,
+      "new_files": 15,
+      "own_entries": 1025,
+      "unchanged_own_entries": 1000,
+      "outside_non_tree_entries_preserved": 3216,
+      "deletions": 0,
+      "all_expected_sha_type_mode_match": true,
+      "peer_pins": {
+        "parent_commit": "d7ce0b949db860c7a5d6458c148b97fc6431edb0",
+        "base_tree_sha": "1062834541385ebb7c738796d3343805fbea5c05",
+        "own_entries": 1010,
+        "own_baseline_delta": 0,
+        "peer_pin_occurrences": 277,
+        "distinct_peer_paths": 180,
+        "peer_pin_drift": 0,
+        "outside_non_tree_entries": 3216,
+        "changed_paths": 25,
+        "new_files": 15
+      }
+    },
+    "nonforced_expected_head_update": {
+      "success": true,
+      "expected_sha": "d7ce0b949db860c7a5d6458c148b97fc6431edb0",
+      "force": false,
+      "new_sha": "978cbb1e54b29f8294e2e13ff9cbb86f6d30f74c"
+    },
+    "immutable_commit_parent_and_tree_verified": true,
+    "immutable_readbacks": [
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/CATALOG.md",
+        "sha": "e92f5ecc1521498a608b30e2aa9fb57a97a2bca6",
+        "sha256": "1fa638b452db7443c57a481f7f44676ac6e1e5246662b774b44f230ba9b7f216",
+        "bytes": 98276,
+        "exact_utf8_content_match": true
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/checks/check_research_consistency.py",
+        "sha": "6115d0e2793cc0a7037749c9e87e5f4eca3535bc",
+        "sha256": "bc86684c38fd8e7d96616d23bcf611b00e0b80386c73e57a9be93e70a302df2b",
+        "bytes": 19785,
+        "exact_utf8_content_match": true
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/ENTRY.md",
+        "sha": "9d5bfb17c6dc71db8829b33f34f354f099f31362",
+        "sha256": "477f03ec162fb21f97c3d92e482152b55e0760d0f503853696b90120c5f0cd6a",
+        "bytes": 38108,
+        "exact_utf8_content_match": true
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/input/peer-audits/p20-frontier-scope-review.md.txt",
+        "sha": "772d28c2a8501e9a288396afe27e24dc63469e49",
+        "sha256": "cbd3194cb5fede36d915958c2694782823504937984721a44ecf1cb8203c07f6",
+        "bytes": 4643,
+        "exact_utf8_content_match": true
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/input/peer-audits/p20-peer-delta-review.md.txt",
+        "sha": "7d19ee1346f17fdb88626f1a6b4d954d57cca430",
+        "sha256": "7e23ef47781220c09616e474f50d13f6c6f6a97afcd2e80c97e33a4184460b39",
+        "bytes": 31584,
+        "exact_utf8_content_match": true
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/input/peer-audits/p20-peer-source-identity.json",
+        "sha": "4e29e16903801b9c3550cc61cb68b846553f8195",
+        "sha256": "3404a62292f5148f71fba19e776a64cc88d4cc31d51b4a1ca6342632e79506e5",
+        "bytes": 11500,
+        "exact_utf8_content_match": true
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/input/peer-audits/p20-smooth-bulk-allocation-historical.md.txt",
+        "sha": "48198d0e86364ef8c23ef8ec5c84163752fdbd06",
+        "sha256": "c2a902a6cc4d14651d777945bcb6af95baf6c838b79f14f1d20c6f6fb12a6371",
+        "bytes": 15461,
+        "exact_utf8_content_match": true
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/input/peer-audits/p20-thermal-cross-review.md.txt",
+        "sha": "9d6016358b6a68546786229d79f1b1f70b0e2082",
+        "sha256": "290c9f820eaa96e96ad64281df6aa9ee1b7c24efbe6cfcfbab05b5c4846ad6ee",
+        "bytes": 12697,
+        "exact_utf8_content_match": true
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/input/research-plan.json",
+        "sha": "a9ee8f9d338ddf270582d8652482bebfab3f310f",
+        "sha256": "d18e3db6f291187b63c041cca5ef7b27be0be02a6201ae40c9a10e98f70e6212",
+        "bytes": 288588,
+        "exact_utf8_content_match": true
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/input/sources/defect-047b-scope-audit.json",
+        "sha": "ebe797761f5ccec7a04fac389e2aab4e8fc995c1",
+        "sha256": "55ed59eabcc55aff0767fa8250be1b6c0fff710287d671513276a9114a95c4af",
+        "bytes": 12785,
+        "exact_utf8_content_match": true
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/input/sources/frontier-p20-incremental-intake.json",
+        "sha": "b6fe521c4771053fc86c1ae3fea1d888c07dec8d",
+        "sha256": "1271ed6c5fbae6eda80bc45b66483fae9e80d82d2a36402281160ac99f6a8feb",
+        "bytes": 6070,
+        "exact_utf8_content_match": true
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/input/sources/ns-residual-positive-transport.json",
+        "sha": "257b5ad43fe76a67bc2955b6a2413adf50b2070b",
+        "sha256": "643fdd90c45f589cd1b71455d1687d529939e4994f0844eee2e0ddca3c18ccf2",
+        "bytes": 7344,
+        "exact_utf8_content_match": true
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/input/sources/ns-source-domain-confinement.json",
+        "sha": "8c44d80154248af462690cb909bd161e02065a1b",
+        "sha256": "4cc007080b8fab2540875c7819c46775f792e2955c3c14f610e67daa24f2a46a",
+        "bytes": 10936,
+        "exact_utf8_content_match": true
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/input/sources/ordinary-fold-all-pair-transport.json",
+        "sha": "74752e0dec85f4ae418b89a6a2ca2e18d31ba61f",
+        "sha256": "d23b03c2d3c1d912c94103f4f99afb0bcdd3a7bbf0e5b8e364cadf3bc5a1d564",
+        "bytes": 5582,
+        "exact_utf8_content_match": true
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/input/sources/ordinary-fold-conditional-resampling.json",
+        "sha": "58003954af56ff1c7d89192f47c44158e824b24b",
+        "sha256": "f13cdad0193754e2a96e516e2e05992bcd385fd961334c02bbf0f79f641ebf81",
+        "bytes": 5714,
+        "exact_utf8_content_match": true
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/input/sources/ordinary-fold-connector-defect-interface.json",
+        "sha": "4837cfeb7946aec06a3f5b8a85bfaf050feb7b30",
+        "sha256": "cbe95be65852dc3ade13b476a55d651515335bbfaa388c951ae76fc029329724",
+        "bytes": 7142,
+        "exact_utf8_content_match": true
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/input/sources/ordinary-fold-mesoscopic-source-separation.json",
+        "sha": "cc4b1d5f2f14ebd5508a4cd982384039abf6cafb",
+        "sha256": "1b8bdaa5d7ebf60dff6a5b660ebf011681e117f20fc2566dd07bc6ab25be3028",
+        "bytes": 5992,
+        "exact_utf8_content_match": true
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/output/ns-source-geometry-2026-10-08.json",
+        "sha": "c902160ee08325443f802966578cce8aaf7e7841",
+        "sha256": "d528f54ced6e2ac24384e65da38ddcd6354e006e1c8478eebab7d7964cc9e769",
+        "bytes": 10109,
+        "exact_utf8_content_match": true
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/output/ns-source-geometry-2026-10-08.md",
+        "sha": "930a5a9f23fe2a73b3399267c4b6e8f0dbe786fc",
+        "sha256": "ceaef574f6eb91a42fda45c7c16aca5ee79e9ea7ce44b2980d87a01fed195173",
+        "bytes": 9961,
+        "exact_utf8_content_match": true
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/output/status.md",
+        "sha": "82a23b10f3bbeb47f1af571ed3aa6741cc4cea68",
+        "sha256": "b10419d354ed46a5829f9ab0708fec6b24ee86b2ccba6207c11e69bbc7c8db42",
+        "bytes": 70854,
+        "exact_utf8_content_match": true
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/continuation-frontier-p20-2026-10-08.md",
+        "sha": "9316682e6277eb7713ca8a45b3d560afc5520db5",
+        "sha256": "460922679cf11575424515709bd7e3333457ea99957bced3caf2e95a75bfa5d7",
+        "bytes": 11165,
+        "exact_utf8_content_match": true
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-residual-positive-transport.md",
+        "sha": "18dcc254760a85db5335af57aa354270f71bbacb",
+        "sha256": "86f2d4b598495966f53b55d72d7ec5dda6f1efc34bfd24d5986d993b968b0866",
+        "bytes": 10195,
+        "exact_utf8_content_match": true
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-source-domain-confinement.md",
+        "sha": "8e11821da312ec769b81120adc03cb5ca331626a",
+        "sha256": "3e00e0f2b9026c7145d1946e0f095a1ae3b69f7c2a329bb10b1e4e215054b5a8",
+        "bytes": 39909,
+        "exact_utf8_content_match": true
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/review-ns-residual-positive-transport.md",
+        "sha": "229e932994ba3fc71ac39d1de49582dc6318bb1d",
+        "sha256": "e17d814c33b85b995be024f292369d10925a3963569df7800118d5ba961df27f",
+        "bytes": 24504,
+        "exact_utf8_content_match": true
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/review-ns-source-domain-confinement.md",
+        "sha": "50ad13c8ba36d23dd49fc36ac4f6f73291710917",
+        "sha256": "88d5ffa1596f182c6ce0e666b2d5c77dca1e959c02cf77f4cc4149243b6453bb",
+        "bytes": 39932,
+        "exact_utf8_content_match": true
+      }
+    ],
+    "readbacks_complete": true,
+    "observed_at": "2026-10-08 12:10:49 UTC",
+    "head_after_readback": "40103922a67f8efc16cd962fcb676396711ec181",
+    "status": "content_published_and_all_changed_files_read_back",
+    "content_manifest_archive": {
+      "path": "input/peer-audits/p20-content-manifest.json",
+      "bytes": 9713,
+      "LF": 235,
+      "sha256": "518bc94ccff14fc1a73d1596e95138dd276c96a3d5013505a31084c100b182c5",
+      "git_blob": "8000108bb3486886a5e5fa8a9d384de88572874b"
+    },
+    "integration_scope_review_archive": {
+      "path": "input/peer-audits/p20-integration-scope-review.md.txt",
+      "bytes": 29095,
+      "LF": 214,
+      "sha256": "b125bc414c5e788ea9548df36f0affa128da0455ebc74e45a7316c1ae4898691",
+      "git_blob": "cffdb24ead58068dadfd768d81026db015a06e59"
+    },
+    "integration_evidence_archives": [
+      {
+        "path": "input/peer-audits/p20-integration-byte-observed.json",
+        "bytes": 17818,
+        "LF": 480,
+        "sha256": "2a3e4008a6451389c16e1042d24bf735ddc92f82b9f42fb888e0d26bc751f61d",
+        "git_blob": "cbaee1d14762792a1c3be63579d8cc9d21cb2fd9"
+      },
+      {
+        "path": "input/peer-audits/p20-integration-historical-observed.json",
+        "bytes": 6242,
+        "LF": 127,
+        "sha256": "1a80f1415abd081795e1549d57bea7a4ea7d5fa72daa53887879c152c414a068",
+        "git_blob": "6b31dc74519718e6f02bcf01ab8e94c535fe3cc7"
+      }
+    ],
+    "review_boundary": "The nonauthor integration report binds the prepared twenty-five-file content payload, subsequently published unchanged at the content commit. Its exact original report and two supporting observations are archived without changing their historical prepared-content scope. The root separately observed the actual complete remote parent-tree preservation, the nonforced expected-head update and all twenty-five immutable full-file readbacks. Those remote publication actions are not attributed to the independent integration reviewer.",
+    "receipt_boundary": "This follow-up receipt adds actual content-publication evidence and four exact audit archives; the three new current records now accurately say published written derivation. All mathematical bodies, mathematical reviews, source records, claims, old current records and obligation states retain the published content bytes or objects. This receipt does not invent or self-bind its own future enclosing commit; its publication and readback are checked separately."
   }
 }

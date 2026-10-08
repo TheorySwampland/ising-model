@@ -1,6 +1,6 @@
 # Artifact catalogue
 
-Generated from the actual unit tree: 1025 files. Inclusion indicates availability, not proof certification.
+Generated from the actual unit tree: 1029 files. Inclusion indicates availability, not proof certification.
 
 [Research entry](ENTRY.md) | [Current status](output/status.md) | [Research registry](input/research-plan.json)
 
@@ -394,7 +394,7 @@ Pending bundle members are described in the [recovery guide](input/recovery/READ
 * [checks/ns-residual-covariance-budget-exact.json](checks/ns-residual-covariance-budget-exact.json)
 * [checks/restore_handoff_sources.py](checks/restore_handoff_sources.py)
 
-## Input and decision registry (112)
+## Input and decision registry (116)
 
 * [input/certificate/cube-star-margin-recipe.json](input/certificate/cube-star-margin-recipe.json)
 * [input/certificates/overlapping-square-separator.json](input/certificates/overlapping-square-separator.json)
@@ -470,7 +470,11 @@ Pending bundle members are described in the [recovery guide](input/recovery/READ
 * [input/peer-audits/p19-activity-cross-review.md.txt](input/peer-audits/p19-activity-cross-review.md.txt)
 * [input/peer-audits/p19-content-manifest.json](input/peer-audits/p19-content-manifest.json)
 * [input/peer-audits/p19-integration-scope-review.md.txt](input/peer-audits/p19-integration-scope-review.md.txt)
+* [input/peer-audits/p20-content-manifest.json](input/peer-audits/p20-content-manifest.json)
 * [input/peer-audits/p20-frontier-scope-review.md.txt](input/peer-audits/p20-frontier-scope-review.md.txt)
+* [input/peer-audits/p20-integration-byte-observed.json](input/peer-audits/p20-integration-byte-observed.json)
+* [input/peer-audits/p20-integration-historical-observed.json](input/peer-audits/p20-integration-historical-observed.json)
+* [input/peer-audits/p20-integration-scope-review.md.txt](input/peer-audits/p20-integration-scope-review.md.txt)
 * [input/peer-audits/p20-peer-delta-review.md.txt](input/peer-audits/p20-peer-delta-review.md.txt)
 * [input/peer-audits/p20-peer-source-identity.json](input/peer-audits/p20-peer-source-identity.json)
 * [input/peer-audits/p20-smooth-bulk-allocation-historical.md.txt](input/peer-audits/p20-smooth-bulk-allocation-historical.md.txt)

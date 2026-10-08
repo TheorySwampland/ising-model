@@ -107,19 +107,19 @@ Current obligations, source qualifications, claim dependencies and route decisio
 
 Original ordered two-pair synchronous NS law, including repeated physical marks, queried zeros, early balancing and the actual common edge-deleted graph. Finite positive free ferromagnetic graphs first. Infinite critical passage fixes each source tuple and finite hard-cut boundary before the endpoint and before Tonelli sums. TG30-41 then use the original complete Gaussian at all real scales; TG12-26 retain their separate common regular class and any explicitly stated small-defect premise.
 
-[Proof](../work/ns-source-domain-confinement.md) | [Source record](../input/sources/ns-source-domain-confinement.json). written derivation prepared for publication; complete final nonauthor TG1-41 review by p20_peer_delta, separate contribution-labelled cross-review, and complete root reconstruction. Source, hard-cut endpoint, entropy and all-scale scopes are explicit. No new numerical test or positive amplitude claim. Actual remote publication is recorded only in the separate receipt.
+[Proof](../work/ns-source-domain-confinement.md) | [Source record](../input/sources/ns-source-domain-confinement.json). published written derivation; complete final nonauthor TG1-41 review by p20_peer_delta, separate contribution-labelled cross-review, and complete root reconstruction. Source, hard-cut endpoint, entropy and all-scale scopes are explicit. No new numerical test or positive amplitude claim. Actual remote publication is recorded only in the separate receipt.
 
 ### Actual residual positive transport and original NS neighborhood geometry
 
 Finite free zero-field ferromagnets with nonnegative sources and finite nonnegative transport rows; actual residual H throughout. Critical application uses the original NS Gaussian two-pair law, parity-defined Far masks, finite fixed windows/radius before source and volume limits, and the same NC/RC regular class only for the volume-density corollary.
 
-[Proof](../work/ns-residual-positive-transport.md) | [Source record](../input/sources/ns-residual-positive-transport.json). written derivation prepared for publication; complete final nonauthor RG1-14 review by p20_peer_delta and complete root reconstruction. Two wording corrections are exactly bound; all formulas remain unchanged. No positive K_r, capacity or prediction mean is assumed. Actual remote publication is recorded only in the separate receipt.
+[Proof](../work/ns-residual-positive-transport.md) | [Source record](../input/sources/ns-residual-positive-transport.json). published written derivation; complete final nonauthor RG1-14 review by p20_peer_delta and complete root reconstruction. Two wording corrections are exactly bound; all formulas remain unchanged. No positive K_r, capacity or prediction mean is assumed. Actual remote publication is recorded only in the separate receipt.
 
 ### P20 bounded peer increment and original-obstruction reassessment
 
 Bounded read-only increment at the fixed initial abf09d tree after the all-eight P17 survey. This is an evidence-scope and route reassessment record, not wholesale adoption or new independent proof of every peer result mentioned.
 
-[Proof](../work/continuation-frontier-p20-2026-10-08.md) | [Source record](../input/sources/frontier-p20-incremental-intake.json). written derivation prepared for publication; Exact bounded read-only peer audit and byte identities; root synthesis with a disclosed-contributor scope review. This does not recertify every peer proof or its primary ancestors. Historical source relocation preserves all original mathematical identities. Actual remote publication is recorded only in the separate receipt.
+[Proof](../work/continuation-frontier-p20-2026-10-08.md) | [Source record](../input/sources/frontier-p20-incremental-intake.json). published written derivation; Exact bounded read-only peer audit and byte identities; root synthesis with a disclosed-contributor scope review. This does not recertify every peer proof or its primary ancestors. Historical source relocation preserves all original mathematical identities. Actual remote publication is recorded only in the separate receipt.
 
 ### Original NS active pools, queried padding and exposed-core capacity
 

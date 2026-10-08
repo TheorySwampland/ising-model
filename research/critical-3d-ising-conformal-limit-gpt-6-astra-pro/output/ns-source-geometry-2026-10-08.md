@@ -104,4 +104,14 @@ P18、P19 之后，本批明确重评原始阻断：已证明的几何排除与�
 
 ## 8. 实际发布回执
 
-本稿为提交前准备版本。此时不声称 P20 已移动 main；实际内容提交、父树保全与不可变读回将在成功后的回执中记录。
+数学内容已发布为 [`978cbb1e54b29f8294e2e13ff9cbb86f6d30f74c`](https://github.com/ACACIA0047/ising-model/commit/978cbb1e54b29f8294e2e13ff9cbb86f6d30f74c)。实际父提交为 `d7ce0b949db860c7a5d6458c148b97fc6431edb0`，父提交的真实 base tree 为 `1062834541385ebb7c738796d3343805fbea5c05`，新 tree 为 `19b2c0c3914526fb25d7a1800679666db9bdab04`。`main` 的 non-forced、expected-head 更新实际成功。
+
+逐项树比较验证：本 unit 内 25 个变更文件，其中 15 个新增、10 个既有文件更新；1,000 个未改 own entries 与实际父树中全部 3,216 个 outside-unit non-tree entries 的 SHA/type/mode 均保全，无删除。内容批次完成后 own 文件为 1,025。原题和全部既有数学正文没有改写。73 份 current source records 引用的 277 处 peer pins、180 个不同路径均与本次实际父树匹配，零漂移。
+
+成功后重新读取 Git commit，核对实际 parent/tree；从该不可变内容提交逐字回读全部 25 个变更文件，每份均与已审阅 payload 相同。最后一次内容读回观察时间为 `2026-10-08 12:10:49 UTC`，当时 main 为 `40103922a67f8efc16cd962fcb676396711ec181`。这些读回结论绑定上述固定内容提交，不依赖后续 main 是否再推进。
+
+原始[内容清单](../input/peer-audits/p20-content-manifest.json)、[独立整合范围审查](../input/peer-audits/p20-integration-scope-review.md.txt)、审阅者的[本地逐字节观察](../input/peer-audits/p20-integration-byte-observed.json)与 [11 次历史不可变内容读回](../input/peer-audits/p20-integration-historical-observed.json)按精确原始字节归档。该独立审查绑定提交前的 25 文件 payload；保留报告原先的 prepared 时间边界。完整实际远端父树保全及 ref/readback 行为由根另行观察，未归给独立审查者。
+
+本后续回执补入实际操作证据和四份审阅归档，将三条新 current records 的前缀从 prepared 更新为 published，并再生导航。数学正文、数学审稿、source records、claims、70 条旧 current records 和所有 O1–O5 状态保全。回执不编造其尚未发生的自身 commit 身份。
+
+内容批次结构检查实际通过：1,025 files、2,402 local links、480 blob pins、485 dependency paths、165 claims、73 current records，以及 13 个登记负控制。增加四个回执附件后的独立结构结果见[机器回执](ns-source-geometry-2026-10-08.json)。这些检查处理链接、字节、依赖及登记；TG 与 RG 的数学结论仍按所列假设、证明及完整非作者重构判断。原始 O1–O5 全部开放。
