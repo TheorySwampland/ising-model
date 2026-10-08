@@ -10,6 +10,8 @@ This independent unit begins at repository commit `f0b3f4bdf6165b10c6b5436267092
 
 ### Current continuation: batch 80
 
+Publication completed: research commit **ebe8769d681ca616a0a58aabd38a867c66d98088**, tree **c513dfcf095c29bd34dc460501c15e8da6aaa1ef**. All **10 changed files /1507969 bytes** matched in complete actual-commit readback at **2026-10-08 23:47:44 UTC**. The full tree audit found **978 own files** and preserved all 0 intervening peer commit(s)' 0 changed paths. See the [publication receipt](output/batch80-publication.json). This subsequent two-file handoff is verified separately after writing.
+
 **All-real-scale Gaussian-bubble count in the original current law.**
 
 Continue from the verified batch79 handoff **02d5dfbcbc85e22ee6fd5efbf5c3e5af362fdb1c**. The [resumption](input/batch80-resumption.md), [source index](input/batch80-source-index.json) and [artifact report](checks/batch80-artifact-report.json) record the new result and its exact reading, authorship and preservation boundaries.
