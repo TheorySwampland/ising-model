@@ -8,6 +8,23 @@ This independent unit begins at repository commit `f0b3f4bdf6165b10c6b5436267092
 
 ## Resume
 
+### Current continuation: batch 41
+
+Research date: 2026-10-08 UTC. The saved baseline is batch40 research **5281cc01a33f6b227efb4aa4b03ed82f7fa21659**, then handoff **6e7c48b5a02105e248f7ca77c085e90682216006**, tree **4b5a1f1e4a40e53cc5f52914f865fc4469513685**, with **663 own files**. The eleven research files /900,549 bytes were completely read back at 05:21:46 UTC; both handoff files /73,706 bytes at 05:22:47 UTC. See the [resumption](input/batch41-resumption.md).
+
+The [MQ theorem](work/mixed-schwartz-odd-moment-comparison.md) and [complete non-author review](work/review-mixed-schwartz-odd-moment-comparison.md) extend the total-odd mass comparison to four arbitrary fixed nonzero nonnegative Schwartz source profiles f_1,...,f_4 and an independent nonnegative Schwartz observer g. They can be different or disjoint. The original ordered physical marks, their pair assignment and all repetitions are kept; the original normalization is
+\[
+ \delta_R=\frac{D_R}{2V_{12,R}V_{34,R}}.
+\]
+A prescribed original-current tree gives D_R>=c exp(-C R), hence a logarithmic auxiliary joining cost O(R). Full-kernel reflection and a uniform translated-Schwartz Hessian sum give a deterministic l1 error O(R). Consequently, for every fixed finite p>=1 on that same original collision-conditioned law,
+\[
+ \|(M_{g,R}-121O_{g,R})_+\|_p\le C_{\boldsymbol f,g,p}R=o(\chi_R),\quad
+ \|O_{g,R}\|_p\le\|M_{g,R}\|_p\le121\|O_{g,R}\|_p+o(\chi_R).
+\]
+The noncompact endpoint mixture passes by lattice-l1 truncation and complete-record TV at fixed R before R grows. These are current-mass moment criteria; they do not establish general boundedness, a mixed-source mean theorem, positive quantiles, or the spin field's Schwartz mixed-moment convergence. Compact self-source p=1 remains covered by the earlier WX theorem.
+
+The [source index](input/batch41-source-index.json) preserves the full raw, its exact canonical binding, complete review and source/role scopes. MQ does not use the CK seed budget as a premise or close it. The original pure-power full limit, non-Gaussianity, OS/clustering and conformal hierarchy remain OPEN.
+
 ### Published continuation: batch 40
 
 Research commit **5281cc01a33f6b227efb4aa4b03ed82f7fa21659**, parent **be8662c23dbeedba636d306c348553edc22e64d7**, tree **27905c912975264208f673c7e9df8bececeff10e** is actually on main. All **11 changed files / 900,549 bytes** matched complete commit readback at **2026-10-08 05:21:46 UTC**; the research tree contains **662 own files**. Three intervening peer commits affected 49 peer paths and no own path; every undeclared resulting-tree entry was preserved. The [publication receipt](output/batch40-publication.json) records this completed research check; its own handoff is checked after writing.

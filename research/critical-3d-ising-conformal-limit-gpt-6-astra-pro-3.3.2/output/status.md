@@ -12,6 +12,18 @@ Updated: 2026-10-08. Initial source snapshot: `f0b3f4bdf6165b10c6b543626709258e0
 | Required OS properties of the final field | Open as a conjunction | The fixed-power final field is not constructed. Several inherited tangent-field packages retain their own hypotheses and review status. |
 | Smooth separated correlations and all allowed Möbius maps | Open | Covariance identification or scale invariance alone does not establish the higher conformal hierarchy. |
 
+## Forty-first batch: mixed Schwartz current-mass criteria
+
+The [MQ theorem](../work/mixed-schwartz-odd-moment-comparison.md) allows arbitrary fixed nonzero nonnegative Schwartz f_1,...,f_4 and a separate nonnegative Schwartz observer g, preserving the original paired sources and delta_R=D_R/(2V_12,R V_34,R). For every fixed finite p>=1 it proves
+\[
+ \|(M_{g,R}-121O_{g,R})_+\|_p\le C_{\boldsymbol f,g,p}R=o(\chi_R).
+\]
+Together with O_g,R<=M_g,R, full-mass and total-odd susceptibility-scale moment boundedness are equivalent under this same conditional law. These are criteria, not a proof of general boundedness. In particular no mixed-source mean theorem is silently inferred from the earlier compact self-source WX result.
+
+The new original-current tree subfamily gives a uniform-outer-box D_H,R>=c exp(-C R), sufficient to absorb the auxiliary reciprocal joining probability logarithmically at cost O(R). Global full-path Hessian cancellation gives a separate deterministic l1 error O(R). Noncompact endpoints are handled by fixed-R l1 truncation and countable complete-record TV; only then does real R grow.
+
+The [review](../work/review-mixed-schwartz-odd-moment-comparison.md) and [source index](../input/batch41-source-index.json) preserve source depth and actual canonical binding. Neither the exponentially small floor nor the discrepancy tail yields a positive scale-uniform delta_R, a native capacity statement or a non-Gaussian continuum witness. CK's averaged seed potential remains OPEN. No spin-field Schwartz mixed-moment convergence or other original obligation is established by this current-mass result.
+
 ## Fortieth batch: an exact same-source core kernel and an open cost average
 
 The [CK theorem](../work/same-source-stopping-core-cloud.md) extends the charge-stopping construction to the original repeated-mark same-source collision law. For every complete record alpha it gives a fresh-vacuum total-current representation on the edge-deleted graph with independent optional seeds, and proves for every nonnegative observer g

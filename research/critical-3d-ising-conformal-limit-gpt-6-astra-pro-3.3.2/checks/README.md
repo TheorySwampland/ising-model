@@ -1,5 +1,19 @@
 # Reproducible finite mathematical checks
 
+## Forty-first batch: a forced-current floor and noncompact source passage
+
+The [MQ review](../work/review-mixed-schwartz-odd-moment-comparison.md) reconstructs all 25 numbered equations, the complete raw and canonical manuscripts, and their exact binding. Root authored the new tree floor, translated-Hessian summation and noncompact endpoint-mixture passage. frontier_intake supplies the separate non-author reconstruction; its earlier WX/WQ/SO authorship and its limited new scope-wording suggestion are disclosed.
+
+The finite checks retain all raw Z0(H)^2 normalizers and four physical source occurrences. The prescribed n1=2T+P12, n2=P34 current subfamily has the exact original boundaries and joining event. Each tree-edge weight is bounded below by the declared positive c_beta. Normalized spin partitions satisfy Z0(H)<=exp(beta|F|) Z0(H minus A) without an extra power of two. These facts give the uniform-in-outer-box exponential deficit floor even for disjoint profiles.
+
+The analytic checks include arbitrary real scales, positive lattice points from each fixed profile, uniform translated Schwartz lattice sums, the full-path reflection pairing, the central Hessian formula, and the summable nonbacktracking geometric second moment. The finite supermartingale starts from one physical root before E4, uses only 0<=g_R/||g||<=1, and retains the exact auxiliary D/(2M4) restriction cost.
+
+The noncompact source passage controls endpoint tails by the product of four lattice-l1 sequences and a positive limiting pair normalizer. Fixed-tuple category-record TV then gives the countable mixture and positive E4 conditioning. At fixed R, M_g and the full b_g sum are deterministically bounded, so the exponential passes without an unproved uniform-integrability estimate. Tail integration applies to each fixed real finite p, without asserting an L-infinity or p-uniform result.
+
+The reversible canonical map changes three role/navigation/history paragraphs and one scope clarification. All 25 full display blocks and all MQ1--MQ25 tags remain byte-identical. It clarifies that general budgets are not established here, while the compact self-source p=1 case is known. The final review preserves its actual raw prefix and appends the complete canonical check. Identity checks do not replace the mathematical reconstruction.
+
+Publication verifies complete text identities, embedded source records, local Markdown links and every undeclared tree entry. No mathematical simulation, current-count truncation or optional testing is needed. No general moment budget, original joining amplitude, native capacity or field scaling-limit obligation is marked solved.
+
 ## Fortieth batch: stopping-record law and scalar vacuum-cloud reconstruction
 
 The [CK review](../work/review-same-source-stopping-core-cloud.md) independently reconstructs the whole new manuscript, including its repeated physical marks and exact raw Z0^2 source normalizers. branch_energy_audit is its writer; root contributed the repeated-mark count, singleton-root correction and category-local limit; frontier_intake supplied the scalar Gram proof. Their checks are author-side. The separately assigned occupied_proof_review records its prior input roles explicitly.

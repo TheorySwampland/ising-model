@@ -2,6 +2,20 @@
 
 Audit date: 2026-10-06. Repository snapshot: **f0b3f4bdf6165b10c6b543626709258e0f2dc13d**. Existing research units were read only. This report is an input audit, not a certification of every inherited proof or a solution of the original problem.
 
+## Forty-first-batch continuation
+
+The actual baseline is batch40 handoff **6e7c48b5a02105e248f7ca77c085e90682216006**, tree **4b5a1f1e4a40e53cc5f52914f865fc4469513685**, with 663 own files. Research **5281cc01a33f6b227efb4aa4b03ed82f7fa21659** had all eleven changed files /900,549 bytes fully read back at 05:21:46 UTC. Both handoff files /73,706 bytes were completely read back at 05:22:47 UTC; actual research and handoff parent/tree objects were also checked. Three intervening peer commits and all 49 affected peer paths were preserved. The handoff commit tool returned only a SHA; root fetched its actual commit object before moving the ref, without creating an extra commit or retrying a failed ref.
+
+MQ is a root mathematical contribution: the original-current tree floor, translated-Schwartz Hessian l1 estimate and fixed-R countable endpoint-mixture passage are proved explicitly. frontier_intake gives the complete non-author reconstruction of this new contribution. Its earlier WX/WQ/SO authorship is disclosed and not relabeled as independent review of those retained inputs. The review's wording suggestion preserves the known compact self-source p=1 subcase without changing the new theorem or proof.
+
+The complete raw is **50d87ff6a2f8590b03fba3634d1cb43ce4465f19**, 22,498 bytes /259 LF. The canonical is **8e5fd69b9242b64db58ab03184c484844b20202c**, 23,540 bytes /259 LF. Their exact reversible map **018d3af159ec835fb2d7a928a011bce2cb717bd5** changes three role/navigation/history paragraphs and one explicit scope qualification. All 25 complete mathematical displays and MQ1--MQ25 tags are unchanged; every proof step is retained.
+
+WX supplies the original auxiliary coloring allocation, before-E4 parity-conditional even-edge bound and weighted exploration mechanism. SO supplies the fixed-tuple complete-category limit; the noncompact mixture extension is new and proved by summable endpoint tails. SG supplies only chi_R>=cR^(4/3). Their exact blobs, retained primary depth and the reviewer's fresh ranges are recorded in the source index. Root contributed to WX and WQ and does not claim another non-author review of them. WQ's positive-cone observer comparison and sharper compact-source quadratic rate are not premises of MQ.
+
+The lower deficit floor uses a positive original-current subfamily and an elementary normalized spin-partition comparison. It does not use a restricted-coefficient monotonicity theorem, a Z4 clock, or CK's seed representation. The exact original delta_R is D_R/(2V_12,R V_34,R); the proof's auxiliary q_aux=D_R/(2M4,R) is never substituted for it.
+
+Separate stopping-core overcount and predictable seed-exposure investigations are not premises or certified results of this batch. No new Forum post is included in this publication. General current-mass budgets, the critical original-model non-Gaussian witness, the pure-power full limit and all stated conformal obligations remain open.
+
 ## Fortieth-batch continuation
 
 The actual baseline is batch39 handoff **cdccb7d953e866b9c2e93f71f8224f2a642c731f**, tree **7434819b39db82446cff967092c5de347a17894e**, with 656 own files. Research **3065564e6385d14ac8d2e7a7eef2978d80ae2c74** had all ten changed files / 854,438 bytes read back at 04:54:50 UTC. Both handoff files / 64,949 bytes were completely read back at 05:07:50 UTC. Continuation uses those actual remote objects and the saved ENTRY, with no presumed unsaved prior content.

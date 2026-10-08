@@ -2,7 +2,45 @@
 
 This is an independent research unit for the [complete fixed-lattice target](input/problem.md), initialized on 2026-10-06. The original problem remains unresolved.
 
-## Latest research batch: same-source stopping cores and vacuum-cloud moments
+## Latest research batch: mixed Schwartz sources and a direct joining floor
+
+Batch 41 extends the odd-mass reduction to four arbitrary fixed nonzero nonnegative Schwartz source profiles and a separate nonnegative Schwartz observer g. They may coincide, overlap, differ or be disjoint. The [MQ manuscript](work/mixed-schwartz-odd-moment-comparison.md) and [complete review](work/review-mixed-schwartz-odd-moment-comparison.md) keep the original paired source law, every physical repetition and its normalization
+\[
+ \delta_R=\frac{D_R}{2V_{12,R}V_{34,R}},\quad
+ D_R=V_{12,R}V_{34,R}+V_{13,R}V_{24,R}
+                       +V_{14,R}V_{23,R}-M_{4,R}.
+\]
+Here V_ij,R=<X_i,R X_j,R>, X_i,R=sum_x f_i(x/R)sigma_x, and M_4,R is their mixed fourth moment. Absolute lattice summability makes these bounded spin observables at each fixed R. The original currents have boundaries x_1 triangle x_2 and x_3 triangle x_4.
+
+A new elementary lower bound handles the lack of a common diagonal source. Choose one positive-core lattice point for each profile and connect the four points by a tree with O(R) edges. In the first original current prescribe multiplicity two on every tree edge, plus one on its x_1-to-x_2 path; in the second prescribe one on the x_3-to-x_4 path. Set other edges touching the tree to zero and sum two unrestricted vacuums on the vertex complement. This subfamily has the correct sources and forces joining. Comparing normalized spin partition functions proves
+\[
+ D_{H,R}\ge c_{\boldsymbol f}e^{-C_{\boldsymbol f}R},\qquad
+ \log\frac{2M_{4,H,R}}{D_{H,R}}\le C'_{\boldsymbol f}R
+\]
+uniformly over sufficiently large outer boxes. All common Z0(H)^2 factors are retained. The lower bound can decay exponentially, so it does not give a scale-uniform Binder amplitude.
+
+The second ingredient extends the full six-direction nonbacktracking kernel to g_R. Reflection cancels its first difference. A uniform translated-lattice sum of the Schwartz Hessian then yields
+\[
+ \sum_v|b_{g,R}(v)-121g_R(v)|\le C_gR.
+\]
+This is a global l1 estimate, without an exponential observer envelope or compact-support assumption. Together with the original before-joining weighted exploration exponential and its exact reciprocal auxiliary joining cost, it gives
+\[
+ \|(M_{g,R}-121O_{g,R})_+\|_{L^p(\widehat Q_R)}
+       \le C_{\boldsymbol f,g,p}R
+ \quad(1\le p<\infty\text{ fixed}).
+\]
+The retained susceptibility bound chi_R>=cR^{4/3} makes this error o(chi_R). Thus full-mass and total-odd observer moment boundedness at susceptibility scale are equivalent for each fixed p, on the same mixed-source conditional law.
+
+The proof also gives an exponential structural tail
+\[
+ \widehat Q_R(M_{g,R}>121O_{g,R}+C_{\boldsymbol f,g}R+t)
+       \le e^{-\lambda_g t},\qquad t\ge0.
+\]
+This compares two random masses; it is not a lower-tail estimate for either alone. For noncompact sources, local spin moments and endpoint weights first pass by l1 truncation at fixed R, and the countable marked-component mixture then passes in total variation. The bounded fixed-R exponential is passed only after that step. All subsequent limits allow real R.
+
+The result does not prove a general mixed-source first or higher moment bound. The known compact self-source first-moment subcase remains available from WX. It does not identify total parity with either original current's native odd component, remove delta_R, or establish the field's Schwartz mixed-moment convergence. CK's seed-cost average and all original non-Gaussian conformal-limit obligations remain open. The [source index](input/batch41-source-index.json) and [checks](checks/README.md) record the exact proof and review boundaries.
+
+## Previous research batch: same-source stopping cores and vacuum-cloud moments
 
 Batch 40 supplies an exact conditional representation and a new sufficient second-moment target in the [CK manuscript](work/same-source-stopping-core-cloud.md). Its [complete review](work/review-same-source-stopping-core-cloud.md) reconstructs every finite and fixed-R step. The original four ordered source occurrences, including repetitions, and the two-current joining probability delta_f=D_f/(2V_f^2) stay fixed.
 
