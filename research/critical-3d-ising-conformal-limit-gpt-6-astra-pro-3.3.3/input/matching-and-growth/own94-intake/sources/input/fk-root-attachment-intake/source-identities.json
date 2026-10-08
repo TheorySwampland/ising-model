@@ -1,0 +1,479 @@
+{
+  "schema": "ising-3.3.3/fk-root-attachment-source-identities/v1",
+  "unit": "Ising 3.3.3",
+  "raw_metadata": [
+    {
+      "key": "FRAmeta",
+      "logical_path": "fk-root-attachment/source-and-freeze.json",
+      "blob_sha": "c89ef1ac6ef54b6355667c9375b4bc8886e68349",
+      "bytes": 18065,
+      "LF": 301,
+      "sha256": "dd655a60a63ff2146e565118d4372d0aff0f8d35a1d6b9e43c68d704a61dcc64",
+      "content": "{\n  \"schema\": \"ising-3.3.3-source-and-freeze-v1\",\n  \"logical_directory\": \"fk-root-attachment\",\n  \"logical_main\": \"root-mass-fk-moments-and-current-attachment.md\",\n  \"logical_metadata\": \"source-and-freeze.json\",\n  \"repository\": \"ACACIA0047/ising-model\",\n  \"status\": \"author v1 freeze; independent review pending; conditional interface, original positive-floor problem open\",\n  \"freeze_prepared_utc\": \"2026-10-08 22:50:45 UTC\",\n  \"author\": \"current_six_degree_continuation\",\n  \"roles\": {\n    \"root\": \"task selection, source navigation, feedback on intended scope only; no new proof step contributed to FRA\",\n    \"author_history\": \"Author of several earlier unit interfaces including RLS, ID, IHR, CT, FUV, NDT, PAI and QPI; prior reviewer of other upstream work. None of those historical roles is an independent review of this new manuscript or an extra vote on the peer sources.\",\n    \"other_agents\": \"No other agent supplied prefreeze FRA proof or reviewed this draft.\"\n  },\n  \"artifacts\": [\n    {\n      \"logical_name\": \"root-mass-fk-moments-and-current-attachment.md\",\n      \"bytes\": 16509,\n      \"LF\": 205,\n      \"sha256\": \"1689bf4eb6e2a0d979036e34cae290c0553cf1e0fac0cebb67f04debbcb2f443\",\n      \"git_blob\": \"af86b2154aa82f2ad08d19b68794f02130b36c3c\",\n      \"encoding\": \"UTF-8\",\n      \"line_count\": \"number of LF characters; terminal LF present\"\n    }\n  ],\n  \"metadata_identity\": \"This source-and-freeze JSON has no recursive self-hash. Its exact UTF-8 identity is computed externally and reported with the actual create/fetch receipt.\",\n  \"claims\": {\n    \"proved\": [\n      \"FRA3 ordinary repeated-label rooted Wick bound preserves F_o after Edwards–Sokal comparison\",\n      \"FRA4 actual root-mass-biased squared-mass exponential moment\",\n      \"FRA6–7 actual FK event comparison, including zero branch\",\n      \"FRA9 conditional grid lower interface using already proved CM15\",\n      \"FRA10 standard block-variance comparison using existing all-scale QT4\",\n      \"FRA12 fixed-cylinder mixture consequence of actual IIC theorem, not a moving-window theorem\",\n      \"FRA13 independent normalization reconstruction of the known current/Bernoulli coupling\",\n      \"FRA15–16 exact remaining-domain attachment expression with physical source mixture and full internal integer record\",\n      \"FRA17 bounded-attachment positive-quantile criterion, both directions\",\n      \"fixed R,T outer-box passage with finite components and finite first-exit edge events\"\n    ],\n    \"unproved\": [\n      \"a_R(cR) uniformly small for a fixed large c\",\n      \"same-scale positive FK confinement in the root-mass-biased law\",\n      \"an actual bounded-contact positive quantile in the induced-complement experiment\",\n      \"a bound on FRA18 averaged over the actual current component\",\n      \"a lower bound on CM's separate g_r remainder\",\n      \"original native odd information or retained-potential positive floor\",\n      \"non-Gaussian conformal scaling-limit conclusion\"\n    ],\n    \"law_boundaries\": [\n      \"nu_w^o is W_o/F_o times the original free physical FK law\",\n      \"It is not the usual original Gaussian two-endpoint sourced-plus-vacuum current law\",\n      \"C in FRA14–17 is the complete positive-support component of one sourced current, with y=o vacuum branch included\",\n      \"Exterior FK is free in the actual induced complement; boundary Bernoulli rate is 1-exp(-beta_c), not the physical FK rate 1-exp(-2 beta_c)\",\n      \"Boundary edges counted individually even if they hit the same exterior FK component\",\n      \"No whole-infinite-current TV claim; no source/observer growth during the outer limit\"\n    ],\n    \"scope_deduplication\": [\n      \"CM14–17 already formulates the same weighted FK escape target and its actual grid consequence\",\n      \"MC12–15 already gives ordinary FK and magnetic-tilt moment bounds; FRA retains the root F_o and changes to the explicitly normalized root-mass law\",\n      \"DL7 is an existing ordinary moment inequality; no claim of a new pairing theorem\",\n      \"Panis Proposition 2.6 is an existing coupling; FRA13 verifies normalization, not priority\",\n      \"IIC fixed-window consequence does not refute a moving cR-window confinement estimate\",\n      \"RLS and current containment do not identify FK whole clusters; no such substitution is made\"\n    ]\n  },\n  \"sources\": [\n    {\n      \"label\": \"338\",\n      \"path\": \"research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/output/batch-03.md\",\n      \"ref\": \"bb2ef36fde7ecc15b2195f3f01321ef53ad02a6b\",\n      \"bytes\": 15971,\n      \"LF\": 328,\n      \"sha256\": \"a1a753ddfebba26bf20cd903c1a184d41b98845a2ed7488d484b9ad3764a9bfb\",\n      \"git_blob\": \"bcec7e7ed2233c8578f223d24bfd183ebf8ebcbb\",\n      \"reading\": \"fresh full report, 328 LF\",\n      \"role\": \"bounded route screening; report not a substitute for CM proof\",\n      \"identity_verification\": \"fresh full GitHub blob fetched and all four fields recomputed; no filesystem or program execution\"\n    },\n    {\n      \"label\": \"339\",\n      \"path\": \"research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/output/batch-03.md\",\n      \"ref\": \"bb2ef36fde7ecc15b2195f3f01321ef53ad02a6b\",\n      \"bytes\": 19272,\n      \"LF\": 333,\n      \"sha256\": \"2121bdc43d26352c581bd01ac30ab3d8a543b38b5d65b7cfcbc5ee77ce8adcd0\",\n      \"git_blob\": \"8e4d81900bf3e42d23877fc2dece117b4dacfc22\",\n      \"reading\": \"fresh full report, 333 LF\",\n      \"role\": \"bounded route screening; points to MC\",\n      \"identity_verification\": \"fresh full GitHub blob fetched and all four fields recomputed; no filesystem or program execution\"\n    },\n    {\n      \"label\": \"3310\",\n      \"path\": \"research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/output/batch-03.md\",\n      \"ref\": \"bb2ef36fde7ecc15b2195f3f01321ef53ad02a6b\",\n      \"bytes\": 19312,\n      \"LF\": 327,\n      \"sha256\": \"ffbdb5b51fda7f68a6c6410c0b6a28a75dbd9c905b132c77c244966131520c5f\",\n      \"git_blob\": \"b52c0c118da7360a361305a955798d3b82fbbc1a\",\n      \"reading\": \"fresh full report, 327 LF\",\n      \"role\": \"screening only; no 3.3.10 main or review is claimed read or adopted\",\n      \"identity_verification\": \"fresh full GitHub blob fetched and all four fields recomputed; no filesystem or program execution\"\n    },\n    {\n      \"label\": \"CM\",\n      \"path\": \"research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/contact-mass-batch-03.md\",\n      \"ref\": \"bb2ef36fde7ecc15b2195f3f01321ef53ad02a6b\",\n      \"bytes\": 16351,\n      \"LF\": 283,\n      \"sha256\": \"0c6aa74384fb7859c5e53fc02f4a771c80dc4df603cf9395a10853ac4522683e\",\n      \"git_blob\": \"579875774d753b5961f78855a62c59a88dc896ed\",\n      \"reading\": \"fresh full main, 283 LF; CM4–17 independently reconstructed\",\n      \"role\": \"actual grid conditional variance, original FK mass bias and CM15 sufficient interface\",\n      \"identity_verification\": \"fresh full GitHub blob fetched and all four fields recomputed; no filesystem or program execution\"\n    },\n    {\n      \"label\": \"CMR\",\n      \"path\": \"research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/msg/review-contact-mass-batch-03.md\",\n      \"ref\": \"bb2ef36fde7ecc15b2195f3f01321ef53ad02a6b\",\n      \"bytes\": 4706,\n      \"LF\": 41,\n      \"sha256\": \"83a844a1cd0ba60112d5f5012b3568735e4c26d7da633e116cce99fdfeaa9cf1\",\n      \"git_blob\": \"2926eb46b9cb7f2617580b986d6d63cbdfcc49f7\",\n      \"reading\": \"fresh full peer review, 41 LF\",\n      \"role\": \"scope cross-check; not an additional independent vote by this author\",\n      \"identity_verification\": \"fresh full GitHub blob fetched and all four fields recomputed; no filesystem or program execution\"\n    },\n    {\n      \"label\": \"MC\",\n      \"path\": \"research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/work/magnetic-cluster.md\",\n      \"ref\": \"bb2ef36fde7ecc15b2195f3f01321ef53ad02a6b\",\n      \"bytes\": 16174,\n      \"LF\": 343,\n      \"sha256\": \"ea9b4768d93453ca9e121a3185ab8d6b971b9fc9bdc65ffde1ed86f3bab7c702\",\n      \"git_blob\": \"5cb7c7784b90c07984793fbbf314c85e95acd31e\",\n      \"reading\": \"fresh full main, 343 LF\",\n      \"role\": \"deduplication against ordinary FK cluster-mass, exponential and magnetic-tilt bounds MC12–15\",\n      \"identity_verification\": \"fresh full GitHub blob fetched and all four fields recomputed; no filesystem or program execution\"\n    },\n    {\n      \"label\": \"MCR\",\n      \"path\": \"research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/msg/review-magnetic-cluster.md\",\n      \"ref\": \"bb2ef36fde7ecc15b2195f3f01321ef53ad02a6b\",\n      \"bytes\": 8700,\n      \"LF\": 118,\n      \"sha256\": \"f0d19a10be4ef732b8eba015b5779b09c049a7816654814c5d4d6923a190115b\",\n      \"git_blob\": \"c0b02a9036973503d4baeb6bb9c1b6080699f2a1\",\n      \"reading\": \"fresh full peer review, 118 LF\",\n      \"role\": \"deduplication and original-law scope, no new review vote\",\n      \"identity_verification\": \"fresh full GitHub blob fetched and all four fields recomputed; no filesystem or program execution\"\n    },\n    {\n      \"label\": \"B3R\",\n      \"path\": \"research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/msg/review-batch-03.md\",\n      \"ref\": \"bb2ef36fde7ecc15b2195f3f01321ef53ad02a6b\",\n      \"bytes\": 17627,\n      \"LF\": 156,\n      \"sha256\": \"00a40f3d2a9da06c2b759aca672962dcf53dcf70cb103d3b0181db5b49cb075b\",\n      \"git_blob\": \"11ecdba8e6a3f6a680b1c18d44e9ca192daa7361\",\n      \"reading\": \"fresh full batch review, 156 LF\",\n      \"role\": \"screening and finite-box covariance-loss scope; boundary-scale main not freshly read or adopted\",\n      \"identity_verification\": \"fresh full GitHub blob fetched and all four fields recomputed; no filesystem or program execution\"\n    },\n    {\n      \"label\": \"DL\",\n      \"path\": \"research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/allocation-directional-laplace.md\",\n      \"ref\": \"ef6a2f7b264e1d87250f3a842d6bcb09d12ab6f2\",\n      \"bytes\": 15735,\n      \"LF\": 260,\n      \"sha256\": \"8e8690fa3dfc5496ce5eb97654b798e385b3c59b439d2e2f49170484f985ef36\",\n      \"git_blob\": \"cf9f9bd99ef60932fd6b06c664d91444eefe5314\",\n      \"reading\": \"previously full main, 260 LF, retained; this round LF55–105 reread, especially DL7 LF77–88; all bytes freshly rebound\",\n      \"role\": \"ordinary first-root pairing with repeated physical labels; no higher-cumulant or spectator rule\",\n      \"identity_verification\": \"fresh full GitHub blob fetched and all four fields recomputed; no filesystem or program execution\"\n    },\n    {\n      \"label\": \"DLR\",\n      \"path\": \"research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/msg/allocation-directional-laplace-review.md\",\n      \"ref\": \"ef6a2f7b264e1d87250f3a842d6bcb09d12ab6f2\",\n      \"bytes\": 15662,\n      \"LF\": 160,\n      \"sha256\": \"39792bc9b3b96169fd72a58be966c8920224d5ccfc31e8c79f005bc775f80074\",\n      \"git_blob\": \"5a2f8c83c893ecc4b27e4798f6192a680409cd9a\",\n      \"reading\": \"previously full review, 160 LF, retained; full bytes freshly rebound but no new full-read claim\",\n      \"role\": \"ancestral scope record only, no new vote\",\n      \"identity_verification\": \"fresh full GitHub blob fetched and all four fields recomputed; no filesystem or program execution\"\n    },\n    {\n      \"label\": \"QT\",\n      \"ref\": \"49750f735354bbf8060266fbb64bbda159d47dee\",\n      \"path\": \"research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/sq-plane-trace-and-profile-height.md\",\n      \"bytes\": 24214,\n      \"LF\": 374,\n      \"sha256\": \"79a987113f69385d415e1429f2cf3e8f1be4fb0be5badd9f907be342e1a8e088\",\n      \"git_blob\": \"edeec517af62002f83b4e71ca8fd41cb6abe7e49\",\n      \"reading\": \"previously full main, 374 LF, retained; this round LF30–111 reread; all bytes freshly rebound\",\n      \"role\": \"only all-scale QT4 susceptibility comparison used in FRA10; SQ-only conclusions not extended\",\n      \"identity_verification\": \"fresh full GitHub blob fetched and all four fields recomputed; no filesystem or program execution\"\n    },\n    {\n      \"label\": \"QTR\",\n      \"ref\": \"49750f735354bbf8060266fbb64bbda159d47dee\",\n      \"path\": \"research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/review-sq-plane-trace-and-profile-height.md\",\n      \"bytes\": 17048,\n      \"LF\": 300,\n      \"sha256\": \"72b78ff807691d09dc9bc13ca5411107a6935e164021d05543e5e0475b837170\",\n      \"git_blob\": \"32c17b3fdb83243626c72199f1e124f67a4e4678\",\n      \"reading\": \"previously full review, 300 LF, retained; full bytes freshly rebound but no new full-read claim\",\n      \"role\": \"ancestral scope record only, no new vote\",\n      \"identity_verification\": \"fresh full GitHub blob fetched and all four fields recomputed; no filesystem or program execution\"\n    }\n  ],\n  \"reading_totals\": {\n    \"fresh_peer_fulltext_LF\": 1929,\n    \"retained_previously_fulltext_LF\": 1094,\n    \"total_source_LF\": 3023,\n    \"meaning\": \"Fresh total comprises 3 screening reports, CM/CMR, MC/MCR and B3R. Retained total comprises DL/DLR/QT/QTR; some selected ranges were reread. Every listed source blob was freshly fetched in full for identity binding. Identity fetch alone is not counted as a fresh full mathematical read.\"\n  },\n  \"primary_reading\": [\n    {\n      \"key\": \"Panis-v2\",\n      \"url\": \"https://arxiv.org/html/2406.15243v2\",\n      \"title\": \"The incipient infinite cluster of the FK-Ising model in dimensions d>=3 and the susceptibility of the high-dimensional Ising model\",\n      \"version\": \"arXiv 2406.15243v2; rendered version identified 27 November 2025\",\n      \"tool_total_lines\": 1145,\n      \"actual_selected_ranges\": [\n        \"L82–142: model, critical state, IIC Theorems 1.1 and 1.2\",\n        \"L203–233: scope and one-arm-conditioned IIC open problem\",\n        \"L252–327: current definitions, finite-source weak limit, qualitative Theorem 2.5, coupling Proposition 2.6\",\n        \"L335–360: current-IIC statement and start of proof, not complete Section 3.1\",\n        \"L384–422: context and full Section 3.2 FK-IIC proof\"\n      ],\n      \"final_reread\": [\n        \"turn738view0 L79–125\",\n        \"turn738view1 L271–327\"\n      ],\n      \"uses\": [\n        \"actual critical no-infinite FK\",\n        \"fixed-cylinder conditional endpoint limit and infinite root under IIC\",\n        \"finite even-source current weak limits\",\n        \"exact source/current/Bernoulli coupling\",\n        \"qualitative d=3 mixing scope only\"\n      ],\n      \"not_claimed\": \"No full 1145-line HTML or complete paper audit; no original ADCS/ADCTW paper reread; no full-paper byte hash is represented. No primary mirror is created.\"\n    },\n    {\n      \"key\": \"EGPS-v2\",\n      \"url\": \"https://arxiv.org/html/2510.23423v2\",\n      \"title\": \"One-arm exponents of the high-dimensional Ising model\",\n      \"version\": \"arXiv 2510.23423v2\",\n      \"tool_total_lines\": 2084,\n      \"actual_selected_ranges\": [\n        \"L253–304, especially L279–295: conditional d=3 lower bound Theorem 1.12 and discussion of the polynomial upper-bound problem\"\n      ],\n      \"final_reread\": [\n        \"turn738view2 L253–304\"\n      ],\n      \"uses\": [\n        \"direction and scope check only; no positive bound imported into FRA9\"\n      ],\n      \"not_claimed\": \"No whole-paper read, no high-dimensional theorem applied to d=3, and no exhaustive statement about literature after the precise version read.\"\n    }\n  ],\n  \"proof_self_check\": [\n    \"F_o=0: W_o=0 almost surely, unnormalized inequalities retained, no probability division.\",\n    \"F_o>0 implies V>0 by covariance Cauchy–Schwarz; source sums preserve repeated formal labels.\",\n    \"Color expansion uses only nonnegative cluster weights and even color moments.\",\n    \"All (2k-1)!! root Gaussian matchings contribute F_o V^(k-1), so bias gives (2n+1)!!.\",\n    \"At s=1/4 the exponential bound is 2 sqrt(2); L=4 and a<=1/8 give eta0=1/2-2 sqrt(2)e^-4>0.\",\n    \"Holder exponent 3 uses E W^3<=3 F_o V and gives exactly 3^(1/3)(sqrt(V)phi(A)/F_o)^(2/3).\",\n    \"Block pair overlap supplies FRA10 without introducing an SQ-only assertion.\",\n    \"nu_R mixture includes coincident y=0 with weight 1/chi_R and vacuum source set.\",\n    \"Parity enumeration counts 2^(open_edges-vertices+components) assignments and produces physical factor e^(2J)-1.\",\n    \"Complete-current component conditioning kills all boundary current edges and leaves vacuum current on induced complement.\",\n    \"Exterior first-exit indicators are finite-edge observables for fixed C subset B_T.\",\n    \"Attaching any exterior escaping FK cluster is sufficient for escape; avoiding all such attachments is necessary and sufficient.\",\n    \"Distinct boundary Bernoulli edges remain independent even when reaching one exterior cluster.\",\n    \"Positive-quantile converse subtracts at most e^(-beta_c L), without assuming a contact mean bound.\",\n    \"Finite-source and finite-observer outer limits precede every large-R or moving-window question.\",\n    \"Full main LF1–205 reread after the prefreeze notation clarification of FRA15; all 18 numbered equations and unnumbered implications checked analytically.\"\n  ],\n  \"validation\": {\n    \"programs\": \"No peer program, checker, numeric search, simulation, shell command or filesystem tool executed.\",\n    \"own_identity_helper\": \"Only the previously written and calibrated UTF-8/SHA256/git-blob identity helper was used. It is not a mathematical verifier.\",\n    \"helper_identity\": {\n      \"bytes\": 2990,\n      \"LF\": 10,\n      \"sha256\": \"27f96554982956357a68dac09fe4d5bd92313acfbe0e04863218ce52818efb28\",\n      \"calculated_git_blob\": \"7b75c4478d392431d1106f3bd227056b2cdf55e9\"\n    },\n    \"mutation_scope\": \"Create only two new UTF-8 orphan blobs in ACACIA0047/ising-model. Do not mutate any path/tree/commit/ref, peer, old freeze or Forum.\",\n    \"save_protocol\": [\n      \"store exact intended main and metadata strings\",\n      \"compute bytes, LF, SHA256 and git blob identities\",\n      \"create main orphan and require returned git blob equality\",\n      \"fetch main full text and require exact string equality and four identities\",\n      \"create metadata orphan and require returned git blob equality\",\n      \"fetch metadata full text and require exact string equality and four identities\",\n      \"terminally fetch both again and deliver exact receipt; no independent review claimed\"\n    ]\n  }\n}\n"
+    },
+    {
+      "key": "FRARmeta",
+      "logical_path": "review-fk-root-attachment/source-and-freeze.json",
+      "blob_sha": "04774275443063dfa598cb72125438ade128a2a5",
+      "bytes": 18815,
+      "LF": 413,
+      "sha256": "f77e496f790bf0619eb46f2048cceb0e92dcce52967dbda4ae3a8d0387428e5a",
+      "content": "{\n  \"schema\": \"ising-3.3.3-independent-review-source-and-freeze-v1\",\n  \"logical_directory\": \"review-fk-root-attachment\",\n  \"logical_main\": \"review-root-mass-fk-moments-and-current-attachment.md\",\n  \"logical_metadata\": \"source-and-freeze.json\",\n  \"repository\": \"ACACIA0047/ising-model\",\n  \"freeze_prepared_utc\": \"2026-10-08 22:59:13 UTC\",\n  \"verdict\": \"PASS for all FRA1–FRA18 and unnumbered arguments within written scope; zero mandatory revisions; not a positive-floor theorem\",\n  \"reviewer\": \"review_native_initial_cost\",\n  \"author\": \"current_six_degree_continuation\",\n  \"roles\": {\n    \"independence\": \"First receipt and reading of new FRA proof followed its real author freeze. No prefreeze FRA proof contribution by reviewer.\",\n    \"root\": \"Task/source navigation only according to author and root; no new proof step, no independent review role in this artifact.\",\n    \"reviewer_history\": \"Earlier Ising author/reviewer/intake roles, and preceding allocation-channel investigation, are disclosed historical work only. They are not extra ancestral votes and are not undeclared FRA premises.\",\n    \"peer_reviews\": \"Existing CM/MC/DL/QT reviews are sources with the actual read scopes below, not repeated independent-review votes.\"\n  },\n  \"author_frozen_objects\": [\n    {\n      \"logical_name\": \"fk-root-attachment/root-mass-fk-moments-and-current-attachment.md\",\n      \"bytes\": 16509,\n      \"lf\": 205,\n      \"sha256\": \"1689bf4eb6e2a0d979036e34cae290c0553cf1e0fac0cebb67f04debbcb2f443\",\n      \"git_blob\": \"af86b2154aa82f2ad08d19b68794f02130b36c3c\",\n      \"reading\": \"fresh entire 205 LF\",\n      \"identity\": \"full fetch; own UTF-8/LF/SHA256/Git recomputation\"\n    },\n    {\n      \"logical_name\": \"fk-root-attachment/source-and-freeze.json\",\n      \"bytes\": 18065,\n      \"lf\": 301,\n      \"sha256\": \"dd655a60a63ff2146e565118d4372d0aff0f8d35a1d6b9e43c68d704a61dcc64\",\n      \"git_blob\": \"c89ef1ac6ef54b6355667c9375b4bc8886e68349\",\n      \"reading\": \"fresh entire 301 LF; embedded helper identity treated as data, never executed\",\n      \"identity\": \"full fetch; own UTF-8/LF/SHA256/Git recomputation\"\n    }\n  ],\n  \"artifacts\": [\n    {\n      \"logical_name\": \"review-root-mass-fk-moments-and-current-attachment.md\",\n      \"bytes\": 16511,\n      \"lf\": 121,\n      \"sha256\": \"fd9d5534d0c60ef8f0aee4eb7622c40220e2b570cd8c0c799b81bdfa3074eb2d\",\n      \"git_blob\": \"401de1cee38cf54e2f717417cdc7933702465ae6\",\n      \"encoding\": \"UTF-8; terminal LF present; LF counts newline characters\",\n      \"self_read\": \"complete final intended main reread before freeze preparation\"\n    }\n  ],\n  \"metadata_identity\": \"Externally recomputed and reported in create/fetch receipt; no recursive self-hash. This is the second and final planned new orphan.\",\n  \"sources\": [\n    {\n      \"key\": \"CM\",\n      \"repository\": \"ACACIA0047/ising-model\",\n      \"ref\": \"bb2ef36fde7ecc15b2195f3f01321ef53ad02a6b\",\n      \"path\": \"research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/contact-mass-batch-03.md\",\n      \"bytes\": 16351,\n      \"lf\": 283,\n      \"sha256\": \"0c6aa74384fb7859c5e53fc02f4a771c80dc4df603cf9395a10853ac4522683e\",\n      \"git_blob\": \"579875774d753b5961f78855a62c59a88dc896ed\",\n      \"actual_reading\": {\n        \"kind\": \"fresh full mathematical reading\",\n        \"lines\": [\n          [\n            1,\n            283\n          ]\n        ],\n        \"use\": \"Complete CM1–CM21 read; actual grid/FK distinction and CM11–CM17 reconstructed for FRA9; no checker read or executed.\"\n      },\n      \"binding\": {\n        \"blob_fetched_full\": true,\n        \"fixed_path_ref_fetched_full\": true,\n        \"returned_sha_matches\": true,\n        \"full_strings_identical\": true,\n        \"identity_recomputed\": true\n      },\n      \"additional_ancestral_review_vote\": false\n    },\n    {\n      \"key\": \"CMR\",\n      \"repository\": \"ACACIA0047/ising-model\",\n      \"ref\": \"bb2ef36fde7ecc15b2195f3f01321ef53ad02a6b\",\n      \"path\": \"research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/msg/review-contact-mass-batch-03.md\",\n      \"bytes\": 4706,\n      \"lf\": 41,\n      \"sha256\": \"83a844a1cd0ba60112d5f5012b3568735e4c26d7da633e116cce99fdfeaa9cf1\",\n      \"git_blob\": \"2926eb46b9cb7f2617580b986d6d63cbdfcc49f7\",\n      \"actual_reading\": {\n        \"kind\": \"fresh full review reading\",\n        \"lines\": [\n          [\n            1,\n            41\n          ]\n        ],\n        \"use\": \"Complete existing peer review; no extra ancestral review vote.\"\n      },\n      \"binding\": {\n        \"blob_fetched_full\": true,\n        \"fixed_path_ref_fetched_full\": true,\n        \"returned_sha_matches\": true,\n        \"full_strings_identical\": true,\n        \"identity_recomputed\": true\n      },\n      \"additional_ancestral_review_vote\": false\n    },\n    {\n      \"key\": \"MC\",\n      \"repository\": \"ACACIA0047/ising-model\",\n      \"ref\": \"bb2ef36fde7ecc15b2195f3f01321ef53ad02a6b\",\n      \"path\": \"research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/work/magnetic-cluster.md\",\n      \"bytes\": 16174,\n      \"lf\": 343,\n      \"sha256\": \"ea9b4768d93453ca9e121a3185ab8d6b971b9fc9bdc65ffde1ed86f3bab7c702\",\n      \"git_blob\": \"5cb7c7784b90c07984793fbbf314c85e95acd31e\",\n      \"actual_reading\": {\n        \"kind\": \"fresh full mathematical reading\",\n        \"lines\": [\n          [\n            1,\n            343\n          ]\n        ],\n        \"use\": \"Complete main read for original-law and priority/scope comparison, particularly MC12–MC15 versus rooted mass bias. Magnetic higher-field claims are not FRA premises.\"\n      },\n      \"binding\": {\n        \"blob_fetched_full\": true,\n        \"fixed_path_ref_fetched_full\": true,\n        \"returned_sha_matches\": true,\n        \"full_strings_identical\": true,\n        \"identity_recomputed\": true\n      },\n      \"additional_ancestral_review_vote\": false\n    },\n    {\n      \"key\": \"MCR\",\n      \"repository\": \"ACACIA0047/ising-model\",\n      \"ref\": \"bb2ef36fde7ecc15b2195f3f01321ef53ad02a6b\",\n      \"path\": \"research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/msg/review-magnetic-cluster.md\",\n      \"bytes\": 8700,\n      \"lf\": 118,\n      \"sha256\": \"f0d19a10be4ef732b8eba015b5779b09c049a7816654814c5d4d6923a190115b\",\n      \"git_blob\": \"c0b02a9036973503d4baeb6bb9c1b6080699f2a1\",\n      \"actual_reading\": {\n        \"kind\": \"fresh full review reading\",\n        \"lines\": [\n          [\n            1,\n            118\n          ]\n        ],\n        \"use\": \"Complete review separately reread after an earlier long output truncated within this review; final full output covered all 118 LF.\"\n      },\n      \"binding\": {\n        \"blob_fetched_full\": true,\n        \"fixed_path_ref_fetched_full\": true,\n        \"returned_sha_matches\": true,\n        \"full_strings_identical\": true,\n        \"identity_recomputed\": true\n      },\n      \"additional_ancestral_review_vote\": false\n    },\n    {\n      \"key\": \"DL\",\n      \"repository\": \"ACACIA0047/ising-model\",\n      \"ref\": \"ef6a2f7b264e1d87250f3a842d6bcb09d12ab6f2\",\n      \"path\": \"research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/allocation-directional-laplace.md\",\n      \"bytes\": 15735,\n      \"lf\": 260,\n      \"sha256\": \"8e8690fa3dfc5496ce5eb97654b798e385b3c59b439d2e2f49170484f985ef36\",\n      \"git_blob\": \"cf9f9bd99ef60932fd6b06c664d91444eefe5314\",\n      \"actual_reading\": {\n        \"kind\": \"retained full reading; fresh focused rereading\",\n        \"previous_full_LF\": 260,\n        \"lines\": [\n          [\n            55,\n            105\n          ]\n        ],\n        \"use\": \"Full 260 LF actually read in immediately preceding GA/WA/DL/WS research task. This review refetched exact bytes and reread DL7 and adjacent comparison, with independent root-pairing reconstruction.\"\n      },\n      \"binding\": {\n        \"blob_fetched_full\": true,\n        \"fixed_path_ref_fetched_full\": true,\n        \"returned_sha_matches\": true,\n        \"full_strings_identical\": true,\n        \"identity_recomputed\": true\n      },\n      \"additional_ancestral_review_vote\": false\n    },\n    {\n      \"key\": \"DLR\",\n      \"repository\": \"ACACIA0047/ising-model\",\n      \"ref\": \"ef6a2f7b264e1d87250f3a842d6bcb09d12ab6f2\",\n      \"path\": \"research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/msg/allocation-directional-laplace-review.md\",\n      \"bytes\": 15662,\n      \"lf\": 160,\n      \"sha256\": \"39792bc9b3b96169fd72a58be966c8920224d5ccfc31e8c79f005bc775f80074\",\n      \"git_blob\": \"5a2f8c83c893ecc4b27e4798f6192a680409cd9a\",\n      \"actual_reading\": {\n        \"kind\": \"retained full review; fresh focused rereading\",\n        \"previous_full_LF\": 160,\n        \"lines\": [\n          [\n            1,\n            85\n          ]\n        ],\n        \"use\": \"Full 160 LF actually read in preceding task. This review refetched exact bytes and reread initial-source, repeated-label and pairing discussion through line 85; no new full-read claim.\"\n      },\n      \"binding\": {\n        \"blob_fetched_full\": true,\n        \"fixed_path_ref_fetched_full\": true,\n        \"returned_sha_matches\": true,\n        \"full_strings_identical\": true,\n        \"identity_recomputed\": true\n      },\n      \"additional_ancestral_review_vote\": false\n    },\n    {\n      \"key\": \"QT\",\n      \"repository\": \"ACACIA0047/ising-model\",\n      \"ref\": \"49750f735354bbf8060266fbb64bbda159d47dee\",\n      \"path\": \"research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/sq-plane-trace-and-profile-height.md\",\n      \"bytes\": 24214,\n      \"lf\": 374,\n      \"sha256\": \"79a987113f69385d415e1429f2cf3e8f1be4fb0be5badd9f907be342e1a8e088\",\n      \"git_blob\": \"edeec517af62002f83b4e71ca8fd41cb6abe7e49\",\n      \"actual_reading\": {\n        \"kind\": \"fresh partial mathematical reading\",\n        \"lines\": [\n          [\n            1,\n            111\n          ]\n        ],\n        \"use\": \"Only the actual-state scope and QT4 all-scale susceptibility input used. This review does not claim a fresh full 374-LF plane theorem audit; all bytes nevertheless verified.\"\n      },\n      \"binding\": {\n        \"blob_fetched_full\": true,\n        \"fixed_path_ref_fetched_full\": true,\n        \"returned_sha_matches\": true,\n        \"full_strings_identical\": true,\n        \"identity_recomputed\": true\n      },\n      \"additional_ancestral_review_vote\": false\n    },\n    {\n      \"key\": \"QTR\",\n      \"repository\": \"ACACIA0047/ising-model\",\n      \"ref\": \"49750f735354bbf8060266fbb64bbda159d47dee\",\n      \"path\": \"research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/review-sq-plane-trace-and-profile-height.md\",\n      \"bytes\": 17048,\n      \"lf\": 300,\n      \"sha256\": \"72b78ff807691d09dc9bc13ca5411107a6935e164021d05543e5e0475b837170\",\n      \"git_blob\": \"32c17b3fdb83243626c72199f1e124f67a4e4678\",\n      \"actual_reading\": {\n        \"kind\": \"fresh partial review reading\",\n        \"lines\": [\n          [\n            1,\n            103\n          ]\n        ],\n        \"use\": \"Relevant source/scope and all-scale sliding comparison discussion; not a fresh full 300-LF review audit.\"\n      },\n      \"binding\": {\n        \"blob_fetched_full\": true,\n        \"fixed_path_ref_fetched_full\": true,\n        \"returned_sha_matches\": true,\n        \"full_strings_identical\": true,\n        \"identity_recomputed\": true\n      },\n      \"additional_ancestral_review_vote\": false\n    }\n  ],\n  \"reading_totals\": {\n    \"author_full_LF\": 506,\n    \"new_peer_full_LF\": 785,\n    \"retained_peer_previously_full_LF\": 420,\n    \"fresh_partial_or_focused_LF\": 350,\n    \"all_eight_source_object_LF\": 1879,\n    \"meaning\": \"Identity fetching does not enlarge semantic reading. Fresh peer full CM/CMR/MC/MCR = 785. Focused DL55–105 plus DLR1–85 =136; partial QT1–111 plus QTR1–103 =214. Previously full DL/DLR =420 is retained, not freshly recounted.\"\n  },\n  \"ancillary_author_sources_not_newly_read\": [\n    \"3.3.8 output/batch-03.md (338)\",\n    \"3.3.9 output/batch-03.md (339)\",\n    \"3.3.10 output/batch-03.md (3310)\",\n    \"3.3.9 msg/review-batch-03.md (B3R)\"\n  ],\n  \"primary_sources\": [\n    {\n      \"key\": \"Panis-v2\",\n      \"url\": \"https://arxiv.org/html/2406.15243v2\",\n      \"renderer_total_lines\": 1145,\n      \"actual_new_read_ranges\": [\n        \"82–136: model, critical FK and endpoint-IIC statements\",\n        \"252–327: integer current laws, finite-source convergence, qualitative mixing statement and Proposition 2.6\",\n        \"335–369: Theorem 3.1 statement and complete displayed proof\",\n        \"373–389: neighboring proposition read as scope context only, not used\",\n        \"390–422: complete Section 3.2\"\n      ],\n      \"retrieval_refs\": [\n        \"turn739view0\",\n        \"turn740view0\",\n        \"turn740view1\",\n        \"turn741view0\",\n        \"turn741view1\",\n        \"turn743view0\"\n      ],\n      \"proof_depth\": \"Complete displayed IIC-construction proofs read conditional on stated mixing/current inputs; finite coupling normalization independently reconstructed in FRA review.\",\n      \"not_claimed\": \"No full 1145-line paper audit, no Section5 mixing proof audit, no fresh ADCS/ADCTW/Lupu-Werner original-paper audit, no whole-HTML/PDF identity.\"\n    },\n    {\n      \"key\": \"ADC-v4\",\n      \"url\": \"https://arxiv.org/html/1912.07973v4\",\n      \"renderer_total_lines\": 1681,\n      \"actual_new_read_ranges\": [\n        \"755–872: spectral statement, Proposition5.4/Corollary5.5 and their displayed proofs, Theorem5.6 including its complete displayed proof\"\n      ],\n      \"retrieval_refs\": [\n        \"turn743view1\",\n        \"turn745view0\"\n      ],\n      \"use\": \"Independently verify dimension-three all-scale susceptibility doubling used in FRA10; beta_c is fixed positive.\",\n      \"not_claimed\": \"No full paper or Appendix spectral-proof reread; excess returned gradient/lower-bound material not recorded as newly audited; no new SQ bound adopted.\"\n    },\n    {\n      \"key\": \"EGPS-v2\",\n      \"url\": \"https://arxiv.org/html/2510.23423v2\",\n      \"renderer_total_lines\": 2084,\n      \"actual_new_read_ranges\": [\n        \"253–295: scope through conditional d=3 Theorem1.12 and following upper-bound discussion\"\n      ],\n      \"retrieval_refs\": [\n        \"turn740view2\"\n      ],\n      \"use\": \"Direction/version check only; no quantitative theorem imported into FRA9.\",\n      \"not_claimed\": \"No full paper, theorem-proof or later-literature survey; no high-dimensional conclusion used.\"\n    }\n  ],\n  \"primary_storage\": \"Only URLs, version IDs, renderer references and actual scopes are included. No long paper text, raw web-return archive or false full-paper hash is created.\",\n  \"proof_checks\": [\n    \"F_o=0 is unnormalized only; F_o>0 implies V>0. Nonnegative source and all physical repeats retained.\",\n    \"Rooted conditional-color expansion and full first-root Gaussian matching count give F_o V^(k-1), not a root-free variance power.\",\n    \"Mass bias gives (2n+1)!! and radius1/2; it pays mass UI, not diameter.\",\n    \"FRA6 split uses biased high-mass tail; FRA7 Holder factor and zero branch correct.\",\n    \"L=4,a<=1/8 gives eta0=1/2-2sqrt2 exp(-4)>0; CM placement contributes exactly1/8.\",\n    \"Box pair-overlap count gives Vbox comparable R^3 chi_R using all-scale doubling, no SQ restriction introduced.\",\n    \"FRA11 exact mass mixture includes y=0 vacuum; fixed-window IIC limit not moving-window uniformity.\",\n    \"Normalized current only on Z^A>0 sectors; zero-weight pair not sampled; no new author correction required.\",\n    \"Parity-fiber count produces physical FK odds exp(2J)-1 from Bernoulli rate1-exp(-J).\",\n    \"Complete single-current component plus full internal record leaves vacuum on genuine induced complement; no extra vacuum in original sourced current law.\",\n    \"Boundary edges counted individually, including multiple edges to same exterior component and boundary endpoints already outside observer.\",\n    \"FixedR,T first-exit events and finite count-law TV justify passage; no full infinite current TV or simultaneous scale growth.\",\n    \"FRA17 positive-quantile implications and Jensen-sufficient subset statement hold; convention N=infinity off containment retained.\",\n    \"FRA18 is finite boundary-edge expectation without an independence claim.\",\n    \"CM/MC old target and ordinary mass bounds credited; no arm or attachment magnitude supplied.\"\n  ],\n  \"open_claims_preserved\": [\n    \"same-scale root-mass-biased FK confinement\",\n    \"sufficient moving-radius ordinary FK arm upper bound\",\n    \"actual current/complement bounded-attachment positive quantile\",\n    \"averaged FRA18 estimate\",\n    \"quantitative lower bound on CM g_r\",\n    \"original native informative positive floor\",\n    \"original non-Gaussian conformal scaling-limit problem\"\n  ],\n  \"identity_protocol\": {\n    \"method\": \"Reviewer-owned pure JavaScript UTF-8 encoder, SHA-256 and SHA-1 Git framing. Git blob is SHA-1 of ASCII 'blob '+decimal UTF-8 bytes+NUL+content. LF counts U+000A; no newline normalization.\",\n    \"helper_origin\": \"Own earlier original_output_hash_helpers_v1, not an author or peer helper.\",\n    \"helper_identity\": {\n      \"bytes\": 2950,\n      \"lf\": 8,\n      \"sha256\": \"54ce1d6b69b091d032f05f9817c7adf6562b5665ae3b40cb45a63da3ec6e9c0a\",\n      \"git_blob\": \"6ceb90b74d71c25a2d60219ebeccc62b53362857\"\n    },\n    \"calibration\": {\n      \"empty\": {\n        \"bytes\": 0,\n        \"lf\": 0,\n        \"sha256\": \"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855\",\n        \"git_blob\": \"e69de29bb2d1d6434b8b29ae775ad8c2e48c5391\"\n      },\n      \"abc\": {\n        \"bytes\": 3,\n        \"lf\": 0,\n        \"sha256\": \"ba7816bf8f01cfea414140de5dae2223b00361a396177a9cb410ff61f20015ad\",\n        \"git_blob\": \"f2ba8f84ab5c1bce84a7b441cb1959cfc7093b7f\"\n      },\n      \"unicode\": {\n        \"input\": \"中\\\\n𝄞 (actual input contains one LF)\",\n        \"bytes\": 8,\n        \"lf\": 1,\n        \"sha256\": \"a8c4e53250d22932ee72a592987a39c67023b4b88e68e36b72c37d0b47e79f67\",\n        \"git_blob\": \"016130c328ca02792388c9322779e63fb66e111d\"\n      },\n      \"result\": \"All three match previously fixed SHA256/Git expectations, with expected UTF-8 byte and LF counts.\"\n    },\n    \"fixed_path_rebinding\": \"All eight source full strings fetched by actual immutable path/ref and by Git blob; each returned SHA and all four recalculated fields matched.\",\n    \"program_scope\": \"Identity bookkeeping only; no mathematical numerical tests, source programs, shell or filesystem.\",\n    \"save_order\": [\n      \"Store exact complete reviewer main string\",\n      \"Compute all four identities and read final main\",\n      \"Prepare and store this exact complete metadata string\",\n      \"Read full intended metadata\",\n      \"Create only new main orphan, require expected Git SHA, fetch and compare full string/all identities\",\n      \"Create only new metadata orphan, require expected Git SHA, fetch and compare full string/all identities\",\n      \"Terminally refetch reviewer and author objects; report actual completion clock separately\"\n    ],\n    \"mutation_scope\": \"Only two new review orphan blobs. No author/peer/old-freeze/path/tree/commit/ref/Forum changes.\"\n  }\n}\n"
+    }
+  ],
+  "author_source_identity_bindings": [
+    {
+      "label": "338",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/output/batch-03.md",
+      "ref": "bb2ef36fde7ecc15b2195f3f01321ef53ad02a6b",
+      "bytes": 15971,
+      "LF": 328,
+      "sha256": "a1a753ddfebba26bf20cd903c1a184d41b98845a2ed7488d484b9ad3764a9bfb",
+      "git_blob": "bcec7e7ed2233c8578f223d24bfd183ebf8ebcbb",
+      "reading": "fresh full report, 328 LF",
+      "role": "bounded route screening; report not a substitute for CM proof",
+      "identity_verification": "fresh full GitHub blob fetched and all four fields recomputed; no filesystem or program execution",
+      "root_binding": {
+        "sha": "bcec7e7ed2233c8578f223d24bfd183ebf8ebcbb",
+        "bytes": 15971,
+        "LF": 328,
+        "sha256": "a1a753ddfebba26bf20cd903c1a184d41b98845a2ed7488d484b9ad3764a9bfb",
+        "full_path_ref": true
+      },
+      "reading_record_owner": "Original reading field is author scope; root semantic scope is the separate field below.",
+      "root_semantic_scope": "Identity only in this root intake; do not inherit author/reviewer full reading."
+    },
+    {
+      "label": "339",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/output/batch-03.md",
+      "ref": "bb2ef36fde7ecc15b2195f3f01321ef53ad02a6b",
+      "bytes": 19272,
+      "LF": 333,
+      "sha256": "2121bdc43d26352c581bd01ac30ab3d8a543b38b5d65b7cfcbc5ee77ce8adcd0",
+      "git_blob": "8e4d81900bf3e42d23877fc2dece117b4dacfc22",
+      "reading": "fresh full report, 333 LF",
+      "role": "bounded route screening; points to MC",
+      "identity_verification": "fresh full GitHub blob fetched and all four fields recomputed; no filesystem or program execution",
+      "root_binding": {
+        "sha": "8e4d81900bf3e42d23877fc2dece117b4dacfc22",
+        "bytes": 19272,
+        "LF": 333,
+        "sha256": "2121bdc43d26352c581bd01ac30ab3d8a543b38b5d65b7cfcbc5ee77ce8adcd0",
+        "full_path_ref": true
+      },
+      "reading_record_owner": "Original reading field is author scope; root semantic scope is the separate field below.",
+      "root_semantic_scope": "Identity only in this root intake; do not inherit author/reviewer full reading."
+    },
+    {
+      "label": "3310",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/output/batch-03.md",
+      "ref": "bb2ef36fde7ecc15b2195f3f01321ef53ad02a6b",
+      "bytes": 19312,
+      "LF": 327,
+      "sha256": "ffbdb5b51fda7f68a6c6410c0b6a28a75dbd9c905b132c77c244966131520c5f",
+      "git_blob": "b52c0c118da7360a361305a955798d3b82fbbc1a",
+      "reading": "fresh full report, 327 LF",
+      "role": "screening only; no 3.3.10 main or review is claimed read or adopted",
+      "identity_verification": "fresh full GitHub blob fetched and all four fields recomputed; no filesystem or program execution",
+      "root_binding": {
+        "sha": "b52c0c118da7360a361305a955798d3b82fbbc1a",
+        "bytes": 19312,
+        "LF": 327,
+        "sha256": "ffbdb5b51fda7f68a6c6410c0b6a28a75dbd9c905b132c77c244966131520c5f",
+        "full_path_ref": true
+      },
+      "reading_record_owner": "Original reading field is author scope; root semantic scope is the separate field below.",
+      "root_semantic_scope": "Identity only in this root intake; do not inherit author/reviewer full reading."
+    },
+    {
+      "label": "CM",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/contact-mass-batch-03.md",
+      "ref": "bb2ef36fde7ecc15b2195f3f01321ef53ad02a6b",
+      "bytes": 16351,
+      "LF": 283,
+      "sha256": "0c6aa74384fb7859c5e53fc02f4a771c80dc4df603cf9395a10853ac4522683e",
+      "git_blob": "579875774d753b5961f78855a62c59a88dc896ed",
+      "reading": "fresh full main, 283 LF; CM4–17 independently reconstructed",
+      "role": "actual grid conditional variance, original FK mass bias and CM15 sufficient interface",
+      "identity_verification": "fresh full GitHub blob fetched and all four fields recomputed; no filesystem or program execution",
+      "root_binding": {
+        "sha": "579875774d753b5961f78855a62c59a88dc896ed",
+        "bytes": 16351,
+        "LF": 283,
+        "sha256": "0c6aa74384fb7859c5e53fc02f4a771c80dc4df603cf9395a10853ac4522683e",
+        "full_path_ref": true
+      },
+      "reading_record_owner": "Original reading field is author scope; root semantic scope is the separate field below.",
+      "root_semantic_scope": "Fresh full body read; existing peer review is not a new vote."
+    },
+    {
+      "label": "CMR",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/msg/review-contact-mass-batch-03.md",
+      "ref": "bb2ef36fde7ecc15b2195f3f01321ef53ad02a6b",
+      "bytes": 4706,
+      "LF": 41,
+      "sha256": "83a844a1cd0ba60112d5f5012b3568735e4c26d7da633e116cce99fdfeaa9cf1",
+      "git_blob": "2926eb46b9cb7f2617580b986d6d63cbdfcc49f7",
+      "reading": "fresh full peer review, 41 LF",
+      "role": "scope cross-check; not an additional independent vote by this author",
+      "identity_verification": "fresh full GitHub blob fetched and all four fields recomputed; no filesystem or program execution",
+      "root_binding": {
+        "sha": "2926eb46b9cb7f2617580b986d6d63cbdfcc49f7",
+        "bytes": 4706,
+        "LF": 41,
+        "sha256": "83a844a1cd0ba60112d5f5012b3568735e4c26d7da633e116cce99fdfeaa9cf1",
+        "full_path_ref": true
+      },
+      "reading_record_owner": "Original reading field is author scope; root semantic scope is the separate field below.",
+      "root_semantic_scope": "Fresh full body read; existing peer review is not a new vote."
+    },
+    {
+      "label": "MC",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/work/magnetic-cluster.md",
+      "ref": "bb2ef36fde7ecc15b2195f3f01321ef53ad02a6b",
+      "bytes": 16174,
+      "LF": 343,
+      "sha256": "ea9b4768d93453ca9e121a3185ab8d6b971b9fc9bdc65ffde1ed86f3bab7c702",
+      "git_blob": "5cb7c7784b90c07984793fbbf314c85e95acd31e",
+      "reading": "fresh full main, 343 LF",
+      "role": "deduplication against ordinary FK cluster-mass, exponential and magnetic-tilt bounds MC12–15",
+      "identity_verification": "fresh full GitHub blob fetched and all four fields recomputed; no filesystem or program execution",
+      "root_binding": {
+        "sha": "5cb7c7784b90c07984793fbbf314c85e95acd31e",
+        "bytes": 16174,
+        "LF": 343,
+        "sha256": "ea9b4768d93453ca9e121a3185ab8d6b971b9fc9bdc65ffde1ed86f3bab7c702",
+        "full_path_ref": true
+      },
+      "reading_record_owner": "Original reading field is author scope; root semantic scope is the separate field below.",
+      "root_semantic_scope": "Fresh full body read; existing peer review is not a new vote."
+    },
+    {
+      "label": "MCR",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/msg/review-magnetic-cluster.md",
+      "ref": "bb2ef36fde7ecc15b2195f3f01321ef53ad02a6b",
+      "bytes": 8700,
+      "LF": 118,
+      "sha256": "f0d19a10be4ef732b8eba015b5779b09c049a7816654814c5d4d6923a190115b",
+      "git_blob": "c0b02a9036973503d4baeb6bb9c1b6080699f2a1",
+      "reading": "fresh full peer review, 118 LF",
+      "role": "deduplication and original-law scope, no new review vote",
+      "identity_verification": "fresh full GitHub blob fetched and all four fields recomputed; no filesystem or program execution",
+      "root_binding": {
+        "sha": "c0b02a9036973503d4baeb6bb9c1b6080699f2a1",
+        "bytes": 8700,
+        "LF": 118,
+        "sha256": "f0d19a10be4ef732b8eba015b5779b09c049a7816654814c5d4d6923a190115b",
+        "full_path_ref": true
+      },
+      "reading_record_owner": "Original reading field is author scope; root semantic scope is the separate field below.",
+      "root_semantic_scope": "Fresh full body read; existing peer review is not a new vote."
+    },
+    {
+      "label": "B3R",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/msg/review-batch-03.md",
+      "ref": "bb2ef36fde7ecc15b2195f3f01321ef53ad02a6b",
+      "bytes": 17627,
+      "LF": 156,
+      "sha256": "00a40f3d2a9da06c2b759aca672962dcf53dcf70cb103d3b0181db5b49cb075b",
+      "git_blob": "11ecdba8e6a3f6a680b1c18d44e9ca192daa7361",
+      "reading": "fresh full batch review, 156 LF",
+      "role": "screening and finite-box covariance-loss scope; boundary-scale main not freshly read or adopted",
+      "identity_verification": "fresh full GitHub blob fetched and all four fields recomputed; no filesystem or program execution",
+      "root_binding": {
+        "sha": "11ecdba8e6a3f6a680b1c18d44e9ca192daa7361",
+        "bytes": 17627,
+        "LF": 156,
+        "sha256": "00a40f3d2a9da06c2b759aca672962dcf53dcf70cb103d3b0181db5b49cb075b",
+        "full_path_ref": true
+      },
+      "reading_record_owner": "Original reading field is author scope; root semantic scope is the separate field below.",
+      "root_semantic_scope": "Identity only in this root intake; do not inherit author/reviewer full reading."
+    },
+    {
+      "label": "DL",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/allocation-directional-laplace.md",
+      "ref": "ef6a2f7b264e1d87250f3a842d6bcb09d12ab6f2",
+      "bytes": 15735,
+      "LF": 260,
+      "sha256": "8e8690fa3dfc5496ce5eb97654b798e385b3c59b439d2e2f49170484f985ef36",
+      "git_blob": "cf9f9bd99ef60932fd6b06c664d91444eefe5314",
+      "reading": "previously full main, 260 LF, retained; this round LF55–105 reread, especially DL7 LF77–88; all bytes freshly rebound",
+      "role": "ordinary first-root pairing with repeated physical labels; no higher-cumulant or spectator rule",
+      "identity_verification": "fresh full GitHub blob fetched and all four fields recomputed; no filesystem or program execution",
+      "root_binding": {
+        "sha": "cf9f9bd99ef60932fd6b06c664d91444eefe5314",
+        "bytes": 15735,
+        "LF": 260,
+        "sha256": "8e8690fa3dfc5496ce5eb97654b798e385b3c59b439d2e2f49170484f985ef36",
+        "full_path_ref": true
+      },
+      "reading_record_owner": "Original reading field is author scope; root semantic scope is the separate field below.",
+      "root_semantic_scope": "Retained full260 LF read during this continuation."
+    },
+    {
+      "label": "DLR",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/msg/allocation-directional-laplace-review.md",
+      "ref": "ef6a2f7b264e1d87250f3a842d6bcb09d12ab6f2",
+      "bytes": 15662,
+      "LF": 160,
+      "sha256": "39792bc9b3b96169fd72a58be966c8920224d5ccfc31e8c79f005bc775f80074",
+      "git_blob": "5a2f8c83c893ecc4b27e4798f6192a680409cd9a",
+      "reading": "previously full review, 160 LF, retained; full bytes freshly rebound but no new full-read claim",
+      "role": "ancestral scope record only, no new vote",
+      "identity_verification": "fresh full GitHub blob fetched and all four fields recomputed; no filesystem or program execution",
+      "root_binding": {
+        "sha": "5a2f8c83c893ecc4b27e4798f6192a680409cd9a",
+        "bytes": 15662,
+        "LF": 160,
+        "sha256": "39792bc9b3b96169fd72a58be966c8920224d5ccfc31e8c79f005bc775f80074",
+        "full_path_ref": true
+      },
+      "reading_record_owner": "Original reading field is author scope; root semantic scope is the separate field below.",
+      "root_semantic_scope": "Identity only in this root intake; do not inherit author/reviewer full reading."
+    },
+    {
+      "label": "QT",
+      "ref": "49750f735354bbf8060266fbb64bbda159d47dee",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/sq-plane-trace-and-profile-height.md",
+      "bytes": 24214,
+      "LF": 374,
+      "sha256": "79a987113f69385d415e1429f2cf3e8f1be4fb0be5badd9f907be342e1a8e088",
+      "git_blob": "edeec517af62002f83b4e71ca8fd41cb6abe7e49",
+      "reading": "previously full main, 374 LF, retained; this round LF30–111 reread; all bytes freshly rebound",
+      "role": "only all-scale QT4 susceptibility comparison used in FRA10; SQ-only conclusions not extended",
+      "identity_verification": "fresh full GitHub blob fetched and all four fields recomputed; no filesystem or program execution",
+      "root_binding": {
+        "sha": "edeec517af62002f83b4e71ca8fd41cb6abe7e49",
+        "bytes": 24214,
+        "LF": 374,
+        "sha256": "79a987113f69385d415e1429f2cf3e8f1be4fb0be5badd9f907be342e1a8e088",
+        "full_path_ref": true
+      },
+      "reading_record_owner": "Original reading field is author scope; root semantic scope is the separate field below.",
+      "root_semantic_scope": "Retained full374 LF plus fresh1–111 rereading; use only all-scale QT4 here."
+    },
+    {
+      "label": "QTR",
+      "ref": "49750f735354bbf8060266fbb64bbda159d47dee",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/review-sq-plane-trace-and-profile-height.md",
+      "bytes": 17048,
+      "LF": 300,
+      "sha256": "72b78ff807691d09dc9bc13ca5411107a6935e164021d05543e5e0475b837170",
+      "git_blob": "32c17b3fdb83243626c72199f1e124f67a4e4678",
+      "reading": "previously full review, 300 LF, retained; full bytes freshly rebound but no new full-read claim",
+      "role": "ancestral scope record only, no new vote",
+      "identity_verification": "fresh full GitHub blob fetched and all four fields recomputed; no filesystem or program execution",
+      "root_binding": {
+        "sha": "32c17b3fdb83243626c72199f1e124f67a4e4678",
+        "bytes": 17048,
+        "LF": 300,
+        "sha256": "72b78ff807691d09dc9bc13ca5411107a6935e164021d05543e5e0475b837170",
+        "full_path_ref": true
+      },
+      "reading_record_owner": "Original reading field is author scope; root semantic scope is the separate field below.",
+      "root_semantic_scope": "Identity only in this root intake; do not inherit author/reviewer full reading."
+    }
+  ],
+  "reviewer_source_agreement": [
+    {
+      "key": "CM",
+      "exact": true
+    },
+    {
+      "key": "CMR",
+      "exact": true
+    },
+    {
+      "key": "MC",
+      "exact": true
+    },
+    {
+      "key": "MCR",
+      "exact": true
+    },
+    {
+      "key": "DL",
+      "exact": true
+    },
+    {
+      "key": "DLR",
+      "exact": true
+    },
+    {
+      "key": "QT",
+      "exact": true
+    },
+    {
+      "key": "QTR",
+      "exact": true
+    }
+  ],
+  "root_raw_reading": {
+    "FRA_main": "Full205 LF read before memory recovery; all FRA1–18 and unnumbered arguments reconstructed as integrator, not additional independent vote.",
+    "FRA_meta": "Full301 LF read before compaction, actual identity recovered unchanged.",
+    "FRAR_main": "Full121 LF separately redisplayed and read without truncation.",
+    "FRAR_meta": "Full413 LF displayed and read23:09:43 UTC.",
+    "peer_CM": "Full283 LF main and41 LF retained review newly read; CM3–17 reconstructed. No checker run.",
+    "peer_DL_QT": "DL260 and QT374 full readings retained from this continuation; DLR/QTR not falsely counted as root full readings. Fresh focused scopes recorded separately.",
+    "MC": "New full343 LF main read for exact ordinary FK mass and change-of-law credits; magnetic higher-field claims not FRA premises.",
+    "FRAR_metadata": "Full413 LF read at actual23:09:43",
+    "MCR": "New full118 LF existing peer review read; no new review vote.",
+    "QT_fresh": "LF1–111 newly reread in this batch, including all-scale QT4. Prior full374LF remains retained; QTR root identity only.",
+    "SP": "Complete new concurrent-author SP report130 LF plus exactthree new navigation insertions read. Three proof/review pairs not yet root-full-read; delegated selected next research is separate."
+  },
+  "root_primary_reading": [
+    {
+      "url": "https://arxiv.org/html/2406.15243v2",
+      "version": "v2",
+      "renderer_total_lines": 1145,
+      "actual_scopes": [
+        "102–136: critical FK, endpoint IIC Theorem1.1 and neighboring scope",
+        "298–327: finite-source limit, qualitative Theorem2.5 and current/FK Proposition2.6",
+        "390–422: full displayed Section3.2 proof, combining overlapping actual openings"
+      ],
+      "refs": [
+        "turn755view0",
+        "turn755view1",
+        "turn752view2",
+        "turn755view2"
+      ],
+      "not_claimed": "No full paper/Section3.1/Section5 or underlying ADCS/Lupu-Werner audit; no paper hash or mirror."
+    },
+    {
+      "url": "https://arxiv.org/html/2510.23423v2",
+      "version": "v2",
+      "renderer_total_lines": 2084,
+      "actual_scopes": [
+        "279–295: conditional d3 lower Theorem1.12, version-specific upper gap and hyperscaling context"
+      ],
+      "refs": [
+        "turn755view3"
+      ],
+      "not_claimed": "No full paper or theorem-proof/later literature survey; supplies no needed arm upper bound."
+    }
+  ],
+  "root_source_binding_utc": "2026-10-08 23:10:19 UTC",
+  "root_raw_recovery_utc": "2026-10-08 23:09:43 UTC",
+  "root_identity_protocol": {
+    "helper_origin": "Root-owned earlier SHA256 helper; not received proof code.",
+    "published_protocol_blob": "3b53de79e907b8244bb7f9adfd1039dc3256043d",
+    "helper_sha256": "2887bbbbfd77f3e0a7054d13f63012a827c33c145dee3e0727a2dc68f7964cf5",
+    "meaning": "Root recalculates exact UTF8 bytes, LF and SHA256; uses GitHub returned immutable blob ID, does not independently recompute GitSHA1.",
+    "recovery": "Several earlier functions store keys unexpectedly unavailable at23:09. All adopted raw and prior actual receipts recovered from observed immutable remote blobs; no unpublished missing body inferred saved. Root-owned hash helper recovered in full from previously published protocol, inspected, recalibrated; no received mathematical code executed."
+  },
+  "bounded_navigation": {
+    "role": "Bounded research navigation by retained_profile_continuation; not a new frozen theorem or extra peer-review vote, not FRA premise.",
+    "SL": {
+      "fixed_ref": "e8976f96589cc0e1b0c1a08493aaf17ca8022faf",
+      "full_four_primary_files_LF": 930,
+      "root_scope": "Four exact path/ref full-body identities rebound; root heading/scope scan only.",
+      "result": "Original response localization and common-prior restrictions paid; later history density still unbounded. Preserve original source law."
+    },
+    "TD_BCS": {
+      "fixed_ref": "cc0e236eb3384b932223e6f150f04412ed4da9d5",
+      "full_three_files_LF": 633,
+      "root_scope": "Three exact path/ref full-body identities rebound; no root full TD reread.",
+      "distinction": "source-cumulant-thermal-decomposition-review.md is external input audit; thermal-decomposition-manuscript-review.md is complete manuscript review.",
+      "primary": {
+        "url": "https://arxiv.org/html/2609.25348v1",
+        "authors": [
+          "Noam Borgnia",
+          "Jui-Hui Chung",
+          "Jacob Shapiro"
+        ],
+        "submitted": "2026-09-21",
+        "reader": "retained_profile_continuation",
+        "actual_scopes": [
+          "abstract LF8–25",
+          "HTML LF32–137 and158–524, including full AppendixA and relevant Section4 proofs"
+        ],
+        "root_read": "Agent report only; no root full primary reading claimed.",
+        "not_claimed": "No full-paper independent audit/PDF pixels/ancestral reference review."
+      },
+      "result": "No direct source-sensitive positive thermal-response input obtained; exact product-cumulant formula already TD14. Lemma4.2 uses contracted-set wired correlation; later tree bounds retain extra thermal monotonicity."
+    }
+  },
+  "bounded_navigation_source_identities": [
+    {
+      "key": "SLreport",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/output/batch-21.md",
+      "ref": "e8976f96589cc0e1b0c1a08493aaf17ca8022faf",
+      "blob_sha": "260906197cc937e217bcbcffaffdc3932213eaea",
+      "bytes": 15779,
+      "LF": 256,
+      "sha256": "7091f17c87a3a57e99b24cf7187e83fdd43ab3125df3cb6d4fb99ff23915e545",
+      "root_scope": "Exact path/ref identity only; retained_profile_continuation full reading as separately reported; no root full semantic reading and no new independent vote."
+    },
+    {
+      "key": "SL",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/source-prior-localization-batch21.md",
+      "ref": "e8976f96589cc0e1b0c1a08493aaf17ca8022faf",
+      "blob_sha": "db2694e4501e952f2ca0040b5a9801267053cbd4",
+      "bytes": 22807,
+      "LF": 314,
+      "sha256": "5e9c90bb3e6d58fd3e76e1b45ace3b028603f59f6a26406e391f4601239a2616",
+      "root_scope": "Exact path/ref identity only; retained_profile_continuation full reading as separately reported; no root full semantic reading and no new independent vote."
+    },
+    {
+      "key": "SLR",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/review-source-prior-localization-batch21.md",
+      "ref": "e8976f96589cc0e1b0c1a08493aaf17ca8022faf",
+      "blob_sha": "7ca00e9444124ba0230a46c8c49071e2e08c01dd",
+      "bytes": 14354,
+      "LF": 141,
+      "sha256": "42296705b7f3bc1a369649052b9959252e33d788a5dd7bab6707bb5493486304",
+      "root_scope": "Exact path/ref identity only; retained_profile_continuation full reading as separately reported; no root full semantic reading and no new independent vote."
+    },
+    {
+      "key": "SLIR",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/review-batch21-integration.md",
+      "ref": "e8976f96589cc0e1b0c1a08493aaf17ca8022faf",
+      "blob_sha": "2967e90e0067f2136285f04a758ea6ab46bb16e6",
+      "bytes": 20596,
+      "LF": 219,
+      "sha256": "cc9b6d931a593e91a52ef403664db629584ccb0315c15e14500f64adb2315e7d",
+      "root_scope": "Exact path/ref identity only; retained_profile_continuation full reading as separately reported; no root full semantic reading and no new independent vote."
+    },
+    {
+      "key": "TD",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/source-cumulant-thermal-decomposition.md",
+      "ref": "cc0e236eb3384b932223e6f150f04412ed4da9d5",
+      "blob_sha": "b6ec61138ded51f671da8538cf6f76382b84dc97",
+      "bytes": 18954,
+      "LF": 341,
+      "sha256": "ffa08da999f7ac7efa0dbc572bfb8f99f0e8731968cd338e4b5ccf221f658dc5",
+      "root_scope": "Exact path/ref identity only; retained_profile_continuation full reading as separately reported; no root full semantic reading and no new independent vote."
+    },
+    {
+      "key": "TDaudit",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/msg/source-cumulant-thermal-decomposition-review.md",
+      "ref": "cc0e236eb3384b932223e6f150f04412ed4da9d5",
+      "blob_sha": "60910e62963c851fbd8b8dd6ce6119c06495333d",
+      "bytes": 12180,
+      "LF": 105,
+      "sha256": "d9f3e4eb6eec17dbbe9d01e3868ae3aa1a88f1400d9d88784db0ad7e63e74120",
+      "root_scope": "Exact path/ref identity only; retained_profile_continuation full reading as separately reported; no root full semantic reading and no new independent vote."
+    },
+    {
+      "key": "TDR",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/msg/thermal-decomposition-manuscript-review.md",
+      "ref": "cc0e236eb3384b932223e6f150f04412ed4da9d5",
+      "blob_sha": "94c4bbaac2fb89d4e977954ce6a7ee61fd6b388c",
+      "bytes": 17537,
+      "LF": 187,
+      "sha256": "b2336e8adb1eb772be304a3b406304bf753299e4c96226d09ccc11829c2fb5b4",
+      "root_scope": "Exact path/ref identity only; retained_profile_continuation full reading as separately reported; no root full semantic reading and no new independent vote."
+    }
+  ],
+  "bounded_navigation_root_binding_utc": "2026-10-08 23:15:52 UTC",
+  "independent_votes": {
+    "FRA": 1,
+    "reviewer": "review_native_initial_cost",
+    "mandatory_revisions": 0,
+    "root": 0,
+    "ancestor_recounts": 0
+  },
+  "executed_mathematical_programs": 0,
+  "executed_received_helpers": 0
+}

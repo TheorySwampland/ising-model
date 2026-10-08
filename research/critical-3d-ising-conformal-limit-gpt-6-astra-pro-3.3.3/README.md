@@ -8,6 +8,16 @@
 
 [第二阶段报告](output/continuation-phase2-2026-10-07.md)固定第10–27批的主要证明、原始缺口和后续方向；[精确发布清单](output/continuation-publication-phase2-2026-10-07.json)保存18批、113文件版本的commit／tree／hash。九份完整来源及失败路线按[读取清单](input/continuation-source-manifest-phase2.json)归档，包含同期AL、WC、18cf/fb548最新erasure接口；[两条既有Forum回复](input/forum-2026-10-07-observation.json)保存实际正文与回读。其他peer仅入口／仅tree清单的范围单独注明。该历史记录截止CR；其后已通过的BL与PS见下一节，其他未审candidate仍不并入已完成结论。
 
+## MG 接续：六点配对、森林线性缺陷与增长次数观测
+
+[FT](work/tree-sixth-matching-bound.md)及[完整根审](work/review-tree-sixth-matching-bound.md)对有限自由铁磁森林的任意六个形式标签、任取八个不同配对给尖锐常数2。[F6](work/fixed-matching-sixth-ursell-and-initial-fourth-budget.md)及[完整根审](work/review-fixed-matching-sixth-ursell-and-initial-fourth-budget.md)在一般图对固定参考配对的八个避让配对给同一常数2；其独立三副本证明给9/4，尖锐2另依赖已发表 CK 四阶耦合比较。任意八个的树量词、一般固定参考配对量词和逐固定总电流系数命题互相区分。QL 已支付的初始2304A/2496A保持原归属；本批替代常数不写成首次关闭该初始缺口。
+
+[FG](work/forest-even-variance-below-l4-threshold.md)及[完整非作者审稿](work/review-forest-even-variance-below-l4-threshold.md)对最大度 Δ、边可靠度≤g 且 g max(1,Δ−1)^(3/4)<1 的森林，给任意非负源 Var(m)≤L(Δ,g)δ。单副本独立 FK 量只用于方差比较，未替换原 allocation/FK 观察域；常数在间隙关闭时发散，不移植到临界 cubic。
+
+[GP](work/growing-degree-and-small-operator-physical-quotient.md)及[完整非作者审稿](work/review-growing-degree-and-small-operator-physical-quotient.md)保留 PAI/QPI 原物理 quotient，给显式 C_k=(8k)^((k+2)^2)，偶源界多留 κ=||D√e G²D√e||。原 SQ 完整 Gaussian 平面上 κ≤CS₂/R；NDT 固定单副本强度下可取 k_R=floor sqrt(logR/loglogR)，指定奇/偶源投影分别≤R^(−3/2+o(1))、R^(−5/2+o(1))。连续输出的此空间仍限系数不依赖输出幅值的局部后验多项式，完整后验未由增长次数界支付。
+
+四项完整审查、两位不同非作者审查者，来源接入零附加票。[完整报告](output/continuation-matching-and-growth-2026-10-08.md)、[采用审计](input/matching-and-growth-source-audit.md)及[冻结材料](input/matching-and-growth/README.md)保存 FT 未恢复的程序历史、F6 单总电流着色探索、FG 固定 fixture 执行与 GP 零程序记录。并发同 unit 第93/94批与指定同行接入按各自原律、范围、来源保留；[SP真实149件回读](input/matching-and-growth/sparse-publication-receipt.json)原串归档。其余 unit 和全部旧正文不改动。原始固定正非高斯幅度、正时间完整源预算、同一纯幂的全实 mesh 唯一场及完整共形目标仍开放。
+
 ## 第94批：FK 根质量与真实外接边界
 
 [完整FRA](work/root-mass-fk-moments-and-current-attachment.md)在明确的根质量偏置下证明 \(E_\nu e^{sW_o^2/V}\le(1-2s)^{-3/2}\)，并给普通事件到偏置事件的精确归一化比较。对原盒源，足够小的 susceptibility-scaled 一臂上界可经已发表CM15支付grid条件方差；这个一臂上界尚未取得。
