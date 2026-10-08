@@ -14,6 +14,8 @@
 
 ### 补充背景
 
+2026-10-08 UTC，第50批[WF白化Fisher与增长强度密度](work/whitened-fisher-and-growing-strength.md)和[UE全正强度平滑记录能量](work/all-strength-smooth-record-energy.md)，连同两份完整独立审稿已采用。WF在同SQ原δ→0下覆盖α≤[log(1/δ)]^η、η<1/9；UE在目标落于固定profile可观测支持内时，对全部有限α>0一致关闭完整G/E有限带噪平滑记录的未归一预测能量差。各自保留准确假设及R→ε→J；UE不延伸原dependent保留阈值或条带外目标恢复。[来源和参与](input/strength-extension-source-audit.md)、[协调重建](work/review-strength-extensions.md)、[第49批实际发布](input/publication-batch49.json)已归档。原native／完整边界恢复、实际正Binder幅度、固定纯幂全场与全部矩及完整SCT仍开放；原始联合问题尚未解决。
+
 2026-10-08 UTC，第49批[NI原native初始磁化预算](work/weighted-native-initial-magnetization.md)与[RP固定profile及原保留平滑记录](work/bounded-profile-retained-smooth-sufficiency.md)，连同两份完整独立审稿已采用。NI控制同一原native记录后的weighted initial cost与G/E新增能量差；RP在同SQ原δ→0条件下关闭每固定有界强度的完整profile有限带噪记录，并在αL≤1/4下关闭原q=1/2保留记录。固定正厚度条带可以使用；微观平面所需至少c√R的profile高度不在假设内。[来源及精确参与](input/native-and-retained-source-audit.md)、[协调重建](work/review-native-and-retained-profile-chain.md)、[第48批实际发布](input/publication-batch48.json)已归档。完整边界恢复、实际正Binder幅度、固定纯幂全场与全部矩及完整SCT仍开放；原始联合问题尚未解决。
 
 2026-10-08 UTC，第48批[FA全有限强度密度](work/fisher-moment-complete-density.md)、[LP完整latent弱后验](work/latent-posterior-weak-comparison.md)、[LG一般目标双通道比较](work/lipschitz-target-complete-channel-comparison.md)、[SA统一平滑记录](work/finite-strength-smooth-record-sufficiency.md)及四份完整审稿已采用。同SQ原δ→0时，对每个固定有限目标profile向量、全部BL目标和0<α≤M（M固定）一致关闭原bulk G/E有限带噪平滑记录的能量差，严格先尺度、再去噪、最后测试数；小α独立能量界完成端点。PI3–5与NPR4–5的[先公开交集](input/finite-strength-general-targets/peer-pi-overlap.md)明确归属。[来源](input/finite-strength-general-target-source-audit.md)及[第47批实际发布](input/publication-batch47.json)归档。原retained分隔边界CP17、实际正幅度、固定纯幂全场F及完整SCT仍开放；native初始代价新候选另行复核。

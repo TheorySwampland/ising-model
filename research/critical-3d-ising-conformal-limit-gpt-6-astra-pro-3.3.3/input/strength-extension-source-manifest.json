@@ -1,0 +1,101 @@
+{
+  "batch": 50,
+  "unit": "Ising 3.3.3",
+  "status": "Complete author/review readbacks accepted; publication through a fresh-base fully verified tree.",
+  "authors_and_reviews": {
+    "WF_author": {
+      "bytes": 16759,
+      "LF": 286,
+      "sha256": "7462d42160c89cbd16e4b0961e5525934f75b3da3f3da31534e7c07801aec385",
+      "git_blob": "66676bf20f3a2e2750100c72afb903b1b02cb43b",
+      "source_path": "root-unbounded-strength/whitened-fisher-and-growing-strength.md"
+    },
+    "WF_review": {
+      "bytes": 28232,
+      "LF": 276,
+      "sha256": "e103d9bd0dc6ae0e262819805df3f371b05fbeff10b8daab76ce87b712cb26d1",
+      "git_blob": "5f2c8360486090747db6bd2ac6264371cbe631ef",
+      "source_path": "review-whitened-fisher-2/review-whitened-fisher-and-growing-strength.md"
+    },
+    "UE_author": {
+      "bytes": 15682,
+      "LF": 219,
+      "sha256": "2d1fa70cd5220fe5ad6510d72bb63d90a6f2fb78c6c25b89008951bea0c1b6b1",
+      "git_blob": "233c692a36eb826af8f9566d99e980b79a6a3951",
+      "source_path": "root-unbounded-strength/all-strength-smooth-record-energy.md"
+    },
+    "UE_review": {
+      "bytes": 25190,
+      "LF": 254,
+      "sha256": "11ade916915bafb984a88054a568371eebc5443327bd0ff6f1dd16932db760d8",
+      "git_blob": "a828932e7c7b540cf5fef0470e794a6b748ad8d8",
+      "source_path": "review-all-strength-energy-2/review-all-strength-smooth-record-energy.md"
+    },
+    "coordinating_audit": {
+      "bytes": 10652,
+      "LF": 105,
+      "sha256": "37a12f5c54a1e75d6408e2c2f129ad875e266969373d604bf185541875bceb93",
+      "git_blob": "1f40a53dc737bf020ffdf652d2a0635c6b68a90f",
+      "source_path": "root-strength-extension-review/review-strength-extensions.md"
+    }
+  },
+  "accepted": {
+    "WF_finite": "Exact whitened matched-reference Fisher I <= Tr(A^3) for every finite diagonal precision; entrywise P<=A^2 used only against nonnegative C.",
+    "WF_growing": "Same original SQ delta_R->0; M_R^3=o(m_R), m_R^3 log(m_R+1)=o(log(1/delta_R)); uniform complete-output TV on 0<alpha<=M_R.",
+    "WF_example": "M_R=[log(1/delta_R)]^eta for each eta<1/9; no substitution of log R.",
+    "UE": "Fixed bounded RP profile and fixed bounded-Lipschitz target vector vanishing gamma_3-a.e. on {r=0}; all original complete finite alpha>0, all BL1 targets; uniform unnormalized prediction-energy approximation.",
+    "UE_high_strength": "Exact original G/E centered-noise covariance and direct decoding; no Binder hypothesis for this piece.",
+    "UE_full_theorem": "Same-SQ original delta_R->0 retained from the independently completed fixed-M SA/RP input.",
+    "UE_limit_order": "At fixed R and alpha, true free outer/source/observation limits; then R, epsilon down to zero, J increasing.",
+    "retained_rule": "RP positive-margin range remains unchanged; no all-strength retained claim.",
+    "original_problem": "Open."
+  },
+  "mathematical_body_changes": 0,
+  "outside_unit_targets": 0,
+  "actual_reverified_source_count": 31,
+  "unresolved_declared_paths": [],
+  "new_document_identities": [
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/whitened-fisher-and-growing-strength.md",
+      "bytes": 17136,
+      "LF": 288,
+      "sha256": "6bb9e3dc93c940cdf631bc958576aafa739d0d7c0f6f7544845fc98713092ddd",
+      "git_blob": "26c3e539023ba34837f2b566fd024e790df7ea0b"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-whitened-fisher-and-growing-strength.md",
+      "bytes": 28617,
+      "LF": 278,
+      "sha256": "03e68e816f568deba483f7792c9b09e94936d13a036086f86dde39a8c02d2d7b",
+      "git_blob": "b0698725aea30d91bb311b046728ec3ae89f23fa"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/all-strength-smooth-record-energy.md",
+      "bytes": 16151,
+      "LF": 221,
+      "sha256": "ec8f22d70da02cf6419b2cb04c316ce1ef671a60ea28d80addd89b2f8aaf1dc5",
+      "git_blob": "517b70813e586a9c8ec60024eddb8e3b3b076b90"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-all-strength-smooth-record-energy.md",
+      "bytes": 25599,
+      "LF": 256,
+      "sha256": "b977936188d9dc62674ed4bd30d21c892be352333854eb13120fe52f65418dac",
+      "git_blob": "3d1177e763c083a91ecb8dcdb40a4ca0d42fabdf"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-strength-extensions.md",
+      "bytes": 10652,
+      "LF": 105,
+      "sha256": "37a12f5c54a1e75d6408e2c2f129ad875e266969373d604bf185541875bceb93",
+      "git_blob": "1f40a53dc737bf020ffdf652d2a0635c6b68a90f"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/strength-extension-source-audit.md",
+      "bytes": 5917,
+      "LF": 40,
+      "sha256": "b5c756243d7172f69f3235ac549378f300cd3fdcb0a55485266bdc1de12a42ed",
+      "git_blob": "d58884d0dfcf380be6f18e2c8dd6e3d9f57aee21"
+    }
+  ]
+}

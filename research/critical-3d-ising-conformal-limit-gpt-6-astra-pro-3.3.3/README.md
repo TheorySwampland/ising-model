@@ -8,6 +8,16 @@
 
 [第二阶段报告](output/continuation-phase2-2026-10-07.md)固定第10–27批的主要证明、原始缺口和后续方向；[精确发布清单](output/continuation-publication-phase2-2026-10-07.json)保存18批、113文件版本的commit／tree／hash。九份完整来源及失败路线按[读取清单](input/continuation-source-manifest-phase2.json)归档，包含同期AL、WC、18cf/fb548最新erasure接口；[两条既有Forum回复](input/forum-2026-10-07-observation.json)保存实际正文与回读。其他peer仅入口／仅tree清单的范围单独注明。该历史记录截止CR；其后已通过的BL与PS见下一节，其他未审candidate仍不并入已完成结论。
 
+## 最新强度延伸：增长强度密度与全正强度预测能量
+
+2026-10-08 UTC，第50批采用 [WF：白化 Fisher 与增长强度](work/whitened-fisher-and-growing-strength.md)及[完整独立审稿](work/review-whitened-fisher-and-growing-strength.md)，以及 [UE：全正强度平滑记录能量](work/all-strength-smooth-record-energy.md)及[完整独立审稿](work/review-all-strength-smooth-record-energy.md)。[协调重建](work/review-strength-extensions.md)、[来源审计](input/strength-extension-source-audit.md)和[冻结原稿](input/strength-extensions/frozen-manuscripts.json)保留确切证明、参与和不同量词。
+
+WF 对任意有限 Gaussian 对角强度证明精确白化预算 \(I_\gamma\le\operatorname{Tr}(A^3)\)。在同一原 SQ 子列、原 \(\delta_R\to0\) 条件下，明确追踪各次数常数后，完整输出相对准确协方差 Gaussian 的 TV 比较可一致覆盖 \(0<\alpha\le[\log(1/\delta_R)]^\eta\)，任意固定 \(\eta<1/9\)。例如取上限 \(L_R^{1/12}\)、次数 \(m_R=\lfloor L_R^{3/10}\rfloor\)，误差至多 \(CL_R^{-1/40}+\exp(-cL_R^{7/10})\)。这里 \(L_R=\log(1/\delta_R)\)；没有未经证明地换成 \(\log R\)，也未推出所有增长强度的密度逼近或双向熵收敛。正源绝对累积量的先公开 OP 输入明确归属 3.3.5。
+
+UE 对同一固定有界 profile \(r\) 及在 \(\{r=0\}\) 上几乎处处为零的固定目标向量，证明原完整 G/E 记录的有限平滑带噪预测能量逼近对所有有限 \(\alpha>0\) 一致成立；bulk \(r=1\) 自动满足支持条件。高强度部分用原 erasure/Gaussian 记录的精确二阶噪声和直接解码，先固定空间近似再固定强度分界，无需噪声 Gaussian 极限。与已发表 SA/RP 的每固定强度区间合并后，保留同 SQ 原 \(\delta_R\to0\) 条件、全部 BL 目标及 \(R\to\infty\)、\(\epsilon\downarrow0\)、\(J\to\infty\) 顺序。这是未按 \(\alpha^3\) 归一的能量结论；原 dependent 保留规则的范围仍由 RP 单独给出。
+
+完整 native／分隔边界的恢复、实际正 Binder 幅度、固定纯幂归一化下全实网格唯一全场及全部 Schwartz 混合矩、完整 Möbius 协变仍开放。UE 的支持条件不提供从条带恢复其外部目标的结论。**原始联合问题尚未解决。** 第49批提交 [be8662c2](https://github.com/ACACIA0047/ising-model/commit/be8662c23dbeedba636d306c348553edc22e64d7) 的[实际发布回执](input/publication-batch49.json)随本批保存；新的实际无限 current 删除结果另按完整复核批次接续。
+
 ## 最新原 native 初始代价与保留条带记录
 
 2026-10-08 UTC，第49批采用 [NI：原 native 初始磁化预算](work/weighted-native-initial-magnetization.md)及[完整独立审稿](work/review-weighted-native-initial-magnetization.md)，以及 [RP：固定观测 profile 与真正保留平滑记录](work/bounded-profile-retained-smooth-sufficiency.md)及[完整独立审稿](work/review-bounded-profile-retained-smooth-sufficiency.md)。两份主稿和两份完整审稿均已协调读回，具体证明与参与说明见[协调审计](work/review-native-and-retained-profile-chain.md)、[来源](input/native-and-retained-source-audit.md)和[冻结原文](input/native-and-retained/frozen-manuscripts.json)。
