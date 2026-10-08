@@ -2,6 +2,8 @@
 
 Research date: 2026-10-08. Under the original four-profile critical law, the retained plaquette boundary controls the mean number of queries away from the response-window boundary. An auxiliary inner band then gives an actual retained-loss floor \(c\log R/\tau_R\) in the original thermal window, at exactly the original staircase. A separate deterministic crossing argument and a linear lower bound on the refund coefficient give a pathwise floor \(cR\) for the whole refunded correction. Neither floor compares that correction with the actual positive entropy term or settles the sign of the refunded certificate.
 
+The subsequent [query-boundary concentration theorem](query-boundary-concentration.md) strengthens the mean comparison to an exponential moment linking the retained boundary and deep query count. In the same original law, window, and staircase, the retained loss is at least \(c\log R/\tau_R\) with probability \(1-O(R^{-2})\). This remains a bound at the guaranteed contact scale, with no fixed-fraction comparison to the actual positive entropy term or conclusion about the refunded bracket.
+
 ## Original record and thermal geometry
 
 Keep the four original fixed nonzero nonnegative smooth profiles, their product endpoint weights and common normalization, and the prescribed homogeneous critical free state. Let \(\zeta_0\) be the complete charge-stopping record law and \(F\) its queried edge set, with revealed residues \(\eta_e\), including queried zeros. The [complete stopping rule](charge-stopping-core.md#fixed-law-and-stopping-rule) exposes an active connected graph containing all four sampled physical marks; all its edges belong to \(F\).
