@@ -8,6 +8,21 @@ This independent unit begins at repository commit `f0b3f4bdf6165b10c6b5436267092
 
 ## Resume
 
+### Current continuation: batch 42
+
+Research date: 2026-10-08 UTC. The actual saved baseline is batch41 research **5bcc919e1ec963df695324c98217a31b0fcb93d6**, then handoff **6c28620961c31e97de35bfc7d7cb2666cdd7108e**, tree **d8ecaf480adca7898e7157ac3be7ec846ca81340**, with **669 own files**. The ten research files /813,461 bytes were fully read back at 05:33:25 UTC and both handoff files /70,772 bytes at 05:35:18 UTC. See the [resumption](input/batch42-resumption.md).
+
+The [CO theorem](work/stopping-core-overcount.md) gives an actual-law finite complete-graph example in which the stopping-record seed potential has a divergent averaged square while the true observer mass is at most 2. The degree and finite couplings vary with graph size. This diagnoses redundancy in the sufficient CK cost; it does not refute its bound or the prescribed critical cubic budget. The [complete CO review](work/review-stopping-core-overcount.md) reconstructs the uniform-flow concentration and original-law normalization.
+
+The [VC theorem](work/predictable-vacuum-seed-cost.md) replaces repeated seed counting by a sequential predictable cost \(\mathcal A_R\): reveal each residual vacuum component at its first seed, and skip later seeds in that component. It depends on the original stopping record, its independent seed padding and the subsequently discovered components. For the fixed compact nonnegative self-source experiment,
+\[
+ {\mathbb E}\mathcal A_R={\mathbb E}M_{f_R}\asymp\chi_R,\qquad
+ {\mathbb E}(M_{f_R}-\mathcal A_R)^2\le C_f\chi_R^2 .
+\]
+The [complete VC review](work/review-predictable-vacuum-seed-cost.md) separately checks the finite martingale proof and the actual critical record construction. Fixed-scale first-moment uniform integrability and nonnegative square/exponential Fatou passages are proved explicitly; no infinite exterior resampling is presumed.
+
+The normalized second-moment budget for \(\mathcal A_R\) is equivalent to the true mass budget. Combined with WQ/SB, this adds a fourth equivalent formulation alongside total-odd mass and the stated finite-box negative-part cost. None of these critical budgets is proved. The original \(\delta_R=D_R/(2V_R^2)\) is retained; no positive conditional quantile or native capacity follows without an additional estimate. The [source index](input/batch42-source-index.json) preserves complete raws, reversible bindings, roles and actual reading scopes. The full non-Gaussian conformal-limit problem remains OPEN.
+
 ### Published continuation: batch 41
 
 Research commit **5bcc919e1ec963df695324c98217a31b0fcb93d6**, parent **6e7c48b5a02105e248f7ca77c085e90682216006**, tree **64ac2fc78b0cbca4b357678c862f94a6bdfe3e22** is actually on main. All **10 changed files / 813,461 bytes** matched complete commit readback at **2026-10-08 05:33:25 UTC**; the research tree contains **668 own files**. The parent equals the verified batch40 handoff; every undeclared tree entry was preserved. The [publication receipt](output/batch41-publication.json) records this completed research check; its own handoff is checked after writing.

@@ -1,5 +1,19 @@
 # Reproducible finite mathematical checks
 
+## Forty-second batch: actual residue overcount and a component compensator
+
+The two complete reviews reconstruct distinct new results. [CO](../work/review-stopping-core-overcount.md) checks the entire finite complete-graph argument and original conditioned averaging. [VC](../work/review-predictable-vacuum-seed-cost.md) checks the entire finite compensator and critical record construction. Root contributed query/mean feedback to CO and the critical UI/Fatou argument to VC; root's full reconstructions are author-side checks. The named reviewers' older work and preliminary input roles are disclosed.
+
+CO checks all physical repetitions, V=2+2G_ab, M4=8+8G_ab and D=4(1+G_ab)(1+3G_ab). Its tuple mass is computed under the original law. The affine Z4 parametrization, the conditional uniform b-edge coordinates, two binomial deviations and a union bound give a simultaneous good event with positive probability. The exact density floor t_n^(2|E|)>=e^(-2) transfers it to finite couplings. The deterministic query-order argument then gives a record-measurable lower cost event. No conditioning of the residual vacuum on unread auxiliary residues is used. The positive-probability constants and first/second cost lower bounds are reconstructed, with the high-degree/varying-coupling scope explicit.
+
+VC checks complete-component factorization with zero crossing counts, independent initially known seed padding, skipped seeds, the two-observer hitting input including coincident sites, the weighted Gram bound and entrywise/nonnegative-Rayleigh spectral comparison. Covariance Loewner monotonicity is not assumed. Orthogonal martingale increments give the exact variance subtraction; the scalar exponential proof retains c_s=s(1-sLambda) and all tail constants. Empty/zero observer and isolated-root cases are included.
+
+For critical passage, the complete marked-component category record determines every active seed, residual component and skip without exposing an infinite exterior. At a fixed record, ordinary covariances on specified finite edge/vertex deleted graphs converge. The bound 6W_R^2 supplies first-moment UI only. Finite-record truncation plus TV proves convergence of the cost's first expectation; nonnegative countable-atom Fatou separately proves the square-error and exponential inequalities. The final L2 triangle argument proves equivalence, not boundedness, of the two critical budgets.
+
+CO's canonical map changes only three role/navigation/history paragraphs; all 17 complete displays and CO1--CO13 are unchanged. VC changes only two such paragraphs; all 21 complete displays and VC1--VC16 are unchanged. Both complete forward and inverse text reconstructions are checked. CO's final review retains its actually frozen prefix; VC has a single final review and no invented historical prefix.
+
+No Monte Carlo, symbolic current-count truncation or empirical sign test is used by these two proofs. A later, separate exact finite multi-hit monotonicity investigation is not an input or a certification in this batch. Publication checks complete committed text identities, local links and every undeclared tree entry. No critical budget or original field obligation is marked solved.
+
 ## Forty-first batch: a forced-current floor and noncompact source passage
 
 The [MQ review](../work/review-mixed-schwartz-odd-moment-comparison.md) reconstructs all 25 numbered equations, the complete raw and canonical manuscripts, and their exact binding. Root authored the new tree floor, translated-Hessian summation and noncompact endpoint-mixture passage. frontier_intake supplies the separate non-author reconstruction; its earlier WX/WQ/SO authorship and its limited new scope-wording suggestion are disclosed.

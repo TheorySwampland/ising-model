@@ -2,7 +2,76 @@
 
 This is an independent research unit for the [complete fixed-lattice target](input/problem.md), initialized on 2026-10-06. The original problem remains unresolved.
 
-## Latest research batch: mixed Schwartz sources and a direct joining floor
+## Latest research batch: actual overcount and a calibrated component cost
+
+Batch 42 diagnoses the excess in CK's seed union bound and proves an explicit replacement whose mean equals the true mass. The [CO manuscript](work/stopping-core-overcount.md), [CO review](work/review-stopping-core-overcount.md), [VC manuscript](work/predictable-vacuum-seed-cost.md) and [VC review](work/review-predictable-vacuum-seed-cost.md) keep finite-graph statements separate from the original critical cubic experiment.
+
+### An actual stopping-record overcount
+
+On the complete graph with n+1 vertices, choose two observer sites a,b and f=1_a+1_b. Use finite equal couplings with tanh J_n=exp(-1/n^2), the same physical ordered marks including repetitions, and CK's deterministic complete charge-query rule. Put b last in the vertex order and each edge to b last at its other endpoint. An affine uniform Z4-flow calculation, a simultaneous binomial concentration estimate and an exact finite-coupling density comparison give, for all sufficiently large n,
+\[
+ \widehat Q_f\{\overline S_f\ge n/64\}\ge e^{-2}/64,\qquad
+ {\mathbb E}_{\widehat Q_f}\overline S_f^2
+       \ge e^{-2}n^2/262144,\qquad M_f\le2 .
+\]
+The event is obtained with uniformly positive mass in the actual original conditioned experiment, not by choosing a rare stopping record and renormalizing it. A convenient event on the full residue configuration is only used to imply a stopping-record-measurable cost event; it is not used to alter the conditional vacuum law. On the selected physical tuple (a,a,b,b), the true conditional mean is exactly 2, so even the proposed mixed cost \(\overline S_f\mu_\alpha\) can overcount.
+
+This is a high-degree, varying-coupling finite example. It neither contradicts CK's valid sufficient inequality nor gives a counterexample for fixed nearest-neighbor critical Z3. It explains why an upper bound for the true mass cannot simply be reversed to control every seed's bubble sum.
+
+### Reveal each component once
+
+For a finite free graph H, nonnegative observer g and initially known distinct seeds T, take two original vacuum currents. When a seed has already been covered, skip it. Otherwise reveal its entire component, including zero crossing currents, and remove those vertices. If D_i is the remaining induced graph before the i-th active seed t_i, set
+\[
+ X_i=g(C_i),\qquad
+ m_i=\sum_{z\in D_i}g_zG_{D_i}(t_i,z)^2,\qquad
+ \mathcal A_T=\sum_i m_i,\quad M_T=\sum_iX_i .
+\]
+Complete-component factorization gives \({\mathbb E}[X_i\mid\mathcal F_{i-1}]=m_i\). With
+\(\Lambda=\|\operatorname{diag}(\sqrt g)G_H\operatorname{diag}(\sqrt g)\|\),
+the single-root two-visit bound, entrywise GKS and a nonnegative Rayleigh argument yield
+\[
+ {\mathbb E}\mathcal A_T={\mathbb E}M_T,\qquad
+ {\mathbb E}(M_T-\mathcal A_T)^2
+ \le2\Lambda\,{\mathbb E}M_T-{\mathbb E}\sum_i m_i^2
+ \le2\Lambda\,{\mathbb E}M_T .
+\]
+The new cost is at most the deterministic unskipped seed sum pathwise, but it does not count a repeatedly hit component anew. It uses the revealed residual components as well as the original stopping record. It is not merely the earlier record-only sum with a new name.
+
+The same martingale proof gives
+\[
+ {\mathbb E}\exp\{s(1-s\Lambda)\mathcal A_T-sM_T\}\le1,
+ \quad 0<s<1/\Lambda,
+\]
+and, in particular,
+\[
+ {\mathbb P}(\mathcal A_T\ge2M_T+4\Lambda u)\le e^{-u}
+ \quad(u\ge0).
+\]
+This is an overestimation bound relative to the random true mass, whose own tail is not supplied by this formula. On every graph in CO's two-site experiment, \({\mathbb E}\mathcal A_f^2\le24\), removing that example's divergent redundancy.
+
+### The actual critical experiment and the remaining estimate
+
+Conditional on CK's complete stopping record alpha, its independent seed padding and fresh residual double-vacuum total-support representation give exactly this exploration. This assertion concerns the uncolored total support; the original two sourced current colors are not declared to be independent vacuums after conditioning.
+
+For a fixed real R and a compact nonnegative nonzero self-source f_R, the complete finite marked-component category record determines the queried padding, all reached residual components, their order and skipped seeds. Covariances on each fixed deleted graph converge along outer boxes. Writing W_R=sum f_R, the uniform bound \({\mathbb E}\mathcal A_{R,n}^2\le6W_R^2\) gives first-moment uniform integrability at that fixed R. It does not give uniform integrability of the squares. Countable-atom Fatou separately passes the nonnegative square error and exponential.
+
+The retained critical potential estimate gives a deterministic L_R=C_f chi_R dominating every conditional weighted covariance norm. WX's actual-law mean theorem then implies
+\[
+ {\mathbb E}\mathcal A_R={\mathbb E}M_{f_R}\asymp\chi_R,\quad
+ {\mathbb E}(M_{f_R}-\mathcal A_R)^2\le C_f\chi_R^2,\quad
+ {\mathbb E}\exp\{\mathcal A_R/(4L_R)-M_{f_R}/(2L_R)\}\le1 .
+\]
+Consequently
+\[
+ \sup_{R\ge R_0}\frac{{\mathbb E}\mathcal A_R^2}{\chi_R^2}<\infty
+ \quad\Longleftrightarrow\quad
+ \sup_{R\ge R_0}\frac{{\mathbb E}M_{f_R}^2}{\chi_R^2}<\infty .
+\]
+Both sides remain open. WQ and SB further identify these with the total-odd second-moment budget and the previously specified finite-box negative-part criterion. VC's L2 error is O(chi_R), not a claim of o(chi_R); the sharper WQ error has its separately proved scope.
+
+These results preserve the original collision factor delta_R=D_R/(2V_R^2). A future second-moment bound would yield a conditional lower mass quantile using WX and Paley--Zygmund; its unconditioned version still carries delta_R. No native reserve capacity, scale-uniform joining amplitude, pure-power full field limit or conformal axiom is proved. See the [source index](input/batch42-source-index.json) and [checks](checks/README.md) for exact proof, review and publication boundaries.
+
+## Previous research batch: mixed Schwartz sources and a direct joining floor
 
 Batch 41 extends the odd-mass reduction to four arbitrary fixed nonzero nonnegative Schwartz source profiles and a separate nonnegative Schwartz observer g. They may coincide, overlap, differ or be disjoint. The [MQ manuscript](work/mixed-schwartz-odd-moment-comparison.md) and [complete review](work/review-mixed-schwartz-odd-moment-comparison.md) keep the original paired source law, every physical repetition and its normalization
 \[

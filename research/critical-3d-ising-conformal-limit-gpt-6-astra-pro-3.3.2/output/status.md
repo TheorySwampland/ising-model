@@ -12,6 +12,21 @@ Updated: 2026-10-08. Initial source snapshot: `f0b3f4bdf6165b10c6b543626709258e0
 | Required OS properties of the final field | Open as a conjunction | The fixed-power final field is not constructed. Several inherited tangent-field packages retain their own hypotheses and review status. |
 | Smooth separated correlations and all allowed Möbius maps | Open | Covariance identification or scale invariance alone does not establish the higher conformal hierarchy. |
 
+## Forty-second batch: calibrated cost, still-open fluctuations
+
+[CO](../work/stopping-core-overcount.md) proves that the actual stopping-record seed sum can severely overcount on a sequence of finite complete graphs: its averaged square grows at least quadratically in n while the true two-site mass is at most 2. Degree and couplings vary with n. This is an obstruction to a general reversal of CK's sufficient cost inequality, not a fixed-critical-cubic counterexample.
+
+[VC](../work/predictable-vacuum-seed-cost.md) replaces that redundant sum by the sequential conditional expectation of each newly discovered residual component. For the actual compact self-source critical law it proves
+\[
+ {\mathbb E}\mathcal A_R={\mathbb E}M_{f_R}\asymp\chi_R,\qquad
+ {\mathbb E}(M_{f_R}-\mathcal A_R)^2\le C_f\chi_R^2 .
+\]
+Its relative exponential upper tail and fixed-scale construction are also proved. The cost is a function of the stopping record and subsequent residual component exploration; it is not alpha-measurable alone. Complete-record TV, first-moment UI and nonnegative Fatou are used in their stated order.
+
+There are now four equivalent compact self-source second-moment formulations: true mass, total-odd mass, this predictable cost, and the previously defined SB finite-box negative-part budget. The equivalences use the respective proved WQ/SB/VC inputs. Every one of the critical uniform budgets remains OPEN. CK's older alpha-only seed-square estimate is sufficient and can be stronger, as CO demonstrates in its general finite setting.
+
+The complete [CO review](../work/review-stopping-core-overcount.md), [VC review](../work/review-predictable-vacuum-seed-cost.md) and [source index](../input/batch42-source-index.json) separate new proof roles, retained sources and actual publication history. The original delta_R is retained. No conditional lower quantile, native reserve event, positive continuum fourth-cumulant witness or full conformal scaling limit has been established by this batch.
+
 ## Forty-first batch: mixed Schwartz current-mass criteria
 
 The [MQ theorem](../work/mixed-schwartz-odd-moment-comparison.md) allows arbitrary fixed nonzero nonnegative Schwartz f_1,...,f_4 and a separate nonnegative Schwartz observer g, preserving the original paired sources and delta_R=D_R/(2V_12,R V_34,R). For every fixed finite p>=1 it proves
