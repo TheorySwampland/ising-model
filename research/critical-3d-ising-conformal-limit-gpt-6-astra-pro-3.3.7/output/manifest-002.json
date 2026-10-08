@@ -1,0 +1,318 @@
+{
+  "unit": "Ising 3.3.7",
+  "batch": "002",
+  "status": "original_target_open",
+  "research_date_utc": "2026-10-08",
+  "initial_remote_sha": "3af321246c5c24f3961748deda8c5d8b2675df69",
+  "prepared_parent_sha": "0ca839d19f3fb81fa032fba6a413e91c56888cbe",
+  "prepared_parent_tree_sha": "eeb18ac8b7a68263f42f9c8a416994fdc5556730",
+  "publication_rule": "Apply only the listed unit-owned paths to the latest remote tree; non-force expected-parent ref update; if main moves, inspect own-unit changes and rebuild on the checked fresh parent. prepared_parent_sha records preparation and may be superseded by a checked retry.",
+  "authoritative_input_unchanged": [
+    "ENTRY.md",
+    "input/problem.md",
+    "input/README.md"
+  ],
+  "prior_batch_commit": "82bf8e3ae7a60b9241c9a48e1cb4f2cd6264a59f",
+  "prior_files_policy": "Every preexisting unit file has its original blob except README.md, whose index is updated. All batch001 proofs, source ledger, checks, reviews and manifest remain unchanged.",
+  "expected_changed_paths": [
+    "README.md",
+    "check/code_structure.json",
+    "check/code_structure.py",
+    "check/configuration_potential.json",
+    "check/configuration_potential.py",
+    "check/dual_surface.json",
+    "check/dual_surface.py",
+    "check/semigroup_stein.json",
+    "check/semigroup_stein.py",
+    "input/source-002.json",
+    "msg/code-structure-review.md",
+    "msg/code-structure.md",
+    "msg/configuration-potential-review.md",
+    "msg/configuration-potential.md",
+    "msg/dual-surface-review.md",
+    "msg/dual-surface.md",
+    "msg/semigroup-stein-review.md",
+    "output/batch-002.md",
+    "output/manifest-002.json",
+    "work/code-structure.md",
+    "work/configuration-potential.md",
+    "work/dual-surface.md",
+    "work/semigroup-stein.md"
+  ],
+  "review": [
+    {
+      "file": "work/semigroup-stein.md",
+      "author": "root",
+      "reviewer": "information_flow",
+      "sha256": "ae100f70e133d9716f984307814af35b4d681bc24aade83461141074d4cf9c22",
+      "record": "msg/semigroup-stein-review.md",
+      "scope": "Complete finite and prescribed infinite-critical-state proof, nonnegative gradient integrability without an L2 Poisson inverse, exact chord constants, critical time measure, and Lee-Yang/W2 equivalence. Three final clarity additions independently checked; no new critical gap asserted."
+    },
+    {
+      "file": "work/configuration-potential.md",
+      "author": "information_flow",
+      "reviewer": "modular_geometry",
+      "sha256": "e7c454e9416e5d839d2af1607c7d73c4c5dfdad05ab56712545be98c26f8d1d4",
+      "record": "msg/configuration-potential-review.md",
+      "scope": "Complete exact marked generator, non-circular full-space positive repair, realizable critical eighteen-site negative killing, exact cube inverse factorization, and finite-volume/infinite-source scope. Infinite-chain qualifier and a CR formatting repair incorporated."
+    },
+    {
+      "file": "work/code-structure.md",
+      "author": "zero_spectrum",
+      "reviewer": "root",
+      "sha256": "eeb2acfe9573639d9401e200cd12d0781d46dd1796a5a30268c0ae7e7746bfbe",
+      "record": "msg/code-structure-review.md",
+      "scope": "Complete support classification, direct cycle upper-half-plane zero, homogenized exchange, FK contraction/factorial Hessian inertia for q>=2, exact dictionary and non-novelty scope. Primary external theorem assumptions checked."
+    },
+    {
+      "file": "work/dual-surface.md",
+      "author": "modular_geometry",
+      "reviewer": "zero_spectrum",
+      "sha256": "b82d04e13fdc5d6e562416047720c12c6e568171f258fe99ac632d7c58d19b59",
+      "record": "msg/dual-surface-review.md",
+      "scope": "Complete finite boundary action, H1 source-sector sum, H2 cancellation, cube curvature counterexample and fixed-string weak limit. Required Wilson sector sign and relative-boundary geometry repairs are in the reviewed final version."
+    },
+    {
+      "files": [
+        "output/batch-002.md",
+        "input/source-002.json"
+      ],
+      "reviewer": "information_flow",
+      "sha256": {
+        "output/batch-002.md": "834a475de2685451232da2697e78a0d9e10338dac8d7e50f63132fd8c3c419ac",
+        "input/source-002.json": "b4c3a025fc79129efbd9ee32ce1369997499df4429e8553fd9026fd40b169cba"
+      },
+      "scope": "Complete synthesis and source-ledger scope check against the four approved manuscripts; finite/infinite and fixed/growing source distinction, variance versus pure power, inherited principles, and explicit remaining estimates. Approved without requested changes; no repeated theorem validation."
+    }
+  ],
+  "verification": {
+    "code_structure": {
+      "exact_spin_coset_identities": 400,
+      "exact_macwilliams_identities": 200,
+      "failed_m_convex_cosets": 168,
+      "graphs": 5
+    },
+    "dual_surface": {
+      "source_cosets": 128,
+      "spin_moments": 256,
+      "edge_subsets": 4096,
+      "gauge_configurations": 64,
+      "homology_rank_cases": 2
+    },
+    "configuration_potential": {
+      "exact_gradient_matrix": "all functions on the three-leaf star",
+      "exact_poisson_covariance": true,
+      "exact_positive_doob_generator": true,
+      "critical_shell_sites": 18,
+      "independent_review_cube_polynomial_factorization": true
+    },
+    "semigroup_stein": {
+      "rational_graphs": 4,
+      "exact_source_pair_entries": 42,
+      "exact_chord_moments": 20,
+      "numerical_cube_configurations": 256,
+      "numerical_cube_fourth_identity_residual": 2.7755575615628914e-16,
+      "spectral_time_checks": 4
+    },
+    "scope": "Finite exact arithmetic and one explicitly numerical spectral cube check; no critical coupling, exponent, scale-uniform covariance, or continuum inference from computation. Independent reviews prioritize proofs and assumptions; already-successful checks are not repeated without a concrete remaining risk.",
+    "artifact_integrity": "UTF-8 source documents have no stray control characters. Intended local file links checked; a regex match on a mathematical (-1) factor was not a Markdown link."
+  },
+  "concurrency": {
+    "own_unit_remote_changes_at_preparation": 0,
+    "other_changed_or_added_blobs_since_initial_snapshot": 140,
+    "preservation": "Latest remote root tree is the base; no modification outside this unit. Disjoint team proof, handoff, review and check files retained. An incidental Python __pycache__ file remains local and is not a research artifact or a published change."
+  },
+  "file": {
+    "ENTRY.md": {
+      "bytes": 5979,
+      "sha256": "0f48c60de105a45a31f733a54a65ca5700bff9055fb0b71f6dab12701e1a1ce8",
+      "git_blob": "347462557b94dbc2fe74460f361b75fd25f2c179"
+    },
+    "README.md": {
+      "bytes": 7634,
+      "sha256": "7734e70ad2c9eec2ad7c526218be07464414d4438a5d90450334c6f89dd98e9f",
+      "git_blob": "b3551b79482a007ee4a9eec271b98779e4c9c79b"
+    },
+    "check/code_structure.json": {
+      "bytes": 8635,
+      "sha256": "228cf5b7c2092d123902869f99707fe8716e76abc351e806b57cf6cf6a06e5e6",
+      "git_blob": "da262f5b5e701c3f49f757ea376d9fce5bfbd41a"
+    },
+    "check/code_structure.py": {
+      "bytes": 11455,
+      "sha256": "aa9f904c6b25d0fa12833698db01fa6f8513e89e19ea2248ae9d0189da6373b8",
+      "git_blob": "55a91fc25d29bd518f2414d5bea81825db213247"
+    },
+    "check/configuration_potential.json": {
+      "bytes": 2556,
+      "sha256": "8b9ccd2f0b1ee9d1bb00314a9c879a347a4fe73a140cddeec1fd3f3345eae180",
+      "git_blob": "bc5bdaf0805dd99f291747db25ad6309e0f77475"
+    },
+    "check/configuration_potential.py": {
+      "bytes": 9996,
+      "sha256": "feea471a81b3f60624761b79837dc14e1bd485fe7a357a979fd8653881b0126f",
+      "git_blob": "98ebf439e3e1812236d4be074227bc23c2919e32"
+    },
+    "check/dual_surface.json": {
+      "bytes": 1153,
+      "sha256": "1f79fbe11dd8af70f7b1f4b8c9605eeeaaff4f86b3ba80543db97ad47b4b9f9e",
+      "git_blob": "6c907f97b134119b7f073206de6004343ef3559a"
+    },
+    "check/dual_surface.py": {
+      "bytes": 7240,
+      "sha256": "12d74f69d68a9afa4bbf1e9a24a5afbb305b4cb94a189c687437b9a42e8913db",
+      "git_blob": "7b96b5493022d47f673a7558684d7ccb61745929"
+    },
+    "check/plane_rank.json": {
+      "bytes": 7202,
+      "sha256": "025ccfa631081aa91cb93143f3ee9cec221c42d34f88066ae851bbab0e520dae",
+      "git_blob": "4435f7ba6671e5fcf8db96c6e4ce23b6f2031446"
+    },
+    "check/plane_rank.py": {
+      "bytes": 3531,
+      "sha256": "ed8a2fba3132230802b85d88c417c652919c58a43445f8c83d077a965c5ef34f",
+      "git_blob": "915450d8458ea044453851c60be22a0b54842b48"
+    },
+    "check/quadratic_tilt.json": {
+      "bytes": 3741,
+      "sha256": "0aed33000c441a72528459b9afe6c954294872fc095c63fa2ed8ea2aa03c65bf",
+      "git_blob": "25111b894dc2b5ce8559212ed6d724e20476d036"
+    },
+    "check/quadratic_tilt.py": {
+      "bytes": 2939,
+      "sha256": "de6afa0934be95072e914d14578e3de5f3752e8c31849b5511b273ac003bac2b",
+      "git_blob": "4cb6ff822dbebea0353e8d09fe4728af25588958"
+    },
+    "check/semigroup_stein.json": {
+      "bytes": 3890,
+      "sha256": "821bf1df6f06325e8bb6bee19f7e4f44d0b10b241c1bdd9846c98466d99dec35",
+      "git_blob": "6ff5919ce32157582a52819040c66f86f6136783"
+    },
+    "check/semigroup_stein.py": {
+      "bytes": 9289,
+      "sha256": "ad53bda4f7ef591c2405716e9a3620eeed9f2bfe8021346dd722ac9a0f16b97b",
+      "git_blob": "b195458a36b2a7a76ed20732e603220f9cad8058"
+    },
+    "input/README.md": {
+      "bytes": 1567,
+      "sha256": "3fd0386de280cd236b310f326a26727039022d01bfb79aaa0a317d03d51ae76d",
+      "git_blob": "02994cf624af7409a69c93abdee6c6632034bc06"
+    },
+    "input/problem.md": {
+      "bytes": 2354,
+      "sha256": "331b5e45222299eabc7162dc4603c882bae5ebcbda9097b5e1d1ba71caa91634",
+      "git_blob": "30a1064c0386821a8a3653fa52eb0e8791b92a76"
+    },
+    "input/source-001.json": {
+      "bytes": 8226,
+      "sha256": "acefbf3bb38be3dff608ee15efd2b28880284beb2e8741eb2a4b4c293db727a2",
+      "git_blob": "e8c11a583173f02262a8322b8c2cccac103e2dd2"
+    },
+    "input/source-002.json": {
+      "bytes": 14619,
+      "sha256": "b4c3a025fc79129efbd9ee32ce1369997499df4429e8553fd9026fd40b169cba",
+      "git_blob": "55d2b5b27a785312931ba8e4f56fc9fd589db2ae"
+    },
+    "msg/code-structure-review.md": {
+      "bytes": 8074,
+      "sha256": "a4913dcf9f33585be1529c1ab518825cf839fd58c6067e1b9fa822c64e2a6e6d",
+      "git_blob": "9597343136cb7ce24bccf12f8e8b11b1daa17abc"
+    },
+    "msg/code-structure.md": {
+      "bytes": 3567,
+      "sha256": "bb974fd3e3d213b214a8a074371324cf332db3c10869278fa8ebbc7196e4f8d9",
+      "git_blob": "101d04dfbf6ec474d203fbca9f847d100701fa75"
+    },
+    "msg/configuration-potential-review.md": {
+      "bytes": 13794,
+      "sha256": "622cc5f90350b61ce91771df1e0b782a84eadf6215c5c596a483a287887705c0",
+      "git_blob": "41567a1bed54fa89b08c6ef577d4115d9c3760a9"
+    },
+    "msg/configuration-potential.md": {
+      "bytes": 4491,
+      "sha256": "9b76116810069b74b868125d8c36d442d0a2813ca19785131bf4980305bedc4f",
+      "git_blob": "2ce658ab7fe32d9683a76ae61af2ae2b4dcd7cb3"
+    },
+    "msg/dual-surface-review.md": {
+      "bytes": 13656,
+      "sha256": "5c339a89b52f9552382652cead2c90d2f155b2bd96a2ae7d6750b73ade7ae677",
+      "git_blob": "c250afd0d38e3154a9f104af3e3ef7ba501709a8"
+    },
+    "msg/dual-surface.md": {
+      "bytes": 3744,
+      "sha256": "daa886e5a5cb61dd2e948ac595ad46f5bea0d49b1baf4b54fb02f24cb28d6b46",
+      "git_blob": "aba0f1667cc541e900304843147c81355f826ad0"
+    },
+    "msg/information-flow.md": {
+      "bytes": 7071,
+      "sha256": "afac79dec34e59f45e7ede7256861174cfd58ecaa048c1aaf1c8445f8bd7fc29",
+      "git_blob": "d3c9057dc41fdbb75568293f43604de13a937b3b"
+    },
+    "msg/plane-projection-review.md": {
+      "bytes": 21097,
+      "sha256": "5cbc0a9fea6b15d1a48f83ac9b51a23ef99c885eb83dde71ef524679a75ab097",
+      "git_blob": "5086ba8f706a4bd0a88da039ca9d9be0dc91bad3"
+    },
+    "msg/semigroup-stein-review.md": {
+      "bytes": 14169,
+      "sha256": "94b250335bb5cc438093565166215a62e8524348091cb32a412fd30c0ad34b37",
+      "git_blob": "38533677d54627fdc1169736da072809515431bc"
+    },
+    "msg/zero-spectrum.md": {
+      "bytes": 3453,
+      "sha256": "ce2b302e936423bd0700f76a27a886ac489a489ce6ae808fea31bd7d822d586e",
+      "git_blob": "2e9a902ef6ceabe065c9f971510c38016567f6ad"
+    },
+    "output/batch-001.md": {
+      "bytes": 8903,
+      "sha256": "023ecb6d23c683899439d00c16a3590f2c0dac82897c4481d8b2ec3bb90bceae",
+      "git_blob": "d24202e96e9dc671d40e43659781dcde04555b36"
+    },
+    "output/batch-002.md": {
+      "bytes": 19298,
+      "sha256": "834a475de2685451232da2697e78a0d9e10338dac8d7e50f63132fd8c3c419ac",
+      "git_blob": "e1b9c265a876e38ca6fd2d09e1cd0208dd300d92"
+    },
+    "output/manifest-001.json": {
+      "bytes": 5079,
+      "sha256": "662d0fbe0e7fb3d188aeaf3b54b5861b3d466891a6ddf9c810226d4fb62c7c5c",
+      "git_blob": "c93f3cf6377edbe3ff721273004d8cb5b877b238"
+    },
+    "output/plane-rank.md": {
+      "bytes": 20427,
+      "sha256": "48bf05200fb51311067e759b4953869d9a6ee22776731c4eb2e6cb0ad345ec44",
+      "git_blob": "4d54bc88620c9ebbe0c6eba40e25a2620169cbd4"
+    },
+    "work/code-structure.md": {
+      "bytes": 22250,
+      "sha256": "eeb2acfe9573639d9401e200cd12d0781d46dd1796a5a30268c0ae7e7746bfbe",
+      "git_blob": "b396b00f1449a730ac54537a6ffd86dfba83a06d"
+    },
+    "work/configuration-potential.md": {
+      "bytes": 20732,
+      "sha256": "e7c454e9416e5d839d2af1607c7d73c4c5dfdad05ab56712545be98c26f8d1d4",
+      "git_blob": "694657afe8257c3340d209ee9381c7370a194829"
+    },
+    "work/dual-surface.md": {
+      "bytes": 24108,
+      "sha256": "b82d04e13fdc5d6e562416047720c12c6e568171f258fe99ac632d7c58d19b59",
+      "git_blob": "2946291278a13876d477f8231de3a7a8dbe38508"
+    },
+    "work/information-flow.md": {
+      "bytes": 12473,
+      "sha256": "6297624f8f8a45a6cef0ebcf642ee2eb132f8da2e3ed48fae54f75de584361ae",
+      "git_blob": "aa38b75deb4bfb22ef40f08631ab311bac009acb"
+    },
+    "work/semigroup-stein.md": {
+      "bytes": 21567,
+      "sha256": "ae100f70e133d9716f984307814af35b4d681bc24aade83461141074d4cf9c22",
+      "git_blob": "c25fbf2a1b291ab8f9a6d9176e3c3a8a5993e35e"
+    },
+    "work/zero-spectrum.md": {
+      "bytes": 21399,
+      "sha256": "03d4642c4527d4425f7043c8b98b28e26f67868a94b210ef2ae743a656cb6c8f",
+      "git_blob": "ecd02474ac8f227c4202eaf30dd589d060e99367"
+    }
+  },
+  "manifest_self_hash": "Excluded to avoid a self-referential digest; the published Git tree supplies this file's identity."
+}

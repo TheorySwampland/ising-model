@@ -1,0 +1,192 @@
+{
+  "method": "exact rational arithmetic and integer polynomial identity",
+  "cube": {
+    "vertices": [
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        1,
+        1
+      ],
+      [
+        1,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        1
+      ],
+      [
+        1,
+        1,
+        0
+      ],
+      [
+        1,
+        1,
+        1
+      ]
+    ],
+    "covariance_first_row": [
+      "1",
+      "19/45",
+      "19/45",
+      "13/45",
+      "19/45",
+      "13/45",
+      "13/45",
+      "157/675"
+    ],
+    "precision_first_row": [
+      "178149375/117762304",
+      "-47577375/117762304",
+      "-47577375/117762304",
+      "-131625/117762304",
+      "-47577375/117762304",
+      "-131625/117762304",
+      "-131625/117762304",
+      "-35775/117762304"
+    ],
+    "parity_polynomial": {
+      "0": [
+        1,
+        0,
+        0,
+        0,
+        6,
+        0,
+        16,
+        0,
+        9,
+        0,
+        0,
+        0,
+        0
+      ],
+      "3": [
+        0,
+        1,
+        0,
+        2,
+        0,
+        12,
+        0,
+        14,
+        0,
+        3,
+        0,
+        0,
+        0
+      ],
+      "9": [
+        0,
+        0,
+        2,
+        0,
+        6,
+        0,
+        14,
+        0,
+        10,
+        0,
+        0,
+        0,
+        0
+      ],
+      "129": [
+        0,
+        0,
+        0,
+        6,
+        0,
+        6,
+        0,
+        18,
+        0,
+        2,
+        0,
+        0,
+        0
+      ]
+    },
+    "distance_2_and_3_factor_identity": [
+      true,
+      true
+    ]
+  },
+  "gradient": {
+    "graph": "three-leaf star",
+    "tanh_beta": "1/2",
+    "gradient_intertwining_exact": true,
+    "covariance_resolvent_exact": true,
+    "positive_doob_generator_exact": true,
+    "original_minimum_killing": "-1/2",
+    "h_range": [
+      "1114/459",
+      "2390/459"
+    ],
+    "doob_killing_range": [
+      "459/2390",
+      "459/1114"
+    ]
+  },
+  "critical_pattern": {
+    "negative_sites": [
+      [
+        -1,
+        -1,
+        0
+      ],
+      [
+        -1,
+        0,
+        1
+      ],
+      [
+        0,
+        -1,
+        -1
+      ],
+      [
+        0,
+        1,
+        1
+      ],
+      [
+        1,
+        0,
+        -1
+      ],
+      [
+        1,
+        1,
+        0
+      ]
+    ],
+    "six_neighbor_cavity_sum": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "killing_at_tanh_beta_one_fifth": "-2/13"
+  }
+}

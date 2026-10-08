@@ -1,0 +1,169 @@
+{
+  "scope": "Finite Ising identities; no critical or continuum inference from numerical checks.",
+  "exact": [
+    {
+      "name": "single spin",
+      "vertices": 1,
+      "configurations": 2,
+      "edge_activities": [],
+      "source": [
+        1
+      ],
+      "variance": "1",
+      "fourth_deficit": "2",
+      "microscopic_correction_B": "1",
+      "response_square_covariance": "0",
+      "mean_selected_time": "1",
+      "normalized_dirichlet_energy": "1",
+      "exact_source_pair_entries": 1,
+      "exact_chord_moments": 5,
+      "status": "all rational identities passed"
+    },
+    {
+      "name": "weighted independent spins",
+      "vertices": 3,
+      "configurations": 8,
+      "edge_activities": [],
+      "source": [
+        1,
+        2,
+        3
+      ],
+      "variance": "14",
+      "fourth_deficit": "1",
+      "microscopic_correction_B": "1/2",
+      "response_square_covariance": "0",
+      "mean_selected_time": "1",
+      "normalized_dirichlet_energy": "1",
+      "exact_source_pair_entries": 9,
+      "exact_chord_moments": 5,
+      "status": "all rational identities passed"
+    },
+    {
+      "name": "weighted ferromagnetic path",
+      "vertices": 4,
+      "configurations": 16,
+      "edge_activities": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          2,
+          3,
+          2
+        ]
+      ],
+      "source": [
+        1,
+        2,
+        1,
+        3
+      ],
+      "variance": "23",
+      "fourth_deficit": "1922/1587",
+      "microscopic_correction_B": "397/1587",
+      "response_square_covariance": "-376/1587",
+      "mean_selected_time": "21995/9936",
+      "normalized_dirichlet_energy": "776/1449",
+      "exact_source_pair_entries": 16,
+      "exact_chord_moments": 5,
+      "status": "all rational identities passed"
+    },
+    {
+      "name": "homogeneous induced square",
+      "vertices": 4,
+      "configurations": 16,
+      "edge_activities": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          1,
+          2,
+          2
+        ],
+        [
+          2,
+          3,
+          2
+        ],
+        [
+          3,
+          0,
+          2
+        ]
+      ],
+      "source": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "variance": "320/41",
+      "fourth_deficit": "503/400",
+      "microscopic_correction_B": "41/320",
+      "response_square_covariance": "-267/800",
+      "mean_selected_time": "5/2",
+      "normalized_dirichlet_energy": "2/5",
+      "exact_source_pair_entries": 16,
+      "exact_chord_moments": 5,
+      "status": "all rational identities passed"
+    }
+  ],
+  "numerical_cube": {
+    "name": "homogeneous induced cube",
+    "vertices": 8,
+    "configurations": 256,
+    "tanh_beta": "1/3 (test value, not a critical-coupling estimate)",
+    "fourth_deficit": 1.3106194229625219,
+    "covariance": -0.3931926680547293,
+    "B": 0.06552070939916713,
+    "fourth_identity_residual": 2.7755575615628914e-16,
+    "source": [
+      1.0,
+      2.0,
+      3.0,
+      4.0,
+      5.0,
+      6.0,
+      7.0,
+      8.0
+    ],
+    "spectral_time_checks": [
+      {
+        "time": 0.125,
+        "survival": 0.9717567525943545,
+        "density": 0.22162829567165482,
+        "exponential_lower": 0.9716165600077133
+      },
+      {
+        "time": 0.5,
+        "survival": 0.8931384526244566,
+        "density": 0.19833850628313898,
+        "exponential_lower": 0.891209142018911
+      },
+      {
+        "time": 2.0,
+        "survival": 0.6483336361028194,
+        "density": 0.1341941740579244,
+        "exponential_lower": 0.6308389952724744
+      },
+      {
+        "time": 8.0,
+        "survival": 0.19740173027102473,
+        "density": 0.038478804698426315,
+        "exponential_lower": 0.1583704407909204
+      }
+    ],
+    "status": "numerical spectral checks passed"
+  }
+}
