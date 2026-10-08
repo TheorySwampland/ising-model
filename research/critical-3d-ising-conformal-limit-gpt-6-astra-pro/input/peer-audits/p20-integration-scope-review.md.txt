@@ -1,0 +1,214 @@
+# P20 内容整合范围与字节：独立审阅
+
+2026-10-08 UTC；unit **Ising 3.3.1**；审阅者 `p20_peer_delta`。
+
+**结论：通过；没有未解决的整合 blocker。** 本结论仅绑定下面的最终 **25 叶 prepared 内容清单**。两份完整数学审稿的结论与最终正文身份均被精确保留；整合没有将指定几何类的排除、固定半径密度条件或某一下证书的上界升级为原始 NS 的正 active-pool 均值。原题 O1–O5 仍全部开放。
+
+最终清单 `p20-content-manifest.json` 为 **9,713 bytes / 235 LF**，SHA-256 **`518bc94ccff14fc1a73d1596e95138dd276c96a3d5013505a31084c100b182c5`**，Git blob **`8000108bb3486886a5e5fa8a9d384de88572874b`**。它声明的 25 个内容叶合计 **798,836 bytes**。先前 24 叶版本已被此清单取代；该取代只另纳入本 unit 检查器的明确 prepared 状态兼容修正及相应登记／输出更新。
+
+## 1. 审阅身份与边界
+
+本代理未参与 TG1–TG41 或 RG1–RG14 的定理推导，也未编写根的 P20 frontier、handoff 或登记整合。本代理此前已经完整独立重建两篇证明，分别写成最终绑定的 `work/review-ns-source-domain-confinement.md` 与 `work/review-ns-residual-positive-transport.md`；本次复核这两份既有报告的字节和引用边界，不把对自身报告的字节核对计为另一份独立数学审稿。
+
+本代理也是先前 bounded peer delta audit 的作者。本次核对其精确留档、真实读取边界及整合用法，不据此声称又对 28 个同行对象或全部 primary 祖先作了一遍独立完整审计。带贡献角色的 thermal cross-review 和 frontier scope-review 明确保留其作者参与限制，不冒充整稿非作者审阅。
+
+本次只读本地 repo 与历史不可变 GitHub 文件；写入限于 scratch 的审阅与核查证据。没有修改任何 repo 或 peer 文件，没有执行远端写入、提交或 ref 操作，没有运行数学枚举或重跑旧 1,024 项临界常数证书。后续实际父树保全、全部远端条目、非强制 ref 移动与不可变发布读回由根另行观察；本报告不为那些未来动作背书。
+
+## 2. 实际读取与基线绑定
+
+own 基线为 `ed9e6079d41244d6b6ecc1661a7c5422d2524a10`；最初只读远端 checkpoint 为 `abf09d168d5298ae104856db224b277600235935`。本代理从相应清单重新核对：初始远端快照的 own 1,010 个 blob 路径、mode、type 和 Git blob 与旧 own 基线逐项相等，且初始全树快照未被标为 truncated。此项是既存不可变快照的一致性检查，不代替后续 publication parent 的观察。
+
+本次完整读取最终 handoff Markdown／JSON、三个新 source JSON、带角色说明的完整 cross-review 与 frontier scope-review；重读最终 frontier 的 109 LF；读取 ENTRY 的完整字节差异及所有新增当前路线内容，核对 plan 的全部新增 claims／records、O3 追加段、coverage 追加段、三个新 warnings 与 current route。ENTRY 的旧历史主体通过整份差异核对保全，不声称此次逐一重审其全部历史证明。生成 status／CATALOG 通过纯渲染字节比较及新内容定点读取核对；不因目录包含某文件而认证该文件。
+
+| 对象 | scratch 文件 | bytes / LF | SHA-256 |
+| --- | --- | ---: | --- |
+| 最终内容清单 | `p20-content-manifest.json` | 9713 / 235 | `518bc94ccff14fc1a73d1596e95138dd276c96a3d5013505a31084c100b182c5` |
+| 旧 own 叶清单 | `p19-B-own-blobs.json` | 237287 / 6065 | `d517de597f2b375ebf2536754666ef925a5017e5fc5b1f912315ea6eb5b7ce79` |
+| 旧登记 | `p20-base-plan.json` | 277518 / 4247 | `e79cce05f7970ecee1ae471fc9e231248a9b3d905d719be4f2a56e058835523b` |
+| 初始远端全树快照 | `p20-initial-tree.json` | 1602282 / 34617 | `1d7a8aa56c7a9266003af6a3f3f5e65881c24cbe59d5afa584a6d7d2c5a712d6` |
+| 本批结构检查结果 | `p20-content-consistency.json` | 1591 / 54 | `95ebe81d743e196234fcc8a4bdb0e22d66a2e6880b56745bd1adcab35393bd4c` |
+| 根的重定位观察 | `p20-source-relocation-observed.json` | 3716 / 106 | `3219a13f95fde24b680a88c5d259a653b88d9f57b6c01cec556668240ade579a` |
+| 本代理逐字节复核结果 | `p20-integration-byte-observed.json` | 17818 / 480 | `2a3e4008a6451389c16e1042d24bf735ddc92f82b9f42fb888e0d26bc751f61d` |
+| 本代理历史 commit 读回结果 | `p20-integration-historical-observed.json` | 6242 / 127 | `1a80f1415abd081795e1549d57bea7a4ea7d5fa72daa53887879c152c414a068` |
+
+最后两份 scratch 证据分别保存本代理的本地独立逐字节结果和 11 次历史 commit 内容读取结果；它们不是本批 25 叶之一，也不改变本 unit 文件数。
+
+## 3. 最终文件集合与冻结稿件
+
+本代理重新读取实际本 unit 所有 **1,025 个 indexed regular files**，采用既有检查器的缓存排除口径计算其 Git blob 与 SHA-256，并与旧 1,010 叶及最终清单比较。结果：
+
+- 实际变更路径集合与清单 **完全相等**，恰好 25 条：**15 新增、10 个既有文件修改**。
+- 旧 1,010 叶中的 **1,000 叶保留原 Git blob**；没有旧路径删除，没有 undeclared indexed change。
+- 25 条路径全部在 `research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/` 内；清单的每个 `old_sha`、当前 blob、bytes、SHA-256 均与独立计算一致，全部声明为 `100644 blob`。本地 indexed 内容未使用 symlink。
+- 10 个修改既有文件为 ENTRY、CATALOG、research-plan、status、一个 checker 和五个历史 source locator JSON。既有数学正文没有变化。
+- 15 个新增文件为两篇数学正文、两份完整数学审稿、frontier、三个新 source records、两个 handoff、五个只读留档／身份对象。没有加入新的 peer 全文 proof adoption；唯一新存入 own 的同行证明全文是已经采用过的旧 smooth-allocation 精确历史字节。
+
+冻结对象如下。八个仍有独立 scratch 原稿的对象逐字节相等；frontier 匹配最终作者／范围审阅所绑定身份；旧 smooth archive 匹配本代理直接从 047b 读取的不可变原文。
+
+| 整合路径（相对于本 unit） | 原始绑定／比对方式 | SHA-256 |
+| --- | --- | --- |
+| `work/ns-source-domain-confinement.md` | 与 scratch `p20-thermal-geometry.md` 全字节相同 | `3e00e0f2b9026c7145d1946e0f095a1ae3b69f7c2a329bb10b1e4e215054b5a8` |
+| `work/review-ns-source-domain-confinement.md` | 与 scratch `p20-thermal-review.md` 全字节相同 | `88d5ffa1596f182c6ce0e666b2d5c77dca1e959c02cf77f4cc4149243b6453bb` |
+| `work/ns-residual-positive-transport.md` | 与 scratch `p20-residual-geometry.md` 全字节相同 | `86f2d4b598495966f53b55d72d7ec5dda6f1efc34bfd24d5986d993b968b0866` |
+| `work/review-ns-residual-positive-transport.md` | 与 scratch `p20-residual-review.md` 全字节相同 | `e17d814c33b85b995be024f292369d10925a3963569df7800118d5ba961df27f` |
+| `work/continuation-frontier-p20-2026-10-08.md` | 匹配作者／范围审阅冻结身份 | `460922679cf11575424515709bd7e3333457ea99957bced3caf2e95a75bfa5d7` |
+| `input/peer-audits/p20-frontier-scope-review.md.txt` | 与 scratch `p20-frontier-scope-review.md` 全字节相同 | `cbd3194cb5fede36d915958c2694782823504937984721a44ecf1cb8203c07f6` |
+| `input/peer-audits/p20-thermal-cross-review.md.txt` | 与 scratch `p20-thermal-cross-review.md` 全字节相同 | `290c9f820eaa96e96ad64281df6aa9ee1b7c24efbe6cfcfbab05b5c4846ad6ee` |
+| `input/peer-audits/p20-peer-delta-review.md.txt` | 与 scratch `p20-peer-delta-review.md` 全字节相同 | `7e23ef47781220c09616e474f50d13f6c6f6a97afcd2e80c97e33a4184460b39` |
+| `input/peer-audits/p20-peer-source-identity.json` | 与 scratch `p20-peer/source-identity.json` 全字节相同 | `3404a62292f5148f71fba19e776a64cc88d4cc31d51b4a1ca6342632e79506e5` |
+| `input/peer-audits/p20-smooth-bulk-allocation-historical.md.txt` | 匹配 047b 不可变原始全文的独立内容哈希 | `c2a902a6cc4d14651d777945bcb6af95baf6c838b79f14f1d20c6f6fb12a6371` |
+
+TG 最终身份仍是 `3e00e0f2…`，RG 仍是 `86f2d4b5…`；此前只修正的 TG13 “Consequently”、TG14 “more explicit sufficient condition”以及 RG 舍去非负 near 项／解释常数的措辞没有在整合中回退。TG／RG 草稿里保留的起草时角色或待审句子被 source record 与 handoff 明确解释为历史文字，当前完整非作者审阅绑定的是后来实际完成的上述报告。
+
+## 4. 登记对象、路线与原题保全
+
+旧 `p20-base-plan.json` 的内容 Git blob 独立重算为基线 `298271197564051d9a08c3211198fc976676d31d`。比较 JSON 对象而非只比较数量：
+
+| 对象 | 旧数目 | 本批数目 | 保全结果 |
+| --- | ---: | ---: | --- |
+| claims | 160 | 165 | 全部旧对象及其相对顺序原样保留；新增 5 |
+| current records | 70 | 73 | 全部旧对象及其相对顺序原样保留；新增 3 |
+| foundational sources | 57 | 57 | 整个数组原样保留 |
+| supplemental claims／sources | 44／3 | 44／3 | 整个 supplement 对象原样保留 |
+| original obligations | 5 | 5 | goal／status 保留，均为 open；仅 O3 gap 追加本批说明 |
+| warnings | 旧全部 | 旧全部加 3 | 三条新 warning 置前；旧 warning 的对象／顺序保留 |
+
+Coverage 以旧完整字符串为前缀，只追加本批范围；O3 gap 也以旧完整字符串为前缀。其余 top-level 变化仅为 current route 和四个 continuation 导航字段。原题 `input/problem.md` 逐字节保留为 2,069 bytes / 19 LF，SHA-256 `a9ead482a2ef0c25ef98f852dd90d1cfd8eb54ab8d0c89c5160ae47b522c8139`，blob `4a6a2f6738b61b798c5d465cd6825d38d4a90976`，并与机器 handoff 的身份相等。
+
+五个新 claim 的 scope 与完整证明审稿相符：
+
+| 新 claim | 实际支持范围与保持的缺口 |
+| --- | --- |
+| `ORIGINAL_NS_FINITE_HARD_CUT_CONFINEMENT` | TG1–TG11 的固定有限 cut、固定原始源与 exposed-core confinement；不把全未读 parity 分量当成 exposed core |
+| `ORIGINAL_NS_CONTROLLED_CORRIDOR_EXCLUSION` | TG12–TG29 的 cutset／预先规定 tube-family 预算；保留 regular class、候选族熵与 near 成本 |
+| `ORIGINAL_NS_SUMMABLE_DOMAIN_FAMILY_EXCLUSION` | TG30–TG41 的原源权抵消与已证可和域族；全实 L 结论只覆盖声明的 unjoined ambient-induced path 核心 |
+| `ACTUAL_RESIDUAL_POSITIVE_TRANSPORT` | RG1–RG5、RG13–RG14 的 actual-H 正权传输；特定 GKS 下证书的衰减不限制真正预测 |
+| `ORIGINAL_NS_RESIDUAL_NEIGHBORHOOD_BUDGET` | RG6–RG12 的随机 masks、删边损失与近远预算；不证明正 K_r 或正容量均值 |
+
+这五条以已完成数学审阅为依据记为 `rechecked`，目标只指向 O3，未把某个原始 obligation 升格为 proved。三个新 current records 分别记数学正文或 bounded frontier，均明确 finite／critical passage、实际 law 和阅读范围。来源和数学状态与远端 publication 状态分开。
+
+当前 active route 是原 Gaussian 两对源下的真实 NS residual-port 正均值，下一步显式要求同一记录上两侧低能量正测度与实际 H 协方差保留，或完整且已付原始概率成本的坏核心覆盖再加残图保留。P18 的 B_L 仍只是另一个充分接口，未宣称与 active-pool mean 等价。只在共同 regular class 获得下界时，原题全尺度／全场及全矩转移仍单列。唯一 challenger 保持原 reference 不变的 dense count entropy；ordinary-fold 留作历史背景，未被重新列为第二条 active route。
+
+## 5. 五个历史 locator 的精确可逆性
+
+五个旧 source JSON 的变化严格限于其一个 smooth-allocation 输入行：
+
+1. `path` 改为 own archive `input/peer-audits/p20-smooth-bulk-allocation-historical.md.txt`。
+2. 新增 `historical_locator`，精确保存原 peer 相对路径。
+3. 新增 `locator_relocation`，写明 P20 日期、abf09d 的新 peer blob 及仅新增导航段的理由；明确新导航后的 cutset 定理不因此采用。
+
+原 commit `047b2744f581ba861fe41424c559588792a20d72`、GitHub URL、原文 bytes、原 blob `48198d0e86364ef8c23ef8ec5c84163752fdbd06`、SHA-256 和原 `used` 阅读说明均保留。新 peer blob `95dd87a9a77ed9fad18198fdc72d6506c4d3e524` 仅作为“为何迁移”的观察值，不替代旧数学输入。
+
+本代理对每个 JSON 独立执行唯一逆操作：用 `historical_locator` 恢复 `path`，删除这两个新增注记字段，按原缩进／Unicode／末尾 LF 序列化。五次均完整恢复旧 bytes、LF、SHA-256 和基线 Git blob，不只是恢复同义 JSON。故没有其它证明／来源内容夹带修改。
+
+| 被重定位的 source JSON | 精确恢复的旧 bytes / LF | 精确恢复的旧 Git blob | 精确恢复的旧 SHA-256 |
+| --- | ---: | --- | --- |
+| `input/sources/ordinary-fold-conditional-resampling.json` | 5073 / 63 | `cfe478f2d552e8d9c91b9fced5d43fccd5dbedba` | `6976fbc39221fe9aadbf29e814d4115fd789cc377923e9cb656a535955fc0acd` |
+| `input/sources/ordinary-fold-all-pair-transport.json` | 4941 / 67 | `43fbc3328eaedb5b909a2b910097d33edd5f5909` | `1cc8e11c29395a146b661564f39ea0d09c87ee92e1fc7df19bd1f36300c7f0f1` |
+| `input/sources/ordinary-fold-mesoscopic-source-separation.json` | 5351 / 79 | `e3ac4753bddb8b018beb5e26dac6bf50499acb8d` | `0fe40903bbe1ff218fc5a2e3c8e23015cfa31d5362086d4d22273b99a2513038` |
+| `input/sources/ordinary-fold-connector-defect-interface.json` | 6501 / 92 | `0ef58d95676f482ef55a65da5108fc3717431493` | `a0bc5658ccdff0dd837efaf00e1f9ff32460e9be0abe389b8c0ab2aeda567071` |
+| `input/sources/defect-047b-scope-audit.json` | 12144 / 149 | `462902bd87b5dfea98de15a27fd41b1fdd348ba5` | `9a814d0761e9ac9bd2af619dcacd5392bc0ea8698e30f73a66e2236969252a94` |
+
+当前五个 JSON 的身份也逐项等于 relocation record 的 `after`；其 `before` 恰等于上述逆结果。机器 handoff 内嵌的 relocation 对象与独立 scratch 记录深度相等。旧全文留档仅是维护先前证据的可复现性；“导航更新”没有成为新的证明采用。
+
+## 6. 历史 commit 确实含有声明正文
+
+本代理直接通过只读 GitHub `fetch_file`，在下表 **完整不可变 commit** 获取声明文件。每次不仅检查接口返回 blob，也重新对返回的 UTF-8 全文计算 bytes、LF、SHA-256 和 Git blob；11 次均与 source 声明／固定输入身份相同。特别是 P17 正文实际绑定包含正文的 ab7734…，P18 为 0e2a…，P19 为 f1a…；没有把某个仅负责回执的提交误写成正文首次或实际存在的来源。这里确认的是这些 commit 包含正文，不声称它们一定是首次引入提交。
+
+| 声明且实际读取的不可变 commit | 文件 | 实际正文 Git blob |
+| --- | --- | --- |
+| `ab7734f4ab627093577c92636c35452c23b169ed` | `work/ns-residual-covariance-budget.md` | `adfb1e4d70d243e92cd681927f6a383081fc2add` |
+| `ab7734f4ab627093577c92636c35452c23b169ed` | `work/stopped-source-hit-comparison.md` | `25a9658fea38390a8e0ce398306cfb6203db97d3` |
+| `ab7734f4ab627093577c92636c35452c23b169ed` | `work/continuation-frontier-p17-2026-10-08.md` | `4f2225ef52e769ae1073db3ecb13b5c5aa39e899` |
+| `f1a30cb41a4dda9945b047010087b3696d4f88e7` | `work/ns-parity-activity-tilt.md` | `10c06baeafbf45a5e59bcd3a766b210070c539ee` |
+| `f1a30cb41a4dda9945b047010087b3696d4f88e7` | `work/review-ns-parity-activity-tilt.md` | `3c21f677cf95b6409f5e590d2d138748659abc7f` |
+| `f1a30cb41a4dda9945b047010087b3696d4f88e7` | `work/ns-active-boundary-padding-interface.md` | `8bae8ab5597e92c8f744fd895df9dbc31930e053` |
+| `0e2a59807c49d8743a567abd9da2d032d28c23e9` | `work/ns-critical-transversal-obstruction.md` | `09cd00efecb5db6e897916405dae649ed963923b` |
+| `82493f8bc3a68db1e1cbff2ad6d7195f9ac1cb04` | `research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/native-two-parity-stopping-batch14.md` | `752eb35dc455cb9465d91a05a6bc9d17e31bbd73` |
+| `82493f8bc3a68db1e1cbff2ad6d7195f9ac1cb04` | `work/induced-path-likelihood-budget.md` | `67f769c0e42446e0d7588eb2cda35a109cc77cef` |
+| `82493f8bc3a68db1e1cbff2ad6d7195f9ac1cb04` | `work/low-branching-support-budget.md` | `8450dac03f86b39b0cc15fcb72c76109187a8665` |
+| `047b2744f581ba861fe41424c559588792a20d72` | `research/critical-3d-ising-conformal-limit-defect/work/smooth-bulk-allocation.md` | `48198d0e86364ef8c23ef8ec5c84163752fdbd06` |
+
+同 unit 文件在表中以相对路径显示，其余 peer 路径完整显示。每次直接读取所得 SHA-256／bytes／LF 亦完整保存在 `p20-integration-historical-observed.json`。这项读取不新认证所有上游数学祖先。
+
+新 TG／RG source record 明确分离：已固定旧输入；本批新正文和审稿；本次 primary 的实际读取范围；仍沿用而未全篇重审的祖先。DCP 模型与 Theorem 1.8 短证明、FSS Hamiltonian／Theorem 3.1 的核读不被描述为完整重审 DCP 长证明或所有 IR 祖先。旧 numerical certificate 未被说成本次重新运行。frontier intake 的 28 选定同行对象有全文／局部／导航阅读边界，single-native、charged-flow、vacuum-score、collision 与 original NS 的 normalization 保持区分。
+
+## 7. 最小 checker 修正与 prepared 状态
+
+初次整合检查发现，三个新 records 在尚未实际提交时以 `published written derivation;` 开头。根查明旧 owned checker 硬编码只接受该前缀，本次修复此真实状态表达问题，而不是保留不实 publication 标签。
+
+本代理对旧 checker 全字节身份与 ed9e6079 基线比较，并核对整份差异：唯一代码变化是将
+
+```python
+row['evidence_status'].startswith('published written derivation;')
+```
+
+改为
+
+```python
+row['evidence_status'].startswith((
+    'published written derivation;', 'written derivation prepared for publication;'
+))
+```
+
+其余 checker 原字节全部保留。旧 SHA-256 为 `9f4c7c1915cd74e4be67cb8da7d3c9cfc2ef7138753d35ffbcd83197860aaa4f`，旧 blob 为 `559969b978d9ca82c9228573059c0676c581008d`；新 SHA-256 为 `bc86684c38fd8e7d96616d23bcf611b00e0b80386c73e57a9be93e70a302df2b`，新 blob 为 `6115d0e2793cc0a7037749c9e87e5f4eca3535bc`。
+
+错误类别 `implicit new certification`、scope 非空要求、proof/source 状态集合、依赖闭包与禁止 promotion 逻辑、来源字节检查和全部 13 个负控制的代码不变。兼容项要求显式完整前缀，不默许任意缺乏限定的 record；它只允许据实表达“已有推导与审阅，准备发布”，没有把解析证明正确性或远端 publication 交给字符串认证。
+
+三个新增 records 现在均以 `written derivation prepared for publication;` 开头；旧 70 records 全对象不变。status 的三条当前状态同步为 prepared，handoff §7 说明修复原因，机器 handoff 绑定 checker 前后 SHA-256，publication 对象为 `prepared_not_published`。实际发布成功后再另记真实观察与状态，是后续 receipt 的任务，不在此内容负载预先声称完成。
+
+## 8. 数学整合中最易越界的条件
+
+以下边界已逐处与最终 ENTRY、plan、frontier、handoff 和完整审稿核对：
+
+- **原始法与 finite endpoint。** 域在查询前由固定物理 marks 指定；硬切一次固定有限 B，并先完成固定源／有限支持的临界 passage，再取硬切端点。零 queried odd activity 等价于两个 exposed physical cores 分别留在两个不交域，不等价于全部未读 parity support 被困。重复 marks、queried zeros 和 early balancing 留在原 law 中。
+- **原始源权抵消。** 先把条件 tuple 的两个相关分母乘回原始权重 `w_a w_b w_c w_d G(a,b)G(c,d)/V_w^2`，再上界 partner 在补域的全部源和为至多 V_w。没有 collision／deficit 分母替换、没有 record 后选择的有利模型、没有省略 family 熵。固定有限域结果完成后才用非负 Tonelli 求和，不假定增长域族上的统一 likelihood 常数。
+- **精确核心事件。** Schur family 结论要求核心顶点集自身等于某一族成员 S，即 `A_- in F_ab` 且 unjoined。若只知道 `A_- subset S`，partner 可能进入 S；必须另外保证 partner 避开 S 或另付 near 成本。当前 route 和 frontier 的补句保留了这一点。
+- **路径和全实尺度。** TG39–TG41 中 ambient induced graph 本身是路径，物理源为该路径两端，重复源只给单点；有 chord 或较大核心仅含该路径不在事件内。小逆向步比例等价于 `n <= 16 |a-b|_1/15`；counting 可以放宽到更多 walks 作为上计数，restricted correlation 的 t^n 仍仅用于实际 induced path。由 t<13/50 和已支付 entropy 的 lambda<1 得有限 kernel 常数。Gaussian 自相关的固定平移极限与 susceptibility 发散提供全部实 L 的 V_L/||w_L||_2^2 发散，不需 small-defect 或 regular-scale 假设。
+- **正宽 tube。** TG12–TG26 的共同 regular class、相应 small-defect 前提、预先规定候选族的 entropy 及单核心成本 delta/(p_0 p^(9r)) 均保留。9r 是原图距离而非残图 surviving 距离；near 事件统一收纳不安全族成员，成本只付一次。此结果没有被混入上项不带 small-defect 的全实尺度结论。
+- **实际残图传输。** RG 始终使用同一 actual H_alpha；p=tanh(beta_c)^2=t^2。Surviving-path 下界的 t^(8r) 来自每侧 q 的 t^(2r)、跨协方差 t^(4r) 再平方，方差控制没有额外 t 损失。随机 mask 逐点由原 w 支配，故原 RC 的非负 entrywise loss 可以按记录使用。K_r 预算保留 s_2 与 q_near，粗下界是舍去非负 near 项所得推论，未再称等价。
+- **容量／预测与原始缺口。** RG12 只在共同 regular class 上给固定半径联合邻域体积均值的上预算。没有 K_r 正原始均值，没有把固定半径正体积密度当成正容量必要条件。RG14 的 O(L^-8) 是指定 twice-GKS **下证书数值的上界**，不是真正 r_+、最优传输相关或完整预测的上界。排除已证可和的细路径类不覆盖任意低容量核心，更不支付同一 H 的协方差保留。
+
+因此原始固定幂／固定振幅、无子列的全场与全混合矩极限、非高斯正幅度、完整 OS conjunction 和完整 Möbius 共形层级均未被本批冒称解决。unit 编号与所有单位平等的证据原则保留。
+
+## 9. 结构核查的实际含义与发布边界
+
+根已执行并保存的 `p20-content-consistency.json` 为 passed，其最终字节绑定见 §2。本代理读取该实际报告，复核其与机器 handoff 深度相同，并独立执行了全本地叶字节比较、五 source 逆变换、旧对象保全及 status／CATALOG 的纯渲染相等性；没有重新运行完整 checker main、负控制或任何数学枚举。
+
+报告记录 1,025 indexed files、2,402 local Markdown links、428 materialized Markdown files、480 blob pins、485 dependency paths、73 current records、165 claims、57 foundational sources、408 declared dependency edges、595 declared path references，以及 10 组／46 个 recovery members。原 13 个负控制均记录通过。其范围句明确只验证声明元数据、已物化链接、来源 pin 和精确 recovery bytes，不认证解析证明或未声明依赖的完整性。
+
+当前内容的真实边界是“prepared”。本报告没有观察或确认后续 content commit／receipt commit，也未对将来选择的 publication parent、全部 outside-prefix 条目、main ref 结果或最终逐文件远端读回出具结论。根在本次审阅期间可能独立准备未挂接 Git 对象；这不使正文自动成为已发布成果，也不改变本报告所绑定的本地内容身份。任何后续叶内容变动均需要以新的 manifest／实际回执明确记录，不能自动沿用本报告对旧字节的结论。
+
+## 10. 完整 25 叶身份
+
+下表完整列出最终清单的每一个变更叶。每行的当前 bytes／LF、Git blob、SHA-256 均由本代理重新计算；对应旧 blob 值已逐一与 ed9e6079 基线校验，完整 `old_sha` 留在所绑定 manifest 和 `p20-integration-byte-observed.json`。所有路径均相对于本 unit；没有省略的变更叶。
+
+| 路径（相对于本 unit） | 状态 | bytes / LF | Git blob | SHA-256 |
+| --- | --- | ---: | --- | --- |
+| `CATALOG.md` | 既有修改 | 98276 / 1078 | `e92f5ecc1521498a608b30e2aa9fb57a97a2bca6` | `1fa638b452db7443c57a481f7f44676ac6e1e5246662b774b44f230ba9b7f216` |
+| `ENTRY.md` | 既有修改 | 38108 / 133 | `9d5bfb17c6dc71db8829b33f34f354f099f31362` | `477f03ec162fb21f97c3d92e482152b55e0760d0f503853696b90120c5f0cd6a` |
+| `checks/check_research_consistency.py` | 既有修改 | 19785 / 377 | `6115d0e2793cc0a7037749c9e87e5f4eca3535bc` | `bc86684c38fd8e7d96616d23bcf611b00e0b80386c73e57a9be93e70a302df2b` |
+| `input/peer-audits/p20-frontier-scope-review.md.txt` | 新增 | 4643 / 33 | `772d28c2a8501e9a288396afe27e24dc63469e49` | `cbd3194cb5fede36d915958c2694782823504937984721a44ecf1cb8203c07f6` |
+| `input/peer-audits/p20-peer-delta-review.md.txt` | 新增 | 31584 / 258 | `7d19ee1346f17fdb88626f1a6b4d954d57cca430` | `7e23ef47781220c09616e474f50d13f6c6f6a97afcd2e80c97e33a4184460b39` |
+| `input/peer-audits/p20-peer-source-identity.json` | 新增 | 11500 / 229 | `4e29e16903801b9c3550cc61cb68b846553f8195` | `3404a62292f5148f71fba19e776a64cc88d4cc31d51b4a1ca6342632e79506e5` |
+| `input/peer-audits/p20-smooth-bulk-allocation-historical.md.txt` | 新增 | 15461 / 323 | `48198d0e86364ef8c23ef8ec5c84163752fdbd06` | `c2a902a6cc4d14651d777945bcb6af95baf6c838b79f14f1d20c6f6fb12a6371` |
+| `input/peer-audits/p20-thermal-cross-review.md.txt` | 新增 | 12697 / 88 | `9d6016358b6a68546786229d79f1b1f70b0e2082` | `290c9f820eaa96e96ad64281df6aa9ee1b7c24efbe6cfcfbab05b5c4846ad6ee` |
+| `input/research-plan.json` | 既有修改 | 288588 / 4367 | `a9ee8f9d338ddf270582d8652482bebfab3f310f` | `d18e3db6f291187b63c041cca5ef7b27be0be02a6201ae40c9a10e98f70e6212` |
+| `input/sources/defect-047b-scope-audit.json` | 既有修改 | 12785 / 157 | `ebe797761f5ccec7a04fac389e2aab4e8fc995c1` | `55ed59eabcc55aff0767fa8250be1b6c0fff710287d671513276a9114a95c4af` |
+| `input/sources/frontier-p20-incremental-intake.json` | 新增 | 6070 / 88 | `b6fe521c4771053fc86c1ae3fea1d888c07dec8d` | `1271ed6c5fbae6eda80bc45b66483fae9e80d82d2a36402281160ac99f6a8feb` |
+| `input/sources/ns-residual-positive-transport.json` | 新增 | 7344 / 104 | `257b5ad43fe76a67bc2955b6a2413adf50b2070b` | `643fdd90c45f589cd1b71455d1687d529939e4994f0844eee2e0ddca3c18ccf2` |
+| `input/sources/ns-source-domain-confinement.json` | 新增 | 10936 / 151 | `8c44d80154248af462690cb909bd161e02065a1b` | `4cc007080b8fab2540875c7819c46775f792e2955c3c14f610e67daa24f2a46a` |
+| `input/sources/ordinary-fold-all-pair-transport.json` | 既有修改 | 5582 / 75 | `74752e0dec85f4ae418b89a6a2ca2e18d31ba61f` | `d23b03c2d3c1d912c94103f4f99afb0bcdd3a7bbf0e5b8e364cadf3bc5a1d564` |
+| `input/sources/ordinary-fold-conditional-resampling.json` | 既有修改 | 5714 / 71 | `58003954af56ff1c7d89192f47c44158e824b24b` | `f13cdad0193754e2a96e516e2e05992bcd385fd961334c02bbf0f79f641ebf81` |
+| `input/sources/ordinary-fold-connector-defect-interface.json` | 既有修改 | 7142 / 100 | `4837cfeb7946aec06a3f5b8a85bfaf050feb7b30` | `cbe95be65852dc3ade13b476a55d651515335bbfaa388c951ae76fc029329724` |
+| `input/sources/ordinary-fold-mesoscopic-source-separation.json` | 既有修改 | 5992 / 87 | `cc4b1d5f2f14ebd5508a4cd982384039abf6cafb` | `1b8bdaa5d7ebf60dff6a5b660ebf011681e117f20fc2566dd07bc6ab25be3028` |
+| `output/ns-source-geometry-2026-10-08.json` | 新增 | 10109 / 257 | `c902160ee08325443f802966578cce8aaf7e7841` | `d528f54ced6e2ac24384e65da38ddcd6354e006e1c8478eebab7d7964cc9e769` |
+| `output/ns-source-geometry-2026-10-08.md` | 新增 | 9961 / 107 | `930a5a9f23fe2a73b3399267c4b6e8f0dbe786fc` | `ceaef574f6eb91a42fda45c7c16aca5ee79e9ea7ce44b2980d87a01fed195173` |
+| `output/status.md` | 既有修改 | 70854 / 550 | `82a23b10f3bbeb47f1af571ed3aa6741cc4cea68` | `b10419d354ed46a5829f9ab0708fec6b24ee86b2ccba6207c11e69bbc7c8db42` |
+| `work/continuation-frontier-p20-2026-10-08.md` | 新增 | 11165 / 109 | `9316682e6277eb7713ca8a45b3d560afc5520db5` | `460922679cf11575424515709bd7e3333457ea99957bced3caf2e95a75bfa5d7` |
+| `work/ns-residual-positive-transport.md` | 新增 | 10195 / 184 | `18dcc254760a85db5335af57aa354270f71bbacb` | `86f2d4b598495966f53b55d72d7ec5dda6f1efc34bfd24d5986d993b968b0866` |
+| `work/ns-source-domain-confinement.md` | 新增 | 39909 / 617 | `8e11821da312ec769b81120adc03cb5ca331626a` | `3e00e0f2b9026c7145d1946e0f095a1ae3b69f7c2a329bb10b1e4e215054b5a8` |
+| `work/review-ns-residual-positive-transport.md` | 新增 | 24504 / 363 | `229e932994ba3fc71ac39d1de49582dc6318bb1d` | `e17d814c33b85b995be024f292369d10925a3963569df7800118d5ba961df27f` |
+| `work/review-ns-source-domain-confinement.md` | 新增 | 39932 / 399 | `50ad13c8ba36d23dd49fc36ac4f6f73291710917` | `88d5ffa1596f182c6ce0e666b2d5c77dca1e959c02cf77f4cc4149243b6453bb` |
+
+**审阅在此冻结。** 结论为最终 25 叶准备内容的范围、对象保全、实际历史来源定位及字节一致性通过；没有未付原始 NS 正均值或未来远端发布的认证。
