@@ -1,0 +1,32 @@
+{
+  "status": "passed",
+  "arithmetic": "integer/Fraction, no floating point",
+  "a": "1/4",
+  "b": ["1/3", "-2/5", "1/7"],
+  "finite_geometry": {
+    "chord_pairs": 28,
+    "group_compositions": 8,
+    "triangle_scales": 24
+  },
+  "local_series": {
+    "formal_order": 4,
+    "axis_edges": 24,
+    "simple_eta_second_derivative": "1607/264600",
+    "corrected_eta_fourth_derivative": "-2582449/11668860000"
+  },
+  "polynomial": {
+    "monomials_of_degree_at_most_3": 20,
+    "evaluations": 160
+  },
+  "finite_gibbs": {
+    "vertices": 8,
+    "edges": 12,
+    "spin_configurations": 256,
+    "base_beta": "(log 2)/2, not beta_c",
+    "energy_variance": "4352/225",
+    "simple_energy_second_derivative": "874208/7441875",
+    "corrected_energy_first_three_derivatives": ["0", "0", "0"],
+    "corrected_energy_fourth_derivative": "-351213064/82046671875"
+  },
+  "scope": "finite algebra only; no critical scaling or Ward-defect estimate"
+}
