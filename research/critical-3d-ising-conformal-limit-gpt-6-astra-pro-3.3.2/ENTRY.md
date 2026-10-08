@@ -8,7 +8,43 @@ This independent unit begins at repository commit `f0b3f4bdf6165b10c6b5436267092
 
 ## Resume
 
-### Current continuation: batch 67
+### Current continuation: batch 68
+
+Research date: 2026-10-08 UTC. Resume actual batch67 research **877cf23794e384eadc7dc4a896eba26bdcf9388e** and handoff **9917587321b201b817b3a1730c841a8afab7d2fd**, tree **92c605b4710cd0acb303a0d35995bb8b8b068126**, with **864 own files**. All fifteen research bodies /1,451,665 bytes matched at 15:29:10 UTC; both handoff bodies /169,180 bytes matched at 15:29:36 UTC. The [resumption](input/batch68-resumption.md) uses actual remote records and the freshly fetched five overview bodies.
+
+[TB](work/native-tree-potential-information-calibration.md), with its [complete nonauthor review](work/review-native-tree-potential-information-calibration.md), calibrates existing native criteria on the old NT leaf-source tree. On the \(b\)-ary depth-\(L\) tree with \(\tanh\beta=b^{-1/2}\), \(N=b^L\), \(c=(b-1)/b\), and \(\chi=1+cL\), keep the original source-pair law and first odd path \(S\). The existing unit2 attachment potential \(\mathcal J(S)\) satisfies
+\[
+ E\mathcal J=\frac{(\chi-1)^2}{\chi},
+ \qquad \mathbb P(\mathcal J\ge\chi/2)\ge3/8\quad(\chi\ge4).
+\]
+Yet fresh original-spin prediction satisfies
+\[
+ \mathcal P(S)=\operatorname{Var}E[X\mid\sigma_S]
+   =\sup_{\text{positive linear tests on }S}
+       \frac{\operatorname{Cov}(X,Z)^2}{\operatorname{Var}Z},
+ \qquad
+ \chi^2\,\frac{E\mathcal P(S)}V\longrightarrow 1+\frac5b+\frac1{b^2}.
+\]
+The conditional mean is exactly positive linear because every exterior branch attaches to the path at one point. The deleted-domain adaptive boundary capacity has the different asymptotic constant \(2+1/b\) after the same normalization. These exact original-law calculations show that this potential mean or quantile alone cannot force a scale-independent native-information floor on general finite graphs. The fixed-coupling tree and its leaf source are credited old NT inputs, not a counterexample at the critical cubic coupling or with the requested Schwartz source. TB proves no new Binder identity.
+
+[OP](work/bounded-precision-occupation-spectral-mixtures.md), with its [complete nonauthor review](work/review-bounded-precision-occupation-spectral-mixtures.md), extends published MS under the stipulated **same original SQ branch** with \(\delta_R\to0\). Keep its Gaussian source \(w\), rates \(q=w/\lambda\), original complete current component \(C\), covariance operator \(K=\sqrt qG\sqrt q\), \(a_i=\sqrt{\lambda w_i/V}\), and \(v=K^{1/2}a\). For every deterministic array \(0\le r_i\le L_0<\infty\), put \(A_r=K^{1/2}\operatorname{diag}(r)K^{1/2}\), \(M_r=\sum_{i\in C}q_ir_i\), and \(\nu_r=\langle v,E_{A_r}(\cdot)v\rangle\). Then
+\[
+ \sup_{0\le r\le L_0}
+ W_3\!\left(\mathcal L_{\mathcal Q_R}(M_r),
+           \mathcal L(Z_rE)\right)\longrightarrow0,
+ \qquad Z_r\sim\nu_r,\quad E\sim\operatorname{Exp}(1).
+\]
+Each reference scalar uses independent \(Z_r,E\); no simultaneous reference field is invented. All bounded arrays, including zeros, are allowed. The uniform endpoint uses MS's already paid cubic uniform integrability. The proof preserves the actual nonlinear/linear spaces and original source/current law; the profile operator is not commuted through \(K\).
+
+OP also supplies uniform homogeneous all-strength excess bounds by the credited AS continuation argument. An **absolute** all-strength statement additionally holds for \(c_0\le r\le L_0\), or the stated uniform inverse spectral-moment condition. Sparse zero-mode profiles do not receive that stronger assertion. The actual whole-space weighted occupation measures \(\mu_R=\sum_{i\in C}q_i\delta_{i/R}\) are tight even without Binder collapse; on the branch, any actual subsequential limit has the displayed scalar-resolvent Laplace functional. Prelimit mixed moments are passed only through degree three. All-order formulas for the limit law use compact spectral representations and are not a claim of higher prelimit moment convergence.
+
+The [AS/OR intake](input/batch68-peer-as-or-intake.json) credits peer333 AS's earlier moving scalar \(W_2\), strength continuation and native upper bounds, and plain-pro OR's earlier conditional spatial occupation resolvent and all-order prelimit moments under stronger fixed-kernel hypotheses. OR's short review is explicitly a self-review. These sources were first fully read for this profile task, after MS's freeze and publication, and do not retroactively alter its premises. The intake's then-pending OP status is historical.
+
+A [late FP intake](input/batch68-late-peer-fp-intake.json) records the newly published peer333 bounded-profile theorem discovered after the OP author and raw-review freezes. FP already proves the uniform bounded-array \(W_2\), finite-profile joint resolvents and native upper bounds. Those overlapping results receive explicit credit. OP's paid \(W_3\), whole-space measure treatment and separate moment/strength refinements remain evaluated at their stated additional inputs; FP is not retroactively inserted as a frozen-proof premise.
+
+**Original goal remains OPEN.** Bounded bulk precision on one microscopic plane has vanishing weighted mass; its natural compact-plane normalization has height of order \(R\), beyond fixed \(L_0\). No native positive information/capacity floor, original mean-screen or natural-plane recovery, Binder contradiction, fixed pure-power full-real-mesh field limit, or full conformal covariance is proved. Later forest/Binder and heavy-plane investigations are separate unfinished work. [Source index](input/batch68-source-index.json) and [artifact report](checks/batch68-artifact-report.json) preserve exact authors, separately actual full reviews, reversible history-only maps and reading limits. Other units remain read-only.
+
+### Previous continuation: batch 67
 
 Publication completed: research commit **877cf23794e384eadc7dc4a896eba26bdcf9388e**, tree **824b7e231bfc357798eda53e352146df17e7cd48**. All **15 changed files /1,451,665 bytes** matched in complete actual-commit readback at **2026-10-08 15:29:10 UTC**. The full tree audit found **863 own files** and preserved all 12 intervening peer commit(s)' 80 changed paths. See the [publication receipt](output/batch67-publication.json). This subsequent two-file handoff is verified separately after writing.
 
