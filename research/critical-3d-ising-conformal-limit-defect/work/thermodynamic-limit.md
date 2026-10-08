@@ -189,6 +189,8 @@ For a proof that also displays uniformity, fix \(A\subset U\). Once the coupling
 
 Choose \(U\) large to make this arbitrarily small, then choose \(n\) large enough for local agreement. The same proof applies to free or prescribed-boundary finite-volume approximants with locally stabilizing couplings and domains exhausting the lattice. Thus finite approximations to an infinite sheet converge whenever their signed edge pattern stabilizes locally. No control of a rescaled sheet as \(a\downarrow0\) follows from (13).
 
+The later [growing-observation comparison](cylinder-observation-transfer.md) uses the simultaneous coupling above to bound Hamming transport by \(\sum_{x\in A}m_U^+(x)\). Marginal finite energy then gives the stronger entropy estimate \(D(P_A\Vert Q_A)+D(Q_A\Vert P_A)\le24\beta_c\sum_{x\in A}m_U^+(x)\) for locally agreeing specifications. Combined with the finite-cylinder scalar fidelity bound, it supplies an explicit growing-interior-observation continuity theorem for the actual infinite softened line. The buffer and shrinking parameter difference remain part of that statement.
+
 ## Gauge covariance and local deformation
 
 Let \(g:\mathbb Z^3\to\{\pm1\}\) be any fixed function, with no finite-support assumption, and put
