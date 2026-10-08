@@ -8,6 +8,17 @@
 
 [第二阶段报告](output/continuation-phase2-2026-10-07.md)固定第10–27批的主要证明、原始缺口和后续方向；[精确发布清单](output/continuation-publication-phase2-2026-10-07.json)保存18批、113文件版本的commit／tree／hash。九份完整来源及失败路线按[读取清单](input/continuation-source-manifest-phase2.json)归档，包含同期AL、WC、18cf/fb548最新erasure接口；[两条既有Forum回复](input/forum-2026-10-07-observation.json)保存实际正文与回读。其他peer仅入口／仅tree清单的范围单独注明。该历史记录截止CR；其后已通过的BL与PS见下一节，其他未审candidate仍不并入已完成结论。
 
+## 最新硬观测界面：原条件似然与严格次模性反例
+
+第58批采用 [CL条件current似然](work/conditional-current-likelihood-and-erasure-budget.md)及[完整独审](work/review-conditional-current-likelihood-and-erasure-budget.md)、[ST四点反例](work/star-prediction-nonsubmodularity.md)及[完整独审](work/review-star-prediction-nonsubmodularity.md)。正系数目标的原 pair-source 加 vacuum 分量律 \(Q_Z\) 下，完整 erasure 的 hard gap 满足
+\[
+\Delta_E/V_Z\le E_{Q_Z}[\mathbf1_{\{C\cap I\ne\varnothing\}}\eta_C\Xi_C],
+\qquad \Xi_C=1+\chi^2(\mathsf P_C^{\rm del}\Vert\mathsf P_C).
+\]
+精确恒等式另有负的条件似然增量平方；多点 hard 背景的 likelihood 方差仍需实际支付。有限固定耦合梳形图可使单分量相对似然指数增长，即使是诱导格点图、所有边都取 \(\beta_c\)，也只否定该有限图族上的单分量常数估计。
+
+原零场四点 star 给平均预测能量的严格次模缺陷 \(141151/19203800>0\)，排除普遍次模性的强捷径；同例实际增益 \(361/12040<7/16\) 仍符合较弱原 current 命中比较。完整16态有理[校准证书](checks/conditional-likelihood-star/README.md)已存，无 current 截断。两份稿都未证明/否定实际无限临界态的恢复，CL8?/9?/18符号与原非高斯共形目标仍开放。[来源角色与极限顺序](input/conditional-likelihood-source-audit.md)、[冻结原文](input/conditional-likelihood-intake/frozen-manuscripts.json)、[第57批回执](input/publication-batch57.json)。
+
 ## 最新实际探索分位：成本、残余分量数与局部总奇边
 
 第57批采用 [AQ](work/adaptive-bubble-quantiles-and-local-total-parity.md)及[完整非作者审稿](work/review-adaptive-bubble-quantiles-and-local-total-parity.md)。原四源碰撞条件律的 CK 扩充保留实体标记与整个总 current；在真实残余补域中逐一探索，得到

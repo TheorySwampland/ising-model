@@ -2,7 +2,18 @@
 
 第一阶段固定接续记录：[九个已发布批次与原始开放前沿](continuation-2026-10-07.md)；[逐批实际父提交、完整树核验和文件哈希](continuation-publication-2026-10-07.json)。[272d7a69 来源核查](../input/concurrent-refresh-272d7a69.md)和 [52d694c8 新批次核查](../input/concurrent-refresh-52d694c8.md)保留各自固定时间的来源及缺口。后续最新结果置于本页前端；以下历史状态与较旧待办以明确的后继证明为准。
 
-更新：2026-10-08 UTC，第57批AQ与完整非作者审稿已采用：原碰撞条件律中实际成本、局部总奇边、总质量有共同χ_R分位窗，不同残余分量数有√χ_R下界；全空间单根bubble与完整记录极限均保持原源律。未证统一二阶预算、取消条件后的δ_R、单色native/完整hard恢复、Gaussian/erasure共同hard尾零或固定纯幂全网格全部矩与完整SCT。**原始联合问题尚未解决。** [来源](../input/adaptive-bubble-quantile-source-audit.md)、[第56批发布](../input/publication-batch56.json)。
+更新：2026-10-08 UTC，第58批CL/ST及各自完整非作者审稿已采用：原条件似然martingale与完整erasure预算明确保留χ²因子和负余项；有限梳形图排除单分量常数预算，四点严格正缺陷排除普遍预测次模性。较弱原current命中上界CL8?/9?、CL18指定子和符号与实际无限临界恢复仍开放。AQ/LQ条件正分位不取消δ_R；统一二阶预算、共同hard尾零、固定纯幂全网格全部矩与完整SCT未证。**原始联合问题尚未解决。** [来源](../input/conditional-likelihood-source-audit.md)、[第57批发布](../input/publication-batch57.json)。
+
+## 最新硬观测界面：原条件似然与严格次模性反例
+
+第58批采用 [CL条件current似然](../work/conditional-current-likelihood-and-erasure-budget.md)及[完整独审](../work/review-conditional-current-likelihood-and-erasure-budget.md)、[ST四点反例](../work/star-prediction-nonsubmodularity.md)及[完整独审](../work/review-star-prediction-nonsubmodularity.md)。正系数目标的原 pair-source 加 vacuum 分量律 \(Q_Z\) 下，完整 erasure 的 hard gap 满足
+\[
+\Delta_E/V_Z\le E_{Q_Z}[\mathbf1_{\{C\cap I\ne\varnothing\}}\eta_C\Xi_C],
+\qquad \Xi_C=1+\chi^2(\mathsf P_C^{\rm del}\Vert\mathsf P_C).
+\]
+精确恒等式另有负的条件似然增量平方；多点 hard 背景的 likelihood 方差仍需实际支付。有限固定耦合梳形图可使单分量相对似然指数增长，即使是诱导格点图、所有边都取 \(\beta_c\)，也只否定该有限图族上的单分量常数估计。
+
+原零场四点 star 给平均预测能量的严格次模缺陷 \(141151/19203800>0\)，排除普遍次模性的强捷径；同例实际增益 \(361/12040<7/16\) 仍符合较弱原 current 命中比较。完整16态有理[校准证书](../checks/conditional-likelihood-star/README.md)已存，无 current 截断。两份稿都未证明/否定实际无限临界态的恢复，CL8?/9?/18符号与原非高斯共形目标仍开放。[来源角色与极限顺序](../input/conditional-likelihood-source-audit.md)、[冻结原文](../input/conditional-likelihood-intake/frozen-manuscripts.json)、[第57批回执](../input/publication-batch57.json)。
 
 ## 最新实际探索分位：成本、残余分量数与局部总奇边
 
