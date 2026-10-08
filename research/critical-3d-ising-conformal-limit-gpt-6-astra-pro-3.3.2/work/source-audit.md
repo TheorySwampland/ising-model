@@ -2,6 +2,18 @@
 
 Audit date: 2026-10-06. Repository snapshot: **f0b3f4bdf6165b10c6b543626709258e0f2dc13d**. Existing research units were read only. This report is an input audit, not a certification of every inherited proof or a solution of the original problem.
 
+## Batch56 source audit: direct affine counting and a scoped original-law criterion
+
+The [AF manuscript](affine-native-component-block-penalties.md) has a [complete non-author review](review-affine-native-component-block-penalties.md). Branch_energy_audit authored the block/cactus development; root supplied the substantive single-block ladder and direction; occupied_proof_review reconstructed the full AF proof independently. Its earlier PQ/CF authorship is disclosed and is not an additional independent review of those inputs.
+
+Actual raw7a70077b9bc365489fbff6ecc288157916fcd1ac:32209B/279LF,SHA-256 b14bc2c45c42085676dd65adfe253cd5f05796f7a33d126dc3e6374c21d83272. Actual canonicalf7bbb2df5a3564f5a1886cceb7c6ca329ee80406:33221B/279LF,SHA-256 1f748c118eb5a8a69d50cfb95251c39a7d9ccbda5bddf84b0f41a7431cefa7dd. Actual map2323f54d74e4943688892ef0a281a4567de7d791:7593B/80LF,SHA-256 50ea5b502368000db55426f63829b89370d983e7a1d65fa4511f823b9b937d8d. Both were fully read back at10:02:56 UTC.
+
+Actual final review64de140689ad90e369fa398e1b359ff540f82141:40250B/174LF,SHA-256 eacd21cd9f8a6f7efbe86cf0b80ab93fbc2a43a148b45688446c24b66c9950d9, fully read back at10:05:21 UTC. Its unchanged34465B/149LF raw prefix was separately saved/read as actual1f74d191add49ea4cea1da5ec64d46089a8e0acf at10:00:36 UTC. The [source index](../input/batch56-source-index.json) contains full raw, binding map and exact actual-prefix strings, with every digest and actual reading boundary. Two history/navigation additions preserve all22 mathematical displays and all other proof text.
+
+The author snapshot was73e17fa1bc2d211a5d5a35b440dbb3152821391b, with a full untruncated4075-entry tree. Its ledger distinguishes complete saturation/Laplace/flow/corridor/NR/duplex comparison bodies from the bounded CF section and three partial keyword screens. The reviewer freshly read complete PQ279, saturation179, Laplace254, NR351 and corridors197, not every source in the author's larger table. Root has not newly read all those source bodies and does not convert either ledger into its own whole-ancestry audit.
+
+The standard equal-affine-fiber count, cycle-space fact and previous local-loop warnings are credited. Unit2's native Laplace attenuation criterion remains unproved at the needed inverse-susceptibility dose; saturation uses an independent background; NR controls a two-odd-graph union under its specified accepted law. None is a first-native lower theorem in the present original \(Q_f\). The direct finite AF proof and the retained PQ critical-law/second-moment premises have these explicit scopes. No literature-wide novelty claim or new external-primary proof review is made.
+
 ## Batch55 source audit: adopted OS/PO, separately reviewed consequences and bounded normalizer check
 
 The [OSPO proof](spatial-collision-occupation-and-mean-collapse.md) has a [complete non-author review](review-spatial-collision-occupation-and-mean-collapse.md). Branch_energy_audit and this unit's root retain their own CK/VC/SMV/JW/PB contributor roles. Frontier_intake independently reconstructed every OSPO numbered and unnumbered conclusion; its earlier roles remain disclosed rather than counted as extra independent votes.

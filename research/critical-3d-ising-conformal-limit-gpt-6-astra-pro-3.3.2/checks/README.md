@@ -1,5 +1,17 @@
 # Reproducible finite mathematical checks
 
+## Batch56: exact affine fibers, both obstructions and the remaining mean criterion
+
+The [AF proof](../work/affine-native-component-block-penalties.md) and [complete non-author review](../work/review-affine-native-component-block-penalties.md) retain all22 displays and tagsAF1--AF20. Two exact provenance/history additions at raw lines3,279 give complete forward/inverse equality; all other text is unchanged.
+
+Actual raw7a70077b9bc365489fbff6ecc288157916fcd1ac:32209B/279LF; canonicalf7bbb2df5a3564f5a1886cceb7c6ca329ee80406:33221B/279LF; map2323f54d74e4943688892ef0a281a4567de7d791:7593B/80LF; final review64de140689ad90e369fa398e1b359ff540f82141:40250B/174LF. Its34465B/149LF prefix IS an actual separately preserved object,1f74d191add49ea4cea1da5ec64d46089a8e0acf; it is not an unsaved prefix identity.
+
+The complete non-author review reconstructs the original \(V_fZ_0^2\) normalizer; equal edge parity allocation sums; full positive EDGE-support conditioning; total-count independence; the second parity's exact symmetric-difference coupling; local source boundaries; and within-block connectivity composition. It checks both integer-weight constructions, the distinct/repeated-mark variants, Gaussian fiber bounds and the positive fixed-record outer-box passage.
+
+The ladder allocation count before factorial division is \(2^{2L}\), leaving \(2^L\) after its \(L\) factors of \(2!\). Its entire support is one biconnected block, so merely bounding the number of articulation blocks does not control its local penalty. The conditional expectation and native mean/quantile/low-penalty criterion are checked under the retained original pair-law second moment. No annealed lower estimate is inserted.
+
+The author's source ledger and the reviewer's narrower fresh reading set remain separate. Root's whole raw and final-review reading is contributor-side; it supplied the ladder construction. No numerical enumeration, simulation, current truncation or new primary-paper audit was used. Actual publication and later handoff are verified after writing.
+
 ## Batch55: complete local-window and random-measure review
 
 The [OSPO proof](../work/spatial-collision-occupation-and-mean-collapse.md) and [complete non-author review](../work/review-spatial-collision-occupation-and-mean-collapse.md) retain all13 display blocks/IN1--IN13 and all unnumbered mathematics. Five exact title/provenance/history replacements at raw lines1,3,133,191,193 give full forward and inverse string equality.

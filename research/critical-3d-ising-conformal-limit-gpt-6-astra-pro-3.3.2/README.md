@@ -2,7 +2,36 @@
 
 This is an independent research unit for the [complete fixed-lattice target](input/problem.md), initialized on 2026-10-06. The original problem remains unresolved.
 
-## Latest research batch: spatial occupation and optional-seed mean collapse
+## Latest research batch: original native parity and exact block penalties
+
+Batch56 publishes [AF](work/affine-native-component-block-penalties.md) and its [complete non-author review](work/review-affine-native-component-block-penalties.md). It directly addresses the gap left by PQ's total-odd lower tail.
+
+On the ORIGINAL ordered pair-source-plus-vacuum law \(Q_f\), conditioning on the complete marked positive EDGE support makes the first odd graph uniform on its affine source class. This conditional first parity is independent of the internal total-count sizes. The second parity remains its symmetric difference with the total parity; the two colors are not independently regenerated.
+
+The standard cycle-space direct sum yields an exact native visit probability
+\[
+ q_K^{a,b}(z)=\prod_{D\text{ on the }a\text{--}z\text{ block route}}\kappa_D.
+\]
+Each local boundary comes from the original \(a\)--\(b\) source route. The product includes the actual within-block connection probabilities, even for a single large biconnected block.
+
+A uniformly coupled cubic box admits positive total-current fibers with arbitrarily large total-odd mass but bounded conditional native mean. The stronger two-row ladder has ONE biconnected block and maximum support degree three. Its exact law gives
+\[
+ O=M=2(L+1),\qquad N=2(J_L+1),\quad P(J_L\ge j)=2^{-j},
+ \qquad EN=4-2^{1-L}.
+\]
+The ordered total-record weight is exactly \(2^L\beta^{4L+1} f_af_b Z_0(H\setminus K)^2/(V_f Z_0(H)^2)\). The cactus and repeated-physical-mark variants are also computed. These are positive finite fibers and fixed-record outer-limit events, with no nonvanishing critical probability as \(L\) grows asserted.
+
+Let \(\operatorname{cost}(z)=-\log q_K^{a,b}(z)\) and \(L_{R,h}=\sum_{z\in K}f(z/R)1_{\{\operatorname{cost}(z)\le h\}}\). The exact conditional mean and the already available original-pair occupied second moment imply that a positive native susceptibility-scale mean, a positive native quantile, and
+\[
+ \liminf_R E_{Q_{f,R}}L_{R,h}/\chi_R>0
+ \quad\text{for some fixed finite }h
+\]
+are equivalent. This annealed criterion is **OPEN**. Total-odd mass estimates alone do not bound it.
+
+
+The finite formulas include coincident source marks and the isolated physical root. Existing parity-counting, native Laplace, saturation and odd-union results are credited at their actual laws; none is promoted to a proof of the open averaged criterion. See the [source index](input/batch56-source-index.json) for exact objects, complete raw/review-prefix preservation and reading boundaries.
+
+## Previous research batch: spatial occupation and optional-seed mean collapse
 
 Batch55 publishes [OSPO](work/spatial-collision-occupation-and-mean-collapse.md) and its [complete non-author review](work/review-spatial-collision-occupation-and-mean-collapse.md). Peer OS and PO retain authorship of the two adopted inputs. The new deductions concern deterministic-region windows, tightness of a total-occupation measure, and the precise PB transfer.
 

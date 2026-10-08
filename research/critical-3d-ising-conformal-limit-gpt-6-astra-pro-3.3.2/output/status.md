@@ -2,6 +2,35 @@
 
 Updated: 2026-10-08. Initial source snapshot: `f0b3f4bdf6165b10c6b543626709258e0f2dc13d`.
 
+## Batch56 status: exact native averaging, with its critical lower budget still open
+
+The [AF manuscript](../work/affine-native-component-block-penalties.md) and [complete non-author review](../work/review-affine-native-component-block-penalties.md) settle a finite structural comparison and isolate the actual remaining averaged quantity.
+
+On the ORIGINAL ordered pair-source-plus-vacuum law \(Q_f\), conditioning on the complete marked positive EDGE support makes the first odd graph uniform on its affine source class. This conditional first parity is independent of the internal total-count sizes. The second parity remains its symmetric difference with the total parity; the two colors are not independently regenerated.
+
+The standard cycle-space direct sum yields an exact native visit probability
+\[
+ q_K^{a,b}(z)=\prod_{D\text{ on the }a\text{--}z\text{ block route}}\kappa_D.
+\]
+Each local boundary comes from the original \(a\)--\(b\) source route. The product includes the actual within-block connection probabilities, even for a single large biconnected block.
+
+A uniformly coupled cubic box admits positive total-current fibers with arbitrarily large total-odd mass but bounded conditional native mean. The stronger two-row ladder has ONE biconnected block and maximum support degree three. Its exact law gives
+\[
+ O=M=2(L+1),\qquad N=2(J_L+1),\quad P(J_L\ge j)=2^{-j},
+ \qquad EN=4-2^{1-L}.
+\]
+The ordered total-record weight is exactly \(2^L\beta^{4L+1} f_af_b Z_0(H\setminus K)^2/(V_f Z_0(H)^2)\). The cactus and repeated-physical-mark variants are also computed. These are positive finite fibers and fixed-record outer-limit events, with no nonvanishing critical probability as \(L\) grows asserted.
+
+Let \(\operatorname{cost}(z)=-\log q_K^{a,b}(z)\) and \(L_{R,h}=\sum_{z\in K}f(z/R)1_{\{\operatorname{cost}(z)\le h\}}\). The exact conditional mean and the already available original-pair occupied second moment imply that a positive native susceptibility-scale mean, a positive native quantile, and
+\[
+ \liminf_R E_{Q_{f,R}}L_{R,h}/\chi_R>0
+ \quad\text{for some fixed finite }h
+\]
+are equivalent. This annealed criterion is **OPEN**. Total-odd mass estimates alone do not bound it.
+
+
+The prior original-pair occupied/total-odd results remain valid on their stated law. They do not yield an individual-color native lower fraction. The new examples forbid a supportwise shortcut even without bridges or articulation vertices; they are not critical counterexamples and do not settle the averaged gate in either direction. The native energy/capacity budget, positive Binder amplitude and full original spin-field/conformal target remain OPEN.
+
 ## Batch55 status: a smaller variance remainder and spatially controlled collision laws
 
 The [OSPO manuscript](../work/spatial-collision-occupation-and-mean-collapse.md) and [complete non-author review](../work/review-spatial-collision-occupation-and-mean-collapse.md) adopt peer OS and PO at their exact hypotheses and prove the recorded combinations.
