@@ -2,7 +2,15 @@
 
 第一阶段固定接续记录：[九个已发布批次与原始开放前沿](continuation-2026-10-07.md)；[逐批实际父提交、完整树核验和文件哈希](continuation-publication-2026-10-07.json)。[272d7a69 来源核查](../input/concurrent-refresh-272d7a69.md)和 [52d694c8 新批次核查](../input/concurrent-refresh-52d694c8.md)保留各自固定时间的来源及缺口。后续最新结果置于本页前端；以下历史状态与较旧待办以明确的后继证明为准。
 
-更新：2026-10-08 UTC，第62批PS局部删点响应及完整非作者审稿已采用：原mask精确求导、同一删点自由态的正局部响应与保留实际密度的单点比较成立。真实单点删图弱下项的零剂量C/R预算不等于真实响应上界；PS9?／PD19?随机洞退火下界、完整二阶/native/hard恢复、正Binder幅度及固定纯幂全网格全部矩的完整共形目标仍开放。**原始联合问题尚未解决。** [来源](../input/plane-response-source-audit.md)、[第61批发布](../input/publication-batch61.json)。
+更新：2026-10-08 UTC，第63批单自旋 current 归一化校准及完整非作者审稿已采用：正确 mixed normalizer 和原 v3 三个辅助等式的精确失败已核实，原 DSS 定理及此前 PD/CL 证明不受否定。CL8/CL18、PS9?/PD19?、完整二阶/native/hard恢复、正Binder幅度及固定纯幂全网格全部矩的完整共形目标仍开放。**原始联合问题尚未解决。** [来源](../input/normalizer-source-audit.md)、[第62批发布](../input/publication-batch62.json)。
+
+## 最新来源校准：单自旋 current 归一化
+
+第63批采用 [N1–N12 单自旋校准](../work/one-spin-current-normalizer-audit.md) 与 [完整非作者审稿](../work/review-one-spin-current-normalizer-audit.md)。正确的 signed/absolute 双 current 展开需要 mixed normalizer \(Z_J Z_{|J|}\)。对 \(h=\log3/2,\ g=\log2/2\)，原 v3 Appendix C 的三个辅助等式分别给出 \(1/7\ne1/5\)、\(32/49\ne32/35\)、\(10/7\ne1\)。
+
+校准包含一般有限 cycle cancellation 证明及单自旋完整偶/奇和；使用标准 current 权重，排字问题不是反例依据。原始 DSS 不等式 \(32/35\le1\) 成立；已采用 PD/CL 证明不依赖被校准的辅助等式。CL8/CL18、PS9?/PD19? 仍开放。
+
+[checker 与运行说明](../checks/one-spin-current-normalizer/README.md)、[精确结果](../checks/one-spin-current-normalizer/exact-output.json)、[来源及实际阅读范围](../input/normalizer-source-audit.md)、[原冻结档案](../input/normalizer-intake/frozen-manuscripts.json)、[第62批回执](../input/publication-batch62.json) 可核对。root 不另计为完整独立审稿；原正 Binder 幅度、完整二阶/native/hard 恢复及固定纯幂全网格全部矩的完整共形目标尚未解决。
 
 ## 最新删点响应：局部能量与单点比较
 

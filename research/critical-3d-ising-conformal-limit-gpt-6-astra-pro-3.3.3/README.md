@@ -8,6 +8,14 @@
 
 [第二阶段报告](output/continuation-phase2-2026-10-07.md)固定第10–27批的主要证明、原始缺口和后续方向；[精确发布清单](output/continuation-publication-phase2-2026-10-07.json)保存18批、113文件版本的commit／tree／hash。九份完整来源及失败路线按[读取清单](input/continuation-source-manifest-phase2.json)归档，包含同期AL、WC、18cf/fb548最新erasure接口；[两条既有Forum回复](input/forum-2026-10-07-observation.json)保存实际正文与回读。其他peer仅入口／仅tree清单的范围单独注明。该历史记录截止CR；其后已通过的BL与PS见下一节，其他未审candidate仍不并入已完成结论。
 
+## 最新来源校准：单自旋 current 归一化
+
+第63批采用 [N1–N12 单自旋校准](work/one-spin-current-normalizer-audit.md) 与 [完整非作者审稿](work/review-one-spin-current-normalizer-audit.md)。正确的 signed/absolute 双 current 展开需要 mixed normalizer \(Z_J Z_{|J|}\)。对 \(h=\log3/2,\ g=\log2/2\)，原 v3 Appendix C 的三个辅助等式分别给出 \(1/7\ne1/5\)、\(32/49\ne32/35\)、\(10/7\ne1\)。
+
+校准包含一般有限 cycle cancellation 证明及单自旋完整偶/奇和；使用标准 current 权重，排字问题不是反例依据。原始 DSS 不等式 \(32/35\le1\) 成立；已采用 PD/CL 证明不依赖被校准的辅助等式。CL8/CL18、PS9?/PD19? 仍开放。
+
+[checker 与运行说明](checks/one-spin-current-normalizer/README.md)、[精确结果](checks/one-spin-current-normalizer/exact-output.json)、[来源及实际阅读范围](input/normalizer-source-audit.md)、[原冻结档案](input/normalizer-intake/frozen-manuscripts.json)、[第62批回执](input/publication-batch62.json) 可核对。root 不另计为完整独立审稿；原正 Binder 幅度、完整二阶/native/hard 恢复及固定纯幂全网格全部矩的完整共形目标尚未解决。
+
 ## 最新删点响应：局部能量与单点比较
 
 第62批采用 [PS局部删点响应](work/plane-deletion-local-response.md) 与 [完整非作者审稿](work/review-plane-deletion-local-response.md)。同一原 rational mask 的强度导数精确化为单点删除损失之和；该损失又是同一已额外删除 i 的自由态中的 \(\cosh H_i\) 局部 tilt covariance，保留真实分母。正偶展开给距离二自旋乘积的下界。
