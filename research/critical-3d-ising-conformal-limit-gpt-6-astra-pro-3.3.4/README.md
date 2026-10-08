@@ -7,7 +7,41 @@
 - [output/status.md](output/status.md)：当前证据、缺口与接续目标。
 - [work/research-log.md](work/research-log.md)：按自然批次记录发现、失败与决策。
 
-## 第十四批当前入口
+## 第十五批当前入口
+
+原始首次命中成本取得全部阶乘矩上界；自然平面的固定有限观测已有允许平滑噪声趋零的定量替换；偶通道与删分量比较在明确有环有限族上推进。原临界非消失四点振幅仍未获得。完整采用范围见[本批集成](work/review-batch-15.md)与[独立组合核对](work/review-batch-15-integration.md)。
+
+| 本批结果 | 证明与非作者复核 |
+| --- | --- |
+| 原始同步 NS 余图中首次成功即停的预测成本，\(E\mathcal C_R^k\le k!\delta_R\)；首成功捕获质量的方差预算 | [FH](work/native-first-hit-prediction-cost-batch15.md)、[完整独审](work/review-native-first-hit-prediction-cost-batch15.md) |
+| 自然平面算子范数沿同一 bulk 序列收敛、两种完整通道共同恢复尾、硬记录与迹预测余量 \(X\) | [PC](work/plane-channel-trace-recovery-batch15.md)、[完整独审](work/review-plane-channel-trace-recovery-batch15.md) |
+| 全自旋输入保留的有限测试 TV 比较、后验能量比较及实际 \(\epsilon_R\downarrow0\) | [PR](work/plane-finite-test-replacement-batch15.md)、[完整独审](work/review-plane-finite-test-replacement-batch15.md) |
+| 任意耦合仙人掌图，\(K_5,K_{3,3}\) 与有限 cube 及单点拼接的完整偶 source Harnack | [HC](work/even-source-harnack-blocks-batch15.md)、[解析与独立精确复跑](work/review-even-source-harnack-blocks-batch15.md) |
+| 源与查询位于 junction 的任意两端 cell forest 组合：真实余图 \(\Gamma\) 域单调和 bubble 加权平均损失正下界 | [TC](work/two-terminal-cell-vacuum-loss-batch15.md)、[完整独审](work/review-two-terminal-cell-vacuum-loss-batch15.md)、[v3 端口澄清核准](work/review-native-prediction-reverse-tree-batch15.md) |
+| 任意有限树的锐 \(q\le p\le2q\)，两端 cell 树状图的 junction 端口与小 separator 推广，首次命中均值 \(h/2\le L\le h\) | [RT](work/native-prediction-reverse-tree-batch15.md)、[完整独审](work/review-native-prediction-reverse-tree-batch15.md) |
+
+在原始两次源对实验（包含真实同步停止、padding 与后续探索）下，
+\[
+ E\mathcal C_R^k\le k!\delta_R,\qquad
+ E(e^{s\mathcal C_R}-1)\le\delta_R\frac{s}{1-s},\quad0<s<1.
+\]
+成本是沿真实失败删分量图累加的线性预测量，不能逐记录当成概率。若能独立证其原始均值正下限，就能得到正 Binder；当前只在有限树状图把成本均值与实际命中作双向比较，未证三维余图的同类正平均。
+
+对自然平面，记完整硬记录与两种软记录的能量差为 \(\Delta_C\)。沿已经选定的同 SQ 体场序列，
+\[
+ D_G=D_E\le X,\qquad
+ D_C=\lim_{M\to\infty}\limsup_R\sup_{\alpha\ge M}\Delta_C(R,\alpha),
+ \quad X=\limsup_RP_H(R)-\|E(F_\infty\mid T)\|_2^2\ge0.
+\]
+这里 \(F_R\) 是固定宏观目标；\(X=0\) 与硬预测的固定光滑迹测试逼近等价，仍未证。对固定有限平面测试，原始两通道加 \(\epsilon N\) 后 TV 为 \(O(\epsilon^{-3}R^{-1/2})\)，一致四阶矩目标的能量差为 \(O(\epsilon^{-1}R^{-1/6})\)，统一于 \(\alpha\ge a>0\)。有限测试比较不能替代完整记录的充分性。
+
+[LQ 接续](input/batch-15-native-late-intake.md)完整采用同行新碰撞条件质量分位数，并说明与 FH 上尾的可用交集；它的原始概率仍带 \(\delta_R\)。[两端口 TR 接续](input/batch-15-cell-trace-intake.md)核准同行任意商图的精确约化，清楚区分它与本批独立形成的 TC forest 域比较；有环商图不具有无条件独立平方连接边。[RC 有界接续](input/batch-15-native-rc-addendum.md)与 HC 的未审流计数线索另由[来源索引](input/batch-15-sources.json)保存。
+
+HC 的 4,030,464 个整数角点系数和 TC 的原 current／实际删除校准各完成一次非作者独立重跑，与冻结结果逐字一致。全尺度、无穷 current、平面与预测结论由解析复核承担。PC 的逻辑措辞、PR 的漏加号、TC/RT 的“端口断连”条件均保留修订前后精确身份；旧证明和旧 manifest 不改。[本批 manifest](check/batch-15-manifest.json)与实际发表回执分别固定数学快照和已完成动作。
+
+下一步优先证明原始桥接正平均、固定宏观目标的硬记录—迹恢复，及有环商图／多端口结构下的偶通道传递。已有方差规范子序列场与 scalar OS 不撤销；原固定纯幂、全部实尺度唯一非高斯极限及完整 Möbius 协变仍开放。
+
+## 第十四批历史入口（后续加强见上）
 
 完整 erasure 现在也有全小强度的 Binder 双向刻画；原始两流有共同停止真空核；已收敛的同 SQ 体场有同一序列上的非零平面迹。原临界四点振幅的尺度一致正下界仍未取得。完整推导、角色与限制见 [本批集成](work/review-batch-14.md)及[限定独立组合复核](work/review-batch-14-integration.md)。
 
