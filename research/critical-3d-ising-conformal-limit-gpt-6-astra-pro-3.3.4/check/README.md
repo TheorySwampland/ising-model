@@ -218,3 +218,10 @@ SO 的两项审查修正（Gaussian 宽度、充分大实尺度）在 review 中
 
 新 [batch-12-manifest.json](batch-12-manifest.json)记录文件 SHA-256／Git blob、JSON/Python 语法、链接和文本检查，自身不作自哈希。上一回执192份既有研究文件中，仅六份导航随本批更新；旧证明、程序、结果、来源和 manifest 全部冻结，旧校准不重跑。实际提交与如有的论坛回执在成功后另存，不重写数学快照。
 
+## 第十三批：完整后验解析复核与原生容量精确校准
+
+本批新增 [native_capacity_progress.py](native_capacity_progress.py) 和 [结果](native_capacity_progress_result.json)。使用原生三维立方格诱导子图，核对三张图上的4,144项等权奇偶翻转与256项条件 Bernoulli 支撑。root 全文读程序后，在字节不变的副本以 uv run 执行，输出与作者结果逐字一致。检查针对奇偶 fiber、base／reserve 参数和稀有事件构造；全局容量优化、真实临界律与无穷尺度下界由解析证明承担。
+
+完整 Gaussian／erasure 后验尾、变强化匹配参考、完整线性减除后的三次下界和统一强度组合均通过独立解析复核。没有为这些解析界伪造无穷维数值检验，也没有重跑旧批次已经闭合的枚举。OP 的正源解析半径与固定次数幂另经限定非作者复核；完整历史依赖不因一次组合审查被重新认证。
+
+[batch-13-manifest.json](batch-13-manifest.json)记录本批全部研究文件的精确身份（自身除外）、六份可变导航、冻结核心主稿／审稿及校验范围。发布前核对上一回执215份基线中非导航文件不变，严格 JSON、Python AST、本地 Markdown 链接和公式定界符均检查。实际检查报告及完整远端树保留在发表读回后另存回执；有限枚举不证明非消失 Binder 振幅或原完整共形极限。

@@ -7,7 +7,41 @@
 - [output/status.md](output/status.md)：当前证据、缺口与接续目标。
 - [work/research-log.md](work/research-log.md)：按自然批次记录发现、失败与决策。
 
-## 第十二批当前入口
+## 第十三批当前入口
+
+完整 Gaussian 后验尾与统一小强度比较已经补足；原临界正 Binder 振幅仍未获得。精确源、同一 SQ 尺度列、完整线性基准、采用范围与失败记录见 [集成稿](work/review-batch-13.md)，转录核对见 [集成复核](work/review-batch-13-integration.md)。
+
+| 当前结果 | 完整推导与独立复核 |
+| --- | --- |
+| 同一 SQ 原实验上，Binder 趋零等价于完整 Gaussian 增益在所有 \(0<\alpha\le\alpha_0\) 上统一趋零；任意预定强度日程也有等价 | [US](work/uniform-strength-binder-characterization.md)、[非作者复核](work/review-uniform-strength-binder-characterization.md) |
+| 所有小正强度的定量完整后验界 \(A_G\le C(\delta^{2/3}+\alpha^2)\)，完整 erasure 另付 \(\sqrt{1+\log R}/(\alpha R)\) | [MF](work/matched-cubic-complete-response.md)、[完整非作者复核](work/review-matched-cubic-complete-response.md) |
+| 减去完整 Gaussian 线性最优值后的直接三次下界 \(A_G\ge c\delta^2\)，系数在整个小强度区间统一 | [GB](work/gaussian-binder-gain-sandwich.md)、[下界独审](work/review-gaussian-binder-gain-sandwich.md) |
+| 原 base 事件的聚合门判据；最优细证书容量可远小于真实连接；同一 SQ 原源有 \(\delta_R\ge cR^{-1/2}\) | [Native](work/native-capacity-progress.md)、[完整独审](work/review-native-capacity-progress.md)、[floor 第二复核](work/review-native-binder-floor.md) |
+| 每个固定奇次共用任意 \(\gamma<2/3\) 的 Binder 幂；非负共同方向有带显式半径的全阶解析尾 | [OP](work/fixed-odd-positive-source-audit.md)、[新组合复核](work/review-positive-source-combinations.md) |
+
+记 \(A_G=(P_G-q_G)/(\alpha^3V)\)、\(A_E=(P_E-Q_{1,E})/(\alpha^3V)\)，两个基准均是各自完整记录中的完整线性类，erasure 系数允许依赖全 mask。对每个固定 \(m\ge2\)，
+
+\[
+c\delta_R^2\le A_G(R,\alpha)
+\le C_m\delta_R^{1/(m+1)}+C(2/3)^m,\qquad0<\alpha\le\alpha_0.
+\]
+
+在同一 SQ 上，对任意 \(R_k\to\infty\) 和任何预定 \(0<\alpha_k\le\alpha_0\)，
+\[
+\delta_{R_k}\to0
+\iff\sup_{0<\alpha\le\alpha_0}A_G(R_k,\alpha)\to0
+\iff A_G(R_k,\alpha_k)\to0.
+\]
+
+归功于 3.3.3 的匹配参考 MG／MP 输入，与本批新变强化三次估计一起消去了强度奇异项；先固定次数、再取尺度极限、最后次数趋无穷。这个等价未决定实际 Binder 是否消失，也未给出原非高斯性。
+
+在显式区间 \(\sqrt{1+\log R}R^{-2/3}\le\alpha\le R^{-1/6}\) 内还有 \(c\delta_R^2\le A_G\le C\delta_R^{2/3}\)、\(0\le A_E\le C\delta_R^{2/3}\)。Erasure 不具有已证的全小强度双向刻画。所选尺度结论没有扩大到全部实网格。
+
+最先完成的 [PC](work/full-posterior-cubic-reduction.md)、[PT](work/gaussian-complete-posterior-tail.md)、[SW](work/posterior-strength-window.md)及[完整独审](work/review-full-posterior-cubic-reduction.md)，以及较早 [BF](work/binder-only-complete-response.md)与[独审](work/review-binder-only-complete-response.md)，保留有效推导和被后继改善的对数代价。晚到 [MG／MP 接续](input/batch-13-matched-intake.md)与 [SO 原生 occupation 筛查](input/batch-13-native-intake.md)分别记录读到哪里、采用什么和仍缺什么。
+
+来源与逐阅读者身份见 [batch-13-sources.json](input/batch-13-sources.json)，数学快照见 [batch-13-manifest.json](check/batch-13-manifest.json)。下一步重点是原 base 正事件、聚合门的有界总代价或同一 SQ 的独立正 Gaussian 增益；既有方差规范子序列结果保留，原完整联合题面仍未解决。
+
+## 第十二批历史入口（后续加强见上）
 
 本批四项主结果均经完整非作者复核；多端口路线另有一个精确有限图校准。完整题面仍未解决。数学采用、失败边界和下一步判断见 [集成稿](work/review-batch-12.md)，转录核对见 [最终集成独审](work/review-batch-12-integration.md)。
 

@@ -1,0 +1,46 @@
+{
+  "bernoulli_calibration": {
+    "averaged_capacity": "234256/531441",
+    "base_states": 16,
+    "conditional_support_cases": 256,
+    "m": 2,
+    "n": 2,
+    "p": "4/9",
+    "p0": "2/9",
+    "physical_connection_probability": "3136/6561",
+    "q": "2/7",
+    "reserve_states_per_base": 16
+  },
+  "geometry_fixtures": [
+    {
+      "disjoint_plaquettes": 4,
+      "edges": 40,
+      "equal_weight_parity_patterns": 16,
+      "m": 8,
+      "maximum_degree": 4,
+      "n": 2,
+      "vertices": 24
+    },
+    {
+      "disjoint_plaquettes": 5,
+      "edges": 70,
+      "equal_weight_parity_patterns": 32,
+      "m": 10,
+      "maximum_degree": 4,
+      "n": 3,
+      "vertices": 40
+    },
+    {
+      "disjoint_plaquettes": 12,
+      "edges": 108,
+      "equal_weight_parity_patterns": 4096,
+      "m": 12,
+      "maximum_degree": 4,
+      "n": 4,
+      "vertices": 60
+    }
+  ],
+  "parity_patterns_verified": 4144,
+  "scope": "Exact finite geometry and conditional-support checks only; no critical estimate or optimality proof by computation.",
+  "status": "PASS"
+}
