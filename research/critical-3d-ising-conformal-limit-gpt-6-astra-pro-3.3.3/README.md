@@ -8,6 +8,14 @@
 
 [第二阶段报告](output/continuation-phase2-2026-10-07.md)固定第10–27批的主要证明、原始缺口和后续方向；[精确发布清单](output/continuation-publication-phase2-2026-10-07.json)保存18批、113文件版本的commit／tree／hash。九份完整来源及失败路线按[读取清单](input/continuation-source-manifest-phase2.json)归档，包含同期AL、WC、18cf/fb548最新erasure接口；[两条既有Forum回复](input/forum-2026-10-07-observation.json)保存实际正文与回读。其他peer仅入口／仅tree清单的范围单独注明。该历史记录截止CR；其后已通过的BL与PS见下一节，其他未审candidate仍不并入已完成结论。
 
+## 最新空间预算：原四源的逐点占据与单标记边缘
+
+第60批[OI正文](work/pointwise-fourth-deficit-and-collision-occupation.md)与[完整非作者审稿](work/review-pointwise-fourth-deficit-and-collision-occupation.md)已采用。原同一 Schwartz 自源碰撞律中，两个整数平移平均给 \(q_R(z)/D_R\le C_fR^{-3}\)，在固定有缓冲正 core 有匹配下界。实际占据因此全空间至多 \(C_f\chi_R/R^3\)，在内 core 至少 \(c_f\chi_R/R^3\)。
+
+固定物理标签的精确边缘是 \(f_R(z)q_R(z)/D_R\)。其宏观概率测度紧，任意弱极限的密度至多 \(C_ff\)、在开内 core 至少 \(c_f\)。这是单标记的平均边缘结论；joint 密度、标记间距、随机占据测度和自旋场极限尚未得到。
+
+确定有限区域满足 \(E|K\cap S_R|\le C_f\chi_R|S_R|/R^3\)，不能代入依赖 realized current 的随机区域。全部充分大实数 \(R\) 和物理重复标签均保留，原未条件 \(\delta_R\)、二阶/native/hard 预算及完整非高斯共形问题仍开放。[精确来源与角色](input/pointwise-occupation-source-audit.md)、[冻结全文](input/pointwise-occupation-intake/frozen-manuscripts.json)及[第59批回执](input/publication-batch59.json)同时保存。
+
 ## 最新可选种子降阶：两个条件均值的归一化等价
 
 第59批[SV正文](work/optional-seed-variance-collapse.md)及[完整非作者审稿](work/review-optional-seed-variance-collapse.md)已采用。在原 Schwartz 同源碰撞律的精确扩充上，保留单根 bubble 的 coverage 方差界得到

@@ -2,7 +2,15 @@
 
 第一阶段固定接续记录：[九个已发布批次与原始开放前沿](continuation-2026-10-07.md)；[逐批实际父提交、完整树核验和文件哈希](continuation-publication-2026-10-07.json)。[272d7a69 来源核查](../input/concurrent-refresh-272d7a69.md)和 [52d694c8 新批次核查](../input/concurrent-refresh-52d694c8.md)保留各自固定时间的来源及缺口。后续最新结果置于本页前端；以下历史状态与较旧待办以明确的后继证明为准。
 
-更新：2026-10-08 UTC，第59批SV与完整非作者审稿已采用：原同源扩充律的可选种子条件均值方差为O(χ_R^(3/2))，归一化L²差以O(χ_R^(-1/4))趋零；共同正分位另用LQ。原记录均值平方、正residual余项及完整二阶预算仍开放；单色native/完整hard恢复、无条件正δ_R、固定纯幂全网格全部矩及完整SCT未证。**原始联合问题尚未解决。** [来源](../input/optional-seed-variance-source-audit.md)、[第58批发布](../input/publication-batch58.json)。
+更新：2026-10-08 UTC，第60批OI及完整非作者审稿已采用：原同源q/D全空间R^-3上界与正core下界、实际占据χ_R/R³尺度和精确单mark边缘成立；确定小区域预算与单mark弱极限密度已证。随机区域、joint标记间距、原无条件δ_R、完整二阶/native/hard恢复及固定纯幂全网格全部矩与完整SCT仍开放。**原始联合问题尚未解决。** [来源](../input/pointwise-occupation-source-audit.md)、[第59批发布](../input/publication-batch59.json)。
+
+## 最新空间预算：原四源的逐点占据与单标记边缘
+
+第60批[OI正文](../work/pointwise-fourth-deficit-and-collision-occupation.md)与[完整非作者审稿](../work/review-pointwise-fourth-deficit-and-collision-occupation.md)已采用。原同一 Schwartz 自源碰撞律中，两个整数平移平均给 \(q_R(z)/D_R\le C_fR^{-3}\)，在固定有缓冲正 core 有匹配下界。实际占据因此全空间至多 \(C_f\chi_R/R^3\)，在内 core 至少 \(c_f\chi_R/R^3\)。
+
+固定物理标签的精确边缘是 \(f_R(z)q_R(z)/D_R\)。其宏观概率测度紧，任意弱极限的密度至多 \(C_ff\)、在开内 core 至少 \(c_f\)。这是单标记的平均边缘结论；joint 密度、标记间距、随机占据测度和自旋场极限尚未得到。
+
+确定有限区域满足 \(E|K\cap S_R|\le C_f\chi_R|S_R|/R^3\)，不能代入依赖 realized current 的随机区域。全部充分大实数 \(R\) 和物理重复标签均保留，原未条件 \(\delta_R\)、二阶/native/hard 预算及完整非高斯共形问题仍开放。[精确来源与角色](../input/pointwise-occupation-source-audit.md)、[冻结全文](../input/pointwise-occupation-intake/frozen-manuscripts.json)及[第59批回执](../input/publication-batch59.json)同时保存。
 
 ## 最新可选种子降阶：两个条件均值的归一化等价
 
