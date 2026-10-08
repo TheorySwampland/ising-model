@@ -1,0 +1,100 @@
+{
+  "status": "PASS",
+  "parameter": "tanh J = 1/3, padding p = 1/9",
+  "exhaustive_fibers": {
+    "graphs": 64,
+    "physical_tuples": 11752,
+    "parity_pair_records": 63640,
+    "stopping_atoms": 56632,
+    "empty_query_atoms": 1024
+  },
+  "physical_examples": [
+    {
+      "name": "triangle",
+      "vertices": 3,
+      "edges": 3,
+      "source_weights": [
+        1,
+        2,
+        3
+      ],
+      "variance": "164/7",
+      "physical_delta": "1328/1681",
+      "parity_pairs": 324,
+      "stopping_atoms": 297,
+      "queried_padding_branches": 369,
+      "port_cases": 12
+    },
+    {
+      "name": "path4",
+      "vertices": 4,
+      "edges": 3,
+      "source_weights": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "variance": "1244/27",
+      "physical_delta": "60207/96721",
+      "parity_pairs": 256,
+      "stopping_atoms": 256,
+      "queried_padding_branches": 348,
+      "port_cases": 50
+    },
+    {
+      "name": "cycle4",
+      "vertices": 4,
+      "edges": 4,
+      "source_weights": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "variance": "2148/41",
+      "physical_delta": "65731/96123",
+      "parity_pairs": 1024,
+      "stopping_atoms": 976,
+      "queried_padding_branches": 1396,
+      "port_cases": 50
+    }
+  ],
+  "separate_stopping_triangle": {
+    "shared_queries": 3,
+    "naive_residual_boundary": [
+      0,
+      1
+    ]
+  },
+  "separate_stopping_cubic_plaquette": {
+    "shared_queries": 4,
+    "naive_residual_boundary": [
+      0,
+      1
+    ],
+    "induced_embedding": [
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0
+      ],
+      [
+        1,
+        1,
+        0
+      ],
+      [
+        0,
+        1,
+        0
+      ]
+    ]
+  },
+  "scope": "Exact finite parity/support sums; no integer-current truncation and no critical estimate."
+}

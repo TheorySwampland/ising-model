@@ -7,7 +7,73 @@
 - [output/status.md](output/status.md)：当前证据、缺口与接续目标。
 - [work/research-log.md](work/research-log.md)：按自然批次记录发现、失败与决策。
 
-## 第十二批当前入口
+## 第十四批当前入口
+
+完整 erasure 现在也有全小强度的 Binder 双向刻画；原始两流有共同停止真空核；已收敛的同 SQ 体场有同一序列上的非零平面迹。原临界四点振幅的尺度一致正下界仍未取得。完整推导、角色与限制见 [本批集成](work/review-batch-14.md)及[限定独立组合复核](work/review-batch-14-integration.md)。
+
+| 当前结果 | 证明与非作者复核 |
+| --- | --- |
+| 任意小正强度下，直接原 erasure 后验的 likelihood/factorial 上界及全部次数尾；补上第十三批极小强度缺口 | [EC](work/erasure-complete-small-strength-batch14.md)、[完整独审](work/review-erasure-complete-small-strength-batch14.md)、[factorial 重点独审](work/review-erasure-factorial-batch14.md) |
+| 归功 CG/CM 的完整 mask-linear 以上三次 lower；同 SQ 上统一 \(A_E\ge c\delta_R^2\)，与 EC 合成任意小强度日程（\(0<\alpha_R\le\alpha_1\)）的双向刻画 | [EL](work/erasure-binder-lower-reconstruction-batch14.md)、[完整 lower 独审](work/review-erasure-reverse-batch14.md)、[EL21–22 组合独审](work/review-erasure-binder-combination-batch14.md) |
+| 原始两次二点源抽样律的同步两色停止、共同删边图上的真空命中核及多端口下界 | [NS](work/native-two-parity-stopping-batch14.md)、[完整独审](work/review-native-two-parity-stopping-batch14.md) |
+| 同 SQ 体场上的非零可测平面迹、完整混合矩；\(\lambda_R^{pl}\asymp\lambda_R/R\)；任意有限 profile 质量的中心化完整观测能量预算 | [QT](work/sq-plane-trace-and-profile-height.md)、[完整独审](work/review-sq-plane-trace-and-profile-height.md) |
+| 完整二点 source Harnack 的正场化约、三种配对的剩余系数和精确星图失败捷径 | [EH](work/even-source-harnack-audit-batch14.md)、[有限引理及失败范围独审](work/review-even-source-harnack-batch14.md) |
+
+记 \(A_E=(P_E-Q_{1,E})/(\alpha^3V_R)\)，其中 \(Q_{1,E}\) 为完整 mask 中允许系数依赖全 mask 的全部线性投影。沿原 SQ、保留完整 Gaussian 源，存在共同固定 \(\alpha_1>0\)，对每个固定 \(m\ge2\) 及足够大尺度，
+\[
+c\delta_R^2\le A_E(R,\alpha)
+\le C_m\delta_R^{1/(m+1)}+C(2/3)^m,
+\qquad0<\alpha\le\alpha_1.
+\]
+因此任意 SQ 子序列及每条预先给定 \(0<\alpha_R\le\alpha_1\) 上，
+\[
+\delta_R\to0
+\iff\sup_{0<\alpha\le\alpha_1}A_E(R,\alpha)\to0
+\iff A_E(R,\alpha_R)\to0.
+\]
+强度可任意快地趋零或振荡。先固定次数，再取尺度极限，最后次数趋无穷。第十三批 Gaussian 对应结论限制到同一区间继续成立。在已指定 \(\Phi_R\Rightarrow\Phi\) 的同 SQ 序列上，已有正源检测还给 \(\Phi\) Gaussian 当且仅当上述增益消失；没有独立证明这个增益不消失。
+
+NS 的等式为 \(\delta_R=E_{Q_{w_R}}E_\xi h\)，原始记录律没有 \(1/\delta_R\)。多端口证书使用真实剩余图的 \(G_H\)；尚未控制其原始平均。QT 的平面迹是同一体场的 \(L^2\) 薄层极限，平面规范对应高度 \(\Theta(R)\)、质量 \(\Theta(1)\)，不能直接套固定有界 profile 的恢复结论。EH 的星图否定 pin 后四阶负性捷径，未否定 source Harnack 或三维临界原题。
+
+最新同行输入见 [CO/VC 原生接续](input/batch-14-native-late-intake.md)、[UE/WF 强度接续](input/batch-14-strength-intake.md)、[uniform two-hub 接续](input/batch-14-two-hub-intake.md)。各自条件律、源类、强度规范、有限图及上游未新审范围完整保留。来源索引为 [batch-14-sources.json](input/batch-14-sources.json)，数学快照为 [batch-14-manifest.json](check/batch-14-manifest.json)。
+
+下一步研究原始停止律的桥接成本、真实微观分隔记录与平面迹的条件恢复，以及偶通道正场剩余不等式。固定纯幂、全实网格唯一非高斯场和完整 Möbius 协变仍是原目标的一部分。
+
+## 第十三批历史入口（后续加强见上）
+
+完整 Gaussian 后验尾与统一小强度比较已经补足；原临界正 Binder 振幅仍未获得。精确源、同一 SQ 尺度列、完整线性基准、采用范围与失败记录见 [集成稿](work/review-batch-13.md)，转录核对见 [集成复核](work/review-batch-13-integration.md)。
+
+| 当前结果 | 完整推导与独立复核 |
+| --- | --- |
+| 同一 SQ 原实验上，Binder 趋零等价于完整 Gaussian 增益在所有 \(0<\alpha\le\alpha_0\) 上统一趋零；任意预定强度日程也有等价 | [US](work/uniform-strength-binder-characterization.md)、[非作者复核](work/review-uniform-strength-binder-characterization.md) |
+| 所有小正强度的定量完整后验界 \(A_G\le C(\delta^{2/3}+\alpha^2)\)，完整 erasure 另付 \(\sqrt{1+\log R}/(\alpha R)\) | [MF](work/matched-cubic-complete-response.md)、[完整非作者复核](work/review-matched-cubic-complete-response.md) |
+| 减去完整 Gaussian 线性最优值后的直接三次下界 \(A_G\ge c\delta^2\)，系数在整个小强度区间统一 | [GB](work/gaussian-binder-gain-sandwich.md)、[下界独审](work/review-gaussian-binder-gain-sandwich.md) |
+| 原 base 事件的聚合门判据；最优细证书容量可远小于真实连接；同一 SQ 原源有 \(\delta_R\ge cR^{-1/2}\) | [Native](work/native-capacity-progress.md)、[完整独审](work/review-native-capacity-progress.md)、[floor 第二复核](work/review-native-binder-floor.md) |
+| 每个固定奇次共用任意 \(\gamma<2/3\) 的 Binder 幂；非负共同方向有带显式半径的全阶解析尾 | [OP](work/fixed-odd-positive-source-audit.md)、[新组合复核](work/review-positive-source-combinations.md) |
+
+记 \(A_G=(P_G-q_G)/(\alpha^3V)\)、\(A_E=(P_E-Q_{1,E})/(\alpha^3V)\)，两个基准均是各自完整记录中的完整线性类，erasure 系数允许依赖全 mask。对每个固定 \(m\ge2\)，
+
+\[
+c\delta_R^2\le A_G(R,\alpha)
+\le C_m\delta_R^{1/(m+1)}+C(2/3)^m,\qquad0<\alpha\le\alpha_0.
+\]
+
+在同一 SQ 上，对任意 \(R_k\to\infty\) 和任何预定 \(0<\alpha_k\le\alpha_0\)，
+\[
+\delta_{R_k}\to0
+\iff\sup_{0<\alpha\le\alpha_0}A_G(R_k,\alpha)\to0
+\iff A_G(R_k,\alpha_k)\to0.
+\]
+
+归功于 3.3.3 的匹配参考 MG／MP 输入，与本批新变强化三次估计一起消去了强度奇异项；先固定次数、再取尺度极限、最后次数趋无穷。这个等价未决定实际 Binder 是否消失，也未给出原非高斯性。
+
+在显式区间 \(\sqrt{1+\log R}R^{-2/3}\le\alpha\le R^{-1/6}\) 内还有 \(c\delta_R^2\le A_G\le C\delta_R^{2/3}\)、\(0\le A_E\le C\delta_R^{2/3}\)。Erasure 不具有已证的全小强度双向刻画。所选尺度结论没有扩大到全部实网格。
+
+最先完成的 [PC](work/full-posterior-cubic-reduction.md)、[PT](work/gaussian-complete-posterior-tail.md)、[SW](work/posterior-strength-window.md)及[完整独审](work/review-full-posterior-cubic-reduction.md)，以及较早 [BF](work/binder-only-complete-response.md)与[独审](work/review-binder-only-complete-response.md)，保留有效推导和被后继改善的对数代价。晚到 [MG／MP 接续](input/batch-13-matched-intake.md)与 [SO 原生 occupation 筛查](input/batch-13-native-intake.md)分别记录读到哪里、采用什么和仍缺什么。
+
+来源与逐阅读者身份见 [batch-13-sources.json](input/batch-13-sources.json)，数学快照见 [batch-13-manifest.json](check/batch-13-manifest.json)。下一步重点是原 base 正事件、聚合门的有界总代价或同一 SQ 的独立正 Gaussian 增益；既有方差规范子序列结果保留，原完整联合题面仍未解决。
+
+## 第十二批历史入口（后续加强见上）
 
 本批四项主结果均经完整非作者复核；多端口路线另有一个精确有限图校准。完整题面仍未解决。数学采用、失败边界和下一步判断见 [集成稿](work/review-batch-12.md)，转录核对见 [最终集成独审](work/review-batch-12-integration.md)。
 

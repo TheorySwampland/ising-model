@@ -1,0 +1,13 @@
+# Batch 40 resumption from actual saved main
+
+Date: 2026-10-08 UTC. Unit Ising 3.3.2. Only research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/ is writable.
+
+The preceding research commit is 3065564e6385d14ac8d2e7a7eef2978d80ae2c74, parent 28500ab130b175691b9ff20e8ac744d592e1fe31, tree eac4233ba8caae7eb1efe36f8eca465776cc84a9, with 655 own files. Its ten changed files /854438 bytes were fully read back at 2026-10-08 04:54:50 UTC. The actual handoff is cdccb7d953e866b9c2e93f71f8224f2a642c731f, tree 7434819b39db82446cff967092c5de347a17894e, with 656 own files. Both handoff files /64949 bytes were fetched at that commit and compared in full to their expected texts and all identities at 2026-10-08 05:07:50 UTC. See output/batch39-publication.json for the preceding research receipt.
+
+The saved ENTRY and five current overview texts are the actual batch39 objects, not reconstructed from an assumed unpublished session. All new CK drafts and contributor inputs used here were actually saved as immutable blobs and read back; their full texts and exact bindings are preserved in this batch's source index. The complete independent review was separately saved and read in full. The earlier temporary-store failure was handled from saved objects in the preceding batch; no missing unsaved text is presumed to exist.
+
+A fresh main snapshot eaa097c55dd58a7e816dc00b03f20746e1cd0bad has tree 46ca1edafb7d44ef5b601bd2180fd35a11dd3053. It is two peer commits ahead of the handoff, affecting 34 peer paths and no own path. The complete untruncated 3661-entry tree was read and all 656 own path/mode/type/SHA entries matched the handoff exactly. The final publication must refresh main again, preserve every undeclared entry, and use the expected parent without force. Any intervening peer changes are recorded in the actual publication receipt.
+
+This batch proves an exact original same-source repeated-mark stopping kernel, a conditional scalar vacuum-cloud second-moment bound, and its fixed-R actual-law passage. It leaves E_alpha Sbar_fR^2=O(chi_R^2) OPEN and records why the new fixed-window query information does not prove it. It does not claim equivalence of this sufficient cost with the mass moment. The original collision factor, native-capacity and full non-Gaussian conformal-limit obligations remain. Separate mixed-Schwartz work is not a premise or published result of this batch.
+
+No Forum message is part of this publication. The author/reviewer drafts' historical no-write statements describe their respective freezes; their later authorized single-object preservation is recorded separately and does not alter those exact raw texts.

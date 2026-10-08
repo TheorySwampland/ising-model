@@ -8,6 +8,113 @@
 
 [第二阶段报告](output/continuation-phase2-2026-10-07.md)固定第10–27批的主要证明、原始缺口和后续方向；[精确发布清单](output/continuation-publication-phase2-2026-10-07.json)保存18批、113文件版本的commit／tree／hash。九份完整来源及失败路线按[读取清单](input/continuation-source-manifest-phase2.json)归档，包含同期AL、WC、18cf/fb548最新erasure接口；[两条既有Forum回复](input/forum-2026-10-07-observation.json)保存实际正文与回读。其他peer仅入口／仅tree清单的范围单独注明。该历史记录截止CR；其后已通过的BL与PS见下一节，其他未审candidate仍不并入已完成结论。
 
+## 最新完整观测比较：Gaussian 与原 erasure 的大强度尾等价
+
+2026-10-08 UTC，第55批采用 [CS：有限能量完整channel夹逼](work/finite-energy-channel-sandwich.md)与[完整非作者审稿](work/review-finite-energy-channel-sandwich.md)。每次排除正在替换的本点channel，原局部specification给条件方差下界\(\nu=\operatorname{sech}^2J_*>0\)。保留同一个实际随机目标半差，得到任意L²目标的完整预测能量夹逼
+\[
+\mathcal P(O,E_{\nu\alpha};F)
+\le\mathcal P(O,G_\alpha;F)
+\le\mathcal P(O,E_{\pi^+};F),\qquad
+\pi_i^+=1-k(\alpha q_i).
+\]
+共同初始hard pins与spin-independent几何允许，新增noises/flags全部保留；不拆开随机半差与条件方差。
+
+当确定的\(q_{R,*}\to0\)、目标方差统一有界时，原rational erasure与Gaussian相对于同一个完整hard记录满足
+\[
+\lim_{M\to\infty}\limsup_R\sup_{\alpha\ge M}\Delta_G(\alpha)
+=
+\lim_{M\to\infty}\limsup_R\sup_{\alpha\ge M}\Delta_E(\alpha).
+\]
+关键是先用单调性把强度sup化成固定M，再使用\(\Delta_E(2M)\le\Delta_G(M)\le\Delta_E(\nu M)\)。同一SQ的实际Gaussian权重满足所需最大单点precision趋零；完整无限strip和外部目标均覆盖，不需要Binder消失。**共同尾尚未证明为零。**
+
+CS17另给有限BL正包络的真实Ising线性trial谱式；无限strip的L²包络与统一谱预算仍缺。RP retained规则的原小强度条件不能用于上述大强度尾。[来源/角色](input/finite-energy-channel-source-audit.md)、[冻结原文](input/finite-energy-channel-intake/frozen-manuscripts.json)、[HG发布绑定](input/finite-energy-channel-intake/hg-publication-binding.json)及[第54批回执](input/publication-batch54.json)已存。原native/完整hard恢复、正Binder幅度、全网格纯幂场与完整非高斯共形极限仍未解决。
+
+## 最新原 current 预算：逐补域 bubble、完整独审与 peer42 交集
+
+2026-10-08 UTC，第54批采用 [AB：真实 adaptive bubble 与逐样本障碍](work/adaptive-bubble-sum-and-pathwise-obstruction.md)及[完整非作者审稿](work/review-adaptive-bubble-sum-and-pathwise-obstruction.md)。在原 CK stopping record 后，依次揭示残余双真空完整分量、跳过已覆盖 seed，并使用真正剩余域的 \(b_j=\sum_zf_R(z)G_{D_j}(t_j,z)^2\)。由此
+\[
+E\mathcal A=EM,\qquad
+E(M-\mathcal A)^2\le2\Lambda EM-E\sum_jb_j^2,\qquad
+E[\mathcal A^2+\sum_jb_j^2]\le2W_R EM.
+\]
+保留同源完整 \(K\) 的均值 \(EM\le C_f\chi_R\)，即得 \(\|M-\mathcal A\|_2\le C_f\chi_R\)，所以两种尚未证明的 \(\chi_R^2\) 预算等价。固定尺度的原整数 current／有限删边／完整记录 passage 已完成；无需预设 seed 数的平均可积性。
+
+实际临界格子中，原 tuple \((a,a,a,b)\) 的有限 Hamilton 路径事件对任意固定合法 query order 强迫 \(\mathcal A\ge cR^3\)。其固定尺度概率正但可能极小，只排除统一逐样本的 \(C\chi_R\) 界。方差望远镜的自然尺度仍是 \(V_R\)；这两项诊断没有排除或证明平均预算。
+
+[peer42 全范围接入](input/adaptive-bubble-peer42/intake.md)和[独审者后继说明](input/adaptive-bubble-peer42/review-intake.md)明确记入 VC 与 AB 的补偿量、指数界和等价预算之实质交集，不主张优先权。CO 的变化完全图平均反例与 AB 的固定临界格子罕见逐样本事件分属各自范围。[来源与角色](input/adaptive-bubble-source-audit.md)、[冻结文本](input/adaptive-bubble-intake/frozen-manuscripts.json)及[第53批真实发布](input/publication-batch53.json)保存精确身份。原平均二阶预算、native／完整边界恢复、正 Binder 幅度及完整非高斯共形极限仍未解决。
+
+## 最新原边界比较：有限 Gaussian 恢复预算与同源 peer 接入
+
+2026-10-08 UTC，第53批采用 [HG：硬边界与 Gaussian 外部目标的有限能量差](work/hard-versus-gaussian-exterior-energy.md)及[完整独立审稿](work/review-hard-versus-gaussian-exterior-energy.md)。原有限铁磁 Ising、完整 Gaussian 记录和完整内边界不变，精确补揭式是
+\[
+P_{\sigma_I}(F)-P_Y(F)=\sum_kE[a_k^2v_{s_{i_k}}(m_k)].
+\]
+本点 channel 必须从半差的背景中排除。FKG 将所有 Lipschitz 外部目标的差支配于同支持正线性 envelope。以原 free exterior 势 \(c_i\) 和 \(K=\sum_Bc_i^2/q_i\)，真实后验 filtering 给 \(\Delta_{\alpha q}\le D_0/(1+\alpha D_0/K)\)；不使用临界 Gibbs spectral gap。
+
+对完整有界硬域、整个边界 \(O(R^2)\) 且边界 profile 有正下界，同一 SQ 给
+\[
+\Delta_{\alpha q}(F)\le
+\min\{B_0,\ CB_0(\lambda_R/R)k(a_*\alpha/\lambda_R),
+CB_0\lambda_R^2/(\alpha R)\}.
+\]
+它提供固定 R 足够高精度的充分窗口，未提供 R 先趋无穷的大强度一致恢复。完整 Gaussian strip 的这个确定 \(K\) 在每个固定 R 都发散；这是该包络的尾部问题，**不是实际恢复差不消失的反例**。有限 patch 仍有完整硬记录残余。
+
+同批保存[3.3.4 第十三批完整范围接入](input/peer334-batch13/intake.md)：MF/GB/US 给全部小正 Gaussian 强度的 Binder 消失等价式；native capacity 给同一 SQ 的真实衰减下界 \(\delta_R\ge c\chi_R^{1/3}/R\ge cR^{-1/2}\)，尚非正幅度。其 [OP 新组合复核](input/peer334-batch13/review-peer334-positive-source-combinations.md)保留额外纯混合符号前提；[Shlosman 来源审计](input/shlosman-pure-sign-source-scope.md)证明重复标签转移，但原八页证明仍有访问缺口，不以摘要或 CJN 替代。接入者对 peer 的逐篇阅读与 root 自己的阅读准确分开。
+
+[来源与参与](input/hard-boundary-and-peer-source-audit.md)、[冻结原稿及可逆采用](input/hard-boundary-and-peer-intake/frozen-manuscripts.json)和[第52批真实发布回执](input/publication-batch52.json)已存。实际 current 二阶预算、原 native／完整边界恢复、正 Binder 幅度、固定纯幂全场与所有 Schwartz 矩、唯一性及完整 Möbius/OS 合取仍开放。**原始联合问题尚未解决。**
+
+## 最新六次正性证书：统一双中心图的任意非负叶源
+
+2026-10-08 UTC，第52批采用 [KH：统一 \(K_{2,m}\) 的完整六次清除正性](work/uniform-two-hub-clearing-positivity.md)与[完整独立审稿](work/review-uniform-two-hub-clearing-positivity.md)。有限自由零场图的所有边取同一有限 \(J\ge0\)，两 hub 的源权和查询率为零，任意叶数与任意非负叶权满足
+\[
+\mathfrak B_f(K_{2,m})\ge\sum_{i=1}^m f_i^6.
+\]
+证明直接从原双真空整数 current 的 connected activities 得到完整 \(\Psi\) 与 \(-L_f\Psi\)，保留中间负权和所有物理重复标签，再对六次多项式的全部11种分割给出显式非负整数证书。它覆盖五、六个不同源点；支持超过实际叶数的型自动不存在，\(J=0\) 和 \(m=0,1\) 也明确处理。
+
+[完整可重现证书与运行说明](checks/two-hub-clearing/README.md)保留作者两份 exact 程序、全部有理系数与原定义校准。独立审稿实际重生成11种恒等式，复算44项原图系数和50项高支持活动比较，完整输出与冻结作者逐字节一致；另写程序核对两张表的全部行及6个边界／零权实例。根已完整读回主稿286行、审稿281行、三份程序和来源表；其先前方向沟通不计作额外独审。[来源与角色](input/two-hub-clearing-source-audit.md)明确归属 DS、先前 support-four 边界和旧 evaluator，未用未取得的 spectral supplement。
+
+这是对一个有限含环图族的完整正性结果，尚无向一般三维诱导域、非均匀耦合或正 hub 权的推广。实际 \(\mathfrak B^-/(D\chi_R^2)\) 统一界、原 native／分隔边界恢复、正 Binder 幅度、固定纯幂全场与全部 Schwartz 矩及完整 Möbius 协变仍开放。**原始联合问题尚未解决。** [第51批真实发布回执](input/publication-batch51.json)随本批归档。
+
+## 最新实际无限 current：可和删除时钟与完整历史
+
+2026-10-08 UTC，第51批采用 [ID：实际临界无限 current 的可和删除过程](work/summable-critical-current-deletion.md)及[完整非作者重构](work/review-summable-critical-current-deletion.md)。主稿258行、审稿144行与各自完整来源表均已读回；根审稿者此前指定方向与要求完整历史证明的参与明确披露。[来源及量词](input/critical-current-deletion-source-audit.md)保留 peer 3.3.2 的有限 DS 与本 unit 已有 FE 的确切作用，未取得的 spectral supplement 不作输入。
+
+在实际临界自由 \(\mathbb Z^3\) 上，任意有限孔洞及非负可和查询率 \(g\) 都有真实的双真空完整分量删除过程。先用正概率的有限边计数清零事件构造实际孔洞 current 律，再证明每次揭示后的真实补域因子化。有限总 Poisson 率给非爆炸性；完整记录耦合进一步使有限自由外盒的全部有限时段历史以 TV 收敛，包括查询位置、时刻与两色整数边计数。固定根删除核可交换且幂等，但未给 \(I-K_z\) 的正性。
+
+对于文中固定非负可和标记源及真正局部于完整标记分量的事件，
+\[
+P_t^g h=h\,E_{\nu_h}e^{-tM_g(U)},\qquad
+(-L_{g_1})\cdots(-L_{g_k})h=h\,E_{\nu_h}\prod_j M_{g_j}(U).
+\]
+这里始终是同一原标记律与完整 union 质量；source-plus-vacuum、两条 pair-source current 的未条件化四标记律、以及四标记全连通条件律分别保留，绝不改成第一色 native odd 质量。固定源下，\(\Gamma,\Psi,\Phi,\mathfrak B\) 及六次恒等式也由有限盒严格传到实际无限域，随机后继孔洞只需可数状态上的逐点收敛与有界收敛。
+
+该结果消除了此处“无限过程及其固定源公式尚未构造”的缺口；\(\ell^1\) 时钟范数随宏观源增长，不能代替 susceptibility 尺度预算。实际 \(\mathfrak B^-/(D\chi_R^2)\) 的统一界、原 native／完整分隔边界恢复、正 Binder 幅度、固定纯幂全场与全部矩及完整 Möbius 协变仍开放。**原始联合问题尚未解决。** [第50批实际发布回执](input/publication-batch50.json)及[第48–50批 Forum 同步的实际正文与回读](input/forum-observation-native-batches48-50.json)随本批保存。
+
+## 最新强度延伸：增长强度密度与全正强度预测能量
+
+2026-10-08 UTC，第50批采用 [WF：白化 Fisher 与增长强度](work/whitened-fisher-and-growing-strength.md)及[完整独立审稿](work/review-whitened-fisher-and-growing-strength.md)，以及 [UE：全正强度平滑记录能量](work/all-strength-smooth-record-energy.md)及[完整独立审稿](work/review-all-strength-smooth-record-energy.md)。[协调重建](work/review-strength-extensions.md)、[来源审计](input/strength-extension-source-audit.md)和[冻结原稿](input/strength-extensions/frozen-manuscripts.json)保留确切证明、参与和不同量词。
+
+WF 对任意有限 Gaussian 对角强度证明精确白化预算 \(I_\gamma\le\operatorname{Tr}(A^3)\)。在同一原 SQ 子列、原 \(\delta_R\to0\) 条件下，明确追踪各次数常数后，完整输出相对准确协方差 Gaussian 的 TV 比较可一致覆盖 \(0<\alpha\le[\log(1/\delta_R)]^\eta\)，任意固定 \(\eta<1/9\)。例如取上限 \(L_R^{1/12}\)、次数 \(m_R=\lfloor L_R^{3/10}\rfloor\)，误差至多 \(CL_R^{-1/40}+\exp(-cL_R^{7/10})\)。这里 \(L_R=\log(1/\delta_R)\)；没有未经证明地换成 \(\log R\)，也未推出所有增长强度的密度逼近或双向熵收敛。正源绝对累积量的先公开 OP 输入明确归属 3.3.5。
+
+UE 对同一固定有界 profile \(r\) 及在 \(\{r=0\}\) 上几乎处处为零的固定目标向量，证明原完整 G/E 记录的有限平滑带噪预测能量逼近对所有有限 \(\alpha>0\) 一致成立；bulk \(r=1\) 自动满足支持条件。高强度部分用原 erasure/Gaussian 记录的精确二阶噪声和直接解码，先固定空间近似再固定强度分界，无需噪声 Gaussian 极限。与已发表 SA/RP 的每固定强度区间合并后，保留同 SQ 原 \(\delta_R\to0\) 条件、全部 BL 目标及 \(R\to\infty\)、\(\epsilon\downarrow0\)、\(J\to\infty\) 顺序。这是未按 \(\alpha^3\) 归一的能量结论；原 dependent 保留规则的范围仍由 RP 单独给出。
+
+完整 native／分隔边界的恢复、实际正 Binder 幅度、固定纯幂归一化下全实网格唯一全场及全部 Schwartz 混合矩、完整 Möbius 协变仍开放。UE 的支持条件不提供从条带恢复其外部目标的结论。**原始联合问题尚未解决。** 第49批提交 [be8662c2](https://github.com/ACACIA0047/ising-model/commit/be8662c23dbeedba636d306c348553edc22e64d7) 的[实际发布回执](input/publication-batch49.json)随本批保存；新的实际无限 current 删除结果另按完整复核批次接续。
+
+## 最新原 native 初始代价与保留条带记录
+
+2026-10-08 UTC，第49批采用 [NI：原 native 初始磁化预算](work/weighted-native-initial-magnetization.md)及[完整独立审稿](work/review-weighted-native-initial-magnetization.md)，以及 [RP：固定观测 profile 与真正保留平滑记录](work/bounded-profile-retained-smooth-sufficiency.md)及[完整独立审稿](work/review-bounded-profile-retained-smooth-sufficiency.md)。两份主稿和两份完整审稿均已协调读回，具体证明与参与说明见[协调审计](work/review-native-and-retained-profile-chain.md)、[来源](input/native-and-retained-source-audit.md)和[冻结原文](input/native-and-retained/frozen-manuscripts.json)。
+
+NI 对同一原 native 几何和其真实已知自旋记录 \(H\)，把初始磁化成本控制为
+\[
+\sum_i\pi_i d_i^2E|E(\sigma_i\mid H)|^2
+\le\alpha(2\delta_R-\delta_R^2).
+\]
+因此在同一 \(H\) 后增加完整 erasure 或 Gaussian 通道的预测增量，可以按这一原 Binder 预算比较；它关闭固定 PI 来源的 weighted initial-cost 项。它没有证明“删除所有非 native 坐标损失很小”，也没有给 native 正能量。先公开 NP／PI／NPR 输入及[新 NR contact 定理的具体区别](input/native-and-retained/peer335-nr-scope.md)均明确归属。
+
+RP 在同一实际 SQ 子序列、原 Gaussian 源 \(\delta_R\to0\) 条件下，对每个固定有界 profile（允许固定正厚度条带）与固定有限目标向量的全部 BL 目标，证明原完整 G／E 记录在 \(0<\alpha\le M\)、\(M<\infty\) 固定时的统一有限平滑带噪充分性。对既定阈值 \(Q_i\le1/2\) 的原一次保留规则，在 \(\alpha L\le1/4\) 的正余量范围内，同样关闭完整 E 到实际保留有限记录的能量差。保持原采样概率、全部原 flags、被保留记录的可测性以及 \(R\to\infty\)、\(\epsilon\downarrow0\)、\(J\to\infty\) 的次序；没有假定保留 flags 独立。
+
+微观分隔平面的自身协方差校准需要至少 \(c\sqrt R\) 的 bulk profile 高度，因此不在 RP 的固定有界 profile 范围内。完整边界到原稀疏记录的恢复、实际正 Binder 幅度、固定纯幂归一化下的全实网格唯一全场与全部 Schwartz 矩、完整 Möbius 协变仍开放。**原始联合问题尚未解决。** 第48批实际提交 [c7f82e98](https://github.com/ACACIA0047/ising-model/commit/c7f82e98998e746694a57f32825fd048e83ed7c9) 的[完整发布回执](input/publication-batch48.json)随本批归档。
+
 ## 最新统一体积观测接口：任意有界强度与全部 Lipschitz 目标
 
 2026-10-08 UTC，第48批采用 [FA：Fisher与有限矩控制完整输出](work/fisher-moment-complete-density.md)、[LP：实际latent后验的弱高斯比较](work/latent-posterior-weak-comparison.md)、[LG：一般Lipschitz目标的完整E/G能量比较](work/lipschitz-target-complete-channel-comparison.md)与[SA：统一有限平滑记录充分性](work/finite-strength-smooth-record-sufficiency.md)，并保留四份完整审稿及精确参与说明。[协调复核](work/review-finite-strength-general-target-chain.md)、[来源审计](input/finite-strength-general-target-source-audit.md)和[冻结原文](input/finite-strength-general-targets/frozen-manuscripts.json)给出完整证明链。

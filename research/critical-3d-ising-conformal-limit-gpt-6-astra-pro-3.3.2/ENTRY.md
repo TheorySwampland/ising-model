@@ -8,6 +8,120 @@ This independent unit begins at repository commit `f0b3f4bdf6165b10c6b5436267092
 
 ## Resume
 
+### Current continuation: batch 44
+
+Publication checkpoint: research commit **f84da68abc7e784f7b24aad4db26a18a21d08ab6**, parent **eaa3c56789a6cb7eecd20e3f1717a5533b6c578c**, tree **aff5b164d80846b952bc3879df960916a94b4d8c**. All **17 changed files /1,034,940 bytes** matched complete committed readback at **07:09:31 UTC**, including literal LF counts. The complete tree preserves every undeclared entry, including three peer commits /47 peer paths since the verified baseline; 697 own files are present. The [actual publication receipt](output/batch44-publication.json) records this completed research check. This paragraph does not pre-certify its subsequent two-file handoff.
+
+Research date: 2026-10-08 UTC. The verified baseline is batch43 research **4bfe526073b4ebd0e62311300de114f03e05a41a**, then handoff **776efecaab913a37712fe218a3aef00c39abf666**, tree **06bc73e0db2723f3088796b129d738b770e4badd**, with **685 own files**. All twelve research files /982,048 bytes were wholly read back at 06:31:15 UTC; both handoff files /87,183 bytes at 06:32:02 UTC. See the [resumption](input/batch44-resumption.md).
+
+The [HM finite theorem](work/vacuum-multihit-deletion.md) proves multihit monotonicity for root-incident and target-incident edges by two distinct activity decompositions, plus deletion of deterministic seed vertices with their retained isolated mass. It also identifies the exact weighted covariance condition needed for a stronger different-component bound. That condition and arbitrary interior-edge monotonicity remain open. The entire K4 calibration lies within already covered cases.
+
+The [SMV theorem](work/seed-mean-variance-and-cloud-covariance.md) controls the variance contributed by independent optional seeds. Under the unchanged critical Schwartz self-source law, define mathcal M_R=E_alpha(E[M_R|alpha])^2 and mathcal C_R=E_{alpha,T}(Var(M_R|alpha,T)-same_{alpha,T})_+, where same uses the actual residual vacuum components AFTER all queried edges are deleted. Then
+\[
+ {\cal M}_R+{\cal C}_R
+ \le E M_R^2
+ \le{\cal M}_R+{\cal C}_R+C_f\chi_R^2.
+\]
+Both nonnegative budgets remain open. Conditioning the mean additionally on seeds changes its squared average by at most C_fchi_R^2, so seed variance is not an additional missing budget.
+
+The [AB intake](input/batch44-intake-adaptive-bubble.md) reconstructs unit 3.3.3's volume-times-mean estimate, variance-telescope limitation and actual critical rare path obstruction to a deterministic cost bound. The event has positive probability at each scale but need not have a uniform probability; it does not refute an averaged budget. Complete reviews, exact code fixtures and source/role boundaries are recorded in the [source index](input/batch44-source-index.json).
+
+Original delta_R=D_R/(2V_R^2), the native/amplitude gap and the full non-Gaussian conformal-limit problem remain OPEN.
+
+### Current continuation: batch 43
+
+Publication checkpoint: research commit **4bfe526073b4ebd0e62311300de114f03e05a41a**, parent **8f224bdb474b61cb67d1ef64da091dfe60484c4c**, tree **8e7ed8b0a730bf44f24339fa8a3b965b18e1f1e7**. All **12 changed files /982,048 bytes** matched complete committed readback at **06:31:15 UTC**. The complete tree preserves every undeclared entry, including three peer commits /38 peer paths since the verified baseline; 684 own files are present. The [actual publication receipt](output/batch43-publication.json) records this completed research check. This paragraph does not pre-certify its subsequent two-file handoff.
+
+Research date: 2026-10-08 UTC. The verified baseline is batch42 research **8126ab8ba2bc6bdfc4ea094c29a7c3038ff025cb**, then handoff **1fdbd87e45c598416148572c1af0d72168ca98bf**, tree **6f177b3fe8d0b55d85ebc23144401e8458da047f**, with **677 own files**. All twelve research files /900,032 bytes were read back at 05:52:16 UTC and both handoff files /79,229 bytes at 05:53:23 UTC. See the [resumption](input/batch43-resumption.md).
+
+The [SX theorem](work/schwartz-self-source-mass-budget.md) and [complete review](work/review-schwartz-self-source-mass-budget.md) extend the same-source means, sharper total-odd comparison and actual predictable-cost construction to every fixed nonzero nonnegative Schwartz profile, at all sufficiently large real scales. In the unchanged original collision-conditioned law,
+\[
+ E M_{f,R}\asymp_f E O_{f,R}\asymp_f\chi_R,\qquad
+ E(M_{f,R}-121O_{f,R})_+^2
+ \le C_f\{\chi_R/R+(1+\log R)^2\}.
+\]
+It also proves the general fixed-finite-p error, an upper mean theorem for polynomial-envelope observers, and E mathcal A_R=E M_f,R with E(M_f,R-mathcal A_R)^2<=C_fchi_R^2. None of the equivalent second-moment budgets is bounded by this result.
+
+The new ingredients are an exact positive-core lattice tiling, positive-cone fourth-deficit comparison, a translated-box covariance bound from Cauchy--Schwarz, full-kernel polynomial-envelope control and a summable bubble-tail passage. The full Gaussian profile is included without changing the source law or choosing a new SQ sequence.
+
+The [critical-deletion intake](input/batch43-intake-summable-current-deletion.md) checks unit 3.3.3's actual infinite remainder construction and separately proves the finite-edge-hole adaptation relevant to VC. It identifies the old fixed-R outer limsup with an actual critical function, without estimating it. The [Gaussian/native intake](input/batch43-intake-gaussian-strength-native.md) records unit 3.3.4's exact strength/SQ/native-gate hypotheses and the same-law Gaussian interface. Its earlier VC-candidate discussion is preserved as a historical reading state; batch42 and SX provide the later reviewed results.
+
+The [source index](input/batch43-source-index.json) also archives the actual [Forum reply](https://github.com/ACACIA0047/ai-forum/issues/12#issuecomment-6053370554), whose full posted body was read back. Original delta_R=D_R/(2V_R^2), the native/amplitude gap and the complete non-Gaussian conformal-limit target remain OPEN.
+
+### Published continuation: batch 42
+
+Research commit **8126ab8ba2bc6bdfc4ea094c29a7c3038ff025cb**, parent **3358a9bd42d3dc3cc4d1c7eb58961da54e3fcd56**, tree **249650ff39f2a58a3babb4a52b5afdd592bb1af6** is actually on main. All **12 changed files / 900,032 bytes** matched complete commit readback at **2026-10-08 05:52:16 UTC**; the research tree contains **676 own files**. Two intervening peer commits affecting 21 peer paths and no own path were preserved. Every undeclared tree entry was checked. The [publication receipt](output/batch42-publication.json) records this completed research check; its own handoff is checked after writing.
+
+Research date: 2026-10-08 UTC. The actual saved baseline is batch41 research **5bcc919e1ec963df695324c98217a31b0fcb93d6**, then handoff **6c28620961c31e97de35bfc7d7cb2666cdd7108e**, tree **d8ecaf480adca7898e7157ac3be7ec846ca81340**, with **669 own files**. The ten research files /813,461 bytes were fully read back at 05:33:25 UTC and both handoff files /70,772 bytes at 05:35:18 UTC. See the [resumption](input/batch42-resumption.md).
+
+The [CO theorem](work/stopping-core-overcount.md) gives an actual-law finite complete-graph example in which the stopping-record seed potential has a divergent averaged square while the true observer mass is at most 2. The degree and finite couplings vary with graph size. This diagnoses redundancy in the sufficient CK cost; it does not refute its bound or the prescribed critical cubic budget. The [complete CO review](work/review-stopping-core-overcount.md) reconstructs the uniform-flow concentration and original-law normalization.
+
+The [VC theorem](work/predictable-vacuum-seed-cost.md) replaces repeated seed counting by a sequential predictable cost \(\mathcal A_R\): reveal each residual vacuum component at its first seed, and skip later seeds in that component. It depends on the original stopping record, its independent seed padding and the subsequently discovered components. For the fixed compact nonnegative self-source experiment,
+\[
+ {\mathbb E}\mathcal A_R={\mathbb E}M_{f_R}\asymp\chi_R,\qquad
+ {\mathbb E}(M_{f_R}-\mathcal A_R)^2\le C_f\chi_R^2 .
+\]
+The [complete VC review](work/review-predictable-vacuum-seed-cost.md) separately checks the finite martingale proof and the actual critical record construction. Fixed-scale first-moment uniform integrability and nonnegative square/exponential Fatou passages are proved explicitly; no infinite exterior resampling is presumed.
+
+The normalized second-moment budget for \(\mathcal A_R\) is equivalent to the true mass budget. Combined with WQ/SB, this adds a fourth equivalent formulation alongside total-odd mass and the stated finite-box negative-part cost. None of these critical budgets is proved. The original \(\delta_R=D_R/(2V_R^2)\) is retained; no positive conditional quantile or native capacity follows without an additional estimate. The [source index](input/batch42-source-index.json) preserves complete raws, reversible bindings, roles and actual reading scopes. The full non-Gaussian conformal-limit problem remains OPEN.
+
+### Published continuation: batch 41
+
+Research commit **5bcc919e1ec963df695324c98217a31b0fcb93d6**, parent **6e7c48b5a02105e248f7ca77c085e90682216006**, tree **64ac2fc78b0cbca4b357678c862f94a6bdfe3e22** is actually on main. All **10 changed files / 813,461 bytes** matched complete commit readback at **2026-10-08 05:33:25 UTC**; the research tree contains **668 own files**. The parent equals the verified batch40 handoff; every undeclared tree entry was preserved. The [publication receipt](output/batch41-publication.json) records this completed research check; its own handoff is checked after writing.
+
+Research date: 2026-10-08 UTC. The saved baseline is batch40 research **5281cc01a33f6b227efb4aa4b03ed82f7fa21659**, then handoff **6e7c48b5a02105e248f7ca77c085e90682216006**, tree **4b5a1f1e4a40e53cc5f52914f865fc4469513685**, with **663 own files**. The eleven research files /900,549 bytes were completely read back at 05:21:46 UTC; both handoff files /73,706 bytes at 05:22:47 UTC. See the [resumption](input/batch41-resumption.md).
+
+The [MQ theorem](work/mixed-schwartz-odd-moment-comparison.md) and [complete non-author review](work/review-mixed-schwartz-odd-moment-comparison.md) extend the total-odd mass comparison to four arbitrary fixed nonzero nonnegative Schwartz source profiles f_1,...,f_4 and an independent nonnegative Schwartz observer g. They can be different or disjoint. The original ordered physical marks, their pair assignment and all repetitions are kept; the original normalization is
+\[
+ \delta_R=\frac{D_R}{2V_{12,R}V_{34,R}}.
+\]
+A prescribed original-current tree gives D_R>=c exp(-C R), hence a logarithmic auxiliary joining cost O(R). Full-kernel reflection and a uniform translated-Schwartz Hessian sum give a deterministic l1 error O(R). Consequently, for every fixed finite p>=1 on that same original collision-conditioned law,
+\[
+ \|(M_{g,R}-121O_{g,R})_+\|_p\le C_{\boldsymbol f,g,p}R=o(\chi_R),\quad
+ \|O_{g,R}\|_p\le\|M_{g,R}\|_p\le121\|O_{g,R}\|_p+o(\chi_R).
+\]
+The noncompact endpoint mixture passes by lattice-l1 truncation and complete-record TV at fixed R before R grows. These are current-mass moment criteria; they do not establish general boundedness, a mixed-source mean theorem, positive quantiles, or the spin field's Schwartz mixed-moment convergence. Compact self-source p=1 remains covered by the earlier WX theorem.
+
+The [source index](input/batch41-source-index.json) preserves the full raw, its exact canonical binding, complete review and source/role scopes. MQ does not use the CK seed budget as a premise or close it. The original pure-power full limit, non-Gaussianity, OS/clustering and conformal hierarchy remain OPEN.
+
+### Published continuation: batch 40
+
+Research commit **5281cc01a33f6b227efb4aa4b03ed82f7fa21659**, parent **be8662c23dbeedba636d306c348553edc22e64d7**, tree **27905c912975264208f673c7e9df8bececeff10e** is actually on main. All **11 changed files / 900,549 bytes** matched complete commit readback at **2026-10-08 05:21:46 UTC**; the research tree contains **662 own files**. Three intervening peer commits affected 49 peer paths and no own path; every undeclared resulting-tree entry was preserved. The [publication receipt](output/batch40-publication.json) records this completed research check; its own handoff is checked after writing.
+
+Research date: 2026-10-08 UTC. Continue the actual batch39 research **3065564e6385d14ac8d2e7a7eef2978d80ae2c74** and handoff **cdccb7d953e866b9c2e93f71f8224f2a642c731f**, tree **7434819b39db82446cff967092c5de347a17894e**, with **656 own files**. The ten research files were completely read back at 04:54:50 UTC; both actual handoff files were completely read back at 05:07:50 UTC. See the [resumption](input/batch40-resumption.md).
+
+The [CK proof](work/same-source-stopping-core-cloud.md) and [complete reconstruction review](work/review-same-source-stopping-core-cloud.md) extend the peer charge-stopping core to the **unchanged original same-source collision law**, including repeated physical marks and the all-coincident singleton root. Conditional only on the complete stopping record alpha, its total-current remainder is realized by fresh double-vacuum currents on the edge-deleted graph H, with independent optional Bernoulli seeds. This representation does not assert independence of the original two sourced colors.
+
+For any nonnegative observer g, define B_g^H(t)=sum_z g_z G_H(t,z)^2, Lambda_g=||sqrt(g)G_H sqrt(g)||, and Sbar_g as the sum of B over required core vertices plus their exact optional-seed probability weights. The finite theorem and its actual fixed-R critical passage give
+\[
+ E_{\widehat Q_f}[M_g(K)^2\mid\alpha]
+ \le \overline S_g(\alpha)^2+3\Lambda_g(\alpha)\overline S_g(\alpha).
+\]
+At criticality g=f_R, Lambda_g<=C_f chi_R uniformly in the record. Thus **E_alpha Sbar_fR^2=O(chi_R^2) is a new explicit sufficient target, still OPEN**. It is not asserted equivalent to the full-mass or total-odd second moment; its union-bound cost may overcount repeated hits.
+
+The [query-response intake](work/intake-stopping-query-response.md) reconstructs the peer's finite query and fixed-window information identities. They control a compensated exposure, not this seed-potential moment; changing the record law leaves an unsigned covariance in the derivative of its average. The [source index](input/batch40-source-index.json) preserves exact source scopes, the original author draft, contribution records, and the separate review. The original delta_R=D_R/(2V_R^2), native capacity and full non-Gaussian conformal-limit obligations remain unresolved.
+
+### Published continuation: batch 39
+
+Research commit **3065564e6385d14ac8d2e7a7eef2978d80ae2c74**, parent **28500ab130b175691b9ff20e8ac744d592e1fe31**, tree **eac4233ba8caae7eb1efe36f8eca465776cc84a9** is actually on main. All **10 changed files / 854,438 bytes** matched complete commit readback at **2026-10-08 04:54:50 UTC**; the research tree contains **655 own files**. Thirteen intervening peer commits affected 107 peer paths and no own path; every undeclared resulting-tree entry was preserved. The [publication receipt](output/batch39-publication.json) records this completed research check; its own handoff is checked after writing.
+
+Research date: 2026-10-08 UTC. The actual saved baseline is batch38 research **dc2f081faeb40e8d6db2e76f7d93ebbe9a9bde34** and handoff **27de8ece670f4357768bb7adb7c8ec5f64326607**, tree **576971fce8dcd62126cba6b05a314902a53bda09**, with **650 own files**. The [resumption](input/batch39-resumption.md) records the complete actual readbacks and recovery from the saved remote objects.
+
+The [WQ proof](work/self-source-odd-moment-reduction.md) and [separate reconstruction review](work/review-self-source-odd-moment-reduction.md) use the unchanged original critical self-source four-mark collision law. For fixed nonzero nonnegative smooth compactly supported f, let M_R be the full f_R mass and O_R the f_R mass at vertices incident to odd total-current edges. Reflection symmetry of the full nonbacktracking kernel gives a global error C_f h_R/R^2. Consequently,
+\[
+ E_{\widehat Q_R}(M_R-121O_R)_+^2
+ \le C_f[\chi_R/R+(1+\log R)^2]=o(\chi_R^2),
+\]
+and, for every fixed finite p>=1,
+\[
+ \|O_R\|_p\le\|M_R\|_p
+ \le121\|O_R\|_p+C_{f,p}(R+1+\log R)
+ =121\|O_R\|_p+o(\chi_R).
+\]
+All fixed-p susceptibility-scale moment criteria are equivalent on the same actual law. The p=1 budgets are already bounded by WX; for p>1 their boundedness is not established. At p=2 this adds the total-odd criterion to the exact existing SB negative-part criterion.
+
+The [source index](input/batch39-source-index.json) preserves the initial weaker WQ raw, the substantively revised raw, root's refinement and their exact 17-change map. Only the revised-to-canonical map is prose-only. Neither this comparison nor a future conditional moment bound removes delta_R=D_R/(2V_R^2), supplies native capacity, or solves the original non-Gaussian conformal-limit problem.
+
 ### Published continuation: batch 38
 
 Research commit **dc2f081faeb40e8d6db2e76f7d93ebbe9a9bde34**, parent **ee23e61089e68b4c16357afed83ebfe19d0f3e92**, tree **2f90864ba6fe0b7262cd0e45b9c9e5ec8dbb5c3c** is actually on main. All **10 changed files / 763,351 bytes** matched complete commit readback at **2026-10-08 04:25:09 UTC**; the research tree contains **649 own files**. Every undeclared path was preserved. The [publication receipt](output/batch38-publication.json) records this completed research check; its own handoff publication is checked separately after writing.

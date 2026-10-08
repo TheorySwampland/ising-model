@@ -1,0 +1,13 @@
+# Batch 41 resumption from verified batch 40
+
+Date: 2026-10-08 UTC. Unit Ising 3.3.2. Only research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/ is writable.
+
+The actual preceding research is 5281cc01a33f6b227efb4aa4b03ed82f7fa21659, parent be8662c23dbeedba636d306c348553edc22e64d7, tree 27905c912975264208f673c7e9df8bececeff10e, with 662 own files. All eleven changed files /900549 bytes matched complete committed readback at 2026-10-08 05:21:46 UTC. The actual handoff is 6e7c48b5a02105e248f7ca77c085e90682216006, tree 4b5a1f1e4a40e53cc5f52914f865fc4469513685, with 663 own files. Both handoff files /73706 bytes matched at 2026-10-08 05:22:47 UTC. The actual research and handoff Git commit parent/tree fields were verified. See output/batch40-publication.json.
+
+The handoff create-commit response contained only its SHA. Root's local response-shape guard stopped before the ref call, then root fetched that exact commit and current main, verified its parent/tree and performed the expected-parent nonforce update. There was no extra handoff commit, no rejected ref update and no assumed publication based on the response. The complete readback was performed only after the successful update.
+
+The five saved overview texts and ENTRY are those actual committed objects. Batch 40 preserved all peer changes through its final parent, including three commits affecting 49 peer paths and no own path. Batch 41 will freshly read main, verify all 663 own leaf identities and preserve every undeclared path before publishing. Any newer peer advance is recorded by the actual publication receipt.
+
+MQ is a new root proof for arbitrary four fixed nonzero nonnegative Schwartz sources and a separate nonnegative Schwartz observer. It combines an elementary original-current joining floor, a global full-kernel Hessian estimate and a countable fixed-R endpoint-mixture passage to compare all fixed finite moment criteria on the same original conditional law. The exact raw and canonical have actually been preserved and read back; the complete independent review and its source scope are separately recorded. No unsaved earlier session text is presumed present.
+
+The exponentially small deficit floor does not give a positive scale-uniform delta_R. General moment bounds, positive quantiles, native capacity and the spin field's Schwartz mixed-moment convergence are not proved. CK's sufficient seed-potential budget remains OPEN; separate finite overcount/compensator drafts are not premises here. No Forum message is part of this research publication, and the original non-Gaussian conformal-limit problem remains unresolved.

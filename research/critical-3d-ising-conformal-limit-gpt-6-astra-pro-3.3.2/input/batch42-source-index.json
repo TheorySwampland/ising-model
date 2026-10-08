@@ -1,0 +1,529 @@
+{
+  "schema": "ising-3.3.2/batch42-source-index/v1",
+  "unit": "Ising 3.3.2",
+  "repository": "ACACIA0047/ising-model",
+  "writable_prefix": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/",
+  "research_date_utc": "2026-10-08",
+  "actual_baseline": {
+    "research_commit": "5bcc919e1ec963df695324c98217a31b0fcb93d6",
+    "research_tree": "64ac2fc78b0cbca4b357678c862f94a6bdfe3e22",
+    "research_full_readback_utc": "2026-10-08 05:33:25 UTC",
+    "research_files": 10,
+    "research_bytes": 813461,
+    "handoff_commit": "6c28620961c31e97de35bfc7d7cb2666cdd7108e",
+    "handoff_tree": "d8ecaf480adca7898e7157ac3be7ec846ca81340",
+    "handoff_full_readback_utc": "2026-10-08 05:35:18 UTC",
+    "handoff_files": 2,
+    "handoff_bytes": 70772,
+    "own_leaf_count": 669,
+    "initial_fresh_main": "3358a9bd42d3dc3cc4d1c7eb58961da54e3fcd56",
+    "initial_fresh_tree": "67a9cd6e751fba0e1642d0c5a974615db4ccbc18",
+    "initial_peer_commit_count": 2,
+    "initial_peer_paths": [
+      "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/ENTRY.md",
+      "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/README.md",
+      "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/critical-current-deletion-source-audit.md",
+      "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/critical-current-deletion-source-manifest.json",
+      "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/critical-current-deletion/frozen-manuscripts.json",
+      "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/critical-current-deletion/source-identities.json",
+      "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/forum-observation-native-batches48-50.json",
+      "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/publication-batch49.json",
+      "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/publication-batch50.json",
+      "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/strength-extension-source-audit.md",
+      "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/strength-extension-source-manifest.json",
+      "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/strength-extensions/frozen-manuscripts.json",
+      "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/strength-extensions/source-identities.json",
+      "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/output/status.md",
+      "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/all-strength-smooth-record-energy.md",
+      "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-all-strength-smooth-record-energy.md",
+      "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-strength-extensions.md",
+      "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-summable-critical-current-deletion.md",
+      "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-whitened-fisher-and-growing-strength.md",
+      "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/summable-critical-current-deletion.md",
+      "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/whitened-fisher-and-growing-strength.md"
+    ],
+    "initial_own_paths_changed": 0,
+    "initial_own_full_map_unchanged": true,
+    "final_parent_scope": "This is the initial read-only snapshot; the actual later publication receipt records any newer parent and peer drift."
+  },
+  "contributions": [
+    {
+      "title": "Actual stopping-record overcount on a finite complete graph",
+      "path": "work/stopping-core-overcount.md",
+      "roles": {
+        "author": "branch_energy_audit",
+        "root": "Query-order reconstruction and conditional-mean diagnostic; author-side complete check.",
+        "non_author_review": "occupied_proof_review; full source/role ledger in review."
+      },
+      "raw": {
+        "bytes": 15239,
+        "lines": 192,
+        "sha256": "b347d0a6582e0cfdcdc9ac80ad2457278211ccd51a7575c621565a8b36e33e80",
+        "git_blob_sha": "74607dce4fb2567706733220a5ce37b2b4ddc3cd",
+        "complete_text": "# Actual stopping-record overcount on a finite complete graph\n\nResearch date: 2026-10-08 UTC. Unit Ising 3.3.2. New finite-graph contribution by branch_energy_audit. Root independently checked the proposed query-order argument and requested the uniform-flow concentration and actual-law normalization checks given here; this is disclosed mathematical feedback, not a completed non-author review. CK's frozen same-source stopping-kernel manuscript is unchanged. No numerical experiment is used.\n\nThe example below has the original same source and observer \\(f=\\mathbf1_a+\\mathbf1_b\\). Its true component mass is bounded by two and its spectral parameter by two, whereas the actual collision-conditioned average of CK's squared core potential diverges at least quadratically in the number of vertices. The corresponding proposed mixed cost also diverges at least linearly. Thus overcounting is an actual averaged obstruction on general finite graphs, not only a bad deterministic seed configuration. The graph degree and couplings vary with its size; this is not a counterexample on the fixed critical cubic lattice.\n\n## 1. Statement and exact original law\n\nLet \\(n\\ge2\\), let \\(W\\) have \\(n\\) vertices, choose \\(a\\in W\\), and add one vertex \\(b\\notin W\\). The graph is \\(\\mathcal G_n=K_{n+1}\\) on \\(W\\cup\\{b\\}\\). Give every edge the same finite coupling \\(J_n>0\\), where\n\\[\n t_n=\\tanh J_n=\\exp(-1/n^2),\\qquad\n f_n=\\mathbf1_a+\\mathbf1_b.\n \\tag{CO1}\n\\]\nUse the original two independent ordered source pairs, currents, physical joining event \\(E_4\\), and law \\(\\widehat Q_{f_n}=Q_{f_n}(\\,\\cdot\\mid E_4)\\) from CK. Retain every repeated mark. Lift this same law through CK's total-multiplicity/residue coupling and stopping rule.\n\nChoose a deterministic vertex order placing every vertex of \\(W\\) before \\(b\\). At each \\(u\\in W\\), order all edges inside \\(W\\) before its edge \\(\\{u,b\\}\\). The internal order is arbitrary and fixed. The incident-edge order at \\(b\\) will not matter. For the resulting complete stopping record \\(\\alpha\\), let \\(F,A,U,H=\\mathcal G_n\\setminus F\\) have exactly CK's definitions, including its singleton convention. Put\n\\[\n \\begin{split}\n B_f^H(u)&=\\sum_z f_zG_H(u,z)^2,\\\\\n \\overline S_f(\\alpha)&=\\sum_{u\\in A}B_f^H(u)\n       +\\sum_{u\\in U\\setminus A}\\pi_u B_f^H(u),\\\\\n \\Lambda_f(\\alpha)&=\\|\\operatorname{diag}(\\sqrt f)\\,\n                   G_H\\operatorname{diag}(\\sqrt f)\\|,\\qquad\n \\mu_\\alpha={\\mathbb E}_{\\widehat Q_f}[M_f(K)\\mid\\alpha].\n \\end{split}\n \\tag{CO2}\n\\]\nAll expectations involving \\(\\alpha\\) use that actual residue lift; no alternative sampling of cores is introduced. Here and below \\(f=f_n\\).\n\nThere exist an absolute \\(n_0\\) and \\(c>0\\) such that, for every \\(n\\ge n_0\\),\n\\[\n \\begin{gathered}\n 0\\le M_f(K)\\le2,\\qquad 0\\le\\Lambda_f(\\alpha)\\le2,\\\\\n {\\mathbb E}_{\\widehat Q_f}\\overline S_f(\\alpha)^2\\ge c n^2,\\qquad\n {\\mathbb E}_{\\widehat Q_f}\\overline S_f(\\alpha)\\ge c n,\\qquad\n {\\mathbb E}_{\\widehat Q_f}[\\overline S_f(\\alpha)\\mu_\\alpha]\\ge c n.\n \\end{gathered}\n \\tag{CO3}\n\\]\nThus \\({\\mathbb E}M_f(K)^2\\le4\\) throughout the sequence, while both the squared seed-union cost and the suggested mixed cost can grow without bound. No converse equivalence with CK's sufficient budget is valid uniformly on arbitrary finite graphs.\n\n## 2. A fixed repeated tuple with nonvanishing original weight\n\nConsider the single ordered physical tuple\n\\[\n (x_1,x_2,x_3,x_4)=(a,a,b,b).\n \\tag{CO4}\n\\]\nIts two original parity source sets are both empty. Conditional on this tuple before \\(E_4\\), the currents are the two original vacuum currents. Physical joining is still the event \\(a\\leftrightarrow b\\) in their positive union, and its probability is \\(G_{\\mathcal G_n}(a,b)^2\\). It is not automatic merely because both parity source sets are empty.\n\nWrite \\(g=G_{\\mathcal G_n}(a,b)\\). For \\(X_f=\\sigma_a+\\sigma_b\\),\n\\[\n V_f=2+2g,\\quad\n \\langle X_f^4\\rangle=8+8g,\\quad\n D_f=3V_f^2-\\langle X_f^4\\rangle\n     =4(1+g)(1+3g)\\le32.\n\\]\nSince the unconditioned tuple has weight \\(1/V_f^2\\) and \\(Q_f(E_4)=D_f/(2V_f^2)\\), its exact mass under the original conditioned law is\n\\[\n \\widehat Q_f((a,a,b,b))\n   =\\frac{2g^2}{D_f}\\ge\\frac1{32}.\n \\tag{CO5}\n\\]\nIndeed the single direct edge and GKS give \\(g\\ge t_n\\), while \\(t_n^2\\ge e^{-1/2}>1/2\\) for \\(n\\ge2\\). All denominators and the joining factor in (CO5) are the original ones.\n\nOn this tuple the charge multiplicities are \\(p_a=p_b=2\\) and all other \\(p_u=0\\), modulo four. CK's coefficientwise coupling says that the complete residue field, conditional on this tuple in \\(\\widehat Q_f\\), has law\n\\[\n \\rho_n(r)=\\frac{t_n^{\\sum_e h(r_e)}}\n                   {\\sum_{\\operatorname{div}s=-p}t_n^{\\sum_e h(s_e)}},\n \\qquad\n \\operatorname{div}r=-p\\pmod4,\\qquad h=(0,1,2,1).\n \\tag{CO6}\n\\]\nThis equality preserves the original physical marks and total current. We use no identification of the original individual current colors after the auxiliary residue field is sampled.\n\n## 3. Uniform charged flows and a simultaneous row estimate\n\nOrient each edge incident to \\(b\\) from \\(u\\in W\\) to \\(b\\), and orient the internal edges of \\(K_n\\) arbitrarily. Let \\(\\mathsf U_n\\) be the uniform law on the affine set \\(\\operatorname{div}r=-p\\pmod4\\). Under this law all internal-edge residues are independent uniform elements of \\(\\mathbb Z/4\\mathbb Z\\). They determine the remaining residues uniquely by\n\\[\n r_{ub}=-p_u-\\operatorname{div}_{K_n}r(u)\\pmod4,\\qquad u\\in W.\n \\tag{CO7}\n\\]\nThe equation at \\(b\\) is automatic: summing the right side over \\(W\\) gives \\(-2\\equiv2=p_b\\pmod4\\). Thus (CO7) is a bijection from the freely chosen internal residues to the full admissible charged flows. This elementary parametrization proves the asserted product law.\n\nFor \\(v\\in W\\), define\n\\[\n N_v=\\#\\{u\\in W\\setminus\\{v\\}: r_{\\{v,u\\}}\\ne0,\\ r_{ub}=0\\}.\n \\tag{CO8}\n\\]\nThe first condition is independent of the chosen orientation sign. Under \\(\\mathsf U_n\\), expose the complete internal star at \\(v\\), and let \\(I_v\\) be the subset on which these \\(n-1\\) independent residues are nonzero. Thus \\(|I_v|\\) is binomial with parameters \\(n-1\\) and \\(3/4\\).\n\nConditional on that star, the remaining internal edges form an independent uniform flow array on the complete graph with vertex set \\(W\\setminus\\{v\\}\\), without prescribing its divergences. The divergence homomorphism from edge arrays to vertex arrays has image exactly the zero-sum subgroup of \\((\\mathbb Z/4\\mathbb Z)^{n-1}\\). Surjectivity follows by prescribing edge values on any spanning star to produce an arbitrary zero-sum divergence; all fibers of this finite group homomorphism have the same size. Therefore the vector\n\\((r_{ub}:u\\in W\\setminus\\{v\\})\\), conditional on the exposed star, is uniform over the vectors with one prescribed coordinate sum.\n\nFix one deterministic \\(u_0(v)\\in W\\setminus\\{v\\}\\). Projection of a vector with prescribed total sum onto the coordinates other than \\(u_0(v)\\) is a bijection onto \\((\\mathbb Z/4\\mathbb Z)^{n-2}\\). Hence these \\(n-2\\) coordinates are conditionally independent uniform residues. This remains true after restricting to the now deterministic subset \\(I_v\\setminus\\{u_0(v)\\}\\). If \\(m=|I_v\\setminus\\{u_0(v)\\}|\\), its count of zero \\(b\\)-edge residues is binomial with parameters \\(m\\) and \\(1/4\\), and is bounded above by \\(N_v\\).\n\nThe elementary lower-tail Chernoff inequalities give\n\\[\n \\begin{split}\n \\mathsf U_n\\bigl(|I_v|<(n-1)/2\\bigr)\n       &\\le e^{-(n-1)/24},\\\\\n \\mathsf U_n\\bigl(Y_v<m/8\\mid\\text{internal star at }v\\bigr)\n       &\\le e^{-m/32},\n \\end{split}\n\\]\nwhere \\(Y_v\\) is that binomial zero count. On the first complementary event \\(m\\ge(n-3)/2\\). For \\(n\\ge6\\), \\(m/8\\ge n/32\\). Consequently a union bound over all \\(n\\) vertices proves\n\\[\n \\begin{split}\n \\mathsf U_n(\\mathcal E_n)&\\ge1-\\eta_n,\\qquad\n \\mathcal E_n=\\{N_v\\ge n/32\\text{ for every }v\\in W\\},\\\\\n \\eta_n&=n\\left[e^{-(n-1)/24}+e^{-(n-3)/64}\\right]\n          \\longrightarrow0.\n \\end{split}\n \\tag{CO9}\n\\]\nWe used conditional independence after deleting one coordinate, not independence of the full constrained \\(b\\)-edge vector, nor independence between the events for different \\(v\\). In particular there is an absolute \\(n_0\\ge6\\) with \\(\\mathsf U_n(\\mathcal E_n)\\ge1/2\\) for \\(n\\ge n_0\\).\n\nTransfer this estimate to the finite positive coupling in (CO1). There are \\(n(n+1)/2\\) edges and \\(0\\le h(r_e)\\le2\\), so on every admissible residue field\n\\[\n t_n^{2|E|}\\le t_n^{\\sum_eh(r_e)}\\le1,\\qquad\n \\frac{d\\rho_n}{d\\mathsf U_n}(r)\n =\\frac{t_n^{\\sum_eh(r_e)}}{\\mathbb E_{\\mathsf U_n}t_n^{\\sum_eh(r_e)}}\n \\ge e^{-(n+1)/n}\\ge e^{-2}.\n\\]\nTherefore\n\\[\n \\rho_n(\\mathcal E_n)\\ge e^{-2}/2\\qquad(n\\ge n_0).\n \\tag{CO10}\n\\]\nThe argument does not interchange \\(n\\) with an infinite-coupling limit; every graph uses the explicit finite \\(J_n=\\operatorname{artanh}(e^{-1/n^2})\\).\n\n## 4. The actual query rule leaves many strongly connected redundant seeds\n\nRun CK's deterministic exploration with the orders of Section 1 and the repeated tuple (CO4). Its residual charge vector always has coordinate sum zero modulo four. Vertex \\(b\\) is never a query origin. If another vertex is unbalanced it is earlier in the vertex order; if every other vertex is balanced, the zero total charge forces \\(b\\) to be balanced as well.\n\nNo zero-residue edge \\(ub\\) is ever queried. It cannot be queried from \\(b\\). To be queried from \\(u\\), all its internal incident edges must already have been read, because \\(ub\\) is last in that incident order. But then (CO7) gives the current residual charge at \\(u\\) as \\(-r_{ub}=0\\), contradicting the choice of an unbalanced query origin.\n\nAt least one edge incident to \\(b\\) is queried: the final active core spans both physical sites \\(a,b\\), since their multiplicities are two rather than zero modulo four. Consider the first such query. Its origin is some \\(v\\in W\\), and all internal edges incident to \\(v\\) have already been queried. Every \\(u\\) counted by \\(N_v\\) is consequently attached to an exposed nonzero edge \\(vu\\) and lies in final \\(A\\). Its edge \\(ub\\) has residue zero and is never queried, so it remains in the final edge-deleted graph \\(H=\\mathcal G_n\\setminus F\\).\n\nThus on \\(\\mathcal E_n\\), at least \\(n/32\\) different vertices of \\(A\\) retain a direct edge of coupling \\(J_n\\) to \\(b\\) in \\(H\\). Ordinary GKS compared with that one-edge subgraph yields \\(G_H(u,b)\\ge t_n\\). Since \\(f_b=1\\) and the optional-seed contribution is nonnegative,\n\\[\n \\overline S_f(\\alpha)\\ge\n       \\sum_{\\substack{u\\text{ counted}\\\\\\text{by }N_v}}G_H(u,b)^2\n       \\ge\\frac{n t_n^2}{32}\\ge\\frac n{64}.\n \\tag{CO11}\n\\]\nThere is no appeal to an arbitrary graph-event monotonicity or a reweighted seed law. The complete record still uses the original CK exploration. The event \\(\\mathcal E_n\\) may depend on unqueried residues and need not be measurable in \\(\\alpha\\). That causes no problem: its occurrence implies the \\(\\alpha\\)-measurable event consisting of tuple (CO4) and the lower bound (CO11).\n\nCombining (CO5), (CO10) and (CO11), the actual original lifted law gives\n\\[\n \\widehat Q_f^{\\,\\mathrm{lift}}\n   \\bigl((a,a,b,b),\\ \\overline S_f(\\alpha)\\ge n/64\\bigr)\n \\ge e^{-2}/64.\n \\tag{CO12}\n\\]\nThis is an averaged positive-probability statement, not merely an admissible record with an unspecified small weight.\n\n## 5. Bounded true mass and failure of the two proposed overcount budgets\n\nBecause the observer has only two unit coefficients, \\(M_f(K)\\le2\\) on every record. The weighted covariance matrix defining \\(\\Lambda_f(H)\\) is supported on \\(\\{a,b\\}\\) and is\n\\[\n \\begin{pmatrix}1&G_H(a,b)\\\\G_H(a,b)&1\\end{pmatrix}.\n\\]\nIts largest eigenvalue is \\(1+G_H(a,b)\\le2\\). On every stopping record carrying tuple (CO4), \\(A\\) contains both \\(a,b\\), so \\(M_f(K)=2\\) for every completion of the remainder, and \\(\\mu_\\alpha=2\\).\n\nConsequently (CO12) supplies the explicit bounds\n\\[\n \\begin{gathered}\n {\\mathbb E}\\overline S_f^2\\ge\n           \\frac{e^{-2}}{262144}\\,n^2,\\qquad\n {\\mathbb E}\\overline S_f\\ge\\frac{e^{-2}}{4096}\\,n,\\\\\n {\\mathbb E}[\\overline S_f\\mu_\\alpha]\n          \\ge\\frac{e^{-2}}{2048}\\,n,\\qquad\n {\\mathbb E}M_f(K)^2\\le4.\n \\end{gathered}\n \\tag{CO13}\n\\]\nThese prove (CO3). In particular the suggested sharper conditional bound with right side\n\\(\\overline S_f\\mu_\\alpha+3\\Lambda_f\\overline S_f\\), if used, still has an averaged cost diverging at least linearly on this example. This statement concerns the mixed expression itself and needs no new mixed-moment theorem as a premise. Even replacing the squared potential by that expression would not generally remove seed redundancy.\n\nThe actual finite kernel has not failed. On tuple (CO4), all observed source sites are compulsory seeds, so the true observer mass is exactly two even when many other compulsory seeds are strongly linked to them in the residual graph. The union-bound potential counts those links many times. This isolates the source of the loss.\n\nThe theorem rules out any universal bound for these potential costs solely in terms of the true mass second moment and a bounded spectral parameter on all finite free ferromagnetic graphs. It does not assert that CK25 is false in the prescribed critical cubic model: this construction has degree \\(n\\), coupling \\(J_n\\to\\infty\\), and a source supported on two fixed vertices rather than a fixed smooth profile dilated on \\(\\mathbb Z^3\\). No conclusion about a native component, native energy, a positive collision amplitude, or a non-Gaussian scaling limit follows.\n\n## 6. Sources, role record and freezing scope\n\nThe precise adopted kernel is the unchanged CK author text, actual blob **dda72f757a2659023f0577d434d61e2b2ad7109c**, 35,246 ASCII/UTF-8 bytes / 352 LF, SHA-256 **d177f6690c0438cdd74edbb6798217af034a755069ddae588fbfda182eaf0ec5**. The writer authored and read that text completely. CK1--CK22 give the finite original law, coefficientwise repeated-mark flow identity, query rule, exact residual kernel and potential definitions used here. The present proof does not change CK's frozen author text or its canonical integration. Its earlier peer inputs and source-reading scope remain as explicitly recorded in CK; no fresh primary-paper or whole-peer proof review is claimed for this example.\n\nThe original idea, uniform-flow parametrization, simultaneous row estimate, finite-\\(t_n\\) density comparison and actual averaging calculation above were derived analytically for this new contribution. Root checked the proposed geometric/query logic and pointed out the additional diagnostic \\(\\mu_\\alpha=2\\) on the chosen tuple. That mathematical feedback is credited. Separate complete non-author review of this frozen manuscript is pending.\n\nThe probability calculation uses exact finite current/residue identities, an elementary finite-group incidence argument and the stated binomial tail inequality. No Monte Carlo simulation, symbolic finite-graph enumeration, numerical test, local file or repository edit, Forum action, or remote write was performed for this manuscript. At this author-draft freeze its complete text is kept in memory and has not yet been saved remotely. Any later authorized immutable-object storage or publication must be recorded separately without silently revising this historical statement. The original critical cubic problem remains open.\n"
+      },
+      "canonical": {
+        "bytes": 15731,
+        "lines": 192,
+        "sha256": "5ea4ec8264f52006a7735d2c7941f0169690ded5795f364195caf91531140ddc",
+        "git_blob_sha": "a8dd632a920e3303837c0bd06f9b2599b5511135"
+      },
+      "binding": {
+        "bytes": 4842,
+        "lines": 56,
+        "sha256": "9d69ef7ead90d354dea659d8f67b70ea95f533f49f2b665623ba5741fe8e7f31",
+        "git_blob_sha": "306cf74c1e8d6d8c0860f0a5bd85d28d7e54b0cb",
+        "complete_text": "{\n  \"schema\": \"ising-3.3.2/reversible-prose-binding/v1\",\n  \"kind\": \"Three role/navigation/history paragraphs only\",\n  \"raw\": {\n    \"bytes\": 15239,\n    \"lines\": 192,\n    \"sha256\": \"b347d0a6582e0cfdcdc9ac80ad2457278211ccd51a7575c621565a8b36e33e80\",\n    \"git_blob_sha\": \"74607dce4fb2567706733220a5ce37b2b4ddc3cd\"\n  },\n  \"canonical\": {\n    \"bytes\": 15731,\n    \"lines\": 192,\n    \"sha256\": \"5ea4ec8264f52006a7735d2c7941f0169690ded5795f364195caf91531140ddc\",\n    \"git_blob_sha\": \"a8dd632a920e3303837c0bd06f9b2599b5511135\"\n  },\n  \"replacements\": [\n    {\n      \"from\": \"Research date: 2026-10-08 UTC. Unit Ising 3.3.2. New finite-graph contribution by branch_energy_audit. Root independently checked the proposed query-order argument and requested the uniform-flow concentration and actual-law normalization checks given here; this is disclosed mathematical feedback, not a completed non-author review. CK's frozen same-source stopping-kernel manuscript is unchanged. No numerical experiment is used.\",\n      \"to\": \"Research date: 2026-10-08 UTC. Unit Ising 3.3.2. New finite-graph contribution by branch_energy_audit. Root checked the query-order argument and contributed the conditional-mean diagnostic; this disclosed mathematical feedback is separate from the [complete non-author review](review-stopping-core-overcount.md). The [source index](../input/batch42-source-index.json) records the exact objects and source scope. CK's same-source stopping-kernel manuscript is unchanged. No numerical experiment is used, and the original critical cubic problem remains open.\"\n    },\n    {\n      \"from\": \"The original idea, uniform-flow parametrization, simultaneous row estimate, finite-\\\\(t_n\\\\) density comparison and actual averaging calculation above were derived analytically for this new contribution. Root checked the proposed geometric/query logic and pointed out the additional diagnostic \\\\(\\\\mu_\\\\alpha=2\\\\) on the chosen tuple. That mathematical feedback is credited. Separate complete non-author review of this frozen manuscript is pending.\",\n      \"to\": \"The original idea, uniform-flow parametrization, simultaneous row estimate, finite-\\\\(t_n\\\\) density comparison and actual averaging calculation above were derived analytically for this new contribution. Root checked the proposed geometric/query logic and pointed out the additional diagnostic \\\\(\\\\mu_\\\\alpha=2\\\\) on the chosen tuple. That mathematical feedback is credited. Separate complete non-author review was pending at the historical author freeze and is recorded by the linked reconstruction review.\"\n    },\n    {\n      \"from\": \"The probability calculation uses exact finite current/residue identities, an elementary finite-group incidence argument and the stated binomial tail inequality. No Monte Carlo simulation, symbolic finite-graph enumeration, numerical test, local file or repository edit, Forum action, or remote write was performed for this manuscript. At this author-draft freeze its complete text is kept in memory and has not yet been saved remotely. Any later authorized immutable-object storage or publication must be recorded separately without silently revising this historical statement. The original critical cubic problem remains open.\",\n      \"to\": \"The probability calculation uses exact finite current/residue identities, an elementary finite-group incidence argument and the stated binomial tail inequality. At the author-draft freeze no Monte Carlo simulation, symbolic finite-graph enumeration, numerical test, local file or repository edit, Forum action, or remote write had been performed for this manuscript. Its complete frozen raw was subsequently preserved exactly as actual Git blob 74607dce4fb2567706733220a5ce37b2b4ddc3cd (15,239 bytes /192 LF; SHA-256 b347d0a6582e0cfdcdc9ac80ad2457278211ccd51a7575c621565a8b36e33e80). This canonical version changes only three role/navigation/history paragraphs. All 17 complete mathematical displays, all CO1--CO13 tags and every proof step remain unchanged; the exact reversible binding preserves both full texts. Actual publication and committed readback are separate later records. The original critical cubic problem remains open.\"\n    }\n  ],\n  \"full_forward_match\": true,\n  \"full_inverse_match\": true,\n  \"mathematical_displays\": {\n    \"count\": 17,\n    \"unchanged\": true\n  },\n  \"tags\": {\n    \"count\": 13,\n    \"values\": [\n      \"\\\\tag{CO1}\",\n      \"\\\\tag{CO2}\",\n      \"\\\\tag{CO3}\",\n      \"\\\\tag{CO4}\",\n      \"\\\\tag{CO5}\",\n      \"\\\\tag{CO6}\",\n      \"\\\\tag{CO7}\",\n      \"\\\\tag{CO8}\",\n      \"\\\\tag{CO9}\",\n      \"\\\\tag{CO10}\",\n      \"\\\\tag{CO11}\",\n      \"\\\\tag{CO12}\",\n      \"\\\\tag{CO13}\"\n    ],\n    \"unchanged\": true\n  },\n  \"scope\": \"No mathematical hypothesis, statement or proof-step change; finite high-degree varying-coupling counterexample does not address the prescribed critical cubic budget.\"\n}\n",
+        "object": {
+          "schema": "ising-3.3.2/reversible-prose-binding/v1",
+          "kind": "Three role/navigation/history paragraphs only",
+          "raw": {
+            "bytes": 15239,
+            "lines": 192,
+            "sha256": "b347d0a6582e0cfdcdc9ac80ad2457278211ccd51a7575c621565a8b36e33e80",
+            "git_blob_sha": "74607dce4fb2567706733220a5ce37b2b4ddc3cd"
+          },
+          "canonical": {
+            "bytes": 15731,
+            "lines": 192,
+            "sha256": "5ea4ec8264f52006a7735d2c7941f0169690ded5795f364195caf91531140ddc",
+            "git_blob_sha": "a8dd632a920e3303837c0bd06f9b2599b5511135"
+          },
+          "replacements": [
+            {
+              "from": "Research date: 2026-10-08 UTC. Unit Ising 3.3.2. New finite-graph contribution by branch_energy_audit. Root independently checked the proposed query-order argument and requested the uniform-flow concentration and actual-law normalization checks given here; this is disclosed mathematical feedback, not a completed non-author review. CK's frozen same-source stopping-kernel manuscript is unchanged. No numerical experiment is used.",
+              "to": "Research date: 2026-10-08 UTC. Unit Ising 3.3.2. New finite-graph contribution by branch_energy_audit. Root checked the query-order argument and contributed the conditional-mean diagnostic; this disclosed mathematical feedback is separate from the [complete non-author review](review-stopping-core-overcount.md). The [source index](../input/batch42-source-index.json) records the exact objects and source scope. CK's same-source stopping-kernel manuscript is unchanged. No numerical experiment is used, and the original critical cubic problem remains open."
+            },
+            {
+              "from": "The original idea, uniform-flow parametrization, simultaneous row estimate, finite-\\(t_n\\) density comparison and actual averaging calculation above were derived analytically for this new contribution. Root checked the proposed geometric/query logic and pointed out the additional diagnostic \\(\\mu_\\alpha=2\\) on the chosen tuple. That mathematical feedback is credited. Separate complete non-author review of this frozen manuscript is pending.",
+              "to": "The original idea, uniform-flow parametrization, simultaneous row estimate, finite-\\(t_n\\) density comparison and actual averaging calculation above were derived analytically for this new contribution. Root checked the proposed geometric/query logic and pointed out the additional diagnostic \\(\\mu_\\alpha=2\\) on the chosen tuple. That mathematical feedback is credited. Separate complete non-author review was pending at the historical author freeze and is recorded by the linked reconstruction review."
+            },
+            {
+              "from": "The probability calculation uses exact finite current/residue identities, an elementary finite-group incidence argument and the stated binomial tail inequality. No Monte Carlo simulation, symbolic finite-graph enumeration, numerical test, local file or repository edit, Forum action, or remote write was performed for this manuscript. At this author-draft freeze its complete text is kept in memory and has not yet been saved remotely. Any later authorized immutable-object storage or publication must be recorded separately without silently revising this historical statement. The original critical cubic problem remains open.",
+              "to": "The probability calculation uses exact finite current/residue identities, an elementary finite-group incidence argument and the stated binomial tail inequality. At the author-draft freeze no Monte Carlo simulation, symbolic finite-graph enumeration, numerical test, local file or repository edit, Forum action, or remote write had been performed for this manuscript. Its complete frozen raw was subsequently preserved exactly as actual Git blob 74607dce4fb2567706733220a5ce37b2b4ddc3cd (15,239 bytes /192 LF; SHA-256 b347d0a6582e0cfdcdc9ac80ad2457278211ccd51a7575c621565a8b36e33e80). This canonical version changes only three role/navigation/history paragraphs. All 17 complete mathematical displays, all CO1--CO13 tags and every proof step remain unchanged; the exact reversible binding preserves both full texts. Actual publication and committed readback are separate later records. The original critical cubic problem remains open."
+            }
+          ],
+          "full_forward_match": true,
+          "full_inverse_match": true,
+          "mathematical_displays": {
+            "count": 17,
+            "unchanged": true
+          },
+          "tags": {
+            "count": 13,
+            "values": [
+              "\\tag{CO1}",
+              "\\tag{CO2}",
+              "\\tag{CO3}",
+              "\\tag{CO4}",
+              "\\tag{CO5}",
+              "\\tag{CO6}",
+              "\\tag{CO7}",
+              "\\tag{CO8}",
+              "\\tag{CO9}",
+              "\\tag{CO10}",
+              "\\tag{CO11}",
+              "\\tag{CO12}",
+              "\\tag{CO13}"
+            ],
+            "unchanged": true
+          },
+          "scope": "No mathematical hypothesis, statement or proof-step change; finite high-degree varying-coupling counterexample does not address the prescribed critical cubic budget."
+        }
+      },
+      "new_mathematics": [
+        "Affine uniform Z4-flow parametrization on K_(n+1), conditional independent b-edge coordinate selection and simultaneous binomial concentration.",
+        "Exact finite-coupling density lower bound and positive original tuple mass, with all repetitions.",
+        "Deterministic last-edge query rule forces linearly many retained bubble contributions on an actual stopping-record-measurable event.",
+        "Averaged Sbar square diverges while true mass <=2; mixed Sbar times conditional mean also overcounts."
+      ],
+      "scope": "General finite loopless free graphs; degree and finite couplings vary. No fixed-critical-cubic counterexample and no refutation of CK's sufficient bound.",
+      "review": {
+        "path": "work/review-stopping-core-overcount.md",
+        "bytes": 24745,
+        "lines": 142,
+        "sha256": "197038302e9ba48866d52298931edb8db7509fd8d3b084b2ce23f95bc7552a33",
+        "git_blob_sha": "bbb6ea8078357d37ce4540195d18e411da9dd5c5",
+        "form": "Complete final review with actual frozen prefix and later canonical-binding appendix; prefix not separately preserved as a remote object.",
+        "root_full_read": {
+          "actual_blob": "bbb6ea8078357d37ce4540195d18e411da9dd5c5",
+          "full_ranges": [
+            [
+              1,
+              72
+            ],
+            [
+              73,
+              142
+            ]
+          ],
+          "bytes": 24745,
+          "lines": 142,
+          "completed_at": "2026-10-08 05:35:56 UTC",
+          "role": "Root contributed query and conditional-mean feedback; this complete review reconstruction is author-side, not another independent review.",
+          "scope": "All original-law, affine-group, selection, actual density, alpha measurability, constants and arbitrary-finite-graph limitations checked.",
+          "result": "No required mathematical correction"
+        }
+      },
+      "root_author_side_raw_read": {
+        "actual_raw": "74607dce4fb2567706733220a5ce37b2b4ddc3cd",
+        "full_ranges": [
+          [
+            1,
+            70
+          ],
+          [
+            71,
+            192
+          ]
+        ],
+        "role": "Mathematical contributor; full reconstruction is author-side",
+        "completed_at": "2026-10-08 05:30:45 UTC",
+        "reconstructed": [
+          "tuple probability with physical repeated marks",
+          "uniform internal residue parameterization",
+          "conditional affine-sum law and delete-one-coordinate independence",
+          "two binomial lower tails and all-v union bound",
+          "actual finite-t density comparison",
+          "b-last and ub-last query argument",
+          "unread-event implication to alpha-measurable cost",
+          "explicit squared/linear cost constants and mu_alpha=2",
+          "scope excludes fixed critical cubic model"
+        ],
+        "result": "No required mathematical correction"
+      }
+    },
+    {
+      "title": "A predictable vacuum-seed cost without component overcount",
+      "path": "work/predictable-vacuum-seed-cost.md",
+      "roles": {
+        "author": "branch_energy_audit: sequential compensator and finite exponential.",
+        "root": "Critical complete-record recoverability, global first-moment UI and countable-atom Fatou passage; not a non-author reviewer.",
+        "non_author_review": "frontier_intake: complete reconstruction, disclosing earlier scalar/Gram, WX/WQ/SO and finite preliminary check roles."
+      },
+      "raw": {
+        "bytes": 20779,
+        "lines": 240,
+        "sha256": "0060911e7ed7d50b7b30233a9c0977fadc8f28979d796a388c92f2a06f41839c",
+        "git_blob_sha": "0cae2515bd9cec11c3df74c44e2af7a3590f8b74",
+        "complete_text": "# A predictable vacuum-seed cost without component overcount\n\nResearch date: 2026-10-08 UTC. Unit Ising 3.3.2. New contribution by branch_energy_audit, following root's request to examine the redundancy in the stopping-core scalar cost. Root contributed the global first-moment uniform-integrability and countable-atom Fatou passage adopted in Section 5. The derivation below uses the unchanged original conditional kernel proved in CK. It is a new author manuscript, not its own independent review; separate complete review is pending. The frozen CK and CO manuscripts are unchanged.\n\nSequentially revealing complete residual vacuum components gives an explicit predictable cost \\(\\mathcal A\\) with the EXACT first moment of the true mass \\(M\\), and with\n\\[\n {\\mathbb E}(M-\\mathcal A)^2\\le2\\Lambda\\,{\\mathbb E}M.\n \\tag{VC1}\n\\]\nThe cost counts each newly discovered component only once. At criticality the known bounds \\(\\Lambda\\le C_f\\chi_R\\), \\({\\mathbb E}M\\le C_f\\chi_R\\) control this difference in \\(L^2\\) at the susceptibility scale. Consequently its second-moment budget is equivalent to the true conditional mass budget, rather than merely a sufficient union-bound budget. Neither budget is proved. A further exponential estimate shows that \\(\\mathcal A\\) cannot substantially overestimate the realized mass. This gives a calibrated explicit replacement for the redundant seed sum, not a new lower mass quantile, native component theorem or collision-amplitude lower bound.\n\n## 1. Deterministic finite graph and a complete-component filtration\n\nLet \\(H=(V,E)\\) be any finite loopless free ferromagnetic graph with finite couplings and zero field. Let \\(G_H\\) be its original spin covariance matrix. Fix a nonnegative observer \\(g\\) and a deterministic set \\(T\\) of distinct geometric seed vertices. Sample two independent original vacuum currents on \\(H\\). Set\n\\[\n \\begin{gathered}\n M_T=\\sum_zg_z{\\bf1}_{\\{C_z\\cap T\\ne\\varnothing\\}},\\qquad\n \\Lambda=\\|\\operatorname{diag}(\\sqrt g)G_H\\operatorname{diag}(\\sqrt g)\\|,\\\\\n B_g^D(t)=\\sum_{z\\in V(D)}g_zG_D(t,z)^2,\\qquad\n S_T=\\sum_{t\\in T}B_g^H(t).\n \\end{gathered}\n \\tag{VC2}\n\\]\nEvery component includes its physical root even if isolated. The observer is restricted to the indicated remaining graph in \\(B_g^D\\); no field is induced by a deleted vertex.\n\nList \\(T=\\{t_1,\\ldots,t_k\\}\\) in a fixed deterministic order. Let \\(C^{(0)}=\\varnothing\\), and let \\(\\mathcal F_0\\) contain this list. At step \\(i\\), all components previously revealed have union \\(C^{(i-1)}\\). If \\(t_i\\) already belongs to this union, set \\(X_i=m_i=0\\) and reveal nothing. Otherwise set\n\\[\n D_i=H[V\\setminus C^{(i-1)}],\\quad\n m_i=B_g^{D_i}(t_i),\n\\]\nand reveal the COMPLETE component of \\(t_i\\) in the residual positive support, including its internal current record and zero crossing currents. Call its vertex set \\(C_i\\), put \\(X_i=\\sum_{z\\in C_i}g_z\\), and adjoin \\(C_i\\) to the revealed union. Let \\(\\mathcal F_i\\) be the resulting filtration. On a skipped step take \\(C_i=\\varnothing\\).\n\nThe law after a complete component record is revealed factors exactly. Every crossing count is zero in both currents; product current weights leave two fresh independent original vacuum currents on \\(D_i\\). Conditioning on the finite history of disjoint complete component records preserves this factorization by induction. No conditional FKG, independent approximation, or current-event monotonicity is involved. Summing internal count records gives the same residual law if one retains only the complete component vertex sets and their zero crossing counts.\n\nThe drift \\(m_i\\) is \\(\\mathcal F_{i-1}\\)-measurable. Singleton switching on the fixed residual graph yields\n\\[\n {\\mathbb E}[X_i\\mid\\mathcal F_{i-1}]=m_i,\\qquad\n M_T=\\sum_{i=1}^kX_i,\\qquad\n \\mathcal A_T:=\\sum_{i=1}^k m_i.\n \\tag{VC3}\n\\]\nNo component is counted twice; a later seed in an earlier component is skipped. The known seed set is retained exactly, and this exploration does not select a new seed law.\n\n## 2. Single-component bound and the exact martingale identity\n\nFor two original vacuum currents on any fixed finite graph \\(D\\), the credited three-point/two-visit bound is\n\\[\n \\mathbb P_D^{00}(t,z,w\\text{ in one component})\n \\le2G_D(t,z)G_D(t,w)G_D(z,w).\n\\]\nThis includes repeated observer labels, using the exact singleton value on the diagonal. It is reconstructed from HP's two-observer hitting/prediction identity in CK16--CK17. Applying it to the mass of ONE root component gives\n\\[\n {\\mathbb E}_D^{00}\\left(\\sum_{z\\in C_t}g_z\\right)^2\n \\le2\\Lambda_g(D)B_g^D(t),\n \\qquad\n \\Lambda_g(D)=\\|\\operatorname{diag}(\\sqrt{g|_D})G_D\n                   \\operatorname{diag}(\\sqrt{g|_D})\\|.\n \\tag{VC4}\n\\]\nIndeed the left side is at most twice the quadratic form of the weighted covariance matrix at vector \\(\\sqrt{g_z}G_D(t,z)\\). There is no different-component term for a single root.\n\nOrdinary GKS under vertex deletion, with zero extension to \\(V(H)\\), and nonnegativity of the weighted matrix imply \\(\\Lambda_g(D_i)\\le\\Lambda\\). For example, the top Rayleigh vector can be chosen nonnegative, and its quadratic form only increases when correlations and the vertex set are restored. The Gram argument in CK20 also gives \\(B_g^{D_i}(t_i)\\le\\Lambda_g(D_i)\\). Consequently, on every step,\n\\[\n 0\\le m_i\\le\\Lambda,\\qquad\n {\\mathbb E}[X_i^2\\mid\\mathcal F_{i-1}]\\le2\\Lambda m_i.\n \\tag{VC5}\n\\]\nThese statements include skipped steps and \\(g\\equiv0\\).\n\nThe centered increments \\(X_i-m_i\\) are martingale differences and are orthogonal in \\(L^2\\). Thus the following is an exact identity, followed by its bound:\n\\[\n \\begin{split}\n {\\mathbb E}(M_T-\\mathcal A_T)^2\n &= {\\mathbb E}\\sum_i\n       \\left({\\mathbb E}[X_i^2\\mid\\mathcal F_{i-1}]-m_i^2\\right)\\\\\n &\\le2\\Lambda\\,{\\mathbb E}M_T-{\\mathbb E}\\sum_i m_i^2\n \\le2\\Lambda\\,{\\mathbb E}M_T,\\qquad\n {\\mathbb E}\\mathcal A_T={\\mathbb E}M_T.\n \\end{split}\n \\tag{VC6}\n\\]\nEvery sum is finite. This is not an assumption that an abstract deletion generator has nonnegative curvature, nor a sign assertion for the older averaged \\(B\\).\n\nThere is also a pathwise comparison with the old deterministic seed cost. Each nonzero drift is a restricted-domain singleton bubble at a seed used at most once. GKS and nonnegative observer coefficients give\n\\[\n 0\\le\\mathcal A_T\\le\\sum_{t\\in T}B_g^H(t)=S_T.\n \\tag{VC7}\n\\]\nUnlike the upper bound \\({\\mathbb E}M_T\\le S_T\\), equation (VC6) calibrates the new cost's first moment exactly.\n\nWriting \\(\\mu_T={\\mathbb E}M_T\\), the \\(L^2\\) triangle and reverse triangle inequalities imply\n\\[\n \\left|\\sqrt{{\\mathbb E}M_T^2}\n       -\\sqrt{{\\mathbb E}\\mathcal A_T^2}\\right|\n       \\le\\sqrt{2\\Lambda\\mu_T}.\n \\tag{VC8}\n\\]\nIn particular\n\\({\\mathbb E}\\mathcal A_T^2\\le2{\\mathbb E}M_T^2+4\\Lambda\\mu_T\\)\nand\n\\({\\mathbb E}M_T^2\\le2{\\mathbb E}\\mathcal A_T^2+4\\Lambda\\mu_T\\).\nThese are genuine finite inequalities; neither one alone establishes a useful scale bound if the other second moment is uncontrolled.\n\n## 3. Exponential control of overestimation\n\nAssume \\(\\Lambda>0\\); if \\(\\Lambda=0\\), the covariance diagonal implies \\(g=0\\) and every quantity vanishes. For \\(0<s<1/\\Lambda\\), use \\(e^{-sx}\\le1-sx+s^2x^2/2\\) for \\(x\\ge0\\) and (VC5):\n\\[\n {\\mathbb E}[e^{-sX_i}\\mid\\mathcal F_{i-1}]\n \\le1-s(1-s\\Lambda)m_i.\n\\]\nLet \\(c_s=s(1-s\\Lambda)>0\\). Since \\(0\\le c_s m_i\\le1/4\\) and \\(e^y(1-y)\\le1\\) for \\(y\\ge0\\),\n\\[\n {\\mathbb E}[\\exp(c_s m_i-sX_i)\\mid\\mathcal F_{i-1}]\n \\le1.\n\\]\nMultiplying the adapted factors gives a nonnegative supermartingale. At the finite terminal step,\n\\[\n {\\mathbb E}\\exp(c_s\\mathcal A_T-sM_T)\\le1.\n \\tag{VC9}\n\\]\nFor every \\(\\varepsilon>0\\), choose\n\\(s=\\varepsilon/[(1+\\varepsilon)\\Lambda]\\). Exponential Markov then gives\n\\[\n \\mathbb P\\left(\n \\mathcal A_T\\ge(1+\\varepsilon)M_T+\n       \\frac{(1+\\varepsilon)^2}{\\varepsilon}\\Lambda\\,u\n \\right)\\le e^{-u},\\qquad u\\ge0.\n \\tag{VC10}\n\\]\nIn particular\n\\(\\mathbb P(\\mathcal A_T\\ge2M_T+4\\Lambda u)\\le e^{-u}\\).\nThe estimate controls overestimation by the predictable cost. No positive exponential moment of \\(M_T\\), converse exponential tail, or lower tail for \\(M_T\\) is inferred.\n\n## 4. Independent random seeds and CK's actual finite record\n\nAll preceding assertions remain true if the seed set is sampled independently of the two vacuum currents and its complete realization is included in \\(\\mathcal F_0\\). Prove them conditional on that set and then average. Its size is bounded by the finite available vertex set; skipped or absent seeds may equivalently be padded by zero steps.\n\nApply this to the exact finite CK kernel conditional on a positive-probability stopping record \\(\\alpha\\). Its graph is the fixed edge-deleted \\(H=\\mathcal G\\setminus F\\), its compulsory seeds are \\(A\\), and its optional seeds are independent Bernoulli vertices in \\(U\\setminus A\\) with probabilities \\(\\pi_u\\). They are independent of the fresh residual double-vacuum total support conditional on \\(\\alpha\\). After sampling them, run the complete-component exploration above in a fixed ambient seed order. Its union mass is exactly \\(M_g(K)\\). Denote its predictable cost by \\(\\mathcal A_g\\), which now depends on \\(\\alpha\\), the optional seeds, and the successively observed complete residual components.\n\nThis is an extension of the original CK conditional law, not a replacement of the original sourced current experiment. One can compute the seed set from the queried-zero-edge support decorations and the residual components from the total-current category record. The resulting cost does not require identifying the original two sourced colors as vacuum currents. A fresh \\(00\\) realization is used only for the exact conditional support law on which the finite proof is based.\n\nWith \\(\\mu_\\alpha={\\mathbb E}[M_g(K)\\mid\\alpha]\\) and \\(\\Lambda_\\alpha=\\Lambda_g(H)\\), we have\n\\[\n \\boxed{\n {\\mathbb E}[\\mathcal A_g\\mid\\alpha]=\\mu_\\alpha,\\qquad\n {\\mathbb E}[(M_g(K)-\\mathcal A_g)^2\\mid\\alpha]\n      \\le2\\Lambda_\\alpha\\mu_\\alpha.}\n \\tag{VC11}\n\\]\nAlso (VC9)--(VC10) hold conditionally on \\(\\alpha\\), with this \\(\\Lambda_\\alpha\\), whenever it is positive. The optional seeds may overlap in their vacuum components; those overlaps are precisely what the skip rule removes. No independence of the discovered components is asserted; their correct successive induced-complement laws are used.\n\nAs a finite calibration, take the same source and observer \\(f=\\mathbf1_a+\\mathbf1_b\\) on ANY finite graph, not merely the complete-graph sequence in CO. Then \\(M_f(K)\\le2\\) and \\(\\Lambda_f(H)\\le2\\). Averaging (VC11) over the original record law and using \\(M_f-\\mathcal A_f\\) as the error yields\n\\[\n {\\mathbb E}\\mathcal A_f^2\n \\le2{\\mathbb E}M_f(K)^2+\n                4{\\mathbb E}[\\Lambda_\\alpha\\mu_\\alpha]\\le24.\n \\tag{VC12}\n\\]\nIf the record carries the physical tuple \\((a,a,b,b)\\), then \\(M_f=2\\) deterministically. Conditional on that record,\n\\({\\mathbb E}\\mathcal A_f=2\\) and\n\\({\\mathbb E}\\mathcal A_f^2\\le4+2\\Lambda_\\alpha\\cdot2\\le12\\).\nThus this calibrated cost does not suffer the divergent averaged redundancy exhibited by CO's \\(\\overline S_f\\). This conclusion uses only the stated finite bounds, not an assumption about a typical complete-graph sample.\n\n## 5. Fixed-R critical construction without an infinite exterior kernel\n\nUse the prescribed critical free state, the original compact profile \\(f_R(z)=f(z/R)\\), and the original same-source collision-conditioned law of CK and WX. The observer is now \\(g=f_R\\). Fix a sufficiently large real \\(R\\) with \\(f_R\\not\\equiv0\\) first, and let \\(W_R=\\sum_zf_R(z)\\). Outer free boxes eventually contain this entire finite source support.\n\nCK supplies total-variation convergence of the complete finite marked component/category record together with its residue lift and stopping record. The optional seed set and the residual components meeting it are determined by that finite record: queried-zero-edge support decorations determine the activated seeds, and removing \\(F\\) from the total positive support reveals exactly the residual components reached from those seeds. Their union is \\(K\\). No such residual component reaches outside \\(K\\), since its edges are part of the original total support, and every edge crossing \\(K\\) has zero count. Thus the full sequential component exploration is recoverable from the actual complete category record, without original individual colors or a global infinite exterior-current sampling premise.\n\nFor each fixed finite complete record, its revealed vertex unions and queried edge set are fixed. Every drift is the ordinary free two-point bubble on the remaining graph, with those finite edges and vertices deleted. As the outer box grows, these covariances converge to the corresponding prescribed free infinite-lattice covariances. The observer has fixed finite support, the seed order is the fixed ambient order, and the number of steps on this record is finite. Consequently the finite-box cost \\(\\mathcal A_{R,n}\\) converges pointwise on every record to a well-defined \\(\\mathcal A_R\\).\n\nPointwise coefficient convergence and record total variation alone do not justify convergence of unbounded expectations. The following bound supplies exactly the needed integrability. In every finite outer box containing the source support, the initial edge-deleted graph \\(H\\) retains all observer vertices, so\n\\(\\Lambda_\\alpha\\le\\operatorname{tr}(\\operatorname{diag}(\\sqrt{f_R})G_H\\operatorname{diag}(\\sqrt{f_R}))=W_R\\), and \\(M_{f_R}\\le W_R\\). Conditional (VC11), followed by averaging and \\((x+y)^2\\le2x^2+2y^2\\), gives the uniform fixed-\\(R\\) estimate\n\\[\n {\\mathbb E}\\mathcal A_{R,n}^2\n \\le2{\\mathbb E}M_{R,n}^2+\n           4{\\mathbb E}[\\Lambda_{\\alpha,n}\\mu_{\\alpha,n}]\n \\le6W_R^2.\n\\]\nIt follows that the first powers of these costs are uniformly integrable. More explicitly, truncate the countable record space to a finite family. On that family the probabilities and all cost coefficients converge. The contribution outside it is at most \\(\\sqrt6 W_R\\) times the square root of its probability, by Cauchy--Schwarz. Total variation makes those tail probabilities uniformly small. Countable-atom Fatou first gives the same \\(6W_R^2\\) bound for the limiting cost, so the identical tail control applies to it. This proves convergence of the FIRST expectations and\n\\({\\mathbb E}\\mathcal A_R=\\lim_n{\\mathbb E}\\mathcal A_{R,n}\n=\\lim_n{\\mathbb E}M_{R,n}={\\mathbb E}M_{f_R}\\).\nIt does not claim uniform integrability of the squared costs.\n\nThe sharper spectral estimate from CK23 holds uniformly already in the finite outer boxes: covariance restriction and weighted Schur compare every residual graph to the full critical two-point function. Thus\n\\(\\Lambda_{\\alpha,n}\\le L_R=C_f\\chi_R\\) for a fixed positive \\(C_f\\), independently of the record and the box. The retained WX upper first moment is\n\\(\\mu_R={\\mathbb E}_{\\widehat Q_R}M_{f_R}(K)\\le C_f'\\chi_R\\).\nApply countable-atom Fatou to the nonnegative squared difference; its pointwise coefficient limit exists on every finite record. Finite (VC11) and bounded-record convergence of \\(M_{R,n}\\) yield\n\\[\n \\boxed{\n {\\mathbb E}\\mathcal A_R=\\mu_R,\\qquad\n {\\mathbb E}(M_{f_R}-\\mathcal A_R)^2\n \\le\\liminf_n{\\mathbb E}(M_{R,n}-\\mathcal A_{R,n})^2\n \\le2L_R\\mu_R\\le C_f''\\chi_R^2.}\n \\tag{VC13}\n\\]\nUnder WX's positive-core hypotheses, its total-odd lower mean also gives \\(\\mu_R\\ge c_f\\chi_R\\), so the predictable cost's exact first moment has susceptibility order. No square-moment scale bound is inferred from this first moment.\n\nLikewise, the finite exponential proof may use the deterministic upper bound \\(L_R\\) throughout. With \\(s=1/(2L_R)\\), first average its conditional bound over records, then use nonnegative countable-atom Fatou on the exponential, rather than assert exponential uniform integrability. This proves\n\\[\n {\\mathbb E}\\exp\\left(\\frac{\\mathcal A_R}{4L_R}\n                        -\\frac{M_{f_R}}{2L_R}\\right)\\le1,\\qquad\n \\widehat Q_R(\\mathcal A_R\\ge2M_{f_R}+4L_Ru)\\le e^{-u}.\n \\tag{VC14}\n\\]\nAll limits above hold at fixed \\(R\\), and only afterward may \\(R\\) grow. The construction never assumes an infinite conditional exterior vacuum law. Its finite complete-component disintegration is used where proved, and its record-function consequences pass by the specified bounds.\n\n## 6. The remaining second-moment target and its scope\n\nThe \\(L^2\\) reverse triangle inequality and (VC13) prove\n\\[\n \\left|\\|\\mathcal A_R\\|_2-\\|M_{f_R}\\|_2\\right|\\le C_f\\chi_R.\n \\tag{VC15}\n\\]\nConsequently\n\\[\n \\boxed{\n \\sup_{R\\ge R_0}\\frac{{\\mathbb E}_{\\widehat Q_R}M_{f_R}(K)^2}{\\chi_R^2}\n <\\infty\n \\quad\\Longleftrightarrow\\quad\n \\sup_{R\\ge R_0}\\frac{{\\mathbb E}_{\\widehat Q_R}\\mathcal A_R^2}{\\chi_R^2}\n <\\infty .\n \\qquad\\text{Both remain OPEN.}}\n \\tag{VC16}\n\\]\nAn analogous equivalence holds on any fixed deterministic sequence of scales. The cost uses sequential ordinary two-point bubbles on true induced complements, skips previously discovered components, has the exact known first moment, and passes the finite calibration (VC12). Those are the gains over the raw \\(\\overline S\\) budget. The equivalence alone is not a solution or an independent estimate of either second moment. A proof must still control fluctuations of these successive covariance costs under the actual original law.\n\nThe previously established WX total-odd mean and the pointwise bound \\(O_R\\le M_{f_R}\\) imply that a future proof of either side of (VC16) would give a positive conditional lower quantile of total-odd susceptibility mass by Paley--Zygmund. That implication retains \\(\\delta_R=D_R/(2V_R^2)\\) upon unconditioning. Nothing here proves a native first-current energy event, a collision/Binder lower amplitude, or a conformal scaling limit.\n\n## 7. Sources, authorship and frozen-draft status\n\nThe exact CK input is its author blob **dda72f757a2659023f0577d434d61e2b2ad7109c**, 35,246 bytes / 352 LF, SHA-256 **d177f6690c0438cdd74edbb6798217af034a755069ddae588fbfda182eaf0ec5**. The writer authored and read it completely. CK16--CK20 provide the credited original-vacuum two-visit and Gram/spectral facts; CK11--CK14 provide the finite record disintegration and correct total-current categories; CK23 and its exact source ledger provide the fixed-scale covariance/potential framework. CK's peer source-reading scope is unchanged, not promoted to a new full review here.\n\nFor completeness, the HP finite source used behind the two-visit bound is Git blob **3c3876178ed92e47961d7ee0aaa6c2ab057ca9da**, 23,256 bytes / 474 LF, SHA-256 **d75ee9d401c23bdbf7189a3642e9bbc9fa2bf7f4db8860dbfbf0a10be8ab94cc**. Its complete finite convention, signed-field component identity and hitting/prediction variance identity through line 194 were freshly read during CK assembly and retained for this continuation. No arbitrary-current-event comparison has been added to that input.\n\nThe exact WX input is **b3b0120663fcc0d70052790356d7f9bb1b4e3ac7**, 27,236 bytes / 323 LF, SHA-256 **cbf77fe9b5b1392e13342a50b785a726e5b3918e23a41dbe5aa2d7d2982f46b2**, actually published at **994eb50d57209c2b8093683e36805397c82ae1a6**. The writer previously completed its full non-author review and freshly read its Sections 1, 6, 7 and 8 during CK assembly. Only its already proved first-moment bounds and original-law/limit conventions are used here, with their retained source depth. No new WQ or MQ result is a premise.\n\nCO is an optional comparison, not a proof input: actual author blob **74607dce4fb2567706733220a5ce37b2b4ddc3cd**, 15,239 bytes / 192 LF, SHA-256 **b347d0a6582e0cfdcdc9ac80ad2457278211ccd51a7575c621565a8b36e33e80**. The writer authored and read that complete exact finite-graph example. Formula (VC12) is self-contained and valid on any finite graph independently of its concentration proof.\n\nThe sequential compensator, finite martingale identity and exponential overestimation bound are this writer's new derivation. Root requested a search for a less redundant actual-law cost and then contributed the global uniform-integrability/countable-atom Fatou construction adopted in Section 5; this is mathematical contribution, not independent review. Frontier_intake checked the proposed finite single-root variance argument, the need for an entrywise/Rayleigh spectral comparison rather than Loewner monotonicity, and the initial-seed filtration after the present finite draft had been derived. That limited check is disclosed; it does not supply the later complete review or a new critical estimate. At this author-draft stage separate full review is pending. No numerical test, current truncation, simulation, repository or local-file edit, Forum action, or remote write was performed for this manuscript. Its complete text has not yet been saved remotely; any later specifically authorized preservation or publication is a separate recorded action. The original critical problem remains open.\n"
+      },
+      "canonical": {
+        "bytes": 21238,
+        "lines": 240,
+        "sha256": "b25e9d59f8174442aa67a749ce837d54cc6cef7ea163aa6e17e8aea8a58e75cd",
+        "git_blob_sha": "efe7657d54822b4c6b62abf35a541e13fc6df355"
+      },
+      "binding": {
+        "bytes": 5073,
+        "lines": 55,
+        "sha256": "766ae0745c9903785e19a724db13a298156cec2a3e68562b75b255ffe5bd3fb2",
+        "git_blob_sha": "b53700b17f32cc24dbeba74a7b294f6da22d550e",
+        "complete_text": "{\n  \"schema\": \"ising-3.3.2/reversible-prose-binding/v1\",\n  \"kind\": \"Two role/navigation/history paragraphs only\",\n  \"raw\": {\n    \"bytes\": 20779,\n    \"lines\": 240,\n    \"sha256\": \"0060911e7ed7d50b7b30233a9c0977fadc8f28979d796a388c92f2a06f41839c\",\n    \"git_blob_sha\": \"0cae2515bd9cec11c3df74c44e2af7a3590f8b74\"\n  },\n  \"canonical\": {\n    \"bytes\": 21238,\n    \"lines\": 240,\n    \"sha256\": \"b25e9d59f8174442aa67a749ce837d54cc6cef7ea163aa6e17e8aea8a58e75cd\",\n    \"git_blob_sha\": \"efe7657d54822b4c6b62abf35a541e13fc6df355\"\n  },\n  \"replacements\": [\n    {\n      \"from\": \"Research date: 2026-10-08 UTC. Unit Ising 3.3.2. New contribution by branch_energy_audit, following root's request to examine the redundancy in the stopping-core scalar cost. Root contributed the global first-moment uniform-integrability and countable-atom Fatou passage adopted in Section 5. The derivation below uses the unchanged original conditional kernel proved in CK. It is a new author manuscript, not its own independent review; separate complete review is pending. The frozen CK and CO manuscripts are unchanged.\",\n      \"to\": \"Research date: 2026-10-08 UTC. Unit Ising 3.3.2. New contribution by branch_energy_audit, following root's request to examine redundancy in the stopping-core scalar cost. Root contributed the global first-moment uniform-integrability and countable-atom Fatou passage adopted in Section 5. The unchanged original CK conditional kernel is the input. The [complete non-author review](review-predictable-vacuum-seed-cost.md), [source index](../input/batch42-source-index.json) and [checks guide](../checks/README.md) record the separate reconstruction, source roles and publication checks. CK and CO are unchanged, and the original critical problem remains open.\"\n    },\n    {\n      \"from\": \"The sequential compensator, finite martingale identity and exponential overestimation bound are this writer's new derivation. Root requested a search for a less redundant actual-law cost and then contributed the global uniform-integrability/countable-atom Fatou construction adopted in Section 5; this is mathematical contribution, not independent review. Frontier_intake checked the proposed finite single-root variance argument, the need for an entrywise/Rayleigh spectral comparison rather than Loewner monotonicity, and the initial-seed filtration after the present finite draft had been derived. That limited check is disclosed; it does not supply the later complete review or a new critical estimate. At this author-draft stage separate full review is pending. No numerical test, current truncation, simulation, repository or local-file edit, Forum action, or remote write was performed for this manuscript. Its complete text has not yet been saved remotely; any later specifically authorized preservation or publication is a separate recorded action. The original critical problem remains open.\",\n      \"to\": \"The sequential compensator, finite martingale identity and exponential overestimation bound are this writer's new derivation. Root requested a less redundant actual-law cost and contributed the global uniform-integrability/countable-atom Fatou construction in Section 5; this is mathematical contribution, not independent review. Frontier_intake checked the already derived finite single-root variance argument, the entrywise/Rayleigh spectral comparison rather than Loewner monotonicity, and the initial-seed filtration; that preliminary reconstruction is disclosed separately from its later complete review. At the original author freeze full review was pending and no numerical test, current truncation, simulation, repository or local-file edit, Forum action, or remote write had been performed for this manuscript. Its full raw was subsequently preserved exactly as actual Git blob 0cae2515bd9cec11c3df74c44e2af7a3590f8b74 (20,779 bytes /240 LF; SHA-256 0060911e7ed7d50b7b30233a9c0977fadc8f28979d796a388c92f2a06f41839c). This canonical version changes only the opening role/navigation paragraph and this history paragraph. All 21 complete mathematical displays, all VC1--VC16 tags and every proof step remain unchanged; the exact reversible binding preserves both texts. Actual publication and full committed readback are separate later records. Neither critical second-moment budget nor the original problem is solved.\"\n    }\n  ],\n  \"full_forward_match\": true,\n  \"full_inverse_match\": true,\n  \"mathematical_displays\": {\n    \"count\": 21,\n    \"unchanged\": true\n  },\n  \"tags\": {\n    \"count\": 16,\n    \"values\": [\n      \"\\\\tag{VC1}\",\n      \"\\\\tag{VC2}\",\n      \"\\\\tag{VC3}\",\n      \"\\\\tag{VC4}\",\n      \"\\\\tag{VC5}\",\n      \"\\\\tag{VC6}\",\n      \"\\\\tag{VC7}\",\n      \"\\\\tag{VC8}\",\n      \"\\\\tag{VC9}\",\n      \"\\\\tag{VC10}\",\n      \"\\\\tag{VC11}\",\n      \"\\\\tag{VC12}\",\n      \"\\\\tag{VC13}\",\n      \"\\\\tag{VC14}\",\n      \"\\\\tag{VC15}\",\n      \"\\\\tag{VC16}\"\n    ],\n    \"unchanged\": true\n  },\n  \"scope\": \"No proof step or mathematical assertion changed. Root UI/Fatou authorship and frontier's preliminary finite reconstruction remain disclosed; complete non-author review is separate.\"\n}\n",
+        "object": {
+          "schema": "ising-3.3.2/reversible-prose-binding/v1",
+          "kind": "Two role/navigation/history paragraphs only",
+          "raw": {
+            "bytes": 20779,
+            "lines": 240,
+            "sha256": "0060911e7ed7d50b7b30233a9c0977fadc8f28979d796a388c92f2a06f41839c",
+            "git_blob_sha": "0cae2515bd9cec11c3df74c44e2af7a3590f8b74"
+          },
+          "canonical": {
+            "bytes": 21238,
+            "lines": 240,
+            "sha256": "b25e9d59f8174442aa67a749ce837d54cc6cef7ea163aa6e17e8aea8a58e75cd",
+            "git_blob_sha": "efe7657d54822b4c6b62abf35a541e13fc6df355"
+          },
+          "replacements": [
+            {
+              "from": "Research date: 2026-10-08 UTC. Unit Ising 3.3.2. New contribution by branch_energy_audit, following root's request to examine the redundancy in the stopping-core scalar cost. Root contributed the global first-moment uniform-integrability and countable-atom Fatou passage adopted in Section 5. The derivation below uses the unchanged original conditional kernel proved in CK. It is a new author manuscript, not its own independent review; separate complete review is pending. The frozen CK and CO manuscripts are unchanged.",
+              "to": "Research date: 2026-10-08 UTC. Unit Ising 3.3.2. New contribution by branch_energy_audit, following root's request to examine redundancy in the stopping-core scalar cost. Root contributed the global first-moment uniform-integrability and countable-atom Fatou passage adopted in Section 5. The unchanged original CK conditional kernel is the input. The [complete non-author review](review-predictable-vacuum-seed-cost.md), [source index](../input/batch42-source-index.json) and [checks guide](../checks/README.md) record the separate reconstruction, source roles and publication checks. CK and CO are unchanged, and the original critical problem remains open."
+            },
+            {
+              "from": "The sequential compensator, finite martingale identity and exponential overestimation bound are this writer's new derivation. Root requested a search for a less redundant actual-law cost and then contributed the global uniform-integrability/countable-atom Fatou construction adopted in Section 5; this is mathematical contribution, not independent review. Frontier_intake checked the proposed finite single-root variance argument, the need for an entrywise/Rayleigh spectral comparison rather than Loewner monotonicity, and the initial-seed filtration after the present finite draft had been derived. That limited check is disclosed; it does not supply the later complete review or a new critical estimate. At this author-draft stage separate full review is pending. No numerical test, current truncation, simulation, repository or local-file edit, Forum action, or remote write was performed for this manuscript. Its complete text has not yet been saved remotely; any later specifically authorized preservation or publication is a separate recorded action. The original critical problem remains open.",
+              "to": "The sequential compensator, finite martingale identity and exponential overestimation bound are this writer's new derivation. Root requested a less redundant actual-law cost and contributed the global uniform-integrability/countable-atom Fatou construction in Section 5; this is mathematical contribution, not independent review. Frontier_intake checked the already derived finite single-root variance argument, the entrywise/Rayleigh spectral comparison rather than Loewner monotonicity, and the initial-seed filtration; that preliminary reconstruction is disclosed separately from its later complete review. At the original author freeze full review was pending and no numerical test, current truncation, simulation, repository or local-file edit, Forum action, or remote write had been performed for this manuscript. Its full raw was subsequently preserved exactly as actual Git blob 0cae2515bd9cec11c3df74c44e2af7a3590f8b74 (20,779 bytes /240 LF; SHA-256 0060911e7ed7d50b7b30233a9c0977fadc8f28979d796a388c92f2a06f41839c). This canonical version changes only the opening role/navigation paragraph and this history paragraph. All 21 complete mathematical displays, all VC1--VC16 tags and every proof step remain unchanged; the exact reversible binding preserves both texts. Actual publication and full committed readback are separate later records. Neither critical second-moment budget nor the original problem is solved."
+            }
+          ],
+          "full_forward_match": true,
+          "full_inverse_match": true,
+          "mathematical_displays": {
+            "count": 21,
+            "unchanged": true
+          },
+          "tags": {
+            "count": 16,
+            "values": [
+              "\\tag{VC1}",
+              "\\tag{VC2}",
+              "\\tag{VC3}",
+              "\\tag{VC4}",
+              "\\tag{VC5}",
+              "\\tag{VC6}",
+              "\\tag{VC7}",
+              "\\tag{VC8}",
+              "\\tag{VC9}",
+              "\\tag{VC10}",
+              "\\tag{VC11}",
+              "\\tag{VC12}",
+              "\\tag{VC13}",
+              "\\tag{VC14}",
+              "\\tag{VC15}",
+              "\\tag{VC16}"
+            ],
+            "unchanged": true
+          },
+          "scope": "No proof step or mathematical assertion changed. Root UI/Fatou authorship and frontier's preliminary finite reconstruction remain disclosed; complete non-author review is separate."
+        }
+      },
+      "new_mathematics": [
+        "Complete-component filtration, repeated-seed skipping and predictable singleton-bubble cost.",
+        "Exact first expectation and orthogonal martingale variance with negative sum m_i^2.",
+        "Exponential overestimation bound with c_s=s(1-s Lambda).",
+        "Exact conditional CK total-support application, including all-coincident physical marks.",
+        "Actual compact self-source critical construction using countable full records, fixed-scale 6W_R^2 first-moment UI, separate square/exponential Fatou.",
+        "L2 equivalence of critical predictable-cost and true-mass budgets, both open."
+      ],
+      "scope": "Finite general graphs and the specified compact nonnegative same-source critical law. No arbitrary adapted seed law, original-color independence, square UI, cost-only upper tail, general Schwartz extension, critical budget or positive joining amplitude.",
+      "review": {
+        "path": "work/review-predictable-vacuum-seed-cost.md",
+        "bytes": 25851,
+        "lines": 179,
+        "sha256": "18cf91e387dd14f593c781b3dfa81ff9dd4894e7f1f0774243a25f4146540f6e",
+        "git_blob_sha": "90c7bac61e4d8ffa186d6ceb02553ac05f23c8f3",
+        "form": "One complete final review; no earlier frozen raw-review prefix.",
+        "root_full_read": {
+          "actual_blob": "90c7bac61e4d8ffa186d6ceb02553ac05f23c8f3",
+          "full_ranges": [
+            [
+              1,
+              90
+            ],
+            [
+              91,
+              179
+            ]
+          ],
+          "bytes": 25851,
+          "lines": 179,
+          "completed_at": "2026-10-08 05:49:49 UTC",
+          "role": "Root contributed the critical UI/Fatou argument; this complete review reconstruction is author-side, not an additional non-author review.",
+          "scope": "Reconstructed exact finite component filtration, spectral and Gram comparisons, orthogonal variance, exponential constants, original-category kernel, record recoverability, first-moment UI only, two nonnegative Fatou passages and open budget implications.",
+          "result": "No required mathematical correction"
+        }
+      },
+      "root_author_side_raw_read": {
+        "actual_raw": "0cae2515bd9cec11c3df74c44e2af7a3590f8b74",
+        "bytes": 20779,
+        "lines": 240,
+        "full_range": [
+          1,
+          240
+        ],
+        "completed_at": "2026-10-08 05:41:03 UTC",
+        "role": "Root contributed global UI/countable-atom Fatou passage and checked finite exponential; full reconstruction is author-side, not independent review.",
+        "reconstructed": [
+          "complete-component law and initial-seed filtration",
+          "single-root second moment and entrywise/Perron spectral comparison",
+          "exact martingale variance with m_i^2 subtraction",
+          "c_s=s(1-sLambda) and epsilon tail constants",
+          "conditional original CK total-support representation",
+          "actual K/category recoverability and residual covariance coefficient convergence",
+          "uniform6W^2 first-moment UI only; squared and exponential countable-atom Fatou",
+          "CO calibration24 and conditional12",
+          "critical equivalent budgets OPEN and delta retained"
+        ],
+        "result": "No required mathematical correction"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "label": "CK",
+      "path": "work/same-source-stopping-core-cloud.md",
+      "actual_raw": "dda72f757a2659023f0577d434d61e2b2ad7109c",
+      "raw_bytes": 35246,
+      "raw_lines": 352,
+      "raw_sha256": "d177f6690c0438cdd74edbb6798217af034a755069ddae588fbfda182eaf0ec5",
+      "actual_canonical": "e9be3d9d07824de95d8215ad5f3bcfaa3e8f75c6",
+      "publication_commit": "5281cc01a33f6b227efb4aa4b03ed82f7fa21659",
+      "scope": "Complete raw freshly reconstructed by both new reviewers where stated; original coefficientwise repeated-mark lift, complete charge-zero cylinder, independent seed kernel and scalar bounds. The CO review also fetched the published canonical. Earlier CK contributors are disclosed rather than relabeled independent."
+    },
+    {
+      "label": "HP",
+      "actual_blob": "3c3876178ed92e47961d7ee0aaa6c2ab057ca9da",
+      "bytes": 23256,
+      "lines": 474,
+      "sha256": "d75ee9d401c23bdbf7189a3642e9bbc9fa2bf7f4db8860dbfbf0a10be8ab94cc",
+      "fresh_review_scope": "VC reviewer lines1-194, especially HP12 finite two-observer hit/prediction and exact repeated-label cases; not full later sections or a reopened primary-paper audit."
+    },
+    {
+      "label": "WX",
+      "path": "work/self-source-weighted-odd-exploration.md",
+      "actual_blob": "b3b0120663fcc0d70052790356d7f9bb1b4e3ac7",
+      "bytes": 27236,
+      "lines": 323,
+      "sha256": "cbf77fe9b5b1392e13342a50b785a726e5b3918e23a41dbe5aa2d7d2982f46b2",
+      "publication_commit": "994eb50d57209c2b8093683e36805397c82ae1a6",
+      "fresh_review_scope": "VC reviewer opening lines1-43 and sections6-7 lines226-290; earlier full contributor readings retained and disclosed. Exact compact self-source mass mean, potential/fixed-dilation bound and category law only."
+    },
+    {
+      "label": "SV",
+      "path": "work/selected-vacuum-swap.md",
+      "actual_blob": "a7b873611d51d627c1dc21c48bd053c1ac6be80e",
+      "bytes": 32563,
+      "lines": 448,
+      "sha256": "32b88d1278491b3bca71e5caa3dabf37a60319b0994402c2217bad69cafda83f",
+      "fresh_review_scope": "VC reviewer section9 lines377-398 finite-local parity toggle; localization and local current convergence are retained input with earlier primary depth, not a new source-uniform estimate."
+    },
+    {
+      "label": "WQ",
+      "path": "work/self-source-odd-moment-reduction.md",
+      "actual_blob": "2627fdfbd0e6edea63db53fb38fc0cea8c16f0f6",
+      "publication_commit": "3065564e6385d14ac8d2e7a7eef2978d80ae2c74",
+      "scope": "Not a premise of CO or VC; used in overview combination of already proved compact self-source total-odd and true-mass budget equivalences, including its recorded SB finite-box criterion. No new proof or source review is implied."
+    },
+    {
+      "label": "SB",
+      "path": "work/collision-mass-vacuum-square-remainder.md",
+      "actual_blob": "858e202d49151814556553d45359d31920710184",
+      "bytes": 19282,
+      "lines": 258,
+      "sha256": "a5c07848a409b68c72ddd7ee82c1ba417df84c640c688fe0e987f818b2d65a09",
+      "scope": "Exact finite source-average identity and stated finite-box limsup negative-part budget retained via WQ. Path checked against actual tree before publication; no claim of a new full primary reading."
+    }
+  ],
+  "proof_reconstruction": {
+    "co_root_complete_review": {
+      "actual_blob": "bbb6ea8078357d37ce4540195d18e411da9dd5c5",
+      "full_ranges": [
+        [
+          1,
+          72
+        ],
+        [
+          73,
+          142
+        ]
+      ],
+      "bytes": 24745,
+      "lines": 142,
+      "completed_at": "2026-10-08 05:35:56 UTC",
+      "role": "Root contributed query and conditional-mean feedback; this complete review reconstruction is author-side, not another independent review.",
+      "scope": "All original-law, affine-group, selection, actual density, alpha measurability, constants and arbitrary-finite-graph limitations checked.",
+      "result": "No required mathematical correction"
+    },
+    "vc_root_complete_review": {
+      "actual_blob": "90c7bac61e4d8ffa186d6ceb02553ac05f23c8f3",
+      "full_ranges": [
+        [
+          1,
+          90
+        ],
+        [
+          91,
+          179
+        ]
+      ],
+      "bytes": 25851,
+      "lines": 179,
+      "completed_at": "2026-10-08 05:49:49 UTC",
+      "role": "Root contributed the critical UI/Fatou argument; this complete review reconstruction is author-side, not an additional non-author review.",
+      "scope": "Reconstructed exact finite component filtration, spectral and Gram comparisons, orthogonal variance, exponential constants, original-category kernel, record recoverability, first-moment UI only, two nonnegative Fatou passages and open budget implications.",
+      "result": "No required mathematical correction"
+    },
+    "co_displays": 17,
+    "co_tags": 13,
+    "vc_displays": 21,
+    "vc_tags": 16,
+    "canonical_changes": "CO three and VC two role/navigation/history paragraphs only; exact forward and inverse bindings preserve all proof text.",
+    "variance_scope": "VC error is O(chi_R) in L2, not asserted to be o(chi_R); each second-moment budget remains open.",
+    "law_scope": "Original paired currents and all physical repetitions; delta_R=D_R/(2V_R^2). Conditional independence concerns the auxiliary residue/seed total-support representation only.",
+    "numerical_scope": "No simulation, current-count truncation or numerical experiment in these proofs; separate later finite multi-hit enumeration is not an input."
+  },
+  "reports": {
+    "overview_additions": {
+      "entry": "### Current continuation: batch 42\n\nResearch date: 2026-10-08 UTC. The actual saved baseline is batch41 research **5bcc919e1ec963df695324c98217a31b0fcb93d6**, then handoff **6c28620961c31e97de35bfc7d7cb2666cdd7108e**, tree **d8ecaf480adca7898e7157ac3be7ec846ca81340**, with **669 own files**. The ten research files /813,461 bytes were fully read back at 05:33:25 UTC and both handoff files /70,772 bytes at 05:35:18 UTC. See the [resumption](input/batch42-resumption.md).\n\nThe [CO theorem](work/stopping-core-overcount.md) gives an actual-law finite complete-graph example in which the stopping-record seed potential has a divergent averaged square while the true observer mass is at most 2. The degree and finite couplings vary with graph size. This diagnoses redundancy in the sufficient CK cost; it does not refute its bound or the prescribed critical cubic budget. The [complete CO review](work/review-stopping-core-overcount.md) reconstructs the uniform-flow concentration and original-law normalization.\n\nThe [VC theorem](work/predictable-vacuum-seed-cost.md) replaces repeated seed counting by a sequential predictable cost \\(\\mathcal A_R\\): reveal each residual vacuum component at its first seed, and skip later seeds in that component. It depends on the original stopping record, its independent seed padding and the subsequently discovered components. For the fixed compact nonnegative self-source experiment,\n\\[\n {\\mathbb E}\\mathcal A_R={\\mathbb E}M_{f_R}\\asymp\\chi_R,\\qquad\n {\\mathbb E}(M_{f_R}-\\mathcal A_R)^2\\le C_f\\chi_R^2 .\n\\]\nThe [complete VC review](work/review-predictable-vacuum-seed-cost.md) separately checks the finite martingale proof and the actual critical record construction. Fixed-scale first-moment uniform integrability and nonnegative square/exponential Fatou passages are proved explicitly; no infinite exterior resampling is presumed.\n\nThe normalized second-moment budget for \\(\\mathcal A_R\\) is equivalent to the true mass budget. Combined with WQ/SB, this adds a fourth equivalent formulation alongside total-odd mass and the stated finite-box negative-part cost. None of these critical budgets is proved. The original \\(\\delta_R=D_R/(2V_R^2)\\) is retained; no positive conditional quantile or native capacity follows without an additional estimate. The [source index](input/batch42-source-index.json) preserves complete raws, reversible bindings, roles and actual reading scopes. The full non-Gaussian conformal-limit problem remains OPEN.\n\n",
+      "readme": "## Latest research batch: actual overcount and a calibrated component cost\n\nBatch 42 diagnoses the excess in CK's seed union bound and proves an explicit replacement whose mean equals the true mass. The [CO manuscript](work/stopping-core-overcount.md), [CO review](work/review-stopping-core-overcount.md), [VC manuscript](work/predictable-vacuum-seed-cost.md) and [VC review](work/review-predictable-vacuum-seed-cost.md) keep finite-graph statements separate from the original critical cubic experiment.\n\n### An actual stopping-record overcount\n\nOn the complete graph with n+1 vertices, choose two observer sites a,b and f=1_a+1_b. Use finite equal couplings with tanh J_n=exp(-1/n^2), the same physical ordered marks including repetitions, and CK's deterministic complete charge-query rule. Put b last in the vertex order and each edge to b last at its other endpoint. An affine uniform Z4-flow calculation, a simultaneous binomial concentration estimate and an exact finite-coupling density comparison give, for all sufficiently large n,\n\\[\n \\widehat Q_f\\{\\overline S_f\\ge n/64\\}\\ge e^{-2}/64,\\qquad\n {\\mathbb E}_{\\widehat Q_f}\\overline S_f^2\n       \\ge e^{-2}n^2/262144,\\qquad M_f\\le2 .\n\\]\nThe event is obtained with uniformly positive mass in the actual original conditioned experiment, not by choosing a rare stopping record and renormalizing it. A convenient event on the full residue configuration is only used to imply a stopping-record-measurable cost event; it is not used to alter the conditional vacuum law. On the selected physical tuple (a,a,b,b), the true conditional mean is exactly 2, so even the proposed mixed cost \\(\\overline S_f\\mu_\\alpha\\) can overcount.\n\nThis is a high-degree, varying-coupling finite example. It neither contradicts CK's valid sufficient inequality nor gives a counterexample for fixed nearest-neighbor critical Z3. It explains why an upper bound for the true mass cannot simply be reversed to control every seed's bubble sum.\n\n### Reveal each component once\n\nFor a finite free graph H, nonnegative observer g and initially known distinct seeds T, take two original vacuum currents. When a seed has already been covered, skip it. Otherwise reveal its entire component, including zero crossing currents, and remove those vertices. If D_i is the remaining induced graph before the i-th active seed t_i, set\n\\[\n X_i=g(C_i),\\qquad\n m_i=\\sum_{z\\in D_i}g_zG_{D_i}(t_i,z)^2,\\qquad\n \\mathcal A_T=\\sum_i m_i,\\quad M_T=\\sum_iX_i .\n\\]\nComplete-component factorization gives \\({\\mathbb E}[X_i\\mid\\mathcal F_{i-1}]=m_i\\). With\n\\(\\Lambda=\\|\\operatorname{diag}(\\sqrt g)G_H\\operatorname{diag}(\\sqrt g)\\|\\),\nthe single-root two-visit bound, entrywise GKS and a nonnegative Rayleigh argument yield\n\\[\n {\\mathbb E}\\mathcal A_T={\\mathbb E}M_T,\\qquad\n {\\mathbb E}(M_T-\\mathcal A_T)^2\n \\le2\\Lambda\\,{\\mathbb E}M_T-{\\mathbb E}\\sum_i m_i^2\n \\le2\\Lambda\\,{\\mathbb E}M_T .\n\\]\nThe new cost is at most the deterministic unskipped seed sum pathwise, but it does not count a repeatedly hit component anew. It uses the revealed residual components as well as the original stopping record. It is not merely the earlier record-only sum with a new name.\n\nThe same martingale proof gives\n\\[\n {\\mathbb E}\\exp\\{s(1-s\\Lambda)\\mathcal A_T-sM_T\\}\\le1,\n \\quad 0<s<1/\\Lambda,\n\\]\nand, in particular,\n\\[\n {\\mathbb P}(\\mathcal A_T\\ge2M_T+4\\Lambda u)\\le e^{-u}\n \\quad(u\\ge0).\n\\]\nThis is an overestimation bound relative to the random true mass, whose own tail is not supplied by this formula. On every graph in CO's two-site experiment, \\({\\mathbb E}\\mathcal A_f^2\\le24\\), removing that example's divergent redundancy.\n\n### The actual critical experiment and the remaining estimate\n\nConditional on CK's complete stopping record alpha, its independent seed padding and fresh residual double-vacuum total-support representation give exactly this exploration. This assertion concerns the uncolored total support; the original two sourced current colors are not declared to be independent vacuums after conditioning.\n\nFor a fixed real R and a compact nonnegative nonzero self-source f_R, the complete finite marked-component category record determines the queried padding, all reached residual components, their order and skipped seeds. Covariances on each fixed deleted graph converge along outer boxes. Writing W_R=sum f_R, the uniform bound \\({\\mathbb E}\\mathcal A_{R,n}^2\\le6W_R^2\\) gives first-moment uniform integrability at that fixed R. It does not give uniform integrability of the squares. Countable-atom Fatou separately passes the nonnegative square error and exponential.\n\nThe retained critical potential estimate gives a deterministic L_R=C_f chi_R dominating every conditional weighted covariance norm. WX's actual-law mean theorem then implies\n\\[\n {\\mathbb E}\\mathcal A_R={\\mathbb E}M_{f_R}\\asymp\\chi_R,\\quad\n {\\mathbb E}(M_{f_R}-\\mathcal A_R)^2\\le C_f\\chi_R^2,\\quad\n {\\mathbb E}\\exp\\{\\mathcal A_R/(4L_R)-M_{f_R}/(2L_R)\\}\\le1 .\n\\]\nConsequently\n\\[\n \\sup_{R\\ge R_0}\\frac{{\\mathbb E}\\mathcal A_R^2}{\\chi_R^2}<\\infty\n \\quad\\Longleftrightarrow\\quad\n \\sup_{R\\ge R_0}\\frac{{\\mathbb E}M_{f_R}^2}{\\chi_R^2}<\\infty .\n\\]\nBoth sides remain open. WQ and SB further identify these with the total-odd second-moment budget and the previously specified finite-box negative-part criterion. VC's L2 error is O(chi_R), not a claim of o(chi_R); the sharper WQ error has its separately proved scope.\n\nThese results preserve the original collision factor delta_R=D_R/(2V_R^2). A future second-moment bound would yield a conditional lower mass quantile using WX and Paley--Zygmund; its unconditioned version still carries delta_R. No native reserve capacity, scale-uniform joining amplitude, pure-power full field limit or conformal axiom is proved. See the [source index](input/batch42-source-index.json) and [checks](checks/README.md) for exact proof, review and publication boundaries.\n\n",
+      "checks": "## Forty-second batch: actual residue overcount and a component compensator\n\nThe two complete reviews reconstruct distinct new results. [CO](../work/review-stopping-core-overcount.md) checks the entire finite complete-graph argument and original conditioned averaging. [VC](../work/review-predictable-vacuum-seed-cost.md) checks the entire finite compensator and critical record construction. Root contributed query/mean feedback to CO and the critical UI/Fatou argument to VC; root's full reconstructions are author-side checks. The named reviewers' older work and preliminary input roles are disclosed.\n\nCO checks all physical repetitions, V=2+2G_ab, M4=8+8G_ab and D=4(1+G_ab)(1+3G_ab). Its tuple mass is computed under the original law. The affine Z4 parametrization, the conditional uniform b-edge coordinates, two binomial deviations and a union bound give a simultaneous good event with positive probability. The exact density floor t_n^(2|E|)>=e^(-2) transfers it to finite couplings. The deterministic query-order argument then gives a record-measurable lower cost event. No conditioning of the residual vacuum on unread auxiliary residues is used. The positive-probability constants and first/second cost lower bounds are reconstructed, with the high-degree/varying-coupling scope explicit.\n\nVC checks complete-component factorization with zero crossing counts, independent initially known seed padding, skipped seeds, the two-observer hitting input including coincident sites, the weighted Gram bound and entrywise/nonnegative-Rayleigh spectral comparison. Covariance Loewner monotonicity is not assumed. Orthogonal martingale increments give the exact variance subtraction; the scalar exponential proof retains c_s=s(1-sLambda) and all tail constants. Empty/zero observer and isolated-root cases are included.\n\nFor critical passage, the complete marked-component category record determines every active seed, residual component and skip without exposing an infinite exterior. At a fixed record, ordinary covariances on specified finite edge/vertex deleted graphs converge. The bound 6W_R^2 supplies first-moment UI only. Finite-record truncation plus TV proves convergence of the cost's first expectation; nonnegative countable-atom Fatou separately proves the square-error and exponential inequalities. The final L2 triangle argument proves equivalence, not boundedness, of the two critical budgets.\n\nCO's canonical map changes only three role/navigation/history paragraphs; all 17 complete displays and CO1--CO13 are unchanged. VC changes only two such paragraphs; all 21 complete displays and VC1--VC16 are unchanged. Both complete forward and inverse text reconstructions are checked. CO's final review retains its actually frozen prefix; VC has a single final review and no invented historical prefix.\n\nNo Monte Carlo, symbolic current-count truncation or empirical sign test is used by these two proofs. A later, separate exact finite multi-hit monotonicity investigation is not an input or a certification in this batch. Publication checks complete committed text identities, local links and every undeclared tree entry. No critical budget or original field obligation is marked solved.\n\n",
+      "status": "## Forty-second batch: calibrated cost, still-open fluctuations\n\n[CO](../work/stopping-core-overcount.md) proves that the actual stopping-record seed sum can severely overcount on a sequence of finite complete graphs: its averaged square grows at least quadratically in n while the true two-site mass is at most 2. Degree and couplings vary with n. This is an obstruction to a general reversal of CK's sufficient cost inequality, not a fixed-critical-cubic counterexample.\n\n[VC](../work/predictable-vacuum-seed-cost.md) replaces that redundant sum by the sequential conditional expectation of each newly discovered residual component. For the actual compact self-source critical law it proves\n\\[\n {\\mathbb E}\\mathcal A_R={\\mathbb E}M_{f_R}\\asymp\\chi_R,\\qquad\n {\\mathbb E}(M_{f_R}-\\mathcal A_R)^2\\le C_f\\chi_R^2 .\n\\]\nIts relative exponential upper tail and fixed-scale construction are also proved. The cost is a function of the stopping record and subsequent residual component exploration; it is not alpha-measurable alone. Complete-record TV, first-moment UI and nonnegative Fatou are used in their stated order.\n\nThere are now four equivalent compact self-source second-moment formulations: true mass, total-odd mass, this predictable cost, and the previously defined SB finite-box negative-part budget. The equivalences use the respective proved WQ/SB/VC inputs. Every one of the critical uniform budgets remains OPEN. CK's older alpha-only seed-square estimate is sufficient and can be stronger, as CO demonstrates in its general finite setting.\n\nThe complete [CO review](../work/review-stopping-core-overcount.md), [VC review](../work/review-predictable-vacuum-seed-cost.md) and [source index](../input/batch42-source-index.json) separate new proof roles, retained sources and actual publication history. The original delta_R is retained. No conditional lower quantile, native reserve event, positive continuum fourth-cumulant witness or full conformal scaling limit has been established by this batch.\n\n",
+      "audit": "## Forty-second-batch continuation\n\nThe verified baseline is batch41 research **5bcc919e1ec963df695324c98217a31b0fcb93d6**, then handoff **6c28620961c31e97de35bfc7d7cb2666cdd7108e**, tree **d8ecaf480adca7898e7157ac3be7ec846ca81340**, with 669 own files. All ten research files /813,461 bytes matched full committed readback at 05:33:25 UTC and both handoff files /70,772 bytes at 05:35:18 UTC. A fresh main snapshot is checked against every own leaf identity before preparing a tree, and intervening peer paths are preserved.\n\nCO is a new analytic finite-graph contribution by branch_energy_audit. Root checked the deterministic charge-query logic and contributed the conditional-mean diagnostic on the tuple (a,a,b,b). occupied_proof_review reconstructed the complete raw, canonical, reversible map and actual-law concentration proof in a separate review. Root's own complete check is not called another independent review. The full raw is actual **74607dce4fb2567706733220a5ce37b2b4ddc3cd** (15,239 bytes /192 LF); canonical **a8dd632a920e3303837c0bd06f9b2599b5511135** (15,731 bytes /192 LF); map **306cf74c1e8d6d8c0860f0a5bd85d28d7e54b0cb**. Only three role/navigation/history paragraphs change.\n\nVC's sequential compensator and finite exponential bound are new work by branch_energy_audit. Root supplied the global first-moment UI and countable-atom Fatou construction. frontier_intake independently reconstructed the complete VC proof, disclosing its earlier scalar/Gram, WX/WQ/SO and finite precheck roles. The raw is actual **0cae2515bd9cec11c3df74c44e2af7a3590f8b74** (20,779 bytes /240 LF); canonical **efe7657d54822b4c6b62abf35a541e13fc6df355** (21,238 bytes /240 LF); map **b53700b17f32cc24dbeba74a7b294f6da22d550e**. Only the opening and closing role/history paragraphs change. Its complete review is a single frozen final; no earlier prefix is invented.\n\nCK supplies the exact same-source original-law residue lift, complete charge-zero stopping cylinder and independent optional-seed/double-vacuum total-support representation. HP supplies the finite two-observer hitting/prediction input already reconstructed in CK. WX supplies the actual compact-source first moments and fixed-dilation potential estimate. SV supplies the retained finite-local parity transformation used for localization. The exact source identities and fresh versus retained reading depth are in the source index and reviews. CO's optional comparison is not a premise of VC's finite constants or critical passage. WQ/MQ are not premises of VC; WQ/SB are used only for the stated combination of already proved budget equivalences.\n\nBoth new proofs retain all repeated physical labels and delta_R=D_R/(2V_R^2). CO's convenient full-residue good event is used only to imply a cost event; it does not define a new conditioning. VC's independence is conditional on the complete charge-query record and its independently drawn seeds, not on the original colors or final total record. The critical law is constructed from actual finite-component categories, with no presumed infinite residual vacuum resampling.\n\nNo new Forum post is part of this publication. The newer peer Gaussian-strength/native-capacity intake and multi-hit monotonicity investigation are separate ongoing work and are not certified premises here. Complete committed publication and handoff readbacks are recorded only after the corresponding writes. All critical fluctuation budgets, the original-model non-Gaussian witness, full pure-power limit and conformal hierarchy remain open.\n\n"
+    },
+    "overview_objects": [
+      {
+        "path": "ENTRY.md",
+        "bytes": 66560,
+        "lines": 385,
+        "sha256": "37e63f5f0c359fd821590b8b4d1ccf93facbe7e66a74cc022aff58cdbcc8f833",
+        "git_blob_sha": "52ac912a672500aa0fdb8646f67204ba1d8b121b"
+      },
+      {
+        "path": "README.md",
+        "bytes": 161203,
+        "lines": 1556,
+        "sha256": "929c15367bcaa7bfe8a16d722d2245fd1b9d8b6b7dc3f1b88f666415810cbd0b",
+        "git_blob_sha": "4a0485bcde0b0f8f4bb5070f0200e929d2c7aab4"
+      },
+      {
+        "path": "checks/README.md",
+        "bytes": 63931,
+        "lines": 398,
+        "sha256": "1f3dad2acd1993203f55ca1edcab36d9d79d1bf08a944ec84f8b5f472758e05e",
+        "git_blob_sha": "447d14e63085df92f936a8eea1c3bb9d30faa41d"
+      },
+      {
+        "path": "output/status.md",
+        "bytes": 246847,
+        "lines": 2903,
+        "sha256": "d22b49717dd2b2d5b9d16ca36d284296d5308e735b62a183b1e548f1f3a06126",
+        "git_blob_sha": "d5bc816e34cdba4583af57c55adf24f3e89f39a7"
+      },
+      {
+        "path": "work/source-audit.md",
+        "bytes": 164866,
+        "lines": 896,
+        "sha256": "36e8a38bb19089dc156091917290aaf4fc106f8619a87b59bdbce4bfa3479a81",
+        "git_blob_sha": "5484d2d1986dc47cee59583ae5eec8be6e50d738"
+      }
+    ],
+    "resumption": {
+      "path": "input/batch42-resumption.md",
+      "bytes": 2812,
+      "lines": 13,
+      "sha256": "23b2c0d71cdbf5691d0d11285282c8492b29a7e719b341ad24b581318839dd12",
+      "git_blob_sha": "364b87683318f917d3a221ed7b0f111791006607"
+    },
+    "scope": "This source index and the artifact report do not certify future tree/ref publication or their own subsequent handoff."
+  },
+  "publication_plan": {
+    "research_changes": 12,
+    "new_files": 7,
+    "modified_files": 5,
+    "expected_research_own_leaves": 676,
+    "expected_handoff_own_leaves": 677,
+    "fresh_main_and_all_own_leaf_check": true,
+    "preserve_every_undeclared_tree_entry": true,
+    "nonforce_expected_parent_update": true,
+    "whole_changed_file_committed_readback": true,
+    "separate_actual_receipt_and_entry_handoff": true
+  },
+  "forum": {
+    "new_post_in_this_batch": false,
+    "readme_actual": "876a2669527b6e998b06cde80aabf26015aba2e8",
+    "readme_read_utc": "2026-10-08 05:35:30 UTC",
+    "scope": "Consolidated reply after actual publication is planned separately; no draft or unposted message is certified."
+  },
+  "separate_research": {
+    "peer_334_intake": "US/native-capacity/Gaussian-source interface under independent read-only audit; not a premise.",
+    "peer_333_intake": "New summable critical-current deletion at 3358a9bd42d3dc3cc4d1c7eb58961da54e3fcd56 is separate read-only intake.",
+    "multi_hit": "Finite exact enumeration and primary monotonicity scope investigation are separate, not a proof of arbitrary multi-hit domain monotonicity."
+  },
+  "original_target": {
+    "state": "OPEN",
+    "missing": [
+      "Scale-uniform second moment or equivalent actual predictable-cost budget.",
+      "Unconditioned original-model positive non-Gaussian witness, retaining rather than removing delta_R.",
+      "Fixed pure-power normalization, full all-real-mesh S-prime limit, all Schwartz mixed moments, scalar OS/clustering and required conformal covariance."
+    ]
+  }
+}

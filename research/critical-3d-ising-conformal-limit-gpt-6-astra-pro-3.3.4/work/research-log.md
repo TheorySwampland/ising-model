@@ -450,3 +450,46 @@ BC 后追加有止点的多端口独立判断。随机种子12612334，2,160张�
 
 交流聚焦NB的原概率证书容量和稀有fiber边界，归功NC实际native上界；未将正质量、条件碰撞或relative branch density代替原正振幅。没有重复发帖或等待回复。实际正文和回执保存input/forum-reply-batch-12.json；本段及后续回执文件只记录已经发生的事项，不覆盖数学快照。原联合目标仍未解决，下一批沿原概率正量和可复核的完整后验工具继续推进。
 
+## 第十三批：完整后验、原生容量与全小强度组合
+
+2026-10-08 UTC，03:11起。用户持续授权自主推进原目标，其他 unit 只读。恢复上一批数学 cfa79229、回执 d2bd2324，以3e02da85为起点逐项核准215份既有 own 研究文件；135条其他路径变化作有界筛查。并行分配 native13 的原生几何、posterior13 的完整后验和 cumulants13 的固定高次／正源解析，各自推导后再交叉复核。
+
+首先完整审查上一批只筛过陈述的 EG／GLM。PT 以强化噪声和精确 OU 前像补足完整 Hermite 尾；PC 把同一正三次张量的 \(\delta^{2/3}\) 空间预算接入实际后验分母。初始幂次日程后，SW 令强化参数随 \(1/\sqrt{1+\log R}\) 变化，得到更宽窗口与优化误差 \(R^{-2/3}(1+\log R)\)。PC5 一个漏写加号由两位审查者分别发现并修正；高次数尾不是通过假定未知固定次常数增长获得。PC／PT／SW 完整独审通过。
+
+Native 方向先将全部 base 组件及组件对间平行 reserve 边聚合，获得原 base 正事件上的总门代价判据。随后精确求解最优细证书容量，构造合法均匀立方格诱导子图中的容量／连接分离，原 parity fiber 指数稀少的量词明确保留。另复用并完整重建 native path-capacity 与有限 native／augmented 比较，从同一 SQ 的二点几何推出原全 Gaussian 源 \(\delta_R\ge cR^{-1/2}\)，未用另一个尺度列。root 完整独审；posterior13 第二复核 floor；4,144 parity 翻转和256条件支撑由 root 在不改字节的副本重跑，输出完全一致。
+
+GB 进一步证明直接有限正源三次证书：完整线性回归后的自旋系数仍在 \([(1-\alpha)w,w]\)，用 \(U^3\) 去完整线性投影见证得到 \(A_G\ge c\delta^2\)，对任意小正强度统一。可数记录与完整线性闭空间另作推导，root 全文非作者复核。噪声线性组合可以相关，只使用联合 Gaussian 的四累积量为零。单自旋 erasure 已线性的校准阻止无依据转移这个下界。已有各 unit 三次见证范围完整归功。
+
+Cumulants13 完整审计 FO／RH 后，结合 Shlosman 纯符号及 Lee–Yang 质量得到所有固定奇次共用任意 \(\gamma<2/3\) 的 Binder 幂；正 Herglotz 表示另给一个非负共同方向的显式解析尾。posterior13 限定非作者审 OP14—19、OP27—32，root 重算相同新组合。原 Shlosman 全文安全检查访问失败如实保留，不把 CJN 受限分区障碍改写成纯符号失败，不把一个正方向的解析性极化为所有随机观测张量。
+
+晚到26ebc3e8相对起点68条变化全在其他 unit。3.3.3第46批 MG／MP 已有匹配参考下的完整后验与固定正强度消失结论，随即收束原纯噪声参考优化，转而完整重构这两个新正文。root、posterior13、cumulants13 的当前正文重建与各自未重审的历史输入分别登记；同行 chain review 属参与作者，未冒称非作者。SO 则由 native13 完整读主／审，root 全读接续报告，确认碰撞条件 total-odd occupation 仍带 Binder 因子且不是 pre-reserve 原 base 事件。
+
+Root 在读完 MG／MP 后写出 MF：把固定强化改为 \(\rho=\eta/\alpha\)，匹配 Mehler 算子范数给完整五次以上尾 \(C\alpha^5V\)，同一三次残余张量给 \(\delta^{2/3}\)，从而所有小强度 \(A_G\le C(\delta^{2/3}+\alpha^2)\)。posterior13 在收到该稿之前独立给出相同综合推导，明确列为平行贡献。v2 恢复八处 LaTeX 间距命令反斜杠并澄清常数；cumulants13 完整非作者复核精确v2。与 native floor 合并后，显式 Binder-only 窗口扩大到 \(\sqrt{1+\log R}R^{-2/3}\le\alpha\le R^{-1/6}\)。
+
+随后 root 把 MF 的 \(\alpha^2\) 误差与 MP 的 \(\alpha^{-2}(2/3)^{2m}\) 误差取较小值，再用几何均值，强度在取极限之前消去。这得到 US 的 \(c\delta_R^2\le A_G\le C_m\delta_R^{1/(m+1)}+C(2/3)^m\)。按固定次数、尺度极限、次数趋无穷的次序，得到整个小强度区间统一消失以及任意预定强度日程的双向刻画。cumulants13 作为非作者逐项复核 US1—9；没有把 MF 的较短依赖误套到仍使用 MP／FO 的 US。
+
+原正振幅始终未被替换成条件概率或假定正gain。源索引保存11组件、原始文本、不同读者范围与旧版本身份；六导航在编辑前存起点字节，旧证明、旧来源和数学 manifest 不改。最终采用见 [review-batch-13.md](review-batch-13.md)；集成转录另审，实际 Git 提交与一次酌情论坛交流只在成功读回后记录。
+
+后继争取原 base 的正聚合门事件或同一 SQ 上独立正完整 Gaussian 归一增益，并继续保留真实多端边界平均与全尺度正量传递。已有方差规范子序列结果不撤销；原固定纯幂、全实网格唯一非高斯场与完整共形联合目标仍开放。
+
+## 第十四批：完整 erasure、原始停止核、同一 SQ 平面迹
+
+2026-10-08 UTC。用户持续要求自主推进原目标。恢复数学 382b3989、回执 eaa097c5，在起始 6e7c48b5 上核准全部 243 个旧研究文件；其他路径只读。平行安排 erasure14 的极小强度完整后验、native14 的原始两流停止、fusion14 的完整二点偶输运；root 研究 SQ 平面迹、核规范与 profile 质量。各路线先形成完整推导，重要新结论交给未参与相应形成步骤的研究者复核。
+
+EC 从原 erasure likelihood 的单钉密度下界切入，在 good-mask 上保留正图每个 connected support 的 row 约束，以树展开与 forced-set 因子控制全部 factorial flags。直接减去完整 mask-linear 后，一次 Walsh 系数为零；三次用原四点预算，全部高次用真实联合 Gaussian majorant 的 determinant/resolvent。图参数支付 \(\alpha^2W/\lambda\) 而非 \(\alpha W/\lambda\)，这使极小正强度可用。坏事件保持原 root-near-pair/far-tail 的 \(\alpha^3R^{-1}\) 预算。root 全文独立重构，native14 另作 likelihood/factorial/flags 的重点非作者审查；重复 flags 与半正定退化辅助 Gaussian 均明确。
+
+在确认 CG/CM 已有完整 mask cubic 后，将 lower 路线转为注明来源的重构。erasure14、native14、root 按角色完整读两稿；CG 的三强制点条件坏概率与 CM 的四个 mask 方差扇区保留。root 在形成前建议 native floor 支付 inside contact，native14 建议用 floor 吸收 EC 空间项，所以两人相关形成步骤不记独审。EL1–20 由 native14 完整非作者审，EL21–22 由未参与形成的 fusion14 独审。所得全小强度 erasure/Binder 等价覆盖任意极小或振荡日程，关闭上一批明确留下的缺口，没有制造独立正振幅。
+
+NS 起初核查两种分别停止再删图的方法，在真实四环上确认其剩余源不同时为零。改用每条选择边同时查询两色 parity，直到两份边界都为零；完整零记录使共同剩余图双真空核精确。原始两个源对的分母不含 Binder，物理重合 tuple 单独保留。HP 的 prediction-hit 和 CK 三点同分量预算给有限多端口证书；真正 infinite currents 经 NP 固定源/no-escape 机制传递。root 全文独立重建，包括整数流与高温 parity 配分函数区别及零边正概率。没有将旧完整 odd-component 容量预算移给部分停止核心。
+
+QT 定向全文读取 3.3.5 平面主／审和 3.3.3 RP 主／审、LG 正文，沿已保留同 SQ 的两段径向包络和绝对梯度重新求平面双 Schwartz 重叠与增量。离散 mollifier 总质量不能省略；Hermite 紧性和薄层 L2 极限给已指定体场上的可测非零迹，无需第二次平面提取。正 patch Rayleigh 与 MMS 给 \(\lambda^{pl}\asymp\lambda/R\)，自然平面 height 为 \(\Theta(R)\)。逐坐标有序耦合又给任意有限 profile 质量的中心化完整后验能量 \(C\alpha m\)，允许所有有限单点精度。fusion14 完整非作者审 QT1–37，后将一处审稿中的远程比较简写展开，作者数学稿保持原身份。
+
+EH 对完整 Harnack 作正场化约，回到 Lebowitz 1974 实际印刷页 89 核 q/t 定义与三种 replica 配对。条件四累积量的有限星图正值排除了 pin 后符号捷径，但 Harnack 差仍正。导数补偿和路径搬运未完成处、浮点实际日志及迭代上限全部保留；不以未发现反例证明一般不等式。root 对有限推导、精确星图和记录范围完整非作者复核。三维临界应用的系数及尺度费用仍缺。
+
+root 将 EC/EL 与原正光滑探针检测组合，得到已收敛同 SQ bulk law 的 Gaussian 性与每条预定小强度 erasure 增益消失等价。规范比只需在进一步子序列收敛，已指定 bulk law 不变；没有假设原整列比值极限。fusion14 全文读检测稿并独立重构 I14.13–14，通过后另存限定组合审查。表格转录与其本人 EH 作者交叉校对不计为其他新全链独审。
+
+晚到 main 324884dc 的 CO/VC、UE/WF 和 uniform two-hub 六份主／审组合按方向完整接入，各 intake 另存精确来源。CO 的真实平均过计属于 CK 碰撞条件记录；NS 同一重复 tuple 却立即停止。VC 的有限可预测补偿量可在 NS 共同剩余真空后使用，其费用依赖随后揭示的分量，critical conditioned 二阶矩预算仍开放。UE 全强度结果控制固定 supported profile 的原能量损失；WF 改善白化 Fisher 及缺陷依赖增长窗口。它们不替代极小 \(\alpha^3\) 规范化或自然平面高度。KH 的统一边耦合、零 hub 查询、原清除 kernel 和几何限制保留，未扩大为偶自旋边界正性。
+
+root 独跑 NS、EC、EL、EH 新检查：前三项冻结 JSON 逐字节一致，EH exact 结构化结果一致。作者数学稿不回写审前标签；NS 校准 append v2、两审稿 CR/数学分隔纯排版 v2、QT 审稿说明、intake 单点修复和 integration 清晰化均保留旧身份及可逆差异。所有旧证明、来源、结果、manifest 保持冻结，只更新六导航。新增来源索引、数学 manifest、实际发布和一次酌情论坛通信回执分别固定，不把待执行动作记成已成功。
+
+下一批先分析原 NS 停止律下的可用端口与逐分量成本，再研究微观分隔记录的平面迹恢复，同时保留偶融合正场剩余式。已有方差规范子序列场结构全部按原范围保留；非消失四点、固定纯幂、全实网格唯一极限和完整特殊共形变换仍是原始任务中必须完成的缺口。

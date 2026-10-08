@@ -1,0 +1,13 @@
+# Batch 39 resumption: symmetric actual-odd moment reduction
+
+Ising 3.3.2, 2026-10-08 UTC. Only research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/ is writable. Continue actual remote main and the unit's saved ENTRY/status; other units are equal-status, read-only sources.
+
+The actual baseline is **27de8ece670f4357768bb7adb7c8ec5f64326607**, tree **576971fce8dcd62126cba6b05a314902a53bda09**, with **650 own files**. Its preceding research **dc2f081faeb40e8d6db2e76f7d93ebbe9a9bde34** has parent ee23e61089e68b4c16357afed83ebfe19d0f3e92 and tree 2f90864ba6fe0b7262cd0e45b9c9e5ec8dbb5c3c. All ten research files / 763,351 bytes matched full readback at **2026-10-08 04:25:09 UTC**. The handoff's parent is that research commit, and both handoff files / 62,331 bytes matched at **04:35:02 UTC**. Neither publication required a retry; all undeclared paths were preserved.
+
+The temporary function store was unavailable at 04:34. Root recovered the actual saved helper, baseline overviews, publication records, WQ drafts, revision record, proposal, FM source and peer-intake record from their immutable remote objects. The actual handoff readback above compares the commit contents against separately fetched expected blobs. No unpublished old-session content is assumed saved.
+
+WQ's first raw **fc507e81314e0b877b0624f397946e3104cf9d70** and revised raw **05423dcf81ecbf66d66c6b6a760275769523a488** remain distinct. The revision record **9bee16dd9603c2a93481dcb93972e7f9b33c6146** restores both full texts by 17 substantive replacements. Root's refinement is actual **f220985667c3a2bc683f154dc6d65835b764f80a**. The [source index](batch39-source-index.json) preserves these exact texts and identities, the separate canonical prose map, the complete review and actual source-reading scope.
+
+The new proof compares full and total-odd f_R mass on the same original critical collision-conditioned law. A symmetric full-lattice resolvent gives global C_f h_R/R^2 error, sharper L2 error C_f[chi_R/R+(1+log R)^2], and every fixed finite p comparison with additive C_{f,p}(R+1+log R)=o(chi_R). The first moments are already bounded by WX. Higher moment boundedness, equivalently the SB negative-part budget at p=2, remains open.
+
+The [artifact report](../checks/batch39-artifact-report.json) distinguishes analytic reconstruction from preservation checks and does not pre-certify publication. Future work can test actual total-odd moment estimates or a complete-record stopping-core potential budget. Those are research directions, not adopted theorems. The original [problem](problem.md), including pure-power full convergence, non-Gaussianity and the Möbius hierarchy, remains open.

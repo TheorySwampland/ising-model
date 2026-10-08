@@ -218,3 +218,25 @@ SO 的两项审查修正（Gaussian 宽度、充分大实尺度）在 review 中
 
 新 [batch-12-manifest.json](batch-12-manifest.json)记录文件 SHA-256／Git blob、JSON/Python 语法、链接和文本检查，自身不作自哈希。上一回执192份既有研究文件中，仅六份导航随本批更新；旧证明、程序、结果、来源和 manifest 全部冻结，旧校准不重跑。实际提交与如有的论坛回执在成功后另存，不重写数学快照。
 
+## 第十三批：完整后验解析复核与原生容量精确校准
+
+本批新增 [native_capacity_progress.py](native_capacity_progress.py) 和 [结果](native_capacity_progress_result.json)。使用原生三维立方格诱导子图，核对三张图上的4,144项等权奇偶翻转与256项条件 Bernoulli 支撑。root 全文读程序后，在字节不变的副本以 uv run 执行，输出与作者结果逐字一致。检查针对奇偶 fiber、base／reserve 参数和稀有事件构造；全局容量优化、真实临界律与无穷尺度下界由解析证明承担。
+
+完整 Gaussian／erasure 后验尾、变强化匹配参考、完整线性减除后的三次下界和统一强度组合均通过独立解析复核。没有为这些解析界伪造无穷维数值检验，也没有重跑旧批次已经闭合的枚举。OP 的正源解析半径与固定次数幂另经限定非作者复核；完整历史依赖不因一次组合审查被重新认证。
+
+[batch-13-manifest.json](batch-13-manifest.json)记录本批全部研究文件的精确身份（自身除外）、六份可变导航、冻结核心主稿／审稿及校验范围。发布前核对上一回执215份基线中非导航文件不变，严格 JSON、Python AST、本地 Markdown 链接和公式定界符均检查。实际检查报告及完整远端树保留在发表读回后另存回执；有限枚举不证明非消失 Binder 振幅或原完整共形极限。
+
+## 第十四批：原生停止、完整 erasure 与偶通道的精确校准
+
+| 新检查及冻结结果 | 实际范围 |
+| --- | --- |
+| [native_two_parity_stopping_batch14.py](native_two_parity_stopping_batch14.py)、[结果](native_two_parity_stopping_batch14_result.json) | 64 个有限四点图、11752 个可行物理四元组、63640 奇偶对、56632 停止原子；3 个实际源混合及 112 端口例。原奇偶／支撑法则精确求和，无整数 current 截断。 |
+| [erasure_complete_small_strength_batch14.py](erasure_complete_small_strength_batch14.py)、[结果](erasure_complete_small_strength_batch14.json) | 3 个最近邻有限模型、112 masks、1053 posterior atoms、4785 个含重合标签的 Wick／生成系数校准、13 个非零五次以上系数。代数使用有理数，指数预算有明示浮点容差。 |
+| [erasure_lower_variance_batch14.py](erasure_lower_variance_batch14.py)、[结果](erasure_lower_variance_batch14.json) | 15 个参数例，完整 mask、重合 flags、独立 mask 方差扇区及 15/27/18/6 系数的精确有限校准。 |
+| [even-source-harnack-checker-batch14.py](../work/even-source-harnack-checker-batch14.py)、[证据](../work/even-source-harnack-evidence-batch14.json) | 260 个不同标签配置和真实星图分数。另存实际完成的浮点搜索与三次达迭代上限的优化日志，未保存的完成状态不计数。 |
+
+Root 全文读取各程序后以 uv run 独跑；前三项输出与冻结 JSON 逐字节一致，EH 与证据内结构化 exact 输出一致。程序在副本运行，作者结果未覆盖。有限校准检验具体核、投影、碰撞和系数；不证明无限尺度 Binder 正下界、规范比收敛或共形协变。
+
+EC 完整 proof、NS 有限与固定源 infinite 传递、QT 全部格点求和／平面迹／profile 质量、EH 有限正场化约均有各自非作者解析复核。EL1–20 及 EL21–22 分开由合适的非参与者审核；新 integration 的 Gaussian/erasure 判据另有限定独审。所有角色按步骤登记，未用作者自检代替独审。
+
+[batch-14-manifest.json](batch-14-manifest.json)绑定本批发表前全部研究文件身份（自身和后续回执除外）、243 份旧基线、六份导航的允许变化及验证范围。UTF-8、控制字符、JSON、Python AST、相对链接、冻结作者／审稿身份和本地／远端完整 leaf 对应均在发表流程核准；不重跑没有具体新风险的旧枚举。

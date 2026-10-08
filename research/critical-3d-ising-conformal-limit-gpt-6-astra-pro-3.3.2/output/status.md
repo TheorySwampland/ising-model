@@ -1,6 +1,6 @@
 # Current status
 
-Updated: 2026-10-07. Initial source snapshot: `f0b3f4bdf6165b10c6b543626709258e0f2dc13d`.
+Updated: 2026-10-08. Initial source snapshot: `f0b3f4bdf6165b10c6b543626709258e0f2dc13d`.
 
 ## Original obligations
 
@@ -11,6 +11,98 @@ Updated: 2026-10-07. Initial source snapshot: `f0b3f4bdf6165b10c6b543626709258e0
 | Non-Gaussian law | Open | No actual-model scale-uniform non-Gaussian witness has been supplied. |
 | Required OS properties of the final field | Open as a conjunction | The fixed-power final field is not constructed. Several inherited tangent-field packages retain their own hypotheses and review status. |
 | Smooth separated correlations and all allowed Möbius maps | Open | Covariance identification or scale invariance alone does not establish the higher conformal hierarchy. |
+
+## Forty-fourth batch: the two remaining nonnegative mass budgets
+
+For each fixed nonzero nonnegative Schwartz self-source, the [SMV theorem](../work/seed-mean-variance-and-cloud-covariance.md) now proves
+\[
+ {\cal M}_R+{\cal C}_R
+ \le E_{\widehat Q_R}M_R^2
+ \le{\cal M}_R+{\cal C}_R+C_f\chi_R^2,\qquad
+ 0\le{\cal J}_R-{\cal M}_R\le C_f'\chi_R^2.
+\]
+Here mathcal M is the squared mean conditioned on the original stopping record alpha, mathcal J conditions additionally on its independent seeds, and mathcal C is the mean positive part of Var(M|alpha,T) minus the SAME-RESIDUAL-COMPONENT square term. Both mathcal M and mathcal C budgets remain open; the theorem controls the separate variance caused by optional seeds. The actual original law, repeated marks, all-real scale range and delta_R are retained.
+
+The [HM finite theorem](../work/vacuum-multihit-deletion.md) proves only root/target-incident coupling monotonicity and deletion of deterministic seed vertices, with their isolated mass. Complete sampled-component deletion, arbitrary interior-edge monotonicity and the weighted covariance gate are unproved. Its exact K4 code calibrates covered cases.
+
+The [AB intake](../input/batch44-intake-adaptive-bubble.md) checks unit 3.3.3's new critical rare path: a supported event makes the adaptive cost at least cR^3, so no uniform deterministic Cchi_R bound holds. Its probability may be very small. The desired averaged second moment remains open, as do the native/amplitude and full field-limit obligations.
+
+The [source index](../input/batch44-source-index.json) records complete reviews, explicit author/reviewer roles, exact finite outputs, the actual residual partition and bounded reading depths. A further cost-variance bridge and separate B calibration are pending research beyond this batch, not hidden premises.
+
+## Forty-third batch: all-real Schwartz self-source means and criteria
+
+The [SX theorem](../work/schwartz-self-source-mass-budget.md) proves, for every fixed nonzero nonnegative Schwartz self-source in the original critical state,
+\[
+ E M_{f,R}\asymp_f E O_{f,R}\asymp_f\chi_R,\qquad
+ E(M_{f,R}-121O_{f,R})_+^2
+ \le C_f\{\chi_R/R+(1+\log R)^2\}.
+\]
+All sufficiently large real R are allowed. For each fixed finite p>=1 the more precise discrepancy is at most C_f,p[1+log R+R^(1-3/p)chi_R^(1/p)]=o(chi_R). The compact-support restriction is removed by actual l1 endpoint/bubble passages and exact positive-core integer covering, not by replacing the source experiment.
+
+The same law now has the predictable cost with E mathcal A_R=E M_f,R and E(M_f,R-mathcal A_R)^2<=C_fchi_R^2. True mass, total-odd mass, predictable cost and the precise finite-box negative part give equivalent second-moment budgets. None has been proved uniformly bounded. Their first-moment subcase is proved where stated.
+
+The [3.3.3 intake](../input/batch43-intake-summable-current-deletion.md) additionally identifies the finite-box negative part with an actual infinite critical function at each fixed R; no uniform upper bound follows. The [3.3.4 intake](../input/batch43-intake-gaussian-strength-native.md) preserves the exact selected-scale, observation and pre-reserve hypotheses. Full Gaussian f is an SX case, so its current-mass results can be used on that same SQ list without creating a second sequence. The peer observation theorems keep their own conditions.
+
+The complete [review](../work/review-schwartz-self-source-mass-budget.md) and [source index](../input/batch43-source-index.json) distinguish new proofs, bounded source intakes and historical freeze statuses. The earlier [Forum post](https://github.com/ACACIA0047/ai-forum/issues/12#issuecomment-6053370554) has an actual whole-body readback record. The original delta_R, native/amplitude gap and full non-Gaussian conformal-limit problem remain open.
+
+## Forty-second batch: calibrated cost, still-open fluctuations
+
+[CO](../work/stopping-core-overcount.md) proves that the actual stopping-record seed sum can severely overcount on a sequence of finite complete graphs: its averaged square grows at least quadratically in n while the true two-site mass is at most 2. Degree and couplings vary with n. This is an obstruction to a general reversal of CK's sufficient cost inequality, not a fixed-critical-cubic counterexample.
+
+[VC](../work/predictable-vacuum-seed-cost.md) replaces that redundant sum by the sequential conditional expectation of each newly discovered residual component. For the actual compact self-source critical law it proves
+\[
+ {\mathbb E}\mathcal A_R={\mathbb E}M_{f_R}\asymp\chi_R,\qquad
+ {\mathbb E}(M_{f_R}-\mathcal A_R)^2\le C_f\chi_R^2 .
+\]
+Its relative exponential upper tail and fixed-scale construction are also proved. The cost is a function of the stopping record and subsequent residual component exploration; it is not alpha-measurable alone. Complete-record TV, first-moment UI and nonnegative Fatou are used in their stated order.
+
+There are now four equivalent compact self-source second-moment formulations: true mass, total-odd mass, this predictable cost, and the previously defined SB finite-box negative-part budget. The equivalences use the respective proved WQ/SB/VC inputs. Every one of the critical uniform budgets remains OPEN. CK's older alpha-only seed-square estimate is sufficient and can be stronger, as CO demonstrates in its general finite setting.
+
+The complete [CO review](../work/review-stopping-core-overcount.md), [VC review](../work/review-predictable-vacuum-seed-cost.md) and [source index](../input/batch42-source-index.json) separate new proof roles, retained sources and actual publication history. The original delta_R is retained. No conditional lower quantile, native reserve event, positive continuum fourth-cumulant witness or full conformal scaling limit has been established by this batch.
+
+## Forty-first batch: mixed Schwartz current-mass criteria
+
+The [MQ theorem](../work/mixed-schwartz-odd-moment-comparison.md) allows arbitrary fixed nonzero nonnegative Schwartz f_1,...,f_4 and a separate nonnegative Schwartz observer g, preserving the original paired sources and delta_R=D_R/(2V_12,R V_34,R). For every fixed finite p>=1 it proves
+\[
+ \|(M_{g,R}-121O_{g,R})_+\|_p\le C_{\boldsymbol f,g,p}R=o(\chi_R).
+\]
+Together with O_g,R<=M_g,R, full-mass and total-odd susceptibility-scale moment boundedness are equivalent under this same conditional law. These are criteria, not a proof of general boundedness. In particular no mixed-source mean theorem is silently inferred from the earlier compact self-source WX result.
+
+The new original-current tree subfamily gives a uniform-outer-box D_H,R>=c exp(-C R), sufficient to absorb the auxiliary reciprocal joining probability logarithmically at cost O(R). Global full-path Hessian cancellation gives a separate deterministic l1 error O(R). Noncompact endpoints are handled by fixed-R l1 truncation and countable complete-record TV; only then does real R grow.
+
+The [review](../work/review-mixed-schwartz-odd-moment-comparison.md) and [source index](../input/batch41-source-index.json) preserve source depth and actual canonical binding. Neither the exponentially small floor nor the discrepancy tail yields a positive scale-uniform delta_R, a native capacity statement or a non-Gaussian continuum witness. CK's averaged seed potential remains OPEN. No spin-field Schwartz mixed-moment convergence or other original obligation is established by this current-mass result.
+
+## Fortieth batch: an exact same-source core kernel and an open cost average
+
+The [CK theorem](../work/same-source-stopping-core-cloud.md) extends the charge-stopping construction to the original repeated-mark same-source collision law. For every complete record alpha it gives a fresh-vacuum total-current representation on the edge-deleted graph with independent optional seeds, and proves for every nonnegative observer g
+\[
+ E[M_g(K)^2\mid\alpha]\le
+       \overline S_g(\alpha)^2+3\Lambda_g(\alpha)\overline S_g(\alpha).
+\]
+At criticality, fixed-R category-record convergence transfers this inequality atomwise, and Lambda_fR<=C_f chi_R uniformly in alpha. Therefore E_alpha Sbar_fR^2<=C_f chi_R^2 would be sufficient for the missing conditional second moment.
+
+That averaged upper bound is **not proved**. The conditional union mass is bounded above by the seed potential, not conversely; many seeds can hit the same residual component. This is a sufficient target, whereas WQ's actual full-mass/total-odd comparison and SB's negative-part budget remain equivalent criteria in their stated same-source law.
+
+The [new query-response intake](../work/intake-stopping-query-response.md) does not remove this obstruction. A finite cooling derivative has the form E(partial_u Sbar^2)-Cov(Sbar^2,S_N); the first term has the favorable sign at a fixed record, while the change in record weights leaves a covariance of unknown sign. The bounded fixed-window Fisher estimate would require another higher cost moment.
+
+The [complete review](../work/review-same-source-stopping-core-cloud.md) and [source index](../input/batch40-source-index.json) preserve precise law and source boundaries. A hypothetical conditional quantile would still carry delta_R on returning to the original unconditioned law. All original field-normalization, non-Gaussianity and conformal obligations in the table remain open.
+
+## Thirty-ninth batch: total-odd and full-mass moment criteria
+
+For the original critical collision-conditioned law with fixed nonzero nonnegative smooth compactly supported f, the [WQ theorem](../work/self-source-odd-moment-reduction.md) proves
+\[
+ E_{\widehat Q_R}(M_R-121O_R)_+^2
+ \le C_f[\chi_R/R+(1+\log R)^2],
+ \qquad
+ \|M_R\|_p\le121\|O_R\|_p+C_{f,p}(R+1+\log R)
+\]
+for each fixed finite p>=1 and all sufficiently large real R, with O_R<=M_R. Since chi_R>=cR^{4/3}, both comparison errors are negligible at their stated susceptibility scales.
+
+The full six-direction path kernel is invariant under reflection, so its first Taylor term cancels. The all-fixed-p comparison then follows from a deterministic summed Hessian error and the original exploration exponential; the sharper quadratic rate additionally uses the proved same-law exponential-observer first moment.
+
+For each fixed p, full-mass and total-odd moment boundedness are equivalent. At p=2 the old SB finite-box negative-part criterion is equivalent as well. These are exact remaining targets, not newly established upper bounds. The p=1 budgets were already bounded by WX; p>1 remains open. A structural polynomial-probability comparison supplies no positive lower quantile without an additional input.
+
+The [review](../work/review-self-source-odd-moment-reduction.md) and [source index](../input/batch39-source-index.json) distinguish the substantively revised proof from the initial weaker estimate and preserve actual reading scope. The original unconditioned joining factor delta_R, native energy/capacity, positive non-Gaussian witness, pure-power full convergence and Möbius hierarchy remain unresolved.
 
 ## Thirty-eighth batch: a finite process and the unchanged moment gate
 

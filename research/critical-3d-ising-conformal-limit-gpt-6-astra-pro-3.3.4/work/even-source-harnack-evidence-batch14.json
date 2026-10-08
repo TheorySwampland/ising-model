@@ -1,0 +1,599 @@
+{
+  "schema": "ising-even-source-harnack-evidence-v1",
+  "created_utc": "2026-10-08T06:01:52.760606+00:00",
+  "author": "/root/fusion14",
+  "independent_review_status": "Pending; the trace review written by this author is a separate review of another author.",
+  "author_manuscript": {
+    "local_path": "/workspace/scratch/e8e2ee1b0925/ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/even-source-harnack-audit-batch14.md",
+    "bytes": 12379,
+    "LF": 258,
+    "sha256": "f80b1f7dbe4ddde08566485fbd9b577723d6f072ff15c58121b0ad0871fbcf2c",
+    "git_blob_sha1": "62d57b1221323e203d8cbed5e3d0a2cca2154426"
+  },
+  "exact_checker": {
+    "local_path": "/workspace/scratch/e8e2ee1b0925/ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/even-source-harnack-checker-batch14.py",
+    "bytes": 6716,
+    "LF": 175,
+    "sha256": "12f8d1ba938dab1037cc1c4d10e4a7a15536dfbc9f96d6008ef490fef61912a2",
+    "git_blob_sha1": "e8e3f1e2cf321f502958eff48c4de579899eaae0"
+  },
+  "exact_checker_command": "uv run python work/even-source-harnack-checker-batch14.py",
+  "exact_checker_command_cwd": "/workspace/scratch/e8e2ee1b0925/ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4",
+  "exact_checker_observed_exit_code": 0,
+  "exact_checker_observed_stdout": {
+    "status": "exact identity and finite-obstruction audit passed",
+    "scope": "finite fixtures only; no general Harnack or critical-scale proof",
+    "total_distinct_label_cases": 260,
+    "models": [
+      {
+        "model": "pinned_positive_fourth_star",
+        "distinct_label_cases": 20,
+        "minimum_exact_harnack_gap": "0"
+      },
+      {
+        "model": "six_site_path",
+        "distinct_label_cases": 120,
+        "minimum_exact_harnack_gap": "0"
+      },
+      {
+        "model": "six_site_complete",
+        "distinct_label_cases": 120,
+        "minimum_exact_harnack_gap": "5869915208514367092000/34056455902177237141319"
+      }
+    ],
+    "positive_conditional_fourth_fixture": {
+      "gap": "7/64",
+      "conditional_fourth": "77/1024",
+      "A": [
+        "63/1024",
+        "63/1024",
+        "63/1024"
+      ],
+      "Lebowitz_lower_bound": "-63/1024",
+      "derivative_correction": "0"
+    }
+  },
+  "exact_checker_result_capture": "Exact structured transcription of the completed tool stdout; checker was not rerun merely to create a file.",
+  "primary_sources": [
+    {
+      "author": "Joel L. Lebowitz",
+      "title": "GHS and other inequalities",
+      "publication": "Communications in Mathematical Physics 35 (1974), 87–92",
+      "author_archive_index": "https://cmsr.rutgers.edu/research-cmsr/publications-cmsr",
+      "pdf_url": "https://cmsr.rutgers.edu/images/people/lebowitz_joel/publications-archived/jll.pub_101.pdf",
+      "index_ref": "turn270view0",
+      "pdf_ref": "turn271view0",
+      "actual_reading": "All six-page extracted text, 202 returned lines. Formula OCR was incomplete. PDF pages 3 and 5 were rendered and visually read; page 3 was reopened when writing this note.",
+      "adopted_formula_scope": "Printed page 89 / PDF page 3: (2.2), (2.3), (2.5a), with h>=0 and ferromagnetic pair interactions.",
+      "no_overclaim": "Not a visual full-six-page proof audit; no general external-field fourth-cumulant sign is asserted.",
+      "pdf_identity": {
+        "local_path": "/workspace/scratch/e8e2ee1b0925/fusion14-lebowitz1974.pdf",
+        "bytes": 545349,
+        "LF": 2759,
+        "sha256": "6a2d4be706b72c7c1a040b27ce95fbc3e65c4fa05cc975909d61801f36e51e20",
+        "git_blob_sha1": "71843beba8ed45474f6dd0e95bd4e986db7acb78"
+      },
+      "page3_image_identity": {
+        "local_path": "/workspace/scratch/e8e2ee1b0925/fusion14-lebowitz-p3.png",
+        "bytes": 226912,
+        "LF": 996,
+        "sha256": "4948e28cc4f243028d152bb0947ed07cf056df9f28d5f9f5c4795ff62ca9de6c",
+        "git_blob_sha1": "e40da84627c986a9dc94f36f9d0ab0d93ac2c3a1"
+      },
+      "page5_image_identity": {
+        "local_path": "/workspace/scratch/e8e2ee1b0925/fusion14-lebowitz-p5.png",
+        "bytes": 221603,
+        "LF": 844,
+        "sha256": "4ce7b9a97ec885514ec80704532659306e9fd85ec3303378ac1a9a2fa4e11a86",
+        "git_blob_sha1": "37368b937fdc8259fc1b70c1ecc5da9ff613400c"
+      },
+      "retrieval_payload_identity": {
+        "local_path": "/workspace/scratch/e8e2ee1b0925/fusion14_lebowitz1974_retrieval.json",
+        "bytes": 12127,
+        "LF": 9,
+        "sha256": "510a15ff17156239ac80f2c125165d1d74214f0be04c1e8d94c7afc3bbb53f81",
+        "git_blob_sha1": "a57fa4fd0a4ebc03487c6c8fc09d65d47e2b8b03"
+      },
+      "failed_acquisition_notes": [
+        "Initial guessed publications/jll.pub_101.pdf URL returned 404.",
+        "Guessed Project Euclid URLs did not return usable content.",
+        "Final successful PDF URL was followed from the author publication index.",
+        "Web screenshot calls initially returned only image placeholder text; visual reads refer to actual local PDF rasterizations instead."
+      ]
+    }
+  ],
+  "fixed_remote_commit": "6e7c48b5a02105e248f7ca77c085e90682216006",
+  "fixed_remote_tree": "4b5a1f1e4a40e53cc5f52914f865fc4469513685",
+  "fixed_tree_metadata": {
+    "local_path": "/workspace/scratch/e8e2ee1b0925/batch14_metadata.json",
+    "bytes": 1414239,
+    "LF": 29364,
+    "sha256": "14e55c810a53f99f90f0e914f9a4a64728f5f9cb81b765e4cc715af542e9850e",
+    "git_blob_sha1": "a02e1bcc66f3a02046ec628b2c79ba6c56901535"
+  },
+  "background_reading": [
+    {
+      "local_path": "/workspace/scratch/e8e2ee1b0925/ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/even-fusion.md",
+      "bytes": 18374,
+      "LF": 314,
+      "sha256": "ae671dc4c364853aee3c20595fabaa2bf15945553f1d7e57973b9c5801349220",
+      "git_blob_sha1": "7c303082798204de68a000f3dfc7075775db3d8d",
+      "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/even-fusion.md",
+      "actual_reading_scope": "Complete author and scope read as orientation; not a new proof premise for EH4.",
+      "fixed_commit": "6e7c48b5a02105e248f7ca77c085e90682216006",
+      "fixed_tree_blob": "7c303082798204de68a000f3dfc7075775db3d8d",
+      "exact_match_to_fixed_tree": true
+    },
+    {
+      "local_path": "/workspace/scratch/e8e2ee1b0925/ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/review-even-fusion.md",
+      "bytes": 7505,
+      "LF": 99,
+      "sha256": "ab82939e919c51f725908b3074d78c113c81a941c3c6d5b319e0ae390cfcf7e8",
+      "git_blob_sha1": "75e4677438671626157ed3ea45414c7e141663bf",
+      "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/review-even-fusion.md",
+      "actual_reading_scope": "Complete existing review read as orientation.",
+      "fixed_commit": "6e7c48b5a02105e248f7ca77c085e90682216006",
+      "fixed_tree_blob": "75e4677438671626157ed3ea45414c7e141663bf",
+      "exact_match_to_fixed_tree": true
+    },
+    {
+      "local_path": "/workspace/scratch/e8e2ee1b0925/ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/even-response.md",
+      "bytes": 21244,
+      "LF": 455,
+      "sha256": "58079865fb66421e7f0f181d6aefea9252dbc44e363c925f5dcb7c80ac3e8564",
+      "git_blob_sha1": "eafca47155de3d1c94b0db534b322d8a6514b71a",
+      "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/even-response.md",
+      "actual_reading_scope": "Complete 455-LF author freshly reread in a separate untruncated call to resolve the earlier aggregate-output gap.",
+      "fixed_commit": "6e7c48b5a02105e248f7ca77c085e90682216006",
+      "fixed_tree_blob": "eafca47155de3d1c94b0db534b322d8a6514b71a",
+      "exact_match_to_fixed_tree": true
+    },
+    {
+      "local_path": "/workspace/scratch/e8e2ee1b0925/ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/review-even-response.md",
+      "bytes": 15507,
+      "LF": 190,
+      "sha256": "0e36826966ade7d31086f4d20d9c9b16829d0f280ef08b690de779c409f239e8",
+      "git_blob_sha1": "883a856a25954896db14a5e6015f8f1c7d44a8e9",
+      "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/review-even-response.md",
+      "actual_reading_scope": "Complete review read as orientation; no new audit of its ADS/DSS source chain.",
+      "fixed_commit": "6e7c48b5a02105e248f7ca77c085e90682216006",
+      "fixed_tree_blob": "883a856a25954896db14a5e6015f8f1c7d44a8e9",
+      "exact_match_to_fixed_tree": true
+    },
+    {
+      "local_path": "/workspace/scratch/e8e2ee1b0925/ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/even-port-transfer.md",
+      "bytes": 30571,
+      "LF": 400,
+      "sha256": "d3f3ac8c7dfd287f72d608a100060edc15320eb8899aa1ccb81d70fa7cd36329",
+      "git_blob_sha1": "260354ef66eb616dfaab97f83a852b441a200da8",
+      "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/even-port-transfer.md",
+      "actual_reading_scope": "Complete author read; initially omitted aggregate segment was filled by a separate lines 250–337 read.",
+      "fixed_commit": "6e7c48b5a02105e248f7ca77c085e90682216006",
+      "fixed_tree_blob": "260354ef66eb616dfaab97f83a852b441a200da8",
+      "exact_match_to_fixed_tree": true
+    },
+    {
+      "local_path": "/workspace/scratch/e8e2ee1b0925/ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/review-even-port-transfer.md",
+      "bytes": 10976,
+      "LF": 230,
+      "sha256": "dae999eb18f66d343777ecd23780ee0a2ebefe03c15efe8df906a4bc82c09f99",
+      "git_blob_sha1": "5ada117830eb70a7d875ef2e28dc69584f52c086",
+      "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/review-even-port-transfer.md",
+      "actual_reading_scope": "Complete existing review read as orientation.",
+      "fixed_commit": "6e7c48b5a02105e248f7ca77c085e90682216006",
+      "fixed_tree_blob": "5ada117830eb70a7d875ef2e28dc69584f52c086",
+      "exact_match_to_fixed_tree": true
+    },
+    {
+      "local_path": "/workspace/scratch/e8e2ee1b0925/ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/scale-transfer.md",
+      "bytes": 17314,
+      "LF": 328,
+      "sha256": "f73bf2500ae87b4bc229df997b49621d6bd8bac145552765ab1f7c4f169d4930",
+      "git_blob_sha1": "93972c23719bce5dc8696ce1315cd27af403def2",
+      "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/scale-transfer.md",
+      "actual_reading_scope": "Complete author read; definitions/edge inequality lines 1–110 and continuation/source section lines 294–328 also reread explicitly.",
+      "fixed_commit": "6e7c48b5a02105e248f7ca77c085e90682216006",
+      "fixed_tree_blob": "93972c23719bce5dc8696ce1315cd27af403def2",
+      "exact_match_to_fixed_tree": true
+    },
+    {
+      "local_path": "/workspace/scratch/e8e2ee1b0925/ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/review-scale-transfer.md",
+      "bytes": 10044,
+      "LF": 140,
+      "sha256": "c55283eef07e34539465886d4f0d77f6a21c2d8df879b0dee3b2d01bf2f27d0d",
+      "git_blob_sha1": "9533d2822267cded75ef90fa0f551a5b7ba17e67",
+      "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/review-scale-transfer.md",
+      "actual_reading_scope": "Complete existing review read as orientation.",
+      "fixed_commit": "6e7c48b5a02105e248f7ca77c085e90682216006",
+      "fixed_tree_blob": "9533d2822267cded75ef90fa0f551a5b7ba17e67",
+      "exact_match_to_fixed_tree": true
+    },
+    {
+      "local_path": "/workspace/scratch/e8e2ee1b0925/ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/scale-orbit.md",
+      "bytes": 21761,
+      "LF": 532,
+      "sha256": "2faa6c52644516dc85fe93c8fe55bd4fe0f7f261c6319f8876ef1312d3f9d862",
+      "git_blob_sha1": "cc909f3fe9e2b039afcadf4a21fed9ac5319c0fb",
+      "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/scale-orbit.md",
+      "actual_reading_scope": "Complete author read in two contiguous parts 1–280 and 281–540.",
+      "fixed_commit": "6e7c48b5a02105e248f7ca77c085e90682216006",
+      "fixed_tree_blob": "cc909f3fe9e2b039afcadf4a21fed9ac5319c0fb",
+      "exact_match_to_fixed_tree": true
+    },
+    {
+      "local_path": "/workspace/scratch/e8e2ee1b0925/ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/review-scale-orbit.md",
+      "bytes": 8682,
+      "LF": 97,
+      "sha256": "dbc06b4f7a8b26ea1da3b0c045b320ac134a0e357fe2c5385fc9fea98d100720",
+      "git_blob_sha1": "f4f18b6c8736248a743b5ff00a7e5c1296ad53f4",
+      "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/review-scale-orbit.md",
+      "actual_reading_scope": "Complete existing review read as orientation.",
+      "fixed_commit": "6e7c48b5a02105e248f7ca77c085e90682216006",
+      "fixed_tree_blob": "f4f18b6c8736248a743b5ff00a7e5c1296ad53f4",
+      "exact_match_to_fixed_tree": true
+    },
+    {
+      "local_path": "/workspace/scratch/e8e2ee1b0925/ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/planar-method.md",
+      "bytes": 17188,
+      "LF": 288,
+      "sha256": "fcef6aa51a76484ebf09a64a8b62fbcbb4f85fe801e5bcdb58ce1c7a634f72ff",
+      "git_blob_sha1": "476fc16697810b08ade451deaefb9df975a880e1",
+      "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/planar-method.md",
+      "actual_reading_scope": "Complete own-unit dimensional applicability audit read; no fresh complete reading of the openai/math primary repository.",
+      "fixed_commit": "6e7c48b5a02105e248f7ca77c085e90682216006",
+      "fixed_tree_blob": "476fc16697810b08ade451deaefb9df975a880e1",
+      "exact_match_to_fixed_tree": true
+    }
+  ],
+  "floating_probe": {
+    "script_identity": {
+      "local_path": "/workspace/scratch/e8e2ee1b0925/fusion14_harnack_probe.py",
+      "bytes": 1637,
+      "LF": 38,
+      "sha256": "dbd9c92c8150d7cb158e009b9191f0c607582263858be1eb04d71df2f1946c0f",
+      "git_blob_sha1": "ce59be7c86637dd27f42dec098559d2e246c4ed1"
+    },
+    "script_source": "import itertools, json, math\nimport numpy as np\n\nrng=np.random.default_rng(140634)\nbest=(0.0,None)\nchecks=0\nfor n in (5,6,7,8):\n    sig=1-2*((np.arange(1<<n)[:,None]>>np.arange(n))&1)\n    edges=list(itertools.combinations(range(n),2))\n    emat=np.asarray([sig[:,i]*sig[:,j] for i,j in edges]).T\n    masks=np.arange(1<<n)\n    mon=np.ones((1<<n,1<<n),dtype=np.int8)\n    for i in range(n):\n        mon[:,(masks&(1<<i))!=0]*=sig[:,i,None]\n    triples=list(itertools.combinations_with_replacement(range(n),3))\n    ijmask=(1<<np.arange(n)[:,None])^(1<<np.arange(n)[None,:])\n    for k in range(350):\n        J=np.exp(rng.uniform(math.log(0.002),math.log(3),len(edges)))\n        J*=rng.random(len(edges))<rng.uniform(0.2,1.0)\n        energy=emat@J\n        wt=np.exp(energy-energy.max())\n        mom=(wt@mon)/wt.sum()\n        G=mom[ijmask]\n        for b,c,d in triples:\n            mask=(1<<b)^(1<<c)^(1<<d)\n            Q=G[:,b]*G[c,d]+G[:,c]*G[b,d]+G[:,d]*G[b,c]-mom[(1<<np.arange(n))^mask]\n            gap=Q[:,None]-G*Q[None,:]\n            # first coordinate y, second x\n            index=np.unravel_index(np.argmin(gap),gap.shape)\n            val=float(gap[index])\n            checks+=n*n\n            if val<best[0]:\n                best=(val,dict(n=n,k=k,b=b,c=c,d=d,y=int(index[0]),x=int(index[1]),J=J.tolist(),edges=edges,Q=Q.tolist(),G=G.tolist()))\n            if val<-1e-10:\n                print(json.dumps(dict(found=True,checks=checks,best=best)),flush=True)\n                raise SystemExit\n    print(json.dumps(dict(n=n,checks=checks,best=best[0])),flush=True)\nprint(json.dumps(dict(found=False,checks=checks,best=best)),flush=True)\n",
+    "log_identity": {
+      "local_path": "/workspace/scratch/e8e2ee1b0925/fusion14_harnack_probe_result.jsonl",
+      "bytes": 182,
+      "LF": 3,
+      "sha256": "1377281f82034620a897e2f3282e5fae746bb38fb6d8b5f0b3caf79ec99b8a15",
+      "git_blob_sha1": "ab3d44f48a34924eec69fa5a825f92e72e743bf8"
+    },
+    "actual_log_rows": [
+      {
+        "n": 5,
+        "checks": 306250,
+        "best": -1.3322676295501878e-15
+      },
+      {
+        "n": 6,
+        "checks": 1011850,
+        "best": -1.3322676295501878e-15
+      },
+      {
+        "n": 7,
+        "checks": 2452450,
+        "best": -1.5543122344752192e-15
+      }
+    ],
+    "confirmed_completed_n": [
+      5,
+      6,
+      7
+    ],
+    "confirmed_scalar_comparisons": 2452450,
+    "n8_completion_claimed": false,
+    "completion_caveat": "Saved log has no n=8 report and no final found=false report. No reason for the missing endpoint is asserted. An earlier conversational approximately-five-million completion statement was explicitly corrected to the saved count.",
+    "scope": "Floating-point full finite-spin summation, not rigorous directed rounding; lack of a gap below -1e-10 is not a proof of nonnegativity."
+  },
+  "floating_optimization": {
+    "script_identity": {
+      "local_path": "/workspace/scratch/e8e2ee1b0925/fusion14_harnack_optimize.py",
+      "bytes": 999,
+      "LF": 25,
+      "sha256": "f7dbbce40f5150392caddb1eaa1261e5a8807c47a49b19fb98ca08cc29416329",
+      "git_blob_sha1": "cd118554a68c1f364987f978deac3e1f2b0380cf"
+    },
+    "script_source": "import itertools,json\nimport numpy as np\nfrom scipy.optimize import differential_evolution\nn=6\nsig=1-2*((np.arange(1<<n)[:,None]>>np.arange(n))&1)\nedges=list(itertools.combinations(range(n),2))\nemat=np.asarray([sig[:,i]*sig[:,j] for i,j in edges]).T\ndef moments(J):\n    en=emat@np.asarray(J); w=np.exp(en-en.max());w/=w.sum()\n    G=(sig*w[:,None]).T@sig\n    qs=[]\n    for i in (0,1):\n        qs.append(G[i,2]*G[3,4]+G[i,3]*G[2,4]+G[i,4]*G[2,3]-w@(sig[:,i]*sig[:,2]*sig[:,3]*sig[:,4]))\n    return G,qs\ndef f(J):\n    G,Q=moments(J)\n    den=G[0,1]*Q[0]\n    if den<1e-7:return 1.0\n    return (Q[1]-den)/den\nresults=[]\nfor seed in (140631,140632,140633):\n    opt=differential_evolution(f,[(0,2.0)]*len(edges),maxiter=220,popsize=10,seed=seed,polish=True,tol=1e-9)\n    G,Q=moments(opt.x)\n    row=dict(seed=seed,success=bool(opt.success),fun=float(opt.fun),message=str(opt.message),nfev=opt.nfev,edges=edges,J=opt.x.tolist(),Q=Q,Gxy=float(G[0,1]))\n    results.append(row);print(json.dumps(row),flush=True)\n",
+    "log_identity": {
+      "local_path": "/workspace/scratch/e8e2ee1b0925/fusion14_harnack_optimize_result.jsonl",
+      "bytes": 1945,
+      "LF": 3,
+      "sha256": "06bfc80ad5f2a148ac211cedd86fc6120294a053146874764441b74ee686fb41",
+      "git_blob_sha1": "d9b8f701994604a3fc7f0c2abb51c4e631f560ca"
+    },
+    "actual_log_rows": [
+      {
+        "seed": 140631,
+        "success": false,
+        "fun": 8.245587201835991e-09,
+        "message": "Maximum number of iterations has been exceeded.",
+        "nfev": 33166,
+        "edges": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            3
+          ],
+          [
+            0,
+            4
+          ],
+          [
+            0,
+            5
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            1,
+            5
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            2,
+            4
+          ],
+          [
+            2,
+            5
+          ],
+          [
+            3,
+            4
+          ],
+          [
+            3,
+            5
+          ],
+          [
+            4,
+            5
+          ]
+        ],
+        "J": [
+          1.9999983886510304,
+          1.9999989996455858,
+          1.999998554613269,
+          1.999997335038863,
+          1.9999887352523873,
+          1.7491826010240255,
+          1.8865313200743297,
+          1.7784918048965672,
+          1.739024705946208,
+          1.9339640899596442,
+          1.8973415654022887,
+          1.8587187993158818,
+          1.9179515119027004,
+          1.7853155227791369,
+          1.8737457912843611
+        ],
+        "Q": [
+          1.9999999211550077,
+          1.999999884558972
+        ],
+        "Gxy": 0.9999999734563945
+      },
+      {
+        "seed": 140632,
+        "success": false,
+        "fun": 8.245712404871325e-09,
+        "message": "Maximum number of iterations has been exceeded.",
+        "nfev": 33166,
+        "edges": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            3
+          ],
+          [
+            0,
+            4
+          ],
+          [
+            0,
+            5
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            1,
+            5
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            2,
+            4
+          ],
+          [
+            2,
+            5
+          ],
+          [
+            3,
+            4
+          ],
+          [
+            3,
+            5
+          ],
+          [
+            4,
+            5
+          ]
+        ],
+        "J": [
+          1.9999927521167522,
+          1.999993133994951,
+          1.9999905299003107,
+          1.9999989980621222,
+          1.999998231382516,
+          1.6034298460572236,
+          1.556366374257518,
+          1.9611240301475101,
+          1.737269316447627,
+          1.9539929904375222,
+          1.7807658208030608,
+          1.9947269896608295,
+          1.9772157608414256,
+          1.826031312001044,
+          1.9119893359849025
+        ],
+        "Q": [
+          1.999999910665238,
+          1.9999998380103026
+        ],
+        "Gxy": 0.9999999554268186
+      },
+      {
+        "seed": 140633,
+        "success": false,
+        "fun": 8.245400481878388e-09,
+        "message": "Maximum number of iterations has been exceeded.",
+        "nfev": 33166,
+        "edges": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            3
+          ],
+          [
+            0,
+            4
+          ],
+          [
+            0,
+            5
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            1,
+            5
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            2,
+            4
+          ],
+          [
+            2,
+            5
+          ],
+          [
+            3,
+            4
+          ],
+          [
+            3,
+            5
+          ],
+          [
+            4,
+            5
+          ]
+        ],
+        "J": [
+          1.9999977069194774,
+          1.9999991686187895,
+          1.999999062651385,
+          1.9999976442020964,
+          1.9999982110445105,
+          1.893868922665367,
+          1.7105492782774208,
+          1.9817223520973286,
+          1.9100754923874217,
+          1.889922203494555,
+          1.966386060461038,
+          1.85745025841543,
+          1.898187665346323,
+          1.7917046636433478,
+          1.7491517333916196
+        ],
+        "Q": [
+          1.9999999210790453,
+          1.9999999067418384
+        ],
+        "Gxy": 0.9999999845859959
+      }
+    ],
+    "termination": "All three runs reached the iteration limit; success=false in every actual report.",
+    "scope": "No global optimizer certification; normalized denominator below 1e-7 was excluded by the objective. Returned near-zero positive values are not exact equality evidence."
+  },
+  "mathematical_disposition": {
+    "proved_by_analytic_reconstruction": [
+      "EH3, EH5–EH7: pinning and cumulant identities.",
+      "EH4/EH11: conditional finite-graph triangle-imbalance lower bound from original Lebowitz replica inequalities.",
+      "EH13–EH16: positive conditional fourth cumulant and noninformative paired lower bound on an actual zero-field star.",
+      "EH17: exact coupling derivative with nonnegative GKS correction."
+    ],
+    "not_proved_or_refuted": [
+      "General full-G source Harnack EH1 or its nonnegative-field equivalent EH8.",
+      "A scale-uniform dominance condition for one of the three A amplitudes.",
+      "A controlled multi-current path transformation and its inverse multiplicity.",
+      "Nonvanishing normalized connected four-point amplitude, fixed pure-power normalization, unique all-mesh field limit, or conformal covariance."
+    ]
+  }
+}

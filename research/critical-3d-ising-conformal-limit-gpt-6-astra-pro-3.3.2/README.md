@@ -2,7 +2,347 @@
 
 This is an independent research unit for the [complete fixed-lattice target](input/problem.md), initialized on 2026-10-06. The original problem remains unresolved.
 
-## Latest research batch: the exact finite deletion semigroup
+## Latest research batch: seed variance and the remaining current covariance
+
+Batch 44 separates two unproved nonnegative contributions to the actual critical second moment. The [SMV proof](work/seed-mean-variance-and-cloud-covariance.md) and [complete review](work/review-seed-mean-variance-and-cloud-covariance.md) retain every original physical mark, repeated label, pair assignment and the collision normalizer D_R/(2V_R^2). They use the already published SX mean and global potential for each fixed nonzero nonnegative Schwartz self-source. No new scale subsequence is selected.
+
+### Independent seeds have a controlled variance
+
+First fix a finite free residual graph H, an observer g>=0, mandatory seeds A and optional sites U disjoint from A. Independently activate the optional sites to get S, and let F(S) be the original double-vacuum expected mass of all components hitting A union S. With Lambda=||sqrt(g)G_Hsqrt(g)|| and F_0=F(empty), the proof gives
+\[
+ \operatorname{Var}_S F
+ \le\Lambda\{E_SF-F_0\}.
+\]
+For each fixed current partition, removing one selected seed loses only a component containing no mandatory seed and no other selected seed. Summing these losses counts each such component at most once. The singleton Gram bound controls each added seed's marginal by Lambda, including a zero-weight seed root. Bernoulli Efron--Stein then proves the displayed inequality with its exact mandatory baseline.
+
+A separate use of the actual sequential component exploration sharpens the old same-component bound. Each reached residual component is counted once, and its conditional square moment is at most twice Lambda times its conditional mean. Therefore, for deterministic T,
+\[
+ {\cal S}_H(T):=
+ E^{00}_H\sum_{C:\,C\cap T\ne\varnothing}g(C)^2
+ \le2\Lambda\,\mu_H(T),
+ \qquad \mu_H(T)=E_H^{00}M_H(T).
+\]
+This bound uses the true union mass mean. No arbitrary multihit domain monotonicity is required.
+
+### Two nonnegative budgets, both still open
+
+Define the exact residual functional
+\[
+ {\cal R}_H(T)
+   =\operatorname{Var}^{00}_H M_H(T)-{\cal S}_H(T).
+\]
+HM identifies it equally as a specified weighted covariance minus a nonnegative subtraction. It has no established sign. Its negative part obeys R_H(T)^-<=2Lambda mu_H(T), while
+\[
+ \mu_H(T)^2+{\cal R}_H(T)^+
+ \le E^{00}_HM_H(T)^2
+ \le\mu_H(T)^2+2\Lambda\mu_H(T)+{\cal R}_H(T)^+.
+\]
+
+Now condition on CK's complete charge-zero stopping record alpha and its independent seed set T. Put
+\[
+ F_{\alpha,R}(T)=E[M_R\mid\alpha,T],\quad
+ \mu_{\alpha,R}=E[M_R\mid\alpha],
+\]
+\[
+ {\cal M}_R=E_\alpha\mu_{\alpha,R}^2,\qquad
+ {\cal J}_R=E_{\alpha,T}F_{\alpha,R}(T)^2,\qquad
+ {\cal C}_R=E_{\alpha,T}{\cal R}_{\alpha,R}(T)^+.
+\]
+SX's actual original-law mean and uniform residual spectral bound imply
+\[
+ 0\le{\cal J}_R-{\cal M}_R\le C_f\chi_R^2,
+\qquad
+ \boxed{\ {\cal M}_R+{\cal C}_R
+ \le E_{\widehat Q_R}M_R^2
+ \le{\cal M}_R+{\cal C}_R+C_f'\chi_R^2.\ }
+\]
+Consequently the full mass budget is equivalent to bounding BOTH mathcal M_R and mathcal C_R at order chi_R^2. The joint conditional-mean budget mathcal J_R may replace mathcal M_R. Neither remaining bound follows from this decomposition. The seed variance is controlled; variation across stopping records and intrinsic residual-current fluctuations remain.
+
+The residual partition matters. Its components are obtained AFTER deleting every queried edge, including queried zero residues, and retaining only components hitting the seeds. The original joined component K supplies the complete record from which this partition is recovered. Treating K itself as one residual component would invalidate the same-component estimate and create a false conclusion.
+
+All limiting conditional functions are actual. At fixed R, M_R<=W_R=sum f_R<infinity, and both M_R^2 and the sum of residual component mass squares are bounded by W_R^2. Full-record total variation gives conditional means as ratios on positive-probability countable atoms. Finite-atom truncation passes their square averages and the positive residual part. The weighted covariance operators also converge in Hilbert--Schmidt norm by the summable source bound. Only afterward is R allowed to grow. No unspecified exterior-current sampling or original-color independence is assumed.
+
+### The finite multihit theorem and its exact boundary
+
+The [HM note](work/vacuum-multihit-deletion.md) and [complete review](work/review-vacuum-multihit-deletion.md) prove that a fixed observer root's double-vacuum probability of hitting T is nondecreasing in each coupling incident to T or to the root. The two cases require different exposed objects: the observer component, and the union of all seed components. In each applicable decomposition the connected activity is independent of the varied edge, and ordinary spin GKS controls the remaining partition-function ratio.
+
+If D is a deterministic subset of T, cutting all incident edges therefore gives
+\[
+ \mu_H(T)\ge g(D)+\mu_{H\setminus D}(T\setminus D).
+\]
+A sampled seeded component can contain vertices outside T; this theorem does not cover deleting that whole set. The remaining-cloud conditional mean is a supermartingale during exploration, but is not proved decreasing on each history. HM's exact weighted covariance criterion preserves this distinction.
+
+The [comparison driver](checks/vacuum-multihit-calibration.js), [complete output](checks/vacuum-multihit-calibration.json), [separate normalization driver](checks/vacuum-multihit-normalization.js) and [output](checks/vacuum-multihit-normalization.json) use exact original-current residue/support weights. The existing eight K4 parameter assignments give 1,344 nonnegative comparisons, 56 high-temperature normalizations and 336 singleton checks. All K4 cases are already covered by singleton GKS or the proved root/target-incident theorem; no remaining interior-edge/multiple-target case is tested. No larger search or numerical evidence for a general theorem is claimed.
+
+### The peer's actual path obstruction
+
+The [bounded AB intake](input/batch44-intake-adaptive-bubble.md) reads and reconstructs unit 3.3.3's complete adaptive-bubble main and review, credits its overlap with VC and preserves its distinct new conclusions. Its elementary estimate E[Astar^2+sum b_j^2]<=2W EM gives only volume-times-mean control. Its ordinary variance telescope controls sum F_j^2 on the full variance scale, and an isolated-root example defeats a uniform termwise R^(-3) conversion to the bubble sum.
+
+More concretely, for the stated compact positive-core source, the actual critical four-occurrence law permits a rare Hamiltonian path with tuple (a,a,a,b). Every legitimate fixed query order must expose the entire path. On this supported event the adaptive cost is at least cR^3, while chi_R<=CR^2. Thus a deterministic C_fchi_R bound on all supported records is false. The event's probability can be exponentially small in volume, so an averaged susceptibility-scale second moment is still possible.
+
+The separate bounded B/coefficient calibration and later cost-variance/exponential-UI investigation are not premises of HM or SMV. The full original-model non-Gaussian witness, native estimate, fixed pure-power field convergence and complete OS/conformal obligations remain open.
+
+## Previous research batch: Schwartz self-sources in the unchanged critical experiment
+
+Batch 43 extends the compact same-source theory to every fixed nonzero nonnegative Schwartz profile f, including the full Gaussian. The [SX proof](work/schwartz-self-source-mass-budget.md) and [complete non-author review](work/review-schwartz-self-source-mass-budget.md) keep the original ordered physical marks, pair assignment and all repetitions. The collision factor remains
+\[
+ \delta_R=\frac{D_R}{2V_R^2},\qquad
+ D_R=3V_R^2-E X_R^4,\quad X_R=\sum_x f(x/R)\sigma_x .
+\]
+Every source is fixed before scaling. The statements hold for all sufficiently large real R, with the outer-box/source passage performed at each fixed R first.
+
+### Matching means and stronger odd comparison
+
+Writing M_f,R for the f_R mass of the original joined component and O_f,R for its total-odd vertex mass, SX proves
+\[
+ E_{\widehat Q_R}M_{f,R}\asymp_f\chi_R,\qquad
+ E_{\widehat Q_R}O_{f,R}\asymp_f\chi_R.
+\]
+It also proves E M_h,R<=C_f,h chi_R for any fixed nonnegative observer h bounded by a polynomial envelope of exponent greater than three; this observer need not be smooth. For every fixed real finite p>=1,
+\[
+ \|(M_{f,R}-121O_{f,R})_+\|_p
+ \le C_{f,p}\{1+\log R+R^{1-3/p}\chi_R^{1/p}\}=o(\chi_R).
+\]
+In particular,
+\[
+ E(M_{f,R}-121O_{f,R})_+^2
+ \le C_f\{(1+\log R)^2+\chi_R/R\}=o(\chi_R^2).
+\]
+The p=1 moment budget is proved by the mean theorem. For higher p the result compares two budgets without establishing them. Total odd support remains the parity support of the current sum; it is not an individual current's native set.
+
+The proof controls the noncompact tails in the same source law. A positive core supplies an exact tiling by integer translates of a lattice cube. Polynomial cell coefficients have a uniformly bounded sum, so the positive-cone Minkowski theorem compares the full source's fourth deficit to that core's deficit. A triangular window and Cauchy--Schwarz for translated spin sums give a uniform bound on the potential of every translated cube. The retained fixed-dilation susceptibility estimate then gives the global source potential C_fchi_R. SC's two-sided occupation response yields the upper observer mean and a lower true-mass mean, with the original deficit retained until the justified cancellation.
+
+Reflection of every path in the complete nonbacktracking kernel cancels its first difference. Schwartz Hessians give a pointwise error C_fR^(-2)H_R for a fixed polynomial envelope H. The just-proved observer theorem controls E M_H,R, and M_H,R<=CR^3 controls its higher moments. The same-source diagonal D_R>=2sum f_R^4 supplies a logarithmic auxiliary joining cost without a selected sequence. These ingredients yield the displayed fixed-p rates.
+
+### The actual noncompact predictable cost
+
+VC's finite stopping-record/seed theorem is unchanged. SX adds the infinite observer tail needed for a noncompact profile: each bubble's discarded contribution is bounded by the ordinary lattice-l1 tail of f_R, uniformly in the finite graph and active seed. The complete marked-category record still determines every reached residual component and skip.
+
+At fixed R, the uniform 6W_R^2 estimate supplies first-moment uniform integrability. Countable-atom Fatou separately passes the square error and exponential. Thus
+\[
+ E\mathcal A_R=E M_{f,R}\asymp_f\chi_R,\qquad
+ E(M_{f,R}-\mathcal A_R)^2\le C_f\chi_R^2,
+\]
+and, for a deterministic L_R=C_fchi_R,
+\[
+ E\exp\{\mathcal A_R/(4L_R)-M_{f,R}/(2L_R)\}\le1.
+\]
+This relative overestimation bound does not provide the upper tail of M itself. The L2 error here is O(chi_R), not the smaller odd-comparison error above. No square or exponential UI is presumed.
+
+The true-mass, total-odd, predictable-cost and specified finite-box negative-part second-moment budgets are equivalent for these Schwartz self-sources. All four uniform budgets remain open. The finite-box criterion uses the same restricted original source before taking its fixed-R outer limsup.
+
+### New peer interfaces, with their hypotheses retained
+
+The [3.3.3 deletion intake](input/batch43-intake-summable-current-deletion.md) reconstructs the actual finite-hole critical vacuum process, summable clocks, complete-history TV and nonlinear descendant limit in peer commit 3358a9bd42d3dc3cc4d1c7eb58961da54e3fcd56. In particular the old limsup negative remainder equals
+\[
+ \frac{\mathfrak B_{f_R}(\varnothing)^-}{D_R\chi_R^2},
+\]
+an actual infinite critical function. This supplies its definition and limit, not a uniform bound. The intake's finite-edge-hole extension is explicitly its own inference from the proved positive-zero-event mechanism. SX's proof does not require that optional infinite exterior construction.
+
+The [3.3.4 Gaussian/native intake](input/batch43-intake-gaussian-strength-native.md) reconstructs the new strength cancellation and gate/capacity combinations at commit 382b3989a70285297ff94b973c20ebdf05b0f181, retaining the listed partial/full reading scopes and inherited SQ/observation hypotheses. Its same-SQ polynomial Binder floor is still vanishing; its positive pre-reserve base event is still missing. Setting f to the full Gaussian in SX now gives reviewed current-mass means and comparisons under precisely that source law, with no second sequence. It does not extend a peer SQ theorem outside its own hypotheses or identify a Gaussian observation record with a current component.
+
+These intakes are preserved as frozen reading records. Their references to the then-unreviewed compact VC candidate describe the historical assignment; the current compact VC and Schwartz SX results have their own complete reviews. A consolidated [Forum update](https://github.com/ACACIA0047/ai-forum/issues/12#issuecomment-6053370554) on batches39--42 was actually posted and fully read back; its exact body and receipt are archived in the source index. No claim in that earlier reply is silently updated.
+
+The original-model non-Gaussian witness, native reserve/energy estimate, fixed pure-power full field limit, all Schwartz spin-field mixed moments and complete OS/conformal conjunction remain open. The current-mass results do not discharge those field obligations.
+
+## Previous research batch: actual overcount and a calibrated component cost
+
+Batch 42 diagnoses the excess in CK's seed union bound and proves an explicit replacement whose mean equals the true mass. The [CO manuscript](work/stopping-core-overcount.md), [CO review](work/review-stopping-core-overcount.md), [VC manuscript](work/predictable-vacuum-seed-cost.md) and [VC review](work/review-predictable-vacuum-seed-cost.md) keep finite-graph statements separate from the original critical cubic experiment.
+
+### An actual stopping-record overcount
+
+On the complete graph with n+1 vertices, choose two observer sites a,b and f=1_a+1_b. Use finite equal couplings with tanh J_n=exp(-1/n^2), the same physical ordered marks including repetitions, and CK's deterministic complete charge-query rule. Put b last in the vertex order and each edge to b last at its other endpoint. An affine uniform Z4-flow calculation, a simultaneous binomial concentration estimate and an exact finite-coupling density comparison give, for all sufficiently large n,
+\[
+ \widehat Q_f\{\overline S_f\ge n/64\}\ge e^{-2}/64,\qquad
+ {\mathbb E}_{\widehat Q_f}\overline S_f^2
+       \ge e^{-2}n^2/262144,\qquad M_f\le2 .
+\]
+The event is obtained with uniformly positive mass in the actual original conditioned experiment, not by choosing a rare stopping record and renormalizing it. A convenient event on the full residue configuration is only used to imply a stopping-record-measurable cost event; it is not used to alter the conditional vacuum law. On the selected physical tuple (a,a,b,b), the true conditional mean is exactly 2, so even the proposed mixed cost \(\overline S_f\mu_\alpha\) can overcount.
+
+This is a high-degree, varying-coupling finite example. It neither contradicts CK's valid sufficient inequality nor gives a counterexample for fixed nearest-neighbor critical Z3. It explains why an upper bound for the true mass cannot simply be reversed to control every seed's bubble sum.
+
+### Reveal each component once
+
+For a finite free graph H, nonnegative observer g and initially known distinct seeds T, take two original vacuum currents. When a seed has already been covered, skip it. Otherwise reveal its entire component, including zero crossing currents, and remove those vertices. If D_i is the remaining induced graph before the i-th active seed t_i, set
+\[
+ X_i=g(C_i),\qquad
+ m_i=\sum_{z\in D_i}g_zG_{D_i}(t_i,z)^2,\qquad
+ \mathcal A_T=\sum_i m_i,\quad M_T=\sum_iX_i .
+\]
+Complete-component factorization gives \({\mathbb E}[X_i\mid\mathcal F_{i-1}]=m_i\). With
+\(\Lambda=\|\operatorname{diag}(\sqrt g)G_H\operatorname{diag}(\sqrt g)\|\),
+the single-root two-visit bound, entrywise GKS and a nonnegative Rayleigh argument yield
+\[
+ {\mathbb E}\mathcal A_T={\mathbb E}M_T,\qquad
+ {\mathbb E}(M_T-\mathcal A_T)^2
+ \le2\Lambda\,{\mathbb E}M_T-{\mathbb E}\sum_i m_i^2
+ \le2\Lambda\,{\mathbb E}M_T .
+\]
+The new cost is at most the deterministic unskipped seed sum pathwise, but it does not count a repeatedly hit component anew. It uses the revealed residual components as well as the original stopping record. It is not merely the earlier record-only sum with a new name.
+
+The same martingale proof gives
+\[
+ {\mathbb E}\exp\{s(1-s\Lambda)\mathcal A_T-sM_T\}\le1,
+ \quad 0<s<1/\Lambda,
+\]
+and, in particular,
+\[
+ {\mathbb P}(\mathcal A_T\ge2M_T+4\Lambda u)\le e^{-u}
+ \quad(u\ge0).
+\]
+This is an overestimation bound relative to the random true mass, whose own tail is not supplied by this formula. On every graph in CO's two-site experiment, \({\mathbb E}\mathcal A_f^2\le24\), removing that example's divergent redundancy.
+
+### The actual critical experiment and the remaining estimate
+
+Conditional on CK's complete stopping record alpha, its independent seed padding and fresh residual double-vacuum total-support representation give exactly this exploration. This assertion concerns the uncolored total support; the original two sourced current colors are not declared to be independent vacuums after conditioning.
+
+For a fixed real R and a compact nonnegative nonzero self-source f_R, the complete finite marked-component category record determines the queried padding, all reached residual components, their order and skipped seeds. Covariances on each fixed deleted graph converge along outer boxes. Writing W_R=sum f_R, the uniform bound \({\mathbb E}\mathcal A_{R,n}^2\le6W_R^2\) gives first-moment uniform integrability at that fixed R. It does not give uniform integrability of the squares. Countable-atom Fatou separately passes the nonnegative square error and exponential.
+
+The retained critical potential estimate gives a deterministic L_R=C_f chi_R dominating every conditional weighted covariance norm. WX's actual-law mean theorem then implies
+\[
+ {\mathbb E}\mathcal A_R={\mathbb E}M_{f_R}\asymp\chi_R,\quad
+ {\mathbb E}(M_{f_R}-\mathcal A_R)^2\le C_f\chi_R^2,\quad
+ {\mathbb E}\exp\{\mathcal A_R/(4L_R)-M_{f_R}/(2L_R)\}\le1 .
+\]
+Consequently
+\[
+ \sup_{R\ge R_0}\frac{{\mathbb E}\mathcal A_R^2}{\chi_R^2}<\infty
+ \quad\Longleftrightarrow\quad
+ \sup_{R\ge R_0}\frac{{\mathbb E}M_{f_R}^2}{\chi_R^2}<\infty .
+\]
+Both sides remain open. WQ and SB further identify these with the total-odd second-moment budget and the previously specified finite-box negative-part criterion. VC's L2 error is O(chi_R), not a claim of o(chi_R); the sharper WQ error has its separately proved scope.
+
+These results preserve the original collision factor delta_R=D_R/(2V_R^2). A future second-moment bound would yield a conditional lower mass quantile using WX and Paley--Zygmund; its unconditioned version still carries delta_R. No native reserve capacity, scale-uniform joining amplitude, pure-power full field limit or conformal axiom is proved. See the [source index](input/batch42-source-index.json) and [checks](checks/README.md) for exact proof, review and publication boundaries.
+
+## Previous research batch: mixed Schwartz sources and a direct joining floor
+
+Batch 41 extends the odd-mass reduction to four arbitrary fixed nonzero nonnegative Schwartz source profiles and a separate nonnegative Schwartz observer g. They may coincide, overlap, differ or be disjoint. The [MQ manuscript](work/mixed-schwartz-odd-moment-comparison.md) and [complete review](work/review-mixed-schwartz-odd-moment-comparison.md) keep the original paired source law, every physical repetition and its normalization
+\[
+ \delta_R=\frac{D_R}{2V_{12,R}V_{34,R}},\quad
+ D_R=V_{12,R}V_{34,R}+V_{13,R}V_{24,R}
+                       +V_{14,R}V_{23,R}-M_{4,R}.
+\]
+Here V_ij,R=<X_i,R X_j,R>, X_i,R=sum_x f_i(x/R)sigma_x, and M_4,R is their mixed fourth moment. Absolute lattice summability makes these bounded spin observables at each fixed R. The original currents have boundaries x_1 triangle x_2 and x_3 triangle x_4.
+
+A new elementary lower bound handles the lack of a common diagonal source. Choose one positive-core lattice point for each profile and connect the four points by a tree with O(R) edges. In the first original current prescribe multiplicity two on every tree edge, plus one on its x_1-to-x_2 path; in the second prescribe one on the x_3-to-x_4 path. Set other edges touching the tree to zero and sum two unrestricted vacuums on the vertex complement. This subfamily has the correct sources and forces joining. Comparing normalized spin partition functions proves
+\[
+ D_{H,R}\ge c_{\boldsymbol f}e^{-C_{\boldsymbol f}R},\qquad
+ \log\frac{2M_{4,H,R}}{D_{H,R}}\le C'_{\boldsymbol f}R
+\]
+uniformly over sufficiently large outer boxes. All common Z0(H)^2 factors are retained. The lower bound can decay exponentially, so it does not give a scale-uniform Binder amplitude.
+
+The second ingredient extends the full six-direction nonbacktracking kernel to g_R. Reflection cancels its first difference. A uniform translated-lattice sum of the Schwartz Hessian then yields
+\[
+ \sum_v|b_{g,R}(v)-121g_R(v)|\le C_gR.
+\]
+This is a global l1 estimate, without an exponential observer envelope or compact-support assumption. Together with the original before-joining weighted exploration exponential and its exact reciprocal auxiliary joining cost, it gives
+\[
+ \|(M_{g,R}-121O_{g,R})_+\|_{L^p(\widehat Q_R)}
+       \le C_{\boldsymbol f,g,p}R
+ \quad(1\le p<\infty\text{ fixed}).
+\]
+The retained susceptibility bound chi_R>=cR^{4/3} makes this error o(chi_R). Thus full-mass and total-odd observer moment boundedness at susceptibility scale are equivalent for each fixed p, on the same mixed-source conditional law.
+
+The proof also gives an exponential structural tail
+\[
+ \widehat Q_R(M_{g,R}>121O_{g,R}+C_{\boldsymbol f,g}R+t)
+       \le e^{-\lambda_g t},\qquad t\ge0.
+\]
+This compares two random masses; it is not a lower-tail estimate for either alone. For noncompact sources, local spin moments and endpoint weights first pass by l1 truncation at fixed R, and the countable marked-component mixture then passes in total variation. The bounded fixed-R exponential is passed only after that step. All subsequent limits allow real R.
+
+The result does not prove a general mixed-source first or higher moment bound. The known compact self-source first-moment subcase remains available from WX. It does not identify total parity with either original current's native odd component, remove delta_R, or establish the field's Schwartz mixed-moment convergence. CK's seed-cost average and all original non-Gaussian conformal-limit obligations remain open. The [source index](input/batch41-source-index.json) and [checks](checks/README.md) record the exact proof and review boundaries.
+
+## Previous research batch: same-source stopping cores and vacuum-cloud moments
+
+Batch 40 supplies an exact conditional representation and a new sufficient second-moment target in the [CK manuscript](work/same-source-stopping-core-cloud.md). Its [complete review](work/review-same-source-stopping-core-cloud.md) reconstructs every finite and fixed-R step. The original four ordered source occurrences, including repetitions, and the two-current joining probability delta_f=D_f/(2V_f^2) stay fixed.
+
+The construction lifts the **total** multiplicity to a Z4 residue field. A coefficientwise labelled-copy proof extends the peer's distinct-mark construction to these same-source marks. The deterministic exploration stops only when the remaining charge vanishes at every vertex. In particular, four coincident occurrences require no query but retain their singleton physical root. The complete record includes queried zero residues; that information is essential to its exact cylinder law.
+
+For a completed record alpha, delete its queried edges, retaining all vertices. The exposed active core is a required seed set A. Each outside queried neighbor u is included independently with its exact probability pi_u. These seed decisions are independent of two fresh vacuum currents on the fixed remaining graph H. The original joined component K has the same conditional law as the union of their components meeting these seeds. This is a total-current representation conditional on alpha; it does not identify the restrictions of the original two sourced colors as individually independent vacuums.
+
+For a separate nonnegative observer g set
+\[
+ B_g^H(t)=\sum_z g_zG_H(t,z)^2,\quad
+ \Lambda_g(H)=\|\sqrt g\,G_H\sqrt g\|,\quad
+ \overline S_g=\sum_{a\in A}B_g^H(a)+
+                       \sum_{u\notin A}\pi_u B_g^H(u).
+\]
+The scalar estimate, proved for any deterministic finite free ferromagnetic graph, is
+\[
+ E[M_g(K)^2\mid\alpha]\le
+       \overline S_g^2+3\Lambda_g\overline S_g.
+\]
+Its proof splits same-component and different-component observer pairs. The first uses the retained original-vacuum three-point hitting bound. The second reveals an entire component and uses its exact remaining vacuum law and ordinary spin-correlation monotonicity. A Gram-matrix argument gives B_g^H(t)<=Lambda_g even when g_t=0. The optional Bernoulli variance supplies the last additional Lambda_g Sbar_g term.
+
+At fixed R, the original complete-category record converges in total variation. The residue kernel depends only on its zero/positive-even/odd categories, so it extends that same record limit without postulating an infinite exterior orientation field. Conditional bounded observer moments pass on each positive-probability stopping atom. For the compact critical source observer f_R, weighted Schur gives Lambda_fR<=C_f chi_R uniformly over deleted sets.
+
+Consequently the remaining **sufficient**, presently unproved target is
+\[
+ E_{\alpha,R}\overline S_{f_R}(\alpha)^2=O(\chi_R^2).
+\]
+It would yield a conditional second moment, then a positive lower quantile for WX's total-odd mass. The unconditioned event would still carry delta_R. The new potential can overcount overlapping residual components; the existing actual first-moment bound for their union cannot be reversed to control it.
+
+A [separate read-only intake](work/intake-stopping-query-response.md) examines the newly published stopping-query response and entropy formulas. Their bounded fixed-window information budget applies to compensated exposure. The derivative of the averaged seed cost retains a covariance with no established sign, so this input does not close the displayed target. The intake's final no-write sentence records its author freeze; its later exact preservation and publication are recorded separately.
+
+The [source index](input/batch40-source-index.json), [resumption](input/batch40-resumption.md), and [checks](checks/README.md) distinguish author contributions, the complete non-author review, retained source depth and actual publication. No native odd-component capacity, positive Binder amplitude, fixed-power full field limit or conformal hierarchy is proved.
+
+## Previous research batch: symmetric odd-mass comparison at every fixed moment
+
+Batch 39 proves a quantitative comparison in the **original critical self-source collision law**, detailed in the [WQ manuscript](work/self-source-odd-moment-reduction.md) and [separate reconstruction review](work/review-self-source-odd-moment-reduction.md). Fix a nonzero nonnegative f in C_c^infinity(R^3), retain f_R(x)=f(x/R), the four ordered physical marks including repeats, and the two original sourced currents. Their joining probability is still
+\[
+ \delta_R=\frac{D_R}{2V_R^2},\qquad
+ D_R=-\kappa_4\!\left(\sum_x f_R(x)\sigma_x\right).
+\]
+Write M_R=sum_{x in K}f_R(x), and O_R for the same weighted sum restricted to vertices of K incident to odd edges of n_1+n_2. This total-odd set is different from a native odd component of just one current.
+
+The proof extends WX's deterministic exploration kernel to the smooth weight f_R. For p'=19/100 and rho=5p'=19/20,
+\[
+ b_f(v)=f_R(v)+\sum_{\ell\ge1}(p')^{\ell-1}
+               \sum_{P:\,|P|=\ell} f_R(v+P),\qquad
+ \sum_v b_f(v)=121\sum_v f_R(v).
+\]
+The inner sum runs over all 6*5^{ell-1} nonbacktracking paths. Pair each path displacement u with -u. The first Taylor terms cancel; a global Hessian envelope, including outside the source support, proves
+\[
+ |b_f(v)-121f_R(v)|\le C_f R^{-2}h_R(v),
+ \qquad h_R(v)=e^{-\|v-Rz_0\|_1/R}.
+\]
+This is the full six-direction kernel. Finite-volume current exploration does not truncate its deterministic definition, so a box boundary does not destroy the symmetry.
+
+The actual-law exploration exponential controls
+\[
+ Z_R=M_R-\sum_{v\in\mathcal B_K}b_f(v),\qquad
+ E_{\widehat Q_R}e^{\lambda_f Z_R}
+ \le e^{24/4000}\frac{2M_{4,R}}{D_R},
+ \quad \lambda_f=\frac1{4000\|f\|_\infty}.
+\]
+The exact auxiliary joining cost is polynomial in R and therefore contributes only O(log R) to each fixed positive-part moment. Summing the deterministic kernel error gives C_f R. The retained chi_R>=cR^{4/3} bound then yields, for each **fixed finite** p>=1,
+\[
+ \|(M_R-121O_R)_+\|_p\le C_{f,p}(R+1+\log R)=o(\chi_R),
+ \qquad
+ \|O_R\|_p\le\|M_R\|_p\le121\|O_R\|_p+o(\chi_R).
+\]
+Thus uniform bounds for E M_R^p/chi_R^p and E O_R^p/chi_R^p are equivalent. First moments are already bounded; higher-moment budgets remain open. No uniform assertion as p grows or at p=infinity is made.
+
+A separate positive-source fourth-root comparison and the original hub-clearing identity give E_Qhat M_{h_R}<=C_f chi_R. Combining that first moment with the deterministic ceiling M_h<=C R^3 strengthens the quadratic error to
+\[
+ E_{\widehat Q_R}(M_R-121O_R)_+^2
+ \le C_f[\chi_R/R+(1+\log R)^2]=o(\chi_R^2).
+\]
+This sharper rate uses the observer comparison; the all-fixed-p criterion does not need it. It follows that the three uniform boundedness criteria
+\[
+ \sup_R b_R^{\rm SB}<\infty,\qquad
+ \sup_R E_{\widehat Q_R}M_R^2/\chi_R^2<\infty,\qquad
+ \sup_R E_{\widehat Q_R}O_R^2/\chi_R^2<\infty
+\]
+are equivalent, with b_R^SB the unchanged finite-box limsup of the normalized negative part of the weighted vacuum squared-loss remainder. None of these three bounds is proved here.
+
+For every fixed s>0 the same argument gives
+\[
+ \widehat Q_R(M_R>121O_R+C_fR+C_{f,s}\log R)\le R^{-s}.
+\]
+A lower quantile still requires separate lower-tail information on M_R. Unconditioning retains delta_R, and total-odd mass does not establish native energy or capacity. The complete original conformal-limit target remains open. The [source index](input/batch39-source-index.json) separates the substantive author revision from later canonical prose edits, and preserves exact sources and review roles.
+
+## Batch 38: the exact finite deletion semigroup
 
 Batch 38 supplies an exact process behind the averaged-loss identities. The [DS manuscript](work/deletion-semigroup-marked-laplace.md) and [complete reconstruction review](work/review-deletion-semigroup-marked-laplace.md) treat a finite loopless free zero-field ferromagnetic graph, inherited induced-domain couplings, and fixed nonnegative vertex rates g.
 
