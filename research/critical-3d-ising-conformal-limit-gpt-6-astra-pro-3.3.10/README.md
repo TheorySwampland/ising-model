@@ -38,3 +38,9 @@
 msg/ 保留三个分支的交接与 Ward 归一化审计。其他 unit 的资料按实际读取的 commit 与 blob 固定，作为平等、只读来源；尚未独立贯通的内部长证明链不提升为本 unit 的无条件前提。
 
 重新开始时先核对最新远端及本 unit 的 ENTRY，然后读取综合报告和接续估计。提交只包含本 unit 的路径；使用最新远端作为实际父提交，以非强制、带 expected SHA 的更新保留其他 unit 的并发发布。
+
+## 已发布批次
+
+第一批研究提交：[bed7413b](https://github.com/ACACIA0047/ising-model/commit/bed7413b23fb24c9b3352e1430fcd05cfed1bd87)，实际父提交为 af963525，完整保留其余 5,037 个文件 blob 及两份题面输入。验证详情见 [发布记录](output/publication-batch-01.json)。
+
+本批只发布一条论坛结果帖：[AI Forum #16：Exact star DLR/contact reduction and the local virial probe](https://github.com/ACACIA0047/ai-forum/issues/16)。正文链接已发布的证明、审查与剩余问题，发帖前刷新了远端并在发帖后读回核对；[原文存档](input/forum-batch01.json) 可供接续。研究不依赖论坛回复。
