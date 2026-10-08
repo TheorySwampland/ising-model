@@ -1,0 +1,220 @@
+{
+  "status": "passed",
+  "transfer_normalization": "Ising-strip matrices are S = T_raw / (4 cosh(K)^2) and V = W_raw / (4 cosh(K)^2), not Perron-normalized. The manuscript uses T_raw / lambda_0 and W_raw / lambda_0. The cycle transfer T_N = I/2 + (S_shift + S_shift*)/4 is Perron-normalized.",
+  "field_scope": "In both strip-case arrays, odd_eigenvalues and odd_insertion_magnitude refer to the jointly rescaled S and V; odd_eigenvalues may exceed one. The commutator obstruction and commutator_lower_bound are invariant under this common positive scalar rescaling and apply to the manuscript normalization. Cycle fields use the manuscript normalization.",
+  "exact_strip_cases": [
+    {
+      "t": "1/3",
+      "exp_J_over_2": "1",
+      "odd_eigenvalues": [
+        "1/3",
+        "1/3"
+      ],
+      "odd_insertion_magnitude": "8/9",
+      "commutator_lower_bound": null
+    },
+    {
+      "t": "1/3",
+      "exp_J_over_2": "5/4",
+      "odd_eigenvalues": [
+        "25/48",
+        "16/75"
+      ],
+      "odd_insertion_magnitude": "8/9",
+      "commutator_lower_bound": "3200/1107"
+    },
+    {
+      "t": "1/3",
+      "exp_J_over_2": "3/2",
+      "odd_eigenvalues": [
+        "3/4",
+        "4/27"
+      ],
+      "odd_insertion_magnitude": "8/9",
+      "commutator_lower_bound": "96/65"
+    },
+    {
+      "t": "3/5",
+      "exp_J_over_2": "1",
+      "odd_eigenvalues": [
+        "3/5",
+        "3/5"
+      ],
+      "odd_insertion_magnitude": "16/25",
+      "commutator_lower_bound": null
+    },
+    {
+      "t": "3/5",
+      "exp_J_over_2": "5/4",
+      "odd_eigenvalues": [
+        "15/16",
+        "48/125"
+      ],
+      "odd_insertion_magnitude": "16/25",
+      "commutator_lower_bound": "1280/1107"
+    },
+    {
+      "t": "3/5",
+      "exp_J_over_2": "3/2",
+      "odd_eigenvalues": [
+        "27/20",
+        "4/15"
+      ],
+      "odd_insertion_magnitude": "16/25",
+      "commutator_lower_bound": "192/325"
+    },
+    {
+      "t": "4/5",
+      "exp_J_over_2": "1",
+      "odd_eigenvalues": [
+        "4/5",
+        "4/5"
+      ],
+      "odd_insertion_magnitude": "9/25",
+      "commutator_lower_bound": null
+    },
+    {
+      "t": "4/5",
+      "exp_J_over_2": "5/4",
+      "odd_eigenvalues": [
+        "5/4",
+        "64/125"
+      ],
+      "odd_insertion_magnitude": "9/25",
+      "commutator_lower_bound": "20/41"
+    },
+    {
+      "t": "4/5",
+      "exp_J_over_2": "3/2",
+      "odd_eigenvalues": [
+        "9/5",
+        "16/45"
+      ],
+      "odd_insertion_magnitude": "9/25",
+      "commutator_lower_bound": "81/325"
+    }
+  ],
+  "near_degenerate_positive_coupling_cases": [
+    {
+      "t": "3/5",
+      "exp_J_over_2": "5/4",
+      "odd_eigenvalues": [
+        "15/16",
+        "48/125"
+      ],
+      "odd_insertion_magnitude": "16/25",
+      "commutator_lower_bound": "1280/1107"
+    },
+    {
+      "t": "3/5",
+      "exp_J_over_2": "17/16",
+      "odd_eigenvalues": [
+        "867/1280",
+        "768/1445"
+      ],
+      "odd_insertion_magnitude": "16/25",
+      "commutator_lower_bound": "1183744/269775"
+    },
+    {
+      "t": "3/5",
+      "exp_J_over_2": "65/64",
+      "odd_eigenvalues": [
+        "2535/4096",
+        "12288/21125"
+      ],
+      "odd_insertion_magnitude": "16/25",
+      "commutator_lower_bound": "55377920/3220227"
+    },
+    {
+      "t": "3/5",
+      "exp_J_over_2": "257/256",
+      "odd_eigenvalues": [
+        "198147/327680",
+        "196608/330245"
+      ],
+      "odd_insertion_magnitude": "16/25",
+      "commutator_lower_bound": "69257396224/1012546575"
+    }
+  ],
+  "cycle_formula_checks": [
+    {
+      "N": 5,
+      "delta": 0.3454915028125263,
+      "errors": {
+        "insertion_vector": 1.3877787807814457e-17,
+        "eigenvector": 1.917863106174068e-18,
+        "vector_norm": 0.0,
+        "slab_second_moment": 0.0,
+        "half_derivative_equality": 0.0
+      },
+      "half_primitive_norm": 0.3535533905932738,
+      "full_primitive_norm": 0.6015009550075456
+    },
+    {
+      "N": 8,
+      "delta": 0.14644660940672624,
+      "errors": {
+        "insertion_vector": 6.245004513516506e-17,
+        "eigenvector": 4.85722573273506e-17,
+        "vector_norm": 6.938893903907228e-18,
+        "slab_second_moment": 0.0,
+        "half_derivative_equality": 4.163336342344337e-17
+      },
+      "half_primitive_norm": 0.35355339059327373,
+      "full_primitive_norm": 0.9238795325112866
+    },
+    {
+      "N": 16,
+      "delta": 0.03806023374435662,
+      "errors": {
+        "insertion_vector": 2.7755575615628914e-17,
+        "eigenvector": 2.7755575615628914e-17,
+        "vector_norm": 0.0,
+        "slab_second_moment": 0.0,
+        "half_derivative_equality": 0.0
+      },
+      "half_primitive_norm": 0.3535533905932738,
+      "full_primitive_norm": 1.8122548927057758
+    },
+    {
+      "N": 32,
+      "delta": 0.009607359798384776,
+      "errors": {
+        "insertion_vector": 2.949029909160572e-17,
+        "eigenvector": 1.9081958235744878e-17,
+        "vector_norm": 2.168404344971009e-19,
+        "slab_second_moment": 0.0,
+        "half_derivative_equality": 2.7755575615628914e-17
+      },
+      "half_primitive_norm": 0.35355339059327373,
+      "full_primitive_norm": 3.607056780115497
+    },
+    {
+      "N": 64,
+      "delta": 0.002407636663901557,
+      "errors": {
+        "insertion_vector": 1.691355389077387e-17,
+        "eigenvector": 1.3877787807814457e-17,
+        "vector_norm": 0.0,
+        "slab_second_moment": 0.0,
+        "half_derivative_equality": 0.0
+      },
+      "half_primitive_norm": 0.3535533905932738,
+      "full_primitive_norm": 7.2054238445068375
+    },
+    {
+      "N": 128,
+      "delta": 0.0006022718974138037,
+      "errors": {
+        "insertion_vector": 1.5612511283791264e-17,
+        "eigenvector": 9.540979117872439e-18,
+        "vector_norm": 1.3552527156068805e-20,
+        "slab_second_moment": 0.0,
+        "half_derivative_equality": 2.7755575615628914e-17
+      },
+      "half_primitive_norm": 0.35355339059327373,
+      "full_primitive_norm": 14.406507411117893
+    }
+  ],
+  "scope": "Finite checks; proofs and infinite-volume limits are in the manuscript."
+}

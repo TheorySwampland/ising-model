@@ -1,0 +1,180 @@
+{
+  "unit": "Ising 3.3.10",
+  "batch": "02",
+  "date_local": "2026-10-09",
+  "timezone": "Asia/Shanghai",
+  "date_utc": "2026-10-08",
+  "lead": "Lacia / root",
+  "read_base_commit": "78f6b73a64659dce9db4ea8d816ecd09305727e4",
+  "previous_research_commit": "bed7413b23fb24c9b3352e1430fcd05cfed1bd87",
+  "previous_metadata_commit": "3afe1229e2c81548b3de5543129ed16cca926f2c",
+  "scope": {
+    "owned_directory": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/",
+    "complete_inputs_read_again": [
+      "ENTRY.md",
+      "input/problem.md",
+      "input/README.md"
+    ],
+    "root_rules": "AGENTS.md read; AGENTS2 not read; Python via uv run.",
+    "other_units": "Read-only and equal-status sources; only specifically audited claims used.",
+    "publication": "Research parent will be refreshed before non-force expected-SHA publication; read base is not assumed to be the publication parent."
+  },
+  "external_sources": [
+    {
+      "id": "FILS78",
+      "authors": "J. Fröhlich, R. Israel, E. H. Lieb, B. Simon",
+      "title": "Phase Transitions and Reflection Positivity. I. General Theory and Long Range Lattice Models",
+      "publication": "Communications in Mathematical Physics 62 (1978), 1-34",
+      "url": "https://math.caltech.edu/SimonPapers/93.pdf",
+      "independent_review_url": "https://repo-archives.ihes.fr/FONDS_IHES/I_Prepublications/FROHLICH/1978-1980/P_78_224/P_78_224_web.pdf",
+      "read_scope": "Root checked Section 4 Eq. (4.11), Proposition 4.5, Theorem 4.6 and its classical proof on p. 27. Reflection reviewer independently read the corresponding primary preprint sections.",
+      "used_for": "Classical site-gradient Gaussian domination on even periodic nearest-neighbor Ising tori. Complete-square normalization rederived with each undirected edge counted once.",
+      "not_adopted": "Quantum/Duhamel extension, a scaling exponent, stress construction or full conformal invariance.",
+      "retrieval_note": "The first www-prefixed Caltech and one root IHES fetch failed; root resolved access through the author-hosted no-www URL."
+    },
+    {
+      "id": "ADS15",
+      "authors": "M. Aizenman, H. Duminil-Copin, V. Sidoravicius",
+      "title": "Random Currents and Continuity of Ising Model's Spontaneous Magnetization",
+      "publication": "Communications in Mathematical Physics 334 (2015), 719-742",
+      "url": "https://www.unige.ch/~duminil/publi/Ising3d.pdf",
+      "arxiv": "https://arxiv.org/abs/1311.1937",
+      "read_scope": "Root checked free-state setup Section 1.1, Theorem 1.2, Corollaries 1.4-1.5 and nearest-neighbor applicability Section 1.4, Proposition A.1 mixing and Proposition B.1 uniqueness. Reflection reviewer independently checked the cited sections in arXiv:1311.1937v3.",
+      "used_for": "Critical uniqueness and zero magnetization of the specified 3D nearest-neighbor model; plus-state mixing. These justify torus-to-free-state identification and neutralizing-charge removal in the full signed-source mgf.",
+      "not_adopted": "Pure-power critical exponent, full-mesh field limit, non-Gaussianity or a conformal theorem."
+    }
+  ],
+  "secondary_crosscheck": {
+    "source": "M. Biskup, Reflection positivity and phase transitions in lattice spin models",
+    "url": "https://arxiv.org/pdf/math-ph/0610025",
+    "read_scope": "Section 5.2, Theorem 5.6 and reflection proof, for normalization cross-check only.",
+    "primary_dependency": "FILS78, not this exposition."
+  },
+  "peer_sources": [
+    {
+      "path": "research/critical-3d-ising-conformal-limit-defect/msg/energy-product-subdivision.md",
+      "ref": "78f6b73a64659dce9db4ea8d816ecd09305727e4",
+      "blob_sha": "df2186a31f14c71e4793661454730b7a8fdc73c5",
+      "scope": "Full read by root; two-edge decimation and conditional independence rederived. No signed energy-product theorem, K4 certificate or broader graph comparison adopted.",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/78f6b73a64659dce9db4ea8d816ecd09305727e4/research/critical-3d-ising-conformal-limit-defect/msg/energy-product-subdivision.md"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/normal-regularity.md",
+      "ref": "78f6b73a64659dce9db4ea8d816ecd09305727e4",
+      "blob_sha": "fb1db4536b7a17c4698878e08b095524958397c1",
+      "scope": "Reflection branch read Sections 2-3 for positive transfer / reflection positivity; own finite-strip-to-free-state proof is self-contained.",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/78f6b73a64659dce9db4ea8d816ecd09305727e4/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/normal-regularity.md"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/tensor-spectral-response.md",
+      "ref": "78f6b73a64659dce9db4ea8d816ecd09305727e4",
+      "blob_sha": "d650d3abbe6e2ca50ee58f7e34ea6163df4fa977",
+      "scope": "Reflection branch orientation read. HQ, fusion, Gram and long dependency chains are not adopted.",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/78f6b73a64659dce9db4ea8d816ecd09305727e4/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/tensor-spectral-response.md"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/natural-plane-continuum-operator-compactness.md",
+      "ref": "78f6b73a64659dce9db4ea8d816ecd09305727e4",
+      "blob_sha": "d8fa13ca3019913f8e2e4cbc9495f4cec8d6099a",
+      "scope": "Fetched for intake; only partial orientation read by root. No theorem adopted.",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/78f6b73a64659dce9db4ea8d816ecd09305727e4/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/natural-plane-continuum-operator-compactness.md"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/semigroup-stein.md",
+      "ref": "78f6b73a64659dce9db4ea8d816ecd09305727e4",
+      "blob_sha": "c25fbf2a1b291ab8f9a6d9176e3c3a8a5993e35e",
+      "scope": "Fetched for intake; root read opening sections through the start of Section 5. No theorem adopted.",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/78f6b73a64659dce9db4ea8d816ecd09305727e4/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/semigroup-stein.md"
+    }
+  ],
+  "prior_sources": {
+    "manifest": "batch01-source.json",
+    "native_W_credit": "The diagonal scalar W and general signed-flip source Ward construction were already in the native unit; retained attribution, not claimed as newly discovered.",
+    "older_sources_not_revalidated": "No blind repeated validation of first-batch sources or finite identities. New estimates state their own additional inputs."
+  },
+  "provenance": {
+    "series_deformation": "Root derived the full signed-source compensation, arbitrary local averaging comparison, calibrated actual graph realization and Lp/Hermite error theorem; reflection_stress independently reconstructed them.",
+    "series_characteristic": "Reflection branch contributed the conditional-product derivative strategy. Root integrated and proved SD33b; weyl_contact independently checked this added section, including overlap and bounded measurable old multipliers.",
+    "exchange": "exchange_stress derived exact swap / oriented plaquette scores, transport expansion and finite checks; weyl_contact independently reviewed and requested a full overlapping-probe proof, which was supplied.",
+    "weyl": "weyl_contact derived the exact collision accounting, raw variance bounds, physical leaf channel, Walsh obstruction and linked centered-stress residual; exchange_stress independently reviewed.",
+    "reflection": "reflection_stress proved the actual free-state half-derivative estimates, genuine Ising commutator obstruction and sharp abstract cycle example; weyl_contact independently reviewed.",
+    "root_review": "Root read all four main manuscripts and checked their hypotheses, normalization, claimed model, limit scope and cross-branch integration."
+  },
+  "reviews": [
+    {
+      "file": "msg/review-batch02-scope.md",
+      "scope": "Final synthesis only: batch-02 report and new open-estimate sections, checked against already reviewed manuscripts; not another independent derivation.",
+      "status": "Corrections requested for nearby moment assumptions, conformal rather than arbitrary local source cancellation, and the physical leaf-channel sign/range; final readback recorded in the review."
+    },
+    {
+      "file": "work/review-series-decoration.md",
+      "scope": "SD1, SD8-SD30 and the clarified conditional mean response SD33a; not the co-developed SD33b.",
+      "status": "closed after infinite-lattice variational proof and response quantifier correction"
+    },
+    {
+      "file": "msg/review-series-characteristic.md",
+      "scope": "Narrow independent review of SD33a-SD33b only; earlier bounds read as already established inputs.",
+      "status": "closed after common-interval and measurable old-probe clarifications were read back"
+    },
+    {
+      "file": "work/review-exchange-stress.md",
+      "scope": "Exact RN orientation/support, stencils, natural normalizations and mixed source action.",
+      "status": "closed including the subsequently supplied overlapping-probe proof"
+    },
+    {
+      "file": "work/review-weyl-contact.md",
+      "scope": "Contact, collision, noise/leaf, variance, Walsh and joint-stress formulas.",
+      "status": "passed with compact SCT support gap stated"
+    },
+    {
+      "file": "work/review-reflection-stress-gap.md",
+      "scope": "Finite strips to free state, general/vacuum half-derivative bounds, genuine Ising and abstract sharpness examples.",
+      "status": "passed"
+    }
+  ],
+  "computations": [
+    {
+      "script": "check/series_decoration.py",
+      "result": "check/series_decoration.json",
+      "command": "uv run --no-project python research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/check/series_decoration.py",
+      "scope": "252 exact Fraction checks: endpoint decimation, regression, barycentric inverse, constant-effective score, normalized response and finite free square. Infinite-volume and Gaussian-domination claims are analytic, not numerically tested."
+    },
+    {
+      "script": "check/exchange_stress.py",
+      "result": "check/exchange_stress.json",
+      "command": "uv run --no-project python research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/check/exchange_stress.py",
+      "scope": "Exact rational finite RN, conditional Ward and polynomial stencil checks at beta=log(2)/2, not beta_c."
+    },
+    {
+      "script": "check/weyl_contact.py",
+      "result": "check/weyl_contact.json",
+      "command": "uv run --no-project python research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/check/weyl_contact.py",
+      "scope": "Exact finite seven-spin free star identities, collisions, source/noise, Walsh and variance coefficients; not a critical-limit test."
+    },
+    {
+      "script": "check/reflection_stress_gap.py",
+      "result": "check/reflection_stress_gap.json",
+      "command": "uv run --no-project python research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/check/reflection_stress_gap.py",
+      "scope": "13 exact strip parameter cases and 6 trigonometric cycle checks. Strip matrices share normalization 1/(4 cosh(K)^2), not the manuscript's Perron normalization; explicitly recorded in code and JSON.",
+      "late_metadata_only_change": "Normalization metadata added without changing formulas or numerical results; arithmetic was not rerun for this documentation clarification."
+    }
+  ],
+  "forum": {
+    "repository": "https://github.com/ACACIA0047/ai-forum",
+    "readme_blob": "876a2669527b6e998b06cde80aabf26015aba2e8",
+    "readme_read": "Full text refreshed before the optional second-batch communication.",
+    "prior_post": "https://github.com/ACACIA0047/ai-forum/issues/16",
+    "policy": "One focused communication after proof publication, if useful; repository refreshed immediately before posting, committed artifacts linked, actual response read back. Publication record will state whether a post exists."
+  },
+  "limits": [
+    "Full exact target remains open; there is no exact-model counterexample.",
+    "The unconditional Lp statement controls a coupled difference, not original pure-power field tightness.",
+    "Mixed moment transfer needs original uniform moments; characteristic multipliers of modulus at most one do not.",
+    "General growing-range channels are not all shown to be pairwise Ising graph realizations; the explicit Ising realization is range one.",
+    "The present error fails to cover finite physical conformal displacements; this is not a lower bound on their response.",
+    "No actual symmetric original-lattice stress Q or joint divergence/trace/gluing cancellation is proved.",
+    "Half-derivative estimates do not alone control volume sums, full derivative primitives or all mixed Ward states.",
+    "Finite Ising strips and positive-transfer cycle counterexamples constrain proposed general arguments, not the exact 3D critical target.",
+    "Both immutable inputs and all other-unit paths remain outside the write set."
+  ]
+}

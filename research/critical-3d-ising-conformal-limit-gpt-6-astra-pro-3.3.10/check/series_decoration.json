@@ -1,0 +1,108 @@
+{
+  "status": "passed",
+  "arithmetic": "exact fractions",
+  "scope": "Finite series-decimation, barycentric normalization, Gibbs-score response, and conditional independence. No critical exponent or infinite-volume estimate is tested numerically.",
+  "counts": {
+    "endpoint_decimation": 48,
+    "conditional_regression": 48,
+    "barycentric_inverse": 12,
+    "constant_effective_coupling_score": 48,
+    "calibrated_response": 48,
+    "square_core_marginals": 16,
+    "square_conditional_noise": 16,
+    "anchored_gradient_identity": 16
+  },
+  "parameter_samples": [
+    {
+      "t": "1/5",
+      "u": "1/2",
+      "v": "2/5",
+      "theta": "5/12",
+      "q": "3/4"
+    },
+    {
+      "t": "1/5",
+      "u": "2/3",
+      "v": "3/10",
+      "theta": "25/116",
+      "q": "29/36"
+    },
+    {
+      "t": "1/5",
+      "u": "3/4",
+      "v": "4/15",
+      "theta": "35/244",
+      "q": "61/72"
+    },
+    {
+      "t": "1/5",
+      "u": "4/5",
+      "v": "1/4",
+      "theta": "3/28",
+      "q": "7/8"
+    },
+    {
+      "t": "2/5",
+      "u": "1/2",
+      "v": "4/5",
+      "theta": "10/13",
+      "q": "13/14"
+    },
+    {
+      "t": "2/5",
+      "u": "2/3",
+      "v": "3/5",
+      "theta": "25/57",
+      "q": "19/21"
+    },
+    {
+      "t": "2/5",
+      "u": "3/4",
+      "v": "8/15",
+      "theta": "10/33",
+      "q": "11/12"
+    },
+    {
+      "t": "2/5",
+      "u": "4/5",
+      "v": "1/2",
+      "theta": "3/13",
+      "q": "13/14"
+    },
+    {
+      "t": "3/7",
+      "u": "1/2",
+      "v": "6/7",
+      "theta": "63/76",
+      "q": "19/20"
+    },
+    {
+      "t": "3/7",
+      "u": "2/3",
+      "v": "9/14",
+      "theta": "21/44",
+      "q": "11/12"
+    },
+    {
+      "t": "3/7",
+      "u": "3/4",
+      "v": "4/7",
+      "theta": "49/148",
+      "q": "37/40"
+    },
+    {
+      "t": "3/7",
+      "u": "4/5",
+      "v": "15/28",
+      "theta": "189/748",
+      "q": "187/200"
+    }
+  ],
+  "independent_analytic_obligations": [
+    "FILS Gaussian domination with the stated edge-count convention",
+    "Critical torus-to-free-state passage using established uniqueness",
+    "Neutralizing-charge limit for the full signed-source mgf",
+    "Cube Poincare / inverse-Laplacian averaging comparison",
+    "All finite Lp and fixed Hilbert-dual distribution error estimates"
+  ]
+}
