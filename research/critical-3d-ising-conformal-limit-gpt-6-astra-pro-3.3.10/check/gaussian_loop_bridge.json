@@ -1,0 +1,54 @@
+{
+  "status": "passed",
+  "scope": "Exact finite Gaussian algebra; original Ising HS conditional law established analytically, not inferred from this calibration.",
+  "matrix_geometry": "Free 2x2x2 NN cube; one oriented elementary plaquette; B=7I+N.",
+  "spin_configurations": 256,
+  "normal_product_checks": 4096,
+  "potential_after_conditional_spin_replacement_checks": 4096,
+  "connected_cumulant_checks": 15,
+  "commutator_matrix_entries_checked": 64,
+  "maximum_external_source_count": 4,
+  "nonzero_witness": {
+    "spins": [
+      -1,
+      -1,
+      -1,
+      -1,
+      -1,
+      -1,
+      -1,
+      1
+    ],
+    "quadratic": "0",
+    "one_leg": [
+      "-7/12",
+      "1",
+      "-1/24",
+      "1/15"
+    ],
+    "two_leg": "-11/96"
+  },
+  "nonzero_connected_examples": [
+    {
+      "labels": [
+        0,
+        1
+      ],
+      "difference": "-84161/64800"
+    },
+    {
+      "labels": [
+        0,
+        3
+      ],
+      "difference": "-84161/162000"
+    },
+    {
+      "labels": [
+        1,
+        2
+      ],
+      "difference": "84161/129600"
+    }
+  ]
+}

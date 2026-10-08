@@ -4,7 +4,37 @@
 
 完整目标以 [ENTRY](ENTRY.md)、[题面](input/problem.md) 和 [输入说明](input/README.md) 为准。本 unit 研究指定三维临界最近邻 Ising 自旋场的固定纯幂、全网格、全部 Schwartz 混合矩、非高斯 OS 共形标度极限。**完整联合命题尚未证明，也没有得到针对该确切模型的严格反例。**
 
-## 当前接续：第三批
+## 当前接续：第四批
+
+第四批把第三批的**同一个完整无迹张量 Q⁰**接到了显式保留子格预测张量。原题临界自由态中，裸张量与预测张量在固定平滑场下的混合差为
+\[
+O(\epsilon_a),\qquad
+\epsilon_a=|b_a|a^{-3/2}\sqrt{\log(2/a)}+b_a^2a^{-3}\to0 .
+\]
+多项式场乘积保留原场统一矩条件 (M)；任意有界保留记录乘联合特征相位的版本不需 (M)。对角无迹及全部非对角项、真实半格位置和同子格双自旋碰撞都已处理。预测张量直接由原公式中偶自旋替换为其六邻居条件均值得到，未删除其真实 Ward 响应。
+
+| 第四批结果 | 已闭合部分 | 尚缺的连接 |
+|---|---|---|
+| 同一 Q⁰ 与原 NN metric 的条件响应 | 无迹条件创新的 O(ε_a) 混合预算；宽支持的对数 signed 方差；保留普通 O(√a) 应变界 | 明确预测张量与实际源输运的统一非零 Ward 幅度 |
+| 真实保守环流 | 全部高阶源碰撞 O(b_a²a⁻³)，外壳预测及一阶系数准确；两个实际局部 no-go | 留下主项的宏观有符号抵消 |
+| 同一应力的 Gaussian 桥 | 慢源 a² 因子；二、四外腿连通转换无 M；完整势响应接回实际 RN 余项 | 非线性势与统一应力归一化的混合估计 |
+| 第三法向剪切尾谱 | 规范零横动量测度；逆三次矩、四次轴质量的必要充分条件 | 实际低能输入与 raw 体源要求的六次联合质量 |
+
+### 第四批阅读入口
+
+1. [第四批完整报告](output/batch-04.md) 与 [最新接续估计第 10 节](work/open-estimate.md)。
+2. 同一张量：[完整张量条件响应](work/tensor-conditional-response.md)、[独审](work/review-tensor-conditional-response.md)；原图路径：[NN metric 场响应](work/metric-field-response.md)、[独审](work/review-metric-field-response.md)。
+3. 真实非线性项：[保守轨道与严格障碍](work/nonlinear-loop-contact.md)、[独审](work/review-nonlinear-loop-contact.md)；[Gaussian 环流桥](work/gaussian-loop-bridge.md)、[独审](work/review-gaussian-loop-bridge.md)。
+4. 真实第三法向：[剪切尾谱](work/shear-contact-spectrum.md)、[独审](work/review-shear-contact-spectrum.md)。
+5. [第四批固定来源](input/batch04-source.json) 与 [综合范围审查](msg/review-batch04-scope.md)。四组新有限检查分别记录新增系数、接触和支撑；不重复旧批已审枚举。
+
+当前优先估计明确为
+\[
+\left\langle[\mathcal A_a(h)+Z_T\widehat T_a^0(e(v_h))]F_a\right\rangle\to0 .
+\]
+从原裸应力残差到这个量的混合差已为 O(√a+|Z_T|ε_a)。有限非零 Z_T 必须对 h、全部外腿和测试函数统一。局部 no-go 不排除宏观匹配；Gaussian 变换不支付完整势的非线性小量；五次谱质量上界不是发散下界。迹/Weyl、SCT 连接区域及完整题面的固定纯幂非零非高斯场前提继续未闭合。
+
+## 第三批结果
 
 第三批从真实有向 plaquette 的能量响应构造出明确双线性张量 \(Q^0\)，并对它的全部逐点无迹、有符号源证明原临界自由态的统一方差界。离散应变到连续应变的整体误差因此无条件为 \(O(\sqrt a)\)。原先需要 bubble 小量的这一步已经闭合；固定归一化场乘积的混合常数仍需原场统一矩。
 

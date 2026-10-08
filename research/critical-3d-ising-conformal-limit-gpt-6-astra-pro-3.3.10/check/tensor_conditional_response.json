@@ -1,0 +1,98 @@
+{
+  "status": "PASS",
+  "scope": "Exact finite factor/support/contact checks only; reflection covariance and continuum estimates are analytic.",
+  "arithmetic": "Fraction throughout; common tensor beta factored out; conditional exp(2 beta)=2.",
+  "fixed_stencil_geometry": [
+    {
+      "kind": "off",
+      "axes": [
+        1,
+        2
+      ],
+      "complete_spin_support": 22,
+      "normal_widths": [
+        2,
+        2
+      ],
+      "safe_first_negative_lag": 4
+    },
+    {
+      "kind": "diag",
+      "axes": [
+        1,
+        2
+      ],
+      "complete_spin_support": 26,
+      "normal_widths": [
+        3,
+        3
+      ],
+      "safe_first_negative_lag": 3
+    },
+    {
+      "kind": "off",
+      "axes": [
+        1,
+        3
+      ],
+      "complete_spin_support": 22,
+      "normal_widths": [
+        2,
+        2
+      ],
+      "safe_first_negative_lag": 4
+    },
+    {
+      "kind": "diag",
+      "axes": [
+        1,
+        3
+      ],
+      "complete_spin_support": 26,
+      "normal_widths": [
+        3,
+        3
+      ],
+      "safe_first_negative_lag": 3
+    },
+    {
+      "kind": "off",
+      "axes": [
+        2,
+        3
+      ],
+      "complete_spin_support": 22,
+      "normal_widths": [
+        2,
+        2
+      ],
+      "safe_first_negative_lag": 4
+    },
+    {
+      "kind": "diag",
+      "axes": [
+        2,
+        3
+      ],
+      "complete_spin_support": 26,
+      "normal_widths": [
+        3,
+        3
+      ],
+      "safe_first_negative_lag": 3
+    }
+  ],
+  "true_position_unordered_pair_coefficients": 486,
+  "finite_NN_graph": {
+    "vertices": 12,
+    "even_sites": 2,
+    "odd_sites": 10,
+    "edges": 12
+  },
+  "conditional_pair_projection_identities": 1024,
+  "pointwise_linear_plus_quadratic_decompositions": 4096,
+  "double_Bernoulli_IBP_identities": 128,
+  "disjoint_source_subset_expansions": 128,
+  "quadratic_innovation_one_field_zero": 32,
+  "single_contact_and_complete_pair_response_checks": 128
+}

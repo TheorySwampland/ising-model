@@ -446,3 +446,154 @@ $$
 第三批已新增真实临界 signed estimate、明确应力候选、尖锐形变小量和两类实际信息机制。下一批优先在 (9.5)/(9.6)、同一候选的非零 mixed response、迹/SCT 联系或变化核心 law 的统一界中取得新证据；未取得时应保留失败机制并调整方法。
 
 第 2 节的目标纯幂矩前提、全实网格唯一极限、非零非高斯性及完整 Möbius 域量词继续未闭合。无须为本批已经独审的有限四自旋公式、切片恒等式和局部谱字符重复枚举。
+
+## 10. 第四批：同一张量的条件接触已付，转向真实预测源
+
+### 10.1 可以直接采用的新预算
+
+固定原题临界自由态，令 \(\Pi=\mathbb E[\cdot\mid O]\) 保留全部奇子格自旋。对 (9.1) 的同一个完整 \(Q^0\)，将偶自旋代为
+\(m_x=\tanh(\beta_c\sum_{y\sim x}\sigma_y)\)、奇自旋保持原值，准确得到局部预测张量 \(\widehat Q^0\)。其分量位置及非对角双计数均不改变；支持增加一圈原 NN 邻域。
+
+[完整张量条件响应](tensor-conditional-response.md) 与 [独审](review-tensor-conditional-response.md) 证明：对固定光滑紧支、对称且逐点无迹的张量源 \(k\)，
+\[
+\left|\left\langle[T_a^0(k)-\widehat T_a^0(k)]F_a\right\rangle\right|
+\le C\epsilon_a,\qquad
+\epsilon_a=|b_a|a^{-3/2}\sqrt{\log(2/a)}+b_a^2a^{-3}.
+\tag{10.1}
+\]
+任意重叠的固定 Schwartz 场乘积保留原场矩条件 (M)。对
+\(F_a=H_a(O)e^{i\Phi_a(f)}\)、\(|H_a|\le1\)，(10.1) 完全不需 (M)，常数对任意随 \(a\) 变化的保留记录乘子统一。题面指数窗口使 \(\epsilon_a\to0\)。
+
+关键输入是有两个所用正交原生反射奇性的自旋奇局域源，其有限箱 signed 方差为对数乘系数平方和。更宽的 \(m\)-邻域要求允许有限个无符号短 lag：非对角的安全首 lag 为四，对角原生 coset 的首 lag 为三。偶—偶二次创新则需至少两条源腿碰撞，独立支付 \(b_a^2a^{-3}\)。不能只援用原 NN 源的单点创新公式。
+
+原 NN metric 的对应结论见 [metric-field-response](metric-field-response.md)。它先给另一个耦合源的响应约化；本批已另外证明 (10.1) 确实用于第三批的同一个 \(Q^0\)。条件投影是普通 \(L^2\) 收缩，也保留
+\[
+\|\widehat T_a^0(e^a[h])-\widehat T_a^0(e(v_h))\|_2
+\le C_h\sqrt a .
+\tag{10.2}
+\]
+这些是原态的混合接触与普通范数估计，没有新的 OS 范数改善。
+
+### 10.2 当前最直接的 Ward 估计
+
+明确选连续应变 \(e=e(v_h)\)，并定义
+\[
+\mathcal R_a^Z(h)=\mathcal N_a(h)-(1-Z)T_a^0(e),
+\qquad
+\widehat{\mathcal R}_a^Z(h)=\mathcal A_a(h)+Z\widehat T_a^0(e).
+\]
+精确恒等式为
+\[
+\mathcal R_a^Z-\widehat{\mathcal R}_a^Z
+=[T_a^0(e^a[h])-T_a^0(e)]
++Z[T_a^0(e)-\widehat T_a^0(e)].
+\tag{10.3}
+\]
+第一项系数是 **一**。采用离散应变定义其他比较量时可能出现 \(1-Z\)，不可混用约定。由 (9.3)、(10.1)，固定有限 \(Z\) 给
+\[
+|\langle(\mathcal R_a^Z-\widehat{\mathcal R}_a^Z)F_a\rangle|
+\le C(\sqrt a+|Z|\epsilon_a).
+\tag{10.4}
+\]
+多项式版保留 (M)，有界记录乘特征相位版不需 (M)。
+
+下一项首要估计因此是
+\[
+\boxed{\quad
+\left\langle[\mathcal A_a(h)+Z_T\widehat T_a^0(e(v_h))]F_a\right\rangle
+\longrightarrow0
+\quad}
+\tag{10.5}
+\]
+其中 \(Z_T\) 必须有限、非零，并对 \(h\)、外腿数及全部 \(f_r\) 统一。预测张量在此有明确原自旋公式、系数和有限支持；(10.4) 已支付从裸张量到它的全部接触差。尚未证明 (10.5)，不能把一次条件期望本身当作应力构造完成。
+
+对特征源，保留记录的准确权重是
+\[
+\Pi e^{i\Phi_a(f)}
+=e^{ib_a\sum_{x\in O}\sigma_x f(ax)}
+\prod_{x\in E}\big[\cos(b_af(ax))+i m_x\sin(b_af(ax))\big].
+\tag{10.6}
+\]
+应保留这个条件乘积，或明确支付其与条件均值相位的差在 raw 预测应力下的混合。单有无权重特征差趋零不足以删除一个未知尺度的应力插入；[metric-field-response](metric-field-response.md) (MF22) 的有限路径同样保留准确乘积。固定原 O 边缘的条件形变与使其乘上 \(e^{U_{a,s}}\) 的真实 pair 路径也不能混同。
+
+### 10.3 两个已审的非线性工作接口
+
+[真实保守轨道稿](nonlinear-loop-contact.md) (N11)、(N11a) 对任意 \(Z\) 给
+\[
+S-ZD=K^Z-ZC,\qquad
+\Pi_{\rm orbit}K^Z=0,\qquad C=\Pi_{\rm orbit}D .
+\]
+全部二阶及更高的平滑源碰撞已经为 \(O(b_a^2a^{-3})\)。留下外壳预测 \(C\) 和准确一阶系数
+\[
+B_k^Z=(1-Z)(m_{k-1}-m_{k+1})
+-\frac Z{\beta_c}\partial_{A_k}C .
+\tag{10.7}
+\]
+特征源版无 (M)，多项式版有 (M)。两项均需宏观有符号抵消；采样差仍取真实位置。两个可实现外壳使局部一阶归零分别要求不同的 \(Z\)，已严格排除逐外壳统一消去。三负缺陷的全参数总和则排除任何固定有限支持、平移协变、逐配置的纯空间散度原像。它们都不否定 (10.5) 的宏观幅度匹配。
+
+[Gaussian 桥](gaussian-loop-bridge.md) 采用经全文核查的 unit 3.3.5 精确原 Ising 辅助表示：
+\(B=\lambda I+\beta_cN\)、\(C=B^{-1}\)、\(\lambda>6\beta_c\)、
+\(\psi=\sigma+\eta\)、\(\eta\sim N(0,C)\) 独立。
+实际环流矩阵 \(M=A_h/(2a^2)\) 给 \(H=[M,B]\) 和同一
+\(S_a=\sigma^{\mathsf T}H\sigma/2=T_a^0(e^a[h])\)。
+本批新证 \(HCf_a=a^2(g_a)_a\)，全部固定 Schwartz 半范数一致受控。对辅助二次插入 \(\mathcal Q_a\)、源 \(Y_a=b_a\psi(f_a)\) 和 \(q_a=b_a^2 f_a^{\mathsf T}Cf_a\)，
+\[
+\left|e^{q_a/2}\langle\mathcal Q_a e^{iY_a}\rangle
+-\langle S_a e^{i\Phi_a(f)}\rangle\right|
+\le C(|b_a|a^{-1/2}+b_a^2a^{-1})
+\tag{10.8}
+\]
+不需 (M)。二、四外腿的连通转换分别有
+\(O(a^{3-2\Delta})\)、\(O(a^{4-4\Delta})\) 的无 (M) 小量。
+全部固定阶在 (M) 下有 \(O(a^2+b_a^2a^{-1})\)。
+普通场乘积须用明确 Gaussian 正常积，不能借连通公式删除低阶 raw 响应。
+
+完整辅助势响应
+\[
+\mathscr V_a(h)=\sum_x(M\phi)_x\tanh\phi_x
+\]
+满足无 (M) 的原模型比较
+\[
+\left|e^{q_a/2}\langle\mathscr V_a(h)e^{iY_a}\rangle
+-\langle\mathcal N_a(h)e^{i\Phi_a(f)}\rangle\right|
+\le C b_a^2a^{-3}.
+\tag{10.9}
+\]
+因此 (10.5) 也可通过
+\(\mathscr V_a-(1-Z_T)\mathcal Q_a\) 检验，保留去卷积因子和 (10.8) 的接触误差。尚缺的是这个完整非线性势的统一混合估计；标准 HS 变换、纯 Gaussian 接触或形式链式法则都不能替代它。
+
+### 10.4 第三法向的实际低能义务
+
+[剪切尾谱](shear-contact-spectrum.md) 从同一个原态谱
+\(F(p,t)=\kappa(t)+O(|p|^2)\) 构造规范 \(p=0\) 正尾测度 \(\sigma_0\)。已经证明两条等价：
+\[
+\kappa(t)-\kappa(0)=O(1-\cos t)
+\quad\Longleftrightarrow\quad
+\int_{1/2}^1(1-\lambda)^{-3}\,d\sigma_0<\infty ,
+\tag{10.10}
+\]
+\[
+\exists A\in\mathbb R:\ 
+\kappa(t)-\kappa(0)-A(1-\cos t)=O(|t|^3)
+\quad\Longleftrightarrow\quad
+\sigma_0([1-\varepsilon,1])=O(\varepsilon^4).
+\tag{10.11}
+\]
+等价条件的实际成立仍未证明。即使 (10.11) 成立，当前横向误差只能给
+\[
+\sigma_p([1-\varepsilon,1])
+\le C\varepsilon^4+C\varepsilon |p|^2 .
+\tag{10.12}
+\]
+二维 \(|p|\le\varepsilon\) 积分为 \(O(\varepsilon^5)\)，而全部光滑 raw 体源的 \(O(1)\) 平方 OS 范数要求相应 \(O(\varepsilon^6)\) 联合质量。五次上界不是发散下界。应继续寻找更强横向的正法向间隙比较，或直接证明所需联合质量，不能从两次普通反射切片自动多取一个导数。
+
+保持正确反射字符的有限局部热浴反项只把安全尾测度乘以 \(\lambda^{N'-4}\)，不会改变 (10.10)–(10.11) 的近一行为；半径 \(L_R=o(R)\) 的增长接触在 \(\lambda\ge1-R^{-1}\) 同样不能改变该阶数。局部热浴的动态谱与这里的空间 \(T_3\) 谱有不同定义，不得互相代入。
+
+### 10.5 退出线与全题剩余条件
+
+第四批已在 (9.6) 新增同一 \(Q^0\) 的可消失接触、准确非线性接口和严格机制边界。下一批优先争取 (10.5) 的有符号实际响应、统一非零 \(Z_T\)、(10.10)–(10.12) 的原态低能新输入，或同一张量的迹与 SCT 连接区域。没有新证据时，不再重复有限轨道、局部纯空间原像或已支付的 Gaussian 接触。
+
+无迹是本批对数小量的实质条件。有限条件形变留下四维立方标量奇扇区；它与原自旋场的统一幅度/算符匹配、迹/Weyl 得分和 canonical 接触尚未解决。第 2 节的固定纯幂矩、全实网格唯一非零非高斯极限、全部 OS/正则性及完整有限 Möbius 域量词继续保留。当前没有针对原题确切模型的严格反例。
+
+完整综合与来源见 [第四批报告](../output/batch-04.md)、[固定来源](../input/batch04-source.json)，各主稿与独审均可从报告进入。
+

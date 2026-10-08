@@ -1,0 +1,244 @@
+{
+  "unit": "Ising 3.3.10",
+  "batch": 4,
+  "date_local": "2026-10-09",
+  "timezone": "Asia/Shanghai",
+  "research_lead": "Lacia",
+  "repository": "https://github.com/ACACIA0047/ising-model",
+  "branch": "main",
+  "read_baseline": {
+    "commit": "3a3508a4335e81173eb42b3517cce6b2e4fddad2",
+    "actual_tree": "6eac18262bf57f0fddcd11dc8c8d52ff0ca294d4",
+    "owned_blobs": 84,
+    "local_baseline_matches_remote": true
+  },
+  "instructions_read_in_full": [
+    {
+      "path": "AGENTS.md",
+      "blob": "a25aef365903faa0f4faed1f8b6255385620b25d"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/ENTRY.md",
+      "blob": "199ef923e04b267a3db6da1c434471d49d702af7"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/input/problem.md",
+      "blob": "30a1064c0386821a8a3653fa52eb0e8791b92a76"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/input/README.md",
+      "blob": "900acd4fa53f3bb5ce4c5524a1c43387a612e159"
+    }
+  ],
+  "constraints": {
+    "owned_write_prefix": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/",
+    "other_units": "read-only, equal status; no unverified summary imported as a theorem",
+    "AGENTS2": "not read",
+    "python": "uv run --no-project python",
+    "full_target_unchanged": true
+  },
+  "prior_owned_inputs": [
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/loop-action-response.md",
+      "blob": "8a4c55c3180b3eedf391363de7b120f565fdeb3c",
+      "scope": "Only the explicitly cited proved identities and original-state estimates; unproved M remains a hypothesis."
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/exchange-stress.md",
+      "blob": "ccdf281da6844366a06e87c28e9a32296f107db8",
+      "scope": "Only the explicitly cited proved identities and original-state estimates; unproved M remains a hypothesis."
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/shear-spectral-estimate.md",
+      "blob": "83cc85d04ecdae260ff672ad86c1664e783db807",
+      "scope": "Only the explicitly cited proved identities and original-state estimates; unproved M remains a hypothesis."
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/diagonal-shear-variance.md",
+      "blob": "251805bf719fb5d9de50b1a25a3329df548dafd7",
+      "scope": "Only the explicitly cited proved identities and original-state estimates; unproved M remains a hypothesis."
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/series-decoration.md",
+      "blob": "be3dce2f1442ee4f6cfee069f8ab645d820a5343",
+      "scope": "Only the explicitly cited proved identities and original-state estimates; unproved M remains a hypothesis."
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/moment-transfer.md",
+      "blob": "7bb8d3ce97680dc8e090ef863e077c9bf85d811e",
+      "scope": "Only the explicitly cited proved identities and original-state estimates; unproved M remains a hypothesis."
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/metric-source-projection.md",
+      "blob": "cbedd27eabec2b6a133770b080d733b0a88550f3",
+      "scope": "Only the explicitly cited proved identities and original-state estimates; unproved M remains a hypothesis."
+    }
+  ],
+  "peer_inputs": [
+    {
+      "unit": "3.3.5",
+      "path": "work/auxiliary-field.md",
+      "commit": "3a3508a4335e81173eb42b3517cce6b2e4fddad2",
+      "blob": "e6262a97d57b0160c67e64d2c2db599939728941",
+      "read": "Full manuscript, independently by root and reflection_stress.",
+      "used": "Exact original-spin Gaussian lift, prescribed infinite free-state construction, conditional spin identity and inverse-kernel locality.",
+      "not_used": "No claimed continuum symmetry or universality with a different scalar model."
+    },
+    {
+      "unit": "3.3.5",
+      "path": "work/auxiliary-response.md",
+      "commit": "3a3508a4335e81173eb42b3517cce6b2e4fddad2",
+      "blob": "89f12c38bd58745a15acf5c9fa99c966620d86cc",
+      "read": "Full manuscript, independently by root and reflection_stress.",
+      "used": "General quadratic metric response and Gaussian contacts, with original attribution.",
+      "not_used": "Ordinary non-tightness theorem is not an analytic premise of the new bridge."
+    },
+    {
+      "unit": "3.3.5",
+      "path": "work/auxiliary-ward.md",
+      "commit": "3a3508a4335e81173eb42b3517cce6b2e4fddad2",
+      "blob": "5c8a4255d7e5fb152973034cb8aaacf39489742a",
+      "read": "Full manuscript, independently by root and reflection_stress.",
+      "used": "Exact continuous auxiliary Ward and coupling/potential split; the new loop bridge rederives its specialization.",
+      "not_used": "Conditional continuum conclusion not assumed."
+    },
+    {
+      "unit": "3.3.5",
+      "path": "work/slow-spectrum-response.md",
+      "commit": "3a3508a4335e81173eb42b3517cce6b2e4fddad2",
+      "blob": "4d52eee2ad9e8e595c8a98e7dc64acbcfe6a2854",
+      "read": "Full SS1–SS60 by reflection_stress; root independently rebuilt the local conditional integration by parts and support statements.",
+      "used": "Local heat-bath contacts and unchanged separated linear responses/OS norm, attributed to SS47–SS49.",
+      "not_used": "Dynamic slow atom, contact CLT and Eg conclusions are not the spatial T3 spectrum of T2g shear."
+    },
+    {
+      "unit": "3.3.5",
+      "path": "work/metric-pressure-response.md",
+      "commit": "3a3508a4335e81173eb42b3517cce6b2e4fddad2",
+      "blob": "fcfc1420c0bf9fe2a6a4f53d795db6b4a767b267",
+      "read": "Relevant checkerboard and actual tilt sections by weyl_contact; prior batch scopes retained.",
+      "used": "Attribution for original checkerboard decomposition.",
+      "not_used": "No pressure/critical-uniqueness theorem assumed for the new changed retained law."
+    },
+    {
+      "unit": "3.3.5",
+      "path": "work/metric-predictor-response.md",
+      "commit": "3a3508a4335e81173eb42b3517cce6b2e4fddad2",
+      "blob": "84ebed7ba02a307205b3fb12d39a91d4fc56560d",
+      "read": "Relevant predictor and projection sections by weyl_contact; prior batch scopes retained.",
+      "used": "Attribution for the retained predictor/innovation decomposition.",
+      "not_used": "Microscopic predictor detectability is not a macro-field lower bound."
+    },
+    {
+      "unit": "3.3.5",
+      "path": "work/nonlinear-contact-response.md",
+      "commit": "3a3508a4335e81173eb42b3517cce6b2e4fddad2",
+      "blob": "d4138bc32479214632f4f02bba952ba580b17fae",
+      "read": "Full manuscript by root.",
+      "used": "Scope comparison and avoiding repetition only.",
+      "not_used": "Its contact-scale CLT, random Hessian and finite-real-tilt comparisons are not raw stress bounds."
+    }
+  ],
+  "primary_sources": [
+    {
+      "authors": "Ostmeyer, Berkowitz, Luu, Petschlies, Pittler",
+      "title": "The Ising Model with Hybrid Monte Carlo",
+      "url": "https://juser.fz-juelich.de/record/902160/files/postprint.pdf?version=1",
+      "read": "Section 2, equations (5)–(15), primary paper opened and read by root this batch.",
+      "used": "Standard HS square completion and positive diagonal shift provenance. Needed formulas rederived in proof.",
+      "not_used": "No simulation or universality premise."
+    },
+    {
+      "authors": "Aizenman and Duminil-Copin",
+      "title": "Marginal triviality of the scaling limits of critical 4D Ising and phi_4 models",
+      "url": "https://arxiv.org/html/1912.07973v4",
+      "read": "Relevant d>2, beta<=beta_c real-space and infrared statements audited directly in preceding batch and retained with their scope.",
+      "used": "G(x)<=C/(1+|x|) for the original three-dimensional critical NN free state, plus established pairing bound.",
+      "not_used": "No four-dimensional Gaussian limit conclusion."
+    },
+    {
+      "authors": "Fröhlich, Israel, Lieb, Simon",
+      "title": "Phase Transitions and Reflection Positivity I",
+      "url": "https://math.caltech.edu/SimonPapers/93.pdf",
+      "read": "Previous direct proof audit retained in series-decoration and its review.",
+      "used": "Original-state signed-source Gaussian domination foundation.",
+      "not_used": "No extension to a changed non-reflection-positive intermediate law."
+    },
+    {
+      "authors": "Aizenman, Duminil-Copin, Sidoravicius",
+      "title": "Random Currents and Continuity of Ising Model's Spontaneous Magnetization",
+      "url": "https://www.unige.ch/~duminil/publi/Ising3d.pdf",
+      "read": "Previous direct proof audit retained.",
+      "used": "The specified critical free-state and mixing/uniqueness scope behind prior signed-source estimate.",
+      "not_used": "No new critical exponent or pure-power moment conclusion."
+    }
+  ],
+  "screened_not_adopted": [
+    {
+      "url": "https://arxiv.org/abs/2502.00512",
+      "read": "Search abstract only.",
+      "reason": "Two-dimensional Ising EMT and numerical normalization do not supply the fixed 3D hard-spin Ward estimate."
+    },
+    {
+      "url": "https://arxiv.org/abs/1503.07042",
+      "read": "Search abstract only.",
+      "reason": "Yang–Mills EMT renormalization is a method comparison, not a theorem for this model."
+    }
+  ],
+  "review_policy": "Independent proof reviews target new claims; no repetition of completed batch-03 finite enumerations without a concrete doubt.",
+  "unresolved": [
+    "Original pure-power M and full real-mesh law/moments",
+    "Nonzero common Ward amplitude",
+    "Nonlinear RN/potential residual in all fixed field probes",
+    "Traceless predictor response and changed retained law",
+    "Trace/Weyl and SCT connecting region",
+    "Actual inverse-third spectral moment and fourth-power axial low-energy mass",
+    "Required sixth-power joint low-energy budget",
+    "Non-Gaussianity and full finite-domain Möbius covariance"
+  ],
+  "forum": "One low-frequency material update may be made after a committed, reviewed result; no response is required to continue.",
+  "new_proof_review_map": [
+    {
+      "proof": "work/tensor-conditional-response.md",
+      "review": "work/review-tensor-conditional-response.md",
+      "author": "weyl_contact, following root integration proposal",
+      "reviewer": "exchange_stress",
+      "check": "check/tensor_conditional_response.json",
+      "scope": "Same original full Q0, all traceless components and real positions; mixed conditional contact, not Ward normalization."
+    },
+    {
+      "proof": "work/metric-field-response.md",
+      "review": "work/review-metric-field-response.md",
+      "author": "weyl_contact",
+      "reviewer": "exchange_stress",
+      "check": "check/metric_field_response.json",
+      "scope": "Original NN metric and fixed-original-O conditional path; no critical estimate on the changed O marginal."
+    },
+    {
+      "proof": "work/nonlinear-loop-contact.md",
+      "review": "work/review-nonlinear-loop-contact.md",
+      "author": "exchange_stress",
+      "reviewer": "weyl_contact",
+      "check": "check/nonlinear_loop_contact.json",
+      "scope": "Finite conservative C4 orbits, N11a characteristic supplement, two actual local obstructions; no macro-counterexample."
+    },
+    {
+      "proof": "work/gaussian-loop-bridge.md",
+      "review": "work/review-gaussian-loop-bridge.md",
+      "author": "root",
+      "reviewer": "reflection_stress",
+      "check": "check/gaussian_loop_bridge.json",
+      "scope": "Original-loop specialization; exact Gaussian contacts and slow-source estimates; full potential residual remains."
+    },
+    {
+      "proof": "work/shear-contact-spectrum.md",
+      "review": "work/review-shear-contact-spectrum.md",
+      "author": "reflection_stress",
+      "reviewer": "root",
+      "check": null,
+      "scope": "Canonical spatial T3 tail, equivalences, positive-gap transverse budget and actual finite tube; no new enumeration."
+    }
+  ],
+  "integrated_scope_review": "msg/review-batch04-scope.md",
+  "current_estimate": "work/open-estimate.md, section 10; continuous strain convention TC26 has coefficient one."
+}
