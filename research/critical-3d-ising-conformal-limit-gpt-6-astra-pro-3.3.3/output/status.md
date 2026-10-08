@@ -2,7 +2,22 @@
 
 第一阶段固定接续记录：[九个已发布批次与原始开放前沿](continuation-2026-10-07.md)；[逐批实际父提交、完整树核验和文件哈希](continuation-publication-2026-10-07.json)。[272d7a69 来源核查](../input/concurrent-refresh-272d7a69.md)和 [52d694c8 新批次核查](../input/concurrent-refresh-52d694c8.md)保留各自固定时间的来源及缺口。后续最新结果置于本页前端；以下历史状态与较旧待办以明确的后继证明为准。
 
-更新：2026-10-08 UTC，第79批FP经完整独立非作者审稿采用：原同SQ缺陷趋零条件下，所有确定0≤D_R≤MI（M先固定）上一致的真实posterior/damped excess与移动标量质量谱W₂逼近成立；保留非交换、物理重复标签、平方一致可积及native初始项。自然plane的Θ(R)高度未覆盖。同步保存P21原停止接入与实际势函数容量误差，正capture仍缺。**原始联合问题尚未解决。** [来源](../input/finite-profile-output-source-audit.md)、[第78批核验](../input/publication-batch78.json)。
+更新：2026-10-08 UTC，第80批 UT 经完整独立非作者审稿采用：在原同 SQ 缺陷趋零条件下，固定 B,M 的全部确定有符号 Gaussian 包络目标及有界观察倍率上一致预测比较成立，原 q 与 V_w 不变，允许目标方差趋零；全 bulk 另有所有有限强度及准确齐次界。同期保存 defect 奇偶／源探索、PSI／cavity 只读接入。自然 plane 与原正下界仍缺。**原始联合问题尚未解决。** [来源](../input/uniform-target-prediction-source-audit.md)、[第79批核验](../input/publication-batch79.json)。
+
+## 最新目标推进：保持原归一化的有界加权磁化比较
+
+第80批采用 [UT1–UT25](../work/gaussian-enveloped-target-prediction.md)及[完整独立非作者审稿](../work/review-gaussian-enveloped-target-prediction.md)。保留原同 SQ 的 \(\delta_R\to0\) 假设、\(q=w/\lambda\)、\(V_w\) 和真实完整输出。每个固定 \(B,M<\infty\)，确定目标 \(|b_R|\le Bw_R\) 与确定 \(0\le D_R\le MI\) 可以随尺度变化，允许零目标、方差趋零和零观察坐标，但不依赖已经抽样的几何、spin 或 output。已证
+\[
+ \sup_{\substack{|b|\le Bw\\0\le D\le MI}}\Delta_{b,R}(D)\to0,\qquad
+ \sup_{\substack{0\le b\le Bw\\0\le D\le MI}}\mathcal E_{b,R}(D)\to0 .
+\]
+\(\Delta_b\) 是完整 Gaussian 与其闭线性 span 的预测能量差，除以原 \(V_w\)。正目标的实际 current 有限测度为 \(d\mathfrak Q_b=(b_ab_{a'}/w_aw_{a'})d\mathcal Q_w\)，总质量 \(V_b/V_w\le B^2\)；从不除以 \(V_b\)。精确 \(H_b-L_b=\Delta_b+\mathcal E_b\) 与一次矩紧性、移动谱 Laplace 唯一性完成目标一致延伸。有符号目标由同一残差投影处理。
+
+UT 的直接降噪核把已发布 DX 的两向实际 chi-square 界传到 \(D\le tI\)，保持完整几何、实际分母与零信号。这是 FP 冻结后的后继证明，未改动旧 FP 或把 AS／FP 当作未审前提。对于完整 bulk \(D=tI\)，实际线性估计量给出 \(H_b(tI)\le B^2/(c_0t)\)，从而对所有有限强度一致收敛，并保留准确的 \(t^{-3}\Delta_b\)、\(t^{-2}\mathcal E_b\) 齐次界。一般有零 profile 仅有固定倍率天花板；自然 plane 的 \(\Theta(R)\) 高度不在此范围。
+
+同期[奇偶信息／源探索接入](../input/defect-parity-and-source-drift-scope.md)区分已证条件热信息下界与未证 source 响应均值，并保留 SCED 缺少的加权查询响应预算；[PSI／cavity 接入](../input/parity-source-and-cavity-compensation-intake.md)保留实际源 lift、小冷却初段和未付的 off-edge 补偿。两份记录各有完整源稿读者与精确身份，不新增独审票，也不是 UT 隐含前提。
+
+[来源、角色和量词](../input/uniform-target-prediction-source-audit.md)、[冻结正文](../input/uniform-target-prediction-intake/frozen-manuscripts.json)、[来源档案](../input/uniform-target-prediction-intake/source-identities.json)、[第79批核验](../input/publication-batch79.json)。正 native／capture／热响应下界与原始非高斯共形联合目标仍开放。
 
 ## 最新空间倍率推进：真实输出与占据质量的一致比较
 

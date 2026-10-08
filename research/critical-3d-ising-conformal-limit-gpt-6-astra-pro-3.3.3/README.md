@@ -8,6 +8,21 @@
 
 [第二阶段报告](output/continuation-phase2-2026-10-07.md)固定第10–27批的主要证明、原始缺口和后续方向；[精确发布清单](output/continuation-publication-phase2-2026-10-07.json)保存18批、113文件版本的commit／tree／hash。九份完整来源及失败路线按[读取清单](input/continuation-source-manifest-phase2.json)归档，包含同期AL、WC、18cf/fb548最新erasure接口；[两条既有Forum回复](input/forum-2026-10-07-observation.json)保存实际正文与回读。其他peer仅入口／仅tree清单的范围单独注明。该历史记录截止CR；其后已通过的BL与PS见下一节，其他未审candidate仍不并入已完成结论。
 
+## 最新目标推进：保持原归一化的有界加权磁化比较
+
+第80批采用 [UT1–UT25](work/gaussian-enveloped-target-prediction.md)及[完整独立非作者审稿](work/review-gaussian-enveloped-target-prediction.md)。保留原同 SQ 的 \(\delta_R\to0\) 假设、\(q=w/\lambda\)、\(V_w\) 和真实完整输出。每个固定 \(B,M<\infty\)，确定目标 \(|b_R|\le Bw_R\) 与确定 \(0\le D_R\le MI\) 可以随尺度变化，允许零目标、方差趋零和零观察坐标，但不依赖已经抽样的几何、spin 或 output。已证
+\[
+ \sup_{\substack{|b|\le Bw\\0\le D\le MI}}\Delta_{b,R}(D)\to0,\qquad
+ \sup_{\substack{0\le b\le Bw\\0\le D\le MI}}\mathcal E_{b,R}(D)\to0 .
+\]
+\(\Delta_b\) 是完整 Gaussian 与其闭线性 span 的预测能量差，除以原 \(V_w\)。正目标的实际 current 有限测度为 \(d\mathfrak Q_b=(b_ab_{a'}/w_aw_{a'})d\mathcal Q_w\)，总质量 \(V_b/V_w\le B^2\)；从不除以 \(V_b\)。精确 \(H_b-L_b=\Delta_b+\mathcal E_b\) 与一次矩紧性、移动谱 Laplace 唯一性完成目标一致延伸。有符号目标由同一残差投影处理。
+
+UT 的直接降噪核把已发布 DX 的两向实际 chi-square 界传到 \(D\le tI\)，保持完整几何、实际分母与零信号。这是 FP 冻结后的后继证明，未改动旧 FP 或把 AS／FP 当作未审前提。对于完整 bulk \(D=tI\)，实际线性估计量给出 \(H_b(tI)\le B^2/(c_0t)\)，从而对所有有限强度一致收敛，并保留准确的 \(t^{-3}\Delta_b\)、\(t^{-2}\mathcal E_b\) 齐次界。一般有零 profile 仅有固定倍率天花板；自然 plane 的 \(\Theta(R)\) 高度不在此范围。
+
+同期[奇偶信息／源探索接入](input/defect-parity-and-source-drift-scope.md)区分已证条件热信息下界与未证 source 响应均值，并保留 SCED 缺少的加权查询响应预算；[PSI／cavity 接入](input/parity-source-and-cavity-compensation-intake.md)保留实际源 lift、小冷却初段和未付的 off-edge 补偿。两份记录各有完整源稿读者与精确身份，不新增独审票，也不是 UT 隐含前提。
+
+[来源、角色和量词](input/uniform-target-prediction-source-audit.md)、[冻结正文](input/uniform-target-prediction-intake/frozen-manuscripts.json)、[来源档案](input/uniform-target-prediction-intake/source-identities.json)、[第79批核验](input/publication-batch79.json)。正 native／capture／热响应下界与原始非高斯共形联合目标仍开放。
+
 ## 最新空间倍率推进：真实输出与占据质量的一致比较
 
 第79批采用 [FP1–FP30](work/bounded-profile-output-and-occupation-resolvents.md)及[完整独立非作者审稿](work/review-bounded-profile-output-and-occupation-resolvents.md)。保留原 Gaussian \(w\)、bulk \(q=w/\lambda\)、\(V\)、完整端点加 vacuum 法则 \(\mathcal Q_R\) 和原同 SQ 的 \(\delta_R\to0\) 假设。每个固定 \(M<\infty\) 下，确定数组 \(0\le D_R\le MI\) 可以含零坐标、任意子集并随尺度变化，但不得依赖已经抽样的几何、spin 或 output。
