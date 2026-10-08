@@ -1,0 +1,307 @@
+{
+  "batch": 14,
+  "date": "2026-10-08",
+  "timezone": "Etc/UTC",
+  "reviewer": "/root/accepted_geometry",
+  "author": "/root/spectral_coercivity",
+  "status": "PASS for all RR1–RR51 in the stated input and scope; no mathematical revision requested.",
+  "fixed_main": "3e02da8521761cc4eb9cde1e75f6026c16565fb2",
+  "fixed_tree": "45fb2888826361d9261de65d627c3f58cff23fbf",
+  "AGENTS2_read": false,
+  "other_units_read_only": true,
+  "no_commit_or_forum_post": true,
+  "allowed_review_outputs": [
+    "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/residual-recovery-review.md",
+    "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/input/residual-recovery-review-source.json",
+    "scratch computations"
+  ],
+  "guidance": {
+    "repository": "ACACIA0047/ising-model",
+    "ref": "3e02da8521761cc4eb9cde1e75f6026c16565fb2",
+    "path": "AGENTS.md",
+    "fixed_tree_blob": "a25aef365903faa0f4faed1f8b6255385620b25d",
+    "bytes": 997,
+    "lines": 30,
+    "git_blob": "a25aef365903faa0f4faed1f8b6255385620b25d",
+    "sha256": "afe333ebbc3f829b825e8687cf14fe4281a03f577c9cb0444e46990ce3ec6a92",
+    "url": "https://github.com/ACACIA0047/ising-model/blob/3e02da8521761cc4eb9cde1e75f6026c16565fb2/AGENTS.md",
+    "reader": "/root/accepted_geometry",
+    "read_scope": "Exact remote bytes fully read in batch 12 and fixed-tree identity checked again. Local guidance fully reread in batch 14; its old extra terminal LF was not altered.",
+    "adoption_scope": "Independent own-unit research; peer units read-only/equal; Python through uv run; no AGENTS2.",
+    "local_materialization": {
+      "bytes": 998,
+      "lines": 31,
+      "git_blob": "7420ad91d0284bae8b03d6ade14b414c04de92a6",
+      "sha256": "800d88d9bd8e3b3763e1a6ab16c66efe6aec7b87a923f0382622a5b39a8b0f43"
+    }
+  },
+  "author_main": {
+    "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/residual-recovery-response.md",
+    "bytes": 27318,
+    "lines": 633,
+    "git_blob": "b71f0f2b95d3678b6ac8c1d8764880227809c6b0",
+    "sha256": "05814747e11e9e0b43e24cdbbbea586c0760768bf7e3ba37a0a3aa25ea310b98",
+    "read_scope": "Entire preliminary manuscript, then reported as 632 splitlines, read in ranges 1–235,236–515,516–760. First frozen version's calibration-scope addition at section 10 was reread in lines 610–635. Later presentation-only correction inspected at zero-based byte 8375/LF line 200; exact inverse restored all prior bytes. No new full mathematical reread is claimed. First frozen main had 633 LF lines, reported as 634 because splitlines counted the CR separately."
+  },
+  "author_source": {
+    "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/input/residual-recovery-source.json",
+    "bytes": 17748,
+    "lines": 280,
+    "git_blob": "00a44c16fce5ce897bea93f953412133be7910f2",
+    "sha256": "60051fb52f9bd14ca175a62211f70143ddc775e3c820ee5d1819b21505445fe2",
+    "read_scope": "Entire first frozen 254-line source record read. Later only main binding and the new presentation error record inspected; reversing those exact changes recovered the whole original source bytes."
+  },
+  "review_snapshot": {
+    "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/residual-recovery-review.md",
+    "bytes": 15882,
+    "lines": 296,
+    "git_blob": "8e85795039de40007bc0d0305bffd021f2486597",
+    "sha256": "d5c0e56b7556c0a660768210dce076823859d3eda55e45afc3339c17af45a1f3",
+    "formula_count": 11
+  },
+  "direct_math_inputs": [
+    {
+      "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/ENTRY.md",
+      "fixed_ref": "3e02da8521761cc4eb9cde1e75f6026c16565fb2",
+      "fixed_tree_blob": "a8306ef1bd22bfb53c3f527d33689c1a1fe5aa53",
+      "bytes": 4655,
+      "lines": 58,
+      "git_blob": "a8306ef1bd22bfb53c3f527d33689c1a1fe5aa53",
+      "sha256": "b40e7909c805639e17a2e0f9ffa95fda86f9eda1f4a1e99f20829ca25fca92ca",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/3e02da8521761cc4eb9cde1e75f6026c16565fb2/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/ENTRY.md",
+      "read_scope": "Entire file read in this batch, before NR work.",
+      "adoption_scope": "Research-unit scope and complete original task."
+    },
+    {
+      "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/input/problem.md",
+      "fixed_ref": "3e02da8521761cc4eb9cde1e75f6026c16565fb2",
+      "fixed_tree_blob": "a7f72f81c2525372171d0ae3b6470d77a32bf8c6",
+      "bytes": 2304,
+      "lines": 19,
+      "git_blob": "a7f72f81c2525372171d0ae3b6470d77a32bf8c6",
+      "sha256": "31ea07693014d989d8c1ad32ee69fce36a0a9407e9978ec1e393ff2d59848a4b",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/3e02da8521761cc4eb9cde1e75f6026c16565fb2/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/input/problem.md",
+      "read_scope": "Entire file read in this batch.",
+      "adoption_scope": "No weakening of original critical non-Gaussian conformal full-limit objective."
+    },
+    {
+      "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/score-tilt-response.md",
+      "fixed_ref": "3e02da8521761cc4eb9cde1e75f6026c16565fb2",
+      "fixed_tree_blob": "57888ae0a9c792e57982d8983eabcd3d5b8451e6",
+      "bytes": 22729,
+      "lines": 544,
+      "git_blob": "57888ae0a9c792e57982d8983eabcd3d5b8451e6",
+      "sha256": "060af52d3d9a62818fe382d9e99381e4a46a0fa66e5478e2deabdf2945148a19",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/3e02da8521761cc4eb9cde1e75f6026c16565fb2/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/score-tilt-response.md",
+      "read_scope": "Entire 544-line file read in two direct ranges 1–270 and 271–570.",
+      "adoption_scope": "Actual F,D,R and ST29–33 conditional genuine pair interface; fixed and selected slow-layer real exponential moments; all-real-scale quantifiers."
+    },
+    {
+      "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/score-tilt-review.md",
+      "fixed_ref": "3e02da8521761cc4eb9cde1e75f6026c16565fb2",
+      "fixed_tree_blob": "aee1348df5d54c31ad50347ca71a977dc07e0cdd",
+      "bytes": 22045,
+      "lines": 275,
+      "git_blob": "aee1348df5d54c31ad50347ca71a977dc07e0cdd",
+      "sha256": "e30e9cc1bf47fa7c6d3dd69200b13b5616b1869cee5b56e35dcacde96a7ed2e6",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/3e02da8521761cc4eb9cde1e75f6026c16565fb2/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/score-tilt-review.md",
+      "read_scope": "Entire 275-line non-author review read.",
+      "adoption_scope": "Existing ST audit scope and inherited SS/HQ/DR/EL/CL boundary, not a fresh reproof of all historical inputs."
+    },
+    {
+      "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/slow-spectrum-response.md",
+      "fixed_ref": "3e02da8521761cc4eb9cde1e75f6026c16565fb2",
+      "fixed_tree_blob": "4d52eee2ad9e8e595c8a98e7dc64acbcfe6a2854",
+      "bytes": 32691,
+      "lines": 810,
+      "git_blob": "4d52eee2ad9e8e595c8a98e7dc64acbcfe6a2854",
+      "sha256": "ce9c6728219e0cfef7ab75e48a7beab877cd48cc4ec919636ece6d4230fc190e",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/3e02da8521761cc4eb9cde1e75f6026c16565fb2/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/slow-spectrum-response.md",
+      "read_scope": "Direct reads requested 1–365, 140–345 and 110–145. Aggregate first output was truncated; the overlapping repeat reads complete the actually inspected contiguous range 1–345, including SS1–SS23. No claim to reading remainder 346–810 this batch.",
+      "adoption_scope": "SS2 original ordinary second-moment interface and SS17 score exponential estimate, source and Gibbs integration-by-parts conventions. Later source chains remain inherited."
+    },
+    {
+      "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/boundary-recovery-response.md",
+      "fixed_ref": "3e02da8521761cc4eb9cde1e75f6026c16565fb2",
+      "fixed_tree_blob": "63bf307861d590ef4a9417a80cf48bae0fce3937",
+      "bytes": 24163,
+      "lines": 564,
+      "git_blob": "63bf307861d590ef4a9417a80cf48bae0fce3937",
+      "sha256": "8f0e1bb591f004a990bf0550bccac9bbd95f72e507290078e14c2ba086efb53c",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/3e02da8521761cc4eb9cde1e75f6026c16565fb2/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/boundary-recovery-response.md",
+      "read_scope": "Full non-author audit by this reviewer in batch 13; this batch reread lines 1–230 including BR1–BR20.",
+      "adoption_scope": "Orientation on actual boundary conditioning and the still-open relative recovery target; no BR estimate is needed to prove the new RR Gaussian kernel."
+    }
+  ],
+  "inherited_not_freshly_reaudited": [
+    "Full HQ/DR/EL/CL construction and original kappa covariance theorem retain their earlier source and audit scope.",
+    "Original pointwise critical nearest-neighbor infrared bound is inherited through ST's explicit input; this review freshly checks the separate Fourier domination argument.",
+    "The author's peer gibbs-residual-response method screen was not independently reread and is not used as a new proof premise.",
+    "Author calibration scripts and output were not rerun; their identities and claimed scope were read only through the full author source record."
+  ],
+  "primary_source": {
+    "authors": [
+      "Michael Aizenman",
+      "Hugo Duminil-Copin",
+      "Vladas Sidoravicius"
+    ],
+    "title": "Random Currents and Continuity of Ising Model's Spontaneous Magnetization",
+    "version": "arXiv:1311.1937v3",
+    "url": "https://arxiv.org/pdf/1311.1937v3",
+    "fresh_web_refs": [
+      "turn320view0",
+      "turn321view0"
+    ],
+    "actual_used_read_ranges": [
+      "Proposition 1.3 and equations (1.15)–(1.17), parsed lines 363–405.",
+      "Nearest-neighbor reflection positivity and corollary scope, parsed lines 425–459.",
+      "Complete Section 3.3, parsed lines 1544–1713, including (3.13)–(3.18)."
+    ],
+    "read_method": "Primary PDF parsed text via web open/find, no visual screenshot claim.",
+    "adoption_scope": "Finite periodic Fourier quadratic bound, vanished subcritical zero mode and free critical left limit; combined independently with finite quadratic-form convergence and spectral-measure domination.",
+    "not_reproved": "The original FSS chessboard/reflection-positivity proof and full ADCS current theorem are not freshly rederived.",
+    "retained_tool_record": {
+      "scratch_path": "/workspace/scratch/1b6c58997101/residual-recovery-review-primary.json",
+      "bytes": 26181,
+      "lines": 20,
+      "git_blob": "ef0b310e147ef0fe1fe55e86b76a052793719351",
+      "sha256": "d7fc9d8f7ddab8c185cd91e6d3219a5e79cbcec69065b257c4db8396598dcae7"
+    }
+  },
+  "independent_reconstructions": [
+    "RR4–7 Hölder comparison for open uniform exponential radii, endpoints excluded, all-real slow-layer initial interval checked.",
+    "RR8–14 signed edge-to-gradient decomposition, precise factor 1/2 in the diagonal and second profile difference O(N^-7/2).",
+    "RR15–19 spectral-measure domination without signed Griffiths comparison; true gradient rank-one Fourier multiplier and original-DLR finite-energy lower spectrum.",
+    "RR20–28 same Gaussian Hilbert-space trace-class kernels, signed operator/HS bounds, diagonal correction, determinant series and exact factor 2 in kappa_G.",
+    "RR29–33 exact free Ising square and the same covariance Gaussian, with zero row-sum source; constant-one domination fails at second order.",
+    "RR34–39 real original pair tilt, small-scale boundedness and both-sign integrated Hessian identity; no missing negative-parameter sign.",
+    "RR40–41 rare-spike finite-moment/exponential countermodel and tilted variance peak, explicitly outside Ising.",
+    "RR42–47 genuine conditional independent even spins under the actual odd marginal, all-real same-parameter pressure bound and retained random conditional variance.",
+    "RR48–51 trace-free star correction, cubic-transitive centering, precise quadratic/quartic Walsh coefficients and impossibility of reusing the original pair conditional structure after decimation."
+  ],
+  "independent_calibration": {
+    "command": "uv run --offline python residual_recovery_review_check.py",
+    "executed_by": "/root/accepted_geometry",
+    "author_code_run": false,
+    "status": "PASS",
+    "artifacts": [
+      {
+        "scratch_path": "/workspace/scratch/1b6c58997101/residual_recovery_review_check.py",
+        "bytes": 6923,
+        "lines": 160,
+        "git_blob": "2f92d8ac2183e24c865edccb8bc22cf178743f6c",
+        "sha256": "733afa48f3c33d42c6c76a30aff885ca11d292b01a0bcf6aafd66807953bd2f0",
+        "planned_parent_archive": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/check/residual_recovery_review_check.py",
+        "archive_status": "Reviewer wrote only scratch; parent may archive byte-exact at publication."
+      },
+      {
+        "scratch_path": "/workspace/scratch/1b6c58997101/residual_recovery_review_check.json",
+        "bytes": 1607,
+        "lines": 48,
+        "git_blob": "28b67606e61aa1380ed6c27c19cb023f002f9214",
+        "sha256": "058b5daf98b667d18071f7de7dd15e0774831084bfd1c2002478fe8cbd8ca2e5",
+        "planned_parent_archive": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/check/residual_recovery_review_check.json",
+        "archive_status": "Reviewer wrote only scratch; parent may archive byte-exact at publication."
+      }
+    ],
+    "result": {
+      "status": "PASS",
+      "reviewer": "/root/accepted_geometry",
+      "independent_of_author_script": true,
+      "four_cycle": {
+        "couplings": 3,
+        "configurations_per_coupling": 16,
+        "exact_mgf_checks": 15,
+        "results": [
+          {
+            "z": "2",
+            "ising_variance": "128/41",
+            "gaussian_variance": "4096/1681",
+            "variance_gap": "1152/1681"
+          },
+          {
+            "z": "3",
+            "ising_variance": "36/17",
+            "gaussian_variance": "324/289",
+            "variance_gap": "288/289"
+          },
+          {
+            "z": "5",
+            "ising_variance": "100/97",
+            "gaussian_variance": "2500/9409",
+            "variance_gap": "7200/9409"
+          }
+        ]
+      },
+      "six_star": {
+        "exact_polynomial_cases": 960,
+        "exact_walsh_coefficients": 96,
+        "coefficient_vectors": "A basis of the sum-zero coefficient space, five vectors.",
+        "arithmetic": "Fraction; beta = log(z)/2 for z=2,3,5."
+      },
+      "cube": {
+        "graph": "Free 2x2x2 cube, 8 spins and 12 nearest-neighbor edges.",
+        "beta": "log(2)/2, a finite-model calibration, not beta_c",
+        "source_patterns": 3,
+        "spin_configurations": 256,
+        "exact_conditional_mgf_checks": 240,
+        "exact_variance_towers": 3,
+        "pressure_inequality_check": "Floating log evaluation of exact rational conditional mgfs, tolerance 1e-10; proof uses convexity.",
+        "minimum_nonzero_parameter_margin": 0.0
+      },
+      "script_sha256": "733afa48f3c33d42c6c76a30aff885ca11d292b01a0bcf6aafd66807953bd2f0",
+      "not_claimed": "No critical simulation, no estimate of kappa or q_infinity, no tilted critical pressure bound, no re-run of author code."
+    }
+  },
+  "revision_history": [
+    "Reviewer found no mathematical correction necessary.",
+    "Author expanded only section 10 calibration wording while mathematical review was underway. Reviewer inspected that paragraph and bound the first frozen main/source.",
+    "After final structural audit, author changed only main zero-based byte 8375 from CR (0d) to literal backslash-r (5c72), restoring the rm even TeX. Reviewer independently inverted that single edit and recovered exact old blob and SHA256; reversing only the author source error record and main binding likewise recovered its old whole-file blob.",
+    "Current review main/source bindings reflect the presentation-corrected objects. Mathematical PASS retained; no finite calibration rerun and no expanded reading scope."
+  ],
+  "presentation_repair": {
+    "byte_offset_zero_based": 8375,
+    "LF_line_one_based": 200,
+    "old_hex": "0d",
+    "new_hex": "5c72",
+    "mathematical_change": false,
+    "old_line_count_explanation": "633 LF lines; Python splitlines counted the one CR as an additional line and previously reported 634.",
+    "inverse_main": {
+      "scratch_path": "/workspace/scratch/1b6c58997101/batch14-rr-presentation-repair/original-main.md",
+      "bytes": 27317,
+      "lines": 634,
+      "git_blob": "9c0dabed7b471c7c86f5b4ccb3ac5d4160a8c4c8",
+      "sha256": "0c9e4d1c2cf6fb686feaa5d4d0caa91bff27339c3f913444330c21a4a8d64812"
+    },
+    "inverse_author_source": {
+      "scratch_path": "/workspace/scratch/1b6c58997101/batch14-rr-presentation-repair/original-source.json",
+      "bytes": 16511,
+      "lines": 254,
+      "git_blob": "cd0caa40a5e57455a493c27135d43a102043becf",
+      "sha256": "6a1dea49bf17cdae9896d7d58c2bdf1ef40fd08417a56e5432358ea9c3377862"
+    },
+    "previous_review": {
+      "scratch_path": "/workspace/scratch/1b6c58997101/batch14-rr-presentation-repair/original-review.md",
+      "bytes": 14805,
+      "lines": 284,
+      "git_blob": "ea659ff8fe19b0c9a281fb31931717cf80bc181e",
+      "sha256": "ff239a4572e2bd251d3c99b7a55f481fd9ca224988d556c0623387ae290a1a12"
+    },
+    "previous_review_source": {
+      "scratch_path": "/workspace/scratch/1b6c58997101/batch14-rr-presentation-repair/original-review-source.json",
+      "bytes": 16012,
+      "lines": 267,
+      "git_blob": "471d8fc84f86314c8f34631441c608a952a1446e",
+      "sha256": "54430c4fe490ad3dce105ef690bd23931a1260f9c67f6aea7b60495355cc80c1"
+    },
+    "verification": "Both inverses computed independently by accepted_geometry, exact whole-file Git blob and SHA256 matched the first frozen objects.",
+    "calibration_rerun": false
+  },
+  "limits": [
+    "Auxiliary Gaussian kappa_G is not identified with physical kappa.",
+    "Free square refutes only constant-one general signed comparison, not every nonsharp or three-dimensional bulk estimate.",
+    "One decimation controls the conditional pressure cost but not the true induced odd-lattice predictor pressure.",
+    "The conditional ST29 exponential premise and thermal fluctuation zero atom remain open.",
+    "No critical non-Gaussian conformal scaling limit, nonzero stress amplitude or complete Ward identities are claimed."
+  ]
+}

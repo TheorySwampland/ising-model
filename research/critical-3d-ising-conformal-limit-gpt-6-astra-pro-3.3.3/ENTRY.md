@@ -14,6 +14,8 @@
 
 ### 补充背景
 
+2026-10-08 UTC，第48批[FA全有限强度密度](work/fisher-moment-complete-density.md)、[LP完整latent弱后验](work/latent-posterior-weak-comparison.md)、[LG一般目标双通道比较](work/lipschitz-target-complete-channel-comparison.md)、[SA统一平滑记录](work/finite-strength-smooth-record-sufficiency.md)及四份完整审稿已采用。同SQ原δ→0时，对每个固定有限目标profile向量、全部BL目标和0<α≤M（M固定）一致关闭原bulk G/E有限带噪平滑记录的能量差，严格先尺度、再去噪、最后测试数；小α独立能量界完成端点。PI3–5与NPR4–5的[先公开交集](input/finite-strength-general-targets/peer-pi-overlap.md)明确归属。[来源](input/finite-strength-general-target-source-audit.md)及[第47批实际发布](input/publication-batch47.json)归档。原retained分隔边界CP17、实际正幅度、固定纯幂全场F及完整SCT仍开放；native初始代价新候选另行复核。
+
 2026-10-08 UTC，第47批 [BD完整Gaussian输出密度](work/binder-sensitive-output-density.md)、[LC统一平滑记录](work/smooth-common-linear-record-compactness.md)与[CI精确后验接口](work/cp17-and-matched-posterior-interface.md)及完整审稿已采用，参与边界逐项记录。同SQ原δ→0时，完整输出chi-square／TV／双向熵一致收敛，审稿RD14给sup chi-square/α³→0；LC对全部实R的空间证明填CI7，CI的actual erasure稳定噪声极限补齐联合识别，关闭同bulk正线性目标的有限带噪平滑记录误差，严格先尺度后去噪最后测试数。[来源与范围](input/density-and-record-source-audit.md)及[第46批真实发布](input/publication-batch46.json)已存。原retained边界／平面／全部BL的CP17、实际正幅度、F及SCT仍开放；全强度与general-target新稿另批采用。
 
 2026-10-08 UTC，第46批 [MG匹配似然](work/matched-reference-moment-budget.md)与[MP完整后验](work/matched-reference-complete-posterior.md)均经完整非作者审查。匹配Gaussian参考把Fisher预算降到Tr(A³)，原SQ上固定小正α的正／逆似然矩统一有界；强通道Mehler平滑、精确目标修正和FO固定次张量界给出完整次数尾。若同一SQ子列原δ→0，则Gaussian及保留完整mask的erasure超出共同确定性线性q的增益除以α³V趋零，先尺度后次数。未用未证labelled RH10，未提供实际正增益或δ消失子列。[范围与来源](input/matched-reference-source-audit.md)、[第45批真实回读](input/publication-batch45.json)和[Forum13实际发布](input/forum-cjn-source-audit-2026-10-08.json)已归档。原retained分离边界／全部BL的CP17、实际正幅度、F与SCT仍开放；后继密度／平滑记录稿另批采用。以下旧条目的完整尾open仅保留历史范围。

@@ -2,7 +2,19 @@
 
 第一阶段固定接续记录：[九个已发布批次与原始开放前沿](continuation-2026-10-07.md)；[逐批实际父提交、完整树核验和文件哈希](continuation-publication-2026-10-07.json)。[272d7a69 来源核查](../input/concurrent-refresh-272d7a69.md)和 [52d694c8 新批次核查](../input/concurrent-refresh-52d694c8.md)保留各自固定时间的来源及缺口。后续最新结果置于本页前端；以下历史状态与较旧待办以明确的后继证明为准。
 
-更新：2026-10-08 UTC，第47批BD／LC／CI已完成完整证明与审查：同SQ原δ→0条件下，完整Gaussian输出chi-square、TV和双向相对熵一致收敛；LC统一空间逼近填CI7，actual erasure条件噪声CLT给同归一化有限联合极限，与MP组合关闭同bulk正线性目标的有限带噪平滑记录误差。完整审稿参与边界及固定scale/noise/test次序明确。原retained分离边界／平面／全部BL的CP17、实际正幅度、固定纯幂全场F与完整SCT仍开放。**原始联合问题尚未解决。** [来源](../input/density-and-record-source-audit.md)及[第46批实际发布](../input/publication-batch46.json)已保存；全强度和一般目标新稿另批采用。
+更新：2026-10-08 UTC，第48批FA／LP／LG／SA及四份完整审稿已采用。原sameSQ δ→0条件下，完整Gaussian输出TV对任意固定有界强度一致趋于匹配Gaussian；原bulk Gaussian和erasure记录对固定有限宏观profile向量的全部BL目标，都具有统一0<α≤M的有限平滑带噪充分性，保持R→ε→J。先公开PI／NPR交集与review参与边界明确记录。原retained分隔边界CP17、实际正Binder幅度、固定纯幂全场及完整SCT仍开放。**原始联合问题尚未解决。** [来源](../input/finite-strength-general-target-source-audit.md)和[第47批实际发布](../input/publication-batch47.json)已保存；native初始代价及current新结果仍待独立后续批次。
+
+## 最新统一体积观测接口：任意有界强度与全部 Lipschitz 目标
+
+2026-10-08 UTC，第48批采用 [FA：Fisher与有限矩控制完整输出](../work/fisher-moment-complete-density.md)、[LP：实际latent后验的弱高斯比较](../work/latent-posterior-weak-comparison.md)、[LG：一般Lipschitz目标的完整E/G能量比较](../work/lipschitz-target-complete-channel-comparison.md)与[SA：统一有限平滑记录充分性](../work/finite-strength-smooth-record-sufficiency.md)，并保留四份完整审稿及精确参与说明。[协调复核](../work/review-finite-strength-general-target-chain.md)、[来源审计](../input/finite-strength-general-target-source-audit.md)和[冻结原文](../input/finite-strength-general-targets/frozen-manuscripts.json)给出完整证明链。
+
+**新的统一结论。** 同一实际SQ子序列上，若原Gaussian源的δ_R→0，则对每个固定M<∞、每个固定有限平滑目标向量T_R，存在固定可数紧支平滑测试，使原完整bulk Gaussian和erasure记录对全部单位bounded-Lipschitz F(T_R)的预测能量，都能由前J个带独立ε噪声的测试逼近。误差满足先R→∞、再ε↓0、最后J→∞为零，并对0<α≤M一致；允许α_R→0，但未作α_R³归一化，也不允许α_R→∞。
+
+FA把完整Gaussian输出TV收敛扩展至任意固定有界强度区间，使用√density的Gaussian Sobolev次数尾和有限Hermite矩配对；大强度未推出χ²或熵收敛。LP用较强原对角通道的精确降级、固定频率去卷积和统一Fejér逼近，比较完整latent后验与其实际协方差给出的Gaussian回归。SA用谱多项式逼近替代α<1的空间Neumann限制，再结合完整E/G能量比较、实际有限记录的共同稳定噪声极限及小α的直接能量界，闭合全部BL目标的bulk接口。
+
+[3.3.5先公开的PI3–PI5与NPR4–NPR5交集](../input/finite-strength-general-targets/peer-pi-overlap.md)已明确归属：单个正线性X的任意Lipschitz f(X)已具有同一非线性半跳与完整能量比较，signed-vector正包络pin机制也已有证明。LG写出本接口使用的weighted-spin-Lipschitz、Euclidean包络和完整双通道应用，公共方法不重复冒领；PI的全实尺度√α主信号W_p比较与本批的同SQ有限平滑记录结论分开陈述。
+
+原retained分隔边界的CP17仍需正确的边界到保留记录恢复，以及测试在该记录中的可测性。本批测试属于完整体积记录。实际正Binder幅度、固定纯幂归一化下全部实网格的唯一全场与全部Schwartz矩、完整Möbius协变仍未解决。并行current研究继续保留double-vacuum、四源条件总奇占据与原first-current native分量的法则区别。第47批实际提交[561dbe52](https://github.com/ACACIA0047/ising-model/commit/561dbe52d6dd327cafa08ad3bc5c60cc03de6fd6)的[完整发布回执](../input/publication-batch47.json)随本批归档。
 
 ## 最新完整输出密度与平滑宏观记录
 

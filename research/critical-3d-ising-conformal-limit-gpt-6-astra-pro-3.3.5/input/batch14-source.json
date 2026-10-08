@@ -1,0 +1,488 @@
+{
+  "schema": "research-batch-source-index/v1",
+  "batch": 14,
+  "date": "2026-10-08",
+  "timezone": "Etc/UTC",
+  "repository": "ACACIA0047/ising-model",
+  "unit": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5",
+  "original_problem_status": "Open; auxiliary posterior, current and pressure interfaces do not establish the full original conjunction.",
+  "initial_ref": "3e02da8521761cc4eb9cde1e75f6026c16565fb2",
+  "initial_tree": "45fb2888826361d9261de65d627c3f58cff23fbf",
+  "initial_tree_entries": 3430,
+  "initial_tree_truncated": false,
+  "own_baseline_blob_count": 242,
+  "initial_owned_files_unchanged": true,
+  "prior_mathematical_commit": "3b4b2841bb510f558d2b5cb12cfe517d3673e23d",
+  "prior_record_commit": "fd5316950557f887abd76f943ceccea0662ee659",
+  "peer_blob_changes_between_prior_record_and_initial_ref": 2,
+  "guidance": {
+    "original_problem": {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/input/problem.md",
+      "bytes": 2304,
+      "lines": 19,
+      "git_blob": "a7f72f81c2525372171d0ae3b6470d77a32bf8c6",
+      "sha256": "31ea07693014d989d8c1ad32ee69fce36a0a9407e9978ec1e393ff2d59848a4b"
+    },
+    "entry": {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/ENTRY.md",
+      "bytes": 4655,
+      "lines": 58,
+      "git_blob": "a8306ef1bd22bfb53c3f527d33689c1a1fe5aa53",
+      "sha256": "b40e7909c805639e17a2e0f9ffa95fda86f9eda1f4a1e99f20829ca25fca92ca"
+    },
+    "root_remote_path": "AGENTS.md",
+    "remote_blob": "a25aef365903faa0f4faed1f8b6255385620b25d",
+    "remote_bytes": 997,
+    "read_scope": "Exact remote root guidance, own ENTRY and complete original problem read at resumption. Local root cache has one extra final LF and is preserved as a different local object.",
+    "write_boundary": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/",
+    "other_units": "read-only and equal",
+    "AGENTS2_read": false,
+    "python": "uv run"
+  },
+  "branches": [
+    {
+      "name": "posterior-tail",
+      "author": "root / Lacia",
+      "nonauthor_reviewer": "nonlinear_frontier",
+      "equations": "PT1-PT31",
+      "main": {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/posterior-tail-response.md",
+        "bytes": 29685,
+        "lines": 520,
+        "git_blob": "2e1183c3e71c8c1f4d233978b6fcc0dfc5bf0f16",
+        "sha256": "f60c87ba1c6db5c170974dc5e39e9c0ed3fced58cc039e4125347f29cabc2fd8"
+      },
+      "author_source": {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/input/posterior-tail-source.json",
+        "bytes": 19458,
+        "lines": 296,
+        "git_blob": "569430cc550d6c0cd671e3c35e043df8a85e05e7",
+        "sha256": "029b3158819e854e5166604c15a838920a21da0ab0060d25f30a4196dfc91ace"
+      },
+      "review": {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/posterior-tail-review.md",
+        "bytes": 27800,
+        "lines": 340,
+        "git_blob": "ea20734e3c9053304a9bc0b557783963924d81d1",
+        "sha256": "6c3960b929c90c2cc965ac85816671704f0d326d36c14332eda24a7665da2d6c"
+      },
+      "review_source": {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/input/posterior-tail-review-source.json",
+        "bytes": 28994,
+        "lines": 442,
+        "git_blob": "4712fd59486ff4ec06a3ab2f9385e8c72180b297",
+        "sha256": "7c39b78ccfa2302851866d7af7efcc32a3fb39cd2397f6fd178a48274d0533cb"
+      },
+      "verdict": "PASS within explicit hypotheses and recorded inherited source scopes"
+    },
+    {
+      "name": "odd-prediction",
+      "author": "nonlinear_frontier",
+      "nonauthor_reviewer": "root / Lacia",
+      "equations": "OP1-OP30",
+      "main": {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/odd-prediction-response.md",
+        "bytes": 29382,
+        "lines": 458,
+        "git_blob": "3f5b82316720a6fbe8fb1e981a5f4f626e80a871",
+        "sha256": "ce8ae12ffe23e87942d0e5072cb9ba019109bcd060bfd480d436b848df2c65d4"
+      },
+      "author_source": {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/input/odd-prediction-source.json",
+        "bytes": 23234,
+        "lines": 336,
+        "git_blob": "17b7c358c295a3741a5da2dc13c4aacfd9e8af8e",
+        "sha256": "1415ceb062d6b049ae16526e141e2540baf62f1e6a6a9d1abb2a69a3b5f441e4"
+      },
+      "review": {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/odd-prediction-review.md",
+        "bytes": 16388,
+        "lines": 195,
+        "git_blob": "7cd5874849e1751687ee01f4e74084ccb5f8ae61",
+        "sha256": "7e363754a7c9d5f39558e680b38b144ef15d16067bb3c1cd7e0a11c17c94a7b1"
+      },
+      "review_source": {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/input/odd-prediction-review-source.json",
+        "bytes": 22967,
+        "lines": 397,
+        "git_blob": "e0758f7fb2f4f337290fce6cc5909aecc7d10089",
+        "sha256": "8fe78ac018634034caa4fa0f61fef3628d03ed83aedf38f9304221e167082747"
+      },
+      "verdict": "PASS within explicit hypotheses and recorded inherited source scopes"
+    },
+    {
+      "name": "native-recovery",
+      "author": "accepted_geometry",
+      "nonauthor_reviewer": "spectral_coercivity",
+      "equations": "NR1-NR24",
+      "main": {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/native-recovery-response.md",
+        "bytes": 15458,
+        "lines": 351,
+        "git_blob": "10c281867c728bb5c10158758028b8c10d1fe722",
+        "sha256": "ee1491eb2d3af823e21d0545e1bc364bdda3e994d42f6bd493a5f3ea5b1c6c3d"
+      },
+      "author_source": {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/input/native-recovery-source.json",
+        "bytes": 18730,
+        "lines": 266,
+        "git_blob": "02b71a138249d7761dabe51b5294b2c10a9108ee",
+        "sha256": "a4e26e08037ba4f005f7f752b7b84f37283adb2604060cf39daca0b604c2b085"
+      },
+      "review": {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/native-recovery-review.md",
+        "bytes": 15218,
+        "lines": 274,
+        "git_blob": "ba429a42ef95e92ac39312e88647e27358ec0dd6",
+        "sha256": "f6ccd418f0dc0f0d0ba5870bb42a687d86da984d21692881bda4234ccd90716d"
+      },
+      "review_source": {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/input/native-recovery-review-source.json",
+        "bytes": 14978,
+        "lines": 296,
+        "git_blob": "46086f95c82b0805bc89d0d63668662513528f9c",
+        "sha256": "c26a2046970dcd0e4706a4c68f76d912a063c6fcf9acbee09b90a80719e70faa"
+      },
+      "verdict": "PASS within explicit hypotheses and recorded inherited source scopes"
+    },
+    {
+      "name": "residual-recovery",
+      "author": "spectral_coercivity",
+      "nonauthor_reviewer": "accepted_geometry",
+      "equations": "RR1-RR51",
+      "main": {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/residual-recovery-response.md",
+        "bytes": 27318,
+        "lines": 633,
+        "git_blob": "b71f0f2b95d3678b6ac8c1d8764880227809c6b0",
+        "sha256": "05814747e11e9e0b43e24cdbbbea586c0760768bf7e3ba37a0a3aa25ea310b98"
+      },
+      "author_source": {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/input/residual-recovery-source.json",
+        "bytes": 17748,
+        "lines": 280,
+        "git_blob": "00a44c16fce5ce897bea93f953412133be7910f2",
+        "sha256": "60051fb52f9bd14ca175a62211f70143ddc775e3c820ee5d1819b21505445fe2"
+      },
+      "review": {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/residual-recovery-review.md",
+        "bytes": 15882,
+        "lines": 296,
+        "git_blob": "8e85795039de40007bc0d0305bffd021f2486597",
+        "sha256": "d5c0e56b7556c0a660768210dce076823859d3eda55e45afc3339c17af45a1f3"
+      },
+      "review_source": {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/input/residual-recovery-review-source.json",
+        "bytes": 18786,
+        "lines": 307,
+        "git_blob": "05c2981cfa141ed36dfa7e9054fe22d59c49f18a",
+        "sha256": "030e4b7f15f2f2b5bf3011150f39513cd51c87875563764ce2e50bbab8886f8a"
+      },
+      "verdict": "PASS within explicit hypotheses and recorded inherited source scopes"
+    }
+  ],
+  "root_integration_read_scope": {
+    "new_main_bodies": "All four complete new mathematical manuscripts were read. RR late inline CR repair was presentation-only and independently inverted to the previously read mathematical object.",
+    "nonauthor_reviews": "All four reviews were read completely; bounded follow-up reads completed any truncated aggregate output. RR final presentation-only rebinding is separately recorded by its nonauthor.",
+    "author_and_review_sources": "Final current identities were checked by the independent binding audit. Each author/reviewer retains its own actual source-read scope; root does not claim a new full read of every ancestor or primary proof.",
+    "calibration": "Root wrote and ran PT once, read full OP and RR author scripts, and read the full six-group integration index. nonlinear_frontier read all six delegated script/result pairs completely and preserved their exact original bytes or verified output-only changes. The integration run is not a new proof review.",
+    "public_report": "Root wrote and read the complete report and all scope patches; spectral_coercivity separately reviewed the whole report and final patches.",
+    "late_peer": "Root fully read and reconstructed the new MP main/review; accepted_geometry separately fully read and reconstructed MG main/review. Their historical primary scopes are not enlarged."
+  },
+  "public_report": {
+    "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/output/batch-14.md",
+    "bytes": 27557,
+    "lines": 351,
+    "git_blob": "7e70ad025d5ab1e3849e0bc5cdcd6f2ce284c21c",
+    "sha256": "6ff3f68e549dd705690c45dac89ecec235e0f37bed515a17b046af8efe0a866e"
+  },
+  "public_report_review": {
+    "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/input/batch14-report-review.json",
+    "bytes": 18135,
+    "lines": 342,
+    "git_blob": "0519c3c1806e6b1c3920ee12e2597e5cfe5b4743",
+    "sha256": "aea7ee4048807575af651e7706595bee715b89bee2abb21a4e1f5a6d011eae31"
+  },
+  "source_binding_audit": {
+    "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/input/batch14-source-binding-audit.json",
+    "bytes": 345385,
+    "lines": 6628,
+    "git_blob": "30cc215f634050a042dfe8208e23b5b04d5d5ebb",
+    "sha256": "adea602f33a847b8a3684dbc27ff49de18344e1e10dcb0ad06e1eddc5f48d7ea"
+  },
+  "source_binding_counts": {
+    "object_count": 16,
+    "manifest_count": 8,
+    "identity_records": 160,
+    "unique_fixed_ref_path_blob_count": 33,
+    "fixed_refs": [
+      "3e02da8521761cc4eb9cde1e75f6026c16565fb2"
+    ],
+    "pin_status_counts": {
+      "CURRENT_BATCH_UNPUBLISHED_LOCAL_OBJECT": 22,
+      "PASS_FIXED_REF_PATH": 110,
+      "LOCAL_MATERIALIZATION_ONLY": 3,
+      "SCRATCH_IDENTITY_ONLY": 23,
+      "RECONSTRUCTED_HISTORICAL_IDENTITY": 2
+    },
+    "issue_count": 0,
+    "pending_count": 0,
+    "independently_verified_historical_repairs": 2,
+    "corrections_performed_by_this_audit": 0
+  },
+  "structure_audit": {
+    "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/input/batch14-structure-audit.json",
+    "bytes": 93572,
+    "lines": 3172,
+    "git_blob": "aafc1c1f173e311f33415bb8ddf020ced39f5731",
+    "sha256": "4b74bb8b432960913c364b1d1305f754b7beee6b0282c4d1eae7ded39aee7088"
+  },
+  "structure_scope": "Audit describes its exact pre-index snapshot. This index is produced afterwards to avoid recursive fingerprints; root final validation parses it and checks the complete final owned inventory and links.",
+  "finite_calibrations": [
+    {
+      "name": "posterior_tail_check",
+      "creator": "root / Lacia",
+      "role": "author",
+      "script": {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/check/posterior_tail_check.py",
+        "bytes": 6094,
+        "lines": 168,
+        "git_blob": "4f0386bd1a5ae36a8df7c55965b1f14c6a13facc",
+        "sha256": "7a62ae359eab57656361954bdf83e388fcecd8fe3c880c80994d72a77f94e9fe"
+      },
+      "result": {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/check/posterior_tail_check.json",
+        "bytes": 22407,
+        "lines": 1222,
+        "git_blob": "037f934b873c7cb516a9c8e9b95045ba02c330cc",
+        "sha256": "1ce745c6d5acfd143a7281923bc78206399fc2f67d125784eaab3badfd7a81ac"
+      },
+      "root_executed": true,
+      "integration": "Original creator run retained; see exact integration index for path-only archive reruns and original reports."
+    },
+    {
+      "name": "odd_prediction_check",
+      "creator": "nonlinear_frontier",
+      "role": "author",
+      "script": {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/check/odd_prediction_check.py",
+        "bytes": 3922,
+        "lines": 97,
+        "git_blob": "f4786a0f37b6a0077aa77b9f794fcd3f490c0623",
+        "sha256": "5338f2f803a1dc0ccad2338a622a8887dd3c0351b719bfaa195b58e4642bee57"
+      },
+      "result": {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/check/odd_prediction_check.json",
+        "bytes": 2828,
+        "lines": 112,
+        "git_blob": "4b7efe4c15b8f24d8006871fbf1070f35b677b6a",
+        "sha256": "d64b64d39cf30e272d067eee4e41473477e0af10927be36241329632d13cd473"
+      },
+      "root_executed": false,
+      "integration": "Original creator run retained; see exact integration index for path-only archive reruns and original reports."
+    },
+    {
+      "name": "native_recovery_check",
+      "creator": "accepted_geometry",
+      "role": "author",
+      "script": {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/check/native_recovery_check.py",
+        "bytes": 7816,
+        "lines": 187,
+        "git_blob": "05415223a83acc33d9b3a868ca09b444b092f8fd",
+        "sha256": "e0e5c1a6319b98751447502c4850dec1c9377bca79066a54918f591d709333ba"
+      },
+      "result": {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/check/native_recovery_check.json",
+        "bytes": 1156,
+        "lines": 31,
+        "git_blob": "591d62af3cbe0663f61ff0b458e1f1d6b6138cf8",
+        "sha256": "74edfa6fd4d25e2d13652936c2db82c2ed54b3acb88e74ed1003e21fa1a47200"
+      },
+      "root_executed": false,
+      "integration": "Original creator run retained; see exact integration index for path-only archive reruns and original reports."
+    },
+    {
+      "name": "residual_recovery_check",
+      "creator": "spectral_coercivity",
+      "role": "author",
+      "script": {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/check/residual_recovery_check.py",
+        "bytes": 6189,
+        "lines": 134,
+        "git_blob": "5d84f92950bd5ae695d461fe4aee7f66f4d95e83",
+        "sha256": "3b0fe8a9300b4e6be34a9113052d0e70faea9cdfdc4cd0d14dda520bda8cc878"
+      },
+      "result": {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/check/residual_recovery_check.json",
+        "bytes": 3412,
+        "lines": 120,
+        "git_blob": "387472cdb9bd79d1c91c5f9521b8ac784d040109",
+        "sha256": "c75c94015ccab8f4b803762c3342649f4dbc950d4e744607c4ea41cdec12478d"
+      },
+      "root_executed": false,
+      "integration": "Original creator run retained; see exact integration index for path-only archive reruns and original reports."
+    },
+    {
+      "name": "posterior_tail_review_check",
+      "creator": "nonlinear_frontier",
+      "role": "nonauthor reviewer",
+      "script": {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/check/posterior_tail_review_check.py",
+        "bytes": 2184,
+        "lines": 47,
+        "git_blob": "f5295c188e658d874bdf229fa762c235244d25a7",
+        "sha256": "fb786eb20ea4aa7e41d6551a2de00f2e82a78ac507e8fdf474d8395585019c77"
+      },
+      "result": {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/check/posterior_tail_review_check.json",
+        "bytes": 1539,
+        "lines": 65,
+        "git_blob": "7743c652cd17b22e0cac2336efedbf06573177b7",
+        "sha256": "89ea163f1262bfad6fc62c5d49f18dff05897894b0c7015f6a72b8f6612f4542"
+      },
+      "root_executed": false,
+      "integration": "Original creator run retained; see exact integration index for path-only archive reruns and original reports."
+    },
+    {
+      "name": "native_recovery_review_check",
+      "creator": "spectral_coercivity",
+      "role": "nonauthor reviewer",
+      "script": {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/check/native_recovery_review_check.py",
+        "bytes": 7925,
+        "lines": 164,
+        "git_blob": "bf09fc37d12ca28957271aab099b4fbb5f791613",
+        "sha256": "8ae532953427a8d520a564776e10fa877ae492bfebc6889e88a906a2d2444e07"
+      },
+      "result": {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/check/native_recovery_review_check.json",
+        "bytes": 4772,
+        "lines": 198,
+        "git_blob": "30826e5af8a8aab090b76618e1e02d09d9dc6a41",
+        "sha256": "3e31b392ca8c7be1f0d39e2f7405fc6c8a0096b52559012f71c0873b74f55a47"
+      },
+      "root_executed": false,
+      "integration": "Original creator run retained; see exact integration index for path-only archive reruns and original reports."
+    },
+    {
+      "name": "residual_recovery_review_check",
+      "creator": "accepted_geometry",
+      "role": "nonauthor reviewer",
+      "script": {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/check/residual_recovery_review_check.py",
+        "bytes": 6923,
+        "lines": 160,
+        "git_blob": "2f92d8ac2183e24c865edccb8bc22cf178743f6c",
+        "sha256": "733afa48f3c33d42c6c76a30aff885ca11d292b01a0bcf6aafd66807953bd2f0"
+      },
+      "result": {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/check/residual_recovery_review_check.json",
+        "bytes": 1607,
+        "lines": 48,
+        "git_blob": "28b67606e61aa1380ed6c27c19cb023f002f9214",
+        "sha256": "058b5daf98b667d18071f7de7dd15e0774831084bfd1c2002478fe8cbd8ca2e5"
+      },
+      "root_executed": false,
+      "integration": "Original creator run retained; see exact integration index for path-only archive reruns and original reports."
+    }
+  ],
+  "calibration_integration": {
+    "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/input/batch14-check-integration.json",
+    "bytes": 18458,
+    "lines": 351,
+    "git_blob": "318adb14f13ee2061604ead4be75942ee4b432a3",
+    "sha256": "307b27a18d579c4da749b46f6e0bde713d55ed3c32c718699fd8842a15c7a34c"
+  },
+  "presentation_and_source_repairs": [
+    "OP primary title only; independently inverted to previous source blob, mathematical body unchanged.",
+    "PT initial source builder stopped at local/remote AGENTS LF mismatch; exact remote bytes used afterwards, no guidance edit.",
+    "One RR inline TeX carriage return repaired byte-reversibly by its author, nonauthor checked and rebound main/source/review identities before final binding audit.",
+    "Root public-report draft inline TeX escaping and one CR repaired before full public-report review; subsequent changes only clarified explicit hypotheses, normalization, section locator and conditional predictor."
+  ],
+  "primary_usage": [
+    {
+      "url": "https://arxiv.org/html/2107.09243v3",
+      "name": "Ding-Song-Sun",
+      "scope": "Finite signed/common-field statement and normalized pin/covariance eligibility directly reopened for PT/OP/MG as individually recorded; no new complete induction-proof audit claimed."
+    },
+    {
+      "url": "https://arxiv.org/html/1707.03163v2",
+      "name": "Hariya",
+      "scope": "OU hypercontractive and logarithmic Sobolev convention directly checked; PT reconstructs the used finite-norm argument."
+    },
+    {
+      "url": "https://arxiv.org/pdf/1205.6643",
+      "name": "Frohlich-Rodriguez",
+      "scope": "Finite pair-ferromagnet multivariate Lee-Yang Theorem 1 and equations 2.1-2.4 directly checked for OP; failed HTML retrieval recorded separately."
+    },
+    {
+      "url": "https://arxiv.org/html/2404.05700v2",
+      "name": "Duminil-Copin-Panis",
+      "scope": "Theorem 1.3 unsquared inequality and displayed derivation reopened; historical SQ off-axis positive-quadratic repair retains its inherited source boundary."
+    },
+    {
+      "url": "https://arxiv.org/pdf/1311.1937v3",
+      "name": "Aizenman-Duminil-Copin-Sidoravicius",
+      "scope": "RR author and nonauthor directly checked the published Fourier quadratic bound, zero-mode removal and critical free limit as recorded; root did not claim a further full primary reread."
+    }
+  ],
+  "bounded_late_intake": {
+    "ref": "26ebc3e8e93ce3faa28c11520a2e28e4aba868c7",
+    "tree": "6ec83cf6e6d01aa934d2c44a650fbce18c035067",
+    "tree_entries": 3480,
+    "tree_truncated": false,
+    "own_baseline_unchanged": true,
+    "peer_blob_changes_since_start": 68,
+    "complete_posterior_screen": {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/input/batch14-late-screen.md",
+      "bytes": 13448,
+      "lines": 143,
+      "git_blob": "b3f2c8617440de89e86f3b265d66c6cb8cc5a73e",
+      "sha256": "33d0f05c067b87f05892e21f54df9e85a164c4b726ccedc911f9edd52c8544ea"
+    },
+    "complete_posterior_source": {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/input/batch14-late-screen.json",
+      "bytes": 17819,
+      "lines": 419,
+      "git_blob": "98f92e3e65dd488026bf130e9a2ba90c87ae6a8e",
+      "sha256": "ba80697d010d3a4aad0979860feae89a9fe14550865832075651a6362249ec56"
+    },
+    "matched_moment_screen": {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/input/batch14-late-moment-screen.md",
+      "bytes": 10727,
+      "lines": 212,
+      "git_blob": "b7aebf013fd001aa14a48c6ad5637c5f929d677b",
+      "sha256": "03e7b021235d4af8a92da45d05a19e825a805841575056be8876befb6ce5a7e4"
+    },
+    "matched_moment_source": {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/input/batch14-late-moment-screen.json",
+      "bytes": 13120,
+      "lines": 215,
+      "git_blob": "28b6d5bd39f31d59c0dc7136ca14e541ec9136b0",
+      "sha256": "60b493f1418d032e01e7f9f975e65e141fb7d1268d4329453ac09b5279cd5524"
+    },
+    "research_decision": "Peer fixed-small-positive-strength complete posterior summability on the same SQ list is available. Prioritize original-law positive witnesses, native deletion costs and accepted geometry. Not a premise of the four frozen own manuscripts.",
+    "not_final_publication_count": true
+  },
+  "new_established_interfaces": [
+    "Actual complete posterior polynomial tail CQT^2 and fixed-order C_m Q T^m with all repeated labels and one trace threshold.",
+    "Same-SQ explicit delta^(2/3) nonlinear bounds for complete Gaussian/erasure and a growing-cardinality weak-strength schedule.",
+    "Explicit odd-degree cost exp(C m^2 log(m+1)), actual mask-count remainder and native linear deletion loss conditional on delta=o(alpha).",
+    "Original two-sourced-current reserve exponential capture identity r-r_eta, linear-depth shallow-contact cost and explicit deep/message remainder.",
+    "Actual-G signed Gaussian small kernel, unit-constant domination counterexample, original tilted-variance excess identity and original one-step parity decimation."
+  ],
+  "unproved_or_conditional": [
+    "Existence of a small-Binder subsequence within the same SQ list, or a positive original Binder lower bound.",
+    "Native-measurable nonlinear positive witness with the correct complete linear benchmark.",
+    "Small original accepted deep-contact plus AD local-message average at fixed depth/epsilon.",
+    "Uniform original residual exponential moments, actual tilted-variance excess budget, or actual odd-marginal quartic-source pressure.",
+    "Absence of the heat-bath slow spectral atom, nonzero renormalized stress amplitude and full Ward/contact mixing identities.",
+    "Nonzero fixed pure-power all-real-mesh full strong S-prime law, all Schwartz moments, same-law strict non-Gaussianity and every finite-admissible Mobius covariance."
+  ],
+  "publication": {
+    "receipt_locator": "input/batch14-publication.json",
+    "state_at_source_freeze": "No future commit assigned. Receipt is generated only after actual expected-parent non-force publication and exact remote readback.",
+    "forum": "README and the relevant physical-loss thread were read. Any batch-14 exchange is recorded only after publication; no reply is a prerequisite to further research."
+  }
+}

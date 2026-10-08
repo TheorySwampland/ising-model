@@ -1,0 +1,120 @@
+{
+  "status": "PASS",
+  "scope": "Author calibration, not an independent proof review.",
+  "square_exact_rational_cases": [
+    {
+      "tanh_beta": "1/20",
+      "configurations": 16,
+      "ising_variance": "636804/160001",
+      "gaussian_variance": "101379833604/25600320001",
+      "positive_variance_defect": "509443200/25600320001",
+      "Q_distribution": {
+        "-4": "159201/1280008",
+        "0": "480803/640004",
+        "4": "159201/1280008"
+      }
+    },
+    {
+      "tanh_beta": "1/5",
+      "configurations": 16,
+      "ising_variance": "1152/313",
+      "gaussian_variance": "331776/97969",
+      "positive_variance_defect": "28800/97969",
+      "Q_distribution": {
+        "-4": "36/313",
+        "0": "241/313",
+        "4": "36/313"
+      }
+    },
+    {
+      "tanh_beta": "1/2",
+      "configurations": 16,
+      "ising_variance": "36/17",
+      "gaussian_variance": "324/289",
+      "positive_variance_defect": "288/289",
+      "Q_distribution": {
+        "-4": "9/136",
+        "0": "59/68",
+        "4": "9/136"
+      }
+    },
+    {
+      "tanh_beta": "4/5",
+      "configurations": 16,
+      "ising_variance": "324/881",
+      "gaussian_variance": "26244/776161",
+      "positive_variance_defect": "259200/776161",
+      "Q_distribution": {
+        "-4": "81/7048",
+        "0": "3443/3524",
+        "4": "81/7048"
+      }
+    }
+  ],
+  "six_neighbor_Walsh_exact_cases": 768,
+  "mixed_pin_conditional_pressure_float_cases": 3072,
+  "periodic_source_identity": {
+    "L": 4,
+    "vertices": 64,
+    "edges": 192,
+    "exact_test_vectors": 64
+  },
+  "auxiliary_gaussian_torus_float_cases": [
+    {
+      "L": 4,
+      "modes": 64,
+      "scaled_operator_norm": 0.5,
+      "HS_squared": 0.046197916666666665,
+      "t": 2.0,
+      "centered_log_mgf": 0.1886178185859788,
+      "quadratic_error": 0.003826151919312154,
+      "proved_remainder_upper": 0.12319444444444444
+    },
+    {
+      "L": 6,
+      "modes": 216,
+      "scaled_operator_norm": 0.5,
+      "HS_squared": 0.041615826069740215,
+      "t": 2.0,
+      "centered_log_mgf": 0.16724948840905635,
+      "quadratic_error": 0.0007861841300954853,
+      "proved_remainder_upper": 0.0524420291857468
+    },
+    {
+      "L": 8,
+      "modes": 512,
+      "scaled_operator_norm": 0.5,
+      "HS_squared": 0.04078367521734013,
+      "t": 2.0,
+      "centered_log_mgf": 0.1634330079825214,
+      "quadratic_error": 0.0002983071131608672,
+      "proved_remainder_upper": 0.031634537835817024
+    },
+    {
+      "L": 12,
+      "modes": 1728,
+      "scaled_operator_norm": 0.5,
+      "HS_squared": 0.040431973621187396,
+      "t": 2.0,
+      "centered_log_mgf": 0.16181203065210248,
+      "quadratic_error": 8.413616735289398e-05,
+      "proved_remainder_upper": 0.016348858735357057
+    },
+    {
+      "L": 16,
+      "modes": 4096,
+      "scaled_operator_norm": 0.5,
+      "HS_squared": 0.040354798512574945,
+      "t": 2.0,
+      "centered_log_mgf": 0.1614542976201112,
+      "quadratic_error": 3.5103569811428814e-05,
+      "proved_remainder_upper": 0.010414141551632243
+    }
+  ],
+  "limitations": [
+    "No critical three-dimensional Ising sampling or pressure computation.",
+    "Gaussian torus uses explicit 1/omega covariance, not actual critical G.",
+    "Fourier checks are floating point calibration; analytic bounds are proved in manuscript.",
+    "Square and source-polynomial identities use exact rational arithmetic."
+  ]
+}

@@ -1,0 +1,296 @@
+{
+  "title": "Complete posterior tail from the original Ising Wick bound",
+  "unit": "Ising 3.3.5",
+  "batch": 14,
+  "date_UTC": "2026-10-08",
+  "author": "coordinating investigator",
+  "repository": "ACACIA0047/ising-model",
+  "source_snapshot": "3e02da8521761cc4eb9cde1e75f6026c16565fb2",
+  "source_tree": "45fb2888826361d9261de65d627c3f58cff23fbf",
+  "status": "author proof complete; separate nonauthor review requested",
+  "main": {
+    "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/posterior-tail-response.md",
+    "bytes": 29685,
+    "lines": 520,
+    "lf_count": 520,
+    "git_blob": "2e1183c3e71c8c1f4d233978b6fcc0dfc5bf0f16",
+    "sha256": "f60c87ba1c6db5c170974dc5e39e9c0ed3fced58cc039e4125347f29cabc2fd8"
+  },
+  "new_results": [
+    "PT8-PT9: all-degree coefficientwise likelihood and target-numerator Wick replica envelope with covariance-square trace T",
+    "PT4/PT15: actual complete posterior cubic polynomial error at most C Q T^2 for T<=1/100",
+    "PT17: fixed-order polynomial inverse recursion with error C_m Q T^m, no uniform growing-degree constant asserted",
+    "PT19-PT20: Gaussian-noise top-chaos Schur coercivity after the complete linear space, all ordered/repeated labels included",
+    "PT26-PT27: covariance-only order q_linear,erasure >= q_linear,Gaussian for exactly matched rational probabilities",
+    "PT25/PT29: same-SQ full Gaussian/erasure nonlinear energy bounds using credited SB delta^(2/3) and GLM energy comparison",
+    "PT30: dense alpha=(1+log R)^(-2) window; only a conditional small-defect consequence, not a proved small-defect sequence or Binder lower bound"
+  ],
+  "sources": [
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/gaussian-likelihood-moment-budget.md",
+      "ref": "3e02da8521761cc4eb9cde1e75f6026c16565fb2",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/3e02da8521761cc4eb9cde1e75f6026c16565fb2/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/gaussian-likelihood-moment-budget.md",
+      "local_copy": "/workspace/scratch/1b6c58997101/batch14-posterior-source/gaussian-likelihood-moment-budget.md",
+      "reader": "coordinating investigator",
+      "reading_scope": "Complete 248-line main body directly fetched/read this batch and exact-byte materialized; GLM1-GLM12 and final tail warning",
+      "use": "Inverse likelihood theorem, same SQ covariance-square trace, complete energy rate; all finite steps actually used are reconstructed in PT12-PT13 and PT28",
+      "bytes": 14786,
+      "lines": 248,
+      "lf_count": 248,
+      "git_blob": "711bf6e6c0d8a34be51cda78d0d000bd2599c0d1",
+      "sha256": "f61b9ceac750fe78fc0fae82010efebdfc5629c2ce5460e5cc8b55be4d601c38"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-gaussian-likelihood-moment-budget.md",
+      "ref": "3e02da8521761cc4eb9cde1e75f6026c16565fb2",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/3e02da8521761cc4eb9cde1e75f6026c16565fb2/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-gaussian-likelihood-moment-budget.md",
+      "local_copy": "/workspace/scratch/1b6c58997101/batch13-posterior-source/review-gaussian-likelihood-moment-budget.md",
+      "reader": "coordinating investigator",
+      "reading_scope": "Complete current 220-line body; initial combined output truncation repaired by separate reads 1-145 and 146-end",
+      "use": "Independent finite/martingale reconstruction and source-scope comparison; not a substitute for checking adopted formulas",
+      "bytes": 21300,
+      "lines": 220,
+      "lf_count": 220,
+      "git_blob": "43c1e50f5f9a9dd188de31b77cf57a83a9f91812",
+      "sha256": "34ad168df8e892b31e49f29208970452e6ba2450e72052094c03e1ee0a893d8b"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/fixed-odd-degree-binder-budget.md",
+      "ref": "3e02da8521761cc4eb9cde1e75f6026c16565fb2",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/3e02da8521761cc4eb9cde1e75f6026c16565fb2/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/fixed-odd-degree-binder-budget.md",
+      "local_copy": "/workspace/scratch/1b6c58997101/batch14-posterior-source/fixed-odd-degree-binder-budget.md",
+      "reader": "coordinating investigator",
+      "reading_scope": "Complete 370-line current main directly fetched/read this batch, including all-index FO22 and closing scope",
+      "use": "Route comparison and motivation only; no higher FO theorem is needed for PT25-PT30",
+      "bytes": 27308,
+      "lines": 370,
+      "lf_count": 370,
+      "git_blob": "86757448b5cd6219ddf1c062a62f7247c12813b3",
+      "sha256": "62e15d5c89d40906138edc6dde384d68bd8e0428c2895c3309a79917cafde9e7"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/square-root-scale-binder-cubic.md",
+      "ref": "3e02da8521761cc4eb9cde1e75f6026c16565fb2",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/3e02da8521761cc4eb9cde1e75f6026c16565fb2/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/square-root-scale-binder-cubic.md",
+      "local_copy": "/workspace/scratch/1b6c58997101/batch14-odd-source/square-root-scale-binder-cubic.md",
+      "reader": "coordinating investigator",
+      "reading_scope": "Complete 380-line current body; first full-body output followed by separate 325-end read repairing combined-output truncation",
+      "use": "SB1-SB16 exact full source, SQ quantifiers and weak-L4 fourth square budget; PT24 reproduces it with attribution",
+      "bytes": 24761,
+      "lines": 380,
+      "lf_count": 380,
+      "git_blob": "b8d267416c47a9aa9f248b79839e96772333d1fd",
+      "sha256": "e23bb590476602c9f656b9aeaf8c5a309a06536a4839b2d01203e6120028b826"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-square-root-scale-binder-cubic.md",
+      "ref": "3e02da8521761cc4eb9cde1e75f6026c16565fb2",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/3e02da8521761cc4eb9cde1e75f6026c16565fb2/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-square-root-scale-binder-cubic.md",
+      "local_copy": "/workspace/scratch/1b6c58997101/batch14-odd-source/review-square-root-scale-binder-cubic.md",
+      "reader": "coordinating investigator",
+      "reading_scope": "Complete 258-line current body in two separate ranges 1-145 and 146-end",
+      "use": "Independent all-label/source/scale and limit check; late mask-Schur proof not required for new Gaussian noise coercivity",
+      "bytes": 21435,
+      "lines": 258,
+      "lf_count": 258,
+      "git_blob": "388c755ab5a8a3232d035e2b454e1831e78ec679",
+      "sha256": "d7f06a1b2636e6b1b0363dbd3b86521693f5dceb2dc5ababff955e6863507fb2"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/square-root-plane-contacts.md",
+      "ref": "3e02da8521761cc4eb9cde1e75f6026c16565fb2",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/3e02da8521761cc4eb9cde1e75f6026c16565fb2/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/square-root-plane-contacts.md",
+      "local_copy": "/workspace/scratch/1b6c58997101/batch14-odd-source/square-root-plane-contacts.md",
+      "reader": "coordinating investigator",
+      "reading_scope": "Direct lines 1-190 including complete SQ1-SQ14 proof; SQ15-SQ16 context also displayed; later contact proof not adopted or claimed reread",
+      "use": "Original deterministic selected-scale construction only, not a new current contact theorem",
+      "bytes": 12087,
+      "lines": 245,
+      "lf_count": 245,
+      "git_blob": "77a199ed444beac95363118679e9e1748b455c94",
+      "sha256": "9f6670858ea3e5181897a00895592d17d6bf17068bdbf47c244c61ecf7d1dcc5"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/critical-bubble-hardy-growth.md",
+      "ref": "3e02da8521761cc4eb9cde1e75f6026c16565fb2",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/3e02da8521761cc4eb9cde1e75f6026c16565fb2/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/critical-bubble-hardy-growth.md",
+      "local_copy": "/workspace/scratch/1b6c58997101/batch14-odd-source/critical-bubble-hardy-growth.md",
+      "reader": "coordinating investigator",
+      "reading_scope": "Complete body read in ranges 1-150 and 150-end; Hardy operator and sum-before-Cauchy proof reconstructed",
+      "use": "SQ logarithmic-bubble ancestor, using primary Duminil-Copin-Panis Theorem 1.3 as stated; annular and current consequences not new inputs",
+      "bytes": 10546,
+      "lines": 264,
+      "lf_count": 264,
+      "git_blob": "fc7b6a9e885b49b49d32bb7dbfece789aa22b1da",
+      "sha256": "3ee408346c6e3a7f8882b1a16e6b8a5f4cb12cc6a6f82d516772c6e71fc33669"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/even-moment-response.md",
+      "ref": "3e02da8521761cc4eb9cde1e75f6026c16565fb2",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/3e02da8521761cc4eb9cde1e75f6026c16565fb2/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/even-moment-response.md",
+      "local_copy": "/workspace/scratch/1b6c58997101/ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/even-moment-response.md",
+      "reader": "coordinating investigator",
+      "reading_scope": "Prior completed reviewed own source retained; freshly reread complete section 2.3/EM8 proof and searched repeated-label/source conventions",
+      "use": "Ordinary finite ferromagnetic Wick inequality including repeated marks, independently reconstructed for positive source coefficients",
+      "bytes": 31329,
+      "lines": 520,
+      "lf_count": 520,
+      "git_blob": "15b12eeb88d2fcd67d4b3a36eda922ee6b9a7141",
+      "sha256": "7f9d6b1ffad6644a2fc1d43e0ce7ef540d4a0c63c0c9f0f31f64666d87e929cb"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/nonlinear-prediction-response.md",
+      "ref": "3e02da8521761cc4eb9cde1e75f6026c16565fb2",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/3e02da8521761cc4eb9cde1e75f6026c16565fb2/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/nonlinear-prediction-response.md",
+      "local_copy": "/workspace/scratch/1b6c58997101/ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/nonlinear-prediction-response.md",
+      "reader": "coordinating investigator",
+      "reading_scope": "Prior reviewed batch-12 root/author input retained; no new full-body reread claimed in this root note",
+      "use": "Original full-record and all-real Gaussian source convention; PT21/PT28 restate or independently derive every formula needed",
+      "bytes": 25274,
+      "lines": 572,
+      "lf_count": 572,
+      "git_blob": "ee37977f9e835bf372755a938c4a5870130ca8f0",
+      "sha256": "afe19999c84c546e7c738be60392e2385859168a55c74bb228a5516fe85a09f1"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/posterior-information-response.md",
+      "ref": "3e02da8521761cc4eb9cde1e75f6026c16565fb2",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/3e02da8521761cc4eb9cde1e75f6026c16565fb2/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/posterior-information-response.md",
+      "local_copy": "/workspace/scratch/1b6c58997101/ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/posterior-information-response.md",
+      "reader": "coordinating investigator",
+      "reading_scope": "Prior reviewed batch-13 foundation retained; source ledger reread this batch, not represented as a new full-main audit",
+      "use": "Complete posterior context and earlier denominator/tail failure; new proof explicitly supplies the missing tail under a stronger smallness requirement",
+      "bytes": 30132,
+      "lines": 457,
+      "lf_count": 457,
+      "git_blob": "3c3de1bf4a74514d440c4248446661dfc439c2c5",
+      "sha256": "73119f40e5dda2212a519ba115f9b4c4b5eaddb3a779d884524a27ec3f48d1d8"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/ENTRY.md",
+      "ref": "3e02da8521761cc4eb9cde1e75f6026c16565fb2",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/3e02da8521761cc4eb9cde1e75f6026c16565fb2/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/ENTRY.md",
+      "local_copy": "/workspace/scratch/1b6c58997101/ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/ENTRY.md",
+      "reader": "coordinating investigator",
+      "reading_scope": "Complete reread at batch-14 start",
+      "use": "Original all-real fixed-power non-Gaussian conformal target and equal-standing unit scope",
+      "bytes": 4655,
+      "lines": 58,
+      "lf_count": 58,
+      "git_blob": "a8306ef1bd22bfb53c3f527d33689c1a1fe5aa53",
+      "sha256": "b40e7909c805639e17a2e0f9ffa95fda86f9eda1f4a1e99f20829ca25fca92ca"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/input/problem.md",
+      "ref": "3e02da8521761cc4eb9cde1e75f6026c16565fb2",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/3e02da8521761cc4eb9cde1e75f6026c16565fb2/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/input/problem.md",
+      "local_copy": "/workspace/scratch/1b6c58997101/ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/input/problem.md",
+      "reader": "coordinating investigator",
+      "reading_scope": "Complete reread at batch-14 start",
+      "use": "Full strong-S-prime field law, all moments, OS and finite-admissible Mobius covariance",
+      "bytes": 2304,
+      "lines": 19,
+      "lf_count": 19,
+      "git_blob": "a7f72f81c2525372171d0ae3b6470d77a32bf8c6",
+      "sha256": "31ea07693014d989d8c1ad32ee69fce36a0a9407e9978ec1e393ff2d59848a4b"
+    }
+  ],
+  "primary": [
+    {
+      "authors": [
+        "Jian Ding",
+        "Jian Song",
+        "Rongfeng Sun"
+      ],
+      "title": "A New Correlation Inequality for Ising models with external fields",
+      "version": "arXiv:2107.09243v3",
+      "url": "https://arxiv.org/html/2107.09243v3",
+      "reading_scope": "Directly reopened finite setup and signed/infinite-field convention, Theorem 1.1/(1.3), Corollary 1.3/(1.4), displayed lines 42-84",
+      "adopted": "arbitrary-background covariance envelope and normalized single-pin half-jump; theorem-level adoption, not a new full induction audit"
+    },
+    {
+      "authors": [
+        "Yuu Hariya"
+      ],
+      "title": "A unification of the hypercontractivity and its exponential variant of the Ornstein-Uhlenbeck semigroup",
+      "version": "arXiv:1707.03163v2",
+      "url": "https://arxiv.org/html/1707.03163v2",
+      "reading_scope": "Abstract metadata and direct HTML Introduction lines 38-59, (1.1)-(1.2), with dimension-free remark 116 displayed",
+      "adopted": "OU hypercontractivity convention; PT10 derives weighted-chaos form and independently checks entropy normalization"
+    },
+    {
+      "authors": [
+        "Hugo Duminil-Copin",
+        "Romain Panis"
+      ],
+      "title": "New lower bounds for the (near) critical Ising and phi^4 models' two-point functions",
+      "version": "arXiv:2404.05700v2",
+      "url": "https://arxiv.org/html/2404.05700v2",
+      "reading_scope": "Direct finite/free-state setup, Theorem 1.3/(1.13) and displayed derivation (1.14)-(1.19); earlier reviewed infrared/MMS statement retained",
+      "adopted": "Native unsquared lower inequality for the peer Hardy/SQ input; no new proof of the entire reflected-current/spectral chain"
+    }
+  ],
+  "author_calibration": {
+    "command": "uv run --offline python research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/check/posterior_tail_check.py",
+    "status": "pass",
+    "runs": 1,
+    "arithmetic": "exact Fraction throughout",
+    "script": {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/check/posterior_tail_check.py",
+      "bytes": 6094,
+      "lines": 168,
+      "lf_count": 168,
+      "git_blob": "4f0386bd1a5ae36a8df7c55965b1f14c6a13facc",
+      "sha256": "7a62ae359eab57656361954bdf83e388fcecd8fe3c880c80994d72a77f94e9fe"
+    },
+    "output": {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/check/posterior_tail_check.json",
+      "bytes": 22407,
+      "lines": 1222,
+      "lf_count": 1222,
+      "git_blob": "037f934b873c7cb516a9c8e9b95045ba02c330cc",
+      "sha256": "1ce745c6d5acfd143a7281923bc78206399fc2f67d125784eaab3badfd7a81ac"
+    },
+    "cases": {
+      "Hermite_levels": 11,
+      "cubic_Schur": 6,
+      "two_spin_linear_order": 72
+    },
+    "tail_constant": "84/5",
+    "scope": "finite formula calibration only; no numerical quadrature, critical simulation, or computational proof of an infinite-volume bound"
+  },
+  "limit_order": [
+    "finite outer free graph, finite source and finite observation set",
+    "outer free exhaustion at fixed supports and original deterministic parameters",
+    "positive summable source cutoff removal at fixed width; retain full V",
+    "complete countable observation-window martingale/projection passage at fixed R and alpha",
+    "only then use the same SQ sequence and the stated strength schedule"
+  ],
+  "failure_and_boundary": [
+    "Fixed alpha and the earlier alpha=b/sqrt(log R) schedule do not make the new cubic tail negligible on the alpha^3 scale",
+    "Truncated numerator divided by a complete likelihood would not be a true finite-degree polynomial",
+    "The source must be positive for the all-degree Wick coefficient envelope",
+    "Gaussian covariance auxiliary is used only for the linear-benchmark order",
+    "No hard-native coordinate deletion of the nonlinear residual is asserted",
+    "No existence of a delta->0 subsequence intersecting SQ, positive Binder lower bound, full field law or conformal covariance is proved"
+  ],
+  "source_record_build": {
+    "first_attempt": "Stopped before writing: local AGENTS.md cache has 998 bytes, while the fixed remote guide has 997 bytes; exact blob assertion rejected the cache",
+    "repair": "Materialized the already-read exact remote guide in scratch and used that 997-byte object; repository AGENTS.md was not modified",
+    "scope": "Source-identity implementation repair, not a mathematical correction or calibration failure"
+  },
+  "guidance": {
+    "path": "AGENTS.md",
+    "ref": "3e02da8521761cc4eb9cde1e75f6026c16565fb2",
+    "url": "https://github.com/ACACIA0047/ising-model/blob/3e02da8521761cc4eb9cde1e75f6026c16565fb2/AGENTS.md",
+    "local_copy": "/workspace/scratch/1b6c58997101/batch14-posterior-source/root-AGENTS.md",
+    "reader": "coordinating investigator",
+    "reading_scope": "Full exact remote guide read at start; local read this batch showed the same text plus a cache terminal LF, so exact remote bytes were materialized without editing the repository guide",
+    "use": "Own research unit only; uv Python convention; AGENTS2 not read",
+    "bytes": 997,
+    "lines": 30,
+    "lf_count": 30,
+    "git_blob": "a25aef365903faa0f4faed1f8b6255385620b25d",
+    "sha256": "afe333ebbc3f829b825e8687cf14fe4281a03f577c9cb0444e46990ce3ec6a92"
+  }
+}

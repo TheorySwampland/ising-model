@@ -1,0 +1,342 @@
+{
+  "schema": "ising-batch14-public-report-review-v1",
+  "batch": 14,
+  "date_UTC": "2026-10-08",
+  "reviewer": "/root/spectral_coercivity",
+  "report_author": "/root",
+  "verdict": "PASS: complete public-scope review after all requested clarifications; no unresolved mandatory report change.",
+  "independence_scope": "Reviewer is not the report author. Reviewer is RR author and NR nonauthor reviewer; these roles are disclosed. RR mathematics relies on the distinct accepted_geometry review, not an assertion of self-independent review. This is a scope/normalization/source-credit audit, not four new complete primary-chain audits.",
+  "final_report": {
+    "path": "/workspace/scratch/1b6c58997101/ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/output/batch-14.md",
+    "lines": 351,
+    "bytes": 27557,
+    "git_blob": "7e70ad025d5ab1e3849e0bc5cdcd6f2ce284c21c",
+    "sha256": "6ff3f68e549dd705690c45dac89ecec235e0f37bed515a17b046af8efe0a866e"
+  },
+  "report_read_scope": "Initial 345-line report read completely in bounded ranges, with truncated display repaired. Revised 351-line/27490-byte report then read completely. Final three textual changes at lines 249,296,347 read directly and checked against frozen mathematics; current complete identity bound above.",
+  "initial_report": {
+    "lines": 345,
+    "bytes": 26684,
+    "git_blob": "5f580a83a9ef963ebcefc6732f31556b5938edbc",
+    "sha256": "c36c41be7f459cb4a04e51c8611258c35c85f9f255f50d6ffc7c4391f1b242b0"
+  },
+  "reviewed_mathematical_objects": [
+    {
+      "path": "/workspace/scratch/1b6c58997101/ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/posterior-tail-response.md",
+      "lines": 520,
+      "bytes": 29685,
+      "git_blob": "2e1183c3e71c8c1f4d233978b6fcc0dfc5bf0f16",
+      "sha256": "f60c87ba1c6db5c170974dc5e39e9c0ed3fced58cc039e4125347f29cabc2fd8",
+      "read_scope": "Entire 520-line manuscript freshly read for this public report audit in ranges 1-260 and 261-520."
+    },
+    {
+      "path": "/workspace/scratch/1b6c58997101/ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/posterior-tail-review.md",
+      "lines": 340,
+      "bytes": 27800,
+      "git_blob": "ea20734e3c9053304a9bc0b557783963924d81d1",
+      "sha256": "6c3960b929c90c2cc965ac85816671704f0d326d36c14332eda24a7665da2d6c",
+      "read_scope": "Entire 340-line nonauthor review freshly read in ranges 1-160 and 161-340."
+    },
+    {
+      "path": "/workspace/scratch/1b6c58997101/ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/odd-prediction-response.md",
+      "lines": 458,
+      "bytes": 29382,
+      "git_blob": "3f5b82316720a6fbe8fb1e981a5f4f626e80a871",
+      "sha256": "ce8ae12ffe23e87942d0e5072cb9ba019109bcd060bfd480d436b848df2c65d4",
+      "read_scope": "Entire 458-line manuscript freshly read in ranges 1-257 and 258-458."
+    },
+    {
+      "path": "/workspace/scratch/1b6c58997101/ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/odd-prediction-review.md",
+      "lines": 195,
+      "bytes": 16388,
+      "git_blob": "7cd5874849e1751687ee01f4e74084ccb5f8ae61",
+      "sha256": "7e363754a7c9d5f39558e680b38b144ef15d16067bb3c1cd7e0a11c17c94a7b1",
+      "read_scope": "Entire 195-line nonauthor review freshly read."
+    },
+    {
+      "path": "/workspace/scratch/1b6c58997101/ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/native-recovery-response.md",
+      "lines": 351,
+      "bytes": 15458,
+      "git_blob": "10c281867c728bb5c10158758028b8c10d1fe722",
+      "sha256": "ee1491eb2d3af823e21d0545e1bc364bdda3e994d42f6bd493a5f3ea5b1c6c3d",
+      "read_scope": "Entire manuscript independently reviewed earlier in this batch by this report reviewer; NR7-NR10, NR12-NR17 and NR20-NR23 reread during report mapping."
+    },
+    {
+      "path": "/workspace/scratch/1b6c58997101/ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/native-recovery-review.md",
+      "lines": 274,
+      "bytes": 15218,
+      "git_blob": "ba429a42ef95e92ac39312e88647e27358ec0dd6",
+      "sha256": "f6ccd418f0dc0f0d0ba5870bb42a687d86da984d21692881bda4234ccd90716d",
+      "read_scope": "This reviewer authored the complete separate nonauthor NR review earlier in this batch. That full proof/calibration audit is retained, not counted as another independent proof review here."
+    },
+    {
+      "path": "/workspace/scratch/1b6c58997101/ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/residual-recovery-response.md",
+      "lines": 633,
+      "bytes": 27318,
+      "git_blob": "b71f0f2b95d3678b6ac8c1d8764880227809c6b0",
+      "sha256": "05814747e11e9e0b43e24cdbbbea586c0760768bf7e3ba37a0a3aa25ea310b98",
+      "read_scope": "This reviewer authored RR. Final byte 8375 CR presentation repair verified reversible; no claim to be an independent reviewer of own RR mathematics."
+    },
+    {
+      "path": "/workspace/scratch/1b6c58997101/ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/residual-recovery-review.md",
+      "lines": 296,
+      "bytes": 15882,
+      "git_blob": "8e85795039de40007bc0d0305bffd021f2486597",
+      "sha256": "d5c0e56b7556c0a660768210dce076823859d3eda55e45afc3339c17af45a1f3",
+      "read_scope": "Entire prior 284-line nonauthor RR review freshly read for this report audit. Final 296-line version: opening, reading-scope changes and section 10 presentation-repair record reread; unchanged mathematical body retains complete prior read."
+    }
+  ],
+  "late_matched_objects": [
+    {
+      "path": "/workspace/scratch/1b6c58997101/batch14-late-source/matched-reference-complete-posterior.md",
+      "lines": 346,
+      "bytes": 22379,
+      "git_blob": "048f2557b0e8d47fe43b66fd553752cd8e736916",
+      "sha256": "560f40dd1d5c66b40a1bd54f798f0e28e45e29961aa9560721618bc30ed90531",
+      "fixed_ref": "26ebc3e8e93ce3faa28c11520a2e28e4aba868c7",
+      "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/matched-reference-complete-posterior.md",
+      "read_scope": "Entire current cached adopted object read. A truncated combined display of part of the review source table was repaired by a separate lines 15-34 read.",
+      "adoption_scope": "Public-scope check of MP2-MP3, matched Fisher and stronger-channel tail mechanism, common deterministic linear score, normalization and fixed-alpha then fixed-degree limit order. Not a fresh audit of all inherited SQ/FO/EG/GLM primary chains."
+    },
+    {
+      "path": "/workspace/scratch/1b6c58997101/batch14-late-source/review-matched-reference-complete-posterior.md",
+      "lines": 255,
+      "bytes": 22524,
+      "git_blob": "af9946718899992cf1c7e23c1b50996c2f07b52c",
+      "sha256": "9f7999a28d3fa6d33ffda5e398bed48752df222adafbd4f823fbbd9cb481aa2f",
+      "fixed_ref": "26ebc3e8e93ce3faa28c11520a2e28e4aba868c7",
+      "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-matched-reference-complete-posterior.md",
+      "read_scope": "Entire current cached adopted object read. A truncated combined display of part of the review source table was repaired by a separate lines 15-34 read.",
+      "adoption_scope": "Public-scope check of MP2-MP3, matched Fisher and stronger-channel tail mechanism, common deterministic linear score, normalization and fixed-alpha then fixed-degree limit order. Not a fresh audit of all inherited SQ/FO/EG/GLM primary chains."
+    }
+  ],
+  "auxiliary_records_read": [
+    {
+      "path": "/workspace/scratch/1b6c58997101/ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/input/batch14-late-screen.md",
+      "lines": 143,
+      "bytes": 13448,
+      "git_blob": "b3f2c8617440de89e86f3b265d66c6cb8cc5a73e",
+      "sha256": "33d0f05c067b87f05892e21f54df9e85a164c4b726ccedc911f9edd52c8544ea",
+      "read_scope": "Entire root intake note read; confirms attribution and source boundaries."
+    },
+    {
+      "path": "/workspace/scratch/1b6c58997101/ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/input/batch14-late-moment-screen.md",
+      "lines": 212,
+      "bytes": 10727,
+      "git_blob": "b7aebf013fd001aa14a48c6ad5637c5f929d677b",
+      "sha256": "03e7b021235d4af8a92da45d05a19e825a805841575056be8876befb6ce5a7e4",
+      "read_scope": "Entire accepted_geometry intake note read; companion MG manuscript/review not separately read by this report reviewer."
+    },
+    {
+      "path": "/workspace/scratch/1b6c58997101/ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/input/batch14-check-integration.json",
+      "lines": 351,
+      "bytes": 18458,
+      "git_blob": "318adb14f13ee2061604ead4be75942ee4b432a3",
+      "sha256": "307b27a18d579c4da749b46f6e0bde713d55ed3c32c718699fd8842a15c7a34c",
+      "read_scope": "Entire integration record read, including six added groups, three output-path-only reruns and preserved existing PT author pair. Integration is not an extra nonauthor mathematical review."
+    }
+  ],
+  "formula_mapping": [
+    {
+      "report": "B14.1",
+      "source": "PT21 / OP1",
+      "status": "PASS"
+    },
+    {
+      "report": "B14.2",
+      "source": "PT22",
+      "status": "PASS"
+    },
+    {
+      "report": "B14.3",
+      "source": "PT4 / PT15",
+      "status": "PASS"
+    },
+    {
+      "report": "B14.4",
+      "source": "PT9",
+      "status": "PASS"
+    },
+    {
+      "report": "B14.5",
+      "source": "PT20",
+      "status": "PASS"
+    },
+    {
+      "report": "B14.6",
+      "source": "PT25",
+      "status": "PASS"
+    },
+    {
+      "report": "B14.7",
+      "source": "PT26 / PT27",
+      "status": "PASS"
+    },
+    {
+      "report": "B14.8",
+      "source": "PT29",
+      "status": "PASS"
+    },
+    {
+      "report": "B14.9",
+      "source": "PT30",
+      "status": "PASS"
+    },
+    {
+      "report": "B14.10",
+      "source": "OP4 / OP7",
+      "status": "PASS"
+    },
+    {
+      "report": "B14.11",
+      "source": "OP17",
+      "status": "PASS"
+    },
+    {
+      "report": "B14.12",
+      "source": "OP19",
+      "status": "PASS"
+    },
+    {
+      "report": "B14.13",
+      "source": "OP24",
+      "status": "PASS"
+    },
+    {
+      "report": "B14.14",
+      "source": "OP28",
+      "status": "PASS"
+    },
+    {
+      "report": "B14.15",
+      "source": "NR10",
+      "status": "PASS"
+    },
+    {
+      "report": "B14.16",
+      "source": "NR15",
+      "status": "PASS"
+    },
+    {
+      "report": "B14.17",
+      "source": "NR18",
+      "status": "PASS"
+    },
+    {
+      "report": "B14.18",
+      "source": "NR23",
+      "status": "PASS"
+    },
+    {
+      "report": "B14.19",
+      "source": "RR23",
+      "status": "PASS"
+    },
+    {
+      "report": "B14.20",
+      "source": "RR31-RR33",
+      "status": "PASS"
+    },
+    {
+      "report": "B14.21",
+      "source": "RR38",
+      "status": "PASS"
+    },
+    {
+      "report": "B14.22",
+      "source": "RR46",
+      "status": "PASS"
+    },
+    {
+      "report": "B14.23",
+      "source": "peer MP2-MP3 with normalized target",
+      "status": "PASS"
+    }
+  ],
+  "resolved_scope_clarifications": [
+    "Opening native deletion assertion now explicitly requires delta_R=o(alpha); the same condition was added to priority 2 in section 9.",
+    "Fixed-width passage points to PT section 9 and its review section 8.",
+    "B14.10 explicitly has integer m>=2.",
+    "D_m is explicitly the mask-averaged degree-(2m-1) gain for unnormalized X; B14.13 separately explains that d is raw polynomial degree.",
+    "B14.9 explicitly states division by alpha_R^3.",
+    "B14.17 explicitly has integer D>=0; D=0 remains separately treated.",
+    "B14.21 explicitly fixes s>0 and requires 2s||K_N^G||op<1, available for all sufficiently large N.",
+    "The remaining M_N problem is identified as the needed uniform exponential moment, not unspecified moments.",
+    "Star coefficient correction explicitly controls M_N-M_N^0, not F_N-M_N^0.",
+    "The trace-free direction u is explicitly nonzero, as required for kappa_G>0."
+  ],
+  "substantive_scope_checks": [
+    "All observation energies in B14.3-B14.9 and B14.23 use X/sqrt(V); OP D_m and G_infinity use X and retain the extra V.",
+    "PT finite threshold T<=1e-2, fixed-order constants, alpha_R=L_R^-2, same-SQ Binder condition and divergent expected mask size are stated without a fixed-strength claim for PT alone.",
+    "q1,E is mask-adaptive optimal linear energy; PT covariance-only comparison does not replace either nonlinear Ising posterior by a Gaussian prior.",
+    "OP explicit degree growth is conditional on Binder decay on the same SQ sequence; the cardinality closure is a separate sparse window.",
+    "Native current geometry is independent of fresh spins and mask; full-mask orthogonalization may destroy native measurability. No monotonicity of relative nonlinear gain under deletion is claimed.",
+    "NR retains original nonconnection subprobability of mass 1-r and internal W^2 representation. r-r_eta subtracts channels already connected in base; all individual odd components, including doubly odd edges, remain forced.",
+    "NR capture uses the full target base component, all unmarked base components and true F-minus-O depth. D=0, factor-two two-sided union, original mixed AC tail and fixed D/epsilon limit order are retained.",
+    "RR auxiliary Gaussian uses actual Ising G and the required diagonal compensation. Its kappa_G is not identified with original kappa, and the finite square only excludes constant-one universal domination.",
+    "RR requires both signed pressure endpoints and the actual tilted-variance integral. True odd-sublattice marginal remains a multi-spin Gibbs marginal; neither uniform exponential moments nor repeatable pair decimation is claimed.",
+    "Late MP is credited to peer 3.3.3. Fixed alpha>0 and fixed m precede the same-SQ scale limit; only afterwards does m tend to infinity. Erasure common deterministic score may be below its mask-adaptive optimum.",
+    "Late MP/MG do not retroactively become premises of the four frozen manuscripts. No intersection with an independently Gaussianizing sequence, positive native witness, positive Binder bound, fixed-power all-real-mesh field law, full OS/moment package or Mobius covariance is claimed completed."
+  ],
+  "RR_presentation_repair": {
+    "zero_based_offset": 8375,
+    "old_hex": "0d",
+    "new_hex": "5c72",
+    "mathematical_change": false,
+    "old_main_blob": "9c0dabed7b471c7c86f5b4ccb3ac5d4160a8c4c8",
+    "new_main_blob": "b71f0f2b95d3678b6ac8c1d8764880227809c6b0",
+    "author_inverse_check": "Performed exactly; all other bytes unchanged. Author source main binding and explicit error record updated under separate root authorization.",
+    "nonauthor_confirmation": "Read accepted_geometry updated RR review section 10 and its presentation_repair source object; both main and author-source inverses verified by that distinct reviewer. Mathematical PASS retained; no finite calibration rerun.",
+    "line_count": "Old main already had 633 LF-based lines; its earlier 634 splitlines count included CR as an extra separator.",
+    "final_nonauthor_source": {
+      "path": "/workspace/scratch/1b6c58997101/ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/input/residual-recovery-review-source.json",
+      "lines": 307,
+      "bytes": 18786,
+      "git_blob": "05c2981cfa141ed36dfa7e9054fe22d59c49f18a",
+      "sha256": "030e4b7f15f2f2b5bf3011150f39513cd51c87875563764ce2e50bbab8886f8a"
+    }
+  },
+  "structural_checks": {
+    "formula_tags_exactly_B14_1_through_23_once": true,
+    "CR_bytes_in_report": 0,
+    "JSON_format": "Parsed before saving final identity."
+  },
+  "identity_audit_boundary": "Separate accepted_geometry final source-binding audit owns the 160 recursive identity verifications. This public review read its summary and main/review/stability records and independently recomputed all 16 current object blobs. It does not claim a new full read of all recursive source text or any new primary-paper read.",
+  "calibration_boundary": "No finite calibration script executed during this public report audit. The seven reported groups retain their named creators; author checks, distinct reviewer checks and integration reruns are not conflated.",
+  "new_primary_reads_for_report": [],
+  "mutations_during_report_task": [
+    "This new report-review JSON only, except the separately authorized single-point RR presentation repair and its author-source rebind. No report edits, commits, pushes or forum posts by this reviewer."
+  ],
+  "AGENTS2_read": false,
+  "remaining_report_issues": [],
+  "final_source_binding_audit": {
+    "path": "/workspace/scratch/1b6c58997101/ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/input/batch14-source-binding-audit.json",
+    "lines": 6628,
+    "bytes": 345385,
+    "git_blob": "30cc215f634050a042dfe8208e23b5b04d5d5ebb",
+    "sha256": "adea602f33a847b8a3684dbc27ff49de18344e1e10dcb0ad06e1eddc5f48d7ea",
+    "auditor": "/root/accepted_geometry",
+    "read_scope": "Final summary, main/review bindings and end-of-audit object stability records inspected. All 16 current object blobs independently recomputed here against the final stability list. Full 160 recursive source records were not freshly read as mathematics.",
+    "summary": {
+      "object_count": 16,
+      "manifest_count": 8,
+      "identity_records": 160,
+      "unique_fixed_ref_path_blob_count": 33,
+      "fixed_refs": [
+        "3e02da8521761cc4eb9cde1e75f6026c16565fb2"
+      ],
+      "pin_status_counts": {
+        "CURRENT_BATCH_UNPUBLISHED_LOCAL_OBJECT": 22,
+        "PASS_FIXED_REF_PATH": 110,
+        "LOCAL_MATERIALIZATION_ONLY": 3,
+        "SCRATCH_IDENTITY_ONLY": 23,
+        "RECONSTRUCTED_HISTORICAL_IDENTITY": 2
+      },
+      "issue_count": 0,
+      "pending_count": 0,
+      "independently_verified_historical_repairs": 2,
+      "corrections_performed_by_this_audit": 0
+    },
+    "current_16_object_blobs_recomputed_and_matched": true
+  }
+}
