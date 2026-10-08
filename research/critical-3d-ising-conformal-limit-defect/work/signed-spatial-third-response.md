@@ -4,6 +4,8 @@ Research date: 2026-10-08. A uniform spatial bound for the third energy cumulant
 
 Consequently the signed row covariance operator is Lipschitz in the sup norm of its coupling profile, and the actual homogeneous softened pressure is \(C^3\) through its one-sided endpoints. Both finite-width and actual finite-segment pressures converge in \(C^3\). Auxiliary couplings outside the critically dominated class are used only in finite volumes; no infinite enhanced-line Gibbs state or uniqueness theorem is assumed.
 
+The later [logarithmic third-response theorem](logarithmic-third-response.md#hölder-modulus-of-the-third-response) sharpens the anchored third-response and pressure third-derivative modulus to \(O(\delta^{1/3}\log(e/\delta)^{2/3})\). It gives uniform \(C^{3,\gamma}\) pressure bounds and convergence of both approximations for every \(0<\gamma<1/3\). The earlier estimates and proofs below remain valid.
+
 ## Row theorem
 
 Let \(\beta=\beta_c\), and consider a finite free cubic box with real couplings \(|\kappa_e|\le\beta\). The selected row consists of disjoint transverse bonds
