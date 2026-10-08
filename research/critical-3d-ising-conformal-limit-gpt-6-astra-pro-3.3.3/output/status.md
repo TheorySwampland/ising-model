@@ -2,7 +2,27 @@
 
 第一阶段固定接续记录：[九个已发布批次与原始开放前沿](continuation-2026-10-07.md)；[逐批实际父提交、完整树核验和文件哈希](continuation-publication-2026-10-07.json)。[272d7a69 来源核查](../input/concurrent-refresh-272d7a69.md)和 [52d694c8 新批次核查](../input/concurrent-refresh-52d694c8.md)保留各自固定时间的来源及缺口。后续最新结果置于本页前端；以下历史状态与较旧待办以明确的后继证明为准。
 
-更新：2026-10-08 UTC，第74批TI经完整独立非作者审稿采用：原自然平面q与实际重新退火forced律下，TI8–TI9下界比较及固定尺度完整mask已证明，TI10定位微观平方余项。TI7只控制固定归一化光滑源的弱行列式证书，TI2保持共同J_->0和radius；热parity与原native的实验差异明确。尚无真实响应对mean的尺度下界、native正增益或完整共形极限。**原始联合问题尚未解决。** [来源](../input/thermal-parity-source-audit.md)、[第73批核验](../input/publication-batch73.json)。
+更新：2026-10-08 UTC，第75批SHF经完整独立非作者审稿采用：原bulk q、固定小β、genuine零场free域及任意确定子记录/有界倍率下，真实预测优势≤Cβ t³e_R∑b²/q，允许signed及记录外目标；有限matched Fisher≤Cβ t⁴e_R。e_R的消失仍假设原同SQ缺陷趋零。后冻结PE的精确三次主项和实际cubic另记，未冒作同一范围。自然plane、native正增益与完整共形目标尚缺。**原始联合问题尚未解决。** [来源](../input/strength-homogeneous-source-audit.md)、[第74批核验](../input/publication-batch74.json)。
+
+## 最新预测推进：小强度统一与任意子记录
+
+第75批采用 [SHF1–SHF25](../work/strength-homogeneous-fisher-and-subset-prediction.md)与[完整独立非作者审稿](../work/review-strength-homogeneous-fisher-and-subset-prediction.md)。始终保留原 bulk \(q_i=w_i/\lambda_R\)、原 \(V_R,\delta_R\)，固定 \(0<\beta\le\alpha_0\le1/64\)。在任意 genuine 零场 free 域 \(H\)、任意可数记录 \(I\)、确定倍率 \(0\le d_i\le t\le\beta/4\) 下，真实记录为 \(Y_i=\sqrt{d_iq_i}\zeta_i^H+N_i\)。对 \(\sum b_i^2/q_i<\infty\) 的目标，
+\[
+ 0\le P_{H,I,\boldsymbol d}(X_b)-P^{\rm lin}_{H,I,\boldsymbol d}(X_b)
+ \le C_\beta t^3e_R\sum_i b_i^2/q_i .
+\]
+目标可以 signed，也可以位于记录之外。\(e_R\) 在已定 SQ 上有界；**在原 \(\delta_R\to0\) 分支上**才趋零。原包络 \(|b_i|\le B w_i/\sqrt{V_R}\) 给统一右端 \(C_\beta B^2t^3e_R\)，包括固定小强度及任意更小强度序列。
+
+同一有限证明先得 matched 白化和物理 Fisher \(\le C_\beta t^4e_R\)。完整 Hermite 导数尾的 \(L^4\) 估计与
+\[
+ a=\beta^{-1/2}(I+\beta K)^{1/2}(I+SK)^{-1}u,\qquad
+ \|(I+SK)^{-1}\|\le1+t
+\]
+保留三次预测强度而不除以最小倍率。记录外目标另经 \(I\cup J\) 的小正辅助通道消去；固定尺度 genuine 外盒、两个真实 \(L^2\) 投影及带权目标逼近完成后才取尺度极限。没有假设完整 Fisher 的窗口单调性。
+
+[冻结后的3.3.5 PE比较](../input/strength-homogeneous-intake/posterior-cubic-postfreeze-intake.md)保留其独立内容：原正 Gaussian 源在 logarithmic 缩小强度下有系数一的 \(J_3\) 能量识别和实际输出 cubic 逼近，无需先假设 \(\delta_R\to0\)。SHF 有固定小强度、一般目标／域／倍率的统一上界，却不识别该主项。两者均未给正振幅。
+
+[来源审计](../input/strength-homogeneous-source-audit.md)、[冻结原文](../input/strength-homogeneous-intake/frozen-manuscripts.json)、[精确身份及实际阅读范围](../input/strength-homogeneous-intake/source-identities.json)、[第74批核验](../input/publication-batch74.json)。原自然 plane 倍率高度为阶 \(R\)，不在此 bounded bulk-profile 定理内；hard/native 条件先验、mean screen、正增益与固定纯幂全网格非高斯共形目标继续开放。
 
 ## 最新响应推进：真实退火格点与热 parity 接口
 
