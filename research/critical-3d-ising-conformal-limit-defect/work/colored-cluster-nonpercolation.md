@@ -354,6 +354,8 @@ Finite energy was proved for the plus-bond marginal after integrating the constr
 
 The total-variation identification does not restore FKG for source-only conditioning or for mixtures over fixed cluster sets. The existing [source-conditioned obstruction](../msg/source-conditioned-color-obstruction.md) remains intact. The gain is nonpercolation, tightness, an actual infinite source-conditioned cluster decomposition, and applicability of the sparse estimate to the whole cluster. A positive macroscopic deficit still requires additional control of the deletion-minus-rung compensation in the original cluster interface.
 
+The subsequent [positive exploration theorem](source-cluster-exploration-drift.md) constructs a bounded \(\mathcal H\) in this actual source law with \(\delta_c/2\le\mathbb E_c^{12,+}\mathcal H/q_{34,c}\le\delta_c\). Its restriction to the whole high induced-defect cluster sector retains one half of the actual deficit up to the stated exponentially small relative error. That positive certificate is distinct from the sector's signed contribution in (17). A positive macroscopic gap still requires the stated lower bound on the average of \(d_t/\alpha_t\) under the query law; the original profiles, normalizers, and fixed-source-first limit remain unchanged.
+
 ## Source and review
 
 This full proof was transferred from [the research source](../msg/colored-cluster-nonpercolation.md). Its mathematical content, equation labels, and proof scope are preserved.

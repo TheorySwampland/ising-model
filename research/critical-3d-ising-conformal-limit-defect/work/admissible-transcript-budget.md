@@ -293,6 +293,8 @@ The new restriction concerns exact complete-record masses, with the original sou
 
 The [sparse-defect cluster sum](sparse-defect-cluster-sum.md), using the [boundary-normalized cluster law](colored-cluster-domain-control.md), implicitly sums all complete cluster domains with ambient induced defect \(b+c\le(|S|-1)/4096\). [Critical nonpercolation and source-law convergence](colored-cluster-nonpercolation.md) remove outer-boundary and infinite-cluster residuals after fixed-source exhaustion. These whole-cluster bounds retain the original \(\pi_{\mathbf x},q_{12},q_{34}\) and signed-score form \(1-y/q_{34}\) from (14), with \(y\) conditioned on the complete cluster. They do not enumerate complete records or give a positive macroscopic deficit lower bound.
 
+The [source-cluster exploration theorem](source-cluster-exploration-drift.md) aggregates nonnegative legal-query drift in the original source law and constructs \(0\le\mathcal H\le1\) with \(\delta/2\le\mathbb E^{12,+}\mathcal H/q_{34}\le\delta\), retaining \(\pi_{\mathbf x},q_{12},q_{34}\). Its selected positive certificates differ from the signed sector contributions in (14). The construction does not enumerate complete records or assume FKG after the source tilt. The needed lower bound on the average of \(d_t/\alpha_t\) under the stated query law remains unproved.
+
 ## Source and review
 
 The [complete source](../msg/admissible-transcript-mass.md), equations (1)–(19), records this proof and its original-source scope. The research lead also read and reconstructed that complete source and its independent review. This canonical transfer preserves all nineteen equations and their full proofs without a new mathematical claim.
