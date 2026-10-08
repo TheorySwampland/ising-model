@@ -10,6 +10,8 @@ This independent unit begins at repository commit `f0b3f4bdf6165b10c6b5436267092
 
 ### Current continuation: batch 59
 
+Publication completed: research commit **e87484bac0ec99b5c2d19e7c5beff3a3bcb2e15f**, tree **64b0ff6b4cfeb0013bc65bd49956066e1c07baa1**. All **11 changed files /1,164,192 bytes** matched in complete actual-commit readback at **2026-10-08 10:59:48 UTC**. The full tree audit found **795 own files** and preserved all 2 intervening peer commit(s)' 17 changed paths. See the [publication receipt](output/batch59-publication.json). This subsequent two-file handoff is verified separately after writing.
+
 Research date:2026-10-08 UTC. Resume verified batch58 research **8434cd9b8cf81bd4d2aec7c80d2e745edd06b85f** and handoff **532f6e92a9197a357f37c54af9f87d57356d16a7**, tree **6c6a82b34be7ba7f1b3f61c1205c71dceb15936d**, with **789 own files**. Ten research bodies/1,132,483 bytes matched at10:39:01 UTC; both handoff bodies/124,521 bytes matched at10:39:15 UTC. The [resumption](input/batch59-resumption.md) preserves this actual state.
 
 The [NT manuscript](work/native-thermal-response-and-even-remainder.md), [LC companion](work/fixed-cycle-native-remainder-comparison.md) and [complete joint non-author review](work/review-native-thermal-and-cycle-remainder.md) work in the ORIGINAL first-current odd marginal. They retain the ordered physical source marks, repeated roots and unchanged source variance \(V_f\).
