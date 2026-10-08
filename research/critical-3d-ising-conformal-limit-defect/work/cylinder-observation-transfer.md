@@ -6,6 +6,8 @@ The comparison uses Hamming transport, not a triangle inequality for relative en
 
 The later [quadratic cylinder transfer](quadratic-cylinder-transfer.md) preserves the linear boundary error while making the amplitude term quadratic. At amplitude separation at most \(1/n\), it permits every geometric radius cap \(n^\gamma\), \(\gamma<1\), and the concrete cap \(n/\log(en)\), with the same \(m_c(n)^{-1/4}\) cutoff. The actual observation radius remains limited by that magnetization modulus.
 
+For finite plane observations of the homogeneous canonical family, the subsequent [pinned-pattern transfer](pinned-pattern-line-transfer.md) supersedes that magnetization cutoff: it gives radius \(\lfloor n/\log(en)\rfloor\) and two-sided entropy \(O(1/\log(en))\) at amplitude separation at most \(1/n\). Its direct longitudinal comparison also proves polynomial fixed-strength affinity on every finite plane observation set. Positive complete-plane overlap and logarithmic complete-slab reverse entropy remain open.
+
 ## Local agreement and Hamming transport
 
 Let two zero-field nearest-neighbor Gibbs laws on the cubic lattice have couplings of magnitude at most \(\beta=\beta_c\), and suppose their specifications agree on a finite region \(U\), including every interaction that touches \(U\). One law may be a free-cylinder law, extended by independent spins outside the cylinder and zero couplings there. Let \(D\subset U\) be a finite observed spin set, with \(k=|D|\), and let \(P_D,Q_D\) be the two marginal laws.

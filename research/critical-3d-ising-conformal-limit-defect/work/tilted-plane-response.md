@@ -2,6 +2,8 @@
 
 Research date: 2026-10-08. This note proves a logarithmic Fisher bound for the **complete central physical plane**, uniformly over the admissible amplitude of a finite segment source. A mixed partition function also gives an exponential lower bound for the physical-plane affinity between any two admissible amplitudes. The exact mixed-partition identity is finite-width; its bound passes to the canonical complete-plane law. The subsequent [complete-slab theorem](tilted-slab-response.md) proves the corresponding uniform Fisher bound and extends the entropy window to arbitrary admissible baselines. The later [slab-affinity theorem](slab-affinity-response.md) also gives unrestricted quadratic logarithmic affinity control for a thicker slab. A stronger entropy window and positive entire-line overlap remain open.
 
+The later [homogeneous finite-observation theorem](pinned-pattern-line-transfer.md) transfers this finite-segment input to the actual homogeneous line laws on any finite plane set of \(k\) spins. It proves logarithmic Fisher and affinity bounds, an \(O(k\log(k+1)|t-s|^2)\) two-sided entropy bound, and a growing radius \(n/\log(en)\) without a magnetization cutoff. Positive complete-plane overlap and logarithmic complete-slab reverse entropy remain open.
+
 ## Setting
 
 Use the finite segment and folded rung notation of [the finite-amplitude theorem](finite-amplitude-slab-response.md). Explicitly, \(q_k=(0,1,k)\) and \(\alpha_{q_k}=\sigma_{q_k}\tau_{q_k}\) in the folded geometry. Write \(\beta=\beta_c\), \(K=K_{\rm IR}\), and
