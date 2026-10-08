@@ -1,5 +1,15 @@
 # Reproducible finite mathematical checks
 
+## Fifty-first batch: exact block factors and scalar message closure
+
+The [BT proof](../work/articulation-vacuum-cloud-comparison.md) and [complete non-author review](../work/review-articulation-vacuum-cloud-comparison.md) verify all15 BT displays. The checks retain original cells after deletion, account for disconnected cells and removed attachments, distinguish current from unnormalized spin partition factors, and use independent scalar child messages only where their edge families are disjoint.
+
+The root-component and whole-seed-cloud exposures are distinct. Both are reconstructed for the at-most-four-vertex local theorem; no K4 numerical output is used as evidence. The cycle input is the existing exact CF coupling. Ordered observer pairs, actual zero crossing counts, skipped seeds and the operator-norm comparison all retain their stated laws.
+
+The final canonical has three exact prose/scope replacements at3/191/215, with full forward/inverse equality and unchanged mathematical blocks. The edgeless case explicitly permits positive S with zero variances. The reviewer also caught a stray time in an earlier binding map; only root_raw_read.scope changed in the corrected actual map, and the previous object is preserved in the source record.
+
+The final review preserves its26198-byte141-LF prefix and adds the complete actual canonical/map binding. No new graph enumeration, driver replay or current-count truncation is part of this batch. See the [artifact report](batch51-artifact-report.json).
+
 ## Fiftieth batch: predictable budget and a simultaneous five-variable event
 
 The [JW proof](../work/joint-collision-mass-and-cost-window.md) and [complete non-author review](../work/review-joint-collision-mass-and-cost-window.md) check the pre-increment measurability of A_i, exclusion of its crossing step, zero increments, tower expectation, both conditional-mean versions, true edge-deleted residual kernels, and the atom-safe fixed-R passage. Three lower-failure budgets and three mean-controlled upper tails are removed from the SAME LQ event.

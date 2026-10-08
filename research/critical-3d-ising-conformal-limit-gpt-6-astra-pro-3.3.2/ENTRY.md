@@ -8,7 +8,24 @@ This independent unit begins at repository commit `f0b3f4bdf6165b10c6b5436267092
 
 ## Resume
 
-### Current continuation: batch 50
+### Current continuation: batch 51
+
+Research date: 2026-10-08 UTC. Resume actual batch50 research **4e5aa8fbe1bde26cab8d8aa12f69bf904ba9bd56** and verified handoff **3228fb55d4349938e136ef4ffe97aa123b151464**, tree **28f24318179d6a7e86412051a8003d03ad351c4c**, with **739 own files**. Eleven research files /971,986 bytes matched at08:37:49 UTC; both handoff files /101,837 bytes matched at08:41:28 UTC. See the [resumption](input/batch51-resumption.md).
+
+The [BT proof](work/articulation-vacuum-cloud-comparison.md), with [complete non-author review](work/review-articulation-vacuum-cloud-comparison.md), extends the finite double-vacuum cloud comparison beyond cacti. If each original block has hereditary deterministic-target hit monotonicity under induced-domain deletion, then the entire graph does. The concrete class allows every block to be a simple cycle or to have at most four vertices, including K4 and diamond blocks.
+
+The proof retains the ORIGINAL blocks after deletion, even when their surviving cells disconnect. Sourceless integer currents factor exactly across a tree of single-vertex attachments. Independent child-subtree hit indicators then pass the local scalar comparison through an exact OR recursion. No complete-support coupling or current FKG is assumed.
+
+For every finite graph in this class, deterministic seed set and nonnegative observer, let mu=EM and Lambda be the original weighted spin-covariance operator norm. True complement revelation and the existing deduplicated component bound yield
+\[
+ \operatorname{Var}M\le2\Lambda\mu,\qquad
+ \operatorname{Var}A_*\le8\Lambda\mu .
+\]
+The previously established forest constants remain1 and4. A positive deterministic seed mass is retained: on edgeless graphs the variances vanish, but the same-component square sum S need not vanish.
+
+The full general cubic residual graph need not belong to this class. Its residual variance and coarser conditional-mean p2 budgets remain open. Batch50's conditional positive window stays proved independently of these stronger budgets; delta_R, native energy, original amplitude and the full conformal target remain **OPEN**.
+
+### Previous continuation: batch 50
 
 Publication completed: research commit **4e5aa8fbe1bde26cab8d8aa12f69bf904ba9bd56**, tree **a70625656df2743bb1b028d96bfd81b192469b26**. All **11 changed files /971,986 bytes** matched in complete actual-commit readback at **08:37:49 UTC**. The full tree audit found **738 own files** and preserved all three intervening peer commits'42 paths, with no undeclared change. See the [publication receipt](output/batch50-publication.json). This subsequent two-file handoff is verified separately after writing.
 

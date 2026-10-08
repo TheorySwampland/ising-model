@@ -2,7 +2,41 @@
 
 This is an independent research unit for the [complete fixed-lattice target](input/problem.md), initialized on 2026-10-06. The original problem remains unresolved.
 
-## Latest research batch: a common collision mass, cost and conditional-mean window
+## Latest research batch: vacuum-cloud comparison across articulation vertices
+
+Batch51 publishes the [BT block-closure theorem](work/articulation-vacuum-cloud-comparison.md) and its [complete non-author review](work/review-articulation-vacuum-cloud-comparison.md). Consider two original free zero-field sourceless integer currents on a finite simple ferromagnetic graph. For deterministic seeds T, write p_H(x,T) for the probability that the complete positive-total-current component of x meets T, retaining isolated roots.
+
+The local hypothesis asks that for every pair of nested induced domains D subset D' in a block, every surviving root and every deterministic target,
+\[
+ p_{B[D]}(x,T\cap D)\le p_{B[D']}(x,T\cap D').
+\]
+If this property holds in every ORIGINAL block, it holds in the full graph. This is a scalar hit comparison, with hereditary quantifiers. It does not assert positive association or a coupling of complete block supports.
+
+Two integer-current graphs sharing just one vertex factor exactly: the restriction on either side can have only that vertex as a possible odd boundary, so parity forces it even. Factorial weights multiply and the normalized sourceless restrictions are independent. For an induced deletion, the proof keeps the same original block family B[D]. Even if a cell disconnects or its attachment disappears, peeling the old incidence forest gives the same product law. Shared isolated vertices contribute current partition one.
+
+Root that incidence tree at each surviving observer. Descendant branches supply independent Bernoulli hit indicators at the child attachments. Conditional on those indicators, the parent's hit probability is its actual block kernel evaluated on the selected attachment set. A child subtree cannot connect two different ports of the parent block, since that would create a cycle in the incidence tree. Coupling just these Bernoulli indicators by common uniforms and using the local hereditary inequality closes the recursion. Increasing the target in the same block enlarges the event directly and requires no FKG.
+
+The concrete local inputs are analytic. A seed-incident edge is handled by exposing the complete root component avoiding the target; a root-incident edge instead requires exposing the ENTIRE seed cloud. In each case the relevant partition-ratio derivative has the GKS sign. On at most four vertices, either there is one target and p=G^2, or every edge touches the root or a target. This proves the full local comparison without relying on HM's old numerical tests. A cycle of any length has the exact CF support representation and its deletion coupling.
+
+Consequently the theorem covers every graph whose blocks are simple cycles or have at most four vertices. It strictly extends cacti: K4 and diamond blocks are permitted despite overlapping cycles. It is not a theorem for all planar, series-parallel or cubic graphs.
+
+For cloud mass M=sum_(z in cloud)g_z, mu=EM and same-component square sum S, actual complete-component deletion gives
+\[
+ EM^2=S+\sum_xg_xE[1_{\{C_x\cap T\ne\varnothing\}}
+                       \mu_{H\setminus C_x}(T\setminus C_x)].
+\]
+The proved deterministic domain comparison bounds the second term by mu^2, so Var M<=S. The existing scalar three-visit estimate and deduplicated exploration give S<=2Lambda mu and E(M-A_*)^2<=S. The L2 triangle inequality, without assuming that A_* and M-A_* are orthogonal, yields
+\[
+ \operatorname{Var}M\le2\Lambda\mu,\qquad
+ \operatorname{Var}A_*\le8\Lambda\mu.
+\]
+On forests the earlier exact three-visit identity improves these constants to1 and4. These are variance statements; a large deterministic seed mass does not have its squared mean removed. In particular an edgeless graph can have positive S and deterministic M=A_*.
+
+The [source index](input/batch51-source-index.json) preserves the full raw, canonical map and review-prefix records. A reviewer-detected time-label error in an earlier loose map was corrected in that single metadata field; the old actual map and exact correction remain recorded. The three canonical prose/scope changes retain all15 mathematical displays.
+
+The original critical lattice is not assumed to admit this block decomposition after its actual stopping exploration. Replacing its residual graph by a selected cactus or treating sampled zero crossings as absent interactions would change the law. General conditional variance, the coarser stopping mean, positive native energy and the unconditioned collision amplitude remain open. The already proved batch50 conditional mass/cost/two-mean window remains valid without those p2 bounds.
+
+## Previous research batch: a common collision mass, cost and conditional-mean window
 
 Batch50 publishes [JW](work/joint-collision-mass-and-cost-window.md) and its [complete non-author review](work/review-joint-collision-mass-and-cost-window.md). For every fixed nonzero nonnegative Schwartz source, five actual random variables lie in the same susceptibility-scale window with a uniformly positive probability under the original four-source law conditioned on E4:
 \[

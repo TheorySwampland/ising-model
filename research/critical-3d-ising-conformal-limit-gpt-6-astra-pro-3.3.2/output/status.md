@@ -2,6 +2,16 @@
 
 Updated: 2026-10-08. Initial source snapshot: `f0b3f4bdf6165b10c6b543626709258e0f2dc13d`.
 
+## Fifty-first batch: finite cloud variance beyond cacti
+
+The [BT theorem](../work/articulation-vacuum-cloud-comparison.md) and [complete review](../work/review-articulation-vacuum-cloud-comparison.md) prove hereditary scalar vacuum hit comparison for trees of blocks having the corresponding local property. The concrete class consists of blocks which are cycles or have at most four vertices. K4 and diamond blocks are included.
+
+Original sourceless current factorization survives arbitrary deterministic vertex deletions of the fixed cell family. Exact independent subtree hit messages transmit the local comparison. Together with actual complement revelation and the existing two-visit bound this yields Var M<=2Lambda EM and Var A_*<=8Lambda EM; forests retain constants1 and4.
+
+The result does not show that the actual critical cubic stopping remainder belongs to this class. It also does not control the mean over the coarser stopping record, which remains a separate part of the original p2 budget. Batch50's positive conditional joint window has already been proved without that stronger budget.
+
+No original native-mass floor, critical energy event, positive unconditioned delta_R, pure-power field normalization, full scaling limit or Möbius covariance follows. The complete original target remains OPEN.
+
 ## Fiftieth batch: the conditional window is closed; the original amplitude is not
 
 [JW](../work/joint-collision-mass-and-cost-window.md), with its [complete review](../work/review-joint-collision-mass-and-cost-window.md), proves a common chi_R-scale window for original total mass M_f, total-odd mass O_f, deduplicated predictable cost A_*, and BOTH actual means E[M_f|alpha], E[M_f|alpha,T], with probability at least a fixed positive constant under Qhat_R. It holds for every sufficiently large real R and every fixed nonzero nonnegative Schwartz self-source.
