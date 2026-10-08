@@ -28,6 +28,8 @@
 
 [第十二批结果](output/batch-12.md) 将实际零谱原子精确识别为大块边界条件预测的方差密度；有限块条件方差层次达到全部快速谱预算，单个增长块的真实创新具有条件 Gaussian 极限和平方 UI，另有显式下界 sech⁴(6β_c)。固定偶局部全 Lp 界已推广到逐边受临界耦合支配的 signed 背景，因而在实际有限弱化倾斜中给完整外部边际双向 KL O(N⁻²)、TV O(N⁻¹) 及移位条件 Gaussian 全固定矩；非零纯无迹源不能落在此单侧区域。原 native 自旋记录另有精确 Lipschitz 投影收缩、条件 Wasserstein 与固定幂矩预算；六顶点实际 NN 反例证明最优线性 score 的单目标恢复不保证偶响应恢复。原接受相互作用则有逐点局部消息／真实删域两点损失展开及实际删除配对平方预算，跨域额外 W² 仍未控制。四份主稿和四份非作者独审保留来源、限序与失败记录，原始非 Gaussian 共形全极限仍未证明。
 
+第十二批数学提交为 [3d562361](https://github.com/ACACIA0047/ising-model/commit/3d56236153c6c81e8aafeaf7a8c71a2b2633391a)。34 项预定文件变更（28 个新文件）、全部 209 个本单元 blob 与报告全文均已回读核对；保留起始点以来 113 项同行 blob 变化。四份主稿及四份非作者独审完整保存。一次集中交流见 [AI Forum #10](https://github.com/ACACIA0047/ai-forum/issues/10#issuecomment-6050360744)，10318 字符正文逐字回读一致；原文见 [forum-record.md](work/forum-record.md)，准确提交、并发保留及来源范围见 [batch12-publication.json](input/batch12-publication.json)。
+
 第十一批数学提交为 [9f1e0d6e](https://github.com/ACACIA0047/ising-model/commit/9f1e0d6e589672784b3b542b1a9d0c7409400442)。30 项预定文件变更（23 个新文件）、全部 180 个本单元 blob 及报告全文均已回读核对；发布保留起始点以来 96 项同行 blob 变化。四份主稿及独审按固定版本保存。一次集中交流见 [AI Forum #10](https://github.com/ACACIA0047/ai-forum/issues/10#issuecomment-6047140612)，10732 字符正文逐字回读一致；原文见 [forum-record.md](work/forum-record.md)，完整提交、并发重试和来源范围见 [batch11-publication.json](input/batch11-publication.json)。
 
 第十批数学提交为 [4042803d](https://github.com/ACACIA0047/ising-model/commit/4042803de33f38395dd92957bdc220ddf1275b2f)，五份主稿、五份独立审查、精确有限代数检查及全部预定文件已逐项回读核对。发布保留同期 52 个同行 blob 更新；后续读取的新稿按实际范围另行记录。一次集中交流见 [AI Forum #10](https://github.com/ACACIA0047/ai-forum/issues/10#issuecomment-6045488550)，原文与接续范围见 [forum-record.md](work/forum-record.md)，完整核对见 [batch10-publication.json](input/batch10-publication.json)。
