@@ -1,0 +1,402 @@
+{
+  "schema": "ising-research-source-review-v1",
+  "created_utc": "2026-10-08T05:50:14.825225+00:00",
+  "reviewer": "/root/fusion14",
+  "main_author": "/root",
+  "verdict": "PASS for complete QT1–QT37 at the explicitly inherited same-SQ and finite DSS inputs; original target remains open.",
+  "reviewed_author_snapshot": {
+    "local_path": "/workspace/scratch/e8e2ee1b0925/fusion14_qt_reviewed_v1.md",
+    "bytes": 24214,
+    "LF": 374,
+    "sha256": "79a987113f69385d415e1429f2cf3e8f1be4fb0be5badd9f907be342e1a8e088",
+    "git_blob_sha1": "edeec517af62002f83b4e71ca8fd41cb6abe7e49"
+  },
+  "author_current_identity_at_ledger_creation": {
+    "local_path": "/workspace/scratch/e8e2ee1b0925/ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/sq-plane-trace-and-profile-height.md",
+    "bytes": 24214,
+    "LF": 374,
+    "sha256": "79a987113f69385d415e1429f2cf3e8f1be4fb0be5badd9f907be342e1a8e088",
+    "git_blob_sha1": "edeec517af62002f83b4e71ca8fd41cb6abe7e49"
+  },
+  "author_unchanged_since_review_snapshot": true,
+  "review_artifact": {
+    "local_path": "/workspace/scratch/e8e2ee1b0925/ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/review-sq-plane-trace-and-profile-height.md",
+    "bytes": 17048,
+    "LF": 300,
+    "sha256": "72b78ff807691d09dc9bc13ca5411107a6935e164021d05543e5e0475b837170",
+    "git_blob_sha1": "32c17b3fdb83243626c72199f1e124f67a4e4678"
+  },
+  "fixed_tree_metadata": {
+    "local_path": "/workspace/scratch/e8e2ee1b0925/batch14_metadata.json",
+    "bytes": 1414239,
+    "LF": 29364,
+    "sha256": "14e55c810a53f99f90f0e914f9a4a64728f5f9cb81b765e4cc715af542e9850e",
+    "git_blob_sha1": "a02e1bcc66f3a02046ec628b2c79ba6c56901535"
+  },
+  "fixed_remote_commit": "6e7c48b5a02105e248f7ca77c085e90682216006",
+  "fixed_remote_tree": "4b5a1f1e4a40e53cc5f52914f865fc4469513685",
+  "fixed_tree_truncated": false,
+  "binding_method": "Compute Git blob SHA1 from exact local bytes and compare independently against every adopted path in the complete pinned tree. Peer root14 caches already have one transport LF removed by root; no reviewer rewrite of any source.",
+  "read_root_identity_record": {
+    "local_path": "/workspace/scratch/e8e2ee1b0925/root14_source_identities.json",
+    "bytes": 3001,
+    "LF": 72,
+    "sha256": "087a22333e1184cd86b5d8e77aeed2b75aee4a067c1383c73be47bf28d49627c",
+    "git_blob_sha1": "4006f4a8d559eda93ebb624d5603593e77ff6527"
+  },
+  "sources": [
+    {
+      "local_path": "/workspace/scratch/e8e2ee1b0925/ising-model/AGENTS.md",
+      "bytes": 998,
+      "LF": 31,
+      "sha256": "800d88d9bd8e3b3763e1a6ab16c66efe6aec7b87a923f0382622a5b39a8b0f43",
+      "git_blob_sha1": "7420ad91d0284bae8b03d6ade14b414c04de92a6",
+      "repository_path": "AGENTS.md",
+      "read_ranges_inclusive": [
+        [
+          1,
+          31
+        ]
+      ],
+      "reading_role": "Repository instructions; fully read before work.",
+      "reading_caveat": "",
+      "remote_commit": "6e7c48b5a02105e248f7ca77c085e90682216006",
+      "remote_tree_blob": "a25aef365903faa0f4faed1f8b6255385620b25d",
+      "remote_url": "https://github.com/ACACIA0047/ising-model/blob/6e7c48b5a02105e248f7ca77c085e90682216006/AGENTS.md",
+      "exact_byte_match_to_fixed_tree": false,
+      "canonicalization": "Local cache contains exactly one additional terminal transport LF; no source file was edited.",
+      "canonical_bytes": 997,
+      "canonical_sha256": "afe333ebbc3f829b825e8687cf14fe4281a03f577c9cb0444e46990ce3ec6a92",
+      "canonical_git_blob_sha1": "a25aef365903faa0f4faed1f8b6255385620b25d"
+    },
+    {
+      "local_path": "/workspace/scratch/e8e2ee1b0925/ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/ENTRY.md",
+      "bytes": 6774,
+      "LF": 65,
+      "sha256": "22201e45c12780fb29daa1487270528fbca8e1c57d8217520ac0cb5d7381021e",
+      "git_blob_sha1": "0f35fc9390d8d8b1726fb61d99f9d8e812ab2505",
+      "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/ENTRY.md",
+      "read_ranges_inclusive": [
+        [
+          1,
+          65
+        ]
+      ],
+      "reading_role": "Own-unit continuation state; fully read.",
+      "reading_caveat": "",
+      "remote_commit": "6e7c48b5a02105e248f7ca77c085e90682216006",
+      "remote_tree_blob": "0f35fc9390d8d8b1726fb61d99f9d8e812ab2505",
+      "remote_url": "https://github.com/ACACIA0047/ising-model/blob/6e7c48b5a02105e248f7ca77c085e90682216006/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/ENTRY.md",
+      "exact_byte_match_to_fixed_tree": true
+    },
+    {
+      "local_path": "/workspace/scratch/e8e2ee1b0925/ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/input/problem.md",
+      "bytes": 2498,
+      "LF": 18,
+      "sha256": "4e4fdad365832edd608c6d980e585b3edfd988cb9ff686f8f71e085203d7dec8",
+      "git_blob_sha1": "05f5558eacac9fbf8c89bb1f9a1a89151d61dd6c",
+      "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/input/problem.md",
+      "read_ranges_inclusive": [
+        [
+          1,
+          18
+        ]
+      ],
+      "reading_role": "Complete original research target; fully read.",
+      "reading_caveat": "",
+      "remote_commit": "6e7c48b5a02105e248f7ca77c085e90682216006",
+      "remote_tree_blob": "05f5558eacac9fbf8c89bb1f9a1a89151d61dd6c",
+      "remote_url": "https://github.com/ACACIA0047/ising-model/blob/6e7c48b5a02105e248f7ca77c085e90682216006/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/input/problem.md",
+      "exact_byte_match_to_fixed_tree": true
+    },
+    {
+      "local_path": "/workspace/scratch/e8e2ee1b0925/ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/two-point-kernel.md",
+      "bytes": 23672,
+      "LF": 361,
+      "sha256": "b6f29a65cb68480463c98c32fda74b91a38da4e884b9788339d7e03624f2b73a",
+      "git_blob_sha1": "6664464961c1a768dc82634ccb0080502720060a",
+      "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/two-point-kernel.md",
+      "read_ranges_inclusive": [
+        [
+          1,
+          180
+        ]
+      ],
+      "reading_role": "Sections 1–3: all-direction absolute gradient, covariance equicontinuity, displacement measure, and same-field-law uniqueness.",
+      "reading_caveat": "Lines 181–361 not newly fully read in this review; no new whole ADC primary-proof audit is claimed.",
+      "remote_commit": "6e7c48b5a02105e248f7ca77c085e90682216006",
+      "remote_tree_blob": "6664464961c1a768dc82634ccb0080502720060a",
+      "remote_url": "https://github.com/ACACIA0047/ising-model/blob/6e7c48b5a02105e248f7ca77c085e90682216006/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/two-point-kernel.md",
+      "exact_byte_match_to_fixed_tree": true
+    },
+    {
+      "local_path": "/workspace/scratch/e8e2ee1b0925/ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/review-two-point-kernel.md",
+      "bytes": 17889,
+      "LF": 367,
+      "sha256": "d7959da7885afbae6eca0dceeed241c1c077a1d26ada880bd61b9f62314f57d4",
+      "git_blob_sha1": "828278428d2b005bc05286b1848fe1bba22a074d",
+      "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/review-two-point-kernel.md",
+      "read_ranges_inclusive": [
+        [
+          1,
+          200
+        ]
+      ],
+      "reading_role": "Sections 1–4 of the accepted gradient/covariance review; exact positive quadratic spectral factor and critical free-state passage.",
+      "reading_caveat": "The trailing four-point/contact and white-noise sections are outside this fresh reading.",
+      "remote_commit": "6e7c48b5a02105e248f7ca77c085e90682216006",
+      "remote_tree_blob": "828278428d2b005bc05286b1848fe1bba22a074d",
+      "remote_url": "https://github.com/ACACIA0047/ising-model/blob/6e7c48b5a02105e248f7ca77c085e90682216006/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/review-two-point-kernel.md",
+      "exact_byte_match_to_fixed_tree": true
+    },
+    {
+      "local_path": "/workspace/scratch/e8e2ee1b0925/ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/variance-field.md",
+      "bytes": 14967,
+      "LF": 202,
+      "sha256": "21631678c1ea4b46503df3ca5a8f7db103daa69f255872b11f55d9d1e4d8695c",
+      "git_blob_sha1": "2390ce7c41b30611eae0bbe5835820b6316b07d2",
+      "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/variance-field.md",
+      "read_ranges_inclusive": [
+        [
+          1,
+          202
+        ]
+      ],
+      "reading_role": "Complete author manuscript; variance normalization, Schwartz bounds, Hermite tightness, all mixed moments and precise remaining scope.",
+      "reading_caveat": "",
+      "remote_commit": "6e7c48b5a02105e248f7ca77c085e90682216006",
+      "remote_tree_blob": "2390ce7c41b30611eae0bbe5835820b6316b07d2",
+      "remote_url": "https://github.com/ACACIA0047/ising-model/blob/6e7c48b5a02105e248f7ca77c085e90682216006/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/variance-field.md",
+      "exact_byte_match_to_fixed_tree": true
+    },
+    {
+      "local_path": "/workspace/scratch/e8e2ee1b0925/ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/review-variance-field.md",
+      "bytes": 13572,
+      "LF": 303,
+      "sha256": "94cc809fdf8997a2985094f2a1b7138c59e2acda25372f3c2770bd6a49ef7c2b",
+      "git_blob_sha1": "5f960af6a32a09992a6dba72ed6e0525fe83f81f",
+      "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/review-variance-field.md",
+      "read_ranges_inclusive": [
+        [
+          1,
+          303
+        ]
+      ],
+      "reading_role": "Complete accepted independent review. An initially truncated aggregate output was supplemented by a full separate read.",
+      "reading_caveat": "",
+      "remote_commit": "6e7c48b5a02105e248f7ca77c085e90682216006",
+      "remote_tree_blob": "5f960af6a32a09992a6dba72ed6e0525fe83f81f",
+      "remote_url": "https://github.com/ACACIA0047/ising-model/blob/6e7c48b5a02105e248f7ca77c085e90682216006/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/review-variance-field.md",
+      "exact_byte_match_to_fixed_tree": true
+    },
+    {
+      "local_path": "/workspace/scratch/e8e2ee1b0925/ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/plane-susceptibility-lower-bound.md",
+      "bytes": 14829,
+      "LF": 263,
+      "sha256": "5cbedb6ae4c62f89fda8be03c879d188e972e21f2e887d3685e92721a3794a42",
+      "git_blob_sha1": "63955e94e48893c58da008df87c7ceb999bde8c8",
+      "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/plane-susceptibility-lower-bound.md",
+      "read_ranges_inclusive": [
+        [
+          1,
+          263
+        ]
+      ],
+      "reading_role": "Complete author manuscript; adopted for MMS/weighted H_n comparison and positive-patch Rayleigh mechanism.",
+      "reading_caveat": "The stronger all-scale DCP square-root bound is not needed in QT30 lower comparison; its primary proof was not newly audited.",
+      "remote_commit": "6e7c48b5a02105e248f7ca77c085e90682216006",
+      "remote_tree_blob": "63955e94e48893c58da008df87c7ceb999bde8c8",
+      "remote_url": "https://github.com/ACACIA0047/ising-model/blob/6e7c48b5a02105e248f7ca77c085e90682216006/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/plane-susceptibility-lower-bound.md",
+      "exact_byte_match_to_fixed_tree": true
+    },
+    {
+      "local_path": "/workspace/scratch/e8e2ee1b0925/ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/review-plane-susceptibility-lower-bound.md",
+      "bytes": 14967,
+      "LF": 165,
+      "sha256": "4490cd568930edb53f39d8b598558c083a1bde5bc67575bdbd302d43006dbe11",
+      "git_blob_sha1": "ab4b569907a70bdd6a5289711f7021d1bc99a57b",
+      "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/review-plane-susceptibility-lower-bound.md",
+      "read_ranges_inclusive": [
+        [
+          1,
+          140
+        ]
+      ],
+      "reading_role": "Accepted review through the structural plane/source comparison; fresh proof use is limited to H_n, shell and positive-patch estimates.",
+      "reading_caveat": "",
+      "remote_commit": "6e7c48b5a02105e248f7ca77c085e90682216006",
+      "remote_tree_blob": "ab4b569907a70bdd6a5289711f7021d1bc99a57b",
+      "remote_url": "https://github.com/ACACIA0047/ising-model/blob/6e7c48b5a02105e248f7ca77c085e90682216006/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/review-plane-susceptibility-lower-bound.md",
+      "exact_byte_match_to_fixed_tree": true
+    },
+    {
+      "local_path": "/workspace/scratch/e8e2ee1b0925/root14-plane-trace.md",
+      "bytes": 9448,
+      "LF": 225,
+      "sha256": "cff4c8e976e90f1eae5aaf528b5c28fd5fd96b1879c9ca985756b81221f148b3",
+      "git_blob_sha1": "85c4847484ba2473271f08ded4e16c8fd7ce9fbd",
+      "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/plane-trace.md",
+      "read_ranges_inclusive": [
+        [
+          1,
+          225
+        ]
+      ],
+      "reading_role": "Complete fixed-commit author manuscript; credited antecedent for the actual lattice trace method under the full-scale hypothesis (P).",
+      "reading_caveat": "Its all-scale power assumption and FGF normalization are not imported as hypotheses of QT.",
+      "remote_commit": "6e7c48b5a02105e248f7ca77c085e90682216006",
+      "remote_tree_blob": "85c4847484ba2473271f08ded4e16c8fd7ce9fbd",
+      "remote_url": "https://github.com/ACACIA0047/ising-model/blob/6e7c48b5a02105e248f7ca77c085e90682216006/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/plane-trace.md",
+      "exact_byte_match_to_fixed_tree": true
+    },
+    {
+      "local_path": "/workspace/scratch/e8e2ee1b0925/root14-review-plane-trace.md",
+      "bytes": 10869,
+      "LF": 247,
+      "sha256": "bbf1718d4063bb25569ea1c27cc98f050c152f3c5f4584db8e4baacf1f094cbd",
+      "git_blob_sha1": "ba4fbf27e7faa708c147262c0542ff0ee197e4e2",
+      "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/review-plane-trace.md",
+      "read_ranges_inclusive": [
+        [
+          1,
+          247
+        ]
+      ],
+      "reading_role": "Complete fixed-commit review; checked limit order, Hermite norm, signed-test and covariance-restriction issues.",
+      "reading_caveat": "No new full reading of the fractional-Gaussian-field primary paper is claimed.",
+      "remote_commit": "6e7c48b5a02105e248f7ca77c085e90682216006",
+      "remote_tree_blob": "ba4fbf27e7faa708c147262c0542ff0ee197e4e2",
+      "remote_url": "https://github.com/ACACIA0047/ising-model/blob/6e7c48b5a02105e248f7ca77c085e90682216006/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/review-plane-trace.md",
+      "exact_byte_match_to_fixed_tree": true
+    },
+    {
+      "local_path": "/workspace/scratch/e8e2ee1b0925/root13-GLM.md",
+      "bytes": 14786,
+      "LF": 248,
+      "sha256": "f61b9ceac750fe78fc0fae82010efebdfc5629c2ce5460e5cc8b55be4d601c38",
+      "git_blob_sha1": "711bf6e6c0d8a34be51cda78d0d000bd2599c0d1",
+      "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/gaussian-likelihood-moment-budget.md",
+      "read_ranges_inclusive": [
+        [
+          135,
+          248
+        ]
+      ],
+      "reading_role": "Exact same-SQ Gaussian normalization and kernel statement in section 5; adjacent scope sections actually read.",
+      "reading_caveat": "Original SQ/Hardy/bubble and likelihood-moment proofs are inherited through the accepted chain, not newly fully audited.",
+      "remote_commit": "6e7c48b5a02105e248f7ca77c085e90682216006",
+      "remote_tree_blob": "711bf6e6c0d8a34be51cda78d0d000bd2599c0d1",
+      "remote_url": "https://github.com/ACACIA0047/ising-model/blob/6e7c48b5a02105e248f7ca77c085e90682216006/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/gaussian-likelihood-moment-budget.md",
+      "exact_byte_match_to_fixed_tree": true
+    },
+    {
+      "local_path": "/workspace/scratch/e8e2ee1b0925/posterior13-SQ.md",
+      "bytes": 12087,
+      "LF": 245,
+      "sha256": "9f6670858ea3e5181897a00895592d17d6bf17068bdbf47c244c61ecf7d1dcc5",
+      "git_blob_sha1": "77a199ed444beac95363118679e9e1748b455c94",
+      "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/square-root-plane-contacts.md",
+      "read_ranges_inclusive": [
+        [
+          1,
+          158
+        ]
+      ],
+      "reading_role": "SQ1–SQ13: original selected radii, bounded/unbounded record alternatives, and past-scale 3/2 envelope.",
+      "reading_caveat": "The contact second-moment proof after line 158 was not newly read and is not used in QT.",
+      "remote_commit": "6e7c48b5a02105e248f7ca77c085e90682216006",
+      "remote_tree_blob": "77a199ed444beac95363118679e9e1748b455c94",
+      "remote_url": "https://github.com/ACACIA0047/ising-model/blob/6e7c48b5a02105e248f7ca77c085e90682216006/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/square-root-plane-contacts.md",
+      "exact_byte_match_to_fixed_tree": true
+    },
+    {
+      "local_path": "/workspace/scratch/e8e2ee1b0925/root14-lipschitz-target-complete-channel-comparison.md",
+      "bytes": 16160,
+      "LF": 206,
+      "sha256": "523b988ea24969bd93299eb713b2d7f9e6d1c1757e88c7d519752ab093e070df",
+      "git_blob_sha1": "860fa65dc68dd3a72c2737540f0aa1b5273bc170",
+      "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/lipschitz-target-complete-channel-comparison.md",
+      "read_ranges_inclusive": [
+        [
+          1,
+          206
+        ]
+      ],
+      "reading_role": "Complete author manuscript; Euclidean weighted Lipschitz envelope, DSS half-jump, binary single-channel formula, and exhaustive limits.",
+      "reading_caveat": "QT35 uses the all-finite-s one-channel upper bound, not a large-strength extension of LG complete comparison.",
+      "remote_commit": "6e7c48b5a02105e248f7ca77c085e90682216006",
+      "remote_tree_blob": "860fa65dc68dd3a72c2737540f0aa1b5273bc170",
+      "remote_url": "https://github.com/ACACIA0047/ising-model/blob/6e7c48b5a02105e248f7ca77c085e90682216006/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/lipschitz-target-complete-channel-comparison.md",
+      "exact_byte_match_to_fixed_tree": true
+    },
+    {
+      "local_path": "/workspace/scratch/e8e2ee1b0925/root14-bounded-profile-retained-smooth-sufficiency.md",
+      "bytes": 36852,
+      "LF": 560,
+      "sha256": "ab6f158385c95bd9e6f8692be9d184559f85d257b3c49122c436ef4414bdebc5",
+      "git_blob_sha1": "9fcae1b134e6f9bf5c06ff4175c6a43f19a1a633",
+      "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/bounded-profile-retained-smooth-sufficiency.md",
+      "read_ranges_inclusive": [
+        [
+          1,
+          136
+        ],
+        [
+          524,
+          560
+        ]
+      ],
+      "reading_role": "Exact RP1–RP12 model and strength ranges, original retained record, outer-limit/scope sections and RP45 profile-height statement.",
+      "reading_caveat": "Additional rg hits were inspected for navigation only. RP13–RP44 and their full FA/FO/CR/BL proof chain were not freshly completely audited by this reviewer. RP is an interface comparison, not a proof input for QT1–QT37.",
+      "remote_commit": "6e7c48b5a02105e248f7ca77c085e90682216006",
+      "remote_tree_blob": "9fcae1b134e6f9bf5c06ff4175c6a43f19a1a633",
+      "remote_url": "https://github.com/ACACIA0047/ising-model/blob/6e7c48b5a02105e248f7ca77c085e90682216006/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/bounded-profile-retained-smooth-sufficiency.md",
+      "exact_byte_match_to_fixed_tree": true
+    },
+    {
+      "local_path": "/workspace/scratch/e8e2ee1b0925/root14-review-bounded-profile-retained-smooth-sufficiency.md",
+      "bytes": 37861,
+      "LF": 325,
+      "sha256": "fc74e848797e98e79386a6d65063eef22f39385dada42efb169bac4c7b44f6fd",
+      "git_blob_sha1": "ee8dbb7048656d2b37671763e615dbd2e63946e1",
+      "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-bounded-profile-retained-smooth-sufficiency.md",
+      "read_ranges_inclusive": [
+        [
+          279,
+          325
+        ]
+      ],
+      "reading_role": "Accepted review sections 10–12: exact outer-limit logic, CP measurability range, RP45 and complete disposition.",
+      "reading_caveat": "Not a fresh full reading of this 325-line RP review; no duplicated full-source certification is asserted.",
+      "remote_commit": "6e7c48b5a02105e248f7ca77c085e90682216006",
+      "remote_tree_blob": "ee8dbb7048656d2b37671763e615dbd2e63946e1",
+      "remote_url": "https://github.com/ACACIA0047/ising-model/blob/6e7c48b5a02105e248f7ca77c085e90682216006/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-bounded-profile-retained-smooth-sufficiency.md",
+      "exact_byte_match_to_fixed_tree": true
+    }
+  ],
+  "fresh_primary": [
+    {
+      "title": "Ding–Song–Sun, A new correlation inequality for Ising models with external fields",
+      "url": "https://arxiv.org/html/2107.09243v3",
+      "web_ref": "turn275view0",
+      "read_range": "Rendered source lines 42–84: setup, Theorem 1.1/(1.3), Corollary 1.3/(1.4), Remarks 1.2, 1.4, 1.5.",
+      "role": "Verify arbitrary real background fields and common signed pins, including the admissible infinite new pin limit used for normalized half-jumps.",
+      "limits": "Targeted primary theorem/hypothesis reading; no claim to have reread the full theorem proof or whole paper.",
+      "retrieval_payload": {
+        "local_path": "/workspace/scratch/e8e2ee1b0925/fusion14_dss_qt_retrieval.json",
+        "bytes": 25236,
+        "LF": 9,
+        "sha256": "3f83f87ebe3eb99097291fad625dffa4fc4a83173709e26c800a1bde8f02be67",
+        "git_blob_sha1": "308a5d5db8fb9a5f99a77fe323230baf7367b2ec"
+      }
+    }
+  ],
+  "other_scope": [
+    "No AGENTS2.md contents were read. Its filename/blob metadata occur in the complete tree metadata, which is not a content read.",
+    "Other units were read-only. No prior author/review/navigation file was modified.",
+    "The separate even-source Harnack investigation is not an input to this trace review and will have its own bounded evidence record.",
+    "The review is analytical. No finite numerical check is offered as validation of a scale-uniform or infinite-state result."
+  ],
+  "review_clarification_utc": "2026-10-08T06:06:24.904936+00:00",
+  "review_clarification": "Section 2 spells out chi_(2^k R)<=C 2^(2k) chi_R before replacement by lambda_R, avoiding circular shorthand in the Gaussian-tail comparison. No verdict or reviewed-author scope changed."
+}

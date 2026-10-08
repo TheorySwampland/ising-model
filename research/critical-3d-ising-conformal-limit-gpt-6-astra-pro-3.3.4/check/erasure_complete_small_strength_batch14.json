@@ -1,0 +1,130 @@
+{
+  "status": "PASS",
+  "scope": "Finite algebra and likelihood/graph calibration only; no critical asymptotics or independent proof review.",
+  "arithmetic": "Fractions for Gibbs, projection, Walsh and Wick equalities; floats only for exponential inequalities.",
+  "cases": [
+    {
+      "name": "five-site nearest-neighbor path",
+      "spins": 5,
+      "observations": 4,
+      "mask_count": 16,
+      "posterior_atoms": 81,
+      "exact_walsh_gain_identities": 16,
+      "exact_cubic_cumulant_identities": 8,
+      "nonzero_cubic_coefficients": 0,
+      "nonzero_fifth_and_higher_coefficients": 0,
+      "annealed_complete_gain": {
+        "exact": "0",
+        "float": 0.0
+      },
+      "largest_mask_gain": {
+        "exact": "0",
+        "float": 0.0
+      },
+      "minimum_pin_density_ratio": 1.0,
+      "good_mask_count": 16,
+      "weighted_good_mask_partition": 1.0000005620354386,
+      "finite_polymer_exponential_upper": 1.000000562035591,
+      "simple_graphs_enumerated": 108,
+      "connected_tree_inequalities": 11,
+      "forced_factorial_checks": 16,
+      "gaussian_generating_coefficient_degrees": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "exact_wick_terms_including_repeated_indices": 495,
+      "ordinary_wick_domination_checks": 495,
+      "determinant_coefficients_exactly_match": true,
+      "rooted_coefficients_exactly_match": true
+    },
+    {
+      "name": "six-leaf cubic-lattice star",
+      "spins": 7,
+      "observations": 6,
+      "mask_count": 64,
+      "posterior_atoms": 729,
+      "exact_walsh_gain_identities": 64,
+      "exact_cubic_cumulant_identities": 160,
+      "nonzero_cubic_coefficients": 160,
+      "nonzero_fifth_and_higher_coefficients": 12,
+      "annealed_complete_gain": {
+        "exact": "35766917211616976713/2234831936618531250000000000000",
+        "float": 1.60042984107946e-11
+      },
+      "largest_mask_gain": {
+        "exact": "27808/1791153",
+        "float": 0.01552519522341196
+      },
+      "minimum_pin_density_ratio": 1.0,
+      "good_mask_count": 64,
+      "weighted_good_mask_partition": 1.0000017534400896,
+      "finite_polymer_exponential_upper": 1.0000017534411383,
+      "simple_graphs_enumerated": 40062,
+      "connected_tree_inequalities": 57,
+      "forced_factorial_checks": 64,
+      "gaussian_generating_coefficient_degrees": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "exact_wick_terms_including_repeated_indices": 3003,
+      "ordinary_wick_domination_checks": 3003,
+      "determinant_coefficients_exactly_match": true,
+      "rooted_coefficients_exactly_match": true
+    },
+    {
+      "name": "unit cubic-lattice cube",
+      "spins": 8,
+      "observations": 5,
+      "mask_count": 32,
+      "posterior_atoms": 243,
+      "exact_walsh_gain_identities": 32,
+      "exact_cubic_cumulant_identities": 40,
+      "nonzero_cubic_coefficients": 40,
+      "nonzero_fifth_and_higher_coefficients": 1,
+      "annealed_complete_gain": {
+        "exact": "87868520270981327134501324876389713042146570118693/2408302425468883636949312024139537776841446400000000000000000",
+        "float": 3.648566697509919e-11
+      },
+      "largest_mask_gain": {
+        "exact": "95824521/1806881125",
+        "float": 0.05303310753218478
+      },
+      "minimum_pin_density_ratio": 1.0,
+      "good_mask_count": 16,
+      "weighted_good_mask_partition": 1.0000155911625677,
+      "finite_polymer_exponential_upper": 1.000015612801283,
+      "simple_graphs_enumerated": 20,
+      "connected_tree_inequalities": 10,
+      "forced_factorial_checks": 32,
+      "gaussian_generating_coefficient_degrees": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "exact_wick_terms_including_repeated_indices": 1287,
+      "ordinary_wick_domination_checks": 1287,
+      "determinant_coefficients_exactly_match": true,
+      "rooted_coefficients_exactly_match": true
+    }
+  ]
+}
