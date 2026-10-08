@@ -2,6 +2,20 @@
 
 Audit date: 2026-10-06. Repository snapshot: **f0b3f4bdf6165b10c6b543626709258e0f2dc13d**. Existing research units were read only. This report is an input audit, not a certification of every inherited proof or a solution of the original problem.
 
+## Forty-eighth-batch continuation
+
+Baseline: batch47 research **5d9df708b7c00ec420297941b2053067803d212a**, then verified handoff **def3e59209a2b214d30e7fe92f1e980481352aa0**, tree **76d7514ad6f796d7ae131b8d7dc3f5fb36b5ab3f**, with720 own files. The ten research files /968,132 bytes matched at07:53:10 UTC and both handoff files /91,606 bytes at07:54:45 UTC. The five current overview files were freshly fetched from that actual handoff before this continuation; final main and the entire own leaf map are refreshed before publication.
+
+CF's author is occupied_proof_review; root requested the graph-class direction and checked parity parameters, true complements and constants. Those are contributor-side inputs. Frontier_intake independently reconstructed the new complete 194-LF raw and all CF1--CF14, without developing the cactus proof. The reviewer authored earlier RC with root and contributed to CK's Gram interface; these disclosed earlier roles do not become extra independent reviews.
+
+The actual raw is **34b7ce66174d56689d80ee6afd39dea3148b97eb** (19278B194LF, SHA2565f97650150eecf51d7286a15f806c264283fdf418c3bab13a9144b03133f32cd). The actual canonical is **4420fa71dc1320f2a055146d6facc5179abcfe73** (20205B194LF, SHA256c89d92fa8f70bd60023b20f082a82a98bfd7aa7b19e5c6491ea606b3560d351c). The exact six-replacement map is **c9cca4409b2f1d47642e6b4563be6a5c2910195d** (9823B97LF, SHA2561aabc1ac54521eabf0aff9524a136052ce31dd762e171e67e8c2621d7ff1c6d0). All fourteen displays and tags are byte-identical. Source navigation and historical preservation statements change; no proof or graph class changes.
+
+The actual complete final non-author review is **1d7ece34ae17f5a1f6f8d344b50c24cba822b9b7** (29716B170LF, SHA2565f4926546a71032655de96ececd680c88692b8d23f8b278b1c7f3a50396f0b1e), saved and fully read back at07:44:06 UTC. Its unchanged raw-review prefix is24240B148LF, SHA256819b49c9a43b4948b0d172c63fafce7f0987355934b87eaad8b8e712e5bf6bfa; its computed Git27829a073ee0fa46acaf7ad8bb194c5c4e32f2c9 was not separately saved. The final appendix records the reviewer's actual full canonical/map reading and independent forward/inverse reproduction. Root read the complete raw and final review as a contributor; this is not another independent review.
+
+CF uses the retained VC filtration/Gram/two-visit bound, CK true-complement factorization, HM exact square split and RC's covariance terminology at the actual reading depths declared in the main and review. The author freshly read VC240, HM159 and RC203 and the needed CK81--238 with the earlier complete review retained. The reviewer freshly read VC1--103, CK159--238, HM66--110 and RC203; the full earlier VC/CK/HM reads and relevant authored roles are explicitly retained, not relabeled as fresh. No blanket claim that every upstream primary source was reopened is made.
+
+The [source index](../input/batch48-source-index.json) embeds the actual raw, complete binding map and unchanged review prefix; canonical and final-review bodies are the actual work files. Its records distinguish actual immutable objects from computed-only prefix identities. CF14 is an exact signed activity formula followed by a sufficient positive-excess budget, which remains open in general. No numerical execution, sign extension to critical cubic residuals, conditional mean-fluctuation bound or removal of delta_R is claimed.
+
 ## Forty-seventh-batch continuation
 
 The verified baseline is batch46 research **f4f48a032aa7caf4255e9718885c8e439337aa3e**, then handoff **7c9cbaa5446c2215635b2e9232bd321aba9fe911**, tree **cf230447c7aaea89b8c8f44cfb338dbb1bceb8d1**, with714 own files. Ten research files/936,864 bytes wholly matched at07:33:03 UTC; both handoff files/88,807 bytes at07:35:06 UTC. Initial batch47 main is that handoff; the final parent and complete own leaf identities are refreshed again before publication.

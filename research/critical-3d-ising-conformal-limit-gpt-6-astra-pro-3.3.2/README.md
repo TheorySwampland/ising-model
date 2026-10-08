@@ -2,7 +2,34 @@
 
 This is an independent research unit for the [complete fixed-lattice target](input/problem.md), initialized on 2026-10-06. The original problem remains unresolved.
 
-## Latest research batch: exact two-terminal current clearing
+## Latest research batch: a cloud-variance theorem on cacti and forests
+
+Batch48 proves an analytic finite-graph result in [vacuum-cloud variance on cactus graphs](work/vacuum-cloud-variance-on-cactus-graphs.md), with a [complete non-author review](work/review-vacuum-cloud-variance-on-cactus-graphs.md). H is a finite simple graph with finite nonnegative Ising couplings, zero field and free boundary. T is any deterministic seed set, g is nonnegative, M is the g-mass of the union of original double-vacuum components meeting T, and Lambda is the norm of sqrt(g) G_H sqrt(g) using the original spin covariance. The theorem gives
+\[
+ \operatorname{Var}M\le2\Lambda EM,\qquad
+ \operatorname{Var}\mathcal A_*\le8\Lambda EM
+ \quad\text{on cacti}.
+\]
+On forests the respective constants are **1** and **4**. These are centered variances; the square of the mean is not dropped from an uncentered moment.
+
+The new graph argument is exact. A single vacuum current's odd subgraph on a cactus is a union of its edge-disjoint complete cycles. A cycle C is chosen with probability w_C/(1+w_C), where w_C is the product of tanh(J_e) around C. For the pair of currents, use the OR of the two independent cycle choices. All remaining occupied edges are independent noise of parameter tanh(J_e)^2. This represents the entire total-positive support, including isolated vertices, rather than just its edge marginals.
+
+The same edge noise and cycle switches couple every true free induced domain: a whole-cycle switch survives only if its entire original cycle survives. Broken fragments retain just their original even-edge noise. This yields monotonicity of the numerical seed-cloud mean under vertex deletion. After a complete component reveal, the actual current factorization gives the fresh true complement separately; no conditional restriction of the coupling is substituted for that law.
+
+Write S=E sum_{C hits T}g(C)^2. The exact ordered-pair split and the domain comparison give Var M<=S. Nonredundant VC discoveries give S<=2Lambda EM without a seed-count factor. On forests the three-vertex connection probability is exactly the product of the three pair correlations, removing the factor two. Martingale orthogonality and the centered L2 triangle inequality then give the predictable-cost constants.
+
+For arbitrary finite graphs, the same proof provides the identity
+\[
+ \mathfrak R=\operatorname{Var}M-S
+ =\sum_{C\cap T\ne\varnothing}g(C)\,
+ \frac{c_H(C)Z_0(H\setminus C)^2}{Z_0(H)^2}
+ [\mu_{H\setminus C}(T\setminus C)-\mu_H(T)].
+\]
+Replacing each bracket by its positive part gives a sufficient upper budget for mathfrak R^+. This bound is not asserted to be equivalent to the signed remainder or to be uniformly controlled in general. The independent-cycle representation itself stops when cycles overlap; this is not a counterexample to every possible wider comparison.
+
+Neither the actual cubic residual graph nor its conditional mean fluctuations are controlled by the cactus theorem. The original critical source law, delta_R=D_R/(2V_R^2), native event and full non-Gaussian conformal target remain **OPEN**. Exact identities, roles and source-reading depths are in the [source index](input/batch48-source-index.json); no numerical experiment or new primary-literature priority claim is involved.
+
+## Previous research batch: exact two-terminal current clearing
 
 Batch47 establishes an original-law finite reduction and a new application of the published uniform two-hub coefficient theorem. The [TR proof](work/two-terminal-current-trace-and-clearing.md) has a [complete separate review](work/review-two-terminal-current-trace-and-clearing.md). All graphs have zero field, free boundary and finite nonnegative couplings; parallel edges are kept separate where their individual counts matter.
 

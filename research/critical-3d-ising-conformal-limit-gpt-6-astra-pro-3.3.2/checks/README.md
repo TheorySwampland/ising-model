@@ -1,5 +1,13 @@
 # Reproducible finite mathematical checks
 
+## Forty-eighth batch: analytic cactus variance and exact domain coupling
+
+The [CF proof](../work/vacuum-cloud-variance-on-cactus-graphs.md) and [complete review](../work/review-vacuum-cloud-variance-on-cactus-graphs.md) independently reconstruct the full parity expansion, the OR cycle parameter 1-(1+w_C)^(-2), the even-edge parameter tanh(J_e)^2, and their joint support law. They check all induced domains simultaneously, including broken cycles, zero couplings, removed seeds and isolated vertices.
+
+The square split is an ordered-observer identity with exact unrooted connected activity; there is no missing factor two or division by the number of roots. Nonredundant discovery gives S<=2Lambda mu; the forest path identity sharpens this to Lambda mu. Centering and the orthogonal martingale remainder give cost-variance constants eight and four. CF14's positive-bracket sum is marked as sufficient, not equal to or necessary for mathfrak R^+.
+
+No new code, graph enumeration, simulation, current cutoff or older checker replay is needed or performed. The canonical has 14 displays /CF1--CF14 and exactly six prose changes from the actual 194-LF raw; forward and inverse whole-string checks preserve every mathematical block. The complete final review preserves its 24,240-byte /148-LF unsaved raw-review prefix. The [artifact report](batch48-artifact-report.json) records exact identities without certifying a future commit.
+
 ## Forty-seventh batch: exact current trace and formal-certificate adoption
 
 The [TR proof](../work/two-terminal-current-trace-and-clearing.md) and [complete non-author review](../work/review-two-terminal-current-trace-and-clearing.md) reconstruct the two-terminal current weights, their a_D^2 partition ratio, the full outside-count/total-positive trace and all three actual-complement cases. They prove complete finite-word/clock-history intertwining before deducing equality of V, Gamma, Psi and B.

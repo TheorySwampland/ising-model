@@ -12,6 +12,12 @@ Updated: 2026-10-08. Initial source snapshot: `f0b3f4bdf6165b10c6b543626709258e0
 | Required OS properties of the final field | Open as a conjunction | The fixed-power final field is not constructed. Several inherited tangent-field packages retain their own hypotheses and review status. |
 | Smooth separated correlations and all allowed Möbius maps | Open | Covariance identification or scale invariance alone does not establish the higher conformal hierarchy. |
 
+## Forty-eighth batch: finite cactus variance, with the general excess still open
+
+The [CF proof](../work/vacuum-cloud-variance-on-cactus-graphs.md) and [complete review](../work/review-vacuum-cloud-variance-on-cactus-graphs.md) prove Var M<=2Lambda EM and Var A_*<=8Lambda EM for the original double-vacuum seed cloud on every finite simple cactus, with arbitrary deterministic seed set and nonnegative observer. Forest constants are one and four. The exact independent-cycle support representation couples all true induced-domain free laws and gives the new finite sign mathfrak R<=0.
+
+The general-graph signed remainder is exactly the connected-activity-weighted deletion excess of the seed-cloud mean. Its positive-bracket sum is an explicit sufficient budget, still **OPEN** in general. This finite result does not supply the missing actual cubic graph-class comparison, a chi_R² conditional variance bound, or the coarse mean-square budget. The full original scaling/conformal target, native event and collision-amplitude problem remain **OPEN**; delta_R=D_R/(2V_R²) is retained. Later LQ/JW quantile applications are separate from this finite variance proof.
+
 ## Forty-seventh batch: finite current-trace reduction and passive-decoration positivity
 
 The [TR theorem](../work/two-terminal-current-trace-and-clearing.md) eliminates any finite zero-source/zero-query two-terminal decoration by its exact effective edge, preserving colored outside integer records, the total-positive component trace, all reachable fresh-complement kernels and complete finite clearing histories. It preserves the corresponding V, Gamma, Psi and B.

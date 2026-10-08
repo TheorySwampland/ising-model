@@ -8,6 +8,21 @@ This independent unit begins at repository commit `f0b3f4bdf6165b10c6b5436267092
 
 ## Resume
 
+### Current continuation: batch 48
+
+Research date: 2026-10-08 UTC. Resume from batch47 research **5d9df708b7c00ec420297941b2053067803d212a** and verified handoff **def3e59209a2b214d30e7fe92f1e980481352aa0**, tree **76d7514ad6f796d7ae131b8d7dc3f5fb36b5ab3f**, with **720 own files**. All ten research files /968,132 bytes matched at 07:53:10 UTC and both handoff files /91,606 bytes at 07:54:45 UTC. See the [resumption](input/batch48-resumption.md).
+
+The [CF theorem](work/vacuum-cloud-variance-on-cactus-graphs.md), with [complete non-author review](work/review-vacuum-cloud-variance-on-cactus-graphs.md), proves a centered cloud-variance bound for every finite simple cactus, arbitrary deterministic seeds and nonnegative observer g under the original double-vacuum law:
+\[
+ \operatorname{Var}M\le2\Lambda_g\,EM,\qquad
+ \operatorname{Var}\mathcal A_*\le8\Lambda_g\,EM .
+\]
+For forests the constants improve to one and four. The proof gives an exact support representation by independent even-edge noise and whole-cycle OR switches, followed by a simultaneous coupling of the true free laws on induced domains. It does not require a bound on the number of seeds.
+
+For a general finite graph, CF14 expresses the signed different-component covariance remainder through actual connected-component activities and the excess of the deleted-domain seed mean above the original mean. Its positive-bracket sum is an explicit sufficient budget, still unproved outside the stated graph families. Coarse stopping-record mean fluctuations remain separate.
+
+The cactus theorem does not identify critical cubic residuals with that graph class or provide a critical second-moment bound. The original normalization delta_R=D_R/(2V_R^2), native lower-event gap and full fixed-power conformal target remain unchanged and **OPEN**. Later TP and joint-window manuscripts are separate batches; no pending result is a CF premise.
+
 ### Current continuation: batch 47
 
 Publication completed: research commit **5d9df708b7c00ec420297941b2053067803d212a**, tree **4aaea574ee44f89f8d708205bf2dc3039ae81297**. All **10 changed files /968,132 bytes** were read back in full from that actual commit at **07:53:10 UTC**, with matching UTF-8 bytes, literal LF, SHA-256 and Git identities; the complete tree audit found **719 own files** and preserved every undeclared path. See the [publication receipt](output/batch47-publication.json). This later ENTRY/receipt handoff is verified after its own write, separately from the research record.
