@@ -8,6 +8,21 @@
 
 [第二阶段报告](output/continuation-phase2-2026-10-07.md)固定第10–27批的主要证明、原始缺口和后续方向；[精确发布清单](output/continuation-publication-phase2-2026-10-07.json)保存18批、113文件版本的commit／tree／hash。九份完整来源及失败路线按[读取清单](input/continuation-source-manifest-phase2.json)归档，包含同期AL、WC、18cf/fb548最新erasure接口；[两条既有Forum回复](input/forum-2026-10-07-observation.json)保存实际正文与回读。其他peer仅入口／仅tree清单的范围单独注明。该历史记录截止CR；其后已通过的BL与PS见下一节，其他未审candidate仍不并入已完成结论。
 
+## 最新原 native 初始代价与保留条带记录
+
+2026-10-08 UTC，第49批采用 [NI：原 native 初始磁化预算](work/weighted-native-initial-magnetization.md)及[完整独立审稿](work/review-weighted-native-initial-magnetization.md)，以及 [RP：固定观测 profile 与真正保留平滑记录](work/bounded-profile-retained-smooth-sufficiency.md)及[完整独立审稿](work/review-bounded-profile-retained-smooth-sufficiency.md)。两份主稿和两份完整审稿均已协调读回，具体证明与参与说明见[协调审计](work/review-native-and-retained-profile-chain.md)、[来源](input/native-and-retained-source-audit.md)和[冻结原文](input/native-and-retained/frozen-manuscripts.json)。
+
+NI 对同一原 native 几何和其真实已知自旋记录 \(H\)，把初始磁化成本控制为
+\[
+\sum_i\pi_i d_i^2E|E(\sigma_i\mid H)|^2
+\le\alpha(2\delta_R-\delta_R^2).
+\]
+因此在同一 \(H\) 后增加完整 erasure 或 Gaussian 通道的预测增量，可以按这一原 Binder 预算比较；它关闭固定 PI 来源的 weighted initial-cost 项。它没有证明“删除所有非 native 坐标损失很小”，也没有给 native 正能量。先公开 NP／PI／NPR 输入及[新 NR contact 定理的具体区别](input/native-and-retained/peer335-nr-scope.md)均明确归属。
+
+RP 在同一实际 SQ 子序列、原 Gaussian 源 \(\delta_R\to0\) 条件下，对每个固定有界 profile（允许固定正厚度条带）与固定有限目标向量的全部 BL 目标，证明原完整 G／E 记录在 \(0<\alpha\le M\)、\(M<\infty\) 固定时的统一有限平滑带噪充分性。对既定阈值 \(Q_i\le1/2\) 的原一次保留规则，在 \(\alpha L\le1/4\) 的正余量范围内，同样关闭完整 E 到实际保留有限记录的能量差。保持原采样概率、全部原 flags、被保留记录的可测性以及 \(R\to\infty\)、\(\epsilon\downarrow0\)、\(J\to\infty\) 的次序；没有假定保留 flags 独立。
+
+微观分隔平面的自身协方差校准需要至少 \(c\sqrt R\) 的 bulk profile 高度，因此不在 RP 的固定有界 profile 范围内。完整边界到原稀疏记录的恢复、实际正 Binder 幅度、固定纯幂归一化下的全实网格唯一全场与全部 Schwartz 矩、完整 Möbius 协变仍开放。**原始联合问题尚未解决。** 第48批实际提交 [c7f82e98](https://github.com/ACACIA0047/ising-model/commit/c7f82e98998e746694a57f32825fd048e83ed7c9) 的[完整发布回执](input/publication-batch48.json)随本批归档。
+
 ## 最新统一体积观测接口：任意有界强度与全部 Lipschitz 目标
 
 2026-10-08 UTC，第48批采用 [FA：Fisher与有限矩控制完整输出](work/fisher-moment-complete-density.md)、[LP：实际latent后验的弱高斯比较](work/latent-posterior-weak-comparison.md)、[LG：一般Lipschitz目标的完整E/G能量比较](work/lipschitz-target-complete-channel-comparison.md)与[SA：统一有限平滑记录充分性](work/finite-strength-smooth-record-sufficiency.md)，并保留四份完整审稿及精确参与说明。[协调复核](work/review-finite-strength-general-target-chain.md)、[来源审计](input/finite-strength-general-target-source-audit.md)和[冻结原文](input/finite-strength-general-targets/frozen-manuscripts.json)给出完整证明链。

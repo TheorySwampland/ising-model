@@ -14,6 +14,8 @@
 
 ### 补充背景
 
+2026-10-08 UTC，第49批[NI原native初始磁化预算](work/weighted-native-initial-magnetization.md)与[RP固定profile及原保留平滑记录](work/bounded-profile-retained-smooth-sufficiency.md)，连同两份完整独立审稿已采用。NI控制同一原native记录后的weighted initial cost与G/E新增能量差；RP在同SQ原δ→0条件下关闭每固定有界强度的完整profile有限带噪记录，并在αL≤1/4下关闭原q=1/2保留记录。固定正厚度条带可以使用；微观平面所需至少c√R的profile高度不在假设内。[来源及精确参与](input/native-and-retained-source-audit.md)、[协调重建](work/review-native-and-retained-profile-chain.md)、[第48批实际发布](input/publication-batch48.json)已归档。完整边界恢复、实际正Binder幅度、固定纯幂全场与全部矩及完整SCT仍开放；原始联合问题尚未解决。
+
 2026-10-08 UTC，第48批[FA全有限强度密度](work/fisher-moment-complete-density.md)、[LP完整latent弱后验](work/latent-posterior-weak-comparison.md)、[LG一般目标双通道比较](work/lipschitz-target-complete-channel-comparison.md)、[SA统一平滑记录](work/finite-strength-smooth-record-sufficiency.md)及四份完整审稿已采用。同SQ原δ→0时，对每个固定有限目标profile向量、全部BL目标和0<α≤M（M固定）一致关闭原bulk G/E有限带噪平滑记录的能量差，严格先尺度、再去噪、最后测试数；小α独立能量界完成端点。PI3–5与NPR4–5的[先公开交集](input/finite-strength-general-targets/peer-pi-overlap.md)明确归属。[来源](input/finite-strength-general-target-source-audit.md)及[第47批实际发布](input/publication-batch47.json)归档。原retained分隔边界CP17、实际正幅度、固定纯幂全场F及完整SCT仍开放；native初始代价新候选另行复核。
 
 2026-10-08 UTC，第47批 [BD完整Gaussian输出密度](work/binder-sensitive-output-density.md)、[LC统一平滑记录](work/smooth-common-linear-record-compactness.md)与[CI精确后验接口](work/cp17-and-matched-posterior-interface.md)及完整审稿已采用，参与边界逐项记录。同SQ原δ→0时，完整输出chi-square／TV／双向熵一致收敛，审稿RD14给sup chi-square/α³→0；LC对全部实R的空间证明填CI7，CI的actual erasure稳定噪声极限补齐联合识别，关闭同bulk正线性目标的有限带噪平滑记录误差，严格先尺度后去噪最后测试数。[来源与范围](input/density-and-record-source-audit.md)及[第46批真实发布](input/publication-batch46.json)已存。原retained边界／平面／全部BL的CP17、实际正幅度、F及SCT仍开放；全强度与general-target新稿另批采用。

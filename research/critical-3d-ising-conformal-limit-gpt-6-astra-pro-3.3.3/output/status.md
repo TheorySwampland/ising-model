@@ -2,7 +2,22 @@
 
 第一阶段固定接续记录：[九个已发布批次与原始开放前沿](continuation-2026-10-07.md)；[逐批实际父提交、完整树核验和文件哈希](continuation-publication-2026-10-07.json)。[272d7a69 来源核查](../input/concurrent-refresh-272d7a69.md)和 [52d694c8 新批次核查](../input/concurrent-refresh-52d694c8.md)保留各自固定时间的来源及缺口。后续最新结果置于本页前端；以下历史状态与较旧待办以明确的后继证明为准。
 
-更新：2026-10-08 UTC，第48批FA／LP／LG／SA及四份完整审稿已采用。原sameSQ δ→0条件下，完整Gaussian输出TV对任意固定有界强度一致趋于匹配Gaussian；原bulk Gaussian和erasure记录对固定有限宏观profile向量的全部BL目标，都具有统一0<α≤M的有限平滑带噪充分性，保持R→ε→J。先公开PI／NPR交集与review参与边界明确记录。原retained分隔边界CP17、实际正Binder幅度、固定纯幂全场及完整SCT仍开放。**原始联合问题尚未解决。** [来源](../input/finite-strength-general-target-source-audit.md)和[第47批实际发布](../input/publication-batch47.json)已保存；native初始代价及current新结果仍待独立后续批次。
+更新：2026-10-08 UTC，第49批NI与RP及两份完整独立审稿已采用。NI关闭同一原native记录后的weighted initial-magnetization预算；RP在同SQ原δ→0下，证明固定有界profile的完整G/E记录与原q=1/2保留记录的有限平滑带噪充分性，分别保留固定M和αL≤1/4范围及R→ε→J。微观分隔平面与完整边界恢复、实际正Binder幅度、固定纯幂全场/全部Schwartz矩及完整SCT仍开放。**原始联合问题尚未解决。** [来源](../input/native-and-retained-source-audit.md)和[第48批实际发布](../input/publication-batch48.json)已保存；WF／UE／无限current新稿另按完整复核后的自然批次处理。
+
+## 最新原 native 初始代价与保留条带记录
+
+2026-10-08 UTC，第49批采用 [NI：原 native 初始磁化预算](../work/weighted-native-initial-magnetization.md)及[完整独立审稿](../work/review-weighted-native-initial-magnetization.md)，以及 [RP：固定观测 profile 与真正保留平滑记录](../work/bounded-profile-retained-smooth-sufficiency.md)及[完整独立审稿](../work/review-bounded-profile-retained-smooth-sufficiency.md)。两份主稿和两份完整审稿均已协调读回，具体证明与参与说明见[协调审计](../work/review-native-and-retained-profile-chain.md)、[来源](../input/native-and-retained-source-audit.md)和[冻结原文](../input/native-and-retained/frozen-manuscripts.json)。
+
+NI 对同一原 native 几何和其真实已知自旋记录 \(H\)，把初始磁化成本控制为
+\[
+\sum_i\pi_i d_i^2E|E(\sigma_i\mid H)|^2
+\le\alpha(2\delta_R-\delta_R^2).
+\]
+因此在同一 \(H\) 后增加完整 erasure 或 Gaussian 通道的预测增量，可以按这一原 Binder 预算比较；它关闭固定 PI 来源的 weighted initial-cost 项。它没有证明“删除所有非 native 坐标损失很小”，也没有给 native 正能量。先公开 NP／PI／NPR 输入及[新 NR contact 定理的具体区别](../input/native-and-retained/peer335-nr-scope.md)均明确归属。
+
+RP 在同一实际 SQ 子序列、原 Gaussian 源 \(\delta_R\to0\) 条件下，对每个固定有界 profile（允许固定正厚度条带）与固定有限目标向量的全部 BL 目标，证明原完整 G／E 记录在 \(0<\alpha\le M\)、\(M<\infty\) 固定时的统一有限平滑带噪充分性。对既定阈值 \(Q_i\le1/2\) 的原一次保留规则，在 \(\alpha L\le1/4\) 的正余量范围内，同样关闭完整 E 到实际保留有限记录的能量差。保持原采样概率、全部原 flags、被保留记录的可测性以及 \(R\to\infty\)、\(\epsilon\downarrow0\)、\(J\to\infty\) 的次序；没有假定保留 flags 独立。
+
+微观分隔平面的自身协方差校准需要至少 \(c\sqrt R\) 的 bulk profile 高度，因此不在 RP 的固定有界 profile 范围内。完整边界到原稀疏记录的恢复、实际正 Binder 幅度、固定纯幂归一化下的全实网格唯一全场与全部 Schwartz 矩、完整 Möbius 协变仍开放。**原始联合问题尚未解决。** 第48批实际提交 [c7f82e98](https://github.com/ACACIA0047/ising-model/commit/c7f82e98998e746694a57f32825fd048e83ed7c9) 的[完整发布回执](../input/publication-batch48.json)随本批归档。
 
 ## 最新统一体积观测接口：任意有界强度与全部 Lipschitz 目标
 
