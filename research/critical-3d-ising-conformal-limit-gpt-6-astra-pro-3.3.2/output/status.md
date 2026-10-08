@@ -2,6 +2,37 @@
 
 Updated: 2026-10-08. Initial source snapshot: `f0b3f4bdf6165b10c6b543626709258e0f2dc13d`.
 
+## Batch53 status: an unconditioned pair-law total-odd lower tail
+
+The [PQ proof](../work/pair-source-vacuum-total-odd-lower-tail.md) and [complete non-author review](../work/review-pair-source-vacuum-total-odd-lower-tail.md) are complete.
+
+The law \(Q_{f,R}\) samples an ordered pair with weight \(f_R(a)f_R(b)G(a,b)/V_{f,R}\), then two independent ORIGINAL currents with boundaries \(a\triangle b\) and empty. Let \(K\) be their full positive-total-current component at the marked root, \(M_{g,R}=\sum_{z\in K}g_R(z)\), and \(O_{g,R}\) the same observer mass on vertices incident to odd TOTAL current. The extra vacuum and all repeated physical marks remain part of this law; there is no four-source joining condition.
+
+For every fixed nonzero nonnegative Schwartz source \(f\) and fixed nonnegative Schwartz observer \(g\),
+\[
+ \|(M_{g,R}-121O_{g,R})_+\|_{L^2(Q_{f,R})}
+ \le C_g+C_{f,g}\chi_R/R^2=o(\chi_R).
+\]
+For \(g=f\), the already proved WC full-mass lower tail consequently gives, for sufficiently small \(\epsilon>0\),
+\[
+ Q_{f,R}(O_{f,R}\le\epsilon\chi_R)
+ \le C_f\epsilon+
+ C_f\epsilon^{-2}(\chi_R^{-1}+R^{-2})^2.
+\]
+The free outer limit is completed at each fixed scale, followed by ALL sufficiently large real scales. Every joint subsequential limit \((M,O)\) of the normalized full and total-odd masses satisfies \(0<O\le M\le121O<\infty\) almost surely and has \(E O^{-r}<\infty\) for \(0<r<1\).
+
+| Quantity or interface | Proved scope |
+| --- | --- |
+| Full pair-law mass | Retained WC Laplace upper bound and fractional inverse moments; the self quadratic bound was already present in DS/WC. |
+| Arbitrary observer \(g\) | Exact mixed quadratic identity and \(E_{Q_f}M_g^2\le2F_{f,*}^2V_g/V_f\). |
+| Total-odd mass | Same-law comparison and all-real asymptotic tightness away from zero, with no four-source joining denominator. |
+| Negative odd-mass moments | Finite only for the stated subsequential limiting variables; finite-scale \(O=0\) has positive probability. |
+| CL erasure likelihood budget | Exactly the same pair-component law, but observation coverage and a separate likelihood/UI budget remain necessary for the stated sufficient criterion. |
+| Native first-current mass | Not identified by total-odd mass; additional vacuum remains. |
+| Original full field goal | Original collision floor, fixed-power full-mesh convergence, non-Gaussianity, scalar OS and full Möbius covariance remain open. |
+
+The established five-variable collision-conditioned window and its PB native-intersection transfer remain separate results. PQ's pair-law second moment is not a proof of the stronger collision-conditioned second-moment budget. New plane-observer, soft-port and optional-seed/occupation work is handled separately.
+
 ## Batch52 status: the common window survives native intersection
 
 The [PB result](../work/pairing-invariant-native-intersection-window.md) and its [complete non-author review](../work/review-pairing-invariant-native-intersection-window.md) are complete. Unit 2's fixed-fiber two-thirds argument is reconstructed with the actual raw current weights and strengthened to pairing-invariant record observables.

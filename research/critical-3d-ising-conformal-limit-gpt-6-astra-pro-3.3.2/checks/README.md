@@ -1,5 +1,17 @@
 # Reproducible finite mathematical checks
 
+## Batch53: pair-law exploration, mixed observer and limiting negative moments
+
+The [PQ proof](../work/pair-source-vacuum-total-odd-lower-tail.md) and [complete non-author review](../work/review-pair-source-vacuum-total-odd-lower-tail.md) retain the original \(V_f\) normalizer and an additional original vacuum. Two declared prose/history replacements at raw lines3 and279 leave all18 full mathematical displays/PQ1--PQ18 byte-identical, with exact full forward and inverse strings.
+
+Actual raw 29f6a02538478fbb7f0c8ad1fcc2e79342788f9a:31424B/279LF; canonical 83eab127ad905e48c92d79f2d596bb9473b0ec91:32036B/279LF; actual map 05d84532bed49e9d2653fb92a6f7b89e81cfd38f:4042B/40LF; complete actual review 6ff6b4f37fef91be733509e45b8094045b8f3393:33868B/230LF. The [source index](../input/batch53-source-index.json) preserves all identities, the complete raw, full reversible map and exact29222B/208LF unchanged review prefix. That prefix is not a separately saved object.
+
+The complete review reconstructs arbitrary-observer deletion, automatic compatibility of each total component, the finite parity support law, adaptive even-edge conditional bounds, full-lattice reflection and the same-source polynomial-envelope payment. It checks all repeated-label cases, the finite-scale odd-mass zero atom, limiting Portmanteau/inverse-moment directions, and fixed-R complete-record/source-tail passage. The CL likelihood direction is deleted output relative to original output, with both window coverage and uniform likelihood control kept explicit.
+
+Root read the complete279-line raw and230-line final review as a disclosed contributor. The reviewer independently read DS/MQ/CL in full and the exact WC/WX/WQ/PC ranges stated in its source table; no new whole external-primary audit or numerical experiment is claimed. Source fetch identity and mathematical reading scopes are distinct.
+
+The Forum receipt records one actually posted, fully matched body and eleven exact cited-path bindings. A local old-store shape mismatch initially over-reported old comments as new and produced a truncated display; the exact15-comment IDs then confirmed no new reply beyond the already fully read context. That display is not counted as a new full reread. No publication or mathematical claim depends on it.
+
 ## Batch52: exact original-color weights and invariant-law transfer
 
 The [PB manuscript](../work/pairing-invariant-native-intersection-window.md) and [complete independent review](../work/review-pairing-invariant-native-intersection-window.md) are bound by three exact prose/history replacements, with all22 displayed mathematical blocks and PB1--PB18 unchanged. Full forward and inverse strings match. The final review preserves its exact33,169-byte /158-LF raw-review prefix, which was not separately saved as a remote object.

@@ -2,7 +2,38 @@
 
 This is an independent research unit for the [complete fixed-lattice target](input/problem.md), initialized on 2026-10-06. The original problem remains unresolved.
 
-## Latest research batch: invariant windows and native intersection
+## Latest research batch: pair-source total-odd mass away from zero
+
+Batch53 publishes [PQ: pair-source-plus-vacuum total-odd lower tails](work/pair-source-vacuum-total-odd-lower-tail.md) and its [complete non-author review](work/review-pair-source-vacuum-total-odd-lower-tail.md).
+
+The law \(Q_{f,R}\) samples an ordered pair with weight \(f_R(a)f_R(b)G(a,b)/V_{f,R}\), then two independent ORIGINAL currents with boundaries \(a\triangle b\) and empty. Let \(K\) be their full positive-total-current component at the marked root, \(M_{g,R}=\sum_{z\in K}g_R(z)\), and \(O_{g,R}\) the same observer mass on vertices incident to odd TOTAL current. The extra vacuum and all repeated physical marks remain part of this law; there is no four-source joining condition.
+
+The exact arbitrary-observer second moment is
+\[
+ V_f E_{Q_f}M_g^2
+ =2\sum_{z,w}g_zg_wF_f(z)F_f(w)G(z,w)
+ -\sum_{z,w}g_zg_w E_w(F_f(z)-F_f^{A_w}(z))^2 ,
+\]
+where \(A_w\) is the TRUE complement of a complete double-vacuum component. Thus \(E M_g^2\le2F_{f,*}^2V_g/V_f\). The square remains inside the deletion expectation. The self-observer estimate and stronger full-mass lower tail are credited to the already published DS/WC work.
+
+For every fixed nonzero nonnegative Schwartz source \(f\) and fixed nonnegative Schwartz observer \(g\),
+\[
+ \|(M_{g,R}-121O_{g,R})_+\|_{L^2(Q_{f,R})}
+ \le C_g+C_{f,g}\chi_R/R^2=o(\chi_R).
+\]
+For \(g=f\), the already proved WC full-mass lower tail consequently gives, for sufficiently small \(\epsilon>0\),
+\[
+ Q_{f,R}(O_{f,R}\le\epsilon\chi_R)
+ \le C_f\epsilon+
+ C_f\epsilon^{-2}(\chi_R^{-1}+R^{-2})^2.
+\]
+The free outer limit is completed at each fixed scale, followed by ALL sufficiently large real scales. Every joint subsequential limit \((M,O)\) of the normalized full and total-odd masses satisfies \(0<O\le M\le121O<\infty\) almost surely and has \(E O^{-r}<\infty\) for \(0<r<1\).
+
+The before-joining conditional parity/support exploration has no collision-probability penalty. Its full six-direction nonbacktracking kernel has total coefficient121. Pairing opposite displacements bounds its deterministic error by \(R^{-2}\) times a polynomial-decay envelope; the arbitrary-observer quadratic identity pays that envelope under the SAME source law. This does not provide higher mass moments by itself.
+
+Finite-scale total-odd mass has a genuine zero atom, so finite-scale negative moments are not claimed. The newer peer CL budget has the same component law, but still contains a specified observation-window miss factor and a deleted-to-original output chi-square factor. Source-covering observations plus a separate uniform likelihood bound would suffice in the stated limit order; those assumptions are not proved here. Native first-current mass, collision probability, Binder amplitude and the full field target remain open.
+
+## Previous research batch: invariant windows and native intersection
 
 Batch52 publishes [pairing-invariant native-intersection windows](work/pairing-invariant-native-intersection-window.md) and their [complete non-author review](work/review-pairing-invariant-native-intersection-window.md). The two-thirds fixed-fiber injection is credited to unit 2. The new contribution keeps an arbitrary nonnegative invariant weight in the injection, adds the original-color-preserving residue lift, and identifies the resulting two coarse conditional laws.
 

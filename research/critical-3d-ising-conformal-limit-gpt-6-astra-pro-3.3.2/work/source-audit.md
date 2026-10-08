@@ -2,6 +2,20 @@
 
 Audit date: 2026-10-06. Repository snapshot: **f0b3f4bdf6165b10c6b543626709258e0f2dc13d**. Existing research units were read only. This report is an input audit, not a certification of every inherited proof or a solution of the original problem.
 
+## Batch53 source audit: exact pair-plus-vacuum law and new total-odd consequence
+
+The [PQ manuscript](pair-source-vacuum-total-odd-lower-tail.md) has a [complete non-author review](review-pair-source-vacuum-total-odd-lower-tail.md). Occupied_proof_review and root supplied the new route and composition. Branch_energy_audit supplied the independent PQ review; that reviewer also authored DS and earlier finite-current inputs, and those earlier roles are fully disclosed rather than counted as a new independent certification of their own inputs.
+
+The original self-source quadratic estimate and stronger full-mass Laplace lower-tail theorem are credited to DS and WC. New work uses an arbitrary-observer identity and a polynomial envelope under the same \(Q_f\), removes the four-source joining penalty from the total-parity exploration, and derives total-odd lower tails and limiting inverse moments. The CL comparison is explicitly a same-law interface with unproved window/likelihood assumptions.
+
+Actual raw 29f6a02538478fbb7f0c8ad1fcc2e79342788f9a:31424B/279LF, SHA-256 6698d2daa370783fcb1354c09d24ade296a9fc09a16046594e449c6cbf606daa. Actual canonical 83eab127ad905e48c92d79f2d596bb9473b0ec91:32036B/279LF, SHA-256 255b5c7d685715a541c2289d1af643d5be4cf09facd1994cb8eea3fb3dd47463. Actual reversible map 05d84532bed49e9d2653fb92a6f7b89e81cfd38f:4042B/40LF, SHA-256 7b6b543208fdd12ae50b381849f3727af35822074713f841bc5748a99c933750; only prose/history lines3,279 change. All18 complete displays and ordered PQ1--PQ18 tags remain identical.
+
+Actual final review 6ff6b4f37fef91be733509e45b8094045b8f3393:33868B/230LF, SHA-256 f544d93aee3b9294dbd93146ab97e018dd41a137bf41aacd6036e19b49d68c12, saved and completely read back at09:21:45 UTC. Its exact raw-review prefix is29222B/208LF, SHA-256 0487af1f5453784a66626dfcb4f3ef4b3efe273d0932b41c222174c385883e31, computed Git e16f9af0d58447208bb831b181afd89bfa1debb7; it was not separately saved. Root completed whole raw reading09:14:37 UTC and whole final-review reading09:25:37 UTC as contributor, not reviewer.
+
+The author source table lists exact paths/commits and complete or bounded DS/WC/WX/WQ/MQ/PC/CL reading scopes. The reviewer freshly read DS224, MQ259 and CL264 in full; WC1--175/221--331, WX1--260 with its earlier full review retained, WQ1--57/66--189 and PC1--200. The table and complete proof reconstructions are preserved without claiming all ancestral sources or primary papers were newly opened. Root's older own-source readings remain at their original scope; no fresh whole CL main read by root is implied merely by reading PQ and its review.
+
+The [batch source index](../input/batch53-source-index.json) also preserves the exact authorized Forum reply6056817817, posted-body identity and eleven actually verified citation paths. That reply reports already published JW/PB/RC/BT/TP work, not PQ or other still uncommitted notes. Other units were only read. The original fixed-lattice target remains open.
+
 ## Batch52 source audit: weighted three-pairing injection and actual-law passage
 
 The [PB manuscript](pairing-invariant-native-intersection-window.md) has a [complete non-author review](review-pairing-invariant-native-intersection-window.md). Its fixed-fiber injection belongs to unit 2; its nonnegative invariant weights, independently appended residue lift, coarse conditional density and JW window transfer are the present author-side contribution. Unit labels confer no authority.
