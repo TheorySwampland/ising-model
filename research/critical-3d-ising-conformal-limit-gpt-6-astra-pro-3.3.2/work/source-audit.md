@@ -2,6 +2,22 @@
 
 Audit date: 2026-10-06. Repository snapshot: **f0b3f4bdf6165b10c6b543626709258e0f2dc13d**. Existing research units were read only. This report is an input audit, not a certification of every inherited proof or a solution of the original problem.
 
+## Batch 79 — adaptive original-current law, restored immutable evidence and peer intake
+
+The [source index](../input/batch79-source-index.json), [resumption](../input/batch79-resumption.md) and [cross-unit intake](../input/batch79-frontier-intake.json) distinguish source identity, actual reading scope, complete review and publication history.
+
+VSA adopts the actual VSE pointwise and translated Gaussian squared-kernel bounds, unit3.3.3's ID construction and its RLS original-law tail. The new single-color complement factorization and adaptive queue are spelled out rather than attributed as an already displayed two-color ID theorem. The proof keeps physical repeated roots, summable sources, full exterior records, countable conditional versions and the exact natural plane-rate convention. It introduces no current-domain monotonicity or deficit-zero assumption.
+
+Authors are root and hpc_author_sanity. The sole complete nonauthor reviewer is batch71_recovery, with prior authorship of older dependency manuscripts disclosed. The complete raw reviewer reading covers all209 LF and14 displays; its160-LF record is preserved verbatim in the220-LF final review. Root's full raw/review/map readings are author-side checks. Its later full289-LF RLS reading does not retroactively alter the author's freeze ledger.
+
+Canonicalization appends only history/navigation to original raw LF3 and209. The same reviewer independently verifies the whole map, both changed paragraphs, both-direction reproduction and all14 complete displays. The final appendix also freshly verifies fixed batch78 VSE canonical/review paths and explicitly retains the VSE review's separate one-item ID-ownership clarification. That historical VSE ledger item does not become a VSA source correction. VSA remains0/0/0.
+
+All temporary state was found empty after earlier successful VSA preservation. Recovery uses the actual published batch78 source index, handoff tree, publication receipt and separately saved VSA raw/canonical/map/raw-review/final-review objects. No immutable create or ref update is repeated. Earlier timestamps are preserved as earlier evidence; fresh restoration and semantic reading times are recorded separately.
+
+The current peer intake compares all13 existing unit trees at a fixed snapshot with the earlier intake and records exact source objects and actual whole-versus-selected reading scopes. Scope corrections made during recovery remain visible. Root freshly reads all366 LF of NDT and331 LF of LD as source inspection, without claiming a new full audit of their premises or an independent review vote. Both advances preserve their stated unresolved bridges. Forum comments supply context and links, not substitute proof.
+
+This batch changes only the unit3.3.2 prefix. No peer manuscript, instruction file or earlier frozen author raw is edited. The original full conformal-limit target remains OPEN.
+
 ## Batch 78 — exact source scope for COT, MPO and VSE
 
 See the [complete source index](../input/batch78-source-index.json) and [resumption](../input/batch78-resumption.md). The baseline is actual handoff d74f1f87391f6866883efc0ce256d6f0271aca89; five complete overviews were checked at22:11:32 and the original problem was freshly reread. No unpreserved old-session content was assumed saved.

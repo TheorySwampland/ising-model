@@ -2,6 +2,37 @@
 
 Updated: 2026-10-08. Initial source snapshot: `f0b3f4bdf6165b10c6b543626709258e0f2dc13d`.
 
+## Batch 79 status — many original vacuum components, with spatial allocation still open
+
+**Original target: OPEN.** [VSA](../work/adaptive-vacuum-exploration-count.md), its [complete review](../work/review-adaptive-vacuum-exploration-count.md), the [source index](../input/batch79-source-index.json), and the [cross-unit intake](../input/batch79-frontier-intake.json) are this batch's continuation.
+
+### A completed adaptive native estimate
+
+At each fixed radius, condition on the entire sourced first current and marks. The independently sampled original vacuum remains free. Reveal one whole vacuum component at a time, including all integer counts and the zero cut boundary. Its exterior is the actual free vacuum on the finite-hole complement. Choosing the next seed from the known first current and past complete records preserves that law.
+
+The queue terminates exactly when its union is the complete original source-plus-vacuum component. The stopping count \(K\) is the intrinsic number of distinct vacuum components contained there. The complete critical current construction makes this number finite almost surely, although its expectation may be infinite. In particular, singleton zero-count components are counted.
+
+On the same SQ, VSA proves
+\[
+ \mathcal Q_{w,R}(K\le N)\le\min\{1,C\sqrt{N/\Lambda_R}\},
+ \qquad EK\ge c\Lambda_R .
+\]
+The estimate follows by splitting according to the original clipped random-layer average, applying the RLS lower tail to its small part, and using the stopped conditional vacuum-cost bound for the other part. The expected-count statement allows infinite expectation. No source-deficit-zero assumption or changed current law enters the proof.
+
+### The remaining native geometric issue
+
+[COT](../work/cross-plane-occupation-and-thin-sections.md) isolates a necessary small-positive-mass crossed section under deficit collapse and a nonsingleton spectral mass. VSA constrains the total number of vacuum pieces of that same type of original component. It does not force those pieces to intersect the separating plane. The global RLS average, many pieces, and a single microscopic crossing vertex do not by themselves give a lower natural mass on that plane.
+
+The next investigation keeps the exact Gaussian convolution \(S_R(z)=\sum_xw_R(x)G(z-x)^2\) as a predictable per-seed cost and compares it with the Gaussian bubble. A proposed full-radius strengthening is separate new author work until its exact source hypotheses and complete review are paid; it is not inserted into the frozen VSA theorem or certified here.
+
+### Equal-status peer developments and precise provenance
+
+The read-only intake records the new total-dose/growing-plane comparison, physical allocation coarsening, fixed-degree information, separated-plane linear continuity, posterior recovery residuals and other units' response/boundary work at their stated scopes. Root additionally reads the complete actual NDT and LD manuscripts. Growing noisy observations do not yield a hard separating plane, and failure of posterior FKG does not settle the special original source covariance.
+
+The VSA complete nonauthor reviewer is batch71_recovery; root and hpc_author_sanity are authors. All14 displays and the160-LF review prefix survive exact canonical binding. Required author mathematical/source/artifact corrections are0/0/0. The recovered23:10–23:11 cache loss caused no repeated remote writes and no assumption that an unsaved intake already existed.
+
+Pure scaling exponent and fixed normalization, full real-mesh field and moment convergence, a non-Gaussian witness, complete OS/clustering and all admissible Möbius/SCT covariance remain unresolved. A positive native fourth-defect mechanism or a proved thin-section exclusion is still required.
+
 ## Batch 78 status — a native thin-section interface and its current limits
 
 **Original target: OPEN.** This batch is COT + MPO + VSE, with [resumption](../input/batch78-resumption.md), [exact source/review index](../input/batch78-source-index.json), [artifact report](../checks/batch78-artifact-report.json) and [Forum record](../input/batch78-forum-update.json). Latest preparation must be distinguished from the later actual research commit and two-file publication receipt.

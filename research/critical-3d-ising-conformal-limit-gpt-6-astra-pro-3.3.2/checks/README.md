@@ -1,5 +1,22 @@
 # Reproducible finite mathematical checks
 
+## Batch 79 — complete adaptive-current review and actual recovery checks
+
+The mathematical audit is the [complete VSA review](../work/review-adaptive-vacuum-exploration-count.md). The [artifact report](batch79-artifact-report.json) and [source index](../input/batch79-source-index.json) record whole-content preservation separately.
+
+| Object | Exact scope |
+|---|---|
+| VSA author raw | Actual 0f62dcb8383e11362527ef841f5213efb24ce998;20,666 B /209 literal LF;14 complete displays. |
+| Complete nonauthor raw review | Actual d272b339af311de2d2402af292f1749a344db4fa;29,912 B /160 literal LF; batch71_recovery. |
+| Canonical and full reversible map | Actual 5904098e3d2ac5775bd640f4689df404be536c3d and36428c2b0644863c2557f9bda63961f548b0b720. Only history/navigation appended at original LF3 and209. |
+| Complete final review | Actual4716e4bc0a01eba605fdf02af50bb9dc6aee8c64;40,286 B /220 literal LF; original prefix plus a60-LF same-reviewer binding. |
+
+The complete proof audit covers the single-color factorization, positive finite-hole passage, whole exterior sigma-field and countable versions, original conditional independence, no-preview adaptive seeds, conditional and stopped budgets, finite exact queue closure, intrinsic count, all RLS constants and the count's precise scope. Final binding independently checks both complete replacements, whole forward/inverse equality, all14 display blocks, roles, and the later fixed-commit VSE publication history. Verdict remains PASS0/0/0. Root coauthor reading adds no independent review vote.
+
+After loss of temporary state, all already saved VSA objects were fetched by their actual immutable identities. The entire final body was hashed; its complete appended LF161–220 was freshly read, while the earlier complete160-LF reading is retained as historical evidence. The whole baseline tree and five overview identities were recovered from actual batch78 handoff. Successful earlier creates and ref updates were never repeated.
+
+Peer full-body fetches, selected semantic reads, complete manuscript readings and any corrected earlier scope claims are distinguished in the [intake](../input/batch79-frontier-intake.json). No numerical experiment or theorem prover is used to validate VSA. A separate90-case floating-point finite-model probe of the peer LD covariance question is preserved as exploratory context in the source index; its numerically approximated operator normalization is uncertified and it supplies no sign theorem or critical3D conclusion. Publication will separately guard all own and instruction leaves, preserve every undeclared peer leaf, and check every changed actual-commit body after the one nonforce update.
+
 ## Batch 78 — complete proof reviews and exact preservation
 
 The [artifact report](batch78-artifact-report.json) concerns whole-content identities, reversible maps and links. The independent mathematical evidence is the complete [COT review](../work/review-cross-plane-occupation-and-thin-sections.md), [MPO review](../work/review-multi-plane-bulk-path-occupation.md), and [VSE review](../work/review-vacuum-seed-expansion-bounds.md), preserved with their actual raw prefixes in the [source index](../input/batch78-source-index.json).

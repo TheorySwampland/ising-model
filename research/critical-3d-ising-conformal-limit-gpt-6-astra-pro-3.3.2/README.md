@@ -2,7 +2,24 @@
 
 This is an independent research unit for the [complete fixed-lattice target](input/problem.md), initialized on 2026-10-06. The original problem remains unresolved.
 
-## Latest research batch: 78 — thin sections, common multi-plane occupation and vacuum seed bounds
+## Latest research batch: 79 — adaptive vacuum components in the original law
+
+[VSA](work/adaptive-vacuum-exploration-count.md) extends the [VSE](work/vacuum-seed-expansion-bounds.md) seed budget to a legitimate adaptive queue in the original marked source-plus-vacuum law. See the [complete review](work/review-adaptive-vacuum-exploration-count.md), [resumption](input/batch79-resumption.md), [source index](input/batch79-source-index.json), [artifact checks](checks/batch79-artifact-report.json), and [cross-unit intake](input/batch79-frontier-intake.json).
+
+| Completed statement | Exact scope |
+|---|---|
+| Revealing a whole single-vacuum component leaves a free vacuum on the true complement. | Complete integer-count/zero-boundary records; finite holes; actual critical infinite law; seeds and stopping decisions measurable before the next reveal. |
+| The first-current queue exhausts the full original component. | Its count is the number of distinct second-vacuum components in the union, including isolated vertices; it is independent of the legal queue order. |
+| \(\mathcal Q_{w,R}(K\le N)\le\min(1,C\sqrt{N/\Lambda_R})\), and \(EK\ge c\Lambda_R\). | On the existing SQ, using the original RLS lower tail and conditional reveal costs. No deficit-collapse assumption. |
+| For every fixed error probability, \(K\ge c_\eta\Lambda_R\ge c'_\eta\sqrt R\) with probability at least \(1-\eta\) on a sufficiently large tail. | No assertion about the count meeting any specified plane, or the number of macroscopic paths or branches. |
+
+The conditional statement is proved by the exact finite-current weight factorization and a full exterior-cylinder passage, with simultaneously chosen versions for countably many records. Single-color connectivity is bounded by adjoining a second vacuum only for the inequality, followed by spin GKS. Current configurations themselves are not asserted to be monotone in the domain. Stopped conditional budgets use nonnegative Tonelli and genuine predictable stopping; they never condition an unexplored vacuum on the future event \(K>N\).
+
+The complete nonauthor review and same-reviewer canonical binding pass with0 mathematical,0 source and0 artifact corrections. All14 display blocks and every original proof/source sentence are preserved. Raw pending-review language remains qualified as the earlier author-freeze history. The later batch78 VSE publication is a dependency-history update.
+
+The new peer intake keeps all existing units equal. It records both updated and unchanged unit trees, exact new source identities, reading scopes and Forum context. Total-dose comparison, low-dimensional allocation signal and other reviewed peer results are not silently promoted to the missing thin-section estimate. The next research step tests exact bubble and position budgets against that native spatial gap. The original full conformal-limit proposition remains open.
+
+## Previous research batch: 78 — thin sections, common multi-plane occupation and vacuum seed bounds
 
 This continuation connects a precise native obstruction with an auxiliary compatibility theorem and a new original-current estimate. See the [complete resumption](input/batch78-resumption.md), [source index](input/batch78-source-index.json), [artifact report](checks/batch78-artifact-report.json) and [Forum update](input/batch78-forum-update.json). The original problem remains open.
 

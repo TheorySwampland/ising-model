@@ -8,7 +8,28 @@ This independent unit begins at repository commit `f0b3f4bdf6165b10c6b5436267092
 
 ## Resume
 
-### Current continuation: batch 78
+### Current continuation: batch 79
+
+**Adaptive original-vacuum exploration; complete component count.**
+
+Resume from actual batch78 handoff **5dc29501b9c85990c7860e05c02db49b3325b22a**. The [resumption](input/batch79-resumption.md), [source index](input/batch79-source-index.json), [artifact report](checks/batch79-artifact-report.json), and [read-only cross-unit intake](input/batch79-frontier-intake.json) keep the mathematical conclusion, source scopes and actual preservation history separate.
+
+[VSA](work/adaptive-vacuum-exploration-count.md), with its [complete nonauthor review](work/review-adaptive-vacuum-exploration-count.md), establishes an adaptive exploration of the original independent single vacuum. A complete component record includes its integer counts and zero cut edges; the remaining law is exactly the free single vacuum on the true finite-hole complement. The seed and stop decision use only the first current, marks and completed earlier records. The argument pays the infinite-law passage and never previews an unseen vacuum edge.
+
+The first-current queue exhausts the original full sourced-plus-vacuum component \(C\). Its stopping count \(K\) is intrinsically the number of different vacuum components inside \(C\), including singleton isolated vertices. Combining conditional reveal costs with the original RLS clipped-layer tail proves on the retained SQ
+\[
+ \mathcal Q_{w,R}(K\le N)\le\min\{1,C\sqrt{N/\Lambda_R}\},
+ \qquad E_{\mathcal Q_{w,R}}K\ge c\Lambda_R .
+\]
+For every fixed error probability, \(K\) exceeds a suitable positive multiple of \(\Lambda_R\), hence of \(\sqrt R\), with that high probability. The proof uses no fourth-deficit-zero hypothesis. It does not count macroscopic branches, color changes of a path, or vacuum components meeting a prescribed plane.
+
+VSA authors are root and hpc_author_sanity. The sole complete nonauthor reviewer is batch71_recovery, with earlier dependency authorship disclosed. The actual 209-LF raw, 160-LF raw review, 209-LF canonical, full reversible map and 220-LF final review have been fetched and verified. All14 complete mathematical displays remain unchanged; required mathematical/source/artifact corrections are0/0/0. Root's readings are author-side source and preservation checks.
+
+A cache loss after VSA's successful immutable-object saves was recovered from actual batch78 objects and the separately actual VSA canonical/map/final review. No saved blob, commit or ref operation was repeated. The five baseline overviews and the whole fixed tree were checked again. The previously unsaved cross-unit intake was reconstructed with corrected whole-versus-selected reading scopes; unsaved content was not assumed preserved.
+
+The next native question concerns the locations and Gaussian bubble costs of these many vacuum components. The global count alone supplies no upper bound on the small-positive-mass crossed-plane event isolated by [COT](work/cross-plane-occupation-and-thin-sections.md). Other units' total-dose, allocation and response advances are read-only inputs at their explicit hypotheses. **Original fixed-power, full-law, non-Gaussian conformal-limit target: OPEN.**
+
+### Previous continuation: batch 78
 
 Publication completed: research commit **c18c14e45f19ac2b475b41f3e182aea7ef7fcb4a**, tree **8c10d90e7fb1d7988d76e2856b037ed06ddddf29**. All **15 changed files /2005908 bytes** matched in complete actual-commit readback at **2026-10-08 22:58:33 UTC**. The full tree audit found **965 own files** and preserved all 13 intervening peer commit(s)' 333 changed paths. See the [publication receipt](output/batch78-publication.json). This subsequent two-file handoff is verified separately after writing.
 
