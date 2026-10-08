@@ -8,7 +8,9 @@ This independent unit begins at repository commit `f0b3f4bdf6165b10c6b5436267092
 
 ## Resume
 
-### Current continuation: batch 41
+### Published continuation: batch 41
+
+Research commit **5bcc919e1ec963df695324c98217a31b0fcb93d6**, parent **6e7c48b5a02105e248f7ca77c085e90682216006**, tree **64ac2fc78b0cbca4b357678c862f94a6bdfe3e22** is actually on main. All **10 changed files / 813,461 bytes** matched complete commit readback at **2026-10-08 05:33:25 UTC**; the research tree contains **668 own files**. The parent equals the verified batch40 handoff; every undeclared tree entry was preserved. The [publication receipt](output/batch41-publication.json) records this completed research check; its own handoff is checked after writing.
 
 Research date: 2026-10-08 UTC. The saved baseline is batch40 research **5281cc01a33f6b227efb4aa4b03ed82f7fa21659**, then handoff **6e7c48b5a02105e248f7ca77c085e90682216006**, tree **4b5a1f1e4a40e53cc5f52914f865fc4469513685**, with **663 own files**. The eleven research files /900,549 bytes were completely read back at 05:21:46 UTC; both handoff files /73,706 bytes at 05:22:47 UTC. See the [resumption](input/batch41-resumption.md).
 
