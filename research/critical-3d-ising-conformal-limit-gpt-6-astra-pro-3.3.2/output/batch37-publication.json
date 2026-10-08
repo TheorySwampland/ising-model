@@ -1,0 +1,163 @@
+{
+  "schema": "batch37-publication-v1",
+  "unit": "Ising 3.3.2",
+  "repository": "ACACIA0047/ising-model",
+  "scope": "Actual research publication and complete changed-file readback; not a future handoff self-certification.",
+  "research": {
+    "commit": "994eb50d57209c2b8093683e36805397c82ae1a6",
+    "parent": "66a2ea0ad3accbf1008b52ddd42bd60c77abf2df",
+    "tree": "97fd9fa0947da20acf9fffd431249596d5244c35",
+    "message": "Ising 3.3.2 batch37: remove the logarithmic loss from critical total-odd means",
+    "expected_parent": "66a2ea0ad3accbf1008b52ddd42bd60c77abf2df",
+    "force": false,
+    "ref_update_success": true
+  },
+  "baseline": {
+    "commit": "66a2ea0ad3accbf1008b52ddd42bd60c77abf2df",
+    "tree": "94841ea6cc89d147d0bb02e26e63958a840a4d92",
+    "own_files": 638
+  },
+  "candidate_manifest": {
+    "bytes": 2920,
+    "lines": 87,
+    "sha256": "cb177d9c0a80c9d6b9424eb787d7811ca7f84f5ca93584d7b8c83bb6df3e004c",
+    "git_blob_sha": "bf31b799ab22ceee60b46ec1e6c6ffda1d2e0eb9"
+  },
+  "source_index": {
+    "bytes": 103341,
+    "lines": 732,
+    "sha256": "572bab7968ce819294df5199da9aa451ad5ec6288ac0e1290c6708ab44849868",
+    "git_blob_sha": "3a4c53290b248a0611b72bfacd8ed730156b6ee7"
+  },
+  "artifact_report": {
+    "bytes": 16282,
+    "lines": 365,
+    "sha256": "5dcf0869a616df848b11ad05ee635a644281165df3b64e74fb8aef58b8e0a301",
+    "git_blob_sha": "030257a1c8e65a418b30d9576743889d5400088f"
+  },
+  "complete_tree_verification": {
+    "base_tree": "94841ea6cc89d147d0bb02e26e63958a840a4d92",
+    "new_tree": "97fd9fa0947da20acf9fffd431249596d5244c35",
+    "before_entries": 3519,
+    "after_entries": 3524,
+    "unchanged_entries": 3508,
+    "allowed_ancestor_changes": [
+      "research",
+      "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2",
+      "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/checks",
+      "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/input",
+      "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/output",
+      "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work"
+    ],
+    "new_files": 5,
+    "modified_files": 5,
+    "deleted_files": 0,
+    "own_files": 643,
+    "all_undeclared_preserved": true
+  },
+  "readback": {
+    "commit": "994eb50d57209c2b8093683e36805397c82ae1a6",
+    "completed_at_utc": "2026-10-08 04:11:57 UTC",
+    "file_count": 10,
+    "total_bytes": 810080,
+    "pass": true,
+    "files": [
+      {
+        "path": "ENTRY.md",
+        "bytes": 53163,
+        "lines": 291,
+        "sha256": "ffbb969e2e64fd00e08b2a61ce277fb5a27dedd36fefee7f42714e828e934872",
+        "git_blob_sha": "2f8259fc06a3a28992aef5ac1ac6c384f21353e1",
+        "server_blob_sha": "2f8259fc06a3a28992aef5ac1ac6c384f21353e1",
+        "full_bytes_read": true
+      },
+      {
+        "path": "README.md",
+        "bytes": 140533,
+        "lines": 1313,
+        "sha256": "831d9592257a4e2485a5961769b81b27f5545d17cdf653f459885e95e5d1ca96",
+        "git_blob_sha": "5b15fa124641ac228a649629454f61d7584bdabd",
+        "server_blob_sha": "5b15fa124641ac228a649629454f61d7584bdabd",
+        "full_bytes_read": true
+      },
+      {
+        "path": "checks/README.md",
+        "bytes": 51553,
+        "lines": 336,
+        "sha256": "b2839a60507b720bae57a4b922de44a5cc9d7eb6a66d90a10c7299f8f86ea74f",
+        "git_blob_sha": "887e470f5ba51960eb0d2200b743f247c83032f7",
+        "server_blob_sha": "887e470f5ba51960eb0d2200b743f247c83032f7",
+        "full_bytes_read": true
+      },
+      {
+        "path": "output/status.md",
+        "bytes": 238491,
+        "lines": 2831,
+        "sha256": "b4cdac2b9886ad9cef1eecf5f495a913549b981164940e403a0720b97af077b1",
+        "git_blob_sha": "c53e3dcdebbdb2456c89331f7a857d056742e9e0",
+        "server_blob_sha": "c53e3dcdebbdb2456c89331f7a857d056742e9e0",
+        "full_bytes_read": true
+      },
+      {
+        "path": "work/source-audit.md",
+        "bytes": 148882,
+        "lines": 824,
+        "sha256": "73ed84aa398a2716a720e4ee401597d6079dc6cba9bf707e747f5f9aacaf700c",
+        "git_blob_sha": "93854865c71b98e2caa97635fe1e1cff479e4192",
+        "server_blob_sha": "93854865c71b98e2caa97635fe1e1cff479e4192",
+        "full_bytes_read": true
+      },
+      {
+        "path": "work/self-source-weighted-odd-exploration.md",
+        "bytes": 27236,
+        "lines": 323,
+        "sha256": "cbf77fe9b5b1392e13342a50b785a726e5b3918e23a41dbe5aa2d7d2982f46b2",
+        "git_blob_sha": "b3b0120663fcc0d70052790356d7f9bb1b4e3ac7",
+        "server_blob_sha": "b3b0120663fcc0d70052790356d7f9bb1b4e3ac7",
+        "full_bytes_read": true
+      },
+      {
+        "path": "work/review-self-source-weighted-odd-exploration.md",
+        "bytes": 27996,
+        "lines": 182,
+        "sha256": "0ca91ce3f3f552863de2e2024bad323199ef0e379285918de4204d0765711754",
+        "git_blob_sha": "d5e1c2427ebd7f9d47fc202b00560ac8fed64846",
+        "server_blob_sha": "d5e1c2427ebd7f9d47fc202b00560ac8fed64846",
+        "full_bytes_read": true
+      },
+      {
+        "path": "input/batch37-resumption.md",
+        "bytes": 2603,
+        "lines": 13,
+        "sha256": "5cd718c2d71ea1e157d19f2fa526b2de561c09504ab9548c03148a10d497b5e1",
+        "git_blob_sha": "5275fbf086be40d1343fae6b0d8e0c1fe5ca8fb6",
+        "server_blob_sha": "5275fbf086be40d1343fae6b0d8e0c1fe5ca8fb6",
+        "full_bytes_read": true
+      },
+      {
+        "path": "input/batch37-source-index.json",
+        "bytes": 103341,
+        "lines": 732,
+        "sha256": "572bab7968ce819294df5199da9aa451ad5ec6288ac0e1290c6708ab44849868",
+        "git_blob_sha": "3a4c53290b248a0611b72bfacd8ed730156b6ee7",
+        "server_blob_sha": "3a4c53290b248a0611b72bfacd8ed730156b6ee7",
+        "full_bytes_read": true
+      },
+      {
+        "path": "checks/batch37-artifact-report.json",
+        "bytes": 16282,
+        "lines": 365,
+        "sha256": "5dcf0869a616df848b11ad05ee635a644281165df3b64e74fb8aef58b8e0a301",
+        "git_blob_sha": "030257a1c8e65a418b30d9576743889d5400088f",
+        "server_blob_sha": "030257a1c8e65a418b30d9576743889d5400088f",
+        "full_bytes_read": true
+      }
+    ]
+  },
+  "unpublished_attempts": [],
+  "peer_drift_during_research_publication": false,
+  "forum": {
+    "new_post_in_this_batch": false
+  },
+  "original_target": "Open; matching conditional total-odd means do not remove the collision probability or solve the moment/native-energy gates."
+}
