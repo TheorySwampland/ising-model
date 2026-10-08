@@ -1,0 +1,52 @@
+# P21 frontier 的贡献者范围复盘
+
+2026-10-08 UTC。Ising 3.3.1。复盘者 p21_energy；此人为 EJ 作者及 SR/SP 接口讨论贡献者，故本文是协调说明的 scope review，不是三篇数学正文的非作者独立审稿。没有修改 frontier 或任何 repository 文件。
+
+## 实际阅读与对象
+
+已全文读取根稿 /workspace/scratch/a42a54005e51/p21-continuation-frontier.md，13058 B / 162 LF，SHA256 574ab050a96517343b2bc1b8182138583cdf56a13fb4aa033cab27a818c3e93f，Git blob 370a37c9ae68e25505633566d4052aedbc48b4db。
+
+对照全文读取 own input/problem.md，以及 /workspace/scratch/a42a54005e51/p21-peer-delta-review.md，22044 B / 204 LF，SHA256 bd471fb18bb536de64a731ed760c16d9e130eed3cbaa49de7c4db7e73b53e9e8，Git blob 5fb732eac1f5376fd53af693b15a027e6826cbe2。读取该 intake 报告不等于本人又读完全部被报告的 peer 证明。本文不重新计算远端 207-path delta、22 个 fetch 对象或结构登记数量，也没有运行根的精确诊断。
+
+## 范围判断
+
+- 原题重述保持固定模型、固定常数和幂、全部实尺度无子列、唯一 tempered-distribution 场极限、全部实 Schwartz 混合矩、非高斯性、完整标量 OS 及 Möbius 层级。O1–O5 均明确开放。条件性 \(\Delta<3/4\) 没有被转为存在性结论。若欲使首段完全显式，可补原题指数范围 \(\Delta_\sigma\in(1/2,1)\)，但当前有原题链接且没有相反主张。
+- 同行表与已读 intake 报告的范围一致：CP 的 \(2\delta/3\) 来自已经合并分支；CB 的有限反例没有否定真实厚 collar 的全部带损耗控制；GE、CV、GN/DE 没有被赋予原 NS 的正下界。完整 fetch、完整语义阅读和有界导航明确区分。DE 仍归属于根的有界读取，未冒称本次新增全文采用。
+- 新 active 方向只有原 single sourced-plus-vacuum 同步 NS 停止、原完整 Gaussian 源及其自身实际 \(H_\beta\) 上的捕获均值。EJ/SR 被保留为独立工具；较强 half-capture 计划不再充当下一必要前提。唯一 challenger 的身份和原顺序没有被这次复盘偷偷替换。
+- SP 的三个精确项、孤立观察点直接项及 \(\delta\ge pE_\mu q\) 方向写对。正文明确说没有 \(E_\mu q\) 的正下界、没有反向 \(\delta\le C E_\mu q\)，也没有声称所有双侧证书与单侧 \(q\) 等价。
+- fixed-source 外盒、fixed-real-\(L\) Gaussian 截断恢复、最后尺度增长的顺序保留。选定尺度类上的正量与原题全尺度/全场结论没有混同。没有“原问题已解决”的主张。
+
+## 建议在最终 frontier 中修正的四处
+
+1. **CB 响应的符号。** §2 表格目前说“冷却对数二点函数的导数等于”正 pivotal 数。对 intake 中规定的 tangent cooling，正确式是
+
+   \[
+   -\partial_u\log G_{J(u)}(a,b)
+   =E_{J(u)}^{ab,0}N_W(a,b).
+   \]
+
+   建议把“冷却对数”改成“冷却负对数”，或直接保留这个负号，避免把非正导数等同于非负计数。
+
+2. **既有 packing 的归属。** §4“把完整 B2 分量的 accepted packing 扩展到任意有限阶”会把旧的任意有限阶 \(\nu_k\) 构造读成本批首次结果。应改成“使用既有的任意有限阶完整 B2 accepted packing，以交换性与计数二阶矩证明同一 score 的双侧下界”。旧 FC7 的 \(1-M_k\le\binom{k}{2}\delta\) 已经有效；本批新贡献是同事件/同 score 的联合下界和 shadow 转移。
+
+3. **空活动池约定。** 定义 \(q_\beta\) 后应补“当 \(D_\beta=\varnothing\) 时取零”。SP14 已有这个约定；frontier 的空集上非零 trial supremum 也须有相同定义。重复源或孤立观察点不能被排除。
+
+4. **正 trial 均值的全尺度量词。** §5 的替代输入建议显写：寻找停止记录可测的 \(a_{\beta,L}\ge0\)，其支撑在真实 \(D_\beta\)，并证明
+
+   \[
+   \liminf_{L\to\infty}
+   E_{\mu_L}\!\left[
+   \frac{C_{H_\beta}(w_L,a_{\beta,L})^2}
+        {V_G(w_L)\,V_{H_\beta}(a_{\beta,L})}
+   \right]>0,
+   \]
+
+   零 trial 的比值取零。这样排除了“每个有限 \(L\) 的均值仅严格正”这种不足以给临界振幅的较弱解释。原稿已经对 \(E q_\beta\) 写出正确 liminf；这里只让替代输入同样精确。
+
+除上述局部表述之外，没有发现 scope 阻断。最终采用前，三篇数学正文仍须由非贡献者对最终字节绑定全文审阅；这项独审由 peer-intake 另行承担，不能以本文代替。
+
+## 最终修订绑定与结论
+
+根已采纳上述四项建议。修后的 13413 B / 172 LF 版本已从首行至末行全文终读，SHA256 为 23f013dfc2090de62514b3e62e45ee43fc227ab325ca66257baf6d65b14a24c5。随后仅把 CB 句补为“在规定的 tangent cooling 下，负对数二点函数的导数等于同一 sourced-plus-vacuum law 的 physical-edge support-pivotal 数的期望”。此最终句已读取；将该句精确替换回前版句子后，整文件 SHA256 恢复上述已全文读过的前版身份，故其余字节确实相同。
+
+本文最终 scope 结论绑定 /workspace/scratch/a42a54005e51/p21-continuation-frontier.md 的 **13442 B / 172 LF**，SHA256 **adfd1ba6d48ac87300f667f7a6e14853ec745801d308ee7d1aa3546bda87c8a2**，Git blob **c38cd12f2126fc0ba1f1b0bd401cfa3ac1849fc7**。CB 符号、冷却参数和期望均已准确；既有 packing 的归属、空活动池约定及全尺度 trial 均值量词也已修正。原目标、bounded peer intake、唯一 active 方向、SP 单向充分界、actual graph 和全部 O1–O5 开放的范围均通过本次贡献者 scope 复盘。没有其余待修项。

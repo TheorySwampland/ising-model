@@ -1,0 +1,131 @@
+{
+  "unit": "Ising 3.3.1",
+  "batch": "P21",
+  "scope": "Two finite uniform-coupling fixtures, not beta_c and not an asymptotic proof. All arithmetic exact rational; raw currents independently sum all integer multiplicities via five edge classes.",
+  "primary_code_input": {
+    "path": "checks/check_ns_residual_covariance_budget.py",
+    "bytes": 10544,
+    "LF": 251,
+    "sha256": "f3a4697b941cc04c551ed2db258d9ec7b678091b99dbda70bbf70b5b5d209b47"
+  },
+  "raw_oracle_input": {
+    "path": "checks/check_vacuum_clearing_resolvent.py",
+    "bytes": 20772,
+    "LF": 436,
+    "sha256": "3111af77a4e83d55b46c431c8ec7dabd092fba4b8fd4e02e664392d591b67692"
+  },
+  "fixtures": [
+    {
+      "name": "square_nonuniform_source",
+      "n": 4,
+      "edges": [
+        [
+          0,
+          1,
+          "2"
+        ],
+        [
+          1,
+          2,
+          "2"
+        ],
+        [
+          2,
+          3,
+          "2"
+        ],
+        [
+          0,
+          3,
+          "2"
+        ]
+      ],
+      "w": [
+        "1",
+        "2",
+        "0",
+        "1"
+      ],
+      "coupling_exp": "2",
+      "pad": "9/25",
+      "V": "4548/353",
+      "delta": "129153/143641",
+      "mean_first_loss": "499225/2298256",
+      "mean_full_prediction_over_original_V": "1458423653/2139676336",
+      "mean_HP_slack_over_original_V": "41310/133729771",
+      "mean_active_cone_capture": "2551257571/4279352672",
+      "cone_budget_margin": "49992912511/106983816800",
+      "raw_single_pair_current_records": 125,
+      "repeated_source_raw_records": 57,
+      "occupied_queried_double_even_incidences": 14,
+      "parity_records": 27,
+      "padded_records": 33,
+      "empty_query_parity_records": 3,
+      "nonzero_isolated_observer_contribution_records": 28,
+      "exact_completion_identity": true,
+      "exact_original_stopping_density": true,
+      "exact_conditional_padding_law": true,
+      "exact_three_part_budget": true,
+      "exact_isolated_observer_split": true,
+      "cone_padding_bound": true,
+      "inherited_model_normalizer_checks": {
+        "spin versus full-current vacuum partition": 16,
+        "root current kernel normalizer": 32
+      }
+    },
+    {
+      "name": "three_leaf_star",
+      "n": 4,
+      "edges": [
+        [
+          0,
+          1,
+          "2"
+        ],
+        [
+          1,
+          2,
+          "2"
+        ],
+        [
+          1,
+          3,
+          "2"
+        ]
+      ],
+      "w": [
+        "1",
+        "2",
+        "1",
+        "3"
+      ],
+      "coupling_exp": "2",
+      "pad": "9/25",
+      "V": "801/25",
+      "delta": "175723/213867",
+      "mean_first_loss": "5548/23763",
+      "mean_full_prediction_over_original_V": "125791/213867",
+      "mean_HP_slack_over_original_V": "0",
+      "mean_active_cone_capture": "30269/71289",
+      "cone_budget_margin": "2327512/5346675",
+      "raw_single_pair_current_records": 68,
+      "repeated_source_raw_records": 32,
+      "occupied_queried_double_even_incidences": 16,
+      "parity_records": 16,
+      "padded_records": 28,
+      "empty_query_parity_records": 4,
+      "nonzero_isolated_observer_contribution_records": 24,
+      "exact_completion_identity": true,
+      "exact_original_stopping_density": true,
+      "exact_conditional_padding_law": true,
+      "exact_three_part_budget": true,
+      "exact_isolated_observer_split": true,
+      "cone_padding_bound": true,
+      "inherited_model_normalizer_checks": {
+        "spin versus full-current vacuum partition": 16,
+        "root current kernel normalizer": 32
+      }
+    }
+  ],
+  "result": "PASS"
+}

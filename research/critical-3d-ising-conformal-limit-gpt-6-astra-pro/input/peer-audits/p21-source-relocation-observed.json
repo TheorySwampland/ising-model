@@ -1,0 +1,35 @@
+{
+  "unit": "Ising 3.3.1",
+  "batch": "P21",
+  "source_record": "input/sources/defect-047b-scope-audit.json",
+  "historical_locator": "../critical-3d-ising-conformal-limit-defect/work/boundary-step-response.md",
+  "archive": "input/peer-audits/p21-boundary-step-historical.md.txt",
+  "historical_identity": {
+    "bytes": 18876,
+    "LF": 357,
+    "sha256": "f95426a8a7ff8bb1df94c842805894c95b50fa218429b4e96d070ef7fb4b7cd3",
+    "git_blob": "f7745797f6bedbd3261a267c09e5415edb12da13"
+  },
+  "observed_peer_commit": "a90af0420fb0806ecde26ca486c8c398ee2bb63a",
+  "observed_peer_identity": {
+    "bytes": 19427,
+    "LF": 359,
+    "sha256": "244b3acddc6d021ef3f17a3b42e40bfb01495afb8ff0ba0dfa513298d0426d79",
+    "git_blob": "8e8097d3584b351a2798604052453f9f831e6017"
+  },
+  "source_record_before": {
+    "bytes": 12785,
+    "LF": 157,
+    "sha256": "55ed59eabcc55aff0767fa8250be1b6c0fff710287d671513276a9114a95c4af",
+    "git_blob": "ebe797761f5ccec7a04fac389e2aab4e8fc995c1"
+  },
+  "source_record_after": {
+    "bytes": 13424,
+    "LF": 165,
+    "sha256": "8d2162bbeec9f627dd286b9f3e31c9e5613192b25c9faaed35d4ce0dd04792a9",
+    "git_blob": "64989326ff2d66cc27f57b21e4d1dc6bc14d4ace"
+  },
+  "reverse_edit_recovers_exact_P20_bytes": true,
+  "peer_file_modified": false,
+  "changes": "one source locator and its explicit relocation metadata only; no old evidence object otherwise changed"
+}
