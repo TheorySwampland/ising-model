@@ -1,5 +1,15 @@
 # Reproducible finite mathematical checks
 
+## Batch69: forest identity and plane-Hermite constraints
+
+The [FB review](../work/review-forest-native-projection-binder-identity.md) independently reconstructs all 20 displays and unnumbered arguments: original ordered endpoints, marked singletons and zero sectors, path conditional variance, signed-target mixed cumulants, nonlinear/positive-cone equality, unrevealed-exterior physical meeting, exact fourth-moment recursions and the dependent-level martingale CLT with all fixed moments. It credits old NT/TB and records the reviewer's prior NT authorship.
+
+The [PH review](../work/review-plane-heavy-source-and-hermite-obstruction.md) independently reconstructs all 21 displays: uniform source potential via a supremum, QT normalization, two-limit transfer and exact-layer \(1/17\), the zero-thickness branch, ordered fourth-Hermite coefficient \(1/6\), whitening and the actual matched denominator, finite marginal passage, and the distinct plane and triangle thresholds. Its complete QT/NP/DO reading ledger is its own; root's source scope remains separately recorded.
+
+Both raw reviews find zero required mathematical or scope corrections. Canonical maps change only two history/navigation paragraphs per manuscript, with exact whole-string forward/inverse replay and all 41 complete display blocks preserved. Each full final review keeps its separately actual raw prefix unchanged and appends an independently checked binding. Byte/hash checks certify identity, not mathematical experiments.
+
+No numerical driver, simulation, enumeration or fixture was run for these analytic proofs. The [artifact report](batch69-artifact-report.json), [source index](../input/batch69-source-index.json) and [plane intake](../input/batch69-plane-source-intake.json) distinguish actual objects, fresh/retained/partial reading, author roles, conditional hypotheses and the still-open original target. Full path/commit readback is performed only after actual publication.
+
 ## Batch68: exact tree calibration and uniform profile spectral laws
 
 The [TB nonauthor review](../work/review-native-tree-potential-information-calibration.md) reconstructs the original MRCA distribution including repeated endpoints, exact single-attachment potential, positive conditional mean, orthogonal innovations, recordwise native upper bound and both averaged capacity constants. The old NT source and fixed-coupling tree, unit2 potential and adaptive boundary criteria keep their original attribution. Full nonlinear prediction is calculated in a fresh original-spin law independent of the current geometry.

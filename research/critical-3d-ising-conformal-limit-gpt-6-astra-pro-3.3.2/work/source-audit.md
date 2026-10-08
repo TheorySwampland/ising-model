@@ -2,6 +2,22 @@
 
 Audit date: 2026-10-06. Repository snapshot: **f0b3f4bdf6165b10c6b543626709258e0f2dc13d**. Existing research units were read only. This report is an input audit, not a certification of every inherited proof or a solution of the original problem.
 
+## Batch69 source audit: exact forest law and actual plane Gaussian comparison
+
+[FB](forest-native-projection-binder-identity.md) is joint author work by frontier and this unit's root. Root supplied the general finite-forest mixed identity, old-tree fourth deficit and level-martingale direction; frontier reconstructed them, supplied the full conditional exponential/characteristic proof and bounded overlap intake. Branch first read the new frozen actual manuscript as nonauthor, reconstructed the complete theorem and bound its final canonical separately. Branch's older NT/LC author role is disclosed in the [review](review-forest-native-projection-binder-identity.md).
+
+The leaf-source tree, native potential, positive-cone predictor and their old asymptotic constants retain NT/TB/unit2 credit. Actual RT, tree-boundary and binary-gap comparisons have precisely stated complete or partial read ranges. None of the author or reviewer keyword/tree checks certifies repository-wide or literature-wide novelty. Root's full FB raw/review reading remains author-side, not another independent vote.
+
+[PH](plane-heavy-source-and-hermite-obstruction.md) is joint author work by branch and root, with occupied as the complete nonauthor reviewer. QT's actual same-SQ trace and natural calibration and NP's exact discrete-layer mechanism are credited. The four-slot \(1/17\) bound is not represented as a new smoothing method. Root completed QT/NP main and review readings for this plane investigation; that does not rewrite the earlier OP freeze or its source history.
+
+Occupied's [PH review](review-plane-heavy-source-and-hermite-obstruction.md) independently reads the complete PH manuscript and the actual QT/NP/DO mains and reviews. Its existing GE authorship and unrefreshed ancestors are separately declared. PH's author FO read was limited to its stated actual range; no one borrows another person's fresh source history.
+
+The [plane intake](../input/batch69-plane-source-intake.json) states NP's paid original-law deletion-square and \(p<3/2\) moments, and its Gaussian-reference-only KL comparison. PH's true-output versus own-matched-Gaussian lower bound is a different law comparison. A failure of DO's three-cycle anchor at certain plane exponents is a method diagnosis; it is not promoted to a necessary threshold for every actual density theorem or to a contradiction of the original critical branch.
+
+CGF's forum report and the root's initially partial reading are recorded only at their actual scopes. A separate subsequent CGF investigation or TQ manuscript is not inserted into frozen PH. The newer peer stopped-core/odd-union and source-law-transfer files were identified in a read-only remote diff; their titles and path metadata are not proof adoption. All peer paths remain unchanged.
+
+The [source index](../input/batch69-source-index.json) archives complete actual raw authors, separately actual raw-review prefixes, both reversible maps, precise personal reading scopes and final independent bindings. Only history/navigation differs between raw and canonical; all 41 displays are exact. The [artifact report](../checks/batch69-artifact-report.json) concerns those identities, with no numerical proof run. Research publication, latest-main preservation and actual full changed-body readback are separately recorded after completion. The original field-limit target remains OPEN.
+
 ## Batch68 source audit: credited native criteria and original occupation profiles
 
 [TB](native-tree-potential-information-calibration.md) uses the older own NT leaf-source tree and the exact unit2 native potential/adaptive boundary definitions. Occupied and this unit's root are authors of the new simultaneous potential/projection/capacity calculation; root supplied the innovation and MRCA direction. Frontier first read the new frozen proof after its immutable preservation and independently reconstructed all formulas. Its prior native-prediction and other source roles do not count as additional independent votes. The [complete review](review-native-tree-potential-information-calibration.md) states its full primary reads and explicitly partial NT/LC joint-review ranges. Root's later full NT, unit2 potential and NBI main readings do not turn unread portions of their reviews into full reads.
