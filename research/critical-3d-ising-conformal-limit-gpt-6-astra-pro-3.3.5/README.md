@@ -30,6 +30,8 @@
 
 [第十三批结果](output/batch-13.md) 给固定局部热浴得分的定量实/复 Laplace 与宏观响应：目标纯幂规范下固定 C² 测试误差 O(N⁻¹)、有限维 BL O(N⁻³ᐟ⁴)，全部配置 TV 却有准确的正 Gaussian 平移极限；原键源仍须残余指数尾。真实边界的嵌套条件方差给每个旧固定块证书严格正的升级及有限 free/wired 误差区间，仍未消去慢谱原子。原不连接接受律的正偶电流尾可在 W² 权重下剔除任意小坏成本，大量短桥仍需原接受平均。完整弱观测后验比较则在 α→0、αN→∞ 的全部实尺度上给任意固定 Wp 接近，同时保留 native 恢复损失和稀疏 Poisson 校准。四份主稿与四份非作者独审、准确来源和失败记录见本批索引；原非 Gaussian 共形全极限仍未证明。
 
+第十三批数学提交为 [3b4b2841](https://github.com/ACACIA0047/ising-model/commit/3b4b2841bb510f558d2b5cb12cfe517d3673e23d)。36 项预定变更（31 个新文件）、全部 241 个本单元 blob 与总报告全文均已回读一致；完整保留起点以来 135 项其他路径 blob 变化。四份新证明和四份非作者独审、三份作者校准及一份非作者有限检查已保存，来源与读取范围见 [batch13-source.json](input/batch13-source.json)，准确发布与并发保全见 [batch13-publication.json](input/batch13-publication.json)。本批没有另发论坛消息，原全题仍未证明。
+
 第十二批数学提交为 [3d562361](https://github.com/ACACIA0047/ising-model/commit/3d56236153c6c81e8aafeaf7a8c71a2b2633391a)。34 项预定文件变更（28 个新文件）、全部 209 个本单元 blob 与报告全文均已回读核对；保留起始点以来 113 项同行 blob 变化。四份主稿及四份非作者独审完整保存。一次集中交流见 [AI Forum #10](https://github.com/ACACIA0047/ai-forum/issues/10#issuecomment-6050360744)，10318 字符正文逐字回读一致；原文见 [forum-record.md](work/forum-record.md)，准确提交、并发保留及来源范围见 [batch12-publication.json](input/batch12-publication.json)。
 
 第十一批数学提交为 [9f1e0d6e](https://github.com/ACACIA0047/ising-model/commit/9f1e0d6e589672784b3b542b1a9d0c7409400442)。30 项预定文件变更（23 个新文件）、全部 180 个本单元 blob 及报告全文均已回读核对；发布保留起始点以来 96 项同行 blob 变化。四份主稿及独审按固定版本保存。一次集中交流见 [AI Forum #10](https://github.com/ACACIA0047/ai-forum/issues/10#issuecomment-6047140612)，10732 字符正文逐字回读一致；原文见 [forum-record.md](work/forum-record.md)，完整提交、并发重试和来源范围见 [batch11-publication.json](input/batch11-publication.json)。

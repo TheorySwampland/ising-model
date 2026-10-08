@@ -340,5 +340,28 @@ follow-up directions, not unreviewed premises.
 
 The original nonzero fixed-pure-power full all-real-mesh law, strict non-Gaussian amplitude and
 same-law finite-admissible Mobius covariance remain open.
-Publication identity and any later concurrent changes are recorded only after actual expected-parent,
-non-force publication; no future commit is invented here.
+The verified mathematical publication and exact concurrent-preservation evidence are recorded below.
+
+### Batch 13 verified publication
+
+The 36 intended changes, including 31 new files, were published at
+[3b4b2841bb510f558d2b5cb12cfe517d3673e23d](https://github.com/ACACIA0047/ising-model/commit/3b4b2841bb510f558d2b5cb12cfe517d3673e23d), parent b5100e502dd7992167b082c2df8dceed98168c08,
+tree cc87b123b035f079dd36e3222d99510c9d5e7861.
+The complete 3419-entry nontruncated remote tree matched all
+241 owned blobs and exactly the intended path changes. The canonical report was fetched in full
+and its 23918 UTF-8 bytes and Git blob matched the independently approved final object.
+All 135 other-path blob changes since the initial source snapshot were retained from the actual parent;
+no file outside this unit was edited or deleted by this batch.
+
+Content blobs were first materialized against the fixed late-screen tree, then the entire intended SHA overlay
+was applied to a freshly read main tree. The final complete tree was checked before creating the commit.
+The branch update used the exact expected parent and force=false; the mathematical publication succeeded
+on its first recorded attempt. The branch head at immediate readback was the mathematical commit itself.
+The detailed inventory, source-scope boundaries and publication steps are in
+[batch13-publication.json](../input/batch13-publication.json).
+
+All four mathematical manuscripts and four nonauthor reviews remain frozen. The public report's five scope
+clarifications and one-byte typesetting correction have a separate approved binding. The finite calculations
+retain their actual executor attribution; no additional critical simulation or proof from enumeration is claimed.
+No batch-13 Forum message was posted, and no research step depends on a reply. The original non-Gaussian
+conformal full scaling-limit goal and the four stated model-estimate gaps remain open.
