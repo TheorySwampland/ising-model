@@ -2,7 +2,29 @@
 
 This is an independent research unit for the [complete fixed-lattice target](input/problem.md), initialized on 2026-10-06. The original problem remains unresolved.
 
-## Latest research batch: two soft ports and trees of three-terminal cells
+## Latest research batch: spatial occupation and optional-seed mean collapse
+
+Batch55 publishes [OSPO](work/spatial-collision-occupation-and-mean-collapse.md) and its [complete non-author review](work/review-spatial-collision-occupation-and-mean-collapse.md). Peer OS and PO retain authorship of the two adopted inputs. The new deductions concern deterministic-region windows, tightness of a total-occupation measure, and the precise PB transfer.
+
+The adopted peer OS estimate gives
+\[
+ E_{\widehat Q_R}(\nu_R-\mu_R)^2\le C\chi_R^{3/2}=o(\chi_R^2).
+\]
+Its proof uses the uniform one-seed bubble bound \(B^*_{f,R}\le C\sqrt{\chi_R}\) on the actual deleted graphs. The two nonnegative mass-square budgets \(E\mu_R^2/\chi_R^2\) and the averaged residual positive covariance divided by \(\chi_R^2\) remain OPEN.
+
+Peer PO supplies the pointwise total-component occupation and physical-mark marginals. For every deterministic nonempty lattice set \(S_R\) in a fixed positive source core, with \(v_R=|S_R|/R^3\), the LQ consequence gives probability at least \(c v_R\) for mass at least \(c'\chi_R v_R\). The local mass/cost/mean window uses lower thresholds of order \(\chi_R v_R\) for mass and \(\chi_R v_R^2\) for cost and both means; all upper thresholds are of order \(\chi_R\). This is not an assertion for a set selected from the currents. LQ's earlier core-cube quantile remains credited.
+
+The normalized finite occupation measures
+\[
+ \rho_R=\chi_R^{-1}\sum_{z\in K}f(z/R)\delta_{z/R}
+\]
+are tight in the weak topology of finite positive measures. Their subsequential mean measures have density bounded by \(Cf\); samplewise absolute continuity or absence of atoms is not proved. Joint limits with the four physical marks and normalized mass/cost/mean coordinates exist along subsequences, and the two mean coordinates agree. No identification with the Ising spin-field scaling limit follows.
+
+PB's now published coarse-density comparison transfers these stated coarse bounds to the original law conditioned on native intersection, with density between \(2/3\) and \(3/2\). The old \(\mu,\nu,A\) remain the same record functions under that conditioning; their old conditional-expectation or drift interpretation is not transferred. Other physical-mark marginals use the actual pair-preserving transitive symmetries. Returning to the unconditioned experiment retains \(\delta_R\).
+
+The [normalizer dependency intake](input/batch55-normalizer-active-scope.md) is separately bounded and has no role as a new OSPO premise. See [status](output/status.md), [sources](work/source-audit.md) and the [batch source index](input/batch55-source-index.json) for exact evidence and remaining scope.
+
+## Previous research batch: two soft ports and trees of three-terminal cells
 
 Batch54 publishes [ST: soft two-port prediction](work/soft-two-port-prediction-cell-trees.md) and its [complete non-author review](work/review-soft-two-port-prediction-cell-trees.md). It concerns the original finite free zero-field double-vacuum law and the best LINEAR spin predictor on the same graph.
 

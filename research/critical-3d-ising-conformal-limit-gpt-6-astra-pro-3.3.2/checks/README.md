@@ -1,5 +1,19 @@
 # Reproducible finite mathematical checks
 
+## Batch55: complete local-window and random-measure review
+
+The [OSPO proof](../work/spatial-collision-occupation-and-mean-collapse.md) and [complete non-author review](../work/review-spatial-collision-occupation-and-mean-collapse.md) retain all13 display blocks/IN1--IN13 and all unnumbered mathematics. Five exact title/provenance/history replacements at raw lines1,3,133,191,193 give full forward and inverse string equality.
+
+Actual raw88c3e9b05230ad170310f63544a397495ed71cbb:22365B/193LF; canonicalcbbf0c0813361691976d3af43d9387f3dbaae21b:24072B/193LF; mapc2f3bb73c497124bada78889ba80430fe3a171b1:12515B/203LF; final review1011676ee2a2534a6dbcdc0b40b4e0c8b4084977:41592B/212LF. The exact33392B/171LF review prefix is retained in the source index and was not separately saved as an actual object.
+
+The full review reconstructs the one-seed bubble rather than substituting the larger Gram operator norm, the actual conditional projection law, pointwise deficit/spatial marginal bounds, the cardinality-uniform LQ bound and the squared-volume local cost/mean thresholds. It checks weak tightness of finite positive measures, closed-window Portmanteau, equality of limiting normalized means, and why a mean-density bound does not imply samplewise absolute continuity.
+
+PB transfer is restricted to invariant coarse functions; physical-mark marginals beyond the anchor use the exact pair-preserving symmetries. No new conditional means under intersection, random-region theorem, local odd-mass theorem or joint event with an independently selected global window is inserted.
+
+Author and reviewer freshly read all four peer OS/PO main/review texts. Root freshly read both full peer mains, the complete OSPO raw and final review; its peer-review byte binding is not relabeled a new full peer-review reading. The independent reviewer additionally checked both actual PB published paths against its previously complete review. Root's ten-body PB publication audit retains its own attribution.
+
+The [79-LF normalizer intake](../input/batch55-normalizer-active-scope.md) is a separate bounded dependency check. Its primary-paper and active-manuscript ranges are explicitly disclosed by frontier_intake; root's full intake reading does not become a fresh whole-primary audit. No checker, simulation or new numerical test was executed for this batch. Complete publication and later handoff verification are recorded after writing.
+
 ## Batch54: complete observed-span compression and soft-port closure
 
 The [ST proof](../work/soft-two-port-prediction-cell-trees.md) and [complete non-author review](../work/review-soft-two-port-prediction-cell-trees.md) retain all16 mathematical blocks/ST1--ST16. Two exact whole-paragraph history/navigation replacements at raw lines3,235 give complete forward/inverse equality. No post-freeze virtual-star observation is inserted.

@@ -2,6 +2,20 @@
 
 Audit date: 2026-10-06. Repository snapshot: **f0b3f4bdf6165b10c6b543626709258e0f2dc13d**. Existing research units were read only. This report is an input audit, not a certification of every inherited proof or a solution of the original problem.
 
+## Batch55 source audit: adopted OS/PO, separately reviewed consequences and bounded normalizer check
+
+The [OSPO proof](spatial-collision-occupation-and-mean-collapse.md) has a [complete non-author review](review-spatial-collision-occupation-and-mean-collapse.md). Branch_energy_audit and this unit's root retain their own CK/VC/SMV/JW/PB contributor roles. Frontier_intake independently reconstructed every OSPO numbered and unnumbered conclusion; its earlier roles remain disclosed rather than counted as extra independent votes.
+
+The exact peer checkpoint is66d272e8fe4f31a5b352dabc01065adcffb9ac6c. Under peer Ising3.3.3/work, optional-seed-variance-collapse.md is33071ab911339cb87efa2781089aa02d7e93f8cf (15451B/231LF), its review2049b5e8c655d50d4028ebba62c0654adf5eb5f3 (35755B/360LF); pointwise-fourth-deficit-and-collision-occupation.md isa75f3c936571858bfe3833fe313fbaa740e0b11f (12859B/220LF), its review631bb9a0bb36a94bb6b6c3e8f68d7aca6295c948 (27269B/310LF). All four complete bodies were freshly read by author and reviewer. Root's full main-text readings completed at09:37:27 UTC; root only fetched/hash-bound the peer reviews in this batch.
+
+The actual raw OSPO88c3e9b05230ad170310f63544a397495ed71cbb (22365B/193LF), canonicalcbbf0c0813361691976d3af43d9387f3dbaae21b (24072B/193LF), exact mapc2f3bb73c497124bada78889ba80430fe3a171b1 (12515B/203LF), final review1011676ee2a2534a6dbcdc0b40b4e0c8b4084977 (41592B/212LF), all hashes and complete archived raw/map/review-prefix strings are in the [source index](../input/batch55-source-index.json). The33392B/171LF raw-review prefix was not separately saved. Five prose/history replacements leave all13 displays and all other mathematics unchanged.
+
+PB's original pending-adoption sentences are preserved as history and explicitly updated with its actual717b464618303ebf478c2870dfab4fb4363208bb publication. The reviewer newly bound only the two actual PB main/review paths to its prior full readings. The map's separate ten-body publication record is root's completed audit, not that reviewer's own ten-file fetch. LQ's earlier fixed-core quantile and arbitrary dominated-observer premises retain their authorship and declared reading scope.
+
+The separately archived [normalizer intake](../input/batch55-normalizer-active-scope.md) is actuale2ec52a507dde24710c8e4ef4a6f5ddc2be94566,14143B/79LF,SHA-256 f4ff5c234e51223cff4351efe88dc343473236823dbd85bfd733967f19ce9a94. Frontier_intake fully read peer333's current audit/review at9a267327419ccadf75ddf391179d8bcfded92eaa and the specifically disclosed active and official-primary ranges. Root read that complete intake, not those entire primary papers. Its memory-only closing sentence describes the original freeze; actual single-object preservation and full readback occurred at09:40:40 UTC.
+
+The appendix discrepancy is credited to the peer audit. CL/HP's two same signed replicas, RPE/PS's original DSS theorem and true normalized spin-deletion cavity, and PQ/CK's nonnegative original current normalizers were checked only at the listed ranges. No blanket old-proof certification or new conclusion about the open geometric/channel budgets follows. This intake is not part of OSPO's premise chain. The original problem remains open, and no other unit was edited.
+
 ## Batch54 source audit: soft targets beyond the inherited hard-two-target case
 
 The [ST manuscript](soft-two-port-prediction-cell-trees.md) has a [complete non-author review](review-soft-two-port-prediction-cell-trees.md). Occupied_proof_review and root are the author/contributor side; frontier_intake supplied the complete ST non-author review. Its earlier BT/HP/NP-related roles are retained explicitly and are not extra independent votes.

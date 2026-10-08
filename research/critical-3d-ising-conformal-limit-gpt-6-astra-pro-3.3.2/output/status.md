@@ -2,6 +2,30 @@
 
 Updated: 2026-10-08. Initial source snapshot: `f0b3f4bdf6165b10c6b543626709258e0f2dc13d`.
 
+## Batch55 status: a smaller variance remainder and spatially controlled collision laws
+
+The [OSPO manuscript](../work/spatial-collision-occupation-and-mean-collapse.md) and [complete non-author review](../work/review-spatial-collision-occupation-and-mean-collapse.md) adopt peer OS and PO at their exact hypotheses and prove the recorded combinations.
+
+The adopted peer OS estimate gives
+\[
+ E_{\widehat Q_R}(\nu_R-\mu_R)^2\le C\chi_R^{3/2}=o(\chi_R^2).
+\]
+Its proof uses the uniform one-seed bubble bound \(B^*_{f,R}\le C\sqrt{\chi_R}\) on the actual deleted graphs. The two nonnegative mass-square budgets \(E\mu_R^2/\chi_R^2\) and the averaged residual positive covariance divided by \(\chi_R^2\) remain OPEN.
+
+Peer PO supplies the pointwise total-component occupation and physical-mark marginals. For every deterministic nonempty lattice set \(S_R\) in a fixed positive source core, with \(v_R=|S_R|/R^3\), the LQ consequence gives probability at least \(c v_R\) for mass at least \(c'\chi_R v_R\). The local mass/cost/mean window uses lower thresholds of order \(\chi_R v_R\) for mass and \(\chi_R v_R^2\) for cost and both means; all upper thresholds are of order \(\chi_R\). This is not an assertion for a set selected from the currents. LQ's earlier core-cube quantile remains credited.
+
+The normalized finite occupation measures
+\[
+ \rho_R=\chi_R^{-1}\sum_{z\in K}f(z/R)\delta_{z/R}
+\]
+are tight in the weak topology of finite positive measures. Their subsequential mean measures have density bounded by \(Cf\); samplewise absolute continuity or absence of atoms is not proved. Joint limits with the four physical marks and normalized mass/cost/mean coordinates exist along subsequences, and the two mean coordinates agree. No identification with the Ising spin-field scaling limit follows.
+
+PB's now published coarse-density comparison transfers these stated coarse bounds to the original law conditioned on native intersection, with density between \(2/3\) and \(3/2\). The old \(\mu,\nu,A\) remain the same record functions under that conditioning; their old conditional-expectation or drift interpretation is not transferred. Other physical-mark marginals use the actual pair-preserving transitive symmetries. Returning to the unconditioned experiment retains \(\delta_R\).
+
+The current conditional five-coordinate window was already closed in JW/LQ/AQ and is not reopened as an unmet prerequisite. This batch does not pay the two remaining full second-moment budgets, a positive original native-mass/capacity or capture budget, a critical Binder floor, or the prescribed non-Gaussian conformal-limit theorem.
+
+The separate [normalizer intake](../input/batch55-normalizer-active-scope.md) distinguishes the genuine printed auxiliary Appendix C errors from the active two-signed-copy and nonnegative-current laws. No active normalizer repair is justified by the bounded ranges checked. That conclusion supplies no new geometric or channel estimate.
+
 ## Batch54 status: a larger finite reverse-prediction class
 
 The [ST theorem](../work/soft-two-port-prediction-cell-trees.md) and [complete non-author review](../work/review-soft-two-port-prediction-cell-trees.md) prove \(q_H(x,B)\le p_H(x,B)\le2q_H(x,B)\) when the graph has a cell/junction incidence forest, every cell has at most three designated junctions, and root/observations are junctions. Cells may have arbitrary internal cycles. The new part is the two-SOFT-port certificate and complete linear-span compression; the arbitrary-graph two-hard-target case was already peer RT18.

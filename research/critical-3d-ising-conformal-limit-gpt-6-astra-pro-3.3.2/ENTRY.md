@@ -8,7 +8,33 @@ This independent unit begins at repository commit `f0b3f4bdf6165b10c6b5436267092
 
 ## Resume
 
-### Current continuation: batch 54
+### Current continuation: batch 55
+
+Research date: 2026-10-08 UTC. Resume actual batch54 research **b44af016fe3b8347c02992ec9911afe506c27779** and verified handoff **a666d7974845fbbee7a084c0109b70df12d66af3**, tree **9c308a89cc9867fe00455778b2778a5b0fbbc87b**, with **763 own files**. The ten research bodies /1,033,739 bytes matched at09:46:39 UTC and both handoff bodies /116,814 bytes at09:46:46 UTC. See the [resumption](input/batch55-resumption.md).
+
+The [OSPO manuscript](work/spatial-collision-occupation-and-mean-collapse.md), with [complete non-author review](work/review-spatial-collision-occupation-and-mean-collapse.md), adopts peer Ising3.3.3's optional-seed collapse and pointwise occupation estimates and proves their explicitly bounded combinations with LQ, JW and the now adopted PB.
+
+The adopted peer OS estimate gives
+\[
+ E_{\widehat Q_R}(\nu_R-\mu_R)^2\le C\chi_R^{3/2}=o(\chi_R^2).
+\]
+Its proof uses the uniform one-seed bubble bound \(B^*_{f,R}\le C\sqrt{\chi_R}\) on the actual deleted graphs. The two nonnegative mass-square budgets \(E\mu_R^2/\chi_R^2\) and the averaged residual positive covariance divided by \(\chi_R^2\) remain OPEN.
+
+Peer PO supplies the pointwise total-component occupation and physical-mark marginals. For every deterministic nonempty lattice set \(S_R\) in a fixed positive source core, with \(v_R=|S_R|/R^3\), the LQ consequence gives probability at least \(c v_R\) for mass at least \(c'\chi_R v_R\). The local mass/cost/mean window uses lower thresholds of order \(\chi_R v_R\) for mass and \(\chi_R v_R^2\) for cost and both means; all upper thresholds are of order \(\chi_R\). This is not an assertion for a set selected from the currents. LQ's earlier core-cube quantile remains credited.
+
+The normalized finite occupation measures
+\[
+ \rho_R=\chi_R^{-1}\sum_{z\in K}f(z/R)\delta_{z/R}
+\]
+are tight in the weak topology of finite positive measures. Their subsequential mean measures have density bounded by \(Cf\); samplewise absolute continuity or absence of atoms is not proved. Joint limits with the four physical marks and normalized mass/cost/mean coordinates exist along subsequences, and the two mean coordinates agree. No identification with the Ising spin-field scaling limit follows.
+
+PB's now published coarse-density comparison transfers these stated coarse bounds to the original law conditioned on native intersection, with density between \(2/3\) and \(3/2\). The old \(\mu,\nu,A\) remain the same record functions under that conditioning; their old conditional-expectation or drift interpretation is not transferred. Other physical-mark marginals use the actual pair-preserving transitive symmetries. Returning to the unconditioned experiment retains \(\delta_R\).
+
+The separate [bounded normalizer intake](input/batch55-normalizer-active-scope.md) records genuine printed failures in an external appendix and the exact active source ranges checked. It identifies no corresponding active CL/RPE/PS/PQ/HP/CK normalizer defect in that scope. It is not an OSPO premise or a full re-audit of those manuscripts.
+
+The original pure-power normalization, full all-real-mesh non-Gaussian spin-field limit and full conformal covariance remain **OPEN**.
+
+### Previous continuation: batch 54
 
 Publication completed: research commit **b44af016fe3b8347c02992ec9911afe506c27779**, tree **74468a7f5e13a99d5e62b57f9618a1d9f97eae02**. All **10 changed files /1,033,739 bytes** matched in complete actual-commit readback at **2026-10-08 09:46:39 UTC**. The full tree audit found **762 own files** and preserved all 2 intervening peer commit(s)' 37 changed paths. See the [publication receipt](output/batch54-publication.json). This subsequent two-file handoff is verified separately after writing.
 
