@@ -10,6 +10,8 @@ This independent unit begins at repository commit `f0b3f4bdf6165b10c6b5436267092
 
 ### Current continuation: batch 69
 
+Publication completed: research commit **b1372cdda3edb9672372ea168dbe127e8f60d8bd**, tree **241e7cd874c9ce106cfb63b936e72bc5d587de91**. All **13 changed files /1,448,996 bytes** matched in complete actual-commit readback at **2026-10-08 16:55:44 UTC**. The full tree audit found **882 own files** and preserved all 5 intervening peer commit(s)' 35 changed paths. See the [publication receipt](output/batch69-publication.json). This subsequent two-file handoff is verified separately after writing.
+
 Research date: 2026-10-08 UTC. Resume actual batch68 research **6b468f4056295b54d022bf6d6bb80ccb08b36de8** and handoff **f1e5f762256155c41edaa6dff88a4eecd542d95f**, tree **cb43a544ba37a564448376c57cbfe38e21d116c9**, with **874 own files**. The fourteen research bodies /1,450,779 B matched at 16:27:20 UTC and both handoff bodies /181,953 B matched at 16:27:30 UTC. All five own overviews were freshly fetched and matched at 16:28:36 UTC. The [resumption](input/batch69-resumption.md) records actual remote continuity; no unpublished old-session text is presumed saved.
 
 [FB](work/forest-native-projection-binder-identity.md), with its [complete nonauthor review](work/review-forest-native-projection-binder-identity.md), proves for every finite free zero-field ferromagnetic forest, nonnegative source \(f\), and real target \(g\),
