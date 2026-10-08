@@ -1,0 +1,67 @@
+{
+  "scope": "Finite exact rational Edwards-Sokal enumeration and algebra checks; no numerical claim about the critical 3D scaling limit.",
+  "graph": [
+    {
+      "name": "path",
+      "vertex_count": 3,
+      "edge_count": 2,
+      "fk_configuration_count": 4,
+      "spin_configuration_count": 8,
+      "exact_check_count": 424,
+      "cosine_diagnostic_count": 384,
+      "maximum_cosine_error_over_bound": 0.4988348793899532,
+      "status": "passed"
+    },
+    {
+      "name": "cycle",
+      "vertex_count": 4,
+      "edge_count": 4,
+      "fk_configuration_count": 16,
+      "spin_configuration_count": 16,
+      "exact_check_count": 1682,
+      "cosine_diagnostic_count": 1568,
+      "maximum_cosine_error_over_bound": 0.4988348793899532,
+      "status": "passed"
+    }
+  ],
+  "selected_tail_counterexample": {
+    "rho": "3/4",
+    "retained_cluster_count": 1,
+    "tail_variance": "1/4",
+    "tail_fourth_moment": "1/4",
+    "tail_fourth_cumulant": "1/16",
+    "variance_of_tail_conditional_variance": "3/16",
+    "two_thirds_mean_tail_fourth_cluster_mass": "1/6",
+    "status": "passed"
+  },
+  "uniform_rate_sharpness": [
+    {
+      "j": 1,
+      "fourth_moment_gap": "1/2"
+    },
+    {
+      "j": 2,
+      "fourth_moment_gap": "1/4"
+    },
+    {
+      "j": 3,
+      "fourth_moment_gap": "1/6"
+    },
+    {
+      "j": 8,
+      "fourth_moment_gap": "1/16"
+    },
+    {
+      "j": 20,
+      "fourth_moment_gap": "1/40"
+    }
+  ],
+  "cross_scale_white_example": {
+    "correlation": "2^(-3/2)",
+    "squared_correlation": "1/8",
+    "innovation_variance": "7/8",
+    "squared_l2_increment": 1.2928932188134525,
+    "status": "passed"
+  },
+  "status": "passed"
+}

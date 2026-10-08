@@ -1,0 +1,101 @@
+{
+  "formal": [
+    {
+      "source_sites": 2,
+      "identity": "exact_zero",
+      "expanded_lhs_terms": 8,
+      "expanded_rhs_terms": 8,
+      "inequality_polynomial_certificates": 0
+    },
+    {
+      "source_sites": 3,
+      "identity": "exact_zero",
+      "expanded_lhs_terms": 30,
+      "expanded_rhs_terms": 30,
+      "inequality_polynomial_certificates": 9
+    }
+  ],
+  "rational": {
+    "seed": 3808,
+    "finite_graph_count": 72,
+    "sixth_exact_equalities": 72,
+    "sixth_exact_lower_bounds": 72,
+    "imaginary_exact_equalities_and_bounds": 72,
+    "minimum_exact_lower_bound_slack": "0",
+    "method": "all configurations; rational high-temperature edge weights"
+  },
+  "polarized_sixth_counterexample": {
+    "method": "all 203 formal-label set partitions, exact rational pair law",
+    "formula": "8*g*(1-g)*(3*g-1)",
+    "negative_interval": "0<g<1/3",
+    "cases": [
+      {
+        "g": "1/5",
+        "kappa_a4_b2": "16/25",
+        "kappa_a3_b3": "112/125",
+        "signed_polarized_sixth": "-64/125"
+      },
+      {
+        "g": "1/3",
+        "kappa_a4_b2": "16/9",
+        "kappa_a3_b3": "16/9",
+        "signed_polarized_sixth": "0"
+      },
+      {
+        "g": "1/2",
+        "kappa_a4_b2": "4",
+        "kappa_a3_b3": "7/2",
+        "signed_polarized_sixth": "1"
+      }
+    ],
+    "scope": "fully polarized sixth PSD fails; partially diagonal candidate is not refuted"
+  },
+  "candidate_diagnostic": {
+    "seed": 3804,
+    "graphs_per_size": 256,
+    "vertex_count": [
+      3,
+      4,
+      6,
+      8
+    ],
+    "tested_cumulant_order": [
+      6,
+      8,
+      10,
+      12
+    ],
+    "minimum_eigenvalue_of_taylor_coefficient": {
+      "6": 5.58849469457872e-15,
+      "8": 9.18158548361584e-20,
+      "10": -1.4292683109593779e-18,
+      "12": -1.0734927843853284e-17
+    },
+    "negative_threshold": -1e-09,
+    "violations": [],
+    "status": "no violation found; not a proof"
+  },
+  "positive_ray_diagnostic": {
+    "seed": 3801,
+    "graphs_per_size": 128,
+    "tested": 384,
+    "minimum_eigenvalue": 0.05271486452470387,
+    "violations": [],
+    "phase_rule": "below first sign crossing detected on a 1001-point positive-ray grid",
+    "qualification": "heuristic root bracketing and floating arithmetic; not a region certificate",
+    "status": "no violation found; not a proof"
+  },
+  "signed_component_counterexample": {
+    "correlation": "0<g<1",
+    "path": "(t,-t)",
+    "F": "(1+g)/2+(1-g)cos(2t)/2",
+    "log_curvature_at_pi_over_2": "2(1-g)/g>0",
+    "status": "exact analytic counterexample to the whole-zero-free-component extension"
+  },
+  "runtime": {
+    "python": "3.12.14",
+    "numpy": "2.3.5",
+    "elapsed_seconds": 1.2081708840014471,
+    "command": "uv run python check/uniqueness_hessian.py --output check/uniqueness-hessian-result.json"
+  }
+}

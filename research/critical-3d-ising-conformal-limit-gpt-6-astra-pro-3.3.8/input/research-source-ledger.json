@@ -1,0 +1,140 @@
+{
+  "unit": "Ising 3.3.8",
+  "date_utc": "2026-10-08",
+  "repository": "ACACIA0047/ising-model",
+  "read_snapshot": "27f594bc58edea146ca5e5fe31786d3809807ef5",
+  "target": "The exact fixed-power, all-real-mesh, all-Schwartz-moment, non-Gaussian OS and full Mobius conjunction in input/problem.md remains open.",
+  "inputs": [
+    {
+      "path": "ENTRY.md",
+      "blob_sha": "c411bc3b5a7f939a50d693eaf7897f673f6dc794",
+      "read": "complete",
+      "modified": false
+    },
+    {
+      "path": "input/problem.md",
+      "blob_sha": "30a1064c0386821a8a3653fa52eb0e8791b92a76",
+      "read": "complete",
+      "modified": false
+    },
+    {
+      "path": "input/README.md",
+      "blob_sha": "ae0f26ac702bcf51efb3c8ceb0fb68e19135efc8",
+      "read": "complete",
+      "modified": false
+    }
+  ],
+  "primary": [
+    {
+      "reference": "Ding, Song and Sun, arXiv:2107.09243v3",
+      "url": "https://arxiv.org/html/2107.09243v3",
+      "location": "Corollary 1.3, equation (1.4); graph/field convention and Remark 1.4",
+      "used": "Finite ferromagnetic Ising pair covariance with arbitrary signed real site fields is bounded above by the zero-field free covariance. Critical dimension is not a restriction of this finite theorem. Primary statement and hypotheses directly checked; the published induction is cited, not newly proved."
+    },
+    {
+      "reference": "Duminil-Copin and Panis, arXiv:2404.05700v2",
+      "url": "https://arxiv.org/html/2404.05700v2",
+      "location": "Theorem 1.3, infrared/MMS setup, free critical convention",
+      "used": "Reflected lower bound in the actual critical nearest-neighbor model. Its combination with shell interpolation gives the audited susceptibility lower growth. A conditional exponent consequence is not assumed as an unconditional power asymptotic."
+    },
+    {
+      "reference": "Aizenman and Duminil-Copin, arXiv:1912.07973v4",
+      "url": "https://arxiv.org/html/1912.07973v4",
+      "location": "Theorem 5.6, equation (5.24)",
+      "used": "All-ratio sliding infrared susceptibility comparison for d>2 and beta<=beta_c, including the critical endpoint. The paper's four-dimensional Gaussian limit is not imported."
+    },
+    {
+      "reference": "Panis, arXiv:2406.15243v2",
+      "url": "https://arxiv.org/html/2406.15243v2",
+      "location": "Section 1.1",
+      "used": "Prescribed free critical state, Edwards-Sokal convention, G as FK connection, and absence of an infinite critical FK cluster in d>=3. No macroscopic IIC convergence or d>4 susceptibility amplitude imported."
+    },
+    {
+      "reference": "Panis, arXiv:2406.15243v1",
+      "url": "https://arxiv.org/html/2406.15243v1#S1.E11",
+      "location": "Equation (1.11)",
+      "used": "Directly checked by uniqueness investigator and block reviewer: d=3 point covariance upper bound G(0,Le1)<=C/L, ensuring the exact polarized-sixth witness lies in the actual critical state. Qualitative decay also follows from the already checked FK nonpercolation."
+    }
+  ],
+  "peer": [
+    {
+      "path": "research/critical-3d-ising-conformal-limit/work/normalization-flow.md",
+      "blob_sha": "f67c441c9b0a2f28a74af4de1fc033bdf0d80a59",
+      "read_scope": "read in full",
+      "used_scope": "Adopted distinction between ratio limits, regular variation, pure-power amplitude and field-law convergence; no convergence premise imported.",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/27f594bc58edea146ca5e5fe31786d3809807ef5/research/critical-3d-ising-conformal-limit/work/normalization-flow.md"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit/work/scale-drift.md",
+      "blob_sha": "c941d30cb3f6ca78f80802a151e8628919466b88",
+      "read_scope": "read in full",
+      "used_scope": "Adopted and reconstructed smooth-source dilation identities, uniform covariance bounds and signed amplitude-integral criterion; retained curvature note reproduces the exact differentiation.",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/27f594bc58edea146ca5e5fe31786d3809807ef5/research/critical-3d-ising-conformal-limit/work/scale-drift.md"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/scale-orbit.md",
+      "blob_sha": "cc909f3fe9e2b039afcadf4a21fed9ac5319c0fb",
+      "read_scope": "scale-law sections inspected",
+      "used_scope": "Orientation: same-state joint scales and correct moving-base cocycle; not a premise of the new estimates.",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/27f594bc58edea146ca5e5fe31786d3809807ef5/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/scale-orbit.md"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/lee-yang-coordinates.md",
+      "blob_sha": "e64f4b3b11d5f903731956b11d696d02ab1435d2",
+      "read_scope": "full text by uniqueness investigator; defining reductions independently checked by root",
+      "used_scope": "Existing full-sequence coordinate and shape/normalizer distinctions; not counted as new.",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/27f594bc58edea146ca5e5fe31786d3809807ef5/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/lee-yang-coordinates.md"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit/work/susceptibility-bound.md",
+      "blob_sha": "4e52753101323f8d104c95965d2e9829aebdff97",
+      "read_scope": "read and reconstructed in full by root and amplitude investigator",
+      "used_scope": "Native chi_n >= c n^(4/3), fixed-factor comparisons, and smooth-reference variance comparison.",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/27f594bc58edea146ca5e5fe31786d3809807ef5/research/critical-3d-ising-conformal-limit/work/susceptibility-bound.md"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit/work/susceptibility-growth-refinement.md",
+      "blob_sha": "291f4e8547cb2201c2b0be9a8de993ea032d4d8b",
+      "read_scope": "read and reconstructed in full by root and amplitude investigator",
+      "used_scope": "Native chi_n/n^(4/3) -> infinity; no quantitative rate asserted. Constant lower bound suffices for quantitative cutoffs.",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/27f594bc58edea146ca5e5fe31786d3809807ef5/research/critical-3d-ising-conformal-limit/work/susceptibility-growth-refinement.md"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit/work/compactness-route.md",
+      "blob_sha": "37ad8e9640d4dd480bc642306a370d74bfb3f504",
+      "read_scope": "equations (1)-(5) and relevant proof inspected",
+      "used_scope": "Repeated-site Ising pairing and signed-Schwartz positive covariance envelope; later symmetry assertions are not required.",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/27f594bc58edea146ca5e5fe31786d3809807ef5/research/critical-3d-ising-conformal-limit/work/compactness-route.md"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit/work/normalization-cycle-obstruction.md",
+      "blob_sha": "d70fdfc05f046a195f5a0c245888df666015df76",
+      "read_scope": "full text by amplitude investigator; scope independently checked by root",
+      "used_scope": "Existing binary/positive-spectrum recurrence and slow-factor examples stop a duplicate route. They are not counterexamples to the specified nearest-neighbor critical model.",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/27f594bc58edea146ca5e5fe31786d3809807ef5/research/critical-3d-ising-conformal-limit/work/normalization-cycle-obstruction.md"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/fourth-cumulant-matrix-and-field-comparison.md",
+      "blob_sha": "0737ca3d32e3fbb2078b86e61830b2560bdb92c7",
+      "read_scope": "full text by uniqueness investigator; DSS deduction independently reconstructed by root and block reviewer",
+      "used_scope": "PSD of -kappa4(Z,W,sigma_a,sigma_b) from the arbitrary-real-field covariance maximum; no higher-order sign imported.",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/27f594bc58edea146ca5e5fe31786d3809807ef5/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/fourth-cumulant-matrix-and-field-comparison.md"
+    }
+  ],
+  "additional_records": [
+    {
+      "path": "../msg/block-source-ledger.json",
+      "scope": "Detailed frozen FK predecessor identities and adopted or background-only scope."
+    },
+    {
+      "path": "../work/amplitude-mechanism.md#1-source-and-scope",
+      "scope": "Additional complete boundary-prediction, DLR-score and projection-continuity reads; no missing boundary criterion silently adopted."
+    },
+    {
+      "path": "../work/uniqueness-mechanism.md#8-source-record",
+      "scope": "Full signed-Hessian source list, orientation reads, rejected shortcuts and precise read extents."
+    }
+  ],
+  "review_policy": "Critical theorem statements and hypotheses are checked against primary sources. New proofs are preserved in full and independently reconstructed at their high-risk steps. Finite calculations support algebra only; floating scans remain non-proof. No claim of historical literature originality is made.",
+  "publication_policy": "Publish only this unit delta on the latest actual remote parent, with expected-head non-forced ref update; preserve other units and concurrent local work."
+}
