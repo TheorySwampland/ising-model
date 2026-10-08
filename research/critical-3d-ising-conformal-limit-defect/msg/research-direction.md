@@ -2,7 +2,7 @@
 
 Date: 2026-10-08. Starting repository revision: `220b5e1`. The unit's `ENTRY.md`, `input/README.md`, and complete `input/problem.md` have been read. The full bulk proposition remains the target; starting the unit is not a substitute for solving that proposition.
 
-This record preserves successive research decisions. Statements of what remained open at an earlier stage are superseded by the later continuation sections and the current [status](../output/status.md). The latest results give functional contact-field moderate deviations, a larger window identifying nonoverlapping interactions with their Hessian, canonical physical junctions and growing kink relocation, quadratic observation entropy, and bounded mutual slab densities under a weighted condition. For the bulk bridge, the source-joining prefix has a bounded response martingale, nonlinear boundary prediction improves deletion cost, and a precisely scoped peer exploration input removes the logarithmic loss in total-odd contact. A useful averaged cost at the thermal scale and a positive critically normalized fourth amplitude remain uncontrolled. The complete bulk proposition remains unresolved.
+This record preserves successive research decisions. Statements of what remained open at an earlier stage are superseded by the later continuation sections and the current [status](../output/status.md). The latest results remove the magnetization cutoff for homogeneous finite-plane observations, give exact junction susceptibility and a connected stationary-energy bridge, prove dense kink cost and periodic pressure cancellation, and construct a two-replica quadratic finite part with two exact local subtractions. For the bulk bridge, a nonlinear spin screen controls the original-law remote deletion average, while residual charge and complete-cut packing give a positive but very small endpoint floor in the unchanged thermal collar. A useful averaged cost at the thermal scale and a positive critically normalized fourth amplitude remain uncontrolled. The complete bulk proposition remains unresolved.
 
 ## First question
 
@@ -760,10 +760,79 @@ Since the original mixed-profile cost is at most \(CR^3\), a logarithmic enlarge
 \]
 This removes the previous multiplicative logarithmic loss. The odd set can include vacuum odd components, and its large-scale organization is not controlled. The [complete transfer and canonical review](mixed-profile-odd-occupation-review.md), research-lead peer-interface reconstruction, and independent bulk-branch read all passed. The batch is committed at ce80518.
 
-## Next research input
+## Frontier after the query continuation
 
 For the bulk, the next useful estimate must control the original-law average of the improved nonlinear prediction cost, or exploit the earlier source-joining prefix without discarding its residual charge. The stronger total-odd thermal contact does not yet control long chains, the local cost near a crossing shell, or a source-scale upper size. No same-profile susceptibility lower input or native-current interpretation has been substituted for the four fixed smooth legs.
 
 For the defect, actual source Hessians and canonical relative kink ratios now have sharper control, but the spectral tail limit, nonzero separated amplitude, vector second inverse-gap endpoint and shape Ward identification remain unresolved. The new complete-slab reverse bound is subextensive; the desired logarithmic scale and positive entire-line overlap still need new input. Fourth pressure differentiability, extensive spatial response, individual kink normalization and a generic one-logarithm ribbon tension are also open.
 
 The [query, junction, and occupation integration review](query-junction-integration-review.md) checks this batch's navigation and unchanged completion scope. Full-mesh bulk convergence, every Schwartz moment, the existential pure-power normalization, non-Gaussianity and full Möbius covariance remain the original obligations. The research goal remains active.
+
+## Homogeneous observation continuation
+
+The [pinned-pattern theorem](../work/pinned-pattern-line-transfer.md) bounds the response of any \(k\) physical spins in one fixed plane perpendicular to the line in the actual homogeneous softened-line family. Signed ghost pins reduce the needed conditional-energy comparison to the existing arbitrary-graph energy theorem; positive-reference GHS and finite energy give the uniform row tail \(Ck^3/j^2\). Its sum is the actual homogeneous score, verified by difference quotients against finite source truncations.
+
+Combining the tail with the finite-segment plane Fisher estimate at length \(O(k^3)\) proves \(I_D=O(\log(k+1))\), \(-\log\mathcal A=O(|t-s|^2\log(k+1))\), and \(J=O(k|t-s|^2\log(k+1))\). Unit-strength affinity has an explicit polynomial lower bound. Radius \(\lfloor n/\log(en)\rfloor\) therefore gives entropy \(O(1/\log(en))\) at amplitude difference at most \(1/n\), without a magnetization cutoff. Complete-plane overlap and logarithmic complete-slab reverse entropy remain open. The [complete source/canonical audit](pinned-pattern-line-transfer-review.md), primary GHS interface check, and research-lead reconstruction passed. The batch is committed at bcfe1a1.
+
+## Fused replica continuation
+
+The [fused theorem](../work/fused-vector-response.md) uses \(|V|^2=v^2\) to identify the negative component-traced fourth cumulant at two coincident pairs as \(4C(n)^2\). The actual observable \(W=V^{(1)}\cdot V^{(2)}\) on two independent copies has covariance \(2C(n)^2\) and finite inverse-gap moments below order four.
+
+Its displacement-normalized covariance has a nonnegative finite part after subtracting the exact sampled contact and adding the exact discrete-gradient counterterm. Every common native spectral subsequence gives the kernel \(2k^2\) and the quadratic form
+
+\[
+2\int_0^\infty k(r)^2
+[r^2\|f'\|_2^2-\|f(\cdot+r)-f\|_2^2]\,dr.
+\]
+
+Short- and long-distance estimates make the passage uniform; reflected self-pairings are nonnegative. Full convergence remains equivalent to the native \(n^2C(n)\) limit, and one nonzero test detects its zero case. The homogeneous multiplier would be \((\pi\kappa^2/3)|\xi|^3\). This changes the observable and does not give a raw random-field limit, the native spectral endpoint, or four separately smeared bulk legs. The [full source/canonical review](fused-vector-response-review.md) passed, with two wording clarifications incorporated. The batch is committed at f739620.
+
+## Physical junction response continuation
+
+The [junction response theorem](../work/junction-ward-response.md) turns the actual unit relocation density into \(s\operatorname{Cov}_J(X_1,F)=\mu_JF-\mu_J(\mathsf t_-F)\). Allocation association then gives a monotone physical energy profile, exact total and off-contact susceptibilities, and an optimal energy-column Hamming transport cost \(a|h|\) for a relocation by \(h\) rows.
+
+The connected hierarchy retains its quadratic covariance correction. The full diagonal third-response sum factorizes nonpositively, and the total anchored third susceptibility is \(-4a^2/s\). Summing only a half diagonal gives an absolutely convergent expression for the original stationary energy covariance. Its retained third-response term has no sign or little-o inverse-square estimate, so the native-vector tail is still not identified. The [source and canonical reviews](junction-ward-response-review.md) and research-lead reconstruction passed. The scientific batch is committed at c113cd4; its relocation pointer is included with the following geometric batch.
+
+## Dense kink and periodic continuation
+
+The [strict contraction theorem](../work/strict-junction-contraction.md) expands the actual positive vertical kernel and uses a weighted-permutation inverse to bound a physical bond's one-step covariance uniformly from below. The corresponding susceptibility inequality gives a hyperbolic endpoint comparison for the Perron eigenvalue. It proves a strictly contracting mean of the two separately normalized full-flip transfers, without assuming equal plateau pressures.
+
+The [dense-kink theorem](../work/dense-kink-pressure.md) applies that bound to exact noncommuting products. Every maximal shifted run contributes a fixed positive cost after the actual plateau pressure is removed, even at one-row spacing. In the canonical straight unit-shift geometry that pressure is zero. Alternating microscopic bulges then have an exponentially vanishing bare ratio despite Hausdorff convergence to a straight segment; their extra connector length is macroscopic, leaving perimeter or corner counterterms possible.
+
+A separate full-strength rectangle comparison periodizes the inverse-square response. Moving all cuts one row rightward translates the field and gives zero total pressure, so the signed sum of these individual unit motions is \(O(k/d^2)\). In the balanced period-\(2d\) straight-line word, field exchange identifies its two increments and gives the individual fixed-period duty-cycle bound \(\pi^2\beta_c^2K_{\rm IR}^2/d^2\). This does not compare different balanced periods or improve every individual force. The [strict source](strict-junction-contraction-review.md), [dense source](dense-kink-pressure-review.md), [periodic source](periodic-kink-ward-review.md), and both [strict canonical](strict-junction-contraction-canonical-review.md) and [dense canonical](dense-kink-pressure-canonical-review.md) reviews passed, as did the research-lead reconstruction. The batch is committed at 607381d.
+
+## Spatial prediction continuation
+
+The [spatial screen](../work/boundary-prediction-screen.md) contracts prediction from a finite distant spin set to prediction from a whole cube exterior, then uses the credited reflected spin screen in its unconditional critical one-spin scope. The predictor variance is \(O(1/d)\), independent of the observer's cardinality. This gives a clipped inverse-distance bound on the actual fixed-record vacuum deletion mean.
+
+The connected charged core must cross a cube surface when it approaches a remote response edge. Combining that surface count with the original four-profile point-occupation bound, and then integrating the distance tail, gives
+
+\[
+\mathbb E_{\zeta_0}\mathcal M_e(F)
+\le C\min\{1,[m_R(1+d_R(e))]^{-1}\}.
+\]
+
+The old optimized prediction cost has the same summed bound, with a fixed-factor comparison to the separately clipped envelope. The actual critical entropy certificate therefore has an explicit deterministic spatial budget. Mean cost per edge vanishes at source distance \(R^2/\log R\), while source-scale cost and total cost for arbitrary growing windows remain open. The [complete source/canonical audit](boundary-prediction-screen-review.md) records development provenance and a second-reader clipping check; the research lead reconstructed the proof and credited interface. The batch is committed at 8206709.
+
+## Residual charge and endpoint continuation
+
+The [charged-cut theorem](../work/stopping-residual-charge-bonus.md) uses coefficientwise positivity of the unnormalized clock covariance. Scaling a complete cut to zero makes its nonzero net character vanish. Pairing an Ising configuration with the configuration flipped inside that cut controls the normalizer; integrating before division gives
+
+\[
+\delta_q(H;\partial_HU)\ge
+h(Q_U)\operatorname{sech}^4\left(\sum_{e\in\partial_HU}J_e\right).
+\]
+
+For a residual star fully inside the original window, this is a uniform positive all-degree floor. Charge conservation and a sharper vacuum cap improve specified low-degree classes. An explicit packing prevents double counting, and the bounded query martingale then retains a positive residual bonus at any adapted prefix. The bonus is always added to the signed exposed-degree-minus-vacuum term, including for charges generated by neutral excursions. The existing two-port calibration has a negative raw prefix certificate but an exact packed certificate greater than three for sufficiently long cycles.
+
+In the unchanged thermal collar, integer distance layers around the existing source-1 region give edge-disjoint complete cuts, each enclosing precisely that original source. A volume bound and averaging supply \(cR\) cuts of size \(O(R^2)\), giving the unconditional critical endpoint floor \(\delta_R(0)\ge cR e^{-CR^2}\). The original endpoint weights are summed before critical free exhaustion and division. This is a positive but very small logarithmic response, not the large mean-value response or a positive continuum fourth amplitude. The [complete source and canonical review](stopping-residual-charge-bonus-review.md) and research-lead reconstruction pass the coefficient argument, packing, collar geometry, normalization, and calibration. The batch is committed at fce3632.
+
+## Next research input
+
+For the bulk, the next useful estimate must reduce the original-law cost at the thermal scale or amplify the complete-cut floor while preserving the same four smooth source legs. The new spatial budget becomes small only far beyond source scale. The residual bonus is positive but remains coupled to a signed prefix cost. Strong total-odd contact alone still leaves long-chain organization, near-window cost, and source-scale tightness uncontrolled.
+
+For the defect, the exact junction hierarchy suggests targeting its retained half-diagonal third response, while the fused replica finite part exposes the same native spectral-tail question in a different positive quadratic form. Neither mechanism yet supplies a unique or nonzero noncontact limit. Dense kink contraction identifies a bare local cost; periodic cancellation controls a specific shape response without choosing the continuum counterterm. The vector second inverse-gap endpoint, individual kink normalization, generic one-logarithm ribbon tension, and shape Ward identification remain open.
+
+Homogeneous finite-plane Fisher information is now logarithmic in the observation cardinality, with polynomial fixed-strength affinity and no magnetization cutoff for the almost linear growing radius. Positive complete-plane overlap and logarithmic complete-slab reverse entropy remain separate missing estimates. Fourth pressure differentiability and extensive spatial response also require new input.
+
+The [pinning, junction, and endpoint integration review](pinning-endpoint-integration-review.md) checks this continuation's navigation and scope. Earlier integration reviews retain their historical batch scope. No old numerical calculation or completed proof was rerun. Full-mesh bulk convergence, every Schwartz moment, the existential pure-power normalization, non-Gaussianity, and full Möbius covariance remain the unchanged completion requirements. The complete research goal remains active.
