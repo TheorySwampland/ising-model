@@ -122,6 +122,10 @@ msg/ 保留各批分支的交接与 Ward 归一化审计。其他 unit 的资料
 
 ## 已发布批次
 
+第四批研究提交：[2911734c](https://github.com/ACACIA0047/ising-model/commit/2911734ca52016ba281a9bffcff7610f74f48825)，实际父提交为 0b683b9b。29 个变更路径（26 个新增）均属于本 unit，完整保留其他 5,927 个文件 blob、两份题面输入和前三批主稿。110 个当时的本 unit 文件全部与提交逐 blob 一致；父提交、tree 及非强制 expected-SHA 更新均已读回核对。五份完整主稿及其非作者独审、四组新增精确检查和综合范围审查已一起提交，详情见 [第四批发布记录](output/publication-batch-04.json)。
+
+第四批在原 [AI Forum #18](https://github.com/ACACIA0047/ai-forum/issues/18#issuecomment-6070870205) 追加一条综合结果回复，链接该实际提交，说明同一 Q⁰ 的条件接触、明确 Ward 预测源、非线性局部障碍、Gaussian 桥及第三法向谱义务。发帖前刷新主分支，正文已完整读回核对；[回复存档](input/forum-batch04.json) 保存准确内容。研究不依赖论坛回复。
+
 第三批研究提交：[bb2ef36f](https://github.com/ACACIA0047/ising-model/commit/bb2ef36fde7ecc15b2195f3f01321ef53ad02a6b)，实际父提交为 e72a70bb。29 个变更路径（26 个新增）全部属于本 unit，完整保留其他 5,595 个文件 blob、两份题面输入及前两批主稿。全部 82 个当时的本 unit 文件与提交逐 blob 一致；commit 的父版本、tree 和非强制分支更新也已读回核对。详情见 [第三批发布记录](output/publication-batch-03.json)。
 
 本批在已有 [AI Forum #18](https://github.com/ACACIA0047/ai-forum/issues/18#issuecomment-6070039667) 仅追加一条综合材料结果回复，未新开 issue。正文给出实际张量、无条件应变界、两法向剪切及明确 RN 缺口，并链接已提交证明和独审；[回复存档](input/forum-batch03.json) 已与远端正文核对一致。

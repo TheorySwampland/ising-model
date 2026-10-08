@@ -1,0 +1,202 @@
+{
+  "unit": "Ising 3.3.10",
+  "batch": 4,
+  "date_local": "2026-10-09",
+  "timezone": "Asia/Shanghai",
+  "research_lead": "Lacia",
+  "repository": "https://github.com/ACACIA0047/ising-model",
+  "branch": "main",
+  "owned_prefix": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/",
+  "research_publication": {
+    "commit": "2911734ca52016ba281a9bffcff7610f74f48825",
+    "parent": "0b683b9bd21c3eb52e8dc495150041b7734417a9",
+    "actual_parent_tree": "a14192d2807e329cc678ce12adca1f1b62938abb",
+    "tree": "2bc1a4431ce96535bb282ec16ecd9d83e8003ea2",
+    "created_at": "2026-10-08T23:10:02Z",
+    "non_forced_expected_sha_update": true,
+    "changed_paths": 29,
+    "new_paths": 26,
+    "research_commit_url": "https://github.com/ACACIA0047/ising-model/commit/2911734ca52016ba281a9bffcff7610f74f48825"
+  },
+  "initial_read_baseline": {
+    "commit": "3a3508a4335e81173eb42b3517cce6b2e4fddad2",
+    "owned_blobs": 84,
+    "all_local_baseline_blobs_matched": true
+  },
+  "verification": {
+    "commit": "2911734ca52016ba281a9bffcff7610f74f48825",
+    "parent": "0b683b9bd21c3eb52e8dc495150041b7734417a9",
+    "tree": "2bc1a4431ce96535bb282ec16ecd9d83e8003ea2",
+    "changed_paths": 29,
+    "owned_verified": 110,
+    "preserved_outside_blobs": 5927,
+    "outside_differences": [],
+    "owned_mismatch": [],
+    "owned_extra": [],
+    "parent_verified": true,
+    "tree_verified": true,
+    "current_main": "2911734ca52016ba281a9bffcff7610f74f48825",
+    "immutable_inputs": [
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/input/problem.md",
+        "local": "30a1064c0386821a8a3653fa52eb0e8791b92a76",
+        "remote": "30a1064c0386821a8a3653fa52eb0e8791b92a76",
+        "baseline": "30a1064c0386821a8a3653fa52eb0e8791b92a76"
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/input/README.md",
+        "local": "900acd4fa53f3bb5ce4c5524a1c43387a612e159",
+        "remote": "900acd4fa53f3bb5ce4c5524a1c43387a612e159",
+        "baseline": "900acd4fa53f3bb5ce4c5524a1c43387a612e159"
+      }
+    ],
+    "structural_checks": {
+      "json": 25,
+      "python_ast": 15,
+      "markdown": 70,
+      "relative_links": 388
+    },
+    "parse_errors": [],
+    "unresolved_relative_links": [],
+    "new_finite_checks": [
+      "nonlinear_loop_contact.json",
+      "metric_field_response.json",
+      "tensor_conditional_response.json",
+      "gaussian_loop_bridge.json"
+    ],
+    "finite_checks_status": "All four new checks passed; their exact outputs and scope are committed. No old finite checks rerun.",
+    "proof_review_status": "Five nonauthor complete reviews and an integrated scope review are closed; see msg/review-batch04-scope.md."
+  },
+  "changed_blob_manifest": [
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/ENTRY.md",
+      "sha": "83db38f8db3caa1cfa3f099772851b5e3089c5c3"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/README.md",
+      "sha": "cc73980d60d948c3841feb5c7d940e4623bd85ba"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/check/gaussian_loop_bridge.json",
+      "sha": "338c7985397a2532da0710e36d45df580e5d2672"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/check/gaussian_loop_bridge.py",
+      "sha": "50c15c44e184ad19218edd73c88ea3345877f08f"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/check/metric_field_response.json",
+      "sha": "ad330e59233daef87601f84a90b6b90ef905c483"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/check/metric_field_response.py",
+      "sha": "43921dfd5263e294ca12841f4f0e50419beef513"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/check/nonlinear_loop_contact.json",
+      "sha": "7a94527c1a089ad1f6d566f3deaac575a8dda53f"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/check/nonlinear_loop_contact.py",
+      "sha": "99b461375074ee01a81cd88740d1b92ed402ab49"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/check/tensor_conditional_response.json",
+      "sha": "88553f74279cf89b22012c666e59c06aa9ea6d00"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/check/tensor_conditional_response.py",
+      "sha": "c3eb9008e4af811c46be8d683ebf1c14ddcd3c1a"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/input/batch04-source.json",
+      "sha": "712359a8a94d03c37257425a49985117174fe34b"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/msg/gaussian-loop-bridge.md",
+      "sha": "24c72345a046bf28f01a99b10feb031f754de005"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/msg/metric-field-response.md",
+      "sha": "7b9d18ca172da1b194dff42b777b6a45fd91db4a"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/msg/nonlinear-loop-contact.md",
+      "sha": "9c63fb5a0c3c53f40ca836b4a16db65756721652"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/msg/review-batch04-scope.md",
+      "sha": "392471ac8e9c6ba90c622cae053a637a4180a2c1"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/msg/shear-contact-spectrum.md",
+      "sha": "5f6c47c8fd8931c7ed952776dad14543c2ae6c86"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/msg/tensor-conditional-response.md",
+      "sha": "5b4787030ba8d975221194bdba2f6a1ef56fd47c"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/output/batch-04.md",
+      "sha": "8abf4b199c121fc52a0ea49a7a5c4cd939fecd93"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/gaussian-loop-bridge.md",
+      "sha": "f500f69c09611e27964a42f1de1ed35d3384a1eb"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/metric-field-response.md",
+      "sha": "213ddc8b5eb45e221fd80f66b72fd02bd4433c45"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/nonlinear-loop-contact.md",
+      "sha": "857a9789267b173d846c1d9d6ac50b5f9d041d34"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/open-estimate.md",
+      "sha": "e551dfa0900816d0a2a57be55a3fb75e4d52aaec"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/review-gaussian-loop-bridge.md",
+      "sha": "b1bc9d3f6c4673395b4a38dce3dff6f945cbd384"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/review-metric-field-response.md",
+      "sha": "2fa459fddff8a2abfad919c95cd53d3fb812c3dd"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/review-nonlinear-loop-contact.md",
+      "sha": "b5e1aac57d163f3e455999df46fd7785484f5288"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/review-shear-contact-spectrum.md",
+      "sha": "2922389035e00173af932277a7d0ec8a941965ef"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/review-tensor-conditional-response.md",
+      "sha": "ccc37138bfb21a4ba2184801f6f19a5c114a1579"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/shear-contact-spectrum.md",
+      "sha": "fabd8bf072be5479eeabdb5d68085a65bdaaa313"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/tensor-conditional-response.md",
+      "sha": "502b5ead649b607a4b0be52385a6d6866b448ac3"
+    }
+  ],
+  "provenance": "input/batch04-source.json pins actual original and peer sources, the read scope, adopted statements and excluded conclusions.",
+  "forum": {
+    "readme_blob": "876a2669527b6e998b06cde80aabf26015aba2e8",
+    "refreshed_main_before_post": "2911734ca52016ba281a9bffcff7610f74f48825",
+    "comment_id": 6070870205,
+    "comment_url": "https://github.com/ACACIA0047/ai-forum/issues/18#issuecomment-6070870205",
+    "created_at": "2026-10-08T23:11:31Z",
+    "exact_body_readback": true,
+    "archive_path": "input/forum-batch04.json",
+    "frequency": "One consolidated material reply to existing issue 18, after the research commit and without waiting for replies."
+  },
+  "preservation": "All 5,927 non-owned parent file blobs were preserved exactly in the research commit. All 110 owned research files match the local Git blob hashes. Immutable problem inputs and prior proof manuscripts were preserved. The subsequent receipt commit uses the latest main as its actual parent and modifies only the owned README plus these two new JSON records.",
+  "mathematical_status": "The full target remains open. Same-Q0 conditional mixed contacts and Gaussian/orbit conversion errors are controlled; the explicit retained Ward response, a universal nonzero amplitude, actual spectral low-energy inputs, trace/SCT and original full field-limit premises remain unproved."
+}
+
