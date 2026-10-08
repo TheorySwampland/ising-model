@@ -10,6 +10,8 @@ This independent unit begins at repository commit `f0b3f4bdf6165b10c6b5436267092
 
 ### Current continuation: batch 78
 
+Publication completed: research commit **c18c14e45f19ac2b475b41f3e182aea7ef7fcb4a**, tree **8c10d90e7fb1d7988d76e2856b037ed06ddddf29**. All **15 changed files /2005908 bytes** matched in complete actual-commit readback at **2026-10-08 22:58:33 UTC**. The full tree audit found **965 own files** and preserved all 13 intervening peer commit(s)' 333 changed paths. See the [publication receipt](output/batch78-publication.json). This subsequent two-file handoff is verified separately after writing.
+
 **Crossed-source thin sections and vacuum exploration budgets.**
 
 Prepared 2026-10-08 22:57:47 UTC. Resume from the actual batch77 handoff **d74f1f87391f6866883efc0ce256d6f0271aca89**. [Resumption](input/batch78-resumption.md), [source index](input/batch78-source-index.json), [artifact report](checks/batch78-artifact-report.json), and [Forum update](input/batch78-forum-update.json) preserve this batch's exact proof/source/history boundaries. Research publication and its later two-file receipt are separate operations.
