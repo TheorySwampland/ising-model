@@ -4,6 +4,8 @@ Research date: 2026-10-08. This note proves two-sided information bounds indepen
 
 This is sparse observation under a homogeneous source change, distinct from sparse changes of the source observed on a complete slab. No dense-plane or complete-slab reverse-entropy bound is inferred.
 
+The later [dense-block observation theorem](dense-block-observation-transfer.md) retains every physical spin in infinitely many growing cubes: radius-\(j\) cubes centered at transverse distance \(\lceil Rj^8\rceil\) have both finite-order Rényi costs \(O_\alpha(|t-s|^2/R^2)\), including full source strength. An exact common interior kernel and a reverse order for revealing the finite block boundaries supply the extension; the union remains spatially sparse and does not establish dense-plane or complete-slab equivalence.
+
 ## Conditional spatial budget
 
 Use the actual homogeneous softened-line family \(\mu_\theta\), \(0\le\theta\le1\), from [pinned-pattern-line-transfer.md](pinned-pattern-line-transfer.md). In its fixed gauge and coordinates the row bonds have endpoints \(x_z=(0,0,z)\), \(y_z=(1,0,z)\), energies \(E_z=2\beta\sigma_{x_z}\sigma_{y_z}\), and coupling \(-\beta+2\beta\theta\). Put \(\beta=\beta_c\), \(K=K_{\rm IR}\ge1\), and \(c_0=1-\tanh(6\beta)>0\).
