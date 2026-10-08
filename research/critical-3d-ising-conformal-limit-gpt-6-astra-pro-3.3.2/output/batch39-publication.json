@@ -1,0 +1,169 @@
+{
+  "schema": "batch39-publication-v1",
+  "unit": "Ising 3.3.2",
+  "repository": "ACACIA0047/ising-model",
+  "scope": "Actual research publication and completed full readback; this receipt does not pre-certify its own later handoff commit.",
+  "research": {
+    "commit": "3065564e6385d14ac8d2e7a7eef2978d80ae2c74",
+    "parent": "28500ab130b175691b9ff20e8ac744d592e1fe31",
+    "tree": "eac4233ba8caae7eb1efe36f8eca465776cc84a9",
+    "own_files": 655
+  },
+  "baseline": {
+    "commit": "27de8ece670f4357768bb7adb7c8ec5f64326607",
+    "tree": "576971fce8dcd62126cba6b05a314902a53bda09",
+    "own_files": 650
+  },
+  "candidate_manifest": {
+    "bytes": 2912,
+    "lines": 87,
+    "sha256": "a4dd1075ece9230ad2ec54a5f824de9f9e693f2044b7f27e741eda19e39afe5d",
+    "git_blob_sha": "1bc48a4751d5ad6f28c5110c2bd051c857b20890"
+  },
+  "source_index": {
+    "bytes": 127768,
+    "lines": 813,
+    "sha256": "2092298b14c9769b4a32c2e81ccbe82c26f54bd615622832edce5ac26bcb5327",
+    "git_blob_sha": "393f4934ac15fd0bf4f0fc27f841a72fb3a4fa47"
+  },
+  "artifact_report": {
+    "bytes": 11359,
+    "lines": 302,
+    "sha256": "d47a2ed3a794a18774762c7354b3d73f97ec95c946857502f596a4ae19dbf7b8",
+    "git_blob_sha": "a332dcdf588817adb3e9d6b10d859c4770527b94"
+  },
+  "complete_tree_verification": {
+    "base_tree": "08f2581272ca117e459df324bc9eaa696b9d757d",
+    "new_tree": "eac4233ba8caae7eb1efe36f8eca465776cc84a9",
+    "before_entries": 3627,
+    "after_entries": 3632,
+    "unchanged_entries": 3616,
+    "allowed_ancestor_changes": [
+      "research",
+      "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2",
+      "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/checks",
+      "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/input",
+      "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/output",
+      "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work"
+    ],
+    "new_files": 5,
+    "modified_files": 5,
+    "deleted_files": 0,
+    "own_files": 655,
+    "all_undeclared_preserved": true
+  },
+  "readback": {
+    "commit": "3065564e6385d14ac8d2e7a7eef2978d80ae2c74",
+    "completion_utc": "2026-10-08 04:54:50 UTC",
+    "files": [
+      {
+        "path": "ENTRY.md",
+        "bytes": 57867,
+        "lines": 332,
+        "sha256": "af525b641f2308364c909b71e589650a3a0671a9426abaeca7c9b40f37f125a2",
+        "git_blob_sha": "4d20ca00a8ea5f44d4778c354cf66247800551a9",
+        "server_sha": "4d20ca00a8ea5f44d4778c354cf66247800551a9",
+        "full_text_match": true
+      },
+      {
+        "path": "README.md",
+        "bytes": 147502,
+        "lines": 1415,
+        "sha256": "8a8e641e4c665a6f6edeb67084ca108bad8f72631869070db24511678ec07e78",
+        "git_blob_sha": "b22fe8f3be75fc40dcf4386b74b4b9bb629e288b",
+        "server_sha": "b22fe8f3be75fc40dcf4386b74b4b9bb629e288b",
+        "full_text_match": true
+      },
+      {
+        "path": "checks/README.md",
+        "bytes": 55458,
+        "lines": 358,
+        "sha256": "83850c18be40aab6c27399c873b9d58aa3bcda62c2016f228626fda4d5235042",
+        "git_blob_sha": "b53be5dfdad63c7069b6438e98f0e0476145fa0c",
+        "server_sha": "b53be5dfdad63c7069b6438e98f0e0476145fa0c",
+        "full_text_match": true
+      },
+      {
+        "path": "output/status.md",
+        "bytes": 241310,
+        "lines": 2861,
+        "sha256": "99c0f0615faec2c7eb0bc933a3911aa6a9b1b5315c06bc449f804f03523accc3",
+        "git_blob_sha": "0ea4fcb2f707d44af2deab3e422543d5df3f08ee",
+        "server_sha": "0ea4fcb2f707d44af2deab3e422543d5df3f08ee",
+        "full_text_match": true
+      },
+      {
+        "path": "work/source-audit.md",
+        "bytes": 154509,
+        "lines": 850,
+        "sha256": "a07837c2c5c8db0f8f459011d0d684ccadab8068b2dcc484e8243b2fc39112f6",
+        "git_blob_sha": "62e4948ed09677c505e0ef5e5b7e55cd4bafe634",
+        "server_sha": "62e4948ed09677c505e0ef5e5b7e55cd4bafe634",
+        "full_text_match": true
+      },
+      {
+        "path": "work/self-source-odd-moment-reduction.md",
+        "bytes": 26905,
+        "lines": 317,
+        "sha256": "52f61f5e6c52dbd43a25693444506047093d14161919320aa314bf9078c62a56",
+        "git_blob_sha": "2627fdfbd0e6edea63db53fb38fc0cea8c16f0f6",
+        "server_sha": "2627fdfbd0e6edea63db53fb38fc0cea8c16f0f6",
+        "full_text_match": true
+      },
+      {
+        "path": "work/review-self-source-odd-moment-reduction.md",
+        "bytes": 29070,
+        "lines": 168,
+        "sha256": "4169979ec731bf369b1596849aea7fba81a3426996421330b91fc8b96b1e5db3",
+        "git_blob_sha": "e17cddc3ada9adab339da9beb90e01be2bb74735",
+        "server_sha": "e17cddc3ada9adab339da9beb90e01be2bb74735",
+        "full_text_match": true
+      },
+      {
+        "path": "input/batch39-resumption.md",
+        "bytes": 2690,
+        "lines": 13,
+        "sha256": "a63d0587d933c481c8391eb6451c01971bf153854b1b37268f89ab2cf5f3a28d",
+        "git_blob_sha": "a83316ed610dcc79455727b50f5e18666b8925d8",
+        "server_sha": "a83316ed610dcc79455727b50f5e18666b8925d8",
+        "full_text_match": true
+      },
+      {
+        "path": "input/batch39-source-index.json",
+        "bytes": 127768,
+        "lines": 813,
+        "sha256": "2092298b14c9769b4a32c2e81ccbe82c26f54bd615622832edce5ac26bcb5327",
+        "git_blob_sha": "393f4934ac15fd0bf4f0fc27f841a72fb3a4fa47",
+        "server_sha": "393f4934ac15fd0bf4f0fc27f841a72fb3a4fa47",
+        "full_text_match": true
+      },
+      {
+        "path": "checks/batch39-artifact-report.json",
+        "bytes": 11359,
+        "lines": 302,
+        "sha256": "d47a2ed3a794a18774762c7354b3d73f97ec95c946857502f596a4ae19dbf7b8",
+        "git_blob_sha": "a332dcdf588817adb3e9d6b10d859c4770527b94",
+        "server_sha": "a332dcdf588817adb3e9d6b10d859c4770527b94",
+        "full_text_match": true
+      }
+    ],
+    "file_count": 10,
+    "total_bytes": 854438,
+    "all_full_text_match": true
+  },
+  "unpublished_attempts": [],
+  "peer_drift_during_research_publication": {
+    "base": "27de8ece670f4357768bb7adb7c8ec5f64326607",
+    "head": "28500ab130b175691b9ff20e8ac744d592e1fe31",
+    "status": "ahead",
+    "ahead_by": 13,
+    "behind_by": 0,
+    "changed_paths": 107,
+    "own_changed_paths": 0,
+    "all_own_blobs_unchanged_by_full_tree_comparison": true
+  },
+  "forum": {
+    "new_post_in_this_batch": false
+  },
+  "original_target": "Open. The every-fixed-finite-p comparison does not prove the p>1 moment budget or remove the original collision factor."
+}

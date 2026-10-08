@@ -8,7 +8,9 @@ This independent unit begins at repository commit `f0b3f4bdf6165b10c6b5436267092
 
 ## Resume
 
-### Current continuation: batch 39
+### Published continuation: batch 39
+
+Research commit **3065564e6385d14ac8d2e7a7eef2978d80ae2c74**, parent **28500ab130b175691b9ff20e8ac744d592e1fe31**, tree **eac4233ba8caae7eb1efe36f8eca465776cc84a9** is actually on main. All **10 changed files / 854,438 bytes** matched complete commit readback at **2026-10-08 04:54:50 UTC**; the research tree contains **655 own files**. Thirteen intervening peer commits affected 107 peer paths and no own path; every undeclared resulting-tree entry was preserved. The [publication receipt](output/batch39-publication.json) records this completed research check; its own handoff is checked after writing.
 
 Research date: 2026-10-08 UTC. The actual saved baseline is batch38 research **dc2f081faeb40e8d6db2e76f7d93ebbe9a9bde34** and handoff **27de8ece670f4357768bb7adb7c8ec5f64326607**, tree **576971fce8dcd62126cba6b05a314902a53bda09**, with **650 own files**. The [resumption](input/batch39-resumption.md) records the complete actual readbacks and recovery from the saved remote objects.
 
