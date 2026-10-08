@@ -2,6 +2,8 @@
 
 Research date: 2026-10-08. In the original thermal window, the mean retained loss is at least a fixed positive fraction of the actual entropy term \(S=(L+\mathcal K)/\tau\). Along the unchanged staircase, the query-refund remainder is negligible relative to either retained mean. Local rectangular domains with an optional pendant edge remove the window-boundary error and also give an exponential moment for the full query count. The compensated bracket's sign remains open.
 
+This lower floor concerns the baseline retained loss. The later [compensated-cost cap](retained-cost-compensation.md) retains its cooled integral, bounds the signed difference, and saves a fixed positive fraction of actual \(S\) from the previous observer correction. The result here therefore does not obstruct net compensated improvement. Control of the remaining aggregate cap relative to \(S\), and the bracket's sign, remain open.
+
 ## Original window and local obstruction
 
 Keep the four original fixed nonnegative smooth profiles, their product endpoint weights and common normalization, the prescribed homogeneous critical free state, and the complete adaptive charge-stopping rule. The policy may be any fixed nonanticipating function of exposed history and an independent random seed; each query starts at a vertex with nonzero exposed residual charge. It stops when those charges vanish. All queried zero residues remain in its edge set \(F\).

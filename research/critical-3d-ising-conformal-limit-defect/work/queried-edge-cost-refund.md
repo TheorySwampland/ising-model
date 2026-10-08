@@ -2,6 +2,8 @@
 
 Research date: 2026-10-08. The full stopping-record deletion cost pays a fixed positive fraction of the entropy certificate's positive term. It therefore cannot become negligible on the original thermal staircase. Retaining the cooled integral in the exact identity refunds the compulsory queried-edge contribution, leaving the retained-edge loss and a coefficient bounded by \(C\sqrt\tau\). No source-scale upper bound for the remaining loss is proved.
 
+The subsequent [retained-cost compensation theorem](retained-cost-compensation.md) also keeps the cooled retained loss and caps the signed baseline-minus-averaged-cooled difference edge by edge. Its explicit observer saves a fixed positive fraction of actual \(S\) from the former correction along the unchanged staircase. The raw retained-cost lower floor does not preclude this net improvement; the remaining aggregate cap relative to \(S\) and the compensated bracket's sign remain open.
+
 ## Actual record and exact split
 
 Keep the four original profiles and normalization, the prescribed homogeneous critical free state, and a fixed complete charge-stopping rule. For a finite response window \(W\), its critical record \(F,\eta\) has law \(\zeta_0\). Define
