@@ -1,0 +1,273 @@
+{
+  "unit": "Ising 3.3.7",
+  "batch": "004",
+  "status": "Stopped optional floating-point exploration. No general sign theorem. No scan was repeated when preparing this archive.",
+  "invocation": "Explicit execution with uv repeats the corresponding scan; none is imported or run by mixed_response.py.",
+  "output_provenance": "The original stdout was observed in tool output, not written to a log file. The summary below transcribes its final counts and maximum records; it is not claimed to be a byte-for-byte stdout capture.",
+  "script": [
+    {
+      "kind": "mixed_four_point",
+      "original_scratch_path": "/tmp/ising337_mixed_probe.py",
+      "original_sha256": "fde8823fa1f6b23bee3cd60519b1e88f03e73e639a1ca34179c33b1b79dd17d9",
+      "published_path": "check/mixed_response_probe.py",
+      "published_sha256": "244b6b15cc93859882d10ad236e8ea4ab16b39c93367c71631a43c856b6a334e",
+      "portability_changes": [
+        "Replace the absolute approved-checker path by a path relative to this script.",
+        "Prepend an optional-exploration docstring."
+      ]
+    },
+    {
+      "kind": "prescribed_update_word",
+      "original_scratch_path": "/tmp/ising337_mixed_update_probe.py",
+      "original_sha256": "5babc55ffeee77769cb1560470c1133c2725bbaf127114a9cc869ab85a45e06f",
+      "published_path": "check/mixed_response_word.py",
+      "published_sha256": "7b4f0d05e5214a033596a400a853917aab5d77ef16caa4cab3ae34e5ca0529c2",
+      "portability_changes": [
+        "Read the copied mixed probe header relative to this script; the split point and executed header are unchanged.",
+        "Prepend an optional-exploration docstring."
+      ]
+    },
+    {
+      "kind": "conditional_variance",
+      "original_scratch_path": "/tmp/ising337_conditional_probe.py",
+      "original_sha256": "eac06cfa1dff764084e9eb600a19bcbf4af431ed668a8bf02cabf666f7fe4443",
+      "published_path": "check/mixed_response_local.py",
+      "published_sha256": "c3aa12f7763e9a20decb0653e925cffc63efdb6accf3f570771939508dbb84b6",
+      "portability_changes": [
+        "Prepend an optional-exploration docstring."
+      ]
+    }
+  ],
+  "observed_output": {
+    "mixed_four_point": {
+      "completed_graph": [
+        "star3",
+        "star4",
+        "star5",
+        "double_star",
+        "cube"
+      ],
+      "cumulative_tested": [
+        162000,
+        516375,
+        1196775,
+        1877175,
+        2654775
+      ],
+      "largest": {
+        "value": 3.259133938000753e-31,
+        "graph": "star3",
+        "couplings": [
+          0.1,
+          0.1,
+          0.1
+        ],
+        "triple": [
+          3,
+          3,
+          3
+        ],
+        "future": 0,
+        "time": 100.0
+      },
+      "positive_threshold": 1e-07,
+      "witness_found": false
+    },
+    "prescribed_update_word": {
+      "completed_graph": [
+        "star3",
+        "star4",
+        "star5",
+        "double_star",
+        "cube"
+      ],
+      "cumulative_tested": [
+        1400000,
+        4462500,
+        10342500,
+        16222500,
+        21022500
+      ],
+      "largest": {
+        "value": -4.284975427126053e-18,
+        "graph": "star3",
+        "couplings": [
+          0.04992257571404976,
+          0.047629498351027415,
+          0.13247774689223862
+        ],
+        "triple": [
+          1,
+          1,
+          2
+        ],
+        "future": 2,
+        "update_sequence": [
+          0,
+          1,
+          2,
+          0,
+          3,
+          3,
+          1,
+          0,
+          2,
+          2,
+          0,
+          2,
+          3,
+          1,
+          2,
+          0,
+          3,
+          0,
+          3,
+          1,
+          3,
+          0,
+          2,
+          1,
+          0,
+          0,
+          1,
+          0,
+          0,
+          2,
+          3,
+          1,
+          3,
+          0,
+          0,
+          1,
+          0,
+          3,
+          2,
+          1,
+          2,
+          3,
+          0,
+          2,
+          3,
+          1,
+          1,
+          1,
+          0,
+          1
+        ]
+      },
+      "positive_threshold": 1e-07,
+      "witness_found": false
+    },
+    "conditional_variance": {
+      "completed_graph": [
+        "cube",
+        "complete5",
+        "complete6",
+        "octahedron",
+        "ladder6"
+      ],
+      "cumulative_tested": [
+        44800,
+        54800,
+        72800,
+        90800,
+        249200
+      ],
+      "largest": {
+        "value": 2.7755575615628914e-15,
+        "graph": "ladder6",
+        "site": 3,
+        "pair": [
+          4,
+          5
+        ],
+        "edges": [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            3,
+            4
+          ],
+          [
+            4,
+            5
+          ],
+          [
+            6,
+            7
+          ],
+          [
+            7,
+            8
+          ],
+          [
+            8,
+            9
+          ],
+          [
+            9,
+            10
+          ],
+          [
+            10,
+            11
+          ],
+          [
+            0,
+            6
+          ],
+          [
+            1,
+            7
+          ],
+          [
+            2,
+            8
+          ],
+          [
+            3,
+            9
+          ],
+          [
+            4,
+            10
+          ],
+          [
+            5,
+            11
+          ]
+        ],
+        "couplings": [
+          0.17073007125016287,
+          0.025252863099370287,
+          0.1278305553349701,
+          0.007582281104854435,
+          7.100722280074127,
+          0.013224734223131819,
+          1.272008143638089,
+          0.024638680435877157,
+          0.43734781158011865,
+          0.3436596217238129,
+          1.1774766163630743,
+          0.0159466887216027,
+          6.2133993664779545,
+          0.01572217476255243,
+          6.673779127853946,
+          0.027138491491028708
+        ]
+      },
+      "positive_threshold": 1e-08,
+      "witness_found": false
+    }
+  }
+}

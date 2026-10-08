@@ -1,0 +1,357 @@
+{
+  "unit": "Ising 3.3.7",
+  "batch": "004",
+  "model_boundary": "Finite exact checks support identities; no scaling or non-Gaussian lower bound is inferred.",
+  "chord_certificate": [
+    {
+      "vertices": 3,
+      "edges": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ]
+      ],
+      "activities": [
+        "3",
+        "3"
+      ],
+      "raw_weights": [
+        "1",
+        "2",
+        "3"
+      ],
+      "raw_variance": "22",
+      "exact_chord_checks": 16,
+      "reversible_endpoint_checks": 24,
+      "rows": [
+        {
+          "generator_order": 0,
+          "chord_power": 0,
+          "exact_raw_value": "207/20"
+        },
+        {
+          "generator_order": 0,
+          "chord_power": 2,
+          "exact_raw_value": "1167/10"
+        },
+        {
+          "generator_order": 0,
+          "chord_power": 4,
+          "exact_raw_value": "60858/25"
+        },
+        {
+          "generator_order": 0,
+          "chord_power": 6,
+          "exact_raw_value": "2154888/35"
+        },
+        {
+          "generator_order": 1,
+          "chord_power": 0,
+          "exact_raw_value": "-147/20"
+        },
+        {
+          "generator_order": 1,
+          "chord_power": 2,
+          "exact_raw_value": "-418/5"
+        },
+        {
+          "generator_order": 1,
+          "chord_power": 4,
+          "exact_raw_value": "-42168/25"
+        },
+        {
+          "generator_order": 1,
+          "chord_power": 6,
+          "exact_raw_value": "-208992/5"
+        },
+        {
+          "generator_order": 2,
+          "chord_power": 0,
+          "exact_raw_value": "417/50"
+        },
+        {
+          "generator_order": 2,
+          "chord_power": 2,
+          "exact_raw_value": "4849/50"
+        },
+        {
+          "generator_order": 2,
+          "chord_power": 4,
+          "exact_raw_value": "239046/125"
+        },
+        {
+          "generator_order": 2,
+          "chord_power": 6,
+          "exact_raw_value": "8164536/175"
+        },
+        {
+          "generator_order": 3,
+          "chord_power": 0,
+          "exact_raw_value": "-303/25"
+        },
+        {
+          "generator_order": 3,
+          "chord_power": 2,
+          "exact_raw_value": "-718/5"
+        },
+        {
+          "generator_order": 3,
+          "chord_power": 4,
+          "exact_raw_value": "-351528/125"
+        },
+        {
+          "generator_order": 3,
+          "chord_power": 6,
+          "exact_raw_value": "-477600/7"
+        }
+      ]
+    },
+    {
+      "vertices": 5,
+      "edges": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          0,
+          4
+        ]
+      ],
+      "activities": [
+        "3",
+        "3",
+        "3",
+        "3"
+      ],
+      "raw_weights": [
+        "1",
+        "2",
+        "0",
+        "3",
+        "1"
+      ],
+      "raw_variance": "53/2",
+      "exact_chord_checks": 16,
+      "reversible_endpoint_checks": 160,
+      "rows": [
+        {
+          "generator_order": 0,
+          "chord_power": 0,
+          "exact_raw_value": "4467/410"
+        },
+        {
+          "generator_order": 0,
+          "chord_power": 2,
+          "exact_raw_value": "66607/410"
+        },
+        {
+          "generator_order": 0,
+          "chord_power": 4,
+          "exact_raw_value": "9333867/2050"
+        },
+        {
+          "generator_order": 0,
+          "chord_power": 6,
+          "exact_raw_value": "447125421/2870"
+        },
+        {
+          "generator_order": 1,
+          "chord_power": 0,
+          "exact_raw_value": "-699/82"
+        },
+        {
+          "generator_order": 1,
+          "chord_power": 2,
+          "exact_raw_value": "-11039/82"
+        },
+        {
+          "generator_order": 1,
+          "chord_power": 4,
+          "exact_raw_value": "-313851/82"
+        },
+        {
+          "generator_order": 1,
+          "chord_power": 6,
+          "exact_raw_value": "-75679449/574"
+        },
+        {
+          "generator_order": 2,
+          "chord_power": 0,
+          "exact_raw_value": "839649/84050"
+        },
+        {
+          "generator_order": 2,
+          "chord_power": 2,
+          "exact_raw_value": "6678002/42025"
+        },
+        {
+          "generator_order": 2,
+          "chord_power": 4,
+          "exact_raw_value": "1906774599/420250"
+        },
+        {
+          "generator_order": 2,
+          "chord_power": 6,
+          "exact_raw_value": "46107220281/294175"
+        },
+        {
+          "generator_order": 3,
+          "chord_power": 0,
+          "exact_raw_value": "-28113/2050"
+        },
+        {
+          "generator_order": 3,
+          "chord_power": 2,
+          "exact_raw_value": "-8683859/42025"
+        },
+        {
+          "generator_order": 3,
+          "chord_power": 4,
+          "exact_raw_value": "-2441846343/420250"
+        },
+        {
+          "generator_order": 3,
+          "chord_power": 6,
+          "exact_raw_value": "-58705672812/294175"
+        }
+      ]
+    }
+  ],
+  "fkg_certificate": {
+    "graph": "three-site induced cubic path with center 0",
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ]
+    ],
+    "tanh_beta": "1/2",
+    "critical_coupling_claim": false,
+    "time": "1/100",
+    "taylor_order": 4,
+    "generator_norm_bound": 6,
+    "matrix_tail_bound": "81/6250000000",
+    "leading_determinant": "-9/6400",
+    "determinant_interval": [
+      "-223599054430947169/1638400000000000000000000",
+      "-223591700395276129/1638400000000000000000000"
+    ],
+    "determinant_interval_decimal": [
+      -1.3647403224545116e-07,
+      -1.3646954369828865e-07
+    ],
+    "lattice_condition_fails": true,
+    "actual_C_positive_claim": false,
+    "rows": [
+      {
+        "leaves": [
+          -1,
+          -1
+        ],
+        "leading_coefficient": "9/320",
+        "taylor_joint_probability": "1418614971/5120000000000",
+        "error_bound": "81/200000000000",
+        "lower_bound": "7093064487/25600000000000",
+        "upper_bound": "7093085223/25600000000000"
+      },
+      {
+        "leaves": [
+          -1,
+          1
+        ],
+        "leading_coefficient": "3/64",
+        "taylor_joint_probability": "472863383/1024000000000",
+        "error_bound": "243/200000000000",
+        "lower_bound": "11821553471/25600000000000",
+        "upper_bound": "11821615679/25600000000000"
+      },
+      {
+        "leaves": [
+          1,
+          -1
+        ],
+        "leading_coefficient": "3/64",
+        "taylor_joint_probability": "472863383/1024000000000",
+        "error_bound": "243/200000000000",
+        "lower_bound": "11821553471/25600000000000",
+        "upper_bound": "11821615679/25600000000000"
+      },
+      {
+        "leaves": [
+          1,
+          1
+        ],
+        "leading_coefficient": "9/320",
+        "taylor_joint_probability": "1418614971/5120000000000",
+        "error_bound": "729/200000000000",
+        "lower_bound": "7092981543/25600000000000",
+        "upper_bound": "7093168167/25600000000000"
+      }
+    ]
+  },
+  "stopped_exploration": {
+    "proof_status": "Exploratory floating point evidence only; no general sign theorem.",
+    "repeat_by_default": false,
+    "seed": 337004,
+    "mixed_four_point": {
+      "object": "cum(sigma_i(0), sigma_j(0), sigma_k(0), sigma_l(t))",
+      "graphs": [
+        "star3",
+        "star4",
+        "star5",
+        "double_star",
+        "cube"
+      ],
+      "graph_definition": "Stars centered at 0; double_star edges 01,02,03,14,15; binary cube edges at Hamming distance one.",
+      "triples": "all combinations with replacement, with every future vertex",
+      "couplings": "five homogeneous samples .1,.3,.6,1.2,2.4; then exp(uniform(-4,1.5)) independently per edge, twenty samples per graph except five on cube",
+      "time": "0 followed by geomspace(.001,100,80)",
+      "coupling_instances": 110,
+      "tensor_time_values": 2654775,
+      "no_positive_witness_above": 1e-07,
+      "largest_float": 3.259133938000753e-31
+    },
+    "prescribed_update_word": {
+      "object": "same mixed cumulant after a prescribed heat-bath update word",
+      "graphs": "same as mixed_four_point",
+      "couplings": "five same homogeneous samples, then thirty random samples per non-cube graph and five on cube; same per-edge distribution",
+      "word": "ten independent words of fifty independent uniform vertex choices per coupling instance; test after every prefix",
+      "coupling_instances": 150,
+      "tensor_prefix_values": 21022500,
+      "no_positive_witness_above": 1e-07,
+      "largest_float": -4.284975427126053e-18
+    },
+    "conditional_variance": {
+      "object": "Cov(1-m_i^2, sigma_j sigma_k), all i and j<k",
+      "graphs": [
+        "cube",
+        "complete5",
+        "complete6",
+        "octahedron",
+        "ladder_2_by_6"
+      ],
+      "couplings": "200 instances per graph, exp(uniform(-5,2)) independently per edge",
+      "tested_values": 249200,
+      "no_positive_witness_above": 1e-08,
+      "largest_float": 2.7755575615628914e-15
+    },
+    "stopping_reason": "No analytic closure obtained. Stop scans and retain only the finite-pulse theorem and the exact two-time lattice obstruction."
+  }
+}

@@ -4,10 +4,24 @@
 
 The complete target in [input/problem.md](input/problem.md) remains open. This unit follows [ENTRY.md](ENTRY.md) and retains the full requirements: fixed pure-power normalization, convergence on the complete real mesh in tempered distributions and all Schwartz mixed moments, non-Gaussianity, full OS properties, off-diagonal regularity, and full Möbius covariance.
 
-**Current batch:** [Batch 003 — response scales and Gaussian cluster cancellation](output/batch-003.md).  
-**Prior batches:** [Batch 002 — positive dynamic source law and transfer boundaries](output/batch-002.md); [Batch 001 — quadratic sources and boundary information](output/batch-001.md).
+**Current batch:** [Batch 004 — scale density, cluster concentration and finite magnetic response](output/batch-004.md).  
+**Prior batches:** [Batch 003 — response scales and Gaussian cluster cancellation](output/batch-003.md); [Batch 002 — positive dynamic source law and transfer boundaries](output/batch-002.md); [Batch 001 — quadratic sources and boundary information](output/batch-001.md).
 
-Batch 003 starts from remote main `dcf15c53ab9b5da2c509c1e71ac56d37c896b5ef`. In the **specified original infinite critical free state**, it localizes the fourth-deficit response beyond every subdiffusive time on a sequence of susceptibility record scales, without assuming a critical exponent. It also gives an actual finite Ising family in which a macroscopic ordinary FK cluster coexists with a Gaussian spin limit through exact variance compensation. The scale-uniform negative covariance needed for a non-Gaussian witness remains missing.
+Batch 004 starts from remote main 3a3508a4335e81173eb42b3517cce6b2e4fddad2. It proves an all-real-scale ordinary-FK short-pair variance bound, a positive-logarithmic-density set of real scales with heat-bath time/mark localization, and a fixed-field pulse certificate for the fourth deficit. A separate full-cubic force theorem rules out strong raw-source generator eigenfunction approximation while retaining the scalar nonlinear projection as the relevant unresolved observable. The positive non-Gaussian gap and complete conformal limit remain open.
+
+## Batch 004 result
+
+| Result | Status and scope | Complete proof |
+| --- | --- | --- |
+| \(\Xi(2N)\le8\Xi(N)\), and a real-scale set \(\mathcal E_\eta\) of lower logarithmic density at least \((1-\eta)/(3-\eta)\) | Proved in the original critical state by Gaussian covariance positivity and Pliss-type record counting. No bounded gaps, regular variation or full-mesh conclusion. | [Scale density](work/scale-density.md) |
+| Slow heat-bath response and separated marks on \(\mathcal E_\eta\), with a joint signed localization error | Proved for the same positive joint law. The already reviewed unit-2 local correction is explicitly inherited. The remaining late endpoint expectation has no proved negative gap. | [Joint localization](work/scale-density.md) |
+| \(\operatorname{Var}_\phi U_{N,r}\le C(r/N)^3\) for ordinary-FK short-pair mass | Proved for every real \(N,r\ge1\), without a critical exponent or susceptibility ratio. Concentration does not imply its mean vanishes. Centered variance fluctuations come from long pairs. | [Cluster flow](work/cluster-flow.md) |
+| Small-cluster fourth mass and variance compensation can both be removed with an explicit error | Proved when \(q_{N,r}^2=EU_{N,r}^2\) is small; the scale-density set gives \(q_{N,r}=O((r/N)^\eta)\). The ordinary-FK law remains separate from the heat-bath endpoint law. | [Cluster truncation](work/cluster-flow.md) |
+| \(D/9-2\sqrt p\le\rho(t)-m(1,t)\le D/6+2\sqrt p\), with no fixed Taylor remainder | Proved for actual positive variance-one sources, including fixed \(\ell^1\) sources in the critical state. Initial field \(a_x\), then original zero-field dynamics. The exact pulse time law tilts the zero-bias chord, not the endpoint. | [Finite pulse](work/mixed-response.md) |
+| Strict microscopic force coefficient and failure of strong relative raw-source eigenfunction approximation | Proved on the full cubic lattice at every real source scale. It does not exclude Gaussian static/process limits or corrected observables. The weak scalar Stein identity has a vanishing error with no rate. | [Spectral bridge](work/spectral-bridge.md) |
+| Finite tree violates \(D\ge ES_4\); actual two-time path law violates the FKG lattice condition | Exact scoped obstructions. Neither is a counterexample to the full critical cubic model or to the remaining actual response-covariance sign. | [Tree](work/cluster-flow.md), [two-time law](work/mixed-response.md) |
+
+The four proofs have independent reviews. The batch report explains the remaining quantitative comparison; no variance-normalized source interface is substituted for the fixed-power field problem.
 
 ## Batch 003 results
 
@@ -36,33 +50,28 @@ The semigroup/Stein and Doob mechanisms have standard antecedents, explicitly cr
 
 ## Concrete next estimate
 
-For every real \(N\ge1\), define
+For every real \(N\ge1\), use
 \[
-w_N(x)=e^{-|x|^2/(2N^2)},\quad
-V_N=E\Big(\sum_xw_N(x)\sigma_x\Big)^2,\quad
-Y_N=\sum_x\frac{w_N(x)}{\sqrt{V_N}}\sigma_x.
+ w_N(x)=e^{-|x|^2/(2N^2)},\quad
+ V_N=E\Big(\sum_xw_N(x)\sigma_x\Big)^2,\quad
+ Y_N=\sum_x\frac{w_N(x)}{\sqrt{V_N}}\sigma_x,\quad
+ D_N=3-EY_N^4.
 \]
-Let \(T_N\) be the nonnegative heat-bath response in the [proof](work/semigroup-stein.md), with \(ET_N=1\). Then
+Let \(\rho_N(t)=\langle Y_N,P_tY_N\rangle\), and prepare the actual initial source field by \(d\mu_{N,h}/d\mu=e^{hY_N}/Ee^{hY_N}\). Its post-pulse mean is \(m_N(h,t)=E_{\mu_{N,h}}P_tY_N\). Batch 004 proves
 \[
-3-EY_N^4
-=-3\operatorname{Cov}(T_N,Y_N^2)
-+O\!\left((N^3\chi_{\lfloor N\rfloor})^{-1}\right).
+ D_N/9-2\sqrt{1-\rho_N(t)}
+ \le \rho_N(t)-m_N(1,t)
+ \le D_N/6+2\sqrt{1-\rho_N(t)}.
 \]
-A proof of
-\[
-\limsup_{N\to\infty}\operatorname{Cov}(T_N,Y_N^2)<0
-\]
-would provide a persistent fourth deficit. This remains unproved. The variance normalization here is not the fixed \(c\,a^{3-\Delta}\) normalization required in the full problem.
+On the proved positive-logarithmic-density set \(\mathcal E_\eta\), the error tends to zero at \(t_N=N^2/\log N\). A positive uniform lower bound on the finite-pulse gap there would therefore give a fourth-deficit gap there. Neither lower bound is presently proved. Extending to the full mesh and obtaining the specified fixed normalization would still require new arguments.
 
-Batch 003 makes the time range more precise. On its susceptibility record scales, for every \(t_k=o(N_k^2)\),
+The heat-bath formulation locates the deficit in a late endpoint-square expectation with separated source marks. The ordinary-FK formulation is
 \[
-3-EY_{N_k}^4
-=-3E_{\mathbb Q_{N_k}}\big[(Y_{N_k}^2-1)
-                  \mathbf1_{\{\mathcal T>t_k\}}\big]+o(1).
+ D_N=2E_\phi S_4-3\operatorname{Var}_\phi S_2.
 \]
-The early-time **absolute** covariance integral tends to zero. The needed step is a strictly negative, scale-uniform late-time expectation for these actual configuration-dependent gradients, and eventually control on the full real mesh. Their positivity and long times alone do not give that gap. A local even-observable self-averaging theorem cannot be applied directly to this nonlocal response.
+The new full-scale variance bound removes the fluctuating short-pair contribution; on \(\mathcal E_\eta\), small-diameter clusters can be removed from both terms with an explicit error. The still necessary estimate compares the surviving large-cluster fourth mass with its variance compensation. These FK and heat-bath configurations cannot be identified from their shared source-pair marginal.
 
-The earlier quadratic-source formulation remains equivalent at the fourth-deficit level: prove a uniform bound on \(E e^{Y_N^2/2}\) for this original positive source. Batch 001 supplies sharp comparison inequalities, not the needed bound.
+The earlier negative-response covariance and quadratic-source formulations remain in the retained proofs. In particular, batch 001 compares \(Ee^{Y_N^2/2}\) to \(D_N^{-1/4}\). It gives comparison inequalities, not the required uniform quadratic-source bound.
 
 ## Retained batch 001 results
 
@@ -73,6 +82,15 @@ The earlier quadratic-source formulation remains equivalent at the fourth-defici
 | Fisher information \(G(2Re_1)\), Shannon information asymptotic to \(G(2Re_1)/2\) with explicit relative error | The specified critical state, using the inherited whole-plane factorization and established critical continuity. No decay exponent is obtained. | [Local-source information](work/information-flow.md) |
 
 ## Proof review and records
+
+Every batch-004 main proof has an independent review:
+
+- [Scale-density review](msg/scale-density-review.md), by cluster_flow.
+- [Cluster-flow review](msg/cluster-flow-review.md), by spectral_bridge.
+- [Finite-pulse review](msg/mixed-response-review.md), by root.
+- [Spectral-bridge review](msg/spectral-bridge-review.md), by root.
+
+The [batch-004 synthesis review](msg/batch-004-review.md), by spectral_bridge, checks the report, ledger and current index against the approved scopes without repeating the proofs.
 
 Every batch-003 main proof has an independent review:
 
@@ -91,12 +109,15 @@ The retained batch-002 reviews are:
 - [Code-structure review](msg/code-structure-review.md), by root.
 - [Dual-surface review](msg/dual-surface-review.md), by zero_spectrum.
 
-Current sources and identities are recorded in [source-003](input/source-003.json) and [manifest-003](output/manifest-003.json). Earlier records remain in [source-002](input/source-002.json), [manifest-002](output/manifest-002.json), [source-001](input/source-001.json), [manifest-001](output/manifest-001.json), and their batch reports. Earlier manifests record the corresponding historical versions of this index.
+Current sources and identities are recorded in [source-004](input/source-004.json) and [manifest-004](output/manifest-004.json). Earlier records remain in [source-003](input/source-003.json), [manifest-003](output/manifest-003.json), [source-002](input/source-002.json), [manifest-002](output/manifest-002.json), [source-001](input/source-001.json), [manifest-001](output/manifest-001.json), and their batch reports. Earlier manifests record the corresponding historical versions of this index.
 
 The reproducible finite checks and saved outputs are paired below:
 
 | Check | Saved result |
 | --- | --- |
+| [Short-pair concentration, bridge and tree](check/cluster_flow.py) | [JSON](check/cluster_flow.json) |
+| [Local force and conditional orthogonality](check/spectral_bridge.py) | [JSON](check/spectral_bridge.json) |
+| [Pulse chord and finite-time lattice condition](check/mixed_response.py) | [JSON](check/mixed_response.json) |
 | [Time covariance and cone certificates](check/time_response.py) | [JSON](check/time_response.json) |
 | [Ordinary-FK and cluster zero bias](check/cluster_stein.py) | [JSON](check/cluster_stein.json) |
 | [Gap mode and pendant attenuation](check/quantum_response.py) | [JSON](check/quantum_response.json) |
@@ -106,6 +127,8 @@ The reproducible finite checks and saved outputs are paired below:
 | [Gauge boundary and curvature](check/dual_surface.py) | [JSON](check/dual_surface.json) |
 | [Prior plane calculation](check/plane_rank.py) | [JSON](check/plane_rank.json) |
 | [Prior quadratic-source calculation](check/quadratic_tilt.py) | [JSON](check/quadratic_tilt.json) |
+
+The three stopped batch-004 exploratory scans are preserved as explicitly optional scripts with an [archive and provenance record](check/mixed_response_probe.json). They are not run by the default checker and supply no general sign theorem.
 
 The calculations audit finite identities and numerical examples. Infinite-state statements rely on the written proofs and their explicit assumptions. Test parameter values are not estimates of a critical exponent or critical coupling.
 

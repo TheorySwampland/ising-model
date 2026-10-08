@@ -1,0 +1,119 @@
+{
+  "unit": "Ising 3.3.7",
+  "batch": "004",
+  "status": "PASS",
+  "arithmetic": "fractions.Fraction; no floating point",
+  "walsh": {
+    "states_per_parameter": 64,
+    "parameter_count": 3,
+    "result": [
+      {
+        "theta_tanh_beta": "1/10",
+        "c5": "1600000/12207062101",
+        "degree_five_coefficients_checked": 6,
+        "degree_six_coefficient": "0"
+      },
+      {
+        "theta_tanh_beta": "1/2",
+        "c5": "512/14965",
+        "degree_five_coefficients_checked": 6,
+        "degree_six_coefficient": "0"
+      },
+      {
+        "theta_tanh_beta": "9/10",
+        "c5": "94478400000/1532778358501",
+        "degree_five_coefficients_checked": 6,
+        "degree_six_coefficient": "0"
+      }
+    ]
+  },
+  "geometry": {
+    "relative_centers_checked": 364,
+    "maximum_common_neighbor_count": 2,
+    "centers_for_five_set_collision_check": 63,
+    "unique_five_neighbor_sets": 378
+  },
+  "biased_conditional_component": {
+    "centers": [
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        1,
+        0
+      ]
+    ],
+    "common_neighbor_count": 2,
+    "independent_variables": 10,
+    "states": 1024,
+    "biased_means": [
+      "-3/4",
+      "-7/12",
+      "-5/12",
+      "-1/4",
+      "-1/12",
+      "1/12",
+      "1/4",
+      "5/12",
+      "7/12",
+      "3/4"
+    ],
+    "coefficient_checks": 12,
+    "orthogonal_pair_checks": 4,
+    "conditional_variance": "195894317966069/23509503795600",
+    "selected_bessel_sum": "15959676733/587737594890",
+    "variance_minus_bessel_sum": "195255930896749/23509503795600",
+    "scope": "Biased product algebra only; no sampling of the critical Gibbs state."
+  },
+  "finite_generator": {
+    "vertices": 8,
+    "edges": 12,
+    "states": 256,
+    "theta_tanh_beta": "1/2",
+    "force_spin_and_force_force_pair_checks": 64,
+    "source_count": 2,
+    "source_result": [
+      {
+        "coefficients": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ],
+        "source_variance": "83268/85",
+        "normalized_first_spectral_moment": "425/7196",
+        "normalized_second_spectral_moment": "731/50372",
+        "normalized_third_spectral_moment": "15515/1410416",
+        "normalized_cubic_force_pairing": "49869143/599196528",
+        "cubic_jump_correction": "1553375/299598264"
+      },
+      {
+        "coefficients": [
+          1,
+          -2,
+          0,
+          3,
+          -1,
+          2,
+          4,
+          -3
+        ],
+        "source_variance": "8414/425",
+        "normalized_first_spectral_moment": "37125/58898",
+        "normalized_second_spectral_moment": "209115/206143",
+        "normalized_third_spectral_moment": "21088215/11544008",
+        "normalized_cubic_force_pairing": "979746975/495567772",
+        "cubic_jump_correction": "162084375/247783886"
+      }
+    ],
+    "scope": "Free degree-three cube; six-neighbor lower bound is not asserted here."
+  },
+  "proof_boundary": "Finite algebra checks only. Infinite-volume passage, critical self-averaging, and spectral asymptotics are proved in work/spectral-bridge.md."
+}

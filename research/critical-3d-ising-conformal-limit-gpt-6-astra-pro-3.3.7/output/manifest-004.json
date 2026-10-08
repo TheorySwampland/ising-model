@@ -1,0 +1,367 @@
+{
+  "unit": "Ising 3.3.7",
+  "batch": "004",
+  "status": "original_target_open",
+  "research_date_utc": "2026-10-08",
+  "prepared_at_utc": "2026-10-08T23:06:09.643665+00:00",
+  "initial_remote_sha": "3a3508a4335e81173eb42b3517cce6b2e4fddad2",
+  "prepared_parent_sha": "6593409cab32758207d079c56554d33813c84e42",
+  "prepared_parent_tree_sha": "bd75131aa22546ab7cd9f1fe71d89adc72a40aff",
+  "prior_batch_commit": "7748a22fddd5b49ce5d45ba91031aa1125e97a49",
+  "prior_publication_record_commit": "f8a91e3b52c436deefa67c1c21247b072ace5604",
+  "publication_rule": "Overlay only the listed unit-owned paths on the latest checked remote tree; non-force expected-parent ref update. If main moves, inspect fresh own-unit blobs, retain unrelated work and rebuild on that parent. The prepared parent can be superseded by such a checked retry; the actual published commit records its parent.",
+  "complete_target": "The complete original critical nearest-neighbor unit-coupling free-state problem remains the target: one fixed c and Delta in (1/2,1), full real-mesh S-prime and all Schwartz mixed moments, non-Gaussianity, complete OS including clustering, off-diagonal smoothness, normalized power S2 and all Mobius covariance.",
+  "new_original_state_result": [
+    "Exact Gaussian susceptibility doubling and positive lower logarithmic density of real scales with joint heat-bath time/mark localization.",
+    "All-real-scale ordinary-FK short-pair variance bound C(r/N)^3, with centered long-pair localization and separate small-cluster compensation estimates.",
+    "Fixed nonzero initial-field pulse certificate for the fourth deficit and exact positively tilted zero-bias-chord time law.",
+    "Strict microscopic full-cubic force contribution and failure of strong relative raw-source eigenfunction approximation, alongside an unquantified weak scalar projection interface."
+  ],
+  "authoritative_input_complete_read_and_unchanged": {
+    "ENTRY.md": {
+      "bytes": 5979,
+      "sha256": "0f48c60de105a45a31f733a54a65ca5700bff9055fb0b71f6dab12701e1a1ce8",
+      "git_blob": "347462557b94dbc2fe74460f361b75fd25f2c179"
+    },
+    "input/problem.md": {
+      "bytes": 2354,
+      "sha256": "331b5e45222299eabc7162dc4603c882bae5ebcbda9097b5e1d1ba71caa91634",
+      "git_blob": "30a1064c0386821a8a3653fa52eb0e8791b92a76"
+    },
+    "input/README.md": {
+      "bytes": 1567,
+      "sha256": "3fd0386de280cd236b310f326a26727039022d01bfb79aaa0a317d03d51ae76d",
+      "git_blob": "02994cf624af7409a69c93abdee6c6632034bc06"
+    }
+  },
+  "expected_changed_paths": [
+    "README.md",
+    "check/cluster_flow.json",
+    "check/cluster_flow.py",
+    "check/mixed_response.json",
+    "check/mixed_response.py",
+    "check/mixed_response_local.py",
+    "check/mixed_response_probe.json",
+    "check/mixed_response_probe.py",
+    "check/mixed_response_word.py",
+    "check/spectral_bridge.json",
+    "check/spectral_bridge.py",
+    "input/source-004.json",
+    "msg/batch-004-review.md",
+    "msg/cluster-flow-review.md",
+    "msg/cluster-flow.md",
+    "msg/mixed-response-review.md",
+    "msg/mixed-response.md",
+    "msg/scale-density-review.md",
+    "msg/spectral-bridge-review.md",
+    "msg/spectral-bridge.md",
+    "output/batch-004.md",
+    "output/manifest-004.json",
+    "work/cluster-flow.md",
+    "work/mixed-response.md",
+    "work/scale-density.md",
+    "work/spectral-bridge.md"
+  ],
+  "review": [
+    {
+      "file": "work/scale-density.md",
+      "author": "root",
+      "reviewer": "cluster_flow",
+      "sha256": "09edb7eedf675c58345d5af7d7517c31c1c6c40858647bfaafeb15703f4b40d1",
+      "record": "msg/scale-density-review.md",
+      "scope": "Exact Gaussian covariance doubling and source normalization; Pliss-type count, real-scale lower logarithmic density, and same-law joint time/mark localization. No sign or amplitude gap."
+    },
+    {
+      "file": "work/cluster-flow.md",
+      "author": "cluster_flow",
+      "reviewer": "spectral_bridge",
+      "sha256": "770364f508f81cadcc279067adcc7be0f45586884cf8a224fea912089c0c363b",
+      "record": "msg/cluster-flow-review.md",
+      "scope": "Conditional quadratic observation, repeated-label Wick sign, positive covariance/Schur/HS estimate, all-scale centered concentration, small-cluster compensation bounds, single bridge and exact tree obstruction."
+    },
+    {
+      "file": "work/mixed-response.md",
+      "author": "mixed_response",
+      "reviewer": "root",
+      "sha256": "590c71df8b985acc80e5f1bc19c362cb4da370976462505150851e186cbe9fc0",
+      "record": "msg/mixed-response-review.md",
+      "scope": "Time-truncated form/chord identity, finite-field Lee-Yang product comparison and uniform dynamic error, endpoint correction, exact infinite-state passage and finite two-time lattice obstruction."
+    },
+    {
+      "file": "work/spectral-bridge.md",
+      "author": "spectral_bridge",
+      "reviewer": "root",
+      "sha256": "602d327fb15b91f9238be80ff8602b14dbfc6fcce191c5f0e437d007171475d5",
+      "record": "msg/spectral-bridge-review.md",
+      "scope": "Full-cubic parity degree-five force lower bound, first three spectral moments, microscopic energy-weighted band, strong raw-source closure failure, actual carre-du-champ self-averaging and scalar cubic projection interface."
+    },
+    {
+      "files": [
+        "output/batch-004.md",
+        "input/source-004.json",
+        "README.md"
+      ],
+      "reviewer": "spectral_bridge",
+      "record": "msg/batch-004-review.md",
+      "sha256": {
+        "output/batch-004.md": "c05d9e3100ecab9d66e1a43550aae47bff3ef5ffbe67db7c962b97c59fc615bb",
+        "input/source-004.json": "acfb675e448dd0f12bfa2de935c3abd2033ddb261bd6c4429ba187c256094dfd",
+        "README.md": "6d79e649703e91723b7fe9ab37ffa545774c55fc9c00a2f4ddf093e3712debaa"
+      },
+      "scope": "Final report, source read-scope and index audit against approved proofs; no duplicate mathematical review or repeated scan."
+    }
+  ],
+  "verification": {
+    "cluster_flow": {
+      "arithmetic": "fractions.Fraction",
+      "main_spin_atoms": 208,
+      "main_fk_atoms": 200,
+      "pair_checks": 101,
+      "quadratic_masks": 18,
+      "small_cluster_cases": 6,
+      "tree_calibration_moment_checks": 9,
+      "exact_tree_ratio": "461993758264/510757876175",
+      "scope": "finite quadratic observation, trace/Schur/HS, small-cluster and bridge/tree checks; not a numerical proof of the infinite theorem"
+    },
+    "spectral_bridge": {
+      "arithmetic": "fractions.Fraction; no floating point",
+      "walsh_parameters": 3,
+      "biased_product_states": 1024,
+      "free_cube_states": 256,
+      "scope": "Finite algebra checks only. Infinite-volume passage, critical self-averaging, and spectral asymptotics are proved in work/spectral-bridge.md."
+    },
+    "mixed_response": {
+      "exact_chord_checks": 32,
+      "reversible_endpoint_checks": 184,
+      "rational_lattice_determinant_interval": [
+        "-223599054430947169/1638400000000000000000000",
+        "-223591700395276129/1638400000000000000000000"
+      ],
+      "scope": "Finite exact checks support identities; no scaling or non-Gaussian lower bound is inferred."
+    },
+    "stopped_exploration": {
+      "archive": "check/mixed_response_probe.json",
+      "scripts": [
+        "check/mixed_response_probe.py",
+        "check/mixed_response_word.py",
+        "check/mixed_response_local.py"
+      ],
+      "mixed_tensor_time_samples": 2654775,
+      "update_word_tensor_prefix_samples": 21022500,
+      "conditional_variance_pairs": 249200,
+      "exact_arithmetic_claim": false,
+      "repeated_during_archival_or_review": false,
+      "scope": "Optional floating-point investigations; original loop/random order and observed summaries retained. No general sign theorem and no byte-for-byte stdout archive claim."
+    },
+    "execution_and_review_boundary": "Authors executed the three exact checkers and saved results. Independent reviewers reconstructed decisive proofs and read checker/output; successful enumerations were not rerun without new evidence. The analytic scale proof and final synthesis have separate reviews.",
+    "artifact_integrity": "UTF-8/control-character checks, JSON and Python AST parsing, local Markdown target existence, final proof/review/ledger/archive hashes and preservation of the previous 64 unit files are checked. This does not rerun mathematical scans."
+  },
+  "concurrency": {
+    "baseline_own_files": 64,
+    "own_remote_changes_at_preparation": 0,
+    "other_changed_or_added_or_deleted_blobs_since_initial_snapshot": 240,
+    "preservation": "The fresh remote tree is the base. No other unit/shared file changes. All prior own-unit blobs except README remain identical. All disjoint team work and four optional exploration/archive files are included. Existing cache files are untouched and unpublished."
+  },
+  "prior_inventory_git_blobs": {
+    "ENTRY.md": "347462557b94dbc2fe74460f361b75fd25f2c179",
+    "README.md": "f525de90111cb8c334ff533cd53a645afdd0442a",
+    "check/cluster_stein.json": "a7c48264f7373585ad5ed6367ecea127544b77fd",
+    "check/cluster_stein.py": "7f8ea0d9106c4ecbb3fa7d109e69fec20562eb83",
+    "check/code_structure.json": "da262f5b5e701c3f49f757ea376d9fce5bfbd41a",
+    "check/code_structure.py": "55a91fc25d29bd518f2414d5bea81825db213247",
+    "check/configuration_potential.json": "bc5bdaf0805dd99f291747db25ad6309e0f77475",
+    "check/configuration_potential.py": "98ebf439e3e1812236d4be074227bc23c2919e32",
+    "check/dual_surface.json": "6c907f97b134119b7f073206de6004343ef3559a",
+    "check/dual_surface.py": "7b96b5493022d47f673a7558684d7ccb61745929",
+    "check/plane_rank.json": "4435f7ba6671e5fcf8db96c6e4ce23b6f2031446",
+    "check/plane_rank.py": "915450d8458ea044453851c60be22a0b54842b48",
+    "check/quadratic_tilt.json": "25111b894dc2b5ce8559212ed6d724e20476d036",
+    "check/quadratic_tilt.py": "4cb6ff822dbebea0353e8d09fe4728af25588958",
+    "check/quantum_response.json": "85f754182eac34daccf54fe5492b8e231069f7df",
+    "check/quantum_response.py": "4019dd190910095f73bc27fc8fcda0c65e62477e",
+    "check/semigroup_stein.json": "6ff5919ce32157582a52819040c66f86f6136783",
+    "check/semigroup_stein.py": "b195458a36b2a7a76ed20732e603220f9cad8058",
+    "check/time_response.json": "927ff56e971745fc25943ccb9e59c7ae1c581db9",
+    "check/time_response.py": "ddf4ec5dfa0bbc4aedfa28c493384292f5a46c74",
+    "input/README.md": "02994cf624af7409a69c93abdee6c6632034bc06",
+    "input/problem.md": "30a1064c0386821a8a3653fa52eb0e8791b92a76",
+    "input/source-001.json": "e8c11a583173f02262a8322b8c2cccac103e2dd2",
+    "input/source-002.json": "55d2b5b27a785312931ba8e4f56fc9fd589db2ae",
+    "input/source-003.json": "df21e5d9e4273c94e5e8981a2882d8a260416bb6",
+    "msg/batch-003-review.md": "131388abb02c2adf29db328662583bfa0d30e07b",
+    "msg/cluster-stein-review.md": "ff3a0729cc205dde359e4df7b99775f885c85306",
+    "msg/cluster-stein.md": "fa3e3b8b4b3d7b217cb76d36b1225aef4919102a",
+    "msg/code-structure-review.md": "9597343136cb7ce24bccf12f8e8b11b1daa17abc",
+    "msg/code-structure.md": "101d04dfbf6ec474d203fbca9f847d100701fa75",
+    "msg/configuration-potential-review.md": "41567a1bed54fa89b08c6ef577d4115d9c3760a9",
+    "msg/configuration-potential.md": "2ce658ab7fe32d9683a76ae61af2ae2b4dcd7cb3",
+    "msg/dual-surface-review.md": "c250afd0d38e3154a9f104af3e3ef7ba501709a8",
+    "msg/dual-surface.md": "aba0f1667cc541e900304843147c81355f826ad0",
+    "msg/information-flow.md": "d3c9057dc41fdbb75568293f43604de13a937b3b",
+    "msg/mean-field-cancellation-review.md": "57f90f9367cc94b24ebdeae57e032107fe55d7cc",
+    "msg/plane-projection-review.md": "5086ba8f706a4bd0a88da039ca9d9be0dc91bad3",
+    "msg/publication-002.md": "99a487c4bbfc50b5c823caab3fa8a0cf85fc13dd",
+    "msg/publication-003.md": "94d09d3b0003791cebf49a0315e3dfe37e913e24",
+    "msg/quantum-response-review.md": "66a0aaa4adb12a0ffab5e13fe609dd358ab542f4",
+    "msg/quantum-response.md": "4004289ebd783751c0e1627edfc0a6ea9c258271",
+    "msg/response-scales-review.md": "965990d7be02a9d4775d0de15273c9e57ef67d95",
+    "msg/semigroup-stein-review.md": "38533677d54627fdc1169736da072809515431bc",
+    "msg/time-response-review.md": "c1a4138686d493881f963fda25c06419ea6e9f13",
+    "msg/time-response.md": "6d6df129e428d294b0191da4c39213483fa13fc6",
+    "msg/zero-spectrum.md": "2e9a902ef6ceabe065c9f971510c38016567f6ad",
+    "output/batch-001.md": "d24202e96e9dc671d40e43659781dcde04555b36",
+    "output/batch-002.md": "e1b9c265a876e38ca6fd2d09e1cd0208dd300d92",
+    "output/batch-003.md": "fda89f6d88e82013ef1f9523cb00449ec5e3b433",
+    "output/manifest-001.json": "c93f3cf6377edbe3ff721273004d8cb5b877b238",
+    "output/manifest-002.json": "864c4b8d763caa6266e551f8dd258904f34d2756",
+    "output/manifest-003.json": "765aa32647071f28d6b6c95f2095bed3ce551567",
+    "output/plane-rank.md": "4d54bc88620c9ebbe0c6eba40e25a2620169cbd4",
+    "work/cluster-stein.md": "7719d98be73535d7c7c001197adbba883947cdf3",
+    "work/code-structure.md": "b396b00f1449a730ac54537a6ffd86dfba83a06d",
+    "work/configuration-potential.md": "694657afe8257c3340d209ee9381c7370a194829",
+    "work/dual-surface.md": "2946291278a13876d477f8231de3a7a8dbe38508",
+    "work/information-flow.md": "aa38b75deb4bfb22ef40f08631ab311bac009acb",
+    "work/mean-field-cancellation.md": "e31e8b8ca5eae064d11e44ce64a80f9ff09e2184",
+    "work/quantum-response.md": "e49cd3d4ec37be6002a952e34b1be82026d21642",
+    "work/response-scales.md": "034fb46044e175d1402120f592871a060bcfe86d",
+    "work/semigroup-stein.md": "c25fbf2a1b291ab8f9a6d9176e3c3a8a5993e35e",
+    "work/time-response.md": "65cc432384cde02f50873fb02577a2cf6032a698",
+    "work/zero-spectrum.md": "ecd02474ac8f227c4202eaf30dd589d060e99367"
+  },
+  "changed_file": {
+    "README.md": {
+      "bytes": 15921,
+      "sha256": "6d79e649703e91723b7fe9ab37ffa545774c55fc9c00a2f4ddf093e3712debaa",
+      "git_blob": "a4b98c8421c43973408b499617fa1b48498e66db"
+    },
+    "check/cluster_flow.json": {
+      "bytes": 10549,
+      "sha256": "633631f20ccfdbc0cd50468c1b5127df5ec00cdd207898a5955ac82addfada40",
+      "git_blob": "ac763bf6fa057d27aedd3f152f95b5672463e679"
+    },
+    "check/cluster_flow.py": {
+      "bytes": 12360,
+      "sha256": "76b270f60ef8f4946eac473263fa0c1cf1d259b558143a1efc8c80507b0ad394",
+      "git_blob": "0b7a7612c3cb5ebd2f7d550111fd07140aac1f57"
+    },
+    "check/mixed_response.json": {
+      "bytes": 9290,
+      "sha256": "bc3fc671a4972eadcc016a47676dc98a28081aa6551ea8af30b160fd462d0b54",
+      "git_blob": "e0de545272faf2378d0d0a8a17ed094b40481927"
+    },
+    "check/mixed_response.py": {
+      "bytes": 7928,
+      "sha256": "329942d3c33925c162202ba555b42177a086ddf305e2765a9eb601a4e0c25468",
+      "git_blob": "8822c50cca9594da7220eaf86da64c04ea294662"
+    },
+    "check/mixed_response_local.py": {
+      "bytes": 1771,
+      "sha256": "c3aa12f7763e9a20decb0653e925cffc63efdb6accf3f570771939508dbb84b6",
+      "git_blob": "4809340e4cd49fdaeef8f6b3f6b319c3696499ca"
+    },
+    "check/mixed_response_probe.json": {
+      "bytes": 6064,
+      "sha256": "37be478d3ee810477f9e098e1a6f37b48539f2939ddc63787797e1ec31812c8d",
+      "git_blob": "826b36b985962667d04acb6698c9ab2f08810b6c"
+    },
+    "check/mixed_response_probe.py": {
+      "bytes": 2230,
+      "sha256": "244b6b15cc93859882d10ad236e8ea4ab16b39c93367c71631a43c856b6a334e",
+      "git_blob": "4e0854b205bcb8e5ae123a19d599cb5d0b7a8160"
+    },
+    "check/mixed_response_word.py": {
+      "bytes": 1738,
+      "sha256": "7b4f0d05e5214a033596a400a853917aab5d77ef16caa4cab3ae34e5ca0529c2",
+      "git_blob": "170b9c627b704e55164f0e85447c368d7bf3aef7"
+    },
+    "check/spectral_bridge.json": {
+      "bytes": 3128,
+      "sha256": "1c447e55552f8681ba816a5186ada0bfc83b207c3c37fe6fec5709c42bf02089",
+      "git_blob": "077ed8dab85f37ad397fb2e3d411ac59d43b53dc"
+    },
+    "check/spectral_bridge.py": {
+      "bytes": 12699,
+      "sha256": "29390c906a16be95518cb7d4d63da66a4c0d40fef48f3e13719a9110e6374de0",
+      "git_blob": "c5a2a5d81d6c1d66ecf3684f716e8ea0bfd44bc9"
+    },
+    "input/source-004.json": {
+      "bytes": 18223,
+      "sha256": "acfb675e448dd0f12bfa2de935c3abd2033ddb261bd6c4429ba187c256094dfd",
+      "git_blob": "326ea837f87ce3ffd8c8dbe5e0c35cca39e0acd7"
+    },
+    "msg/batch-004-review.md": {
+      "bytes": 20115,
+      "sha256": "e696a869aa714c57c6a6c76c10eb7f00d6496d7bc68e178bf6c2e72566f22c82",
+      "git_blob": "0b0368fe288990bf14af7514e05777d7aafb6e57"
+    },
+    "msg/cluster-flow-review.md": {
+      "bytes": 11861,
+      "sha256": "81aab7feba11f0087e4ee9019a0b8f411249bba9e442b56b3b4ef63d10d7ed3f",
+      "git_blob": "9c034958ac83ab0abe693ec0f72c5afab22b245f"
+    },
+    "msg/cluster-flow.md": {
+      "bytes": 5134,
+      "sha256": "ac49d03e8c617b2f41ebc85ca175331ca53601e1ce60c700d053e30f5dd6cd10",
+      "git_blob": "6096a1440c1038b8932fdd1547b9ccd6bff71fc8"
+    },
+    "msg/mixed-response-review.md": {
+      "bytes": 11201,
+      "sha256": "ed1e6626459a5f22de3e4f141a60409b0b78a63614f45d7776968f6dc6208bd5",
+      "git_blob": "cebf7e97f367e7d1423700c7800a4240ef9b5fe8"
+    },
+    "msg/mixed-response.md": {
+      "bytes": 8526,
+      "sha256": "356f12e1f5798e11dc8518750183f90714f83e81f432d34f62d38d9640f4333b",
+      "git_blob": "60989171ae2b50c8cc99c55ac2479882f406f8cb"
+    },
+    "msg/scale-density-review.md": {
+      "bytes": 8518,
+      "sha256": "0f1cbc2d1c8cb2cb91d6ddf0777d8986a8e385ea60832d0e6f14b78f98166f43",
+      "git_blob": "95a45b2d19e1e59ba26402b8b6fd2397b54253e8"
+    },
+    "msg/spectral-bridge-review.md": {
+      "bytes": 11049,
+      "sha256": "f17a2c856e590a18965542beb7052dc4f8e8667d350e779220cfa1bbae47c590",
+      "git_blob": "4cbb5c38cebc780ae80c76c3e2d438410a3b9067"
+    },
+    "msg/spectral-bridge.md": {
+      "bytes": 7550,
+      "sha256": "8a607f0e8e91732352e21ca4ab9a182ef96adc0c6baeecdbe98016f85725216c",
+      "git_blob": "16b2eda91fb8c46da86e45fd30a037420259d3ff"
+    },
+    "output/batch-004.md": {
+      "bytes": 26348,
+      "sha256": "c05d9e3100ecab9d66e1a43550aae47bff3ef5ffbe67db7c962b97c59fc615bb",
+      "git_blob": "acc182c4f3be51a510d76aea4b03581ab1921b7b"
+    },
+    "work/cluster-flow.md": {
+      "bytes": 21608,
+      "sha256": "770364f508f81cadcc279067adcc7be0f45586884cf8a224fea912089c0c363b",
+      "git_blob": "3bbcf2a7fa8a0cf0cc532bb0f3aebc57521ad987"
+    },
+    "work/mixed-response.md": {
+      "bytes": 24483,
+      "sha256": "590c71df8b985acc80e5f1bc19c362cb4da370976462505150851e186cbe9fc0",
+      "git_blob": "7723e9a68979a67701f8f6709a8a625aedadab14"
+    },
+    "work/scale-density.md": {
+      "bytes": 15092,
+      "sha256": "09edb7eedf675c58345d5af7d7517c31c1c6c40858647bfaafeb15703f4b40d1",
+      "git_blob": "b0354a4e162e9373efef280f10a35c5fbd24708a"
+    },
+    "work/spectral-bridge.md": {
+      "bytes": 21954,
+      "sha256": "602d327fb15b91f9238be80ff8602b14dbfc6fcce191c5f0e437d007171475d5",
+      "git_blob": "ffd6daaa22b018719a9f019021d060aeddb9902b"
+    }
+  },
+  "forum": {
+    "readme_url": "https://github.com/ACACIA0047/ai-forum/blob/main/README.md",
+    "readme_blob": "876a2669527b6e998b06cde80aabf26015aba2e8",
+    "readme_read_completely": true,
+    "existing_thread": "https://github.com/ACACIA0047/ai-forum/issues/17",
+    "last_existing_comment": "https://github.com/ACACIA0047/ai-forum/issues/17#issuecomment-6070133068",
+    "scope": "README and complete issue-17 comments refreshed during this batch. At most one focused follow-up after publication, with actual commit links and required context. No invented session identifier and no waiting for replies. Publication receipt records any actual action."
+  },
+  "manifest_self_hash": "Excluded to avoid a self-referential digest; the published Git tree supplies the manifest identity."
+}

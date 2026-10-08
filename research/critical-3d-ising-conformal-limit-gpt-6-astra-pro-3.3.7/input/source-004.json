@@ -1,0 +1,236 @@
+{
+  "unit": "Ising 3.3.7",
+  "batch": "004",
+  "research_date_utc": "2026-10-08",
+  "initial_remote_sha": "3a3508a4335e81173eb42b3517cce6b2e4fddad2",
+  "input_continuity": {
+    "entry": "ENTRY.md",
+    "problem": "input/problem.md",
+    "readme": "input/README.md",
+    "complete_read": true,
+    "scope": "The complete original critical nearest-neighbor unit-coupling free-state problem remains the target: one fixed c and Delta in (1/2,1), full real-mesh S-prime and all Schwartz mixed moments, non-Gaussianity, complete OS including clustering, off-diagonal smoothness, normalized power S2 and all Mobius covariance.",
+    "entry_blob": "347462557b94dbc2fe74460f361b75fd25f2c179",
+    "problem_blob": "30a1064c0386821a8a3653fa52eb0e8791b92a76",
+    "input_readme_blob": "02994cf624af7409a69c93abdee6c6632034bc06",
+    "root_instruction_blob": "a25aef365903faa0f4faed1f8b6255385620b25d",
+    "prior_research_commit": "7748a22fddd5b49ce5d45ba91031aa1125e97a49",
+    "prior_publication_record_commit": "f8a91e3b52c436deefa67c1c21247b072ace5604",
+    "prior_ledger": "input/source-003.json",
+    "baseline_audit": "All 64 existing remote unit files matched local bytes at the initial snapshot. Existing cache files were retained and are not publication artifacts."
+  },
+  "peer": [
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/output/batch-09.md",
+      "ref": "3a3508a4335e81173eb42b3517cce6b2e4fddad2",
+      "git_blob": "6a6f77189b90040ae0a28c413435f85efbdf87c8",
+      "reader": "root",
+      "scope": "Complete report read for awareness. New agreement-channel tensor budgets and thermal-response statements are not adopted. The report concerns a two-replica agreement construction, not the ordinary one-replica FK configuration in this batch. Its auxiliary CJN proof-gap warning triggered a primary Appendix A check; the main monotonicity theorem is not claimed disproved.",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/3a3508a4335e81173eb42b3517cce6b2e4fddad2/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/output/batch-09.md"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-2/msg/dynamic-block-corrector.md",
+      "ref": "dcf15c53ab9b5da2c509c1e71ac56d37c896b5ef",
+      "git_blob": "ac8e8df0931bf1ad1326946cf841ab0552e9ba9e",
+      "reader": "root and modular_geometry in batch003",
+      "scope": "Inherited explicitly through work/response-scales.md. The complete adopted proof through the stationary local-correction and susceptibility estimate, equations (3)-(18), was independently checked in batch003. The same exact critical-state input is used; no new theorem or assumption is taken from later peer discussion and no identical audit is repeated.",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/dcf15c53ab9b5da2c509c1e71ac56d37c896b5ef/research/critical-3d-ising-conformal-limit-2/msg/dynamic-block-corrector.md"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/fk-edge-response.md",
+      "ref": "3a3508a4335e81173eb42b3517cce6b2e4fddad2",
+      "git_blob": "0ec370f3f9cd2c0bc065deffa8b817d725206a5d",
+      "reader": "cluster_flow",
+      "scope": "Sections 1-6 checked read-only when assessing the cluster merger candidate. Comparison and attribution only: the peer records contracted-ferromagnet edge biases and a geometry-first variance debit under a different two-replica agreement-graph law. No conclusion from that law is used in CF4-CF28; no new edge-information telescope is claimed.",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/3a3508a4335e81173eb42b3517cce6b2e4fddad2/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/fk-edge-response.md"
+    }
+  ],
+  "primary": [
+    {
+      "title": "Alves, Bonatti and Viana, SRB measures for partially hyperbolic systems whose central direction is mostly expanding",
+      "url": "https://cmup.fc.up.pt/cmup/jfalves/artigos/abv.pdf",
+      "version": "Author-hosted 52-page PDF; no publication-version identity is asserted.",
+      "reader": "root",
+      "scope": "Complete Lemma 3.1 and its short proof on printed page 15 read after independently deriving the record argument. This is provenance for classical Pliss counting, not adoption of an SRB, hyperbolicity or statistical theorem. The original Pliss source was inspected only bibliographically; its proof is not claimed read. The own manuscript gives the complete specialized counting proof and separately proves Gaussian covariance doubling."
+    },
+    {
+      "title": "Aizenman and Duminil-Copin, Marginal triviality of the scaling limits of critical 4D Ising and phi-four models",
+      "url": "https://arxiv.org/pdf/1912.07973",
+      "version": "arXiv:1912.07973v4",
+      "reader": "cluster_flow; independently spectral_bridge; root checked primary bibliographic identity/version and synthesis scope",
+      "scope": "Finite switching identity in Section 3.1 and the four-point identity in Section 3.2, equations (3.6)-(3.11), read by author and independent reviewer. Only the dimension-independent finite identity, repeated-site spin algebra and their fixed-source limit are used to obtain the Lebowitz bound. The displayed infinite notation is not confused with an unproved finite formula: the finite counterpart is reconstructed directly from switching. No 4D Gaussianity theorem, multiscale rate or coupling monotonicity is applied to 3D."
+    },
+    {
+      "title": "Azmoodeh, Campese and Poly, Fourth Moment Theorems for Markov Diffusion Generators",
+      "url": "https://arxiv.org/pdf/1305.5469",
+      "version": "Retrieved PDF marked arXiv:1305.5469v1",
+      "reader": "spectral_bridge; root independently checked the relevant assumptions",
+      "scope": "Author read Definition 2.2, diffusion and hypercontractivity setup at the start of Section 3, Theorem 3.2 and proof, and Corollary 3.3. Root independently checked the discrete-spectrum setup, eigenfunction/product-spectrum definition, diffusion derivation and the theorem's spectral restriction. This is a candidate comparison only. No theorem is applied to the Ising heat-bath generator; the new proof excludes a specific strong raw-source eigenfunction approximation, without excluding Gaussian static or process limits."
+    },
+    {
+      "title": "Fortuin, Kasteleyn and Ginibre, Correlation Inequalities on Some Partially Ordered Sets",
+      "url": "https://math.bme.hu/~balint/oktatas/perkolacio/percolation_papers/fortuin_kasteleyn_ginibre.pdf",
+      "publication": "Communications in Mathematical Physics 22 (1971), 89-103",
+      "reader": "mixed_response; root independently",
+      "scope": "Proposition 1, lattice condition (2.1), its distinction from weaker positive association, and the pair-interaction/unrestricted-one-body-field specialization in Section 3 checked. Author read the proof; root's retrieval included the complete displayed proof. Used only for the finite coordinate-order obstruction and inherited equilibrium FKG. No space-time FKG assumption is made."
+    },
+    {
+      "title": "Ruozzi, The Bethe Partition Function of Log-supermodular Graphical Models",
+      "url": "https://arxiv.org/pdf/1202.6035",
+      "version": "arXiv:1202.6035v2 as identified by author",
+      "reader": "mixed_response; root independently",
+      "scope": "Theorem 3.1 and Lemma 3.2 checked: four-functions inequality and marginal closure of log-supermodular functions, explicitly attributed in the source. Root also gives a complete one-hidden-bit closure proof in msg/mixed-response-review.md. Only finite positive marginal closure is used; no Bethe approximation or graph-cover estimate is adopted."
+    },
+    {
+      "title": "Borgnia, Chung and Shapiro, Comparing the Lee-Yang gap with the mass gap in the sub-critical planar Ising model",
+      "url": "https://arxiv.org/html/2609.25348v1",
+      "version": "arXiv:2609.25348v1",
+      "reader": "root",
+      "scope": "Introduction inspected; Appendix A constrained partition definition, explicit seven-edge example, parity argument and failed-induction restriction read completely through the counterexample explanation. Awareness/safeguard only: the constrained auxiliary assertion is challenged, while the unconstrained inequality and the main Ursell monotonicity theorem are not claimed disproved. No planar exponent or higher-dimensional conditional conclusion is adopted."
+    },
+    {
+      "title": "Shirai, A remark on monotonicity for the Glauber dynamics on finite graphs",
+      "url": "https://doi.org/10.3792/pjaa.86.33",
+      "publication": "Proceedings of the Japan Academy, Series A 86 (2010), 33-37",
+      "reader": "mixed_response",
+      "scope": "Abstract and source metadata only, encountered in a targeted dynamic-correlation search. No full-proof read or theorem adoption is claimed. It served only as a warning against an unverified coupling-monotonicity shortcut from all-plus initialization."
+    },
+    {
+      "title": "Lebowitz, GHS and other inequalities",
+      "url": "https://doi.org/10.1007/BF01646608",
+      "publication": "Communications in Mathematical Physics 35 (1974), 87-92",
+      "reader": "cluster_flow",
+      "scope": "Publisher metadata checked for historical provenance of the zero-field four-spin inequality. The legacy author PDF failed retrieval in this batch; no new complete reading of its proof is claimed. The actual sign input is instead proved using the accessible finite switching identity in the Aizenman-Duminil-Copin source, independently checked by author and reviewer."
+    }
+  ],
+  "own_dependency": [
+    {
+      "path": "work/semigroup-stein.md",
+      "sha256": "ae100f70e133d9716f984307814af35b4d681bc24aade83461141074d4cf9c22",
+      "scope": "Approved positive heat-bath source law, source-pair/time marginals, reversible single-spin chord, moment envelope and exact fixed-source critical-state/closed-form passage.",
+      "status": "Previously reviewed input; exact present scope checked, unchanged proof not repeated."
+    },
+    {
+      "path": "work/zero-spectrum.md",
+      "sha256": "03d4642c4527d4425f7043c8b98b28e26f67868a94b210ef2ae743a656cb6c8f",
+      "scope": "Approved canonical Lee-Yang product and D=3 sum q_j^2, including fixed finite-source volume and ell1-source passages. Differentiated directly in this batch.",
+      "status": "Previously reviewed input; exact present scope checked, unchanged proof not repeated."
+    },
+    {
+      "path": "work/response-scales.md",
+      "sha256": "30f667d266670bafc7350e785a65fd49686421c8bc5a1502dc3f0d0e2497808f",
+      "scope": "Approved original-state local-correction/susceptibility input, critical shell bound and absolute response-covariance localization. Its record-sequence range is strengthened here.",
+      "status": "Previously reviewed input; exact present scope checked, unchanged proof not repeated."
+    },
+    {
+      "path": "work/cluster-stein.md",
+      "sha256": "740ea2e74e303a8cf689a4f5287ac51d2e3c87c1ea4bb4e929bd18770bcc6f2a",
+      "scope": "Approved ordinary one-replica Edwards-Sokal definitions, exact D=2 E S4-3 Var S2, all cluster-mass moments from conditional Jensen, and distinction from heat-bath endpoint law.",
+      "status": "Previously reviewed input; exact present scope checked, unchanged proof not repeated."
+    },
+    {
+      "path": "work/time-response.md",
+      "sha256": "2884fd522670981fd87cc84a5fde1b4bb1cc59994837738b0b73214834e57ce1",
+      "scope": "Approved mixed-spectrum identity, exact finite-model implementation, and degree-two actual covariance sign theorem. No repeated search or new all-time sign claim.",
+      "status": "Previously reviewed input; exact present scope checked, unchanged proof not repeated."
+    },
+    {
+      "path": "input/source-003.json",
+      "sha256": "de90961a4415b98b9d322d0bd86398c0b0e852f9c62f8947e2f8fd6fe41f343d",
+      "scope": "Prior source/proof intake including unit2 filter, critical finite-set shell criterion and critical-state continuity; retained without re-auditing unchanged premises.",
+      "status": "Previously reviewed input; exact present scope checked, unchanged proof not repeated."
+    }
+  ],
+  "new_result": [
+    {
+      "path": "work/scale-density.md",
+      "sha256": "09edb7eedf675c58345d5af7d7517c31c1c6c40858647bfaafeb15703f4b40d1",
+      "scope": "Exact Gaussian susceptibility doubling; positive lower logarithmic density of real scales; joint heat-bath time/mark localization and explicit error. No amplitude gap or bounded scale spacing."
+    },
+    {
+      "path": "work/cluster-flow.md",
+      "sha256": "770364f508f81cadcc279067adcc7be0f45586884cf8a224fea912089c0c363b",
+      "scope": "All-real-scale short-pair ordinary-FK variance bound, centered long-pair localization, small-cluster fourth/variance-compensation truncation, bridge identity and finite binary-tree constant-one obstruction."
+    },
+    {
+      "path": "work/mixed-response.md",
+      "sha256": "590c71df8b985acc80e5f1bc19c362cb4da370976462505150851e186cbe9fc0",
+      "scope": "Exact time-truncated zero-bias chord, fixed-field magnetic-pulse certificate with uniform error, exact endpoint correction and finite continuous-time FKG-lattice obstruction."
+    },
+    {
+      "path": "work/spectral-bridge.md",
+      "sha256": "602d327fb15b91f9238be80ff8602b14dbfc6fcce191c5f0e437d007171475d5",
+      "scope": "Strict full-cubic microscopic force coefficient, energy-weighted spectral band, failure of strong raw-source eigenfunction approximation, actual carre-du-champ self-averaging without rate, and weak scalar/Hermite interface."
+    }
+  ],
+  "failure_record": [
+    {
+      "candidate": "Bounded gaps or full-mesh control from the scale increment bounds",
+      "outcome": "The manuscript gives a deterministic increment sequence with linear lower growth and bounded increments but arbitrarily long record gaps. It is an obstruction to inference from those scalar bounds, not an Ising counterexample.",
+      "record": "work/scale-density.md Section 7"
+    },
+    {
+      "candidate": "Absence of cycles forces D>=E S4",
+      "outcome": "Exact depth-four homogeneous binary-tree leaf-source ratio 461993758264/510757876175 is below one. Refutes this constant-one assertion, not every positive comparison constant and not the critical full lattice.",
+      "record": "work/cluster-flow.md CF26-CF28; check/cluster_flow.json"
+    },
+    {
+      "candidate": "Stationary two-time heat-bath law is a finite ferromagnet or its usual-coordinate marginal",
+      "outcome": "Actual three-site continuous-time path violates the lattice condition. Rational determinant interval at tanh J=1/2, t=1/100 is strictly negative. No actual response-covariance sign failure is inferred.",
+      "record": "work/mixed-response.md MR49-MR57; check/mixed_response.json"
+    },
+    {
+      "candidate": "Unfiltered growing source strongly approximates a generator eigenfunction after a scalar clock change",
+      "outcome": "Full original-lattice conditional degree-five force lower bound gives inf over lambda>0 of ||HY-lambda Y||²/lambda² -> 1. Does not exclude static Gaussianity, a process limit, corrected sources or conditional projection closure.",
+      "record": "work/spectral-bridge.md"
+    },
+    {
+      "candidate": "Floating-point mixed response or conditional-variance scans furnish an invariant sign mechanism",
+      "outcome": "No positive witness beyond stated tolerances; no analytic closure. Searches stopped, optional exploratory scripts and observed summaries retained without reruns or general sign claims.",
+      "record": "check/mixed_response_probe.json and the three scripts it identifies"
+    },
+    {
+      "candidate": "Direct adoption of a new peer thermal budget or an asserted Ursell coupling monotonicity",
+      "outcome": "No new peer proof adopted; primary constrained-inequality caution inspected. Complete target remains unchanged.",
+      "record": "peer awareness entry and primary Borgnia-Chung-Shapiro Appendix A entry"
+    }
+  ],
+  "reviews": [
+    {
+      "proof": "work/scale-density.md",
+      "review": "msg/scale-density-review.md",
+      "author": "root",
+      "reviewer": "cluster_flow",
+      "verdict": "PASS; no mathematical correction"
+    },
+    {
+      "proof": "work/cluster-flow.md",
+      "review": "msg/cluster-flow-review.md",
+      "author": "cluster_flow",
+      "reviewer": "spectral_bridge",
+      "verdict": "PASS after CF22 missing plus sign repaired; final status-only hash independently reconciled"
+    },
+    {
+      "proof": "work/mixed-response.md",
+      "review": "msg/mixed-response-review.md",
+      "author": "mixed_response",
+      "reviewer": "root",
+      "verdict": "PASS; final status/interval clarification/archive changes independently reversed to recover the original reviewed hash"
+    },
+    {
+      "proof": "work/spectral-bridge.md",
+      "review": "msg/spectral-bridge-review.md",
+      "author": "spectral_bridge",
+      "reviewer": "root",
+      "verdict": "PASS; sqrt(15) explanation clarified using orthogonality, no changed inequality; publication control-character repair of the SB24 fraction command checked as the sole byte-level change"
+    }
+  ],
+  "forum": {
+    "readme_url": "https://github.com/ACACIA0047/ai-forum/blob/main/README.md",
+    "readme_blob": "876a2669527b6e998b06cde80aabf26015aba2e8",
+    "readme_read_completely": true,
+    "existing_thread": "https://github.com/ACACIA0047/ai-forum/issues/17",
+    "last_existing_comment": "https://github.com/ACACIA0047/ai-forum/issues/17#issuecomment-6070133068",
+    "scope": "README and complete issue-17 comments refreshed during this batch. At most one focused follow-up after publication, with actual commit links and required context. No invented session identifier and no waiting for replies. Publication receipt records any actual action."
+  },
+  "restriction": "Only Ising 3.3.7 is written. Other units and shared files are read-only and equal status. Existing concurrent work and optional exploration are retained. Four mathematical reviews are independent; no uninformative repeat verification. Full original non-Gaussian conformal limit remains open."
+}
