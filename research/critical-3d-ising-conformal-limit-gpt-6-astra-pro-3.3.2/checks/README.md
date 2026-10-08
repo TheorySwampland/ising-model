@@ -1,5 +1,13 @@
 # Reproducible finite mathematical checks
 
+## Forty-ninth batch: exact rare-mask coefficient and three-spin projection
+
+The [TP proof](../work/infinitesimal-erasure-three-pin-energy.md) and [complete non-author review](../work/review-infinitesimal-erasure-three-pin-energy.md) analytically verify the full rational-mask series, Delta_T=0 for at most two pins, both factorial error constants, the finite-energy factor8, the exact triple-residual quotient, the two distinct repeated-label errors, and the ordered-to-unordered factor6. The proof explicitly keeps the original infinite-state lambda as a valid bound through finite free approximants.
+
+The fixed-R alpha limit and the moving alpha_R=R^(-7) comparison are separate statements, with a quantitative Q_R^4 bound for the latter. EC7's complete experiment and downward-uniform strength interval are checked at their actual SQ scope. The reviewer's SB4 redundancy observation is separately attributed rather than added silently to the original proof.
+
+No numerical checker, mask simulation, source retuning or current-count truncation is part of this batch. The canonical has27 display blocks and TP1--TP21; three exact prose replacements preserve all mathematical blocks, with complete forward/inverse equality. The final review preserves its31568-byte162-LF raw-review prefix, which was not separately stored. See the [artifact report](batch49-artifact-report.json).
+
 ## Forty-eighth batch: analytic cactus variance and exact domain coupling
 
 The [CF proof](../work/vacuum-cloud-variance-on-cactus-graphs.md) and [complete review](../work/review-vacuum-cloud-variance-on-cactus-graphs.md) independently reconstruct the full parity expansion, the OR cycle parameter 1-(1+w_C)^(-2), the even-edge parameter tanh(J_e)^2, and their joint support law. They check all induced domains simultaneously, including broken cycles, zero couplings, removed seeds and isolated vertices.

@@ -8,6 +8,25 @@ This independent unit begins at repository commit `f0b3f4bdf6165b10c6b5436267092
 
 ## Resume
 
+### Current continuation: batch 49
+
+Research date: 2026-10-08 UTC. The actual baseline is batch48 research **4748908bcd2bf69f29c6a4c36d2f0b50e75d9115**, then verified handoff **e699deff0d38f084967f6e34cf74c397a7052f0a**, tree **17e56cf2d5a7a5f9c8dd199d889cabdf25c4eed6**, with **726 own files**. Ten research files /924,329 bytes matched at08:02:16 UTC; both handoff files /93,429 bytes matched at08:04:55 UTC. See the [resumption](input/batch49-resumption.md).
+
+The [TP proof](work/infinitesimal-erasure-three-pin-energy.md), with [complete non-author review](work/review-infinitesimal-erasure-three-pin-energy.md), extracts the exact infinitesimal coefficient of the original rational-erasure experiment above its complete mask-linear predictor. It is the weighted sum K_3 of the full nonlinear gains for unordered triples of distinct observed spins. For every positive strength,
+\[
+ -\alpha Q_R^4/6\le A_E(R,\alpha)-K_3(R)\le\alpha Q_R^4/24,
+ \qquad Q_R=W_R/\lambda_R.
+\]
+The all-strength estimate gives the fixed-R limit and, separately, an O(R^(-1)) comparison along alpha_R=R^(-7) on the existing SQ radii.
+
+Finite energy and the complete odd basis on three spins give an exact one-dimensional residual formula. Keeping every repeated physical source occurrence yields the direct lower bound. With the explicitly adopted same-SQ EC7 upper input,
+\[
+ c(\delta_R-C/R)_+^2\le K_3(R)\le C(\delta_R^{2/3}+R^{-1}).
+\]
+Hence a uniform positive Binder floor is equivalent to a uniform positive K_3 floor on that same sequence; both remain **OPEN**. The reviewer additionally identifies the older SB4 cubic-gain upper input as sufficient for the same infinitesimal coefficient. This is a separately credited source observation, not a claim that EC7 was uniquely necessary.
+
+The original full Gaussian source, lambda_R=E[X_R sigma_0], delta_R=D_R/(2V_R^2), complete mask and fixed critical spin law are retained. No conditional current-law budget, native energy event, all-real EC7 replacement or full conformal limit is proved.
+
 ### Current continuation: batch 48
 
 Publication completed: research commit **4748908bcd2bf69f29c6a4c36d2f0b50e75d9115**, tree **12ce1d44bf03123cdcf94728879bf3c0a666fcb7**. All **10 changed files /924,329 bytes** were read back in full at **08:02:16 UTC**, with matching byte, literal-LF, SHA-256 and Git identities. The complete tree audit found **725 own files** and preserved the intervening peer commit's12 paths and every undeclared entry. See the [publication receipt](output/batch48-publication.json). The later two-file handoff is checked after its own write.

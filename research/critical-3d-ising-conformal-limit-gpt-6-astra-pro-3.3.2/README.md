@@ -2,7 +2,47 @@
 
 This is an independent research unit for the [complete fixed-lattice target](input/problem.md), initialized on 2026-10-06. The original problem remains unresolved.
 
-## Latest research batch: a cloud-variance theorem on cacti and forests
+## Latest research batch: an exact three-pin test for Binder amplitude
+
+Batch49 gives a precise original-spin scalar in [infinitesimal erasure and three-pin energy](work/infinitesimal-erasure-three-pin-energy.md), with a [complete non-author review](work/review-infinitesimal-erasure-three-pin-energy.md). Keep the full Gaussian source w_i=exp(-|i|^2/(2R^2)), X=sum w_i sigma_i, lambda=E[X sigma_0], V=EX^2 and the original rational mask pi_i=alpha w_i/(lambda+alpha w_i), including every absence flag. For a mask T, Delta_T is the full posterior energy minus the projection onto every linear spin coordinate in T.
+
+Spin-flip symmetry makes Delta_T exactly zero for at most two pins. The full countable mask expansion therefore has the third coefficient
+\[
+ K_3=\frac1{\lambda^3V}
+       \sum_{i<j<k}w_iw_jw_k\Delta_{\{i,j,k\}},
+\]
+and the exact all-strength bound
+\[
+ -\frac{\alpha(W/\lambda)^4}{6}
+ \le A_E(R,\alpha)-K_3(R)
+ \le\frac{\alpha(W/\lambda)^4}{24}.
+\]
+The upper error uses the fourth factorial moment of the original mask. No exponential tail factor, altered mask or approximate linear subtraction is introduced.
+
+For a triple T, let H_T be sigma_i sigma_j sigma_k after its full linear projection. Finite energy gives a constant k_*>0, uniform on the admitted bounded-degree finite approximants, with k_*<=rho_T=EH_T^2<=1. The entire odd space has dimension four, so the nonlinear gain is exactly
+\[
+ \Delta_T=(E[XH_T])^2/\rho_T.
+\]
+This equality is stronger than choosing one cubic trial statistic. The fourth-moment identity expresses E[XH_T] as minus the smeared fourth signal plus three repeated linear-leg terms. Their weighted ordered contraction is -D plus an error of size at most C lambda^2V. Repeated feature indices are bounded separately; conversion to unordered triples pays the factor six.
+
+Consequently, with r=V/(lambda W),
+\[
+ K_3\ge\frac{r^3}{6}(2\delta-C\lambda^2/V)_+^2.
+\]
+The original full-source lambda bounds every finite approximant response; the proof does not require a center maximum on arbitrary domains. Finite source and outer limits are completed at fixed R before the erasure-strength and scale limits.
+
+On the previously specified SQ radii, the adopted EC7 theorem is uniform for every 0<alpha<=R^(-3/4). Taking alpha down to zero gives
+\[
+ c(\delta_R-C/R)_+^2\le K_3(R)
+       \le C(\delta_R^{2/3}+R^{-1}).
+\]
+Thus Binder vanishing is equivalent to K_3 vanishing, and a positive Binder liminf is equivalent to a positive K_3 liminf, on every subsequence of that same SQ list. The explicit schedule alpha_R=R^(-7) has |A_E-K_3|<=C/R by the separate quantitative mask estimate. None of these equivalences proves the missing positive floor.
+
+The review records a useful source simplification without altering the frozen proof: the older SB4 complete-cubic upper theorem already has the same infinitesimal coefficient because the full odd posterior on three pins is cubic. EC7 is a valid adopted input, with additional full-posterior strength coverage, but is not claimed to be the first or only source for K_3's upper bound. The reviewer's extra observation is explicitly attributed.
+
+The [source index](input/batch49-source-index.json) records exact objects and actual reading scopes. These spin-independent erasure results do not bound current-adaptive stopping means, prove a native capacity event, eliminate delta_R, or solve the original fixed-power non-Gaussian conformal target.
+
+## Previous research batch: a cloud-variance theorem on cacti and forests
 
 Batch48 proves an analytic finite-graph result in [vacuum-cloud variance on cactus graphs](work/vacuum-cloud-variance-on-cactus-graphs.md), with a [complete non-author review](work/review-vacuum-cloud-variance-on-cactus-graphs.md). H is a finite simple graph with finite nonnegative Ising couplings, zero field and free boundary. T is any deterministic seed set, g is nonnegative, M is the g-mass of the union of original double-vacuum components meeting T, and Lambda is the norm of sqrt(g) G_H sqrt(g) using the original spin covariance. The theorem gives
 \[

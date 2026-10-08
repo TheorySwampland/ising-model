@@ -2,6 +2,22 @@
 
 Audit date: 2026-10-06. Repository snapshot: **f0b3f4bdf6165b10c6b543626709258e0f2dc13d**. Existing research units were read only. This report is an input audit, not a certification of every inherited proof or a solution of the original problem.
 
+## Forty-ninth-batch continuation
+
+The actual baseline is batch48 research4748908bcd2bf69f29c6a4c36d2f0b50e75d9115 and verified handoffe699deff0d38f084967f6e34cf74c397a7052f0a, tree17e56cf2d5a7a5f9c8dd199d889cabdf25c4eed6, with726 own files. All ten research files/924329 bytes matched at08:02:16 UTC and both handoff files/93429 bytes at08:04:55 UTC. The five current overview bodies were freshly read by path at that handoff. Final main and the complete726-leaf own map are refreshed before writing.
+
+TP's author is branch_energy_audit; root requested the impact investigation and contributed finite-energy, multiplicity and limit-order checks. Occupied_proof_review independently reconstructed the complete298-LF raw and all27 displays/TP1--TP21. Its earlier current-law reviews and intake authorship are disclosed; neither author-side checks nor old roles count as extra independent reviews.
+
+The actual raw is **c3872cc0ff94173d5997d363a26fb5d3f4b8e8bd**,24763B298LF SHA256aa30f51f48a673013d3eae355fb18697b9ed445c6e167f653e889231aade8272, author-preserved/read back at07:29:13 UTC. The actual canonical is **7588d8783e524ea625f9cd1c32bd5ffd6fe0da64**,25863B298LF SHA25632a82ff4455fc747a2a297c9cc7eebcfe8dbca2884a82a0d2285bdfa9fddc0c3. Its actual map **af1e695584d608ad8f38ce8e27503ba486b08c75**,6212B78LF SHA2562428cad23ea3a375df7103bcc803bada65c0aff41d1c199d83528f7873d83cda, changes only prose lines3/296/298. Whole forward/inverse checks retain every mathematical block; canonical/map were fully read back at07:55:32 UTC.
+
+The actual final review is **b9248e781d5392aaa84f11b5655bbb213878ff46**,37092B184LF SHA25634f5a7059c941ef91394193acda9550bb0334086345a783eb8be53434ef3e0c2, actually saved and fully read back at07:59:12 UTC. Its immutable raw-review prefix is31568B162LF SHA2566a33e7fee5fb4ee8aae3e1c2f265a474070c883770e62eb6078de028dfe66650, computed Gitc1b4d16bc1f027102bb6d8478e273e65031fa9ff; it was not separately saved. The final appendix records the reviewer's actual whole canonical/map reading and independent map replay. Root read the entire raw and final review as a contributor.
+
+The source snapshot is dd70b5ff722943fa9dcd1403bbd2a0a884439138, with actual tree14dbc4935f8f2c6e11493f7e9112fa4744a3f7e0. The author freshly read EC351/ECreview252, EL259/combination-review97, CS220/CSreview346 completely. The reviewer freshly read EC351/ECreview252, SB380 and CS220 completely, EL1--44/213--259, its combination review97, and CSreview1--33/99--195/301--346. Those are actual distinct scopes, not whole-object hashes turned into full-read claims.
+
+The frozen main uses the direct EC7 complete-erasure upper theorem with its retained SQ, DSS, ordinary-Wick and source-budget dependencies. It does not adopt EC8/US/MP or the EL native floor. During review, occupied_proof_review separately found that older SB4's complete cubic-gain upper theorem has the same infinitesimal three-pin coefficient. This observation is explicitly the reviewer's additional source-scope contribution; the original EC7 proof is unchanged and no unique-input or priority claim is made. Root's necessary source reading is recorded separately in the [source index](../input/batch49-source-index.json), without claiming every external ancestor was reopened.
+
+The exact raw, complete map and unchanged review prefix are embedded in that index. All canonical and final-review text is preserved in the work files. No simulation, numerical replay, all-real SQ upgrade, arbitrary current-background channel substitution or positive three-pin energy floor is claimed. The original fixed-lattice non-Gaussian conformal goal remains open.
+
 ## Forty-eighth-batch continuation
 
 Baseline: batch47 research **5d9df708b7c00ec420297941b2053067803d212a**, then verified handoff **def3e59209a2b214d30e7fe92f1e980481352aa0**, tree **76d7514ad6f796d7ae131b8d7dc3f5fb36b5ab3f**, with720 own files. The ten research files /968,132 bytes matched at07:53:10 UTC and both handoff files /91,606 bytes at07:54:45 UTC. The five current overview files were freshly fetched from that actual handoff before this continuation; final main and the entire own leaf map are refreshed before publication.

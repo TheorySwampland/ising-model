@@ -12,6 +12,14 @@ Updated: 2026-10-08. Initial source snapshot: `f0b3f4bdf6165b10c6b543626709258e0
 | Required OS properties of the final field | Open as a conjunction | The fixed-power final field is not constructed. Several inherited tangent-field packages retain their own hypotheses and review status. |
 | Smooth separated correlations and all allowed Möbius maps | Open | Covariance identification or scale invariance alone does not establish the higher conformal hierarchy. |
 
+## Forty-ninth batch: a concrete three-pin amplitude gate
+
+The [TP theorem](../work/infinitesimal-erasure-three-pin-energy.md) and [complete review](../work/review-infinitesimal-erasure-three-pin-energy.md) identify the exact infinitesimal complete-erasure gain K_3, an original-law weighted sum of full three-pin residual energies. Finite energy, the full three-spin odd projection and exact repeated-label bookkeeping give its fourth-signal lower bound. The adopted EC7 upper input yields c(delta_R-C/R)_+²<=K_3<=C(delta_R^(2/3)+R^(-1)) on the existing SQ list.
+
+Positive Binder amplitude is therefore equivalent to a uniform positive K_3 floor on that same sequence, but the floor is **OPEN**. The exact alpha_R=R^(-7) schedule is quantitatively equivalent up to O(R^(-1)); no exchange of an unquantified fixed-R limit is used. The older SB4 upper route is credited as a later reviewer observation, not unique-dependency or priority evidence.
+
+The source is the full Gaussian, the subtraction is the complete mask-linear projection and the experiment is spin-independent erasure. No current conditional-mean budget, native critical-energy event, all-real-scale EC7 theorem, fixed-power normalization, full scaling limit or conformal covariance is supplied. The original delta_R=D_R/(2V_R²) and full target remain **OPEN**.
+
 ## Forty-eighth batch: finite cactus variance, with the general excess still open
 
 The [CF proof](../work/vacuum-cloud-variance-on-cactus-graphs.md) and [complete review](../work/review-vacuum-cloud-variance-on-cactus-graphs.md) prove Var M<=2Lambda EM and Var A_*<=8Lambda EM for the original double-vacuum seed cloud on every finite simple cactus, with arbitrary deterministic seed set and nonnegative observer. Forest constants are one and four. The exact independent-cycle support representation couples all true induced-domain free laws and gives the new finite sign mathfrak R<=0.
