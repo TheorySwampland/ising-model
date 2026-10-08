@@ -1,6 +1,6 @@
 # Spatial three-energy response
 
-Research date: 2026-10-08. Positive clock monotonicity strengthens the existing local response bounds to a spatial bound for three connected energy insertions. In every finite ferromagnetic zero-field Ising model, the absolute third energy cumulant is bounded by the eight Gaussian cycle contractions, with optimal coefficient one. On a straight critically dominated positive row this gives absolute summability in both extra insertion positions and Lipschitz continuity of the energy covariance operator. An arbitrary-signed extension remains unproved.
+Research date: 2026-10-08. Positive clock monotonicity strengthens the existing local response bounds to a spatial bound for three connected energy insertions. In every finite ferromagnetic zero-field Ising model, the absolute third energy cumulant is bounded by the eight Gaussian cycle contractions, with optimal coefficient one. On a straight critically dominated positive row this gives absolute summability in both extra insertion positions and Lipschitz continuity of the energy covariance operator. The arbitrary-signed pointwise Gaussian cycle bound remains unproved; the later [signed row theorem](signed-spatial-third-response.md) proves double summability and the Lipschitz conclusion by a different analytic argument, including saturated frustrated rows.
 
 ## Finite theorem
 

@@ -2,6 +2,8 @@
 
 Research date: 2026-10-08. This note strengthens the [line-coupling equivalence theorem](line-coupling-equivalence.md). In arbitrary critically dominated signed backgrounds, the row-energy covariance operator has a uniform logarithmic Lipschitz modulus in the row couplings. Square-summable changes have an actual centered exponential density, with a uniform quadratic approximation. Infinitesimal-amplitude, bounded-square-mass changes consequently have Gaussian likelihood limits without assuming stationarity, allocation association, or a central limit theorem in the starting state.
 
+The subsequent [signed third-response theorem](signed-spatial-third-response.md) improves the covariance modulus to a Lipschitz bound, so the information remainders below are now \(O(\|d\|_2^2\|d\|_\infty)\). It also proves the actual softened pressure is \(C^3\). The original estimates and density construction below remain valid.
+
 These are response statements for the complete lattice Gibbs law. They do not assert Gaussianity of the three-dimensional bulk spin field or identify a physical-plane or Perron overlap.
 
 ## Row and constants
@@ -307,7 +309,7 @@ The likelihoods themselves converge to \(e^{\sqrt v Z-v/2}\). They have mean one
 
 and both relative entropies tend to \(v/2\), directly by (21)–(22). Here \(\Phi\) is the standard normal distribution function. Under the alternative law the log likelihood converges to \(\mathcal N(v/2,v)\), by the same uniform-integrable likelihood weighting. For \(v=0\), use the degenerate Gaussian convention.
 
-This theorem does not claim convergence of every score moment at an arbitrary signed background. It gives the weak likelihood law and the displayed information limits. The separate homogeneous softened-seam fluctuation theorem has additional association and endpoint moment input, and retains its stronger all-moment conclusion.
+The argument above gives the weak likelihood law and the displayed information limits. The subsequent [uniform signed-row score bound](signed-spatial-third-response.md#uniform-score-moment) upgrades these score and log-likelihood limits to every polynomial moment, under both initial and admissible alternative laws. It does not assert convergence of arbitrary powers of the likelihood ratio itself. The separate homogeneous softened-seam fluctuation theorem retains its own uniform all-moment and compact-Laplace conclusions.
 
 ## Softened pressure consequence
 
@@ -330,7 +332,7 @@ p(t+h)=p(t)+hp'(t)+\tfrac12h^2p''(t)
 \tag{29}
 \]
 
-This improves its modulus of second-order regularity. It supplies no third derivative, analyticity, second inverse-gap bound, or positive entire-line overlap.
+This argument improves the modulus of second-order regularity. The later signed third-response theorem supplies a third derivative by a different, absolutely summable spatial estimate. Analyticity, the second inverse-gap bound, and positive entire-line overlap remain unproved.
 
 ## Review
 

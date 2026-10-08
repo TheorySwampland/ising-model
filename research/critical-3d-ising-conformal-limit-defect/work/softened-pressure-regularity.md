@@ -2,6 +2,8 @@
 
 Research date: 2026-10-08. The actual infinite-line softened pressure is twice continuously differentiable throughout its admissible coupling interval, including one-sided derivatives at both geometric endpoints. Its second derivative is the energy susceptibility, continuously and uniformly in the coupling. The finite-width pressures and the actual finite-segment pressures converge in \(C^2\). The same homogeneous softened states have a uniform energy central limit theorem with convergence of every moment.
 
+The subsequent [signed row-response theorem](signed-spatial-third-response.md#third-derivative-of-the-softened-pressure) improves both pressure limits to \(C^3([0,1])\), with \(p'''\) given by an absolutely convergent double sum of third energy cumulants. The proof here supplies its lower-derivative and fluctuation inputs.
+
 The new input is the [signed energy product bound](signed-energy-product.md), which is uniform over all intervening signed and weakened couplings. It removes the possible loss of susceptibility mass in the earlier integrated argument. Pressure curvature controls a first inverse-gap moment; it does not by itself control the Perron-state fidelity susceptibility.
 
 ## State and pressure
@@ -367,6 +369,6 @@ This coupling derivative is the scalar seam energy \(2\beta X\). It is not the l
 
 ## Review
 
-The subsequent [line-response continuity theorem](line-response-continuity.md#softened-pressure-consequence) sharpens the regularity here: \(p''\) has modulus \(O(\delta\log(e/\delta))\), and the second-order Taylor remainder is \(O(|h|^3\log(e/|h|))\), uniformly through admissible endpoint increments. This does not establish a third derivative or change the fidelity distinction above.
+The [line-response continuity theorem](line-response-continuity.md#softened-pressure-consequence) first sharpened the regularity to a logarithmic modulus for \(p''\). The later [signed third-response theorem](signed-spatial-third-response.md) gives \(p\in C^3([0,1])\), both approximation limits in \(C^3\), and a uniform second-order remainder \(O(|h|^3)\). These improvements retain the fidelity distinction above and do not establish a fourth derivative or analyticity.
 
 The independent [pressure review](../msg/softened-pressure-regularity-review.md) passed the joint parameter-and-width limit, susceptibility convergence, actual finite-segment \(C^2\) limit, endpoint interpretation, and full-law entropy and affinity formulas. The uniform fluctuation proof received a complete independent audit, recorded in its linked note, and its author also checked the canonical interface (18)–(22). Final written review passed all (1)–(29), including full-configuration mutual singularity and the distinction from physical-slice and Perron fidelity.
