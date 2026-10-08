@@ -2,7 +2,7 @@
 
 Date: 2026-10-08. Starting repository revision: `220b5e1`. The unit's `ENTRY.md`, `input/README.md`, and complete `input/problem.md` have been read. The full bulk proposition remains the target; starting the unit is not a substitute for solving that proposition.
 
-This record preserves successive research decisions. Statements of what remained open at an earlier stage are superseded by the later continuation sections and the current [status](../output/status.md). The latest results control actual noncontact and nonoverlapping vector-source responses, full signed finite-cylinder transfer gaps, separated kink interactions, and growing canonical observations. The actual segment spectrum has a quantitative lower endpoint mass. For the bulk bridge, conditional covering bounds and optimized separator costs improve the dependence on core shape, and stopping-record entropy now passes to the critical law at fixed source scale and finite window. A useful averaged cost at the thermal scale and a positive critically normalized fourth amplitude remain uncontrolled. The complete bulk proposition remains unresolved.
+This record preserves successive research decisions. Statements of what remained open at an earlier stage are superseded by the later continuation sections and the current [status](../output/status.md). The latest results give functional contact-field moderate deviations, a larger window identifying nonoverlapping interactions with their Hessian, canonical physical junctions and growing kink relocation, quadratic observation entropy, and bounded mutual slab densities under a weighted condition. For the bulk bridge, the source-joining prefix has a bounded response martingale, nonlinear boundary prediction improves deletion cost, and a precisely scoped peer exploration input removes the logarithmic loss in total-odd contact. A useful averaged cost at the thermal scale and a positive critically normalized fourth amplitude remain uncontrolled. The complete bulk proposition remains unresolved.
 
 ## First question
 
@@ -674,10 +674,96 @@ Actual sharp kink products use a common positive vertical matrix and bond-center
 
 The same control gives ordinary periodic excess pressure and, at fixed width, a finite sparse interaction remainder with a matching right Perron endpoint when the dwell errors are summable. Plateau pressures and exact interface costs are subtracted explicitly, and closing conditions refer to actual sign fields. Dense kink sequences, an infinite-width limit of the sparse remainder, and a generic one-logarithm ribbon tension remain open. The [nonauthor canonical review](cylinder-kink-response-review.md), both full source reviews, and research-lead reconstructions passed. The batch is committed at `d4cdb47`.
 
-## Next research input
+## Frontier after the noncontact continuation
 
 For the bulk, the next useful estimate must bound the optimized separator cost under the original stopping law at the thermal scale, or retain further exact entropy compensation. Conditional excursions, an actual critical record-KL identity, and deterministic area bounds are now available. They do not control typical charged or odd chains, the near-window term forced by crossing, or the averaged macroscopic cost. The terminal block core remains a different reduction with a separation-conditioned exterior; neither the finite articulation theorem nor a capacity interpretation is automatically available in the full cubic state.
 
 For the defect, a compact class of noncontact source forms and stronger nonoverlap interactions is established, but the actual full spectral tail limit and a nonzero separated amplitude remain unknown. The original vector's infinite-width second inverse-gap moment, positive entire-line physical overlap, reverse mixed-state divergences, and sharper finite-segment entropy window remain open. Buffered growing-observation continuity and finite-width kink gluing have their explicit amplitude, boundary, and dwell restrictions. Fourth pressure differentiability, extensive spatial response, a generic one-logarithm ribbon tension, and a shape Ward object still need new input. Full-mesh bulk convergence, every Schwartz moment, the existential pure-power normalization, non-Gaussianity, and full Möbius covariance remain the unchanged completion requirements.
 
 The prior [response and geometry](response-geometry-integration-review.md) and [charge and vector](charge-vector-integration-review.md) reviews retain their batch scopes. The current [noncontact and stopping-cost integration review](noncontact-core-integration-review.md) checks the new source, core, cylinder, and spectral statements and their frontier. All six scientific batches retain complete proof reviews; no earlier numerical calculation or completed proof was rerun.
+
+## Functional deviation continuation
+
+The [vector moderate-deviation theorem](../work/vector-moderate-deviation.md) applies the bundle logarithmic estimate directly at growing square mass. For \(v_a\to\infty\) with \(av_a\log^2(e/a)\to0\), the field \(\mathsf Z_a/\sqrt{v_a}\) has a full good-rate principle in the same product Hermite Hilbert space, with rate \(\|u\|_2^2/(2\chi)\) on \(L^2\). The new uniform Hermite-mode radius bound supplies exponential tightness; a fixed-argument CLT alone would not suffice.
+
+The actual stronger Schwartz source shifts this rate by \(\chi f\). Source-pair Rényi costs grow at the predicted quadratic speed, and both affinity and \(1-\operatorname{TV}\) have exponent \(\chi\|f-g\|_2^2/8\). These are contact-field statements, not an identification of the noncontact spectral tail. The [complete independent review](vector-moderate-deviation-review.md) and a separate mode-tail check passed; the author read the saved review and final corollary. The batch is committed at e480a78.
+
+## Nonoverlap Hessian continuation
+
+The [Hessian identification](nonoverlap-hessian-response.md) keeps the two separated profiles in the spatial third-cumulant fiber bound. A logarithmic cross-difference estimate permits touching supports and gives
+\[
+\|J_a-st\,\operatorname{Cov}(Y_a(f),Y_a(g))\|_{C^2}
+\le C\varepsilon_a a^{-1/2}\log(e/a)
+\]
+on every fixed real source rectangle. Thus \(\varepsilon_a\log(e/a)=o(\sqrt a)\) identifies the actual nonlinear interaction with its baseline Hessian, reaching every power \(a^p\), \(p>1/2\).
+
+Along each spectral subsequence the limit is its bilinear noncontact kernel pairing. One positive pair detects the zero-tail case, and convergence for every nonoverlapping pair is equivalent to the actual tail limit, but neither criterion is proved to hold. Contact strength and the wider bounded-interaction window remain outside this identification. The [complete written audit](nonoverlap-hessian-response-review.md) discloses the reviewer's developmental log-lemma contribution; the research lead independently reconstructed every equation. The batch is committed at 0b4e783.
+
+## Quadratic observation continuation
+
+The [mixed transport–Hellinger estimate](../work/quadratic-cylinder-transfer.md) transports the observed log density and its square. It replaces the linear amplitude term by a quadratic one while preserving the linear boundary error:
+\[
+J(\mu_s^D,\mu_t^D)
+\le192\beta|D|m_c(b)+(24\beta|D|+4)|t-s|^2\mathcal F_W.
+\]
+The finite-cylinder susceptibility remains \(O(\log|W|)\). At amplitude difference at most \(1/n\), buffered observations may now use any geometric cap \(n^\gamma\), \(0<\gamma<1\), or \(n/\log(en)\), with the unchanged \(m_c(n)^{-1/4}\) cutoff.
+
+This is an improved allowed cap, not a polynomial lower growth rate for the observation radius or a fixed-unit complete-plane result. Both source and canonical files passed the [independent review](quadratic-cylinder-transfer-review.md) and the research-lead reconstruction. The batch is committed at b973574.
+
+## Complete slab likelihood continuation
+
+The [boundary-score theorem](../work/slab-boundary-score-entropy.md) applies finite-region even-boundary disintegration before conditioning on a complete slab. For actual admissible row increments \(d_j\), its weighted budget is
+\[
+\Omega_h(d)=2\sum_j|d_j|
+\bigl[\mathbf1_{\{|j|\le h\}}
++\mathbf1_{\{|j|>h\}}m_c(|j|-h-1)\bigr].
+\]
+If finite, the slab log density has oscillation and absolute value at most \(\Omega_h\). Both entropy directions are bounded by \(\min(\Omega_h,\Omega_h^2/8)\), and the observed log densities converge in \(L^\infty\) under finite truncation.
+
+For finite mixed sources this yields reverse and direct endpoint entropy \(o(N)\) when \(h=o(N)\), uniformly up to unit amplitude. Sparse full-strength changes can have arbitrarily small slab budget while their complete Gibbs states are singular. The theorem uses a different sufficient condition from the earlier reflected quadratic form. The logarithmic reverse-entropy target and homogeneous-line fixed-strength overlap remain open. The [complete source and canonical review](slab-boundary-score-entropy-review.md) and research-lead derivation passed. The batch is committed at 6141e63.
+
+## Canonical junction continuation
+
+The [junction theorem](../work/junction-relocation.md) identifies the normalized physical Perron product as the row law of an actual midpoint junction. The neighboring sharp rows are explicit opposite local tilts. This gives canonical local limits for normalized physical insertions and a local formula for the line-pressure difference, without requiring a positive limiting individual overlap.
+
+Preserving the local kink transitions cancels their isolated interface factors. The pressure-subtracted relative logarithm is bounded uniformly in free width by displacement divided by neighboring gap. In full space, alternate the actual straight axis line and its unit translate across \(2R\) full-strength kinks with gaps \(R^2\). Moving each by at most one row gives an uncorrected ratio tending to one. The simultaneous arbitrary-width version retains its explicit pressure mismatch; \(Rm_c(r_W)\to0\) removes it. Reflection-compatible cylinders for that straight unit-shift pair have exact pressure cancellation.
+
+Moving a whole bounded excursion has isolated cost zero and inverse-square interaction with a remote array, including an actual infinite positive-density periodic array. This does not construct individual continuum kink normalization or a generic one-logarithm ribbon tension. Both full source reviews and the [separate canonical audit](junction-relocation-review.md) passed, as did the research-lead reconstruction. The batch is committed at 0e0e68d.
+
+## Query prefix continuation
+
+The [query-response theorem](../work/stopping-query-response.md) retains the normalized clock character of each residual charge. Its nonnegative response completes the exposure-minus-vacuum term to a bounded martingale. Every adapted prefix therefore gives a valid lower certificate; first joining of the four physical marks can occur strictly before charge cancellation.
+
+The remainder at that earlier time is charged and its response remains in the exact identity. The record's entropy and Fisher information decompose into initial endpoint-mixture information and nonnegative transition terms, with finite fixed-window budgets independent of the expected query length. A positive cavity expression separates the queried bond's source response from signed vacuum spillover on the other window edges.
+
+The induced two-port cycle has opposite first-query drifts with identical local charge labels and information, and an eight-vertex joining record followed by arbitrarily long forced residual transport. Its averaged joining certificate is positive, but its true vacuum deletion cost equals the completed core's cost. The [complete nonauthor audit](stopping-query-entropy-review.md) passed both sources and the canonical theorem, including the positive-completion argument at criticality; final proof hashes were checked. The batch is committed at ed8b8b8.
+
+## Boundary prediction continuation
+
+The [prediction theorem](../work/boundary-prediction-deletion.md) uses the directly checked Ding–Song–Sun arbitrary-field covariance and boundary-influence inequalities. The conditional-spin covariance \(P_B(x,y)\) upper-bounds deletion loss and is bounded by every sequential deleted-domain Green-product sum, hence by the old unweighted sum. Its exact finite formula uses the complete odd-monomial Gram matrix.
+
+Replacing the enclosing boundary sum by \(P_{\partial_{\rm in}D}^c\) gives a no-larger bounded critical deletion cost and improves the same actual record-entropy certificate. The thermodynamic limit is taken for each finite record and separator before the infimum. No projection monotonicity under cooling is asserted.
+
+The companion induced cubic \(K_{2,3}\) subdivision has positive linear equilibrium weights, but the singleton projection underestimates the deletion loss. The full nonlinear projection is exact there and strictly improves the old sum. This refutes a coefficient-one linear replacement in that finite class, without providing an asymptotic capacity exponent. Both [source](boundary-prediction-deletion-review.md) and [obstruction](linear-capacity-obstruction-review.md) reviews, canonical consistency, and research-lead reconstruction passed. The batch is committed at 0e7dff8.
+
+## Weighted odd-contact continuation
+
+The [mixed-profile occupation theorem](../work/mixed-profile-odd-occupation.md) adopts the peer Ising 3.3.2 finite conditional exploration lemma WX16 at revision 994eb50. Its conditioning on an arbitrary fixed tuple and total parity removes all profile coefficients. The peer's later same-profile susceptibility mean is not imported.
+
+For a deterministic finite target, the exact auxiliary joining probability \(q_R=D_R/(2\mathcal M_{4,R})\) remains in the exponential bound. Full occupation is bounded by \(121\) times total-odd occupation in an enlarged target, plus the deterministic tail \(120|\Omega|\rho^\ell\) and \(24+4000[\log(q_R^{-1})+t]\), outside probability \(e^{-t}\). Reversed nonbacktracking walks give that tail for arbitrary target geometry. The bounded record observable passes first to the actual critical law.
+
+Since the original mixed-profile cost is at most \(CR^3\), a logarithmic enlargement leaves an additive \(C\log R\) penalty. The unchanged thermal core-contact input then gives
+\[
+\mathbb P_R\!\left(
+|\mathcal B_K\cap V_R^{+\ell_R}|
+>\frac{\log R}{726\tau_R}\right)\ge1-CR^{-2}.
+\]
+This removes the previous multiplicative logarithmic loss. The odd set can include vacuum odd components, and its large-scale organization is not controlled. The [complete transfer and canonical review](mixed-profile-odd-occupation-review.md), research-lead peer-interface reconstruction, and independent bulk-branch read all passed. The batch is committed at ce80518.
+
+## Next research input
+
+For the bulk, the next useful estimate must control the original-law average of the improved nonlinear prediction cost, or exploit the earlier source-joining prefix without discarding its residual charge. The stronger total-odd thermal contact does not yet control long chains, the local cost near a crossing shell, or a source-scale upper size. No same-profile susceptibility lower input or native-current interpretation has been substituted for the four fixed smooth legs.
+
+For the defect, actual source Hessians and canonical relative kink ratios now have sharper control, but the spectral tail limit, nonzero separated amplitude, vector second inverse-gap endpoint and shape Ward identification remain unresolved. The new complete-slab reverse bound is subextensive; the desired logarithmic scale and positive entire-line overlap still need new input. Fourth pressure differentiability, extensive spatial response, individual kink normalization and a generic one-logarithm ribbon tension are also open.
+
+The [query, junction, and occupation integration review](query-junction-integration-review.md) checks this batch's navigation and unchanged completion scope. Full-mesh bulk convergence, every Schwartz moment, the existential pure-power normalization, non-Gaussianity and full Möbius covariance remain the original obligations. The research goal remains active.
