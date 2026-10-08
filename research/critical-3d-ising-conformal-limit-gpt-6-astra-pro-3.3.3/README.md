@@ -8,6 +8,14 @@
 
 [第二阶段报告](output/continuation-phase2-2026-10-07.md)固定第10–27批的主要证明、原始缺口和后续方向；[精确发布清单](output/continuation-publication-phase2-2026-10-07.json)保存18批、113文件版本的commit／tree／hash。九份完整来源及失败路线按[读取清单](input/continuation-source-manifest-phase2.json)归档，包含同期AL、WC、18cf/fb548最新erasure接口；[两条既有Forum回复](input/forum-2026-10-07-observation.json)保存实际正文与回读。其他peer仅入口／仅tree清单的范围单独注明。该历史记录截止CR；其后已通过的BL与PS见下一节，其他未审candidate仍不并入已完成结论。
 
+## 第91批：随机平面恢复与条件 Markov 结构
+
+[RLS 主稿](work/random-natural-plane-recovery-and-section-mass.md)和[完整非作者审稿](work/review-random-natural-plane-recovery-and-section-mass.md)在原临界完整 Gaussian 源、同一自旋场及同一 SQ 上给出 IID 层观察的精确均方误差 \((W_1^2K_0-V)/M+W_1^2\Lambda W_2/(M\alpha)\)。由实际完整标记电流／输出恒等式得到原增广 \(C\) 的 clipped 层质量小值概率 \(O(\varepsilon)\) 及高概率 \(cR\) 层、每层 \(c\sqrt R\) 顶点。该结论不假设 \(\delta_R\to0\)；固定层窗保留源尾，原单流 \(T/S\) 容量和固定总剂量恢复均不从中自动推出。
+
+[PMF 主稿](work/natural-plane-positive-resolvents-and-faithfulness.md)和[完整非作者审稿](work/review-natural-plane-positive-resolvents-and-faithfulness.md)从 NKO 的实际联合占据法则证明正预解式、次 Markov 源变换及整个物理平面上的 Dirichlet 形式；本稿 Ising 结论条件于同 SQ 缺口趋零。冻结后接入的 3.3.2 ICM/PFI 已提供相应结构，PFI 更不需要缺口趋零就证明平面无零空间与 \(p_0\in(0,1)\) 的连续 bulk 投影残余。本批采用该更强前沿，保留 PMF 不借谱密度定理的条件行分离论证，不宣称同行结果被本批首次证明。
+
+[采用与来源审计](input/plane-recovery-and-markov-source-audit.md)给出假设、角色、真实读取范围和 CAP 并发保留；[精确原稿](input/plane-recovery-and-markov-intake/frozen-manuscripts.json)与[原 metadata](input/plane-recovery-and-markov-intake/source-identities.json)保存18个冻结对象。[FK 信息接入](input/peer336-fk-information-intake.md)将隐藏输出的 \(\log2/k!\) 界与未隐藏标记信息区分。[第90批回执](input/publication-batch90.json)明确来自本次真实远端重建。下一步继续多平面联合控制、硬平面信息差与原单流带源热响应；**非高斯固定幅度及完整共形联合目标仍开放。**
+
 ## CAP 接续：正边质量、实际容量与共同流费用
 
 [本批报告](output/continuation-capacity-2026-10-08.md)与[采用审计](input/positive-current-capacity-source-audit.md)采用五稿及四项完整非作者审查。PL/CI 合并一项，PC、PF、TH 各一项；前两项由同一审查者分别完成，共三位审查者。全部冻结版本、来源身份、代码和实际执行报告见[数据包](input/capacity-calibration/README.md)。

@@ -1,0 +1,1278 @@
+{
+  "schema": "ising-3.3.3-plane-recovery-and-markov-source-manifest-v1",
+  "batch": 91,
+  "unit": "Ising 3.3.3",
+  "repository": "ACACIA0047/ising-model",
+  "prepared_at_utc": "2026-10-08 21:11:57 UTC",
+  "status": "Adoption preparation; a future commit/ref/readback is not asserted here. Original joint problem open.",
+  "groups": [
+    {
+      "name": "RLS",
+      "author": "current_six_degree_continuation",
+      "independent_reviewer": "retained_profile_continuation",
+      "complete_independent_reviews": 1,
+      "mandatory_revisions": 0,
+      "author_freeze_utc": "2026-10-08 20:32:30 UTC",
+      "author_reported_final_readback_utc": "2026-10-08 20:32:43 UTC",
+      "review_freeze_utc": "2026-10-08 20:53:35 UTC",
+      "reviewer_reported_all_eight_readback_utc": "2026-10-08 20:53:47 UTC",
+      "hypothesis": "Actual critical full Gaussian source and same SQ uniform packet; no defect-collapse hypothesis.",
+      "scope": "IID copied physical layer recovery, fixed-R actual full-record current identity, C-only clipped section mass."
+    },
+    {
+      "name": "PMF",
+      "author": "current coordinating root",
+      "independent_reviewer": "review_native_initial_cost",
+      "complete_independent_reviews": 1,
+      "mandatory_revisions": 0,
+      "author_math_freeze_utc": "2026-10-08 20:50:07 UTC",
+      "author_actual_four_readback_utc": "2026-10-08 20:51:15 UTC",
+      "review_freeze_utc": "2026-10-08 21:01:11 UTC",
+      "reviewer_reported_all_eight_readback_utc": "2026-10-08 21:01:23 UTC",
+      "hypothesis": "NKO actual occupation law on the hypothetical same-SQ defect-zero branch.",
+      "scope": "Positive resolvents, source sub-Markov transform, conditional row-separation faithfulness and full-plane Dirichlet form.",
+      "overlap": "Later read ICM+PFI cover the conditional conclusion; PFI gives stronger unconditional SQ faithfulness and strict bulk projection residual. PMF is preserved as an independent proof, without uniqueness/priority claim."
+    },
+    {
+      "name": "FI intake",
+      "reader": "retained_profile_continuation",
+      "new_peer_review_votes": 0,
+      "freeze_utc": "2026-10-08 21:00:53 UTC",
+      "reader_reported_final_two_plus_six_readback_utc": "2026-10-08 21:01:06 UTC",
+      "scope": "Full six-source read-only intake, direct Holder and retained-mark density consequences, no native capacity or late-clock bridge."
+    }
+  ],
+  "roles": {
+    "root_RLS": "Task/source navigation, full package adoption; no RLS proof input and no additional independent review.",
+    "root_PMF": "Sole new-proof author; self-check not review.",
+    "reviewer_PMF_prefreeze": "Separate NKO intake and hard-plane diagnostic, excluded from PMF proof inputs; PMF first seen after freeze.",
+    "RLS_postfreeze_union": "Separate ongoing author exploration, not read as an RLS/RLSR premise.",
+    "ancestor_credit": "Exact original author/reviewer ledgers govern. CT has current and coordinating-root author-side history, not a new author-independent review. Identically named root roles in other source records are not presumed to identify the present actor or backend."
+  },
+  "raw_objects": [
+    {
+      "key": "RLS_MAIN",
+      "logical_path": "random-layer-recovery/random-natural-plane-recovery-and-section-mass.md",
+      "bytes": 24734,
+      "LF": 287,
+      "sha256": "0bde156a71263b473cfd75e08dc3d096117cd9c36150932c8a1485b8cbe82ffb",
+      "git_blob": "d7b48b4df52f8513ad7eb755c38e89c8b0f7e46d"
+    },
+    {
+      "key": "RLS_LEDGER",
+      "logical_path": "random-layer-recovery/source-identities.json",
+      "bytes": 27779,
+      "LF": 690,
+      "sha256": "ca99e2fb1ec82d9e556a182ce136dd55f7722a78881e13cbde13c56bb62fc094",
+      "git_blob": "e5381181a3a3b11c24583a61b0ffefa1b8e9c0f4"
+    },
+    {
+      "key": "RLS_PROTOCOL",
+      "logical_path": "random-layer-recovery/identity-protocol.json",
+      "bytes": 8977,
+      "LF": 79,
+      "sha256": "2ba841c32def9e28169611c803a8144bf0c13072be6758d7d27fa7256dfd7c93",
+      "git_blob": "bfc267fb1b1ca910a8262695274022ca2e345d2b"
+    },
+    {
+      "key": "RLS_FREEZE",
+      "logical_path": "random-layer-recovery/frozen-v1.json",
+      "bytes": 13435,
+      "LF": 258,
+      "sha256": "1643413061fbd32ad71d7d3566fece2b1a5ab0093335ff666eb61e74f0157634",
+      "git_blob": "a7afec53d730a29026490747df3a33de6d75ce65"
+    },
+    {
+      "key": "RLSR_MAIN",
+      "logical_path": "review-random-layer-recovery/review-random-natural-plane-recovery-and-section-mass.md",
+      "bytes": 23282,
+      "LF": 261,
+      "sha256": "e43e72cd18b6cb039982047db0ac3fa318ca9f95cb8b0cbc711c7ce918f0319d",
+      "git_blob": "8fd440979078f6cd15522b09b7e2573cf56d6ece"
+    },
+    {
+      "key": "RLSR_LEDGER",
+      "logical_path": "review-random-layer-recovery/source-identities.json",
+      "bytes": 31775,
+      "LF": 834,
+      "sha256": "27d510139ad7363424ecb98e70c903963955703f7e7de8bfdfdea8da9a26d284",
+      "git_blob": "df926041478c974f5de94fb64f3076653dedcc9c"
+    },
+    {
+      "key": "RLSR_PROTOCOL",
+      "logical_path": "review-random-layer-recovery/identity-protocol.json",
+      "bytes": 10307,
+      "LF": 116,
+      "sha256": "ade6ff844abb192e77aeaac2e8cd9ffb4b64598a3589ff2d3847bf17659ff653",
+      "git_blob": "86cbc973a475232ec0ae4feebae973d4b637ee45"
+    },
+    {
+      "key": "RLSR_FREEZE",
+      "logical_path": "review-random-layer-recovery/frozen-v1.json",
+      "bytes": 12178,
+      "LF": 296,
+      "sha256": "3521ad41fa08ddccbdc48ef800ecff816d662a1296606dd0b05f5695960238b3",
+      "git_blob": "600fede90661346b9316df9d81894c86e716013e"
+    },
+    {
+      "key": "PMF_MAIN",
+      "logical_path": "plane-markov-faithfulness/natural-plane-positive-resolvents-and-faithfulness.md",
+      "bytes": 20566,
+      "LF": 236,
+      "sha256": "43915661018bc51d8700e40d0cb16217ad154820277b212546722c201f250ac9",
+      "git_blob": "df2dd36324900afe67e6b06d0b14d0ad3c5984b1"
+    },
+    {
+      "key": "PMF_LEDGER",
+      "logical_path": "plane-markov-faithfulness/source-identities.json",
+      "bytes": 7009,
+      "LF": 154,
+      "sha256": "440cfa2318f13cac5a97ce441bab65ce5508d60cbf9fa615bb456a03bb15e3c0",
+      "git_blob": "3da6180fcd0a977e99a40e99dfac55afc95a6e9a"
+    },
+    {
+      "key": "PMF_PROTOCOL",
+      "logical_path": "plane-markov-faithfulness/identity-protocol.json",
+      "bytes": 6758,
+      "LF": 82,
+      "sha256": "533df1ccd7d60cdc883c6ab70b6109201205551d4e85ea295fe24cb5545f72ee",
+      "git_blob": "3b53de79e907b8244bb7f9adfd1039dc3256043d"
+    },
+    {
+      "key": "PMF_FREEZE",
+      "logical_path": "plane-markov-faithfulness/frozen-v1.json",
+      "bytes": 3316,
+      "LF": 61,
+      "sha256": "b71c82189bfdc1a400602823e592e46455b298714ea7d63bb5da5dd81300b632",
+      "git_blob": "b1ffb453bfdecedad21d7c47089726e2b0108adf"
+    },
+    {
+      "key": "PMFR_MAIN",
+      "logical_path": "review-plane-markov-faithfulness/review-natural-plane-positive-resolvents-and-faithfulness.md",
+      "bytes": 25028,
+      "LF": 167,
+      "sha256": "973f1e8d96cde72dac06d3a1fcd886fb6432242dd84211ef9dc460e5aedf75b2",
+      "git_blob": "9493e0b83fdfdf96af996404b9f0454ee3c89355"
+    },
+    {
+      "key": "PMFR_LEDGER",
+      "logical_path": "review-plane-markov-faithfulness/source-identities.json",
+      "bytes": 13564,
+      "LF": 325,
+      "sha256": "acf6ce3d0ab8734f8229662af347dd684c9c2064bddfbc0c5aa345d3a38ee0f7",
+      "git_blob": "4b4d898404162b31c3b788963f037c5a3579ade9"
+    },
+    {
+      "key": "PMFR_PROTOCOL",
+      "logical_path": "review-plane-markov-faithfulness/identity-protocol.json",
+      "bytes": 8582,
+      "LF": 127,
+      "sha256": "90ad3919e41506353143f4be961590f0f36ca01cb28fe955406dcd6ce90a9cb7",
+      "git_blob": "dbfd210d69a4cecdce1778be315da3474578688f"
+    },
+    {
+      "key": "PMFR_FREEZE",
+      "logical_path": "review-plane-markov-faithfulness/frozen-v1.json",
+      "bytes": 5196,
+      "LF": 96,
+      "sha256": "6c4caa539b64885c306eae4782e9830e7ce51d8fd56f264c51ad5dee30394a21",
+      "git_blob": "52c1d7120fb1970cc5e27ddc7e185b1011e5b828"
+    },
+    {
+      "key": "FI_INTAKE",
+      "logical_path": "peer336-fk-information-intake/fk-source-information-and-unhidden-record-gap.md",
+      "bytes": 11405,
+      "LF": 115,
+      "sha256": "1148de789187d4ee901d8a17ffd0e264f00e71b8d6252073c3456de0bceb359c",
+      "git_blob": "e3fcd95ac03e0663a7e7233137fd636c15a90279"
+    },
+    {
+      "key": "FI_INTAKE_META",
+      "logical_path": "peer336-fk-information-intake/source-and-freeze.json",
+      "bytes": 10618,
+      "LF": 216,
+      "sha256": "93dc5b90d86074d8283216612f6910cf2bcda3c2dab7c0c16fcd5a39ca99bd91",
+      "git_blob": "923216a934dc8e88e780e7d7969fce12328d2da0"
+    }
+  ],
+  "raw_totals": {
+    "objects": 18,
+    "bytes": 264509,
+    "LF": 4400
+  },
+  "archives": [
+    {
+      "path": "input/plane-recovery-and-markov-intake/frozen-manuscripts.json",
+      "bytes": 110330,
+      "LF": 54,
+      "sha256": "338cca2e31c88fed7cf1180e29109700fa9c443ca6dd04b76d987bf7b7c6ca0c",
+      "objects": [
+        "random-layer-recovery/random-natural-plane-recovery-and-section-mass.md",
+        "review-random-layer-recovery/review-random-natural-plane-recovery-and-section-mass.md",
+        "plane-markov-faithfulness/natural-plane-positive-resolvents-and-faithfulness.md",
+        "review-plane-markov-faithfulness/review-natural-plane-positive-resolvents-and-faithfulness.md",
+        "peer336-fk-information-intake/fk-source-information-and-unhidden-record-gap.md"
+      ]
+    },
+    {
+      "path": "input/plane-recovery-and-markov-intake/source-identities.json",
+      "bytes": 174594,
+      "LF": 126,
+      "sha256": "9d65adb46faf52e1c872351e467294ff3e0a6cba02371afcd53df6b547d5879e",
+      "objects": [
+        "random-layer-recovery/source-identities.json",
+        "random-layer-recovery/identity-protocol.json",
+        "random-layer-recovery/frozen-v1.json",
+        "review-random-layer-recovery/source-identities.json",
+        "review-random-layer-recovery/identity-protocol.json",
+        "review-random-layer-recovery/frozen-v1.json",
+        "plane-markov-faithfulness/source-identities.json",
+        "plane-markov-faithfulness/identity-protocol.json",
+        "plane-markov-faithfulness/frozen-v1.json",
+        "review-plane-markov-faithfulness/source-identities.json",
+        "review-plane-markov-faithfulness/identity-protocol.json",
+        "review-plane-markov-faithfulness/frozen-v1.json",
+        "peer336-fk-information-intake/source-and-freeze.json"
+      ]
+    }
+  ],
+  "canonical_bindings": [
+    {
+      "path": "work/random-natural-plane-recovery-and-section-mass.md",
+      "raw_key": "RLS_MAIN",
+      "bytes": 25042,
+      "LF": 289,
+      "sha256": "857bdbaf6cdca1e2cd3b18f1988258485fc8aac0fd2b0c5e387dd4bf5d4725bb",
+      "raw_git_blob": "d7b48b4df52f8513ad7eb755c38e89c8b0f7e46d",
+      "change": "Insert exact two LF3–4 adoption notice only",
+      "adoption_notice": "> Batch 91 adoption: the frozen author body is preserved exactly below. See the [complete independent review](review-random-natural-plane-recovery-and-section-mass.md) and [source/adoption audit](../input/plane-recovery-and-markov-source-audit.md). Original freeze-time status statements remain historical.",
+      "inverse_exact": true
+    },
+    {
+      "path": "work/review-random-natural-plane-recovery-and-section-mass.md",
+      "raw_key": "RLSR_MAIN",
+      "bytes": 23587,
+      "LF": 263,
+      "sha256": "a0f583d3db5d96af02e5ee2eaff90bcd5d288c16430ad91f77df197a955295d0",
+      "raw_git_blob": "8fd440979078f6cd15522b09b7e2573cf56d6ece",
+      "change": "Insert exact two LF3–4 adoption notice only",
+      "adoption_notice": "> Batch 91 adoption: the complete frozen independent review is preserved exactly below. See the [adopted author text](random-natural-plane-recovery-and-section-mass.md) and [source/adoption audit](../input/plane-recovery-and-markov-source-audit.md). This is one review, not a new vote for its ancestors.",
+      "inverse_exact": true
+    },
+    {
+      "path": "work/natural-plane-positive-resolvents-and-faithfulness.md",
+      "raw_key": "PMF_MAIN",
+      "bytes": 20894,
+      "LF": 238,
+      "sha256": "36a436e2cd43c9e316218bd1ef187b43298408730e02c2b8b3753c7ce6e5696c",
+      "raw_git_blob": "df2dd36324900afe67e6b06d0b14d0ad3c5984b1",
+      "change": "Insert exact two LF3–4 adoption notice only",
+      "adoption_notice": "> Batch 91 adoption: the frozen author body is preserved exactly below. See the [complete independent review](review-natural-plane-positive-resolvents-and-faithfulness.md) and [postfreeze ICM/PFI comparison and source audit](../input/plane-recovery-and-markov-source-audit.md). Later peer results are not retroactive premises.",
+      "inverse_exact": true
+    },
+    {
+      "path": "work/review-natural-plane-positive-resolvents-and-faithfulness.md",
+      "raw_key": "PMFR_MAIN",
+      "bytes": 25346,
+      "LF": 169,
+      "sha256": "f77589d635de319bc904f7459ac1d10fdd9df0782983876a917d71bf03262167",
+      "raw_git_blob": "9493e0b83fdfdf96af996404b9f0454ee3c89355",
+      "change": "Insert exact two LF3–4 adoption notice only",
+      "adoption_notice": "> Batch 91 adoption: the complete frozen independent review is preserved exactly below. See the [adopted author text](natural-plane-positive-resolvents-and-faithfulness.md) and [source/adoption audit](../input/plane-recovery-and-markov-source-audit.md). Its conditional scope and author/reviewer roles are unchanged.",
+      "inverse_exact": true
+    },
+    {
+      "path": "input/peer336-fk-information-intake.md",
+      "raw_key": "FI_INTAKE",
+      "bytes": 11405,
+      "LF": 115,
+      "sha256": "1148de789187d4ee901d8a17ffd0e264f00e71b8d6252073c3456de0bceb359c",
+      "raw_git_blob": "e3fcd95ac03e0663a7e7233137fd636c15a90279",
+      "change": "Exact original string",
+      "adoption_notice": null,
+      "inverse_exact": true
+    }
+  ],
+  "reader_scope_pointers": [
+    {
+      "group": "RLS_LEDGER",
+      "exact_ledger_in_metadata_archive": "random-layer-recovery/source-identities.json",
+      "scope_keys": [
+        "schema",
+        "artifact",
+        "date_utc",
+        "manuscript",
+        "roles",
+        "claims",
+        "reading_summary",
+        "sources",
+        "ancestor_scope",
+        "bounded_comparison",
+        "identity_notes",
+        "source_notification_not_adopted",
+        "verification"
+      ],
+      "note": "The entire exact ledger string, including its own author/reviewer fresh/retained/identity-only distinctions, is in the companion archive; not replaced by an inferred aggregate."
+    },
+    {
+      "group": "RLSR_LEDGER",
+      "exact_ledger_in_metadata_archive": "review-random-layer-recovery/source-identities.json",
+      "scope_keys": [
+        "schema",
+        "artifact",
+        "date_utc",
+        "repository",
+        "reviewer",
+        "reviewed_author",
+        "decision",
+        "roles",
+        "review_manuscript",
+        "author_objects",
+        "source_binding",
+        "reading_conventions",
+        "sources",
+        "canonical_bindings",
+        "scope_checks",
+        "exclusions",
+        "freeze_note"
+      ],
+      "note": "The entire exact ledger string, including its own author/reviewer fresh/retained/identity-only distinctions, is in the companion archive; not replaced by an inferred aggregate."
+    },
+    {
+      "group": "PMF_LEDGER",
+      "exact_ledger_in_metadata_archive": "plane-markov-faithfulness/source-identities.json",
+      "scope_keys": [
+        "schema",
+        "artifact",
+        "author",
+        "at",
+        "scope",
+        "preparation",
+        "sources",
+        "primary",
+        "independence",
+        "scope_boundaries"
+      ],
+      "note": "The entire exact ledger string, including its own author/reviewer fresh/retained/identity-only distinctions, is in the companion archive; not replaced by an inferred aggregate."
+    },
+    {
+      "group": "PMFR_LEDGER",
+      "exact_ledger_in_metadata_archive": "review-plane-markov-faithfulness/source-identities.json",
+      "scope_keys": [
+        "schema",
+        "artifact",
+        "reviewer",
+        "unit",
+        "repository",
+        "at",
+        "decision",
+        "author_role",
+        "reviewer_role",
+        "author_objects",
+        "source_path_pin",
+        "source_path_binding",
+        "sources",
+        "source_read_total",
+        "repository_instructions",
+        "primary",
+        "excluded",
+        "scope_boundaries",
+        "writes",
+        "execution"
+      ],
+      "note": "The entire exact ledger string, including its own author/reviewer fresh/retained/identity-only distinctions, is in the companion archive; not replaced by an inferred aggregate."
+    }
+  ],
+  "root_reading": {
+    "raw_packages": {
+      "RLS_and_review": "All eight objects / 2821 LF; proof text full, JSON all fields read.",
+      "PMF_and_review": "All eight objects / 1248 LF; own authored proof plus complete independent review; JSON all fields read.",
+      "FI": "Full intake115 LF and all source-and-freeze216 LF fields."
+    },
+    "PMF_sources": {
+      "complete": {
+        "NKO": 373,
+        "CMG": 270
+      },
+      "selected": {
+        "CT": [
+          [
+            1,
+            110
+          ]
+        ],
+        "NKOR": [
+          [
+            1,
+            75
+          ],
+          [
+            140,
+            205
+          ]
+        ]
+      },
+      "identity_only": [
+        "CMGR"
+      ],
+      "fresh_complete_LF": 643,
+      "fresh_selected_LF": 251,
+      "older_NKOR_complete": "Retained prior context, not a newly repeated full read."
+    },
+    "RLS_sources": "All 25 original strings independently bound; this binding is not fresh semantic reading of each ancestor.",
+    "CAP": {
+      "complete_LF": 595,
+      "additional_index_insertions_LF": 22,
+      "not_claimed": "No other CAP full-paper review or program rerun; original authors and three distinct reviewers/four tasks retained."
+    },
+    "postfreeze332": {
+      "main_full_LF": 586,
+      "review_selected_LF": 213,
+      "ranges": {
+        "PFI": [
+          [
+            1,
+            215
+          ]
+        ],
+        "ICM": [
+          [
+            1,
+            371
+          ]
+        ],
+        "PFIR": [
+          [
+            1,
+            65
+          ],
+          [
+            66,
+            104
+          ]
+        ],
+        "ICMR": [
+          [
+            1,
+            65
+          ],
+          [
+            160,
+            203
+          ]
+        ]
+      },
+      "ancestry": "Base weak-hypothesis density theorem and primary source scopes adopted through explicit PFI dependency; not freshly reread by root here."
+    },
+    "FI_sources": "Root identity-only 6; retained reader full1482 LF is separately recorded.",
+    "primary": {
+      "author": "Fabrice Baudoin",
+      "url": "https://fabricebaudoin.blog/2025/01/11/lecture-3-markov-semigroups-and-dirichlet-forms/",
+      "root_reference": "turn703view0",
+      "root_ranges": [
+        [
+          11,
+          139
+        ],
+        [
+          141,
+          184
+        ]
+      ],
+      "reviewer_reference": "turn704view0",
+      "reviewer_ranges": [
+        [
+          11,
+          212
+        ]
+      ],
+      "use": "Standard sub-Markov semigroup / Dirichlet form implication.",
+      "primary_body_archived": false,
+      "verbatim_words": 0
+    }
+  },
+  "source_bindings": [
+    {
+      "label": "AM",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/amplitude-mechanism.md",
+      "ref": "84be39b1ff138f463055724155c0ae7b0e2f6a8a",
+      "bytes": 28465,
+      "LF": 589,
+      "sha256": "931682c864dfee878abd4d2662dac77ea8ea9c7e9cc772fe7eae9a8b6ae13951",
+      "blob_sha": "0641ddbb052f865b888ba03927bf1573dc36a0a0",
+      "whole_string_bound": true,
+      "semantic_read_claim": false,
+      "group": "RLS shared source binding",
+      "root_fresh_semantic": "identity-only for this group; older readings not inflated"
+    },
+    {
+      "label": "AMR",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/msg/review-amplitude-mechanism.md",
+      "ref": "84be39b1ff138f463055724155c0ae7b0e2f6a8a",
+      "bytes": 6775,
+      "LF": 37,
+      "sha256": "c1bd7e2ada1dd93b079dbb83afb2bfa10f503f9d757e77a53b931ac6bbccd1e9",
+      "blob_sha": "685693f860917d0712c2389b7563e1e8262becd5",
+      "whole_string_bound": true,
+      "semantic_read_claim": false,
+      "group": "RLS shared source binding",
+      "root_fresh_semantic": "identity-only for this group; older readings not inflated"
+    },
+    {
+      "label": "BC",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/block-mechanism.md",
+      "ref": "84be39b1ff138f463055724155c0ae7b0e2f6a8a",
+      "bytes": 31934,
+      "LF": 565,
+      "sha256": "5b39e3437bcc1b97a66a16727cc4bfdf7a2506f236bb1aabee1396d01607c6fb",
+      "blob_sha": "3eeeb80cd3f9976475420511e74f457bc04d7798",
+      "whole_string_bound": true,
+      "semantic_read_claim": false,
+      "group": "RLS shared source binding",
+      "root_fresh_semantic": "identity-only for this group; older readings not inflated"
+    },
+    {
+      "label": "BCR",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/msg/review-block-mechanism.md",
+      "ref": "84be39b1ff138f463055724155c0ae7b0e2f6a8a",
+      "bytes": 16272,
+      "LF": 184,
+      "sha256": "22ed149509b6136f058f3086d93c189786fbca5439c46555a687fae3e7c1b736",
+      "blob_sha": "660d7184612d1546fee5d4b58041d1af5658cf06",
+      "whole_string_bound": true,
+      "semantic_read_claim": false,
+      "group": "RLS shared source binding",
+      "root_fresh_semantic": "identity-only for this group; older readings not inflated"
+    },
+    {
+      "label": "338README",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/README.md",
+      "ref": "84be39b1ff138f463055724155c0ae7b0e2f6a8a",
+      "bytes": 3142,
+      "LF": 27,
+      "sha256": "255944910a0bffc277a9ae48ab89259193672cfba14bb362ff709ce48a940af3",
+      "blob_sha": "2d3da174b239af725539575e227f0ee5a60251e1",
+      "whole_string_bound": true,
+      "semantic_read_claim": false,
+      "group": "RLS shared source binding",
+      "root_fresh_semantic": "identity-only for this group; older readings not inflated"
+    },
+    {
+      "label": "338report",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/output/batch-01.md",
+      "ref": "84be39b1ff138f463055724155c0ae7b0e2f6a8a",
+      "bytes": 15847,
+      "LF": 261,
+      "sha256": "67e1d9f558716ce72bd02cdc5e065c1bdba3f5c055658af9af889750be305abf",
+      "blob_sha": "4c5c4505ec0623d29a1b61c4d75f4985bfadd3ce",
+      "whole_string_bound": true,
+      "semantic_read_claim": false,
+      "group": "RLS shared source binding",
+      "root_fresh_semantic": "identity-only for this group; older readings not inflated"
+    },
+    {
+      "label": "338ledger",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/input/research-source-ledger.json",
+      "ref": "84be39b1ff138f463055724155c0ae7b0e2f6a8a",
+      "bytes": 9433,
+      "LF": 140,
+      "sha256": "4987d619b90d23a8c35a25a095d9f869d92fa32dd1cda3beb151fc0a3d21866c",
+      "blob_sha": "2853cbd4ce19d399a79f637ac0a75caec8adc67c",
+      "whole_string_bound": true,
+      "semantic_read_claim": false,
+      "group": "RLS shared source binding",
+      "root_fresh_semantic": "identity-only for this group; older readings not inflated"
+    },
+    {
+      "label": "338blockledger",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/msg/block-source-ledger.json",
+      "ref": "84be39b1ff138f463055724155c0ae7b0e2f6a8a",
+      "bytes": 3407,
+      "LF": 52,
+      "sha256": "d064af56c0b9a1903b7e418d7c264f47b2a45c3549a84faa89409a7f28ef3da2",
+      "blob_sha": "63c5d85e2008e63ac4e4a7eec3a9ecfd8dadcfd8",
+      "whole_string_bound": true,
+      "semantic_read_claim": false,
+      "group": "RLS shared source binding",
+      "root_fresh_semantic": "identity-only for this group; older readings not inflated"
+    },
+    {
+      "label": "PC",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/plane-channel-trace-recovery-batch15.md",
+      "ref": "49750f735354bbf8060266fbb64bbda159d47dee",
+      "bytes": 30510,
+      "LF": 361,
+      "sha256": "aa9061946e9218df7a695f12be6becd991dee6e328336cd09d0404ab87d994e6",
+      "blob_sha": "976edf3ed315f4355ad877cbfa6b2fbf8605a3aa",
+      "whole_string_bound": true,
+      "semantic_read_claim": false,
+      "group": "RLS shared source binding",
+      "root_fresh_semantic": "identity-only for this group; older readings not inflated"
+    },
+    {
+      "label": "PCR",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/review-plane-channel-trace-recovery-batch15.md",
+      "ref": "49750f735354bbf8060266fbb64bbda159d47dee",
+      "bytes": 16151,
+      "LF": 76,
+      "sha256": "8d798b561c342656d4132c3ea7034e91a634b70f7173ebe29a61fdcdd478fac7",
+      "blob_sha": "0888155b1aacfb72a57a6d0d451d24da2796446f",
+      "whole_string_bound": true,
+      "semantic_read_claim": false,
+      "group": "RLS shared source binding",
+      "root_fresh_semantic": "identity-only for this group; older readings not inflated"
+    },
+    {
+      "label": "NP",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/natural-plane-deletion-moments-batch17.md",
+      "ref": "210aca4c025ef5a8908ce30d9deaacdd4933eeaa",
+      "bytes": 26485,
+      "LF": 366,
+      "sha256": "b1adab352d2548ce36e33ebed3997693419681b924a4b262ebcf8f2c7c5d2127",
+      "blob_sha": "6707a5c144a9bd738648740b2611dfca0ed74434",
+      "whole_string_bound": true,
+      "semantic_read_claim": false,
+      "group": "RLS shared source binding",
+      "root_fresh_semantic": "identity-only for this group; older readings not inflated"
+    },
+    {
+      "label": "NPR",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/review-natural-plane-deletion-moments-batch17.md",
+      "ref": "210aca4c025ef5a8908ce30d9deaacdd4933eeaa",
+      "bytes": 30035,
+      "LF": 396,
+      "sha256": "ea0711c975bf4dc3fd639ead5cf709e8890e23f457ca175a3670f32a58af6c91",
+      "blob_sha": "8dfeb76ef7912948312ce62a9652d991c105d5e6",
+      "whole_string_bound": true,
+      "semantic_read_claim": false,
+      "group": "RLS shared source binding",
+      "root_fresh_semantic": "identity-only for this group; older readings not inflated"
+    },
+    {
+      "label": "VPR",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/natural-plane-deletion-resolvent-and-actual-output.md",
+      "ref": "84be39b1ff138f463055724155c0ae7b0e2f6a8a",
+      "bytes": 39256,
+      "LF": 544,
+      "sha256": "a1df17f210d4a8b6181ae05dcbb3caa6509816556f8281a788b195d98b743143",
+      "blob_sha": "0c5c441ae96188888a8000d45ad13448e403a041",
+      "whole_string_bound": true,
+      "semantic_read_claim": false,
+      "group": "RLS shared source binding",
+      "root_fresh_semantic": "identity-only for this group; older readings not inflated"
+    },
+    {
+      "label": "VPRR",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-natural-plane-deletion-resolvent-and-actual-output.md",
+      "ref": "84be39b1ff138f463055724155c0ae7b0e2f6a8a",
+      "bytes": 43339,
+      "LF": 478,
+      "sha256": "123cfa1fe51b6fb5b52f65332b1d8de2d7233689c9e7839e21dfea265983bda0",
+      "blob_sha": "43fff1f4e2efa446d4d230ea21078eccfed3d791",
+      "whole_string_bound": true,
+      "semantic_read_claim": false,
+      "group": "RLS shared source binding",
+      "root_fresh_semantic": "identity-only for this group; older readings not inflated"
+    },
+    {
+      "label": "WT",
+      "path": "research/critical-3d-ising-conformal-limit-defect/work/weighted-whole-plane-transport.md",
+      "ref": "710d79ed85f41d0b3c3fd706532c90ae9441b417",
+      "bytes": 17671,
+      "LF": 303,
+      "sha256": "b49b927e6fcba6e641ca49386cf1f4d336d06f3d09587063eaabe4176665e05e",
+      "blob_sha": "d786d971e45358b99c367322d12a926b0d3bda23",
+      "whole_string_bound": true,
+      "semantic_read_claim": false,
+      "group": "RLS shared source binding",
+      "root_fresh_semantic": "identity-only for this group; older readings not inflated"
+    },
+    {
+      "label": "WTR",
+      "path": "research/critical-3d-ising-conformal-limit-defect/msg/weighted-whole-plane-transport-review.md",
+      "ref": "710d79ed85f41d0b3c3fd706532c90ae9441b417",
+      "bytes": 23491,
+      "LF": 199,
+      "sha256": "3d74eb9dbfd8038ea9f49dae65689776381a96c6783ae3435283e6b26444f191",
+      "blob_sha": "d338aaa82d71cba7c8431db7fa261ccb205bbe36",
+      "whole_string_bound": true,
+      "semantic_read_claim": false,
+      "group": "RLS shared source binding",
+      "root_fresh_semantic": "identity-only for this group; older readings not inflated"
+    },
+    {
+      "label": "NPC",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/natural-plane-cubic-response-and-w3.md",
+      "ref": "84be39b1ff138f463055724155c0ae7b0e2f6a8a",
+      "bytes": 26848,
+      "LF": 294,
+      "sha256": "ce9f211aa5f0aa632ad9f96501857b3aabd4714bad4a8817b0d12ecae59eccef",
+      "blob_sha": "2e4763f893e5139e4527905365970dfa39450991",
+      "whole_string_bound": true,
+      "semantic_read_claim": false,
+      "group": "RLS shared source binding",
+      "root_fresh_semantic": "identity-only for this group; older readings not inflated"
+    },
+    {
+      "label": "NPG",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/native-process-globalization.md",
+      "ref": "48a729d15f7fff5f7a7746963349c7dfac334e9e",
+      "bytes": 17228,
+      "LF": 332,
+      "sha256": "2b718604b84607be7f15e42f4ffb07e0c3cd3128b43cb69ba18406a1b8cc8b59",
+      "blob_sha": "f48833843e8214fbd0ee6ada910561519654b737",
+      "whole_string_bound": true,
+      "semantic_read_claim": false,
+      "group": "RLS shared source binding",
+      "root_fresh_semantic": "identity-only for this group; older readings not inflated"
+    },
+    {
+      "label": "MNP",
+      "path": null,
+      "ref": null,
+      "bytes": 33439,
+      "LF": 421,
+      "sha256": "b9c54fc9f04d4753b90948fbd51ba90da5bb8edf001c571a84c59a7ce08f2ef8",
+      "blob_sha": "0a6e28318bba935bfc0a0f2c7211ebf7063d2205",
+      "whole_string_bound": true,
+      "semantic_read_claim": false,
+      "group": "RLS shared source binding",
+      "root_fresh_semantic": "identity-only for this group; older readings not inflated"
+    },
+    {
+      "label": "ID",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/summable-critical-current-deletion.md",
+      "ref": "4a6e7dfd0cdcba20d8a7716adf48150a04f3817a",
+      "bytes": 25646,
+      "LF": 260,
+      "sha256": "596390e313dfd385e400fd9347f2f2d52f005b02e6d2b34d7a4739b959383ede",
+      "blob_sha": "51b5f5bd5bd6abdff94a53ffdcde40e1b77c54e3",
+      "whole_string_bound": true,
+      "semantic_read_claim": false,
+      "group": "RLS shared source binding",
+      "root_fresh_semantic": "identity-only for this group; older readings not inflated"
+    },
+    {
+      "label": "IDR",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-summable-critical-current-deletion.md",
+      "ref": "4a6e7dfd0cdcba20d8a7716adf48150a04f3817a",
+      "bytes": 18843,
+      "LF": 146,
+      "sha256": "b5eba7b8fe5e8dad591a5fac7e0521d398b1eb6f1060d44e23c3156ced5c8acb",
+      "blob_sha": "154320098c54344ce949308baef3799e9e567b7e",
+      "whole_string_bound": true,
+      "semantic_read_claim": false,
+      "group": "RLS shared source binding",
+      "root_fresh_semantic": "identity-only for this group; older readings not inflated"
+    },
+    {
+      "label": "NW",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/native-witness-response.md",
+      "ref": "e43a0527ec79695d74c5f27062c1b2ae5797b290",
+      "blob_sha": "97a40fe3eafd90e7bdf95ca4692b9f19eacfc132",
+      "bytes": 21437,
+      "LF": 388,
+      "sha256": "70db3638d6a06e1d295a67361f0f2c91f6188d0be76ea154b1253d7961681ee3",
+      "semantic_read": "root exact identity-only; reviewer semantic ranges separate",
+      "group": "RLS independent review additional binding"
+    },
+    {
+      "label": "NWR",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/native-witness-review.md",
+      "ref": "e43a0527ec79695d74c5f27062c1b2ae5797b290",
+      "blob_sha": "ae47ff5ea0ce2ed752f1e1f478031f26c3db62ed",
+      "bytes": 13614,
+      "LF": 273,
+      "sha256": "a710f792e4d997e56893ede0f670362042dc50cf35a128d68046ca42c1010b47",
+      "semantic_read": "root exact identity-only; reviewer semantic ranges separate",
+      "group": "RLS independent review additional binding"
+    },
+    {
+      "label": "VPRraw",
+      "path": null,
+      "ref": null,
+      "blob_sha": "1dbb20fd78755474a27ebaaf93db6a8e13786d16",
+      "blob_identity_source": "immutable blob requested by known SHA; fetch_blob returns content only",
+      "bytes": 38790,
+      "LF": 542,
+      "sha256": "1dce57db41c4ba9f6fa589281dce79dc280d77bde7c520c769ab0a40fb08bd35",
+      "semantic_read": "root exact identity-only; reviewer semantic ranges separate",
+      "group": "RLS independent review additional binding"
+    },
+    {
+      "label": "VPRRraw",
+      "path": null,
+      "ref": null,
+      "blob_sha": "aeea7080c0647b728bce4e3be51c17a5b55c7d61",
+      "blob_identity_source": "immutable blob requested by known SHA; fetch_blob returns content only",
+      "bytes": 42950,
+      "LF": 476,
+      "sha256": "96c3164b6ed5e8e4513bcfd8c05b98ebbb1832bd026fc8d377b73deb10bb545f",
+      "semantic_read": "root exact identity-only; reviewer semantic ranges separate",
+      "group": "RLS independent review additional binding"
+    },
+    {
+      "label": "NKO",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/natural-plane-continuum-operator-compactness.md",
+      "blob_sha": "d8fa13ca3019913f8e2e4cbc9495f4cec8d6099a",
+      "ref": "8d28306791611d3bb327ae53512d990663e1110c",
+      "bytes": 35669,
+      "LF": 373,
+      "sha256": "f695b7119384ff80a4d8c26b7c78c89049501e505727fdca5feb251adc354829",
+      "group": "PMF source",
+      "root_fresh_ranges": [
+        [
+          1,
+          373
+        ]
+      ],
+      "role": "declared actual reading"
+    },
+    {
+      "label": "NKOR",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-natural-plane-continuum-operator-compactness.md",
+      "blob_sha": "0893c9df3559ec852a016a06ed8e2f325fe69281",
+      "ref": "8d28306791611d3bb327ae53512d990663e1110c",
+      "bytes": 57018,
+      "LF": 300,
+      "sha256": "36c0804a026e367a1759fd42bf03e48331abb8267492f78a8a56fe04646a2a83",
+      "group": "PMF source",
+      "root_fresh_ranges": [
+        [
+          1,
+          75
+        ],
+        [
+          140,
+          205
+        ]
+      ],
+      "role": "declared actual reading"
+    },
+    {
+      "label": "CMG",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/positive-potential-resolvents-and-markov-boundary.md",
+      "blob_sha": "f76aaa45a78d21e7945bff08bfd359a4f76eae20",
+      "ref": "8d28306791611d3bb327ae53512d990663e1110c",
+      "bytes": 28241,
+      "LF": 270,
+      "sha256": "89833a76cf0624811b21baf93df3865e49f9baee3410797d3724f652fc1a596d",
+      "group": "PMF source",
+      "root_fresh_ranges": [
+        [
+          1,
+          270
+        ]
+      ],
+      "role": "declared actual reading"
+    },
+    {
+      "label": "CMGR",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-positive-potential-resolvents-and-markov-boundary.md",
+      "blob_sha": "b7be4195784198a618d191fe4cfea0d24500658c",
+      "ref": "8d28306791611d3bb327ae53512d990663e1110c",
+      "bytes": 45425,
+      "LF": 270,
+      "sha256": "634baacf81b44d894c4e24ec7b1872e9326fa7cd74754c59f04670883c091416",
+      "group": "PMF source",
+      "root_fresh_ranges": [],
+      "role": "identity only"
+    },
+    {
+      "label": "CT",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/component-containment-and-reflected-hilbert-tails.md",
+      "blob_sha": "2b6493be12992cd915ec327625fee959b443fab1",
+      "ref": "8d28306791611d3bb327ae53512d990663e1110c",
+      "bytes": 20968,
+      "LF": 243,
+      "sha256": "af683cb597eceaf8fd0f9831100f8cd7b74166b2605d811bdd69bd948ba1336c",
+      "group": "PMF source",
+      "root_fresh_ranges": [
+        [
+          1,
+          110
+        ]
+      ],
+      "role": "declared actual reading"
+    },
+    {
+      "label": "main",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/fk-source-information-sharpening.md",
+      "ref": "8d28306791611d3bb327ae53512d990663e1110c",
+      "blob_sha": "5e7f1f8cc27d64d44dc77b23969946532a8b8308",
+      "bytes": 13120,
+      "LF": 236,
+      "sha256": "1f4d525ac80ac392a80e4d21e242d5db32076ad2cb3620afc8353f355166453f",
+      "root_semantic_scope": "identity only; reader full 1482 LF separately",
+      "group": "FI bounded intake",
+      "root_fresh_semantic": "identity only; original reader entire six sources"
+    },
+    {
+      "label": "review",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/msg/fk-source-information-sharpening-review.md",
+      "ref": "8d28306791611d3bb327ae53512d990663e1110c",
+      "blob_sha": "cdef0deb5c5877a330ae596b488b8bec46900a46",
+      "bytes": 14019,
+      "LF": 201,
+      "sha256": "d044b938824b186ad78376b0eb38347cd82e3aa15f1faf7034be35b22fea7c3c",
+      "root_semantic_scope": "identity only; reader full 1482 LF separately",
+      "group": "FI bounded intake",
+      "root_fresh_semantic": "identity only; original reader entire six sources"
+    },
+    {
+      "label": "CF",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/current-fk-completion.md",
+      "ref": "8d28306791611d3bb327ae53512d990663e1110c",
+      "blob_sha": "bcbf5e6f78a4c0690b70fbdae0c89cd13d2d329a",
+      "bytes": 26387,
+      "LF": 350,
+      "sha256": "7e80d21e1cb076158774b3f9e53ec958c41a4996ec57fb82668508a5b0c8eec5",
+      "root_semantic_scope": "identity only; reader full 1482 LF separately",
+      "group": "FI bounded intake",
+      "root_fresh_semantic": "identity only; original reader entire six sources"
+    },
+    {
+      "label": "CFR",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/msg/current-fk-completion-review.md",
+      "ref": "8d28306791611d3bb327ae53512d990663e1110c",
+      "blob_sha": "07bd84d90ebf07038b6f313ba83ec99fc6174f55",
+      "bytes": 21413,
+      "LF": 211,
+      "sha256": "8db585f5980d558452b09cb87a3e4a6ac4044bb3dcd4ee67d4eae4a963b87f64",
+      "root_semantic_scope": "identity only; reader full 1482 LF separately",
+      "group": "FI bounded intake",
+      "root_fresh_semantic": "identity only; original reader entire six sources"
+    },
+    {
+      "label": "CC",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/current-color-source.md",
+      "ref": "8d28306791611d3bb327ae53512d990663e1110c",
+      "blob_sha": "bc3c46be0a0f7b78f70dd3666a05a0bdec0edad8",
+      "bytes": 16496,
+      "LF": 289,
+      "sha256": "24da9c6e407f2de5de428c34322a5eda527beb3ccbc50b7560e47d560530b5fa",
+      "root_semantic_scope": "identity only; reader full 1482 LF separately",
+      "group": "FI bounded intake",
+      "root_fresh_semantic": "identity only; original reader entire six sources"
+    },
+    {
+      "label": "CCR",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/msg/current-color-source-review.md",
+      "ref": "8d28306791611d3bb327ae53512d990663e1110c",
+      "blob_sha": "3c1af2c1626c00203fc3a792144a357ce8612780",
+      "bytes": 12860,
+      "LF": 195,
+      "sha256": "7acd6c48218182ec0858988331e23551b28b2b896f832f281ca6cd527683f694",
+      "root_semantic_scope": "identity only; reader full 1482 LF separately",
+      "group": "FI bounded intake",
+      "root_fresh_semantic": "identity only; original reader entire six sources"
+    },
+    {
+      "label": "CAP_REPORT",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/output/continuation-capacity-2026-10-08.md",
+      "blob_sha": "653fa68b13447a39cdab3c04aa1611502f30bfd5",
+      "ref": "8f7f2fbec4e4449dba2194ac0915bdc8f4578c5e",
+      "bytes": 8142,
+      "LF": 122,
+      "sha256": "6c92038559f2134a68850d1c8fe7b632c3398fbde135ca5bd101a57c14e5f688",
+      "group": "same-unit CAP postfreeze intake",
+      "root_fresh_ranges": [
+        [
+          1,
+          122
+        ]
+      ]
+    },
+    {
+      "label": "CAP_AUDIT",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/positive-current-capacity-source-audit.md",
+      "blob_sha": "1fe53dc327a0d6f55a6fc638ea38e07d601311d2",
+      "ref": "8f7f2fbec4e4449dba2194ac0915bdc8f4578c5e",
+      "bytes": 10862,
+      "LF": 117,
+      "sha256": "696b92151f2a9250ae949af9f226b78f0285e93d4e814764f43fa24c150a03b1",
+      "group": "same-unit CAP postfreeze intake",
+      "root_fresh_ranges": [
+        [
+          1,
+          117
+        ]
+      ]
+    },
+    {
+      "label": "work/thermal-capacity-attempt.md",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/thermal-capacity-attempt.md",
+      "ref": "8f7f2fbec4e4449dba2194ac0915bdc8f4578c5e",
+      "blob_sha": "484a761a044afd7e9fb0a1764993be9e9a323f24",
+      "bytes": 9788,
+      "LF": 200,
+      "sha256": "d1581e3cf6f92e0457364ae13ab21ff4f06f12fcdd9a289322541a90c1741056",
+      "group": "same-unit CAP postfreeze intake",
+      "root_fresh_ranges": [
+        [
+          1,
+          200
+        ]
+      ]
+    },
+    {
+      "label": "work/review-thermal-capacity-attempt.md",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-thermal-capacity-attempt.md",
+      "ref": "8f7f2fbec4e4449dba2194ac0915bdc8f4578c5e",
+      "blob_sha": "b0dd5367804549059b3159598013165e6193259e",
+      "bytes": 12379,
+      "LF": 156,
+      "sha256": "adfde42e942552ca3cda95c2c0dee1e75220e8c42e73a4ad51fe163a55498c42",
+      "group": "same-unit CAP postfreeze intake",
+      "root_fresh_ranges": [
+        [
+          1,
+          156
+        ]
+      ]
+    },
+    {
+      "label": "PFI",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/natural-plane-faithfulness-and-bulk-projection.md",
+      "ref": "434b58166cc80fcf01d4a73bd02287a5b7e1cc16",
+      "blob_sha": "609b2d05283e7a91a0f70700c103a51204b84f0a",
+      "bytes": 23205,
+      "LF": 215,
+      "sha256": "a7ea5409dd61ba49ffa6025e39e0ad4748f5c8133dbf8e883a2637cf10095f71",
+      "group": "postfreeze 332 intake",
+      "root_fresh_ranges": [
+        [
+          1,
+          215
+        ]
+      ],
+      "new_review_vote": false
+    },
+    {
+      "label": "PFIR",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-natural-plane-faithfulness-and-bulk-projection.md",
+      "ref": "434b58166cc80fcf01d4a73bd02287a5b7e1cc16",
+      "blob_sha": "2a1744f0d489cf3bd0db81d3e44179759c8daac1",
+      "bytes": 43444,
+      "LF": 246,
+      "sha256": "751d8fe79620c04cc03c10403b75fdbc6715d4ae7f2ac691d0b2104f3f1c11c1",
+      "group": "postfreeze 332 intake",
+      "root_fresh_ranges": [
+        [
+          1,
+          65
+        ],
+        [
+          66,
+          104
+        ]
+      ],
+      "new_review_vote": false
+    },
+    {
+      "label": "ICM",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/occupation-laplace-dirichlet-factor.md",
+      "ref": "434b58166cc80fcf01d4a73bd02287a5b7e1cc16",
+      "blob_sha": "6c7f19861a675e1f5aef08022ae4f13058749e53",
+      "bytes": 35231,
+      "LF": 371,
+      "sha256": "895c6a36fccad317c5c1bdd1428c696ce82d44eca5d3a414707a96ba34cc29fe",
+      "group": "postfreeze 332 intake",
+      "root_fresh_ranges": [
+        [
+          1,
+          371
+        ]
+      ],
+      "new_review_vote": false
+    },
+    {
+      "label": "ICMR",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-occupation-laplace-dirichlet-factor.md",
+      "ref": "434b58166cc80fcf01d4a73bd02287a5b7e1cc16",
+      "blob_sha": "e8ca3f7ff89a6ea146bf371c42033d0be98ed31c",
+      "bytes": 50998,
+      "LF": 269,
+      "sha256": "2621560b1e20c8078fc54f1d8b3994e1590848ca3d59ecae9e465109c48dfa2b",
+      "group": "postfreeze 332 intake",
+      "root_fresh_ranges": [
+        [
+          1,
+          65
+        ],
+        [
+          160,
+          203
+        ]
+      ],
+      "new_review_vote": false
+    }
+  ],
+  "binding_notes": {
+    "RLS_extra_raw_fetch": "fetch_blob returns content only. Initial processing incorrectly expected a returned sha field for two old raw blobs; after inspecting response keys, their entire original strings were independently hashed and bound to the requested immutable blob and exact canonical inverse. No raw source or mathematical change.",
+    "RLS_canonical_inverses": [
+      {
+        "canonical": "VPR",
+        "raw": "VPRraw",
+        "remove_LF3_4_exact": true
+      },
+      {
+        "canonical": "VPRR",
+        "raw": "VPRRraw",
+        "remove_LF3_4_exact": true
+      }
+    ],
+    "root_hash_convention": "Independent exact UTF-8 bytes, LF and SHA256. Git SHA1 not root-computed; known immutable blob requests and server path/tree metadata bind identity."
+  },
+  "source_refresh": {
+    "initial_resume_main": "8d28306791611d3bb327ae53512d990663e1110c",
+    "CAP_commit": "8f7f2fbec4e4449dba2194ac0915bdc8f4578c5e",
+    "latest_read_main": "434b58166cc80fcf01d4a73bd02287a5b7e1cc16",
+    "tree": "646a35a8a59f33a01f3ec2a8372924310ca54855",
+    "tree_entries": 5548,
+    "truncated": false,
+    "CAP_own_changes_preserved": 87,
+    "CAP_new_files": 84,
+    "CAP_index_insertions": 3,
+    "after_CAP_peer_leaf_changes": 97,
+    "after_CAP_own_changes": 0,
+    "after_CAP_removed": 0,
+    "peer_commits": [
+      {
+        "sha": "d036df34984483636a05e297899c57192588687f",
+        "message": "Ising 3.3.2 batch75: prove plane faithfulness and occupation Dirichlet factor"
+      },
+      {
+        "sha": "13458fe2f6586f1643cbeadc5ce970ee2f694d13",
+        "message": "Ising 3.3.2 batch75: record verified publication and continuation"
+      },
+      {
+        "sha": "ba59411d601c3120156ef91ee3411b3d60b1880c",
+        "message": "Ising 3.3.9: transfer boundary response, moments and Lee-Yang zeros"
+      },
+      {
+        "sha": "8287b80d569abdc5c8e96ca447ab16b9e67cff19",
+        "message": "Ising 3.3.8 batch 02: conditional cell laws and continuous-scale response"
+      },
+      {
+        "sha": "52fb9880fe2dca935f3ecab9d35b721b64af177e",
+        "message": "Ising 3.3.6 batch 07: FK fourth geometry and exact observation boundaries"
+      },
+      {
+        "sha": "6e676e9385cdc5ba0a14698efe336568d360dde1",
+        "message": "Ising 3.3.8: record batch 02 publication and forum continuation"
+      },
+      {
+        "sha": "434b58166cc80fcf01d4a73bd02287a5b7e1cc16",
+        "message": "Ising 3.3.5 batch21: bound original single-positive-component capacity"
+      }
+    ],
+    "depth": "Complete tree comparison; only the explicitly listed new332 source bodies read. Other new batches here are commit/path intake only."
+  },
+  "index_preservation": [
+    {
+      "path": "ENTRY.md",
+      "offset": 344,
+      "block": "第91批采用[随机自然平面恢复 RLS](work/random-natural-plane-recovery-and-section-mass.md)及[完整非作者审稿](work/review-random-natural-plane-recovery-and-section-mass.md)：同一实际自旋场的 IID 层观察给精确 \\(M^{-1}\\) 均方恢复，并推出原增广分量 \\(C\\) 的 clipped 层质量下尾与高概率多截面质量，均不假设缺口趋零。另采用 [PMF 条件正预解式／Dirichlet 证明](work/natural-plane-positive-resolvents-and-faithfulness.md)及[完整非作者审稿](work/review-natural-plane-positive-resolvents-and-faithfulness.md)；冻结后读取的 3.3.2 ICM/PFI 已覆盖对应条件结构，且 PFI 不需缺口趋零即给平面无零空间和严格正连续投影残余。本批明确采用同行更强范围，保留独立证明而不宣称唯一或优先。[来源、CAP 保留与并行结果接入](input/plane-recovery-and-markov-source-audit.md)、[FK 隐藏记录边界](input/peer336-fk-information-intake.md)、[第90批实际远端重建回执](input/publication-batch90.json)均记录精确范围。微观硬平面信息恢复、原单流正容量幅度及完整原始目标仍开放。\n\n",
+      "base_blob": "7a757122504f62605684ce1b68896e35d4e53bb1",
+      "base_sha256": "2f3eb044e4650f1e16e0ed6e89a9b369799ab3cf0044acabf861fed28c299d27",
+      "inverse_exact": true,
+      "block_identity": {
+        "bytes": 1162,
+        "LF": 2,
+        "sha256": "22393535e42f7078663f2dcfde544c83d43440a40996947867ca705d46371087"
+      },
+      "rule": "Remove exactly this contiguous insertion to obtain the entire actual CAP base index byte-for-byte."
+    },
+    {
+      "path": "README.md",
+      "offset": 855,
+      "block": "## 第91批：随机平面恢复与条件 Markov 结构\n\n[RLS 主稿](work/random-natural-plane-recovery-and-section-mass.md)和[完整非作者审稿](work/review-random-natural-plane-recovery-and-section-mass.md)在原临界完整 Gaussian 源、同一自旋场及同一 SQ 上给出 IID 层观察的精确均方误差 \\((W_1^2K_0-V)/M+W_1^2\\Lambda W_2/(M\\alpha)\\)。由实际完整标记电流／输出恒等式得到原增广 \\(C\\) 的 clipped 层质量小值概率 \\(O(\\varepsilon)\\) 及高概率 \\(cR\\) 层、每层 \\(c\\sqrt R\\) 顶点。该结论不假设 \\(\\delta_R\\to0\\)；固定层窗保留源尾，原单流 \\(T/S\\) 容量和固定总剂量恢复均不从中自动推出。\n\n[PMF 主稿](work/natural-plane-positive-resolvents-and-faithfulness.md)和[完整非作者审稿](work/review-natural-plane-positive-resolvents-and-faithfulness.md)从 NKO 的实际联合占据法则证明正预解式、次 Markov 源变换及整个物理平面上的 Dirichlet 形式；本稿 Ising 结论条件于同 SQ 缺口趋零。冻结后接入的 3.3.2 ICM/PFI 已提供相应结构，PFI 更不需要缺口趋零就证明平面无零空间与 \\(p_0\\in(0,1)\\) 的连续 bulk 投影残余。本批采用该更强前沿，保留 PMF 不借谱密度定理的条件行分离论证，不宣称同行结果被本批首次证明。\n\n[采用与来源审计](input/plane-recovery-and-markov-source-audit.md)给出假设、角色、真实读取范围和 CAP 并发保留；[精确原稿](input/plane-recovery-and-markov-intake/frozen-manuscripts.json)与[原 metadata](input/plane-recovery-and-markov-intake/source-identities.json)保存18个冻结对象。[FK 信息接入](input/peer336-fk-information-intake.md)将隐藏输出的 \\(\\log2/k!\\) 界与未隐藏标记信息区分。[第90批回执](input/publication-batch90.json)明确来自本次真实远端重建。下一步继续多平面联合控制、硬平面信息差与原单流带源热响应；**非高斯固定幅度及完整共形联合目标仍开放。**\n\n",
+      "base_blob": "573e6b5b534660bdb399b5f676d2d6b7c0fad707",
+      "base_sha256": "b3ea0d8c7783e2a6da5d19457777c4f5e4d7970ce934e26e9741b999d0504271",
+      "inverse_exact": true,
+      "block_identity": {
+        "bytes": 2008,
+        "LF": 8,
+        "sha256": "a15bf3e05eae3f1cc6509ecefd0540ca73d8cba2f13ec96ef07372f1cf733a17"
+      },
+      "rule": "Remove exactly this contiguous insertion to obtain the entire actual CAP base index byte-for-byte."
+    },
+    {
+      "path": "output/status.md",
+      "offset": 294,
+      "block": "## 第91批：随机平面恢复与条件 Markov 结构\n\n[RLS 主稿](../work/random-natural-plane-recovery-and-section-mass.md)和[完整非作者审稿](../work/review-random-natural-plane-recovery-and-section-mass.md)在原临界完整 Gaussian 源、同一自旋场及同一 SQ 上给出 IID 层观察的精确均方误差 \\((W_1^2K_0-V)/M+W_1^2\\Lambda W_2/(M\\alpha)\\)。由实际完整标记电流／输出恒等式得到原增广 \\(C\\) 的 clipped 层质量小值概率 \\(O(\\varepsilon)\\) 及高概率 \\(cR\\) 层、每层 \\(c\\sqrt R\\) 顶点。该结论不假设 \\(\\delta_R\\to0\\)；固定层窗保留源尾，原单流 \\(T/S\\) 容量和固定总剂量恢复均不从中自动推出。\n\n[PMF 主稿](../work/natural-plane-positive-resolvents-and-faithfulness.md)和[完整非作者审稿](../work/review-natural-plane-positive-resolvents-and-faithfulness.md)从 NKO 的实际联合占据法则证明正预解式、次 Markov 源变换及整个物理平面上的 Dirichlet 形式；本稿 Ising 结论条件于同 SQ 缺口趋零。冻结后接入的 3.3.2 ICM/PFI 已提供相应结构，PFI 更不需要缺口趋零就证明平面无零空间与 \\(p_0\\in(0,1)\\) 的连续 bulk 投影残余。本批采用该更强前沿，保留 PMF 不借谱密度定理的条件行分离论证，不宣称同行结果被本批首次证明。\n\n[采用与来源审计](../input/plane-recovery-and-markov-source-audit.md)给出假设、角色、真实读取范围和 CAP 并发保留；[精确原稿](../input/plane-recovery-and-markov-intake/frozen-manuscripts.json)与[原 metadata](../input/plane-recovery-and-markov-intake/source-identities.json)保存18个冻结对象。[FK 信息接入](../input/peer336-fk-information-intake.md)将隐藏输出的 \\(\\log2/k!\\) 界与未隐藏标记信息区分。[第90批回执](../input/publication-batch90.json)明确来自本次真实远端重建。下一步继续多平面联合控制、硬平面信息差与原单流带源热响应；**非高斯固定幅度及完整共形联合目标仍开放。**\n\n",
+      "base_blob": "5675507408db8db91798b4872c41c73a6c43cee7",
+      "base_sha256": "3c68bbf203634473d40ee5bd1daa7c7b7c23de8c742d79bc40a2c77074c83511",
+      "inverse_exact": true,
+      "block_identity": {
+        "bytes": 2035,
+        "LF": 8,
+        "sha256": "92e90beb6439d5f92e8497e059c6de1ed1cd6ee83fa98381b6c6fee2a7b93d91"
+      },
+      "rule": "Remove exactly this contiguous insertion to obtain the entire actual CAP base index byte-for-byte."
+    }
+  ],
+  "publication_batch90": {
+    "path": "input/publication-batch90.json",
+    "bytes": 9274,
+    "LF": 205,
+    "sha256": "f00f6b05f8e20cc7a8db6c6dca05788059f80cfa76ac993f3b39a08157f5a8d3",
+    "scope": "New actual-remote reconstruction. Old missing receipt is not claimed recovered.",
+    "commit": "74cbd4b46942c393345d1d760e64bcfbc5b38af8",
+    "parent": "7f09ae022e8b79cbcf18c47edc3d834064a0db24",
+    "tree": "21f85f8abdd55eb77bf174c966b7d686e6bccde4"
+  },
+  "metadata_execution": {
+    "helper_sha256": "2887bbbbfd77f3e0a7054d13f63012a827c33c145dee3e0727a2dc68f7964cf5",
+    "helper_exact_source": "PMF identity-protocol original in metadata archive",
+    "origin": "Root wrote and read entire helper after memory loss; independent standard-vector checks and multiple full original source hash matches.",
+    "received_helpers_executed": false,
+    "mathematical_programs_executed": false,
+    "shell_or_filesystem": false
+  },
+  "publication_protocol": [
+    "All intended strings remain inside the authorized unit.",
+    "Validate exact raw/archive/canonical and whole-index inverse bindings before staging.",
+    "Create immutable blobs sequentially and fetch their entire contents for exact equality.",
+    "Refresh actual main and untruncated tree; any new same-unit change must be inspected and integrated before proceeding.",
+    "Create from fresh tree, verify complete expected leaf delta only, then create a sole-parent commit.",
+    "Update main with expected_sha and force=false; a rejected lease is not bypassed.",
+    "Read actual immutable commit, entire tree and every written file, record completed results later."
+  ],
+  "unpaid": [
+    "Uniform positive native capacity or non-Gaussian deficit floor.",
+    "Microphysical hard-plane conditional-information sufficiency and inverse-energy limit interchange.",
+    "Euclidean locality / regularity / Gaussian bulk boundary Markov property from the plane form.",
+    "All-real-mesh unique scaling law, fixed pure-power normalization, complete Schwartz moment/OS/conformal endpoint."
+  ],
+  "prepublication_refresh": {
+    "from": "434b58166cc80fcf01d4a73bd02287a5b7e1cc16",
+    "to": "926aa506ba949c0347c5cc768ad75f1f045b21da",
+    "tree": "d3cd5e26fb16d3bdf8379c7042fdaa7067387656",
+    "tree_entries": 5574,
+    "truncated": false,
+    "new_peer_leaf_changes": 29,
+    "new_own_changes": 0,
+    "removed": 0,
+    "entry_only": {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/ENTRY.md",
+      "ref": "926aa506ba949c0347c5cc768ad75f1f045b21da",
+      "blob_sha": "8be0368a1a6704fa52369e3a5bfea1dbd891f4e8",
+      "bytes": 8548,
+      "LF": 86,
+      "sha256": "ebde0bcab232b05e92d9b1b773aa5ed405f30baff929bfe3f5368395bf4398de",
+      "reading": "Full ENTRY navigation only; no new 3.3.10 theorem adopted or full proof/review/checker audit."
+    },
+    "commit_messages": [
+      {
+        "sha": "2e4750b1cae63e35ae1459b00506589907cfe645",
+        "message": "research(ising-3.3.10): control actual subdivision and reflection-odd insertions"
+      },
+      {
+        "sha": "926aa506ba949c0347c5cc768ad75f1f045b21da",
+        "message": "docs(ising-3.3.10): record batch 02 publication and forum exchange"
+      }
+    ]
+  }
+}
