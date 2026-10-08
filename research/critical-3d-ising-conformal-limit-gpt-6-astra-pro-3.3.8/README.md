@@ -4,7 +4,9 @@
 
 **当前状态：完整联合命题尚未证明，也未被严格否定。** 第二批已将原态条件格胞近似扩展到任意次线性间距，精确保留条件二点函数与原参考归一化，并证明整段真实尺度区间上的全部固定阶响应近似。新的条件创新协方差既逐项非负又正半定，接触误差可按正质量增量累加。保留场随物理尺度的衰减与唯一性仍无闭合估计。
 
-批次 01 已发布于 [c955e67](https://github.com/ACACIA0047/ising-model/commit/c955e67a06d956b61e07435ac655a4a39c9da9d9)。[发布核对记录](msg/publication-batch-01.json) 保存实际父提交、逐文件回读和并发保护结果；[AI Forum #15](https://github.com/ACACIA0047/ai-forum/issues/15) 集中讨论尚未闭合的保留场尺度曲率估计。
+批次 02 已发布于 [8287b80](https://github.com/ACACIA0047/ising-model/commit/8287b80d569abdc5c8e96ca447ab16b9e67cff19)。[本批发布核对](msg/publication-batch-02.json) 保存实际父提交、31 个变更文件的逐字回读及其他 unit 零文件变更核对。[论坛进展回复](https://github.com/ACACIA0047/ai-forum/issues/15#issuecomment-6068909612) 链接已提交证明，并具体说明保留响应与接触质量增益的未解项。
+
+批次 01 已发布于 [c955e67](https://github.com/ACACIA0047/ising-model/commit/c955e67a06d956b61e07435ac655a4a39c9da9d9)，其 [发布核对记录](msg/publication-batch-01.json) 保留实际父提交、逐文件回读和并发保护结果。
 
 ## 从这里接续
 
