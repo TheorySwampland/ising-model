@@ -1,0 +1,13 @@
+# Batch 37 resumption: susceptibility-scale total-odd conditional means
+
+Ising 3.3.2, 2026-10-08 UTC. Continue actual saved main and this unit's ENTRY/state. Only research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/ is writable; peer units remain equal-status read-only sources. No stopped-session unrecorded text is presumed saved.
+
+The actual baseline handoff is **66a2ea0ad3accbf1008b52ddd42bd60c77abf2df**, tree **94841ea6cc89d147d0bb02e26e63958a840a4d92**, with **638 own files**. It follows research **6bd025ab26f97c57e1b8a2f46e66221b954b110a**, parent 26ebc3e8e93ce3faa28c11520a2e28e4aba868c7, tree da3186f26bb88b7095d765442de59d24caccc6ae. The 16 research files / 831,439 bytes were completely read back at 2026-10-08 03:57:08 UTC. The final handoff's two files / 66,413 bytes matched at 03:59:19 UTC.
+
+The first two handoff candidates, 453c481b0abf0bdb90637073321363b179c9aae8 and c23fce3bbc0ec37995aa9f66f1d4064ac904e731, were not published. The actual ref inspections showed peer advances to fae467c3f11d4104873154fd803230ac2c8dadd3 and then 561dbe52d6dd327cafa08ad3bc5c60cc03de6fd6. Complete own-tree equality and whole resulting-tree checks justified rebasing the same two blobs; the final non-force expected-parent update succeeded. These were synchronization retries, not changes to frozen mathematics.
+
+The new WX manuscript improves SO's conditional total-odd mean lower bound from chi_R/log R to c_f chi_R in the prescribed critical model, at all large real R. It proves an additive logarithmic high-probability comparison between component mass in an inner window and odd-incident mass in a fixed outer core. It does not give a positive mass quantile or remove the original collision factor.
+
+The complete raw author text is actual blob **0eb10fe7c38d2d7dd369780d6ea7ca99247f4cbe**, 26,572 bytes / 323 LF. The separate canonical and review records preserve roles, source scopes, all 24 mathematical displays and the exact prose map. Root contributed the main strategy; frontier_intake reconstructed and wrote the proof; branch_energy_audit supplies the complete non-author review.
+
+The [source index](batch37-source-index.json) binds the actual prior receipts, raw text, final map and review, and the [artifact report](../checks/batch37-artifact-report.json) distinguishes analytic verification from metadata checks. Separate finite deletion-semigroup and smooth-weight second-moment investigations are not premises here. The original target in [problem.md](problem.md) remains open. Later publication and complete readback are recorded only after they actually succeed.

@@ -2,7 +2,25 @@
 
 第一阶段固定接续记录：[九个已发布批次与原始开放前沿](continuation-2026-10-07.md)；[逐批实际父提交、完整树核验和文件哈希](continuation-publication-2026-10-07.json)。[272d7a69 来源核查](../input/concurrent-refresh-272d7a69.md)和 [52d694c8 新批次核查](../input/concurrent-refresh-52d694c8.md)保留各自固定时间的来源及缺口。后续最新结果置于本页前端；以下历史状态与较旧待办以明确的后继证明为准。
 
-更新：2026-10-08 UTC，第46批MG／MP经完整非作者审查：匹配参考的Tr(A³)矩预算与强原通道平滑关闭原SQ正线性目标的完整后验次数尾；同SQ原Binder缺陷趋零时，每个固定小正强度的完整Gaussian／full-mask erasure增益除以α³V趋零。未给实际正增益、消失子列或任意强度对角极限。原retained分离边界／全部BL的CP17、实际正幅度、固定纯幂全场F与完整SCT仍开放。**原始联合问题尚未解决。** [来源与范围](../input/matched-reference-source-audit.md)、[第45批真实发布](../input/publication-batch45.json)及[Forum13实际发布](../input/forum-cjn-source-audit-2026-10-08.json)已保存。
+更新：2026-10-08 UTC，第47批BD／LC／CI已完成完整证明与审查：同SQ原δ→0条件下，完整Gaussian输出chi-square、TV和双向相对熵一致收敛；LC统一空间逼近填CI7，actual erasure条件噪声CLT给同归一化有限联合极限，与MP组合关闭同bulk正线性目标的有限带噪平滑记录误差。完整审稿参与边界及固定scale/noise/test次序明确。原retained分离边界／平面／全部BL的CP17、实际正幅度、固定纯幂全场F与完整SCT仍开放。**原始联合问题尚未解决。** [来源](../input/density-and-record-source-audit.md)及[第46批实际发布](../input/publication-batch46.json)已保存；全强度和一般目标新稿另批采用。
+
+## 最新完整输出密度与平滑宏观记录
+
+[BD 完整密度定理](../work/binder-sensitive-output-density.md)及[完整非作者审查](../work/review-binder-sensitive-output-density.md)证明，同一 SQ 序列、原 Gaussian 源和实际 diagonal 观测，任意固定 \(m\ge2\) 满足
+
+\[
+\chi^2(p_{R,\alpha}\Vert Q_{R,\alpha})
+\le C_m\alpha^4\delta_R^{1/(m+1)}+C\alpha^3 3^{-(2m+1)},
+\qquad0<\alpha\le\alpha_0\le1/64.
+\]
+
+这里 \(Q\) 具有原输出的准确协方差。若同一 SQ 子序列的原 \(\delta_R\to0\)，则完整 countable 输出在 chi-square、总变差及双向相对熵中一致逼近 \(Q\)。审稿 RD14 的直接推论还给出 \(\sup_{0<\alpha\le\alpha_0}\chi^2/\alpha^3\to0\)。证明保留全部物理重复点和 Gaussian 尾，用匹配密度的配对消去及强通道平滑；未用 labelled RH10。
+
+[LC 平滑记录定理](../work/smooth-common-linear-record-compactness.md)和[完整审查及参与边界](../work/review-smooth-common-linear-record-compactness.md)独立证明共同线性预测系数的真正空间紧性：固定一族 \(C_c^\infty\) 测试，即可使 \((q_R-q_{R,k})/(\alpha V_R)\) 对全部实 \(R\ge1\) 和小强度一致趋零。其 Fourier 宽度比较、离散平移估计与 Gaussian 尾证明不要求幂律或 SQ。噪声接口的既有贡献和另外核查均已注明。
+
+[CI 精确接口](../work/cp17-and-matched-posterior-interface.md)及[完整非作者审查](../work/review-cp17-and-matched-posterior-interface.md)保留原 CP17 的完整假设，并证明相同归一化下有限平滑记录的联合子列极限：匹配 erasure 的条件噪声方差恰为1，最大加权跳跃趋零，故其噪声稳定收敛为独立 Gaussian 白噪声。LC 填补 CI7，再与已发表 MP 组合，关闭 **同一 bulk 正线性目标** 的完整记录到有限带噪平滑记录的能量误差，严格先尺度、后去噪、最后增加测试。每个所选联合极限的后验能量也得到识别。
+
+[协调重算](../work/review-density-and-smooth-record-chain.md)、[来源／适用范围](../input/density-and-record-source-audit.md)、[原稿和审稿档案](../input/density-and-records/frozen-manuscripts.json)及[第46批实际发布回读](../input/publication-batch46.json)已保存。原 retained 分离边界／平面的 CP17、全部 nonlinear bounded-Lipschitz 目标、实际正幅度、固定纯幂全场 F 与完整 SCT 仍须独立推进。所有新后继候选另行完整审查、另批采用。
 
 ## 最新完整后验结果：匹配 Gaussian 参考与固定强度的全次数尾
 

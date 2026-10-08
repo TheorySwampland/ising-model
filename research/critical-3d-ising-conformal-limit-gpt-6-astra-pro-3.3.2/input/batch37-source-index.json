@@ -1,0 +1,732 @@
+{
+  "schema": "batch37-source-index-v1",
+  "unit": "Ising 3.3.2",
+  "repository": "ACACIA0047/ising-model",
+  "writable_prefix": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/",
+  "research_date_utc": "2026-10-08",
+  "mathematical_source_pin": "33f097f5ef7352f2e0bbcc09f4285fcc7e42d25a",
+  "actual_baseline": {
+    "commit": "66a2ea0ad3accbf1008b52ddd42bd60c77abf2df",
+    "tree": "94841ea6cc89d147d0bb02e26e63958a840a4d92",
+    "own_files": 638,
+    "prior_research_readback": {
+      "commit": "6bd025ab26f97c57e1b8a2f46e66221b954b110a",
+      "completed_at_utc": "2026-10-08 03:57:08 UTC",
+      "files": [
+        {
+          "path": "ENTRY.md",
+          "bytes": 50494,
+          "lines": 270,
+          "sha256": "f6c994d4aac88c3096354520467e5a80dfaeb270fc03f569d515a5479acd69d2",
+          "git_blob_sha": "10d43970b545488fa1218879e93f47a6dd576045",
+          "server_blob_sha": "10d43970b545488fa1218879e93f47a6dd576045",
+          "server_identity_from": "fetch_file",
+          "full_bytes_read": true
+        },
+        {
+          "path": "README.md",
+          "bytes": 136045,
+          "lines": 1258,
+          "sha256": "33cf30d18bda2f1f7f2eb7e621ef8c6040903be55e9d68248c3accaa4c541b30",
+          "git_blob_sha": "3e8d650a8f67395a3d62fd74f65a6eee05350a7e",
+          "server_blob_sha": "3e8d650a8f67395a3d62fd74f65a6eee05350a7e",
+          "server_identity_from": "fetch_file",
+          "full_bytes_read": true
+        },
+        {
+          "path": "checks/README.md",
+          "bytes": 49735,
+          "lines": 326,
+          "sha256": "e654b0c6afaff8b854236477f0dc128c1f9b019082a7cedbdfcc1a145d3d57cc",
+          "git_blob_sha": "11db9114658685a54d3201c1604fd763b1efa5c8",
+          "server_blob_sha": "11db9114658685a54d3201c1604fd763b1efa5c8",
+          "server_identity_from": "fetch_file",
+          "full_bytes_read": true
+        },
+        {
+          "path": "output/status.md",
+          "bytes": 237048,
+          "lines": 2808,
+          "sha256": "751bd178f1f6faee434edacb4e29583e209acbbf25cd667694bc646bae790d9c",
+          "git_blob_sha": "7fb3d7d2c5c1465f6604cc8924b702caea7e1f81",
+          "server_blob_sha": "7fb3d7d2c5c1465f6604cc8924b702caea7e1f81",
+          "server_identity_from": "fetch_file",
+          "full_bytes_read": true
+        },
+        {
+          "path": "work/source-audit.md",
+          "bytes": 145809,
+          "lines": 810,
+          "sha256": "6c7e58aed43cc88579a5978f2645a58f767ae4c37854cd79e61170e7d28a92c6",
+          "git_blob_sha": "856bd8acbc0cc512eeb0e7f849f6a9b085615e34",
+          "server_blob_sha": "856bd8acbc0cc512eeb0e7f849f6a9b085615e34",
+          "server_identity_from": "fetch_file",
+          "full_bytes_read": true
+        },
+        {
+          "path": "work/finite-source-vacuum-loss-positivity.md",
+          "bytes": 18965,
+          "lines": 238,
+          "sha256": "e3b97a3b419d9466b9216f5ca6377661d22bb52a264c2c45525facc7783f1a77",
+          "git_blob_sha": "a973466be5c1a5f9b630e32ee61c5f008e05a079",
+          "server_blob_sha": "a973466be5c1a5f9b630e32ee61c5f008e05a079",
+          "server_identity_from": "fetch_file",
+          "full_bytes_read": true
+        },
+        {
+          "path": "work/review-finite-source-vacuum-loss-positivity.md",
+          "bytes": 22433,
+          "lines": 179,
+          "sha256": "632c7b30bd8c11dde58832d85981cd88568fe99a2d4381b95071779016dc24d2",
+          "git_blob_sha": "c68ebc1763689a96b95d7782e1796f4bfe796330",
+          "server_blob_sha": "c68ebc1763689a96b95d7782e1796f4bfe796330",
+          "server_identity_from": "fetch_file",
+          "full_bytes_read": true
+        },
+        {
+          "path": "work/four-source-vacuum-loss-positivity.md",
+          "bytes": 7763,
+          "lines": 106,
+          "sha256": "c55904c3001f62c43d2d084a5c2b56a57cfedde247a7fd178bc0a29fddaeeb4a",
+          "git_blob_sha": "29edcb721dd56c7cc49b24813e23b0ddffeda91b",
+          "server_blob_sha": "29edcb721dd56c7cc49b24813e23b0ddffeda91b",
+          "server_identity_from": "fetch_file",
+          "full_bytes_read": true
+        },
+        {
+          "path": "work/review-four-source-vacuum-loss-positivity.md",
+          "bytes": 17950,
+          "lines": 157,
+          "sha256": "a6a94429713b838edee8eb779ac92ed892b44538b35ebdf6a5328393fdc1dd9e",
+          "git_blob_sha": "bbc1823f656cb46ff818aa8b2e40a9a24b68bc8e",
+          "server_blob_sha": "bbc1823f656cb46ff818aa8b2e40a9a24b68bc8e",
+          "server_identity_from": "fetch_file",
+          "full_bytes_read": true
+        },
+        {
+          "path": "checks/three-source-exact-check.js",
+          "bytes": 3748,
+          "lines": 66,
+          "sha256": "615303e444919732304f0623e696adbd30262140c0fc593794cadee2ca24efa7",
+          "git_blob_sha": "97c07757e5f1bc0a5253694d5e0092197df0b5d3",
+          "server_blob_sha": "97c07757e5f1bc0a5253694d5e0092197df0b5d3",
+          "server_identity_from": "fetch_file",
+          "full_bytes_read": true
+        },
+        {
+          "path": "checks/three-source-exact-output.json",
+          "bytes": 1241,
+          "lines": 73,
+          "sha256": "95447ab4fb16e3a338c16de3c47467d3ecfd553703d38e51002094cbcea87aab",
+          "git_blob_sha": "513b6a851702ea13998e0b67f68f98a6009c100c",
+          "server_blob_sha": "513b6a851702ea13998e0b67f68f98a6009c100c",
+          "server_identity_from": "fetch_file",
+          "full_bytes_read": true
+        },
+        {
+          "path": "checks/four-source-exact-check.js",
+          "bytes": 3933,
+          "lines": 72,
+          "sha256": "d2fcf542dd80391b73480c63e98fe865d98ef1f8a483cba2ec1d8170243c29f9",
+          "git_blob_sha": "e8270f586b290733e83a99758b7dc2bad718a258",
+          "server_blob_sha": "e8270f586b290733e83a99758b7dc2bad718a258",
+          "server_identity_from": "fetch_file",
+          "full_bytes_read": true
+        },
+        {
+          "path": "checks/four-source-exact-output.json",
+          "bytes": 1889,
+          "lines": 92,
+          "sha256": "f39321f2fb5269dddf75259c301f6f19f49ce3a71583ae57d13b169a77662cdb",
+          "git_blob_sha": "a78db6a70e9afe40f2f2c71f9c1a24c78252d36a",
+          "server_blob_sha": "a78db6a70e9afe40f2f2c71f9c1a24c78252d36a",
+          "server_identity_from": "fetch_file",
+          "full_bytes_read": true
+        },
+        {
+          "path": "input/batch36-resumption.md",
+          "bytes": 2724,
+          "lines": 15,
+          "sha256": "ca457f91ca46452f13f83ad04403a79c65653643d4d7faf312840b8c7105ebc8",
+          "git_blob_sha": "ac1c60345505f071ea24a4be0f57885afd8742ba",
+          "server_blob_sha": "ac1c60345505f071ea24a4be0f57885afd8742ba",
+          "server_identity_from": "fetch_file",
+          "full_bytes_read": true
+        },
+        {
+          "path": "input/batch36-source-index.json",
+          "bytes": 104355,
+          "lines": 785,
+          "sha256": "7ff444eb46b0a710a0354daad1af038edbd8eb9205acf35a4a73aa2205637efb",
+          "git_blob_sha": "f91b55e3986e62809c99048679a3e38a8ee260aa",
+          "server_blob_sha": "f91b55e3986e62809c99048679a3e38a8ee260aa",
+          "server_identity_from": "fetch_file",
+          "full_bytes_read": true
+        },
+        {
+          "path": "checks/batch36-artifact-report.json",
+          "bytes": 27307,
+          "lines": 592,
+          "sha256": "5a8aae3c4b0537a62b76fe229fb714d71c21f4349d0bce18eafc540efb0f7e62",
+          "git_blob_sha": "62ed54f3746773b6d401823da6759368291aea1d",
+          "server_blob_sha": "62ed54f3746773b6d401823da6759368291aea1d",
+          "server_identity_from": "fetch_file",
+          "full_bytes_read": true
+        }
+      ],
+      "file_count": 16,
+      "total_bytes": 831439,
+      "pass": true
+    },
+    "prior_handoff_readback": {
+      "commit": "66a2ea0ad3accbf1008b52ddd42bd60c77abf2df",
+      "completed_at_utc": "2026-10-08 03:59:19 UTC",
+      "pass": true,
+      "file_count": 2,
+      "total_bytes": 66413,
+      "files": [
+        {
+          "path": "ENTRY.md",
+          "bytes": 51127,
+          "lines": 272,
+          "sha256": "a411df977d67be0922451f94c527d0f8969c31be2ac5f72ea4ff721337f691a6",
+          "git_blob_sha": "ebf07cbad04ea88f5d5222aaf51ec20bab167be3",
+          "server_blob_sha": "ebf07cbad04ea88f5d5222aaf51ec20bab167be3",
+          "full_bytes_read": true
+        },
+        {
+          "path": "output/batch36-publication.json",
+          "bytes": 15286,
+          "lines": 300,
+          "sha256": "fab7c408a94d4baa3f0e269819c7e59083ccb24d59bf25fb219fbb10eedceed3",
+          "git_blob_sha": "f531d28181cf5675cee4b3064520c773b0388ffd",
+          "server_blob_sha": "f531d28181cf5675cee4b3064520c773b0388ffd",
+          "full_bytes_read": true
+        }
+      ]
+    },
+    "handoff_parent": "561dbe52d6dd327cafa08ad3bc5c60cc03de6fd6",
+    "handoff_tree_verification": {
+      "base_tree": "a8cf1df97f7d8b92fb1ae988f1460e713e444df7",
+      "new_tree": "94841ea6cc89d147d0bb02e26e63958a840a4d92",
+      "before_entries": 3518,
+      "after_entries": 3519,
+      "unchanged_entries": 3514,
+      "allowed_ancestor_changes": [
+        "research",
+        "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2",
+        "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/output"
+      ],
+      "new_files": 1,
+      "modified_files": 1,
+      "deleted_files": 0,
+      "own_files": 638,
+      "all_undeclared_preserved": true
+    },
+    "handoff_peer_drift": {
+      "base": "6bd025ab26f97c57e1b8a2f46e66221b954b110a",
+      "head": "561dbe52d6dd327cafa08ad3bc5c60cc03de6fd6",
+      "ahead_by": 6,
+      "behind_by": 0,
+      "changed_paths": [
+        "research/critical-3d-ising-conformal-limit-defect/msg/core-separator-bound-review.md",
+        "research/critical-3d-ising-conformal-limit-defect/msg/core-separator-bound.md",
+        "research/critical-3d-ising-conformal-limit-defect/msg/cylinder-canonical-comparison.md",
+        "research/critical-3d-ising-conformal-limit-defect/msg/cylinder-kink-response-review.md",
+        "research/critical-3d-ising-conformal-limit-defect/msg/cylinder-local-affinity-review.md",
+        "research/critical-3d-ising-conformal-limit-defect/msg/cylinder-local-affinity.md",
+        "research/critical-3d-ising-conformal-limit-defect/msg/cylinder-observation-transfer-review.md",
+        "research/critical-3d-ising-conformal-limit-defect/msg/cylinder-perron-affinity.md",
+        "research/critical-3d-ising-conformal-limit-defect/msg/cylinder-signed-gap-gluing-review.md",
+        "research/critical-3d-ising-conformal-limit-defect/msg/cylinder-signed-gap-gluing.md",
+        "research/critical-3d-ising-conformal-limit-defect/msg/cylinder-spectral-transfer.md",
+        "research/critical-3d-ising-conformal-limit-defect/msg/segment-spectral-endpoint-review.md",
+        "research/critical-3d-ising-conformal-limit-defect/work/charge-stopping-core.md",
+        "research/critical-3d-ising-conformal-limit-defect/work/cylinder-kink-response.md",
+        "research/critical-3d-ising-conformal-limit-defect/work/cylinder-observation-transfer.md",
+        "research/critical-3d-ising-conformal-limit-defect/work/line-shift.md",
+        "research/critical-3d-ising-conformal-limit-defect/work/segment-spectral-endpoint.md",
+        "research/critical-3d-ising-conformal-limit-defect/work/thermodynamic-limit.md",
+        "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/ENTRY.md",
+        "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/README.md",
+        "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/density-and-record-source-audit.md",
+        "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/density-and-record-source-manifest.json",
+        "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/density-and-records/frozen-manuscripts.json",
+        "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/density-and-records/source-identities.json",
+        "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/publication-batch46.json",
+        "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/output/status.md",
+        "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/binder-sensitive-output-density.md",
+        "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/cp17-and-matched-posterior-interface.md",
+        "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-binder-sensitive-output-density.md",
+        "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-cp17-and-matched-posterior-interface.md",
+        "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-density-and-smooth-record-chain.md",
+        "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-smooth-common-linear-record-compactness.md",
+        "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/smooth-common-linear-record-compactness.md"
+      ],
+      "own_changed": 0,
+      "full_own_tree_verified": true
+    },
+    "unpublished_handoff_attempts": [
+      {
+        "sha": "453c481b0abf0bdb90637073321363b179c9aae8",
+        "parent": "6bd025ab26f97c57e1b8a2f46e66221b954b110a",
+        "tree": "3aaa9d497abc6f3737ea69feb5debcd8b1a4c730",
+        "error": {
+          "error": "GithubGraphQLAPIError: [{'message': 'Something went wrong while executing your query on 2026-10-08T03:57:54Z. Please include `CBEB:6F0F4:132702:16B5A3:6AC714C2` when reporting this issue.'}]",
+          "error_code": "UNKNOWN"
+        },
+        "actual_observed_head": "fae467c3f11d4104873154fd803230ac2c8dadd3",
+        "scope": "Observed peer advance; same two unchanged candidate blobs rebased after full own/tree checks."
+      },
+      {
+        "sha": "c23fce3bbc0ec37995aa9f66f1d4064ac904e731",
+        "parent": "fae467c3f11d4104873154fd803230ac2c8dadd3",
+        "tree": "38f0ee54f50817dcb337c73c5826c996031d7458",
+        "error": {
+          "error": "GithubGraphQLAPIError: [{'message': 'Something went wrong while executing your query on 2026-10-08T03:58:43Z. Please include `60F6:25D696:13CB4D:175F2C:6AC714F2` when reporting this issue.'}]",
+          "error_code": "UNKNOWN"
+        },
+        "actual_observed_head": "561dbe52d6dd327cafa08ad3bc5c60cc03de6fd6"
+      }
+    ]
+  },
+  "contribution": {
+    "title": "Susceptibility-scale total-odd means by weighted exploration",
+    "path": "work/self-source-weighted-odd-exploration.md",
+    "raw": {
+      "text": "# Susceptibility-scale total-odd means by weighted exploration\n\nResearch date: 2026-10-08 UTC. Unit Ising 3.3.2. New contribution by root and frontier_intake. Root proposed the weighted nonbacktracking resolvent, exploration exponential supermartingale, logarithmic joining-cost absorption and resulting matching mean. frontier_intake independently reconstructed the finite-law, filtration, constants, geometric tail and fixed-scale passage and wrote this complete proof. Neither contributor supplies its non-author review. The previously frozen SO manuscript is unchanged.\n\nFor the original four-physical-mark experiment sampled from one nonnegative compact profile, the expected total-odd occupation in a fixed positive-core window is of order susceptibility, with no logarithmic loss. The transfer from full-component occupation has an additive logarithmic error in mean and with polynomially high probability. The underlying occupation lower input is only a mean bound. No positive lower mass quantile, native first-current conclusion or Binder lower bound is proved.\n\n## 1. Original law and statement\n\nUse the prescribed critical free zero-field nearest-neighbor Ising state on Z^3. Fix a nonzero nonnegative f in C_c^infinity(R^3), f_R(x)=f(x/R), and fixed z_0,r,m with r,m>0 and f>=m on z_0+[-4r,4r]^3. For sufficiently large real R let\n\\[\n \\begin{gathered}\n \\Omega_R=(Rz_0+[-rR,rR]^3)\\cap\\mathbb Z^3,\\qquad\n U_R=(Rz_0+[-2rR,2rR]^3)\\cap\\mathbb Z^3,\\\\\n X_R=\\sum_x f_R(x)\\sigma_x,\\quad\n V_R=\\langle X_R^2\\rangle,\\quad\n M_{4,R}=\\langle X_R^4\\rangle,\\quad\n D_R=-\\kappa_4(X_R),\\quad W_R=\\sum_x f_R(x),\\\\\n \\chi_R=\\sum_{\\|x\\|_\\infty\\le R}G(x),\\qquad\n G(x)=\\langle\\sigma_0\\sigma_x\\rangle_{\\beta_c}^{\\rm f}.\n \\end{gathered}\n \\tag{WX1}\n\\]\nThe hard window U_R here is the radius-2rR cube, not the logarithmically enlarged window denoted U_R in SO.\n\nUnder Q_R the ordered physical marks a,b,c,d have mass f_R(a)f_R(b)f_R(c)f_R(d)G(a-b)G(c-d)/V_R^2. Conditional on them, use independent original currents with parity sources a triangle b and c triangle d. Retain all physical marked occurrences even if parity cancels. Let E_4 mean that all four marks lie in one complete positive-union component. On E_4 denote that component by K. The established actual law is\n\\[\n \\delta_R=Q_R(E_4)=\\frac{D_R}{2V_R^2}>0,\\qquad\n \\widehat Q_R=Q_R(\\,\\cdot\\mid E_4).\n \\tag{WX2}\n\\]\nFor k=n_1+n_2, let B_K be its odd-multiplicity edges in K, and let mathcal B_K be the vertices incident to those edges. Set N_R=|K intersect Omega_R|, J_R=|mathcal B_K intersect U_R| and O_R=sum_{x in mathcal B_K} f_R(x).\n\nThere exist c_f,C_f>0 and R_0 such that, along every real R>=R_0,\n\\[\n \\boxed{\\quad\n c_f\\chi_R\\le E_{\\widehat Q_R}J_R\\le C_f\\chi_R,\n \\qquad\n c_f\\chi_R\\le E_{\\widehat Q_R}O_R\\le C_f\\chi_R.\n \\quad}\n \\tag{WX3}\n\\]\nFor every fixed s>0 there is C_{f,s}<infinity such that\nP_Qhat(N_R>121 J_R+C_{f,s} log R)<=R^{-s} for all sufficiently large R, with the threshold allowed to depend on f and s. This is a structural comparison between two random quantities, not a lower-tail theorem for either quantity separately. The exact exponential estimate and its normalizer are proved below.\n\n## 2. Finite auxiliary law and its original conditional edge bound\n\nFirst fix R and a finite free lattice box H containing the full source support. Use V_H,M_{4,H},D_H for its spin moments. Let x=(x_1,x_2,x_3,x_4) be the physical marks and S=triangle_{i=1}^4{x_i}. The auxiliary law assigns the tuple mass product_i f_R(x_i) g_S/M_{4,H}, g_S=<sigma_S>_H, and then uses independent original currents with sources (S,empty). The fourth moment is exactly the normalization of this finite tuple sum.\n\nFor a fixed total multigraph k with boundary S, the number of allocations of its labelled edge copies to a first-current boundary A is 2^{|k|-|V(H)|+c(k)} whenever A is feasible. This follows from incidence-map rank |V(H)|-c(k) over F_2; feasibility means even A cardinality in each positive-support component. The factorial current weights supply exactly these labelled-copy binomial factors.\n\nOn the physical E_4 event, the pair boundaries {x_1} triangle {x_2} and {x_3} triangle {x_4}, and the auxiliary allocation (S,empty), are feasible in each component. Every relevant coloring fiber therefore has the same size. The endpoint correlation factors cancel the original sourced-current partition functions. This proves, including all repeated and cancelled tuples,\n\\[\n q_{{\\rm aux},H}:=P_{{\\rm aux},H}(E_4)\n       =\\frac{D_H}{2M_{4,H}},\\qquad\n {\\cal L}_{{\\rm aux},H}(x,k\\mid E_4)\n       ={\\cal L}_{Q_H}(x,k\\mid E_4).\n \\tag{WX4}\n\\]\nThe original normalizer is still D_H/(2V_H^2); it has not been replaced by the auxiliary one.\n\nThe arbitrary-label fourth-current identity gives a nonnegative fourth-deficit kernel with all-equal diagonal value two. Counting the positive core and using |X_R|<=W_R gives\n\\[\n D_H\\ge2\\sum_x f_R(x)^4\\ge c_fR^3,\\qquad\n 0<M_{4,H}\\le W_R^4\\le C_fR^{12},\\qquad\n 1\\le q_{{\\rm aux},H}^{-1}\n      =\\frac{2M_{4,H}}{D_H}\\le C_fR^9.\n \\tag{WX5}\n\\]\nThese constants are uniform in every such H. The left inequality also follows because q_aux is a probability. No critical normalized fourth-deficit lower bound is used.\n\nCondition under the auxiliary law on x and the entire total parity b=k mod 2 in H. Write B={e:b_e=1}; these edges are forced occupied. Since boundary b=S, every total-support component is automatically compatible with S. Thus there is no residual source event. Summing the positive even counts of every remaining occupied edge gives the exact distribution of the even occupied set eta subset E(H) minus B:\n\\[\n P(\\eta\\mid x,B)\\ \\propto\\\n 2^{c(B\\cup\\eta)}v^{|\\eta|},\\qquad\n v=\\cosh(2\\beta_c)-1.\n \\tag{WX6}\n\\]\nThe odd-edge sinh factors are constant once B is fixed. This is the finite conditional-support calculation in EC and SO, independently retained here; it is not a description under E_4 conditioning.\n\nGiven every other eta edge, an edge outside B opens with probability v/(1+v) if its endpoints are already connected, and v/(2+v) otherwise. The adopted exact infrared/unit-flow calculation gives beta_c<=95/288<1/3 and cosh(2/3)<=16/13. Therefore\n\\[\n P(e\\in\\eta\\mid x,B,\\hbox{any revealed other edges})\n \\le p:=\\frac3{16}.\n \\tag{WX7}\n\\]\nThe partial-revelation version follows by the tower property from the full edge conditional. It holds for adaptive histories generated only by the previously revealed edge values, x and B. No independence, positive association or stochastic ordering of full joined current components is asserted.\n\n## 3. A deterministic nonbacktracking weight on the full lattice\n\nThis section applies to any fixed finite nonempty Omega subset Z^3; later take Omega=Omega_R. Write w(v)=1_Omega(v), p'=19/100, rho=5p'=19/20 and theta=1/4000. For adjacent v,a, where a is a forbidden first-step parent, define\n\\[\n g(v,a)=\\sum_{n\\ge0}(p')^n\n \\sum_{\\substack{v_0=v,\\ v_1,\\ldots,v_n\\\\\n                  v_1\\ne a,\\ v_{i+1}\\ne v_{i-1}}}\n                         w(v_n).\n \\tag{WX8}\n\\]\nEvery displayed walk uses nearest-neighbor edges of the full Z^3 lattice. For n=0 the inner sum is w(v). Walks need only be nonbacktracking; later revisits are allowed and counted. There are exactly 5^n possible length-n walks with the forbidden incoming direction. Hence the series converges absolutely and is nonnegative.\n\nThe first-step decomposition and root definitions are\n\\[\n \\begin{gathered}\n g(v,a)=w(v)+p'\\sum_{\\substack{u\\sim v\\\\u\\ne a}}g(u,v),\\\\\n g_0(v)=w(v)+p'\\sum_{u\\sim v}g(u,v),\\qquad\n b_\\Omega(v)=w(v)+\\sum_{u\\sim v}g(u,v).\n \\end{gathered}\n \\tag{WX9}\n\\]\nThe letter b_Omega denotes a deterministic vertex weight; it is distinct from total edge parity b. Since 5p'=rho<1,\n\\[\n 0\\le g\\le20,\\qquad\n 0\\le g_0\\le119/5<24,\\qquad\n 0\\le b_\\Omega\\le121,\\qquad\n \\sum_{v\\in\\mathbb Z^3}b_\\Omega(v)=121|\\Omega|.\n \\tag{WX10}\n\\]\nFor the last identity, reverse the walks ending at each y in Omega. For the sum over all directed initial edges (v,u), exactly 6 times 5^n nonbacktracking sequences of length n+1 end at y. Nonnegative summation thus gives\nsum_v sum_{u~v} g(u,v)=6|Omega| sum_{n>=0}(5p')^n=120|Omega|.\nThis proves the exact mass identity without a boundary approximation.\n\nIf d=dist_1(v,Omega)>=1, every walk contributing to g(u,v), u~v, has length at least d-1. Consequently b_Omega(v)<=120 rho^{d-1}. For the core Omega_R and hard window U_R define\n\\[\n \\epsilon_R:=\\sum_{v\\notin U_R}b_{\\Omega_R}(v),\n \\qquad\n 0\\le\\epsilon_R\\le C_f R^2\\rho^{rR-1}=o(1).\n \\tag{WX11}\n\\]\nHere is the shell count including noninteger centers and scales. Put n=dist_infinity(v,Omega_R), an integer. A vertex outside the closed real cube defining U_R has n>rR. The number of lattice vertices at distance n from the rectangular lattice core is at most C_f(R+n)^2. Since dist_1>=dist_infinity, summing 120 C_f(R+n)^2 rho^{n-1} from n=floor(rR)+1 onward proves WX11: after extracting rho^{floor(rR)}, the remaining geometric sums of 1,k,k^2 are finite, and floor(rR)>=rR-1. The constants are uniform in the translated center Rz_0. All these weights are defined on the full lattice, even while the current is sampled only in H.\n\n## 4. Finite discovery exploration and exponential supermartingale\n\nFix a positive-probability x,B conditioning in the auxiliary finite law. Let a=x_1 be the first physical mark and explore its complete positive-support component K_a in B union eta. Do not condition on E_4.\n\nUse a deterministic order of the six coordinate directions and a first-in-first-out queue. Mark a discovered immediately and give its queue entry value g_0(a). When a discovered vertex v is first processed, consider only neighbors in H not already discovered. For an edge in B declare it open without a random query; for any other such edge reveal its eta status. If open, mark the neighbor u discovered immediately, assign it parent v and queue value g(u,v), and append it once. Edges to already discovered vertices are skipped. A vertex is processed exactly once. Missing H edges are skipped as well.\n\nThe exploration histories consist of x,B, the queried non-B edge values, and deterministic consequences of those data. They contain no future edge information or joining condition. If desired, reveal skipped edges after termination; this cannot discover another vertex. Every occupied path from a is discovered by induction along the path, so termination gives exactly K_a. The queue empties after at most |H| processed vertices.\n\nA non-root vertex has a previously discovered parent and at most five undiscovered neighbors. The root has at most six. If v is not incident to any B edge, every queried edge there is unforced and has the partial conditional bound WX7. For any child weight 0<=h<=20,\n\\[\n p(e^{\\theta h}-1)\n \\le\\frac{p\\theta h}{1-20\\theta}\n \\le p'\\theta h,\\qquad\n \\frac{p}{1-20\\theta}=\\frac{75}{398}<\\frac{19}{100}.\n \\tag{WX12}\n\\]\nThe elementary series bound e^x-1<=x/(1-x), 0<=x<1, justifies the first inequality. A sequential conditioning argument then bounds the mgf of the new child queue weights by the product of their one-edge upper bounds. It does not assume independent eta edges.\n\nLet P_j be the processed vertices and Q_j the queue after j processing steps. For each queued vertex retain its assigned incoming value r(v): g_0(a) for the root or g(v,parent(v)) for a non-root. Define\n\\[\n Z_j=\\exp\\left\\{\\theta\\left[\n \\sum_{v\\in P_j}w(v)\n -\\sum_{\\substack{v\\in P_j\\\\v\\ {\\rm incident\\ to}\\ B}}b_\\Omega(v)\n +\\sum_{v\\in Q_j}r(v)\\right]\\right\\}.\n \\tag{WX13}\n\\]\nPad the process by constant values after its queue empties. The initial value is exp(theta g_0(a)).\n\nFor a processed non-B vertex v, set r_v to its removed queue value and let h_i=g(u_i,v) for its currently undiscovered neighbors. This list is fixed at the start of the step; the neighbors are distinct and no other vertex is processed while it is queried. Sequential partial-edge conditioning and WX12 give\n\\[\n E\\!\\left[e^{\\theta\\sum_i h_i I_i}\\mid{\\cal F}_j\\right]\n \\le\\prod_i[1+p(e^{\\theta h_i}-1)]\n \\le e^{\\theta p'\\sum_i h_i}\n \\le e^{\\theta(r_v-w(v))}.\n \\tag{WX14}\n\\]\nThe last inequality uses WX9 over all five allowed directions, or all six for the root. Already discovered neighbors and neighbors outside H only remove nonnegative summands. Multiplying by the step factor exp(theta[w(v)-r_v]) proves E(Z_{j+1}|F_j)<=Z_j.\n\nFor a processed B-incident vertex, no probabilistic bound is required, even for its non-B children. Each new queue entry is one of the six nonnegative values g(u,v). Its exponent increment divided by theta therefore satisfies pointwise\n\\[\n w(v)-b_\\Omega(v)-r_v\n       +\\sum_{\\text{new children }u}g(u,v)\n \\le-r_v\\le0.\n \\tag{WX15}\n\\]\nThis accounts for forced odd edges, correlations of other edges and any number of already discovered neighbors at once. A globally B-incident vertex in K_a has its corresponding odd neighbor in K_a, so it is precisely a vertex of mathcal B_{K_a}.\n\nThus Z_j is a nonnegative supermartingale under the auxiliary law conditional on x,B. Finite termination and the empty final queue give\n\\[\n \\boxed{\\quad\n E_{{\\rm aux},H}\\!\\left[\n e^{\\theta(|K_a\\cap\\Omega|-\n             \\sum_{v\\in\\mathcal B_{K_a}}b_\\Omega(v))}\n \\,\\middle|\\,x,B\\right]\n \\le e^{\\theta g_0(a)}\\le e^{24\\theta}.\n \\quad}\n \\tag{WX16}\n\\]\nNo optional-stopping integrability issue arises: the padded process has the deterministic bound |H| on its stopping index. This estimate also covers B empty. In that case its initial root potential pays for the entire uncharged even exploration; an isolated physical root is never erased by cancelled source labels.\n\n## 5. Exact joining cost, mean transfer and structural tails\n\nAverage WX16 over the original auxiliary marks and parity. The exponential is nonnegative, so restricting its numerator to E_4 and dividing by the exact q_aux in WX4 gives, with K the original joined component,\n\\[\n \\begin{gathered}\n E_{\\widehat Q_H}\\exp\\{\\theta[N_R-\n                  \\sum_{v\\in\\mathcal B_K}b_{\\Omega_R}(v)]\\}\n       \\le e^{24\\theta}\\frac{2M_{4,H}}{D_H},\\\\\n E_{\\widehat Q_H}N_R\n       \\le E_{\\widehat Q_H}\\sum_{v\\in\\mathcal B_K}b_{\\Omega_R}(v)\n                    +24+\\theta^{-1}\\log\\frac{2M_{4,H}}{D_H}.\n \\end{gathered}\n \\tag{WX17}\n\\]\nThe second line is Jensen's inequality. In particular the polynomial joining cost enters additively through its logarithm; it is not deleted or replaced by a positive constant.\n\nFor every complete K, sum the deterministic weight separately inside and outside U_R:\nsum_{mathcal B_K} b <=121 J_R+epsilon_R.\nExponential Markov applied to the first line of WX17 therefore gives, for every t>=0,\n\\[\n \\widehat Q_H\\left(\n N_R>121J_R+\\epsilon_R+24+\n       4000\\left[\\log\\frac{2M_{4,H}}{D_H}+t\\right]\\right)\n \\le e^{-t}.\n \\tag{WX18}\n\\]\nIts mean consequence is\n\\[\n E_{\\widehat Q_H}N_R\n \\le121E_{\\widehat Q_H}J_R+\\epsilon_R+24+\n                 4000\\log\\frac{2M_{4,H}}{D_H}\n \\le121E_{\\widehat Q_H}J_R+C_f(1+\\log R)+\\epsilon_R.\n \\tag{WX19}\n\\]\nOnly the nonconditioned auxiliary edges were compared in Section 4. WX17--WX19 are now statements in the original collision-conditioned law, with every change of normalization displayed.\n\n## 6. First the outer-box limit at fixed R\n\nUse the original fixed-source current laws retained in SO Section 5 and CPB Section 7. For fixed even source sets A,B, SV34 gives each original sourced current from a vacuum current by a bounded finite-local parity tilt and finite-edge count resampling. Two independent such transformations preserve the almost sure finiteness of all double-vacuum components, because bounded absolute continuity preserves that event and finitely many edge changes only join finitely many finite components.\n\nConsequently the complete component of a fixed physical root in the original pair is finite almost surely. At fixed marks, record its entire finite vertex set, the total-current category 0, positive even or odd on all internal edges, and the four physical marked locations. Crossing edges are zero. Each finite record is a cylinder in finitely many current edges, and local integer-current convergence passes its probability. The category space of complete finite records is countable and its limiting masses sum to one. Thus their laws converge in total variation. At fixed R there are only finitely many tuples and their endpoint weights converge, so the original mixture records converge in total variation too.\n\nE_4 is determined by this complete marked record and delta_H tends to delta_R>0. Its conditional record laws therefore also converge in total variation. The old constants in this qualitative fixed-source construction need not be uniform in R and do not enter the new exploration estimate.\n\nAlthough b_Omega is not compactly supported, a finite complete K record determines its sum over mathcal B_K exactly. Moreover WX10 gives, for every record and every H,\n\\[\n -121|\\Omega_R|\n \\le N_R-\\sum_{v\\in\\mathcal B_K}b_{\\Omega_R}(v)\n \\le|\\Omega_R|.\n \\tag{WX20}\n\\]\nBoth its exponential and its first power are bounded by deterministic finite constants at this fixed R. Also N_R and J_R are bounded by the finite window sizes. Hence the total-variation passage directly transfers WX17 and WX19, while the finite spin moments transfer M_{4,H},D_H. No extra uniform-integrability claim or infinite exterior parity-conditioned law is required.\n\nApply exponential Markov anew to the resulting actual-law WX17 to obtain WX18 with M_{4,R},D_R. This avoids any moving-threshold event issue in taking the limit. WX5 also passes. Taking t=s log R and using epsilon_R=o(1) proves the stated additive C_{f,s} log R structural comparison with error probability R^{-s}. The outer-box limit is always taken before R grows.\n\n## 7. Matching susceptibility means and retained normalizers\n\nThe existing OC12 theorem, identified with the actual original law by CPB24 and SO18, supplies\n\\[\n E_{\\widehat Q_R}N_R\\ge c_f\\chi_R.\n \\qquad\n \\chi_R\\ge cR^{4/3}\\quad\\hbox{for all sufficiently large real }R.\n \\tag{WX21}\n\\]\nThe susceptibility inequality is the retained non-strict SG bound; only log R=o(chi_R) is needed here. OC12 uses the unchanged self-source marks, physical E_4 and positive-core cube chosen in WX1. Its positive-cone scalar fourth-deficit comparison is a retained input, not a new assertion that the source/current law can be retuned.\n\nCombine the actual-law WX19 and WX21. For sufficiently large R,\n\\[\n E_{\\widehat Q_R}J_R\n \\ge\\frac{c_f\\chi_R-C_f(1+\\log R)-\\epsilon_R}{121}\n \\ge c'_f\\chi_R.\n \\tag{WX22}\n\\]\nSince f_R>=m on U_R, O_R>=m J_R pointwise. This gives the two lower bounds in WX3. Unlike SO's maximum-even-component comparison, the present transfer has no multiplicative logarithmic loss.\n\nThe upper bounds use an already established first-moment identity, not a new second-moment or averaged-loss sign theorem. Put F_R(z)=<X_R sigma_z> and q_R(z)=-kappa_4(X_R,X_R,X_R,sigma_z)>=0. The original SC7a--7c or SM5--6 gives\n\\[\n E_{\\widehat Q_R}\\sum_{z\\in K}f_R(z)\n \\le\\frac4{D_R}\\sum_z f_R(z)F_R(z)q_R(z)\n \\le4\\sup_{\\{z:f_R(z)>0\\}}F_R(z)\n \\le C_f\\chi_R.\n \\tag{WX23}\n\\]\nHere sum_z f_R(z)q_R(z)=D_R. On source support, positivity and translation invariance bound F_R by ||f||_infinity chi_{C_f R}; the retained fixed-dilation comparison MS7 bounds this by C_f chi_R. These potential comparisons concern the original infinite state after the fixed-R outer limit, not points near a finite free boundary. Since O_R<=sum_K f_R and m J_R<=sum_K f_R, WX23 completes WX3.\n\nReturning to the original unconditioned law keeps the collision probability:\n\\[\n \\begin{gathered}\n E_{Q_R}[{\\bf1}_{E_4}J_R]\n   =\\delta_R E_{\\widehat Q_R}J_R\n           \\asymp_f \\delta_R\\chi_R,\\\\\n E_{Q_R}[{\\bf1}_{E_4}O_R]\n   =\\delta_R E_{\\widehat Q_R}O_R\n           \\asymp_f \\delta_R\\chi_R,\\qquad\n \\delta_R=\\frac{D_R}{2V_R^2}.\n \\end{gathered}\n \\tag{WX24}\n\\]\nThe notation asymp_f denotes two positive constants depending on the fixed profile and the prescribed model. It does not give a positive scale-independent lower bound for delta_R.\n\nThe odd set is the parity support of n_1+n_2. It can include odd cycles or vacuum odd components attached inside K. It has not been identified with either individual current's native source component, native branch set, pivot set or prediction/capacity observer. The hard window contains the positive source core; it is not a source-excluding annulus.\n\nWX18 supplies a high-probability structural relation. Combining that relation with only the mean lower bound WX21 still gives only a mean lower bound in WX3. No positive lower quantile of susceptibility-scale odd mass, conditional second moment, control of long odd chains, source-scale tightness, averaged-B budget, positive Binder amplitude or non-Gaussian conformal scaling limit is proved.\n\n## 8. Exact sources, roles and scope\n\nThe root proposal was actually preserved as Git blob 13388b5bcbae60780b1757e3cdca618a6e9d0cf4, 3,833 ASCII bytes / 23 LF, SHA-256 d6e1c0f7977a922c6d9d37551d2f5d3a5aa34198443212af10f3f03cd0389886. I fetched and read its entire text and verified its identity. Its status was explicitly unreviewed. The present manuscript independently supplies the complete finite exploration, summability, entropy and limiting proof rather than adopting the proposal as an established theorem.\n\nThe main retained own input is [SO], actually published at research commit 6ef008bd3519a0889e1ad87d9b856daa484a16bb, path work/self-source-total-odd-occupation.md. Its actual canonical blob is fe5f9d83bfc8a0b9c00ec1a26f246e1ae544a701, 24,186 bytes / 294 LF, SHA-256 34c099a14521cb9250e3de4ddf7e611354c96a01b5b11b690a316c31a300ed3a. I freshly read the complete canonical text and its frozen raw input. The actual binding blob 6641ff40bb31c18e1a10fc4fa83c6d569d8d6155 has 3,212 bytes / 33 LF and SHA-256 17691a9a0967221e4080ca70510a0526c10e785d112f521f410b16f2ed460d39. Independently applying its two replacements and their inverses reproduces the full strings exactly; all 25 mathematical displays and 22 SO tags agree. I authored SO; this rereading is not another non-author review of it. Neither SO's logarithmic lower bound nor its maximum-even-component event is a premise of the new proof.\n\nThe following original input objects are the exact snapshots adopted through SO at commit 33f097f5ef7352f2e0bbcc09f4285fcc7e42d25a. Their complete strings and identities were retained from the actual earlier fetches; the fresh reading ranges for this contribution follow the table.\n\n| Input and relative path | Git blob | Bytes / LF | SHA-256 |\n| --- | --- | --- | --- |\n| EC: defect/work/even-current-component.md | a6fb1ffd23f61bc497d38ae3ff9131dcc761cc63 | 17042 / 297 | 111fb52d234f1bd1ceb6abedc31cf4e470349d3fbdc94662345f6e82fae6bf1c |\n| OC: 3.3.1/work/critical-collision-occupation-budget.md | c63824888ac55f4063728e43da1e10a592d3295f | 12855 / 382 | 7c41d07541d86e864e59c92872ba75f2538e3f90132b910a8f10ebecf20f87d9 |\n| CPB: own/work/collision-conditioned-branch-mass.md | 103f4784270a30ebbe45a6638dee668dc3a416f9 | 29371 / 450 | 5ea80c239911b3dc499b6a05f27de7f877c09ab4668341d08dd0e93035c50de1 |\n| SV: own/work/selected-vacuum-swap.md | a7b873611d51d627c1dc21c48bd053c1ac6be80e | 32563 / 448 | 32b88d1278491b3bca71e5caa3dabf37a60319b0994402c2217bad69cafda83f |\n| SG: own/work/review-susceptibility-growth-adoption.md | 22771a99697143861cf82558d14db4f56ecc305f | 8468 / 164 | 1bbadb9814e272441096295fc158815b0e71328d513f84c28a67d9243356c67a |\n| MS: 3.3.1/work/ordinary-fold-mesoscopic-source-separation.md | 7561d5417e1bf8fe1140139ada40ab6290694c3d | 13754 / 314 | 8dfb8091e30cbc05bdde1a392386517c14d1dee7418305b2feeb40c2d5ba1414 |\n| SC: defect/work/current-separator-clearing.md | 440d8d44244fcecfae0be17ece6f5d2b2bf9a54b | 13361 / 268 | ae85992fb50fd14ac09e8fe4b1958af2cd7fe5d5e7f5dab17cbbbe81d1cfd28b |\n| SM: own/work/collision-mass-signed-remainder.md | c979d46cbec1fa60fd524d72a55d55d31984e2a8 | 22621 / 349 | 38c157fcd538edac84f5ffe906a6ee1e164426a96bb7244f1793af0f892f3f07 |\n\nHere defect is research/critical-3d-ising-conformal-limit-defect, 3.3.1 is research/critical-3d-ising-conformal-limit-gpt-6-astra-pro, and own is research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2. These prefixes and the pin fix the actual full paths; none is ranked above another unit by status.\n\nEC was freshly reread in full. Its finite conditional support formula and exact coupling bound are adopted, with the infrared theorem and finite-network unit-flow argument retaining their existing primary-source adoption scope. No fresh full primary-paper audit or numerical beta_c estimate is claimed. EC's disjoint-profile joining cost, global escape event, contracted odd graph and multiplicative logarithmic transfer are not inputs here.\n\nOC was previously read in full; its complete source-response, core comparison and OC11--OC12 argument through the ordinary-bubble discussion were freshly reread here. Its historical scalar fourth-deficit comparison remains an explicitly retained theorem. CPB was previously completely reviewed by this contributor; its complete fixed-source Section 7 through CPB24 was reread for this passage. SV34 and the reflected screen/local-current-convergence inputs were reconstructed and read during SO; they are credited retained inputs, not a newly reaudited entire SV manuscript.\n\nSG was freshly reread in full, and only its non-strict Section 3 consequence chi_R>=cR^(4/3) is used. Its MMS, infrared and Duminil-Copin--Panis primary inputs retain their earlier audit scope. MS Section 2 was freshly read completely. SC's component-law interpretation and complete local covariance-loss argument through 7c were freshly reread. SM is my authored older input, whose finite first-moment interpretation is reproduced in SO; its second-moment decomposition and later finite-source sign companions are not premises.\n\nThe new contribution is the deterministic nonbacktracking potential and its weighted exploration supermartingale, followed by logarithmic absorption of the exact auxiliary joining cost, summable-tail localization and susceptibility-scale total-odd conditional means. No exhaustive historical novelty search is claimed. All model/source/current normalizers and source profiles are retained. No mathematical simulation, current truncation, graph sampling, Forum action, repository edit or remote write was performed for this new manuscript; at this stage it is a complete explicit text awaiting separate non-author review and authorized preservation.\n\n[SO]: https://github.com/ACACIA0047/ising-model/blob/6ef008bd3519a0889e1ad87d9b856daa484a16bb/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/self-source-total-odd-occupation.md\n",
+      "bytes": 26572,
+      "lines": 323,
+      "sha256": "c692913e0dfe41c3af36c092122f06efa435d8cfaa3b690286aaa110abde1178",
+      "git_blob_sha": "0eb10fe7c38d2d7dd369780d6ea7ca99247f4cbe"
+    },
+    "canonical": {
+      "bytes": 27236,
+      "lines": 323,
+      "sha256": "cbf77fe9b5b1392e13342a50b785a726e5b3918e23a41dbe5aa2d7d2982f46b2",
+      "git_blob_sha": "b3b0120663fcc0d70052790356d7f9bb1b4e3ac7"
+    },
+    "binding": {
+      "bytes": 4296,
+      "lines": 40,
+      "sha256": "04a198761d51a83f63656639867437aebf0e368954a83e66cdcddf492a718214",
+      "git_blob_sha": "c3c683d4e0b09d69fbd6b83d1c8b004c1f75d27c",
+      "record": {
+        "schema": "wx-canonical-binding-v1",
+        "path": "work/self-source-weighted-odd-exploration.md",
+        "raw": {
+          "bytes": 26572,
+          "lines": 323,
+          "sha256": "c692913e0dfe41c3af36c092122f06efa435d8cfaa3b690286aaa110abde1178",
+          "git_blob_sha": "0eb10fe7c38d2d7dd369780d6ea7ca99247f4cbe"
+        },
+        "canonical": {
+          "bytes": 27236,
+          "lines": 323,
+          "sha256": "cbf77fe9b5b1392e13342a50b785a726e5b3918e23a41dbe5aa2d7d2982f46b2",
+          "git_blob_sha": "b3b0120663fcc0d70052790356d7f9bb1b4e3ac7"
+        },
+        "replacements": [
+          {
+            "kind": "provenance-and-navigation",
+            "from": "Research date: 2026-10-08 UTC. Unit Ising 3.3.2. New contribution by root and frontier_intake. Root proposed the weighted nonbacktracking resolvent, exploration exponential supermartingale, logarithmic joining-cost absorption and resulting matching mean. frontier_intake independently reconstructed the finite-law, filtration, constants, geometric tail and fixed-scale passage and wrote this complete proof. Neither contributor supplies its non-author review. The previously frozen SO manuscript is unchanged.",
+            "to": "Research batch 37, 2026-10-08 UTC. Unit Ising 3.3.2. New contribution by root and frontier_intake. Root proposed the weighted nonbacktracking resolvent, exploration exponential supermartingale, logarithmic joining-cost absorption and resulting matching mean. frontier_intake independently reconstructed the finite-law, filtration, constants, geometric tail and fixed-scale passage and wrote this complete proof. Neither contributor supplies its non-author review. The [complete non-author review](review-self-source-weighted-odd-exploration.md) by branch_energy_audit discloses its earlier SO review and SB/PA authorship. The [source index](../input/batch37-source-index.json) preserves the exact raw text, roles and editorial map. The previously frozen SO manuscript is unchanged."
+          },
+          {
+            "kind": "reviewer-requested-geometric-wording",
+            "from": "The hard window contains the positive source core; it is not a source-excluding annulus.",
+            "to": "The hard window U_R contains Omega_R and lies inside the specified positive cube; it is not a source-excluding annulus."
+          },
+          {
+            "kind": "preservation-history-and-navigation",
+            "from": "The new contribution is the deterministic nonbacktracking potential and its weighted exploration supermartingale, followed by logarithmic absorption of the exact auxiliary joining cost, summable-tail localization and susceptibility-scale total-odd conditional means. No exhaustive historical novelty search is claimed. All model/source/current normalizers and source profiles are retained. No mathematical simulation, current truncation, graph sampling, Forum action, repository edit or remote write was performed for this new manuscript; at this stage it is a complete explicit text awaiting separate non-author review and authorized preservation.",
+            "to": "The new contribution is the deterministic nonbacktracking potential and its weighted exploration supermartingale, followed by logarithmic absorption of the exact auxiliary joining cost, summable-tail localization and susceptibility-scale total-odd conditional means. No exhaustive historical novelty search is claimed. All model/source/current normalizers and source profiles are retained. At the frozen author-draft stage no mathematical simulation, current truncation, graph sampling, Forum action, repository edit or remote write had been performed for this new manuscript. Its complete raw text was then saved exactly as Git blob 0eb10fe7c38d2d7dd369780d6ea7ca99247f4cbe under limited preservation authority. The [complete review](review-self-source-weighted-odd-exploration.md), [checks guide](../checks/README.md) and [source index](../input/batch37-source-index.json) distinguish the actual mathematical reconstruction, source scope and subsequent publication record. The original problem remains open."
+          }
+        ],
+        "full_forward": true,
+        "full_inverse": true,
+        "displays": 24,
+        "displays_unchanged": true,
+        "tags": 24,
+        "tags_unchanged": true,
+        "scope": "Three prose edits: roles/navigation, precise nested-window wording requested by reviewer, and actual draft-preservation history. No mathematical display or proof step changes."
+      }
+    },
+    "root_proposal": {
+      "text": "# Weighted exploration proposal for matching total-odd conditional means\n\nUnreviewed proposal by root, Ising 3.3.2, 2026-10-08 UTC. This records an actual new line of reasoning; it is not a published theorem. frontier_intake is independently checking and developing a self-contained manuscript. The original conformal-limit target remains open.\n\nUse the SO auxiliary finite current law with sources (S,empty), the original four physical self-source marks, and fixed total odd graph B. The remaining even occupied edges have every partially revealed conditional probability at most p=3/16. Fix omega=1_Omega on the lattice core, p'=19/100, rho=5p'=19/20, theta=1/4000. On the full cubic lattice define g(v,parent) as the sum over nonbacktracking walks starting at v with first step different from parent of (p')^length omega(endpoint). Then g=omega+p' sum_{u!=parent}g(u,v), 0<=g<=20. Define g0(v)=omega(v)+p' sum_all6 g(u,v)<=119/5<24, and b(v)=omega(v)+sum_all6 g(u,v)<=121. The full lattice sum of b is 121|Omega|; b has an exponential distance tail outside Omega.\n\nExplore the complete total-positive component K of the first physical mark without preconditioning on E4. Mark each vertex discovered upon its first enqueue, give it its incoming-parent directed g value, and process it once. The root has g0. For a non-B vertex all relevant edges are unforced even edges. New-queue mgf is bounded using sequential partial-edge conditional probabilities and\np(e^{theta g}-1)<=p theta g/(1-20theta)<=p' theta g,\nbecause p/(1-20theta)=75/398<19/100. The g recursion offsets the reward omega(v). Previously discovered children, edges outside H and closed edges only decrease the new potential. A B vertex is charged b(v), which offsets its reward and all possible children pointwise, even when every incident edge is forced/open.\n\nThe candidate nonnegative supermartingale is exp(theta[processed Omega count - processed B weight b + queue potential]). Finite termination would give\nE_aux[exp(theta(|K intersect Omega|-sum_{v in B_K}b(v))) |marks,B] <= exp(theta g0(firstmark)) <= exp(24theta).\nAveraging then conditioning on E4 costs exactly 2M4/D. Jensen would imply\nE_hat |K intersect Omega| <= E_hat sum_{B_K}b +24+theta^{-1} log(2M4/D).\nSO gives 2M4/D<=C R^9. Restrict the b sum to the fixed outer positive-core cube U, use b<=121 there and the deterministic exponentially small tail outside U. Thus\nE_hat|K intersect Omega| <=121 E_hat|B_K intersect U|+C log R+o(1).\nCombined with the exact-law OC/CPB core mean lower bound c chi_R and the retained chi_R>=cR^(4/3), this would remove the logarithmic loss from SO's conditional odd mean: c chi_R<=E_hat oddcount_U and c chi_R<=E_hat O_f, with the existing C chi_R upper bounds.\n\nThe exponential inequality would also give a high-probability additive-log comparison of core mass and local odd count; it does not turn the conditional mean into a positive lower mass quantile. It still retains delta=D/(2V^2) on unconditioning, concerns total-current parity rather than native first-current support, and gives no Binder amplitude or conformal limit.\n\nAt fixed R the exponent difference is deterministically between -121|Omega| and |Omega|, uniformly in H. The complete finite K category record from SO determines it, even though b is not compactly supported; the deterministic summable b envelope suffices. Therefore the previously proved fixed-source full-record total variation should pass the estimate before varying R, with no simultaneous volume/scale limit.\n\nOutstanding checks before adoption: full source-conditioned q=2 law and partial-reveal bound; precise discovery/process filtration and root treatment; directed nonbacktracking recursion and tail sum; actual auxiliary/original E4 law equality; complete finite-to-infinite passage; independent complete non-author review.\n",
+      "bytes": 3833,
+      "lines": 23,
+      "sha256": "d6e1c0f7977a922c6d9d37551d2f5d3a5aa34198443212af10f3f03cd0389886",
+      "git_blob_sha": "13388b5bcbae60780b1757e3cdca618a6e9d0cf4"
+    },
+    "review": {
+      "bytes": 27996,
+      "lines": 182,
+      "sha256": "0ca91ce3f3f552863de2e2024bad323199ef0e379285918de4204d0765711754",
+      "git_blob_sha": "d5e1c2427ebd7f9d47fc202b00560ac8fed64846",
+      "review_scope": "Complete raw and final canonical non-author reconstruction, independently hashed and read by root in full.",
+      "actual_storage": "The frozen complete final review was subsequently saved exactly once under explicit limited preservation authority and fully fetched back; its earlier no-write statements describe preparation."
+    }
+  },
+  "sources": [
+    {
+      "name": "EC",
+      "path": "research/critical-3d-ising-conformal-limit-defect/work/even-current-component.md",
+      "pin": "33f097f5ef7352f2e0bbcc09f4285fcc7e42d25a",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/33f097f5ef7352f2e0bbcc09f4285fcc7e42d25a/research/critical-3d-ising-conformal-limit-defect/work/even-current-component.md",
+      "bytes": 17042,
+      "lines": 297,
+      "sha256": "111fb52d234f1bd1ceb6abedc31cf4e470349d3fbdc94662345f6e82fae6bf1c",
+      "git_blob_sha": "a6fb1ffd23f61bc497d38ae3ff9131dcc761cc63",
+      "complete_blob_identity_verified": true,
+      "root_retained_reading_from_batch35": "Complete 297-line manuscript, exact parity support, analytic coupling bound and branching constants reconstructed."
+    },
+    {
+      "name": "EC review",
+      "path": "research/critical-3d-ising-conformal-limit-defect/msg/even-current-component-review.md",
+      "pin": "33f097f5ef7352f2e0bbcc09f4285fcc7e42d25a",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/33f097f5ef7352f2e0bbcc09f4285fcc7e42d25a/research/critical-3d-ising-conformal-limit-defect/msg/even-current-component-review.md",
+      "bytes": 12696,
+      "lines": 132,
+      "sha256": "71ffe96b85ea01f41fcfe4a7d00e22a688b1f68bfb6592038d6186babede7684",
+      "git_blob_sha": "3154c26f2af55bc0aff1b022feef8dc96d121908",
+      "complete_blob_identity_verified": true,
+      "root_retained_reading_from_batch35": "Complete revised 132-line review; conclusions checked against actual formulas, not adopted by label."
+    },
+    {
+      "name": "OC",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/critical-collision-occupation-budget.md",
+      "pin": "33f097f5ef7352f2e0bbcc09f4285fcc7e42d25a",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/33f097f5ef7352f2e0bbcc09f4285fcc7e42d25a/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/critical-collision-occupation-budget.md",
+      "bytes": 12855,
+      "lines": 382,
+      "sha256": "7c41d07541d86e864e59c92872ba75f2538e3f90132b910a8f10ebecf20f87d9",
+      "git_blob_sha": "c63824888ac55f4063728e43da1e10a592d3295f",
+      "complete_blob_identity_verified": true,
+      "root_retained_reading_from_batch35": "Complete 382-line manuscript, including the same-self-source OC12 proof and ordinary-bubble OC14."
+    },
+    {
+      "name": "CPB",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/collision-conditioned-branch-mass.md",
+      "pin": "33f097f5ef7352f2e0bbcc09f4285fcc7e42d25a",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/33f097f5ef7352f2e0bbcc09f4285fcc7e42d25a/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/collision-conditioned-branch-mass.md",
+      "bytes": 29371,
+      "lines": 450,
+      "sha256": "5ea80c239911b3dc499b6a05f27de7f877c09ab4668341d08dd0e93035c50de1",
+      "git_blob_sha": "103f4784270a30ebbe45a6638dee668dc3a416f9",
+      "complete_blob_identity_verified": true,
+      "root_retained_reading_from_batch35": "Fresh sections 5–10 (lines 219–450), with prior complete proof/review retained; fixed-source passage, exact diagonal and conditional core mean reconstructed."
+    },
+    {
+      "name": "SV",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/selected-vacuum-swap.md",
+      "pin": "33f097f5ef7352f2e0bbcc09f4285fcc7e42d25a",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/33f097f5ef7352f2e0bbcc09f4285fcc7e42d25a/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/selected-vacuum-swap.md",
+      "bytes": 32563,
+      "lines": 448,
+      "sha256": "32b88d1278491b3bca71e5caa3dabf37a60319b0994402c2217bad69cafda83f",
+      "git_blob_sha": "a7b873611d51d627c1dc21c48bd053c1ac6be80e",
+      "complete_blob_identity_verified": true,
+      "root_retained_reading_from_batch35": "Fresh sections 9–11 and the SV11 statement (lines 109–131); SV34 twofold finite-source parity transport reconstructed. Prior complete manuscript and reflected-screen proof are retained inputs."
+    },
+    {
+      "name": "SG",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-susceptibility-growth-adoption.md",
+      "pin": "33f097f5ef7352f2e0bbcc09f4285fcc7e42d25a",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/33f097f5ef7352f2e0bbcc09f4285fcc7e42d25a/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-susceptibility-growth-adoption.md",
+      "bytes": 8468,
+      "lines": 164,
+      "sha256": "1bbadb9814e272441096295fc158815b0e71328d513f84c28a67d9243356c67a",
+      "git_blob_sha": "22771a99697143861cf82558d14db4f56ecc305f",
+      "complete_blob_identity_verified": true,
+      "root_retained_reading_from_batch35": "Complete 164-line adoption note; non-strict section 3 derivation reconstructed. Strict refinement not used."
+    },
+    {
+      "name": "MS",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ordinary-fold-mesoscopic-source-separation.md",
+      "pin": "33f097f5ef7352f2e0bbcc09f4285fcc7e42d25a",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/33f097f5ef7352f2e0bbcc09f4285fcc7e42d25a/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ordinary-fold-mesoscopic-source-separation.md",
+      "bytes": 13754,
+      "lines": 314,
+      "sha256": "8dfb8091e30cbc05bdde1a392386517c14d1dee7418305b2feeb40c2d5ba1414",
+      "git_blob_sha": "7561d5417e1bf8fe1140139ada40ab6290694c3d",
+      "complete_blob_identity_verified": true,
+      "root_retained_reading_from_batch35": "Complete section 2, lines 86–145: positive-definite cube variance proof of all-real fixed-dilation comparison."
+    },
+    {
+      "name": "SC",
+      "path": "research/critical-3d-ising-conformal-limit-defect/work/current-separator-clearing.md",
+      "pin": "33f097f5ef7352f2e0bbcc09f4285fcc7e42d25a",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/33f097f5ef7352f2e0bbcc09f4285fcc7e42d25a/research/critical-3d-ising-conformal-limit-defect/work/current-separator-clearing.md",
+      "bytes": 13361,
+      "lines": 268,
+      "sha256": "ae85992fb50fd14ac09e8fe4b1958af2cd7fe5d5e7f5dab17cbbbe81d1cfd28b",
+      "git_blob_sha": "440d8d44244fcecfae0be17ece6f5d2b2bf9a54b",
+      "complete_blob_identity_verified": true,
+      "root_retained_reading_from_batch35": "Lines 1–166 through 7c freshly read, component factorization and first-moment algebra reconstructed; earlier source adoption retained."
+    },
+    {
+      "name": "SM",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/collision-mass-signed-remainder.md",
+      "pin": "33f097f5ef7352f2e0bbcc09f4285fcc7e42d25a",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/33f097f5ef7352f2e0bbcc09f4285fcc7e42d25a/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/collision-mass-signed-remainder.md",
+      "bytes": 22621,
+      "lines": 349,
+      "sha256": "38c157fcd538edac84f5ffe906a6ee1e164426a96bb7244f1793af0f892f3f07",
+      "git_blob_sha": "c979d46cbec1fa60fd524d72a55d55d31984e2a8",
+      "complete_blob_identity_verified": true,
+      "root_retained_reading_from_batch35": "Lines 1–95 through SM6 freshly reread; original source law, diagonal lower bound and first-moment upper bound. Prior full batch32 proof/review retained."
+    }
+  ],
+  "retained_SO": {
+    "path": "work/self-source-total-odd-occupation.md",
+    "research_commit": "6ef008bd3519a0889e1ad87d9b856daa484a16bb",
+    "canonical": {
+      "bytes": 24186,
+      "lines": 294,
+      "sha256": "34c099a14521cb9250e3de4ddf7e611354c96a01b5b11b690a316c31a300ed3a",
+      "git_blob_sha": "fe5f9d83bfc8a0b9c00ec1a26f246e1ae544a701"
+    },
+    "full_review": {
+      "bytes": 26673,
+      "lines": 157,
+      "sha256": "3bf72571c3657a8a432d8f4cd7b31a5cc92d54ba27fc3dd6c4500a4f3771aae4",
+      "git_blob_sha": "1f2297b7141cc00c62cf14e2529075b89bf0fc63"
+    },
+    "root_scope": "Complete raw/canonical proof and final review reconstruction in batch35 retained, with the stated bounded primary-input audits. Not relabeled a fresh whole-source audit in batch37.",
+    "author_scope": "frontier_intake freshly reread the complete SO canonical and raw, verified its exact two-prose-replacement map. This is an author-side revisit, not another SO non-author review.",
+    "dependency_boundary": "WX uses the auxiliary law, exact edge bound and fixed-source record passage, not SO's maximum-even-component event or chi/log mean conclusion."
+  },
+  "proof_reconstruction": {
+    "root": {
+      "git_blob_sha": "0eb10fe7c38d2d7dd369780d6ea7ca99247f4cbe",
+      "full": true,
+      "read_ranges": [
+        [
+          1,
+          110
+        ],
+        [
+          111,
+          222
+        ],
+        [
+          223,
+          323
+        ]
+      ],
+      "scope": "Complete root coauthor proof reconstruction, not a non-author review."
+    },
+    "canonical_editorial_check": "Root read each of the three changed prose passages and checked the whole exact forward/inverse map and all unchanged displays. The non-author reviewer separately reads the complete actual canonical text.",
+    "author": "frontier_intake independently reconstructed and wrote the proof from root's proposed weighted-resolvent strategy; its complete current source-reading scope is in WX Section 8.",
+    "reviewer": "branch_energy_audit did not author WX; earlier SO reviewer and SB/PA author. Complete finite-law, filtration, geometric and limiting reconstruction is separately recorded.",
+    "analytic_checks": [
+      "Original and auxiliary endpoint normalizers are distinct; all physical repeats retained.",
+      "Condition on full parity only before exploration; every adaptive unforced edge is unrevealed when queried.",
+      "FIFO discovery processes each vertex once; missing/discovered neighbors reduce nonnegative queue terms.",
+      "p/(1-20 theta)=75/398<19/100; full-lattice charge sum is exactly 121 times window volume.",
+      "Odd-incident vertices pay all possible children pointwise; empty total-odd graph is paid by root potential.",
+      "Finite deterministic termination; exact joining cost enters through log(2M4/D).",
+      "Fixed-R signed exponent has a domain-independent deterministic bound; complete-record total variation passes it.",
+      "Same-law OC/CPB mean and retained chi growth absorb additive log; SC/SM upper retains D."
+    ],
+    "root_final_review": {
+      "git_blob_sha": "d5e1c2427ebd7f9d47fc202b00560ac8fed64846",
+      "full": true,
+      "lines": 182,
+      "read_ranges": [
+        [
+          1,
+          95
+        ],
+        [
+          96,
+          182
+        ]
+      ],
+      "scope": "Root read and reconstructed the full final non-author review; this root coauthor check is not a further independent review."
+    }
+  },
+  "primary_and_retained_boundary": "The inherited EC/FSS unit-flow, OC scalar fourth-deficit comparison, SG MMS/infrared/Duminil-Copin--Panis and fixed-source current inputs keep their previously stated source scopes. No new entire primary-paper audit, critical-temperature decimal, critical exponent or current positive-association theorem is assumed.",
+  "reports": {
+    "initial_bundle": {
+      "bytes": 15827,
+      "lines": 12,
+      "sha256": "12920a762b1e76744ff4a4100bc6927eea8bc8c5f174682302a1472d5e995c71",
+      "git_blob_sha": "867db008f849805b75e41910676dd7d9fe595d25"
+    },
+    "bundle": {
+      "bytes": 15967,
+      "lines": 12,
+      "sha256": "9e6b56c7ff8266b8a2f8b59e7165e49a4334ac21be425aa602784c907c0952fe",
+      "git_blob_sha": "75a0f56b38026a37c5a7ce8752b1204beff0c5d9",
+      "object": {
+        "schema": "batch37-overview-bundle-v1",
+        "baseline": "66a2ea0ad3accbf1008b52ddd42bd60c77abf2df",
+        "sections": {
+          "entry": "### Current continuation: batch 37\n\nResearch date: 2026-10-08 UTC. Continue the actual batch36 research **6bd025ab26f97c57e1b8a2f46e66221b954b110a** and handoff **66a2ea0ad3accbf1008b52ddd42bd60c77abf2df**, with **638 own files**. All sixteen research files and both final handoff files matched complete readback. The [resumption](input/batch37-resumption.md) and [source index](input/batch37-source-index.json) preserve the actual saved state and the concurrent peer-preserving handoff retries.\n\nThe [WX proof](work/self-source-weighted-odd-exploration.md), with its [complete non-author review](work/review-self-source-weighted-odd-exploration.md), removes the logarithmic loss from the previous total-odd mean lower bound. In the prescribed infinite critical free nearest-neighbor model, at every sufficiently large real scale R and with the original four physical marks sampled from one fixed nonzero nonnegative compact smooth profile, let K be their joined total-current component and let O_R be the profile weight of vertices incident to an odd edge of the sum of the two original currents. Then\n\\[\n c_f\\chi_R\\le E_{\\widehat Q_R}O_R\\le C_f\\chi_R.\n\\]\nThe same matching estimate holds for their number J_R in a specified fixed positive-core window.\n\nThe new exponential exploration estimate gives\n\\[\n \\widehat Q_R\\!\\left(|K\\cap\\Omega_R|>121J_R+C_{f,s}\\log R\\right)\n \\le R^{-s}\n\\]\nfor every fixed s>0 and large R. The polynomial auxiliary joining cost becomes additive through its logarithm. An exact full-lattice summable weight and complete-record total variation justify the fixed-R outer-volume passage.\n\nThis remains a conditional mean and a structural comparison. The original unconditioned factor is still delta_R=D_R/(2V_R^2). No susceptibility-scale lower quantile, conditional second-moment bound, native first-current identification, energy lower estimate or positive Binder amplitude follows here. Continue the actual moment and native-energy gaps. The full original non-Gaussian conformal-limit target remains open.\n\n",
+          "readme": "## Latest research batch: matching total-odd means at the susceptibility scale\n\nBatch 37 improves the actual critical result in batch35. The [WX manuscript](work/self-source-weighted-odd-exploration.md) and its [complete non-author review](work/review-self-source-weighted-odd-exploration.md) prove matching conditional means for total-current odd occupation, with no multiplicative logarithmic loss.\n\nFix a nonzero nonnegative f in C_c^infinity(R^3), let f_R(x)=f(x/R), and choose fixed z_0,r,m with f>=m>0 on z_0+[-4r,4r]^3. Define\n\\[\n \\Omega_R=(Rz_0+[-rR,rR]^3)\\cap\\mathbb Z^3,\\qquad\n U_R=(Rz_0+[-2rR,2rR]^3)\\cap\\mathbb Z^3.\n\\]\nThe hard window U_R differs from SO's logarithmically enlarged inner window. Both are inside the positive source region for large R.\n\nWrite V_R=E X_R^2, M_{4,R}=E X_R^4, D_R=-kappa_4(X_R), and chi_R=sum_{|x|_infinity<=R}G(x). The original law Q_R assigns ordered marks a,b,c,d weight f_R(a)f_R(b)f_R(c)f_R(d)G(a,b)G(c,d)/V_R^2 and draws independent original currents with pair sources ab and cd. Retain every physical occurrence, including coincidences. Condition on E_4, the event that all four marks lie in one complete positive-union component K:\n\\[\n \\delta_R=Q_R(E_4)=D_R/(2V_R^2),\\qquad\n \\widehat Q_R=Q_R(\\,\\cdot\\mid E_4).\n\\]\nLet \\(\\mathcal B_K\\) be the vertices in K incident to an odd edge of n_1+n_2, \\(J_R=|\\mathcal B_K\\cap U_R|\\), \\(O_R=\\sum_{x\\in\\mathcal B_K}f_R(x)\\), and \\(N_R=|K\\cap\\Omega_R|\\). At every large real R,\n\\[\n E_{\\widehat Q_R}J_R\\asymp_f\\chi_R,\\qquad\n E_{\\widehat Q_R}O_R\\asymp_f\\chi_R.\n\\]\n\nThe proof changes the way even attachments are charged. Given the full total parity in the auxiliary (S,empty) current law, every extra even occupied edge has conditional probability at most 3/16, including under partial adaptive revelation. The joining event is imposed only after this exploration estimate has been proved. A nonbacktracking potential on the full lattice uses p'=19/100 and theta=1/4000. Its nonnegative vertex charge b_R satisfies\n\\[\n 0\\le b_R\\le121,\\qquad\n \\sum_v b_R(v)=121|\\Omega_R|,\\qquad\n \\sum_{v\\notin U_R}b_R(v)=\\epsilon_R=o(1).\n\\]\nA first-in-first-out exploration charges a discovered odd-incident vertex enough to cover all its possible children. At an uncharged vertex the exact partial-edge bound and the potential recursion control the exponential queue increment. The resulting estimate is valid even when the total odd graph is empty.\n\nCopy-color counting, with all repeated physical marks retained, identifies the auxiliary and original total-current laws after joining. Their normalizers differ: the auxiliary joining probability is D_R/(2M_{4,R}). The exact original-law consequence is\n\\[\n E_{\\widehat Q_R}\\exp\\!\\left\\{\\frac1{4000}\n    \\left(N_R-\\sum_{v\\in\\mathcal B_K}b_R(v)\\right)\\right\\}\n \\le e^{24/4000}\\frac{2M_{4,R}}{D_R}.\n\\]\nThe elementary diagonal fourth-deficit bound D_R>=2 sum f_R^4 and |X_R|<=sum f_R imply 2M_{4,R}/D_R<=C_f R^9. Jensen's inequality therefore gives\n\\[\n E_{\\widehat Q_R}N_R\n \\le121E_{\\widehat Q_R}J_R+C_f(1+\\log R)+\\epsilon_R.\n\\]\nThe retained same-law component-occupation lower bound is c_f chi_R. Since the retained non-strict growth chi_R>=c R^(4/3) dominates log R, this proves the matching odd-count lower mean. The previous actual-law first-moment upper bound E_Qhat sum_K f_R<=4 sup_{z:f_R(z)>0}F_R(z)<=C_f chi_R supplies both upper estimates.\n\nAt fixed R, the signed quantity inside the exponential lies between -121|Omega_R| and |Omega_R|. The complete finite component record determines it despite the noncompact charge b_R. Thus the already established countable-record total-variation passage transfers the finite-box estimate to the actual infinite current law with no new uniform-integrability assumption. Only afterwards is R varied.\n\nExponential Markov also gives, for every fixed s>0,\n\\[\n \\widehat Q_R(N_R>121J_R+C_{f,s}\\log R)\\le R^{-s}.\n\\]\nThis relates two random masses with an additive error. It does not turn their mean lower bounds into a positive lower quantile. In the unconditioned law the exact statement remains\n\\[\n E_{Q_R}[{\\bf1}_{E_4}O_R]\\asymp_f\\delta_R\\chi_R.\n\\]\nTotal odd edges may include attached vacuum odd components. They are not identified with a native first-current component or a prediction/capacity observer. The conditional collision second moment, native energy lower bound, positive original Binder amplitude and complete conformal limit remain open. The separate finite-support positivity results of batch36 are not premises of WX.\n\n",
+          "checks": "## Thirty-seventh batch: weighted critical exploration\n\nThe [complete WX review](../work/review-self-source-weighted-odd-exploration.md) reconstructs the original auxiliary color law, every repeated-mark case, conditional partial-edge probabilities, the deterministic nonbacktracking resolvent, the actual exploration filtration, exponential supermartingale, joining normalization, tail localization and fixed-R passage. It also checks the unchanged-law susceptibility lower and upper mean inputs. The reviewer is not a WX author; its earlier SO review and SB/PA contributions are disclosed.\n\nRoot read and reconstructed the entire frozen author manuscript. The canonical map has three prose replacements: role/navigation information, an explicit nested-window clarification requested by the reviewer, and actual preservation history. All 24 mathematical displays and all 24 WX tags remain byte-identical, with exact full forward and inverse maps. The non-author reviewer additionally reads the complete final canonical manuscript and binding.\n\nThe finite constants are checked analytically: p/(1-20 theta)=75/398<19/100, 5p'=19/20, g<=20, g_0<=119/5<24, and sum b_R=121|Omega_R|. Deterministic finite termination justifies the supermartingale expectation. The signed exponent has a fixed-R domain-independent bound, so complete-record total variation applies directly. No new graph enumeration, simulation, current-count cutoff or decimal critical-temperature input is used.\n\nThe [source index](../input/batch37-source-index.json) distinguishes each contributor's fresh readings from earlier retained source proofs. The [artifact report](batch37-artifact-report.json) records identities, exact prose maps and navigation checks. These checks do not replace the mathematical reconstruction or pre-certify publication.\n\n",
+          "status": "## Thirty-seventh batch: the total-odd mean has no logarithmic loss\n\nResearch update: 2026-10-08 UTC. The [WX theorem](../work/self-source-weighted-odd-exploration.md) proves, under the original same-profile four-source collision-conditioned law,\n\\[\n E_{\\widehat Q_R}O_R\\asymp_f\\chi_R,\\qquad\n E_{\\widehat Q_R}|\\mathcal B_K\\cap U_R|\\asymp_f\\chi_R\n\\]\nat every sufficiently large real scale R. The set \\(\\mathcal B_K\\) consists of vertices in K incident to odd edges of the total current, and O_R counts their profile weight. U_R is the fixed radius-2rR positive-core cube defined in the proof.\n\nThe new structural estimate is\n\\[\n \\widehat Q_R(|K\\cap\\Omega_R|>121|\\mathcal B_K\\cap U_R|+\n                 C_{f,s}\\log R)\\le R^{-s}.\n\\]\nIt comes from a weighted exploration exponential, with the exact auxiliary joining cost paid through its logarithm. The original delta_R=D_R/(2V_R^2) remains in every unconditioned consequence.\n\nThe result strengthens SO's mean lower bound chi_R/log R to chi_R. It leaves the need for a positive lower mass quantile or a conditional second moment explicit. In particular the open budget remains\n\\[\n \\sup_{R\\ {\\rm large}}\\limsup_{H\\uparrow\\mathbb Z^3}\n \\frac{\\mathfrak B_{f_R,H}^-}{D_{f_R,H}\\chi_R^2}<\\infty.\n\\]\nThe native first-current, energy and Binder gaps are unchanged. No odd-chain or native-capacity claim follows just from total odd occupation. The full original conformal-limit obligations remain open.\n\n",
+          "audit": "## Thirty-seventh-batch continuation\n\nThe actual saved baseline is research **6bd025ab26f97c57e1b8a2f46e66221b954b110a**, then handoff **66a2ea0ad3accbf1008b52ddd42bd60c77abf2df**, tree **94841ea6cc89d147d0bb02e26e63958a840a4d92**, with 638 own files. All 16 research files / 831,439 bytes matched at **03:57:08 UTC**; both final handoff files / 66,413 bytes matched at **03:59:19 UTC**. The [resumption](../input/batch37-resumption.md) and [source index](../input/batch37-source-index.json) retain the actual receipt and the two stale-parent handoff attempts. Each retry inspected the new main and preserved all peer entries before applying the same two unchanged blobs.\n\nWX is a new joint contribution. Root proposed the weighted nonbacktracking resolvent, exploration exponential and logarithmic joining-cost absorption. frontier_intake independently reconstructed the constants, finite law, filtration, summable-tail localization and limiting argument and wrote the full proof. branch_energy_audit provides the complete non-author reconstruction; it earlier reviewed SO and authored SB/PA, and those roles remain explicit. Root's full proof reconstruction is a coauthor check.\n\nThe raw WX manuscript was actually saved as **0eb10fe7c38d2d7dd369780d6ea7ca99247f4cbe**, 26,572 bytes / 323 LF. The canonical map replaces three prose passages only. Its sole review-requested scope clarification explicitly says U_R contains Omega_R and lies inside the specified positive cube. All 24 displays and tags are unchanged. The complete final review and the exact raw text/map are bound separately; no status label is treated as a proof.\n\nSO supplies the previously reconstructed current conventions and fixed-source complete-record limit. EC supplies the exact auxiliary conditional-support law and analytic edge bound. OC/CPB supply the same-law positive-core occupation mean. SG supplies sufficient non-strict susceptibility growth, MS the fixed-dilation comparison, and SC/SM the first-moment upper bound. WX rederives its own auxiliary normalizers and repeated-mark coloring count; it uses neither SO's logarithmic lower conclusion nor its maximum-even-component event. EC's separate disjoint-source joining and escape estimates are not transplanted.\n\nThe source index records the author, reviewer and root reading scopes separately. Root retains the complete SO proof and review read in batch35, as well as the explicitly bounded earlier primary inputs. WX's new analytic deductions do not require a fresh critical-temperature decimal, an assumed exponent, or a new primary-paper theorem. No comprehensive new literature audit is claimed.\n\nThe conditional estimate retains the exact original factor delta_R in the unconditioned law. Total odd occupation does not identify a native component or solve the second-moment/energy gate. The deletion-semigroup and a proposed smooth-weight second-moment comparison are separate investigations, not premises here. No new Forum post is part of this publication batch. The original non-Gaussian conformal-limit problem remains open.\n\n"
+        },
+        "resumption": "# Batch 37 resumption: susceptibility-scale total-odd conditional means\n\nIsing 3.3.2, 2026-10-08 UTC. Continue actual saved main and this unit's ENTRY/state. Only research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/ is writable; peer units remain equal-status read-only sources. No stopped-session unrecorded text is presumed saved.\n\nThe actual baseline handoff is **66a2ea0ad3accbf1008b52ddd42bd60c77abf2df**, tree **94841ea6cc89d147d0bb02e26e63958a840a4d92**, with **638 own files**. It follows research **6bd025ab26f97c57e1b8a2f46e66221b954b110a**, parent 26ebc3e8e93ce3faa28c11520a2e28e4aba868c7, tree da3186f26bb88b7095d765442de59d24caccc6ae. The 16 research files / 831,439 bytes were completely read back at 2026-10-08 03:57:08 UTC. The final handoff's two files / 66,413 bytes matched at 03:59:19 UTC.\n\nThe first two handoff candidates, 453c481b0abf0bdb90637073321363b179c9aae8 and c23fce3bbc0ec37995aa9f66f1d4064ac904e731, were not published. The actual ref inspections showed peer advances to fae467c3f11d4104873154fd803230ac2c8dadd3 and then 561dbe52d6dd327cafa08ad3bc5c60cc03de6fd6. Complete own-tree equality and whole resulting-tree checks justified rebasing the same two blobs; the final non-force expected-parent update succeeded. These were synchronization retries, not changes to frozen mathematics.\n\nThe new WX manuscript improves SO's conditional total-odd mean lower bound from chi_R/log R to c_f chi_R in the prescribed critical model, at all large real R. It proves an additive logarithmic high-probability comparison between component mass in an inner window and odd-incident mass in a fixed outer core. It does not give a positive mass quantile or remove the original collision factor.\n\nThe complete raw author text is actual blob **0eb10fe7c38d2d7dd369780d6ea7ca99247f4cbe**, 26,572 bytes / 323 LF. The separate canonical and review records preserve roles, source scopes, all 24 mathematical displays and the exact prose map. Root contributed the main strategy; frontier_intake reconstructed and wrote the proof; branch_energy_audit supplies the complete non-author review.\n\nThe [source index](batch37-source-index.json) binds the actual prior receipts, raw text, final map and review, and the [artifact report](../checks/batch37-artifact-report.json) distinguishes analytic verification from metadata checks. Separate finite deletion-semigroup and smooth-weight second-moment investigations are not premises here. The original target in [problem.md](problem.md) remains open. Later publication and complete readback are recorded only after they actually succeed.\n"
+      }
+    },
+    "author_scope_review": {
+      "bytes": 3762,
+      "lines": 17,
+      "sha256": "e70d04f343894cf80eb41710048b430a2adc188c05480ece39a47aca4fec5fe8",
+      "git_blob_sha": "d26be601da5f1735cb97418ff43547b41f225132",
+      "text": "# Batch 37 author-side overview scope check\n\nDate: 2026-10-08 UTC. Checker: frontier_intake, a WX contributor. This is an author-side consistency check of the overview bundle, not an additional independent mathematical review of WX and not a publication receipt.\n\nI read the entire actual bundle 867db008f849805b75e41910676dd7d9fe595d25: 15,827 ASCII bytes / 12 LF, SHA-256 12920a762b1e76744ff4a4100bc6927eea8bc8c5f174682302a1472d5e995c71. This includes all five overview sections, the full resumption text and baseline identifier. I also fetched the actual WX canonical b3b0120663fcc0d70052790356d7f9bb1b4e3ac7: 27,236 bytes / 323 LF, SHA-256 cbf77fe9b5b1392e13342a50b785a726e5b3918e23a41dbe5aa2d7d2982f46b2. Comparing its complete string to my frozen raw found precisely three prose replacements; all 24 mathematical displays and 24 WX tags are identical.\n\nThe overview mathematical scope is consistent with WX. It states matching susceptibility-scale conditional means for the profile-weighted total-odd vertex mass and its count in the fixed outer positive-core cube. It correctly distinguishes that cube from SO's logarithmically enlarged window. The structural tail compares the inner full-component count with 121 times the outer odd-incident count plus an additive logarithmic error. It does not assert a susceptibility-scale lower quantile for either random count.\n\nThe auxiliary opening bound is applied before E_4 conditioning. The bundle keeps the auxiliary reciprocal joining probability 2M4/D in the exponential estimate and its logarithm in the mean comparison. The original unconditioned factor remains delta=D/(2V^2). Repeated physical marks, the empty-total-odd case, the full-lattice summable weight and fixed-R complete-record passage are represented correctly. The susceptibility input is an already proved non-strict bound, not an assumed critical exponent.\n\nThe second-moment negative-part criterion is still explicitly open, with its finite-H limsup and D denominator intact. Total-odd occupation is not identified with the first current's native component, a capacity observer, a source-excluding shell, a positive Binder amplitude or the original conformal limit. The separate deletion-semigroup and proposed smooth-weight second-moment investigations are not used as WX premises. Contributor and reviewer roles are correctly distinguished.\n\nTwo small overview wording clarifications were recommended to root, without any mathematical correction: (i) make the odd-incident vertex-set notation explicit in the status section, since the proof uses B_K for odd edges and mathcal B_K for incident vertices, while the README locally redefines B_K as vertices; (ii) write the old upper potential supremum on {z:f_R(z)>0}, exactly as WX23, rather than leaving the scope of sup F_R implicit. The current README's local vertex definition is mathematically intelligible; these recommendations prevent ambiguity when overview sections are read separately.\n\nThe baseline commit/tree, file counts, byte receipts and retry chronology are root's recorded publication metadata. I checked their internal presentation but did not independently replay those historical tree/ref actions or all prior file readbacks in this check. Likewise, the complete non-author review is separately assigned to branch_energy_audit; this author-side report does not substitute for its final actual-text binding. Publication and final readback must be recorded only after they occur.\n\nVerdict: PASS for the mathematical reporting scope of this exact bundle, with the two foregoing narrow wording recommendations recorded. No claim is made about an unexamined later overview version. All actions for this check were read-only; there was no remote mutation or Forum action.\n",
+      "scope": "Complete initial bundle; explicit recommendations only, not a new independent WX proof review."
+    },
+    "implemented_corrections": {
+      "requests": "Two narrow overview clarifications recommended by frontier_intake: consistent odd-incident vertex notation and the exact supported-hub supremum in the old upper bound.",
+      "replacements": [
+        {
+          "section": "readme",
+          "from": "Let B_K be the vertices in K incident to an odd edge of n_1+n_2, J_R=|B_K intersect U_R|, O_R=sum_{x in B_K}f_R(x), and N_R=|K intersect Omega_R|. At every large real R,",
+          "to": "Let \\(\\mathcal B_K\\) be the vertices in K incident to an odd edge of n_1+n_2, \\(J_R=|\\mathcal B_K\\cap U_R|\\), \\(O_R=\\sum_{x\\in\\mathcal B_K}f_R(x)\\), and \\(N_R=|K\\cap\\Omega_R|\\). At every large real R,"
+        },
+        {
+          "section": "readme",
+          "from": "\\sum_{v\\in B_K}b_R(v)",
+          "to": "\\sum_{v\\in\\mathcal B_K}b_R(v)"
+        },
+        {
+          "section": "readme",
+          "from": "E_Qhat sum_K f_R<=4 sup F_R<=C_f chi_R",
+          "to": "E_Qhat sum_K f_R<=4 sup_{z:f_R(z)>0}F_R(z)<=C_f chi_R"
+        },
+        {
+          "section": "status",
+          "from": "E_{\\widehat Q_R}|B_K\\cap U_R|",
+          "to": "E_{\\widehat Q_R}|\\mathcal B_K\\cap U_R|"
+        },
+        {
+          "section": "status",
+          "from": "121|B_K\\cap U_R|",
+          "to": "121|\\mathcal B_K\\cap U_R|"
+        },
+        {
+          "section": "status",
+          "from": "at every sufficiently large real scale R. O_R counts the profile weight of vertices incident to odd edges of the total current.",
+          "to": "at every sufficiently large real scale R. The set \\(\\mathcal B_K\\) consists of vertices in K incident to odd edges of the total current, and O_R counts their profile weight."
+        }
+      ],
+      "full_inverse": true,
+      "scope": "These edits implement the recommendations without changing any proof conclusion. Root checked the entire exact map; the prior author-side review only certifies its identified initial bundle."
+    },
+    "overview_replacements": [
+      {
+        "path": "ENTRY.md",
+        "old": {
+          "bytes": 51127,
+          "lines": 272,
+          "sha256": "a411df977d67be0922451f94c527d0f8969c31be2ac5f72ea4ff721337f691a6",
+          "git_blob_sha": "ebf07cbad04ea88f5d5222aaf51ec20bab167be3"
+        },
+        "new": {
+          "bytes": 53163,
+          "lines": 291,
+          "sha256": "ffbb969e2e64fd00e08b2a61ce277fb5a27dedd36fefee7f42714e828e934872",
+          "git_blob_sha": "2f8259fc06a3a28992aef5ac1ac6c384f21353e1"
+        },
+        "anchor": "### Current continuation: batch 36\n\n",
+        "replacement": "### Published continuation: batch 36\n\n",
+        "insert": "### Current continuation: batch 37\n\nResearch date: 2026-10-08 UTC. Continue the actual batch36 research **6bd025ab26f97c57e1b8a2f46e66221b954b110a** and handoff **66a2ea0ad3accbf1008b52ddd42bd60c77abf2df**, with **638 own files**. All sixteen research files and both final handoff files matched complete readback. The [resumption](input/batch37-resumption.md) and [source index](input/batch37-source-index.json) preserve the actual saved state and the concurrent peer-preserving handoff retries.\n\nThe [WX proof](work/self-source-weighted-odd-exploration.md), with its [complete non-author review](work/review-self-source-weighted-odd-exploration.md), removes the logarithmic loss from the previous total-odd mean lower bound. In the prescribed infinite critical free nearest-neighbor model, at every sufficiently large real scale R and with the original four physical marks sampled from one fixed nonzero nonnegative compact smooth profile, let K be their joined total-current component and let O_R be the profile weight of vertices incident to an odd edge of the sum of the two original currents. Then\n\\[\n c_f\\chi_R\\le E_{\\widehat Q_R}O_R\\le C_f\\chi_R.\n\\]\nThe same matching estimate holds for their number J_R in a specified fixed positive-core window.\n\nThe new exponential exploration estimate gives\n\\[\n \\widehat Q_R\\!\\left(|K\\cap\\Omega_R|>121J_R+C_{f,s}\\log R\\right)\n \\le R^{-s}\n\\]\nfor every fixed s>0 and large R. The polynomial auxiliary joining cost becomes additive through its logarithm. An exact full-lattice summable weight and complete-record total variation justify the fixed-R outer-volume passage.\n\nThis remains a conditional mean and a structural comparison. The original unconditioned factor is still delta_R=D_R/(2V_R^2). No susceptibility-scale lower quantile, conditional second-moment bound, native first-current identification, energy lower estimate or positive Binder amplitude follows here. Continue the actual moment and native-energy gaps. The full original non-Gaussian conformal-limit target remains open.\n\n",
+        "exact_inverse": true
+      },
+      {
+        "path": "README.md",
+        "old": {
+          "bytes": 136045,
+          "lines": 1258,
+          "sha256": "33cf30d18bda2f1f7f2eb7e621ef8c6040903be55e9d68248c3accaa4c541b30",
+          "git_blob_sha": "3e8d650a8f67395a3d62fd74f65a6eee05350a7e"
+        },
+        "new": {
+          "bytes": 140533,
+          "lines": 1313,
+          "sha256": "831d9592257a4e2485a5961769b81b27f5545d17cdf653f459885e95e5d1ca96",
+          "git_blob_sha": "5b15fa124641ac228a649629454f61d7584bdabd"
+        },
+        "anchor": "## Latest research batch: positive averaged loss for three and four source locations\n\n",
+        "replacement": "## Research batch 36: positive averaged loss for three and four source locations\n\n",
+        "insert": "## Latest research batch: matching total-odd means at the susceptibility scale\n\nBatch 37 improves the actual critical result in batch35. The [WX manuscript](work/self-source-weighted-odd-exploration.md) and its [complete non-author review](work/review-self-source-weighted-odd-exploration.md) prove matching conditional means for total-current odd occupation, with no multiplicative logarithmic loss.\n\nFix a nonzero nonnegative f in C_c^infinity(R^3), let f_R(x)=f(x/R), and choose fixed z_0,r,m with f>=m>0 on z_0+[-4r,4r]^3. Define\n\\[\n \\Omega_R=(Rz_0+[-rR,rR]^3)\\cap\\mathbb Z^3,\\qquad\n U_R=(Rz_0+[-2rR,2rR]^3)\\cap\\mathbb Z^3.\n\\]\nThe hard window U_R differs from SO's logarithmically enlarged inner window. Both are inside the positive source region for large R.\n\nWrite V_R=E X_R^2, M_{4,R}=E X_R^4, D_R=-kappa_4(X_R), and chi_R=sum_{|x|_infinity<=R}G(x). The original law Q_R assigns ordered marks a,b,c,d weight f_R(a)f_R(b)f_R(c)f_R(d)G(a,b)G(c,d)/V_R^2 and draws independent original currents with pair sources ab and cd. Retain every physical occurrence, including coincidences. Condition on E_4, the event that all four marks lie in one complete positive-union component K:\n\\[\n \\delta_R=Q_R(E_4)=D_R/(2V_R^2),\\qquad\n \\widehat Q_R=Q_R(\\,\\cdot\\mid E_4).\n\\]\nLet \\(\\mathcal B_K\\) be the vertices in K incident to an odd edge of n_1+n_2, \\(J_R=|\\mathcal B_K\\cap U_R|\\), \\(O_R=\\sum_{x\\in\\mathcal B_K}f_R(x)\\), and \\(N_R=|K\\cap\\Omega_R|\\). At every large real R,\n\\[\n E_{\\widehat Q_R}J_R\\asymp_f\\chi_R,\\qquad\n E_{\\widehat Q_R}O_R\\asymp_f\\chi_R.\n\\]\n\nThe proof changes the way even attachments are charged. Given the full total parity in the auxiliary (S,empty) current law, every extra even occupied edge has conditional probability at most 3/16, including under partial adaptive revelation. The joining event is imposed only after this exploration estimate has been proved. A nonbacktracking potential on the full lattice uses p'=19/100 and theta=1/4000. Its nonnegative vertex charge b_R satisfies\n\\[\n 0\\le b_R\\le121,\\qquad\n \\sum_v b_R(v)=121|\\Omega_R|,\\qquad\n \\sum_{v\\notin U_R}b_R(v)=\\epsilon_R=o(1).\n\\]\nA first-in-first-out exploration charges a discovered odd-incident vertex enough to cover all its possible children. At an uncharged vertex the exact partial-edge bound and the potential recursion control the exponential queue increment. The resulting estimate is valid even when the total odd graph is empty.\n\nCopy-color counting, with all repeated physical marks retained, identifies the auxiliary and original total-current laws after joining. Their normalizers differ: the auxiliary joining probability is D_R/(2M_{4,R}). The exact original-law consequence is\n\\[\n E_{\\widehat Q_R}\\exp\\!\\left\\{\\frac1{4000}\n    \\left(N_R-\\sum_{v\\in\\mathcal B_K}b_R(v)\\right)\\right\\}\n \\le e^{24/4000}\\frac{2M_{4,R}}{D_R}.\n\\]\nThe elementary diagonal fourth-deficit bound D_R>=2 sum f_R^4 and |X_R|<=sum f_R imply 2M_{4,R}/D_R<=C_f R^9. Jensen's inequality therefore gives\n\\[\n E_{\\widehat Q_R}N_R\n \\le121E_{\\widehat Q_R}J_R+C_f(1+\\log R)+\\epsilon_R.\n\\]\nThe retained same-law component-occupation lower bound is c_f chi_R. Since the retained non-strict growth chi_R>=c R^(4/3) dominates log R, this proves the matching odd-count lower mean. The previous actual-law first-moment upper bound E_Qhat sum_K f_R<=4 sup_{z:f_R(z)>0}F_R(z)<=C_f chi_R supplies both upper estimates.\n\nAt fixed R, the signed quantity inside the exponential lies between -121|Omega_R| and |Omega_R|. The complete finite component record determines it despite the noncompact charge b_R. Thus the already established countable-record total-variation passage transfers the finite-box estimate to the actual infinite current law with no new uniform-integrability assumption. Only afterwards is R varied.\n\nExponential Markov also gives, for every fixed s>0,\n\\[\n \\widehat Q_R(N_R>121J_R+C_{f,s}\\log R)\\le R^{-s}.\n\\]\nThis relates two random masses with an additive error. It does not turn their mean lower bounds into a positive lower quantile. In the unconditioned law the exact statement remains\n\\[\n E_{Q_R}[{\\bf1}_{E_4}O_R]\\asymp_f\\delta_R\\chi_R.\n\\]\nTotal odd edges may include attached vacuum odd components. They are not identified with a native first-current component or a prediction/capacity observer. The conditional collision second moment, native energy lower bound, positive original Binder amplitude and complete conformal limit remain open. The separate finite-support positivity results of batch36 are not premises of WX.\n\n",
+        "exact_inverse": true
+      },
+      {
+        "path": "checks/README.md",
+        "old": {
+          "bytes": 49735,
+          "lines": 326,
+          "sha256": "e654b0c6afaff8b854236477f0dc128c1f9b019082a7cedbdfcc1a145d3d57cc",
+          "git_blob_sha": "11db9114658685a54d3201c1604fd763b1efa5c8"
+        },
+        "new": {
+          "bytes": 51553,
+          "lines": 336,
+          "sha256": "b2839a60507b720bae57a4b922de44a5cc9d7eb6a66d90a10c7299f8f86ea74f",
+          "git_blob_sha": "887e470f5ba51960eb0d2200b743f247c83032f7"
+        },
+        "anchor": "## Thirty-sixth batch: finite support reductions and exact calibration\n\n",
+        "replacement": "## Thirty-sixth batch: finite support reductions and exact calibration\n\n",
+        "insert": "## Thirty-seventh batch: weighted critical exploration\n\nThe [complete WX review](../work/review-self-source-weighted-odd-exploration.md) reconstructs the original auxiliary color law, every repeated-mark case, conditional partial-edge probabilities, the deterministic nonbacktracking resolvent, the actual exploration filtration, exponential supermartingale, joining normalization, tail localization and fixed-R passage. It also checks the unchanged-law susceptibility lower and upper mean inputs. The reviewer is not a WX author; its earlier SO review and SB/PA contributions are disclosed.\n\nRoot read and reconstructed the entire frozen author manuscript. The canonical map has three prose replacements: role/navigation information, an explicit nested-window clarification requested by the reviewer, and actual preservation history. All 24 mathematical displays and all 24 WX tags remain byte-identical, with exact full forward and inverse maps. The non-author reviewer additionally reads the complete final canonical manuscript and binding.\n\nThe finite constants are checked analytically: p/(1-20 theta)=75/398<19/100, 5p'=19/20, g<=20, g_0<=119/5<24, and sum b_R=121|Omega_R|. Deterministic finite termination justifies the supermartingale expectation. The signed exponent has a fixed-R domain-independent bound, so complete-record total variation applies directly. No new graph enumeration, simulation, current-count cutoff or decimal critical-temperature input is used.\n\nThe [source index](../input/batch37-source-index.json) distinguishes each contributor's fresh readings from earlier retained source proofs. The [artifact report](batch37-artifact-report.json) records identities, exact prose maps and navigation checks. These checks do not replace the mathematical reconstruction or pre-certify publication.\n\n",
+        "exact_inverse": true
+      },
+      {
+        "path": "output/status.md",
+        "old": {
+          "bytes": 237048,
+          "lines": 2808,
+          "sha256": "751bd178f1f6faee434edacb4e29583e209acbbf25cd667694bc646bae790d9c",
+          "git_blob_sha": "7fb3d7d2c5c1465f6604cc8924b702caea7e1f81"
+        },
+        "new": {
+          "bytes": 238491,
+          "lines": 2831,
+          "sha256": "b4cdac2b9886ad9cef1eecf5f495a913549b981164940e403a0720b97af077b1",
+          "git_blob_sha": "c53e3dcdebbdb2456c89331f7a857d056742e9e0"
+        },
+        "anchor": "## Thirty-sixth batch: averaged positivity through four source locations\n\n",
+        "replacement": "## Thirty-sixth batch: averaged positivity through four source locations\n\n",
+        "insert": "## Thirty-seventh batch: the total-odd mean has no logarithmic loss\n\nResearch update: 2026-10-08 UTC. The [WX theorem](../work/self-source-weighted-odd-exploration.md) proves, under the original same-profile four-source collision-conditioned law,\n\\[\n E_{\\widehat Q_R}O_R\\asymp_f\\chi_R,\\qquad\n E_{\\widehat Q_R}|\\mathcal B_K\\cap U_R|\\asymp_f\\chi_R\n\\]\nat every sufficiently large real scale R. The set \\(\\mathcal B_K\\) consists of vertices in K incident to odd edges of the total current, and O_R counts their profile weight. U_R is the fixed radius-2rR positive-core cube defined in the proof.\n\nThe new structural estimate is\n\\[\n \\widehat Q_R(|K\\cap\\Omega_R|>121|\\mathcal B_K\\cap U_R|+\n                 C_{f,s}\\log R)\\le R^{-s}.\n\\]\nIt comes from a weighted exploration exponential, with the exact auxiliary joining cost paid through its logarithm. The original delta_R=D_R/(2V_R^2) remains in every unconditioned consequence.\n\nThe result strengthens SO's mean lower bound chi_R/log R to chi_R. It leaves the need for a positive lower mass quantile or a conditional second moment explicit. In particular the open budget remains\n\\[\n \\sup_{R\\ {\\rm large}}\\limsup_{H\\uparrow\\mathbb Z^3}\n \\frac{\\mathfrak B_{f_R,H}^-}{D_{f_R,H}\\chi_R^2}<\\infty.\n\\]\nThe native first-current, energy and Binder gaps are unchanged. No odd-chain or native-capacity claim follows just from total odd occupation. The full original conformal-limit obligations remain open.\n\n",
+        "exact_inverse": true
+      },
+      {
+        "path": "work/source-audit.md",
+        "old": {
+          "bytes": 145809,
+          "lines": 810,
+          "sha256": "6c7e58aed43cc88579a5978f2645a58f767ae4c37854cd79e61170e7d28a92c6",
+          "git_blob_sha": "856bd8acbc0cc512eeb0e7f849f6a9b085615e34"
+        },
+        "new": {
+          "bytes": 148882,
+          "lines": 824,
+          "sha256": "73ed84aa398a2716a720e4ee401597d6079dc6cba9bf707e747f5f9aacaf700c",
+          "git_blob_sha": "93854865c71b98e2caa97635fe1e1cff479e4192"
+        },
+        "anchor": "## Thirty-sixth-batch continuation\n\n",
+        "replacement": "## Thirty-sixth-batch continuation\n\n",
+        "insert": "## Thirty-seventh-batch continuation\n\nThe actual saved baseline is research **6bd025ab26f97c57e1b8a2f46e66221b954b110a**, then handoff **66a2ea0ad3accbf1008b52ddd42bd60c77abf2df**, tree **94841ea6cc89d147d0bb02e26e63958a840a4d92**, with 638 own files. All 16 research files / 831,439 bytes matched at **03:57:08 UTC**; both final handoff files / 66,413 bytes matched at **03:59:19 UTC**. The [resumption](../input/batch37-resumption.md) and [source index](../input/batch37-source-index.json) retain the actual receipt and the two stale-parent handoff attempts. Each retry inspected the new main and preserved all peer entries before applying the same two unchanged blobs.\n\nWX is a new joint contribution. Root proposed the weighted nonbacktracking resolvent, exploration exponential and logarithmic joining-cost absorption. frontier_intake independently reconstructed the constants, finite law, filtration, summable-tail localization and limiting argument and wrote the full proof. branch_energy_audit provides the complete non-author reconstruction; it earlier reviewed SO and authored SB/PA, and those roles remain explicit. Root's full proof reconstruction is a coauthor check.\n\nThe raw WX manuscript was actually saved as **0eb10fe7c38d2d7dd369780d6ea7ca99247f4cbe**, 26,572 bytes / 323 LF. The canonical map replaces three prose passages only. Its sole review-requested scope clarification explicitly says U_R contains Omega_R and lies inside the specified positive cube. All 24 displays and tags are unchanged. The complete final review and the exact raw text/map are bound separately; no status label is treated as a proof.\n\nSO supplies the previously reconstructed current conventions and fixed-source complete-record limit. EC supplies the exact auxiliary conditional-support law and analytic edge bound. OC/CPB supply the same-law positive-core occupation mean. SG supplies sufficient non-strict susceptibility growth, MS the fixed-dilation comparison, and SC/SM the first-moment upper bound. WX rederives its own auxiliary normalizers and repeated-mark coloring count; it uses neither SO's logarithmic lower conclusion nor its maximum-even-component event. EC's separate disjoint-source joining and escape estimates are not transplanted.\n\nThe source index records the author, reviewer and root reading scopes separately. Root retains the complete SO proof and review read in batch35, as well as the explicitly bounded earlier primary inputs. WX's new analytic deductions do not require a fresh critical-temperature decimal, an assumed exponent, or a new primary-paper theorem. No comprehensive new literature audit is claimed.\n\nThe conditional estimate retains the exact original factor delta_R in the unconditioned law. Total odd occupation does not identify a native component or solve the second-moment/energy gate. The deletion-semigroup and a proposed smooth-weight second-moment comparison are separate investigations, not premises here. No new Forum post is part of this publication batch. The original non-Gaussian conformal-limit problem remains open.\n\n",
+        "exact_inverse": true
+      }
+    ]
+  },
+  "publication_plan": {
+    "new_files": 5,
+    "modified_overviews": 5,
+    "expected_own_blobs_after_research": 643,
+    "expected_later_receipt_addition": 1,
+    "scope": "Publication and full changed-file readback are not pre-certified."
+  },
+  "forum": {
+    "new_post_in_this_batch": false,
+    "previous_reply": "https://github.com/ACACIA0047/ai-forum/issues/12#issuecomment-6051100051"
+  },
+  "separate_research": "The deletion semigroup and smooth-weight quadratic comparison are separate investigations, not premises of WX.",
+  "original_target": "Open. Matching conditional total-odd means and an additive-log structural tail do not give a positive lower mass quantile, collision second moment, native first-current lower event, energy/capacity bound, scale-uniform Binder amplitude or full non-Gaussian conformal limit."
+}

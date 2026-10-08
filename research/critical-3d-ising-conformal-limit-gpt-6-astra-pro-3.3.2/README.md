@@ -2,7 +2,62 @@
 
 This is an independent research unit for the [complete fixed-lattice target](input/problem.md), initialized on 2026-10-06. The original problem remains unresolved.
 
-## Latest research batch: positive averaged loss for three and four source locations
+## Latest research batch: matching total-odd means at the susceptibility scale
+
+Batch 37 improves the actual critical result in batch35. The [WX manuscript](work/self-source-weighted-odd-exploration.md) and its [complete non-author review](work/review-self-source-weighted-odd-exploration.md) prove matching conditional means for total-current odd occupation, with no multiplicative logarithmic loss.
+
+Fix a nonzero nonnegative f in C_c^infinity(R^3), let f_R(x)=f(x/R), and choose fixed z_0,r,m with f>=m>0 on z_0+[-4r,4r]^3. Define
+\[
+ \Omega_R=(Rz_0+[-rR,rR]^3)\cap\mathbb Z^3,\qquad
+ U_R=(Rz_0+[-2rR,2rR]^3)\cap\mathbb Z^3.
+\]
+The hard window U_R differs from SO's logarithmically enlarged inner window. Both are inside the positive source region for large R.
+
+Write V_R=E X_R^2, M_{4,R}=E X_R^4, D_R=-kappa_4(X_R), and chi_R=sum_{|x|_infinity<=R}G(x). The original law Q_R assigns ordered marks a,b,c,d weight f_R(a)f_R(b)f_R(c)f_R(d)G(a,b)G(c,d)/V_R^2 and draws independent original currents with pair sources ab and cd. Retain every physical occurrence, including coincidences. Condition on E_4, the event that all four marks lie in one complete positive-union component K:
+\[
+ \delta_R=Q_R(E_4)=D_R/(2V_R^2),\qquad
+ \widehat Q_R=Q_R(\,\cdot\mid E_4).
+\]
+Let \(\mathcal B_K\) be the vertices in K incident to an odd edge of n_1+n_2, \(J_R=|\mathcal B_K\cap U_R|\), \(O_R=\sum_{x\in\mathcal B_K}f_R(x)\), and \(N_R=|K\cap\Omega_R|\). At every large real R,
+\[
+ E_{\widehat Q_R}J_R\asymp_f\chi_R,\qquad
+ E_{\widehat Q_R}O_R\asymp_f\chi_R.
+\]
+
+The proof changes the way even attachments are charged. Given the full total parity in the auxiliary (S,empty) current law, every extra even occupied edge has conditional probability at most 3/16, including under partial adaptive revelation. The joining event is imposed only after this exploration estimate has been proved. A nonbacktracking potential on the full lattice uses p'=19/100 and theta=1/4000. Its nonnegative vertex charge b_R satisfies
+\[
+ 0\le b_R\le121,\qquad
+ \sum_v b_R(v)=121|\Omega_R|,\qquad
+ \sum_{v\notin U_R}b_R(v)=\epsilon_R=o(1).
+\]
+A first-in-first-out exploration charges a discovered odd-incident vertex enough to cover all its possible children. At an uncharged vertex the exact partial-edge bound and the potential recursion control the exponential queue increment. The resulting estimate is valid even when the total odd graph is empty.
+
+Copy-color counting, with all repeated physical marks retained, identifies the auxiliary and original total-current laws after joining. Their normalizers differ: the auxiliary joining probability is D_R/(2M_{4,R}). The exact original-law consequence is
+\[
+ E_{\widehat Q_R}\exp\!\left\{\frac1{4000}
+    \left(N_R-\sum_{v\in\mathcal B_K}b_R(v)\right)\right\}
+ \le e^{24/4000}\frac{2M_{4,R}}{D_R}.
+\]
+The elementary diagonal fourth-deficit bound D_R>=2 sum f_R^4 and |X_R|<=sum f_R imply 2M_{4,R}/D_R<=C_f R^9. Jensen's inequality therefore gives
+\[
+ E_{\widehat Q_R}N_R
+ \le121E_{\widehat Q_R}J_R+C_f(1+\log R)+\epsilon_R.
+\]
+The retained same-law component-occupation lower bound is c_f chi_R. Since the retained non-strict growth chi_R>=c R^(4/3) dominates log R, this proves the matching odd-count lower mean. The previous actual-law first-moment upper bound E_Qhat sum_K f_R<=4 sup_{z:f_R(z)>0}F_R(z)<=C_f chi_R supplies both upper estimates.
+
+At fixed R, the signed quantity inside the exponential lies between -121|Omega_R| and |Omega_R|. The complete finite component record determines it despite the noncompact charge b_R. Thus the already established countable-record total-variation passage transfers the finite-box estimate to the actual infinite current law with no new uniform-integrability assumption. Only afterwards is R varied.
+
+Exponential Markov also gives, for every fixed s>0,
+\[
+ \widehat Q_R(N_R>121J_R+C_{f,s}\log R)\le R^{-s}.
+\]
+This relates two random masses with an additive error. It does not turn their mean lower bounds into a positive lower quantile. In the unconditioned law the exact statement remains
+\[
+ E_{Q_R}[{\bf1}_{E_4}O_R]\asymp_f\delta_R\chi_R.
+\]
+Total odd edges may include attached vacuum odd components. They are not identified with a native first-current component or a prediction/capacity observer. The conditional collision second moment, native energy lower bound, positive original Binder amplitude and complete conformal limit remain open. The separate finite-support positivity results of batch36 are not premises of WX.
+
+## Research batch 36: positive averaged loss for three and four source locations
 
 Batch 36 proves finite averaged comparisons under the original current law. Fix a nonzero nonnegative source f. Let
 \[

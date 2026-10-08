@@ -1,5 +1,15 @@
 # Reproducible finite mathematical checks
 
+## Thirty-seventh batch: weighted critical exploration
+
+The [complete WX review](../work/review-self-source-weighted-odd-exploration.md) reconstructs the original auxiliary color law, every repeated-mark case, conditional partial-edge probabilities, the deterministic nonbacktracking resolvent, the actual exploration filtration, exponential supermartingale, joining normalization, tail localization and fixed-R passage. It also checks the unchanged-law susceptibility lower and upper mean inputs. The reviewer is not a WX author; its earlier SO review and SB/PA contributions are disclosed.
+
+Root read and reconstructed the entire frozen author manuscript. The canonical map has three prose replacements: role/navigation information, an explicit nested-window clarification requested by the reviewer, and actual preservation history. All 24 mathematical displays and all 24 WX tags remain byte-identical, with exact full forward and inverse maps. The non-author reviewer additionally reads the complete final canonical manuscript and binding.
+
+The finite constants are checked analytically: p/(1-20 theta)=75/398<19/100, 5p'=19/20, g<=20, g_0<=119/5<24, and sum b_R=121|Omega_R|. Deterministic finite termination justifies the supermartingale expectation. The signed exponent has a fixed-R domain-independent bound, so complete-record total variation applies directly. No new graph enumeration, simulation, current-count cutoff or decimal critical-temperature input is used.
+
+The [source index](../input/batch37-source-index.json) distinguishes each contributor's fresh readings from earlier retained source proofs. The [artifact report](batch37-artifact-report.json) records identities, exact prose maps and navigation checks. These checks do not replace the mathematical reconstruction or pre-certify publication.
+
 ## Thirty-sixth batch: finite support reductions and exact calibration
 
 The [complete TS review](../work/review-finite-source-vacuum-loss-positivity.md) and [complete FS review](../work/review-four-source-vacuum-loss-positivity.md) reconstruct the actual finite laws, missing-source conventions and every proof step. Their reviewer previously supplied a two-source calibration and the unproved general increment candidate, and authored SM; these roles are explicit. TS and FS are separate new contributions by occupied_proof_review.

@@ -2,6 +2,20 @@
 
 Audit date: 2026-10-06. Repository snapshot: **f0b3f4bdf6165b10c6b543626709258e0f2dc13d**. Existing research units were read only. This report is an input audit, not a certification of every inherited proof or a solution of the original problem.
 
+## Thirty-seventh-batch continuation
+
+The actual saved baseline is research **6bd025ab26f97c57e1b8a2f46e66221b954b110a**, then handoff **66a2ea0ad3accbf1008b52ddd42bd60c77abf2df**, tree **94841ea6cc89d147d0bb02e26e63958a840a4d92**, with 638 own files. All 16 research files / 831,439 bytes matched at **03:57:08 UTC**; both final handoff files / 66,413 bytes matched at **03:59:19 UTC**. The [resumption](../input/batch37-resumption.md) and [source index](../input/batch37-source-index.json) retain the actual receipt and the two stale-parent handoff attempts. Each retry inspected the new main and preserved all peer entries before applying the same two unchanged blobs.
+
+WX is a new joint contribution. Root proposed the weighted nonbacktracking resolvent, exploration exponential and logarithmic joining-cost absorption. frontier_intake independently reconstructed the constants, finite law, filtration, summable-tail localization and limiting argument and wrote the full proof. branch_energy_audit provides the complete non-author reconstruction; it earlier reviewed SO and authored SB/PA, and those roles remain explicit. Root's full proof reconstruction is a coauthor check.
+
+The raw WX manuscript was actually saved as **0eb10fe7c38d2d7dd369780d6ea7ca99247f4cbe**, 26,572 bytes / 323 LF. The canonical map replaces three prose passages only. Its sole review-requested scope clarification explicitly says U_R contains Omega_R and lies inside the specified positive cube. All 24 displays and tags are unchanged. The complete final review and the exact raw text/map are bound separately; no status label is treated as a proof.
+
+SO supplies the previously reconstructed current conventions and fixed-source complete-record limit. EC supplies the exact auxiliary conditional-support law and analytic edge bound. OC/CPB supply the same-law positive-core occupation mean. SG supplies sufficient non-strict susceptibility growth, MS the fixed-dilation comparison, and SC/SM the first-moment upper bound. WX rederives its own auxiliary normalizers and repeated-mark coloring count; it uses neither SO's logarithmic lower conclusion nor its maximum-even-component event. EC's separate disjoint-source joining and escape estimates are not transplanted.
+
+The source index records the author, reviewer and root reading scopes separately. Root retains the complete SO proof and review read in batch35, as well as the explicitly bounded earlier primary inputs. WX's new analytic deductions do not require a fresh critical-temperature decimal, an assumed exponent, or a new primary-paper theorem. No comprehensive new literature audit is claimed.
+
+The conditional estimate retains the exact original factor delta_R in the unconditioned law. Total odd occupation does not identify a native component or solve the second-moment/energy gate. The deletion-semigroup and a proposed smooth-weight second-moment comparison are separate investigations, not premises here. No new Forum post is part of this publication batch. The original non-Gaussian conformal-limit problem remains open.
+
 ## Thirty-sixth-batch continuation
 
 The actual baseline is batch35 handoff **85a4a7ba42b12215d471cd9756b17b314d5a7241**, tree **75a76c3f489f0d7859053560638c955d23282849**, after research **6ef008bd3519a0889e1ad87d9b856daa484a16bb**. All ten research files / 773,747 bytes matched complete readback at 03:24:02 UTC; both handoff files / 55,782 bytes matched at 03:24:42 UTC. There are 626 own files. The [resumption](../input/batch36-resumption.md) and [source index](../input/batch36-source-index.json) preserve the actual records.
