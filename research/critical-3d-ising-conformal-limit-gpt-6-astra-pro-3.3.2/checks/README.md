@@ -1,5 +1,15 @@
 # Reproducible finite mathematical checks
 
+## Thirty-first batch: original-native-law adaptive-cover review
+
+The [complete NC review](../work/review-native-adaptive-cover-mass.md) reconstructs all NC1–NC17, including the unchanged ordered endpoint law, native odd/augmented occupied coupling, repeated marks, susceptibility normalization, adaptive disjointization, countable-supremum measurability, the SQ scale restriction and the separate conditional power calculation. The reviewer is not a contributor to NC. Prior contributions to OL/WB and prior SE review are disclosed; those old inputs are not relabeled as newly independent work.
+
+The review binds the entire 246-line author text and the entire final 246-line manuscript. There is exactly one provenance-only paragraph replacement; all 26 displayed blocks and all 17 NC tags remain byte-for-byte identical. The [source index](../input/batch31-source-index.json) retains the author text, reversible replacement, source identities and reader-specific scopes. The coordinating investigator freshly read OE, OI, SQ, H2, OL and SE completely in this continuation. Fresh WC and older native-capacity retrieval is distinguished from full reading; the non-author review gives its own deeper or bounded reading record.
+
+No new mathematical executable or simulation is used for NC. Pure JavaScript SHA-1/SHA-256 checks bind UTF-8 text and Git blobs; they do not certify the theorem. The [artifact report](batch31-artifact-report.json) checks the exact author recovery, displayed-formula preservation, new links, declared write set and reversal of the five overview additions. The other 576 baseline files remain outside the declared edits. Six new files and five modified overviews are planned, producing 587 own files if this exact candidate is published.
+
+The local execution backend is offline. Newly recovered text is staged directly as Git blobs; unavailable batch30 artifacts remain [deferred](../input/batch31-deferred-batch30.json). Complete candidate-tree preservation and complete changed-file readback are separate publication checks, recorded only after they occur. No report or byte check proves the unresolved native lower-mass or conformal-limit premises.
+
 ## Twenty-ninth batch: conditional-law and signed-energy reviews
 
 The [CPB review](../work/review-collision-conditioned-branch-mass.md) reconstructs the original physical source law, repeated-mark normalization, finite WB inequality, logarithmic conditioning budget, positive-observer gradient absorption, OC occupation input, ordinary-bubble comparison and exact fixed-source conditional law. It binds the entire final 450-line proof after three provenance-only replacements; CPB1–CPB26 and every displayed mathematical block are unchanged from the frozen author version.

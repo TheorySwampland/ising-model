@@ -1,0 +1,4045 @@
+{
+  "schema": "ising-3.3.2-batch31-source-index-v1",
+  "created_at_utc": "2026-10-08 01:22:30 UTC",
+  "unit": "Ising 3.3.2",
+  "writable_prefix": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/",
+  "objective": "Complete fixed critical free nearest-neighbor Z^3 pure-power full-real-mesh non-Gaussian conformal scaling limit, all Schwartz mixed moments and the specified scalar OS conjunction. OPEN.",
+  "baseline": {
+    "commit": "29b0c25b8764898bb24a2923ecec48dee1841edc",
+    "tree": "2db5618f6f55795c50ac210e66cbc80110720255",
+    "full_tree_entries": 3119,
+    "own_blobs": 581,
+    "own_entries_excluding_root": 597,
+    "prior_handoff": "0426180b7c2bfd4583bd6f330ecf24739f76f172",
+    "ahead": 24,
+    "behind": 0,
+    "changed_peer_paths": 157,
+    "changed_own_paths": 0,
+    "full_own_metadata_equal": true,
+    "complete_own_metadata_equal_to_handoff_checked_by_root": true,
+    "guide": {
+      "path": "AGENTS.md",
+      "blob": "a25aef365903faa0f4faed1f8b6255385620b25d",
+      "freshly_read": true,
+      "AGENTS2_read": false
+    },
+    "own_entries": [
+      {
+        "path": "ENTRY.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "7cce62f5c8d08959c7102229d25a2cfd3e01bc25"
+      },
+      {
+        "path": "README.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "78825a0904d36f438fdaf860aeaed5137b7b1410"
+      },
+      {
+        "path": "checks",
+        "mode": "040000",
+        "type": "tree",
+        "sha": "b30ddfa91f73d0bc9315dee27b06bf51a5f65c8c"
+      },
+      {
+        "path": "checks/README.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "904b9f02a6462f5427caa078e5e069411a44f7e6"
+      },
+      {
+        "path": "checks/batch10-source-amputation-certificate.py",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "0caa8eff2392ffa83ac1e8c198f4de683e81763b"
+      },
+      {
+        "path": "checks/batch10-source-amputation-check-report.json",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "a39771449e650e433fb782a071160c795202af07"
+      },
+      {
+        "path": "checks/batch10-source-amputation-extra-checks.py",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "786ce1d41c88b20cb30563cedb2514b3e9d6e5f8"
+      },
+      {
+        "path": "checks/batch10-source-degree4-certificate.py",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "a5805198ce1fdae4eeae1fb17b55e4ca12803bb5"
+      },
+      {
+        "path": "checks/batch11-source-relay-algebra-report.json",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "f35c77aad36c947eaad7c5a65508791090e0a89b"
+      },
+      {
+        "path": "checks/batch11-source-relay-algebra.py",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "19a5cfa0c5186ebec8ca6c3dfbba1c3b31d66a2f"
+      },
+      {
+        "path": "checks/batch12-exact-replay-compare.py",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "7fb315131d925dd04b11c7cdc04afb7301457684"
+      },
+      {
+        "path": "checks/batch12-exact-replay-comparison-report.json",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "13cf979c3fc94c64a244113fdc097f88585118c4"
+      },
+      {
+        "path": "checks/batch12-exact-replay-input-hashes-before.json",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "081504084ebc5e5aa0a2cd4b7de25548a3f3efce"
+      },
+      {
+        "path": "checks/batch12-law-cjn-partition-explore-report.jsonl",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "17ae5af7c310ae094eb1701195bc9c96f1b187f8"
+      },
+      {
+        "path": "checks/batch12-law-cjn-partition-explore.py",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "c8f8feff74b8390d98a0dd2f5b2e0b3c48ab1ac4"
+      },
+      {
+        "path": "checks/batch12-source-vacuum-parity-check-report.json",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "891faa77d40c8f1306bc1f94dedaf69101c52c66"
+      },
+      {
+        "path": "checks/batch12-source-vacuum-parity-check.py",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "47b359c12663f172ffb3f2e6423b497181db6760"
+      },
+      {
+        "path": "checks/batch13-input-byte-report.json",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "aac3347dad34afea495ec19f92784fcd05fb4ab2"
+      },
+      {
+        "path": "checks/batch14-artifact-report.json",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "08288810eefd738fcb24c65a69bb8a7684c03538"
+      },
+      {
+        "path": "checks/batch15-artifact-report.json",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "8ced932f801b341c40d9e996c47f6bc88b0163e0"
+      },
+      {
+        "path": "checks/batch16-artifact-report.json",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "25c2af8ca75d60ee78ca2d357f663607d0b96cfc"
+      },
+      {
+        "path": "checks/batch17-artifact-report.json",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "6f2fb4ef9b9d7fd8b89276cafb92379105fa64b1"
+      },
+      {
+        "path": "checks/batch21-artifact-report.json",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "fec159b3f43762af15970f06f5ae78f236b48fc1"
+      },
+      {
+        "path": "checks/batch21-noise-polynomials-report.json",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "bccd68d2f6142c9b8d702dbd56b1fc6e96d584ca"
+      },
+      {
+        "path": "checks/batch21-noise-polynomials.py",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "4f70d2db1785e3822486f954b99fd38fc9a9d7fc"
+      },
+      {
+        "path": "checks/batch22-artifact-report.json",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "913e9e9c0ec900cb2ca11f37e568f8b92f43ca86"
+      },
+      {
+        "path": "checks/batch23-artifact-report.json",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "ff8d1d039b07407b3719610a3de25a674a8e0e35"
+      },
+      {
+        "path": "checks/batch24-artifact-report.json",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "38793ce978553b674cf4bdc61f9c865059796633"
+      },
+      {
+        "path": "checks/batch25-artifact-report.json",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "aab66dd8b6ae10ba4ecc278a832dec90b0bd4481"
+      },
+      {
+        "path": "checks/batch26-artifact-report.json",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "50ba6c80a6ddd7ffecafe0836204a0bfc96697de"
+      },
+      {
+        "path": "checks/batch27-artifact-report.json",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "ac44bb4324fd820a684dd210de6a806ce64106ba"
+      },
+      {
+        "path": "checks/batch28-artifact-report.json",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "1c51afc20ccf4fb838fb07d97309f878b3f2550b"
+      },
+      {
+        "path": "checks/batch29-artifact-report.json",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "149652176e8ee6623e0879577d7074cce87c7ee9"
+      },
+      {
+        "path": "checks/check_dlr_score_identities.py",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "6a193c3e0e7bfad9e19f94d6f00f1c7d6e496ef4"
+      },
+      {
+        "path": "checks/check_fifteenth_batch_artifact.py",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "875536f3452fc57f178b9a1fadf0993aef3752d2"
+      },
+      {
+        "path": "checks/check_fourteenth_batch_artifact.py",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "143bc34f0319b0476219dd978b90a44f2dcfabc3"
+      },
+      {
+        "path": "checks/check_native_capacity.py",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "6401de84d30e9126d050faf119c494ad38500d17"
+      },
+      {
+        "path": "checks/check_research_identities.py",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "c7fdda69e82df033ccc6a6fffe5b2ddfcdac839c"
+      },
+      {
+        "path": "checks/check_seventeenth_batch_artifact.py",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "773b71414f7ad6f1c58fbc32c53aea2e6bbef40c"
+      },
+      {
+        "path": "checks/check_sixteenth_batch_artifact.py",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "c3aafab6751a4181ea47089755bea2b2705a1eb5"
+      },
+      {
+        "path": "checks/finite-tilt-covariance.py",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "b3208f60800f7bc75aa75e9445b0c6edf8591b9f"
+      },
+      {
+        "path": "checks/search_two_target_gain.py",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "ebb2d8974e012f9343cdc37984cd3dececfe4844"
+      },
+      {
+        "path": "checks/two-target-gain-search-record.json",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "5b161c97e3b4f076ae2b961868efeb3e652c5fdb"
+      },
+      {
+        "path": "input",
+        "mode": "040000",
+        "type": "tree",
+        "sha": "86d5fb8cb377c02446fa12fbfac14ea04b8251bb"
+      },
+      {
+        "path": "input/archive",
+        "mode": "040000",
+        "type": "tree",
+        "sha": "28e6975f85c15c1367d5f50140ef82cd5a5e29b7"
+      },
+      {
+        "path": "input/archive/batch14-final-acceptance-before-final-screen.json",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "0305ed30269aa6754a35df439105c2deb2adff03"
+      },
+      {
+        "path": "input/archive/batch14-integration-map-before-audit.json",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "accc2544a771dd3aeb02ec73d3dfc265b2cbe408"
+      },
+      {
+        "path": "input/archive/batch17-artifact-report-before-link-fix.json",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "adea14961e684406582a15428b35fce912ce0da6"
+      },
+      {
+        "path": "input/archive/batch17-check-artifact-before-link-context.py",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "705bd78db8efdd0317141b1a248e4b5ac5e0552d"
+      },
+      {
+        "path": "input/archive/batch17-flow-endpoint-resolvent-before-polarized-bound.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "779ced87ec3c1bf4f383399bc81223c4fed8eaa4"
+      },
+      {
+        "path": "input/archive/batch17-flow-endpoint-resolvent-ledger-before-polarized-bound.json",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "575e0711cd25b84f562e3ea15fc38d93a2042624"
+      },
+      {
+        "path": "input/archive/batch17-flow-endpoint-resolvent-ledger-before-review-notation-refresh.json",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "bcca9ee9b51bd535aa9c54c1daec37eb0d195d65"
+      },
+      {
+        "path": "input/archive/batch17-flow-review-deterministic-interface-before-polarized-bound.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "eb09ec94f14aaca05fdfce161efd19697a66cca4"
+      },
+      {
+        "path": "input/archive/batch17-sequence-deterministic-interface-before-polarized-bound.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "26c19dcbe84fe6748abc9ea9778539cc67579edf"
+      },
+      {
+        "path": "input/archive/batch17-sequence-review-endpoint-resolvent-before-cumulant-notation.json",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "87a364393b0dcce7734d4954eac09ac6e67cad7a"
+      },
+      {
+        "path": "input/archive/batch17-sequence-review-endpoint-resolvent-before-cumulant-notation.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "dae58dd12a8502d5a2ffbee8a8b6ddea6cd243c2"
+      },
+      {
+        "path": "input/archive/batch17-sequence-scale-germ-before-source-clarification.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "3ef81c7c928b2ebb71e0754fcb693470d7cc503a"
+      },
+      {
+        "path": "input/archive/batch17-sequence-source-ledger-before-clarification.json",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "a20137376d0bd534c5c3e5b18b0b1cad517133a8"
+      },
+      {
+        "path": "input/batch12-amplitude-inputs.json",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "f324e08bcee697d98f55dbb01db803108ae43f4a"
+      },
+      {
+        "path": "input/batch12-concurrent-forest-inputs.json",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "c2684a14f9914518bc56f677e9ffccf77b80dee4"
+      },
+      {
+        "path": "input/batch12-deletion-kernel-inputs.json",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "01ebb0f068c132aa21262b52ce478a23ef20ba31"
+      },
+      {
+        "path": "input/batch12-late-folded-inputs.json",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "3e91a362a3749966ac1f870bd4c14cd50e090450"
+      },
+      {
+        "path": "input/batch12-late-obstruction-inputs.json",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "a38374ce3c2c8a276c80a6050c910de12516fd93"
+      },
+      {
+        "path": "input/batch12-late-odd-source-inputs.json",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "0f4cb9cd722f80a788be157e6daf6a4a4792b151"
+      },
+      {
+        "path": "input/batch12-root-peer-inputs.json",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "ad8c4dcc5197ebd9dd29d333720c1b76af94ef6b"
+      },
+      {
+        "path": "input/batch12-source-peer-inputs.json",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "de1520bd86cc487ec767c86afa1760fd1e5da6f2"
+      },
+      {
+        "path": "input/batch13-center-tail-review-source.json",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "193fd69f73fa0815c7411022409ff676d9b700c1"
+      },
+      {
+        "path": "input/batch13-cycle-cut-review-source.json",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "f05d964376062504e46b5f095f2906281acb6978"
+      },
+      {
+        "path": "input/batch13-even-current-review-source.json",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "dd58c291c75029a92592f1e5fcf6e8bc8e941d00"
+      },
+      {
+        "path": "input/batch13-final-screen-input.json",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "3aae887b03931c8a635fe5c7151c2eb1fa2ac77b"
+      },
+      {
+        "path": "input/batch13-four-label-review-source.json",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "edb387c217eb77f0e6524c959bddddd05025fd23"
+      },
+      {
+        "path": "input/batch13-late-peer-input.json",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "6bc8883f0887225a8def6909acc1626563b83e08"
+      },
+      {
+        "path": "input/batch13-local-current-peer-source.json",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "b2064c07d2e4e777d709b7a386b1e797596770ab"
+      },
+      {
+        "path": "input/batch13-massive-green-geometry-source.json",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "868cf2a726b5c8506e37a0e5c702953094e30e96"
+      },
+      {
+        "path": "input/batch13-massive-green-review-source.json",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "f11eed4256ab8dea04744dfb64913d650b5b481e"
+      },
+      {
+        "path": "input/batch13-overview-review-source.json",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "c547b884bbaaff98d7354846c1cde3a1fd05b248"
+      },
+      {
+        "path": "input/batch13-product-kernel-review-source.json",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "547c65ba9a09e224df769d701d5d5a260cbcf674"
+      },
+      {
+        "path": "input/batch13-product-kernel-source.json",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "61e40ab5af1479ee570f37cc8c2596936df6249a"
+      },
+      {
+        "path": "input/batch13-return-flux-review-source.json",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "c0bc1cad59c52b3c8db3b103a187a55e73d87c63"
+      },
+      {
+        "path": "input/batch13-root-palm-review-source.json",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "ec7d80dfcb30f57adefb50e387f6b1d72036d116"
+      },
+      {
+        "path": "input/batch13-root-peer-input.json",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "905b312c6f29b877030f0c402530f72232d65e01"
+      },
+      {
+        "path": "input/batch13-scalar-boundary-review-source.json",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "9080dffbd82394a89585b27c9d0b69294646fc8f"
+      },
+      {
+        "path": "input/batch13-source-center-source.json",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "893b1640b09119fd0e3d5f0cdae33d8ef51a6cec"
+      },
+      {
+        "path": "input/batch13-source-cloud-source.json",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "231c6711d14dcd4ce58aecdc909815a514de5296"
+      },
+      {
+        "path": "input/batch13-variance-envelope-source.json",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "62679329ade5c0fe830ecafcd558671acfbf50fe"
+      },
+      {
+        "path": "input/batch13-variance-review-source.json",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "e68c0c5953e300da587102ed2742b79549598387"
+      },
+      {
+        "path": "input/batch14-amplitude-review-source.json",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "57bc3f72f0b7746f51392259b9c926989eb94b46"
+      },
+      {
+        "path": "input/batch14-amplitude-source.json",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "a7b8fef54fd396b5f5c6de925fd24e2a574f9451"
+      },
+      {
+        "path": "input/batch14-concurrent-annulus-source.json",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "ba177ac377350b163f1768d0d57e1361ca0aee23"
+      },
+      {
+        "path": "input/batch14-critical-annulus-review-source.json",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "0260feff5778e0c25f72fc4f111c7b5b4ace520e"
+      },
+      {
+        "path": "input/batch14-density-review-source.json",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "5227dbc119558adacd3e9900bfb47a39a5540c0f"
+      },
+      {
+        "path": "input/batch14-field-removal-source.json",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "586d818e05724052d57bf4d172f3d92d27e1e387"
+      },
+      {
+        "path": "input/batch14-final-acceptance-source.json",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "17ad9a8bb8142d74829bc32e2e2177760eb3fb59"
+      },
+      {
+        "path": "input/batch14-ghost-annulus-source.json",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "79157b24b60f6cf3653aee1bb2dd5cd539116780"
+      },
+      {
+        "path": "input/batch14-ghost-final-review-delta.json",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "5094df2876f46fc911905ae731a2bead15cdc7ed"
+      },
+      {
+        "path": "input/batch14-ghost-review-delta.json",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "ff3f32c5bdf80af82f12400fa6d8e19d05d83f87"
+      },
+      {
+        "path": "input/batch14-ghost-review-source.json",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "6826dfc71454d93d73f1d5c8eb9d6a1595316901"
+      },
+      {
+        "path": "input/batch14-ghost-supplement-source.json",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "b59c1c05f6dc2574720b0805b76e93dd8f580f48"
+      },
+      {
+        "path": "input/batch14-integration-audit.json",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "df0e317af9cc963a975a0a2666fa54b71689935b"
+      },
+      {
+        "path": "input/batch14-marked-review-source.json",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "743ebe58af8ac43ceceff04e4797559a19da4a37"
+      },
+      {
+        "path": "input/batch14-odd-deficit-review-source.json",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "e7923e5d8e6f69a4a067a18789f12e444acc6528"
+      },
+      {
+        "path": "input/batch14-odd-deficit-source.json",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "910bd9ceb346837a62a407838f1a8f157aa24444"
+      },
+      {
+        "path": "input/batch14-own-baseline.json",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "3a469df8b675845ac65d7fd768c5671ff628291a"
+      },
+      {
+        "path": "input/batch14-pair-iic-adoption-source.json",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "afa5b6fb06d1ac7aff2a91bbcbb2aa75a235ea44"
+      },
+      {
+        "path": "input/batch14-pin-flux-review-source.json",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "cd9a5df6b41e194862a846ddb14286fc7acf6fed"
+      },
+      {
+        "path": "input/batch14-polynomial-density-source.json",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "eac34ce22616cc93ed92ff0c103e13f3bdac2359"
+      },
+      {
+        "path": "input/batch14-scope-final-review-delta.json",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "03637a5e66abd4357876659e2a1930b98e06eb9c"
+      },
+      {
+        "path": "input/batch14-separation-review-source.json",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "627706cf0409f798b312f0862149b61b2676e3fc"
+      },
+      {
+        "path": "input/batch14-separation-source.json",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "884d50f2425e67d0f96d1db8f360f7f1e0de658a"
+      },
+      {
+        "path": "input/batch14-source-final-review-delta.json",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "0e1bf03221f78334ebdc2ff884cd182b8282fc0f"
+      },
+      {
+        "path": "input/batch15-amplitude-deletion-potential-sources.json",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "ddb8bb58b7d5db2ab1da204c24336aa5cdc7e909"
+      },
+      {
+        "path": "input/batch15-amplitude-final-ledger.json",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "9983a0a8458a5c5a5f500b9e4f617180f55a9ad5"
+      },
+      {
+        "path": "input/batch15-amplitude-own-source-meta.json",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "0cd3bd32268e9201826025e51101a62fa8a28aa9"
+      },
+      {
+        "path": "input/batch15-amplitude-review-interaction-sources.json",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "22b6a732f717336d8676bbd716bf928aeaa1a722"
+      },
+      {
+        "path": "input/batch15-amplitude-sources.json",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "13e173789aeee256b55c74ddb4a031fa714cc181"
+      },
+      {
+        "path": "input/batch15-interaction-ledger.json",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "5f6aaed3233a6f6fc812790260ca728d05f79214"
+      },
+      {
+        "path": "input/batch15-own-baseline.json",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "bbb1b14bfe7e37aecb40928772d6544a1f9940c1"
+      },
+      {
+        "path": "input/batch15-peer-3.3.3-adaptive-spectral-regularity.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "7680484a096691cdb42b0691ca1bca5cd16af385"
+      },
+      {
+        "path": "input/batch15-peer-3.3.3-annealed-domain-mixing.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "4cefe26a41baa4b5a3ba434c6cd6aa2c6892b7f8"
+      },
+      {
+        "path": "input/batch15-peer-3.3.3-annular-deficit-deleted-domain-recursion.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "e8350191c91225589b4b6cc5fc0ec433eafed158"
+      },
+      {
+        "path": "input/batch15-peer-3.3.3-critical-bubble-hardy-growth.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "fc7b6a9e885b49b49d32bb7dbfece789aa22b1da"
+      },
+      {
+        "path": "input/batch15-peer-3.3.3-odd-source-total-current-mixing.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "d70cd8ba867c3f3d3dfe48806d13d7bb811eb8d4"
+      },
+      {
+        "path": "input/batch15-peer-3.3.3-quadratic-annular-source-comparison.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "69250e88477e475c0659aa22615b92fb5910a8e0"
+      },
+      {
+        "path": "input/batch15-peer-3.3.3-review-annular-deficit-deleted-domain-recursion.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "3b12bbc7ad1db0ace03f917350849be60531acbf"
+      },
+      {
+        "path": "input/batch15-peer-3.3.3-review-critical-bubble-hardy-growth.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "1ac8e108bdd66cf4eb26aabae48a1ec70af15276"
+      },
+      {
+        "path": "input/batch15-peer-3.3.3-review-three-port-annealed-annular-response.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "a590361266394ae21394dc9b943e3a621001f951"
+      },
+      {
+        "path": "input/batch15-peer-3.3.3-source-multiplicity-response.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "ed714c80d02efcaac1d3136261465a64e5869dd6"
+      },
+      {
+        "path": "input/batch15-peer-3.3.3-source-normalized-return-flux.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "9b34dd1fa00137e1210e3dd0ef1dc438a76767c7"
+      },
+      {
+        "path": "input/batch15-peer-3.3.3-three-dimensional-flux-input-budget.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "08d00f899783503b3b47649dd83276124418fe71"
+      },
+      {
+        "path": "input/batch15-peer-3.3.3-three-port-annealed-annular-response.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "fc59796fe4e631397afe94d9ba9c8b37b8a4a2ea"
+      },
+      {
+        "path": "input/batch15-peer-pro-partition-ratio-second-moment.json",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "b0c725ac14fc7b33aa549e50b6d38300294cdd36"
+      },
+      {
+        "path": "input/batch15-peer-pro-partition-ratio-second-moment.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "93a1a215c56a39cb3b3ad189341e85f56cd30c97"
+      },
+      {
+        "path": "input/batch15-peer-pro-review-partition-ratio-second-moment.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "46be9a588b658f4244ba81d35291e94003f3510b"
+      },
+      {
+        "path": "input/batch15-peer-pro-review-separator-contact-signature.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "21568c937feb96674f0c472f774e9b98629244d1"
+      },
+      {
+        "path": "input/batch15-peer-pro-separator-contact-signature.json",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "370fcd89067504f38795f745203866a72bd05f6d"
+      },
+      {
+        "path": "input/batch15-peer-pro-separator-contact-signature.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "25b5677d963723aff06e4861f7a4785f4a2ab92a"
+      },
+      {
+        "path": "input/batch15-peer-pro-source-averaged-current-transfer.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "edbc0fe9b40466c788cbda2c66021c358ae8aa7a"
+      },
+      {
+        "path": "input/batch15-peer-source-inventory.json",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "84fad191d7e7576d6955fc8d336a2a79c1215543"
+      },
+      {
+        "path": "input/batch15-radial-final-review-supplement.json",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "f8a30b07bb86021d7e3b3ae18809681a483d01bd"
+      },
+      {
+        "path": "input/batch15-radial-review-extra-source-records.json",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "c3d5ec9b0dc05e0720959847cb2614c5cd7204b1"
+      },
+      {
+        "path": "input/batch15-radial-sources.json",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "4d9289a221a2bf66ae4283162c707ea4ff246938"
+      },
+      {
+        "path": "input/batch15-root-read-record.json",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "2bd8dc8b5b8c1f99aef63968be262e38b47ca4b1"
+      },
+      {
+        "path": "input/batch15-source-checkpoint.json",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "ea4994098782e249d13c2284104b1cfd0939beff"
+      },
+      {
+        "path": "input/batch16-amplitude-source-ledger.json",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "d0913f179a14ecaac9231cf21255b516fa7a0b64"
+      },
+      {
+        "path": "input/batch16-checkpoint.json",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "6e31943be03260702dc800f8c839d3072e8f0919"
+      },
+      {
+        "path": "input/batch16-current-mixing-review.json",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "79795b9b928f4b36becb0801ea183c23edf4cac4"
+      },
+      {
+        "path": "input/batch16-finite-source-reflection.json",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "90e0db5541124d7f22de4bd90b58fccbb1f191c3"
+      },
+      {
+        "path": "input/batch16-history",
+        "mode": "040000",
+        "type": "tree",
+        "sha": "7998d61708838d5013c9f624b6003319f6625ac2"
+      },
+      {
+        "path": "input/batch16-history/current-mixing-review-pm-only.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "a3022214f59d04c576fc706f43255f4638193d49"
+      },
+      {
+        "path": "input/batch16-history/selected-vacuum-swap-initial.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "c4b413ac6643054e6c5dade6bb8b7f2cc0074cae"
+      },
+      {
+        "path": "input/batch16-history/selected-vacuum-swap-wording.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "b6ef756e05fe6754f0df98fdaae3f52e4595c51a"
+      },
+      {
+        "path": "input/batch16-own-baseline.json",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "8656efb8380c545ebaa895d32342dc4ec8fe9f5d"
+      },
+      {
+        "path": "input/batch16-peer",
+        "mode": "040000",
+        "type": "tree",
+        "sha": "84fb6390ee7c5cd82e8cd98346d9be70f85c6603"
+      },
+      {
+        "path": "input/batch16-peer/predecessor",
+        "mode": "040000",
+        "type": "tree",
+        "sha": "092c82e6950b48715465dc09e57b6742faa62f4c"
+      },
+      {
+        "path": "input/batch16-peer/predecessor/work",
+        "mode": "040000",
+        "type": "tree",
+        "sha": "334c29f1b7415ff5a24d282db1221d8629eaa0bd"
+      },
+      {
+        "path": "input/batch16-peer/predecessor/work/current-hit-prediction.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "3c3876178ed92e47961d7ee0aaa6c2ab057ca9da"
+      },
+      {
+        "path": "input/batch16-peer/predecessor/work/reflected-current-screen.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "0ec822d8f03d4e0daa243ae7cb2a19d7eabbf706"
+      },
+      {
+        "path": "input/batch16-peer/pro",
+        "mode": "040000",
+        "type": "tree",
+        "sha": "3f7e89097db49d6a884259b93bf6b286e5240c75"
+      },
+      {
+        "path": "input/batch16-peer/pro/checks",
+        "mode": "040000",
+        "type": "tree",
+        "sha": "d8c6971cc76630954b691812652685b847dda584"
+      },
+      {
+        "path": "input/batch16-peer/pro/checks/check_contact_transport_certificate.py",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "bf6b82418eb85b87e80085bc6ca852a397d357b0"
+      },
+      {
+        "path": "input/batch16-peer/pro/checks/check_source_resolved_transport.py",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "9771cc8e869751c8507a02f79daf7ad1fe6b34f2"
+      },
+      {
+        "path": "input/batch16-peer/pro/input",
+        "mode": "040000",
+        "type": "tree",
+        "sha": "ef2b7b79889f5e1369577591bb8701d8a5f729fc"
+      },
+      {
+        "path": "input/batch16-peer/pro/input/sources",
+        "mode": "040000",
+        "type": "tree",
+        "sha": "4ab7def2eb2eca928d6c133ba0139bf385d73b36"
+      },
+      {
+        "path": "input/batch16-peer/pro/input/sources/contact-transport-certificate.json",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "69b7fcdbe107c9c8f588330beed494b04360692e"
+      },
+      {
+        "path": "input/batch16-peer/pro/input/sources/native-component-localization.json",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "bc60fdba0939ff01838ab29786897266de304f39"
+      },
+      {
+        "path": "input/batch16-peer/pro/input/sources/source-resolved-contact-transport.json",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "35a0eb5076338e2b8fdeae9924fc6aa2ae90c4b9"
+      },
+      {
+        "path": "input/batch16-peer/pro/output",
+        "mode": "040000",
+        "type": "tree",
+        "sha": "6f27cf9f9bd72e6d347184c1ea20feebe7c4f57c"
+      },
+      {
+        "path": "input/batch16-peer/pro/output/contact-transport-checks.json",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "7f032841f1cb19320bcaaf637eccb84e9c45f694"
+      },
+      {
+        "path": "input/batch16-peer/pro/output/source-resolved-transport-checks.json",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "66a9daeebae80af4cc3107fc72433d764297527a"
+      },
+      {
+        "path": "input/batch16-peer/pro/work",
+        "mode": "040000",
+        "type": "tree",
+        "sha": "a75fa302cd0ca5c07b7df121c44336b5c65ac609"
+      },
+      {
+        "path": "input/batch16-peer/pro/work/contact-transport-certificate.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "bfe5613b2dc818fcaaf2b84bb9a2b4dcacec10a8"
+      },
+      {
+        "path": "input/batch16-peer/pro/work/native-component-finite-volume-localization.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "7884d5518d30a644b4882b25fff05251cf61dc5a"
+      },
+      {
+        "path": "input/batch16-peer/pro/work/review-contact-transport-certificate.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "11d8bead5d852c8813e18cd4a4cd4a97d0a51260"
+      },
+      {
+        "path": "input/batch16-peer/pro/work/review-source-resolved-contact-transport.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "5ec420b1975427de59fd5c88354804463ced1cda"
+      },
+      {
+        "path": "input/batch16-peer/pro/work/source-resolved-contact-transport.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "ac0804da424816db22c3ac549c8279f7d3c612ee"
+      },
+      {
+        "path": "input/batch16-quantitative-annular-deficit.json",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "12f9ea8ae3f91cba46a37d0ddd27046fa9077994"
+      },
+      {
+        "path": "input/batch16-radial-source-ledger.json",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "843e6479853f83e13b9714bdad4f437ef1b7d841"
+      },
+      {
+        "path": "input/batch16-reflected-screen-audit.json",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "a27fec0aef048b2c4c4e1c35711dab224a346b60"
+      },
+      {
+        "path": "input/batch16-report-review.json",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "6e934c07de7804336e9f82fb365dfa451f1b1557"
+      },
+      {
+        "path": "input/batch16-root-read-record.json",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "acb147e91a964b18facbf484e9b0182395ba9eb1"
+      },
+      {
+        "path": "input/batch16-selected-vacuum-review.json",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "fd4f7aeaa1a299e7f4348285bf58358a26407ac5"
+      },
+      {
+        "path": "input/batch16-selected-vacuum-swap.json",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "63dc47a004a5aa434c9fcd6bb65293b32952dde9"
+      },
+      {
+        "path": "input/batch16-transport-review.json",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "c86912b7b5bbcedc55544698cd6763e3802d6721"
+      },
+      {
+        "path": "input/batch16-vacuum-cycle-localization.json",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "6245928f7b3e91cf1b8185c6e85a0ce23ed0a56a"
+      },
+      {
+        "path": "input/batch17-check-artifact-link-fix.json",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "ff1ca39af587916134e841f30e2e1309e912a7de"
+      },
+      {
+        "path": "input/batch17-checks-addition.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "0298bbbcf0cb5f70cd4e27b69bb831d8fe2fb930"
+      },
+      {
+        "path": "input/batch17-current-review-batch-scope.json",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "c95aacb215164a172ac093c7a48efa75d795628b"
+      },
+      {
+        "path": "input/batch17-current-review-replica-deletion-iteration-sources.json",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "c277ace3086f133bfaa5986f2cc685cbaceeea4f"
+      },
+      {
+        "path": "input/batch17-current-source-ledger.json",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "edcc750d68fd53f4351e7cc96ce0d50fe17bbefe"
+      },
+      {
+        "path": "input/batch17-flow-cross-review-ledger.json",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "379f22378ca7c51385ebb9cab8226b95676f48dc"
+      },
+      {
+        "path": "input/batch17-flow-endpoint-resolvent-ledger.json",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "209f8140a15373d44c4d09bc39ecefd0ada9a37a"
+      },
+      {
+        "path": "input/batch17-flow-source-ledger.json",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "3b4f320048b0ddf83af0b26aea62bbb7dfe45d24"
+      },
+      {
+        "path": "input/batch17-own-baseline.json",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "acb334c68b6015241d34576f73adfd48dab56464"
+      },
+      {
+        "path": "input/batch17-peer-exchangeable-transport-gap.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "3c884e31998fc3c058417c750cf06839396a956b"
+      },
+      {
+        "path": "input/batch17-peer-replica-deletion-iteration-sources.json",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "b428be79667f7bc52ca36a0d21d4404e3853d62d"
+      },
+      {
+        "path": "input/batch17-peer-replica-deletion-iteration.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "1f86ff555e55b3428ede262d2fde9a10c2028ce3"
+      },
+      {
+        "path": "input/batch17-peer-review-exchangeable-transport-gap.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "0f65f6b2c47f36a335d09d2e36786d91a0752bfa"
+      },
+      {
+        "path": "input/batch17-peer-review-replica-deletion-iteration.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "77bb618bf803567ccbf83475fd828a825e6a1bcf"
+      },
+      {
+        "path": "input/batch17-peer-review-screened-deletion-response.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "c59b678832957f412141f4d5b22855baafa31da1"
+      },
+      {
+        "path": "input/batch17-peer-review-two-source-deletion-stability.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "fd0c599ffb00290ab903fa9ad50975e5a143f7c7"
+      },
+      {
+        "path": "input/batch17-peer-review-wire-transport-invariance.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "028bfe4a462ea02ea1ad5b28a514c385bc5e4eaa"
+      },
+      {
+        "path": "input/batch17-peer-screened-deletion-response.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "40f45841803330e05faa715bf47a154973f7d300"
+      },
+      {
+        "path": "input/batch17-peer-two-source-deletion-stability-sources.json",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "35a136bace18a25e3aa5279e1d0c79bd58be4e28"
+      },
+      {
+        "path": "input/batch17-peer-two-source-deletion-stability.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "1359fc64341c374f7cca4f5a8858e208b87eabfa"
+      },
+      {
+        "path": "input/batch17-peer-wire-transport-invariance.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "278aff2e857adf655e66267bc92c2fca0f3b842e"
+      },
+      {
+        "path": "input/batch17-readme-addition.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "c21a999ed83fe0fffc2ca0dcd35dae672095138a"
+      },
+      {
+        "path": "input/batch17-replica-checkpoint.json",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "6a82c2d5daf12f27cb4dad16255263149aa9a746"
+      },
+      {
+        "path": "input/batch17-repository-checkpoint.json",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "717921ea7382b4fc9969a1d2da95e53a73e0f3f0"
+      },
+      {
+        "path": "input/batch17-root-read-record.json",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "043de2edaa6f4a89ddde12f74a143f25d8430c54"
+      },
+      {
+        "path": "input/batch17-sequence-deterministic-interface-ledger.json",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "0243081bd4bb898bf156b8841bff3898d91a3ca1"
+      },
+      {
+        "path": "input/batch17-sequence-review-endpoint-resolvent.json",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "5b93155c7054c600dcd0df8e366e391c3957f736"
+      },
+      {
+        "path": "input/batch17-sequence-review-native-dipole-translation.json",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "5e654a8897d266a1a4a7279561ff0fa009f2f710"
+      },
+      {
+        "path": "input/batch17-sequence-source-ledger.json",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "c0bd076c255af6138dfda7902cff942bd824448c"
+      },
+      {
+        "path": "input/batch17-source-audit-addition.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "3ee8b2955adec604e81076370266cf7cd35c7827"
+      },
+      {
+        "path": "input/batch17-status-addition.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "4b40493262f41bfc381e0a95a110df3b093cbaff"
+      },
+      {
+        "path": "input/batch18-source-index.json",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "a6f931068544c02553fc2961ea8a7195f6a0ee9c"
+      },
+      {
+        "path": "input/batch18-unit-audit.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "a97a26c4bcd46288d769a70c657262f3aedcda79"
+      },
+      {
+        "path": "input/batch19-peer-3.3.5-audit.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "40602b27180b0e220bb14c261455b5975a73ccf9"
+      },
+      {
+        "path": "input/batch19-source-index.json",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "5a575f85359a6ba5b78d8e81a43e9cdf3ec15fbf"
+      },
+      {
+        "path": "input/batch20-late-orientation.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "167c40add188c6edca46fabd4109224581fccc66"
+      },
+      {
+        "path": "input/batch20-peer-3.3.1-audit.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "cead619874db6639ffd07ccab33ec155efb7c265"
+      },
+      {
+        "path": "input/batch20-peer-3.3.4-audit.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "33615d828b98b0f896ce372935fcd184d0f1d11a"
+      },
+      {
+        "path": "input/batch20-peer-minus2-audit.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "eba10666cf20cc9d6d78d1f5cf1d71d439844ba4"
+      },
+      {
+        "path": "input/batch20-source-index.json",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "d80558da569abee3b8eb557948667b9f69be7fbf"
+      },
+      {
+        "path": "input/batch21-defect-forum-intake.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "115b2343120ed275ef1b17e353050aa87237be2a"
+      },
+      {
+        "path": "input/batch21-deletion-intake.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "800b1b7c7de0ecddf9fa83f29223b12b1d29ed5a"
+      },
+      {
+        "path": "input/batch21-heat-intake.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "e90f483dc5787b3e637f52019010d22510a82ab6"
+      },
+      {
+        "path": "input/batch21-late-orientation.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "6b59d66dba96dd696dcf11158d4f4e5609dfb7f1"
+      },
+      {
+        "path": "input/batch21-resumption.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "009c11c972c8d1cf9ca5c14fd55b59b0f00c157e"
+      },
+      {
+        "path": "input/batch21-source-index.json",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "80f6f3d49cb84fad15fb68321d725da1828c98fa"
+      },
+      {
+        "path": "input/batch22-resumption.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "b764ddd3928790db85918097c9fc2d3054c14b59"
+      },
+      {
+        "path": "input/batch22-source-index.json",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "844872431b6e70a9ae2be1c1409974ad3dc6c178"
+      },
+      {
+        "path": "input/batch23-peer-pruning-entropy-intake.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "69e82848bba0a93a3ea4e28fe6ec24a4a79fda72"
+      },
+      {
+        "path": "input/batch23-resumption.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "42970f0ba585e9058be8bed6e181b396af24c52c"
+      },
+      {
+        "path": "input/batch23-source-index.json",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "75d2f8caadd4b91ea1dfb322d42fe0e4fb375da8"
+      },
+      {
+        "path": "input/batch23-unit2-conditioned-linear-intake.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "b363c239967b75a5b236136de5f6a39789b568a1"
+      },
+      {
+        "path": "input/batch24-late-fourth-attempt-intake.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "8583e878f4a1d4de4b5bf5f16c893f775c31601e"
+      },
+      {
+        "path": "input/batch24-late331-intake.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "934d3bc6aa86f3e6e03738fe0dc188d4bc11bc91"
+      },
+      {
+        "path": "input/batch24-resumption.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "69463e6aeb48de46baabad3bace4cd6d1c6bd808"
+      },
+      {
+        "path": "input/batch24-source-index.json",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "76614dbcc8470470c338c0d929778dd387a141f5"
+      },
+      {
+        "path": "input/batch25-latest-posterior-intake.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "41d98de4e339353c51c38b21e0ee3051106527de"
+      },
+      {
+        "path": "input/batch25-resumption.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "7a3068405ab378730a55654775b78a95877f22dd"
+      },
+      {
+        "path": "input/batch25-source-index.json",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "9aad7047703677eaaba363519035d9698994f09b"
+      },
+      {
+        "path": "input/batch26-335-intake.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "8c24bd445a5b9c00da46c8c01061b9b81e22830f"
+      },
+      {
+        "path": "input/batch26-fourth-separation-intake.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "d15a11079240dac8765058de5711eb5536049126"
+      },
+      {
+        "path": "input/batch26-resumption.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "dbf9a2cf3e86f01cb0895fd4242923bdda3be3c4"
+      },
+      {
+        "path": "input/batch26-source-index.json",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "d1c104e741aacbda5a69bab71bba2d5c3bcfa4d0"
+      },
+      {
+        "path": "input/batch27-resumption.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "e652cc9136befefd5fbe9003def6d460a49f53dc"
+      },
+      {
+        "path": "input/batch27-source-index.json",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "98809a4a2fa68c8819e3036fc81c43b8fa041a7b"
+      },
+      {
+        "path": "input/batch28-critical-collision-intake.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "fafdeac7df24b6436c05277593c7fd2cf8261290"
+      },
+      {
+        "path": "input/batch28-frontier-gluing-intake.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "9585a99d822e3449e593cfbf0195b5a08475426c"
+      },
+      {
+        "path": "input/batch28-hub-schur-intake.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "307e7dadea3ad8b8f74f785e3d684bbc8f521d6d"
+      },
+      {
+        "path": "input/batch28-resumption.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "be6e1d606a6d5925dc53e568b5ae8acdcfcfc42b"
+      },
+      {
+        "path": "input/batch28-source-index.json",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "2a79b5dbb5caae9d3d51cf84be4246855615c4b8"
+      },
+      {
+        "path": "input/batch29-resumption.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "c3f7185e02bfbcb73d124529c5cf1d2d9ae0ec07"
+      },
+      {
+        "path": "input/batch29-source-index.json",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "f9731c52f3ba9b07ad5e9b8900caf682de8dd18b"
+      },
+      {
+        "path": "input/cumulant-tail-sources.json",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "d6d676db8344649d4f3358eb5748cf98b5a21df4"
+      },
+      {
+        "path": "input/dlr-continuation-sources.json",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "3463389847d3e3858ae2247937315fc657f55612"
+      },
+      {
+        "path": "input/fifteenth-batch-sources.json",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "f7862d04f2133bb074e3249bf2a7557888a986ed"
+      },
+      {
+        "path": "input/forum-batch20-reply.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "24dd9ab4ea58f69f24812aae8714621b87bf9c63"
+      },
+      {
+        "path": "input/forum-batch24-reply.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "5a1fb139fb2486249a7e43277977a0ed1cade039"
+      },
+      {
+        "path": "input/forum-batch27-reply.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "dee70ae71b871777b9516deacfc41744eadf6cf2"
+      },
+      {
+        "path": "input/fourteenth-batch-sources.json",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "018d216f664af76dfa16a31058f49347d40016f4"
+      },
+      {
+        "path": "input/gaussian-law-flow-sources.json",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "4163ee5e64db0878aa87f30008c5acdedcc0b1e0"
+      },
+      {
+        "path": "input/positive-tilt-pinning-sources.json",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "dfbaf0cd569e63e4cf19877fe0ccadb4459f4bcd"
+      },
+      {
+        "path": "input/problem.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "f6353098d2c237c8bab5945f08eb0496ab962083"
+      },
+      {
+        "path": "input/provenance.json",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "07e88dd72c4fc324c546e8fb65a889a0c6cad55b"
+      },
+      {
+        "path": "input/radius-vacuum-sources.json",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "54ed9a58eb8ff331b459bead2d7c2d39d9bfd313"
+      },
+      {
+        "path": "input/seventeenth-batch-sources.json",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "fa6b4565e2cdefba31672959d48056ed17b47197"
+      },
+      {
+        "path": "input/sixteenth-batch-sources.json",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "c231d0dc199635c9b58a975475704c5c076e71e2"
+      },
+      {
+        "path": "input/thirteenth-batch-sources.json",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "f2479d4520c73a590791c4e6137885b9c3d8c3e7"
+      },
+      {
+        "path": "input/weighted-capacity-sources.json",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "e5fd220451d0891f86eeff50bb55a30acfa128ce"
+      },
+      {
+        "path": "output",
+        "mode": "040000",
+        "type": "tree",
+        "sha": "59c2e5a197bcbeaa88645ce52576b8071ddd0fc3"
+      },
+      {
+        "path": "output/batch20-publication.json",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "d64a0ac12ca667c2582f41f1fa8739b71bad5034"
+      },
+      {
+        "path": "output/batch21-publication.json",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "f6d3a4f14400465c393724b9443b23ed88db7a34"
+      },
+      {
+        "path": "output/batch22-publication.json",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "70508d7e664d8422236619dadf6129aff962562e"
+      },
+      {
+        "path": "output/batch23-publication.json",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "16187b435cbd815cb93db764c3d7b2ccf9b04eab"
+      },
+      {
+        "path": "output/batch24-publication.json",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "8c32a4021c6f54d7e05fa569a72388f0e4b44726"
+      },
+      {
+        "path": "output/batch25-publication.json",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "14c69ddf798e91ee54c5e5f47821cc5654b359fe"
+      },
+      {
+        "path": "output/batch26-publication.json",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "2530ce14707e4daa152cac931420dfcdbe264e3f"
+      },
+      {
+        "path": "output/batch27-publication.json",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "e80e63f6c77a061f7cece44467a95a8d8a0cc143"
+      },
+      {
+        "path": "output/batch28-publication.json",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "008620d63c9eda11b11d6bca545d83b277dc3260"
+      },
+      {
+        "path": "output/batch29-publication.json",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "95f80fc3b409a916798f1d093eca6873651270cb"
+      },
+      {
+        "path": "output/dlr-score-identities.json",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "2eebb9a439701e0b34b93386416e029835181cd0"
+      },
+      {
+        "path": "output/finite-tilt-covariance.json",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "c2b2c4ea3bb8180e912fe94bf85f5f8dd7a25d9e"
+      },
+      {
+        "path": "output/forum-batch24-publication.json",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "2aa49a440a5bdc10cf2902baa8a1a76b5d392f28"
+      },
+      {
+        "path": "output/forum-batch27-publication.json",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "eacfbe4c0eec666c9c8438aa21136b52a1bb7fe5"
+      },
+      {
+        "path": "output/native-capacity-identities.json",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "3afceed7182cf388abcbf28447442ec5891c94b0"
+      },
+      {
+        "path": "output/research-identities.json",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "1c16e9c0541a4deb61a0d77b236363a07e6840f5"
+      },
+      {
+        "path": "output/status.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "56b581eadea666b84c1f0510d5c7ac11be6423a8"
+      },
+      {
+        "path": "work",
+        "mode": "040000",
+        "type": "tree",
+        "sha": "09a788bacf913c2887ee02280a0869cbc6fd28eb"
+      },
+      {
+        "path": "work/all-scale-linear-observation.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "102fe470303792220415117903743aed5a73e852"
+      },
+      {
+        "path": "work/annular-current-tail.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "b1426b15779375565a2e5804070251ec6bef5ad9"
+      },
+      {
+        "path": "work/archive",
+        "mode": "040000",
+        "type": "tree",
+        "sha": "e9546b829d0e2d543141af8f17c19b52e5e1e359"
+      },
+      {
+        "path": "work/archive/batch14-field-removal-before-review.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "d40083883cd0e41ed577e8314e164ac1eb603b7d"
+      },
+      {
+        "path": "work/archive/batch14-ghost-annulus-before-review.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "6877456b29471d386cc937f2432370b9105ca1b6"
+      },
+      {
+        "path": "work/archive/batch14-ghost-annulus-before-wording.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "a9ccacd5494fa6261e56e6fcdf6552ba367db6b2"
+      },
+      {
+        "path": "work/archive/batch14-polynomial-density-interface.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "1428b4cd12bebc399d1af8522bd7682a4deb6ba0"
+      },
+      {
+        "path": "work/archive/batch14-polynomial-density-lower.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "51caa3aee0bc7f96a13e1bc79b0b55e505eb12b3"
+      },
+      {
+        "path": "work/archive/batch14-polynomial-density-upper.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "2b101c194e803d7f2dae12b49ad3552f288641bd"
+      },
+      {
+        "path": "work/archive/batch14-scope-before-final-screen.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "4b6064b08bc13f626f17a5a993843c8d32471e84"
+      },
+      {
+        "path": "work/archive/batch14-scope-review-before-final-screen.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "034227f08da3ab0d4f667905bdd1c32fdb6e6edc"
+      },
+      {
+        "path": "work/archive/fourth-cumulant-matrix-before-dss.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "6c833472d392bac72ee91d2f1ee983f2f67e039b"
+      },
+      {
+        "path": "work/archive/review-fourth-cumulant-matrix-before-dss.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "adf5a48b0e443d2d13cf7a81002bc2f89a0fe156"
+      },
+      {
+        "path": "work/bulk-gaussian-reveal-calibration.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "eb575b39fb8f9db4639bf9d0ea74ca6b9e3471cb"
+      },
+      {
+        "path": "work/centered-endpoint-contraction.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "61f3afa17da55f46c885f0ef7d8f4f7d5dcc5995"
+      },
+      {
+        "path": "work/cjn-restricted-colouring-counterexample.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "d2d48281009f49db152db4d89ff21fce03c4e5f4"
+      },
+      {
+        "path": "work/collision-conditioned-branch-mass.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "103f4784270a30ebbe45a6638dee668dc3a416f9"
+      },
+      {
+        "path": "work/complete-mask-cubic-gain.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "928d5da185b7ce6eddb3fa32dbb8e68ee253c194"
+      },
+      {
+        "path": "work/complete-mask-relative-calibration.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "5d294317a0bbc247aebcc3e14108e584c2c64622"
+      },
+      {
+        "path": "work/complete-odd-annular-bound.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "e914ebde3788557dea94110e54ba1e09b63390a3"
+      },
+      {
+        "path": "work/complete-source-separation.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "88943b1c8af6720db554adff6dc7441f037b48b7"
+      },
+      {
+        "path": "work/complete-taylor-source-transport.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "8f52c29be9ef00bdf634bb3d78fb57a28c0dfa95"
+      },
+      {
+        "path": "work/complete-taylor-transport-rate.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "5ac2721da7c37f4943043550b0624a666334870a"
+      },
+      {
+        "path": "work/conditional-boundary-projection-continuity.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "6502f046c222f34dda3718408c8605705b318bc5"
+      },
+      {
+        "path": "work/critical-regular-annulus.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "7ee6c186ec468ffb1c251e761e7fa7c2b0374eba"
+      },
+      {
+        "path": "work/degree-four-walsh-sign-obstruction.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "2061ddb968e2f60e6a41750813d2aacb58a83f8a"
+      },
+      {
+        "path": "work/deterministic-scale-interface.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "50aaea5d98f0266a7b3c52adee8d99479c673a4e"
+      },
+      {
+        "path": "work/direct-component-vacuum-response.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "fd88ee5b36123c4db5365dfc678358af4d87024f"
+      },
+      {
+        "path": "work/dlr-score-smoothed-projection.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "6b1f10341aab768dc1a23f2adf4c945b11691f6e"
+      },
+      {
+        "path": "work/dlr-score-structure.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "a9fee930b54c4e04a7f174619f420dda6561327b"
+      },
+      {
+        "path": "work/dlr-score-white-noise.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "3e7e16f890a3baf396425cba0a9539c63efc4f1d"
+      },
+      {
+        "path": "work/endpoint-resolvent-interface.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "f31537fa813eecdef9db30081d1fa1dded4bc6ac"
+      },
+      {
+        "path": "work/envelope-information-boundary.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "32dc7012433ea6627e4672c5ecc4de3a6cad6f78"
+      },
+      {
+        "path": "work/even-and-all-local-projection.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "c75e6e92f3826d1e13ede0f3a37d6c011518d5c1"
+      },
+      {
+        "path": "work/even-taylor-surplus-radial-flow.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "28b161dd43477f536cfc5578db0b4604735b5a46"
+      },
+      {
+        "path": "work/finite-deletion-potential.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "b1637ba8ca7d3910f3b9879e1c89f98625366a9e"
+      },
+      {
+        "path": "work/finite-source-reflection.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "207a91319558ecd1649a76ff00b66a2aed282528"
+      },
+      {
+        "path": "work/finite-tilt-endpoint-response.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "415f7e1f84f41b008b0abd9bc1652aef60f71051"
+      },
+      {
+        "path": "work/finite-tilt-independent-derivation.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "425b90a3848c35a103e9d052a9fb01d8ae09d9e4"
+      },
+      {
+        "path": "work/first-exit-flux-history.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "a357ff0c805537def97466337fc055883bb03897"
+      },
+      {
+        "path": "work/fourth-cumulant-matrix-and-field-comparison.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "0737ca3d32e3fbb2078b86e61830b2560bdb92c7"
+      },
+      {
+        "path": "work/fourth-moment-variance-reconstruction.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "f3d4960550d39e14c59c6864d57cd9a33fd62dad"
+      },
+      {
+        "path": "work/free-boundary-source-response.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "c9e79b565c0bc820eb61b4c89e5240e51e3c2160"
+      },
+      {
+        "path": "work/full-current-boundary-source.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "c409a10e3dc66e9f5a43d6a271b9a6dbdec89108"
+      },
+      {
+        "path": "work/full-list-gaussian-tail.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "ccb703e10d97abc514ee7b14e985f2efc411deb7"
+      },
+      {
+        "path": "work/full-source-gaussian-center.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "12088cb89a2363f00e652cfcf1fc79fa93515f90"
+      },
+      {
+        "path": "work/full-taylor-ghost-annulus.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "d02d5b5abec6b9375b5cccd32f6aedd81e8acf3b"
+      },
+      {
+        "path": "work/full-taylor-local-current-limit.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "4df75189d3c1f3ebea6ffb2520d8ae84b747236a"
+      },
+      {
+        "path": "work/full-taylor-polynomial-density.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "b628692f78ca15aa7b67753495a3cf01c1c6665f"
+      },
+      {
+        "path": "work/full-taylor-vacuum-response.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "ba9510a4bd1ff214cd475bb20fd025887d126365"
+      },
+      {
+        "path": "work/gaussian-amplitude-record.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "6985510056dc938846b1802e681ea8cc960c22ad"
+      },
+      {
+        "path": "work/gaussian-contact-quantitative-lower-bound.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "a93bbafffbda2a45ba906b0027a70df1b13f0aba"
+      },
+      {
+        "path": "work/gaussian-dilation-sign-diagnostics.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "4fbdf685aa09133b016ecd604ac0d1786efdd493"
+      },
+      {
+        "path": "work/gaussian-dissipation-sign-gap.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "7efc506510c3527211e8311af8ddf42653f2c97a"
+      },
+      {
+        "path": "work/gaussian-law-flow-entropy-and-score.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "543f20d59f014c964fbc96ef9c2c4fbc8fdf90af"
+      },
+      {
+        "path": "work/gaussian-law-flow-gradient-energy.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "40df2e0064ab7415e42bf4893a81209dc0cc439c"
+      },
+      {
+        "path": "work/gaussian-law-flow-signed-energy.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "166a24202325d6580486eb31d829461282b40e5d"
+      },
+      {
+        "path": "work/gaussian-observation-heat-criterion.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "ddd7e9e2fd072fc283e2bcf2692ac0711c16b6fd"
+      },
+      {
+        "path": "work/gaussian-pinning-residual.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "0c6f58edae860f97418ff68417417b3cfd7210f9"
+      },
+      {
+        "path": "work/gaussian-radial-square-convolution.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "c75b73b26b0b7cff314a85c0a882d67a5007b47a"
+      },
+      {
+        "path": "work/gaussian-radius-memory.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "b034e6e2ba12e38c51fe0d0c667c3969223c1f80"
+      },
+      {
+        "path": "work/gaussian-radius-positive-moments.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "38b0680eaa4bd13abf2d3279b794062ff580620c"
+      },
+      {
+        "path": "work/gaussian-rv-native-path-lower-bound.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "cd01758e1dd36d06ce2cb3ec02dcad1da93c2942"
+      },
+      {
+        "path": "work/gaussian-variance-spectral-coercivity.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "ce6428a42e71719f82be04bd3fba0740b01685df"
+      },
+      {
+        "path": "work/green-localization-critical-flux.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "0ee68f1b3872c0d65120749bebb7ef6cfe340a3a"
+      },
+      {
+        "path": "work/growing-block-normalization.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "183bdf1457220ba010b96c8c6a9ed6a31886f5a1"
+      },
+      {
+        "path": "work/higher-annular-insertion.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "b44260b1e272456b0bb331259c4a99cf83910e08"
+      },
+      {
+        "path": "work/iic-lee-yang-response-bridge.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "bf4ec058b4987debd377401c779b8b10ca52753f"
+      },
+      {
+        "path": "work/inverse-covariance-real-tilt.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "c034295725c5a2381643c20234fb10a2d1d572bd"
+      },
+      {
+        "path": "work/lattice-deficit-dissipation.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "787a49a5d5a88e361ecab75806f2f246ed63573f"
+      },
+      {
+        "path": "work/lee-yang-coordinates.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "e64f4b3b11d5f903731956b11d696d02ab1435d2"
+      },
+      {
+        "path": "work/lee-yang-ghs-literature-checkpoint-batch9.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "574b7eca3c8a1b67343ae1bea65796568c745d30"
+      },
+      {
+        "path": "work/lifetime-surviving-covariance.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "6cfabe1a8a0d89d2b499ee86c7328bcda8aa14bc"
+      },
+      {
+        "path": "work/lipschitz-local-odd-moment-comparison.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "d999758305c991134e61de2d961b6fe6983e88da"
+      },
+      {
+        "path": "work/local-dlr-four-point-amputation.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "69034419f613295feec409c327e92a0ac134262d"
+      },
+      {
+        "path": "work/local-odd-field-projection.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "c5d0f8687bf57752aaaa1f0708692681b2b59573"
+      },
+      {
+        "path": "work/marked-source-local-comparison.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "ebc87fe90cb5138ab45c9da8ae18ecc71472cfb9"
+      },
+      {
+        "path": "work/massive-green-covariance-boundary.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "a3dc81b713e50e8b0baf19b5d947350a71fa4d20"
+      },
+      {
+        "path": "work/mixing-normalization-interface.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "3e9b71f5c6c75e0b6823219a5e987f4b24328a5b"
+      },
+      {
+        "path": "work/native-dipole-translation.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "7096acdb47f50a8d2b8685dcad370929e93624dc"
+      },
+      {
+        "path": "work/native-gaussian-convolution-obstruction.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "4eae57179211bd18988db6198775a22d4c5444af"
+      },
+      {
+        "path": "work/native-history-forgetting.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "14c8c1de19be2fc99ac6df42020191bc570aaf17"
+      },
+      {
+        "path": "work/native-path-capacity-anchor.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "8dc8f628fd6fa2c43707e0d29645d638d53ac6fd"
+      },
+      {
+        "path": "work/native-prediction-hit-kernel.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "fe778f350455c9d04d3357d7e81571d00ab7e121"
+      },
+      {
+        "path": "work/newman-entropy-source-checkpoint-batch10.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "dadc67e6a3941d267df081809acd08a8571e8c63"
+      },
+      {
+        "path": "work/normalized-fourth-macroscopic-spread.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "8e7b30a201b60e074f42aa5628c495d289e46b01"
+      },
+      {
+        "path": "work/occupied-branch-activity.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "2cf90ce038da6d05fe5f60ce67cf366aa9d50fe6"
+      },
+      {
+        "path": "work/occupied-branch-input-audit.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "16cd5f6d9f2c0ee94beabcb214c69d0e36e3138a"
+      },
+      {
+        "path": "work/occupied-branch-local-mass.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "d6afc6eea184eea38b9d37395d9f5beab8860a4d"
+      },
+      {
+        "path": "work/pair-palm-signed-flow.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "201495cc415022cb4c2ef8d9d768270151648749"
+      },
+      {
+        "path": "work/positive-lattice-covariance-boundary.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "3c0a511b86882311dc97944bd3ad5ec564a66bc3"
+      },
+      {
+        "path": "work/positive-tail-lee-yang-mass-bound.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "d15a97e1db3fc7c88af75ad2371131a5307d958e"
+      },
+      {
+        "path": "work/positive-tilt-radial-response.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "b86671f0a7d0681870606e3a19af40c890f6781e"
+      },
+      {
+        "path": "work/positive-tilt-source-multiplicity.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "61db9d730820f9b51ea61623ea0a2c796170acb7"
+      },
+      {
+        "path": "work/quantitative-annular-deficit.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "9617e59493a831b6400763a2f31d5b8df6100582"
+      },
+      {
+        "path": "work/quantitative-current-mixing.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "8d0be7f535acafa29eb83295af7add58c5e5c9f1"
+      },
+      {
+        "path": "work/rare-three-site-selfsource-calibration.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "dd00307533bbee8818ddef0743aa6a9aa72fa120"
+      },
+      {
+        "path": "work/real-tilt-energy-balance.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "7670b042559ec3d78fb5a5405e5d73622ce9ebd8"
+      },
+      {
+        "path": "work/reciprocal-transform-obstruction.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "c5678a0ccd9c0ac3a89ccfe53af4e629419509c7"
+      },
+      {
+        "path": "work/reflected-two-current-locality.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "005a3442b6238373e374bbc8f9914d07a91bd2b3"
+      },
+      {
+        "path": "work/relative-deletion-potential.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "e7202d8400e42ac24fae13920def1d36b3906a41"
+      },
+      {
+        "path": "work/remote-deletion-prefix-variation.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "7f1639bf6042ef778dae2f49feba84d2c0587901"
+      },
+      {
+        "path": "work/review-all-scale-linear-observation.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "3d75f6f0d215f4f95263a20b639affbf6f46e618"
+      },
+      {
+        "path": "work/review-annealed-local-current-refresh.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "c17d348f98c15b4cef9d6864c2a51245343c14dd"
+      },
+      {
+        "path": "work/review-annular-annealed-input.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "9c59abb8ec3e68cfa0098f80598d5d707f5918b3"
+      },
+      {
+        "path": "work/review-bulk-gaussian-reveal-calibration.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "23f8d3483e9888ffaab879087955f408b9fa5544"
+      },
+      {
+        "path": "work/review-centered-endpoint-contraction.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "2f59855c8bee59b3538115f16fd3e18953437a16"
+      },
+      {
+        "path": "work/review-collision-conditioned-branch-mass.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "1e97d83fd34dc0e193576ed41214d02aa00edcd5"
+      },
+      {
+        "path": "work/review-complete-mask-cubic-gain.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "fc1436fca82e3635e1dd414e9f233e760cacaa4d"
+      },
+      {
+        "path": "work/review-complete-mask-relative-calibration.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "26c5b8b485227400b2f7607ecc891777c56d5586"
+      },
+      {
+        "path": "work/review-complete-odd-annular-bound.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "1ef0e30ec89ea1d9d7d868a0caf68819f5c235fc"
+      },
+      {
+        "path": "work/review-complete-source-center-and-tail.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "fcb45c7892deb944638b9db6772790d2183e0606"
+      },
+      {
+        "path": "work/review-complete-source-separation.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "a2a75f2933546583f0045892a843254a6459109f"
+      },
+      {
+        "path": "work/review-complete-taylor-local-limit.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "db1082855ee2d18c485a61a3675d2c1d90604e4f"
+      },
+      {
+        "path": "work/review-complete-taylor-source-transport.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "7a812738a4d45d90dff418cde3facf0e3455927e"
+      },
+      {
+        "path": "work/review-complete-taylor-transport-rate.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "b29eef5c3f62ec88ab9aa05624748ef3e4636677"
+      },
+      {
+        "path": "work/review-concurrent-common-source-forest-batch12.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "ae96c0b6252eb3a718f40729f16421c24d49bedf"
+      },
+      {
+        "path": "work/review-concurrent-critical-annulus.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "1588ad5c4fb9627000bf41daba54616c8c425a64"
+      },
+      {
+        "path": "work/review-concurrent-odd-source-consequence.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "c2ee9d668f7baf4753649a3e3be411f09c42fa99"
+      },
+      {
+        "path": "work/review-concurrent-odd-source-deficit.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "20260d5334b83c438235f3477fc87ceefb206cfc"
+      },
+      {
+        "path": "work/review-concurrent-parallel-modulus-batch11.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "386858ae04c1ebb28b28947e4509263e15426cfe"
+      },
+      {
+        "path": "work/review-concurrent-path-and-spectral-batch9.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "f97f51c510711ecccbcdc7812e92676be9b5108d"
+      },
+      {
+        "path": "work/review-concurrent-singleton-transport-batch11.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "c78984d15aad77222dc534a3a1dcf01c0392b732"
+      },
+      {
+        "path": "work/review-conditional-boundary-projection-continuity.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "8194bd713f80324abc4cc8d76b283f2868547da2"
+      },
+      {
+        "path": "work/review-conditional-boundary-projection-peer.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "38f6cfb57f98f9cbb134b83b75293793b50c2253"
+      },
+      {
+        "path": "work/review-contact-transport.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "3e2836b2c3449a7556646d843dd0ff624340df9c"
+      },
+      {
+        "path": "work/review-critical-bubble-hardy-input.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "a70be4037516c65b9fbe33014f6f826e7b38e5bf"
+      },
+      {
+        "path": "work/review-critical-regular-annulus.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "1ed302d269cda665207b79037b6d3f034a669633"
+      },
+      {
+        "path": "work/review-cycle-cut-contact.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "0e1a050fbcf54be918ea6be46fe1c72330b4240f"
+      },
+      {
+        "path": "work/review-deletion-kernel-response.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "db04d081c145cff49f9fac39fa12b54d28247b5c"
+      },
+      {
+        "path": "work/review-deterministic-pivot-certificate.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "41dc8392430fd8589bc3f3a2dc40de500477f118"
+      },
+      {
+        "path": "work/review-deterministic-scale-interface.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "f0a5a3404e5e14919111b2c81a83050d3254a369"
+      },
+      {
+        "path": "work/review-direct-component-response.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "1711052338462035e97e5e9c4d4fe28e63015831"
+      },
+      {
+        "path": "work/review-dlr-gaussian-smoothing.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "c5e4c85ad915a45965d9a2540f18271837e93977"
+      },
+      {
+        "path": "work/review-dlr-score-stein-and-sources.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "aea473f82de42b786d591a38a7e6b836438e0960"
+      },
+      {
+        "path": "work/review-dlr-score-white-noise.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "ccce48c3fb6078a64e8a94415b1344282461ae9a"
+      },
+      {
+        "path": "work/review-dss-hessian-and-loewner.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "e4347d547e57c0f841b66add764f598f306f675b"
+      },
+      {
+        "path": "work/review-dss-signed-energy-root.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "48dce8fd3846b8f18afabdda27a8919c13b9d469"
+      },
+      {
+        "path": "work/review-endpoint-resolvent-interface.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "f66907275ad0a7653a520a41e0b3aee3a5fcb7a6"
+      },
+      {
+        "path": "work/review-envelope-information-boundary.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "49eee090ea00540a3202ee56b8934b59e341e319"
+      },
+      {
+        "path": "work/review-even-local-fields-full-sequence.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "74f8dcf790d099c1891df55f51a27257f570c5f2"
+      },
+      {
+        "path": "work/review-even-local-fields-source-audit.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "9318fa5141372440f5fac280ee30e16eced3fe2e"
+      },
+      {
+        "path": "work/review-even-taylor-current-record.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "e633a2b3ab3a32515f85904b8fba12ef48c77f1c"
+      },
+      {
+        "path": "work/review-even-taylor-surplus.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "a47c5f112f371a6dd52c73e07b86e9748e52b0c4"
+      },
+      {
+        "path": "work/review-exact-checkers-batch12.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "18a6e9087abe8c83aa9a5b2108df34e831906458"
+      },
+      {
+        "path": "work/review-fan-folded-cjn-batch12.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "5e44c94758f12e9704c21a9bd0291a22501a65f6"
+      },
+      {
+        "path": "work/review-fifteenth-batch-report.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "11da9429304451902ad0deaf4fbf252eee342d53"
+      },
+      {
+        "path": "work/review-fifteenth-batch-scope.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "4031a6b3d9d3231b6a71b4ac23acf0b8f5d5cc25"
+      },
+      {
+        "path": "work/review-final-batch12-scope.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "ad2128bbac5a7243b6338bfaa51cfe12068dd9e1"
+      },
+      {
+        "path": "work/review-finite-cube-source-adoption.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "c58aed64b60e181415203e3bdbb882ce582e4ffd"
+      },
+      {
+        "path": "work/review-finite-source-reflection.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "fdb30bcba50b801699e267ecb844ef4b02001306"
+      },
+      {
+        "path": "work/review-finite-tilt-endpoint-response.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "e0d6ff767b398c9f3613e91604a48d84a42db7ad"
+      },
+      {
+        "path": "work/review-first-exit-hardy-potential.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "a9524f1810c0980ef9ba7b4d9cf376cc03e4daf9"
+      },
+      {
+        "path": "work/review-fixed-endpoint-and-vector-contact-batch10.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "789b6e5eda09d723872d2459857fa51a33fa37fa"
+      },
+      {
+        "path": "work/review-fourteenth-batch-report.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "c787ce05fcb71b9ebb387c7e9fc9d4eadd1e1334"
+      },
+      {
+        "path": "work/review-fourteenth-batch-scope.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "49c516fbedcdc3b450cb6df4c8bd22c5dba7a793"
+      },
+      {
+        "path": "work/review-fourth-cumulant-and-signed-energy.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "3fa3c004019c7f50e84860d23e0ead848cc9e1fa"
+      },
+      {
+        "path": "work/review-fourth-moment-variance-independent.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "775b7bf7b2b5d184791615e21a7f5a59f988a506"
+      },
+      {
+        "path": "work/review-fourth-moment-variance.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "4c3090e3b482f1642047e3bf7716dfb3e2de1cac"
+      },
+      {
+        "path": "work/review-free-boundary-deficit.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "fa6a477f279d615b924ca3aec0cfca8698c8c302"
+      },
+      {
+        "path": "work/review-full-current-boundary-source.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "3fa5b45019a784c95852cae6bf98995fc628016f"
+      },
+      {
+        "path": "work/review-full-source-gaussian-center.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "2a6930f86d9566a493cb8724441dfe66e0e17309"
+      },
+      {
+        "path": "work/review-full-taylor-ghost-annulus-supplement.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "2817a6bd84572c6ba3978bb00c7a8f5f2f27e09a"
+      },
+      {
+        "path": "work/review-full-taylor-ghost-annulus.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "77d63c0d0eaa1a32406e2bea3c354552e4be6cc9"
+      },
+      {
+        "path": "work/review-full-taylor-polynomial-density.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "3dd5f803ee4da2ed963a33de639ed4d4b12258bf"
+      },
+      {
+        "path": "work/review-full-taylor-vacuum-response.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "cc0375d2cc8d7d25bb980f2c548986a64bc226c3"
+      },
+      {
+        "path": "work/review-gaussian-amplitude-record.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "018c0ca50818d252ddf02309ed95c3c738ba9027"
+      },
+      {
+        "path": "work/review-gaussian-contact-quantitative-lower-bound.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "bd652db9d256a64470b290e98692a488887986f0"
+      },
+      {
+        "path": "work/review-gaussian-convolution-root.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "f3d7a7eb23c0295b6b49aad3a6eb497fbdb2d9c0"
+      },
+      {
+        "path": "work/review-gaussian-dilation-and-tails.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "8ab65f88d83dcafa83b31b29997fd5f6a5eff667"
+      },
+      {
+        "path": "work/review-gaussian-dissipation-sign-gap.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "f52a4a6538bf8f18e8b9fcd1ba6c6c357e4531c9"
+      },
+      {
+        "path": "work/review-gaussian-law-flow-independent.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "2737ed01f34bd3db59c783afe091b0fb4498bcd0"
+      },
+      {
+        "path": "work/review-gaussian-law-flow-root.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "1f70ecc07d9a4695bcfcdb76b276e999f14f5451"
+      },
+      {
+        "path": "work/review-gaussian-observation-heat-criterion.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "c126b5dfa67ac39077cbbe71dd74fdb5abb40caa"
+      },
+      {
+        "path": "work/review-gaussian-radius-memory.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "308e6f30e3721ef63d237bfa3fd3dba14705f4c9"
+      },
+      {
+        "path": "work/review-gaussian-radius-positive-moments.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "f4a0f5c478952b982c17e80adc70d60654621fb5"
+      },
+      {
+        "path": "work/review-gaussian-variance-coercivity-full-sequence.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "885250148a12cb67698b93e62f16c6b8a4448a8b"
+      },
+      {
+        "path": "work/review-gaussian-variance-coercivity-root.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "03a30dceaf628430576f8d1a5f2f5c7967a63868"
+      },
+      {
+        "path": "work/review-ghost-field-removal-independent.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "8cd7facf19238149f388f8dcfe31cdeb4c6c4c53"
+      },
+      {
+        "path": "work/review-ghost-field-removal.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "6bfce97d4d257e23b9b96f55e5ef5f0c5b0c43aa"
+      },
+      {
+        "path": "work/review-green-localization-critical-flux.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "aa305c2f10d2aba092a7f09596f10060bf00e586"
+      },
+      {
+        "path": "work/review-growing-block-full-sequence.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "00390d5e22274d899ad006a2741282e0569bd508"
+      },
+      {
+        "path": "work/review-growing-block-source-audit.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "f61492aeaac617734cd2dea4ccb36689a629f2c2"
+      },
+      {
+        "path": "work/review-growing-window-pair-iic-adoption.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "f8559ad78aab5bd5d3ba9d4ea1d91292219dd825"
+      },
+      {
+        "path": "work/review-higher-annular-insertion-root.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "e8c5273735243d53f806010b7fe6b73af9e0db88"
+      },
+      {
+        "path": "work/review-iic-lee-yang-response.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "52011e434448b6a3336767c560ff52accc963f08"
+      },
+      {
+        "path": "work/review-interaction-source.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "fc512b7c2473814388e935b124e23403764d5c8a"
+      },
+      {
+        "path": "work/review-late-augmentation-obstructions.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "dcca8353fc51aaabfb5c3f5083cc76b6c72b9f17"
+      },
+      {
+        "path": "work/review-late-folded-current-measures.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "f64c0b87bbb15d64b027fc1e16d2fff374bb5743"
+      },
+      {
+        "path": "work/review-late-odd-source-mixing.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "d04f3c898bf132231b006fff5dd37b5fdb0ff39e"
+      },
+      {
+        "path": "work/review-lattice-deficit-dissipation.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "e711b9dc417b930ede5fb650c61b39a76333d9cb"
+      },
+      {
+        "path": "work/review-lee-yang-addenda.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "0c363e5e1973a05af5bb193d67671479b4ddbe89"
+      },
+      {
+        "path": "work/review-lee-yang-coordinates.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "5eee36328664632df425bc04ab68a025c38bfa5e"
+      },
+      {
+        "path": "work/review-lifetime-surviving-covariance.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "02d31c7f2ce2001b48cf4ac4859086be806ef7d3"
+      },
+      {
+        "path": "work/review-lipschitz-moments-full-sequence.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "75e7aae592c5c36edc1e525e43f2bd40123b79f1"
+      },
+      {
+        "path": "work/review-lipschitz-moments-source-audit.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "fc4d6a6da8258be917487460e5b6691da8d58798"
+      },
+      {
+        "path": "work/review-local-amputation-and-degree-four.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "0e5b06d842856a2e452b37f187c77e6bd1fac53d"
+      },
+      {
+        "path": "work/review-local-amputation-root.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "6f3012ecb21ec92ff86a07722db8eff0678ab30a"
+      },
+      {
+        "path": "work/review-local-odd-field-projection.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "f8232acadd99049a61f2992dd63fe67509b766ba"
+      },
+      {
+        "path": "work/review-local-pin-flux-adoption.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "85122bd6ec2e3f621f501de8a1384062d22ac9e2"
+      },
+      {
+        "path": "work/review-local-source-and-annular-comparison.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "966607a5aade847f043869e745d401ed9b8700fe"
+      },
+      {
+        "path": "work/review-macroscopic-spread-targeted.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "51cd96a229735df722d3d8500e9a714e653e9d8b"
+      },
+      {
+        "path": "work/review-marked-source-local-comparison.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "ffb86788b0174261c440b5b972f2681f30fbbdc8"
+      },
+      {
+        "path": "work/review-massive-green-covariance-boundary.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "5071de888c3237a23222d8a19c1be29d079bb2e5"
+      },
+      {
+        "path": "work/review-massive-green-geometry.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "ce5aefaff0d036b368d8a009d15b7eb2cdb08c05"
+      },
+      {
+        "path": "work/review-native-capacity-oracle.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "3cead48fd1d0fa2bed91802cc68bfa44b89d9a5e"
+      },
+      {
+        "path": "work/review-native-collision-and-occupation.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "5ce8d04f93f848a47d4d16d6fbbcab871b5ae357"
+      },
+      {
+        "path": "work/review-native-dipole-translation.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "453ae58a8cfb14d40a1f5021c33afc8c1646f050"
+      },
+      {
+        "path": "work/review-native-gaussian-convolution.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "22b77057fc8688646de522e8d23a78df980a0a5e"
+      },
+      {
+        "path": "work/review-native-history-forgetting.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "250d0f956bc49aa279a6d298bdb13c336d30ae7d"
+      },
+      {
+        "path": "work/review-native-history-root.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "3e367f59ddfb286aeb32eb833f5be3a4c534cef6"
+      },
+      {
+        "path": "work/review-native-path-capacity-root.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "ea79b58abed9c26605c670271b0cca2ae01196f3"
+      },
+      {
+        "path": "work/review-native-path-capacity.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "ee19883b4bcf95ac623a0651b2147f578c5a5061"
+      },
+      {
+        "path": "work/review-native-prediction-hit-kernel.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "0487dcd3619dda5047e12446958ced8483bcabc9"
+      },
+      {
+        "path": "work/review-nineteenth-batch-report.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "318d8c09ae09ec5dec433e463fd8d05ecf53c654"
+      },
+      {
+        "path": "work/review-nineteenth-batch-root.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "f555b0722dd541691ed00ce419be2eacd26ecc05"
+      },
+      {
+        "path": "work/review-normalized-fourth-macroscopic-spread.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "3b0033056a96d8a500dfca4de653a910736ed9c7"
+      },
+      {
+        "path": "work/review-occupied-source-components.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "94e094a55147bd8a26a69757d1ab9fcd7f1346ad"
+      },
+      {
+        "path": "work/review-pair-palm-signed-flow.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "09318cbcc9f42ed93f78c0410aeb3bd8d8601cec"
+      },
+      {
+        "path": "work/review-peer-3.3.5-native-transfer.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "2b287dbfdbda07e8edfa6c40ceb3a7b1cd527274"
+      },
+      {
+        "path": "work/review-peer-deletion-transport.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "cbdd222e41c54e14ae5693cb41bae7ed06c3dc82"
+      },
+      {
+        "path": "work/review-pinning-and-inverse-covariance.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "2bc89f0bad87a97b5d2d6909b7bd789ace4935ca"
+      },
+      {
+        "path": "work/review-positive-lattice-covariance-boundary.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "0327cfbd315eb2ce5d37428b15a9536cece8699d"
+      },
+      {
+        "path": "work/review-positive-probe-packing.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "d3b514cb200547aa712bff03e6184dbc5c702806"
+      },
+      {
+        "path": "work/review-positive-tail-lee-yang.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "d757bb8c18a63d2772ad5e7cb5b9d689ad6f3b59"
+      },
+      {
+        "path": "work/review-positive-tilt-and-pinning-root.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "3bc06970b7f75c80754b5a9ca8b47619e5def80f"
+      },
+      {
+        "path": "work/review-positive-tilt-profile-batch11.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "a18353fdf5bd126815f084e5972ee3d855b21034"
+      },
+      {
+        "path": "work/review-quantitative-annular-deficit.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "37311433443fd5388fffaf882c5399f810b9b7f0"
+      },
+      {
+        "path": "work/review-quantitative-current-mixing-root.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "90a7cbadce4d5ef4276196f3dacdea5a3b314c7e"
+      },
+      {
+        "path": "work/review-quantitative-current-mixing.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "c186142464c1f3a9e036b8e13f1cf3bda2141501"
+      },
+      {
+        "path": "work/review-radius-vacuum-boundary-root.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "ebae5d4bf975cfde87aa217080de4884ec89ae5b"
+      },
+      {
+        "path": "work/review-rare-three-site-selfsource-calibration.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "0987c1b26f1b41f712e096a5d7d819550240fc4b"
+      },
+      {
+        "path": "work/review-real-tilt-balance.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "1620168c0271f9db127cfa61e033535d26f7082b"
+      },
+      {
+        "path": "work/review-reflected-two-current-locality.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "31ceda07310f1e695f5e79ca7d24e4f08f1204d1"
+      },
+      {
+        "path": "work/review-remote-deletion-prefix-variation.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "d7a0bacc176c028086d89a0d794a4aec61ae268a"
+      },
+      {
+        "path": "work/review-replica-deletion-iteration.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "c35f052e06d5c2dd362ac025584b00191eaaac16"
+      },
+      {
+        "path": "work/review-root-source-palm.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "b08e72118b73d627b3e013a62426ad04891300c4"
+      },
+      {
+        "path": "work/review-schwartz-defect-tangent.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "ab843aa560dba860a0c352a738500e84d7a189dc"
+      },
+      {
+        "path": "work/review-selected-vacuum-swap-root.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "98e0a75a0d8c165d186d41617cdff6333b681f16"
+      },
+      {
+        "path": "work/review-selected-vacuum-swap.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "d880413e19ce43069ca34c3fcf77a245949fb2ff"
+      },
+      {
+        "path": "work/review-sequence-scale-germ.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "c1899f068a0971af36bcd7fbc832fc85d313223e"
+      },
+      {
+        "path": "work/review-seventeenth-batch-report.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "f5ec454366276843653f13648a013b96f4adc11d"
+      },
+      {
+        "path": "work/review-seventeenth-batch-scope.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "be7048042981be3129f5149f6472539763959a75"
+      },
+      {
+        "path": "work/review-signed-cumulant-current-response.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "c4e9e1258f1ed64609c8d93af79e2cac39a5a0d1"
+      },
+      {
+        "path": "work/review-signed-native-energy-geometric-obstruction.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "bda69edd9bfc31b2974e3414b81d80f4fbe0463e"
+      },
+      {
+        "path": "work/review-sixteenth-batch-report.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "610896daa682d65bfa4ab87c62740b3095113cec"
+      },
+      {
+        "path": "work/review-sixteenth-batch-scope.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "235996e9590351644ab449b2f8b8338dcee45184"
+      },
+      {
+        "path": "work/review-source-component-branch-count.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "ad6489d3321ae2549e8531297452e713e1272032"
+      },
+      {
+        "path": "work/review-source-couplings-and-return-flux-batch10.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "45e5f3b7e6deebda3bddc6d4be341053c0a4b194"
+      },
+      {
+        "path": "work/review-source-multiplicity-and-relay-batch11.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "51d638235c80d1219fdc29bb34f491784b2561b9"
+      },
+      {
+        "path": "work/review-source-normalized-return-flux.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "90ddf7623b9ddcbbd7ab8c863dbcb7eefab7971a"
+      },
+      {
+        "path": "work/review-source-resolved-transport.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "2b89bc76b9e663f9b9ec02dfd3db4fd352177489"
+      },
+      {
+        "path": "work/review-source-window-and-covariance-batch12.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "18e8231f3cae8958e46a005d7f633d8537d05e3b"
+      },
+      {
+        "path": "work/review-spatial-polchinski-checkpoint.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "62dc721f87b2239847cd26863c326f9a5312810a"
+      },
+      {
+        "path": "work/review-square-convolution-native-path.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "fcc676520faf4d360a835cf7226863af6eeeaee9"
+      },
+      {
+        "path": "work/review-surplus-weighted-comparison.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "e62955358e24c2fa5aba967a790e57b1cd77b298"
+      },
+      {
+        "path": "work/review-susceptibility-growth-adoption.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "22771a99697143861cf82558d14db4f56ecc305f"
+      },
+      {
+        "path": "work/review-thermal-and-domain-sources.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "42edd6aae5ec6e9e0a85aec77660d64f3964dfd7"
+      },
+      {
+        "path": "work/review-thirteenth-batch-overview.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "142b2a3472eb89e4e5a3310e15b0c729da9f8951"
+      },
+      {
+        "path": "work/review-thirteenth-batch-scope.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "2e96853231c7b954f6288a927bbab0b2f8a6952a"
+      },
+      {
+        "path": "work/review-total-fiber-capped-interaction.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "898628480c5b86823f402f26ebbdaa785e1d0cac"
+      },
+      {
+        "path": "work/review-transport-adoption.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "2520643e11c99561fe9888236909f599561607eb"
+      },
+      {
+        "path": "work/review-true-deletion-horizon.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "32b25db90d51e6dfcaaf61d1229bd0c48c3af815"
+      },
+      {
+        "path": "work/review-twentieth-batch-report.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "12a901e290186c0b6cd07bf910c4a7dcbef47075"
+      },
+      {
+        "path": "work/review-twentieth-batch-root.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "fa67926db7401f3fbcfcbae74a8f5858c0fcd442"
+      },
+      {
+        "path": "work/review-twenty-fifth-batch-report.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "28e496077553155f226c2370eb18ed7d24762f50"
+      },
+      {
+        "path": "work/review-twenty-first-batch-report.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "5f2a1ca6da095b99279a41528965335b89e6c59a"
+      },
+      {
+        "path": "work/review-twenty-first-batch-root.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "a4ccbd611cd97782f3dcfc9a0f63f75d9108404e"
+      },
+      {
+        "path": "work/review-twenty-fourth-batch-report.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "aa1ea8337da08ddf55f6532aa53dc61507420461"
+      },
+      {
+        "path": "work/review-twenty-fourth-batch-root.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "f4a73544440690b909e2f40f198ec9767beab4c2"
+      },
+      {
+        "path": "work/review-twenty-second-batch-report.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "f2ba6dcd50e2bb5c25963e9334291ac0688247f2"
+      },
+      {
+        "path": "work/review-twenty-second-batch-root.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "3042e8f0f8682ad6747a2ffedf03d8a336cb490f"
+      },
+      {
+        "path": "work/review-twenty-sixth-batch-report.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "745a79e6ca3fa3ee597418671264601eb322c449"
+      },
+      {
+        "path": "work/review-twenty-third-batch-report.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "85854b747d65a9f76533c16c408ca5aed98c43fc"
+      },
+      {
+        "path": "work/review-twenty-third-batch-root.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "9577288cc0d98ba26fa7f55d904b657c9c3a5116"
+      },
+      {
+        "path": "work/review-uniform-four-label-endpoint.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "0a7e94a688a213834333cf5d4a8eb83ed3858e84"
+      },
+      {
+        "path": "work/review-uniform-real-tilt-control.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "93a56db1d7181e44ff3977f1edf03f6e3dabb2fa"
+      },
+      {
+        "path": "work/review-vacuum-count-response.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "ee37ea3e4b641309df5c9cd8d055fc9c9e99c905"
+      },
+      {
+        "path": "work/review-vacuum-cycle-localization.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "c3d700731a0e5340570f2b9909c6d17a94cec885"
+      },
+      {
+        "path": "work/review-variance-density-envelope.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "6b4be6a806115ad2a5baec4053527144ee73ea52"
+      },
+      {
+        "path": "work/review-weighted-clock-source-mass.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "47aeaa27973a4957badcea294ac4815744cb0422"
+      },
+      {
+        "path": "work/review-weighted-occupied-branch-domination.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "9a0bdd7aadab1e6a66e734a8b6f1cf0e529c4f76"
+      },
+      {
+        "path": "work/review-weighted-radial-moment-full-sequence.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "078b625c3d14def3c4b46f5e1504f397522f7414"
+      },
+      {
+        "path": "work/review-weighted-radial-moment-growth.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "6fb412a9d2ceaa262b60fae159a245ed6000c56d"
+      },
+      {
+        "path": "work/review-weighted-radial-moment-pure-power.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "e534138cb1d1cc021c0458143ee26a5208ce06eb"
+      },
+      {
+        "path": "work/schwartz-defect-tangent.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "27ef8230523c78b41ca443801188119f90d42d78"
+      },
+      {
+        "path": "work/selected-vacuum-swap.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "a7b873611d51d627c1dc21c48bd053c1ac6be80e"
+      },
+      {
+        "path": "work/sequence-scale-germ.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "dd9c09ba93a021e22f8db686d06c747068ec2876"
+      },
+      {
+        "path": "work/signed-cumulant-current-response.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "fafd932a14bc0fdf3802e24edbad2d1cff3b8357"
+      },
+      {
+        "path": "work/signed-native-energy-geometric-obstruction.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "14084a4d111471ea6214b54fd8a2af88fd424c72"
+      },
+      {
+        "path": "work/source-audit.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "7e8fab3d2ec44633169cc5c032baa15ba76df1e4"
+      },
+      {
+        "path": "work/source-component-branch-count.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "11e8ee9ddaf392f50a941578ab65c5f25ada32b5"
+      },
+      {
+        "path": "work/source-component-branch-supplement.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "51247c0a2d77de1a76ff5bf0d5b19d71fab75505"
+      },
+      {
+        "path": "work/source-weighted-overlap-boundary.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "7c367bdc7715f4cb3f40c27dbdb136a1a1efd060"
+      },
+      {
+        "path": "work/spatial-polchinski-source-checkpoint.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "97f3a3af0e35ec4059fc7089fd037b4150da55e1"
+      },
+      {
+        "path": "work/surplus-four-point-weighted-comparison.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "6d0bc223a33f97a38bfc7a103e36bebfcf7e7e46"
+      },
+      {
+        "path": "work/total-fiber-capped-interaction.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "7110980745bd65e1ec35e45b35b5dc6b9dcdc9c7"
+      },
+      {
+        "path": "work/true-deletion-horizon.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "b3821c8aba4263f28fd7b7e0d9e748d979b0797a"
+      },
+      {
+        "path": "work/uniform-four-label-endpoint.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "b80bab44f75a16c9e71dfe9337cfb396933243c7"
+      },
+      {
+        "path": "work/uniform-real-tilt-cumulant-control.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "270f374874618814535de6ba772aaec37ca1dda6"
+      },
+      {
+        "path": "work/vacuum-count-response.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "531610e8cc4445968dca887233f556ce0d2afb54"
+      },
+      {
+        "path": "work/vacuum-cycle-localization.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "db30373b1107928d624d7b70b5629c9b4543fd92"
+      },
+      {
+        "path": "work/variance-density-envelope.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "e4d63ad019252def59647351b0bc8caa105bda5d"
+      },
+      {
+        "path": "work/weighted-clock-source-mass.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "00033e30d872de8bd93b3873be65ddfb92379d20"
+      },
+      {
+        "path": "work/weighted-occupied-branch-domination.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "eceef2ccac6342183095c8312586b92c7fc0f007"
+      },
+      {
+        "path": "work/weighted-radial-moment-growth.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "f34ecf77115343006fe9d0a84569de8c71fc78d3"
+      }
+    ]
+  },
+  "proof": {
+    "path": "work/native-adaptive-cover-mass.md",
+    "author": "occupied_proof_review; root contributions to adaptive unions and conditional power-envelope evaluation",
+    "canonical": {
+      "bytes": 15152,
+      "lines": 246,
+      "sha256": "f70890b4a7ef762d499f746d6f090c7442c903747cc820d856473262d3c934da",
+      "git_blob_sha": "11cbf42d195f9d7c043238bbdbcaf39ee78b4436"
+    },
+    "raw": {
+      "bytes": 15032,
+      "lines": 246,
+      "sha256": "3aa3057a490414c2076d62409f4e6618430ee27aa17465adfe2a3b3704116176",
+      "git_blob_sha": "b5713b8acdb228edf0a2de7996397f6a6d8cdd81",
+      "text": "# Native odd-component mass in adaptive small-diameter covers\n\nResearch date: 2026-10-08. Unit Ising 3.3.2. New standalone contribution prepared by occupied_proof_review; root contributed the extension to a union of at most k adaptively chosen sets and the conditional all-scale power-envelope evaluation. This text is newly written and is not a transcription of the previously frozen intake. Non-author review is pending. The source-current law is the original native law throughout.\n\n## 1. Statement and credited inputs\n\nAt the prescribed infinite critical free nearest-neighbor Ising state on Z^3, the original native odd component cannot carry susceptibility-scale Gaussian weight inside a bounded number of sufficiently small sets with nonvanishing probability along the existing SQ sequence. The estimate is an upper concentration bound. It supplies no positive native-mass, native-capacity, collision or Binder estimate.\n\nWrite\n\\[\nG(x-y)=E(\\sigma_x\\sigma_y),\\qquad\n\\chi_N=\\sum_{|z|_\\infty\\le N}G(z),\\qquad\nw_N(z)=e^{-|z|_2^2/(2N^2)},\n\\]\n\\[\nW_N=\\sum_z w_N(z),\\quad\nF_N=G*w_N,\\quad \\lambda_N=F_N(0),\\quad\nV_N=\\sum_{a,b}w_N(a)G(a-b)w_N(b).\n\\tag{NC1}\n\\]\nReal N>=1 is allowed; the closed lattice inequality defines chi_N, equivalently chi_floor(N).\n\nThe proof adopts the following published results from Ising 3.3.3, fetched at the exact repository commit 8da58aa6c594e7e3999ab5d0dd57234a5d518b85:\n\n- [record-scale-occupied-energy.md](https://github.com/ACACIA0047/ising-model/blob/8da58aa6c594e7e3999ab5d0dd57234a5d518b85/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/record-scale-occupied-energy.md), abbreviated OE: blob f6baaca18bf2b7159fca03ac3fe4b31ac9e5527d, 20,716 bytes / 297 lines, SHA256 48a484b479d04f8e34ab3583ae5bfbb758fb9053df11f0818a6f087f7006c986. OE1–OE8 and §6 specify the actual Gaussian endpoint law, actual augmented component, exact near-pair estimates and limit order.\n- [square-root-plane-contacts.md](https://github.com/ACACIA0047/ising-model/blob/8da58aa6c594e7e3999ab5d0dd57234a5d518b85/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/square-root-plane-contacts.md), abbreviated SQ: blob 77a199ed444beac95363118679e9e1748b455c94, 12,087 bytes / 245 lines, SHA256 9f6670858ea3e5181897a00895592d17d6bf17068bdbf47c244c61ecf7d1dcc5. Its selected scales are reused through OE4–OE5.\n- [occupied-energy-and-native-prediction-interface.md](https://github.com/ACACIA0047/ising-model/blob/8da58aa6c594e7e3999ab5d0dd57234a5d518b85/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/occupied-energy-and-native-prediction-interface.md), abbreviated OI: blob bf4bbfe71cf89deeeff27189ce5060a77aa0820f, 25,116 bytes / 240 lines, SHA256 c92ffcf98caf6b4445b0b6f3d16432d2b591d60e5b00381da8aab56fe6d43352. Its native-law distinctions and §6 localization clarify the coupling used below. Its capacity interface is comparison context, not an input to the new upper bound.\n\nAll three complete primary manuscripts were read in the preceding source intake; the new proof depends on the stated OE/SQ formulas, not on their review labels. The present step is the pathwise passage to native adaptive covers, followed by Markov's inequality.\n\nFor the conditional clump comparison only, this note uses the already published [signed-native-energy-geometric-obstruction.md](https://github.com/ACACIA0047/ising-model/blob/3697a11d80889fd7528b783d0475c0cf00db55ff/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/signed-native-energy-geometric-obstruction.md), abbreviated SE, at 3697a11d80889fd7528b783d0475c0cf00db55ff, Git blob 14084a4d111471ea6214b54fd8a2af88fd424c72, 22,229 bytes / 307 lines, SHA256 698d7c7fc0e6d2c107d1fcdd844c3e1fd699bfd234a4e29d148c296fbc295368. Its complete §§1–7 were freshly reopened, particularly the native clump construction in §6 and its radius choice in §7. Only those geometric facts and its explicit conditional power assumption are used; the signed-energy theorem is not needed for NC1–NC17.\n\n## 2. Native law, augmentation and existing near-pair budget\n\nThe probability Q_N^native samples an ordered pair (a,b) with mass\n\\[\n\\pi_N(a,b)=\\frac{w_N(a)w_N(b)G(a-b)}{V_N},\n\\tag{NC2}\n\\]\nthen one actual original integer current n_1 of source boundary a triangle b. Terms with zero correlation have zero mixture weight and require no divided current law.\n\nLet odd(n_1) contain exactly the edges carrying an odd integer count. Define\n\\[\nS=C_a(\\operatorname{odd}(n_1)).\n\\tag{NC3}\n\\]\nThe physical marked vertex a is retained even when a=b cancels from the source set. If it has no incident odd edge its component is the singleton {a}; if it lies on odd cycles, take its entire marked odd component. The adopted fixed-source localization makes the complete augmented component below finite almost surely. For distinct endpoints, parity in its finite odd subcomponents then forces a and b to belong to the same odd-edge component.\n\nGiven the same endpoints and first current, add one independent original sourceless integer current n_2. This produces exactly OE's augmented law Q_N. Its component\n\\[\nK=C_a(\\{e:n_1(e)+n_2(e)>0\\})\n\\]\nuses the full positive union support, including every vacuum attachment. Thus S is contained in K samplewise. Define\n\\[\n\\xi_N=\\frac1{\\chi_N}\\sum_{z\\in S}w_N(z)\\delta_{z/N},\n\\qquad\n\\mu_N=\\frac1{\\chi_N}\\sum_{z\\in K}w_N(z)\\delta_{z/N}.\n\\tag{NC4}\n\\]\nBoth measures are finite and 0<=xi_N<=mu_N under this coupling. The marginal law of S remains Q_N^native. No current is conditioned on a source collision or on an occupied-branch event.\n\nOE3 and OE6 give, in this original infinite critical state,\n\\[\nW_N\\asymp N^3,\\quad \\lambda_N\\asymp\\chi_N,\\quad\nV_N\\asymp W_N\\chi_N,\\quad 0\\le F_N(z)\\le\\lambda_N,\n\\]\n\\[\nQ_N(z,u\\in K)\\le\\frac{2F_N(z)G(z-u)F_N(u)}{V_N}.\n\\tag{NC5}\n\\]\nAll repeated query sites are included. For\n\\[\nA_r=\\{(x,y):|x-y|_\\infty\\le r\\},\\qquad 0\\le r\\le1,\n\\]\nTonelli and w_N<=1 consequently give the existing OE7 bound\n\\[\n\\begin{aligned}\nE_{Q_N}[(\\mu_N\\otimes\\mu_N)(A_r)]\n&\\le\\frac{2\\lambda_N^2}{V_N\\chi_N^2}\n \\sum_z w_N(z)\\sum_{|u-z|_\\infty\\le rN}w_N(u)G(u-z)\\\\\n&\\le\\frac{2\\lambda_N^2W_N}{V_N\\chi_N^2}\\,\n \\chi_{\\lfloor rN\\rfloor}\n \\le C\\frac{\\chi_{\\lfloor rN\\rfloor}}{\\chi_N}.\n\\end{aligned}\n\\tag{NC6}\n\\]\nThe endpoint Gaussian in NC2 is unchanged; the radius r is only an observer restriction.\n\nRetain exactly the deterministic SQ radii N_j=floor(n_j/16), after deleting zeros, repetitions and a fixed finite beginning, as specified in OE4–OE5. On these scales,\n\\[\n\\frac{\\chi_m}{\\chi_N}\n \\le C\\left(\\frac{m+1}{N+1}\\right)^{3/2},\n \\qquad 0\\le m\\le N,\\qquad N=N_j.\n\\]\nHence OE8 is\n\\[\nE_{Q_N}[(\\mu_N\\otimes\\mu_N)(A_r)]\n \\le C(r+N^{-1})^{3/2},\\qquad\n0\\le r\\le1,\\quad N=N_j.\n\\tag{NC7}\n\\]\nAt r=0 the diagonal lattice atoms remain present. The exponent 3/2 here is a near-diagonal pair-mass exponent. NC7 is not a uniform bound for critical-order Riesz energy.\n\n## 3. Adaptive cover theorem\n\nLet epsilon>0, let k>=1 be a deterministic integer, and let 0<=r<=1 be deterministic. The parameters may depend on N. Let D_1,...,D_k be any subsets of Z^3 satisfying\n\\[\n\\operatorname{diam}_\\infty(D_i/N)\\le r.\n\\tag{NC8}\n\\]\nEmpty sets are allowed. The sets may be selected after seeing the complete native record; there is no independence assumption and no restriction on their locations. Put A=union_i D_i.\n\nThe following inequality holds for every coupled record and every such choice:\n\\[\n\\xi_N(A/N)^2\n \\le k\\,(\\mu_N\\otimes\\mu_N)(A_r).\n\\tag{NC9}\n\\]\nTo prove it, disjointize in the given order:\n\\[\nD'_1=D_1,\\qquad D'_i=D_i\\setminus\\bigcup_{h<i}D_h.\n\\]\nThe D'_i have the same union, remain of diameter at most rN and are mutually disjoint. If x_i=xi_N(D'_i/N), then\n\\[\n\\left(\\sum_i x_i\\right)^2\\le k\\sum_i x_i^2.\n\\]\nMoreover,\n\\[\n\\begin{aligned}\n\\sum_i x_i^2\n&=\\sum_i(\\xi_N\\otimes\\xi_N)\n       ((D'_i/N)\\times(D'_i/N))\\\\\n&\\le(\\xi_N\\otimes\\xi_N)(A_r)\n \\le(\\mu_N\\otimes\\mu_N)(A_r).\n\\end{aligned}\n\\]\nThe first inequality uses disjoint pair sets contained in A_r. Without disjointization it would count some pairs repeatedly. This proves NC9.\n\nDefine the largest native weighted mass coverable in this way by\n\\[\n\\mathcal C_{N,k,r}(S)\n=\\sup_{\\substack{D_1,\\ldots,D_k\\subset\\mathbb Z^3\\\\\n                 \\operatorname{diam}_\\infty(D_i)\\le rN}}\n \\frac1{\\chi_N}\\sum_{z\\in S\\cap(\\bigcup_iD_i)}w_N(z).\n\\tag{NC10}\n\\]\nThe supremum is measurable: each nonempty finite-diameter lattice subset is finite, there are countably many such finite subsets, and k is finite. All quantities are bounded above by W_N/chi_N. An optimizer need not be chosen. Taking the supremum in the pathwise NC9, followed by expectation and Markov, proves\n\\[\n\\boxed{\nE_{Q_N^{\\rm native}}\\mathcal C_{N,k,r}^2\n \\le Ck\\,\\frac{\\chi_{\\lfloor rN\\rfloor}}{\\chi_N},\n\\qquad\nQ_N^{\\rm native}(\\mathcal C_{N,k,r}\\ge\\varepsilon)\n \\le\\min\\left\\{1,\\frac{Ck}{\\varepsilon^2}\n                   \\frac{\\chi_{\\lfloor rN\\rfloor}}{\\chi_N}\\right\\}.\n}\n\\tag{NC11}\n\\]\nThis susceptibility-ratio version holds for every real N>=1 covered by NC6. On the SQ sequence it becomes\n\\[\n\\boxed{\nE_{Q_N^{\\rm native}}\\mathcal C_{N,k,r}^2\n \\le Ck(r+N^{-1})^{3/2},\n\\qquad\nQ_N^{\\rm native}(\\mathcal C_{N,k,r}\\ge\\varepsilon)\n \\le\\min\\{1,Ck\\varepsilon^{-2}(r+N^{-1})^{3/2}\\}.\n}\n\\tag{NC12}\n\\]\nConstants are independent of the locations and adaptive selection rule. There is no spatial grid union bound.\n\nIn particular, for any native-measurable D_N with deterministic diameter bound diam_infinity(D_N/N)<=r_N and any epsilon>0,\n\\[\nQ_N^{\\rm native}\n \\left(\\sum_{z\\in S\\cap D_N}w_N(z)\\ge\\varepsilon\\chi_N\\right)\n \\le\\min\\{1,C\\varepsilon^{-2}(r_N+N^{-1})^{3/2}\\},\n \\quad N=N_j.\n\\tag{NC13}\n\\]\nIf k_N(r_N+N^{-1})^{3/2}->0, NC12 says that the maximum susceptibility-normalized native weight carried by at most k_N such sets tends to zero in L^2 and in probability along these selected scales. This conclusion is about covered weight, not total native weight.\n\n## 4. Mesoscopic clumps and the deterministic-record calibration\n\nFor fixed A_0,epsilon>0, take r_N=A_0 N^{-1/2}, for all sufficiently large N. NC13 gives\n\\[\nQ_N^{\\rm native}\n \\left(\n \\begin{array}{c}\n \\text{some lattice set D of diameter at most }A_0N^{1/2}\\\\\n \\text{satisfies }\\sum_{z\\in S\\cap D}w_N(z)\\ge\\varepsilon\\chi_N\n \\end{array}\n \\right)\n \\le C_{A_0,\\varepsilon}N^{-3/4},\n \\qquad N=N_j.\n\\tag{NC14}\n\\]\nThe phrase \"some set\" is the countable supremum event of NC10. Its center may depend on the native record. For k_N such clumps the bound is C_{A_0,epsilon} k_N N^{-3/4}, capped at one.\n\nFor a separate conditional evaluation, now assume the additional two-sided power envelope used in SE:\n\\[\nc(1+|x|_\\infty)^{-p}\\le G(x)\\le C(1+|x|_\\infty)^{-p},\n\\qquad 1<p\\le3/2.\n\\tag{NC15}\n\\]\nThis assumption is not a conclusion of OE or the present note. Shell summation gives chi_L asymp (L+1)^(3-p) for all real L>=0. Therefore NC11, without restriction to SQ, proves\n\\[\nQ_N^{\\rm native}(\\mathcal C_{N,k,r}\\ge\\varepsilon)\n \\le\\min\\{1,Ck\\varepsilon^{-2}(r+N^{-1})^{3-p}\\},\n\\quad 0\\le r\\le1,\\quad N\\ge1.\n\\tag{NC16}\n\\]\nThe constants may depend on the fixed power-envelope constants and p.\n\nThe already published SE §6 constructs a connected Eulerian clump with asymptotically k_0^3 vertices inside a cube of diameter O(k_0), then attaches a path of length floor(N). The only odd-degree vertices are the attachment point and the other endpoint. Assigning one current unit to the chosen graph and zero to its other incident edges verifies that it is an admissible native odd-component record in every containing finite free box. SE §7 takes k_0 asymp N^(p/3).\n\nConsequently its clump lies in a fixed macroscopic core, has at least c_0 N^p vertices and diameter at most A_0 N^(p/3). On |z|_infinity<=MN, the Gaussian satisfies w_N(z)>=exp(-3M^2/2). Such a clump therefore carries Gaussian weight at least c_1 N^p. Since chi_N asymp N^(3-p), this is normalized mass at least c_2 N^(2p-3).\n\nMore generally, take any fixed A_0,c_1>0 and any deterministic integer k>=1. In NC16 put r=A_0 N^(p/3-1), for sufficiently large N, and epsilon=c_2 N^(2p-3), choosing c_2 from the upper bound for chi_N. It follows that\n\\[\n\\boxed{\nQ_N^{\\rm native}\\left(\n\\begin{array}{c}\n\\text{there are at most k sets D_i of diameter }\\le A_0N^{p/3}\\\\\n\\text{with }\\sum_{z\\in S\\cap(\\bigcup_iD_i)}w_N(z)\\ge c_1N^p\n\\end{array}\\right)\n\\le\\min\\{1,CkN^{\\,3-2p-p^2/3}\\}.\n}\n\\tag{NC17}\n\\]\nIndeed the exponent is\n\\[\n-2(2p-3)+(p/3-1)(3-p)=3-2p-p^2/3.\n\\]\nThis is a bound on an adaptive cover event and hence on any family of SE-type records with the displayed mass and diameter properties.\n\nFor p=3/2, NC17 gives CkN^(-3/4), capped at one, for every sufficiently large real N under NC15. No SQ restriction is needed for this conditional conclusion. For fixed k the exponent is negative precisely when p>3(sqrt(2)-1); in the lower part of SE's stated interval this budget may give no decay. In contrast, the unconditional SQ assertion NC12 remains valid without any power envelope.\n\nThe geometric construction and its native admissibility belong to SE and its credited predecessor; NC17 is the new original-law probability upper bound obtained from OE's actual-law near-pair estimate. No optimal prediction-energy calculation is used. The conditional size and power premises do not assert that the actual native component realizes a clump. The probability bound is compatible with SE's strictly positive weight of each admissible record in each containing finite free box, which supplies no probability lower bound uniform in N.\n\n## 5. Limit order and remaining gate\n\nAll coupling and estimates are statements about actual currents at fixed N. The adopted OE/OI construction first fixes a finite source cutoff, exhausts true free outer boxes at the prescribed critical coupling, retains complete augmented component records and the first-current parity information, and removes the endpoint cutoff by the original mixture total-variation bound. Summable Gaussian observer tails are controlled separately. It does not condition on infinite parity data or assume a convergence rate uniform in N.\n\nAfter this actual infinite law is constructed, NC9 is a pointwise set inequality in its coupled components, and NC6–NC7 are already infinite-law expectation estimates. No limit of adaptively chosen finite-volume sets or interchange with a supremum is required. Only then is N sent along the fixed SQ sequence.\n\nThe theorem controls an upper concentration tail for the native odd component. It does not supply a susceptibility-scale lower bound for its total Gaussian mass. Even a large augmented measure can coexist with a small native one. In particular, neither NC12 nor NC17 gives a probability bounded away from zero that a native set supports a probability measure with uniformly bounded regularized 3/2-energy. That native critical-energy event remains the missing premise in OE19 and the stronger credited NP/OI capacity interface. No four-source collision-conditioned law is substituted, and no positive Binder amplitude or conformal field-limit claim is made.\n",
+      "remote_blob_verified": true
+    },
+    "canonical_replacements": [
+      {
+        "from": "Research date: 2026-10-08. Unit Ising 3.3.2. New standalone contribution prepared by occupied_proof_review; root contributed the extension to a union of at most k adaptively chosen sets and the conditional all-scale power-envelope evaluation. This text is newly written and is not a transcription of the previously frozen intake. Non-author review is pending. The source-current law is the original native law throughout.",
+        "to": "Research batch 31, **Ising 3.3.2**, 2026-10-08. Prepared by occupied_proof_review, with root contributions to adaptive unions and the conditional power-envelope evaluation. The [complete non-author review](review-native-adaptive-cover-mass.md) is by branch_energy_audit. The [source index](../input/batch31-source-index.json) binds the full author text, this single provenance-only replacement and the final proof. The original native source-current law is retained throughout; the complete fixed-lattice conformal-limit target remains open.",
+        "scope": "Single third-line provenance-only replacement"
+      }
+    ],
+    "exact_inverse_verified": true,
+    "unchanged_display_blocks": 26,
+    "unchanged_NC_tags": 17,
+    "root_reading": "Complete 246-line raw and canonical text read and new mathematics reconstructed; no fresh full upstream primary-paper audit claimed"
+  },
+  "complete_non_author_review": {
+    "path": "work/review-native-adaptive-cover-mass.md",
+    "reviewer": "branch_energy_audit",
+    "bytes": 20288,
+    "lines": 150,
+    "sha256": "99cdc91befe3a3be191e9826841c58794baa6db091fd89501e5712d74f4f2961",
+    "git_blob_sha": "7b6ed0e144d8abec1c3ffdf8bdf5919c72cd5e98",
+    "decision": "PASS for complete canonical NC1-NC17",
+    "scope": "Complete author and canonical text; role/dependency limitations in the complete review. This reviewer previously contributed to OL/WB."
+  },
+  "source_verification": {
+    "schema": "batch31-source-check-v1",
+    "checked_at_utc": "2026-10-08 01:16:18 UTC",
+    "reading_scope_note": "Fresh reading occurred earlier in this same continuation as recorded in the complete NC review; this check refreshes complete bytes, not a new claim of reading every input. Upstream primary-paper proofs and the deeper fixed-source screen retain their previous scopes.",
+    "sources": [
+      {
+        "label": "OE",
+        "repository": "ACACIA0047/ising-model",
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/record-scale-occupied-energy.md",
+        "ref": "8da58aa6c594e7e3999ab5d0dd57234a5d518b85",
+        "bytes": 20716,
+        "lines": 297,
+        "sha256": "48a484b479d04f8e34ab3583ae5bfbb758fb9053df11f0818a6f087f7006c986",
+        "git_blob_sha": "f6baaca18bf2b7159fca03ac3fe4b31ac9e5527d",
+        "returned_blob": "f6baaca18bf2b7159fca03ac3fe4b31ac9e5527d",
+        "complete_utf8_retrieval_verified": true,
+        "reading_scope": {
+          "root": "full fresh",
+          "non_author_reviewer": "full fresh",
+          "author": "full preceding intake"
+        },
+        "use": "Actual-law pair budget and Gaussian normalization; adopted",
+        "url": "https://github.com/ACACIA0047/ising-model/blob/8da58aa6c594e7e3999ab5d0dd57234a5d518b85/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/record-scale-occupied-energy.md"
+      },
+      {
+        "label": "OI",
+        "repository": "ACACIA0047/ising-model",
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/occupied-energy-and-native-prediction-interface.md",
+        "ref": "8da58aa6c594e7e3999ab5d0dd57234a5d518b85",
+        "bytes": 25116,
+        "lines": 240,
+        "sha256": "c92ffcf98caf6b4445b0b6f3d16432d2b591d60e5b00381da8aab56fe6d43352",
+        "git_blob_sha": "bf4bbfe71cf89deeeff27189ce5060a77aa0820f",
+        "returned_blob": "bf4bbfe71cf89deeeff27189ce5060a77aa0820f",
+        "complete_utf8_retrieval_verified": true,
+        "reading_scope": {
+          "root": "full fresh",
+          "non_author_reviewer": "full fresh",
+          "author": "full preceding intake"
+        },
+        "use": "Native/augmented and fixed-source limit distinctions; capacity results comparison only",
+        "url": "https://github.com/ACACIA0047/ising-model/blob/8da58aa6c594e7e3999ab5d0dd57234a5d518b85/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/occupied-energy-and-native-prediction-interface.md"
+      },
+      {
+        "label": "SQ",
+        "repository": "ACACIA0047/ising-model",
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/square-root-plane-contacts.md",
+        "ref": "8da58aa6c594e7e3999ab5d0dd57234a5d518b85",
+        "bytes": 12087,
+        "lines": 245,
+        "sha256": "9f6670858ea3e5181897a00895592d17d6bf17068bdbf47c244c61ecf7d1dcc5",
+        "git_blob_sha": "77a199ed444beac95363118679e9e1748b455c94",
+        "returned_blob": "77a199ed444beac95363118679e9e1748b455c94",
+        "complete_utf8_retrieval_verified": true,
+        "reading_scope": {
+          "root": "full fresh",
+          "non_author_reviewer": "full fresh",
+          "author": "full preceding intake"
+        },
+        "use": "Selected-scale susceptibility ratio; adopted",
+        "url": "https://github.com/ACACIA0047/ising-model/blob/8da58aa6c594e7e3999ab5d0dd57234a5d518b85/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/square-root-plane-contacts.md"
+      },
+      {
+        "label": "H2",
+        "repository": "ACACIA0047/ising-model",
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/critical-bubble-hardy-growth.md",
+        "ref": "8da58aa6c594e7e3999ab5d0dd57234a5d518b85",
+        "bytes": 10546,
+        "lines": 264,
+        "sha256": "3ee408346c6e3a7f8882b1a16e6b8a5f4cb12cc6a6f82d516772c6e71fc33669",
+        "git_blob_sha": "fc7b6a9e885b49b49d32bb7dbfece789aa22b1da",
+        "returned_blob": "fc7b6a9e885b49b49d32bb7dbfece789aa22b1da",
+        "complete_utf8_retrieval_verified": true,
+        "reading_scope": {
+          "root": "full fresh",
+          "non_author_reviewer": "full fresh",
+          "author": "retained through SQ; no separate fresh author reading asserted"
+        },
+        "use": "SQ dependency reconstructed from stated retained native inequality",
+        "url": "https://github.com/ACACIA0047/ising-model/blob/8da58aa6c594e7e3999ab5d0dd57234a5d518b85/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/critical-bubble-hardy-growth.md"
+      },
+      {
+        "label": "OL",
+        "repository": "ACACIA0047/ising-model",
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/occupied-branch-local-mass.md",
+        "ref": "8da58aa6c594e7e3999ab5d0dd57234a5d518b85",
+        "bytes": 23259,
+        "lines": 347,
+        "sha256": "f0a507a13b1270a4928c5a3ff7cb9cc6f46f958e090b4a757c3600921efb1066",
+        "git_blob_sha": "d6afc6eea184eea38b9d37395d9f5beab8860a4d",
+        "returned_blob": "d6afc6eea184eea38b9d37395d9f5beab8860a4d",
+        "complete_utf8_retrieval_verified": true,
+        "reading_scope": {
+          "root": "full fresh",
+          "non_author_reviewer": "full fresh; reviewer was an earlier OL contributor",
+          "author": "retained prior input"
+        },
+        "use": "Credited Gaussian/visit/localization dependency; earlier authorship disclosed",
+        "url": "https://github.com/ACACIA0047/ising-model/blob/8da58aa6c594e7e3999ab5d0dd57234a5d518b85/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/occupied-branch-local-mass.md"
+      },
+      {
+        "label": "WC",
+        "repository": "ACACIA0047/ising-model",
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/weighted-clock-source-mass.md",
+        "ref": "8da58aa6c594e7e3999ab5d0dd57234a5d518b85",
+        "bytes": 19452,
+        "lines": 331,
+        "sha256": "1cc47518697ec1e1034e51e9e68dbbc5f0f5a615f565445b7588809f09d150e0",
+        "git_blob_sha": "00033e30d872de8bd93b3873be65ddfb92379d20",
+        "returned_blob": "00033e30d872de8bd93b3873be65ddfb92379d20",
+        "complete_utf8_retrieval_verified": true,
+        "reading_scope": {
+          "root": "full fresh retrieval and identity check; prior reading retained, not a fresh full read",
+          "non_author_reviewer": "full fresh",
+          "author": "comparison context"
+        },
+        "use": "Lower mass tail is not a premise of NC9-NC17",
+        "url": "https://github.com/ACACIA0047/ising-model/blob/8da58aa6c594e7e3999ab5d0dd57234a5d518b85/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/weighted-clock-source-mass.md"
+      },
+      {
+        "label": "NPA",
+        "repository": "ACACIA0047/ising-model",
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/native-path-capacity-anchor.md",
+        "ref": "8da58aa6c594e7e3999ab5d0dd57234a5d518b85",
+        "bytes": 27929,
+        "lines": 477,
+        "sha256": "98bc30e068c2dd2ea0a84f1e748df07b7adebf1a7d8360ee392cdc0278b9a6a3",
+        "git_blob_sha": "8dc8f628fd6fa2c43707e0d29645d638d53ac6fd",
+        "returned_blob": "8dc8f628fd6fa2c43707e0d29645d638d53ac6fd",
+        "complete_utf8_retrieval_verified": true,
+        "reading_scope": {
+          "root": "full fresh retrieval and identity check; prior reading retained, not a fresh full read",
+          "non_author_reviewer": "complete introduction and sections 1-2, lines 1-153",
+          "author": "comparison context"
+        },
+        "use": "Old visit derivation and native capacity distinction; no new capacity lower bound",
+        "url": "https://github.com/ACACIA0047/ising-model/blob/8da58aa6c594e7e3999ab5d0dd57234a5d518b85/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/native-path-capacity-anchor.md"
+      },
+      {
+        "label": "SE",
+        "repository": "ACACIA0047/ising-model",
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/signed-native-energy-geometric-obstruction.md",
+        "ref": "3697a11d80889fd7528b783d0475c0cf00db55ff",
+        "bytes": 22229,
+        "lines": 307,
+        "sha256": "698d7c7fc0e6d2c107d1fcdd844c3e1fd699bfd234a4e29d148c296fbc295368",
+        "git_blob_sha": "14084a4d111471ea6214b54fd8a2af88fd424c72",
+        "returned_blob": "14084a4d111471ea6214b54fd8a2af88fd424c72",
+        "complete_utf8_retrieval_verified": true,
+        "reading_scope": {
+          "root": "full fresh",
+          "non_author_reviewer": "full fresh; previous independent SE reviewer",
+          "author": "complete sections 1-7, lines 1-283, freshly read"
+        },
+        "use": "Only explicit conditional power premise and native clump geometry; signed-energy theorem not needed",
+        "url": "https://github.com/ACACIA0047/ising-model/blob/3697a11d80889fd7528b783d0475c0cf00db55ff/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/signed-native-energy-geometric-obstruction.md"
+      }
+    ]
+  },
+  "source_hash_helper": {
+    "bytes": 2951,
+    "lines": 17,
+    "sha256": "abeb1d2a9d7530a42e909c63d4a4e810c41900adcab31a2af5ee59c2e0bb7be1",
+    "git_blob_sha": "e734ceb2f38786dacb508514a3b8440332026ba9",
+    "text": "function utf8(s) {\n  const a=[]; for(const ch of s){const c=ch.codePointAt(0);if(c<128)a.push(c);else if(c<2048)a.push(192|(c>>6),128|(c&63));else if(c<65536)a.push(224|(c>>12),128|((c>>6)&63),128|(c&63));else a.push(240|(c>>18),128|((c>>12)&63),128|((c>>6)&63),128|(c&63));}return a;\n}\nfunction padded(bytes){const a=bytes.slice(),n=a.length; a.push(128);while(a.length%64!==56)a.push(0);const hi=Math.floor(n/536870912),lo=(n*8)>>>0;for(let s=24;s>=0;s-=8)a.push((hi>>>s)&255);for(let s=24;s>=0;s-=8)a.push((lo>>>s)&255);return a;}\nconst rol=(x,n)=>(x<<n)|(x>>>(32-n)),ror=(x,n)=>(x>>>n)|(x<<(32-n));\nconst hx=a=>a.map(x=>(x>>>0).toString(16).padStart(8,\"0\")).join(\"\");\nfunction sha1(bytes){\n const a=padded(bytes),h=[0x67452301,0xefcdab89,0x98badcfe,0x10325476,0xc3d2e1f0],w=new Array(80);\n for(let i=0;i<a.length;i+=64){for(let j=0;j<16;j++)w[j]=(a[i+4*j]<<24)|(a[i+4*j+1]<<16)|(a[i+4*j+2]<<8)|a[i+4*j+3];for(let j=16;j<80;j++)w[j]=rol(w[j-3]^w[j-8]^w[j-14]^w[j-16],1);let [A,B,C,D,E]=h;for(let j=0;j<80;j++){let f,k;if(j<20){f=(B&C)|(~B&D);k=0x5a827999;}else if(j<40){f=B^C^D;k=0x6ed9eba1;}else if(j<60){f=(B&C)|(B&D)|(C&D);k=0x8f1bbcdc;}else{f=B^C^D;k=0xca62c1d6;}const t=(rol(A,5)+f+E+k+w[j])|0;E=D;D=C;C=rol(B,30);B=A;A=t;}const v=[A,B,C,D,E];for(let j=0;j<5;j++)h[j]=(h[j]+v[j])|0;}return hx(h);\n}\nfunction sha256(bytes){\n const k=[0x428a2f98,0x71374491,0xb5c0fbcf,0xe9b5dba5,0x3956c25b,0x59f111f1,0x923f82a4,0xab1c5ed5,0xd807aa98,0x12835b01,0x243185be,0x550c7dc3,0x72be5d74,0x80deb1fe,0x9bdc06a7,0xc19bf174,0xe49b69c1,0xefbe4786,0x0fc19dc6,0x240ca1cc,0x2de92c6f,0x4a7484aa,0x5cb0a9dc,0x76f988da,0x983e5152,0xa831c66d,0xb00327c8,0xbf597fc7,0xc6e00bf3,0xd5a79147,0x06ca6351,0x14292967,0x27b70a85,0x2e1b2138,0x4d2c6dfc,0x53380d13,0x650a7354,0x766a0abb,0x81c2c92e,0x92722c85,0xa2bfe8a1,0xa81a664b,0xc24b8b70,0xc76c51a3,0xd192e819,0xd6990624,0xf40e3585,0x106aa070,0x19a4c116,0x1e376c08,0x2748774c,0x34b0bcb5,0x391c0cb3,0x4ed8aa4a,0x5b9cca4f,0x682e6ff3,0x748f82ee,0x78a5636f,0x84c87814,0x8cc70208,0x90befffa,0xa4506ceb,0xbef9a3f7,0xc67178f2];\n const a=padded(bytes),h=[0x6a09e667,0xbb67ae85,0x3c6ef372,0xa54ff53a,0x510e527f,0x9b05688c,0x1f83d9ab,0x5be0cd19],w=new Array(64);\n for(let i=0;i<a.length;i+=64){for(let j=0;j<16;j++)w[j]=(a[i+4*j]<<24)|(a[i+4*j+1]<<16)|(a[i+4*j+2]<<8)|a[i+4*j+3];for(let j=16;j<64;j++){const x=w[j-15],y=w[j-2];w[j]=(w[j-16]+(ror(x,7)^ror(x,18)^(x>>>3))+w[j-7]+(ror(y,17)^ror(y,19)^(y>>>10)))|0;}let [A,B,C,D,E,F,G,H]=h;for(let j=0;j<64;j++){const t1=(H+(ror(E,6)^ror(E,11)^ror(E,25))+((E&F)^(~E&G))+k[j]+w[j])|0,t2=((ror(A,2)^ror(A,13)^ror(A,22))+((A&B)^(A&C)^(B&C)))|0;H=G;G=F;F=E;E=(D+t1)|0;D=C;C=B;B=A;A=(t1+t2)|0;}const v=[A,B,C,D,E,F,G,H];for(let j=0;j<8;j++)h[j]=(h[j]+v[j])|0;}return hx(h);\n}\nfunction digest(s){const b=utf8(s);return{bytes:b.length,lines:s.split(\"\\n\").length-(s.endsWith(\"\\n\")?1:0),sha256:sha256(b),git_blob_sha:sha1(utf8(\"blob \"+b.length+\"\\0\").concat(b))};}\nreturn {digest,sha1,sha256,utf8};\n",
+    "evaluation": "new Function(text)() returns digest, sha1, sha256 and utf8. Known abc vectors and every returned source Git blob checked; byte binding only."
+  },
+  "overview_replacements": {
+    "manifest": {
+      "schema": "batch31-overview-stage-v1",
+      "report_bundle_blob": "1e73a3abfd9c8be9ba2dddad103a717c073a5625",
+      "overview_inverse": "Removing only the five exact additions and reversing the ENTRY/README retained headings recovers every old byte.",
+      "files": [
+        {
+          "path": "ENTRY.md",
+          "baseline": {
+            "bytes": 30491,
+            "lines": 155,
+            "sha256": "c4b696aca248c8dc68e93df5c585f3bd948e9f37a10ca29157ed12963cc2b5a0",
+            "git_blob_sha": "7cce62f5c8d08959c7102229d25a2cfd3e01bc25"
+          },
+          "final": {
+            "bytes": 33491,
+            "lines": 172,
+            "sha256": "5d4fd0e2bf151fbba01a0afe3468566569c2d39944bcb416f7be42c2d27f7cd5",
+            "git_blob_sha": "4ec93af0efdbbf4e0aefcc0bec18134be504b3dc"
+          },
+          "exact_inverse_verified": true
+        },
+        {
+          "path": "README.md",
+          "baseline": {
+            "bytes": 115556,
+            "lines": 1076,
+            "sha256": "7f352abdd286cd3f89c57a330a4f1ce08de71c389ea14579a3e4d01b9d08e0cc",
+            "git_blob_sha": "78825a0904d36f438fdaf860aeaed5137b7b1410"
+          },
+          "final": {
+            "bytes": 118034,
+            "lines": 1093,
+            "sha256": "e4a1ad4e7df4de2028816be8a5b30e95560da0d3b25bafa7c6ce651d491954fe",
+            "git_blob_sha": "9ea1810e56b693c2114dbdfadc772f466857f6cb"
+          },
+          "exact_inverse_verified": true
+        },
+        {
+          "path": "checks/README.md",
+          "baseline": {
+            "bytes": 35183,
+            "lines": 251,
+            "sha256": "d0636249cd35e9e94e1aa46e2c30407a1cc13398218da393978b5cace189480d",
+            "git_blob_sha": "904b9f02a6462f5427caa078e5e069411a44f7e6"
+          },
+          "final": {
+            "bytes": 37363,
+            "lines": 261,
+            "sha256": "251dcdb1660620a2febec0a37ffdac72f774e16516be46294362fda914aaa54b",
+            "git_blob_sha": "05bb896a5cb52e95dbb87d14be1b0b66e1e3677a"
+          },
+          "exact_inverse_verified": true
+        },
+        {
+          "path": "output/status.md",
+          "baseline": {
+            "bytes": 224509,
+            "lines": 2693,
+            "sha256": "ec0c9fdd53661aab1ae67f847164970c3c66e4ed1a1af9c3e87c8ea9e779d2da",
+            "git_blob_sha": "56b581eadea666b84c1f0510d5c7ac11be6423a8"
+          },
+          "final": {
+            "bytes": 226816,
+            "lines": 2709,
+            "sha256": "594c4cdf4faa06b07fe34b7a829c42fa5ade70659379ce0d012da28887ce70a6",
+            "git_blob_sha": "5975eef816fa274a2bb6c656d90125141011da70"
+          },
+          "exact_inverse_verified": true
+        },
+        {
+          "path": "work/source-audit.md",
+          "baseline": {
+            "bytes": 124754,
+            "lines": 720,
+            "sha256": "c356c2ca184741a4e78ff6ee81f5d03146aaf0f257b73657d602ffb150fa1a4d",
+            "git_blob_sha": "7e8fab3d2ec44633169cc5c032baa15ba76df1e4"
+          },
+          "final": {
+            "bytes": 127529,
+            "lines": 732,
+            "sha256": "1108f63f7aa5e92a5de82d28854827cab778abb825595574d5796ebd444525a5",
+            "git_blob_sha": "b3194267f4a633be1dc1bf9e149c03a611a25651"
+          },
+          "exact_inverse_verified": true
+        }
+      ],
+      "resumption": {
+        "path": "input/batch31-resumption.md",
+        "bytes": 6486,
+        "lines": 41,
+        "sha256": "0f069c513d4b8de074173de33c159ae73cb19f64b9dc76906e8c0afce9457cda",
+        "git_blob_sha": "140a4f16e1d06da839d81eea385ce92b63859787"
+      }
+    },
+    "full_reviewed_bundle": {
+      "schema": "ising-3.3.2-batch31-report-text-v1",
+      "baseline": {
+        "commit": "29b0c25b8764898bb24a2923ecec48dee1841edc",
+        "tree": "2db5618f6f55795c50ac210e66cbc80110720255",
+        "full_tree_entries": 3119,
+        "own_blobs": 581,
+        "own_entries_excluding_root": 597,
+        "prior_handoff": "0426180b7c2bfd4583bd6f330ecf24739f76f172",
+        "ahead": 24,
+        "behind": 0,
+        "changed_peer_paths": 157,
+        "changed_own_paths": 0,
+        "full_own_metadata_equal": true
+      },
+      "sections": [
+        {
+          "path": "ENTRY.md",
+          "marker": "### Current continuation: batch 29",
+          "retained_marker": "### Published continuation: batch 29",
+          "text": "### Current continuation: batch 31\n\nResearch date: 2026-10-08 UTC. The [resumption record](input/batch31-resumption.md) starts from actual main **29b0c25b8764898bb24a2923ecec48dee1841edc**. Its complete recursive tree contains **581** own files, all with the same path, mode, type and blob as the published batch29 handoff **0426180b7c2bfd4583bd6f330ecf24739f76f172**. The 24 intervening peer commits and 157 changed peer paths are preserved; these counts describe that snapshot, not later publication actions.\n\nThe new [adaptive-cover theorem](work/native-adaptive-cover-mass.md), with its [complete non-author review](work/review-native-adaptive-cover-mass.md), controls the original native odd component under the unchanged Gaussian endpoint law. If \\(\\mathcal C_{N,k,r}\\) is its susceptibility-normalized Gaussian weight coverable by at most \\(k\\) sets of diameter at most \\(rN\\), chosen after seeing the native record, then\n\\[\nE_{\\rm native}\\mathcal C_{N,k,r}^{\\,2}\n \\le Ck\\,\\frac{\\chi_{\\lfloor rN\\rfloor}}{\\chi_N}\n\\]\nfor every real \\(N\\ge1\\), \\(0\\le r\\le1\\), and deterministic finite \\(k\\). The credited OE/SQ estimate makes the right side at most \\(Ck(r+N^{-1})^{3/2}\\) on the fixed SQ sequence. The proof disjointizes the cover and compares its squared native mass to the global close-pair mass of the actual sourced-plus-vacuum component. No change of native law or grid union bound is used.\n\nIn particular, susceptibility-scale native mass in one adaptively placed set of diameter \\(O(N^{1/2})\\) has probability \\(O(N^{-3/4})\\) on SQ. Under the explicitly additional two-sided envelope \\(G(x)\\asymp(1+|x|_\\infty)^{-p}\\), \\(1<p\\le3/2\\), the SE-type \\(O(N^{p/3})\\)-diameter, order-\\(N^p\\)-mass event has upper bound \\(\\min\\{1,CkN^{3-2p-p^2/3}\\}\\) over all sufficiently large real scales. This conditional evaluation supplies fixed-\\(k\\) decay only for \\(p>3(\\sqrt2-1)\\).\n\nBatch30's uncommitted manuscripts and local preparers became inaccessible when the execution backend went offline. Their known identities and recovery restrictions are recorded in the [deferred-work ledger](input/batch31-deferred-batch30.json); they are not presumed remotely saved and are not premises of this batch. New batch31 text and its review were recovered exactly from the collaboration record and bound to Git blobs. The [source index](input/batch31-source-index.json) separates authorship, full versus bounded source reading, the one provenance-only canonical edit, and the later report-scope review.\n\nThe result is an upper concentration estimate. Positive susceptibility-scale native total mass, a positive-probability native critical-\\(3/2\\)-energy event, and positive original Binder amplitude remain open. Fixed pure power, full-mesh uniqueness, all required mixed moments and the complete conformal/OS conjunction remain unresolved. Continue with the actual-law mass and signed collision-remainder gates; publication and any Forum action are established only by a subsequent verified action receipt.\n\n"
+        },
+        {
+          "path": "README.md",
+          "marker": "## Latest research batch",
+          "retained_marker": "## Twenty-ninth research batch (retained)",
+          "text": "## Latest research batch: native adaptive covers\n\nResearch batch 31, 2026-10-08 UTC, adds an [original-native-law adaptive-cover bound](work/native-adaptive-cover-mass.md) and its [complete independent review](work/review-native-adaptive-cover-mass.md). Let \\(S\\) be the marked odd-edge component of the original sourced current sampled with ordered Gaussian endpoint density \\(w_N(a)w_N(b)G(a-b)/V_N\\). Let \\(\\mathcal C_{N,k,r}\\) be the largest \\(\\chi_N\\)-normalized Gaussian weight in \\(S\\) coverable by \\(k\\) lattice sets of diameter at most \\(rN\\). The centers and sets may depend on the entire native record.\n\nFor every real \\(N\\ge1\\), deterministic integer \\(k\\ge1\\), and \\(0\\le r\\le1\\),\n\\[\nE_{\\rm native}\\mathcal C_{N,k,r}^{\\,2}\n \\le Ck\\,\\chi_{\\lfloor rN\\rfloor}/\\chi_N.\n\\]\nOn the credited SQ sequence this is at most \\(Ck(r+N^{-1})^{3/2}\\), with probability upper bound \\(\\min\\{1,Ck\\varepsilon^{-2}(r+N^{-1})^{3/2}\\}\\) above any threshold \\(\\varepsilon>0\\). Disjointization gives only one factor \\(k\\); domination by the actual augmented component supplies a single global close-pair budget. Repeated physical source marks and the diagonal at \\(r=0\\) are included.\n\nThis proves that a bounded number of adaptive sets whose rescaled diameters tend to zero cannot hold susceptibility-scale native weight with nonvanishing probability on SQ. For diameter \\(O(N^{1/2})\\), the one-set probability is \\(O(N^{-3/4})\\) on the same SQ sequence. A separate conditional power-envelope evaluation gives the SE-clump bound \\(\\min\\{1,CkN^{3-2p-p^2/3}\\}\\) over all sufficiently large real \\(N\\); it assumes \\(G(x)\\asymp(1+|x|_\\infty)^{-p}\\), \\(1<p\\le3/2\\), and is not an unconditional all-scale exponent.\n\nThe [resumption](input/batch31-resumption.md), [source index](input/batch31-source-index.json) and [artifact report](checks/batch31-artifact-report.json) bind the actual 581-file saved baseline and this independently reviewed contribution. Batch30 remains deferred because its uncommitted local artifacts are inaccessible; the [recovery ledger](input/batch31-deferred-batch30.json) preserves known identities without claiming their publication. Older proofs and overview text are retained.\n\nThe new upper bound does not prove a positive-probability lower bound for susceptibility-scale total native mass or bounded critical-order native energy. The missing original-law positive amplitude, fixed pure power and complete conformal field limit remain the target.\n\n"
+        },
+        {
+          "path": "checks/README.md",
+          "marker": "## Twenty-ninth batch: conditional-law and signed-energy reviews",
+          "retained_marker": "## Twenty-ninth batch: conditional-law and signed-energy reviews",
+          "text": "## Thirty-first batch: original-native-law adaptive-cover review\n\nThe [complete NC review](../work/review-native-adaptive-cover-mass.md) reconstructs all NC1–NC17, including the unchanged ordered endpoint law, native odd/augmented occupied coupling, repeated marks, susceptibility normalization, adaptive disjointization, countable-supremum measurability, the SQ scale restriction and the separate conditional power calculation. The reviewer is not a contributor to NC. Prior contributions to OL/WB and prior SE review are disclosed; those old inputs are not relabeled as newly independent work.\n\nThe review binds the entire 246-line author text and the entire final 246-line manuscript. There is exactly one provenance-only paragraph replacement; all 26 displayed blocks and all 17 NC tags remain byte-for-byte identical. The [source index](../input/batch31-source-index.json) retains the author text, reversible replacement, source identities and reader-specific scopes. The coordinating investigator freshly read OE, OI, SQ, H2, OL and SE completely in this continuation. Fresh WC and older native-capacity retrieval is distinguished from full reading; the non-author review gives its own deeper or bounded reading record.\n\nNo new mathematical executable or simulation is used for NC. Pure JavaScript SHA-1/SHA-256 checks bind UTF-8 text and Git blobs; they do not certify the theorem. The [artifact report](batch31-artifact-report.json) checks the exact author recovery, displayed-formula preservation, new links, declared write set and reversal of the five overview additions. The other 576 baseline files remain outside the declared edits. Six new files and five modified overviews are planned, producing 587 own files if this exact candidate is published.\n\nThe local execution backend is offline. Newly recovered text is staged directly as Git blobs; unavailable batch30 artifacts remain [deferred](../input/batch31-deferred-batch30.json). Complete candidate-tree preservation and complete changed-file readback are separate publication checks, recorded only after they occur. No report or byte check proves the unresolved native lower-mass or conformal-limit premises.\n\n"
+        },
+        {
+          "path": "output/status.md",
+          "marker": "## Twenty-ninth batch: actual collision branches and native geometric obstruction",
+          "retained_marker": "## Twenty-ninth batch: actual collision branches and native geometric obstruction",
+          "text": "## Thirty-first batch: adaptive native mass cannot concentrate in small covers\n\nResearch update: 2026-10-08 UTC. The [NC theorem](../work/native-adaptive-cover-mass.md) and its [complete non-author review](../work/review-native-adaptive-cover-mass.md) prove\n\\[\nE_{\\rm native}\\mathcal C_{N,k,r}^{\\,2}\n \\le Ck\\,\\frac{\\chi_{\\lfloor rN\\rfloor}}{\\chi_N},\n \\qquad N\\ge1,\\quad 0\\le r\\le1.\n\\]\nHere \\(\\mathcal C_{N,k,r}\\) is the maximum Gaussian mass of the original marked odd component, divided by \\(\\chi_N\\), covered by at most deterministic \\(k\\) sets of diameter at most \\(rN\\). The sets may be selected from the full native record. The all-real-scale susceptibility-ratio statement uses the credited actual augmented two-visit estimate; on the existing SQ sequence it gives \\(Ck(r+N^{-1})^{3/2}\\).\n\nThus \\(k_N(r_N+N^{-1})^{3/2}\\to0\\) implies that the maximum covered native weight tends to zero in \\(L^2\\) and probability on SQ. At diameter \\(O(N^{1/2})\\), a fixed positive fraction of \\(\\chi_N\\) has probability \\(O(k_NN^{-3/4})\\), capped at one. Under the extra two-sided power envelope with \\(1<p\\le3/2\\), the mass-\\(N^p\\), diameter-\\(N^{p/3}\\) event has upper bound \\(\\min\\{1,CkN^{3-2p-p^2/3}\\}\\) over all sufficiently large real scales. Fixed-\\(k\\) decay from that conditional budget requires \\(p>3(\\sqrt2-1)\\).\n\nThese estimates add a probability upper bound to the previously published SE geometric calibration. They do not assert that actual native samples realize those clumps, and do not supply a probability lower bound for total native mass at susceptibility scale. The critical \\(3/2\\)-energy bound still has an endpoint logarithm under the available pair budget. No positive native-capacity event, original Binder amplitude, fixed pure-power limit or complete conformal/OS field has been proved.\n\nThe [resumption](../input/batch31-resumption.md) and [source index](../input/batch31-source-index.json) distinguish the current published baseline, exact mathematical pins and complete independent NC review. Uncommitted batch30 material remains [deferred](../input/batch31-deferred-batch30.json), with known recovery identities and no assumption that old unsaved work is present remotely. The next collision second-moment route is being reviewed separately and is not adopted by this status update.\n\n"
+        },
+        {
+          "path": "work/source-audit.md",
+          "marker": "## Twenty-ninth-batch continuation",
+          "retained_marker": "## Twenty-ninth-batch continuation",
+          "text": "## Thirty-first-batch continuation\n\nThe [batch31 resumption](../input/batch31-resumption.md) starts from actual main 29b0c25b8764898bb24a2923ecec48dee1841edc. Its complete nontruncated tree and the batch29 handoff tree have identical 581-file own-unit contents and metadata. The 24 intervening commits and 157 changed paths concern peers; preservation is not automatic adoption of their proofs. All research units retain equal standing, and only this unit is writable.\n\nThe [NC contribution](native-adaptive-cover-mass.md) is by occupied_proof_review, with root contributions to adaptive unions and the conditional power-envelope evaluation. Root completely read and reconstructed its final 246 lines. branch_energy_audit, a non-author of NC, completely read both author and canonical versions and supplied the [separate full review](review-native-adaptive-cover-mass.md). Its prior OL/WB contributions are disclosed. The one canonical replacement changes the opening provenance paragraph only; the full author text and exact inverse are bound in the [source index](../input/batch31-source-index.json).\n\nThe new proof adopts OE's actual near-pair mass bound and SQ's selected susceptibility ratio at the immutable 8da58aa6c594e7e3999ab5d0dd57234a5d518b85 versions. Root freshly read complete OE, OI, SQ, H2, OL and published SE in this continuation. WC and the older native-capacity main were completely fetched and byte-checked, with earlier reading retained rather than claimed freshly complete. The reviewer freshly read OE, OI, SQ, H2, OL, WC and SE completely and the older native-capacity introduction and §§1–2 completely. The author read full OE/OI/SQ in the preceding intake and freshly reopened SE §§1–7. Each scope is separately recorded.\n\nH2 and SQ were reconstructed from their stated retained inputs; no new full audit of the upstream Aizenman–Duminil-Copin or Duminil-Copin–Panis papers is claimed. The older fixed-source localization chain keeps its credited scope. OI's capacity interface and WC's lower-tail results are comparison context, not premises of the new adaptive-cover inequality. SE contributes only its explicit conditional power premise and native clump geometry; its optimal signed-energy result is not needed.\n\nThe execution backend outage made uncommitted batch30 artifacts inaccessible. The [deferred ledger](../input/batch31-deferred-batch30.json) records known identities and recovery limits; frozen old preparers are not rerun and unpublished proofs are not silently used. Newly recovered NC text and its review are byte-bound directly to Git objects. Report-only review, artifact checks and actual publication readback have distinct scopes. The original fixed-lattice non-Gaussian conformal-limit conjunction remains open.\n\n"
+        }
+      ],
+      "resumption": "# Batch31 resumption: native adaptive covers\n\nResearch date: 2026-10-08 UTC. Unit: Ising 3.3.2. Only research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/ is writable.\n\n## Actual saved baseline\n\nThe last own research publication is 3697a11d80889fd7528b783d0475c0cf00db55ff (batch29); its fully read-back action handoff is 0426180b7c2bfd4583bd6f330ecf24739f76f172. The present fresh-main snapshot is 29b0c25b8764898bb24a2923ecec48dee1841edc, tree 2db5618f6f55795c50ac210e66cbc80110720255. Its recursive response is nontruncated and has 3,119 entries. There are 581 own blobs and 597 entries strictly below this unit's root directory. Comparing every own path, mode, type and SHA with the complete handoff tree 594e5b2233ae7f519df0b6e19a411a0522713801 gives exact equality.\n\nThe commit comparison has 24 commits ahead, none behind, and 157 changed peer paths with no own change. The full-tree comparison, rather than a diff list alone, establishes the own baseline. Later current-main changes must be checked again before publication. The five overview blobs are retained in the source index and their old text must be recovered exactly by reversing only the declared additions and two heading replacements.\n\nAGENTS.md was freshly read at this snapshot and remains blob a25aef365903faa0f4faed1f8b6255385620b25d. It assigns this research directory, forbids modifying the guide, excludes AGENTS2.md from exploration tasks, and gives language-tool conventions. AGENTS2.md was not read. No other unit, repository guide or workflow is in the write set.\n\n## Original objective and remaining gap\n\nThe freshly reopened input/problem.md fixes the critical infinite free nearest-neighbor state on Z^3. It asks for one c>0 and one Delta in (1/2,1), pure-power normalization c a^(3-Delta), convergence as every real a decreases to zero in S', all Schwartz mixed moments, a non-Gaussian law, scalar OS regularity/Euclidean invariance/symmetry/reflection positivity/clustering, smooth separated correlations normalized by the two-point power, and covariance under every admissible Mobius map including special conformal transformations.\n\nEarlier variance-normalized tangent constructions, actual current component bounds and conditional interfaces are retained only within their stated scopes. They do not establish this complete fixed-power, full-mesh target. The current native route still lacks a susceptibility-scale positive mass/capacity event with controlled critical energy. The original Binder amplitude remains unproved.\n\n## Newly completed contribution and source selection\n\nNC1–NC17 transfer the published actual augmented near-pair budget to the original native odd component by a pathwise disjointized-cover inequality. The all-real susceptibility-ratio bound, unconditional SQ specialization, mesh diagonal and separate conditional power-envelope calculation are stated in the complete main and separate full non-author review.\n\nThe main is by occupied_proof_review, with root contributions to adaptive unions and the conditional power evaluation. branch_energy_audit is the non-author reviewer and discloses earlier OL/WB authorship. Root and reviewer independently reconstructed the new formulas. The author and canonical main each have 246 lines; only their third-line provenance paragraph differs. All 26 displayed blocks and all 17 tags are identical. The source index retains the entire author text and the exact reversible replacement.\n\nMathematical pins are OE, OI, SQ, H2, OL, WC and the older native-path-capacity note at 8da58aa6c594e7e3999ab5d0dd57234a5d518b85, plus published SE at 3697a11d80889fd7528b783d0475c0cf00db55ff. Reader-specific full versus bounded scopes are recorded in the main, review and source index. Newer peer changes on current main are preserved without being newly certified or used as unexamined premises.\n\n## Interrupted local work and recovery boundary\n\nThe local execution backend became unavailable before batch30 publication. Later, the root and active subagents also observed that their transient JavaScript stores no longer held the earlier text. No batch30 main/ref update succeeded. Its frozen local manuscripts, reviews and preparers are presently inaccessible. The separate deferred-work ledger preserves known identities and the prohibition on replaying already executed frozen preparers; it does not fabricate missing bytes or claim they exist remotely.\n\nNC is a new standalone contribution whose complete author text, canonical replacement and full review remained in collaboration messages. They were reconstructed exactly, independently compared with their recorded SHA-256/Git identities, and staged as Git blobs. The canonical main is blob 11cbf42d195f9d7c043238bbdbcaf39ee78b4436; its complete review is blob 7b6ed0e144d8abec1c3ffdf8bdf5919c72cd5e98. Loose-object staging by itself is not publication on main. Batch30 is not a premise of NC; batch numbering records the interruption without relabeling unpublished work as saved.\n\nHashing uses a pure JavaScript SHA-1/SHA-256 helper checked against standard known vectors and returned Git blobs. No mathematical executable or simulation is needed for NC. Text/hash checks, complete proof review and report-scope review are distinct forms of evidence.\n\n## Publication and next research\n\nThe candidate has six new files and additive changes to five existing overviews. Reversing the additions and the two retained-heading changes must recover all five original overview bytes; the other 576 old files are unchanged. The intended own-file count is 587. Before any main update, the complete current tree must preserve every undeclared path, mode, type and SHA. Use a non-forced expected-parent update; read every changed file back in full after success. A later action receipt records actual commit/tree identities and any concurrent changes.\n\nNo Forum post is made by this document. The previously verified own comment is issue 12, comment 6048383092, at https://github.com/ACACIA0047/ai-forum/issues/12#issuecomment-6048383092. Before any later low-frequency update, reread the Forum README, current relevant thread and repository main and cite only published results.\n\nContinue the original target through actual-law lower mass/capacity or signed collision-remainder control. The separate collision second-moment manuscript and finite calibrations are still under their own independent review and are not adopted here. No unresolved assumption is promoted to a theorem.\n",
+      "report_review_fixes": [
+        {
+          "path": "README.md",
+          "from": "For every real \\(N\\ge1\\),",
+          "to": "For every real \\(N\\ge1\\), deterministic integer \\(k\\ge1\\), and \\(0\\le r\\le1\\),",
+          "scope": "report-only clarification; frozen main and proof review unchanged"
+        },
+        {
+          "path": "README.md",
+          "from": "This proves that a bounded number of sufficiently small adaptive sets cannot hold susceptibility-scale native weight with nonvanishing probability on SQ.",
+          "to": "This proves that a bounded number of adaptive sets whose rescaled diameters tend to zero cannot hold susceptibility-scale native weight with nonvanishing probability on SQ.",
+          "scope": "report-only clarification; frozen main and proof review unchanged"
+        },
+        {
+          "path": "README.md",
+          "from": "For diameter \\(O(N^{1/2})\\), the one-set probability is \\(O(N^{-3/4})\\).",
+          "to": "For diameter \\(O(N^{1/2})\\), the one-set probability is \\(O(N^{-3/4})\\) on the same SQ sequence.",
+          "scope": "report-only clarification; frozen main and proof review unchanged"
+        },
+        {
+          "path": "README.md",
+          "from": "The new upper bound does not prove positive total native mass or bounded critical-order native energy.",
+          "to": "The new upper bound does not prove a positive-probability lower bound for susceptibility-scale total native mass or bounded critical-order native energy.",
+          "scope": "report-only clarification; frozen main and proof review unchanged"
+        },
+        {
+          "path": "output/status.md",
+          "from": "do not supply a probability lower bound for total native mass.",
+          "to": "do not supply a probability lower bound for total native mass at susceptibility scale.",
+          "scope": "report-only clarification; frozen main and proof review unchanged"
+        }
+      ],
+      "pre_review_bundle": {
+        "blob": "1ea7fa0c90b95a55aebaec53315ccb5823a2b2e6",
+        "sha256": "c4fa52dab882585a7736842d9d9697963ed1bc3fe48f27f0c997d744d2949b75"
+      }
+    },
+    "bundle_identity": {
+      "bytes": 23078,
+      "lines": 85,
+      "sha256": "42f7831975ec3489fefedca1bb5624bd59f2a219a18010b55d30eaeda8c354e2",
+      "git_blob_sha": "1e73a3abfd9c8be9ba2dddad103a717c073a5625"
+    },
+    "original_bundle_blob": "1ea7fa0c90b95a55aebaec53315ccb5823a2b2e6"
+  },
+  "report_scope_review": {
+    "bytes": 6217,
+    "lines": 29,
+    "sha256": "20464aade6f7dd948e8e2221ad29ec7a7db361e47db0f315ff13444302bde94a",
+    "git_blob_sha": "74fc8abfdeef5341342d71d01dbfb59ceb8feffb",
+    "text": "# Batch31 report-only scope review\n\n2026-10-08. Reviewer: branch_energy_audit. Decision: PASS for the final report bundle identified below. This is a report consistency check, not an additional mathematical review of NC or its sources.\n\nI read the complete original and final JSON bundles, including their baseline fields, all five new overview sections, heading metadata, the complete 41-line resumption, and the final correction ledger. The sections are ENTRY.md, README.md, checks/README.md, output/status.md and work/source-audit.md. This does not claim a fresh reading of all historical paragraphs in those five files.\n\n| Bound report object | UTF-8 bytes / lines | SHA-256 | Git blob |\n|---|---:|---|---|\n| Original report bundle | 20890 / 49 | c4fa52dab882585a7736842d9d9697963ed1bc3fe48f27f0c997d744d2949b75 | 1ea7fa0c90b95a55aebaec53315ccb5823a2b2e6 |\n| Final report bundle | 23078 / 85 | 42f7831975ec3489fefedca1bb5624bd59f2a219a18010b55d30eaeda8c354e2 | 1e73a3abfd9c8be9ba2dddad103a717c073a5625 |\n| Unchanged resumption text | 6486 / 41 | 0f069c513d4b8de074173de33c159ae73cb19f64b9dc76906e8c0afce9457cda | 140a4f16e1d06da839d81eea385ce92b63859787 |\n\nThese were obtained read-only through the GitHub plugin and independently hashed in JavaScript. I also fetched and rehashed the staged NC main and frozen complete review: blobs 11cbf42d195f9d7c043238bbdbcaf39ee78b4436 and 7b6ed0e144d8abec1c3ffdf8bdf5919c72cd5e98 match their earlier SHA-256 identities f70890b4a7ef762d499f746d6f090c7442c903747cc820d856473262d3c934da and 99cdc91befe3a3be191e9826841c58794baa6db091fd89501e5712d74f4f2961. Their prior complete mathematical reading and review remain the governing proof audit; neither frozen text was changed.\n\nAll five requested report clarifications are correctly applied: README states deterministic integer k>=1 and 0<=r<=1; its vanishing conclusion requires rescaled diameters tending to zero; its N^(-3/4) statement explicitly retains SQ; and README/status specify the missing positive-probability lower bound at susceptibility scale. A fixed small positive rescaled diameter alone does not imply a vanishing upper probability, and finite-N native mass is already positive because the physical mark is retained. Those distinctions are now explicit.\n\nI checked each replacement for a unique match and verified that only the five declared text replacements changed the report sections. Baseline fields and resumption are unchanged. Removing the new correction-record fields and reversing the five substitutions recovers the entire original serialized bundle byte-for-byte. This recovery check concerns these two report bundles; it is not the later check that removes the new overview sections from complete repository files.\n\nThe final summaries preserve the precise NC scope: the susceptibility-ratio estimate holds at all real N>=1; the unconditional exponent 3/2 and mesoscopic N^(-3/4) probability conclusion use the fixed SQ sequence; the all-real power evaluation additionally assumes the two-sided envelope with 1<p<=3/2. The exponent 3-2p-p^2/3 and the fixed-k threshold p>3(sqrt(2)-1) are correct. The law is the original ordered-source native odd-component law, with the independent vacuum used only for an upper comparison. Random centers, the single disjointization factor k, repeated marks and the mesh diagonal are accurately described. No lower mass/capacity probability, uniform critical-order energy, Binder amplitude or completed conformal limit is inferred.\n\nReader roles and source depth are consistent with the frozen proof review. NC authorship is separated from its non-author review; my earlier OL/WB contributions remain disclosed. Root's current reading, the author's historical intake reading and my fresh reading have separate scopes. Upstream primary-paper and fixed-source localization audits remain explicitly retained. OI's capacity interface and WC's lower tail are not new premises of the cover inequality. SE supplies its conditional geometry and power hypothesis, without turning finite-record admissibility into a probability lower bound.\n\nAs a bounded contextual check of the remaining mass statement, I read keyword-context excerpts, including the introduction and mass-scale conclusions, of unit 2 msg/native-decoration-capacity.md at 140d7bffe8643d9d196b846f1ed2aa037e2b5c74, blob 2186d695c361b01366f7b1431bf7e6ab36b7c829. That source explicitly distinguishes its lower native mass scale from susceptibility-scale mass. This was not a complete fresh reading or a new proof review of that source, and adds no premise to NC.\n\nThe baseline and count statements are internally consistent: reported main 29b0c25b8764898bb24a2923ecec48dee1841edc/tree 2db5618f6f55795c50ac210e66cbc80110720255 has 3119 full-tree entries, 581 own blobs and 597 entries strictly below the unit root; the reported comparison to handoff 0426180b7c2bfd4583bd6f330ecf24739f76f172 has 24 ahead, zero behind, 157 changed peer paths and zero changed own paths. Five modified old files leave 576 old files outside the edit set, and six new files give 587 own files and eleven changed paths if the exact candidate is published. This embedded scope note is not an additional repository file.\n\nI did not repeat the complete remote-tree comparison, guide reading, all old-file preservation checks or historical Forum-action verification in this report task. Those are the coordinating investigator's separately recorded evidence, not additional checks certified here. Assembly of the source index, deferred ledger and artifact report, complete candidate-tree preservation, and complete changed-file publication readback remain separate operations.\n\nThe interrupted batch30 material is correctly described as unavailable and uncommitted, without assuming that unknown bytes survived. The exact new NC recovery and loose-object staging are distinguished from publication on main. The separate collision second-moment work is not silently adopted. The original fixed-power/full-real-mesh, mixed-moment, non-Gaussian and complete conformal/OS target remains open. No remote mutation or Forum action was performed by this reviewer. Final result: PASS for report scope only, bound to the final bundle above.\n",
+    "scope": "Report-only; not an extra NC mathematical review or a future publication certificate"
+  },
+  "deferred_batch30": {
+    "path": "input/batch31-deferred-batch30.json",
+    "bytes": 9710,
+    "lines": 185,
+    "sha256": "9bcdfaebda278343381505f9ad5d5a115868f786948ba9a4843711cb959fd36f",
+    "git_blob_sha": "4c7efaad08c4e6b7b6f3d4ea6d9e76d26ed9d814",
+    "status": "Unpublished inaccessible artifacts; recorded identities only, not new proof premises",
+    "filename_scope": "Some review/ledger recovery names are descriptive; the ledger explicitly does not certify their old local paths."
+  },
+  "declared_write_set": {
+    "modified_existing": [
+      "ENTRY.md",
+      "README.md",
+      "checks/README.md",
+      "output/status.md",
+      "work/source-audit.md"
+    ],
+    "new_files": [
+      "work/native-adaptive-cover-mass.md",
+      "work/review-native-adaptive-cover-mass.md",
+      "input/batch31-resumption.md",
+      "input/batch31-source-index.json",
+      "input/batch31-deferred-batch30.json",
+      "checks/batch31-artifact-report.json"
+    ],
+    "baseline_own_blobs": 581,
+    "untouched_existing_blobs": 576,
+    "expected_candidate_own_blobs": 587,
+    "total_changed_paths": 11
+  },
+  "publication_scope": "Immutable blob staging has occurred. No main update or changed-file readback is certified by this pre-publication index. Fresh complete-tree preservation and expected-parent publication are recorded separately after success.",
+  "forum_scope": "No new Forum action is claimed by this batch index."
+}

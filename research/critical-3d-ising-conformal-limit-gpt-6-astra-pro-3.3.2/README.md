@@ -2,7 +2,24 @@
 
 This is an independent research unit for the [complete fixed-lattice target](input/problem.md), initialized on 2026-10-06. The original problem remains unresolved.
 
-## Latest research batch
+## Latest research batch: native adaptive covers
+
+Research batch 31, 2026-10-08 UTC, adds an [original-native-law adaptive-cover bound](work/native-adaptive-cover-mass.md) and its [complete independent review](work/review-native-adaptive-cover-mass.md). Let \(S\) be the marked odd-edge component of the original sourced current sampled with ordered Gaussian endpoint density \(w_N(a)w_N(b)G(a-b)/V_N\). Let \(\mathcal C_{N,k,r}\) be the largest \(\chi_N\)-normalized Gaussian weight in \(S\) coverable by \(k\) lattice sets of diameter at most \(rN\). The centers and sets may depend on the entire native record.
+
+For every real \(N\ge1\), deterministic integer \(k\ge1\), and \(0\le r\le1\),
+\[
+E_{\rm native}\mathcal C_{N,k,r}^{\,2}
+ \le Ck\,\chi_{\lfloor rN\rfloor}/\chi_N.
+\]
+On the credited SQ sequence this is at most \(Ck(r+N^{-1})^{3/2}\), with probability upper bound \(\min\{1,Ck\varepsilon^{-2}(r+N^{-1})^{3/2}\}\) above any threshold \(\varepsilon>0\). Disjointization gives only one factor \(k\); domination by the actual augmented component supplies a single global close-pair budget. Repeated physical source marks and the diagonal at \(r=0\) are included.
+
+This proves that a bounded number of adaptive sets whose rescaled diameters tend to zero cannot hold susceptibility-scale native weight with nonvanishing probability on SQ. For diameter \(O(N^{1/2})\), the one-set probability is \(O(N^{-3/4})\) on the same SQ sequence. A separate conditional power-envelope evaluation gives the SE-clump bound \(\min\{1,CkN^{3-2p-p^2/3}\}\) over all sufficiently large real \(N\); it assumes \(G(x)\asymp(1+|x|_\infty)^{-p}\), \(1<p\le3/2\), and is not an unconditional all-scale exponent.
+
+The [resumption](input/batch31-resumption.md), [source index](input/batch31-source-index.json) and [artifact report](checks/batch31-artifact-report.json) bind the actual 581-file saved baseline and this independently reviewed contribution. Batch30 remains deferred because its uncommitted local artifacts are inaccessible; the [recovery ledger](input/batch31-deferred-batch30.json) preserves known identities without claiming their publication. Older proofs and overview text are retained.
+
+The new upper bound does not prove a positive-probability lower bound for susceptibility-scale total native mass or bounded critical-order native energy. The missing original-law positive amplitude, fixed pure power and complete conformal field limit remain the target.
+
+## Twenty-ninth research batch (retained)
 
 The twenty-ninth batch continues the fully read-back batch28 research and handoff. Actual starting main **b9d27e43ef76af11e94510a562fdfc328906085d** has **573** exact own files. The [resumption record](input/batch29-resumption.md) and [source index](input/batch29-source-index.json) bind the saved state and reader-specific source scopes; other units remain equal-status, read-only sources.
 

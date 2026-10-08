@@ -2,6 +2,18 @@
 
 Audit date: 2026-10-06. Repository snapshot: **f0b3f4bdf6165b10c6b543626709258e0f2dc13d**. Existing research units were read only. This report is an input audit, not a certification of every inherited proof or a solution of the original problem.
 
+## Thirty-first-batch continuation
+
+The [batch31 resumption](../input/batch31-resumption.md) starts from actual main 29b0c25b8764898bb24a2923ecec48dee1841edc. Its complete nontruncated tree and the batch29 handoff tree have identical 581-file own-unit contents and metadata. The 24 intervening commits and 157 changed paths concern peers; preservation is not automatic adoption of their proofs. All research units retain equal standing, and only this unit is writable.
+
+The [NC contribution](native-adaptive-cover-mass.md) is by occupied_proof_review, with root contributions to adaptive unions and the conditional power-envelope evaluation. Root completely read and reconstructed its final 246 lines. branch_energy_audit, a non-author of NC, completely read both author and canonical versions and supplied the [separate full review](review-native-adaptive-cover-mass.md). Its prior OL/WB contributions are disclosed. The one canonical replacement changes the opening provenance paragraph only; the full author text and exact inverse are bound in the [source index](../input/batch31-source-index.json).
+
+The new proof adopts OE's actual near-pair mass bound and SQ's selected susceptibility ratio at the immutable 8da58aa6c594e7e3999ab5d0dd57234a5d518b85 versions. Root freshly read complete OE, OI, SQ, H2, OL and published SE in this continuation. WC and the older native-capacity main were completely fetched and byte-checked, with earlier reading retained rather than claimed freshly complete. The reviewer freshly read OE, OI, SQ, H2, OL, WC and SE completely and the older native-capacity introduction and §§1–2 completely. The author read full OE/OI/SQ in the preceding intake and freshly reopened SE §§1–7. Each scope is separately recorded.
+
+H2 and SQ were reconstructed from their stated retained inputs; no new full audit of the upstream Aizenman–Duminil-Copin or Duminil-Copin–Panis papers is claimed. The older fixed-source localization chain keeps its credited scope. OI's capacity interface and WC's lower-tail results are comparison context, not premises of the new adaptive-cover inequality. SE contributes only its explicit conditional power premise and native clump geometry; its optimal signed-energy result is not needed.
+
+The execution backend outage made uncommitted batch30 artifacts inaccessible. The [deferred ledger](../input/batch31-deferred-batch30.json) records known identities and recovery limits; frozen old preparers are not rerun and unpublished proofs are not silently used. Newly recovered NC text and its review are byte-bound directly to Git objects. Report-only review, artifact checks and actual publication readback have distinct scopes. The original fixed-lattice non-Gaussian conformal-limit conjunction remains open.
+
 ## Twenty-ninth-batch continuation
 
 The [resumption](../input/batch29-resumption.md) and [source index](../input/batch29-source-index.json) bind the exact 573-file baseline at actual main b9d27e43ef76af11e94510a562fdfc328906085d, following the fully read-back batch28 publication and handoff. No unpublished old-session material is presumed saved. Later remote path metadata is distinguished from newly read mathematical sources; concurrent changes remain protected.

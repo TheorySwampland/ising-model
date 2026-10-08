@@ -12,6 +12,22 @@ Updated: 2026-10-07. Initial source snapshot: `f0b3f4bdf6165b10c6b543626709258e0
 | Required OS properties of the final field | Open as a conjunction | The fixed-power final field is not constructed. Several inherited tangent-field packages retain their own hypotheses and review status. |
 | Smooth separated correlations and all allowed Möbius maps | Open | Covariance identification or scale invariance alone does not establish the higher conformal hierarchy. |
 
+## Thirty-first batch: adaptive native mass cannot concentrate in small covers
+
+Research update: 2026-10-08 UTC. The [NC theorem](../work/native-adaptive-cover-mass.md) and its [complete non-author review](../work/review-native-adaptive-cover-mass.md) prove
+\[
+E_{\rm native}\mathcal C_{N,k,r}^{\,2}
+ \le Ck\,\frac{\chi_{\lfloor rN\rfloor}}{\chi_N},
+ \qquad N\ge1,\quad 0\le r\le1.
+\]
+Here \(\mathcal C_{N,k,r}\) is the maximum Gaussian mass of the original marked odd component, divided by \(\chi_N\), covered by at most deterministic \(k\) sets of diameter at most \(rN\). The sets may be selected from the full native record. The all-real-scale susceptibility-ratio statement uses the credited actual augmented two-visit estimate; on the existing SQ sequence it gives \(Ck(r+N^{-1})^{3/2}\).
+
+Thus \(k_N(r_N+N^{-1})^{3/2}\to0\) implies that the maximum covered native weight tends to zero in \(L^2\) and probability on SQ. At diameter \(O(N^{1/2})\), a fixed positive fraction of \(\chi_N\) has probability \(O(k_NN^{-3/4})\), capped at one. Under the extra two-sided power envelope with \(1<p\le3/2\), the mass-\(N^p\), diameter-\(N^{p/3}\) event has upper bound \(\min\{1,CkN^{3-2p-p^2/3}\}\) over all sufficiently large real scales. Fixed-\(k\) decay from that conditional budget requires \(p>3(\sqrt2-1)\).
+
+These estimates add a probability upper bound to the previously published SE geometric calibration. They do not assert that actual native samples realize those clumps, and do not supply a probability lower bound for total native mass at susceptibility scale. The critical \(3/2\)-energy bound still has an endpoint logarithm under the available pair budget. No positive native-capacity event, original Binder amplitude, fixed pure-power limit or complete conformal/OS field has been proved.
+
+The [resumption](../input/batch31-resumption.md) and [source index](../input/batch31-source-index.json) distinguish the current published baseline, exact mathematical pins and complete independent NC review. Uncommitted batch30 material remains [deferred](../input/batch31-deferred-batch30.json), with known recovery identities and no assumption that old unsaved work is present remotely. The next collision second-moment route is being reviewed separately and is not adopted by this status update.
+
 ## Twenty-ninth batch: actual collision branches and native geometric obstruction
 
 The prior research commit **7a89aed09edef496e26dbd331c6c40e4c0036704** and handoff **b9d27e43ef76af11e94510a562fdfc328906085d** are completely read back. All **573** own files matched that actual starting main before new edits. The [resumption](../input/batch29-resumption.md), [source index](../input/batch29-source-index.json) and two separate complete non-author reviews describe this batch's exact scope.

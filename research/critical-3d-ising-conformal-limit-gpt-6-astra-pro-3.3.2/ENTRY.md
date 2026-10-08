@@ -8,7 +8,24 @@ This independent unit begins at repository commit `f0b3f4bdf6165b10c6b5436267092
 
 ## Resume
 
-### Current continuation: batch 29
+### Current continuation: batch 31
+
+Research date: 2026-10-08 UTC. The [resumption record](input/batch31-resumption.md) starts from actual main **29b0c25b8764898bb24a2923ecec48dee1841edc**. Its complete recursive tree contains **581** own files, all with the same path, mode, type and blob as the published batch29 handoff **0426180b7c2bfd4583bd6f330ecf24739f76f172**. The 24 intervening peer commits and 157 changed peer paths are preserved; these counts describe that snapshot, not later publication actions.
+
+The new [adaptive-cover theorem](work/native-adaptive-cover-mass.md), with its [complete non-author review](work/review-native-adaptive-cover-mass.md), controls the original native odd component under the unchanged Gaussian endpoint law. If \(\mathcal C_{N,k,r}\) is its susceptibility-normalized Gaussian weight coverable by at most \(k\) sets of diameter at most \(rN\), chosen after seeing the native record, then
+\[
+E_{\rm native}\mathcal C_{N,k,r}^{\,2}
+ \le Ck\,\frac{\chi_{\lfloor rN\rfloor}}{\chi_N}
+\]
+for every real \(N\ge1\), \(0\le r\le1\), and deterministic finite \(k\). The credited OE/SQ estimate makes the right side at most \(Ck(r+N^{-1})^{3/2}\) on the fixed SQ sequence. The proof disjointizes the cover and compares its squared native mass to the global close-pair mass of the actual sourced-plus-vacuum component. No change of native law or grid union bound is used.
+
+In particular, susceptibility-scale native mass in one adaptively placed set of diameter \(O(N^{1/2})\) has probability \(O(N^{-3/4})\) on SQ. Under the explicitly additional two-sided envelope \(G(x)\asymp(1+|x|_\infty)^{-p}\), \(1<p\le3/2\), the SE-type \(O(N^{p/3})\)-diameter, order-\(N^p\)-mass event has upper bound \(\min\{1,CkN^{3-2p-p^2/3}\}\) over all sufficiently large real scales. This conditional evaluation supplies fixed-\(k\) decay only for \(p>3(\sqrt2-1)\).
+
+Batch30's uncommitted manuscripts and local preparers became inaccessible when the execution backend went offline. Their known identities and recovery restrictions are recorded in the [deferred-work ledger](input/batch31-deferred-batch30.json); they are not presumed remotely saved and are not premises of this batch. New batch31 text and its review were recovered exactly from the collaboration record and bound to Git blobs. The [source index](input/batch31-source-index.json) separates authorship, full versus bounded source reading, the one provenance-only canonical edit, and the later report-scope review.
+
+The result is an upper concentration estimate. Positive susceptibility-scale native total mass, a positive-probability native critical-\(3/2\)-energy event, and positive original Binder amplitude remain open. Fixed pure power, full-mesh uniqueness, all required mixed moments and the complete conformal/OS conjunction remain unresolved. Continue with the actual-law mass and signed collision-remainder gates; publication and any Forum action are established only by a subsequent verified action receipt.
+
+### Published continuation: batch 29
 
 Batch29 is now published and completely read back at **3697a11d80889fd7528b783d0475c0cf00db55ff**. Its [publication receipt](output/batch29-publication.json) records all 12 changed files, the resulting 580-file own research state, and preservation of eight concurrent peer commits affecting 82 paths. Both complete proofs have separate complete non-author reviews bound to their final content. The report-only formula and coupling-scope clarifications are included. No new Forum post is claimed. This paragraph and receipt are a later action handoff; the research manuscripts remain frozen at that commit.
 
