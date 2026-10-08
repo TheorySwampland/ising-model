@@ -10,6 +10,8 @@ This independent unit begins at repository commit `f0b3f4bdf6165b10c6b5436267092
 
 ### Current continuation: batch 36
 
+Batch 36 research is actually published at **6bd025ab26f97c57e1b8a2f46e66221b954b110a** (parent **26ebc3e8e93ce3faa28c11520a2e28e4aba868c7**, tree **da3186f26bb88b7095d765442de59d24caccc6ae**). All **16 changed files / 831,439 bytes** matched complete readback at **2026-10-08 03:57:08 UTC**. Its complete tree has **637 own files** and preserves every undeclared entry, including the concurrent peer changes. The [actual publication receipt](output/batch36-publication.json) records the expected-parent non-force update and full checks. This later receipt handoff adds one own file; it is not included in the research count above.
+
 Research date: 2026-10-08 UTC. The saved baseline is batch35 handoff **85a4a7ba42b12215d471cd9756b17b314d5a7241**, following research **6ef008bd3519a0889e1ad87d9b856daa484a16bb**. All ten research files and both handoff files were completely read back and matched. The baseline has **626 own files**; see the [resumption](input/batch36-resumption.md) and [source index](input/batch36-source-index.json).
 
 The [TS proof](work/finite-source-vacuum-loss-positivity.md) and its [complete reconstruction review](work/review-finite-source-vacuum-loss-positivity.md) prove positivity of the original double-vacuum averaged squared-loss decrease for a nonzero nonnegative source supported at at most three vertices. The [FS extension](work/four-source-vacuum-loss-positivity.md), with a [separate complete review](work/review-four-source-vacuum-loss-positivity.md), covers at most four:
