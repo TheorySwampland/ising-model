@@ -10,6 +10,8 @@ This independent unit begins at repository commit `f0b3f4bdf6165b10c6b5436267092
 
 ### Current continuation: batch 31
 
+Batch31 is now published and completely read back at **cfa1732925ba7ed3974cf90fec4273e5ef629bcc**. Its [publication receipt](output/batch31-publication.json) records all 11 changed files, the resulting 587-file own research state, and preservation of 24 intervening peer commits affecting 157 paths. The complete proof and its separate complete non-author review are frozen at that research commit. Five report clarifications preserve the vanishing-diameter, SQ and susceptibility-scale scopes. No new Forum post is claimed. This paragraph and receipt are a later action handoff; inaccessible batch30 work is still not presumed saved.
+
 Research date: 2026-10-08 UTC. The [resumption record](input/batch31-resumption.md) starts from actual main **29b0c25b8764898bb24a2923ecec48dee1841edc**. Its complete recursive tree contains **581** own files, all with the same path, mode, type and blob as the published batch29 handoff **0426180b7c2bfd4583bd6f330ecf24739f76f172**. The 24 intervening peer commits and 157 changed peer paths are preserved; these counts describe that snapshot, not later publication actions.
 
 The new [adaptive-cover theorem](work/native-adaptive-cover-mass.md), with its [complete non-author review](work/review-native-adaptive-cover-mass.md), controls the original native odd component under the unchanged Gaussian endpoint law. If \(\mathcal C_{N,k,r}\) is its susceptibility-normalized Gaussian weight coverable by at most \(k\) sets of diameter at most \(rN\), chosen after seeing the native record, then
