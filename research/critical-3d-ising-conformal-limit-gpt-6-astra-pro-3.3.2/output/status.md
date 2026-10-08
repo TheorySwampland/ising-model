@@ -12,6 +12,29 @@ Updated: 2026-10-07. Initial source snapshot: `f0b3f4bdf6165b10c6b543626709258e0
 | Required OS properties of the final field | Open as a conjunction | The fixed-power final field is not constructed. Several inherited tangent-field packages retain their own hypotheses and review status. |
 | Smooth separated correlations and all allowed Möbius maps | Open | Covariance identification or scale invariance alone does not establish the higher conformal hierarchy. |
 
+## Thirty-seventh batch: the total-odd mean has no logarithmic loss
+
+Research update: 2026-10-08 UTC. The [WX theorem](../work/self-source-weighted-odd-exploration.md) proves, under the original same-profile four-source collision-conditioned law,
+\[
+ E_{\widehat Q_R}O_R\asymp_f\chi_R,\qquad
+ E_{\widehat Q_R}|\mathcal B_K\cap U_R|\asymp_f\chi_R
+\]
+at every sufficiently large real scale R. The set \(\mathcal B_K\) consists of vertices in K incident to odd edges of the total current, and O_R counts their profile weight. U_R is the fixed radius-2rR positive-core cube defined in the proof.
+
+The new structural estimate is
+\[
+ \widehat Q_R(|K\cap\Omega_R|>121|\mathcal B_K\cap U_R|+
+                 C_{f,s}\log R)\le R^{-s}.
+\]
+It comes from a weighted exploration exponential, with the exact auxiliary joining cost paid through its logarithm. The original delta_R=D_R/(2V_R^2) remains in every unconditioned consequence.
+
+The result strengthens SO's mean lower bound chi_R/log R to chi_R. It leaves the need for a positive lower mass quantile or a conditional second moment explicit. In particular the open budget remains
+\[
+ \sup_{R\ {\rm large}}\limsup_{H\uparrow\mathbb Z^3}
+ \frac{\mathfrak B_{f_R,H}^-}{D_{f_R,H}\chi_R^2}<\infty.
+\]
+The native first-current, energy and Binder gaps are unchanged. No odd-chain or native-capacity claim follows just from total odd occupation. The full original conformal-limit obligations remain open.
+
 ## Thirty-sixth batch: averaged positivity through four source locations
 
 Research update: 2026-10-08 UTC. [TS](../work/finite-source-vacuum-loss-positivity.md) and [FS](../work/four-source-vacuum-loss-positivity.md) establish

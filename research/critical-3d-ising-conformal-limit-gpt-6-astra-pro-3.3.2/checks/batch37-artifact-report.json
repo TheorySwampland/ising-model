@@ -1,0 +1,365 @@
+{
+  "schema": "batch37-artifact-report-v1",
+  "unit": "Ising 3.3.2",
+  "baseline": "66a2ea0ad3accbf1008b52ddd42bd60c77abf2df",
+  "baseline_tree": "94841ea6cc89d147d0bb02e26e63958a840a4d92",
+  "baseline_own_blobs": 638,
+  "repository_guide_blob": "a25aef365903faa0f4faed1f8b6255385620b25d",
+  "prepared_other_files": [
+    {
+      "path": "ENTRY.md",
+      "kind": "modified",
+      "bytes": 53163,
+      "lines": 291,
+      "sha256": "ffbb969e2e64fd00e08b2a61ce277fb5a27dedd36fefee7f42714e828e934872",
+      "git_blob_sha": "2f8259fc06a3a28992aef5ac1ac6c384f21353e1"
+    },
+    {
+      "path": "README.md",
+      "kind": "modified",
+      "bytes": 140533,
+      "lines": 1313,
+      "sha256": "831d9592257a4e2485a5961769b81b27f5545d17cdf653f459885e95e5d1ca96",
+      "git_blob_sha": "5b15fa124641ac228a649629454f61d7584bdabd"
+    },
+    {
+      "path": "checks/README.md",
+      "kind": "modified",
+      "bytes": 51553,
+      "lines": 336,
+      "sha256": "b2839a60507b720bae57a4b922de44a5cc9d7eb6a66d90a10c7299f8f86ea74f",
+      "git_blob_sha": "887e470f5ba51960eb0d2200b743f247c83032f7"
+    },
+    {
+      "path": "output/status.md",
+      "kind": "modified",
+      "bytes": 238491,
+      "lines": 2831,
+      "sha256": "b4cdac2b9886ad9cef1eecf5f495a913549b981164940e403a0720b97af077b1",
+      "git_blob_sha": "c53e3dcdebbdb2456c89331f7a857d056742e9e0"
+    },
+    {
+      "path": "work/source-audit.md",
+      "kind": "modified",
+      "bytes": 148882,
+      "lines": 824,
+      "sha256": "73ed84aa398a2716a720e4ee401597d6079dc6cba9bf707e747f5f9aacaf700c",
+      "git_blob_sha": "93854865c71b98e2caa97635fe1e1cff479e4192"
+    },
+    {
+      "path": "work/self-source-weighted-odd-exploration.md",
+      "kind": "new",
+      "bytes": 27236,
+      "lines": 323,
+      "sha256": "cbf77fe9b5b1392e13342a50b785a726e5b3918e23a41dbe5aa2d7d2982f46b2",
+      "git_blob_sha": "b3b0120663fcc0d70052790356d7f9bb1b4e3ac7"
+    },
+    {
+      "path": "work/review-self-source-weighted-odd-exploration.md",
+      "kind": "new",
+      "bytes": 27996,
+      "lines": 182,
+      "sha256": "0ca91ce3f3f552863de2e2024bad323199ef0e379285918de4204d0765711754",
+      "git_blob_sha": "d5e1c2427ebd7f9d47fc202b00560ac8fed64846"
+    },
+    {
+      "path": "input/batch37-resumption.md",
+      "kind": "new",
+      "bytes": 2603,
+      "lines": 13,
+      "sha256": "5cd718c2d71ea1e157d19f2fa526b2de561c09504ab9548c03148a10d497b5e1",
+      "git_blob_sha": "5275fbf086be40d1343fae6b0d8e0c1fe5ca8fb6"
+    },
+    {
+      "path": "input/batch37-source-index.json",
+      "kind": "new",
+      "bytes": 103341,
+      "lines": 732,
+      "sha256": "572bab7968ce819294df5199da9aa451ad5ec6288ac0e1290c6708ab44849868",
+      "git_blob_sha": "3a4c53290b248a0611b72bfacd8ed730156b6ee7"
+    }
+  ],
+  "prepared_file_count_excluding_this_report": 9,
+  "new_files_including_this_report": 5,
+  "modified_overviews": 5,
+  "expected_own_blobs_after_research": 643,
+  "canonical_binding": {
+    "bytes": 4296,
+    "lines": 40,
+    "sha256": "04a198761d51a83f63656639867437aebf0e368954a83e66cdcddf492a718214",
+    "git_blob_sha": "c3c683d4e0b09d69fbd6b83d1c8b004c1f75d27c",
+    "record": {
+      "schema": "wx-canonical-binding-v1",
+      "path": "work/self-source-weighted-odd-exploration.md",
+      "raw": {
+        "bytes": 26572,
+        "lines": 323,
+        "sha256": "c692913e0dfe41c3af36c092122f06efa435d8cfaa3b690286aaa110abde1178",
+        "git_blob_sha": "0eb10fe7c38d2d7dd369780d6ea7ca99247f4cbe"
+      },
+      "canonical": {
+        "bytes": 27236,
+        "lines": 323,
+        "sha256": "cbf77fe9b5b1392e13342a50b785a726e5b3918e23a41dbe5aa2d7d2982f46b2",
+        "git_blob_sha": "b3b0120663fcc0d70052790356d7f9bb1b4e3ac7"
+      },
+      "replacements": [
+        {
+          "kind": "provenance-and-navigation",
+          "from": "Research date: 2026-10-08 UTC. Unit Ising 3.3.2. New contribution by root and frontier_intake. Root proposed the weighted nonbacktracking resolvent, exploration exponential supermartingale, logarithmic joining-cost absorption and resulting matching mean. frontier_intake independently reconstructed the finite-law, filtration, constants, geometric tail and fixed-scale passage and wrote this complete proof. Neither contributor supplies its non-author review. The previously frozen SO manuscript is unchanged.",
+          "to": "Research batch 37, 2026-10-08 UTC. Unit Ising 3.3.2. New contribution by root and frontier_intake. Root proposed the weighted nonbacktracking resolvent, exploration exponential supermartingale, logarithmic joining-cost absorption and resulting matching mean. frontier_intake independently reconstructed the finite-law, filtration, constants, geometric tail and fixed-scale passage and wrote this complete proof. Neither contributor supplies its non-author review. The [complete non-author review](review-self-source-weighted-odd-exploration.md) by branch_energy_audit discloses its earlier SO review and SB/PA authorship. The [source index](../input/batch37-source-index.json) preserves the exact raw text, roles and editorial map. The previously frozen SO manuscript is unchanged."
+        },
+        {
+          "kind": "reviewer-requested-geometric-wording",
+          "from": "The hard window contains the positive source core; it is not a source-excluding annulus.",
+          "to": "The hard window U_R contains Omega_R and lies inside the specified positive cube; it is not a source-excluding annulus."
+        },
+        {
+          "kind": "preservation-history-and-navigation",
+          "from": "The new contribution is the deterministic nonbacktracking potential and its weighted exploration supermartingale, followed by logarithmic absorption of the exact auxiliary joining cost, summable-tail localization and susceptibility-scale total-odd conditional means. No exhaustive historical novelty search is claimed. All model/source/current normalizers and source profiles are retained. No mathematical simulation, current truncation, graph sampling, Forum action, repository edit or remote write was performed for this new manuscript; at this stage it is a complete explicit text awaiting separate non-author review and authorized preservation.",
+          "to": "The new contribution is the deterministic nonbacktracking potential and its weighted exploration supermartingale, followed by logarithmic absorption of the exact auxiliary joining cost, summable-tail localization and susceptibility-scale total-odd conditional means. No exhaustive historical novelty search is claimed. All model/source/current normalizers and source profiles are retained. At the frozen author-draft stage no mathematical simulation, current truncation, graph sampling, Forum action, repository edit or remote write had been performed for this new manuscript. Its complete raw text was then saved exactly as Git blob 0eb10fe7c38d2d7dd369780d6ea7ca99247f4cbe under limited preservation authority. The [complete review](review-self-source-weighted-odd-exploration.md), [checks guide](../checks/README.md) and [source index](../input/batch37-source-index.json) distinguish the actual mathematical reconstruction, source scope and subsequent publication record. The original problem remains open."
+        }
+      ],
+      "full_forward": true,
+      "full_inverse": true,
+      "displays": 24,
+      "displays_unchanged": true,
+      "tags": 24,
+      "tags_unchanged": true,
+      "scope": "Three prose edits: roles/navigation, precise nested-window wording requested by reviewer, and actual draft-preservation history. No mathematical display or proof step changes."
+    }
+  },
+  "proof_review": {
+    "bytes": 27996,
+    "lines": 182,
+    "sha256": "0ca91ce3f3f552863de2e2024bad323199ef0e379285918de4204d0765711754",
+    "git_blob_sha": "d5e1c2427ebd7f9d47fc202b00560ac8fed64846",
+    "root_full_author_text": {
+      "git_blob_sha": "0eb10fe7c38d2d7dd369780d6ea7ca99247f4cbe",
+      "full": true,
+      "read_ranges": [
+        [
+          1,
+          110
+        ],
+        [
+          111,
+          222
+        ],
+        [
+          223,
+          323
+        ]
+      ],
+      "scope": "Complete root coauthor proof reconstruction, not a non-author review."
+    },
+    "root_full_final_review": {
+      "git_blob_sha": "d5e1c2427ebd7f9d47fc202b00560ac8fed64846",
+      "full": true,
+      "lines": 182,
+      "read_ranges": [
+        [
+          1,
+          95
+        ],
+        [
+          96,
+          182
+        ]
+      ],
+      "scope": "Root read and reconstructed the full final non-author review; this root coauthor check is not a further independent review."
+    },
+    "scope": "Complete non-author raw/canonical reconstruction by branch_energy_audit, with prior SO/SB/PA roles disclosed. Root is a WX coauthor."
+  },
+  "analytic_checks": [
+    "Original and auxiliary endpoint normalizers are distinct; all physical repeats retained.",
+    "Condition on full parity only before exploration; every adaptive unforced edge is unrevealed when queried.",
+    "FIFO discovery processes each vertex once; missing/discovered neighbors reduce nonnegative queue terms.",
+    "p/(1-20 theta)=75/398<19/100; full-lattice charge sum is exactly 121 times window volume.",
+    "Odd-incident vertices pay all possible children pointwise; empty total-odd graph is paid by root potential.",
+    "Finite deterministic termination; exact joining cost enters through log(2M4/D).",
+    "Fixed-R signed exponent has a domain-independent deterministic bound; complete-record total variation passes it.",
+    "Same-law OC/CPB mean and retained chi growth absorb additive log; SC/SM upper retains D."
+  ],
+  "overview_exact_inverse": [
+    {
+      "path": "ENTRY.md",
+      "old": {
+        "bytes": 51127,
+        "lines": 272,
+        "sha256": "a411df977d67be0922451f94c527d0f8969c31be2ac5f72ea4ff721337f691a6",
+        "git_blob_sha": "ebf07cbad04ea88f5d5222aaf51ec20bab167be3"
+      },
+      "new": {
+        "bytes": 53163,
+        "lines": 291,
+        "sha256": "ffbb969e2e64fd00e08b2a61ce277fb5a27dedd36fefee7f42714e828e934872",
+        "git_blob_sha": "2f8259fc06a3a28992aef5ac1ac6c384f21353e1"
+      },
+      "exact_inverse": true
+    },
+    {
+      "path": "README.md",
+      "old": {
+        "bytes": 136045,
+        "lines": 1258,
+        "sha256": "33cf30d18bda2f1f7f2eb7e621ef8c6040903be55e9d68248c3accaa4c541b30",
+        "git_blob_sha": "3e8d650a8f67395a3d62fd74f65a6eee05350a7e"
+      },
+      "new": {
+        "bytes": 140533,
+        "lines": 1313,
+        "sha256": "831d9592257a4e2485a5961769b81b27f5545d17cdf653f459885e95e5d1ca96",
+        "git_blob_sha": "5b15fa124641ac228a649629454f61d7584bdabd"
+      },
+      "exact_inverse": true
+    },
+    {
+      "path": "checks/README.md",
+      "old": {
+        "bytes": 49735,
+        "lines": 326,
+        "sha256": "e654b0c6afaff8b854236477f0dc128c1f9b019082a7cedbdfcc1a145d3d57cc",
+        "git_blob_sha": "11db9114658685a54d3201c1604fd763b1efa5c8"
+      },
+      "new": {
+        "bytes": 51553,
+        "lines": 336,
+        "sha256": "b2839a60507b720bae57a4b922de44a5cc9d7eb6a66d90a10c7299f8f86ea74f",
+        "git_blob_sha": "887e470f5ba51960eb0d2200b743f247c83032f7"
+      },
+      "exact_inverse": true
+    },
+    {
+      "path": "output/status.md",
+      "old": {
+        "bytes": 237048,
+        "lines": 2808,
+        "sha256": "751bd178f1f6faee434edacb4e29583e209acbbf25cd667694bc646bae790d9c",
+        "git_blob_sha": "7fb3d7d2c5c1465f6604cc8924b702caea7e1f81"
+      },
+      "new": {
+        "bytes": 238491,
+        "lines": 2831,
+        "sha256": "b4cdac2b9886ad9cef1eecf5f495a913549b981164940e403a0720b97af077b1",
+        "git_blob_sha": "c53e3dcdebbdb2456c89331f7a857d056742e9e0"
+      },
+      "exact_inverse": true
+    },
+    {
+      "path": "work/source-audit.md",
+      "old": {
+        "bytes": 145809,
+        "lines": 810,
+        "sha256": "6c7e58aed43cc88579a5978f2645a58f767ae4c37854cd79e61170e7d28a92c6",
+        "git_blob_sha": "856bd8acbc0cc512eeb0e7f849f6a9b085615e34"
+      },
+      "new": {
+        "bytes": 148882,
+        "lines": 824,
+        "sha256": "73ed84aa398a2716a720e4ee401597d6079dc6cba9bf707e747f5f9aacaf700c",
+        "git_blob_sha": "93854865c71b98e2caa97635fe1e1cff479e4192"
+      },
+      "exact_inverse": true
+    }
+  ],
+  "overview_scope_review": {
+    "bytes": 3762,
+    "lines": 17,
+    "sha256": "e70d04f343894cf80eb41710048b430a2adc188c05480ece39a47aca4fec5fe8",
+    "git_blob_sha": "d26be601da5f1735cb97418ff43547b41f225132",
+    "reviewed_bundle": {
+      "bytes": 15827,
+      "lines": 12,
+      "sha256": "12920a762b1e76744ff4a4100bc6927eea8bc8c5f174682302a1472d5e995c71",
+      "git_blob_sha": "867db008f849805b75e41910676dd7d9fe595d25"
+    },
+    "scope": "WX author-side initial new-bundle scope check only; subsequent two narrow recommendations implemented and checked by root."
+  },
+  "overview_correction_map": {
+    "requests": "Two narrow overview clarifications recommended by frontier_intake: consistent odd-incident vertex notation and the exact supported-hub supremum in the old upper bound.",
+    "replacements": [
+      {
+        "section": "readme",
+        "from": "Let B_K be the vertices in K incident to an odd edge of n_1+n_2, J_R=|B_K intersect U_R|, O_R=sum_{x in B_K}f_R(x), and N_R=|K intersect Omega_R|. At every large real R,",
+        "to": "Let \\(\\mathcal B_K\\) be the vertices in K incident to an odd edge of n_1+n_2, \\(J_R=|\\mathcal B_K\\cap U_R|\\), \\(O_R=\\sum_{x\\in\\mathcal B_K}f_R(x)\\), and \\(N_R=|K\\cap\\Omega_R|\\). At every large real R,"
+      },
+      {
+        "section": "readme",
+        "from": "\\sum_{v\\in B_K}b_R(v)",
+        "to": "\\sum_{v\\in\\mathcal B_K}b_R(v)"
+      },
+      {
+        "section": "readme",
+        "from": "E_Qhat sum_K f_R<=4 sup F_R<=C_f chi_R",
+        "to": "E_Qhat sum_K f_R<=4 sup_{z:f_R(z)>0}F_R(z)<=C_f chi_R"
+      },
+      {
+        "section": "status",
+        "from": "E_{\\widehat Q_R}|B_K\\cap U_R|",
+        "to": "E_{\\widehat Q_R}|\\mathcal B_K\\cap U_R|"
+      },
+      {
+        "section": "status",
+        "from": "121|B_K\\cap U_R|",
+        "to": "121|\\mathcal B_K\\cap U_R|"
+      },
+      {
+        "section": "status",
+        "from": "at every sufficiently large real scale R. O_R counts the profile weight of vertices incident to odd edges of the total current.",
+        "to": "at every sufficiently large real scale R. The set \\(\\mathcal B_K\\) consists of vertices in K incident to odd edges of the total current, and O_R counts their profile weight."
+      }
+    ],
+    "full_inverse": true,
+    "scope": "These edits implement the recommendations without changing any proof conclusion. Root checked the entire exact map; the prior author-side review only certifies its identified initial bundle."
+  },
+  "final_overview_bundle": {
+    "bytes": 15967,
+    "lines": 12,
+    "sha256": "9e6b56c7ff8266b8a2f8b59e7165e49a4334ac21be425aa602784c907c0952fe",
+    "git_blob_sha": "75a0f56b38026a37c5a7ce8752b1204beff0c5d9"
+  },
+  "relative_links_in_prepared_markdown": {
+    "files": [
+      {
+        "path": "ENTRY.md",
+        "local_targets_checked": 125
+      },
+      {
+        "path": "README.md",
+        "local_targets_checked": 372
+      },
+      {
+        "path": "checks/README.md",
+        "local_targets_checked": 125
+      },
+      {
+        "path": "output/status.md",
+        "local_targets_checked": 326
+      },
+      {
+        "path": "work/source-audit.md",
+        "local_targets_checked": 263
+      },
+      {
+        "path": "work/self-source-weighted-odd-exploration.md",
+        "local_targets_checked": 5
+      },
+      {
+        "path": "work/review-self-source-weighted-odd-exploration.md",
+        "local_targets_checked": 0
+      },
+      {
+        "path": "input/batch37-resumption.md",
+        "local_targets_checked": 3
+      }
+    ],
+    "bad": [],
+    "all_resolved": true
+  },
+  "verification_boundary": "No numerical simulation or new finite graph test. Exact constant inequalities and complete analytic reconstruction establish the new proof. Hashes, reversible prose maps and navigation checks preserve identity and scope, not mathematical truth. Publication and full readback remain to be performed.",
+  "forum": {
+    "new_post_in_this_batch": false
+  },
+  "original_target": "Open"
+}

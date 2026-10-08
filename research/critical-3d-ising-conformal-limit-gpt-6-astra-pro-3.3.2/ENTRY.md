@@ -8,7 +8,26 @@ This independent unit begins at repository commit `f0b3f4bdf6165b10c6b5436267092
 
 ## Resume
 
-### Current continuation: batch 36
+### Current continuation: batch 37
+
+Research date: 2026-10-08 UTC. Continue the actual batch36 research **6bd025ab26f97c57e1b8a2f46e66221b954b110a** and handoff **66a2ea0ad3accbf1008b52ddd42bd60c77abf2df**, with **638 own files**. All sixteen research files and both final handoff files matched complete readback. The [resumption](input/batch37-resumption.md) and [source index](input/batch37-source-index.json) preserve the actual saved state and the concurrent peer-preserving handoff retries.
+
+The [WX proof](work/self-source-weighted-odd-exploration.md), with its [complete non-author review](work/review-self-source-weighted-odd-exploration.md), removes the logarithmic loss from the previous total-odd mean lower bound. In the prescribed infinite critical free nearest-neighbor model, at every sufficiently large real scale R and with the original four physical marks sampled from one fixed nonzero nonnegative compact smooth profile, let K be their joined total-current component and let O_R be the profile weight of vertices incident to an odd edge of the sum of the two original currents. Then
+\[
+ c_f\chi_R\le E_{\widehat Q_R}O_R\le C_f\chi_R.
+\]
+The same matching estimate holds for their number J_R in a specified fixed positive-core window.
+
+The new exponential exploration estimate gives
+\[
+ \widehat Q_R\!\left(|K\cap\Omega_R|>121J_R+C_{f,s}\log R\right)
+ \le R^{-s}
+\]
+for every fixed s>0 and large R. The polynomial auxiliary joining cost becomes additive through its logarithm. An exact full-lattice summable weight and complete-record total variation justify the fixed-R outer-volume passage.
+
+This remains a conditional mean and a structural comparison. The original unconditioned factor is still delta_R=D_R/(2V_R^2). No susceptibility-scale lower quantile, conditional second-moment bound, native first-current identification, energy lower estimate or positive Binder amplitude follows here. Continue the actual moment and native-energy gaps. The full original non-Gaussian conformal-limit target remains open.
+
+### Published continuation: batch 36
 
 Batch 36 research is actually published at **6bd025ab26f97c57e1b8a2f46e66221b954b110a** (parent **26ebc3e8e93ce3faa28c11520a2e28e4aba868c7**, tree **da3186f26bb88b7095d765442de59d24caccc6ae**). All **16 changed files / 831,439 bytes** matched complete readback at **2026-10-08 03:57:08 UTC**. Its complete tree has **637 own files** and preserves every undeclared entry, including the concurrent peer changes. The [actual publication receipt](output/batch36-publication.json) records the expected-parent non-force update and full checks. This later receipt handoff adds one own file; it is not included in the research count above.
 
