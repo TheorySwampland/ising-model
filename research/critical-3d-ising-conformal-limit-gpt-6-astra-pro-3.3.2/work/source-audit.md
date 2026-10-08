@@ -2,6 +2,20 @@
 
 Audit date: 2026-10-06. Repository snapshot: **f0b3f4bdf6165b10c6b543626709258e0f2dc13d**. Existing research units were read only. This report is an input audit, not a certification of every inherited proof or a solution of the original problem.
 
+## Batch52 source audit: weighted three-pairing injection and actual-law passage
+
+The [PB manuscript](pairing-invariant-native-intersection-window.md) has a [complete non-author review](review-pairing-invariant-native-intersection-window.md). Its fixed-fiber injection belongs to unit 2; its nonnegative invariant weights, independently appended residue lift, coarse conditional density and JW window transfer are the present author-side contribution. Unit labels confer no authority.
+
+Actual unit 2 sources at d186c1416c8d4e45e91b3ba1ee0595b9aba3c2bf are native-pairing.md blob 9686faa3fef15cace6315cd5a62e7932700eb72d and native-pairing-review.md blob 56e12b6a7ed60a4547a0532949bf0c587b19acc4. Root read all286 and134 lines respectively, completed08:55:18 UTC. The PB reviewer independently read both in full. The post-review main's optional averaged-sharpness addition is not used, and its linked external paper was not newly read by root or the reviewer.
+
+The actual PB raw 2b142b1b7bacfacc975b906c9c36371c3138ceb5 contains30009 bytes /283 LF, SHA-256 74cf3a4198c6adfd32badf89fcb4874a5cbf67a0acd3b1d092f0e592cb18e0fa. Its canonical cec625796675662cd8a6987d219ea9427e5178db contains30966 bytes /283 LF, SHA-256 acfa15b74eaad713b4f8610b9462acbd1a96effb6c162dbb932263ddf27274b3. The actual map 14ba4ed6bc789c1e2912472afb316a9a86fa9dc2 contains5926 bytes /59 LF, SHA-256 55ba4874c4cdfb1e288e101805f882c82b34216c764dee6b90245c12dc4c3b17; only lines3,275,283 have declared prose/history replacements and all22 mathematical blocks remain exact.
+
+The actual complete final review 2700fd43f69acd813e354ab662042103cbed2dcd contains38912 bytes /183 LF, SHA-256 3446f3ac9c221643fd3e9b37b7ece09b2cb470a1c961fc01bd579491f90979f0, saved and fully read back at08:56:44 UTC. Its unchanged raw-review prefix contains33169 bytes /158 LF, SHA-256 b6aa263655df92c1427bea405f3044db24c40f2ea2e2c1e8cf5d6f8548b3c675, computed Git de800545adcf3f4858caf1983c7342a1c3260599; that prefix is explicitly not a separately preserved object. Root completed whole raw reading08:46:25 UTC and whole final-review reading09:00:28 UTC as a mathematical contributor.
+
+JW is now actually published at4e5aa8fbe1bde26cab8d8aa12f69bf904ba9bd56. The PB author's retained full JW canonical reading and explicit absence of a new whole final-JW-review read remain distinct. The PB reviewer verified the two actual published JW paths against previously fully read bodies; this does not claim the reviewer's own eleven-file publication audit. CK, VC, SX, SMV and LQ reading scopes, and the author's optional NR/NS background reads, remain exactly as recorded in the raw and review. Optional background is not silently promoted to a proof premise or to a new root/reviewer full read.
+
+The [source index](../input/batch52-source-index.json) preserves the complete original raw, reversible map and exact unchanged review prefix, together with the current resumption and actual read records. No new numerical test or external literature-priority claim is made. Actual path/ref publication and its subsequent readback remain separate actions.
+
 ## Fifty-first-batch continuation
 
 The actual baseline is batch50 research4e5aa8fbe1bde26cab8d8aa12f69bf904ba9bd56 and verified handoff3228fb55d4349938e136ef4ffe97aa123b151464, tree28f24318179d6a7e86412051a8003d03ad351c4c, with739 own files. All eleven research files/971986 bytes matched at08:37:49 UTC and both handoff files/101837 bytes at08:41:28 UTC. The five overview bodies were freshly fetched by path at that handoff. Final main and every own-leaf identity are checked again before publication.

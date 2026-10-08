@@ -1,5 +1,15 @@
 # Reproducible finite mathematical checks
 
+## Batch52: exact original-color weights and invariant-law transfer
+
+The [PB manuscript](../work/pairing-invariant-native-intersection-window.md) and [complete independent review](../work/review-pairing-invariant-native-intersection-window.md) are bound by three exact prose/history replacements, with all22 displayed mathematical blocks and PB1--PB18 unchanged. Full forward and inverse strings match. The final review preserves its exact33,169-byte /158-LF raw-review prefix, which was not separately saved as a remote object.
+
+The actual raw is 2b142b1b7bacfacc975b906c9c36371c3138ceb5; actual canonical cec625796675662cd8a6987d219ea9427e5178db; actual map 14ba4ed6bc789c1e2912472afb316a9a86fa9dc2; actual complete review 2700fd43f69acd813e354ab662042103cbed2dcd. Their byte/LF/SHA-256 identities, complete original raw, complete map and unchanged review prefix are retained in the [source index](../input/batch52-source-index.json). Root's full reading is contributor-side, not another independent review.
+
+Verification covers the labeled-link versus odd-parity fibers, original binomial weights, the whole-blue-component path injection, repeated formal channels, an independently appended compatible lift, invariance of the actual CK queried record and its old conditional means, and fixed-scale actual original-color record convergence. The density bounds are restricted to invariant observables; no density assertion for the full colored law is made. The unconditioned window keeps its \(\delta_R\) factor.
+
+The actual unit 2 main and review at d186c1416c8d4e45e91b3ba1ee0595b9aba3c2bf were freshly read in full by root and the PB reviewer. The later fully averaged sharpness paragraph in that main is not a PB premise and is not silently treated as covered by the older unit 2 review. No new graph enumeration, numerical fit, current-count truncation or full external-primary audit was run for this batch. Publication checks use full returned strings and complete tree maps; any subsequent handoff is verified only after writing.
+
 ## Fifty-first batch: exact block factors and scalar message closure
 
 The [BT proof](../work/articulation-vacuum-cloud-comparison.md) and [complete non-author review](../work/review-articulation-vacuum-cloud-comparison.md) verify all15 BT displays. The checks retain original cells after deletion, account for disconnected cells and removed attachments, distinguish current from unnormalized spin partition factors, and use independent scalar child messages only where their edge families are disjoint.
