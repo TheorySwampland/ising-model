@@ -1,12 +1,12 @@
 # Artifact catalogue
 
-Generated from the actual unit tree: 866 files. Inclusion indicates availability, not proof certification.
+Generated from the actual unit tree: 891 files. Inclusion indicates availability, not proof certification.
 
 [Research entry](ENTRY.md) | [Current status](output/status.md) | [Research registry](input/research-plan.json)
 
 Pending bundle members are described in the [recovery guide](input/recovery/README.md); they are not installed proof bodies.
 
-## Derivation and working note (196)
+## Derivation and working note (204)
 
 * [work/adaptive-overlap-defect-certificates.md](work/adaptive-overlap-defect-certificates.md)
 * [work/all-strength-gaussian-posterior.md](work/all-strength-gaussian-posterior.md)
@@ -55,6 +55,10 @@ Pending bundle members are described in the [recovery guide](input/recovery/READ
 * [work/cubic-nonlinear-excess.md](work/cubic-nonlinear-excess.md)
 * [work/cubic-spatial-threshold.md](work/cubic-spatial-threshold.md)
 * [work/current-colored-variance-capture.md](work/current-colored-variance-capture.md)
+* [work/current-defect-3fe-intake/intake.json](work/current-defect-3fe-intake/intake.json)
+* [work/current-defect-3fe-intake/intake.md](work/current-defect-3fe-intake/intake.md)
+* [work/current-defect-96-intake/intake.json](work/current-defect-96-intake/intake.json)
+* [work/current-defect-96-intake/intake.md](work/current-defect-96-intake/intake.md)
 * [work/current-localization-and-cubic-budget-intake.md](work/current-localization-and-cubic-budget-intake.md)
 * [work/current-main-physical-gap-audit.md](work/current-main-physical-gap-audit.md)
 * [work/cycle-budget-variance-capture.md](work/cycle-budget-variance-capture.md)
@@ -88,6 +92,8 @@ Pending bundle members are described in the [recovery guide](input/recovery/READ
 * [work/fixed-endpoint-path-defect.md](work/fixed-endpoint-path-defect.md)
 * [work/fk-fragment-variance-brackets.md](work/fk-fragment-variance-brackets.md)
 * [work/fk-parity-cut-transfer.md](work/fk-parity-cut-transfer.md)
+* [work/fourth-clock-registry-scope-revised.json](work/fourth-clock-registry-scope-revised.json)
+* [work/fourth-clock-registry-scope-revised.md](work/fourth-clock-registry-scope-revised.md)
 * [work/fragment-field-transport.md](work/fragment-field-transport.md)
 * [work/free-state-local-thermal-window.md](work/free-state-local-thermal-window.md)
 * [work/frozen-parity-connection-flow.md](work/frozen-parity-connection-flow.md)
@@ -169,6 +175,8 @@ Pending bundle members are described in the [recovery guide](input/recovery/READ
 * [work/sequential-source-packing.md](work/sequential-source-packing.md)
 * [work/serial-refinement-current-contact.md](work/serial-refinement-current-contact.md)
 * [work/series-parallel-phase-transfer.md](work/series-parallel-phase-transfer.md)
+* [work/signed-raising-bound-and-polynomial-tilt-obstruction.json](work/signed-raising-bound-and-polynomial-tilt-obstruction.json)
+* [work/signed-raising-bound-and-polynomial-tilt-obstruction.md](work/signed-raising-bound-and-polynomial-tilt-obstruction.md)
 * [work/signed-thermal-neighbourhood.md](work/signed-thermal-neighbourhood.md)
 * [work/source-averaged-current-transfer.md](work/source-averaged-current-transfer.md)
 * [work/source-cluster-capacity-and-deletion.md](work/source-cluster-capacity-and-deletion.md)
@@ -347,7 +355,7 @@ Pending bundle members are described in the [recovery guide](input/recovery/READ
 * [checks/check_wired_source_brackets.py](checks/check_wired_source_brackets.py)
 * [checks/restore_handoff_sources.py](checks/restore_handoff_sources.py)
 
-## Input and decision registry (58)
+## Input and decision registry (66)
 
 * [input/certificate/cube-star-margin-recipe.json](input/certificate/cube-star-margin-recipe.json)
 * [input/certificates/overlapping-square-separator.json](input/certificates/overlapping-square-separator.json)
@@ -367,6 +375,8 @@ Pending bundle members are described in the [recovery guide](input/recovery/READ
 * [input/peer-audits/binder-cubic-995-source.txt](input/peer-audits/binder-cubic-995-source.txt)
 * [input/peer-audits/bulk-cubic-plane-records-author-manifest.json](input/peer-audits/bulk-cubic-plane-records-author-manifest.json)
 * [input/peer-audits/bulk-cubic-plane-records-review-bindings.json](input/peer-audits/bulk-cubic-plane-records-review-bindings.json)
+* [input/peer-audits/collision-component-escape-96-source.txt](input/peer-audits/collision-component-escape-96-source.txt)
+* [input/peer-audits/collision-component-escape-review-96-source.txt](input/peer-audits/collision-component-escape-review-96-source.txt)
 * [input/peer-audits/covariance-row-pruning-audit.md](input/peer-audits/covariance-row-pruning-audit.md)
 * [input/peer-audits/critical-collision-occupation-review-bindings.json](input/peer-audits/critical-collision-occupation-review-bindings.json)
 * [input/peer-audits/current-localization-173-source.txt](input/peer-audits/current-localization-173-source.txt)
@@ -381,6 +391,8 @@ Pending bundle members are described in the [recovery guide](input/recovery/READ
 * [input/peer-audits/fifth-correction-joint-review-bindings.json](input/peer-audits/fifth-correction-joint-review-bindings.json)
 * [input/peer-audits/fifth-residual-author-manifest.json](input/peer-audits/fifth-residual-author-manifest.json)
 * [input/peer-audits/fifth-residual-review-bindings.json](input/peer-audits/fifth-residual-review-bindings.json)
+* [input/peer-audits/fourth-clock-original.json](input/peer-audits/fourth-clock-original.json)
+* [input/peer-audits/fourth-clock-original.txt](input/peer-audits/fourth-clock-original.txt)
 * [input/peer-audits/full-mask-far-row-factorial-review-bindings.json](input/peer-audits/full-mask-far-row-factorial-review-bindings.json)
 * [input/peer-audits/ising-3.3.5-open-estimates-67c8b2c.txt](input/peer-audits/ising-3.3.5-open-estimates-67c8b2c.txt)
 * [input/peer-audits/new-batch22-a351-independent-audit.md](input/peer-audits/new-batch22-a351-independent-audit.md)
@@ -403,6 +415,10 @@ Pending bundle members are described in the [recovery guide](input/recovery/READ
 * [input/peer-audits/review-sixth-ordinary-fold-publication.md](input/peer-audits/review-sixth-ordinary-fold-publication.md)
 * [input/peer-audits/review-tenth-uniform-cubic-publication.json](input/peer-audits/review-tenth-uniform-cubic-publication.json)
 * [input/peer-audits/review-tenth-uniform-cubic-publication.md](input/peer-audits/review-tenth-uniform-cubic-publication.md)
+* [input/peer-audits/review-thirteenth-checker-fixture.json](input/peer-audits/review-thirteenth-checker-fixture.json)
+* [input/peer-audits/review-thirteenth-checker-fixture.md](input/peer-audits/review-thirteenth-checker-fixture.md)
+* [input/peer-audits/review-twelfth-joint-fifth-publication.json](input/peer-audits/review-twelfth-joint-fifth-publication.json)
+* [input/peer-audits/review-twelfth-joint-fifth-publication.md](input/peer-audits/review-twelfth-joint-fifth-publication.md)
 * [input/peer-audits/shifted-current-seed-94-source.txt](input/peer-audits/shifted-current-seed-94-source.txt)
 * [input/problem.md](input/problem.md)
 * [input/provenance.json](input/provenance.json)
@@ -431,7 +447,7 @@ Pending bundle members are described in the [recovery guide](input/recovery/READ
 * [input/recovery/payload-17.b64](input/recovery/payload-17.b64)
 * [input/recovery/unavailable-rooted-contact.json](input/recovery/unavailable-rooted-contact.json)
 
-## Proof review (107)
+## Proof review (111)
 
 * [work/review-all-degree-schur-intake-and-budget.md](work/review-all-degree-schur-intake-and-budget.md)
 * [work/review-all-strength-original-target-cubic-budget.md](work/review-all-strength-original-target-cubic-budget.md)
@@ -479,6 +495,8 @@ Pending bundle members are described in the [recovery guide](input/recovery/READ
 * [work/review-fixed-count-source-comparison-audit.md](work/review-fixed-count-source-comparison-audit.md)
 * [work/review-fixed-endpoint-path-defect.md](work/review-fixed-endpoint-path-defect.md)
 * [work/review-fk-deletion-transport.md](work/review-fk-deletion-transport.md)
+* [work/review-fourth-clock-registry-scope.json](work/review-fourth-clock-registry-scope.json)
+* [work/review-fourth-clock-registry-scope.md](work/review-fourth-clock-registry-scope.md)
 * [work/review-full-mask-far-row-factorial-budget.md](work/review-full-mask-far-row-factorial-budget.md)
 * [work/review-gaussian-readout.md](work/review-gaussian-readout.md)
 * [work/review-horizon-entropy-clearing-criterion.md](work/review-horizon-entropy-clearing-criterion.md)
@@ -519,6 +537,8 @@ Pending bundle members are described in the [recovery guide](input/recovery/READ
 * [work/review-selected-plane-nonlinearity-bound.md](work/review-selected-plane-nonlinearity-bound.md)
 * [work/review-separator-contact-signature.md](work/review-separator-contact-signature.md)
 * [work/review-sequential-source-packing.md](work/review-sequential-source-packing.md)
+* [work/review-signed-raising-bound-and-polynomial-tilt-obstruction.json](work/review-signed-raising-bound-and-polynomial-tilt-obstruction.json)
+* [work/review-signed-raising-bound-and-polynomial-tilt-obstruction.md](work/review-signed-raising-bound-and-polynomial-tilt-obstruction.md)
 * [work/review-source-cluster-collision.md](work/review-source-cluster-collision.md)
 * [work/review-source-occupation-resolvent.md](work/review-source-occupation-resolvent.md)
 * [work/review-source-resolved-contact-transport.md](work/review-source-resolved-contact-transport.md)
@@ -581,7 +601,7 @@ Pending bundle members are described in the [recovery guide](input/recovery/READ
 * [work/thermal-window-ledger.md](work/thermal-window-ledger.md)
 * [work/transitive-thermal-ledger.md](work/transitive-thermal-ledger.md)
 
-## Result and check report (164)
+## Result and check report (166)
 
 * [output/adaptive-overlap-defect-checks.json](output/adaptive-overlap-defect-checks.json)
 * [output/all-strength-gaussian-checks.json](output/all-strength-gaussian-checks.json)
@@ -606,6 +626,8 @@ Pending bundle members are described in the [recovery guide](input/recovery/READ
 * [output/checks/native-parity-saturation.json](output/checks/native-parity-saturation.json)
 * [output/cjn-free-repair-checks.json](output/cjn-free-repair-checks.json)
 * [output/clearing-resolvent-publication-2026-10-08.md](output/clearing-resolvent-publication-2026-10-08.md)
+* [output/clock-repair-and-signed-raising-2026-10-08.json](output/clock-repair-and-signed-raising-2026-10-08.json)
+* [output/clock-repair-and-signed-raising-2026-10-08.md](output/clock-repair-and-signed-raising-2026-10-08.md)
 * [output/collective-loop-compensation-checks.json](output/collective-loop-compensation-checks.json)
 * [output/common-posterior-bochner-checks.json](output/common-posterior-bochner-checks.json)
 * [output/common-source-forest-checks.json](output/common-source-forest-checks.json)
@@ -748,7 +770,7 @@ Pending bundle members are described in the [recovery guide](input/recovery/READ
 * [output/wire-transport-invariance-checks.json](output/wire-transport-invariance-checks.json)
 * [output/wired-source-bracket-checks.json](output/wired-source-bracket-checks.json)
 
-## Source record (148)
+## Source record (151)
 
 * [input/sources/adaptive-overlap-defect-certificates.json](input/sources/adaptive-overlap-defect-certificates.json)
 * [input/sources/all-strength-gaussian-posterior.json](input/sources/all-strength-gaussian-posterior.json)
@@ -815,6 +837,7 @@ Pending bundle members are described in the [recovery guide](input/recovery/READ
 * [input/sources/fk-deletion-transport.json](input/sources/fk-deletion-transport.json)
 * [input/sources/fk-fragment-variance-brackets.json](input/sources/fk-fragment-variance-brackets.json)
 * [input/sources/fk-parity-cut-transfer.json](input/sources/fk-parity-cut-transfer.json)
+* [input/sources/fourth-clock-current-repair.json](input/sources/fourth-clock-current-repair.json)
 * [input/sources/fragment-field-transport.json](input/sources/fragment-field-transport.json)
 * [input/sources/full-mask-far-row-factorial-budget.json](input/sources/full-mask-far-row-factorial-budget.json)
 * [input/sources/gaussian-observation-transport.json](input/sources/gaussian-observation-transport.json)
@@ -822,6 +845,7 @@ Pending bundle members are described in the [recovery guide](input/recovery/READ
 * [input/sources/iic-fixed-target-localization.json](input/sources/iic-fixed-target-localization.json)
 * [input/sources/induced-path-likelihood-budget.json](input/sources/induced-path-likelihood-budget.json)
 * [input/sources/ising-infrared-bound.json](input/sources/ising-infrared-bound.json)
+* [input/sources/joint-endpoint-component-current-intake.json](input/sources/joint-endpoint-component-current-intake.json)
 * [input/sources/late-peer-cubic-and-accepted-entropy-audit.json](input/sources/late-peer-cubic-and-accepted-entropy-audit.json)
 * [input/sources/likelihood-strip-obstruction.json](input/sources/likelihood-strip-obstruction.json)
 * [input/sources/low-branching-support-budget.json](input/sources/low-branching-support-budget.json)
@@ -873,6 +897,7 @@ Pending bundle members are described in the [recovery guide](input/recovery/READ
 * [input/sources/sequential-source-packing.json](input/sources/sequential-source-packing.json)
 * [input/sources/serial-refinement-current-contact.json](input/sources/serial-refinement-current-contact.json)
 * [input/sources/series-parallel-phase-transfer.json](input/sources/series-parallel-phase-transfer.json)
+* [input/sources/signed-raising-comparison.json](input/sources/signed-raising-comparison.json)
 * [input/sources/source-averaged-current-transfer.json](input/sources/source-averaged-current-transfer.json)
 * [input/sources/source-cluster-collision.json](input/sources/source-cluster-collision.json)
 * [input/sources/source-occupation-resolvent.json](input/sources/source-occupation-resolvent.json)
@@ -908,6 +933,7 @@ Read-only source material outside this unit.
 * [../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/schwartz-defect-tangent.md](../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/schwartz-defect-tangent.md)
 * [../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/weighted-clock-source-mass.md](../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/weighted-clock-source-mass.md)
 * [../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/critical-bubble-hardy-growth.md](../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/critical-bubble-hardy-growth.md)
+* [../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/paired-defect-contraction.md](../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/paired-defect-contraction.md)
 * [../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/square-root-plane-contacts.md](../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/square-root-plane-contacts.md)
 * [../critical-3d-ising-conformal-limit/work/cumulant-monotonicity-audit.md](../critical-3d-ising-conformal-limit/work/cumulant-monotonicity-audit.md)
 * [../critical-3d-ising-conformal-limit/work/current-hessian-bound.md](../critical-3d-ising-conformal-limit/work/current-hessian-bound.md)

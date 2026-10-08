@@ -1,0 +1,77 @@
+{
+  "kind": "bounded_independent_static_checker_diff_review",
+  "unit": "Ising 3.3.1",
+  "reviewer": "survey_geometry",
+  "date": "2026-10-08",
+  "verdict": "PASS; no correction requested",
+  "repository_head_at_review": "8da58aa6c594e7e3999ab5d0dd57234a5d518b85",
+  "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/checks/check_research_consistency.py",
+  "before": {
+    "bytes": 18766,
+    "lines": 358,
+    "sha256": "849bdf32471f4b6a4340f6903a6aaa30e2b84f1750c00ff850e31a3276b71837",
+    "git_blob": "3ce2d789e98bb666ecd585d759dee163b6136b0b"
+  },
+  "after": {
+    "bytes": 19713,
+    "lines": 375,
+    "sha256": "9f4c7c1915cd74e4be67cb8da7d3c9cfc2ef7138753d35ffbcd83197860aaa4f",
+    "git_blob": "559969b978d9ca82c9228573059c0676c581008d"
+  },
+  "review": {
+    "path": "peer-read/review-thirteenth-checker-fixture.md",
+    "bytes": 5415,
+    "lines": 44,
+    "sha256": "90c1d6c2c039cd1a5e68cde9743f12924c2ee0181a4f57e6828c6607e9e4b6b6",
+    "git_blob": "e713bf72ffaea00b90404801d306cd2e339f25a2"
+  },
+  "diff": {
+    "bytes": 2993,
+    "lines": 47,
+    "sha256": "2d8796304c3a6c1374f8d94dd3486d9f164134f4bc5ac495b4603a219d9ba233",
+    "git_blob": "1d2cc1fe6aa91b39060082d8426ee6738c4728f8"
+  },
+  "read_scope": "Complete textual diff; complete validate and old/new rejection_tests; module constants and adjacent source-check context. Complete-module AST comparison excluding only rejection_tests. No validator execution.",
+  "static_checks": {
+    "outside_rejection_tests_ast_identical": true,
+    "unchanged_good_set": [
+      "dependency_repaired",
+      "rechecked",
+      "repaired",
+      "retained"
+    ],
+    "reject_call_count_before": 13,
+    "reject_call_count_after": 13,
+    "other_eleven_reject_calls_ast_identical": true,
+    "labels": [
+      "direct promotion through CJN7",
+      "transitive promotion through raw monotonicity",
+      "dependency cycle",
+      "unknown dependency",
+      "missing proof path",
+      "duplicate identifier",
+      "empty active route",
+      "empty challenger",
+      "missing current proof",
+      "unqualified current record",
+      "unknown supplemental dependency",
+      "duplicate supplemental identifier",
+      "supplemental dependency cycle"
+    ],
+    "expected_rejections": [
+      "unsafe promotion: RAW_MONOTONICITY depends on ['CJN7']",
+      "unsafe promotion: SIGNED_WINDOWS depends on ['CJN7', 'RAW_MONOTONICITY']"
+    ],
+    "sole_promoted_target_isolated_in_deep_copy": true,
+    "real_plan_unmodified_by_fixture": true
+  },
+  "mathematical_boundary": "Actual finite fourth-order registry repair has independent FC/96 review. CJN7 remains proof_gap. Fixture design does not certify general order, pinning, or unproved asymptotic conditions.",
+  "operations": {
+    "repository_edits": false,
+    "gate_run": false,
+    "validator_run": false,
+    "model_numerics": false,
+    "assembly_run": false,
+    "scratch_review_only": true
+  }
+}

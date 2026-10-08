@@ -153,12 +153,14 @@ def validate(plan: dict, available: set[str], external: set[str]) -> dict:
 def rejection_tests(plan: dict, available: set[str], external: set[str]) -> list[str]:
     tests = []
 
-    def reject(label, mutation):
+    def reject(label, mutation, expected_message=None):
         bad = copy.deepcopy(plan)
         mutation(bad)
         try:
             validate(bad, available, external)
-        except (ValueError, KeyError):
+        except (ValueError, KeyError) as error:
+            if expected_message is not None and str(error) != expected_message:
+                raise AssertionError(f"wrong negative-control rejection: {label}: {error}") from error
             tests.append(label)
         else:
             raise AssertionError(f'negative control was accepted: {label}')
@@ -166,8 +168,23 @@ def rejection_tests(plan: dict, available: set[str], external: set[str]) -> list
     def claim(p, name):
         return next(row for row in p['claims'] if row['id'] == name)
 
-    reject('direct promotion through CJN7', lambda p: claim(p, 'RAW_MONOTONICITY').update(status='retained'))
-    reject('transitive promotion through raw monotonicity', lambda p: claim(p, 'SIGNED_WINDOWS').update(status='retained'))
+    def forbidden_cjn_dependency(p, target):
+        # Restore the missing premise in this synthetic case. The real fourth
+        # order graph now has an independent proof and must not be falsified.
+        # Isolate one promoted target so rejection cannot come from a bystander.
+        for row in p['claims']:
+            row['status'] = 'conditional'
+        claim(p, 'RAW_MONOTONICITY')['requires'] = ['CJN7']
+        if target == 'SIGNED_WINDOWS':
+            claim(p, target)['requires'] = ['RAW_MONOTONICITY']
+        claim(p, target)['status'] = 'retained'
+
+    reject('direct promotion through CJN7',
+           lambda p: forbidden_cjn_dependency(p, 'RAW_MONOTONICITY'),
+           "unsafe promotion: RAW_MONOTONICITY depends on ['CJN7']")
+    reject('transitive promotion through raw monotonicity',
+           lambda p: forbidden_cjn_dependency(p, 'SIGNED_WINDOWS'),
+           "unsafe promotion: SIGNED_WINDOWS depends on ['CJN7', 'RAW_MONOTONICITY']")
     reject('dependency cycle', lambda p: claim(p, 'CURRENT_HESSIAN').update(requires=['SPARSE_BOUND']))
     reject('unknown dependency', lambda p: claim(p, 'SPARSE_BOUND').update(requires=['MISSING_PROOF']))
     reject('missing proof path', lambda p: claim(p, 'SPARSE_BOUND').update(proofs=['work/missing-proof.md']))

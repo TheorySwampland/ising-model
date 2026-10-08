@@ -1,0 +1,121 @@
+{
+  "unit": "Ising 3.3.1",
+  "date": "2026-10-08",
+  "obligations": [
+    "O3"
+  ],
+  "scope": "Finite zero-field signed pair-Ising on an ambient graph with J>=|kappa| and observed comparison row q<1; hidden vertices are allowed. Reciprocal near-top transfer requires all vertices observed in the pair model. Subsequential passage holds only for one fixed finite observed set.",
+  "result": [
+    "SR6: ||K_uv|E1(nu_kappa)|| <= (3+q)/(1-q) G_J(u,v). The proof uses absolute fourth comparison and 0<=D^J_uv<=2G_J(u,v)G_J for the positive law; no signed-slice PSD or Loewner comparison of signed covariance matrices is claimed.",
+    "SR10 replaces the row estimate by the explicit comparison Gram condition number. SR11 passes fixed finite observed sets through signed subsequential moment limits.",
+    "SR12-SR13: reciprocal density on a fully observed pair model is exactly the sign-reversed coupling model; degree reversal controls E_(n-1), giving E3 only when n=4. General observation marginals need not have pair-Ising reciprocal laws.",
+    "SR14-SR15: independent-spin E3 polynomial-square tilts introduce an uncontrolled pair interaction or a genuine four-body logarithmic interaction. The actual independent-model K and H35 remain zero; these examples reject a proposed intermediate comparison only.",
+    "SR18 retains the actual S3^-1/2 H35 operator norm as the missing fifth-correction quantity; neither this note nor CJ proves a scale-uniform bound."
+  ],
+  "internal_inputs": [
+    {
+      "path": "../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/raising-reordering-reduction.md",
+      "bytes": 17188,
+      "sha256": "ba83bcf5c9b4d060979a1f1b644363108a559b7b4559cb4210c27ab7f1b85985",
+      "git_blob": "a1bc567d2985c6c7d1fcb83247b009c10d523c68",
+      "commit": "8da58aa6c594e7e3999ab5d0dd57234a5d518b85",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/8da58aa6c594e7e3999ab5d0dd57234a5d518b85/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/raising-reordering-reduction.md",
+      "read_origin": "8d3a8337624aac39e876634ecfea377698860c4a",
+      "used": "Complete current cached author read in this task; displayed inputs reconstructed. Historical DSS/current-deletion primary audit remains inherited."
+    },
+    {
+      "path": "../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/schur-field-hessian.md",
+      "bytes": 9508,
+      "sha256": "3dadd1388bf53b75d54055a3886b99de09a5690a1d0340767815518dab90ce7f",
+      "git_blob": "fb612c357fadf012b524e7431c26ff51a820d71b",
+      "commit": "8da58aa6c594e7e3999ab5d0dd57234a5d518b85",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/8da58aa6c594e7e3999ab5d0dd57234a5d518b85/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/schur-field-hessian.md",
+      "read_origin": "8d3a8337624aac39e876634ecfea377698860c4a",
+      "used": "Complete current cached author read in this task; displayed inputs reconstructed. Historical DSS/current-deletion primary audit remains inherited."
+    },
+    {
+      "path": "../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/paired-defect-contraction.md",
+      "bytes": 12771,
+      "sha256": "081428341cc4d66bddffe11aa16f2b7fb2da3460b8f6b6119f2f93bf8df9bdff",
+      "git_blob": "78faee3e63f61f4980f6e46d02acffaf2da3bc57",
+      "commit": "8da58aa6c594e7e3999ab5d0dd57234a5d518b85",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/8da58aa6c594e7e3999ab5d0dd57234a5d518b85/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/paired-defect-contraction.md",
+      "read_origin": "8d3a8337624aac39e876634ecfea377698860c4a",
+      "used": "Complete current cached author read in this task; displayed inputs reconstructed. Historical DSS/current-deletion primary audit remains inherited."
+    },
+    {
+      "path": "../critical-3d-ising-conformal-limit-defect/work/signed-energy-product.md",
+      "bytes": 11241,
+      "sha256": "2a3c6eef0db2f492692cfa6b7361482433ebbaad7b013b422488c223f8add4f5",
+      "git_blob": "4b31d0e121b4678328a042b8ca4518afc62bb4b0",
+      "commit": "8da58aa6c594e7e3999ab5d0dd57234a5d518b85",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/8da58aa6c594e7e3999ab5d0dd57234a5d518b85/research/critical-3d-ising-conformal-limit-defect/work/signed-energy-product.md",
+      "read_origin": "96a3713d1d218cd7ff91208f6275fdaed3a4d859",
+      "used": "Complete author/review independently read and finite clock proof reconstructed in the frozen 96 intake; theorem and fourth-order consequence reread for this composition. Original CR byte in author retained."
+    },
+    {
+      "path": "../critical-3d-ising-conformal-limit-defect/msg/signed-energy-product-review.md",
+      "bytes": 9803,
+      "sha256": "05986342cb7a4136782fc46922cd8bb50e5c240f15c409275679bab60f04f6b6",
+      "git_blob": "ea7d2b39e8d9b95ac7eef359b0dc595babf773ef",
+      "commit": "8da58aa6c594e7e3999ab5d0dd57234a5d518b85",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/8da58aa6c594e7e3999ab5d0dd57234a5d518b85/research/critical-3d-ising-conformal-limit-defect/msg/signed-energy-product-review.md",
+      "read_origin": "96a3713d1d218cd7ff91208f6275fdaed3a4d859",
+      "used": "Complete author/review independently read and finite clock proof reconstructed in the frozen 96 intake; theorem and fourth-order consequence reread for this composition. Original CR byte in author retained."
+    },
+    {
+      "path": "work/fifth-residual-six-point-budget.md",
+      "bytes": 20617,
+      "sha256": "61e62357c2bef4891d7bd362a3dcf627abe66fd0b9e11c85540f4cb12c6450c0",
+      "git_blob": "b62514f71c2db74982970636fdd9c6e978971597",
+      "commit": "8da58aa6c594e7e3999ab5d0dd57234a5d518b85",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/8da58aa6c594e7e3999ab5d0dd57234a5d518b85/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/fifth-residual-six-point-budget.md",
+      "read_origin": {
+        "stage": "frozen_scratch_author"
+      },
+      "used": "This note author also authored FS; original frozen author definitions/correction sections used and own adopted relevant sections read back. Not an independent FS review."
+    },
+    {
+      "path": "work/fifth-correction-joint-budget-exploration.md",
+      "bytes": 17022,
+      "sha256": "e45e60b7285b96cc9e9bba55af76e75de1e9ed0ea280d23aca0942fba3ea44c1",
+      "git_blob": "cf09a348523be5f8371c11b4b3c5d6b805b2256a",
+      "commit": "8da58aa6c594e7e3999ab5d0dd57234a5d518b85",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/8da58aa6c594e7e3999ab5d0dd57234a5d518b85/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/fifth-correction-joint-budget-exploration.md",
+      "read_origin": {
+        "stage": "frozen_scratch_author"
+      },
+      "used": "Complete geometry-author CJ note read in this task; its finite synthesis loss and correction definition checked. No new primary or numerical audit."
+    }
+  ],
+  "verification": {
+    "proof": "work/signed-raising-bound-and-polynomial-tilt-obstruction.md",
+    "review": "work/review-signed-raising-bound-and-polynomial-tilt-obstruction.md",
+    "files": {
+      "work/signed-raising-bound-and-polynomial-tilt-obstruction.md": {
+        "bytes": 13608,
+        "sha256": "3ba6c05c751f1c7feed2f5e8c61d03f97b7632aac5110788df8382341f2d7626",
+        "git_blob": "c2a2dcf82d1a8f1eaec92fb1e22a44562fa063b2"
+      },
+      "work/signed-raising-bound-and-polynomial-tilt-obstruction.json": {
+        "bytes": 6798,
+        "sha256": "0c65120a82c55381eddcce94053c5122a9051b947b1edf7441cab4f3e23db04c",
+        "git_blob": "d2464720966529e440d9854cec47ce8f9fe11cd2"
+      },
+      "work/review-signed-raising-bound-and-polynomial-tilt-obstruction.md": {
+        "bytes": 14678,
+        "sha256": "f4d67b8b521b0b12b7ca5bfc3145a66a4c437af928c095055974547ea15bb397",
+        "git_blob": "29e2e7ba16a028ea53690dd642ec3a7508506819"
+      },
+      "work/review-signed-raising-bound-and-polynomial-tilt-obstruction.json": {
+        "bytes": 12009,
+        "sha256": "815c0606fdfc221409374d593e30ea70e5abd599214746a37cb4ab9e15bf4e93",
+        "git_blob": "137511268aeb649994808a072c79ed7f78fcfa3d"
+      }
+    },
+    "kind": "Complete non-author SR1-SR19 review, with complete RY/HF/paired-defect source authors and exact clock inputs. Coordinator fully read author/review and the finite paired-defect source, reconstructed the Gram bounds, reciprocal restriction and both square-tilt examples."
+  },
+  "paired_defect_scope": "Adopt only finite paired-defect PSD/current-deletion identity from source sections 1-3. The separately conditional conformal intertwining and formal lower-mode calibrations are not new inputs. DSS and historical switching provenance remain explicitly inherited, not a fresh whole-primary audit.",
+  "archive_boundary": "Author and reviewer bytes and their adjacent manifests are frozen; pending-review wording records the authoring stage, while this dated current source binds the completed independent review.",
+  "remaining": "General E3 and higher-degree bounds, arbitrary pins with preservation blocks, reciprocal observed-marginal control, scale-uniform fifth correction, original positive amplitude and O1-O5 remain open."
+}

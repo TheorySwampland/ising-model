@@ -1,0 +1,414 @@
+{
+  "kind": "independent_non_author_mathematical_and_dependency_review",
+  "date": "2026-10-08",
+  "unit": "Ising 3.3.1",
+  "reviewer": "survey_geometry",
+  "verdict": "PASS_AFTER_EXPLICIT_FC8_RANGE_CORRECTION",
+  "review": {
+    "path": "peer-read/review-fourth-clock-registry-scope.md",
+    "bytes": 20609,
+    "lines": 177,
+    "sha256": "27955c0daafa9a93329984fe72ac10097b3d12b358f39cb0335b3513a18dd300",
+    "git_blob": "8af0c9c58f0c9997ec74a6df4993da3f225965e1"
+  },
+  "author": {
+    "path": "peer-read/fourth-clock-registry-scope-revised.md",
+    "bytes": 22130,
+    "lines": 225,
+    "sha256": "12b38de4bb576bbeb8136aec3f284332af50b82d275476c7e7f816ccf8ab706b",
+    "git_blob": "70a0b5d54bd9924381e8bacd324b4741e585aaa2"
+  },
+  "author_manifest": {
+    "path": "peer-read/fourth-clock-registry-scope-revised.json",
+    "bytes": 16593,
+    "lines": 295,
+    "sha256": "d65c40c031d8508dc48e5e3e5d8f307f54358f7bb42115643fa820f1e2d3f289",
+    "git_blob": "b2b6627addbfc0d424258b2aaa0d951a76cfa613"
+  },
+  "prior_author": {
+    "path": "peer-read/fourth-clock-registry-scope.md",
+    "bytes": 21757,
+    "lines": 220,
+    "sha256": "0fbd385f4c570b3a504dbd5c1b1569ef8cb38a68707db5f73f7b59167a7726cc",
+    "git_blob": "d670479be5a0ba3ab393f759d8c499cf8a138574"
+  },
+  "prior_author_manifest": {
+    "path": "peer-read/fourth-clock-registry-scope.json",
+    "bytes": 15900,
+    "lines": 279,
+    "sha256": "5bf16371c15c095bc1feb58f265a4c1da9a68df02b32e5a8d2cc198325984142",
+    "git_blob": "39430965c2a33c0a2fafa7ebc449cc3b495526d1"
+  },
+  "correction": {
+    "requested_by": "survey_geometry",
+    "location": "FC8 probability bound",
+    "required_range": "0 < epsilon < 1",
+    "reason": "The displayed squared-variance Markov denominator must be positive in the stated loss range; the legacy theorem explicitly retained this interval.",
+    "implemented_as": "Separate revised author/manifest preserving originals",
+    "exact_delta_verified": "Only the explicit range sentence plus revision note in MD; author binding plus revision record in JSON",
+    "all_20_source_entries_unchanged": true
+  },
+  "finite_clock_reconstruction": {
+    "peer_ref": "96a3713d1d218cd7ff91208f6275fdaed3a4d859",
+    "complete_core": "Finite matched-parity group lemma, 2^n covering multiplicity, parity squares, normalized mixed partition comparison, exact replica map and F_plus=-U4/2 with repeated labels",
+    "conclusion": "Finite zero-field |U4_kappa| <= -U4_J when J >= |kappa|; coefficient-one signed energy covariance bound",
+    "not_used": [
+      "CJN7",
+      "CJN43",
+      "current-event FKG",
+      "arbitrary-vector Hadamard positivity"
+    ],
+    "not_reaudited_as_needed_inputs": [
+      "Complete 1970 Ginibre article",
+      "peer current-phase identity underlying (17)",
+      "peer signed-state uniqueness underlying canonical form (18)"
+    ]
+  },
+  "formulas": [
+    {
+      "ids": [
+        "FC1"
+      ],
+      "result": "PASS",
+      "scope": "Pointwise and fixed nonnegative-source raw fourth coupling monotonicity; no changing normalizer"
+    },
+    {
+      "ids": [
+        "FC2",
+        "FC3"
+      ],
+      "result": "PASS",
+      "scope": "Fresh induced free laws, exact deleted independent-spin subtraction and linear fourth-moment loss"
+    },
+    {
+      "ids": [
+        "FC4",
+        "FC5"
+      ],
+      "result": "PASS",
+      "scope": "Single-edge D(V) parabola, zero-response case, pathwise squared-loss telescope with fixed vertices/weights"
+    },
+    {
+      "ids": [
+        "FC6"
+      ],
+      "result": "PASS_WITH_RETAINED_WICK_INPUT",
+      "scope": "Finite indexed Wick-deficit inequality separately retained; 1/16 coefficient checked; actual remaining probe variance"
+    },
+    {
+      "ids": [
+        "FC7"
+      ],
+      "result": "PASS",
+      "scope": "Acceptance-weighted sourced-plus-vacuum packing, exact intrinsic-weight telescope and exchangeability"
+    },
+    {
+      "ids": [
+        "FC8"
+      ],
+      "result": "PASS_REVISED",
+      "scope": "Actual unweighted deletion, squared-variance drift, 0<epsilon<1 and extinction convention"
+    },
+    {
+      "ids": [
+        "FC9"
+      ],
+      "result": "PASS_WITH_STATED_AMPLITUDE_HYPOTHESES",
+      "scope": "0<=a<=K, a>0 where h>0, 0<=h<=K; integrable complete-weakening endpoint and fixed original normalizer"
+    },
+    {
+      "ids": [
+        "FC10"
+      ],
+      "result": "PASS_WITH_RETAINED_SIXTH_SIGN_INPUT",
+      "scope": "Signed perturbation but nonnegative physical couplings; raw/variance sandwich exponent six"
+    }
+  ],
+  "dependency_audit": {
+    "main_and_supplemental_graph_traversed": true,
+    "affected_closure": [
+      "CJN7",
+      "DELETION_LINEAR",
+      "ENERGY_INDEPENDENCE",
+      "RAW_MONOTONICITY",
+      "SIGNED_WINDOWS",
+      "WEAKENING_WINDOW"
+    ],
+    "supplemental_claims_in_closure": [],
+    "five_claim_status_proposal": "dependency_repaired for the literal theorem implications, not unconditional critical antecedents",
+    "strengthening_upper": "Upper proof still requires SIGNS; lower D0<=Dt can be restored by adding CLOCK_FOURTH_COMPARISON or recorded separately",
+    "separate_inputs_to_retain": [
+      "CURRENT for finite GKS/current identities",
+      "ISING_WICK_HIERARCHY for bundled moment/characteristic and energy exponential claims",
+      "SIGNS for sixth-sign strengthening transport"
+    ],
+    "unchanged_flagged_sources": {
+      "CJN43": "refuted_auxiliary",
+      "CJN7": "proof_gap for general even-order theorem/proof"
+    },
+    "declared_graph_limit": "Traversal does not infer undeclared mathematical dependencies from all project prose"
+  },
+  "legacy_read_scope": {
+    "complete_own_legacy_texts": 11,
+    "surviving_conditions": [
+      "fixed zero-field pair model",
+      "fixed nonnegative comparison source",
+      "fresh free induced laws",
+      "sixth sign where used",
+      "reference-source domination",
+      "explicit square-row/bubble/platform budgets",
+      "admissible physical couplings",
+      "small-defect and selected-scale hypotheses",
+      "joint subsequential limits where stated",
+      "fixed source scale before outer free-volume passage before spatial limit"
+    ],
+    "not_promoted": [
+      "arbitrary pinning/magnetic-field cumulants",
+      "general 2k coupling monotonicity",
+      "signed-source raw monotonicity",
+      "normalized Binder monotonicity",
+      "all-order cumulant signs by clock proof",
+      "full microscopic TV",
+      "all-scale critical two-point regularity",
+      "positive energy response",
+      "nonzero limiting energy field"
+    ]
+  },
+  "original_goal_boundary": {
+    "O1": "open",
+    "O2": "open",
+    "O3": "open",
+    "O4": "open",
+    "O5": "open",
+    "Gamma": "No positive lower amplitude or recovery fraction proved",
+    "CR20": "Retained connector nonmonotonicity unaffected",
+    "CR16": "Common-record signed loss remains uncontrolled",
+    "AP7": "Reflected/insertion/transport remainders retained; no strict-fraction estimate",
+    "C5": "No assertion about closing the separate complete fifth-response correction"
+  },
+  "checker_assessment": {
+    "read_only": true,
+    "executed": false,
+    "modified": false,
+    "proposal_valid": "After legitimate dependency redirection, explicitly reintroduce CJN7 in the two promotion fixtures; retain validator and all other controls",
+    "not_a_test_result": "No proposed future fixture implementation has been run or certified here"
+  },
+  "provenance_checks": {
+    "exact_source_bindings_checked": 20,
+    "mismatches": 0,
+    "author_revision_source_arrays_equal": true,
+    "mathematical_numerics_run": false,
+    "historical_tests_rerun": false,
+    "repo_or_checker_or_peer_edits": false,
+    "written_files": [
+      "peer-read/review-fourth-clock-registry-scope.md",
+      "peer-read/review-fourth-clock-registry-scope.json"
+    ]
+  },
+  "inputs": [
+    {
+      "kind": "own_current_materialized_snapshot",
+      "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/input/research-plan.json",
+      "cache_path": "fourth-clock-registry-cache/input/research-plan.json",
+      "bytes": 204479,
+      "sha256": "aba2d034e888b0bc48daaaa00c3a6587c286c73c2499d39d6f6d49bcec777511",
+      "git_blob": "757ec6d11d2baba2690a10f335b7f32cf595aa3a",
+      "read_scope": "Complete declared dependency closure over main and supplemental claims; specific source/status/warning records read.",
+      "reviewer_read_scope": "All main and supplemental declared dependencies independently traversed. Relevant source/claim records, warnings and O1-O5 read; no proof of undeclared dependency completeness is claimed."
+    },
+    {
+      "kind": "own_current_materialized_snapshot",
+      "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/ENTRY.md",
+      "cache_path": "fourth-clock-registry-cache/ENTRY.md",
+      "bytes": 19520,
+      "sha256": "e87215ae7e3c8d405dfc9557dad314d2acbaf0b2003206416134a5de35639fa1",
+      "git_blob": "dd614fe3b65831faa27c384585be29ba0605cbe3",
+      "read_scope": "Current source caution and active ordinary-fold/physical gap paragraphs only.",
+      "reviewer_read_scope": "Current source cautions and active-route paragraphs read; no unrelated navigation audit."
+    },
+    {
+      "kind": "own_current_materialized_snapshot",
+      "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ursell-monotonicity-domain-control.md",
+      "cache_path": "fourth-clock-registry-cache/work/ursell-monotonicity-domain-control.md",
+      "bytes": 9080,
+      "sha256": "00ff610ef74aa6d6bbf2ac06442ab3865a0ee9ad1769c04779681e1a3521996b",
+      "git_blob": "1a67c006c84ff9f734a8758e26b133b1f923110b",
+      "read_scope": "Complete; n=4 restriction, equations (2)-(7), isolated-spin and normalized-defect caveats reconstructed.",
+      "reviewer_read_scope": "Complete text read; disputed fourth-order uses and surviving theorem hypotheses checked. Historical numerical suites and complete upstream primary proofs not re-executed or wholesale recertified."
+    },
+    {
+      "kind": "own_current_materialized_snapshot",
+      "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/finite-bond-resummation.md",
+      "cache_path": "fourth-clock-registry-cache/work/finite-bond-resummation.md",
+      "bytes": 11021,
+      "sha256": "28d14139ec67632f889aeadceefe957bdfeed66959e8351c6ee50ef66244a468",
+      "git_blob": "534e27b960073adf82f72530d63e559ee6a2b6a4",
+      "read_scope": "Complete; one-edge algebra, parabola and square budget reconstructed, old Hessian attribution identified separately.",
+      "reviewer_read_scope": "Complete text read; disputed fourth-order uses and surviving theorem hypotheses checked. Historical numerical suites and complete upstream primary proofs not re-executed or wholesale recertified."
+    },
+    {
+      "kind": "own_current_materialized_snapshot",
+      "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/many-source-deletions.md",
+      "cache_path": "fourth-clock-registry-cache/work/many-source-deletions.md",
+      "bytes": 12948,
+      "sha256": "a6224d60288629db8ebfef63f4f63213812bc4464e42e746fbae158a5734fdc7",
+      "git_blob": "b4be6d4825b944f06efbd168497b6e8f07deb0b0",
+      "read_scope": "Complete; finite recurrences and loss estimates reconstructed; spatial and Gaussian inputs retained as explicitly conditional.",
+      "reviewer_read_scope": "Complete text read; disputed fourth-order uses and surviving theorem hypotheses checked. Historical numerical suites and complete upstream primary proofs not re-executed or wholesale recertified."
+    },
+    {
+      "kind": "own_current_materialized_snapshot",
+      "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/thermal-response-metric.md",
+      "cache_path": "fourth-clock-registry-cache/work/thermal-response-metric.md",
+      "bytes": 18635,
+      "sha256": "7f634d9fc9e52ba645a53ac8d8c072d4d3e2dbb96a70575ae47fe8a117d05cc7",
+      "git_blob": "0efd3ca265164842802fdd567a67f34bf807aec7",
+      "read_scope": "Complete; weighted-response integration, endpoint, source/domain conditions, scaling premises read and reconstructed.",
+      "reviewer_read_scope": "Complete text read; disputed fourth-order uses and surviving theorem hypotheses checked. Historical numerical suites and complete upstream primary proofs not re-executed or wholesale recertified."
+    },
+    {
+      "kind": "own_current_materialized_snapshot",
+      "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/weak-thermal-tilt-independence.md",
+      "cache_path": "fourth-clock-registry-cache/work/weak-thermal-tilt-independence.md",
+      "bytes": 17604,
+      "sha256": "5f6e4a21e3b7792dd31c2301f5698af144a56f15ae971034db26712989e7d8b7",
+      "git_blob": "1575847f0431471f45172463d53464eca025a05a",
+      "read_scope": "Complete; exact missing monotonicity uses, energy exponential and limiting independence argument checked.",
+      "reviewer_read_scope": "Complete text read; disputed fourth-order uses and surviving theorem hypotheses checked. Historical numerical suites and complete upstream primary proofs not re-executed or wholesale recertified."
+    },
+    {
+      "kind": "own_current_materialized_snapshot",
+      "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ursell-resolvent-strengthening.md",
+      "cache_path": "fourth-clock-registry-cache/work/ursell-resolvent-strengthening.md",
+      "bytes": 11814,
+      "sha256": "b560426efdf0a23cfcfb36362563e6a312f1869ca2e91dc4ee9da8dc4d38bdc5",
+      "git_blob": "2bf2c83c2ddf455742a826b056aac389f220acc8",
+      "read_scope": "Complete; exact derivative formulas (3)-(4), tensor upper comparison and scalar lower use separated.",
+      "reviewer_read_scope": "Complete text read; disputed fourth-order uses and surviving theorem hypotheses checked. Historical numerical suites and complete upstream primary proofs not re-executed or wholesale recertified."
+    },
+    {
+      "kind": "own_current_materialized_snapshot",
+      "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/signed-thermal-neighbourhood.md",
+      "cache_path": "fourth-clock-registry-cache/work/signed-thermal-neighbourhood.md",
+      "bytes": 11769,
+      "sha256": "5d24b87844c891e00065f69e8c2ed4dc3e866d151ddc042eef9b874e1b4ee3ce",
+      "git_blob": "ce07641e9864ceff82c173732f6c5b5e173254cf",
+      "read_scope": "Complete; nonnegative physical coupling sandwich, source/cost scope and deletion extension checked.",
+      "reviewer_read_scope": "Complete text read; disputed fourth-order uses and surviving theorem hypotheses checked. Historical numerical suites and complete upstream primary proofs not re-executed or wholesale recertified."
+    },
+    {
+      "kind": "own_current_materialized_snapshot",
+      "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/transitive-thermal-bootstrap.md",
+      "cache_path": "fourth-clock-registry-cache/work/transitive-thermal-bootstrap.md",
+      "bytes": 14732,
+      "sha256": "baa7bbbdb6d106b370c4a5bd97c253dd0013b22e80772b60154b2e18e1b06581",
+      "git_blob": "24ecd274a86ba49b8d5a5cf18578734b3cae86f7",
+      "read_scope": "Complete; positive-only proof distinguished from §5 signed extension, transitivity and small-defect/bubble premises retained.",
+      "reviewer_read_scope": "Complete text read; disputed fourth-order uses and surviving theorem hypotheses checked. Historical numerical suites and complete upstream primary proofs not re-executed or wholesale recertified."
+    },
+    {
+      "kind": "own_current_materialized_snapshot",
+      "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/nonuniform-thermal-bootstrap.md",
+      "cache_path": "fourth-clock-registry-cache/work/nonuniform-thermal-bootstrap.md",
+      "bytes": 15793,
+      "sha256": "d566e1b27783e13670ec63d84c1b52f3bdad9b31b0eaeebd6e375fb841835899",
+      "git_blob": "79c76c689c8956867042e10efc9ceff5d0c6ad0a",
+      "read_scope": "Complete; first-crossing proof and original square-row/platform assumptions, §5 lower-model/monotonicity use checked.",
+      "reviewer_read_scope": "Complete text read; disputed fourth-order uses and surviving theorem hypotheses checked. Historical numerical suites and complete upstream primary proofs not re-executed or wholesale recertified."
+    },
+    {
+      "kind": "own_current_materialized_snapshot",
+      "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/free-state-local-thermal-window.md",
+      "cache_path": "fourth-clock-registry-cache/work/free-state-local-thermal-window.md",
+      "bytes": 10265,
+      "sha256": "340cd5dc0e3f60d8f659f92248ab12866798ef452213056ba13fcd502e6653eb",
+      "git_blob": "8b8d734e26876f6885333cefa2886dc435257dd1",
+      "read_scope": "Complete; alpha>3/2 selected premises and fixed-N outer-limit passage retained.",
+      "reviewer_read_scope": "Complete text read; disputed fourth-order uses and surviving theorem hypotheses checked. Historical numerical suites and complete upstream primary proofs not re-executed or wholesale recertified."
+    },
+    {
+      "kind": "own_current_materialized_snapshot",
+      "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/reassessment-2026-10-04.md",
+      "cache_path": "fourth-clock-registry-cache/work/reassessment-2026-10-04.md",
+      "bytes": 12546,
+      "sha256": "af5b780cdd1a529d2ffa77274e74f889a57267ea1f5438078698ded78cf3b408",
+      "git_blob": "800ad0655b56aed214c8514a6b807e999d22fb16",
+      "read_scope": "Complete historical reassessment; no primary reinspection claimed.",
+      "reviewer_read_scope": "Complete text read; disputed fourth-order uses and surviving theorem hypotheses checked. Historical numerical suites and complete upstream primary proofs not re-executed or wholesale recertified."
+    },
+    {
+      "kind": "own_current_materialized_snapshot",
+      "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/checks/check_research_consistency.py",
+      "cache_path": "fourth-clock-registry-cache/checks/check_research_consistency.py",
+      "bytes": 18766,
+      "sha256": "849bdf32471f4b6a4340f6903a6aaa30e2b84f1750c00ff850e31a3276b71837",
+      "git_blob": "3ce2d789e98bb666ecd585d759dee163b6136b0b",
+      "read_scope": "Lines 1-225 read; dependency validation and obsolete direct/transitive status-only fixtures inspected, no execution.",
+      "reviewer_read_scope": "Lines 1-225 read, including validator and status-only negative fixtures. No execution or modification."
+    },
+    {
+      "kind": "own_current_materialized_snapshot",
+      "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ordinary-fold-conditional-resampling.md",
+      "cache_path": "fourth-clock-registry-cache/work/ordinary-fold-conditional-resampling.md",
+      "bytes": 16038,
+      "sha256": "5befaeab65e2204dae86e0476a3885b8e48fe593151a25c5cb0cb25b8c942fe5",
+      "git_blob": "1bcfc80835908f099c188457707cec97a3f05764",
+      "read_scope": "§§1-2 and §3 initial exact definitions through line160, §§6-8; specific common-record loss and CR20 connector obstruction reread.",
+      "reviewer_read_scope": "Sections 1-3 through finite-prefix definitions, sections 6-8 reread. Reviewer was CR author; this is scope comparison and does not replace its earlier independent mathematical review."
+    },
+    {
+      "kind": "own_current_materialized_snapshot",
+      "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ordinary-fold-all-pair-transport.md",
+      "cache_path": "fourth-clock-registry-cache/work/ordinary-fold-all-pair-transport.md",
+      "bytes": 14843,
+      "sha256": "7dedf7639a1f20061fc5ad7a5e7a90cea7e1c3e1a1a45c612f3f5c0d7ddc6e97",
+      "git_blob": "32e0f99af9b87c52a759c886064760192bfd9526",
+      "read_scope": "§2, §§4-5; source-law decomposition AP7/AP9 and common-order limitation reread; full finite-line calculation not newly audited.",
+      "reviewer_read_scope": "Sections 1-2 and final same-source/common-order scope reread. Earlier complete independent AP review is not repeated."
+    },
+    {
+      "kind": "peer_fixed_ref",
+      "ref": "96a3713d1d218cd7ff91208f6275fdaed3a4d859",
+      "repository_path": "research/critical-3d-ising-conformal-limit-defect/work/signed-energy-product.md",
+      "cache_path": "current-defect-96-intake/work/signed-energy-product.md",
+      "bytes": 11241,
+      "sha256": "2a3c6eef0db2f492692cfa6b7361482433ebbaad7b013b422488c223f8add4f5",
+      "git_blob": "4b31d0e121b4678328a042b8ca4518afc62bb4b0",
+      "read_scope": "Complete read and independent reconstruction in preceding bounded96 intake; precise scope adopted here.",
+      "reviewer_read_scope": "Complete file read in this review. Finite clock (2)-(16) reconstructed directly; phase (17) and canonical infinite-state (18)-(19) read but their additional historical inputs are not premises of FC1-FC10."
+    },
+    {
+      "kind": "peer_fixed_ref",
+      "ref": "96a3713d1d218cd7ff91208f6275fdaed3a4d859",
+      "repository_path": "research/critical-3d-ising-conformal-limit-defect/msg/signed-energy-product-review.md",
+      "cache_path": "current-defect-96-intake/msg/signed-energy-product-review.md",
+      "bytes": 9803,
+      "sha256": "05986342cb7a4136782fc46922cd8bb50e5c240f15c409275679bab60f04f6b6",
+      "git_blob": "ea7d2b39e8d9b95ac7eef359b0dc595babf773ef",
+      "read_scope": "Complete read and independent reconstruction in preceding bounded96 intake; precise scope adopted here.",
+      "reviewer_read_scope": "Complete file read in this review. Finite clock (2)-(16) reconstructed directly; phase (17) and canonical infinite-state (18)-(19) read but their additional historical inputs are not premises of FC1-FC10."
+    },
+    {
+      "kind": "peer_fixed_ref",
+      "ref": "96a3713d1d218cd7ff91208f6275fdaed3a4d859",
+      "repository_path": "research/critical-3d-ising-conformal-limit-defect/msg/clock-comparison-review.md",
+      "cache_path": "current-defect-96-intake/msg/clock-comparison-review.md",
+      "bytes": 4598,
+      "sha256": "d5ca144944fdd421db9b1643e153c193ab135a8639e6c114eebc8b614b03f01f",
+      "git_blob": "cf6744266139ccba8e8817be3c98dc5d2c19c6a8",
+      "read_scope": "Complete read and independent reconstruction in preceding bounded96 intake; precise scope adopted here.",
+      "reviewer_read_scope": "Complete file read in this review. Finite clock (2)-(16) reconstructed directly; phase (17) and canonical infinite-state (18)-(19) read but their additional historical inputs are not premises of FC1-FC10."
+    },
+    {
+      "kind": "peer_fixed_ref",
+      "ref": "96a3713d1d218cd7ff91208f6275fdaed3a4d859",
+      "repository_path": "research/critical-3d-ising-conformal-limit-defect/msg/cjn-source-qualification.md",
+      "cache_path": "current-defect-96-intake/msg/cjn-source-qualification.md",
+      "bytes": 4350,
+      "sha256": "878fa5fd7529bae1c09948a8f2f7f05fff36c2cdff6a8f923063fb22fed4944b",
+      "git_blob": "11b87a2a73af5ebfe9851ee611afed14aa34bb0a",
+      "read_scope": "Complete read and independent reconstruction in preceding bounded96 intake; precise scope adopted here.",
+      "reviewer_read_scope": "Complete file read in this review. Finite clock (2)-(16) reconstructed directly; phase (17) and canonical infinite-state (18)-(19) read but their additional historical inputs are not premises of FC1-FC10."
+    }
+  ]
+}

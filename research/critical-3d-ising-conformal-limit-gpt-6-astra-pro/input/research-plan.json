@@ -53,7 +53,7 @@
         "../critical-3d-ising-conformal-limit/work/cumulant-monotonicity-audit.md",
         "input/sources/reassessment-2026-10-04.json"
       ],
-      "note": "Primary Appendix A identifies a flaw in the cited proof. No independent repair was verified in this reassessment. Use only as an explicit hypothesis, not as a refuted theorem."
+      "note": "Primary Appendix A identifies a flaw in the cited general even-order proof; the historical reassessment verified no repair. General CJN7 remains an explicit hypothesis and is not refuted. The independently rechecked finite fourth-order clock theorem now has its own CLOCK_FOURTH_COMPARISON source; it does not repair general order."
     },
     {
       "id": "SIGNS",
@@ -447,6 +447,37 @@
         "work/raw-degree-operator-intake-publication.md"
       ],
       "note": "Complete bounded 8d3 source intake; actual E1 only and all higher/all-pinned assumptions retained. No implication from an ordinary Schur lower bound to a uniform full Dirichlet form is assumed."
+    },
+    {
+      "id": "CLOCK_FOURTH_COMPARISON",
+      "status": "established_input",
+      "statement": "Finite zero-field pair-Ising normalized fourth-Ursell and coefficient-one signed energy covariance comparison for J>=|kappa|, including repeated labels.",
+      "evidence": [
+        "input/sources/fourth-clock-current-repair.json",
+        "work/fourth-clock-registry-scope-revised.md",
+        "work/review-fourth-clock-registry-scope.md"
+      ],
+      "note": "Self-contained finite clock proof and its complete source-specific reviews reconstructed. Ferromagnetic fourth coupling monotonicity follows. General CJN7 and all-order signs remain separate."
+    },
+    {
+      "id": "PEER_PAIRED_DEFECT_PSD",
+      "status": "established_input",
+      "statement": "Finite zero-field ferromagnetic paired fourth defect satisfies 0<=D_uv<=2G(u,v)G as a quadratic form; the normalized defect is the averaged source-component covariance deletion.",
+      "evidence": [
+        "input/sources/signed-raising-comparison.json",
+        "../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/paired-defect-contraction.md"
+      ],
+      "note": "Only finite sections 1-3 and their inherited DSS/switching inputs are adopted. Individual realized deletion differences need not be PSD; no signed-slice PSD, conformal intertwining or new primary-paper audit is asserted."
+    },
+    {
+      "id": "PEER_JOINT_ENDPOINT_COMPONENT_LAW",
+      "status": "established_input",
+      "statement": "Actual critical four-profile collision law has conditional endpoint anti-concentration and fixed-source-scale complete component-set total-variation convergence with a polynomial escape bound.",
+      "evidence": [
+        "input/sources/joint-endpoint-component-current-intake.json",
+        "work/current-defect-96-intake/intake.md"
+      ],
+      "note": "Full bounded author/review intake at fixed96. Preserve the stated nonnegative compact source, disjoint-support, complete-mark and fixed-R order-of-limits assumptions; no native odd-law or scale-R geometric transfer."
     }
   ],
   "claims": [
@@ -487,70 +518,85 @@
         "../critical-3d-ising-conformal-limit/work/thermal-stability.md",
         "work/cjn-free-response-repair.md"
       ],
-      "note": "Instantaneous rate bound only. Original-to-weakened defect domination is not supplied."
+      "note": "This claim remains the instantaneous rate theorem only. Independent fourth-order original-to-weakened domination is now supplied by RAW_MONOTONICITY and CLOCK_FOURTH_COMPARISON; it is not attributed retroactively to this older proof."
     },
     {
       "id": "RAW_MONOTONICITY",
       "title": "Raw D4 domination after weakening/deletion and the monotone square budget",
-      "status": "conditional",
+      "status": "dependency_repaired",
       "requires": [
-        "CJN7"
+        "CLOCK_FOURTH_COMPARISON",
+        "CURRENT",
+        "ISING_WICK_HIERARCHY"
       ],
       "proofs": [
         "work/ursell-monotonicity-domain-control.md",
-        "work/finite-bond-resummation.md"
+        "work/finite-bond-resummation.md",
+        "work/fourth-clock-registry-scope-revised.md",
+        "work/review-fourth-clock-registry-scope.md"
       ],
-      "note": "Exact one-edge Gibbs reweighting and the algebraic D4(V) parabola remain valid; their monotone lower/square-budget conclusion needs the disputed input."
+      "note": "FC1-FC6 restore raw fourth weakening/deletion and the one-edge square budget for fixed nonnegative sources in zero-field ferromagnets. Isolated deleted spins contribute 2 sum_deleted w_i^4. Signed-probe finite Wick control uses the separate finite hierarchy, not general-order coupling monotonicity. Normalized Binder is not monotone."
     },
     {
       "id": "DELETION_LINEAR",
       "title": "Linear-in-number many-source deletion budgets",
-      "status": "conditional",
+      "status": "dependency_repaired",
       "requires": [
-        "RAW_MONOTONICITY"
+        "RAW_MONOTONICITY",
+        "CURRENT"
       ],
       "proofs": [
-        "work/many-source-deletions.md"
+        "work/many-source-deletions.md",
+        "work/fourth-clock-registry-scope-revised.md",
+        "work/review-fourth-clock-registry-scope.md"
       ],
-      "note": "Single-cluster deletion identities and earlier nonmonotone continuity estimates are not refuted."
+      "note": "Finite linear variance-loss budgets are restored under their distinct accepted and unweighted sequential laws; FC8 requires 0<epsilon<1. Spatial occupation/refresh and Gaussian conclusions still need all displayed envelopes, source platforms, nonzero fixed transforms and candidate-limit hypotheses."
     },
     {
       "id": "WEAKENING_WINDOW",
       "title": "Original-D4-controlled complete weakening and its growing window",
-      "status": "conditional",
+      "status": "dependency_repaired",
       "requires": [
         "SPARSE_BOUND",
         "RAW_MONOTONICITY"
       ],
       "proofs": [
-        "work/thermal-response-metric.md"
+        "work/thermal-response-metric.md",
+        "work/fourth-clock-registry-scope-revised.md",
+        "work/review-fourth-clock-registry-scope.md"
       ],
-      "note": "The instantaneous weighted response bound is repaired; integration using D4(K-theta h)<=D4(K) still needs CJN7."
+      "note": "FC9 restores integration against the original raw D4, with 0<=h<=K, fixed source, original normalization, amplitude weights and H(h,a) cost. The zero-coupling endpoint is integrable. Growing windows still require the original degree/support, bubble and small-defect hypotheses; they are not established here."
     },
     {
       "id": "ENERGY_INDEPENDENCE",
       "title": "The recent finite-tilt route to full energy/spin independence",
-      "status": "conditional",
+      "status": "dependency_repaired",
       "requires": [
         "RAW_MONOTONICITY",
-        "SPARSE_BOUND"
+        "SPARSE_BOUND",
+        "ISING_WICK_HIERARCHY"
       ],
       "proofs": [
-        "work/weak-thermal-tilt-independence.md"
+        "work/weak-thermal-tilt-independence.md",
+        "work/fourth-clock-registry-scope-revised.md",
+        "work/review-fourth-clock-registry-scope.md"
       ],
-      "note": "Its energy exponential estimates and FK curvature facts have separate valid arguments. A narrower predecessor Coulomb/Holder route already proves an analogous conditional independence statement; it has not been fully re-audited here."
+      "note": "The full weak-thermal (15) assumptions remain: bounded variance/support, chi_N->infinity, chi_N^2/N^3>=m_->0, F platform, R_G and bubble bounds, then D4_N->0, dominated probes and joint subsequential convergence. The conditional independence proof is repaired, including signed energy profiles by two-sided exponential control. Energy may be identically zero; no positive response or unique full field is inferred."
     },
     {
       "id": "STRENGTHENING_UPPER",
-      "title": "Upper fourth-tensor resolvent transport under strengthening",
+      "title": "Upper fourth-tensor transport and the restored fixed-source scalar sandwich",
       "status": "retained",
       "requires": [
-        "SIGNS"
+        "SIGNS",
+        "CLOCK_FOURTH_COMPARISON"
       ],
       "proofs": [
-        "work/ursell-resolvent-strengthening.md"
+        "work/ursell-resolvent-strengthening.md",
+        "work/fourth-clock-registry-scope-revised.md",
+        "work/review-fourth-clock-registry-scope.md"
       ],
-      "note": "Upper bounds in (6)-(7) use signs, not CJN7. The LOWER assertion D0<=Dt in (9) is excluded from this retained claim."
+      "note": "Upper tensor (6)-(7) retains kappa6 signs and t rho(G0 H)<1. The old scalar (9) lower D0<=Dt is now supplied independently by the fourth clock theorem. Its upper cost still requires source positivity at changed endpoints, HF<=lambda w and s=1-t lambda>0. No covariance Loewner monotonicity is claimed."
     },
     {
       "id": "POSITIVE_BOOTSTRAPS",
@@ -570,7 +616,7 @@
     {
       "id": "SIGNED_WINDOWS",
       "title": "Signed sandwiches and free-state two-sided windows as written",
-      "status": "conditional",
+      "status": "dependency_repaired",
       "requires": [
         "WEAKENING_WINDOW",
         "RAW_MONOTONICITY",
@@ -580,9 +626,11 @@
         "work/signed-thermal-neighbourhood.md",
         "work/transitive-thermal-bootstrap.md",
         "work/nonuniform-thermal-bootstrap.md",
-        "work/free-state-local-thermal-window.md"
+        "work/free-state-local-thermal-window.md",
+        "work/fourth-clock-registry-scope-revised.md",
+        "work/review-fourth-clock-registry-scope.md"
       ],
-      "note": "The strengthened upper model is controlled; disputed raw domination and the lower-model weakening proof cannot be smuggled back into the signed result."
+      "note": "Fourth domination and complete weakening are independently repaired. Keep |u|<=H<=K and HF<=lambda w with lambda<1, so physical couplings remain nonnegative. Transitive/periodic, nonuniform-platform and free local selected-scale hypotheses stay distinct. The free alpha>3/2 premise is not supplied by endpoint H records."
     },
     {
       "id": "ODD_CORES",
@@ -2380,11 +2428,66 @@
         "work/raw-degree-operator-intake-publication.md"
       ],
       "note": "RI4 is a proved conditional implication: the all-layer, all-allowed-pinning uniform frame hypothesis is not proved for the actual model. RI5-RI6 preserve the exact E3 correction and its different Gram metric; the actual unpinned E1 estimate cannot be iterated."
+    },
+    {
+      "id": "SIGNED_FIRST_LAYER_RAISING_COMPARISON",
+      "title": "Signed first-layer raising comparison and full-observation reciprocal transfer",
+      "status": "rechecked",
+      "targets": [
+        "O3"
+      ],
+      "requires": [
+        "CLOCK_FOURTH_COMPARISON",
+        "PEER_PAIRED_DEFECT_PSD",
+        "PEER_RAW_DEGREE_FLAG_CALCULUS"
+      ],
+      "proofs": [
+        "work/signed-raising-bound-and-polynomial-tilt-obstruction.md",
+        "work/review-signed-raising-bound-and-polynomial-tilt-obstruction.md"
+      ],
+      "note": "Finite zero-field signed pair-Ising on an ambient graph with J>=|kappa| and observed comparison row q<1; hidden vertices are allowed. Reciprocal near-top transfer requires all vertices observed in the pair model. Subsequential passage holds only for one fixed finite observed set. This finite result does not reach general E3 or arbitrary pins. Exact square-tilt examples reject only an intermediate original-reference comparison; they do not refute a true raising estimate."
+    },
+    {
+      "id": "CURRENT_SOURCE_JOINT_ENDPOINT_AND_SET_LAW",
+      "title": "Current four-source endpoint and collision-set law interface",
+      "status": "rechecked",
+      "targets": [
+        "O3"
+      ],
+      "requires": [
+        "CURRENT",
+        "PEER_JOINT_ENDPOINT_COMPONENT_LAW"
+      ],
+      "proofs": [
+        "work/current-defect-96-intake/intake.md"
+      ],
+      "note": "Bounded adoption at fixed96 of actual critical collision laws for four fixed nonzero nonnegative compact smooth profiles with pairwise disjoint supports. Endpoint anti-concentration is conditional and microscopic; complete collision-component set convergence is in total variation at fixed source scale R before taking R large. Source-containing occupation and a vanishing exact product certificate are bounded deductions, not a deficit upper bound or Gamma lower bound."
     }
   ],
-  "coverage": "The main claim graph retains its inherited proof qualifications and adds only the specifically reconstructed current-deletion inputs and new lifetime/failed-fusion results. Recovered publications are now indexed. All-unit survey links describe exact scope, not wholesale certification; supplemental source identifiers and unavailable history remain separately qualified. The fixed-target IIC batch adds only its specifically checked local IIC/FK/regular-annulus inputs, adopted reflected screen and ordered-limit consequences. The next batch independently proves fixed-root augmented infinite overlap, reconstructs the physical two-current source-potential interface, and refutes the ratio-retaining local cover bound. Its finite, local-limit and growing-source statements remain separate. The 2026-10-08 batch adds independently reviewed rooted mixed clearing, general-rate backward resolvent, actual posterior sandwich, an original-critical S_alpha modulus and exact Gaussian-baseline comparisons. A separate source audit credits the concurrent stronger peer result and every-radius/mixed-source contact tails; it does not re-certify all historical upstream proofs. The support/count batch additionally gives exact FSS-based critical-coupling arithmetic, all-space induced-path and low-branch-density budgets, a uniform-critical microscopic cyclic separator obstruction, and a finite-count entropy reduction with the actual unproved rate retained. Fresh peer reads at e240/67c8/76bb update the completed conditional cubic passage, acceptance-weighted entropy, all-scale positive-source defect comparison and weighted-clock scope without wholesale historical re-certification. The current-main continuation independently combines same-bulk CG and PS in F5, archives complete bounded a351/41f8/13d peer audits, and corrects the old relative-trial comparison frontier. It does not re-certify every inherited input or adopt the newer defect batch without its separate read. The ordinary-fold continuation adds an original-variance optimized connector interface, a compatible scalar prediction bound, an exact fixed-count conditional-covariance obstruction and actual twist affinity separation. It changes the active route to the direct ordinary-model connector lower amplitude, retaining count entropy as the distinct challenger and all original obligations as open. The source-separation batch proves all-scale mesoscopic removal, composes the fully qualified current BC record-scale theorem with the original Gamma certificate, and identifies the exact paired conditional-transport obstruction. Original positive amplitude and all original field/conformal obligations remain open. The next ordinary-fold batch gives a same-record conditional-completion representation and random-prefix integral, an explicit signed loss budget, a retained-connector nonmonotonicity example, and an exact same-source nonnegative remainder decomposition with finite-line crossing-pair compensation. These provide precise sufficient criteria and preserve the original amplitude gap. The occupation/budget batch explicitly credits the newly published peer radial shifted-seed theorem and adds a nonradial self-source positive-core composition with a sqrt-susceptibility bubble bound. Its exact-divisor ceiling concerns only the specified product certificate. The independent factorial far-row proof makes bad masks uniformly o(alpha^3), while retaining the complete cubic good-mask repeated-index and full posterior degree-tail gaps. The degree-response batch credits the peer all-degree Schur theorem and derives an exact original full-mask higher residual interface with a single bad-event cost. A finite dimer calibration separates ordinary Gram decay from an actual Jackson form. The bounded plane intake preserves its all-real susceptibility versus selected-scale tensor quantifiers and adds no positive-amplitude premise. The every-strength cubic batch adopts the newer same-source BCU spatial and full-regression estimates, combines the published factorial bad-mask probability, and rechecks fixed positive compact targets in the same original Gaussian bulk mask. It removes the observation-strength lower cutoff on the stated record scales and retains all positive-amplitude and full-posterior gaps. The axial/fifth-response batch proves the original bulk all-strength cubic budget C_f(delta_f^(2/3)+N^-1) on the distinct RC endpoint H scale set, independently retaining compact-target regression and every collision. It also gives the full two-stage fifth response and a direct sixth-cumulant annealed budget; the cubic cross correction and full posterior tail remain open. A source-statement precision makes the original zero-field hypothesis of DS explicit without changing its frozen proof or any actual critical application. CJ now proves a joint same-mask correction bound and exact rational-strength tilt with spatial losses. The bounded 8d3 intake isolates an all-pinned raw-degree frame sufficient for a complete original-mask posterior tail, without asserting that premise.",
+  "coverage": "The main claim graph retains its inherited proof qualifications and adds only the specifically reconstructed current-deletion inputs and new lifetime/failed-fusion results. Recovered publications are now indexed. All-unit survey links describe exact scope, not wholesale certification; supplemental source identifiers and unavailable history remain separately qualified. The fixed-target IIC batch adds only its specifically checked local IIC/FK/regular-annulus inputs, adopted reflected screen and ordered-limit consequences. The next batch independently proves fixed-root augmented infinite overlap, reconstructs the physical two-current source-potential interface, and refutes the ratio-retaining local cover bound. Its finite, local-limit and growing-source statements remain separate. The 2026-10-08 batch adds independently reviewed rooted mixed clearing, general-rate backward resolvent, actual posterior sandwich, an original-critical S_alpha modulus and exact Gaussian-baseline comparisons. A separate source audit credits the concurrent stronger peer result and every-radius/mixed-source contact tails; it does not re-certify all historical upstream proofs. The support/count batch additionally gives exact FSS-based critical-coupling arithmetic, all-space induced-path and low-branch-density budgets, a uniform-critical microscopic cyclic separator obstruction, and a finite-count entropy reduction with the actual unproved rate retained. Fresh peer reads at e240/67c8/76bb update the completed conditional cubic passage, acceptance-weighted entropy, all-scale positive-source defect comparison and weighted-clock scope without wholesale historical re-certification. The current-main continuation independently combines same-bulk CG and PS in F5, archives complete bounded a351/41f8/13d peer audits, and corrects the old relative-trial comparison frontier. It does not re-certify every inherited input or adopt the newer defect batch without its separate read. The ordinary-fold continuation adds an original-variance optimized connector interface, a compatible scalar prediction bound, an exact fixed-count conditional-covariance obstruction and actual twist affinity separation. It changes the active route to the direct ordinary-model connector lower amplitude, retaining count entropy as the distinct challenger and all original obligations as open. The source-separation batch proves all-scale mesoscopic removal, composes the fully qualified current BC record-scale theorem with the original Gamma certificate, and identifies the exact paired conditional-transport obstruction. Original positive amplitude and all original field/conformal obligations remain open. The next ordinary-fold batch gives a same-record conditional-completion representation and random-prefix integral, an explicit signed loss budget, a retained-connector nonmonotonicity example, and an exact same-source nonnegative remainder decomposition with finite-line crossing-pair compensation. These provide precise sufficient criteria and preserve the original amplitude gap. The occupation/budget batch explicitly credits the newly published peer radial shifted-seed theorem and adds a nonradial self-source positive-core composition with a sqrt-susceptibility bubble bound. Its exact-divisor ceiling concerns only the specified product certificate. The independent factorial far-row proof makes bad masks uniformly o(alpha^3), while retaining the complete cubic good-mask repeated-index and full posterior degree-tail gaps. The degree-response batch credits the peer all-degree Schur theorem and derives an exact original full-mask higher residual interface with a single bad-event cost. A finite dimer calibration separates ordinary Gram decay from an actual Jackson form. The bounded plane intake preserves its all-real susceptibility versus selected-scale tensor quantifiers and adds no positive-amplitude premise. The every-strength cubic batch adopts the newer same-source BCU spatial and full-regression estimates, combines the published factorial bad-mask probability, and rechecks fixed positive compact targets in the same original Gaussian bulk mask. It removes the observation-strength lower cutoff on the stated record scales and retains all positive-amplitude and full-posterior gaps. The axial/fifth-response batch proves the original bulk all-strength cubic budget C_f(delta_f^(2/3)+N^-1) on the distinct RC endpoint H scale set, independently retaining compact-target regression and every collision. It also gives the full two-stage fifth response and a direct sixth-cumulant annealed budget; the cubic cross correction and full posterior tail remain open. A source-statement precision makes the original zero-field hypothesis of DS explicit without changing its frozen proof or any actual critical application. CJ now proves a joint same-mask correction bound and exact rational-strength tilt with spatial losses. The bounded 8d3 intake isolates an all-pinned raw-degree frame sufficient for a complete original-mask posterior tail, without asserting that premise. The independent finite fourth-clock proof now repairs exactly five legacy fourth-order dependency chains, without general CJN7. SR adds a signed observed first-layer bound and narrowly scoped reciprocal transfer. The fixed96 joint endpoint and actual collision-set law are adopted at their bounded scopes.",
   "review_date": "2026-10-08",
   "records": [
+    {
+      "title": "Independent fourth-clock source and five precise legacy dependency repairs",
+      "proof": "work/fourth-clock-registry-scope-revised.md",
+      "source": "input/sources/fourth-clock-current-repair.json",
+      "scope": "Finite zero-field pair-Ising normalized fourth comparison for J>=|kappa|, including repeated labels; its ferromagnetic weakening consequences use a fixed nonnegative source and raw D4. Legacy spatial, window and limiting results retain every displayed additional hypothesis, including the full weak-thermal assumptions (15).",
+      "evidence_status": "published written derivation; complete independent revised FC1-FC10 review, with legacy asymptotic hypotheses retained and general CJN7 still open"
+    },
+    {
+      "title": "Finite signed first-layer raising comparison",
+      "proof": "work/signed-raising-bound-and-polynomial-tilt-obstruction.md",
+      "source": "input/sources/signed-raising-comparison.json",
+      "scope": "Finite zero-field signed pair-Ising on an ambient graph with J>=|kappa| and observed comparison row q<1; hidden vertices are allowed. Reciprocal near-top transfer requires all vertices observed in the pair model. Subsequential passage holds only for one fixed finite observed set.",
+      "evidence_status": "published written derivation; complete independent SR1-SR19 review, with hidden-observation, reciprocal and polynomial-tilt limits explicit"
+    },
+    {
+      "title": "Current four-source geometry and fixed-R collision-set law",
+      "proof": "work/current-defect-96-intake/intake.md",
+      "source": "input/sources/joint-endpoint-component-current-intake.json",
+      "scope": "Bounded adoption at fixed96 of actual critical collision laws for four fixed nonzero nonnegative compact smooth profiles with pairwise disjoint supports. Endpoint anti-concentration is conditional and microscopic; complete collision-component set convergence is in total variation at fixed source scale R before taking R large.",
+      "evidence_status": "published written derivation; bounded complete author/review intake with exact critical law, source profiles and limit order retained"
+    },
     {
       "title": "Same-mask fifth correction and rational strength tilt",
       "proof": "work/fifth-correction-joint-budget-exploration.md",
@@ -2745,22 +2848,22 @@
   ],
   "current_route": {
     "active": "Original ordinary-fold amplitude through collective conditional resampling and one source-compatible deterministic reveal order",
-    "next": "Target liminf_R Gamma_R^sep>0 under the unchanged original variance. CR12-CR15 give a sufficient actual common-record two-completion integral over a deterministic source-scale prefix, with the MS source restriction and no extra pivot factor. Bound its CR19 combined seed-minus-conditional-loss term before the outer limsup, or produce one admissible deterministic order capturing enough of the complete source sum. AP retains reflected, insertion and transport remainders; its common-pivot compensation is only a finite-line result. No fixed reveal-density window or critical-box remainder bound is known. The exact-divisor product seed has a vanishing certificate and supplies no Gamma upper bound. New UB4 controls complete cubic prediction for all small strengths on its specified records, but gives no positive gain or comparison to Gamma; it is a qualified interface, not a second active route. The FCB macroscopic version retains its own record set, with no arbitrary intersection asserted. BR supplies a stronger qualified upper interface on its different H-selected scales, without a positive gain or scale-set intersection. CJ3/CJ13 now give the same-mask fifth correction a finite joint estimate and exact strength tilt; CJ6 retains spatial losses, so scale-uniform fifth and full posterior bounds remain unproved. The bounded raw-degree intake gives a conditional full-mask consequence but no all-layer/all-pinning frame estimate. These upper interfaces still give no lower common-record Gamma amplitude; the active route and count-entropy challenger are unchanged.",
+    "next": "Target liminf_R Gamma_R^sep>0 under the unchanged original variance. CR12-CR15 give a sufficient actual common-record two-completion integral over a deterministic source-scale prefix, with the MS source restriction and no extra pivot factor. Bound its CR19 combined seed-minus-conditional-loss term before the outer limsup, or produce one admissible deterministic order capturing enough of the complete source sum. AP retains reflected, insertion and transport remainders; its common-pivot compensation is only a finite-line result. No fixed reveal-density window or critical-box remainder bound is known. The exact-divisor product seed has a vanishing certificate and supplies no Gamma upper bound. New UB4 controls complete cubic prediction for all small strengths on its specified records, but gives no positive gain or comparison to Gamma; it is a qualified interface, not a second active route. The FCB macroscopic version retains its own record set, with no arbitrary intersection asserted. BR supplies a stronger qualified upper interface on its different H-selected scales, without a positive gain or scale-set intersection. CJ3/CJ13 now give the same-mask fifth correction a finite joint estimate and exact strength tilt; CJ6 retains spatial losses, so scale-uniform fifth and full posterior bounds remain unproved. The bounded raw-degree intake gives a conditional full-mask consequence but no all-layer/all-pinning frame estimate. These upper interfaces still give no lower common-record Gamma amplitude; the active route and count-entropy challenger are unchanged. The new fourth-clock source removes a genuine old dependency obstruction but does not control CR19 conditional reveal loss or the AP critical-box remainder. SR gives a first-layer upper estimate only; the actual E3/all-pinning operator remains the next bounded auxiliary question. Keep the original positive common-record amplitude as the named unresolved target. New concurrent c70 Appell/quintic material is the immediate source-reading task before pursuing a duplicate correction proof; compare its complete hypotheses and the remaining all-pinning/factorial degree tail.",
     "challenger": "Original-plane high-branch-density count entropy at the unchanged growing horizon: H_dense=sum mu_dense(k) log_+(mu_dense(k)/q_k)=o(log(1/delta_R)) for each fixed L. Keep the original unconditioned q reference and outer-volume-before-R-before-L order. C/LB prove the reduction; FC shows that a graph-uniform product of projected mixed-source means cannot close the remaining comparison. Even the entropy premise gives only clearing/reflected linear recovery and still needs an independent appropriate physical/nonlinear or reflected gap.",
     "parked": "The global same-source A_w<=2delta_w and accepted-history h-r<=2J, J<=h/4 candidate remain open and retained, but are not an additional active route. Fixed-topology enumeration, relaxed all-tree decorations, direct soft-plane clock removal and the old BG relative trial error are not current targets. Twist near-perimeter free energy and translated allocation-slice entropy do not supply the original source-count change of law. All original O1/O2/O4/O5 and the actual positive amplitude retain their separate obligations."
   },
   "warnings": [
-    "CJN auxiliary inequality (43) has a checked counterexample; the main coupling-monotonicity assertion (7) is not refuted but has an unresolved proof gap. All imports remain conditional. Alternating Ursell signs are a separate input.",
+    "CJN auxiliary inequality (43) is refuted; the general even-order coupling assertion (7) remains an unresolved proof gap, not a refuted theorem. Independently reconstructed finite fourth-clock comparison now repairs only the five declared fourth-order chains. Alternating Ursell signs remain a separate input.",
     "The recovered overlap-boundary-historical capsule contains a stronger random-induced-domain Gibbs-uniqueness assertion. It is quarantined; live work/overlap-buffer-saturation.md uses only selected-free disintegration. Passing finite checks does not validate that stronger assertion.",
     "The local preset-cycle capsule and the published cycle-budget note are distinct versions. Preserve both; do not infer that the overlap-dependent extension was already included on main.",
     "A positive response for a modified model or a local auxiliary graph does not complete the fixed-lattice CFT proposition.",
-    "The inspected peer annealed theorem proves average D contraction and a linear m delta variance budget without CJN7; it does not repair deterministic fourth-cumulant monotonicity. The general same-source augmented/augmented A<=2delta conjecture is distinct from the valid source-averaged direct odd/odd pairing comparison.",
+    "The peer annealed theorem independently supplies average D contraction and a linear m delta variance budget. Deterministic fourth raw monotonicity is now separately repaired by the clock proof, not by that annealed theorem. The same-source augmented/augmented A<=2delta conjecture stays distinct from the valid averaged direct odd/odd pairing comparison.",
     "Fixed-root augmented IIC infinite overlap concerns four currents and an observation radius taken after the roots are fixed. The finite physical-current comparison points the opposite way for lower bounds. The retained local cover condition has a new exact counterexample; the global same-source A<=2delta remains open.",
     "Concurrent peer flow already proves the mixed rooted identity, backward ridge, actual posterior sandwich and a stronger physical selected-scale rate. The own general-rate/S_alpha manuscripts are reconstructed formulations, not priority claims for those mechanisms.",
     "The known baseline derivative and complete finite-increment prediction LOWER bounds are each covered by the full Gaussian-resolvent increment. This does not prove an upper bound for the actual posterior.",
     "The every-radius reciprocal contact bound concerns a plane-pair law; the mixed square-root tail has an actual plane endpoint. Contact-size bias and bulk connected-support likelihood retain different laws. Uniform bulk likelihood integrability and integrated all-strength bulk drift are unproved.",
     "Realized covariance drops can fail PSD order and positive observing sources can have signed resolvent coefficients. The valid absolute envelopes must be retained.",
-    "The new defect unit has equal status. Its current status was read, but no new signed-state or spectral theorem is a premise of this batch without its full source-specific proof audit.",
+    "The defect unit has equal evidentiary status. Its fixed96 signed fourth/energy clock theorem and joint endpoint/component-set results now have explicit bounded full-proof intakes. Other spectral, signed-state or later results are not silently imported by this batch.",
     "The actual critical cyclic support counterexample has fixed reflected point roots. It refutes the pointwise extension of a tree port bound, not the original macroscopic smooth-source average or global same-source meeting bound.",
     "The low-branch-density class has vanishing original likelihood entropy and vanishing bulk probability. Its high-density complement carries asymptotically full bulk mass, but the needed count entropy is unproved. The relaxed all-tree divergence is a failure of that upper-majorant method only.",
     "Peer complete cubic assembly is no longer pending under its explicit P, R and fixed actual-law hypotheses. These hypotheses and a nonzero mixed fourth amplitude remain unproved. The accepted-history entropy and the own count entropy remain different measures.",
@@ -2789,7 +2892,12 @@
     "FS17 is a direct sixth-cumulant response estimate after complete linear regression. The true fifth response also subtracts H35^T S3^-1 r3; the two same-mask factors cannot be averaged independently.",
     "DS original zero-field graph is implicit in the older AB transcription and is now explicit in the current source statement. Pins may have either sign; an additional external field bound h_* changes exp(-2DJ) to exp(-2(DJ+h_*)). No field-uniform extension without a bound is asserted.",
     "CJ restores the fifth power of mask strength by an exact complete-mask odds tilt. Its L^2 defect, alpha L and (W N/lambda^2)^2 coefficients remain spatial losses; CJ16 is not a divergence lower bound for the true correction.",
-    "The raw-degree operator chain supplies finite algebra and a conditional full-form reduction. Its actual unpinned E1 estimate is neither a general E3 estimate nor an all-pinning theorem; polynomial-square tilts and reciprocal marginals need not be pair-Ising models."
+    "The raw-degree operator chain supplies finite algebra and a conditional full-form reduction. Its actual unpinned E1 estimate is neither a general E3 estimate nor an all-pinning theorem; polynomial-square tilts and reciprocal marginals need not be pair-Ising models.",
+    "The five dependency_repaired claims retain all their original spatial, window and limiting antecedents. In particular, weak-energy independence need not have nonzero energy and the free local window still assumes its alpha>3/2 selected bounds.",
+    "The signed observed E1 comparison permits hidden spins, but reciprocal E_(n-1) transfer requires a fully observed pair model. A polynomial-square tilt may introduce interactions beyond the original comparison; its failure is not a counterexample to the true mixed raising operator.",
+    "Joint endpoint atoms are microscopic conditional bounds. Fixed-R component-set total variation and an O(R^4/L) escape tail do not supply scale-R tightness, a fixed central-plane patch, a native odd-component identity or Gamma positivity.",
+    "During the publication refresh, remote main advanced to c70adc7864f29793bc1c3332f1f6aed7d625c2b2 (nineteen changes confined to Ising 3.3.3). Its commit announces same-law Appell synthesis and a complete fifth-projection budget using credited FS inputs. This notice records the commit message and path inventory only; those new authors and reviews need their separate full bounded intake before adoption. They are not claimed here as a new own priority, and the earlier CJ/SR open-interface wording is read at its frozen proof scope.",
+    "A further peer-only refresh to c371505fb782c56d8dc9994101c4b30b297c3179 changes the collision-escape author/review scope notes. Their exact fixed96 formulas and source bytes are preserved as own TXT archives before updating the peer checkout; the new logarithmic and thermal-contact extensions are not adopted from backlinks."
   ],
   "recovery_manifest": "input/recovery/manifest.json",
   "schema_version": 3,
@@ -3440,8 +3548,8 @@
       "MMS"
     ]
   },
-  "continuation_report": "output/joint-fifth-and-raw-degree-frontier-2026-10-08.md",
-  "continuation_sources": "input/sources/fifth-correction-joint-budget.json",
-  "continuation_publication": "output/joint-fifth-and-raw-degree-frontier-2026-10-08.md",
-  "continuation_publication_record": "output/joint-fifth-and-raw-degree-frontier-2026-10-08.json"
+  "continuation_report": "output/clock-repair-and-signed-raising-2026-10-08.md",
+  "continuation_sources": "input/sources/fourth-clock-current-repair.json",
+  "continuation_publication": "output/clock-repair-and-signed-raising-2026-10-08.md",
+  "continuation_publication_record": "output/clock-repair-and-signed-raising-2026-10-08.json"
 }
