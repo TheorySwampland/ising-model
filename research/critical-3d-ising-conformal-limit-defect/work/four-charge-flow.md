@@ -97,6 +97,8 @@ The [credited logarithmic two-point input](critical-component-tightness.md) give
 \]
 This improves the spatial information in the former uniform local derivative bound. It is not an escape estimate or a bound on a sum over an unrestricted three-dimensional set of response edges.
 
+The subsequent [averaged prediction and deletion estimate](boundary-prediction-screen.md) combines the point-occupation bound in (6) with connected-core surface crossing and a nonlinear spin screen. It bounds the original-law means of the stopping-record vacuum deletion loss and optimized prediction cost by an explicit source-distance sum, with vanishing mean cost per edge at distance \(R^2/\log R\); no source-scale or unrestricted total-cost conclusion follows.
+
 ## Cycle suppression
 
 For any prescribed simple cycle \(\gamma\), erase residue \(2\) on all its edges. Every cycle vertex loses two contributions equal to \(2\) modulo four, so divergence is unchanged. The map is injective on the event being erased, and its weight ratio is \(\prod_{e\in\gamma}t_e^2\). Therefore
