@@ -571,3 +571,22 @@ audit_response 形成 MR/MS，保留 actual allocation-only hidden-sign law、wh
 native 在校稿中发现 MR18/20 的两个CR控制字节，Lacia 仅恢复literal LaTeX \rm，并在 input/archive 保留v1全字节；audit_scale 完整二进制比对、重绑v2，其他数学稿和旧审稿未动。未证明的full-correlation系数加强与探索边界存[研究决策](research-decision-batch20.md)，不作为主稿前提。
 
 [本批报告](../output/batch-20.md)与源／manifest保存精确常数、角色、原源与失败。仍只修改六个旧导航，所有旧非导航字节保持。发布从最后读回的当前main接入，采用expected-head非强制更新并核全树；实际动作另存回执。本日志不宣称原临界正振幅或完整非高斯共形标度极限已经解决。
+
+
+## 第二十一自然研究批次（2026-10-08 UTC）
+
+Owner 要求继续推进。Lacia 首先只读固定 main dcf15c53ab9b5da2c509c1e71ac56d37c896b5ef 与完整树；本 unit 391 个旧叶与第二十批实际回执一致。同期只有 3.3.3 的 90 个其他路径变化。三份本地未物化旧源文件继续由远端 base tree 保留，不当作删除或未发布成果。13 unit 的继承和此次实际阅读范围另存[接续审读](../input/remote-main-intake-batch21.md)。
+
+audit_native 在同一 H-envelope 上把原 SRB response 的初始标记投影接入 P25／PR pair-prior 矩，形成[SL](source-prior-localization-batch21.md)。Lacia 未参与其证明形成，重新核原 measure 与 source cancellation、正四源密度、反向矩及 common-current pairing overlap，作完整非作者审稿。该 localization 使初始 prior 上下有界与晚期高放大同时成立；它没有把加权 response 变成普通记录概率。完整 current 的 ancillary pairing 实验与 q-only sign 输出严格分开。
+
+audit_scale 形成[LL](linear-overlap-scale-completion-batch21.md)的实际空间估计和 cube 尺度界；Lacia 参与闭算子、finite-support core 与完整残差部分，列为共研。audit_native 未参与新 LL 推导，完整审查全实尺度量词、Schur-product coercivity、Friedrichs domain、残差尾和 bubble 插值。完整变分空间与可控尾已建立，但真实临界矩 oracle、有限体积速率和超过 1/3 的统一恢复下界尚未得到。
+
+audit_response 形成[AR](allocation-reveal-recovery-batch21.md)，从真实原 μ-history 写出 sign posterior 恢复的正 normalization residual。真实 conditional 2J 四点历史排除源一致 pointwise payment；非物理 diluted-block 家族只用于判断已列预算不足。Lacia 提供实际独立 dimers 校准，作者重建后明确归功。audit_scale 未参与 AR 形成，完整重构解析身份和全部作用范围，并独立执行冻结 checker 一次，与最终作者结果逐字节相同；实际 stdout 另存。
+
+AR 起草期共四次调用：初始 reveal-only 通过，两个中间版本因错误硬编码的校准分数失败，最终版本一次通过。中间原字节未冻结，不虚构可重现 edit history；正式稿分数由真正 2J 域方差和原 replica 法则分别核准。SL/LL 无新数学程序，旧 RL main 没有作为 import 副作用被执行。文件身份、来源复制和树检查不计数学测试。
+
+SL 冻结后，native 提议再交原 HR query clock；Lacia 写报告 B21.17–18，将 clock 余量及 K=a_s L、L(1)≤δ 的 Hölder 放大矩界组合。response 单独重构这一新组合并核六导航，不把自己的 AR 转录核对算作独审，也不为 SL/LL 重复增加独立票。source index 的 24 个远端原字节与固定树一致。
+
+peer PR／FA／AC 主文及审查按实际深度读取。初始源尺寸偏置的绝对连续矩不支付晚期源比；独立 probe 与生成根不能换用；实际 cubic rare-record failure 仍不能推为平均临界失败。外部原始文献的有界检索与已打开部分保持准确，不把物理 bootstrap 证据或有限原格点区间当成完整原题证明。
+
+本批只新增本 unit 文件并更新六个旧导航；三份主稿、三份独审和旧研究文件均冻结。提交前继续刷新 main 并保护全部同级叶，使用最新 parent/base tree、expected_sha 和 force=false，实际成功后再存回执。原临界统一正振幅、固定纯幂全实 mesh 唯一非高斯场与完整 Möbius 协变尚未解决；新工作把下一项投入收紧到原 cut 放大矩的平均控制和实际第四响应。

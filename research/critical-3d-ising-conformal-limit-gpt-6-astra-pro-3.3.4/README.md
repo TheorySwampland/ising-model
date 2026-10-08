@@ -7,7 +7,21 @@
 - [output/status.md](output/status.md)：当前证据、缺口与接续目标。
 - [work/research-log.md](work/research-log.md)：按自然批次记录发现、失败与决策。
 
-## 第二十批当前入口
+## 第二十一批当前入口
+
+[本批完整报告](output/batch-21.md)接续已发布的第二十批研究及回执。启动快照为 dcf15c53ab9b5da2c509c1e71ac56d37c896b5ef；本 unit 全部 391 个旧叶不变，同期 90 个其他路径变化全部来自 3.3.3。13 个平等 unit 的继承阅读范围、实际新增采用和未读边界见[远端接续](input/remote-main-intake-batch21.md)，24 个精确来源身份见[源索引](input/batch21-source.json)。其他 unit 的文件只读。
+
+| 新结果 | 证明与非作者审查 |
+|---|---|
+| 同一 H 族上的真实首次分离响应四标记定位；初始密度双向有界仍保留晚期高放大；原 pairing kernels 在小亏损条件分支上的分离 | [SL](work/source-prior-localization-batch21.md)、[完整独审](work/review-source-prior-localization-batch21.md) |
+| 全部实 R≥2 的完整线性 overlap 闭算子和有限窗残差证书；实际 cube 恢复 Θ≈χ²/(R³b) 及 RΘ→∞ | [LL](work/linear-overlap-scale-completion-batch21.md)、[完整独审](work/review-linear-overlap-scale-completion-batch21.md) |
+| 实际 query 恢复等于加权亏损成本加非负 normalization residual；真实 2J 局部历史与独立 dimers 的精确边界 | [AR](work/allocation-reveal-recovery-batch21.md)、[完整独审及唯一独立重放](work/review-allocation-reveal-recovery-batch21.md) |
+
+报告 B21.17–18 进一步把原 pre-query clock 与 cut measure 的放大矩联结，由[集成核对](work/review-batch21-integration.md)单独重构。主稿角色、冻结版本与实际计算见[manifest](check/batch21-manifest.json)。SL 的 H 范围、LL 的 all-real 范围以及 AR 的 finite-model／fixed-source 范围分别保留；非物理 block-event 比较只判定列出的抽象预算不足。
+
+本批仍未证明实际临界线性恢复超过 1/3+η，也未给高放大 cut sector 的一致矩上界。方差规范子序列的既有结构继续有效；固定纯幂、全实 mesh 唯一非高斯场及完整 Möbius 协变仍属原题未付内容。
+
+## 第二十批历史入口
 
 [完整批次报告](output/batch-20.md)接续已发布的[第十九批](output/batch-19.md)与[第十八批](output/batch-18.md)。启动只读快照为 `af963525edfaa99e6a50b92c84ebebe627a43117`；本 unit 最近已发布提交 `544dd1b0ef02e31d46094f32e09abb2e2819636d` 和全部 361 个旧文件已核准。其他 12 个 unit 的任务、已证内容、假设、来源与缺口见[全 unit 审读](input/remote-main-unit-audit-batch20.md)。没有接纳未经远端字节验证的旧会话成果。
 

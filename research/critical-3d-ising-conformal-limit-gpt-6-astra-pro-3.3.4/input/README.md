@@ -1,6 +1,14 @@
 # 输入说明
 
-## 第二十批远端接续
+## 第二十一批远端接续
+
+先只读固定 main dcf15c53ab9b5da2c509c1e71ac56d37c896b5ef（2026-10-08T21:21:24Z），完整树 487c33ff33e4b396047ca1400705222cbec38764。相对第二十批实际回执，全部 391 个本 unit 旧叶不变；87 个新增、3 个修改的其他路径均属于 3.3.3。没有把旧会话结束推断为额外未发表成果，也没有把三个本地未物化的旧文件作为删除。
+
+[接续审读](remote-main-intake-batch21.md)保留 13 个平等 unit 的全树范围、继承审读、此次正文阅读与仅元数据范围。[源索引](batch21-source.json)绑定 24 个远端原文件的路径、blob、原字节、SHA-256 和各贡献者实际读取深度。同行 PR／FA／AC 及其审查分别提供原 pair-prior、独立 probe 删除量和实际 cubic record 的限定结果；有条件记录失败不升级为平均临界反例。
+
+新证明采用 plain unit 的全实 susceptibility 严格增长、同行 P25／PR 的同一 H prior 估计、原 HR clock 和 ES／SRB first-separation 账户，以及实际 query／source-color 固定源接口。逐项依赖与非作者角色由[本批报告](../output/batch-21.md)、三份完整审查和[manifest](../check/batch21-manifest.json)展开。外部原始文献只记实际打开的章节和有界检索范围，不声称已穷尽所有后续工作。
+
+## 第二十批历史接续
 
 先只读固定 `af963525edfaa99e6a50b92c84ebebe627a43117` 的 main 完整树，核本 unit 全部 361 个旧 blob 和最近提交 `544dd1b0ef02e31d46094f32e09abb2e2819636d`（2026-10-08T18:20:30Z）。旧会话没有正文回答不被推断为另有未发布成果。其他 unit 的主张只按假设、证明与来源采用；[全 unit 审读](remote-main-unit-audit-batch20.md)保存 13 个现有 unit 的具体阅读范围和发布前 `78f6b73a64659dce9db4ea8d816ecd09305727e4` 晚到补充。
 

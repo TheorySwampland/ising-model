@@ -2,7 +2,28 @@
 
 本目录保存与证明中具体代数风险对应的精确检查。所有脚本只使用 Python 标准库；使用仓库规定的 `uv run` 执行。
 
-## 第二十批新增
+## 第二十一批新增
+
+唯一新数学程序为 [allocation_reveal_recovery_batch21.py](allocation_reveal_recovery_batch21.py)，其[最终完整结果](allocation_reveal_recovery_batch21_result.json)及[非作者实际 stdout](allocation_reveal_recovery_batch21_independent_stdout.json)分开保存。程序从原自旋权和两个真实 replicas 形成 allocation law，以精确 Fraction 核恢复／亏损 telescoping、ν 历史权、非负 normalization residual、真实 conditional 2J 局部历史和独立 dimers。非物理比较行始终单独标记。
+
+| 最终结果覆盖 | 数量 |
+|---|---:|
+| 原 physical replica atoms（含三个局部源选择） | 6,776 |
+| 完整揭示顺序（26 个物理 fixture 与 6 个比较选择） | 64 |
+| 揭示节点 | 988 |
+| 实际四顶点局部 history | 3 |
+| 四个独立 dimer 的原 spin atoms | 256 |
+| 比较阶乘矩检查（次数 1—8） | 48 |
+| 比较 finite-energy 检查 | 1,158 |
+| 全参数解析式的有限 k 校准 | k=1—10 |
+
+作者起草期四次运行中的前一次 reveal-only 通过，两次因错误硬编码校准分数失败；冻结最终代码仅运行一次，通过。两个中间版本未归档，不声称其原字节可重现。非作者在临时副本只重放最终新程序一次，完整结果逐字节匹配；另由原 agreement-domain 方差独立得到修正分数。详见[完整审查](../work/review-allocation-reveal-recovery-batch21.md)。
+
+程序只导入未修改 RL 的 spin_law，未运行旧 RL main。SL、LL 和报告组合采用解析证明，没有新增或重放其数学程序。hash、来源身份和全树差分属于保存核验；228 个零成本正恢复节点含非物理比较，不能称为 228 个实际临界反例。版本与角色见[本批 manifest](batch21-manifest.json)。
+
+在本 unit 目录执行：uv run python check/allocation_reveal_recovery_batch21.py。程序的有限模型精确结果不替代真实三维临界的统一平均估计。
+
+## 第二十批历史检查
 
 | 程序 | 验证对象 |
 |---|---|

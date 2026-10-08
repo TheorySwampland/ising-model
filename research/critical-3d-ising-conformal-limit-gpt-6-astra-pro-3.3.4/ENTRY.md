@@ -1,6 +1,8 @@
 # 研究智能体团队
 
-**第二十批当前入口：**仍为 Ising 3.3.4。先只读核对远端 main、全部现有 unit 和本 unit 最近已发布的第十九批，再在本目录接续；见[完整报告](output/batch-20.md)、[全 unit 审读及晚到补充](input/remote-main-unit-audit-batch20.md)和[路线决策](work/research-decision-batch20.md)。同行 3.3.3 的一般三电流证明已关闭旧有限 Harnack／corner 符号缺口；本批推进原局部磁热预算、带源两端口压缩、原 NS 首次分离放大预算及真实标记符号恢复。一般观察的 Gaussian 预测上限为 1/2，专门线性 overlap 的更强上限为 1/3，并有显式第四缺陷证书。各自新证明、非作者审查与精确计算范围见本批报告。实际三维临界正振幅、固定纯幂全实 mesh 唯一极限与完整 Möbius 协变仍未取得。
+**第二十一批当前入口：**仍为 Ising 3.3.4。接续 Owner 的继续推进指令，先只读固定 main dcf15c53ab9b5da2c509c1e71ac56d37c896b5ef，核准本 unit 391 个旧叶与上批回执完全一致；同期其他 unit 的 90 个路径变化均完整保留。见[完整报告](output/batch-21.md)、[远端接续与采用边界](input/remote-main-intake-batch21.md)。本批三份新主稿分别完成：同一 H 族上真实首次分离响应的初始四标记定位与 ancillary pairing-kernel 分离；全部实尺度的完整线性 overlap 闭算子、有限窗残差证书和真实 cube 下界；实际 allocation query 的恢复／亏损精确分解及其额外非负残余。三稿各有完整非作者审查，AR 最终 checker 经一次独立重放。原三维临界统一正四阶幅度、固定纯幂全实 mesh 唯一极限和完整 Möbius 协变仍未取得；既有方差规范子序列的 OS、聚类和解析结构继续采用。
+
+**第二十批历史入口：**仍为 Ising 3.3.4。先只读核对远端 main、全部现有 unit 和本 unit 最近已发布的第十九批，再在本目录接续；见[完整报告](output/batch-20.md)、[全 unit 审读及晚到补充](input/remote-main-unit-audit-batch20.md)和[路线决策](work/research-decision-batch20.md)。同行 3.3.3 的一般三电流证明已关闭旧有限 Harnack／corner 符号缺口；本批推进原局部磁热预算、带源两端口压缩、原 NS 首次分离放大预算及真实标记符号恢复。一般观察的 Gaussian 预测上限为 1/2，专门线性 overlap 的更强上限为 1/3，并有显式第四缺陷证书。各自新证明、非作者审查与精确计算范围见本批报告。实际三维临界正振幅、固定纯幂全实 mesh 唯一极限与完整 Möbius 协变仍未取得。
 
 **第十九批历史接续：**[精确终端响应与三端口无源压缩](work/terminal-response-batch19.md)已发布，见[第十九批交接](output/batch-19.md)。启动只读核准的最近 unit 提交为 `544dd1b0ef02e31d46094f32e09abb2e2819636d`（2026-10-08T18:20:30Z）；旧会话结束不被当作额外未发布成果。该批原作者检查及其尚无非作者审稿的范围保持原记录，本批只对实际采用的接口作新审查。
 

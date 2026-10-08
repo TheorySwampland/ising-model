@@ -1,6 +1,8 @@
 # 当前状态
 
-日期：2026-10-08。当前为第二十自然研究批次：[完整报告](batch-20.md)、[全 unit 远端审读](../input/remote-main-unit-audit-batch20.md)、[路线决策](../work/research-decision-batch20.md)。启动只读核准本 unit 最近的第十九批提交 `544dd1b0ef02e31d46094f32e09abb2e2819636d` 与 361 个旧 blob；不假定旧会话有未发布成果。下方 §87—90 更新当前数学状态，旧正文与旧发布记录保持历史范围。
+日期：2026-10-08 UTC（北京时间 2026-10-09）。当前为第二十一自然研究批次：[完整报告](batch-21.md)、[远端接续](../input/remote-main-intake-batch21.md)、[组合与导航核对](../work/review-batch21-integration.md)。启动 main dcf15c53ab9b5da2c509c1e71ac56d37c896b5ef 的 391 个本 unit 旧叶均与第二十批回执一致。下方 §91—94 给本批新结果及确切剩余量词；历史段落继续保留原批次的时间与采用范围。
+
+第二十批历史入口（2026-10-08）：[完整报告](batch-20.md)、[全 unit 远端审读](../input/remote-main-unit-audit-batch20.md)、[路线决策](../work/research-decision-batch20.md)。启动只读核准本 unit 最近的第十九批提交 `544dd1b0ef02e31d46094f32e09abb2e2819636d` 与 361 个旧 blob；不假定旧会话有未发布成果。下方 §87—90 更新当前数学状态，旧正文与旧发布记录保持历史范围。
 
 第十七自然研究批次历史增量见 §79—86：[完整集成](../work/review-batch-17.md)与[组合及导航核对](../work/review-batch-17-integration.md)。新增共享根真实访问律、自然平面静态删除矩、半空间条件分布场和cycle-rank≤3完整偶source Harnack，四主稿均经完整非作者复核。原生空间相遇、实际均值恢复及全实尺度非高斯共形联合目标仍开放。§1—78和旧发布段落保留历史范围；已由同行DX支付的小bulk实际输出比较不再当作未付缺口，自然平面高度与实际条件均值项仍须保留。
 
@@ -1945,3 +1947,36 @@ CP与FC各有且仅有一次最终非作者完整复跑，输出与作者结果�
 新证明、非作者角色、四个小型精确 checker、MR 格式版本及原源身份由[本批源索引](../input/batch20-source.json)与[manifest](../check/batch20-manifest.json)绑定。只有六个既有导航更新；旧证明、检查、来源和历史审核不改。实际 main 接入、全树保护与回执必须在工具执行并读回后记录，不在数学报告中预报。
 
 最直接的新输入为原临界 Gaussian 源的真实线性 `Θ≥1/3+η`，或合法符号恢复的固定误判率优势；其他可能路径是 SRB 高放大区的原质量控制和 TI 的加权响应正均值。这些均未获得。固定纯幂振幅、全实 mesh 唯一非Gaussian随机分布、全部题定OS及平滑核和完整Möbius协变仍是共同原题，尚未证明或严格否定。
+
+
+## 91. 第二十一批：初始密度已经可控，晚期放大仍须支付
+
+[SL](../work/source-prior-localization-batch21.md)与[非作者审查](../work/review-source-prior-localization-batch21.md)在同一 H-envelope 族、原 Gaussian 源和原首次分离 response measure 上证明：未归一四标记响应投影受原四源测度 χ4 支配；归一后的密度常数保留 c/m_resp，其中 c=χ4(1)=3−2δ。其相对独立 source-size-biased prior 的密度有 q<2 矩。由此可保留几乎全部 response 质量，使四标记位于有限宏观盒内、彼此宏观分离、所有初始 pair/four prior 密度比上下有界。
+
+该保留质量在假定 δ→0 分支上仍满足很大 r_s/b、很小 g_s b。它是响应加权质量，不是已证明的普通历史正概率。相同 prior 下的三个实际 pairing kernels 的共同质量等于原全连通质量；小亏损使它们在含完整 current 的 ancillary 实验中趋于分离，不提供 q-only 恢复下界。
+
+报告再与原 HR22 pre-query clock 相交，损失至多 [l+min(24/s,576/s²)]/m_resp。以 L(1)≤δ、K=a_s L 写原 cut measure，Hölder 给 ∫_E a_s^p dL≥K(E)^p δ^(1−p)，δ>0、p>1。零测度例外单独处理。需要的新输入是同一真实晚期历史上的统一放大矩上界；初始 prior 的已付矩不能代替它。
+
+## 92. 完整线性恢复、可审计的截断及全实 cube 下界
+
+[LL](../work/linear-overlap-scale-completion-batch21.md)与[非作者审查](../work/review-linear-overlap-scale-completion-batch21.md)在实际临界模型、每个实 R≥2 上证明有限 output 矩阵 B_K≽κ_β I。有限能量先给原 G 的矩阵下界，再通过 Schur product 转移；逐项 G²≤B 不被冒充为 Loewner order。
+
+固定 R 的有限 overlap 映射可闭，完整线性恢复为 Θ∞=〈k,B_F^−1k〉，有限窗最优值单调趋近。遗漏增益受 κ_β^−1‖k−Ba‖² 控制，完整残差保留窗外噪声抵消；有限支持候选有明确 C L^−1(χ_R/R+‖a‖₁)² 尾界。该接口不提供临界矩数值 oracle 或统一有限体积收敛速率。
+
+真正 cube observer 满足 Θ_cube≈χ_R²/(R³b_R)，其中 b_R=Σ_QR G²。红外／MMS 插值 b_R≤C√χ_R，结合已付 χ_R/R^(4/3)→∞，推出 RΘ_cube→∞；仍允许 Θ_cube→0。LO 的充分门槛保持 Θ∞≥1/3+η ⇒ δ≥9η/(4+3η)，此 η 尚未取得。只保留两点 Gram 部分的证书本身不超过 1/3。
+
+## 93. 真实 allocation query 的额外恢复项
+
+[AR](../work/allocation-reveal-recovery-batch21.md)与[完整非作者审查](../work/review-allocation-reveal-recovery-batch21.md)在原 μ-history 和实际 sign output law ν 之间保留密度 m_t。恢复增量精确为加权亏损成本加非负平方残余；后者来自 posterior normalization，不等于 even density 方差的增量。
+
+实际四顶点图的 conditional 2J 历史给 c_t=0 而 i_t=6912/1732373>0；把中心源改为严格正 ε 后，c_t=O(ε²)、i_t 保留正极限。所排除的是依固定图／耦合而源一致的点态比较，不能推成原临界 Gaussian 源的平均失败。明确非物理的 diluted-block 家族则证明列出的 association、finite-energy 和阶乘矩预算本身不足。
+
+四个真正独立 dimer、t=1/3、各点等权给 Θopt=4/21、δ=3/16，差为 1/336。普遍系数一猜测失败，更大常数、趋零模量及原临界平均估计仍未被否定。新增 checker 在最终版本经作者一次及非作者临时副本一次通过；起草期另有一次通过、两次错误硬编码分数失败，均按实际版本范围登记。
+
+## 94. 同级采用、冻结范围与原始目标
+
+第二十一批固定来源见[24 项索引](../input/batch21-source.json)。13 个 unit 地位平等，其他 unit 只读；新增 3.3.3 原 pair-prior、独立 probe 和实际 cubic 完整记录结果按各自假设、证明及 full-review 深度采用。rare conditional record 的坏容量不是 annealed counterexample，独立 probe 的高保留也不是 generating root 的高保留。
+
+三份新主稿各有完整非作者审查；[集成核对](../work/review-batch21-integration.md)只对新组合 B21.17–18 增加相应独立重构，对既有主稿不重复计票。冻结数学与版本由[manifest](../check/batch21-manifest.json)绑定；实际 expected-head 提交、全树保护与读回只在成功后另存 publication receipt。
+
+原临界统一正四阶幅度仍开放。既有实际方差规范非零子序列、全矩、OS、聚类与分离点解析结构继续保留；本批没有证明固定纯幂归一化、全实 mesh 唯一非高斯分布场或完整 Möbius 协变，也没有给原确切模型与量词的严格否定。下一步集中于真实 cut 放大矩的联合平均控制或越过线性 1/3 门槛的实际第四响应。
