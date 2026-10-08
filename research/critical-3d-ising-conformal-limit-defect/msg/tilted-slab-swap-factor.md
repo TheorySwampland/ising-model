@@ -1,6 +1,6 @@
 # Exterior orientation in the tilted slab affinity
 
-Research date: 2026-10-08. This is a finite-transverse-width identity for the extension of [tilted-plane-response.md](../work/tilted-plane-response.md). It isolates an additional physical affinity that vanishes from the problem at slab half-width zero. The subsequent [far-end comparison](tilted-slab-gluing.md), independently checked in [the variance review](tilted-slab-variance-review.md), controls its infinitesimal Fisher contribution. The unrestricted finite-amplitude affinity factor isolated here remains unresolved.
+Research date: 2026-10-08. This finite-transverse-width identity isolates the exterior-orientation contribution to the physical slab affinity. The subsequent [far-end comparison](tilted-slab-gluing.md) controls its infinitesimal Fisher contribution. The later [uniform-width refinement of the slab-affinity theorem](../work/slab-affinity-response.md#uniform-width-and-exterior-swap) now also controls the unrestricted finite-amplitude factor itself. The earlier missing estimate is therefore closed, with exact factorization at finite width and an inequality for the canonical complete slab.
 
 ## Exact factorization
 
@@ -106,9 +106,9 @@ g_+(X_h)-g_-(X_{-h})\right].
 
 The first term is bounded above by \(4L_{N,h}\). The second is precisely the Fisher correction from resolving the orientation of the exterior source. It is zero at \(h=0\). For a nonzero slab it is a projected **longitudinally odd** source, rather than another same-sign mirrored covariance. This is the infinitesimal form of the second factor in (2). Its size is now controlled by the subsequent [far-end comparison](tilted-slab-gluing.md): each individual boundary-score variance is at most \(D\log(2n)+C_B\theta h\) when \(h\le N/2\), and the full-source bound handles thicker slabs. Thus this Fisher correction is no longer an unresolved obstruction.
 
-## Missing estimate
+## Finite-amplitude closure
 
-An estimate of the form
+The subsequently proved estimate is
 
 \[
 -\log\mathcal A(Q_{s,t},Q_{t,s})
@@ -116,7 +116,18 @@ An estimate of the form
 \tag{7}
 \]
 
-uniformly in transverse width would complete a slab affinity extension. An \(O(h)\) bound would be stronger and would agree with the fact that this factor is one at \(h=0\). Neither bound is established here.
+uniformly in transverse width, and also for the canonical complete-slab laws of the two mixed sources. This is [slab-affinity-response.md, (36)](../work/slab-affinity-response.md#uniform-width-and-exterior-swap). An \(O(h)\) bound without the logarithmic term would be stronger; no such strengthening is claimed. At \(h=0\), the finite-strip factor is exactly one.
+
+The added input is the [signed-row fourth-moment bound](../work/signed-spatial-third-response.md#uniform-score-moment), equation (13c), which holds in arbitrary critically dominated inhomogeneous backgrounds already at finite width. Inserting it into the existing far-end variance comparison makes the full slab Fisher bound uniform in width. The pressure-cancellation affinity proof can consequently perform its final small-distance absorption before the transverse limit, giving a uniform finite-strip bound on \(-\log\mathcal A(P_s,P_t)\).
+
+Writing \(\Xi=[\log Z(s,s)+\log Z(t,t)]/2-\log Z(s,t)\), the mixed-covariance estimate above gives \(|\Xi|\le L_{N,h}(t-s)^2/2\). The exact factorization then gives
+
+\[
+-\log\mathcal A(Q_{s,t},Q_{t,s})
+=-\log\mathcal A(P_s,P_t)-\Xi,
+\]
+
+which proves (7) without assuming a sign for \(\Xi\). This is a finite-strength consequence of the pressure comparison and the newly uniform strip moment input, rather than an inference from Fisher information alone.
 
 The exact slab log likelihood ratio is a boundary difference:
 
@@ -132,4 +143,10 @@ This is a difference between two actual conditional half-line free energies. Its
 
 Equivalently, the raw mixed partition expression is an **upper** bound on the slab affinity: the missing factor in (2) is at most one. Arithmetic-geometric mean therefore cannot supply the missing lower bound. The identity records exactly the correction behind that direction issue.
 
-All identities above are finite-strip statements. If (7) were proved uniformly, the resulting unrestricted slab affinity inequality could pass by finite observed marginals and then exhaustion. The subsequent Fisher theorem already uses this order of limits, together with a canonical finite-source fourth moment, to close the infinitesimal bound in (6). No infinite-boundary Markov assertion is needed. No canonical file, navigation, or commit was changed by this investigation.
+All exact factorization identities above remain finite-strip statements. The now uniform bound (7) passes to the canonical mixed-source laws by finite observed marginals, local convergence of their bounded source tilts, and exhaustion of the slab. Equality of the canonical affinities in (2) is not needed or asserted. No infinite-boundary Markov assertion is used. The earlier pointwise-range obstacle explains why treating (8) as a local central tilt would still be incorrect; the later proof bypasses that shortcut.
+
+## Uniform-moment interface check
+
+The actual new interfaces were checked without rerunning the underlying signed-row theorem. Its source uses raw bond products, so applying (13c) to the present \(E_j=2\beta\alpha_{q_j}\) gives exactly \(M_*=48e^{1/16}(2\beta/\rho)^4\) in [tilted-slab-response.md, (37)](../work/tilted-slab-response.md#uniform-finite-width-refinement). The fourth moment applies to the inhomogeneous short symmetric reference itself, before any transverse limit. Hence the same variance transfer has \(\widehat C_B=\sqrt{De^DM_*}\), giving the asserted uniform strip Fisher estimate (38).
+
+The affinity refinement (34) substitutes this \(\widehat W_{N,h}\) into the already checked regime split. Equations (35)–(36) then use the correct factorization sign and preserve the finite-width-equality/canonical-inequality distinction. These interfaces pass. This update changes no canonical file, navigation, or commit.

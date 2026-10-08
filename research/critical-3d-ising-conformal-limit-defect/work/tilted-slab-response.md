@@ -426,8 +426,46 @@ Because \(h+\log(2N)=O(N)\), the condition in (9) also implies \(\varepsilon\to0
 
 ## Scope and review
 
-The [central-plane theorem](tilted-plane-response.md) gives a stronger unrestricted logarithmic affinity bound when \(h=0\). For a thicker slab, the exact finite-strip decomposition in [the swap-factor note](../msg/tilted-slab-swap-factor.md) contains an additional exterior-orientation affinity. The present variance comparison controls its infinitesimal score contribution and proves (4); it does not supply the unrestricted finite-amplitude bound on that factor.
+The [central-plane theorem](tilted-plane-response.md) gives a stronger unrestricted logarithmic affinity bound when \(h=0\). For a thicker slab, the exact finite-strip decomposition in [the swap-factor note](../msg/tilted-slab-swap-factor.md) contains an additional exterior-orientation affinity. The present variance comparison controls its infinitesimal score contribution and proves (4). The subsequent [finite-amplitude slab theorem](slab-affinity-response.md) completes the unrestricted bound \(-\log\mathcal A\le C(t-s)^2[h+\log(2N)]\), using a transfer comparison and cancellation of the central linear term by the physical pressure.
 
-Accordingly, neither (5) nor (7) proves a positive unit-amplitude overlap in the long-segment limit, a width-uniform Perron overlap, or the vector inverse-gap moment. The old boundary-reflection identity in the actual asymmetric half-segment is still invalid. The shorter symmetric reference and its remote-end density comparison are the additional steps that repair the Fisher argument.
+Neither (5), (7), nor the subsequent finite-amplitude bound proves a positive unit-amplitude overlap in the long-segment limit, a width-uniform Perron overlap, or the vector inverse-gap moment. The relative-entropy window (9) still contains the factor \(N\). The old boundary-reflection identity in the actual asymmetric half-segment is still invalid. The shorter symmetric reference and its remote-end density comparison are the additional steps that repair the Fisher argument.
 
 The independent [boundary comparison audit and final canonical review](../msg/tilted-slab-gluing.md) passed all (1)–(36), including the fourth-moment endpoint patch, reflected source location and admissibility, projected chi-square identity, variance transfer, Fisher constants, finite-observation passage, and arbitrary-baseline entropy extension. A second independent [variance review](../msg/tilted-slab-variance-review.md) and [entropy review](../msg/tilted-slab-entropy-review.md) passed those mechanisms and their final canonical interfaces. The research lead also read and reconstructed the complete proof. The sole editorial correction, the reference to the definition of \(C_B\), was incorporated. No earlier verification was rerun for this continuation.
+
+## Uniform finite-width refinement
+
+The subsequent [signed-row score moment bound](signed-spatial-third-response.md#uniform-score-moment), equation (13c), supplies a fourth moment already uniform in finite free boxes, transverse strips, and arbitrary critically dominated inhomogeneous signed backgrounds. In its notation put
+
+\[
+q=\sqrt{\pi^2/3-1},\qquad B_{\rm ref}=\max\{1,2K\},
+\qquad \rho=(8qB_{\rm ref})^{-1},\qquad
+M_*=48e^{1/16}(2\beta/\rho)^4.
+\]
+
+For the physical energy source \(H=\sum_{j\in J}E_j\), with \(|J|=n\), that result gives
+
+\[
+\mathbb E_\kappa|H-\mathbb E_\kappa H|^4\le M_*n^2,
+\qquad
+\widehat C_B=\sqrt{De^D M_*}.
+\tag{37}
+\]
+
+This is an additional input, stronger than the canonical fourth-moment lemma (18). Its proof uses outward real coupling references only in finite volumes; passing a fixed bounded source to a strip does not construct an enhanced infinite-line Gibbs state.
+
+Define \(\widehat W_{N,h}\) by (3), replacing \(C_B\) with \(\widehat C_B\). Insert (37) directly in the finite-strip variance comparison (23). For \(h\le N/2\), its square-root remainder is at most \(\widehat C_B\theta h\), uniformly before the transverse limit. The exact variance expansion (26) and estimates (27)–(28) then apply unchanged; (30) handles the thicker slabs. Hence
+
+\[
+\boxed{\quad
+I^{\rm strip}_{N,h}(\theta)\le\widehat W_{N,h}
+\le \widehat C_W[h+\log(2N)],
+\quad 0\le\theta\le1,
+\quad}
+\tag{38}
+\]
+
+with a constant independent of transverse width. The same bound holds canonically. This refines the original proof's order-of-limits precaution: finite-width moment control is now supplied by a separate established theorem, rather than assumed in (23). No earlier conditional-independence or score calculation is changed.
+
+The [finite-amplitude slab theorem](slab-affinity-response.md#uniform-width-and-exterior-swap) uses this refinement to make its quadratic logarithmic affinity bound uniform at finite width and to control the exact exterior-swap factor.
+
+The independent [uniform-width interface review](../msg/slab-affinity-reference.md#uniform-width-interface-review) and [moment interface check](../msg/tilted-slab-swap-factor.md#uniform-moment-interface-check) passed the actual new equations (37)–(38), including the published moment normalization and its application to the inhomogeneous reference strip. The research lead also reconstructed this refinement.
