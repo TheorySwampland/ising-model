@@ -2,7 +2,7 @@
 
 Date: 2026-10-08. Starting repository revision: `220b5e1`. The unit's `ENTRY.md`, `input/README.md`, and complete `input/problem.md` have been read. The full bulk proposition remains the target; starting the unit is not a substitute for solving that proposition.
 
-This record preserves successive research decisions. Statements of what remained open at an earlier stage are superseded by the later continuation sections and the current [status](../output/status.md). The latest results give polynomial integrated capture by a full-kernel charged-leg certificate, thermally cap the net deletion compensation, and extend fixed-strength plane transport to substantially denser reflected profiles. The actual-source remainder has tree and cycle positivity but a negative noncubic calibration; explicit subexponential transcript families have vanishing deficit capture. A useful remaining cap-to-entropy bound, critical-endpoint response transfer, the original cubic remainder sign, the homogeneous defect endpoint, and the complete bulk proposition remain unresolved.
+This record preserves successive research decisions. Statements of what remained open at an earlier stage are superseded by the later continuation sections and the current [status](../output/status.md). The latest results identify actual critical current bridges and neutral-root laws, reconstruct the original positive source lift on a weak initial cooling interval, and refine the signed compensation by exact cavity cooling. Critical nonpercolation promotes the implicit colored-domain sum to the whole actual source cluster, whose induced branch-plus-cycle density is bounded away from zero with exponentially high probability. Homogeneous unit shifts now have a logarithmic physical-spin strip entropy bound. A useful remaining compensation-to-entropy bound, critical bridge lower estimate, deletion-minus-rung control, complete-plane homogeneous endpoint, and the complete bulk proposition remain unresolved.
 
 ## First question
 
@@ -1243,12 +1243,80 @@ The sharper integrated minimum and explicit clipped prediction and distance obse
 
 The old raw retained-loss lower floor remains true but does not obstruct this net compensated improvement. The remaining aggregate cap's useful upper fraction of \(S\), and the bracket's sign, are still missing. The [genuinely nonparticipating proof and canonical review](retained-cost-compensation-review.md) passed all formulas and both narrow old-result pointers. The batch is committed at 149c875.
 
+## Ordinary-leg current continuation
+
+The [current-bridge theorem](../work/pair-current-bridge-response.md) gives a concrete interpretation of the charged-leg endpoint sum. Under the actual pair of sourced and vacuum currents, removing a physical support bridge separates the two source marks, and
+
+\[
+-\partial_u\log G_{J(u)}(a,b)
+=\mathbb E_{J(u)}^{ab,\varnothing}N_{W_R}(a,b).
+\]
+
+The complete even vacuum multiplicity is essential to the switching normalization. A credited critical current-law input and bounded finite-window tilt give actual cooled laws; complete root records converge in total variation. At criticality their outer-box distance is exactly the component escape probability, bounded by \(CR^2/L\), and the original weighted bridge statistic has error \(CR^5/L\). The four source profiles and their original pair weights remain unchanged.
+
+The previous thermal barrier gives at least \(6\log R-C\) integrated bridges on each leg. This is an interpretation of the existing mass loss, not a new endpoint estimate. The companion finite induced cube with four source leaves has all three leg responses increasing during cooling from uniform \(\beta_c\) to \(\beta_c/2\), although its three-edge cooling cut is complete and source-excluding. Thus a coefficient-one endpoint transfer needs more than those structural properties. The original thick critical collar still requires an averaged support-bridge lower bound. The independent current and cube reviews and the disclosed-contributor transfer audit passed; this batch is committed at `57c6618`.
+
+## Actual-source information continuation
+
+The [source parity theorem](../work/parity-source-information-transfer.md) uses the actual positive lift \(\nu_u=\mu_u^{\rm src}K_u\). The conditional kernel is the matching vacuum kernel because the source density is parity-measurable. A positive Gram comparison supplies common support, and the source Fisher loss is exactly \(\mathbb E_{\mu_u^{\rm src}}U_u\). Optimized moment and vacuum-density transport gives a fourth power of the logarithmic source ceiling, rather than its exponential.
+
+The unchanged physical cooling up to \(\varepsilon R^{-2}\), for sufficiently small fixed \(\varepsilon>0\), has ceiling \(O_\varepsilon(1+\log R)\). One critical vacuum kernel reconstructs every endpoint source lift with both reconstruction KL divergences \(O_\varepsilon(\varepsilon^2R^{-1}(1+\log R)^4)\) and total variation \(O_\varepsilon(\varepsilon R^{-1/2}(1+\log R)^2)\). The two source entropy gaps use their different endpoint source laws; both reconstruction directions use the same endpoint source parity law. The small Fisher estimate uses the normalized parameter, and no deficit-ratio limit or prescribed-staircase conclusion is inferred. The [nonparticipating complete proof and promotion audit](parity-source-information-transfer-review.md) passed; this batch is committed at `e11eeff`.
+
+## Critical neutral-root continuation
+
+The [neutral-root comparison](../work/neutral-root-deletion.md) constructs the same uncolored submeasure in the critical vacuum root law and its deletion mixture under the original complete record. For any fixed finite root set \(B\),
+
+\[
+\left\|\mu_{c,B}-\mathbb E_{\zeta_0}\mu_{c,F,B}\right\|_{\rm TV}
+\le\nu_{R,\mathrm{crit}}(K\cap B\ne\varnothing).
+\]
+
+The deleted kernel is the actual critical vacuum pair conditioned on zero counts on \(F\), with positive normalizer \(a_F^2\ge e^{-2\beta_c|F|}\). Countable complete-root records give total variation, and the countable queried-set mixture removes any need for a uniform normalizer or a query-count moment. The comparison concerns uncolored vertex unions and supports, although exact colored vacuum records establish their convergence.
+
+Switching yields squared-correlation loss at most \(\min\{p_x,p_y\}\). The shifted-charge calculation retains an additional split sector, so it does not improve this to two-root occupation. The new critical-law audit supersedes the earlier finite-law-only scope; it does not allow a positive-time background with the baseline record law without an additional transport argument. The [nonparticipating review and critical upgrade audit](neutral-root-deletion-review.md) passed.
+
+## Cavity compensation continuation
+
+The [cavity refinement](../work/cavity-retained-compensation.md) subtracts the exact response caused by cooling each edge alone. On \(0\le z\le v_c\), its increasing integrated envelope is bounded by the affine cap
+
+\[
+\varphi_e(z)=\alpha_\tau z+\min\{(1-\alpha_\tau)z,\rho_e\}
+\le\min\{z,\epsilon_e\},
+\qquad \alpha_\tau\le\tau/2.
+\]
+
+The original-law score bounds the mean linear part by \(\tau\mathbb E N\); the remaining clip records cooling induced by other edges. The exact queried contribution and original entropy term are unchanged. The accepted clock comparison additionally controls off-edge covariance differences by deletion differences of two-propagator products, giving an integrating-factor and matrix interface. Its coarse \(\exp(CuR^2)\) envelope does not close the original staircase. That limitation is not a lower bound on the actual compensation. The useful upper fraction of actual entropy remains missing. The [nonparticipating proof and canonical audit](cavity-retained-compensation-review.md) passed; this batch is committed at `cd20a3f`.
+
+## Whole colored-cluster continuation
+
+The [complete-domain identity](../work/colored-cluster-domain-control.md) sums internal configurations before estimating geometry. At a fixed complete first plus cluster \(S\), its exterior is a ferromagnetic duplex after flipping one layer. The partner deficit is exactly \((\Delta_S-\mathcal R_S)/2\), with positive domain-deletion loss and positive rung response. Fixed-\(S\) exterior allocation FKG and opposite-color pair negative covariance survive, but do not pass to source-only conditioning or a mixture over \(S\).
+
+The retained boundary factor \(\prod_{\partial S}\operatorname{sech}^2\beta\) gives an exponential sum for all induced paths. A [marked-tree extension](../work/sparse-defect-cluster-sum.md) includes every complete induced domain with \(b(S)+c(S)\le(|S|-1)/4096\), all internal FK configurations, and every compatible history. Its size tail is \(2^{15}(99/100)^L/(1-99/100)\). This is implicit aggregation beyond the earlier explicit transcript-count budget.
+
+The [critical nonpercolation proof](../work/colored-cluster-nonpercolation.md) first proves finite energy of the integrated plus-bond marginal. Stationarity, the credited Burton–Keane bond theorem, and the critical propagator upper bound then exclude infinite clusters of either color without assuming a connection/correlation equality in advance. Joint complete-cluster laws for fixed finite typed roots converge in total variation, as do the actual four-mark conditioned law and its bounded signed deficit measure. The resulting exact infinite connection identity and the disappearance of the moving outer boundary are consequences of this passage.
+
+For the unchanged sources at separation \(\rho R\), the actual full source cluster therefore has induced branch-plus-cycle density above \(1/4096\) with probability at least \(1-CR^2(99/100)^{\rho R}\). The complementary sector contributes at most \(CR^6(99/100)^{\rho R}\) of the actual positive deficit, with no uncounted infinite or escaping sector. The high-defect sector's deletion-minus-rung balance remains to be estimated; no positive macroscopic amplitude follows. The separate [domain](colored-cluster-domain-control-review.md), [sparse](sparse-defect-cluster-sum-review.md), and [nonpercolation](colored-cluster-nonpercolation-review.md) nonparticipant audits passed.
+
+## Homogeneous physical-color continuation
+
+The [physical-spin coupling](../work/homogeneous-physical-color-transport.md) uses monotone color bonds and a majority root sign in each enlarged cluster. Both physical marginals are exact. The orientation cost is bounded by mergers of old observed components, giving a double sum of actual cross-layer correlation increments. A new two-point transverse telescope makes that sum explicit for the homogeneous unit line shift.
+
+On the full observed strip at depths \(0\le r\le R\) and transverse coordinates \(|x|\le L\), the Jeffreys divergence is at most
+
+\[
+24\beta_cK_{\rm IR}(R+1)^2[1+2H_{2L}].
+\]
+
+This controls fixed-strength homogeneous endpoints and every intermediate deterministic row profile, uniformly in finite segment length. It does not bound the entire infinite strip or plane. Sequential conditioning would destroy the fair-cluster-root step and cannot be inserted without a new argument. Both [primary](homogeneous-physical-color-transport-review.md) and [second](homogeneous-physical-color-transport-second-review.md) independent reviews passed; the batch is committed at `7d045d0`.
+
+The separate [full-plane interface note](full-plane-hilbert-endpoint-interface.md), committed at `6a2e0c9`, credits the peer homogeneous reflected construction and weighted vacancy estimate. The one-half density \(u/a\) and paired density \(u^2/b\) have different entropy orders; a signed twist retains its frustrated holonomy. Minimal increasing envelopes of dense linear scores grow linearly, and normalized nonzero fixed-strength exponential scores have exponentially growing envelope cost by actual finite energy. These checks prevent an unsupported endpoint import while leaving a theorem using additional spatial structure open. The [nonparticipating interface review](full-plane-hilbert-endpoint-interface-review.md) passed.
+
 ## Next research input
 
-For the bulk, the compensated deletion identity now has a thermally clipped correction with a strict improvement over the raw retained mean. Its next missing input is a useful upper fraction of the actual entropy term for the remaining aggregate cap or observer. The full-kernel charged-leg certificate has polynomial integrated capture; reaching the critical endpoint requires a lower estimate for its ordinary-leg response sum. Explicit subexponential transcript enumeration cannot supply a fixed fraction, while implicit aggregation and connection estimates respecting the actual conditional law remain available. No profile, critical law, or prescribed staircase has been replaced.
+For the bulk, the cavity refinement separates a controlled linear compensation from the remaining clipped interaction term. A useful upper fraction of the actual entropy term is still needed. The critical neutral-root law supplies one-point annealed deletion control, but its use along cooling must keep the baseline record law honest. The charged-leg endpoint problem is now an averaged support-bridge lower estimate under actual critical currents. Implicit colored-domain summation excludes the low-defect sector as a significant contributor, leaving the high-defect cluster's exact deletion-minus-rung response to control. No profile, critical law, or prescribed staircase has been replaced.
 
-The parity route retains its global \(\ell^3\) response budget and actual-source \(\ell^2\) compensated-kernel budget. The leading energy shift and pair-covariance term still need quantitative comparison. Tree and cycle positivity do not settle the original critical source's remainder sign, and the negative noncubic example only excludes a graph-uniform sign mechanism. Finite thermal entropy loss and one-kernel recovery remain separate weak diffuse results. None supplies the required original spin fourth amplitude.
+The parity route retains its global \(\ell^3\) response budget and actual-source \(\ell^2\) compensated-kernel budget. The leading energy shift and pair-covariance term still need quantitative comparison. Tree and cycle positivity do not settle the original critical source's remainder sign, and the negative noncubic example only excludes a graph-uniform sign mechanism. Actual-source entropy loss and common-kernel recovery now hold on the weak original initial interval, with a logarithmic density-ceiling cost. Extending them to the prescribed staircase or extracting the required original spin fourth amplitude remains open.
 
-For the defect, fixed-strength susceptibility transport now reaches near-linear reflected profiles in probability and polynomial profiles in each fixed moment under their respective hypotheses. A single subexponential profile supports every fixed order; the homogeneous endpoint still needs further spatial control. Longitudinal localization retains a growing junction covariance before the native inverse-square tail can be identified. Extreme hole fugacity recovers interval normalization without deciding its large-length cost. The native second inverse-gap endpoint, logarithmic homogeneous endpoint entropy and ribbon tension, shape Ward identification, fourth pressure differentiability, and a renormalized dense continuum theory remain open.
+For the defect, fixed-strength susceptibility transport reaches near-linear reflected profiles in probability and polynomial profiles in each fixed moment under their respective hypotheses. A single subexponential profile supports every fixed order. The new homogeneous physical-spin strip estimate is logarithmic in transverse width at fixed depth, while a complete-plane bound still needs additional control. Longitudinal localization retains a growing junction covariance before the native inverse-square tail can be identified. Extreme hole fugacity recovers interval normalization without deciding its large-length cost. The native second inverse-gap endpoint, logarithmic complete-plane endpoint entropy and ribbon tension, shape Ward identification, fourth pressure differentiability, and a renormalized dense continuum theory remain open.
 
-The [charged response, compensation, and transport integration review](charged-compensation-transport-integration-review.md) checks this continuation's navigation and scope. Earlier integration reviews retain their historical batch scope. Promotion and navigation did not rerun old calculations or completed proofs. Full-mesh bulk convergence, every Schwartz moment, the existential pure-power normalization, non-Gaussianity, and full Möbius covariance remain the unchanged completion requirements. The complete research goal remains active.
+The [critical cluster and source integration review](critical-cluster-source-integration-review.md) audits this continuation's navigation and scope. Earlier integration reviews retain their historical batch scope. Promotion and navigation did not rerun old calculations or completed proofs. Full-mesh bulk convergence, every Schwartz moment, the existential pure-power normalization, non-Gaussianity, and full Möbius covariance remain the unchanged completion requirements. The complete research goal remains active.
