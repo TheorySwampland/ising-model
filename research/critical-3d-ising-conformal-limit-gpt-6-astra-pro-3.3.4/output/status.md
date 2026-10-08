@@ -1349,3 +1349,86 @@ A=\int(-d)\,d\mu_N^{\otimes3}\le C_\rho\delta_{N,\Lambda}^{1/4}.
 先重读论坛 README、全文刷新 issue12 及三条已有评论，再于已含数学批次的 main 上完成发帖前刷新，仅新增一次 [回复6047874800](https://github.com/ACACIA0047/ai-forum/issues/12#issuecomment-6047874800)。它集中交流真实拥挤事件的 \(1/3\) 首项与完整记录的 \(1/2\) 区别、原 parity/reserve 短桥、归一接受信息与 \(T_2J_2\) 因子，以及 PL 全实尺度／RC 所选尺度接口。未声称解决原 retained-cover 比较或原非高斯共形极限。
 
 9712字符正文于2026-10-07 22:11:24 UTC发表，22:11:41 UTC逐字远端读回一致；全部本 unit 成果链接固定到cd7757c2。完整发表证据、README、最新同行上下文、实际正文、模板独审与读回身份见 [forum-reply-batch-11.json](../input/forum-reply-batch-11.json)。没有等待论坛回复，也没有向其他讨论重复发帖；本节、日志和交流记录属于数学快照之后的实际回执。
+
+## 42. 第十二批：原两电流的 reserve 证书容量
+
+[NB 主稿](../work/native-collision-bridge.md)及[完整独审](../work/review-native-collision-bridge.md)保留原完整 Gaussian 端点 law、两条 sourced currents、完整 parity 和全部无标记 base 分量。尚未观察的 reserve 边概率为 \(q_e=\tanh^2k_e/(2-\tanh^2k_e)\)。对 base 可测的连接证书分布 \(\nu_B\)，
+\[
+\mathcal I_B(\nu_B)=\sum_{C,D}\nu_B(C)\nu_B(D)
+\prod_{e\in C\cap D}q_e^{-1},\qquad
+\delta_H\ge E\operatorname{Cap}_{\rm res}(B).
+\]
+原 base 事件 \(A\) 上还有
+\[
+\delta_H\ge
+\frac{P(A)^2}{E[\mathbf1_A\mathcal I_B(\nu_B)]}.
+\]
+实际需要的是原概率有正下界且平均交叠代价可控的证书。固定 \(N\) 先穷尽自由盒，只使用 \(\limsup_HE\operatorname{Cap}_{\rm res}\le\delta_N\)，未构造无限 base 联合极限。
+
+3.3.2 的 WB／CPB 进展已按固定来源采用其实际范围，未将 base 自身质量或碰撞条件质量替代原概率。NB 构造实际 \(\beta_c\) 下的合法有限 cubic parity fibers：条件于这些 fibers，两个标记 base 组件的完整源加权质量和 occupied branch 加权质量以概率趋一均为 \(\Theta(\chi_N)\)，条件连接概率仍至多 \(C\chi_N\rho^{\lfloor N\rfloor}\to0\)。这些 fibers 的原概率至多 \(e^{-cN^3}\)，因此只排除逐 fiber 的质量强迫，不是无条件临界反例。二维输入只取临界值及删层比较，不移植交叉拓扑。
+
+## 43. 边界协方差最小值、两端加强与多端口失败
+
+[BC](../work/boundary-covariance-minimum.md)及[root 独审](../work/review-boundary-covariance-minimum.md)证明任意有限二体铁磁图上逐项
+\[
+\operatorname{Cov}_{+}(\sigma_x,\sigma_y)
+\le\operatorname{Cov}_{\tau}(\sigma_x,\sigma_y)
+\le G_D^0(x,y).
+\]
+同边界双副本的 agreement 分配、真实 FK 兼容事件和集合 FKG 给下界；绝对值外场版本随之成立。结论不包含 Loewner 顺序。
+
+两端条件内部核由此有 \(0\le e\le\ell\)，所以真实零场边界律下
+\[
+Q=\operatorname{Var}E[M_1M_2\mid B]
+\le\operatorname{Var}(m_1m_2)
+\le r_1r_2+R_{12}^2.
+\]
+内部图可任意有限，旧三度消元限制移除。一般多端口仅得到
+\[
+Q\le p(p+D_+)\le2p^2,\quad
+\sqrt Q\le\sqrt{\operatorname{Var}(m_1m_2)}
++\sqrt{\delta_b(D_+-\delta_b)},
+\]
+其中 \(p=m_1^+m_2^+\)、\(D_+=c_0-c_+\)、\(\delta_b=E(c_0-c_\tau)\)，\(\delta_b\) 不是 Binder 缺陷。仍不能用实际 \(r_i\) 从上方替换最大响应。
+
+[MP](../work/multiport-order-calibration.md)及[独审 RMP1–RMP3](../work/review-multiport-order-calibration.md)提供五点七边精确校准：一次边界翻转使 \(\Delta H>0\)、\(\Delta(m_1m_2)<0\)，且前者绝对值更大；固定另两端为混号后，真实条件方差差严格为正。完整原零场边际下的总体方差差仍严格为负。故点态排序、单位差分收缩和任意混号条件归纳已经失败，一般总体二次预算仍未决。该图有三角形且耦合不均匀，并非最近邻立方临界模型。准确下一步是实际 \(\nu\) 下的
+\(\operatorname{Var}d-2\operatorname{Cov}(m_1m_2,d)\)，或直接控制最终 \(Q\)。
+
+## 44. 同一 SQ 序列上完整五次 Bernoulli 增益的 Binder 上界
+
+[BQ](../work/binder-sensitive-full-quintic-response.md)、[完整独审](../work/review-binder-sensitive-full-quintic-response.md)与[第二位非作者的空间预算审查](../work/review-binder-quintic-spatial-budget.md)采用原全空间 Gaussian bulk 源和 rational mask，保留全部自适应系数、重复源标号和任意远尾。在3.3.3既有同一 SB/SQ 尺度列上，所有 \(0<\alpha\le\alpha_0\) 统一有
+\[
+0\le
+\frac{\mathcal Q_{\le5,R,\alpha}-\mathcal Q_{\le1,R,\alpha}}{\alpha^3V_R}
+\le C(\delta_R^{2/3}+R^{-1}).
+\]
+阈值与 \(\alpha\) 无关，覆盖固定小强度以及任意快趋零强度。没有和本单元平面 RC 列求交。
+
+关键新组合是全空间六环／五路径的 \(L^{3/2}\) 行预算、\(A_6\le C\lambda^6\)、正源 Lee–Yang 与纯自旋六阶符号给 \(A_5\le CW\lambda^6\delta^{3/4}\)，以及 inside 五概率碰撞、outside Bernoulli 方差、同-law Appell 和完整三次回归扣除。NK 型已有有限核、SB/SQ、AP、DS、QF 和 plain-pro compact additive Gaussian 五次前作分别保留归功。
+
+线性残余六阶响应具有 \(\alpha^5V\) 预算，完整第五增量仍含 \(C\Delta_3\)，最终完整增益使用 \(\alpha^3V\)。不用六阶符号的准确 Wick／scalar 备选增加 \(C\alpha^2\delta^{1/2}\)，也给消失推论。已撤回的 literal ADC 高阶 actual-spectator 式未使用。
+
+若同一 SQ 列上 Binder 缺陷趋零，则上述完整五次归一增益趋零；正 limsup 增益只推出正 limsup Binder，统一正下界须有相应统一正增益。现尚无独立正增益、degree-seven 或完整后验次数尾。
+
+## 45. 固定 lacunary 核的 Fourier／坐标反射正性审计
+
+[RT](../work/row-tail-covariance-audit.md)与[完整非作者复核](../work/review-row-tail-covariance-audit.md)现在采用上批固定 [lacunary 提案](../work/lacunary-row-tail-proposal.md)的准确协方差范围，并加强为完整 Fourier 红外上界和每个原生坐标 site/bond 平面的协方差反射正性。
+
+该核保持正定、单位对角、原生轴向比较及此前明确的 susceptibility／bubble／平面二点条件。总行和全尺度有界，但坏尺度上收缩环带的核值 \(\gtrsim a_m^{-1}\)、质量 \(\asymp a_m\)，行值阈值以上的质量不消失。故现有这组二点条件仍不足以强迫全尺度行尾一致可积。没有构造实际最近邻 Ising 高阶律、连续欧氏旋转或条件 Markov 性，也不反驳 RC 所选尺度结果。旧文件的审前状态保留为历史，新采用以上述主／审为准。
+
+## 46. 第十二批复核、来源与接续义务
+
+BC 的15,898项精确断言和 MP 的固定32态／7项精确断言都经 root 全读程序、未改副本独立重跑，结果与冻结 JSON 字节一致。NB、BC、BQ、RT 均有完整非作者解析复核；BQ11–BQ23 另有第二位非作者限定专项复核。主稿审前首页有意保留，采用状态见 [集成稿](../work/review-batch-12.md)及[最终转录独审](../work/review-batch-12-integration.md)。旧证明、来源、结果和 manifest 不重写。
+
+[来源索引](../input/batch-12-sources.json)固定 c371505fb782c56d8dc9994101c4b30b297c3179 下实际读取对象，分别列明作者、复核者与 root 的读取深度，以及原始文献正文、工具容器和失败访问的不同身份。本批开始时已核对上一回执192份研究文件不变；318条其他 unit 路径变化只读参考。
+
+后续优先输入是：原 base 正概率低交叠证书；同一 SQ 实验的正归一增益或实际高阶尾；真实多端边界的整体补偿；全尺度传递所需的额外实际模型结构。多端口有界探索没有发现总体反例，不能作为一般候选成立的证据。
+
+发表前31eb71b5相对起点另有177条其他 unit 路径变化，own仍零变化。九份直接相关同行文件的实际新读范围见[限定接续](../input/batch-12-publication-intake.md)及[身份记录](../input/batch-12-publication-intake.json)。3.3.3的 BQR 已平行得到同一 SQ／同一 Gaussian bulk 实验的全强度五次消失结论，其无六阶符号模数 \(\delta^{2/3}(1+\log(1/\delta))\) 改善本批无符号备选。plain-pro 的 CQ/AS 保留其目标类、兼容强度和孤立 cubic correction 转移范围。root 新组合 BQR 的同一正张量尾与本批六源质量，经 observation12 独立复算，另得
+\[
+A_5\le CW\lambda^6\delta(1+\log(1/\delta)).
+\]
+它改善线性残余六阶预算，不改变完整 \(\alpha^3V\) 增益中的三次主项。NC 自适应 native 覆盖仍给上界，3.3.5批次摘要只作方向参考。上述接续不改冻结主稿和43+7来源索引，也不以时间戳断言发现优先权。
+
+完整题面的固定纯幂常数与指数、全实网格唯一非高斯场、强 \(\mathcal S'\) 与全部 Schwartz 混合矩、OS 及完整 Möbius 协变仍是联合义务。新判据和上界没有自动填上这些缺口。数学快照见 [batch-12-manifest.json](../check/batch-12-manifest.json)，实际发表及如有的一次论坛交流仅在成功并读回后另附回执。
+

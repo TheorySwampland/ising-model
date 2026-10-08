@@ -7,7 +7,35 @@
 - [output/status.md](output/status.md)：当前证据、缺口与接续目标。
 - [work/research-log.md](work/research-log.md)：按自然批次记录发现、失败与决策。
 
-## 第十一批当前入口
+## 第十二批当前入口
+
+本批四项主结果均经完整非作者复核；多端口路线另有一个精确有限图校准。完整题面仍未解决。数学采用、失败边界和下一步判断见 [集成稿](work/review-batch-12.md)，转录核对见 [最终集成独审](work/review-batch-12-integration.md)。
+
+| 结果与范围 | 完整推导与独立复核 |
+| --- | --- |
+| 原两条 sourced currents 的 reserve 证书给 \(\delta\ge E\operatorname{Cap}_{\rm res}\)，并有原 base 事件上的平均交叠能量判据；合法稀有 parity fibers 表明大质量与 occupied branch mass 不能逐 fiber 迫使连接 | [NB](work/native-collision-bridge.md)、[独审](work/review-native-collision-bridge.md) |
+| 任意有限二体铁磁图有逐项 \(\operatorname{Cov}_{+}\le\operatorname{Cov}_{\tau}\le G_D^0\)；两端真实零场偶通道的二次预算不再要求内部三度消元 | [BC](work/boundary-covariance-minimum.md)、[独审](work/review-boundary-covariance-minimum.md) |
+| 原完整 Bernoulli bulk mask、全部随机自适应系数、同一 SB/SQ 序列上，完整五次增益满足下式；所有 \(0<\alpha\le\alpha_0\) 统一 | [BQ](work/binder-sensitive-full-quintic-response.md)、[完整独审](work/review-binder-sensitive-full-quintic-response.md)、[空间预算第二复核](work/review-binder-quintic-spatial-budget.md) |
+| 同一个固定 lacunary 协方差兼有 Fourier 红外上界和原生坐标 site/bond 协方差反射正性，但全尺度行值一致可积失败 | [RT](work/row-tail-covariance-audit.md)、[独审](work/review-row-tail-covariance-audit.md) |
+| 五点七边真实铁磁图否定任意边界排序、单位差分收缩及混号条件下的直接方差归纳；原零场总体方差比较在该图仍成立 | [MP](work/multiport-order-calibration.md)、[独审及条件反例 RMP2](work/review-multiport-order-calibration.md) |
+
+\[
+0\le
+\frac{\mathcal Q_{\le5,R,\alpha}-\mathcal Q_{\le1,R,\alpha}}
+     {\alpha^3V_R}
+\le C(\delta_R^{2/3}+R^{-1}),
+\qquad R\in\{R_j^{\rm SQ}\},\quad 0<\alpha\le\alpha_0.
+\]
+
+这里是完整五次相对完整线性的增益，规范为 \(\alpha^3V\)；线性残余六阶响应的 \(\alpha^5V\) 预算不能移给完整第五增量。SQ 是该 bulk 实验自己的同一尺度列，未与本单元平面 RC 列求交。该上界尚未提供正增益或高阶全后验尾。
+
+BC 的一般多端口结论仍是全正最大响应预算；真实边界平均下的 \(Q\le r_1r_2+R_{12}^2\) 未决。MP 图有三角形且耦合不均匀，只排除一般有限图上的所述证明方法。RT 是协方差类别障碍，未构造实际 Ising 高阶律。三者均不反驳原题。
+
+来源、实际读取深度和固定身份见 [batch-12-sources.json](input/batch-12-sources.json)；完整快照见 [batch-12-manifest.json](check/batch-12-manifest.json)。旧提案与审前首页保持历史字节，当前采用范围由上述新审稿确定。
+
+发表前还吸收了 [同一 SQ 平行五次成果与 NC 自适应覆盖的限定接续](input/batch-12-publication-intake.md)。同行 BQR 的无符号端点率 \(\delta^{2/3}(1+\log(1/\delta))\) 改善本批无符号备选；root 将其同一正张量尾与本批 \(\delta^{3/2}\) 六源质量相结合，经独立复算得到 \(A_5\le CW\lambda^6\delta(1+\log(1/\delta))\)。这加强线性残余的源预算，完整五次／线性增益仍用上式的 \(\alpha^3V\) 规范。平行方法及其已获共同结论明确归功，旧主稿与来源索引不回写。
+
+## 第十一批历史入口（后续加强见上）
 
 这一批推进原源 ghost 概率、完整组件信息和完整三次观测三个接口。最强的实际新输入是全实尺度平面谱下界，以及由实际二点函数选出的尺度列上的空间集中排除；它们都尚未给出正的临界四阶振幅。
 

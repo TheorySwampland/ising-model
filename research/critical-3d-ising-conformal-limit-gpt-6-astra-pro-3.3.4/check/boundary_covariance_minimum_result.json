@@ -1,0 +1,85 @@
+{
+  "allocation_cases": [
+    {
+      "allocations": 8,
+      "boundary": [
+        3,
+        4
+      ],
+      "boundary_signs": 4,
+      "edges": 7,
+      "name": "boundary_edge_cycle",
+      "vertices": 5
+    },
+    {
+      "allocations": 8,
+      "boundary": [
+        3,
+        4,
+        5
+      ],
+      "boundary_signs": 8,
+      "edges": 9,
+      "name": "three_boundary_with_edges",
+      "vertices": 6
+    },
+    {
+      "allocations": 8,
+      "boundary": [
+        3,
+        4
+      ],
+      "boundary_signs": 4,
+      "edges": 3,
+      "name": "disconnected_and_zero_coupling",
+      "vertices": 5
+    },
+    {
+      "allocations": 32,
+      "boundary": [
+        5,
+        6
+      ],
+      "boundary_signs": 4,
+      "edges": 21,
+      "name": "complete_seven_no_three_degree_elimination",
+      "vertices": 7
+    }
+  ],
+  "arithmetic": "fractions.Fraction throughout; r=e^(2J), fields q=e^(2h)",
+  "counts": {
+    "absolute_field_covariance_comparison": 3448,
+    "allocation_lattice_condition": 1216,
+    "allocation_ratio_covariance_nonnegative": 244,
+    "compatibility_ratio_decreases": 512,
+    "disagreement_covariance_identity": 244,
+    "disagreement_observable_decreases": 9728,
+    "fk_real_edge_compatibility_identity": 128,
+    "pinned_covariance_minimum": 244,
+    "replica_allocation_identity": 128,
+    "two_port_conditional_covariance_order": 3,
+    "two_port_full_quadratic_comparison": 3
+  },
+  "scope": "Exact finite calibrations; no critical amplitude test and no claim that finite verification proves the universal theorem.",
+  "script_sha256": "cb285272688dd3b783da77a6ef0c1d8b05de1f652fb183568ac9d93d4c20c7f6",
+  "status": "PASS",
+  "three_degree_exclusion": "In the complete seven graph, after retaining query sites 0,1 and boundary 5,6, every other site has degree six. No first elimination of degree at most three is available.",
+  "total_assertions": 15898,
+  "two_port_cases": [
+    {
+      "Q": "651127046145024294873685573257333133171589382144/70057839198132557379081413622523594971226643568475",
+      "variance_m1m2": "566669197550406802055295500349959900759117655079287063412343354159771210554207475504209526784/16753067229100120555742577667506464971362380283953540087790491987197165925408120650569724539475",
+      "wick_bound": "256191381995316537976498820941692633239656892668216129846232432973174914/1083366830769615363905771568506180062597053970581451488169758507510441025"
+    },
+    {
+      "Q": "43308612103184957161027047835751454666686612897792/37089444281364295083043101329571314984767046595075",
+      "variance_m1m2": "649482275656331221918800824294202662478904040272392814997626002102432606442569057648050176/140210109331681576279103451008498649991083453731306984663045361996463068331589515650095475",
+      "wick_bound": "104162170873867619315566573403113667092565888675884325073834963197944478/3134137408205251776005125077645651097194948805925124845235559809576975"
+    },
+    {
+      "Q": "10418032738320388717978969172117330130745430114304/70057839198132557379081413622523594971226643568475",
+      "variance_m1m2": "43242908669324724041844942838390824559087165403949401893915490957128458098071103015163333771264/16753067229100120555742577667506464971362380283953540087790491987197165925408120650569724539475",
+      "wick_bound": "19940312369295278202992332731426542890886329485116883590825932928021557538/1083366830769615363905771568506180062597053970581451488169758507510441025"
+    }
+  ]
+}

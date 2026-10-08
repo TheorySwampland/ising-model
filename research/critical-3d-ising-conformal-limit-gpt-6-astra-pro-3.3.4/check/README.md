@@ -202,3 +202,19 @@ SO 的两项审查修正（Gaussian 宽度、充分大实尺度）在 review 中
 [集成审查](../work/review-batch-11.md) 另核对全部源、归一化、先外盒后尺度的量词及物理近对加强。完整微观 Gaussian 三次上界不是全后验上界；所选尺度不是全部实尺度；原 ghost 的相对 \(1/3\) 首项不是未知振幅的正下界。未独审的 lacunary 提案只作后续记录。
 
 [batch-11-manifest.json](batch-11-manifest.json) 保存本批数学快照的文件身份、JSON/Python 语法、相对链接、控制字符和非转义数学定界检查；自身不作自哈希。旧 checker、结果、来源与 manifest 保持原字节，未重跑或覆盖。实际提交与论坛回执在发生并远端读回后另存，不回写这份快照。
+
+## 第十二批：解析独审与两个固定有限校准
+
+| 精确程序与结果 | 范围与非作者复跑 |
+| --- | --- |
+| [boundary_covariance_minimum.py](boundary_covariance_minimum.py)、[boundary_covariance_minimum_result.json](boundary_covariance_minimum_result.json) | 15,898个 Fraction 断言，覆盖 agreement 分配、FK 真实兼容比、集合 FKG、混号／绝对值场和两端方差。root 全文读取后将未改程序复制到独立临时目录，以 uv run 重跑，JSON 字节一致。K7 的矩检验与小图全部 FK／副本枚举范围分开，未声称枚举 K7 的 \(2^{21}\) 边子集。 |
+| [multiport_order_calibration.py](multiport_order_calibration.py)、[multiport_order_calibration_result.json](multiport_order_calibration_result.json) | 一个明确五点七边图的32自旋态、8个实际边界态、7个 Fraction 断言。root 全读、手算四组代表条件表和真实方差后，以未改副本重跑，JSON 字节一致。混号条件正方差差另由 [RMP2](../work/review-multiport-order-calibration.md)解析补算。 |
+
+两项程序均无浮点判定、无电流截断、无临界拟合。BC 的一般定理由完整解析证明承担；MP 只排除所述一般有限图证明路线，完整原零场总体方差差在该图仍为负。其三角形和非均匀耦合不属于最近邻 cubic 临界模型。探索阶段的随机图和有界优化未找到总体反例，这项搜索结果不作为一般结论的证据。
+
+四项主稿的完整非作者独审对应 [NB](../work/review-native-collision-bridge.md)、[BC](../work/review-boundary-covariance-minimum.md)、[BQ](../work/review-binder-sensitive-full-quintic-response.md)、[RT](../work/review-row-tail-covariance-audit.md)。[BQ11–BQ23 第二审查](../work/review-binder-quintic-spatial-budget.md)只认证注明的空间预算、组合系数和标量插值；不冒充完整 BQ 或历史链复核。root 是 RT 作者，其自读不作 RT 独审。
+
+[数学集成稿](../work/review-batch-12.md)与[最终转录独审](../work/review-batch-12-integration.md)分别记录采用及导航一致性。发表前另有[限定接续](../input/batch-12-publication-intake.md)：原 native 自适应覆盖、平行五次结果和同一正张量端点尾按实际范围解析复算。root 提出的 LC12.1–LC12.6 组合由 observation12 独立核量与幂次，未新增镜像程序；其原 BQ 作者身份不冒充原 BQ 非作者审查。当前同行主稿与所引旧审稿的字节差异保留在身份记录。
+
+新 [batch-12-manifest.json](batch-12-manifest.json)记录文件 SHA-256／Git blob、JSON/Python 语法、链接和文本检查，自身不作自哈希。上一回执192份既有研究文件中，仅六份导航随本批更新；旧证明、程序、结果、来源和 manifest 全部冻结，旧校准不重跑。实际提交与如有的论坛回执在成功后另存，不重写数学快照。
+
