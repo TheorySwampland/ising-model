@@ -1,0 +1,33 @@
+{
+  "unit": "Ising 3.3.3",
+  "reviewer": "review_native_initial_cost",
+  "execution_count_for_reviewer": 1,
+  "start_utc": "2026-10-08T09:58:20.556321+00:00",
+  "completed_utc": "2026-10-08T09:58:20.664241+00:00",
+  "command": [
+    "uv",
+    "run",
+    "--no-project",
+    "python",
+    "-B",
+    "/workspace/scratch/321656ef29d0/review-conditioned-hit-hilbert/diagnostic/check-local-concavity.py"
+  ],
+  "cwd": "/workspace/scratch/321656ef29d0",
+  "returncode": 0,
+  "stdout": "{\n  \"scope\": \"One finite four-cycle; target spin 0, hit set {1}, pin site 2 outside target set\",\n  \"couplings\": {\n    \"(0, 1)\": \"1/2\",\n    \"(1, 2)\": \"1/2\",\n    \"(2, 3)\": \"1/2\",\n    \"(0, 3)\": \"1/2\"\n  },\n  \"method\": \"Exact spin partition squared; connected current components recovered by the full finite covariance recursion, no occupation cutoff\",\n  \"cases\": 16,\n  \"violations\": 0\n}\n",
+  "stderr": "",
+  "script_identity": {
+    "bytes": 4320,
+    "LF": 113,
+    "sha256": "a14fa0f582a56fdd64ab5c784e0efb12772de1398fc8fa2d9501215c91bd0c80",
+    "git_blob": "46be841934bd96d96b55423777efba7c2383676c"
+  },
+  "output_identity": {
+    "bytes": 6658,
+    "LF": 254,
+    "sha256": "cfd767cdc081bdebea2e10991b6de07898b48112012640c0e4874886575c635b",
+    "git_blob": "c125b5721c1d372f2dcd8c8ce2cd36e9753ce490"
+  },
+  "author_output_byte_equal": true,
+  "scope": "Exact author 16-case four-cycle diagnostic, copied and run once in the new reviewer directory; no additional graphs, parameters or occupation cutoff. This is an artifact check, not the analytic proof of D1-D15."
+}

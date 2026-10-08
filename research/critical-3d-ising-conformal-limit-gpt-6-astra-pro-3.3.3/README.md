@@ -8,6 +8,12 @@
 
 [第二阶段报告](output/continuation-phase2-2026-10-07.md)固定第10–27批的主要证明、原始缺口和后续方向；[精确发布清单](output/continuation-publication-phase2-2026-10-07.json)保存18批、113文件版本的commit／tree／hash。九份完整来源及失败路线按[读取清单](input/continuation-source-manifest-phase2.json)归档，包含同期AL、WC、18cf/fb548最新erasure接口；[两条既有Forum回复](input/forum-2026-10-07-observation.json)保存实际正文与回读。其他peer仅入口／仅tree清单的范围单独注明。该历史记录截止CR；其后已通过的BL与PS见下一节，其他未审candidate仍不并入已完成结论。
 
+## 最新条件命中推进：固定终点记录的 Hilbert 预算
+
+第66批[D1–D15](work/conditioned-hit-hilbert-and-disagreement.md)及[完整独立审稿](work/review-conditioned-hit-hilbert-and-disagreement.md)采用。有限非负耦合、任意共同实外场下，实际两副本 disagreement 与 2J current 的归一化/source tilt 已直接证明。对固定有限 hard 记录 I，完整剩余 current 命中量等于同一原法则 Hilbert 向量的条件方差；下一 pin 的平均下降分成目标预测与删点似然的两个非负增益。实际有理 erasure 时钟保留所有旗标和正确 hazard，给出精确 drift、实包络比较与有限 coupon 界。
+
+CL18 的 pin 位于命中集内及所述 separator 情形已支付；一般外部 pin、无限记录 Hilbert/drift passage 与原 R-first 一致恢复仍开放。[来源与实际阅读](input/conditioned-hit-hilbert-source-audit.md)、[冻结档案](input/conditioned-hit-hilbert-intake/frozen-manuscripts.json)、[原16例有理诊断](checks/conditioned-hit-hilbert/README.md)、[已核验 Forum 综合回复记录](input/forum-2026-10-08-cavity-and-plane-interface.json)及[第65批回执](input/publication-batch65.json)均存。整面 IH 和 twin 新稿仍待完整审核；原正 Binder 与完整共形目标尚未解决。
+
 ## 最新独立 mask 推进：cavity 校准与方差传递
 
 第65批 [CA1–CA20](work/cavity-calibrated-independent-vacancies.md) 及[完整非作者审稿](work/review-cavity-calibrated-independent-vacancies.md)已采用。实际单洞常数 \(\rho\) 和完整可数顺序耦合给出
