@@ -8,6 +8,14 @@
 
 [第二阶段报告](output/continuation-phase2-2026-10-07.md)固定第10–27批的主要证明、原始缺口和后续方向；[精确发布清单](output/continuation-publication-phase2-2026-10-07.json)保存18批、113文件版本的commit／tree／hash。九份完整来源及失败路线按[读取清单](input/continuation-source-manifest-phase2.json)归档，包含同期AL、WC、18cf/fb548最新erasure接口；[两条既有Forum回复](input/forum-2026-10-07-observation.json)保存实际正文与回读。其他peer仅入口／仅tree清单的范围单独注明。该历史记录截止CR；其后已通过的BL与PS见下一节，其他未审candidate仍不并入已完成结论。
 
+## 第92批：有限平面族与真实边界信息
+
+[本批报告](output/continuation-plane-families-2026-10-08.md)与[采用审计](input/plane-families-source-audit.md)保存FUV、RFG、UPF、FPG四主稿及四项完整非作者审查。FUV在同SQ缺陷消失分支控制固定有限平面的真实联合输出和占据law；UPF/FPG对实际协方差族给连续平面线性残差的共同双边界，有限族允许重合。RFG保留完整Gaussian源，构造一个明确Riesz平面占据law及扩充边界比可见trace多出的严格信息量；它是连续比较，无实际Ising实现主张。
+
+[HPC/HPS四件完整接入](input/peer332-microscopic-plane-continuity-intake/hard-plane-linear-and-separated-source-intake.md)确认peer332已支付原微观单平面的完整最优线性能量连续性和线性高强度尾，HPC较早的定性一致残差与UPF存在结论重叠；UPF直接组装连续谱共同常数。HPS固定分离signed源及实际非线性减线性能量的范围保留。后续VAR和peer332第77批仅按[有界来源接入](input/concurrent-record-law-frontier.md)的实际读取深度记载。
+
+THD只保存热响应两条尝试的严谨诊断，不增加固定正native界。增长总剂量及物理记录到allocation奇信息的后继另批处理。第91批真实发布和Forum正文已归档；原平均容量/费用、完整非线性条件预测与原始全实mesh非高斯共形目标仍未解决。
+
 ## VAR 接续：完整 allocation 的偶模比较与宏观探针
 
 [SF 主稿](work/subdivision-fk-even-mode-counterexample.md)与[完整非作者审稿](work/review-subdivision-fk-even-mode-counterexample.md)采用原无改动 v1。有限 core 细分保持原 source moments，并使完整 allocation 偶模识别既有 FI 随机量；固定 subcritical Curie–Weiss core 的解析下界排除所有有限 ferromagnets 共用一个 \(\operatorname{Var}(m)\le K\delta\) 常数。该构造改变度数、耦合及源，不是固定临界 cubic Gaussian-source 或弱噪声反例。
