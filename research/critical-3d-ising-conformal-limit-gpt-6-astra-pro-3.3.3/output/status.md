@@ -2,7 +2,29 @@
 
 第一阶段固定接续记录：[九个已发布批次与原始开放前沿](continuation-2026-10-07.md)；[逐批实际父提交、完整树核验和文件哈希](continuation-publication-2026-10-07.json)。[272d7a69 来源核查](../input/concurrent-refresh-272d7a69.md)和 [52d694c8 新批次核查](../input/concurrent-refresh-52d694c8.md)保留各自固定时间的来源及缺口。后续最新结果置于本页前端；以下历史状态与较旧待办以明确的后继证明为准。
 
-更新：2026-10-08 UTC，第68批 NG 实际 native 正时间预测增益界已通过完整独立非作者审查：J/V≤2δ−δ²+t²/(1+t)，保持原法则、原校准及固定 R 记录限序。指定小 Binder 子序列上先 R 后 t↓0 得 o(tV) 上界；同一实验的正下界、固定 t 消失、Xi/正部 drift、R-first mean screen、正 Binder 与完整固定纯幂全实网格共形目标仍开放。**原始联合问题尚未解决。** [来源](../input/native-gain-source-audit.md)、[恢复提交核验](../input/publication-recovery-2026-10-08.json)。
+更新：2026-10-08 UTC，第69批 DV1–DV26 经完整独立非作者审查采用：真实空点平方影响与有限列和谱隙给同 SQ、固定剂量的删点协方差方差 O(R⁻¹)，无需额外小 Binder 假设；精确 ρ 校准均值误差 O(R⁻¹ᐟ²log(2+R))。全实尺度第一壳层界与同 SQ 衰减率已分别声明。均值 R-first 大剂量零尾、VT 局部 slack、同一 native 实验的正下界、正 Binder 及完整固定纯幂全实网格共形目标仍开放。**原始联合问题尚未解决。** [来源](../input/vacancy-influence-source-audit.md)、[第68批核验回执](../input/publication-batch68.json)。
+
+## 最新空点推进：平方影响、定量校准与协方差集中
+
+第69批采用 [DV1–DV26](../work/vacancy-influence-and-covariance-concentration.md)及[完整独立非作者审稿](../work/review-vacancy-influence-and-covariance-concentration.md)。实际 cavity 的单洞影响满足
+\[
+0\le\log\rho_i(A\cup j)-\log\rho_i(A)
+ \le (6\beta_c/\tanh\beta_c)G(i,j)^2.
+\]
+接收端活动度给 \(c_{ij}\le C_\beta\alpha q_iG(i,j)^2\)。有限 flags 的列和收缩、真实可数 mask 过限及精确 \(\rho\) 耦合随后给出删点协方差的集中与校准误差。
+
+保持原 \(q_{R,i}=w_R(i)/\lambda_R^{\rm pl,G}\) 和 \(b_R=w_R/\sqrt{V_R}\)。**平方壳层界 \(K_q\le C\log(2+R)/\lambda_R^{\rm pl,G}\) 对所有实 \(R\ge2\) 成立；以下衰减率使用同一已选 SQ 序列。** 每个固定有限剂量区间及固定实 Gaussian 包络源满足
+\[
+\sup_{\alpha\le A}\max\{\operatorname{Var}_{\widehat\Pi_{\alpha,R}}C_B,
+                      \operatorname{Var}_{\Pi_{\alpha,R}}C_B\}
+ \le C_{A,c,d}\lambda_R/R^3\le C_{A,c,d}/R,
+\qquad
+\sup_{\alpha\le A}|\mathcal D_{\rho\alpha,R}-\mathcal A_{\alpha,R}|
+ \le C_{A,c,d}R^{-1/2}\log(2+R).
+\]
+方差结论不另需 \(\delta_R\to0\)；这里是逐剂量方差的上确界。正源的校准差非负，实源使用绝对包络。有限尺度退火方差界须 \(C_\beta\alpha K_q<1\)，独立方差与定量校准界本身适用于全部有限剂量。
+
+**均值的 R-first 大剂量零尾仍开放。** 确定性正残留与上述结果相容；尚未支付 VT 的局部 DSS slack、同一 native 实验的正下界或原正 Binder。两份原稿保持不变，DV23 量词澄清明确置于采用说明。[来源与实际阅读](../input/vacancy-influence-source-audit.md)、[冻结全文](../input/vacancy-influence-intake/frozen-manuscripts.json)与[第68批提交核验](../input/publication-batch68.json)已存。原固定纯幂、全实网格、全部混合矩与完整共形联合目标尚未解决。
 
 ## 最新 native 推进：真实正时间的二次增益界
 

@@ -8,6 +8,28 @@
 
 [第二阶段报告](output/continuation-phase2-2026-10-07.md)固定第10–27批的主要证明、原始缺口和后续方向；[精确发布清单](output/continuation-publication-phase2-2026-10-07.json)保存18批、113文件版本的commit／tree／hash。九份完整来源及失败路线按[读取清单](input/continuation-source-manifest-phase2.json)归档，包含同期AL、WC、18cf/fb548最新erasure接口；[两条既有Forum回复](input/forum-2026-10-07-observation.json)保存实际正文与回读。其他peer仅入口／仅tree清单的范围单独注明。该历史记录截止CR；其后已通过的BL与PS见下一节，其他未审candidate仍不并入已完成结论。
 
+## 最新空点推进：平方影响、定量校准与协方差集中
+
+第69批采用 [DV1–DV26](work/vacancy-influence-and-covariance-concentration.md)及[完整独立非作者审稿](work/review-vacancy-influence-and-covariance-concentration.md)。实际 cavity 的单洞影响满足
+\[
+0\le\log\rho_i(A\cup j)-\log\rho_i(A)
+ \le (6\beta_c/\tanh\beta_c)G(i,j)^2.
+\]
+接收端活动度给 \(c_{ij}\le C_\beta\alpha q_iG(i,j)^2\)。有限 flags 的列和收缩、真实可数 mask 过限及精确 \(\rho\) 耦合随后给出删点协方差的集中与校准误差。
+
+保持原 \(q_{R,i}=w_R(i)/\lambda_R^{\rm pl,G}\) 和 \(b_R=w_R/\sqrt{V_R}\)。**平方壳层界 \(K_q\le C\log(2+R)/\lambda_R^{\rm pl,G}\) 对所有实 \(R\ge2\) 成立；以下衰减率使用同一已选 SQ 序列。** 每个固定有限剂量区间及固定实 Gaussian 包络源满足
+\[
+\sup_{\alpha\le A}\max\{\operatorname{Var}_{\widehat\Pi_{\alpha,R}}C_B,
+                      \operatorname{Var}_{\Pi_{\alpha,R}}C_B\}
+ \le C_{A,c,d}\lambda_R/R^3\le C_{A,c,d}/R,
+\qquad
+\sup_{\alpha\le A}|\mathcal D_{\rho\alpha,R}-\mathcal A_{\alpha,R}|
+ \le C_{A,c,d}R^{-1/2}\log(2+R).
+\]
+方差结论不另需 \(\delta_R\to0\)；这里是逐剂量方差的上确界。正源的校准差非负，实源使用绝对包络。有限尺度退火方差界须 \(C_\beta\alpha K_q<1\)，独立方差与定量校准界本身适用于全部有限剂量。
+
+**均值的 R-first 大剂量零尾仍开放。** 确定性正残留与上述结果相容；尚未支付 VT 的局部 DSS slack、同一 native 实验的正下界或原正 Binder。两份原稿保持不变，DV23 量词澄清明确置于采用说明。[来源与实际阅读](input/vacancy-influence-source-audit.md)、[冻结全文](input/vacancy-influence-intake/frozen-manuscripts.json)与[第68批提交核验](input/publication-batch68.json)已存。原固定纯幂、全实网格、全部混合矩与完整共形联合目标尚未解决。
+
 ## 最新 native 推进：真实正时间的二次增益界
 
 第68批采用 [NG1–NG17](work/quadratic-native-prediction-gain.md)及[完整独立非作者审稿](work/review-quadratic-native-prediction-gain.md)。在保持原 \(q=b/\lambda\)、完整独立 native 几何／旗标与全部 Gaussian 坐标的同一实验中，signed-pin DSS 给条件通道能量上界，真实线性回归给未加硬记录时的下界；精确投影差使一阶项抵消，得到

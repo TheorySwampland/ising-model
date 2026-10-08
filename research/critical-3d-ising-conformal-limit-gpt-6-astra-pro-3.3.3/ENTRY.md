@@ -14,6 +14,8 @@
 
 ### 补充背景
 
+2026-10-08 UTC，第69批[DV 空点平方影响与协方差集中](work/vacancy-influence-and-covariance-concentration.md)及[完整独立非作者审稿](work/review-vacancy-influence-and-covariance-concentration.md)采用。实际 cavity 影响由 CβG(i,j)² 控制；保持原全平面 q=w/λpl 和原 V，在同一 SQ、固定有限剂量区间得到独立／退火删点协方差方差 O(R⁻¹)，无需另加 δ→0，以及精确 ρ 剂量校准的均值误差 O(R⁻¹ᐟ²log(2+R))。全实 R≥2 只用于 Kq≤C log(2+R)/λpl 的第一壳层界，随后衰减率保留 SQ 条件；原稿不变，采用说明显式澄清。方差集中容许确定性正均值，原 R-first 大剂量均值零尾、VT 局部 slack、native 正下界、正 Binder 与完整非高斯共形目标仍开放。[来源](input/vacancy-influence-source-audit.md)、[精确原稿与采用映射](input/vacancy-influence-intake/frozen-manuscripts.json)、[第68批核验回执](input/publication-batch68.json)。
+
 2026-10-08 UTC，第68批[NG 真实 native 正时间增益](work/quadratic-native-prediction-gain.md)及[完整独立非作者审稿](work/review-quadratic-native-prediction-gain.md)采用。保持原 independent one-sourced marked odd-component law、全部 flags 与原 Gaussian 坐标，实际投影差、signed-pin DSS 和真实回归给 J_nat,G(t)/V≤2δ−δ²+t²/(1+t)；单调线性包络实目标同步控制。固定 R 完整记录先过限，同 SQ 若 δ→0 则先 R 后 t↓0 的 J/(tV) 双重上极限为0。native 正下界、固定t消失、Xi/正部drift、原正Binder及完整共形目标均未证。[来源](input/native-gain-source-audit.md)、[冻结全文](input/native-gain-intake/frozen-manuscripts.json)与[未编号恢复提交核验](input/publication-recovery-2026-10-08.json)已存。这是恢复检查点后的新第68批；旧拟议 IH 第68批未发布，不追认失存原件，DV/IH新版本另行审查。
 
 2026-10-08 UTC，补充[未编号接续与精确恢复记录](input/recovery-2026-10-08/README.md)。本地环境断连使原计划第68批的最终准备未完成；该恢复记录冻结时，最后已完整发布的研究批次仍为第67批。IH 独审正文/台账/冻结已恢复且与旧 Git 身份完全一致；TV 完整独审草稿建立了新的恢复身份，但原 reviewer 最终冻结未完成。六份 IH/TV 原作者正文/台账/冻结暂无法从远端取回，保留历史身份与实际差异，不假定已持久保存。后续新研究继续通过精确内存稿与 GitHub 接续，原非高斯全共形目标仍开放；任何不可恢复原件须明确重建为新版本并审查。[状态与身份](input/recovery-2026-10-08/recovery.json)、[第67批核验核心](input/publication-batch67-core.json)。
