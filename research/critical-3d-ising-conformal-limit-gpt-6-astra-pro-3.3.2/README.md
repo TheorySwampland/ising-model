@@ -2,7 +2,87 @@
 
 This is an independent research unit for the [complete fixed-lattice target](input/problem.md), initialized on 2026-10-06. The original problem remains unresolved.
 
-## Latest research batch: partition signs and the actual vacuum average
+## Latest research batch: total-odd occupation in the actual critical self-source law
+
+Batch 35 returns to the prescribed infinite critical free nearest-neighbor Ising model on Z^3. The [SO proof](work/self-source-total-odd-occupation.md) and [complete non-author review](work/review-self-source-total-odd-occupation.md) adapt a peer even-component argument to four original physical marks sampled from the same compact nonnegative profile. This adaptation retains all coincidences and the original endpoint law.
+
+Fix f in C_c^infinity, f>=0, f nonzero, and f_R(x)=f(x/R). Write V_R=E X_R^2, D_R=-kappa_4(X_R), and chi_R=sum_{|x|_infinity<=R}G(x). The original experiment Q_R weights ordered marks by f_R(a)f_R(b)f_R(c)f_R(d)G(a,b)G(c,d)/V_R^2 and draws the two independent sourced currents. Its event E_4 joins all four physical locations in the full positive-union component K:
+\[
+ Q_R(E_4)=\delta_R=\frac{D_R}{2V_R^2},\qquad
+ \widehat Q_R=Q_R(\,\cdot\mid E_4).
+\]
+Odd edges below mean the odd parity of the total current k=n_1+n_2. Let B_K be their incident vertices inside K, and set O_f(K)=sum_{x in B_K}f_R(x).
+
+Choose fixed z_0,r,m with f>=m>0 on z_0+[-4r,4r]^3. Let Omega_R be the lattice points in Rz_0+[-rR,rR]^3, let L_R=ceil(10000 log R), and enlarge Omega_R by lattice distance L_R to U_R. At every sufficiently large real R:
+\[
+ \widehat Q_R(\mathcal G_R^c)\le C_f R^{-8},\qquad
+ |K\cap\Omega_R|
+ \le L_R\bigl(|B_K\cap U_R|+\mathbf1_{\{B_K=\varnothing\}}\bigr)
+ \quad\hbox{on }\mathcal G_R.
+\]
+Here G_R requires only the even-only components meeting K intersect Omega_R to have at most L_R vertices. Components elsewhere need no size bound. Consequently
+\[
+ c_f\frac{\chi_R}{\log R}
+ \le E_{\widehat Q_R}|B_K\cap U_R|
+ \le C_f\chi_R,\qquad
+ c_f\frac{\chi_R}{\log R}
+ \le E_{\widehat Q_R}O_f(K)
+ \le C_f\chi_R.
+\]
+The lower count also holds in the fixed outer positive-core window Rz_0+[-2rR,2rR]^3. Together with the retained ordinary bubble estimate, the lower bound gives an odd-count/bubble mean ratio diverging at least as sqrt(chi_R)/log R. It does not give an energy or intersection estimate.
+
+The finite proof compares the original joined law with an auxiliary current pair carrying the symmetric difference of all four marks and the empty boundary. Copy-color counting makes their complete total-current laws identical after joining, including repeated marks. Their two normalizers are kept distinct. The elementary D_H>=2 sum f_R^4 and E X_R^4<=W_R^4 give only the polynomial auxiliary joining cost C_f R^9.
+
+Conditional on total odd parity, the extra even occupied edges have their exact q=2 random-cluster weight. The peer analytic critical-coupling bound gives a domination by independent Bernoulli(3/16) on the original lattice edges. A branching exploration yields an exponential tail. Union over only O(R^3) inner-window vertices, followed by the joining cost, yields the R^-8 bound. Multiplication by the deterministic window volume also proves that the discarded expected local mass is O(R^-5); a high-probability statement alone would not supply that step.
+
+At fixed R and each marked tuple, bounded finite-source parity transport from two vacuum currents gives finite complete components almost surely. A record including 0, positive even and odd counts on internal edges, with zero crossing counts, has countably many finite-cylinder atoms. Their masses sum to one, giving complete-record total variation. Only after passing the finite endpoint mixture and conditioning at fixed positive delta_R does the proof vary R. The retained conditional component mean lower bound and the actual non-strict chi_R>=c R^(4/3) then absorb the empty-odd correction.
+
+Returning to Q_R retains delta_R:
+\[
+ E_{Q_R}[\mathbf1_{E_4}O_f(K)]
+ \ge c_f\,\delta_R\,\frac{\chi_R}{\log R}.
+\]
+The theorem concerns total-current odd occupation, which can include vacuum odd components joined to K. It supplies no identification with a native first-current support, positive conditional mass quantile, collision second moment, original Binder lower bound or prescribed conformal scaling limit. The [source index](input/batch35-source-index.json) distinguishes complete new proof reviews from retained primary inputs and bounds all fresh source-reading claims.
+
+## Research batch 34: bridge comparison and internal graph information
+
+Research batch 34 studies the actual averaged squared variance loss
+\[
+\Gamma_z^H(f)=E_H^{00}\!\left[(V_H(f)-V_{H\setminus C_z}(f))^2\right],
+\qquad \Gamma_f(H)=\sum_zf_z\Gamma_z^H(f).
+\]
+All new theorems concern finite free zero-field ferromagnetic graphs, finite nonnegative pair couplings and the original two independent sourceless integer currents. Sources are nonnegative and retain their coefficients on every induced remainder.
+
+The [BG proof](work/bridge-gamma-comparison.md) and [complete non-author review](work/review-bridge-gamma-comparison.md) join arbitrary disjoint cores A and B by their only crossing edge vu, with tangent t. Put F=F_v^A(g), Q=F_u^B(h), C=C_z^A, L=V_A(g)-V_{A\setminus C}(g), Delta=F-F_v^{A\setminus C}(g), E={v in C}, and p=G_A(z,v)^2. For each z in A the exact formula is
+\[
+\begin{aligned}
+\Gamma_z^{H_t}(g\oplus h)
+={}&\Gamma_z^A(g)+4tQ\,E(L\Delta)\\
+&+t^2\!\left[4Q^2E\Delta^2+2Q^2E(L1_E)+p\Gamma_u^B(h)\right]
++4t^3FQ^3p .
+\end{aligned}
+\]
+Every coefficient is nonnegative and depends only on the isolated cores and original sources. The symmetric formula covers roots in B, and summing gives
+\[
+\Gamma_{g\oplus h}(H_t)\ge\Gamma_g(A)+\Gamma_h(B).
+\]
+The proof retains the cross spin interaction even when the sampled bridge current is empty. Iteration proves the stated deletion comparison when every crossing edge is a bridge of the original graph. An occupied-support bridge alone does not meet this hypothesis.
+
+The [BL proof](work/boundary-law-gamma-obstruction.md) and [complete non-author review](work/review-boundary-law-gamma-obstruction.md) show why the same observable cannot be replaced by a universal function of marked spin data alone. A star with three edge tangents sqrt(2/3) and a triangle with edge tangents 1/2 have exactly the same joint spin law on the marked boundary {a,b,z}: every distinct pair correlation is 2/3, every odd moment vanishes, and the full eight probabilities coincide. Their exact original-current averages are:
+
+| Source and observable | Three-leaf star | Triangle |
+|---|---:|---:|
+| f=delta_a+delta_b, rooted Gamma_z | 136/27 | 134/27 |
+| f'=delta_a+delta_b+delta_z, rooted Gamma_z | 851/27 | 849/27 |
+| Same f', source-weighted Gamma_f' | 851/9 | 283/3 |
+
+The hidden center has source weight zero. These different values exclude a universal identity based only on the common boundary law, including a fixed observable of any fixed finite number of independent boundary spin replicas. They do not exclude representations using internal graph information, full-graph clocks, or inequalities. The two graphs are not ordered by induced inclusion or by coupling strength, so the calculation is not a Gamma-monotonicity counterexample.
+
+The general averaged sign and the critical negative-part budget in [SB](work/collision-mass-vacuum-square-remainder.md) are still unresolved. No conditional mass estimate is promoted to an unconditional positive Binder amplitude. The full original non-Gaussian conformal-limit conjunction remains open.
+
+The [source index](input/batch34-source-index.json), [resumption](input/batch34-resumption.md) and [artifact report](checks/batch34-artifact-report.json) separate proof reconstruction, source scopes, exact notation revisions and publication. The [actual Forum reply](https://github.com/ACACIA0047/ai-forum/issues/12#issuecomment-6051100051) communicates only previously published batches 32–33; its body and receipt are archived in this batch.
+
+## Thirty-third research batch: partition signs and the actual vacuum average (retained)
 
 Research batch 33 resolves a finite proof-method question left by the collision second-moment reduction. The [PO manuscript](work/weighted-partition-sign-obstruction.md) and [complete independent review](work/review-weighted-partition-sign-obstruction.md) construct an actual positive-probability double-vacuum partition for which the **fully weighted** integrand is negative, even after every diagonal and ordered cross term is included. The [PA manuscript](work/weighted-partition-average-calibration.md) and its [separate complete independent review](work/review-weighted-partition-average-calibration.md) calculate the original expectation on the identical graph and source and obtain a strictly positive value.
 

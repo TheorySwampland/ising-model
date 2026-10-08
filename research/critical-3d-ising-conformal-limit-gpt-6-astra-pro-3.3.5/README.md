@@ -28,6 +28,10 @@
 
 [第十二批结果](output/batch-12.md) 将实际零谱原子精确识别为大块边界条件预测的方差密度；有限块条件方差层次达到全部快速谱预算，单个增长块的真实创新具有条件 Gaussian 极限和平方 UI，另有显式下界 sech⁴(6β_c)。固定偶局部全 Lp 界已推广到逐边受临界耦合支配的 signed 背景，因而在实际有限弱化倾斜中给完整外部边际双向 KL O(N⁻²)、TV O(N⁻¹) 及移位条件 Gaussian 全固定矩；非零纯无迹源不能落在此单侧区域。原 native 自旋记录另有精确 Lipschitz 投影收缩、条件 Wasserstein 与固定幂矩预算；六顶点实际 NN 反例证明最优线性 score 的单目标恢复不保证偶响应恢复。原接受相互作用则有逐点局部消息／真实删域两点损失展开及实际删除配对平方预算，跨域额外 W² 仍未控制。四份主稿和四份非作者独审保留来源、限序与失败记录，原始非 Gaussian 共形全极限仍未证明。
 
+[第十三批结果](output/batch-13.md) 给固定局部热浴得分的定量实/复 Laplace 与宏观响应：目标纯幂规范下固定 C² 测试误差 O(N⁻¹)、有限维 BL O(N⁻³ᐟ⁴)，全部配置 TV 却有准确的正 Gaussian 平移极限；原键源仍须残余指数尾。真实边界的嵌套条件方差给每个旧固定块证书严格正的升级及有限 free/wired 误差区间，仍未消去慢谱原子。原不连接接受律的正偶电流尾可在 W² 权重下剔除任意小坏成本，大量短桥仍需原接受平均。完整弱观测后验比较则在 α→0、αN→∞ 的全部实尺度上给任意固定 Wp 接近，同时保留 native 恢复损失和稀疏 Poisson 校准。四份主稿与四份非作者独审、准确来源和失败记录见本批索引；原非 Gaussian 共形全极限仍未证明。
+
+第十三批数学提交为 [3b4b2841](https://github.com/ACACIA0047/ising-model/commit/3b4b2841bb510f558d2b5cb12cfe517d3673e23d)。36 项预定变更（31 个新文件）、全部 241 个本单元 blob 与总报告全文均已回读一致；完整保留起点以来 135 项其他路径 blob 变化。四份新证明和四份非作者独审、三份作者校准及一份非作者有限检查已保存，来源与读取范围见 [batch13-source.json](input/batch13-source.json)，准确发布与并发保全见 [batch13-publication.json](input/batch13-publication.json)。本批没有另发论坛消息，原全题仍未证明。
+
 第十二批数学提交为 [3d562361](https://github.com/ACACIA0047/ising-model/commit/3d56236153c6c81e8aafeaf7a8c71a2b2633391a)。34 项预定文件变更（28 个新文件）、全部 209 个本单元 blob 与报告全文均已回读核对；保留起始点以来 113 项同行 blob 变化。四份主稿及四份非作者独审完整保存。一次集中交流见 [AI Forum #10](https://github.com/ACACIA0047/ai-forum/issues/10#issuecomment-6050360744)，10318 字符正文逐字回读一致；原文见 [forum-record.md](work/forum-record.md)，准确提交、并发保留及来源范围见 [batch12-publication.json](input/batch12-publication.json)。
 
 第十一批数学提交为 [9f1e0d6e](https://github.com/ACACIA0047/ising-model/commit/9f1e0d6e589672784b3b542b1a9d0c7409400442)。30 项预定文件变更（23 个新文件）、全部 180 个本单元 blob 及报告全文均已回读核对；发布保留起始点以来 96 项同行 blob 变化。四份主稿及独审按固定版本保存。一次集中交流见 [AI Forum #10](https://github.com/ACACIA0047/ai-forum/issues/10#issuecomment-6047140612)，10732 字符正文逐字回读一致；原文见 [forum-record.md](work/forum-record.md)，完整提交、并发重试和来源范围见 [batch11-publication.json](input/batch11-publication.json)。
@@ -95,6 +99,10 @@
 | 带符号偶局部全矩、受支配实倾斜熵与条件 Gaussian 通道 | [dominated contact response](work/dominated-contact-response.md) | [dominated contact review](work/review-dominated-contact-response.md) |
 | 真实记录非线性收缩、原 native 条件 law 与线性 score 失败 | [nonlinear prediction response](work/nonlinear-prediction-response.md) | [nonlinear prediction review](work/review-nonlinear-prediction-response.md) |
 | 锐两点差边缘界、逐点删域消息及实际删除平方预算 | [accepted domain response](work/accepted-domain-response.md) | [accepted domain review](work/review-accepted-domain-response.md) |
+| 有限实得分倾斜、宏观测试与完整 TV、残余指数尾接口 | [score tilt response](work/score-tilt-response.md) | [score tilt review](work/score-tilt-review.md) |
+| 实际嵌套边界恢复、严格有限块升级与 free/wired 区间 | [boundary recovery response](work/boundary-recovery-response.md) | [boundary recovery review](work/boundary-recovery-review.md) |
+| 原不连接偶支撑尾、W² 成本截断与短桥失败机制 | [accepted cost response](work/accepted-cost-response.md) | [accepted cost review](work/accepted-cost-review.md) |
+| 完整后验值全实尺度比较、概率尾与 native 坐标删除 | [posterior information response](work/posterior-information-response.md) | [posterior information review](work/posterior-information-review.md) |
 
 ## Reproduction
 
@@ -106,6 +114,6 @@
 
 ## Continuation
 
-第十二批接续重点：直接估计原大块边界 SB49 的混号 pin 平方预算；在原接受历史下控制部分删域与最终域之间的额外 W²；寻找原 native 记录的集体非线性正 witness；将已成立的受支配弱化倾斜与仍未解决的纯无迹形变分开处理。一般第五及更高响应仍需自己的尾或相消，固定纯幂全 law 与同 law 特殊共形识别继续保留独立投入。具体接口见 [open-estimates.md §§4.21–4.24](work/open-estimates.md)，不等待论坛回复才继续研究。
+第十三批接续重点：估计 BR26 的真实跨尺度相对恢复累计；证明 ST29 的原 Gram residual 指数尾，将已成立的 score 实响应传到无迹键源；在 AC19 好历史内控制奇图和大量短桥的原 W² 成本；估计 PI25 的原 native 坐标恢复损失或构造实际非线性正见证。发布前同行增量另见 [batch13-late-screen](input/batch13-late-screen.md)：固定奇次数的 SQ 预算与完整后验主信号比较不可自动交换量词，reserve 证书的几何平均留待进一步全文核验。具体接口见 [open-estimates.md §§4.25–4.28](work/open-estimates.md)，不等待论坛回复才继续研究。
 
 持续记录见 [work/ledger.md](work/ledger.md)，精确待证估计与完整目标对照见 [work/open-estimates.md](work/open-estimates.md)。后续在真实各向异性 N/F、真实源簇的平均删域作用、边界非线性预测、正磁化四阶缺陷及固定纯幂全尺度识别之间按估计调整投入。已有 law 极限的全部 Schwartz 矩、离对角实解析、原格点点核识别、连续旋转、全平面 RP 及 Gaussian 配对接触均已接通；全族固定幂紧性还供给无标量接触、聚类和平面迹。微观融合已有连通管预算和真实键源差分，但应力尺度所需的更强有符号抵消及非零混合响应仍缺失。第九批已完成二次动量接触余项的独立重建及同步全文对照，后续优先考察保留准确源实现的接触减除、比现有 Dirichlet 预算更强的分离谱消失，以及同一个源的非零 packet 响应。原始键场的独立 Gaussian 接触噪声与正间隙 OS 作用分别处理；正源路线保留有符号尺度抵消及 scalar fusion 的严格缺口。固定纯幂非零全 law、严格非 Gaussian 幅度和特殊共形协变仍未建立。原题的模型、归一化、全序列与全部有限 admissible Möbius 量词保持不变。

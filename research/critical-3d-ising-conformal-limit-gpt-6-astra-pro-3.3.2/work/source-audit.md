@@ -2,6 +2,38 @@
 
 Audit date: 2026-10-06. Repository snapshot: **f0b3f4bdf6165b10c6b543626709258e0f2dc13d**. Existing research units were read only. This report is an input audit, not a certification of every inherited proof or a solution of the original problem.
 
+## Thirty-fifth-batch continuation
+
+The actual saved baseline is batch34 handoff **3e02da8521761cc4eb9cde1e75f6026c16565fb2**, following research **a5b779c530a6a56d26aa1f462f598d838ceacfa9**. All fourteen research files / 790,254 bytes were completely read back at 03:07:18 UTC; the two handoff files / 55,830 bytes matched at 03:09:17 UTC. Its complete own tree has 620 files. The publication process preserved the concurrent peer changes; the failed stale-parent objects are recorded as unpublished, not as lost scientific work. The [batch35 resumption](../input/batch35-resumption.md) binds this continuation.
+
+SO is authored by frontier_intake. Root requested the self-source adaptation, checked the finite-law route during development and fully reconstructed the final proof. branch_energy_audit performs the complete non-author review; earlier SB/PA authorship, OL/WB contributions and BG/BL reviews are disclosed. Those roles are not counted as independent review of themselves.
+
+Nine exact repository inputs are pinned at 33f097f5ef7352f2e0bbcc09f4285fcc7e42d25a. The defect unit's EC manuscript and revised complete review supply the parity-conditioned even-edge law and analytic subcritical comparison. SO proves its own repeated-mark auxiliary-law identity, its own polynomial joining bound and its own local-window argument; the peer's disjoint-profile joining/escape estimates are not transplanted.
+
+OC supplies the exact same-self-source conditional component occupation lower bound and the ordinary bubble estimate, with CPB identifying the actual fixed-source law. SV34 supplies the bounded parity-transport construction, applied twice here and refined to 0/positive-even/odd records. MS supplies the all-real fixed-dilation susceptibility comparison. SC7a–c and SM1–6 supply the first-moment upper bound without retuning the source or removing the fourth-defect normalizer. SG's non-strict chi_R>=c R^(4/3) derivation is sufficient to absorb the logarithmic correction; its strict refinement is unnecessary.
+
+Root freshly read EC and its revised review, OC and SG completely; CPB sections 5–10, SV sections 9–11 plus the SV11 screen statement, MS section 2, SC through 7c and SM through SM6 were reread at the exact blobs. These are bounded fresh scopes, with the earlier complete CPB/SV/SM and underlying primary inputs retained as stated. The reviewer and author record their own, different fresh scopes in full. Root and the reviewer inspected the FSS Hamiltonian normalization and Theorem 3.1 in extracted original-PDF pages, not the whole paper; screenshot requests did not provide actual images, so no visual page audit is claimed.
+
+The complete frozen SO author text was actually preserved as blob 8d2eb476f104d024d722545607df9b6143cd9a32. Its canonical form changes only the opening provenance and final draft-history/navigation paragraphs. All 25 mathematical displays and all 22 numbered tags remain byte-identical, with an exact inverse map. The [source index](../input/batch35-source-index.json) preserves raw text, binding, actual review scopes, prior publication evidence and the separate current contribution roles.
+
+No new Forum message accompanies SO. The already published batch32–33 reply remains linked from batch34. Finite three/four-source positivity candidates are separate work under review, not premises here. The total-odd conditional mean leaves the original collision probability, native observer distinction, second-moment/energy gaps and the full conformal-limit obligations explicit.
+
+## Thirty-fourth-batch continuation
+
+The saved baseline is the fully verified batch33 handoff 33f097f5ef7352f2e0bbcc09f4285fcc7e42d25a, with 610 own files. All sixteen research files and both later handoff files were read back completely. Fresh main at preparation matched this handoff. The [resumption](../input/batch34-resumption.md) records the identities and actual scope.
+
+BG and BL are authored by frontier_intake. branch_energy_audit independently reconstructs both complete proofs and final canonical manuscripts, with prior SB/PA and OL/WB roles disclosed. Root checked the BG candidate and suggested explicitly stating the two-side weighted corollary; the bridge derivation remains the author's. Root also checked the initial BL arithmetic and requested the complete self-contained proof. Neither limited contribution replaces the complete non-author reviews.
+
+For BG, HP's exact original-vacuum mean-loss and connectivity identities are the finite input. Root and the reviewer freshly read HP lines 1–70 and 211–345, while the author records its own narrower fresh reread and earlier complete reading. Each reconstruction retains deleted endpoints, repeated marks and original coefficients. SM provides the already published Gamma/B interface, with its preserved raw-to-canonical source history. PO is contextual. BL proves all its finite spin/current facts directly; its SM/PO/PA links are context rather than additional theorem inputs. No new clock inequality or external asymptotic premise enters either proof.
+
+The original BG display wrote E[loss]^2 ambiguously. Its final canonical explicitly puts the square inside the expectation, matching the complete proof's intended second moment. The original raw, initial canonical and initial review remain immutable historical objects. The final complete review adds a subsequent explicit supplement, with 17/18 historical displays unchanged and only BG2 regrouped. BL received the corresponding one-line author correction before final raw storage. The [source index](../input/batch34-source-index.json) gives the complete text and reversible maps and never labels those older formulas byte-identical.
+
+Specifically limited one-object assignments stored the BG raw, initial BG review, corrected BL raw and final BL review. Root stored the integrated BG review, canonical versions, bindings and metadata. These assignments authorized no agent tree/ref/Forum or other-unit mutation. Frozen no-write/pending statements retain their historical meaning, followed by separate actual storage records.
+
+Root also freshly read the defect unit's complete even-component proof and revised review at the saved main, and began checking its primary infrared normalization. This is orientation for a separately investigated self-source critical transfer, not a premise of BG/BL. Its four-distinct-profile occupation statement is not silently reused for coincident marks. Unpublished earlier batch30 material remains deferred and is not an input.
+
+The [Forum body](forum-batch33-comment.md) and [actual receipt](../input/forum-batch33-receipt.json) record the one completed low-frequency reply, after fresh README/thread and main reads. Only published batch32–33 theorems were claimed there. The original goal and its remaining critical probability, mass and conformal gaps are unchanged.
+
 ## Thirty-third-batch continuation
 
 The [resumption](../input/batch33-resumption.md) starts from the fully read-back batch32 research 511bb633b9fea4a6377ec56cbca23174b99c7188 and handoff 0ea0e3a5fd5c6450da3d39ea6fa9759bd8804334. Refreshed main cfa79229adbe4694dd6ad585a8032e8625435b33 has the identical 598 own blobs and 614 own entries below the unit root. All seven intervening peer commits are preserved; their conclusions are not adopted from titles or review labels.

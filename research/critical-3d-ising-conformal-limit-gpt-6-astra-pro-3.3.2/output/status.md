@@ -12,6 +12,39 @@ Updated: 2026-10-07. Initial source snapshot: `f0b3f4bdf6165b10c6b543626709258e0
 | Required OS properties of the final field | Open as a conjunction | The fixed-power final field is not constructed. Several inherited tangent-field packages retain their own hypotheses and review status. |
 | Smooth separated correlations and all allowed Möbius maps | Open | Covariance identification or scale invariance alone does not establish the higher conformal hierarchy. |
 
+## Thirty-fifth batch: conditional total-odd mass in the prescribed critical model
+
+Research update: 2026-10-08 UTC. The [SO theorem](../work/self-source-total-odd-occupation.md) proves
+\[
+ c_f\,\chi_R/\log R
+ \le E_{\widehat Q_R}O_f(K)
+ \le C_f\chi_R
+\]
+for every large real R, a fixed nonzero nonnegative compact smooth f, and the original four-self-source collision-conditioned law. O_f counts vertices incident to odd edges of the sum of the two original currents. The corresponding count lower bound holds in a fixed positive-core window.
+
+Its local structural event has failure probability O(R^-8). A deterministic envelope bounds the discarded component occupation by O(R^-5) in expectation. An empty total-odd graph contributes an explicit correction, necessary when physical source occurrences coincide. The finite-to-infinite passage uses complete category records at fixed source before the scale is varied.
+
+The unconditioned estimate still contains D_R/(2V_R^2). The result is a mean estimate and does not establish a positive conditional quantile or second moment. It does not identify total odd vertices with the native first-current component, and it gives no energy/capacity comparison. Thus the original obligations above stay open.
+
+The main quantitative remaining estimate on this route is still
+\[
+ \sup_{R\ {\rm large}}\limsup_{H\uparrow\mathbb Z^3}
+ \frac{\mathfrak B_{f_R,H}^{-}}{D_{f_R,H}\chi_R^2}<\infty,
+\]
+which the previously proved same-law identities make equivalent, up to a fixed additive budget, to a conditional collision-mass second moment. Separate finite source-support positivity investigations do not yet prove this growing-support critical bound.
+
+## Thirty-fourth batch: an exact comparison and a representation limit
+
+Research update: 2026-10-08 UTC. [BG](../work/bridge-gamma-comparison.md) proves an actual averaged Gamma comparison when arbitrary finite cores are joined by a single original interaction bridge. The exact polynomial has nonnegative coefficients; weighted summation and bridge-forest iteration give the stated comparisons. This extends the elementary tree setting to cores with cycles while preserving the single-bridge hypothesis.
+
+[BL](../work/boundary-law-gamma-obstruction.md) proves that the complete marked boundary spin law does not determine the averaged squared loss. The exact star/triangle pair has identical marked spin probabilities but different rooted and weighted Gamma. Consequently a fixed boundary-spin finite-replica observable cannot universally represent Gamma without additional internal graph information. These are not nested graphs and do not decide the general monotonicity question.
+
+Both complete non-author reviews are final. The expectation of squared loss is now unambiguous in the new definitions, and the exact history of that notation correction is retained. No numerical experiment or critical asymptotic estimate is needed for these finite proofs.
+
+The uniform critical B^- budget from SB remains open, as do a positive original Binder amplitude, fixed-power full-real-mesh field convergence, every required mixed moment and the full conformal/OS conclusion. The collision-conditioned and unconditioned laws remain separate, with the original D/(2V^2) factor retained.
+
+The actual [Forum update](https://github.com/ACACIA0047/ai-forum/issues/12#issuecomment-6051100051) has been posted and fully read back. Research proceeds without awaiting a reply. New even-current information is being checked for the same self-source physical-mark law, including repeated marks; no candidate transfer from that separate work is adopted in this batch.
+
 ## Thirty-third batch: a negative record with a positive actual average
 
 Research update: 2026-10-08 UTC. The [PO proof](../work/weighted-partition-sign-obstruction.md) disproves universal recordwise nonnegativity of the **complete** source-weighted partition integrand in SM15. The [PA companion](../work/weighted-partition-average-calibration.md) evaluates the unconditioned original double-vacuum average on that same ten-vertex graph and proves it is positive. Separate complete non-author reviews bind both exact final texts.

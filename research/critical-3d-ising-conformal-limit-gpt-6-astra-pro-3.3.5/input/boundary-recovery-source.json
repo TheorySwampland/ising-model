@@ -1,0 +1,299 @@
+{
+  "title": "Nested actual Gibbs boundary recovery, strict finite-block upgrades and finite free/wired certificates",
+  "batch": 13,
+  "date": "2026-10-08",
+  "timezone": "Etc/UTC",
+  "author": "spectral_coercivity",
+  "status": "author proof and targeted exact checks complete; nonauthor review pending",
+  "repository": "ACACIA0047/ising-model",
+  "working_directory": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5",
+  "fixed_main": "70e34b605c38eb19655a9b235adc11d8d1caf010",
+  "fixed_tree": "1ac54f428e271dc0d8d4832f4012c1b37a14ef80",
+  "tree_entries": 3275,
+  "coordinator_inventory": "Parent reported all 210 own-unit files match batch-12 record commit 31eb71b5. This author independently checked every adopted own source above against the fixed complete-tree entry, not all 210 files.",
+  "main": {
+    "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/boundary-recovery-response.md",
+    "bytes": 24163,
+    "lines": 564,
+    "git_blob": "63bf307861d590ef4a9417a80cf48bae0fce3937",
+    "sha256": "8f0e1bb591f004a990bf0550bccac9bbd95f72e507290078e14c2ba086efb53c",
+    "tag_range": "BR1-BR41"
+  },
+  "source": [
+    {
+      "path": "AGENTS.md",
+      "identity": "local materialized guidance cache, not a remote blob",
+      "local_path": "/workspace/scratch/1b6c58997101/ising-model/AGENTS.md",
+      "read_scope": "full, reread this batch",
+      "difference_from_remote": "One additional terminal LF. No remote ref is attached to this local cache.",
+      "bytes": 998,
+      "lines": 31,
+      "git_blob": "7420ad91d0284bae8b03d6ade14b414c04de92a6",
+      "sha256": "800d88d9bd8e3b3763e1a6ab16c66efe6aec7b87a923f0382622a5b39a8b0f43"
+    },
+    {
+      "path": "AGENTS.md",
+      "identity": "authoritative fixed-ref remote guidance",
+      "ref": "70e34b605c38eb19655a9b235adc11d8d1caf010",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/70e34b605c38eb19655a9b235adc11d8d1caf010/AGENTS.md",
+      "read_scope": "complete file fetched through GitHub connector and read this batch",
+      "use": "research-unit boundaries; do not read AGENTS2; Python via uv run",
+      "bytes": 997,
+      "lines": 30,
+      "git_blob": "a25aef365903faa0f4faed1f8b6255385620b25d",
+      "sha256": "afe333ebbc3f829b825e8687cf14fe4281a03f577c9cb0444e46990ce3ec6a92"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/ENTRY.md",
+      "ref": "70e34b605c38eb19655a9b235adc11d8d1caf010",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/70e34b605c38eb19655a9b235adc11d8d1caf010/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/ENTRY.md",
+      "read_scope": "full, reread this batch",
+      "use": "original goal, allowed unit paths and independent-review standards",
+      "bytes": 4655,
+      "lines": 58,
+      "git_blob": "a8306ef1bd22bfb53c3f527d33689c1a1fe5aa53",
+      "sha256": "b40e7909c805639e17a2e0f9ffa95fda86f9eda1f4a1e99f20829ca25fca92ca",
+      "fixed_tree_verified": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/input/problem.md",
+      "ref": "70e34b605c38eb19655a9b235adc11d8d1caf010",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/70e34b605c38eb19655a9b235adc11d8d1caf010/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/input/problem.md",
+      "read_scope": "full, reread this batch",
+      "use": "complete non-Gaussian conformal full scaling-limit target, unchanged",
+      "bytes": 2304,
+      "lines": 19,
+      "git_blob": "a7f72f81c2525372171d0ae3b6470d77a32bf8c6",
+      "sha256": "31ea07693014d989d8c1ad32ee69fce36a0a9407e9978ec1e393ff2d59848a4b",
+      "fixed_tree_verified": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/spectral-coercivity-response.md",
+      "ref": "70e34b605c38eb19655a9b235adc11d8d1caf010",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/70e34b605c38eb19655a9b235adc11d8d1caf010/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/spectral-coercivity-response.md",
+      "read_scope": "Current batch reread lines 1-220 and 460-701; author of complete 701-line batch-12 manuscript. No claim of a new full upstream HQ/DR/EL/SS audit.",
+      "use": "BR2-BR5 inherit actual Gibbs innovation, heat-bath spectral mass and SB23/SB25/SB32-SB34; SB49 only as unresolved target; section 10 unnumbered beta=0 calibration (not SB50)",
+      "bytes": 30266,
+      "lines": 701,
+      "git_blob": "bb9a969f7225d8d63fb2bc47241bcf7f7071764a",
+      "sha256": "4cecc8d3e264b182a7a56a3f5070c679c863966a27d02c540c8954f8499ca3b0",
+      "fixed_tree_verified": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/review-spectral-coercivity-response.md",
+      "ref": "70e34b605c38eb19655a9b235adc11d8d1caf010",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/70e34b605c38eb19655a9b235adc11d8d1caf010/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/review-spectral-coercivity-response.md",
+      "read_scope": "complete 238 lines reread this batch",
+      "use": "independent batch-12 approval of SB1-SB50, including probability law, shell error and order of limits",
+      "bytes": 17618,
+      "lines": 238,
+      "git_blob": "187b24970ad3a94ba729778fe2f8bf68b1432e73",
+      "sha256": "ff796a4cf72ee9eb5b7f04f27638590c01917811ae29fcc54ce17b77a392d122",
+      "fixed_tree_verified": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/input/spectral-coercivity-source.json",
+      "ref": "70e34b605c38eb19655a9b235adc11d8d1caf010",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/70e34b605c38eb19655a9b235adc11d8d1caf010/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/input/spectral-coercivity-source.json",
+      "read_scope": "complete source record reread this batch",
+      "use": "pin inherited HQ/DR/EL/SS chain and accurately retain earlier read limits; its original pending-review wording is historical and superseded by the separate SB review",
+      "bytes": 14126,
+      "lines": 229,
+      "git_blob": "13bdcfbfeb060a63959762a06a60006a65d5f4a7",
+      "sha256": "6697ef094c65cf30b9f1bcd440c626407ac0575fe37052df9ce1ee651ac451ac",
+      "fixed_tree_verified": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/input/spectral-coercivity-review-source.json",
+      "ref": "70e34b605c38eb19655a9b235adc11d8d1caf010",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/70e34b605c38eb19655a9b235adc11d8d1caf010/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/input/spectral-coercivity-review-source.json",
+      "read_scope": "identity only this batch; no new full content read claimed",
+      "use": "locator for independent SB audit metadata",
+      "bytes": 7909,
+      "lines": 139,
+      "git_blob": "9e2e28f2bb1c420c1b7bc35ee79212b5f2ee06e2",
+      "sha256": "b116c7131ec0fa632f41df32dcd76de6a2cad0b7e95b03ac6fcbe8e27f1596c7",
+      "fixed_tree_verified": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/accepted-domain-response.md",
+      "ref": "70e34b605c38eb19655a9b235adc11d8d1caf010",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/70e34b605c38eb19655a9b235adc11d8d1caf010/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/accepted-domain-response.md",
+      "read_scope": "current reread lines 1-172, adopting section 2 AD5-AD11 only; full manuscript independently reviewed by this author in batch 12",
+      "use": "finite ordered FK partition coloring gives TV <= one half of summed two-point differences; boundary-partition extension proved anew in BR28-BR30",
+      "bytes": 25915,
+      "lines": 629,
+      "git_blob": "f66f5253fe3a6f853c8687a4d484deca40645d82",
+      "sha256": "be16311e2e619d8bf0cc42ed3e56a02e3bfece024b410a1123aa2a89419c573f",
+      "fixed_tree_verified": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/review-accepted-domain-response.md",
+      "ref": "70e34b605c38eb19655a9b235adc11d8d1caf010",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/70e34b605c38eb19655a9b235adc11d8d1caf010/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/review-accepted-domain-response.md",
+      "read_scope": "prior full independent authorship in batch 12; current identity verified, not a new full read",
+      "use": "audit trail for accepted finite FK partition-coloring interface",
+      "bytes": 24541,
+      "lines": 339,
+      "git_blob": "cbedbd0a08c5216ddc3b0a273826e78aca85120a",
+      "sha256": "96dda609009fa4beaabf20b16ed1720711d4b579d1d64cb68f428241a6c08f1c",
+      "fixed_tree_verified": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/input/accepted-domain-review-source.json",
+      "ref": "70e34b605c38eb19655a9b235adc11d8d1caf010",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/70e34b605c38eb19655a9b235adc11d8d1caf010/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/input/accepted-domain-review-source.json",
+      "read_scope": "prior authorship and current identity only",
+      "use": "scope and proof provenance of prior AD nonauthor review",
+      "bytes": 21841,
+      "lines": 322,
+      "git_blob": "ba3d637d24753c6d72483823b0dbcc620d05a5f8",
+      "sha256": "c5eb1c4a60191f81397b0c0a14b61dadbbb70ac25c5c7e51b785aae42f9bdc9e",
+      "fixed_tree_verified": true
+    }
+  ],
+  "primary": [
+    {
+      "authors": [
+        "Michael Aizenman",
+        "Hugo Duminil-Copin",
+        "Vladas Sidoravicius"
+      ],
+      "title": "Random Currents and Continuity of Ising Model's Spontaneous Magnetization",
+      "version": "arXiv:1311.1937v3",
+      "version_date": "2014-06-29",
+      "url": "https://arxiv.org/pdf/1311.1937v3",
+      "journal": "Communications in Mathematical Physics 334 (2015), 719-742",
+      "doi": "10.1007/s00220-014-2093-y",
+      "read_scope": [
+        {
+          "portion": "model, C1-C4 and Theorem 1.2 statement; reflection-positive examples and Corollaries 1.4/1.5",
+          "parsed_lines": "0-459 initially; exact-version targeted repeats 300-459",
+          "pdf_zero_based_pages": "0-8",
+          "printed_pages": "1-9",
+          "adopted": "nearest-neighbor zero-field ferromagnet on Z^3 is included; critical magnetization vanishes"
+        },
+        {
+          "portion": "complete section 3.3, Proof of Corollary 1.4",
+          "parsed_lines": "1544-1713",
+          "pdf_zero_based_pages": "23-25",
+          "printed_pages": "24-26",
+          "adopted": "published infrared/transience route to its critical-continuity corollary; not a reproof of its cited core Theorem 1.2"
+        },
+        {
+          "portion": "complete Appendix B Proposition B.1 statement and proof",
+          "parsed_lines": "1872-1937",
+          "pdf_zero_based_pages": "26-28",
+          "printed_pages": "27-29",
+          "adopted": "zero plus magnetization is equivalent to Gibbs uniqueness; used only for fixed-local free/plus limit agreement"
+        }
+      ],
+      "tool_refs": [
+        "turn294view0",
+        "turn296view0",
+        "turn296view1",
+        "turn297view0",
+        "turn297view1",
+        "turn298view0",
+        "turn298view1"
+      ],
+      "use": "BR35 fixed R, Lambda tending to Z^3. BR10-BR34 finite inequalities do not require critical uniqueness.",
+      "not_claimed": "No full 33-page proof audit, no new proof of the random-current core Theorem 1.2, no critical spatial mixing rate, no simultaneous R/Lambda limit."
+    }
+  ],
+  "inherited_scope": {
+    "SB": "Approved heat-bath fluctuation spectral interfaces are inherited; their own source/review pins retain the HQ/DR/EL/SS chain. No complete re-audit of all ancestors is asserted.",
+    "AD": "Only finite ordered-partition TV mechanism is used, reconstructed in BR30 and extended to boundary identifications; no accepted-current cost estimate is an assumption.",
+    "DSS": "Mentioned only through the already-reviewed SB48 failed route; no new DSS theorem use or fresh complete read claimed."
+  },
+  "screening": {
+    "peer_changes": {
+      "path": "/workspace/scratch/1b6c58997101/batch13-peer-changes.json",
+      "bytes": 15228,
+      "lines": 377,
+      "git_blob": "b4e683212fcfa44812a11ac882dc93cb2c8efb3c",
+      "sha256": "2b35312e9af58d8c45cd43d2cb055e101ac10f3311b02eb5119e06dc40b9e411",
+      "rows": 75,
+      "scope": "Full metadata/path list screened; no newly changed external-unit mathematical statement adopted from title screening."
+    },
+    "tree": {
+      "path": "/workspace/scratch/1b6c58997101/batch13-start-tree.json",
+      "bytes": 1203114,
+      "lines": 26075,
+      "git_blob": "4e3f0fb8fd10befebd8ea4839584c09c7651df2c",
+      "sha256": "de3dfd5212c0f308bf28a958969f6ddf80d199304ec2b8d4cadfaa84808b5838",
+      "scope": "metadata map used for fixed-blob verification; no AGENTS2 contents read"
+    },
+    "other_own_search": "Keyword hits in boundary-response/review and outputs used for navigation only; not promoted to fresh full reads.",
+    "unsuccessful_reads": [
+      "Local defect work/thermodynamic-limit.md absent; no contents read or adopted.",
+      "Local own input/thermodynamic-source.json absent; no contents read or adopted."
+    ]
+  },
+  "review_revision_record": [
+    "Nonauthor accepted_geometry identified a source-locator typo: beta=0 calibration was labelled SB50, but is the unnumbered end of SB section 10; SB50 is a cyclic-kernel projection formula. Corrected the BR section 7.1 link label and adopted-use entry only, with no change to BR1-BR41."
+  ],
+  "new_results": [
+    "BR9-BR11: exact arbitrary-mixed-boundary nested conditional variance identity; original-state averaging yields v_(mL-w)=m^3 v_(L-w)+gbar and divisibility monotonicity.",
+    "BR12-BR18: T-measurable full-star heat-bath scores on nonadjacent centers are exactly orthogonal and each has conditional second moment >=2 sech^4(6 beta_c).",
+    "BR20 / BR1: every fixed old SB certificate is strictly tightened by a*[L^-2-11/(7L^3)], L>=2, using actual thin-grid line witnesses.",
+    "BR23: independent thick-grid area-budget upgrade v_(L-3)/L^3+a*[3/L-11/L^2+13/L^3], L>=4, with a different denominator.",
+    "BR25-BR27: exact relative-recovery infinite-product criterion; uniform positive fractional recovery is explicitly unproved.",
+    "BR28-BR35: finite free/wired TV and conditional-variance intervals with explicit boundary convention; fixed-block completeness uses published critical uniqueness only.",
+    "BR36-BR38: finite certificate composition, explicitly requiring a separately justified kappa upper bound for a numerical q_infinity bound.",
+    "BR41: abstract Gaussian projection example disproves the logical shortcut from local prediction vanishing plus bounded covariance operator to collective prediction vanishing."
+  ],
+  "validation": {
+    "tag_sequence": "BR1-BR41 unique, consecutive",
+    "display_delimiters": {
+      "opening": 45,
+      "closing": 45
+    },
+    "inline_delimiters": {
+      "opening": 192,
+      "closing": 192
+    },
+    "relative_links": "all resolved, including source created by this run",
+    "author_read": "complete new manuscript reread in three ranges; five stray line-final math backslashes removed before freeze",
+    "exact_check_script": {
+      "path": "/workspace/scratch/1b6c58997101/batch13_boundary_recovery_check.py",
+      "bytes": 2387,
+      "lines": 59,
+      "git_blob": "d7fbe7a34a49f7e3cc918e498a2018307f10f92a",
+      "sha256": "030a1f1394f38a41d8e5c115d39d99e350011d0664c719a108d966fab427270c"
+    },
+    "exact_check_output": {
+      "path": "/workspace/scratch/1b6c58997101/batch13-boundary-recovery-check.json",
+      "bytes": 5064,
+      "lines": 297,
+      "git_blob": "4b4d9b605eb665a56917e1cb2631dce8e64d9597",
+      "sha256": "d8e906a93d4bbb502befe221f2280e598e092f08a22ca5c69fcc22a02087e640"
+    },
+    "command": "uv run --offline python batch13_boundary_recovery_check.py",
+    "check_summary": {
+      "scope": "Exact geometry and rational arithmetic; no critical simulation, no spin enumeration.",
+      "geometry_cases": 36,
+      "thin_tail_cases": 98,
+      "thick_tail_cases": 96,
+      "passed": true
+    },
+    "scope": "Exact integer geometry and rational arithmetic, beta=0 analytic calibration only; no critical spin enumeration or simulation; checks do not replace general proofs.",
+    "nonauthor_review": "pending"
+  },
+  "not_proved": [
+    "q_infinity=0, mixed-pin covariance-square budget o(R^3), or relative-recovery divergence",
+    "uniform boundary mixing or critical heat-bath gap",
+    "quantitative fixed-R free/wired convergence rate adequate for growing R",
+    "new numerical kappa upper bound or certified critical numerical improvement",
+    "three-layer certificate dominates the one-layer certificate at the same block radius",
+    "full original non-Gaussian conformal spin-field scaling limit, all moments and all mesh parameters"
+  ],
+  "failure_records": [
+    "Absolute thin/thick gains are summable along doubling scales and therefore do not force relative recovery divergence.",
+    "Thin-plane centers outside grid intersections lack a T-measurable original full-star score.",
+    "Free/wired substitution requires osc(c_R)*TV payment; c_R is not asserted monotone in wiring.",
+    "Crude growing-block TV payment is O(R^7 times the maximum pair gap), so local uniqueness cannot be swapped with a growing-block limit.",
+    "Rank-one Gaussian prediction K=11^T/n has vanishing diagonal and operator norm one but volume collective prediction; this is not a counterexample within the Ising model.",
+    "Fixed local covariance estimates or dynamical ergodicity cannot supply the missing growing-boundary uniformity."
+  ]
+}

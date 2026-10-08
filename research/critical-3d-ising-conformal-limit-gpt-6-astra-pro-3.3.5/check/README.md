@@ -70,3 +70,46 @@ The nonlinear-prediction script was run by nonlinear_frontier: 62,208 exact cont
 The accepted-domain script was run by accepted_geometry: all 59,049 nested pairs of five-vertex graphs, 944,784 even-moment comparisons and 59,049 full-marginal TV bounds with sharp factor 1/2; local insertion and pair-loss checks on four graphs; forest, cycle and diamond calibrations. Elapsed time in its JSON describes the author's run and is not a deterministic mathematical datum.
 
 Root read both branch scripts and complete reports, then copied them byte-exactly into this directory. No duplicate root execution is claimed. Independent mathematical reviews are separate from all three author calibrations. No finite enumeration proves critical asymptotics, a positive original Binder gap or the original conformal limit.
+
+## Batch 13
+
+From this unit directory:
+
+- uv run --offline python check/boundary_recovery_check.py
+- uv run --offline python check/accepted_cost_check.py
+- uv run --offline python check/posterior_information_check.py
+- uv run --offline python check/boundary_recovery_review_check.py
+
+All four scripts use only the standard library and write their JSON next to the script.
+The posterior script preserves its original scratch filename in its docstring; the command above is the durable equivalent.
+
+The boundary checker covers 36 exact integer separator geometries, 98 thin-tail and 96 thick-tail rational cases.
+Root changed only its two output-location lines to use the script directory and durable output basename, ran this
+portable copy once, and checked that every output byte equals the author's original JSON. The algorithm was unchanged.
+This is a portability verification plus the same finite geometry check, separate from the nonauthor BR proof review.
+
+The accepted-cost checker analytically integrates every current multiplicity into exact parity/support factors.
+At tanh(beta)=1/5 it checks 64 finite graphs, 16384 marked channels, 3648 positive nonconnection/parity laws,
+22656 conditional edge probabilities and 11136 exact lifted accepted-record equalities, including diagonal partners.
+Its finite records aggregate internal parity/support rather than enumerate every integer count separately.
+Ladder and rational flow/tail constants are also checked. The script and original output were copied byte-exactly.
+
+The posterior checker includes 20 exact rational erasure-moment cases, 20 binary Gaussian-filter cases with two
+Simpson meshes, five exact convolved erasure laws and a seven-size rare-erasure counterexample.
+The Gaussian numbers are a numerical calibration, not certified quadrature errors; the two distinct asymptotic laws
+are proved analytically in PI27-PI30. Its script and original output were copied byte-exactly.
+
+Root read both complete latter scripts and reports without a duplicate execution. Author names, numerical limitations
+and original elapsed time remain accurate. The ST branch uses an exact two-spin analytic calibration in its manuscript.
+
+The separate boundary-review checker was written and run by the nonauthor BR reviewer, accepted_geometry.
+It sums all 512 spin configurations on a nine-vertex domain at tanh(beta)=1/5 under three actual fixed boundaries
+and three trace-free directions: nine exact conditional-variance, observable-score and lower-bound checks.
+The domain consists of a complete star and two nonadjacent hidden singleton blocks; it calibrates the local Gibbs
+mechanism, while the cube geometry is covered by the general proof and the author's separate count script.
+It also checks all 52 partitions of five labelled points and 358 ordered partition pairs, including 50 nontrivial
+equalities for the factor 1/2 in the cluster-coloring TV bound. Root read the full script and report and copied both
+byte-exactly, without claiming a duplicate run. The JSON binds the executed script's SHA256.
+
+None of these checks estimates a critical exponent, proves the original positive Binder gap or replaces the original
+non-Gaussian conformal-limit problem.
