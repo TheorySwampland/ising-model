@@ -2,6 +2,8 @@
 
 Research date: 2026-10-08. This note proves a discrete shape identity, a sublinear segment-shift free-energy bound, and a positive summable interaction of the two endpoint extensions. It uses the actual critical signed state and no continuum translation generator. The resulting spectral measure describes a finite segment shifted by one lattice step; it is distinct from the vector spectral measure in [vector-response.md](vector-response.md).
 
+The subsequent [periodic shape theorem](periodic-shape-cost.md) strengthens the finite unit-strength cost to \(-\log H_N=O(\log N)\), and the endpoint interaction to \(\mathcal E_N\le8\beta_c^2K_{\rm IR}^2/(N+1)^2\). Its proof uses the zero pressure established here and the later general signed energy comparison. A polynomial lower bound on \(H_N\) still does not imply a positive limiting overlap.
+
 ## Geometry and statement
 
 Write \(\beta=\beta_c\), and use the straight twist of [vector-response.md](vector-response.md): the negative bonds are
@@ -470,7 +472,7 @@ The reflection and gauge transformation compare two entire straight line positio
 
 In particular, the probability measure \(\nu\) in (2) is the spectral measure of a boundary-changing segment insertion. The centered vector covariance uses the different measure \(\rho\) in [line-spectral.md](line-spectral.md). No inequality here transfers the support, sum rule, or inverse moment from \(\nu\) to the low-energy tail of \(\rho\). A continuous interpolation of the flipped coupling is a line with weakened real couplings at intermediate values, not a geometrically translated lattice line. Treating its derivative as the physical displacement would add an unproved matching premise.
 
-What remains unresolved is a width-uniform positive lower bound on the endpoint overlap, a power law for \(H_N\), a comparison to the straight-line vector channel, and the continuum shape derivative. The exact finite-width overlap (13) supplies a concrete object for that next comparison; (3) and (6) are already unconditional critical-lattice estimates.
+What remains unresolved is a width-uniform positive lower bound on the endpoint overlap, an asymptotic power law for \(H_N\), a comparison to the straight-line vector channel, and the continuum shape derivative. The later polynomial lower bound controls one side of the possible decay but does not identify its asymptotic form. The exact finite-width overlap (13) supplies a concrete object for that next comparison; (3) and (6) are already unconditional critical-lattice estimates.
 
 ## Review and dependency
 
