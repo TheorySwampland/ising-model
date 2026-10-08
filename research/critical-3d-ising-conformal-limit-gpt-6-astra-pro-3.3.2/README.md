@@ -4,6 +4,38 @@ This is an independent research unit for the [complete fixed-lattice target](inp
 
 ## Latest research batch
 
+The twenty-ninth batch continues the fully read-back batch28 research and handoff. Actual starting main **b9d27e43ef76af11e94510a562fdfc328906085d** has **573** exact own files. The [resumption record](input/batch29-resumption.md) and [source index](input/batch29-source-index.json) bind the saved state and reader-specific source scopes; other units remain equal-status, read-only sources.
+
+### Actual collision-conditioned occupied branches
+
+Fix a nonzero nonnegative compact smooth self-source \(f_R(x)=f(x/R)\). The original four-mark law uses two sourced currents with no added vacuum color, and conditions on the actual event \(E_4\) that all four physical locations belong to one union component. Repeated marks remain included. With \(D_R=-\kappa_4(M_{f_R})\), \(V_R=E M_{f_R}^2\), its probability is \(\delta_R=D_R/(2V_R^2)\).
+
+The [CPB theorem](work/collision-conditioned-branch-mass.md) and its [complete non-author review](work/review-collision-conditioned-branch-mass.md) give
+\[
+E_{\widehat Q_R}\sum_{z\in K}e^{-\|z-Rz_0\|_1/R}
+ 1_{\{\deg_{\operatorname{supp}(n_1+n_2)}(z)\ge3\}}
+\ge c_f\chi_R
+\]
+for every sufficiently large real R. The free outer-box limit is taken first at each fixed R and identified with the actual conditional current law. A single Jensen step applied to the unconditioned WB exponential inequality pays \(\log(1/\delta_{n,R})\); the all-equal marks give \(\delta_{n,R}\ge c_fR^{-7}\). The credited OC occupation theorem and the non-strict susceptibility lower bound absorb this loss. No independence under collision conditioning is assumed.
+
+For every fixed A, \(\mathcal B_{AR}=\sum_{\|x\|_\infty\le AR}G(x)^2\le C_A\sqrt{\chi_R}\). Hence this specified conditional branch mean divided by the bubble diverges. The observer is positive on the full lattice, so this is not a hard-window branch statement. It supplies neither a conditional susceptibility-scale lower tail nor a native odd-edge energy. Unconditional formulas still contain \(\delta_R\) or \(D_R\).
+
+### Why native branch abundance alone is insufficient
+
+For the unchanged full Gaussian source, set \(F_N=G*w_N\), \(V_N=\langle w_N,Gw_N\rangle\) and \(\mathcal L_N(S)=F_{N,S}^{\mathsf T}G_S^{-1}F_{N,S}\). The [SE proof](work/signed-native-energy-geometric-obstruction.md), with a [separate complete non-author review](work/review-signed-native-energy-geometric-obstruction.md), gives for \(S\subseteq\Lambda_r\cup P\), \(|P|\le m\), \(1\le r\le R/(4\sqrt3)\), \(R\le N\),
+\[
+\frac{\mathcal L_N(S)}{V_N}
+\le C\frac{\chi_N}{N^3}
+\left(m+\frac{R^3}{\chi_R}+\frac{r^7}{R^4}\right).
+\]
+This actual-state upper bound requires no power exponent and allows signed optimal predictor coefficients. Its proof combines a uniform finite-dimensional covariance lower bound, Gaussian-source spatial flatness and an auxiliary-source projection estimate.
+
+Under the separate assumption \(G(x)\asymp(1+\|x\|_\infty)^{-p}\), \(1<p\le3/2\), it constructs legal native parity graphs with \(|S_N|\asymp N^p\), endpoints separated by order N and at least \(cN^p\) degree-four vertices in the native odd-edge graph, while \(\mathcal L_N(S_N)/V_N\asymp N^{1-p}\to0\). The graph has positive weight in each containing finite box; no growing-record probability estimate is asserted. All subset-based linear predictors are covered by the same upper bound. Full nonlinear prediction and the actual native-law average remain outside this proof.
+
+The original problem remains open. A positive original fourth deficit, fixed pure-power normalization, full limiting-law uniqueness and the specified conformal/OS field still require additional estimates. The present results sharpen which geometric and probabilistic information a successful original-law argument must use.
+
+## Twenty-eighth batch (retained)
+
 The twenty-eighth batch starts from **561** exact own files on actual main **995e3259167d8cbda3e8b6b28ae0d73178d0737a**, following the verified batch27 publication and handoff. The [resumption record](input/batch28-resumption.md) keeps the original target and precise provenance. Other units remain equal-status, read-only sources.
 
 ### A fixed proportion of weighted component mass is occupied branching

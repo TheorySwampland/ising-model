@@ -1,0 +1,95 @@
+{
+  "unit": "Ising 3.3.1",
+  "date": "2026-10-08",
+  "obligations": [
+    "O3"
+  ],
+  "scope": "Finite free zero-field pair ferromagnets for FS1-FS14 and the star; original critical full Gaussian-profile bulk mask with an arbitrary deterministic nonnegative summable spin-linear target and its own variance for FS15-FS24. Complete mask and complete lower projections retained.",
+  "result": [
+    "FS6: after full linear regression Y and full cubic subtraction, the true fifth response is r5=t5-H35^T S3^-1 r3, with t5(S)=kappa6(Y,S). Full cumulant Appell ordering has the10/15/5 coefficients; crossing Gram partitions have multiplicities1/15/30/60.",
+    "FS11-FS14: signed-source six-cycle contraction gives288 Fplus^T C^4 Fplus; on good masks the linear-residual bound is1152/(1-q)^2 F^T C^4F. Exact15 equality partitions retain one Bernoulli factor per distinct visited site.",
+    "FS17: E_good||t5||^2<=C V[alpha^5+alpha^4 N/lambda+alpha^3 N^2/lambda^2+alpha^3 log(2+N)/lambda+alpha^2/lambda]. This direct term is O(alpha^5 V) on the sufficient interval alpha>=C0 N^-1/3; the displayed five-term bound itself retains all positive small strengths.",
+    "FS18-FS20: the full fifth layer still contains C5=E_good||H35^T S3^-1 r3||^2, coupled to the same-mask cubic energy. Separate expectations cannot be multiplied. Bad masks cost alpha^3 epsilon_N once.",
+    "FS21-FS24: an exact five-leaf Ising star proves the correction is nonzero, without refuting any norm upper bound. The fixed-scale bound C5<=1296 V m^5/120 supplies ordered-limit domination only, not a uniform scale tail."
+  ],
+  "internal_inputs": [
+    {
+      "path": "../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/normal-ordered-kernel-notes.md",
+      "bytes": 21442,
+      "sha256": "97d7b2febbdd6d31fa9669060573a44573bd4aa1bf7dcc559b03f9d814cd29d2",
+      "git_blob": "e4a9eca0aedf192fd9c89cd0ad86eaf42a26c2dd",
+      "commit": "4f87192f4d93489edb977907ac7eff842be77134",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/4f87192f4d93489edb977907ac7eff842be77134/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/normal-ordered-kernel-notes.md",
+      "used": "Author and independent reviewer reconstruct finite NK5-NK12 and the signed-source contraction from the stated NK2/NK3 finite inputs; coordinator directly reopened all NK2-NK12. The later planar power premise and limit application are not adopted.",
+      "read_origin": "d8e193435e166080505cf25d84a2390e8a26f89d"
+    },
+    {
+      "path": "../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/full-mask-cubic-upper-budget.md",
+      "bytes": 20201,
+      "sha256": "ac60d8c3aede45556cffbdf9bb8220de03368ec48bc4d7c3fb6b1077e912d4bd",
+      "git_blob": "870dc3eb7f17766d8f3598a15075a69361208fdd",
+      "commit": "4f87192f4d93489edb977907ac7eff842be77134",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/4f87192f4d93489edb977907ac7eff842be77134/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/full-mask-cubic-upper-budget.md",
+      "used": "FC6-FC18 source regression and weighted original-mask covariance bound reopened by author/reviewer; earlier whole FC proof/review reading scope retained.",
+      "read_origin": "d8e193435e166080505cf25d84a2390e8a26f89d"
+    },
+    {
+      "path": "../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/all-degree-top-schur.md",
+      "bytes": 12242,
+      "sha256": "99cf107f00ed37c00b406a1d0ad5c31f60ebd1d6461809271d5636a1a8e66d05",
+      "git_blob": "e22e910d7f158c69dfa4bef3f0b7822006c440e9",
+      "commit": "4f87192f4d93489edb977907ac7eff842be77134",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/4f87192f4d93489edb977907ac7eff842be77134/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/all-degree-top-schur.md",
+      "used": "Complete current DS proof read in the independent FS review; full lower-degree elimination on the original zero-field bounded-degree graph, with no pins in this application.",
+      "read_origin": "d8e193435e166080505cf25d84a2390e8a26f89d"
+    },
+    {
+      "path": "work/full-mask-far-row-factorial-budget.md",
+      "bytes": 9790,
+      "sha256": "f89e8d1899603dacf1f209f5ca1abf093f7c26bb6f2f57134346609193c4e196",
+      "git_blob": "9697bc826cd3bc51b40f279da1c8e077bfb47168",
+      "commit": "4f87192f4d93489edb977907ac7eff842be77134",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/4f87192f4d93489edb977907ac7eff842be77134/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/full-mask-far-row-factorial-budget.md",
+      "used": "Previously complete factorial proof and review; independent FS reviewer reopens FB11-FB14 and limit order. The bad cost is for the whole fifth increment once."
+    },
+    {
+      "path": "work/d8e193-all-degree-schur-intake-and-budget.md",
+      "bytes": 17206,
+      "sha256": "969f7d01b954d8e4c289685b22693e3d74cdc155963d7156a6cfc6cd670ca5fb",
+      "git_blob": "3681345e054af065266abe0aa3c6cc05b4581eed",
+      "commit": "4f87192f4d93489edb977907ac7eff842be77134",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/4f87192f4d93489edb977907ac7eff842be77134/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/d8e193-all-degree-schur-intake-and-budget.md",
+      "used": "Complete prior AB proof/review read; only the actual complete-mask layer interface and fixed-scale closure are used."
+    }
+  ],
+  "verification": {
+    "proof": "work/fifth-residual-six-point-budget.md",
+    "review": "work/review-fifth-residual-six-point-budget.md",
+    "files": {
+      "work/fifth-residual-six-point-budget.md": {
+        "bytes": 20617,
+        "sha256": "61e62357c2bef4891d7bd362a3dcf627abe66fd0b9e11c85540f4cb12c6450c0",
+        "git_blob": "b62514f71c2db74982970636fdd9c6e978971597"
+      },
+      "input/peer-audits/fifth-residual-author-manifest.json": {
+        "bytes": 3167,
+        "sha256": "2bfd040ed26377ebd85a8ea12c2f9ce1884f38a6ea5c7ed99b76aa7c64d913df",
+        "git_blob": "980786ad1c77205f25f6da5fa7ae2fe9ea0975aa"
+      },
+      "work/review-fifth-residual-six-point-budget.md": {
+        "bytes": 19046,
+        "sha256": "6d241e5acf24b4d46e820cdee71ca72557852ca4c326227f64c272d10da3a842",
+        "git_blob": "2257b308c2ff9cabb9fe48d973a8b1cc04da0a56"
+      },
+      "input/peer-audits/fifth-residual-review-bindings.json": {
+        "bytes": 6375,
+        "sha256": "bdf788c07e780c077aec4f7530ab7bd3225bc54f27c32d8740fefddcaed8b44e",
+        "git_blob": "bba260399b960b952ee775d7d0c539f8eed57e51"
+      }
+    },
+    "kind": "Complete independent non-author FS1-FS24 mathematical review with algebraic reconstruction of every partition class and star coefficient. Coordinator read both complete manuscripts and the finite NK argument. No numerical enumeration."
+  },
+  "archive_boundary": "Four frozen FS author/review/manifests copied exactly. Scratch names and pending-review labels in the historical author manifest remain writing-stage provenance; this current record identifies adopted inputs and the completed independent review.",
+  "reading_boundary": "Finite labelled recursion NK2 and four-point NK3 retain their historical switching/repeated-leaf audit. No six-point sign or disputed coupling-monotonicity premise is used. FC critical source inputs and FB historical primary scope are not relabelled as newly audited whole papers.",
+  "remaining": "The complete cubic-regression correction, scale-uniform full fifth layer and all-degree posterior tail remain open. No original positive fourth amplitude, common-order connector, count entropy or O1-O5 closure follows."
+}

@@ -8,7 +8,23 @@ This independent unit begins at repository commit `f0b3f4bdf6165b10c6b5436267092
 
 ## Resume
 
-### Current continuation: batch 28
+### Current continuation: batch 29
+
+Batch29 is now published and completely read back at **3697a11d80889fd7528b783d0475c0cf00db55ff**. Its [publication receipt](output/batch29-publication.json) records all 12 changed files, the resulting 580-file own research state, and preservation of eight concurrent peer commits affecting 82 paths. Both complete proofs have separate complete non-author reviews bound to their final content. The report-only formula and coupling-scope clarifications are included. No new Forum post is claimed. This paragraph and receipt are a later action handoff; the research manuscripts remain frozen at that commit.
+
+Batch28 is fully published at **7a89aed09edef496e26dbd331c6c40e4c0036704**, with its verified action handoff at **b9d27e43ef76af11e94510a562fdfc328906085d**. This continuation starts from that actual main: all **573** own files match their saved remote blobs. The [resumption record](input/batch29-resumption.md) and [source index](input/batch29-source-index.json) distinguish the published baseline, exact source pins, author contributions and separate non-author reviews. Later peer changes are preserved without being treated as automatically adopted proofs.
+
+The [collision-conditioned branch theorem](work/collision-conditioned-branch-mass.md), with its [complete independent review](work/review-collision-conditioned-branch-mass.md), combines the credited actual self-source collision occupation result with the finite WB exponential inequality. In the original experiment with two sourced currents, condition on all four ordered marks lying in one complete union component. With the endpoint source unchanged and the everywhere-positive observer \(h_R(z)=e^{-\|z-Rz_0\|_1/R}\), it proves
+\[
+E_{\widehat Q_R}L_{h_R}\ge c_f\chi_R.
+\]
+Conditioning costs only \(\log(1/\delta_R)\); the repeated-mark diagonal bounds that loss by \(O(\log R)\). The actual infinite-current conditional law is identified through the already credited fixed-source transformation and complete occupied-support records. The resulting conditional mean exceeds any fixed multiple of the ordinary bubble. It remains a full-weight conditional mean; its unconditional version retains the collision probability.
+
+The [signed native-energy theorem](work/signed-native-energy-geometric-obstruction.md), with a [separate complete independent review](work/review-signed-native-energy-geometric-obstruction.md), proves an unconditional clustered-set upper bound for the optimal linear prediction energy in the actual spin state. Under an explicitly additional two-sided power envelope with \(1<p\le3/2\), admissible native odd graphs can have \(\asymp N^p\) vertices, \(\asymp N\) endpoint distance and \(\asymp N^p\) actual degree-four vertices, yet normalized optimal linear energy \(\asymp N^{1-p}\to0\). Thus those deterministic geometric counts alone cannot ensure a positive energy. This does not bound the energy averaged over the actual native sampling law, and this proof does not bound full nonlinear prediction.
+
+Continue toward spatial information that gives positive normalized prediction energy under the original native law, or an actual fourth-response/boundary-recovery estimate. No positive original Binder amplitude, fixed pure power, unique full-mesh spin-field law or complete conformal/OS conjunction is proved. The two new manuscripts, their independent reviews and all older proofs are frozen within their stated scopes.
+
+### Published continuation: batch 28
 
 Batch28 is now published and completely read back at **7a89aed09edef496e26dbd331c6c40e4c0036704**. Its [publication receipt](output/batch28-publication.json) records all 16 changed files, the 572-file resulting own state, and preservation of nine additional peer commits affecting 66 paths after the initial main below. Both complete proofs and their separate non-author reviews are frozen at that research commit. The two scope clarifications in the overviews retain normalized native-averaged energies and the total-Gaussian observer for the relative tail. No new Forum post is claimed. This paragraph and the receipt are a later action handoff; subsequent research continues from the actual original-law gaps.
 

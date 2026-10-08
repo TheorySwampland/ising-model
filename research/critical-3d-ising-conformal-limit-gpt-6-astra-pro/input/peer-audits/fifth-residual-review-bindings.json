@@ -1,0 +1,137 @@
+{
+  "unit": "Ising 3.3.1",
+  "reviewer": "survey_geometry",
+  "reviewer_is_author": false,
+  "verdict": "PASS: FS1–FS24; no mandatory mathematical or source correction",
+  "author": {
+    "path": "/workspace/scratch/d998ab81ec4d/peer-read/fifth-residual-six-point-budget.md",
+    "bytes": 20617,
+    "lines": 347,
+    "sha256": "61e62357c2bef4891d7bd362a3dcf627abe66fd0b9e11c85540f4cb12c6450c0",
+    "git_blob": "b62514f71c2db74982970636fdd9c6e978971597"
+  },
+  "author_manifest": {
+    "path": "/workspace/scratch/d998ab81ec4d/peer-read/fifth-residual-six-point-budget.json",
+    "bytes": 3167,
+    "lines": 69,
+    "sha256": "2bfd040ed26377ebd85a8ea12c2f9ce1884f38a6ea5c7ed99b76aa7c64d913df",
+    "git_blob": "980786ad1c77205f25f6da5fa7ae2fe9ea0975aa"
+  },
+  "review": {
+    "path": "/workspace/scratch/d998ab81ec4d/peer-read/review-fifth-residual-six-point-budget.md",
+    "bytes": 19046,
+    "lines": 197,
+    "sha256": "6d241e5acf24b4d46e820cdee71ca72557852ca4c326227f64c272d10da3a842",
+    "git_blob": "2257b308c2ff9cabb9fe48d973a8b1cc04da0a56"
+  },
+  "peer_fixed_commit": "d8e193435e166080505cf25d84a2390e8a26f89d",
+  "source_bytes": [
+    {
+      "path": "/workspace/scratch/d998ab81ec4d/peer-read/d8e193-normal-ordered-kernel-notes.md",
+      "bytes": 21442,
+      "lines": 527,
+      "sha256": "97d7b2febbdd6d31fa9669060573a44573bd4aa1bf7dcc559b03f9d814cd29d2",
+      "git_blob": "e4a9eca0aedf192fd9c89cd0ad86eaf42a26c2dd",
+      "fresh_read_scope": "Read first 285 lines, including complete sections 1–3 NK2–NK12; finite NK5–NK12 independently reconstructed from retained NK2/NK3; no planar power input imported."
+    },
+    {
+      "path": "/workspace/scratch/d998ab81ec4d/peer-read/d8e193-full-mask-cubic-upper-budget.md",
+      "bytes": 20201,
+      "lines": 357,
+      "sha256": "ac60d8c3aede45556cffbdf9bb8220de03368ec48bc4d7c3fb6b1077e912d4bd",
+      "git_blob": "870dc3eb7f17766d8f3598a15075a69361208fdd",
+      "fresh_read_scope": "Read first 245 lines; FC6–FC18 independently reconstructed for signed source envelope and original weighted covariance/mask."
+    },
+    {
+      "path": "/workspace/scratch/d998ab81ec4d/peer-read/d8e193-all-degree-top-schur.md",
+      "bytes": 12242,
+      "lines": 226,
+      "sha256": "99cf107f00ed37c00b406a1d0ad5c31f60ebd1d6461809271d5636a1a8e66d05",
+      "git_blob": "e22e910d7f158c69dfa4bef3f0b7822006c440e9",
+      "fresh_read_scope": "Read complete current 226-line DS1–DS15 author; complete quotient constant and original-graph/pin scope checked."
+    },
+    {
+      "path": "/workspace/scratch/d998ab81ec4d/peer-read/full-mask-far-row-factorial-budget.md",
+      "bytes": 9790,
+      "lines": 277,
+      "sha256": "f89e8d1899603dacf1f209f5ca1abf093f7c26bb6f2f57134346609193c4e196",
+      "git_blob": "9697bc826cd3bc51b40f279da1c8e077bfb47168",
+      "fresh_read_scope": "Read lines 140–277 including FB11–FB14 and limit order; prior complete factorial tail proof retained as audited input."
+    },
+    {
+      "path": "/workspace/scratch/d998ab81ec4d/peer-read/d8e193-all-degree-schur-intake-and-budget.md",
+      "bytes": 17206,
+      "lines": 196,
+      "sha256": "969f7d01b954d8e4c289685b22693e3d74cdc155963d7156a6cfc6cd670ca5fb",
+      "git_blob": "3681345e054af065266abe0aa3c6cc05b4581eed",
+      "fresh_read_scope": "Complete author and complete independent non-author review read immediately before this task; exact full-mask/Tonelli interface used, not a fresh audit of all historical AB sources."
+    }
+  ],
+  "proof_checks": [
+    {
+      "range": "FS1–FS6",
+      "result": "Multilinear cumulant normal ordering includes all 10/15/5 contractions; exact complete linear then cubic projection, proper transpose and same full mask."
+    },
+    {
+      "range": "FS7–FS8",
+      "result": "Crossing-even eight-label partitions have counts 1,15,30,60 including physical label overlaps; full linear cross correction retained."
+    },
+    {
+      "range": "FS9–FS12",
+      "result": "Signed source is summed before minimization; arbitrary nonnegative virtual matching weights obey NK lemma; cycle/path constants 576,288 and 1152/(1-q)^2 correct."
+    },
+    {
+      "range": "FS13–FS14",
+      "result": "All 15 nonconsecutive equality patterns checked algebraically with each distinct inclusion probability once; no positive-semidefinite C assumption."
+    },
+    {
+      "range": "FS15–FS17",
+      "result": "Original Gaussian-profile Bernoulli source law; uniform-center beta_p shell sums and all five alpha/N/lambda powers correct; stated alpha interval is sufficient only for direct t5."
+    },
+    {
+      "range": "FS18–FS20",
+      "result": "Complete fifth quotient and one bad-mask cost; cubic correction left unestimated, correlated factors not separately averaged."
+    },
+    {
+      "range": "FS21–FS23",
+      "result": "Five-leaf star formal repeated-label cumulants and 10-triple correction recomputed exactly; nonzero identity obstruction only."
+    },
+    {
+      "range": "FS24",
+      "result": "W5 sup norm 36 gives 1296/120 V_X m^5 fixed-scale domination; correct ordered outer/source/full-mask passage, no uniform degree-tail inference."
+    }
+  ],
+  "retained_historical_inputs": [
+    "NK2 finite labelled-current recursion and NK3 current four-point/repeated-mark source audit",
+    "FC17 original critical infrared, Gaussian source and susceptibility input chain",
+    "Earlier full FB factorial far-row proof and its recorded sources"
+  ],
+  "not_claimed": [
+    "No fresh complete primary-paper audit",
+    "No new numerical or symbolic enumeration",
+    "No complete fifth-degree or full-posterior alpha^5 bound",
+    "No original-scale control of C5",
+    "No positive Binder amplitude, ordinary Gamma or count-entropy lower/transfer",
+    "No resolution of original O1–O5",
+    "No adoption or rejection of unread later Binder-sensitive cubic result"
+  ],
+  "original_obligations": {
+    "O1": "open",
+    "O2": "open",
+    "O3": "open",
+    "O4": "open",
+    "O5": "open"
+  },
+  "mutations": {
+    "author_modified": false,
+    "repository_modified": false,
+    "peer_modified": false,
+    "outputs": [
+      "peer-read/review-fifth-residual-six-point-budget.md",
+      "peer-read/review-fifth-residual-six-point-budget.json"
+    ]
+  },
+  "mathematical_tests_run": false,
+  "primary_sources_reopened": false,
+  "mandatory_corrections": []
+}

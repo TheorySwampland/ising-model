@@ -2,7 +2,31 @@
 
 第一阶段固定接续记录：[九个已发布批次与原始开放前沿](continuation-2026-10-07.md)；[逐批实际父提交、完整树核验和文件哈希](continuation-publication-2026-10-07.json)。[272d7a69 来源核查](../input/concurrent-refresh-272d7a69.md)和 [52d694c8 新批次核查](../input/concurrent-refresh-52d694c8.md)保留各自固定时间的来源及缺口。后续最新结果置于本页前端；以下历史状态与较旧待办以明确的后继证明为准。
 
-更新：2026-10-07 UTC，DU／RA／RY／HF及完整复核通过：条件完整形式归纳、单坐标raising、一般pins重排、完整倒数flag／热浴对偶及外场Hessian已证明，旧paired-defect的未pin前两层应用已建立。实际全层／全允许pins混合预算仍未证明，不能据此宣称次数尾或CP17。FA、FE、BCU及此前结果保持范围。**原始联合问题尚未解决。** 完整题面见[input/problem.md](../input/problem.md)，[本批来源与缺口](../input/raw-degree-operator-source-audit.md)已保存；其他unit地位平等且只读。
+更新：2026-10-07 UTC，SB／OE及完整复核通过；同一SQ序列得到全正强度原完整三次增益≤Cα³V(δ^{2/3}+R^{-1})，以及严格次临界Riesz能量。全文复核peer WB／NP后，衔接出SQ极限分量与占据分支几乎必然非零、无原子、同支撑、维数至少3/2，并采用更强原生容量充分门槛。实际原生正容量／正第四幅度、完整posterior及CP17仍缺；已发布DU／RA／RY／HF保持其条件范围。**原始联合问题尚未解决。** [完整题面](../input/problem.md)与[本批来源](../input/sq-energy-source-audit.md)明确范围。
+
+## 最新 SQ 结果：全强度三次界与非零占据几何
+
+[SB](../work/square-root-scale-binder-cubic.md)与[完整非作者复核](../work/review-square-root-scale-binder-cubic.md)在原 SQ 序列上证明
+
+\[
+\frac{E_B(\|P_{3,B}X_R\|^2-\|P_{1,B}X_R\|^2)}{\alpha^3V_R}
+\le C(\delta_R^{2/3}+R^{-1}),\qquad0<\alpha\le\alpha_0.
+\]
+
+实际 Gaussian source、rational 独立 full mask 及全部三次优化系数不变。共同尺度阈值独立于正强度，允许任意快趋零 schedule；没有与 BCU 另一组记录尺度相交。weak L⁴、四点 MST 和完整回归指标碰撞均已逐项复核，peer factorial 坏行估计保留根节点入选概率。
+
+[OE](../work/record-scale-occupied-energy.md)及[非作者复核](../work/review-record-scale-occupied-energy.md)给原 sourced-plus-vacuum Gaussian 分量及其占据分支测度在 SQ 上的每个 s<3/2 Riesz 能量期望上界。结合已全文复核的 peer WB，最新[companion Proposition A](../work/occupied-energy-and-native-prediction-interface.md)给
+
+\[
+\alpha_*\mu\le\ell\le\mu\ \text{a.s.},\qquad
+\alpha_*=\tfrac12\tanh^4\beta_c.
+\]
+
+两测度在每个 SQ 共同子列极限均几乎必然非零、无原子、同零测集及同支撑，所有被充质量 Borel 集维数至少3/2；正规化概率测度的 s 能量具有 r<1/3 阶矩。WB 比较本身覆盖大实尺度子列极限，新的能量结论仅覆盖 SQ。有限宽度负矩与临界 s=3/2 能量未得到。
+
+同一 companion 的 Proposition B 复用 peer NP 给更强原生充分门槛：c=E_native Cap₊/V 时 δ≥1−√(1−c)≥c/2。实际 native 容量下界仍缺；增广占据几何不能换成原生奇边几何。没有正三次增益、正第四幅度或完整 posterior 上界。
+
+[root 完整整合复核](../work/review-square-root-geometry-and-cubic.md)、[来源与阅读范围](../input/sq-energy-source-audit.md)、[精确manifest](../input/sq-energy-source-manifest.json)、[第39批发布回读](../input/publication-batch39.json)和[已发送Forum记录](../input/forum-raw-degree-2026-10-07.json)已保存。固定纯幂全场F、全序列与完整SCT仍开放；其他unit只读且地位平等。
 
 ## 最新次数空间结果：完整形式归纳与明确的全层缺口
 
