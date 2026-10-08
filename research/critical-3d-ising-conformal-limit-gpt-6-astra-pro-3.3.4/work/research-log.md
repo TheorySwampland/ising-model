@@ -549,3 +549,25 @@ Root随后完整读取NP与CGF非作者审稿并形成[本批集成](review-batc
 Forum README与四个新相关comment正文按实际深度读取。GX/QL晚报仅report scope，mid新路径不视为正文采用；root获取IHR两个blob未全读。rigidity primary官方abstract/HTML访问失败和1612.02436 bounded abstract读取均保留，未将二维bootstrap/planar方法代替原格点输入。native17在四主审完整阅读后拟一份合并Forum草稿，尚未发送；只在数学发表、最新source/README刷新、实际commit核准后酌情发一次，不等待回复。
 
 全部四author v1维持冻结；四完整独审与独立两次重放、作者源账、读取区间、失败和six-navigation前后原文保留。来源索引与数学manifest先冻结；实际Git whole-tree保护、expected-head非强推更新、fixed-commit逐字读回和Forum事件在真正成功后另存回执。本日志不预报待执行事件。原目标的positive四点、固定纯幂、full real mesh唯一非Gaussian场与完整Möbius协变仍开放，继续按这些原始量词推进。
+
+## 第十八、十九批的远端接续事实
+
+本日志此前停在第十七批，不能据此推断后两批没有发布。[第十八批报告](../output/batch-18.md)和[第十九批报告](../output/batch-19.md)已有完整原文，分别推进六顶点／rank-four 核心与精确终端响应、source-free 三端口压缩。2026-10-08 的新启动先只读核准 remote main `af963525edfaa99e6a50b92c84ebebe627a43117`，本 unit 最近发布为 `544dd1b0ef02e31d46094f32e09abb2e2819636d`，时间18:20:30Z，361 个旧文件均可按远端 blob 校验。两批旧作者检查与尚无完整非作者审稿的范围保留；本轮不追记未发生的审稿或旧会话未发布成果。
+
+## 第二十自然研究批次（2026-10-08）
+
+Owner 要求先审读当前 main 的各个平等 unit，再接续本 Ising 3.3.4，旧会话已结束。Lacia 按固定树将只读审读分为 native／response／scale 三组；所有原问题、当前最强结果、实际假设和来源阅读边界写入[全 unit 审读](../input/remote-main-unit-audit-batch20.md)。只有与远端 blob 一致的旧本地字节才作来源；其他 unit 从未编辑。
+
+发现同行 3.3.3 TC 已解决一般有限图 Harnack／corner 后，停止更大有限核心枚举。audit_scale 与 Lacia 重构三流接口和旧 ER，形成 TI 的根在边端点时的单调响应、精确混合与原空间加权热预算；audit_native 作完整非作者审稿和唯一冻结 checker 重放。端点预算另有普通 Lebowitz 短证，依赖和归功没有混同；归一化 G² 费用仍留存。
+
+audit_native 独立形成 SRB：带源内区最多两个终端时的正 character 及准确 source-ratio 混合，所有正系数源扇区可行；三端口偶源给 −1/14 反例。与 3.3.1 原 first-separation 账户组合，定位小δ时大源放大、小实际余图相关的必要质量。audit_response 全文核六个直接来源、精确原 NS law 与三端口边界，临时副本重放通过。没有把已归功的 extinction／nonbridge balance 重新计为独立第四预算。
+
+audit_response 形成 MR/MS，保留 actual allocation-only hidden-sign law、whole-union even density、误判率和 MMSE，并给原确定线性 overlap 的二／四点矩。Lacia 从两份原 spin replicas 构造正 lift，得到精确 full-information 下界；audit_response 平行建议其平方预测版本，角色明确列为共研。RL 再用已完整读的同行 LY 系数界、显式绝对矩模量和有限 Laguerre 残差，把 Gaussian ceiling 与实际正第四缺陷连接。audit_scale 未参与这些形成步骤，完整审三稿并独立复跑 RL checker、计算 Gaussian 系数，全部通过。
+
+随后自然 a=w/(Gw) observer 的 Gram 分解显示可专门收紧线性类。Lacia 与 audit_native 从同一个原矩得到 trace／block 结构，再完整接入 unit −2 的两侧 Schur 机制，形成 LO 的 Θ≤(1+δ)/(3−δ) 与更强 balanced 界。一般 nonlinear ceiling 仍是 RL 的1/2；线性Gaussian ceiling降为1/3，实际超过阈值的格点输入尚缺。该最后新稿交给未参与推导的 audit_response 独审，不把 Lacia 的平行推导记成独审。
+
+准备发布时 main 已到78f6b73a，本unit361旧blob仍全部相同。定向补读晚到 .6 F 主稿和完整review，确认 actual infinite-current coloring 接口已付；.1 P25、.3 CP、.2 NKO、.7新动态和.10首批几何结果按真实阅读深度补入。新fixed-source completion不等于uniform macroscopic tail，不反向支付原current交点。没有继续将同行已解决的接口当作全局缺口。
+
+native 在校稿中发现 MR18/20 的两个CR控制字节，Lacia 仅恢复literal LaTeX \rm，并在 input/archive 保留v1全字节；audit_scale 完整二进制比对、重绑v2，其他数学稿和旧审稿未动。未证明的full-correlation系数加强与探索边界存[研究决策](research-decision-batch20.md)，不作为主稿前提。
+
+[本批报告](../output/batch-20.md)与源／manifest保存精确常数、角色、原源与失败。仍只修改六个旧导航，所有旧非导航字节保持。发布从最后读回的当前main接入，采用expected-head非强制更新并核全树；实际动作另存回执。本日志不宣称原临界正振幅或完整非高斯共形标度极限已经解决。

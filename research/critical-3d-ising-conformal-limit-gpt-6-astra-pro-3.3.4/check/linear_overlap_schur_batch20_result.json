@@ -1,0 +1,376 @@
+{
+  "status": "PASS",
+  "arithmetic": "exact Fraction; original tilted replica law and rational SPD solve",
+  "graph_count": 9,
+  "count": {
+    "replica_atoms": 6008,
+    "positive_pivots": 236,
+    "zero_semidefinite_pivots": 42,
+    "observer_gram_and_bound": 78,
+    "sources": 26
+  },
+  "case": [
+    {
+      "name": "single",
+      "sources": [
+        {
+          "w": [
+            "1"
+          ],
+          "delta": "1",
+          "theta_opt": "1",
+          "theta_balanced": "1",
+          "upper_all_linear": "1"
+        },
+        {
+          "w": [
+            "1/2"
+          ],
+          "delta": "1",
+          "theta_opt": "1",
+          "theta_balanced": "1",
+          "upper_all_linear": "1"
+        }
+      ]
+    },
+    {
+      "name": "independent3",
+      "sources": [
+        {
+          "w": [
+            "1",
+            "0",
+            "0"
+          ],
+          "delta": "1",
+          "theta_opt": "1",
+          "theta_balanced": "1",
+          "upper_all_linear": "1"
+        },
+        {
+          "w": [
+            "1",
+            "1",
+            "1"
+          ],
+          "delta": "1/3",
+          "theta_opt": "1/3",
+          "theta_balanced": "1/3",
+          "upper_all_linear": "1/2"
+        },
+        {
+          "w": [
+            "1/2",
+            "2/3",
+            "3/4"
+          ],
+          "delta": "11953/32761",
+          "theta_opt": "11953/32761",
+          "theta_balanced": "1/3",
+          "upper_all_linear": "22357/43165"
+        }
+      ]
+    },
+    {
+      "name": "edge2",
+      "sources": [
+        {
+          "w": [
+            "1",
+            "0"
+          ],
+          "delta": "1",
+          "theta_opt": "1",
+          "theta_balanced": "1",
+          "upper_all_linear": "1"
+        },
+        {
+          "w": [
+            "1",
+            "1"
+          ],
+          "delta": "3/4",
+          "theta_opt": "2/3",
+          "theta_balanced": "2/3",
+          "upper_all_linear": "7/9"
+        },
+        {
+          "w": [
+            "1/2",
+            "2/3"
+          ],
+          "delta": "833/1089",
+          "theta_opt": "569/825",
+          "theta_balanced": "139425/206497",
+          "upper_all_linear": "961/1217"
+        }
+      ]
+    },
+    {
+      "name": "path3",
+      "sources": [
+        {
+          "w": [
+            "1",
+            "0",
+            "0"
+          ],
+          "delta": "1",
+          "theta_opt": "1",
+          "theta_balanced": "1",
+          "upper_all_linear": "1"
+        },
+        {
+          "w": [
+            "1",
+            "1",
+            "1"
+          ],
+          "delta": "17/25",
+          "theta_opt": "200471/333000",
+          "theta_balanced": "5445/9353",
+          "upper_all_linear": "21/29"
+        },
+        {
+          "w": [
+            "1/2",
+            "2/3",
+            "3/4"
+          ],
+          "delta": "65771/91809",
+          "theta_opt": "35169416839/54986042361",
+          "theta_balanced": "185846491068/309794366011",
+          "upper_all_linear": "39395/52414"
+        }
+      ]
+    },
+    {
+      "name": "triangle3",
+      "sources": [
+        {
+          "w": [
+            "1",
+            "0",
+            "0"
+          ],
+          "delta": "1",
+          "theta_opt": "1",
+          "theta_balanced": "1",
+          "upper_all_linear": "1"
+        },
+        {
+          "w": [
+            "1",
+            "1",
+            "1"
+          ],
+          "delta": "1019/1250",
+          "theta_opt": "36838928633/50941664000",
+          "theta_balanced": "27405906125/37970864648",
+          "upper_all_linear": "2269/2731"
+        },
+        {
+          "w": [
+            "1/2",
+            "2/3",
+            "3/4"
+          ],
+          "delta": "14646227/17701250",
+          "theta_opt": "23896100105092349/32228456650999280",
+          "theta_balanced": "2674121936768785195/3644490581943481744",
+          "upper_all_linear": "32347477/38457523"
+        }
+      ]
+    },
+    {
+      "name": "square4",
+      "sources": [
+        {
+          "w": [
+            "1",
+            "0",
+            "0",
+            "0"
+          ],
+          "delta": "1",
+          "theta_opt": "1",
+          "theta_balanced": "1",
+          "upper_all_linear": "1"
+        },
+        {
+          "w": [
+            "1",
+            "1",
+            "1",
+            "1"
+          ],
+          "delta": "50177/74606",
+          "theta_opt": "44148954685266229/75902090474237596",
+          "theta_balanced": "4631794377139657/8052221877473308",
+          "upper_all_linear": "124783/173641"
+        },
+        {
+          "w": [
+            "1/2",
+            "2/3",
+            "3/4",
+            "4/5"
+          ],
+          "delta": "515447339401/747617893201",
+          "theta_opt": "6200302198187269297040367467589961/10334707614562829375775209265791761",
+          "theta_balanced": "115902145055281222518570465334282969/197476878048507425860469479121171794",
+          "upper_all_linear": "631532616301/863703170101"
+        }
+      ]
+    },
+    {
+      "name": "star4",
+      "sources": [
+        {
+          "w": [
+            "1",
+            "0",
+            "0",
+            "0"
+          ],
+          "delta": "1",
+          "theta_opt": "1",
+          "theta_balanced": "1",
+          "upper_all_linear": "1"
+        },
+        {
+          "w": [
+            "1",
+            "1",
+            "1",
+            "1"
+          ],
+          "delta": "141/224",
+          "theta_opt": "256122917/457040000",
+          "theta_balanced": "29143952656/56393414835",
+          "upper_all_linear": "365/531"
+        },
+        {
+          "w": [
+            "1/2",
+            "2/3",
+            "3/4",
+            "4/5"
+          ],
+          "delta": "87599091/146579449",
+          "theta_opt": "25012037569931055966547/47477013625355723675701",
+          "theta_balanced": "2093731326169237643712677568/4188249504597957825018929603",
+          "upper_all_linear": "58544635/88034814"
+        }
+      ]
+    },
+    {
+      "name": "disconnected4",
+      "sources": [
+        {
+          "w": [
+            "1",
+            "0",
+            "0",
+            "0"
+          ],
+          "delta": "1",
+          "theta_opt": "1",
+          "theta_balanced": "1",
+          "upper_all_linear": "1"
+        },
+        {
+          "w": [
+            "1",
+            "1",
+            "1",
+            "1"
+          ],
+          "delta": "1293/3362",
+          "theta_opt": "362801/970470",
+          "theta_balanced": "8036/21545",
+          "upper_all_linear": "4655/8793"
+        },
+        {
+          "w": [
+            "1/2",
+            "2/3",
+            "3/4",
+            "4/5"
+          ],
+          "delta": "37179041/87553449",
+          "theta_opt": "85052305950315736345/208735911835557996513",
+          "theta_balanced": "54766661588925/146121205121722",
+          "upper_all_linear": "62366245/112740653"
+        }
+      ]
+    },
+    {
+      "name": "cycle5",
+      "sources": [
+        {
+          "w": [
+            "1",
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "delta": "1",
+          "theta_opt": "1",
+          "theta_balanced": "1",
+          "upper_all_linear": "1"
+        },
+        {
+          "w": [
+            "1",
+            "1",
+            "1",
+            "1",
+            "1"
+          ],
+          "delta": "2663767/4774225",
+          "theta_opt": "8108908470077905967023095509/16648512542721917665175891975",
+          "theta_balanced": "44291009425417307543708285300/92638266856780299439914794873",
+          "upper_all_linear": "1859498/2914727"
+        },
+        {
+          "w": [
+            "1/2",
+            "2/3",
+            "3/4",
+            "4/5",
+            "5/6"
+          ],
+          "delta": "9000503366401/16003192159201",
+          "theta_opt": "248419249356541640646242744595308065534004549969/505184173830202363744808115286498192534745143169",
+          "theta_balanced": "2360445165442961410287874125679695437984320497998/4900480191447812281106854568753613617746489647023",
+          "upper_all_linear": "12501847762801/19504536555601"
+        }
+      ]
+    }
+  ],
+  "abstract_operator_calibration": [
+    {
+      "delta": "0",
+      "minimum_response": "3"
+    },
+    {
+      "delta": "2/11",
+      "minimum_response": "31/13"
+    },
+    {
+      "delta": "1/3",
+      "minimum_response": "2"
+    },
+    {
+      "delta": "2/3",
+      "minimum_response": "7/5"
+    },
+    {
+      "delta": "8/9",
+      "minimum_response": "19/17"
+    }
+  ],
+  "scope": "Finite diagnostic only. Abstract sharpness is not an Ising realization or critical recovery claim."
+}

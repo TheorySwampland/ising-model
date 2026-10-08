@@ -2,6 +2,21 @@
 
 本目录保存与证明中具体代数风险对应的精确检查。所有脚本只使用 Python 标准库；使用仓库规定的 `uv run` 执行。
 
+## 第二十批新增
+
+| 程序 | 验证对象 |
+|---|---|
+| `transport_intake_batch20.py` | 原六个有限图的根响应、单边混合与删边预算，含重复／重叠源和零分母的无除法形式 |
+| `source_ratio_budget_batch20.py` | 两端口内部源、外部源比、原 NS 完整 parity 法则、first-separation 预算与三端口反例 |
+| `replica_recovery_ceiling_batch20.py` | 正 replica lift、原观察矩、有限多项式平方身份、Laguerre Gaussian 积分与矩误差 |
+| `linear_overlap_schur_batch20.py` | 原线性 overlap 全空间有理优化、balanced／Schur 界及明确标注的抽象算子校准 |
+
+四个程序的冻结输出各经一次非作者临时副本重放，并逐字节匹配；实际角色和独立执行范围见各自非作者审稿及最终 [manifest](batch20-manifest.json)。MR/MS 的有限 spin 例是解析校准；格式修复只作二进制差分，不为它重跑数学。全部枚举用于核原法则、系数与边界，不能替代临界正幅度或尺度收敛证明。四个新脚本只使用 Python 标准库；LO 明确读取同批冻结 RL 的有限 fixture。
+
+在本 unit 目录可分别执行 `uv run python check/<程序名>`。结果 JSON 与冻结代码的 SHA、来源和实际作者／非作者动作由 manifest 及单独审稿记录。第十八批的大型核心计算本轮未重复执行；同行一般 TC 证明已覆盖该符号问题。
+
+## 历史检查入口
+
 在本单元目录运行：
 
 ```bash

@@ -1,0 +1,104 @@
+{
+  "status": "PASS",
+  "method": "exact Fraction spin and full parity laws",
+  "count": {
+    "boundary_source_checks": 24,
+    "external_ratio_checks": 1440,
+    "two_terminal_resolvent_checks": 2928,
+    "ns_atoms": 356,
+    "ns_prefixes": 1096,
+    "ns_bridge_source_checks": 1312,
+    "ns_first_pair_checks": 3188,
+    "zero_source_sectors": 16
+  },
+  "three_terminal_obstruction": {
+    "odd_coefficients": {
+      "0": "0",
+      "2": "5/14",
+      "4": "5/14",
+      "6": "0",
+      "8": "5/14",
+      "10": "0",
+      "12": "0",
+      "14": "-1/7"
+    },
+    "even_internal_source_coefficients": {
+      "0": "5/28",
+      "2": "0",
+      "4": "0",
+      "6": "5/28",
+      "8": "0",
+      "10": "5/28",
+      "12": "-1/14",
+      "14": "0"
+    },
+    "negative_even_pair_coefficient": "-1/14"
+  },
+  "ns_fixture": [
+    {
+      "n": 5,
+      "edge_count": 5,
+      "variance": "1068/41",
+      "delta": "37664/71289",
+      "expected": {
+        "prob": "1",
+        "loss": "53327/21894",
+        "full_cut": "1926559/897654",
+        "nonbridge": "318064/295569",
+        "X1": "197109/7298",
+        "X2": "53327/21894",
+        "Y1": "184904/7209",
+        "Y2": "318064/295569",
+        "high_correlation_1_1/4": "126865/21894",
+        "high_correlation_1_1/2": "0",
+        "bounded_amplification_1_2": "1539/7298",
+        "full_cut_amplification_1_2": "1897/3649",
+        "bounded_amplification_1_5": "1539/7298",
+        "full_cut_amplification_1_5": "7432/3649",
+        "correlation_product_1_1/16": "126865/21894",
+        "correlation_product_1_1/4": "0",
+        "high_correlation_2_1/4": "19073/21894",
+        "high_correlation_2_1/2": "0",
+        "bounded_amplification_2_2": "29225/21894",
+        "full_cut_amplification_2_2": "29225/21894",
+        "bounded_amplification_2_5": "29225/21894",
+        "full_cut_amplification_2_5": "29225/21894",
+        "correlation_product_2_1/16": "19073/21894",
+        "correlation_product_2_1/4": "0"
+      }
+    },
+    {
+      "n": 4,
+      "edge_count": 5,
+      "variance": "139/7",
+      "delta": "17533/19321",
+      "expected": {
+        "prob": "1",
+        "loss": "49988/8757",
+        "full_cut": "273380/61299",
+        "nonbridge": "3117/973",
+        "X1": "82172/8757",
+        "X2": "49988/8757",
+        "Y1": "6693/973",
+        "Y2": "3117/973",
+        "high_correlation_1_1/4": "82172/8757",
+        "high_correlation_1_1/2": "46040/8757",
+        "bounded_amplification_1_2": "6044/8757",
+        "full_cut_amplification_1_2": "19532/8757",
+        "bounded_amplification_1_5": "63452/8757",
+        "full_cut_amplification_1_5": "66764/8757",
+        "correlation_product_1_1/16": "82172/8757",
+        "correlation_product_1_1/4": "46040/8757",
+        "high_correlation_2_1/4": "49988/8757",
+        "high_correlation_2_1/2": "28580/8757",
+        "bounded_amplification_2_2": "15380/8757",
+        "full_cut_amplification_2_2": "2828/1251",
+        "bounded_amplification_2_5": "37844/8757",
+        "full_cut_amplification_2_5": "40724/8757",
+        "correlation_product_2_1/16": "49988/8757",
+        "correlation_product_2_1/4": "28580/8757"
+      }
+    }
+  ],
+  "scope": "Finite diagnostics; no critical positivity or scale-uniform source-response bound."
+}

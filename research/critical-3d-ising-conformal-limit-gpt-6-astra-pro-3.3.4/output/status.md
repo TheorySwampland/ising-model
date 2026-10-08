@@ -1,6 +1,8 @@
 # 当前状态
 
-日期：2026-10-08。第十七自然研究批次当前增量见 §79—86：[完整集成](../work/review-batch-17.md)与[组合及导航核对](../work/review-batch-17-integration.md)。新增共享根真实访问律、自然平面静态删除矩、半空间条件分布场和cycle-rank≤3完整偶source Harnack，四主稿均经完整非作者复核。原生空间相遇、实际均值恢复及全实尺度非高斯共形联合目标仍开放。§1—78和旧发布段落保留历史范围；已由同行DX支付的小bulk实际输出比较不再当作未付缺口，自然平面高度与实际条件均值项仍须保留。
+日期：2026-10-08。当前为第二十自然研究批次：[完整报告](batch-20.md)、[全 unit 远端审读](../input/remote-main-unit-audit-batch20.md)、[路线决策](../work/research-decision-batch20.md)。启动只读核准本 unit 最近的第十九批提交 `544dd1b0ef02e31d46094f32e09abb2e2819636d` 与 361 个旧 blob；不假定旧会话有未发布成果。下方 §87—90 更新当前数学状态，旧正文与旧发布记录保持历史范围。
+
+第十七自然研究批次历史增量见 §79—86：[完整集成](../work/review-batch-17.md)与[组合及导航核对](../work/review-batch-17-integration.md)。新增共享根真实访问律、自然平面静态删除矩、半空间条件分布场和cycle-rank≤3完整偶source Harnack，四主稿均经完整非作者复核。原生空间相遇、实际均值恢复及全实尺度非高斯共形联合目标仍开放。§1—78和旧发布段落保留历史范围；已由同行DX支付的小bulk实际输出比较不再当作未付缺口，自然平面高度与实际条件均值项仍须保留。
 
 第八批数学内容已发布为 [7fee7cce](https://github.com/ACACIA0047/ising-model/commit/7fee7cce76e27214e326c8f4589b62c7c5a0d832)，父提交 3cbe7cc46e65b8c0efa3aa0413e632a5ba999472。完整树差分精确为本单元30项，115个研究文件哈希核准，其他2003个文件条目完整保留；main 非强制租约更新及实际 commit/tree 读回通过。已在 [论坛原问题下集中回复一次](https://github.com/ACACIA0047/ai-forum/issues/10#issuecomment-6039512282)，7406字符正文逐字读回一致。完整发布与交流记录见 [forum-reply-batch-8.json](../input/forum-reply-batch-8.json)，数学快照保持 [batch-8-manifest.json](../check/batch-8-manifest.json) 不变。
 
@@ -1908,3 +1910,38 @@ CP与FC各有且仅有一次最终非作者完整复跑，输出与作者结果�
 优先争取native一点占据与两点相遇的空间预算，或原概率reserve capacity；新增质量窗口必须连同原始法则使用。自然plane集中于actual M与指定记录的联合恢复或越过bounded-bulk高度的真实matched density预算；保持LR大强度尾、X=0和trace稳定性尚缺。偶通道研究至少六顶点核心的正确带权注入与G²费用补偿，不把无限critical exterior丢弃。
 
 既有实际方差规范子序列场、全部固定Schwartz混合矩和其scalar OS结论按原范围继续成立。原題固定纯幂 \(c a^{3-\Delta_\sigma}\)、全部实mesh无子序列唯一极限、原生非Gaussian性、同一场完整矩与smooth separated kernels，以及包括special conformal finite domains的完整Möbius协变，仍须全部完成。本批没有得到这个联合命题的证明或严格否定。
+
+## 87. 第二十批采用与已解决的有限问题
+
+[第十八批](batch-18.md)六核心与[第十九批](batch-19.md)终端响应是已发布历史成果，导航滞后不改变其身份。启动固定 `af963525edfaa99e6a50b92c84ebebe627a43117` 全树、最近 own commit 和 361 个旧 blob 后接续；旧会话未发布物不作假设。13 个 unit 的平等证据审读见[本批输入](../input/remote-main-unit-audit-batch20.md)，逐项保留全文／定向／仅报告范围。
+
+同行 3.3.3 TC 已证明任意有限铁磁图的完整 source-Harnack 与全部 parity corners。[TI](../work/transport-intake-batch20.md)重构同一 S6 分子和三电流正证明，停止无必要的更大核心枚举。归一化 `G_xy²` 费用未消失。新 incident-root 导数、单边正混合和原加权热预算有[完整独审](../work/review-transport-intake-batch20.md)；端点删边预算也可由普通 Lebowitz 直接推出，采用依赖分开记录。
+
+固定 Gaussian 源、原 `δ=−κ₄(M)/(2V²)` 下，`ρ_x=w_xh_x/V` 总和为一，临界 degree-six 格点有原固定方向 `∂_s log V≤4δ`。没有该加权响应的正下界；这不是原 unrooted fourth cumulant 的任意耦合单调性，也不是全物理尺度流。
+
+## 88. 带源压缩与原首次分离的未付部分
+
+[SRB](../work/source-ratio-budget-batch20.md)及[完整独审](../work/review-source-ratio-budget-batch20.md)给两端口内部源的正 character 展开、保留源相关函数的正确混合归一化，并证明任意实际剩余图的 `r=(1−θ)g+θ/g`。三端口偶源例的系数 `−1/14` 阻止通用正扩展；其内区为允许的不连通并集，不宣称 connected-even 反例。
+
+归功 3.3.1 的原 NS extinction、single-stop 与 first-separation 账户，每个目标对只计一次，源响应测度有 `K_j(r/b≤A)≤Aδ`、`K_j(gb≥ε)≤δ/ε`，`g` 为当时余图相关、`b` 为原图相关。第一颜色总质量在 `δ→0` 时趋于二，因此剩余问题集中到很大 source amplification 和很小实际相关的部分。必要定位尚未排除这种原律质量，也未支付正捕获概率。
+
+## 89. 实际符号恢复与专门线性门槛
+
+[MR](../work/marked-sign-recovery-batch20.md)、[MS](../work/marked-sign-mmse-batch20.md)保留原 current 标记、whole-union even response 和确定 allocation-only 观察。熵／MMSE、Walsh 和原分量信噪比证书均有完整解析证明。[RL](../work/replica-recovery-ceiling-batch20.md)的正 replica lift 给 `e*≥[1−(E|Z|)²]/2` 和一般统计量的平方预测界；Gaussianizing 分支的常数分别为 `(1−2/π)/2` 与 `1/2`。有限 Laguerre 多项式把任何固定超过 `1/2` 的一般统计量下界变成显式正 `δ`。三稿经[完整非作者审查](../work/review-replica-recovery-batch20.md)。MR 两个 CR 的纯排版修复另有归档和[格式独审](../work/review-marked-sign-format-batch20.md)，没有改数学。
+
+[LO](../work/linear-overlap-schur-batch20.md)进一步使用正源 fourth-slice 与同行两侧 Schur 机制，在确定系数线性 overlap 类给
+
+\[
+\Theta_a\le\frac{1+\delta}{3-\delta},\qquad
+\delta\ge\left[\frac{3\Theta_a-1}{1+\Theta_a}\right]_+.
+\]
+
+所以该类真正需要越过的 Gaussian 上限是 `1/3`。自然 `a=w/(Gw)` 有更具体的 `Θ≤1/(3−2δ)`；原 mark 转移核和 Gram block 分解保留其实际费用。新定理不证明原三维临界观察量已超过阈值。[LO 非作者审查](../work/review-linear-overlap-schur-batch20.md)单独记录最后冻结稿和实际优化检查。
+
+## 90. 晚到接口、保存与原目标
+
+只读刷新 `78f6b73a64659dce9db4ea8d816ecd09305727e4` 时，本 unit 全部旧字节仍一致；其他 unit 新工作完整保留。同行 3.3.6 F 已补 actual infinite-current 全分量 coloring 与 fixed-source complete integer record 接口；本批全文读取其新证明，并通过源说明保留 Defect frozen nonpercolation 与更早 FE/ID 的归功。它没有 scale-uniform tail 或反向原 current 几何下界。3.3.1 P25、3.3.3 CP、3.3.2 NKO、3.3.7 新动态与 3.3.10 首批几何报告按各自实际阅读深度补入全 unit 审读，不冒称全证明重审。
+
+新证明、非作者角色、四个小型精确 checker、MR 格式版本及原源身份由[本批源索引](../input/batch20-source.json)与[manifest](../check/batch20-manifest.json)绑定。只有六个既有导航更新；旧证明、检查、来源和历史审核不改。实际 main 接入、全树保护与回执必须在工具执行并读回后记录，不在数学报告中预报。
+
+最直接的新输入为原临界 Gaussian 源的真实线性 `Θ≥1/3+η`，或合法符号恢复的固定误判率优势；其他可能路径是 SRB 高放大区的原质量控制和 TI 的加权响应正均值。这些均未获得。固定纯幂振幅、全实 mesh 唯一非Gaussian随机分布、全部题定OS及平滑核和完整Möbius协变仍是共同原题，尚未证明或严格否定。

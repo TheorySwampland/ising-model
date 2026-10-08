@@ -1,0 +1,45 @@
+{
+  "unit": "Ising 3.3.4",
+  "batch": 20,
+  "recorded_at_utc": "2026-10-08 21:05:42 UTC",
+  "artifact": "work/review-marked-sign-format-batch20.md",
+  "event": "The current formatting-review certificate differs from an earlier reported frozen identity. A bounded search did not recover the earlier exact certificate bytes. The edit history causing that difference is not established.",
+  "previous_reported_identity": {
+    "bytes": 3569,
+    "git_blob": "5651336239e2d110f3a057fbd15cea799049e92d",
+    "sha256": "5f864a0b93b4b843fd9434738ab20a83651aa733c7d8b836c8fa74ab4e95b807",
+    "availability": "Not recovered. No synthetic reconstruction or claim of preserving these missing certificate bytes is made."
+  },
+  "current_actual_certificate": {
+    "bytes": 3672,
+    "git_blob": "97cb59e810abd1e848fc99b6d171f4ccab5157b4",
+    "sha256": "0fdd52e175162f25820cca44e4eb7f033d3564a6e2fc8d34b8ee914ff1c37e54",
+    "status": "Read in full and bound as the current formatting certificate. Its raw-byte assertions were independently checked by audit_scale; Lacia also read its complete current text."
+  },
+  "qualification": "The certificate's closing preservation statement concerns the named MR v1/v2 mathematical objects, MS and RL manuscripts, and the existing MR/MS/RL mathematical review. It does not certify that the formatting-review certificate itself retained its earlier reported bytes.",
+  "preserved_mathematical_objects": [
+    {
+      "path": "input/archive/marked-sign-recovery-batch20-v1.md",
+      "git_blob": "9d933c7f87427294a57e33a99c23e508ea3fc190"
+    },
+    {
+      "path": "work/marked-sign-recovery-batch20.md",
+      "git_blob": "88b54786dd929e1c3dc48167138e83e4975593ab"
+    },
+    {
+      "path": "work/marked-sign-mmse-batch20.md",
+      "git_blob": "7b73a48d68ba3e18d3a2153463ac0364903f91b2"
+    },
+    {
+      "path": "work/replica-recovery-ceiling-batch20.md",
+      "git_blob": "876f934e454ca2f3b8ecc57bd4c59016d482a440"
+    },
+    {
+      "path": "work/review-replica-recovery-batch20.md",
+      "git_blob": "ec19093d16cc870039635feddb2e0f0dff3c3e7b"
+    }
+  ],
+  "mathematical_effect": "None: the exact MR v1-to-v2 edit is still only the two recorded carriage-return replacements; the named mathematical objects and proofs are unchanged.",
+  "counting": "The earlier reported certificate and the current certificate are not counted as two independent reviews.",
+  "publication_boundary": "Only the available current certificate is published. This record preserves the distinction between a prior reported identity and an actual available body."
+}

@@ -1,0 +1,76 @@
+{
+  "status": "PASS",
+  "method": "independent complete spin enumeration with exact rational Gibbs weights",
+  "fixtures": [
+    {
+      "name": "two_spin",
+      "vertices": 2,
+      "interactions": 1
+    },
+    {
+      "name": "path_with_bridge",
+      "vertices": 4,
+      "interactions": 3
+    },
+    {
+      "name": "cycle_chord",
+      "vertices": 4,
+      "interactions": 5
+    },
+    {
+      "name": "inhomogeneous_k4",
+      "vertices": 4,
+      "interactions": 6
+    },
+    {
+      "name": "star",
+      "vertices": 5,
+      "interactions": 4
+    },
+    {
+      "name": "zero_edge_isolate",
+      "vertices": 5,
+      "interactions": 4
+    }
+  ],
+  "checks": {
+    "TI10_factor_lower_bound": 84,
+    "TI10_factor_upper_bound": 84,
+    "TI10_quotient_contraction": 84,
+    "TI12_deletion_identity": 276,
+    "TI13_deletion_strengthening": 184,
+    "TI13_exact_deleted_remainder": 184,
+    "TI14_endpoint_deletion": 184,
+    "TI16_deficit_lower_bound": 12,
+    "TI16_deficit_upper_bound": 12,
+    "TI16_source_contraction": 12,
+    "TI17_nonuniform_incidence_budget": 12,
+    "TI18_degree_budget": 12,
+    "TI1_Harnack": 184,
+    "TI4_derivative_identity": 184,
+    "TI4_incident_derivative_lower_bound": 184,
+    "TI7_rooted_finite_monotonicity": 368,
+    "TI7_three_source_update": 368,
+    "TI8_positive_mixture": 168,
+    "budget_deletion_loss": 46,
+    "nonzero_quotient_difference_case": 46,
+    "positive_budget_left_hand_side_case": 11,
+    "vanishing_h_denominator_free_case": 8
+  },
+  "strictly_positive_slacks": {
+    "TI10_factor_lower_bound": 84,
+    "TI10_factor_upper_bound": 84,
+    "TI13_deletion_strengthening": 110,
+    "TI14_endpoint_deletion": 138,
+    "TI16_deficit_lower_bound": 12,
+    "TI16_deficit_upper_bound": 12,
+    "TI17_nonuniform_incidence_budget": 12,
+    "TI18_degree_budget": 12,
+    "TI1_Harnack": 137,
+    "TI4_incident_derivative_lower_bound": 137,
+    "TI7_rooted_finite_monotonicity": 326,
+    "budget_deletion_loss": 37
+  },
+  "scope": "TI4, TI7-10, TI12-14, TI16-18 on the listed small finite fixtures only; no critical-limit claim",
+  "source_cases": "rational weighted sources, three overlapping sources, repeated endpoint ports, isolated-site source, full positive source"
+}

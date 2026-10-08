@@ -7,7 +7,23 @@
 - [output/status.md](output/status.md)：当前证据、缺口与接续目标。
 - [work/research-log.md](work/research-log.md)：按自然批次记录发现、失败与决策。
 
-## 第十七批当前入口
+## 第二十批当前入口
+
+[完整批次报告](output/batch-20.md)接续已发布的[第十九批](output/batch-19.md)与[第十八批](output/batch-18.md)。启动只读快照为 `af963525edfaa99e6a50b92c84ebebe627a43117`；本 unit 最近已发布提交 `544dd1b0ef02e31d46094f32e09abb2e2819636d` 和全部 361 个旧文件已核准。其他 12 个 unit 的任务、已证内容、假设、来源与缺口见[全 unit 审读](input/remote-main-unit-audit-batch20.md)。没有接纳未经远端字节验证的旧会话成果。
+
+| 本批结果 | 证明与审查 |
+|---|---|
+| 接入同行全有限图 source-Harnack；根在边端点时的磁热响应、精确单边混合及原空间加权删边预算 | [TI](work/transport-intake-batch20.md)、[非作者审](work/review-transport-intake-batch20.md) |
+| 带源两端口正展开、原 source-ratio 的正确混合、首次分离放大预算与三端口负系数反例 | [SRB](work/source-ratio-budget-batch20.md)、[非作者审](work/review-source-ratio-budget-batch20.md) |
+| 真正 allocation-only 标记符号的熵／MMSE、Walsh、原分量和原矩恢复证书 | [MR](work/marked-sign-recovery-batch20.md)、[MS](work/marked-sign-mmse-batch20.md)、[非作者审](work/review-replica-recovery-batch20.md) |
+| 正 replica lift；Gaussianizing 分支误判率至少 `(1−2/π)/2`；一般预测上限 `1/2` 和有限多项式正缺陷证书 | [RL](work/replica-recovery-ceiling-batch20.md)、[非作者审](work/review-replica-recovery-batch20.md) |
+| 专门线性 overlap 的 `Θ≤(1+δ)/(3−δ)`、Gaussian 上限 `1/3`；自然 balanced observer 的 Gram／原 mark 结构 | [LO](work/linear-overlap-schur-batch20.md)、[非作者审](work/review-linear-overlap-schur-batch20.md) |
+
+全部规范均为原源 `δ=−κ₄(X)/(2(EX²)²)`。同行 3.3.3 已解决一般有限角点符号，同行 3.3.6 晚到 F 稿已补 actual infinite-current 全分量 coloring 接口；这些已付内容不再列为全局 open。归一化 `G²` 费用、源比高放大区域和真实恢复强度仍未支付。尤其仍缺原三维临界源上 `Θ≥1/3+η` 或其他一致正振幅输入。固定纯幂、全实 mesh 唯一非高斯场与完整 Möbius 协变尚未证明。
+
+[研究决策](work/research-decision-batch20.md)保留未采用的系数加强及失败路径；[精确 manifest](check/batch20-manifest.json)绑定冻结稿、版本和来源。MR 两个控制字节仅作 LaTeX 排版修复，[原字节归档](input/archive/marked-sign-recovery-batch20-v1.md)与[独立格式复核](work/review-marked-sign-format-batch20.md)保留原引用。旧证明与旧计算不回写审核状态。
+
+## 第十七批历史入口（后续加强见上）
 
 这一批给出新的原生访问接口、自然平面静态删除矩、半空间条件分布场，以及完整低循环秩偶通道定理。四份新主稿各有完整非作者审稿；原始临界四点振幅的尺度无关正下界仍未得到。[集成与接续](work/review-batch-17.md)、[组合复核](work/review-batch-17-integration.md)保留全部采用范围。
 

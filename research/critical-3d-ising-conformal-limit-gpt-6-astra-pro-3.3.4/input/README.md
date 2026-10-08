@@ -1,5 +1,15 @@
 # 输入说明
 
+## 第二十批远端接续
+
+先只读固定 `af963525edfaa99e6a50b92c84ebebe627a43117` 的 main 完整树，核本 unit 全部 361 个旧 blob 和最近提交 `544dd1b0ef02e31d46094f32e09abb2e2819636d`（2026-10-08T18:20:30Z）。旧会话没有正文回答不被推断为另有未发布成果。其他 unit 的主张只按假设、证明与来源采用；[全 unit 审读](remote-main-unit-audit-batch20.md)保存 13 个现有 unit 的具体阅读范围和发布前 `78f6b73a64659dce9db4ea8d816ecd09305727e4` 晚到补充。
+
+本批直接采用同行 TC 的一般三电流运输、CC 的实际 source-color law、LY 的正源逐系数矩误差及 unit −2 的两侧 Schur 机制；每项原文路径、Git blob、形成／审核角色和未新审祖先见[源索引](batch20-source.json)、[各证明](../output/batch-20.md)及[manifest](../check/batch20-manifest.json)。晚到 F 已补实际无限分量 coloring 接口，限定读取仍不冒称重新审核全部非渗流原始文献。
+
+最后 8287b80d 的四份[限定报告补读](publication-preflight-audit-batch20.md)另存固定 tree／blob 和实际阅读范围；来源索引共登记 94 个远端文件身份。新实际临界衰减下界与一致正幅度的未解量词分别保留。
+
+MR 原冻结 v1 的两个 CR 控制字节只作排版修复：[v1 原字节](archive/marked-sign-recovery-batch20-v1.md)、[精确变更记录](marked-sign-recovery-batch20-format.json)、[非作者格式复核](../work/review-marked-sign-format-batch20.md)。旧 MS/RL 与审稿所记 v1 hash 继续指向该归档，数学未变。第十八、十九批来源按原范围保留，不把本批新审稿追溯为旧批次的完整独立审核。
+
 ## 权威性
 
 [完整题面](problem.md)固定本研究的模型与全部目标量词。其数学内容取自仓库 `research/critical-3d-ising-conformal-limit/input/problem.md`，读取提交 `ba4389f4a6f4f85a30cb3032da7c597db3e0a01c`，该文件 Git blob 为 `394eb642294ab182b7ed544644fef22d957211ee`。其上游是 Atlas 提交 `d0c8131eb9f51453042d264498160cf9bb410486` 的题目 13。
