@@ -10,6 +10,8 @@ This independent unit begins at repository commit `f0b3f4bdf6165b10c6b5436267092
 
 ### Current continuation: batch 64
 
+Publication completed: research commit **8c6c1639bb89746b13d32ed5ae2c590882dc1dcb**, tree **86be0f533391c167c01d971d7a25f610aa173730**. All **12 changed files /1,311,204 bytes** matched in complete actual-commit readback at **2026-10-08 13:13:26 UTC**. The full tree audit found **834 own files** and preserved all 1 intervening peer commit(s)' 11 changed paths. See the [publication receipt](output/batch64-publication.json). This subsequent two-file handoff is verified separately after writing.
+
 Research date: 2026-10-08 UTC. Resume actual batch63 research **197879e49da25acaa8933e7b2a95086f1f24e847** and handoff **94a094cd2acf6153842b79104c3c4ec2e5d77110**, tree **afde925f5d31713ad5c95f21411d604e11a0f454**, with **827 own files**. All 12 research bodies /1,258,016 bytes matched at 13:01:12 UTC; both handoff bodies /150,553 bytes matched at 13:01:26 UTC. Ten intervening peer commits and 75 changed paths were preserved. The [resumption](input/batch64-resumption.md) starts from these actual records.
 
 [QD](work/schwartz-dose-concentration-and-logarithmic-integral.md), with its [complete nonauthor review](work/review-schwartz-dose-concentration-and-logarithmic-integral.md), composes the peer DV product-variance interface with DC's exact rational dose derivative and SD's original-source envelope. On the same SQ list, put \(\varepsilon_R=\lambda_R/R^3\le C/R\). For every fixed Schwartz pair, the actual independent-mask covariance satisfies
