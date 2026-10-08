@@ -99,6 +99,8 @@ This improves the spatial information in the former uniform local derivative bou
 
 The subsequent [averaged prediction and deletion estimate](boundary-prediction-screen.md) combines the point-occupation bound in (6) with connected-core surface crossing and a nonlinear spin screen. It bounds the original-law means of the stopping-record vacuum deletion loss and optimized prediction cost by an explicit source-distance sum, with vanishing mean cost per edge at distance \(R^2/\log R\); no source-scale or unrestricted total-cost conclusion follows.
 
+The later [original-law stopping-loss bound](stopping-loss-occupation.md) gives \(\mathbb E\mathcal M_e(F)\le2\pi_e^{\mathrm{sk}}\), hence an inverse-square remote envelope for the actual loss. The optimized prediction cost retains its separate inverse-distance bound. Substituting the occupation envelope alone into either entropy certificate gives a zero lower bound, so source-scale positivity remains open.
+
 ## Cycle suppression
 
 For any prescribed simple cycle \(\gamma\), erase residue \(2\) on all its edges. Every cycle vertex loses two contributions equal to \(2\) modulo four, so divergence is unchanged. The map is injective on the event being erased, and its weight ratio is \(\prod_{e\in\gamma}t_e^2\). Therefore
