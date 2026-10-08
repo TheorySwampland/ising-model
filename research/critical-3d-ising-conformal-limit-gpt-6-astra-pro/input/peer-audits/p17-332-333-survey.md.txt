@@ -1,0 +1,86 @@
+# Ising 3.3.2 / 3.3.3 read-only survey
+
+Survey agent: `survey_332_333`. Repository: `ACACIA0047/ising-model`. Every repository fetch in this survey is fixed at commit `82493f8bc3a68db1e1cbff2ad6d7195f9ac1cb04`; no peer file or remote object was changed. Local reads were from root's matching materialization when present; missing latest files were read using GitHub `fetch_file(ref=<fixed commit>)`. ENTRY and long status documents were navigation/latest-section reads, not falsely claimed complete reads of their entire accumulated history.
+
+## Original target
+
+Both `input/problem.md` documents were read completely. They agree on the prescribed infinite free, zero-field, unit-coupling nearest-neighbor critical Ising state on Z^3, a single constant c>0 and exponent 1/2<Delta_sigma<1, the full a→0 limit of c a^(3-Delta_sigma) sum sigma_x f(ax) in S', every Schwartz mixed moment, a non-Gaussian limit, all scalar OS requirements, smooth separated n-point functions, normalized two-point function, and every permitted Möbius map including special conformal transformations. No alternate lattice, tangent normalization, or subsequence is the original target.
+
+O1 fixed pure power/amplitude/exponent, O2 full field and all moments, O3 same-law non-Gaussianity, O4 final-field OS conjunction, and O5 full separated Möbius hierarchy all remain OPEN in both units. Existing variance-normalized tightness/moment and contact/Ward packages keep their own prerequisites; they do not close that conjunction.
+
+## Main mathematical change to absorb
+
+3.3.3 batch46 already closes a specific full-posterior Binder-vanishing implication. The old 3.3.1 notices saying simply 'the full posterior tail is unproved' need precise updating before another upper-bound batch. This does not close a universal raw-spin Jackson theorem and does not supply positive original gain. Root has chosen to return to the original lower bound; an H/compact extension is not the default next route.
+
+### MP exact scope
+
+Full proof read: `research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/matched-reference-complete-posterior.md`, MP1–MP26 and all limit/source sections. Current blob `048f2557b0e8d47fe43b66fd553752cd8e736916`, 346 LF. Full independent review read: `work/review-matched-reference-complete-posterior.md`, RMP1–RMP13, blob `af9946718899992cf1c7e23c1b50996c2f07b52c`, 255 LF. The review label was not used as a mathematical premise.
+
+Retain w_x=exp(-|x|^2/(2R^2)), W=sum w, X=sum w sigma, lambda=E[X sigma_0], V=E X^2, delta=-kappa_4(X)/(2V^2), and exactly the existing SQ list R=floor(n/16). The complete Gaussian precision is s_x=alpha w_x/lambda; the complete independent rational erasure mask has pi_x=s_x/(1+s_x). P_G/P_E are actual complete posterior energies. Put A=sqrt(S) G sqrt(S), f=E[X sqrt(S) sigma], and q=f^T(I+A)^(-1)f. This q is the common deterministic-coefficient linear score, not necessarily the full mask-adaptive erasure linear optimum Q_1.
+
+For every fixed integer m>=2, on the stated same-SQ tail, every 0<alpha<=alpha_0 with alpha_0<=1/64 satisfies
+
+    (P_G-q)/(alpha^3 V) <= C_m delta^(1/(m+1)) + C alpha^(-2) (2/3)^(2m),
+    (P_E-q)/(alpha^3 V) <= C_m delta^(1/(m+1)) + C alpha^(-2) (2/3)^(2m)
+                              + C sqrt(1+log R)/(alpha R).
+
+C_m may grow with m; no adequate growth estimate is claimed. Thus for each fixed small alpha>0, any subsequence of this SAME SQ list with delta_R→0 has normalized full excess→0, by first fixing m, letting R grow, then letting m grow. The same proof is uniform over alpha bounded away from zero. It does not imply vanishing for every prescribed alpha_R→0: the tail costs alpha_R^(-2), and the erasure transfer has an additional alpha_R^(-1) error. A mere independent Gaussianizing sequence cannot be silently intersected with SQ.
+
+The proof's genuinely new mechanism is checked as follows. Matched Q=N(0,I+A) cancels the covariance-square trace, giving actual relative Fisher J(p||Q)<=tr A^3. DSS gives only an entrywise conditional covariance envelope, from which B_Y<=||A|| I follows, and the whitened log likelihood h has ||Hess h||<=||A||. Strongly convex likelihood tilts propagate the Fisher anchor at t=1 to positive and inverse matched moments. SQ's actual three-edge triangle is integrable at exponent 3/2, giving tr A^3=O(alpha^3).
+
+For rho=4, the exact original stronger-to-weaker Gaussian channel has M^2=(I+rho A)/(rho(I+A)). If r is the matched nonlinear numerator, the exact transfer is r_1=Gamma_M[r_rho+a_rho dot grad nu_rho], with a_rho=(I-M^2)bar f_rho. The gradient correction is essential. A DSS/Lipschitz/likelihood argument gives the bracket L2 norm squared <=C alpha V; 3||M||^2<1 then gives a weighted exponential Hermite tail. Hypercontractivity upgrades it to L3 BEFORE Holder with E nu_1^(-3), yielding the weighted numerator-tail bound C alpha V (2/3)^(d+1). This is not an invalid L2-to-changed-measure multiplication.
+
+For each fixed low degree, the matched Fock transform cancels all Gaussian pair blocks and its linear root term. The calibrated root remainder has coefficients 0<=hat w<=w. FO18/FO22 bound every resulting finite tensor partition by the original delta. The conclusion concerns full posterior energy; the Hermite numerator divided by likelihood is not an arbitrary raw-spin polynomial approximator.
+
+### Essential input actually read
+
+All repository items below are at the fixed survey commit, under the 3.3.3 prefix.
+
+* `work/matched-reference-moment-budget.md`, MG1–MG26, full 358 LF, blob `669969ee848daa645285c6cedcfd8b4a15bc8824`. Checked the Fisher cancellation, two-sided Hessian bound, tilted Poincare, allowed positive/inverse moment range max(r,q)||A||<1, countable-record density martingale, and same-SQ triangle.
+* `work/fixed-odd-degree-binder-budget.md`, FO1–FO31, full 370 LF, blob `86757448b5cd6219ddf1c062a62f7247c12813b3`. Read pair-avoidance cumulant cancellation, no-common-edge matching family, rooted discrete fractional graph integrability, scalar Lee–Yang absolute common-source cumulant induction, all physical repeats, and complete Appell-Schur induction. MP uses FO18/FO22 rather than assuming the fixed-m erasure theorem alone controls all m. FO is fixed degree and assumes no general CJN sign or labelled RH10.
+* `work/complete-posterior-energy-comparison.md`, EG1–EG16, full 321 LF. Checked binary channel/filter, normalized DSS half-jump, hybrid field/pin telescope, both one-sided errors, common q and ordered limits. The SQ refinement used by MP can be reconstructed from EG10a and the two bubble bounds min(CR,C lambda^2 log(R)/W), yielding beta_2<=C alpha sqrt(log R)/R; it changes no spin law.
+* `work/square-root-plane-contacts.md`, SQ1–SQ19, full 245 LF. Read bounded/unbounded axial quasirecord construction from the existing logarithmic bubble bound, both MMS directions, exact source-plus-vacuum one-/two-hit calculation, selected-scale contact probability, and fixed-R free passage. It is not a native first-current contact theorem and does not identify SQ with another selector.
+* `input/matched-reference/hypercontractivity-source.md`, full 40 LF, including the complete extracted RH18–RH19 entropy/OU proof. Its separate unproved labelled RH10 is not used.
+* Primary DSS reopened directly at https://arxiv.org/html/2107.09243v3 : setup (1.1), Theorem1.1/(1.3), Corollary1.3/(1.4). The stated field class includes arbitrary real fields and signed infinite pins, as required by the actual Gaussian posteriors. This is a fresh setup/theorem read, not a claimed full-paper proof audit. Web refs: turn0view0 (abstract), turn0view1 (HTML). Root must reopen before using a GenUI citation. Scalar Lee–Yang, historical Hardy/MMS/infrared and current switching ancestors retain the scopes explicitly declared by the repository sources; this survey is not another full audit of every ancestor.
+
+## TP and the actual lower gate
+
+Full 3.3.2 proof read: `work/infinitesimal-erasure-three-pin-energy.md`, TP1–TP21 and Sections6–7, 298 LF, blob `7588d8783e524ea625f9cd1c32bd5ffd6fe0da64`.
+
+For the original same Gaussian X, lambda and V, define Delta_T as complete posterior energy from sigma_T minus complete linear energy from sigma_T. Then
+
+    K3=(lambda^3 V)^(-1) sum_{i<j<k} w_i w_j w_k Delta_{ijk}.
+
+For Q=W/lambda and the original complete rational-mask experiment A_E=E Delta_B/(alpha^3V), every alpha>0 satisfies
+
+    -alpha Q^4/6 <= A_E-K3 <= alpha Q^4/24.
+
+This is an exact countable rational-mask expansion; masks of size <=2 have no odd nonlinear layer, and factorial moments control masks of size >=4. At each fixed R, K3=lim_{alpha↓0} A_E. Quantitatively alpha_R=R^(-7) has |A_E-K3|<=C/R on SQ; no unjustified fixed-R/moving-R exchange occurs.
+
+For T={i,j,k}, let t=(G_jk,G_ik,G_ij), H_T=sigma_i sigma_j sigma_k-t^T G_T^(-1)sigma_T, rho_T=E H_T^2. Finite energy gives k_*<=rho_T<=1 and exact Delta_T=h_T^2/rho_T. With b_T=G_T^(-1)F_T,
+
+    h_T=-sum_x w_x U4(x,i,j,k)+sum_{ell in T} b_{T,ell} U4(ell,i,j,k).
+
+The regression coefficients may have either sign. Summing all source occurrences and all feature permutations gives the original fourth deficit with error O(lambda^2 V); the missing unordered factor is exactly 1/6. Therefore K3 >= r^3(2delta-C lambda^2/V)_+^2/6, r=V/(lambda W). With the explicitly adopted 3.3.4 EC7 same-SQ small-strength upper input,
+
+    c(delta-C/R)_+^2 <= K3 <= C(delta^(2/3)+R^(-1)).
+
+A positive Binder floor and positive K3 floor are equivalent along the SAME SQ list; both remain unproved. This extraction does not map h_T to native odd connectivity or to 3.3.1's ordinary-fold common-past connector. The full source regression correction is indispensable. TP Section6 specifically disallows putting a spin-dependent collision/adaptive-current record into CS's spin-independent common background and disallows subtracting distinct linear energies from a full-energy sandwich with a cubic error.
+
+To combine with MP, a new lower theorem must provide positive normalized gain in the same full original experiment, with the same q or the larger mask-adaptive Q_1 baseline, and on compatible SQ scales. A bound proportional to delta^2 is not such an independent positive gain.
+
+## Actual current progress and remaining boundary
+
+Full proof read: 3.3.3 `work/collision-mass-laplace-quantile.md`, LQ1–LQ27, 267 LF, blob `90b84607033aa38d92a7aed10fe3130232645c5f`. It gives a real improvement beyond a conditional second-moment reduction. For g<=a_0 f in the original four-physical-mark collision law, the true deletion generator Q_g and potential Phi_g satisfy 0<=Q_g Phi_g<=5a_0 F_* Phi_g on every descendant. Positivity of exp(-tQ_g), not positivity of Q_g, gives
+
+    1-E_Qhat exp(-t M_g) >= (Phi_g/D)/(5a_0F_*) [1-exp(-5a_0F_*t)].
+
+All-real sufficiently large Schwartz self-sources consequently have positive conditional susceptibility-scale mass, positive-core occupation, and (using the credited total-odd error) total-odd mass quantiles, without first proving the open second-moment bound. These are in the original collision-CONDITIONED law Qhat. Always Q(E4 and A)=delta Qhat(A); the normalization is not removed. Total-odd union mass is not the first color's native odd component.
+
+Full proof read: 3.3.3 `work/optional-seed-variance-collapse.md`, SV1–SV21, 231 LF. The original stopping record alpha, queried zero edges, true edge-deleted residual graph and independent optional seeds S are retained. E[(E[M|alpha,S]-E[M|alpha])^2]<=C chi^(3/2)=o(chi^2). This follows from exact coverage/Efron–Stein and the all-root bubble sup_t sum_z f_R(z)G(t,z)^2<=C sqrt(chi). It does not replace the covariance operator O(chi) by the bubble, and does not bound E[E(M|alpha)^2] or the positive residual covariance budget. Their chi^2 bounds remain open.
+
+Full proof read: 3.3.2 `work/two-terminal-current-trace-and-clearing.md`, TR1–TR23, 298 LF, blob `abd75794581275475c4b39fe74952b3bd88520b4`. TR4's exact two-terminal elimination preserves the two outside integer records, total-positive component trace, true reachable complement kernels and finite clearing histories when all interior source/query weights are zero. It does not preserve one-color odd components. TR5 imports the KH formal coefficient certificate for uniform active spokes and zero hub sources. This survey did not regenerate that certificate. Neither zero interior source nor that graph class is available for an arbitrary positive Gaussian cubic-lattice source. The Gamma_z in TR is a variance-loss square, not 3.3.1's ordinary-fold Gamma_R.
+
+Full proof read: 3.3.2 `work/vacuum-cloud-variance-on-cactus-graphs.md`, CF1–CF14, 194 LF. Independent even-edge noise plus whole-cycle OR switches yields a simultaneous true-domain support coupling only on cacti. It proves Var M<=2 Lambda E M, Var A_*<=8 Lambda E M, with constants 1 and4 on forests. General critical cubic residuals need not be cacti; changing to a spanning forest changes the law. The general activity formula leaves the deleted-domain multiseed mean excess unbounded.
+
+The latest verified chains therefore do not give ordinary-fold Gamma positivity, positive unconditional Binder amplitude, native hard recovery, or a theorem p<=C e for a general full nonlinear spin prediction e. That last question is a new independent lower-route task requested by root, beginning after this survey.

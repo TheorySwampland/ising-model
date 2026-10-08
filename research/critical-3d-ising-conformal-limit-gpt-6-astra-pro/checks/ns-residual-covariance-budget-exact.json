@@ -1,0 +1,124 @@
+{
+  "scope": "tiny exact normalization diagnostic; not a general proof",
+  "read_snapshot": "82493f8bc3a68db1e1cbff2ad6d7195f9ac1cb04",
+  "oracle_path": "checks/check_vacuum_clearing_resolvent.py",
+  "oracle_sha256": "3111af77a4e83d55b46c431c8ec7dabd092fba4b8fd4e02e664392d591b67692",
+  "fixtures": [
+    {
+      "fixture": "singleton_repeated_marks",
+      "vertices": 1,
+      "edges": 0,
+      "physical_marked_support_records": 1,
+      "V": "9/4",
+      "delta": "1",
+      "s2": "1",
+      "physical_union_loss": "1",
+      "meeting_retained": "0",
+      "nonmeeting_loss": "0",
+      "identities_checked": [
+        "original_pair_pair_mass",
+        "physical_meeting_switching",
+        "augmented_one_loss",
+        "nonmeeting_packing_mass",
+        "nonmeeting_loss_RC8",
+        "meeting_retained_RC10",
+        "physical_union_loss_RC2",
+        "retained_square_RC3"
+      ],
+      "nonmeeting_full_component_law_checked": true,
+      "actual_NS_classification": {
+        "fine_parity_support_records": 1,
+        "empty_query_records": 1,
+        "queried_double_zero_incidences": 0,
+        "mean_actual_NS_loss": "0",
+        "all_pathwise_incidence_and_variance_bounds_exact": true
+      },
+      "all_exact": true
+    },
+    {
+      "fixture": "unequal_source_edge",
+      "vertices": 2,
+      "edges": 1,
+      "physical_marked_support_records": 20,
+      "V": "37/5",
+      "delta": "1241/1369",
+      "s2": "42781/50653",
+      "physical_union_loss": "49053/50653",
+      "meeting_retained": "1600/50653",
+      "nonmeeting_loss": "128/1369",
+      "identities_checked": [
+        "original_pair_pair_mass",
+        "physical_meeting_switching",
+        "augmented_one_loss",
+        "nonmeeting_packing_mass",
+        "nonmeeting_loss_RC8",
+        "meeting_retained_RC10",
+        "physical_union_loss_RC2",
+        "retained_square_RC3"
+      ],
+      "nonmeeting_full_component_law_checked": true,
+      "actual_NS_classification": {
+        "fine_parity_support_records": 20,
+        "empty_query_records": 8,
+        "queried_double_zero_incidences": 0,
+        "mean_actual_NS_loss": "8928/50653",
+        "all_pathwise_incidence_and_variance_bounds_exact": true
+      },
+      "all_exact": true
+    },
+    {
+      "fixture": "unequal_cycle_hidden_zero_source",
+      "vertices": 4,
+      "edges": 4,
+      "physical_marked_support_records": 688,
+      "V": "323429/27028",
+      "delta": "75384038873/104606318041",
+      "s2": "19003971733629341/33832716837682589",
+      "physical_union_loss": "29758796883681693/33832716837682589",
+      "meeting_retained": "3449799929732096/33832716837682589",
+      "nonmeeting_loss": "8827212504758272/33832716837682589",
+      "identities_checked": [
+        "original_pair_pair_mass",
+        "physical_meeting_switching",
+        "augmented_one_loss",
+        "nonmeeting_packing_mass",
+        "nonmeeting_loss_RC8",
+        "meeting_retained_RC10",
+        "physical_union_loss_RC2",
+        "retained_square_RC3"
+      ],
+      "nonmeeting_full_component_law_checked": true,
+      "actual_NS_classification": {
+        "fine_parity_support_records": 931,
+        "empty_query_records": 171,
+        "queried_double_zero_incidences": 272,
+        "mean_actual_NS_loss": "6763876717430376/33832716837682589",
+        "all_pathwise_incidence_and_variance_bounds_exact": true
+      },
+      "all_exact": true
+    }
+  ],
+  "dimer_stopping_checks": [
+    {
+      "t": "3/5",
+      "N": 1,
+      "mean_each_port_statistic": "7/8",
+      "delta": "7/8",
+      "all_exact": true
+    },
+    {
+      "t": "3/5",
+      "N": 2,
+      "mean_each_port_statistic": "7/16",
+      "delta": "7/16",
+      "all_exact": true
+    },
+    {
+      "t": "3/5",
+      "N": 7,
+      "mean_each_port_statistic": "1/8",
+      "delta": "1/8",
+      "all_exact": true
+    }
+  ]
+}

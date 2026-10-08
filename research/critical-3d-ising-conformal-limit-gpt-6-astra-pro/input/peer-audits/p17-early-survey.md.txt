@@ -1,0 +1,110 @@
+# Early unit read-only survey
+
+Fixed snapshot: `82493f8bc3a68db1e1cbff2ad6d7195f9ac1cb04`. No peer file was modified. This scratch note reproduces the completed survey sent to root; it is not a new mathematical publication or a claim that all inherited proofs were independently recertified.
+
+## 审阅结论
+
+三个 unit 都保留相同的原始联合命题；没有一个已证明或严格否定该命题。此次重点逐项重构了 `-2` 的 native 删除域下界及 defect 的四态 clock 证明。在所审阅的内容中，没有发现尚未进入 3.3.1 当前路线、能够直接给出 scale-uniform ordinary-fold Gamma_R > 0 的下界。实际下界机制主要是原生组件边界在真实删除图中的正二次商；其有效性可以确认，但现有量化仍是趋零下界，且 3.3.1 的已发表 path-capacity 定理已使用其后续 native–augmented 比较。
+
+## Unit 审阅表
+
+| Unit | 可靠成果及适用条件 | 原始目标的缺口与审阅边界 |
+|---|---|---|
+| `critical-3d-ising-conformal-limit` | susceptibility normalization 下无条件构造非零 Euclidean tangent，附全 Schwartz 矩、affine-plane polynomial RP、cluster；full pure-power covariance 一旦存在便必各向同性且具有 Riesz 核；该 Ising 家族的 law tightness 和 pairing bound 使全矩收敛不再是独立障碍。Coulomb endpoint、接触项 Gaussian contraction 与独立白噪声分解给出进一步结构。 | `output/status.md` 开头仍停在 2026-10-02，必要范围写 Delta <= 3/4；后续 3.3.1 已排除端点，不能用旧状态覆盖当前 frontier。其“排除 Coulomb 后所有 tangent Euclidean”也被后续 peer 的全部 tangent 定理推进。纯幂振幅、唯一 full law、非高斯、special conformal covariance 均未解决。 |
+| `critical-3d-ising-conformal-limit-2` | 已采用 endpoint Gaussianity，原题必要范围为 1/2 < Delta < 3/4；已采用全部实际 normalized tangent 的 Euclidean symmetry。自身 native odd intersection 比较为 2 delta / 3 <= theta <= delta；native–augmented 比较为 delta_(w,v) <= theta_na <= 2 delta_(w,v) - delta_(w,v)^2。真实删除域的边界 capacity 是直接 original-defect 下界。plane-clearing 有 fixed/growing-strength covariance flow，以及 plane/mixed-source contact lower tail。 | 纯幂归一化、唯一全尺度极限、正宏观 fourth amplitude、SCT 均未证明。plane 或 mixed bulk–plane lower tail 不能换成 opposite bulk–bulk law；bulk zero-contact 和无正则化 leakage 仍未控制。 |
+| `critical-3d-ising-conformal-limit-defect` | canonical critically dominated signed Gibbs state；有限零场图上 sharp signed energy-product bound 与 abs(U4_kappa) <= -U4_J；square planar loop O(N log N)、一般 loop O(ell log^2 ell)；vector Gaussian contact 等。ordinary bulk fold 四腿 allocation certificate 已由 3.3.1 正式采用。thermal shell、charged core、parity 几何均保留实际四源 law。 | fixed-lattice signed thermodynamic limit 不是 continuum limit；contact Gaussian/vector shape theorem 不是 bulk 非高斯。thermal shell 只有几乎全相对损失，critical endpoint 的已证 logarithmic response 仍仅 c R exp(-C R^2)；无法给宏观 fourth amplitude。没有 Gamma_R uniform positive bound。 |
+
+定位：原始 unit `output/status.md` 行 9–110、583–603；-2 `output/status.md` 行 7–16、175、233；defect `output/status.md` 行 5–19 与 `work/smooth-bulk-allocation.md` 式 (5)–(22)。均指上述固定快照。
+
+## Native boundary response 的完整有限证书
+
+文件：`research/critical-3d-ising-conformal-limit-2/msg/native-boundary-interaction.md`。
+
+令 S 是第一条原始 sourced current 的 marked odd component，D = H minus S，第二对源仍使用原图 H 的实际 source weights。令 V = E_H M_w^2，V_D = E_D M_(w|D)^2，ell(S) = 1 - V_D / V，F_D(x) = E_D[M_(w|D) sigma_x]，boundary(S) = {x in D : x adjacent to S}。
+
+真实删除域中的非负试验二次商为
+
+    C_D(w;boundary S) = sup_(c>=0, c!=0, supp c subset boundary S)
+                      (c . F_D)^2 / (c^T G_D c).
+
+该文式 (5)、(13)，行 63–76、187–193，确实证明
+
+    rho(S) >= ell(S) + t^2 C_D(w;boundary S)/(2V),
+    delta >= E_Q ell(S) + t^2 E_Q C_D(w;boundary S)/(2V),
+
+其中 t = tanh(beta)，rho(S) 是给定 native record 后实际 two-sourced-current meeting probability，E_Q rho = delta。
+
+证明三个容易错误的接口均正确：
+
+1. Nonmeeting source switch 保留归一化。式 (6)，行 79–98，只沿公共边域 D 中的路径交换，保留 `1-rho(S) = (V_D/V) P_mix^(D,H)(marked component avoids S)`。不是无代价替换原图第二组源 law。
+2. 完整组件比值保留真空项与 crossing count。式 (7)–(10)，行 100–155，精确比值为 `R_ev(S,K)^(-1) sech(beta)^(2 b_S(K)) <= sech(beta)^(2 b_S(K))`。R_ev >= 1 由 even-parity vertex insertion ratio 的 GKS 单调性得到，cosh 因子未丢失。
+3. 二次商使用同域 D 的 actual augmented law。式 (11)–(12)，行 157–185，使用 `P_D(x in K)=F_D(x)^2/V_D` 和 `P_D(x,y in K)<=2 G_D(x,y) F_D(x) F_D(y)/V_D`。未用 G_H 替换分子 G_D，未使用无符号保证的逆矩阵。
+
+式 (10) 的更强版本保留
+
+    rho(S) >= ell(S) + (V_D/V) E_QDaug[1-(1-t^2)^(b_S(K))].
+
+提前降成 t^2 乘 boundary-hit probability 会丢弃多次 crossing 信息；目前没有估计能据保留此非线性就获得 uniform lower bound。
+
+## Decoration comparison
+
+文件：`-2/msg/native-decoration-capacity.md`，全证 328 行已读。
+
+给定完整 native record 后，外部恰为 D 上 sourceless first current、H 上独立 sourceless second current、以及 S–D crossing 边的独立 even Poisson first-current counts。
+
+式 (3)，行 38–111，对任意确定集合 T 证明
+
+    P(augmented component meets T | S) <= P_H^(empty,empty)(S connects T).
+
+这是 hitting comparison，不是一般 increasing-event stochastic domination。其 coefficient-one native bubble convolution 为
+
+    F_u^2/V <= sum_v G_H(u,v)^2 Q(v in S).
+
+式 (9a)–(9c)，行 138–237，以 conditional first moment 和 augmented second moment 得原临界耦合上的 native mass quantile：
+
+    Q(S subset Lambda_(LN), |S| >= c chi_N/B_N) >= eta.
+
+两侧 power 1 < p < 3/2 下该尺度仍仅 N^p；endpoint 为 N^(3/2)/log N。没有改善到 susceptibility scale N^(3-p)。
+
+下界部分严格保留混合核 K(x,y)=G_D(x,y)G_H(x,y)。式 (14)，行 303–315，证明
+
+    P(u in augmented component | S) >= (1-sech beta)
+      sup_(h>=0, supp h subset boundary S)
+      (sum_x h_x K(u,x))^2 / (sum_xy h_x h_y K(x,y)).
+
+缺失量仍是 random native boundary 附近的真实 G_D，而非归一化因子。将混合核替为 full-domain G_H^2 的下界方向无依据。
+
+## 最新 power 下界
+
+`native-boundary-interaction.md` 主文 r(p)=4(3-2p)(3-p)^2/(7p^2-27p+27)，在尾行 482 已被 `native-augmented-collision.md` 推进。后者式 (15)，行 171–223，证明
+
+    E_Q |S intersect Lambda_(LN)| <= C_L sqrt(delta_N) chi_N
+
+（endpoint 多 sqrt(log N)），替代旧 delta_N^(1/4) chi_N。
+
+后者式 (17)–(23)，行 244–360，重新优化真实边界二次商，得到
+
+    delta_N >= c N^(-r_*(p)),
+    r_*(p)=2(3-2p)(3-p)^2/(5p^2-18p+18), 1<p<3/2.
+
+固定 delta_0 下的 potential quantile、确定 cutoff R=N delta_N^(1/(3-p))、两个 Markov failure event、localized free exhaustion 均逐式核对，没有不当换序。p 趋向 3/2 时常数不统一；不能据 r_* 趋零推出 endpoint positive bound。endpoint 自有趋零下界 c/(log N)^3。
+
+结合 3.3.1 已发表的 `delta_N >= c_f N g(N)/(1+2 sum_(j=1)^N g(j))` 及两侧 power 推论 `delta_N >= c N^(1-p)`，这组已有结果可展示为
+
+    delta_N >= c N^(-min(p-1,r_*(p))).
+
+这不是本次新增结论。3.3.1 `work/native-path-capacity-defect.md` 开头已比较后者，交叉点约 p=1.398724。
+
+## Ordinary-fold Gamma 接口
+
+actual-native lower theorem 没有直接给 Gamma_R 正下界。首先
+
+    8 D_alloc,R = D_R(u) - D_R(u,u,theta u,theta u),
+
+故 self-defect 下界尚不能保证其与 reflected mixed defect 之差。随后
+
+    D_alloc,R >= b_beta I_R,    delta_R >= 4 b_beta Gamma_R
+
+仍仅这一方向。I_R 只保留单点 addition increment 中的两邻居 FK connector 项；没有 Gamma_R >= c D_alloc,R/V_R^2，也没有 Gamma_R >= c delta_R。
+
+因此可复用对象是 native-boundary 二次商与 nonlinear crossing count，不能把已有 polynomial delta lower 转述成 Gamma lower。若继续推进 Gamma，需要控制 common reveal past 下两色 connector 的共同宏观响应，或量化保留 connector 部分与完整 allocation covariance 的比较。此次三个 unit 中未见此类定理。

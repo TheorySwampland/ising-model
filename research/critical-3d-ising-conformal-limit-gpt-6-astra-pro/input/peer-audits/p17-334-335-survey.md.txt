@@ -1,0 +1,164 @@
+# Ising 3.3.4 / 3.3.5 只读审阅
+
+审阅者：本轮 `/root/survey_334_335`。固定仓库快照：`82493f8bc3a68db1e1cbff2ad6d7195f9ac1cb04`。本文件是给 Ising 3.3.1 协调者的临时审阅；未改写任何 peer 文件，未提交，也未外部交流。下列“重新核读”指本轮实际读到并检查的证明，不以历史 review 标签代替验证。
+
+## 原始目标
+
+两个 unit 的 `ENTRY.md` 及 3.3.4 `input/problem.md` 保留同一题面：三维最近邻、零场、单位耦合、临界自由盒极限态；存在固定 `Delta_sigma in (1/2,1)` 和常数 `c>0`，使 `c a^(3-Delta_sigma) sum sigma_x f(ax)` 在全部实网格 `a -> 0`、不抽子列时收敛于随机温和分布，同时全部 Schwartz 混合矩收敛，满足标量 OS 公理、非高斯性、离对角光滑核、单位 Riesz 二点规范，以及包括特殊共形变换有限域在内的完整 Möbius 协变。方差规范子列、条件纯幂结果或有限图证书均不替代这一联合目标。
+
+3.3.4 最新入口为批 15；3.3.5 为批 14。两者均明确没有解决正 Binder 幅度、固定纯幂全 law 和特殊共形协变。3.3.5 的较早应力路线已经积累辅助场同极限、接触噪声、差分正则性和条件 OS 约化，但本轮仅导航阅读这些旧结果，不把它们列为新复核结果。
+
+## 本轮完整证明阅读
+
+下列文件均在固定快照全文阅读，关键推导已逐步核对；所有路径前缀为 `research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-`，除 HP 外。
+
+| 记号 | unit 和文件 | 完整行数（split 包含末空行） | 本轮核对范围 |
+| --- | --- | ---: | --- |
+| NS | 3.3.4 `work/native-two-parity-stopping-batch14.md` | 267 | NS1–23，双 parity 同步停止、完整 cylinder、重复物理标签、共同余图、padding、HP/CK 有限组合及固定源/固定 R 极限顺序 |
+| FH | 3.3.4 `work/native-first-hit-prediction-cost-batch15.md` | 310 | FH1–30，首次成功 compensator 的全阶矩、真实失败删分量余图、投影成本、加权捕获、原始 law 平均 |
+| RT | 3.3.4 `work/native-prediction-reverse-tree-batch15.md` | 全文 | RT1–18，两端 cell forest 的两套独立归约、树递推、锐常数 2、实际分量删除保持及小 separator 限制 |
+| EC | 3.3.4 `work/erasure-complete-small-strength-batch14.md` | 352 | EC1–32，pin likelihood、好 mask 上 factorial 图展开、完整 mask-linear Walsh 正交、全部高次普通矩尾及强度分割 |
+| EL | 3.3.4 `work/erasure-binder-lower-reconstruction-batch14.md` | 260 | EL1–22，原 mask 强制三点、三次信号、完整线性减项、重复腿误差、独立 mask 方差及同 SQ 双向组合 |
+| NR | 3.3.5 `work/native-recovery-response.md` | 352 | NR1–24，原不连接次概率、reserve 捕获、最终记录内部抽稀、线性深度预算、剩余 AD 局部消息与失败例 |
+| OP | 3.3.5 `work/odd-prediction-response.md` | 459 | OP1–30，次数常数的组合推导、稀疏完整 posterior、见证要求、native 删除损失及精确星图失败例 |
+| HP | `research/critical-3d-ising-conformal-limit/work/current-hit-prediction.md` | 474 LF | 有限 signed-field identity、HP12 正 remainder、HP15b–c covariance clearing、Hellinger 的单向范围、singleton 和有限/无限极限限制 |
+
+全文看过的上列作者稿所继承的更早 primary-paper 链没有在本轮逐一重新证明。例如 NS 的无限真实 current record 定位经过 NP 上游，EC/EL 的同 SQ 空间估计经过 SB，EC 全小强度拼合经过 US/MP。这里的本轮重建确认其有限组合和量词没有暗换，不能写成整个历史链已被本轮全面重审。历史独立 review 的存在可作来源导航，未在本轮重新逐份全文审查。
+
+另已读两 unit 的 ENTRY、最新 README 导航及 3.3.4 完整原题；TC `two-terminal-cell-vacuum-loss-batch15.md` 读至 §7 开头，其有限推导 TC1–12 作为比较对象。TC 的 Gamma 是真实删分量方差平方，和 3.3.1 ordinary-fold Gamma 不是同一对象。3.3.1 当前 ENTRY/status 与 ordinary-fold 文件中有关定义/条件 past 的位置用于接口比较，不把有限名称相同当定理识别。
+
+## 原始双 current 同步停止：真实新增接口
+
+NS 的原始 `Q_w` 抽两个独立有序二点 source pair，各密度为 `w_a w_b G(a,b)/V_w`，再抽各自原 sourced current。四个物理标签全部保留；重复标签只消去 parity charge。`delta_w = Q_w(E_4)`，其中 `E_4` 为四个物理 occurrence 在 union support 中相连。
+
+NS4 的每次查询必须在同一条边同时读取两色 parity。当且仅当两色 residual source 都空时停止。对实际记录 `alpha=(a,b,c,d,F,eta_1,eta_2)`，cylinder 权重为
+
+`w_a w_b w_c w_d * product_{e in F} t_e^(eta_1+eta_2) * Z_0(H)^2 / (V_w^2 Z_0(G)^2)`, `H=G\F`。
+
+因此未查部分是同一个 `H` 上两个独立 genuine vacuum current。关键没有 `1/delta_w`。对两色均偶的已查边独立补 union support，开率 `tanh^2 J`；其余余图全保持未读。补齐后要么物理标记已经相连，要么留下两个 marked port set `T_-`,`T_+`，且
+
+`delta_w = E_original h_H(T_-,T_+)`。
+
+这比只读 full parity 后给 reserve 是不同的、合法的原始概率接口。但尚未获得原始停止律下的任何统一正余图 covariance/port 平均。把 `G_H` 换成更大的全图 `G` 会反转下界需要的方向。
+
+**为何 cores 不是 native：** 同步查询会跟随另一色的 source-free odd cycle。NS 的 exposed core 只是两个 parity 的部分查询 union，既不是某一个原 sourced current 的完整 marked odd component，也不是 collision-conditioned Z4 skeleton。分别停止两色甚至会让另一色在共同删边图上残留非空源；NS §7 的 triangle/plaquette 是正权反例。因此 `E_native P/V <= 2delta-delta^2` 不能赋给 NS cores。
+
+## FH：delta 与成本只有一向，树类有双向
+
+对确定实际余图 `H,A,B`，按固定 A 顺序揭示完整 double-vacuum component；遇 B 即停，否则删去刚发现的完整 component。第 i 次在真实失败余图 `D_i` 中先计算
+
+`p_i=P_Di^00(t_i <-> B)`,
+`q_i=G_Di(t_i,B) G_Di(B,B)^(-1) G_Di(B,t_i)`。
+
+HP 给 `0<=q_i<=e_i<=p_i`。定义随机成本 `C_H=sum_reached q_i` 和条件均值 `L_H=E C_H`。单成功 hazard lemma 在任意自适应失败历史下给 `E(sum p_i)^k <= k! h`，所以
+
+`L_H<=h`, `E C_H^k<=k!h`, `E(e^(s C_H)-1)<=h*s/(1-s)`。
+
+原 NS 平均后有 `E_original C_R^k<=k!delta_R`。成本逐记录可超过 1，失败记录上也可正；不能把 realized C 当 NS20 的逐记录概率下界，也不能看完余图再选两方向成本的最大值而保留原常数。可在初始记录选方向，或取两个条件均值的最大值。
+
+`h-L = E sum(p_i-q_i)` 明确保留两层 gap：nonlinear 与 linear spin prediction，以及 HP partition-ratio variance remainder。**一般实际三维余图尚无 reverse `delta <= C E C`**。确定 singleton target 有 `L=h`；任意 forest、两端 cell 的 tree arrangement 且全部 ports 为 junction，有 `q<=p<=2q` 和 `h/2<=L<=h`。树上常数 2 锐。该类没有已证原 NS 下正概率，且即使得到 `delta/2<=EC<=delta` 也不会产生正 delta。
+
+FH 的加权 bridge capture 仅为首次 bridging vacuum component 在相反 port set 上的质量，不是完整 physical collision component，也不是 native odd mass。`E Y<=C lambda_R delta_R` 和二阶预算仍是上界；collision-conditioned 全组件大质量不能直接替换成这个 capture。
+
+## 完整 erasure / Gaussian Binder 结果
+
+EC 消除了此前完整 erasure 在极小强度时的比较误差奇异性：直接按实际 mask 的 likelihood 展开，完整 subtract 全 mask 内最优线性投影，再将第五及以上所有普通矩系数一次求和。小强度段与既有 US/MP Gaussian 全尾拼合。EL 复建已存在 CG/CM 的完整 cubic lower，并用同 SQ `delta_R>=cR^(-1/2)` 支付重复腿相对误差。
+
+最终 EL21–22：在同一个固定 SQ 序列、完整原 Gaussian source、完整原 rational erasure mask、mask 自适应全部线性投影基准下，存在固定小区间，使每个固定 m>=2 有
+
+`c delta_R^2 <= A_E(R,alpha) <= C_m delta_R^(1/(m+1)) + C(2/3)^m`, `0<alpha<=alpha_1`。
+
+每条预先给定的正小强度日程可任意快速衰减/振荡；先固定 m、再 scale、最后 m→∞。故 Binder 趋零与完整 erasure 非线性增益趋零等价。对应 Gaussian 同 SQ 结论沿其既有 proof chain 保留。**没有独立正 gain**。这些结果实质关闭 3.3.1 旧状态中某些 complete-posterior tail 缺口，但只在这些实验、规范、源和 scale 范围内；不关闭 ordinary-fold common-allocation Gamma。
+
+## OP 的 native 删除主阶损失
+
+OP24 为一般嵌套 A⊂B 给
+
+`sqrt(D_d(A)) <= sqrt(D_d(B)) + sqrt(L_1(A,B))`，
+
+其中 L1 是完整线性预测的删除损失。真实三叶 ferromagnetic star 取 B 为全图、A 为叶子、X 为四个自旋和，有 `D3(B)=0` 而
+
+`D3(A)=4 t^6(1-t^2)/[(1+3t^2)(1+2t^2)]>0`。
+
+所以 relative nonlinear gain 没有删除单调性。
+
+在原 critical 模型，独立 native geometry 的完整 marked odd set `S(C_R)`，与原完整 mask 交成 A 后，OP26–28 更给
+
+`E L_1(A,B;X/sqrt V) >= c alpha/(1+alpha)^2 -(2delta_R-delta_R^2)`。
+
+当 `delta_R=o(alpha)` 时损失至少为 alpha 主阶，不能忽略为 `o(alpha^3)`。把 native witness 对完整 B-linear space 正交化通常引入 native 以外坐标，因此不能再宣称该 witness 是原 native 记录的可测函数。这是未来任何 positive-native-energy 路线必须保留的限制。
+
+## NR 的原接受预算和深层消息缺口
+
+NR 物理实验仍是两个原 sourced currents，原 partner 权和确定 root law 不变。不连接次概率 `mu=1_{E^c}P_original` 在颜色交换后表示为 `1_{K∩L=empty} W_H(K,L)^2 rho Q_H^x Q_H^y`，但 K,L 是原 noncollision 上的完整正 union 分量，Q 是 sourced-plus-vacuum 增广 component law；这并不把物理实验改成四条 current。
+
+完整两色 odd union O 之外的双偶 support 是独立 `p_e=tanh^2J`。辅助 base η 抽稀不改变物理边缘。删去目标 base component 后先读域内 reserve，最后留跨界 reserve 未读，从而得到准确指数捕获
+
+`int (exp Y_eta -1) dmu = r-r_eta`。
+
+给最终记录，base 是 L 内双偶占据边的独立 η 抽稀；通过距目标 root 至多 D 条可抽稀边的接触，可优化 η 得
+
+`int T_D dmu <= c_D r`, `c_0=1/2`, `c_D=(D+1)^(D+1)/(2D^D) <= e(D+1)/2`。
+
+这真正从待估误差中支付了一部分原接受接触。但剩余 `R_(D,eps)` 仍包含深层接触和 **全部 AD 局部偶消息**。其 NR23 为
+
+`r >= [h_aug - 2 R_(D,eps) - 2eps]_+/(1+2c_D-2eps)`。
+
+未证分子严格正。固定热时间与 Binder 转移要先固定 D,eps；令 D随尺度增大会丢常数。很多短偶组件可由一长串 odd plaquette 串联，故单个偶组件指数尾不控制深度；NR 的实际 cubic-subgraph 反例说明这一点。此路线目前仍条件于原接受平均的深消息估计，不是正 amplitude。
+
+## 对 ordinary-fold 和 native 的判断
+
+这些 peer 新结果提供两个不同的实质进展：完整 posterior 定性 tail 在同 SQ 已关闭；NS/FH 把原 pair-pair law 的四点缺陷接到一个共享真实余图的停止成本，并自动控制其所有上尾。两者都没有识别普通 spatial-fold 的 common allocation past，不能仅由 delta 的两个下界比较推出 Gamma 正性。原始 source law、独立增广 occupied mass、collision-conditioned cloud、native odd component、NS shared exposed core 应分别列出。
+
+原初 lower 的优先方向可以转到 NS/FH 的真实余图上正的静态两端加权相关比；不要继续只扩 upper tail 或把 augmented mass 贴给 native。下节给一个本輪独立推导、尚需复核的新有限 lower interface。
+
+## 新候选：首次命中成本的两端正相关下界
+
+候选尚不是 peer 成果或已发表定理。固定 H,A,B，非负权 a 支于 A、b 支于 B，两集合不交。令 `V_a=Var(X_a)`, `V_b=Var(X_b)`, `P=Cov(X_a,X_b)>=0`, `rho^2=P^2/(V_a V_b)`。沿 FH 探索，即使遇到成功也先删除该成功组件后再终止；使用实际删后 covariance，源自动限制到剩余域。
+
+HP15c 单组件公式给条件期望 loss `G_D-E G_(D\C_t)=G_D(:,t)G_D(t,:)`。因此 cross-potential 的总期望 loss 为 `E sum F_a,D(t_i) F_b,D(t_i)`。终点 cross-potential 在最终失败时为 0（A 已全删），成功时以 GKS 至多为初值 P。故
+
+`(1-h)P <= E sum F_a,D(t_i)F_b,D(t_i)`。
+
+同一 telescoping 给 `E sum F_a,D(t_i)^2 <= V_a`。每个 reached step 尚保留全部 B，Hilbert projection 给 `F_b,D(t_i)^2 <= V_b(D) q_i <= V_b q_i`。把 Cauchy 用在随机 reached-step 测度，得到
+
+`L_H >= rho^2 (1-h)^2`。
+
+结合 `L_H<=h`，若 rho>0，得到
+
+`h >= [1+2rho^2-sqrt(1+4rho^2)]/(2rho^2) >= ((3-sqrt5)/2) rho^2`。
+
+本式不要求一般 `p<=2q`，也不需要对 inverse Gram 作域单调。它可在 NS 初始记录上使用可测非负 a,b，再对原律平均，提供直接研究 `E_original rho_R^2` 的有限下界接口。尚未证明该原始平均正；该任务仍需典型 residual port geometry 的下界。当前正在独立有限探索校验，并同时寻找一般 cyclic ferromagnet 的 `p>2q` 或 `p>2e`。
+
+## 后续有限探索结果
+
+独立有限算法与输出均在 scratch，未改 repo。`cyclic_prediction_search.py` 用每个 induced graph 的精确形式分区式构造 `Z_D^2` 和 connected sourced-pair/vacuum weight `W_xy(C)`；浮点探索保留所有整数 current 的解析边权，不截断计数。完整 double-vacuum partition 按所有组件分拆求和；以总质量、所有 singleton switching 及 HP diagonal 作校准。H 矩阵来自同一 `W_xy(C)`；一般 signed b 通过 generalized largest eigenvalue 寻找，nonnegative b 则枚举 support face 上的可行 eigenvector。以下是抽样搜索，不是图类完备证明。
+
+| 顶点数 | 生成图数 | 观测 B 上限 | 输出 |
+| --- | ---: | ---: | --- |
+| 6 | 100 | 4 | `cyclic_prediction_search_n6.json` |
+| 7 | 150 | 4 | `cyclic_prediction_search_n7.json` |
+| 8 | 80 | 4 | `cyclic_prediction_search_n8.json` |
+| 8 | 40 | 6 | `cyclic_prediction_search_n8b6.json` |
+| 9 | 30 | 7 | `cyclic_prediction_search_n9.json` |
+
+这些扫描没有找到 `p>2q`、`p>2e`、`H_b(A)>h(A,B)V_b`、正 b 的 `E_b(A)>hV_b`，或两端 uniform 非负权的 `rho^2>h`。前三批总体最大 p/q 约 1.1702；扩大后最大约 1.176872，p/e 最大约 1.141。由于 supremum 容许退化到单一目标等极限，H/Vh 的最大值约 1 主要是边界校准，不是 sharpness 证明。脚本把数值病态模型列为不采用，因此表中“生成图数”不宣称每个随机候选都给 exact certificate。此探索未证明任何 general inverse theorem。
+
+另有一套完全独立的 exact checker：`cyclic_prediction_exact_check.py`。对 tangent `a/b`，直接逐边枚举五态 `(closed00,open00,open11,open10,open01)`，整数权为 `(b^2-a^2,a^2,a^2,ab,ab)`；同时独立全 spin 求和，二者所有 source/vacuum 归一化一致。全部 64 个四顶点简单图在 `tanh J=1/5,1/3,1/2,2/3` 四值下，共 256 个模型和 12,800 个不交非空 A/B 证书，精确通过：
+
+* `q<=e<=p<=2q` 及 `p<=2e`；
+* `H_B(A)<=h(A,B)G_B` 的 signed 矩阵 PSD 检查；
+* `P_B(A)<=h(A,B)G_B` 的矩阵 PSD 检查；
+* uniform 两端正权的 `rho^2<=h`。
+
+结果保存在 `cyclic_prediction_exact_result.json`。这一 exact finite 结论可作为未来探索的校准；不能把它升级为所有耦合、所有图、或真实临界 cubic 结论。
+
+协调者另独立提出并交由 early agent 审查了较强的系数 2 positive-block hitting 上界 `H_b(A)<=2V_b h`，可导出 `h>=rho^2/2`。本审阅的 FC 原稿保留发现顺序和原始常数，不以协调者尚未归档的独审状态代替证明。完整 FC scratch 稿为 `first-hit-correlation-draft.md`。
+
+对更强系数 1，有一个适合继续研究的精确重述：若 D 为清除全部 A 组件后的真实余图，`K_B=E G_D(B,B)`，`d=1-h`，则其等价于 `K_B>=dG_B`。当 `B={u,v}` 时，令 a、b 分别为“仅 u”“仅 v”被 A 命中的概率，所需条件化为
+
+`d^2 [G_uv-E(G_D(u,v)|均不命中)]^2 <= a b`。
+
+这是完整 diagonal 补偿的二点条件；逐项 `H_uv<=hG_uv` 已知失败，不能替换这个条件。尚未找到一般 switching 证明或反例。
+
+完整实际读取身份和本地字节复核在 `survey-334-335-source.json`，固定 commit 不变。

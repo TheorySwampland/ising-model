@@ -1,0 +1,134 @@
+# Independent audit: full-lattice critical block hitting
+
+2026-10-08 UTC. Reviewer: `survey_early_unit`, not the author of the finite group theorem. Scratch report only; no repository file was modified.
+
+Repository checkpoint: `82493f8bc3a68db1e1cbff2ad6d7195f9ac1cb04`.
+
+Audited peer manuscript: `research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/block-correlation.md`, all 330 lines; SHA-256 `1ed02135c6485a4d36e0c5bb691a70fc561fb11c350617acf0777781d2ecb7dd`. The common-scale proof is lines 30–173, especially Lemma 1 and Theorem 2. The Gaussian-mixture example later in that note is not an input here.
+
+## Verdict
+
+The claimed corollary is valid. For each fixed finite family of nonnegative, nonzero smooth compact profiles with pairwise disjoint compact supports, the same unbounded dyadic set used by the peer block-correlation theorem gives
+
+\[
+ P^{00}_{\mathbb Z^3,\beta_c}(A_{i,L}\leftrightarrow A_{j,L})
+ \ge \frac{c_{ij}^{,2}}2>0,
+ \qquad A_{i,L}=\{x:f_i(x/L)>0\}.
+\]
+
+The currents are the two independent infinite **free sourceless** currents at the original nearest-neighbor critical coupling. The connecting path may travel anywhere in the full lattice. Neither an exponent, a pure-power two-point law, SQ scale selection, nor a Binder/fourth-cumulant lower bound is required.
+
+This does not prove a path confined to a fixed macroscopic dilate. It also does not lower-bound the covariance of random NS ports in the actual edge-deleted remainder. Covariance monotonicity goes in the wrong direction for that substitution.
+
+## Primary-source boundary
+
+The primary pages were opened directly, not through peer review labels:
+
+| Primary source | Exact inspected locator | Imported content |
+| --- | --- | --- |
+| [Aizenman–Duminil-Copin, arXiv:1912.07973v4](https://arxiv.org/html/1912.07973v4#S5.SS1) | §1.3, (1.19); §5.1, Proposition 5.1 and (5.3); §5.6, Definition 5.11, Theorem 5.12, and its full proof through (5.55) | Critical correlation length is infinite; axial monotonicity/MMS; P1/P4 and abundance of regular dyadic scales for nearest-neighbor GS models in dimension greater than two. |
+| [Aizenman–Duminil-Copin–Sidoravicius, arXiv:1311.1937v3](https://arxiv.org/html/1311.1937v3) | Corollaries 1.4–1.5; Proposition 1.1; Theorem 2.3 R1 and its local parity/count construction; §2.3 definition of the mixed current law; Theorem 3.1 and (3.6); Proposition B.1 | Critical zero magnetization and uniqueness in the original three-dimensional model; local current convergence; no infinite component for the free × plus sum when the free long-range-order parameter vanishes. |
+
+For web-reader line locators, the ADC statement is lines 954–994, MMS is 665–678, and critical infinite correlation length is 190–195. ADS's current convergence is 361–386, mixed-law definition 433–439, no-percolation statement 525–554, and uniqueness equivalence 678–705. These are retrieval line numbers, not source-file line numbers.
+
+The ADC regularity theorem is an auxiliary result whose stated scope is `d > 2`; its application here is not imported from the paper's four-dimensional triviality result. Fix one abundance parameter, for example alpha = 5/2, and retain its constants. There is no need for constants uniform as alpha approaches two. The proof builds regular annuli from integrated susceptibility growth; it does not assume the pure-power hypothesis from the earlier conditional section. The gradient property P2 and the remote-drop property P3 are not used by this corollary.
+
+## Independent reconstruction of the covariance bound
+
+Write `Lambda_R = [-R,R]^3`, `chi_R = sum_{Lambda_R} G`, and suppose R is one of ADC's regular dyadic radii. P1 and P4 give
+
+\[
+ c_{\rm r}\chi_R
+ \le\sum_{z\in\Lambda_{2R}\setminus\Lambda_R}G(z)
+ \le C_{\rm r}(5R)^3G(Re_1).
+\]
+
+All points used in this comparison, including `R e_1`, lie in the regular annulus. MMS then gives
+
+\[
+ G(z)\ge a_*\chi_R/R^3\quad(\|z\|_1\le R),
+ \qquad a_*=c_{\rm r}/(125C_{\rm r}).
+\]
+
+Choose one dyadic integer K greater than the l1 diameter of the union of the fixed supports. Set L = R/K, omitting the finitely many radii for which L is not a positive integer. Put `a_i = (1/2) integral f_i`. The lattice Riemann sums exceed `a_i L^3` for all sufficiently large L. Hence
+
+\[
+ P_{ij,L}:=\langle M_{i,L}M_{j,L}\rangle
+ \ge a_*K^{-3}a_i a_jL^3\chi_R.
+\]
+
+For the unit block `Q_L = {0,...,L-1}^3`, pair counting yields
+
+\[
+ s_L^2=\sum_zG(z)\prod_{k=1}^3(L-|z_k|)_+
+ \le L^3\chi_{L-1}\le L^3\chi_R.
+\]
+
+Let `p_i = sum_z sup_{u in z+[0,1]^3} f_i(u)`. Decompose each weighted spin sum into the translates `z L + Q_L`. Positivity bounds the L2 norm on each block by its coefficient supremum times `s_L`; the L2 triangle inequality gives `V_{i,L} <= p_i^2 s_L^2`. This argument uses translation invariance, not independence of blocks. Therefore
+
+\[
+ \rho_{ij,L}=
+ \frac{P_{ij,L}}{\sqrt{V_{i,L}V_{j,L}}}
+ \ge c_{ij}:=\frac{a_*K^{-3}a_i a_j}{p_i p_j}>0.
+\]
+
+Every pair uses the same R and the same K. No intersection of unrelated infinite scale sets occurs. The supports are finite for every fixed L; continuity and nonzero profiles guarantee nonempty lattice supports once L is sufficiently large. The usual topological support may replace the positive coefficient support by event monotonicity.
+
+## Identifying the two-free current law
+
+ADS Theorem 3.1 must not be cited as if it directly stated a two-free theorem: its displayed law uses one free and one plus current. The following identification closes the scope gap.
+
+At the original critical coupling, the plus and free spin states agree. For each finite internal edge set F, the parity Fourier characters of either current law satisfy
+
+\[
+ E\prod_{e=xy\in F}(-1)^{n_e}
+ =\left\langle\exp\left(-2\sum_{e=xy\in F}
+                    \beta_c\sigma_x\sigma_y\right)\right\rangle.
+\]
+
+This identity follows by flipping the signs of exactly those edge couplings in the factorial-current expansion and dividing by the original partition function. It is a bounded local spin test. Fourier inversion identifies all finite parity marginals; conditional on parity, the integer counts are independent parity-conditioned Poisson variables with the same edge parameters. Thus the infinite free and plus internal-current laws coincide. The product mixed law is consequently the two-free law.
+
+The free long-range-order parameter is zero, either from the zero magnetization comparison or directly from the critical infrared upper bound. The adopted no-percolation conclusion now applies. Translation invariance and the countable vertex union give finiteness of every double-free component almost surely. The existing own-unit `work/critical-rooted-exhaustion.md`, §1 and the local Fourier derivation in §2, already states this identification correctly; it is a dependency, not new progress.
+
+## Fixed finite seeds: exact thermodynamic passage
+
+Fix L first, hence finite A and B. Let `P_n^{00}` be the two independent free sourceless currents in growing true outer boxes. Let `E` be full A-to-B connection and let `E_M` be the same connection using only edges of a fixed window `Lambda_M` containing both seed sets. Define `F_M` as connection from any point of A to the inner vertex boundary of this window using only its internal edges.
+
+For every sufficiently large outer box,
+
+\[
+ E_M\subset E,
+ \qquad E\setminus E_M\subset F_M.
+\]
+
+The second inclusion holds even if a path leaves the window and returns. Both `E_M` and `F_M` are finite support cylinders. Local convergence gives convergence of their probabilities, for each fixed M. The same containments hold in the limiting infinite current law, while
+
+\[
+ P_\infty^{00}(F_M)\longrightarrow0
+\]
+
+because a finite union of finite rooted components is finite almost surely. Taking n to infinity first and M to infinity second proves
+
+\[
+ P_n^{00}(A\leftrightarrow B)
+ \longrightarrow P_\infty^{00}(A\leftrightarrow B).
+\]
+
+Equivalently, the complete support-component record rooted at A belongs to a countable set of finite graphs. Each specified finite record, including its zero crossing edges, is a cylinder. Pointwise convergence to a probability distribution of total mass one gives total variation convergence. This is the mechanism in `critical-rooted-exhaustion.md`, Theorem 1, equation (7).
+
+At fixed L all finite spin sums involve finitely many sites, so their variances and covariance converge. The two variances are strictly positive. The finite group inequality
+
+\[
+ P_n^{00}(A\leftrightarrow B)
+ \ge\frac{P_{ij,L,n}^2}{2V_{i,L,n}V_{j,L,n}}
+\]
+
+therefore passes to the infinite law. Substituting the independent covariance bound proves the stated corollary. Only afterward is L sent to infinity along the common dyadic set. No quantitative root-radius estimate uniform in L was used.
+
+The finite cross-potential theorem also gives the optional bound `h >= g(rho^2)`. It can be retained alongside `rho^2/2`; it is not needed for this corollary.
+
+## Comparison with inspected peers and boundaries
+
+The peer block-correlation note proves the spin correlation bound, not this two-vacuum hit corollary. The inspected FH note gives the first-hit upper cost and separate many-seed lower certificates, with extra seed/bubble quantities; it does not state this group variance normalization. The original HP note gives prediction <= source-hit mass, and its root hitting inequality points in the other direction. The inspected plane-clearing results use independent planar marks and sourced contact laws. The `critical-block-augmentation.md` result is a different finite cooled hierarchy and an augmented-intersection upper bound. No identical full-lattice group-hit statement was located among these inspected results. This is a scoped repository comparison, not a claim of priority over uninspected literature.
+
+The current corollary establishes a positive probability for two deterministic volume supports on selected scales. It does not resolve the NS residual port geometry, ordinary-fold positive Gamma, or any original O1–O5 obligation.
