@@ -1,0 +1,592 @@
+{
+  "schema": "batch36-artifact-report-v1",
+  "unit": "Ising 3.3.2",
+  "baseline": "85a4a7ba42b12215d471cd9756b17b314d5a7241",
+  "baseline_tree": "75a76c3f489f0d7859053560638c955d23282849",
+  "baseline_own_blobs": 626,
+  "repository_guide_blob": "a25aef365903faa0f4faed1f8b6255385620b25d",
+  "prepared_other_files": [
+    {
+      "path": "ENTRY.md",
+      "kind": "modified",
+      "bytes": 50494,
+      "lines": 270,
+      "sha256": "f6c994d4aac88c3096354520467e5a80dfaeb270fc03f569d515a5479acd69d2",
+      "git_blob_sha": "10d43970b545488fa1218879e93f47a6dd576045"
+    },
+    {
+      "path": "README.md",
+      "kind": "modified",
+      "bytes": 136045,
+      "lines": 1258,
+      "sha256": "33cf30d18bda2f1f7f2eb7e621ef8c6040903be55e9d68248c3accaa4c541b30",
+      "git_blob_sha": "3e8d650a8f67395a3d62fd74f65a6eee05350a7e"
+    },
+    {
+      "path": "checks/README.md",
+      "kind": "modified",
+      "bytes": 49735,
+      "lines": 326,
+      "sha256": "e654b0c6afaff8b854236477f0dc128c1f9b019082a7cedbdfcc1a145d3d57cc",
+      "git_blob_sha": "11db9114658685a54d3201c1604fd763b1efa5c8"
+    },
+    {
+      "path": "output/status.md",
+      "kind": "modified",
+      "bytes": 237048,
+      "lines": 2808,
+      "sha256": "751bd178f1f6faee434edacb4e29583e209acbbf25cd667694bc646bae790d9c",
+      "git_blob_sha": "7fb3d7d2c5c1465f6604cc8924b702caea7e1f81"
+    },
+    {
+      "path": "work/source-audit.md",
+      "kind": "modified",
+      "bytes": 145809,
+      "lines": 810,
+      "sha256": "6c7e58aed43cc88579a5978f2645a58f767ae4c37854cd79e61170e7d28a92c6",
+      "git_blob_sha": "856bd8acbc0cc512eeb0e7f849f6a9b085615e34"
+    },
+    {
+      "path": "work/finite-source-vacuum-loss-positivity.md",
+      "kind": "new",
+      "bytes": 18965,
+      "lines": 238,
+      "sha256": "e3b97a3b419d9466b9216f5ca6377661d22bb52a264c2c45525facc7783f1a77",
+      "git_blob_sha": "a973466be5c1a5f9b630e32ee61c5f008e05a079"
+    },
+    {
+      "path": "work/review-finite-source-vacuum-loss-positivity.md",
+      "kind": "new",
+      "bytes": 22433,
+      "lines": 179,
+      "sha256": "632c7b30bd8c11dde58832d85981cd88568fe99a2d4381b95071779016dc24d2",
+      "git_blob_sha": "c68ebc1763689a96b95d7782e1796f4bfe796330"
+    },
+    {
+      "path": "work/four-source-vacuum-loss-positivity.md",
+      "kind": "new",
+      "bytes": 7763,
+      "lines": 106,
+      "sha256": "c55904c3001f62c43d2d084a5c2b56a57cfedde247a7fd178bc0a29fddaeeb4a",
+      "git_blob_sha": "29edcb721dd56c7cc49b24813e23b0ddffeda91b"
+    },
+    {
+      "path": "work/review-four-source-vacuum-loss-positivity.md",
+      "kind": "new",
+      "bytes": 17950,
+      "lines": 157,
+      "sha256": "a6a94429713b838edee8eb779ac92ed892b44538b35ebdf6a5328393fdc1dd9e",
+      "git_blob_sha": "bbc1823f656cb46ff818aa8b2e40a9a24b68bc8e"
+    },
+    {
+      "path": "checks/three-source-exact-check.js",
+      "kind": "new",
+      "bytes": 3748,
+      "lines": 66,
+      "sha256": "615303e444919732304f0623e696adbd30262140c0fc593794cadee2ca24efa7",
+      "git_blob_sha": "97c07757e5f1bc0a5253694d5e0092197df0b5d3"
+    },
+    {
+      "path": "checks/three-source-exact-output.json",
+      "kind": "new",
+      "bytes": 1241,
+      "lines": 73,
+      "sha256": "95447ab4fb16e3a338c16de3c47467d3ecfd553703d38e51002094cbcea87aab",
+      "git_blob_sha": "513b6a851702ea13998e0b67f68f98a6009c100c"
+    },
+    {
+      "path": "checks/four-source-exact-check.js",
+      "kind": "new",
+      "bytes": 3933,
+      "lines": 72,
+      "sha256": "d2fcf542dd80391b73480c63e98fe865d98ef1f8a483cba2ec1d8170243c29f9",
+      "git_blob_sha": "e8270f586b290733e83a99758b7dc2bad718a258"
+    },
+    {
+      "path": "checks/four-source-exact-output.json",
+      "kind": "new",
+      "bytes": 1889,
+      "lines": 92,
+      "sha256": "f39321f2fb5269dddf75259c301f6f19f49ce3a71583ae57d13b169a77662cdb",
+      "git_blob_sha": "a78db6a70e9afe40f2f2c71f9c1a24c78252d36a"
+    },
+    {
+      "path": "input/batch36-resumption.md",
+      "kind": "new",
+      "bytes": 2724,
+      "lines": 15,
+      "sha256": "ca457f91ca46452f13f83ad04403a79c65653643d4d7faf312840b8c7105ebc8",
+      "git_blob_sha": "ac1c60345505f071ea24a4be0f57885afd8742ba"
+    },
+    {
+      "path": "input/batch36-source-index.json",
+      "kind": "new",
+      "bytes": 104355,
+      "lines": 785,
+      "sha256": "7ff444eb46b0a710a0354daad1af038edbd8eb9205acf35a4a73aa2205637efb",
+      "git_blob_sha": "f91b55e3986e62809c99048679a3e38a8ee260aa"
+    }
+  ],
+  "prepared_file_count_excluding_this_report": 15,
+  "new_files_including_this_report": 11,
+  "modified_overviews": 5,
+  "expected_own_blobs_after_research": 637,
+  "canonical_bindings": [
+    {
+      "key": "ts",
+      "bytes": 3774,
+      "lines": 40,
+      "sha256": "db916f064200bda5aeae5f1c0c80aea6e24f45c04039b94c952746d8f817e7d1",
+      "git_blob_sha": "2cc0dbd24e9a90eaada56b35baf209fa94bc8078",
+      "record": {
+        "schema": "ts-canonical-binding-v1",
+        "path": "work/finite-source-vacuum-loss-positivity.md",
+        "raw": {
+          "bytes": 18368,
+          "lines": 238,
+          "sha256": "731a726afdfe4bbab51d7b1568fe8d8a6e022a57dbd608ccd208ae09387a4c9f",
+          "git_blob_sha": "6bbff4ef5ffc0e92adb4eb940265a9377515e767"
+        },
+        "canonical": {
+          "bytes": 18965,
+          "lines": 238,
+          "sha256": "e3b97a3b419d9466b9216f5ca6377661d22bb52a264c2c45525facc7783f1a77",
+          "git_blob_sha": "a973466be5c1a5f9b630e32ee61c5f008e05a079"
+        },
+        "replacements": [
+          {
+            "kind": "provenance-navigation",
+            "from": "Research batch candidate, Ising 3.3.2, 2026-10-08 UTC. Author: occupied_proof_review. The coordinating investigator requested a quantitative domain comparison and checked the deductions below during preparation; the frontier-intake investigator supplied the specific increment candidate discussed in Section 7. The three-source identities and the support-reduction argument were derived in this investigation. This is a new contribution draft, not an independent review of itself. All previously frozen manuscripts remain unchanged.",
+            "to": "Research batch 36, Ising 3.3.2, 2026-10-08 UTC. Author: occupied_proof_review. The coordinating investigator requested a quantitative domain comparison and checked the deductions below during preparation; frontier_intake supplied the specific increment candidate discussed in Section 7 and the earlier two-source calibration. The three-source identities and support-reduction argument were derived in this investigation. The [complete separate review](review-finite-source-vacuum-loss-positivity.md) by frontier_intake discloses those earlier contributions and its SM authorship. The [source index](../input/batch36-source-index.json) binds the exact raw text and editorial changes. All previously frozen manuscripts remain unchanged."
+          },
+          {
+            "kind": "scope-clarification-requested-by-reviewer",
+            "from": "Nor does it require pointwise positivity of the full weighted partition integrand from SM15; expectation and the support reduction remain essential.",
+            "to": "Nor does it require pointwise positivity of the full weighted partition integrand from SM15; expectation and the support reduction are the steps used in this proof."
+          },
+          {
+            "kind": "draft-history-and-companion-navigation",
+            "from": "At this draft stage the execution backend is offline. The complete manuscript is held as an explicit text string for transmission and later authorized preservation, not represented as already saved in a repository. This investigation made no remote write, other-unit edit or Forum contribution. The original critical problem remains open.",
+            "to": "At the frozen author-draft stage the execution backend was offline and this complete text was held for transmission, with no remote write, other-unit edit or Forum contribution during its derivation. It was subsequently preserved exactly as raw Git blob 6bbff4ef5ffc0e92adb4eb940265a9377515e767. The [four-source extension](four-source-vacuum-loss-positivity.md) is a separate contribution with its own review. Independent exact calibration files are linked from the [checks guide](../checks/README.md); they supplement the analytic proof. The complete review and [source index](../input/batch36-source-index.json) preserve each contributor's actual role and reading scope. The original critical problem remains open."
+          }
+        ],
+        "full_forward": true,
+        "full_inverse": true,
+        "displays": 22,
+        "displays_unchanged": true,
+        "tags": 16,
+        "tags_unchanged": true,
+        "scope": "Three prose edits: provenance, explicitly recorded reviewer scope clarification of essential, and final history/navigation. No mathematical display or proof step changes."
+      }
+    },
+    {
+      "key": "fs",
+      "bytes": 2927,
+      "lines": 35,
+      "sha256": "4886b8bc1430ae482e4e8a21195ec0ea02448bfd6026523e530a9ffd6ed0b640",
+      "git_blob_sha": "f94c1c993e70a01184d47faa47f5317cbb118acb",
+      "record": {
+        "schema": "fs-canonical-binding-v1",
+        "path": "work/four-source-vacuum-loss-positivity.md",
+        "raw": {
+          "bytes": 7137,
+          "lines": 106,
+          "sha256": "f33da36f9e1e1c378b29358a0cd7bcb665000d1fcf595e9b19b727a519558218",
+          "git_blob_sha": "f6e9ae2f5f541756266f59288ce090820b2d0f86"
+        },
+        "canonical": {
+          "bytes": 7763,
+          "lines": 106,
+          "sha256": "c55904c3001f62c43d2d084a5c2b56a57cfedde247a7fd178bc0a29fddaeeb4a",
+          "git_blob_sha": "29edcb721dd56c7cc49b24813e23b0ddffeda91b"
+        },
+        "replacements": [
+          {
+            "kind": "provenance-navigation",
+            "from": "Ising 3.3.2, 2026-10-08 UTC. Author: occupied_proof_review. This is a separate contributed addendum to the frozen three-source manuscript, whose text has not been changed. The new proof has not yet received complete non-author review. It concerns only finite free zero-field ferromagnetic graphs with finite nonnegative couplings and the original two independent sourceless currents.",
+            "to": "Research batch 36, Ising 3.3.2, 2026-10-08 UTC. Author: occupied_proof_review. This is a separate contributed addendum to the [three-source manuscript](finite-source-vacuum-loss-positivity.md), whose frozen author text is unchanged. The [complete non-author review](review-four-source-vacuum-loss-positivity.md) is by frontier_intake, with its earlier input roles disclosed. Root checked the support-reduction and absorption algebra during preparation. The [source index](../input/batch36-source-index.json) binds the exact texts and roles. This proof concerns only finite free zero-field ferromagnetic graphs with finite nonnegative couplings and the original two independent sourceless currents."
+          },
+          {
+            "kind": "draft-history-and-check-navigation",
+            "from": "The author of this addendum is also the author of TS and cannot independently review either contribution. This explicit text is retained for transmission; at its preparation no new remote object, repository path, reference or Forum entry was written. All previous frozen texts remain unchanged.",
+            "to": "The author of this addendum is also the author of TS and cannot independently review either contribution. At its preparation this explicit text was held for transmission and no new remote object, repository path, reference or Forum entry was written. It was subsequently preserved exactly as raw Git blob f6e9ae2f5f541756266f59288ce090820b2d0f86. The separate complete review and the [checks guide](../checks/README.md) record the independent exact calibrations, which are not proof inputs. These two editorial replacements change provenance and navigation only. All previous frozen texts remain unchanged."
+          }
+        ],
+        "full_forward": true,
+        "full_inverse": true,
+        "displays": 11,
+        "displays_unchanged": true,
+        "tags": 8,
+        "tags_unchanged": true,
+        "scope": "Exactly two provenance/history/navigation paragraph replacements, no mathematical changes."
+      }
+    }
+  ],
+  "proof_reviews": {
+    "ts": {
+      "bytes": 22433,
+      "lines": 179,
+      "sha256": "632c7b30bd8c11dde58832d85981cd88568fe99a2d4381b95071779016dc24d2",
+      "git_blob_sha": "c68ebc1763689a96b95d7782e1796f4bfe796330"
+    },
+    "fs": {
+      "bytes": 17950,
+      "lines": 157,
+      "sha256": "a6a94429713b838edee8eb779ac92ed892b44538b35ebdf6a5328393fdc1dd9e",
+      "git_blob_sha": "bbc1823f656cb46ff818aa8b2e40a9a24b68bc8e"
+    },
+    "root_full_reads": {
+      "ts": {
+        "git_blob_sha": "c68ebc1763689a96b95d7782e1796f4bfe796330",
+        "lines": 179,
+        "read_ranges": [
+          [
+            1,
+            101
+          ],
+          [
+            102,
+            179
+          ]
+        ],
+        "full": true
+      },
+      "fs": {
+        "git_blob_sha": "bbc1823f656cb46ff818aa8b2e40a9a24b68bc8e",
+        "lines": 157,
+        "read_ranges": [
+          [
+            1,
+            82
+          ],
+          [
+            83,
+            157
+          ]
+        ],
+        "full": true
+      }
+    },
+    "role_boundary": "frontier_intake's prior two-source calibration, quantitative increment proposal and SM authorship remain disclosed; complete TS/FS reconstructions are not described as wholly uninvolved input-chain reviews."
+  },
+  "exact_finite_replay": {
+    "completed_at_utc": "2026-10-08 03:39:48 UTC",
+    "runtime": "functions V8 isolate, exact BigInt rational arithmetic; offline shell not used",
+    "driver_full_read": true,
+    "TS_FS_reviews_full_read": {
+      "ts": {
+        "git_blob_sha": "c68ebc1763689a96b95d7782e1796f4bfe796330",
+        "lines": 179,
+        "read_ranges": [
+          [
+            1,
+            101
+          ],
+          [
+            102,
+            179
+          ]
+        ],
+        "full": true
+      },
+      "fs": {
+        "git_blob_sha": "bbc1823f656cb46ff818aa8b2e40a9a24b68bc8e",
+        "lines": 157,
+        "read_ranges": [
+          [
+            1,
+            82
+          ],
+          [
+            83,
+            157
+          ]
+        ],
+        "full": true
+      }
+    },
+    "runs": [
+      {
+        "name": "ts",
+        "driver": "97c07757e5f1bc0a5253694d5e0092197df0b5d3",
+        "output": "513b6a851702ea13998e0b67f68f98a6009c100c",
+        "bytes": 1241,
+        "lines": 73,
+        "sha256": "95447ab4fb16e3a338c16de3c47467d3ecfd553703d38e51002094cbcea87aab",
+        "git_blob_sha": "513b6a851702ea13998e0b67f68f98a6009c100c",
+        "complete_output_equal": true,
+        "fixtures": [
+          {
+            "name": "triangle_123",
+            "current_cases": 11,
+            "all_domain_cases": null,
+            "spin_configurations": null,
+            "all_checks": true
+          },
+          {
+            "name": "diamond_2340_full",
+            "current_cases": 68,
+            "all_domain_cases": null,
+            "spin_configurations": null,
+            "all_checks": true
+          },
+          {
+            "name": "diamond_2340_delete_d",
+            "current_cases": 11,
+            "all_domain_cases": null,
+            "spin_configurations": null,
+            "all_checks": true
+          }
+        ]
+      },
+      {
+        "name": "fs",
+        "driver": "e8270f586b290733e83a99758b7dc2bad718a258",
+        "output": "a78db6a70e9afe40f2f2c71f9c1a24c78252d36a",
+        "bytes": 1889,
+        "lines": 92,
+        "sha256": "f39321f2fb5269dddf75259c301f6f19f49ce3a71583ae57d13b169a77662cdb",
+        "git_blob_sha": "a78db6a70e9afe40f2f2c71f9c1a24c78252d36a",
+        "complete_output_equal": true,
+        "fixtures": [
+          {
+            "name": "uniform_diamond",
+            "current_cases": 68,
+            "all_domain_cases": 114,
+            "spin_configurations": 81,
+            "all_checks": true
+          },
+          {
+            "name": "weighted_diamond",
+            "current_cases": 68,
+            "all_domain_cases": 114,
+            "spin_configurations": 81,
+            "all_checks": true
+          },
+          {
+            "name": "cycle4_1234",
+            "current_cases": 19,
+            "all_domain_cases": 50,
+            "spin_configurations": 81,
+            "all_checks": true
+          }
+        ]
+      }
+    ],
+    "pass": true
+  },
+  "overview_exact_inverse": [
+    {
+      "path": "ENTRY.md",
+      "old": {
+        "bytes": 48185,
+        "lines": 252,
+        "sha256": "fd3d72c822fb122f50a62c0a7b3d10f9e8093a6440fc4621d7191c9fbfda0fb1",
+        "git_blob_sha": "80a19ea1fbd2da7b7e2bb23eaae330941c411bbd"
+      },
+      "new": {
+        "bytes": 50494,
+        "lines": 270,
+        "sha256": "f6c994d4aac88c3096354520467e5a80dfaeb270fc03f569d515a5479acd69d2",
+        "git_blob_sha": "10d43970b545488fa1218879e93f47a6dd576045"
+      },
+      "exact_inverse": true
+    },
+    {
+      "path": "README.md",
+      "old": {
+        "bytes": 132530,
+        "lines": 1228,
+        "sha256": "1162e85213dd74c7ac1b0b708abd8446358759cec2cfab9b0bfae0cb80484d9a",
+        "git_blob_sha": "01cb56cf5a412c68f72382e8cb27805b84c44bf6"
+      },
+      "new": {
+        "bytes": 136045,
+        "lines": 1258,
+        "sha256": "33cf30d18bda2f1f7f2eb7e621ef8c6040903be55e9d68248c3accaa4c541b30",
+        "git_blob_sha": "3e8d650a8f67395a3d62fd74f65a6eee05350a7e"
+      },
+      "exact_inverse": true
+    },
+    {
+      "path": "checks/README.md",
+      "old": {
+        "bytes": 46721,
+        "lines": 305,
+        "sha256": "398db99677df05f99483921a21cc48236a66b2a0df2ef6ebb83b79f82fec06fd",
+        "git_blob_sha": "0f70016115bae389d828a2c2ee754f84df388447"
+      },
+      "new": {
+        "bytes": 49735,
+        "lines": 326,
+        "sha256": "e654b0c6afaff8b854236477f0dc128c1f9b019082a7cedbdfcc1a145d3d57cc",
+        "git_blob_sha": "11db9114658685a54d3201c1604fd763b1efa5c8"
+      },
+      "exact_inverse": true
+    },
+    {
+      "path": "output/status.md",
+      "old": {
+        "bytes": 235412,
+        "lines": 2790,
+        "sha256": "9664cc74f78cc14409bd6faa3d84a77d33f3c7861c0d85e34aa0f7e3e15b728f",
+        "git_blob_sha": "13332a9011a8fdfdbbfd40acfdd8a624d9755a74"
+      },
+      "new": {
+        "bytes": 237048,
+        "lines": 2808,
+        "sha256": "751bd178f1f6faee434edacb4e29583e209acbbf25cd667694bc646bae790d9c",
+        "git_blob_sha": "7fb3d7d2c5c1465f6604cc8924b702caea7e1f81"
+      },
+      "exact_inverse": true
+    },
+    {
+      "path": "work/source-audit.md",
+      "old": {
+        "bytes": 141711,
+        "lines": 792,
+        "sha256": "b38d2a399a73da66e62938177249350a5adcbb585693210bcb1ea47a6af1d95a",
+        "git_blob_sha": "68ab9f81d6cb05cfb7909065c3ceb7cafd12968c"
+      },
+      "new": {
+        "bytes": 145809,
+        "lines": 810,
+        "sha256": "6c7e58aed43cc88579a5978f2645a58f767ae4c37854cd79e61170e7d28a92c6",
+        "git_blob_sha": "856bd8acbc0cc512eeb0e7f849f6a9b085615e34"
+      },
+      "exact_inverse": true
+    }
+  ],
+  "report_scope_correction": {
+    "requested_by": "occupied_proof_review (TS/FS author, limited report scope only)",
+    "before": "Batch 36 proves finite averaged comparisons under the original current law. Let\n",
+    "after": "Batch 36 proves finite averaged comparisons under the original current law. Fix a nonzero nonnegative source f. Let\n",
+    "added_bytes": 36,
+    "scope": "Makes the strict positivity assumption explicit in the standalone README section; no mathematical formula changed."
+  },
+  "report_scope_review": {
+    "bytes": 5345,
+    "lines": 29,
+    "sha256": "8286f3a0b673a40ec650129da76a9786c222787e2dbe0f6a8f9950629db62ac3",
+    "git_blob_sha": "88ed64f9e40e505089c476b53a73e30517a90ca7",
+    "scope": "TS/FS author-side complete new-report scope check; not an independent mathematical review."
+  },
+  "relative_links_in_prepared_markdown": {
+    "files": [
+      {
+        "path": "ENTRY.md",
+        "local_targets_checked": 120
+      },
+      {
+        "path": "README.md",
+        "local_targets_checked": 370
+      },
+      {
+        "path": "checks/README.md",
+        "local_targets_checked": 122
+      },
+      {
+        "path": "output/status.md",
+        "local_targets_checked": 325
+      },
+      {
+        "path": "work/source-audit.md",
+        "local_targets_checked": 261
+      },
+      {
+        "path": "work/finite-source-vacuum-loss-positivity.md",
+        "local_targets_checked": 5
+      },
+      {
+        "path": "work/review-finite-source-vacuum-loss-positivity.md",
+        "local_targets_checked": 0
+      },
+      {
+        "path": "work/four-source-vacuum-loss-positivity.md",
+        "local_targets_checked": 4
+      },
+      {
+        "path": "work/review-four-source-vacuum-loss-positivity.md",
+        "local_targets_checked": 0
+      },
+      {
+        "path": "input/batch36-resumption.md",
+        "local_targets_checked": 3
+      }
+    ],
+    "bad": [],
+    "all_resolved": true
+  },
+  "observed_peer_drift": {
+    "base": "85a4a7ba42b12215d471cd9756b17b314d5a7241",
+    "head": "26ebc3e8e93ce3faa28c11520a2e28e4aba868c7",
+    "ahead_by": 10,
+    "behind_by": 0,
+    "changed_paths": [
+      "research/critical-3d-ising-conformal-limit-defect/README.md",
+      "research/critical-3d-ising-conformal-limit-defect/msg/analytic-row-derivative-review.md",
+      "research/critical-3d-ising-conformal-limit-defect/msg/charge-stopping-core-review.md",
+      "research/critical-3d-ising-conformal-limit-defect/msg/charge-stopping-core.md",
+      "research/critical-3d-ising-conformal-limit-defect/msg/charge-vector-integration-review.md",
+      "research/critical-3d-ising-conformal-limit-defect/msg/conditional-neutral-branch-review.md",
+      "research/critical-3d-ising-conformal-limit-defect/msg/cylinder-perron-affinity-review.md",
+      "research/critical-3d-ising-conformal-limit-defect/msg/cylinder-perron-affinity.md",
+      "research/critical-3d-ising-conformal-limit-defect/msg/filled-root-neutral-branch.md",
+      "research/critical-3d-ising-conformal-limit-defect/msg/finite-bundle-response-review.md",
+      "research/critical-3d-ising-conformal-limit-defect/msg/free-cylinder-spin-bound.md",
+      "research/critical-3d-ising-conformal-limit-defect/msg/neutral-inclusion-calibration.md",
+      "research/critical-3d-ising-conformal-limit-defect/msg/research-direction.md",
+      "research/critical-3d-ising-conformal-limit-defect/msg/reverse-slab-score.md",
+      "research/critical-3d-ising-conformal-limit-defect/msg/ribbon-neutral-array-review.md",
+      "research/critical-3d-ising-conformal-limit-defect/msg/ribbon-neutral-array.md",
+      "research/critical-3d-ising-conformal-limit-defect/msg/separated-vector-source-response-review.md",
+      "research/critical-3d-ising-conformal-limit-defect/msg/separated-vector-source-response.md",
+      "research/critical-3d-ising-conformal-limit-defect/msg/skeleton-occupation-domain-obstruction.md",
+      "research/critical-3d-ising-conformal-limit-defect/msg/symmetric-bundle-response-review.md",
+      "research/critical-3d-ising-conformal-limit-defect/msg/symmetric-bundle-response.md",
+      "research/critical-3d-ising-conformal-limit-defect/msg/vector-energy-bundle-interface-review.md",
+      "research/critical-3d-ising-conformal-limit-defect/msg/vector-energy-bundle-interface.md",
+      "research/critical-3d-ising-conformal-limit-defect/msg/vector-joint-contact-review.md",
+      "research/critical-3d-ising-conformal-limit-defect/msg/vector-joint-limit.md",
+      "research/critical-3d-ising-conformal-limit-defect/msg/vector-noncontact-response-review.md",
+      "research/critical-3d-ising-conformal-limit-defect/msg/vector-noncontact-response.md",
+      "research/critical-3d-ising-conformal-limit-defect/output/status.md",
+      "research/critical-3d-ising-conformal-limit-defect/work/charge-stopping-core.md",
+      "research/critical-3d-ising-conformal-limit-defect/work/conditional-neutral-branch.md",
+      "research/critical-3d-ising-conformal-limit-defect/work/finite-bundle-response.md",
+      "research/critical-3d-ising-conformal-limit-defect/work/growing-ribbon-response.md",
+      "research/critical-3d-ising-conformal-limit-defect/work/line-distribution-limit.md",
+      "research/critical-3d-ising-conformal-limit-defect/work/line-shift.md",
+      "research/critical-3d-ising-conformal-limit-defect/work/logarithmic-third-response.md",
+      "research/critical-3d-ising-conformal-limit-defect/work/signed-spatial-third-response.md",
+      "research/critical-3d-ising-conformal-limit-defect/work/softened-pressure-regularity.md",
+      "research/critical-3d-ising-conformal-limit-defect/work/vector-contact-response.md",
+      "research/critical-3d-ising-conformal-limit-defect/work/vector-joint-contact.md",
+      "research/critical-3d-ising-conformal-limit-defect/work/vector-response.md",
+      "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/ENTRY.md",
+      "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/README.md",
+      "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/forum-cjn-source-audit-2026-10-08.json",
+      "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/matched-reference-source-audit.md",
+      "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/matched-reference-source-manifest.json",
+      "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/matched-reference/fo-tensor-interface.md",
+      "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/matched-reference/frozen-manuscripts.json",
+      "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/matched-reference/hypercontractivity-frozen.json",
+      "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/matched-reference/hypercontractivity-source.md",
+      "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/matched-reference/source-identities.json",
+      "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/publication-batch45.json",
+      "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/output/status.md",
+      "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/matched-reference-complete-posterior.md",
+      "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/matched-reference-moment-budget.md",
+      "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-matched-reference-chain.md",
+      "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-matched-reference-complete-posterior.md",
+      "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-matched-reference-moment-budget.md"
+    ],
+    "own_paths_changed": 0,
+    "all_own_entries_equal": true
+  },
+  "verification_boundary": "Exact rational finite calibrations supplement complete analytic reconstruction. Hashes, full-string inverse maps and navigation checks certify artifact identity and scope, not mathematical truth. This report does not certify a later publication or readback.",
+  "forum": {
+    "new_post": false
+  },
+  "original_target": "Open"
+}

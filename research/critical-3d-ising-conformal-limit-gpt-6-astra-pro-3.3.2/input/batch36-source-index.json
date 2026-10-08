@@ -1,0 +1,785 @@
+{
+  "schema": "batch36-source-index-v1",
+  "unit": "Ising 3.3.2",
+  "repository": "ACACIA0047/ising-model",
+  "writable_prefix": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/",
+  "research_date_utc": "2026-10-08",
+  "actual_baseline": {
+    "commit": "85a4a7ba42b12215d471cd9756b17b314d5a7241",
+    "tree": "75a76c3f489f0d7859053560638c955d23282849",
+    "own_files": 626,
+    "prior_research_readback": {
+      "commit": "6ef008bd3519a0889e1ad87d9b856daa484a16bb",
+      "completed_at_utc": "2026-10-08 03:24:02 UTC",
+      "files": [
+        {
+          "path": "ENTRY.md",
+          "bytes": 47501,
+          "lines": 250,
+          "sha256": "584f8803917cb5ebb3985e83a407b0af849213bf0aeb53a14bc35e9351a71a43",
+          "git_blob_sha": "3f060df4bcbbe562df119b17b2b99724f7cfeff1",
+          "server_blob_sha": "3f060df4bcbbe562df119b17b2b99724f7cfeff1",
+          "full_bytes_read": true
+        },
+        {
+          "path": "README.md",
+          "bytes": 132530,
+          "lines": 1228,
+          "sha256": "1162e85213dd74c7ac1b0b708abd8446358759cec2cfab9b0bfae0cb80484d9a",
+          "git_blob_sha": "01cb56cf5a412c68f72382e8cb27805b84c44bf6",
+          "server_blob_sha": "01cb56cf5a412c68f72382e8cb27805b84c44bf6",
+          "full_bytes_read": true
+        },
+        {
+          "path": "checks/README.md",
+          "bytes": 46721,
+          "lines": 305,
+          "sha256": "398db99677df05f99483921a21cc48236a66b2a0df2ef6ebb83b79f82fec06fd",
+          "git_blob_sha": "0f70016115bae389d828a2c2ee754f84df388447",
+          "server_blob_sha": "0f70016115bae389d828a2c2ee754f84df388447",
+          "full_bytes_read": true
+        },
+        {
+          "path": "output/status.md",
+          "bytes": 235412,
+          "lines": 2790,
+          "sha256": "9664cc74f78cc14409bd6faa3d84a77d33f3c7861c0d85e34aa0f7e3e15b728f",
+          "git_blob_sha": "13332a9011a8fdfdbbfd40acfdd8a624d9755a74",
+          "server_blob_sha": "13332a9011a8fdfdbbfd40acfdd8a624d9755a74",
+          "full_bytes_read": true
+        },
+        {
+          "path": "work/source-audit.md",
+          "bytes": 141711,
+          "lines": 792,
+          "sha256": "b38d2a399a73da66e62938177249350a5adcbb585693210bcb1ea47a6af1d95a",
+          "git_blob_sha": "68ab9f81d6cb05cfb7909065c3ceb7cafd12968c",
+          "server_blob_sha": "68ab9f81d6cb05cfb7909065c3ceb7cafd12968c",
+          "full_bytes_read": true
+        },
+        {
+          "path": "work/self-source-total-odd-occupation.md",
+          "bytes": 24186,
+          "lines": 294,
+          "sha256": "34c099a14521cb9250e3de4ddf7e611354c96a01b5b11b690a316c31a300ed3a",
+          "git_blob_sha": "fe5f9d83bfc8a0b9c00ec1a26f246e1ae544a701",
+          "server_blob_sha": "fe5f9d83bfc8a0b9c00ec1a26f246e1ae544a701",
+          "full_bytes_read": true
+        },
+        {
+          "path": "work/review-self-source-total-odd-occupation.md",
+          "bytes": 26673,
+          "lines": 157,
+          "sha256": "3bf72571c3657a8a432d8f4cd7b31a5cc92d54ba27fc3dd6c4500a4f3771aae4",
+          "git_blob_sha": "1f2297b7141cc00c62cf14e2529075b89bf0fc63",
+          "server_blob_sha": "1f2297b7141cc00c62cf14e2529075b89bf0fc63",
+          "full_bytes_read": true
+        },
+        {
+          "path": "input/batch35-resumption.md",
+          "bytes": 3132,
+          "lines": 15,
+          "sha256": "ca7e4d3796fe53f67fa1a261917b381184cf283a4c4fc2ee848727dfd9a3e38a",
+          "git_blob_sha": "88a649e5fd9ce1295b13f70d9aa54533844aba79",
+          "server_blob_sha": "88a649e5fd9ce1295b13f70d9aa54533844aba79",
+          "full_bytes_read": true
+        },
+        {
+          "path": "input/batch35-source-index.json",
+          "bytes": 102386,
+          "lines": 584,
+          "sha256": "fa19d29cc2bce00593c6ce73ff8726a74112861e465bed98bb70c6d55efede3f",
+          "git_blob_sha": "3cd9cb7a5eff519d78e37d86fb335d30da5db7f6",
+          "server_blob_sha": "3cd9cb7a5eff519d78e37d86fb335d30da5db7f6",
+          "full_bytes_read": true
+        },
+        {
+          "path": "checks/batch35-artifact-report.json",
+          "bytes": 13495,
+          "lines": 349,
+          "sha256": "ac2ad271468aae6f1381fe0e73d576b2c75ab9f5d79c0b80c60b571e09b15d7b",
+          "git_blob_sha": "637bfa541adbf22c61f25a1e3096106cf0da984a",
+          "server_blob_sha": "637bfa541adbf22c61f25a1e3096106cf0da984a",
+          "full_bytes_read": true
+        }
+      ],
+      "file_count": 10,
+      "total_bytes": 773747,
+      "pass": true
+    },
+    "prior_handoff_readback": {
+      "commit": "85a4a7ba42b12215d471cd9756b17b314d5a7241",
+      "completed_at_utc": "2026-10-08 03:24:42 UTC",
+      "pass": true,
+      "file_count": 2,
+      "total_bytes": 55782,
+      "files": [
+        {
+          "path": "ENTRY.md",
+          "bytes": 48185,
+          "lines": 252,
+          "sha256": "fd3d72c822fb122f50a62c0a7b3d10f9e8093a6440fc4621d7191c9fbfda0fb1",
+          "git_blob_sha": "80a19ea1fbd2da7b7e2bb23eaae330941c411bbd",
+          "server_blob_sha": "80a19ea1fbd2da7b7e2bb23eaae330941c411bbd",
+          "full_bytes_read": true
+        },
+        {
+          "path": "output/batch35-publication.json",
+          "bytes": 7597,
+          "lines": 172,
+          "sha256": "80036cc6e78a3499daac7438e38822bd75cde04d5a8dccf7b681c7ceaea1b7ae",
+          "git_blob_sha": "4ada949a41319bc635608e1efabb42b18ba65479",
+          "server_blob_sha": "4ada949a41319bc635608e1efabb42b18ba65479",
+          "full_bytes_read": true
+        }
+      ]
+    },
+    "prior_publication_receipt": {
+      "bytes": 7597,
+      "lines": 172,
+      "sha256": "80036cc6e78a3499daac7438e38822bd75cde04d5a8dccf7b681c7ceaea1b7ae",
+      "git_blob_sha": "4ada949a41319bc635608e1efabb42b18ba65479"
+    },
+    "observed_concurrent_peer_drift": {
+      "base": "85a4a7ba42b12215d471cd9756b17b314d5a7241",
+      "head": "26ebc3e8e93ce3faa28c11520a2e28e4aba868c7",
+      "ahead_by": 10,
+      "behind_by": 0,
+      "changed_paths": [
+        "research/critical-3d-ising-conformal-limit-defect/README.md",
+        "research/critical-3d-ising-conformal-limit-defect/msg/analytic-row-derivative-review.md",
+        "research/critical-3d-ising-conformal-limit-defect/msg/charge-stopping-core-review.md",
+        "research/critical-3d-ising-conformal-limit-defect/msg/charge-stopping-core.md",
+        "research/critical-3d-ising-conformal-limit-defect/msg/charge-vector-integration-review.md",
+        "research/critical-3d-ising-conformal-limit-defect/msg/conditional-neutral-branch-review.md",
+        "research/critical-3d-ising-conformal-limit-defect/msg/cylinder-perron-affinity-review.md",
+        "research/critical-3d-ising-conformal-limit-defect/msg/cylinder-perron-affinity.md",
+        "research/critical-3d-ising-conformal-limit-defect/msg/filled-root-neutral-branch.md",
+        "research/critical-3d-ising-conformal-limit-defect/msg/finite-bundle-response-review.md",
+        "research/critical-3d-ising-conformal-limit-defect/msg/free-cylinder-spin-bound.md",
+        "research/critical-3d-ising-conformal-limit-defect/msg/neutral-inclusion-calibration.md",
+        "research/critical-3d-ising-conformal-limit-defect/msg/research-direction.md",
+        "research/critical-3d-ising-conformal-limit-defect/msg/reverse-slab-score.md",
+        "research/critical-3d-ising-conformal-limit-defect/msg/ribbon-neutral-array-review.md",
+        "research/critical-3d-ising-conformal-limit-defect/msg/ribbon-neutral-array.md",
+        "research/critical-3d-ising-conformal-limit-defect/msg/separated-vector-source-response-review.md",
+        "research/critical-3d-ising-conformal-limit-defect/msg/separated-vector-source-response.md",
+        "research/critical-3d-ising-conformal-limit-defect/msg/skeleton-occupation-domain-obstruction.md",
+        "research/critical-3d-ising-conformal-limit-defect/msg/symmetric-bundle-response-review.md",
+        "research/critical-3d-ising-conformal-limit-defect/msg/symmetric-bundle-response.md",
+        "research/critical-3d-ising-conformal-limit-defect/msg/vector-energy-bundle-interface-review.md",
+        "research/critical-3d-ising-conformal-limit-defect/msg/vector-energy-bundle-interface.md",
+        "research/critical-3d-ising-conformal-limit-defect/msg/vector-joint-contact-review.md",
+        "research/critical-3d-ising-conformal-limit-defect/msg/vector-joint-limit.md",
+        "research/critical-3d-ising-conformal-limit-defect/msg/vector-noncontact-response-review.md",
+        "research/critical-3d-ising-conformal-limit-defect/msg/vector-noncontact-response.md",
+        "research/critical-3d-ising-conformal-limit-defect/output/status.md",
+        "research/critical-3d-ising-conformal-limit-defect/work/charge-stopping-core.md",
+        "research/critical-3d-ising-conformal-limit-defect/work/conditional-neutral-branch.md",
+        "research/critical-3d-ising-conformal-limit-defect/work/finite-bundle-response.md",
+        "research/critical-3d-ising-conformal-limit-defect/work/growing-ribbon-response.md",
+        "research/critical-3d-ising-conformal-limit-defect/work/line-distribution-limit.md",
+        "research/critical-3d-ising-conformal-limit-defect/work/line-shift.md",
+        "research/critical-3d-ising-conformal-limit-defect/work/logarithmic-third-response.md",
+        "research/critical-3d-ising-conformal-limit-defect/work/signed-spatial-third-response.md",
+        "research/critical-3d-ising-conformal-limit-defect/work/softened-pressure-regularity.md",
+        "research/critical-3d-ising-conformal-limit-defect/work/vector-contact-response.md",
+        "research/critical-3d-ising-conformal-limit-defect/work/vector-joint-contact.md",
+        "research/critical-3d-ising-conformal-limit-defect/work/vector-response.md",
+        "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/ENTRY.md",
+        "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/README.md",
+        "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/forum-cjn-source-audit-2026-10-08.json",
+        "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/matched-reference-source-audit.md",
+        "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/matched-reference-source-manifest.json",
+        "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/matched-reference/fo-tensor-interface.md",
+        "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/matched-reference/frozen-manuscripts.json",
+        "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/matched-reference/hypercontractivity-frozen.json",
+        "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/matched-reference/hypercontractivity-source.md",
+        "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/matched-reference/source-identities.json",
+        "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/publication-batch45.json",
+        "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/output/status.md",
+        "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/matched-reference-complete-posterior.md",
+        "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/matched-reference-moment-budget.md",
+        "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-matched-reference-chain.md",
+        "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-matched-reference-complete-posterior.md",
+        "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-matched-reference-moment-budget.md"
+      ],
+      "own_paths_changed": 0,
+      "all_own_entries_equal": true
+    }
+  },
+  "contributions": [
+    {
+      "key": "TS",
+      "raw": {
+        "bytes": 18368,
+        "lines": 238,
+        "sha256": "731a726afdfe4bbab51d7b1568fe8d8a6e022a57dbd608ccd208ae09387a4c9f",
+        "git_blob_sha": "6bbff4ef5ffc0e92adb4eb940265a9377515e767",
+        "text": "# Positive averaged vacuum loss for at most three source locations\n\nResearch batch candidate, Ising 3.3.2, 2026-10-08 UTC. Author: occupied_proof_review. The coordinating investigator requested a quantitative domain comparison and checked the deductions below during preparation; the frontier-intake investigator supplied the specific increment candidate discussed in Section 7. The three-source identities and the support-reduction argument were derived in this investigation. This is a new contribution draft, not an independent review of itself. All previously frozen manuscripts remain unchanged.\n\nFor any finite free zero-field ferromagnetic Ising graph and any nonzero nonnegative source supported at at most three vertices, the original double-vacuum weighted squared-loss difference satisfies\n\\[\n \\boxed{\\quad \\mathfrak B_f(H)\\ge\n \\sum_{w\\in H} f_w^2\\Gamma_w^H(f)\n \\ge \\sum_{w\\in H}f_w^6>0.\\quad}\n \\tag{TS1}\n\\]\nThe graph may contain arbitrary cycles. This is an averaged statement, proved without asserting that every rooted squared loss is domain monotone.\n\nA companion identity isolates the graph information appearing in a rooted loss with three marked source locations. It involves their original double-vacuum three-point connectivity probability in addition to the three pair correlations. Its domain increment remains unsigned. The nonnegative critical sources considered in the original scaling problem have growing support, so TS1 does not settle the critical negative-part budget or the original non-Gaussian conformal limit.\n\n## 1. Finite conventions and the exact clearing inputs\n\nLet H be a finite graph with finite nonnegative pair couplings, free boundary and zero magnetic field. For every induced domain A use the inherited couplings and the unchanged surviving coefficients of a fixed nonnegative source f. Write\n\\[\n \\begin{gathered}\n X_f=\\sum_x f_x\\sigma_x,\\qquad\n V_A(f)=\\langle X_{f|A}^2\\rangle_A,\\qquad\n G_A(x,y)=\\langle\\sigma_x\\sigma_y\\rangle_A,\\\\\n \\Gamma_z^A(f)=\n E_A^{00}\\!\\left[(V_A(f)-V_{A\\setminus C_z^A}(f))^2\\right],\n \\qquad\n \\Psi_A(f)=\\sum_{z\\in A}f_z\\Gamma_z^A(f).\n \\end{gathered}\n \\tag{TS2}\n\\]\nThe superscript 00 means two independent original sourceless integer currents in A. Their complete positive-support union component of z is C_z^A, with an isolated physical root included. The square in TS2 is inside the expectation. Set G_A(x,y)=0 if either endpoint is absent, and Gamma_z^A=0 if z is absent. An empty-domain variance or weighted loss is zero.\n\nCurrents have weight w_A(n)=product_e J_e^{n_e}/n_e!, boundary given by the odd-degree vertices, and normalizer Z_A^B=sum_{partial n=B}w_A(n). A source pair with coinciding endpoints has empty parity boundary but retains its physical marked location. No current multiplicity cutoff or change to these laws is used.\n\nThe exact finite singleton identities, retained in [HP] and reproduced in [SM, Section 2], are\n\\[\n \\begin{gathered}\n P_A^{00}(x\\leftrightarrow y)=G_A(x,y)^2,\\\\\n E_A^{00}\\!\\left[\n G_A(x,y)-G_{A\\setminus C_z^A}(x,y)\\right]\n     =G_A(x,z)G_A(y,z).\n \\end{gathered}\n \\tag{TS3}\n\\]\nThese include x=y, deleted endpoints and isolated roots. The first is the ordinary switching identity. The second is the complete-component pair-clearing identity with a singleton hit set. In particular, contraction against any nonnegative coefficients h gives\n\\[\n E_A^{00}\\!\\left[V_A(h)-V_{A\\setminus C_z^A}(h)\\right]\n =\\left(\\sum_xh_xG_A(x,z)\\right)^2 .\n \\tag{TS4}\n\\]\n\nConditional on the complete current record on C_z^A, the unrevealed pair in its complement consists of fresh independent sourceless currents with the inherited couplings. All crossing edges have current zero. This follows directly by factoring the two current weights and their partition functions. Consequently the same complement law holds when conditioning only on the vertex set, because the complement distribution does not depend on the internal record. It is an original-current statement, not an assertion of positive association.\n\nDefine the weighted difference studied in [SM] and [SB] by\n\\[\n \\mathfrak B_f(H)=\n \\sum_{w\\in H}f_w\n \\left[\\Psi_H(f)-\n E_H^{00}\\Psi_{H\\setminus C_w^H}(f)\\right].\n \\tag{TS5}\n\\]\nEvery remainder uses a fresh actual current law in that induced graph through TS2. The repeated symbol f always means restriction, not a retuned source.\n\n## 2. Monotonicity in source coefficients on a fixed graph\n\nFix H and a realized current component C. Extend the remainder covariance by zero to all vertices of H. Its entrywise loss kernel is nonnegative:\n\\[\n K_C(i,j)=G_H(i,j)-G_{H\\setminus C}(i,j)\\ge0.\n \\tag{TS6}\n\\]\nIf an endpoint is removed this is ordinary nonnegative correlation. If both survive, cut the edges meeting the removed vertices and apply the finite GKS comparison. The diagonal convention gives K_C(i,i)=1 when i is removed and zero otherwise.\n\nFor nonnegative h<=f entrywise, the corresponding scalar losses therefore satisfy\n\\[\n 0\\le \\sum_{i,j}h_ih_jK_C(i,j)\n \\le \\sum_{i,j}f_if_jK_C(i,j).\n\\]\nSquaring and averaging on the same current law proves Gamma_z^H(h)<=Gamma_z^H(f) for every root. The current law itself is independent of f. Thus Psi_H also has nonnegative coefficients as a polynomial of degree five in the nonnegative source coefficients, and is coordinatewise increasing.\n\nFor h=f-f_w delta_w, separate the w-root term rather than merely invoking that monotonicity:\n\\[\n \\Psi_H(f)-\\Psi_H(h)\n =f_w\\Gamma_w^H(f)+\n \\sum_{z\\ne w}f_z\n       [\\Gamma_z^H(f)-\\Gamma_z^H(h)]\n \\ge f_w\\Gamma_w^H(f).\n \\tag{TS7}\n\\]\nThis is source-coefficient monotonicity on one fixed graph. It does not prove monotonicity under changing the graph and its current law.\n\n## 3. The complete two-source domain comparison\n\nTake distinct a,b and h=alpha delta_a+beta delta_b with alpha,beta>=0. Put g=G_H(a,b) and A_0=alpha^2+2alpha beta g. Deleting C_a always removes a. If b survives, its remainder variance is beta^2, and if b is deleted its remainder variance is zero. Hence the exact loss is A_0+beta^2 1_{a<->b}, and TS3 gives\n\\[\n \\Gamma_a^H(h)\n =A_0^2+g^2(2A_0\\beta^2+\\beta^4).\n \\tag{TS8}\n\\]\nThe b-root formula is the same with alpha and beta exchanged. This reasoning does not require the ambient graph to be a tree; paths and cycles outside the marked pair are already integrated into the original current probability g^2.\n\nEvery coefficient in the resulting polynomial in g is nonnegative. If A contains both a and b, then 0<=G_A(a,b)<=G_H(a,b) by GKS, so each of the two source-rooted Gamma terms, and hence Psi_A(h), is at most its value in H. If A contains only a, then Psi_A(h)=alpha^5; the a-root contribution in H is already at least alpha^5. The analogous assertion holds when only b survives. If neither survives, Psi_A=0. A source supported at one point has precisely Psi=alpha^5 whenever that point survives. It follows in every case that\n\\[\n |\\operatorname{supp}h|\\le2,\\quad A\\subset H\n \\quad\\Longrightarrow\\quad\n \\Psi_A(h)\\le\\Psi_H(h).\n \\tag{TS9}\n\\]\nOnly weighted roots carrying the source are asserted in TS9. No formula or domain comparison for an additional external zero-weight root is inferred from TS8.\n\n## 4. Proof of the three-source averaged positivity\n\nAssume 1<=|supp f|<=3. For each w with f_w>0 let h_w=f-f_w delta_w. This source is supported at at most two locations. On every realization, D=H\\setminus C_w omits w, so f restricted to D equals h_w restricted to D. Apply TS9 to this deterministic domain after it has been specified:\n\\[\n \\Psi_{H\\setminus C_w}(f)\n =\\Psi_{H\\setminus C_w}(h_w)\n \\le\\Psi_H(h_w).\n\\]\nNo comparison of two random current configurations is needed. Average, multiply by f_w, sum and apply TS7:\n\\[\n \\begin{aligned}\n \\mathfrak B_f(H)\n &\\ge \\sum_w f_w[\\Psi_H(f)-\\Psi_H(h_w)]\\\\\n &\\ge \\sum_w f_w^2\\Gamma_w^H(f).\n \\end{aligned}\n \\tag{TS10}\n\\]\nSince C_w includes w, the nonnegative loss kernel in TS6 contains the term f_w^2 K_{C_w}(w,w)=f_w^2. Every realized scalar loss at w is at least f_w^2. Thus Gamma_w^H(f)>=f_w^4, proving TS1.\n\nThe bound is sharp for a single isolated nonzero source. It also gives the necessary source-support condition that any finite example with B_f<0 must have at least four distinct positive source locations. It supplies no such example.\n\nThe proof does not require a sign for individual rooted domain differences with three source locations. It uses a two-source domain theorem only after the positive-weight root has actually been removed. Nor does it require pointwise positivity of the full weighted partition integrand from SM15; expectation and the support reduction remain essential.\n\nFor completeness, SB gives the exact same-source identity D E_Qhat M_f^2=4 A_f-6 B_f and 0<=A_f<=5F_*^2D, so TS1 is compatible with its second-moment budget. When support has at most three points, the elementary bound M_f<=sum f<=3F_* already bounds the moment by 9F_*^2. The significance of TS1 here is the signed averaged comparison and the restriction on a possible counterexample, not an improved critical moment estimate.\n\n## 5. A genuine three-point current quantity\n\nThe preceding proof does not need this section. It locates the missing current information in a rooted three-source formula.\n\nTake distinct physical vertices a,b,c. Put\n\\[\n u=G_H(a,b),\\quad v=G_H(a,c),\\quad g=G_H(b,c),\n \\qquad p_3=P_H^{00}(a,b,c\\text{ lie in one complete component}).\n\\]\nDraw the complete a-root component C and set g_C=G_{H\\setminus C}(b,c), with the zero endpoint convention. TS3 gives E g_C=g-uv. There is also the exact second identity\n\\[\n E g_C^2=g^2-p_3,\\qquad\n E[(g-g_C)^2]=2guv-p_3.\n \\tag{TS11}\n\\]\nIndeed the event b<->c in the original double-vacuum draw is a disjoint union: either their component also contains a, with probability p_3, or it avoids C. Conditional on the complete C record, the latter connection probability in the remaining domain is g_C^2 by its true fresh-current law and TS3. This proves the first equality. Expansion using E g_C=g-uv proves the second. No independent replacement for the revealed complement, no additional conditioning event in a pair identity and no source change are made.\n\nGKS gives 0<=g-g_C<=g. Its mean is uv. Bounding its square above by g(g-g_C), and below in expectation by Jensen, yields\n\\[\n guv\\le p_3\\le 2guv-u^2v^2.\n\\]\nPermuting the root gives the symmetric refinement\n\\[\n \\boxed{\\quad\n guv\\le p_3\\le\n 2guv-\\max\\{u^2v^2,u^2g^2,v^2g^2\\}.\n \\quad}\n \\tag{TS12}\n\\]\nThese are finite inequalities for the original current probability. They are not domain-difference inequalities. No assertion of historical novelty for such elementary switching consequences is needed.\n\n## 6. The rooted three-source formula\n\nLet f=x delta_a+y delta_b+z delta_c with x,y,z>=0. The root a is a physical location even if x=0. Set s=yu+zv and A_0=x^2+2xs. Let I_b and I_c indicate that b and c, respectively, lie in C. Deleting C removes a, so the realized scalar loss equals\n\\[\n A_0+L_Y,\\qquad\n L_Y=y^2I_b+z^2I_c+2yz(g-g_C).\n\\]\nBy TS4, E L_Y=s^2. Moreover E I_b=u^2, E I_c=v^2 and E(I_bI_c)=p_3. If I_b=1 or I_c=1 then g_C=0, so E[I_b(g-g_C)]=gu^2 and E[I_c(g-g_C)]=gv^2. Expanding L_Y^2 and using TS11 now gives\n\\[\n \\boxed{\\begin{aligned}\n \\Gamma_a^H(f)={}&A_0^2+2A_0s^2+y^4u^2+z^4v^2\\\\\n &+4y^3z\\,gu^2+4yz^3\\,gv^2\n   +y^2z^2(8guv-2p_3).\n \\end{aligned}}\n \\tag{TS13}\n\\]\nAll mixed factors count ordered source occurrences through the displayed square expansions. In particular the formula covers both three positive sources with the root in their support and two positive sources observed from a distinct zero-weight root. Setting one of y,z to zero recovers TS8; setting x=0 does not remove the physical root.\n\nAs a nonessential calibration against SM, put Y=y sigma_b+z sigma_c and use its mixed q_a and raw original four-source collision mass T_a. Repeated physical marks give\n\\[\n \\begin{aligned}\n q_a(Y)\n &=2[y^3u+3y^2z\\,gu+3yz^2\\,gv+z^3v],\\\\\n T_a(Y)\n &=y^4u^2+z^4v^2\n   +4(y^3z+yz^3)uv+6y^2z^2p_3 .\n \\end{aligned}\n \\tag{TS14}\n\\]\nFor four b occurrences or four c occurrences, the two current boundaries are empty and the additional a-root hit has mass u^2 or v^2. For three b occurrences and one c occurrence, or the reverse, there are four ordered slot choices; each uses one bc-source current and one vacuum current, with unnormalized singleton-hit mass uv. For two occurrences of each there are six choices: two put equal marks within each current pair, and four put one b and one c in each pair. In the latter four cases switching both bc boundaries into two vacuum boundaries preserves the union and adds precisely b<->c. Requiring a in that component gives p_3 in all six cases. Physical marks are retained when parity cancels. These are raw masses, so no division by a possibly zero G_bc or by a mixed fourth defect is involved. The identity 3 Gamma_a(Y)=2F_a(Y)q_a(Y)-T_a(Y) from SM reproduces the x=0 case of TS13.\n\nTwo fixed exact rational calibrations were checked during preparation using the already retained SM spin/current-parity code with a local in-memory extension; no frozen driver was edited. At tangent 1/2, the triangle with f=(1,2,3) gives Gamma at the first vertex equal to 11503/27. The diamond with edges ab,ac,cb,ad,db, source (2,3,4,0) and the same tangent gives the a-root value 579661/196 on the full four-vertex graph and 60796/27 after deleting d. In all three domains the direct complete-current partition calculation and TS13 agree exactly. These finite checks do not prove the general formula, its domain monotonicity, or an averaged sign beyond TS1; the proofs above are analytic.\n\n## 7. What remains to control under a domain change\n\nFor A subset H containing a,b,c, let P_x(u,v,g) denote the pair-correlation polynomial on the right of TS13 before the term -2y^2z^2 p_3. Its coefficients in u,v,g are nonnegative. Thus\n\\[\n \\Gamma_a^A(f)-\\Gamma_a^H(f)\n =2y^2z^2[p_3(H)-p_3(A)]\n  -[P_x(u_H,v_H,g_H)-P_x(u_A,v_A,g_A)].\n \\tag{TS15}\n\\]\nThe second bracket is nonnegative by GKS. Neither TS11 nor TS12 compares the two actual three-point probabilities across domains. An upper bound on their increment of the appropriate size would suffice here, but none is proved. Pair-correlation monotonicity alone cannot be silently substituted for such a current-law comparison.\n\nIn the general finite-source problem, write Delta F_z=F_z^H-F_z^A and Delta q_z=q_z^H-q_z^A. The clock input in SB makes both nonnegative. The proposed sufficient estimate\n\\[\n \\Gamma_z^A-\\Gamma_z^H\\le C q_z^H\\Delta F_z\n\\]\nwould, by the exact SM identity, be equivalent to\n\\[\n T_z^H-T_z^A\n \\le 2F_z^A\\Delta q_z+(2+3C)q_z^H\\Delta F_z.\n \\tag{TS16}\n\\]\nThis coefficient-sensitive mixed-domain inequality has not been proved. Separate estimates T_z<=2F_zq_z on the two domains do not imply it. If its Gamma form held with a uniform constant, averaging against the true w-root deletion and using TS3 would give B_f^-<=C F_*^2D after the same-source contraction sum_z f_z q_z=D. This conditional implication is a research target, not an additional theorem of this note.\n\nTS1 handles support at most three; it does not give a uniform estimate for compact critical f_R with support increasing with R. No critical infinite-volume passage, probability quantile, original Binder lower bound, native odd-support energy claim, or conformal scaling limit follows from these finite deductions alone.\n\n## 8. Reading and role scope\n\nThe finite switching and complete-component identities are retained from HP and reproduced in the fully read SM manuscript. SM and SB were previously independently reconstructed by this investigator as their non-author reviewer. That earlier role does not make the present contributed identities or proof independently reviewed. The complete SB canonical text was freshly reread during the present investigation; SM is a retained complete reading, not a claim of another fresh full review.\n\nThe adopted SM text is work/collision-mass-signed-remainder.md, immutable blob c979d46cbec1fa60fd524d72a55d55d31984e2a8, 22,621 bytes / 349 LF, SHA-256 38c157fcd538edac84f5ffe906a6ee1e164426a96bb7244f1793af0f892f3f07. The adopted SB text is work/collision-mass-vacuum-square-remainder.md, blob 858e202d49151814556553d45359d31920710184, 19,282 bytes / 258 LF, SHA-256 a5c07848a409b68c72ddd7ee82c1ba417df84c640c688fe0e987f818b2d65a09. Both are actually published at 511bb633b9fea4a6377ec56cbca23174b99c7188. The ordinary finite GKS comparison and the original-current switching statements in TS3 are the exact adopted finite inputs.\n\nThe coordinating investigator communicated the frontier-intake investigator's preliminary two-source calibration and proposed quantitative Gamma increment, and independently checked the support-reduction chain and the three-point clearing algebra. The proof here derives the two-source formula explicitly rather than treating an unpublished calculation as a premise. The new support-reduction theorem and three-source representation were developed by occupied_proof_review; a different investigator must provide any complete non-author review.\n\nThe signed pathwise partition obstruction and its positive-average calibration remain unchanged and are not proof inputs to TS1. The bridge comparison and boundary-law obstruction are separate contributions, not replaced or independently reviewed here. A short literature check of Klausen's 2022 discussion was used only to avoid assuming stochastic monotonicity or positive association of double currents; no such assertion enters the proofs and no current literature-status claim is made.\n\nAt this draft stage the execution backend is offline. The complete manuscript is held as an explicit text string for transmission and later authorized preservation, not represented as already saved in a repository. This investigation made no remote write, other-unit edit or Forum contribution. The original critical problem remains open.\n\n[HP]: https://github.com/ACACIA0047/ising-model/blob/96a3713d1d218cd7ff91208f6275fdaed3a4d859/research/critical-3d-ising-conformal-limit/work/current-hit-prediction.md\n[SM]: https://github.com/ACACIA0047/ising-model/blob/511bb633b9fea4a6377ec56cbca23174b99c7188/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/collision-mass-signed-remainder.md\n[SB]: https://github.com/ACACIA0047/ising-model/blob/511bb633b9fea4a6377ec56cbca23174b99c7188/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/collision-mass-vacuum-square-remainder.md\n"
+      },
+      "canonical": {
+        "bytes": 18965,
+        "lines": 238,
+        "sha256": "e3b97a3b419d9466b9216f5ca6377661d22bb52a264c2c45525facc7783f1a77",
+        "git_blob_sha": "a973466be5c1a5f9b630e32ee61c5f008e05a079"
+      },
+      "binding": {
+        "bytes": 3774,
+        "lines": 40,
+        "sha256": "db916f064200bda5aeae5f1c0c80aea6e24f45c04039b94c952746d8f817e7d1",
+        "git_blob_sha": "2cc0dbd24e9a90eaada56b35baf209fa94bc8078",
+        "object": {
+          "schema": "ts-canonical-binding-v1",
+          "path": "work/finite-source-vacuum-loss-positivity.md",
+          "raw": {
+            "bytes": 18368,
+            "lines": 238,
+            "sha256": "731a726afdfe4bbab51d7b1568fe8d8a6e022a57dbd608ccd208ae09387a4c9f",
+            "git_blob_sha": "6bbff4ef5ffc0e92adb4eb940265a9377515e767"
+          },
+          "canonical": {
+            "bytes": 18965,
+            "lines": 238,
+            "sha256": "e3b97a3b419d9466b9216f5ca6377661d22bb52a264c2c45525facc7783f1a77",
+            "git_blob_sha": "a973466be5c1a5f9b630e32ee61c5f008e05a079"
+          },
+          "replacements": [
+            {
+              "kind": "provenance-navigation",
+              "from": "Research batch candidate, Ising 3.3.2, 2026-10-08 UTC. Author: occupied_proof_review. The coordinating investigator requested a quantitative domain comparison and checked the deductions below during preparation; the frontier-intake investigator supplied the specific increment candidate discussed in Section 7. The three-source identities and the support-reduction argument were derived in this investigation. This is a new contribution draft, not an independent review of itself. All previously frozen manuscripts remain unchanged.",
+              "to": "Research batch 36, Ising 3.3.2, 2026-10-08 UTC. Author: occupied_proof_review. The coordinating investigator requested a quantitative domain comparison and checked the deductions below during preparation; frontier_intake supplied the specific increment candidate discussed in Section 7 and the earlier two-source calibration. The three-source identities and support-reduction argument were derived in this investigation. The [complete separate review](review-finite-source-vacuum-loss-positivity.md) by frontier_intake discloses those earlier contributions and its SM authorship. The [source index](../input/batch36-source-index.json) binds the exact raw text and editorial changes. All previously frozen manuscripts remain unchanged."
+            },
+            {
+              "kind": "scope-clarification-requested-by-reviewer",
+              "from": "Nor does it require pointwise positivity of the full weighted partition integrand from SM15; expectation and the support reduction remain essential.",
+              "to": "Nor does it require pointwise positivity of the full weighted partition integrand from SM15; expectation and the support reduction are the steps used in this proof."
+            },
+            {
+              "kind": "draft-history-and-companion-navigation",
+              "from": "At this draft stage the execution backend is offline. The complete manuscript is held as an explicit text string for transmission and later authorized preservation, not represented as already saved in a repository. This investigation made no remote write, other-unit edit or Forum contribution. The original critical problem remains open.",
+              "to": "At the frozen author-draft stage the execution backend was offline and this complete text was held for transmission, with no remote write, other-unit edit or Forum contribution during its derivation. It was subsequently preserved exactly as raw Git blob 6bbff4ef5ffc0e92adb4eb940265a9377515e767. The [four-source extension](four-source-vacuum-loss-positivity.md) is a separate contribution with its own review. Independent exact calibration files are linked from the [checks guide](../checks/README.md); they supplement the analytic proof. The complete review and [source index](../input/batch36-source-index.json) preserve each contributor's actual role and reading scope. The original critical problem remains open."
+            }
+          ],
+          "full_forward": true,
+          "full_inverse": true,
+          "displays": 22,
+          "displays_unchanged": true,
+          "tags": 16,
+          "tags_unchanged": true,
+          "scope": "Three prose edits: provenance, explicitly recorded reviewer scope clarification of essential, and final history/navigation. No mathematical display or proof step changes."
+        }
+      },
+      "review": {
+        "bytes": 22433,
+        "lines": 179,
+        "sha256": "632c7b30bd8c11dde58832d85981cd88568fe99a2d4381b95071779016dc24d2",
+        "git_blob_sha": "c68ebc1763689a96b95d7782e1796f4bfe796330",
+        "earlier_raw_prefix": {
+          "bytes": 17795,
+          "lines": 150,
+          "sha256": "cf661d126083e142b378e6e6ff1534b9393e7a00e30c52f913635d8bf3d01bb3",
+          "git_blob_sha": "9099d657230db479f522fe232d7e29daa0d043d8",
+          "preserved_byte_for_byte": true,
+          "stored_separately": false,
+          "available_inside_final_review": true
+        },
+        "actual_storage": "Final review and two check strings were each subsequently saved as their reported actual blobs under limited explicit storage authority, and completely fetched back. Historical no-write statements in the frozen prefix are not rewritten."
+      },
+      "checks": {
+        "driver": {
+          "bytes": 3748,
+          "lines": 66,
+          "sha256": "615303e444919732304f0623e696adbd30262140c0fc593794cadee2ca24efa7",
+          "git_blob_sha": "97c07757e5f1bc0a5253694d5e0092197df0b5d3"
+        },
+        "output": {
+          "bytes": 1241,
+          "lines": 73,
+          "sha256": "95447ab4fb16e3a338c16de3c47467d3ecfd553703d38e51002094cbcea87aab",
+          "git_blob_sha": "513b6a851702ea13998e0b67f68f98a6009c100c"
+        }
+      }
+    },
+    {
+      "key": "FS",
+      "raw": {
+        "bytes": 7137,
+        "lines": 106,
+        "sha256": "f33da36f9e1e1c378b29358a0cd7bcb665000d1fcf595e9b19b727a519558218",
+        "git_blob_sha": "f6e9ae2f5f541756266f59288ce090820b2d0f86",
+        "text": "# Four-source extension of averaged vacuum-loss positivity\n\nIsing 3.3.2, 2026-10-08 UTC. Author: occupied_proof_review. This is a separate contributed addendum to the frozen three-source manuscript, whose text has not been changed. The new proof has not yet received complete non-author review. It concerns only finite free zero-field ferromagnetic graphs with finite nonnegative couplings and the original two independent sourceless currents.\n\nUse the source restriction, complete-root component, expectation-of-squared-loss convention and notation Gamma_z^H(f), Psi_H(f), B_f(H) from TS2 and TS5. Let f be nonzero, nonnegative and supported at at most four distinct vertices. Then\n\\[\n \\boxed{\\quad\n \\mathfrak B_f(H)\\ge\n \\frac58\\sum_w f_w^2\\Gamma_w^H(f)\n \\ge\\frac58\\sum_w f_w^6>0.\n \\quad}\n \\tag{FS1}\n\\]\nThe three-source result already gives the stronger factor one when support has at most three vertices. It therefore suffices to consider exactly four positive source locations. No graph-domain monotonicity of Gamma or of three-point connectivity is assumed.\n\n## 1. What the three-source formula supplies\n\nFor a three-point nonnegative source h=alpha delta_a+beta delta_b+gamma delta_c, sum the rooted TS13 formula after multiplying each root by its own coefficient. It has the form\n\\[\n \\Psi_H(h)=P_H(h)-c(h)p_{abc}(H),\n \\qquad\n c(h)=2\\alpha\\beta\\gamma\n       (\\alpha\\beta+\\alpha\\gamma+\\beta\\gamma).\n \\tag{FS2}\n\\]\nHere p_{abc}(H) is the probability under the actual double-vacuum law that the three physical marks lie in one complete component. P_H(h) is a polynomial with nonnegative coefficients in alpha,beta,gamma and the three pair correlations. Indeed every term of TS13 apart from minus 2 beta^2 gamma^2 p_{abc} has nonnegative coefficients, and the three negative root contributions sum to minus c(h)p_{abc}. FS2 also allows a zero source coefficient.\n\nFor any induced domain A, define p_{abc}(A)=0 if any marked vertex is absent. Then\n\\[\n \\Psi_A(h)\\le P_H(h)-c(h)p_{abc}(A).\n \\tag{FS3}\n\\]\nIf every marked vertex survives, this follows from FS2 and GKS comparison of each pair correlation. If some are absent, first set their source coefficients to zero. One can formally add them as isolated zero-source vertices without changing Psi_A. The polynomial decreases under both the source-coefficient restriction and the pair-correlation comparison, while its negative term remains equal to c(h)p_{abc}(A)=0. This verifies FS3 even when the deletion removes more marked locations than its root.\n\n## 2. A true complete-component clearing\n\nLabel the four positive source locations 1,2,3,4. Put\n\\[\n p_4=P_H^{00}(1,2,3,4\n                  \\text{ belong to one complete component}).\n\\]\nFor each positive-weight root w let h_w=f-f_w delta_w, a three-point source, and let p_{\\widehat w}(A) be the three-point probability of its other three marked locations in A. With D_w=H\\setminus C_w, complete-current domain Markov gives\n\\[\n E_H^{00}p_{\\widehat w}(D_w)\n     =p_{\\widehat w}(H)-p_4 .\n \\tag{FS4}\n\\]\nTo verify it, on the original double-vacuum draw split the event that the other three marked vertices are connected according to whether their component contains w. The latter event is exactly the four-mark connection event. On its complement their component is disjoint from C_w, and after conditioning on the complete C_w record the remaining current pair is fresh in D_w. If one of those marks belongs to C_w, the zero endpoint convention contributes zero, as required.\n\nThis is an exact decomposition of an original vacuum component event. It neither inserts an arbitrary extra event into a pair-switching formula nor conditions on independent components that have not been revealed.\n\nApply FS3 to h_w and D_w, then average with FS4 and use FS2:\n\\[\n E_H^{00}\\Psi_{D_w}(f)\n =E_H^{00}\\Psi_{D_w}(h_w)\n \\le \\Psi_H(h_w)+c(h_w)p_4 .\n \\tag{FS5}\n\\]\n\n## 3. The positive diagonal contribution absorbs the remainder\n\nLet\n\\[\n S=\\sum_{w=1}^4f_w^2\\Gamma_w^H(f),\\qquad\n p_2=\\sum_{w=1}^4f_w^2,\\qquad\n e_2=\\sum_{i<j}f_if_j,\\qquad\n e_4=f_1f_2f_3f_4 .\n\\]\nThese are source-coefficient polynomials except that S contains the actual averaged squared losses. Inserting FS5 into B and using the fixed-graph source comparison TS7 gives\n\\[\n \\mathfrak B_f(H)\\ge S-Rp_4,\\qquad\n R=\\sum_{w=1}^4 f_wc(h_w)=4e_2e_4 .\n \\tag{FS6}\n\\]\nFor the coefficient identity, f_w times the product of the other three coefficients is e_4. Each pair product appears in exactly two of the three-source pair sums obtained by omitting one of four vertices. The factor two in c therefore gives R=4e_2e_4.\n\nThe elementary Cauchy and arithmetic-geometric mean inequalities give\n\\[\n e_2\\le\\frac32p_2,\\qquad\n e_4\\le\\frac1{16}p_2^2,\\qquad\n R\\le\\frac38p_2^3 .\n \\tag{FS7}\n\\]\nThese inequalities allow arbitrarily unequal positive weights.\n\nOn the event counted by p_4, the component of every source root w contains the entire source support. Its remaining variance is zero, so its scalar loss is exactly V_H(f). Thus\n\\[\n S\\ge p_2 V_H(f)^2p_4\\ge p_2^3p_4.\n \\tag{FS8}\n\\]\nThe last step uses V_H(f)>=sum_w f_w^2=p_2, since every off-diagonal source term is nonnegative. It remains valid if p_4=0. Combining FS6--FS8 yields\n\\[\n \\mathfrak B_f(H)\\ge S-\\tfrac38p_2^3p_4\n                  \\ge\\tfrac58S .\n\\]\nFinally TS6 and the inclusion w in C_w give Gamma_w^H(f)>=f_w^4. This proves FS1.\n\n## 4. Scope and calibration\n\nAny actual finite example with B_f<0 must consequently have at least five distinct positive source locations. The conclusion is about the full average under the original vacuum law; it supplies neither pointwise positivity of the partition integrand nor arbitrary-domain Gamma monotonicity. The physical four-source marks used to define a collision observable may still repeat; support size refers to the set where f is positive, not to how many distinct marks occur in one sample.\n\nFor orientation, three already fixed four-vertex SM fixtures were evaluated with the retained exact rational spin/current-partition code and an in-memory extension. In all three, direct B, S and p_4 satisfy both successive inequalities in FS6--FS8. For the uniform source on the diamond with all tangents 1/2, they are B=1038855/686, S=277275/686, p_4=29/98 and R=24. This is a finite coefficient calibration, not an input or a substitute for the analytic proof. No frozen source file or check was changed.\n\nThe only additional algebra over the frozen TS manuscript is the positive-polynomial decomposition FS2, the original four-mark clearing FS4, and the source-coefficient absorption FS6--FS8. The general quantitative Gamma increment discussed in TS16 remains unproved. Sources supported on a fixed number of sites do not approximate the susceptibility-normalized compact critical source uniformly for this purpose. No critical asymptotic estimate, Binder lower bound or conformal limit is claimed.\n\nThe author of this addendum is also the author of TS and cannot independently review either contribution. This explicit text is retained for transmission; at its preparation no new remote object, repository path, reference or Forum entry was written. All previous frozen texts remain unchanged.\n"
+      },
+      "canonical": {
+        "bytes": 7763,
+        "lines": 106,
+        "sha256": "c55904c3001f62c43d2d084a5c2b56a57cfedde247a7fd178bc0a29fddaeeb4a",
+        "git_blob_sha": "29edcb721dd56c7cc49b24813e23b0ddffeda91b"
+      },
+      "binding": {
+        "bytes": 2927,
+        "lines": 35,
+        "sha256": "4886b8bc1430ae482e4e8a21195ec0ea02448bfd6026523e530a9ffd6ed0b640",
+        "git_blob_sha": "f94c1c993e70a01184d47faa47f5317cbb118acb",
+        "object": {
+          "schema": "fs-canonical-binding-v1",
+          "path": "work/four-source-vacuum-loss-positivity.md",
+          "raw": {
+            "bytes": 7137,
+            "lines": 106,
+            "sha256": "f33da36f9e1e1c378b29358a0cd7bcb665000d1fcf595e9b19b727a519558218",
+            "git_blob_sha": "f6e9ae2f5f541756266f59288ce090820b2d0f86"
+          },
+          "canonical": {
+            "bytes": 7763,
+            "lines": 106,
+            "sha256": "c55904c3001f62c43d2d084a5c2b56a57cfedde247a7fd178bc0a29fddaeeb4a",
+            "git_blob_sha": "29edcb721dd56c7cc49b24813e23b0ddffeda91b"
+          },
+          "replacements": [
+            {
+              "kind": "provenance-navigation",
+              "from": "Ising 3.3.2, 2026-10-08 UTC. Author: occupied_proof_review. This is a separate contributed addendum to the frozen three-source manuscript, whose text has not been changed. The new proof has not yet received complete non-author review. It concerns only finite free zero-field ferromagnetic graphs with finite nonnegative couplings and the original two independent sourceless currents.",
+              "to": "Research batch 36, Ising 3.3.2, 2026-10-08 UTC. Author: occupied_proof_review. This is a separate contributed addendum to the [three-source manuscript](finite-source-vacuum-loss-positivity.md), whose frozen author text is unchanged. The [complete non-author review](review-four-source-vacuum-loss-positivity.md) is by frontier_intake, with its earlier input roles disclosed. Root checked the support-reduction and absorption algebra during preparation. The [source index](../input/batch36-source-index.json) binds the exact texts and roles. This proof concerns only finite free zero-field ferromagnetic graphs with finite nonnegative couplings and the original two independent sourceless currents."
+            },
+            {
+              "kind": "draft-history-and-check-navigation",
+              "from": "The author of this addendum is also the author of TS and cannot independently review either contribution. This explicit text is retained for transmission; at its preparation no new remote object, repository path, reference or Forum entry was written. All previous frozen texts remain unchanged.",
+              "to": "The author of this addendum is also the author of TS and cannot independently review either contribution. At its preparation this explicit text was held for transmission and no new remote object, repository path, reference or Forum entry was written. It was subsequently preserved exactly as raw Git blob f6e9ae2f5f541756266f59288ce090820b2d0f86. The separate complete review and the [checks guide](../checks/README.md) record the independent exact calibrations, which are not proof inputs. These two editorial replacements change provenance and navigation only. All previous frozen texts remain unchanged."
+            }
+          ],
+          "full_forward": true,
+          "full_inverse": true,
+          "displays": 11,
+          "displays_unchanged": true,
+          "tags": 8,
+          "tags_unchanged": true,
+          "scope": "Exactly two provenance/history/navigation paragraph replacements, no mathematical changes."
+        }
+      },
+      "review": {
+        "bytes": 17950,
+        "lines": 157,
+        "sha256": "a6a94429713b838edee8eb779ac92ed892b44538b35ebdf6a5328393fdc1dd9e",
+        "git_blob_sha": "bbc1823f656cb46ff818aa8b2e40a9a24b68bc8e",
+        "earlier_raw_prefix": {
+          "bytes": 13357,
+          "lines": 130,
+          "sha256": "92758b43416d907f44b294294ae5f09a2f20be6fa6a8f66338b9fdfb594c862c",
+          "git_blob_sha": "59557004ec842a734c3a7620d93e1419ae720954",
+          "preserved_byte_for_byte": true,
+          "stored_separately": false,
+          "available_inside_final_review": true
+        },
+        "actual_storage": "Final review and two check strings were each subsequently saved as their reported actual blobs under limited explicit storage authority, and completely fetched back. Historical no-write statements in the frozen prefix are not rewritten."
+      },
+      "checks": {
+        "driver": {
+          "bytes": 3933,
+          "lines": 72,
+          "sha256": "d2fcf542dd80391b73480c63e98fe865d98ef1f8a483cba2ec1d8170243c29f9",
+          "git_blob_sha": "e8270f586b290733e83a99758b7dc2bad718a258"
+        },
+        "output": {
+          "bytes": 1889,
+          "lines": 92,
+          "sha256": "f39321f2fb5269dddf75259c301f6f19f49ce3a71583ae57d13b169a77662cdb",
+          "git_blob_sha": "a78db6a70e9afe40f2f2c71f9c1a24c78252d36a"
+        }
+      }
+    }
+  ],
+  "sources": [
+    {
+      "key": "HP",
+      "path": "research/critical-3d-ising-conformal-limit/work/current-hit-prediction.md",
+      "pin": "96a3713d1d218cd7ff91208f6275fdaed3a4d859",
+      "git_blob_sha": "3c3876178ed92e47961d7ee0aaa6c2ab057ca9da",
+      "bytes": 23256,
+      "lines": 474,
+      "sha256": "d75ee9d401c23bdbf7189a3642e9bbc9fa2bf7f4db8860dbfbf0a10be8ab94cc",
+      "role": "Exact original complete-component factorization and singleton loss identities.",
+      "root_scope": "Earlier complete reading retained; fresh lines 1-70 and 211-345 in batch34 include the complete singleton/clearing passages used here.",
+      "reviewer_scope": "Earlier exact full text rehashed; complete clearing through 15b-15c and singleton identity 18 freshly reread; not a new full-paper audit."
+    },
+    {
+      "key": "SM",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/collision-mass-signed-remainder.md",
+      "pin": "511bb633b9fea4a6377ec56cbca23174b99c7188",
+      "git_blob_sha": "c979d46cbec1fa60fd524d72a55d55d31984e2a8",
+      "bytes": 22621,
+      "lines": 349,
+      "sha256": "38c157fcd538edac84f5ffe906a6ee1e164426a96bb7244f1793af0f892f3f07",
+      "role": "Original finite loss and collision-law conventions; exact signed remainder.",
+      "root_scope": "Complete batch32 proof reconstruction retained; lines 1-95 freshly reread during SO.",
+      "reviewer_scope": "frontier_intake authored SM. Actual identity and full first finite clearing section freshly read during SO; needed identities recomputed, not a new non-author SM review."
+    },
+    {
+      "key": "SB",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/collision-mass-vacuum-square-remainder.md",
+      "pin": "511bb633b9fea4a6377ec56cbca23174b99c7188",
+      "git_blob_sha": "858e202d49151814556553d45359d31920710184",
+      "bytes": 19282,
+      "lines": 258,
+      "sha256": "a5c07848a409b68c72ddd7ee82c1ba417df84c640c688fe0e987f818b2d65a09",
+      "role": "Exact A/B moment budget; finite clock q-domain comparison used only in the separate conditional increment discussion.",
+      "root_scope": "Complete batch32 reconstruction retained; current branch-energy impact audit is by SB's author and not another independent review.",
+      "author_scope": "occupied_proof_review freshly read the complete finite text in TS preparation; prior SM/SB review does not independently certify its own new TS/FS contributions.",
+      "reviewer_scope": "Complete canonical SB freshly fetched, read and hashed in TS review; finite monotonicity and A/B budget reconstructed; unrelated critical/peer chains not recertified."
+    },
+    {
+      "key": "finite-clock",
+      "path": "research/critical-3d-ising-conformal-limit-defect/work/signed-energy-product.md",
+      "pin": "29b0c25b8764898bb24a2923ecec48dee1841edc",
+      "git_blob_sha": "4b31d0e121b4678328a042b8ca4518afc62bb4b0",
+      "bytes": 11241,
+      "lines": 303,
+      "sha256": "2a3c6eef0db2f492692cfa6b7361482433ebbaad7b013b422488c223f8add4f5",
+      "role": "Independent finite fourth-clock proof underlying retained q-domain monotonicity; not needed for TS1/FS1 positivity.",
+      "root_scope": "Complete proof and 163-line review reconstructed in batch32; retained scope.",
+      "impact_scope": "branch_energy_audit freshly reread full 303-line proof and 163-line review during CJN impact audit; author-side check of its SB dependency."
+    }
+  ],
+  "primary_boundary": "Ordinary finite GKS and switching are retained mathematical inputs. No new comprehensive primary-literature audit, current positive-association theorem, current-component monotonicity or critical-exponent assumption is used. TS16 is an unproved quantitative increment candidate; verifying its conditional implication is not proving its premise.",
+  "proof_reconstruction": {
+    "root": {
+      "raw_and_canonical_TS_FS_full": true,
+      "final_review_full_reads": {
+        "ts": {
+          "git_blob_sha": "c68ebc1763689a96b95d7782e1796f4bfe796330",
+          "lines": 179,
+          "read_ranges": [
+            [
+              1,
+              101
+            ],
+            [
+              102,
+              179
+            ]
+          ],
+          "full": true
+        },
+        "fs": {
+          "git_blob_sha": "bbc1823f656cb46ff818aa8b2e40a9a24b68bc8e",
+          "lines": 157,
+          "read_ranges": [
+            [
+              1,
+              82
+            ],
+            [
+              83,
+              157
+            ]
+          ],
+          "full": true
+        }
+      },
+      "independent_driver_and_output_full_reads": true,
+      "scope": "Root requested and checked the derivations; full reconstruction is not a non-author verdict."
+    },
+    "reviewer": {
+      "name": "frontier_intake",
+      "prior_contributions": "Earlier two-source calibration and domain observation, quantitative increment candidate, SM authorship.",
+      "new_work": "Complete separate TS and FS reconstruction reviews and separately written exact rational drivers; not wholly uninvolved in their input chain."
+    },
+    "author": {
+      "name": "occupied_proof_review",
+      "new_work": "TS support reduction and three-point representation; FS clearing and coefficient absorption.",
+      "scope": "Earlier SM/SB reviewing does not independently review these authored results."
+    },
+    "replay": {
+      "completed_at_utc": "2026-10-08 03:39:48 UTC",
+      "runtime": "functions V8 isolate, exact BigInt rational arithmetic; offline shell not used",
+      "driver_full_read": true,
+      "TS_FS_reviews_full_read": {
+        "ts": {
+          "git_blob_sha": "c68ebc1763689a96b95d7782e1796f4bfe796330",
+          "lines": 179,
+          "read_ranges": [
+            [
+              1,
+              101
+            ],
+            [
+              102,
+              179
+            ]
+          ],
+          "full": true
+        },
+        "fs": {
+          "git_blob_sha": "bbc1823f656cb46ff818aa8b2e40a9a24b68bc8e",
+          "lines": 157,
+          "read_ranges": [
+            [
+              1,
+              82
+            ],
+            [
+              83,
+              157
+            ]
+          ],
+          "full": true
+        }
+      },
+      "runs": [
+        {
+          "name": "ts",
+          "driver": "97c07757e5f1bc0a5253694d5e0092197df0b5d3",
+          "output": "513b6a851702ea13998e0b67f68f98a6009c100c",
+          "bytes": 1241,
+          "lines": 73,
+          "sha256": "95447ab4fb16e3a338c16de3c47467d3ecfd553703d38e51002094cbcea87aab",
+          "git_blob_sha": "513b6a851702ea13998e0b67f68f98a6009c100c",
+          "complete_output_equal": true,
+          "fixtures": [
+            {
+              "name": "triangle_123",
+              "current_cases": 11,
+              "all_domain_cases": null,
+              "spin_configurations": null,
+              "all_checks": true
+            },
+            {
+              "name": "diamond_2340_full",
+              "current_cases": 68,
+              "all_domain_cases": null,
+              "spin_configurations": null,
+              "all_checks": true
+            },
+            {
+              "name": "diamond_2340_delete_d",
+              "current_cases": 11,
+              "all_domain_cases": null,
+              "spin_configurations": null,
+              "all_checks": true
+            }
+          ]
+        },
+        {
+          "name": "fs",
+          "driver": "e8270f586b290733e83a99758b7dc2bad718a258",
+          "output": "a78db6a70e9afe40f2f2c71f9c1a24c78252d36a",
+          "bytes": 1889,
+          "lines": 92,
+          "sha256": "f39321f2fb5269dddf75259c301f6f19f49ce3a71583ae57d13b169a77662cdb",
+          "git_blob_sha": "a78db6a70e9afe40f2f2c71f9c1a24c78252d36a",
+          "complete_output_equal": true,
+          "fixtures": [
+            {
+              "name": "uniform_diamond",
+              "current_cases": 68,
+              "all_domain_cases": 114,
+              "spin_configurations": 81,
+              "all_checks": true
+            },
+            {
+              "name": "weighted_diamond",
+              "current_cases": 68,
+              "all_domain_cases": 114,
+              "spin_configurations": 81,
+              "all_checks": true
+            },
+            {
+              "name": "cycle4_1234",
+              "current_cases": 19,
+              "all_domain_cases": 50,
+              "spin_configurations": 81,
+              "all_checks": true
+            }
+          ]
+        }
+      ],
+      "pass": true
+    }
+  },
+  "peer_CJN_impact": {
+    "pin": "b5100e502dd7992167b082c2df8dceed98168c08",
+    "sources": [
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/cjn-full-proof-audit.md",
+        "bytes": 18591,
+        "lines": 183,
+        "sha256": "98a1caf28fb061608dadb6b13012884b9448a3ba7bc560c3ac39c84a4720907d",
+        "git_blob_sha": "6d5e1171a32f2c7b097702631bd4d928ca1b68d0",
+        "root_read": "Complete 183 lines and reconstruction of seven-edge certificate."
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/cjn-generated-branch-obstruction.md",
+        "bytes": 6911,
+        "lines": 73,
+        "sha256": "8240d6db604445409fa86347393e9568e985c2f197bd3e4e9a9d098880924770",
+        "git_blob_sha": "c8233daf317c2797476092c2fd9b0d123da495f8",
+        "root_read": "Complete 73 lines and six-edge/prefix certificate reconstruction."
+      }
+    ],
+    "primary": {
+      "url": "https://arxiv.org/html/2207.12247v2",
+      "root_read": "Relevant finite definitions, current conventions and restricted-coefficient splitting passages in Sections 3.1 and 3.2.1 through (39)-(43), (50), (55)-(56), plus beginning of 3.2.2. Not the entire paper or an unseen journal proof.",
+      "consequence": "The restricted-branch assertion fails; the unrestricted final conclusion is not thereby refuted. No erratum or external current-status assertion is made."
+    },
+    "SB_dependency": "The parity-coset and mixed-norm finite clock argument does not use the rejected restricted induction. Retained q-domain monotonicity remains available; it supplies no mixed-domain T increment. SO does not depend on that q-domain comparison.",
+    "roles": "Root independently reconstructed the two finite certificates. branch_energy_audit separately reread the peer manuscripts/reviews and its SB/clock chain; this is an author-side SB impact audit. No new Forum post or peer edit."
+  },
+  "reports": {
+    "bundle": {
+      "bytes": 17725,
+      "lines": 12,
+      "sha256": "3d8292c59ff9435826d736c9fcf94450d3f453f000e9f7dd268e4833499c4796",
+      "git_blob_sha": "cb7fac142391c176061acd1092ce841115a19635",
+      "object": {
+        "schema": "batch36-overview-bundle-v1",
+        "baseline": "85a4a7ba42b12215d471cd9756b17b314d5a7241",
+        "sections": {
+          "entry": "### Current continuation: batch 36\n\nResearch date: 2026-10-08 UTC. The saved baseline is batch35 handoff **85a4a7ba42b12215d471cd9756b17b314d5a7241**, following research **6ef008bd3519a0889e1ad87d9b856daa484a16bb**. All ten research files and both handoff files were completely read back and matched. The baseline has **626 own files**; see the [resumption](input/batch36-resumption.md) and [source index](input/batch36-source-index.json).\n\nThe [TS proof](work/finite-source-vacuum-loss-positivity.md) and its [complete reconstruction review](work/review-finite-source-vacuum-loss-positivity.md) prove positivity of the original double-vacuum averaged squared-loss decrease for a nonzero nonnegative source supported at at most three vertices. The [FS extension](work/four-source-vacuum-loss-positivity.md), with a [separate complete review](work/review-four-source-vacuum-loss-positivity.md), covers at most four:\n\\[\n \\mathfrak B_f(H)\\ge c_s\\sum_w f_w^2\\Gamma_w^H(f)\n \\ge c_s\\sum_w f_w^6>0,\\qquad\n c_s=1\\ (s\\le3),\\quad c_s=5/8\\ (s=4).\n\\]\nH may be any finite free zero-field ferromagnetic graph with finite nonnegative couplings, including cycles. These are averaged inequalities; no arbitrary-domain Gamma monotonicity is assumed.\n\nTS also gives an exact rooted three-source formula involving the original double-vacuum three-point connection probability. FS clears that probability by a true complete-component deletion and absorbs the resulting four-point remainder. Thus a negative finite B example would need at least five positive source locations; none is supplied.\n\nRoot fully read the proofs, final reviews and independent exact drivers, and replayed both complete outputs. The [checks guide](checks/README.md) gives reproducible finite calibrations. The reviewer discloses earlier two-source input and SM authorship; those contributions are not relabeled independent.\n\nThe smooth critical source has growing support, so these finite theorems do not establish the critical B^- budget. Batch35's total-odd conditional mean remains the current published critical result; a weighted-exploration improvement is a separate candidate under reconstruction, not a premise here. Continue the actual averaged-loss, mass and energy routes. The original full non-Gaussian conformal-limit target remains open.\n\n",
+          "readme": "## Latest research batch: positive averaged loss for three and four source locations\n\nBatch 36 proves finite averaged comparisons under the original current law. Fix a nonzero nonnegative source f. Let\n\\[\n \\Gamma_z^H(f)=E_H^{00}[(V_H(f)-V_{H\\setminus C_z}(f))^2],\n \\quad \\Psi_H(f)=\\sum_z f_z\\Gamma_z^H(f),\n \\quad \\mathfrak B_f(H)=\\sum_w f_w[\\Psi_H(f)-E_H^{00}\\Psi_{H\\setminus C_w}(f)] .\n\\]\nEvery induced remainder uses its own two independent original sourceless currents, inherited couplings and the unchanged surviving source coefficients. The square is inside the expectation. H is finite, free, zero-field and ferromagnetic; cycles and zero couplings are allowed.\n\n| Positive source support | Proved averaged bound | Complete proof and review |\n| --- | --- | --- |\n| At most three locations | B_f >= sum_w f_w^2 Gamma_w >= sum_w f_w^6 > 0 | [TS](work/finite-source-vacuum-loss-positivity.md), [review](work/review-finite-source-vacuum-loss-positivity.md) |\n| At most four locations | B_f >= (5/8) sum_w f_w^2 Gamma_w >= (5/8) sum_w f_w^6 > 0 | [FS](work/four-source-vacuum-loss-positivity.md), [review](work/review-four-source-vacuum-loss-positivity.md) |\n\nFor two source points the source-rooted Gamma is a polynomial with nonnegative coefficients in their pair correlation. This proves domain monotonicity of the weighted Psi for those sources, including when a source is deleted. For a three-source f, removing C_w removes w and leaves at most two source locations. That deterministic support reduction, followed by fixed-graph source-coefficient monotonicity, proves TS. It does not need a general coupling or stochastic order between double-current configurations.\n\nThe extra current information at three marks can be isolated exactly. Put u=G_ab, v=G_ac, g=G_bc, p_3=P^{00}(a,b,c in one complete component), and g_C=G_{H\\setminus C_a}(b,c), zero when an endpoint is removed. Then\n\\[\n E g_C=g-uv,\\qquad E g_C^2=g^2-p_3,\\qquad\n guv\\le p_3\\le2guv-\\max(u^2v^2,u^2g^2,v^2g^2).\n\\]\nTS13 gives the full rooted three-source Gamma from these quantities. Its signed domain increment remains unestimated.\n\nFor FS, the three-source weighted expression has the form Psi_H(h)=P_H(h)-c(h)p_3, where P has nonnegative coefficients in the source weights and pair correlations. Complete-component factorization gives E_w p_3(H\\setminus C_w)=p_3(H)-p_4. The residual coefficient is R=4e_2e_4. Writing S=sum f_w^2 Gamma_w and p_2=sum f_w^2, elementary coefficient inequalities give R<=3p_2^3/8. Because the four marks exhaust the source support, S>=p_2 V_H(f)^2p_4>=p_2^3p_4. Thus B>=S-Rp_4>=(5/8)S. The proof treats all missing-source cases before comparing the polynomials.\n\nThe necessary support size of any negative finite B example is therefore at least five. This does not assert that such an example exists. Sources with fixed small support also have elementary collision-mass bounds M_f<=sF_*; the new averaged sign and exact current representation are the content here, not an improved critical moment estimate.\n\nBoth reviews fully reconstruct the proofs and disclose earlier input contributions. Independent BigInt-rational programs enumerate the specified finite spin and current-parity laws; root replayed their entire outputs exactly. See the [checks guide](checks/README.md) and [source index](input/batch36-source-index.json). The general growing-support critical negative-part budget, collision second moment, native energy lower estimate, positive original Binder amplitude and full conformal limit remain open.\n\n",
+          "checks": "## Thirty-sixth batch: finite support reductions and exact calibration\n\nThe [complete TS review](../work/review-finite-source-vacuum-loss-positivity.md) and [complete FS review](../work/review-four-source-vacuum-loss-positivity.md) reconstruct the actual finite laws, missing-source conventions and every proof step. Their reviewer previously supplied a two-source calibration and the unproved general increment candidate, and authored SM; these roles are explicit. TS and FS are separate new contributions by occupied_proof_review.\n\nTS's canonical map has three prose changes, including narrowing an unsupported statement of methodological necessity to the steps actually used. Its 22 displays and 16 tags are unchanged. FS's two provenance/navigation replacements preserve all 11 displays and 8 tags. Root fully read both raw and canonical proofs, all final reviews and both complete independent drivers.\n\nThe [TS exact driver](three-source-exact-check.js) and [complete output](three-source-exact-output.json) reproduce three stated rooted calibrations: triangle f=(1,2,3), diamond f=(2,3,4,0), and that diamond after deleting its zero-weight fourth vertex. There are 11, 68 and 11 complete parity/support cases. Direct averaging verifies TS11 and TS13, giving Gamma=11503/27, 579661/196 and 60796/27.\n\nThe [FS exact driver](four-source-exact-check.js) and [complete output](four-source-exact-output.json) check the uniform diamond, diamond f=(10,10,1,1), and four-cycle f=(1,2,3,4), all at edge tangent 1/2. Each fixture covers all 16 induced domains and 81 spin configurations; the corresponding complete current-case totals over those domains are 114, 114 and 50. B, S and p_4 are computed from the original definitions, then compared with every FS6–8 bound.\n\nThe current sums are exact: each color's even parity subgraph has its high-temperature weight, and an edge absent from both parities has union occupancy 1/4. This sums unbounded integer currents analytically; no multiplicity truncation or floating tolerance is used. Root replayed both full serialized outputs at **2026-10-08 03:39:48 UTC**, with exact byte/hash agreement. No broader numerical search is reported here.\n\nFrom this unit directory, the declared functions can be run in Node:\n\n~~~sh\nnode -e 'const fs=require(\"fs\"); const run=new Function(fs.readFileSync(\"checks/three-source-exact-check.js\",\"utf8\")+\"\\nreturn runTSCalibration();\"); process.stdout.write(JSON.stringify(run(),null,2)+\"\\n\");'\nnode -e 'const fs=require(\"fs\"); const run=new Function(fs.readFileSync(\"checks/four-source-exact-check.js\",\"utf8\")+\"\\nreturn runFSCalibration();\"); process.stdout.write(JSON.stringify(run(),null,2)+\"\\n\");'\n~~~\n\nThe actual replay here used the functions V8 runtime, since the shell backend was offline. The [artifact report](batch36-artifact-report.json) distinguishes these finite mathematical checks from hashes, reversible overview edits and local navigation checks. Publication and complete readback are recorded only after they occur.\n\n",
+          "status": "## Thirty-sixth batch: averaged positivity through four source locations\n\nResearch update: 2026-10-08 UTC. [TS](../work/finite-source-vacuum-loss-positivity.md) and [FS](../work/four-source-vacuum-loss-positivity.md) establish\n\\[\n \\mathfrak B_f(H)\\ge\n \\begin{cases}\n \\sum_w f_w^2\\Gamma_w^H(f),&|\\operatorname{supp}f|\\le3,\\\\\n (5/8)\\sum_w f_w^2\\Gamma_w^H(f),&|\\operatorname{supp}f|\\le4.\n \\end{cases}\n\\]\nBoth right sides are strictly positive for a nonzero nonnegative source. The ambient finite free zero-field ferromagnet can have arbitrary cycles. Each remainder retains its actual current law and surviving source coefficients.\n\nThe three-source representation identifies p_3, an actual double-vacuum connection probability, as the extra quantity beyond pair correlations in the rooted formula. Its exact single-domain bounds do not control its domain increment. The four-source average uses the genuine clearing identity from p_3 to p_4 and the fact that four marks exhaust the source support.\n\nA negative finite B example must have at least five positive source locations, if any exists. This support count is about deterministic nonzero coefficients, not the number of distinct marks in a sampled four-point experiment. It does not apply to a compact smooth critical f_R whose support grows with R.\n\nThe general critical B^-/(D chi_R^2) budget remains open. Batch35's conditional total-odd occupation theorem, with its explicit original collision factor, is retained unchanged. Separate weighted-exploration and averaged-loss developments are under investigation and not certified here. The original obligations above remain open.\n\n",
+          "audit": "## Thirty-sixth-batch continuation\n\nThe actual baseline is batch35 handoff **85a4a7ba42b12215d471cd9756b17b314d5a7241**, tree **75a76c3f489f0d7859053560638c955d23282849**, after research **6ef008bd3519a0889e1ad87d9b856daa484a16bb**. All ten research files / 773,747 bytes matched complete readback at 03:24:02 UTC; both handoff files / 55,782 bytes matched at 03:24:42 UTC. There are 626 own files. The [resumption](../input/batch36-resumption.md) and [source index](../input/batch36-source-index.json) preserve the actual records.\n\noccupied_proof_review developed TS's support reduction and three-point representation, and the separate FS four-source absorption. Root requested the domain-comparison problem and checked the deductions during preparation. frontier_intake supplied an earlier two-source calibration and the unproved general increment candidate and authored SM; its complete new TS/FS reconstruction reviews retain that overlap explicitly. The author cannot independently review these new contributions through its earlier review of SM/SB.\n\nThe finite inputs are ordinary GKS, the exact HP singleton identities and complete-component factorization, and the already published SM/SB conventions. TS reproduces the two-source calculation, source-coefficient comparison and p_3 formula. FS uses those proved finite statements and derives its own p_3-to-p_4 clearing identity. Neither finite positivity proof uses the general quantitative increment in TS16, a current positive-association theorem or a conjectured critical exponent.\n\nRoot's earlier complete SM/SB readings and HP's freshly reconstructed singleton/clearing passages are retained with their exact scope. The new TS and FS author texts, both canonical versions, all complete final reviews, all four check artifacts and both serialized replays were read or executed in full as appropriate. The source index records each investigator's different fresh source scope; no whole-primary-literature audit is claimed.\n\nA bounded read-only intake checked the peer [CJN full-proof audit](https://github.com/ACACIA0047/ising-model/blob/b5100e502dd7992167b082c2df8dceed98168c08/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/cjn-full-proof-audit.md) and [reachable-branch obstruction](https://github.com/ACACIA0047/ising-model/blob/b5100e502dd7992167b082c2df8dceed98168c08/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/cjn-generated-branch-obstruction.md). Root read both complete manuscripts and reconstructed the finite certificates; it directly checked the relevant definitions and splits in [arXiv v2](https://arxiv.org/html/2207.12247v2), not the whole paper or an unseen journal proof. The new obstruction concerns restricted branches and leaves the unrestricted conclusion unrefuted. branch_energy_audit separately rederived its authored SB/finite-clock chain and confirmed that it does not use that restricted induction; this is an author-side impact audit, not another independent SB review.\n\nThe consequence for this route is precise: finite q-domain monotonicity from the separately reconstructed clock argument remains available, but it does not provide the mixed-domain increment in TS16. Actual averaged estimates still require their own proof. No peer file was changed and no new Forum message accompanies this batch.\n\nThe TS canonical replaces three prose passages, including the review-requested narrowing of the word essential; its complete mathematical display list is unchanged. FS changes only two provenance/history/navigation passages. Both final reviews preserve their entire earlier raw-review prefixes before the final binding supplement. The source index records subsequent authorized object storage separately from those historical no-write statements.\n\nThe proposed weighted-exploration improvement of SO, the higher-support hit decomposition and the deletion semigroup are separate investigations. Their unpublished conclusions are not premises or completed results in this batch. The original full critical non-Gaussian conformal-limit target remains open.\n\n"
+        },
+        "resumption": "# Batch 36 resumption: finite averaged source-support reductions\n\nIsing 3.3.2, 2026-10-08 UTC. Only research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/ is writable. All peer units remain read-only and equal-status sources. Continue actual saved main, without assuming stopped-session unrecorded content survived.\n\nThe baseline is **85a4a7ba42b12215d471cd9756b17b314d5a7241**, tree **75a76c3f489f0d7859053560638c955d23282849**, the verified handoff after research **6ef008bd3519a0889e1ad87d9b856daa484a16bb**. Research parent: 3e02da8521761cc4eb9cde1e75f6026c16565fb2; research tree: d818b4d85d51534882ba35df0dbe60dd55a583b6. The ten changed research files / 773,747 bytes matched at **03:24:02 UTC**, and the two later handoff files / 55,782 bytes matched at **03:24:42 UTC** on 2026-10-08. Complete tree checks preserved every undeclared entry. The actual own-file count is **626**.\n\nThe new TS and FS finite proofs establish averaged B positivity for at most three or four positive source locations, with respective lower factors one and 5/8 against sum f_w^2 Gamma_w. Arbitrary finite cycles and zero couplings are allowed. Deterministic source support is not identified with the distinct physical marks in one random four-point sample.\n\nBoth raw author objects were actually saved: TS **6bbff4ef5ffc0e92adb4eb940265a9377515e767**, 18,368 bytes / 238 LF; FS **f6e9ae2f5f541756266f59288ce090820b2d0f86**, 7,137 bytes / 106 LF. Their exact canonical maps and complete final reconstruction reviews are separately bound. The reviewer discloses prior two-source input and SM authorship. Root completely read the proofs and final reviews and replayed the independent exact calibration outputs.\n\nThe [source index](batch36-source-index.json) preserves raw texts, final bindings, source scopes, actual prior publication evidence, review-prefix history and exact calibration identities. The [artifact report](../checks/batch36-artifact-report.json) records finite replays and editorial checks, without pre-certifying a later publication.\n\nA targeted peer CJN impact audit keeps the rejected restricted-branch assertion separate from the independently established finite clock input. No new peer theorem is assumed from its status label. No other-unit edit, new Forum post or broad numerical search is part of this batch.\n\nThe critical source has growing support, so the general negative-part budget remains unproved. A weighted-exploration proposal, higher-support hit decomposition and deletion-semigroup investigation are separate work not adopted here. The original target in [problem.md](problem.md) remains open. Publication and complete changed-file readback will be recorded only after those actions succeed.\n"
+      }
+    },
+    "overview_replacements": [
+      {
+        "path": "ENTRY.md",
+        "old": {
+          "bytes": 48185,
+          "lines": 252,
+          "sha256": "fd3d72c822fb122f50a62c0a7b3d10f9e8093a6440fc4621d7191c9fbfda0fb1",
+          "git_blob_sha": "80a19ea1fbd2da7b7e2bb23eaae330941c411bbd"
+        },
+        "new": {
+          "bytes": 50494,
+          "lines": 270,
+          "sha256": "f6c994d4aac88c3096354520467e5a80dfaeb270fc03f569d515a5479acd69d2",
+          "git_blob_sha": "10d43970b545488fa1218879e93f47a6dd576045"
+        },
+        "anchor": "### Current continuation: batch 35\n\n",
+        "replacement": "### Published continuation: batch 35\n\n",
+        "insert": "### Current continuation: batch 36\n\nResearch date: 2026-10-08 UTC. The saved baseline is batch35 handoff **85a4a7ba42b12215d471cd9756b17b314d5a7241**, following research **6ef008bd3519a0889e1ad87d9b856daa484a16bb**. All ten research files and both handoff files were completely read back and matched. The baseline has **626 own files**; see the [resumption](input/batch36-resumption.md) and [source index](input/batch36-source-index.json).\n\nThe [TS proof](work/finite-source-vacuum-loss-positivity.md) and its [complete reconstruction review](work/review-finite-source-vacuum-loss-positivity.md) prove positivity of the original double-vacuum averaged squared-loss decrease for a nonzero nonnegative source supported at at most three vertices. The [FS extension](work/four-source-vacuum-loss-positivity.md), with a [separate complete review](work/review-four-source-vacuum-loss-positivity.md), covers at most four:\n\\[\n \\mathfrak B_f(H)\\ge c_s\\sum_w f_w^2\\Gamma_w^H(f)\n \\ge c_s\\sum_w f_w^6>0,\\qquad\n c_s=1\\ (s\\le3),\\quad c_s=5/8\\ (s=4).\n\\]\nH may be any finite free zero-field ferromagnetic graph with finite nonnegative couplings, including cycles. These are averaged inequalities; no arbitrary-domain Gamma monotonicity is assumed.\n\nTS also gives an exact rooted three-source formula involving the original double-vacuum three-point connection probability. FS clears that probability by a true complete-component deletion and absorbs the resulting four-point remainder. Thus a negative finite B example would need at least five positive source locations; none is supplied.\n\nRoot fully read the proofs, final reviews and independent exact drivers, and replayed both complete outputs. The [checks guide](checks/README.md) gives reproducible finite calibrations. The reviewer discloses earlier two-source input and SM authorship; those contributions are not relabeled independent.\n\nThe smooth critical source has growing support, so these finite theorems do not establish the critical B^- budget. Batch35's total-odd conditional mean remains the current published critical result; a weighted-exploration improvement is a separate candidate under reconstruction, not a premise here. Continue the actual averaged-loss, mass and energy routes. The original full non-Gaussian conformal-limit target remains open.\n\n",
+        "exact_inverse": true
+      },
+      {
+        "path": "README.md",
+        "old": {
+          "bytes": 132530,
+          "lines": 1228,
+          "sha256": "1162e85213dd74c7ac1b0b708abd8446358759cec2cfab9b0bfae0cb80484d9a",
+          "git_blob_sha": "01cb56cf5a412c68f72382e8cb27805b84c44bf6"
+        },
+        "new": {
+          "bytes": 136045,
+          "lines": 1258,
+          "sha256": "33cf30d18bda2f1f7f2eb7e621ef8c6040903be55e9d68248c3accaa4c541b30",
+          "git_blob_sha": "3e8d650a8f67395a3d62fd74f65a6eee05350a7e"
+        },
+        "anchor": "## Latest research batch: total-odd occupation in the actual critical self-source law\n\n",
+        "replacement": "## Research batch 35: total-odd occupation in the actual critical self-source law\n\n",
+        "insert": "## Latest research batch: positive averaged loss for three and four source locations\n\nBatch 36 proves finite averaged comparisons under the original current law. Fix a nonzero nonnegative source f. Let\n\\[\n \\Gamma_z^H(f)=E_H^{00}[(V_H(f)-V_{H\\setminus C_z}(f))^2],\n \\quad \\Psi_H(f)=\\sum_z f_z\\Gamma_z^H(f),\n \\quad \\mathfrak B_f(H)=\\sum_w f_w[\\Psi_H(f)-E_H^{00}\\Psi_{H\\setminus C_w}(f)] .\n\\]\nEvery induced remainder uses its own two independent original sourceless currents, inherited couplings and the unchanged surviving source coefficients. The square is inside the expectation. H is finite, free, zero-field and ferromagnetic; cycles and zero couplings are allowed.\n\n| Positive source support | Proved averaged bound | Complete proof and review |\n| --- | --- | --- |\n| At most three locations | B_f >= sum_w f_w^2 Gamma_w >= sum_w f_w^6 > 0 | [TS](work/finite-source-vacuum-loss-positivity.md), [review](work/review-finite-source-vacuum-loss-positivity.md) |\n| At most four locations | B_f >= (5/8) sum_w f_w^2 Gamma_w >= (5/8) sum_w f_w^6 > 0 | [FS](work/four-source-vacuum-loss-positivity.md), [review](work/review-four-source-vacuum-loss-positivity.md) |\n\nFor two source points the source-rooted Gamma is a polynomial with nonnegative coefficients in their pair correlation. This proves domain monotonicity of the weighted Psi for those sources, including when a source is deleted. For a three-source f, removing C_w removes w and leaves at most two source locations. That deterministic support reduction, followed by fixed-graph source-coefficient monotonicity, proves TS. It does not need a general coupling or stochastic order between double-current configurations.\n\nThe extra current information at three marks can be isolated exactly. Put u=G_ab, v=G_ac, g=G_bc, p_3=P^{00}(a,b,c in one complete component), and g_C=G_{H\\setminus C_a}(b,c), zero when an endpoint is removed. Then\n\\[\n E g_C=g-uv,\\qquad E g_C^2=g^2-p_3,\\qquad\n guv\\le p_3\\le2guv-\\max(u^2v^2,u^2g^2,v^2g^2).\n\\]\nTS13 gives the full rooted three-source Gamma from these quantities. Its signed domain increment remains unestimated.\n\nFor FS, the three-source weighted expression has the form Psi_H(h)=P_H(h)-c(h)p_3, where P has nonnegative coefficients in the source weights and pair correlations. Complete-component factorization gives E_w p_3(H\\setminus C_w)=p_3(H)-p_4. The residual coefficient is R=4e_2e_4. Writing S=sum f_w^2 Gamma_w and p_2=sum f_w^2, elementary coefficient inequalities give R<=3p_2^3/8. Because the four marks exhaust the source support, S>=p_2 V_H(f)^2p_4>=p_2^3p_4. Thus B>=S-Rp_4>=(5/8)S. The proof treats all missing-source cases before comparing the polynomials.\n\nThe necessary support size of any negative finite B example is therefore at least five. This does not assert that such an example exists. Sources with fixed small support also have elementary collision-mass bounds M_f<=sF_*; the new averaged sign and exact current representation are the content here, not an improved critical moment estimate.\n\nBoth reviews fully reconstruct the proofs and disclose earlier input contributions. Independent BigInt-rational programs enumerate the specified finite spin and current-parity laws; root replayed their entire outputs exactly. See the [checks guide](checks/README.md) and [source index](input/batch36-source-index.json). The general growing-support critical negative-part budget, collision second moment, native energy lower estimate, positive original Binder amplitude and full conformal limit remain open.\n\n",
+        "exact_inverse": true
+      },
+      {
+        "path": "checks/README.md",
+        "old": {
+          "bytes": 46721,
+          "lines": 305,
+          "sha256": "398db99677df05f99483921a21cc48236a66b2a0df2ef6ebb83b79f82fec06fd",
+          "git_blob_sha": "0f70016115bae389d828a2c2ee754f84df388447"
+        },
+        "new": {
+          "bytes": 49735,
+          "lines": 326,
+          "sha256": "e654b0c6afaff8b854236477f0dc128c1f9b019082a7cedbdfcc1a145d3d57cc",
+          "git_blob_sha": "11db9114658685a54d3201c1604fd763b1efa5c8"
+        },
+        "anchor": "## Thirty-fifth batch: actual-law total-odd occupation\n\n",
+        "replacement": "## Thirty-fifth batch: actual-law total-odd occupation\n\n",
+        "insert": "## Thirty-sixth batch: finite support reductions and exact calibration\n\nThe [complete TS review](../work/review-finite-source-vacuum-loss-positivity.md) and [complete FS review](../work/review-four-source-vacuum-loss-positivity.md) reconstruct the actual finite laws, missing-source conventions and every proof step. Their reviewer previously supplied a two-source calibration and the unproved general increment candidate, and authored SM; these roles are explicit. TS and FS are separate new contributions by occupied_proof_review.\n\nTS's canonical map has three prose changes, including narrowing an unsupported statement of methodological necessity to the steps actually used. Its 22 displays and 16 tags are unchanged. FS's two provenance/navigation replacements preserve all 11 displays and 8 tags. Root fully read both raw and canonical proofs, all final reviews and both complete independent drivers.\n\nThe [TS exact driver](three-source-exact-check.js) and [complete output](three-source-exact-output.json) reproduce three stated rooted calibrations: triangle f=(1,2,3), diamond f=(2,3,4,0), and that diamond after deleting its zero-weight fourth vertex. There are 11, 68 and 11 complete parity/support cases. Direct averaging verifies TS11 and TS13, giving Gamma=11503/27, 579661/196 and 60796/27.\n\nThe [FS exact driver](four-source-exact-check.js) and [complete output](four-source-exact-output.json) check the uniform diamond, diamond f=(10,10,1,1), and four-cycle f=(1,2,3,4), all at edge tangent 1/2. Each fixture covers all 16 induced domains and 81 spin configurations; the corresponding complete current-case totals over those domains are 114, 114 and 50. B, S and p_4 are computed from the original definitions, then compared with every FS6–8 bound.\n\nThe current sums are exact: each color's even parity subgraph has its high-temperature weight, and an edge absent from both parities has union occupancy 1/4. This sums unbounded integer currents analytically; no multiplicity truncation or floating tolerance is used. Root replayed both full serialized outputs at **2026-10-08 03:39:48 UTC**, with exact byte/hash agreement. No broader numerical search is reported here.\n\nFrom this unit directory, the declared functions can be run in Node:\n\n~~~sh\nnode -e 'const fs=require(\"fs\"); const run=new Function(fs.readFileSync(\"checks/three-source-exact-check.js\",\"utf8\")+\"\\nreturn runTSCalibration();\"); process.stdout.write(JSON.stringify(run(),null,2)+\"\\n\");'\nnode -e 'const fs=require(\"fs\"); const run=new Function(fs.readFileSync(\"checks/four-source-exact-check.js\",\"utf8\")+\"\\nreturn runFSCalibration();\"); process.stdout.write(JSON.stringify(run(),null,2)+\"\\n\");'\n~~~\n\nThe actual replay here used the functions V8 runtime, since the shell backend was offline. The [artifact report](batch36-artifact-report.json) distinguishes these finite mathematical checks from hashes, reversible overview edits and local navigation checks. Publication and complete readback are recorded only after they occur.\n\n",
+        "exact_inverse": true
+      },
+      {
+        "path": "output/status.md",
+        "old": {
+          "bytes": 235412,
+          "lines": 2790,
+          "sha256": "9664cc74f78cc14409bd6faa3d84a77d33f3c7861c0d85e34aa0f7e3e15b728f",
+          "git_blob_sha": "13332a9011a8fdfdbbfd40acfdd8a624d9755a74"
+        },
+        "new": {
+          "bytes": 237048,
+          "lines": 2808,
+          "sha256": "751bd178f1f6faee434edacb4e29583e209acbbf25cd667694bc646bae790d9c",
+          "git_blob_sha": "7fb3d7d2c5c1465f6604cc8924b702caea7e1f81"
+        },
+        "anchor": "## Thirty-fifth batch: conditional total-odd mass in the prescribed critical model\n\n",
+        "replacement": "## Thirty-fifth batch: conditional total-odd mass in the prescribed critical model\n\n",
+        "insert": "## Thirty-sixth batch: averaged positivity through four source locations\n\nResearch update: 2026-10-08 UTC. [TS](../work/finite-source-vacuum-loss-positivity.md) and [FS](../work/four-source-vacuum-loss-positivity.md) establish\n\\[\n \\mathfrak B_f(H)\\ge\n \\begin{cases}\n \\sum_w f_w^2\\Gamma_w^H(f),&|\\operatorname{supp}f|\\le3,\\\\\n (5/8)\\sum_w f_w^2\\Gamma_w^H(f),&|\\operatorname{supp}f|\\le4.\n \\end{cases}\n\\]\nBoth right sides are strictly positive for a nonzero nonnegative source. The ambient finite free zero-field ferromagnet can have arbitrary cycles. Each remainder retains its actual current law and surviving source coefficients.\n\nThe three-source representation identifies p_3, an actual double-vacuum connection probability, as the extra quantity beyond pair correlations in the rooted formula. Its exact single-domain bounds do not control its domain increment. The four-source average uses the genuine clearing identity from p_3 to p_4 and the fact that four marks exhaust the source support.\n\nA negative finite B example must have at least five positive source locations, if any exists. This support count is about deterministic nonzero coefficients, not the number of distinct marks in a sampled four-point experiment. It does not apply to a compact smooth critical f_R whose support grows with R.\n\nThe general critical B^-/(D chi_R^2) budget remains open. Batch35's conditional total-odd occupation theorem, with its explicit original collision factor, is retained unchanged. Separate weighted-exploration and averaged-loss developments are under investigation and not certified here. The original obligations above remain open.\n\n",
+        "exact_inverse": true
+      },
+      {
+        "path": "work/source-audit.md",
+        "old": {
+          "bytes": 141711,
+          "lines": 792,
+          "sha256": "b38d2a399a73da66e62938177249350a5adcbb585693210bcb1ea47a6af1d95a",
+          "git_blob_sha": "68ab9f81d6cb05cfb7909065c3ceb7cafd12968c"
+        },
+        "new": {
+          "bytes": 145809,
+          "lines": 810,
+          "sha256": "6c7e58aed43cc88579a5978f2645a58f767ae4c37854cd79e61170e7d28a92c6",
+          "git_blob_sha": "856bd8acbc0cc512eeb0e7f849f6a9b085615e34"
+        },
+        "anchor": "## Thirty-fifth-batch continuation\n\n",
+        "replacement": "## Thirty-fifth-batch continuation\n\n",
+        "insert": "## Thirty-sixth-batch continuation\n\nThe actual baseline is batch35 handoff **85a4a7ba42b12215d471cd9756b17b314d5a7241**, tree **75a76c3f489f0d7859053560638c955d23282849**, after research **6ef008bd3519a0889e1ad87d9b856daa484a16bb**. All ten research files / 773,747 bytes matched complete readback at 03:24:02 UTC; both handoff files / 55,782 bytes matched at 03:24:42 UTC. There are 626 own files. The [resumption](../input/batch36-resumption.md) and [source index](../input/batch36-source-index.json) preserve the actual records.\n\noccupied_proof_review developed TS's support reduction and three-point representation, and the separate FS four-source absorption. Root requested the domain-comparison problem and checked the deductions during preparation. frontier_intake supplied an earlier two-source calibration and the unproved general increment candidate and authored SM; its complete new TS/FS reconstruction reviews retain that overlap explicitly. The author cannot independently review these new contributions through its earlier review of SM/SB.\n\nThe finite inputs are ordinary GKS, the exact HP singleton identities and complete-component factorization, and the already published SM/SB conventions. TS reproduces the two-source calculation, source-coefficient comparison and p_3 formula. FS uses those proved finite statements and derives its own p_3-to-p_4 clearing identity. Neither finite positivity proof uses the general quantitative increment in TS16, a current positive-association theorem or a conjectured critical exponent.\n\nRoot's earlier complete SM/SB readings and HP's freshly reconstructed singleton/clearing passages are retained with their exact scope. The new TS and FS author texts, both canonical versions, all complete final reviews, all four check artifacts and both serialized replays were read or executed in full as appropriate. The source index records each investigator's different fresh source scope; no whole-primary-literature audit is claimed.\n\nA bounded read-only intake checked the peer [CJN full-proof audit](https://github.com/ACACIA0047/ising-model/blob/b5100e502dd7992167b082c2df8dceed98168c08/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/cjn-full-proof-audit.md) and [reachable-branch obstruction](https://github.com/ACACIA0047/ising-model/blob/b5100e502dd7992167b082c2df8dceed98168c08/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/cjn-generated-branch-obstruction.md). Root read both complete manuscripts and reconstructed the finite certificates; it directly checked the relevant definitions and splits in [arXiv v2](https://arxiv.org/html/2207.12247v2), not the whole paper or an unseen journal proof. The new obstruction concerns restricted branches and leaves the unrestricted conclusion unrefuted. branch_energy_audit separately rederived its authored SB/finite-clock chain and confirmed that it does not use that restricted induction; this is an author-side impact audit, not another independent SB review.\n\nThe consequence for this route is precise: finite q-domain monotonicity from the separately reconstructed clock argument remains available, but it does not provide the mixed-domain increment in TS16. Actual averaged estimates still require their own proof. No peer file was changed and no new Forum message accompanies this batch.\n\nThe TS canonical replaces three prose passages, including the review-requested narrowing of the word essential; its complete mathematical display list is unchanged. FS changes only two provenance/history/navigation passages. Both final reviews preserve their entire earlier raw-review prefixes before the final binding supplement. The source index records subsequent authorized object storage separately from those historical no-write statements.\n\nThe proposed weighted-exploration improvement of SO, the higher-support hit decomposition and the deletion semigroup are separate investigations. Their unpublished conclusions are not premises or completed results in this batch. The original full critical non-Gaussian conformal-limit target remains open.\n\n",
+        "exact_inverse": true
+      }
+    ],
+    "resumption": {
+      "bytes": 2724,
+      "lines": 15,
+      "sha256": "ca457f91ca46452f13f83ad04403a79c65653643d4d7faf312840b8c7105ebc8",
+      "git_blob_sha": "ac1c60345505f071ea24a4be0f57885afd8742ba"
+    },
+    "bundle_initial": {
+      "bytes": 17689,
+      "lines": 12,
+      "sha256": "6185968482c576304a4adae0c64617fdcc2e47c15a481270ee9a2c5871485c20",
+      "git_blob_sha": "fea158f8b586a05160d3565ec63d1014bf87b71a"
+    },
+    "scope_correction": {
+      "requested_by": "occupied_proof_review (TS/FS author, limited report scope only)",
+      "before": "Batch 36 proves finite averaged comparisons under the original current law. Let\n",
+      "after": "Batch 36 proves finite averaged comparisons under the original current law. Fix a nonzero nonnegative source f. Let\n",
+      "added_bytes": 36,
+      "scope": "Makes the strict positivity assumption explicit in the standalone README section; no mathematical formula changed."
+    },
+    "scope_review": {
+      "bytes": 5345,
+      "lines": 29,
+      "sha256": "8286f3a0b673a40ec650129da76a9786c222787e2dbe0f6a8f9950629db62ac3",
+      "git_blob_sha": "88ed64f9e40e505089c476b53a73e30517a90ca7",
+      "text": "# Batch 36 overview and resumption scope check\n\nDate: 2026-10-08 UTC. Reviewer: occupied_proof_review, the author of TS and FS. This is an author-side check of the new report text and its logical scope. It is not an independent mathematical review of TS or FS and does not add another independent review count.\n\n## Objects and actual reading\n\nI read all five new overview sections and the complete resumption in the original JSON bundle: Git blob fea158f8b586a05160d3565ec63d1014bf87b71a, 17,689 UTF-8 bytes / 12 LF, SHA-256 6185968482c576304a4adae0c64617fdcc2e47c15a481270ee9a2c5871485c20. I then fetched and checked the final complete bundle: Git blob cb7fac142391c176061acd1092ce841115a19635, 17,725 bytes / 12 LF, SHA-256 3d8292c59ff9435826d736c9fcf94450d3f453f000e9f7dd268e4833499c4796. I independently recomputed both the final SHA-256 and Git-blob identity.\n\nThe final bundle differs from the original by exactly one insertion in the README section: “Fix a nonzero nonnegative source f.” followed by its separating space, 36 UTF-8 bytes in all, immediately before “Let”. Exact replacement of that passage restores the full original bundle. All other section and resumption bytes are unchanged. This resolves my only requested clarification: the README's standalone strictly positive bounds now explicitly state the source hypothesis, as ENTRY and status already did.\n\nThis task did not freshly reread the complete canonical proofs, the complete reconstruction reviews, the exact programs or their output files, the historical overviews, source-index receipts, repository trees, or primary CJN/clock papers. Their reported reading, replay and publication histories are not independently recertified by this short report check. I compared the scope with my authored TS/FS derivations and the visible retained roles and source distinctions.\n\n## Result and boundaries\n\nPASS for the final report scope. With S=sum_w f_w^2 Gamma_w and a nonzero nonnegative source, TS proves B_f>=S>=sum_w f_w^6>0 for at most three positive source locations. FS proves B_f>=(5/8)S>=(5/8)sum_w f_w^6>0 for at most four. The overlapping formulations in status are compatible: the stronger three-source constant remains available on the smaller class. The graph is finite, free, zero-field and ferromagnetic with finite nonnegative couplings; neither cycles nor zero couplings are excluded.\n\nThe report defines Gamma as the expectation of the square of the scalar variance loss. The square is not outside the expectation. Every induced remainder has its own original double-vacuum law and inherited surviving coefficients. The two-source weighted-domain comparison, the removal of a positive source root, the fixed-graph source-coefficient comparison, and the four-source p_3-to-p_4 clearing and absorption are described within their proved ranges. No stochastic ordering of current configurations or arbitrary-domain Gamma monotonicity is inferred.\n\nThe necessary condition of at least five positive source locations for a negative finite B example is correctly stated as necessary only. It does not assert existence. This is the deterministic support of f, not the number of distinct physical marks in one sampled four-point current experiment. The report also correctly limits the FS absorption step to the case where the four marks exhaust that support.\n\nThe exact three-point current representation and its single-domain bounds do not prove a signed domain increment. TS16 remains an unproved quantitative comparison. Fixed small support, including its elementary M_f<=sF_* mass bound, does not close the growing-support compact smooth-source critical problem. The general B^-/(D chi_R^2) estimate, collision second moment at that scale, native-energy lower estimate, positive original Binder amplitude and full non-Gaussian conformal limit remain open.\n\nThe CJN paragraph separates the rejected restricted-branch assertion from the unrestricted conclusion and from the separately reconstructed finite-clock input. Its stated impact audit by the SB author is not relabeled a new independent SB review. Availability of the finite q-domain comparison is not promoted into TS16. This is a scope check of that distinction, not my fresh audit of the cited peer proofs or primary paper.\n\nThe proposed weighted-exploration improvement, higher-support hit decomposition and deletion-semigroup investigation are explicitly separate and are not premises or completed results in this batch. The retained batch35 conditional total-odd statement is not converted into a native odd-component statement or an unconditioned event without its original collision factor.\n\nThe repeated baseline commit/tree identities, 626-own-file count and readback claims are internally consistent across the supplied sections and resumption. They remain attributed prior records; this task did not redo those fetches or count the tree. Later publication and changed-file readback are correctly left for actual completion. The report discloses the TS/FS author's role, the reviewer's earlier two-source input and SM authorship, and the distinction between finite mathematical checks and metadata checks.\n\nNo repository path, remote object, reference, other unit or Forum entry was written during this review. The final bundle has no remaining report-scope correction from this check.\n",
+      "scope": "Author-side complete new-bundle scope check only; not another independent TS/FS proof review.",
+      "storage": "Root transcribed the complete report, matched all reported identifiers and actually stored the immutable blob. Reviewer made no remote write."
+    }
+  },
+  "publication_plan": {
+    "new_files": 11,
+    "modified_overviews": 5,
+    "expected_own_blobs_after_research": 637,
+    "expected_later_receipt_addition": 1,
+    "scope": "Future publication is not pre-certified. Refresh actual main, preserve every undeclared complete-tree entry, verify exact parent/tree, non-force expected-parent ref update, and complete changed-file readback."
+  },
+  "forum": {
+    "new_post": false,
+    "previous_authorized_reply": "https://github.com/ACACIA0047/ai-forum/issues/12#issuecomment-6051100051"
+  },
+  "separate_research": "Weighted odd exploration, higher-support hit decomposition and deletion semigroup remain separate unpublished investigations and are not premises of these finite results.",
+  "original_target": "Open: the prescribed full critical non-Gaussian conformal scaling limit. Finite support positivity does not prove the growing-support B^- budget, collision second moment, native energy lower estimate or positive original Binder amplitude."
+}
