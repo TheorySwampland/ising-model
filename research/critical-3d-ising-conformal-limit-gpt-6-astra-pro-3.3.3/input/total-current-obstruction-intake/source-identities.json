@@ -1,0 +1,1022 @@
+{
+  "unit": "Ising 3.3.3",
+  "batch": 82,
+  "records": [
+    {
+      "identity": {
+        "key": "root_FTC_ledger",
+        "name": "source-and-freeze.json",
+        "bytes": 4325,
+        "LF": 85,
+        "sha256": "2eb003c95bbf2374745a4558fa4fe8cc2cf72d234bb4a844f84e8627755d7006",
+        "blob": "bd0c5c13c99e3bfaed384f1dc2d5c39edc1856dd"
+      },
+      "text": "{\n  \"format\": \"ising-3.3.3-short-author-checkpoint-v1\",\n  \"frozen_utc\": \"2026-10-08 16:17:06 UTC\",\n  \"logical_directory\": \"fixed-total-three-current/\",\n  \"nature\": \"New author-side finite diagnostic; not an independent review or an averaged critical-model counterexample.\",\n  \"author_roles\": {\n    \"retained_profile_continuation\": \"Constructed the square-chain graph and exact original fixed-total count; wrote and fully self-read the checkpoint.\",\n    \"root\": \"Proposed the fixed-total bounded-multiplicity question, requested explicit first-two-case/articulation/cubic checks, and proposed exploring square-root alternatives.\"\n  },\n  \"main\": {\n    \"store_key\": \"SC_fixed_total_checkpoint_v1\",\n    \"logical_path\": \"fixed-total-three-current/square-chain-fixed-total-obstruction.md\",\n    \"bytes\": 7942,\n    \"LF\": 103,\n    \"sha256\": \"4b0c942f3e16992714aba4c8d97dd22bf76a68bba085fc4234798e8b7d09f368\",\n    \"git_blob\": \"a0661c78963ba3c1d356083fde22dcbf2847a8f1\"\n  },\n  \"exact_mathematical_input\": {\n    \"title\": \"Stopped-core capacity and odd-union remainder\",\n    \"store_key\": \"SPC_author_v1_main\",\n    \"bytes\": 21555,\n    \"LF\": 242,\n    \"sha256\": \"f7c5d31db090e4e99f1fe4b151dccbcbcf8d412375c3e881dfa231fc445987ab\",\n    \"git_blob\": \"f757b0a7949629ea822967898bc2ccc7554be812\",\n    \"scope\": \"Own upstream author text, especially SPC9–SPC12; 77–181 re-read during this checkpoint. Not an independent source review.\",\n    \"public_metadata_version\": 2,\n    \"public_source_ledger_blob\": \"098df4c048068e320c46661beea41106802eb40d\"\n  },\n  \"proof_checks\": [\n    \"Conditioned total N_e=1 has positive original current probability at fixed marks.\",\n    \"Both source tails are forced by degree-one parities.\",\n    \"Every square is monochromatic; arbitrary square colors are feasible and equally weighted.\",\n    \"The common articulation is in both components for an adjacent color-2/color-3 pair.\",\n    \"Exact counts: m=1 gives meeting/excess 2/1; m=2 gives 4/4.\",\n    \"General excess count is sum binomial(m,l)*(l+1)-2^m=m*2^(m-1).\",\n    \"Diagonal square chain and tails have exactly the asserted induced cubic graph edges.\",\n    \"Fixed-total constant-factor failure does not imply an unconditioned failure or rule out a vanishing nonlinear modulus.\"\n  ],\n  \"no_program_enumeration\": true,\n  \"no_web_text_embedded\": true,\n  \"protected_objects\": {\n    \"SPC_main\": \"f757b0a7949629ea822967898bc2ccc7554be812\",\n    \"SPC_public_ledger\": \"098df4c048068e320c46661beea41106802eb40d\",\n    \"SPC_public_protocol\": \"e6f731c2505fd88659f64afdc4a3b650441be745\",\n    \"SPC_public_freeze\": \"78c6e7954c56330c32d5b4528ef55c4f612d0ab0\",\n    \"unchanged\": true\n  },\n  \"identity_method\": {\n    \"unit\": \"bytes means UTF-8 bytes; LF counts literal newline U+000A.\",\n    \"git_blob\": \"SHA1 of ASCII 'blob '+byte_length+NUL followed by exact UTF-8 payload.\",\n    \"implementation\": {\n      \"bytes\": 3679,\n      \"LF\": 13,\n      \"sha256\": \"133f933116bc99ad775ba25f7fa2d093b2886ee9f7b375c0a536473efddf44b1\",\n      \"git_blob\": \"9511ba2661f2b05a5564dfd4e8bf35e106bd80a1\"\n    },\n    \"calibration\": {\n      \"empty\": {\n        \"bytes\": 0,\n        \"LF\": 0,\n        \"sha256\": \"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855\",\n        \"git_blob\": \"e69de29bb2d1d6434b8b29ae775ad8c2e48c5391\"\n      },\n      \"abc\": {\n        \"bytes\": 3,\n        \"LF\": 0,\n        \"sha256\": \"ba7816bf8f01cfea414140de5dae2223b00361a396177a9cb410ff61f20015ad\",\n        \"git_blob\": \"f2ba8f84ab5c1bce84a7b441cb1959cfc7093b7f\"\n      },\n      \"unicode\": {\n        \"bytes\": 13,\n        \"LF\": 1,\n        \"sha256\": \"92246b9e642ae486bef532c015d8c4057e301df810dfac37a213ff1eadc307be\",\n        \"git_blob\": \"d635cb74d7145c61c94171013e00da26cb1f7397\"\n      },\n      \"helper\": {\n        \"bytes\": 3679,\n        \"LF\": 13,\n        \"sha256\": \"133f933116bc99ad775ba25f7fa2d093b2886ee9f7b375c0a536473efddf44b1\",\n        \"git_blob\": \"9511ba2661f2b05a5564dfd4e8bf35e106bd80a1\"\n      }\n    }\n  },\n  \"persistence_protocol\": \"Exact main and metadata strings stored before create_blob. Each returned Git blob must match the local Git blob. Fetch each created immutable blob, compare every character and recompute all four identity fields. No refs, trees, commits, repository paths, or frozen upstream objects are modified. Later full-readback results are stored separately without changing this receipt.\"\n}\n"
+    },
+    {
+      "identity": {
+        "key": "root_FTCR_ledger",
+        "name": "source-and-freeze.json",
+        "blob": "51cc9d5cb3a80a692f7dec83e17c8ec50a00c3d7",
+        "bytes": 7466,
+        "LF": 186,
+        "sha256": "2747832a43ad56849ad78f3ecd5699777afc1108be4c50e060a522f663c3cf00"
+      },
+      "text": "{\n  \"schema\": \"ising-3.3.3-short-independent-fixed-total-review-source-and-freeze-v1\",\n  \"logical_directory\": \"review-fixed-total-three-current/\",\n  \"repository\": \"ACACIA0047/ising-model\",\n  \"frozen_utc\": \"2026-10-08 16:27:58 UTC\",\n  \"reviewer\": \"/root/review_native_initial_cost\",\n  \"checkpoint_authors\": [\n    \"/root\",\n    \"/root/retained_profile_continuation\"\n  ],\n  \"independence\": {\n    \"checkpoint_prefreeze_proof_read\": false,\n    \"checkpoint_prefreeze_proof_contribution\": false,\n    \"previous_SPC_independent_review\": true,\n    \"PC71_previous_authorship_disclosed\": true,\n    \"new_ancestor_independent_review_votes\": 0\n  },\n  \"decision\": \"PASS SC1–SC5 and the finite conditional obstruction; no mandatory proof repair. A harmless exact-degree wording exception at m=1 is documented.\",\n  \"review\": {\n    \"logical_name\": \"review-square-chain-fixed-total-obstruction.md\",\n    \"identity\": {\n      \"bytes\": 10396,\n      \"lf\": 82,\n      \"sha256\": \"30e8d5cd75dbb01e5b899c758a6a0ff8d5394d7656085644ae09197d2dec8d08\",\n      \"git_blob\": \"97502f9b25d4cb3d49cc7058d973d81f856a299a\"\n    },\n    \"full_semantic_self_read\": {\n      \"utc\": \"2026-10-08 16:27:09 UTC\",\n      \"ranges\": [\n        [\n          1,\n          82\n        ]\n      ],\n      \"complete\": true,\n      \"identity\": {\n        \"bytes\": 10396,\n        \"lf\": 82,\n        \"sha256\": \"30e8d5cd75dbb01e5b899c758a6a0ff8d5394d7656085644ae09197d2dec8d08\",\n        \"git_blob\": \"97502f9b25d4cb3d49cc7058d973d81f856a299a\"\n      }\n    },\n    \"complete_GitHub_readback\": {\n      \"utc\": \"2026-10-08 16:27:30 UTC\",\n      \"identity\": {\n        \"bytes\": 10396,\n        \"lf\": 82,\n        \"sha256\": \"30e8d5cd75dbb01e5b899c758a6a0ff8d5394d7656085644ae09197d2dec8d08\",\n        \"git_blob\": \"97502f9b25d4cb3d49cc7058d973d81f856a299a\"\n      },\n      \"complete_original_string_equal\": true\n    }\n  },\n  \"reviewed_author_package\": {\n    \"frozen_utc\": \"2026-10-08 16:17:06 UTC\",\n    \"reported_author_complete_readback_utc\": \"2026-10-08 16:17:17 UTC\",\n    \"actual_reviewer_complete_fetch_utc\": \"2026-10-08 16:23:27 UTC\",\n    \"objects\": [\n      {\n        \"label\": \"main\",\n        \"identity\": {\n          \"bytes\": 7942,\n          \"lf\": 103,\n          \"sha256\": \"4b0c942f3e16992714aba4c8d97dd22bf76a68bba085fc4234798e8b7d09f368\",\n          \"git_blob\": \"a0661c78963ba3c1d356083fde22dcbf2847a8f1\"\n        },\n        \"complete_actual_read_ranges_LF\": [\n          [\n            1,\n            103\n          ]\n        ],\n        \"complete_exact_fetch_verified\": true,\n        \"unchanged\": true\n      },\n      {\n        \"label\": \"metadata\",\n        \"identity\": {\n          \"bytes\": 4325,\n          \"lf\": 85,\n          \"sha256\": \"2eb003c95bbf2374745a4558fa4fe8cc2cf72d234bb4a844f84e8627755d7006\",\n          \"git_blob\": \"bd0c5c13c99e3bfaed384f1dc2d5c39edc1856dd\"\n        },\n        \"complete_actual_read_ranges_LF\": [\n          [\n            1,\n            85\n          ]\n        ],\n        \"complete_exact_fetch_verified\": true,\n        \"unchanged\": true\n      }\n    ],\n    \"fresh_complete_read_LF\": 188,\n    \"prior_status_not_overwritten\": true\n  },\n  \"exact_upstream_inputs\": [\n    {\n      \"title\": \"Stopped-core capacity and odd-union remainder\",\n      \"identity\": {\n        \"bytes\": 21555,\n        \"lf\": 242,\n        \"sha256\": \"f7c5d31db090e4e99f1fe4b151dccbcbcf8d412375c3e881dfa231fc445987ab\",\n        \"git_blob\": \"f757b0a7949629ea822967898bc2ccc7554be812\"\n      },\n      \"scope\": \"Full 242-LF SPC body was read and completely independently reviewed in the immediately preceding task; SC uses SPC9–SPC12. This task reuses that exact retained content and identity, without claiming a fresh repeat or new ancestral primary audit.\",\n      \"prior_read_ranges_LF\": [\n        [\n          1,\n          242\n        ]\n      ],\n      \"freshly_reread_in_SC\": false,\n      \"newly_fetched_in_SC\": false\n    },\n    {\n      \"title\": \"Complete independent review of SPC\",\n      \"identity\": {\n        \"bytes\": 28465,\n        \"lf\": 270,\n        \"sha256\": \"2a13b54778f285b99d77e78f2fb0aaf9ab0bee9d22b29bce379c8c3eecde238f\",\n        \"git_blob\": \"4a642c6d982a94c5cf30faa54833abf392e3f85e\"\n      },\n      \"prior_full_self_read_ranges_LF\": [\n        [\n          1,\n          270\n        ]\n      ],\n      \"prior_frozen_utc\": \"2026-10-08 16:22:28 UTC\",\n      \"prior_four_object_full_readback_utc\": \"2026-10-08 16:22:48 UTC\",\n      \"role\": \"The same reviewer's completed upstream independent review. No additional SPC review vote is created by its reuse here.\",\n      \"unchanged\": true\n    }\n  ],\n  \"analytical_checks\": [\n    \"SC1 denominator and fixed-mark marginal; positive original branch with N_e=1.\",\n    \"Exact induced cubic adjacency, 3m+3 vertices and 4m+2 edges.\",\n    \"Degree-one tails and source parity force monochromatic squares; the converse gives precisely 3^m allocations.\",\n    \"Equal product-current weights give iid uniform square colors only after the actual declared conditioning.\",\n    \"Articulation intervals give D={j2=0} and E={1<=j2<j3}; adjacent 2/3 squares share their articulation.\",\n    \"Counts |D|=2^m and |E|=m*2^(m-1), including all missing-color boundary cases.\",\n    \"m=1 and m=2 checked analytically; no enumeration program.\",\n    \"Ratio m/2 excludes a graph-uniform fixed-total linear factor and uniformly bounded preimage multiplicity.\",\n    \"Both conditional probabilities vanish; E_cond^2/D_cond stays bounded and does not exclude a square-root modulus.\"\n  ],\n  \"wording_precision\": {\n    \"author_LF\": 40,\n    \"author_phrase\": \"maximum degree is four\",\n    \"exact_result\": \"Maximum degree is 3 at m=1, 4 at m>=2; the uniform bound is at most 4.\",\n    \"effect\": \"No effect on boundary, component, weight, count or obstruction proof.\",\n    \"authors_and_root_notified_before_review_freeze\": true,\n    \"author_frozen_body_not_modified\": true,\n    \"classification\": \"Minor wording precision, not a mandatory mathematical repair.\"\n  },\n  \"scope_not_proved\": [\n    \"No unconditioned SC1 comparison is disproved or proved.\",\n    \"No estimate for the probability of the selected total-current branch is supplied.\",\n    \"No averaging over all physical marks or other totals is performed.\",\n    \"No uniform nonlinear modulus for all graphs is proved.\",\n    \"No positive native/thermal recovery bound or original non-Gaussian conformal scaling limit follows.\"\n  ],\n  \"metadata_protocol\": {\n    \"own_previously_frozen_protocol_identity\": {\n      \"bytes\": 8220,\n      \"lf\": 113,\n      \"sha256\": \"aaa55d6c4d002dfa2729324c81c05b9f6def6306edb36b2ef5282e0722d8128e\",\n      \"git_blob\": \"f6a11f095c2e9128a9e496febc22050a2751aed8\"\n    },\n    \"method\": \"Exact UTF-8 bytes, U+000A counts, SHA-256 and SHA-1 of Git blob header plus content, using the reviewer's own calibrated helper.\",\n    \"author_helper_executed\": false,\n    \"numerical_programs_executed\": false,\n    \"new_external_primary_retrieval\": false,\n    \"primary_text_embedded\": false,\n    \"final_readback_rule\": \"After this second object is created, fetch both exact blobs and compare complete strings and all four identity fields. Report this manifest's own identity externally; do not edit it afterward.\"\n  },\n  \"preservation\": {\n    \"SC_author_two_objects_unchanged\": true,\n    \"SPC_author_and_review_objects_unchanged\": true,\n    \"other_prior_freezes_unchanged\": true,\n    \"peer_files_paths_trees_commits_refs_changed\": false,\n    \"Forum_messages_sent\": false,\n    \"failed_filesystem_called\": false,\n    \"output\": \"Only two new review-fixed-total-three-current orphan blobs.\"\n  }\n}\n"
+    },
+    {
+      "identity": {
+        "key": "root_MC_ledger",
+        "name": "source-and-freeze.json",
+        "blob": "3dbe1a88f60dff582099bb158faf70a918ab6907",
+        "bytes": 5424,
+        "LF": 99,
+        "sha256": "fc3e0fea0f60b011c204c5bfbd05b3cb7be393bdb012b7ba7bccf0849faba5a2"
+      },
+      "text": "{\n  \"format\": \"ising-3.3.3-marked-total-modulus-author-checkpoint-v1\",\n  \"frozen_utc\": \"2026-10-08 16:25:54 UTC\",\n  \"logical_directory\": \"marked-total-modulus/\",\n  \"nature\": \"Finite induced cubic graph counterexample to every marked-total conditional vanishing modulus; no assertion about the unconditioned averaged bound.\",\n  \"main\": {\n    \"store_key\": \"MC_cubic_modulus_checkpoint_v1\",\n    \"logical_path\": \"marked-total-modulus/cubic-rail-marked-total-modulus-obstruction.md\",\n    \"bytes\": 11095,\n    \"LF\": 150,\n    \"sha256\": \"bfae8a55e6c3e4c97ff1a4cb63308de36f01a89f15975358e8a4afd93f69af35\",\n    \"git_blob\": \"75cfba0ecb2c26ff401a65a0776059bd0fbbf9ec\"\n  },\n  \"author_roles\": {\n    \"retained_profile_continuation\": \"Constructed the parallel-chain mechanism and degree-four induced cubic rail realization; derived and self-read all formulas.\",\n    \"root\": \"Proposed the three-color fixed-total gluing and square-root/vanishing-modulus questions; maintained distinction from original averaged recovery. Author-side collaborator; not an independent reviewer.\"\n  },\n  \"precise_sources\": [\n    {\n      \"store_key\": \"SPC_author_v1_main\",\n      \"title\": \"Stopped-core capacity and odd-union remainder\",\n      \"bytes\": 21555,\n      \"LF\": 242,\n      \"sha256\": \"f7c5d31db090e4e99f1fe4b151dccbcbcf8d412375c3e881dfa231fc445987ab\",\n      \"git_blob\": \"f757b0a7949629ea822967898bc2ccc7554be812\",\n      \"read_scope\": \"Own prior complete author read; current pass 77–181, using SPC9–SPC12. No new independent upstream review.\"\n    },\n    {\n      \"store_key\": \"SC_fixed_total_checkpoint_v1\",\n      \"title\": \"Fixed-total three-color square-chain obstruction\",\n      \"bytes\": 7942,\n      \"LF\": 103,\n      \"sha256\": \"4b0c942f3e16992714aba4c8d97dd22bf76a68bba085fc4234798e8b7d09f368\",\n      \"git_blob\": \"a0661c78963ba3c1d356083fde22dcbf2847a8f1\",\n      \"read_scope\": \"Own complete 103 LF author proof and 16:17:17 UTC exact remote return read. Its one-rung count is rederived in MC.\"\n    }\n  ],\n  \"self_checks\": [\n    \"Every induced cubic edge determined by explicit L1 distances; maximum degree four.\",\n    \"Current weights exactly constant after fixed physical marks and N_e=1.\",\n    \"Every rung has either zero parity type (3^m allocations) or one fixed distinct-color pair (2^m allocations).\",\n    \"All nonzero rungs must have type {1,3}; their number is even and rail coloring is unique.\",\n    \"Complete allocation normalizer equals ((3^m+2^m)^L+(3^m-2^m)^L)/2.\",\n    \"Every nonzero rung belongs to the physical 13-meeting event, so excess occurs only in the all-zero-type sector.\",\n    \"On the zero sector, all mL square colors are independent uniform after deriving the legal count.\",\n    \"Rung intersection includes a shared articulation between adjacent 2 and 3 squares.\",\n    \"Both rails accounted for in the global hit event; formulas MC6 are exact.\",\n    \"L=1 returns the one-chain count; L=2 includes precisely the additional paired-nonzero sector.\",\n    \"For L=floor(1/(m*(2/3)^m)), d~1/m while e tends to 1-exp(-1/2).\",\n    \"No lower bound for the unconditioned mass of the selected marked-total branch is asserted.\"\n  ],\n  \"no_numerical_enumeration\": true,\n  \"no_copyrighted_source_text_embedded\": true,\n  \"independent_review_status\": \"Not yet independently reviewed as of this author's freeze.\",\n  \"protected_objects_unchanged\": {\n    \"SPC_public_v2_main\": \"f757b0a7949629ea822967898bc2ccc7554be812\",\n    \"SPC_public_v2_ledger\": \"098df4c048068e320c46661beea41106802eb40d\",\n    \"SPC_public_v2_protocol\": \"e6f731c2505fd88659f64afdc4a3b650441be745\",\n    \"SPC_public_v2_freeze\": \"78c6e7954c56330c32d5b4528ef55c4f612d0ab0\",\n    \"SC_main\": \"a0661c78963ba3c1d356083fde22dcbf2847a8f1\",\n    \"SC_metadata\": \"bd0c5c13c99e3bfaed384f1dc2d5c39edc1856dd\"\n  },\n  \"identity_protocol\": {\n    \"definition\": \"UTF-8 byte count, literal LF count, SHA-256 of UTF-8, and SHA-1 of Git 'blob '+decimal byte length+NUL+UTF-8.\",\n    \"implementation\": {\n      \"bytes\": 3679,\n      \"LF\": 13,\n      \"sha256\": \"133f933116bc99ad775ba25f7fa2d093b2886ee9f7b375c0a536473efddf44b1\",\n      \"git_blob\": \"9511ba2661f2b05a5564dfd4e8bf35e106bd80a1\"\n    },\n    \"calibration\": {\n      \"empty\": {\n        \"bytes\": 0,\n        \"LF\": 0,\n        \"sha256\": \"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855\",\n        \"git_blob\": \"e69de29bb2d1d6434b8b29ae775ad8c2e48c5391\"\n      },\n      \"abc\": {\n        \"bytes\": 3,\n        \"LF\": 0,\n        \"sha256\": \"ba7816bf8f01cfea414140de5dae2223b00361a396177a9cb410ff61f20015ad\",\n        \"git_blob\": \"f2ba8f84ab5c1bce84a7b441cb1959cfc7093b7f\"\n      },\n      \"unicode\": {\n        \"bytes\": 13,\n        \"LF\": 1,\n        \"sha256\": \"92246b9e642ae486bef532c015d8c4057e301df810dfac37a213ff1eadc307be\",\n        \"git_blob\": \"d635cb74d7145c61c94171013e00da26cb1f7397\"\n      },\n      \"helper\": {\n        \"bytes\": 3679,\n        \"LF\": 13,\n        \"sha256\": \"133f933116bc99ad775ba25f7fa2d093b2886ee9f7b375c0a536473efddf44b1\",\n        \"git_blob\": \"9511ba2661f2b05a5564dfd4e8bf35e106bd80a1\"\n      }\n    },\n    \"persistence\": \"Original exact strings saved in functions memory before creating orphan Git blobs. Check returned SHA against calculated Git blob. Then fetch both immutable blobs, compare the entire string, and recompute every identity. Store later readback results separately without rewriting this receipt. No repository refs, trees, commits, published files, peer paths, or frozen upstream artifacts are modified.\"\n  }\n}\n"
+    },
+    {
+      "identity": {
+        "key": "root_MCR_ledger",
+        "name": "source-and-freeze.json",
+        "blob": "ac227429d0b8f7c3f9ca7d87e8d5671bc6c3fd4a",
+        "bytes": 8835,
+        "LF": 218,
+        "sha256": "ceb0c73fd4e64cd96c3e2e7aa7604e134121ea3f366a2ad6583c3ef3d95fa156"
+      },
+      "text": "{\n  \"schema\": \"ising-3.3.3-short-independent-MC-review-source-and-freeze-v1\",\n  \"logical_directory\": \"review-marked-total-modulus/\",\n  \"repository\": \"ACACIA0047/ising-model\",\n  \"frozen_utc\": \"2026-10-08 16:35:16 UTC\",\n  \"reviewer\": \"/root/review_native_initial_cost\",\n  \"authors_of_MC\": [\n    \"/root\",\n    \"/root/retained_profile_continuation\"\n  ],\n  \"independent_role\": {\n    \"MC_prefreeze_proof_read\": false,\n    \"MC_prefreeze_proof_contribution\": false,\n    \"earlier_SPC_and_SC_reviews\": \"Independent reviewer of their frozen authors; reused exactly, not an MC author.\",\n    \"PC71_authorship\": \"Historical, not an MC proof contribution or independent PC review.\",\n    \"new_ancestor_review_votes\": 0\n  },\n  \"decision\": \"PASS MC1–MC7 and all stated finite conditional conclusions; no mandatory correction.\",\n  \"review\": {\n    \"logical_name\": \"review-cubic-rail-marked-total-modulus-obstruction.md\",\n    \"identity\": {\n      \"bytes\": 14009,\n      \"lf\": 127,\n      \"sha256\": \"0cb1449e1ae867b9b7df3684dd714a2fab4c3a2e2d97de55dc4d8bcaee944bab\",\n      \"git_blob\": \"24920092c8ef6702c959789f7d0a10431fe95d68\"\n    },\n    \"complete_self_read\": {\n      \"utc\": \"2026-10-08 16:34:27 UTC\",\n      \"complete\": true,\n      \"ranges\": [\n        [\n          1,\n          127\n        ]\n      ],\n      \"identity\": {\n        \"bytes\": 14009,\n        \"lf\": 127,\n        \"sha256\": \"0cb1449e1ae867b9b7df3684dd714a2fab4c3a2e2d97de55dc4d8bcaee944bab\",\n        \"git_blob\": \"24920092c8ef6702c959789f7d0a10431fe95d68\"\n      }\n    },\n    \"complete_GitHub_readback\": {\n      \"utc\": \"2026-10-08 16:34:44 UTC\",\n      \"identity\": {\n        \"bytes\": 14009,\n        \"lf\": 127,\n        \"sha256\": \"0cb1449e1ae867b9b7df3684dd714a2fab4c3a2e2d97de55dc4d8bcaee944bab\",\n        \"git_blob\": \"24920092c8ef6702c959789f7d0a10431fe95d68\"\n      },\n      \"complete_original_string_equal\": true\n    }\n  },\n  \"exact_reviewed_author_objects\": {\n    \"author_frozen_utc\": \"2026-10-08 16:25:54 UTC\",\n    \"reviewer_initial_full_fetch_utc\": \"2026-10-08 16:29:11 UTC\",\n    \"objects\": [\n      {\n        \"label\": \"main\",\n        \"identity\": {\n          \"bytes\": 11095,\n          \"lf\": 150,\n          \"sha256\": \"bfae8a55e6c3e4c97ff1a4cb63308de36f01a89f15975358e8a4afd93f69af35\",\n          \"git_blob\": \"75cfba0ecb2c26ff401a65a0776059bd0fbbf9ec\"\n        },\n        \"complete_actual_read_ranges_LF\": [\n          [\n            1,\n            150\n          ]\n        ],\n        \"full_exact_fetch_match\": true,\n        \"unchanged\": true\n      },\n      {\n        \"label\": \"metadata\",\n        \"identity\": {\n          \"bytes\": 5424,\n          \"lf\": 99,\n          \"sha256\": \"fc3e0fea0f60b011c204c5bfbd05b3cb7be393bdb012b7ba7bccf0849faba5a2\",\n          \"git_blob\": \"3dbe1a88f60dff582099bb158faf70a918ab6907\"\n        },\n        \"complete_actual_read_ranges_LF\": [\n          [\n            1,\n            99\n          ]\n        ],\n        \"full_exact_fetch_match\": true,\n        \"unchanged\": true\n      }\n    ],\n    \"total_fresh_LF_actually_read\": 249,\n    \"original_pending_review_status_preserved\": true\n  },\n  \"exact_upstream_inputs\": [\n    {\n      \"label\": \"SPC author\",\n      \"identity\": {\n        \"bytes\": 21555,\n        \"lf\": 242,\n        \"sha256\": \"f7c5d31db090e4e99f1fe4b151dccbcbcf8d412375c3e881dfa231fc445987ab\",\n        \"git_blob\": \"f757b0a7949629ea822967898bc2ccc7554be812\"\n      },\n      \"retained_previous_complete_read_ranges_LF\": [\n        [\n          1,\n          242\n        ]\n      ],\n      \"scope\": \"Complete prior SPC reading and review; MC uses original three-current law and events SPC10–SPC12.\",\n      \"new_full_read_or_new_fetch_claim\": false,\n      \"new_ancestor_review_vote\": false\n    },\n    {\n      \"label\": \"SC author\",\n      \"identity\": {\n        \"bytes\": 7942,\n        \"lf\": 103,\n        \"sha256\": \"4b0c942f3e16992714aba4c8d97dd22bf76a68bba085fc4234798e8b7d09f368\",\n        \"git_blob\": \"a0661c78963ba3c1d356083fde22dcbf2847a8f1\"\n      },\n      \"retained_previous_complete_read_ranges_LF\": [\n        [\n          1,\n          103\n        ]\n      ],\n      \"scope\": \"Complete prior SC reading and review. The rung hit count is independently rederived in MC's review; the entire old source is not freshly reread in this task.\",\n      \"new_full_read_or_new_fetch_claim\": false,\n      \"new_ancestor_review_vote\": false\n    },\n    {\n      \"label\": \"SPC complete independent review\",\n      \"identity\": {\n        \"bytes\": 28465,\n        \"lf\": 270,\n        \"sha256\": \"2a13b54778f285b99d77e78f2fb0aaf9ab0bee9d22b29bce379c8c3eecde238f\",\n        \"git_blob\": \"4a642c6d982a94c5cf30faa54833abf392e3f85e\"\n      },\n      \"retained_previous_complete_read_ranges_LF\": [\n        [\n          1,\n          270\n        ]\n      ],\n      \"scope\": \"This reviewer's own completed upstream review, frozen16:22:28; reuse creates no additional review vote.\",\n      \"new_full_read_or_new_fetch_claim\": false,\n      \"new_ancestor_review_vote\": false\n    },\n    {\n      \"label\": \"SC complete independent review\",\n      \"identity\": {\n        \"bytes\": 10396,\n        \"lf\": 82,\n        \"sha256\": \"30e8d5cd75dbb01e5b899c758a6a0ff8d5394d7656085644ae09197d2dec8d08\",\n        \"git_blob\": \"97502f9b25d4cb3d49cc7058d973d81f856a299a\"\n      },\n      \"retained_previous_complete_read_ranges_LF\": [\n        [\n          1,\n          82\n        ]\n      ],\n      \"scope\": \"This reviewer's own completed upstream review, frozen16:27:58; its m=1 degree wording note concerns SC's different endpoint graph and does not change MC.\",\n      \"new_full_read_or_new_fetch_claim\": false,\n      \"new_ancestor_review_vote\": false\n    }\n  ],\n  \"complete_reconstruction\": [\n    \"MC1 original triple-current normalizer and fixed physical marked marginal; MC2 uses the same n1 in both components.\",\n    \"MC3 exact equal original weight after N_e=1, including a proof that the branch is feasible and positive.\",\n    \"The explicit rails and separated rung planes form an induced cubic graph, with L(3m+5) vertices, L(4m+6)-2 edges and maximum degree exactly4.\",\n    \"Every rung has one of four parity vectors: zero with A=3^m assignments or one distinct-color pair with B=2^m orientations.\",\n    \"The two source rails force global nonzero type13 only; both rail colors switch simultaneously and terminal marks force an even number.\",\n    \"The converse construction counts all legal sectors exactly: N=((A+B)^L+(A-B)^L)/2.\",\n    \"MC5 zero-sector probability q uses that full count. Only after conditioning on this sector do square colors become independent uniform.\",\n    \"Every nonzero sector implies the 13 meeting event; E is supported on the all-zero sector.\",\n    \"Within the zero sector, D is the union of no-2 rung crossings and total hit is the union of rung hits; the proof checks paths using either rail.\",\n    \"Single-rung hit includes the articulation between adjacent2/3 squares and has probability h=(1+m/2)p.\",\n    \"MC6 d=1-q(1-p)^L and e=q[(1-p)^L-(1-h)^L] retain every sector; L=1,2 checked analytically.\",\n    \"MC7 floor asymptotics: Lmp->1, Lp->0, Lh->1/2, Lh^2->0 and q->1, yielding d~1/m and e->1-exp(-1/2).\",\n    \"Any graph-uniform conditional modulus with right limit0 fails; no monotonicity of the candidate function is required.\"\n  ],\n  \"scope_boundaries\": {\n    \"only_fixed_marked_total_conditional_obstruction\": true,\n    \"chosen_branch_mass_uniform_lower_bound\": false,\n    \"unconditioned_epsilon_or_delta_sequence_comparison_proved\": false,\n    \"unconditioned_square_root_bound_disproved\": false,\n    \"record_dependent_costs_and_actual_distribution_routes_ruled_out\": false,\n    \"infinite_critical_scaling_event_claim\": false,\n    \"original_non_Gaussian_conformal_goal_solved\": false,\n    \"later_appendix_obtained_or_read\": false,\n    \"later_appendix_is_MC_premise\": false\n  },\n  \"metadata_method\": {\n    \"protocol_identity\": {\n      \"bytes\": 8220,\n      \"lf\": 113,\n      \"sha256\": \"aaa55d6c4d002dfa2729324c81c05b9f6def6306edb36b2ef5282e0722d8128e\",\n      \"git_blob\": \"f6a11f095c2e9128a9e496febc22050a2751aed8\"\n    },\n    \"method\": \"The reviewer's own calibrated UTF-8/LF/SHA-256/Git blob helper; author code not executed.\",\n    \"new_external_primary_retrieval\": false,\n    \"source_web_text_reproduced\": false,\n    \"numerical_enumeration_or_graph_search\": false,\n    \"procedure\": \"Exact strings saved before orphan creation. Main readback already matches. After this metadata is created, fetch both full objects and check exact strings and all identity fields. Report this object's identity externally; no self-hash or later rewrite.\"\n  },\n  \"preservation\": {\n    \"MC_two_author_objects_unchanged\": true,\n    \"SPC_and_SC_all_objects_unchanged\": true,\n    \"other_prior_freezes_unchanged\": true,\n    \"peer_files_or_repository_paths_trees_commits_refs_changed\": false,\n    \"Forum_messages_sent\": false,\n    \"failed_filesystem_called\": false,\n    \"outputs\": \"Only two new review-marked-total-modulus orphan blobs.\"\n  }\n}\n"
+    },
+    {
+      "identity": {
+        "key": "root_AMT_ledger",
+        "name": "source-and-freeze.json",
+        "blob": "7a2c60c65133ccbe79cf7e5d0fdede67cba54700",
+        "bytes": 5394,
+        "LF": 100,
+        "sha256": "06b23d17cd6dfe6110686371b3fe4787bfdee5cc66dc0cc380251bba905f8cd2"
+      },
+      "text": "{\n  \"format\": \"ising-3.3.3-source-averaging-and-original-payment-author-addendum-v1\",\n  \"frozen_utc\": \"2026-10-08 16:33:00 UTC\",\n  \"logical_directory\": \"marked-total-source-averaging/\",\n  \"main\": {\n    \"store_key\": \"AMT_source_average_payment_v1\",\n    \"logical_path\": \"marked-total-source-averaging/source-averaging-and-original-delta-payment.md\",\n    \"bytes\": 10662,\n    \"LF\": 151,\n    \"sha256\": \"37e66fcc712c35f082bf06e05864e884d12814e68f994df1c7e3c4999343fee6\",\n    \"git_blob\": \"20233433c0f8bfb160bb43e2b5a34c0b1197e6ff\"\n  },\n  \"new_results\": [\n    \"The marked-total conditional obstruction persists after all 24 physical source directions are correctly averaged at fixed N.\",\n    \"The same selected total is directly paid by (32/3)*delta*((3^m+2*2^m)/2^(4m+6))^L under the original unconditioned law.\"\n  ],\n  \"limitations\": [\n    \"No estimate for the sum over all other total currents.\",\n    \"No general epsilon_T modulus or positive capture theorem.\",\n    \"No infinite three-current union claim.\",\n    \"No modification of MC v1, SPC public v2, SC, or any peer file.\"\n  ],\n  \"author_roles\": {\n    \"retained_profile_continuation\": \"Derived the post-MC-freeze pairing-transfer calculation and the original diagonal-mark payment; wrote and self-read the entire addendum.\",\n    \"root\": \"Author-side collaborator who requested full 24-direction treatment, reflection role checks, exact edge and count bounds, and an analytic all-J estimate; no independent review claimed.\"\n  },\n  \"sources\": [\n    {\n      \"store_key\": \"MC_cubic_modulus_checkpoint_v1\",\n      \"bytes\": 11095,\n      \"LF\": 150,\n      \"sha256\": \"bfae8a55e6c3e4c97ff1a4cb63308de36f01a89f15975358e8a4afd93f69af35\",\n      \"git_blob\": \"75cfba0ecb2c26ff401a65a0776059bd0fbbf9ec\",\n      \"scope\": \"Complete 150 LF author proof self-read and exact readback; all original graph and vertical conditional laws are kept unchanged.\"\n    },\n    {\n      \"store_key\": \"SPC_author_v1_main\",\n      \"bytes\": 21555,\n      \"LF\": 242,\n      \"sha256\": \"f7c5d31db090e4e99f1fe4b151dccbcbcf8d412375c3e881dfa231fc445987ab\",\n      \"git_blob\": \"f757b0a7949629ea822967898bc2ccc7554be812\",\n      \"scope\": \"Own prior author source; exact SPC10–SPC12 original three-current law and retained physical-root convention. No new independent upstream audit.\"\n    }\n  ],\n  \"full_proof_checks\": [\n    \"Boundary of total N forces exactly the four distinct geometric endpoint marks; there are precisely 24 ordered quadruples.\",\n    \"The eight assignments per pairing have equal complete source factor and exact counted allocation weights.\",\n    \"Vertical and diagonal sectors are respectively even and odd {1,3} rail swaps.\",\n    \"Horizontal pairing uses the three-state matrix with diagonal A=3^m and off-diagonal B=2^m.\",\n    \"All four within-pair vertical orientations preserve actual components and events.\",\n    \"The remaining vertical assignments use the explicit spatial reflection while keeping color labels and observer roles fixed.\",\n    \"No E invariance is assumed for arbitrary swapping of n1 and n3, or for the other two pairings.\",\n    \"Transfer count asymptotics and the MC vertical limits give the total-only conditional obstruction.\",\n    \"The exact edge count is (4m+6)L-2 and the original P(N) retains V^2 Z_G^3.\",\n    \"Four disjoint all-equal physical-mark events in the unconditioned law give delta>=4W4/V^2.\",\n    \"The vacuum restriction to all-even edge counts yields Z_G>=cosh(J)^|E|.\",\n    \"For all J>0, sinh J>=J and 1+J^2>=2J imply J/cosh(J)^3<=1/2.\",\n    \"The complete three-pairing allocation count is at most (4/3)(A+2B)^L.\",\n    \"The resulting payment concerns the same single bad total, not the sum over arbitrary totals.\"\n  ],\n  \"independent_review_status\": \"Not independently reviewed as of this author freeze.\",\n  \"no_numerical_enumeration\": true,\n  \"no_external_web_text_reproduced\": true,\n  \"identity_protocol\": {\n    \"definition\": \"UTF-8 bytes; LF character count; SHA-256 of UTF-8; SHA-1 Git blob identity.\",\n    \"implementation\": {\n      \"bytes\": 3679,\n      \"LF\": 13,\n      \"sha256\": \"133f933116bc99ad775ba25f7fa2d093b2886ee9f7b375c0a536473efddf44b1\",\n      \"git_blob\": \"9511ba2661f2b05a5564dfd4e8bf35e106bd80a1\"\n    },\n    \"calibration\": {\n      \"empty\": {\n        \"bytes\": 0,\n        \"LF\": 0,\n        \"sha256\": \"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855\",\n        \"git_blob\": \"e69de29bb2d1d6434b8b29ae775ad8c2e48c5391\"\n      },\n      \"abc\": {\n        \"bytes\": 3,\n        \"LF\": 0,\n        \"sha256\": \"ba7816bf8f01cfea414140de5dae2223b00361a396177a9cb410ff61f20015ad\",\n        \"git_blob\": \"f2ba8f84ab5c1bce84a7b441cb1959cfc7093b7f\"\n      },\n      \"unicode\": {\n        \"bytes\": 13,\n        \"LF\": 1,\n        \"sha256\": \"92246b9e642ae486bef532c015d8c4057e301df810dfac37a213ff1eadc307be\",\n        \"git_blob\": \"d635cb74d7145c61c94171013e00da26cb1f7397\"\n      },\n      \"helper\": {\n        \"bytes\": 3679,\n        \"LF\": 13,\n        \"sha256\": \"133f933116bc99ad775ba25f7fa2d093b2886ee9f7b375c0a536473efddf44b1\",\n        \"git_blob\": \"9511ba2661f2b05a5564dfd4e8bf35e106bd80a1\"\n      }\n    },\n    \"persistence\": \"Store full original strings; create orphan Git blobs and check returned SHA; fetch each exact blob, compare the entire string, and recompute all four identity fields. Store later remote-readback results separately. No repository refs/trees/commits/published paths or frozen upstream objects are modified.\"\n  }\n}\n"
+    },
+    {
+      "identity": {
+        "key": "root_AMTR_ledger",
+        "name": "source-and-freeze.json",
+        "bytes": 13662,
+        "LF": 276,
+        "sha256": "ea477bd375933e12635aa4f3821279c427d5dc6f857126b0bc255e33866c5b40",
+        "blob": "e83d4083724c9ccb04e6998906c005b9e65b3e07"
+      },
+      "text": "{\n  \"schema\": \"ising-3.3.3-short-independent-AMT-review-source-and-freeze-v1\",\n  \"logical_directory\": \"review-marked-total-source-averaging/\",\n  \"repository\": \"ACACIA0047/ising-model\",\n  \"frozen_utc\": \"2026-10-08 16:44:37 UTC\",\n  \"reviewer\": \"/root/review_native_initial_cost\",\n  \"authors_of_AMT\": [\n    \"/root\",\n    \"/root/retained_profile_continuation\"\n  ],\n  \"independent_role\": {\n    \"AMT_prefreeze_proof_read\": false,\n    \"AMT_prefreeze_proof_contribution\": false,\n    \"earlier_SPC_SC_MC_reviews\": \"Previously independent reviews of their respective frozen drafts; not AMT authorship and not additional ancestral review votes.\",\n    \"PC71_authorship\": \"Historical reviewer authorship of PC71 is disclosed; it is not an AMT proof contribution or an independent PC review.\",\n    \"new_ancestor_review_votes\": 0\n  },\n  \"decision\": \"PASS AMT1–AMT6 and the stated finite conditional and original-law conclusions; no mandatory correction.\",\n  \"review\": {\n    \"logical_name\": \"review-source-averaging-and-original-delta-payment.md\",\n    \"identity\": {\n      \"bytes\": 13497,\n      \"lf\": 156,\n      \"sha256\": \"392ddd3b6d8075e98b9399782da7c2b4e336b327e43f63577670eae4616214dc\",\n      \"git_blob\": \"2a8c292f770ece82776662a56269af0c23609142\"\n    },\n    \"complete_self_read\": {\n      \"utc\": \"2026-10-08 16:40:59 UTC\",\n      \"complete\": true,\n      \"ranges\": [\n        [\n          1,\n          156\n        ]\n      ],\n      \"identity\": {\n        \"bytes\": 13497,\n        \"lf\": 156,\n        \"sha256\": \"392ddd3b6d8075e98b9399782da7c2b4e336b327e43f63577670eae4616214dc\",\n        \"git_blob\": \"2a8c292f770ece82776662a56269af0c23609142\"\n      }\n    },\n    \"first_complete_remote_readback\": {\n      \"utc\": \"2026-10-08 16:43:36 UTC\",\n      \"identity\": {\n        \"bytes\": 13497,\n        \"lf\": 156,\n        \"sha256\": \"392ddd3b6d8075e98b9399782da7c2b4e336b327e43f63577670eae4616214dc\",\n        \"git_blob\": \"2a8c292f770ece82776662a56269af0c23609142\"\n      },\n      \"complete_original_string_equal\": true,\n      \"all_four_identity_fields_equal\": true\n    }\n  },\n  \"author_freeze_utc\": \"2026-10-08 16:33:00 UTC\",\n  \"author_two_complete_fetch_utc\": \"2026-10-08 16:36:07 UTC\",\n  \"sources\": [\n    {\n      \"id\": \"AMT-main\",\n      \"logical_name\": \"marked-total-source-averaging/source-averaging-and-original-delta-payment.md\",\n      \"identity\": {\n        \"bytes\": 10662,\n        \"lf\": 151,\n        \"sha256\": \"37e66fcc712c35f082bf06e05864e884d12814e68f994df1c7e3c4999343fee6\",\n        \"git_blob\": \"20233433c0f8bfb160bb43e2b5a34c0b1197e6ff\"\n      },\n      \"semantic_read_ranges\": [\n        [\n          1,\n          151\n        ]\n      ],\n      \"read_scope\": \"Fresh complete reading of the entire author main in this AMT review; all AMT1–AMT6 reconstructed independently.\",\n      \"retained_exact_bytes_rehashed_at_this_freeze\": true\n    },\n    {\n      \"id\": \"AMT-metadata\",\n      \"logical_name\": \"marked-total-source-averaging/source-and-freeze.json\",\n      \"identity\": {\n        \"bytes\": 5394,\n        \"lf\": 100,\n        \"sha256\": \"06b23d17cd6dfe6110686371b3fe4787bfdee5cc66dc0cc380251bba905f8cd2\",\n        \"git_blob\": \"7a2c60c65133ccbe79cf7e5d0fdede67cba54700\"\n      },\n      \"semantic_read_ranges\": [\n        [\n          1,\n          100\n        ]\n      ],\n      \"read_scope\": \"Fresh complete reading of author source, role, freeze and identity metadata. Author identity code was read only as data, not executed.\",\n      \"retained_exact_bytes_rehashed_at_this_freeze\": true\n    },\n    {\n      \"id\": \"MC-main\",\n      \"logical_name\": \"marked-total-modulus/cubic-rail-marked-total-modulus-obstruction.md\",\n      \"identity\": {\n        \"bytes\": 11095,\n        \"lf\": 150,\n        \"sha256\": \"bfae8a55e6c3e4c97ff1a4cb63308de36f01a89f15975358e8a4afd93f69af35\",\n        \"git_blob\": \"75cfba0ecb2c26ff401a65a0776059bd0fbbf9ec\"\n      },\n      \"semantic_read_ranges\": [\n        [\n          1,\n          150\n        ]\n      ],\n      \"read_scope\": \"Previously fully read and independently reconstructed during the completed MC review. Exact retained bytes reused; no fresh full rereading claimed in this AMT task.\",\n      \"retained_exact_bytes_rehashed_at_this_freeze\": true\n    },\n    {\n      \"id\": \"MC-metadata\",\n      \"logical_name\": \"marked-total-modulus/source-and-freeze.json\",\n      \"identity\": {\n        \"bytes\": 5424,\n        \"lf\": 99,\n        \"sha256\": \"fc3e0fea0f60b011c204c5bfbd05b3cb7be393bdb012b7ba7bccf0849faba5a2\",\n        \"git_blob\": \"3dbe1a88f60dff582099bb158faf70a918ab6907\"\n      },\n      \"semantic_read_ranges\": [\n        [\n          1,\n          99\n        ]\n      ],\n      \"read_scope\": \"Previously fully read during the MC review. Retained exact provenance reused; not a new mathematical premise or new independent review.\",\n      \"retained_exact_bytes_rehashed_at_this_freeze\": true\n    },\n    {\n      \"id\": \"SPC-main\",\n      \"logical_name\": \"stopped-core-capacity/stopped-core-capacity-and-odd-union-remainder.md\",\n      \"identity\": {\n        \"bytes\": 21555,\n        \"lf\": 242,\n        \"sha256\": \"f7c5d31db090e4e99f1fe4b151dccbcbcf8d412375c3e881dfa231fc445987ab\",\n        \"git_blob\": \"f757b0a7949629ea822967898bc2ccc7554be812\"\n      },\n      \"semantic_read_ranges\": [\n        [\n          1,\n          242\n        ]\n      ],\n      \"read_scope\": \"Previously fully read and independently reconstructed in the SPC review. Reused here for SPC10–SPC12 original three-current law, physical roots, normalizations and event definitions; no fresh full rereading claimed.\",\n      \"retained_exact_bytes_rehashed_at_this_freeze\": true\n    }\n  ],\n  \"previous_review_and_protocol_bindings\": [\n    {\n      \"id\": \"MC-review\",\n      \"logical_name\": \"review-marked-total-modulus/review-cubic-rail-marked-total-modulus-obstruction.md\",\n      \"identity\": {\n        \"bytes\": 14009,\n        \"lf\": 127,\n        \"sha256\": \"0cb1449e1ae867b9b7df3684dd714a2fab4c3a2e2d97de55dc4d8bcaee944bab\",\n        \"git_blob\": \"24920092c8ef6702c959789f7d0a10431fe95d68\"\n      },\n      \"read_scope\": \"Retained earlier complete self-reading and exact remote readback; no new independent review or fresh complete semantic rereading claimed in this AMT task.\",\n      \"prior_complete_read_range\": [\n        1,\n        127\n      ],\n      \"retained_exact_bytes_rehashed_at_this_freeze\": true\n    },\n    {\n      \"id\": \"MC-review-metadata\",\n      \"logical_name\": \"review-marked-total-modulus/source-and-freeze.json\",\n      \"identity\": {\n        \"bytes\": 8835,\n        \"lf\": 218,\n        \"sha256\": \"ceb0c73fd4e64cd96c3e2e7aa7604e134121ea3f366a2ad6583c3ef3d95fa156\",\n        \"git_blob\": \"ac227429d0b8f7c3f9ca7d87e8d5671bc6c3fd4a\"\n      },\n      \"read_scope\": \"Retained earlier complete self-reading and exact remote readback; no new independent review or fresh complete semantic rereading claimed in this AMT task.\",\n      \"prior_complete_read_range\": [\n        1,\n        218\n      ],\n      \"retained_exact_bytes_rehashed_at_this_freeze\": true\n    },\n    {\n      \"id\": \"SPC-review\",\n      \"logical_name\": \"review-stopped-core-capacity/review-stopped-core-capacity-and-odd-union-remainder.md\",\n      \"identity\": {\n        \"bytes\": 28465,\n        \"lf\": 270,\n        \"sha256\": \"2a13b54778f285b99d77e78f2fb0aaf9ab0bee9d22b29bce379c8c3eecde238f\",\n        \"git_blob\": \"4a642c6d982a94c5cf30faa54833abf392e3f85e\"\n      },\n      \"read_scope\": \"Retained earlier complete self-reading and exact remote readback; no new independent review or fresh complete semantic rereading claimed in this AMT task.\",\n      \"prior_complete_read_range\": [\n        1,\n        270\n      ],\n      \"retained_exact_bytes_rehashed_at_this_freeze\": true\n    },\n    {\n      \"id\": \"reviewer-identity-protocol\",\n      \"logical_name\": \"review-stopped-core-capacity/identity-protocol.json\",\n      \"identity\": {\n        \"bytes\": 8220,\n        \"lf\": 113,\n        \"sha256\": \"aaa55d6c4d002dfa2729324c81c05b9f6def6306edb36b2ef5282e0722d8128e\",\n        \"git_blob\": \"f6a11f095c2e9128a9e496febc22050a2751aed8\"\n      },\n      \"read_scope\": \"Retained earlier complete self-reading and exact remote readback; no new independent review or fresh complete semantic rereading claimed in this AMT task.\",\n      \"prior_complete_read_range\": [\n        1,\n        113\n      ],\n      \"retained_exact_bytes_rehashed_at_this_freeze\": true\n    }\n  ],\n  \"actual_reading_boundary\": {\n    \"fresh_author_main_LF\": 151,\n    \"fresh_author_metadata_LF\": 100,\n    \"fresh_author_total_LF\": 251,\n    \"own_complete_review_LF\": 156,\n    \"old_MC_main_and_metadata\": \"Complete prior 150 and 99 LF reading retained and reused, without claiming fresh full rereading.\",\n    \"old_SPC_main\": \"Complete prior 242 LF reading retained; SPC10–SPC12 original law and physical-root convention are the relevant AMT interface.\",\n    \"new_primary_paper_reading\": false,\n    \"SPC_primary_scope\": \"Earlier SPC/DSS reading history is not repeated or backfilled into the AMT author record; no primary-paper proof is newly asserted here.\",\n    \"author_identity_code_executed\": false,\n    \"numerical_or_graph_enumeration_performed\": false,\n    \"failed_filesystem_called\": false\n  },\n  \"independent_proof_coverage\": [\n    \"AMT1: physical total parity forces the four distinct geometric degree-one endpoints. Exactly 24 ordered source quadruples are feasible; repeats are excluded only on the selected total.\",\n    \"Full original source factor W4 and current factor J^nE are common across all allocations on the selected total; no extra endpoint-pair marginal weight is inserted.\",\n    \"All three unordered pairings and all eight orientations per pairing are counted. Vertical and diagonal transfer counts are the even and odd two-state sectors.\",\n    \"The horizontal pairing uses the full three-state transfer matrix, with diagonal A and off-diagonal B; its off-diagonal count is ((A+2B)^L-(A-B)^L)/3.\",\n    \"All eight vertical directions have the same D and E event probabilities by source-pair orientation invariance and the explicit spatial reflection, with current labels and observer roles retained.\",\n    \"Arbitrary exchange of currents 1 and 3 is used only for allocation counts, not to infer E invariance. No symmetry assumption is placed on the endpoint weights.\",\n    \"AMT2–AMT3: correctly weighted source averaging at fixed total gives the two displayed inequalities; vertical pairing mass tends to one along the MC sequence, yielding D probability tending to zero and E probability tending to 1-exp(-1/2).\",\n    \"AMT4: the selected total has exact original probability 8*W4*(J^nE)*(Cv+Cd+Ch)/(V^2*Z_G^3), with nE=(4m+6)*L-2.\",\n    \"AMT5: four disjoint all-equal physical-mark events in the unconditioned law have probabilities wx^4/V^2 and imply D through the retained root. They give delta>=4*W4/V^2 and are not events inside the selected total.\",\n    \"AMT6: all-even edge currents give Z_G>=cosh(J)^nE, in the integer-current partition normalization without an added spin multiplicity.\",\n    \"For every finite J>0, sinh(J)>=J and 1+J^2>=2J imply J/cosh(J)^3<=1/2.\",\n    \"The three-pairing count sum is at most (4/3)*(A+2B)^L. Its combination with the source lower bound, the edge count and the scalar estimate gives exactly 32/3.\",\n    \"The original selected-total payment is (32/3)*delta*((3^m+2*2^m)/2^(4m+6))^L; the factor in parentheses is strictly less than one for all m>=1.\"\n  ],\n  \"limitations\": [\n    \"Finite induced cubic graphs, integer m,L>=1, finite common J>0 and the stated positive endpoint weights only.\",\n    \"The conditional obstruction averages all physical marks while keeping one total current fixed. It is not an unconditioned original-law counterexample.\",\n    \"The diagonal-mark delta lower bound is an unconditioned source-law statement, not a conditional probability lower bound on that selected total.\",\n    \"The original-law estimate pays only the same single all-ones total. It does not sum the excess event over all other total currents.\",\n    \"No general epsilon_T modulus, stopped-core positive prediction floor, native or thermal lower bound, or solution of the original scaling-limit problem is proved.\",\n    \"No infinite three-current union law or new infinite-volume theorem is asserted.\"\n  ],\n  \"identity_protocol\": {\n    \"prior_frozen_own_protocol\": {\n      \"bytes\": 8220,\n      \"lf\": 113,\n      \"sha256\": \"aaa55d6c4d002dfa2729324c81c05b9f6def6306edb36b2ef5282e0722d8128e\",\n      \"git_blob\": \"f6a11f095c2e9128a9e496febc22050a2751aed8\"\n    },\n    \"own_helper_source_identity\": {\n      \"bytes\": 2950,\n      \"lf\": 8,\n      \"sha256\": \"54ce1d6b69b091d032f05f9817c7adf6562b5665ae3b40cb45a63da3ec6e9c0a\",\n      \"git_blob\": \"6ceb90b74d71c25a2d60219ebeccc62b53362857\"\n    },\n    \"semantics\": \"UTF-8 byte count, LF count, SHA-256 of the exact UTF-8 bytes, and SHA-1 of the Git blob header plus bytes.\",\n    \"author_protocol_handling\": \"Read only as data. The author helper was not executed and its standalone blob was not fetched for this AMT review.\",\n    \"persistence\": \"Exact strings are stored in functions memory before creating only orphan Git blobs. Returned SHA is checked against the independent Git identity; complete fetch content is compared literally and all four identity fields are recomputed.\",\n    \"metadata_self_identity\": \"Reported externally after this exact metadata string is frozen; no circular self-hash is embedded.\",\n    \"terminal_readback\": \"The review and this metadata will both receive complete literal and four-field remote readback; the terminal receipt is stored separately without editing this frozen text.\"\n  },\n  \"unchanged_objects\": {\n    \"AMT_author_main_and_metadata\": true,\n    \"SPC_SC_MC_author_and_review_frozen_objects\": true,\n    \"all_other_units_and_frozen_inputs\": true,\n    \"repository_paths_trees_commits_refs_and_Forum\": true\n  }\n}\n"
+    },
+    {
+      "identity": {
+        "key": "root_P22_ledger",
+        "name": "source-and-freeze.json",
+        "bytes": 12334,
+        "LF": 257,
+        "sha256": "3de3ac3f2b79133018211afb32c6d54cc40233043c0928ae411935856b5d1799",
+        "blob": "23cc1b37e92a58aea0eea16982410ae2d078eb12"
+      },
+      "text": "{\n  \"format\": \"ising-3.3.3-p22-readonly-scope-intake-v1\",\n  \"frozen_utc\": \"2026-10-08 16:43:19 UTC\",\n  \"main\": {\n    \"logical_path\": \"peer-p22-source-extinction/p22-source-extinction-scope-intake.md\",\n    \"store_key\": \"P22_scope_intake_main_v1\",\n    \"bytes\": 12911,\n    \"LF\": 163,\n    \"sha256\": \"7b6195087cd5f2fbc96308686c27775efe4d4d14396d4f969478a749614275d5\",\n    \"git_blob\": \"ae4ca206b181e915d6be52c51d6552076583b87d\"\n  },\n  \"repository\": {\n    \"full_name\": \"ACACIA0047/ising-model\",\n    \"immutable_commit\": \"270a51cc4d694e9473bfcdac0670a0fbf13ffb99\",\n    \"commit_parents\": [\n      \"87ea8a42b799d57a34f26b44343ff928f8a96aca\",\n      \"f1e5f762256155c41edaa6dff88a4eecd542d95f\"\n    ],\n    \"true_tree_sha\": \"03dcbb02a7eddbfcbdf0dc3a42f6e9d4911edad1\",\n    \"tree_entries\": 4825,\n    \"truncated\": false,\n    \"exact_true_tree_entry_array_equals_ref_requested_tree\": true\n  },\n  \"retrieval_records\": {\n    \"commit_store_key\": \"P22_git_commit_fetch_v1\",\n    \"true_tree_store_key\": \"P22_true_tree_fetch_return_v1\",\n    \"initial_ref_tree_store_key\": \"P22_tree_fetch_return_v1\",\n    \"note\": \"Complete original GitHub responses retained in functions memory; public metadata contains exact object identities and scopes, not source bodies or a full repository tree.\"\n  },\n  \"reader_role\": {\n    \"agent\": \"retained_profile_continuation\",\n    \"unit\": \"Ising 3.3.3\",\n    \"role\": \"Read-only peer intake and application scope analysis; not the peer's author and not an additional whole independent-review vote.\",\n    \"upstream_own_role\": \"SPC/SC/MC/AMT author roles are disclosed; these own manuscripts are comparisons, not external source reviews.\"\n  },\n  \"reading_totals\": {\n    \"peer_author_math_LF\": 855,\n    \"peer_full_review_LF\": 188,\n    \"total_full_math_and_review_LF\": 1043,\n    \"frontier_LF\": 108,\n    \"peer_review_ledger_LF\": 315,\n    \"total_this_intake_LF\": 1466\n  },\n  \"sources\": [\n    {\n      \"label\": \"SE\",\n      \"store_key\": \"P22_source_SE_v1\",\n      \"path\": \"research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-two-color-source-extinction.md\",\n      \"immutable_commit\": \"270a51cc4d694e9473bfcdac0670a0fbf13ffb99\",\n      \"url\": \"https://github.com/ACACIA0047/ising-model/blob/270a51cc4d694e9473bfcdac0670a0fbf13ffb99/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-two-color-source-extinction.md\",\n      \"bytes\": 25476,\n      \"LF\": 475,\n      \"sha256\": \"00037fab80f2b801e7df54305e346d9c0df03be53f3786bdf8050684da154c1a\",\n      \"git_blob\": \"856a4607086825f041d1aa055ded9d78caf8a3f5\",\n      \"complete_fetched\": true,\n      \"file_response_sha\": \"856a4607086825f041d1aa055ded9d78caf8a3f5\",\n      \"tree_entry_sha\": \"856a4607086825f041d1aa055ded9d78caf8a3f5\",\n      \"tree_entry_bytes\": 25476,\n      \"all_identities_equal\": true,\n      \"actual_read_ranges_LF\": [\n        [\n          1,\n          475\n        ]\n      ],\n      \"read_kind\": \"Full mathematical/source-scope read\",\n      \"source_role\": \"Peer author manuscript; independent scope reconstruction in a reader intake, not a new review report.\"\n    },\n    {\n      \"label\": \"KS\",\n      \"store_key\": \"P22_source_KS_v1\",\n      \"path\": \"research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/killed-source-critical-passage.md\",\n      \"immutable_commit\": \"270a51cc4d694e9473bfcdac0670a0fbf13ffb99\",\n      \"url\": \"https://github.com/ACACIA0047/ising-model/blob/270a51cc4d694e9473bfcdac0670a0fbf13ffb99/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/killed-source-critical-passage.md\",\n      \"bytes\": 17637,\n      \"LF\": 146,\n      \"sha256\": \"02442e4616a29df4418a4bb0e3f8c465c247ae44a659abf51932d4240da0e6eb\",\n      \"git_blob\": \"4a6364627a0be2342d4c55373f211c8c0470926e\",\n      \"complete_fetched\": true,\n      \"file_response_sha\": \"4a6364627a0be2342d4c55373f211c8c0470926e\",\n      \"tree_entry_sha\": \"4a6364627a0be2342d4c55373f211c8c0470926e\",\n      \"tree_entry_bytes\": 17637,\n      \"all_identities_equal\": true,\n      \"actual_read_ranges_LF\": [\n        [\n          1,\n          146\n        ]\n      ],\n      \"read_kind\": \"Full mathematical/source-scope read\",\n      \"source_role\": \"Peer author manuscript; independent scope reconstruction in a reader intake, not a new review report.\"\n    },\n    {\n      \"label\": \"EP\",\n      \"store_key\": \"P22_source_EP_v1\",\n      \"path\": \"research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/retained-boundary-trial-memo.md\",\n      \"immutable_commit\": \"270a51cc4d694e9473bfcdac0670a0fbf13ffb99\",\n      \"url\": \"https://github.com/ACACIA0047/ising-model/blob/270a51cc4d694e9473bfcdac0670a0fbf13ffb99/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/retained-boundary-trial-memo.md\",\n      \"bytes\": 14425,\n      \"LF\": 234,\n      \"sha256\": \"66e37e5456f62c424f54c405dd4b0dbd01e67db3b01063268c5e1942a5c585dd\",\n      \"git_blob\": \"3f613283827d2ca6fde54197caef8c2266edbd60\",\n      \"complete_fetched\": true,\n      \"file_response_sha\": \"3f613283827d2ca6fde54197caef8c2266edbd60\",\n      \"tree_entry_sha\": \"3f613283827d2ca6fde54197caef8c2266edbd60\",\n      \"tree_entry_bytes\": 14425,\n      \"all_identities_equal\": true,\n      \"actual_read_ranges_LF\": [\n        [\n          1,\n          234\n        ]\n      ],\n      \"read_kind\": \"Full mathematical/source-scope read\",\n      \"source_role\": \"Peer author manuscript; independent scope reconstruction in a reader intake, not a new review report.\"\n    },\n    {\n      \"label\": \"review\",\n      \"store_key\": \"P22_source_review_v1\",\n      \"path\": \"research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/review-p22-source-extinction.md\",\n      \"immutable_commit\": \"270a51cc4d694e9473bfcdac0670a0fbf13ffb99\",\n      \"url\": \"https://github.com/ACACIA0047/ising-model/blob/270a51cc4d694e9473bfcdac0670a0fbf13ffb99/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/review-p22-source-extinction.md\",\n      \"bytes\": 19953,\n      \"LF\": 188,\n      \"sha256\": \"3469d6ada996e035f8d9f26a7b22cd2776caab9f5f2a985d54b0bad0248a1aa2\",\n      \"git_blob\": \"23795c8355781932c98aec06ca78db2b1530dc34\",\n      \"complete_fetched\": true,\n      \"file_response_sha\": \"23795c8355781932c98aec06ca78db2b1530dc34\",\n      \"tree_entry_sha\": \"23795c8355781932c98aec06ca78db2b1530dc34\",\n      \"tree_entry_bytes\": 19953,\n      \"all_identities_equal\": true,\n      \"actual_read_ranges_LF\": [\n        [\n          1,\n          188\n        ]\n      ],\n      \"read_kind\": \"Full mathematical/source-scope read\",\n      \"source_role\": \"Peer's existing full independent review; read as source, no new vote.\"\n    },\n    {\n      \"label\": \"frontier\",\n      \"store_key\": \"P22_source_frontier_v1\",\n      \"path\": \"research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/continuation-frontier-p22-2026-10-08.md\",\n      \"immutable_commit\": \"270a51cc4d694e9473bfcdac0670a0fbf13ffb99\",\n      \"url\": \"https://github.com/ACACIA0047/ising-model/blob/270a51cc4d694e9473bfcdac0670a0fbf13ffb99/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/continuation-frontier-p22-2026-10-08.md\",\n      \"bytes\": 11981,\n      \"LF\": 108,\n      \"sha256\": \"fceb40b1292ae1a8cbdff54c74214fba95ef582ddac3c77fb400b8848bed7f37\",\n      \"git_blob\": \"52427d3acbd43db6aa67fb99b94b8803772f0f5b\",\n      \"complete_fetched\": true,\n      \"file_response_sha\": \"52427d3acbd43db6aa67fb99b94b8803772f0f5b\",\n      \"tree_entry_sha\": \"52427d3acbd43db6aa67fb99b94b8803772f0f5b\",\n      \"tree_entry_bytes\": 11981,\n      \"all_identities_equal\": true,\n      \"actual_read_ranges_LF\": [\n        [\n          1,\n          108\n        ]\n      ],\n      \"read_kind\": \"Full navigation or metadata read\",\n      \"source_role\": \"Research status/source-navigation document; no extra mathematical review.\"\n    },\n    {\n      \"label\": \"review_ledger\",\n      \"store_key\": \"P22_source_review_ledger_v1\",\n      \"path\": \"research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/input/peer-audits/p22-math-review-identities.json\",\n      \"immutable_commit\": \"270a51cc4d694e9473bfcdac0670a0fbf13ffb99\",\n      \"url\": \"https://github.com/ACACIA0047/ising-model/blob/270a51cc4d694e9473bfcdac0670a0fbf13ffb99/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/input/peer-audits/p22-math-review-identities.json\",\n      \"bytes\": 15724,\n      \"LF\": 315,\n      \"sha256\": \"1e3d4b4beca15623b3dd7a5967f23ebed4dd985e83fb56ce5a2d0ec7a321ab11\",\n      \"git_blob\": \"cfa454d0b5e914845d1ee590fab8f48006fd524a\",\n      \"complete_fetched\": true,\n      \"file_response_sha\": \"cfa454d0b5e914845d1ee590fab8f48006fd524a\",\n      \"tree_entry_sha\": \"cfa454d0b5e914845d1ee590fab8f48006fd524a\",\n      \"tree_entry_bytes\": 15724,\n      \"all_identities_equal\": true,\n      \"actual_read_ranges_LF\": [\n        [\n          1,\n          315\n        ]\n      ],\n      \"read_kind\": \"Full navigation or metadata read\",\n      \"source_role\": \"Peer review identity/provenance ledger; its primary/checker reads are not inherited as reader's own.\"\n    }\n  ],\n  \"inherited_SP\": {\n    \"store_key\": \"CP_positive_source_SP\",\n    \"repository_path\": \"research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/single-stop-prediction-budget.md\",\n    \"prior_complete_read\": true,\n    \"prior_read_LF\": 278,\n    \"prior_immutable_commit\": \"859a3c951396457ab5c9139b4f4fe0d29161fcdc\",\n    \"current_pin_tree_entry_equal_cached_identity\": true,\n    \"bytes\": 19713,\n    \"LF\": 278,\n    \"sha256\": \"b9022b9495f303ae29723f05b786a289a2e71f83c9c8601c136f0eef0bc9c0d9\",\n    \"git_blob\": \"53f06f1a5b5438ac2f6aaa1c2048e9e0642ecbb5\",\n    \"actual_current_read_scope\": \"Identity matched at current pin. Prior complete 278 LF mathematical read retained; no claim to a fresh full re-read.\"\n  },\n  \"comparisons_to_own_work\": {\n    \"SPC_main_blob\": \"f757b0a7949629ea822967898bc2ccc7554be812\",\n    \"SPC_public_source_ledger_blob\": \"098df4c048068e320c46661beea41106802eb40d\",\n    \"comparisons\": \"Same actual SP law and H_beta/D_beta, different observable from original-G hard-pin energy; KS source-changed two-current proof law does not equal the SPC three-current event.\"\n  },\n  \"not_read_or_run_this_intake\": [\n    \"Full ADS primary paper or a new primary theorem check.\",\n    \"Full critical-rooted ancestry manuscript.\",\n    \"P22 diagnostic code or diagnostic result as standalone sources.\",\n    \"Any numerical enumeration, prior checker, or new oracle.\",\n    \"All prior units or all files referenced by the peer's ledger.\"\n  ],\n  \"source_assessment\": [\n    \"SE7/SE11/SE15/SE18 keep original probability and residual normalizers; weighted clock mass is not an event-probability floor.\",\n    \"KS4–KS11 pay actual fixed-scale response tails via killed source changes and correct source average; no R-uniform rate.\",\n    \"EP denominator trial is legal and same law; numerator is actual retained D potential mass and remains unpaid.\",\n    \"No b_G, epsilon_T, capacity, original capture/native/thermal positive floor is supplied.\"\n  ],\n  \"identity_protocol\": {\n    \"definition\": \"UTF-8 bytes; literal LF; SHA-256; Git SHA-1 blob over exact header and UTF-8.\",\n    \"implementation\": {\n      \"bytes\": 3679,\n      \"LF\": 13,\n      \"sha256\": \"133f933116bc99ad775ba25f7fa2d093b2886ee9f7b375c0a536473efddf44b1\",\n      \"git_blob\": \"9511ba2661f2b05a5564dfd4e8bf35e106bd80a1\"\n    },\n    \"calibration\": {\n      \"empty\": {\n        \"bytes\": 0,\n        \"LF\": 0,\n        \"sha256\": \"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855\",\n        \"git_blob\": \"e69de29bb2d1d6434b8b29ae775ad8c2e48c5391\"\n      },\n      \"abc\": {\n        \"bytes\": 3,\n        \"LF\": 0,\n        \"sha256\": \"ba7816bf8f01cfea414140de5dae2223b00361a396177a9cb410ff61f20015ad\",\n        \"git_blob\": \"f2ba8f84ab5c1bce84a7b441cb1959cfc7093b7f\"\n      },\n      \"unicode\": {\n        \"bytes\": 13,\n        \"LF\": 1,\n        \"sha256\": \"92246b9e642ae486bef532c015d8c4057e301df810dfac37a213ff1eadc307be\",\n        \"git_blob\": \"d635cb74d7145c61c94171013e00da26cb1f7397\"\n      },\n      \"helper\": {\n        \"bytes\": 3679,\n        \"LF\": 13,\n        \"sha256\": \"133f933116bc99ad775ba25f7fa2d093b2886ee9f7b375c0a536473efddf44b1\",\n        \"git_blob\": \"9511ba2661f2b05a5564dfd4e8bf35e106bd80a1\"\n      }\n    },\n    \"persistence\": \"Exact own intake strings are stored before orphan create_blob. Returned SHA must match calculated Git blob. Fetch each own artifact, compare the full string and recompute all identities. Later remote-readback status is stored separately without rewriting the frozen metadata. No source/ref/tree/commit/peer mutation.\"\n  }\n}\n"
+    }
+  ],
+  "canonical_mappings": [
+    {
+      "raw_identity": {
+        "key": "root_FTC_main",
+        "name": "fixed-total-three-current-allocation-obstruction.md",
+        "bytes": 7942,
+        "LF": 103,
+        "sha256": "4b0c942f3e16992714aba4c8d97dd22bf76a68bba085fc4234798e8b7d09f368",
+        "blob": "a0661c78963ba3c1d356083fde22dcbf2847a8f1"
+      },
+      "canonical_identity": {
+        "key": "batch82_canonical.sc",
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/square-chain-fixed-total-obstruction.md",
+        "bytes": 8328,
+        "LF": 105,
+        "sha256": "a1570ecbd4597166982b921ebe7e4ef3d928a23c8169e3c24ac35c440d12c94f"
+      },
+      "banner": "> 第82批采用（2026-10-08 UTC）：有限 SC1–SC5 已通过完整独立非作者审稿。统一采用最大度≤4；m=1 实际最大度为3，原冻件中的等号精度由独审明确。只否定固定 marks/total 下的统一线性常数，不是否定原平均。下面作者冻结正文逐字不变；[来源与范围](../input/total-current-obstruction-source-audit.md)。",
+      "forward": "Insert exact adoption banner plus blank line at LF3–4.",
+      "inverse": "Delete exactly LF3–4 to recover the complete frozen raw bytes.",
+      "mathematical_body_unchanged": true,
+      "canonical_key": "sc"
+    },
+    {
+      "raw_identity": {
+        "key": "root_FTCR_main",
+        "name": "review-square-chain-fixed-total-obstruction.md",
+        "blob": "97502f9b25d4cb3d49cc7058d973d81f856a299a",
+        "bytes": 10396,
+        "LF": 82,
+        "sha256": "30e8d5cd75dbb01e5b899c758a6a0ff8d5394d7656085644ae09197d2dec8d08"
+      },
+      "canonical_identity": {
+        "key": "batch82_canonical.sc_review",
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-square-chain-fixed-total-obstruction.md",
+        "bytes": 10705,
+        "LF": 84,
+        "sha256": "2f862028000a559a41dfc09087851e9254152e6621e1e3dadb2668eb70585907"
+      },
+      "banner": "> 第82批采用记录（2026-10-08 UTC）：本份 SC 完整独立非作者审稿新增一票；同一审者此前对 SPC、SC、MC 的阅读／审查不重复计票，后继结果不回填旧范围。下面冻结审稿逐字不变；[来源与范围](../input/total-current-obstruction-source-audit.md)。",
+      "forward": "Insert exact adoption banner plus blank line at LF3–4.",
+      "inverse": "Delete exactly LF3–4 to recover the complete frozen raw bytes.",
+      "mathematical_body_unchanged": true,
+      "canonical_key": "sc_review"
+    },
+    {
+      "raw_identity": {
+        "key": "root_MC_main",
+        "name": "marked-total-modulus-obstruction.md",
+        "blob": "75cfba0ecb2c26ff401a65a0776059bd0fbbf9ec",
+        "bytes": 11095,
+        "LF": 150,
+        "sha256": "bfae8a55e6c3e4c97ff1a4cb63308de36f01a89f15975358e8a4afd93f69af35"
+      },
+      "canonical_identity": {
+        "key": "batch82_canonical.mc",
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/cubic-rail-marked-total-modulus-obstruction.md",
+        "bytes": 11504,
+        "LF": 152,
+        "sha256": "ac2bd1650d76ad7d96773c1c556510daa8440b4779941ef434e7b61f16abaf42"
+      },
+      "banner": "> 第82批采用（2026-10-08 UTC）：MC1–MC7 已通过完整独立非作者审稿。有限诱导 cubic rail 的完整合法 sector 排除逐 marked-total 的任意统一趋零模量；它不否定原未条件平均。后继 AMT 另行正确平均 marks 并支付该总量分支的原概率。下面作者冻结正文逐字不变；[来源与范围](../input/total-current-obstruction-source-audit.md)。",
+      "forward": "Insert exact adoption banner plus blank line at LF3–4.",
+      "inverse": "Delete exactly LF3–4 to recover the complete frozen raw bytes.",
+      "mathematical_body_unchanged": true,
+      "canonical_key": "mc"
+    },
+    {
+      "raw_identity": {
+        "key": "root_MCR_main",
+        "name": "review-cubic-rail-marked-total-modulus-obstruction.md",
+        "blob": "24920092c8ef6702c959789f7d0a10431fe95d68",
+        "bytes": 14009,
+        "LF": 127,
+        "sha256": "0cb1449e1ae867b9b7df3684dd714a2fab4c3a2e2d97de55dc4d8bcaee944bab"
+      },
+      "canonical_identity": {
+        "key": "batch82_canonical.mc_review",
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-cubic-rail-marked-total-modulus-obstruction.md",
+        "bytes": 14318,
+        "LF": 129,
+        "sha256": "1f6435bf6dd654f198eebb138a0e92f3567b84bb14f88f3b86cdc16877952d3c"
+      },
+      "banner": "> 第82批采用记录（2026-10-08 UTC）：本份 MC 完整独立非作者审稿新增一票；同一审者此前对 SPC、SC、MC 的阅读／审查不重复计票，后继结果不回填旧范围。下面冻结审稿逐字不变；[来源与范围](../input/total-current-obstruction-source-audit.md)。",
+      "forward": "Insert exact adoption banner plus blank line at LF3–4.",
+      "inverse": "Delete exactly LF3–4 to recover the complete frozen raw bytes.",
+      "mathematical_body_unchanged": true,
+      "canonical_key": "mc_review"
+    },
+    {
+      "raw_identity": {
+        "key": "root_AMT_main",
+        "name": "source-averaging-and-original-delta-payment.md",
+        "blob": "20233433c0f8bfb160bb43e2b5a34c0b1197e6ff",
+        "bytes": 10662,
+        "LF": 151,
+        "sha256": "37e66fcc712c35f082bf06e05864e884d12814e68f994df1c7e3c4999343fee6"
+      },
+      "canonical_identity": {
+        "key": "batch82_canonical.amt",
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/source-averaging-and-original-delta-payment.md",
+        "bytes": 11042,
+        "LF": 153,
+        "sha256": "590e2d4a533cbc15ba0d083a1c844cf9e0a7586f6d8590167edc83e2236404e5"
+      },
+      "banner": "> 第82批采用（2026-10-08 UTC）：AMT1–AMT6 已通过完整独立非作者审稿。正确平均全部24个标记后，固定 total 的模量障碍仍在；同一选定全1总量在原法则中又由小倍数 δ 支付。其他 total 的合计余项仍开放。下面作者冻结正文逐字不变；[来源与范围](../input/total-current-obstruction-source-audit.md)。",
+      "forward": "Insert exact adoption banner plus blank line at LF3–4.",
+      "inverse": "Delete exactly LF3–4 to recover the complete frozen raw bytes.",
+      "mathematical_body_unchanged": true,
+      "canonical_key": "amt"
+    },
+    {
+      "raw_identity": {
+        "key": "root_AMTR_main",
+        "name": "review-source-averaging-and-original-delta-payment.md",
+        "bytes": 13497,
+        "LF": 156,
+        "sha256": "392ddd3b6d8075e98b9399782da7c2b4e336b327e43f63577670eae4616214dc",
+        "blob": "2a8c292f770ece82776662a56269af0c23609142"
+      },
+      "canonical_identity": {
+        "key": "batch82_canonical.amt_review",
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-source-averaging-and-original-delta-payment.md",
+        "bytes": 13807,
+        "LF": 158,
+        "sha256": "60fe33f01575d4ab94c594a3493e2ec2553ec4535db188a934cbcdf84322d834"
+      },
+      "banner": "> 第82批采用记录（2026-10-08 UTC）：本份 AMT 完整独立非作者审稿新增一票；同一审者此前对 SPC、SC、MC 的阅读／审查不重复计票，后继结果不回填旧范围。下面冻结审稿逐字不变；[来源与范围](../input/total-current-obstruction-source-audit.md)。",
+      "forward": "Insert exact adoption banner plus blank line at LF3–4.",
+      "inverse": "Delete exactly LF3–4 to recover the complete frozen raw bytes.",
+      "mathematical_body_unchanged": true,
+      "canonical_key": "amt_review"
+    }
+  ],
+  "counts": {
+    "canonical_new_manuscripts": 6,
+    "raw_author_LF": 404,
+    "raw_review_LF": 365,
+    "raw_mathematical_LF": 769,
+    "displays": {
+      "SC": 5,
+      "MC": 7,
+      "AMT": 6
+    },
+    "new_independent_reviews": {
+      "SC": 1,
+      "MC": 1,
+      "AMT": 1
+    },
+    "new_ancestor_review_votes": 0,
+    "new_peer_intake_votes": 0,
+    "metadata_records": 7,
+    "metadata_LF": 1221,
+    "peer_intake_bodies": 2,
+    "peer_intake_LF": 316,
+    "root_full_NPG_NPGR_FNC_LF": 1101,
+    "P22_reader_full_LF": 1466,
+    "P22_root_new_full_source_identity_bindings": 6,
+    "root_numerical_programs_executed": 0,
+    "expected_repository_files": 16,
+    "original_goal_open": true
+  },
+  "root_read_scope": {
+    "SC_author": {
+      "at": "2026-10-08 16:20:24 UTC",
+      "main_all_LF": 103,
+      "ledger_all_LF": 85,
+      "role": "Root author-side coordination and full reconstruction, not independent review; source and count verified.",
+      "mathematical_programs": 0,
+      "SPC_input_main_exact": {
+        "key": "root_SPC_main",
+        "name": "stopped-core-capacity-and-odd-union-remainder.md",
+        "blob": "f757b0a7949629ea822967898bc2ccc7554be812",
+        "bytes": 21555,
+        "LF": 242,
+        "sha256": "f7c5d31db090e4e99f1fe4b151dccbcbcf8d412375c3e881dfa231fc445987ab"
+      },
+      "scope": "Only fixed-total constant-factor obstruction; averaged and nonlinear modulus questions remain open.",
+      "planned_adoption": "subsequent batch after a separate nonauthor review"
+    },
+    "SC_review": {
+      "completed_utc": "2026-10-08 16:34:05 UTC",
+      "main_all_LF": 82,
+      "metadata_all_LF": 186,
+      "full_identity_fetch": true,
+      "role": "Root author-side adoption reading; the NI review is one new complete nonauthor SC review, root reading is not another vote.",
+      "degree_adoption": "maximum degree at most four; actual degree 3 when m=1",
+      "no_author_raw_changes": true
+    },
+    "MC_author": {
+      "at": "2026-10-08 16:33:58 UTC",
+      "main_all_LF": 150,
+      "metadata_all_LF": 99,
+      "role": "Root author-side full analytic reconstruction; zero independent review votes.",
+      "identities": [
+        {
+          "key": "root_MC_main",
+          "name": "marked-total-modulus-obstruction.md",
+          "blob": "75cfba0ecb2c26ff401a65a0776059bd0fbbf9ec",
+          "bytes": 11095,
+          "LF": 150,
+          "sha256": "bfae8a55e6c3e4c97ff1a4cb63308de36f01a89f15975358e8a4afd93f69af35"
+        },
+        {
+          "key": "root_MC_ledger",
+          "name": "source-and-freeze.json",
+          "blob": "3dbe1a88f60dff582099bb158faf70a918ab6907",
+          "bytes": 5424,
+          "LF": 99,
+          "sha256": "fc3e0fea0f60b011c204c5bfbd05b3cb7be393bdb012b7ba7bccf0849faba5a2"
+        }
+      ],
+      "decision": "MC1–MC7 reconstructed; complete marked-total sectors and induced cubic geometry; no unconditioned claim."
+    },
+    "MC_review": {
+      "completed_utc": "2026-10-08 16:38:20 UTC",
+      "main_all_LF": 127,
+      "metadata_all_LF": 218,
+      "all_exact_fetched": true,
+      "role": "Root author-side complete analytic read, no new independent vote beyond the one NI MC review.",
+      "passed": "MC1–MC7 with all-sector normalizer and original conditional scope",
+      "later_AMT_not_backfilled": true
+    },
+    "AMT_author": {
+      "completed_utc": "2026-10-08 16:35:13 UTC",
+      "main_all_LF": 151,
+      "metadata_all_LF": 100,
+      "role": "Root author-side analytic reconstruction, zero independent votes.",
+      "main_reconstructed": [
+        "24 marks forced by total parity; equal source product is for counts only",
+        "8 vertical event directions by within-pair connectivity and actual spatial rail reflection preserving colors",
+        "full 2-state/3-state transfer count",
+        "original mass P(N), edge count (4m+6)L-2",
+        "diagonal physical marks supply delta >= 4 W4/V²",
+        "all J>0 scalar cosh bound and exact 32/3 normalization"
+      ],
+      "unpaid": "all other total currents; no original averaged epsilon modulus",
+      "identities": [
+        {
+          "key": "root_AMT_main",
+          "name": "source-averaging-and-original-delta-payment.md",
+          "blob": "20233433c0f8bfb160bb43e2b5a34c0b1197e6ff",
+          "bytes": 10662,
+          "LF": 151,
+          "sha256": "37e66fcc712c35f082bf06e05864e884d12814e68f994df1c7e3c4999343fee6"
+        },
+        {
+          "key": "root_AMT_ledger",
+          "name": "source-and-freeze.json",
+          "blob": "7a2c60c65133ccbe79cf7e5d0fdede67cba54700",
+          "bytes": 5394,
+          "LF": 100,
+          "sha256": "06b23d17cd6dfe6110686371b3fe4787bfdee5cc66dc0cc380251bba905f8cd2"
+        }
+      ]
+    },
+    "AMT_review": {
+      "completed_utc": "2026-10-08 16:46:12 UTC",
+      "main_all_LF": 156,
+      "metadata_all_LF": 276,
+      "all_exact_fetched": true,
+      "source_bindings": 9,
+      "role": "Root complete coauthor-side adoption reading; NI contributes one new complete nonauthor AMT review, root adds none.",
+      "old_scope_preserved": true,
+      "decision": "AMT1–6 correct: total-only conditional obstruction and original selected-total delta payment coexist; no sum over other totals."
+    },
+    "P22": {
+      "completed_utc": "2026-10-08 16:44:31 UTC",
+      "intake_complete_LF": 163,
+      "metadata_complete_LF": 257,
+      "root_full_source_string_bindings": 6,
+      "root_new_source_full_semantic_reads": 0,
+      "actual_source_full_reader": "retained_profile_continuation",
+      "reader_full_math_and_review_LF": 1043,
+      "reader_full_metadata_navigation_LF": 423,
+      "original_SP_exact_retained": true,
+      "independent_new_review_votes": 0,
+      "scope": "Same actual SP law; exact two-color response clock and fixed-scale killed-source tail are not original-G hard-pin energy or stopped capacity lower bounds.",
+      "contributor_helper_executed": false,
+      "no_standalone_helper_fresh_fetch": true
+    },
+    "NPG": {
+      "completed_utc": "2026-10-08 16:35:13 UTC",
+      "main": {
+        "all_LF": 332,
+        "ranges": [
+          [
+            1,
+            166
+          ],
+          [
+            167,
+            332
+          ]
+        ]
+      },
+      "review": {
+        "all_LF": 327,
+        "ranges": [
+          [
+            1,
+            164
+          ],
+          [
+            165,
+            327
+          ]
+        ]
+      },
+      "identity": [
+        {
+          "key": "root_NPG_main",
+          "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/native-process-globalization.md",
+          "ref": "48a729d15f7fff5f7a7746963349c7dfac334e9e",
+          "bytes": 17228,
+          "LF": 332,
+          "sha256": "2b718604b84607be7f15e42f4ffb07e0c3cd3128b43cb69ba18406a1b8cc8b59",
+          "blob": "f48833843e8214fbd0ee6ada910561519654b737"
+        },
+        {
+          "key": "root_NPG_review",
+          "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/review-native-process-globalization.md",
+          "ref": "48a729d15f7fff5f7a7746963349c7dfac334e9e",
+          "bytes": 17291,
+          "LF": 327,
+          "sha256": "bb93ac0453f0cc8c9119ec3d570e4d2ebfaea1848b70406e26a0567a14112aae",
+          "blob": "f9437720839868fe395837e55a5812697d521c6c"
+        }
+      ],
+      "role": "Root complete read-only intake and analytic reconstruction of existing peer result; zero new independent review votes.",
+      "adoption_boundary": "NPG1–21 under declared same SQ, actual hard native S and full bulk q=w/lambda. FNC universal two-filtration estimate is adopted as explicitly credited input; root has not yet freshly read the full 442-LF FNC or ancestry. No new numerical calibration or primary audit.",
+      "interface": "E sup over full time axis, full fixed posterior moments/transports, and unweighted integrated covariance gap; not natural-plane observation or full Schwartz family.",
+      "canonical_binding_review_current_main_verified": true
+    },
+    "FNC": {
+      "at": "2026-10-08 16:36:33 UTC",
+      "all_LF": 442,
+      "ranges": [
+        [
+          1,
+          150
+        ],
+        [
+          151,
+          300
+        ],
+        [
+          301,
+          442
+        ]
+      ],
+      "identity": {
+        "key": "root_FNC_main",
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/fixed-dose-native-collapse.md",
+        "ref": "48a729d15f7fff5f7a7746963349c7dfac334e9e",
+        "bytes": 37544,
+        "LF": 442,
+        "sha256": "fc6e2c32cc7e95217ec24e6023d09255a1604f1df6ddd2f57fc3c3f5c55618ff",
+        "blob": "96f28d21accfb9f80c24ec058c0ff93ef988c4ec"
+      },
+      "role": "Root full read-only analytic reconstruction of existing peer main. Its separate FNC review not newly read; full NPG review states and reconstructs all needed FNC interfaces. No new independent vote.",
+      "key_interface": "General finite q_i F_i<=rho b_i two-filtration drift, entrywise FKG matrix comparison and C_rho,T=15+24rho T+3rho²T², with gain left unestimated.",
+      "upstream_and_calibration": "No newly fetched or executed checker/result; calibration facts attributed to FNC only. No new full ancestral primary audit."
+    },
+    "NPG_intake": {
+      "completed_utc": "2026-10-08 16:40:33 UTC",
+      "full_LF": 153,
+      "all_full_read": true,
+      "full_blob_string_readback": true,
+      "readback_at": "2026-10-08 16:40:35 UTC",
+      "source_identities": [
+        {
+          "key": "root_NPG_main",
+          "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/native-process-globalization.md",
+          "ref": "48a729d15f7fff5f7a7746963349c7dfac334e9e",
+          "bytes": 17228,
+          "LF": 332,
+          "sha256": "2b718604b84607be7f15e42f4ffb07e0c3cd3128b43cb69ba18406a1b8cc8b59",
+          "blob": "f48833843e8214fbd0ee6ada910561519654b737"
+        },
+        {
+          "key": "root_NPG_review",
+          "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/review-native-process-globalization.md",
+          "ref": "48a729d15f7fff5f7a7746963349c7dfac334e9e",
+          "bytes": 17291,
+          "LF": 327,
+          "sha256": "bb93ac0453f0cc8c9119ec3d570e4d2ebfaea1848b70406e26a0567a14112aae",
+          "blob": "f9437720839868fe395837e55a5812697d521c6c"
+        },
+        {
+          "key": "root_FNC_main",
+          "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/fixed-dose-native-collapse.md",
+          "ref": "48a729d15f7fff5f7a7746963349c7dfac334e9e",
+          "bytes": 37544,
+          "LF": 442,
+          "sha256": "fc6e2c32cc7e95217ec24e6023d09255a1604f1df6ddd2f57fc3c3f5c55618ff",
+          "blob": "96f28d21accfb9f80c24ec058c0ff93ef988c4ec"
+        }
+      ],
+      "source_total_LF": 1101,
+      "source_semantic_histories": [
+        {
+          "completed_utc": "2026-10-08 16:35:13 UTC",
+          "main": {
+            "all_LF": 332,
+            "ranges": [
+              [
+                1,
+                166
+              ],
+              [
+                167,
+                332
+              ]
+            ]
+          },
+          "review": {
+            "all_LF": 327,
+            "ranges": [
+              [
+                1,
+                164
+              ],
+              [
+                165,
+                327
+              ]
+            ]
+          },
+          "identity": [
+            {
+              "key": "root_NPG_main",
+              "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/native-process-globalization.md",
+              "ref": "48a729d15f7fff5f7a7746963349c7dfac334e9e",
+              "bytes": 17228,
+              "LF": 332,
+              "sha256": "2b718604b84607be7f15e42f4ffb07e0c3cd3128b43cb69ba18406a1b8cc8b59",
+              "blob": "f48833843e8214fbd0ee6ada910561519654b737"
+            },
+            {
+              "key": "root_NPG_review",
+              "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/review-native-process-globalization.md",
+              "ref": "48a729d15f7fff5f7a7746963349c7dfac334e9e",
+              "bytes": 17291,
+              "LF": 327,
+              "sha256": "bb93ac0453f0cc8c9119ec3d570e4d2ebfaea1848b70406e26a0567a14112aae",
+              "blob": "f9437720839868fe395837e55a5812697d521c6c"
+            }
+          ],
+          "role": "Root complete read-only intake and analytic reconstruction of existing peer result; zero new independent review votes.",
+          "adoption_boundary": "NPG1–21 under declared same SQ, actual hard native S and full bulk q=w/lambda. FNC universal two-filtration estimate is adopted as explicitly credited input; root has not yet freshly read the full 442-LF FNC or ancestry. No new numerical calibration or primary audit.",
+          "interface": "E sup over full time axis, full fixed posterior moments/transports, and unweighted integrated covariance gap; not natural-plane observation or full Schwartz family.",
+          "canonical_binding_review_current_main_verified": true
+        },
+        {
+          "at": "2026-10-08 16:36:33 UTC",
+          "all_LF": 442,
+          "ranges": [
+            [
+              1,
+              150
+            ],
+            [
+              151,
+              300
+            ],
+            [
+              301,
+              442
+            ]
+          ],
+          "identity": {
+            "key": "root_FNC_main",
+            "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/fixed-dose-native-collapse.md",
+            "ref": "48a729d15f7fff5f7a7746963349c7dfac334e9e",
+            "bytes": 37544,
+            "LF": 442,
+            "sha256": "fc6e2c32cc7e95217ec24e6023d09255a1604f1df6ddd2f57fc3c3f5c55618ff",
+            "blob": "96f28d21accfb9f80c24ec058c0ff93ef988c4ec"
+          },
+          "role": "Root full read-only analytic reconstruction of existing peer main. Its separate FNC review not newly read; full NPG review states and reconstructs all needed FNC interfaces. No new independent vote.",
+          "key_interface": "General finite q_i F_i<=rho b_i two-filtration drift, entrywise FKG matrix comparison and C_rho,T=15+24rho T+3rho²T², with gain left unestimated.",
+          "upstream_and_calibration": "No newly fetched or executed checker/result; calibration facts attributed to FNC only. No new full ancestral primary audit."
+        }
+      ],
+      "source_link_verification": "MS link corrected before freeze from actual retained fixed-source identity; no unknown link used.",
+      "new_independent_votes": 0
+    },
+    "VPR_pending": {
+      "completed_utc": "2026-10-08 16:43:41 UTC",
+      "identity": {
+        "key": "root_VPR_main",
+        "name": "natural-plane-deletion-resolvent-and-actual-output.md",
+        "blob": "1dbb20fd78755474a27ebaaf93db6a8e13786d16",
+        "bytes": 38790,
+        "LF": 542,
+        "sha256": "1dce57db41c4ba9f6fa589281dce79dc280d77bde7c520c769ab0a40fb08bd35"
+      },
+      "all_LF": 542,
+      "ranges": [
+        [
+          1,
+          150
+        ],
+        [
+          151,
+          300
+        ],
+        [
+          301,
+          430
+        ],
+        [
+          431,
+          542
+        ]
+      ],
+      "root_role": "Coauthor complete analytical reconstruction; not an independent review.",
+      "status": "No mandatory repair found in root coauthor pass; independent complete review remains pending.",
+      "checked": [
+        "exact original three separate current laws and carré identity with repeated labels",
+        "all-four-plane-slot fourth defect layer average and delta^(1/17) with h=0 case",
+        "genuine descendant original-normalized capacity-free cutoff delta^(1/68), no lower V_a",
+        "signed quadratic reoptimization, generator derivative and Duhamel signs",
+        "fixed real R outer/current/source/observer ordered passage and joint likelihood L²",
+        "norm-one B under fixed-R growing multiplier without division by zero plane rates",
+        "fixed compact natural strengths, actual joint TV with unchanged geometry",
+        "one-ray second moment identity and W2, no W3 or infinite-strength claim",
+        "uniform-domain matched independent-sign diagnostic is not a Q-typical counterexample"
+      ],
+      "upstream_scope": "Individual upstream ledger and protocol not yet received. Earlier adopted and explicitly recorded root source scopes remain unchanged.",
+      "programs_executed": false
+    }
+  },
+  "retained_original_string_bindings": {
+    "MC": [
+      {
+        "key": "root_SPC_main",
+        "bytes": 21555,
+        "LF": 242,
+        "sha256": "f7c5d31db090e4e99f1fe4b151dccbcbcf8d412375c3e881dfa231fc445987ab",
+        "blob": "f757b0a7949629ea822967898bc2ccc7554be812",
+        "exact_retained_string": true
+      },
+      {
+        "key": "root_FTC_main",
+        "bytes": 7942,
+        "LF": 103,
+        "sha256": "4b0c942f3e16992714aba4c8d97dd22bf76a68bba085fc4234798e8b7d09f368",
+        "blob": "a0661c78963ba3c1d356083fde22dcbf2847a8f1",
+        "exact_retained_string": true
+      }
+    ],
+    "SC_review": [
+      {
+        "key": "root_FTC_main",
+        "bytes": 7942,
+        "LF": 103,
+        "sha256": "4b0c942f3e16992714aba4c8d97dd22bf76a68bba085fc4234798e8b7d09f368",
+        "blob": "a0661c78963ba3c1d356083fde22dcbf2847a8f1",
+        "exact_retained_string": true
+      },
+      {
+        "key": "root_FTC_ledger",
+        "bytes": 4325,
+        "LF": 85,
+        "sha256": "2eb003c95bbf2374745a4558fa4fe8cc2cf72d234bb4a844f84e8627755d7006",
+        "blob": "bd0c5c13c99e3bfaed384f1dc2d5c39edc1856dd",
+        "exact_retained_string": true
+      },
+      {
+        "key": "root_SPC_main",
+        "bytes": 21555,
+        "LF": 242,
+        "sha256": "f7c5d31db090e4e99f1fe4b151dccbcbcf8d412375c3e881dfa231fc445987ab",
+        "blob": "f757b0a7949629ea822967898bc2ccc7554be812",
+        "exact_retained_string": true
+      },
+      {
+        "key": "root_SPCR_main",
+        "bytes": 28465,
+        "LF": 270,
+        "sha256": "2a13b54778f285b99d77e78f2fb0aaf9ab0bee9d22b29bce379c8c3eecde238f",
+        "blob": "4a642c6d982a94c5cf30faa54833abf392e3f85e",
+        "exact_retained_string": true
+      },
+      {
+        "key": "root_SPCR_protocol",
+        "bytes": 8220,
+        "LF": 113,
+        "sha256": "aaa55d6c4d002dfa2729324c81c05b9f6def6306edb36b2ef5282e0722d8128e",
+        "blob": "f6a11f095c2e9128a9e496febc22050a2751aed8",
+        "exact_retained_string": true
+      }
+    ],
+    "MC_review": [
+      {
+        "key": "root_MC_main",
+        "name": "marked-total-modulus-obstruction.md",
+        "blob": "75cfba0ecb2c26ff401a65a0776059bd0fbbf9ec",
+        "bytes": 11095,
+        "LF": 150,
+        "sha256": "bfae8a55e6c3e4c97ff1a4cb63308de36f01a89f15975358e8a4afd93f69af35",
+        "exact_retained_root_string_equal": true
+      },
+      {
+        "key": "root_MC_ledger",
+        "name": "source-and-freeze.json",
+        "blob": "3dbe1a88f60dff582099bb158faf70a918ab6907",
+        "bytes": 5424,
+        "LF": 99,
+        "sha256": "fc3e0fea0f60b011c204c5bfbd05b3cb7be393bdb012b7ba7bccf0849faba5a2",
+        "exact_retained_root_string_equal": true
+      },
+      {
+        "key": "root_SPC_main",
+        "name": "stopped-core-capacity-and-odd-union-remainder.md",
+        "blob": "f757b0a7949629ea822967898bc2ccc7554be812",
+        "bytes": 21555,
+        "LF": 242,
+        "sha256": "f7c5d31db090e4e99f1fe4b151dccbcbcf8d412375c3e881dfa231fc445987ab",
+        "exact_retained_root_string_equal": true
+      },
+      {
+        "key": "root_FTC_main",
+        "name": "fixed-total-three-current-allocation-obstruction.md",
+        "bytes": 7942,
+        "LF": 103,
+        "sha256": "4b0c942f3e16992714aba4c8d97dd22bf76a68bba085fc4234798e8b7d09f368",
+        "blob": "a0661c78963ba3c1d356083fde22dcbf2847a8f1",
+        "exact_retained_root_string_equal": true
+      },
+      {
+        "key": "root_SPCR_main",
+        "name": "review-stopped-core-capacity-and-odd-union-remainder.md",
+        "bytes": 28465,
+        "LF": 270,
+        "sha256": "2a13b54778f285b99d77e78f2fb0aaf9ab0bee9d22b29bce379c8c3eecde238f",
+        "blob": "4a642c6d982a94c5cf30faa54833abf392e3f85e",
+        "exact_retained_root_string_equal": true
+      },
+      {
+        "key": "root_FTCR_main",
+        "name": "review-square-chain-fixed-total-obstruction.md",
+        "blob": "97502f9b25d4cb3d49cc7058d973d81f856a299a",
+        "bytes": 10396,
+        "LF": 82,
+        "sha256": "30e8d5cd75dbb01e5b899c758a6a0ff8d5394d7656085644ae09197d2dec8d08",
+        "exact_retained_root_string_equal": true
+      },
+      {
+        "key": "root_SPCR_protocol",
+        "name": "identity-protocol.json",
+        "bytes": 8220,
+        "LF": 113,
+        "sha256": "aaa55d6c4d002dfa2729324c81c05b9f6def6306edb36b2ef5282e0722d8128e",
+        "blob": "f6a11f095c2e9128a9e496febc22050a2751aed8",
+        "exact_retained_root_string_equal": true
+      }
+    ],
+    "AMT": [
+      {
+        "key": "root_MC_main",
+        "store_key": "MC_cubic_modulus_checkpoint_v1",
+        "bytes": 11095,
+        "LF": 150,
+        "sha256": "bfae8a55e6c3e4c97ff1a4cb63308de36f01a89f15975358e8a4afd93f69af35",
+        "git_blob": "75cfba0ecb2c26ff401a65a0776059bd0fbbf9ec",
+        "scope": "Complete 150 LF author proof self-read and exact readback; all original graph and vertical conditional laws are kept unchanged.",
+        "exact_retained_root_string_equal": true
+      },
+      {
+        "key": "root_SPC_main",
+        "store_key": "SPC_author_v1_main",
+        "bytes": 21555,
+        "LF": 242,
+        "sha256": "f7c5d31db090e4e99f1fe4b151dccbcbcf8d412375c3e881dfa231fc445987ab",
+        "git_blob": "f757b0a7949629ea822967898bc2ccc7554be812",
+        "scope": "Own prior author source; exact SPC10–SPC12 original three-current law and retained physical-root convention. No new independent upstream audit.",
+        "exact_retained_root_string_equal": true
+      }
+    ],
+    "AMT_review": [
+      {
+        "key": "root_AMT_main",
+        "name": "source-averaging-and-original-delta-payment.md",
+        "blob": "20233433c0f8bfb160bb43e2b5a34c0b1197e6ff",
+        "bytes": 10662,
+        "LF": 151,
+        "sha256": "37e66fcc712c35f082bf06e05864e884d12814e68f994df1c7e3c4999343fee6",
+        "exact_retained_root_string_equal": true
+      },
+      {
+        "key": "root_AMT_ledger",
+        "name": "source-and-freeze.json",
+        "blob": "7a2c60c65133ccbe79cf7e5d0fdede67cba54700",
+        "bytes": 5394,
+        "LF": 100,
+        "sha256": "06b23d17cd6dfe6110686371b3fe4787bfdee5cc66dc0cc380251bba905f8cd2",
+        "exact_retained_root_string_equal": true
+      },
+      {
+        "key": "root_MC_main",
+        "name": "marked-total-modulus-obstruction.md",
+        "blob": "75cfba0ecb2c26ff401a65a0776059bd0fbbf9ec",
+        "bytes": 11095,
+        "LF": 150,
+        "sha256": "bfae8a55e6c3e4c97ff1a4cb63308de36f01a89f15975358e8a4afd93f69af35",
+        "exact_retained_root_string_equal": true
+      },
+      {
+        "key": "root_MC_ledger",
+        "name": "source-and-freeze.json",
+        "blob": "3dbe1a88f60dff582099bb158faf70a918ab6907",
+        "bytes": 5424,
+        "LF": 99,
+        "sha256": "fc3e0fea0f60b011c204c5bfbd05b3cb7be393bdb012b7ba7bccf0849faba5a2",
+        "exact_retained_root_string_equal": true
+      },
+      {
+        "key": "root_SPC_main",
+        "name": "stopped-core-capacity-and-odd-union-remainder.md",
+        "blob": "f757b0a7949629ea822967898bc2ccc7554be812",
+        "bytes": 21555,
+        "LF": 242,
+        "sha256": "f7c5d31db090e4e99f1fe4b151dccbcbcf8d412375c3e881dfa231fc445987ab",
+        "exact_retained_root_string_equal": true
+      },
+      {
+        "key": "root_MCR_main",
+        "name": "review-cubic-rail-marked-total-modulus-obstruction.md",
+        "blob": "24920092c8ef6702c959789f7d0a10431fe95d68",
+        "bytes": 14009,
+        "LF": 127,
+        "sha256": "0cb1449e1ae867b9b7df3684dd714a2fab4c3a2e2d97de55dc4d8bcaee944bab",
+        "exact_retained_root_string_equal": true
+      },
+      {
+        "key": "root_MCR_ledger",
+        "name": "source-and-freeze.json",
+        "blob": "ac227429d0b8f7c3f9ca7d87e8d5671bc6c3fd4a",
+        "bytes": 8835,
+        "LF": 218,
+        "sha256": "ceb0c73fd4e64cd96c3e2e7aa7604e134121ea3f366a2ad6583c3ef3d95fa156",
+        "exact_retained_root_string_equal": true
+      },
+      {
+        "key": "root_SPCR_main",
+        "name": "review-stopped-core-capacity-and-odd-union-remainder.md",
+        "bytes": 28465,
+        "LF": 270,
+        "sha256": "2a13b54778f285b99d77e78f2fb0aaf9ab0bee9d22b29bce379c8c3eecde238f",
+        "blob": "4a642c6d982a94c5cf30faa54833abf392e3f85e",
+        "exact_retained_root_string_equal": true
+      },
+      {
+        "key": "root_SPCR_protocol",
+        "name": "identity-protocol.json",
+        "bytes": 8220,
+        "LF": 113,
+        "sha256": "aaa55d6c4d002dfa2729324c81c05b9f6def6306edb36b2ef5282e0722d8128e",
+        "blob": "f6a11f095c2e9128a9e496febc22050a2751aed8",
+        "exact_retained_root_string_equal": true
+      }
+    ],
+    "P22_SP": {
+      "key": "root_SPC_source_0",
+      "store_key": "CP_positive_source_SP",
+      "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/single-stop-prediction-budget.md",
+      "prior_complete_read": true,
+      "prior_read_LF": 278,
+      "prior_immutable_commit": "859a3c951396457ab5c9139b4f4fe0d29161fcdc",
+      "current_pin_tree_entry_equal_cached_identity": true,
+      "bytes": 19713,
+      "LF": 278,
+      "sha256": "b9022b9495f303ae29723f05b786a289a2e71f83c9c8601c136f0eef0bc9c0d9",
+      "git_blob": "53f06f1a5b5438ac2f6aaa1c2048e9e0642ecbb5",
+      "actual_current_read_scope": "Identity matched at current pin. Prior complete 278 LF mathematical read retained; no claim to a fresh full re-read.",
+      "root_exact_retained_string_equal": true,
+      "new_root_semantic_read": false
+    }
+  },
+  "peer_intake_identities": [
+    {
+      "key": "root_P22_intake",
+      "name": "p22-source-extinction-scope-intake.md",
+      "bytes": 12911,
+      "LF": 163,
+      "sha256": "7b6195087cd5f2fbc96308686c27775efe4d4d14396d4f969478a749614275d5",
+      "blob": "ae4ca206b181e915d6be52c51d6552076583b87d"
+    },
+    {
+      "key": "root_P22_ledger",
+      "name": "source-and-freeze.json",
+      "bytes": 12334,
+      "LF": 257,
+      "sha256": "3de3ac3f2b79133018211afb32c6d54cc40233043c0928ae411935856b5d1799",
+      "blob": "23cc1b37e92a58aea0eea16982410ae2d078eb12"
+    },
+    {
+      "key": "root_NPG_intake",
+      "name": "peer335-native-process-and-finite-time-intake.md",
+      "blob": "4b85899eb5bba4c7d03c578cfcf37f6ebc6f84a1",
+      "bytes": 9899,
+      "LF": 153,
+      "sha256": "bfbf9e5e5d8a5c5ac9a4bbe6d535d7f1dbef4c4dd6985ad42525ae14790fed37"
+    }
+  ],
+  "peer_source_identities": {
+    "P22": [
+      {
+        "key": "root_P22_source_0",
+        "label": "SE",
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-two-color-source-extinction.md",
+        "ref": "270a51cc4d694e9473bfcdac0670a0fbf13ffb99",
+        "bytes": 25476,
+        "LF": 475,
+        "sha256": "00037fab80f2b801e7df54305e346d9c0df03be53f3786bdf8050684da154c1a",
+        "blob": "856a4607086825f041d1aa055ded9d78caf8a3f5",
+        "root_new_full_string_fetch": true,
+        "root_new_full_semantic": false
+      },
+      {
+        "key": "root_P22_source_1",
+        "label": "KS",
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/killed-source-critical-passage.md",
+        "ref": "270a51cc4d694e9473bfcdac0670a0fbf13ffb99",
+        "bytes": 17637,
+        "LF": 146,
+        "sha256": "02442e4616a29df4418a4bb0e3f8c465c247ae44a659abf51932d4240da0e6eb",
+        "blob": "4a6364627a0be2342d4c55373f211c8c0470926e",
+        "root_new_full_string_fetch": true,
+        "root_new_full_semantic": false
+      },
+      {
+        "key": "root_P22_source_2",
+        "label": "EP",
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/retained-boundary-trial-memo.md",
+        "ref": "270a51cc4d694e9473bfcdac0670a0fbf13ffb99",
+        "bytes": 14425,
+        "LF": 234,
+        "sha256": "66e37e5456f62c424f54c405dd4b0dbd01e67db3b01063268c5e1942a5c585dd",
+        "blob": "3f613283827d2ca6fde54197caef8c2266edbd60",
+        "root_new_full_string_fetch": true,
+        "root_new_full_semantic": false
+      },
+      {
+        "key": "root_P22_source_3",
+        "label": "review",
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/review-p22-source-extinction.md",
+        "ref": "270a51cc4d694e9473bfcdac0670a0fbf13ffb99",
+        "bytes": 19953,
+        "LF": 188,
+        "sha256": "3469d6ada996e035f8d9f26a7b22cd2776caab9f5f2a985d54b0bad0248a1aa2",
+        "blob": "23795c8355781932c98aec06ca78db2b1530dc34",
+        "root_new_full_string_fetch": true,
+        "root_new_full_semantic": false
+      },
+      {
+        "key": "root_P22_source_4",
+        "label": "frontier",
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/continuation-frontier-p22-2026-10-08.md",
+        "ref": "270a51cc4d694e9473bfcdac0670a0fbf13ffb99",
+        "bytes": 11981,
+        "LF": 108,
+        "sha256": "fceb40b1292ae1a8cbdff54c74214fba95ef582ddac3c77fb400b8848bed7f37",
+        "blob": "52427d3acbd43db6aa67fb99b94b8803772f0f5b",
+        "root_new_full_string_fetch": true,
+        "root_new_full_semantic": false
+      },
+      {
+        "key": "root_P22_source_5",
+        "label": "review_ledger",
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/input/peer-audits/p22-math-review-identities.json",
+        "ref": "270a51cc4d694e9473bfcdac0670a0fbf13ffb99",
+        "bytes": 15724,
+        "LF": 315,
+        "sha256": "1e3d4b4beca15623b3dd7a5967f23ebed4dd985e83fb56ce5a2d0ec7a321ab11",
+        "blob": "cfa454d0b5e914845d1ee590fab8f48006fd524a",
+        "root_new_full_string_fetch": true,
+        "root_new_full_semantic": false
+      }
+    ],
+    "NPG": [
+      {
+        "key": "root_NPG_main",
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/native-process-globalization.md",
+        "ref": "48a729d15f7fff5f7a7746963349c7dfac334e9e",
+        "bytes": 17228,
+        "LF": 332,
+        "sha256": "2b718604b84607be7f15e42f4ffb07e0c3cd3128b43cb69ba18406a1b8cc8b59",
+        "blob": "f48833843e8214fbd0ee6ada910561519654b737"
+      },
+      {
+        "key": "root_NPG_review",
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/review-native-process-globalization.md",
+        "ref": "48a729d15f7fff5f7a7746963349c7dfac334e9e",
+        "bytes": 17291,
+        "LF": 327,
+        "sha256": "bb93ac0453f0cc8c9119ec3d570e4d2ebfaea1848b70406e26a0567a14112aae",
+        "blob": "f9437720839868fe395837e55a5812697d521c6c"
+      },
+      {
+        "key": "root_FNC_main",
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/fixed-dose-native-collapse.md",
+        "ref": "48a729d15f7fff5f7a7746963349c7dfac334e9e",
+        "bytes": 37544,
+        "LF": 442,
+        "sha256": "fc6e2c32cc7e95217ec24e6023d09255a1604f1df6ddd2f57fc3c3f5c55618ff",
+        "blob": "96f28d21accfb9f80c24ec058c0ff93ef988c4ec"
+      }
+    ],
+    "MS_credit": {
+      "key": "root_332_source_2",
+      "id": "MS",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/original-component-mass-spectral-mixture.md",
+      "commit": "387d31403691ad471cde07debffd4647b82b4ed1",
+      "bytes": 33700,
+      "lf": 294,
+      "sha256": "5d38c98c73f9e176b70d911074a835f6e19653ff08ecbb3464b6856c0f6d5ffd",
+      "git_blob": "a555917e380c13b7fb9cffe40219809ac2b0b44b",
+      "root_full_string_fetched": true,
+      "root_new_semantic_read": false
+    }
+  },
+  "helpers": {
+    "author_implementation": "Embedded exact source and identity already preserved in batch81 safe author protocol; only its identity is reused in this batch.",
+    "reviewer_implementation": "Exact frozen own protocol and embedded function retained in batch81; all current references bound to that original string.",
+    "contributor_code_executed": false,
+    "new_standalone_helper_fetched": false,
+    "old_404_history_not_rewritten": true
+  },
+  "publication_scope": {
+    "only_own_unit": true,
+    "peer_files_read_only": true,
+    "pending_VPR_not_an_adopted_proof_or_ancestor": true
+  },
+  "source_body_policy": "No external webpage or primary-paper body archived. Own frozen mathematical/metadata strings retained exactly. Full peer source strings are identity-bound; semantic scopes belong to their actual readers.",
+  "original_goal_open": true
+}
