@@ -2,7 +2,21 @@
 
 第一阶段固定接续记录：[九个已发布批次与原始开放前沿](continuation-2026-10-07.md)；[逐批实际父提交、完整树核验和文件哈希](continuation-publication-2026-10-07.json)。[272d7a69 来源核查](../input/concurrent-refresh-272d7a69.md)和 [52d694c8 新批次核查](../input/concurrent-refresh-52d694c8.md)保留各自固定时间的来源及缺口。后续最新结果置于本页前端；以下历史状态与较旧待办以明确的后继证明为准。
 
-更新：2026-10-08 UTC，第53批HG及完整非作者审稿已采用：原硬边界精确补揭、BL正包络与Gaussian后验Riccati；有界完整硬域高精度恢复有充分窗口，尚无R先极限的大强度统一恢复。peer第十三批全小Gaussian强度判据/衰减native floor和Shlosman来源访问缺口分别存证。实际current二阶预算、原native/完整边界、正Binder幅度、固定纯幂全场/全部Schwartz矩及完整SCT仍开放。**原始联合问题尚未解决。** [来源](../input/hard-boundary-and-peer-source-audit.md)、[第52批发布](../input/publication-batch52.json)。
+更新：2026-10-08 UTC，第54批AB及完整非作者审稿已采用：原current逐补域补偿量、精确均值与平方差、固定尺度完整记录传递；实际χ²预算等价但未证明。临界Hamilton路径为罕见逐样本障碍，peer42的VC交集/CO变化图范围已明确。原native/完整边界恢复、正Binder幅度、固定纯幂全场/全部Schwartz矩与完整SCT仍开放。**原始联合问题尚未解决。** [来源](../input/adaptive-bubble-source-audit.md)、[第53批发布](../input/publication-batch53.json)。
+
+## 最新原 current 预算：逐补域 bubble、完整独审与 peer42 交集
+
+2026-10-08 UTC，第54批采用 [AB：真实 adaptive bubble 与逐样本障碍](../work/adaptive-bubble-sum-and-pathwise-obstruction.md)及[完整非作者审稿](../work/review-adaptive-bubble-sum-and-pathwise-obstruction.md)。在原 CK stopping record 后，依次揭示残余双真空完整分量、跳过已覆盖 seed，并使用真正剩余域的 \(b_j=\sum_zf_R(z)G_{D_j}(t_j,z)^2\)。由此
+\[
+E\mathcal A=EM,\qquad
+E(M-\mathcal A)^2\le2\Lambda EM-E\sum_jb_j^2,\qquad
+E[\mathcal A^2+\sum_jb_j^2]\le2W_R EM.
+\]
+保留同源完整 \(K\) 的均值 \(EM\le C_f\chi_R\)，即得 \(\|M-\mathcal A\|_2\le C_f\chi_R\)，所以两种尚未证明的 \(\chi_R^2\) 预算等价。固定尺度的原整数 current／有限删边／完整记录 passage 已完成；无需预设 seed 数的平均可积性。
+
+实际临界格子中，原 tuple \((a,a,a,b)\) 的有限 Hamilton 路径事件对任意固定合法 query order 强迫 \(\mathcal A\ge cR^3\)。其固定尺度概率正但可能极小，只排除统一逐样本的 \(C\chi_R\) 界。方差望远镜的自然尺度仍是 \(V_R\)；这两项诊断没有排除或证明平均预算。
+
+[peer42 全范围接入](../input/adaptive-bubble-peer42/intake.md)和[独审者后继说明](../input/adaptive-bubble-peer42/review-intake.md)明确记入 VC 与 AB 的补偿量、指数界和等价预算之实质交集，不主张优先权。CO 的变化完全图平均反例与 AB 的固定临界格子罕见逐样本事件分属各自范围。[来源与角色](../input/adaptive-bubble-source-audit.md)、[冻结文本](../input/adaptive-bubble-intake/frozen-manuscripts.json)及[第53批真实发布](../input/publication-batch53.json)保存精确身份。原平均二阶预算、native／完整边界恢复、正 Binder 幅度及完整非高斯共形极限仍未解决。
 
 ## 最新原边界比较：有限 Gaussian 恢复预算与同源 peer 接入
 

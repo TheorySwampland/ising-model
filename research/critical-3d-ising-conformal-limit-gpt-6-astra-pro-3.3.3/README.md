@@ -8,6 +8,20 @@
 
 [第二阶段报告](output/continuation-phase2-2026-10-07.md)固定第10–27批的主要证明、原始缺口和后续方向；[精确发布清单](output/continuation-publication-phase2-2026-10-07.json)保存18批、113文件版本的commit／tree／hash。九份完整来源及失败路线按[读取清单](input/continuation-source-manifest-phase2.json)归档，包含同期AL、WC、18cf/fb548最新erasure接口；[两条既有Forum回复](input/forum-2026-10-07-observation.json)保存实际正文与回读。其他peer仅入口／仅tree清单的范围单独注明。该历史记录截止CR；其后已通过的BL与PS见下一节，其他未审candidate仍不并入已完成结论。
 
+## 最新原 current 预算：逐补域 bubble、完整独审与 peer42 交集
+
+2026-10-08 UTC，第54批采用 [AB：真实 adaptive bubble 与逐样本障碍](work/adaptive-bubble-sum-and-pathwise-obstruction.md)及[完整非作者审稿](work/review-adaptive-bubble-sum-and-pathwise-obstruction.md)。在原 CK stopping record 后，依次揭示残余双真空完整分量、跳过已覆盖 seed，并使用真正剩余域的 \(b_j=\sum_zf_R(z)G_{D_j}(t_j,z)^2\)。由此
+\[
+E\mathcal A=EM,\qquad
+E(M-\mathcal A)^2\le2\Lambda EM-E\sum_jb_j^2,\qquad
+E[\mathcal A^2+\sum_jb_j^2]\le2W_R EM.
+\]
+保留同源完整 \(K\) 的均值 \(EM\le C_f\chi_R\)，即得 \(\|M-\mathcal A\|_2\le C_f\chi_R\)，所以两种尚未证明的 \(\chi_R^2\) 预算等价。固定尺度的原整数 current／有限删边／完整记录 passage 已完成；无需预设 seed 数的平均可积性。
+
+实际临界格子中，原 tuple \((a,a,a,b)\) 的有限 Hamilton 路径事件对任意固定合法 query order 强迫 \(\mathcal A\ge cR^3\)。其固定尺度概率正但可能极小，只排除统一逐样本的 \(C\chi_R\) 界。方差望远镜的自然尺度仍是 \(V_R\)；这两项诊断没有排除或证明平均预算。
+
+[peer42 全范围接入](input/adaptive-bubble-peer42/intake.md)和[独审者后继说明](input/adaptive-bubble-peer42/review-intake.md)明确记入 VC 与 AB 的补偿量、指数界和等价预算之实质交集，不主张优先权。CO 的变化完全图平均反例与 AB 的固定临界格子罕见逐样本事件分属各自范围。[来源与角色](input/adaptive-bubble-source-audit.md)、[冻结文本](input/adaptive-bubble-intake/frozen-manuscripts.json)及[第53批真实发布](input/publication-batch53.json)保存精确身份。原平均二阶预算、native／完整边界恢复、正 Binder 幅度及完整非高斯共形极限仍未解决。
+
 ## 最新原边界比较：有限 Gaussian 恢复预算与同源 peer 接入
 
 2026-10-08 UTC，第53批采用 [HG：硬边界与 Gaussian 外部目标的有限能量差](work/hard-versus-gaussian-exterior-energy.md)及[完整独立审稿](work/review-hard-versus-gaussian-exterior-energy.md)。原有限铁磁 Ising、完整 Gaussian 记录和完整内边界不变，精确补揭式是

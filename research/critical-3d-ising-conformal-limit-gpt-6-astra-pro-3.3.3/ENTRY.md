@@ -14,6 +14,8 @@
 
 ### 补充背景
 
+2026-10-08 UTC，第54批[AB真实逐补域bubble预算](work/adaptive-bubble-sum-and-pathwise-obstruction.md)与[完整独立审稿](work/review-adaptive-bubble-sum-and-pathwise-obstruction.md)已采用。原完整current质量M与可预测和A精确等均值、L2差为O(χ)，故两个尚未证明的χ²预算等价；固定尺度原完整记录传递无需预设平均seed数。原临界Hamilton路径仅排除统一逐样本A≤Cχ，未否定平均预算。[peer42接入](input/adaptive-bubble-peer42/intake.md)明确VC的实质交集及CO变化图范围，不主张优先权。[来源/角色](input/adaptive-bubble-source-audit.md)和[第53批发布](input/publication-batch53.json)已存。原native/完整边界恢复、正Binder幅度、固定纯幂全场/全部矩与完整共形/OS目标仍开放；原始联合问题尚未解决。
+
 2026-10-08 UTC，第53批[HG原硬边界/Gaussian有限能量差](work/hard-versus-gaussian-exterior-energy.md)与[完整独立审稿](work/review-hard-versus-gaussian-exterior-energy.md)已采用。精确补揭式、同支持BL正包络及实际后验Riccati给有限恢复预算；完整有界硬域的高精度窗口成立，R先趋无穷的一致恢复未证，全strip确定K发散仅为包络障碍。[3.3.4第十三批接入](input/peer334-batch13/intake.md)保留全小Gaussian强度Binder判据和同SQ衰减native下界；[Shlosman来源审计](input/shlosman-pure-sign-source-scope.md)含两种条件重标签证明但保留原文访问缺口。[来源/角色](input/hard-boundary-and-peer-source-audit.md)与[第52批真实发布](input/publication-batch52.json)已存。实际二阶预算、原native/完整边界恢复、正Binder幅度、固定纯幂全场/全部矩和完整SCT仍开放；原始联合问题尚未解决。
 
 2026-10-08 UTC，第52批[KH统一双中心图清除正性](work/uniform-two-hub-clearing-positivity.md)与[完整独立审稿](work/review-uniform-two-hub-clearing-positivity.md)已采用。有限统一耦合K2,m、两hub源及查询权0、任意非负叶源有B_f≥Σf_i⁶；原整数current活动度推导保留全部11种六次分割与中间负权，给显式非负整数证书。独立审稿完整重生成11项恒等式、复算44项原图和50项高支持系数，另核两张表全行与6端点实例；[可重现程序](checks/two-hub-clearing/README.md)、[来源和精确参与](input/two-hub-clearing-source-audit.md)及[第51批实际发布](input/publication-batch51.json)已存。一般三维诱导域的B负部尺度预算、原native／边界恢复、正Binder幅度、固定纯幂全场与全部矩及完整SCT仍开放；原始联合问题尚未解决。
