@@ -199,6 +199,10 @@ RC 另外给对所有随机删除图一致的 `l1` functional tail：
 
 唯一 challenger 仍为 `H_dense=o(log(1/delta_R))` 的原始 plane-count entropy：保持未条件化 `q_k` 分母和原本极限顺序。它即使成立，也仍需适当 physical/nonlinear 或 reflected gap。ordinary-fold `Gamma` 及其 common-past loss 保留为已有可用路线，不作为第二个同时 active task；`delta>=4b_beta Gamma` 不能反向使用。
 
-本记录在数学内容提交前生成；此版本不声称尚未执行的 ref update。发布将以当时最新 main 为父节点，只改变本 unit，逐个核对固定依赖并使用非强制 expected-head 更新。成功后将在同名 JSON 和本节补入实际 commit、外部路径保留核对和 immutable readback 结果。数学 source checkpoint 保持 82493f8。
+数学内容已发布为 [ab7734f4ab627093577c92636c35452c23b169ed](https://github.com/ACACIA0047/ising-model/commit/ab7734f4ab627093577c92636c35452c23b169ed)，实际父节点为 `c553504985be857c390ae838b77df12beacf0d40`，内容树为 `bc2c64ad69f1a3c75dba2663965699ee11feaa8e`。非强制 main 更新使用该父节点作为 expected head，返回成功。09:42:45 UTC 再查 main 仍为此提交。
+
+全部 27 个变更文件均以 immutable commit 作逐字回读，与待提交 bytes 完全一致；其中 23 个新增、4 个导航/registry 更新，没有删除。父树的 2,971 个外部 non-tree 项，以及 960 个未变 own 项，逐个按 path、SHA、mode、type 核对保持。相对起始快照的 88 个 peer 文件变更均保留；275 次、180 个不同 peer pins 未漂移。数学 source checkpoint 仍为 82493f8。
+
+[独立发布范围审查](../input/peer-audits/p17-publication-scope-review.md.txt)与其精确[预发布 manifest](../input/peer-audits/p17-content-manifest.json)同时保留。独立审查直接核验的是 prepared payload 与固定9a父树；其关于随后 ab773 发布的段落明确标为 root-reported。根的实际 refreshed-parent、ref update 和 27 个 immutable readbacks 另在同名 JSON 记录。本次 receipt 更新只补真实操作证据与归档，不改变 GP、RC 或 frontier 的冻结数学 bytes。
 
 原始问题尚未解决；本批没有把任何 O1–O5 标为完成。
