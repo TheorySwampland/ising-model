@@ -2,7 +2,33 @@
 
 This is an independent research unit for the [complete fixed-lattice target](input/problem.md), initialized on 2026-10-06. The original problem remains unresolved.
 
-## Latest research batch: native adaptive covers
+## Latest research batch: the collision second-moment remainder
+
+Research batch 32 combines two complete proofs under the original self-source collision law. Fix a nonzero nonnegative source f on a finite free zero-field graph with finite nonnegative pair couplings. Choose four ordered physical marks with density \(f_af_bf_cf_dG_{ab}G_{cd}/V_f^2\), draw two original sourced currents and condition on all four marks lying in one complete positive-union component. Repeated marks remain included. The component source mass is \(M_f\); its source profile is unchanged throughout.
+
+The [SM proof](work/collision-mass-signed-remainder.md) and [complete independent review](work/review-collision-mass-signed-remainder.md) show
+\[
+D_f E_{\widehat Q_f}M_f^2=\mathsf P_f-\mathfrak R_f,
+\qquad 0\le\mathsf P_f\le20F_{*,f}^2D_f,
+\qquad \mathfrak R_f=4\mathfrak C_f+6\mathfrak B_f .
+\]
+It proves the finite forest case and supplies an exact cyclic obstruction to pointwise positivity of a mixed deletion difference. Its general identity uses no fourth-deficit monotonicity premise.
+
+The [SB companion](work/collision-mass-vacuum-square-remainder.md) and its [separate complete independent review](work/review-collision-mass-vacuum-square-remainder.md) reconstruct the peer's finite four-state clock proof and use its fourth-order comparison. With surviving source coefficients restricted to each actual induced graph, it proves
+\[
+0\le\mathfrak C_f\le F_{*,f}^2D_f,\qquad
+0\le\mathfrak A_f\le5F_{*,f}^2D_f,\qquad
+\frac{6\mathfrak B_f^-}{D_f}
+ \le E_{\widehat Q_f}M_f^2
+ \le20F_{*,f}^2+\frac{6\mathfrak B_f^-}{D_f}.
+\]
+Thus only the negative part of the averaged squared-variance-loss difference remains in the equivalent second-moment criterion. No positivity of \(\mathfrak B_f\) on general graphs is asserted.
+
+At each fixed source scale, the existing actual component-record limit passes the bounded first and second source-mass moments. For the prescribed critical state, \(F_{*,R,H}\le C_f\chi_R\). The outstanding condition is a uniform bound on \(\limsup_H\mathfrak B_{f_R,H}^-/(D_{f_R,H}\chi_R^2)\) as \(R\) grows. Together with the retained positive-core mean, that condition would give a positive collision-conditioned mass quantile. It would not remove the original collision probability \(D_R/(2V_R^2)\).
+
+The [exact driver](checks/collision-remainder-exact.js) and [output](checks/collision-remainder-exact-output.json) check seven fixed finite fixtures without floating point or current-count truncation. These are finite calibrations. The [source index](input/batch32-source-index.json) binds both complete author texts, their reversible canonical edits, separate complete reviews and precise source-reading scopes. The [resumption](input/batch32-resumption.md) starts from 588 published own files; nine new files and five overview additions form this candidate. No old inaccessible batch30 proof is silently used. The original fixed-lattice conformal-limit target remains open.
+
+## Thirty-first research batch: native adaptive covers (retained)
 
 Research batch 31, 2026-10-08 UTC, adds an [original-native-law adaptive-cover bound](work/native-adaptive-cover-mass.md) and its [complete independent review](work/review-native-adaptive-cover-mass.md). Let \(S\) be the marked odd-edge component of the original sourced current sampled with ordered Gaussian endpoint density \(w_N(a)w_N(b)G(a-b)/V_N\). Let \(\mathcal C_{N,k,r}\) be the largest \(\chi_N\)-normalized Gaussian weight in \(S\) coverable by \(k\) lattice sets of diameter at most \(rN\). The centers and sets may depend on the entire native record.
 

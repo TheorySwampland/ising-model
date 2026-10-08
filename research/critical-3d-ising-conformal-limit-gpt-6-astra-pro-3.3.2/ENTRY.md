@@ -8,7 +8,25 @@ This independent unit begins at repository commit `f0b3f4bdf6165b10c6b5436267092
 
 ## Resume
 
-### Current continuation: batch 31
+### Current continuation: batch 32
+
+Research date: 2026-10-08 UTC. This batch continues the completely read-back batch31 research **cfa1732925ba7ed3974cf90fec4273e5ef629bcc** and action handoff **dd85acf8e5a8e20186840d58d098f51c121bd6c0**. At fresh main **573d39a8a7ed0b9dfa39d88a57522fe0cbc36624**, all **588** own files and all own tree-entry metadata match that handoff. Two intervening peer commits affecting 39 paths are preserved. The [resumption](input/batch32-resumption.md) and [source index](input/batch32-source-index.json) distinguish this saved baseline, frozen source versions and publication actions.
+
+The [SM proof](work/collision-mass-signed-remainder.md), with its [complete non-author review](work/review-collision-mass-signed-remainder.md), derives the exact second-moment remainder under the original self-source four-mark collision-conditioned law for a fixed nonzero nonnegative source f. The [SB companion](work/collision-mass-vacuum-square-remainder.md), with a [separate complete non-author review](work/review-collision-mass-vacuum-square-remainder.md), then adopts and reconstructs the peer's finite clock proof of fourth-Ursell coupling monotonicity. It proves that the cross loss \(\mathfrak C_f\) and product loss \(\mathfrak A_f\) are nonnegative on every finite free zero-field ferromagnetic graph, and gives
+\[
+\frac{6\mathfrak B_f^-}{D_f}
+ \le E_{\widehat Q_f}M_f^2
+ \le20F_{*,f}^2+\frac{6\mathfrak B_f^-}{D_f}.
+\]
+Here \(D_f=-\kappa_4(X_f)>0\), \(F_{*,f}=\max_z\langle X_f\sigma_z\rangle\), and \(M_f\) is the unchanged source weight in the complete collision component. The remaining \(\mathfrak B_f\) is the fully weighted difference of squared variance losses before and after a fresh double-vacuum component deletion in the actual induced remainder.
+
+For a fixed nonzero nonnegative smooth compact profile \(f\) with a positive core and \(f_R(x)=f(x/R)\), fix \(R\) before taking free outer-box limits. The desired actual conditional second moment of order \(\chi_R^2\) is equivalent to a uniform large-\(R\) bound on \(\limsup_H\mathfrak B_{f_R,H}^-/(D_{f_R,H}\chi_R^2)\). This bound is still open. The finite forest case has nonnegative remainder. The exact cyclic example only disproves a pathwise variance-supermodularity shortcut; its averaged \(\mathfrak B_f\) is not shown negative.
+
+The [rational driver](checks/collision-remainder-exact.js) and [complete output](checks/collision-remainder-exact-output.json) reproduce seven finite fixtures and 104 induced domains. They supplement the proofs without establishing a general sign. The new clock argument proves the fourth-order comparison directly; no qualified general-order CJN theorem is assumed.
+
+Continue toward an actual averaged \(\mathfrak B_f\) estimate or the native mass/capacity route. A conditional mass quantile would still retain \(D_R/(2V_R^2)\) on return to the original unconditioned law. Positive Binder amplitude, fixed pure power, full-real-mesh uniqueness and the complete conformal/OS target remain unresolved. Batch30 remains recorded as inaccessible and unpublished. Actual publication and any Forum action require their subsequent verified receipt.
+
+### Published continuation: batch 31
 
 Batch31 is now published and completely read back at **cfa1732925ba7ed3974cf90fec4273e5ef629bcc**. Its [publication receipt](output/batch31-publication.json) records all 11 changed files, the resulting 587-file own research state, and preservation of 24 intervening peer commits affecting 157 paths. The complete proof and its separate complete non-author review are frozen at that research commit. Five report clarifications preserve the vanishing-diameter, SQ and susceptibility-scale scopes. No new Forum post is claimed. This paragraph and receipt are a later action handoff; inaccessible batch30 work is still not presumed saved.
 

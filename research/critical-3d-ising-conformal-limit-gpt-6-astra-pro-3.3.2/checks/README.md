@@ -1,5 +1,17 @@
 # Reproducible finite mathematical checks
 
+## Thirty-second batch: exact collision moments and the clock reduction
+
+The [complete SM review](../work/review-collision-mass-signed-remainder.md) reconstructs all SM1–SM25, including ordered and repeated physical marks, the original collision normalization, full-component SC clearing, the same-source contraction retaining \(D_f\), the constant twenty, common-vacuum partition symmetry, the forest proof and the scope of the cyclic counterexample. The complete raw and canonical manuscripts each have 349 lines. Six provenance/link/conditional-law wording replacements preserve all 32 displayed blocks and 25 SM tags.
+
+The [complete SB review](../work/review-collision-mass-vacuum-square-remainder.md) independently reconstructs the finite clock input, its parity-coset squares, mixed normalizers and two-replica fourth-Ursell identity. It checks source restriction after cutting incident couplings, every SB1–SB16, the single remaining negative-part budget and the fixed-\(R\) limsup passage. Both SB versions have 258 lines; two provenance replacements preserve all 22 displayed blocks and 16 SB tags. The reviewer contributed to neither new derivation; earlier CPB authorship is disclosed and is not relabeled as an independent CPB review.
+
+The unchanged [93-line driver](collision-remainder-exact.js) uses exact BigInt fractions, finite spin sums and complete double-vacuum parity/support distributions. Its [371-line output](collision-remainder-exact-output.json) covers seven fixtures and all 104 induced domains. Root and the non-author reviewer replayed the same author code, replacing only the final print with a returned value. The driver and complete output matched their recorded SHA-256/Git identities. This is not a separate enumeration of four-source current activities or a proof of a general remainder sign.
+
+The [artifact report](batch32-artifact-report.json) and [source index](../input/batch32-source-index.json) distinguish byte checks, mathematics, report scope and later publication. The candidate adds nine files and modifies five old overviews; the other 583 baseline files are unchanged. Exact reversal of the five additions and two heading changes recovers all older overview bytes. The planned own-file count is 597, from baseline 588.
+
+The shell backend remains offline. Frozen texts and exact fixtures are stored as immutable Git objects and bound to complete source-index records. Specific author/reviewer loose-object storage assignments do not authorize a branch or Forum write. Root alone assembles and updates main, preserves every undeclared tree entry and performs full changed-file readback. Successful publication is recorded only afterward. No file check proves the missing critical \(\mathfrak B_f\) budget or the original conformal-limit target.
+
 ## Thirty-first batch: original-native-law adaptive-cover review
 
 The [complete NC review](../work/review-native-adaptive-cover-mass.md) reconstructs all NC1–NC17, including the unchanged ordered endpoint law, native odd/augmented occupied coupling, repeated marks, susceptibility normalization, adaptive disjointization, countable-supremum measurability, the SQ scale restriction and the separate conditional power calculation. The reviewer is not a contributor to NC. Prior contributions to OL/WB and prior SE review are disclosed; those old inputs are not relabeled as newly independent work.

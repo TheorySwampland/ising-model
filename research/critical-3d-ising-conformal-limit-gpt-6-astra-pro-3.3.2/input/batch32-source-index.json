@@ -1,0 +1,1277 @@
+{
+  "schema": "ising-3.3.2-batch32-source-index-v1",
+  "created_at_utc": "2026-10-08 01:56:34 UTC",
+  "unit": "Ising 3.3.2",
+  "writable_prefix": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/",
+  "objective": "Complete fixed critical free nearest-neighbor Z^3 pure-power full-real-mesh non-Gaussian conformal scaling limit, all Schwartz mixed moments and the specified scalar OS conjunction. OPEN.",
+  "baseline": {
+    "commit": "573d39a8a7ed0b9dfa39d88a57522fe0cbc36624",
+    "tree": "942eda7f94c01fbd049bac7c0e1cfc472fd5dbd7",
+    "full_tree_entries": 3156,
+    "own_blobs": 588,
+    "own_entries_excluding_root": 604,
+    "prior_handoff": "dd85acf8e5a8e20186840d58d098f51c121bd6c0",
+    "ahead": 2,
+    "behind": 0,
+    "changed_peer_paths": 39,
+    "changed_own_paths": 0,
+    "complete_own_metadata_equal": true,
+    "guide": {
+      "path": "AGENTS.md",
+      "git_blob_sha": "a25aef365903faa0f4faed1f8b6255385620b25d",
+      "complete_read_retained": true,
+      "unchanged_in_fresh_tree": true
+    },
+    "excluded_from_reading": "AGENTS2.md",
+    "batch31_research": "cfa1732925ba7ed3974cf90fec4273e5ef629bcc",
+    "batch31_handoff": "dd85acf8e5a8e20186840d58d098f51c121bd6c0"
+  },
+  "prepublication_refresh": {
+    "commit": "5dad00dfc00331f8a7f1d244f885dbec265f32d2",
+    "tree": "9b9adff857d2ae4cb9ee6639ced30bb0c722f1ab",
+    "recursive_entries": 3225,
+    "truncated": false,
+    "own_entries_below_root": 604,
+    "own_blobs": 588,
+    "all_own_path_mode_type_sha_equal_to_baseline_and_handoff": true,
+    "comparison_from": "573d39a8a7ed0b9dfa39d88a57522fe0cbc36624",
+    "ahead_by": 10,
+    "behind_by": 0,
+    "changed_peer_paths": [
+      {
+        "path": "research/critical-3d-ising-conformal-limit-defect/msg/critical-response-localization-review.md",
+        "status": "added"
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-defect/msg/critical-response-localization.md",
+        "status": "added"
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-defect/msg/cube-rung-three-energy-review.md",
+        "status": "added"
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-defect/msg/cube-rung-three-energy.md",
+        "status": "added"
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-defect/msg/residue-parity-response-review.md",
+        "status": "added"
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-defect/msg/residue-parity-response.md",
+        "status": "added"
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-defect/msg/ribbon-adjacent-response.md",
+        "status": "added"
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-defect/msg/ribbon-geometric-response-review.md",
+        "status": "added"
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-defect/msg/ribbon-hessian-obstruction.md",
+        "status": "added"
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-defect/msg/ribbon-mixed-response.md",
+        "status": "added"
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-defect/msg/ribbon-word-response-review.md",
+        "status": "added"
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-defect/msg/signed-row-pressure-review.md",
+        "status": "added"
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-defect/msg/signed-spatial-third-response-review.md",
+        "status": "added"
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-defect/msg/signed-spatial-third-response.md",
+        "status": "added"
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-defect/msg/signed-third-spatial-route-review.md",
+        "status": "added"
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-defect/msg/signed-third-spatial-route.md",
+        "status": "added"
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-defect/msg/signed-two-hub-three-energy.md",
+        "status": "added"
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-defect/msg/slab-affinity-extension-review.md",
+        "status": "added"
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-defect/msg/slab-affinity-extension.md",
+        "status": "added"
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-defect/msg/slab-affinity-pressure-review.md",
+        "status": "added"
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-defect/msg/slab-affinity-reference.md",
+        "status": "added"
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-defect/msg/slab-affinity-swap-extension.md",
+        "status": "added"
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-defect/msg/tilted-slab-swap-factor.md",
+        "status": "modified"
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-defect/work/clock-response-comparison.md",
+        "status": "modified"
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-defect/work/critical-response-localization.md",
+        "status": "added"
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-defect/work/cube-rung-three-energy-certificate.json",
+        "status": "added"
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-defect/work/cube-rung-three-energy-certificate.py",
+        "status": "added"
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-defect/work/four-charge-flow.md",
+        "status": "modified"
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-defect/work/fourth-monotone-response.md",
+        "status": "modified"
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-defect/work/growing-ribbon-response.md",
+        "status": "modified"
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-defect/work/line-response-continuity.md",
+        "status": "modified"
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-defect/work/periodic-shape-cost.md",
+        "status": "modified"
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-defect/work/residue-parity-response.md",
+        "status": "added"
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-defect/work/signed-spatial-third-response.md",
+        "status": "added"
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-defect/work/slab-affinity-response.md",
+        "status": "added"
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-defect/work/softened-pressure-regularity.md",
+        "status": "modified"
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-defect/work/spatial-energy-response.md",
+        "status": "modified"
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-defect/work/tilted-plane-response.md",
+        "status": "modified"
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-defect/work/tilted-slab-response.md",
+        "status": "modified"
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/ENTRY.md",
+        "status": "modified"
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/README.md",
+        "status": "modified"
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/gaussian-channel-source-audit.md",
+        "status": "added"
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/gaussian-channel-source-manifest.json",
+        "status": "added"
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/gaussian-channel/author-source-identities.json",
+        "status": "added"
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/gaussian-channel/frozen-manuscripts.json",
+        "status": "added"
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/gaussian-channel/likelihood-review-source-identities.json",
+        "status": "added"
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/publication-batch42.json",
+        "status": "added"
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/output/status.md",
+        "status": "modified"
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/complete-posterior-energy-comparison.md",
+        "status": "added"
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/gaussian-likelihood-moment-budget.md",
+        "status": "added"
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-complete-posterior-energy-comparison.md",
+        "status": "added"
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-gaussian-channel-likelihood-chain.md",
+        "status": "added"
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-gaussian-likelihood-moment-budget.md",
+        "status": "added"
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/README.md",
+        "status": "modified"
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/check/README.md",
+        "status": "modified"
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/check/accepted_domain_check.json",
+        "status": "added"
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/check/accepted_domain_check.py",
+        "status": "added"
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/check/dominated_contact_check.json",
+        "status": "added"
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/check/dominated_contact_check.py",
+        "status": "added"
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/check/nonlinear_prediction_check.json",
+        "status": "added"
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/check/nonlinear_prediction_check.py",
+        "status": "added"
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/input/README.md",
+        "status": "modified"
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/input/accepted-domain-review-source.json",
+        "status": "added"
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/input/accepted-domain-source.json",
+        "status": "added"
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/input/batch12-late-clock-scope.json",
+        "status": "added"
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/input/batch12-late-clock-scope.md",
+        "status": "added"
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/input/batch12-late-raising-screen.json",
+        "status": "added"
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/input/batch12-late-raising-screen.md",
+        "status": "added"
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/input/batch12-publication.json",
+        "status": "added"
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/input/batch12-source.json",
+        "status": "added"
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/input/dominated-contact-review-source.json",
+        "status": "added"
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/input/dominated-contact-source.json",
+        "status": "added"
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/input/literature.md",
+        "status": "modified"
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/input/nonlinear-prediction-review-source.json",
+        "status": "added"
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/input/nonlinear-prediction-source.json",
+        "status": "added"
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/input/spectral-coercivity-review-source.json",
+        "status": "added"
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/input/spectral-coercivity-source.json",
+        "status": "added"
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/output/batch-12.md",
+        "status": "added"
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/accepted-domain-response.md",
+        "status": "added"
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/dominated-contact-response.md",
+        "status": "added"
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/forum-record.md",
+        "status": "modified"
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/ledger.md",
+        "status": "modified"
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/nonlinear-prediction-response.md",
+        "status": "added"
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/open-estimates.md",
+        "status": "modified"
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/review-accepted-domain-response.md",
+        "status": "added"
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/review-dominated-contact-response.md",
+        "status": "added"
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/review-nonlinear-prediction-response.md",
+        "status": "added"
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/review-spectral-coercivity-response.md",
+        "status": "added"
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/spectral-coercivity-response.md",
+        "status": "added"
+      }
+    ],
+    "changed_own_paths": [],
+    "scope": "Metadata preservation and concurrent intake only. These intervening peer changes are not automatically adopted as proof premises. Main will be checked again before the non-forced expected-parent update."
+  },
+  "proofs": {
+    "SM": {
+      "author": "frontier_intake",
+      "root_contribution": "Requested the second-moment problem and separately proposed an unproved source-exchange candidate; that candidate is not a premise. Root fully read and reconstructed the raw and canonical manuscripts.",
+      "raw_author": {
+        "bytes": 21921,
+        "lines": 349,
+        "sha256": "68b0abd5171b2b93cff1716ab5fb86073945fb28fed49c66e36ec7ff822890dc",
+        "git_blob_sha": "c0d74f151747b5511f256964ec95583c36146643",
+        "complete_text": "# An exact signed remainder for self-source collision mass\n\nResearch date: 2026-10-08. Unit: Ising 3.3.2. Author of this derivation: the frontier-intake investigator. This is a new contribution draft; independent review is pending. The coordinating investigator requested the second-moment problem and separately suggested a possible source-exchange inequality. That unproved inequality is not an input here.\n\nThe actual four-source collision-conditioned law has a first source-mass moment bounded by four times the maximal source potential. This note identifies the exact signed remainder left at the second moment. Two positive terms retain the original fourth-defect factor and together cost at most twenty times the squared maximal potential. Consequently, a second-moment bound at that scale is equivalent, up to this explicit additive budget, to controlling the negative part of one stated double-vacuum deletion remainder.\n\nThe remainder is nonnegative on every finite forest, proved directly below. Its sign on the critical cubic graph is not proved. A small cyclic graph shows that the pathwise variance supermodularity used for forests fails, including for strictly positive source weights. Exact finite cyclic calibrations are recorded separately; they do not prove the missing averaged sign.\n\n## 1. Original finite law and source convention\n\nLet H be a finite graph with free boundary, zero field, and finite nonnegative pair couplings. Every induced subgraph uses the inherited couplings and the original source coefficients restricted to its vertices. Fix f >= 0, not identically zero, and write\n\n\\[\n X_f=\\sum_{a\\in H}f_a\\sigma_a,\\quad\n V=\\langle X_f^2\\rangle,\\quad\n D=-\\kappa_4(X_f),\\quad\n F_z=\\langle X_f\\sigma_z\\rangle,\\quad\n q_z=-\\kappa_4(X_f,X_f,X_f,\\sigma_z),\\quad\n F_*=\\max_{z\\in H}F_z,\\quad W=\\sum_a f_a.\n \\tag{SM1}\n\\]\n\nThe ordinary four-point current identity gives q_z >= 0 and D=sum_z f_z q_z. It includes all repeated source occurrences. In particular D >= 2 sum_a f_a^4 > 0, because the all-equal four-point kernel is two and every other kernel is nonnegative. This is positivity at a fixed finite source; it is not a positive variance-normalized scaling-limit amplitude.\n\nThe original probability Q chooses four ordered physical marks a,b,c,d with density f_a f_b f_c f_d G_ab G_cd / V^2, then samples independent currents with source boundaries a triangle b and c triangle d. Zero-weight choices are omitted. Let E4 mean that all four physical marks belong to one component of the full positive-current union. With its actual component K,\n\n\\[\n \\delta=Q(E4)=\\frac{D}{2V^2},\\qquad\n \\widehat Q=Q(\\,\\cdot\\mid E4),\\qquad\n M_f(K)=\\sum_{z\\in K}f_z.\n \\tag{SM2}\n\\]\n\nParity is taken by symmetric difference, but physical marks are retained when their parities cancel. A repeated mark is still required to lie in K. No endpoint law is retuned in this note.\n\nLet T_z and T_zw be the unnormalized original four-source collision masses with z in K and with z,w in K, respectively. Thus\n\n\\[\n D\\,E_{\\widehat Q}M_f=2\\sum_zf_zT_z,\\qquad\n D\\,E_{\\widehat Q}M_f^2=2\\sum_{z,w}f_zf_wT_{zw}.\n \\tag{SM3}\n\\]\n\nAll sums in Sections 1--6 are finite and ordered where two hubs occur.\n\n## 2. The retained clearing identities\n\nIndependently sample two sourceless currents in H. Let C_w be their complete component of the physical root w, including an isolated root, and put A=H\\setminus C_w. The notation E_w^{00} refers to this law; it is not the collision-conditioned law or a spin conditional distribution.\n\nQuantities F_z^A,q_z^A,T_z^A are computed in the free induced graph A with unchanged surviving coefficients. They are zero when z is deleted. The full-domain loss convention also covers a disappearing source. The peer [separator-clearing identity][SC], applied before any bound, states\n\n\\[\n D-E_w^{00}D_A=2T_w,\\qquad\n T_z-E_w^{00}T_z^A=T_{zw},\\qquad\n q_z-E_w^{00}q_z^A=2T_w^{[z]}.\n \\tag{SM4}\n\\]\n\nHere T_w^{[z]} is the unnormalized collision mass for the four source slots (f,f,f,delta_z). It is used only as an exact mixed-source expression, never divided by q_z or treated as the original conditioned law. Multilinearity gives sum_z f_z T_w^{[z]}=T_w.\n\nFor clarity, the factorization underlying SM4 is the following. A fixed connected collision component L has intrinsic nonnegative activity a(L) and exterior factor Z_{H\\setminus L}^2/Z_H^2. A fixed complete vacuum record on C_w has its own intrinsic weight and the same type of squared exterior factor. Selecting the vacuum record first and then a disjoint collision component cancels the intermediate squared partition function. Selecting the collision component first gives the same product and counts precisely its avoidance of w. Subtracting gives the first and third identities; applying the same argument to components already required to contain z gives the second. The physical marked occurrences are retained in both selections. This is the SC identity, not insertion of an arbitrary additional event into a one-pair formula.\n\nThe [pair-current clearing identity and its singleton switching identity][HP] give\n\n\\[\n E_w^{00}(F_z-F_z^A)=F_wG_{zw}.\n\\]\n\nIndeed H_ab({w})=G_aw G_bw and G_ab-E_w^{00}G_ab^A=H_ab({w}); summing the original a-source f_a proves the display. It includes z=w, deleted endpoints and G_ab=0.\n\nDefine the squared scalar variance loss\n\n\\[\n \\Gamma_z(H)=E_z^{00}(V-V_{H\\setminus C_z})^2.\n\\]\n\nThe exact self-source specialization of SC(7a) is\n\n\\[\n 2T_z=4F_zq_z-6\\Gamma_z(H),\\qquad \\Gamma_z(H)\\ge0.\n \\tag{SM5}\n\\]\n\nThe coefficient six is two times the three unordered source pairings. One way to check it is to expand D=3V^2-\\langle X_f^4\\rangle after the vacuum deletion. The pair loss has expectation F_z^2. In the four-source total current, the root component contains zero, two or four original occurrences; summing the four connection indicators counts these occurrences, including coincidences. Switching these indicators and expanding the fourth moment gives exactly the three squared variance-loss terms in SM5.\n\nContracting SM5 with f_z and using sum f q=D proves the previously obtained first-moment bound\n\n\\[\n E_{\\widehat Q}M_f\n \\le\\frac{4\\sum_zf_zF_zq_z}{D}\\le4F_*.\n \\tag{SM6}\n\\]\n\nWe record its derivation to keep the second-moment calculation self-contained; it is not claimed new.\n\n## 3. Exact second-moment remainder\n\nFor each ordered pair z,w define\n\n\\[\n \\begin{split}\n A_{zw}&=F_zq_z-E_w^{00}(F_z^Aq_z^A),\\\\\n B_{zw}&=\\Gamma_z(H)-E_w^{00}\\Gamma_z(A),\\\\\n C_{zw}&=E_w^{00}\\big[(F_z-F_z^A)(q_z-q_z^A)\\big].\n \\end{split}\n \\tag{SM7}\n\\]\n\nWhen z is missing from A, Gamma_z(A)=0. Otherwise it uses a fresh pair of sourceless currents in the actual induced graph A. In particular the second term of B does not resample in H.\n\nSubtract SM5 in A from SM5 in H and apply SM4. This gives\n\n\\[\n 2T_{zw}=4A_{zw}-6B_{zw}.\n \\tag{SM8}\n\\]\n\nNo sign of B has been used. The elementary product-loss identity, followed by SM4 and the pair-current loss, gives\n\n\\[\n A_{zw}\n =2F_zT_w^{[z]}+q_zF_wG_{zw}-C_{zw}.\n \\tag{SM9}\n\\]\n\nFor example, on z=w the mixed collision necessarily contains its fourth physical mark z, so 2T_z^{[z]}=q_z. Since F_z^A=q_z^A=0, SM9 reduces to A_zz=F_zq_z, as required. Hub/source coincidences are handled by the same occurrence convention, with no deleted diagonal term.\n\nSet\n\\[\n \\begin{split}\n \\mathfrak C_f&=\\sum_{z,w}f_zf_wC_{zw},\\qquad\n \\mathfrak B_f=\\sum_{z,w}f_zf_wB_{zw},\\\\\n \\mathfrak R_f&=4\\mathfrak C_f+6\\mathfrak B_f,\\\\\n \\mathsf P_f&=\n 8\\sum_{z,w}f_zf_wF_zT_w^{[z]}\n +4\\sum_{z,w}f_zf_wq_zF_wG_{zw}.\n \\end{split}\n\\]\nThen the exact original-law identity is\n\\[\n \\boxed{\\quad D\\,E_{\\widehat Q}M_f^2=\\mathsf P_f-\\mathfrak R_f.\\quad}\n \\tag{SM10}\n\\]\n\nBoth terms defining P_f are nonnegative. They can be bounded without losing D:\n\\[\n \\begin{split}\n 8\\sum_{z,w}f_zf_wF_zT_w^{[z]}\n &\\le8F_*\\sum_wf_wT_w\n   =4F_*D\\,E_{\\widehat Q}M_f,\\\\\n 4\\sum_{z,w}f_zf_wq_zF_wG_{zw}\n &\\le4F_*\\sum_zf_zq_zF_z\n   \\le4F_*^2D.\n \\end{split}\n\\]\nConsequently,\n\\[\n 0\\le\\mathsf P_f\n \\le4F_*D\\,E_{\\widehat Q}M_f+4F_*^2D\n \\le20F_*^2D.\n \\tag{SM11}\n\\]\n\nThe first line is where all four source slots and both hub weights being the same f matter. Summing the shifted fourth source returns T_w before any normalization. The proof does not replace the original collision law by a sourced-pair-plus-vacuum law.\n\nWriting R_f^- = max(-R_f,0), SM10--SM11 give the useful two-sided budget\n\\[\n \\boxed{\\quad\n \\frac{\\mathfrak R_f^-}{D}\n \\le E_{\\widehat Q}M_f^2\n \\le20F_*^2+\\frac{\\mathfrak R_f^-}{D}.\n \\quad}\n \\tag{SM12}\n\\]\nThe left inequality follows from P_f >= 0. Thus a family has a uniform bound E M_f^2 / F_*^2 exactly when it has a uniform bound R_f^- /(D F_*^2), up to the additive constant twenty.\n\nIn particular, the explicitly sufficient hypothesis\n\\[\n \\mathfrak R_f\\ge-KF_*^2D\n \\quad\\Longrightarrow\\quad\n E_{\\widehat Q}M_f^2\\le(20+K)F_*^2\n \\tag{SM13}\n\\]\ndoes not require that C or B be nonnegative separately. It has not been established for the critical cubic family. A statement of SM13 is an interface, not a proof of its premise.\n\n## 4. What the averaged B term measures\n\nThere is a common-law expression for B which avoids comparing two unrelated current draws. Draw the original double-vacuum currents once and retain their complete component partition Pi. For a component S write\nL_S=V-V_{H\\setminus S}, m_S=sum_{z in S}f_z. For disjoint components S,T put\nJ_{ST}=V-V_{H\\setminus S}-V_{H\\setminus T}+V_{H\\setminus(S union T)}.\n\nConditional on the complete record of C_w, the unrevealed currents on its complement are exactly fresh sourceless currents there. Hence, on the same original draw,\n\\[\n B_{zw}=E^{00}\\!\\left[\n {\\bf1}_{\\{C_z=C_w\\}}L_{C_z}^2+\n {\\bf1}_{\\{C_z\\ne C_w\\}}\n \\big\\{L_{C_z}^2-(L_{C_z}-J_{C_zC_w})^2\\big\\}\n \\right].\n \\tag{SM14}\n\\]\nAll free variances in this formula belong to deterministic induced graphs specified by the revealed sets.\n\nThe off-diagonal part of B_zw need not be symmetric before its expectation. After summing the symmetric weights f_z f_w, exchange the ordered components S,T. Since L_{S union T}=L_S+L_T-J_ST, this yields exactly\n\\[\n \\boxed{\\quad\n \\mathfrak B_f=E^{00}\\!\\left[\n \\sum_{S\\in\\Pi}m_S^2L_S^2+\n \\sum_{\\substack{S,T\\in\\Pi\\\\S\\ne T}}m_Sm_TJ_{ST}L_{S\\cup T}\n \\right].\n \\quad}\n \\tag{SM15}\n\\]\nThe second sum is ordered. There is no extra factor two. Every variance loss L is nonnegative by GKS, but J_ST has no sign supplied by GKS. Positivity of the full weighted expectation, or cancellation with C_f, remains a legitimate possible route.\n\n## 5. A short forest calibration with proof\n\nOn a finite forest, no cumulant monotonicity theorem is needed. For four marked occurrences in one tree component, let T(a,b,c,d) be their minimal subtree and let k_e count how many occurrences lie on one side of its edge e. Independent tree bond variables give\n\\[\n Q_4(a,b,c,d)\n =2\\prod_{e\\in T(a,b,c,d)}(\\tanh J_e)^{\\min(k_e,4-k_e)}.\n \\tag{SM16}\n\\]\nIf the marked locations lie in different independent tree components, the joint cumulant is zero. The empty product is one, so all-equal marks give two. For a quick derivation, the raw four-spin moment has exponent k_e modulo two. Among the three pair products, one has precisely these exponents and cancels that raw moment; the other two agree and have the exponents in SM16. The same argument permits coincident marks and a zero-length central segment.\n\nDeleting vertices from a forest either leaves all four marked sites connected, preserving their unique paths and the displayed kernel, or separates/removes some marks and makes the relevant term zero. Therefore q_z^A <= q_z on every induced A, with original nonnegative f and the zero convention. GKS similarly gives F_z^A <= F_z. Thus every C_zw >= 0.\n\nThere is also a positive path expansion for the scalar variance:\n\\[\n V_U=\\sum_{a,b}f_af_b\n \\left(\\prod_{e\\in[a,b]} \\tanh J_e\\right)\n {\\bf1}_{\\{[a,b]\\subset U\\}}.\n\\]\nThe path includes both endpoints and includes the singleton path when a=b; pairs in different forest components contribute zero. It follows, for disjoint S,T, that\n\\[\n J_{ST}=\\sum_{a,b}f_af_b\n \\left(\\prod_{e\\in[a,b]}\\tanh J_e\\right)\n {\\bf1}_{\\{[a,b]\\cap S\\ne\\varnothing,\\ [a,b]\\cap T\\ne\\varnothing\\}}\n \\ge0.\n \\tag{SM17}\n\\]\nSM14 or SM15 now gives B_zw >= 0 and B_f >= 0. Therefore\n\\[\n \\boxed{\\quad\n \\mathfrak R_f\\ge0,\\qquad\n E_{\\widehat Q}M_f^2\\le20F_*^2\n \\quad\\hbox{on every finite forest.}\\quad}\n \\tag{SM18}\n\\]\n\nThis is a calibration of the same-source contraction. It does not replace the actual cubic current graph by a spanning tree. It is compatible with the peer's fixed-six-mark tree obstruction to cancelling TH into only its bubble and bond-response terms: SM10 retains a different, source-smeared pair of positive terms.\n\n## 6. A cyclic pathwise obstruction, with its exact scope\n\nTake vertices a,b,z,w and edges ab,az,zb,aw,wb, all with tanh J=1/2. Start with f_a=f_b=1 and f_z=f_w=0. Integrating the two length-two paths gives\n\\[\n G_{ab}^{H}=11/14,\\qquad\n G_{ab}^{H\\setminus z}=G_{ab}^{H\\setminus w}=2/3,\\qquad\n G_{ab}^{H\\setminus\\{z,w\\}}=1/2,\n\\]\nand therefore\n\\[\n V=25/7,\\quad V_{-z}=V_{-w}=10/3,\\quad V_{-z-w}=3,\\quad\n J_{\\{z\\},\\{w\\}}=-2/21.\n \\tag{SM19}\n\\]\nFor example, G_ab^H = tanh(atanh(1/2)+2 atanh(1/4)). Removing z after w loses 1/3 of the variance, whereas removing z first loses only 5/21. This disproves the deterministic variance-supermodularity step for general graphs.\n\nThe obstruction is not caused solely by zero hub weights. If f_z=f_w=epsilon while the other two weights remain one, direct substitution gives\nJ_{z,w}=(-2+8 epsilon+24 epsilon^2)/21, which is negative for 0 <= epsilon < 1/6, including strictly positive sources.\n\nThe double-vacuum event with sole occupied edge ab has C_z={z}, C_w={w}, and positive exact probability\n\\[\n P^{00}(\\operatorname{supp}(n_1+n_2)=\\{ab\\})\n =\\frac{(1/4)(3/4)^4}{(1+2(1/2)^3+(1/2)^4)^2}\n =9/196.\n\\]\nAt epsilon=0, its off-diagonal integrand in SM14 is\n\\[\n (5/21)^2-(1/3)^2=-8/147<0.\n \\tag{SM20}\n\\]\nThe event probability follows by taking both current parity subgraphs empty; conditioned on this, union occupations are independent Bernoulli variables of parameter tanh(J)^2.\n\nThis is a negative contribution on a possible original vacuum record. It does not show that B_zw, B_f, C_f, or R_f has negative expectation. At epsilon=0 the two hub weights also remove this particular term from the fully f-weighted sum. For positive epsilon, that term survives, but other roots and records remain. The exact calibrations below in fact give positive B_f and R_f for the tested versions of this graph. No critical-lattice or asymptotic conditional-law counterexample is asserted.\n\nThere is a second unresolved shortcut: q_z^A <= q_z on arbitrary graphs would follow from the raw fourth-Ursell coupling monotonicity input discussed in the repository's CJN audits. Those audits identify a false auxiliary assertion in the inspected proof without refuting the theorem itself. This note neither restores that proof input nor assumes its conclusion. The forest proof above is independent.\n\n## 7. Conditional critical consequence and order of limits\n\nFor the prescribed critical free state on Z^3, take a fixed nonzero nonnegative smooth compact profile f with a positive core and f_R(x)=f(x/R). Let chi_R be the centered box susceptibility in the existing source convention. The retained [potential comparison][SE] and the peer [positive-core occupation estimate][OC] give\n\\[\n \\sup_z(G_{\\rm crit}f_R)_z\\le C_f\\chi_R,\\qquad\n E_{\\widehat Q_R}M_{f_R}\\ge c_f\\chi_R.\n \\tag{SM21}\n\\]\nThe lower bound follows by multiplying the core occupation bound by a positive lower bound of f on that core. The finite-box upper potential is bounded by the critical potential through GKS. These are previously proved inputs; no power-law exponent or positive Binder amplitude is assumed.\n\nFix R, hence the finite source support and all coefficients, before exhausting by free outer boxes H. The original complete-current support law under the endpoint mixture and E4 has the fixed-R limit proved in [CPB29][CPB]. The source normalization has D_H -> D_R > 0. Since 0 <= M_f <= W_R, both its first and second moments pass by bounded convergence of the actual component law. This is not an interchange of R and the outer limit.\n\nA sufficient form of the outstanding remainder estimate, requiring no separate limit for the two signed summands, is\n\\[\n \\limsup_{H\\uparrow\\mathbb Z^3}\n \\frac{(\\mathfrak R_{f_R,H})^-}{D_{f_R,H}\\chi_R^2}\\le K_f\n \\quad\\hbox{for all sufficiently large }R,\n \\tag{SM22}\n\\]\nwith K_f independent of R. SM12 and the uniform potential bound would then give E_{\\widehat Q_R}M_{f_R}^2 <= (20 C_f^2+K_f) chi_R^2. Conversely, the same actual second-moment bound implies SM22, up to its constant, by the left inequality in SM12 and the same fixed-R passage. Thus SM22 locates the missing estimate in the original units.\n\nUnder that unproved premise, Paley--Zygmund and SM21 would imply\n\\[\n \\widehat Q_R\\!\\left(M_{f_R}\\ge \\tfrac12c_f\\chi_R\\right)\n \\ge\\frac{c_f^2}{4(20C_f^2+K_f)}>0.\n \\tag{SM23}\n\\]\nMore generally, if an actual nonnegative observable Y_R on the same conditional record satisfies Y_R <= a_f M_{f_R} and E Y_R >= b_f chi_R, then the same premise implies\n\\[\n \\widehat Q_R\\!\\left(Y_R\\ge\\tfrac12 b_f\\chi_R\\right)\n \\ge\\frac{b_f^2}{4a_f^2(20C_f^2+K_f)}.\n \\tag{SM24}\n\\]\nThis would apply to a positive-core occupied-branch count or weighted count once its previously established mean bound and deterministic domination are inserted. It does not apply to an unbounded source-excluding observer by assertion.\n\nWithout SM22, the retained unconditional finite bound is only\n\\[\n E_{\\widehat Q}M_f^2\\le W\\,E_{\\widehat Q}M_f\\le4WF_*,\n \\qquad\n Q(E4\\cap\\{Y\\ge s\\})=\\frac{D}{2V^2}\\,\n       \\widehat Q(Y\\ge s).\n \\tag{SM25}\n\\]\nFor compact f_R, this gives order R^3 chi_R instead of chi_R^2. Even the hypothetical positive conditional quantile in SM23--24 keeps the unknown factor D/(2V^2) in the original unconditioned law. It would not by itself prove a positive Binder amplitude, a native odd-branch capacity bound, or the non-Gaussian conformal scaling limit.\n\n## 8. Exact finite calibrations and source scope\n\nThe companion exact-loop-check.js evaluates seven fixed finite fixtures using BigInt rational arithmetic. For each induced graph it separately computes spin moments and the complete double-vacuum component distribution. A single-current parity subgraph has probability proportional to the product of tanh J on its odd-current edges, with every vertex of the parity subgraph having even degree. Given two parity subgraphs, every edge odd in either is occupied, while edges even in both have independent union-occupation probability tanh(J)^2. This integrates all current multiplicities exactly; there is no count cutoff, floating-point tolerance, sampling, or asymptotic inference.\n\nThe fixtures are a triangle, a diamond with a direct terminal edge at two source choices, a four-cycle with unequal sources, two diamond cases with zero hub sources, and a four-cycle with two opposite source sites. The spin/deletion expression for SC and the full SM10 decomposition match exactly on all induced graphs and fixtures. Both weighted C_f and B_f are positive in these seven cases. Selected normalized second moments are 3027/2107, 1324372/1010025, and 117736367/100042725 times F_*^2 for the triangle, uniform-source diamond, and diamond with sources (10,10,1,1), respectively. The complete rational output, including the hub matrix in the last three checks, is preserved with the driver. The displayed general derivations do not depend on this finite list.\n\nThe principal retained sources are SC, HP, CPB29, SE29 and OC, with exact commit/path/blob/byte/SHA identities and actual reading scope in the companion source ledger. SC(4)--(7a), HP(15b),(18), the CPB fixed-source support passage, the SE potential comparison, and OC's core lower bound were reconstructed in the present or immediately preceding completed work. The new identities SM7--15 and the short forest argument were derived here. Neither the current Hessian inequality nor the older TH six-point sign is needed for them.\n\nFor comparison and error avoidance, the complete selected TH, its tree obstruction, cluster-gluing note, hub upper note, and the CJN reassessments were read. The previously read native-prediction note was revisited only in its two-hub comparison sections during this task; no collision law was replaced by its one-pair law. This is a bounded scope comparison, not a claim of exhaustive literature novelty or a review of every other unit.\n\nAt draft freeze the shell environment was offline. The manuscript, exact driver, rational output and ledger are retained as complete strings in the session store and sent to the coordinating investigator for independent review and later persistence. No repository, other unit, remote ref or Forum was written by this investigator. Existing frozen batch29 and batch30 manuscripts were not changed. The actual critical remainder estimate SM22 remains open.\n\n[SC]: https://github.com/ACACIA0047/ising-model/blob/96a3713d1d218cd7ff91208f6275fdaed3a4d859/research/critical-3d-ising-conformal-limit-defect/work/current-separator-clearing.md\n[HP]: https://github.com/ACACIA0047/ising-model/blob/96a3713d1d218cd7ff91208f6275fdaed3a4d859/research/critical-3d-ising-conformal-limit/work/current-hit-prediction.md\n[CPB]: https://github.com/ACACIA0047/ising-model/blob/3697a11d80889fd7528b783d0475c0cf00db55ff/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/collision-conditioned-branch-mass.md\n[SE]: https://github.com/ACACIA0047/ising-model/blob/3697a11d80889fd7528b783d0475c0cf00db55ff/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/signed-native-energy-geometric-obstruction.md\n[OC]: https://github.com/ACACIA0047/ising-model/blob/995e3259167d8cbda3e8b6b28ae0d73178d0737a/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/critical-collision-occupation-budget.md\n"
+      },
+      "canonical": {
+        "path": "work/collision-mass-signed-remainder.md",
+        "bytes": 22621,
+        "lines": 349,
+        "sha256": "38c157fcd538edac84f5ffe906a6ee1e164426a96bb7244f1793af0f892f3f07",
+        "git_blob_sha": "c979d46cbec1fa60fd524d72a55d55d31984e2a8"
+      },
+      "canonical_binding": {
+        "bytes": 4449,
+        "lines": 54,
+        "sha256": "ee210e0159b4a742674fea6aa482b0224f7c5e0a34a8679103304880cd8a05ab",
+        "git_blob_sha": "5d39171e774a01a397b9d82991430c4191c69e8f",
+        "record": {
+          "schema": "batch32-sm-canonical-bindings-v1",
+          "raw": {
+            "bytes": 21921,
+            "lines": 349,
+            "sha256": "68b0abd5171b2b93cff1716ab5fb86073945fb28fed49c66e36ec7ff822890dc",
+            "git_blob_sha": "c0d74f151747b5511f256964ec95583c36146643",
+            "remote_blob_verified": true
+          },
+          "canonical": {
+            "path": "work/collision-mass-signed-remainder.md",
+            "bytes": 22621,
+            "lines": 349,
+            "sha256": "38c157fcd538edac84f5ffe906a6ee1e164426a96bb7244f1793af0f892f3f07",
+            "git_blob_sha": "c979d46cbec1fa60fd524d72a55d55d31984e2a8"
+          },
+          "author_ledger": {
+            "bytes": 15668,
+            "lines": 207,
+            "sha256": "a482ec253923d1457030b6c55117948b8e8e53c1828408f593b6332bea6f22ce",
+            "git_blob_sha": "e0b87eb55a43f587262c123ed2cca65d7e2636cc",
+            "remote_blob_verified": true
+          },
+          "replacements": [
+            {
+              "from": "Research date: 2026-10-08. Unit: Ising 3.3.2. Author of this derivation: the frontier-intake investigator. This is a new contribution draft; independent review is pending. The coordinating investigator requested the second-moment problem and separately suggested a possible source-exchange inequality. That unproved inequality is not an input here.",
+              "to": "Research batch 32, **Ising 3.3.2**, 2026-10-08. This derivation is by frontier_intake. The [complete non-author review](review-collision-mass-signed-remainder.md) is by occupied_proof_review; its earlier CPB authorship is disclosed there. The [source index](../input/batch32-source-index.json) binds the complete author text, exact canonical replacements and source-reading scopes. Root requested the second-moment problem and separately suggested an unproved source-exchange inequality; that inequality is not an input to this proof. The full fixed-lattice conformal-limit target remains open."
+            },
+            {
+              "from": "Without SM22, the retained unconditional finite bound is only",
+              "to": "Without SM22, the finite bound requiring no further hypothesis, still under the collision-conditioned law, is only"
+            },
+            {
+              "from": "The companion exact-loop-check.js evaluates seven fixed finite fixtures using BigInt rational arithmetic.",
+              "to": "The [exact rational driver](../checks/collision-remainder-exact.js) evaluates seven fixed finite fixtures using BigInt rational arithmetic."
+            },
+            {
+              "from": "The complete rational output, including the hub matrix in the last three checks, is preserved with the driver.",
+              "to": "The [complete rational output](../checks/collision-remainder-exact-output.json), including the hub matrix in the last three checks, accompanies the driver."
+            },
+            {
+              "from": "with exact commit/path/blob/byte/SHA identities and actual reading scope in the companion source ledger.",
+              "to": "with exact commit/path/blob/byte/SHA identities and actual reading scope in the [source index](../input/batch32-source-index.json)."
+            },
+            {
+              "from": "At draft freeze the shell environment was offline. The manuscript, exact driver, rational output and ledger are retained as complete strings in the session store and sent to the coordinating investigator for independent review and later persistence. No repository, other unit, remote ref or Forum was written by this investigator. Existing frozen batch29 and batch30 manuscripts were not changed. The actual critical remainder estimate SM22 remains open.",
+              "to": "Preparation and exact rational execution used pure JavaScript while the shell backend was offline. The transient stores were subsequently cleared. The complete frozen author manuscript, driver, output and source ledger were recovered from collaboration messages and checked against their recorded byte identities. Under a later explicit, limited storage assignment, the author created only the two immutable raw-manuscript and raw-ledger blobs; root handles canonical objects and publication. The source index preserves the raw historical storage and draft-number wording without treating it as the current publication state. Existing frozen batch29 and batch30 manuscripts were not changed. The actual critical remainder estimate SM22 remains open."
+            }
+          ],
+          "exact_inverse_verified": true,
+          "unchanged_display_blocks": 32,
+          "unchanged_tags": 25,
+          "scope": "Six provenance, publication-link and conditional-law wording replacements only; every displayed mathematical block is unchanged. Canonical independent review pending at this binding creation."
+        }
+      },
+      "raw_to_canonical_and_inverse_exact": true,
+      "unchanged_display_blocks": 32,
+      "unchanged_SM_tags": 25,
+      "mathematical_scope": "Finite free zero-field graphs, finite nonnegative pair couplings, nonzero nonnegative original source, ordered and repeated physical marks, two original sourced currents and the actual complete-component collision-conditioned law. Exact second-moment decomposition, finite forest bound, and only a pathwise cyclic deletion obstruction. SM22 remains unproved."
+    },
+    "SB": {
+      "author": "branch_energy_audit",
+      "previous_contribution_disclosure": "Earlier OL/WB authorship does not make those old proofs independently reviewed here.",
+      "root_scope": "Root fully read and reconstructed the complete raw and canonical companion and the finite clock primary proof and its written review.",
+      "raw_author": {
+        "bytes": 18848,
+        "lines": 258,
+        "sha256": "dafb2e102b2dd5c781a337fdbcb428ff1052b1f1bb45938951c38ef3837ac5fd",
+        "git_blob_sha": "9bab9d01acc0ed1c55b89e85fadbd13648e26ea1",
+        "complete_text": "# Clock monotonicity and the remaining variance-loss budget\n\nResearch batch 32, Ising 3.3.2, 2026-10-08. New companion contribution by branch_energy_audit. Complete non-author review is pending. This note leaves the frozen signed-remainder manuscript unchanged: its derivation did not assume general fourth-deficit monotonicity. The separately proved clock comparison is now supplied as a new input. The original fixed-lattice non-Gaussian conformal-limit target remains open.\n\nThe clock theorem makes the cross-loss term in the self-source collision calculation nonnegative on every finite ferromagnetic graph. It also makes the full product loss nonnegative. Consequently the unknown second-moment budget can be written using only the negative part of the averaged squared-variance-loss difference. No sign or uniform critical bound for that remaining difference is proved here.\n\n## 1. Finite law and unchanged sources\n\nLet H be a finite free zero-field Ising graph with finite nonnegative pair couplings J. Fix f >= 0, not identically zero. In every induced graph A use exactly the surviving coefficients f restricted to A. Define\n\\[\n X_f=\\sum_{a\\in H}f_a\\sigma_a,\\quad\n V=\\langle X_f^2\\rangle_H,\\quad\n D=-\\kappa_{4,H}(X_f),\\quad\n F_z=\\langle X_f\\sigma_z\\rangle_H,\\quad\n q_z=-\\kappa_{4,H}(X_f,X_f,X_f,\\sigma_z),\\quad\n F_*=\\max_{z\\in H}F_z.\n \\tag{SB1}\n\\]\nThe nonnegative four-point kernel gives q_z >= 0 and D=sum_z f_z q_z >= 2 sum_z f_z^4 > 0. All repeated source occurrences are included.\n\nThe original probability Q samples four ordered physical marks a,b,c,d with weight f_a f_b f_c f_d G_ab G_cd / V^2 and then exactly two independent currents with source boundaries a triangle b and c triangle d. Terms of zero weight are omitted. Let E4 be the event that all four physical marks belong to one full positive-union component K. Retain each marked location when its source parity cancels. Thus\n\\[\n \\delta=Q(E4)=\\frac{D}{2V^2},\\qquad\n \\widehat Q=Q(\\,\\cdot\\mid E4),\\qquad\n M_f(K)=\\sum_{z\\in K}f_z.\n \\tag{SB2}\n\\]\nThis is the same law as SM2 in [the signed-remainder companion][SM]. An auxiliary double-vacuum deletion used below is not part of the definition of Q. No source-pair-plus-vacuum, Palm, native odd-component or tilted law replaces this collision-conditioned law.\n\n## 2. The independently proved fourth-order comparison\n\nThe primary input is [Signed energy product bound][CLK], read in full at repository commit 29b0c25b8764898bb24a2923ecec48dee1841edc. Its finite proof supplies, for arbitrary finite real couplings kappa and nonnegative J >= |kappa|, the normalized comparison\n\\[\n |U_{4,\\kappa}(a,b,c,z)|\\le -U_{4,J}(a,b,c,z).\n \\tag{SB3}\n\\]\nRepeated vertices and zero couplings are allowed. This statement does not depend on the qualified general-order CJN proof.\n\nHere is the relevant reconstruction, retaining its normalization. For independent Ising replicas sigma,tau set\nz_x=(sigma_x+tau_x)/2+i(tau_x-sigma_x)/2. These variables range over the four-state clock group, and sigma_x sigma_y+tau_x tau_y=2 cos(theta_x-theta_y). For an integer charge vector q let f_q(theta)=cos(q dot theta). The uniform duplicated clock group has the positivity property\n\\[\n E_{\\theta,\\phi}\\prod_{j=1}^m\n       [f_{q_j}(\\theta)+\\varepsilon_jf_{q_j}(\\phi)]\\ge0,\n \\qquad \\varepsilon_j\\in\\{-1,1\\}.\n \\tag{SB4}\n\\]\nTo see this, write theta=(pi/4)(a+b), phi=(pi/4)(a-b), with a,b modulo eight and the same coordinatewise parity. The map has two preimages per vertex and sends uniform measure to independent uniform clock configurations. Sums of characters become twice a cosine product; differences become minus twice a sine product. If r is the number of differences and F(a) is the resulting product of cosines and sines, the integral is\n2^m (-1)^r 32^{-|H|} sum_p (sum_{a congruent p mod 2} F(a))^2.\nIt is nonnegative for even r. For odd r, inversion a -> -a preserves every parity class and makes each inner sum zero.\n\nPut g_e(theta)=cos(theta_x-theta_y) for e=xy. The clock system at couplings L has density proportional to exp(2 sum_e L_e g_e). For the two systems the exponent splits as\n\\[\n \\sum_e(J_e+\\kappa_e)[g_e(\\theta)+g_e(\\phi)]\n +\\sum_e(J_e-\\kappa_e)[g_e(\\theta)-g_e(\\phi)].\n\\]\nThe coefficients are nonnegative. The exponential series is absolutely convergent since all characters are bounded and the graph and couplings are finite. Expanding it and using SB4 with one extra character sum or difference proves\n\\[\n {\\cal Z}_J{\\cal Z}_\\kappa\n       (\\langle f_q\\rangle_J^{\\rm clk}\n          \\pm\\langle f_q\\rangle_\\kappa^{\\rm clk})\\ge0.\n\\]\nThe mixed product of partition functions is retained and is strictly positive; division gives\n\\[\n |\\langle f_q\\rangle_\\kappa^{\\rm clk}|\n \\le \\langle f_q\\rangle_J^{\\rm clk}.\n\\]\nThe two-replica identity for the all-plus charge is\n\\[\n \\left\\langle\\cos(\\theta_a+\\theta_b+\\theta_c+\\theta_z)\n                         \\right\\rangle_L^{\\rm clk}\n     =-\\tfrac12 U_{4,L}(a,b,c,z).\n\\]\nIt is a pointwise replica calculation followed by expectation and remains valid for repeated labels. This proves SB3, including the factor one in the deficit comparison.\n\nIn particular, if A is an induced subgraph and a,b,c,z lie in A, cut every edge incident to H minus A on the original vertex set. The retained spins have precisely the free A law. Apply SB3 with these nonnegative cut couplings and the original J. This gives\n\\[\n 0\\le -U_{4,A}(a,b,c,z)\\le -U_{4,H}(a,b,c,z).\n\\]\nMultiply by the unchanged nonnegative f_a f_b f_c and sum only a,b,c in A; enlarging that sum to H is allowed because every full-graph kernel is nonnegative. For z outside A define q_z^A=0. Ordinary GKS gives the parallel statement for F. Hence, for every deterministic A subset H,\n\\[\n 0\\le q_z^A\\le q_z,\\qquad\n 0\\le F_z^A\\le F_z,\\qquad\n 0\\le F_z^Aq_z^A\\le F_zq_z.\n \\tag{SB5}\n\\]\nThis proof handles the source restriction explicitly. It does not replace f restricted to A by a newly chosen profile. Since SB5 holds for every set, it also holds pointwise for a random deleted set, without any association assertion about current events.\n\n## 3. Clearing identities and the reduced budget\n\nDraw two independent sourceless currents in H, let C_w be their complete component of the physical root w, and put A=H minus C_w. An isolated root is included in C_w. Write E_w^{00} for this auxiliary law. If z is deleted, F_z^A,q_z^A and all rooted quantities in A are zero. Otherwise the quantities in A use the actual free induced graph.\n\nUse the unnormalized collision masses T_z,T_zw from SM3 and the mixed-source mass T_w^{[z]} from SM4, whose source slots are (f,f,f,delta_z). The exact identities retained in SM3--SM6 are\n\\[\n \\begin{gathered}\n q_z-E_w^{00}q_z^A=2T_w^{[z]},\\qquad\n \\sum_z f_zT_w^{[z]}=T_w,\\qquad\n E_w^{00}(F_z-F_z^A)=F_wG_{zw},\\\\\n T_z-E_w^{00}T_z^A=T_{zw},\\qquad\n D E_{\\widehat Q}M_f=2\\sum_z f_zT_z,\\qquad\n E_{\\widehat Q}M_f\\le4F_* .\n \\end{gathered}\n \\tag{SB6}\n\\]\nThey keep all ordered source sums and physical coincidences. T_w^{[z]} is never divided by q_z. These are exact clearing/switching identities, not assertions obtained by inserting an arbitrary extra event into a one-pair identity.\n\nFor the squared scalar variance loss define\n\\[\n \\begin{gathered}\n \\Gamma_z(H)=E_z^{00}(V-V_{H\\setminus C_z})^2,\\qquad\n 2T_z=4F_zq_z-6\\Gamma_z(H),\\\\\n A_{zw}=F_zq_z-E_w^{00}(F_z^Aq_z^A),\\\\\n B_{zw}=\\Gamma_z(H)-E_w^{00}\\Gamma_z(A),\\qquad\n C_{zw}=E_w^{00}[(F_z-F_z^A)(q_z-q_z^A)],\\\\\n \\mathfrak A_f=\\sum_{z,w}f_zf_wA_{zw},\\quad\n \\mathfrak B_f=\\sum_{z,w}f_zf_wB_{zw},\\quad\n \\mathfrak C_f=\\sum_{z,w}f_zf_wC_{zw}.\n \\end{gathered}\n \\tag{SB7}\n\\]\nGamma_z(A), when z survives, uses a fresh double-vacuum draw in A. It does not resample in H. All two-hub sums are ordered.\n\nSubtract the displayed identity for 2T_z after deletion and apply SB6. Expand the product loss using\nuv-u'v'=u(v-v')+v(u-u')-(u-u')(v-v').\nThe exact SM8--SM9 identities become\n\\[\n \\begin{gathered}\n 2T_{zw}=4A_{zw}-6B_{zw},\\\\\n A_{zw}=2F_zT_w^{[z]}+q_zF_wG_{zw}-C_{zw},\\\\\n D E_{\\widehat Q}M_f^2=4\\mathfrak A_f-6\\mathfrak B_f.\n \\end{gathered}\n \\tag{SB8}\n\\]\nNo sign of B was used in this calculation.\n\nSB5 makes every A_zw and C_zw nonnegative. Moreover, pointwise 0 <= q_z-q_z^A <= q_z, so SB6 gives\n\\[\n \\begin{aligned}\n 0\\le\\mathfrak C_f\n &\\le\\sum_{z,w}f_zf_wq_z\\,E_w^{00}(F_z-F_z^A)\\\\\n &=\\sum_zf_zq_z\\sum_wf_wF_wG_{zw}\\\\\n &\\le F_*\\sum_zf_zq_zF_z\n \\le F_*^2D .\n \\end{aligned}\n \\tag{SB9}\n\\]\nNo second-moment bound is used in SB9.\n\nSum the second line of SB8, discard the now nonnegative C term for an upper bound, and sum the shifted fourth source before estimating it:\n\\[\n \\begin{aligned}\n 0\\le\\mathfrak A_f\n &\\le2F_*\\sum_wf_w\\sum_zf_zT_w^{[z]}\n      +\\sum_zf_zq_z\\sum_wf_wF_wG_{zw}\\\\\n &\\le2F_*\\sum_wf_wT_w+F_*^2D\\\\\n &=F_*D E_{\\widehat Q}M_f+F_*^2D\n \\le5F_*^2D .\n \\end{aligned}\n \\tag{SB10}\n\\]\nUsing the same f in the four source slots and in both hub weights is essential to the contraction sum_z f_z T_w^{[z]}=T_w.\n\nFor x^- = max(-x,0), SB8--SB10 give the claimed two-sided estimate:\n\\[\n \\boxed{\\qquad\n \\frac{6\\mathfrak B_f^-}{D}\n \\le E_{\\widehat Q}M_f^2\n \\le20F_*^2+\\frac{6\\mathfrak B_f^-}{D}.\n \\qquad}\n \\tag{SB11}\n\\]\nFor the lower bound, if B_f is negative use A_f >= 0 in the exact identity; if B_f is nonnegative the assertion reduces to positivity of M_f squared. The upper bound follows by replacing minus B_f by B_f^- and using SB10. This reasoning does not discard a signed term in the wrong direction.\n\nFor comparison with the unchanged SM remainder R_f=4C_f+6B_f, SB9 also yields\n\\[\n \\mathfrak R_f^-\\le6\\mathfrak B_f^-\n \\le\\mathfrak R_f^-+4\\mathfrak C_f\n \\le\\mathfrak R_f^-+4F_*^2D .\n \\tag{SB12}\n\\]\nThe middle inequality follows directly by considering B_f >= 0 and B_f < 0. Thus the old remainder and the new remaining term have equivalent negative-part budgets at the potential scale. The main improvement is that the first loss has a proved sign on arbitrary finite ferromagnetic graphs; the theorem has not proved that either B_f or R_f is nonnegative.\n\n## 4. Fixed-scale critical passage and the remaining criterion\n\nUse exactly the critical setting retained in SM Section 7: the prescribed infinite critical free state on Z^3, a fixed nonzero nonnegative smooth compact profile f with a positive core, and f_R(x)=f(x/R). Write chi_R for the centered box susceptibility of this infinite state. Fix R and all source coefficients before exhausting by true free outer boxes H containing their full support.\n\nThe retained potential comparison and the fixed-source actual conditional-law passage give\n\\[\n F_{*,R,H}\\le C_f\\chi_R,\\qquad\n D_{R,H}\\longrightarrow D_R>0,\\qquad\n E_{\\widehat Q_{R,H}}M_{f_R}^2\n       \\longrightarrow E_{\\widehat Q_R}M_{f_R}^2 .\n \\tag{SB13}\n\\]\nThe potential bound uses GKS comparison with the infinite critical covariance. The moment passage follows from the adopted complete-current support construction at fixed R: M_{f_R} is bounded by W_R=sum_x f_R(x), independently of the outer box. No limiting law of a signed deletion summand, no uniform-in-R convergence rate, and no interchange with the large-R limit is asserted.\n\nDefine the nonnegative extended number\n\\[\n b_R=\\limsup_{H\\uparrow\\mathbb Z^3}\n        \\frac{(\\mathfrak B_{f_R,H})^-}\n             {D_{f_R,H}\\chi_R^2}.\n \\tag{SB14}\n\\]\nTaking the fixed-R limit in SB11, with the uniform potential bound, gives\n\\[\n \\boxed{\\qquad\n 6b_R\\le\n \\frac{E_{\\widehat Q_R}M_{f_R}^2}{\\chi_R^2}\n \\le20C_f^2+6b_R .\n \\qquad}\n \\tag{SB15}\n\\]\nFor the left inequality use convergence of the middle moment before taking the limsup of the nonnegative budget. For the right one can take the limsup of the finite upper bounds. Thus the assertions of a uniform bound on the actual normalized second moment, a uniform bound on b_R, and the original SM22 remainder criterion are equivalent, up to the displayed constants. SB12 gives the direct equivalence with SM22 as well.\n\nThe required bound sup_{R sufficiently large} b_R < infinity is not established here. If b_R <= K_f were proved, the retained positive-core mean lower bound E_{\\widehat Q_R}M_{f_R} >= c_f chi_R and Paley--Zygmund would give\n\\[\n \\widehat Q_R(M_{f_R}\\ge\\tfrac12c_f\\chi_R)\n \\ge \\frac{c_f^2}{4(20C_f^2+6K_f)} .\n \\tag{SB16}\n\\]\nThis is a conditional consequence with an unproved premise. The unconditioned original law still multiplies the displayed conditional probability by D_R/(2V_R^2). Therefore even that premise would not by itself provide a positive Binder amplitude or solve the non-Gaussian conformal-limit problem.\n\n## 5. What remains unsigned, and what the other new results control\n\nSM14--SM15 retain an exact common-double-vacuum representation of B_f. Its distinct-component contribution contains\n\\[\n J_{ST}=V-V_{H\\setminus S}-V_{H\\setminus T}\n              +V_{H\\setminus(S\\cup T)}.\n\\]\nThe clock comparison concerns a fourth cumulant. It does not make this mixed deletion difference of the second moment nonnegative. SM19--SM20 give a cyclic finite-graph negative J_ST and a negative contribution to the rooted squared-loss difference. Those calculations remain compatible with SB5. They do not prove that the fully averaged B_f is negative, and this note supplies neither such a counterexample nor a proof of its positivity. A genuine averaged estimate for B_f is still needed.\n\nFor orientation, the fresh main also contains the fully read thermal-contact theorem and its review, the thermal-shell theorem and review, the critical component tightness theorem and review, the escape theorem, and the critical-endpoint shell transport and review. None is a premise of SB3--SB12. Their laws, observers and directions distinguish them from the remaining criterion:\n\n- Thermal contact retains four fixed pairwise separated nonnegative profiles and their original collision-conditioned component-set law. It gives a lower occupation tail in a compact shell disjoint from all four source supports. Its bound is E exp(-A_c kappa_R N_R) <= C R^-4 and hence P(N_R <= 2 log R/(A_c kappa_R)) <= C R^-2. The thermal scale log R/kappa_R has no proved comparison with chi_R or even R. This is not an upper second moment for the self-source observer f_R.\n- The logarithmic escape refinement gives component-radius tightness at R^4/log^2 R, with fractional moments below one, under those separated-source laws. That scale is much larger than R. It does not improve the self-source compact deterministic bound M_{f_R} <= W_R or control its susceptibility-normalized second moment.\n- Critical endpoint shell transport retains a source-free coefficient-law variance correction. Its available C R^4 tau_R^2 allowance makes the specified capped-staircase lower certificate eventually zero. That statement is not an upper bound on the actual response, nor a bound on the different quantity B_f in SB7.\n- The new usable input here is the general finite clock comparison itself. It applies to overlapping and repeated sources and therefore gives SB5 for the self-source law, without transferring a separated-source estimate across normalizations.\n\nAll these critical results take outer exhaustion at fixed R before sending R to infinity. Reweighting a separated-profile collision law into a self-source collision law would require control of the corresponding fourth-deficit normalization ratio. No such ratio is inserted implicitly here.\n\n## 6. Source and role boundary\n\nThe finite derivation uses the actual self-contained clock proof, ordinary GKS, and the exact identities already reproduced in SM. It does not rely on a PASS label, general current positive association, a current event monotonicity shortcut, the qualified general-order CJN input, or an infinite parity conditioning argument.\n\nThe freshly read finite comparison and its review are bound at the exact main pin stated above:\n\n- [CLK] canonical proof: research/critical-3d-ising-conformal-limit-defect/work/signed-energy-product.md, Git blob 4b31d0e121b4678328a042b8ca4518afc62bb4b0, 11,241 UTF-8 bytes / 303 LF, SHA-256 2a3c6eef0db2f492692cfa6b7361482433ebbaad7b013b422488c223f8add4f5.\n- [CLKR] written review: research/critical-3d-ising-conformal-limit-defect/msg/signed-energy-product-review.md, Git blob ea7d2b39e8d9b95ac7eef359b0dc595babf773ef, 9,803 bytes / 163 LF, SHA-256 05986342cb7a4136782fc46922cd8bb50e5c240f15c409275679bab60f04f6b6. It was read in full as an audit cross-check; its verdict is not a proof input.\n- [SM] complete companion supplied for this batch: work/collision-mass-signed-remainder.md, immutable candidate Git blob c979d46cbec1fa60fd524d72a55d55d31984e2a8, 22,621 bytes / 349 LF, SHA-256 38c157fcd538edac84f5ffe906a6ee1e164426a96bb7244f1793af0f892f3f07. It was freshly read in full as the finite identity source and the retained critical-limit interface. At this intake it was not yet published on main. This is not an additional independent final review of SM.\n\nThe current separator-clearing proof was also fully read at the same main pin: defect/work/current-separator-clearing.md, blob 440d8d44244fcecfae0be17ece6f5d2b2bf9a54b, 13,361 bytes / 268 LF, SHA-256 ae85992fb50fd14ac09e8fe4b1958af2cd7fe5d5e7f5dab17cbbbe81d1cfd28b. Its complete-component identities agree with the retained SM identities; its later thermal-contact summary is not silently added to the frozen SM proof.\n\nThe auxiliary fresh reading just described was an exclusion and scope comparison. The current thermal-contact source is defect/msg/fourth-monotone-contact.md, blob ca1625997626e82dc570c00cac89561ab52135e0, SHA-256 b35326e68daff96034132c80c2229ad7df539d7668cf3f8a24923676bc15eddb; current work/critical-component-tightness.md in that unit is blob 99cf7a736cc936304fe10bfc8f072caabad07b11, SHA-256 585e66be8b0608ae0b1c0755d60e98d5d292ddfe2683ab2fdd928a110204f4e2. Their complete reviews and dependencies read during this intake are separately recorded in the reading ledger. The axial logarithmic peer deduction was freshly read in full, but its external primary theorems were not reopened in this task. The primary sharpness and GHS papers behind the thermal path were not freshly reopened either. No claim of a new independent primary-source audit of those asymptotic inputs is made.\n\nThe author previously contributed the occupied-branch local and weighted results. They are not used as independent proof premises here. This is a new contributed deduction; a different agent is assigned its non-author review. No other unit, remote reference, Forum entry, or frozen manuscript was changed in preparing it. No historical novelty beyond the stated new combination is claimed.\n\n[CLK]: https://github.com/ACACIA0047/ising-model/blob/29b0c25b8764898bb24a2923ecec48dee1841edc/research/critical-3d-ising-conformal-limit-defect/work/signed-energy-product.md\n[CLKR]: https://github.com/ACACIA0047/ising-model/blob/29b0c25b8764898bb24a2923ecec48dee1841edc/research/critical-3d-ising-conformal-limit-defect/msg/signed-energy-product-review.md\n[SM]: collision-mass-signed-remainder.md\n"
+      },
+      "canonical": {
+        "path": "work/collision-mass-vacuum-square-remainder.md",
+        "bytes": 19282,
+        "lines": 258,
+        "sha256": "a5c07848a409b68c72ddd7ee82c1ba417df84c640c688fe0e987f818b2d65a09",
+        "git_blob_sha": "858e202d49151814556553d45359d31920710184"
+      },
+      "canonical_binding": {
+        "bytes": 2981,
+        "lines": 31,
+        "sha256": "c2b109d1adb0c0fe44eddda5a2368ffe8c535505c69c8aabfdda1c42d0924327",
+        "git_blob_sha": "d4c5e1815a567edc94a41bf092c1b156e3c78f52",
+        "record": {
+          "schema": "batch32-SB-canonical-binding-v1",
+          "raw": {
+            "bytes": 18848,
+            "lines": 258,
+            "sha256": "dafb2e102b2dd5c781a337fdbcb428ff1052b1f1bb45938951c38ef3837ac5fd",
+            "git_blob_sha": "9bab9d01acc0ed1c55b89e85fadbd13648e26ea1",
+            "remote_blob_verified": true
+          },
+          "canonical": {
+            "path": "work/collision-mass-vacuum-square-remainder.md",
+            "bytes": 19282,
+            "lines": 258,
+            "sha256": "a5c07848a409b68c72ddd7ee82c1ba417df84c640c688fe0e987f818b2d65a09",
+            "git_blob_sha": "858e202d49151814556553d45359d31920710184"
+          },
+          "replacements": [
+            {
+              "from": "Research batch 32, Ising 3.3.2, 2026-10-08. New companion contribution by branch_energy_audit. Complete non-author review is pending. This note leaves the frozen signed-remainder manuscript unchanged: its derivation did not assume general fourth-deficit monotonicity. The separately proved clock comparison is now supplied as a new input. The original fixed-lattice non-Gaussian conformal-limit target remains open.",
+              "to": "Research batch 32, **Ising 3.3.2**, 2026-10-08. This companion is by branch_energy_audit, with a [complete non-author review](review-collision-mass-vacuum-square-remainder.md) by occupied_proof_review. The [source index](../input/batch32-source-index.json) binds the complete author text, exact provenance replacements and source-reading scopes. The frozen signed-remainder manuscript is unchanged: its derivation did not assume general fourth-deficit monotonicity. The independently reconstructed finite clock comparison is supplied here as a new input. The original fixed-lattice non-Gaussian conformal-limit target remains open."
+            },
+            {
+              "from": "The author previously contributed the occupied-branch local and weighted results. They are not used as independent proof premises here. This is a new contributed deduction; a different agent is assigned its non-author review. No other unit, remote reference, Forum entry, or frozen manuscript was changed in preparing it. No historical novelty beyond the stated new combination is claimed.",
+              "to": "The author previously contributed the occupied-branch local and weighted results. They are not used as independent proof premises here. This is a new contributed deduction, independently reviewed by occupied_proof_review, who did not contribute to its derivation. After draft freeze, root gave the author a one-object storage assignment to create only the immutable raw SB blob; canonical assembly and publication remain root's responsibility. No other unit, remote reference, Forum entry, or frozen manuscript was changed in preparing it. No historical novelty beyond the stated new combination is claimed."
+            }
+          ],
+          "exact_inverse_verified": true,
+          "display_blocks_identical": 22,
+          "SB_tags_identical": 16,
+          "scope": "Two provenance-only replacements. All mathematics and the full dependency scope remain unchanged. Complete canonical non-author review pending at binding creation."
+        }
+      },
+      "raw_to_canonical_and_inverse_exact": true,
+      "unchanged_display_blocks": 22,
+      "unchanged_SB_tags": 16,
+      "mathematical_scope": "Independently reconstruct the finite clock fourth-Ursell coupling comparison; restrict surviving source coefficients in each actual induced domain; prove C_f and A_f nonnegative and reduce the equivalent actual conditional second-moment criterion to B_f^-. No general-order CJN theorem, general averaged-B sign, critical uniform B-budget or conformal-limit closure is inferred."
+    }
+  },
+  "complete_non_author_reviews": {
+    "SM": {
+      "reviewer": "occupied_proof_review",
+      "path": "work/review-collision-mass-signed-remainder.md",
+      "bytes": 26311,
+      "lines": 205,
+      "sha256": "f8fbc1e78017658f0b3e8b590779dec99d159b6566c0e68e38092edeed796ce1",
+      "git_blob_sha": "eb488911d913aeca61c4c3f997e9bf26bd59fc4c",
+      "complete_raw_and_canonical_review": true,
+      "complete_text_read_by_root": true,
+      "scope": "The complete review is the adopted record of every proof, source-reading and code-replay scope. Reviewer is not an author of SM; older CPB/NC authorship is disclosed and does not certify its own old work independently. Its earlier speculative recursive suggestion is not used."
+    },
+    "SB": {
+      "reviewer": "occupied_proof_review",
+      "path": "work/review-collision-mass-vacuum-square-remainder.md",
+      "bytes": 24348,
+      "lines": 226,
+      "sha256": "99f2aa77412324deb6aeb3099766131dd9c900b685b1f671422019a6cf460ed7",
+      "git_blob_sha": "94b5ec6ebf0498b58647b274c211ce4c5e6fada4",
+      "complete_raw_and_canonical_review": true,
+      "complete_text_read_by_root": true,
+      "scope": "The complete review independently reconstructs finite clock and SB1-SB16. Reviewer contributed to neither new derivation. Its bounded thermal/endpoint source reading and retained older CPB role remain as stated in the complete review."
+    }
+  },
+  "source_verification": {
+    "SM_raw_author_ledger": {
+      "bytes": 15668,
+      "lines": 207,
+      "sha256": "a482ec253923d1457030b6c55117948b8e8e53c1828408f593b6332bea6f22ce",
+      "git_blob_sha": "e0b87eb55a43f587262c123ed2cca65d7e2636cc",
+      "complete_text": "{\n  \"task\": \"batch31 original self-source collision-mass second-moment remainder\",\n  \"unit\": \"Ising 3.3.2\",\n  \"date\": \"2026-10-08\",\n  \"author\": \"frontier_intake investigator; independent review pending\",\n  \"mathematical_scope\": \"Finite arbitrary free zero-field ferromagnetic graph identity, negative-part criterion, finite-forest calibration, exact cyclic pathwise limitation; no general or critical sign theorem.\",\n  \"storage_scope\": \"Full strings preserved in functions.store and transmitted through collaboration messages while shared shell environment is offline; no claim of successful scratch filesystem write.\",\n  \"source_order\": \"Fixed exact historical math checkpoints and actual published own-unit commits. No latest-main assertion. No external literature monotonicity assumed.\",\n  \"sources\": [\n    {\n      \"name\": \"sc\",\n      \"path\": \"research/critical-3d-ising-conformal-limit-defect/work/current-separator-clearing.md\",\n      \"ref\": \"96a3713d1d218cd7ff91208f6275fdaed3a4d859\",\n      \"bytes\": 12608,\n      \"lines\": 266,\n      \"sha256\": \"a6c6edb6377bca30eae71d89f2bc621be92506f68f1fec6968bc617d8f880912\",\n      \"blob\": \"5afbb209eafe7b4422a480bc99bf8d3ef45eb323\",\n      \"role\": \"Adopted finite identities\",\n      \"reading\": \"Complete 266-line text read in the preceding HW derivation and again in this task before environment loss; full exact connector bytes refreshed. Reconstructed (4)-(7a), including connected activity, exterior partition factors, ordered physical repetitions, the two-hub avoidance argument, and the three scalar variance-loss pairings.\",\n      \"url\": \"https://github.com/ACACIA0047/ising-model/blob/96a3713d1d218cd7ff91208f6275fdaed3a4d859/research/critical-3d-ising-conformal-limit-defect/work/current-separator-clearing.md\"\n    },\n    {\n      \"name\": \"hp\",\n      \"path\": \"research/critical-3d-ising-conformal-limit/work/current-hit-prediction.md\",\n      \"ref\": \"96a3713d1d218cd7ff91208f6275fdaed3a4d859\",\n      \"bytes\": 23256,\n      \"lines\": 474,\n      \"sha256\": \"d75ee9d401c23bdbf7189a3642e9bbc9fa2bf7f4db8860dbfbf0a10be8ab94cc\",\n      \"blob\": \"3c3876178ed92e47961d7ee0aaa6c2ab057ca9da\",\n      \"role\": \"Adopted pair clearing input\",\n      \"reading\": \"Previously read and reconstructed in full for NP/SP; this task refreshed the exact full file and independently used/reconstructed only (15b) and singleton (18), including zero correlations and deleted endpoints. No arbitrary collision-event insertion or general PSD remainder claim is used.\",\n      \"url\": \"https://github.com/ACACIA0047/ising-model/blob/96a3713d1d218cd7ff91208f6275fdaed3a4d859/research/critical-3d-ising-conformal-limit/work/current-hit-prediction.md\"\n    },\n    {\n      \"name\": \"th\",\n      \"path\": \"research/critical-3d-ising-conformal-limit-defect/msg/two-hub-switching.md\",\n      \"ref\": \"140d7bffe8643d9d196b846f1ed2aa037e2b5c74\",\n      \"bytes\": 11938,\n      \"lines\": 241,\n      \"sha256\": \"667545cdb025ab4e63fd19f976fb4ef0d256daaca5221d82fc9929fa128c195b\",\n      \"blob\": \"f6c6461992c7fa0b0bf0948ddb46eef246accdb2\",\n      \"role\": \"Orientation, not a proof input to SM7-SM25\",\n      \"reading\": \"Complete 241-line note read in this task; exact partition multiplicities and response identity reconstructed. The six-point-sign upper bound and its partition losses are not inputs to the new remainder proof.\",\n      \"url\": \"https://github.com/ACACIA0047/ising-model/blob/140d7bffe8643d9d196b846f1ed2aa037e2b5c74/research/critical-3d-ising-conformal-limit-defect/msg/two-hub-switching.md\"\n    },\n    {\n      \"name\": \"cpb\",\n      \"path\": \"research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/collision-conditioned-branch-mass.md\",\n      \"ref\": \"3697a11d80889fd7528b783d0475c0cf00db55ff\",\n      \"bytes\": 29371,\n      \"lines\": 450,\n      \"sha256\": \"5ea80c239911b3dc499b6a05f27de7f877c09ab4668341d08dd0e93035c50de1\",\n      \"blob\": \"103f4784270a30ebbe45a6638dee668dc3a416f9\",\n      \"role\": \"Adopted fixed-source critical passage\",\n      \"reading\": \"This investigator was the non-author reviewer of raw and canonical CPB29, fully reread the 450-line canonical, and reconstructed its repeated-mark law and fixed-R complete occupied-record passage using the old twofold SV34 construction. Current connector bytes exactly match the published canonical. No scale-uniform current-arm estimate is imported.\",\n      \"url\": \"https://github.com/ACACIA0047/ising-model/blob/3697a11d80889fd7528b783d0475c0cf00db55ff/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/collision-conditioned-branch-mass.md\"\n    },\n    {\n      \"name\": \"se\",\n      \"path\": \"research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/signed-native-energy-geometric-obstruction.md\",\n      \"ref\": \"3697a11d80889fd7528b783d0475c0cf00db55ff\",\n      \"bytes\": 22229,\n      \"lines\": 307,\n      \"sha256\": \"698d7c7fc0e6d2c107d1fcdd844c3e1fd699bfd234a4e29d148c296fbc295368\",\n      \"blob\": \"14084a4d111471ea6214b54fd8a2af88fd424c72\",\n      \"role\": \"Adopted compact-source potential bound\",\n      \"reading\": \"This investigator authored the 307-line SE29 draft; canonical source and independent-review corrections were bound previously. Exact published bytes refreshed here. Only the already proved uniform positive compact/Gaussian potential comparison is used; the conditional power-envelope clump construction and signed inverse estimate are not inputs.\",\n      \"url\": \"https://github.com/ACACIA0047/ising-model/blob/3697a11d80889fd7528b783d0475c0cf00db55ff/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/signed-native-energy-geometric-obstruction.md\"\n    },\n    {\n      \"name\": \"oc\",\n      \"path\": \"research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/critical-collision-occupation-budget.md\",\n      \"ref\": \"995e3259167d8cbda3e8b6b28ae0d73178d0737a\",\n      \"bytes\": 12855,\n      \"lines\": 382,\n      \"sha256\": \"7c41d07541d86e864e59c92872ba75f2538e3f90132b910a8f10ebecf20f87d9\",\n      \"blob\": \"c63824888ac55f4063728e43da1e10a592d3295f\",\n      \"role\": \"Adopted positive-core collision mass lower bound\",\n      \"reading\": \"Complete 382-line source read and reconstructed during CPB/HW work; current exact pin refreshed. OC12 and the core-to-source-mass domination are used; bubble and product-certificate conclusions are not needed for the finite identity.\",\n      \"url\": \"https://github.com/ACACIA0047/ising-model/blob/995e3259167d8cbda3e8b6b28ae0d73178d0737a/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/critical-collision-occupation-budget.md\"\n    },\n    {\n      \"name\": \"tree-obstruction\",\n      \"path\": \"research/critical-3d-ising-conformal-limit-defect/msg/two-hub-cancellation-obstruction.md\",\n      \"ref\": \"140d7bffe8643d9d196b846f1ed2aa037e2b5c74\",\n      \"bytes\": 8742,\n      \"lines\": 191,\n      \"sha256\": \"d873979c7d782da13cb6497cdcff3d1bbbb8eaeb353c74f0661efdbb1a0b0214\",\n      \"blob\": \"588ace0bbeffaf9043a12cfa5250e6e833d734d9\",\n      \"role\": \"Orientation and comparison of claims\",\n      \"reading\": \"Complete 191-line note read in this task; the six distinct marked-tree example and its source-allocation scope reconstructed. It does not disprove a self-source-smeared second-moment bound.\",\n      \"url\": \"https://github.com/ACACIA0047/ising-model/blob/140d7bffe8643d9d196b846f1ed2aa037e2b5c74/research/critical-3d-ising-conformal-limit-defect/msg/two-hub-cancellation-obstruction.md\"\n    },\n    {\n      \"name\": \"predecessor-cumulant-monotonicity\",\n      \"path\": \"research/critical-3d-ising-conformal-limit/work/cumulant-monotonicity-audit.md\",\n      \"ref\": \"96a3713d1d218cd7ff91208f6275fdaed3a4d859\",\n      \"bytes\": 7330,\n      \"lines\": 72,\n      \"sha256\": \"eb4001dc8373c82a53785a3145f85ded960aa80a9ea5b63d9ccd9979aa1bd253\",\n      \"blob\": \"91cb708419e5b4b7b8a2ce66a79022783cfa0ce6\",\n      \"role\": \"Source qualification, no monotonicity imported\",\n      \"reading\": \"Complete 72-line pinned note read via connector in this task. Its distinction between the false auxiliary restricted-colouring assertion and the unresolved main coupling-monotonicity theorem is retained.\",\n      \"url\": \"https://github.com/ACACIA0047/ising-model/blob/96a3713d1d218cd7ff91208f6275fdaed3a4d859/research/critical-3d-ising-conformal-limit/work/cumulant-monotonicity-audit.md\"\n    },\n    {\n      \"name\": \"331-ursell-domain-control\",\n      \"path\": \"research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ursell-monotonicity-domain-control.md\",\n      \"ref\": \"96a3713d1d218cd7ff91208f6275fdaed3a4d859\",\n      \"bytes\": 9080,\n      \"lines\": 123,\n      \"sha256\": \"00ff610ef74aa6d6bbf2ac06442ab3865a0ee9ad1769c04779681e1a3521996b\",\n      \"blob\": \"1a67c006c84ff9f734a8758e26b133b1f923110b\",\n      \"role\": \"Source qualification and overlap check\",\n      \"reading\": \"Complete 123-line pinned note read via connector in this task, including its opening conditional qualification. No domain monotonicity, Gaussianity transfer, or deleted-domain fourth-defect domination depending on CJN is adopted.\",\n      \"url\": \"https://github.com/ACACIA0047/ising-model/blob/96a3713d1d218cd7ff91208f6275fdaed3a4d859/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ursell-monotonicity-domain-control.md\"\n    },\n    {\n      \"name\": \"gl\",\n      \"path\": \"research/critical-3d-ising-conformal-limit-defect/work/two-hub-cluster-gluing.md\",\n      \"ref\": \"140d7bffe8643d9d196b846f1ed2aa037e2b5c74\",\n      \"bytes\": 12295,\n      \"lines\": 314,\n      \"sha256\": \"82d4b9161d4917671f4b7a00c09ad16db195d563ae13a65b4b3a471a3d94096e\",\n      \"blob\": \"77f60338e5e28e35a74628681d620c0b589a8603\",\n      \"role\": \"Orientation only\",\n      \"reading\": \"Complete 314-line exact note read in this task before environment loss. Reconstructed the independent-component gluing ratios, ordered partition sum and intersection-error scope; no rate improvement or one-pair law substitution is used.\",\n      \"url\": \"https://github.com/ACACIA0047/ising-model/blob/140d7bffe8643d9d196b846f1ed2aa037e2b5c74/research/critical-3d-ising-conformal-limit-defect/work/two-hub-cluster-gluing.md\"\n    },\n    {\n      \"name\": \"hu\",\n      \"path\": \"research/critical-3d-ising-conformal-limit-defect/msg/hub-occupation-upper.md\",\n      \"ref\": \"124453281b0ab0f722675717893e5a2ae3d5ed6f\",\n      \"bytes\": 4570,\n      \"lines\": 121,\n      \"sha256\": \"11f1a39e9c52b9cf2437190372181945b56afad211fce9e091c58463013e522d\",\n      \"blob\": \"fcb9f7d4f31434ce450f19203ff104cdba454f5a\",\n      \"role\": \"Orientation only\",\n      \"reading\": \"Complete 121-line exact note read in this task before environment loss. Retained its mixed four-source majorant and unknown deficit normalization. No product-bound estimate is relabelled as a conditional chi-squared result.\",\n      \"url\": \"https://github.com/ACACIA0047/ising-model/blob/124453281b0ab0f722675717893e5a2ae3d5ed6f/research/critical-3d-ising-conformal-limit-defect/msg/hub-occupation-upper.md\"\n    },\n    {\n      \"name\": \"own-cjn\",\n      \"path\": \"research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/cjn-restricted-colouring-counterexample.md\",\n      \"ref\": \"96a3713d1d218cd7ff91208f6275fdaed3a4d859\",\n      \"bytes\": 8622,\n      \"lines\": 129,\n      \"sha256\": \"e80c4e1534edb78b088bd687bffbb28454f8ada77a7aa92bb3192f306561880a\",\n      \"blob\": \"d2d48281009f49db152db4d89ff21fce03c4e5f4\",\n      \"role\": \"Independent source qualification\",\n      \"reading\": \"Complete 129-line note read from the available baseline before the environment went offline; connector bytes refreshed and bound. The exact finite restricted-colouring obstruction was reconstructed. It is not a counterexample to actual Ursell monotonicity.\",\n      \"url\": \"https://github.com/ACACIA0047/ising-model/blob/96a3713d1d218cd7ff91208f6275fdaed3a4d859/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/cjn-restricted-colouring-counterexample.md\"\n    },\n    {\n      \"name\": \"hessian\",\n      \"path\": \"research/critical-3d-ising-conformal-limit/work/current-hessian-bound.md\",\n      \"ref\": \"96a3713d1d218cd7ff91208f6275fdaed3a4d859\",\n      \"bytes\": 13790,\n      \"lines\": 311,\n      \"sha256\": \"ecf67e4a00bc92bf74327e2572c2aad326f3166193e3287d552eaf68161eb9bd\",\n      \"blob\": \"1f532fed21c335683b4dd328e2196a79e020b79b\",\n      \"role\": \"Exploratory reading, not adopted\",\n      \"reading\": \"Complete 311-line source read via connector in this task while investigating an alternative response route. Its current occupation identity, component differentiation and upper Hessian bound are not needed for the new finite identity, forest theorem or conditional criterion.\",\n      \"url\": \"https://github.com/ACACIA0047/ising-model/blob/96a3713d1d218cd7ff91208f6275fdaed3a4d859/research/critical-3d-ising-conformal-limit/work/current-hessian-bound.md\"\n    },\n    {\n      \"name\": \"np\",\n      \"path\": \"research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/native-prediction-hit-kernel.md\",\n      \"ref\": \"7a89aed09edef496e26dbd331c6c40e4c0036704\",\n      \"bytes\": 33729,\n      \"lines\": 532,\n      \"sha256\": \"3992a70e7c5bd9f0bd165ef1d6d81c19a0b47c735bf3fab46c5000f36b77ca70\",\n      \"blob\": \"fe778f350455c9d04d3357d7e81571d00ab7e121\",\n      \"role\": \"Bounded overlap/law audit\",\n      \"reading\": \"Previously authored and fully read 532-line canonical; this task revisited the two-hub sections 5-6 (local materialization lines 285-465) and their exact collision-remainder caveat. Exact published full bytes refreshed. No one-pair-plus-vacuum two-hit upper bound was inserted into the original four-source collision law.\",\n      \"url\": \"https://github.com/ACACIA0047/ising-model/blob/7a89aed09edef496e26dbd331c6c40e4c0036704/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/native-prediction-hit-kernel.md\"\n    },\n    {\n      \"name\": \"lm\",\n      \"path\": \"research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/component-likelihood-low-moment-budget.md\",\n      \"ref\": \"96a3713d1d218cd7ff91208f6275fdaed3a4d859\",\n      \"bytes\": 12944,\n      \"lines\": 292,\n      \"sha256\": \"6a658e8b6f2cfc53ad39d115ee8dbe072f2d6bcbbb7eefa1921a2b4aac388b54\",\n      \"blob\": \"3d4e3dcbf6a0bd1e507e9678f8302e38a5b86555\",\n      \"role\": \"Bounded novelty and likelihood-scope check\",\n      \"reading\": \"Complete 292-line local materialization read in this task; exact 96a3713 blob refreshed and matched. Its tree source-transfer and straight-support likelihood moment budget concern a different measure and do not establish the new collision-source-mass moment target.\",\n      \"url\": \"https://github.com/ACACIA0047/ising-model/blob/96a3713d1d218cd7ff91208f6275fdaed3a4d859/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/component-likelihood-low-moment-budget.md\"\n    }\n  ],\n  \"computation\": {\n    \"kind\": \"Seven fixed exact rational fixtures; all induced subgraphs; no floating point or current-count cutoff.\",\n    \"execution\": \"Pure JavaScript/BigInt through functions.exec; the shell was unavailable. Complete standard ECMAScript driver and exact output preserved separately.\",\n    \"certification\": \"Finite checks supplement hand proofs and do not certify the general critical premise.\"\n  },\n  \"exclusions\": [\n    \"No other unit edit.\",\n    \"No repository or remote write.\",\n    \"No Forum write.\",\n    \"No reading of AGENTS2.md content.\",\n    \"No modification of frozen batch29/batch30 manuscripts.\",\n    \"No borrowed signed endpoint law.\",\n    \"No assumed source-uniform component localization.\",\n    \"No discarded D or delta normalization.\"\n  ],\n  \"source_retrieval_note\": \"One initial guessed SC path returned 404; the pinned defect/work directory was queried read-only solely to locate the exact blob. Only the selected path/name/blob/size metadata was retained; no other file contents were fetched from that directory listing.\"\n}\n",
+      "historical_status": "The task/draft number, pending-review and transient-store wording are the frozen author's historical record, not batch32's current publication status."
+    },
+    "SM_fresh_identity_checks": {
+      "bytes": 7299,
+      "lines": 164,
+      "sha256": "b2f8079a02ace1387e8d5cf336df5ab9b582f50f5cf1b04ecc45c3f338bd0770",
+      "git_blob_sha": "e14e1e633fd85ccc2d7a834201cd300c71ca3417",
+      "record": {
+        "schema": "batch32-frozen-source-byte-refresh-v1",
+        "checked_at_utc": "2026-10-08 01:26:20 UTC",
+        "raw_author_ledger_blob": "e0b87eb55a43f587262c123ed2cca65d7e2636cc",
+        "sources": [
+          {
+            "name": "sc",
+            "path": "research/critical-3d-ising-conformal-limit-defect/work/current-separator-clearing.md",
+            "ref": "96a3713d1d218cd7ff91208f6275fdaed3a4d859",
+            "bytes": 12608,
+            "lines": 266,
+            "sha256": "a6c6edb6377bca30eae71d89f2bc621be92506f68f1fec6968bc617d8f880912",
+            "git_blob_sha": "5afbb209eafe7b4422a480bc99bf8d3ef45eb323",
+            "complete_utf8_and_returned_blob_verified": true
+          },
+          {
+            "name": "hp",
+            "path": "research/critical-3d-ising-conformal-limit/work/current-hit-prediction.md",
+            "ref": "96a3713d1d218cd7ff91208f6275fdaed3a4d859",
+            "bytes": 23256,
+            "lines": 474,
+            "sha256": "d75ee9d401c23bdbf7189a3642e9bbc9fa2bf7f4db8860dbfbf0a10be8ab94cc",
+            "git_blob_sha": "3c3876178ed92e47961d7ee0aaa6c2ab057ca9da",
+            "complete_utf8_and_returned_blob_verified": true
+          },
+          {
+            "name": "th",
+            "path": "research/critical-3d-ising-conformal-limit-defect/msg/two-hub-switching.md",
+            "ref": "140d7bffe8643d9d196b846f1ed2aa037e2b5c74",
+            "bytes": 11938,
+            "lines": 241,
+            "sha256": "667545cdb025ab4e63fd19f976fb4ef0d256daaca5221d82fc9929fa128c195b",
+            "git_blob_sha": "f6c6461992c7fa0b0bf0948ddb46eef246accdb2",
+            "complete_utf8_and_returned_blob_verified": true
+          },
+          {
+            "name": "cpb",
+            "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/collision-conditioned-branch-mass.md",
+            "ref": "3697a11d80889fd7528b783d0475c0cf00db55ff",
+            "bytes": 29371,
+            "lines": 450,
+            "sha256": "5ea80c239911b3dc499b6a05f27de7f877c09ab4668341d08dd0e93035c50de1",
+            "git_blob_sha": "103f4784270a30ebbe45a6638dee668dc3a416f9",
+            "complete_utf8_and_returned_blob_verified": true
+          },
+          {
+            "name": "se",
+            "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/signed-native-energy-geometric-obstruction.md",
+            "ref": "3697a11d80889fd7528b783d0475c0cf00db55ff",
+            "bytes": 22229,
+            "lines": 307,
+            "sha256": "698d7c7fc0e6d2c107d1fcdd844c3e1fd699bfd234a4e29d148c296fbc295368",
+            "git_blob_sha": "14084a4d111471ea6214b54fd8a2af88fd424c72",
+            "complete_utf8_and_returned_blob_verified": true
+          },
+          {
+            "name": "oc",
+            "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/critical-collision-occupation-budget.md",
+            "ref": "995e3259167d8cbda3e8b6b28ae0d73178d0737a",
+            "bytes": 12855,
+            "lines": 382,
+            "sha256": "7c41d07541d86e864e59c92872ba75f2538e3f90132b910a8f10ebecf20f87d9",
+            "git_blob_sha": "c63824888ac55f4063728e43da1e10a592d3295f",
+            "complete_utf8_and_returned_blob_verified": true
+          },
+          {
+            "name": "tree-obstruction",
+            "path": "research/critical-3d-ising-conformal-limit-defect/msg/two-hub-cancellation-obstruction.md",
+            "ref": "140d7bffe8643d9d196b846f1ed2aa037e2b5c74",
+            "bytes": 8742,
+            "lines": 191,
+            "sha256": "d873979c7d782da13cb6497cdcff3d1bbbb8eaeb353c74f0661efdbb1a0b0214",
+            "git_blob_sha": "588ace0bbeffaf9043a12cfa5250e6e833d734d9",
+            "complete_utf8_and_returned_blob_verified": true
+          },
+          {
+            "name": "predecessor-cumulant-monotonicity",
+            "path": "research/critical-3d-ising-conformal-limit/work/cumulant-monotonicity-audit.md",
+            "ref": "96a3713d1d218cd7ff91208f6275fdaed3a4d859",
+            "bytes": 7330,
+            "lines": 72,
+            "sha256": "eb4001dc8373c82a53785a3145f85ded960aa80a9ea5b63d9ccd9979aa1bd253",
+            "git_blob_sha": "91cb708419e5b4b7b8a2ce66a79022783cfa0ce6",
+            "complete_utf8_and_returned_blob_verified": true
+          },
+          {
+            "name": "331-ursell-domain-control",
+            "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ursell-monotonicity-domain-control.md",
+            "ref": "96a3713d1d218cd7ff91208f6275fdaed3a4d859",
+            "bytes": 9080,
+            "lines": 123,
+            "sha256": "00ff610ef74aa6d6bbf2ac06442ab3865a0ee9ad1769c04779681e1a3521996b",
+            "git_blob_sha": "1a67c006c84ff9f734a8758e26b133b1f923110b",
+            "complete_utf8_and_returned_blob_verified": true
+          },
+          {
+            "name": "gl",
+            "path": "research/critical-3d-ising-conformal-limit-defect/work/two-hub-cluster-gluing.md",
+            "ref": "140d7bffe8643d9d196b846f1ed2aa037e2b5c74",
+            "bytes": 12295,
+            "lines": 314,
+            "sha256": "82d4b9161d4917671f4b7a00c09ad16db195d563ae13a65b4b3a471a3d94096e",
+            "git_blob_sha": "77f60338e5e28e35a74628681d620c0b589a8603",
+            "complete_utf8_and_returned_blob_verified": true
+          },
+          {
+            "name": "hu",
+            "path": "research/critical-3d-ising-conformal-limit-defect/msg/hub-occupation-upper.md",
+            "ref": "124453281b0ab0f722675717893e5a2ae3d5ed6f",
+            "bytes": 4570,
+            "lines": 121,
+            "sha256": "11f1a39e9c52b9cf2437190372181945b56afad211fce9e091c58463013e522d",
+            "git_blob_sha": "fcb9f7d4f31434ce450f19203ff104cdba454f5a",
+            "complete_utf8_and_returned_blob_verified": true
+          },
+          {
+            "name": "own-cjn",
+            "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/cjn-restricted-colouring-counterexample.md",
+            "ref": "96a3713d1d218cd7ff91208f6275fdaed3a4d859",
+            "bytes": 8622,
+            "lines": 129,
+            "sha256": "e80c4e1534edb78b088bd687bffbb28454f8ada77a7aa92bb3192f306561880a",
+            "git_blob_sha": "d2d48281009f49db152db4d89ff21fce03c4e5f4",
+            "complete_utf8_and_returned_blob_verified": true
+          },
+          {
+            "name": "hessian",
+            "path": "research/critical-3d-ising-conformal-limit/work/current-hessian-bound.md",
+            "ref": "96a3713d1d218cd7ff91208f6275fdaed3a4d859",
+            "bytes": 13790,
+            "lines": 311,
+            "sha256": "ecf67e4a00bc92bf74327e2572c2aad326f3166193e3287d552eaf68161eb9bd",
+            "git_blob_sha": "1f532fed21c335683b4dd328e2196a79e020b79b",
+            "complete_utf8_and_returned_blob_verified": true
+          },
+          {
+            "name": "np",
+            "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/native-prediction-hit-kernel.md",
+            "ref": "7a89aed09edef496e26dbd331c6c40e4c0036704",
+            "bytes": 33729,
+            "lines": 532,
+            "sha256": "3992a70e7c5bd9f0bd165ef1d6d81c19a0b47c735bf3fab46c5000f36b77ca70",
+            "git_blob_sha": "fe778f350455c9d04d3357d7e81571d00ab7e121",
+            "complete_utf8_and_returned_blob_verified": true
+          },
+          {
+            "name": "lm",
+            "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/component-likelihood-low-moment-budget.md",
+            "ref": "96a3713d1d218cd7ff91208f6275fdaed3a4d859",
+            "bytes": 12944,
+            "lines": 292,
+            "sha256": "6a658e8b6f2cfc53ad39d115ee8dbe072f2d6bcbbb7eefa1921a2b4aac388b54",
+            "git_blob_sha": "3d4e3dcbf6a0bd1e507e9678f8302e38a5b86555",
+            "complete_utf8_and_returned_blob_verified": true
+          }
+        ],
+        "scope": "Complete UTF-8 retrieval and identity comparison. Reading depth is separately specified in the author ledger and non-author review; retrieval is not a fresh full reading claim.",
+        "handoff31_readback": {
+          "commit": "dd85acf8e5a8e20186840d58d098f51c121bd6c0",
+          "files": 2,
+          "bytes": 39172,
+          "complete": true
+        }
+      },
+      "source_count": 15,
+      "scope": "Complete UTF-8 bytes and returned blob identities were fetched at immutable pins. Retrieval does not imply fresh full mathematical reading. The author ledger, complete review and report state their separate actual reading scopes."
+    },
+    "SB_source_intake": {
+      "bytes": 14032,
+      "lines": 216,
+      "sha256": "ae0ba57f752c57f50275487f68a5bda0322d645b33486b2c1091d15a50589f8c",
+      "git_blob_sha": "8556aa14ff1318d31f2fd19f7b46cf0fb8286b5e",
+      "complete_text": "{\n  \"schema\": \"batch32-SB-source-intake-v1\",\n  \"checked_at_utc\": \"2026-10-08 01:38:26 UTC\",\n  \"external_pin\": \"29b0c25b8764898bb24a2923ecec48dee1841edc\",\n  \"external_sources_fully_byte_checked\": 14,\n  \"sources\": [\n    {\n      \"label\": \"CLK\",\n      \"path\": \"research/critical-3d-ising-conformal-limit-defect/work/signed-energy-product.md\",\n      \"ref\": \"29b0c25b8764898bb24a2923ecec48dee1841edc\",\n      \"bytes\": 11241,\n      \"lines\": 303,\n      \"sha256\": \"2a3c6eef0db2f492692cfa6b7361482433ebbaad7b013b422488c223f8add4f5\",\n      \"git_blob_sha\": \"4b31d0e121b4678328a042b8ca4518afc62bb4b0\",\n      \"complete_utf8_and_returned_blob_verified\": true,\n      \"author_reading\": \"Fresh complete text, as separately reported by branch_energy_audit\",\n      \"root_reading\": \"Fresh complete text; finite proof independently reconstructed\",\n      \"use\": \"Primary finite fourth-order input; root and SB reviewer freshly read and reconstructed all finite algebra\",\n      \"url\": \"https://github.com/ACACIA0047/ising-model/blob/29b0c25b8764898bb24a2923ecec48dee1841edc/research/critical-3d-ising-conformal-limit-defect/work/signed-energy-product.md\"\n    },\n    {\n      \"label\": \"CLKR\",\n      \"path\": \"research/critical-3d-ising-conformal-limit-defect/msg/signed-energy-product-review.md\",\n      \"ref\": \"29b0c25b8764898bb24a2923ecec48dee1841edc\",\n      \"bytes\": 9803,\n      \"lines\": 163,\n      \"sha256\": \"05986342cb7a4136782fc46922cd8bb50e5c240f15c409275679bab60f04f6b6\",\n      \"git_blob_sha\": \"ea7d2b39e8d9b95ac7eef359b0dc595babf773ef\",\n      \"complete_utf8_and_returned_blob_verified\": true,\n      \"author_reading\": \"Fresh complete text, as separately reported by branch_energy_audit\",\n      \"root_reading\": \"Fresh complete text; finite proof independently reconstructed\",\n      \"use\": \"Complete author/root/SB-reviewer cross-check; peer verdict is not a mathematical premise\",\n      \"url\": \"https://github.com/ACACIA0047/ising-model/blob/29b0c25b8764898bb24a2923ecec48dee1841edc/research/critical-3d-ising-conformal-limit-defect/msg/signed-energy-product-review.md\"\n    },\n    {\n      \"label\": \"SC-current\",\n      \"path\": \"research/critical-3d-ising-conformal-limit-defect/work/current-separator-clearing.md\",\n      \"ref\": \"29b0c25b8764898bb24a2923ecec48dee1841edc\",\n      \"bytes\": 13361,\n      \"lines\": 268,\n      \"sha256\": \"ae85992fb50fd14ac09e8fe4b1958af2cd7fe5d5e7f5dab17cbbbe81d1cfd28b\",\n      \"git_blob_sha\": \"440d8d44244fcecfae0be17ece6f5d2b2bf9a54b\",\n      \"complete_utf8_and_returned_blob_verified\": true,\n      \"author_reading\": \"Fresh complete text, as separately reported by branch_energy_audit\",\n      \"root_reading\": \"Fresh complete current text; retained SC identities reconstructed\",\n      \"use\": \"Full current finite identity crosswalk; SM uses exact older identical formulas\",\n      \"url\": \"https://github.com/ACACIA0047/ising-model/blob/29b0c25b8764898bb24a2923ecec48dee1841edc/research/critical-3d-ising-conformal-limit-defect/work/current-separator-clearing.md\"\n    },\n    {\n      \"label\": \"contact\",\n      \"path\": \"research/critical-3d-ising-conformal-limit-defect/msg/fourth-monotone-contact.md\",\n      \"ref\": \"29b0c25b8764898bb24a2923ecec48dee1841edc\",\n      \"bytes\": 8803,\n      \"lines\": 198,\n      \"sha256\": \"b35326e68daff96034132c80c2229ad7df539d7668cf3f8a24923676bc15eddb\",\n      \"git_blob_sha\": \"ca1625997626e82dc570c00cac89561ab52135e0\",\n      \"complete_utf8_and_returned_blob_verified\": true,\n      \"author_reading\": \"Fresh complete text, as separately reported by branch_energy_audit\",\n      \"root_reading\": \"Complete bytes refreshed; no new full root reading asserted\",\n      \"use\": \"Orientation only: separated-source, source-excluding lower occupation tail\",\n      \"url\": \"https://github.com/ACACIA0047/ising-model/blob/29b0c25b8764898bb24a2923ecec48dee1841edc/research/critical-3d-ising-conformal-limit-defect/msg/fourth-monotone-contact.md\"\n    },\n    {\n      \"label\": \"contact-review\",\n      \"path\": \"research/critical-3d-ising-conformal-limit-defect/msg/fourth-monotone-contact-review.md\",\n      \"ref\": \"29b0c25b8764898bb24a2923ecec48dee1841edc\",\n      \"bytes\": 7660,\n      \"lines\": 64,\n      \"sha256\": \"d97d864a0c8cb7d8a45a1c5ae0122ade8cc386256802182b8b8cae7dcc694ab4\",\n      \"git_blob_sha\": \"176baae5f046d0df6823474e7df66c652a2f7b33\",\n      \"complete_utf8_and_returned_blob_verified\": true,\n      \"author_reading\": \"Fresh complete text, as separately reported by branch_energy_audit\",\n      \"root_reading\": \"Complete bytes refreshed; no new full root reading asserted\",\n      \"use\": \"Orientation cross-check only\",\n      \"url\": \"https://github.com/ACACIA0047/ising-model/blob/29b0c25b8764898bb24a2923ecec48dee1841edc/research/critical-3d-ising-conformal-limit-defect/msg/fourth-monotone-contact-review.md\"\n    },\n    {\n      \"label\": \"thermal-shell\",\n      \"path\": \"research/critical-3d-ising-conformal-limit-defect/work/fourth-monotone-response.md\",\n      \"ref\": \"29b0c25b8764898bb24a2923ecec48dee1841edc\",\n      \"bytes\": 13990,\n      \"lines\": 252,\n      \"sha256\": \"350bdeffd024e893a00fb3d099abc250251e8615eae3020a70e3f0cb2afb721f\",\n      \"git_blob_sha\": \"d715a0670b031678c8984c19cf26a380f169b272\",\n      \"complete_utf8_and_returned_blob_verified\": true,\n      \"author_reading\": \"Fresh complete text, as separately reported by branch_energy_audit\",\n      \"root_reading\": \"Complete bytes refreshed; no new full root reading asserted\",\n      \"use\": \"Orientation and thermal-input scope; not a finite SB premise\",\n      \"url\": \"https://github.com/ACACIA0047/ising-model/blob/29b0c25b8764898bb24a2923ecec48dee1841edc/research/critical-3d-ising-conformal-limit-defect/work/fourth-monotone-response.md\"\n    },\n    {\n      \"label\": \"thermal-shell-review\",\n      \"path\": \"research/critical-3d-ising-conformal-limit-defect/msg/fourth-monotone-response-review.md\",\n      \"ref\": \"29b0c25b8764898bb24a2923ecec48dee1841edc\",\n      \"bytes\": 8794,\n      \"lines\": 53,\n      \"sha256\": \"a64a4810d07bd29fe019b134ba47d116f85e9b2b4b9970226972774c281c3af8\",\n      \"git_blob_sha\": \"a3fbc6553d7e94894a0852894e30c7a751a875ce\",\n      \"complete_utf8_and_returned_blob_verified\": true,\n      \"author_reading\": \"Fresh complete text, as separately reported by branch_energy_audit\",\n      \"root_reading\": \"Complete bytes refreshed; no new full root reading asserted\",\n      \"use\": \"Orientation cross-check only\",\n      \"url\": \"https://github.com/ACACIA0047/ising-model/blob/29b0c25b8764898bb24a2923ecec48dee1841edc/research/critical-3d-ising-conformal-limit-defect/msg/fourth-monotone-response-review.md\"\n    },\n    {\n      \"label\": \"tightness\",\n      \"path\": \"research/critical-3d-ising-conformal-limit-defect/work/critical-component-tightness.md\",\n      \"ref\": \"29b0c25b8764898bb24a2923ecec48dee1841edc\",\n      \"bytes\": 6053,\n      \"lines\": 86,\n      \"sha256\": \"585e66be8b0608ae0b1c0755d60e98d5d292ddfe2683ab2fdd928a110204f4e2\",\n      \"git_blob_sha\": \"99cf7a736cc936304fe10bfc8f072caabad07b11\",\n      \"complete_utf8_and_returned_blob_verified\": true,\n      \"author_reading\": \"Fresh complete text, as separately reported by branch_energy_audit\",\n      \"root_reading\": \"Complete bytes refreshed; no new full root reading asserted\",\n      \"use\": \"Separated-source radius scale; not a self-source second-moment upper bound\",\n      \"url\": \"https://github.com/ACACIA0047/ising-model/blob/29b0c25b8764898bb24a2923ecec48dee1841edc/research/critical-3d-ising-conformal-limit-defect/work/critical-component-tightness.md\"\n    },\n    {\n      \"label\": \"tightness-review\",\n      \"path\": \"research/critical-3d-ising-conformal-limit-defect/msg/critical-component-tightness-review.md\",\n      \"ref\": \"29b0c25b8764898bb24a2923ecec48dee1841edc\",\n      \"bytes\": 10284,\n      \"lines\": 156,\n      \"sha256\": \"8c5b1ea8bd0feb1abe872aae92d1998ca5c9a9f3908ab7ca8e079f1048320290\",\n      \"git_blob_sha\": \"5ff9c5596f5819010828da48b26888a85112fd1e\",\n      \"complete_utf8_and_returned_blob_verified\": true,\n      \"author_reading\": \"Fresh complete text, as separately reported by branch_energy_audit\",\n      \"root_reading\": \"Complete bytes refreshed; no new full root reading asserted\",\n      \"use\": \"Orientation cross-check only\",\n      \"url\": \"https://github.com/ACACIA0047/ising-model/blob/29b0c25b8764898bb24a2923ecec48dee1841edc/research/critical-3d-ising-conformal-limit-defect/msg/critical-component-tightness-review.md\"\n    },\n    {\n      \"label\": \"escape\",\n      \"path\": \"research/critical-3d-ising-conformal-limit-defect/work/collision-component-escape.md\",\n      \"ref\": \"29b0c25b8764898bb24a2923ecec48dee1841edc\",\n      \"bytes\": 14076,\n      \"lines\": 217,\n      \"sha256\": \"e99cef713f78d2781752f0d440bc3dba3b6b25cc073496f9566e128b9f180952\",\n      \"git_blob_sha\": \"703b7d359ea11c5fc8c07e22bdd0d04fad932147\",\n      \"complete_utf8_and_returned_blob_verified\": true,\n      \"author_reading\": \"Fresh complete text, as separately reported by branch_energy_audit\",\n      \"root_reading\": \"Complete bytes refreshed; no new full root reading asserted\",\n      \"use\": \"Orientation only; source-law and radius scope retained\",\n      \"url\": \"https://github.com/ACACIA0047/ising-model/blob/29b0c25b8764898bb24a2923ecec48dee1841edc/research/critical-3d-ising-conformal-limit-defect/work/collision-component-escape.md\"\n    },\n    {\n      \"label\": \"axial-log\",\n      \"path\": \"research/critical-3d-ising-conformal-limit-2/msg/axial-logarithmic-growth.md\",\n      \"ref\": \"29b0c25b8764898bb24a2923ecec48dee1841edc\",\n      \"bytes\": 8686,\n      \"lines\": 256,\n      \"sha256\": \"1c82deb1fe418acdada09ebe7068997c030b8d5dca2415588db9ba3bbd567dac\",\n      \"git_blob_sha\": \"0a0d1e4c64b273769ea159a0fe6bb0673b133044\",\n      \"complete_utf8_and_returned_blob_verified\": true,\n      \"author_reading\": \"Fresh complete text, as separately reported by branch_energy_audit\",\n      \"root_reading\": \"Complete bytes refreshed; no new full root reading asserted\",\n      \"use\": \"Orientation dependency only; external ADC/DCP primary papers not freshly reopened\",\n      \"url\": \"https://github.com/ACACIA0047/ising-model/blob/29b0c25b8764898bb24a2923ecec48dee1841edc/research/critical-3d-ising-conformal-limit-2/msg/axial-logarithmic-growth.md\"\n    },\n    {\n      \"label\": \"endpoint-shell\",\n      \"path\": \"research/critical-3d-ising-conformal-limit-defect/msg/critical-shell-response.md\",\n      \"ref\": \"29b0c25b8764898bb24a2923ecec48dee1841edc\",\n      \"bytes\": 15231,\n      \"lines\": 365,\n      \"sha256\": \"386d2e4a31e3b2e8738583205811485c7cf8c005464f1f7254d49b15f16f45a7\",\n      \"git_blob_sha\": \"ce794cdae9c20196f4f56812df3559f6cec69fa8\",\n      \"complete_utf8_and_returned_blob_verified\": true,\n      \"author_reading\": \"Fresh complete text, as separately reported by branch_energy_audit\",\n      \"root_reading\": \"Complete bytes refreshed; no new full root reading asserted\",\n      \"use\": \"Capped lower-certificate scope only; not an actual response or B upper bound\",\n      \"url\": \"https://github.com/ACACIA0047/ising-model/blob/29b0c25b8764898bb24a2923ecec48dee1841edc/research/critical-3d-ising-conformal-limit-defect/msg/critical-shell-response.md\"\n    },\n    {\n      \"label\": \"endpoint-shell-review\",\n      \"path\": \"research/critical-3d-ising-conformal-limit-defect/msg/critical-shell-response-review.md\",\n      \"ref\": \"29b0c25b8764898bb24a2923ecec48dee1841edc\",\n      \"bytes\": 11157,\n      \"lines\": 110,\n      \"sha256\": \"cbe6fb719de82acc47024b8954394c1f5fb00ec80330afe0ef8d25b7e0e9bb04\",\n      \"git_blob_sha\": \"3e35c35a5318ecba6070e7e07b4cc6d9725d6b74\",\n      \"complete_utf8_and_returned_blob_verified\": true,\n      \"author_reading\": \"Fresh complete text, as separately reported by branch_energy_audit\",\n      \"root_reading\": \"Complete bytes refreshed; no new full root reading asserted\",\n      \"use\": \"Orientation cross-check only\",\n      \"url\": \"https://github.com/ACACIA0047/ising-model/blob/29b0c25b8764898bb24a2923ecec48dee1841edc/research/critical-3d-ising-conformal-limit-defect/msg/critical-shell-response-review.md\"\n    },\n    {\n      \"label\": \"old-augmented-collision\",\n      \"path\": \"research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/source-cluster-collision.md\",\n      \"ref\": \"29b0c25b8764898bb24a2923ecec48dee1841edc\",\n      \"bytes\": 13963,\n      \"lines\": 226,\n      \"sha256\": \"fc82269109b330b5b5397cbc8716d38c8ce81160a3db650a066e125abeb6f628\",\n      \"git_blob_sha\": \"c7a751dc3f1f1d6d0ebea038ee4ec78cb8d7648a\",\n      \"complete_utf8_and_returned_blob_verified\": true,\n      \"author_reading\": \"Fresh complete text, as separately reported by branch_energy_audit\",\n      \"root_reading\": \"Complete bytes refreshed; no new full root reading asserted\",\n      \"use\": \"Initially located older augmented collision comparison; not the intended SC and not an SB premise\",\n      \"url\": \"https://github.com/ACACIA0047/ising-model/blob/29b0c25b8764898bb24a2923ecec48dee1841edc/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/source-cluster-collision.md\"\n    },\n    {\n      \"label\": \"SM\",\n      \"path\": \"research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/collision-mass-signed-remainder.md\",\n      \"candidate_blob\": \"c979d46cbec1fa60fd524d72a55d55d31984e2a8\",\n      \"bytes\": 22621,\n      \"lines\": 349,\n      \"sha256\": \"38c157fcd538edac84f5ffe906a6ee1e164426a96bb7244f1793af0f892f3f07\",\n      \"author_reading\": \"Fresh complete canonical text and finite/critical interface reconstruction; not a second SM non-author review\",\n      \"use\": \"Same-batch independently reviewed SM dependency; not yet main-published at this source-intake time\"\n    }\n  ],\n  \"reading_scope\": \"All fifteen author readings were complete as reported. Root and the non-author reviewer have separately specified full/bounded scopes; byte retrieval is not synonymous with reading. External primary sharpness/GHS/ADC/DCP papers were not freshly reopened. Only finite clock comparison, GKS, and the independently reviewed same-batch SM identities/retained critical passage are adopted.\",\n  \"storage_scope\": \"After author draft freeze, root authorized exactly one immutable raw SB blob creation by its author. No tree, commit, ref, Forum or other-unit mutation was authorized to that agent.\"\n}\n",
+      "record": {
+        "schema": "batch32-SB-source-intake-v1",
+        "checked_at_utc": "2026-10-08 01:38:26 UTC",
+        "external_pin": "29b0c25b8764898bb24a2923ecec48dee1841edc",
+        "external_sources_fully_byte_checked": 14,
+        "sources": [
+          {
+            "label": "CLK",
+            "path": "research/critical-3d-ising-conformal-limit-defect/work/signed-energy-product.md",
+            "ref": "29b0c25b8764898bb24a2923ecec48dee1841edc",
+            "bytes": 11241,
+            "lines": 303,
+            "sha256": "2a3c6eef0db2f492692cfa6b7361482433ebbaad7b013b422488c223f8add4f5",
+            "git_blob_sha": "4b31d0e121b4678328a042b8ca4518afc62bb4b0",
+            "complete_utf8_and_returned_blob_verified": true,
+            "author_reading": "Fresh complete text, as separately reported by branch_energy_audit",
+            "root_reading": "Fresh complete text; finite proof independently reconstructed",
+            "use": "Primary finite fourth-order input; root and SB reviewer freshly read and reconstructed all finite algebra",
+            "url": "https://github.com/ACACIA0047/ising-model/blob/29b0c25b8764898bb24a2923ecec48dee1841edc/research/critical-3d-ising-conformal-limit-defect/work/signed-energy-product.md"
+          },
+          {
+            "label": "CLKR",
+            "path": "research/critical-3d-ising-conformal-limit-defect/msg/signed-energy-product-review.md",
+            "ref": "29b0c25b8764898bb24a2923ecec48dee1841edc",
+            "bytes": 9803,
+            "lines": 163,
+            "sha256": "05986342cb7a4136782fc46922cd8bb50e5c240f15c409275679bab60f04f6b6",
+            "git_blob_sha": "ea7d2b39e8d9b95ac7eef359b0dc595babf773ef",
+            "complete_utf8_and_returned_blob_verified": true,
+            "author_reading": "Fresh complete text, as separately reported by branch_energy_audit",
+            "root_reading": "Fresh complete text; finite proof independently reconstructed",
+            "use": "Complete author/root/SB-reviewer cross-check; peer verdict is not a mathematical premise",
+            "url": "https://github.com/ACACIA0047/ising-model/blob/29b0c25b8764898bb24a2923ecec48dee1841edc/research/critical-3d-ising-conformal-limit-defect/msg/signed-energy-product-review.md"
+          },
+          {
+            "label": "SC-current",
+            "path": "research/critical-3d-ising-conformal-limit-defect/work/current-separator-clearing.md",
+            "ref": "29b0c25b8764898bb24a2923ecec48dee1841edc",
+            "bytes": 13361,
+            "lines": 268,
+            "sha256": "ae85992fb50fd14ac09e8fe4b1958af2cd7fe5d5e7f5dab17cbbbe81d1cfd28b",
+            "git_blob_sha": "440d8d44244fcecfae0be17ece6f5d2b2bf9a54b",
+            "complete_utf8_and_returned_blob_verified": true,
+            "author_reading": "Fresh complete text, as separately reported by branch_energy_audit",
+            "root_reading": "Fresh complete current text; retained SC identities reconstructed",
+            "use": "Full current finite identity crosswalk; SM uses exact older identical formulas",
+            "url": "https://github.com/ACACIA0047/ising-model/blob/29b0c25b8764898bb24a2923ecec48dee1841edc/research/critical-3d-ising-conformal-limit-defect/work/current-separator-clearing.md"
+          },
+          {
+            "label": "contact",
+            "path": "research/critical-3d-ising-conformal-limit-defect/msg/fourth-monotone-contact.md",
+            "ref": "29b0c25b8764898bb24a2923ecec48dee1841edc",
+            "bytes": 8803,
+            "lines": 198,
+            "sha256": "b35326e68daff96034132c80c2229ad7df539d7668cf3f8a24923676bc15eddb",
+            "git_blob_sha": "ca1625997626e82dc570c00cac89561ab52135e0",
+            "complete_utf8_and_returned_blob_verified": true,
+            "author_reading": "Fresh complete text, as separately reported by branch_energy_audit",
+            "root_reading": "Complete bytes refreshed; no new full root reading asserted",
+            "use": "Orientation only: separated-source, source-excluding lower occupation tail",
+            "url": "https://github.com/ACACIA0047/ising-model/blob/29b0c25b8764898bb24a2923ecec48dee1841edc/research/critical-3d-ising-conformal-limit-defect/msg/fourth-monotone-contact.md"
+          },
+          {
+            "label": "contact-review",
+            "path": "research/critical-3d-ising-conformal-limit-defect/msg/fourth-monotone-contact-review.md",
+            "ref": "29b0c25b8764898bb24a2923ecec48dee1841edc",
+            "bytes": 7660,
+            "lines": 64,
+            "sha256": "d97d864a0c8cb7d8a45a1c5ae0122ade8cc386256802182b8b8cae7dcc694ab4",
+            "git_blob_sha": "176baae5f046d0df6823474e7df66c652a2f7b33",
+            "complete_utf8_and_returned_blob_verified": true,
+            "author_reading": "Fresh complete text, as separately reported by branch_energy_audit",
+            "root_reading": "Complete bytes refreshed; no new full root reading asserted",
+            "use": "Orientation cross-check only",
+            "url": "https://github.com/ACACIA0047/ising-model/blob/29b0c25b8764898bb24a2923ecec48dee1841edc/research/critical-3d-ising-conformal-limit-defect/msg/fourth-monotone-contact-review.md"
+          },
+          {
+            "label": "thermal-shell",
+            "path": "research/critical-3d-ising-conformal-limit-defect/work/fourth-monotone-response.md",
+            "ref": "29b0c25b8764898bb24a2923ecec48dee1841edc",
+            "bytes": 13990,
+            "lines": 252,
+            "sha256": "350bdeffd024e893a00fb3d099abc250251e8615eae3020a70e3f0cb2afb721f",
+            "git_blob_sha": "d715a0670b031678c8984c19cf26a380f169b272",
+            "complete_utf8_and_returned_blob_verified": true,
+            "author_reading": "Fresh complete text, as separately reported by branch_energy_audit",
+            "root_reading": "Complete bytes refreshed; no new full root reading asserted",
+            "use": "Orientation and thermal-input scope; not a finite SB premise",
+            "url": "https://github.com/ACACIA0047/ising-model/blob/29b0c25b8764898bb24a2923ecec48dee1841edc/research/critical-3d-ising-conformal-limit-defect/work/fourth-monotone-response.md"
+          },
+          {
+            "label": "thermal-shell-review",
+            "path": "research/critical-3d-ising-conformal-limit-defect/msg/fourth-monotone-response-review.md",
+            "ref": "29b0c25b8764898bb24a2923ecec48dee1841edc",
+            "bytes": 8794,
+            "lines": 53,
+            "sha256": "a64a4810d07bd29fe019b134ba47d116f85e9b2b4b9970226972774c281c3af8",
+            "git_blob_sha": "a3fbc6553d7e94894a0852894e30c7a751a875ce",
+            "complete_utf8_and_returned_blob_verified": true,
+            "author_reading": "Fresh complete text, as separately reported by branch_energy_audit",
+            "root_reading": "Complete bytes refreshed; no new full root reading asserted",
+            "use": "Orientation cross-check only",
+            "url": "https://github.com/ACACIA0047/ising-model/blob/29b0c25b8764898bb24a2923ecec48dee1841edc/research/critical-3d-ising-conformal-limit-defect/msg/fourth-monotone-response-review.md"
+          },
+          {
+            "label": "tightness",
+            "path": "research/critical-3d-ising-conformal-limit-defect/work/critical-component-tightness.md",
+            "ref": "29b0c25b8764898bb24a2923ecec48dee1841edc",
+            "bytes": 6053,
+            "lines": 86,
+            "sha256": "585e66be8b0608ae0b1c0755d60e98d5d292ddfe2683ab2fdd928a110204f4e2",
+            "git_blob_sha": "99cf7a736cc936304fe10bfc8f072caabad07b11",
+            "complete_utf8_and_returned_blob_verified": true,
+            "author_reading": "Fresh complete text, as separately reported by branch_energy_audit",
+            "root_reading": "Complete bytes refreshed; no new full root reading asserted",
+            "use": "Separated-source radius scale; not a self-source second-moment upper bound",
+            "url": "https://github.com/ACACIA0047/ising-model/blob/29b0c25b8764898bb24a2923ecec48dee1841edc/research/critical-3d-ising-conformal-limit-defect/work/critical-component-tightness.md"
+          },
+          {
+            "label": "tightness-review",
+            "path": "research/critical-3d-ising-conformal-limit-defect/msg/critical-component-tightness-review.md",
+            "ref": "29b0c25b8764898bb24a2923ecec48dee1841edc",
+            "bytes": 10284,
+            "lines": 156,
+            "sha256": "8c5b1ea8bd0feb1abe872aae92d1998ca5c9a9f3908ab7ca8e079f1048320290",
+            "git_blob_sha": "5ff9c5596f5819010828da48b26888a85112fd1e",
+            "complete_utf8_and_returned_blob_verified": true,
+            "author_reading": "Fresh complete text, as separately reported by branch_energy_audit",
+            "root_reading": "Complete bytes refreshed; no new full root reading asserted",
+            "use": "Orientation cross-check only",
+            "url": "https://github.com/ACACIA0047/ising-model/blob/29b0c25b8764898bb24a2923ecec48dee1841edc/research/critical-3d-ising-conformal-limit-defect/msg/critical-component-tightness-review.md"
+          },
+          {
+            "label": "escape",
+            "path": "research/critical-3d-ising-conformal-limit-defect/work/collision-component-escape.md",
+            "ref": "29b0c25b8764898bb24a2923ecec48dee1841edc",
+            "bytes": 14076,
+            "lines": 217,
+            "sha256": "e99cef713f78d2781752f0d440bc3dba3b6b25cc073496f9566e128b9f180952",
+            "git_blob_sha": "703b7d359ea11c5fc8c07e22bdd0d04fad932147",
+            "complete_utf8_and_returned_blob_verified": true,
+            "author_reading": "Fresh complete text, as separately reported by branch_energy_audit",
+            "root_reading": "Complete bytes refreshed; no new full root reading asserted",
+            "use": "Orientation only; source-law and radius scope retained",
+            "url": "https://github.com/ACACIA0047/ising-model/blob/29b0c25b8764898bb24a2923ecec48dee1841edc/research/critical-3d-ising-conformal-limit-defect/work/collision-component-escape.md"
+          },
+          {
+            "label": "axial-log",
+            "path": "research/critical-3d-ising-conformal-limit-2/msg/axial-logarithmic-growth.md",
+            "ref": "29b0c25b8764898bb24a2923ecec48dee1841edc",
+            "bytes": 8686,
+            "lines": 256,
+            "sha256": "1c82deb1fe418acdada09ebe7068997c030b8d5dca2415588db9ba3bbd567dac",
+            "git_blob_sha": "0a0d1e4c64b273769ea159a0fe6bb0673b133044",
+            "complete_utf8_and_returned_blob_verified": true,
+            "author_reading": "Fresh complete text, as separately reported by branch_energy_audit",
+            "root_reading": "Complete bytes refreshed; no new full root reading asserted",
+            "use": "Orientation dependency only; external ADC/DCP primary papers not freshly reopened",
+            "url": "https://github.com/ACACIA0047/ising-model/blob/29b0c25b8764898bb24a2923ecec48dee1841edc/research/critical-3d-ising-conformal-limit-2/msg/axial-logarithmic-growth.md"
+          },
+          {
+            "label": "endpoint-shell",
+            "path": "research/critical-3d-ising-conformal-limit-defect/msg/critical-shell-response.md",
+            "ref": "29b0c25b8764898bb24a2923ecec48dee1841edc",
+            "bytes": 15231,
+            "lines": 365,
+            "sha256": "386d2e4a31e3b2e8738583205811485c7cf8c005464f1f7254d49b15f16f45a7",
+            "git_blob_sha": "ce794cdae9c20196f4f56812df3559f6cec69fa8",
+            "complete_utf8_and_returned_blob_verified": true,
+            "author_reading": "Fresh complete text, as separately reported by branch_energy_audit",
+            "root_reading": "Complete bytes refreshed; no new full root reading asserted",
+            "use": "Capped lower-certificate scope only; not an actual response or B upper bound",
+            "url": "https://github.com/ACACIA0047/ising-model/blob/29b0c25b8764898bb24a2923ecec48dee1841edc/research/critical-3d-ising-conformal-limit-defect/msg/critical-shell-response.md"
+          },
+          {
+            "label": "endpoint-shell-review",
+            "path": "research/critical-3d-ising-conformal-limit-defect/msg/critical-shell-response-review.md",
+            "ref": "29b0c25b8764898bb24a2923ecec48dee1841edc",
+            "bytes": 11157,
+            "lines": 110,
+            "sha256": "cbe6fb719de82acc47024b8954394c1f5fb00ec80330afe0ef8d25b7e0e9bb04",
+            "git_blob_sha": "3e35c35a5318ecba6070e7e07b4cc6d9725d6b74",
+            "complete_utf8_and_returned_blob_verified": true,
+            "author_reading": "Fresh complete text, as separately reported by branch_energy_audit",
+            "root_reading": "Complete bytes refreshed; no new full root reading asserted",
+            "use": "Orientation cross-check only",
+            "url": "https://github.com/ACACIA0047/ising-model/blob/29b0c25b8764898bb24a2923ecec48dee1841edc/research/critical-3d-ising-conformal-limit-defect/msg/critical-shell-response-review.md"
+          },
+          {
+            "label": "old-augmented-collision",
+            "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/source-cluster-collision.md",
+            "ref": "29b0c25b8764898bb24a2923ecec48dee1841edc",
+            "bytes": 13963,
+            "lines": 226,
+            "sha256": "fc82269109b330b5b5397cbc8716d38c8ce81160a3db650a066e125abeb6f628",
+            "git_blob_sha": "c7a751dc3f1f1d6d0ebea038ee4ec78cb8d7648a",
+            "complete_utf8_and_returned_blob_verified": true,
+            "author_reading": "Fresh complete text, as separately reported by branch_energy_audit",
+            "root_reading": "Complete bytes refreshed; no new full root reading asserted",
+            "use": "Initially located older augmented collision comparison; not the intended SC and not an SB premise",
+            "url": "https://github.com/ACACIA0047/ising-model/blob/29b0c25b8764898bb24a2923ecec48dee1841edc/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/source-cluster-collision.md"
+          },
+          {
+            "label": "SM",
+            "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/collision-mass-signed-remainder.md",
+            "candidate_blob": "c979d46cbec1fa60fd524d72a55d55d31984e2a8",
+            "bytes": 22621,
+            "lines": 349,
+            "sha256": "38c157fcd538edac84f5ffe906a6ee1e164426a96bb7244f1793af0f892f3f07",
+            "author_reading": "Fresh complete canonical text and finite/critical interface reconstruction; not a second SM non-author review",
+            "use": "Same-batch independently reviewed SM dependency; not yet main-published at this source-intake time"
+          }
+        ],
+        "reading_scope": "All fifteen author readings were complete as reported. Root and the non-author reviewer have separately specified full/bounded scopes; byte retrieval is not synonymous with reading. External primary sharpness/GHS/ADC/DCP papers were not freshly reopened. Only finite clock comparison, GKS, and the independently reviewed same-batch SM identities/retained critical passage are adopted.",
+        "storage_scope": "After author draft freeze, root authorized exactly one immutable raw SB blob creation by its author. No tree, commit, ref, Forum or other-unit mutation was authorized to that agent."
+      },
+      "scope": "Fourteen external objects were completely byte-checked at the recorded pin, plus the same-batch SM text. Author, reviewer and root full/bounded reading are separated. Root completely read the finite clock proof/review and current SC; other comparisons were retrieved at their stated scopes."
+    },
+    "current_SC_comparison": {
+      "old_blob": "5afbb209eafe7b4422a480bc99bf8d3ef45eb323",
+      "current_blob": "440d8d44244fcecfae0be17ece6f5d2b2bf9a54b",
+      "exact_identical_initial_lines": 265,
+      "scope": "The old retained identities are unchanged; the current appended outlook is not inserted retrospectively into SM."
+    },
+    "external_primary_scope": "No fresh independent audit of the external sharpness/GHS/ADC/DCP papers or general-order historical Ginibre/CJN results is claimed. The adopted finite clock proof is self-contained and was completely reconstructed."
+  },
+  "exact_calibration": {
+    "driver": {
+      "path": "checks/collision-remainder-exact.js",
+      "bytes": 6209,
+      "lines": 93,
+      "sha256": "2212dbc7d4457275379903e52a60d8607aed517d365ff1919615ffa70be89fbb",
+      "git_blob_sha": "14c4eb489c99f4f248e95da52340fb412cf55507"
+    },
+    "output": {
+      "path": "checks/collision-remainder-exact-output.json",
+      "bytes": 6242,
+      "lines": 371,
+      "sha256": "86a59b53d35cbefb0125d8f3b02df3c9bd8b880ec41e2772fb5186c281686ba9",
+      "git_blob_sha": "db7a9d9698d2004bf41be7d2157827505b6ff8a4"
+    },
+    "fixtures": 7,
+    "induced_domains": 104,
+    "arithmetic": "Exact BigInt rational spin sums and full parity/support double-vacuum distributions, without sampling or current-count truncation.",
+    "execution": "Root and the complete non-author reviewer replayed the same complete author code in V8. Only the terminal console.log(JSON.stringify(runAll(),null,2)); was replaced by return runAll();; serialized complete output matched its frozen bytes.",
+    "scope": "Calibration of the stated formulas on seven finite fixtures. Not a second independent four-source activity enumeration or a general sign proof. All tested averaged B/C/R values are positive; the cyclic obstruction is pathwise only."
+  },
+  "source_hash_helper": {
+    "bytes": 2951,
+    "lines": 17,
+    "sha256": "abeb1d2a9d7530a42e909c63d4a4e810c41900adcab31a2af5ee59c2e0bb7be1",
+    "git_blob_sha": "e734ceb2f38786dacb508514a3b8440332026ba9",
+    "complete_text": "function utf8(s) {\n  const a=[]; for(const ch of s){const c=ch.codePointAt(0);if(c<128)a.push(c);else if(c<2048)a.push(192|(c>>6),128|(c&63));else if(c<65536)a.push(224|(c>>12),128|((c>>6)&63),128|(c&63));else a.push(240|(c>>18),128|((c>>12)&63),128|((c>>6)&63),128|(c&63));}return a;\n}\nfunction padded(bytes){const a=bytes.slice(),n=a.length; a.push(128);while(a.length%64!==56)a.push(0);const hi=Math.floor(n/536870912),lo=(n*8)>>>0;for(let s=24;s>=0;s-=8)a.push((hi>>>s)&255);for(let s=24;s>=0;s-=8)a.push((lo>>>s)&255);return a;}\nconst rol=(x,n)=>(x<<n)|(x>>>(32-n)),ror=(x,n)=>(x>>>n)|(x<<(32-n));\nconst hx=a=>a.map(x=>(x>>>0).toString(16).padStart(8,\"0\")).join(\"\");\nfunction sha1(bytes){\n const a=padded(bytes),h=[0x67452301,0xefcdab89,0x98badcfe,0x10325476,0xc3d2e1f0],w=new Array(80);\n for(let i=0;i<a.length;i+=64){for(let j=0;j<16;j++)w[j]=(a[i+4*j]<<24)|(a[i+4*j+1]<<16)|(a[i+4*j+2]<<8)|a[i+4*j+3];for(let j=16;j<80;j++)w[j]=rol(w[j-3]^w[j-8]^w[j-14]^w[j-16],1);let [A,B,C,D,E]=h;for(let j=0;j<80;j++){let f,k;if(j<20){f=(B&C)|(~B&D);k=0x5a827999;}else if(j<40){f=B^C^D;k=0x6ed9eba1;}else if(j<60){f=(B&C)|(B&D)|(C&D);k=0x8f1bbcdc;}else{f=B^C^D;k=0xca62c1d6;}const t=(rol(A,5)+f+E+k+w[j])|0;E=D;D=C;C=rol(B,30);B=A;A=t;}const v=[A,B,C,D,E];for(let j=0;j<5;j++)h[j]=(h[j]+v[j])|0;}return hx(h);\n}\nfunction sha256(bytes){\n const k=[0x428a2f98,0x71374491,0xb5c0fbcf,0xe9b5dba5,0x3956c25b,0x59f111f1,0x923f82a4,0xab1c5ed5,0xd807aa98,0x12835b01,0x243185be,0x550c7dc3,0x72be5d74,0x80deb1fe,0x9bdc06a7,0xc19bf174,0xe49b69c1,0xefbe4786,0x0fc19dc6,0x240ca1cc,0x2de92c6f,0x4a7484aa,0x5cb0a9dc,0x76f988da,0x983e5152,0xa831c66d,0xb00327c8,0xbf597fc7,0xc6e00bf3,0xd5a79147,0x06ca6351,0x14292967,0x27b70a85,0x2e1b2138,0x4d2c6dfc,0x53380d13,0x650a7354,0x766a0abb,0x81c2c92e,0x92722c85,0xa2bfe8a1,0xa81a664b,0xc24b8b70,0xc76c51a3,0xd192e819,0xd6990624,0xf40e3585,0x106aa070,0x19a4c116,0x1e376c08,0x2748774c,0x34b0bcb5,0x391c0cb3,0x4ed8aa4a,0x5b9cca4f,0x682e6ff3,0x748f82ee,0x78a5636f,0x84c87814,0x8cc70208,0x90befffa,0xa4506ceb,0xbef9a3f7,0xc67178f2];\n const a=padded(bytes),h=[0x6a09e667,0xbb67ae85,0x3c6ef372,0xa54ff53a,0x510e527f,0x9b05688c,0x1f83d9ab,0x5be0cd19],w=new Array(64);\n for(let i=0;i<a.length;i+=64){for(let j=0;j<16;j++)w[j]=(a[i+4*j]<<24)|(a[i+4*j+1]<<16)|(a[i+4*j+2]<<8)|a[i+4*j+3];for(let j=16;j<64;j++){const x=w[j-15],y=w[j-2];w[j]=(w[j-16]+(ror(x,7)^ror(x,18)^(x>>>3))+w[j-7]+(ror(y,17)^ror(y,19)^(y>>>10)))|0;}let [A,B,C,D,E,F,G,H]=h;for(let j=0;j<64;j++){const t1=(H+(ror(E,6)^ror(E,11)^ror(E,25))+((E&F)^(~E&G))+k[j]+w[j])|0,t2=((ror(A,2)^ror(A,13)^ror(A,22))+((A&B)^(A&C)^(B&C)))|0;H=G;G=F;F=E;E=(D+t1)|0;D=C;C=B;B=A;A=(t1+t2)|0;}const v=[A,B,C,D,E,F,G,H];for(let j=0;j<8;j++)h[j]=(h[j]+v[j])|0;}return hx(h);\n}\nfunction digest(s){const b=utf8(s);return{bytes:b.length,lines:s.split(\"\\n\").length-(s.endsWith(\"\\n\")?1:0),sha256:sha256(b),git_blob_sha:sha1(utf8(\"blob \"+b.length+\"\\0\").concat(b))};}\nreturn {digest,sha1,sha256,utf8};\n",
+    "scope": "Pure UTF-8/SHA-1/Git-blob/SHA-256 identity helper; known abc vectors checked earlier and fetched source Git identities verified. File identity checks are not mathematical certification."
+  },
+  "overview_assembly": {
+    "manifest": {
+      "bytes": 3060,
+      "lines": 93,
+      "sha256": "5f5496519c5a18e3ab1964cbec502e140eb355217b4cef323ec3959f9bfe8fc6",
+      "git_blob_sha": "bd05078e1cd92e67e5e1ceab6ca1ce3791e2b037",
+      "record": {
+        "schema": "batch32-overview-stage-v1",
+        "report_bundle_blob": "b3eee56e96a7aa177f65ed9ae267e64887ecfc59",
+        "files": [
+          {
+            "path": "ENTRY.md",
+            "baseline": {
+              "bytes": 34127,
+              "lines": 174,
+              "sha256": "fbada56a6bcc0e5e2c3f1c5288890f671e8516f300abc3213968b8dc91e67e16",
+              "git_blob_sha": "50adacde1943a69480c1fe3e13a1ce5ae7e31912"
+            },
+            "final": {
+              "bytes": 37303,
+              "lines": 192,
+              "sha256": "f9a76fafc980a8d90aed79e7b1bbb3f5247ccdb19127e3892dd1d7b3c34fc7cc",
+              "git_blob_sha": "373ea04cabf79aea8ee3ade0f66a22f218022cc8"
+            },
+            "exact_inverse_verified": true
+          },
+          {
+            "path": "README.md",
+            "baseline": {
+              "bytes": 118034,
+              "lines": 1093,
+              "sha256": "e4a1ad4e7df4de2028816be8a5b30e95560da0d3b25bafa7c6ce651d491954fe",
+              "git_blob_sha": "9ea1810e56b693c2114dbdfadc772f466857f6cb"
+            },
+            "final": {
+              "bytes": 121037,
+              "lines": 1119,
+              "sha256": "ea62a098b869911dcb4fe859fe80304bbbdd66e903c8d8715897720f45e7360d",
+              "git_blob_sha": "5e3a75434c41ae1e0d6219f77b715ae2e9d340fb"
+            },
+            "exact_inverse_verified": true
+          },
+          {
+            "path": "checks/README.md",
+            "baseline": {
+              "bytes": 37363,
+              "lines": 261,
+              "sha256": "251dcdb1660620a2febec0a37ffdac72f774e16516be46294362fda914aaa54b",
+              "git_blob_sha": "05bb896a5cb52e95dbb87d14be1b0b66e1e3677a"
+            },
+            "final": {
+              "bytes": 40160,
+              "lines": 273,
+              "sha256": "9ebdd66dcb81a37e11d540e2bbd6f928fb80b39472a7e5bbd9de13ab34f0ec27",
+              "git_blob_sha": "7c1174501ea6d95f7478845097b2a408297979b5"
+            },
+            "exact_inverse_verified": true
+          },
+          {
+            "path": "output/status.md",
+            "baseline": {
+              "bytes": 226816,
+              "lines": 2709,
+              "sha256": "594c4cdf4faa06b07fe34b7a829c42fa5ade70659379ce0d012da28887ce70a6",
+              "git_blob_sha": "5975eef816fa274a2bb6c656d90125141011da70"
+            },
+            "final": {
+              "bytes": 229227,
+              "lines": 2737,
+              "sha256": "d95e1e5c54c1d3a7042e7197819133216088bddb1dd4121b3938c2143bff0cb7",
+              "git_blob_sha": "154fc24b1280a7467a83a84a6b35227195134409"
+            },
+            "exact_inverse_verified": true
+          },
+          {
+            "path": "work/source-audit.md",
+            "baseline": {
+              "bytes": 127529,
+              "lines": 732,
+              "sha256": "1108f63f7aa5e92a5de82d28854827cab778abb825595574d5796ebd444525a5",
+              "git_blob_sha": "b3194267f4a633be1dc1bf9e149c03a611a25651"
+            },
+            "final": {
+              "bytes": 131349,
+              "lines": 746,
+              "sha256": "2cbdc3314cc310f98e29d0d24c8a8e8cbbd2034aa73b43c338133a69e54da505",
+              "git_blob_sha": "0fd5435bf02d7e2fd1ea2e856045e6e4fab396d4"
+            },
+            "exact_inverse_verified": true
+          }
+        ],
+        "resumption": {
+          "path": "input/batch32-resumption.md",
+          "bytes": 6576,
+          "lines": 39,
+          "sha256": "7f2268981165dedc214a2dec84f0d6bfd0b5d6a1eacc30a3b16044c1764e3ace",
+          "git_blob_sha": "8866e5ecd91752cbea1394e809b8377e6ffe2b9d"
+        }
+      }
+    },
+    "report_bundle": {
+      "bytes": 25725,
+      "lines": 80,
+      "sha256": "5d1708cdb1b33199c53532be4f4291f0af47898822b5132229f896e808784c35",
+      "git_blob_sha": "b3eee56e96a7aa177f65ed9ae267e64887ecfc59",
+      "complete_text": "{\n  \"schema\": \"ising-3.3.2-batch32-report-text-v1\",\n  \"baseline\": {\n    \"commit\": \"573d39a8a7ed0b9dfa39d88a57522fe0cbc36624\",\n    \"tree\": \"942eda7f94c01fbd049bac7c0e1cfc472fd5dbd7\",\n    \"full_tree_entries\": 3156,\n    \"own_blobs\": 588,\n    \"own_entries_excluding_root\": 604,\n    \"prior_handoff\": \"dd85acf8e5a8e20186840d58d098f51c121bd6c0\",\n    \"ahead\": 2,\n    \"behind\": 0,\n    \"changed_peer_paths\": 39,\n    \"changed_own_paths\": 0,\n    \"complete_own_metadata_equal\": true\n  },\n  \"sections\": [\n    {\n      \"path\": \"ENTRY.md\",\n      \"marker\": \"### Current continuation: batch 31\",\n      \"retained_marker\": \"### Published continuation: batch 31\",\n      \"text\": \"### Current continuation: batch 32\\n\\nResearch date: 2026-10-08 UTC. This batch continues the completely read-back batch31 research **cfa1732925ba7ed3974cf90fec4273e5ef629bcc** and action handoff **dd85acf8e5a8e20186840d58d098f51c121bd6c0**. At fresh main **573d39a8a7ed0b9dfa39d88a57522fe0cbc36624**, all **588** own files and all own tree-entry metadata match that handoff. Two intervening peer commits affecting 39 paths are preserved. The [resumption](input/batch32-resumption.md) and [source index](input/batch32-source-index.json) distinguish this saved baseline, frozen source versions and publication actions.\\n\\nThe [SM proof](work/collision-mass-signed-remainder.md), with its [complete non-author review](work/review-collision-mass-signed-remainder.md), derives the exact second-moment remainder under the original self-source four-mark collision-conditioned law for a fixed nonzero nonnegative source f. The [SB companion](work/collision-mass-vacuum-square-remainder.md), with a [separate complete non-author review](work/review-collision-mass-vacuum-square-remainder.md), then adopts and reconstructs the peer's finite clock proof of fourth-Ursell coupling monotonicity. It proves that the cross loss \\\\(\\\\mathfrak C_f\\\\) and product loss \\\\(\\\\mathfrak A_f\\\\) are nonnegative on every finite free zero-field ferromagnetic graph, and gives\\n\\\\[\\n\\\\frac{6\\\\mathfrak B_f^-}{D_f}\\n \\\\le E_{\\\\widehat Q_f}M_f^2\\n \\\\le20F_{*,f}^2+\\\\frac{6\\\\mathfrak B_f^-}{D_f}.\\n\\\\]\\nHere \\\\(D_f=-\\\\kappa_4(X_f)>0\\\\), \\\\(F_{*,f}=\\\\max_z\\\\langle X_f\\\\sigma_z\\\\rangle\\\\), and \\\\(M_f\\\\) is the unchanged source weight in the complete collision component. The remaining \\\\(\\\\mathfrak B_f\\\\) is the fully weighted difference of squared variance losses before and after a fresh double-vacuum component deletion in the actual induced remainder.\\n\\nFor a fixed nonzero nonnegative smooth compact profile \\\\(f\\\\) with a positive core and \\\\(f_R(x)=f(x/R)\\\\), fix \\\\(R\\\\) before taking free outer-box limits. The desired actual conditional second moment of order \\\\(\\\\chi_R^2\\\\) is equivalent to a uniform large-\\\\(R\\\\) bound on \\\\(\\\\limsup_H\\\\mathfrak B_{f_R,H}^-/(D_{f_R,H}\\\\chi_R^2)\\\\). This bound is still open. The finite forest case has nonnegative remainder. The exact cyclic example only disproves a pathwise variance-supermodularity shortcut; its averaged \\\\(\\\\mathfrak B_f\\\\) is not shown negative.\\n\\nThe [rational driver](checks/collision-remainder-exact.js) and [complete output](checks/collision-remainder-exact-output.json) reproduce seven finite fixtures and 104 induced domains. They supplement the proofs without establishing a general sign. The new clock argument proves the fourth-order comparison directly; no qualified general-order CJN theorem is assumed.\\n\\nContinue toward an actual averaged \\\\(\\\\mathfrak B_f\\\\) estimate or the native mass/capacity route. A conditional mass quantile would still retain \\\\(D_R/(2V_R^2)\\\\) on return to the original unconditioned law. Positive Binder amplitude, fixed pure power, full-real-mesh uniqueness and the complete conformal/OS target remain unresolved. Batch30 remains recorded as inaccessible and unpublished. Actual publication and any Forum action require their subsequent verified receipt.\\n\\n\"\n    },\n    {\n      \"path\": \"README.md\",\n      \"marker\": \"## Latest research batch: native adaptive covers\",\n      \"retained_marker\": \"## Thirty-first research batch: native adaptive covers (retained)\",\n      \"text\": \"## Latest research batch: the collision second-moment remainder\\n\\nResearch batch 32 combines two complete proofs under the original self-source collision law. Fix a nonzero nonnegative source f on a finite free zero-field graph with finite nonnegative pair couplings. Choose four ordered physical marks with density \\\\(f_af_bf_cf_dG_{ab}G_{cd}/V_f^2\\\\), draw two original sourced currents and condition on all four marks lying in one complete positive-union component. Repeated marks remain included. The component source mass is \\\\(M_f\\\\); its source profile is unchanged throughout.\\n\\nThe [SM proof](work/collision-mass-signed-remainder.md) and [complete independent review](work/review-collision-mass-signed-remainder.md) show\\n\\\\[\\nD_f E_{\\\\widehat Q_f}M_f^2=\\\\mathsf P_f-\\\\mathfrak R_f,\\n\\\\qquad 0\\\\le\\\\mathsf P_f\\\\le20F_{*,f}^2D_f,\\n\\\\qquad \\\\mathfrak R_f=4\\\\mathfrak C_f+6\\\\mathfrak B_f .\\n\\\\]\\nIt proves the finite forest case and supplies an exact cyclic obstruction to pointwise positivity of a mixed deletion difference. Its general identity uses no fourth-deficit monotonicity premise.\\n\\nThe [SB companion](work/collision-mass-vacuum-square-remainder.md) and its [separate complete independent review](work/review-collision-mass-vacuum-square-remainder.md) reconstruct the peer's finite four-state clock proof and use its fourth-order comparison. With surviving source coefficients restricted to each actual induced graph, it proves\\n\\\\[\\n0\\\\le\\\\mathfrak C_f\\\\le F_{*,f}^2D_f,\\\\qquad\\n0\\\\le\\\\mathfrak A_f\\\\le5F_{*,f}^2D_f,\\\\qquad\\n\\\\frac{6\\\\mathfrak B_f^-}{D_f}\\n \\\\le E_{\\\\widehat Q_f}M_f^2\\n \\\\le20F_{*,f}^2+\\\\frac{6\\\\mathfrak B_f^-}{D_f}.\\n\\\\]\\nThus only the negative part of the averaged squared-variance-loss difference remains in the equivalent second-moment criterion. No positivity of \\\\(\\\\mathfrak B_f\\\\) on general graphs is asserted.\\n\\nAt each fixed source scale, the existing actual component-record limit passes the bounded first and second source-mass moments. For the prescribed critical state, \\\\(F_{*,R,H}\\\\le C_f\\\\chi_R\\\\). The outstanding condition is a uniform bound on \\\\(\\\\limsup_H\\\\mathfrak B_{f_R,H}^-/(D_{f_R,H}\\\\chi_R^2)\\\\) as \\\\(R\\\\) grows. Together with the retained positive-core mean, that condition would give a positive collision-conditioned mass quantile. It would not remove the original collision probability \\\\(D_R/(2V_R^2)\\\\).\\n\\nThe [exact driver](checks/collision-remainder-exact.js) and [output](checks/collision-remainder-exact-output.json) check seven fixed finite fixtures without floating point or current-count truncation. These are finite calibrations. The [source index](input/batch32-source-index.json) binds both complete author texts, their reversible canonical edits, separate complete reviews and precise source-reading scopes. The [resumption](input/batch32-resumption.md) starts from 588 published own files; nine new files and five overview additions form this candidate. No old inaccessible batch30 proof is silently used. The original fixed-lattice conformal-limit target remains open.\\n\\n\"\n    },\n    {\n      \"path\": \"checks/README.md\",\n      \"marker\": \"## Thirty-first batch: original-native-law adaptive-cover review\",\n      \"retained_marker\": \"## Thirty-first batch: original-native-law adaptive-cover review\",\n      \"text\": \"## Thirty-second batch: exact collision moments and the clock reduction\\n\\nThe [complete SM review](../work/review-collision-mass-signed-remainder.md) reconstructs all SM1–SM25, including ordered and repeated physical marks, the original collision normalization, full-component SC clearing, the same-source contraction retaining \\\\(D_f\\\\), the constant twenty, common-vacuum partition symmetry, the forest proof and the scope of the cyclic counterexample. The complete raw and canonical manuscripts each have 349 lines. Six provenance/link/conditional-law wording replacements preserve all 32 displayed blocks and 25 SM tags.\\n\\nThe [complete SB review](../work/review-collision-mass-vacuum-square-remainder.md) independently reconstructs the finite clock input, its parity-coset squares, mixed normalizers and two-replica fourth-Ursell identity. It checks source restriction after cutting incident couplings, every SB1–SB16, the single remaining negative-part budget and the fixed-\\\\(R\\\\) limsup passage. Both SB versions have 258 lines; two provenance replacements preserve all 22 displayed blocks and 16 SB tags. The reviewer contributed to neither new derivation; earlier CPB authorship is disclosed and is not relabeled as an independent CPB review.\\n\\nThe unchanged [93-line driver](collision-remainder-exact.js) uses exact BigInt fractions, finite spin sums and complete double-vacuum parity/support distributions. Its [371-line output](collision-remainder-exact-output.json) covers seven fixtures and all 104 induced domains. Root and the non-author reviewer replayed the same author code, replacing only the final print with a returned value. The driver and complete output matched their recorded SHA-256/Git identities. This is not a separate enumeration of four-source current activities or a proof of a general remainder sign.\\n\\nThe [artifact report](batch32-artifact-report.json) and [source index](../input/batch32-source-index.json) distinguish byte checks, mathematics, report scope and later publication. The candidate adds nine files and modifies five old overviews; the other 583 baseline files are unchanged. Exact reversal of the five additions and two heading changes recovers all older overview bytes. The planned own-file count is 597, from baseline 588.\\n\\nThe shell backend remains offline. Frozen texts and exact fixtures are stored as immutable Git objects and bound to complete source-index records. Specific author/reviewer loose-object storage assignments do not authorize a branch or Forum write. Root alone assembles and updates main, preserves every undeclared tree entry and performs full changed-file readback. Successful publication is recorded only afterward. No file check proves the missing critical \\\\(\\\\mathfrak B_f\\\\) budget or the original conformal-limit target.\\n\\n\"\n    },\n    {\n      \"path\": \"output/status.md\",\n      \"marker\": \"## Thirty-first batch: adaptive native mass cannot concentrate in small covers\",\n      \"retained_marker\": \"## Thirty-first batch: adaptive native mass cannot concentrate in small covers\",\n      \"text\": \"## Thirty-second batch: one remaining vacuum variance-loss budget\\n\\nResearch update: 2026-10-08 UTC. The [SM decomposition](../work/collision-mass-signed-remainder.md) and the [SB clock reduction](../work/collision-mass-vacuum-square-remainder.md), each with a separate complete non-author review, establish the finite original-law comparison\\n\\\\[\\n\\\\frac{6\\\\mathfrak B_f^-}{D_f}\\n\\\\le E_{\\\\widehat Q_f}M_f^2\\n\\\\le20F_{*,f}^2+\\\\frac{6\\\\mathfrak B_f^-}{D_f}.\\n\\\\]\\nSB proves \\\\(0\\\\le\\\\mathfrak C_f\\\\le F_{*,f}^2D_f\\\\) by the independently reconstructed finite clock comparison. This closes the sign of the cross loss without assuming the previously qualified general-order CJN proof.\\n\\nThe unresolved quantity is\\n\\\\[\\nb_R=\\\\limsup_{H\\\\uparrow\\\\mathbb Z^3}\\n\\\\frac{(\\\\mathfrak B_{f_R,H})^-}{D_{f_R,H}\\\\chi_R^2}.\\n\\\\]\\nHere \\\\(R\\\\), the compact profile \\\\(f_R\\\\) and all ordered source coefficients are fixed before free outer exhaustion. The actual component law and deterministic \\\\(M_{f_R}\\\\le W_R\\\\) give convergence of its second moment. Therefore\\n\\\\[\\n6b_R\\\\le \\\\frac{E_{\\\\widehat Q_R}M_{f_R}^2}{\\\\chi_R^2}\\n\\\\le20C_f^2+6b_R.\\n\\\\]\\nUniform boundedness of \\\\(b_R\\\\) for large \\\\(R\\\\) is equivalent to the required conditional second-moment estimate, and remains unproved.\\n\\nThe finite forest remainder is nonnegative. The cyclic example has a negative mixed variance-deletion term on an actual positive-probability vacuum record, while the tested fully averaged values are positive. It gives no negative averaged-\\\\(\\\\mathfrak B_f\\\\) counterexample and no critical-lattice counterexample. The seven exact rational calibrations supplement the general derivations.\\n\\nThe newer peer thermal-contact and radius estimates have their stated separated-source, source-excluding or large-radius scopes. They do not supply this self-source upper second moment. The source index records their bounded role and the author's exact reading; they are not premises of the finite SB reduction.\\n\\nA positive conditional quantile derived from a future \\\\(b_R\\\\) bound would still be multiplied by \\\\(D_R/(2V_R^2)\\\\) in the original unconditioned law. Native critical-energy positivity, positive original Binder amplitude, fixed pure power, full-mesh field uniqueness, all specified moment limits and the full conformal/OS conjunction remain open. See the [resumption](../input/batch32-resumption.md) and [source index](../input/batch32-source-index.json) for saved-state and proof boundaries.\\n\\n\"\n    },\n    {\n      \"path\": \"work/source-audit.md\",\n      \"marker\": \"## Thirty-first-batch continuation\",\n      \"retained_marker\": \"## Thirty-first-batch continuation\",\n      \"text\": \"## Thirty-second-batch continuation\\n\\nThe [resumption](../input/batch32-resumption.md) records actual main 573d39a8a7ed0b9dfa39d88a57522fe0cbc36624 and its complete tree 942eda7f94c01fbd049bac7c0e1cfc472fd5dbd7. Every own path/mode/type/SHA matches the fully read-back batch31 handoff: 588 blobs and 604 entries below the unit root. The two intervening peer commits changed 39 peer paths. They are preserved as equal-status, read-only work; a commit or review label is not itself mathematical adoption.\\n\\n[SM](collision-mass-signed-remainder.md) is by frontier_intake. Root proposed the second-moment problem and separately explored an unproved source-exchange candidate, which is not a premise. occupied_proof_review is its [complete non-author reviewer](review-collision-mass-signed-remainder.md). Root completely read and reconstructed the full raw and canonical main and read the full final review. The author ledger's fifteen full/bounded reading claims are distinguished from the reviewer's and root's actual scopes. The older pinned SC/HP identities, published CPB/SE and positive-core OC inputs retain their exact versions. Fresh current SC has the same original first 265 lines, so its later outlook does not alter the used identities.\\n\\n[SB](collision-mass-vacuum-square-remainder.md) is a new companion by branch_energy_audit, with a [separate full non-author review](review-collision-mass-vacuum-square-remainder.md) by occupied_proof_review. Both new main derivations are independent of that reviewer. The reviewer's older CPB authorship and SB author's older OL/WB contributions are disclosed; they do not constitute new independent reviews of their own old work.\\n\\nThe newly adopted [finite clock proof](https://github.com/ACACIA0047/ising-model/blob/29b0c25b8764898bb24a2923ecec48dee1841edc/research/critical-3d-ising-conformal-limit-defect/work/signed-energy-product.md) was completely read by root, SB author and SB reviewer. Its finite-group positivity, mixed partition normalization and all-plus character identity \\\\(F_+=-U_4/2\\\\) were independently reconstructed. It directly proves the fourth-order comparison including repeated vertices and zero couplings. The complete peer written review was read as a cross-check. No general-order CJN theorem or unread historical Ginibre formulation is assumed.\\n\\nSM's frozen older-source discussion records the input its own derivation did not use. SB supplies this new fourth-order proof and uses it to make the cross loss nonnegative. This does not restore every higher-order claim qualified in the older CJN audits. The complete author SB intake separately records fourteen external sources plus the same-batch SM main. Thermal contact, radius tightness and endpoint transport are scope comparisons; they do not provide the missing self-source upper second moment. Root's full finite-clock/current-SC reading is distinguished from complete byte retrieval of other comparison sources. External sharpness/GHS/ADC/DCP primary papers were not freshly reopened for this batch.\\n\\nThe [source index](../input/batch32-source-index.json) embeds both complete author texts, six SM and two SB reversible provenance edits, exact source checks, complete review identities, report scope and exact driver/output bindings. Transient-store loss is recorded as an actual recovery issue: the frozen SM text, driver, output and author ledger were recovered against their known identities. SB and both new review texts were written after the loss and verified before their specifically authorized immutable-object storage. Later narrowly assigned immutable-blob writes by contributors or reviewers are separated from root's branch-publication authority. Unavailable batch30 proofs remain deferred and are not used. The original non-Gaussian conformal-limit conjunction remains open.\\n\\n\"\n    }\n  ],\n  \"resumption\": \"# Batch32 resumption: exact collision moments and the finite clock input\\n\\n2026-10-08 UTC. Unit Ising 3.3.2. Only research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/ is writable.\\n\\n## Published baseline\\n\\nBatch31 research cfa1732925ba7ed3974cf90fec4273e5ef629bcc was fully read back: 11 changed files and 780,878 bytes, completed 2026-10-08 01:24:31 UTC. Its handoff dd85acf8e5a8e20186840d58d098f51c121bd6c0, tree 900ddd202b3bc9892b2e9afdee1f9bab009a9278, was fully read back at 01:26:19 UTC, including both changed files and 39,172 bytes. The saved own state has 588 blobs. Its main proofs and reviews are frozen.\\n\\nFresh main 573d39a8a7ed0b9dfa39d88a57522fe0cbc36624, tree 942eda7f94c01fbd049bac7c0e1cfc472fd5dbd7, has a nontruncated recursive tree with 3,156 entries. All 604 own entries below the unit root, including 588 blobs, have the same path/mode/type/SHA as the complete handoff tree. Two intervening peer commits changed 39 paths and no own paths. This is a concrete assembly baseline; main is checked again before publication.\\n\\nThe guide remains the freshly read AGENTS.md blob a25aef365903faa0f4faed1f8b6255385620b25d. AGENTS2.md is excluded from research reading. No guide, workflow or other unit belongs to this write set.\\n\\n## Original target and present advance\\n\\nThe unchanged input/problem.md asks for a fixed c>0 and Delta in (1/2,1), pure-power normalization in the prescribed critical free nearest-neighbor state on Z^3, convergence for all real meshes in S', all Schwartz mixed moments, a non-Gaussian law, the specified scalar OS axioms including clustering, and smooth separated correlators with every admissible Mobius covariance including special conformal maps. This complete conjunction remains open.\\n\\nSM derives an exact second-moment identity for source mass under the actual ordered four-source collision-conditioned law, retaining the original fourth deficit D. Its positive part costs at most 20 F_*^2 D. The exact remaining term is R=4C+6B. It proves a forest calibration and a cyclic counterexample only to a pointwise variance-supermodularity shortcut. Seven finite exact rational fixtures do not determine the general sign.\\n\\nDuring this continuation a newly read peer finite clock proof gave a direct fourth-order coupling comparison independent of the qualified general-order CJN argument. SB reconstructs it, handles surviving source coefficients explicitly, and proves C>=0 and the product loss A>=0. Hence the second-moment condition is equivalent to bounding only B^-, the negative part of the fully weighted squared-variance-loss difference under the original double-vacuum deletion. At fixed R the actual conditional moments pass by boundedness; the remaining limsup budget is still unproved uniformly in R.\\n\\nThe peer thermal-contact and radius results retain their own separated-source/observer scales and do not close this upper moment gate. A future positive conditional mass quantile still carries D_R/(2V_R^2) on returning to the original unconditioned law. No native energy, positive Binder amplitude or full field limit is inferred.\\n\\n## Authorship, review and storage\\n\\nSM is by frontier_intake and SB is by branch_energy_audit. occupied_proof_review independently reconstructs both complete new derivations and both final canonical texts; earlier CPB authorship is explicitly disclosed. SB's author's older OL/WB work is not used as an independent review of those inputs. Root completely reads the new manuscripts, their final reviews and the new finite clock input; source ledgers specify all other fresh, retained or bounded reading separately.\\n\\nThe shell backend is offline and all transient stores were observed to have lost earlier content. The complete frozen SM manuscript, driver, output and author ledger were recovered against recorded identities. SB was newly written after that loss and checked against its frozen identity before the separately authorized blob storage. One root manual SM transcription had a one-byte mismatch and was rejected before object creation; it is not an adopted version. Root then gave limited immutable-object assignments: the SM author stored exactly the raw SM and its raw ledger; the SM reviewer stored its one frozen review; the SB author stored its one raw draft. Any later reviewer storage assignment is recorded in the source index. None authorized a tree, branch ref or Forum action. Root controls canonical assembly and publication.\\n\\nRaw texts retain their historical pending-review, draft-number and transient-storage wording. The source index maps them to this actual batch32 candidate and binds every reversible canonical replacement. SM has six wording/link/provenance replacements; SB has two provenance replacements. All displayed mathematical blocks and numbered tags are preserved. Frozen batch29, batch30 and batch31 manuscripts are not changed. Inaccessible unpublished batch30 artifacts remain described by the existing batch31 deferred ledger; they are not premises here.\\n\\n## Verification and publication boundary\\n\\nThe unchanged exact BigInt driver is 6,209 bytes / 93 lines and its complete output is 6,242 bytes / 371 lines. Root and the SM reviewer replayed the seven fixtures and all 104 induced domains in V8 with only the final printing statement replaced by a return. The computations integrate parity/support probabilities without truncating current counts and separately calculate exact spin polynomials. They are finite checks of the stated representation, not a new general proof or a separate four-source activity enumeration.\\n\\nThe candidate adds nine files and modifies five overviews. Reversing the five additions and the two old-heading replacements must recover every old overview byte; the other 583 old files remain unchanged. The planned own-file count is 597, with 14 changed paths. The source index and artifact report bind the complete saved baseline, sources, proofs, reviews, raw-to-canonical maps and new local links.\\n\\nBefore updating main, check its complete actual tree, preserve every undeclared entry and use a non-forced expected-parent update. Read every changed file back completely after success. A later publication receipt records the actual commit/tree and concurrent changes. The current index does not pre-certify those future actions.\\n\\nNo new Forum action is claimed here. Before a low-frequency update, freshly read its README, relevant issue thread and repository main and link only published results. Continue research autonomously on the averaged B budget and native capacity route without waiting for replies.\\n\",\n  \"report_scope_replacements\": [\n    {\n      \"path\": \"resumption\",\n      \"from\": \"The complete frozen SM/driver/output/author ledger and SB texts were recovered against recorded identities.\",\n      \"to\": \"The complete frozen SM manuscript, driver, output and author ledger were recovered against recorded identities. SB was newly written after that loss and checked against its frozen identity before the separately authorized blob storage.\"\n    },\n    {\n      \"path\": \"work/source-audit.md\",\n      \"from\": \"frozen texts were recovered against their known identities.\",\n      \"to\": \"the frozen SM text, driver, output and author ledger were recovered against their known identities. SB and both new review texts were written after the loss and verified before their specifically authorized immutable-object storage.\"\n    },\n    {\n      \"path\": \"ENTRY.md\",\n      \"from\": \"derives the exact second-moment remainder under the original self-source four-mark collision-conditioned law.\",\n      \"to\": \"derives the exact second-moment remainder under the original self-source four-mark collision-conditioned law for a fixed nonzero nonnegative source f.\"\n    },\n    {\n      \"path\": \"ENTRY.md\",\n      \"from\": \"For compact \\\\(f_R\\\\), fix \\\\(R\\\\) before taking free outer-box limits.\",\n      \"to\": \"For a fixed nonzero nonnegative smooth compact profile \\\\(f\\\\) with a positive core and \\\\(f_R(x)=f(x/R)\\\\), fix \\\\(R\\\\) before taking free outer-box limits.\"\n    },\n    {\n      \"path\": \"README.md\",\n      \"from\": \"Research batch 32 combines two complete proofs under the original self-source collision law. Choose four ordered physical marks\",\n      \"to\": \"Research batch 32 combines two complete proofs under the original self-source collision law. Fix a nonzero nonnegative source f on a finite free zero-field graph with finite nonnegative pair couplings. Choose four ordered physical marks\"\n    }\n  ],\n  \"original_bundle\": {\n    \"blob\": \"6afc74f2e9d4a19df8cb6ec0e41c247a927b00a2\",\n    \"sha256\": \"efa1e2f84dc5d993e10def61f42f434dd1b34b29359b6671e6b577ab25a6b040\"\n  }\n}\n",
+      "record": {
+        "schema": "ising-3.3.2-batch32-report-text-v1",
+        "baseline": {
+          "commit": "573d39a8a7ed0b9dfa39d88a57522fe0cbc36624",
+          "tree": "942eda7f94c01fbd049bac7c0e1cfc472fd5dbd7",
+          "full_tree_entries": 3156,
+          "own_blobs": 588,
+          "own_entries_excluding_root": 604,
+          "prior_handoff": "dd85acf8e5a8e20186840d58d098f51c121bd6c0",
+          "ahead": 2,
+          "behind": 0,
+          "changed_peer_paths": 39,
+          "changed_own_paths": 0,
+          "complete_own_metadata_equal": true
+        },
+        "sections": [
+          {
+            "path": "ENTRY.md",
+            "marker": "### Current continuation: batch 31",
+            "retained_marker": "### Published continuation: batch 31",
+            "text": "### Current continuation: batch 32\n\nResearch date: 2026-10-08 UTC. This batch continues the completely read-back batch31 research **cfa1732925ba7ed3974cf90fec4273e5ef629bcc** and action handoff **dd85acf8e5a8e20186840d58d098f51c121bd6c0**. At fresh main **573d39a8a7ed0b9dfa39d88a57522fe0cbc36624**, all **588** own files and all own tree-entry metadata match that handoff. Two intervening peer commits affecting 39 paths are preserved. The [resumption](input/batch32-resumption.md) and [source index](input/batch32-source-index.json) distinguish this saved baseline, frozen source versions and publication actions.\n\nThe [SM proof](work/collision-mass-signed-remainder.md), with its [complete non-author review](work/review-collision-mass-signed-remainder.md), derives the exact second-moment remainder under the original self-source four-mark collision-conditioned law for a fixed nonzero nonnegative source f. The [SB companion](work/collision-mass-vacuum-square-remainder.md), with a [separate complete non-author review](work/review-collision-mass-vacuum-square-remainder.md), then adopts and reconstructs the peer's finite clock proof of fourth-Ursell coupling monotonicity. It proves that the cross loss \\(\\mathfrak C_f\\) and product loss \\(\\mathfrak A_f\\) are nonnegative on every finite free zero-field ferromagnetic graph, and gives\n\\[\n\\frac{6\\mathfrak B_f^-}{D_f}\n \\le E_{\\widehat Q_f}M_f^2\n \\le20F_{*,f}^2+\\frac{6\\mathfrak B_f^-}{D_f}.\n\\]\nHere \\(D_f=-\\kappa_4(X_f)>0\\), \\(F_{*,f}=\\max_z\\langle X_f\\sigma_z\\rangle\\), and \\(M_f\\) is the unchanged source weight in the complete collision component. The remaining \\(\\mathfrak B_f\\) is the fully weighted difference of squared variance losses before and after a fresh double-vacuum component deletion in the actual induced remainder.\n\nFor a fixed nonzero nonnegative smooth compact profile \\(f\\) with a positive core and \\(f_R(x)=f(x/R)\\), fix \\(R\\) before taking free outer-box limits. The desired actual conditional second moment of order \\(\\chi_R^2\\) is equivalent to a uniform large-\\(R\\) bound on \\(\\limsup_H\\mathfrak B_{f_R,H}^-/(D_{f_R,H}\\chi_R^2)\\). This bound is still open. The finite forest case has nonnegative remainder. The exact cyclic example only disproves a pathwise variance-supermodularity shortcut; its averaged \\(\\mathfrak B_f\\) is not shown negative.\n\nThe [rational driver](checks/collision-remainder-exact.js) and [complete output](checks/collision-remainder-exact-output.json) reproduce seven finite fixtures and 104 induced domains. They supplement the proofs without establishing a general sign. The new clock argument proves the fourth-order comparison directly; no qualified general-order CJN theorem is assumed.\n\nContinue toward an actual averaged \\(\\mathfrak B_f\\) estimate or the native mass/capacity route. A conditional mass quantile would still retain \\(D_R/(2V_R^2)\\) on return to the original unconditioned law. Positive Binder amplitude, fixed pure power, full-real-mesh uniqueness and the complete conformal/OS target remain unresolved. Batch30 remains recorded as inaccessible and unpublished. Actual publication and any Forum action require their subsequent verified receipt.\n\n"
+          },
+          {
+            "path": "README.md",
+            "marker": "## Latest research batch: native adaptive covers",
+            "retained_marker": "## Thirty-first research batch: native adaptive covers (retained)",
+            "text": "## Latest research batch: the collision second-moment remainder\n\nResearch batch 32 combines two complete proofs under the original self-source collision law. Fix a nonzero nonnegative source f on a finite free zero-field graph with finite nonnegative pair couplings. Choose four ordered physical marks with density \\(f_af_bf_cf_dG_{ab}G_{cd}/V_f^2\\), draw two original sourced currents and condition on all four marks lying in one complete positive-union component. Repeated marks remain included. The component source mass is \\(M_f\\); its source profile is unchanged throughout.\n\nThe [SM proof](work/collision-mass-signed-remainder.md) and [complete independent review](work/review-collision-mass-signed-remainder.md) show\n\\[\nD_f E_{\\widehat Q_f}M_f^2=\\mathsf P_f-\\mathfrak R_f,\n\\qquad 0\\le\\mathsf P_f\\le20F_{*,f}^2D_f,\n\\qquad \\mathfrak R_f=4\\mathfrak C_f+6\\mathfrak B_f .\n\\]\nIt proves the finite forest case and supplies an exact cyclic obstruction to pointwise positivity of a mixed deletion difference. Its general identity uses no fourth-deficit monotonicity premise.\n\nThe [SB companion](work/collision-mass-vacuum-square-remainder.md) and its [separate complete independent review](work/review-collision-mass-vacuum-square-remainder.md) reconstruct the peer's finite four-state clock proof and use its fourth-order comparison. With surviving source coefficients restricted to each actual induced graph, it proves\n\\[\n0\\le\\mathfrak C_f\\le F_{*,f}^2D_f,\\qquad\n0\\le\\mathfrak A_f\\le5F_{*,f}^2D_f,\\qquad\n\\frac{6\\mathfrak B_f^-}{D_f}\n \\le E_{\\widehat Q_f}M_f^2\n \\le20F_{*,f}^2+\\frac{6\\mathfrak B_f^-}{D_f}.\n\\]\nThus only the negative part of the averaged squared-variance-loss difference remains in the equivalent second-moment criterion. No positivity of \\(\\mathfrak B_f\\) on general graphs is asserted.\n\nAt each fixed source scale, the existing actual component-record limit passes the bounded first and second source-mass moments. For the prescribed critical state, \\(F_{*,R,H}\\le C_f\\chi_R\\). The outstanding condition is a uniform bound on \\(\\limsup_H\\mathfrak B_{f_R,H}^-/(D_{f_R,H}\\chi_R^2)\\) as \\(R\\) grows. Together with the retained positive-core mean, that condition would give a positive collision-conditioned mass quantile. It would not remove the original collision probability \\(D_R/(2V_R^2)\\).\n\nThe [exact driver](checks/collision-remainder-exact.js) and [output](checks/collision-remainder-exact-output.json) check seven fixed finite fixtures without floating point or current-count truncation. These are finite calibrations. The [source index](input/batch32-source-index.json) binds both complete author texts, their reversible canonical edits, separate complete reviews and precise source-reading scopes. The [resumption](input/batch32-resumption.md) starts from 588 published own files; nine new files and five overview additions form this candidate. No old inaccessible batch30 proof is silently used. The original fixed-lattice conformal-limit target remains open.\n\n"
+          },
+          {
+            "path": "checks/README.md",
+            "marker": "## Thirty-first batch: original-native-law adaptive-cover review",
+            "retained_marker": "## Thirty-first batch: original-native-law adaptive-cover review",
+            "text": "## Thirty-second batch: exact collision moments and the clock reduction\n\nThe [complete SM review](../work/review-collision-mass-signed-remainder.md) reconstructs all SM1–SM25, including ordered and repeated physical marks, the original collision normalization, full-component SC clearing, the same-source contraction retaining \\(D_f\\), the constant twenty, common-vacuum partition symmetry, the forest proof and the scope of the cyclic counterexample. The complete raw and canonical manuscripts each have 349 lines. Six provenance/link/conditional-law wording replacements preserve all 32 displayed blocks and 25 SM tags.\n\nThe [complete SB review](../work/review-collision-mass-vacuum-square-remainder.md) independently reconstructs the finite clock input, its parity-coset squares, mixed normalizers and two-replica fourth-Ursell identity. It checks source restriction after cutting incident couplings, every SB1–SB16, the single remaining negative-part budget and the fixed-\\(R\\) limsup passage. Both SB versions have 258 lines; two provenance replacements preserve all 22 displayed blocks and 16 SB tags. The reviewer contributed to neither new derivation; earlier CPB authorship is disclosed and is not relabeled as an independent CPB review.\n\nThe unchanged [93-line driver](collision-remainder-exact.js) uses exact BigInt fractions, finite spin sums and complete double-vacuum parity/support distributions. Its [371-line output](collision-remainder-exact-output.json) covers seven fixtures and all 104 induced domains. Root and the non-author reviewer replayed the same author code, replacing only the final print with a returned value. The driver and complete output matched their recorded SHA-256/Git identities. This is not a separate enumeration of four-source current activities or a proof of a general remainder sign.\n\nThe [artifact report](batch32-artifact-report.json) and [source index](../input/batch32-source-index.json) distinguish byte checks, mathematics, report scope and later publication. The candidate adds nine files and modifies five old overviews; the other 583 baseline files are unchanged. Exact reversal of the five additions and two heading changes recovers all older overview bytes. The planned own-file count is 597, from baseline 588.\n\nThe shell backend remains offline. Frozen texts and exact fixtures are stored as immutable Git objects and bound to complete source-index records. Specific author/reviewer loose-object storage assignments do not authorize a branch or Forum write. Root alone assembles and updates main, preserves every undeclared tree entry and performs full changed-file readback. Successful publication is recorded only afterward. No file check proves the missing critical \\(\\mathfrak B_f\\) budget or the original conformal-limit target.\n\n"
+          },
+          {
+            "path": "output/status.md",
+            "marker": "## Thirty-first batch: adaptive native mass cannot concentrate in small covers",
+            "retained_marker": "## Thirty-first batch: adaptive native mass cannot concentrate in small covers",
+            "text": "## Thirty-second batch: one remaining vacuum variance-loss budget\n\nResearch update: 2026-10-08 UTC. The [SM decomposition](../work/collision-mass-signed-remainder.md) and the [SB clock reduction](../work/collision-mass-vacuum-square-remainder.md), each with a separate complete non-author review, establish the finite original-law comparison\n\\[\n\\frac{6\\mathfrak B_f^-}{D_f}\n\\le E_{\\widehat Q_f}M_f^2\n\\le20F_{*,f}^2+\\frac{6\\mathfrak B_f^-}{D_f}.\n\\]\nSB proves \\(0\\le\\mathfrak C_f\\le F_{*,f}^2D_f\\) by the independently reconstructed finite clock comparison. This closes the sign of the cross loss without assuming the previously qualified general-order CJN proof.\n\nThe unresolved quantity is\n\\[\nb_R=\\limsup_{H\\uparrow\\mathbb Z^3}\n\\frac{(\\mathfrak B_{f_R,H})^-}{D_{f_R,H}\\chi_R^2}.\n\\]\nHere \\(R\\), the compact profile \\(f_R\\) and all ordered source coefficients are fixed before free outer exhaustion. The actual component law and deterministic \\(M_{f_R}\\le W_R\\) give convergence of its second moment. Therefore\n\\[\n6b_R\\le \\frac{E_{\\widehat Q_R}M_{f_R}^2}{\\chi_R^2}\n\\le20C_f^2+6b_R.\n\\]\nUniform boundedness of \\(b_R\\) for large \\(R\\) is equivalent to the required conditional second-moment estimate, and remains unproved.\n\nThe finite forest remainder is nonnegative. The cyclic example has a negative mixed variance-deletion term on an actual positive-probability vacuum record, while the tested fully averaged values are positive. It gives no negative averaged-\\(\\mathfrak B_f\\) counterexample and no critical-lattice counterexample. The seven exact rational calibrations supplement the general derivations.\n\nThe newer peer thermal-contact and radius estimates have their stated separated-source, source-excluding or large-radius scopes. They do not supply this self-source upper second moment. The source index records their bounded role and the author's exact reading; they are not premises of the finite SB reduction.\n\nA positive conditional quantile derived from a future \\(b_R\\) bound would still be multiplied by \\(D_R/(2V_R^2)\\) in the original unconditioned law. Native critical-energy positivity, positive original Binder amplitude, fixed pure power, full-mesh field uniqueness, all specified moment limits and the full conformal/OS conjunction remain open. See the [resumption](../input/batch32-resumption.md) and [source index](../input/batch32-source-index.json) for saved-state and proof boundaries.\n\n"
+          },
+          {
+            "path": "work/source-audit.md",
+            "marker": "## Thirty-first-batch continuation",
+            "retained_marker": "## Thirty-first-batch continuation",
+            "text": "## Thirty-second-batch continuation\n\nThe [resumption](../input/batch32-resumption.md) records actual main 573d39a8a7ed0b9dfa39d88a57522fe0cbc36624 and its complete tree 942eda7f94c01fbd049bac7c0e1cfc472fd5dbd7. Every own path/mode/type/SHA matches the fully read-back batch31 handoff: 588 blobs and 604 entries below the unit root. The two intervening peer commits changed 39 peer paths. They are preserved as equal-status, read-only work; a commit or review label is not itself mathematical adoption.\n\n[SM](collision-mass-signed-remainder.md) is by frontier_intake. Root proposed the second-moment problem and separately explored an unproved source-exchange candidate, which is not a premise. occupied_proof_review is its [complete non-author reviewer](review-collision-mass-signed-remainder.md). Root completely read and reconstructed the full raw and canonical main and read the full final review. The author ledger's fifteen full/bounded reading claims are distinguished from the reviewer's and root's actual scopes. The older pinned SC/HP identities, published CPB/SE and positive-core OC inputs retain their exact versions. Fresh current SC has the same original first 265 lines, so its later outlook does not alter the used identities.\n\n[SB](collision-mass-vacuum-square-remainder.md) is a new companion by branch_energy_audit, with a [separate full non-author review](review-collision-mass-vacuum-square-remainder.md) by occupied_proof_review. Both new main derivations are independent of that reviewer. The reviewer's older CPB authorship and SB author's older OL/WB contributions are disclosed; they do not constitute new independent reviews of their own old work.\n\nThe newly adopted [finite clock proof](https://github.com/ACACIA0047/ising-model/blob/29b0c25b8764898bb24a2923ecec48dee1841edc/research/critical-3d-ising-conformal-limit-defect/work/signed-energy-product.md) was completely read by root, SB author and SB reviewer. Its finite-group positivity, mixed partition normalization and all-plus character identity \\(F_+=-U_4/2\\) were independently reconstructed. It directly proves the fourth-order comparison including repeated vertices and zero couplings. The complete peer written review was read as a cross-check. No general-order CJN theorem or unread historical Ginibre formulation is assumed.\n\nSM's frozen older-source discussion records the input its own derivation did not use. SB supplies this new fourth-order proof and uses it to make the cross loss nonnegative. This does not restore every higher-order claim qualified in the older CJN audits. The complete author SB intake separately records fourteen external sources plus the same-batch SM main. Thermal contact, radius tightness and endpoint transport are scope comparisons; they do not provide the missing self-source upper second moment. Root's full finite-clock/current-SC reading is distinguished from complete byte retrieval of other comparison sources. External sharpness/GHS/ADC/DCP primary papers were not freshly reopened for this batch.\n\nThe [source index](../input/batch32-source-index.json) embeds both complete author texts, six SM and two SB reversible provenance edits, exact source checks, complete review identities, report scope and exact driver/output bindings. Transient-store loss is recorded as an actual recovery issue: the frozen SM text, driver, output and author ledger were recovered against their known identities. SB and both new review texts were written after the loss and verified before their specifically authorized immutable-object storage. Later narrowly assigned immutable-blob writes by contributors or reviewers are separated from root's branch-publication authority. Unavailable batch30 proofs remain deferred and are not used. The original non-Gaussian conformal-limit conjunction remains open.\n\n"
+          }
+        ],
+        "resumption": "# Batch32 resumption: exact collision moments and the finite clock input\n\n2026-10-08 UTC. Unit Ising 3.3.2. Only research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/ is writable.\n\n## Published baseline\n\nBatch31 research cfa1732925ba7ed3974cf90fec4273e5ef629bcc was fully read back: 11 changed files and 780,878 bytes, completed 2026-10-08 01:24:31 UTC. Its handoff dd85acf8e5a8e20186840d58d098f51c121bd6c0, tree 900ddd202b3bc9892b2e9afdee1f9bab009a9278, was fully read back at 01:26:19 UTC, including both changed files and 39,172 bytes. The saved own state has 588 blobs. Its main proofs and reviews are frozen.\n\nFresh main 573d39a8a7ed0b9dfa39d88a57522fe0cbc36624, tree 942eda7f94c01fbd049bac7c0e1cfc472fd5dbd7, has a nontruncated recursive tree with 3,156 entries. All 604 own entries below the unit root, including 588 blobs, have the same path/mode/type/SHA as the complete handoff tree. Two intervening peer commits changed 39 paths and no own paths. This is a concrete assembly baseline; main is checked again before publication.\n\nThe guide remains the freshly read AGENTS.md blob a25aef365903faa0f4faed1f8b6255385620b25d. AGENTS2.md is excluded from research reading. No guide, workflow or other unit belongs to this write set.\n\n## Original target and present advance\n\nThe unchanged input/problem.md asks for a fixed c>0 and Delta in (1/2,1), pure-power normalization in the prescribed critical free nearest-neighbor state on Z^3, convergence for all real meshes in S', all Schwartz mixed moments, a non-Gaussian law, the specified scalar OS axioms including clustering, and smooth separated correlators with every admissible Mobius covariance including special conformal maps. This complete conjunction remains open.\n\nSM derives an exact second-moment identity for source mass under the actual ordered four-source collision-conditioned law, retaining the original fourth deficit D. Its positive part costs at most 20 F_*^2 D. The exact remaining term is R=4C+6B. It proves a forest calibration and a cyclic counterexample only to a pointwise variance-supermodularity shortcut. Seven finite exact rational fixtures do not determine the general sign.\n\nDuring this continuation a newly read peer finite clock proof gave a direct fourth-order coupling comparison independent of the qualified general-order CJN argument. SB reconstructs it, handles surviving source coefficients explicitly, and proves C>=0 and the product loss A>=0. Hence the second-moment condition is equivalent to bounding only B^-, the negative part of the fully weighted squared-variance-loss difference under the original double-vacuum deletion. At fixed R the actual conditional moments pass by boundedness; the remaining limsup budget is still unproved uniformly in R.\n\nThe peer thermal-contact and radius results retain their own separated-source/observer scales and do not close this upper moment gate. A future positive conditional mass quantile still carries D_R/(2V_R^2) on returning to the original unconditioned law. No native energy, positive Binder amplitude or full field limit is inferred.\n\n## Authorship, review and storage\n\nSM is by frontier_intake and SB is by branch_energy_audit. occupied_proof_review independently reconstructs both complete new derivations and both final canonical texts; earlier CPB authorship is explicitly disclosed. SB's author's older OL/WB work is not used as an independent review of those inputs. Root completely reads the new manuscripts, their final reviews and the new finite clock input; source ledgers specify all other fresh, retained or bounded reading separately.\n\nThe shell backend is offline and all transient stores were observed to have lost earlier content. The complete frozen SM manuscript, driver, output and author ledger were recovered against recorded identities. SB was newly written after that loss and checked against its frozen identity before the separately authorized blob storage. One root manual SM transcription had a one-byte mismatch and was rejected before object creation; it is not an adopted version. Root then gave limited immutable-object assignments: the SM author stored exactly the raw SM and its raw ledger; the SM reviewer stored its one frozen review; the SB author stored its one raw draft. Any later reviewer storage assignment is recorded in the source index. None authorized a tree, branch ref or Forum action. Root controls canonical assembly and publication.\n\nRaw texts retain their historical pending-review, draft-number and transient-storage wording. The source index maps them to this actual batch32 candidate and binds every reversible canonical replacement. SM has six wording/link/provenance replacements; SB has two provenance replacements. All displayed mathematical blocks and numbered tags are preserved. Frozen batch29, batch30 and batch31 manuscripts are not changed. Inaccessible unpublished batch30 artifacts remain described by the existing batch31 deferred ledger; they are not premises here.\n\n## Verification and publication boundary\n\nThe unchanged exact BigInt driver is 6,209 bytes / 93 lines and its complete output is 6,242 bytes / 371 lines. Root and the SM reviewer replayed the seven fixtures and all 104 induced domains in V8 with only the final printing statement replaced by a return. The computations integrate parity/support probabilities without truncating current counts and separately calculate exact spin polynomials. They are finite checks of the stated representation, not a new general proof or a separate four-source activity enumeration.\n\nThe candidate adds nine files and modifies five overviews. Reversing the five additions and the two old-heading replacements must recover every old overview byte; the other 583 old files remain unchanged. The planned own-file count is 597, with 14 changed paths. The source index and artifact report bind the complete saved baseline, sources, proofs, reviews, raw-to-canonical maps and new local links.\n\nBefore updating main, check its complete actual tree, preserve every undeclared entry and use a non-forced expected-parent update. Read every changed file back completely after success. A later publication receipt records the actual commit/tree and concurrent changes. The current index does not pre-certify those future actions.\n\nNo new Forum action is claimed here. Before a low-frequency update, freshly read its README, relevant issue thread and repository main and link only published results. Continue research autonomously on the averaged B budget and native capacity route without waiting for replies.\n",
+        "report_scope_replacements": [
+          {
+            "path": "resumption",
+            "from": "The complete frozen SM/driver/output/author ledger and SB texts were recovered against recorded identities.",
+            "to": "The complete frozen SM manuscript, driver, output and author ledger were recovered against recorded identities. SB was newly written after that loss and checked against its frozen identity before the separately authorized blob storage."
+          },
+          {
+            "path": "work/source-audit.md",
+            "from": "frozen texts were recovered against their known identities.",
+            "to": "the frozen SM text, driver, output and author ledger were recovered against their known identities. SB and both new review texts were written after the loss and verified before their specifically authorized immutable-object storage."
+          },
+          {
+            "path": "ENTRY.md",
+            "from": "derives the exact second-moment remainder under the original self-source four-mark collision-conditioned law.",
+            "to": "derives the exact second-moment remainder under the original self-source four-mark collision-conditioned law for a fixed nonzero nonnegative source f."
+          },
+          {
+            "path": "ENTRY.md",
+            "from": "For compact \\(f_R\\), fix \\(R\\) before taking free outer-box limits.",
+            "to": "For a fixed nonzero nonnegative smooth compact profile \\(f\\) with a positive core and \\(f_R(x)=f(x/R)\\), fix \\(R\\) before taking free outer-box limits."
+          },
+          {
+            "path": "README.md",
+            "from": "Research batch 32 combines two complete proofs under the original self-source collision law. Choose four ordered physical marks",
+            "to": "Research batch 32 combines two complete proofs under the original self-source collision law. Fix a nonzero nonnegative source f on a finite free zero-field graph with finite nonnegative pair couplings. Choose four ordered physical marks"
+          }
+        ],
+        "original_bundle": {
+          "blob": "6afc74f2e9d4a19df8cb6ec0e41c247a927b00a2",
+          "sha256": "efa1e2f84dc5d993e10def61f42f434dd1b34b29359b6671e6b577ab25a6b040"
+        }
+      }
+    },
+    "all_five_inverse_replacements_exact": true,
+    "scope": "Five new sections and only two old-heading changes. Complete old bytes are recovered by exact reversal. The other 583 baseline files are untouched."
+  },
+  "report_scope_review": {
+    "reviewer": "branch_energy_audit",
+    "bytes": 5167,
+    "lines": 19,
+    "sha256": "c65af0d989330ed48fcf1d9ff6043e341de2a9fde7482b3f62e1f0d5d756af55",
+    "git_blob_sha": "e10e9e78e7bcbb76db927bec0d91b029ac2cb84c",
+    "complete_text": "# Batch32 report-only consistency check\n\nDate: 2026-10-08. Reviewer: branch_energy_audit, author of the new SB companion and an earlier contributor to OL/WB. This is a report-consistency check, not an additional independent mathematical review of SB, SM or those earlier manuscripts.\n\nVerdict: PASS for the final report bundle. I freshly read the complete JSON, all five new overview sections and the entire resumption text. No further necessary correction remains after the five recorded replacements.\n\nThe initial bundle was Git blob 6afc74f2e9d4a19df8cb6ec0e41c247a927b00a2, 23,128 UTF-8 bytes / 49 LF, SHA-256 efa1e2f84dc5d993e10def61f42f434dd1b34b29359b6671e6b577ab25a6b040. The final bundle is blob b3eee56e96a7aa177f65ed9ae267e64887ecfc59, 25,725 bytes / 80 LF, SHA-256 5d1708cdb1b33199c53532be4f4291f0af47898822b5132229f896e808784c35. Both identities were independently recomputed from the actual fetched text. Each of the five declared replacements occurs exactly once; reversing them and removing the added fix metadata recovers the complete original JSON bytes. The baseline object is unchanged. The final resumption independently hashes to blob 8866e5ecd91752cbea1394e809b8377e6ffe2b9d, 6,576 bytes / 39 LF, SHA-256 7f2268981165dedc214a2dec84f0d6bfd0b5d6a1eacc30a3b16044c1764e3ace.\n\nThe reports correctly retain a nonzero nonnegative source on a finite free zero-field graph with finite nonnegative pair couplings, the ordered physical marks, repeated marks, two original sourced currents, the complete positive-union collision component and the conditional law. They preserve the distinction between that law and the auxiliary double-vacuum deletion. The stated bounds on A_f and C_f and the constants six and twenty agree with SB. The finite forest conclusion, the exact cyclic negative samplewise contribution and the positive tested averaged values are distinguished: no negative averaged-B or critical-lattice counterexample is asserted.\n\nThe critical summaries retain a fixed smooth compact nonnegative profile with a positive core, fix its scale before free outer exhaustion, and use bounded source mass for the actual moment passage. Uniform boundedness of the remaining limsup B_f^-/(D_f chi_R^2) is explicitly unproved. Its equivalence to the conditional second-moment target is correctly stated. The prospective conditional mass quantile keeps the original collision factor D_R/(2V_R^2) on return to the unconditioned law; no Binder, native-energy or full conformal-limit closure is inferred. The thermal-contact and radius statements remain scope comparisons rather than premises for the finite SB reduction.\n\nThe historical source distinction is accurate. Frozen SM did not adopt the qualified general-order CJN proof; SB separately adopts the self-contained finite fourth-order clock comparison. This does not restore unrelated higher-order claims. For the particular report assertion about current SC, I additionally fetched old blob 5afbb209eafe7b4422a480bc99bf8d3ef45eb323 and compared it with current blob 440d8d44244fcecfae0be17ece6f5d2b2bf9a54b. Exactly the first 265 lines agree. Their respective SHA-256 identities are a6c6edb6377bca30eae71d89f2bc621be92506f68f1fec6968bc617d8f880912 and ae85992fb50fd14ac09e8fe4b1958af2cd7fe5d5e7f5dab17cbbbe81d1cfd28b. The later thermal outlook is therefore not being inserted retrospectively into SM's retained identities. This targeted byte comparison is not a new independent SC proof review.\n\nAuthorship and review roles are separated correctly: frontier_intake authored SM, branch_energy_audit authored SB, and occupied_proof_review supplied the complete non-author reviews, with its older CPB authorship disclosed. The repaired provenance accurately distinguishes recovered SM material from the newly written SB text. My own single raw-SB loose-blob write followed a specific one-object assignment and did not authorize any tree, ref or Forum mutation; that assignment had ended before this read-only report check. Statements about other agents' storage and replay actions remain their separately recorded evidence, not new actions certified by this report review.\n\nThe reported baseline 573d39a8a7ed0b9dfa39d88a57522fe0cbc36624 / tree 942eda7f94c01fbd049bac7c0e1cfc472fd5dbd7 and its counts are internally consistent: 588 old files, five modified overviews, 583 unchanged old files, nine new files, 14 changed paths and a planned 597 own files. The 604 own entries and 3,156 complete-tree entries are not confused with blob counts. This report check does not independently repeat the coordinator's full old-tree comparison, publication readback, exact-driver replay or guide/Forum history. It verifies the supplied report's mathematical and provenance scope against the completed source reading and recorded roles, not an assembled source index or artifact report that has not been presented for this review.\n\nThe note can be embedded in the source index without adding a unit file. It does not certify any subsequent commit, ref update, changed-file readback or Forum action. Those require their own actual receipts. No repository or remote mutation was performed in this report-only task.\n",
+    "scope": "Report-only consistency review by the SB author, not an additional independent mathematical review. The initial five scope corrections were applied and reversed exactly. It does not certify this subsequently assembled index, artifact report, tree update or readback."
+  },
+  "storage_history": {
+    "local_shell": "offline; no shell execution used",
+    "transient_store_loss": "Earlier strings were observed lost. Frozen SM manuscript, driver, output and raw ledger were recovered and checked against known identities; SB and the new complete reviews were written after that loss.",
+    "rejected_transcription": "A root manual SM copy differed by one byte and was rejected before object creation; it is not adopted.",
+    "limited_contributor_blob_assignments": [
+      {
+        "agent": "frontier_intake",
+        "objects": [
+          "c0d74f151747b5511f256964ec95583c36146643",
+          "e0b87eb55a43f587262c123ed2cca65d7e2636cc"
+        ],
+        "scope": "Exactly raw SM and raw ledger after freeze; completed."
+      },
+      {
+        "agent": "occupied_proof_review",
+        "objects": [
+          "eb488911d913aeca61c4c3f997e9bf26bd59fc4c"
+        ],
+        "scope": "Exactly its frozen complete SM review, after historical no-write statement; completed."
+      },
+      {
+        "agent": "branch_energy_audit",
+        "objects": [
+          "9bab9d01acc0ed1c55b89e85fadbd13648e26ea1"
+        ],
+        "scope": "Exactly its frozen raw SB; completed."
+      },
+      {
+        "agent": "occupied_proof_review",
+        "objects": [
+          "94b5ec6ebf0498b58647b274c211ce4c5e6fada4"
+        ],
+        "scope": "Exactly its frozen complete SB review, after historical no-write statement; completed."
+      }
+    ],
+    "authority": "These immutable loose-blob assignments do not authorize tree, commit, ref, Forum or other-unit changes. Root alone handles canonical assembly, publication and external communication. The later PO candidate is a separate future batch and is not a premise or file in this batch."
+  },
+  "deferred_batch30": {
+    "published_record": "input/batch31-deferred-batch30.json",
+    "git_blob_sha": "4c7efaad08c4e6b7b6f3d4ea6d9e76d26ed9d814",
+    "scope": "Unavailable and unpublished old proofs are not assumed recovered and are not mathematical premises. Their old preparers are not rerun."
+  },
+  "declared_write_set": {
+    "paths": [
+      "ENTRY.md",
+      "README.md",
+      "checks/README.md",
+      "output/status.md",
+      "work/source-audit.md",
+      "work/collision-mass-signed-remainder.md",
+      "work/review-collision-mass-signed-remainder.md",
+      "work/collision-mass-vacuum-square-remainder.md",
+      "work/review-collision-mass-vacuum-square-remainder.md",
+      "checks/collision-remainder-exact.js",
+      "checks/collision-remainder-exact-output.json",
+      "input/batch32-resumption.md",
+      "input/batch32-source-index.json",
+      "checks/batch32-artifact-report.json"
+    ],
+    "modified_old": 5,
+    "new_files": 9,
+    "unchanged_old": 583,
+    "baseline_own_blobs": 588,
+    "expected_own_blobs": 597
+  },
+  "publication_scope": "Pre-publication artifact only. Create a tree on freshly checked main, preserve every undeclared path/mode/type/SHA, update main non-forced with expected parent, and fully read back all changed files. Actual results belong to a subsequent receipt; no future action is pre-certified.",
+  "forum_scope": "No new batch32 Forum post has been made at this index creation. Fresh README, issue thread and main must precede any authorized low-frequency update; link only published results."
+}

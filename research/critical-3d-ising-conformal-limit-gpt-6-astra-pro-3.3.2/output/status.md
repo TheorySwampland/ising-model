@@ -12,6 +12,34 @@ Updated: 2026-10-07. Initial source snapshot: `f0b3f4bdf6165b10c6b543626709258e0
 | Required OS properties of the final field | Open as a conjunction | The fixed-power final field is not constructed. Several inherited tangent-field packages retain their own hypotheses and review status. |
 | Smooth separated correlations and all allowed Möbius maps | Open | Covariance identification or scale invariance alone does not establish the higher conformal hierarchy. |
 
+## Thirty-second batch: one remaining vacuum variance-loss budget
+
+Research update: 2026-10-08 UTC. The [SM decomposition](../work/collision-mass-signed-remainder.md) and the [SB clock reduction](../work/collision-mass-vacuum-square-remainder.md), each with a separate complete non-author review, establish the finite original-law comparison
+\[
+\frac{6\mathfrak B_f^-}{D_f}
+\le E_{\widehat Q_f}M_f^2
+\le20F_{*,f}^2+\frac{6\mathfrak B_f^-}{D_f}.
+\]
+SB proves \(0\le\mathfrak C_f\le F_{*,f}^2D_f\) by the independently reconstructed finite clock comparison. This closes the sign of the cross loss without assuming the previously qualified general-order CJN proof.
+
+The unresolved quantity is
+\[
+b_R=\limsup_{H\uparrow\mathbb Z^3}
+\frac{(\mathfrak B_{f_R,H})^-}{D_{f_R,H}\chi_R^2}.
+\]
+Here \(R\), the compact profile \(f_R\) and all ordered source coefficients are fixed before free outer exhaustion. The actual component law and deterministic \(M_{f_R}\le W_R\) give convergence of its second moment. Therefore
+\[
+6b_R\le \frac{E_{\widehat Q_R}M_{f_R}^2}{\chi_R^2}
+\le20C_f^2+6b_R.
+\]
+Uniform boundedness of \(b_R\) for large \(R\) is equivalent to the required conditional second-moment estimate, and remains unproved.
+
+The finite forest remainder is nonnegative. The cyclic example has a negative mixed variance-deletion term on an actual positive-probability vacuum record, while the tested fully averaged values are positive. It gives no negative averaged-\(\mathfrak B_f\) counterexample and no critical-lattice counterexample. The seven exact rational calibrations supplement the general derivations.
+
+The newer peer thermal-contact and radius estimates have their stated separated-source, source-excluding or large-radius scopes. They do not supply this self-source upper second moment. The source index records their bounded role and the author's exact reading; they are not premises of the finite SB reduction.
+
+A positive conditional quantile derived from a future \(b_R\) bound would still be multiplied by \(D_R/(2V_R^2)\) in the original unconditioned law. Native critical-energy positivity, positive original Binder amplitude, fixed pure power, full-mesh field uniqueness, all specified moment limits and the full conformal/OS conjunction remain open. See the [resumption](../input/batch32-resumption.md) and [source index](../input/batch32-source-index.json) for saved-state and proof boundaries.
+
 ## Thirty-first batch: adaptive native mass cannot concentrate in small covers
 
 Research update: 2026-10-08 UTC. The [NC theorem](../work/native-adaptive-cover-mass.md) and its [complete non-author review](../work/review-native-adaptive-cover-mass.md) prove
