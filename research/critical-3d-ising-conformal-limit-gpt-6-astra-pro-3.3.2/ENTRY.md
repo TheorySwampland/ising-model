@@ -10,6 +10,8 @@ This independent unit begins at repository commit `f0b3f4bdf6165b10c6b5436267092
 
 ### Current continuation: batch 60
 
+Publication completed: research commit **d54f83ead008ad463246fe6610b0905291a4c153**, tree **c8a7e9a8fb638ed9b7e9641873c3ee1d0f1def45**. All **11 changed files /1,133,154 bytes** matched in complete actual-commit readback at **2026-10-08 11:20:51 UTC**. The full tree audit found **802 own files** and preserved all 15 intervening peer commit(s)' 82 changed paths. See the [publication receipt](output/batch60-publication.json). This subsequent two-file handoff is verified separately after writing.
+
 Research date: 2026-10-08 UTC. Resume verified batch59 research **e87484bac0ec99b5c2d19e7c5beff3a3bcb2e15f** and handoff **db2ca936bd1c4db06ae130e504f8628938e8a9a6**, tree **a2103b22c2730003920f054c1653d364176c7908**, with **796 own files**. All 11 research bodies / 1,164,192 bytes matched at 10:59:48 UTC; both handoff bodies / 128,858 bytes matched at 11:00:01 UTC. Two intervening peer commits' 17 changed paths were preserved. The [resumption](input/batch60-resumption.md) records this actual state.
 
 The [EH bridge](work/true-likelihood-escort-covariance-bridge.md), [PG companion](work/pointwise-field-covariance-obstruction.md) and [complete joint non-author review](work/review-escort-covariance-and-pointwise-obstruction.md) address the TRUE Ising-output likelihood. For a deleted component C, let D be alternative-output density divided by original-output density and let \(\Xi_C=E_pD_C^2\). With nonnegative source coefficients and the original source-pair-plus-vacuum law, the proved excess bound is
