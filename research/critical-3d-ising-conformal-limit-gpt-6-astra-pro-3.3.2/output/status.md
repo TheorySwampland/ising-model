@@ -12,6 +12,27 @@ Updated: 2026-10-07. Initial source snapshot: `f0b3f4bdf6165b10c6b543626709258e0
 | Required OS properties of the final field | Open as a conjunction | The fixed-power final field is not constructed. Several inherited tangent-field packages retain their own hypotheses and review status. |
 | Smooth separated correlations and all allowed Möbius maps | Open | Covariance identification or scale invariance alone does not establish the higher conformal hierarchy. |
 
+## Thirty-fifth batch: conditional total-odd mass in the prescribed critical model
+
+Research update: 2026-10-08 UTC. The [SO theorem](../work/self-source-total-odd-occupation.md) proves
+\[
+ c_f\,\chi_R/\log R
+ \le E_{\widehat Q_R}O_f(K)
+ \le C_f\chi_R
+\]
+for every large real R, a fixed nonzero nonnegative compact smooth f, and the original four-self-source collision-conditioned law. O_f counts vertices incident to odd edges of the sum of the two original currents. The corresponding count lower bound holds in a fixed positive-core window.
+
+Its local structural event has failure probability O(R^-8). A deterministic envelope bounds the discarded component occupation by O(R^-5) in expectation. An empty total-odd graph contributes an explicit correction, necessary when physical source occurrences coincide. The finite-to-infinite passage uses complete category records at fixed source before the scale is varied.
+
+The unconditioned estimate still contains D_R/(2V_R^2). The result is a mean estimate and does not establish a positive conditional quantile or second moment. It does not identify total odd vertices with the native first-current component, and it gives no energy/capacity comparison. Thus the original obligations above stay open.
+
+The main quantitative remaining estimate on this route is still
+\[
+ \sup_{R\ {\rm large}}\limsup_{H\uparrow\mathbb Z^3}
+ \frac{\mathfrak B_{f_R,H}^{-}}{D_{f_R,H}\chi_R^2}<\infty,
+\]
+which the previously proved same-law identities make equivalent, up to a fixed additive budget, to a conditional collision-mass second moment. Separate finite source-support positivity investigations do not yet prove this growing-support critical bound.
+
 ## Thirty-fourth batch: an exact comparison and a representation limit
 
 Research update: 2026-10-08 UTC. [BG](../work/bridge-gamma-comparison.md) proves an actual averaged Gamma comparison when arbitrary finite cores are joined by a single original interaction bridge. The exact polynomial has nonnegative coefficients; weighted summation and bridge-forest iteration give the stated comparisons. This extends the elementary tree setting to cores with cycles while preserving the single-bridge hypothesis.

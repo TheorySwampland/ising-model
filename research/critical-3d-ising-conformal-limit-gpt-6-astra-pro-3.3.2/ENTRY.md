@@ -8,7 +8,23 @@ This independent unit begins at repository commit `f0b3f4bdf6165b10c6b5436267092
 
 ## Resume
 
-### Current continuation: batch 34
+### Current continuation: batch 35
+
+Research date: 2026-10-08 UTC. Continue the actually published batch34 research **a5b779c530a6a56d26aa1f462f598d838ceacfa9** and handoff **3e02da8521761cc4eb9cde1e75f6026c16565fb2**, with **620 own files**. The complete fourteen-file research and two-file handoff readbacks succeeded. The [resumption](input/batch35-resumption.md) and [source index](input/batch35-source-index.json) record that state.
+
+The [SO theorem](work/self-source-total-odd-occupation.md), with its [complete non-author review](work/review-self-source-total-odd-occupation.md), concerns the prescribed infinite critical free nearest-neighbor model at every sufficiently large real scale R. Four ordered physical marks are sampled from one fixed nonzero nonnegative compact smooth profile f_R, using the original pair-correlation weights; repeated marks are retained. Condition only on their original two-current union joining them in one component K. If O_f(K) is the f_R-weight of vertices incident to an odd edge of the **sum** of those currents, then
+\[
+ c_f\,\frac{\chi_R}{\log R}
+ \le E_{\widehat Q_R}O_f(K)
+ \le C_f\chi_R .
+\]
+The same two-sided estimate holds for the number of such vertices in the specified fixed positive-core window, with the lower estimate already valid in its logarithmically enlarged inner window.
+
+The proof obtains an actual local good event of probability at least 1-C_f R^{-8}: every even-only component meeting K intersect the inner window has at most ceil(10000 log R) vertices. It explicitly handles an empty total-odd graph, whose possibility survives coincident physical marks. The discarded local component mass costs at most C_f R^{-5}. Fixed-source parity transport and a complete 0/positive-even/odd component record pass the estimate to the actual infinite law before R grows.
+
+This is a conditional mean. Its unconditioned form retains the exact factor D_R/(2V_R^2). Total-current odd occupation is not identified with a native first-current component. No positive mass quantile, uniform collision second moment, energy bound, scale-uniform Binder amplitude or full conformal limit is asserted. Continue the averaged-B negative-part budget and the actual mass/energy comparison. Separate finite support-reduction candidates remain under review and are not premises of SO.
+
+### Published continuation: batch 34
 
 **Publication verified.** Research commit **a5b779c530a6a56d26aa1f462f598d838ceacfa9** (parent 3b4b2841bb510f558d2b5cb12cfe517d3673e23d, tree b0b94770cfaefc867ac4068b951133ad8540e0ce) reached main by a non-forced expected-parent update. All **14 changed files / 790,254 bytes** were completely read back and matched at **2026-10-08 03:07:18 UTC**. The full recursive-tree check preserved every undeclared entry and both intervening peer commits, leaving **619 own files**. An earlier update returned a tool error after main advanced; that unpublished attempt was replaced by a newly verified parent/tree, without changing any candidate blob. The [actual publication receipt](output/batch34-publication.json) records the completed research action and the already posted batch32–33 Forum reply. This receipt-and-entry handoff adds one own file; its own later publication is not pre-certified here.
 

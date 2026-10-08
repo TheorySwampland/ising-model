@@ -2,6 +2,22 @@
 
 Audit date: 2026-10-06. Repository snapshot: **f0b3f4bdf6165b10c6b543626709258e0f2dc13d**. Existing research units were read only. This report is an input audit, not a certification of every inherited proof or a solution of the original problem.
 
+## Thirty-fifth-batch continuation
+
+The actual saved baseline is batch34 handoff **3e02da8521761cc4eb9cde1e75f6026c16565fb2**, following research **a5b779c530a6a56d26aa1f462f598d838ceacfa9**. All fourteen research files / 790,254 bytes were completely read back at 03:07:18 UTC; the two handoff files / 55,830 bytes matched at 03:09:17 UTC. Its complete own tree has 620 files. The publication process preserved the concurrent peer changes; the failed stale-parent objects are recorded as unpublished, not as lost scientific work. The [batch35 resumption](../input/batch35-resumption.md) binds this continuation.
+
+SO is authored by frontier_intake. Root requested the self-source adaptation, checked the finite-law route during development and fully reconstructed the final proof. branch_energy_audit performs the complete non-author review; earlier SB/PA authorship, OL/WB contributions and BG/BL reviews are disclosed. Those roles are not counted as independent review of themselves.
+
+Nine exact repository inputs are pinned at 33f097f5ef7352f2e0bbcc09f4285fcc7e42d25a. The defect unit's EC manuscript and revised complete review supply the parity-conditioned even-edge law and analytic subcritical comparison. SO proves its own repeated-mark auxiliary-law identity, its own polynomial joining bound and its own local-window argument; the peer's disjoint-profile joining/escape estimates are not transplanted.
+
+OC supplies the exact same-self-source conditional component occupation lower bound and the ordinary bubble estimate, with CPB identifying the actual fixed-source law. SV34 supplies the bounded parity-transport construction, applied twice here and refined to 0/positive-even/odd records. MS supplies the all-real fixed-dilation susceptibility comparison. SC7a–c and SM1–6 supply the first-moment upper bound without retuning the source or removing the fourth-defect normalizer. SG's non-strict chi_R>=c R^(4/3) derivation is sufficient to absorb the logarithmic correction; its strict refinement is unnecessary.
+
+Root freshly read EC and its revised review, OC and SG completely; CPB sections 5–10, SV sections 9–11 plus the SV11 screen statement, MS section 2, SC through 7c and SM through SM6 were reread at the exact blobs. These are bounded fresh scopes, with the earlier complete CPB/SV/SM and underlying primary inputs retained as stated. The reviewer and author record their own, different fresh scopes in full. Root and the reviewer inspected the FSS Hamiltonian normalization and Theorem 3.1 in extracted original-PDF pages, not the whole paper; screenshot requests did not provide actual images, so no visual page audit is claimed.
+
+The complete frozen SO author text was actually preserved as blob 8d2eb476f104d024d722545607df9b6143cd9a32. Its canonical form changes only the opening provenance and final draft-history/navigation paragraphs. All 25 mathematical displays and all 22 numbered tags remain byte-identical, with an exact inverse map. The [source index](../input/batch35-source-index.json) preserves raw text, binding, actual review scopes, prior publication evidence and the separate current contribution roles.
+
+No new Forum message accompanies SO. The already published batch32–33 reply remains linked from batch34. Finite three/four-source positivity candidates are separate work under review, not premises here. The total-odd conditional mean leaves the original collision probability, native observer distinction, second-moment/energy gaps and the full conformal-limit obligations explicit.
+
 ## Thirty-fourth-batch continuation
 
 The saved baseline is the fully verified batch33 handoff 33f097f5ef7352f2e0bbcc09f4285fcc7e42d25a, with 610 own files. All sixteen research files and both later handoff files were read back completely. Fresh main at preparation matched this handoff. The [resumption](../input/batch34-resumption.md) records the identities and actual scope.

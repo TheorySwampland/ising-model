@@ -1,5 +1,15 @@
 # Reproducible finite mathematical checks
 
+## Thirty-fifth batch: actual-law total-odd occupation
+
+The [SO non-author review](../work/review-self-source-total-odd-occupation.md) completely reconstructs the frozen author manuscript and the final canonical version. The canonical binding changes two provenance/navigation paragraphs only; all 25 displayed mathematical blocks and all 22 SO tags are byte-identical. Root also fully reads and reconstructs the proof and checks the exact inverse map.
+
+The mathematical checks cover the original and auxiliary endpoint normalizers, color-copy counting with every repeated-mark pattern, the exact parity-conditioned q=2 law, the analytic 3/16 edge bound, branching constants, the local R^-8 union, the necessary empty-odd correction and the R^-5 expected-mass discard. They include the twofold bounded parity transport, complete category-record total variation, the fixed-R order of limits, the exact-law conditional mean lower bound, the 4F_* upper bound and the retained non-strict susceptibility growth.
+
+No new simulation, critical-temperature decimal, finite-graph experiment, current-count cutoff or statistical test is required for these analytic deductions. The [artifact report](batch35-artifact-report.json) records reversible overview edits, source/manuscript identities, display preservation and local link resolution. These mechanical checks supplement the actual proof review; they do not certify mathematics by hash equality.
+
+The [source index](../input/batch35-source-index.json) records the scope of each author's, reviewer's and coordinator's fresh reading. It preserves the prior primary-input boundaries and the unavailable PDF-image inspection. Later publication receipts record actual ref changes and complete readback only after those actions occur.
+
 ## Thirty-fourth batch: analytic bridge and boundary-law checks
 
 The [complete BG review](../work/review-bridge-gamma-comparison.md) independently reconstructs the original spin/current bridge factorization, all coefficients in BG1–16, both sides of the weighted comparison, the forest deletion argument, and the attachment/leaf formulas. It includes a full final reread after the definition was disambiguated: BG2 now places the square inside the expectation. Exactly 17 of 18 displays remain byte-identical to the historical author text, and all 16 numbered tags are unchanged. The complete older review is preserved as historical text followed by an explicit final-version supplement.

@@ -1,0 +1,15 @@
+# Batch 35 resumption: actual critical total-odd occupation
+
+Unit: Ising 3.3.2. Research date: 2026-10-08 UTC. Writable prefix: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/. All other units remain equal-status read-only sources. No old stopped session or unpublished local content is presumed saved.
+
+The actual starting point is remote main handoff **3e02da8521761cc4eb9cde1e75f6026c16565fb2**, tree **45fb2888826361d9261de65d627c3f58cff23fbf**, after batch34 research **a5b779c530a6a56d26aa1f462f598d838ceacfa9**. The research parent is 3b4b2841bb510f558d2b5cb12cfe517d3673e23d and research tree b0b94770cfaefc867ac4068b951133ad8540e0ce. Complete readbacks matched all fourteen research files / 790,254 bytes at **2026-10-08 03:07:18 UTC** and both handoff files / 55,830 bytes at **2026-10-08 03:09:17 UTC**. The baseline contains **620 own files**.
+
+The research ref update initially returned an error after a peer advanced main. The unpublished object 68373b7f96da361f036f381e6beea02aaf5e16ef was replaced by a tree rebuilt from the newly verified parent, using the same fourteen candidate blobs. The receipt handoff similarly rebuilt its unchanged two blobs after the peer receipt advanced main; its first object b7334579c1bc2f65f13c92254651109febbf6ccb is not called published. Neither attempt removed or changed peer files. The actual batch34 publication receipt is retained unchanged.
+
+This batch's new mathematical result is the conditional mean lower bound of order chi_R/log R for total-current odd-edge vertex occupation in the prescribed self-source critical collision law, with an upper bound of order chi_R. It includes repeated marks, the empty-total-odd correction, a local good event and an expected-mass discard, and a fixed-source parity-record passage to the original infinite law.
+
+The author is frontier_intake. Root requested and helped check the adaptation, with that role explicitly credited. branch_energy_audit supplies the complete separate non-author review. The author raw object is 8d2eb476f104d024d722545607df9b6143cd9a32, 23,503 bytes / 294 LF, SHA-256 76dc7f1b0c6962ab1817c3c84ddc9a6a995f2f0564f56a6a9ae9a3ada57cd57c. The two canonical edits are confined to provenance/navigation and preserve every mathematical display and tag.
+
+Mathematical inputs are pinned at **33f097f5ef7352f2e0bbcc09f4285fcc7e42d25a**, as listed in the manuscript and [source index](batch35-source-index.json). This source pin is distinct from the current publication baseline. The peer critical even-component argument is adapted with a new local-window and original-self-source proof, not adopted by status label.
+
+No new numerical computation or Forum post is needed for this analytic batch. The independent finite three/four-source positivity investigations remain separate candidates. The original target in [problem.md](problem.md) remains open: a fixed pure-power normalization and full-real-mesh non-Gaussian field limit with all required moments, OS properties and conformal covariance. This note is a resumption record; the later batch35 publication and readback are not pre-certified here.

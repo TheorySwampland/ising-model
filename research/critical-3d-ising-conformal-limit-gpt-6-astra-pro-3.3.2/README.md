@@ -2,7 +2,49 @@
 
 This is an independent research unit for the [complete fixed-lattice target](input/problem.md), initialized on 2026-10-06. The original problem remains unresolved.
 
-## Latest research batch: bridge comparison and internal graph information
+## Latest research batch: total-odd occupation in the actual critical self-source law
+
+Batch 35 returns to the prescribed infinite critical free nearest-neighbor Ising model on Z^3. The [SO proof](work/self-source-total-odd-occupation.md) and [complete non-author review](work/review-self-source-total-odd-occupation.md) adapt a peer even-component argument to four original physical marks sampled from the same compact nonnegative profile. This adaptation retains all coincidences and the original endpoint law.
+
+Fix f in C_c^infinity, f>=0, f nonzero, and f_R(x)=f(x/R). Write V_R=E X_R^2, D_R=-kappa_4(X_R), and chi_R=sum_{|x|_infinity<=R}G(x). The original experiment Q_R weights ordered marks by f_R(a)f_R(b)f_R(c)f_R(d)G(a,b)G(c,d)/V_R^2 and draws the two independent sourced currents. Its event E_4 joins all four physical locations in the full positive-union component K:
+\[
+ Q_R(E_4)=\delta_R=\frac{D_R}{2V_R^2},\qquad
+ \widehat Q_R=Q_R(\,\cdot\mid E_4).
+\]
+Odd edges below mean the odd parity of the total current k=n_1+n_2. Let B_K be their incident vertices inside K, and set O_f(K)=sum_{x in B_K}f_R(x).
+
+Choose fixed z_0,r,m with f>=m>0 on z_0+[-4r,4r]^3. Let Omega_R be the lattice points in Rz_0+[-rR,rR]^3, let L_R=ceil(10000 log R), and enlarge Omega_R by lattice distance L_R to U_R. At every sufficiently large real R:
+\[
+ \widehat Q_R(\mathcal G_R^c)\le C_f R^{-8},\qquad
+ |K\cap\Omega_R|
+ \le L_R\bigl(|B_K\cap U_R|+\mathbf1_{\{B_K=\varnothing\}}\bigr)
+ \quad\hbox{on }\mathcal G_R.
+\]
+Here G_R requires only the even-only components meeting K intersect Omega_R to have at most L_R vertices. Components elsewhere need no size bound. Consequently
+\[
+ c_f\frac{\chi_R}{\log R}
+ \le E_{\widehat Q_R}|B_K\cap U_R|
+ \le C_f\chi_R,\qquad
+ c_f\frac{\chi_R}{\log R}
+ \le E_{\widehat Q_R}O_f(K)
+ \le C_f\chi_R.
+\]
+The lower count also holds in the fixed outer positive-core window Rz_0+[-2rR,2rR]^3. Together with the retained ordinary bubble estimate, the lower bound gives an odd-count/bubble mean ratio diverging at least as sqrt(chi_R)/log R. It does not give an energy or intersection estimate.
+
+The finite proof compares the original joined law with an auxiliary current pair carrying the symmetric difference of all four marks and the empty boundary. Copy-color counting makes their complete total-current laws identical after joining, including repeated marks. Their two normalizers are kept distinct. The elementary D_H>=2 sum f_R^4 and E X_R^4<=W_R^4 give only the polynomial auxiliary joining cost C_f R^9.
+
+Conditional on total odd parity, the extra even occupied edges have their exact q=2 random-cluster weight. The peer analytic critical-coupling bound gives a domination by independent Bernoulli(3/16) on the original lattice edges. A branching exploration yields an exponential tail. Union over only O(R^3) inner-window vertices, followed by the joining cost, yields the R^-8 bound. Multiplication by the deterministic window volume also proves that the discarded expected local mass is O(R^-5); a high-probability statement alone would not supply that step.
+
+At fixed R and each marked tuple, bounded finite-source parity transport from two vacuum currents gives finite complete components almost surely. A record including 0, positive even and odd counts on internal edges, with zero crossing counts, has countably many finite-cylinder atoms. Their masses sum to one, giving complete-record total variation. Only after passing the finite endpoint mixture and conditioning at fixed positive delta_R does the proof vary R. The retained conditional component mean lower bound and the actual non-strict chi_R>=c R^(4/3) then absorb the empty-odd correction.
+
+Returning to Q_R retains delta_R:
+\[
+ E_{Q_R}[\mathbf1_{E_4}O_f(K)]
+ \ge c_f\,\delta_R\,\frac{\chi_R}{\log R}.
+\]
+The theorem concerns total-current odd occupation, which can include vacuum odd components joined to K. It supplies no identification with a native first-current support, positive conditional mass quantile, collision second moment, original Binder lower bound or prescribed conformal scaling limit. The [source index](input/batch35-source-index.json) distinguishes complete new proof reviews from retained primary inputs and bounds all fresh source-reading claims.
+
+## Research batch 34: bridge comparison and internal graph information
 
 Research batch 34 studies the actual averaged squared variance loss
 \[
