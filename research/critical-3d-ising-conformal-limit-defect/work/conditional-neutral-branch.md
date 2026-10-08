@@ -1,6 +1,6 @@
 # Conditional neutral branch control
 
-Research date: 2026-10-08. A fixed vertex of the filled collision component has neutral residue branches with a universal factor-four vacuum inclusion bound. The estimate controls every nonnegative occupation moment with the same factor, and at cubic criticality gives an inverse-linear radius tail. Summing attachment points over a deterministic region costs the expected filled occupation of that region. This strengthens the [unconditional fixed-root estimate](source-core-pruning.md) while retaining the original four source profiles. Conditioning on membership in the smaller residue skeleton or terminal core remains a separate question.
+Research date: 2026-10-08. A fixed vertex of the filled collision component has neutral residue branches with a universal factor-four vacuum inclusion bound. The estimate controls every positive integer occupation moment with nonnegative weights and the same factor, and at cubic criticality gives an inverse-linear radius tail. Summing attachment points over a deterministic region costs the expected filled occupation of that region. This strengthens the [unconditional fixed-root estimate](source-core-pruning.md) while retaining the original four source profiles. Conditioning on membership in the smaller residue skeleton or terminal core remains a separate question.
 
 ## Law and theorem
 
