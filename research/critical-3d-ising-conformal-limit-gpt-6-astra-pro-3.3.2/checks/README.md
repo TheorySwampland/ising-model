@@ -1,5 +1,13 @@
 # Reproducible finite mathematical checks
 
+## Batch65: exact output laws and two separate complete reviews
+
+The [PN nonauthor review](../work/review-pure-noise-erasure-and-exterior-likelihood.md) reconstructs PN1--PN12. It verifies fixed-norm Jensen with the possibly nonzero conditional mean, the true outside marginal and normalized escort, and the direction of the damped comparison. For all-erased observations it checks Hessian I+tS, zero-field oddness, Brascamp--Lieb and arbitrary-field DSS, and independently recalculates the actual likelihood derivative by density integration by parts. The all-time theorem, coupling-graph restriction, noncommuting Gaussian determinant and both GE averaging restrictions retain their full hypotheses.
+
+The [TO nonauthor review](../work/review-two-coordinate-actual-output-deletion-bound.md) reconstructs TO1--TO14. It checks all three deletion counts, zero and one-coordinate cases, the diagonal pure-noise contributions, exact Gaussian-reference orthogonality and the actual denominator factor. Q<=2 follows only for the stated observer. Its PG conclusion controls the likelihood function at fixed t; it is not differentiated to infer an escort or derivative estimate.
+
+Both complete raw author texts and separately actual complete raw-review prefixes are archived. Canonical changes only add history and review navigation; all 26 complete displays and all other mathematical text are preserved. Each final review preserves its actual raw prefix byte for byte. The [artifact report](batch65-artifact-report.json) records these checks separately from later publication and changed-body readback. The CP/CV source intake is not another independent theorem review, and no peer checker was rerun for this batch.
+
 ## Batch64: quantitative dose and static tail verification
 
 The [QD nonauthor review](../work/review-schwartz-dose-concentration-and-logarithmic-integral.md) reconstructs QD1--QD17. It verifies the coefficient-one product variance inequality, the exact identity p(1-p)=alpha p-prime, domination by the ABSOLUTE-source mean response for signed covariances, singular integral endpoints, the fixed-R countable passage, and the direct original Schwartz budgets. It checks the deterministic first-hitting mean-level grid, constants independent of the dose ceiling, the all-moment branch assumption and actual mixed-spin generating function. The reviewer's earlier DC authorship and source-intake role remain disclosed; they are not a new independent review of DC.

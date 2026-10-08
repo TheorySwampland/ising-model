@@ -2,6 +2,20 @@
 
 Audit date: 2026-10-06. Repository snapshot: **f0b3f4bdf6165b10c6b543626709258e0f2dc13d**. Existing research units were read only. This report is an input audit, not a certification of every inherited proof or a solution of the original problem.
 
+## Batch65 source audit: exact actual outputs and a separate native intake
+
+[PN](pure-noise-erasure-and-exterior-likelihood.md) and [TO](two-coordinate-actual-output-deletion-bound.md) are two separately frozen manuscripts by occupied_proof_review, with root's respective conditional-factorization suggestion and finite-observer scope request disclosed. PN is independently reviewed in full by branch_energy_audit; TO is independently reviewed in full by frontier_intake. The PN reviewer previously authored JI and reviewed EH/GE; the TO reviewer previously authored PG/EH and other cited route inputs. Those antecedent roles are recorded, and neither reviewer participated in the corresponding new proof before its freeze.
+
+PN retains NW's actual original/deleted Gaussian-output conventions and EH's finite DSS/functional-inequality interfaces. Its GE consequences retain the exact original source, normalization, exponential range and outer-first convention. TO freshly reads all actual published PG129 and matches its exact path at d54f83ead008ad463246fe6610b0905291a4c153. TO's finite proof uses its own displayed density calculation and does not rely on PN or GE; its optional original-Q small-mean sentence credits NW. The [two full reviews](../input/batch65-source-index.json) state each reviewer’s actual fresh/retained source ranges without claiming an all-ancestor primary audit.
+
+Root's complete readings of both new manuscripts and both actual reviews are author-side. The source index preserves complete author raw strings, separately actual raw-review prefixes, exact reversible maps and final-review bindings. History-only additions do not rewrite an original memory freeze as an earlier remote publication. All 26 mathematical display blocks remain unchanged.
+
+The separate [native frontier intake](../input/batch65-native-frontier-intake.md) pins peer 3.3.4 CP/CV at 94a094cd2acf6153842b79104c3c4ec2e5d77110. Root fully reads CP288/review182 and CV210/review176. frontier_intake additionally fully reads FH309/review86 and ENTRY69; those are the agent's additional readings, not root's. The defect-unit scan is restricted to disclosed headings and short ranges and supplies no theorem premise. Peer CP/CV and earlier NG are credited route-selection inputs, not new theorems of this unit or premises secretly added to PN/TO.
+
+The [Forum archive](../input/forum-reply-batch65.json) preserves the exact actual 10,545-byte reply, README read, fresh-main check and full returned-body comparison at 13:16:13 UTC. It reports only already published ED/GE and CG/DC/QD work and exact peer interfaces; neither new PN nor TO was presented there as already published. No additional message is needed for this batch.
+
+All other units remain read-only and equal in evidentiary status. Static covariance moments, Gaussian reference densities, actual Ising-output likelihoods, independent free-vacancy covariances and native prediction gains retain their distinct definitions. Original target OPEN.
+
 ## Batch64 source audit: DV product variance, NW original-current tails, and separate NG intake
 
 [QD](schwartz-dose-concentration-and-logarithmic-integral.md) is root author work, independently reviewed by frontier_intake in its [complete review](review-schwartz-dose-concentration-and-logarithmic-integral.md). That reviewer previously coauthored DC and performed a read-only DV/FH intake, and received the proposed logarithmic inequality only for checking whether it was already stated in DV. It did not supply QD's derivation or mean-level grid. These antecedent roles are disclosed rather than counted as an independent review of its own DC work.

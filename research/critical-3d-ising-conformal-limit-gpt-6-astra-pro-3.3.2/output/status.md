@@ -2,6 +2,52 @@
 
 Updated: 2026-10-08. Initial source snapshot: `f0b3f4bdf6165b10c6b543626709258e0f2dc13d`.
 
+## Batch65 status: the outside likelihood is isolated and two special cases are paid
+
+Let H be the actual finite free zero-field ferromagnet, A=H minus C its genuine induced graph, and I the Gaussian observation set. The alternative retains the A spin signal outside C and has independent pure Gaussian noise on observed C. Its second likelihood moment is Xi_C=int (p_A^0)^2/p_H. No deleted coordinate is replaced by a fair-spin signal.
+
+The [PN theorem](../work/pure-noise-erasure-and-exterior-likelihood.md) and [review](../work/review-pure-noise-erasure-and-exterior-likelihood.md) split the observation into J=I intersect C and O=I minus C. The original conditional inside prior given Y_O can be biased, but every inside signal has squared norm r=sum_J q. Jensen and the exact Gaussian integral give
+\[
+ 1\le J_C(t,y)\le
+ \exp\{t(r+|m_{t,y}|^2)/2\}\le e^{tr}.
+\]
+The alternative outside marginal comes from the induced A law; the original outside marginal comes from full H. With their actual normalized density-square escort,
+\[
+ \Xi_C=\Xi_{C,O}\,E_{\nu_{C,O}}J_C,\qquad
+ \Xi_{C,O}\le\Xi_C\le e^{tr}\Xi_{C,O}.
+\]
+Consequently the usual component damping pays the inside factor. This deterministic inequality may be averaged under the unchanged original source-pair-plus-vacuum law, with nonnegative geometry weights. It leaves the outside likelihood on the right. Conditional recentering, a new geometry law or dropping that factor would change the experiment.
+
+If every observed coordinate is erased, the true escort is proportional to phi/M_H, whose potential has Hessian I+tS_h. Its symmetry centers the posterior mean; Brascamp--Lieb and DSS yield (log Xi)'<=t||S_0||_HS^2. Hence
+\[
+ \Xi_C(t)\le e^{t^2\Gamma_C(0)/2}\quad(I\subset C,\ t\ge0).
+\]
+The extension to unions of original interaction-graph components uses exact spin independence across that cut. A sampled current component need not be an interaction-graph component.
+
+PN's separate centered Gaussian-reference pair has
+\[
+ \log(1+\chi^2_{\rm ref})
+ \le \frac{t^2}{2(1-t^2)}\Gamma_C(0)\quad(0\le t<1,\ \Lambda\le1).
+\]
+GE's original-Q static exponential moments pay this reference comparison at sufficiently small fixed t. They also pay the actual unconditioned average of (Xi_C-1)1_{I subset C}, with coefficient t^2/2 in GE's allowed range. Neither implication removes the event indicator or controls the general outside factor.
+
+The [TO theorem](../work/two-coordinate-actual-output-deletion-bound.md) and [review](../work/review-two-coordinate-actual-output-deletion-bound.md) concern at most two actual observation coordinates. Their zero-field marginal has just the pair parameter g. The proof integrates the exact even/odd output densities under a Gaussian reference and pays the actual denominator lower bound p_H>=exp(-tQ/2)phi. Every deletion pattern gives
+\[
+ \Xi_C(t)-1\le \frac{t^2}{2}e^{3tQ/2}\Gamma_C(0),
+ \qquad Q=\sum_Iq_i,\quad |I|\le2 .
+\]
+Since q_i<=Lambda, Lambda<=1 makes the coefficient at most t^2 e^{3t}/2, independently of the ambient graph. Original-Q averaging preserves this deterministic inequality. NW's static small-mean estimate can therefore be inserted for these fixed finite observers in its existing limit order. The collection of pairwise output bounds does not control the likelihood of a joint macroscopic observation.
+
+For the published PG triangle, C={z}, I={x,y} and q_x=q_y=1/2. No observed coordinate is erased. The exact zero-field loss is 2e^{-4J}/[(1+e^{-2J})^2(2+e^{-2J})^2], so
+\[
+ \Xi_J(t)-1\le \frac{t^2}{2}e^{3t/2}
+ \frac{2e^{-4J}}{(1+e^{-2J})^2(2+e^{-2J})^2}
+ =O_t(e^{-4J}).
+\]
+This retains the actual finite Ising priors and integrates all output fields. It coexists with PG's nonvanishing covariance loss at one diverging opposing field. It does not bound Xi'_J or the field-dependent covariance loss under an escort.
+
+The [CP/CV intake](../input/batch65-native-frontier-intake.md) separately records a peer original two-color cost whose mean lies in [2delta/3,delta], and finite cloud variance bounds under the actual cell architecture or at-most-two-seed condition. Neither theorem supplies a positive critical mean, turns two representatives into the full seed set, or identifies the NG native prediction experiment. The NG small-strength upper bound remains a possible direct contradiction route only after a same-law positive lower bound is proved. The general exterior likelihood, uniform positive-time JD/EH estimate, mean-screen zero tail, pure-power full-sequence law and complete conformal target remain open.
+
 ## Batch64 status: two stronger estimates with distinct probability laws
 
 The [QD theorem](../work/schwartz-dose-concentration-and-logarithmic-integral.md) and [complete review](../work/review-schwartz-dose-concentration-and-logarithmic-integral.md) use actual independent plane masks, followed by the fresh zero-field free model on their induced complements. The original normalization V_R is unchanged. For real sources c,d, let m_+(alpha) be the mean covariance for |c|,|d|, and let L_* be the largest original one-hole potential product. The exact Bernoulli factor and the true product derivative give

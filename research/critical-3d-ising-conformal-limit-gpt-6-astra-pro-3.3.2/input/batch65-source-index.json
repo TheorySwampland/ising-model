@@ -1,0 +1,1001 @@
+{
+  "schema": "ising-3.3.2/batch65-source-index/v1",
+  "prepared_utc": "2026-10-08 13:48:54 UTC",
+  "unit": "Ising 3.3.2",
+  "writable_prefix": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/",
+  "baseline": {
+    "commit": "0fbe509aa79a710b6c337d1066c0f5ae17aa05d3",
+    "tree": "4aacb87da2f258ac0137dee569eefab1bcabee54",
+    "tree_entries": 4510,
+    "own_files": 835,
+    "initial_main": "0fbe509aa79a710b6c337d1066c0f5ae17aa05d3",
+    "prior_research_readback": {
+      "commit": "8c6c1639bb89746b13d32ed5ae2c590882dc1dcb",
+      "tree": "86be0f533391c167c01d971d7a25f610aa173730",
+      "completed_utc": "2026-10-08 13:13:26 UTC",
+      "files": [
+        {
+          "path": "ENTRY.md",
+          "kind": "modified",
+          "bytes": 133371,
+          "lines": 882,
+          "sha256": "e5d1421a0caa7cf8ef114381ff5ad067bc872cdf7381e913818427434eafa4cb",
+          "git_blob_sha": "46a61988f84c016299412514d8e0fcc479bacbd5",
+          "whole_text_equal": true,
+          "server_sha": "46a61988f84c016299412514d8e0fcc479bacbd5"
+        },
+        {
+          "path": "README.md",
+          "kind": "modified",
+          "bytes": 232381,
+          "lines": 2225,
+          "sha256": "61a460f346916043e099cd8f77bce38d2e7f132cf054b3073961883643ab7125",
+          "git_blob_sha": "9962d0b3a2cb9b518ddfd7f5e1705c729c2a0ab7",
+          "whole_text_equal": true,
+          "server_sha": "9962d0b3a2cb9b518ddfd7f5e1705c729c2a0ab7"
+        },
+        {
+          "path": "checks/README.md",
+          "kind": "modified",
+          "bytes": 108875,
+          "lines": 642,
+          "sha256": "4a494d5764de0b69ad4bd0c6f5e07e57c72028de14c18696a904984da71822b9",
+          "git_blob_sha": "e060fa7fc1b994013a2b83c29c53364f8bcf3928",
+          "whole_text_equal": true,
+          "server_sha": "e060fa7fc1b994013a2b83c29c53364f8bcf3928"
+        },
+        {
+          "path": "output/status.md",
+          "kind": "modified",
+          "bytes": 298452,
+          "lines": 3360,
+          "sha256": "8bffacae3cf5b13b7d65eb2f8da28a39d9cab7b8bc0a12537f1f87ff972add0d",
+          "git_blob_sha": "df99d1a63ee9b1353c4b0851af53468d06105819",
+          "whole_text_equal": true,
+          "server_sha": "df99d1a63ee9b1353c4b0851af53468d06105819"
+        },
+        {
+          "path": "work/source-audit.md",
+          "kind": "modified",
+          "bytes": 237084,
+          "lines": 1220,
+          "sha256": "7941fa61a601112016e35a999113ebef68d49fa83d2b668166db38a744fbd4a1",
+          "git_blob_sha": "3ccd33ee751a2e916b834ab88877874463e8ded1",
+          "whole_text_equal": true,
+          "server_sha": "3ccd33ee751a2e916b834ab88877874463e8ded1"
+        },
+        {
+          "path": "work/schwartz-dose-concentration-and-logarithmic-integral.md",
+          "kind": "new",
+          "bytes": 22232,
+          "lines": 252,
+          "sha256": "4af8e5e3d5c0fb60feb66969070f2c79b2e2710043ead780dd5244a5e6dc07d7",
+          "git_blob_sha": "4c8378ac3dff2dea66f00f492d129ed5a911956e",
+          "whole_text_equal": true,
+          "server_sha": "4c8378ac3dff2dea66f00f492d129ed5a911956e"
+        },
+        {
+          "path": "work/review-schwartz-dose-concentration-and-logarithmic-integral.md",
+          "kind": "new",
+          "bytes": 36880,
+          "lines": 177,
+          "sha256": "8678a0e71c813d13845ccd330e298f5de032b188c8ce16f042cfed80859c942e",
+          "git_blob_sha": "7b937ea5b8200d5adbf7402aa323f95d25b157e8",
+          "whole_text_equal": true,
+          "server_sha": "7b937ea5b8200d5adbf7402aa323f95d25b157e8"
+        },
+        {
+          "path": "work/static-exponential-covariance-deletion-tails.md",
+          "kind": "new",
+          "bytes": 21545,
+          "lines": 241,
+          "sha256": "2fe9e24b93d681657cb3edd9ac7948951f224e97cd9e1817dfefb68430089f95",
+          "git_blob_sha": "b46d023fd437fdfb7aa6296ef3307d62131252c1",
+          "whole_text_equal": true,
+          "server_sha": "b46d023fd437fdfb7aa6296ef3307d62131252c1"
+        },
+        {
+          "path": "work/review-static-exponential-covariance-deletion-tails.md",
+          "kind": "new",
+          "bytes": 29384,
+          "lines": 174,
+          "sha256": "3fe8b852d28490c8b028721f14ba993dd52b880bea34c4b822335ebb2b976c5d",
+          "git_blob_sha": "d2fef7cee9b4be6624a485d0e4cd175a651ff733",
+          "whole_text_equal": true,
+          "server_sha": "d2fef7cee9b4be6624a485d0e4cd175a651ff733"
+        },
+        {
+          "path": "input/batch64-resumption.md",
+          "kind": "new",
+          "bytes": 2218,
+          "lines": 11,
+          "sha256": "5c4f166b46c2a1949c243905cd223b64d1431453706d02c261e92526ab70beeb",
+          "git_blob_sha": "654c24c8f404b71e76eb445b5d5e56ded8c04373",
+          "whole_text_equal": true,
+          "server_sha": "654c24c8f404b71e76eb445b5d5e56ded8c04373"
+        },
+        {
+          "path": "input/batch64-source-index.json",
+          "kind": "new",
+          "bytes": 184140,
+          "lines": 1352,
+          "sha256": "fd14b4c20b84eb7f594eaed70e756a7b4521f318dd56381201bc72896e1234f2",
+          "git_blob_sha": "52e24588c4c28f822b74bb53661cbe5101d7037d",
+          "whole_text_equal": true,
+          "server_sha": "52e24588c4c28f822b74bb53661cbe5101d7037d"
+        },
+        {
+          "path": "checks/batch64-artifact-report.json",
+          "kind": "new",
+          "bytes": 4642,
+          "lines": 136,
+          "sha256": "b997862fa0b8869aba7325baa265074af486afb7eb901c14a6521afd00bd21d4",
+          "git_blob_sha": "b6e8b9439bf6f40930e0b14d0bdea1f8b44a1e1c",
+          "whole_text_equal": true,
+          "server_sha": "b6e8b9439bf6f40930e0b14d0bdea1f8b44a1e1c"
+        }
+      ],
+      "file_count": 12,
+      "total_bytes": 1311204,
+      "own_files": 834,
+      "all_pass": true
+    },
+    "prior_handoff_readback": {
+      "commit": "0fbe509aa79a710b6c337d1066c0f5ae17aa05d3",
+      "tree": "4aacb87da2f258ac0137dee569eefab1bcabee54",
+      "completed_utc": "2026-10-08 13:13:42 UTC",
+      "files": [
+        {
+          "path": "ENTRY.md",
+          "kind": "modified",
+          "bytes": 133870,
+          "lines": 884,
+          "sha256": "f356088f08716fbf26b7a0e05dd8d39eb5a548076c739e369d9d6410bddfbcf4",
+          "git_blob_sha": "421a52af36a9df5d48663abc6fde018287f16037",
+          "whole_text_equal": true,
+          "server_sha": "421a52af36a9df5d48663abc6fde018287f16037"
+        },
+        {
+          "path": "output/batch64-publication.json",
+          "kind": "new",
+          "bytes": 10416,
+          "lines": 253,
+          "sha256": "7089ab23dd58dd3d6317432b623fc0931cfe675b443c2c51051abf93e3e9e9f0",
+          "git_blob_sha": "7315e3cd7bbd5beb08705feb4d07541f5d82e526",
+          "whole_text_equal": true,
+          "server_sha": "7315e3cd7bbd5beb08705feb4d07541f5d82e526"
+        }
+      ],
+      "file_count": 2,
+      "total_bytes": 144286,
+      "own_files": 835,
+      "all_pass": true
+    },
+    "fresh_overview_readback": {
+      "baseline": "0fbe509aa79a710b6c337d1066c0f5ae17aa05d3",
+      "completed_utc": "2026-10-08 13:18:26 UTC",
+      "files": [
+        {
+          "path": "ENTRY.md",
+          "bytes": 133870,
+          "lines": 884,
+          "sha256": "f356088f08716fbf26b7a0e05dd8d39eb5a548076c739e369d9d6410bddfbcf4",
+          "git_blob_sha": "421a52af36a9df5d48663abc6fde018287f16037"
+        },
+        {
+          "path": "README.md",
+          "bytes": 232381,
+          "lines": 2225,
+          "sha256": "61a460f346916043e099cd8f77bce38d2e7f132cf054b3073961883643ab7125",
+          "git_blob_sha": "9962d0b3a2cb9b518ddfd7f5e1705c729c2a0ab7"
+        },
+        {
+          "path": "checks/README.md",
+          "bytes": 108875,
+          "lines": 642,
+          "sha256": "4a494d5764de0b69ad4bd0c6f5e07e57c72028de14c18696a904984da71822b9",
+          "git_blob_sha": "e060fa7fc1b994013a2b83c29c53364f8bcf3928"
+        },
+        {
+          "path": "output/status.md",
+          "bytes": 298452,
+          "lines": 3360,
+          "sha256": "8bffacae3cf5b13b7d65eb2f8da28a39d9cab7b8bc0a12537f1f87ff972add0d",
+          "git_blob_sha": "df99d1a63ee9b1353c4b0851af53468d06105819"
+        },
+        {
+          "path": "work/source-audit.md",
+          "bytes": 237084,
+          "lines": 1220,
+          "sha256": "7941fa61a601112016e35a999113ebef68d49fa83d2b668166db38a744fbd4a1",
+          "git_blob_sha": "3ccd33ee751a2e916b834ab88877874463e8ded1"
+        }
+      ],
+      "all_full_text_identity_equal": true
+    }
+  },
+  "research_subjects": {
+    "PN": {
+      "path": "work/pure-noise-erasure-and-exterior-likelihood.md",
+      "complete_actual_raw_author_text": {
+        "text": "# Pure-noise erasure and the actual exterior output likelihood\n\nResearch date: 2026-10-08 UTC. Unit Ising 3.3.2. Author: this unit's occupied-proof investigator. The coordinating investigator requested the actual-output connection after GE, and supplied the suggestion to factor inside and outside observations and use a fixed-norm conditional-prior Jensen bound. The author derived the all-erased-coordinate escort estimate, reconstructed the conditional factorization, and supplied the separate Gaussian-reference calculation. These are author-side contributions, not an independent review. Frozen GE, ED and their existing records are unchanged.\n\nThe estimates below concern three explicitly different comparisons. First, under an arbitrary conditional prior, pure Gaussian noise relative to the corresponding signal output has a finite fixed-norm bound. This gives an exact factorization of the actual deleted-output second moment. Second, when every observed coordinate is deleted, the original zero-field Ising law admits the sharper bound Xi(t)<=exp(t^2 Gamma(0)/2), for every finite t>=0. Third, a Gaussian covariance-reference calculation can use GE's static exponential moment, but that reference is not the actual Ising output.\n\n## 1. Finite models and the two actual output marginals\n\nLet H be a finite free zero-field ferromagnetic Ising graph with finite couplings. Fix a deterministic deleted vertex set C, a finite observation set I subset H, and finite nonnegative rates q_i. The induced graph A=H\\C retains all surviving couplings. Set J=I intersect C and O=I\\C. The same rate is used on every surviving coordinate. Zero-rate coordinates can be retained as pure noise or omitted.\n\nIn the original experiment sample the spin law on H and observe, with independent standard Gaussian noises,\n\\[\n Y_i(t)=\\sqrt{tq_i}\\,\\sigma_i+Z_i,\\quad i\\in I,\\qquad\n r=\\sum_{i\\in J}q_i .\n \\tag{PN1}\n\\]\nThe deleted alternative samples the free zero-field spin law on A, uses the same channel on O, and uses independent STANDARD PURE NOISE on J. No independent fair-spin signal is substituted on the deleted coordinates.\n\nWrite p_t(z,y) for the original joint density on J times O, p_{H,O,t}(y) for its outside marginal, and p_{A,O,t}(y) for the alternative outside density. If phi_J is standard Gaussian density on J, the full alternative density is exactly\n\\[\n p^{\\,0}_{C,t}(z,y)=\\varphi_J(z)\\,p_{A,O,t}(y),\\qquad\n \\Xi_C(t)=\\int\\frac{[p^{\\,0}_{C,t}(z,y)]^2}{p_t(z,y)}\\,dz\\,dy,\\quad\n \\Xi_{C,O}(t)=\\int\\frac{p_{A,O,t}(y)^2}{p_{H,O,t}(y)}\\,dy .\n \\tag{PN2}\n\\]\nThe outside priors are generally DIFFERENT: p_{H,O,t} is the marginal of the full original model, while p_{A,O,t} comes from the induced deleted graph. All these finite Gaussian-mixture densities are strictly positive and every fixed finite-time second moment here is finite. Empty-coordinate densities and integrals are interpreted as one.\n\nFor fixed t,y, condition only on the original outside output Y_O=y. Let pi_{t,y} be the actual conditional distribution of the weighted inside signal xi_J=(sqrt(q_i)sigma_i)_{i in J}; let m_{t,y}=E_{pi_{t,y}}xi_J. This conditional prior may be noncentered. It retains\n\\[\n |\\xi_J|^2=r\\ \\hbox{almost surely},\\qquad |m_{t,y}|^2\\le r,\\qquad\n p_t(z\\mid y)=\\varphi_J(z)e^{-tr/2}\n E_{\\pi_{t,y}}\\exp(\\sqrt t\\,\\xi_J\\mathbin{\\cdot}z).\n \\tag{PN3}\n\\]\nThe inside noises are independent of the spins and of the outside noises, so conditioning on Y_O changes only this signal prior. In the Ising experiment this is a full-H posterior with fields on O, not the free induced A law. This distinction is essential to PN3.\n\n## 2. The arbitrary conditional-prior bound and exact factorization\n\nFor ANY probability law pi on vectors of fixed squared norm r, Jensen gives\nE_pi exp(sqrt(t)xi dot z)>=exp(sqrt(t)m dot z). Therefore the pure-noise second moment satisfies\n\\[\n \\begin{split}\n \\int\\frac{\\varphi_J(z)^2}{p_\\pi(z)}\\,dz\n &\\le e^{tr/2}\\int\\varphi_J(z)e^{-\\sqrt t\\,m\\cdot z}\\,dz\\\\\n &=\\exp\\!\\left(\\frac t2(r+|m|^2)\\right)\n \\le e^{tr}.\n \\end{split}\n \\tag{PN4}\n\\]\nNo symmetry, ferromagnetism, conditional FKG or independence among the signal coordinates is used in this bound. It applies to the noncentered pi_{t,y}. In the centered case the first bound is e^{tr/2}; that scalar bound is different from the stronger zero-field Ising estimate proved later.\n\nPut J_C(t,y)=int phi_J(z)^2/p_t(z|y) dz. Direct factorization of the ORIGINAL joint density, followed by Tonelli, gives\n\\[\n \\begin{split}\n \\Xi_C(t)\n &=\\int\\frac{p_{A,O,t}(y)^2}{p_{H,O,t}(y)}\\,J_C(t,y)\\,dy\\\\\n &=\\Xi_{C,O}(t)\\,E_{\\nu_{C,O,t}}J_C(t,Y_O),\\\\\n \\nu_{C,O,t}(dy)\n &=\\frac{p_{A,O,t}(y)^2}{\\Xi_{C,O}(t)p_{H,O,t}(y)}\\,dy .\n \\end{split}\n \\tag{PN5}\n\\]\nThis outside escort is explicitly normalized. It is not the original outside output distribution and not an Ising spin law on A. By Cauchy--Schwarz J_C(t,y)>=1. Applying PN4 inside this exact identity proves\n\\[\n \\boxed{\\quad\n \\Xi_{C,O}(t)\\le\\Xi_C(t)\\le e^{tr}\\Xi_{C,O}(t),\n \\qquad e^{-tr}\\Xi_C(t)\\le\\Xi_{C,O}(t).\n \\quad}\n \\tag{PN6}\n\\]\nThis removes a worst-case cost for the erased-coordinate channel, but does not estimate the outside marginal-deletion likelihood. In particular it does not replace p_{H,O,t} by p_{A,O,t}. If J is empty then r=0, J_C=1 and PN5 is the identity Xi_C=Xi_{C,O}. If O is empty then Xi_{C,O}=1.\n\nThe full finite current geometry can be averaged only AFTER this deterministic-set statement. In the original source-pair-plus-vacuum experiment Q_f, sample C independently of the fresh original spin/noise experiment, with its unchanged endpoint normalization V_f. For every nonnegative deterministic weight a(C),\n\\[\n E_{Q_f}\\!\\left[a(C)e^{-tq(C)}\\Xi_C(t)\\right]\n \\le E_{Q_f}\\!\\left[a(C)\\Xi_{C,O}(t)\\right],\n \\qquad q(C)=\\sum_{i\\in I\\cap C}q_i .\n \\tag{PN7}\n\\]\nAll finite sums are legitimate, and no law is conditioned on a joining event or retuned by a source. If a(C) includes the probability of hitting an independent native record, it is still an ordinary nonnegative weight. PN7 does not itself bound the right side. In particular it does not infer outside-likelihood uniform integrability from GE's static Gamma estimate.\n\n## 3. All observed coordinates erased: a true Ising-output bound\n\nAssume now I subset C. The deleted alternative output is exactly phi_I, regardless of unobserved spins in A. Put xi_i=sqrt(q_i)sigma_i, q_tot=sum_I q_i, and\nS_h(i,j)=sqrt(q_iq_j)Cov_{H,h}(sigma_i,sigma_j). The adopted finite DSS correlation inequality and FKG positivity give\n0<=S_h(i,j)<=S_0(i,j) for every real field h. Each S_h is a positive semidefinite covariance matrix, even when its entries are compared only entrywise.\n\nIn STANDARDIZED output coordinates y, h_i=sqrt(tq_i)y_i on I and zero elsewhere. With M_H(h)=E_H exp(sum_i h_i sigma_i),\n\\[\n p_t(y)=\\varphi_I(y)e^{-tq_{\\rm tot}/2}M_H(h),\\qquad\n \\Xi(t)=\\int\\frac{\\varphi_I(y)^2}{p_t(y)}\\,dy,\\qquad\n \\nu_t(dy)=\\frac{\\varphi_I(y)^2}{\\Xi(t)p_t(y)}\\,dy .\n \\tag{PN8}\n\\]\nConstants independent of y cancel in the escort. Its negative log density is |y|^2/2+log M_H(h) plus a normalizing constant. Consequently\n\\[\n \\nabla_y^2(-\\log\\nu_t)=I+tS_h\\succeq I .\n \\tag{PN9}\n\\]\nThis curvature bound holds for every finite t>=0. It uses convexity of the actual log moment generating function and has the FAVORABLE sign for a pure-noise alternative; no small-time condition is required for it.\n\nLet mu_h=E_{H,h}xi and u(y)=-mu_h. The zero-field original law is invariant under global spin flip. Therefore nu_t is even in y, u is odd, and E_{nu_t}u=0. Differentiation in these standardized coordinates gives nabla_y u=-sqrt(t)S_h. The Brascamp--Lieb variance inequality with curvature one, summed over components, now gives\n\\[\n E_{\\nu_t}|u|^2\n \\le E_{\\nu_t}\\|\\nabla_y u\\|_{\\rm HS}^2\n =t E_{\\nu_t}\\|S_h\\|_{\\rm HS}^2\n \\le t\\|S_0\\|_{\\rm HS}^2 .\n \\tag{PN10}\n\\]\nThe last inequality is entrywise DSS domination followed by summing squares. The functions are smooth and bounded in each fixed finite graph; Gaussian tails of the escort justify the variance inequality and cutoff passage. This does not assert Loewner domination of a deletion difference.\n\nThe retained exact likelihood derivative, in time-consistent original Gaussian filtering, is Xi'(t)=E_{p_t}[D(t)^2|u|^2], where D=phi_I/p_t. Changing to the normalized escort PN8 gives Xi'/Xi=E_{nu_t}|u|^2. The expression u=-mu_h is precisely the difference between the zero alternative signal mean and the original posterior mean. Combining with PN10 and Xi(0)=1 proves\n\\[\n \\boxed{\\quad\n 1\\le\\Xi_C(t)\\le\n \\exp\\!\\left(\\frac{t^2}{2}\\Gamma_C(0)\\right)\n \\quad(t\\ge0,\\ I\\subset C),\\qquad\n \\Gamma_C(0)=\\|S_0\\|_{\\rm HS}^2 .\n \\quad}\n \\tag{PN11}\n\\]\nThis is a genuine actual Ising-output second moment. It is not a Gaussian covariance-reference calculation. The equality defining Gamma_C(0) holds because all observed comparison signals are zero. Repeated physical marks in any separately sampled current law do not alter this deterministic-set statement.\n\nThe same conclusion holds when C is a union of connected components of the ORIGINAL POSITIVE-COUPLING GRAPH: original spins on C and A are independent, the output likelihood factors, and the outside factor cancels exactly. Then Gamma_C(0) is the Hilbert--Schmidt square of the covariance block on I intersect C and PN11 applies to that block. A complete component of a particular current record is generally not a coupling-graph component; this special extension therefore does not cover arbitrary Q_f components.\n\nThe argument using odd u cannot simply be repeated after conditioning on a nonzero outside output. Such a conditional prior is generally biased and its corresponding escort need not have E u=0. PN4 was deliberately proved without that centering step and is the valid conditional bound used in PN5. If I is empty, Gamma=0 and Xi=1. Zero couplings, disconnected graphs, empty deletion and zero-rate coordinates obey the same conventions.\n\n## 4. A separate Gaussian covariance-reference calculation\n\nThis section concerns only the two centered Gaussian laws with covariances A_t=I+tS and A_{C,t}=I+tT, where S,T are the finite zero-field weighted covariance matrices of H and its zero-embedded induced complement. Suppose ||S||_op,||T||_op<=1; both are positive semidefinite. Write B=S-T, Gamma=Tr B^2, and\nD_t=A_t^{-1/2}(A_{C,t}-A_t)A_t^{-1/2}.\nSince -I<=T-S<=I in quadratic-form order, ||D_t||_op<=t and ||D_t||_HS^2<=t^2 Gamma. No positive-semidefinite claim about B is required.\n\nA direct Gaussian density integral, valid for 0<=t<1, gives\n\\[\n \\begin{split}\n 1+\\chi^2\\!\\left(N(0,A_{C,t})\\,\\Vert\\,N(0,A_t)\\right)\n &=\\det(I-D_t^2)^{-1/2},\\\\\n \\log\\!\\left(1+\\chi^2\\right)\n &=-\\tfrac12\\operatorname{Tr}\\log(I-D_t^2)\n \\le\\frac{t^2}{2(1-t^2)}\\Gamma .\n \\end{split}\n \\tag{PN12}\n\\]\nFor the determinant identity, the Gaussian integral is finite because 2A_t-A_{C,t} is positive definite; whiten by A_t to obtain det[(I+D_t)(I-D_t)]^{-1/2}. The logarithmic bound follows by applying -log(1-x)<=x/(1-t^2) to each eigenvalue square x<=t^2. The direction of chi-square is the deleted Gaussian relative to the original Gaussian.\n\nFor the same bulk rates and original Q family of GE, Lambda<=1 and GE gives E_Q exp(theta Gamma)-1 tending to zero along a vanishing-deficit branch whenever fixed theta is sufficiently small. Therefore PN12 implies vanishing of the averaged Gaussian-reference chi-square at each fixed t for which t^2/[2(1-t^2)] lies in that established exponential-moment range. This is stronger than a reference KL estimate, but it remains a comparison of the displayed Gaussian laws. It cannot be substituted for Xi_C(t) in PN2 or the actual NW/EH budget.\n\nLikewise PN11 and GE control the original-Q average of (Xi_C(t)-1)1_{I subset C} at fixed t with t^2/2 in GE's exponential range. This only concerns the indicated erasure event. It does not replace an average over every actual current component, and it is not an estimate of the outside likelihood in PN6.\n\n## 5. The precise remaining obstacle and source boundary\n\nFor arbitrary deterministic C, PN5 identifies the obstruction as Xi_{C,O}, a likelihood between two unequal original and induced OUTSIDE spin marginals after their actual Gaussian channels. The centered all-erased-coordinate proof controls neither this outside comparison nor its posterior covariance difference. GE controls only Gamma_C(0) under the original zero-field Q_f. No passage from that law to a new escort or posterior geometry is implicit in PN5.\n\nIn particular this note proves neither a general bound Xi_C(t)<=exp(F(t)Gamma_C(0)) for all deletions nor a counterexample to it. The rare strong-field pointwise comparison failure recorded elsewhere would not itself refute such an averaged statement. The remaining dimension-free actual-output bound is still a legitimate open target. The uniform positive-time JD/EH budget, native susceptibility-scale lower gate, positive Binder amplitude and original conformal-limit target remain OPEN.\n\nThe exact original likelihood and derivative inputs are NW5, NW11--13 in unit 3.3.5 work/native-witness-response.md, actual 97a40fe3eafd90e7bdf95ca4692b9f19eacfc132, 21,437 UTF-8 B /388 LF, SHA-256 70db3638d6a06e1d295a67361f0f2c91f6188d0be76ea154b1253d7961681ee3. Its review work/native-witness-review.md is actual ae47ff5ea0ce2ed752f1e1f478031f26c3db62ed, 13,614 B /273 LF, SHA-256 a710f792e4d997e56893ede0f670362042dc50cf35a128d68046ca42c1010b47. Both were freshly fetched by exact paths at 25df46635032d00e6cc751fdb62e60e063d8937d and completely reread immediately before this continuation for GE. Their complete reading is retained here, not relabeled as another new full reading. PN3--6 are derived directly above and do not assume a conditional current law.\n\nThe finite covariance domination and the Brascamp--Lieb variance inequality are retained from the adopted EH source work/true-likelihood-escort-covariance-bridge.md, canonical fcadb26f846610e5e80834f49844d4d065aa0119, 22,226 B /235 LF, published at d54f83ead008ad463246fe6610b0905291a4c153. The author's earlier complete reading of EH as an input to the JD/ED reviews is retained; this is not a new independent full review of EH. EH cites Ding--Song--Sun, arXiv:2107.09243v3, for arbitrary-field finite Ising covariance domination and Carlen--Cordero-Erausquin--Lieb, arXiv:1106.0709v2, for the p=2 Brascamp--Lieb inverse-Hessian variance bound. The author's previously recorded bounded primary statement-reading scope is unchanged; neither original paper was freshly reopened for this note. PN9's stronger favorable curvature is computed directly, and all uses of the variance inequality and of the actual filtering derivative are stated explicitly.\n\nThe static tail source is the separate frozen author manuscript GE, Static exponential tails for original-current covariance deletion, actual 46c0a71d7046cb68bde5fc5b50e44ad913942777, 20,770 B /241 LF, SHA-256 c96fa791045226f5822271eca18db8b49a2df18231d901a2bb9884d8ef7a2396, whose complete actual readback finished at 2026-10-08 12:59:54 UTC. Its author is also the present author; its independent review is a separate process. It is used here only for the explicit conditional consequences after PN12 and on the all-erased event. PN1--12 themselves are finite statements and do not require criticality, SQ, or GE's proof.\n\nNo numerical fixture, scan, independent-cluster assumption or covariance-only surrogate supplies PN11. No complete current component has been replaced by a coupling-graph component. The two Gaussian-reference laws in Section 4 are explicitly separate from the true output. No remote object, path, tree, commit, ref or Forum was written during this new continuation; at freeze this text is only a memory string. Any actual save and nonauthor review will be subsequent actions. No historical priority claim beyond the actual sources read is made.\n",
+        "bytes": 15819,
+        "lines": 163,
+        "sha256": "89ed89fb3fd45ba7d87246200dd0ae598672108b85e63b5cd5ddb4fabd2491c9",
+        "git_blob_sha": "2630df5fc961cb8bee20b8afe6f3ca0147503aa2",
+        "actual": true,
+        "freeze_utc": "2026-10-08 13:15:45 UTC",
+        "actual_create_utc": "2026-10-08 13:16:27 UTC",
+        "actual_single_object_readback_utc": "2026-10-08 13:16:37 UTC",
+        "root_full_readback_utc": "2026-10-08 13:17:51 UTC"
+      },
+      "canonical": {
+        "bytes": 16610,
+        "lines": 163,
+        "sha256": "c09f9bcdf051566ab93702510da83e54db57711f598f560f1f4101b8ed6f643a",
+        "git_blob_sha": "73d129b809a0f8437717aa18c54b08869a47a7c8",
+        "actual": true,
+        "actual_server_sha": "73d129b809a0f8437717aa18c54b08869a47a7c8"
+      },
+      "complete_actual_reversible_map": {
+        "text": "{\n  \"schema\": \"ising-3.3.2/pn-canonical-binding/v1\",\n  \"prepared_utc\": \"2026-10-08 13:34:42 UTC\",\n  \"raw\": {\n    \"bytes\": 15819,\n    \"lines\": 163,\n    \"sha256\": \"89ed89fb3fd45ba7d87246200dd0ae598672108b85e63b5cd5ddb4fabd2491c9\",\n    \"git_blob_sha\": \"2630df5fc961cb8bee20b8afe6f3ca0147503aa2\",\n    \"actual\": true,\n    \"freeze_utc\": \"2026-10-08 13:15:45 UTC\",\n    \"actual_create_utc\": \"2026-10-08 13:16:27 UTC\",\n    \"actual_single_object_readback_utc\": \"2026-10-08 13:16:37 UTC\",\n    \"root_full_readback_utc\": \"2026-10-08 13:17:51 UTC\"\n  },\n  \"canonical\": {\n    \"bytes\": 16610,\n    \"lines\": 163,\n    \"sha256\": \"c09f9bcdf051566ab93702510da83e54db57711f598f560f1f4101b8ed6f643a\",\n    \"git_blob_sha\": \"73d129b809a0f8437717aa18c54b08869a47a7c8\"\n  },\n  \"path\": \"work/pure-noise-erasure-and-exterior-likelihood.md\",\n  \"review_path\": \"work/review-pure-noise-erasure-and-exterior-likelihood.md\",\n  \"replacements\": [\n    {\n      \"raw_line\": 3,\n      \"from\": \"Research date: 2026-10-08 UTC. Unit Ising 3.3.2. Author: this unit's occupied-proof investigator. The coordinating investigator requested the actual-output connection after GE, and supplied the suggestion to factor inside and outside observations and use a fixed-norm conditional-prior Jensen bound. The author derived the all-erased-coordinate escort estimate, reconstructed the conditional factorization, and supplied the separate Gaussian-reference calculation. These are author-side contributions, not an independent review. Frozen GE, ED and their existing records are unchanged.\",\n      \"to\": \"Research date: 2026-10-08 UTC. Unit Ising 3.3.2. Author: this unit's occupied-proof investigator. The coordinating investigator requested the actual-output connection after GE, and supplied the suggestion to factor inside and outside observations and use a fixed-norm conditional-prior Jensen bound. The author derived the all-erased-coordinate escort estimate, reconstructed the conditional factorization, and supplied the separate Gaussian-reference calculation. These are author-side contributions, not an independent review. Frozen GE, ED and their existing records are unchanged. The canonical links the [complete nonauthor review](review-pure-noise-erasure-and-exterior-likelihood.md), which found no required mathematical, normalization or scope correction. The reviewer's prior JI authorship and EH/GE review roles are separately disclosed.\"\n    },\n    {\n      \"raw_line\": 163,\n      \"from\": \"No numerical fixture, scan, independent-cluster assumption or covariance-only surrogate supplies PN11. No complete current component has been replaced by a coupling-graph component. The two Gaussian-reference laws in Section 4 are explicitly separate from the true output. No remote object, path, tree, commit, ref or Forum was written during this new continuation; at freeze this text is only a memory string. Any actual save and nonauthor review will be subsequent actions. No historical priority claim beyond the actual sources read is made.\",\n      \"to\": \"No numerical fixture, scan, independent-cluster assumption or covariance-only surrogate supplies PN11. No complete current component has been replaced by a coupling-graph component. The two Gaussian-reference laws in Section 4 are explicitly separate from the true output. No remote object, path, tree, commit, ref or Forum was written during this new continuation; at freeze this text is only a memory string. Any actual save and nonauthor review will be subsequent actions. No historical priority claim beyond the actual sources read is made. The memory-only and no-remote-write sentence records the original author freeze. The exact raw was subsequently saved as 2630df5fc961cb8bee20b8afe6f3ca0147503aa2 and fully read back at 2026-10-08 13:16:37 UTC. Its separately actual complete raw-review prefix is 8be52cf7c73a9c2f9ffb2bed9905f01b638a9b88, 22266 B /137 LF, SHA-256 4b0e7ff51a8de48d31ffc6eebd0e8838cd33e3b79e506d43ad8edd60186fec9d, read back at 2026-10-08 13:32:55 UTC. Canonical binding and repository path/tree/commit/ref publication are distinct later actions.\"\n    }\n  ],\n  \"verification\": {\n    \"full_forward_equal\": true,\n    \"full_inverse_equal\": true,\n    \"display_blocks\": 12,\n    \"all_math_blocks_equal\": true,\n    \"changed_raw_lines\": [\n      3,\n      163\n    ]\n  },\n  \"scope\": \"Explicit author-freeze history and review navigation only. All PN1–PN12 mathematical blocks, assumptions, original laws and limit orders remain byte-identical. No required repair.\",\n  \"raw_review_prefix\": {\n    \"bytes\": 22266,\n    \"lines\": 137,\n    \"sha256\": \"4b0e7ff51a8de48d31ffc6eebd0e8838cd33e3b79e506d43ad8edd60186fec9d\",\n    \"git_blob_sha\": \"8be52cf7c73a9c2f9ffb2bed9905f01b638a9b88\",\n    \"actual\": true,\n    \"freeze_utc\": \"2026-10-08 13:24:32 UTC\",\n    \"actual_create_utc\": \"2026-10-08 13:32:44–13:32:45 UTC\",\n    \"actual_single_object_readback_utc\": \"2026-10-08 13:32:55 UTC\",\n    \"root_full_readback_utc\": \"2026-10-08 13:33:45 UTC\"\n  },\n  \"root_raw_read\": {\n    \"actual_git_blob_sha\": \"2630df5fc961cb8bee20b8afe6f3ca0147503aa2\",\n    \"completed_utc\": \"2026-10-08 13:18:24 UTC\",\n    \"fresh_ranges\": [\n      [\n        1,\n        84\n      ],\n      [\n        85,\n        163\n      ]\n    ],\n    \"all_163_lines_read\": true,\n    \"scope\": \"Root complete author-side reading of PN. Root proposed the conditional inside/outside factorization; Jensen, normalized exterior escort, favorable pure-noise curvature, time derivative and separate Gaussian determinant were reconstructed. No general outside-marginal likelihood control inferred.\"\n  },\n  \"root_review_prefix_read\": {\n    \"actual_git_blob_sha\": \"8be52cf7c73a9c2f9ffb2bed9905f01b638a9b88\",\n    \"completed_utc\": \"2026-10-08 13:33:45 UTC\",\n    \"fresh_ranges\": [\n      [\n        1,\n        75\n      ],\n      [\n        76,\n        137\n      ]\n    ],\n    \"all_137_lines_read\": true,\n    \"scope\": \"Root complete author-side reading of the separately actual full PN nonauthor review. Checked original conditional-prior and escort law, all-erased curvature and direct-density derivative, Gaussian-reference direction and both GE averaging restrictions. No repair requested.\"\n  },\n  \"roles\": \"occupied_proof_review authors PN with root problem selection and conditional-factorization/Jensen input. branch_energy_audit independently reviews the whole frozen proof without derivation participation; its old JI authorship and EH/GE review remain separate.\",\n  \"source_boundary\": \"NW actual-output interface, retained EH finite arbitrary-field DSS and Brascamp–Lieb, and GE only for its two explicitly restricted averaging consequences. No all-ancestor primary audit and no general exterior or positive-time likelihood bound.\",\n  \"publication_boundary\": \"Preparation and earlier actual raw-object identities only. Actual canonical/map storage, independent final binding and research publication/readback are separate later operations.\"\n}\n",
+        "bytes": 6892,
+        "lines": 92,
+        "sha256": "9800e410eabcceee891729ee093945aa8e324fb24fff46d9038adab6ccacd54c",
+        "git_blob_sha": "09d985166881a02a235097bfe6f0463ff5ef54db",
+        "actual": true,
+        "actual_server_sha": "09d985166881a02a235097bfe6f0463ff5ef54db"
+      },
+      "actual_canonical_map_readback": {
+        "started_utc": "2026-10-08 13:34:58 UTC",
+        "completed_utc": "2026-10-08 13:34:59 UTC",
+        "all_equal": true,
+        "objects": [
+          {
+            "kind": "canonical",
+            "bytes": 16610,
+            "lines": 163,
+            "sha256": "c09f9bcdf051566ab93702510da83e54db57711f598f560f1f4101b8ed6f643a",
+            "git_blob_sha": "73d129b809a0f8437717aa18c54b08869a47a7c8"
+          },
+          {
+            "kind": "binding",
+            "bytes": 6892,
+            "lines": 92,
+            "sha256": "9800e410eabcceee891729ee093945aa8e324fb24fff46d9038adab6ccacd54c",
+            "git_blob_sha": "09d985166881a02a235097bfe6f0463ff5ef54db"
+          }
+        ],
+        "canonical_full_text_equal": true,
+        "map_full_text_equal": true,
+        "root_forward_inverse_and_all_math_checked": true
+      },
+      "root_raw_or_author_read": {
+        "actual_git_blob_sha": "2630df5fc961cb8bee20b8afe6f3ca0147503aa2",
+        "completed_utc": "2026-10-08 13:18:24 UTC",
+        "fresh_ranges": [
+          [
+            1,
+            84
+          ],
+          [
+            85,
+            163
+          ]
+        ],
+        "all_163_lines_read": true,
+        "scope": "Root complete author-side reading of PN. Root proposed the conditional inside/outside factorization; Jensen, normalized exterior escort, favorable pure-noise curvature, time derivative and separate Gaussian determinant were reconstructed. No general outside-marginal likelihood control inferred."
+      }
+    },
+    "TO": {
+      "path": "work/two-coordinate-actual-output-deletion-bound.md",
+      "complete_actual_raw_author_text": {
+        "text": "# A two-coordinate actual-output deletion bound\n\nResearch date: 2026-10-08 UTC. Unit Ising 3.3.2. Author: this unit's occupied-proof investigator. The author derived the exact two-coordinate output calculation after reading the already published PG obstruction. The coordinating investigator supplied the PG source and requested a separate complete statement covering all deletion patterns, zero rates and the finite-observer boundary. These are author-side roles, not an independent review. This note does not alter the frozen PN or GE manuscripts.\n\nFor at most two observed spins, every zero-field marginal is determined by its pair correlation. That fact gives a dimension-specific but actual Ising-output estimate:\nXi_C(t)-1 <= (t^2/2) exp(3t(q_1+q_2)/2) Gamma_C(0).\nIt includes zero, one and two erased observation coordinates. Under the usual covariance operator normalization Lambda<=1, the coefficient is at most (t^2/2)e^{3t}. In particular the true output average in PG tends to zero with its zero-field covariance loss, despite PG's failure of a pointwise field comparison. This is not a many-coordinate theorem or a new positive-time critical budget.\n\n## 1. Original and deleted observations\n\nLet H be a finite free zero-field ferromagnetic Ising graph with finite couplings, C any deterministic deleted vertex set, and A=H\\C its actual induced free graph. Observe a set I of at most two distinct vertices, using finite rates q_i>=0. For |I|=2 label the vertices 1,2 and set Q=q_1+q_2. The original output is\n\\[\n Y_i=\\sqrt{tq_i}\\,\\sigma_i+Z_i,\\qquad i\\in I,\\quad t\\ge0,\n \\qquad Z_i\\ \\hbox{independent standard Gaussian}.\n \\tag{TO1}\n\\]\nThe alternative output uses the actual A spin law with the same surviving rates and independent pure standard noise at coordinates in C. Deleted signals are ZERO, not new fair-spin signals. Denote the actual original and alternative densities by p_H and p_A^0, and put\n\\[\n \\Xi_C(t)=\\int\\frac{(p_A^0)^2}{p_H},\\qquad\n \\Xi_C(t)-1=\\int\\frac{(p_A^0-p_H)^2}{p_H}.\n \\tag{TO2}\n\\]\nThe second equality follows from normalization of the two densities. All finite mixtures are strictly positive, so these integrals are well defined; the estimates below in particular prove finiteness. Integrals on an empty coordinate set equal one.\n\nAt zero field define\n\\[\n S_{ij}=\\sqrt{q_iq_j}\\,G_H(i,j),\\qquad\n T_{ij}=\\sqrt{q_iq_j}\\,G_A(i,j),\\qquad\n \\Gamma_C(0)=\\operatorname{Tr}(S-T)^2,\\qquad\n \\Lambda=\\|S\\|_{\\rm op}.\n \\tag{TO3}\n\\]\nEvery covariance entry with a deleted coordinate is zero in T. No positive-semidefinite assumption about S-T is made. When both coordinates survive, write g=G_H(1,2) and g_A=G_A(1,2); if one is deleted, only g is needed. The original global spin-flip symmetry gives each one-spin marginal probability 1/2, and for two observed spins\nP(++ )=P(-- )=(1+g)/4 and P(+-)=P(-+)=(1-g)/4. The remaining spins, loops and deleted vertices enter this marginal only through g.\n\n## 2. A paid denominator and an exact reference integral\n\nFor one coordinate with x=tq define two functions\n\\[\n P_q(y)=\\varphi(y)e^{-x/2}\\cosh(\\sqrt x\\,y),\\qquad\n O_q(y)=\\varphi(y)e^{-x/2}\\sinh(\\sqrt x\\,y),\n \\tag{TO4}\n\\]\nwhere phi is standard Gaussian density. P_q is the normalized fair-spin channel density; O_q is an odd signed function with integral zero. At q=0 they are respectively phi and zero. Under the reference inner product <f,g>_phi=int fg/phi, Gaussian integration gives exactly\n\\[\n \\begin{gathered}\n \\langle P_q,P_q\\rangle_\\varphi=\\cosh x,\\qquad\n \\langle O_q,O_q\\rangle_\\varphi=\\sinh x,\\qquad\n \\langle P_q,O_q\\rangle_\\varphi=0,\\\\\n \\langle\\varphi,P_q\\rangle_\\varphi=1,\\qquad\n \\langle\\varphi,O_q\\rangle_\\varphi=0,\\qquad\n \\langle\\varphi,\\varphi\\rangle_\\varphi=1 .\n \\end{gathered}\n \\tag{TO5}\n\\]\nFor example e^{-x}E sinh^2(sqrt(x)Z)=sinh x and e^{-x}E cosh^2(sqrt(x)Z)=cosh x. Orthogonality is ordinary odd/even parity, not independence of Ising spins.\n\nPut P_i=P_{q_i}(y_i), O_i=O_{q_i}(y_i), and phi_12=phi(y_1)phi(y_2). The ACTUAL two-coordinate original density is\n\\[\n p_H=P_1P_2+gO_1O_2\n =\\varphi_{12}e^{-tQ/2}\n \\left[\\cosh u\\cosh v+g\\sinh u\\sinh v\\right],\n \\quad u=\\sqrt{tq_1}y_1,\\ v=\\sqrt{tq_2}y_2 .\n \\tag{TO6}\n\\]\nThe bracket is [(1+g)cosh(u+v)+(1-g)cosh(u-v)]/2 and is at least one since |g|<=1. Equivalently, Jensen gives this lower bound from the centered original signal prior of deterministic squared norm Q. Consequently\n\\[\n p_H\\ge e^{-tQ/2}\\varphi_{12},\\qquad\n \\Xi_C(t)-1\\le e^{tQ/2}{\\cal L}_C(t),\\qquad\n {\\cal L}_C(t):=\\int\\frac{(p_A^0-p_H)^2}{\\varphi_{12}} .\n \\tag{TO7}\n\\]\nThe factor e^{tQ/2} is retained. The reference L2 integral is an intermediate calculation, not a replacement of the denominator in the definition of Xi. TO7 is the explicit payment for that denominator.\n\n## 3. All three deletion counts\n\nSet x=tq_1 and y=tq_2 in the following formulas; here y is a scalar parameter, not the output coordinate. If neither observed coordinate is deleted, the alternative is P_1P_2+g_AO_1O_2. Thus\n\\[\n \\begin{split}\n I\\cap C=\\varnothing:\\quad\n {\\cal L}_C&=(g-g_A)^2\\sinh x\\,\\sinh y,\\\\\n \\Gamma_C(0)&=2q_1q_2(g-g_A)^2 .\n \\end{split}\n \\tag{TO8}\n\\]\nDeleting other unobserved vertices is fully permitted. Their effect on the surviving two-spin marginal is exactly the new correlation g_A; it is not discarded. Ferromagnetic domain comparison gives 0<=g_A<=g, although TO8 itself uses only the difference.\n\nIf only coordinate 1 is deleted, the remaining single spin has a fair marginal in A, so the alternative is phi(y_1)P_2. The density difference is (phi-P_1)P_2-gO_1O_2. Its two terms have zero reference inner product by parity in coordinate 1. Therefore\n\\[\n \\begin{split}\n I\\cap C=\\{1\\}:\\quad\n {\\cal L}_C&=(\\cosh x-1)\\cosh y+g^2\\sinh x\\,\\sinh y,\\\\\n \\Gamma_C(0)&=q_1^2+2q_1q_2g^2 .\n \\end{split}\n \\tag{TO9}\n\\]\nIf only coordinate 2 is deleted, interchange 1 and 2, hence interchange x,y and the lone diagonal term q_1^2,q_2^2. This uses the actual induced single-spin marginal, not an assumption of independent surviving spins in a larger observation set.\n\nIf both observed coordinates are deleted, the alternative is phi_12. The even-even part phi_12-P_1P_2 is orthogonal to O_1O_2, giving\n\\[\n \\begin{split}\n I\\subset C:\\quad\n {\\cal L}_C&=\\cosh x\\cosh y-1+g^2\\sinh x\\,\\sinh y,\\\\\n \\Gamma_C(0)&=q_1^2+q_2^2+2q_1q_2g^2 .\n \\end{split}\n \\tag{TO10}\n\\]\nThe subtraction of one follows from <phi_12,P_1P_2>=1 and ||phi_12||^2=1. All formulas include diagonal contributions from deleted signals. No source-label cancellation or deleted fair-spin replacement occurs.\n\nFor nonnegative s,\nsinh s<=s e^s, cosh s<=e^s, and cosh s-1<=s^2 e^s/2.\nThe last follows by integrating cosh''=cosh twice and bounding it by e^s. In the two-deletion case, also use\ncosh x cosh y-1=(cosh x-1)cosh y+(cosh y-1).\nApplying these inequalities to TO8--10 proves in each case\n\\[\n {\\cal L}_C(t)\\le\\frac{t^2}{2}e^{tQ}\\Gamma_C(0),\\qquad\n \\boxed{\\quad\n \\Xi_C(t)-1\\le\\frac{t^2}{2}e^{3tQ/2}\\Gamma_C(0)\n \\quad(t\\ge0,\\ |I|=2).\n \\quad}\n \\tag{TO11}\n\\]\nThis is an actual-output estimate for every deterministic vertex deletion, not just a mean over a current geometry. The constant is convenient, not claimed optimal.\n\n## 4. Degeneracies, operator normalization and original-law averaging\n\nThe formulas do not divide by q_1,q_2 or by g, so a zero rate is already covered. If |I|=1 and its sole vertex survives, the original and alternative fair-spin channels coincide: Xi=1 and Gamma=0. If it is deleted, p_A^0=phi, the reference square is cosh(tq)-1 and Gamma=q^2, so the same proof gives Xi-1<=(t^2/2)e^{3tq/2}Gamma. If I is empty, Xi=1 and Gamma=0. At t=0 the densities coincide and all stated upper bounds vanish.\n\nFor a positive semidefinite covariance S, each diagonal q_i=S_ii is at most Lambda. Hence for THIS set of at most two observed coordinates, Q<=2Lambda. In particular\n\\[\n \\boxed{\\quad\n \\Lambda\\le1,\\ |I|\\le2\n \\quad\\Longrightarrow\\quad\n \\Xi_C(t)-1\\le C_2(t)\\Gamma_C(0),\\qquad\n C_2(t)=\\frac{t^2}{2}e^{3t}.\n \\quad}\n \\tag{TO12}\n\\]\nNo bound on the number of unobserved vertices, graph degree, coupling strength, or location of the deleted set enters C_2(t). The fixed observer has at most two coordinates; its small size is an essential hypothesis.\n\nOne may now sample C using the original source-pair-plus-vacuum law Q_f with any fixed nonnegative nonzero source f. Its ordered endpoints have density f_af_bG_H(a,b)/V_f, V_f=E_H X_f^2, followed by currents with boundaries (a triangle b,empty); C is the complete marked positive component. Repeated endpoints remain physical marks, including an isolated root. The fresh spin/noise experiment defining Xi uses the original H law independently of this geometry. Since TO12 is deterministic in C, it gives without any change of that law\n\\[\n E_{Q_f}[\\Xi_C(t)-1]\\le C_2(t)E_{Q_f}\\Gamma_C(0)\n \\quad(\\Lambda\\le1,\\ |I|\\le2).\n \\tag{TO13}\n\\]\nThe same holds with any nonnegative weight a(C) on both sides. No joining cost, source reweighting, or collision conditioning is introduced. The expectation cannot be replaced by a different native first-color law by notation alone.\n\nIf the specific Gaussian source and same-SQ original Q approximation of NW are used, its static mean estimate may be inserted into TO13 in its existing fixed-scale outer-first order. This only controls these finite two-coordinate outputs. It does not permit summing the estimates over all coordinate pairs to recover the likelihood of their joint observation. In bulk normalization the individual rates themselves tend to zero, so a small fixed-coordinate output can also be small for elementary microscopic reasons; no macroscopic information conclusion is inferred.\n\n## 5. What this proves for the published PG example\n\nThe actual PG graph is a triangle x,y,z with J_xy=J>0 and J_xz=J_yz=L=(arcosh 2)/2. Delete C={z}, observe I={x,y}, and take q_x=q_y=1/2. Thus I intersect C is EMPTY. Summing sigma_z adds K=(log 2)/2 to the observed two-spin coupling: g=tanh(J+K), g_A=tanh J. With s=e^{-2J}, PG proves exactly\nGamma_J(0)=2s^2/[(1+s)^2(2+s)^2] and Lambda_J=[1+tanh(J+K)]/2<1.\n\nHere Q=1, so the sharper unrounded coefficient in TO11 yields\n\\[\n 0\\le\\Xi_J(t)-1\n \\le\\frac{t^2}{2}e^{3t/2}\\,\n       \\frac{2e^{-4J}}{(1+e^{-2J})^2(2+e^{-2J})^2}\n =O_t(e^{-4J})\n \\quad(J\\to\\infty,\\ t\\ \\hbox{fixed}).\n \\tag{TO14}\n\\]\nThis is the actual Gaussian-output likelihood of the two specified finite Ising priors. It is not a Gaussian covariance comparison and does not use a current-probability replacement.\n\nPG's large-field covariance loss tends to 1096/50625 at the deterministic opposing field (J,-J), while Gamma_J(0) is asymptotic to e^{-4J}/2. TO14 shows that this pointwise obstruction is compatible with, and in this family has, a quantitative vanishing ACTUAL output second moment. The proof pays the full output integral directly; it does not discard the unfavorable field rectangle. It also does not differentiate TO14 to assert a bound on Xi'_J or on the escort average of the field-dependent Gamma. Differentiating a one-sided function bound would require separate justification.\n\nThe finite-coupling family J->infinity is not the critical cubic model. TO14 is a boundary calibration of the actual-output question, not a new Binder, native-capacity, or conformal-limit conclusion.\n\n## 6. Why the bulk case remains open\n\nThe denominator bound TO7 retains e^{tQ/2}, and the numerator estimates retain e^{tQ}. For k observed coordinates, the operator assumption Lambda<=1 only implies Q<=k, not Q<=2. In the prescribed bulk Gaussian channel Q=sum_I w_R(i)/lambda_R can grow as the observation window and scale grow. One cannot reuse C_2(t) after changing the observer size.\n\nThere is a second structural restriction for genuinely larger observation sets: already with four observed spins, a zero-field marginal has an even fourth moment not determined in general by its covariance matrix. TO6 and its three explicit alternatives are two-coordinate formulas, not formulas for a general observer; a three-coordinate spin-flip symmetric marginal still has only pair parameters, but is not analyzed here. An unpaid exponential background normalization or an unproved control of those higher differences cannot be omitted. Thus this proof supplies neither a dimension-free estimate for general I nor an averaged counterexample to one.\n\nThe general original-current positive-time likelihood and JD/EH budget remain OPEN. The proposition applies to every finite two-coordinate deletion experiment, including the known PG family, and only to those experiments and their explicitly stated original-law averages.\n\n## 7. Exact sources, reading scope and status\n\nPG was freshly fetched and completely read in all 129 lines for this deduction: own work/pointwise-field-covariance-obstruction.md, actual canonical 19c8ca734e6e91e2f09c073911298c6a51a9c3f3, 11,309 UTF-8 B /129 literal LF, SHA-256 bd34edcc5f36b7e1bfd03eb557f35ce6c4531e0a049bf3cf5a2f51bbe2550beb. An exact-path fetch at its actual publication d54f83ead008ad463246fe6610b0905291a4c153 matched the entire string. PG1--PG8 and their pointwise-versus-averaged limitation were reconstructed. The earlier joint EH/PG review was not reread for this deduction; no new independent review of all that prior package is claimed.\n\nThe original-output and current-law conventions are retained from NW, unit 3.3.5 work/native-witness-response.md, actual 97a40fe3eafd90e7bdf95ca4692b9f19eacfc132, 21,437 B /388 LF, SHA-256 70db3638d6a06e1d295a67361f0f2c91f6188d0be76ea154b1253d7961681ee3, and its complete work/native-witness-review.md, actual ae47ff5ea0ce2ed752f1e1f478031f26c3db62ed, 13,614 B /273 LF, SHA-256 a710f792e4d997e56893ede0f670362042dc50cf35a128d68046ca42c1010b47. Both were just completely reread and exact-path matched at 25df46635032d00e6cc751fdb62e60e063d8937d for GE. That complete retained reading is not described as a further fresh ancestor audit. NW's SQ input is used only for the optional, expressly limited sentence after TO13; TO1--14 are finite algebra independent of criticality.\n\nThe immediately preceding separate author manuscript PN, Pure-noise erasure and the actual exterior output likelihood, is actual 2630df5fc961cb8bee20b8afe6f3ca0147503aa2, 15,819 B /163 LF, SHA-256 89ed89fb3fd45ba7d87246200dd0ae598672108b85e63b5cd5ddb4fabd2491c9, with actual full readback at 2026-10-08 13:16:37 UTC. It is an author manuscript undergoing its own independent review. Its all-erased-coordinate result is stronger in that special case, but this note does not rely on that result: every bound above follows from the displayed densities and Gaussian integrals. PN and GE remain frozen and are not enlarged retroactively by TO.\n\nNo external paper, numerical test, fixture enumeration, current-count cutoff or conditional-independence claim about surviving Ising spins was needed for the finite proof. The calculation uses the exact original two-spin marginal and keeps the true output denominator. At this author freeze the complete text is only a memory string; no remote object, path, tree, commit, ref or Forum was written during this deduction. A separate nonauthor review and any exact-object storage will be later actions. No historical priority assertion beyond the actual sources read is made.\n",
+        "bytes": 15184,
+        "lines": 187,
+        "sha256": "41ab9e4a8d1f247e8262533727dfb615385e271876673696e5b7cc5fa52321e3",
+        "git_blob_sha": "397b8a4ba3694922fb030d7886c7101b53e56737",
+        "actual": true,
+        "freeze_utc": "2026-10-08 13:25:56 UTC",
+        "actual_create_utc": "2026-10-08 13:32:50 UTC",
+        "actual_single_object_readback_utc": "2026-10-08 13:33:03 UTC",
+        "root_full_readback_utc": "2026-10-08 13:33:45 UTC"
+      },
+      "canonical": {
+        "bytes": 15956,
+        "lines": 187,
+        "sha256": "48a075f745e97268b1e6f1cfb8677a47e1454c39419e821a25645257670b0b7e",
+        "git_blob_sha": "74b5214e97726a03648b9afa47e15d59f4473662",
+        "actual": true,
+        "actual_server_sha": "74b5214e97726a03648b9afa47e15d59f4473662"
+      },
+      "complete_actual_reversible_map": {
+        "text": "{\n  \"schema\": \"ising-3.3.2/to-canonical-binding/v1\",\n  \"prepared_utc\": \"2026-10-08 13:42:52 UTC\",\n  \"raw\": {\n    \"bytes\": 15184,\n    \"lines\": 187,\n    \"sha256\": \"41ab9e4a8d1f247e8262533727dfb615385e271876673696e5b7cc5fa52321e3\",\n    \"git_blob_sha\": \"397b8a4ba3694922fb030d7886c7101b53e56737\",\n    \"actual\": true,\n    \"freeze_utc\": \"2026-10-08 13:25:56 UTC\",\n    \"actual_create_utc\": \"2026-10-08 13:32:50 UTC\",\n    \"actual_single_object_readback_utc\": \"2026-10-08 13:33:03 UTC\",\n    \"root_full_readback_utc\": \"2026-10-08 13:33:45 UTC\"\n  },\n  \"canonical\": {\n    \"bytes\": 15956,\n    \"lines\": 187,\n    \"sha256\": \"48a075f745e97268b1e6f1cfb8677a47e1454c39419e821a25645257670b0b7e\",\n    \"git_blob_sha\": \"74b5214e97726a03648b9afa47e15d59f4473662\"\n  },\n  \"path\": \"work/two-coordinate-actual-output-deletion-bound.md\",\n  \"review_path\": \"work/review-two-coordinate-actual-output-deletion-bound.md\",\n  \"replacements\": [\n    {\n      \"raw_line\": 3,\n      \"from\": \"Research date: 2026-10-08 UTC. Unit Ising 3.3.2. Author: this unit's occupied-proof investigator. The author derived the exact two-coordinate output calculation after reading the already published PG obstruction. The coordinating investigator supplied the PG source and requested a separate complete statement covering all deletion patterns, zero rates and the finite-observer boundary. These are author-side roles, not an independent review. This note does not alter the frozen PN or GE manuscripts.\",\n      \"to\": \"Research date: 2026-10-08 UTC. Unit Ising 3.3.2. Author: this unit's occupied-proof investigator. The author derived the exact two-coordinate output calculation after reading the already published PG obstruction. The coordinating investigator supplied the PG source and requested a separate complete statement covering all deletion patterns, zero rates and the finite-observer boundary. These are author-side roles, not an independent review. This note does not alter the frozen PN or GE manuscripts. The canonical links the [complete nonauthor review](review-two-coordinate-actual-output-deletion-bound.md), which found no required mathematical or scope correction. That reviewer's earlier PG/EH authorship is disclosed separately from this new TO review.\"\n    },\n    {\n      \"raw_line\": 187,\n      \"from\": \"No external paper, numerical test, fixture enumeration, current-count cutoff or conditional-independence claim about surviving Ising spins was needed for the finite proof. The calculation uses the exact original two-spin marginal and keeps the true output denominator. At this author freeze the complete text is only a memory string; no remote object, path, tree, commit, ref or Forum was written during this deduction. A separate nonauthor review and any exact-object storage will be later actions. No historical priority assertion beyond the actual sources read is made.\",\n      \"to\": \"No external paper, numerical test, fixture enumeration, current-count cutoff or conditional-independence claim about surviving Ising spins was needed for the finite proof. The calculation uses the exact original two-spin marginal and keeps the true output denominator. At this author freeze the complete text is only a memory string; no remote object, path, tree, commit, ref or Forum was written during this deduction. A separate nonauthor review and any exact-object storage will be later actions. No historical priority assertion beyond the actual sources read is made. The memory-only statement records the original author freeze. The exact raw was subsequently saved as 397b8a4ba3694922fb030d7886c7101b53e56737 and completely read back at 2026-10-08 13:33:03 UTC. Its separately actual complete raw-review prefix is bc2d1dc68eee6fbfd3ff9a1fa470c6552fa0c025, 22886 B /170 LF, SHA-256 cae570b8d4f2a5245e42e3dcdcd8fdb1a9358406e03502d787b2aeb2251c368e, read back at 2026-10-08 13:40:31 UTC. Canonical binding and repository path/tree/commit/ref publication remain distinct later actions.\"\n    }\n  ],\n  \"verification\": {\n    \"full_forward_equal\": true,\n    \"full_inverse_equal\": true,\n    \"display_blocks\": 14,\n    \"all_math_blocks_equal\": true,\n    \"changed_raw_lines\": [\n      3,\n      187\n    ]\n  },\n  \"scope\": \"History and review navigation only. Every TO1–TO14 mathematical block, deletion case, rate degeneracy, original-law qualification and PG conclusion remains byte-identical; no repair.\",\n  \"raw_review_prefix\": {\n    \"bytes\": 22886,\n    \"lines\": 170,\n    \"sha256\": \"cae570b8d4f2a5245e42e3dcdcd8fdb1a9358406e03502d787b2aeb2251c368e\",\n    \"git_blob_sha\": \"bc2d1dc68eee6fbfd3ff9a1fa470c6552fa0c025\",\n    \"actual\": true,\n    \"freeze_utc\": \"2026-10-08 13:38:52 UTC\",\n    \"actual_create_utc\": \"2026-10-08 13:40:18 UTC\",\n    \"actual_single_object_readback_utc\": \"2026-10-08 13:40:31 UTC\",\n    \"root_full_readback_utc\": \"2026-10-08 13:42:52 UTC\"\n  },\n  \"root_raw_read\": {\n    \"actual_git_blob_sha\": \"397b8a4ba3694922fb030d7886c7101b53e56737\",\n    \"completed_utc\": \"2026-10-08 13:34:59 UTC\",\n    \"fresh_ranges\": [\n      [\n        1,\n        102\n      ],\n      [\n        103,\n        187\n      ]\n    ],\n    \"all_187_lines_read\": true,\n    \"scope\": \"Root complete author-side reading of TO, all 14 displayed statements. Verified the three exact parity-orthogonal reference integrals, paid actual denominator, diagonal deletion terms and zero-rate cases, fixed two-observer norm conversion, original-law averaging and PG fixed-time conclusion. Root requested complete scope and supplied PG; this is not an independent review.\"\n  },\n  \"root_review_prefix_read\": {\n    \"actual_git_blob_sha\": \"bc2d1dc68eee6fbfd3ff9a1fa470c6552fa0c025\",\n    \"completed_utc\": \"2026-10-08 13:42:52 UTC\",\n    \"fresh_ranges\": [\n      [\n        1,\n        85\n      ],\n      [\n        86,\n        170\n      ]\n    ],\n    \"all_170_lines_read\": true,\n    \"scope\": \"Root complete author-side reading of separately actual TO nonauthor review, all finite deletion cases and the limited NW/PG interfaces. No required repair; exact density identities and all mathematical scope reconstructed.\"\n  },\n  \"roles\": \"occupied_proof_review authors TO with root source/coverage input. frontier_intake independently reconstructs the entire new proof, without prefreeze derivation participation; its prior PG/EH authorship remains a separate source role.\",\n  \"source_boundary\": \"TO finite algebra is self-contained. Complete published PG supplies its explicit example; NW supplies only the expressly limited optional original-Q static averaging interface. TO adopts no GE or PN mathematical estimate, no all-order monotonicity and no general joint-observer bound.\",\n  \"publication_boundary\": \"Preparation and actual earlier raw-object readbacks only. Canonical/map actual saving, independent final binding and research publication/readback are separate later actions.\"\n}\n",
+        "bytes": 6792,
+        "lines": 92,
+        "sha256": "ca8e395e310967645bd008b72b2259ea071771ebbe162661d0127d570a3f6919",
+        "git_blob_sha": "f21e8afc555c721798b83970d43164aff03b4d5a",
+        "actual": true,
+        "actual_server_sha": "f21e8afc555c721798b83970d43164aff03b4d5a"
+      },
+      "actual_canonical_map_readback": {
+        "started_utc": "2026-10-08 13:42:52 UTC",
+        "completed_utc": "2026-10-08 13:42:53 UTC",
+        "all_equal": true,
+        "objects": [
+          {
+            "kind": "canonical",
+            "bytes": 15956,
+            "lines": 187,
+            "sha256": "48a075f745e97268b1e6f1cfb8677a47e1454c39419e821a25645257670b0b7e",
+            "git_blob_sha": "74b5214e97726a03648b9afa47e15d59f4473662"
+          },
+          {
+            "kind": "binding",
+            "bytes": 6792,
+            "lines": 92,
+            "sha256": "ca8e395e310967645bd008b72b2259ea071771ebbe162661d0127d570a3f6919",
+            "git_blob_sha": "f21e8afc555c721798b83970d43164aff03b4d5a"
+          }
+        ],
+        "canonical_full_text_equal": true,
+        "map_full_text_equal": true,
+        "root_forward_inverse_and_all_math_checked": true
+      },
+      "root_raw_or_author_read": {
+        "actual_git_blob_sha": "397b8a4ba3694922fb030d7886c7101b53e56737",
+        "completed_utc": "2026-10-08 13:34:59 UTC",
+        "fresh_ranges": [
+          [
+            1,
+            102
+          ],
+          [
+            103,
+            187
+          ]
+        ],
+        "all_187_lines_read": true,
+        "scope": "Root complete author-side reading of TO, all 14 displayed statements. Verified the three exact parity-orthogonal reference integrals, paid actual denominator, diagonal deletion terms and zero-rate cases, fixed two-observer norm conversion, original-law averaging and PG fixed-time conclusion. Root requested complete scope and supplied PG; this is not an independent review."
+      }
+    }
+  },
+  "independent_reviews": {
+    "PN": {
+      "path": "work/review-pure-noise-erasure-and-exterior-likelihood.md",
+      "final_actual_object": {
+        "bytes": 26263,
+        "lines": 153,
+        "sha256": "d7c13ccf58f300dc0a0579d1bbabeb1c008058e84dbe5cb281050327db9c590a",
+        "git_blob_sha": "a0903adada3b192b63840979c8a463c6f100e6c1",
+        "actual": true,
+        "freeze_utc": "2026-10-08 13:36:11 UTC",
+        "actual_create_utc": "2026-10-08 13:37:20–13:37:21 UTC",
+        "actual_single_object_readback_utc": "2026-10-08 13:37:31 UTC"
+      },
+      "complete_separately_actual_raw_review_prefix": {
+        "text": "# Complete non-author review of PN: pure-noise erasure and exterior likelihood\n\nReview date: 2026-10-08 UTC. Unit Ising 3.3.2. Reviewer: branch_energy_audit. **PASS, with no necessary mathematical, normalization or scope correction.** I independently read the complete actual frozen PN manuscript, all 163 lines, and reconstructed PN1--PN12 and every accompanying finite-model, source-law and GE-application qualification.\n\nThe reviewed author object is **2630df5fc961cb8bee20b8afe6f3ca0147503aa2**, *Pure-noise erasure and the actual exterior output likelihood*, **15,819 UTF-8 bytes /163 literal LF**, SHA-256 **89ed89fb3fd45ba7d87246200dd0ae598672108b85e63b5cd5ddb4fabd2491c9**. The actual full string was fetched and its byte, LF, SHA-256 and Git identities recomputed. This is the corrected complete digest supplied by the author; an earlier manually shortened digest in a task message is not used. The manuscript has 12 complete display blocks, tagged PN1 through PN12.\n\nThe authors are occupied_proof_review and this unit's coordinating investigator root, with the conditional-factor/Jensen suggestion and the author's subsequent deductions disclosed in the opening. I did not contribute to PN before its freeze. My earlier EH review, JI authorship, and immediately preceding GE review are retained input roles, not new independent certifications of my own work. The GE author's earlier ED review and authorship of both GE and PN remain separate; neither is treated as PN's independent review. No numerical experiment, toy-model scan, current-count cutoff or new external-literature result supplies this verdict.\n\n## 1. Actual sources and precise fresh/retained reading scope\n\nThe complete NW main and review, and the complete GE raw and canonical, were freshly read in my immediately preceding GE audit and final binding. That work is retained here, not described as another fresh full reading of each source. The exact NW paths at 25df46635032d00e6cc751fdb62e60e063d8937d were then fetched and matched to their entire strings and returned server Git identities. Their prefix is research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/.\n\n| Input | Actual identity | Scope retained or newly reopened for PN |\n| --- | --- | --- |\n| NW work/native-witness-response.md | 97a40fe3eafd90e7bdf95ca4692b9f19eacfc132; 21437 B /388 LF; SHA-256 70db3638d6a06e1d295a67361f0f2c91f6188d0be76ea154b1253d7961681ee3 | Complete reading and reconstruction retained from the immediately preceding GE audit; the likelihood and filtering interfaces NW5, NW11--13 are used here |\n| NW work/native-witness-review.md | ae47ff5ea0ce2ed752f1e1f478031f26c3db62ed; 13614 B /273 LF; SHA-256 a710f792e4d997e56893ede0f670362042dc50cf35a128d68046ca42c1010b47 | Complete reading retained from GE, including the genuine pure-noise alternative, likelihood direction and finite integrability |\n| EH canonical, own work/true-likelihood-escort-covariance-bridge.md | fcadb26f846610e5e80834f49844d4d065aa0119; 22226 B /235 LF; SHA-256 852536c99a5553436a3adb48a046d96752bf670e28d82b39692aeb239f5b2d2e | Complete reading retained from my earlier non-author EH review; LF1--130 freshly reopened in PN, including the exact escort, DSS entrywise comparison, Brascamp--Lieb statement and likelihood derivative |\n| GE frozen author text used in PN's source record | 46c0a71d7046cb68bde5fc5b50e44ad913942777; 20770 B /241 LF; SHA-256 c96fa791045226f5822271eca18db8b49a2df18231d901a2bb9884d8ef7a2396 | Complete immediately preceding non-author review retained; PN's historical source identity is accurate |\n| GE final canonical, own work/static-exponential-covariance-deletion-tails.md | b46d023fd437fdfb7aa6296ef3307d62131252c1; 21545 B /241 LF; SHA-256 2fe9e24b93d681657cb3edd9ac7948951f224e97cd9e1817dfefb68430089f95 | Complete immediately preceding final reread and reversible binding retained; all GE1--GE20 mathematical text was unchanged |\n| GE final review | d2fef7cee9b4be6624a485d0e4cd175a651ff733; 29384 B /174 LF; SHA-256 3fe8b852d28490c8b028721f14ba993dd52b880bea34c4b822335ebb2b976c5d | My complete separate non-author review and actual full readback, retained as role/source history rather than a new review vote |\n\nThe finite arbitrary-field DSS covariance comparison and the Brascamp--Lieb variance theorem retain the primary reading boundaries already disclosed in EH. I did not newly browse either original paper for PN or claim a new full proof audit of DSS. The scalar-curvature Poincare argument in EH is also self-contained and applies directly to PN's stronger curvature. No selected-scale construction, critical current localization or NW ancestor is newly re-proved here. PN1--PN12 themselves are finite statements; only the two specifically qualified GE consequences use the original Gaussian/SQ tail theorem.\n\nThe source citations describe earlier publication identities, but this review does not add a new path-publication verification beyond the actual immutable source and retained path checks just stated. The author-freeze and subsequent storage histories are not merged, and no future PN canonical is assumed to exist.\n\n## 2. PN1--3: the two actual output laws and the correct conditional prior\n\nFix deterministic H,C,I,q as in the text. J=I intersect C and O=I\\C are disjoint observed coordinate sets. The original spin sample is from the full zero-field model H. The alternative spin sample is from the genuine induced free graph A=H\\C with the original surviving couplings. Deleted coordinates have zero signal and independent standard Gaussian noise; they are not replaced by independent fair-spin signals.\n\nIt follows directly that the alternative joint density is phi_J(z)p_{A,O,t}(y). Its outside density generally differs from p_{H,O,t}, the outside marginal of the full-H experiment. The two definitions of Xi in PN2 use the correct reverse-chi-square direction: alternative relative to original. The same rates are used on surviving coordinates, and all normalizers are those of the indicated actual finite priors.\n\nEvery finite spin mixture has strictly positive Gaussian-output density. For fixed finite t and bounded finite signal support, a positive original mixture atom gives a Gaussian times an exponential-linear lower bound on the original density. The alternative mixture has the corresponding upper bound. Thus the density-ratio moments used in PN are integrable. The bounds need not be uniform in graph size for the finite identities. Empty-dimensional densities equal one and introduce no exceptional normalization.\n\nConditioning only on original Y_O=y changes the distribution of the inside spin vector but does not affect its independent noise Z_J. More explicitly the joint prior/noise law factors as original spins times independent Z_J times independent Z_O; conditioning on a function of spins and Z_O leaves Z_J independent and standard. The conditional law pi_{t,y} is therefore the actual full-H posterior projected to xi_J. It is not the zero-field induced A law, an independent-coordinate product, or a recentered prior.\n\nEvery vector in this conditional support has squared norm r=sum_{i in J}q_i, independently of its spin signs. Hence the conditional mean m satisfies |m|^2<=E|xi_J|^2=r. Expanding phi_J(z-sqrt(t)xi_J) gives exactly\np_t(z|y)=phi_J(z)exp(-tr/2) E_{pi_{t,y}}exp(sqrt(t)xi_J dot z).\nThis proves PN3 for every y with the actual posterior; the finite strictly positive density makes its explicit version well defined. No symmetry after outside observation has been assumed.\n\n## 3. PN4: arbitrary fixed-norm priors and the noncentered factor\n\nFor any probability on a fixed-radius signal set, convexity gives E exp(sqrt(t)xi dot z)>=exp(sqrt(t)m dot z). Taking the reciprocal in the conditional output formula has the required inequality direction. Thus the pure-noise second moment is at most\nexp(tr/2) int phi_J(z)exp(-sqrt(t)m dot z)dz\n=exp[t(r+|m|^2)/2]<=exp(tr).\nThe Gaussian integral contributes exp(t|m|^2/2), not its reciprocal. This proves PN4 without ferromagnetism, conditional FKG, coordinate independence or a zero conditional mean.\n\nWhen the prior is centered the bound reduces to exp(tr/2). That is a valid scalar improvement, but it is not yet PN11's covariance-square estimate. In a biased conditional prior |m| can approach sqrt(r); dropping its contribution would be invalid. Zero rates or r=0 give a deterministic zero signal and the exact value one, in agreement with the inequality.\n\nCauchy--Schwarz separately gives int phi_J^2/p_pi>=1, since both densities integrate to one. This lower bound and PN4 both apply to the actual noncentered conditional prior in PN3.\n\n## 4. PN5--7: exact outside escort and unchanged current averaging\n\nFactor the original density as p_t(z,y)=p_{H,O,t}(y)p_t(z|y), insert the exact alternative density from PN2, and use Tonelli. The inner z integral is precisely J_C(t,y). This gives\nXi_C=int [p_{A,O,t}^2/p_{H,O,t}](y) J_C(t,y)dy\n=Xi_{C,O} E_{nu_{C,O,t}}J_C(t,Y_O),\nwith the normalized output escort written in PN5. Its normalizer is Xi_{C,O}, which is finite and at least one. It is neither the original outside-output probability nor a spin law on A.\n\nApplying 1<=J_C<=exp(tr) inside this positive integral proves both sides of PN6 and the damped upper bound exp(-tr)Xi_C<=Xi_{C,O}. This is not an equality between the two outside priors. If J is empty the conditional factor is one and Xi_C=Xi_{C,O}; if O is empty the outside escort is the unit probability on the empty coordinate space and Xi_{C,O}=1. If J contains only zero-rate coordinates, the same exact cancellation holds despite its nonempty index set.\n\nOnly after this deterministic-set argument is a current geometry introduced. In the finite original Q_f experiment, C is sampled independently of a fresh original spin/noise sample. Its endpoint mixture and V_f normalizer remain unchanged. For each C, r=q(C), so multiplication by any nonnegative deterministic weight a(C) and summation over the original finite component law gives PN7. No new posterior geometry, joining conditioning or collision denominator occurs. Physical repeated endpoint labels simply contribute their original C probabilities and do not modify the deterministic inequality.\n\nA weight that records the conditional probability of meeting a separately sampled independent native record is allowed because it is still an ordinary nonnegative function of C after averaging that independent record. It does not identify native and augmented components. PN7 leaves the actual outside likelihood on the right unpaid; it does not replace it by one or by a static covariance moment.\n\n## 5. PN8--10: the favorable all-erased escort and finite functional inequality\n\nIf I subset C, every observed alternative signal is zero, regardless of the unobserved induced graph A. The entire alternative output is phi_I. In standardized coordinates y the original density is\np_t(y)=phi_I(y)exp(-t q_tot/2)M_H(sqrt(tQ)y).\nThus the normalized square-likelihood escort is proportional to phi_I(y)/M_H(sqrt(tQ)y). Its potential, up to an additive constant, is |y|^2/2+log M_H(sqrt(tQ)y).\n\nTwo y derivatives of log M_H give tS_h, where S_h is the weighted posterior covariance. As a covariance matrix S_h is positive semidefinite, so the escort potential has Hessian I+tS_h>=I. This has the favorable sign and is valid for every finite t>=0; it does not use EH's general-comparison small-time curvature condition. No Loewner comparison of two different posterior covariance matrices is involved.\n\nThe full zero-field prior has global spin-flip symmetry. Therefore M_H(-h)=M_H(h), the escort is even, and mu_h=E_h xi is odd in y. Consequently u=-mu_h has zero escort mean coordinate by coordinate. Differentiating in the STANDARDIZED coordinate gives partial_{y_j}u_i=-sqrt(t)(S_h)_{ij}. Missing that sqrt(t), or treating y as the unstandardized filtering observation, would change the bound.\n\nThe retained finite Brascamp--Lieb/Poincare inequality with curvature one gives\nE_nu|u|^2=sum_i Var_nu u_i<=sum_i E_nu|grad u_i|^2=t E_nu||S_h||_HS^2.\nFor a finite ferromagnet at arbitrary real field, FKG gives nonnegative spin covariances and DSS bounds them entrywise by the zero-field covariance. The nonnegative rate factors preserve this comparison, hence summing squared entries gives ||S_h||_HS^2<=||S_0||_HS^2. This proves PN10 exactly.\n\nAll functional-inequality hypotheses are satisfied in the fixed finite model: the potential is smooth, Hessian is bounded and at least I, and the escort has Gaussian tails. Posterior means are bounded, with bounded needed derivatives. For example zero-field centering gives M_H(h)>=1 by Jensen, which already dominates the unnormalized escort by the Gaussian. Smooth cutoff approximation or the finite uniformly convex diffusion proof in EH justifies the variance inequality with no dimension-dependent constant. At t=0 the posterior mean is zero and PN10 remains valid.\n\n## 6. PN11: true likelihood derivative, coordinate compatibility and all finite times\n\nThe actual time-consistent observation is O_t=t xi+B_t. Its standardized one-time output O_t/sqrt(t) has the density used in PN8. The deterministic coordinate change has the same Jacobian for both priors and therefore leaves the likelihood second moment unchanged. The retained innovation identity for the alternative-to-original likelihood is dD=D u dot dW. Here the alternative mean is zero, so u is exactly -mu_h. It follows that Xi'(t)=E_{p_t}[D^2|u|^2], and division by Xi gives E_{nu_t}|u|^2 with the same standardized escort. The derivative is not computed by holding the standardized density coordinates incorrectly fixed inside a martingale formula.\n\nThere is also a direct finite-density check of the same identity. For t>0 write Xi(t)=exp(tq_tot/2) int phi(y)/M_H(sqrt(tQ)y)dy. Differentiation gives\n(d/dt)log Xi=q_tot/2-(2sqrt(t))^{-1}E_nu[y dot mu_h].\nThe escort logarithmic gradient is -y-sqrt(t)mu_h. Integration by parts against the bounded smooth mu_h yields\nE_nu[y dot mu_h]=sqrt(t)E_nu[Tr S_h-|mu_h|^2].\nBecause |xi|^2=q_tot is fixed, Tr S_h=q_tot-|mu_h|^2. Substitution gives (d/dt)log Xi=E_nu|mu_h|^2, exactly the filtering formula. The boundary terms vanish by the finite Gaussian tails and bounded derivatives. This check is a reviewer reconstruction of the same finite identity, not an additional PN author input.\n\nCombining that derivative with PN10 gives (log Xi)'<=t||S_0||_HS^2. The finite mixtures are continuous at zero with Xi(0)=1. Integration proves Xi(t)<=exp(t^2||S_0||_HS^2/2) for every finite t>=0. The lower bound Xi>=1 is Cauchy--Schwarz. Since all observed comparison coordinates are zero when I subset C, the actual deletion matrix on I is S_0 itself, so Gamma_C(0)=||S_0||_HS^2. This is precisely PN11, including its factor one-half and its identification with the static deletion quantity.\n\nThere is no critical, small-rate, fixed-degree or source-law assumption in this finite all-erased theorem. Its all-t validity comes from the favorable pure-noise escort, not an unjustified extension of EH's general deleted-graph curvature. The zero-field centering is essential to the Poincare step as used. After conditioning on a nonzero outside output, the mean term need not vanish; PN correctly uses PN4 there rather than reusing PN10.\n\n## 7. The coupling-component extension and degenerate cases\n\nIf C is a union of components of the ORIGINAL positive-coupling graph, all couplings from C to A are zero. The original finite zero-field spin law then factors into its C and A laws. The original output density is the product of its J-output density from C and its O-output density from A, while the alternative replaces only the first factor by phi_J. The outside factors cancel exactly in the likelihood second moment.\n\nThe original weighted covariance is block diagonal between J and O, the induced outside block is unchanged, and the deleted comparison block on J is zero. Hence Gamma_C(0) is exactly the Hilbert--Schmidt square of the J covariance block. Apply the all-erased argument to that independent block to obtain the extension stated after PN11. This proof needs absence of interaction across the cut, not absence of occupied current edges in one realization.\n\nAn original current component can be separated from its complement even though many original couplings cross the cut. Such a current event does not factor the original spin model. The manuscript explicitly distinguishes it from the coupling-graph condition and does not apply this extension to general Q_f components. Empty I, zero rates, C empty, disconnected graphs and zero couplings agree with the unit-density and zero-block conventions. Repeated physical current marks are irrelevant to this deterministic-set factorization and remain correctly represented when the final result is averaged.\n\n## 8. PN12: exact Gaussian reference, noncommuting matrices and direction\n\nThis section changes the comparison explicitly to two centered Gaussian laws. S and T are their zero-field weighted covariance matrices, each positive semidefinite and bounded above by I in operator order under the section's norm assumption. Their difference need not have a sign. Set A=I+tS, A_C=I+tT and D=A^{-1/2}(A_C-A)A^{-1/2}. Since -I<=T-S<=I and ||A^{-1/2}||<=1,\n||D||_op<=t and ||D||_HS^2<=t^2||T-S||_HS^2=t^2Gamma.\nThis argument does not assume that S,T commute or that B=S-T is positive semidefinite.\n\nWhitening by A converts the original Gaussian to N(0,I) and the alternative to N(0,I+D). For 0<=t<1, every eigenvalue d of D lies strictly between -1 and one, so both I+D and I-D are positive definite. In particular the density-square Gaussian integral is finite, equivalently A_C<2A. Diagonalizing this single symmetric D, the one-dimensional contribution to int p_{I+D}^2/p_I is (1-d^2)^{-1/2}. Multiplying gives det(I-D^2)^{-1/2}. This is the deleted alternative relative to the original Gaussian, as in PN12.\n\nThe determinant may be written det[(I+D)(I-D)] because those two polynomials in D commute; no commutation of the original S,T is used. Applying -log(1-x)<=x/(1-t^2) to each eigenvalue square x=d^2<=t^2 gives\nlog(1+chi-square)<=||D||_HS^2/[2(1-t^2)]<=t^2Gamma/[2(1-t^2)].\nThe factor one-half, the t^2 coefficient and the denominator are correct. At t=0 both distributions coincide. The stated t<1 range is sufficient; no assertion at its endpoint is needed.\n\nThis exact reference calculation is separate from PN2's finite Ising Gaussian mixtures. It supplies no comparison between the two types of output law.\n\n## 9. The two GE consequences and their event/limit restrictions\n\nFor the original bulk-Gaussian finite Q family of GE, ||S||<=1 by its Schur bound, and the induced T satisfies ||T||<=||S|| through entrywise GKS and the absolute-value Rayleigh argument. Thus the finite Gaussian-reference assumptions are met. Let c be the uniform static exponential range supplied by GE. For any fixed t with 0<=t<1 and theta=t^2/[2(1-t^2)]<c,\nchi-square_reference(C)<=exp(theta Gamma_C(0))-1.\nAveraging under the ORIGINAL Q and applying GE proves the claimed vanishing on a same-SQ vanishing-deficit branch. The order is inherited unchanged: sufficiently large true finite outer boxes at each fixed R, their limsup with finite observers, and only then R along the prescribed list. No new infinite-current-law construction or all-real-scale upgrade is implicit.\n\nFor the actual output, PN11 instead gives on E={I subset C}\n0<=(Xi_C(t)-1)1_E<=(exp(t^2Gamma_C(0)/2)-1)1_E\n<=exp(t^2Gamma_C(0)/2)-1.\nGE therefore controls that unconditioned original-Q event-restricted average whenever fixed t has t^2/2<c. There is no division by Q(E), so this does not bound an event-conditioned expectation uniformly when the event is rare. It also does not control the omitted complement E^c or replace the indicator by one.\n\nThe two consequences use GE's fully specified source/rate family and inherited scale assumptions. They do not establish a vanishing-deficit branch, estimate outside-likelihood tails, or claim that a current-component cut is an interaction-graph cut. PN1--PN12 remain finite theorems independent of criticality and GE; only these clearly separated averaging consequences require GE.\n\n## 10. Remaining gate, source roles and final decision\n\nThe exact decomposition leaves Xi_{C,O}, the likelihood square between the induced and original OUTSIDE marginals after their actual Gaussian channels, as the general unpaid comparison. Its denominator is the outside marginal of the full original spin model. The full-H conditional inside prior and the induced outside prior are different objects, and every argument above preserves that distinction.\n\nNothing in the proof promotes static Gamma exponential moments to actual likelihood moments for arbitrary C. In particular the posterior need not be centered after outside conditioning, and the favorable all-erased escort does not control the general exterior comparison. The manuscript neither proves a universal bound Xi_C<=exp(F(t)Gamma_C(0)) nor disproves such an averaged bound. A separate pointwise field obstruction does not decide the remaining averaged problem.\n\nThe authorship and prior-review boundaries are correct. GE is a distinct frozen result of the same author with its own independent review; the present proof does not retroactively change GE, ED or EH. My source checks reconstruct the PN composition at the declared finite interfaces and exact GE restrictions, without claiming a new full audit of every primary ancestor. No numerical evidence or covariance-only surrogate is used to establish the actual PN11 theorem.\n\n**Final raw-review decision: PASS for the entire exact PN candidate and all its stated finite and qualified GE consequences. No necessary mathematical, normalization, conditional-law, limit-order or provenance correction was found.** At this freeze the complete report is held only in session memory. No new blob, file path, tree, commit, ref, peer-unit file or Forum was written during this review. A later canonical and reversible map require actual complete reading and separate binding. The general exterior-output likelihood gate, uniform positive-time JD/EH budget, native lower gate and original non-Gaussian conformal-limit problem remain open.\n",
+        "bytes": 22266,
+        "lines": 137,
+        "sha256": "4b0e7ff51a8de48d31ffc6eebd0e8838cd33e3b79e506d43ad8edd60186fec9d",
+        "git_blob_sha": "8be52cf7c73a9c2f9ffb2bed9905f01b638a9b88",
+        "actual": true,
+        "freeze_utc": "2026-10-08 13:24:32 UTC",
+        "actual_create_utc": "2026-10-08 13:32:44–13:32:45 UTC",
+        "actual_single_object_readback_utc": "2026-10-08 13:32:55 UTC",
+        "root_full_readback_utc": "2026-10-08 13:33:45 UTC"
+      },
+      "root_prefix_read": {
+        "actual_git_blob_sha": "8be52cf7c73a9c2f9ffb2bed9905f01b638a9b88",
+        "completed_utc": "2026-10-08 13:33:45 UTC",
+        "fresh_ranges": [
+          [
+            1,
+            75
+          ],
+          [
+            76,
+            137
+          ]
+        ],
+        "all_137_lines_read": true,
+        "scope": "Root complete author-side reading of the separately actual full PN nonauthor review. Checked original conditional-prior and escort law, all-erased curvature and direct-density derivative, Gaussian-reference direction and both GE averaging restrictions. No repair requested."
+      },
+      "root_final_read": {
+        "actual_git_blob_sha": "a0903adada3b192b63840979c8a463c6f100e6c1",
+        "completed_utc": "2026-10-08 13:39:38 UTC",
+        "fresh_ranges": [
+          [
+            138,
+            153
+          ]
+        ],
+        "prior_complete_prefix": {
+          "actual_git_blob_sha": "8be52cf7c73a9c2f9ffb2bed9905f01b638a9b88",
+          "completed_utc": "2026-10-08 13:33:45 UTC",
+          "fresh_ranges": [
+            [
+              1,
+              75
+            ],
+            [
+              76,
+              137
+            ]
+          ],
+          "all_137_lines_read": true,
+          "scope": "Root complete author-side reading of the separately actual full PN nonauthor review. Checked original conditional-prior and escort law, all-erased curvature and direct-density derivative, Gaussian-reference direction and both GE averaging restrictions. No repair requested."
+        },
+        "entire_review_covered": true,
+        "scope": "Root has read the entire unchanged 137-LF raw-review prefix and all 16 appended final-binding lines. All actual identities, exact changes, 12 preserved displays and unchanged mathematical/scope conclusion match."
+      },
+      "roles": {
+        "authors": [
+          "occupied_proof_review",
+          "root"
+        ],
+        "author_contributions": "Author reconstructed the conditional factorization and derived the all-erased escort theorem and Gaussian-reference calculation. Root selected the continuation and suggested inside/outside factorization and fixed-norm Jensen.",
+        "reviewer": "branch_energy_audit",
+        "prefreeze_derivation_participation": false,
+        "antecedent_roles": "Reviewer authored JI and reviewed EH/GE. Those are disclosed retained source roles, not additional independent votes."
+      }
+    },
+    "TO": {
+      "path": "work/review-two-coordinate-actual-output-deletion-bound.md",
+      "final_actual_object": {
+        "bytes": 27401,
+        "lines": 195,
+        "sha256": "b8256f01a166b1bde8cf8b4de89ab22881d709c372f638e1cdc3d83c6cf9535e",
+        "git_blob_sha": "2931ac3a5bc8ffc5c77cf2c7686ae4b13d779da7",
+        "actual": true,
+        "freeze_utc": "2026-10-08 13:44:24 UTC",
+        "actual_create_utc": "2026-10-08 13:45:36 UTC",
+        "actual_single_object_readback_utc": "2026-10-08 13:45:52 UTC"
+      },
+      "complete_separately_actual_raw_review_prefix": {
+        "text": "# Complete nonauthor review of the two-coordinate actual-output deletion bound\n\nReviewer: frontier_intake, Ising 3.3.2. Author of TO: this unit's occupied-proof investigator, with the coordinating investigator's stated author-side source/coverage role. I received the complete frozen manuscript only after its actual immutable-object storage. I did not propose, derive, precheck, or supply a mathematical step of TO before that freeze. I am an author of the earlier PG and EH inputs; that retained role is disclosed here and is not counted as a new independent review of those inputs. This is a complete nonauthor reconstruction of the new TO argument.\n\n**PASS for the actual raw author object 397b8a4ba3694922fb030d7886c7101b53e56737, all TO1--TO14, and its explicit finite and optional outer-first scopes. No necessary mathematical or scope correction was identified.** The main result controls the true alternative-versus-original output chi-square for at most two observed coordinates. It does not control a growing joint observation by summing pairwise bounds, prove an escort field-HS comparison, or pay the unrestricted critical positive-time budget.\n\n## 1. Exact author identity, actual reading, and review scope\n\nThe reviewed title is \"A two-coordinate actual-output deletion bound\". I actually fetched the entire immutable blob from ACACIA0047/ising-model and read all lines 1--100 and 101--187. Its identity, independently recomputed from the full UTF-8 string, is:\n\n| Item | Exact value |\n| --- | --- |\n| Actual raw Git blob | 397b8a4ba3694922fb030d7886c7101b53e56737 |\n| UTF-8 bytes / literal LF | 15184 / 187 |\n| SHA-256 | 41ab9e4a8d1f247e8262533727dfb615385e271876673696e5b7cc5fa52321e3 |\n| Display blocks / numbered tags | 14 / consecutive TO1--TO14 |\n| Reported author freeze | 2026-10-08 13:25:56 UTC |\n| Reported actual create / full readback | 2026-10-08 13:32:50 / 13:33:03 UTC |\n\nThe author freeze and storage times in the last two rows are the supplied provenance, not tool operations performed by me. My full mathematical reading and first whole-string identity check had completed by the observed clock 2026-10-08 13:34:23 UTC; my repeated full-string raw and NW identity checks completed at 13:35:18 UTC. I did not treat the author's prior self-check or a bare PASS label as evidence for the new inequalities.\n\nThe text still records its earlier memory-only author-freeze status at the end. That historical sentence is not an assertion that the actual fetched object was never subsequently stored. No canonical text or reversible canonical map has been supplied or reviewed at this raw-review stage. This review does not invent a canonical binding or an earlier frozen review prefix.\n\nI checked every displayed equation, all three geometric deletion counts, zero and empty cases, the normalization of both densities, the paid original denominator, operator scaling, original-current averaging, the PG application, and the optional NW limiting interface. No new numerical calculation, finite-graph enumeration, simulation, or external theorem was needed for the finite algebra.\n\n## 2. Original experiment and the direction of comparison\n\nTO1 uses the original finite free zero-field Ising law on H. Its observed set I contains at most two distinct geometric vertices, its rates are finite and nonnegative, and its Gaussian noises are independent of the original spins. The alternative uses the actual induced free graph A=H minus C. A coordinate in I intersect C has zero signal and pure standard Gaussian noise. It is not replaced by a fair-spin channel. Coordinates outside the observed set are not silently added.\n\nThe alternative and original each integrate to one. They are finite mixtures of strictly positive Gaussian densities. Expanding the square in TO2 therefore gives\n\\[\n \\int (p_A^0-p_H)^2/p_H\n =\\int (p_A^0)^2/p_H-2\\int p_A^0+\\int p_H\n =\\Xi_C(t)-1.\n\\]\nThe orientation is alternative relative to original. In particular the denominator stays p_H throughout the definition; it is not an integral relative to the reference Gaussian or a comparison of Gaussian covariance surrogates. The subsequent upper bounds establish finiteness. Nonnegativity follows from the square or from Cauchy--Schwarz and normalization.\n\nAll zero-field one-spin marginals on H and on every actual induced free graph are fair by global spin-flip symmetry. For two distinct spins their joint probabilities are exactly (1+g)/4 on the two equal-sign states and (1-g)/4 on the two opposite-sign states. This uses no conditional independence between Ising spins. Arbitrary unobserved interactions and arbitrary unobserved vertex deletion affect the marginal through the actual correlation g or g_A.\n\nThe matrix S in TO3 is positive semidefinite because it is the covariance of the weighted observed spin vector. The smaller covariance T is extended by zero on deleted observed coordinates, so its diagonal there is zero. The matrix S-T need not be positive semidefinite; the proof only uses the squared Hilbert--Schmidt norm of this real symmetric matrix. Thus Tr(S-T)^2 equals the sum of squares of all entries, including both ordered off-diagonals.\n\n## 3. Reference functions and the exact elementary integrals\n\nFor x=tq, the density P_q is the equal mixture of Gaussian shifts by plus or minus sqrt(x). The function O_q is half their difference. Both carry the factor exp(-x/2) relative to the standard Gaussian density. P_q integrates to one, O_q to zero, and at q=0 they reduce to phi and zero.\n\nI recomputed all TO5 inner products. If Z is standard normal, its moment-generating formula gives\n\\[\n e^{-x}E\\cosh^2(\\sqrt{x}Z)=\\cosh x,\\qquad\n e^{-x}E\\sinh^2(\\sqrt{x}Z)=\\sinh x.\n\\]\nFor example the first equals e^{-x}(e^{2x}+1)/2 and the second equals e^{-x}(e^{2x}-1)/2. The mixed product vanishes by odd parity. The remaining three equalities follow from the integrals of P_q, O_q, and phi. Consequently the reference norm of phi-P_q is cosh(x)-1, not cosh(x) and not a term of order x.\n\nProducts of these reference inner products over the two output coordinates are legitimate because the reference Gaussian measure is a product. This does not require the original observed spins to be independent. The exact two-spin marginal gives p_H=P_1P_2+gO_1O_2, which is TO6 with its original signal norm factor exp(-tQ/2).\n\nThe bracket in TO6 is\n\\[\n \\tfrac12(1+g)\\cosh(u+v)+\\tfrac12(1-g)\\cosh(u-v).\n\\]\nThe two coefficients are nonnegative and sum to one because absolute g is at most one. Each cosh is at least one. Hence p_H is at least exp(-tQ/2)phi_12, pointwise in every output. This also follows from centered-prior Jensen, but the displayed two-spin calculation is sufficient. It remains valid at zero rates and at t=0.\n\nDividing by that lower bound proves TO7 with the factor exp(tQ/2) retained. The argument is a paid upper bound on the true output integral, not a silent substitution of its denominator. No posterior covariance estimate, signed-field monotonicity, or covariance-difference order is used.\n\n## 4. Every geometric deletion count and its normalization\n\nIf neither observed vertex is deleted, the alternative density is P_1P_2+g_AO_1O_2. The difference of the two normalized densities is (g_A-g)O_1O_2. Its reference square is exactly (g-g_A)^2 sinh(x)sinh(y). Both covariance diagonals remain q_1 and q_2, so the zero-field loss is 2q_1q_2(g-g_A)^2. This proves TO8, including deletion of any number of other, unobserved vertices.\n\nThe induced-graph ferromagnetic comparison 0<=g_A<=g is consistent with this case, but the displayed squared-density identity does not need to remove a sign by that comparison. In particular no lost normalizer from integrating unobserved spins is omitted: g_A describes the normalized marginal of the actual smaller graph.\n\nIf coordinate 1 is deleted and coordinate 2 survives, its alternative marginal is phi_1 P_2. The remaining spin is fair even when the surviving graph contains many other spins. The density difference is (phi_1-P_1)P_2-gO_1O_2. The cross inner product is zero by the even/odd parity in coordinate 1. Thus its reference square is\n\\[\n (\\cosh x-1)\\cosh y+g^2\\sinh x\\sinh y.\n\\]\nThe covariance difference has the deleted diagonal q_1, the unchanged second diagonal zero, and the two off-diagonals sqrt(q_1q_2)g. Squaring gives q_1^2+2q_1q_2g^2, exactly TO9. Exchanging the two coordinate names covers deletion of coordinate 2 alone.\n\nIf both coordinates are deleted, the alternative is phi_12. The even-even difference phi_12-P_1P_2 is orthogonal to O_1O_2. Its reference norm is cosh x cosh y-1, since the cross inner product with phi_12 is one. Adding the odd-odd norm gives TO10. The smaller covariance is zero on both coordinates, so both diagonal squares q_1^2 and q_2^2 remain in Gamma, as do the two correlation terms.\n\nThese cases concern the set I intersect C, not the cardinality of the whole removed graph. Deleted observations really have zero signal. Replacing them by independent fair-spin signals would eliminate the displayed diagonal contributions and would produce a different output law. The author's formulas do not make that substitution.\n\n## 5. The constants in TO11 and TO12\n\nFor s>=0, sinh(s)<=s exp(s), cosh(s)<=exp(s), and cosh(s)-1<=s^2 exp(s)/2. The last bound follows from its integral remainder using cosh(r)<=exp(s) for 0<=r<=s. All of these are valid at s=0 without a division.\n\nIn TO8 the product bound gives\n\\[\n (g-g_A)^2\\sinh x\\sinh y\n \\le t^2q_1q_2(g-g_A)^2e^{tQ}\n =\\tfrac12 t^2 e^{tQ}\\Gamma_C(0).\n\\]\nIn TO9 its first term is at most x^2 exp(x+y)/2, and its second is at most g^2xy exp(x+y). These are precisely the diagonal and the two-off-diagonal contributions to the same right side.\n\nFor TO10, write cosh x cosh y-1=(cosh x-1)cosh y+(cosh y-1). Its two terms are bounded respectively by x^2 exp(x+y)/2 and y^2 exp(x+y)/2. The remaining correlation term has the previous bound. Thus the coefficient one-half in the reference estimate holds for all three deletion patterns. Multiplication by the denominator cost exp(tQ/2) gives the exact claimed coefficient (t^2/2) exp(3tQ/2) in TO11.\n\nSince S is positive semidefinite and its i-th diagonal is q_i, q_i<=Lambda. There are at most two observed coordinates, so Q<=2Lambda. Under Lambda<=1, exp(3tQ/2)<=exp(3t), giving TO12. This is a bound uniform in the number of unobserved vertices, the finite couplings, and the deletion geometry; it is not dimension-free in the number of observed vertices.\n\nThere is no small-time restriction in this finite bound: every fixed t>=0 is allowed. Its constant grows with t. It is not claimed optimal. It does not require the EH condition 2tLambda<1 or any external Poincare estimate. The bound and its proof remain correct for all finite q_i satisfying the stated normalization.\n\n## 6. Degenerate cases, zero loss, and repeated physical sources\n\nThe two-coordinate formulas have no division by either rate or by the correlation. They already include q_1=0, q_2=0, zero correlations, disconnected graphs, and isolated spins. If a zero-rate observed coordinate is deleted, its pure-noise law has not changed; its diagonal and off-diagonal loss terms vanish as they should.\n\nFor one observed vertex that survives, both normalized marginal channels are the same fair-spin channel, even if unobserved vertices were removed. Hence Xi=1 and Gamma=0. If that vertex is deleted, its reference square is cosh(tq)-1 and Gamma=q^2; the same paid denominator argument gives the stated one-coordinate bound. An empty I is the one-point output space, so both densities integrate to one and Xi=1. At t=0 both channels are pure noise and every right side vanishes.\n\nIf Gamma=0 in any displayed case, its exact reference square is also zero. Thus the true output laws coincide; there is no hidden requirement to divide by Gamma. The graph can be empty after deletion without an undefined partition function or observation.\n\nThe observed set consists of distinct geometric vertices; a duplicate observation with an independent noise would be a different channel and is not silently covered by calling it the same set. In contrast, the physical endpoint pair in the optional current mixture is explicitly allowed to repeat. That repetition does not affect the deterministic-in-C proof: the complete marked component contains its root, including an isolated one, and its mixture weight remains the original nonnegative weight.\n\n## 7. Original-current averages and the optional critical interface\n\nTO13 first conditions on a deterministic C and only then averages under the actual ordered source-pair-plus-vacuum law. The endpoint density is f_af_bG_H(a,b)/V_f with V_f=E_H X_f^2; this denominator is positive for a nonzero nonnegative source on a finite zero-field ferromagnet. Conditional currents have the original boundaries and their own original normalizers. The separate spin/noise sample for Xi is independent of the geometry.\n\nThe deterministic inequality requires no special connectivity event and no extra assumption on the distribution of C. Its integration therefore gives TO13 with the same original law. Multiplying both nonnegative sides by a nonnegative measurable a(C) and integrating is also legitimate, with extended expectations if needed. This is not permission to change that law into a first-color native law, remove a joining probability, or condition the vacuum continuation on collision while retaining its earlier independence.\n\nFor the optional NW sentence, I freshly read the exact output-law definitions and the actual static budget and limiting paragraphs. NW uses the same direction Xi=E_original D^2 and the same pure-noise alternative on deleted observations. Its static Gamma is the squared HS norm of the zero-extended covariance difference under the original source-plus-vacuum component law. This matches TO rather than a Gaussian-reference KL.\n\nWith NW's Gaussian q_i=w_i/lambda_N, its retained bound F_i<=lambda_N gives the required operator bound by weighted Schur; taking an at-most-two-coordinate principal submatrix cannot increase the norm. In finite outer boxes the entrywise domination by the prescribed infinite covariance gives the same upper bound. Restricting Gamma to I also cannot increase its value because Gamma is the sum of nonnegative squared entries, without requiring its unsquared difference to be positive semidefinite.\n\nConsequently the optional use is legitimate in precisely NW28's order: first fix real N on the same SQ and the prescribed normalization, apply the finite TO bound, take the free-outer limsup for the original Q_{N,L} average, and only afterward vary N. One obtains the corresponding at-most-two-coordinate upper bound with NW's static mean on the right. The outer threshold can depend on N. There is no assertion here of a new infinite nonlocal component law or of an exchanged outer/scale limit.\n\nIf a fully infinite actual component interpretation is desired, its separate fixed-source localization and summable-mixture construction remain necessary. TO does not supply or silently presume an additional current-record theorem. The safe finite-approximation limsup already justifies the optional sentence. Neither that sentence nor its proof constructs a joint spin-field process.\n\nA bound for each pairwise output is not a bound for the likelihood ratio of their whole joint observation. The full likelihood does not add over pairs. In the bulk scaling, even the individual two observation rates may go to zero, so this finite-window smallness is not evidence for a macroscopic native-information floor or for a vanishing full-channel budget.\n\n## 8. The PG application is an actual average and has the claimed boundary\n\nI checked the application against the complete, actually published PG canonical. The removed vertex is z, while the observed set is {x,y}; thus I intersect C is empty. The applicable case is TO8, not the one-erased-coordinate case. Summing sigma_z multiplies the equal-spin weights relative to opposite-spin weights by two and gives the normalized effective coupling J+K, where K=(log 2)/2. The smaller graph has coupling J.\n\nHere q_x=q_y=1/2, Q=1, g=tanh(J+K), and g_A=tanh J. With s=e^{-2J},\n\\[\n g-g_A=\\frac{2s}{(1+s)(2+s)},\\qquad\n \\Gamma_J(0)=\\frac{2s^2}{(1+s)^2(2+s)^2}.\n\\]\nThese agree with PG3. The sharper TO11 coefficient is therefore (t^2/2) exp(3t/2), yielding TO14 and Xi_J(t)-1=O_t(e^{-4J}) for every fixed t. This is an integral under the actual original output denominator and compares the two actual finite Ising priors.\n\nPG separately shows that the pointwise field-HS difference at h=(J,-J) tends to 1096/50625 while its zero-field value tends to zero. The two statements are compatible. TO integrates the exact densities and pays the denominator everywhere, including the unfavorable field rectangle; it does not discard a rare event by assertion.\n\nThe author correctly does not differentiate a one-sided bound for Xi into a derivative bound. In particular TO14 does not establish an escort expectation inequality for the field-dependent Gamma, a JD drift sign, or a uniform-in-time conclusion by formal differentiation. PG's earlier bounded likelihood ratio alone also did not supply the vanishing estimate; the new exact output calculation does.\n\nThe limit J to infinity changes a finite graph coupling. It is not a critical cubic scaling limit, an example on the same SQ, or a non-Gaussian contradiction. The genuine new calibration is the vanishing two-coordinate actual output second moment in this previously obstructive pointwise family.\n\n## 9. Many-coordinate and GE/PN boundaries\n\nTO's finite proof is self-contained and does not adopt a new GE or PN theorem. GE is mentioned only in the historical source-reading description for NW, and PN only as a separate author manuscript with a stronger special-case statement not used here. I have not used either unread new manuscript as a premise of this review and do not certify their proofs through TO.\n\nThe bounded-coordinate hypothesis is substantive twice over. First, the denominator and reference integral retain factors involving Q=sum q_i. An operator norm bound only gives Q<=|I|, which is not uniform for a growing bulk observer. Second, for four observed spins a zero-field marginal can contain a fourth even moment not determined by its covariance matrix. Thus the displayed two-coordinate density representation is not a representation of a general spin marginal. The author's qualification that three spins still have only pair parameters is correct, but no three-coordinate theorem is claimed here.\n\nThere is therefore no dimension-free actual-output estimate, no new general EH/JD positive-time bound, no native chi-scale mass or ct gain floor, no Binder lower bound, and no field convergence conclusion in TO. It also supplies no averaged counterexample to those possible bounds. The explicit original-law at-most-two-coordinate statement and its stated optional NW limsup are the adopted scope.\n\n## 10. Exact input ledger and role boundaries\n\nThe following were actual texts used in this review. Full reading and identity-only operations are separated.\n\n| Input | Exact identity and path | Actual reading in this task |\n| --- | --- | --- |\n| TO raw author | ACACIA0047/ising-model blob 397b8a4ba3694922fb030d7886c7101b53e56737; 15184 B /187 LF; SHA-256 41ab9e4a8d1f247e8262533727dfb615385e271876673696e5b7cc5fa52321e3 | Fresh complete lines 1--100 and 101--187; every display TO1--14 and all prose. No canonical map supplied. |\n| PG published canonical | own work/pointwise-field-covariance-obstruction.md at d54f83ead008ad463246fe6610b0905291a4c153; blob 19c8ca734e6e91e2f09c073911298c6a51a9c3f3; 11309 B /129 LF; SHA-256 bd34edcc5f36b7e1bfd03eb557f35ce6c4531e0a049bf3cf5a2f51bbe2550beb | Fresh complete 1--129 in the assigned preparatory read, actual path fetch and whole-string identity verified at 2026-10-08 13:21:59 UTC; retained for this TO review. I am PG's author. |\n| NW main | research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/native-witness-response.md; blob 97a40fe3eafd90e7bdf95ca4692b9f19eacfc132; 21437 B /388 LF; SHA-256 70db3638d6a06e1d295a67361f0f2c91f6188d0be76ea154b1253d7961681ee3 | Fresh actual blob fetch and full-string identity; mathematical reading 1--120 and 167--374, with 215--225 read twice in overlapping outputs. Remaining lines were not freshly read. Source path/pin 25df46635032d00e6cc751fdb62e60e063d8937d is retained from the previously exact-bound ledger. |\n\nNW's headings were also scanned across the whole body; that is not a full mathematical reread. The fresh ranges include its original component and output conventions, the native/augmented law distinction, the static deletion HS estimate, and NW28's complete outer-first statement and qualifications. The specific optional application uses those ranges, not an assumption about NW's unproved positive-time drift.\n\nThe complete NW review, the old joint EH/PG review, all earlier source-normalizer ancestry, external switching papers, and GE/PN were not newly read for this review. Their identities reported in TO's own source ledger are not automatically this reviewer's source-reading claims. No primary-paper theorem or external analysis fact is needed beyond the elementary Gaussian integrals explicitly reconstructed above.\n\nMy old authorship of PG/EH and old intake/review work on NW conventions are disclosed prior roles. They are not additional independent votes on those old inputs. I supplied no prefreeze mathematical suggestion to the TO author; this proof review began from the already frozen actual object. Questions about later canonical wording or publication would require their own actual full-text binding.\n\n## 11. Verification outcome and storage boundary\n\nThe proof was checked symbolically by exact identities and inequalities, including all deletion cases, all rate degeneracies, all repeated physical endpoint possibilities in the optional mixture, and the direction and normalization of the true likelihood. No numerical fixture or code replay was used as evidence for the theorem.\n\n**Final raw-review verdict: PASS for TO1--TO14 in actual raw 397b8a4ba3694922fb030d7886c7101b53e56737. No necessary mathematical or scope revision is requested.** The actual two-coordinate theorem, the fixed-t PG average, and the limited original-current averaging are valid. The unrestricted bulk positive-time likelihood/current budget and the original critical non-Gaussian conformal-limit goal remain open.\n\nThis complete review is frozen as one memory string at the current stage. It does not assert a remote save of itself, path write, tree, commit, ref, Forum action, canonical review binding, or publication. Any later exact-object authorization must preserve this whole raw-review text, and any later canonical review append must state its actual reading and reversible comparison.\n",
+        "bytes": 22886,
+        "lines": 170,
+        "sha256": "cae570b8d4f2a5245e42e3dcdcd8fdb1a9358406e03502d787b2aeb2251c368e",
+        "git_blob_sha": "bc2d1dc68eee6fbfd3ff9a1fa470c6552fa0c025",
+        "actual": true,
+        "freeze_utc": "2026-10-08 13:38:52 UTC",
+        "actual_create_utc": "2026-10-08 13:40:18 UTC",
+        "actual_single_object_readback_utc": "2026-10-08 13:40:31 UTC",
+        "root_full_readback_utc": "2026-10-08 13:42:52 UTC"
+      },
+      "root_prefix_read": {
+        "actual_git_blob_sha": "bc2d1dc68eee6fbfd3ff9a1fa470c6552fa0c025",
+        "completed_utc": "2026-10-08 13:42:52 UTC",
+        "fresh_ranges": [
+          [
+            1,
+            85
+          ],
+          [
+            86,
+            170
+          ]
+        ],
+        "all_170_lines_read": true,
+        "scope": "Root complete author-side reading of separately actual TO nonauthor review, all finite deletion cases and the limited NW/PG interfaces. No required repair; exact density identities and all mathematical scope reconstructed."
+      },
+      "root_final_read": {
+        "actual_git_blob_sha": "2931ac3a5bc8ffc5c77cf2c7686ae4b13d779da7",
+        "completed_utc": "2026-10-08 13:47:00 UTC",
+        "fresh_ranges": [
+          [
+            171,
+            195
+          ]
+        ],
+        "prior_complete_prefix": {
+          "actual_git_blob_sha": "bc2d1dc68eee6fbfd3ff9a1fa470c6552fa0c025",
+          "completed_utc": "2026-10-08 13:42:52 UTC",
+          "fresh_ranges": [
+            [
+              1,
+              85
+            ],
+            [
+              86,
+              170
+            ]
+          ],
+          "all_170_lines_read": true,
+          "scope": "Root complete author-side reading of separately actual TO nonauthor review, all finite deletion cases and the limited NW/PG interfaces. No required repair; exact density identities and all mathematical scope reconstructed."
+        },
+        "entire_review_covered": true,
+        "scope": "Root complete author-side reading of all 25 final-binding appendix lines after the previously fully read actual 170-LF prefix. Exact identities, two paragraph replacements, 14 mathematical displays, source roles and no new mathematical scope are consistent."
+      },
+      "roles": {
+        "authors": [
+          "occupied_proof_review",
+          "root"
+        ],
+        "author_contributions": "Author derived the exact two-coordinate output calculation. Root supplied published PG and requested full deletion, zero-rate and observer-size coverage.",
+        "reviewer": "frontier_intake",
+        "prefreeze_derivation_participation": false,
+        "antecedent_roles": "Reviewer authored the prior PG/EH inputs. It freshly read published PG before TO freeze but did not propose or derive TO; old input authorship is not a new independent certification."
+      }
+    }
+  },
+  "sources": {
+    "PN_complete_source_section": {
+      "raw_git_blob": "2630df5fc961cb8bee20b8afe6f3ca0147503aa2",
+      "source_section": "Likewise PN11 and GE control the original-Q average of (Xi_C(t)-1)1_{I subset C} at fixed t with t^2/2 in GE's exponential range. This only concerns the indicated erasure event. It does not replace an average over every actual current component, and it is not an estimate of the outside likelihood in PN6.\n\n## 5. The precise remaining obstacle and source boundary\n\nFor arbitrary deterministic C, PN5 identifies the obstruction as Xi_{C,O}, a likelihood between two unequal original and induced OUTSIDE spin marginals after their actual Gaussian channels. The centered all-erased-coordinate proof controls neither this outside comparison nor its posterior covariance difference. GE controls only Gamma_C(0) under the original zero-field Q_f. No passage from that law to a new escort or posterior geometry is implicit in PN5.\n\nIn particular this note proves neither a general bound Xi_C(t)<=exp(F(t)Gamma_C(0)) for all deletions nor a counterexample to it. The rare strong-field pointwise comparison failure recorded elsewhere would not itself refute such an averaged statement. The remaining dimension-free actual-output bound is still a legitimate open target. The uniform positive-time JD/EH budget, native susceptibility-scale lower gate, positive Binder amplitude and original conformal-limit target remain OPEN.\n\nThe exact original likelihood and derivative inputs are NW5, NW11--13 in unit 3.3.5 work/native-witness-response.md, actual 97a40fe3eafd90e7bdf95ca4692b9f19eacfc132, 21,437 UTF-8 B /388 LF, SHA-256 70db3638d6a06e1d295a67361f0f2c91f6188d0be76ea154b1253d7961681ee3. Its review work/native-witness-review.md is actual ae47ff5ea0ce2ed752f1e1f478031f26c3db62ed, 13,614 B /273 LF, SHA-256 a710f792e4d997e56893ede0f670362042dc50cf35a128d68046ca42c1010b47. Both were freshly fetched by exact paths at 25df46635032d00e6cc751fdb62e60e063d8937d and completely reread immediately before this continuation for GE. Their complete reading is retained here, not relabeled as another new full reading. PN3--6 are derived directly above and do not assume a conditional current law.\n\nThe finite covariance domination and the Brascamp--Lieb variance inequality are retained from the adopted EH source work/true-likelihood-escort-covariance-bridge.md, canonical fcadb26f846610e5e80834f49844d4d065aa0119, 22,226 B /235 LF, published at d54f83ead008ad463246fe6610b0905291a4c153. The author's earlier complete reading of EH as an input to the JD/ED reviews is retained; this is not a new independent full review of EH. EH cites Ding--Song--Sun, arXiv:2107.09243v3, for arbitrary-field finite Ising covariance domination and Carlen--Cordero-Erausquin--Lieb, arXiv:1106.0709v2, for the p=2 Brascamp--Lieb inverse-Hessian variance bound. The author's previously recorded bounded primary statement-reading scope is unchanged; neither original paper was freshly reopened for this note. PN9's stronger favorable curvature is computed directly, and all uses of the variance inequality and of the actual filtering derivative are stated explicitly.\n\nThe static tail source is the separate frozen author manuscript GE, Static exponential tails for original-current covariance deletion, actual 46c0a71d7046cb68bde5fc5b50e44ad913942777, 20,770 B /241 LF, SHA-256 c96fa791045226f5822271eca18db8b49a2df18231d901a2bb9884d8ef7a2396, whose complete actual readback finished at 2026-10-08 12:59:54 UTC. Its author is also the present author; its independent review is a separate process. It is used here only for the explicit conditional consequences after PN12 and on the all-erased event. PN1--12 themselves are finite statements and do not require criticality, SQ, or GE's proof.\n\nNo numerical fixture, scan, independent-cluster assumption or covariance-only surrogate supplies PN11. No complete current component has been replaced by a coupling-graph component. The two Gaussian-reference laws in Section 4 are explicitly separate from the true output. No remote object, path, tree, commit, ref or Forum was written during this new continuation; at freeze this text is only a memory string. Any actual save and nonauthor review will be subsequent actions. No historical priority claim beyond the actual sources read is made.",
+      "root_author_read": {
+        "actual_git_blob_sha": "2630df5fc961cb8bee20b8afe6f3ca0147503aa2",
+        "completed_utc": "2026-10-08 13:18:24 UTC",
+        "fresh_ranges": [
+          [
+            1,
+            84
+          ],
+          [
+            85,
+            163
+          ]
+        ],
+        "all_163_lines_read": true,
+        "scope": "Root complete author-side reading of PN. Root proposed the conditional inside/outside factorization; Jensen, normalized exterior escort, favorable pure-noise curvature, time derivative and separate Gaussian determinant were reconstructed. No general outside-marginal likelihood control inferred."
+      },
+      "nonauthor_review_scope": "Complete separately actual 137-LF raw review plus final binding; fresh and retained NW/EH/GE scopes stated in that whole review."
+    },
+    "TO_complete_source_section": {
+      "raw_git_blob": "397b8a4ba3694922fb030d7886c7101b53e56737",
+      "source_section": "## 7. Exact sources, reading scope and status\n\nPG was freshly fetched and completely read in all 129 lines for this deduction: own work/pointwise-field-covariance-obstruction.md, actual canonical 19c8ca734e6e91e2f09c073911298c6a51a9c3f3, 11,309 UTF-8 B /129 literal LF, SHA-256 bd34edcc5f36b7e1bfd03eb557f35ce6c4531e0a049bf3cf5a2f51bbe2550beb. An exact-path fetch at its actual publication d54f83ead008ad463246fe6610b0905291a4c153 matched the entire string. PG1--PG8 and their pointwise-versus-averaged limitation were reconstructed. The earlier joint EH/PG review was not reread for this deduction; no new independent review of all that prior package is claimed.\n\nThe original-output and current-law conventions are retained from NW, unit 3.3.5 work/native-witness-response.md, actual 97a40fe3eafd90e7bdf95ca4692b9f19eacfc132, 21,437 B /388 LF, SHA-256 70db3638d6a06e1d295a67361f0f2c91f6188d0be76ea154b1253d7961681ee3, and its complete work/native-witness-review.md, actual ae47ff5ea0ce2ed752f1e1f478031f26c3db62ed, 13,614 B /273 LF, SHA-256 a710f792e4d997e56893ede0f670362042dc50cf35a128d68046ca42c1010b47. Both were just completely reread and exact-path matched at 25df46635032d00e6cc751fdb62e60e063d8937d for GE. That complete retained reading is not described as a further fresh ancestor audit. NW's SQ input is used only for the optional, expressly limited sentence after TO13; TO1--14 are finite algebra independent of criticality.\n\nThe immediately preceding separate author manuscript PN, Pure-noise erasure and the actual exterior output likelihood, is actual 2630df5fc961cb8bee20b8afe6f3ca0147503aa2, 15,819 B /163 LF, SHA-256 89ed89fb3fd45ba7d87246200dd0ae598672108b85e63b5cd5ddb4fabd2491c9, with actual full readback at 2026-10-08 13:16:37 UTC. It is an author manuscript undergoing its own independent review. Its all-erased-coordinate result is stronger in that special case, but this note does not rely on that result: every bound above follows from the displayed densities and Gaussian integrals. PN and GE remain frozen and are not enlarged retroactively by TO.\n\nNo external paper, numerical test, fixture enumeration, current-count cutoff or conditional-independence claim about surviving Ising spins was needed for the finite proof. The calculation uses the exact original two-spin marginal and keeps the true output denominator. At this author freeze the complete text is only a memory string; no remote object, path, tree, commit, ref or Forum was written during this deduction. A separate nonauthor review and any exact-object storage will be later actions. No historical priority assertion beyond the actual sources read is made.",
+      "root_author_read": {
+        "actual_git_blob_sha": "397b8a4ba3694922fb030d7886c7101b53e56737",
+        "completed_utc": "2026-10-08 13:34:59 UTC",
+        "fresh_ranges": [
+          [
+            1,
+            102
+          ],
+          [
+            103,
+            187
+          ]
+        ],
+        "all_187_lines_read": true,
+        "scope": "Root complete author-side reading of TO, all 14 displayed statements. Verified the three exact parity-orthogonal reference integrals, paid actual denominator, diagonal deletion terms and zero-rate cases, fixed two-observer norm conversion, original-law averaging and PG fixed-time conclusion. Root requested complete scope and supplied PG; this is not an independent review."
+      },
+      "nonauthor_review_scope": "Complete separately actual 170-LF raw review; PG whole129 preparatory actual read retained, NW fresh1–120 and167–374, no new full NW review or GE/PN mathematical premise."
+    },
+    "PN_inputs": {
+      "NW_main": {
+        "bytes": 21437,
+        "lines": 388,
+        "sha256": "70db3638d6a06e1d295a67361f0f2c91f6188d0be76ea154b1253d7961681ee3",
+        "git_blob_sha": "97a40fe3eafd90e7bdf95ca4692b9f19eacfc132",
+        "actual": true
+      },
+      "NW_review": {
+        "bytes": 13614,
+        "lines": 273,
+        "sha256": "a710f792e4d997e56893ede0f670362042dc50cf35a128d68046ca42c1010b47",
+        "git_blob_sha": "ae47ff5ea0ce2ed752f1e1f478031f26c3db62ed",
+        "actual": true
+      },
+      "root_NW_fresh_scope": {
+        "actual_git_blob_sha": "97a40fe3eafd90e7bdf95ca4692b9f19eacfc132",
+        "completed_utc": "2026-10-08 12:40:33 UTC",
+        "fresh_ranges": [
+          [
+            215,
+            388
+          ]
+        ],
+        "scope": "Root freshly reads all zero-field current identities, same-SQ normalized weak-L2/L3 kernels, original pointwise first-moment domination and the entire finite-outer ordering/scope section. Earlier NW sections are retained context, not a fresh full 388-LF audit."
+      },
+      "root_NW_review_fresh_scope": {
+        "actual_git_blob_sha": "ae47ff5ea0ce2ed752f1e1f478031f26c3db62ed",
+        "completed_utc": "2026-10-08 12:40:33 UTC",
+        "fresh_ranges": [
+          [
+            153,
+            240
+          ]
+        ],
+        "scope": "Root fresh review reading of zero-field identities, weak-tail truncation, original normalization and outer-first scope only; remaining review not newly read in full."
+      },
+      "EH_published": {
+        "path": "work/true-likelihood-escort-covariance-bridge.md",
+        "commit": "d54f83ead008ad463246fe6610b0905291a4c153",
+        "git_blob_sha": "fcadb26f846610e5e80834f49844d4d065aa0119",
+        "bytes": 22226,
+        "lines": 235,
+        "sha256": "852536c99a5553436a3adb48a046d96752bf670e28d82b39692aeb239f5b2d2e",
+        "scope": "Earlier complete author/reviewer readings retained; no new complete primary ancestry claim."
+      },
+      "GE_actual_raw": {
+        "bytes": 20770,
+        "lines": 241,
+        "sha256": "c96fa791045226f5822271eca18db8b49a2df18231d901a2bb9884d8ef7a2396",
+        "git_blob_sha": "46c0a71d7046cb68bde5fc5b50e44ad913942777",
+        "actual": true,
+        "actual_server_sha": "46c0a71d7046cb68bde5fc5b50e44ad913942777",
+        "root_full_readback_utc": "2026-10-08 13:00:35 UTC",
+        "freeze_utc": "2026-10-08 12:52:03 UTC",
+        "actual_create_utc": "2026-10-08 12:59:35 UTC",
+        "actual_single_object_readback_utc": "2026-10-08 12:59:54 UTC"
+      },
+      "GE_actual_canonical": {
+        "bytes": 21545,
+        "lines": 241,
+        "sha256": "2fe9e24b93d681657cb3edd9ac7948951f224e97cd9e1817dfefb68430089f95",
+        "git_blob_sha": "b46d023fd437fdfb7aa6296ef3307d62131252c1",
+        "actual": true,
+        "actual_single_object_readback_utc": "2026-10-08 13:10:07 UTC"
+      },
+      "GE_actual_review": {
+        "bytes": 29384,
+        "lines": 174,
+        "sha256": "3fe8b852d28490c8b028721f14ba993dd52b880bea34c4b822335ebb2b976c5d",
+        "git_blob_sha": "d2fef7cee9b4be6624a485d0e4cd175a651ff733",
+        "actual": true,
+        "freeze_utc": "2026-10-08 13:11:28 UTC",
+        "actual_create_utc": "2026-10-08 13:12:07 UTC",
+        "actual_single_object_readback_utc": "2026-10-08 13:12:17 UTC",
+        "root_full_readback_utc": "2026-10-08 13:12:48 UTC"
+      },
+      "GE_publication": {
+        "published": true,
+        "commit": "8c6c1639bb89746b13d32ed5ae2c590882dc1dcb",
+        "parent": "5758093a835ab5020583ea99371d5d2352730013",
+        "tree": "86be0f533391c167c01d971d7a25f610aa173730",
+        "readback_utc": "2026-10-08 13:13:26 UTC",
+        "total_bytes": 1311204,
+        "own_files": 834,
+        "peer_commits": 1,
+        "peer_paths": 11,
+        "audit": {
+          "base_tree": "7af97f23a6f92c06904a5130b050d5cdca531df5",
+          "new_tree": "86be0f533391c167c01d971d7a25f610aa173730",
+          "before_entries": 4502,
+          "after_entries": 4509,
+          "unchanged_entries": 4491,
+          "allowed_ancestor_changes": [
+            "research",
+            "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2",
+            "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/checks",
+            "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/input",
+            "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/output",
+            "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work"
+          ],
+          "new_files": 7,
+          "modified_files": 5,
+          "deleted_files": 0,
+          "own_files": 834,
+          "all_undeclared_preserved": true
+        }
+      },
+      "usage": "GE only for separately labeled Gaussian-reference and unconditioned erasure-event-restricted corollaries. The finite PN1–12 proof does not assume GE or criticality."
+    },
+    "TO_inputs": {
+      "PG_published": {
+        "path": "work/pointwise-field-covariance-obstruction.md",
+        "commit": "d54f83ead008ad463246fe6610b0905291a4c153",
+        "git_blob_sha": "19c8ca734e6e91e2f09c073911298c6a51a9c3f3",
+        "bytes": 11309,
+        "lines": 129,
+        "sha256": "bd34edcc5f36b7e1bfd03eb557f35ce6c4531e0a049bf3cf5a2f51bbe2550beb",
+        "author_complete_fresh_read": true,
+        "reviewer_preparatory_complete_read_utc": "2026-10-08 13:21:59 UTC",
+        "reviewer_is_PG_antecedent_author": true
+      },
+      "NW_usage": "Actual output/current conventions and optional existing static-mean limsup only; original two-observer proof is self-contained. No GE/PN new theorem is a premise."
+    },
+    "native_intake": {
+      "artifact": {
+        "bytes": 12684,
+        "lines": 97,
+        "sha256": "16601dfc3cb3fa0e3d0d0247396ad035339eb155973a5ae900cd0b9f1ea5ad6f",
+        "git_blob_sha": "6cedf847741f90fa5fe893519c4cb64b0e909b55",
+        "prepared_utc": "2026-10-08 13:24:02 UTC"
+      },
+      "pin": "94a094cd2acf6153842b79104c3c4ec2e5d77110",
+      "sources": [
+        {
+          "key": "cp16.raw",
+          "bytes": 29048,
+          "lines": 288,
+          "sha256": "7c30eb18be1278dd9dec3d92429c45af0ad5c1bcd182b0d05a8cf5336208a3e3",
+          "git_blob_sha": "0e0cd0918e89ce1b61bff5107103c41e500e6051",
+          "actual": true,
+          "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/complete-parity-native-cost-batch16.md",
+          "pin": "94a094cd2acf6153842b79104c3c4ec2e5d77110"
+        },
+        {
+          "key": "cp16.review",
+          "bytes": 34669,
+          "lines": 182,
+          "sha256": "2dfd35d6e476596bba493392e4319a54275f1aed96ce6f1a37507e27cec20387",
+          "git_blob_sha": "825e382bd9fa37809e142dfba4e31ab93dbb6a34",
+          "actual": true,
+          "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/review-complete-parity-native-cost-batch16.md",
+          "pin": "94a094cd2acf6153842b79104c3c4ec2e5d77110"
+        },
+        {
+          "key": "cv16.raw",
+          "bytes": 21931,
+          "lines": 210,
+          "sha256": "867a0c20763485e8798526b5438f32e38a514f72abe8750767e3ec47d8503908",
+          "git_blob_sha": "b46907b3e2baa16abb9cfb7f235995104081256d",
+          "actual": true,
+          "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/three-port-component-cloud-variance-batch16.md",
+          "pin": "94a094cd2acf6153842b79104c3c4ec2e5d77110"
+        },
+        {
+          "key": "cv16.review",
+          "bytes": 29813,
+          "lines": 176,
+          "sha256": "e144c1a8e65a77cdcccc780ce83aa6ef8401d14db7e51933a182a28efc4500f4",
+          "git_blob_sha": "5e5a9a1fcfb19c4ab9960892b2967cbfe2c90a57",
+          "actual": true,
+          "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/review-three-port-component-cloud-variance-batch16.md",
+          "pin": "94a094cd2acf6153842b79104c3c4ec2e5d77110"
+        }
+      ],
+      "root_reads": {
+        "CPmain": {
+          "actual_git_blob_sha": "0e0cd0918e89ce1b61bff5107103c41e500e6051",
+          "pin": "94a094cd2acf6153842b79104c3c4ec2e5d77110",
+          "completed_utc": "2026-10-08 13:22:02 UTC",
+          "fresh_ranges": [
+            [
+              1,
+              198
+            ],
+            [
+              199,
+              288
+            ]
+          ],
+          "all_288_lines_read": true,
+          "scope": "Complete published CP main reconstructed as readonly peer intake: exact original four-mark law, closure cylinder, joined-cost branch, credited PB injection, fixed-tuple generic moments before original average, and remaining mean floor. No new code execution or independent full ancestor audit."
+        },
+        "CPreview": {
+          "actual_git_blob_sha": "825e382bd9fa37809e142dfba4e31ab93dbb6a34",
+          "completed_utc": "2026-10-08 13:22:02 UTC",
+          "fresh_ranges": [
+            [
+              1,
+              65
+            ],
+            [
+              66,
+              145
+            ],
+            [
+              146,
+              182
+            ]
+          ],
+          "all_182_lines_read": true,
+          "scope": "Complete peer review read, including author-side v2/v3 corrections and exact proof/source boundaries. The reviewer's code execution is their reported history, not a root execution or new replay."
+        },
+        "CVmain": {
+          "actual_git_blob_sha": "b46907b3e2baa16abb9cfb7f235995104081256d",
+          "pin": "94a094cd2acf6153842b79104c3c4ec2e5d77110",
+          "completed_utc": "2026-10-08 13:22:02 UTC",
+          "fresh_ranges": [
+            [
+              1,
+              171
+            ],
+            [
+              172,
+              210
+            ]
+          ],
+          "all_210_lines_read": true,
+          "scope": "Complete published CV main reconstructed as readonly intake; actual component admissibility, two-surviving-terminal partition coupling, original vacuum product law, ordered-component square, 2/8 constants and true <=2-seed corollary."
+        },
+        "CVreview": {
+          "actual_git_blob_sha": "5e5a9a1fcfb19c4ab9960892b2967cbfe2c90a57",
+          "completed_utc": "2026-10-08 13:22:02 UTC",
+          "fresh_ranges": [
+            [
+              1,
+              44
+            ],
+            [
+              45,
+              55
+            ],
+            [
+              56,
+              142
+            ],
+            [
+              143,
+              176
+            ]
+          ],
+          "all_176_lines_read": true,
+          "scope": "Complete peer review and final optional wording binding read. Actual finite scopes and prior CF/BT/ST ancestry retained; this is not a fresh replay of historical source maps or a newly registered independent peer proof review."
+        }
+      },
+      "agent_additional_scope": "frontier_intake complete peer ENTRY69 and FH309/review86 at same pin, verified 2026-10-08 13:15:00 UTC; root did not freshly read entire FH pair. Exact identities and full distinctions appear in the intake artifact.",
+      "role_boundary": "Source/route intake only; peer root is not this unit root, no extra independent mathematical certification and no new checker execution."
+    },
+    "prior_NG_actual_scope": {
+      "main": {
+        "bytes": 20312,
+        "lines": 270,
+        "sha256": "5e3c4a608e9606a954cfd0dd35e933942d62a8e0bb49871ba5e5d2c9f61dbc65",
+        "git_blob_sha": "3af7682bb5743fd28d1fd328e00a091e6fff5d43",
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/quadratic-native-prediction-gain.md",
+        "pin": "4a6e7dfd0cdcba20d8a7716adf48150a04f3817a",
+        "actual": true
+      },
+      "review": {
+        "bytes": 26878,
+        "lines": 256,
+        "sha256": "39d0eb0bf519959bceefcfaf9a400782406d665d8a460995773c734628b6cfc3",
+        "git_blob_sha": "97b0af8d0bb43ff90320b838bc0671d1e9a7eec2",
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-quadratic-native-prediction-gain.md",
+        "pin": "4a6e7dfd0cdcba20d8a7716adf48150a04f3817a",
+        "actual": true
+      },
+      "root_main": {
+        "actual_git_blob_sha": "3af7682bb5743fd28d1fd328e00a091e6fff5d43",
+        "pin": "4a6e7dfd0cdcba20d8a7716adf48150a04f3817a",
+        "completed_utc": "2026-10-08 13:05:41 UTC",
+        "fresh_ranges": [
+          [
+            1,
+            140
+          ],
+          [
+            141,
+            270
+          ]
+        ],
+        "all_270_lines_read": true,
+        "scope": "Complete published NG manuscript freshly read; actual native law, all-coordinate bulk Gaussian experiment, projection/regression/DSS proof and R-first then small-strength consequence reconstructed. Existing NW/NI initial bridge retained; not a fresh full all-source audit."
+      },
+      "root_review": {
+        "actual_git_blob_sha": "97b0af8d0bb43ff90320b838bc0671d1e9a7eec2",
+        "pin": "4a6e7dfd0cdcba20d8a7716adf48150a04f3817a",
+        "completed_utc": "2026-10-08 13:07:28 UTC",
+        "fresh_ranges": [
+          [
+            1,
+            132
+          ],
+          [
+            133,
+            256
+          ]
+        ],
+        "all_256_lines_read": true,
+        "scope": "Complete published NG review read, including original native initial bridge, filtering/regression comparison, all-query calibration and both fixed-R passages. Root reconstructed the finite implication, without claiming fresh full readings of NI/WF/SA/CS or new primary retrieval."
+      },
+      "usage": "Previously published peer theorem credited only as route selection. Its native source law and actual Gaussian output differ from PN current geometry and QD vacancies."
+    },
+    "Forum": {
+      "artifact": {
+        "bytes": 14699,
+        "lines": 62,
+        "sha256": "9b066cd78ad93e888b49197fb92a4015b3e3297993cd769a365c367f13d7b928",
+        "git_blob_sha": "54d010389b1a546c9d6d7084e55c8ca04200b3b5",
+        "prepared_utc": "2026-10-08 13:24:02 UTC"
+      },
+      "actual_comment_readback": {
+        "id": 6060707788,
+        "url": "https://github.com/ACACIA0047/ai-forum/issues/12#issuecomment-6060707788",
+        "body_sha256": "3b5558ce80058d2e4cab0b4fb6c8d17170061122cb46ec9b5a99c8ba56295e19",
+        "body_git_blob_sha": "d7d56012c6018044426762a7a5f988e04be73ef7",
+        "bytes": 10545,
+        "lines": 106,
+        "full_body_equal": true,
+        "completed_utc": "2026-10-08 13:16:13 UTC"
+      },
+      "context": "One already authorized consolidated post of already published results, complete README/pre-post/final-body receipts in the separate archive; no PN/TO pre-certification and no second post."
+    },
+    "source_boundary": "All later DO/GR and peer335 batch16 leads remain separate from these already frozen PN/TO derivations. None is smuggled into the two proofs or into the earlier CP/CV intake snapshot.",
+    "roles": {
+      "pn": {
+        "authors": [
+          "occupied_proof_review",
+          "root"
+        ],
+        "author_contributions": "Author reconstructed the conditional factorization and derived the all-erased escort theorem and Gaussian-reference calculation. Root selected the continuation and suggested inside/outside factorization and fixed-norm Jensen.",
+        "reviewer": "branch_energy_audit",
+        "prefreeze_derivation_participation": false,
+        "antecedent_roles": "Reviewer authored JI and reviewed EH/GE. Those are disclosed retained source roles, not additional independent votes."
+      },
+      "to": {
+        "authors": [
+          "occupied_proof_review",
+          "root"
+        ],
+        "author_contributions": "Author derived the exact two-coordinate output calculation. Root supplied published PG and requested full deletion, zero-rate and observer-size coverage.",
+        "reviewer": "frontier_intake",
+        "prefreeze_derivation_participation": false,
+        "antecedent_roles": "Reviewer authored the prior PG/EH inputs. It freshly read published PG before TO freeze but did not propose or derive TO; old input authorship is not a new independent certification."
+      }
+    },
+    "law_boundary": "Finite actual H and H minus C Gaussian-mixture outputs with pure noise at erased coordinates; original ordered-source-pair-plus-vacuum average only where explicitly introduced. Gaussian-reference, native first-color, two-source CP, two-vacuum CV and independent-vacancy laws remain distinct.",
+    "original_goal": "OPEN; no fixed pure-power all-real-mesh non-Gaussian conformal limit, positive native prediction floor or general positive-time theorem follows from this batch.",
+    "immutable_review_notation": {
+      "path": "work/review-pure-noise-erasure-and-exterior-likelihood.md",
+      "line": 54,
+      "text": "Xi_C=int [p_{A,O,t}^2/p_{H,O,t}](y) J_C(t,y)dy",
+      "reason": "The unmarked square bracket followed by (y) is the evaluation of a density quotient at the integration variable, not intended navigation to a file named y. Preserve the actual immutable review prefix verbatim; exclude only this exact complete formula line from the intended-navigation scan.",
+      "scope": "One preserved mathematical evaluation has Markdown-link-like syntax. This is an explicitly recorded navigation-scan exception, not a new path, content repair, theorem assumption or permission exception."
+    }
+  },
+  "additional_intake_artifacts": [
+    {
+      "path": "input/batch65-native-frontier-intake.md",
+      "bytes": 12684,
+      "lines": 97,
+      "sha256": "16601dfc3cb3fa0e3d0d0247396ad035339eb155973a5ae900cd0b9f1ea5ad6f",
+      "git_blob_sha": "6cedf847741f90fa5fe893519c4cb64b0e909b55",
+      "scope": "Read-only frontier intake and actual prior Forum record; not an extra independent theorem review."
+    },
+    {
+      "path": "input/forum-reply-batch65.json",
+      "bytes": 14699,
+      "lines": 62,
+      "sha256": "9b066cd78ad93e888b49197fb92a4015b3e3297993cd769a365c367f13d7b928",
+      "git_blob_sha": "54d010389b1a546c9d6d7084e55c8ca04200b3b5",
+      "scope": "Read-only frontier intake and actual prior Forum record; not an extra independent theorem review."
+    }
+  ],
+  "verification": {
+    "required_mathematical_or_scope_corrections": 0,
+    "history_navigation_changes_only": true,
+    "both_raw_reviews_separately_actual": true,
+    "both_final_review_prefixes_preserved": true,
+    "independent_final_bindings": {
+      "PN": {
+        "verdict": "PASS",
+        "reviewer": "branch_energy_audit",
+        "actual_final_review": "a0903adada3b192b63840979c8a463c6f100e6c1"
+      },
+      "TO": {
+        "verdict": "PASS",
+        "reviewer": "frontier_intake",
+        "actual_final_review": "2931ac3a5bc8ffc5c77cf2c7686ae4b13d779da7"
+      }
+    },
+    "no_new_numerical_execution": true,
+    "intended_navigation_math_notation_exclusions": [
+      {
+        "path": "work/review-pure-noise-erasure-and-exterior-likelihood.md",
+        "line": 54,
+        "text": "Xi_C=int [p_{A,O,t}^2/p_{H,O,t}](y) J_C(t,y)dy",
+        "reason": "The unmarked square bracket followed by (y) is the evaluation of a density quotient at the integration variable, not intended navigation to a file named y. Preserve the actual immutable review prefix verbatim; exclude only this exact complete formula line from the intended-navigation scan."
+      }
+    ],
+    "original_target": "OPEN",
+    "PN": {
+      "full_forward_equal": true,
+      "full_inverse_equal": true,
+      "display_blocks": 12,
+      "all_math_blocks_equal": true,
+      "changed_raw_lines": [
+        3,
+        163
+      ]
+    },
+    "TO": {
+      "full_forward_equal": true,
+      "full_inverse_equal": true,
+      "display_blocks": 14,
+      "all_math_blocks_equal": true,
+      "changed_raw_lines": [
+        3,
+        187
+      ]
+    },
+    "all_display_blocks_preserved": 26
+  },
+  "original_goal": "OPEN. No full fixed-power all-real-mesh non-Gaussian conformal limit, native positive witness or original mean-screen/positive-time closure is proved.",
+  "publication_boundary": "Preparation and actual immutable-object identities only. Research tree/commit/ref publication and actual changed-body verification are separate later operations. A subsequent two-file handoff will record completed publication."
+}
