@@ -6,6 +6,8 @@ The corresponding logarithmic bound between the two uniform endpoint laws in bot
 
 For finite observations \(D\) in the central plane, the later [conditional susceptibility contrast](pinned-susceptibility-contrast.md) bounds the transported term uniformly in source length, with \(M_{|D|}=O(|D|^{18/5})\) and an explicit cubic entropy remainder. Its polynomial observation-size cost does not resolve the logarithmic complete-slab target.
 
+The later [complete-plane fluctuation theorem](plane-susceptibility-fluctuation.md) and [complete-slab extension](slab-susceptibility-fluctuation.md) bound the actual conditional susceptibility relative to the unconditional source variance in \(L^2\), without observation-cardinality cost. The bound is \(O(\sqrt N[1+\log(2N)]^{3/2})\) at fixed thickness and yields normalized bulk cancellation under the actual mixed law for logarithmic half-thickness \(h\le\gamma\log N\) when \(8\beta^2K^2|t-s|^2+24\beta\gamma<1\). This controls the mixed-law expectation of each endpoint susceptibility; transport to the opposite uniform endpoint and logarithmic endpoint entropy remain unresolved.
+
 ## Physical source and theorem
 
 Use \(\beta=\beta_c\), \(K=K_{\rm IR}\), and the physical rung energy \(E_k=2\beta\alpha_{q_k}\). Fix \(N\ge1\) and \(0\le h<N\), and put
