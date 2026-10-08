@@ -1,0 +1,449 @@
+{
+  "schema_version": 1,
+  "unit": "Ising 3.3.5",
+  "batch": 21,
+  "verdict": "PASS",
+  "verdict_detail": "PASS with one explicitly recorded preexisting local-root-copy final-LF difference outside the owned publication overlay; no failed owned artifact, source or protection check.",
+  "auditor": "concurrency_audit",
+  "audit_kind": "Independent source-byte and publication-scope binding; not a new mathematical review.",
+  "checked_utc": "2026-10-08T20:55:19.896809+00:00",
+  "bound_source": {
+    "path": "input/batch21-source.json",
+    "bytes": 330838,
+    "literal_lf": 4575,
+    "sha256": "0c990e0fd64d51ff5a64ba42f747a67ca6465a7d2b910510b612c6f69d1d670e",
+    "git_blob": "9a8fbf033b36697d2696a6d6c244b00e3fe379ce"
+  },
+  "baseline": {
+    "owned_tree": "fd16104a03501397f3f373e287a03c8d8f30cdb7",
+    "blobs": 451,
+    "directories": 6,
+    "manifest": {
+      "path": "batch20-publication-manifest.json",
+      "bytes": 87410,
+      "literal_lf": 3262,
+      "sha256": "e5a6060233e2ee0d17c2afa3de84b5dcc50e7d57ebdea237d672285b46f1248c",
+      "git_blob": "f4aaf257a8e0a943ba2756298ee3b566baff6ad6"
+    }
+  },
+  "artifact_manifest": {
+    "count": 9,
+    "all_bytes_lf_sha256_git_blob_mode_type_match": true,
+    "artifacts": [
+      {
+        "path": "ENTRY.md",
+        "bytes": 13183,
+        "literal_lf": 99,
+        "sha256": "08aa791fed82432a488c73ac6f8a6bed5458998589dd392e46ef977d741f039f",
+        "git_blob": "91dc516d59990f81f1e156b355987b4da3dbe282",
+        "mode": "100644",
+        "type": "blob"
+      },
+      {
+        "path": "README.md",
+        "bytes": 42588,
+        "literal_lf": 202,
+        "sha256": "c4e60e5a4dc65cbf2a24bcff7c1858e68cf4ac805db0da895a9058fcddfeaf32",
+        "git_blob": "70594fc052bc6a92124a564dd4a381c2c866a72c",
+        "mode": "100644",
+        "type": "blob"
+      },
+      {
+        "path": "input/README.md",
+        "bytes": 19126,
+        "literal_lf": 158,
+        "sha256": "99c4d541a32a095e1c33ba82cf7d0fb45a954cadedcd22f0ab2d14a5d7167c55",
+        "git_blob": "94d0f50fa72a5328809d5c9358fdce890d4a05c4",
+        "mode": "100644",
+        "type": "blob"
+      },
+      {
+        "path": "output/batch-21.md",
+        "bytes": 18969,
+        "literal_lf": 220,
+        "sha256": "b2a239d917adfa4d11871d9d8fe6e22056529ee5d87ab73147d51b6ad8bc11a8",
+        "git_blob": "28f01974ca3a9910b4002aeb4480174f3636d371",
+        "mode": "100644",
+        "type": "blob"
+      },
+      {
+        "path": "work/ledger.md",
+        "bytes": 115538,
+        "literal_lf": 725,
+        "sha256": "80082f04ffc5112233c1cc2d5de6a902bc19b6d6a62ad52eae769305be7f4dda",
+        "git_blob": "3acca75338f44be31942fb6c32e23598d72d25b9",
+        "mode": "100644",
+        "type": "blob"
+      },
+      {
+        "path": "work/open-estimates.md",
+        "bytes": 87047,
+        "literal_lf": 1120,
+        "sha256": "9b7eb57d0f4f7d5cdba3f10792f29b91a8b0441521b7b9a21c2ba696c1c1f994",
+        "git_blob": "2b59970fe7743af41deb184c108f84165665b426",
+        "mode": "100644",
+        "type": "blob"
+      },
+      {
+        "path": "work/review-batch-21.md",
+        "bytes": 15628,
+        "literal_lf": 112,
+        "sha256": "094804f9b8e3818da8c17b21de5e46bc6b316b50201ea54d18a6cb18bfdbc627",
+        "git_blob": "694e317e2a0c454455126c06ebd259ea633f5b78",
+        "mode": "100644",
+        "type": "blob"
+      },
+      {
+        "path": "work/review-single-positive-component-capacity.md",
+        "bytes": 18696,
+        "literal_lf": 206,
+        "sha256": "38c86313e43d9c1e34cd24a15decff19316b56e4aa6d8d9f6633e09f6e9e246a",
+        "git_blob": "2a82acb27ab4322071d092b1aa7a6a6d9e68afd0",
+        "mode": "100644",
+        "type": "blob"
+      },
+      {
+        "path": "work/single-positive-component-capacity.md",
+        "bytes": 23400,
+        "literal_lf": 329,
+        "sha256": "ff6048c3f9b8a675bbc1d02ac1132d7275890c8bcfe02e0288554c952b44bcc1",
+        "git_blob": "950e634ffc6b50741c7e857a4304aa2934ba6e39",
+        "mode": "100644",
+        "type": "blob"
+      }
+    ]
+  },
+  "protected_scope": {
+    "changed_existing": [
+      "ENTRY.md",
+      "README.md",
+      "input/README.md",
+      "work/ledger.md",
+      "work/open-estimates.md"
+    ],
+    "added_paths": [
+      "work/single-positive-component-capacity.md",
+      "work/review-single-positive-component-capacity.md",
+      "output/batch-21.md",
+      "work/review-batch-21.md",
+      "input/batch21-source.json",
+      "input/batch21-source-binding-audit.json"
+    ],
+    "expected_final_blobs": 457,
+    "expected_final_directories": 6,
+    "expected_final_recursive_entries": 463,
+    "changed_path_count": 11,
+    "preserved_old_blobs": 446,
+    "deleted_old_paths": [],
+    "old_proof_review_check_changes": [],
+    "local_root_agents_matches_source_snapshot": false,
+    "local_root_agents_copy_difference": {
+      "local_identity": {
+        "path": "AGENTS.md",
+        "bytes": 998,
+        "literal_lf": 31,
+        "sha256": "800d88d9bd8e3b3763e1a6ab16c66efe6aec7b87a923f0382622a5b39a8b0f43",
+        "git_blob": "7420ad91d0284bae8b03d6ade14b414c04de92a6"
+      },
+      "remote_identity": {
+        "path": "AGENTS.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "a25aef365903faa0f4faed1f8b6255385620b25d",
+        "size": 997,
+        "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/blobs/a25aef365903faa0f4faed1f8b6255385620b25d"
+      },
+      "local_mtime_utc": "2026-10-08T15:07:41.136465+00:00",
+      "exact_difference": "The existing local copy contains exactly one additional final LF. Hashing a temporary bytes view with only that LF removed produces the exact remote Git blob a25aef365903faa0f4faed1f8b6255385620b25d. No file was modified.",
+      "timing_boundary": "The observed mtime is 2026-10-08 15:07:41.136465 UTC, before batch21; root independently confirmed the same local copy and exact remote text. This is recorded copy provenance, not a claim that local root bytes equal the remote snapshot.",
+      "publication_boundary": "AGENTS.md is outside every declared overlay path. Source peer_and_root_changes=0 concerns actual batch21 writes, not equality of this preexisting local copy. Final candidate comparison must preserve remote root AGENTS blob a25aef... and all other outside-owned sibling hashes."
+    },
+    "local_outside_owned_files": [
+      "AGENTS.md"
+    ],
+    "peer_copies_modified": false,
+    "operation_boundary": "Only this new owned audit JSON is authorized as output; scratch metadata scripts are not repository changes. No remote mutation by this auditor. Candidate root/sibling preservation and final CAS/readback remain separate root publication gates, not preclaimed here."
+  },
+  "navigation_protection": {
+    "old_bytes_reconstructed_from_batch20_transport": true,
+    "old_blobs_match_baseline": true,
+    "hunk_review": "Five new batch21 entry/status additions only; old history retained except explicit current/previous header changes.",
+    "changed_paths": [
+      "ENTRY.md",
+      "README.md",
+      "input/README.md",
+      "work/ledger.md",
+      "work/open-estimates.md"
+    ],
+    "final_report_review_binds_all_five_current_navigation_identities": true,
+    "late_corrections": "Current ENTRY/ledger names report_review_final and preserves interruption/non-recovery boundary; current ENTRY/ledger/open estimates credits late SMC and limits the unpaid S claim to a scale-uniform fixed positive floor. Exact final hunks were freshly read."
+  },
+  "review_bindings": {
+    "mathematical": [
+      {
+        "key": "SPC",
+        "authors": [
+          "peer_survey_b",
+          "root"
+        ],
+        "author_roles": {
+          "peer_survey_b": "Proposed the conditional-completion square-kernel route, local first-component mass and capacity connection; wrote the manuscript.",
+          "root": "Reconstructed the route as coauthor, supplied the full Gaussian trial and all-real bubble formulation, derived the optimization with retained IB14, checked final text."
+        },
+        "main": {
+          "path": "work/single-positive-component-capacity.md",
+          "bytes": 23400,
+          "literal_lf": 329,
+          "sha256": "ff6048c3f9b8a675bbc1d02ac1132d7275890c8bcfe02e0288554c952b44bcc1",
+          "git_blob": "950e634ffc6b50741c7e857a4304aa2934ba6e39",
+          "mode": "100644",
+          "type": "blob"
+        },
+        "reviewer": "concurrency_audit",
+        "review": {
+          "path": "work/review-single-positive-component-capacity.md",
+          "bytes": 18696,
+          "literal_lf": 206,
+          "sha256": "38c86313e43d9c1e34cd24a15decff19316b56e4aa6d8d9f6633e09f6e9e246a",
+          "git_blob": "2a82acb27ab4322071d092b1aa7a6a6d9e68afd0",
+          "mode": "100644",
+          "type": "blob"
+        },
+        "verdict": "PASS",
+        "review_nonblind": true,
+        "reviewer_role": "Not a SPC author; received the candidate outline before the freeze but did not contribute derivation or revision.",
+        "scope": "All SPC1–20 and unnumbered proof. All-real original full-Gaussian T-capacity and prediction lower bound c lambda^2/(R^3 B^3); same original RC/IB SQ only for B<=C a^2 L and optimized Binder floor. No positive limiting amplitude, S transfer, arbitrary bad-scale selector or original full goal.",
+        "root_verification": "Root freshly read the complete final main and complete new review; this is coauthor integration, not another independent review.",
+        "pre_review_revision": "Final author version adds W/Q notation and clarifies retained conditional/variance-normalized OS achievements and actual reading roles. Earlier overlap audit binds 22,805-B draft f456732...; the adopted 23,400-B version ff6048... has the same mathematical formulas and argument."
+      }
+    ],
+    "report": {
+      "author": "root",
+      "main": {
+        "path": "output/batch-21.md",
+        "bytes": 18969,
+        "literal_lf": 220,
+        "sha256": "b2a239d917adfa4d11871d9d8fe6e22056529ee5d87ab73147d51b6ad8bc11a8",
+        "git_blob": "28f01974ca3a9910b4002aeb4480174f3636d371",
+        "mode": "100644",
+        "type": "blob"
+      },
+      "reviewer": "report_review_final",
+      "review": {
+        "path": "work/review-batch-21.md",
+        "bytes": 15628,
+        "literal_lf": 112,
+        "sha256": "094804f9b8e3818da8c17b21de5e46bc6b316b50201ea54d18a6cb18bfdbc627",
+        "git_blob": "694e317e2a0c454455126c06ebd259ea633f5b78",
+        "mode": "100644",
+        "type": "blob"
+      },
+      "verdict": "PASS",
+      "review_nonblind": true,
+      "required_navigation_corrections": "report_review_final required correcting the current ENTRY/ledger reviewer identity and limiting the ENTRY/open-estimates S gap to a scale-uniform fixed positive floor while crediting late SMC. Root changed only those batch21 navigation additions; the final review rechecked them. No older historical proof or navigation batch was rewritten.",
+      "scope": "Complete final frozen report, final SPC and its complete nonauthor review; five navigation additions checked without reauditing all old historical text. Scope/source audit is not an extra blind proof vote.",
+      "late_overlap_addendum": "Before final report review, the earlier report f0b557d60aa95c2f98748f79e7aab71b5ac0802f1b3f0724792a35fd052862bb received an intro notice, one section5 SMC/ZA overlap paragraph and a section7 fixed-positive S gap clarification, producing intermediate da4fc1a6850957f91df43aaa2e2bffd95459f1a16d3db89a7cd85371af640be8. Section6 then recorded the actual final reviewer reassignment. Report review binds final b2a239d917adfa4d11871d9d8fe6e22056529ee5d87ab73147d51b6ad8bc11a8. SPC and its complete mathematical review were not changed.",
+      "reviewer_reassignment": "peer_survey_a completed the earlier source/overlap intakes, but had produced no verifiable final report review or last333 review intake when interrupted. Those unfinished outputs are not assumed recovered or counted as PASS. A new report_review_final thread directly read the current files and produced the final review. This controlled collaboration interruption is not evidence that the old user session backend stopped."
+    },
+    "role_boundary": "SPC review is the earlier completed nonblind nonauthor mathematical review by this auditor; this metadata audit adds no mathematical vote. Root/B are SPC authors. Final report review is by report_review_final, not the interrupted peer_survey_a thread. A's completed older intake/overlap records remain historical; its unfinished final review is neither recovered nor counted.",
+    "direct_late_overlap": "Source and final report preserve late 3.3.3 SMC's previously published same-SQ 2/5 and 7/5 Binder corollary and native S quantile scope. Frozen SPC and its mathematical review are unchanged; the old review's earlier bounded intake is not a claim to have read these later texts.",
+    "final_report_review_freshly_read_for_metadata": true
+  },
+  "embedded_sources": {
+    "evidence_count": 12,
+    "evidence_identities": [
+      {
+        "path": "batch21-concurrency-audit.json",
+        "bytes": 15862,
+        "literal_lf": 456,
+        "sha256": "1d390a8c0506bbea9cc045721ec2dde052c08b1c8b72e8e45789f1e27140c906",
+        "git_blob": "681aad9263b93829fec6574cf363a15effbf1098",
+        "mode": "100644",
+        "type": "blob"
+      },
+      {
+        "path": "batch21-peer332-intake.json",
+        "bytes": 10821,
+        "literal_lf": 105,
+        "sha256": "e7eb9e6c54033941d75c78ab6b79bd5caa6aaf7d432e418335e897c6696f80c6",
+        "git_blob": "2644cc41e81b23bd6f21246c530050692104b249",
+        "mode": "100644",
+        "type": "blob"
+      },
+      {
+        "path": "batch21-peer333-intake.json",
+        "bytes": 14353,
+        "literal_lf": 183,
+        "sha256": "0b9ef31b07bd2a71ce91be01339da176636848ba8ce4580285e5f8c005200179",
+        "git_blob": "eeef2807912e8dc9576a2d380c289c17b2813ad8",
+        "mode": "100644",
+        "type": "blob"
+      },
+      {
+        "path": "batch21-peer336337-intake.json",
+        "bytes": 43653,
+        "literal_lf": 660,
+        "sha256": "8b170890a7b56f5c0f8256c4e27192f000685abf121b5532ee58e4f384fb0f7d",
+        "git_blob": "824ea547e1c06a986a3b5c6c76bb25a907d5948f",
+        "mode": "100644",
+        "type": "blob"
+      },
+      {
+        "path": "batch21-root-intake.json",
+        "bytes": 9566,
+        "literal_lf": 123,
+        "sha256": "b5f6f72476e968ad03397a1afe369355ab699d9be85f83c152c4add98f366b0d",
+        "git_blob": "d731a4048f9bd610f86c57aa66296df37903b97f",
+        "mode": "100644",
+        "type": "blob"
+      },
+      {
+        "path": "batch21-review-input-reads.json",
+        "bytes": 3248,
+        "literal_lf": 58,
+        "sha256": "634cba30a4c24bfb82f201d103c9453959f2c65463783a5b48c10e308e720bf7",
+        "git_blob": "376fb689ae9cba6d7897a928e52085f28f0b6e6f",
+        "mode": "100644",
+        "type": "blob"
+      },
+      {
+        "path": "batch21-overlap-audit.json",
+        "bytes": 13939,
+        "literal_lf": 215,
+        "sha256": "f34b1c8e6fe768720a4655af2b8c66193321d14daab0c8cf48143ffd798bb013",
+        "git_blob": "a52214af0feacc2e1c869a11e52c5a227bcdcfe1",
+        "mode": "100644",
+        "type": "blob"
+      },
+      {
+        "path": "batch21-late333-intake.json",
+        "bytes": 4450,
+        "literal_lf": 58,
+        "sha256": "336adec703cf47614e7ddeb885f57d2c1b935f33f38ac47a831219f0fee2d3e0",
+        "git_blob": "9963075d248c39668fe6a9b1b4863a7c71b7195b",
+        "mode": "100644",
+        "type": "blob"
+      },
+      {
+        "path": "batch21-late336-intake.json",
+        "bytes": 12983,
+        "literal_lf": 143,
+        "sha256": "ddd0adfba7bebdae1817d8633059745b9dc8090591262bd8f24786e593af2b9d",
+        "git_blob": "694660959dd6c89e65442ba42ff3324b4a3d3330",
+        "mode": "100644",
+        "type": "blob"
+      },
+      {
+        "path": "batch21-late-root-intake.json",
+        "bytes": 4320,
+        "literal_lf": 48,
+        "sha256": "ee61616a09e5a71d7a93a846b3fb66acffa4d8673be6a7b678b35790713299d2",
+        "git_blob": "a10b4b67ecea59795e80912c614fe665dcee6bac",
+        "mode": "100644",
+        "type": "blob"
+      },
+      {
+        "path": "batch21-last-overlap-final-intake.json",
+        "bytes": 21095,
+        "literal_lf": 318,
+        "sha256": "035806f61fc2ed24c30435109ee90a78b26f280a1c763f8b22bc53a9eab6e217",
+        "git_blob": "371da0e063f8fb95ed71ff086625eef1ac14197c",
+        "mode": "100644",
+        "type": "blob"
+      },
+      {
+        "path": "batch21-last333-review-intake.json",
+        "bytes": 13605,
+        "literal_lf": 229,
+        "sha256": "730e873ef394a2026c8d02eebb5f8ed38e3a5332e7db2f4f7c22cc2f92f72e4d",
+        "git_blob": "647d2bff00160e0741e2393736c54808b7476d39",
+        "mode": "100644",
+        "type": "blob"
+      }
+    ],
+    "exact_json_value_matches_scratch": true,
+    "geometry_identity": {
+      "path": "batch21-geometry-screen.json",
+      "bytes": 16639,
+      "literal_lf": 185,
+      "sha256": "c135728e245de6c72c53b8e96fc4555ef55749201dd974ee1df07ebbe50d0e24",
+      "git_blob": "52e66cc55d4c451d83b58a80367ab5e3e28fccfd",
+      "mode": "100644",
+      "type": "blob"
+    },
+    "geometry_exact_match": true,
+    "next_batch_identity": {
+      "path": "batch22-t-capacity-screen.md",
+      "bytes": 10526,
+      "literal_lf": 136,
+      "sha256": "413ab0d210c929c9e1c3236daa5d84cae150324da36a0f7903b6a8c15330983f",
+      "git_blob": "60df614e6f866e0e3255313f18395e9801d2c5b4",
+      "mode": "100644",
+      "type": "blob"
+    },
+    "next_batch_exact_text_match": true,
+    "next_batch_status": "B author exploration after SPC freeze, fully read and internally checked by root. Retained to make continuation reproducible; not a newly adopted batch21 theorem or an additional reviewed proof. The three candidate changes gave no smaller bubble loss. Its finite-path example only rejects a proposed general inequality, not an actual-Z3 improvement. No actual triple-graph divergence is asserted.",
+    "native_frontier_identity": {
+      "path": "batch22-native-frontier.md",
+      "bytes": 24716,
+      "literal_lf": 319,
+      "sha256": "b7d821d67eec8d7622dc3b95470fab091beed67137f894e034738e34f03cce06",
+      "git_blob": "f91c3c5c77801d47f0f9bca636355dd110d47be1",
+      "mode": "100644",
+      "type": "blob"
+    },
+    "native_frontier_exact_text_match": true,
+    "native_frontier_status": "Unreviewed author-side continuation after SPC freeze and late SMC intake. Root read the full candidate and checked the final corrected passages; this is integration, not an independent review. NF1–24 combines ND/SMC/SPC into an all-real S mass/capacity quantile via a positive-definite Gaussian observer bound. It retains the cubic bubble and same SQ Binder rate, and is not adopted as a new batch21 theorem or counted as another review vote. Exact hitting-order and extra-vacuum-law obstructions only reject the described proof inferences, not stronger actual critical-lattice conclusions. No separate repository manuscript was added solely for this direct scope extension.",
+    "closed_record_or_text_count": 3,
+    "owned_immutable_input_count": 8,
+    "all_owned_inputs_match_baseline": true,
+    "semantic_scope": "Only byte/object equality and recorded role/scope consistency audited here; no inheritance of other readers' full-source or primary reading and no fresh proof re-review. Earlier candidate/draft identities are explicitly historical in source and do not replace the final adopted proof binding."
+  },
+  "links": {
+    "local_occurrences": 545,
+    "external_occurrences": 59,
+    "outside_owned_relative_occurrences": 0,
+    "unresolved_after_self_creation": 0,
+    "forward_self_targets_checked_after_creation": [
+      {
+        "from_path": "ENTRY.md",
+        "target": "input/batch21-source-binding-audit.json",
+        "resolved": "input/batch21-source-binding-audit.json"
+      },
+      {
+        "from_path": "README.md",
+        "target": "input/batch21-source-binding-audit.json",
+        "resolved": "input/batch21-source-binding-audit.json"
+      },
+      {
+        "from_path": "input/README.md",
+        "target": "batch21-source-binding-audit.json",
+        "resolved": "input/batch21-source-binding-audit.json"
+      },
+      {
+        "from_path": "output/batch-21.md",
+        "target": "../input/batch21-source-binding-audit.json",
+        "resolved": "input/batch21-source-binding-audit.json"
+      },
+      {
+        "from_path": "work/review-batch-21.md",
+        "target": "../input/batch21-source-binding-audit.json",
+        "resolved": "input/batch21-source-binding-audit.json"
+      }
+    ],
+    "boundary": "Local Markdown destinations including whole changed navigation files checked for existence. External pinned source URLs retained and syntactically classified; no assertion of fresh semantic reading or new remote URL audit."
+  },
+  "execution": {
+    "mathematical_programs": 0,
+    "legacy_checker_reruns": 0,
+    "simulations": 0,
+    "metadata_only": "Independent uv Python hashes, JSON comparison, inventory, transport reconstruction and local link resolution; source builder read but not executed by this auditor."
+  },
+  "publication": {
+    "already_published": false,
+    "ref_updated_by_auditor": false,
+    "old_backend_termination_proven": false,
+    "unpublished_old_work_recovered": false,
+    "final_current_parent_and_full_tree_gate_still_required": true
+  }
+}

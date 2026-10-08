@@ -1,5 +1,11 @@
 # Input
 
+## 第二十一批来源与核验
+
+[batch21-source.json](batch21-source.json) 固定数学来源 13e635257ff78ef7da59c7dcd62d9c89bafb4f5b、已发表第二十批 39922bcbfd120b09e08e5186ae00f5240c56941e，以及未变的 451-blob 本 unit 基线。独立并发核对只证明可见文件树和记录在观察时一致；不证明旧后台停止，也不恢复旧会话未发布内容。各 unit 平等，只读采用明确固定版本与适用条件。
+
+SPC 的作者、完整非作者数学独审、报告独审及 bounded source/overlap audit 分别记账。PT/CT 的原 T/C 概率律、RC/IB 的同一 SQ、既有分区函数超模性和准确 primary 读取范围均保留；339 和若干旧 peer review 的版本绑定限制明示。数学程序执行数为零。[batch21-source-binding-audit.json](batch21-source-binding-audit.json) 对冻结 source 与稿件／导航作单向字节和链接核验，不被当作额外数学独审。
+
 ## 第二十批来源与核验
 
 [batch20-source.json](batch20-source.json) 固定数学来源 f947a5041cab0eba0b5badb1c9fd8c1643704978，记录已重新核准的第十九批发布、443-blob 本 unit 基线及晚到 main 58f69d8277dea1d611613445dac54b24bf2ee52d。旧会话后台终止和未发布内容恢复均没有被推定。新增五个 unit 的十五份初始化文件按固定 ref 完整只读核对；其研究计划不计作新证明。

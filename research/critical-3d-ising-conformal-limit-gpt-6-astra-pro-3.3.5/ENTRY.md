@@ -56,7 +56,15 @@
 
 如实报告当前证据支持的最强结果及其关键依据。问题尚未解决时，交代可靠进展、核心障碍和最值得继续的方向；对仍有希望的路线，说明已有证据和尚待验证的环节。
 
-## 当前接续记录：第二十批，2026-10-08
+## 当前接续记录：第二十一批，2026-10-08
+
+[第二十一批报告](output/batch-21.md) 从已发表且完整回读的第二十批 39922bcbfd120b09e08e5186ae00f5240c56941e 接续，数学来源固定 13e635257ff78ef7da59c7dcd62d9c89bafb4f5b。十三 unit 树已只读核对，本 unit 的 451-blob 基线 fd16104a03501397f3f373e287a03c8d8f30cdb7 与隔离副本逐项一致；独立晚期观察仍未改变该树。旧后台终止与未发布内容恢复均不作假定，发布继续依赖完整本 unit 比对和非强制 expected-parent 更新。
+
+[SPC](work/single-positive-component-capacity.md) 对原第一份 sourced current 的完整正支撑分量 T，证明全实尺度平均实际源容量至少 cλ_R²/(R³𝓑_R³)，其中 𝓑_R 是完整 Gaussian 二点平方和。精确补全的平方核上界、原 complete C 的真实空间包含和 full Gaussian 能量组成新下界；3.3.3 PT 的同原 T 预测上界则把它接到 Binder 缺陷。结合既有 IB 路径界，在 RC/IB 同一个既有 SQ 上得到 δ_R≥cR^(−2/5)[log(2+R)]^(−7/5)，不重抽尺度。
+
+[完整非作者独审](work/review-single-positive-component-capacity.md)、[来源](input/batch21-source.json) 和 [资料审计](input/batch21-source-binding-audit.json) 分别记录新证明、读取／归属与字节绑定。作者为 peer_survey_b 和 root，数学复核者为 concurrency_audit；报告由 report_review_final 直接复核当前文件，前一线程 peer_survey_a 未完成的最终报告审阅不计为通过。没有新数学程序运行，没有改同行文件。提交前核读的 3.3.3 SMC 已付同 SQ 上原奇分量 S 的可趋零容量阈值，并先行发表同一 Binder 幂率，准确重合见报告第 5 节。原 S 的尺度一致固定正容量、固定正 Binder 幅度、固定纯幂全实 mesh law 与全部特殊共形闭合仍未证明；既有条件性 OS／矩桥保留。
+
+## 第二十批接续记录，2026-10-08
 
 [第二十批报告](output/batch-20.md) 接续已重新核准的第十九批发布 efe591db16eb819b7cc0e745f8dafb1765b4ef99；初始来源固定 f947a5041cab0eba0b5badb1c9fd8c1643704978，晚到 main 58f69d8277dea1d611613445dac54b24bf2ee52d 的 443-blob 本 unit 树仍完全一致。新五 unit 的初始化和 peer 更新均只读核对；不假定旧会话后台终止或未发布内容已经恢复。
 

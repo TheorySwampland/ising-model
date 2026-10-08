@@ -6,7 +6,47 @@ The complete proposition in [input/problem.md](../input/problem.md) remains the 
 
 ## Initialization
 
-Current continuation: [batch 20](../output/batch-20.md), 2026-10-08 UTC.
+Current continuation: [batch 21](../output/batch-21.md), 2026-10-08 UTC.
+The published baseline is 39922bcbfd120b09e08e5186ae00f5240c56941e.
+Pinned main 13e635257ff78ef7da59c7dcd62d9c89bafb4f5b and independent
+observation 0a928b3757f899a2073b4c42a5d622ac3fa355f5 retain the same
+owned tree fd16104a03501397f3f373e287a03c8d8f30cdb7: 451 blobs and
+6 directories. The isolated copy matches. This is a bounded concurrent
+write audit, not old-backend termination or unpublished-draft recovery.
+
+SPC (peer_survey_b and root; complete nonauthor review by concurrency_audit)
+pays the original first-current positive component T capacity lower bound
+c lambda_R^2/(R^3 B_R^3), where B_R is the full Gaussian squared-covariance
+bubble. The finite PT completion sums and old partition supermodularity
+give a square-kernel bound. CT's actual spatial escape estimate supplies
+first-component mass; the complete C two-visit law supplies full Gaussian
+energy. PT's same original T prediction upper bound then gives Binder.
+No current FKG, generic domain-event ordering, or reversal of S subset T
+subset C is used.
+
+On the unchanged RC/IB SQ, B_R <= C a_R^2 L_R. Combining the new
+1/(a_R^4 L_R^3) term with the credited IB path bound
+a_R/(sqrt(R) D_R) yields c R^(-2/5) log(2+R)^(-7/5).
+This improves the old uniform c R^(-1/2) floor and retains stronger
+parameter-specific old values through a maximum. No positive limiting
+amplitude, arbitrary bad-scale selector or new S-capacity transfer follows
+from SPC itself. The late 3.3.3 SMC manuscript already supplies a possibly
+vanishing same-SQ S-capacity quantile and had published the same Binder
+exponent pair before this batch; the report records that direct overlap.
+Conditional OS/moment interfaces already paid remain intact.
+
+The report has a separate nonauthor review by report_review_final, using
+the current files directly. The earlier peer_survey_a final report review
+was interrupted without a verifiable output and is not counted as PASS.
+Full source
+and read-depth records, the bounded overlap audit and concurrent snapshots
+are preserved in [source](../input/batch21-source.json); zero mathematical
+programs/checker reruns were performed. Publication requires a fresh
+owned-tree gate, expected-parent non-force update and full readback.
+The fixed-power unique full-mesh nonzero law, strict non-Gaussian amplitude
+and complete special-conformal closure remain unresolved.
+
+Previous continuation: [batch 20](../output/batch-20.md), 2026-10-08 UTC.
 The batch-19 commit efe591db16eb819b7cc0e745f8dafb1765b4ef99 was already
 published and was independently read back again before this continuation;
 the stale pending-publication summary caused no duplicate write.

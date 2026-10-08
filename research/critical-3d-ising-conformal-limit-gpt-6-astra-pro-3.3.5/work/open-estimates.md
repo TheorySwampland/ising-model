@@ -1,6 +1,25 @@
 # 接续所需的具体估计与原题缺口
 
-更新：2026-10-08，第十九批；各历史段保留其当时假设。完整目标仍是 [原题](../input/problem.md)。本文件记录可以继续攻击的命题及其逻辑位置；没有把这些命题写成已经得到的 Ising 性质。
+更新：2026-10-08，第二十一批；各历史段保留其当时假设。完整目标仍是 [原题](../input/problem.md)。本文件记录可以继续攻击的命题及其逻辑位置；没有把这些命题写成已经得到的 Ising 性质。
+
+## 第二十一批：原 T 容量已付的下界与剩余损失
+
+[SPC](single-positive-component-capacity.md) 及 [完整非作者独审](review-single-positive-component-capacity.md) 对第一份原 sourced current 的完整正分量 T 得到
+\[
+E\operatorname{Cap}_R^F(T)\ge c\frac{\lambda_R^2}{R^3\mathcal B_R^3},
+\qquad
+\mathcal B_R=\sum_z e^{-|z|_2^2/(4R^2)}G(z)^2,
+\]
+适用于全部大实尺度，且同一原 T 的预测能量至多 \(2\delta_R-\delta_R^2\)。CT 的实际整分量空间包含、PT 的精确补全／预测上界与旧 partition-supermodularity 是明确采用的输入。它们不是未经证明的 whole-current FKG 或任意删域几何比较。
+
+在 RC/IB 已固定的同一 SQ 上，令 \(a_R=\lambda_R/R^{3/2}\)、\(L_R=1+\log_+(R/a_R^2)\)、\(D_R=1+\log(1+a_R)\)，新旧两界组合为
+\[
+\delta_R\ge c\max\{a_R^{-4}L_R^{-3},\,a_R/(\sqrt R D_R)\}
+\ge cR^{-2/5}[\log(2+R)]^{-7/5}.
+\]
+这是已证明的趋零尺度下界，不是固定正 Binder 幅度。提交前核读的 3.3.3 SMC 已付同 SQ 上原 odd S 的可趋零容量阈值，并先行发表同一 Binder 幂率；本批 SPC 自身通过已有上界的 T 取得推论，保留无需 SQ 的完整 bubble 公式。原 S 的尺度一致固定正容量下界仍未证明；准确重合与来源范围见[第 21 批报告](../output/batch-21.md)第 5 节。
+
+当前具体目标是减少真实 T 质量／能量链中形成的 \(\mathcal B_R^3\) 损失，或直接证明原 \(E\operatorname{Cap}_R^F(T)\) 的固定正下界。需要实际 T 的空间／能量／预测控制，不能把 C 的较好容量直接代入。另需解决任意坏尺度而非既有 SQ 的选择，以及原题固定纯幂全实 mesh law 与完整特殊共形输入。已有条件性矩／OS 结果不被撤销，但不替代这些缺口。
 
 ## 1. 当前最短的应力—非高斯接口
 

@@ -4,6 +4,14 @@
 
 ## Result
 
+[第二十一批结果](output/batch-21.md) 为原第一份 sourced current 的完整正分量 T 证明全实尺度的平均源容量下界 cλ_R²/(R³𝓑_R³)。采用 3.3.3 PT 的同原律预测上界，再与第十九批 IB 结合，在 RC/IB 原有同一 SQ 上把统一 Binder 下界改善为 cR^(−2/5)[log(2+R)]^(−7/5)。完整 Gaussian 源、真实电流补域和重复物理根都保留；新下界仍可能趋零，没有证明固定正幅度或完整原题。
+
+| 第二十一批入口 | 内容 |
+| --- | --- |
+| [单正分量容量](work/single-positive-component-capacity.md) / [独审](work/review-single-positive-component-capacity.md) | 精确条件补全、真实空间包含、完整 Gaussian 能量，以及同一 SQ 的优化 |
+| [报告复核](work/review-batch-21.md) | 证明结论、源律、量词和原题缺口的完整非作者核对 |
+| [来源](input/batch21-source.json) / [资料审计](input/batch21-source-binding-audit.json) | 十三 unit 的固定版本增量、并发核对、实际读取范围和冻结身份 |
+
 [第二十批结果](output/batch-20.md) 给原相关 Ising 有限记录的加权熵和平均最优完整恢复概率双侧界，并沿 NE 既有 SQ 把微观信息／磁化方向尾分离推进到对数时间窗口。另对系数支撑在实际观测平面的标量 Lipschitz 目标，支付统一估计风险与低谱控制，将 3.3.3 MNP 的有限头连接到全时间半轴；后者保留 MNP 自己的同 SQ、缺陷趋零前提。两篇分别完整独审，经典高信噪比常数准确归属；没有新的正 Binder 幅度或完整原题解答。
 
 | 第二十批入口 | 内容 |
