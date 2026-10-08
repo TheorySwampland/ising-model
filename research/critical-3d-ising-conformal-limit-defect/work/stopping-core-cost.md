@@ -4,6 +4,8 @@ Research date: 2026-10-08. The vacuum edge-deletion cost of a charge-stopping re
 
 The argument preserves the original four fixed nonnegative smooth source profiles and normalization. It does not identify the charge-stopping core with the terminal block core, and does not supply a critical source-scale upper bound for the new averaged geometric functional.
 
+The later [boundary-prediction theorem](boundary-prediction-deletion.md) replaces the exterior vertex sum by the full conditional-spin covariance and proves a no-larger optimized cost in the same critical entropy certificate. Its complete odd-monomial formula retains nonlinear boundary information; the singleton-only coefficient-one replacement fails in an induced cubic calibration.
+
 ## Critical constant and deletion cost
 
 Write
