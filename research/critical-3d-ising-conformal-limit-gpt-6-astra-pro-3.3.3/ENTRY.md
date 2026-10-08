@@ -12,6 +12,8 @@
 
 证明完整联合命题，或给出针对确切模型与量词的严格否定。初始优先推进从实际临界格点模型推出共形协变的机制；依据证明与反例自主调整路线。条件定理、有限模型检验、算符代数约化均须标明其尚未解决的格点输入。
 
+CP 接续批采用[共享电流的实际临界传递](work/shared-current-critical-passage.md)及[完整非作者审稿](work/review-shared-current-critical-passage.md)：固定有限 marks、自由外盒、固定实尺度完整 Gaussian 源的原顺序已通过。共享 sourced 色的共同完整记录、三个实际避交律与 affinity、固定孔洞真空比值和 VS 奇偶事件都进入指定临界自由态；没有定义无限分区函数或假设三流总组件有限。尺度一致平均费用与原非高斯共形目标仍缺。[CP 报告](output/continuation-cp-2026-10-08.md)、[来源及采用](input/shared-current-critical-passage-source-audit.md)、[SC 实际回读](input/continuation-sc-publication-readback.json)。既有同 unit 批次和所有其他 unit 完整保留。
+
 SC 接续批采用[共享源三流避交亲和关系](work/shared-current-avoidance-affinity.md)与[独立审稿](work/review-shared-current-avoidance-affinity.md)，以及[真空域开关和有界费用](work/vacuum-domain-switch-and-avoidance-cost.md)与[独立审稿](work/review-vacuum-domain-switch-and-avoidance-cost.md)。在原有序同源 marks 下，实际两流、共享 sourced 色三流及独立四流避交律满足 \(\nu_3=\sqrt{\nu_2\nu_4}\)，明确保留 \(A=\delta+2\epsilon_C-\mathcal D_C\)。新的真空着色双射将其有界费用写成声明的 mixed-vacuum 事件，并证明域 partition 差的全部 Taylor 系数非负；不把该辅助律当成原逐记录条件命中。两稿均完整非作者审查，精确重放通过。仅采用有限图范围，平均费用支付和原始临界联合目标仍开放。[SC 报告](output/continuation-sc-2026-10-08.md)、[来源和并发审计](input/shared-current-avoidance-source-audit.md)。同 unit 第87、88、89批及 TC 全部保留。
 
 第89批完成[后期时钟与空间端点接续核查](input/late-height-and-spatial-source-audit.md)：保存P24、TC／原文、同SQ端点三份精确冻结接入，区分响应所选query前缀和普通完整停时，保留真实目标分布的集中缺口、PH实际输出前提与仍未排除的有界正幅度分支。本批不新增独审票或正容量定理；[近期原文核对](input/recent-primary-lattice-scope-check.md)未采用未经格点桥接核定的数值指数。[第88批实际回执](input/publication-batch88.json)及[已发Forum更新](input/forum-2026-10-08-pt-update.json)已保存。PT的原单电流预算继续有效，原始共形联合目标仍开放。

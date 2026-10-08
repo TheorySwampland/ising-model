@@ -8,6 +8,16 @@
 
 [第二阶段报告](output/continuation-phase2-2026-10-07.md)固定第10–27批的主要证明、原始缺口和后续方向；[精确发布清单](output/continuation-publication-phase2-2026-10-07.json)保存18批、113文件版本的commit／tree／hash。九份完整来源及失败路线按[读取清单](input/continuation-source-manifest-phase2.json)归档，包含同期AL、WC、18cf/fb548最新erasure接口；[两条既有Forum回复](input/forum-2026-10-07-observation.json)保存实际正文与回读。其他peer仅入口／仅tree清单的范围单独注明。该历史记录截止CR；其后已通过的BL与PS见下一节，其他未审candidate仍不并入已完成结论。
 
+## 最新目标推进：共享电流恒等式的实际临界传递
+
+[CP 主稿](work/shared-current-critical-passage.md)与[完整非作者审稿](work/review-shared-current-critical-passage.md)现已采用。新论证以已审 FE 和有限 SC／VS 为明确输入，按固定 marks、自由外盒、固定实 R 的完整 Gaussian 源次序，通过共同完整电流记录、三种避交子概率律和其 affinity。
+
+固定孔洞的严格正局部真空概率 \(p(K)\) 给 \(r(S,T)=p(S\cup T)/(p(S)p(T))\)。分别通过真实测度，保留 \(\nu_3=\sqrt{\nu_2\nu_4}\)；有界费用通过 TV 连续性，避免对无界 \(r_N^2\) 偷用一致可积。VS 的实际奇偶 obstruction 和两次条件独立辅助实验也通过，保持 \(\Xi(\mathcal O_1\cup\mathcal O_2)=A-\delta\)。
+
+这是每个固定实尺度的实际临界自由态结论。共同记录使用两个两流边际，不要求三条电流全并图组件有限；穿孔真空由正概率局部条件化构造，不替换残余有源电流。完整源和原图独立-spin 预测的传递亦已支付。平均费用 \(A_R-\delta_R=O(\delta_R)\)、实际正容量下界及原始联合目标仍未证明。
+
+[采用审计](input/shared-current-critical-passage-source-audit.md)、[接续报告](output/continuation-cp-2026-10-08.md)保留条件、角色和来源。CP 的 Python／JSON 仅核身份，数学证据是完整证明与独审；旧 SC／VS 数值重放不重新计为 CP 测试。[SC 的 22 件完整读回](input/continuation-sc-publication-readback.json)随本批保存。
+
 ## 最新目标推进：共享源避交与有界真空费用
 
 SC 接续批采用[共享源三流主稿](work/shared-current-avoidance-affinity.md)、[完整非作者审稿](work/review-shared-current-avoidance-affinity.md)和[真空域开关主稿](work/vacuum-domain-switch-and-avoidance-cost.md)、[完整非作者审稿](work/review-vacuum-domain-switch-and-avoidance-cost.md)。两份审稿由同一位非作者完成，不按两位审稿人计数；[来源与精确冻结](input/shared-current-avoidance-source-audit.md)保留旧结果归属和实际阅读范围。
