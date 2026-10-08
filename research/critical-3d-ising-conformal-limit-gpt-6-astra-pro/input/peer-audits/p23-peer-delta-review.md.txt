@@ -1,0 +1,156 @@
+# P23 同行增量核读：源 query 响应、原 native 全过程与失效边界
+
+日期：2026-10-08 UTC（Asia/Shanghai 2026-10-09）。阅读者：Ising 3.3.1 的 `p23_peer`，只读 intake。各 unit 的证据地位平等；下述采用判断按实际概率法则、假设、证明与来源作出。本读者未参与本批 P23 新数学稿的推导。
+
+**结论：本次核读没有得到原 NS 单次停止捕获均值的尺度一致正下界。** 两项最直接的新几何接口是 defect 的合法 query 四臂响应及原 source-bias 的亚宏观空间分散。3.3.5 的新全过程定理则把独立 odd native 在同一 Gaussian 背景上的信息塌缩推到整个时间半轴；它依赖同 SQ 的缺陷消失假设及原质量谱律，并没有提供正见证。两个有限反例进一步排除了冷却与观测时间上的系数一单调捷径。
+
+## 1. 冻结对象与实际范围
+
+仓库为 `ACACIA0047/ising-model`。本轮 requested / actual immutable commit 均为 `48a729d15f7fff5f7a7746963349c7dfac334e9e`；实际 commit API 给出的 tree 为 `bfb2b6dc5e7d913914e02b91ab9865ffa50d16b9`，父提交为 `2041fbb16bb711785776a8e9f699d80eb8c0fb5f`、`94740374c4b4ee059eca63870c9984e9148b2c2d`。根代理提供并冻结的完整 tree 有 4,809 项，`truncated:false`。相对本 unit P22 receipt `c93a0c4f836d5f6014a9a6cd845bcd27a58b593c`、tree `f4ce2e9e8b244d23a0d3f833ea537a11265e1299`，有 48 changed、0 deleted、0 own changed：defect 十六，3.3.5 三十二。此 intake 不将随后 main 的变化算作已读。
+
+全部 48 个 changed 对象使用 GitHub `fetch_file` 的上述 immutable ref 取回完整实际 UTF-8 字节，保存到新 scratch `p23-peer-object/`，共 **923,799 B**。逐对象重算 blob、SHA-256、B、LF，与初始 tree/delta 匹配。没有覆盖仓库内任何 unit 或旧 peer 快照。来源导航与字节核验不算证明阅读。
+
+十四份全文语义阅读对象共 244,476 B，范围包括全部正文、来源、限制、review 附录和最终版本绑定：
+
+| Unit | 主稿 / B / LF | review / B / LF |
+| --- | --- | --- |
+| defect | `work/legal-query-arm-response.md` / 23,687 / 411 | `msg/legal-query-arm-response-review.md` / 19,667 / 219 |
+| defect | `work/source-query-spatial-spread.md` / 16,275 / 243 | `msg/source-query-spatial-spread-review.md` / 19,184 / 164 |
+| 3.3.5 | `work/spectral-component-mass-law.md` / 18,319 / 316 | `work/review-spectral-component-mass-law.md` / 15,376 / 309 |
+| 3.3.5 | `work/fixed-dose-native-collapse.md` / 37,544 / 442 | `work/review-fixed-dose-native-collapse.md` / 10,064 / 122 |
+| 3.3.5 | `work/native-process-globalization.md` / 17,228 / 332 | `work/review-native-process-globalization.md` / 17,291 / 327 |
+| 3.3.5 | `work/hard-record-gain-nonmonotonicity.md` / 15,664 / 290 | `work/review-hard-record-gain-nonmonotonicity.md` / 10,560 / 164 |
+| 3.3.5 | `work/baseline-cooling-nonmonotonicity.md` / 10,036 / 234 | `work/review-baseline-cooling-nonmonotonicity.md` / 13,581 / 173 |
+
+固定目录：[defect](https://github.com/ACACIA0047/ising-model/tree/48a729d15f7fff5f7a7746963349c7dfac334e9e/research/critical-3d-ising-conformal-limit-defect)、[3.3.5](https://github.com/ACACIA0047/ising-model/tree/48a729d15f7fff5f7a7746963349c7dfac334e9e/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5)。全文读取时一次组合工具输出截断了 arm review 中段，已用重叠 LF 75–110 和 105–219 补读完毕。
+
+另全文读取 3.3.5 `ENTRY.md` 69 LF 作为导航；它显示本批是实际发布的新接续成果，不能由旧会话标签推断未发布或失效。defect 四份旧 work 的实际 delta 均已与 P22 实际缓存字节比较：只有新增指针段，旧正文、公式和链接逐字保留；本轮只语义阅读新增段与 diff 上下文，未把旧正文重新算成全文阅读。
+
+两份额外正文只有有界阅读：energy record 的 LF 1–156、534–552；majority-root obstruction 的 LF 1–98、362–393，另有标题/范围检索。未读其中间完整下界或反例证明，也未读各自 review，因此不在本次全文通过范围。其余二十七个对象仅作完整字节身份核验。详细分项见 `p23-peer-source-identity.json`。
+
+本轮新核外部主源只有 [Alcalde López–Heeney–Lis, arXiv:2602.05886v1](https://arxiv.org/html/2602.05886v1#S3.SS1)：直接读 Lemma 3.3、Remark 3.4 及完整 Lemma 3.3 proof (3.13)–(3.16)，同时读取邻接 Lemma 3.7 proof 所用 partition 比较。确认固定集合满足 H⊂E(S) 时，原条件法则有 joint history ordering，不能仅由 association 推出该结论。此为有限图接口核查；没有采用论文的二维连续结论为三维输入，也不声称全文论文或全部祖先核审。
+
+## 2. 合法 query 的四臂响应
+
+defect arm 稿保留四个独立源 priors、原 plus source 事件 A、原 minus partner 事件 B，以及原合法 history：查询 plus 边之前必须已查询两端 allocation，不查询 minus 边或 replica spins。在原 history h 下令 p 为下一 query 的原成功率、α=pᴬ−p≥0、d=E(B|h,0)−E(B|h,1)≥0。
+
+对 eligible plus 边 e=uv，在原 closed child ν 中令 k 为给定剩余 allocation 后、避 e 的 alternate plus connection 概率，g 为 minus partner 均值。稿件的归一化 child likelihood 和响应为
+
+\[
+ \frac{d\nu_{\rm open}}{d\nu_{\rm closed}}
+ =\frac{1+k}{1+\bar k},\qquad
+ d_e=-\frac{\operatorname{Cov}_{\nu}(g,k)}{1+\bar k}.
+\]
+
+原 conditional lattice order 支付一个未揭 allocation pivot 的 covariance 分解；二 spoke insertion 和 FK association 支付两色 distinct-cluster arms。将 pivot 置于 minus 且关闭其全部 minus incident edges 的事件使用原 closed-child 的实际权重，恰好支付 insertion 中的 allocation variance。由此 d_e≥cβ P(E_a|h,e=0)。这里 E_a 是指定 isolated-minus 四臂事件；策略并未查询其潜在 minus 条件。
+
+令 I 为 alternate plus route，θ=P(E_a|h,e=0,Iᶜ)，则原 history association 给
+
+\[
+ \alpha\le(1-p)(1-\bar k),\qquad
+ \boxed{\alpha d_e\ge
+ c_\beta\,\frac{\alpha^2}{1-p}\,\theta},\qquad
+ c_\beta=\frac14
+ \left(\frac{\tanh^2(2\beta)}{1+\tanh^2(2\beta)}\right)^2.
+\]
+
+同样，allocation query 有非负的 allocation transport、旧 FK marginal reweighting、插入 star 连接三项分解，给实际 plus-child 的全 star contact kernel 下界，其常数使用 aβ=(1+e^(−4β))/2。各项都在原 child law 中，不能改成额外 source-conditioned arm 概率。一个 history 选定的 pivot 或固定有限候选的最大值可用；未经支付的 pivot 总和不可用。
+
+完整 critical passage 固定源尺度和有限 history，利用实际有限家族 root clusters 的收敛，再求非负 query 和；不需要平均停止时间有限。在实际 α²/J query law Π 下得到
+
+\[
+ \delta\ge\frac{\mathcal J}{q_{34}}
+ \min\{a_\beta^6,c_\beta\}\,E_\Pi Z_t,
+ \qquad 0\le Z_t\le1.
+\]
+
+该式是实质响应接口，但 **EΠZ_t≳q₃₄/log R 仍未证明**。完成全部 allocation 后，minus law 与剩余 plus 边条件独立，能够有 α>0 而 d=0；这解释 arm 因子不可删除。此 law 与原 NS two-current stop 的完整配置和 active set 并未被识别。
+
+## 3. Source bias 已有空间分散，partner response 仍缺
+
+defect spatial 稿选择一个固定径向合法 policy：每个 shell 先查询全部 allocation，再查询新内部 plus bonds；完成整个 phase 后才检查 root cluster 是否完整。这样完成 K_r 后的 query 恰有 support radius>r，避免把 first exit 当成最后一次内部 query。
+
+其关键新估计是完成球内全部 history 后的原 source posterior
+
+\[
+ a_{N_r}\le m^{+K_r}(x_2)
+ \le\sum_{v\in K_r\setminus K_{r-1}}G_c(x_2,v)
+ \le C r^2/R.
+\]
+
+第一步使用主源的 joint pin ordering，把合法 history 与同一记录集的 all-plus/all-open history 比较。该最大 history 的物理 exterior 是两个**原 βc** Ising replicas 同号 plus pin，不能把物理 coupling 改成 2βc。current pairing 给 pinning bound，空间 Markov 性把整个球改成 24r²+2 个 shell sites；临界 IR 上界给最后一步。
+
+将剩余 source entropy log(1/a_Nr) 与后续 α² 和比较，并用原 J≤log R+C，得到同一个 Π_R、同一个 policy 下
+
+\[
+ \Pi_R(\operatorname{rad}>r)
+ \ge\frac{\varkappa_c[\log(R/(C r^2))]_+}{\log R+C'},
+ \quad
+ \liminf_R\Pi_R(\operatorname{rad}>\lfloor R^a\rfloor)
+ \ge\varkappa_c(1-2a),\quad0<a<1/2.
+\]
+
+四源 support 联合直径≤C₀R、每个 first-pair 选择分离≥ρR 是实际假设。终止靠 root cluster 几乎处处有限；entropy remainder 用有界 −a log a 支付。该结论没有 R 量级空间质量、任意 reveal policy 版本，也没有 d/α 正下界。将它与 arm 响应连接仍需要同一 query law 下的真正接触概率，空间远离本身不产生四臂事件。
+
+## 4. 原质量谱律与 native 全时间后验
+
+3.3.5 SL/FNC/NPG 的三个对象始终不同：原 ordered-source 单 current 的 marked odd native S；同端点权下 sourced-plus-vacuum 的完整正支撑分量 C；与两种几何独立的新原 spin/noise 样本。重复源保留 marked root，Gaussian query 保留 S 内坐标，rate q=w/λ 不在残图重算。它们不是 NS 原停止的 Dβ。
+
+SL 在 A=√q G√q∈[0,I] 的适当源谱概率 ν_R 下，使用参照 L_RE（E 为标准指数）得到真实 Laplace 恒等式
+
+\[
+ \int(1+ts)^{-1}\nu_R(ds)-E_{\mathcal Q_R}e^{-tq(C)}
+ =\mathcal A_R(t)/V_R
+  +E_{\mathcal Q_R}[e^{-tq(C)}(\Xi_C(t)-1)]\ge0.
+\]
+
+固定小强度的实际后验及实际 χ² 预算、第三阶删除身份与指数一阶尾，使同 SQ 的 δ_R→0 假设分支上 W₃(Law(q(C)),Law(L_RE))→0。单有第三矩有界不够；SL 另付了第三矩收敛和一致可积。谱逆一阶矩给连续参照的递减密度、两侧指数尾和一致 CDF 比较。未证明实际几何有固定幅度违例，不能据此排除该分支。SL 已明确记录与先发表 3.3.2 MS 的核心重合；本读者核对当前稿件的归属说明，没有把未重新读取的 MS 当成本次全文审稿。
+
+FNC 从已有 DX22/GX/NW 的固定剂量 scalar gain 接口出发，完整保留两个 filtration 的差过程漂移：小 filtration 的 posterior 在大 filtration 中不是 martingale。原 pin-FKG 的逐项正二次矩阵给 Eβ²≤J，进而得到 covariance 差的整段积分和 E sup_{t≤T}|Z_F(t)|²，而非从 sup_t E 直接交换期望。
+
+NPG 令 d_R 为上述两个质量 law 的 W₁ 距离，以 Laplace 测试的 Lipschitz 常数保留真实 damping，获得 J_R(t)/V_R≤θ_R+t d_R。再用原 Gaussian 线性估计的 MMSE≤K₀/T、conditional FKG 的正 envelope 方差比较、分别作用于两条 posterior 的 Doob 尾，得到
+
+\[
+ E\sup_{t\ge0}|Z_F(t)|^2
+ \le(42+36K_0)L_F^2
+ (\theta_R^{1/3}+d_R^{1/4})\to0,
+\]
+\[
+ \int_0^\infty E\sum_iq_i(a_i^F-c_i^F)^2dt
+ \le(3+4K_0)L_F^2
+ (\sqrt{\theta_R}+d_R^{1/3})\to0.
+\]
+
+θ_R=2δ_R−δ_R²；所有渐近仍沿同一 SQ 的假设分支。原 Wick 尾、CDF smoothing、裁剪及有限网将其升级为整个半轴 scalar/vector posterior transport、每个固定矩和明确可数紧化坐标 law。supremum 在期望内是新增内容；无权 covariance 全积分也有独立大时间支付。AS 的既有 all-strength 点时刻界、DX 的 fixed-dose 界及 MS 谱律在当前稿中分别归属。
+
+范围没有扩大为一般 Schwartz envelope、增长次数、微观 TV 或指数时间加权全积分。任意可测随机时刻只能取**既定过程的值**；把选时本身加入条件化是新 posterior，需另证。没有正 native 后验差异或正积分下界。上述 theorem 强化假设分支的必要条件，没有证明 Gaussian 性、分支存在、非高斯性或全场唯一极限。
+
+## 5. 两个单调捷径确实失效
+
+3.3.5 BC 在八点 cubic induced graph（四 spoke 加中性 square）保留原四-charge residue stopping law ζ₀、四个不同 marks、queried-zero 和 source-free 冷却 window。所有原 coupling 可以取同一个 βc。精确原 law 有 p₀=(1+t⁴)⁻²，冻结旧记录平均满足
+
+\[
+ \overline D(u)=\frac{t+b_u}{1+t b_u}-p_0b_u,
+ \quad b_u=t^3e^{-3u},\qquad
+ \overline D'(u)>0\quad\text{对全部有限 }u\ge0.
+\]
+
+这否定一般有限图、旧实际 stopping law 下逐 pair 删除损失的系数一 cooling contraction，不能把旧 law 换成匹配冷却后的 law 来回避。它不证明完整 Z³ 的反例、不否定所有 squared-loss 或 integrated retained Γ 单调性，也不说明现有指数包络锐利。其四源第四缺陷在 cooling 中恰为常数。
+
+NM 在三点零场 pair-ferromagnet、确定 hard leaf、完整原比例 rate q=b/max(Gb) 下给实际 Gaussian 时间增益回升。明确 r=9/10、s=1/2、b=(1,10⁷,0)，两个有限时间约 500 与 1000。先揭示重权叶子后的二值 Bayes gain 在小内部时间有严格有理正斜率，Gaussian 分类尾支付回到原有限实验的完整风险，故 J(t₂)−J(t₁)>10⁻⁶−2·10⁻⁶⁰>0。它清除全时间非增假设，未否定较弱 Grönwall 界、原 native 平均的特殊符号或 current hit 上界本身的符号；大系数和大时间也不是原三维固定强度反例。
+
+本读者没有重跑两稿的 checker；采用判断来自完整解析证明。同行 review 的实际执行角色按其自身记录保留，不冒记为本次独立执行。
+
+## 6. 只作有界定位的两个 entropy 文件
+
+energy record 已直接读取的 (1)–(11) 给出清楚的有限 tilt 机制：在原四-spin parity source lift 上增加确定能量 E，固定 baseline kernel 条件于 (p,E) 后，e^(−uE) 在每个 fiber 为常数，因而准确重建。宽度 Δ 的 quantization 使两向 KL≤u²Δ²/8、TV≤uΔ/4、物理 Fisher loss≤Δ²/4。隐藏 vacuum innovation 可这样支付，但已观察的原 source score 没有消失。该部分的直接代数可核；全文中的 optimal Θ(log R) 信息与 Θ(R³) 自适应局部 acquisition 下界，本轮未读完整证明/review，不登记采用或全文通过。
+
+majority-root 稿已直接读取的 (1)–(7) 保留 lower posterior 下的 annealed likelihood，而不是无条件 partition 平均；lost-root entropy bound 与 two-partition overlap 指明 pair increments 之外的依赖。已读 application 段明确 artificial hyperedge counterexample 不满足实际独立 free pair-Ising color law，正四点 cumulant 也是其范围标记；全文图样/奇异性证明本轮未读完，故不作该反例的新全审。其 (27) 的 full-graph ordered pair-coupling quadratic entropy budget使用改变的 interaction edges，不能把右侧压缩为远端 observed plane 的 pair response 平方。
+
+这两个文件及各自独审的实际源字节已保留，后续 entropy 路线若需实质采用，应先补足对应全文核读。当前 NS 路线不依赖其未核下界或反例。
+
+## 7. 接续判断与非主张
+
+保留本 unit P22 的有限桥边源响应及固定尺度 killed-tail 结论，继续瞄准原概率法则上的正捕获或将真实桥响应支付到 E(ℓ+q)。新同行接口提醒两点：source 信息有空间分散仍不足以产生 partner response；几何/后验预算必须保留实际 law 和真实残图，不能凭 cooling 或 Gaussian 时间直觉主张单调。
+
+本轮不把其它 unit 未变化的完整工作、所有旧 source 链或 P22 本 unit 稿件算成新全文复核。没有运行数学程序或旧诊断，没有发送论坛消息，没有修改任何仓库文件，没有本次 P23 数学作者贡献。十四份所选 proof/review 的接口核读通过仅在各自明确假设内成立；原 O1–O5 没有因此关闭。所有 fetched 对象的真实 identity、阅读角色和行范围见 sidecar；其自身 identity 由交付消息给出，避免循环自哈希。

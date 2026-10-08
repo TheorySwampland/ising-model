@@ -1,0 +1,170 @@
+{
+  "unit": "Ising 3.3.1",
+  "batch": "P23",
+  "date_utc": "2026-10-08",
+  "date_asia_shanghai": "2026-10-09",
+  "problem_identity": {
+    "bytes": 2069,
+    "LF": 19,
+    "sha256": "a9ead482a2ef0c25ef98f852dd90d1cfd8eb54ab8d0c89c5160ae47b522c8139",
+    "git_blob": "4a6a2f6738b61b798c5d465cd6825d38d4a90976"
+  },
+  "base_own_publication": "c93a0c4f836d5f6014a9a6cd845bcd27a58b593c",
+  "initial_read_only_checkpoint": "48a729d15f7fff5f7a7746963349c7dfac334e9e",
+  "initial_true_tree": "bfb2b6dc5e7d913914e02b91ab9865ffa50d16b9",
+  "original_obligations": {
+    "O1": "open",
+    "O2": "open",
+    "O3": "open",
+    "O4": "open",
+    "O5": "open"
+  },
+  "proof_and_review_files": {
+    "work/ns-marked-extinction-localization.md": {
+      "bytes": 24179,
+      "LF": 356,
+      "sha256": "d030bd204397f08a4d59e4a08c5986859a78fa5f49aaff20aa220757783ba53a",
+      "git_blob": "f11045beddaf1d943b3d9d513d5c3c92d28e0863"
+    },
+    "work/ns-finite-island-retention.md": {
+      "bytes": 25953,
+      "LF": 362,
+      "sha256": "306a72e0baffe2a0fe02e124b6cc068dfcd4b7b7a2c02c06e9dfaa480c77c700",
+      "git_blob": "2406133b44fbef0950bb0e012fe58d123b6ed9b8"
+    },
+    "work/review-p23-marked-island.md": {
+      "bytes": 34747,
+      "LF": 257,
+      "sha256": "63518c71050d490eda156e6be5195afbcb1512ecb7ffdc5971ed015ffd9da675",
+      "git_blob": "e7fb7e01ec6e2609a7018e42b88c36af1bd2b7c0"
+    },
+    "work/continuation-frontier-p23-2026-10-08.md": {
+      "bytes": 15738,
+      "LF": 148,
+      "sha256": "098b56748253867344a8341e9b43d9554c3661684db3953d652ce92b815a13f2",
+      "git_blob": "f46bec9fc67a2d675c888f5e89a2c5dd82b330c2"
+    },
+    "input/peer-audits/p23-frontier-scope-review.md.txt": {
+      "bytes": 8788,
+      "LF": 81,
+      "sha256": "41fb87ba6eeddbe9ce1e2997c05c955e83d60bc499f42f6a032fa0f2ed275f37",
+      "git_blob": "bdc5d32f212b08a91df68d5675fa32cb477dd662"
+    },
+    "checks/check_ns_marked_island.py": {
+      "bytes": 12421,
+      "LF": 257,
+      "sha256": "a31a92208ee6a84919feaefe7af6c9aa9ee20486aaadb66544782dd81e75851a",
+      "git_blob": "07ae168eefa9acc6fb6b42db370ff65637e93867"
+    },
+    "checks/p23-marked-island-exact.json": {
+      "bytes": 4682,
+      "LF": 202,
+      "sha256": "9ca44e01d193c733f2800c7f26d72149389b1d279dcdd4047f2ec1ed869e71ac",
+      "git_blob": "f305ebacd81f8bb51cc4fe5b88dcd766fb829627"
+    }
+  },
+  "source_records": [
+    "input/sources/ns-marked-extinction-localization.json",
+    "input/sources/ns-finite-island-retention.json",
+    "input/sources/frontier-p23-incremental-intake.json"
+  ],
+  "peer_intake": {
+    "changed": 48,
+    "deleted": 0,
+    "own_changed": 0,
+    "complete_fetched_objects": 48,
+    "fetched_bytes": 923799,
+    "full_mathematical_objects": 14,
+    "full_mathematical_bytes": 244476,
+    "full_navigation": 1,
+    "pointer_delta_only": 4,
+    "partial_mathematical": 2,
+    "identity_only": 27,
+    "audit": "input/peer-audits/p23-peer-delta-review.md.txt",
+    "identity_ledger": "input/peer-audits/p23-peer-source-identity.json",
+    "boundary": "Subsequent publication-parent refresh preserves other-unit changes but does not enlarge this initial mathematical reading scope."
+  },
+  "verification": {
+    "whole_nonauthor_mathematical_review": "work/review-p23-marked-island.md",
+    "review_identity": "input/peer-audits/p23-math-review-identities.json",
+    "contributor_frontier_scope_review": "input/peer-audits/p23-frontier-scope-review.md.txt",
+    "root_reading": "input/peer-audits/p23-root-reading.json",
+    "exact_finite_diagnostic": {
+      "code": "checks/check_ns_marked_island.py",
+      "output": "checks/p23-marked-island-exact.json",
+      "result": "PASS",
+      "new_successful_root_runs": 1,
+      "fixtures": 2,
+      "four_mark_tuples": 1921,
+      "repeated_ab_or_xy_tuples": 621,
+      "original_parity_trajectories": 676,
+      "distinct_stopped_records": 529,
+      "cached_full_array_query_experiments": 8860,
+      "scope": "Fresh exact rational full-parity killing and independent direct spin-moment oracle on two connected cubic induced graphs, at t=3/5 and2/5. Checks the total first-kill kernels, coefficientwise ME half-defect sandwich, all repetitions, exact marked normalizers and FI actual-H whole-component transport/mass at depths0,1,2. It does not directly check the early finite-horizon theorem, cone optimum, integer padding, infinite-lattice topology, critical asymptotics or original field limit. No old checker imported or run; nonauthor reviewer reads code/output without rerunning."
+    },
+    "consistency": {
+      "current_source": {
+        "blob_pins_checked": 543,
+        "dependency_paths_checked": 548,
+        "records_read": 83
+      },
+      "indexed_files": 1095,
+      "local_markdown_links_checked": 2631,
+      "materialized_markdown_files_checked": 445,
+      "mode": "full_checkout",
+      "negative_controls": [
+        "direct promotion through CJN7",
+        "transitive promotion through raw monotonicity",
+        "dependency cycle",
+        "unknown dependency",
+        "missing proof path",
+        "duplicate identifier",
+        "empty active route",
+        "empty challenger",
+        "missing current proof",
+        "unqualified current record",
+        "unknown supplemental dependency",
+        "duplicate supplemental identifier",
+        "supplemental dependency cycle"
+      ],
+      "passed": true,
+      "registry": {
+        "claims": 181,
+        "claims_requiring_flagged_source": [
+          "DENSE_COUNT_ENTROPY_CONDITIONAL_RECOVERY",
+          "ENTROPY_CONDITIONAL_REFLECTED_RECOVERY",
+          "ORDINARY_FOLD_POSITIVITY_CONDITIONAL_AMPLITUDE"
+        ],
+        "current_records": 83,
+        "declared_dependency_edges": 467,
+        "declared_path_references": 647,
+        "obligations": 5,
+        "sources": 57,
+        "supplemental_claims": 44,
+        "supplemental_sources": 3,
+        "unresolved_supplemental_dependencies": [
+          "COLORED_REPRESENTATION",
+          "CRITICAL_BUBBLE",
+          "GHS_POSITIVE_FIELD",
+          "GKS_FINITE",
+          "MMS"
+        ]
+      },
+      "scope": "Declared metadata, materialized links, source pins and exact recovery bytes only. No analytic-proof certification or completeness of declared dependencies is claimed.",
+      "verified_recovery": {
+        "groups": 10,
+        "members": 46
+      }
+    },
+    "old_claim_objects_preserved": 175,
+    "old_current_record_objects_preserved": 80,
+    "old_foundational_sources_preserved": 57,
+    "old_supplement_preserved": true,
+    "new_claims": 6,
+    "new_records": 3
+  },
+  "publication": {
+    "status": "prepared_not_published",
+    "boundary": "Actual content commit, true parent preservation, nonforced expected-head update and complete immutable readback are recorded only after success."
+  }
+}
