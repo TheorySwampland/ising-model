@@ -2,7 +2,7 @@
 
 Date: 2026-10-08. Starting repository revision: `220b5e1`. The unit's `ENTRY.md`, `input/README.md`, and complete `input/problem.md` have been read. The full bulk proposition remains the target; starting the unit is not a substitute for solving that proposition.
 
-This record preserves successive research decisions. Statements of what remained open at an earlier stage are superseded by the later continuation sections and the current [status](../output/status.md). Signed third-response double summability now gives \(C^3\) softened pressure and uniform score moments. Complete physical slabs have unrestricted quadratic logarithmic affinity bounds. The latest continuation also identifies generic rational-line counterterms, logarithmic proximity of the collision component to its own odd graph, and exact localization of the endpoint cost to its charged skeleton. The complete bulk proposition remains unresolved.
+This record preserves successive research decisions. Statements of what remained open at an earlier stage are superseded by the later continuation sections and the current [status](../output/status.md). The latest results give \(C^{3,1/11}\) softened pressure, complete diffuse-score Laplace and Rényi limits, and inhomogeneous energy-row white noise. Physical mixed slabs have outgoing order-two Rényi control, and rational ribbons have uniform mesoscopic transverse response. With probability \(1-O(R^{-1})\), every occupied even-current component inside the sampled collision component has logarithmic size. Fixed-root neutral branches are controlled without a joining penalty, while exact terminal-core obstructions delimit further cancellation. The complete bulk proposition remains unresolved.
 
 ## First question
 
@@ -510,8 +510,82 @@ This is a concrete improvement: arbitrarily many bridge-attached vacuum plaquett
 
 The same factorization gives \(\mathbb E_{\rm crit}e^{-\tau T_W^{\rm sk}}\le Q_\tau/Q_0\), with \(T_W^{\rm sk}\le6|K_{\rm sk}\cap V(W)|\). The thermal staircase therefore forces compact contact of the charged skeleton itself, excluding zero-residue decorations. There is also an exact residue-vacuum clearing protocol whose averaged remaining Ising deficit equals this skeleton's mark-avoidance transform. Per-site rates \(6\tau_R\) and \(6\tau_R/\log R\) give respectively a vanishing relative deficit and the upper limit \(e^{-4t}\), with the original four smooth profiles retained. These are fixed-scale free-box limits; no infinite exterior-flow record is constructed. The [non-author full review](critical-response-localization-review.md) and research-lead reconstruction passed, with its final unused-symbol removal recorded by exact hash comparison. This batch is committed at `c138764`.
 
-## Next research input
+## Frontier after the third-response continuation
 
 The bulk question is now a quantitative bound on the original charged-skeleton deletion cost, further source-entropy compensation, or another lower estimate that survives critical field normalization. The logarithmic parity reduction isolates long chains of odd components as the remaining spatial problem. Compact skeleton contact is an actual relative response, but its mass-dependent scale and the unknown fourth amplitude still prevent a non-Gaussian limit theorem.
 
 For the defect, the stronger pointwise signed Gaussian triangle, fourth and higher pressure regularity, sharper projected relative entropy, positive entire-line overlap, and the second inverse-gap endpoint remain separate questions. The generic line counterterm identifies microscopic word dependence without proving rotational isotropy, a sharper absolute ribbon bound, or a displacement Ward identity. Full-mesh bulk convergence, all Schwartz moments, pure-power normalization, non-Gaussianity, and full Möbius covariance remain the unchanged completion requirements.
+
+## Weighted response and Hölder continuation
+
+The [weighted line theorem](../work/weighted-line-response.md) replaces a norm-only outward reference by one sensitive to the coefficient distribution. On doubled row endpoints, set \(P=\sqrt{|d|}G_c\sqrt{|d|}\) and let \(S\) swap the endpoints of each bond. The finite positive reference satisfies \(P_s'\le P_sSP_s\) entrywise. Cooperative comparison with \(P_0(I-sSP_0)^{-1}\) controls its Hilbert–Schmidt norm; no semidefinite ordering is inferred. The resulting centered score obeys
+
+\[
+\log\mathbb E e^{\lambda X_d}
+\le\frac{\|P\|_{\rm HS}^2\lambda^2}{4(1-|\lambda|\|P\|_{\rm op})},
+\qquad |\lambda|\|P\|_{\rm op}<1.
+\]
+
+The operator norm is at most \(C\|d\|_\infty[1+\log(\|d\|_2/\|d\|_\infty)]\), and hence vanishes for diffuse bounded-square-mass arrays. A finite-head and small-tail decomposition gives all real exponential moments for each fixed square-summable score.
+
+The companion [analytic derivation](weighted-row-analytic-response.md) uses the weighted scalar potential \(a(d)=\sup_i\sum_j|d_j|/(1+|i-j|)\). The earlier third-response proof inherits any finite positive reference with the same row propagator bound. It therefore gives the uniform quadratic log-moment error \(C|\lambda|^3\|d\|_\infty\|d\|_2^2\) over an interval growing like \(1/a(d)\). For diffuse bounded-square-mass directions whose variance converges to \(v\), this removes the inward-direction restriction from the Gaussian theorem and gives locally uniform entire moment generating functions. When \(v>0\), it also proves moderate deviations for \(b_N\to\infty\) with \(b_Na(d_N)\to0\). For admissible alternatives it identifies every real likelihood power and both finite positive-order Rényi limits \(\alpha v/2\). No infinite enhanced-line Gibbs state is used.
+
+The [Hölder addendum](signed-third-response-holder.md) gives another response gain. The local fourth-cumulant diameter bound, summed over one position, controls a fixed third cumulant's profile change by \(C\delta/(1+\operatorname{diam})\). Balancing the \(O(\delta R)\) partial sum with the established \(R^{-1/10}\) tail gives exponent \(1/11\). Thus \(p\in C^{3,1/11}\), both approximations have the same modulus, and they converge in \(C^{3,\gamma}\) for every \(\gamma<1/11\). No fourth derivative, endpoint Hölder-norm convergence, or pressure analyticity is asserted. The [canonical probability review](weighted-line-response-review.md), [analytic review](weighted-row-analytic-response-review.md), [Hölder source and canonical review](signed-third-response-holder-review.md), and full research-lead reconstructions passed. This batch is committed at `6bff99e`.
+
+## Nonstationary energy-field continuation
+
+The [inhomogeneous row theorem](inhomogeneous-row-limit.md) treats deterministic signed backgrounds that may vary at every scale, including off-row couplings. Define the centered field \(\mathsf Z_N=N^{-1/2}\sum_i(E_i-\mu_NE_i)\delta_{i/N}\) and the signed susceptibility measure \(\rho_N=N^{-1}\sum_i(\sum_jC_N(i,j))\delta_{i/N}\). Symmetric covariance localization has error \(O(N^{-1})\) for every pair of Schwartz tests. Vague limits of \(\rho_N\) have a density bounded above and below by positive constants; positivity comes from quadratic-form coercivity, not positivity of the finite row sums.
+
+The fields are tight in a fixed Hermite Hilbert space. Every vague susceptibility limit \(a(x)dx\) gives the white-noise law with covariance \(\int a fg\), and the full field sequence converges if and only if its susceptibility measures do. Weighted score estimates pass every mixed Schwartz moment, every joint complex Laplace transform on compact sets, and every finite Hilbert-norm moment. The theorem does not realize all candidate intensities, identify the two-component vector process, or describe the three-dimensional bulk spin law. Two full-file reviews and the research-lead reconstruction passed; the [written audit](inhomogeneous-row-limit-review.md) records them. This batch is committed at `ae24a11`.
+
+## Even-component cardinality continuation
+
+The [even-current theorem](../work/even-current-component.md) improves geometric proximity to actual component size. Conditional on total parity before joining, every occupied even edge has full conditional opening probability at most \(1-\operatorname{sech}(2\beta_c)\). An exact orthant-averaged Pólya unit flow, combined with the primary infrared sum rule in its checked single-count Hamiltonian normalization, gives \(\beta_c\le95/288\). Therefore the even support is dominated by Bernoulli \(3/16\) on the original cubic lattice. Contracted odd-graph degrees play no role in this domination.
+
+A root-six, later-five branching exploration gives tail \(2e^{-n/500}\). Dividing by the exact four-source joining probability retains its \(CR^3\) cost. The critical internal-record passage and the existing radius screen then show
+
+\[
+\nu_R\!\left(\max_{z\in K}|C_{\rm ev}(z)|\le\lceil10000\log R\rceil\right)
+\ge1-C/R.
+\]
+
+After these even components are contracted, each vertex of the remaining odd-edge multigraph represents \(O(\log R)\) original vertices and has degree \(O(\log R)\) on the same event, including loops and parallel edges. Actual even bridges and simple-path overhead are logarithmic. Assigning each even component to one of its odd vertices loses only one logarithm in occupation, improving compact odd contact to \(c/\kappa_R\). The total number of contracted vertices and the number and geometry of odd steps remain uncontrolled; no source-scale tightness follows. The [full review](even-current-component-review.md), research-lead reconstruction, and separate primary-source check passed. This batch is committed at `7be1f4f`.
+
+## Neutral branch and terminal-core continuation
+
+The [pruning theorem](../work/source-core-pruning.md) keeps the exact source normalization while removing a neutral branch at a deterministic attachment. Its complete-record probability divided by the matching vacuum probability is \(Q_{G\setminus B}/Q_G\le1\). Revealing the branches containing prescribed vertices gives disjoint records, hence inclusion-moment domination without a four-point rarity cost. The zero-charge flow/current coupling and the credited diagonal free-graph screen yield \(G_c(a,z)^2\) occupation and an inverse-linear radius tail. Averaging the uniform estimate over the original sampled source tuple shows that neutral branches at its four endpoints disappear at source scale.
+
+Pruning all neutral pendant blocks has a different exterior: vacuum residue flow on the edge-deleted graph conditioned not to connect distinct retained core vertices. Its exact entropy chain rule is valid, but an induced 44-vertex uniform-coupling cubic graph makes this exterior's mean degree exceed the full vacuum mean. A second induced cubic family fixes the four sources and places an admissible neutral cycle at a root; a complete record becomes more likely than in vacuum after conditioning that root to belong to the source skeleton or terminal core. The record includes zero-edge conditions, so the example does not refute every conditional inclusion, moment, radius, or constant-factor estimate.
+
+These results rule out two specified pointwise substitutions while leaving useful averaged compensation and homogeneous critical geometry open. They do not give a positive normalized fourth amplitude. The [complete four-manuscript review](source-core-pruning-review.md), a separate factorization/counterexample check, and research-lead reconstruction passed. The diagonal current screen was also read at its full free-graph and reflected interfaces. This batch is committed at `6da6a94`.
+
+## Mixed-slab entropy continuation
+
+The [physical mixed-slab theorem](../work/mixed-slab-entropy.md) gives a genuine finite-strength entropy result, with its direction retained. If the left and right exterior amplitudes are \(s,t\) and the entire central amplitude is \((s+t)/2\), its slab law \(Q_{s,t}\) satisfies
+
+\[
+D_2(Q_{s,t}\Vert P_s),\quad D_2(Q_{s,t}\Vert P_t)
+\le16\beta_c\max(s,t)h+L_{N-h}(t-s)^2.
+\]
+
+The boundary half-weights are essential. Squaring the mixed density and dividing by a uniform endpoint leaves the admissible central kernel \(T_t\), rather than an extrapolated amplitude. Self-adjointness moves its power onto the controlled boundary vector and cancels the remaining inverse factor. The estimate holds at finite width and passes by finite observations to the canonical slab, for every \(h<N\).
+
+A central slab-measurable tilt and the variational inequality \(D(R\Vert P)\le2D(R\Vert Q)+D_2(Q\Vert P)\) extend the outgoing entropy estimate to any admissible central amplitude. This includes literal one-sided unit-strength sources. Both exterior-swap entropies are also bounded. The thickness cost is not claimed quadratic in \(t-s\), and no endpoint-to-endpoint entropy estimate follows from an entropy triangle inequality.
+
+The [conditional-susceptibility identity](slab-entropy-transfer.md) retains the hidden variance transported to a different observed law. An exact finite-strip identity equivalently leaves the reverse divergences from the endpoints to the mixed state. Those are still missing, so the old endpoint entropy window's factor \(N\) is unchanged. The [independent source and canonical review](slab-entropy-score.md#final-canonical-review), second [written review](mixed-slab-entropy-review.md), and research-lead reconstruction passed. This batch is committed at `5ed1562`.
+
+## Uniform transverse continuation
+
+The [ribbon comparison](ribbon-width-comparison.md) treats the full transverse lattice quotient for a fixed longitudinal word. A balanced digital connector stays within a fixed tube of its straight segment; the swept sheet therefore has separation controlled by \(\delta_v(d)\), uniformly even when the longitudinal component is large. This gives a direct band-to-half-sheet pressure comparison through the critical boundary modulus. Isolated translation pressure is zero for every integer shift, including nonprimitive torsion phases.
+
+Actual changes of the two opposite boundaries also give a mixed pressure bound \(C_P|u|_1|z|_1/(1+\delta_v(d))\) with an explicit separation threshold. The source size is at most \(|P||u|_1\), and the inverse-square propagator sum is uniform in longitudinal phase. Discrete interpolation with the existing absolute logarithm-squared bound yields pressure variation \(C_P|a|_1\log(2+\delta)/\sqrt{1+\delta}\) for \(|a|_1\le\delta/2\). In particular every offset of size \(\delta^{1/2-\varepsilon}\) changes the pressure by \(o(1)\), uniformly in direction. Longitudinal torsion-phase differences have the sharper \(O(1/\delta)\) bound.
+
+The pressure limit is taken first for each fixed displacement and offset; the surviving constants make the resulting inequalities uniform. No finite-length remainder is declared uniform for growing widths. Converting a growing repeated word into long coordinate blocks still has uncontrolled filling and counterterm costs, so the absolute one-logarithm question remains open. The [geometric comparison review](ribbon-transverse-comparison-review.md), [curvature and growing-offset review](ribbon-transverse-curvature-review.md), and research-lead reconstruction passed. This batch is committed at `8da8f51`.
+
+## Next research input
+
+For the bulk, the next useful estimate must control the actual charged geometry or its averaged deletion cost strongly enough to retain a positive critical fourth amplitude. Even components inside the collision component now have logarithmic size with probability \(1-O(R^{-1})\), and endpoint-attached neutral branches are negligible at source scale. Long odd-edge chains, neutral attachments at adaptive internal roots, and excursions within retained source-bearing blocks remain. The exact core exterior suggests retaining its separation-conditioned entropy compensation rather than importing an ordinary-domain sign. Neither finite induced-graph obstruction rules out an averaged theorem using the full homogeneous critical model.
+
+For the defect, the stronger row Laplace and Hölder results leave fourth pressure differentiability and extensive spatial response open. Physical mixed-state entropy has advanced, while reverse mixed-state divergences, the endpoint entropy length factor, entire-line overlap, and the vector's second inverse-gap moment remain. Uniform mesoscopic ribbon flatness still does not give an absolute one-logarithm tension or a shape Ward object. Full-mesh bulk convergence, every Schwartz moment, the existential pure-power normalization, non-Gaussianity, and full Möbius covariance remain the unchanged completion requirements.
+
+The [final integration review](response-geometry-integration-review.md) passed the actual navigation and frontier statements after checking the variance hypotheses, concentration interval, mixed-state divergence directions, sampled-component restriction, and contracted-vertex meaning. The six scientific batches retain their independent proof reviews; no earlier numerical calculation or completed proof was rerun.

@@ -99,7 +99,7 @@ Intersecting this common good event with the imported thermal contact event give
 \ge\frac{c}{\kappa_R},
 \]
 
-outside an event of probability \(C/R+CR^{-2}\). This verifies (19). Since \(L_R/R\to0\), the shell enlargement stays in a fixed compact physical region disjoint from the source supports. Neither the thermal parameter nor the four profiles is changed, and no divergence of \(1/\kappa_R\) is inferred.
+outside an event of probability \(C/R+CR^{-2}\). This verifies (19). Since \(L_R/R\to0\), the shell enlargement stays in a fixed compact physical region disjoint from the source supports. Neither the thermal parameter nor the four profiles is changed, and no quantitative growth rate for \(1/\kappa_R\) is inferred.
 
 ## Unit-flow energy
 

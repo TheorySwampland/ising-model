@@ -8,7 +8,7 @@ Pass. The fixed-attachment record comparison, inclusion moments, vacuum-current 
 
 The final files explicitly handle the two setup qualifications: the charged normalizer is positive, and conditioning or division by a record mass is used only for positive-weight records. Zero-weight records have zero mass under both laws. The infrared constants were corrected to use \(K_*=2K_{\rm IR}\) when passing from the standing denominator \(1\vee r\) to \(1+r\). The opening of the root-conditioning section now restricts its obstruction to the complete-record comparison. No unresolved correction remains.
 
-The finite graph geometries and polynomial signs were checked analytically. A separate independent read agreed on the terminal-core fiber, entropy signs, and the first cubic example. No numerical calculation, scan, or previously passed proof was rerun for this review.
+The finite graph geometries and polynomial signs were checked analytically. A separate independent read agreed on the terminal-core fiber, entropy signs, and the first cubic example. Its subsequent actual-file check also passed canonical (23)–(25) and the complete root-conditioning source, including the induced paths, both occupation masses, contraction limit, conditional record ratios, and final scope wording. No numerical calculation, scan, or previously passed proof was rerun for this review.
 
 ## Complete branch record
 
