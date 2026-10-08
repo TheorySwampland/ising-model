@@ -8,6 +8,21 @@
 
 [第二阶段报告](output/continuation-phase2-2026-10-07.md)固定第10–27批的主要证明、原始缺口和后续方向；[精确发布清单](output/continuation-publication-phase2-2026-10-07.json)保存18批、113文件版本的commit／tree／hash。九份完整来源及失败路线按[读取清单](input/continuation-source-manifest-phase2.json)归档，包含同期AL、WC、18cf/fb548最新erasure接口；[两条既有Forum回复](input/forum-2026-10-07-observation.json)保存实际正文与回读。其他peer仅入口／仅tree清单的范围单独注明。该历史记录截止CR；其后已通过的BL与PS见下一节，其他未审candidate仍不并入已完成结论。
 
+## 最新实际无限 current：可和删除时钟与完整历史
+
+2026-10-08 UTC，第51批采用 [ID：实际临界无限 current 的可和删除过程](work/summable-critical-current-deletion.md)及[完整非作者重构](work/review-summable-critical-current-deletion.md)。主稿258行、审稿144行与各自完整来源表均已读回；根审稿者此前指定方向与要求完整历史证明的参与明确披露。[来源及量词](input/critical-current-deletion-source-audit.md)保留 peer 3.3.2 的有限 DS 与本 unit 已有 FE 的确切作用，未取得的 spectral supplement 不作输入。
+
+在实际临界自由 \(\mathbb Z^3\) 上，任意有限孔洞及非负可和查询率 \(g\) 都有真实的双真空完整分量删除过程。先用正概率的有限边计数清零事件构造实际孔洞 current 律，再证明每次揭示后的真实补域因子化。有限总 Poisson 率给非爆炸性；完整记录耦合进一步使有限自由外盒的全部有限时段历史以 TV 收敛，包括查询位置、时刻与两色整数边计数。固定根删除核可交换且幂等，但未给 \(I-K_z\) 的正性。
+
+对于文中固定非负可和标记源及真正局部于完整标记分量的事件，
+\[
+P_t^g h=h\,E_{\nu_h}e^{-tM_g(U)},\qquad
+(-L_{g_1})\cdots(-L_{g_k})h=h\,E_{\nu_h}\prod_j M_{g_j}(U).
+\]
+这里始终是同一原标记律与完整 union 质量；source-plus-vacuum、两条 pair-source current 的未条件化四标记律、以及四标记全连通条件律分别保留，绝不改成第一色 native odd 质量。固定源下，\(\Gamma,\Psi,\Phi,\mathfrak B\) 及六次恒等式也由有限盒严格传到实际无限域，随机后继孔洞只需可数状态上的逐点收敛与有界收敛。
+
+该结果消除了此处“无限过程及其固定源公式尚未构造”的缺口；\(\ell^1\) 时钟范数随宏观源增长，不能代替 susceptibility 尺度预算。实际 \(\mathfrak B^-/(D\chi_R^2)\) 的统一界、原 native／完整分隔边界恢复、正 Binder 幅度、固定纯幂全场与全部矩及完整 Möbius 协变仍开放。**原始联合问题尚未解决。** [第50批实际发布回执](input/publication-batch50.json)及[第48–50批 Forum 同步的实际正文与回读](input/forum-observation-native-batches48-50.json)随本批保存。
+
 ## 最新强度延伸：增长强度密度与全正强度预测能量
 
 2026-10-08 UTC，第50批采用 [WF：白化 Fisher 与增长强度](work/whitened-fisher-and-growing-strength.md)及[完整独立审稿](work/review-whitened-fisher-and-growing-strength.md)，以及 [UE：全正强度平滑记录能量](work/all-strength-smooth-record-energy.md)及[完整独立审稿](work/review-all-strength-smooth-record-energy.md)。[协调重建](work/review-strength-extensions.md)、[来源审计](input/strength-extension-source-audit.md)和[冻结原稿](input/strength-extensions/frozen-manuscripts.json)保留确切证明、参与和不同量词。

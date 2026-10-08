@@ -14,6 +14,8 @@
 
 ### 补充背景
 
+2026-10-08 UTC，第51批[ID实际无限current可和删除过程](work/summable-critical-current-deletion.md)与[完整非作者重构](work/review-summable-critical-current-deletion.md)已采用。由实际有限孔洞current律、完整补域因子化和有限总Poisson率构造原过程，完整有限时段历史以TV由自由外盒收敛；同一原标记律的Laplace／混合生成元公式及固定源Γ、Ψ、Φ、B六次恒等式均严格传到无限域。source-plus-vacuum、四标记未条件律与全连通条件律分别保留，未改成native odd。先前范围沟通及[精确来源](input/critical-current-deletion-source-audit.md)明示；[第50批真实发布](input/publication-batch50.json)和[Forum同步回读](input/forum-observation-native-batches48-50.json)已存。临界B负部的susceptibility统一界、原native／边界恢复、正Binder幅度、固定纯幂全场和全部矩及完整SCT仍开放；原始联合问题尚未解决。
+
 2026-10-08 UTC，第50批[WF白化Fisher与增长强度密度](work/whitened-fisher-and-growing-strength.md)和[UE全正强度平滑记录能量](work/all-strength-smooth-record-energy.md)，连同两份完整独立审稿已采用。WF在同SQ原δ→0下覆盖α≤[log(1/δ)]^η、η<1/9；UE在目标落于固定profile可观测支持内时，对全部有限α>0一致关闭完整G/E有限带噪平滑记录的未归一预测能量差。各自保留准确假设及R→ε→J；UE不延伸原dependent保留阈值或条带外目标恢复。[来源和参与](input/strength-extension-source-audit.md)、[协调重建](work/review-strength-extensions.md)、[第49批实际发布](input/publication-batch49.json)已归档。原native／完整边界恢复、实际正Binder幅度、固定纯幂全场与全部矩及完整SCT仍开放；原始联合问题尚未解决。
 
 2026-10-08 UTC，第49批[NI原native初始磁化预算](work/weighted-native-initial-magnetization.md)与[RP固定profile及原保留平滑记录](work/bounded-profile-retained-smooth-sufficiency.md)，连同两份完整独立审稿已采用。NI控制同一原native记录后的weighted initial cost与G/E新增能量差；RP在同SQ原δ→0条件下关闭每固定有界强度的完整profile有限带噪记录，并在αL≤1/4下关闭原q=1/2保留记录。固定正厚度条带可以使用；微观平面所需至少c√R的profile高度不在假设内。[来源及精确参与](input/native-and-retained-source-audit.md)、[协调重建](work/review-native-and-retained-profile-chain.md)、[第48批实际发布](input/publication-batch48.json)已归档。完整边界恢复、实际正Binder幅度、固定纯幂全场与全部矩及完整SCT仍开放；原始联合问题尚未解决。

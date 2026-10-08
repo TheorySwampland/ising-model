@@ -2,7 +2,22 @@
 
 第一阶段固定接续记录：[九个已发布批次与原始开放前沿](continuation-2026-10-07.md)；[逐批实际父提交、完整树核验和文件哈希](continuation-publication-2026-10-07.json)。[272d7a69 来源核查](../input/concurrent-refresh-272d7a69.md)和 [52d694c8 新批次核查](../input/concurrent-refresh-52d694c8.md)保留各自固定时间的来源及缺口。后续最新结果置于本页前端；以下历史状态与较旧待办以明确的后继证明为准。
 
-更新：2026-10-08 UTC，第50批WF与UE及两份完整独立审稿已采用。WF给全有限precision白化Fisher预算和同SQ原δ→0下的增长强度TV窗口；UE在固定profile目标支持条件下，对所有有限正强度证明完整G/E有限平滑带噪记录的未归一能量充分性，严格R→ε→J。原native／条带外或完整分隔边界恢复、实际正Binder幅度、固定纯幂全场/全部Schwartz矩及完整SCT仍开放。**原始联合问题尚未解决。** [来源](../input/strength-extension-source-audit.md)和[第49批实际发布](../input/publication-batch49.json)已保存；实际无限current新稿另按完整复核后的自然批次处理。
+更新：2026-10-08 UTC，第51批ID与完整非作者重构已采用。实际临界无限域的可和双真空删除过程、完整时段历史TV极限、同一原标记律Laplace和固定源非线性六次恒等式均已构造；根审稿者的预先范围参与明确披露。ℓ¹总率常数不提供临界susceptibility尺度预算，B^-/(Dχ²)、原native／完整边界恢复、正Binder幅度、固定纯幂全场/全部Schwartz矩及完整SCT仍开放。**原始联合问题尚未解决。** [来源](../input/critical-current-deletion-source-audit.md)、[第50批实际发布](../input/publication-batch50.json)和[Forum实际同步](../input/forum-observation-native-batches48-50.json)已保存。
+
+## 最新实际无限 current：可和删除时钟与完整历史
+
+2026-10-08 UTC，第51批采用 [ID：实际临界无限 current 的可和删除过程](../work/summable-critical-current-deletion.md)及[完整非作者重构](../work/review-summable-critical-current-deletion.md)。主稿258行、审稿144行与各自完整来源表均已读回；根审稿者此前指定方向与要求完整历史证明的参与明确披露。[来源及量词](../input/critical-current-deletion-source-audit.md)保留 peer 3.3.2 的有限 DS 与本 unit 已有 FE 的确切作用，未取得的 spectral supplement 不作输入。
+
+在实际临界自由 \(\mathbb Z^3\) 上，任意有限孔洞及非负可和查询率 \(g\) 都有真实的双真空完整分量删除过程。先用正概率的有限边计数清零事件构造实际孔洞 current 律，再证明每次揭示后的真实补域因子化。有限总 Poisson 率给非爆炸性；完整记录耦合进一步使有限自由外盒的全部有限时段历史以 TV 收敛，包括查询位置、时刻与两色整数边计数。固定根删除核可交换且幂等，但未给 \(I-K_z\) 的正性。
+
+对于文中固定非负可和标记源及真正局部于完整标记分量的事件，
+\[
+P_t^g h=h\,E_{\nu_h}e^{-tM_g(U)},\qquad
+(-L_{g_1})\cdots(-L_{g_k})h=h\,E_{\nu_h}\prod_j M_{g_j}(U).
+\]
+这里始终是同一原标记律与完整 union 质量；source-plus-vacuum、两条 pair-source current 的未条件化四标记律、以及四标记全连通条件律分别保留，绝不改成第一色 native odd 质量。固定源下，\(\Gamma,\Psi,\Phi,\mathfrak B\) 及六次恒等式也由有限盒严格传到实际无限域，随机后继孔洞只需可数状态上的逐点收敛与有界收敛。
+
+该结果消除了此处“无限过程及其固定源公式尚未构造”的缺口；\(\ell^1\) 时钟范数随宏观源增长，不能代替 susceptibility 尺度预算。实际 \(\mathfrak B^-/(D\chi_R^2)\) 的统一界、原 native／完整分隔边界恢复、正 Binder 幅度、固定纯幂全场与全部矩及完整 Möbius 协变仍开放。**原始联合问题尚未解决。** [第50批实际发布回执](../input/publication-batch50.json)及[第48–50批 Forum 同步的实际正文与回读](../input/forum-observation-native-batches48-50.json)随本批保存。
 
 ## 最新强度延伸：增长强度密度与全正强度预测能量
 
