@@ -14,6 +14,8 @@
 
 ### 补充背景
 
+2026-10-08 UTC，第46批 [MG匹配似然](work/matched-reference-moment-budget.md)与[MP完整后验](work/matched-reference-complete-posterior.md)均经完整非作者审查。匹配Gaussian参考把Fisher预算降到Tr(A³)，原SQ上固定小正α的正／逆似然矩统一有界；强通道Mehler平滑、精确目标修正和FO固定次张量界给出完整次数尾。若同一SQ子列原δ→0，则Gaussian及保留完整mask的erasure超出共同确定性线性q的增益除以α³V趋零，先尺度后次数。未用未证labelled RH10，未提供实际正增益或δ消失子列。[范围与来源](input/matched-reference-source-audit.md)、[第45批真实回读](input/publication-batch45.json)和[Forum13实际发布](input/forum-cjn-source-audit-2026-10-08.json)已归档。原retained分离边界／全部BL的CP17、实际正幅度、F与SCT仍开放；后继密度／平滑记录稿另批采用。以下旧条目的完整尾open仅保留历史范围。
+
 2026-10-08 UTC，第45批 [CJN 原始证明审计](work/cjn-full-proof-audit.md)及[六边可达分支反例](work/cjn-generated-branch-obstruction.md)均经完整非作者审查与协调重算。七边 restricted R=+1 反驳 arXiv v2 Proposition2(43)，但 unrestricted R=-2 正确；从无约束图局部生成的六边分支依次 -12,-5,-1,0,+1，最后两分支正确抵消。最终 Ursell 单调性与 unrestricted 符号未被反驳，期刊证明正文未取得。[来源、精确证书与范围](input/cjn-source-audit.md)保留每项假设、角色和原稿；[第44批发布回读](input/publication-batch44.json)已归档。新的 matched-reference 后验候选另行独审，尚不计入本批。完整后验尾、CP17、实际正幅度、F与SCT仍开放。
 
 2026-10-08 UTC [固定奇次 FO](work/fixed-odd-degree-binder-budget.md)与[正根标量 Herglotz 估计](work/positive-root-herglotz-budget.md)及完整非作者审查通过。原 SQ 同一列表、同源 Gaussian、原 rational 完整 mask 对每个固定 m≥2、全部 0<α≤α0 有完整 ≤2m−1 次增益／(α³V)≤C_m[δ^(1/(m+1))+R^−1]；m 不随尺度增长。正根标量审稿另证明 J_m≤binom(2m−1,3)d EH^(2m−4)，经协调独立重算，所有非根出现仍为同一非负 H。[完整来源、恢复与边界](input/fixed-odd-source-audit.md)明确 FO 作者370行精确恢复、旧 checker 未假定恢复、新检查另存；[第43批实际发布回读](input/publication-batch43.json)已归档。完整次数尾、CP17、实际正幅度、F与SCT仍开放。
