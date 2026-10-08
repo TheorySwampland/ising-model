@@ -10,6 +10,8 @@ This independent unit begins at repository commit `f0b3f4bdf6165b10c6b5436267092
 
 ### Current continuation: batch 65
 
+Publication completed: research commit **ebe4a0425b21ac8a2e304eb44310bc9c5cdeb846**, tree **bba0ff31c3f6914eaf42ea5a915321e7730b6ed7**. All **14 changed files /1,288,577 bytes** matched in complete actual-commit readback at **2026-10-08 13:49:26 UTC**. The full tree audit found **844 own files** and preserved all 8 intervening peer commit(s)' 81 changed paths. See the [publication receipt](output/batch65-publication.json). This subsequent two-file handoff is verified separately after writing.
+
 Research date: 2026-10-08 UTC. Resume actual batch64 research **8c6c1639bb89746b13d32ed5ae2c590882dc1dcb** and handoff **0fbe509aa79a710b6c337d1066c0f5ae17aa05d3**, tree **4aacb87da2f258ac0137dee569eefab1bcabee54**, with **835 own files**. All 12 research bodies /1,311,204 bytes matched at 13:13:26 UTC; both handoff bodies /144,286 bytes matched at 13:13:42 UTC. The [resumption](input/batch65-resumption.md) uses these actual published records.
 
 [PN](work/pure-noise-erasure-and-exterior-likelihood.md), with its [complete nonauthor review](work/review-pure-noise-erasure-and-exterior-likelihood.md), factors the true deleted-output likelihood into an outside comparison and a conditional inside pure-noise cost. For \(J=I\cap C\), \(O=I\setminus C\), and \(r=\sum_{J}q_i\),
