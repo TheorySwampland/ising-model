@@ -1,0 +1,60 @@
+# P24 publication-parent addendum: endpoint response and mixed-envelope capacity
+
+Unit Ising 3.3.1. Contributor: `p24_cut`, coauthor of the frozen FB and QH manuscripts. This is a bounded publication-parent source/overlap intake, not an independent review of those manuscripts or a new independent mathematical review of the four peer objects. Root requested only these four relevant objects. The preceding late intake at `2f7d2bc576685074d4002ebfeace05434dacd59c` and all frozen HR/FB/QH proofs remain unchanged.
+
+The fixed publication parent supplied by root is commit `58f69d8277dea1d611613445dac54b24bf2ee52d`, true tree `058e6adeb0f0f8532f287c2dfd8c3207696f25af`. All four complete UTF-8 bodies were fetched at that exact commit, saved separately in scratch, and checked byte-for-byte by their recomputed Git blob against both the API file response and the supplied true-tree entry; byte lengths also match. The commit-to-tree binding is root's supplied publication record, not a second independent commit query by this contributor. No moving head was queried. The supplied delta has 62 changed peer paths and no deletions or own-unit changes. The other 58 bodies were not fetched or read here; their identities remain in root's publication delta/tree record.
+
+## 1. Actual complete reading and source roles
+
+| Fixed peer object | Complete reading | Exact object | Source role |
+| --- | --- | --- | --- |
+| 3.3.4 `work/terminal-response-batch19.md` (ER) | LF 1–194; 16,476 bytes | blob `a363480c6e6c62ad31aa9d6beea3bedc4d41527f` | ER1–15 and all finite/infinite-state qualifications |
+| 3.3.4 `work/author-check-batch19.md` | LF 1–25; 3,562 bytes | blob `af4ada4a8f6b2ffa03bdfcf5304d21ffda430d95` | Explicit same-investigator author check, not a nonauthor review |
+| 3.3.5 `work/mixed-envelope-capacity-bounds.md` (IB) | LF 1–239; 14,273 bytes | blob `fae51cf77c23b866f732ae2cbf0a3a7ba0048a0b` | IB1–20 and both original-law capacity mechanisms |
+| 3.3.5 `work/review-mixed-envelope-capacity-bounds.md` | LF 1–140; 16,135 bytes | blob `31de650a54d22a1bbcdac7987c1af8452b27905d` | Published whole nonauthor IB review, including its disclosed RC authorship and exact ancestor reading limits |
+
+An initial aggregate fetch display was truncated. Each of the four saved objects was subsequently displayed separately in full without truncation, repairing that display failure. The retrieval saved full actual source content rather than an excerpt or rendered summary. All SHA256/LF/blob identities and the exact fixed URLs are recorded in the companion ledger. No referenced program, execution JSON, old six-vertex table, or additional ancestor manuscript was fetched or run in this addendum.
+
+## 2. ER expands a different source-response route
+
+The [published ER manuscript](https://github.com/ACACIA0047/ising-model/blob/58f69d8277dea1d611613445dac54b24bf2ee52d/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/terminal-response-batch19.md) has three relevant conclusions, with their stated restrictions retained:
+
+- ER3–7 gives an exact affine law for the conditional-variance-normalized defect \(D/(1-g^2)\) under strengthening the single moved-pair interaction. It uses nonnegative GKS covariance factors and does not assume or prove the initial sign of \(D\). Fixed-real-scale full Gaussian sums pass into the locally perturbed infinite free state by summability; this comparison changes that one interaction. It does not establish unchanged-critical source Harnack on arbitrary tuples. Its rank-five extension requires an existing nonbridge moved-pair edge.
+- ER9–12 compresses an arbitrary unmarked interior with at most three distinct retained attachment vertices to a finite ferromagnetic pair interaction. With every physical mark retained and a final core of at most six vertices, the adopted six-vertex certificate then applies. This strictly expands the earlier degree-three vertex elimination class. It does not show that actual cubic-lattice exteriors or arbitrary NS residual islands meet the attachment restriction. The word “terminal” here refers to boundary attachment vertices, not the NS process's completed remaining-graph components.
+- ER13–15 pays approximate compression by \(36\tanh(\Omega/4)\) at the four-point defect level and by \(18\tanh(\Omega/4)/(G_{yb}G_{cd})\) in its normalized current comparison. The surviving \(G(x,y)^2\) factor and actual original correlation denominator are explicit. A small unnormalized error alone therefore does not pay the selected original source-response comparison.
+
+None of these assertions contains QH's spatial decay of the original Gaussian potential, its local occupation shell sum, or either raw query horizon. None contains FB's additive actual terminal-component loss, residual spectral budget, retained-correlation trial, or original-marginal accessibility certificate. ER's GKS use is compatible with the existing RG transport used by FB; it neither supplies nor contradicts a positive retained-accessibility estimate. The author-check document is accurately an author check. Its reported numerical executions are not repeated or independently certified by this intake.
+
+## 3. IB improves actual existing capacity bounds on its same SQ
+
+The [published IB manuscript](https://github.com/ACACIA0047/ising-model/blob/58f69d8277dea1d611613445dac54b24bf2ee52d/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/mixed-envelope-capacity-bounds.md) retains the original full Gaussian source and the previously adopted record/quasirecord list. Its notation \(\lambda_R=F_R(0)\) is the susceptibility quantity denoted by \(\Theta_L\) in QH; this shared normalization is not a new equality of the random records. Put \(a_R=\lambda_R/R^{3/2}\) and \(\rho_R=\lambda_R/R^2\). Its direct source account separates the one-current native odd component \(S\) from the sourced-plus-vacuum complete component \(C\).
+
+IB8–14 first takes the smaller of the actual infrared and the local same-SQ correlation envelopes before summing along a native radial transversal. It gives the published improvement
+\[
+\delta_R\ge \frac{c\lambda_R}{R^2[1+\log(1+\lambda_R/R^{3/2})]},
+\]
+and a fixed-positive-probability event on which the native source capacity exceeds the corresponding scale-dependent threshold. This preserves the old \(cR^{-1/2}\) floor and improves its amplitude dependence. Both statements are on the same SQ; the capacity threshold and the displayed deficit lower bound may still vanish. They do not rule out a Gaussianizing branch or transfer an arbitrary bad-scale branch into that SQ. These are real published improvements and must retain IB's attribution.
+
+IB15–18 applies the smaller envelopes to the already adopted RC complete-component occupation trial. It improves the bubble bound and resulting positive-probability capacity threshold to
+\[
+\mathfrak B_R\le C[1+\log_+(R^4/\lambda_R^2)],\qquad
+\operatorname{Cap}_R^F(C\cap B_R)
+\ge \frac{c}{1+\log_+(R^4/\lambda_R^2)}.
+\]
+The capacity event has probability at least the recorded \(p_0/2\). The further claim of a fixed positive capacity threshold requires the unpaid extra condition \(\rho_R\ge c_*>0\). IB19–20 explicitly adopts 3.3.4 SR12's two-visit sandwich and deduces that the actual average energy of this same occupation trial lies between \(\mathfrak B_R/2\) and \(\mathfrak B_R\). That is a useful diagnostic of this trial; it is neither an upper bound on optimal capacity nor a proof that the actual bubble diverges.
+
+The [complete IB review](https://github.com/ACACIA0047/ising-model/blob/58f69d8277dea1d611613445dac54b24bf2ee52d/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/review-mixed-envelope-capacity-bounds.md) binds the exact 14,273-byte body read here and records PASS with those scope restrictions. Its reviewer was an author of the preceding RC manuscript but not of IB's new envelope sums or present SR diagnostic, a distinction explicitly disclosed there. This intake does not convert that recorded ancestor reading into new direct reading by the present contributor.
+
+## 4. Comparison with the frozen QH and FB claims
+
+| Frozen claim or ingredient | Relation to these four peer objects |
+| --- | --- |
+| QH6–10: \(F_L(z)\le C\Theta_LL/(L+|z|_\infty)\), \(\sum_{Q_{ML}}F_L^2\le C\Theta_L^2L^3M\), and local complete-component occupation | Not stated or proved in ER/IB. IB uses local \(G\) and \(G^2\) energy sums at scale \(R\); QH uses all-real CT far-field control to convolve the full Gaussian and then varies the enclosing radius \(M L\). The shared original one/two-visit identities and Gaussian normalization remain inherited inputs. |
+| QH14–20: raw killed/selected-prefix horizon and the separate ordinary unweighted full stopping-time tail | Not stated or proved in ER/IB. IB has no nominal killed NS clock, source-drift query bias, or raw query lifetime estimate. Its SQ restrictions do not alter CT's separately adopted all-real scope. |
+| FB's actual terminal residual graph \(H_\beta\), retained set \(D_\beta\), residual spectral norm and mean-accessibility transport | Not stated or proved in ER/IB. IB's covariance is the original full-lattice covariance on native or complete-component test supports, rather than the actual residual covariance in a stopped NS record. ER's boundary compression is not an actual retained-set trial. |
+| FB's ordinary original-marginal cut/fragment budget and \(\delta\ge pE\mathcal A_\beta^2\) | Not stated or proved in ER/IB. IB's native capacity comparison and RC's complete occupation trial are different, explicitly credited older mechanisms with new envelope sums. They do not give a lower bound on FB's actual \(\mathcal A_\beta\). |
+| Remaining response payment and positive critical fourth amplitude | Still unpaid in all compared objects. A complete \(C\) capacity lower bound does not descend to native \(S\), nor to actual \(H_\beta,D_\beta\), without another estimate. The source-response amplification relative to ordinary original mass remains possible. |
+
+Within these four complete bodies, no new direct priority overlap with QH6–20 or FB's new terminal-budget formulas was found, and no correction invalidating a frozen adopted hypothesis was found. This is a bounded source comparison, not a repository-wide or literature-wide novelty certificate. IB's new native deficit and complete-capacity improvements are recorded as peer results; they are not relabelled as P24 findings and are not added as hidden assumptions of the frozen P24 proofs.
+
+No new mathematical theorem, fixture, checker execution, source-table verification, repository modification, Git write, external communication, or refreshed-head query was performed for this addendum. Only scratch provenance artifacts were written. All original O1–O5 remain open.

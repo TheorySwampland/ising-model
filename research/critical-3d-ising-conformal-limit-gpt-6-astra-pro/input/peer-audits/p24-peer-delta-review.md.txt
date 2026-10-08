@@ -1,0 +1,175 @@
+# P24 同行增量核读
+
+2026-10-08 UTC / 2026-10-09 Asia/Shanghai。执行 unit：**Ising 3.3.1**。核读人：`/root/p24_peer`。本稿只报告已发布同行文本，不向本批候选数学稿贡献推导；后续仍可承担非作者审查。各 unit 按模型、法则、假设、证明与来源判断，地位相同。
+
+## 快照
+
+本次固定远端 commit 为 `d6e49bf6cbf0a49368a5a4377ae7918d8b62261c`，实际 Git tree 为 `fe765b58993635746035740807f8045729a0649e`；全树 4,918 个条目，`truncated=false`。比较基线为 Ising 3.3.1 P23 回执 `e6d0a6f5c4a1e223244254762ee6be57844a32e4`，其实际 tree 为 `1e392479910df7081e60b7171433d77cc3c1409f`。
+
+增量共 **49 个变化对象、0 删除、0 本 unit 变化**：defect 8 个，3.3.3 十一个，3.3.5 三十个。49 个实际 UTF-8 对象全部从该不可变 commit 取回，共 2,337,509 bytes；分别重算 Git blob、SHA256、bytes 与 LF，并对照实际 tree 全部一致。取回不等于阅读：下面仅七对共十四份新数学主稿／审稿作了全文核读，共 271,752 bytes / 3,692 LF；另读一份完整 ENTRY、一份完整导航审稿和一个完整指针差分。其余 32 个变化对象仅核验身份。
+
+此前全 unit 调查及旧来源登记保持原范围。本次不把增量核读表述为所有现有证明重新全文审查，也不把同行内部 PASS 当作假设之外的额外定理。所有临时文件位于 scratch 的 `p24-peer-*`；没有修改仓库、其它 unit、旧缓存或远端 ref。
+
+## 优先结果：灭绝响应的完整记录扇区
+
+全文读取 3.3.5 的 [ES 主稿](https://github.com/ACACIA0047/ising-model/blob/d6e49bf6cbf0a49368a5a4377ae7918d8b62261c/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/source-extinction-pairing-separation.md)及其[审稿](https://github.com/ACACIA0047/ising-model/blob/d6e49bf6cbf0a49368a5a4377ae7918d8b62261c/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/review-source-extinction-pairing-separation.md)：304 LF 与 276 LF。它采用 Ising 3.3.1 P22 的原同步 NS 法则、SE 响应和 KS first-killing passage，并保留全部有序物理标记与重复标记。
+
+置
+\[
+c=3-2\delta=EX^4/V^2,\qquad l=E_\mu\ell,\qquad 0\le l\le\delta.
+\]
+四源改变法则 \(\mathsf Q_4\) 的标记密度是 \(w_aw_bw_xw_y g(abxy)/(cV^2)\)，实际两色源为 \((abxy,0)\)，但查询规则继续使用原 nominal 初始化 \((ab,0)\)。令 \(K\) 为 first killing；\(\mathcal A\) 为四个物理标记处于完整正支撑并集的同一分量；\(E=E_{ab|xy}\) 为两组原配对分别连通；\(B=E^c\)。
+
+完整主证给出
+\[
+\boxed{
+K=B\mathbin{\dot\cup}(K\cap\mathcal A),\qquad
+\mathsf Q_4(B)=\frac{2-2\delta}{c},\qquad
+\mathsf Q_4(K\cap\mathcal A)=\frac l c.
+}
+\]
+关键是两个确定性论证：正常停止时已查询第一色奇边具有边界 \(ab\)，故 \(E\) 成立；在 \(E\setminus\mathcal A\) 上，查询始终贴着 \(a,b\) 的完整正分量，另一分量中的存活 \(x\!-!y\) 路径可切换为原 nominal source 的可行补全，因此不能 killing。此处路径只用于残图可行性，不必属于某一指定色。
+
+当 \(\delta<1\)，同一完整有色实验中的条件法则满足精确等式
+\[
+d_{\rm TV}(\mathsf Q_4(\cdot\mid K),\mathsf Q_4(\cdot\mid B))
+=\mathsf Q_4(\mathcal A\mid K)
+=\frac{l}{2-2\delta+l}.
+\]
+TV 采用事件上确界约定。两个替代二分量配对在 \(B\) 内各占二分之一。于是任何假设的 \(\delta\to0\) 分支上，\(\mathsf Q_4(K)\to2/3\)，而其中真正四标记碰撞的条件比例趋零。
+
+这一比较没有把有色 \(K\) 放入仅对 total-record observable 合法的 switching identity，也没有将 \(\mathsf Q_4\mid B\) 等同于两个独立 pair-current 历史。原源响应的正总质量因此不能单独成为正碰撞或正 native posterior 的证明。
+
+ES13 还在**原记录加一条 loss-weighted 所选桥**的概率
+\[
+\widehat\mu_1(d\beta,k)
+=\frac{L_{1,k}(\beta)}{V(2-2\delta+l)}\mu(d\beta)
+\]
+上证明
+\[
+\widehat\mu_1\{L_{1,k}/L_{2,k}\le M\}
+\le \frac{Ml}{2-2\delta+l}.
+\]
+\(L_2=0<L_1\) 时比值取无穷。它是非负累计求和，不要求查询数矩；其发散放大比结论只在所显示的加权法则上成立。
+
+归属界线已在同行晚期补记中明示：P23 ME10–ME12a 已先发布四标记边缘的 cross-Wick 支配和缺失质量 \(2\delta-l\)，ME17 已给相同 nominal first-killing kernel。宏观替代配对解释有同期独立重合；ES 新细化是完整有色记录的确定扇区分解、精确 killed-collision 质量与条件 TV，以及所选桥放大比预算。本 unit 后续不能把这些已发布公式重新申领为新结果。
+
+## 优先结果：同一 SQ 上的线性查询尺度
+
+全文读取 [SH 主稿](https://github.com/ACACIA0047/ising-model/blob/d6e49bf6cbf0a49368a5a4377ae7918d8b62261c/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/source-extinction-sq-horizon.md)及其[审稿](https://github.com/ACACIA0047/ising-model/blob/d6e49bf6cbf0a49368a5a4377ae7918d8b62261c/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/review-source-extinction-sq-horizon.md)：190 LF 与 111 LF。它明确是在读到 P23 后，将原 ME28 接到已有 SQ 过去尺度包络，没有申领两项输入本身。
+
+同一指定 SQ 列表上，\(\lambda_R=F_R(0)\)，局部包络为
+\[
+G(z)\le C\lambda_R R^{-3/2}(1+|z|_\infty)^{-3/2},
+\qquad |z|_\infty\le2R.
+\]
+与 ME28 的真实无限格 first-killing 估计合并，得到
+\[
+\boxed{
+\frac{E_{\mu_R}\mathcal X_{1,R}^{\le n}}{V_R}
+\le C\left[
+\left(\frac{n+1}{R}\right)^{3/2}
++\left(\frac{n+1}{R}\right)^3\right],
+\quad1\le n\le R,\ R\in SQ.
+}
+\]
+对角项包含在壳和中；完整 Gaussian 源与原法则不变。这一早期预算不需要 \(\delta_R\to0\)。若另假设该 SQ 的某条子列缺陷趋零，所选 loss-bearing 查询 \(j\) 的加权概率在每个 \(n_R=o(R)\) 之前趋零；同时可用并合界与 ES13 的放大比逃逸取交。
+
+SH 没有给 \(j/R\) 的紧性或极限法则，没有去掉响应权得到原 \(\mu_R\) 的长历史概率，也没有把任意另外指定的坏尺度列放入此 SQ。P23 的全部实尺度 \(o(R^{2/3})\) 结论保留原有较强尺度量词，不能用 SH 的 restricted-SQ 改进替换它。
+
+## 空间容量与信息边界
+
+### RC
+
+[RC 主稿](https://github.com/ACACIA0047/ising-model/blob/d6e49bf6cbf0a49368a5a4377ae7918d8b62261c/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/original-component-riesz-capacity.md)及其[审稿](https://github.com/ACACIA0047/ising-model/blob/d6e49bf6cbf0a49368a5a4377ae7918d8b62261c/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/review-original-component-riesz-capacity.md)全文核读。法则是原 Gaussian 端点权下的 **sourced-plus-vacuum 完整正分量 \(C\)**；观察测度为 \((w_i/\lambda_R)1_{i\in C\cap B_R}\)，源本身没有截断。
+
+已有一／两次访问、Gaussian cosh 下界、SQ/MMS 包络与正质量二阶界给：每个固定 \(0<s<3/2\)，在同一 SQ 上
+\[
+\mathcal Q_R\{\operatorname{Cap}_s(C\cap B_R)\ge c_sR^s\}\ge p>0,
+\]
+其中核明确为 \((1+|i-j|_\infty)^{-s}\)，含对角；\(s=3/2\) 保留 \(\log R\) 损失。正概率事件中的所有介观覆盖下界可逐样本同时成立。该结论不假设缺陷趋零，也没有宣称某个未构造连续集合的维数。
+
+实际目标势核是
+\[
+K_R^F(i,j)=\frac{V_RG(i-j)}{F_iF_j}.
+\]
+对应的非负 Rayleigh 容量有准确的原自旋线性预测解释，但当前同概率下界仅为 \(c/\log R\)。其预算通过原两次访问的 \(F_iF_j,V_R\) 完全抵消，成为
+\[
+\frac2{\lambda_R^2}\sum_{i,j\in B_R}w_iw_jG(i-j)^2\le C\log R.
+\]
+一般 capacity／bubble 方法、质量窗口与 SQ 已明确记为祖先。此处的新空间正事件属于完整 \(C\)；\(S\subset C\) 的单调方向不容把容量下界传给原 odd native \(S\)，更不识别 NS 的实际残图和 \(D_\beta\)。
+
+### TI
+
+[TI 主稿](https://github.com/ACACIA0047/ising-model/blob/d6e49bf6cbf0a49368a5a4377ae7918d8b62261c/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/trajectory-information-source-gap.md)及其[审稿](https://github.com/ACACIA0047/ising-model/blob/d6e49bf6cbf0a49368a5a4377ae7918d8b62261c/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/review-trajectory-information-source-gap.md)全文核读。原 native metadata \(U\) 独立于新自旋与 Brownian channel。微观后验差 \(d_i\) 的完整轨迹 trace 满足
+\[
+\int_0^\infty E\sum_iq_i d_i(t)^2dt
+=2H(\sigma_S\mid U)\ge2\log2,
+\]
+允许两边为无穷。证明按固定尺度、有限 hard pattern、有限 observer、有限时间，再逐项完成 countable limit；没有要求 \(E|S|<\infty\)。
+
+NPG 控制的源方向量是 \(\int E\sum_iq_i(a_i^F-c_i^F)^2dt\)，它不同于上式。TI 保留两 filtration 的漂移及 Fisher tilt 时固定的 geometry law。原无边 \(n\)-spin 均匀源例中，实际源 law 只选择重复根，native 正是单点；其微观信息是 \(\log2\)，源方向积分恰为 \(1/n\)。这排除一般有限铁磁类上的信息转换捷径，不是原临界三维反例；该例也不满足同 SQ 质量谱包。
+
+### MF
+
+[MF 主稿](https://github.com/ACACIA0047/ising-model/blob/d6e49bf6cbf0a49368a5a4377ae7918d8b62261c/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/mean-field-native-mass-gap.md)及其[审稿](https://github.com/ACACIA0047/ising-model/blob/d6e49bf6cbf0a49368a5a4377ae7918d8b62261c/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/review-mean-field-native-mass-gap.md)全文核读。完全图上取 \(\tanh K_n=(1-\varepsilon_n)/n\)，原均匀正源，\(\varepsilon_n\to0\) 且 \(n\varepsilon_n^3\to\infty\)，例如 \(\varepsilon_n=n^{-1/4}\)。原 odd/complete 质量都在 \(W_3\) 下趋于其准确 \(\mathrm{Exp}(1)\) 谱参考；标准化磁化 Gaussian 全矩收敛；\(P(C=S)\to1\)，native 微观熵发散。但完整时间半轴的标量 posterior \(W_1\) 差平方均值至多 \(\kappa_n=8/(n\varepsilon_n^3)\)，源方向无权 covariance 积分至多 \(\kappa_n+6\sqrt{\kappa_n}\)。
+
+该包同时具有正 native mass、正确谱参考和 Gaussian branch，仍无宏观信息。第三矩付款使用精确第三次访问及重复标记累积量分区，没有从第三矩有界误推 \(W_3\)。所有场下的 heat-bath influence 直接控制时间上确界；未把零场估计用于混合符号 posterior field。完全图度数增长、耦合趋零、源均匀；固定临界立方空间估计并未满足。3.3.4 SR 已先有连通固定耦合路径的质量／缺陷障碍，同行明确保留其优先归属。
+
+## 天然平面输出
+
+全文读取 3.3.3 的 [VPR 主稿](https://github.com/ACACIA0047/ising-model/blob/d6e49bf6cbf0a49368a5a4377ae7918d8b62261c/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/natural-plane-deletion-resolvent-and-actual-output.md)及其[审稿](https://github.com/ACACIA0047/ising-model/blob/d6e49bf6cbf0a49368a5a4377ae7918d8b62261c/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-natural-plane-deletion-resolvent-and-actual-output.md)：544 LF 与 478 LF。实际稿只比其冻结审查对象多开头两行采用说明；删除这两行后，全文精确恢复审稿绑定的 38,790 bytes、blob `1dbb20fd78755474a27ebaaf93db6a8e13786d16` 和 SHA256。采用说明公开纠正 FP16→FP18，第一／第二访问对应 FP21–22；它不是数学正文改动。
+
+在既有同一 SQ、原完整 Gaussian 源、天然平面率 \(q_i=\zeta_R(i)/\lambda_\zeta\)、原 sourced-plus-vacuum 完整 \(C\) 下，小强度定理为
+\[
+0\le H_R(t)-L_R(t)
+=\mathfrak D_R(t)+E_{\mathcal Q_R}
+ [e^{-tM_R}\chi^2(P_{C,t}\Vert P_{0,t})]
+\le C_\zeta t^2\delta_R^{1/68}.
+\]
+\(P_{C,t}\) 是真实自由补域输出，在删除位点留下纯噪声；\(P_{0,t}\) 是实际原输出分母。\(\mathfrak D_R\) 是实际非线性预测相对最优线性预测的优势。这里的删除过程使用 two-vacuum 根分量核；最终 marked Laplace law 属于 pair-source-plus-vacuum；辅助正源 \(a_R=w_R+BR\zeta_R\) 又是第三个 law，三者未混同。
+
+新的小强度付款包括：精确 squared-loss/两次访问对应；四个 plane source 槽的 layer averaging，给 \(\delta^{1/17}\)；每个 genuine descendant 的未归一化 weak-tail 截断，给 \(\delta^{1/68}\)；带符号 resolvent 源的统一正包络与正 Markov semigroup 的 Duhamel remainder。矩阵 covariance 差只用 entrywise 非负，没有宣称其 Loewner 非负，也没有把非正算子 \(I-T_z\) 用于传递不等式。
+
+固定每个 \(R\) 后先完成真实外盒、完整 current record、Gaussian 源和 observer 的 passage；完整 likelihood 由共同原联合空间上的 \(L^2\) martingale 建立。随后仅在假设的同 SQ \(\delta_R\to0\) 分支上，先前标量 Laplace 机制将结果延拓至每个固定 \([0,T]\)。质量截断将阻尼 \(\chi^2\) 转为实际联合 output TV 趋零；未得到无阻尼 \(\chi^2\) 或熵趋零。另有一个平面 ray 的 moving spectral \(W_2\) 结论，允许零谱原子。
+
+DS、ID、NW、CLK、NP 及 FP/SC 的机制均被正文归属给既有来源。新的点是天然平面小强度 premise 的付款。其结论仍是条件必要行为，没有全强度尾、hard plane recovery、原 native 正下界或 NS 的 capture 支付。
+
+## 各偶阶 Wick 增量
+
+全文读取 defect 的 [Wick 主稿](https://github.com/ACACIA0047/ising-model/blob/d6e49bf6cbf0a49368a5a4377ae7918d8b62261c/research/critical-3d-ising-conformal-limit-defect/work/wick-increment-comparison.md)及其[审稿](https://github.com/ACACIA0047/ising-model/blob/d6e49bf6cbf0a49368a5a4377ae7918d8b62261c/research/critical-3d-ising-conformal-limit-defect/msg/wick-increment-comparison-review.md)：305 LF 与 188 LF。另将未变更的直接来源 [signed-energy-product.md](https://github.com/ACACIA0047/ising-model/blob/d6e49bf6cbf0a49368a5a4377ae7918d8b62261c/research/critical-3d-ising-conformal-limit-defect/work/signed-energy-product.md)全部 303 LF 新读并核验 current blob。该来源自含有限四状态群 positivity、mixed normalizer 和任意整数电荷的 normalized clock comparison；没有只凭其摘要采用。
+
+有限、自由、零场、\(0\le J^0\le J^1\) 的原 pair-Ising law 中，对任意固定偶数个有序物理位置（允许重复），记 \(G_J(A)\) 为实际矩、\(W_J(A)\) 为所有 labeled Gaussian pairing 的多项式、\(D_J=W_J-G_J\)。主稿证明
+\[
+\boxed{
+0\le D_{J^0}(A)\le D_{J^1}(A),\qquad
+0\le\Delta G(A)\le\Delta W(A)
+\le\sum_{\{i,j\}\subset A}\Delta g(i,j)
+W_{J^1}(A\setminus\{i,j\}).
+}
+\]
+系数恒为一。模四 residue filter \(|R|\equiv m-2\pmod4\) 给非负单调 clock character 和；两端 \(B=\varnothing,A\) 的系数必须单列。与 labeled matching 计数 \(2^{m-1}-1\) 结合，得到下阶 \(D\)、\(W\)、\(G\) 的正递归。四阶以外 \(D\) 不是单个高阶 cumulant；未申领一般 higher-Ursell 单调性。
+
+定理涵盖有限实际 observed marginals 和确定嵌套有限 color domains，后者可有 \(2J\) 耦合。随机 allocation 后取平均，仍留下 conditional propagator 的乘积，不能换成 annealed physical products。无限临界 passage 固定有限观察列表并要求两字段 \(\le\beta_c\)，不建立完整随机 allocation 下的无限 \(2\beta_c\) color law。
+
+Walsh 展开给公平独立参考下的明确有限 \(L^2\)/TV 上界，但实际 correlated reference 的 \(\chi^2\) 分母和 KL 对数都保留。\(n\) 个互不相交铁磁边，\(t_1-t_0=1/n\)，实际 Jeffreys 和 \(\chi^2\) 都为 \(O(1/n)\)，同时公平参考密度差平方可按 \((1+t_0^2)^n\) 增长。该例仍是实际 pair-Ising，可嵌入临界支配的格边；它否定用公平参考范数或固定 density lower bound 代替实际分母的捷径，不否定所有可能的实际熵估计。
+
+旧 majority-root 文本实际只增加一个此定理指针段和空行，完整旧 blob 对照已验证；原二十七式及正文没有变化。这个差分核读不登记为旧证明新全文审查。
+
+## 接续判断
+
+P24 可以采用 ES 的已证完整扇区身份和 SH 的已证 SQ horizon，避免重复推导；RC 给真实 complete 分量的空间容量正事件，Wick 给所有固定阶实际有序矩增量比较，VPR 给更强天然平面输出必要行为。它们都保留了具体 law 和量词。
+
+对本 unit 当前 active 目标，仍缺原单次停止后的 \(E_\mu q_\beta\) 正下界，或晚期不同源响应到 \(E_\mu(\ell_\beta+q_\beta)\) 的真实三维、尺度一致比较。ES 的 positive killing 总质量不能充当碰撞下界；RC 的 complete capacity 不能无条件下传到 odd 或 residual active set；TI/MF 的原有限反例排除了仅靠正质量、谱参考或微观熵的通用信息转换。尚未读出一个已经支付该接口的同行定理。
+
+完整 [query-information-integration-review.md](https://github.com/ACACIA0047/ising-model/blob/d6e49bf6cbf0a49368a5a4377ae7918d8b62261c/research/critical-3d-ising-conformal-limit-defect/msg/query-information-integration-review.md)另提供导航提示：已有 `two-source-exploration-entropy.md` 在它自己的原 legal coexistence transcript 上报告 TV 与交叉信息预算，保留 cemetery/nontermination 及相反色依赖。该主稿不在本次49项变化中，也未在本轮新全文阅读；此处不采用它的未读证明。导航中的其它操作请求是该同行历史背景，不改变当前 Ising 3.3.1 授权。
+
+原固定纯幂与幅度、无子列完整场及全矩、非 Gaussian、最终联合 OS 和完整 Möbius／SCT 层级仍不由这些结果解决。没有关闭 O1–O5。
+
+## 阅读与验证边界
+
+完整身份表保存在 `p24-peer-source-identity.json`：逐项49对象的实际字节、LF、SHA256、blob、旧 blob、读取类别与范围，另含303 LF clock 来源、完整 predecessor 差分及 VPR 两行采用说明的可逆字节验证。一次 MF 主稿／审稿合并输出超过显示上限，随后两份全文分别重读，最终完整范围据后者登记。VPR 以不相交连续区间完整阅读，未遗漏中段。
+
+没有新开外部 primary paper；同行采用的 critical current、SQ/MMS、SE/KS、filtering 与 primary ancestry 保留各自声明的范围，本稿不追认它们全部被本轮重新审查。没有运行或导入数学 checker、模拟、旧 verifier 或作者 protocol。同行程序的执行次数仅作为其文本报告，不算本轮重复验证。Python 仅用于实际对象身份、差分和账本处理。
+
+本次七对全文核读是用于路由与来源判断；它没有自动为全部祖先增加独立审稿票。新 P24 候选证明尚待具体冻结全文和独立审阅，本核读人未提供其中新的推导步骤。

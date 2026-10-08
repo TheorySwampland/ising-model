@@ -1,0 +1,35 @@
+# P24 frontier 的披露贡献者范围检查
+
+2026-10-08 UTC / 2026-10-09 Asia/Shanghai。检查者 p24_history 是 HR 作者；本文是披露贡献者的整稿范围检查，**不是 HR 的非作者数学审稿**，也不替代指定 reviewer 对 FB 或 P24-I 的独立审阅。
+
+## 对象
+
+全文读取并绑定当前 p24-frontier.md：14,137 bytes，131 LF，SHA256 1f4a5765b8b45488cc4c413f1239b3ff3ee112b7f36e1d88f421f1bd435be263，Git blob e82be4febf172bfbde9c7933dc6c4dbcf594613a。
+
+**范围检查通过。** 唯一建议已由 root 修正：把“实际锥能量支付”限定为“非孤立分量的实际锥能量支付”，避免把孤立点的直接观测／padding 项误读为 active-cone 捕获。修订后的 131 行已再次全文读取，无其它待改范围问题。
+
+## 原题与来源
+
+原 problem.md 的 19 行与 P23 frontier 的 148 行均已全文读。当前摘要保留固定 c 和固定指数的存在量词、全部实尺度无子列的完整场与 Schwartz 全矩、非高斯性、完整标量 OS、分离点光滑和归一化、全 Möbius/SCT。O1–O5 全部开放，与 P23 的继承范围一致；没有把切向场结论升级为指定最终场，也没有宣称跨格点普适性或完整算符分类。
+
+peer 增量报告 175 行已全文读。当前初始 49 对象、各类真实阅读与仅身份对象的叙述和报告相符；本检查不声称独立重新获取或审计那 49 个原对象。ES 主稿及完整审稿已在同一 P24 作者任务中直接全文读，当前正文保留其完整有色扇区、精确 l、条件 TV 与放大比归属，也保留 P23 的先前四标记归属。SH、RC、TI、MF、VPR、Wick 本轮只按已全文读的 peer 报告核对摘要，未将该阅读扩大成这些原正文的新全文审核。未读的 two-source-exploration-entropy.md 没有被采用为证明。
+
+root 后来告知另有 24 路径的发版前增量。本检查未读那批对象，不把它并入当前 frontier 的初始 49 对象范围；后续 late intake 保留独立证据。
+
+## HR 与 FB
+
+HR 的事件在最后 parity reveal 之前使用可预测的 query origin 与累计权重，保持原 first-kill cancellation 的精确 V 和 m。参考是 accepted 两分量经确定颜色合并后的 history，不是独立 pair-current history。合法 replay、nominal killed history、原 ordinary terminal record 的 F/H/D/q 没有混同。二阶界仅属于 B 子测度；碰撞 killed sector 仅支付其质量 l。局部 Gaussian 窗口查询数的控制没有被改写成全空间无权查询数控制或原无权 μ 下的长历史概率。
+
+已另全文读冻结 FB 的 310 行。其平均相关可达性使用 residual 源权和有限 actual anchors，空集／零质量及 isolated direct 项明确分开；无限分量只用有限 anchor 的合法 trial，不赋予有限谱范数。frontier 的原边缘 A 平均、统一 component budget、有限谱／边界版本及 first-separation 源归一化均与正文一致。终端整分量或互不相交的整分量并集没有变成嵌套分裂树的重复求和。没有把固定测试边缘 ρ 的质量当作生成记录的实际物理源归属概率。
+
+## P24-I
+
+在报告给定的同一 SQ 早期界之下，三个坏事件分别是 j≤n、A_j≤M、T>sΘ。其界恰为 SH 的早期响应除以 m、ES 的 Ml/m、HR 的 [l+min{24/s,576/s²}]/m。普通 union bound 给正文 P24-I；三个事件无需独立。j=k+1 与 first n queries 的归属一致。
+
+正文明确 m>0、1≤n≤L、同一 SQ 的假设小缺陷子列，以及 n=o(L)、M→∞、Mδ→0。大固定 s 因而留下的是同一 selected-bridge law 下的正响应比例，**不是**原 μ 下的正几何事件或正 q。结尾明确禁止将这份 Palm 概率替换为 FB 的普通终端质量平均，也没有用时钟紧性与可达性消失制造未经证明的矛盾。本检查核对的是这个有声明输入的并合；SH 原正文的直接独立核读由指定 reviewer 另行承担。
+
+## 诊断与执行边界
+
+新诊断结果 JSON 的 195 行已全文读，但未打开或执行 checker 代码。结果内两 fixture 的计数给 625+125=750 个类别候选、3176+920=4096 个四标记原子、52+16=68 个普通记录、440+240=680 次 flip／致死前缀重建，与 frontier 相符。成功运行一次是 root 结果的执行声明，不计为本检查重新执行。
+
+诊断范围保留有限非临界实例、解析求和后的 parity/support 商空间、有限 theta surrogate 与 Schur 上界；没有把它当作逐整数 multiplicity 验证、无限 Gaussian 谱比较、临界 passage 或渐近定理。此次仅用读取及 wc、sha256sum、无写入的 git hash-object 取得文件身份；没有运行数学代码、旧诊断或结构 checker，没有修改任何 repository 文件或远端 ref。

@@ -1,0 +1,101 @@
+{
+  "task": "P24 frontier disclosed-contributor scope review",
+  "reviewer": "p24_history",
+  "role": "HR author; not an independent HR mathematical reviewer",
+  "date_utc": "2026-10-08",
+  "verdict": "PASS for the frozen frontier scope after the sole nonisolated-component wording clarification",
+  "reading": [
+    {
+      "path": "/workspace/scratch/a42a54005e51/p24-frontier.md",
+      "bytes": 14137,
+      "lf": 131,
+      "sha256": "1f4a5765b8b45488cc4c413f1239b3ff3ee112b7f36e1d88f421f1bd435be263",
+      "git_blob": "e82be4febf172bfbde9c7933dc6c4dbcf594613a",
+      "reading": "full",
+      "actual_ranges": [[1, 131]],
+      "note": "Full final reread after root inserted the nonisolated-component qualification. Earlier M-to-infinity version was also fully read."
+    },
+    {
+      "path": "/workspace/scratch/a42a54005e51/p24-cut-fragment-budget.md",
+      "bytes": 24635,
+      "lf": 310,
+      "sha256": "bb4b8082aa811e4131cd0a9d813deb38c4cf7f96b792fb08513921695e6fb6c8",
+      "git_blob": "da92054148c9065e5cd74b0fa9d2248794f2ebdc",
+      "reading": "full",
+      "actual_ranges": [[1, 310]],
+      "note": "A first aggregate display was truncated; separate full display repaired it before any full-read claim."
+    },
+    {
+      "path": "/workspace/scratch/a42a54005e51/p24-peer-delta-review.md",
+      "bytes": 18958,
+      "lf": 175,
+      "sha256": "033d3e94c74f148231c36809cfedc17e0b4fe96754b400cd22ba594de063c928",
+      "git_blob": "0e42045f450f06f32a88b2754431e1e837dd69e9",
+      "reading": "full",
+      "actual_ranges": [[1, 175]],
+      "note": "SH and other peer summaries checked against this full report, not represented as newly read original peer proofs."
+    },
+    {
+      "path": "/workspace/scratch/a42a54005e51/p24-clock-fragment-exact.json",
+      "bytes": 5782,
+      "lf": 195,
+      "sha256": "9aba3e4043239288d432965bb127d8701306ef4ce53916cc3b5bcd20d7966d18",
+      "git_blob": "fbbbde22b388db63490a6b7a443ade2898ec7cee",
+      "reading": "full",
+      "actual_ranges": [[1, 195]],
+      "note": "Saved result read for finite scope and count arithmetic. Checker code not opened or executed in this review."
+    },
+    {
+      "path": "/workspace/scratch/a42a54005e51/ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/input/problem.md",
+      "bytes": 2069,
+      "lf": 19,
+      "sha256": "a9ead482a2ef0c25ef98f852dd90d1cfd8eb54ab8d0c89c5160ae47b522c8139",
+      "git_blob": "4a6a2f6738b61b798c5d465cd6825d38d4a90976",
+      "reading": "full",
+      "actual_ranges": [[1, 19]],
+      "note": "Original exact target and all quantifiers."
+    },
+    {
+      "path": "/workspace/scratch/a42a54005e51/ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/continuation-frontier-p23-2026-10-08.md",
+      "bytes": 15738,
+      "lf": 148,
+      "sha256": "098b56748253867344a8341e9b43d9554c3661684db3953d652ce92b815a13f2",
+      "git_blob": "f46bec9fc67a2d675c888f5e89a2c5dd82b330c2",
+      "reading": "full",
+      "actual_ranges": [[1, 148]],
+      "note": "Previous obligations, active/challenger scope and inherited result boundaries; no claim of fresh full proof review of every referenced old result."
+    }
+  ],
+  "author_context": {
+    "path": "/workspace/scratch/a42a54005e51/p24-history-component-replay.md",
+    "bytes": 22002,
+    "lf": 271,
+    "sha256": "2398a9fd2c8494251fcaf12338528e18045481334e16302ce5c9f1871d120f99",
+    "git_blob": "5d28d74fb425c7f056fcde63767651c15899e00b",
+    "scope": "Authored full HR text; sole requested pre-query indexing correction already bound in p24-history-reading.json. This is author context, not an independent new full proof review."
+  },
+  "prior_same_task_direct_peer_reading": {
+    "ledger": "/workspace/scratch/a42a54005e51/p24-history-reading.json",
+    "scope": "Peer ES main manuscript and full review directly read earlier in the same P24 task; all exact source identities and ranges recorded in that existing ledger."
+  },
+  "revision": {
+    "requested_by": "p24_history disclosed contributor",
+    "applied_by": "root",
+    "scope": "Added the nonisolated-component qualification before the cone-energy sentence, separating isolated direct observation/padding.",
+    "preclarification_frontier_sha256_reported_by_root": "0cae90e2536731da229c2dcb54b9a33da9be5a6e814bf259450dcbd781cbabc4",
+    "preclarification_bytes": 14119,
+    "final_full_read": true
+  },
+  "not_read_or_not_done": [
+    "No fresh direct SH original-proof reading; P24-I checked against the attributed peer report input",
+    "No fresh direct RC, TI, MF, VPR or Wick original-proof reading",
+    "No new reading of two-source-exploration-entropy.md",
+    "No reading of the later 24-path prepublication peer delta",
+    "No checker-code reading or mathematical-code execution",
+    "No old diagnostic, structural checker, simulation or proof assistant run",
+    "No independent re-fetch or byte audit of the full 49-object peer intake",
+    "No repository write or remote Git mutation"
+  ],
+  "identity_method": "wc -lc, sha256sum, and git hash-object --no-filters without -w; read-only metadata operations",
+  "independent_math_review": "p24_peer separately reviews frozen HR/FB and P24-I; this report adds no independent vote"
+}

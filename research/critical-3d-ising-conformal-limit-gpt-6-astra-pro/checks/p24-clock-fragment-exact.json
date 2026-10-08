@@ -1,0 +1,195 @@
+{
+  "unit": "Ising 3.3.1",
+  "batch": "P24",
+  "result": "PASS",
+  "arithmetic": "fractions.Fraction in every mathematical assertion; no numerical fitting",
+  "fresh_successful_root_runs": 1,
+  "old_diagnostics_imported_or_run": false,
+  "method": "five exact analytically summed edge classes; independent spin sum and parity partition oracles; all ordered physical marks including repetitions",
+  "scope": [
+    "HR7 coloured component flip and deterministic killed-prefix reconstruction in the parity/support quotient",
+    "HR8-11 complete decorated-component and ordinary legal-replay marginal identities",
+    "HR5 functional cancellation checked as equality of the entire finite predictable-clock distribution",
+    "HR16-18 noncollision first and second clock moments with actual finite deterministic right sides",
+    "FB component source-loss identity, repeated-anchor positive transport and cone comparison",
+    "FB ordinary bridge first-cut account, average accessibility second moment and mixed component budget",
+    "Finite mixed budget uses theta=min_x F(x)/w(x) and exact Schur norm upper bounds; not the infinite Gaussian spectral assertion"
+  ],
+  "not_checked": [
+    "individual integer multiplicities beyond the sufficient analytically summed quotient",
+    "critical coupling, infinite-volume construction, growing-scale tails or conformal limit",
+    "a second moment of the collision sector or full selected-bridge clock",
+    "independence of accepted components or equality of nominal and legal-replay histories",
+    "scale-uniform positive original capture or solution of O1-O5"
+  ],
+  "fixtures": [
+    {
+      "name": "induced-square",
+      "coordinates": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ]
+      ],
+      "edges": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          0,
+          3
+        ]
+      ],
+      "t": "3/5",
+      "source": [
+        "1",
+        "2",
+        "1",
+        "3"
+      ],
+      "clock_probe": [
+        "1/2",
+        "2/3",
+        "3/4",
+        "1"
+      ],
+      "current_class_candidates": 625,
+      "original_atoms": 212,
+      "original_repeated_pair_atoms": 76,
+      "ordinary_records": 52,
+      "four_mark_atoms": 3176,
+      "repeated_four_mark_atoms": 2936,
+      "noncollision_atoms": 440,
+      "component_flip_checks": 440,
+      "killed_prefix_reconstructions": 440,
+      "decorated_component_marginal_entries": 184,
+      "predictable_clock_distribution_values": 14,
+      "nonempty_kill_with_two_empty_replays": 184,
+      "terminal_component_checks": 164,
+      "nonisolated_transport_trials": 22,
+      "variance": "13545/353",
+      "delta": "54310747/61155675",
+      "ordinary_query_loss_mean": "71075/271803",
+      "noncollision_mass": "13689856/61155675",
+      "noncollision_clock_first": "34337024/110080215",
+      "noncollision_clock_first_bound": "51611006/2868831",
+      "noncollision_clock_second": "15457888/33698025",
+      "noncollision_clock_second_bound": "706324350236/2170065735",
+      "finite_theta_surrogate": "673/353",
+      "mixed_budget_mean": "13306318332405483191290628683988093/41336583364438116518082695631688125",
+      "fragment_budget_mean": "754449518760130795912811/1792412510075180808766875",
+      "p_times_accessibility_second_moment": "4953142280541838087/20242650854074674375",
+      "result": "PASS"
+    },
+    {
+      "name": "induced-three-leaf-star",
+      "coordinates": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ]
+      ],
+      "edges": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          3
+        ]
+      ],
+      "t": "5/13",
+      "source": [
+        "1",
+        "1/2",
+        "3/4",
+        "5/4"
+      ],
+      "clock_probe": [
+        "2/3",
+        "1",
+        "1/2",
+        "3/4"
+      ],
+      "current_class_candidates": 125,
+      "original_atoms": 68,
+      "original_repeated_pair_atoms": 32,
+      "ordinary_records": 16,
+      "four_mark_atoms": 920,
+      "repeated_four_mark_atoms": 896,
+      "noncollision_atoms": 240,
+      "component_flip_checks": 240,
+      "killed_prefix_reconstructions": 240,
+      "decorated_component_marginal_entries": 59,
+      "predictable_clock_distribution_values": 9,
+      "nonempty_kill_with_two_empty_replays": 120,
+      "terminal_component_checks": 44,
+      "nonisolated_transport_trials": 10,
+      "variance": "3969/676",
+      "delta": "1145957/1750329",
+      "ordinary_query_loss_mean": "8905025/63011844",
+      "noncollision_mass": "1208744/1750329",
+      "noncollision_clock_first": "4662652/5250987",
+      "noncollision_clock_first_bound": "86855/5733",
+      "noncollision_clock_second": "21912754/15752961",
+      "noncollision_clock_second_bound": "3000679321/12595401",
+      "finite_theta_surrogate": "246/169",
+      "mixed_budget_mean": "5982041743875303078136346425/42982070795783793074841295401",
+      "fragment_budget_mean": "1562939847045468767975/8564125692471004434051",
+      "p_times_accessibility_second_moment": "154592900285675/2591187397063083",
+      "result": "PASS"
+    }
+  ],
+  "executed_code": {
+    "sha256": "b91fbeddd0e230e9b0ece321edb726b50964ed0409ab2bfc4e98ebdaf4a8c748",
+    "git_blob": "ea794daf9c8d10814af610828317688861ed5640",
+    "bytes": 20824,
+    "LF": 448
+  }
+}
